@@ -1,0 +1,32 @@
+{
+  "received_at": "2026-12-09T17:11:54+00:00",
+  "response": {
+    "content": "{\"findings\":[{\"location\":\"Paragraph beginning “Dina små stunder räknas”\",\"severity\":\"minor\",\"source_quote\":\"“He gathers them up as they fall one by one and sees them as the whole basketful they will be.”\",\"suggested_fix\":\"“Han samlar upp dem när de faller, en efter en, och ser dem som en hel korg full av det de kommer att bli.”\",\"translation_quote\":\"“Han samlar upp dem när de faller, en efter en, och ser dem som hela den korg de kommer att bli.”\"}],\"findings_complete\":true,\"passed\":true,\"score\":98}",
+    "content_bytes": 523,
+    "content_evidence_truncated": false,
+    "content_sha256": "15c8105933acaf04d733935a551190c96f5c11117b1dec8ffd3a074a53603d43",
+    "finish_reason": "stop",
+    "model": "gpt-6-luna",
+    "outcome": "structured_response",
+    "provider_failure": null,
+    "usage": {
+      "completion_tokens": 696,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 543,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 4547,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 3444,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 5243
+    }
+  },
+  "review_attempts": 1,
+  "stage": "review1",
+  "translation_attempts": 1
+}

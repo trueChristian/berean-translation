@@ -1,0 +1,21 @@
+{
+  "findings": [
+    {
+      "location": "Paragraph beginning «La oss følge eksempelet hans»",
+      "severity": "minor",
+      "source_quote": "Moses’ aren’t made overnight.",
+      "suggested_fix": "Moses blir ikke til over natten.",
+      "translation_quote": "Moses-er blir ikke til over natten."
+    },
+    {
+      "location": "Final long paragraph, sentence beginning «Husk»",
+      "severity": "minor",
+      "source_quote": "Remember, Joshua didn’t start with that either.",
+      "suggested_fix": "Husk at Josva heller ikke begynte slik.",
+      "translation_quote": "Husk at Josva begynte ikke slik heller."
+    }
+  ],
+  "outcome": "quality_pass",
+  "reason": null,
+  "stage": "review1"
+}

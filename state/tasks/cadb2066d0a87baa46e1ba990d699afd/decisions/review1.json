@@ -1,0 +1,28 @@
+{
+  "findings": [
+    {
+      "location": "HTML, paragraph beginning “Ik hoop dat je deze prachtige parallel…”",
+      "severity": "major",
+      "source_quote": "“Son, press in to me a little while longer.”",
+      "suggested_fix": "‘Zoon, blijf nog wat langer dicht bij Mij.’",
+      "translation_quote": "‘Zoon, kom nog wat dichter bij Mij.’"
+    },
+    {
+      "location": "HTML, paragraph beginning “Misschien was een andere reden waarom Jozua…”",
+      "severity": "major",
+      "source_quote": "“the responsibility of all these people would lie squarely upon his shoulders, as it now rested on Moses’.”",
+      "suggested_fix": "“…zou de verantwoordelijkheid voor al deze mensen volledig op zijn schouders rusten, zoals die nu op die van Mozes rustte.”",
+      "translation_quote": "“…zou de verantwoordelijkheid voor al deze mensen volledig op zijn schouders rusten, zoals die nu op die van Mozes rustte.”"
+    },
+    {
+      "location": "HTML, paragraph beginning “We worden niet met een stortvloed…”",
+      "severity": "major",
+      "source_quote": "“They will then creep in and slay us.”",
+      "suggested_fix": "“Daarna sluipen ze binnen en doden ze ons.”",
+      "translation_quote": "“Daarna sluipen ze binnen en doden ze ons.”"
+    }
+  ],
+  "outcome": "quality_rejection",
+  "reason": null,
+  "stage": "review1"
+}

@@ -1,0 +1,21 @@
+{
+  "findings": [
+    {
+      "location": "Deuxième figure, légende",
+      "severity": "minor",
+      "source_quote": "Charity Gospel Tape Ministry",
+      "suggested_fix": "Ministère des cassettes évangéliques de Charity",
+      "translation_quote": "Ministère des<br>cassettes<br>évangéliques caritatives"
+    },
+    {
+      "location": "Paragraphe commençant par « Veuillez vous souvenir »",
+      "severity": "minor",
+      "source_quote": "“A great door and effectual is opened unto us”",
+      "suggested_fix": "« Une grande porte, une porte d’action efficace, s’est ouverte à nous »",
+      "translation_quote": "« Une grande porte, qui donne accès à une activité efficace, s’est ouverte à nous »"
+    }
+  ],
+  "outcome": "complete",
+  "reason": null,
+  "stage": "terminal"
+}

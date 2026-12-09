@@ -1,0 +1,38 @@
+{
+  "provenance": {
+    "model": "gpt-6-luna",
+    "request_id": "1ccd606f-6a22-4452-89cf-d68b57f2632c",
+    "response_id": "chatcmpl-EtEnf4vt6O5L0LNtoRCg9gvaJ1te3",
+    "usage": {
+      "completion_tokens": 933,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 820,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 9240,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 8137,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 10173
+    }
+  },
+  "received_at": "2026-12-09T17:11:22+00:00",
+  "result": {
+    "findings": [
+      {
+        "location": "Абзац под заголовком «Как вы видите себя?»",
+        "severity": "minor",
+        "source_quote": "“our nothingness and His all-ness”",
+        "suggested_fix": "«о нашем ничтожестве и о том, что Бог есть всё»",
+        "translation_quote": "«нашем ничтожестве и Его всемогуществе»"
+      }
+    ],
+    "findings_complete": true,
+    "passed": true,
+    "score": 98
+  }
+}

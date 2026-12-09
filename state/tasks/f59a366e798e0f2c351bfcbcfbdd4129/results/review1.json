@@ -1,0 +1,45 @@
+{
+  "provenance": {
+    "model": "gpt-6-luna",
+    "request_id": "90f76235-389d-4aa6-a52b-1d49369baeb3",
+    "response_id": "chatcmpl-EtEo6q4qtmcAWgqLecHPXGChwxNbN",
+    "usage": {
+      "completion_tokens": 850,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 614,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 3975,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 2872,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 4825
+    }
+  },
+  "received_at": "2026-12-09T17:12:00+00:00",
+  "result": {
+    "findings": [
+      {
+        "location": "标题：章节名称《The God-Blinded Soul》",
+        "severity": "minor",
+        "source_quote": "“The God-Blinded Soul”",
+        "suggested_fix": "可改为《被上帝蒙蔽的灵魂》，避免添加原文没有的“光”。",
+        "translation_quote": "《被上帝之光照瞎的灵魂》"
+      },
+      {
+        "location": "第4段，引文中“Blessed ill health...”",
+        "severity": "minor",
+        "source_quote": "“Blessed ill health that flings me upon the mighty virtue and healing that comes from Jesus”",
+        "suggested_fix": "将“大能恩典与医治”改为“大能和医治”，如：“使我投向从耶稣——伟大的医生——而来的大能和医治”。",
+        "translation_quote": "“有福的病痛，使我投向从耶稣——伟大的医生——而来的大能恩典与医治。”"
+      }
+    ],
+    "findings_complete": true,
+    "passed": true,
+    "score": 96
+  }
+}

@@ -5,7 +5,6 @@
   "autonomous_recovery": false,
   "base_html_sha256": null,
   "base_metadata_sha256": null,
-  "batch": "1624efc49e5a48839d43afc0314557ff",
   "campaign": "auto-6c199f742d26f47b500f94acd7b080da12ed2c765b6e472b6bea7fe78257e063",
   "created_at": "2026-12-04T10:59:00+00:00",
   "events": [
@@ -28,10 +27,38 @@
         },
         "total_tokens": 6897
       }
+    },
+    {
+      "model": "gpt-6-luna",
+      "stage": "review1",
+      "usage": {
+        "completion_tokens": 1089,
+        "completion_tokens_details": {
+          "accepted_prediction_tokens": 0,
+          "audio_tokens": 0,
+          "reasoning_tokens": 959,
+          "rejected_prediction_tokens": 0
+        },
+        "prompt_tokens": 7251,
+        "prompt_tokens_details": {
+          "audio_tokens": 0,
+          "cache_write_tokens": 6148,
+          "cached_tokens": 1100
+        },
+        "total_tokens": 8340
+      }
     }
   ],
   "failure_kind": "structured_response",
-  "findings": [],
+  "findings": [
+    {
+      "location": "HTML, paragraph beginning « Oui, ce seront des enfants abandonnés »",
+      "severity": "major",
+      "source_quote": "They have some pretty serious needs. Very immoral. They have no parents.",
+      "suggested_fix": "Ils ont des besoins très graves. Ils sont très immoraux. Ils n’ont pas de parents.",
+      "translation_quote": "Ils ont des besoins très graves. Ils vivent dans une grande immoralité. Ils n’ont pas de parents."
+    }
+  ],
   "id": "cf5dea9769fb91157cd1266055d1131a",
   "issue_id": "c2131dad-e542-435d-b25f-41b6106cc717",
   "language": "fra",
@@ -120,11 +147,13 @@
     }
   },
   "protected": false,
+  "quality_score": 93,
   "rejection_reason": "Audit the full candidate against the authoritative English and substantiate each finding",
   "review_attempts": 1,
   "review_model": "gpt-6-luna",
+  "review_model_actual": "gpt-6-luna",
   "source_snapshot": "state/sources/edc0ea2cfe5ff631863f2514ef92ac1312edb566662fba29c4cc0880f4c267e9.json",
-  "stage": "review1",
+  "stage": "correct",
   "stage_budget": {
     "initial_stage": "translate",
     "max_candidate_bytes": 120000,
@@ -138,7 +167,7 @@
     "total_reserved_usd": 0.089085,
     "version": 1
   },
-  "status": "in_batch",
+  "status": "queued",
   "translation_attempts": 1,
   "translation_key": "f6c013edb72926d2a660415f4f42f48215f6c8b068aa0bf66e6d4f2a01e508f6",
   "translation_model_actual": "gpt-6-luna"

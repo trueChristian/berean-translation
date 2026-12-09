@@ -1,0 +1,14 @@
+{
+  "findings": [
+    {
+      "location": "HTML, parágrafo iniciado por “Queridos, estas são...”",
+      "severity": "minor",
+      "source_quote": "“these are actual words pled with me.”",
+      "suggested_fix": "“estas são palavras reais de pessoas que me suplicaram”",
+      "translation_quote": "“estas são palavras que realmente me suplicaram”"
+    }
+  ],
+  "outcome": "complete",
+  "reason": null,
+  "stage": "terminal"
+}

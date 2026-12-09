@@ -1,0 +1,21 @@
+{
+  "findings": [
+    {
+      "location": "Paragraphe 3, citation sur la foi",
+      "severity": "major",
+      "source_quote": "“And this God-dependence only begins when self-dependence ends. And self-dependence only comes to its end…”",
+      "suggested_fix": "« Et cette dépendance envers Dieu ne commence que lorsque la dépendance envers soi-même prend fin. Pour certains d’entre nous, cette dépendance envers soi-même ne prend fin que lorsque… »",
+      "translation_quote": "« Et cette dépendance envers Dieu ne commence que lorsque la confiance en soi prend fin. Pour certains d’entre nous, la confiance en soi ne prend fin que lorsque… »"
+    },
+    {
+      "location": "Paragraphe 4, citation sur l’effondrement de la confiance en soi",
+      "severity": "minor",
+      "source_quote": "“Blessed collapse of all self-confidence”",
+      "suggested_fix": "« Béni soit l’effondrement de toute confiance en moi »",
+      "translation_quote": "« Bénéfique soit l’effondrement de toute confiance en moi »"
+    }
+  ],
+  "outcome": "quality_rejection",
+  "reason": null,
+  "stage": "review1"
+}

@@ -1,0 +1,14 @@
+{
+  "findings": [
+    {
+      "location": "HTML, final paragraph (Scripture quotation)",
+      "severity": "minor",
+      "source_quote": "There is a way that seemeth right unto a man, but the end thereof are the ways of death.",
+      "suggested_fix": "<strong>‘Er is een weg die iemand juist lijkt, maar het einde ervan voert naar de dood.’</strong>",
+      "translation_quote": "<strong>‘Soms lijkt een weg iemand recht, maar het einde ervan voert naar de dood.’</strong>"
+    }
+  ],
+  "outcome": "complete",
+  "reason": null,
+  "stage": "terminal"
+}

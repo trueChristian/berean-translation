@@ -1,0 +1,32 @@
+{
+  "received_at": "2026-12-09T17:11:35+00:00",
+  "response": {
+    "content": "{\"findings\":[{\"location\":\"پہلی فہرست، تیسرا نکتہ\",\"severity\":\"minor\",\"source_quote\":\"Share Jesus with her in the warmth of your smile and the openness of your heart.\",\"suggested_fix\":\"اپنی مسکراہٹ کی گرم جوشی اور دل کے کھلے پن سے اُس کے ساتھ یسوع کے بارے میں بات کریں۔\",\"translation_quote\":\"اپنی مسکراہٹ کی گرم جوشی اور دل کے کھلے پن سے اُس کے ساتھ یسوع کو بانٹیں۔\"},{\"location\":\"پہلی فہرست، چھٹا نکتہ\",\"severity\":\"minor\",\"source_quote\":\"The lost will be convicted and pointed to the cross.\",\"suggested_fix\":\"گمراہ لوگوں کو اپنے گناہ کا احساس ہوگا اور انہیں صلیب کی طرف رہنمائی ملے گی۔\",\"translation_quote\":\"گمراہ لوگ قائل ہوں گے اور صلیب کی طرف رہنمائی پائیں گے۔\"}],\"findings_complete\":true,\"passed\":true,\"score\":97}",
+    "content_bytes": 981,
+    "content_evidence_truncated": false,
+    "content_sha256": "453bfd17e5b78eaa56a459e2ba3e437c721e9e721d2b31d7a3082da83330c89c",
+    "finish_reason": "stop",
+    "model": "gpt-6-luna",
+    "outcome": "structured_response",
+    "provider_failure": null,
+    "usage": {
+      "completion_tokens": 605,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 379,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 4886,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 3783,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 5491
+    }
+  },
+  "review_attempts": 1,
+  "stage": "review1",
+  "translation_attempts": 1
+}

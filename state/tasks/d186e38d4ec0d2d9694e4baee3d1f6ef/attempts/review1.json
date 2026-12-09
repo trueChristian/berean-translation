@@ -1,0 +1,32 @@
+{
+  "received_at": "2026-12-09T17:11:34+00:00",
+  "response": {
+    "content": "{\"findings\":[{\"location\":\"Цитата, Римлянам 10:1\",\"severity\":\"minor\",\"source_quote\":\"“Brethren, my heart’s desire and prayer to God for the Konkombas is, that they might be saved.”\",\"suggested_fix\":\"«Братья, желание моего сердца и молитва к Богу о конкомба — чтобы они спаслись».\",\"translation_quote\":\"«Братья, желание моего сердца и молитва к Богу о конкомба таковы: чтобы они спаслись».\"}],\"findings_complete\":true,\"passed\":true,\"score\":98}",
+    "content_bytes": 597,
+    "content_evidence_truncated": false,
+    "content_sha256": "611fa23b67c05a54d5a9fdc2af786ebfe31a3f7c6dcc11cbc497d2a2d523f07e",
+    "finish_reason": "stop",
+    "model": "gpt-6-luna",
+    "outcome": "structured_response",
+    "provider_failure": null,
+    "usage": {
+      "completion_tokens": 984,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 837,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 9158,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 8055,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 10142
+    }
+  },
+  "review_attempts": 1,
+  "stage": "review1",
+  "translation_attempts": 1
+}

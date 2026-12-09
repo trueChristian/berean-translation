@@ -1,0 +1,14 @@
+{
+  "findings": [
+    {
+      "location": "Article, paragraph beginning “Yet if you are ignored”",
+      "severity": "major",
+      "source_quote": "“your good spoken evil of”",
+      "suggested_fix": "Vervang dit gedeelte door “als er kwaad wordt gesproken over jouw goede daden” om weer te geven dat anderen kwaadspreken over het goede dat jij doet.",
+      "translation_quote": "“als er kwaad wordt gesproken over wat jij goed noemt”"
+    }
+  ],
+  "outcome": "quality_rejection",
+  "reason": null,
+  "stage": "review1"
+}

@@ -1,0 +1,45 @@
+{
+  "provenance": {
+    "model": "gpt-6-luna",
+    "request_id": "942a9264-03a8-4014-92cf-984db3449691",
+    "response_id": "chatcmpl-EtEnglWAN6GNKXvDHT1lbzdK7Mo6t",
+    "usage": {
+      "completion_tokens": 662,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 464,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 3228,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 2125,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 3890
+    }
+  },
+  "received_at": "2026-12-09T17:11:54+00:00",
+  "result": {
+    "findings": [
+      {
+        "location": "Paragraph 7",
+        "severity": "major",
+        "source_quote": "Mose dismissed the meeting for any who wanted to leave.",
+        "suggested_fix": "Mose het die byeenkoms verdaag vir dié wat wou vertrek.",
+        "translation_quote": "Mose het die byeenkoms afgesluit vir enigiemand wat wou vertrek."
+      },
+      {
+        "location": "Paragraph 8",
+        "severity": "major",
+        "source_quote": "Souls who needed to be saved began to break under the convicting power of the assembly.",
+        "suggested_fix": "Siele wat gered moes word, het onder die oortuigende krag van die byeenkoms begin breek.",
+        "translation_quote": "Siele wat gered moes word, het onder die oortuigende krag van die byeenkoms begin verbrokkel."
+      }
+    ],
+    "findings_complete": true,
+    "passed": false,
+    "score": 92
+  }
+}

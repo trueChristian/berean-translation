@@ -1,0 +1,32 @@
+{
+  "received_at": "2026-12-09T17:12:04+00:00",
+  "response": {
+    "content": "{\"findings\":[{\"location\":\"Poem, third stanza, second line\",\"severity\":\"minor\",\"source_quote\":\"To turn the hearts of the Fathers.\",\"suggested_fix\":\"pour ramener les cœurs des pères.\",\"translation_quote\":\"pour ramener le cœur des pères.\"}],\"findings_complete\":true,\"passed\":true,\"score\":98}",
+    "content_bytes": 292,
+    "content_evidence_truncated": false,
+    "content_sha256": "0a8967bbaf2244eff8d93956c984e44cd3ae0379ec442dac3a819a0d27465f86",
+    "finish_reason": "stop",
+    "model": "gpt-6-luna",
+    "outcome": "structured_response",
+    "provider_failure": null,
+    "usage": {
+      "completion_tokens": 410,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 324,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 1665,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 562,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 2075
+    }
+  },
+  "review_attempts": 1,
+  "stage": "review1",
+  "translation_attempts": 1
+}

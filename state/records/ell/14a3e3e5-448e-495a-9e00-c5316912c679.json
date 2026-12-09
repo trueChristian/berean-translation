@@ -7,9 +7,32 @@
       "event": "automatic_requested",
       "previous_task": null,
       "task": "b5c4fbf304d9feaf28833fab162c2069"
+    },
+    {
+      "at": "2026-12-09T17:11:18+00:00",
+      "event": "complete",
+      "reason": null,
+      "task": "b5c4fbf304d9feaf28833fab162c2069"
     }
   ],
   "language": "ell",
   "latest_task": "b5c4fbf304d9feaf28833fab162c2069",
-  "published": null
+  "published": {
+    "html_path": "content/ell/articles/14a3e3e5-448e-495a-9e00-c5316912c679.html",
+    "html_sha256": "18a2c7ef3ad65e232ca4480fc6add7de111963b745e9a479d5210a130dc87340",
+    "human_review": null,
+    "human_reviewed": false,
+    "issue_id": "c2131dad-e542-435d-b25f-41b6106cc717",
+    "metadata_path": "content/ell/articles/14a3e3e5-448e-495a-9e00-c5316912c679.json",
+    "metadata_sha256": "4d917ba8926cf3be3e6c238528a49c013b6f266fe614dd92e402ac76b78c9db5",
+    "model": "gpt-6-luna",
+    "notice_html": "<aside class=\"translation-notice\" data-translation-notice=\"ai\" lang=\"el\" dir=\"ltr\" role=\"note\">\n  <p>Το άρθρο αυτό μεταφράστηκε με τεχνητή νοημοσύνη της OpenAI (μοντέλο: gpt-6-luna) και δεν έχει ακόμη ελεγχθεί από άνθρωπο. Το αγγλικό πρωτότυπο αποτελεί την αυθεντική έκδοση αναφοράς. Σε περίπτωση αμφιβολίας για το νόημα, συμβουλευτείτε το αγγλικό πρωτότυπο. <a href=\"/en/articles/14a3e3e5-448e-495a-9e00-c5316912c679/\" data-source-article-id=\"14a3e3e5-448e-495a-9e00-c5316912c679\" hreflang=\"en\">Αγγλικό πρωτότυπο</a></p>\n</aside>",
+    "published_at": "2026-12-09T17:11:18+00:00",
+    "quality_score": 98,
+    "review_model": "gpt-6-luna",
+    "source_revision": "ccefc5a5c3d79409cc78319f94b5490718d30670",
+    "source_snapshot": "state/sources/8197d6c99f0c7e7867a8185b3637b0ec0ea7aabc9ec6540b462cdc42bc6c4407.json",
+    "task": "b5c4fbf304d9feaf28833fab162c2069",
+    "translation_key": "d34fd5148ea30913663a6f7e9726d942cbd54a0862a66f3a6851d18ee4d6a673"
+  }
 }

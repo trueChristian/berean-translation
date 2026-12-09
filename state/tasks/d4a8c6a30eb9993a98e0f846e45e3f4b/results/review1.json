@@ -1,0 +1,45 @@
+{
+  "provenance": {
+    "model": "gpt-6-luna",
+    "request_id": "3c66625e-fe28-4133-8d6f-045a73f8485b",
+    "response_id": "chatcmpl-EtEnynxxFTE4XacKAIZ44lTFQbmdp",
+    "usage": {
+      "completion_tokens": 950,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 711,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 11738,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 10635,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 12688
+    }
+  },
+  "received_at": "2026-12-09T17:11:36+00:00",
+  "result": {
+    "findings": [
+      {
+        "location": "Article, paragraph beginning «Når vi skiller oss fra verdens onde påvirkninger»",
+        "severity": "minor",
+        "source_quote": "The true Christian will hate the undress of American society.",
+        "suggested_fix": "Den sanne kristne vil hate den uanstendige påkledningen i det amerikanske samfunnet.",
+        "translation_quote": "Den sanne kristne vil hate den amerikanske samfunnets avkledning."
+      },
+      {
+        "location": "Poem, paragraph beginning «Så ba hun om behagelige og smarte teologer»",
+        "severity": "minor",
+        "source_quote": "So she called for pleasing and smart divines, / Deemed gifted and great and learned;",
+        "suggested_fix": "Så ba hun om behagelige og smarte forkynnere, / Ansett som begavede, store og lærde;",
+        "translation_quote": "Så ba hun om behagelige og smarte teologer, / Ansett som begavede, store og lærde;"
+      }
+    ],
+    "findings_complete": true,
+    "passed": true,
+    "score": 96
+  }
+}

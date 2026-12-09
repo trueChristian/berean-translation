@@ -1,0 +1,32 @@
+{
+  "received_at": "2026-12-09T17:11:58+00:00",
+  "response": {
+    "content": "{\"findings\":[{\"location\":\"시 3행\",\"severity\":\"minor\",\"source_quote\":\"We cannot call it less than godless sin\",\"suggested_fix\":\"이를 불경건한 죄라고밖에 할 수 없습니다\",\"translation_quote\":\"이를 경건하지 못한 죄보다 가벼운 것이라 할 수 없습니다\"}],\"findings_complete\":true,\"passed\":true,\"score\":97}",
+    "content_bytes": 339,
+    "content_evidence_truncated": false,
+    "content_sha256": "a68552ec76191eacd248cb4a53f6056195b3698117982bbe217ab72389432f53",
+    "finish_reason": "stop",
+    "model": "gpt-6-luna",
+    "outcome": "structured_response",
+    "provider_failure": null,
+    "usage": {
+      "completion_tokens": 745,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 642,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 2270,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 1167,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 3015
+    }
+  },
+  "review_attempts": 1,
+  "stage": "review1",
+  "translation_attempts": 1
+}

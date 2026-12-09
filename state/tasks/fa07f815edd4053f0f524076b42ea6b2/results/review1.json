@@ -1,0 +1,45 @@
+{
+  "provenance": {
+    "model": "gpt-6-luna",
+    "request_id": "95fe7284-ac92-4f46-98c9-bdf1035493bb",
+    "response_id": "chatcmpl-EtEnh2CdcSNrk6jQBSeu2CzwqypZf",
+    "usage": {
+      "completion_tokens": 316,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 0,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 12040,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 0,
+        "cached_tokens": 0
+      },
+      "total_tokens": 12356
+    }
+  },
+  "received_at": "2026-12-09T17:12:03+00:00",
+  "result": {
+    "findings": [
+      {
+        "location": "Die ware geloof, aangehaalde brief",
+        "severity": "major",
+        "source_quote": "“when you shall attain your years, pray the Lord that he will show you what is good and what is evil, what is lies and what is truth”",
+        "suggested_fix": "“Lees die Skrif, en bid die Here, wanneer jy volwasse is, om jou te wys wat goed en wat kwaad is, wat leuens en wat waarheid is”",
+        "translation_quote": "“Lees die Skrif, en bid die Here, wanneer jy volwasse word, dat Hy jou sal wys wat goed en wat kwaad is, wat leuens en wat waarheid is”"
+      },
+      {
+        "location": "Ons haat die sonde en die wêreld, aangehaalde brief",
+        "severity": "major",
+        "source_quote": "“When you see pomp, boasting, dancing, lying, cheating, swearing, fighting and other wickedness”",
+        "suggested_fix": "“Wanneer jy pronk, gespog, gedans, gelieg, bedrieg, gevloek, baklei en ander goddeloosheid sien” → “Wanneer jy pronk, spog, dans, lieg, bedrieg, vloek, baklei en ander goddeloosheid sien”",
+        "translation_quote": "“Wanneer jy pronk, gespog, gedans, gelieg, bedrieg, gevloek, baklei en ander goddeloosheid sien”"
+      }
+    ],
+    "findings_complete": true,
+    "passed": false,
+    "score": 93
+  }
+}

@@ -1,0 +1,32 @@
+{
+  "received_at": "2026-12-09T17:11:47+00:00",
+  "response": {
+    "content": "{\"findings\":[{\"location\":\"Title and final attribution\",\"severity\":\"minor\",\"source_quote\":\"“The Prayer of St. Francis”; “Francis of Assisi”\",\"suggested_fix\":\"Use the conventional Kiswahili form of the name: “Sala ya Mtakatifu Fransisko” in the title and “Fransisko wa Assisi” in the attribution.\",\"translation_quote\":\"“Sala ya Mtakatifu Francis”; “Francis wa Assisi”\"}],\"findings_complete\":true,\"passed\":true,\"score\":98}",
+    "content_bytes": 443,
+    "content_evidence_truncated": false,
+    "content_sha256": "cb12a89cb51e35fdbc9bcabe567634ea9dfd06098f88c84b6bf4c48fcc11e40b",
+    "finish_reason": "stop",
+    "model": "gpt-6-luna",
+    "outcome": "structured_response",
+    "provider_failure": null,
+    "usage": {
+      "completion_tokens": 660,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 532,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 1725,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 622,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 2385
+    }
+  },
+  "review_attempts": 1,
+  "stage": "review1",
+  "translation_attempts": 1
+}

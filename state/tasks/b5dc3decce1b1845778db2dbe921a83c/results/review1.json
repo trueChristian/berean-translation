@@ -1,0 +1,38 @@
+{
+  "provenance": {
+    "model": "gpt-6-luna",
+    "request_id": "d302204c-5822-4d58-9da2-55874194f07c",
+    "response_id": "chatcmpl-EtEnfq7Pb2M8OW7lGcOSLbKza8TKt",
+    "usage": {
+      "completion_tokens": 994,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 886,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 12032,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 10929,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 13026
+    }
+  },
+  "received_at": "2026-12-09T17:11:18+00:00",
+  "result": {
+    "findings": [
+      {
+        "location": "Section 4, paragraph beginning «Vil du ikke fortelle dem at det er verdens gleder»",
+        "severity": "minor",
+        "source_quote": "what excellence in piety",
+        "suggested_fix": "«hvilken fortreffelighet som finnes i fromhet»",
+        "translation_quote": "hvilken storhet som finnes i fromhet"
+      }
+    ],
+    "findings_complete": true,
+    "passed": true,
+    "score": 98
+  }
+}

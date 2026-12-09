@@ -1,0 +1,32 @@
+{
+  "received_at": "2026-12-09T17:11:43+00:00",
+  "response": {
+    "content": "{\"findings\":[{\"location\":\"অনুচ্ছেদ ৯\",\"severity\":\"minor\",\"source_quote\":\"And, by all means, die.\",\"suggested_fix\":\"এবং অবশ্যই মৃত্যুবরণ করুন।\",\"translation_quote\":\"এবং যেকোনো মূল্যে, মৃত্যুবরণ করুন।\"}],\"findings_complete\":true,\"passed\":true,\"score\":99}",
+    "content_bytes": 374,
+    "content_evidence_truncated": false,
+    "content_sha256": "3e6b42a33cda42d093b821ed070472f921bc842738f402225c905ba4b653b5a3",
+    "finish_reason": "stop",
+    "model": "gpt-6-luna",
+    "outcome": "structured_response",
+    "provider_failure": null,
+    "usage": {
+      "completion_tokens": 473,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 382,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 2957,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 1854,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 3430
+    }
+  },
+  "review_attempts": 1,
+  "stage": "review1",
+  "translation_attempts": 1
+}

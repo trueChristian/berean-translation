@@ -1,0 +1,38 @@
+{
+  "provenance": {
+    "model": "gpt-6-luna",
+    "request_id": "22911b56-eafe-484f-be28-c635952b1ab0",
+    "response_id": "chatcmpl-EtEngp9M58DEcL21iiAHmIq8IxMv0",
+    "usage": {
+      "completion_tokens": 629,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 512,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 10377,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 9274,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 11006
+    }
+  },
+  "received_at": "2026-12-09T17:11:45+00:00",
+  "result": {
+    "findings": [
+      {
+        "location": "Absatz beginnend „Josua wusste auch, wie weitläufig …“",
+        "severity": "major",
+        "source_quote": "There were thousands and thousands of acres and enemies yet to be conquered.",
+        "suggested_fix": "Noch Tausende und Abertausende Morgen Land und Feinde mussten erobert werden.",
+        "translation_quote": "Noch Tausende und Abertausende Morgenland und Feinde mussten erobert werden."
+      }
+    ],
+    "findings_complete": true,
+    "passed": false,
+    "score": 93
+  }
+}

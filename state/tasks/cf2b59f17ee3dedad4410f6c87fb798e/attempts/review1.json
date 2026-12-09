@@ -1,0 +1,32 @@
+{
+  "received_at": "2026-12-09T17:11:31+00:00",
+  "response": {
+    "content": "{\"findings\":[{\"location\":\"HTML, paragraph 2\",\"severity\":\"minor\",\"source_quote\":\"It was a joy to see 540 youth sitting in their seats on Monday morning\",\"suggested_fix\":\"È stata una gioia vedere 540 giovani seduti ai loro posti lunedì mattina\",\"translation_quote\":\"È stato una gioia vedere 540 giovani seduti ai loro posti lunedì mattina\"},{\"location\":\"HTML, paragraph 4\",\"severity\":\"minor\",\"source_quote\":\"we were sensing the need for a real breaking among us\",\"suggested_fix\":\"sentivamo che tra noi c’era bisogno di una profonda contrizione\",\"translation_quote\":\"sentivamo che tra noi c’era bisogno di una vera opera di rottura\"}],\"findings_complete\":true,\"passed\":true,\"score\":97}",
+    "content_bytes": 690,
+    "content_evidence_truncated": false,
+    "content_sha256": "c55f00160283b9ccd0e3e75b4afa04f8e71f28528158580ef62da1a19619cb81",
+    "finish_reason": "stop",
+    "model": "gpt-6-luna",
+    "outcome": "structured_response",
+    "provider_failure": null,
+    "usage": {
+      "completion_tokens": 941,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 755,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 3211,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 2108,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 4152
+    }
+  },
+  "review_attempts": 1,
+  "stage": "review1",
+  "translation_attempts": 1
+}

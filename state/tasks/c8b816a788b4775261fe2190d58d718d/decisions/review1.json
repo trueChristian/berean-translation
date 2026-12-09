@@ -1,0 +1,21 @@
+{
+  "findings": [
+    {
+      "location": "Poem, stanza 1, line 3",
+      "severity": "minor",
+      "source_quote": "To seek His approval in all that I am,",
+      "suggested_fix": "לבקש את אישורו בכל אשר אני",
+      "translation_quote": "לבקש את אישורו בכל אשר אהיה,"
+    },
+    {
+      "location": "Poem, stanza 3, line 1",
+      "severity": "minor",
+      "source_quote": "If Christ is my life, I'd be burdened with prayer",
+      "suggested_fix": "אם המשיח הוא חיי, אהיה עמוס בתפילה",
+      "translation_quote": "אם המשיח הוא חיי, אהיה אחוז דאגה ואתפלל"
+    }
+  ],
+  "outcome": "quality_pass",
+  "reason": null,
+  "stage": "review1"
+}

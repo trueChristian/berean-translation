@@ -1,0 +1,38 @@
+{
+  "provenance": {
+    "model": "gpt-6-luna",
+    "request_id": "8dafd93f-f87f-4c70-807e-73f6e4323942",
+    "response_id": "chatcmpl-EtEngnNX90TZjmFPEbVQP1KeRM3bZ",
+    "usage": {
+      "completion_tokens": 611,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 506,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 2263,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 1160,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 2874
+    }
+  },
+  "received_at": "2026-12-09T17:11:32+00:00",
+  "result": {
+    "findings": [
+      {
+        "location": "HTML, paragraph 4, parenthetical after “følelse man har fått gjennom en opplevelse?”",
+        "severity": "minor",
+        "source_quote": "(As in American revivalism.)",
+        "suggested_fix": "(Som i amerikansk vekkelseskristendom.)",
+        "translation_quote": "(Som i amerikansk vekkelsesbevegelse.)"
+      }
+    ],
+    "findings_complete": true,
+    "passed": true,
+    "score": 99
+  }
+}

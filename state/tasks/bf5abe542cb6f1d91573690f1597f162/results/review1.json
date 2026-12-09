@@ -1,0 +1,45 @@
+{
+  "provenance": {
+    "model": "gpt-6-luna",
+    "request_id": "60f6c484-4d69-45f9-af89-402038665a44",
+    "response_id": "chatcmpl-EtEnqgHAgIZwRG7PCQUyNhjKaJxbV",
+    "usage": {
+      "completion_tokens": 920,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 696,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 3966,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 2863,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 4886
+    }
+  },
+  "received_at": "2026-12-09T17:11:23+00:00",
+  "result": {
+    "findings": [
+      {
+        "location": "Absatz 6, Zitat über Selbstabwertung",
+        "severity": "major",
+        "source_quote": "The belittler is chagrined that one as obviously superior as he should not have done better",
+        "suggested_fix": "Wer sich selbst herabsetzt, ist gekränkt, dass er, der doch offensichtlich überlegen ist, nicht besser abgeschnitten hat",
+        "translation_quote": "Wer sich selbst herabsetzt, ist gekränkt, dass jemand, der so offensichtlich überlegen ist wie er, nicht besser abgeschnitten hat"
+      },
+      {
+        "location": "Absatz 7, erste Regel des Kinderklubs",
+        "severity": "major",
+        "source_quote": "Nobody act big, nobody act small, everybody act medium.",
+        "suggested_fix": "Niemand soll sich groß machen, niemand soll sich klein machen, jeder soll sich durchschnittlich verhalten.",
+        "translation_quote": "Niemand soll sich groß machen, niemand soll sich klein machen, jeder soll sich mittelmäßig geben."
+      }
+    ],
+    "findings_complete": true,
+    "passed": false,
+    "score": 91
+  }
+}

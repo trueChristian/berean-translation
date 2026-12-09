@@ -1,0 +1,38 @@
+{
+  "provenance": {
+    "model": "gpt-6-luna",
+    "request_id": "cbff514e-3553-485c-8b6f-b415a5112689",
+    "response_id": "chatcmpl-EtEompQ4Enfh5sWEGnsfI8o05Vwur",
+    "usage": {
+      "completion_tokens": 760,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 664,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 7020,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 5917,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 7780
+    }
+  },
+  "received_at": "2026-12-09T17:12:03+00:00",
+  "result": {
+    "findings": [
+      {
+        "location": "Paragraph 5, quoted phrase",
+        "severity": "major",
+        "source_quote": "“They may, without the word, be won.”",
+        "suggested_fix": "“hulle sonder die woord gewen kan word.”",
+        "translation_quote": "“hulle sonder woorde gewen kan word.”"
+      }
+    ],
+    "findings_complete": true,
+    "passed": false,
+    "score": 93
+  }
+}

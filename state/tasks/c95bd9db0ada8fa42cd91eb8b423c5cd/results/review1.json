@@ -1,0 +1,38 @@
+{
+  "provenance": {
+    "model": "gpt-6-luna",
+    "request_id": "62c5cc70-f999-97e3-b7f2-4cec6e7d62d7",
+    "response_id": "chatcmpl-EtEq4xVP50qpwqMDks4TNzw1VVc77",
+    "usage": {
+      "completion_tokens": 475,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 338,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 2017,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 914,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 2492
+    }
+  },
+  "received_at": "2026-12-09T17:11:28+00:00",
+  "result": {
+    "findings": [
+      {
+        "location": "Siste avsnitt",
+        "severity": "minor",
+        "source_quote": "Of all garments, none is so graceful, none wears so well, and none is so rare, as true humility.",
+        "suggested_fix": "Av alle plagg er ingen så elegant, ingen sitter så godt, og ingen er så sjelden som sann ydmykhet.",
+        "translation_quote": "Av alle plagg er ingen så grasiøse, ingen sitter så godt, og ingen er så sjeldne som sann ydmykhet."
+      }
+    ],
+    "findings_complete": true,
+    "passed": true,
+    "score": 98
+  }
+}

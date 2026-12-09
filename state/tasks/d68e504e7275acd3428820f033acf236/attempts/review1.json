@@ -1,0 +1,32 @@
+{
+  "received_at": "2026-12-09T17:11:37+00:00",
+  "response": {
+    "content": "{\"findings\":[{\"location\":\"HTML, final poem stanza, line 2\",\"severity\":\"major\",\"source_quote\":\"Make straight in the desert, a highway for our God.\",\"suggested_fix\":\"Replace with «Allanad en el desierto una calzada para nuestro Dios.»\",\"translation_quote\":\"Preparad en el desierto un camino para nuestro Dios.\"}],\"findings_complete\":true,\"passed\":false,\"score\":94}",
+    "content_bytes": 364,
+    "content_evidence_truncated": false,
+    "content_sha256": "04c3ab1203029bf4146d4fac0db8a7225fbcf586b15596e03adbe58476752080",
+    "finish_reason": "stop",
+    "model": "gpt-6-luna",
+    "outcome": "structured_response",
+    "provider_failure": null,
+    "usage": {
+      "completion_tokens": 684,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 576,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 1663,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 560,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 2347
+    }
+  },
+  "review_attempts": 1,
+  "stage": "review1",
+  "translation_attempts": 1
+}

@@ -1,0 +1,35 @@
+{
+  "findings": [
+    {
+      "location": "subtitle",
+      "severity": "major",
+      "source_quote": "Seed Sower Award",
+      "suggested_fix": "פרס זורע הזרעים",
+      "translation_quote": "זורע זרעי המלכות"
+    },
+    {
+      "location": "HTML, paragraph beginning “(CA) They are Peruvians...”",
+      "severity": "major",
+      "source_quote": "The children don’t really have fathers, as they leave for work in Lima at about 6:00 in the morning and get home at 11:00 at night.",
+      "suggested_fix": "לילדים למעשה אין אבות נוכחים, כי אבותיהם יוצאים לעבודה בלימה בערך בשש בבוקר וחוזרים הביתה באחת עשרה בלילה.",
+      "translation_quote": "לילדים למעשה אין אבות, כי הם יוצאים לעבודה בלימה בערך בשש בבוקר וחוזרים הביתה באחת עשרה בלילה."
+    },
+    {
+      "location": "HTML, paragraph beginning “Street children have a lot of needs...”",
+      "severity": "major",
+      "source_quote": "and one even used a fork on me one time.",
+      "suggested_fix": "ופעם אחד מהם אפילו תקף אותי במזלג.",
+      "translation_quote": "ופעם אחד מהם השתמש בי במזלג."
+    },
+    {
+      "location": "HTML, Hosea quotation block",
+      "severity": "major",
+      "source_quote": "Hosea 14:3",
+      "suggested_fix": "הושע י״ד:ג׳",
+      "translation_quote": "הושע י״ד:ד׳"
+    }
+  ],
+  "outcome": "quality_rejection",
+  "reason": null,
+  "stage": "review1"
+}

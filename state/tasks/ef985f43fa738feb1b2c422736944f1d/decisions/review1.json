@@ -1,0 +1,21 @@
+{
+  "findings": [
+    {
+      "location": "Начальная цитата, строки 3–4",
+      "severity": "major",
+      "source_quote": "“But, let it be the hidden man of the heart / Even the ornament of a meek and quiet spirit”",
+      "suggested_fix": "но сокровенный человек сердца — украшение кроткого и тихого духа,",
+      "translation_quote": "«но сокровенный человек сердца, / нетленный, в кротком и молчаливом духе,»"
+    },
+    {
+      "location": "Абзац о детском стишке",
+      "severity": "minor",
+      "source_quote": "“I would rather see a sermon, than hear one any day”",
+      "suggested_fix": "«Я предпочёл бы увидеть проповедь, а не слушать её»",
+      "translation_quote": "«Лучше один раз увидеть проповедь, чем каждый день её слушать»"
+    }
+  ],
+  "outcome": "quality_rejection",
+  "reason": null,
+  "stage": "review1"
+}

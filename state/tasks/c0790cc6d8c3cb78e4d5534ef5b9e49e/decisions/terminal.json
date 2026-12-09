@@ -1,0 +1,14 @@
+{
+  "findings": [
+    {
+      "location": "HTML, paragraph 3",
+      "severity": "minor",
+      "source_quote": "“when I was working in the ghetto of Chicago”",
+      "suggested_fix": "Remplacer « dans les quartiers défavorisés de Chicago » par « dans le ghetto de Chicago » pour conserver la précision et la formulation du texte source.",
+      "translation_quote": "« lorsque je travaillais dans les quartiers défavorisés de Chicago »"
+    }
+  ],
+  "outcome": "complete",
+  "reason": null,
+  "stage": "terminal"
+}

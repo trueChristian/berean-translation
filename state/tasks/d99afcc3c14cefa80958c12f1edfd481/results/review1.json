@@ -1,0 +1,45 @@
+{
+  "provenance": {
+    "model": "gpt-6-luna",
+    "request_id": "877048be-ebff-4c64-a6e2-37a5d7c96e7f",
+    "response_id": "chatcmpl-EtEoNNSlnCIkNlyS9seRZy8yi2TmO",
+    "usage": {
+      "completion_tokens": 872,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 718,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 5103,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 4000,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 5975
+    }
+  },
+  "received_at": "2026-12-09T17:11:40+00:00",
+  "result": {
+    "findings": [
+      {
+        "location": "Introductory letter, final sentence of the third paragraph",
+        "severity": "minor",
+        "source_quote": "Happy teaching.",
+        "suggested_fix": "בהצלחה בהוראה.",
+        "translation_quote": "הוראה מוצלחת."
+      },
+      {
+        "location": "Introductory letter, final paragraph",
+        "severity": "minor",
+        "source_quote": "as you seek to fulfill your calling with your children",
+        "suggested_fix": "בשעה שאתם מבקשים למלא את ייעודכם כלפי ילדיכם",
+        "translation_quote": "בשעה שאתם מבקשים למלא את ייעודכם עם ילדיכם"
+      }
+    ],
+    "findings_complete": true,
+    "passed": true,
+    "score": 97
+  }
+}

@@ -1,0 +1,45 @@
+{
+  "provenance": {
+    "model": "gpt-6-luna",
+    "request_id": "ba454547-c3a1-40f9-b52d-0afed8b691c2",
+    "response_id": "chatcmpl-EtEnfgoUs74FiMBjwnuMcak3DuoXg",
+    "usage": {
+      "completion_tokens": 694,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 498,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 4097,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 2994,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 4791
+    }
+  },
+  "received_at": "2026-12-09T17:11:25+00:00",
+  "result": {
+    "findings": [
+      {
+        "location": "Paragraph 8",
+        "severity": "major",
+        "source_quote": "he is stirred from desire to desperation",
+        "suggested_fix": "הוא מתעורר מתשוקה לתחושת דחיפות עזה",
+        "translation_quote": "הוא מתעורר מתשוקה לייאוש עז"
+      },
+      {
+        "location": "Paragraph 8",
+        "severity": "major",
+        "source_quote": "The longing for revival is now recognized as a longing for God Himself, in the person of Jesus Christ",
+        "suggested_fix": "הכמיהה לתחייה מוכרת כעת ככמיהה לאלוהים עצמו, בדמותו של ישוע המשיח",
+        "translation_quote": "הכמיהה לתחייה מוכרת כעת ככמיהה לאלוהים עצמו, בדמותו של ישוע המשיח"
+      }
+    ],
+    "findings_complete": true,
+    "passed": false,
+    "score": 90
+  }
+}

@@ -1,0 +1,14 @@
+{
+  "findings": [
+    {
+      "location": "HTML, third poem paragraph, second line",
+      "severity": "minor",
+      "source_quote": "He went before the face of the Lord",
+      "suggested_fix": "הוא הלך לפני האדון,",
+      "translation_quote": "הוא הלך לפני אדון,"
+    }
+  ],
+  "outcome": "quality_pass",
+  "reason": null,
+  "stage": "review1"
+}

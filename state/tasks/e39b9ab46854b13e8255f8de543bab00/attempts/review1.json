@@ -1,0 +1,32 @@
+{
+  "received_at": "2026-12-09T17:11:47+00:00",
+  "response": {
+    "content": "{\"findings\":[{\"location\":\"Paragraf kedua, kutipan Rasul Paulus\",\"severity\":\"minor\",\"source_quote\":\"“examine yourselves, whether ye be in the faith; prove your own selves.”\",\"suggested_fix\":\"“ujilah dirimu sendiri, apakah kamu berada di dalam iman; buktikanlah keadaan dirimu sendiri.”\",\"translation_quote\":\"“ujilah dirimu sendiri, apakah kamu tetap tegak di dalam iman; selidikilah dirimu sendiri.”\"}],\"findings_complete\":true,\"passed\":true,\"score\":98}",
+    "content_bytes": 464,
+    "content_evidence_truncated": false,
+    "content_sha256": "94f639e9384644f65cb32d4b37326e7c6aa7114d4b5fd2cb067012b300087a1f",
+    "finish_reason": "stop",
+    "model": "gpt-6-luna",
+    "outcome": "structured_response",
+    "provider_failure": null,
+    "usage": {
+      "completion_tokens": 878,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 746,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 12093,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 10990,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 12971
+    }
+  },
+  "review_attempts": 1,
+  "stage": "review1",
+  "translation_attempts": 1
+}

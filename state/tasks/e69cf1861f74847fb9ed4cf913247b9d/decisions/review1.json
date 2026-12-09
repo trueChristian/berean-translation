@@ -1,0 +1,28 @@
+{
+  "findings": [
+    {
+      "location": "Paragraf 6, kutipan tentang Abraham",
+      "severity": "major",
+      "source_quote": "When the improbable had become the impossible, then Abraham’s faith was made perfect",
+      "suggested_fix": "Ketika yang kecil kemungkinannya menjadi mustahil, iman Abraham pun disempurnakan",
+      "translation_quote": "Ketika yang mustahil dipercaya telah menjadi sesuatu yang mustahil terjadi, iman Abraham pun disempurnakan"
+    },
+    {
+      "location": "Paragraf 7, kutipan yang merujuk Yesaya 52:8",
+      "severity": "major",
+      "source_quote": "“They shall see, eye to eye, when the Lord returneth to Zion” (Isa. 52:8).",
+      "suggested_fix": "“Mereka akan melihat muka dengan muka, ketika TUHAN kembali ke Sion” (Yes. 52:8).",
+      "translation_quote": "“Mereka akan melihat dengan mata kepala sendiri, ketika TUHAN kembali ke Sion” (Yes. 52:8)."
+    },
+    {
+      "location": "Paragraf 8",
+      "severity": "major",
+      "source_quote": "he is stirred from desire to desperation",
+      "suggested_fix": "ia digerakkan dari kerinduan menuju desakan yang mendalam",
+      "translation_quote": "ia digerakkan dari sekadar kerinduan menjadi keputusasaan"
+    }
+  ],
+  "outcome": "quality_rejection",
+  "reason": null,
+  "stage": "review1"
+}

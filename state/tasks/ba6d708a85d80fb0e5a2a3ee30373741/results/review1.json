@@ -1,0 +1,38 @@
+{
+  "provenance": {
+    "model": "gpt-6-luna",
+    "request_id": "e623a1f1-ec32-4d2c-b466-a9f2d7e9b688",
+    "response_id": "chatcmpl-EtEojzMbvt2gTdQ2iOTMFzFdZBRuA",
+    "usage": {
+      "completion_tokens": 631,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 489,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 2327,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 1224,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 2958
+    }
+  },
+  "received_at": "2026-12-09T17:11:20+00:00",
+  "result": {
+    "findings": [
+      {
+        "location": "HTML, fourth paragraph: assurance based on Christ living within",
+        "severity": "major",
+        "source_quote": "“an assurance based upon Christ living within, producing victory over sin?”",
+        "suggested_fix": "Replace «مسیح کے اندر سکونت کرنے» with «مسیح کے ہمارے اندر سکونت کرنے» so the sentence conveys Christ dwelling within the believer.",
+        "translation_quote": "«یہ یقین مسیح کے اندر سکونت کرنے اور اس کے نتیجے میں گناہ پر فتح پانے پر مبنی ہے؟»"
+      }
+    ],
+    "findings_complete": true,
+    "passed": false,
+    "score": 94
+  }
+}

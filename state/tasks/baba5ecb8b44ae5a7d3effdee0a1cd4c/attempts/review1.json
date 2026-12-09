@@ -1,0 +1,32 @@
+{
+  "received_at": "2026-12-09T17:11:21+00:00",
+  "response": {
+    "content": "{\"findings\":[{\"location\":\"Paragraphe 3, citation sur la foi\",\"severity\":\"major\",\"source_quote\":\"“And this God-dependence only begins when self-dependence ends. And self-dependence only comes to its end…”\",\"suggested_fix\":\"« Et cette dépendance envers Dieu ne commence que lorsque la dépendance envers soi-même prend fin. Pour certains d’entre nous, cette dépendance envers soi-même ne prend fin que lorsque… »\",\"translation_quote\":\"« Et cette dépendance envers Dieu ne commence que lorsque la confiance en soi prend fin. Pour certains d’entre nous, la confiance en soi ne prend fin que lorsque… »\"},{\"location\":\"Paragraphe 4, citation sur l’effondrement de la confiance en soi\",\"severity\":\"minor\",\"source_quote\":\"“Blessed collapse of all self-confidence”\",\"suggested_fix\":\"« Béni soit l’effondrement de toute confiance en moi »\",\"translation_quote\":\"« Bénéfique soit l’effondrement de toute confiance en moi »\"}],\"findings_complete\":true,\"passed\":false,\"score\":94}",
+    "content_bytes": 1005,
+    "content_evidence_truncated": false,
+    "content_sha256": "5d51b82ae2082c0d36216510a4555f7bd7424229944ae01de88fc5d24752adf7",
+    "finish_reason": "stop",
+    "model": "gpt-6-luna",
+    "outcome": "structured_response",
+    "provider_failure": null,
+    "usage": {
+      "completion_tokens": 955,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 707,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 3992,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 2889,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 4947
+    }
+  },
+  "review_attempts": 1,
+  "stage": "review1",
+  "translation_attempts": 1
+}

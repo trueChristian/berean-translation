@@ -5,7 +5,6 @@
   "autonomous_recovery": false,
   "base_html_sha256": null,
   "base_metadata_sha256": null,
-  "batch": "1624efc49e5a48839d43afc0314557ff",
   "campaign": "auto-6c199f742d26f47b500f94acd7b080da12ed2c765b6e472b6bea7fe78257e063",
   "created_at": "2026-12-04T10:59:00+00:00",
   "events": [
@@ -28,10 +27,45 @@
         },
         "total_tokens": 2914
       }
+    },
+    {
+      "model": "gpt-6-luna",
+      "stage": "review1",
+      "usage": {
+        "completion_tokens": 890,
+        "completion_tokens_details": {
+          "accepted_prediction_tokens": 0,
+          "audio_tokens": 0,
+          "reasoning_tokens": 693,
+          "rejected_prediction_tokens": 0
+        },
+        "prompt_tokens": 3200,
+        "prompt_tokens_details": {
+          "audio_tokens": 0,
+          "cache_write_tokens": 2097,
+          "cached_tokens": 1100
+        },
+        "total_tokens": 4090
+      }
     }
   ],
   "failure_kind": "structured_response",
-  "findings": [],
+  "findings": [
+    {
+      "location": "Poem, paragraph 1, line 6",
+      "severity": "major",
+      "source_quote": "They all need His cleansing; they all need His light.",
+      "suggested_fix": "उन सभी को प्रभु द्वारा शुद्ध किए जाने की आवश्यकता है; उन सभी को उनके प्रकाश की आवश्यकता है।",
+      "translation_quote": "उन सभी को उनकी शुद्धि चाहिए; उन सभी को उनका प्रकाश चाहिए।"
+    },
+    {
+      "location": "Poem, paragraph 3, line 5",
+      "severity": "minor",
+      "source_quote": "They all are our neighbors, they all are “somebody.”",
+      "suggested_fix": "वे सभी हमारे पड़ोसी हैं, वे सभी महत्वपूर्ण व्यक्ति हैं।",
+      "translation_quote": "वे सभी हमारे पड़ोसी हैं, वे सभी “कोई-न-कोई” हैं।"
+    }
+  ],
   "id": "d6c54d7c3b711ecb67eb9ff7a82bbbd5",
   "issue_id": "c2a74b77-fa78-5891-9aa5-a22f70c4515d",
   "language": "hin",
@@ -120,11 +154,13 @@
     }
   },
   "protected": false,
+  "quality_score": 93,
   "rejection_reason": "Audit the full candidate against the authoritative English and substantiate each finding",
   "review_attempts": 1,
   "review_model": "gpt-6-luna",
+  "review_model_actual": "gpt-6-luna",
   "source_snapshot": "state/sources/dae84127f5bcc5698b4f7644de656c6c38c8c774eeb4ded1d185977d91e32ec4.json",
-  "stage": "review1",
+  "stage": "correct",
   "stage_budget": {
     "initial_stage": "translate",
     "max_candidate_bytes": 120000,
@@ -138,7 +174,7 @@
     "total_reserved_usd": 0.086559,
     "version": 1
   },
-  "status": "in_batch",
+  "status": "queued",
   "translation_attempts": 1,
   "translation_key": "7f266e5601f5fbf38bad3ce6b4e5863051c72e42822c7a369e05dee57ede5a04",
   "translation_model_actual": "gpt-6-luna"

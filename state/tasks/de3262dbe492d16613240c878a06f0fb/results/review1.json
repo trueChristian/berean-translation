@@ -1,0 +1,38 @@
+{
+  "provenance": {
+    "model": "gpt-6-luna",
+    "request_id": "caa0dcdc-ed4d-44d1-9f5c-17f41cd227c5",
+    "response_id": "chatcmpl-EtEngC1Zu468N0WXfFlHv4zvrm3gv",
+    "usage": {
+      "completion_tokens": 473,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 382,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 2957,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 1854,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 3430
+    }
+  },
+  "received_at": "2026-12-09T17:11:43+00:00",
+  "result": {
+    "findings": [
+      {
+        "location": "অনুচ্ছেদ ৯",
+        "severity": "minor",
+        "source_quote": "And, by all means, die.",
+        "suggested_fix": "এবং অবশ্যই মৃত্যুবরণ করুন।",
+        "translation_quote": "এবং যেকোনো মূল্যে, মৃত্যুবরণ করুন।"
+      }
+    ],
+    "findings_complete": true,
+    "passed": true,
+    "score": 99
+  }
+}

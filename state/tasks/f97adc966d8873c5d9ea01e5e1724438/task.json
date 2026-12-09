@@ -5,7 +5,6 @@
   "autonomous_recovery": false,
   "base_html_sha256": null,
   "base_metadata_sha256": null,
-  "batch": "1624efc49e5a48839d43afc0314557ff",
   "campaign": "auto-6c199f742d26f47b500f94acd7b080da12ed2c765b6e472b6bea7fe78257e063",
   "created_at": "2026-12-04T10:59:00+00:00",
   "events": [
@@ -28,10 +27,52 @@
         },
         "total_tokens": 3445
       }
+    },
+    {
+      "model": "gpt-6-luna",
+      "stage": "review1",
+      "usage": {
+        "completion_tokens": 908,
+        "completion_tokens_details": {
+          "accepted_prediction_tokens": 0,
+          "audio_tokens": 0,
+          "reasoning_tokens": 660,
+          "rejected_prediction_tokens": 0
+        },
+        "prompt_tokens": 3688,
+        "prompt_tokens_details": {
+          "audio_tokens": 0,
+          "cache_write_tokens": 2585,
+          "cached_tokens": 1100
+        },
+        "total_tokens": 4596
+      }
     }
   ],
   "failure_kind": "structured_response",
-  "findings": [],
+  "findings": [
+    {
+      "location": "title",
+      "severity": "major",
+      "source_quote": "Tricki Complex",
+      "suggested_fix": "Tata ya Tricki",
+      "translation_quote": "Mwelekeo Mgumu wa Tricki"
+    },
+    {
+      "location": "Paragraph 5",
+      "severity": "major",
+      "source_quote": "Tricky Tricki complex.",
+      "suggested_fix": "Usiwe na tata ya Tricki.",
+      "translation_quote": "Usijenge mtazamo mgumu wa Tricki."
+    },
+    {
+      "location": "Paragraph 5",
+      "severity": "major",
+      "source_quote": "obsession with non-rules detracts just as much from knowing Christ as obsession with rules.",
+      "suggested_fix": "Tambua kwamba kujishughulisha kupita kiasi na kutokuwepo kwa kanuni kunakuzuia kumjua Kristo vilevile kama kujishughulisha kupita kiasi na sheria.",
+      "translation_quote": "Tambua kwamba kujishughulisha kupita kiasi na mambo yasiyokatazwa kunakuzuia kumjua Kristo vilevile kama kujishughulisha kupita kiasi na sheria."
+    }
+  ],
   "id": "f97adc966d8873c5d9ea01e5e1724438",
   "issue_id": "c2131dad-e542-435d-b25f-41b6106cc717",
   "language": "swa",
@@ -120,11 +161,13 @@
     }
   },
   "protected": false,
+  "quality_score": 89,
   "rejection_reason": "Audit the full candidate against the authoritative English and substantiate each finding",
   "review_attempts": 1,
   "review_model": "gpt-6-luna",
+  "review_model_actual": "gpt-6-luna",
   "source_snapshot": "state/sources/5706c62baedcb5c73e829ce12a3fec5c1aa5bea4aad0155a0ae79cb5e6318413.json",
-  "stage": "review1",
+  "stage": "correct",
   "stage_budget": {
     "initial_stage": "translate",
     "max_candidate_bytes": 120000,
@@ -138,7 +181,7 @@
     "total_reserved_usd": 0.086934,
     "version": 1
   },
-  "status": "in_batch",
+  "status": "queued",
   "translation_attempts": 1,
   "translation_key": "0068f4cedd9e978b18f3888c837813036d63dc8d15b3174fafcc10697236f7ea",
   "translation_model_actual": "gpt-6-luna"

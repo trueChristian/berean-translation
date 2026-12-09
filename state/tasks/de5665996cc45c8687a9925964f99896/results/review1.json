@@ -1,0 +1,38 @@
+{
+  "provenance": {
+    "model": "gpt-6-luna",
+    "request_id": "f90e8314-07bd-4ec0-8dcb-5988de197689",
+    "response_id": "chatcmpl-EtEngQGfETHx9HDVYSrZteJLADRDW",
+    "usage": {
+      "completion_tokens": 726,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 604,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 6004,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 4901,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 6730
+    }
+  },
+  "received_at": "2026-12-09T17:11:43+00:00",
+  "result": {
+    "findings": [
+      {
+        "location": "উদ্ধৃতি, আদি. ২১:৩৩",
+        "severity": "minor",
+        "source_quote": "And Abraham planted a grove in Beersheba",
+        "suggested_fix": "আর অব্রাহাম বের্‌শেবায় এক বৃক্ষবীথি রোপণ করলেন",
+        "translation_quote": "আর অব্রাহাম বের্‌শেবায় এক ঝোপ রোপণ করলেন"
+      }
+    ],
+    "findings_complete": true,
+    "passed": true,
+    "score": 98
+  }
+}

@@ -1,0 +1,21 @@
+{
+  "findings": [
+    {
+      "location": "Paragraph beginning “Gud vil bruke ditt hellige liv”",
+      "severity": "minor",
+      "source_quote": "“I would rather see a sermon, than hear one any day”",
+      "suggested_fix": "«Jeg vil heller se en preken enn høre en hvilken som helst dag»",
+      "translation_quote": "«Jeg vil heller se en preken enn høre en hvilken som helst dag»"
+    },
+    {
+      "location": "Final paragraph",
+      "severity": "minor",
+      "source_quote": "“God will have all of you respond to your husbands this way.”",
+      "suggested_fix": "«Gud vil at dere alle skal opptre slik overfor mennene deres.»",
+      "translation_quote": "«Gud vil at dere alle skal svare mennene deres på denne måten.»"
+    }
+  ],
+  "outcome": "quality_pass",
+  "reason": null,
+  "stage": "review1"
+}

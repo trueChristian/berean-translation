@@ -1,0 +1,38 @@
+{
+  "provenance": {
+    "model": "gpt-6-luna",
+    "request_id": "e10f225a-8a73-473b-898d-c4ae2c560420",
+    "response_id": "chatcmpl-EtEngebOlpmkQQO1KsClqG5taAhtQ",
+    "usage": {
+      "completion_tokens": 765,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 640,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 6469,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 5366,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 7234
+    }
+  },
+  "received_at": "2026-12-09T17:11:37+00:00",
+  "result": {
+    "findings": [
+      {
+        "location": "الفقرة التي تقتبس كلام أ. و. توزر، الجملة الأولى",
+        "severity": "major",
+        "source_quote": "The new cross lets Adam live without interfering in his life.",
+        "suggested_fix": "يتيح الصليب الجديد لآدم أن يعيش من دون أن يتدخل الصليب في حياته.",
+        "translation_quote": "يتيح الصليب الجديد لآدم أن يعيش من دون أن يتدخل في حياته."
+      }
+    ],
+    "findings_complete": true,
+    "passed": false,
+    "score": 94
+  }
+}

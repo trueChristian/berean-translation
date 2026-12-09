@@ -1,0 +1,38 @@
+{
+  "provenance": {
+    "model": "gpt-6-luna",
+    "request_id": "bbce2765-7c61-44c1-96aa-c7238b465975",
+    "response_id": "chatcmpl-EtEng0cl6csxxxisGcxOWxjAkBc6o",
+    "usage": {
+      "completion_tokens": 976,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 874,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 2528,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 1425,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 3504
+    }
+  },
+  "received_at": "2026-12-09T17:11:51+00:00",
+  "result": {
+    "findings": [
+      {
+        "location": "Stanza 7, second line",
+        "severity": "major",
+        "source_quote": "And yet My words explain away?",
+        "suggested_fix": "اور پھر میرے الفاظ کی تاویل کرکے انہیں بے اثر کیوں کرتے ہو؟",
+        "translation_quote": "اور پھر میرے الفاظ کے معنی ہی کیوں بدل دیتے ہو؟"
+      }
+    ],
+    "findings_complete": true,
+    "passed": false,
+    "score": 94
+  }
+}

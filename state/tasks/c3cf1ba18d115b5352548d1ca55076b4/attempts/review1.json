@@ -1,0 +1,32 @@
+{
+  "received_at": "2026-12-09T17:11:25+00:00",
+  "response": {
+    "content": "{\"findings\":[{\"location\":\"Quaker objection answer\",\"severity\":\"major\",\"source_quote\":\"“...the self-denying labor for the conversion of sinners to Christ, which the gospel enjoins...”\",\"suggested_fix\":\"“...পাপীদের খ্রিস্টের কাছে ফিরিয়ে আনার জন্য সুসমাচার যে আত্মত্যাগী শ্রমের নির্দেশ দেয়...”\",\"translation_quote\":\"“...পাপীদের খ্রিস্টের কাছে ফিরিয়ে আনার জন্য সেই আত্মত্যাগী জীবন...”\"},{\"location\":\"Quaker objection answer\",\"severity\":\"major\",\"source_quote\":\"“One holy church, that is really crucified to the world, and the world to them...”\",\"suggested_fix\":\"“জগতের কাছে সত্যিই ক্রুশবিদ্ধ, এবং যাদের কাছে জগৎও ক্রুশবিদ্ধ—এমন একটি পবিত্র মণ্ডলী...”\",\"translation_quote\":\"“জগতের কাছে সত্যিই ক্রুশবিদ্ধ—এমন একটি পবিত্র মণ্ডলী...”\"},{\"location\":\"Objection about obstacles to becoming Christians\",\"severity\":\"major\",\"source_quote\":\"“...if they cannot be allowed to dress and be Christians, they will take to the world altogether.”\",\"suggested_fix\":\"“...যদি তাদের ফ্যাশনমতো পোশাক পরতে দেওয়া না হয় এবং তবুও খ্রিস্টান হতে হয়, তাহলে তারা পুরোপুরি জগতের পথ ধরবে।”\",\"translation_quote\":\"“...যদি তাদের পোশাক পরার স্বাধীনতা না থাকে এবং একই সঙ্গে খ্রিস্টানও হতে না পারে, তাহলে তারা পুরোপুরি জগতের পথ ধরবে।”\"}],\"findings_complete\":true,\"passed\":false,\"score\":89}",
+    "content_bytes": 2125,
+    "content_evidence_truncated": false,
+    "content_sha256": "9e1333d919397a0c2fa23653f5fd3c12d31c255ae48b87139fb8c4d315f30e24",
+    "finish_reason": "stop",
+    "model": "gpt-6-luna",
+    "outcome": "structured_response",
+    "provider_failure": null,
+    "usage": {
+      "completion_tokens": 1020,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 654,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 10571,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 9468,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 11591
+    }
+  },
+  "review_attempts": 1,
+  "stage": "review1",
+  "translation_attempts": 1
+}

@@ -1,0 +1,38 @@
+{
+  "provenance": {
+    "model": "gpt-6-luna",
+    "request_id": "d99f1b60-ed55-485f-880d-5460f3bb2aac",
+    "response_id": "chatcmpl-EtEpSN902acWYeiTmGsi9NJ6mV0IR",
+    "usage": {
+      "completion_tokens": 1000,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 871,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 8179,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 7076,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 9179
+    }
+  },
+  "received_at": "2026-12-09T17:11:27+00:00",
+  "result": {
+    "findings": [
+      {
+        "location": "Article HTML, “Orodha ya Mashahidi” paragraph",
+        "severity": "major",
+        "source_quote": "“It is quite a sobering sight to see.”",
+        "suggested_fix": "Replace “Ni jambo la kutia moyo kwa uzito kutazama.” with “Ni jambo la kusikitisha na kutia uzito moyoni kuliona.”",
+        "translation_quote": "“Ni jambo la kutia moyo kwa uzito kutazama.”"
+      }
+    ],
+    "findings_complete": true,
+    "passed": false,
+    "score": 92
+  }
+}

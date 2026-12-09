@@ -1,0 +1,32 @@
+{
+  "received_at": "2026-12-09T17:11:48+00:00",
+  "response": {
+    "content": "{\"findings\":[{\"location\":\"Poem, stanza 6, line 2\",\"severity\":\"major\",\"source_quote\":\"To strip our mock devotion bare;\",\"suggested_fix\":\"a smascherare la nostra falsa devozione;\",\"translation_quote\":\"a smascherare la nostra devozione derisoria;\"},{\"location\":\"Poem, stanza 3, line 1\",\"severity\":\"minor\",\"source_quote\":\"Each passing year poor maid and king\",\"suggested_fix\":\"Ogni anno che passa, la povera fanciulla e il re\",\"translation_quote\":\"Ogni anno che passa, povera e re\"}],\"findings_complete\":true,\"passed\":false,\"score\":92}",
+    "content_bytes": 531,
+    "content_evidence_truncated": false,
+    "content_sha256": "ccd0b9de5119530aa0ad7f4b7083bb23c0e4ff7220f7f26c94744006b34e9f27",
+    "finish_reason": "stop",
+    "model": "gpt-6-luna",
+    "outcome": "structured_response",
+    "provider_failure": null,
+    "usage": {
+      "completion_tokens": 976,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 814,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 2415,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 1312,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 3391
+    }
+  },
+  "review_attempts": 1,
+  "stage": "review1",
+  "translation_attempts": 1
+}

@@ -1,0 +1,38 @@
+{
+  "provenance": {
+    "model": "gpt-6-luna",
+    "request_id": "0a6c347a-e68b-4c4a-a8c1-23e73e13b414",
+    "response_id": "chatcmpl-EtEnsn316vgr8MzvpgQxG05aUrwUW",
+    "usage": {
+      "completion_tokens": 131,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 0,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 5908,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 4805,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 6039
+    }
+  },
+  "received_at": "2026-12-09T17:11:58+00:00",
+  "result": {
+    "findings": [
+      {
+        "location": "آخری پیراگراف",
+        "severity": "major",
+        "source_quote": "send it up to the glorious Author of time laden with golden deeds",
+        "suggested_fix": "ہر گزرتے لمحے کو تھامیں اور اسے وقت کے جلالی خالق کے حضور سنہری اعمال سے لدا ہوا پیش کریں۔",
+        "translation_quote": "ہر گزرتے لمحے کو تھامیں اور اسے وقت کے جلالی مصنف کے حضور سنہری اعمال سے لدا ہوا پیش کریں۔"
+      }
+    ],
+    "findings_complete": true,
+    "passed": true,
+    "score": 98
+  }
+}

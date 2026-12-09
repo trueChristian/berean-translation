@@ -1,0 +1,35 @@
+{
+  "findings": [
+    {
+      "location": "Paragraph 3",
+      "severity": "major",
+      "source_quote": "“a commendable awakening of responsibility toward the Great Commission”",
+      "suggested_fix": "« un réveil louable du sens des responsabilités envers le Grand Mandat »",
+      "translation_quote": "« un réveil louable du sens des responsabilités envers la Grande Mission »"
+    },
+    {
+      "location": "Paragraph 4",
+      "severity": "major",
+      "source_quote": "“do you want to do ‘hard things’ for God?”",
+      "suggested_fix": "« veux-tu accomplir des “choses difficiles” pour Dieu ? »",
+      "translation_quote": "« veux-tu accomplir de “grandes choses” pour Dieu ? »"
+    },
+    {
+      "location": "Paragraph 5",
+      "severity": "minor",
+      "source_quote": "“Tricky Tricki complex.”",
+      "suggested_fix": "« Le complexe Tricki est délicat. »",
+      "translation_quote": "« Le complexe de Tricki est compliqué. »"
+    },
+    {
+      "location": "Paragraph 6",
+      "severity": "minor",
+      "source_quote": "“adventure seekers flinging around money”",
+      "suggested_fix": "« des amateurs d’aventure qui dépensent l’argent à tout-va »",
+      "translation_quote": "« des amateurs d’aventure qui brassent de l’argent »"
+    }
+  ],
+  "outcome": "quality_rejection",
+  "reason": null,
+  "stage": "review1"
+}

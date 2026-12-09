@@ -1,0 +1,14 @@
+{
+  "findings": [
+    {
+      "location": "가정에서 받은 훈련, 첫 문단",
+      "severity": "major",
+      "source_quote": "It was not an after thought for them.",
+      "suggested_fix": "그들에게 그것은 나중에 덧붙인 생각이 아니었습니다.",
+      "translation_quote": "그것은 그들에게 사후에 덧붙인 생각이 아니었습니다."
+    }
+  ],
+  "outcome": "quality_rejection",
+  "reason": null,
+  "stage": "review1"
+}

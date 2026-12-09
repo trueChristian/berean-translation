@@ -1,0 +1,59 @@
+{
+  "provenance": {
+    "model": "gpt-6-luna",
+    "request_id": "a73e828e-edd8-4773-8443-3ea7412e64b8",
+    "response_id": "chatcmpl-EtEnfRyyMewWV3ggcXDCmcQbSOSOv",
+    "usage": {
+      "completion_tokens": 972,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 695,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 6245,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 5142,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 7217
+    }
+  },
+  "received_at": "2026-12-09T17:11:25+00:00",
+  "result": {
+    "findings": [
+      {
+        "location": "Paragraph beginning “Ihifadhi nyumba ikiwa rahisi na safi”",
+        "severity": "minor",
+        "source_quote": "your husband’s hard-earned wages",
+        "suggested_fix": "mshahara ambao mume wako ameupata kwa taabu",
+        "translation_quote": "mshahara ambao mume wako ameu pata kwa taabu"
+      },
+      {
+        "location": "Paragraph beginning “Wafundishe watoto wako. Je, una binti?”",
+        "severity": "minor",
+        "source_quote": "changing you from glory to glory",
+        "suggested_fix": "akubadilishe kutoka utukufu hadi utukufu",
+        "translation_quote": "akubadilishe kutoka utukufu hata utukufu"
+      },
+      {
+        "location": "Paragraph beginning “Rafiki wapendwa”",
+        "severity": "minor",
+        "source_quote": "Dear friends",
+        "suggested_fix": "Rafiki zangu wapendwa",
+        "translation_quote": "Rafiki wapendwa"
+      },
+      {
+        "location": "Paragraph beginning “Jambo la mwisho”",
+        "severity": "minor",
+        "source_quote": "The last thing I want to share with you",
+        "suggested_fix": "Jambo la mwisho ninalotaka kushiriki nawe",
+        "translation_quote": "Jambo la mwisho ninapotaka kushiriki nawe"
+      }
+    ],
+    "findings_complete": true,
+    "passed": true,
+    "score": 97
+  }
+}

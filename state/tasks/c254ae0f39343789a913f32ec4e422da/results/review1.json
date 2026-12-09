@@ -1,0 +1,38 @@
+{
+  "provenance": {
+    "model": "gpt-6-luna",
+    "request_id": "d28b21c7-9d23-4663-8f85-219882f21dac",
+    "response_id": "chatcmpl-EtEnffxnWTyineBWeuO6TjYfPPaSR",
+    "usage": {
+      "completion_tokens": 94,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 0,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 5416,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 4313,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 5510
+    }
+  },
+  "received_at": "2026-12-09T17:11:25+00:00",
+  "result": {
+    "findings": [
+      {
+        "location": "Poema inicial",
+        "severity": "minor",
+        "source_quote": "The arm that holds the shield and hand that takes the crown;",
+        "suggested_fix": "«el brazo que sostiene el escudo y la mano que toma la corona»",
+        "translation_quote": "el brazo que sostiene el escudo y la mano que recibe la corona;"
+      }
+    ],
+    "findings_complete": true,
+    "passed": true,
+    "score": 98
+  }
+}

@@ -1,0 +1,21 @@
+{
+  "findings": [
+    {
+      "location": "Introductory letter, final sentence of the third paragraph",
+      "severity": "minor",
+      "source_quote": "Happy teaching.",
+      "suggested_fix": "בהצלחה בהוראה.",
+      "translation_quote": "הוראה מוצלחת."
+    },
+    {
+      "location": "Introductory letter, final paragraph",
+      "severity": "minor",
+      "source_quote": "as you seek to fulfill your calling with your children",
+      "suggested_fix": "בשעה שאתם מבקשים למלא את ייעודכם כלפי ילדיכם",
+      "translation_quote": "בשעה שאתם מבקשים למלא את ייעודכם עם ילדיכם"
+    }
+  ],
+  "outcome": "complete",
+  "reason": null,
+  "stage": "terminal"
+}

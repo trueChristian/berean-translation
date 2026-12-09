@@ -1,0 +1,38 @@
+{
+  "provenance": {
+    "model": "gpt-6-luna",
+    "request_id": "9e411672-e5b9-43b7-b2e8-1ef13beb2552",
+    "response_id": "chatcmpl-EtEogCb8tzlBCYdTPGbMvoNgzsGTD",
+    "usage": {
+      "completion_tokens": 938,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 827,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 8806,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 7703,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 9744
+    }
+  },
+  "received_at": "2026-12-09T17:11:26+00:00",
+  "result": {
+    "findings": [
+      {
+        "location": "가정에서 받은 훈련, 첫 문단",
+        "severity": "major",
+        "source_quote": "It was not an after thought for them.",
+        "suggested_fix": "그들에게 그것은 나중에 덧붙인 생각이 아니었습니다.",
+        "translation_quote": "그것은 그들에게 사후에 덧붙인 생각이 아니었습니다."
+      }
+    ],
+    "findings_complete": true,
+    "passed": false,
+    "score": 94
+  }
+}

@@ -1,0 +1,14 @@
+{
+  "findings": [
+    {
+      "location": "Set 115, description",
+      "severity": "major",
+      "source_quote": "Sister Dora is a wife and a mother of two children.",
+      "suggested_fix": "বোন ডোরা একজন স্ত্রী এবং দুই সন্তানের মা।",
+      "translation_quote": "বোন ডোরা দুই সন্তানের স্ত্রী ও মা।"
+    }
+  ],
+  "outcome": "quality_rejection",
+  "reason": null,
+  "stage": "review1"
+}

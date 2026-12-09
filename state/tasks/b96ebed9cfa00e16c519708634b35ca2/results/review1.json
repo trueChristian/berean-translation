@@ -1,0 +1,38 @@
+{
+  "provenance": {
+    "model": "gpt-6-luna",
+    "request_id": "60a2f3f8-c47c-4f4a-ab43-e5cc91907c8e",
+    "response_id": "chatcmpl-EtEohWAHYgsxHycqeCHE4hHiWXT78",
+    "usage": {
+      "completion_tokens": 732,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 624,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 9304,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 8201,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 10036
+    }
+  },
+  "received_at": "2026-12-09T17:11:20+00:00",
+  "result": {
+    "findings": [
+      {
+        "location": "Observaciones (por Finney), último párrafo",
+        "severity": "minor",
+        "source_quote": "“They are so stumbled by old professors”",
+        "suggested_fix": "“Los cristianos que llevan tiempo profesando la fe los hacen tropezar tanto…”",
+        "translation_quote": "“Los antiguos creyentes los hacen tropezar tanto…”"
+      }
+    ],
+    "findings_complete": true,
+    "passed": true,
+    "score": 97
+  }
+}

@@ -1,0 +1,14 @@
+{
+  "findings": [
+    {
+      "location": "HTML, poème, quatrième strophe, troisième vers",
+      "severity": "minor",
+      "source_quote": "The filthy, the neat freak, the hoarder next door,",
+      "suggested_fix": "Les personnes sales, les maniaques de la propreté, le voisin accumulateur compulsif,",
+      "translation_quote": "Le sale, le maniaque de la propreté, le voisin accumulateur compulsif,"
+    }
+  ],
+  "outcome": "quality_pass",
+  "reason": null,
+  "stage": "review1"
+}

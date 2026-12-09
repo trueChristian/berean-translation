@@ -1,0 +1,32 @@
+{
+  "received_at": "2026-12-09T17:11:20+00:00",
+  "response": {
+    "content": "{\"findings\":[{\"location\":\"David Janzen section, Hebrews 11:13 quotation\",\"severity\":\"major\",\"source_quote\":\"“and were persuaded of them, and embraced them”\",\"suggested_fix\":\"“en was daarvan oortuig en het dit omhels”\",\"translation_quote\":\"“en geglo en begroet”\"},{\"location\":\"Jessica Stamper testimony\",\"severity\":\"major\",\"source_quote\":\"“I went away from this Bible School challenged, but also longing to have a heart of love and zeal”\",\"suggested_fix\":\"“Ek het hierdie Bybelskool uitgedaag gevoel, maar ook vertrek met ’n verlange na ’n hart vol liefde en ywer”\",\"translation_quote\":\"“Ek het hierdie Bybelskool uitgedaag, maar ook met ’n verlange vertrek”\"}],\"findings_complete\":true,\"passed\":false,\"score\":91}",
+    "content_bytes": 742,
+    "content_evidence_truncated": false,
+    "content_sha256": "a775bec01fa8918c3991405404e0647cdf529e7896d931ef523119ea15c5f0d7",
+    "finish_reason": "stop",
+    "model": "gpt-6-luna",
+    "outcome": "structured_response",
+    "provider_failure": null,
+    "usage": {
+      "completion_tokens": 666,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 469,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 14646,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 13543,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 15312
+    }
+  },
+  "review_attempts": 1,
+  "stage": "review1",
+  "translation_attempts": 1
+}

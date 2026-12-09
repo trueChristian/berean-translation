@@ -1,0 +1,45 @@
+{
+  "provenance": {
+    "model": "gpt-6-luna",
+    "request_id": "8ad594a5-a5ee-4645-b2f2-de8f25b993ee",
+    "response_id": "chatcmpl-EtEng7si4i9Osb66NddV2buo6ghmO",
+    "usage": {
+      "completion_tokens": 689,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 512,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 2773,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 1670,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 3462
+    }
+  },
+  "received_at": "2026-12-09T17:11:32+00:00",
+  "result": {
+    "findings": [
+      {
+        "location": "Deuxième figure, légende",
+        "severity": "minor",
+        "source_quote": "Charity Gospel Tape Ministry",
+        "suggested_fix": "Ministère des cassettes évangéliques de Charity",
+        "translation_quote": "Ministère des<br>cassettes<br>évangéliques caritatives"
+      },
+      {
+        "location": "Paragraphe commençant par « Veuillez vous souvenir »",
+        "severity": "minor",
+        "source_quote": "“A great door and effectual is opened unto us”",
+        "suggested_fix": "« Une grande porte, une porte d’action efficace, s’est ouverte à nous »",
+        "translation_quote": "« Une grande porte, qui donne accès à une activité efficace, s’est ouverte à nous »"
+      }
+    ],
+    "findings_complete": true,
+    "passed": true,
+    "score": 97
+  }
+}

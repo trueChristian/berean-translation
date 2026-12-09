@@ -1,0 +1,32 @@
+{
+  "received_at": "2026-12-09T17:12:04+00:00",
+  "response": {
+    "content": "{\"findings\":[{\"location\":\"Абзац под заголовком «Сосуды в доме Божьем»\",\"severity\":\"minor\",\"source_quote\":\"“regular, old vessels that have very little importance”\",\"suggested_fix\":\"«обычных старых сосудов, которые не имеют особого значения»\",\"translation_quote\":\"«обычные, старые сосуды, не представляющие большой ценности»\"}],\"findings_complete\":true,\"passed\":true,\"score\":98}",
+    "content_bytes": 520,
+    "content_evidence_truncated": false,
+    "content_sha256": "241b9b140acd890068b8475733728716fb0d297e34cc094e4731537d83ef0996",
+    "finish_reason": "stop",
+    "model": "gpt-6-luna",
+    "outcome": "structured_response",
+    "provider_failure": null,
+    "usage": {
+      "completion_tokens": 623,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 512,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 5034,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 3931,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 5657
+    }
+  },
+  "review_attempts": 1,
+  "stage": "review1",
+  "translation_attempts": 1
+}

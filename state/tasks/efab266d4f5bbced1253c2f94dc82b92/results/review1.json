@@ -1,0 +1,38 @@
+{
+  "provenance": {
+    "model": "gpt-6-luna",
+    "request_id": "43b22c57-c84b-4e18-89ac-4dba1b880763",
+    "response_id": "chatcmpl-EtEng4qokBtVfB4Gy6XNbuAhSPFeU",
+    "usage": {
+      "completion_tokens": 750,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 640,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 4676,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 3573,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 5426
+    }
+  },
+  "received_at": "2026-12-09T17:11:56+00:00",
+  "result": {
+    "findings": [
+      {
+        "location": "HTML, final letter paragraph describing the monk and poem",
+        "severity": "minor",
+        "source_quote": "I winced a bit when I saw a picture of a monk",
+        "suggested_fix": "Me inquietó un poco ver la imagen de un monje",
+        "translation_quote": "Me sentí un poco incómodo al ver una imagen de un monje"
+      }
+    ],
+    "findings_complete": true,
+    "passed": true,
+    "score": 98
+  }
+}

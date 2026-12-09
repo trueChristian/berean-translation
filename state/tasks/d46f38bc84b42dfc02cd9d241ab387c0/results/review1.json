@@ -1,0 +1,38 @@
+{
+  "provenance": {
+    "model": "gpt-6-luna",
+    "request_id": "42c2f76b-852b-46c4-af7f-0c9ff75f50a8",
+    "response_id": "chatcmpl-EtEngYP3Y1rjulkZx32aRBGKRADe7",
+    "usage": {
+      "completion_tokens": 669,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 571,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 1755,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 652,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 2424
+    }
+  },
+  "received_at": "2026-12-09T17:11:36+00:00",
+  "result": {
+    "findings": [
+      {
+        "location": "First poem, line beginning “Where there is injury”",
+        "severity": "minor",
+        "source_quote": "Where there is injury...pardon",
+        "suggested_fix": "جہاں زخم ہو...مجھے معاف کرنے دے",
+        "translation_quote": "جہاں زخم ہو...معافی"
+      }
+    ],
+    "findings_complete": true,
+    "passed": true,
+    "score": 98
+  }
+}

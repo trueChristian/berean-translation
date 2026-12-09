@@ -1,0 +1,32 @@
+{
+  "received_at": "2026-12-09T17:11:28+00:00",
+  "response": {
+    "content": "{\"findings\":[{\"location\":\"Paragraph 5, sentence beginning “Realize that obsession…”\",\"severity\":\"minor\",\"source_quote\":\"“obsession with non-rules”\",\"suggested_fix\":\"“بے قاعدگی کے جنون”\",\"translation_quote\":\"“غیر ضروری پابندیوں کے نہ ہونے پر جنون کی حد تک اصرار”\"},{\"location\":\"Paragraph 5, sentence “Tricky Tricki complex.”\",\"severity\":\"minor\",\"source_quote\":\"“Tricky Tricki complex.”\",\"suggested_fix\":\"“ٹرکی وو کا چالاکی بھرا پیچیدہ معاملہ۔”\",\"translation_quote\":\"“ٹرکی وو کا پیچیدہ معاملہ۔”\"},{\"location\":\"Paragraph 1, opening description\",\"severity\":\"minor\",\"source_quote\":\"“James Herriot, the beloved English veterinarian”\",\"suggested_fix\":\"“انگریز ویٹرنری ڈاکٹر جیمز ہیریئٹ، جو بہت محبوب تھے”\",\"translation_quote\":\"“انگریزوں کے محبوب ویٹرنری ڈاکٹر جیمز ہیریئٹ”\"}],\"findings_complete\":true,\"passed\":true,\"score\":97}",
+    "content_bytes": 1051,
+    "content_evidence_truncated": false,
+    "content_sha256": "a301c52f31130e01f38483bb0d75b8c1fd30f76da09c774b670e21e90f95a177",
+    "finish_reason": "stop",
+    "model": "gpt-6-luna",
+    "outcome": "structured_response",
+    "provider_failure": null,
+    "usage": {
+      "completion_tokens": 1074,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 820,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 3788,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 2685,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 4862
+    }
+  },
+  "review_attempts": 1,
+  "stage": "review1",
+  "translation_attempts": 1
+}

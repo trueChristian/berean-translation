@@ -5,7 +5,6 @@
   "autonomous_recovery": false,
   "base_html_sha256": null,
   "base_metadata_sha256": null,
-  "batch": "1624efc49e5a48839d43afc0314557ff",
   "campaign": "auto-6c199f742d26f47b500f94acd7b080da12ed2c765b6e472b6bea7fe78257e063",
   "created_at": "2026-12-04T10:59:01+00:00",
   "events": [
@@ -28,10 +27,39 @@
         },
         "total_tokens": 8804
       }
+    },
+    {
+      "model": "gpt-6-luna",
+      "stage": "review1",
+      "usage": {
+        "completion_tokens": 984,
+        "completion_tokens_details": {
+          "accepted_prediction_tokens": 0,
+          "audio_tokens": 0,
+          "reasoning_tokens": 837,
+          "rejected_prediction_tokens": 0
+        },
+        "prompt_tokens": 9158,
+        "prompt_tokens_details": {
+          "audio_tokens": 0,
+          "cache_write_tokens": 8055,
+          "cached_tokens": 1100
+        },
+        "total_tokens": 10142
+      }
     }
   ],
   "failure_kind": "structured_response",
-  "findings": [],
+  "findings": [
+    {
+      "location": "Цитата, Римлянам 10:1",
+      "severity": "minor",
+      "source_quote": "“Brethren, my heart’s desire and prayer to God for the Konkombas is, that they might be saved.”",
+      "suggested_fix": "«Братья, желание моего сердца и молитва к Богу о конкомба — чтобы они спаслись».",
+      "translation_quote": "«Братья, желание моего сердца и молитва к Богу о конкомба таковы: чтобы они спаслись»."
+    }
+  ],
+  "finished_at": "2026-12-09T17:11:34+00:00",
   "id": "d186e38d4ec0d2d9694e4baee3d1f6ef",
   "issue_id": "c438f95a-c3cd-46ee-bbd5-a2d904c41870",
   "language": "rus",
@@ -120,9 +148,11 @@
     }
   },
   "protected": false,
+  "quality_score": 98,
   "rejection_reason": "Audit the full candidate against the authoritative English and substantiate each finding",
   "review_attempts": 1,
   "review_model": "gpt-6-luna",
+  "review_model_actual": "gpt-6-luna",
   "source_snapshot": "state/sources/a8073e1640878814c9d8c1474e4db72760810fde82b4ba75e027dca21e13ad67.json",
   "stage": "review1",
   "stage_budget": {
@@ -138,7 +168,7 @@
     "total_reserved_usd": 0.090639,
     "version": 1
   },
-  "status": "in_batch",
+  "status": "complete",
   "translation_attempts": 1,
   "translation_key": "1ae07d6abbad23e0f7048514d833e3b72bffad5e657a9c0b466c3004869e7667",
   "translation_model_actual": "gpt-6-luna"

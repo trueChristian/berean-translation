@@ -1,0 +1,38 @@
+{
+  "provenance": {
+    "model": "gpt-6-luna",
+    "request_id": "46c04002-dd2a-4432-a6f8-a817e9d974b0",
+    "response_id": "chatcmpl-EtEnqxBh4ZbFtFnrEijuBQZrRhz9s",
+    "usage": {
+      "completion_tokens": 823,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 702,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 3889,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 2786,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 4712
+    }
+  },
+  "received_at": "2026-12-09T17:11:24+00:00",
+  "result": {
+    "findings": [
+      {
+        "location": "HTML, paragraph 3",
+        "severity": "minor",
+        "source_quote": "“when I was working in the ghetto of Chicago”",
+        "suggested_fix": "Remplacer « dans les quartiers défavorisés de Chicago » par « dans le ghetto de Chicago » pour conserver la précision et la formulation du texte source.",
+        "translation_quote": "« lorsque je travaillais dans les quartiers défavorisés de Chicago »"
+      }
+    ],
+    "findings_complete": true,
+    "passed": true,
+    "score": 98
+  }
+}

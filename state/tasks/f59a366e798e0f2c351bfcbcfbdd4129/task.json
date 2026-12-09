@@ -5,7 +5,6 @@
   "autonomous_recovery": false,
   "base_html_sha256": null,
   "base_metadata_sha256": null,
-  "batch": "1624efc49e5a48839d43afc0314557ff",
   "campaign": "auto-6c199f742d26f47b500f94acd7b080da12ed2c765b6e472b6bea7fe78257e063",
   "created_at": "2026-12-04T10:59:01+00:00",
   "events": [
@@ -28,10 +27,46 @@
         },
         "total_tokens": 3621
       }
+    },
+    {
+      "model": "gpt-6-luna",
+      "stage": "review1",
+      "usage": {
+        "completion_tokens": 850,
+        "completion_tokens_details": {
+          "accepted_prediction_tokens": 0,
+          "audio_tokens": 0,
+          "reasoning_tokens": 614,
+          "rejected_prediction_tokens": 0
+        },
+        "prompt_tokens": 3975,
+        "prompt_tokens_details": {
+          "audio_tokens": 0,
+          "cache_write_tokens": 2872,
+          "cached_tokens": 1100
+        },
+        "total_tokens": 4825
+      }
     }
   ],
   "failure_kind": "structured_response",
-  "findings": [],
+  "findings": [
+    {
+      "location": "标题：章节名称《The God-Blinded Soul》",
+      "severity": "minor",
+      "source_quote": "“The God-Blinded Soul”",
+      "suggested_fix": "可改为《被上帝蒙蔽的灵魂》，避免添加原文没有的“光”。",
+      "translation_quote": "《被上帝之光照瞎的灵魂》"
+    },
+    {
+      "location": "第4段，引文中“Blessed ill health...”",
+      "severity": "minor",
+      "source_quote": "“Blessed ill health that flings me upon the mighty virtue and healing that comes from Jesus”",
+      "suggested_fix": "将“大能恩典与医治”改为“大能和医治”，如：“使我投向从耶稣——伟大的医生——而来的大能和医治”。",
+      "translation_quote": "“有福的病痛，使我投向从耶稣——伟大的医生——而来的大能恩典与医治。”"
+    }
+  ],
+  "finished_at": "2026-12-09T17:12:00+00:00",
   "id": "f59a366e798e0f2c351bfcbcfbdd4129",
   "issue_id": "c438f95a-c3cd-46ee-bbd5-a2d904c41870",
   "language": "cmn",
@@ -120,9 +155,11 @@
     }
   },
   "protected": false,
+  "quality_score": 96,
   "rejection_reason": "Audit the full candidate against the authoritative English and substantiate each finding",
   "review_attempts": 1,
   "review_model": "gpt-6-luna",
+  "review_model_actual": "gpt-6-luna",
   "source_snapshot": "state/sources/375622b981b3387892dc8fb90f9ad8d63dc65462e59b792a70dd482b1d2f6f0f.json",
   "stage": "review1",
   "stage_budget": {
@@ -138,7 +175,7 @@
     "total_reserved_usd": 0.087285,
     "version": 1
   },
-  "status": "in_batch",
+  "status": "complete",
   "translation_attempts": 1,
   "translation_key": "1f3fe66541e73ac4ea8c732986be1ee399774a76373add6ab6661ac83d409c96",
   "translation_model_actual": "gpt-6-luna"

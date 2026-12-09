@@ -1,0 +1,32 @@
+{
+  "received_at": "2026-12-09T17:11:22+00:00",
+  "response": {
+    "content": "{\"findings\":[{\"location\":\"Opening paragraph\",\"severity\":\"minor\",\"source_quote\":\"“not take up the Christian profession”\",\"suggested_fix\":\"«καλύτερα να μην αναλάβετε καν τη χριστιανική ομολογία»\",\"translation_quote\":\"«καλύτερα να μην αναλάβετε καν τη χριστιανική ιδιότητα»\"}],\"findings_complete\":true,\"passed\":true,\"score\":98}",
+    "content_bytes": 424,
+    "content_evidence_truncated": false,
+    "content_sha256": "56382b8a09fc3a54789bc7dbe0fa31a50bb93c3dbae92a56269828f08b5eeee2",
+    "finish_reason": "stop",
+    "model": "gpt-6-luna",
+    "outcome": "structured_response",
+    "provider_failure": null,
+    "usage": {
+      "completion_tokens": 791,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 680,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 6551,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 0,
+        "cached_tokens": 0
+      },
+      "total_tokens": 7342
+    }
+  },
+  "review_attempts": 1,
+  "stage": "review1",
+  "translation_attempts": 1
+}

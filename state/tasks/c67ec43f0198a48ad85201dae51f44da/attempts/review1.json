@@ -1,0 +1,32 @@
+{
+  "received_at": "2026-12-09T17:11:27+00:00",
+  "response": {
+    "content": "{\"findings\":[{\"location\":\"HTML, poème, quatrième strophe, troisième vers\",\"severity\":\"minor\",\"source_quote\":\"The filthy, the neat freak, the hoarder next door,\",\"suggested_fix\":\"Les personnes sales, les maniaques de la propreté, le voisin accumulateur compulsif,\",\"translation_quote\":\"Le sale, le maniaque de la propreté, le voisin accumulateur compulsif,\"}],\"findings_complete\":true,\"passed\":true,\"score\":98}",
+    "content_bytes": 414,
+    "content_evidence_truncated": false,
+    "content_sha256": "739676e719e0f95d93f98c7935c0f1760f45555d2263bbb72bda7ffbdc487c78",
+    "finish_reason": "stop",
+    "model": "gpt-6-luna",
+    "outcome": "structured_response",
+    "provider_failure": null,
+    "usage": {
+      "completion_tokens": 626,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 512,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 3074,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 1971,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 3700
+    }
+  },
+  "review_attempts": 1,
+  "stage": "review1",
+  "translation_attempts": 1
+}

@@ -1,0 +1,38 @@
+{
+  "provenance": {
+    "model": "gpt-6-luna",
+    "request_id": "1d76550e-8561-476d-a9cc-93cec1ada5a6",
+    "response_id": "chatcmpl-EtEngf10NWtzcKnFZgtCv4VF6XeUj",
+    "usage": {
+      "completion_tokens": 783,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 630,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 11648,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 10545,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 12431
+    }
+  },
+  "received_at": "2026-12-09T17:11:55+00:00",
+  "result": {
+    "findings": [
+      {
+        "location": "Article body, paragraph beginning “De vroege kerk begreep…”",
+        "severity": "major",
+        "source_quote": "“However, today many reap the reward for not compromising their faith by being friends with the world.”",
+        "suggested_fix": "“Toch plukken velen vandaag de vruchten van het feit dat ze hun geloof niet hebben verloochend door geen vrienden van de wereld te worden.”",
+        "translation_quote": "“Toch plukken velen vandaag de vruchten van het feit dat ze hun geloof niet hebben verloochend door vrienden van de wereld te worden.”"
+      }
+    ],
+    "findings_complete": true,
+    "passed": false,
+    "score": 92
+  }
+}

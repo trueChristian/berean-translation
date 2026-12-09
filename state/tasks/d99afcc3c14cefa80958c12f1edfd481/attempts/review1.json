@@ -1,0 +1,32 @@
+{
+  "received_at": "2026-12-09T17:11:40+00:00",
+  "response": {
+    "content": "{\"findings\":[{\"location\":\"Introductory letter, final sentence of the third paragraph\",\"severity\":\"minor\",\"source_quote\":\"Happy teaching.\",\"suggested_fix\":\"בהצלחה בהוראה.\",\"translation_quote\":\"הוראה מוצלחת.\"},{\"location\":\"Introductory letter, final paragraph\",\"severity\":\"minor\",\"source_quote\":\"as you seek to fulfill your calling with your children\",\"suggested_fix\":\"בשעה שאתם מבקשים למלא את ייעודכם כלפי ילדיכם\",\"translation_quote\":\"בשעה שאתם מבקשים למלא את ייעודכם עם ילדיכם\"}],\"findings_complete\":true,\"passed\":true,\"score\":97}",
+    "content_bytes": 625,
+    "content_evidence_truncated": false,
+    "content_sha256": "550ff4f42308f15e11db679271aac1be6b739ffcd874e05f4a76d121b4ba1aef",
+    "finish_reason": "stop",
+    "model": "gpt-6-luna",
+    "outcome": "structured_response",
+    "provider_failure": null,
+    "usage": {
+      "completion_tokens": 872,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 718,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 5103,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 4000,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 5975
+    }
+  },
+  "review_attempts": 1,
+  "stage": "review1",
+  "translation_attempts": 1
+}

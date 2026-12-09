@@ -1,0 +1,32 @@
+{
+  "received_at": "2026-12-09T17:11:55+00:00",
+  "response": {
+    "content": "{\"findings\":[{\"location\":\"Начальная цитата, строки 3–4\",\"severity\":\"major\",\"source_quote\":\"“But, let it be the hidden man of the heart / Even the ornament of a meek and quiet spirit”\",\"suggested_fix\":\"но сокровенный человек сердца — украшение кроткого и тихого духа,\",\"translation_quote\":\"«но сокровенный человек сердца, / нетленный, в кротком и молчаливом духе,»\"},{\"location\":\"Абзац о детском стишке\",\"severity\":\"minor\",\"source_quote\":\"“I would rather see a sermon, than hear one any day”\",\"suggested_fix\":\"«Я предпочёл бы увидеть проповедь, а не слушать её»\",\"translation_quote\":\"«Лучше один раз увидеть проповедь, чем каждый день её слушать»\"}],\"findings_complete\":true,\"passed\":false,\"score\":91}",
+    "content_bytes": 960,
+    "content_evidence_truncated": false,
+    "content_sha256": "02ea2dee04a077028a3c3c5cb56baab0a6f0cd23e34990783c748f9dd15b48ff",
+    "finish_reason": "stop",
+    "model": "gpt-6-luna",
+    "outcome": "structured_response",
+    "provider_failure": null,
+    "usage": {
+      "completion_tokens": 1050,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 839,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 6755,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 5652,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 7805
+    }
+  },
+  "review_attempts": 1,
+  "stage": "review1",
+  "translation_attempts": 1
+}

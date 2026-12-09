@@ -1,0 +1,32 @@
+{
+  "received_at": "2026-12-09T17:11:16+00:00",
+  "response": {
+    "content": "{\"findings\":[{\"location\":\"Article, paragraph beginning “Yet if you are ignored”\",\"severity\":\"major\",\"source_quote\":\"“your good spoken evil of”\",\"suggested_fix\":\"Vervang dit gedeelte door “als er kwaad wordt gesproken over jouw goede daden” om weer te geven dat anderen kwaadspreken over het goede dat jij doet.\",\"translation_quote\":\"“als er kwaad wordt gesproken over wat jij goed noemt”\"}],\"findings_complete\":true,\"passed\":false,\"score\":94}",
+    "content_bytes": 458,
+    "content_evidence_truncated": false,
+    "content_sha256": "3ed965002c04f02d700e8fb674558354f19d1b50fadedbb072059a96256c4b7a",
+    "finish_reason": "stop",
+    "model": "gpt-6-luna",
+    "outcome": "structured_response",
+    "provider_failure": null,
+    "usage": {
+      "completion_tokens": 731,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 609,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 6406,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 5303,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 7137
+    }
+  },
+  "review_attempts": 1,
+  "stage": "review1",
+  "translation_attempts": 1
+}

@@ -1,0 +1,32 @@
+{
+  "received_at": "2026-12-09T17:11:42+00:00",
+  "response": {
+    "content": "{\"findings\":[{\"location\":\"HTML, párrafo que comienza «Queridos compañeros en esta carga»\",\"severity\":\"minor\",\"source_quote\":\"“to maximize the initial influence to its highest potential”\",\"suggested_fix\":\"«para aprovechar al máximo la influencia inicial»\",\"translation_quote\":\"«para maximizar al máximo la influencia inicial»\"},{\"location\":\"HTML, párrafo que comienza «Queridos amigos, estas son palabras reales»\",\"severity\":\"minor\",\"source_quote\":\"“these are actual words pled with me”\",\"suggested_fix\":\"«estas son palabras reales con las que me han suplicado»\",\"translation_quote\":\"«estas son palabras reales que me han suplicado»\"}],\"findings_complete\":true,\"passed\":true,\"score\":98}",
+    "content_bytes": 710,
+    "content_evidence_truncated": false,
+    "content_sha256": "d6020adbaf61770c799b8840f064202da1c3d2892142f85243958dc04349eec1",
+    "finish_reason": "stop",
+    "model": "gpt-6-luna",
+    "outcome": "structured_response",
+    "provider_failure": null,
+    "usage": {
+      "completion_tokens": 778,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 604,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 8750,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 7647,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 9528
+    }
+  },
+  "review_attempts": 1,
+  "stage": "review1",
+  "translation_attempts": 1
+}

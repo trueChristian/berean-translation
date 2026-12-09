@@ -1,0 +1,32 @@
+{
+  "received_at": "2026-12-09T17:11:23+00:00",
+  "response": {
+    "content": "{\"findings\":[{\"location\":\"প্রথম অনুচ্ছেদ\",\"severity\":\"major\",\"source_quote\":\"“He was not willing that any should perish!”\",\"suggested_fix\":\"“তিনি চাননি যে কেউ বিনষ্ট হোক!”-এর বদলে লিখুন: “তিনি চাননি যে কেউ বিনষ্ট হোক!” (এই বাক্যটি ঠিক আছে); তবে পরের উদ্ধৃতিতে “নরকের দিকে ছুটে যেতে দেখার প্রতি সম্পূর্ণ অনিচ্ছা”র অর্থও একইভাবে ধরে রাখুন।\",\"translation_quote\":\"“তিনি চাননি যে কেউ বিনষ্ট হোক!”\"},{\"location\":\"প্রথম অনুচ্ছেদ\",\"severity\":\"major\",\"source_quote\":\"“He was not willing that any should perish!”\",\"suggested_fix\":\"এখানে অনিচ্ছার বিষয়টি ঈশ্বরের ইচ্ছার সঙ্গে যুক্ত করে লিখুন: “তিনি চাননি যে কেউ বিনষ্ট হোক!”\",\"translation_quote\":\"“তিনি চাননি যে কেউ বিনষ্ট হোক!”\"}],\"findings_complete\":true,\"passed\":false,\"score\":94}",
+    "content_bytes": 1350,
+    "content_evidence_truncated": false,
+    "content_sha256": "c5ce15feb8718824a398dcccd9974824bdd3e723a3ce44341d691fd202eabff8",
+    "finish_reason": "stop",
+    "model": "gpt-6-luna",
+    "outcome": "structured_response",
+    "provider_failure": null,
+    "usage": {
+      "completion_tokens": 225,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 0,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 9809,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 8706,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 10034
+    }
+  },
+  "review_attempts": 1,
+  "stage": "review1",
+  "translation_attempts": 1
+}

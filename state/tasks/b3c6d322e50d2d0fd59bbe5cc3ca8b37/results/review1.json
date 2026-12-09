@@ -1,0 +1,45 @@
+{
+  "provenance": {
+    "model": "gpt-6-luna",
+    "request_id": "154cc4a3-33b3-4468-b46a-a2b6abf3ffc8",
+    "response_id": "chatcmpl-EtEoBXYTo7NlRytTYX0jILy5z4iwB",
+    "usage": {
+      "completion_tokens": 631,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 466,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 1759,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 656,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 2390
+    }
+  },
+  "received_at": "2026-12-09T17:11:17+00:00",
+  "result": {
+    "findings": [
+      {
+        "location": "Poem, first stanza, line 2",
+        "severity": "minor",
+        "source_quote": "To heed and obey,",
+        "suggested_fix": "Kufuata maagizo yake, kuyazingatia na kuyatii,",
+        "translation_quote": "Kufuata maagizo yake, kuyasikia na kuyatii,"
+      },
+      {
+        "location": "Poem, second stanza, line 2",
+        "severity": "minor",
+        "source_quote": "When He is my mainstay,",
+        "suggested_fix": "Anapokuwa tegemeo langu, yeye aliyejitoa kikamilifu,",
+        "translation_quote": "Atakapokuwa tegemeo langu, yeye aliyejitoa kikamilifu,"
+      }
+    ],
+    "findings_complete": true,
+    "passed": true,
+    "score": 97
+  }
+}

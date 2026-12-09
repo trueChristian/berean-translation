@@ -1,0 +1,38 @@
+{
+  "provenance": {
+    "model": "gpt-6-luna",
+    "request_id": "59e222af-4ecc-413f-bcba-c9496e31f70b",
+    "response_id": "chatcmpl-EtEo4uT7JfHgPyitQl9Xsow0ZakWC",
+    "usage": {
+      "completion_tokens": 844,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 645,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 14398,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 13295,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 15242
+    }
+  },
+  "received_at": "2026-12-09T17:11:53+00:00",
+  "result": {
+    "findings": [
+      {
+        "location": "David Janzen section, paragraph quoting Ebrei 11:13",
+        "severity": "major",
+        "source_quote": "“having seen them afar off, and were persuaded of them, and embraced them, and confessed that they were strangers and pilgrims on the earth.”",
+        "suggested_fix": "«Tutti costoro morirono nella fede, senza aver ricevuto le cose promesse, ma avendole viste da lontano, persuasi della loro realtà e avendole accolte, confessando di essere forestieri e pellegrini sulla terra»",
+        "translation_quote": "«Tutti costoro morirono nella fede, senza aver ricevuto le cose promesse, ma avendole viste e salutate da lontano, confessando di essere forestieri e pellegrini sulla terra»"
+      }
+    ],
+    "findings_complete": true,
+    "passed": false,
+    "score": 94
+  }
+}

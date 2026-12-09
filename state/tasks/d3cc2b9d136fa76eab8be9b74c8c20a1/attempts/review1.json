@@ -1,0 +1,32 @@
+{
+  "received_at": "2026-12-09T17:11:35+00:00",
+  "response": {
+    "content": "{\"findings\":[{\"location\":\"HTML paragraph 7, quotation citing Jesaja 52:8\",\"severity\":\"major\",\"source_quote\":\"“They shall see, eye to eye, when the Lord returneth to Zion” (Isa. 52:8).\",\"suggested_fix\":\"”De ska se öga mot öga när Herren återvänder till Sion” (Jes. 52:8).\",\"translation_quote\":\"”De ska se med egna ögon, när Herren vänder tillbaka till Sion” (Jes. 52:8).\"}],\"findings_complete\":true,\"passed\":false,\"score\":93}",
+    "content_bytes": 444,
+    "content_evidence_truncated": false,
+    "content_sha256": "9c248b6d4aefc9ec34b1774511e003ef80718345f6d3513db2bcb0e7e1074362",
+    "finish_reason": "stop",
+    "model": "gpt-6-luna",
+    "outcome": "structured_response",
+    "provider_failure": null,
+    "usage": {
+      "completion_tokens": 689,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 540,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 4045,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 2942,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 4734
+    }
+  },
+  "review_attempts": 1,
+  "stage": "review1",
+  "translation_attempts": 1
+}

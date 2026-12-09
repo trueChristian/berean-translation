@@ -1,0 +1,32 @@
+{
+  "received_at": "2026-12-09T17:12:01+00:00",
+  "response": {
+    "content": "{\"findings\":[{\"location\":\"Article, paragraphe 8\",\"severity\":\"major\",\"source_quote\":\"he is stirred from desire to desperation.\",\"suggested_fix\":\"Après de nombreux chapitres saisissants qui font grandir chez le lecteur le désir du réveil, celui-ci passe du désir au désespoir.\",\"translation_quote\":\"celui-ci passe du désir au désespoir.\"},{\"location\":\"Article, paragraphe 8\",\"severity\":\"major\",\"source_quote\":\"By this point no price seems too high for the privilege of seeing God’s power displayed in the earth.\",\"suggested_fix\":\"À ce stade, aucun prix ne semble trop élevé pour avoir le privilège de voir la puissance de Dieu se manifester sur la terre.\",\"translation_quote\":\"À ce stade, aucun prix ne semble trop élevé pour avoir le privilège de voir la puissance de Dieu se manifester sur la terre.\"}],\"findings_complete\":true,\"passed\":false,\"score\":93}",
+    "content_bytes": 871,
+    "content_evidence_truncated": false,
+    "content_sha256": "a3df3f7e6864b8197d232dc6d88ba59b6ae0f2c8222216521b9119829aa4e6f4",
+    "finish_reason": "stop",
+    "model": "gpt-6-luna",
+    "outcome": "structured_response",
+    "provider_failure": null,
+    "usage": {
+      "completion_tokens": 204,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 0,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 3986,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 2883,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 4190
+    }
+  },
+  "review_attempts": 1,
+  "stage": "review1",
+  "translation_attempts": 1
+}

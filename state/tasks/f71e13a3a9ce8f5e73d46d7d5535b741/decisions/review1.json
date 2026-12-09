@@ -1,0 +1,28 @@
+{
+  "findings": [
+    {
+      "location": "HTML, paragraaf 5",
+      "severity": "major",
+      "source_quote": "Our relationship with our husband is one and the same with God.",
+      "suggested_fix": "Ons verhouding met ons man is een en dieselfde as ons verhouding met God.",
+      "translation_quote": "Ons verhouding met ons man is een en dieselfde as ons verhouding met God."
+    },
+    {
+      "location": "HTML, paragraaf 5",
+      "severity": "major",
+      "source_quote": "Christ has designed marriage to be a ONE PERSON relationship.",
+      "suggested_fix": "Christus het die huwelik ontwerp as ’n verhouding tussen EEN PERSOON.",
+      "translation_quote": "Christus het die huwelik ontwerp as ’n verhouding tussen EEN PERSOON."
+    },
+    {
+      "location": "HTML, paragraaf 6",
+      "severity": "major",
+      "source_quote": "Many woman have hypothetical situations they give wondering what a woman should or shouldn’t do when her husband tells her to do something.",
+      "suggested_fix": "Baie vroue stel hipotetiese situasies voor en wonder wat ’n vrou behoort of nie behoort te doen wanneer haar man haar beveel om iets te doen nie.",
+      "translation_quote": "Baie vroue stel hipotetiese situasies voor en wonder wat ’n vrou behoort of nie behoort te doen wanneer haar man haar sê om iets te doen nie."
+    }
+  ],
+  "outcome": "quality_rejection",
+  "reason": null,
+  "stage": "review1"
+}

@@ -1,0 +1,38 @@
+{
+  "provenance": {
+    "model": "gpt-6-luna",
+    "request_id": "d2d29786-fee4-4974-a2ff-374763201a61",
+    "response_id": "chatcmpl-EtEolHSG3S6jVG8LXnOhgiinXPPmK",
+    "usage": {
+      "completion_tokens": 511,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 351,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 1811,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 708,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 2322
+    }
+  },
+  "received_at": "2026-12-09T17:11:26+00:00",
+  "result": {
+    "findings": [
+      {
+        "location": "두 번째 연, 첫 두 행",
+        "severity": "minor",
+        "source_quote": "When He is my mainstay, who gave up His all, / The things of this life will seem mundane and small",
+        "suggested_fix": "자신의 모든 것을 내어 주신 그분이 내 버팀목이시라면 / 이 세상의 일들은 평범하고 하찮게 보이리라.",
+        "translation_quote": "그분이 내 버팀목이시니, 자신의 모든 것을 내어 주신 그분이 계시면 / 이 세상의 일들은 평범하고 하찮게 보이리라."
+      }
+    ],
+    "findings_complete": true,
+    "passed": true,
+    "score": 97
+  }
+}

@@ -1,0 +1,21 @@
+{
+  "findings": [
+    {
+      "location": "Paragraph 8",
+      "severity": "major",
+      "source_quote": "he is stirred from desire to desperation",
+      "suggested_fix": "הוא מתעורר מתשוקה לתחושת דחיפות עזה",
+      "translation_quote": "הוא מתעורר מתשוקה לייאוש עז"
+    },
+    {
+      "location": "Paragraph 8",
+      "severity": "major",
+      "source_quote": "The longing for revival is now recognized as a longing for God Himself, in the person of Jesus Christ",
+      "suggested_fix": "הכמיהה לתחייה מוכרת כעת ככמיהה לאלוהים עצמו, בדמותו של ישוע המשיח",
+      "translation_quote": "הכמיהה לתחייה מוכרת כעת ככמיהה לאלוהים עצמו, בדמותו של ישוע המשיח"
+    }
+  ],
+  "outcome": "quality_rejection",
+  "reason": null,
+  "stage": "review1"
+}

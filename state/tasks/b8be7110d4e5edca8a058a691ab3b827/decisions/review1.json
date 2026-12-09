@@ -1,0 +1,21 @@
+{
+  "findings": [
+    {
+      "location": "David Janzen section, Hebrews 11:13 quotation",
+      "severity": "major",
+      "source_quote": "“and were persuaded of them, and embraced them”",
+      "suggested_fix": "“en was daarvan oortuig en het dit omhels”",
+      "translation_quote": "“en geglo en begroet”"
+    },
+    {
+      "location": "Jessica Stamper testimony",
+      "severity": "major",
+      "source_quote": "“I went away from this Bible School challenged, but also longing to have a heart of love and zeal”",
+      "suggested_fix": "“Ek het hierdie Bybelskool uitgedaag gevoel, maar ook vertrek met ’n verlange na ’n hart vol liefde en ywer”",
+      "translation_quote": "“Ek het hierdie Bybelskool uitgedaag, maar ook met ’n verlange vertrek”"
+    }
+  ],
+  "outcome": "quality_rejection",
+  "reason": null,
+  "stage": "review1"
+}

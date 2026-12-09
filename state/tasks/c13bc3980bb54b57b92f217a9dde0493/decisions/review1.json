@@ -1,0 +1,21 @@
+{
+  "findings": [
+    {
+      "location": "פסקאות „נר לרגלי” ו„משל הזורע”",
+      "severity": "major",
+      "source_quote": "“This is a nighttime family devotion” / “There are many family devotions hidden in this parable.”",
+      "suggested_fix": "החליפו את „התמסרות משפחתית” ואת „התמסרויות משפחתיות” בניסוח שמציין פעילויות או זמני לימוד דתיים משפחתיים, למשל „זמן לימוד משפחתי” ו„פעילויות לימוד משפחתיות רבות” בהתאמה.",
+      "translation_quote": "„זוהי התמסרות משפחתית לשעות הלילה” / „במשל הזה מסתתרות התמסרויות משפחתיות רבות.”"
+    },
+    {
+      "location": "„התהלכו באור”, פסקה ראשונה",
+      "severity": "minor",
+      "source_quote": "“You will need a couple of three-foot lengths”",
+      "suggested_fix": "„תצטרכו שתי רצועות באורך שלושה רגל”",
+      "translation_quote": "„תצטרכו כמה רצועות באורך שלושה רגל”"
+    }
+  ],
+  "outcome": "quality_rejection",
+  "reason": null,
+  "stage": "review1"
+}

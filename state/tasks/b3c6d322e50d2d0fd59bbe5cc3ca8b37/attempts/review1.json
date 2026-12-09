@@ -1,0 +1,32 @@
+{
+  "received_at": "2026-12-09T17:11:17+00:00",
+  "response": {
+    "content": "{\"findings\":[{\"location\":\"Poem, first stanza, line 2\",\"severity\":\"minor\",\"source_quote\":\"To heed and obey,\",\"suggested_fix\":\"Kufuata maagizo yake, kuyazingatia na kuyatii,\",\"translation_quote\":\"Kufuata maagizo yake, kuyasikia na kuyatii,\"},{\"location\":\"Poem, second stanza, line 2\",\"severity\":\"minor\",\"source_quote\":\"When He is my mainstay,\",\"suggested_fix\":\"Anapokuwa tegemeo langu, yeye aliyejitoa kikamilifu,\",\"translation_quote\":\"Atakapokuwa tegemeo langu, yeye aliyejitoa kikamilifu,\"}],\"findings_complete\":true,\"passed\":true,\"score\":97}",
+    "content_bytes": 542,
+    "content_evidence_truncated": false,
+    "content_sha256": "a90aa3267a8a736ff8149077710295aa314db6df188ede969d08c181b8bda84b",
+    "finish_reason": "stop",
+    "model": "gpt-6-luna",
+    "outcome": "structured_response",
+    "provider_failure": null,
+    "usage": {
+      "completion_tokens": 631,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 466,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 1759,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 656,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 2390
+    }
+  },
+  "review_attempts": 1,
+  "stage": "review1",
+  "translation_attempts": 1
+}

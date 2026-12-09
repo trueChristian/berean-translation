@@ -1,0 +1,32 @@
+{
+  "received_at": "2026-12-09T17:11:47+00:00",
+  "response": {
+    "content": "{\"findings\":[{\"location\":\"Paragraph beginning «La oss følge eksempelet hans»\",\"severity\":\"minor\",\"source_quote\":\"Moses’ aren’t made overnight.\",\"suggested_fix\":\"Moses blir ikke til over natten.\",\"translation_quote\":\"Moses-er blir ikke til over natten.\"},{\"location\":\"Final long paragraph, sentence beginning «Husk»\",\"severity\":\"minor\",\"source_quote\":\"Remember, Joshua didn’t start with that either.\",\"suggested_fix\":\"Husk at Josva heller ikke begynte slik.\",\"translation_quote\":\"Husk at Josva begynte ikke slik heller.\"}],\"findings_complete\":true,\"passed\":true,\"score\":97}",
+    "content_bytes": 583,
+    "content_evidence_truncated": false,
+    "content_sha256": "ac012ea5ff33093666e66c0c3849f0b88442f081f7c4a24dcb6b27cdd358a0f4",
+    "finish_reason": "stop",
+    "model": "gpt-6-luna",
+    "outcome": "structured_response",
+    "provider_failure": null,
+    "usage": {
+      "completion_tokens": 1047,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 891,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 10497,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 9394,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 11544
+    }
+  },
+  "review_attempts": 1,
+  "stage": "review1",
+  "translation_attempts": 1
+}

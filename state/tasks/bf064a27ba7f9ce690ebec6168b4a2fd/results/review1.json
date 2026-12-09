@@ -1,0 +1,38 @@
+{
+  "provenance": {
+    "model": "gpt-6-luna",
+    "request_id": "16f83ea3-d48f-4be9-83c1-cfe18dc9ea2a",
+    "response_id": "chatcmpl-EtEnfSK0dVUPlg4GctVvS5zGrh36X",
+    "usage": {
+      "completion_tokens": 1198,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 1059,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 7048,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 5945,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 8246
+    }
+  },
+  "received_at": "2026-12-09T17:11:23+00:00",
+  "result": {
+    "findings": [
+      {
+        "location": "Paragraph beginning “Like the prodigal son”",
+        "severity": "minor",
+        "source_quote": "“The prodigal son came to the end of himself in the pigpen.”",
+        "suggested_fix": "خنزیروں کے باڑے میں اُڑاؤ بیٹا اپنی بے بسی کی انتہا کو پہنچ گیا۔",
+        "translation_quote": "“اُڑاؤ بیٹا خنزیروں کے باڑے میں اپنی خودی کی انتہا کو پہنچ گیا۔”"
+      }
+    ],
+    "findings_complete": true,
+    "passed": true,
+    "score": 97
+  }
+}

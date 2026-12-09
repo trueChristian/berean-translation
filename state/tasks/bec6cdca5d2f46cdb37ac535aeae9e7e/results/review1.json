@@ -1,0 +1,45 @@
+{
+  "provenance": {
+    "model": "gpt-6-luna",
+    "request_id": "5d6a9f48-8424-4827-a1e9-5c350d1e7796",
+    "response_id": "chatcmpl-EtEnftp0hhc0PgsV3BP26bmN7HXU8",
+    "usage": {
+      "completion_tokens": 785,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 570,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 6615,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 5512,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 7400
+    }
+  },
+  "received_at": "2026-12-09T17:11:23+00:00",
+  "result": {
+    "findings": [
+      {
+        "location": "Tozer quotation",
+        "severity": "major",
+        "source_quote": "“The new cross lets Adam live without interfering in his life.”",
+        "suggested_fix": "Ändra till exempelvis: ”Det nya korset låter Adam leva utan att det ingriper i hans liv.”",
+        "translation_quote": "”Det nya korset låter Adam leva utan att ingripa i hans liv.”"
+      },
+      {
+        "location": "Romarbrevet 6:2, citatet",
+        "severity": "major",
+        "source_quote": "“that the body of sin might be destroyed”",
+        "suggested_fix": "Ändra ”syndens kropp skulle berövas sin makt” till ”syndens kropp skulle tillintetgöras” eller en annan formulering som återger att den förstörs.",
+        "translation_quote": "”så att syndens kropp skulle berövas sin makt”"
+      }
+    ],
+    "findings_complete": true,
+    "passed": false,
+    "score": 92
+  }
+}

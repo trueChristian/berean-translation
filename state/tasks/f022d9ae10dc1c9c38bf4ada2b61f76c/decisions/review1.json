@@ -1,0 +1,14 @@
+{
+  "findings": [
+    {
+      "location": "HTML, paragraph beginning “As the week progressed”",
+      "severity": "major",
+      "source_quote": "“we were sensing the need for a real breaking among us”",
+      "suggested_fix": "“voelden we dat er onder ons een echte verootmoediging nodig was”",
+      "translation_quote": "“voelden we dat er onder ons een echte doorbraak nodig was”"
+    }
+  ],
+  "outcome": "quality_rejection",
+  "reason": null,
+  "stage": "review1"
+}

@@ -1,0 +1,21 @@
+{
+  "findings": [
+    {
+      "location": "Paragraph 3",
+      "severity": "minor",
+      "source_quote": "lofty meditations from a book study of John’s Gospel",
+      "suggested_fix": "στοχασμοί υψηλού επιπέδου από μια μελέτη του Ευαγγελίου του Ιωάννη",
+      "translation_quote": "υψηλές περισυλλογές από μια μελέτη του Ευαγγελίου του Ιωάννη"
+    },
+    {
+      "location": "Paragraph 4",
+      "severity": "minor",
+      "source_quote": "Mose received a cancelation call from the speaker who was scheduled to preach on Thursday night.",
+      "suggested_fix": "Το πρωί της Τετάρτης, ο Mose δέχτηκε τηλεφώνημα από τον ομιλητή, ο οποίος τον ενημέρωσε ότι ακύρωνε την προγραμματισμένη ομιλία του το βράδυ της Πέμπτης.",
+      "translation_quote": "Το πρωί της Τετάρτης, ο Mose δέχτηκε ένα τηλεφώνημα ακύρωσης από τον ομιλητή που είχε προγραμματιστεί να κηρύξει το βράδυ της Πέμπτης."
+    }
+  ],
+  "outcome": "quality_pass",
+  "reason": null,
+  "stage": "review1"
+}

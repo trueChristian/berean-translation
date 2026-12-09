@@ -1,0 +1,38 @@
+{
+  "provenance": {
+    "model": "gpt-6-luna",
+    "request_id": "a53cba3c-d7b6-4d92-9e6b-c238aa5e772a",
+    "response_id": "chatcmpl-EtEoEHGhOUTImvFfB7eVOZNH3eJ5n",
+    "usage": {
+      "completion_tokens": 495,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 381,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 3819,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 2716,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 4314
+    }
+  },
+  "received_at": "2026-12-09T17:11:24+00:00",
+  "result": {
+    "findings": [
+      {
+        "location": "শেষ অনুচ্ছেদের জীবনী",
+        "severity": "minor",
+        "source_quote": "where Chester pastors and crusades against mediocrity",
+        "suggested_fix": "যেখানে চেস্টার পালক হিসেবে দায়িত্ব পালন করেন এবং মধ্যমতার বিরুদ্ধে প্রচার করেন।",
+        "translation_quote": "যেখানে চেস্টার пастর হিসেবে দায়িত্ব পালন করেন এবং মধ্যমতার বিরুদ্ধে প্রচার করেন।"
+      }
+    ],
+    "findings_complete": true,
+    "passed": true,
+    "score": 98
+  }
+}

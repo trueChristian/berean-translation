@@ -1,0 +1,32 @@
+{
+  "received_at": "2026-12-09T17:11:50+00:00",
+  "response": {
+    "content": "{\"findings\":[{\"location\":\"Tittel på artikkelen\",\"severity\":\"minor\",\"source_quote\":\"Sharpened Words for Little Ones\",\"suggested_fix\":\"Vurder «Kraftfulle ord for de små» eller en annen norsk tittel som formidler at ordene er skjerpet/virkningsfulle.\",\"translation_quote\":\"Spissede ord for de små\"},{\"location\":\"Innledende brev, avsnitt 2\",\"severity\":\"minor\",\"source_quote\":\"“The potential of each one can hardly be measured at the time of the molding.”\",\"suggested_fix\":\"«Det er nesten umulig å måle hvert enkelt barns potensial mens det formes.»\",\"translation_quote\":\"«Hver enkelt barns potensial er knapt mulig å måle mens det formes.»\"},{\"location\":\"Overskriften «Thy Word is a Lamp and a Light»\",\"severity\":\"minor\",\"source_quote\":\"Thy Word is a Lamp and a Light\",\"suggested_fix\":\"«Ditt ord er en lampe og et lys»\",\"translation_quote\":\"Ditt ord er en lykt og et lys\"},{\"location\":\"«Getting Out of Darkness», avsnitt 1\",\"severity\":\"major\",\"source_quote\":\"“Keep on repenting until all the netting is off and your child can see again.”\",\"suggested_fix\":\"«Fortsett å vikle nettingen av, runde for runde, til den er helt fjernet og barnet kan se igjen.»\",\"translation_quote\":\"«Fortsett å omvende deg til all nettingen er fjernet og barnet kan se igjen.»\"},{\"location\":\"«The Parable of the Sower», avsnitt 1\",\"severity\":\"minor\",\"source_quote\":\"“a dear brother and friend of mine who lives in Holland”\",\"suggested_fix\":\"«en kjær bror og venn av meg som bor i Nederland»\",\"translation_quote\":\"«en kjær bror og venn av meg som bor i Holland»\"},{\"location\":\"«The Parable of the Sower», avsnitt 2\",\"severity\":\"major\",\"source_quote\":\"“I recommend a larger pot for one of the pots with loose soil”\",\"suggested_fix\":\"«Jeg anbefaler en større potte til en av pottene med løs jord»\",\"translation_quote\":\"«Jeg anbefaler en større potte til en av pottene med løs jord»\"}],\"findings_complete\":true,\"passed\":false,\"score\":93}",
+    "content_bytes": 1965,
+    "content_evidence_truncated": false,
+    "content_sha256": "50e773e155e17661733c49a7a828770b3a385bdb1ef091b25d8c2e553c129ce4",
+    "finish_reason": "stop",
+    "model": "gpt-6-luna",
+    "outcome": "structured_response",
+    "provider_failure": null,
+    "usage": {
+      "completion_tokens": 506,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 0,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 5033,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 3930,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 5539
+    }
+  },
+  "review_attempts": 1,
+  "stage": "review1",
+  "translation_attempts": 1
+}

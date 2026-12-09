@@ -1,0 +1,14 @@
+{
+  "findings": [
+    {
+      "location": "Paragraphe commençant par « Yet if you are ignored »",
+      "severity": "major",
+      "source_quote": "“your good spoken evil of”",
+      "suggested_fix": "Remplacer « si l’on dit du mal de ce que vous dites de bien » par « si l’on dit du mal de vos bonnes actions » afin de conserver le sens : vos bonnes actions sont calomniées.",
+      "translation_quote": "« si l’on dit du mal de ce que vous dites de bien »"
+    }
+  ],
+  "outcome": "quality_rejection",
+  "reason": null,
+  "stage": "review1"
+}

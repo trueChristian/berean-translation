@@ -1,0 +1,38 @@
+{
+  "provenance": {
+    "model": "gpt-6-luna",
+    "request_id": "752b4cf9-7db1-4617-b690-50b16a55a6ac",
+    "response_id": "chatcmpl-EtEoYtTwcS8aOs7wrVbkRosQVpgND",
+    "usage": {
+      "completion_tokens": 747,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 636,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 3151,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 2048,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 3898
+    }
+  },
+  "received_at": "2026-12-09T17:12:01+00:00",
+  "result": {
+    "findings": [
+      {
+        "location": "Citation de Joël 1:13-14",
+        "severity": "minor",
+        "source_quote": "“Come, lie all night in sackcloth.”",
+        "suggested_fix": "“Venez, passez toute la nuit vêtus de sacs et de cendre.”",
+        "translation_quote": "“Venez, passez toute la nuit vêtus de sacs.”"
+      }
+    ],
+    "findings_complete": true,
+    "passed": true,
+    "score": 98
+  }
+}

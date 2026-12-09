@@ -1,0 +1,14 @@
+{
+  "findings": [
+    {
+      "location": "HTML, paragraph 5",
+      "severity": "minor",
+      "source_quote": "Tricky Tricki complex.",
+      "suggested_fix": "Το περίπλοκο σύμπλεγμα του Τρίκι.",
+      "translation_quote": "Το σύμπλεγμα του Τρίκι."
+    }
+  ],
+  "outcome": "quality_pass",
+  "reason": null,
+  "stage": "review1"
+}

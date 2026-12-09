@@ -1,0 +1,38 @@
+{
+  "provenance": {
+    "model": "gpt-6-luna",
+    "request_id": "ffa468b4-3ea0-43ea-89bf-3d675136564a",
+    "response_id": "chatcmpl-EtEoyCPIRisI0v9MDLrU681jaoVjb",
+    "usage": {
+      "completion_tokens": 880,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 721,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 11673,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 10570,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 12553
+    }
+  },
+  "received_at": "2026-12-09T17:11:27+00:00",
+  "result": {
+    "findings": [
+      {
+        "location": "Closing paragraph, final sentence",
+        "severity": "major",
+        "source_quote": "Are we rich and increased with goods, but in the end will find our name has been blotted from the book of life? ~Phil Haines",
+        "suggested_fix": "Add the omitted attribution to the end of the paragraph, preserving its existing placement and structure: „… aus dem Buch des Lebens getilgt wurde? ~Phil Haines“",
+        "translation_quote": "Sind wir reich und haben Güter im Überfluss, werden aber am Ende feststellen, dass unser Name aus dem Buch des Lebens getilgt wurde?"
+      }
+    ],
+    "findings_complete": true,
+    "passed": false,
+    "score": 94
+  }
+}

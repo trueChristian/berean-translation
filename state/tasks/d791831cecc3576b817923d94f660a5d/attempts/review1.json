@@ -1,0 +1,32 @@
+{
+  "received_at": "2026-12-09T17:11:38+00:00",
+  "response": {
+    "content": "{\"findings\":[{\"location\":\"HTML, Absatz 1\",\"severity\":\"major\",\"source_quote\":\"“we noticed from the Sunday before the classes began that there was revival in the air.”\",\"suggested_fix\":\"„Schon am Sonntag vor Beginn des Unterrichts bemerkten wir, dass Erweckung in der Luft lag.“\",\"translation_quote\":\"„Schon am Sonntag vor Beginn des Unterrichts bemerkten wir, dass Aufbruch in der Luft lag.“\"}],\"findings_complete\":true,\"passed\":false,\"score\":94}",
+    "content_bytes": 457,
+    "content_evidence_truncated": false,
+    "content_sha256": "31339810bbf214cd8a99c38bdc42fc4e9d60f31fa2ad8c2d2075cb41ea71a9a4",
+    "finish_reason": "stop",
+    "model": "gpt-6-luna",
+    "outcome": "structured_response",
+    "provider_failure": null,
+    "usage": {
+      "completion_tokens": 907,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 781,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 3122,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 2019,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 4029
+    }
+  },
+  "review_attempts": 1,
+  "stage": "review1",
+  "translation_attempts": 1
+}

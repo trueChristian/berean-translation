@@ -1,0 +1,32 @@
+{
+  "received_at": "2026-12-09T17:11:23+00:00",
+  "response": {
+    "content": "{\"findings\":[{\"location\":\"الفقرة الأخيرة\",\"severity\":\"minor\",\"source_quote\":\"Of all garments, none is so graceful, none wears so well, and none is so rare, as true humility.\",\"suggested_fix\":\"من بين كل الملابس، لا شيء أكثر أناقة، ولا شيء يحسن ارتداؤه مثل التواضع الحقيقي، ولا شيء أندر منه.\",\"translation_quote\":\"من بين كل الملابس، لا شيء أكثر أناقة، ولا شيء يدوم ارتداؤه أكثر، ولا شيء أندر من التواضع الحقيقي.\"}],\"findings_complete\":true,\"passed\":true,\"score\":98}",
+    "content_bytes": 632,
+    "content_evidence_truncated": false,
+    "content_sha256": "41189c570dfdfde6098b7c52ac09ccdfa0e4f2a73b5e3e793143092c1b84939a",
+    "finish_reason": "stop",
+    "model": "gpt-6-luna",
+    "outcome": "structured_response",
+    "provider_failure": null,
+    "usage": {
+      "completion_tokens": 472,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 331,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 2012,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 909,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 2484
+    }
+  },
+  "review_attempts": 1,
+  "stage": "review1",
+  "translation_attempts": 1
+}

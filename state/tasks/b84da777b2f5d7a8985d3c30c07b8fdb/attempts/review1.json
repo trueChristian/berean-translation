@@ -1,0 +1,32 @@
+{
+  "received_at": "2026-12-09T17:11:19+00:00",
+  "response": {
+    "content": "{\"findings\":[{\"location\":\"HTML, final poem, “Make straight in the desert, / a highway for our God.”\",\"severity\":\"minor\",\"source_quote\":\"Make straight in the desert,<br>a highway for our God.\",\"suggested_fix\":\"<br>....Maak in die woestyn<br>’n grootpad reguit vir ons God.\",\"translation_quote\":\"....Maak in die woestyn reguit,<br>’n grootpad vir ons God.\"}],\"findings_complete\":true,\"passed\":true,\"score\":98}",
+    "content_bytes": 415,
+    "content_evidence_truncated": false,
+    "content_sha256": "fe566b7287d8e3153ef7662ce1b47a2429a6fa16af0cb4bf75c23d7a896f8b69",
+    "finish_reason": "stop",
+    "model": "gpt-6-luna",
+    "outcome": "structured_response",
+    "provider_failure": null,
+    "usage": {
+      "completion_tokens": 558,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 433,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 1694,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 591,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 2252
+    }
+  },
+  "review_attempts": 1,
+  "stage": "review1",
+  "translation_attempts": 1
+}

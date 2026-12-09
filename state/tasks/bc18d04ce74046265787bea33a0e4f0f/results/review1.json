@@ -1,0 +1,45 @@
+{
+  "provenance": {
+    "model": "gpt-6-luna",
+    "request_id": "7ba8c822-c063-4427-b962-d731534d83d7",
+    "response_id": "chatcmpl-EtEnfYHyYv7dM3M4REXd4HQ2gaJHd",
+    "usage": {
+      "completion_tokens": 677,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 512,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 3219,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 2116,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 3896
+    }
+  },
+  "received_at": "2026-12-09T17:11:22+00:00",
+  "result": {
+    "findings": [
+      {
+        "location": "Poem, stanza 1, line 6",
+        "severity": "major",
+        "source_quote": "“They all need His cleansing”",
+        "suggested_fix": "سب کو اُس کی پاک کرنے والی صفائی درکار ہے؛ سب کو اُس کی روشنی درکار ہے۔",
+        "translation_quote": "“سب کو اُس کی پاکیزگی درکار ہے”"
+      },
+      {
+        "location": "Poem, stanza 4, line 3",
+        "severity": "major",
+        "source_quote": "“the hoarder next door”",
+        "suggested_fix": "پڑوس میں رہنے والا سامان جمع کرنے والا؛",
+        "translation_quote": "“ساتھ رہنے والا سامان جمع کرنے والا”"
+      }
+    ],
+    "findings_complete": true,
+    "passed": false,
+    "score": 92
+  }
+}

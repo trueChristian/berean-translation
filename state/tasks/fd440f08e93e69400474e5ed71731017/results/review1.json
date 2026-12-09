@@ -1,0 +1,38 @@
+{
+  "provenance": {
+    "model": "gpt-6-luna",
+    "request_id": "b446e816-e630-477b-9982-e2ec193d78eb",
+    "response_id": "chatcmpl-EtEpVSJQ52vl8nUuFtW8JN1s4Rwkm",
+    "usage": {
+      "completion_tokens": 493,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 398,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 7299,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 6196,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 7792
+    }
+  },
+  "received_at": "2026-12-09T17:12:05+00:00",
+  "result": {
+    "findings": [
+      {
+        "location": "Set 115, description",
+        "severity": "major",
+        "source_quote": "Sister Dora is a wife and a mother of two children.",
+        "suggested_fix": "বোন ডোরা একজন স্ত্রী এবং দুই সন্তানের মা।",
+        "translation_quote": "বোন ডোরা দুই সন্তানের স্ত্রী ও মা।"
+      }
+    ],
+    "findings_complete": true,
+    "passed": false,
+    "score": 93
+  }
+}

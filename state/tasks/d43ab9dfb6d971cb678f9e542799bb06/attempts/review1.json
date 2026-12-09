@@ -1,0 +1,32 @@
+{
+  "received_at": "2026-12-09T17:11:36+00:00",
+  "response": {
+    "content": "{\"findings\":[{\"location\":\"HTML, third poem paragraph, second line\",\"severity\":\"minor\",\"source_quote\":\"He went before the face of the Lord\",\"suggested_fix\":\"הוא הלך לפני האדון,\",\"translation_quote\":\"הוא הלך לפני אדון,\"}],\"findings_complete\":true,\"passed\":true,\"score\":98}",
+    "content_bytes": 299,
+    "content_evidence_truncated": false,
+    "content_sha256": "436579f8496ef61a9e8d2f750a405f5c2175de31e39cf4055299d1590faa552a",
+    "finish_reason": "stop",
+    "model": "gpt-6-luna",
+    "outcome": "structured_response",
+    "provider_failure": null,
+    "usage": {
+      "completion_tokens": 553,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 467,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 1662,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 559,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 2215
+    }
+  },
+  "review_attempts": 1,
+  "stage": "review1",
+  "translation_attempts": 1
+}

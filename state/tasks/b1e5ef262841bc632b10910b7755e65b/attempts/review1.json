@@ -1,0 +1,32 @@
+{
+  "received_at": "2026-12-09T17:11:16+00:00",
+  "response": {
+    "content": "{\"findings\":[{\"location\":\"শেষের দিকে, “মানসিক যন্ত্রণার” কারণে পরকীয়া? অংশে যিশুর উদ্ধৃতি\",\"severity\":\"major\",\"source_quote\":\"“if I be lifted up, I will draw all men unto me.”\",\"suggested_fix\":\"“আমি যখন ঊর্ধ্বে তোলা হব, তখন সকলকে আমার কাছে টানব।”\",\"translation_quote\":\"“আমি যখন ঊর্ধ্বে উঠব, তখন সকলকে আমার কাছে টানব।”\"},{\"location\":\"ভূমিকা, প্রথম অনুচ্ছেদ\",\"severity\":\"minor\",\"source_quote\":\"Alexander the Coppersmith.\",\"suggested_fix\":\"“আলেকজান্ডার তাম্রকার।”\",\"translation_quote\":\"আলেকজান্ডার কামার।\"}],\"findings_complete\":true,\"passed\":false,\"score\":93}",
+    "content_bytes": 947,
+    "content_evidence_truncated": false,
+    "content_sha256": "3d6039d095c4a02eba8013bccc9b182e36da658756c756ef1f81e127c6642e46",
+    "finish_reason": "stop",
+    "model": "gpt-6-luna",
+    "outcome": "structured_response",
+    "provider_failure": null,
+    "usage": {
+      "completion_tokens": 1028,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 833,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 27411,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 26308,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 28439
+    }
+  },
+  "review_attempts": 1,
+  "stage": "review1",
+  "translation_attempts": 1
+}

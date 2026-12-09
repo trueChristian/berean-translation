@@ -1,0 +1,14 @@
+{
+  "findings": [
+    {
+      "location": "HTML, first list, final bullet",
+      "severity": "major",
+      "source_quote": "God only asks us to point each person we meet to Him.",
+      "suggested_fix": "God só nos pede que apontemos para Ele cada pessoa que encontramos.",
+      "translation_quote": "Deus só nos pede que indiquemos a Ele cada pessoa que encontramos."
+    }
+  ],
+  "outcome": "quality_rejection",
+  "reason": null,
+  "stage": "review1"
+}

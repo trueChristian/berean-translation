@@ -1,0 +1,28 @@
+{
+  "findings": [
+    {
+      "location": "Párrafo 6",
+      "severity": "major",
+      "source_quote": "“the uncompromised mark (or the stigma) of real Christians”",
+      "suggested_fix": "«la marca irrenunciable (o el estigma) de los cristianos auténticos»",
+      "translation_quote": "«la marca innegociable (o el estigma) de los verdaderos cristianos»"
+    },
+    {
+      "location": "Párrafo 7",
+      "severity": "major",
+      "source_quote": "“Their only intention is to ‘be saved,’ not to be smitten.”",
+      "suggested_fix": "«Su única intención es “ser salvos”, no ser abatidos.»",
+      "translation_quote": "«Su única intención es “ser salvos”, no ser heridos.»"
+    },
+    {
+      "location": "Párrafo 9",
+      "severity": "major",
+      "source_quote": "“refusing the vinegar that would soften its pain”",
+      "suggested_fix": "«rechaza el vinagre que suavizaría su dolor»",
+      "translation_quote": "«rechaza el vinagre que aliviaría su dolor»"
+    }
+  ],
+  "outcome": "quality_rejection",
+  "reason": null,
+  "stage": "review1"
+}

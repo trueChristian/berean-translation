@@ -1,0 +1,32 @@
+{
+  "received_at": "2026-12-09T17:11:33+00:00",
+  "response": {
+    "content": "{\"findings\":[{\"location\":\"HTML, second lyric stanza, line 4\",\"severity\":\"minor\",\"source_quote\":\"On our souls Your graces shower.\",\"suggested_fix\":\"Stort uw genadegaven uit over onze zielen.\",\"translation_quote\":\"stort uw genade uit over onze ziel.\"}],\"findings_complete\":true,\"passed\":true,\"score\":97}",
+    "content_bytes": 301,
+    "content_evidence_truncated": false,
+    "content_sha256": "e271e6832a49b621d720e3a464467d2f195cb2de4f16ed50bd0444972010d2e7",
+    "finish_reason": "stop",
+    "model": "gpt-6-luna",
+    "outcome": "structured_response",
+    "provider_failure": null,
+    "usage": {
+      "completion_tokens": 527,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 437,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 1901,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 798,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 2428
+    }
+  },
+  "review_attempts": 1,
+  "stage": "review1",
+  "translation_attempts": 1
+}

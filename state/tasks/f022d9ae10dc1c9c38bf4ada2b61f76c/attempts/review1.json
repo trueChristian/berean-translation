@@ -1,0 +1,32 @@
+{
+  "received_at": "2026-12-09T17:11:56+00:00",
+  "response": {
+    "content": "{\"findings\":[{\"location\":\"HTML, paragraph beginning “As the week progressed”\",\"severity\":\"major\",\"source_quote\":\"“we were sensing the need for a real breaking among us”\",\"suggested_fix\":\"“voelden we dat er onder ons een echte verootmoediging nodig was”\",\"translation_quote\":\"“voelden we dat er onder ons een echte doorbraak nodig was”\"}],\"findings_complete\":true,\"passed\":false,\"score\":93}",
+    "content_bytes": 405,
+    "content_evidence_truncated": false,
+    "content_sha256": "046ee8f05a7794a76f4f1af0af48e7e22c1d79f822238924eba777287e99351a",
+    "finish_reason": "stop",
+    "model": "gpt-6-luna",
+    "outcome": "structured_response",
+    "provider_failure": null,
+    "usage": {
+      "completion_tokens": 691,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 576,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 3107,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 2004,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 3798
+    }
+  },
+  "review_attempts": 1,
+  "stage": "review1",
+  "translation_attempts": 1
+}

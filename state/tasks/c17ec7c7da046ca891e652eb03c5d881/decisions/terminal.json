@@ -1,0 +1,35 @@
+{
+  "findings": [
+    {
+      "location": "Paragraph beginning “Ihifadhi nyumba ikiwa rahisi na safi”",
+      "severity": "minor",
+      "source_quote": "your husband’s hard-earned wages",
+      "suggested_fix": "mshahara ambao mume wako ameupata kwa taabu",
+      "translation_quote": "mshahara ambao mume wako ameu pata kwa taabu"
+    },
+    {
+      "location": "Paragraph beginning “Wafundishe watoto wako. Je, una binti?”",
+      "severity": "minor",
+      "source_quote": "changing you from glory to glory",
+      "suggested_fix": "akubadilishe kutoka utukufu hadi utukufu",
+      "translation_quote": "akubadilishe kutoka utukufu hata utukufu"
+    },
+    {
+      "location": "Paragraph beginning “Rafiki wapendwa”",
+      "severity": "minor",
+      "source_quote": "Dear friends",
+      "suggested_fix": "Rafiki zangu wapendwa",
+      "translation_quote": "Rafiki wapendwa"
+    },
+    {
+      "location": "Paragraph beginning “Jambo la mwisho”",
+      "severity": "minor",
+      "source_quote": "The last thing I want to share with you",
+      "suggested_fix": "Jambo la mwisho ninalotaka kushiriki nawe",
+      "translation_quote": "Jambo la mwisho ninapotaka kushiriki nawe"
+    }
+  ],
+  "outcome": "complete",
+  "reason": null,
+  "stage": "terminal"
+}

@@ -1,0 +1,32 @@
+{
+  "received_at": "2026-12-09T17:11:34+00:00",
+  "response": {
+    "content": "{\"findings\":[{\"location\":\"Paragraph 3, quoted passage\",\"severity\":\"major\",\"source_quote\":\"“it’s the broken man.”\",\"suggested_fix\":\"Replace “mtu aliyevunjika moyo” with “mtu aliyevunjika” to preserve the sense of a person humbled or broken, rather than specifically heartbroken.\",\"translation_quote\":\"“ni mtu aliyevunjika moyo.”\"}],\"findings_complete\":true,\"passed\":false,\"score\":94}",
+    "content_bytes": 400,
+    "content_evidence_truncated": false,
+    "content_sha256": "9b55b5949f0e37542af97583af56b0d011b96815a6d0db3fdf4234ee3bd6cb3f",
+    "finish_reason": "stop",
+    "model": "gpt-6-luna",
+    "outcome": "structured_response",
+    "provider_failure": null,
+    "usage": {
+      "completion_tokens": 1032,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 916,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 4119,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 3016,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 5151
+    }
+  },
+  "review_attempts": 1,
+  "stage": "review1",
+  "translation_attempts": 1
+}

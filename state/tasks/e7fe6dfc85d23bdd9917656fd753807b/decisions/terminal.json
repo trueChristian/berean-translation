@@ -1,0 +1,21 @@
+{
+  "findings": [
+    {
+      "location": "Image 3 alt text",
+      "severity": "minor",
+      "source_quote": "A robed, bearded man seated on a rock beneath rays of light",
+      "suggested_fix": "Бородатый мужчина в одежде сидит на камне под лучами света",
+      "translation_quote": "Бородатый мужчина в одежде до пят сидит на камне под лучами света"
+    },
+    {
+      "location": "Section 1, paragraph beginning «Последуем его примеру»",
+      "severity": "minor",
+      "source_quote": "other challenging material that will grow us",
+      "suggested_fix": "другие материалы, побуждающие нас расти",
+      "translation_quote": "других трудных для осмысления материалов, которые помогут нам вырасти"
+    }
+  ],
+  "outcome": "complete",
+  "reason": null,
+  "stage": "terminal"
+}

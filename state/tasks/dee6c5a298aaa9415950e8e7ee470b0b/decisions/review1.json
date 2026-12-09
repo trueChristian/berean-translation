@@ -1,0 +1,14 @@
+{
+  "findings": [
+    {
+      "location": "Parágrafo após o ponto 1",
+      "severity": "minor",
+      "source_quote": "Moses’ aren’t made overnight.",
+      "suggested_fix": "Homens como Moisés não se formam da noite para o dia.",
+      "translation_quote": "Moisés não se forma da noite para o dia."
+    }
+  ],
+  "outcome": "quality_pass",
+  "reason": null,
+  "stage": "review1"
+}

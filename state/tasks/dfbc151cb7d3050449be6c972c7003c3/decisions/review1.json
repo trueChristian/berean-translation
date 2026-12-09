@@ -1,0 +1,14 @@
+{
+  "findings": [
+    {
+      "location": "Absatz beginnend „Josua wusste auch, wie weitläufig …“",
+      "severity": "major",
+      "source_quote": "There were thousands and thousands of acres and enemies yet to be conquered.",
+      "suggested_fix": "Noch Tausende und Abertausende Morgen Land und Feinde mussten erobert werden.",
+      "translation_quote": "Noch Tausende und Abertausende Morgenland und Feinde mussten erobert werden."
+    }
+  ],
+  "outcome": "quality_rejection",
+  "reason": null,
+  "stage": "review1"
+}

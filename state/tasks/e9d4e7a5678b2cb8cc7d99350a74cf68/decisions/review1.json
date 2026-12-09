@@ -1,0 +1,21 @@
+{
+  "findings": [
+    {
+      "location": "Second image, alt text",
+      "severity": "major",
+      "source_quote": "Engraving of an execution scene with figures and an axe in a town square.",
+      "suggested_fix": "नगर के चौक में लोगों और कुल्हाड़ी के साथ मृत्युदंड दिए जाने के दृश्य की नक्काशीदार तस्वीर।",
+      "translation_quote": "नगर के चौक में लोगों और कुल्हाड़ी के साथ फाँसी के दृश्य की नक्काशीदार तस्वीर।"
+    },
+    {
+      "location": "Paragraph beginning “The challenge that I would like to leave you with”",
+      "severity": "major",
+      "source_quote": "If the rapture was going to take care of everything, then why are people being martyred today?",
+      "suggested_fix": "यदि स्वर्गारोहण सब कुछ सँभालने वाला था, तो आज लोगों को शहीद क्यों किया जा रहा है?",
+      "translation_quote": "यदि सब कुछ सँभालने के लिए प्रभु का आगमन होने वाला था, तो आज लोगों को शहीद क्यों किया जा रहा है?"
+    }
+  ],
+  "outcome": "quality_rejection",
+  "reason": null,
+  "stage": "review1"
+}

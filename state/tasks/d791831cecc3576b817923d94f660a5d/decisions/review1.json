@@ -1,0 +1,14 @@
+{
+  "findings": [
+    {
+      "location": "HTML, Absatz 1",
+      "severity": "major",
+      "source_quote": "“we noticed from the Sunday before the classes began that there was revival in the air.”",
+      "suggested_fix": "„Schon am Sonntag vor Beginn des Unterrichts bemerkten wir, dass Erweckung in der Luft lag.“",
+      "translation_quote": "„Schon am Sonntag vor Beginn des Unterrichts bemerkten wir, dass Aufbruch in der Luft lag.“"
+    }
+  ],
+  "outcome": "quality_rejection",
+  "reason": null,
+  "stage": "review1"
+}

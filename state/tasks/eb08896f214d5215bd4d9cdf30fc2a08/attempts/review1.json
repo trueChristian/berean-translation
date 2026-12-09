@@ -1,0 +1,32 @@
+{
+  "received_at": "2026-12-09T17:11:52+00:00",
+  "response": {
+    "content": "{\"findings\":[{\"location\":\"HANS KARAKTÄR, paragraph beginning “En enkel definition…”\",\"severity\":\"minor\",\"source_quote\":\"“Even a child is known by his doings, whether they be good, or whether they be right.”\",\"suggested_fix\":\"”Redan genom sina gärningar blir ett barn känt, vare sig de är goda eller rätta.”\",\"translation_quote\":\"”Redan genom sina gärningar visar ett barn om dess handlande är rent och rätt.”\"},{\"location\":\"Sista stycket i avsnittet HANS KARAKTÄR\",\"severity\":\"minor\",\"source_quote\":\"“filled it with His prevailing power”\",\"suggested_fix\":\"“fyllde det med sin verksamma kraft”\",\"translation_quote\":\"“fyllde det med sin rådande kraft”\"}],\"findings_complete\":true,\"passed\":true,\"score\":98}",
+    "content_bytes": 743,
+    "content_evidence_truncated": false,
+    "content_sha256": "063b289798b74f893c88bf6db8766f9d1713902926f71fd5d59d6f90d9f77102",
+    "finish_reason": "stop",
+    "model": "gpt-6-luna",
+    "outcome": "structured_response",
+    "provider_failure": null,
+    "usage": {
+      "completion_tokens": 727,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 522,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 8382,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 7279,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 9109
+    }
+  },
+  "review_attempts": 1,
+  "stage": "review1",
+  "translation_attempts": 1
+}

@@ -1,0 +1,38 @@
+{
+  "provenance": {
+    "model": "gpt-6-luna",
+    "request_id": "d2219257-43ce-4952-8965-511988d73454",
+    "response_id": "chatcmpl-EtEnrHL44A6Bfuk5DncVcdSgYE7Rk",
+    "usage": {
+      "completion_tokens": 802,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 727,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 7300,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 6197,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 8102
+    }
+  },
+  "received_at": "2026-12-09T17:11:50+00:00",
+  "result": {
+    "findings": [
+      {
+        "location": "subtitle",
+        "severity": "minor",
+        "source_quote": "Seed Sower Award",
+        "suggested_fix": "Premio al seminatore",
+        "translation_quote": "Premio seminatore di semi"
+      }
+    ],
+    "findings_complete": true,
+    "passed": true,
+    "score": 99
+  }
+}

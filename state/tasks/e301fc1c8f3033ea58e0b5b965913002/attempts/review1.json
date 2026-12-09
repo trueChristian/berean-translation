@@ -1,0 +1,32 @@
+{
+  "received_at": "2026-12-09T17:11:46+00:00",
+  "response": {
+    "content": "{\"findings\":[{\"location\":\"Poem, stanza 5, line 2\",\"severity\":\"minor\",\"source_quote\":\"No praise, or honor, which are Thine\",\"suggested_fix\":\"Ingen lovprisning eller ära – de tillhör dig\",\"translation_quote\":\"Ingen ära eller berömmelse, för det tillhör dig\"}],\"findings_complete\":true,\"passed\":true,\"score\":98}",
+    "content_bytes": 316,
+    "content_evidence_truncated": false,
+    "content_sha256": "244f87c9c234bc1ccf894fd1c6f9cc0c318c2e777d59391eae34423f9d376605",
+    "finish_reason": "stop",
+    "model": "gpt-6-luna",
+    "outcome": "structured_response",
+    "provider_failure": null,
+    "usage": {
+      "completion_tokens": 810,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 707,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 2184,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 1081,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 2994
+    }
+  },
+  "review_attempts": 1,
+  "stage": "review1",
+  "translation_attempts": 1
+}

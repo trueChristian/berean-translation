@@ -5,7 +5,6 @@
   "autonomous_recovery": false,
   "base_html_sha256": null,
   "base_metadata_sha256": null,
-  "batch": "1624efc49e5a48839d43afc0314557ff",
   "campaign": "auto-6c199f742d26f47b500f94acd7b080da12ed2c765b6e472b6bea7fe78257e063",
   "created_at": "2026-12-04T10:59:01+00:00",
   "events": [
@@ -28,10 +27,45 @@
         },
         "total_tokens": 6401
       }
+    },
+    {
+      "model": "gpt-6-luna",
+      "stage": "review1",
+      "usage": {
+        "completion_tokens": 1050,
+        "completion_tokens_details": {
+          "accepted_prediction_tokens": 0,
+          "audio_tokens": 0,
+          "reasoning_tokens": 839,
+          "rejected_prediction_tokens": 0
+        },
+        "prompt_tokens": 6755,
+        "prompt_tokens_details": {
+          "audio_tokens": 0,
+          "cache_write_tokens": 5652,
+          "cached_tokens": 1100
+        },
+        "total_tokens": 7805
+      }
     }
   ],
   "failure_kind": "structured_response",
-  "findings": [],
+  "findings": [
+    {
+      "location": "Начальная цитата, строки 3–4",
+      "severity": "major",
+      "source_quote": "“But, let it be the hidden man of the heart / Even the ornament of a meek and quiet spirit”",
+      "suggested_fix": "но сокровенный человек сердца — украшение кроткого и тихого духа,",
+      "translation_quote": "«но сокровенный человек сердца, / нетленный, в кротком и молчаливом духе,»"
+    },
+    {
+      "location": "Абзац о детском стишке",
+      "severity": "minor",
+      "source_quote": "“I would rather see a sermon, than hear one any day”",
+      "suggested_fix": "«Я предпочёл бы увидеть проповедь, а не слушать её»",
+      "translation_quote": "«Лучше один раз увидеть проповедь, чем каждый день её слушать»"
+    }
+  ],
   "id": "ef985f43fa738feb1b2c422736944f1d",
   "issue_id": "c53b0f7b-c173-4882-b9b2-5e9fd1f4083d",
   "language": "rus",
@@ -120,11 +154,13 @@
     }
   },
   "protected": false,
+  "quality_score": 91,
   "rejection_reason": "Audit the full candidate against the authoritative English and substantiate each finding",
   "review_attempts": 1,
   "review_model": "gpt-6-luna",
+  "review_model_actual": "gpt-6-luna",
   "source_snapshot": "state/sources/3429a488f5d1de67217220bffdcf072c238e1ead0d360ba1c617852d01824056.json",
-  "stage": "review1",
+  "stage": "correct",
   "stage_budget": {
     "initial_stage": "translate",
     "max_candidate_bytes": 120000,
@@ -138,7 +174,7 @@
     "total_reserved_usd": 0.089004,
     "version": 1
   },
-  "status": "in_batch",
+  "status": "queued",
   "translation_attempts": 1,
   "translation_key": "6ff3de111ec3715f3fdb2988d75847429ccaaefc6dda558b9f7081aa3648e429",
   "translation_model_actual": "gpt-6-luna"

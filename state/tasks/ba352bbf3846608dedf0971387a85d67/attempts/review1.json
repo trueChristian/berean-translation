@@ -1,0 +1,32 @@
+{
+  "received_at": "2026-12-09T17:11:20+00:00",
+  "response": {
+    "content": "{\"findings\":[{\"location\":\"Paragraph 4, quotation about blessed circumstances\",\"severity\":\"major\",\"source_quote\":\"Blessed ill health that flings me upon the mighty virtue and healing that comes from Jesus, the Great Physician.\",\"suggested_fix\":\"ومبارك اعتلال الصحة الذي يلقي بي إلى القوة العظيمة والشفاء الآتيين من يسوع، الطبيب الأعظم.\",\"translation_quote\":\"ومبارض هو اعتلال الصحة الذي يلقي بي إلى القوة العظيمة والشفاء الآتيين من يسوع، الطبيب الأعظم.\"}],\"findings_complete\":true,\"passed\":false,\"score\":94}",
+    "content_bytes": 657,
+    "content_evidence_truncated": false,
+    "content_sha256": "81e065540168d8fccd508f272457767272925552ee45889167041c437a7a7ee1",
+    "finish_reason": "stop",
+    "model": "gpt-6-luna",
+    "outcome": "structured_response",
+    "provider_failure": null,
+    "usage": {
+      "completion_tokens": 578,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 437,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 3957,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 2854,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 4535
+    }
+  },
+  "review_attempts": 1,
+  "stage": "review1",
+  "translation_attempts": 1
+}

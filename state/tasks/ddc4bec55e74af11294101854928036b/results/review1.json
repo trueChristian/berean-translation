@@ -1,0 +1,38 @@
+{
+  "provenance": {
+    "model": "gpt-6-luna",
+    "request_id": "71a45060-3ba8-4fff-b354-a3e12136a430",
+    "response_id": "chatcmpl-EtEoE0OpJdmo692qXsrvfUhDxWJ0k",
+    "usage": {
+      "completion_tokens": 668,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 560,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 7330,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 6227,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 7998
+    }
+  },
+  "received_at": "2026-12-09T17:11:42+00:00",
+  "result": {
+    "findings": [
+      {
+        "location": "Paragraph under “Και το σημαντικότερο ...”",
+        "severity": "minor",
+        "source_quote": "“instant in season and out of season,”",
+        "suggested_fix": "«έτοιμες είτε σε κατάλληλη είτε σε ακατάλληλη στιγμή»",
+        "translation_quote": "«έτοιμες σε κάθε περίσταση»"
+      }
+    ],
+    "findings_complete": true,
+    "passed": true,
+    "score": 99
+  }
+}

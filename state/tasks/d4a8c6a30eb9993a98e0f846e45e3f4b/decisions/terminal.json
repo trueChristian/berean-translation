@@ -1,0 +1,21 @@
+{
+  "findings": [
+    {
+      "location": "Article, paragraph beginning «Når vi skiller oss fra verdens onde påvirkninger»",
+      "severity": "minor",
+      "source_quote": "The true Christian will hate the undress of American society.",
+      "suggested_fix": "Den sanne kristne vil hate den uanstendige påkledningen i det amerikanske samfunnet.",
+      "translation_quote": "Den sanne kristne vil hate den amerikanske samfunnets avkledning."
+    },
+    {
+      "location": "Poem, paragraph beginning «Så ba hun om behagelige og smarte teologer»",
+      "severity": "minor",
+      "source_quote": "So she called for pleasing and smart divines, / Deemed gifted and great and learned;",
+      "suggested_fix": "Så ba hun om behagelige og smarte forkynnere, / Ansett som begavede, store og lærde;",
+      "translation_quote": "Så ba hun om behagelige og smarte teologer, / Ansett som begavede, store og lærde;"
+    }
+  ],
+  "outcome": "complete",
+  "reason": null,
+  "stage": "terminal"
+}

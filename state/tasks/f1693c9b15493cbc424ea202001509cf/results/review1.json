@@ -1,0 +1,38 @@
+{
+  "provenance": {
+    "model": "gpt-6-luna",
+    "request_id": "62ec9006-47cc-4fa5-9e61-fffe79c69329",
+    "response_id": "chatcmpl-EtEngnIKWrvec2EjJ2Ow6NdSZyegY",
+    "usage": {
+      "completion_tokens": 518,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 450,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 2245,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 1142,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 2763
+    }
+  },
+  "received_at": "2026-12-09T17:11:57+00:00",
+  "result": {
+    "findings": [
+      {
+        "location": "title",
+        "severity": "minor",
+        "source_quote": "Tempted",
+        "suggested_fix": "لُبھایا گیا",
+        "translation_quote": "آزمائش میں پڑا"
+      }
+    ],
+    "findings_complete": true,
+    "passed": true,
+    "score": 98
+  }
+}

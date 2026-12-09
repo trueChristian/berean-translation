@@ -1,0 +1,14 @@
+{
+  "findings": [
+    {
+      "location": "Avsnittet som begynner «Tusen takk, tusen takk, tusen takk!»",
+      "severity": "major",
+      "source_quote": "It is godly and hard-hitting in self-denial and unworldliness.",
+      "suggested_fix": "Den er gudfryktig og går rett på sak om selvfornektelse og det å avstå fra verdslighet.",
+      "translation_quote": "Den er gudfryktig og går rett på sak om selvfornektelse og verdslighet."
+    }
+  ],
+  "outcome": "quality_rejection",
+  "reason": null,
+  "stage": "review1"
+}

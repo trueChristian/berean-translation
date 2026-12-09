@@ -1,0 +1,21 @@
+{
+  "findings": [
+    {
+      "location": "HANS KARAKTÄR, paragraph beginning “En enkel definition…”",
+      "severity": "minor",
+      "source_quote": "“Even a child is known by his doings, whether they be good, or whether they be right.”",
+      "suggested_fix": "”Redan genom sina gärningar blir ett barn känt, vare sig de är goda eller rätta.”",
+      "translation_quote": "”Redan genom sina gärningar visar ett barn om dess handlande är rent och rätt.”"
+    },
+    {
+      "location": "Sista stycket i avsnittet HANS KARAKTÄR",
+      "severity": "minor",
+      "source_quote": "“filled it with His prevailing power”",
+      "suggested_fix": "“fyllde det med sin verksamma kraft”",
+      "translation_quote": "“fyllde det med sin rådande kraft”"
+    }
+  ],
+  "outcome": "quality_pass",
+  "reason": null,
+  "stage": "review1"
+}

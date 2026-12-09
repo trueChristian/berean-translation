@@ -5,7 +5,6 @@
   "autonomous_recovery": false,
   "base_html_sha256": null,
   "base_metadata_sha256": null,
-  "batch": "1624efc49e5a48839d43afc0314557ff",
   "campaign": "auto-6c199f742d26f47b500f94acd7b080da12ed2c765b6e472b6bea7fe78257e063",
   "created_at": "2026-12-04T10:59:01+00:00",
   "events": [
@@ -28,10 +27,45 @@
         },
         "total_tokens": 12149
       }
+    },
+    {
+      "model": "gpt-6-luna",
+      "stage": "review1",
+      "usage": {
+        "completion_tokens": 932,
+        "completion_tokens_details": {
+          "accepted_prediction_tokens": 0,
+          "audio_tokens": 0,
+          "reasoning_tokens": 687,
+          "rejected_prediction_tokens": 0
+        },
+        "prompt_tokens": 12480,
+        "prompt_tokens_details": {
+          "audio_tokens": 0,
+          "cache_write_tokens": 11377,
+          "cached_tokens": 1100
+        },
+        "total_tokens": 13412
+      }
     }
   ],
   "failure_kind": "structured_response",
-  "findings": [],
+  "findings": [
+    {
+      "location": "Second image, alt text",
+      "severity": "major",
+      "source_quote": "Engraving of an execution scene with figures and an axe in a town square.",
+      "suggested_fix": "नगर के चौक में लोगों और कुल्हाड़ी के साथ मृत्युदंड दिए जाने के दृश्य की नक्काशीदार तस्वीर।",
+      "translation_quote": "नगर के चौक में लोगों और कुल्हाड़ी के साथ फाँसी के दृश्य की नक्काशीदार तस्वीर।"
+    },
+    {
+      "location": "Paragraph beginning “The challenge that I would like to leave you with”",
+      "severity": "major",
+      "source_quote": "If the rapture was going to take care of everything, then why are people being martyred today?",
+      "suggested_fix": "यदि स्वर्गारोहण सब कुछ सँभालने वाला था, तो आज लोगों को शहीद क्यों किया जा रहा है?",
+      "translation_quote": "यदि सब कुछ सँभालने के लिए प्रभु का आगमन होने वाला था, तो आज लोगों को शहीद क्यों किया जा रहा है?"
+    }
+  ],
   "id": "e9d4e7a5678b2cb8cc7d99350a74cf68",
   "issue_id": "c438f95a-c3cd-46ee-bbd5-a2d904c41870",
   "language": "hin",
@@ -120,11 +154,13 @@
     }
   },
   "protected": false,
+  "quality_score": 93,
   "rejection_reason": "Audit the full candidate against the authoritative English and substantiate each finding",
   "review_attempts": 1,
   "review_model": "gpt-6-luna",
+  "review_model_actual": "gpt-6-luna",
   "source_snapshot": "state/sources/cb766b933b4997a50f7601c042f522fa9a5568a47b367b700dfa70375a305cbd.json",
-  "stage": "review1",
+  "stage": "correct",
   "stage_budget": {
     "initial_stage": "translate",
     "max_candidate_bytes": 120000,
@@ -138,7 +174,7 @@
     "total_reserved_usd": 0.092025,
     "version": 1
   },
-  "status": "in_batch",
+  "status": "queued",
   "translation_attempts": 1,
   "translation_key": "4468639ec2400a34780dcfb3fda63579ddb914c21a503f8b30fa0936e34b818d",
   "translation_model_actual": "gpt-6-luna"

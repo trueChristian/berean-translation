@@ -1,0 +1,32 @@
+{
+  "received_at": "2026-12-09T17:11:34+00:00",
+  "response": {
+    "content": "{\"findings\":[{\"location\":\"Paragraph 4\",\"severity\":\"minor\",\"source_quote\":\"The brothers here tell me of how God really stretched them during these early years.\",\"suggested_fix\":\"Братья здесь рассказывают мне, как сильно Бог испытывал их в те первые годы.\",\"translation_quote\":\"Братья здесь рассказывают мне, как сильно Бог испытывал их и помогал им возрастать в те первые годы.\"},{\"location\":\"Paragraph beginning “Братья, оставившие эти пустые места…”\",\"severity\":\"minor\",\"source_quote\":\"Writing on this theme, Jeronime Käls wrote a letter from prison saying:\",\"suggested_fix\":\"Пиша на эту тему, Джерониме Кельс написал из тюрьмы письмо:\",\"translation_quote\":\"Пишя на эту тему, Джерониме Кельс написал из тюрьмы письмо:\"}],\"findings_complete\":true,\"passed\":true,\"score\":97}",
+    "content_bytes": 1049,
+    "content_evidence_truncated": false,
+    "content_sha256": "4b2635aabe0eba38268f34c1336151e7b656cfbf37d4211dce2c7ef4f4ff3f00",
+    "finish_reason": "stop",
+    "model": "gpt-6-luna",
+    "outcome": "structured_response",
+    "provider_failure": null,
+    "usage": {
+      "completion_tokens": 941,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 724,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 8049,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 6946,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 8990
+    }
+  },
+  "review_attempts": 1,
+  "stage": "review1",
+  "translation_attempts": 1
+}

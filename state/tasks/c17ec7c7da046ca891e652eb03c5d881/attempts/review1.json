@@ -1,0 +1,32 @@
+{
+  "received_at": "2026-12-09T17:11:24+00:00",
+  "response": {
+    "content": "{\"findings\":[{\"location\":\"Paragraph beginning “Ihifadhi nyumba ikiwa rahisi na safi”\",\"severity\":\"minor\",\"source_quote\":\"your husband’s hard-earned wages\",\"suggested_fix\":\"mshahara ambao mume wako ameupata kwa taabu\",\"translation_quote\":\"mshahara ambao mume wako ameu pata kwa taabu\"},{\"location\":\"Paragraph beginning “Wafundishe watoto wako. Je, una binti?”\",\"severity\":\"minor\",\"source_quote\":\"changing you from glory to glory\",\"suggested_fix\":\"akubadilishe kutoka utukufu hadi utukufu\",\"translation_quote\":\"akubadilishe kutoka utukufu hata utukufu\"},{\"location\":\"Paragraph beginning “Rafiki wapendwa”\",\"severity\":\"minor\",\"source_quote\":\"Dear friends\",\"suggested_fix\":\"Rafiki zangu wapendwa\",\"translation_quote\":\"Rafiki wapendwa\"},{\"location\":\"Paragraph beginning “Jambo la mwisho”\",\"severity\":\"minor\",\"source_quote\":\"The last thing I want to share with you\",\"suggested_fix\":\"Jambo la mwisho ninalotaka kushiriki nawe\",\"translation_quote\":\"Jambo la mwisho ninapotaka kushiriki nawe\"}],\"findings_complete\":true,\"passed\":true,\"score\":97}",
+    "content_bytes": 1054,
+    "content_evidence_truncated": false,
+    "content_sha256": "93946719b180b6a2cf7e95c0b0f083d58bc5943096090199699a83b17227c8e2",
+    "finish_reason": "stop",
+    "model": "gpt-6-luna",
+    "outcome": "structured_response",
+    "provider_failure": null,
+    "usage": {
+      "completion_tokens": 972,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 695,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 6245,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 5142,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 7217
+    }
+  },
+  "review_attempts": 1,
+  "stage": "review1",
+  "translation_attempts": 1
+}

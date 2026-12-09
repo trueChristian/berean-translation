@@ -1,0 +1,38 @@
+{
+  "provenance": {
+    "model": "gpt-6-luna",
+    "request_id": "2fae95c9-ded6-450c-9ca1-65849073a66e",
+    "response_id": "chatcmpl-EtEnorZsWG3lVskHnI45iNLTwid5R",
+    "usage": {
+      "completion_tokens": 553,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 467,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 1662,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 559,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 2215
+    }
+  },
+  "received_at": "2026-12-09T17:11:36+00:00",
+  "result": {
+    "findings": [
+      {
+        "location": "HTML, third poem paragraph, second line",
+        "severity": "minor",
+        "source_quote": "He went before the face of the Lord",
+        "suggested_fix": "הוא הלך לפני האדון,",
+        "translation_quote": "הוא הלך לפני אדון,"
+      }
+    ],
+    "findings_complete": true,
+    "passed": true,
+    "score": 98
+  }
+}

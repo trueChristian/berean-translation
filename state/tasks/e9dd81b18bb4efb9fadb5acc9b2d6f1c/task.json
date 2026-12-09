@@ -5,7 +5,6 @@
   "autonomous_recovery": false,
   "base_html_sha256": null,
   "base_metadata_sha256": null,
-  "batch": "1624efc49e5a48839d43afc0314557ff",
   "campaign": "auto-6c199f742d26f47b500f94acd7b080da12ed2c765b6e472b6bea7fe78257e063",
   "created_at": "2026-12-04T10:59:01+00:00",
   "events": [
@@ -28,10 +27,39 @@
         },
         "total_tokens": 1383
       }
+    },
+    {
+      "model": "gpt-6-luna",
+      "stage": "review1",
+      "usage": {
+        "completion_tokens": 488,
+        "completion_tokens_details": {
+          "accepted_prediction_tokens": 0,
+          "audio_tokens": 0,
+          "reasoning_tokens": 391,
+          "rejected_prediction_tokens": 0
+        },
+        "prompt_tokens": 1737,
+        "prompt_tokens_details": {
+          "audio_tokens": 0,
+          "cache_write_tokens": 634,
+          "cached_tokens": 1100
+        },
+        "total_tokens": 2225
+      }
     }
   ],
   "failure_kind": "structured_response",
-  "findings": [],
+  "findings": [
+    {
+      "location": "Poem, second stanza, first line after “O Master”",
+      "severity": "minor",
+      "source_quote": "To be consoled...as to console",
+      "suggested_fix": "להתנחם...אלא לנחם",
+      "translation_quote": "שינחמו אותי...אלא לנחם"
+    }
+  ],
+  "finished_at": "2026-12-09T17:11:52+00:00",
   "id": "e9dd81b18bb4efb9fadb5acc9b2d6f1c",
   "issue_id": "c438f95a-c3cd-46ee-bbd5-a2d904c41870",
   "language": "heb",
@@ -120,9 +148,11 @@
     }
   },
   "protected": false,
+  "quality_score": 98,
   "rejection_reason": "Audit the full candidate against the authoritative English and substantiate each finding",
   "review_attempts": 1,
   "review_model": "gpt-6-luna",
+  "review_model_actual": "gpt-6-luna",
   "source_snapshot": "state/sources/263116760d8c8c67f7ad1fd98d23a3aec43b65b3583c875f1ab8e1cba2c66238.json",
   "stage": "review1",
   "stage_budget": {
@@ -138,7 +168,7 @@
     "total_reserved_usd": 0.085848,
     "version": 1
   },
-  "status": "in_batch",
+  "status": "complete",
   "translation_attempts": 1,
   "translation_key": "4c1657a82cef2dff4e427e285c9ff4783acb85296ff46714cd17c1f02b03616d",
   "translation_model_actual": "gpt-6-luna"

@@ -1,0 +1,21 @@
+{
+  "findings": [
+    {
+      "location": "Poem, stanza 6, line 2",
+      "severity": "major",
+      "source_quote": "To strip our mock devotion bare;",
+      "suggested_fix": "a smascherare la nostra falsa devozione;",
+      "translation_quote": "a smascherare la nostra devozione derisoria;"
+    },
+    {
+      "location": "Poem, stanza 3, line 1",
+      "severity": "minor",
+      "source_quote": "Each passing year poor maid and king",
+      "suggested_fix": "Ogni anno che passa, la povera fanciulla e il re",
+      "translation_quote": "Ogni anno che passa, povera e re"
+    }
+  ],
+  "outcome": "quality_rejection",
+  "reason": null,
+  "stage": "review1"
+}

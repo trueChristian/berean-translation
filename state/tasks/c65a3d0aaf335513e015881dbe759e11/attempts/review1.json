@@ -1,0 +1,32 @@
+{
+  "received_at": "2026-12-09T17:11:27+00:00",
+  "response": {
+    "content": "{\"findings\":[{\"location\":\"첫 번째 이미지 대체 텍스트\",\"severity\":\"minor\",\"source_quote\":\"Cluster of roses\",\"suggested_fix\":\"장미가 모여 핀 모습\",\"translation_quote\":\"장미 한 송이의 무리\"}],\"findings_complete\":true,\"passed\":true,\"score\":98}",
+    "content_bytes": 266,
+    "content_evidence_truncated": false,
+    "content_sha256": "d177f36788e715e7459cc3aff5f47895f250e58060cf2c8134ed22608709dc2c",
+    "finish_reason": "stop",
+    "model": "gpt-6-luna",
+    "outcome": "structured_response",
+    "provider_failure": null,
+    "usage": {
+      "completion_tokens": 791,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 705,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 2241,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 1138,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 3032
+    }
+  },
+  "review_attempts": 1,
+  "stage": "review1",
+  "translation_attempts": 1
+}

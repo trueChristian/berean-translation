@@ -1,0 +1,45 @@
+{
+  "provenance": {
+    "model": "gpt-6-luna",
+    "request_id": "2b52257b-291b-4207-b64c-4e508f89472f",
+    "response_id": "chatcmpl-EtEnx0S76jBVebindEKKNK2Boqc95",
+    "usage": {
+      "completion_tokens": 663,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 399,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 5197,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 4094,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 5860
+    }
+  },
+  "received_at": "2026-12-09T17:11:24+00:00",
+  "result": {
+    "findings": [
+      {
+        "location": "HTML, paragraph on Brother Denny and C.S. Lewis",
+        "severity": "major",
+        "source_quote": "“he was holding local seances in his own home”",
+        "suggested_fix": "Replace “séances” with Urdu wording, for example: “وہ اپنے ہی گھر میں مقامی طور پر احضارِ ارواح کی نشستیں منعقد کر رہے تھے”",
+        "translation_quote": "“وہ اپنے ہی گھر میں مقامی طور پر séances منعقد کر رہے تھے”"
+      },
+      {
+        "location": "HTML, paragraph on Meekness 101",
+        "severity": "minor",
+        "source_quote": "“The study on Meekness 101 (Nov/Dec 2000, pg. 29) was also helpful.”",
+        "suggested_fix": "Use a consistent Urdu rendering, for example: “فروتنی 101 پر مطالعہ (نومبر/دسمبر 2000، صفحہ 29) بھی مددگار تھا۔”",
+        "translation_quote": "“می meekness 101 پر مطالعہ (نومبر/دسمبر 2000، صفحہ 29) بھی مددگار تھا۔”"
+      }
+    ],
+    "findings_complete": true,
+    "passed": false,
+    "score": 92
+  }
+}

@@ -1,0 +1,32 @@
+{
+  "received_at": "2026-12-09T17:11:26+00:00",
+  "response": {
+    "content": "{\"findings\":[{\"location\":\"가정에서 받은 훈련, 첫 문단\",\"severity\":\"major\",\"source_quote\":\"It was not an after thought for them.\",\"suggested_fix\":\"그들에게 그것은 나중에 덧붙인 생각이 아니었습니다.\",\"translation_quote\":\"그것은 그들에게 사후에 덧붙인 생각이 아니었습니다.\"}],\"findings_complete\":true,\"passed\":false,\"score\":94}",
+    "content_bytes": 379,
+    "content_evidence_truncated": false,
+    "content_sha256": "574ea7b75503cbaad4fb8c9ca02b24d7f4d6521606e7cb70da50c20ac1741834",
+    "finish_reason": "stop",
+    "model": "gpt-6-luna",
+    "outcome": "structured_response",
+    "provider_failure": null,
+    "usage": {
+      "completion_tokens": 938,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 827,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 8806,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 7703,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 9744
+    }
+  },
+  "review_attempts": 1,
+  "stage": "review1",
+  "translation_attempts": 1
+}

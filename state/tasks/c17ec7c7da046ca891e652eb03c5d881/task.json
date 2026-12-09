@@ -5,7 +5,6 @@
   "autonomous_recovery": false,
   "base_html_sha256": null,
   "base_metadata_sha256": null,
-  "batch": "1624efc49e5a48839d43afc0314557ff",
   "campaign": "auto-6c199f742d26f47b500f94acd7b080da12ed2c765b6e472b6bea7fe78257e063",
   "created_at": "2026-12-04T10:59:00+00:00",
   "events": [
@@ -28,10 +27,60 @@
         },
         "total_tokens": 5891
       }
+    },
+    {
+      "model": "gpt-6-luna",
+      "stage": "review1",
+      "usage": {
+        "completion_tokens": 972,
+        "completion_tokens_details": {
+          "accepted_prediction_tokens": 0,
+          "audio_tokens": 0,
+          "reasoning_tokens": 695,
+          "rejected_prediction_tokens": 0
+        },
+        "prompt_tokens": 6245,
+        "prompt_tokens_details": {
+          "audio_tokens": 0,
+          "cache_write_tokens": 5142,
+          "cached_tokens": 1100
+        },
+        "total_tokens": 7217
+      }
     }
   ],
   "failure_kind": "structured_response",
-  "findings": [],
+  "findings": [
+    {
+      "location": "Paragraph beginning “Ihifadhi nyumba ikiwa rahisi na safi”",
+      "severity": "minor",
+      "source_quote": "your husband’s hard-earned wages",
+      "suggested_fix": "mshahara ambao mume wako ameupata kwa taabu",
+      "translation_quote": "mshahara ambao mume wako ameu pata kwa taabu"
+    },
+    {
+      "location": "Paragraph beginning “Wafundishe watoto wako. Je, una binti?”",
+      "severity": "minor",
+      "source_quote": "changing you from glory to glory",
+      "suggested_fix": "akubadilishe kutoka utukufu hadi utukufu",
+      "translation_quote": "akubadilishe kutoka utukufu hata utukufu"
+    },
+    {
+      "location": "Paragraph beginning “Rafiki wapendwa”",
+      "severity": "minor",
+      "source_quote": "Dear friends",
+      "suggested_fix": "Rafiki zangu wapendwa",
+      "translation_quote": "Rafiki wapendwa"
+    },
+    {
+      "location": "Paragraph beginning “Jambo la mwisho”",
+      "severity": "minor",
+      "source_quote": "The last thing I want to share with you",
+      "suggested_fix": "Jambo la mwisho ninalotaka kushiriki nawe",
+      "translation_quote": "Jambo la mwisho ninapotaka kushiriki nawe"
+    }
+  ],
+  "finished_at": "2026-12-09T17:11:25+00:00",
   "id": "c17ec7c7da046ca891e652eb03c5d881",
   "issue_id": "c2a74b77-fa78-5891-9aa5-a22f70c4515d",
   "language": "swa",
@@ -120,9 +169,11 @@
     }
   },
   "protected": false,
+  "quality_score": 97,
   "rejection_reason": "Audit the full candidate against the authoritative English and substantiate each finding",
   "review_attempts": 1,
   "review_model": "gpt-6-luna",
+  "review_model_actual": "gpt-6-luna",
   "source_snapshot": "state/sources/442153906acf68e7099acc56f3615568d05b2f7548d894a0b706ecd6544043e1.json",
   "stage": "review1",
   "stage_budget": {
@@ -138,7 +189,7 @@
     "total_reserved_usd": 0.08863,
     "version": 1
   },
-  "status": "in_batch",
+  "status": "complete",
   "translation_attempts": 1,
   "translation_key": "e365998d90b58284d87f493fc8aef563761d33e3482efc7144879aa05a65c2d5",
   "translation_model_actual": "gpt-6-luna"

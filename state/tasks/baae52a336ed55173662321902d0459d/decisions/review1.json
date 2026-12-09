@@ -1,0 +1,21 @@
+{
+  "findings": [
+    {
+      "location": "القصيدة، المقطع الثاني، السطر الأخير",
+      "severity": "major",
+      "source_quote": "With lovely, longing swell.",
+      "suggested_fix": "بِتصاعدٍ جميلٍ يفيض بالشوق.",
+      "translation_quote": "بانتفاخٍ جميلٍ متوقٍ."
+    },
+    {
+      "location": "النص البديل للصورة الثانية",
+      "severity": "minor",
+      "source_quote": "Single rose with dark petals at its center",
+      "suggested_fix": "وردة منفردة في وسطها بتلات داكنة",
+      "translation_quote": "وردة منفردة تتوسطها بتلات داكنة"
+    }
+  ],
+  "outcome": "quality_rejection",
+  "reason": null,
+  "stage": "review1"
+}

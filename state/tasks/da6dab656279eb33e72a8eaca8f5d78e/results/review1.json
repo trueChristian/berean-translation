@@ -1,0 +1,52 @@
+{
+  "provenance": {
+    "model": "gpt-6-luna",
+    "request_id": "5136beca-fe04-4623-b2a0-fbdb7d62ad98",
+    "response_id": "chatcmpl-EtEoPepYnFJseJ4vBPGeHrqdQW2Hm",
+    "usage": {
+      "completion_tokens": 239,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 0,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 2706,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 1603,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 2945
+    }
+  },
+  "received_at": "2026-12-09T17:11:41+00:00",
+  "result": {
+    "findings": [
+      {
+        "location": "Párrafo 6",
+        "severity": "major",
+        "source_quote": "“the uncompromised mark (or the stigma) of real Christians”",
+        "suggested_fix": "«la marca irrenunciable (o el estigma) de los cristianos auténticos»",
+        "translation_quote": "«la marca innegociable (o el estigma) de los verdaderos cristianos»"
+      },
+      {
+        "location": "Párrafo 7",
+        "severity": "major",
+        "source_quote": "“Their only intention is to ‘be saved,’ not to be smitten.”",
+        "suggested_fix": "«Su única intención es “ser salvos”, no ser abatidos.»",
+        "translation_quote": "«Su única intención es “ser salvos”, no ser heridos.»"
+      },
+      {
+        "location": "Párrafo 9",
+        "severity": "major",
+        "source_quote": "“refusing the vinegar that would soften its pain”",
+        "suggested_fix": "«rechaza el vinagre que suavizaría su dolor»",
+        "translation_quote": "«rechaza el vinagre que aliviaría su dolor»"
+      }
+    ],
+    "findings_complete": true,
+    "passed": false,
+    "score": 92
+  }
+}

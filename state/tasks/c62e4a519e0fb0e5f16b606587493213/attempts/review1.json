@@ -1,0 +1,32 @@
+{
+  "received_at": "2026-12-09T17:11:26+00:00",
+  "response": {
+    "content": "{\"findings\":[{\"location\":\"두 번째 연, 첫 두 행\",\"severity\":\"minor\",\"source_quote\":\"When He is my mainstay, who gave up His all, / The things of this life will seem mundane and small\",\"suggested_fix\":\"자신의 모든 것을 내어 주신 그분이 내 버팀목이시라면 / 이 세상의 일들은 평범하고 하찮게 보이리라.\",\"translation_quote\":\"그분이 내 버팀목이시니, 자신의 모든 것을 내어 주신 그분이 계시면 / 이 세상의 일들은 평범하고 하찮게 보이리라.\"}],\"findings_complete\":true,\"passed\":true,\"score\":97}",
+    "content_bytes": 574,
+    "content_evidence_truncated": false,
+    "content_sha256": "e9d4fee2705f347470c9b1081db5e09bd5039c1afb4dbce8a96108478b9bcbf7",
+    "finish_reason": "stop",
+    "model": "gpt-6-luna",
+    "outcome": "structured_response",
+    "provider_failure": null,
+    "usage": {
+      "completion_tokens": 511,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 351,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 1811,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 708,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 2322
+    }
+  },
+  "review_attempts": 1,
+  "stage": "review1",
+  "translation_attempts": 1
+}

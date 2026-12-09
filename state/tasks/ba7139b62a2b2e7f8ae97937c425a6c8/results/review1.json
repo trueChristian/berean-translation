@@ -1,0 +1,38 @@
+{
+  "provenance": {
+    "model": "gpt-6-luna",
+    "request_id": "de9eee64-31d2-4ef8-a90a-e1698dd24dd3",
+    "response_id": "chatcmpl-EtEomKhMWY8BjT23KVqqVIyUuy8QY",
+    "usage": {
+      "completion_tokens": 764,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 597,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 9243,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 8140,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 10007
+    }
+  },
+  "received_at": "2026-12-09T17:11:20+00:00",
+  "result": {
+    "findings": [
+      {
+        "location": "Första stycket",
+        "severity": "minor",
+        "source_quote": "His position, rights, comforts, and very life were subservient to and were forfeited because of His desire that all would come to repentance.",
+        "suggested_fix": "Hans ställning, rättigheter, bekvämligheter och själva liv fick stå tillbaka och offrades på grund av hans önskan att alla skulle komma till omvändelse.",
+        "translation_quote": "Hans ställning, rättigheter, bekvämlighet och själva liv fick stå tillbaka och avstod han från på grund av sin önskan att alla skulle komma till omvändelse."
+      }
+    ],
+    "findings_complete": true,
+    "passed": true,
+    "score": 98
+  }
+}

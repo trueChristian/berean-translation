@@ -1,0 +1,21 @@
+{
+  "findings": [
+    {
+      "location": "Tozer quotation",
+      "severity": "major",
+      "source_quote": "“The new cross lets Adam live without interfering in his life.”",
+      "suggested_fix": "Ändra till exempelvis: ”Det nya korset låter Adam leva utan att det ingriper i hans liv.”",
+      "translation_quote": "”Det nya korset låter Adam leva utan att ingripa i hans liv.”"
+    },
+    {
+      "location": "Romarbrevet 6:2, citatet",
+      "severity": "major",
+      "source_quote": "“that the body of sin might be destroyed”",
+      "suggested_fix": "Ändra ”syndens kropp skulle berövas sin makt” till ”syndens kropp skulle tillintetgöras” eller en annan formulering som återger att den förstörs.",
+      "translation_quote": "”så att syndens kropp skulle berövas sin makt”"
+    }
+  ],
+  "outcome": "quality_rejection",
+  "reason": null,
+  "stage": "review1"
+}

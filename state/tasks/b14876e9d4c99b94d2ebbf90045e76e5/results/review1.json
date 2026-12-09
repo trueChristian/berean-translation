@@ -1,0 +1,38 @@
+{
+  "provenance": {
+    "model": "gpt-6-luna",
+    "request_id": "3f98ae80-59e6-4778-b11a-e5b6486a0792",
+    "response_id": "chatcmpl-EtEo0IHCwNH2AvVhwB5qiet8n9KKg",
+    "usage": {
+      "completion_tokens": 598,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 512,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 4638,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 3535,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 5236
+    }
+  },
+  "received_at": "2026-12-09T17:11:16+00:00",
+  "result": {
+    "findings": [
+      {
+        "location": "HTML, paragraph beginning “May we as wives…”",
+        "severity": "minor",
+        "source_quote": "May we as wives learn what it is…",
+        "suggested_fix": "Mogen wij als vrouwen leren…",
+        "translation_quote": "Moge wij als vrouwen leren…"
+      }
+    ],
+    "findings_complete": true,
+    "passed": true,
+    "score": 98
+  }
+}

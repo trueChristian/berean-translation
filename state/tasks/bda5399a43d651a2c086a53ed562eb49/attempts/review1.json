@@ -1,0 +1,32 @@
+{
+  "received_at": "2026-12-09T17:11:22+00:00",
+  "response": {
+    "content": "{\"findings\":[{\"location\":\"Абзац под заголовком «Как вы видите себя?»\",\"severity\":\"minor\",\"source_quote\":\"“our nothingness and His all-ness”\",\"suggested_fix\":\"«о нашем ничтожестве и о том, что Бог есть всё»\",\"translation_quote\":\"«нашем ничтожестве и Его всемогуществе»\"}],\"findings_complete\":true,\"passed\":true,\"score\":98}",
+    "content_bytes": 432,
+    "content_evidence_truncated": false,
+    "content_sha256": "a81a0a3a6e945b85356f4eba1e8ddfd6309fa5326031fe8c857394c27f5550cd",
+    "finish_reason": "stop",
+    "model": "gpt-6-luna",
+    "outcome": "structured_response",
+    "provider_failure": null,
+    "usage": {
+      "completion_tokens": 933,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 820,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 9240,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 8137,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 10173
+    }
+  },
+  "review_attempts": 1,
+  "stage": "review1",
+  "translation_attempts": 1
+}

@@ -1,0 +1,38 @@
+{
+  "provenance": {
+    "model": "gpt-6-luna",
+    "request_id": "822a92b7-4f9a-4b31-b39d-454382be8aed",
+    "response_id": "chatcmpl-EtEp8ehRXmrT6y5qIQ63y3Ea33Pdh",
+    "usage": {
+      "completion_tokens": 66,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 0,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 2805,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 1702,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 2871
+    }
+  },
+  "received_at": "2026-12-09T17:12:04+00:00",
+  "result": {
+    "findings": [
+      {
+        "location": "title",
+        "severity": "minor",
+        "source_quote": "Those Who Die Win",
+        "suggested_fix": "Dié wat sterf, wen",
+        "translation_quote": "Dié wat sterf, wen"
+      }
+    ],
+    "findings_complete": true,
+    "passed": true,
+    "score": 99
+  }
+}

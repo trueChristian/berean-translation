@@ -1,0 +1,52 @@
+{
+  "provenance": {
+    "model": "gpt-6-luna",
+    "request_id": "0cddb897-ad2a-4aa3-b31a-21287a03cc74",
+    "response_id": "chatcmpl-EtEoYtnk1m5Pj0s6FDRHwY4iKR2OK",
+    "usage": {
+      "completion_tokens": 785,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 512,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 4579,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 3476,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 5364
+    }
+  },
+  "received_at": "2026-12-09T17:11:26+00:00",
+  "result": {
+    "findings": [
+      {
+        "location": "First advice list, third item",
+        "severity": "major",
+        "source_quote": "Stop and minister to the sister who comes to your door.",
+        "suggested_fix": "עצרי ושרתי לאחות באמונה שמגיעה אל פתח ביתך. → עצרי וטפלי באחות באמונה שמגיעה אל פתח ביתך.",
+        "translation_quote": "עצרי ושרתי לאחות באמונה שמגיעה אל פתח ביתך."
+      },
+      {
+        "location": "First advice list, first item",
+        "severity": "major",
+        "source_quote": "You can offer the sacrifice of praise.",
+        "suggested_fix": "את יכולה להקריב קורבן תודה. → את יכולה להקריב קורבן הלל.",
+        "translation_quote": "את יכולה להקריב קורבן תודה."
+      },
+      {
+        "location": "First advice list, fifth item",
+        "severity": "minor",
+        "source_quote": "times of long feeding on the meat of the Word are difficult to find",
+        "suggested_fix": "שקשה למצוא זמנים ארוכים להזנה מבשר הדבר. → שקשה למצוא זמן ממושך להתעמק בדבר אלוהים ולהזין את הנפש.",
+        "translation_quote": "שקשה למצוא זמנים ארוכים להזנה מבשר הדבר."
+      }
+    ],
+    "findings_complete": true,
+    "passed": false,
+    "score": 91
+  }
+}

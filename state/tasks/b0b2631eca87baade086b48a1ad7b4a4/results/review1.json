@@ -1,0 +1,38 @@
+{
+  "provenance": {
+    "model": "gpt-6-luna",
+    "request_id": "bda5055a-b964-491c-b7fa-b0e73c15416a",
+    "response_id": "chatcmpl-EtEnnMfBGINKOhqHs5IoZBX8KQ3Jx",
+    "usage": {
+      "completion_tokens": 556,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 456,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 3129,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 2026,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 3685
+    }
+  },
+  "received_at": "2026-12-09T17:11:15+00:00",
+  "result": {
+    "findings": [
+      {
+        "location": "Paragraf 7",
+        "severity": "minor",
+        "source_quote": "Mose dismissed the meeting for any who wanted to leave.",
+        "suggested_fix": "Mose mempersilakan siapa pun yang ingin pergi untuk meninggalkan pertemuan.",
+        "translation_quote": "Mose menutup pertemuan bagi siapa pun yang ingin pergi."
+      }
+    ],
+    "findings_complete": true,
+    "passed": true,
+    "score": 98
+  }
+}

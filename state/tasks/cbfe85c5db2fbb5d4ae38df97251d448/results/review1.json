@@ -1,0 +1,38 @@
+{
+  "provenance": {
+    "model": "gpt-6-luna",
+    "request_id": "1f500c30-88e0-497e-a5ec-0534e5c20853",
+    "response_id": "chatcmpl-EtEnfikjNGoW1c0KF0dUMZyfPE9MG",
+    "usage": {
+      "completion_tokens": 896,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 683,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 9189,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 8086,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 10085
+    }
+  },
+  "received_at": "2026-12-09T17:11:29+00:00",
+  "result": {
+    "findings": [
+      {
+        "location": "Article, paragraph beginning “Ek het geleer en leer steeds”",
+        "severity": "major",
+        "source_quote": "“not to look to my husband, to my children or to my friends for help—but rather to ‘look unto the hills’”",
+        "suggested_fix": "“Ek het geleer en leer steeds om nie by my man, my kinders of my vriende hulp te soek nie, maar eerder om <em>‘my oë op te slaan na die berge: waarvandaan sal my hulp kom? My hulp is van die Here, wat hemel en aarde gemaak het.’ Psalm 121:1-2</em>”",
+        "translation_quote": "“om nie my man, my kinders of my vriende om hulp aan te sien nie, maar eerder om ‘my oë op te slaan na die berge’”"
+      }
+    ],
+    "findings_complete": true,
+    "passed": false,
+    "score": 94
+  }
+}

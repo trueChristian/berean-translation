@@ -1,0 +1,32 @@
+{
+  "received_at": "2026-12-09T17:11:19+00:00",
+  "response": {
+    "content": "{\"findings\":[{\"location\":\"HTML, second figure figcaption\",\"severity\":\"minor\",\"source_quote\":\"Charity<br>Gospel<br>Tape Ministry\",\"suggested_fix\":\"Charity<br>evangelisk<br>bandverksamhet\",\"translation_quote\":\"Välgörenhetens<br>evangeliska<br>bandverksamhet\"}],\"findings_complete\":true,\"passed\":true,\"score\":97}",
+    "content_bytes": 311,
+    "content_evidence_truncated": false,
+    "content_sha256": "cead7a34405ffc954ca83dea2a943113f77a19e13c82bc967afa0d7968a4c3b6",
+    "finish_reason": "stop",
+    "model": "gpt-6-luna",
+    "outcome": "structured_response",
+    "provider_failure": null,
+    "usage": {
+      "completion_tokens": 505,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 406,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 2774,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 1671,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 3279
+    }
+  },
+  "review_attempts": 1,
+  "stage": "review1",
+  "translation_attempts": 1
+}

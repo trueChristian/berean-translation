@@ -1,0 +1,28 @@
+{
+  "findings": [
+    {
+      "location": "First advice list, third item",
+      "severity": "major",
+      "source_quote": "Stop and minister to the sister who comes to your door.",
+      "suggested_fix": "עצרי ושרתי לאחות באמונה שמגיעה אל פתח ביתך. → עצרי וטפלי באחות באמונה שמגיעה אל פתח ביתך.",
+      "translation_quote": "עצרי ושרתי לאחות באמונה שמגיעה אל פתח ביתך."
+    },
+    {
+      "location": "First advice list, first item",
+      "severity": "major",
+      "source_quote": "You can offer the sacrifice of praise.",
+      "suggested_fix": "את יכולה להקריב קורבן תודה. → את יכולה להקריב קורבן הלל.",
+      "translation_quote": "את יכולה להקריב קורבן תודה."
+    },
+    {
+      "location": "First advice list, fifth item",
+      "severity": "minor",
+      "source_quote": "times of long feeding on the meat of the Word are difficult to find",
+      "suggested_fix": "שקשה למצוא זמנים ארוכים להזנה מבשר הדבר. → שקשה למצוא זמן ממושך להתעמק בדבר אלוהים ולהזין את הנפש.",
+      "translation_quote": "שקשה למצוא זמנים ארוכים להזנה מבשר הדבר."
+    }
+  ],
+  "outcome": "quality_rejection",
+  "reason": null,
+  "stage": "review1"
+}

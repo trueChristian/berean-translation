@@ -1,0 +1,21 @@
+{
+  "findings": [
+    {
+      "location": "Poem, first stanza, line 2",
+      "severity": "minor",
+      "source_quote": "To heed and obey,",
+      "suggested_fix": "Kufuata maagizo yake, kuyazingatia na kuyatii,",
+      "translation_quote": "Kufuata maagizo yake, kuyasikia na kuyatii,"
+    },
+    {
+      "location": "Poem, second stanza, line 2",
+      "severity": "minor",
+      "source_quote": "When He is my mainstay,",
+      "suggested_fix": "Anapokuwa tegemeo langu, yeye aliyejitoa kikamilifu,",
+      "translation_quote": "Atakapokuwa tegemeo langu, yeye aliyejitoa kikamilifu,"
+    }
+  ],
+  "outcome": "quality_pass",
+  "reason": null,
+  "stage": "review1"
+}

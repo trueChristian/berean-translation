@@ -1,0 +1,14 @@
+{
+  "findings": [
+    {
+      "location": "HTML, paragraphe 6",
+      "severity": "minor",
+      "source_quote": "This cross must be the uncompromised mark (or the stigma) of real Christians.",
+      "suggested_fix": "Cette croix doit être la marque incontournable (ou le <em>stigma</em>) des vrais chrétiens.",
+      "translation_quote": "Cette croix doit être la marque intransigeante (ou le <em>stigma</em>) des vrais chrétiens."
+    }
+  ],
+  "outcome": "quality_pass",
+  "reason": null,
+  "stage": "review1"
+}

@@ -1,0 +1,14 @@
+{
+  "findings": [
+    {
+      "location": "Article HTML, “Orodha ya Mashahidi” paragraph",
+      "severity": "major",
+      "source_quote": "“It is quite a sobering sight to see.”",
+      "suggested_fix": "Replace “Ni jambo la kutia moyo kwa uzito kutazama.” with “Ni jambo la kusikitisha na kutia uzito moyoni kuliona.”",
+      "translation_quote": "“Ni jambo la kutia moyo kwa uzito kutazama.”"
+    }
+  ],
+  "outcome": "quality_rejection",
+  "reason": null,
+  "stage": "review1"
+}

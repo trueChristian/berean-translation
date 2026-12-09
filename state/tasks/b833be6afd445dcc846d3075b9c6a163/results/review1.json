@@ -1,0 +1,38 @@
+{
+  "provenance": {
+    "model": "gpt-6-luna",
+    "request_id": "dbf746c8-70a2-4374-887a-37231f28ca03",
+    "response_id": "chatcmpl-EtEoUkTUmrxqDqSQYrZjbTdWJJJt0",
+    "usage": {
+      "completion_tokens": 755,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 617,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 2396,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 1293,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 3151
+    }
+  },
+  "received_at": "2026-12-09T17:11:19+00:00",
+  "result": {
+    "findings": [
+      {
+        "location": "HTML, final paragraph (Scripture quotation)",
+        "severity": "minor",
+        "source_quote": "There is a way that seemeth right unto a man, but the end thereof are the ways of death.",
+        "suggested_fix": "<strong>‘Er is een weg die iemand juist lijkt, maar het einde ervan voert naar de dood.’</strong>",
+        "translation_quote": "<strong>‘Soms lijkt een weg iemand recht, maar het einde ervan voert naar de dood.’</strong>"
+      }
+    ],
+    "findings_complete": true,
+    "passed": true,
+    "score": 97
+  }
+}

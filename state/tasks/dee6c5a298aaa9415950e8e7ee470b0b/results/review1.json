@@ -1,0 +1,38 @@
+{
+  "provenance": {
+    "model": "gpt-6-luna",
+    "request_id": "41ead527-ba2a-4f81-81bf-62effff055fa",
+    "response_id": "chatcmpl-EtEngQj0SIBxY3v0UypqqdJYvRPNy",
+    "usage": {
+      "completion_tokens": 810,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 711,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 10005,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 8902,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 10815
+    }
+  },
+  "received_at": "2026-12-09T17:11:43+00:00",
+  "result": {
+    "findings": [
+      {
+        "location": "Parágrafo após o ponto 1",
+        "severity": "minor",
+        "source_quote": "Moses’ aren’t made overnight.",
+        "suggested_fix": "Homens como Moisés não se formam da noite para o dia.",
+        "translation_quote": "Moisés não se forma da noite para o dia."
+      }
+    ],
+    "findings_complete": true,
+    "passed": true,
+    "score": 98
+  }
+}

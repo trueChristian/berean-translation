@@ -1,0 +1,21 @@
+{
+  "findings": [
+    {
+      "location": "Absatz 6, Zitat über Selbstabwertung",
+      "severity": "major",
+      "source_quote": "The belittler is chagrined that one as obviously superior as he should not have done better",
+      "suggested_fix": "Wer sich selbst herabsetzt, ist gekränkt, dass er, der doch offensichtlich überlegen ist, nicht besser abgeschnitten hat",
+      "translation_quote": "Wer sich selbst herabsetzt, ist gekränkt, dass jemand, der so offensichtlich überlegen ist wie er, nicht besser abgeschnitten hat"
+    },
+    {
+      "location": "Absatz 7, erste Regel des Kinderklubs",
+      "severity": "major",
+      "source_quote": "Nobody act big, nobody act small, everybody act medium.",
+      "suggested_fix": "Niemand soll sich groß machen, niemand soll sich klein machen, jeder soll sich durchschnittlich verhalten.",
+      "translation_quote": "Niemand soll sich groß machen, niemand soll sich klein machen, jeder soll sich mittelmäßig geben."
+    }
+  ],
+  "outcome": "quality_rejection",
+  "reason": null,
+  "stage": "review1"
+}

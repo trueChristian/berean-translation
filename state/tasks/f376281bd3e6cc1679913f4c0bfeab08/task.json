@@ -5,7 +5,6 @@
   "autonomous_recovery": false,
   "base_html_sha256": null,
   "base_metadata_sha256": null,
-  "batch": "1624efc49e5a48839d43afc0314557ff",
   "campaign": "auto-6c199f742d26f47b500f94acd7b080da12ed2c765b6e472b6bea7fe78257e063",
   "created_at": "2026-12-04T10:59:02+00:00",
   "events": [
@@ -28,10 +27,39 @@
         },
         "total_tokens": 2120
       }
+    },
+    {
+      "model": "gpt-6-luna",
+      "stage": "review1",
+      "usage": {
+        "completion_tokens": 745,
+        "completion_tokens_details": {
+          "accepted_prediction_tokens": 0,
+          "audio_tokens": 0,
+          "reasoning_tokens": 642,
+          "rejected_prediction_tokens": 0
+        },
+        "prompt_tokens": 2270,
+        "prompt_tokens_details": {
+          "audio_tokens": 0,
+          "cache_write_tokens": 1167,
+          "cached_tokens": 1100
+        },
+        "total_tokens": 3015
+      }
     }
   ],
   "failure_kind": "structured_response",
-  "findings": [],
+  "findings": [
+    {
+      "location": "시 3행",
+      "severity": "minor",
+      "source_quote": "We cannot call it less than godless sin",
+      "suggested_fix": "이를 불경건한 죄라고밖에 할 수 없습니다",
+      "translation_quote": "이를 경건하지 못한 죄보다 가벼운 것이라 할 수 없습니다"
+    }
+  ],
+  "finished_at": "2026-12-09T17:11:58+00:00",
   "id": "f376281bd3e6cc1679913f4c0bfeab08",
   "issue_id": "c53b0f7b-c173-4882-b9b2-5e9fd1f4083d",
   "language": "kor",
@@ -120,9 +148,11 @@
     }
   },
   "protected": false,
+  "quality_score": 97,
   "rejection_reason": "Audit the full candidate against the authoritative English and substantiate each finding",
   "review_attempts": 1,
   "review_model": "gpt-6-luna",
+  "review_model_actual": "gpt-6-luna",
   "source_snapshot": "state/sources/76d2436eb5abf10c3e90aa0e592c91674b8f4f03ddbf878281df87ff080ce9db.json",
   "stage": "review1",
   "stage_budget": {
@@ -138,7 +168,7 @@
     "total_reserved_usd": 0.086078,
     "version": 1
   },
-  "status": "in_batch",
+  "status": "complete",
   "translation_attempts": 1,
   "translation_key": "119ca99707640a3708508e498c47718f7cca4486211233b0bb6934b14bd68eed",
   "translation_model_actual": "gpt-6-luna"

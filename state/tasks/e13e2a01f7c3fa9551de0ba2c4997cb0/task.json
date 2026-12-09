@@ -5,7 +5,6 @@
   "autonomous_recovery": false,
   "base_html_sha256": null,
   "base_metadata_sha256": null,
-  "batch": "1624efc49e5a48839d43afc0314557ff",
   "campaign": "auto-6c199f742d26f47b500f94acd7b080da12ed2c765b6e472b6bea7fe78257e063",
   "created_at": "2026-12-04T10:59:00+00:00",
   "events": [
@@ -28,10 +27,46 @@
         },
         "total_tokens": 12371
       }
+    },
+    {
+      "model": "gpt-6-luna",
+      "stage": "review1",
+      "usage": {
+        "completion_tokens": 986,
+        "completion_tokens_details": {
+          "accepted_prediction_tokens": 0,
+          "audio_tokens": 0,
+          "reasoning_tokens": 753,
+          "rejected_prediction_tokens": 0
+        },
+        "prompt_tokens": 12700,
+        "prompt_tokens_details": {
+          "audio_tokens": 0,
+          "cache_write_tokens": 11597,
+          "cached_tokens": 1100
+        },
+        "total_tokens": 13686
+      }
     }
   ],
   "failure_kind": "structured_response",
-  "findings": [],
+  "findings": [
+    {
+      "location": "प्रारंभिक उद्धरण, मत्ती 7:16-21",
+      "severity": "minor",
+      "source_quote": "But a corrupt tree bringeth forth evil fruit. ... Neither can a corrupt tree bring forth good fruit.",
+      "suggested_fix": "दोनों स्थानों पर “निकम्मा पेड़” के स्थान पर “भ्रष्ट पेड़” या “बुरा पेड़” लिखें।",
+      "translation_quote": "परन्तु निकम्मा पेड़ बुरा फल लाता है। ... और न ही निकम्मा पेड़ अच्छा फल ला सकता है।"
+    },
+    {
+      "location": "पहला अनुच्छेद",
+      "severity": "minor",
+      "source_quote": "and was known by all as a radical.",
+      "suggested_fix": "“सब उन्हें एक उग्र व्यक्ति के रूप में जानते थे” लिखें; स्रोत में “सुधारक” होने का उल्लेख नहीं है।",
+      "translation_quote": "और सब उन्हें एक उग्र सुधारक के रूप में जानते थे।"
+    }
+  ],
+  "finished_at": "2026-12-09T17:11:45+00:00",
   "id": "e13e2a01f7c3fa9551de0ba2c4997cb0",
   "issue_id": "c438f95a-c3cd-46ee-bbd5-a2d904c41870",
   "language": "hin",
@@ -120,9 +155,11 @@
     }
   },
   "protected": false,
+  "quality_score": 97,
   "rejection_reason": "Audit the full candidate against the authoritative English and substantiate each finding",
   "review_attempts": 1,
   "review_model": "gpt-6-luna",
+  "review_model_actual": "gpt-6-luna",
   "source_snapshot": "state/sources/265737723e6e967e2333bf46d9a10cd86fd316b01e89c3509ede68b942b7c844.json",
   "stage": "review1",
   "stage_budget": {
@@ -138,7 +175,7 @@
     "total_reserved_usd": 0.128241,
     "version": 1
   },
-  "status": "in_batch",
+  "status": "complete",
   "translation_attempts": 1,
   "translation_key": "e16082cd5617daae2268b250fd23d6754243a47f94c4b4e1169db845689b0a0d",
   "translation_model_actual": "gpt-6-luna"

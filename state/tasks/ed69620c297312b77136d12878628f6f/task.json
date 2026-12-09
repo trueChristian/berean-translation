@@ -5,7 +5,6 @@
   "autonomous_recovery": false,
   "base_html_sha256": null,
   "base_metadata_sha256": null,
-  "batch": "1624efc49e5a48839d43afc0314557ff",
   "campaign": "auto-6c199f742d26f47b500f94acd7b080da12ed2c765b6e472b6bea7fe78257e063",
   "created_at": "2026-12-04T10:59:01+00:00",
   "events": [
@@ -28,10 +27,39 @@
         },
         "total_tokens": 4193
       }
+    },
+    {
+      "model": "gpt-6-luna",
+      "stage": "review1",
+      "usage": {
+        "completion_tokens": 696,
+        "completion_tokens_details": {
+          "accepted_prediction_tokens": 0,
+          "audio_tokens": 0,
+          "reasoning_tokens": 543,
+          "rejected_prediction_tokens": 0
+        },
+        "prompt_tokens": 4547,
+        "prompt_tokens_details": {
+          "audio_tokens": 0,
+          "cache_write_tokens": 3444,
+          "cached_tokens": 1100
+        },
+        "total_tokens": 5243
+      }
     }
   ],
   "failure_kind": "structured_response",
-  "findings": [],
+  "findings": [
+    {
+      "location": "Paragraph beginning “Dina små stunder räknas”",
+      "severity": "minor",
+      "source_quote": "“He gathers them up as they fall one by one and sees them as the whole basketful they will be.”",
+      "suggested_fix": "“Han samlar upp dem när de faller, en efter en, och ser dem som en hel korg full av det de kommer att bli.”",
+      "translation_quote": "“Han samlar upp dem när de faller, en efter en, och ser dem som hela den korg de kommer att bli.”"
+    }
+  ],
+  "finished_at": "2026-12-09T17:11:54+00:00",
   "id": "ed69620c297312b77136d12878628f6f",
   "issue_id": "c438f95a-c3cd-46ee-bbd5-a2d904c41870",
   "language": "swe",
@@ -120,9 +148,11 @@
     }
   },
   "protected": false,
+  "quality_score": 98,
   "rejection_reason": "Audit the full candidate against the authoritative English and substantiate each finding",
   "review_attempts": 1,
   "review_model": "gpt-6-luna",
+  "review_model_actual": "gpt-6-luna",
   "source_snapshot": "state/sources/a1cbe3dc4195374a6c90a11153c82e1065d7048b5e1f375b84a97f2fff80ad87.json",
   "stage": "review1",
   "stage_budget": {
@@ -138,7 +168,7 @@
     "total_reserved_usd": 0.087495,
     "version": 1
   },
-  "status": "in_batch",
+  "status": "complete",
   "translation_attempts": 1,
   "translation_key": "cab7d2acf99710444bfa1190b39026e286fe9ef9ec86f8769344724330f06e1c",
   "translation_model_actual": "gpt-6-luna"

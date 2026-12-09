@@ -1,0 +1,38 @@
+{
+  "provenance": {
+    "model": "gpt-6-luna",
+    "request_id": "451100d3-7132-4c76-9fc0-65afa886dc9d",
+    "response_id": "chatcmpl-EtEo0ZTVgTGCBnL6TKZWYRxUdOlnE",
+    "usage": {
+      "completion_tokens": 693,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 608,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 4540,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 3437,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 5233
+    }
+  },
+  "received_at": "2026-12-09T17:11:38+00:00",
+  "result": {
+    "findings": [
+      {
+        "location": "Second bullet list, item 5",
+        "severity": "minor",
+        "source_quote": "“your fellow women”",
+        "suggested_fix": "„deinen Mitfrauen“",
+        "translation_quote": "„deinen Mitmenschen“"
+      }
+    ],
+    "findings_complete": true,
+    "passed": true,
+    "score": 99
+  }
+}

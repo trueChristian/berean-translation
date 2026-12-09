@@ -1,0 +1,32 @@
+{
+  "received_at": "2026-12-09T17:11:14+00:00",
+  "response": {
+    "content": "{\"findings\":[{\"location\":\"Paragraph quoting Philippians 2:5–8\",\"severity\":\"minor\",\"source_quote\":\"“thought it not robbery to be equal with God”\",\"suggested_fix\":\"Replace the phrase with a clear contemporary rendering, for example: ״לא ראה בשוויון לאלוהים דבר שיש לנצלו״.\",\"translation_quote\":\"״לא חשב לשלל את היותו שווה לאלוהים״\"}],\"findings_complete\":true,\"passed\":true,\"score\":98}",
+    "content_bytes": 449,
+    "content_evidence_truncated": false,
+    "content_sha256": "19b84d8446dfd979897e3c5285a38dbe378a3490f21be315ab99c7eef7bf2bf1",
+    "finish_reason": "stop",
+    "model": "gpt-6-luna",
+    "outcome": "structured_response",
+    "provider_failure": null,
+    "usage": {
+      "completion_tokens": 828,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 703,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 6517,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 5414,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 7345
+    }
+  },
+  "review_attempts": 1,
+  "stage": "review1",
+  "translation_attempts": 1
+}

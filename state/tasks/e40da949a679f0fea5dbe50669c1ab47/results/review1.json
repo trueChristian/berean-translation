@@ -1,0 +1,45 @@
+{
+  "provenance": {
+    "model": "gpt-6-luna",
+    "request_id": "627a9ebb-8f8e-42d6-8fee-4f8ad89867f2",
+    "response_id": "chatcmpl-EtEo8sRoDBaRm29aBV3igJmdBfr3r",
+    "usage": {
+      "completion_tokens": 794,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 627,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 5225,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 4122,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 6019
+    }
+  },
+  "received_at": "2026-12-09T17:11:48+00:00",
+  "result": {
+    "findings": [
+      {
+        "location": "Definition of „Verlästert“",
+        "severity": "minor",
+        "source_quote": "“Blasphemed—to speak impiously”",
+        "suggested_fix": "„Verlästert – gotteslästerlich sprechen; Worte gebrauchen, um …“",
+        "translation_quote": "„Verlästert – respektlos sprechen“"
+      },
+      {
+        "location": "Paragraph beginning „Während dieser Zeit mussten viele Frauen …“",
+        "severity": "minor",
+        "source_quote": "“Until the late 19th century”",
+        "suggested_fix": "„Bis ins späte 19. Jahrhundert“",
+        "translation_quote": "„Bis ins späte 19th Jahrhundert“"
+      }
+    ],
+    "findings_complete": true,
+    "passed": true,
+    "score": 96
+  }
+}

@@ -1,0 +1,45 @@
+{
+  "provenance": {
+    "model": "gpt-6-luna",
+    "request_id": "f5c1d2ec-1251-4a23-b45c-986d3ad7d610",
+    "response_id": "chatcmpl-EtEnhP4T9LW7g9R4QJoyjeTkiyu4x",
+    "usage": {
+      "completion_tokens": 890,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 719,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 4900,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 3797,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 5790
+    }
+  },
+  "received_at": "2026-12-09T17:12:02+00:00",
+  "result": {
+    "findings": [
+      {
+        "location": "Parágrafo “O dom do tempo”",
+        "severity": "minor",
+        "source_quote": "“The present, is a present handed to each one of us, every day.”",
+        "suggested_fix": "“O presente (o momento presente) é uma dádiva concedida a cada um de nós todos os dias.”",
+        "translation_quote": "“O presente é uma dádiva concedida a cada um de nós todos os dias.”"
+      },
+      {
+        "location": "Parágrafo introdutório, despedida dos editores",
+        "severity": "minor",
+        "source_quote": "“Happy teaching.”",
+        "suggested_fix": "“Boas aulas.”",
+        "translation_quote": "“Bom ensino.”"
+      }
+    ],
+    "findings_complete": true,
+    "passed": true,
+    "score": 97
+  }
+}

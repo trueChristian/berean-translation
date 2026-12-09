@@ -1,0 +1,14 @@
+{
+  "findings": [
+    {
+      "location": "Poem, second stanza",
+      "severity": "major",
+      "source_quote": "Or just too busy to point the way / To become / Unlost.",
+      "suggested_fix": "یا راستہ دکھانے میں اتنے مصروف ہوں\nکہ اسے\nپھر سے راستہ مل جائے۔",
+      "translation_quote": "یا راستہ دکھانے میں اتنے مصروف ہوں / کہ اسے / راستہ نہ بھٹکنے دیں۔"
+    }
+  ],
+  "outcome": "quality_rejection",
+  "reason": null,
+  "stage": "review1"
+}

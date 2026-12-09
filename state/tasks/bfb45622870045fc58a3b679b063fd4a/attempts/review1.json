@@ -1,0 +1,32 @@
+{
+  "received_at": "2026-12-09T17:11:23+00:00",
+  "response": {
+    "content": "{\"findings\":[{\"location\":\"Title; HTML, paragraph 3\",\"severity\":\"major\",\"source_quote\":\"“Sharpened Words is designed to aid you on those days when you lack ideas from which to teach.”\",\"suggested_fix\":\"Use a Kiswahili rendering that conveys “sharpened” rather than “married,” for example “Maneno Makali”; revise the sentence to say that the resource helps on days when you lack teaching ideas, e.g. “Maneno Makali yamekusudiwa kukusaidia katika siku ambazo huna mawazo ya kufundishia.”\",\"translation_quote\":\"Title: “Maneno Yaliyonoolewa kwa Watoto Wadogo”; paragraph: “Maneno Yaliyonoolewa yamekusudiwa kukusaidia katika siku ambazo hukosi tu mawazo ya kufundishia.”\"},{\"location\":\"HTML, paragraph 3\",\"severity\":\"major\",\"source_quote\":\"“on those days when you lack ideas from which to teach”\",\"suggested_fix\":\"Change “hukosi tu mawazo ya kufundishia” to wording that expresses lacking teaching ideas, such as “huna mawazo ya kufundishia.”\",\"translation_quote\":\"“katika siku ambazo hukosi tu mawazo ya kufundishia”\"}],\"findings_complete\":true,\"passed\":false,\"score\":87}",
+    "content_bytes": 1111,
+    "content_evidence_truncated": false,
+    "content_sha256": "931513e938268ff2ab52e42f11397cea2ac94ce464a33de53cd6ed85f4d0c0ba",
+    "finish_reason": "stop",
+    "model": "gpt-6-luna",
+    "outcome": "structured_response",
+    "provider_failure": null,
+    "usage": {
+      "completion_tokens": 802,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 512,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 5252,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 4149,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 6054
+    }
+  },
+  "review_attempts": 1,
+  "stage": "review1",
+  "translation_attempts": 1
+}

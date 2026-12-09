@@ -5,7 +5,6 @@
   "autonomous_recovery": false,
   "base_html_sha256": null,
   "base_metadata_sha256": null,
-  "batch": "1624efc49e5a48839d43afc0314557ff",
   "campaign": "auto-6c199f742d26f47b500f94acd7b080da12ed2c765b6e472b6bea7fe78257e063",
   "created_at": "2026-12-04T10:59:01+00:00",
   "events": [
@@ -28,10 +27,46 @@
         },
         "total_tokens": 4749
       }
+    },
+    {
+      "model": "gpt-6-luna",
+      "stage": "review1",
+      "usage": {
+        "completion_tokens": 872,
+        "completion_tokens_details": {
+          "accepted_prediction_tokens": 0,
+          "audio_tokens": 0,
+          "reasoning_tokens": 718,
+          "rejected_prediction_tokens": 0
+        },
+        "prompt_tokens": 5103,
+        "prompt_tokens_details": {
+          "audio_tokens": 0,
+          "cache_write_tokens": 4000,
+          "cached_tokens": 1100
+        },
+        "total_tokens": 5975
+      }
     }
   ],
   "failure_kind": "structured_response",
-  "findings": [],
+  "findings": [
+    {
+      "location": "Introductory letter, final sentence of the third paragraph",
+      "severity": "minor",
+      "source_quote": "Happy teaching.",
+      "suggested_fix": "בהצלחה בהוראה.",
+      "translation_quote": "הוראה מוצלחת."
+    },
+    {
+      "location": "Introductory letter, final paragraph",
+      "severity": "minor",
+      "source_quote": "as you seek to fulfill your calling with your children",
+      "suggested_fix": "בשעה שאתם מבקשים למלא את ייעודכם כלפי ילדיכם",
+      "translation_quote": "בשעה שאתם מבקשים למלא את ייעודכם עם ילדיכם"
+    }
+  ],
+  "finished_at": "2026-12-09T17:11:41+00:00",
   "id": "d99afcc3c14cefa80958c12f1edfd481",
   "issue_id": "c438f95a-c3cd-46ee-bbd5-a2d904c41870",
   "language": "heb",
@@ -120,9 +155,11 @@
     }
   },
   "protected": false,
+  "quality_score": 97,
   "rejection_reason": "Audit the full candidate against the authoritative English and substantiate each finding",
   "review_attempts": 1,
   "review_model": "gpt-6-luna",
+  "review_model_actual": "gpt-6-luna",
   "source_snapshot": "state/sources/dd0928dd4ee9d230f2db2a4bc1e963ac76da22da47cd7f2c3d2d8991eaee5685.json",
   "stage": "review1",
   "stage_budget": {
@@ -138,7 +175,7 @@
     "total_reserved_usd": 0.0879,
     "version": 1
   },
-  "status": "in_batch",
+  "status": "complete",
   "translation_attempts": 1,
   "translation_key": "8f371f05e1c6ed54ef4663869db5192163527843371f382fcfb7b64556c2ab39",
   "translation_model_actual": "gpt-6-luna"

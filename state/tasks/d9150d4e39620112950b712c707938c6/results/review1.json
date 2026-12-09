@@ -1,0 +1,45 @@
+{
+  "provenance": {
+    "model": "gpt-6-luna",
+    "request_id": "92dfa7ba-ce36-4e77-9c1d-a75c572cd0b8",
+    "response_id": "chatcmpl-EtEoCVjLR0BQLs97ymRUS2UQZPJEO",
+    "usage": {
+      "completion_tokens": 1083,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 844,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 7789,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 6686,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 8872
+    }
+  },
+  "received_at": "2026-12-09T17:11:39+00:00",
+  "result": {
+    "findings": [
+      {
+        "location": "Romans 10:1–3 quotation",
+        "severity": "minor",
+        "source_quote": "“they have a zeal of God, but not according to knowledge”",
+        "suggested_fix": "«έχουν ζήλο για τον Θεό, αλλά όχι σύμφωνα με τη γνώση»",
+        "translation_quote": "«έχουν ζήλο για τον Θεό, αλλά όχι σύμφωνα με την αληθινή γνώση»"
+      },
+      {
+        "location": "Paragraph beginning “Το να πεθαίνουμε ως προς τον εαυτό μας δεν είναι κάτι που συμβαίνει μία φορά στη ζωή”",
+        "severity": "minor",
+        "source_quote": "“At that time one dies to all the self of which he is aware.”",
+        "suggested_fix": "«Τότε πεθαίνει κανείς ως προς όλα τα στοιχεία του εαυτού του που έχει συνειδητοποιήσει.»",
+        "translation_quote": "«Τότε πεθαίνει κανείς ως προς όλο τον εαυτό του που έχει επίγνωση.»"
+      }
+    ],
+    "findings_complete": true,
+    "passed": true,
+    "score": 98
+  }
+}

@@ -1,0 +1,21 @@
+{
+  "findings": [
+    {
+      "location": "Parágrafo “O dom do tempo”",
+      "severity": "minor",
+      "source_quote": "“The present, is a present handed to each one of us, every day.”",
+      "suggested_fix": "“O presente (o momento presente) é uma dádiva concedida a cada um de nós todos os dias.”",
+      "translation_quote": "“O presente é uma dádiva concedida a cada um de nós todos os dias.”"
+    },
+    {
+      "location": "Parágrafo introdutório, despedida dos editores",
+      "severity": "minor",
+      "source_quote": "“Happy teaching.”",
+      "suggested_fix": "“Boas aulas.”",
+      "translation_quote": "“Bom ensino.”"
+    }
+  ],
+  "outcome": "complete",
+  "reason": null,
+  "stage": "terminal"
+}

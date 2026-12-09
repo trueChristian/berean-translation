@@ -1,0 +1,32 @@
+{
+  "received_at": "2026-12-09T17:11:33+00:00",
+  "response": {
+    "content": "{\"findings\":[{\"location\":\"Paragraph beginning “Gud vil bruke ditt hellige liv”\",\"severity\":\"minor\",\"source_quote\":\"“I would rather see a sermon, than hear one any day”\",\"suggested_fix\":\"«Jeg vil heller se en preken enn høre en hvilken som helst dag»\",\"translation_quote\":\"«Jeg vil heller se en preken enn høre en hvilken som helst dag»\"},{\"location\":\"Final paragraph\",\"severity\":\"minor\",\"source_quote\":\"“God will have all of you respond to your husbands this way.”\",\"suggested_fix\":\"«Gud vil at dere alle skal opptre slik overfor mennene deres.»\",\"translation_quote\":\"«Gud vil at dere alle skal svare mennene deres på denne måten.»\"}],\"findings_complete\":true,\"passed\":true,\"score\":96}",
+    "content_bytes": 709,
+    "content_evidence_truncated": false,
+    "content_sha256": "f6fe84809a9bc1704ed0bae1dedd24ad13e5621ab9ed68ee0c6a3d3289c06c2a",
+    "finish_reason": "stop",
+    "model": "gpt-6-luna",
+    "outcome": "structured_response",
+    "provider_failure": null,
+    "usage": {
+      "completion_tokens": 945,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 760,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 6904,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 5801,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 7849
+    }
+  },
+  "review_attempts": 1,
+  "stage": "review1",
+  "translation_attempts": 1
+}

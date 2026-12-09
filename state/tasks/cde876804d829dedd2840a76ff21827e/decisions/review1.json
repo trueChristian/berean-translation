@@ -1,0 +1,28 @@
+{
+  "findings": [
+    {
+      "location": "Paragraph 4",
+      "severity": "major",
+      "source_quote": "Not only can I serve Him as a mother, but I can minister where I am",
+      "suggested_fix": "Si kwamba ninaweza kumtumikia kama mama tu, bali ninaweza pia kuhudumu hapo nilipo",
+      "translation_quote": "Siwezi kumtumikia tu kama mama, bali ninaweza pia kuhudumu hapo nilipo"
+    },
+    {
+      "location": "List item 6",
+      "severity": "major",
+      "source_quote": "The lost will be convicted and pointed to the cross.",
+      "suggested_fix": "Waliopotea watahukumiwa moyoni kwa dhambi zao na kuelekezwa msalabani.",
+      "translation_quote": "Waliopotea watahukumiwa na kuelekezwa msalabani."
+    },
+    {
+      "location": "List item 4",
+      "severity": "minor",
+      "source_quote": "Tell her how much you appreciate the hours she gives up her husband so that he can serve you.",
+      "suggested_fix": "Mwambie jinsi unavyothamini saa anazokosa kuwa pamoja na mumewe ili aweze kukuhudumia.",
+      "translation_quote": "Mwambie jinsi unavyothamini saa anazojinyima na mumewe ili aweze kukuhudumia."
+    }
+  ],
+  "outcome": "quality_rejection",
+  "reason": null,
+  "stage": "review1"
+}

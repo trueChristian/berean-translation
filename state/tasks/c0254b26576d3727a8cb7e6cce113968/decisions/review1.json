@@ -1,0 +1,21 @@
+{
+  "findings": [
+    {
+      "location": "HTML, paragraph on Brother Denny and C.S. Lewis",
+      "severity": "major",
+      "source_quote": "“he was holding local seances in his own home”",
+      "suggested_fix": "Replace “séances” with Urdu wording, for example: “وہ اپنے ہی گھر میں مقامی طور پر احضارِ ارواح کی نشستیں منعقد کر رہے تھے”",
+      "translation_quote": "“وہ اپنے ہی گھر میں مقامی طور پر séances منعقد کر رہے تھے”"
+    },
+    {
+      "location": "HTML, paragraph on Meekness 101",
+      "severity": "minor",
+      "source_quote": "“The study on Meekness 101 (Nov/Dec 2000, pg. 29) was also helpful.”",
+      "suggested_fix": "Use a consistent Urdu rendering, for example: “فروتنی 101 پر مطالعہ (نومبر/دسمبر 2000، صفحہ 29) بھی مددگار تھا۔”",
+      "translation_quote": "“می meekness 101 پر مطالعہ (نومبر/دسمبر 2000، صفحہ 29) بھی مددگار تھا۔”"
+    }
+  ],
+  "outcome": "quality_rejection",
+  "reason": null,
+  "stage": "review1"
+}

@@ -1,0 +1,38 @@
+{
+  "provenance": {
+    "model": "gpt-6-luna",
+    "request_id": "930d1992-70c0-47e5-832e-bf572b999150",
+    "response_id": "chatcmpl-EtEnpgqtAeoo9c8wikwbH2aup1hN0",
+    "usage": {
+      "completion_tokens": 721,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 624,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 4886,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 3783,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 5607
+    }
+  },
+  "received_at": "2026-12-09T17:11:22+00:00",
+  "result": {
+    "findings": [
+      {
+        "location": "Opening paragraph, title of the work",
+        "severity": "minor",
+        "source_quote": "Sharpened Words is designed to aid you",
+        "suggested_fix": "Palavras que Afiadas foi concebido...",
+        "translation_quote": "Palavras que Afi am foi concebido para ajudá-lo"
+      }
+    ],
+    "findings_complete": true,
+    "passed": true,
+    "score": 98
+  }
+}

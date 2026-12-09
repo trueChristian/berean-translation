@@ -1,0 +1,28 @@
+{
+  "findings": [
+    {
+      "location": "Poema, 3ª estrofe, 1º verso",
+      "severity": "major",
+      "source_quote": "Each passing year poor maid and king",
+      "suggested_fix": "A cada ano que passa, a humilde camponesa e o rei",
+      "translation_quote": "A cada ano que passa, pobres donzelas e reis"
+    },
+    {
+      "location": "Poema, 5ª estrofe, 3º verso",
+      "severity": "major",
+      "source_quote": "Can only be explained sublime!",
+      "suggested_fix": "Só pode ser explicada de modo sublime!",
+      "translation_quote": "Só pode ser explicada por algo sublime!"
+    },
+    {
+      "location": "Poema, 7ª estrofe, 2º verso",
+      "severity": "major",
+      "source_quote": "And yet My words explain away?",
+      "suggested_fix": "E, ainda assim, dão um jeito de descartar as minhas palavras?",
+      "translation_quote": "E, ainda assim, explicam para longe as minhas palavras?"
+    }
+  ],
+  "outcome": "quality_rejection",
+  "reason": null,
+  "stage": "review1"
+}

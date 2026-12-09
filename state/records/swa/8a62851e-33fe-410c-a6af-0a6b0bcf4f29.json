@@ -7,9 +7,32 @@
       "event": "automatic_requested",
       "previous_task": null,
       "task": "cafdb334200b210de63845b847df5489"
+    },
+    {
+      "at": "2026-12-09T17:11:29+00:00",
+      "event": "complete",
+      "reason": null,
+      "task": "cafdb334200b210de63845b847df5489"
     }
   ],
   "language": "swa",
   "latest_task": "cafdb334200b210de63845b847df5489",
-  "published": null
+  "published": {
+    "html_path": "content/swa/articles/8a62851e-33fe-410c-a6af-0a6b0bcf4f29.html",
+    "html_sha256": "9f43663632dbc3046c53e20f31bda97d1085da149cabaa1da09752674cf2fa15",
+    "human_review": null,
+    "human_reviewed": false,
+    "issue_id": "c2a74b77-fa78-5891-9aa5-a22f70c4515d",
+    "metadata_path": "content/swa/articles/8a62851e-33fe-410c-a6af-0a6b0bcf4f29.json",
+    "metadata_sha256": "9455fc2769330f688d92c7acecea158c13d2d480f8a8c60810054ba8d0e7dd19",
+    "model": "gpt-6-luna",
+    "notice_html": "<aside class=\"translation-notice\" data-translation-notice=\"ai\" lang=\"sw\" dir=\"ltr\" role=\"note\">\n  <p>Makala hii imetafsiriwa kwa akili bandia ya OpenAI (modeli: gpt-6-luna) na bado haijahakikiwa na binadamu. Maandishi asilia ya Kiingereza ndiyo toleo lenye mamlaka. Ikiwa kuna shaka kuhusu maana, tafadhali rejelea maandishi asilia ya Kiingereza. <a href=\"/en/articles/8a62851e-33fe-410c-a6af-0a6b0bcf4f29/\" data-source-article-id=\"8a62851e-33fe-410c-a6af-0a6b0bcf4f29\" hreflang=\"en\">Maandishi asilia ya Kiingereza</a></p>\n</aside>",
+    "published_at": "2026-12-09T17:11:29+00:00",
+    "quality_score": 98,
+    "review_model": "gpt-6-luna",
+    "source_revision": "ccefc5a5c3d79409cc78319f94b5490718d30670",
+    "source_snapshot": "state/sources/2b2e3b9945b95ee890ab5461dca29cb28fdf2452703589a7b65d9c94abea507b.json",
+    "task": "cafdb334200b210de63845b847df5489",
+    "translation_key": "f08b35540acdaf15b39d99b575e65f2a28023686f168222304afc498e92a2c1b"
+  }
 }

@@ -1,0 +1,52 @@
+{
+  "provenance": {
+    "model": "gpt-6-luna",
+    "request_id": "d6821bed-9460-4bcb-959c-264fe97d0180",
+    "response_id": "chatcmpl-EtEpXy3XDI5FBor3pYrDTX3yJVVAr",
+    "usage": {
+      "completion_tokens": 951,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 718,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 2370,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 1267,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 3321
+    }
+  },
+  "received_at": "2026-12-09T17:12:05+00:00",
+  "result": {
+    "findings": [
+      {
+        "location": "Poema, 3ª estrofe, 1º verso",
+        "severity": "major",
+        "source_quote": "Each passing year poor maid and king",
+        "suggested_fix": "A cada ano que passa, a humilde camponesa e o rei",
+        "translation_quote": "A cada ano que passa, pobres donzelas e reis"
+      },
+      {
+        "location": "Poema, 5ª estrofe, 3º verso",
+        "severity": "major",
+        "source_quote": "Can only be explained sublime!",
+        "suggested_fix": "Só pode ser explicada de modo sublime!",
+        "translation_quote": "Só pode ser explicada por algo sublime!"
+      },
+      {
+        "location": "Poema, 7ª estrofe, 2º verso",
+        "severity": "major",
+        "source_quote": "And yet My words explain away?",
+        "suggested_fix": "E, ainda assim, dão um jeito de descartar as minhas palavras?",
+        "translation_quote": "E, ainda assim, explicam para longe as minhas palavras?"
+      }
+    ],
+    "findings_complete": true,
+    "passed": false,
+    "score": 88
+  }
+}

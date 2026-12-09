@@ -5,7 +5,6 @@
   "autonomous_recovery": false,
   "base_html_sha256": null,
   "base_metadata_sha256": null,
-  "batch": "1624efc49e5a48839d43afc0314557ff",
   "campaign": "auto-6c199f742d26f47b500f94acd7b080da12ed2c765b6e472b6bea7fe78257e063",
   "created_at": "2026-12-04T10:59:01+00:00",
   "events": [
@@ -28,10 +27,45 @@
         },
         "total_tokens": 6261
       }
+    },
+    {
+      "model": "gpt-6-luna",
+      "stage": "review1",
+      "usage": {
+        "completion_tokens": 785,
+        "completion_tokens_details": {
+          "accepted_prediction_tokens": 0,
+          "audio_tokens": 0,
+          "reasoning_tokens": 570,
+          "rejected_prediction_tokens": 0
+        },
+        "prompt_tokens": 6615,
+        "prompt_tokens_details": {
+          "audio_tokens": 0,
+          "cache_write_tokens": 5512,
+          "cached_tokens": 1100
+        },
+        "total_tokens": 7400
+      }
     }
   ],
   "failure_kind": "structured_response",
-  "findings": [],
+  "findings": [
+    {
+      "location": "Tozer quotation",
+      "severity": "major",
+      "source_quote": "“The new cross lets Adam live without interfering in his life.”",
+      "suggested_fix": "Ändra till exempelvis: ”Det nya korset låter Adam leva utan att det ingriper i hans liv.”",
+      "translation_quote": "”Det nya korset låter Adam leva utan att ingripa i hans liv.”"
+    },
+    {
+      "location": "Romarbrevet 6:2, citatet",
+      "severity": "major",
+      "source_quote": "“that the body of sin might be destroyed”",
+      "suggested_fix": "Ändra ”syndens kropp skulle berövas sin makt” till ”syndens kropp skulle tillintetgöras” eller en annan formulering som återger att den förstörs.",
+      "translation_quote": "”så att syndens kropp skulle berövas sin makt”"
+    }
+  ],
   "id": "bec6cdca5d2f46cdb37ac535aeae9e7e",
   "issue_id": "c53b0f7b-c173-4882-b9b2-5e9fd1f4083d",
   "language": "swe",
@@ -120,11 +154,13 @@
     }
   },
   "protected": false,
+  "quality_score": 92,
   "rejection_reason": "Audit the full candidate against the authoritative English and substantiate each finding",
   "review_attempts": 1,
   "review_model": "gpt-6-luna",
+  "review_model_actual": "gpt-6-luna",
   "source_snapshot": "state/sources/eae17bae0576ed47c7f5b2ba8f9723db22e6b263033b7e128f0424fa303cfa95.json",
-  "stage": "review1",
+  "stage": "correct",
   "stage_budget": {
     "initial_stage": "translate",
     "max_candidate_bytes": 120000,
@@ -138,7 +174,7 @@
     "total_reserved_usd": 0.088684,
     "version": 1
   },
-  "status": "in_batch",
+  "status": "queued",
   "translation_attempts": 1,
   "translation_key": "bee3e31202968000ca3d86a83c4fa56181ff3103388c9707eef355443b198b3b",
   "translation_model_actual": "gpt-6-luna"

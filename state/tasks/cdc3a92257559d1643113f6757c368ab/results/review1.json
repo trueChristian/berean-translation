@@ -1,0 +1,38 @@
+{
+  "provenance": {
+    "model": "gpt-6-luna",
+    "request_id": "712362b5-063b-4d3a-8b1a-9e3873373423",
+    "response_id": "chatcmpl-EtEnslS6YYFyxNO9BV3EuTpIrTPJ3",
+    "usage": {
+      "completion_tokens": 790,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 651,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 6555,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 5452,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 7345
+    }
+  },
+  "received_at": "2026-12-09T17:11:31+00:00",
+  "result": {
+    "findings": [
+      {
+        "location": "Paragraphe commençant par « Yet if you are ignored »",
+        "severity": "major",
+        "source_quote": "“your good spoken evil of”",
+        "suggested_fix": "Remplacer « si l’on dit du mal de ce que vous dites de bien » par « si l’on dit du mal de vos bonnes actions » afin de conserver le sens : vos bonnes actions sont calomniées.",
+        "translation_quote": "« si l’on dit du mal de ce que vous dites de bien »"
+      }
+    ],
+    "findings_complete": true,
+    "passed": false,
+    "score": 97
+  }
+}

@@ -1,0 +1,32 @@
+{
+  "received_at": "2026-12-09T17:11:52+00:00",
+  "response": {
+    "content": "{\"findings\":[{\"location\":\"HTML, second lyric stanza, line 7\",\"severity\":\"major\",\"source_quote\":\"Rest upon this congregation,\",\"suggested_fix\":\"Turunlah ke atas jemaat ini,\",\"translation_quote\":\"Berdiam di tengah jemaat ini,\"}],\"findings_complete\":true,\"passed\":false,\"score\":93}",
+    "content_bytes": 278,
+    "content_evidence_truncated": false,
+    "content_sha256": "5e6f7142a4bcaa6a5ce80983fb84e399a88c926a9631b7c84d3fdfa9918fd9d7",
+    "finish_reason": "stop",
+    "model": "gpt-6-luna",
+    "outcome": "structured_response",
+    "provider_failure": null,
+    "usage": {
+      "completion_tokens": 511,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 427,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 1931,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 828,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 2442
+    }
+  },
+  "review_attempts": 1,
+  "stage": "review1",
+  "translation_attempts": 1
+}

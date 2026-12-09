@@ -1,0 +1,28 @@
+{
+  "findings": [
+    {
+      "location": "Strophe 1, Zeile 2",
+      "severity": "major",
+      "source_quote": "To follow His precepts, to heed and obey,",
+      "suggested_fix": "Seinen Geboten zu folgen, sie zu beachten und zu befolgen,",
+      "translation_quote": "Seinen Geboten zu folgen, zu hören und zu gehorchen,"
+    },
+    {
+      "location": "Strophe 1, Zeile 4",
+      "severity": "major",
+      "source_quote": "To live out His purpose, to fulfill His plan.",
+      "suggested_fix": "Seinen Zweck zu verwirklichen, seinen Plan zu erfüllen.",
+      "translation_quote": "Seinen Zweck zu leben, seinen Plan zu erfüllen."
+    },
+    {
+      "location": "Strophe 3, Zeile 1",
+      "severity": "major",
+      "source_quote": "If Christ is my life, I'd be burdened with prayer",
+      "suggested_fix": "Wenn Christus mein Leben ist, würde mich das Gebet sehr beschäftigen,",
+      "translation_quote": "Wenn Christus mein Leben ist, läge mir das Gebet am Herzen,"
+    }
+  ],
+  "outcome": "quality_rejection",
+  "reason": null,
+  "stage": "review1"
+}

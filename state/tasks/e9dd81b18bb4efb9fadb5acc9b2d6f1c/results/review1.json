@@ -1,0 +1,38 @@
+{
+  "provenance": {
+    "model": "gpt-6-luna",
+    "request_id": "a5a37833-7749-48b8-98fe-448c999c7372",
+    "response_id": "chatcmpl-EtEngQIbJCcyleIjcqske2KwZY8S9",
+    "usage": {
+      "completion_tokens": 488,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 391,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 1737,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 634,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 2225
+    }
+  },
+  "received_at": "2026-12-09T17:11:52+00:00",
+  "result": {
+    "findings": [
+      {
+        "location": "Poem, second stanza, first line after “O Master”",
+        "severity": "minor",
+        "source_quote": "To be consoled...as to console",
+        "suggested_fix": "להתנחם...אלא לנחם",
+        "translation_quote": "שינחמו אותי...אלא לנחם"
+      }
+    ],
+    "findings_complete": true,
+    "passed": true,
+    "score": 98
+  }
+}

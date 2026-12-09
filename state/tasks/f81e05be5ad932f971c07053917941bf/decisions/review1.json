@@ -1,0 +1,21 @@
+{
+  "findings": [
+    {
+      "location": "Second letter, paragraph beginning «Jeg vil bare gjerne takke deg»",
+      "severity": "minor",
+      "source_quote": "the closest godly Anabaptist brotherhood church is a 2,200 km drive away",
+      "suggested_fix": "den nærmeste gudfryktige anabaptistiske menigheten ligger 2 200 km unna med bil",
+      "translation_quote": "den nærmeste gudfryktige anabaptistiske menighetsbrødreflokken ligger 2 200 km unna med bil"
+    },
+    {
+      "location": "Third letter, salutation",
+      "severity": "minor",
+      "source_quote": "Dearly beloved,",
+      "suggested_fix": "Kjære, høyt elskede,",
+      "translation_quote": "Høyt elskede,"
+    }
+  ],
+  "outcome": "quality_pass",
+  "reason": null,
+  "stage": "review1"
+}

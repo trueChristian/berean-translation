@@ -1,0 +1,38 @@
+{
+  "provenance": {
+    "model": "gpt-6-luna",
+    "request_id": "553e44d8-c0a1-488d-82cb-90968b6a998f",
+    "response_id": "chatcmpl-EtEpFmfCyGt478kKgD0xnbn8Mows2",
+    "usage": {
+      "completion_tokens": 623,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 512,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 5034,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 3931,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 5657
+    }
+  },
+  "received_at": "2026-12-09T17:12:04+00:00",
+  "result": {
+    "findings": [
+      {
+        "location": "Абзац под заголовком «Сосуды в доме Божьем»",
+        "severity": "minor",
+        "source_quote": "“regular, old vessels that have very little importance”",
+        "suggested_fix": "«обычных старых сосудов, которые не имеют особого значения»",
+        "translation_quote": "«обычные, старые сосуды, не представляющие большой ценности»"
+      }
+    ],
+    "findings_complete": true,
+    "passed": true,
+    "score": 98
+  }
+}

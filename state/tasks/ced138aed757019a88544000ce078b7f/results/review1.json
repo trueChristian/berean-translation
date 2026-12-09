@@ -1,0 +1,38 @@
+{
+  "provenance": {
+    "model": "gpt-6-luna",
+    "request_id": "855e9ae0-14ec-445c-bb91-d4e8b6d0973d",
+    "response_id": "chatcmpl-EtEo4SgQ9EBRoWLYru44ee6Uibo9P",
+    "usage": {
+      "completion_tokens": 856,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 739,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 6795,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 5692,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 7651
+    }
+  },
+  "received_at": "2026-12-09T17:11:31+00:00",
+  "result": {
+    "findings": [
+      {
+        "location": "section",
+        "severity": "major",
+        "source_quote": "Charity Gospel Tape Ministry & The Heartbeat of The Remnant",
+        "suggested_fix": "Översätt den beskrivande delen av sektionsfältet, till exempel: \"Charity Gospel Tape Ministry & The Remnants hjärta\".",
+        "translation_quote": "Charity Gospel Tape Ministry & The Heartbeat of The Remnant"
+      }
+    ],
+    "findings_complete": true,
+    "passed": false,
+    "score": 94
+  }
+}

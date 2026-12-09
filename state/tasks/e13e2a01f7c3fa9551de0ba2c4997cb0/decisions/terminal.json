@@ -1,0 +1,21 @@
+{
+  "findings": [
+    {
+      "location": "प्रारंभिक उद्धरण, मत्ती 7:16-21",
+      "severity": "minor",
+      "source_quote": "But a corrupt tree bringeth forth evil fruit. ... Neither can a corrupt tree bring forth good fruit.",
+      "suggested_fix": "दोनों स्थानों पर “निकम्मा पेड़” के स्थान पर “भ्रष्ट पेड़” या “बुरा पेड़” लिखें।",
+      "translation_quote": "परन्तु निकम्मा पेड़ बुरा फल लाता है। ... और न ही निकम्मा पेड़ अच्छा फल ला सकता है।"
+    },
+    {
+      "location": "पहला अनुच्छेद",
+      "severity": "minor",
+      "source_quote": "and was known by all as a radical.",
+      "suggested_fix": "“सब उन्हें एक उग्र व्यक्ति के रूप में जानते थे” लिखें; स्रोत में “सुधारक” होने का उल्लेख नहीं है।",
+      "translation_quote": "और सब उन्हें एक उग्र सुधारक के रूप में जानते थे।"
+    }
+  ],
+  "outcome": "complete",
+  "reason": null,
+  "stage": "terminal"
+}

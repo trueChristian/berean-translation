@@ -1,0 +1,21 @@
+{
+  "findings": [
+    {
+      "location": "HTML, paragraph 2",
+      "severity": "minor",
+      "source_quote": "fellowship based upon a common goal (ex. foreign missions)",
+      "suggested_fix": "<em>একটি অভিন্ন লক্ষ্য (যেমন, বিদেশে মিশনারি কাজের)</em> ওপর ভিত্তি করে সহভাগিতা",
+      "translation_quote": "<em>একটি অভিন্ন লক্ষ্য (যেমন, বিদেশে মিশনারি কাজ)</em> ভিত্তি করে সহভাগিতা"
+    },
+    {
+      "location": "HTML, paragraph 3",
+      "severity": "minor",
+      "source_quote": "Are we united around a common zeal we may have?",
+      "suggested_fix": "আমাদের কোনো অভিন্ন উদ্দীপনা থাকলে, তা কি আমাদের ঐক্যবদ্ধ করে?",
+      "translation_quote": "আমাদের মধ্যে যে অভিন্ন উদ্দীপনা থাকতে পারে, তা কি আমাদের ঐক্যবদ্ধ করে?"
+    }
+  ],
+  "outcome": "complete",
+  "reason": null,
+  "stage": "terminal"
+}

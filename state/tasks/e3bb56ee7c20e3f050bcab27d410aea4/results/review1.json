@@ -1,0 +1,38 @@
+{
+  "provenance": {
+    "model": "gpt-6-luna",
+    "request_id": "7b4cc0f2-a2c2-48b8-a35c-e8abee50f190",
+    "response_id": "chatcmpl-EtEngUQKc2rPJmzMNLOWcC8mJiy9D",
+    "usage": {
+      "completion_tokens": 660,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 532,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 1725,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 622,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 2385
+    }
+  },
+  "received_at": "2026-12-09T17:11:47+00:00",
+  "result": {
+    "findings": [
+      {
+        "location": "Title and final attribution",
+        "severity": "minor",
+        "source_quote": "“The Prayer of St. Francis”; “Francis of Assisi”",
+        "suggested_fix": "Use the conventional Kiswahili form of the name: “Sala ya Mtakatifu Fransisko” in the title and “Fransisko wa Assisi” in the attribution.",
+        "translation_quote": "“Sala ya Mtakatifu Francis”; “Francis wa Assisi”"
+      }
+    ],
+    "findings_complete": true,
+    "passed": true,
+    "score": 98
+  }
+}

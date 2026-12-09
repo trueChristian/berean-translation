@@ -1,0 +1,38 @@
+{
+  "provenance": {
+    "model": "gpt-6-luna",
+    "request_id": "fbb45e99-9414-48e1-94da-487cfdf8ad2e",
+    "response_id": "chatcmpl-EtEnf8G6ClfmbvetEFOFr2Hm8Hh0r",
+    "usage": {
+      "completion_tokens": 749,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 593,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 5395,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 4292,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 6144
+    }
+  },
+  "received_at": "2026-12-09T17:11:21+00:00",
+  "result": {
+    "findings": [
+      {
+        "location": "Titus 2:5 and key-word definition “Discreet”",
+        "severity": "minor",
+        "source_quote": "“To be discreet” / “Discreet—prudent; wise in avoiding errors or evil”",
+        "suggested_fix": "Replace “bedagsaam” with “verstandig” in the verse and the corresponding key-word heading and definition, preserving the rest of the text.",
+        "translation_quote": "“bedagsaam ... te wees” / “Bedagsaam—verstandig; wys in die vermyding van foute of kwaad”"
+      }
+    ],
+    "findings_complete": true,
+    "passed": true,
+    "score": 99
+  }
+}

@@ -1,0 +1,14 @@
+{
+  "findings": [
+    {
+      "location": "Parágrafo iniciado por “Consideremos um pouco mais profundamente”; citação de Efésios 4:24",
+      "severity": "minor",
+      "source_quote": "“which after God is created in righteousness and true holiness.”",
+      "suggested_fix": "“que, segundo Deus, é criado em justiça e verdadeira santidade”",
+      "translation_quote": "“que, segundo Deus, é criado em verdadeira justiça e santidade”"
+    }
+  ],
+  "outcome": "complete",
+  "reason": null,
+  "stage": "terminal"
+}

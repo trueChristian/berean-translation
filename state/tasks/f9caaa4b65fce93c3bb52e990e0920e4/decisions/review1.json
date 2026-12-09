@@ -1,0 +1,14 @@
+{
+  "findings": [
+    {
+      "location": "Paragraph 5, quoted phrase",
+      "severity": "major",
+      "source_quote": "“They may, without the word, be won.”",
+      "suggested_fix": "“hulle sonder die woord gewen kan word.”",
+      "translation_quote": "“hulle sonder woorde gewen kan word.”"
+    }
+  ],
+  "outcome": "quality_rejection",
+  "reason": null,
+  "stage": "review1"
+}

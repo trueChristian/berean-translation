@@ -1,0 +1,52 @@
+{
+  "provenance": {
+    "model": "gpt-6-luna",
+    "request_id": "ed1e308a-5129-4df3-9959-ac3175f98e6b",
+    "response_id": "chatcmpl-EtEos2hAjwlVTfTOZemFUJX4vQpQu",
+    "usage": {
+      "completion_tokens": 908,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 660,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 3688,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 2585,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 4596
+    }
+  },
+  "received_at": "2026-12-09T17:12:03+00:00",
+  "result": {
+    "findings": [
+      {
+        "location": "title",
+        "severity": "major",
+        "source_quote": "Tricki Complex",
+        "suggested_fix": "Tata ya Tricki",
+        "translation_quote": "Mwelekeo Mgumu wa Tricki"
+      },
+      {
+        "location": "Paragraph 5",
+        "severity": "major",
+        "source_quote": "Tricky Tricki complex.",
+        "suggested_fix": "Usiwe na tata ya Tricki.",
+        "translation_quote": "Usijenge mtazamo mgumu wa Tricki."
+      },
+      {
+        "location": "Paragraph 5",
+        "severity": "major",
+        "source_quote": "obsession with non-rules detracts just as much from knowing Christ as obsession with rules.",
+        "suggested_fix": "Tambua kwamba kujishughulisha kupita kiasi na kutokuwepo kwa kanuni kunakuzuia kumjua Kristo vilevile kama kujishughulisha kupita kiasi na sheria.",
+        "translation_quote": "Tambua kwamba kujishughulisha kupita kiasi na mambo yasiyokatazwa kunakuzuia kumjua Kristo vilevile kama kujishughulisha kupita kiasi na sheria."
+      }
+    ],
+    "findings_complete": true,
+    "passed": false,
+    "score": 89
+  }
+}

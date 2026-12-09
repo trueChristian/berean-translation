@@ -1,0 +1,32 @@
+{
+  "received_at": "2026-12-09T17:11:15+00:00",
+  "response": {
+    "content": "{\"findings\":[{\"location\":\"Sezione della lettera da Plainfield, CT, paragrafo 1\",\"severity\":\"major\",\"source_quote\":\"“this concept of godly brokenness”\",\"suggested_fix\":\"Sostituire «frantumazione spirituale» con «contrizione secondo Dio» oppure «umiltà davanti a Dio», per rendere il concetto di brokenness spirituale senza suggerire una frammentazione o un crollo psicologico.\",\"translation_quote\":\"“questo concetto della frantumazione spirituale”\"}],\"findings_complete\":true,\"passed\":false,\"score\":93}",
+    "content_bytes": 516,
+    "content_evidence_truncated": false,
+    "content_sha256": "c196269a8dd1bd82f9dc411493a547c5b6f2c3f67beaf52101ee15840a402bf5",
+    "finish_reason": "stop",
+    "model": "gpt-6-luna",
+    "outcome": "structured_response",
+    "provider_failure": null,
+    "usage": {
+      "completion_tokens": 799,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 649,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 4885,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 3782,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 5684
+    }
+  },
+  "review_attempts": 1,
+  "stage": "review1",
+  "translation_attempts": 1
+}

@@ -1,0 +1,32 @@
+{
+  "received_at": "2026-12-09T17:11:46+00:00",
+  "response": {
+    "content": "{\"findings\":[{\"location\":\"HTML paragraph beginning “Wat 'n wonderlike ding is dit om hier onder 'n ontvanklike volk te bedien!”\",\"severity\":\"major\",\"source_quote\":\"Some of them we promise a one time visit to survey the situation.\",\"suggested_fix\":\"Sommige van hulle belowe ons 'n eenmalige besoek om die situasie te ondersoek.\",\"translation_quote\":\"Party van hulle belowe ons 'n eenmalige besoek om die situasie te ondersoek.\"}],\"findings_complete\":true,\"passed\":false,\"score\":93}",
+    "content_bytes": 484,
+    "content_evidence_truncated": false,
+    "content_sha256": "e736a40afa51c0d28769c829bc569dbe237e6fe4112caa557a0c60090db33f67",
+    "finish_reason": "stop",
+    "model": "gpt-6-luna",
+    "outcome": "structured_response",
+    "provider_failure": null,
+    "usage": {
+      "completion_tokens": 506,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 372,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 9348,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 8245,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 9854
+    }
+  },
+  "review_attempts": 1,
+  "stage": "review1",
+  "translation_attempts": 1
+}

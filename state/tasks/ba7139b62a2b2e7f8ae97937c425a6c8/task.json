@@ -5,7 +5,6 @@
   "autonomous_recovery": false,
   "base_html_sha256": null,
   "base_metadata_sha256": null,
-  "batch": "1624efc49e5a48839d43afc0314557ff",
   "campaign": "auto-6c199f742d26f47b500f94acd7b080da12ed2c765b6e472b6bea7fe78257e063",
   "created_at": "2026-12-04T10:59:01+00:00",
   "events": [
@@ -28,10 +27,39 @@
         },
         "total_tokens": 8889
       }
+    },
+    {
+      "model": "gpt-6-luna",
+      "stage": "review1",
+      "usage": {
+        "completion_tokens": 764,
+        "completion_tokens_details": {
+          "accepted_prediction_tokens": 0,
+          "audio_tokens": 0,
+          "reasoning_tokens": 597,
+          "rejected_prediction_tokens": 0
+        },
+        "prompt_tokens": 9243,
+        "prompt_tokens_details": {
+          "audio_tokens": 0,
+          "cache_write_tokens": 8140,
+          "cached_tokens": 1100
+        },
+        "total_tokens": 10007
+      }
     }
   ],
   "failure_kind": "structured_response",
-  "findings": [],
+  "findings": [
+    {
+      "location": "Första stycket",
+      "severity": "minor",
+      "source_quote": "His position, rights, comforts, and very life were subservient to and were forfeited because of His desire that all would come to repentance.",
+      "suggested_fix": "Hans ställning, rättigheter, bekvämligheter och själva liv fick stå tillbaka och offrades på grund av hans önskan att alla skulle komma till omvändelse.",
+      "translation_quote": "Hans ställning, rättigheter, bekvämlighet och själva liv fick stå tillbaka och avstod han från på grund av sin önskan att alla skulle komma till omvändelse."
+    }
+  ],
+  "finished_at": "2026-12-09T17:11:20+00:00",
   "id": "ba7139b62a2b2e7f8ae97937c425a6c8",
   "issue_id": "c438f95a-c3cd-46ee-bbd5-a2d904c41870",
   "language": "swe",
@@ -120,9 +148,11 @@
     }
   },
   "protected": false,
+  "quality_score": 98,
   "rejection_reason": "Audit the full candidate against the authoritative English and substantiate each finding",
   "review_attempts": 1,
   "review_model": "gpt-6-luna",
+  "review_model_actual": "gpt-6-luna",
   "source_snapshot": "state/sources/a8073e1640878814c9d8c1474e4db72760810fde82b4ba75e027dca21e13ad67.json",
   "stage": "review1",
   "stage_budget": {
@@ -138,7 +168,7 @@
     "total_reserved_usd": 0.090639,
     "version": 1
   },
-  "status": "in_batch",
+  "status": "complete",
   "translation_attempts": 1,
   "translation_key": "1ae07d6abbad23e0f7048514d833e3b72bffad5e657a9c0b466c3004869e7667",
   "translation_model_actual": "gpt-6-luna"

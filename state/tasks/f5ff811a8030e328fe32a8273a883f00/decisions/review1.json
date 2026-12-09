@@ -1,0 +1,21 @@
+{
+  "findings": [
+    {
+      "location": "Article, paragraphe 8",
+      "severity": "major",
+      "source_quote": "he is stirred from desire to desperation.",
+      "suggested_fix": "Après de nombreux chapitres saisissants qui font grandir chez le lecteur le désir du réveil, celui-ci passe du désir au désespoir.",
+      "translation_quote": "celui-ci passe du désir au désespoir."
+    },
+    {
+      "location": "Article, paragraphe 8",
+      "severity": "major",
+      "source_quote": "By this point no price seems too high for the privilege of seeing God’s power displayed in the earth.",
+      "suggested_fix": "À ce stade, aucun prix ne semble trop élevé pour avoir le privilège de voir la puissance de Dieu se manifester sur la terre.",
+      "translation_quote": "À ce stade, aucun prix ne semble trop élevé pour avoir le privilège de voir la puissance de Dieu se manifester sur la terre."
+    }
+  ],
+  "outcome": "quality_rejection",
+  "reason": null,
+  "stage": "review1"
+}

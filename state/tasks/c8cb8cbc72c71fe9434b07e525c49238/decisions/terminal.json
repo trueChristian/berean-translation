@@ -1,0 +1,28 @@
+{
+  "findings": [
+    {
+      "location": "Paragraph 5, sentence beginning “Realize that obsession…”",
+      "severity": "minor",
+      "source_quote": "“obsession with non-rules”",
+      "suggested_fix": "“بے قاعدگی کے جنون”",
+      "translation_quote": "“غیر ضروری پابندیوں کے نہ ہونے پر جنون کی حد تک اصرار”"
+    },
+    {
+      "location": "Paragraph 5, sentence “Tricky Tricki complex.”",
+      "severity": "minor",
+      "source_quote": "“Tricky Tricki complex.”",
+      "suggested_fix": "“ٹرکی وو کا چالاکی بھرا پیچیدہ معاملہ۔”",
+      "translation_quote": "“ٹرکی وو کا پیچیدہ معاملہ۔”"
+    },
+    {
+      "location": "Paragraph 1, opening description",
+      "severity": "minor",
+      "source_quote": "“James Herriot, the beloved English veterinarian”",
+      "suggested_fix": "“انگریز ویٹرنری ڈاکٹر جیمز ہیریئٹ، جو بہت محبوب تھے”",
+      "translation_quote": "“انگریزوں کے محبوب ویٹرنری ڈاکٹر جیمز ہیریئٹ”"
+    }
+  ],
+  "outcome": "complete",
+  "reason": null,
+  "stage": "terminal"
+}

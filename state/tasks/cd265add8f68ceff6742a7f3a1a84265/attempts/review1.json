@@ -1,0 +1,32 @@
+{
+  "received_at": "2026-12-09T17:11:30+00:00",
+  "response": {
+    "content": "{\"findings\":[{\"location\":\"Title; paragraph 2\",\"severity\":\"minor\",\"source_quote\":\"Cold Door Evangelism ... So what is cold door evangelism?\",\"suggested_fix\":\"Use wording that conveys visiting people whose homes you have not visited before, e.g. “Uinjilisti wa kugonga milango ya watu usiowafahamu” in the title and “Basi uinjilisti wa kugonga milango ya watu usiowafahamu ni nini?” in paragraph 2.\",\"translation_quote\":\"Uinjilisti wa Kugonga Milango Usiojulikana ... Basi uinjilisti wa kugonga milango usiojulika ni nini?\"},{\"location\":\"Paragraph 3\",\"severity\":\"minor\",\"source_quote\":\"Men spend hours seeking after a fish or a deer\",\"suggested_fix\":\"Change “wawinda samaki” to “kuvua samaki” to render the fishing reference idiomatically.\",\"translation_quote\":\"Wanaume hutumia saa nyingi kuwinda samaki au kulungu\"}],\"findings_complete\":true,\"passed\":true,\"score\":97}",
+    "content_bytes": 882,
+    "content_evidence_truncated": false,
+    "content_sha256": "445a240c7c0897e724c05f90d86fda1642ffb64474da43e84fee36ff7298afb3",
+    "finish_reason": "stop",
+    "model": "gpt-6-luna",
+    "outcome": "structured_response",
+    "provider_failure": null,
+    "usage": {
+      "completion_tokens": 936,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 689,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 4032,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 2929,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 4968
+    }
+  },
+  "review_attempts": 1,
+  "stage": "review1",
+  "translation_attempts": 1
+}

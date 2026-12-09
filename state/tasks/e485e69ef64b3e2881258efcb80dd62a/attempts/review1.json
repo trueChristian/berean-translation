@@ -1,0 +1,32 @@
+{
+  "received_at": "2026-12-09T17:11:49+00:00",
+  "response": {
+    "content": "{\"findings\":[{\"location\":\"Puisi, bait 6, baris 2\",\"severity\":\"minor\",\"source_quote\":\"The self-sufficient know-it-all, the snobby church crowd;\",\"suggested_fix\":\"Si mandiri yang sok tahu, jemaat gereja yang angkuh;\",\"translation_quote\":\"Si serba bisa yang merasa tak membutuhkan siapa pun, jemaat gereja yang angkuh;\"}],\"findings_complete\":true,\"passed\":true,\"score\":98}",
+    "content_bytes": 369,
+    "content_evidence_truncated": false,
+    "content_sha256": "67c8365bbf26c257b8060670a7287a3c0e53cb4d6743589baba38e882da088b1",
+    "finish_reason": "stop",
+    "model": "gpt-6-luna",
+    "outcome": "structured_response",
+    "provider_failure": null,
+    "usage": {
+      "completion_tokens": 678,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 559,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 3043,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 1940,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 3721
+    }
+  },
+  "review_attempts": 1,
+  "stage": "review1",
+  "translation_attempts": 1
+}

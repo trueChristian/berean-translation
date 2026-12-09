@@ -1,0 +1,38 @@
+{
+  "provenance": {
+    "model": "gpt-6-luna",
+    "request_id": "ab401b33-317f-4886-a9c0-6ce21495800c",
+    "response_id": "chatcmpl-EtEoylLWASK0O0ExNGReTLUPnAAeN",
+    "usage": {
+      "completion_tokens": 797,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 664,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 5010,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 3907,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 5807
+    }
+  },
+  "received_at": "2026-12-09T17:12:03+00:00",
+  "result": {
+    "findings": [
+      {
+        "location": "Avsnittet «Begjæret etter kjøtt»",
+        "severity": "major",
+        "source_quote": "“Remind them that raw flesh is often the end of a gluttonous spirit.”",
+        "suggested_fix": "«Minn dem på at rått kjøtt ofte er enden på en fråtsende livsførsel.»",
+        "translation_quote": "«Minn dem på at rått kjøtt ofte er enden på en fråtsers liv.»"
+      }
+    ],
+    "findings_complete": true,
+    "passed": false,
+    "score": 93
+  }
+}

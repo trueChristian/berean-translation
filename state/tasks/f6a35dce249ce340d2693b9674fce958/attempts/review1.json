@@ -1,0 +1,32 @@
+{
+  "received_at": "2026-12-09T17:12:01+00:00",
+  "response": {
+    "content": "{\"findings\":[{\"location\":\"HTML, paragraph beginning “(CA) They are Peruvians”\",\"severity\":\"major\",\"source_quote\":\"“The children don’t really have fathers, as they leave for work in Lima at about 6:00 in the morning and get home at 11:00 at night.”\",\"suggested_fix\":\"“Anak-anak ini hampir tidak pernah bersama ayah mereka, karena para ayah berangkat bekerja di Lima sekitar pukul 6:00 pagi dan pulang pukul 11:00 malam.”\",\"translation_quote\":\"“Anak-anak ini pada dasarnya tidak punya ayah, karena para ayah berangkat bekerja di Lima sekitar pukul 6:00 pagi dan pulang pukul 11:00 malam.”\"},{\"location\":\"Subtitle\",\"severity\":\"minor\",\"source_quote\":\"Seed Sower Award\",\"suggested_fix\":\"Penghargaan Penabur Benih\",\"translation_quote\":\"Penabur Benih\"}],\"findings_complete\":true,\"passed\":false,\"score\":92}",
+    "content_bytes": 816,
+    "content_evidence_truncated": false,
+    "content_sha256": "29f5fb8f4336ca8c51f584ade63b5c189e93f85be3c5d392180454e73362c150",
+    "finish_reason": "stop",
+    "model": "gpt-6-luna",
+    "outcome": "structured_response",
+    "provider_failure": null,
+    "usage": {
+      "completion_tokens": 860,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 630,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 7186,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 6083,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 8046
+    }
+  },
+  "review_attempts": 1,
+  "stage": "review1",
+  "translation_attempts": 1
+}

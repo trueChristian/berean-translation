@@ -1,0 +1,45 @@
+{
+  "provenance": {
+    "model": "gpt-6-luna",
+    "request_id": "fd361f6f-6a35-4b80-aa87-5f4f65045473",
+    "response_id": "chatcmpl-EtEoaGLBr3v8QfDvfxTdENEKsDStl",
+    "usage": {
+      "completion_tokens": 839,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 644,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 3297,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 2194,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 4136
+    }
+  },
+  "received_at": "2026-12-09T17:12:02+00:00",
+  "result": {
+    "findings": [
+      {
+        "location": "Second letter, paragraph beginning «Jeg vil bare gjerne takke deg»",
+        "severity": "minor",
+        "source_quote": "the closest godly Anabaptist brotherhood church is a 2,200 km drive away",
+        "suggested_fix": "den nærmeste gudfryktige anabaptistiske menigheten ligger 2 200 km unna med bil",
+        "translation_quote": "den nærmeste gudfryktige anabaptistiske menighetsbrødreflokken ligger 2 200 km unna med bil"
+      },
+      {
+        "location": "Third letter, salutation",
+        "severity": "minor",
+        "source_quote": "Dearly beloved,",
+        "suggested_fix": "Kjære, høyt elskede,",
+        "translation_quote": "Høyt elskede,"
+      }
+    ],
+    "findings_complete": true,
+    "passed": true,
+    "score": 97
+  }
+}

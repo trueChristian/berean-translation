@@ -1,0 +1,21 @@
+{
+  "findings": [
+    {
+      "location": "Poem, stanza 1, line 6",
+      "severity": "major",
+      "source_quote": "“They all need His cleansing”",
+      "suggested_fix": "سب کو اُس کی پاک کرنے والی صفائی درکار ہے؛ سب کو اُس کی روشنی درکار ہے۔",
+      "translation_quote": "“سب کو اُس کی پاکیزگی درکار ہے”"
+    },
+    {
+      "location": "Poem, stanza 4, line 3",
+      "severity": "major",
+      "source_quote": "“the hoarder next door”",
+      "suggested_fix": "پڑوس میں رہنے والا سامان جمع کرنے والا؛",
+      "translation_quote": "“ساتھ رہنے والا سامان جمع کرنے والا”"
+    }
+  ],
+  "outcome": "quality_rejection",
+  "reason": null,
+  "stage": "review1"
+}

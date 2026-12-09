@@ -1,0 +1,38 @@
+{
+  "provenance": {
+    "model": "gpt-6-luna",
+    "request_id": "641d7c89-9634-4554-952b-e836834d2395",
+    "response_id": "chatcmpl-EtEnonEVOQEtOX3pjG1dgYFztXN5T",
+    "usage": {
+      "completion_tokens": 783,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 682,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 2172,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 1069,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 2955
+    }
+  },
+  "received_at": "2026-12-09T17:11:44+00:00",
+  "result": {
+    "findings": [
+      {
+        "location": "HTML, third poem stanza, line 3",
+        "severity": "minor",
+        "source_quote": "The feel, the smell was sweet to me.",
+        "suggested_fix": "De aanraking, haar geur waren zoet voor mij.",
+        "translation_quote": "Haar gevoel, haar geur waren zoet voor mij."
+      }
+    ],
+    "findings_complete": true,
+    "passed": true,
+    "score": 98
+  }
+}

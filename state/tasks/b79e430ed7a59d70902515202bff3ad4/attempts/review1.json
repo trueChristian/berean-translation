@@ -1,0 +1,32 @@
+{
+  "received_at": "2026-12-09T17:11:19+00:00",
+  "response": {
+    "content": "{\"findings\":[{\"location\":\"HTML, paragraphe 6\",\"severity\":\"minor\",\"source_quote\":\"This cross must be the uncompromised mark (or the stigma) of real Christians.\",\"suggested_fix\":\"Cette croix doit être la marque incontournable (ou le <em>stigma</em>) des vrais chrétiens.\",\"translation_quote\":\"Cette croix doit être la marque intransigeante (ou le <em>stigma</em>) des vrais chrétiens.\"}],\"findings_complete\":true,\"passed\":true,\"score\":98}",
+    "content_bytes": 440,
+    "content_evidence_truncated": false,
+    "content_sha256": "2d96d3a516dece18d8ddffb492c3019aee17201afac7bb6a754800bd6e7b3b9e",
+    "finish_reason": "stop",
+    "model": "gpt-6-luna",
+    "outcome": "structured_response",
+    "provider_failure": null,
+    "usage": {
+      "completion_tokens": 510,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 383,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 2779,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 1676,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 3289
+    }
+  },
+  "review_attempts": 1,
+  "stage": "review1",
+  "translation_attempts": 1
+}

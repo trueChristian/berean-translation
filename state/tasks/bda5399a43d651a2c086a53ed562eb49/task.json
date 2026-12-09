@@ -5,7 +5,6 @@
   "autonomous_recovery": false,
   "base_html_sha256": null,
   "base_metadata_sha256": null,
-  "batch": "1624efc49e5a48839d43afc0314557ff",
   "campaign": "auto-6c199f742d26f47b500f94acd7b080da12ed2c765b6e472b6bea7fe78257e063",
   "created_at": "2026-12-04T10:59:00+00:00",
   "events": [
@@ -28,10 +27,39 @@
         },
         "total_tokens": 8886
       }
+    },
+    {
+      "model": "gpt-6-luna",
+      "stage": "review1",
+      "usage": {
+        "completion_tokens": 933,
+        "completion_tokens_details": {
+          "accepted_prediction_tokens": 0,
+          "audio_tokens": 0,
+          "reasoning_tokens": 820,
+          "rejected_prediction_tokens": 0
+        },
+        "prompt_tokens": 9240,
+        "prompt_tokens_details": {
+          "audio_tokens": 0,
+          "cache_write_tokens": 8137,
+          "cached_tokens": 1100
+        },
+        "total_tokens": 10173
+      }
     }
   ],
   "failure_kind": "structured_response",
-  "findings": [],
+  "findings": [
+    {
+      "location": "Абзац под заголовком «Как вы видите себя?»",
+      "severity": "minor",
+      "source_quote": "“our nothingness and His all-ness”",
+      "suggested_fix": "«о нашем ничтожестве и о том, что Бог есть всё»",
+      "translation_quote": "«нашем ничтожестве и Его всемогуществе»"
+    }
+  ],
+  "finished_at": "2026-12-09T17:11:22+00:00",
   "id": "bda5399a43d651a2c086a53ed562eb49",
   "issue_id": "c2131dad-e542-435d-b25f-41b6106cc717",
   "language": "rus",
@@ -120,9 +148,11 @@
     }
   },
   "protected": false,
+  "quality_score": 98,
   "rejection_reason": "Audit the full candidate against the authoritative English and substantiate each finding",
   "review_attempts": 1,
   "review_model": "gpt-6-luna",
+  "review_model_actual": "gpt-6-luna",
   "source_snapshot": "state/sources/6972cc1e09593e77d66e04026ad61880af3ab2a056192b4442a1865b54e10e9a.json",
   "stage": "review1",
   "stage_budget": {
@@ -138,7 +168,7 @@
     "total_reserved_usd": 0.08991,
     "version": 1
   },
-  "status": "in_batch",
+  "status": "complete",
   "translation_attempts": 1,
   "translation_key": "40afa75f2b588f4b5e6748a4192c36704642ad911e53530ee8bd1d8237b77f0e",
   "translation_model_actual": "gpt-6-luna"

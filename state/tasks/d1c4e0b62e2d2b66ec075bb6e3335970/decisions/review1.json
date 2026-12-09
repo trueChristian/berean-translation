@@ -1,0 +1,21 @@
+{
+  "findings": [
+    {
+      "location": "Paragraf 5, kalimat setelah “For the most part, these are quite ordinary things, or they used to be.”",
+      "severity": "major",
+      "source_quote": "“Tricky Tricki complex.”",
+      "suggested_fix": "Ganti dengan padanan yang tetap mempertahankan fragmen/ungkapan sumber tanpa menambahkan perintah yang tidak tercantum, misalnya: “Kompleks Tricki yang rumit.”",
+      "translation_quote": "“Jangan terjebak dalam kerumitan Tricki.”"
+    },
+    {
+      "location": "Paragraf 5, kalimat terakhir",
+      "severity": "major",
+      "source_quote": "“What your home life is here will become your home life over there.”",
+      "suggested_fix": "“Kehidupanmu di rumah di sini akan menjadi kehidupanmu di rumah di sana.”",
+      "translation_quote": "“Kehidupan rumah tanggamu di sini akan menjadi kehidupan rumah tanggamu di sana.”"
+    }
+  ],
+  "outcome": "quality_rejection",
+  "reason": null,
+  "stage": "review1"
+}

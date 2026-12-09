@@ -1,0 +1,45 @@
+{
+  "provenance": {
+    "model": "gpt-6-luna",
+    "request_id": "3a74bb83-59e5-4756-bf86-ec6f4eae0fe3",
+    "response_id": "chatcmpl-EtEngb1q6O2Ni1eUoJJpWFYhC1BJ5",
+    "usage": {
+      "completion_tokens": 605,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 379,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 4886,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 3783,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 5491
+    }
+  },
+  "received_at": "2026-12-09T17:11:35+00:00",
+  "result": {
+    "findings": [
+      {
+        "location": "پہلی فہرست، تیسرا نکتہ",
+        "severity": "minor",
+        "source_quote": "Share Jesus with her in the warmth of your smile and the openness of your heart.",
+        "suggested_fix": "اپنی مسکراہٹ کی گرم جوشی اور دل کے کھلے پن سے اُس کے ساتھ یسوع کے بارے میں بات کریں۔",
+        "translation_quote": "اپنی مسکراہٹ کی گرم جوشی اور دل کے کھلے پن سے اُس کے ساتھ یسوع کو بانٹیں۔"
+      },
+      {
+        "location": "پہلی فہرست، چھٹا نکتہ",
+        "severity": "minor",
+        "source_quote": "The lost will be convicted and pointed to the cross.",
+        "suggested_fix": "گمراہ لوگوں کو اپنے گناہ کا احساس ہوگا اور انہیں صلیب کی طرف رہنمائی ملے گی۔",
+        "translation_quote": "گمراہ لوگ قائل ہوں گے اور صلیب کی طرف رہنمائی پائیں گے۔"
+      }
+    ],
+    "findings_complete": true,
+    "passed": true,
+    "score": 97
+  }
+}

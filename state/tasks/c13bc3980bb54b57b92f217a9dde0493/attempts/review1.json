@@ -1,0 +1,32 @@
+{
+  "received_at": "2026-12-09T17:11:24+00:00",
+  "response": {
+    "content": "{\"findings\":[{\"location\":\"פסקאות „נר לרגלי” ו„משל הזורע”\",\"severity\":\"major\",\"source_quote\":\"“This is a nighttime family devotion” / “There are many family devotions hidden in this parable.”\",\"suggested_fix\":\"החליפו את „התמסרות משפחתית” ואת „התמסרויות משפחתיות” בניסוח שמציין פעילויות או זמני לימוד דתיים משפחתיים, למשל „זמן לימוד משפחתי” ו„פעילויות לימוד משפחתיות רבות” בהתאמה.\",\"translation_quote\":\"„זוהי התמסרות משפחתית לשעות הלילה” / „במשל הזה מסתתרות התמסרויות משפחתיות רבות.”\"},{\"location\":\"„התהלכו באור”, פסקה ראשונה\",\"severity\":\"minor\",\"source_quote\":\"“You will need a couple of three-foot lengths”\",\"suggested_fix\":\"„תצטרכו שתי רצועות באורך שלושה רגל”\",\"translation_quote\":\"„תצטרכו כמה רצועות באורך שלושה רגל”\"}],\"findings_complete\":true,\"passed\":false,\"score\":94}",
+    "content_bytes": 1126,
+    "content_evidence_truncated": false,
+    "content_sha256": "c8c30a09c5907b947730b098e3d1625e6dde6db43940204e04e9cdb802dd6f3c",
+    "finish_reason": "stop",
+    "model": "gpt-6-luna",
+    "outcome": "structured_response",
+    "provider_failure": null,
+    "usage": {
+      "completion_tokens": 956,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 680,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 5193,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 4090,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 6149
+    }
+  },
+  "review_attempts": 1,
+  "stage": "review1",
+  "translation_attempts": 1
+}

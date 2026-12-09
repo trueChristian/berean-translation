@@ -1,0 +1,38 @@
+{
+  "provenance": {
+    "model": "gpt-6-luna",
+    "request_id": "66795d98-742b-4522-9ec0-c46861b98bc9",
+    "response_id": "chatcmpl-EtEoeHCHakEls9MMtes5OtU2fDynJ",
+    "usage": {
+      "completion_tokens": 505,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 406,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 2774,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 1671,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 3279
+    }
+  },
+  "received_at": "2026-12-09T17:11:19+00:00",
+  "result": {
+    "findings": [
+      {
+        "location": "HTML, second figure figcaption",
+        "severity": "minor",
+        "source_quote": "Charity<br>Gospel<br>Tape Ministry",
+        "suggested_fix": "Charity<br>evangelisk<br>bandverksamhet",
+        "translation_quote": "Välgörenhetens<br>evangeliska<br>bandverksamhet"
+      }
+    ],
+    "findings_complete": true,
+    "passed": true,
+    "score": 97
+  }
+}

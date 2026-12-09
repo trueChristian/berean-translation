@@ -1,0 +1,32 @@
+{
+  "received_at": "2026-12-09T17:11:56+00:00",
+  "response": {
+    "content": "{\"findings\":[{\"location\":\"Paragraph beginning “Thirdly, God’s Word…”\",\"severity\":\"minor\",\"source_quote\":\"“When a word or words from the Bible seem to be personalized from God to me”\",\"suggested_fix\":\"Replace ״מן התנ״ך״ with ״מכתבי הקודש״ so the wording does not narrow “the Bible” to the Hebrew Bible.\",\"translation_quote\":\"״כשמילה או מילים מן התנ״ך נראות כאילו אלוהים מייחד אותן לי״\"},{\"location\":\"Paragraph beginning “I received my healing on December 25th” and paragraph beginning “The Lord showed me…”\",\"severity\":\"minor\",\"source_quote\":\"“December 25th”\",\"suggested_fix\":\"Remove the English ordinal suffix and render both dates simply as ״25 בדצמבר״.\",\"translation_quote\":\"״ב־25 בדצמבר<sup>th</sup>״; ״ב־25 בדצמבר<sup>th</sup>״\"}],\"findings_complete\":true,\"passed\":true,\"score\":97}",
+    "content_bytes": 913,
+    "content_evidence_truncated": false,
+    "content_sha256": "e480497efd2a57e407800d2e62f4eeff3160e1b3b3dbd596b3c935a07309fd2b",
+    "finish_reason": "stop",
+    "model": "gpt-6-luna",
+    "outcome": "structured_response",
+    "provider_failure": null,
+    "usage": {
+      "completion_tokens": 1124,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 884,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 9048,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 7945,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 10172
+    }
+  },
+  "review_attempts": 1,
+  "stage": "review1",
+  "translation_attempts": 1
+}

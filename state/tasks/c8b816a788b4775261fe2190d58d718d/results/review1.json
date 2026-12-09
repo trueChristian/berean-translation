@@ -1,0 +1,45 @@
+{
+  "provenance": {
+    "model": "gpt-6-luna",
+    "request_id": "e2294fd1-fb7a-4500-89fa-ac76216f98d7",
+    "response_id": "chatcmpl-EtEpuzYy98sh01Xjg61GgMGXU3xWv",
+    "usage": {
+      "completion_tokens": 635,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 469,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 1775,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 672,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 2410
+    }
+  },
+  "received_at": "2026-12-09T17:11:28+00:00",
+  "result": {
+    "findings": [
+      {
+        "location": "Poem, stanza 1, line 3",
+        "severity": "minor",
+        "source_quote": "To seek His approval in all that I am,",
+        "suggested_fix": "לבקש את אישורו בכל אשר אני",
+        "translation_quote": "לבקש את אישורו בכל אשר אהיה,"
+      },
+      {
+        "location": "Poem, stanza 3, line 1",
+        "severity": "minor",
+        "source_quote": "If Christ is my life, I'd be burdened with prayer",
+        "suggested_fix": "אם המשיח הוא חיי, אהיה עמוס בתפילה",
+        "translation_quote": "אם המשיח הוא חיי, אהיה אחוז דאגה ואתפלל"
+      }
+    ],
+    "findings_complete": true,
+    "passed": true,
+    "score": 96
+  }
+}

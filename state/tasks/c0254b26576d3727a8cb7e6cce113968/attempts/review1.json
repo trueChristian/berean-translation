@@ -1,0 +1,32 @@
+{
+  "received_at": "2026-12-09T17:11:23+00:00",
+  "response": {
+    "content": "{\"findings\":[{\"location\":\"HTML, paragraph on Brother Denny and C.S. Lewis\",\"severity\":\"major\",\"source_quote\":\"“he was holding local seances in his own home”\",\"suggested_fix\":\"Replace “séances” with Urdu wording, for example: “وہ اپنے ہی گھر میں مقامی طور پر احضارِ ارواح کی نشستیں منعقد کر رہے تھے”\",\"translation_quote\":\"“وہ اپنے ہی گھر میں مقامی طور پر séances منعقد کر رہے تھے”\"},{\"location\":\"HTML, paragraph on Meekness 101\",\"severity\":\"minor\",\"source_quote\":\"“The study on Meekness 101 (Nov/Dec 2000, pg. 29) was also helpful.”\",\"suggested_fix\":\"Use a consistent Urdu rendering, for example: “فروتنی 101 پر مطالعہ (نومبر/دسمبر 2000، صفحہ 29) بھی مددگار تھا۔”\",\"translation_quote\":\"“می meekness 101 پر مطالعہ (نومبر/دسمبر 2000، صفحہ 29) بھی مددگار تھا۔”\"}],\"findings_complete\":true,\"passed\":false,\"score\":92}",
+    "content_bytes": 1014,
+    "content_evidence_truncated": false,
+    "content_sha256": "9ab928882025ab9f0920fc0f3bf4597d0d359ea0e4360cf83afefd9136cab225",
+    "finish_reason": "stop",
+    "model": "gpt-6-luna",
+    "outcome": "structured_response",
+    "provider_failure": null,
+    "usage": {
+      "completion_tokens": 663,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 399,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 5197,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 4094,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 5860
+    }
+  },
+  "review_attempts": 1,
+  "stage": "review1",
+  "translation_attempts": 1
+}

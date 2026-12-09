@@ -1,0 +1,38 @@
+{
+  "provenance": {
+    "model": "gpt-6-luna",
+    "request_id": "7dcd9913-465f-4305-9271-64a41f7214d8",
+    "response_id": "chatcmpl-EtFHNktWVxN09qLcUrbLityOknmFH",
+    "usage": {
+      "completion_tokens": 359,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 274,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 1672,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 0,
+        "cached_tokens": 1669
+      },
+      "total_tokens": 2031
+    }
+  },
+  "received_at": "2026-12-09T17:11:22+00:00",
+  "result": {
+    "findings": [
+      {
+        "location": "HTML, poem, fourth paragraph, second line",
+        "severity": "minor",
+        "source_quote": "Make straight in the desert,",
+        "suggested_fix": "Jevn vei i ødemarken,",
+        "translation_quote": "Jeven vei i ødemarken,"
+      }
+    ],
+    "findings_complete": true,
+    "passed": true,
+    "score": 99
+  }
+}

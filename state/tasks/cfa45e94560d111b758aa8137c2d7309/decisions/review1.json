@@ -1,0 +1,14 @@
+{
+  "findings": [
+    {
+      "location": "HTML, paragraph 4, parenthetical after “følelse man har fått gjennom en opplevelse?”",
+      "severity": "minor",
+      "source_quote": "(As in American revivalism.)",
+      "suggested_fix": "(Som i amerikansk vekkelseskristendom.)",
+      "translation_quote": "(Som i amerikansk vekkelsesbevegelse.)"
+    }
+  ],
+  "outcome": "quality_pass",
+  "reason": null,
+  "stage": "review1"
+}

@@ -1,0 +1,32 @@
+{
+  "received_at": "2026-12-09T17:11:27+00:00",
+  "response": {
+    "content": "{\"findings\":[{\"location\":\"HTML, parágrafo iniciado por “Queridos, estas são...”\",\"severity\":\"minor\",\"source_quote\":\"“these are actual words pled with me.”\",\"suggested_fix\":\"“estas são palavras reais de pessoas que me suplicaram”\",\"translation_quote\":\"“estas são palavras que realmente me suplicaram”\"}],\"findings_complete\":true,\"passed\":true,\"score\":97}",
+    "content_bytes": 373,
+    "content_evidence_truncated": false,
+    "content_sha256": "ba0f9cb686fcbc5d6edc67f47f8c601af63174325be7a82e9f0db351a1cb34fe",
+    "finish_reason": "stop",
+    "model": "gpt-6-luna",
+    "outcome": "structured_response",
+    "provider_failure": null,
+    "usage": {
+      "completion_tokens": 910,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 805,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 8737,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 7634,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 9647
+    }
+  },
+  "review_attempts": 1,
+  "stage": "review1",
+  "translation_attempts": 1
+}

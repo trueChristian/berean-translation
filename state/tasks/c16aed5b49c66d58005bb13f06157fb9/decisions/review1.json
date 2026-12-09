@@ -1,0 +1,21 @@
+{
+  "findings": [
+    {
+      "location": "HTML, fourth stanza, first line",
+      "severity": "minor",
+      "source_quote": "A thorn whose blood will dry,",
+      "suggested_fix": "Una spina, il cui sangue si asciugherà,",
+      "translation_quote": "Una spina il cui sangue si asciugherà,"
+    },
+    {
+      "location": "Title",
+      "severity": "minor",
+      "source_quote": "Tempted",
+      "suggested_fix": "Tentazione",
+      "translation_quote": "Tentata"
+    }
+  ],
+  "outcome": "quality_pass",
+  "reason": null,
+  "stage": "review1"
+}

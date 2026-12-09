@@ -1,0 +1,38 @@
+{
+  "provenance": {
+    "model": "gpt-6-luna",
+    "request_id": "7fc419f6-f1a4-4fc9-9fa2-5d33e29a07ba",
+    "response_id": "chatcmpl-EtEp9U4jO662T8u1rQZN8qK1gKqx8",
+    "usage": {
+      "completion_tokens": 626,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 512,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 3074,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 1971,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 3700
+    }
+  },
+  "received_at": "2026-12-09T17:11:27+00:00",
+  "result": {
+    "findings": [
+      {
+        "location": "HTML, poème, quatrième strophe, troisième vers",
+        "severity": "minor",
+        "source_quote": "The filthy, the neat freak, the hoarder next door,",
+        "suggested_fix": "Les personnes sales, les maniaques de la propreté, le voisin accumulateur compulsif,",
+        "translation_quote": "Le sale, le maniaque de la propreté, le voisin accumulateur compulsif,"
+      }
+    ],
+    "findings_complete": true,
+    "passed": true,
+    "score": 98
+  }
+}

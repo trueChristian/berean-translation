@@ -1,0 +1,21 @@
+{
+  "findings": [
+    {
+      "location": "Die ware geloof, aangehaalde brief",
+      "severity": "major",
+      "source_quote": "“when you shall attain your years, pray the Lord that he will show you what is good and what is evil, what is lies and what is truth”",
+      "suggested_fix": "“Lees die Skrif, en bid die Here, wanneer jy volwasse is, om jou te wys wat goed en wat kwaad is, wat leuens en wat waarheid is”",
+      "translation_quote": "“Lees die Skrif, en bid die Here, wanneer jy volwasse word, dat Hy jou sal wys wat goed en wat kwaad is, wat leuens en wat waarheid is”"
+    },
+    {
+      "location": "Ons haat die sonde en die wêreld, aangehaalde brief",
+      "severity": "major",
+      "source_quote": "“When you see pomp, boasting, dancing, lying, cheating, swearing, fighting and other wickedness”",
+      "suggested_fix": "“Wanneer jy pronk, gespog, gedans, gelieg, bedrieg, gevloek, baklei en ander goddeloosheid sien” → “Wanneer jy pronk, spog, dans, lieg, bedrieg, vloek, baklei en ander goddeloosheid sien”",
+      "translation_quote": "“Wanneer jy pronk, gespog, gedans, gelieg, bedrieg, gevloek, baklei en ander goddeloosheid sien”"
+    }
+  ],
+  "outcome": "quality_rejection",
+  "reason": null,
+  "stage": "review1"
+}

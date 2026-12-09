@@ -1,0 +1,32 @@
+{
+  "received_at": "2026-12-09T17:11:38+00:00",
+  "response": {
+    "content": "{\"findings\":[{\"location\":\"HTML paragraph 3, quotation beginning “It isn’t the big shot”\",\"severity\":\"major\",\"source_quote\":\"“he has crushed until he is nothing but a doormat for people to walk on”\",\"suggested_fix\":\"خدا اسی انسان کو استعمال کرتا ہے جسے اس نے کچل کر اس حال تک پہنچا دیا ہو کہ وہ لوگوں کے پاؤں تلے روندے جانے والا محض پادری بننے کے بجائے پاؤں پونچھنے کی چٹائی بن جائے، تاکہ وہ یسوع کے پاس آ سکیں۔\",\"translation_quote\":\"“جسے اس نے کچل کر اس حال تک پہنچا دیا ہو کہ وہ لوگوں کے پاؤں تلے آنے والی محض پادری بن جائے”\"}],\"findings_complete\":true,\"passed\":false,\"score\":91}",
+    "content_bytes": 813,
+    "content_evidence_truncated": false,
+    "content_sha256": "6a56c878d8f0eada7cbe67f504057e94765debcc20aaefb2855c6f1908226a29",
+    "finish_reason": "stop",
+    "model": "gpt-6-luna",
+    "outcome": "structured_response",
+    "provider_failure": null,
+    "usage": {
+      "completion_tokens": 656,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 467,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 4295,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 3192,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 4951
+    }
+  },
+  "review_attempts": 1,
+  "stage": "review1",
+  "translation_attempts": 1
+}

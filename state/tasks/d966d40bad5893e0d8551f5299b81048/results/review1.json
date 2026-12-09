@@ -1,0 +1,38 @@
+{
+  "provenance": {
+    "model": "gpt-6-luna",
+    "request_id": "15248437-38ea-4077-91c0-baa32693f01c",
+    "response_id": "chatcmpl-EtEoKrvFQWT7goel5YxJJxMGRv4LN",
+    "usage": {
+      "completion_tokens": 909,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 786,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 6552,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 5449,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 7461
+    }
+  },
+  "received_at": "2026-12-09T17:11:40+00:00",
+  "result": {
+    "findings": [
+      {
+        "location": "Parágrafo iniciado por “Consideremos um pouco mais profundamente”; citação de Efésios 4:24",
+        "severity": "minor",
+        "source_quote": "“which after God is created in righteousness and true holiness.”",
+        "suggested_fix": "“que, segundo Deus, é criado em justiça e verdadeira santidade”",
+        "translation_quote": "“que, segundo Deus, é criado em verdadeira justiça e santidade”"
+      }
+    ],
+    "findings_complete": true,
+    "passed": true,
+    "score": 98
+  }
+}

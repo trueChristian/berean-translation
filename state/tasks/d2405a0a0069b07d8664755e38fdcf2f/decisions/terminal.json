@@ -1,0 +1,21 @@
+{
+  "findings": [
+    {
+      "location": "Paragraph 4",
+      "severity": "minor",
+      "source_quote": "The brothers here tell me of how God really stretched them during these early years.",
+      "suggested_fix": "Братья здесь рассказывают мне, как сильно Бог испытывал их в те первые годы.",
+      "translation_quote": "Братья здесь рассказывают мне, как сильно Бог испытывал их и помогал им возрастать в те первые годы."
+    },
+    {
+      "location": "Paragraph beginning “Братья, оставившие эти пустые места…”",
+      "severity": "minor",
+      "source_quote": "Writing on this theme, Jeronime Käls wrote a letter from prison saying:",
+      "suggested_fix": "Пиша на эту тему, Джерониме Кельс написал из тюрьмы письмо:",
+      "translation_quote": "Пишя на эту тему, Джерониме Кельс написал из тюрьмы письмо:"
+    }
+  ],
+  "outcome": "complete",
+  "reason": null,
+  "stage": "terminal"
+}

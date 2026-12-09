@@ -1,0 +1,38 @@
+{
+  "provenance": {
+    "model": "gpt-6-luna",
+    "request_id": "8073178a-73b3-44fe-a83d-d1fc0a08a61f",
+    "response_id": "chatcmpl-EtEo0BQDq3cNOzNBZLZzopxD9Lzlf",
+    "usage": {
+      "completion_tokens": 878,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 746,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 12093,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 10990,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 12971
+    }
+  },
+  "received_at": "2026-12-09T17:11:47+00:00",
+  "result": {
+    "findings": [
+      {
+        "location": "Paragraf kedua, kutipan Rasul Paulus",
+        "severity": "minor",
+        "source_quote": "“examine yourselves, whether ye be in the faith; prove your own selves.”",
+        "suggested_fix": "“ujilah dirimu sendiri, apakah kamu berada di dalam iman; buktikanlah keadaan dirimu sendiri.”",
+        "translation_quote": "“ujilah dirimu sendiri, apakah kamu tetap tegak di dalam iman; selidikilah dirimu sendiri.”"
+      }
+    ],
+    "findings_complete": true,
+    "passed": true,
+    "score": 98
+  }
+}

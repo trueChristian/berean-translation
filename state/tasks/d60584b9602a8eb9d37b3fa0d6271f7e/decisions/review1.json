@@ -1,0 +1,14 @@
+{
+  "findings": [
+    {
+      "location": "الفقرة التي تقتبس كلام أ. و. توزر، الجملة الأولى",
+      "severity": "major",
+      "source_quote": "The new cross lets Adam live without interfering in his life.",
+      "suggested_fix": "يتيح الصليب الجديد لآدم أن يعيش من دون أن يتدخل الصليب في حياته.",
+      "translation_quote": "يتيح الصليب الجديد لآدم أن يعيش من دون أن يتدخل في حياته."
+    }
+  ],
+  "outcome": "quality_rejection",
+  "reason": null,
+  "stage": "review1"
+}

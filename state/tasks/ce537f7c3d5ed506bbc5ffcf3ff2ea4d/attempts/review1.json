@@ -1,0 +1,32 @@
+{
+  "received_at": "2026-12-09T17:11:31+00:00",
+  "response": {
+    "content": "{\"findings\":[{\"location\":\"Poem, second stanza\",\"severity\":\"major\",\"source_quote\":\"Or just too busy to point the way / To become / Unlost.\",\"suggested_fix\":\"یا راستہ دکھانے میں اتنے مصروف ہوں\\nکہ اسے\\nپھر سے راستہ مل جائے۔\",\"translation_quote\":\"یا راستہ دکھانے میں اتنے مصروف ہوں / کہ اسے / راستہ نہ بھٹکنے دیں۔\"}],\"findings_complete\":true,\"passed\":false,\"score\":94}",
+    "content_bytes": 465,
+    "content_evidence_truncated": false,
+    "content_sha256": "8fd48a5b4f884d9de0e378509d959d7e4afed84a6c48681e7a8882c04d49669f",
+    "finish_reason": "stop",
+    "model": "gpt-6-luna",
+    "outcome": "structured_response",
+    "provider_failure": null,
+    "usage": {
+      "completion_tokens": 774,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 649,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 2646,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 1543,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 3420
+    }
+  },
+  "review_attempts": 1,
+  "stage": "review1",
+  "translation_attempts": 1
+}

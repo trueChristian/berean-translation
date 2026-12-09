@@ -1,0 +1,14 @@
+{
+  "findings": [
+    {
+      "location": "HTML paragraph beginning “Wat 'n wonderlike ding is dit om hier onder 'n ontvanklike volk te bedien!”",
+      "severity": "major",
+      "source_quote": "Some of them we promise a one time visit to survey the situation.",
+      "suggested_fix": "Sommige van hulle belowe ons 'n eenmalige besoek om die situasie te ondersoek.",
+      "translation_quote": "Party van hulle belowe ons 'n eenmalige besoek om die situasie te ondersoek."
+    }
+  ],
+  "outcome": "quality_rejection",
+  "reason": null,
+  "stage": "review1"
+}

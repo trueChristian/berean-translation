@@ -5,7 +5,6 @@
   "autonomous_recovery": false,
   "base_html_sha256": null,
   "base_metadata_sha256": null,
-  "batch": "1624efc49e5a48839d43afc0314557ff",
   "campaign": "auto-6c199f742d26f47b500f94acd7b080da12ed2c765b6e472b6bea7fe78257e063",
   "created_at": "2026-12-04T10:59:00+00:00",
   "events": [
@@ -28,10 +27,52 @@
         },
         "total_tokens": 2464
       }
+    },
+    {
+      "model": "gpt-6-luna",
+      "stage": "review1",
+      "usage": {
+        "completion_tokens": 239,
+        "completion_tokens_details": {
+          "accepted_prediction_tokens": 0,
+          "audio_tokens": 0,
+          "reasoning_tokens": 0,
+          "rejected_prediction_tokens": 0
+        },
+        "prompt_tokens": 2706,
+        "prompt_tokens_details": {
+          "audio_tokens": 0,
+          "cache_write_tokens": 1603,
+          "cached_tokens": 1100
+        },
+        "total_tokens": 2945
+      }
     }
   ],
   "failure_kind": "structured_response",
-  "findings": [],
+  "findings": [
+    {
+      "location": "Párrafo 6",
+      "severity": "major",
+      "source_quote": "“the uncompromised mark (or the stigma) of real Christians”",
+      "suggested_fix": "«la marca irrenunciable (o el estigma) de los cristianos auténticos»",
+      "translation_quote": "«la marca innegociable (o el estigma) de los verdaderos cristianos»"
+    },
+    {
+      "location": "Párrafo 7",
+      "severity": "major",
+      "source_quote": "“Their only intention is to ‘be saved,’ not to be smitten.”",
+      "suggested_fix": "«Su única intención es “ser salvos”, no ser abatidos.»",
+      "translation_quote": "«Su única intención es “ser salvos”, no ser heridos.»"
+    },
+    {
+      "location": "Párrafo 9",
+      "severity": "major",
+      "source_quote": "“refusing the vinegar that would soften its pain”",
+      "suggested_fix": "«rechaza el vinagre que suavizaría su dolor»",
+      "translation_quote": "«rechaza el vinagre que aliviaría su dolor»"
+    }
+  ],
   "id": "da6dab656279eb33e72a8eaca8f5d78e",
   "issue_id": "c2a74b77-fa78-5891-9aa5-a22f70c4515d",
   "language": "spa",
@@ -120,11 +161,13 @@
     }
   },
   "protected": false,
+  "quality_score": 92,
   "rejection_reason": "Audit the full candidate against the authoritative English and substantiate each finding",
   "review_attempts": 1,
   "review_model": "gpt-6-luna",
+  "review_model_actual": "gpt-6-luna",
   "source_snapshot": "state/sources/734842b1fd2f1fdf3af65e9642978b70793fa514572d943016007e662bb48d27.json",
-  "stage": "review1",
+  "stage": "correct",
   "stage_budget": {
     "initial_stage": "translate",
     "max_candidate_bytes": 120000,
@@ -138,7 +181,7 @@
     "total_reserved_usd": 0.08649,
     "version": 1
   },
-  "status": "in_batch",
+  "status": "queued",
   "translation_attempts": 1,
   "translation_key": "e2b406ced806fd750c01f1de639c1f16dc7724e07391ddadba38f22b8c3a6365",
   "translation_model_actual": "gpt-6-luna"

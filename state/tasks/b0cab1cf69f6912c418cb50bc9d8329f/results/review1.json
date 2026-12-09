@@ -1,0 +1,59 @@
+{
+  "provenance": {
+    "model": "gpt-6-luna",
+    "request_id": "c4d56096-3d45-42f4-87ce-daf0926b9012",
+    "response_id": "chatcmpl-EtEnstqD7wdYlSuABvJFrywWxhpTx",
+    "usage": {
+      "completion_tokens": 1074,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 616,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 11527,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 10424,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 12601
+    }
+  },
+  "received_at": "2026-12-09T17:11:15+00:00",
+  "result": {
+    "findings": [
+      {
+        "location": "الفقرة تحت عنوان «كلمة الله»؛ الاقتباس الذي يبدأ «منذ الطفولة عرفت الكتب المقدسة»",
+        "severity": "major",
+        "source_quote": "“From a child, thou hast known the Holy Scriptures, which is able to make thee wise unto salvation.”",
+        "suggested_fix": "استبدل «القادرة أن تحكمك للخلاص» بعبارة تنقل معنى جعل القارئ حكيمًا للخلاص، مثل «القادرة أن تجعلك حكيمًا للخلاص».",
+        "translation_quote": "«منذ الطفولة عرفت الكتب المقدسة، القادرة أن تحكمك للخلاص»"
+      },
+      {
+        "location": "النص البديل للصورة الأولى",
+        "severity": "minor",
+        "source_quote": "“a person bound to a ladder being lowered toward a fire”",
+        "suggested_fix": "استبدل «موثوق إلى سلّم» بـ«مقيّد إلى سلّم»، ليصبح الوصف: «نقش لشخص مقيّد إلى سلّم يُنزَل به نحو النار بينما يشاهد الناس».",
+        "translation_quote": "«نقش لشخص موثوق إلى سلّم يُنزَل به نحو النار بينما يشاهد الناس»"
+      },
+      {
+        "location": "فقرة «الإيمان الحقيقي»",
+        "severity": "minor",
+        "source_quote": "“The torch has to be burning in the heart and hand of one generation”",
+        "suggested_fix": "صحّح الصياغة النحوية إلى «ينبغي أن تكون الشعلة مشتعلة في قلب جيل ويده».",
+        "translation_quote": "«ينبغي أن يشتعلت الشعلة في قلب جيل ويده»"
+      },
+      {
+        "location": "الفقرة الختامية قبل الدعاء",
+        "severity": "minor",
+        "source_quote": "“We, the church, will not be shielded from martyrdom.”",
+        "suggested_fix": "صحّح التركيب إلى «نحن، الكنيسة، لن نُعفى من الاستشهاد».",
+        "translation_quote": "«لن تُعفى نحن الكنيسة من الاستشهاد»"
+      }
+    ],
+    "findings_complete": true,
+    "passed": false,
+    "score": 93
+  }
+}

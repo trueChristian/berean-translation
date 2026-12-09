@@ -1,0 +1,38 @@
+{
+  "provenance": {
+    "model": "gpt-6-luna",
+    "request_id": "adf2d10d-c443-4c62-89f8-d79d1cb65f74",
+    "response_id": "chatcmpl-EtEovPM4yR8hW0pZQv18EvRnLeW7n",
+    "usage": {
+      "completion_tokens": 585,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 497,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 1917,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 814,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 2502
+    }
+  },
+  "received_at": "2026-12-09T17:12:03+00:00",
+  "result": {
+    "findings": [
+      {
+        "location": "HTML, first lyrics stanza, line 5",
+        "severity": "major",
+        "source_quote": "From the height which knows no measure,",
+        "suggested_fix": "Daal neer uit die hoogte sonder maat,",
+        "translation_quote": "Daag neer uit die hoogte sonder maat,"
+      }
+    ],
+    "findings_complete": true,
+    "passed": false,
+    "score": 94
+  }
+}

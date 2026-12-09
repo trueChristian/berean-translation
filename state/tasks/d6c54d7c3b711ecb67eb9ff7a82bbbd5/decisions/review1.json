@@ -1,0 +1,21 @@
+{
+  "findings": [
+    {
+      "location": "Poem, paragraph 1, line 6",
+      "severity": "major",
+      "source_quote": "They all need His cleansing; they all need His light.",
+      "suggested_fix": "उन सभी को प्रभु द्वारा शुद्ध किए जाने की आवश्यकता है; उन सभी को उनके प्रकाश की आवश्यकता है।",
+      "translation_quote": "उन सभी को उनकी शुद्धि चाहिए; उन सभी को उनका प्रकाश चाहिए।"
+    },
+    {
+      "location": "Poem, paragraph 3, line 5",
+      "severity": "minor",
+      "source_quote": "They all are our neighbors, they all are “somebody.”",
+      "suggested_fix": "वे सभी हमारे पड़ोसी हैं, वे सभी महत्वपूर्ण व्यक्ति हैं।",
+      "translation_quote": "वे सभी हमारे पड़ोसी हैं, वे सभी “कोई-न-कोई” हैं।"
+    }
+  ],
+  "outcome": "quality_rejection",
+  "reason": null,
+  "stage": "review1"
+}

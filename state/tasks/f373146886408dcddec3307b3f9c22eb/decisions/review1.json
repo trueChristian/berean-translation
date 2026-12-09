@@ -1,0 +1,21 @@
+{
+  "findings": [
+    {
+      "location": "Абзац 3, цитата о сокрушённом человеке",
+      "severity": "minor",
+      "source_quote": "It isn’t the big shot, the big man that God wants",
+      "suggested_fix": "Богу нужен не важная шишка и не большой человек, а сокрушённый человек.",
+      "translation_quote": "Богу нужен не важный чинуша, не большой человек, а сокрушённый человек."
+    },
+    {
+      "location": "Абзац 6, цитата о самоуничижении",
+      "severity": "minor",
+      "source_quote": "That he does not really mean what he says may be proved quite easily.",
+      "suggested_fix": "Легко доказать, что он на самом деле не имеет в виду то, что говорит.",
+      "translation_quote": "Легко доказать, что он не на самом деле имеет в виду то, что говорит."
+    }
+  ],
+  "outcome": "quality_pass",
+  "reason": null,
+  "stage": "review1"
+}

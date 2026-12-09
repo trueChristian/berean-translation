@@ -1,0 +1,38 @@
+{
+  "provenance": {
+    "model": "gpt-6-luna",
+    "request_id": "c3b72ecc-1cb5-4711-8b01-34f6c53b91a9",
+    "response_id": "chatcmpl-EtEoOMQA8RYtbwOBvkBFasCGunfIH",
+    "usage": {
+      "completion_tokens": 892,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 795,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 7472,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 6369,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 8364
+    }
+  },
+  "received_at": "2026-12-09T17:11:18+00:00",
+  "result": {
+    "findings": [
+      {
+        "location": "Caption for image 2",
+        "severity": "minor",
+        "source_quote": "Chris Armstrong shares a snack with the boys",
+        "suggested_fix": "Chris Armstrong anashiriki vitafunio na wavulana",
+        "translation_quote": "Chris Armstrong anawashirikisha vitafunio wavulana"
+      }
+    ],
+    "findings_complete": true,
+    "passed": true,
+    "score": 98
+  }
+}

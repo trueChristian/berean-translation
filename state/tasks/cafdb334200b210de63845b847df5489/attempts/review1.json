@@ -1,0 +1,32 @@
+{
+  "received_at": "2026-12-09T17:11:29+00:00",
+  "response": {
+    "content": "{\"findings\":[{\"location\":\"HTML, paragraph 3\",\"severity\":\"minor\",\"source_quote\":\"Are we united around a common zeal we may have?\",\"suggested_fix\":\"Je, tumeunganishwa na ari ya pamoja ambayo huenda tunayo?\",\"translation_quote\":\"Je, tumeunganishwa na juhudi ya pamoja ambayo huenda tunayo?\"}],\"findings_complete\":true,\"passed\":true,\"score\":98}",
+    "content_bytes": 340,
+    "content_evidence_truncated": false,
+    "content_sha256": "fd2d597d5928ff8e055deb33ff8b5aa49121246f2953a87ea175fa5ed22c8454",
+    "finish_reason": "stop",
+    "model": "gpt-6-luna",
+    "outcome": "structured_response",
+    "provider_failure": null,
+    "usage": {
+      "completion_tokens": 615,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 511,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 2316,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 1213,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 2931
+    }
+  },
+  "review_attempts": 1,
+  "stage": "review1",
+  "translation_attempts": 1
+}

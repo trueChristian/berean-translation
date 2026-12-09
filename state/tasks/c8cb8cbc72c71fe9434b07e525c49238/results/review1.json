@@ -1,0 +1,52 @@
+{
+  "provenance": {
+    "model": "gpt-6-luna",
+    "request_id": "88cf63a3-e6a8-4599-ab45-898130bb0466",
+    "response_id": "chatcmpl-EtEpyJkXT766ytsNnDQi1FLyRUnVq",
+    "usage": {
+      "completion_tokens": 1074,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 820,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 3788,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 2685,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 4862
+    }
+  },
+  "received_at": "2026-12-09T17:11:28+00:00",
+  "result": {
+    "findings": [
+      {
+        "location": "Paragraph 5, sentence beginning “Realize that obsession…”",
+        "severity": "minor",
+        "source_quote": "“obsession with non-rules”",
+        "suggested_fix": "“بے قاعدگی کے جنون”",
+        "translation_quote": "“غیر ضروری پابندیوں کے نہ ہونے پر جنون کی حد تک اصرار”"
+      },
+      {
+        "location": "Paragraph 5, sentence “Tricky Tricki complex.”",
+        "severity": "minor",
+        "source_quote": "“Tricky Tricki complex.”",
+        "suggested_fix": "“ٹرکی وو کا چالاکی بھرا پیچیدہ معاملہ۔”",
+        "translation_quote": "“ٹرکی وو کا پیچیدہ معاملہ۔”"
+      },
+      {
+        "location": "Paragraph 1, opening description",
+        "severity": "minor",
+        "source_quote": "“James Herriot, the beloved English veterinarian”",
+        "suggested_fix": "“انگریز ویٹرنری ڈاکٹر جیمز ہیریئٹ، جو بہت محبوب تھے”",
+        "translation_quote": "“انگریزوں کے محبوب ویٹرنری ڈاکٹر جیمز ہیریئٹ”"
+      }
+    ],
+    "findings_complete": true,
+    "passed": true,
+    "score": 97
+  }
+}

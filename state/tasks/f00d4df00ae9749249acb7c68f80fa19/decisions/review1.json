@@ -1,0 +1,21 @@
+{
+  "findings": [
+    {
+      "location": "Paragraph beginning “Thirdly, God’s Word…”",
+      "severity": "minor",
+      "source_quote": "“When a word or words from the Bible seem to be personalized from God to me”",
+      "suggested_fix": "Replace ״מן התנ״ך״ with ״מכתבי הקודש״ so the wording does not narrow “the Bible” to the Hebrew Bible.",
+      "translation_quote": "״כשמילה או מילים מן התנ״ך נראות כאילו אלוהים מייחד אותן לי״"
+    },
+    {
+      "location": "Paragraph beginning “I received my healing on December 25th” and paragraph beginning “The Lord showed me…”",
+      "severity": "minor",
+      "source_quote": "“December 25th”",
+      "suggested_fix": "Remove the English ordinal suffix and render both dates simply as ״25 בדצמבר״.",
+      "translation_quote": "״ב־25 בדצמבר<sup>th</sup>״; ״ב־25 בדצמבר<sup>th</sup>״"
+    }
+  ],
+  "outcome": "quality_pass",
+  "reason": null,
+  "stage": "review1"
+}

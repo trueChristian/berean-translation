@@ -1,0 +1,38 @@
+{
+  "provenance": {
+    "model": "gpt-6-luna",
+    "request_id": "69f7da18-9325-4d1d-8572-3bf337ece84f",
+    "response_id": "chatcmpl-EtEng9emo2H6MRNzdvx6lVQPj5Kpw",
+    "usage": {
+      "completion_tokens": 865,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 744,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 8926,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 7823,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 9791
+    }
+  },
+  "received_at": "2026-12-09T17:11:41+00:00",
+  "result": {
+    "findings": [
+      {
+        "location": "Editor’s note, final sentence",
+        "severity": "minor",
+        "source_quote": "“consider how the Lord worked to bring about healing in a Christian’s life.”",
+        "suggested_fix": "”tänk på hur Herren verkade för att åstadkomma helande i en kristens liv.”",
+        "translation_quote": "”tänk på hur Herren verkade för att hela en kristen människas liv.”"
+      }
+    ],
+    "findings_complete": true,
+    "passed": true,
+    "score": 98
+  }
+}
