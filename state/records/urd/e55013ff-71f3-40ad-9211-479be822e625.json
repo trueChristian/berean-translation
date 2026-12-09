@@ -20,9 +20,32 @@
       "event": "automatic_requested",
       "previous_task": "ce295fbdc98130cbeb5ec1ef6db25131",
       "task": "5a84b006349bb63a438e61204a5d42ba"
+    },
+    {
+      "at": "2026-12-09T05:58:37+00:00",
+      "event": "complete",
+      "reason": null,
+      "task": "5a84b006349bb63a438e61204a5d42ba"
     }
   ],
   "language": "urd",
   "latest_task": "5a84b006349bb63a438e61204a5d42ba",
-  "published": null
+  "published": {
+    "html_path": "content/urd/articles/e55013ff-71f3-40ad-9211-479be822e625.html",
+    "html_sha256": "8391e58ea57f4300b0364b1e99364aad69ef89011e1bf06532bb3507a6fff4e6",
+    "human_review": null,
+    "human_reviewed": false,
+    "issue_id": "b9a63fc6-fb18-49d3-98f7-31116682ded4",
+    "metadata_path": "content/urd/articles/e55013ff-71f3-40ad-9211-479be822e625.json",
+    "metadata_sha256": "4ed4037d7c6a30f6e0eb6f3ef874102c5d57e417d8cf8cda8e0defcbe7e1fbf6",
+    "model": "gpt-6.1-sol",
+    "notice_html": "<aside class=\"translation-notice\" data-translation-notice=\"ai\" lang=\"ur\" dir=\"rtl\" role=\"note\">\n  <p>اس مضمون کا ترجمہ OpenAI (ماڈل: gpt-6.1-sol) کی مصنوعی ذہانت سے کیا گیا ہے اور ابھی کسی انسان نے اس کا جائزہ نہیں لیا۔ اصل انگریزی متن ہی مستند نسخہ ہے۔ مفہوم کے بارے میں شک ہو تو براہِ کرم اصل انگریزی متن سے رجوع کریں۔ <a href=\"/en/articles/e55013ff-71f3-40ad-9211-479be822e625/\" data-source-article-id=\"e55013ff-71f3-40ad-9211-479be822e625\" hreflang=\"en\">اصل انگریزی متن</a></p>\n</aside>",
+    "published_at": "2026-12-09T05:58:37+00:00",
+    "quality_score": 99,
+    "review_model": "gpt-6.1-sol",
+    "source_revision": "ccefc5a5c3d79409cc78319f94b5490718d30670",
+    "source_snapshot": "state/sources/36ee7ff4e8430e4e9abde2f3cb89180e77cc36e5a8fb287cd6efd8bcc20cf234.json",
+    "task": "5a84b006349bb63a438e61204a5d42ba",
+    "translation_key": "8b1a3427fc872210ad92a7a74ab275fa1687d523ea7b6468ae66a8303bc7900a"
+  }
 }

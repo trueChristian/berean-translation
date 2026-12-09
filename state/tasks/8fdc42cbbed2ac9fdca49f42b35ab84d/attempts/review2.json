@@ -1,0 +1,32 @@
+{
+  "received_at": "2026-12-09T05:58:37+00:00",
+  "response": {
+    "content": "{\"findings\":[{\"location\":\"translation.html, final paragraph, quotation of 1 Peter 4:1\",\"severity\":\"minor\",\"source_quote\":\"likewise with the same mind\",\"suggested_fix\":\"Replace ״כמו כן באותה הלך רוח״ with ״כמו כן באותו הלך רוח״.\",\"translation_quote\":\"כמו כן באותה הלך רוח\"}],\"findings_complete\":true,\"passed\":true,\"score\":98}",
+    "content_bytes": 376,
+    "content_evidence_truncated": false,
+    "content_sha256": "d0924da4725f61677d44d1ea46fa2f4d6c6312a0f066ef89b16dc907297d5e88",
+    "finish_reason": "stop",
+    "model": "gpt-6.1-sol",
+    "outcome": "structured_response",
+    "provider_failure": null,
+    "usage": {
+      "completion_tokens": 242,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 136,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 9311,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 8208,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 9553
+    }
+  },
+  "review_attempts": 1,
+  "stage": "review2",
+  "translation_attempts": 1
+}

@@ -1,0 +1,32 @@
+{
+  "received_at": "2026-12-09T05:58:38+00:00",
+  "response": {
+    "content": "{\n  \"findings\": [\n    {\n      \"location\": \"html: ‘마태복음 5장의 예외: 산상수훈’ 절의 고린도전서 7:10-11 인용\",\n      \"severity\": \"major\",\n      \"source_quote\": \"But and if she depart, let her remain unmarried or be reconciled to her husband\",\n      \"suggested_fix\": \"해당 부분을 “만일 떠나더라도 결혼하지 않은 채로 지내거나 남편과 화해할 것이며”로 수정하여 두 선택지를 보존하십시오.\",\n      \"translation_quote\": \"만일 떠나더라도 결혼하지 말고 남편과 화해할 것이며\"\n    }\n  ],\n  \"findings_complete\": true,\n  \"passed\": false,\n  \"score\": 94\n}",
+    "content_bytes": 640,
+    "content_evidence_truncated": false,
+    "content_sha256": "09b2194ff7d0c9496c4a2b9a4adb3f538a0e29f52cd2a55bd84004cacc319a3d",
+    "finish_reason": "stop",
+    "model": "gpt-6.1-sol",
+    "outcome": "structured_response",
+    "provider_failure": null,
+    "usage": {
+      "completion_tokens": 274,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 84,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 15663,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 14560,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 15937
+    }
+  },
+  "review_attempts": 1,
+  "stage": "review2",
+  "translation_attempts": 1
+}

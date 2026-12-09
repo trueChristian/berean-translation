@@ -5,7 +5,6 @@
   "autonomous_recovery": true,
   "base_html_sha256": null,
   "base_metadata_sha256": null,
-  "batch": "940dcb1cc9e44244ba714e01533c82f6",
   "campaign": "auto-5912fd240cad0d5bb5bd2f68c6c3f0aca2ebb54bf34acaac86c36ac04a26e497",
   "created_at": "2026-12-07T23:49:10+00:00",
   "events": [
@@ -28,18 +27,39 @@
         },
         "total_tokens": 4823
       }
+    },
+    {
+      "model": "gpt-6.1-sol",
+      "stage": "review2",
+      "usage": {
+        "completion_tokens": 319,
+        "completion_tokens_details": {
+          "accepted_prediction_tokens": 0,
+          "audio_tokens": 0,
+          "reasoning_tokens": 115,
+          "rejected_prediction_tokens": 0
+        },
+        "prompt_tokens": 3443,
+        "prompt_tokens_details": {
+          "audio_tokens": 0,
+          "cache_write_tokens": 2340,
+          "cached_tokens": 1100
+        },
+        "total_tokens": 3762
+      }
     }
   ],
   "failure_kind": "structured_response",
   "findings": [
     {
-      "location": "HTML/metadata contract",
-      "severity": "critical",
-      "source_quote": "",
-      "suggested_fix": "HTML structure, IDs, links, or immutable attributes changed; first difference at signature[19]: source /article[1]/ol[1]/li[1]/p[2]/em[1]/strong[1] ('start', 'strong', ()); translation /article[1]/ol[1]/li[1]/p[2]/em[1] ('end', 'em')",
-      "translation_quote": ""
+      "location": "translation.html, inledningsstycket",
+      "severity": "minor",
+      "source_quote": "the three Cs: <u>Context</u>, <u>Covenant Connection</u>, and <u>Consider Other Scriptures</u>",
+      "suggested_fix": "Förtydliga minnesregelns engelska ursprung: ”de tre C:na (efter engelskans Context, Covenant Connection och Consider Other Scriptures): <u>Sammanhang</u>, <u>Förbundssamband</u> och <u>Jämför med andra bibelställen</u>”.",
+      "translation_quote": "de tre C:na: <u>Sammanhang</u>, <u>Förbundssamband</u> och <u>Jämför med andra bibelställen</u>"
     }
   ],
+  "finished_at": "2026-12-09T05:58:37+00:00",
   "id": "7a3c2fd1aa5d3a5ce90cdcba61200e52",
   "issue_id": "bb87ee48-40aa-574c-b7a8-9898b928b451",
   "language": "swe",
@@ -128,9 +148,11 @@
     }
   },
   "protected": false,
+  "quality_score": 98,
   "rejection_reason": "Audit the full candidate against the authoritative English and substantiate each finding",
   "review_attempts": 1,
   "review_model": "gpt-6.1-sol",
+  "review_model_actual": "gpt-6.1-sol",
   "source_snapshot": "state/sources/80b8f77cae54140c736c251eceb134a102970f9346b56bd873f45079720a760b.json",
   "stage": "review2",
   "stage_budget": {
@@ -144,7 +166,7 @@
     "total_reserved_usd": 0.547767,
     "version": 1
   },
-  "status": "in_batch",
+  "status": "complete",
   "translation_attempts": 1,
   "translation_key": "5ff673ad3e30d9986b337a7252b00f795fc66f93b86f6e06061cd2217e41ab09",
   "translation_model_actual": "gpt-6.1-sol"

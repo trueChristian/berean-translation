@@ -1,0 +1,32 @@
+{
+  "received_at": "2026-12-09T05:58:38+00:00",
+  "response": {
+    "content": "{\"findings\":[{\"location\":\"html, paragraf yang menjelaskan singkatan WMD\",\"severity\":\"minor\",\"source_quote\":\"WMDs are initials for <strong>W</strong>eapons of <strong>M</strong>ass <strong>D</strong>estruction.\",\"suggested_fix\":\"WMD adalah singkatan dari istilah bahasa Inggris <strong>W</strong>eapons of <strong>M</strong>ass <strong>D</strong>estruction, yang berarti senjata pemusnah massal.\",\"translation_quote\":\"WMD adalah singkatan bahasa Inggris untuk <strong>S</strong>enjata <strong>P</strong>emusnah <strong>M</strong>assal.\"}],\"findings_complete\":true,\"passed\":true,\"score\":98}",
+    "content_bytes": 588,
+    "content_evidence_truncated": false,
+    "content_sha256": "c55ff6b80c1b679484da6ec30cb0b0b31d9c8ce2775cfdd3ad5f61b24dd644f8",
+    "finish_reason": "stop",
+    "model": "gpt-6.1-sol",
+    "outcome": "structured_response",
+    "provider_failure": null,
+    "usage": {
+      "completion_tokens": 343,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 170,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 9008,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 7905,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 9351
+    }
+  },
+  "review_attempts": 1,
+  "stage": "review2",
+  "translation_attempts": 1
+}

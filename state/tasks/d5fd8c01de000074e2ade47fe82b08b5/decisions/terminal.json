@@ -1,0 +1,14 @@
+{
+  "findings": [
+    {
+      "location": "html: ‘마태복음 5장의 예외: 산상수훈’ 절의 고린도전서 7:10-11 인용",
+      "severity": "major",
+      "source_quote": "But and if she depart, let her remain unmarried or be reconciled to her husband",
+      "suggested_fix": "해당 부분을 “만일 떠나더라도 결혼하지 않은 채로 지내거나 남편과 화해할 것이며”로 수정하여 두 선택지를 보존하십시오.",
+      "translation_quote": "만일 떠나더라도 결혼하지 말고 남편과 화해할 것이며"
+    }
+  ],
+  "outcome": "not_ready",
+  "reason": "Final review failed; a recovery continuation must pass admission",
+  "stage": "terminal"
+}

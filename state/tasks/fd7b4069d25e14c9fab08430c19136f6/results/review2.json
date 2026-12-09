@@ -1,0 +1,38 @@
+{
+  "provenance": {
+    "model": "gpt-6.1-sol",
+    "request_id": "900d9e4b-5aa2-4712-b011-ff89ef3d7aaf",
+    "response_id": "chatcmpl-Et4stlYsGd9bxc1c51Siieiwsjcfy",
+    "usage": {
+      "completion_tokens": 296,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 81,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 21142,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 20039,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 21438
+    }
+  },
+  "received_at": "2026-12-09T05:58:38+00:00",
+  "result": {
+    "findings": [
+      {
+        "location": "translation.html, второй абзац",
+        "severity": "minor",
+        "source_quote": "By taking four words and turning them in another direction than where they were intended to go, many have been deceived and stripped of spiritual life.",
+        "suggested_fix": "<p>Несмотря на печальную известность этого четверного угона, существует и другой четверной угон, погубивший десятки тысяч людей. И вместо того чтобы захватывать авиалайнеры и превращать их в мощные бомбы, этот угон использует всего лишь слова. Четыре слова направили не туда, куда они предназначались, и тем самым многих обманули и лишили духовной жизни.</p>",
+        "translation_quote": "Изменив направление четырёх слов, направив их не туда, куда они предназначались, многих обманули и лишили духовной жизни."
+      }
+    ],
+    "findings_complete": true,
+    "passed": true,
+    "score": 98
+  }
+}

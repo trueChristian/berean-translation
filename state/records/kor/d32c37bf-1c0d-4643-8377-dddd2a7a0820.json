@@ -20,6 +20,12 @@
       "event": "automatic_requested",
       "previous_task": "ddd9f69fc1edd8e85b811f5732306f9b",
       "task": "d5fd8c01de000074e2ade47fe82b08b5"
+    },
+    {
+      "at": "2026-12-09T05:58:38+00:00",
+      "event": "not_ready",
+      "reason": "Final review failed; a recovery continuation must pass admission",
+      "task": "d5fd8c01de000074e2ade47fe82b08b5"
     }
   ],
   "language": "kor",

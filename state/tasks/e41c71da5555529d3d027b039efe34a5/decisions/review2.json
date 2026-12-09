@@ -1,0 +1,14 @@
+{
+  "findings": [
+    {
+      "location": "html, paragraf yang menjelaskan singkatan WMD",
+      "severity": "minor",
+      "source_quote": "WMDs are initials for <strong>W</strong>eapons of <strong>M</strong>ass <strong>D</strong>estruction.",
+      "suggested_fix": "WMD adalah singkatan dari istilah bahasa Inggris <strong>W</strong>eapons of <strong>M</strong>ass <strong>D</strong>estruction, yang berarti senjata pemusnah massal.",
+      "translation_quote": "WMD adalah singkatan bahasa Inggris untuk <strong>S</strong>enjata <strong>P</strong>emusnah <strong>M</strong>assal."
+    }
+  ],
+  "outcome": "quality_pass",
+  "reason": null,
+  "stage": "review2"
+}

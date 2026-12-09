@@ -1,0 +1,38 @@
+{
+  "provenance": {
+    "model": "gpt-6.1-sol",
+    "request_id": "cd271907-85b5-49de-8ed9-443694164a5f",
+    "response_id": "chatcmpl-Et4tW9NoyRcHQgxmSFglGKKeZoSXM",
+    "usage": {
+      "completion_tokens": 250,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 140,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 8896,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 7793,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 9146
+    }
+  },
+  "received_at": "2026-12-09T05:58:37+00:00",
+  "result": {
+    "findings": [
+      {
+        "location": "translation.html, avsnittet om flyturen fra Tinian",
+        "severity": "minor",
+        "source_quote": "The beauty of the weather and peace of the sky were deceptive.",
+        "suggested_fix": "Det vakre været og den fredelige himmelen var bedragerske.",
+        "translation_quote": "Det vakre været og den fredelige himmelen var bedragersk."
+      }
+    ],
+    "findings_complete": true,
+    "passed": true,
+    "score": 99
+  }
+}

@@ -1,0 +1,38 @@
+{
+  "provenance": {
+    "model": "gpt-6.1-sol",
+    "request_id": "63b16819-b7d3-4666-80a0-68d16f73118f",
+    "response_id": "chatcmpl-Et4t0uiNIwdGTVlmQREt96ku9KgQB",
+    "usage": {
+      "completion_tokens": 319,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 115,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 3443,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 2340,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 3762
+    }
+  },
+  "received_at": "2026-12-09T05:58:37+00:00",
+  "result": {
+    "findings": [
+      {
+        "location": "translation.html, inledningsstycket",
+        "severity": "minor",
+        "source_quote": "the three Cs: <u>Context</u>, <u>Covenant Connection</u>, and <u>Consider Other Scriptures</u>",
+        "suggested_fix": "Förtydliga minnesregelns engelska ursprung: ”de tre C:na (efter engelskans Context, Covenant Connection och Consider Other Scriptures): <u>Sammanhang</u>, <u>Förbundssamband</u> och <u>Jämför med andra bibelställen</u>”.",
+        "translation_quote": "de tre C:na: <u>Sammanhang</u>, <u>Förbundssamband</u> och <u>Jämför med andra bibelställen</u>"
+      }
+    ],
+    "findings_complete": true,
+    "passed": true,
+    "score": 98
+  }
+}

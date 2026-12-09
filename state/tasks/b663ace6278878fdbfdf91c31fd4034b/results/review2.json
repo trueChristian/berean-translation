@@ -1,0 +1,38 @@
+{
+  "provenance": {
+    "model": "gpt-6.1-sol",
+    "request_id": "74015db9-d7cf-435f-bfec-51693ed6f78a",
+    "response_id": "chatcmpl-Et4u0JfjJAEEYmZ5aoklTHJQkxa5m",
+    "usage": {
+      "completion_tokens": 826,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 270,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 15745,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 14642,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 16571
+    }
+  },
+  "received_at": "2026-12-09T05:58:37+00:00",
+  "result": {
+    "findings": [
+      {
+        "location": "translation.html: πρώτη αριθμημένη λίστα, στοιχείο 1· επικεφαλίδα «1. Είναι ωφέλιμο;» και αμέσως επόμενη παράγραφος· παράγραφος επιστροφής στην προτροπή του Παύλου· συμπέρασμα μετά τη λίστα των τριών ερωτημάτων",
+        "severity": "major",
+        "source_quote": "“Is it expedient? (If so, think twice!)”; “Webster’s dictionary describes expedient this way: governed by self-interest, something done to achieve a quick solution”; “So back to Paul’s admonition—Is it expedient?”; “purchasing medical marijuana or CBD products is indeed expedient—so watch out!”",
+        "suggested_fix": "Στα συγκεκριμένα σημεία του σχολιασμού, αποδώστε το «expedient» ως «βολικό» αντί για «ωφέλιμο», με την κατάλληλη γραμματική προσαρμογή: «Είναι βολικό;», «αυτό δεν σημαίνει πως είναι βολικό. Αν δεν είναι βολικό, προσέξτε!», «Το λεξικό Webster περιγράφει το “βολικό” ως εξής» και «η αγορά […] είναι πράγματι βολική —οπότε προσέξτε!». Διατηρήστε το «ωφέλιμα» μέσα στα βιβλικά παραθέματα. Διατηρήστε επίσης τις καταφάσεις και αρνήσεις του πρωτοτύπου, ακόμη και όπου η επιχειρηματολογία του παρουσιάζει ένταση.",
+        "translation_quote": "«Είναι ωφέλιμο; (Αν ναι, ξανασκεφτείτε το!)»· «1. Είναι ωφέλιμο;»· «αυτό δεν σημαίνει πως είναι ωφέλιμο. Αν δεν είναι ωφέλιμο, προσέξτε! Το λεξικό Webster περιγράφει το “ωφέλιμο” ως εξής: καθοδηγούμενο από το ατομικό συμφέρον»· «Ας επιστρέψουμε, λοιπόν, στην προτροπή του Παύλου: Είναι ωφέλιμο;»· «η αγορά ιατρικής μαριχουάνας ή προϊόντων CBD είναι πράγματι ωφέλιμη —οπότε προσέξτε!»"
+      }
+    ],
+    "findings_complete": true,
+    "passed": false,
+    "score": 94
+  }
+}

@@ -1,0 +1,14 @@
+{
+  "findings": [
+    {
+      "location": "translation.html, avsnittet om flyturen fra Tinian",
+      "severity": "minor",
+      "source_quote": "The beauty of the weather and peace of the sky were deceptive.",
+      "suggested_fix": "Det vakre været og den fredelige himmelen var bedragerske.",
+      "translation_quote": "Det vakre været og den fredelige himmelen var bedragersk."
+    }
+  ],
+  "outcome": "quality_pass",
+  "reason": null,
+  "stage": "review2"
+}

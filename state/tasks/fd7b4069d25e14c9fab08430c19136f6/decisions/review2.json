@@ -1,0 +1,14 @@
+{
+  "findings": [
+    {
+      "location": "translation.html, второй абзац",
+      "severity": "minor",
+      "source_quote": "By taking four words and turning them in another direction than where they were intended to go, many have been deceived and stripped of spiritual life.",
+      "suggested_fix": "<p>Несмотря на печальную известность этого четверного угона, существует и другой четверной угон, погубивший десятки тысяч людей. И вместо того чтобы захватывать авиалайнеры и превращать их в мощные бомбы, этот угон использует всего лишь слова. Четыре слова направили не туда, куда они предназначались, и тем самым многих обманули и лишили духовной жизни.</p>",
+      "translation_quote": "Изменив направление четырёх слов, направив их не туда, куда они предназначались, многих обманули и лишили духовной жизни."
+    }
+  ],
+  "outcome": "quality_pass",
+  "reason": null,
+  "stage": "review2"
+}

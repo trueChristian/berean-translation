@@ -1,0 +1,14 @@
+{
+  "findings": [
+    {
+      "location": "translation.html: ‘은혜’ 절의 목록, 고린도후서 9:8 항목",
+      "severity": "minor",
+      "source_quote": "Grace makes good works abound in men. 2 Corinthians 9:8",
+      "suggested_fix": "<li>은혜는 사람들의 삶에 선한 행위가 풍성해지게 합니다. 고린도후서 9:8</li>",
+      "translation_quote": "<li>은혜는 사람들에게 선한 행위가 풍성하게 합니다. 고린도후서 9:8</li>"
+    }
+  ],
+  "outcome": "complete",
+  "reason": null,
+  "stage": "terminal"
+}

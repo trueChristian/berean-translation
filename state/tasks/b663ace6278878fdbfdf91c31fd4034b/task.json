@@ -5,7 +5,6 @@
   "autonomous_recovery": true,
   "base_html_sha256": null,
   "base_metadata_sha256": null,
-  "batch": "940dcb1cc9e44244ba714e01533c82f6",
   "campaign": "auto-5912fd240cad0d5bb5bd2f68c6c3f0aca2ebb54bf34acaac86c36ac04a26e497",
   "created_at": "2026-12-07T23:49:11+00:00",
   "events": [
@@ -28,18 +27,40 @@
         },
         "total_tokens": 24824
       }
+    },
+    {
+      "model": "gpt-6.1-sol",
+      "stage": "review2",
+      "usage": {
+        "completion_tokens": 826,
+        "completion_tokens_details": {
+          "accepted_prediction_tokens": 0,
+          "audio_tokens": 0,
+          "reasoning_tokens": 270,
+          "rejected_prediction_tokens": 0
+        },
+        "prompt_tokens": 15745,
+        "prompt_tokens_details": {
+          "audio_tokens": 0,
+          "cache_write_tokens": 14642,
+          "cached_tokens": 1100
+        },
+        "total_tokens": 16571
+      }
     }
   ],
-  "failure_kind": "structured_response",
+  "failure": "Final review failed; a recovery continuation must pass admission",
+  "failure_kind": "quality_rejection",
   "findings": [
     {
-      "location": "HTML/metadata contract",
-      "severity": "critical",
-      "source_quote": "",
-      "suggested_fix": "HTML structure, IDs, links, or immutable attributes changed; first difference at signature[34]: source /article[1]/p[4]/strong[1] ('start', 'strong', ()); translation /article[1]/p[4]/sup[1] ('start', 'sup', ())",
-      "translation_quote": ""
+      "location": "translation.html: πρώτη αριθμημένη λίστα, στοιχείο 1· επικεφαλίδα «1. Είναι ωφέλιμο;» και αμέσως επόμενη παράγραφος· παράγραφος επιστροφής στην προτροπή του Παύλου· συμπέρασμα μετά τη λίστα των τριών ερωτημάτων",
+      "severity": "major",
+      "source_quote": "“Is it expedient? (If so, think twice!)”; “Webster’s dictionary describes expedient this way: governed by self-interest, something done to achieve a quick solution”; “So back to Paul’s admonition—Is it expedient?”; “purchasing medical marijuana or CBD products is indeed expedient—so watch out!”",
+      "suggested_fix": "Στα συγκεκριμένα σημεία του σχολιασμού, αποδώστε το «expedient» ως «βολικό» αντί για «ωφέλιμο», με την κατάλληλη γραμματική προσαρμογή: «Είναι βολικό;», «αυτό δεν σημαίνει πως είναι βολικό. Αν δεν είναι βολικό, προσέξτε!», «Το λεξικό Webster περιγράφει το “βολικό” ως εξής» και «η αγορά […] είναι πράγματι βολική —οπότε προσέξτε!». Διατηρήστε το «ωφέλιμα» μέσα στα βιβλικά παραθέματα. Διατηρήστε επίσης τις καταφάσεις και αρνήσεις του πρωτοτύπου, ακόμη και όπου η επιχειρηματολογία του παρουσιάζει ένταση.",
+      "translation_quote": "«Είναι ωφέλιμο; (Αν ναι, ξανασκεφτείτε το!)»· «1. Είναι ωφέλιμο;»· «αυτό δεν σημαίνει πως είναι ωφέλιμο. Αν δεν είναι ωφέλιμο, προσέξτε! Το λεξικό Webster περιγράφει το “ωφέλιμο” ως εξής: καθοδηγούμενο από το ατομικό συμφέρον»· «Ας επιστρέψουμε, λοιπόν, στην προτροπή του Παύλου: Είναι ωφέλιμο;»· «η αγορά ιατρικής μαριχουάνας ή προϊόντων CBD είναι πράγματι ωφέλιμη —οπότε προσέξτε!»"
     }
   ],
+  "finished_at": "2026-12-09T05:58:37+00:00",
   "id": "b663ace6278878fdbfdf91c31fd4034b",
   "issue_id": "bb87ee48-40aa-574c-b7a8-9898b928b451",
   "language": "ell",
@@ -128,9 +149,11 @@
     }
   },
   "protected": false,
+  "quality_score": 94,
   "rejection_reason": "Audit the full candidate against the authoritative English and substantiate each finding",
   "review_attempts": 1,
   "review_model": "gpt-6.1-sol",
+  "review_model_actual": "gpt-6.1-sol",
   "source_snapshot": "state/sources/29e3a450f2d43b4cb6cbc19ab6e45c49b360930fd7e4af291ae8285ca6cfefda.json",
   "stage": "review2",
   "stage_budget": {
@@ -144,7 +167,7 @@
     "total_reserved_usd": 0.998894,
     "version": 1
   },
-  "status": "in_batch",
+  "status": "not_ready",
   "translation_attempts": 1,
   "translation_key": "583b2ed257d63cce34aac637d5c284531487791d2b91b20071fc5fb4863de661",
   "translation_model_actual": "gpt-6.1-sol"

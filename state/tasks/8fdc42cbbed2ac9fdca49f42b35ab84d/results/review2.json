@@ -1,0 +1,38 @@
+{
+  "provenance": {
+    "model": "gpt-6.1-sol",
+    "request_id": "2bebda8c-f4bd-4056-b0ae-8df5bf501cf1",
+    "response_id": "chatcmpl-Et4tOlwEPCpUqnT0ttu6qd6aftrBn",
+    "usage": {
+      "completion_tokens": 242,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 136,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 9311,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 8208,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 9553
+    }
+  },
+  "received_at": "2026-12-09T05:58:37+00:00",
+  "result": {
+    "findings": [
+      {
+        "location": "translation.html, final paragraph, quotation of 1 Peter 4:1",
+        "severity": "minor",
+        "source_quote": "likewise with the same mind",
+        "suggested_fix": "Replace ״כמו כן באותה הלך רוח״ with ״כמו כן באותו הלך רוח״.",
+        "translation_quote": "כמו כן באותה הלך רוח"
+      }
+    ],
+    "findings_complete": true,
+    "passed": true,
+    "score": 98
+  }
+}

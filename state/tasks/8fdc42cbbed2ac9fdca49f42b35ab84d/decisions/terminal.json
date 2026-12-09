@@ -1,0 +1,14 @@
+{
+  "findings": [
+    {
+      "location": "translation.html, final paragraph, quotation of 1 Peter 4:1",
+      "severity": "minor",
+      "source_quote": "likewise with the same mind",
+      "suggested_fix": "Replace ״כמו כן באותה הלך רוח״ with ״כמו כן באותו הלך רוח״.",
+      "translation_quote": "כמו כן באותה הלך רוח"
+    }
+  ],
+  "outcome": "complete",
+  "reason": null,
+  "stage": "terminal"
+}

@@ -1,0 +1,14 @@
+{
+  "findings": [
+    {
+      "location": "html: paragraaf onder “Die uitsondering in Matteus 5: Die Bergpredikasie”",
+      "severity": "minor",
+      "source_quote": "Jesus added looking lustfully at a woman as “adultery”",
+      "suggested_fix": "Vervang “die begeerlike kyk na ’n vrou” met “die wellustige kyk na ’n vrou”.",
+      "translation_quote": "Jesus die begeerlike kyk na ’n vrou as “egbreuk” bygevoeg"
+    }
+  ],
+  "outcome": "quality_pass",
+  "reason": null,
+  "stage": "review2"
+}
