@@ -1,0 +1,32 @@
+{
+  "received_at": "2026-12-09T08:00:22+00:00",
+  "response": {
+    "content": "{\"findings\":[{\"location\":\"translation.html: 점심 식사 중 부부와 대화하는 문단\",\"severity\":\"minor\",\"source_quote\":\"As another forty-five minutes passed, I tried to explain to the couple\",\"suggested_fix\":\"“다시 45분이 흐른 뒤, 저는 그 부부에게”를 “그 후 45분이 흐르는 동안, 저는 그 부부에게”로 수정하십시오.\",\"translation_quote\":\"다시 45분이 흐른 뒤, 저는 그 부부에게\"}],\"findings_complete\":true,\"passed\":true,\"score\":97}",
+    "content_bytes": 493,
+    "content_evidence_truncated": false,
+    "content_sha256": "503c83eab039f9158f07f8c026675686b667dc351d7c2650141ae8a4f67916a2",
+    "finish_reason": "stop",
+    "model": "gpt-6.1-sol",
+    "outcome": "structured_response",
+    "provider_failure": null,
+    "usage": {
+      "completion_tokens": 225,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 89,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 8738,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 8735,
+        "cached_tokens": 0
+      },
+      "total_tokens": 8963
+    }
+  },
+  "review_attempts": 1,
+  "stage": "review1",
+  "translation_attempts": 0
+}

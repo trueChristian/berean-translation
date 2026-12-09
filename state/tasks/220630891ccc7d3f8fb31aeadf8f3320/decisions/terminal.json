@@ -1,0 +1,14 @@
+{
+  "findings": [
+    {
+      "location": "translation.html: 점심 식사 중 부부와 대화하는 문단",
+      "severity": "minor",
+      "source_quote": "As another forty-five minutes passed, I tried to explain to the couple",
+      "suggested_fix": "“다시 45분이 흐른 뒤, 저는 그 부부에게”를 “그 후 45분이 흐르는 동안, 저는 그 부부에게”로 수정하십시오.",
+      "translation_quote": "다시 45분이 흐른 뒤, 저는 그 부부에게"
+    }
+  ],
+  "outcome": "complete",
+  "reason": null,
+  "stage": "terminal"
+}
