@@ -1,0 +1,14 @@
+{
+  "findings": [
+    {
+      "location": "HTML/metadata contract",
+      "severity": "critical",
+      "source_quote": "",
+      "suggested_fix": "HTML structure, IDs, links, or immutable attributes changed; first difference at signature[26]: source /article[1]/ol[2]/li[1] ('end', 'li'); translation /article[1]/ol[2]/li[1]/figure[1] ('start', 'figure', ())",
+      "translation_quote": ""
+    }
+  ],
+  "outcome": "not_ready",
+  "reason": "HTML structure, IDs, links, or immutable attributes changed; first difference at signature[28]: source /article[1]/ol[2]/li[2]/figure[1] ('start', 'figure', ()); translation /article[1]/ol[2]/li[2] ('end', 'li')",
+  "stage": "terminal"
+}
