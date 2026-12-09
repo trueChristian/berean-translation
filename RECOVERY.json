@@ -3,15 +3,15 @@
   "automatic_enabled": true,
   "automatic_policy_version": 3,
   "budget_enforcement": "none",
-  "committed_usd": 2570.675691,
+  "committed_usd": 2572.931689,
   "counts": {
-    "active": 15898,
+    "active": 15897,
     "already_translated": 106,
     "human_reviewed_or_edited_protected": 2
   },
   "derived": true,
   "format_version": "2",
-  "gross_allocated_usd": 4805.744194,
+  "gross_allocated_usd": 4809.572674,
   "historical_approved_total_usd": 30.0,
   "items": [
     {
@@ -75855,14 +75855,6 @@
       "reason": "active"
     },
     {
-      "accepted_cycles": 1,
-      "article_id": "dc9bb2ea-cefd-4340-b274-deddb70afcaf",
-      "language": "kor",
-      "latest_task": "220630891ccc7d3f8fb31aeadf8f3320",
-      "processing_status": "queued",
-      "reason": "active"
-    },
-    {
       "accepted_cycles": 0,
       "article_id": "dd3379b6-7f59-4c94-baee-65374d62a955",
       "language": "kor",
@@ -112559,10 +112551,10 @@
       "reason": "active"
     },
     {
-      "accepted_cycles": 1,
+      "accepted_cycles": 2,
       "article_id": "951f56e4-2ce8-4f01-9500-bfeee209cdb4",
       "language": "swa",
-      "latest_task": "0dad74b318348f3ef641df6c21c76a81",
+      "latest_task": "cb47d326bcef6fc63a6b4f749c3ea3ab",
       "processing_status": "queued",
       "reason": "active"
     },
@@ -123447,11 +123439,11 @@
       "reason": "active"
     },
     {
-      "accepted_cycles": 0,
+      "accepted_cycles": 1,
       "article_id": "4e8ea007-f957-4120-ad93-54df11c824c6",
       "language": "urd",
-      "latest_task": "1ed4bb44259c72a36b4f1ed002d0b469",
-      "processing_status": "in_batch",
+      "latest_task": "9382d6358a9cea9907da0826ffbc1a40",
+      "processing_status": "queued",
       "reason": "active"
     },
     {
@@ -128063,7 +128055,7 @@
       "reason": "active"
     }
   ],
-  "settled_unused_usd": 2235.068503,
+  "settled_unused_usd": 2236.640985,
   "source_revision": "ccefc5a5c3d79409cc78319f94b5490718d30670",
   "spending_policy": "owner-2026-10-29-provider-managed-spending",
   "usage_description": "Provider-reported usage priced at frozen rates; not invoice reconciliation"
