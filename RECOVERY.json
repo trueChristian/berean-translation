@@ -3,16 +3,15 @@
   "automatic_enabled": true,
   "automatic_policy_version": 3,
   "budget_enforcement": "none",
-  "committed_usd": 2602.585394,
+  "committed_usd": 2612.74514,
   "counts": {
-    "active": 15954,
+    "active": 15955,
     "already_translated": 106,
-    "eligible_automatic": 1,
     "human_reviewed_or_edited_protected": 2
   },
   "derived": true,
   "format_version": "2",
-  "gross_allocated_usd": 4785.569097,
+  "gross_allocated_usd": 4795.728843,
   "historical_approved_total_usd": 30.0,
   "items": [
     {
@@ -57232,12 +57231,12 @@
       "reason": "active"
     },
     {
-      "accepted_cycles": 1,
+      "accepted_cycles": 2,
       "article_id": "e94f1b0c-ab32-4323-8d3b-4bc60ea82ace",
       "language": "hin",
-      "latest_task": "b9501f30c2f6f97e3e385e3d1ff5f4d1",
-      "processing_status": "not_ready",
-      "reason": "eligible_automatic"
+      "latest_task": "6002436ae448d19f6d6101c7cb8ab69f",
+      "processing_status": "queued",
+      "reason": "active"
     },
     {
       "accepted_cycles": 0,
