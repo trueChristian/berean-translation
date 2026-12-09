@@ -1,0 +1,38 @@
+{
+  "provenance": {
+    "model": "gpt-6-luna",
+    "request_id": "bc3435d6-9aae-4f7e-a43c-2fbe2214d162",
+    "response_id": "chatcmpl-EtHpaJ0Y8lcCEaOx6whsSufFOWUgA",
+    "usage": {
+      "completion_tokens": 528,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 432,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 7189,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 6086,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 7717
+    }
+  },
+  "received_at": "2026-12-09T19:52:27+00:00",
+  "result": {
+    "findings": [
+      {
+        "location": "Article HTML, quotation of Revelation 3:20",
+        "severity": "major",
+        "source_quote": "I will come in to him, and will sup with him,",
+        "suggested_fix": "entrarei nele e cearei com ele,",
+        "translation_quote": "entrarei em sua casa e cearei com ele,"
+      }
+    ],
+    "findings_complete": true,
+    "passed": false,
+    "score": 96
+  }
+}

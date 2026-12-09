@@ -1,0 +1,32 @@
+{
+  "received_at": "2026-12-09T19:52:15+00:00",
+  "response": {
+    "content": "{\"findings\":[{\"location\":\"Hebreërs 12:26–29, in the quotation\",\"severity\":\"minor\",\"source_quote\":\"“And this word, Yet once more, signifieth the removing…”\",\"suggested_fix\":\"“En hierdie woord, ‘Nog een maal’, dui op die verwydering…”\",\"translation_quote\":\"“En hierdie woorde, ‘Nog een maal’, dui op die verwydering…”\"}],\"findings_complete\":true,\"passed\":true,\"score\":99}",
+    "content_bytes": 398,
+    "content_evidence_truncated": false,
+    "content_sha256": "e9dde536715a0a472fdff9da0ec6dc0de75c586f9811381bcb19512b84bc193b",
+    "finish_reason": "stop",
+    "model": "gpt-6-luna",
+    "outcome": "structured_response",
+    "provider_failure": null,
+    "usage": {
+      "completion_tokens": 738,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 614,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 4870,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 3767,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 5608
+    }
+  },
+  "review_attempts": 2,
+  "stage": "review2",
+  "translation_attempts": 2
+}

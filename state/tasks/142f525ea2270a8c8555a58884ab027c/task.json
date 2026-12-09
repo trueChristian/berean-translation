@@ -5,7 +5,6 @@
   "autonomous_recovery": false,
   "base_html_sha256": null,
   "base_metadata_sha256": null,
-  "batch": "836bfe198e5b45018ef1d460a2bdfbad",
   "campaign": "auto-6b746399947b0029d1cb60e16e7f970748d57c54131a2f28a8fe95625b5c9979",
   "created_at": "2026-12-04T10:43:48+00:00",
   "events": [
@@ -68,18 +67,39 @@
         },
         "total_tokens": 11496
       }
+    },
+    {
+      "model": "gpt-6-luna",
+      "stage": "review2",
+      "usage": {
+        "completion_tokens": 730,
+        "completion_tokens_details": {
+          "accepted_prediction_tokens": 0,
+          "audio_tokens": 0,
+          "reasoning_tokens": 636,
+          "rejected_prediction_tokens": 0
+        },
+        "prompt_tokens": 7775,
+        "prompt_tokens_details": {
+          "audio_tokens": 0,
+          "cache_write_tokens": 6672,
+          "cached_tokens": 1100
+        },
+        "total_tokens": 8505
+      }
     }
   ],
   "failure_kind": "structured_response",
   "findings": [
     {
-      "location": "فقرة «الملء»؛ وفقرة «التقدم أو النجاح»",
-      "severity": "major",
-      "source_quote": "“the backslider as one who is filled again with his own ways” / “are badly backslidden”",
-      "suggested_fix": "استبدل «المرتد» في الفقرة الأولى بـ«المتراجع روحيًا»، واستبدل «ارتدوا بشدة» في الفقرة الثانية بـ«تراجعوا روحيًا بشدة»؛ فالمقصود تراجع المؤمن روحيًا لا ارتداده عن الإيمان.",
-      "translation_quote": "«المرتد بأنه من يمتلئ ثانيةً بطرقه» / «أو أنهم ارتدوا بشدة»"
+      "location": "HTML, paragraph under «العمل»",
+      "severity": "minor",
+      "source_quote": "“The Late Happy Work of the Spirit of God.”",
+      "suggested_fix": "«عمل روح الله المبارك الحديث»",
+      "translation_quote": "«عمل روح الله السعيد الأخير»"
     }
   ],
+  "finished_at": "2026-12-09T19:52:17+00:00",
   "id": "142f525ea2270a8c8555a58884ab027c",
   "issue_id": "7e2fda69-4f9b-450f-815c-39c3200bb634",
   "language": "ara",
@@ -168,7 +188,7 @@
     }
   },
   "protected": false,
-  "quality_score": 92,
+  "quality_score": 98,
   "rejection_reason": "Audit the full candidate against the authoritative English and substantiate each finding",
   "review_attempts": 2,
   "review_model": "gpt-6-luna",
@@ -188,7 +208,7 @@
     "total_reserved_usd": 0.089666,
     "version": 1
   },
-  "status": "in_batch",
+  "status": "complete",
   "translation_attempts": 2,
   "translation_key": "207b9f802c4581e4c727f37d437f56b2b0dd1e7de6653b17d3b4a67a8ccd787e",
   "translation_model_actual": "gpt-6-luna"

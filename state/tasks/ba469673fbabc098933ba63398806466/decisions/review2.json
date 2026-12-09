@@ -1,0 +1,14 @@
+{
+  "findings": [
+    {
+      "location": "Paragraph beginning “Αυτό δεν θα έπρεπε να συμβαίνει”",
+      "severity": "minor",
+      "source_quote": "“as patient over a spoiled or late meal”",
+      "suggested_fix": "Replace «κακομαγειρεμένο ή καθυστερημένο γεύμα» with «χαλασμένο ή καθυστερημένο γεύμα».",
+      "translation_quote": "«με ένα κακομαγειρεμένο ή καθυστερημένο γεύμα»"
+    }
+  ],
+  "outcome": "quality_pass",
+  "reason": null,
+  "stage": "review2"
+}

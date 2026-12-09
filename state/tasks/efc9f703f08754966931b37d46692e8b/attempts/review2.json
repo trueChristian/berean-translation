@@ -1,0 +1,32 @@
+{
+  "received_at": "2026-12-09T19:52:44+00:00",
+  "response": {
+    "content": "{\"findings\":[{\"location\":\"Absatz mit der Überschrift „1. Confess your faults…“\",\"severity\":\"major\",\"source_quote\":\"“Confess your faults”\",\"suggested_fix\":\"Ändere „Bekennt … eure … Sünden …“ zu „Bekennt … einander eure … Verfehlungen …“, damit „faults“ nicht zu „Sünden“ verschärft wird.\",\"translation_quote\":\"„Bekennt … eure … Sünden …“\"},{\"location\":\"Absatz über Freundinnen aus einem non-plain background\",\"severity\":\"minor\",\"source_quote\":\"“friends from a non-plain background”\",\"suggested_fix\":\"Ersetze „plain-Hintergrund“ durch eine verständliche deutsche Umschreibung, etwa „einem schlichten, konservativen religiösen Umfeld“.\",\"translation_quote\":\"„Freundinnen gehört habe, die nicht aus einem plain-Hintergrund kommen.“\"},{\"location\":\"Zitat unter „2. Finally, be ye all of one mind…“\",\"severity\":\"major\",\"source_quote\":\"“be pitiful, be courteous”\",\"suggested_fix\":\"Ändere „seid barmherzig und demütig“ zu „seid barmherzig und höflich“ oder „… freundlich“, entsprechend dem Quelltext.\",\"translation_quote\":\"„seid barmherzig und demütig.“\"},{\"location\":\"Absatz beginnend „„Seid barmherzig.““\",\"severity\":\"major\",\"source_quote\":\"“My Spanish Bible says merciful.”\",\"suggested_fix\":\"Ändere „In meiner spanischen Bibel steht ‚gnädig‘“ zu „In meiner spanischen Bibel steht ‚barmherzig‘“, entsprechend dem ausdrücklich genannten „merciful“.\",\"translation_quote\":\"„In meiner spanischen Bibel steht ‚gnädig‘.“\"}],\"findings_complete\":true,\"passed\":false,\"score\":91}",
+    "content_bytes": 1612,
+    "content_evidence_truncated": false,
+    "content_sha256": "aa6d64775cd76de0a7866015f30b7ea4e24cc673f020f0800553074bbcd040d9",
+    "finish_reason": "stop",
+    "model": "gpt-6-luna",
+    "outcome": "structured_response",
+    "provider_failure": null,
+    "usage": {
+      "completion_tokens": 1035,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 625,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 7314,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 6211,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 8349
+    }
+  },
+  "review_attempts": 2,
+  "stage": "review2",
+  "translation_attempts": 2
+}

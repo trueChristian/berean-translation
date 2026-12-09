@@ -1,0 +1,32 @@
+{
+  "received_at": "2026-12-09T19:52:22+00:00",
+  "response": {
+    "content": "{\"findings\":[{\"location\":\"Paragraph beginning “Is our veneer a blessing or a hindrance?”\",\"severity\":\"minor\",\"source_quote\":\"“friends from a non-plain background”\",\"suggested_fix\":\"“vriende uit ’n nie-konserwatiewe Anabaptistiese agtergrond”\",\"translation_quote\":\"“vriende uit ’n nie-plain agtergrond”\"}],\"findings_complete\":true,\"passed\":true,\"score\":98}",
+    "content_bytes": 375,
+    "content_evidence_truncated": false,
+    "content_sha256": "77921fb058a84ad50249b1b37ae9bbc5e682a9a1b844e952c33d2a7373da6133",
+    "finish_reason": "stop",
+    "model": "gpt-6-luna",
+    "outcome": "structured_response",
+    "provider_failure": null,
+    "usage": {
+      "completion_tokens": 942,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 826,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 7459,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 6356,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 8401
+    }
+  },
+  "review_attempts": 2,
+  "stage": "review2",
+  "translation_attempts": 2
+}

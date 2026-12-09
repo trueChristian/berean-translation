@@ -1,0 +1,38 @@
+{
+  "provenance": {
+    "model": "gpt-6-luna",
+    "request_id": "9ba97ac7-f390-467f-9a20-697b977d3ce0",
+    "response_id": "chatcmpl-EtHpZWOvRw9SmIsdl4XfPMifJK1bO",
+    "usage": {
+      "completion_tokens": 836,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 670,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 7312,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 6209,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 8148
+    }
+  },
+  "received_at": "2026-12-09T19:52:19+00:00",
+  "result": {
+    "findings": [
+      {
+        "location": "Абзац «Первые верующие…», цитата Деян. 17:7",
+        "severity": "major",
+        "source_quote": "“contrary to the decrees of Caesar, saying that there is another king, one Jesus.”",
+        "suggested_fix": "Заменить «против постановлений кесаря, почитая другого царя, Иисуса» на «против постановлений кесаря, провозглашая, что есть другой царь — Иисус».",
+        "translation_quote": "«против постановлений кесаря, почитая другого царя, Иисуса»"
+      }
+    ],
+    "findings_complete": true,
+    "passed": false,
+    "score": 92
+  }
+}

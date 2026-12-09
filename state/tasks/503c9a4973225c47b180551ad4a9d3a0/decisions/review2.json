@@ -1,0 +1,21 @@
+{
+  "findings": [
+    {
+      "location": "HTML paragraph 5",
+      "severity": "major",
+      "source_quote": "He was not too great or good for human nature’s daily food.",
+      "suggested_fix": "그는 인간의 일상적인 필요를 초월할 만큼 위대하거나 선한 사람이 아니었습니다.",
+      "translation_quote": "인간의 일상적인 삶에 필요한 음식이 그에게는 너무 하찮은 것이 아니었습니다."
+    },
+    {
+      "location": "HTML paragraph 15",
+      "severity": "minor",
+      "source_quote": "These shall be the evident seal of the Holy Ghost, the mint-mark of heaven.",
+      "suggested_fix": "이것들이 성령의 분명한 인이며 하늘의 표식입니다.",
+      "translation_quote": "이것들이 성령의 분명한 인이며 하늘의 낙인입니다."
+    }
+  ],
+  "outcome": "quality_rejection",
+  "reason": null,
+  "stage": "review2"
+}

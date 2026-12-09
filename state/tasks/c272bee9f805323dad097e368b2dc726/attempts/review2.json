@@ -1,0 +1,32 @@
+{
+  "received_at": "2026-12-09T19:52:38+00:00",
+  "response": {
+    "content": "{\"findings\":[{\"location\":\"HTML, paragraph 3: date of salvation\",\"severity\":\"minor\",\"source_quote\":\"on February 18th, 1996\",\"suggested_fix\":\"il 18 febbraio 1996\",\"translation_quote\":\"il 18° febbraio 1996\"},{\"location\":\"HTML, paragraph 5: wedding date\",\"severity\":\"minor\",\"source_quote\":\"on August 31st, 2002\",\"suggested_fix\":\"il 31 agosto 2002\",\"translation_quote\":\"il 31° agosto 2002\"}],\"findings_complete\":true,\"passed\":true,\"score\":98}",
+    "content_bytes": 439,
+    "content_evidence_truncated": false,
+    "content_sha256": "8482a482f48bfdc031bb3ee055c07d81b48a70aa8f69e6038ae034be1481bc6b",
+    "finish_reason": "stop",
+    "model": "gpt-6-luna",
+    "outcome": "structured_response",
+    "provider_failure": null,
+    "usage": {
+      "completion_tokens": 555,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 417,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 4979,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 3876,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 5534
+    }
+  },
+  "review_attempts": 2,
+  "stage": "review2",
+  "translation_attempts": 2
+}

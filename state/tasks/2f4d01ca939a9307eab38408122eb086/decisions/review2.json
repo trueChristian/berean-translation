@@ -1,0 +1,14 @@
+{
+  "findings": [
+    {
+      "location": "HTML, item 21, Genesis 3:6 quotation",
+      "severity": "major",
+      "source_quote": "“When the woman saw that the tree … was pleasant to the eyes …”",
+      "suggested_fix": "“Toe die vrou sien dat die boom … aangenaam vir die oë was …”",
+      "translation_quote": "“Toe die vrou sien dat die boom … ’n lus vir die oë was …”"
+    }
+  ],
+  "outcome": "quality_rejection",
+  "reason": null,
+  "stage": "review2"
+}

@@ -1,0 +1,38 @@
+{
+  "provenance": {
+    "model": "gpt-6-luna",
+    "request_id": "aca3ee95-9e74-49fe-9732-90299141ca7a",
+    "response_id": "chatcmpl-EtHpeyn3qRaCKyCUhwRCIGf4dElCn",
+    "usage": {
+      "completion_tokens": 1072,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 821,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 10665,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 9562,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 11737
+    }
+  },
+  "received_at": "2026-12-09T19:52:27+00:00",
+  "result": {
+    "findings": [
+      {
+        "location": "Final bullet list, quotation of 2 Tim 2:25–26",
+        "severity": "major",
+        "source_quote": "“In meekness instructing those that oppose themselves, if—peradventure they may recover themselves out of the snare of the devil, who are taken captive by him at his will”",
+        "suggested_fix": "Replace the added wording with a faithful translation of the printed quotation, for example: «Istruendo con mansuetudine quelli che si oppongono, nella speranza che possano rientrare in sé e sottrarsi al laccio del diavolo, che li tiene prigionieri perché facciano la sua volontà».",
+        "translation_quote": "«Istruendo con mansuetudine gli oppositori, nella speranza che Dio conceda loro di ravvedersi, così da riconoscere la verità e rientrare in sé, sottraendosi al laccio del diavolo, che li tiene prigionieri perché facciano la sua volontà»"
+      }
+    ],
+    "findings_complete": true,
+    "passed": false,
+    "score": 93
+  }
+}

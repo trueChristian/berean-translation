@@ -1,0 +1,32 @@
+{
+  "received_at": "2026-12-09T19:52:15+00:00",
+  "response": {
+    "content": "{\"findings\":[{\"location\":\"Paragraph 6\",\"severity\":\"minor\",\"source_quote\":\"All were probably hoping for a long life of service to the Lord Jesus\",\"suggested_fix\":\"Alla hoppades förmodligen på ett långt liv i tjänst för Herren Jesus\",\"translation_quote\":\"Alla hoppades förmodligen på ett långt liv i tjänst för Herren Jesus\"},{\"location\":\"Paragraph 7\",\"severity\":\"minor\",\"source_quote\":\"accusing us of being somehow “holier than thou,”\",\"suggested_fix\":\"anklaga oss för att på något sätt tro att vi är ”heligare än andra”,\",\"translation_quote\":\"anklaga oss för att på något sätt vara ”heligare än du”\"}],\"findings_complete\":true,\"passed\":true,\"score\":97}",
+    "content_bytes": 685,
+    "content_evidence_truncated": false,
+    "content_sha256": "651e9607051a0ee04fb7deea461cae138ef00be834a5f8eccfef43a8a94e17e7",
+    "finish_reason": "stop",
+    "model": "gpt-6-luna",
+    "outcome": "structured_response",
+    "provider_failure": null,
+    "usage": {
+      "completion_tokens": 780,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 602,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 3660,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 2557,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 4440
+    }
+  },
+  "review_attempts": 2,
+  "stage": "review2",
+  "translation_attempts": 2
+}

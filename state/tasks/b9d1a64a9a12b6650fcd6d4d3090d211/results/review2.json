@@ -1,0 +1,38 @@
+{
+  "provenance": {
+    "model": "gpt-6-luna",
+    "request_id": "fbc786ed-12af-4268-bdae-09f6679c8af2",
+    "response_id": "chatcmpl-EtHpjyd1dqX5LYIjkDep676CS66U9",
+    "usage": {
+      "completion_tokens": 631,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 512,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 3472,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 2369,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 4103
+    }
+  },
+  "received_at": "2026-12-09T19:52:37+00:00",
+  "result": {
+    "findings": [
+      {
+        "location": "Paragraphe 2",
+        "severity": "minor",
+        "source_quote": "we seem to be losing our influence in the marketplace, schools, media, Internet",
+        "suggested_fix": "Remplacer « dans les commerces » par « dans la sphère publique » ou « sur le marché public », selon le sens visé.",
+        "translation_quote": "nous semblons perdre notre influence dans les commerces, les écoles, les médias, Internet"
+      }
+    ],
+    "findings_complete": true,
+    "passed": true,
+    "score": 98
+  }
+}

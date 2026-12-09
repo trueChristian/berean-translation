@@ -1,0 +1,32 @@
+{
+  "received_at": "2026-12-09T19:52:28+00:00",
+  "response": {
+    "content": "{\"findings\":[{\"location\":\"HTML poem, line beginning “My capacity”\",\"severity\":\"minor\",\"source_quote\":\"My capacity for being filled by Thee.\",\"suggested_fix\":\"Την ικανότητά μου να γεμίζομαι από Εσένα.\",\"translation_quote\":\"Την ικανότητά μου να γεμίζω από Εσένα.\"}],\"findings_complete\":true,\"passed\":true,\"score\":98}",
+    "content_bytes": 383,
+    "content_evidence_truncated": false,
+    "content_sha256": "6cfbd386268e96a117538de4e2e7c6525baeb201d336a2b0076a006f45409d3a",
+    "finish_reason": "stop",
+    "model": "gpt-6-luna",
+    "outcome": "structured_response",
+    "provider_failure": null,
+    "usage": {
+      "completion_tokens": 693,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 583,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 1972,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 869,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 2665
+    }
+  },
+  "review_attempts": 2,
+  "stage": "review2",
+  "translation_attempts": 2
+}

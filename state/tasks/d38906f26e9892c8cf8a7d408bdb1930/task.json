@@ -5,7 +5,6 @@
   "autonomous_recovery": false,
   "base_html_sha256": null,
   "base_metadata_sha256": null,
-  "batch": "836bfe198e5b45018ef1d460a2bdfbad",
   "campaign": "auto-6b746399947b0029d1cb60e16e7f970748d57c54131a2f28a8fe95625b5c9979",
   "created_at": "2026-12-04T10:43:46+00:00",
   "events": [
@@ -68,18 +67,39 @@
         },
         "total_tokens": 6232
       }
+    },
+    {
+      "model": "gpt-6-luna",
+      "stage": "review2",
+      "usage": {
+        "completion_tokens": 902,
+        "completion_tokens_details": {
+          "accepted_prediction_tokens": 0,
+          "audio_tokens": 0,
+          "reasoning_tokens": 718,
+          "rejected_prediction_tokens": 0
+        },
+        "prompt_tokens": 4507,
+        "prompt_tokens_details": {
+          "audio_tokens": 0,
+          "cache_write_tokens": 3404,
+          "cached_tokens": 1100
+        },
+        "total_tokens": 5409
+      }
     }
   ],
   "failure_kind": "structured_response",
   "findings": [
     {
-      "location": "Article, list under Philippians 4:7-8, fifth sub-item",
-      "severity": "major",
-      "source_quote": "<strong>Lovely</strong>—Research has proven that godly love cannot be portrayed over TV.",
-      "suggested_fix": "Remplacer <strong>Vertueux</strong> par <strong>Beau</strong> (ou <strong>Aimable</strong>) pour rendre « Lovely ».",
-      "translation_quote": "<strong>Vertueux</strong> — Des recherches ont prouvé que l’amour pieux ne peut pas être représenté à la télévision."
+      "location": "Citation references in the opening blockquote, paragraphs 1–4",
+      "severity": "minor",
+      "source_quote": "Ps. 101:3; De. 7:26; 1 Th. 5:22; Ez. 20:7",
+      "suggested_fix": "Use conventional French book names or abbreviations while preserving the exact chapter and verse numbers: « Ps. 101:3 ; Dt. 7:26 ; 1 Th 5:22 ; Ez 20:7 » (or the full French book names).",
+      "translation_quote": "Ps. 101:3; De. 7:26; 1 Th. 5:22; Ez. 20:7"
     }
   ],
+  "finished_at": "2026-12-09T19:52:40+00:00",
   "id": "d38906f26e9892c8cf8a7d408bdb1930",
   "issue_id": "7b66dc2b-492e-5b1f-8104-be30583e6f80",
   "language": "fra",
@@ -168,7 +188,7 @@
     }
   },
   "protected": false,
-  "quality_score": 96,
+  "quality_score": 98,
   "rejection_reason": "Audit the full candidate against the authoritative English and substantiate each finding",
   "review_attempts": 2,
   "review_model": "gpt-6-luna",
@@ -188,7 +208,7 @@
     "total_reserved_usd": 0.087355,
     "version": 1
   },
-  "status": "in_batch",
+  "status": "complete",
   "translation_attempts": 2,
   "translation_key": "b4ebfc9f4aaf5c18da1239c867691e57be13887ea51bb99d1bddbff896a97791",
   "translation_model_actual": "gpt-6-luna"

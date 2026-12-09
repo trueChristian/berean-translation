@@ -1,0 +1,38 @@
+{
+  "provenance": {
+    "model": "gpt-6-luna",
+    "request_id": "30691d67-e0fa-4b51-b05a-96bb0711043b",
+    "response_id": "chatcmpl-EtHpsKe4QtAYCLcywqHWHswF2BOwW",
+    "usage": {
+      "completion_tokens": 692,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 512,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 4788,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 3685,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 5480
+    }
+  },
+  "received_at": "2026-12-09T19:52:18+00:00",
+  "result": {
+    "findings": [
+      {
+        "location": "HTML, paragraph beginning “In preparazione a quel giorno” (Eb. 12:26-29)",
+        "severity": "minor",
+        "source_quote": "“Wherefore we receiving a kingdom which cannot be moved, let us have grace, whereby we may serve God acceptably…”",
+        "suggested_fix": "Sostituire «abbiamo la grazia di servire Dio» con «accogliamo la grazia per poter servire Dio» per conservare l’esortazione di “let us have grace”.",
+        "translation_quote": "«Perciò, poiché riceviamo un regno che non può essere scosso, abbiamo la grazia di servire Dio in modo a lui gradito…»"
+      }
+    ],
+    "findings_complete": true,
+    "passed": true,
+    "score": 98
+  }
+}

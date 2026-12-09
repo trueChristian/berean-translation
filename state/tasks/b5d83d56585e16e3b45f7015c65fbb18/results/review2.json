@@ -1,0 +1,38 @@
+{
+  "provenance": {
+    "model": "gpt-6-luna",
+    "request_id": "f82c3e8d-02e3-4644-9619-1ad6893927d8",
+    "response_id": "chatcmpl-EtHprh1inOUFruvePPVtG8FdZHAaW",
+    "usage": {
+      "completion_tokens": 1037,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 907,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 16476,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 15373,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 17513
+    }
+  },
+  "received_at": "2026-12-09T19:52:37+00:00",
+  "result": {
+    "findings": [
+      {
+        "location": "HTML, section « Craindre de dire toute la vérité »",
+        "severity": "minor",
+        "source_quote": "“our preaching of a free gospel”",
+        "suggested_fix": "Remplacer « notre prédication d’un Évangile gratuit » par « notre prédication d’un Évangile offert librement » afin de rendre le sens de l’Évangile librement offert.",
+        "translation_quote": "« notre prédication d’un Évangile gratuit »"
+      }
+    ],
+    "findings_complete": true,
+    "passed": true,
+    "score": 98
+  }
+}

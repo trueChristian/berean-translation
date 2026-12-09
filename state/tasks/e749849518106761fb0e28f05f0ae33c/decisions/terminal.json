@@ -1,0 +1,14 @@
+{
+  "findings": [
+    {
+      "location": "Paragraph 7, quotation attributed to Luke",
+      "severity": "major",
+      "source_quote": "“The Son of man came to seek that which was lost” (Luke 19:19).",
+      "suggested_fix": "Replace the quotation with «لأن ابن الإنسان قد جاء لكي يطلب ما قد هلك» and retain the printed reference (لوقا 19:19).",
+      "translation_quote": "«لأن ابن الإنسان قد جاء لكي يطلب ويخلّص ما قد هلك» (لوقا 19:19)."
+    }
+  ],
+  "outcome": "not_ready",
+  "reason": "Final review failed; a recovery continuation must pass admission",
+  "stage": "terminal"
+}

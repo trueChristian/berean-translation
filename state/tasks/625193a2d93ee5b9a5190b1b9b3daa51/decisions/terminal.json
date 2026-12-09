@@ -1,0 +1,14 @@
+{
+  "findings": [
+    {
+      "location": "Paragraph 3 and final paragraph, quotations of John 14:23",
+      "severity": "major",
+      "source_quote": "“If a man love Me he will keep My word”",
+      "suggested_fix": "In both quotations, replace «holde fast på mitt ord» with «holde mitt ord» to convey keeping/obeying Christ’s word.",
+      "translation_quote": "«Den som elsker meg, vil holde fast på mitt ord»"
+    }
+  ],
+  "outcome": "not_ready",
+  "reason": "Final review failed; a recovery continuation must pass admission",
+  "stage": "terminal"
+}

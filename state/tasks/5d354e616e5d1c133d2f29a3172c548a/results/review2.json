@@ -1,0 +1,38 @@
+{
+  "provenance": {
+    "model": "gpt-6-luna",
+    "request_id": "6f545349-1f91-4c23-80c2-bf507aab9d59",
+    "response_id": "chatcmpl-EtHpy7p7bCdbwgqlZITzHnJFB3HwE",
+    "usage": {
+      "completion_tokens": 868,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 769,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 9459,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 8356,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 10327
+    }
+  },
+  "received_at": "2026-12-09T19:52:27+00:00",
+  "result": {
+    "findings": [
+      {
+        "location": "Paragraph beginning “Ek het onmiddellik wakker geword”; clock time",
+        "severity": "minor",
+        "source_quote": "“it was 5:00 A.M.”",
+        "suggested_fix": "“dit was 5:00 vm.”",
+        "translation_quote": "“dit was 5:00.”"
+      }
+    ],
+    "findings_complete": true,
+    "passed": true,
+    "score": 98
+  }
+}

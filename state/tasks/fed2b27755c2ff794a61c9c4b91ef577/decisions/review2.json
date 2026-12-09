@@ -1,0 +1,14 @@
+{
+  "findings": [
+    {
+      "location": "Erster Absatz, Schriftstellenangabe",
+      "severity": "major",
+      "source_quote": "(John 5:21)",
+      "suggested_fix": "(Johannes 5,21)",
+      "translation_quote": "(1. Johannes 5,21)"
+    }
+  ],
+  "outcome": "quality_rejection",
+  "reason": null,
+  "stage": "review2"
+}

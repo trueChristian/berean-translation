@@ -1,0 +1,45 @@
+{
+  "provenance": {
+    "model": "gpt-6-luna",
+    "request_id": "7f2c4507-b091-4da5-8e1d-f58d76f54a25",
+    "response_id": "chatcmpl-EtHq07ILl5ut9Qb5I365G1TXmQ0RD",
+    "usage": {
+      "completion_tokens": 1032,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 836,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 11961,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 10858,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 12993
+    }
+  },
+  "received_at": "2026-12-09T19:52:23+00:00",
+  "result": {
+    "findings": [
+      {
+        "location": "Final paragraph, concluding sentence",
+        "severity": "minor",
+        "source_quote": "“her home Gentile and heathen”",
+        "suggested_fix": "«la sua casa non era ebrea, ma pagana»",
+        "translation_quote": "«la sua casa pagana e gentile»"
+      },
+      {
+        "location": "Gentleness section, quotation from 1 Corinthians 13:4–7",
+        "severity": "minor",
+        "source_quote": "“beareth all things; believeth all things; hopeth all things; endureth all things”",
+        "suggested_fix": "«copre ogni cosa, crede ogni cosa, spera ogni cosa, sopporta ogni cosa»",
+        "translation_quote": "«sopporta ogni cosa, crede ogni cosa, spera ogni cosa, sopporta ogni cosa»"
+      }
+    ],
+    "findings_complete": true,
+    "passed": true,
+    "score": 97
+  }
+}

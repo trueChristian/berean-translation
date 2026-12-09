@@ -1,0 +1,38 @@
+{
+  "provenance": {
+    "model": "gpt-6-luna",
+    "request_id": "b82162de-2e76-4e7d-875a-a0bc9b9a2f62",
+    "response_id": "chatcmpl-EtHpZfaorHeq202ecPl03kHg0niR1",
+    "usage": {
+      "completion_tokens": 888,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 759,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 13418,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 12315,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 14306
+    }
+  },
+  "received_at": "2026-12-09T19:52:19+00:00",
+  "result": {
+    "findings": [
+      {
+        "location": "Άρθρο, παράγραφος που αρχίζει «Οι χριστιανοί είναι πολύ λιγότερο πνευματικοί…»",
+        "severity": "minor",
+        "source_quote": "“much less prevalent in prayers”",
+        "suggested_fix": "«πολύ λιγότερο ενεργοί στην προσευχή»",
+        "translation_quote": "«πολύ λιγότερο ένθερμοι στις προσευχές»"
+      }
+    ],
+    "findings_complete": true,
+    "passed": true,
+    "score": 98
+  }
+}

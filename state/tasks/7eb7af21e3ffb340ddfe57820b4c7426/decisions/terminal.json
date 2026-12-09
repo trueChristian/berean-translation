@@ -1,0 +1,14 @@
+{
+  "findings": [
+    {
+      "location": "Первый абзац после первой горизонтальной черты",
+      "severity": "minor",
+      "source_quote": "newly-married Fonda, whom she had expected to help with the work",
+      "suggested_fix": "А Фонда, недавно вышедшая замуж и от которой Эдна ожидала помощи по хозяйству, теперь проводила большую часть дня в своей комнате.",
+      "translation_quote": "А Фонда, недавно вышедшая замуж и, как Эдна рассчитывала, готовая помогать по хозяйству, теперь проводила большую часть дня в своей комнате."
+    }
+  ],
+  "outcome": "complete",
+  "reason": null,
+  "stage": "terminal"
+}

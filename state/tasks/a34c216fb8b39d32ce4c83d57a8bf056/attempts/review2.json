@@ -1,0 +1,32 @@
+{
+  "received_at": "2026-12-09T19:52:35+00:00",
+  "response": {
+    "content": "{\"findings\":[{\"location\":\"HTML, h2 «Seeking the Spirit’s strength»\",\"severity\":\"minor\",\"source_quote\":\"Seeking the Spirit’s strength\",\"suggested_fix\":\"Å søke Åndens kraft\",\"translation_quote\":\"Vi søkte Åndens kraft\"}],\"findings_complete\":true,\"passed\":true,\"score\":99}",
+    "content_bytes": 279,
+    "content_evidence_truncated": false,
+    "content_sha256": "d597edddc94df3fc355d728c0f6430d5d936e24c048df2cf505feba84b55f58c",
+    "finish_reason": "stop",
+    "model": "gpt-6-luna",
+    "outcome": "structured_response",
+    "provider_failure": null,
+    "usage": {
+      "completion_tokens": 1159,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 1064,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 16732,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 15629,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 17891
+    }
+  },
+  "review_attempts": 2,
+  "stage": "review2",
+  "translation_attempts": 2
+}

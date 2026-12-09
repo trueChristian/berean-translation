@@ -5,7 +5,6 @@
   "autonomous_recovery": false,
   "base_html_sha256": null,
   "base_metadata_sha256": null,
-  "batch": "836bfe198e5b45018ef1d460a2bdfbad",
   "campaign": "auto-6b746399947b0029d1cb60e16e7f970748d57c54131a2f28a8fe95625b5c9979",
   "created_at": "2026-12-04T10:43:48+00:00",
   "events": [
@@ -68,18 +67,54 @@
         },
         "total_tokens": 13389
       }
+    },
+    {
+      "model": "gpt-6-luna",
+      "stage": "review2",
+      "usage": {
+        "completion_tokens": 982,
+        "completion_tokens_details": {
+          "accepted_prediction_tokens": 0,
+          "audio_tokens": 0,
+          "reasoning_tokens": 669,
+          "rejected_prediction_tokens": 0
+        },
+        "prompt_tokens": 9089,
+        "prompt_tokens_details": {
+          "audio_tokens": 0,
+          "cache_write_tokens": 7986,
+          "cached_tokens": 1100
+        },
+        "total_tokens": 10071
+      }
     }
   ],
-  "failure_kind": "structured_response",
+  "failure": "Final review failed; a recovery continuation must pass admission",
+  "failure_kind": "quality_rejection",
   "findings": [
     {
-      "location": "HTML, paragraph beginning « Le péché est la cause de toute tristesse »",
+      "location": "HTML, paragraph beginning « Je crois qu’il y en a ici ce soir… »",
       "severity": "major",
-      "source_quote": "“Sinner, the gospel, for as much as you despise it, is what belongs unto your peace.”",
-      "suggested_fix": "« Pécheur, si méprisé que tu le tiennes, l’Évangile est ce qui appartient à ta paix. »",
-      "translation_quote": "« Pécheur, l’Évangile, si méprisé que tu le sois, est ce qui appartient à ta paix. »"
+      "source_quote": "“Perhaps, sinner, you will not turn, perhaps you will perish”",
+      "suggested_fix": "« Peut-être, pécheur, ne te tourneras-tu pas vers Dieu ; peut-être périras-tu »",
+      "translation_quote": "« Peut-être, pécheur, ne te détourneras-tu pas ; peut-être périras-tu »"
+    },
+    {
+      "location": "HTML, heading « Le temps d’un ministère évangélique », first paragraph",
+      "severity": "minor",
+      "source_quote": "“God is very sovereign in giving and taking away this.”",
+      "suggested_fix": "« Dieu est souverain dans la manière dont il accorde et retire ce ministère. »",
+      "translation_quote": "« Dieu est souverain dans la manière dont il accorde et retire cette grâce. »"
+    },
+    {
+      "location": "HTML, dernier paragraphe avant « Amen. »",
+      "severity": "minor",
+      "source_quote": "“that I might weep day and night for the slain of the daughter of my people!”",
+      "suggested_fix": "« afin que je pleure jour et nuit sur ceux qui ont été tués parmi la fille de mon peuple ! »",
+      "translation_quote": "« afin que je pleure jour et nuit sur les morts de la fille de mon peuple ! »"
     }
   ],
+  "finished_at": "2026-12-09T19:52:36+00:00",
   "id": "abc30512ec3f3ed3999149f615409234",
   "issue_id": "7e3000e6-c929-4986-9686-cde275f7c685",
   "language": "fra",
@@ -168,7 +203,7 @@
     }
   },
   "protected": false,
-  "quality_score": 92,
+  "quality_score": 93,
   "rejection_reason": "Audit the full candidate against the authoritative English and substantiate each finding",
   "review_attempts": 2,
   "review_model": "gpt-6-luna",
@@ -188,7 +223,7 @@
     "total_reserved_usd": 0.090195,
     "version": 1
   },
-  "status": "in_batch",
+  "status": "not_ready",
   "translation_attempts": 2,
   "translation_key": "4941ed0db6d18f09a8879c86615efd9c247784bc1d15884dab2432c765d690dd",
   "translation_model_actual": "gpt-6-luna"

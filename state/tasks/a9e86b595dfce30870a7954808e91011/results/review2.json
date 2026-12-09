@@ -1,0 +1,38 @@
+{
+  "provenance": {
+    "model": "gpt-6-luna",
+    "request_id": "a13588ca-03b8-424c-b787-e177dbc4d905",
+    "response_id": "chatcmpl-EtHpqMShWXMGBalFMZGjWc1MW6GvO",
+    "usage": {
+      "completion_tokens": 946,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 793,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 11202,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 10099,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 12148
+    }
+  },
+  "received_at": "2026-12-09T19:52:36+00:00",
+  "result": {
+    "findings": [
+      {
+        "location": "Paragraph beginning “Christians are much less spiritual…”",
+        "severity": "minor",
+        "source_quote": "Those ministers who have witnessed none but the later revivals of which I speak, are almost afraid of revivals.",
+        "suggested_fix": "אותם כמרים שלא חזו אלא בהתעוררויות המאוחרות שעליהן אני מדבר כמעט חוששים מהתעוררויות.",
+        "translation_quote": "הכמרים היחידים שראו רק את ההתעוררויות המאוחרות שעליהן אני מדבר כמעט חוששים מהתעוררויות."
+      }
+    ],
+    "findings_complete": true,
+    "passed": true,
+    "score": 97
+  }
+}

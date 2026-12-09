@@ -1,0 +1,38 @@
+{
+  "provenance": {
+    "model": "gpt-6-luna",
+    "request_id": "b3d4f9c9-80f6-47d4-b747-3474705ad5e3",
+    "response_id": "chatcmpl-EtHppn6MXAX41k7EJnyNYV5FWattY",
+    "usage": {
+      "completion_tokens": 1017,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 790,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 14223,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 13120,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 15240
+    }
+  },
+  "received_at": "2026-12-09T19:52:25+00:00",
+  "result": {
+    "findings": [
+      {
+        "location": "Τελική παράγραφος",
+        "severity": "minor",
+        "source_quote": "“allow your heart to be sprinkled from an evil conscience and hold fast the profession of your faith without wavering”",
+        "suggested_fix": "«άφησε την καρδιά σου να ραντιστεί και να καθαριστεί από κακή συνείδηση, και κράτησε σταθερή την ομολογία της πίστης σου, χωρίς να κλονίζεσαι—επειδή πιστός είναι Εκείνος που έδωσε την υπόσχεση!»",
+        "translation_quote": "«άφησε την καρδιά σου να ραντιστεί και να καθαριστεί από κακή συνείδηση και να κρατήσει σταθερή την ομολογία της πίστης σου, χωρίς να κλονίζεται—επειδή είναι πιστός Εκείνος που έδωσε την υπόσχεση!»"
+      }
+    ],
+    "findings_complete": true,
+    "passed": true,
+    "score": 99
+  }
+}

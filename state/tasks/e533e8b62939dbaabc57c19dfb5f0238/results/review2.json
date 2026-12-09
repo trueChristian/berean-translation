@@ -1,0 +1,45 @@
+{
+  "provenance": {
+    "model": "gpt-6-luna",
+    "request_id": "f313491d-ff0f-4895-bae3-22d982688456",
+    "response_id": "chatcmpl-EtHqlLzoQJPcnxYErI6IVqsZcxylo",
+    "usage": {
+      "completion_tokens": 816,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 600,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 2940,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 1837,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 3756
+    }
+  },
+  "received_at": "2026-12-09T19:52:43+00:00",
+  "result": {
+    "findings": [
+      {
+        "location": "Article paragraph beginning “El programa McJuventud”",
+        "severity": "minor",
+        "source_quote": "“to teen-sit them”",
+        "suggested_fix": "Replace “supervisarlos y entretenerlos, como si fueran adolescentes a su cargo” with “hacerles de niñera” (or “cuidarlos como si fueran adolescentes”), preserving the idea of parents being able to leave without worry.",
+        "translation_quote": "“supervisarlos y entretenerlos, como si fueran adolescentes a su cargo”"
+      },
+      {
+        "location": "Article paragraph beginning “El McIglesia”",
+        "severity": "minor",
+        "source_quote": "“McChurch is staffed”",
+        "suggested_fix": "Change “El McIglesia” to “La McIglesia” to agree with the feminine noun “iglesia.”",
+        "translation_quote": "“El McIglesia cuenta con personal”"
+      }
+    ],
+    "findings_complete": true,
+    "passed": true,
+    "score": 97
+  }
+}

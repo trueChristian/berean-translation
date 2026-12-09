@@ -5,7 +5,6 @@
   "autonomous_recovery": false,
   "base_html_sha256": null,
   "base_metadata_sha256": null,
-  "batch": "836bfe198e5b45018ef1d460a2bdfbad",
   "campaign": "auto-6b746399947b0029d1cb60e16e7f970748d57c54131a2f28a8fe95625b5c9979",
   "created_at": "2026-12-04T10:43:47+00:00",
   "events": [
@@ -68,18 +67,89 @@
         },
         "total_tokens": 10841
       }
+    },
+    {
+      "model": "gpt-6-luna",
+      "stage": "review2",
+      "usage": {
+        "completion_tokens": 767,
+        "completion_tokens_details": {
+          "accepted_prediction_tokens": 0,
+          "audio_tokens": 0,
+          "reasoning_tokens": 0,
+          "rejected_prediction_tokens": 0
+        },
+        "prompt_tokens": 7570,
+        "prompt_tokens_details": {
+          "audio_tokens": 0,
+          "cache_write_tokens": 6467,
+          "cached_tokens": 1100
+        },
+        "total_tokens": 8337
+      }
     }
   ],
-  "failure_kind": "structured_response",
+  "failure": "Final review failed; a recovery continuation must pass admission",
+  "failure_kind": "quality_rejection",
   "findings": [
     {
-      "location": "HTML, paragraph beginning “La oss grunne på noen av de indre kreftene”",
+      "location": "Innledende sitat, Ordspråkene 29:18",
       "severity": "major",
-      "source_quote": "God began to “call those things which be not as though they were” (Rom. 4:17b).",
-      "suggested_fix": "Gud begynte å «kalle fram det som ikke er, som om det var» (Rom. 4:17b).",
-      "translation_quote": "Gud begynte å «kalle på det som ikke er, som om det var» (Rom. 4:17b)."
+      "source_quote": "Where there is no vision, the people perish, but he that keepeth the Law, happy is he.",
+      "suggested_fix": "«Uten åpenbaring går folket til grunne, men lykkelig er den som holder Loven.»",
+      "translation_quote": "Uten åpenbaring går folket til grunne, men lykkelig er den som holder Loven."
+    },
+    {
+      "location": "Avsnitt 2",
+      "severity": "major",
+      "source_quote": "When I us the word vision, I am referring to a vision that is a mental image imprinted upon the heart by the Spirit of God.",
+      "suggested_fix": "«Når jeg bruker ordet visjon, sikter jeg til et mentalt bilde som Guds Ånd har preget inn i hjertet.»",
+      "translation_quote": "Når jeg bruker ordet åpenbaring, mener jeg et mentalt bilde som Guds Ånd har preget inn i hjertet."
+    },
+    {
+      "location": "Avsnitt 2",
+      "severity": "major",
+      "source_quote": "A vision is a spiritual revelation of the mind and will of God.",
+      "suggested_fix": "«En visjon er en åndelig åpenbaring av Guds sinn og vilje.»",
+      "translation_quote": "En åpenbaring er en åndelig innsikt i Guds sinn og vilje."
+    },
+    {
+      "location": "Avsnitt 3",
+      "severity": "major",
+      "source_quote": "This is what I mean, when I use the word vision.",
+      "suggested_fix": "«Det er dette jeg mener når jeg bruker ordet visjon.»",
+      "translation_quote": "Det er dette jeg mener når jeg bruker ordet åpenbaring."
+    },
+    {
+      "location": "Avsnitt 4–5 og videre i artikkelen",
+      "severity": "major",
+      "source_quote": "Where there is no vision, the people perish. The word “perish” ... means, “To cast off restraint.”",
+      "suggested_fix": "Bruk «visjon» konsekvent der kilden sier «vision», og behold «åpenbaring» der kilden sier «revelation»; for eksempel: «Uten visjon går folket til grunne.»",
+      "translation_quote": "«Uten åpenbaring går folket til grunne.» / «Ordet «går til grunne» er enda mer beskrivende.»"
+    },
+    {
+      "location": "Avsnitt 6",
+      "severity": "major",
+      "source_quote": "All these thoughts preface my burden for our homes.",
+      "suggested_fix": "«Alle disse tankene danner innledningen til det som ligger meg på hjertet når det gjelder hjemmene våre.»",
+      "translation_quote": "Alle disse tankene danner bakteppet for min omsorg for hjemmene våre."
+    },
+    {
+      "location": "Avsnitt 9",
+      "severity": "major",
+      "source_quote": "On that day, 3,120 people were filled with the promise of the Father.",
+      "suggested_fix": "«Den dagen ble 3 120 mennesker fylt av Faderens løfte.»",
+      "translation_quote": "Den dagen ble 3 120 mennesker fylt med Faderens løfte."
+    },
+    {
+      "location": "Avsnitt 12",
+      "severity": "major",
+      "source_quote": "He finished by pleading with them, speaking words of true reality.",
+      "suggested_fix": "«Han avsluttet med å bønnfalle dem, med ord som uttrykte den sanne virkeligheten.»",
+      "translation_quote": "Han avsluttet med å inntrengende be dem, med ord som uttrykker den virkelige virkeligheten."
     }
   ],
+  "finished_at": "2026-12-09T19:52:42+00:00",
   "id": "da17d5cb9b5cdc5672a76a4b93e83e91",
   "issue_id": "7e2fda69-4f9b-450f-815c-39c3200bb634",
   "language": "nob",
@@ -168,7 +238,7 @@
     }
   },
   "protected": false,
-  "quality_score": 93,
+  "quality_score": 88,
   "rejection_reason": "Audit the full candidate against the authoritative English and substantiate each finding",
   "review_attempts": 2,
   "review_model": "gpt-6-luna",
@@ -188,7 +258,7 @@
     "total_reserved_usd": 0.0894,
     "version": 1
   },
-  "status": "in_batch",
+  "status": "not_ready",
   "translation_attempts": 2,
   "translation_key": "246db57e67a22138b5773ddc91f9de249db6a2b4ea9d95f18340aaedd0092ed1",
   "translation_model_actual": "gpt-6-luna"

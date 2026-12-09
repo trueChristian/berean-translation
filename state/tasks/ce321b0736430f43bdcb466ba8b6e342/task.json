@@ -5,7 +5,6 @@
   "autonomous_recovery": false,
   "base_html_sha256": null,
   "base_metadata_sha256": null,
-  "batch": "836bfe198e5b45018ef1d460a2bdfbad",
   "campaign": "auto-6b746399947b0029d1cb60e16e7f970748d57c54131a2f28a8fe95625b5c9979",
   "created_at": "2026-12-04T10:43:46+00:00",
   "events": [
@@ -68,18 +67,54 @@
         },
         "total_tokens": 6596
       }
+    },
+    {
+      "model": "gpt-6-luna",
+      "stage": "review2",
+      "usage": {
+        "completion_tokens": 1078,
+        "completion_tokens_details": {
+          "accepted_prediction_tokens": 0,
+          "audio_tokens": 0,
+          "reasoning_tokens": 740,
+          "rejected_prediction_tokens": 0
+        },
+        "prompt_tokens": 4733,
+        "prompt_tokens_details": {
+          "audio_tokens": 0,
+          "cache_write_tokens": 3630,
+          "cached_tokens": 1100
+        },
+        "total_tokens": 5811
+      }
     }
   ],
-  "failure_kind": "structured_response",
+  "failure": "Final review failed; a recovery continuation must pass admission",
+  "failure_kind": "quality_rejection",
   "findings": [
     {
-      "location": "HTML, paragraph 7",
+      "location": "HTML paragraph 3, sentence 5",
       "severity": "major",
-      "source_quote": "An entire sermon was preached on the evils of television.",
-      "suggested_fix": "Hotuba nzima ilihubiriwa kuhusu maovu ya televisheni.",
-      "translation_quote": "Mahubiri yote yalitolewa kuhusu maovu ya televisheni."
+      "source_quote": "“Sinners were testified to and invited to come to Christ and the church.”",
+      "suggested_fix": "Replace with “Ushuhuda ulitolewa kwa wenye dhambi, nao wakaalikwa kumjia Kristo na kanisani.”",
+      "translation_quote": "“Wenye dhambi walishuhudiwa na kualikwa kumjia Kristo na kanisani.”"
+    },
+    {
+      "location": "HTML paragraph 5, sentence 3",
+      "severity": "major",
+      "source_quote": "“Restitutions were made.”",
+      "suggested_fix": "Replace with “Fidia zililipwa” or another phrase conveying that restitution was made.",
+      "translation_quote": "“Marekebisho ya makosa yalifanywa.”"
+    },
+    {
+      "location": "HTML paragraphs 1–3, 4, 8, and 9",
+      "severity": "major",
+      "source_quote": "“legalistic”; “labeled legalistic”; “fear of being labeled as legalists”",
+      "suggested_fix": "Use a consistent Kiswahili expression for legalism, such as “ushikiliaji wa sheria” / “wanaoshikilia sheria,” rather than “kisheria” where it means merely “legal” or “pertaining to law.”",
+      "translation_quote": "Examples include “ya ‘kisheria’” (paragraph 1), “ya kisheria” (paragraph 2), and “wafuasi wa sheria” (paragraph 8)."
     }
   ],
+  "finished_at": "2026-12-09T19:52:40+00:00",
   "id": "ce321b0736430f43bdcb466ba8b6e342",
   "issue_id": "7b66dc2b-492e-5b1f-8104-be30583e6f80",
   "language": "swa",
@@ -168,7 +203,7 @@
     }
   },
   "protected": false,
-  "quality_score": 94,
+  "quality_score": 89,
   "rejection_reason": "Audit the full candidate against the authoritative English and substantiate each finding",
   "review_attempts": 2,
   "review_model": "gpt-6-luna",
@@ -188,7 +223,7 @@
     "total_reserved_usd": 0.087639,
     "version": 1
   },
-  "status": "in_batch",
+  "status": "not_ready",
   "translation_attempts": 2,
   "translation_key": "177efd01429cdde720c7ee8c58d1c372a2e51a2b7b20ffa32440b24002d04023",
   "translation_model_actual": "gpt-6-luna"

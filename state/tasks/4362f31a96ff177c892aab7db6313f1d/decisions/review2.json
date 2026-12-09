@@ -1,0 +1,21 @@
+{
+  "findings": [
+    {
+      "location": "פסקאות 1–2, 8; תרגום המונח “legalistic”",
+      "severity": "minor",
+      "source_quote": "“legalistic”",
+      "suggested_fix": "השתמשו בעקביות במונח עברי טבעי וברור, כגון ״חוקי״ או ״דבק בחוק״, בהתאם להקשר.",
+      "translation_quote": "״חוקיקני״; ״חוקנות״"
+    },
+    {
+      "location": "פסקה 2",
+      "severity": "minor",
+      "source_quote": "“composed of prayer-saturated, Christ-centeredness”",
+      "suggested_fix": "נסחו באופן טבעי יותר, למשל: ״עשויה מתפילה רבה וממוקדת במשיח״.",
+      "translation_quote": "״מורכבת מתפילה מרובה וממרכוז במשיח״"
+    }
+  ],
+  "outcome": "quality_pass",
+  "reason": null,
+  "stage": "review2"
+}

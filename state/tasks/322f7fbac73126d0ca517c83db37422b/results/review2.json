@@ -1,0 +1,38 @@
+{
+  "provenance": {
+    "model": "gpt-6-luna",
+    "request_id": "9e10a568-9fd2-492b-a942-a69f46bb3aef",
+    "response_id": "chatcmpl-EtHpa8cfu3hRuAKatDh3PIgzUpmd5",
+    "usage": {
+      "completion_tokens": 587,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 512,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 11543,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 10440,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 12130
+    }
+  },
+  "received_at": "2026-12-09T19:52:22+00:00",
+  "result": {
+    "findings": [
+      {
+        "location": "الفقرة الأولى",
+        "severity": "major",
+        "source_quote": "in the solitudes of Cherith",
+        "suggested_fix": "في عزلة كريث",
+        "translation_quote": "في عزلة كريت"
+      }
+    ],
+    "findings_complete": true,
+    "passed": false,
+    "score": 93
+  }
+}

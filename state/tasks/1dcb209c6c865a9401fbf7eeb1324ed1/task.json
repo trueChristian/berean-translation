@@ -5,7 +5,6 @@
   "autonomous_recovery": false,
   "base_html_sha256": null,
   "base_metadata_sha256": null,
-  "batch": "836bfe198e5b45018ef1d460a2bdfbad",
   "campaign": "auto-6b746399947b0029d1cb60e16e7f970748d57c54131a2f28a8fe95625b5c9979",
   "created_at": "2026-12-04T10:43:47+00:00",
   "events": [
@@ -68,25 +67,31 @@
         },
         "total_tokens": 10556
       }
+    },
+    {
+      "model": "gpt-6-luna",
+      "stage": "review2",
+      "usage": {
+        "completion_tokens": 544,
+        "completion_tokens_details": {
+          "accepted_prediction_tokens": 0,
+          "audio_tokens": 0,
+          "reasoning_tokens": 512,
+          "rejected_prediction_tokens": 0
+        },
+        "prompt_tokens": 7101,
+        "prompt_tokens_details": {
+          "audio_tokens": 0,
+          "cache_write_tokens": 5998,
+          "cached_tokens": 1100
+        },
+        "total_tokens": 7645
+      }
     }
   ],
   "failure_kind": "structured_response",
-  "findings": [
-    {
-      "location": "何西阿书 13:9-11 引文",
-      "severity": "major",
-      "source_quote": "“I will be thy king: where is any other that may save thee in all thy cities?”",
-      "suggested_fix": "将“你要我作你的王”改为“我要作你的王”，以保留原文中上帝宣告自己将作王的意思。",
-      "translation_quote": "“你要我作你的王；在你所有的城中，谁还能救你呢？”"
-    },
-    {
-      "location": "结尾部分，撒迦利亚书 9:9 引文",
-      "severity": "major",
-      "source_quote": "“Behold, thy King cometh unto thee: he is just, and having salvation; lowly, and riding upon an ass, and upon a colt the foal of an ass.”",
-      "suggested_fix": "删去原文没有的“锡安的民哪，应当大大喜乐！耶路撒冷的民哪，应当欢呼！”，并将引文限于原文所印内容，例如：“看哪，你的王来到你这里！祂是公义的，并且施行拯救；祂谦卑地骑着驴，就是骑着驴的驹子。”",
-      "translation_quote": "“锡安的民哪，应当大大喜乐！耶路撒冷的民哪，应当欢呼！看哪，你的王来到你这里！祂是公义的，并且施行拯救；祂谦谦和和地骑着驴，就是骑着驴的驹子。”"
-    }
-  ],
+  "findings": [],
+  "finished_at": "2026-12-09T19:52:18+00:00",
   "id": "1dcb209c6c865a9401fbf7eeb1324ed1",
   "issue_id": "7b66dc2b-492e-5b1f-8104-be30583e6f80",
   "language": "cmn",
@@ -175,7 +180,7 @@
     }
   },
   "protected": false,
-  "quality_score": 89,
+  "quality_score": 98,
   "rejection_reason": "Audit the full candidate against the authoritative English and substantiate each finding",
   "review_attempts": 2,
   "review_model": "gpt-6-luna",
@@ -195,7 +200,7 @@
     "total_reserved_usd": 0.089114,
     "version": 1
   },
-  "status": "in_batch",
+  "status": "complete",
   "translation_attempts": 2,
   "translation_key": "0685aed8cb2044d649773bb48afaab0e46f7272c8e9ff7f1ebe1a17d59fa853d",
   "translation_model_actual": "gpt-6-luna"

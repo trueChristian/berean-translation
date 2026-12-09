@@ -1,0 +1,38 @@
+{
+  "provenance": {
+    "model": "gpt-6-luna",
+    "request_id": "e7387f81-94b5-4d8b-909b-52e954bcd84b",
+    "response_id": "chatcmpl-EtHqUqrfr8iaUME51CBV8QnfClmAE",
+    "usage": {
+      "completion_tokens": 828,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 705,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 4555,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 3452,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 5383
+    }
+  },
+  "received_at": "2026-12-09T19:52:21+00:00",
+  "result": {
+    "findings": [
+      {
+        "location": "HTML, item 21, Genesis 3:6 quotation",
+        "severity": "major",
+        "source_quote": "“When the woman saw that the tree … was pleasant to the eyes …”",
+        "suggested_fix": "“Toe die vrou sien dat die boom … aangenaam vir die oë was …”",
+        "translation_quote": "“Toe die vrou sien dat die boom … ’n lus vir die oë was …”"
+      }
+    ],
+    "findings_complete": true,
+    "passed": false,
+    "score": 94
+  }
+}

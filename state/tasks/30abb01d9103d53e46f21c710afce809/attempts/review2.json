@@ -1,0 +1,32 @@
+{
+  "received_at": "2026-12-09T19:52:21+00:00",
+  "response": {
+    "content": "{\"findings\":[{\"location\":\"HTML, paragraph 2\",\"severity\":\"minor\",\"source_quote\":\"“prayer-saturated, Christ-centeredness”\",\"suggested_fix\":\"Replace “oração intensa e centralidade em Cristo” with “oração constante e centralidade em Cristo” to retain the sense of preaching saturated in prayer.\",\"translation_quote\":\"“oração intensa e centralidade em Cristo”\"},{\"location\":\"HTML, paragraph 12\",\"severity\":\"minor\",\"source_quote\":\"“Unknown to far too many of our people”\",\"suggested_fix\":\"Replace “Desconhecida por muitos de nosso povo” with “Desconhecida por muitos de nosso povo, em número excessivo” or another idiomatic rendering that preserves “far too many.”\",\"translation_quote\":\"“Desconhecida por muitos de nosso povo”\"}],\"findings_complete\":true,\"passed\":true,\"score\":98}",
+    "content_bytes": 817,
+    "content_evidence_truncated": false,
+    "content_sha256": "b7ef801319c398b8ebde4345cd04189e430ff04a2ae505e69646a0dac93f6647",
+    "finish_reason": "stop",
+    "model": "gpt-6-luna",
+    "outcome": "structured_response",
+    "provider_failure": null,
+    "usage": {
+      "completion_tokens": 877,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 678,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 4314,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 3211,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 5191
+    }
+  },
+  "review_attempts": 2,
+  "stage": "review2",
+  "translation_attempts": 2
+}

@@ -1,0 +1,38 @@
+{
+  "provenance": {
+    "model": "gpt-6-luna",
+    "request_id": "94372cbc-dbc0-468c-a6e7-d6b77774e4a6",
+    "response_id": "chatcmpl-EtHqHHmcwdOeXufilrO2R9T6voBgr",
+    "usage": {
+      "completion_tokens": 1094,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 969,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 9362,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 8259,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 10456
+    }
+  },
+  "received_at": "2026-12-09T19:52:39+00:00",
+  "result": {
+    "findings": [
+      {
+        "location": "Paragraph beginning “בדברי הימים ב׳ ט״ז:9”",
+        "severity": "minor",
+        "source_quote": "“Oh, the burnings that true revival so often brings!”",
+        "suggested_fix": "הו, איזו אש מביאה עמה תחייה אמיתית לעיתים קרובות!",
+        "translation_quote": "“הו, כמה פעמים הבערות שמביאה תחייה אמיתית!”"
+      }
+    ],
+    "findings_complete": true,
+    "passed": true,
+    "score": 97
+  }
+}

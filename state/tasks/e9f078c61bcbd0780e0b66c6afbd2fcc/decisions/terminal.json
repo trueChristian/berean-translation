@@ -1,0 +1,21 @@
+{
+  "findings": [
+    {
+      "location": "আমাদের ত্রুটি স্বীকার—অনুচ্ছেদ ১",
+      "severity": "minor",
+      "source_quote": "“unfaithful in the pulpit”",
+      "suggested_fix": "“প্রচারমঞ্চে অবিশ্বস্ত হয়েছি”",
+      "translation_quote": "“মঞ্চে ... অবিশ্বস্ত হয়েছি”"
+    },
+    {
+      "location": "ভূমিকা—উদ্ধৃত অনুচ্ছেদ",
+      "severity": "minor",
+      "source_quote": "“Whether we are an ordained minister or not”",
+      "suggested_fix": "“আমরা অভিষিক্ত পরিচর্যাকারী হই বা না হই” → “আমরা নিযুক্ত পরিচর্যাকারী হই বা না হই”",
+      "translation_quote": "“আমরা অভিষিক্ত পরিচর্যাকারী হই বা না হই”"
+    }
+  ],
+  "outcome": "complete",
+  "reason": null,
+  "stage": "terminal"
+}

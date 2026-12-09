@@ -1,0 +1,14 @@
+{
+  "findings": [
+    {
+      "location": "첫 번째 문단의 인용문",
+      "severity": "minor",
+      "source_quote": "“I will make thee ruler over many things”",
+      "suggested_fix": "“내가 많은 것을 다스리게 하겠다”",
+      "translation_quote": "“내가 많은 일을 네게 맡기겠다”"
+    }
+  ],
+  "outcome": "complete",
+  "reason": null,
+  "stage": "terminal"
+}

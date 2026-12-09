@@ -5,7 +5,6 @@
   "autonomous_recovery": false,
   "base_html_sha256": null,
   "base_metadata_sha256": null,
-  "batch": "836bfe198e5b45018ef1d460a2bdfbad",
   "campaign": "auto-6b746399947b0029d1cb60e16e7f970748d57c54131a2f28a8fe95625b5c9979",
   "created_at": "2026-12-04T10:43:47+00:00",
   "events": [
@@ -68,18 +67,46 @@
         },
         "total_tokens": 6674
       }
+    },
+    {
+      "model": "gpt-6-luna",
+      "stage": "review2",
+      "usage": {
+        "completion_tokens": 888,
+        "completion_tokens_details": {
+          "accepted_prediction_tokens": 0,
+          "audio_tokens": 0,
+          "reasoning_tokens": 704,
+          "rejected_prediction_tokens": 0
+        },
+        "prompt_tokens": 4897,
+        "prompt_tokens_details": {
+          "audio_tokens": 0,
+          "cache_write_tokens": 3794,
+          "cached_tokens": 1100
+        },
+        "total_tokens": 5785
+      }
     }
   ],
   "failure_kind": "structured_response",
   "findings": [
     {
-      "location": "Article, paragraph beginning “Het zou goed zijn…”",
-      "severity": "major",
-      "source_quote": "“give to him that asketh”",
-      "suggested_fix": "Vervang ‘te geven aan wie u vraagt’ door ‘te geven aan degene die u erom vraagt’.",
-      "translation_quote": "‘te geven aan wie u vraagt’"
+      "location": "First paragraph, Philippians 4:6–7 quotation",
+      "severity": "minor",
+      "source_quote": "let your requests be made known unto God",
+      "suggested_fix": "Vervang ‘uw verlangens’ door ‘uw verzoeken’ of ‘uw vragen’ om de betekenis van requests nauwkeuriger weer te geven.",
+      "translation_quote": "laat ... uw verlangens ... bekend worden bij God"
+    },
+    {
+      "location": "First paragraph, Philippians 4:6–7 quotation",
+      "severity": "minor",
+      "source_quote": "by prayer and thanksgiving",
+      "suggested_fix": "Laat ‘smeking’ weg, bijvoorbeeld: ‘door gebed en dankzegging’.",
+      "translation_quote": "door gebed en smeking, met dankzegging"
     }
   ],
+  "finished_at": "2026-12-09T19:52:30+00:00",
   "id": "6e21442ae9fd1d425f89234e438029d8",
   "issue_id": "7e269c60-16a4-417b-8702-44b7166801f8",
   "language": "nld",
@@ -168,7 +195,7 @@
     }
   },
   "protected": false,
-  "quality_score": 93,
+  "quality_score": 98,
   "rejection_reason": "Audit the full candidate against the authoritative English and substantiate each finding",
   "review_attempts": 2,
   "review_model": "gpt-6-luna",
@@ -188,7 +215,7 @@
     "total_reserved_usd": 0.0879,
     "version": 1
   },
-  "status": "in_batch",
+  "status": "complete",
   "translation_attempts": 2,
   "translation_key": "a52829a869ad03d4edaf8571eb56ded37223437e0f929c3c46d4eab8e6467fc7",
   "translation_model_actual": "gpt-6-luna"

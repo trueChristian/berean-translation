@@ -5,7 +5,6 @@
   "autonomous_recovery": false,
   "base_html_sha256": null,
   "base_metadata_sha256": null,
-  "batch": "836bfe198e5b45018ef1d460a2bdfbad",
   "campaign": "auto-6b746399947b0029d1cb60e16e7f970748d57c54131a2f28a8fe95625b5c9979",
   "created_at": "2026-12-04T10:43:46+00:00",
   "events": [
@@ -68,32 +67,61 @@
         },
         "total_tokens": 14835
       }
+    },
+    {
+      "model": "gpt-6-luna",
+      "stage": "review2",
+      "usage": {
+        "completion_tokens": 418,
+        "completion_tokens_details": {
+          "accepted_prediction_tokens": 0,
+          "audio_tokens": 0,
+          "reasoning_tokens": 0,
+          "rejected_prediction_tokens": 0
+        },
+        "prompt_tokens": 9885,
+        "prompt_tokens_details": {
+          "audio_tokens": 0,
+          "cache_write_tokens": 8782,
+          "cached_tokens": 1100
+        },
+        "total_tokens": 10303
+      }
     }
   ],
-  "failure_kind": "structured_response",
+  "failure": "Final review failed; a recovery continuation must pass admission",
+  "failure_kind": "quality_rejection",
   "findings": [
     {
-      "location": "Opening Scripture quotation",
+      "location": "Paragraph beginning “The Apostle Paul bore…”",
       "severity": "major",
-      "source_quote": "“Come unto me, all ye that labour and are heavy laden, and I will give you rest.”",
-      "suggested_fix": "Njoni kwangu, ninyi nyote mnaosumbuka na kulemewa na mizigo, nami nitawapumzisha.",
-      "translation_quote": "“Njoni kwangu ninyi nyote ms definirio na kulemewa na mizigo, nami nitawapumzisha.”"
+      "source_quote": "“in weariness …in watchings often”",
+      "suggested_fix": "Tafsiri maneno haya kama “katika kuchoka …katika kukesha mara nyingi” ili kuhifadhi tofauti kati ya uchovu na kukesha.",
+      "translation_quote": "“katika taabu na masumbufu …katika kukesha mara nyingi”"
     },
     {
-      "location": "Paragraph beginning “While repentance will alleviate…”",
+      "location": "Paragraph beginning “Though he were a Son…”",
       "severity": "major",
-      "source_quote": "“Stress is the response of our sympathetic nervous system to a perceived or actual threat.”",
-      "suggested_fix": "Msongo wa mawazo ni mwitikio wa mfumo wetu wa neva wa simpatetiki kwa tishio linalodhaniwa au lililo halisi.",
-      "translation_quote": "“Msongo wa mawazo ni mwitikio wa mfumo wetu wa neva wenye huruma kwa tishio linalodhaniwa au lililo halisi.”"
+      "source_quote": "“Earth was not a punishment for His inadequate obedience”",
+      "suggested_fix": "Badili “kutotii kwake vya kutosha” kuwa “utii wake usiotosha” ili kuhifadhi maana ya kwamba hakupata adhabu kwa sababu utii wake haukutosha.",
+      "translation_quote": "“Dunia haikuwa adhabu kwa sababu ya kutotii kwake vya kutosha”"
     },
     {
-      "location": "Poem dialogue, response to “What use are you there?”",
+      "location": "Paragraph beginning “There is no doubt, stress steals our rest.”",
+      "severity": "major",
+      "source_quote": "“Christ never affords us a problem that we cannot handle.”",
+      "suggested_fix": "Tafsiri kama “Kristo hatupi kamwe tatizo ambalo hatuwezi kulikabili” badala ya kuashiria kuwa tatizo lenyewe halina uwezo wa kutushughulikia.",
+      "translation_quote": "“Kristo hatupi kamwe tatizo tusiloweza kukabiliana nalo.”"
+    },
+    {
+      "location": "Paragraph beginning “Though he were a Son…”",
       "severity": "minor",
-      "source_quote": "“It is not revealed to me yet.”",
-      "suggested_fix": "“Bado sijaambiwa.”",
-      "translation_quote": "“Bado sijafunuliwa.”"
+      "source_quote": "“learned he obedience by the things which he suffered”",
+      "suggested_fix": "Fikiria “alijifunza kutii kwa mambo aliyoteseka” ili kuepuka kueleweka kana kwamba mateso yenyewe yalimpata kama jambo tofauti na aliyojifunza kupitia hayo.",
+      "translation_quote": "“alijifunza kutii kwa mateso hayo yaliyompata”"
     }
   ],
+  "finished_at": "2026-12-09T19:52:31+00:00",
   "id": "7cd19e2b2620deea573885d01993a0d4",
   "issue_id": "788c32b7-cf6d-5b87-a325-a8acfd2f6fc5",
   "language": "swa",
@@ -202,7 +230,7 @@
     "total_reserved_usd": 0.09038,
     "version": 1
   },
-  "status": "in_batch",
+  "status": "not_ready",
   "translation_attempts": 2,
   "translation_key": "d85ea06137c4a4881e4b6b0d0a29e73a663ab6747963be86b3bc092fc7912c2c",
   "translation_model_actual": "gpt-6-luna"

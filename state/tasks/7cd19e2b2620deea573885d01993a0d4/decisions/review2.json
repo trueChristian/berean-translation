@@ -1,0 +1,35 @@
+{
+  "findings": [
+    {
+      "location": "Paragraph beginning “The Apostle Paul bore…”",
+      "severity": "major",
+      "source_quote": "“in weariness …in watchings often”",
+      "suggested_fix": "Tafsiri maneno haya kama “katika kuchoka …katika kukesha mara nyingi” ili kuhifadhi tofauti kati ya uchovu na kukesha.",
+      "translation_quote": "“katika taabu na masumbufu …katika kukesha mara nyingi”"
+    },
+    {
+      "location": "Paragraph beginning “Though he were a Son…”",
+      "severity": "major",
+      "source_quote": "“Earth was not a punishment for His inadequate obedience”",
+      "suggested_fix": "Badili “kutotii kwake vya kutosha” kuwa “utii wake usiotosha” ili kuhifadhi maana ya kwamba hakupata adhabu kwa sababu utii wake haukutosha.",
+      "translation_quote": "“Dunia haikuwa adhabu kwa sababu ya kutotii kwake vya kutosha”"
+    },
+    {
+      "location": "Paragraph beginning “There is no doubt, stress steals our rest.”",
+      "severity": "major",
+      "source_quote": "“Christ never affords us a problem that we cannot handle.”",
+      "suggested_fix": "Tafsiri kama “Kristo hatupi kamwe tatizo ambalo hatuwezi kulikabili” badala ya kuashiria kuwa tatizo lenyewe halina uwezo wa kutushughulikia.",
+      "translation_quote": "“Kristo hatupi kamwe tatizo tusiloweza kukabiliana nalo.”"
+    },
+    {
+      "location": "Paragraph beginning “Though he were a Son…”",
+      "severity": "minor",
+      "source_quote": "“learned he obedience by the things which he suffered”",
+      "suggested_fix": "Fikiria “alijifunza kutii kwa mambo aliyoteseka” ili kuepuka kueleweka kana kwamba mateso yenyewe yalimpata kama jambo tofauti na aliyojifunza kupitia hayo.",
+      "translation_quote": "“alijifunza kutii kwa mateso hayo yaliyompata”"
+    }
+  ],
+  "outcome": "quality_rejection",
+  "reason": null,
+  "stage": "review2"
+}

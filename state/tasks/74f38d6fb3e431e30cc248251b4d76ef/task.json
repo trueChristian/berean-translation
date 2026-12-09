@@ -5,7 +5,6 @@
   "autonomous_recovery": false,
   "base_html_sha256": null,
   "base_metadata_sha256": null,
-  "batch": "836bfe198e5b45018ef1d460a2bdfbad",
   "campaign": "auto-6b746399947b0029d1cb60e16e7f970748d57c54131a2f28a8fe95625b5c9979",
   "created_at": "2026-12-04T10:43:46+00:00",
   "events": [
@@ -68,18 +67,61 @@
         },
         "total_tokens": 9009
       }
+    },
+    {
+      "model": "gpt-6-luna",
+      "stage": "review2",
+      "usage": {
+        "completion_tokens": 412,
+        "completion_tokens_details": {
+          "accepted_prediction_tokens": 0,
+          "audio_tokens": 0,
+          "reasoning_tokens": 0,
+          "rejected_prediction_tokens": 0
+        },
+        "prompt_tokens": 6446,
+        "prompt_tokens_details": {
+          "audio_tokens": 0,
+          "cache_write_tokens": 5343,
+          "cached_tokens": 1100
+        },
+        "total_tokens": 6858
+      }
     }
   ],
-  "failure_kind": "structured_response",
+  "failure": "Final review failed; a recovery continuation must pass admission",
+  "failure_kind": "quality_rejection",
   "findings": [
     {
-      "location": "结尾段",
+      "location": "引文：菜园比喻段（“We will train the bean vines...”）",
       "severity": "major",
-      "source_quote": "“The promises are yours and the power to have victory is yours through faith in Christ Jesus, the Master Gardener.”",
-      "suggested_fix": "应许属于你；借着对基督耶稣——园艺大师——的信心，你也拥有得胜的能力。",
-      "translation_quote": "“应许属于你，借着基督耶稣——园艺大师——的信心，你也拥有得胜的能力。”"
+      "source_quote": "We will train the bean vines up the poles as they grow, and certainly not before they have trailers.",
+      "suggested_fix": "豆藤长起来时，我们会把它们引到支架上，当然要等它们长出卷须之后再这么做。",
+      "translation_quote": "豆藤长起来时，我们会把它们引到支架上，当然不会在它们还没有藤蔓之前就这么做。"
+    },
+    {
+      "location": "引文：鼓励段（“We will need to build the home...”）",
+      "severity": "minor",
+      "source_quote": "We will need to build the home as we get there; we cannot do it ahead of time.",
+      "suggested_fix": "我们需要走到那一步时再建造家庭；不能提前把它建好。",
+      "translation_quote": "我们需要在一步步走到那里时建造家庭；不能提前把它建好。"
+    },
+    {
+      "location": "引文：婚姻与上帝应许段",
+      "severity": "major",
+      "source_quote": "Has He not promised that He will never give us more than we can handle with Him?",
+      "suggested_fix": "祂岂没有应许，必不让我们承受超过我们靠着祂所能承担的重担吗？",
+      "translation_quote": "祂岂没有应许，必不让我们承受超过我们与祂同在时所能承担的重担吗？"
+    },
+    {
+      "location": "结尾诗歌署名",
+      "severity": "minor",
+      "source_quote": "-<em>Horatius Bonar</em>",
+      "suggested_fix": "-<em>霍雷修斯·博纳</em>",
+      "translation_quote": "-<em>Horatius Bonar</em>"
     }
   ],
+  "finished_at": "2026-12-09T19:52:31+00:00",
   "id": "74f38d6fb3e431e30cc248251b4d76ef",
   "issue_id": "7b66dc2b-492e-5b1f-8104-be30583e6f80",
   "language": "cmn",
@@ -168,7 +210,7 @@
     }
   },
   "protected": false,
-  "quality_score": 93,
+  "quality_score": 92,
   "rejection_reason": "Audit the full candidate against the authoritative English and substantiate each finding",
   "review_attempts": 2,
   "review_model": "gpt-6-luna",
@@ -188,7 +230,7 @@
     "total_reserved_usd": 0.08879,
     "version": 1
   },
-  "status": "in_batch",
+  "status": "not_ready",
   "translation_attempts": 2,
   "translation_key": "c29157c229fdb98afd005f62de9d6bbf85f6497471b7bd7e0104adda7f0174a3",
   "translation_model_actual": "gpt-6-luna"

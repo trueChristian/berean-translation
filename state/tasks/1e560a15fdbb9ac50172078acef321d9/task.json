@@ -5,7 +5,6 @@
   "autonomous_recovery": false,
   "base_html_sha256": null,
   "base_metadata_sha256": null,
-  "batch": "836bfe198e5b45018ef1d460a2bdfbad",
   "campaign": "auto-6b746399947b0029d1cb60e16e7f970748d57c54131a2f28a8fe95625b5c9979",
   "created_at": "2026-12-04T10:43:47+00:00",
   "events": [
@@ -68,18 +67,40 @@
         },
         "total_tokens": 17490
       }
+    },
+    {
+      "model": "gpt-6-luna",
+      "stage": "review2",
+      "usage": {
+        "completion_tokens": 620,
+        "completion_tokens_details": {
+          "accepted_prediction_tokens": 0,
+          "audio_tokens": 0,
+          "reasoning_tokens": 507,
+          "rejected_prediction_tokens": 0
+        },
+        "prompt_tokens": 11836,
+        "prompt_tokens_details": {
+          "audio_tokens": 0,
+          "cache_write_tokens": 10733,
+          "cached_tokens": 1100
+        },
+        "total_tokens": 12456
+      }
     }
   ],
-  "failure_kind": "structured_response",
+  "failure": "Final review failed; a recovery continuation must pass admission",
+  "failure_kind": "quality_rejection",
   "findings": [
     {
-      "location": "Final paragraph, quotation of Hebrews 10:22–24",
+      "location": "«Gled dere», avsnittet om kampen og Melkisedek",
       "severity": "major",
-      "source_quote": "“hold fast the profession of your faith without wavering—for He is faithful that promised!”",
-      "suggested_fix": "«holde urokkelig fast ved bekjennelsen av troen – for han som ga løftet, er trofast!»",
-      "translation_quote": "«holde urokkelig fast ved bekjennelsen av håpet – for han som ga løftet, er trofast!»"
+      "source_quote": "Coming back from the battle Melchizedek said to him",
+      "suggested_fix": "Da Abraham kom tilbake fra slaget, sa Melkisedek til ham:",
+      "translation_quote": "Da Melkisedek kom tilbake fra slaget, sa han til Abraham:"
     }
   ],
+  "finished_at": "2026-12-09T19:52:18+00:00",
   "id": "1e560a15fdbb9ac50172078acef321d9",
   "issue_id": "7e269c60-16a4-417b-8702-44b7166801f8",
   "language": "nob",
@@ -188,7 +209,7 @@
     "total_reserved_usd": 0.091839,
     "version": 1
   },
-  "status": "in_batch",
+  "status": "not_ready",
   "translation_attempts": 2,
   "translation_key": "cef13a9c8cede16464ad7ba6031659bbe03e8584f0e7937dd5ff90ed9a1d0d28",
   "translation_model_actual": "gpt-6-luna"

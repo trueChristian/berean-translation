@@ -1,0 +1,14 @@
+{
+  "findings": [
+    {
+      "location": "Final bullet list, quotation of 2 Tim 2:25–26",
+      "severity": "major",
+      "source_quote": "“In meekness instructing those that oppose themselves, if—peradventure they may recover themselves out of the snare of the devil, who are taken captive by him at his will”",
+      "suggested_fix": "Replace the added wording with a faithful translation of the printed quotation, for example: «Istruendo con mansuetudine quelli che si oppongono, nella speranza che possano rientrare in sé e sottrarsi al laccio del diavolo, che li tiene prigionieri perché facciano la sua volontà».",
+      "translation_quote": "«Istruendo con mansuetudine gli oppositori, nella speranza che Dio conceda loro di ravvedersi, così da riconoscere la verità e rientrare in sé, sottraendosi al laccio del diavolo, che li tiene prigionieri perché facciano la sua volontà»"
+    }
+  ],
+  "outcome": "not_ready",
+  "reason": "Final review failed; a recovery continuation must pass admission",
+  "stage": "terminal"
+}

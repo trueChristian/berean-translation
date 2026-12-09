@@ -1,0 +1,45 @@
+{
+  "provenance": {
+    "model": "gpt-6-luna",
+    "request_id": "02d4f298-17f3-443e-9055-1e905d5a916c",
+    "response_id": "chatcmpl-EtHpwRUwMNS98DHoW6seoF6uHRBaZ",
+    "usage": {
+      "completion_tokens": 557,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 387,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 3094,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 1991,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 3651
+    }
+  },
+  "received_at": "2026-12-09T19:52:20+00:00",
+  "result": {
+    "findings": [
+      {
+        "location": "Article, opening paragraph",
+        "severity": "minor",
+        "source_quote": "We can pass some of the blessings on to the others who are reading.",
+        "suggested_fix": "Kwa njia hii tunaweza kuwashirikisha wasomaji wengine baadhi ya baraka hizo.",
+        "translation_quote": "Kwa njia hii tunaweza kuwashirikisha baadhi ya baraka wengine wanaosoma."
+      },
+      {
+        "location": "Letter from a pastor in Illinois",
+        "severity": "minor",
+        "source_quote": "A light shined in the dungeon of my heart.",
+        "suggested_fix": "...na nuru ikaangaza katika shimo la giza la moyo wangu.",
+        "translation_quote": "...na nuru ikamulika katika shimo la moyo wangu."
+      }
+    ],
+    "findings_complete": true,
+    "passed": true,
+    "score": 96
+  }
+}

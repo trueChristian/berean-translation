@@ -1,0 +1,45 @@
+{
+  "provenance": {
+    "model": "gpt-6-luna",
+    "request_id": "76ca9b59-5940-4003-b9ea-c70f2b5f93d6",
+    "response_id": "chatcmpl-EtHpxybctEjLvRNyTatqkQVddgDBN",
+    "usage": {
+      "completion_tokens": 419,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 0,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 7831,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 6728,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 8250
+    }
+  },
+  "received_at": "2026-12-09T19:52:25+00:00",
+  "result": {
+    "findings": [
+      {
+        "location": "본문, 대적과 투구에 관한 문단",
+        "severity": "major",
+        "source_quote": "Our enemy offers cover behind the wall of insecurity and comparison. He provides a faultless, impenetrable helmet for those times we lift our head above the wall to take a quick peek at our sisters.",
+        "suggested_fix": "우리의 대적은 불안과 비교의 벽 뒤에 숨을 곳을 마련해 준다. 우리가 벽 너머로 머리를 내밀어 자매들을 얼른 훔쳐볼 때면, 흠 없고 뚫리지 않는 투구를 씌워 준다.",
+        "translation_quote": "우리의 대적은 불안과 비교의 벽 뒤에 숨을 곳을 마련해 준다. 우리가 벽 너머로 머리를 내밀어 자매들을 얼른 훔쳐볼 때면, 흠 없고 뚫리지 않는 투구를 씌워 준다. 그가 즐겨 내미는 방패 두 개에는 “두려움”과 “그들은 이해하지 못할 거야”라고 적혀 있다. 우리는 다른 사람들에게 복을 끼치고 또 복을 받는 행복한 자매들을 부러운 눈으로 바라본다. 그들은 우리가 겪은 것 같은 상처를 한 번도 받은 적이 없을 것이다."
+      },
+      {
+        "location": "본문, 지역 자매와 나누는 걱정에 관한 문단",
+        "severity": "major",
+        "source_quote": "Concerns shared by local sisters should hold more weight than condolences from sisters afar.",
+        "suggested_fix": "지역 자매들이 나누는 걱정은 멀리 있는 자매들의 위로보다 더 큰 비중을 두어야 한다.",
+        "translation_quote": "지역 자매들이 나누는 걱정은 멀리 있는 자매들의 위로보다 더 큰 비중을 두어야 한다."
+      }
+    ],
+    "findings_complete": true,
+    "passed": false,
+    "score": 94
+  }
+}

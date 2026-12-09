@@ -1,0 +1,21 @@
+{
+  "findings": [
+    {
+      "location": "पहला अनुच्छेद, धर्म की तुलना वस्त्र से",
+      "severity": "minor",
+      "source_quote": "“when it is no longer a garment to be put off and on at will”",
+      "suggested_fix": "“जब वह मनचाहे समय पर पहने और उतारे जाने वाला वस्त्र न रह जाए”",
+      "translation_quote": "“जब वह मनचाहे समय पर उतार-चढ़ाव वाला वस्त्र न रहकर”"
+    },
+    {
+      "location": "पहला अनुच्छेद, उद्धरण और संदर्भ",
+      "severity": "major",
+      "source_quote": "“My grace is sufficient for thee” (2 Corinthians 12:6)",
+      "suggested_fix": "संदर्भ को स्रोत के अनुसार “(2 कुरिन्थियों 12:6)” करें।",
+      "translation_quote": "“मेरा अनुग्रह तेरे लिए पर्याप्त है” (2 कुरिन्थियों 12:9)"
+    }
+  ],
+  "outcome": "quality_rejection",
+  "reason": null,
+  "stage": "review2"
+}

@@ -1,0 +1,38 @@
+{
+  "provenance": {
+    "model": "gpt-6-luna",
+    "request_id": "13f99251-04d8-42f1-a328-f70c15213ab0",
+    "response_id": "chatcmpl-EtHqQCj17GCXo0SMMRSyAqaB7g0d2",
+    "usage": {
+      "completion_tokens": 925,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 778,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 8631,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 7528,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 9556
+    }
+  },
+  "received_at": "2026-12-09T19:52:20+00:00",
+  "result": {
+    "findings": [
+      {
+        "location": "Paragraph beginning “Nadat Broer Denny hierdie grondslag gelê het”",
+        "severity": "minor",
+        "source_quote": "“I was working with God for His desire to seek a godly seed in me!”",
+        "suggested_fix": "“ek het saam met God gewerk aan sy begeerte om in my ’n godvrugtige nageslag te soek!”",
+        "translation_quote": "“ek werk saam met God aan sy begeerte om in my ’n godvrugtige nageslag te verwek!”"
+      }
+    ],
+    "findings_complete": true,
+    "passed": true,
+    "score": 98
+  }
+}

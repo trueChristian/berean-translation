@@ -1,0 +1,38 @@
+{
+  "provenance": {
+    "model": "gpt-6-luna",
+    "request_id": "5e69b6e8-703c-4a9c-b856-52c18df8a517",
+    "response_id": "chatcmpl-EtHq2ldTfIoxN97FPWX1yU12W7zZ3",
+    "usage": {
+      "completion_tokens": 678,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 512,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 4133,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 3030,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 4811
+    }
+  },
+  "received_at": "2026-12-09T19:52:25+00:00",
+  "result": {
+    "findings": [
+      {
+        "location": "HTML, επιστολή από την Αγγλία",
+        "severity": "major",
+        "source_quote": "“I wear hanging veils and cape dresses and jumpers.”",
+        "suggested_fix": "Αντικαταστήστε το «πουλόβερ» με απόδοση που δηλώνει το φόρεμα τύπου jumper, π.χ. «φορέματα τύπου jumper», ώστε να διατηρηθεί το είδος του ρούχου που αναφέρει η επιστολογράφος.",
+        "translation_quote": "«Φοράω μακριά πέπλα και φορέματα με κάπα, καθώς και πουλόβερ.»"
+      }
+    ],
+    "findings_complete": true,
+    "passed": false,
+    "score": 94
+  }
+}

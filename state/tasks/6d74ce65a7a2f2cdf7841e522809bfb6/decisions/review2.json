@@ -1,0 +1,14 @@
+{
+  "findings": [
+    {
+      "location": "HTML, paragraph beginning “Tutto questo sfocia…”",
+      "severity": "minor",
+      "source_quote": "“where the grill is scorching and the deep fry grease super hot”",
+      "suggested_fix": "“dove la griglia è rovente e l’olio per friggere è caldissimo”",
+      "translation_quote": "“dietro il quale la griglia è rovente e l’olio per friggere è caldissimo”"
+    }
+  ],
+  "outcome": "quality_pass",
+  "reason": null,
+  "stage": "review2"
+}

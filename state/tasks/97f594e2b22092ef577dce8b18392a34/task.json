@@ -5,7 +5,6 @@
   "autonomous_recovery": false,
   "base_html_sha256": null,
   "base_metadata_sha256": null,
-  "batch": "836bfe198e5b45018ef1d460a2bdfbad",
   "campaign": "auto-6b746399947b0029d1cb60e16e7f970748d57c54131a2f28a8fe95625b5c9979",
   "created_at": "2026-12-04T10:43:46+00:00",
   "events": [
@@ -68,25 +67,31 @@
         },
         "total_tokens": 2718
       }
+    },
+    {
+      "model": "gpt-6-luna",
+      "stage": "review2",
+      "usage": {
+        "completion_tokens": 544,
+        "completion_tokens_details": {
+          "accepted_prediction_tokens": 0,
+          "audio_tokens": 0,
+          "reasoning_tokens": 512,
+          "rejected_prediction_tokens": 0
+        },
+        "prompt_tokens": 2186,
+        "prompt_tokens_details": {
+          "audio_tokens": 0,
+          "cache_write_tokens": 1083,
+          "cached_tokens": 1100
+        },
+        "total_tokens": 2730
+      }
     }
   ],
   "failure_kind": "structured_response",
-  "findings": [
-    {
-      "location": "HTML, second poem, final line",
-      "severity": "major",
-      "source_quote": "And I’ll see Thee in Thy pow’r!",
-      "suggested_fix": "И увижу Тебя в могуществе Твоём!",
-      "translation_quote": "И увижу Тебя в славе Твоей!"
-    },
-    {
-      "location": "HTML, first poem, third line",
-      "severity": "minor",
-      "source_quote": "You deserve my best, yea, utmost,",
-      "suggested_fix": "Ты достоин всего лучшего, самого дорогого,",
-      "translation_quote": "Ты достоин лучшего, всего —"
-    }
-  ],
+  "findings": [],
+  "finished_at": "2026-12-09T19:52:34+00:00",
   "id": "97f594e2b22092ef577dce8b18392a34",
   "issue_id": "788c32b7-cf6d-5b87-a325-a8acfd2f6fc5",
   "language": "rus",
@@ -175,7 +180,7 @@
     }
   },
   "protected": false,
-  "quality_score": 93,
+  "quality_score": 98,
   "rejection_reason": "Audit the full candidate against the authoritative English and substantiate each finding",
   "review_attempts": 2,
   "review_model": "gpt-6-luna",
@@ -195,7 +200,7 @@
     "total_reserved_usd": 0.086044,
     "version": 1
   },
-  "status": "in_batch",
+  "status": "complete",
   "translation_attempts": 2,
   "translation_key": "a3b1ef8b8d600ad7a77b37939c7bde6c6d9e746223e2d5de52e773343f730314",
   "translation_model_actual": "gpt-6-luna"

@@ -5,7 +5,6 @@
   "autonomous_recovery": false,
   "base_html_sha256": null,
   "base_metadata_sha256": null,
-  "batch": "836bfe198e5b45018ef1d460a2bdfbad",
   "campaign": "auto-6b746399947b0029d1cb60e16e7f970748d57c54131a2f28a8fe95625b5c9979",
   "created_at": "2026-12-04T10:43:47+00:00",
   "events": [
@@ -68,18 +67,31 @@
         },
         "total_tokens": 4544
       }
+    },
+    {
+      "model": "gpt-6-luna",
+      "stage": "review2",
+      "usage": {
+        "completion_tokens": 628,
+        "completion_tokens_details": {
+          "accepted_prediction_tokens": 0,
+          "audio_tokens": 0,
+          "reasoning_tokens": 590,
+          "rejected_prediction_tokens": 0
+        },
+        "prompt_tokens": 3395,
+        "prompt_tokens_details": {
+          "audio_tokens": 0,
+          "cache_write_tokens": 2292,
+          "cached_tokens": 1100
+        },
+        "total_tokens": 4023
+      }
     }
   ],
   "failure_kind": "structured_response",
-  "findings": [
-    {
-      "location": "HTML, lyric stanza beginning «¿Sigues permaneciendo…?»",
-      "severity": "major",
-      "source_quote": "“Teach us singing, teach us praying, / with Thy Spirit fill, control.”",
-      "suggested_fix": "«Enséñanos a cantar, enséñanos a orar; / llénanos y gobiérnanos con tu Espíritu»",
-      "translation_quote": "«Enséñanos a cantar, enséñanos a orar; / llénanos y guíanos con tu Espíritu»"
-    }
-  ],
+  "findings": [],
+  "finished_at": "2026-12-09T19:52:41+00:00",
   "id": "d7167ee69fc5fea8c87babed1798792c",
   "issue_id": "7e269c60-16a4-417b-8702-44b7166801f8",
   "language": "spa",
@@ -168,7 +180,7 @@
     }
   },
   "protected": false,
-  "quality_score": 92,
+  "quality_score": 98,
   "rejection_reason": "Audit the full candidate against the authoritative English and substantiate each finding",
   "review_attempts": 2,
   "review_model": "gpt-6-luna",
@@ -188,7 +200,7 @@
     "total_reserved_usd": 0.086745,
     "version": 1
   },
-  "status": "in_batch",
+  "status": "complete",
   "translation_attempts": 2,
   "translation_key": "dcfefae303ef6581e6548c833dc89099f8a21d85b731c0cc224956ad3e609f74",
   "translation_model_actual": "gpt-6-luna"

@@ -5,7 +5,6 @@
   "autonomous_recovery": false,
   "base_html_sha256": null,
   "base_metadata_sha256": null,
-  "batch": "836bfe198e5b45018ef1d460a2bdfbad",
   "campaign": "auto-6b746399947b0029d1cb60e16e7f970748d57c54131a2f28a8fe95625b5c9979",
   "created_at": "2026-12-04T10:43:48+00:00",
   "events": [
@@ -68,39 +67,31 @@
         },
         "total_tokens": 16285
       }
+    },
+    {
+      "model": "gpt-6-luna",
+      "stage": "review2",
+      "usage": {
+        "completion_tokens": 544,
+        "completion_tokens_details": {
+          "accepted_prediction_tokens": 0,
+          "audio_tokens": 0,
+          "reasoning_tokens": 512,
+          "rejected_prediction_tokens": 0
+        },
+        "prompt_tokens": 10865,
+        "prompt_tokens_details": {
+          "audio_tokens": 0,
+          "cache_write_tokens": 9762,
+          "cached_tokens": 1100
+        },
+        "total_tokens": 11409
+      }
     }
   ],
   "failure_kind": "structured_response",
-  "findings": [
-    {
-      "location": "Первый абзац статьи",
-      "severity": "major",
-      "source_quote": "They are exhortations concerning his perspective of the growing superficiality of church life and revival meetings around the year 1870.",
-      "suggested_fix": "Это увещевания о его взглядах на растущую поверхностность церковной жизни и собраний пробуждения около 1870 года.",
-      "translation_quote": "Это наставления, в которых он высказывает свою точку зрения о растущей поверхностности церковной жизни и евангелизационных собраний около 1870 года."
-    },
-    {
-      "location": "Раздел «Нет пищи», первый абзац",
-      "severity": "major",
-      "source_quote": "they may encompass sea and laud to make proselytes",
-      "suggested_fix": "они могут обойти моря и земли, чтобы обращать людей в свою веру",
-      "translation_quote": "они могут обойти моря и земли, чтобы обращать людей в свою веру"
-    },
-    {
-      "location": "Раздел «Церковная жизнь без пробуждения», абзац о пробуждениях 1820–1840 годов",
-      "severity": "major",
-      "source_quote": "the great truths and principles that are the sheet-anchor of every Government of opinion under heaven",
-      "suggested_fix": "великие истины и принципы, которые служат надёжной опорой каждого правительства, основанного на общественном мнении, под небесами",
-      "translation_quote": "великие истины и принципы, которые служат краеугольным камнем каждого основанного на общественном мнении правительства под небесами"
-    },
-    {
-      "location": "Раздел «Церковная жизнь без пробуждения», абзац о папстве и пьюзианстве",
-      "severity": "major",
-      "source_quote": "the running to and fro of lecturers on every subject",
-      "suggested_fix": "разъезды лекторов, выступающих на самые разные темы",
-      "translation_quote": "бесконечные разъезды лекторов, читающих лекции обо всём на свете"
-    }
-  ],
+  "findings": [],
+  "finished_at": "2026-12-09T19:52:15+00:00",
   "id": "03933da233b4a9fd72d820be12ffafed",
   "issue_id": "7e2fda69-4f9b-450f-815c-39c3200bb634",
   "language": "rus",
@@ -189,7 +180,7 @@
     }
   },
   "protected": false,
-  "quality_score": 91,
+  "quality_score": 98,
   "rejection_reason": "Audit the full candidate against the authoritative English and substantiate each finding",
   "review_attempts": 2,
   "review_model": "gpt-6-luna",
@@ -209,7 +200,7 @@
     "total_reserved_usd": 0.091905,
     "version": 1
   },
-  "status": "in_batch",
+  "status": "complete",
   "translation_attempts": 2,
   "translation_key": "7df891d368d0227b4ea002cc386eb9e213b28e4da490ba27e68260d5398b2b9e",
   "translation_model_actual": "gpt-6-luna"

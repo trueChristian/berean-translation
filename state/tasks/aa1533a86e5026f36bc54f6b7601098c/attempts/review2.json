@@ -1,0 +1,32 @@
+{
+  "received_at": "2026-12-09T19:52:36+00:00",
+  "response": {
+    "content": "{\"findings\":[{\"location\":\"Paragraph beginning «في عصر الكنيسة»\",\"severity\":\"major\",\"source_quote\":\"the church took up the sword, infant baptism, penance, mass, indulgences\",\"suggested_fix\":\"Replace «التوبة» with «سرّ التوبة» to preserve the reference to the Catholic practice of penance in this list.\",\"translation_quote\":\"تبنّت الكنيسة السيف، ومعمودية الأطفال، والتوبة، والقداس، وصكوك الغفران\"}],\"findings_complete\":true,\"passed\":false,\"score\":94}",
+    "content_bytes": 543,
+    "content_evidence_truncated": false,
+    "content_sha256": "b7e56dea3c42c2d4c6cf7273e656ca975654649d063de7dd8aa3b897c1fe3d81",
+    "finish_reason": "stop",
+    "model": "gpt-6-luna",
+    "outcome": "structured_response",
+    "provider_failure": null,
+    "usage": {
+      "completion_tokens": 824,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 687,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 6975,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 5872,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 7799
+    }
+  },
+  "review_attempts": 2,
+  "stage": "review2",
+  "translation_attempts": 2
+}

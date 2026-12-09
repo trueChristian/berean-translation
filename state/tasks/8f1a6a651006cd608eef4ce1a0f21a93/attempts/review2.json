@@ -1,0 +1,32 @@
+{
+  "received_at": "2026-12-09T19:52:33+00:00",
+  "response": {
+    "content": "{\"findings\":[{\"location\":\"Article, paragraph beginning “When we learn to walk…”\",\"severity\":\"major\",\"source_quote\":\"Our wise heavenly Father desires to turn…\",\"suggested_fix\":\"Onze wijze hemelse Vader wil stress omzetten …\",\"translation_quote\":\"Onze wijze hemelse Vader wil … omzetten.\"},{\"location\":\"Article, heading “Stress into Stability”\",\"severity\":\"minor\",\"source_quote\":\"…Stress into Stability\",\"suggested_fix\":\"…Stress in stabiliteit\",\"translation_quote\":\"…Stress in standvastigheid\"},{\"location\":\"Article, paragraph beginning “Martha was no stranger…”\",\"severity\":\"minor\",\"source_quote\":\"Add to that a touch of ill health\",\"suggested_fix\":\"Voeg daar een vleugje ongesteldheid aan toe\",\"translation_quote\":\"Voeg daar een beetje malaise ... aan toe\"},{\"location\":\"Article, paragraph beginning “There is a Divine rhythm…”\",\"severity\":\"minor\",\"source_quote\":\"The greatest musical compositions consist of a crescendo and decrescendo.\",\"suggested_fix\":\"De mooiste muziekstukken bestaan uit een crescendo en een diminuendo.\",\"translation_quote\":\"De mooiste muziekstukken bestaan uit een crescendo en een decrescendo.\"}],\"findings_complete\":true,\"passed\":false,\"score\":93}",
+    "content_bytes": 1207,
+    "content_evidence_truncated": false,
+    "content_sha256": "48a5e2204663d41304f2541d48aff77d44836919e10c9f82614c5bbae2c04e4e",
+    "finish_reason": "stop",
+    "model": "gpt-6-luna",
+    "outcome": "structured_response",
+    "provider_failure": null,
+    "usage": {
+      "completion_tokens": 259,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 0,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 9247,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 8144,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 9506
+    }
+  },
+  "review_attempts": 2,
+  "stage": "review2",
+  "translation_attempts": 2
+}

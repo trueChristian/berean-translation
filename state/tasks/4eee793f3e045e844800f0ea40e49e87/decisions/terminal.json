@@ -1,0 +1,21 @@
+{
+  "findings": [
+    {
+      "location": "본문, 대적과 투구에 관한 문단",
+      "severity": "major",
+      "source_quote": "Our enemy offers cover behind the wall of insecurity and comparison. He provides a faultless, impenetrable helmet for those times we lift our head above the wall to take a quick peek at our sisters.",
+      "suggested_fix": "우리의 대적은 불안과 비교의 벽 뒤에 숨을 곳을 마련해 준다. 우리가 벽 너머로 머리를 내밀어 자매들을 얼른 훔쳐볼 때면, 흠 없고 뚫리지 않는 투구를 씌워 준다.",
+      "translation_quote": "우리의 대적은 불안과 비교의 벽 뒤에 숨을 곳을 마련해 준다. 우리가 벽 너머로 머리를 내밀어 자매들을 얼른 훔쳐볼 때면, 흠 없고 뚫리지 않는 투구를 씌워 준다. 그가 즐겨 내미는 방패 두 개에는 “두려움”과 “그들은 이해하지 못할 거야”라고 적혀 있다. 우리는 다른 사람들에게 복을 끼치고 또 복을 받는 행복한 자매들을 부러운 눈으로 바라본다. 그들은 우리가 겪은 것 같은 상처를 한 번도 받은 적이 없을 것이다."
+    },
+    {
+      "location": "본문, 지역 자매와 나누는 걱정에 관한 문단",
+      "severity": "major",
+      "source_quote": "Concerns shared by local sisters should hold more weight than condolences from sisters afar.",
+      "suggested_fix": "지역 자매들이 나누는 걱정은 멀리 있는 자매들의 위로보다 더 큰 비중을 두어야 한다.",
+      "translation_quote": "지역 자매들이 나누는 걱정은 멀리 있는 자매들의 위로보다 더 큰 비중을 두어야 한다."
+    }
+  ],
+  "outcome": "not_ready",
+  "reason": "Final review failed; a recovery continuation must pass admission",
+  "stage": "terminal"
+}

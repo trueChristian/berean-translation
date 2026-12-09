@@ -1,0 +1,32 @@
+{
+  "received_at": "2026-12-09T19:52:31+00:00",
+  "response": {
+    "content": "{\"findings\":[{\"location\":\"注释段\",\"severity\":\"minor\",\"source_quote\":\"“the judge or bailiff”\",\"suggested_fix\":\"改为“法官或执达吏”，保留原文的选择关系。\",\"translation_quote\":\"“法官，也就是执达吏”\"},{\"location\":\"末段\",\"severity\":\"minor\",\"source_quote\":\"“this copy was found to agree [with the original]”\",\"suggested_fix\":\"改为“经核对，此抄本与原件相符[与原件]。”\",\"translation_quote\":\"“经核对，此抄本与原件相符[与原件]。”\"}],\"findings_complete\":true,\"passed\":true,\"score\":97}",
+    "content_bytes": 563,
+    "content_evidence_truncated": false,
+    "content_sha256": "584000e62f38887fe5d082aaa1914a61f4824e4fe6f6d83080d7a79c42eea0cc",
+    "finish_reason": "stop",
+    "model": "gpt-6-luna",
+    "outcome": "structured_response",
+    "provider_failure": null,
+    "usage": {
+      "completion_tokens": 609,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 442,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 3846,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 2743,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 4455
+    }
+  },
+  "review_attempts": 2,
+  "stage": "review2",
+  "translation_attempts": 2
+}

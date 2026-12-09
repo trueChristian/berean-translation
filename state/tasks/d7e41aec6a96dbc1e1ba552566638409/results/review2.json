@@ -1,0 +1,38 @@
+{
+  "provenance": {
+    "model": "gpt-6-luna",
+    "request_id": "478b28f4-8787-4087-b4d9-8ca634285663",
+    "response_id": "chatcmpl-EtHpbdKb8CiOdz8wU8ukGXlPYLzCp",
+    "usage": {
+      "completion_tokens": 72,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 0,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 3486,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 2383,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 3558
+    }
+  },
+  "received_at": "2026-12-09T19:52:41+00:00",
+  "result": {
+    "findings": [
+      {
+        "location": "Sista stycket",
+        "severity": "major",
+        "source_quote": "I jabbed the starter button",
+        "suggested_fix": "Jag tryckte snabbt på startknappen",
+        "translation_quote": "Jag tryckte till startknappen"
+      }
+    ],
+    "findings_complete": true,
+    "passed": true,
+    "score": 97
+  }
+}

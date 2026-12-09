@@ -1,0 +1,38 @@
+{
+  "provenance": {
+    "model": "gpt-6-luna",
+    "request_id": "8e867d2e-1a33-4cf5-b326-aea649034de9",
+    "response_id": "chatcmpl-EtHpyLUwO7byJXSd5xj5ZybWHPDMZ",
+    "usage": {
+      "completion_tokens": 601,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 512,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 2208,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 1105,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 2809
+    }
+  },
+  "received_at": "2026-12-09T19:52:27+00:00",
+  "result": {
+    "findings": [
+      {
+        "location": "HTML, stanza 3, line 2",
+        "severity": "minor",
+        "source_quote": "All these blessings freely mine;",
+        "suggested_fix": "Baraka hizi zote nilizopewa kwa ukarimu;",
+        "translation_quote": "Baraka hizi zote nilizo nazo bure;"
+      }
+    ],
+    "findings_complete": true,
+    "passed": true,
+    "score": 97
+  }
+}

@@ -5,7 +5,6 @@
   "autonomous_recovery": false,
   "base_html_sha256": null,
   "base_metadata_sha256": null,
-  "batch": "836bfe198e5b45018ef1d460a2bdfbad",
   "campaign": "auto-6b746399947b0029d1cb60e16e7f970748d57c54131a2f28a8fe95625b5c9979",
   "created_at": "2026-12-04T10:43:47+00:00",
   "events": [
@@ -68,32 +67,40 @@
         },
         "total_tokens": 17276
       }
+    },
+    {
+      "model": "gpt-6-luna",
+      "stage": "review2",
+      "usage": {
+        "completion_tokens": 587,
+        "completion_tokens_details": {
+          "accepted_prediction_tokens": 0,
+          "audio_tokens": 0,
+          "reasoning_tokens": 512,
+          "rejected_prediction_tokens": 0
+        },
+        "prompt_tokens": 11543,
+        "prompt_tokens_details": {
+          "audio_tokens": 0,
+          "cache_write_tokens": 10440,
+          "cached_tokens": 1100
+        },
+        "total_tokens": 12130
+      }
     }
   ],
-  "failure_kind": "structured_response",
+  "failure": "Final review failed; a recovery continuation must pass admission",
+  "failure_kind": "quality_rejection",
   "findings": [
     {
-      "location": "Paragraph beginning “It is impossible to tell whose eyes…”",
+      "location": "الفقرة الأولى",
       "severity": "major",
-      "source_quote": "“those who are bought slaves of Christ”",
-      "suggested_fix": "Replace «بمن اشتروا عبيداً للمسيح» with «بالذين اشتراهم المسيح ليكونوا عبيداً له» or equivalent wording that says they were bought as Christ’s slaves.",
-      "translation_quote": "«بمن اشتروا عبيداً للمسيح»"
-    },
-    {
-      "location": "Paragraph beginning “Oh, to live in the power…”",
-      "severity": "major",
-      "source_quote": "“piercing to the dividing of the joints and marrow, of soul and spirit.”",
-      "suggested_fix": "Translate the image as piercing to the division of soul and spirit, and of joints and marrow; for example: «نافذة إلى مفصل النفس والروح، وإلى مفاصل العظام ومخاخها».",
-      "translation_quote": "«تنفذ إلى مفصل النفس والروح، والمفاصل والمخاخ»"
-    },
-    {
-      "location": "Final paragraph, quotation from 1 Kings 17:24",
-      "severity": "major",
-      "source_quote": "“Now by this I know that thou art a man of God, and that the word of the LORD in thy mouth is truth”",
-      "suggested_fix": "Restore the omitted first clause: «الآن بهذا علمت أنك رجل الله، وأن كلام الرب في فمك حق».",
-      "translation_quote": "«الآن علمت أن كلام الرب في فمك حق»"
+      "source_quote": "in the solitudes of Cherith",
+      "suggested_fix": "في عزلة كريث",
+      "translation_quote": "في عزلة كريت"
     }
   ],
+  "finished_at": "2026-12-09T19:52:22+00:00",
   "id": "322f7fbac73126d0ca517c83db37422b",
   "issue_id": "7e269c60-16a4-417b-8702-44b7166801f8",
   "language": "ara",
@@ -182,7 +189,7 @@
     }
   },
   "protected": false,
-  "quality_score": 88,
+  "quality_score": 93,
   "rejection_reason": "Audit the full candidate against the authoritative English and substantiate each finding",
   "review_attempts": 2,
   "review_model": "gpt-6-luna",
@@ -202,7 +209,7 @@
     "total_reserved_usd": 0.092078,
     "version": 1
   },
-  "status": "in_batch",
+  "status": "not_ready",
   "translation_attempts": 2,
   "translation_key": "7c71282a5ce2b9af13f27af8159e56f3c34d01201d3f82b1957c932f3820f4b4",
   "translation_model_actual": "gpt-6-luna"

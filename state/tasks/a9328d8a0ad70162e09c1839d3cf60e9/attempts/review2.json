@@ -1,0 +1,32 @@
+{
+  "received_at": "2026-12-09T19:52:36+00:00",
+  "response": {
+    "content": "{\"findings\":[{\"location\":\"Luke 9:26 quotation\",\"severity\":\"major\",\"source_quote\":\"“For whosoever shall be ashamed of me and of my words, of him shall the Son of man be ashamed, when he shall come in his own glory, and in his Father’s, and of the holy angels.”\",\"suggested_fix\":\"«For den som skammer seg over meg og mine ord, skal Menneskesønnen skamme seg over ham når han kommer i sin herlighet og i Faderens og de hellige englers herlighet.»\",\"translation_quote\":\"«For den som skammer seg over meg og mine ord, skal Menneskesønnen skamme seg over når han kommer i sin herlighet og i Faderens og de hellige englers herlighet.»\"},{\"location\":\"Closing SEMINAR poem, E line\",\"severity\":\"minor\",\"source_quote\":\"Encouraging\",\"suggested_fix\":\"<strong>E</strong>n oppmuntring\",\"translation_quote\":\"<strong>E</strong>Oppmuntring\"},{\"location\":\"Closing SEMINAR poem, A line\",\"severity\":\"minor\",\"source_quote\":\"Arrangements\",\"suggested_fix\":\"<strong>A</strong>rrangementer\",\"translation_quote\":\"<strong>A</strong>Ordninger\"}],\"findings_complete\":true,\"passed\":false,\"score\":92}",
+    "content_bytes": 1082,
+    "content_evidence_truncated": false,
+    "content_sha256": "972093f78a3829902fe21e03472b87c19535b75b7b8181eb85a683ca519af782",
+    "finish_reason": "stop",
+    "model": "gpt-6-luna",
+    "outcome": "structured_response",
+    "provider_failure": null,
+    "usage": {
+      "completion_tokens": 803,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 512,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 9297,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 8194,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 10100
+    }
+  },
+  "review_attempts": 2,
+  "stage": "review2",
+  "translation_attempts": 2
+}

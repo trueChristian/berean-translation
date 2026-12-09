@@ -1,0 +1,32 @@
+{
+  "received_at": "2026-12-09T19:52:43+00:00",
+  "response": {
+    "content": "{\"findings\":[{\"location\":\"HTML, paragraph 3 (date) and paragraph 6 (date)\",\"severity\":\"minor\",\"source_quote\":\"“on February 18th, 1996” and “on August 31st, 2002”\",\"suggested_fix\":\"Render the Swedish dates without English-style ordinal suffixes: “den 18 februari 1996” and “den 31 augusti 2002” (remove the corresponding <sup> elements).\",\"translation_quote\":\"“den 18<sup>e</sup> februari 1996” and “den 31<sup>a</sup> augusti 2002”\"}],\"findings_complete\":true,\"passed\":true,\"score\":98}",
+    "content_bytes": 509,
+    "content_evidence_truncated": false,
+    "content_sha256": "d2368eceaff93625039a7360aefb62069c187dba846d03289d04a1d8ca81cd86",
+    "finish_reason": "stop",
+    "model": "gpt-6-luna",
+    "outcome": "structured_response",
+    "provider_failure": null,
+    "usage": {
+      "completion_tokens": 594,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 430,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 5054,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 3951,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 5648
+    }
+  },
+  "review_attempts": 2,
+  "stage": "review2",
+  "translation_attempts": 2
+}

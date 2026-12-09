@@ -5,7 +5,6 @@
   "autonomous_recovery": false,
   "base_html_sha256": null,
   "base_metadata_sha256": null,
-  "batch": "836bfe198e5b45018ef1d460a2bdfbad",
   "campaign": "auto-6b746399947b0029d1cb60e16e7f970748d57c54131a2f28a8fe95625b5c9979",
   "created_at": "2026-12-04T10:43:46+00:00",
   "events": [
@@ -68,25 +67,39 @@
         },
         "total_tokens": 10894
       }
+    },
+    {
+      "model": "gpt-6-luna",
+      "stage": "review2",
+      "usage": {
+        "completion_tokens": 1055,
+        "completion_tokens_details": {
+          "accepted_prediction_tokens": 0,
+          "audio_tokens": 0,
+          "reasoning_tokens": 902,
+          "rejected_prediction_tokens": 0
+        },
+        "prompt_tokens": 7450,
+        "prompt_tokens_details": {
+          "audio_tokens": 0,
+          "cache_write_tokens": 6347,
+          "cached_tokens": 1100
+        },
+        "total_tokens": 8505
+      }
     }
   ],
   "failure_kind": "structured_response",
   "findings": [
     {
-      "location": "Абзац, начинающийся «Мнение местных сестер…»",
-      "severity": "major",
-      "source_quote": "“Concerns shared by local sisters should hold more weight than condolences from sisters afar.”",
-      "suggested_fix": "«Опасения, которыми делятся местные сестры, должны иметь больший вес, чем слова сочувствия от сестер издалека».",
-      "translation_quote": "«Мнение местных сестер, которые делятся своими опасениями, должно иметь больший вес, чем сочувственные слова сестер издалека»."
-    },
-    {
-      "location": "Абзац, начинающийся «И все же у каждой из нас есть трудности…»",
+      "location": "Первый абзац после первой горизонтальной черты",
       "severity": "minor",
-      "source_quote": "“share something you remember from when you were her age”",
-      "suggested_fix": "«расскажите о чем-нибудь, что помните из того времени, когда сами были в ее возрасте»",
-      "translation_quote": "«расскажите о чем-нибудь, что помните из своего возраста»"
+      "source_quote": "newly-married Fonda, whom she had expected to help with the work",
+      "suggested_fix": "А Фонда, недавно вышедшая замуж и от которой Эдна ожидала помощи по хозяйству, теперь проводила большую часть дня в своей комнате.",
+      "translation_quote": "А Фонда, недавно вышедшая замуж и, как Эдна рассчитывала, готовая помогать по хозяйству, теперь проводила большую часть дня в своей комнате."
     }
   ],
+  "finished_at": "2026-12-09T19:52:32+00:00",
   "id": "7eb7af21e3ffb340ddfe57820b4c7426",
   "issue_id": "788c32b7-cf6d-5b87-a325-a8acfd2f6fc5",
   "language": "rus",
@@ -175,7 +188,7 @@
     }
   },
   "protected": false,
-  "quality_score": 92,
+  "quality_score": 99,
   "rejection_reason": "Audit the full candidate against the authoritative English and substantiate each finding",
   "review_attempts": 2,
   "review_model": "gpt-6-luna",
@@ -195,7 +208,7 @@
     "total_reserved_usd": 0.089108,
     "version": 1
   },
-  "status": "in_batch",
+  "status": "complete",
   "translation_attempts": 2,
   "translation_key": "e1f46ad3568410bb97841912d69bc807e46fbe9e4f23050a22cf84961269bb71",
   "translation_model_actual": "gpt-6-luna"

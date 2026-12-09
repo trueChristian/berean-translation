@@ -1,0 +1,45 @@
+{
+  "provenance": {
+    "model": "gpt-6-luna",
+    "request_id": "fc6e4883-5275-443e-8370-73f2d999bba3",
+    "response_id": "chatcmpl-EtHqrXHfFR858fEIzUreEIS0YBZfQ",
+    "usage": {
+      "completion_tokens": 915,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 744,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 7499,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 6396,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 8414
+    }
+  },
+  "received_at": "2026-12-09T19:52:29+00:00",
+  "result": {
+    "findings": [
+      {
+        "location": "Image alt text",
+        "severity": "minor",
+        "source_quote": "Two heart-shaped soaps among purple flowers",
+        "suggested_fix": "قطعتا صابون على شكل قلب بين أزهار بنفسجية",
+        "translation_quote": "صابابون على شكل قلب بين أزهار بنفسجية"
+      },
+      {
+        "location": "Paragraph beginning “Sharing with Alice is not always wrong”",
+        "severity": "minor",
+        "source_quote": "nor what a wretch I was in the situation I’m reporting to her",
+        "suggested_fix": "ولا كم كنتُ سيئةً في الموقف الذي أرويه لها",
+        "translation_quote": "ولا كم كنت بائسة في الموقف الذي أرويه لها"
+      }
+    ],
+    "findings_complete": true,
+    "passed": true,
+    "score": 98
+  }
+}

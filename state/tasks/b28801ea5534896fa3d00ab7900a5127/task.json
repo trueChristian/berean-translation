@@ -5,7 +5,6 @@
   "autonomous_recovery": false,
   "base_html_sha256": null,
   "base_metadata_sha256": null,
-  "batch": "836bfe198e5b45018ef1d460a2bdfbad",
   "campaign": "auto-6b746399947b0029d1cb60e16e7f970748d57c54131a2f28a8fe95625b5c9979",
   "created_at": "2026-12-04T10:43:48+00:00",
   "events": [
@@ -68,32 +67,40 @@
         },
         "total_tokens": 4243
       }
+    },
+    {
+      "model": "gpt-6-luna",
+      "stage": "review2",
+      "usage": {
+        "completion_tokens": 652,
+        "completion_tokens_details": {
+          "accepted_prediction_tokens": 0,
+          "audio_tokens": 0,
+          "reasoning_tokens": 511,
+          "rejected_prediction_tokens": 0
+        },
+        "prompt_tokens": 3041,
+        "prompt_tokens_details": {
+          "audio_tokens": 0,
+          "cache_write_tokens": 1938,
+          "cached_tokens": 1100
+        },
+        "total_tokens": 3693
+      }
     }
   ],
-  "failure_kind": "structured_response",
+  "failure": "Final review failed; a recovery continuation must pass admission",
+  "failure_kind": "quality_rejection",
   "findings": [
     {
-      "location": "Första stycket",
+      "location": "HTML, final reader letter, second sentence",
       "severity": "major",
-      "source_quote": "“a free flow of edification, inspiration and burden from us to you, and you to us”",
-      "suggested_fix": "Ändra till exempelvis: ”Vi vill främja ett fritt flöde av uppbyggelse, inspiration och bördor från oss till er och från er till oss.”",
-      "translation_quote": "“ett fritt flöde av uppbyggelse, inspiration och bördor mellan oss och er, och mellan er och oss”"
-    },
-    {
-      "location": "Kundbrevet från England",
-      "severity": "minor",
-      "source_quote": "“I have no one to fellowship with.”",
-      "suggested_fix": "Överväg ”men jag har ingen att ha kristen gemenskap med” för att tydligare uttrycka gemenskap i tron.",
-      "translation_quote": "“men jag har ingen att umgås med i tron”"
-    },
-    {
-      "location": "Kundbrevet från Florida",
-      "severity": "minor",
-      "source_quote": "“Oh yes Lord, do it again as you have done in times past.”",
-      "suggested_fix": "Överväg ”Åh ja, Herre, gör det igen, som du har gjort förr” för att återge tilltalet och utropet tydligare.",
-      "translation_quote": "“Ja, Herre, gör det igen, som du har gjort förr.”"
+      "source_quote": "“I have to be careful of selfishness creeping in when opportunities arise to share mine with others.”",
+      "suggested_fix": "Replace “dela med mig av den” with “dela med mig av min egen vishet” to preserve that the writer is referring to his or her own wisdom.",
+      "translation_quote": "“jag måste akta mig för att bli självisk när tillfällen ges att dela med mig av den till andra.”"
     }
   ],
+  "finished_at": "2026-12-09T19:52:37+00:00",
   "id": "b28801ea5534896fa3d00ab7900a5127",
   "issue_id": "7e2fda69-4f9b-450f-815c-39c3200bb634",
   "language": "swe",
@@ -182,7 +189,7 @@
     }
   },
   "protected": false,
-  "quality_score": 92,
+  "quality_score": 94,
   "rejection_reason": "Audit the full candidate against the authoritative English and substantiate each finding",
   "review_attempts": 2,
   "review_model": "gpt-6-luna",
@@ -202,7 +209,7 @@
     "total_reserved_usd": 0.086555,
     "version": 1
   },
-  "status": "in_batch",
+  "status": "not_ready",
   "translation_attempts": 2,
   "translation_key": "89a24ced2ba2122e1a6e2052df01752ecb3abe3d0463c92603e0d3f1046bfc3c",
   "translation_model_actual": "gpt-6-luna"

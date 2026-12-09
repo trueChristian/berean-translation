@@ -1,0 +1,32 @@
+{
+  "received_at": "2026-12-09T19:52:35+00:00",
+  "response": {
+    "content": "{\"findings\":[{\"location\":\"Opening epigraph, Scripture reference\",\"severity\":\"major\",\"source_quote\":\"“Little children, keep yourselves from idols. Amen.” (John 5:21)\",\"suggested_fix\":\"چونکہ یہ آیت 1 John 5:21 ہے، حوالہ یوں درست کریں: (۱ یوحنا 5:21)\",\"translation_quote\":\"اے چھوٹے بچو، اپنے آپ کو بُتوں سے بچائے رکھو۔ آمین۔ (یوحنا 5:21)\"}],\"findings_complete\":true,\"passed\":false,\"score\":94}",
+    "content_bytes": 474,
+    "content_evidence_truncated": false,
+    "content_sha256": "5e2939672817b587d8e822b5a532ab983a21ce2d7dd49d6dd8ea848f2a5fa121",
+    "finish_reason": "stop",
+    "model": "gpt-6-luna",
+    "outcome": "structured_response",
+    "provider_failure": null,
+    "usage": {
+      "completion_tokens": 861,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 714,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 10074,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 8971,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 10935
+    }
+  },
+  "review_attempts": 2,
+  "stage": "review2",
+  "translation_attempts": 2
+}

@@ -5,7 +5,6 @@
   "autonomous_recovery": false,
   "base_html_sha256": null,
   "base_metadata_sha256": null,
-  "batch": "836bfe198e5b45018ef1d460a2bdfbad",
   "campaign": "auto-6b746399947b0029d1cb60e16e7f970748d57c54131a2f28a8fe95625b5c9979",
   "created_at": "2026-12-04T10:43:46+00:00",
   "events": [
@@ -68,25 +67,39 @@
         },
         "total_tokens": 12261
       }
+    },
+    {
+      "model": "gpt-6-luna",
+      "stage": "review2",
+      "usage": {
+        "completion_tokens": 934,
+        "completion_tokens_details": {
+          "accepted_prediction_tokens": 0,
+          "audio_tokens": 0,
+          "reasoning_tokens": 824,
+          "rejected_prediction_tokens": 0
+        },
+        "prompt_tokens": 8053,
+        "prompt_tokens_details": {
+          "audio_tokens": 0,
+          "cache_write_tokens": 6950,
+          "cached_tokens": 1100
+        },
+        "total_tokens": 8987
+      }
     }
   ],
   "failure_kind": "structured_response",
   "findings": [
     {
-      "location": "HTML, paragraph beginning “তাই আমরা আরও জোরে ছুটে চলি”",
+      "location": "দ্বিতীয় উদ্ধৃতি, “your life is too sublime”",
       "severity": "minor",
-      "source_quote": "“After all, isn’t our weakness a lack of availing ourselves of God’s grace?”",
-      "suggested_fix": "“সর্বোপরি, ঈশ্বরের অনুগ্রহ কাজে না লাগানোর অভাবই কি আমাদের দুর্বলতা নয়?”",
-      "translation_quote": "“आखिर, ঈশ্বরের অনুগ্রহ কাজে না লাগানোর নামই কি আমাদের দুর্বলতা নয়?”"
-    },
-    {
-      "location": "HTML, paragraph beginning “প্রতিবেশী ‘সু’-এর কাছে মনের কথা বলা”",
-      "severity": "major",
-      "source_quote": "“The carnal response is to go by feelings and promise ourselves that, ‘I’m never telling anyone anything anymore!’”",
-      "suggested_fix": "“পাপপ্রবণ স্বভাবের প্রতিক্রিয়া হলো অনুভূতির বশে চলা এবং নিজেকে প্রতিশ্রুতি দেওয়া যে, ‘আমি আর কাউকে কোনো কথা বলব না!’”",
-      "translation_quote": "“স্বাভাবিক, ইন্দ্রিয়পরায়ণ প্রতিক্রিয়া হলো আবেগের বশে বলা, ‘আমি আর কাউকে কোনো কথা বলব না!’”"
+      "source_quote": "“the life you live is too sublime”",
+      "suggested_fix": "“আপনার জীবনযাপন খুবই উচ্চমার্গীয়।”",
+      "translation_quote": "“আপনার জীবনযাপন বড় বেশি মহিমান্বিত।”"
     }
   ],
+  "finished_at": "2026-12-09T19:52:23+00:00",
   "id": "3981f113ceb7fa84669a6e53a0bf958d",
   "issue_id": "788c32b7-cf6d-5b87-a325-a8acfd2f6fc5",
   "language": "ben",
@@ -175,7 +188,7 @@
     }
   },
   "protected": false,
-  "quality_score": 93,
+  "quality_score": 98,
   "rejection_reason": "Audit the full candidate against the authoritative English and substantiate each finding",
   "review_attempts": 2,
   "review_model": "gpt-6-luna",
@@ -195,7 +208,7 @@
     "total_reserved_usd": 0.089114,
     "version": 1
   },
-  "status": "in_batch",
+  "status": "complete",
   "translation_attempts": 2,
   "translation_key": "e1f46ad3568410bb97841912d69bc807e46fbe9e4f23050a22cf84961269bb71",
   "translation_model_actual": "gpt-6-luna"

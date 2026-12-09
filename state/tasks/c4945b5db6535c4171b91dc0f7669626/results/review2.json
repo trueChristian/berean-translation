@@ -1,0 +1,38 @@
+{
+  "provenance": {
+    "model": "gpt-6-luna",
+    "request_id": "0666cb82-6b45-9264-991e-e038c9c2f53b",
+    "response_id": "chatcmpl-EtHq1eOfWY7jah8HYsSZPvNcrO9Ip",
+    "usage": {
+      "completion_tokens": 789,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 677,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 4302,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 3199,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 5091
+    }
+  },
+  "received_at": "2026-12-09T19:52:39+00:00",
+  "result": {
+    "findings": [
+      {
+        "location": "Paragraph 6, Matthew 7:22 quotation",
+        "severity": "minor",
+        "source_quote": "“And in thy name done many wonderful works?”",
+        "suggested_fix": "’’اور تیرے نام سے بہت سے حیرت انگیز کام نہیں کیے؟‘‘",
+        "translation_quote": "’’اور تیرے نام سے بہت سے معجزے نہیں دکھائے؟‘‘"
+      }
+    ],
+    "findings_complete": true,
+    "passed": true,
+    "score": 98
+  }
+}

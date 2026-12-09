@@ -1,0 +1,32 @@
+{
+  "received_at": "2026-12-09T19:52:43+00:00",
+  "response": {
+    "content": "{\"findings\":[{\"location\":\"Third paragraph, description of Dirk at the stake\",\"severity\":\"minor\",\"source_quote\":\"as he stood at the stake\",\"suggested_fix\":\"Replace “খুঁটির সঙ্গে বাঁধা অবস্থায় দাঁড়িয়েছিলেন” with “খুঁটির কাছে দাঁড়িয়েছিলেন” to avoid adding that he was tied to the stake.\",\"translation_quote\":\"তিনি যখন খুঁটির সঙ্গে বাঁধা অবস্থায় দাঁড়িয়েছিলেন\"}],\"findings_complete\":true,\"passed\":true,\"score\":97}",
+    "content_bytes": 638,
+    "content_evidence_truncated": false,
+    "content_sha256": "9470909e32fc440263dcd17cc9d6126eb830b7e820fde2babad24abafc67a234",
+    "finish_reason": "stop",
+    "model": "gpt-6-luna",
+    "outcome": "structured_response",
+    "provider_failure": null,
+    "usage": {
+      "completion_tokens": 632,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 512,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 4185,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 3082,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 4817
+    }
+  },
+  "review_attempts": 2,
+  "stage": "review2",
+  "translation_attempts": 2
+}

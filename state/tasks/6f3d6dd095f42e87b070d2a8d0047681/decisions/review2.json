@@ -1,0 +1,14 @@
+{
+  "findings": [
+    {
+      "location": "La alegoría, cita de Gálatas 4",
+      "severity": "major",
+      "source_quote": "“Which things are an allegory: for these are the two covenants”",
+      "suggested_fix": "«Lo cual es una alegoría, pues estas cosas son los dos pactos»",
+      "translation_quote": "«Lo cual es una alegoría, pues estas mujeres son los dos pactos»"
+    }
+  ],
+  "outcome": "quality_rejection",
+  "reason": null,
+  "stage": "review2"
+}

@@ -1,0 +1,14 @@
+{
+  "findings": [
+    {
+      "location": "HTML, επιστολή από την Αγγλία",
+      "severity": "major",
+      "source_quote": "“I wear hanging veils and cape dresses and jumpers.”",
+      "suggested_fix": "Αντικαταστήστε το «πουλόβερ» με απόδοση που δηλώνει το φόρεμα τύπου jumper, π.χ. «φορέματα τύπου jumper», ώστε να διατηρηθεί το είδος του ρούχου που αναφέρει η επιστολογράφος.",
+      "translation_quote": "«Φοράω μακριά πέπλα και φορέματα με κάπα, καθώς και πουλόβερ.»"
+    }
+  ],
+  "outcome": "not_ready",
+  "reason": "Final review failed; a recovery continuation must pass admission",
+  "stage": "terminal"
+}

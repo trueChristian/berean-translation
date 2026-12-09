@@ -1,0 +1,32 @@
+{
+  "received_at": "2026-12-09T19:52:36+00:00",
+  "response": {
+    "content": "{\"findings\":[{\"location\":\"HTML, paragraph beginning « Je crois qu’il y en a ici ce soir… »\",\"severity\":\"major\",\"source_quote\":\"“Perhaps, sinner, you will not turn, perhaps you will perish”\",\"suggested_fix\":\"« Peut-être, pécheur, ne te tourneras-tu pas vers Dieu ; peut-être périras-tu »\",\"translation_quote\":\"« Peut-être, pécheur, ne te détourneras-tu pas ; peut-être périras-tu »\"},{\"location\":\"HTML, heading « Le temps d’un ministère évangélique », first paragraph\",\"severity\":\"minor\",\"source_quote\":\"“God is very sovereign in giving and taking away this.”\",\"suggested_fix\":\"« Dieu est souverain dans la manière dont il accorde et retire ce ministère. »\",\"translation_quote\":\"« Dieu est souverain dans la manière dont il accorde et retire cette grâce. »\"},{\"location\":\"HTML, dernier paragraphe avant « Amen. »\",\"severity\":\"minor\",\"source_quote\":\"“that I might weep day and night for the slain of the daughter of my people!”\",\"suggested_fix\":\"« afin que je pleure jour et nuit sur ceux qui ont été tués parmi la fille de mon peuple ! »\",\"translation_quote\":\"« afin que je pleure jour et nuit sur les morts de la fille de mon peuple ! »\"}],\"findings_complete\":true,\"passed\":false,\"score\":93}",
+    "content_bytes": 1246,
+    "content_evidence_truncated": false,
+    "content_sha256": "752c794cb45c9d5fbd9496688222ed7926e33ce282705125605e5a963b08ef81",
+    "finish_reason": "stop",
+    "model": "gpt-6-luna",
+    "outcome": "structured_response",
+    "provider_failure": null,
+    "usage": {
+      "completion_tokens": 982,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 669,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 9089,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 7986,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 10071
+    }
+  },
+  "review_attempts": 2,
+  "stage": "review2",
+  "translation_attempts": 2
+}

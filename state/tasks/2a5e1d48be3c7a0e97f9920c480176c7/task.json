@@ -5,7 +5,6 @@
   "autonomous_recovery": false,
   "base_html_sha256": null,
   "base_metadata_sha256": null,
-  "batch": "836bfe198e5b45018ef1d460a2bdfbad",
   "campaign": "auto-6b746399947b0029d1cb60e16e7f970748d57c54131a2f28a8fe95625b5c9979",
   "created_at": "2026-12-04T10:43:46+00:00",
   "events": [
@@ -68,25 +67,39 @@
         },
         "total_tokens": 6859
       }
+    },
+    {
+      "model": "gpt-6-luna",
+      "stage": "review2",
+      "usage": {
+        "completion_tokens": 622,
+        "completion_tokens_details": {
+          "accepted_prediction_tokens": 0,
+          "audio_tokens": 0,
+          "reasoning_tokens": 512,
+          "rejected_prediction_tokens": 0
+        },
+        "prompt_tokens": 4768,
+        "prompt_tokens_details": {
+          "audio_tokens": 0,
+          "cache_write_tokens": 3665,
+          "cached_tokens": 1100
+        },
+        "total_tokens": 5390
+      }
     }
   ],
   "failure_kind": "structured_response",
   "findings": [
     {
-      "location": "HTML, paragraph 4",
-      "severity": "major",
-      "source_quote": "“I feel a strange, renewed hope to keep watching for the coming of my Lord.”",
-      "suggested_fix": "«kjenner jeg et underlig, fornyet håp om å fortsette å våke og vente på at Herren min skal komme.»",
-      "translation_quote": "«kjenner jeg i slike tider et underlig, fornyet håp om å fortsette å våke etter at Herren min kommer.»"
-    },
-    {
-      "location": "HTML, paragraph 8, Hebrews 12:26–29 quotation",
-      "severity": "major",
-      "source_quote": "“Wherefore we receiving a kingdom which cannot be moved, let us have grace, whereby we may serve God acceptably with reverence and godly fear”",
-      "suggested_fix": "«Når vi nå får et rike som ikke kan rokkes, la oss ta imot nåden, så vi kan tjene Gud på en måte som behager ham, med ærefrykt og gudsfrykt.»",
-      "translation_quote": "«Når vi nå får et rike som ikke kan rokkes, skal vi være takknemlige og tjene Gud slik han vil, med ærefrykt og gudsfrykt.»"
+      "location": "Avsnitt 3",
+      "severity": "minor",
+      "source_quote": "There’s something morbid about getting enthusiastic about oncoming catastrophic disasters",
+      "suggested_fix": "Det er noe morbidt ved å bli entusiastisk for katastrofer som nærmer seg",
+      "translation_quote": "Det er noe morbide over å bli entusiastisk for katastrofer som nærmer seg"
     }
   ],
+  "finished_at": "2026-12-09T19:52:20+00:00",
   "id": "2a5e1d48be3c7a0e97f9920c480176c7",
   "issue_id": "7b66dc2b-492e-5b1f-8104-be30583e6f80",
   "language": "nob",
@@ -175,7 +188,7 @@
     }
   },
   "protected": false,
-  "quality_score": 90,
+  "quality_score": 98,
   "rejection_reason": "Audit the full candidate against the authoritative English and substantiate each finding",
   "review_attempts": 2,
   "review_model": "gpt-6-luna",
@@ -195,7 +208,7 @@
     "total_reserved_usd": 0.087795,
     "version": 1
   },
-  "status": "in_batch",
+  "status": "complete",
   "translation_attempts": 2,
   "translation_key": "f165aec5e2ce207582a85e44d1465a6e88263df6a22ff41564e077da2aa3e53c",
   "translation_model_actual": "gpt-6-luna"

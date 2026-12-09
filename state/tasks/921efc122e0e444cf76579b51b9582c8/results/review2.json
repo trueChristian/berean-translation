@@ -1,0 +1,38 @@
+{
+  "provenance": {
+    "model": "gpt-6-luna",
+    "request_id": "914e9e35-3115-4273-a589-350a90a37517",
+    "response_id": "chatcmpl-EtHqRazhfBk8SnFd95vogsGxtf2MZ",
+    "usage": {
+      "completion_tokens": 758,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 653,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 9340,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 8237,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 10098
+    }
+  },
+  "received_at": "2026-12-09T19:52:33+00:00",
+  "result": {
+    "findings": [
+      {
+        "location": "Opening quotation and Scripture reference",
+        "severity": "major",
+        "source_quote": "(John 5:21)",
+        "suggested_fix": "Replace “1 Jean 5:21” with “Jean 5:21” to preserve the reference as printed in the source.",
+        "translation_quote": "(1 Jean 5:21)"
+      }
+    ],
+    "findings_complete": true,
+    "passed": false,
+    "score": 96
+  }
+}

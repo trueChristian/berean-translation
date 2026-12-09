@@ -1,0 +1,52 @@
+{
+  "provenance": {
+    "model": "gpt-6-luna",
+    "request_id": "60d69ec2-36da-44d0-8ed2-ae4fe43247b3",
+    "response_id": "chatcmpl-EtHqb2k21pts1nCzyrDXvZQzqYynx",
+    "usage": {
+      "completion_tokens": 1341,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 962,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 10668,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 9565,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 12009
+    }
+  },
+  "received_at": "2026-12-09T19:52:34+00:00",
+  "result": {
+    "findings": [
+      {
+        "location": "First section, paragraph beginning “A pastor must be sound”; item 3, quotation from David",
+        "severity": "minor",
+        "source_quote": "“I will behave myself in a perfect way; I will walk in,” or before, “my house with a perfect heart”",
+        "suggested_fix": "הרחב את הציטוט כך שישמרו בו גם ההתחייבות להתהלך בדרך תמה וגם ההליכה לפני ביתו בלב תמים; למשל: ‘אתהלך בדרך תמים... אתהלך בתם לבבי בקרב ביתי’",
+        "translation_quote": "‘אתהלך בתום לבבי בקרב ביתי’"
+      },
+      {
+        "location": "First section, paragraph beginning “Do not allow any ungodly”; sentence about the books burned in Acts",
+        "severity": "minor",
+        "source_quote": "“who took their curious books and burned them before all men”",
+        "suggested_fix": "החלף את ‘ספריהם הכמוסים’ בתיאור שמשמר את משמעות הספרים הקשורים לכישוף, כגון ‘ספרי הכישוף שלהם’.",
+        "translation_quote": "“לקחו את ספריהם הכמוסים ושרפו אותם לעיני כול”"
+      },
+      {
+        "location": "Second section, paragraph beginning “Second, if your wife be unbelieving or carnal”",
+        "severity": "minor",
+        "source_quote": "“For that she lies liable every moment to eternal damnation.”",
+        "suggested_fix": "נסח כך שישתמר הרעיון שהיא נתונה בכל רגע לחיוב בדין של אבדון נצחי, ולא רק לסכנת אבדון.",
+        "translation_quote": "“היא נתונה בכל רגע לסכנת אבדון נצחי”"
+      }
+    ],
+    "findings_complete": true,
+    "passed": true,
+    "score": 96
+  }
+}

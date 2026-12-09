@@ -1,0 +1,38 @@
+{
+  "provenance": {
+    "model": "gpt-6-luna",
+    "request_id": "de8db911-c559-40ed-b831-e10c306ae53f",
+    "response_id": "chatcmpl-EtHpmAUutXJj3cuYbMTxyZ8YYvgH8",
+    "usage": {
+      "completion_tokens": 1258,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 1127,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 11369,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 10266,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 12627
+    }
+  },
+  "received_at": "2026-12-09T19:52:27+00:00",
+  "result": {
+    "findings": [
+      {
+        "location": "पैराग्राफ़: परिवार को सार्वजनिक आराधना में ले जाने का प्रयास",
+        "severity": "minor",
+        "source_quote": "“if perhaps God may convert their souls”",
+        "suggested_fix": "“इस आशा में कि शायद परमेश्वर उनके प्राणों का उद्धार करे”",
+        "translation_quote": "“इस आशा में कि शायद परमेश्वर उनके प्राणों का मन परिवर्तन कर दे”"
+      }
+    ],
+    "findings_complete": true,
+    "passed": true,
+    "score": 96
+  }
+}

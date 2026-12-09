@@ -1,0 +1,38 @@
+{
+  "provenance": {
+    "model": "gpt-6-luna",
+    "request_id": "e1f7209d-27a8-4c5a-8b89-e36f2bcc1644",
+    "response_id": "chatcmpl-EtHqNaq62wSqNZe4DsgIA0fNzsaaO",
+    "usage": {
+      "completion_tokens": 887,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 686,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 12007,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 10904,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 12894
+    }
+  },
+  "received_at": "2026-12-09T19:52:16+00:00",
+  "result": {
+    "findings": [
+      {
+        "location": "Paragraf yang mengutip 1 Raja-raja 17:18, setelah subjudul “Elia Juga Mengajarkan Kita Kelemahlembutan Saat Diprovokasi” dan paragraf tentang rangsangan mental",
+        "severity": "minor",
+        "source_quote": "“Art thou come unto me to call my sin to remembrance?”",
+        "suggested_fix": "Ganti “kesalahanku” dengan “dosaku” pada kedua kutipan agar makna “sin” tersampaikan secara lebih tepat: “Apakah engkau datang untuk mengingatkan aku akan dosaku?”",
+        "translation_quote": "“Apakah engkau datang untuk mengingatkan aku akan kesalahanku dan membunuh anakku?”; “Apakah engkau datang untuk mengingatkan aku akan kesalahanku?”"
+      }
+    ],
+    "findings_complete": true,
+    "passed": true,
+    "score": 99
+  }
+}

@@ -1,0 +1,59 @@
+{
+  "provenance": {
+    "model": "gpt-6-luna",
+    "request_id": "e288372d-c72e-47b6-a3cd-6408a9f79d97",
+    "response_id": "chatcmpl-EtHpwsuUV53FHteyVyvup1kEiqoZC",
+    "usage": {
+      "completion_tokens": 452,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 0,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 7081,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 5978,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 7533
+    }
+  },
+  "received_at": "2026-12-09T19:52:37+00:00",
+  "result": {
+    "findings": [
+      {
+        "location": "الفقرة التي تبدأ «أسمع هذا القول»",
+        "severity": "major",
+        "source_quote": "I hear this statement from many Anabaptist missions here in Haiti.",
+        "suggested_fix": "أسمع هذا القول من كثير من الإرساليات التابعة للمعمدانيين تجديديًا هنا في هايتي.",
+        "translation_quote": "أسمع هذا القول من كثير من إرساليات المعمّدين بتجديد المعمودية هنا في هايتي."
+      },
+      {
+        "location": "الفقرة التي تبدأ «لاحظت أن الكنائس»",
+        "severity": "major",
+        "source_quote": "They do most things differently. They dress differently, they worship differently, and they talk differently.",
+        "suggested_fix": "يفعل الأمريكيون والهايتيون المحليون معظم الأشياء بطرق مختلفة. يلبسون بطريقة مختلفة، ويعبدون بطريقة مختلفة، ويتحدثون بطريقة مختلفة.",
+        "translation_quote": "وهم يفعلون معظم الأشياء بطرق مختلفة. يلبسون بطريقة مختلفة، ويعبدون بطريقة مختلفة، ويتحدثون بطريقة مختلفة."
+      },
+      {
+        "location": "الفقرة التي تبدأ «يتصرف الناس كما لو أن الاحتشام»",
+        "severity": "major",
+        "source_quote": "too many Anabaptists today are only doing what they are doing because they are required to.",
+        "suggested_fix": "أشعر أن كثيرًا جدًا من أتباع المعمودية التجديدية اليوم لا يفعلون ما يفعلونه إلا لأنهم ملزمون به.",
+        "translation_quote": "أشعر أن كثيرًا من المعمّدين بتجديد المعمودية اليوم لا يفعلون ما يفعلونه إلا لأنهم ملزمون به."
+      },
+      {
+        "location": "الفقرة التي تبدأ «يريد أهل بلدنا»",
+        "severity": "major",
+        "source_quote": "The natives in our church here in Haiti want to do things the way we do.",
+        "suggested_fix": "يريد أبناء البلد في كنيستنا هنا في هايتي أن يفعلوا الأمور كما نفعلها نحن.",
+        "translation_quote": "يريد أهل بلدنا في كنيستنا هنا في هايتي أن يفعلوا الأمور كما نفعلها نحن."
+      }
+    ],
+    "findings_complete": true,
+    "passed": false,
+    "score": 92
+  }
+}

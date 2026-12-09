@@ -1,0 +1,32 @@
+{
+  "received_at": "2026-12-09T19:52:40+00:00",
+  "response": {
+    "content": "{\"findings\":[{\"location\":\"Paragraphe 1\",\"severity\":\"minor\",\"source_quote\":\"unless in life, you had claimed the Lord Jesus Christ as your Saviour\",\"suggested_fix\":\"à moins que, de votre vivant, vous n’ayez accepté le Seigneur Jésus-Christ comme votre Sauveur\",\"translation_quote\":\"à moins que, de votre vivant, vous n’ayez réclamé le Seigneur Jésus-Christ comme votre Sauveur\"}],\"findings_complete\":true,\"passed\":true,\"score\":97}",
+    "content_bytes": 439,
+    "content_evidence_truncated": false,
+    "content_sha256": "79a53167b32aafb3c3b8447deeb0b98582b92bc86826e7c67cc1f734a43af052",
+    "finish_reason": "stop",
+    "model": "gpt-6-luna",
+    "outcome": "structured_response",
+    "provider_failure": null,
+    "usage": {
+      "completion_tokens": 589,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 469,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 2128,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 1025,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 2717
+    }
+  },
+  "review_attempts": 2,
+  "stage": "review2",
+  "translation_attempts": 2
+}

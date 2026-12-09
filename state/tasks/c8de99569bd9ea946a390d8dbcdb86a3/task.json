@@ -5,7 +5,6 @@
   "autonomous_recovery": false,
   "base_html_sha256": null,
   "base_metadata_sha256": null,
-  "batch": "836bfe198e5b45018ef1d460a2bdfbad",
   "campaign": "auto-6b746399947b0029d1cb60e16e7f970748d57c54131a2f28a8fe95625b5c9979",
   "created_at": "2026-12-04T10:43:46+00:00",
   "events": [
@@ -68,18 +67,39 @@
         },
         "total_tokens": 6220
       }
+    },
+    {
+      "model": "gpt-6-luna",
+      "stage": "review2",
+      "usage": {
+        "completion_tokens": 616,
+        "completion_tokens_details": {
+          "accepted_prediction_tokens": 0,
+          "audio_tokens": 0,
+          "reasoning_tokens": 512,
+          "rejected_prediction_tokens": 0
+        },
+        "prompt_tokens": 4448,
+        "prompt_tokens_details": {
+          "audio_tokens": 0,
+          "cache_write_tokens": 3345,
+          "cached_tokens": 1100
+        },
+        "total_tokens": 5064
+      }
     }
   ],
   "failure_kind": "structured_response",
   "findings": [
     {
-      "location": "Paragraph 6",
-      "severity": "major",
-      "source_quote": "Sinners were testified to and invited to come to Christ and the church.",
-      "suggested_fix": "Aan zondaars werd getuigd en zij werden uitgenodigd om tot Christus en de kerk te komen.",
-      "translation_quote": "Er werd getuigenis gegeven van zondaars en hun werd uitgenodigd tot Christus en de kerk te komen."
+      "location": "HTML, derde alinea",
+      "severity": "minor",
+      "source_quote": "He is a proper requirement for true spiritual ministration of the Word.",
+      "suggested_fix": "Hij is een noodzakelijke voorwaarde voor een ware geestelijke bediening van het Woord.",
+      "translation_quote": "Dat is een passend vereiste voor ware geestelijke bediening van het Woord."
     }
   ],
+  "finished_at": "2026-12-09T19:52:39+00:00",
   "id": "c8de99569bd9ea946a390d8dbcdb86a3",
   "issue_id": "7b66dc2b-492e-5b1f-8104-be30583e6f80",
   "language": "nld",
@@ -168,7 +188,7 @@
     }
   },
   "protected": false,
-  "quality_score": 93,
+  "quality_score": 98,
   "rejection_reason": "Audit the full candidate against the authoritative English and substantiate each finding",
   "review_attempts": 2,
   "review_model": "gpt-6-luna",
@@ -188,7 +208,7 @@
     "total_reserved_usd": 0.08764,
     "version": 1
   },
-  "status": "in_batch",
+  "status": "complete",
   "translation_attempts": 2,
   "translation_key": "177efd01429cdde720c7ee8c58d1c372a2e51a2b7b20ffa32440b24002d04023",
   "translation_model_actual": "gpt-6-luna"

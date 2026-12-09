@@ -1,0 +1,21 @@
+{
+  "findings": [
+    {
+      "location": "注释段",
+      "severity": "minor",
+      "source_quote": "“the judge or bailiff”",
+      "suggested_fix": "改为“法官或执达吏”，保留原文的选择关系。",
+      "translation_quote": "“法官，也就是执达吏”"
+    },
+    {
+      "location": "末段",
+      "severity": "minor",
+      "source_quote": "“this copy was found to agree [with the original]”",
+      "suggested_fix": "改为“经核对，此抄本与原件相符[与原件]。”",
+      "translation_quote": "“经核对，此抄本与原件相符[与原件]。”"
+    }
+  ],
+  "outcome": "complete",
+  "reason": null,
+  "stage": "terminal"
+}

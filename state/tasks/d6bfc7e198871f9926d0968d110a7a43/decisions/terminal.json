@@ -1,0 +1,28 @@
+{
+  "findings": [
+    {
+      "location": "正文，雅各书 5:16 经文标题及紧接段落",
+      "severity": "major",
+      "source_quote": "“Confess your faults one to another, and pray one for another, that ye may be healed.” / “Confess... Your... Faults...”",
+      "suggested_fix": "将引文及后文对应的“faults”译为“过犯”或“罪过”，例如：“所以你们要彼此认过犯，互相代求，使你们可以得医治。”后文改为“要认……你们的……过犯……”。",
+      "translation_quote": "“所以你们要彼此认罪，互相代求，使你们可以得医治。” / “要认……你们的……罪……”"
+    },
+    {
+      "location": "正文，“Be pitiful”段落",
+      "severity": "major",
+      "source_quote": "“Those who have been forgiven much, love much. -See Luke 7:37.”",
+      "suggested_fix": "将“蒙赦免越多，爱就越多”改为“那蒙赦免多的，爱的也多”，并保留原有的路加福音 7:37 参见标注。",
+      "translation_quote": "“蒙赦免越多，爱就越多。——参见路加福音 7:37。”"
+    },
+    {
+      "location": "正文，“Our enemy forms calloused hearts and sensitive skin”段落",
+      "severity": "major",
+      "source_quote": "“Our enemy forms calloused hearts and sensitive skin; God creates sensitive hearts, but sturdy skin.”",
+      "suggested_fix": "将前半句改为“我们的仇敌使人的心变得麻木、皮肤变得坚韧”，以保留与后句“上帝却造出敏锐的心和坚韧的皮肤”的对照。",
+      "translation_quote": "“我们的仇敌让人的心变得麻木、皮肤变得敏感；上帝却造出敏锐的心和坚韧的皮肤。”"
+    }
+  ],
+  "outcome": "not_ready",
+  "reason": "Final review failed; a recovery continuation must pass admission",
+  "stage": "terminal"
+}

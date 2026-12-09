@@ -1,0 +1,32 @@
+{
+  "received_at": "2026-12-09T19:52:23+00:00",
+  "response": {
+    "content": "{\"findings\":[{\"location\":\"title\",\"severity\":\"major\",\"source_quote\":\"Compromise Testimony\",\"suggested_fix\":\"Testemunho sobre concessões\",\"translation_quote\":\"Testemunho de Compromisso\"}],\"findings_complete\":true,\"passed\":false,\"score\":93}",
+    "content_bytes": 238,
+    "content_evidence_truncated": false,
+    "content_sha256": "46ad75005836cf91ff65788d4cbeb4fb482c6641667d9037b4a94147e0682230",
+    "finish_reason": "stop",
+    "model": "gpt-6-luna",
+    "outcome": "structured_response",
+    "provider_failure": null,
+    "usage": {
+      "completion_tokens": 679,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 602,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 8807,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 7704,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 9486
+    }
+  },
+  "review_attempts": 2,
+  "stage": "review2",
+  "translation_attempts": 2
+}

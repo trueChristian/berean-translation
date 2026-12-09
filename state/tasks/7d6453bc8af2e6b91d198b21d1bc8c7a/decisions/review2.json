@@ -1,0 +1,21 @@
+{
+  "findings": [
+    {
+      "location": "본문 7문단",
+      "severity": "major",
+      "source_quote": "First of all, it was old and, although we had taken good care of it, its brakes did not work as well as they should have, and they slipped easily.",
+      "suggested_fix": "우선, 트랙터는 오래되었고 우리가 잘 관리해 왔지만 브레이크는 마땅히 그래야 할 만큼 잘 작동하지 않았으며 쉽게 미끄러졌습니다.",
+      "translation_quote": "우선, 트랙터는 오래되었고 우리가 잘 관리해 왔지만 브레이크는 마땅히 그래야 할 만큼 잘 작동하지 않았으며 쉽게 미끄러졌습니다."
+    },
+    {
+      "location": "본문 11문단",
+      "severity": "major",
+      "source_quote": "If I didn’t do something quickly, the brakes wouldn’t hold, and the tractor would start rolling back down the hill.",
+      "suggested_fix": "제가 얼른 무언가를 하지 않으면 브레이크가 버티지 못해 트랙터가 언덕 아래로 굴러 내려가기 시작할 것이었습니다.",
+      "translation_quote": "제가 얼른 무언가를 하지 않으면 브레이크가 버티지 못해 트랙터가 언덕 아래로 굴러 내려가기 시작할 것이었습니다."
+    }
+  ],
+  "outcome": "quality_rejection",
+  "reason": null,
+  "stage": "review2"
+}

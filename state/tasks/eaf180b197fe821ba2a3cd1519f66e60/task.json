@@ -5,7 +5,6 @@
   "autonomous_recovery": false,
   "base_html_sha256": null,
   "base_metadata_sha256": null,
-  "batch": "836bfe198e5b45018ef1d460a2bdfbad",
   "campaign": "auto-6b746399947b0029d1cb60e16e7f970748d57c54131a2f28a8fe95625b5c9979",
   "created_at": "2026-12-04T10:43:48+00:00",
   "events": [
@@ -68,18 +67,31 @@
         },
         "total_tokens": 19602
       }
+    },
+    {
+      "model": "gpt-6-luna",
+      "stage": "review2",
+      "usage": {
+        "completion_tokens": 719,
+        "completion_tokens_details": {
+          "accepted_prediction_tokens": 0,
+          "audio_tokens": 0,
+          "reasoning_tokens": 681,
+          "rejected_prediction_tokens": 0
+        },
+        "prompt_tokens": 13278,
+        "prompt_tokens_details": {
+          "audio_tokens": 0,
+          "cache_write_tokens": 12175,
+          "cached_tokens": 1100
+        },
+        "total_tokens": 13997
+      }
     }
   ],
   "failure_kind": "structured_response",
-  "findings": [
-    {
-      "location": "Andronicus’s answer about the life-giving word",
-      "severity": "major",
-      "source_quote": "“The quickening word, by which we are quickened, teaches us that our Lord is in heaven, who works in our hearts the living hope of our blessed resurrection from the dead.”",
-      "suggested_fix": "”Det livgivande ordet, genom vilket vi får liv, lär oss att vår Herre är i himlen och verkar det levande hoppet om vår saliga uppståndelse från de döda i våra hjärtan.”",
-      "translation_quote": "”Det livgivande ordet, genom vilket vi får liv, lär oss att vår Herre är i himlen och i våra hjärtan verkar det levande hoppet om vår saliga uppståndelse från de döda.”"
-    }
-  ],
+  "findings": [],
+  "finished_at": "2026-12-09T19:52:44+00:00",
   "id": "eaf180b197fe821ba2a3cd1519f66e60",
   "issue_id": "7e3000e6-c929-4986-9686-cde275f7c685",
   "language": "swe",
@@ -168,7 +180,7 @@
     }
   },
   "protected": false,
-  "quality_score": 94,
+  "quality_score": 99,
   "rejection_reason": "Audit the full candidate against the authoritative English and substantiate each finding",
   "review_attempts": 2,
   "review_model": "gpt-6-luna",
@@ -188,7 +200,7 @@
     "total_reserved_usd": 0.092184,
     "version": 1
   },
-  "status": "in_batch",
+  "status": "complete",
   "translation_attempts": 2,
   "translation_key": "e88c6a1c3f72c70900eb3452d46babf07bb65e7d6d215fe10def57941f52c8ab",
   "translation_model_actual": "gpt-6-luna"

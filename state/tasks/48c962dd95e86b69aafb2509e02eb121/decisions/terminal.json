@@ -1,0 +1,21 @@
+{
+  "findings": [
+    {
+      "location": "Title; paragraph under “Apakah Ismaelmu?”",
+      "severity": "major",
+      "source_quote": "“What is Your Ishmael?”; “namely, what’s your Ishmael?”",
+      "suggested_fix": "Use “Apa Ismaelmu?” for the title and “yakni, apa Ismaelmu?” in the paragraph, preserving the question about what represents the reader’s carnal solution rather than asking who it is.",
+      "translation_quote": "“Siapa Ismaelmu?”; “yakni, siapa Ismaelmu?”"
+    },
+    {
+      "location": "Paragraph beginning “Berbeda dengan prinsip ini”",
+      "severity": "major",
+      "source_quote": "“for the desolate hath many more children than she which hath an husband.”",
+      "suggested_fix": "Translate “the desolate” as the woman who is barren or without children, for example: “sebab perempuan yang tidak mempunyai anak mempunyai lebih banyak anak daripada perempuan yang bersuami.”",
+      "translation_quote": "“Sebab yang ditinggalkan suaminya mempunyai lebih banyak anak daripada yang bersuami.”"
+    }
+  ],
+  "outcome": "not_ready",
+  "reason": "Final review failed; a recovery continuation must pass admission",
+  "stage": "terminal"
+}

@@ -1,0 +1,14 @@
+{
+  "findings": [
+    {
+      "location": "الفقرة الأولى",
+      "severity": "major",
+      "source_quote": "in the solitudes of Cherith",
+      "suggested_fix": "في عزلة كريث",
+      "translation_quote": "في عزلة كريت"
+    }
+  ],
+  "outcome": "not_ready",
+  "reason": "Final review failed; a recovery continuation must pass admission",
+  "stage": "terminal"
+}

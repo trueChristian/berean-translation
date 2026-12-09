@@ -1,0 +1,45 @@
+{
+  "provenance": {
+    "model": "gpt-6-luna",
+    "request_id": "e640193c-158e-4244-90f1-d68ef5db030d",
+    "response_id": "chatcmpl-EtHqIlZUYGBVwagCJUFXOzTSHvxnf",
+    "usage": {
+      "completion_tokens": 796,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 612,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 3001,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 1898,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 3797
+    }
+  },
+  "received_at": "2026-12-09T19:52:33+00:00",
+  "result": {
+    "findings": [
+      {
+        "location": "First paragraph",
+        "severity": "minor",
+        "source_quote": "a free flow of edification, inspiration and burden from us to you, and you to us",
+        "suggested_fix": "إننا نرغب في تعزيز تبادل حر للبنيان الروحي والإلهام والهموم بيننا وبينكم، وبينكم وبيننا.",
+        "translation_quote": "تعزيز تبادل حر للتشجيع والإلهام والأعباء بيننا وبينكم، وبينكم وبيننا"
+      },
+      {
+        "location": "Letter from England",
+        "severity": "minor",
+        "source_quote": "I have no one to fellowship with.",
+        "suggested_fix": "لكن ليس لدي من أشاركه الشركة الروحية.",
+        "translation_quote": "لكن ليس لدي من أشاركه العبادة."
+      }
+    ],
+    "findings_complete": true,
+    "passed": true,
+    "score": 97
+  }
+}

@@ -1,0 +1,35 @@
+{
+  "findings": [
+    {
+      "location": "引文：菜园比喻段（“We will train the bean vines...”）",
+      "severity": "major",
+      "source_quote": "We will train the bean vines up the poles as they grow, and certainly not before they have trailers.",
+      "suggested_fix": "豆藤长起来时，我们会把它们引到支架上，当然要等它们长出卷须之后再这么做。",
+      "translation_quote": "豆藤长起来时，我们会把它们引到支架上，当然不会在它们还没有藤蔓之前就这么做。"
+    },
+    {
+      "location": "引文：鼓励段（“We will need to build the home...”）",
+      "severity": "minor",
+      "source_quote": "We will need to build the home as we get there; we cannot do it ahead of time.",
+      "suggested_fix": "我们需要走到那一步时再建造家庭；不能提前把它建好。",
+      "translation_quote": "我们需要在一步步走到那里时建造家庭；不能提前把它建好。"
+    },
+    {
+      "location": "引文：婚姻与上帝应许段",
+      "severity": "major",
+      "source_quote": "Has He not promised that He will never give us more than we can handle with Him?",
+      "suggested_fix": "祂岂没有应许，必不让我们承受超过我们靠着祂所能承担的重担吗？",
+      "translation_quote": "祂岂没有应许，必不让我们承受超过我们与祂同在时所能承担的重担吗？"
+    },
+    {
+      "location": "结尾诗歌署名",
+      "severity": "minor",
+      "source_quote": "-<em>Horatius Bonar</em>",
+      "suggested_fix": "-<em>霍雷修斯·博纳</em>",
+      "translation_quote": "-<em>Horatius Bonar</em>"
+    }
+  ],
+  "outcome": "quality_rejection",
+  "reason": null,
+  "stage": "review2"
+}

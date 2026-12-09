@@ -5,7 +5,6 @@
   "autonomous_recovery": false,
   "base_html_sha256": null,
   "base_metadata_sha256": null,
-  "batch": "836bfe198e5b45018ef1d460a2bdfbad",
   "campaign": "auto-6b746399947b0029d1cb60e16e7f970748d57c54131a2f28a8fe95625b5c9979",
   "created_at": "2026-12-04T10:43:47+00:00",
   "events": [
@@ -68,32 +67,47 @@
         },
         "total_tokens": 19544
       }
+    },
+    {
+      "model": "gpt-6-luna",
+      "stage": "review2",
+      "usage": {
+        "completion_tokens": 895,
+        "completion_tokens_details": {
+          "accepted_prediction_tokens": 0,
+          "audio_tokens": 0,
+          "reasoning_tokens": 673,
+          "rejected_prediction_tokens": 0
+        },
+        "prompt_tokens": 12767,
+        "prompt_tokens_details": {
+          "audio_tokens": 0,
+          "cache_write_tokens": 11664,
+          "cached_tokens": 1100
+        },
+        "total_tokens": 13662
+      }
     }
   ],
-  "failure_kind": "structured_response",
+  "failure": "Final review failed; a recovery continuation must pass admission",
+  "failure_kind": "quality_rejection",
   "findings": [
     {
-      "location": "पैराग्राफ 3, उद्धरण का संदर्भ",
+      "location": "पहला अनुच्छेद, धर्म की तुलना वस्त्र से",
+      "severity": "minor",
+      "source_quote": "“when it is no longer a garment to be put off and on at will”",
+      "suggested_fix": "“जब वह मनचाहे समय पर पहने और उतारे जाने वाला वस्त्र न रह जाए”",
+      "translation_quote": "“जब वह मनचाहे समय पर उतार-चढ़ाव वाला वस्त्र न रहकर”"
+    },
+    {
+      "location": "पहला अनुच्छेद, उद्धरण और संदर्भ",
       "severity": "major",
       "source_quote": "“My grace is sufficient for thee” (2 Corinthians 12:6)",
-      "suggested_fix": "“मेरा अनुग्रह तेरे लिए पर्याप्त है” (2 कुरिन्थियों 12:9)",
-      "translation_quote": "“मेरा अनुग्रह तेरे लिए पर्याप्त है” (2 कुरिन्थियों 12:6)"
-    },
-    {
-      "location": "पैराग्राफ 11",
-      "severity": "major",
-      "source_quote": "“The fruit of the Spirit is love, joy, peace, long-suffering, gentleness” (Galatians 5:22).",
-      "suggested_fix": "“आत्मा का फल प्रेम, आनंद, शांति, धीरज, कोमलता है” (गलातियों 5:22)।",
-      "translation_quote": "“आत्मा का फल प्रेम, आनंद, शांति, धीरज, नम्रता है” (गलातियों 5:22)।"
-    },
-    {
-      "location": "पैराग्राफ 18, बाइबल-संदर्भ वाला उद्धरण",
-      "severity": "major",
-      "source_quote": "“The LORD heard the voice of Elijah; and the soul of the child came into him again, and he revived” (1 Kings 17:22).",
-      "suggested_fix": "“यहोवा ने एलिय्याह की सुनी, और बालक का प्राण उसमें लौट आया, और वह जी उठा” (1 राजा 17:22)।",
-      "translation_quote": "“यहोवा ने एलिय्याह की सुनी, और बालक का प्राण उसमें लौट आया, और वह जी उठा” (1 राजा 17:22)।"
+      "suggested_fix": "संदर्भ को स्रोत के अनुसार “(2 कुरिन्थियों 12:6)” करें।",
+      "translation_quote": "“मेरा अनुग्रह तेरे लिए पर्याप्त है” (2 कुरिन्थियों 12:9)"
     }
   ],
+  "finished_at": "2026-12-09T19:52:22+00:00",
   "id": "367d2c5f29abc8a34be2d29c413a237d",
   "issue_id": "7e269c60-16a4-417b-8702-44b7166801f8",
   "language": "hin",
@@ -182,7 +196,7 @@
     }
   },
   "protected": false,
-  "quality_score": 91,
+  "quality_score": 92,
   "rejection_reason": "Audit the full candidate against the authoritative English and substantiate each finding",
   "review_attempts": 2,
   "review_model": "gpt-6-luna",
@@ -202,7 +216,7 @@
     "total_reserved_usd": 0.092075,
     "version": 1
   },
-  "status": "in_batch",
+  "status": "not_ready",
   "translation_attempts": 2,
   "translation_key": "7c71282a5ce2b9af13f27af8159e56f3c34d01201d3f82b1957c932f3820f4b4",
   "translation_model_actual": "gpt-6-luna"

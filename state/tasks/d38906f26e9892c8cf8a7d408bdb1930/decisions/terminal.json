@@ -1,0 +1,14 @@
+{
+  "findings": [
+    {
+      "location": "Citation references in the opening blockquote, paragraphs 1–4",
+      "severity": "minor",
+      "source_quote": "Ps. 101:3; De. 7:26; 1 Th. 5:22; Ez. 20:7",
+      "suggested_fix": "Use conventional French book names or abbreviations while preserving the exact chapter and verse numbers: « Ps. 101:3 ; Dt. 7:26 ; 1 Th 5:22 ; Ez 20:7 » (or the full French book names).",
+      "translation_quote": "Ps. 101:3; De. 7:26; 1 Th. 5:22; Ez. 20:7"
+    }
+  ],
+  "outcome": "complete",
+  "reason": null,
+  "stage": "terminal"
+}

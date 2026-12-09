@@ -1,0 +1,32 @@
+{
+  "received_at": "2026-12-09T19:52:24+00:00",
+  "response": {
+    "content": "{\"findings\":[{\"location\":\"פסקאות 1–2, 8; תרגום המונח “legalistic”\",\"severity\":\"minor\",\"source_quote\":\"“legalistic”\",\"suggested_fix\":\"השתמשו בעקביות במונח עברי טבעי וברור, כגון ״חוקי״ או ״דבק בחוק״, בהתאם להקשר.\",\"translation_quote\":\"״חוקיקני״; ״חוקנות״\"},{\"location\":\"פסקה 2\",\"severity\":\"minor\",\"source_quote\":\"“composed of prayer-saturated, Christ-centeredness”\",\"suggested_fix\":\"נסחו באופן טבעי יותר, למשל: ״עשויה מתפילה רבה וממוקדת במשיח״.\",\"translation_quote\":\"״מורכבת מתפילה מרובה וממרכוז במשיח״\"}],\"findings_complete\":true,\"passed\":true,\"score\":97}",
+    "content_bytes": 747,
+    "content_evidence_truncated": false,
+    "content_sha256": "af8b653e428edf8fe9005ad57e6f0000f898df0aa651dc75081723a02c3978e4",
+    "finish_reason": "stop",
+    "model": "gpt-6-luna",
+    "outcome": "structured_response",
+    "provider_failure": null,
+    "usage": {
+      "completion_tokens": 884,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 673,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 4714,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 3611,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 5598
+    }
+  },
+  "review_attempts": 2,
+  "stage": "review2",
+  "translation_attempts": 2
+}

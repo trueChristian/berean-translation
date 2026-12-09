@@ -1,0 +1,45 @@
+{
+  "provenance": {
+    "model": "gpt-6-luna",
+    "request_id": "ad9dd52a-185a-4258-80c3-01107a6c1d52",
+    "response_id": "chatcmpl-EtHpblcLOKUMWHVQGC10l9llUHkNG",
+    "usage": {
+      "completion_tokens": 596,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 445,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 6603,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 5500,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 7199
+    }
+  },
+  "received_at": "2026-12-09T19:52:26+00:00",
+  "result": {
+    "findings": [
+      {
+        "location": "Puisi, baris pertama",
+        "severity": "minor",
+        "source_quote": "Go, labor on; spend and be spent,",
+        "suggested_fix": "Majulah bekerja; curahkan dirimu dan habiskan tenagamu,",
+        "translation_quote": "Majulah bekerja; kerahkan seluruh daya,"
+      },
+      {
+        "location": "Teks alternatif gambar terakhir",
+        "severity": "minor",
+        "source_quote": "A still life of assorted garden vegetables",
+        "suggested_fix": "Berbagai sayuran kebun yang ditata sebagai komposisi benda mati",
+        "translation_quote": "Susunan aneka sayuran kebun sebagai benda mati"
+      }
+    ],
+    "findings_complete": true,
+    "passed": true,
+    "score": 97
+  }
+}

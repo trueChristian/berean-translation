@@ -5,7 +5,6 @@
   "autonomous_recovery": false,
   "base_html_sha256": null,
   "base_metadata_sha256": null,
-  "batch": "836bfe198e5b45018ef1d460a2bdfbad",
   "campaign": "auto-6b746399947b0029d1cb60e16e7f970748d57c54131a2f28a8fe95625b5c9979",
   "created_at": "2026-12-04T10:43:48+00:00",
   "events": [
@@ -68,32 +67,75 @@
         },
         "total_tokens": 14035
       }
+    },
+    {
+      "model": "gpt-6-luna",
+      "stage": "review2",
+      "usage": {
+        "completion_tokens": 787,
+        "completion_tokens_details": {
+          "accepted_prediction_tokens": 0,
+          "audio_tokens": 0,
+          "reasoning_tokens": 0,
+          "rejected_prediction_tokens": 0
+        },
+        "prompt_tokens": 9459,
+        "prompt_tokens_details": {
+          "audio_tokens": 0,
+          "cache_write_tokens": 8356,
+          "cached_tokens": 1100
+        },
+        "total_tokens": 10246
+      }
     }
   ],
-  "failure_kind": "structured_response",
+  "failure": "Final review failed; a recovery continuation must pass admission",
+  "failure_kind": "quality_rejection",
   "findings": [
     {
-      "location": "Paragraf kutipan, Yeremia 17:9",
+      "location": "Paragraf 3",
       "severity": "major",
-      "source_quote": "“The heart is deceitful above all things, and desperately wicked: who can know it? God can know it.”",
-      "suggested_fix": "Ganti “hatinya sudah membatu” dengan padanan yang menyampaikan bahwa hati itu sangat jahat/busuk, misalnya “hatinya sangat jahat”; pertahankan bagian “Allah dapat mengetahuinya.”",
-      "translation_quote": "“Betapa liciknya hati, lebih licik daripada segala sesuatu, hatinya sudah membatu: siapakah yang dapat mengetahuinya? Allah dapat mengetahuinya.”"
+      "source_quote": "“Chasten thy son (daughter) while there is hope, and let not thy soul spare for his (her) crying.”",
+      "suggested_fix": "“Didiklah anakmu (anak perempuanmu) selama masih ada harapan, dan jangan menginginkan kematiannya karena tangisnya.”",
+      "translation_quote": "“Hajarlah anakmu (anak perempuanmu) selama masih ada harapan, dan janganlah engkau menginginkan kematiannya karena tangisnya.”"
     },
     {
-      "location": "Paragraf kutipan, 1 Samuel 15:23",
+      "location": "Paragraf tentang kesombongan dan Amsal 22:15",
       "severity": "major",
-      "source_quote": "“For rebellion is as the sin of witchcraft, and stubbornness is as iniquity and idolatry.”",
-      "suggested_fix": "Terjemahkan “iniquity and idolatry” tanpa menambahkan terafim, misalnya “kedegilan adalah seperti kejahatan dan penyembahan berhala.”",
-      "translation_quote": "“Sebab kedurhakaan adalah seperti dosa bertenung, dan kedegilan adalah seperti menyembah berhala dan terafim.”"
+      "source_quote": "“Foolishness is bound in the heart of (Amanda) a child; but the rod of correction shall drive it far from him (her).”",
+      "suggested_fix": "“Kebodohan melekat pada hati (Amanda) seorang anak, tetapi tongkat didikan akan mengusirnya jauh dari dirinya.”",
+      "translation_quote": "“Kebodohan melekat pada hati (Amanda) orang muda, tetapi tongkat didikan akan mengusir itu daripadanya.”"
     },
     {
-      "location": "Paragraf puisi akrostik di akhir artikel",
+      "location": "Paragraf tentang hari-hari, minggu-minggu, dan bulan-bulan yang menyedihkan",
       "severity": "major",
-      "source_quote": "“Singing / Encouraging / Memories / Inspiration / New Zeal / Arrangements / Resting”",
-      "suggested_fix": "Terjemahkan setiap baris puisi ke dalam bahasa Indonesia, sambil mempertahankan struktur akrostik dan menjelaskan bahwa huruf-hurufnya membentuk kata SEMINAR.",
-      "translation_quote": "“Singing / Encouraging / Memories / Inspiration / New Zeal / Arrangements / Resting”"
+      "source_quote": "“In Feb. 2004, my Dad, Mom, Daniel, Joshua, & I went to the Men’s Seminar in PA.”",
+      "suggested_fix": "“Pada Februari 2004, Ayah, Ibu, Daniel, Joshua, dan aku pergi ke Seminar Pria di Pennsylvania.”",
+      "translation_quote": "“Pada Februari 2004, Ayah, Ibu, Daniel, Joshua, dan aku pergi ke Seminar Pria di PA.”"
+    },
+    {
+      "location": "Paragraf lagu yang diajarkan kepada anak-anak",
+      "severity": "major",
+      "source_quote": "“Without the way there is no going; Without the Truth there is no knowing; Without the Life there is no living”",
+      "suggested_fix": "“Tanpa jalan, tak ada perjalanan; tanpa Kebenaran, tak ada pengenalan; tanpa Hidup, tak ada kehidupan.”",
+      "translation_quote": "“Tanpa jalan, tak ada tujuan; tanpa Kebenaran, tak ada pengetahuan; tanpa Hidup, tak ada kehidupan.”"
+    },
+    {
+      "location": "Paragraf doa di ruang bawah tanah",
+      "severity": "major",
+      "source_quote": "“God took the key to the locks on my heart & gently, but slowly, unlatched the chains.”",
+      "suggested_fix": "“Tuhan mengambil kunci gembok-gembok di hatiku dan dengan lembut, tetapi perlahan-lahan, membuka kuncinya.”",
+      "translation_quote": "“Tuhan mengambil kunci untuk gembok-gembok di hatiku dan dengan lembut, tetapi perlahan-lahan, membuka rantai-rantainya.”"
+    },
+    {
+      "location": "Paragraf tentang Ephrata dan kata SEMINAR",
+      "severity": "major",
+      "source_quote": "“Here is something I wrote while in Ephrata. It applied a bit to me and to what I heard when my dad was there. It is the word SEMINAR.”",
+      "suggested_fix": "Pertahankan bentuk akrostik SEMINAR, tetapi terjemahkan setiap kata sehingga huruf awalnya tetap membentuk SEMINAR dan maknanya sesuai dengan kata-kata sumber: Singing, Encouraging, Memories, Inspiration, New Zeal, Arrangements, Resting.",
+      "translation_quote": "“Kata itu adalah SEMINAR.” Diikuti akrostik: “Bernyanyi / Menyemangati / Kenangan / Inspirasi / Semangat baru / Pengaturan / Beristirahat”"
     }
   ],
+  "finished_at": "2026-12-09T19:52:22+00:00",
   "id": "38bd302a4674162d752c123b52a67a91",
   "issue_id": "7e3000e6-c929-4986-9686-cde275f7c685",
   "language": "ind",
@@ -202,7 +244,7 @@
     "total_reserved_usd": 0.090095,
     "version": 1
   },
-  "status": "in_batch",
+  "status": "not_ready",
   "translation_attempts": 2,
   "translation_key": "d895a2c641b0de32b34f7fd41b4ebbf94fdc0f49862561b1daf9ded78bfb9478",
   "translation_model_actual": "gpt-6-luna"

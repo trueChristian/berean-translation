@@ -1,0 +1,14 @@
+{
+  "findings": [
+    {
+      "location": "Opening epigraph, Scripture reference",
+      "severity": "major",
+      "source_quote": "“Little children, keep yourselves from idols. Amen.” (John 5:21)",
+      "suggested_fix": "چونکہ یہ آیت 1 John 5:21 ہے، حوالہ یوں درست کریں: (۱ یوحنا 5:21)",
+      "translation_quote": "اے چھوٹے بچو، اپنے آپ کو بُتوں سے بچائے رکھو۔ آمین۔ (یوحنا 5:21)"
+    }
+  ],
+  "outcome": "not_ready",
+  "reason": "Final review failed; a recovery continuation must pass admission",
+  "stage": "terminal"
+}

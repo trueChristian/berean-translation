@@ -1,0 +1,38 @@
+{
+  "provenance": {
+    "model": "gpt-6-luna",
+    "request_id": "be370da2-63e9-4cce-aafb-67ce14e6125a",
+    "response_id": "chatcmpl-EtHpZQ5BuZ6OzE81vG472ys5Xxerl",
+    "usage": {
+      "completion_tokens": 751,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 587,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 9723,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 8620,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 10474
+    }
+  },
+  "received_at": "2026-12-09T19:52:19+00:00",
+  "result": {
+    "findings": [
+      {
+        "location": "अनुग्रह के विशेष दिन वाला खंड, मत्ती 11:12 उद्धरण",
+        "severity": "major",
+        "source_quote": "“The kingdom of heaven suffers violence, and the violent take it by force” (Matthew 11: 12).",
+        "suggested_fix": "“स्वर्ग का राज्य बलपूर्वक छीन लिया जाता है, और बलवान उसे बलपूर्वक ले लेते हैं” (मत्ती 11:12)।",
+        "translation_quote": "“स्वर्ग का राज्य बलपूर्वक आगे बढ़ता है, और बलवान उसे छीन लेते हैं” (मत्ती 11:12)।"
+      }
+    ],
+    "findings_complete": true,
+    "passed": false,
+    "score": 94
+  }
+}

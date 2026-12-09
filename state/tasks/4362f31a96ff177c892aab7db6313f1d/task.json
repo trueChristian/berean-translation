@@ -5,7 +5,6 @@
   "autonomous_recovery": false,
   "base_html_sha256": null,
   "base_metadata_sha256": null,
-  "batch": "836bfe198e5b45018ef1d460a2bdfbad",
   "campaign": "auto-6b746399947b0029d1cb60e16e7f970748d57c54131a2f28a8fe95625b5c9979",
   "created_at": "2026-12-04T10:43:46+00:00",
   "events": [
@@ -68,32 +67,46 @@
         },
         "total_tokens": 7067
       }
+    },
+    {
+      "model": "gpt-6-luna",
+      "stage": "review2",
+      "usage": {
+        "completion_tokens": 884,
+        "completion_tokens_details": {
+          "accepted_prediction_tokens": 0,
+          "audio_tokens": 0,
+          "reasoning_tokens": 673,
+          "rejected_prediction_tokens": 0
+        },
+        "prompt_tokens": 4714,
+        "prompt_tokens_details": {
+          "audio_tokens": 0,
+          "cache_write_tokens": 3611,
+          "cached_tokens": 1100
+        },
+        "total_tokens": 5598
+      }
     }
   ],
   "failure_kind": "structured_response",
   "findings": [
     {
-      "location": "Paragraph 3",
-      "severity": "major",
-      "source_quote": "“The Spirit-led preacher is not fearful of being labeled legalistic”",
-      "suggested_fix": "Replace ״כחוקי״ with ״כמי שמטיף לחוקיות״ or another clear equivalent of “legalistic.”",
-      "translation_quote": "״המטיף המונהג בידי רוח הקודש אינו חושש שיתייגו אותו כחוקי״"
+      "location": "פסקאות 1–2, 8; תרגום המונח “legalistic”",
+      "severity": "minor",
+      "source_quote": "“legalistic”",
+      "suggested_fix": "השתמשו בעקביות במונח עברי טבעי וברור, כגון ״חוקי״ או ״דבק בחוק״, בהתאם להקשר.",
+      "translation_quote": "״חוקיקני״; ״חוקנות״"
     },
     {
-      "location": "Paragraph 8",
-      "severity": "major",
-      "source_quote": "“Let us not be intimidated by the fear of being labeled as legalists.”",
-      "suggested_fix": "Replace ״כחוקיים״ with ״כמטיפים לחוקיות״ or another clear equivalent of “legalists.”",
-      "translation_quote": "״אל לנו להירתע מפחד שיתייגו אותנו כחוקיים״"
-    },
-    {
-      "location": "Final paragraph, Titus 2:15 quotation",
-      "severity": "major",
-      "source_quote": "“These things speak, and exhort, and rebuke with all authority.”",
-      "suggested_fix": "Translate the three distinct actions: ״דבר את הדברים האלה, עודד והוכח בכל סמכות״.",
-      "translation_quote": "״אֶת הַדְּבָרִים הָאֵלֶּה דַּבֵּר וְהוֹכֵחַ וְהוֹכֵחַ בְּכָל סַמְכוּת״"
+      "location": "פסקה 2",
+      "severity": "minor",
+      "source_quote": "“composed of prayer-saturated, Christ-centeredness”",
+      "suggested_fix": "נסחו באופן טבעי יותר, למשל: ״עשויה מתפילה רבה וממוקדת במשיח״.",
+      "translation_quote": "״מורכבת מתפילה מרובה וממרכוז במשיח״"
     }
   ],
+  "finished_at": "2026-12-09T19:52:24+00:00",
   "id": "4362f31a96ff177c892aab7db6313f1d",
   "issue_id": "7b66dc2b-492e-5b1f-8104-be30583e6f80",
   "language": "heb",
@@ -182,7 +195,7 @@
     }
   },
   "protected": false,
-  "quality_score": 91,
+  "quality_score": 97,
   "rejection_reason": "Audit the full candidate against the authoritative English and substantiate each finding",
   "review_attempts": 2,
   "review_model": "gpt-6-luna",
@@ -202,7 +215,7 @@
     "total_reserved_usd": 0.087653,
     "version": 1
   },
-  "status": "in_batch",
+  "status": "complete",
   "translation_attempts": 2,
   "translation_key": "177efd01429cdde720c7ee8c58d1c372a2e51a2b7b20ffa32440b24002d04023",
   "translation_model_actual": "gpt-6-luna"

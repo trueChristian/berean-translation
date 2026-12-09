@@ -1,0 +1,28 @@
+{
+  "findings": [
+    {
+      "location": "Rubrik 1 och stycket direkt efter",
+      "severity": "major",
+      "source_quote": "“Confess your faults one to another” … “Confess... Your... Faults...”",
+      "suggested_fix": "Ändra ”Bekänn era synder för varandra” och ”Bekänn … era … synder …” till ”Bekänn era fel för varandra” respektive ”Bekänn … era … fel …”, så att texten återger källans ”faults” snarare än att begränsa det till synder.",
+      "translation_quote": "”Bekänn era synder för varandra” … ”Bekänn … era … synder …”"
+    },
+    {
+      "location": "Bibelcitat 2 och stycket som börjar ”’Var barmhärtiga.’”",
+      "severity": "major",
+      "source_quote": "“be pitiful” … “My Spanish Bible says merciful.”",
+      "suggested_fix": "Återge ”be pitiful” med ett uttryck som skiljer det från ”merciful”, exempelvis ”var ömsinta”. Ändra följande ”Var barmhärtiga” till ”Var ömsinta” och behåll att den spanska bibeln använder ”barmhärtiga”.",
+      "translation_quote": "”Var … barmhärtiga” … ”I min spanska bibel står det ’barmhärtiga’.”"
+    },
+    {
+      "location": "Bibelcitat 2",
+      "severity": "major",
+      "source_quote": "“be courteous”",
+      "suggested_fix": "Ändra ”ödmjuka” till ”hövliga” i bibelcitatet; källan säger ”courteous”, och det efterföljande stycket förklarar just hövlighet.",
+      "translation_quote": "”Var alla endräktiga, medkännande, kärleksfulla som bröder, barmhärtiga och ödmjuka.”"
+    }
+  ],
+  "outcome": "not_ready",
+  "reason": "Final review failed; a recovery continuation must pass admission",
+  "stage": "terminal"
+}

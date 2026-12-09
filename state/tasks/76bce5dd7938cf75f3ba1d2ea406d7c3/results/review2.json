@@ -1,0 +1,52 @@
+{
+  "provenance": {
+    "model": "gpt-6-luna",
+    "request_id": "1c75e79f-292b-4737-9cc2-df8eab9c932a",
+    "response_id": "chatcmpl-EtHpvy7QdKe1EntsWb2xhRaqiChfD",
+    "usage": {
+      "completion_tokens": 1074,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 710,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 5153,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 4050,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 6227
+    }
+  },
+  "received_at": "2026-12-09T19:52:31+00:00",
+  "result": {
+    "findings": [
+      {
+        "location": "Paragraph 3",
+        "severity": "minor",
+        "source_quote": "“Isn’t it a bit sick to get excited about the end of the world?”",
+        "suggested_fix": "“পৃথিবীর শেষ নিয়ে উত্তেজিত হওয়াটা কি একটু বিকৃত মানসিকতার পরিচয় নয়?”",
+        "translation_quote": "“পৃথিবীর শেষ নিয়ে উত্তেজিত হওয়াটা কি একটু অসুস্থ মানসিকতার পরিচয় নয়?”"
+      },
+      {
+        "location": "Paragraphs 6–7",
+        "severity": "minor",
+        "source_quote": "“Is this real, is this a mirage, or is this just a cruel hallucination?” A hallucination is merely a figment of someone’s imagination—there is nothing real about it.",
+        "suggested_fix": "“এটা কি সত্যি, মরীচিকা, নাকি নিষ্ঠুর কোনো অলীক দর্শন?” অলীক দর্শন কেবল কারও কল্পনার সৃষ্টি—এর মধ্যে বাস্তব কিছুই নেই।",
+        "translation_quote": "“এটা কি সত্যি, মরীচিকা, নাকি নিষ্ঠুর কোনো ভ্রম?” ভ্রম কেবল কারও কল্পনার সৃষ্টি—এর মধ্যে বাস্তব কিছুই নেই।"
+      },
+      {
+        "location": "Paragraph 11",
+        "severity": "minor",
+        "source_quote": "“encourages the church to be radical followers of Jesus Christ.”",
+        "suggested_fix": "“মণ্ডলীকে যিশু খ্রিস্টের আমূল অনুসারী হতে উৎসাহিত করে।”",
+        "translation_quote": "“মণ্ডলীকে যিশু খ্রিস্টের একনিষ্ঠ অনুসারী হতে উৎসাহিত করে।”"
+      }
+    ],
+    "findings_complete": true,
+    "passed": true,
+    "score": 97
+  }
+}

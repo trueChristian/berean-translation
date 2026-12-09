@@ -1,0 +1,21 @@
+{
+  "findings": [
+    {
+      "location": "Paragraph 4",
+      "severity": "minor",
+      "source_quote": "The McPastor is a touchy-feely guy",
+      "suggested_fix": "Replace ״בחור חביב ומלא מגע״ with ״בחור שמרבה להפגין חיבה ורגש״ to convey the affectionate, emotionally demonstrative sense of “touchy-feely.”",
+      "translation_quote": "מק-כומר הוא בחור חביב ומלא מגע"
+    },
+    {
+      "location": "Paragraph 3",
+      "severity": "minor",
+      "source_quote": "throw-away vows are the big feature",
+      "suggested_fix": "Replace ״נדרים חד-פעמיים״ with ״נדרים שמתייחסים אליהם כדבר חד-פעמי שאפשר להשליך״ or a similarly concise phrase that conveys disposable vows, not merely vows made once.",
+      "translation_quote": "המאפיין העיקרי בהן הוא נדרים חד-פעמיים"
+    }
+  ],
+  "outcome": "complete",
+  "reason": null,
+  "stage": "terminal"
+}

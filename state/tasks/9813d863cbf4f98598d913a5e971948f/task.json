@@ -5,7 +5,6 @@
   "autonomous_recovery": false,
   "base_html_sha256": null,
   "base_metadata_sha256": null,
-  "batch": "836bfe198e5b45018ef1d460a2bdfbad",
   "campaign": "auto-6b746399947b0029d1cb60e16e7f970748d57c54131a2f28a8fe95625b5c9979",
   "created_at": "2026-12-04T10:43:49+00:00",
   "events": [
@@ -68,46 +67,53 @@
         },
         "total_tokens": 16184
       }
+    },
+    {
+      "model": "gpt-6-luna",
+      "stage": "review2",
+      "usage": {
+        "completion_tokens": 1341,
+        "completion_tokens_details": {
+          "accepted_prediction_tokens": 0,
+          "audio_tokens": 0,
+          "reasoning_tokens": 962,
+          "rejected_prediction_tokens": 0
+        },
+        "prompt_tokens": 10668,
+        "prompt_tokens_details": {
+          "audio_tokens": 0,
+          "cache_write_tokens": 9565,
+          "cached_tokens": 1100
+        },
+        "total_tokens": 12009
+      }
     }
   ],
   "failure_kind": "structured_response",
   "findings": [
     {
-      "location": "Paragraph beginning “Take heed that you do not neglect family duties”",
-      "severity": "major",
-      "source_quote": "“Do not neglect family duties among them yourself; as, reading the word and prayer”",
-      "suggested_fix": "“היזהר שלא להזניח את קיום חובות המשפחה בקרבם, כגון קריאת דבר אלוהים ותפילה”",
-      "translation_quote": "“היזהר שלא להזניח בעצמך את חובות המשפחה כלפיהם, כגון קריאת דבר אלוהים ותפילה”"
+      "location": "First section, paragraph beginning “A pastor must be sound”; item 3, quotation from David",
+      "severity": "minor",
+      "source_quote": "“I will behave myself in a perfect way; I will walk in,” or before, “my house with a perfect heart”",
+      "suggested_fix": "הרחב את הציטוט כך שישמרו בו גם ההתחייבות להתהלך בדרך תמה וגם ההליכה לפני ביתו בלב תמים; למשל: ‘אתהלך בדרך תמים... אתהלך בתם לבבי בקרב ביתי’",
+      "translation_quote": "‘אתהלך בתום לבבי בקרב ביתי’"
     },
     {
-      "location": "Paragraph beginning “Take heed that you do not neglect family duties”",
-      "severity": "major",
-      "source_quote": "“you have both liberty to go to God through Christ, and also are at that time in a capacity of having the universal church join with you for the whole number of those that shall be saved”",
-      "suggested_fix": "“יש לך חירות לבוא אל אלוהים דרך המשיח, וגם אפשרות שבאותה שעה תצטרף אליך הכנסייה האוניברסלית, הכוללת את כל העתידים להיוושע”",
-      "translation_quote": "“יש לך חירות לבוא אל אלוהים דרך המשיח, וגם באותה שעה אתה יכול להצטרף אל הכנסייה האוניברסלית, הכוללת את כל העתידים להיוושע”"
+      "location": "First section, paragraph beginning “Do not allow any ungodly”; sentence about the books burned in Acts",
+      "severity": "minor",
+      "source_quote": "“who took their curious books and burned them before all men”",
+      "suggested_fix": "החלף את ‘ספריהם הכמוסים’ בתיאור שמשמר את משמעות הספרים הקשורים לכישוף, כגון ‘ספרי הכישוף שלהם’.",
+      "translation_quote": "“לקחו את ספריהם הכמוסים ושרפו אותם לעיני כול”"
     },
     {
-      "location": "Paragraph beginning “Christians, ‘The time is short’”",
-      "severity": "major",
-      "source_quote": "“and they that rejoice, as though they rejoiced not; and they that use this world, as not abusing it”",
-      "suggested_fix": "“והשמחים כאילו אינם שמחים, והמשתמשים בעולם הזה כאילו אינם משתמשים בו לרעה”",
-      "translation_quote": "“והשמחים כאילו אינם שמחים, והקונים כאילו אינם מחזיקים, והמשתמשים בעולם הזה כאילו אינם משתמשים בו לרעה”"
-    },
-    {
-      "location": "Paragraph beginning “Therefore, I say, ‘So ought men to love their wives’”",
-      "severity": "major",
-      "source_quote": "“(Eph 5:8, 29)”",
-      "suggested_fix": "“(אפסים ה׳:8, 29)”",
-      "translation_quote": "“(אפסים ה׳:28, 29)”"
-    },
-    {
-      "location": "Paragraph beginning “That it lies upon you to care for them”",
-      "severity": "major",
-      "source_quote": "“If any man provide not for his own, and specially for those of his own house”",
-      "suggested_fix": "“ואם אין אדם דואג לבני ביתו, ובייחוד לאלה שבביתו”",
-      "translation_quote": "“ואם אין אדם דואג לקרוביו, ובייחוד לבני ביתו”"
+      "location": "Second section, paragraph beginning “Second, if your wife be unbelieving or carnal”",
+      "severity": "minor",
+      "source_quote": "“For that she lies liable every moment to eternal damnation.”",
+      "suggested_fix": "נסח כך שישתמר הרעיון שהיא נתונה בכל רגע לחיוב בדין של אבדון נצחי, ולא רק לסכנת אבדון.",
+      "translation_quote": "“היא נתונה בכל רגע לסכנת אבדון נצחי”"
     }
   ],
+  "finished_at": "2026-12-09T19:52:34+00:00",
   "id": "9813d863cbf4f98598d913a5e971948f",
   "issue_id": "80483f58-63d9-4e25-ac7a-6dffabdec46a",
   "language": "heb",
@@ -196,7 +202,7 @@
     }
   },
   "protected": false,
-  "quality_score": 88,
+  "quality_score": 96,
   "rejection_reason": "Audit the full candidate against the authoritative English and substantiate each finding",
   "review_attempts": 2,
   "review_model": "gpt-6-luna",
@@ -216,7 +222,7 @@
     "total_reserved_usd": 0.091065,
     "version": 1
   },
-  "status": "in_batch",
+  "status": "complete",
   "translation_attempts": 2,
   "translation_key": "63775849a21547210c5bc755f78d73436e7efe40d456da00031e53cfba6cbb60",
   "translation_model_actual": "gpt-6-luna"

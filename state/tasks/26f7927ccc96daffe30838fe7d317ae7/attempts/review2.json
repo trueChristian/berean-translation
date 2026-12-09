@@ -1,0 +1,32 @@
+{
+  "received_at": "2026-12-09T19:52:19+00:00",
+  "response": {
+    "content": "{\"findings\":[{\"location\":\"Paragraph 5, sentence beginning “therefore, we the aforesaid judges”\",\"severity\":\"minor\",\"source_quote\":\"“in the name; and in the behalf, of his royal majesty”\",\"suggested_fix\":\"Replace “ובשמו” with “ולמענו” so the phrase reads “בשם הוד מלכותו ולמענו, בתור רוזן הולנד”.\" ,\"translation_quote\":\"“בשם הוד מלכותו המלכותית ובשמו, בתור רוזן הולנד”\"}],\"findings_complete\":true,\"passed\":true,\"score\":96}",
+    "content_bytes": 525,
+    "content_evidence_truncated": false,
+    "content_sha256": "0ea8452c93ae2ac2332fbca9fc1e7169d3cd48793cbc036d62a6c73ae9837981",
+    "finish_reason": "stop",
+    "model": "gpt-6-luna",
+    "outcome": "structured_response",
+    "provider_failure": null,
+    "usage": {
+      "completion_tokens": 1048,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 895,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 3925,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 2822,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 4973
+    }
+  },
+  "review_attempts": 2,
+  "stage": "review2",
+  "translation_attempts": 2
+}

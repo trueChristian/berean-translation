@@ -1,0 +1,38 @@
+{
+  "provenance": {
+    "model": "gpt-6-luna",
+    "request_id": "d964565e-9936-4d19-8a22-b9496f006419",
+    "response_id": "chatcmpl-EtHq659S1HW2Dlz2500Tqin9DNaVb",
+    "usage": {
+      "completion_tokens": 778,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 653,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 3271,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 2168,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 4049
+    }
+  },
+  "received_at": "2026-12-09T19:52:23+00:00",
+  "result": {
+    "findings": [
+      {
+        "location": "শেষ অনুচ্ছেদ, শেষের আগে থাকা ক্রেডিট লাইন",
+        "severity": "minor",
+        "source_quote": "November 2004 Christ Life Ministries Feature Article at",
+        "suggested_fix": "নভেম্বর ২০০৪-এ ক্রাইস্ট লাইফ মিনিস্ট্রিজের বিশেষ প্রবন্ধ",
+        "translation_quote": "নভেম্বর ২০০৪-এর ক্রাইস্ট লাইফ মিনিস্ট্রিজের প্রধান প্রবন্ধ"
+      }
+    ],
+    "findings_complete": true,
+    "passed": true,
+    "score": 98
+  }
+}

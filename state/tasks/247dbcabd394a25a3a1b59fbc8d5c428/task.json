@@ -5,7 +5,6 @@
   "autonomous_recovery": false,
   "base_html_sha256": null,
   "base_metadata_sha256": null,
-  "batch": "836bfe198e5b45018ef1d460a2bdfbad",
   "campaign": "auto-6b746399947b0029d1cb60e16e7f970748d57c54131a2f28a8fe95625b5c9979",
   "created_at": "2026-12-04T10:43:47+00:00",
   "events": [
@@ -68,25 +67,40 @@
         },
         "total_tokens": 10987
       }
-    }
-  ],
-  "failure_kind": "structured_response",
-  "findings": [
-    {
-      "location": "Абзац под заголовком «Израиль отверг Бога как своего царя», цитата Ос. 13:9–11",
-      "severity": "major",
-      "source_quote": "“O Israel, thou hast destroyed thyself; but in me is thine help. I will be thy king: where is any other that may save thee in all thy cities? and thy judges of whom thou saidst, Give me a king and princes?”",
-      "suggested_fix": "Восстановить пропущенное «Я буду твоим Царём» и передать следующий вопрос без смены смысла, например: «Я буду твоим Царём: где ещё тот, кто мог бы спасти тебя во всех городах твоих? Где судьи твои, о которых ты говорил: “Дай мне царя и князей”?»",
-      "translation_quote": "«Ты погубил себя, Израиль, ибо только во Мне опора твоя. Где же царь твой? Пусть он спасёт тебя во всех городах твоих! Где судьи твои, о которых ты говорил: “Дай мне царя и князей”?»"
     },
     {
-      "location": "Последний абзац, цитата Зах. 9:9",
-      "severity": "major",
-      "source_quote": "“Behold, thy King cometh unto thee: he is just, and having salvation; lowly, and riding upon an ass, and upon a colt the foal of an ass.”",
-      "suggested_fix": "Убрать добавленное обращение к дочери Сиона и Иерусалима и точно передать напечатанную цитату, например: «Вот, Царь твой грядёт к тебе: Он праведен и несёт спасение; кроток и едет на ослице, на молодом осле, сыне ослицы».",
-      "translation_quote": "«Ликуй от радости, дщерь Сиона, торжествуй, дщерь Иерусалима: се Царь твой грядёт к тебе, праведный и спасающий, кроткий, сидящий на ослице и на молодом осле, сыне подъяремной»."
+      "model": "gpt-6-luna",
+      "stage": "review2",
+      "usage": {
+        "completion_tokens": 836,
+        "completion_tokens_details": {
+          "accepted_prediction_tokens": 0,
+          "audio_tokens": 0,
+          "reasoning_tokens": 670,
+          "rejected_prediction_tokens": 0
+        },
+        "prompt_tokens": 7312,
+        "prompt_tokens_details": {
+          "audio_tokens": 0,
+          "cache_write_tokens": 6209,
+          "cached_tokens": 1100
+        },
+        "total_tokens": 8148
+      }
     }
   ],
+  "failure": "Final review failed; a recovery continuation must pass admission",
+  "failure_kind": "quality_rejection",
+  "findings": [
+    {
+      "location": "Абзац «Первые верующие…», цитата Деян. 17:7",
+      "severity": "major",
+      "source_quote": "“contrary to the decrees of Caesar, saying that there is another king, one Jesus.”",
+      "suggested_fix": "Заменить «против постановлений кесаря, почитая другого царя, Иисуса» на «против постановлений кесаря, провозглашая, что есть другой царь — Иисус».",
+      "translation_quote": "«против постановлений кесаря, почитая другого царя, Иисуса»"
+    }
+  ],
+  "finished_at": "2026-12-09T19:52:19+00:00",
   "id": "247dbcabd394a25a3a1b59fbc8d5c428",
   "issue_id": "7b66dc2b-492e-5b1f-8104-be30583e6f80",
   "language": "rus",
@@ -175,7 +189,7 @@
     }
   },
   "protected": false,
-  "quality_score": 91,
+  "quality_score": 92,
   "rejection_reason": "Audit the full candidate against the authoritative English and substantiate each finding",
   "review_attempts": 2,
   "review_model": "gpt-6-luna",
@@ -195,7 +209,7 @@
     "total_reserved_usd": 0.089099,
     "version": 1
   },
-  "status": "in_batch",
+  "status": "not_ready",
   "translation_attempts": 2,
   "translation_key": "0685aed8cb2044d649773bb48afaab0e46f7272c8e9ff7f1ebe1a17d59fa853d",
   "translation_model_actual": "gpt-6-luna"

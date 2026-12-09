@@ -1,0 +1,32 @@
+{
+  "received_at": "2026-12-09T19:52:18+00:00",
+  "response": {
+    "content": "{\"findings\":[{\"location\":\"Church Life without Revival, paragraph beginning “But to come nearer home”\",\"severity\":\"major\",\"source_quote\":\"“can we or the present Church become anything less than an abomination and a curse to the world without revivals?”\",\"suggested_fix\":\"“je, sisi au kanisa la sasa tunaweza kuwa kitu chochote kilicho chini ya chukizo na laana kwa ulimwengu bila miamsho?”\",\"translation_quote\":\"“je, sisi au kanisa la sasa tunaweza kuwa kitu kisicho chukizo na laana kwa ulimwengu bila miamsho?”\"}],\"findings_complete\":true,\"passed\":false,\"score\":93}",
+    "content_bytes": 582,
+    "content_evidence_truncated": false,
+    "content_sha256": "cf8241c46d48197731cfc1ab05cd6b52937af66a0e6f2aa58931894f71d3984f",
+    "finish_reason": "stop",
+    "model": "gpt-6-luna",
+    "outcome": "structured_response",
+    "provider_failure": null,
+    "usage": {
+      "completion_tokens": 1186,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 1024,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 11331,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 10228,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 12517
+    }
+  },
+  "review_attempts": 2,
+  "stage": "review2",
+  "translation_attempts": 2
+}

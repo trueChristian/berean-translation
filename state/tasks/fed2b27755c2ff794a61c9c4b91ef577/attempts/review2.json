@@ -1,0 +1,32 @@
+{
+  "received_at": "2026-12-09T19:52:46+00:00",
+  "response": {
+    "content": "{\"findings\":[{\"location\":\"Erster Absatz, Schriftstellenangabe\",\"severity\":\"major\",\"source_quote\":\"(John 5:21)\",\"suggested_fix\":\"(Johannes 5,21)\",\"translation_quote\":\"(1. Johannes 5,21)\"}],\"findings_complete\":true,\"passed\":false,\"score\":93}",
+    "content_bytes": 239,
+    "content_evidence_truncated": false,
+    "content_sha256": "81860f41ee6fbb7d5b14d7eebb6aeb956a4b48c51f9f539c794b3dd5ec3275d1",
+    "finish_reason": "stop",
+    "model": "gpt-6-luna",
+    "outcome": "structured_response",
+    "provider_failure": null,
+    "usage": {
+      "completion_tokens": 597,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 512,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 9138,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 8035,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 9735
+    }
+  },
+  "review_attempts": 2,
+  "stage": "review2",
+  "translation_attempts": 2
+}

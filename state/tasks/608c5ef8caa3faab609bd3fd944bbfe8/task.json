@@ -5,7 +5,6 @@
   "autonomous_recovery": false,
   "base_html_sha256": null,
   "base_metadata_sha256": null,
-  "batch": "836bfe198e5b45018ef1d460a2bdfbad",
   "campaign": "auto-6b746399947b0029d1cb60e16e7f970748d57c54131a2f28a8fe95625b5c9979",
   "created_at": "2026-12-04T10:43:48+00:00",
   "events": [
@@ -68,32 +67,31 @@
         },
         "total_tokens": 4337
       }
+    },
+    {
+      "model": "gpt-6-luna",
+      "stage": "review2",
+      "usage": {
+        "completion_tokens": 676,
+        "completion_tokens_details": {
+          "accepted_prediction_tokens": 0,
+          "audio_tokens": 0,
+          "reasoning_tokens": 638,
+          "rejected_prediction_tokens": 0
+        },
+        "prompt_tokens": 3201,
+        "prompt_tokens_details": {
+          "audio_tokens": 0,
+          "cache_write_tokens": 2098,
+          "cached_tokens": 1100
+        },
+        "total_tokens": 3877
+      }
     }
   ],
   "failure_kind": "structured_response",
-  "findings": [
-    {
-      "location": "HTML paragraph beginning “McMarriages”",
-      "severity": "major",
-      "source_quote": "“throw-away vows are the big feature”",
-      "suggested_fix": "Replace “दिखावे की कसमें” with wording that conveys vows that are easily discarded, such as “आसानी से तोड़ी जा सकने वाली कसमें”.",
-      "translation_quote": "“उनमें दिखावे की कसमें मुख्य आकर्षण होती हैं।”"
-    },
-    {
-      "location": "Second image alt text",
-      "severity": "minor",
-      "source_quote": "“A man running with one hand raised to his hat.”",
-      "suggested_fix": "Use “एक आदमी दौड़ रहा है और उसका एक हाथ टोपी की ओर उठा हुआ है।”",
-      "translation_quote": "“एक आदमी दौड़ रहा है और एक हाथ से अपनी टोपी थामे हुए है।”"
-    },
-    {
-      "location": "HTML paragraph beginning “The McPastor”",
-      "severity": "minor",
-      "source_quote": "“a touchy-feely guy”",
-      "suggested_fix": "Use a Hindi idiom conveying an overly warm, sentimental manner, such as “बहुत भावुक और लाड़-प्यार से पेश आने वाला व्यक्ति”.",
-      "translation_quote": "“एक छूने-और-दुलारने वाला व्यक्ति”"
-    }
-  ],
+  "findings": [],
+  "finished_at": "2026-12-09T19:52:28+00:00",
   "id": "608c5ef8caa3faab609bd3fd944bbfe8",
   "issue_id": "7e3000e6-c929-4986-9686-cde275f7c685",
   "language": "hin",
@@ -182,7 +180,7 @@
     }
   },
   "protected": false,
-  "quality_score": 94,
+  "quality_score": 99,
   "rejection_reason": "Audit the full candidate against the authoritative English and substantiate each finding",
   "review_attempts": 2,
   "review_model": "gpt-6-luna",
@@ -202,7 +200,7 @@
     "total_reserved_usd": 0.086629,
     "version": 1
   },
-  "status": "in_batch",
+  "status": "complete",
   "translation_attempts": 2,
   "translation_key": "fdb264122e838b41c85f16362d93c08100c4af35336c3e94ebd76e87c5ea0141",
   "translation_model_actual": "gpt-6-luna"

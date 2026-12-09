@@ -1,0 +1,32 @@
+{
+  "received_at": "2026-12-09T19:52:39+00:00",
+  "response": {
+    "content": "{\"findings\":[{\"location\":\"HTML, derde alinea\",\"severity\":\"minor\",\"source_quote\":\"He is a proper requirement for true spiritual ministration of the Word.\",\"suggested_fix\":\"Hij is een noodzakelijke voorwaarde voor een ware geestelijke bediening van het Woord.\",\"translation_quote\":\"Dat is een passend vereiste voor ware geestelijke bediening van het Woord.\"}],\"findings_complete\":true,\"passed\":true,\"score\":98}",
+    "content_bytes": 408,
+    "content_evidence_truncated": false,
+    "content_sha256": "3ae9f8683dbbc2259b44599d27d0da662b804f37a38656f9dda17d3c87315502",
+    "finish_reason": "stop",
+    "model": "gpt-6-luna",
+    "outcome": "structured_response",
+    "provider_failure": null,
+    "usage": {
+      "completion_tokens": 616,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 512,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 4448,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 3345,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 5064
+    }
+  },
+  "review_attempts": 2,
+  "stage": "review2",
+  "translation_attempts": 2
+}

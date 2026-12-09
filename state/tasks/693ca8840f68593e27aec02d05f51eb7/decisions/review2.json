@@ -1,0 +1,21 @@
+{
+  "findings": [
+    {
+      "location": "Image alt text",
+      "severity": "minor",
+      "source_quote": "Two heart-shaped soaps among purple flowers",
+      "suggested_fix": "قطعتا صابون على شكل قلب بين أزهار بنفسجية",
+      "translation_quote": "صابابون على شكل قلب بين أزهار بنفسجية"
+    },
+    {
+      "location": "Paragraph beginning “Sharing with Alice is not always wrong”",
+      "severity": "minor",
+      "source_quote": "nor what a wretch I was in the situation I’m reporting to her",
+      "suggested_fix": "ولا كم كنتُ سيئةً في الموقف الذي أرويه لها",
+      "translation_quote": "ولا كم كنت بائسة في الموقف الذي أرويه لها"
+    }
+  ],
+  "outcome": "quality_pass",
+  "reason": null,
+  "stage": "review2"
+}

@@ -1,0 +1,28 @@
+{
+  "findings": [
+    {
+      "location": "Paragraph 2",
+      "severity": "minor",
+      "source_quote": "“tearing up things from the Outer Banks to New York City”",
+      "suggested_fix": "“आउटर बैंक्स से लेकर न्यूयॉर्क शहर तक कई जगहों पर तबाही मचाते हुए”",
+      "translation_quote": "“आउटर बैंक्स से लेकर न्यूयॉर्क शहर तक सब कुछ तहस-नहस कर दिया”"
+    },
+    {
+      "location": "Paragraph 7",
+      "severity": "minor",
+      "source_quote": "“it’s just further ahead than originally thought”",
+      "suggested_fix": "“वह बस पहले सोचे गए समय से आगे है”",
+      "translation_quote": "“वह बस हमारी सोच से कहीं आगे होती है”"
+    },
+    {
+      "location": "Paragraph 7",
+      "severity": "minor",
+      "source_quote": "“It is simply further ahead than I originally thought.”",
+      "suggested_fix": "“वह बस मेरे पहले सोचे हुए समय से आगे है।”",
+      "translation_quote": "“वह बस मेरी सोच से कहीं आगे है।”"
+    }
+  ],
+  "outcome": "complete",
+  "reason": null,
+  "stage": "terminal"
+}

@@ -1,0 +1,38 @@
+{
+  "provenance": {
+    "model": "gpt-6-luna",
+    "request_id": "d2316f23-7152-45ac-89c4-0a7abfb10b10",
+    "response_id": "chatcmpl-EtHr2r8NNyqEzfRz0WGfk7dyQN4PW",
+    "usage": {
+      "completion_tokens": 107,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 0,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 8044,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 6941,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 8151
+    }
+  },
+  "received_at": "2026-12-09T19:52:30+00:00",
+  "result": {
+    "findings": [
+      {
+        "location": "व्यवस्थाविवरण 28 वाला अनुच्छेद",
+        "severity": "major",
+        "source_quote": "“baptized in, and overflowing with blessings.”",
+        "suggested_fix": "«आशीषों में डूबे हुए और उनसे उमड़ते हुए»",
+        "translation_quote": "“आशीषों में डूबे हुए और उनसे लबालब भरे हुए थे।”"
+      }
+    ],
+    "findings_complete": true,
+    "passed": false,
+    "score": 93
+  }
+}

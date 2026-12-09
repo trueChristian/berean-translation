@@ -1,0 +1,32 @@
+{
+  "received_at": "2026-12-09T19:52:34+00:00",
+  "response": {
+    "content": "{\"findings\":[{\"location\":\"超越称义，第一段\",\"severity\":\"minor\",\"source_quote\":\"without the law and apart from our own strength, confidence, or sense of ability\",\"suggested_fix\":\"不靠律法，不凭自己的力量、自信或能力感\",\"translation_quote\":\"不靠律法，不凭自己的力量、信心或能力感\"}],\"findings_complete\":true,\"passed\":true,\"score\":98}",
+    "content_bytes": 377,
+    "content_evidence_truncated": false,
+    "content_sha256": "0df0781b908df995a716439b8b543618cfd48d69fc902f37e39cabbf32d5e11f",
+    "finish_reason": "stop",
+    "model": "gpt-6-luna",
+    "outcome": "structured_response",
+    "provider_failure": null,
+    "usage": {
+      "completion_tokens": 842,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 733,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 11859,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 10756,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 12701
+    }
+  },
+  "review_attempts": 2,
+  "stage": "review2",
+  "translation_attempts": 2
+}

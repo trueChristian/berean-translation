@@ -1,0 +1,32 @@
+{
+  "received_at": "2026-12-09T19:52:15+00:00",
+  "response": {
+    "content": "{\"findings\":[{\"location\":\"Sista stycket\",\"severity\":\"major\",\"source_quote\":\"To be lost in the church when finds you, or the Lord returns, means to be forever lost.\",\"suggested_fix\":\"Att vara förlorad i kyrkan när döden finner dig, eller när Herren återvänder, innebär att vara förlorad för alltid.\",\"translation_quote\":\"Att vara förlorad i kyrkan när den finner dig, eller när Herren återvänder, innebär att vara förlorad för alltid.\"}],\"findings_complete\":true,\"passed\":false,\"score\":92}",
+    "content_bytes": 505,
+    "content_evidence_truncated": false,
+    "content_sha256": "1859ee09276dc0874acbb9d0e1823fed676587874a895c34068297f30ad80ae8",
+    "finish_reason": "stop",
+    "model": "gpt-6-luna",
+    "outcome": "structured_response",
+    "provider_failure": null,
+    "usage": {
+      "completion_tokens": 799,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 658,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 4054,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 2951,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 4853
+    }
+  },
+  "review_attempts": 2,
+  "stage": "review2",
+  "translation_attempts": 2
+}

@@ -1,0 +1,32 @@
+{
+  "received_at": "2026-12-09T19:52:20+00:00",
+  "response": {
+    "content": "{\"findings\":[{\"location\":\"Stycket som börjar ”Jag hade sjunkit så djupt i synd”\",\"severity\":\"major\",\"source_quote\":\"“Even an Aunt and Uncle came to talk to me.”\",\"suggested_fix\":\"Även en faster eller moster och en farbror eller morbror kom och pratade med mig.\",\"translation_quote\":\"”Till och med en moster och en morbror kom och pratade med mig.”\"}],\"findings_complete\":true,\"passed\":false,\"score\":94}",
+    "content_bytes": 417,
+    "content_evidence_truncated": false,
+    "content_sha256": "e609f4bda1f57025cb8db7fb7afee138a060381474cfaae593744fb60289f07a",
+    "finish_reason": "stop",
+    "model": "gpt-6-luna",
+    "outcome": "structured_response",
+    "provider_failure": null,
+    "usage": {
+      "completion_tokens": 1153,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 1024,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 9407,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 8304,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 10560
+    }
+  },
+  "review_attempts": 2,
+  "stage": "review2",
+  "translation_attempts": 2
+}

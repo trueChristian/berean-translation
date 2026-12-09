@@ -5,7 +5,6 @@
   "autonomous_recovery": false,
   "base_html_sha256": null,
   "base_metadata_sha256": null,
-  "batch": "836bfe198e5b45018ef1d460a2bdfbad",
   "campaign": "auto-6b746399947b0029d1cb60e16e7f970748d57c54131a2f28a8fe95625b5c9979",
   "created_at": "2026-12-04T10:43:46+00:00",
   "events": [
@@ -68,25 +67,39 @@
         },
         "total_tokens": 6919
       }
+    },
+    {
+      "model": "gpt-6-luna",
+      "stage": "review2",
+      "usage": {
+        "completion_tokens": 636,
+        "completion_tokens_details": {
+          "accepted_prediction_tokens": 0,
+          "audio_tokens": 0,
+          "reasoning_tokens": 512,
+          "rejected_prediction_tokens": 0
+        },
+        "prompt_tokens": 4662,
+        "prompt_tokens_details": {
+          "audio_tokens": 0,
+          "cache_write_tokens": 3559,
+          "cached_tokens": 1100
+        },
+        "total_tokens": 5298
+      }
     }
   ],
   "failure_kind": "structured_response",
   "findings": [
     {
-      "location": "Orodha, kipengee cha 17",
-      "severity": "major",
-      "source_quote": "TV is the Roman coliseum of the 20th century, where multitudes flock to be entertained on gore.",
-      "suggested_fix": "Televisheni ni ukumbi wa mapigano wa Waroma wa karne ya 20, ambapo umati wa watu humiminika kutazama burudani ya umwagaji damu.",
-      "translation_quote": "Televisheni ni uwanja wa Waroma wa karne ya 20th, ambapo umati wa watu humiminika kutazama burudani ya umwagaji damu."
-    },
-    {
-      "location": "Orodha, kipengee cha 22, kigezo cha “Honest”",
-      "severity": "major",
-      "source_quote": "Honest—TV is dishonest, approving of sin and openly accepting the dishonorable as desirable.",
-      "suggested_fix": "<strong>Mwaminifu</strong>—Televisheni si mwaminifu; huunga mkono dhambi na kukubali waziwazi mambo yasiyo na heshima kuwa ya kutamanika.",
-      "translation_quote": "<strong>Ya haki</strong>—Televisheni si ya haki; huunga mkono dhambi na kukubali waziwazi mambo yasiyo na heshima kuwa ya kutamanika."
+      "location": "HTML, item 9 and item 17",
+      "severity": "minor",
+      "source_quote": "“the 20<sup>th</sup> century”",
+      "suggested_fix": "Restore the ordinal suffix in both instances: “karne ya 20<sup>th</sup>” (or use a standard Kiswahili ordinal form while preserving the meaning).",
+      "translation_quote": "“karne ya 20<sup></sup>”"
     }
   ],
+  "finished_at": "2026-12-09T19:52:37+00:00",
   "id": "b585f78f16bfbb8842bc44c3dc594c94",
   "issue_id": "7b66dc2b-492e-5b1f-8104-be30583e6f80",
   "language": "swa",
@@ -175,7 +188,7 @@
     }
   },
   "protected": false,
-  "quality_score": 91,
+  "quality_score": 97,
   "rejection_reason": "Audit the full candidate against the authoritative English and substantiate each finding",
   "review_attempts": 2,
   "review_model": "gpt-6-luna",
@@ -195,7 +208,7 @@
     "total_reserved_usd": 0.087348,
     "version": 1
   },
-  "status": "in_batch",
+  "status": "complete",
   "translation_attempts": 2,
   "translation_key": "b4ebfc9f4aaf5c18da1239c867691e57be13887ea51bb99d1bddbff896a97791",
   "translation_model_actual": "gpt-6-luna"

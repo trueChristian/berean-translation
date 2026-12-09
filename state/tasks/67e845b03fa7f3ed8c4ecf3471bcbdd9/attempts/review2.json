@@ -1,0 +1,32 @@
+{
+  "received_at": "2026-12-09T19:52:29+00:00",
+  "response": {
+    "content": "{\"findings\":[{\"location\":\"Paragraph 2, line 5\",\"severity\":\"minor\",\"source_quote\":\"They feast on the fruits of the Spirit’s giving\",\"suggested_fix\":\"הם סועדים על פירות שמעניקה רוח הקודש\",\"translation_quote\":\"הם סועדים על פירות שהרוח מעניקה\"}],\"findings_complete\":true,\"passed\":true,\"score\":98}",
+    "content_bytes": 350,
+    "content_evidence_truncated": false,
+    "content_sha256": "c16ac9c3e7cf9bea0f6bbf11b94608666258815aa1105a3c86cdc8e39a744831",
+    "finish_reason": "stop",
+    "model": "gpt-6-luna",
+    "outcome": "structured_response",
+    "provider_failure": null,
+    "usage": {
+      "completion_tokens": 847,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 744,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 2283,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 1180,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 3130
+    }
+  },
+  "review_attempts": 2,
+  "stage": "review2",
+  "translation_attempts": 2
+}

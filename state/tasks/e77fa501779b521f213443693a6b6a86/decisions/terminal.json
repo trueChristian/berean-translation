@@ -1,0 +1,14 @@
+{
+  "findings": [
+    {
+      "location": "HTML, paragraph 3 (date) and paragraph 6 (date)",
+      "severity": "minor",
+      "source_quote": "“on February 18th, 1996” and “on August 31st, 2002”",
+      "suggested_fix": "Render the Swedish dates without English-style ordinal suffixes: “den 18 februari 1996” and “den 31 augusti 2002” (remove the corresponding <sup> elements).",
+      "translation_quote": "“den 18<sup>e</sup> februari 1996” and “den 31<sup>a</sup> augusti 2002”"
+    }
+  ],
+  "outcome": "complete",
+  "reason": null,
+  "stage": "terminal"
+}

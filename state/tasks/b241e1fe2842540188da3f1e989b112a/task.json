@@ -5,7 +5,6 @@
   "autonomous_recovery": false,
   "base_html_sha256": null,
   "base_metadata_sha256": null,
-  "batch": "836bfe198e5b45018ef1d460a2bdfbad",
   "campaign": "auto-6b746399947b0029d1cb60e16e7f970748d57c54131a2f28a8fe95625b5c9979",
   "created_at": "2026-12-04T10:43:46+00:00",
   "events": [
@@ -68,25 +67,46 @@
         },
         "total_tokens": 7703
       }
+    },
+    {
+      "model": "gpt-6-luna",
+      "stage": "review2",
+      "usage": {
+        "completion_tokens": 1055,
+        "completion_tokens_details": {
+          "accepted_prediction_tokens": 0,
+          "audio_tokens": 0,
+          "reasoning_tokens": 823,
+          "rejected_prediction_tokens": 0
+        },
+        "prompt_tokens": 5215,
+        "prompt_tokens_details": {
+          "audio_tokens": 0,
+          "cache_write_tokens": 4112,
+          "cached_tokens": 1100
+        },
+        "total_tokens": 6270
+      }
     }
   ],
   "failure_kind": "structured_response",
   "findings": [
     {
-      "location": "HTML, list item 14",
-      "severity": "major",
-      "source_quote": "“draw the attention into the mind-mangling machine”",
-      "suggested_fix": "Η τηλεόραση είναι μια παγίδα για τον νου, που χρησιμοποιεί το ασυνήθιστο και το συναρπαστικό ως δόλωμα για να τραβήξει την προσοχή σε μια μηχανή που συνθλίβει τον νου.",
-      "translation_quote": "«να τραβήξει την προσοχή στη μηχανή που συνθλίβει τον νου»"
+      "location": "Article list, item 8",
+      "severity": "minor",
+      "source_quote": "“base, vulgar, and unwholesome terms of speech”",
+      "suggested_fix": "Replace «ανθυγιεινές εκφράσεις» with «ακατάλληλες εκφράσεις» to convey “unwholesome” naturally in this context.",
+      "translation_quote": "«χυδαίες, πρόστυχες και ανθυγιεινές εκφράσεις»"
     },
     {
-      "location": "HTML, list item 21",
-      "severity": "major",
-      "source_quote": "“The LUST OF THE EYES is a powerfully curious and egocentric enemy of righteousness.”",
-      "suggested_fix": "Η ΛΑΓΝΕΙΑ ΤΩΝ ΜΑΤΙΩΝ είναι ένας ισχυρός, φιλοπερίεργος και εγωκεντρικός εχθρός της δικαιοσύνης.",
-      "translation_quote": "«Η ΕΠΙΘΥΜΙΑ ΤΩΝ ΜΑΤΙΩΝ είναι ένας ισχυρός, περίεργος και εγωκεντρικός εχθρός της δικαιοσύνης.»"
+      "location": "Article list, item 21",
+      "severity": "minor",
+      "source_quote": "“a powerfully curious and egocentric enemy of righteousness”",
+      "suggested_fix": "Replace «ισχυρά φιλοπερίεργος» with «έντονα περίεργος» for a more natural contemporary Greek rendering.",
+      "translation_quote": "«ένας ισχυρά φιλοπερίεργος και εγωκεντρικός εχθρός της δικαιοσύνης»"
     }
   ],
+  "finished_at": "2026-12-09T19:52:37+00:00",
   "id": "b241e1fe2842540188da3f1e989b112a",
   "issue_id": "7b66dc2b-492e-5b1f-8104-be30583e6f80",
   "language": "ell",
@@ -175,7 +195,7 @@
     }
   },
   "protected": false,
-  "quality_score": 92,
+  "quality_score": 97,
   "rejection_reason": "Audit the full candidate against the authoritative English and substantiate each finding",
   "review_attempts": 2,
   "review_model": "gpt-6-luna",
@@ -195,7 +215,7 @@
     "total_reserved_usd": 0.087358,
     "version": 1
   },
-  "status": "in_batch",
+  "status": "complete",
   "translation_attempts": 2,
   "translation_key": "b4ebfc9f4aaf5c18da1239c867691e57be13887ea51bb99d1bddbff896a97791",
   "translation_model_actual": "gpt-6-luna"

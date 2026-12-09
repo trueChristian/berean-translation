@@ -1,0 +1,21 @@
+{
+  "findings": [
+    {
+      "location": "HTML, poem stanza 4, line 1",
+      "severity": "minor",
+      "source_quote": "On the altar, Lord, I lay down,",
+      "suggested_fix": "Herr, auf den Altar lege ich nieder",
+      "translation_quote": "Auf den Altar lege ich, Herr, nieder"
+    },
+    {
+      "location": "HTML, poem stanza 2, line 1",
+      "severity": "minor",
+      "source_quote": "Life seems young, and looks inviting,",
+      "suggested_fix": "Jung scheint das Leben und wirkt verlockend,",
+      "translation_quote": "Jung scheint das Leben und lockt verlockend,"
+    }
+  ],
+  "outcome": "complete",
+  "reason": null,
+  "stage": "terminal"
+}

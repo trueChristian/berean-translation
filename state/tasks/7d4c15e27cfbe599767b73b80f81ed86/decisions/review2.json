@@ -1,0 +1,14 @@
+{
+  "findings": [
+    {
+      "location": "Absatz 11",
+      "severity": "major",
+      "source_quote": "“They dress differently, they worship differently, and they talk differently.”",
+      "suggested_fix": "„Sie kleiden sich anders, feiern anders Gottesdienst und sprechen anders.“",
+      "translation_quote": "„Sie kleiden sich anders, beten anders und sprechen anders.“"
+    }
+  ],
+  "outcome": "quality_rejection",
+  "reason": null,
+  "stage": "review2"
+}

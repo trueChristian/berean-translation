@@ -5,7 +5,6 @@
   "autonomous_recovery": false,
   "base_html_sha256": null,
   "base_metadata_sha256": null,
-  "batch": "836bfe198e5b45018ef1d460a2bdfbad",
   "campaign": "auto-6b746399947b0029d1cb60e16e7f970748d57c54131a2f28a8fe95625b5c9979",
   "created_at": "2026-12-04T10:43:47+00:00",
   "events": [
@@ -68,25 +67,47 @@
         },
         "total_tokens": 19063
       }
-    }
-  ],
-  "failure_kind": "structured_response",
-  "findings": [
-    {
-      "location": "본문, “God’s rule is, Day by day” 문단",
-      "severity": "major",
-      "source_quote": "“those temptations to self-sufficiency, which work ruin in the rich”",
-      "suggested_fix": "“부자들을 파멸시키는 자기충족의 유혹”처럼, 여기서 말하는 것은 하나님을 의지하지 않는 자기충족의 유혹임을 살려 번역하세요.",
-      "translation_quote": "“부자들을 파멸시키는 자족의 유혹”"
     },
     {
-      "location": "본문, “Elijah Also Teaches Us Gentleness Under Provocation” 절 첫 문단",
-      "severity": "major",
-      "source_quote": "“The fruit of the Spirit is love, joy, peace, long-suffering, gentleness”",
-      "suggested_fix": "인용문을 원문에 맞춰 “성령의 열매는 사랑과 기쁨과 화평과 오래 참음과 온유함입니다”처럼 옮기고, 원문에 없는 항목은 덧붙이지 마세요.",
-      "translation_quote": "“성령의 열매는 사랑과 희락과 화평과 오래 참음과 자비와 양선과”"
+      "model": "gpt-6-luna",
+      "stage": "review2",
+      "usage": {
+        "completion_tokens": 1015,
+        "completion_tokens_details": {
+          "accepted_prediction_tokens": 0,
+          "audio_tokens": 0,
+          "reasoning_tokens": 820,
+          "rejected_prediction_tokens": 0
+        },
+        "prompt_tokens": 12506,
+        "prompt_tokens_details": {
+          "audio_tokens": 0,
+          "cache_write_tokens": 11403,
+          "cached_tokens": 1100
+        },
+        "total_tokens": 13521
+      }
     }
   ],
+  "failure": "Final review failed; a recovery continuation must pass admission",
+  "failure_kind": "quality_rejection",
+  "findings": [
+    {
+      "location": "HTML paragraph 5",
+      "severity": "major",
+      "source_quote": "He was not too great or good for human nature’s daily food.",
+      "suggested_fix": "그는 인간의 일상적인 필요를 초월할 만큼 위대하거나 선한 사람이 아니었습니다.",
+      "translation_quote": "인간의 일상적인 삶에 필요한 음식이 그에게는 너무 하찮은 것이 아니었습니다."
+    },
+    {
+      "location": "HTML paragraph 15",
+      "severity": "minor",
+      "source_quote": "These shall be the evident seal of the Holy Ghost, the mint-mark of heaven.",
+      "suggested_fix": "이것들이 성령의 분명한 인이며 하늘의 표식입니다.",
+      "translation_quote": "이것들이 성령의 분명한 인이며 하늘의 낙인입니다."
+    }
+  ],
+  "finished_at": "2026-12-09T19:52:25+00:00",
   "id": "503c9a4973225c47b180551ad4a9d3a0",
   "issue_id": "7e269c60-16a4-417b-8702-44b7166801f8",
   "language": "kor",
@@ -195,7 +216,7 @@
     "total_reserved_usd": 0.09208,
     "version": 1
   },
-  "status": "in_batch",
+  "status": "not_ready",
   "translation_attempts": 2,
   "translation_key": "7c71282a5ce2b9af13f27af8159e56f3c34d01201d3f82b1957c932f3820f4b4",
   "translation_model_actual": "gpt-6-luna"

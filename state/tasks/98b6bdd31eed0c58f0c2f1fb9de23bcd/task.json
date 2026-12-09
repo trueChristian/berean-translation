@@ -5,7 +5,6 @@
   "autonomous_recovery": false,
   "base_html_sha256": null,
   "base_metadata_sha256": null,
-  "batch": "836bfe198e5b45018ef1d460a2bdfbad",
   "campaign": "auto-6b746399947b0029d1cb60e16e7f970748d57c54131a2f28a8fe95625b5c9979",
   "created_at": "2026-12-04T10:43:47+00:00",
   "events": [
@@ -68,32 +67,39 @@
         },
         "total_tokens": 17716
       }
+    },
+    {
+      "model": "gpt-6-luna",
+      "stage": "review2",
+      "usage": {
+        "completion_tokens": 842,
+        "completion_tokens_details": {
+          "accepted_prediction_tokens": 0,
+          "audio_tokens": 0,
+          "reasoning_tokens": 733,
+          "rejected_prediction_tokens": 0
+        },
+        "prompt_tokens": 11859,
+        "prompt_tokens_details": {
+          "audio_tokens": 0,
+          "cache_write_tokens": 10756,
+          "cached_tokens": 1100
+        },
+        "total_tokens": 12701
+      }
     }
   ],
   "failure_kind": "structured_response",
   "findings": [
     {
-      "location": "“欢喜”部分，亚伯拉罕与麦基洗德的战事段落",
-      "severity": "major",
-      "source_quote": "“Just as in the Old Testament when Abraham was returning from the battle of Hobah.”",
-      "suggested_fix": "将“从何把战场归来时”改为“从何巴战场归来时”。",
-      "translation_quote": "“正如旧约时代，亚伯拉罕从何把战场归来时一样。”"
-    },
-    {
-      "location": "“欢喜”部分，麦基洗德祝福亚伯拉罕的段落",
-      "severity": "major",
-      "source_quote": "“Coming back from the battle Melchizedek said to him”",
-      "suggested_fix": "改为“亚伯拉罕从战场回来时，麦基洗德对他说”。",
-      "translation_quote": "“麦基洗德从战场回来时对他说”"
-    },
-    {
-      "location": "结尾段，希伯来书 10:22-24 引文",
-      "severity": "major",
-      "source_quote": "“hold fast the profession of your faith without wavering”",
-      "suggested_fix": "将“坚定持守所承认的指望，不至摇动”改为“坚定持守所承认的信仰，不至摇动”。",
-      "translation_quote": "“坚定持守所承认的指望，不至摇动”"
+      "location": "超越称义，第一段",
+      "severity": "minor",
+      "source_quote": "without the law and apart from our own strength, confidence, or sense of ability",
+      "suggested_fix": "不靠律法，不凭自己的力量、自信或能力感",
+      "translation_quote": "不靠律法，不凭自己的力量、信心或能力感"
     }
   ],
+  "finished_at": "2026-12-09T19:52:34+00:00",
   "id": "98b6bdd31eed0c58f0c2f1fb9de23bcd",
   "issue_id": "7e269c60-16a4-417b-8702-44b7166801f8",
   "language": "cmn",
@@ -182,7 +188,7 @@
     }
   },
   "protected": false,
-  "quality_score": 91,
+  "quality_score": 98,
   "rejection_reason": "Audit the full candidate against the authoritative English and substantiate each finding",
   "review_attempts": 2,
   "review_model": "gpt-6-luna",
@@ -202,7 +208,7 @@
     "total_reserved_usd": 0.091845,
     "version": 1
   },
-  "status": "in_batch",
+  "status": "complete",
   "translation_attempts": 2,
   "translation_key": "cef13a9c8cede16464ad7ba6031659bbe03e8584f0e7937dd5ff90ed9a1d0d28",
   "translation_model_actual": "gpt-6-luna"

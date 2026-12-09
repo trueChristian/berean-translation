@@ -5,7 +5,6 @@
   "autonomous_recovery": false,
   "base_html_sha256": null,
   "base_metadata_sha256": null,
-  "batch": "836bfe198e5b45018ef1d460a2bdfbad",
   "campaign": "auto-6b746399947b0029d1cb60e16e7f970748d57c54131a2f28a8fe95625b5c9979",
   "created_at": "2026-12-04T10:43:49+00:00",
   "events": [
@@ -68,25 +67,31 @@
         },
         "total_tokens": 6166
       }
+    },
+    {
+      "model": "gpt-6-luna",
+      "stage": "review2",
+      "usage": {
+        "completion_tokens": 738,
+        "completion_tokens_details": {
+          "accepted_prediction_tokens": 0,
+          "audio_tokens": 0,
+          "reasoning_tokens": 700,
+          "rejected_prediction_tokens": 0
+        },
+        "prompt_tokens": 4317,
+        "prompt_tokens_details": {
+          "audio_tokens": 0,
+          "cache_write_tokens": 3214,
+          "cached_tokens": 1100
+        },
+        "total_tokens": 5055
+      }
     }
   ],
   "failure_kind": "structured_response",
-  "findings": [
-    {
-      "location": "HTML, paragraph 6, quotation attributed to Matthew 7:22–23",
-      "severity": "major",
-      "source_quote": "I never knew you; depart from me",
-      "suggested_fix": "“मैंने तुम्हें कभी नहीं जाना; हे अधर्म करनेवालो, मुझसे दूर हो जाओ”",
-      "translation_quote": "मैंने तुमसे कभी नहीं जाना; हे अधर्म करनेवालो, मुझसे दूर हो जाओ"
-    },
-    {
-      "location": "HTML, paragraph 7, quotation attributed to Luke 19:19",
-      "severity": "major",
-      "source_quote": "The Son of man came to seek that which was lost",
-      "suggested_fix": "“मनुष्य का पुत्र खोए हुओं को ढूँढ़ने आया है”",
-      "translation_quote": "मनुष्य का पुत्र खोए हुओं को ढूँढ़ने और उनका उद्धार करने आया है"
-    }
-  ],
+  "findings": [],
+  "finished_at": "2026-12-09T19:52:30+00:00",
   "id": "70df131bc540d88037698ee01f96ac8c",
   "issue_id": "80483f58-63d9-4e25-ac7a-6dffabdec46a",
   "language": "hin",
@@ -175,7 +180,7 @@
     }
   },
   "protected": false,
-  "quality_score": 91,
+  "quality_score": 98,
   "rejection_reason": "Audit the full candidate against the authoritative English and substantiate each finding",
   "review_attempts": 2,
   "review_model": "gpt-6-luna",
@@ -195,7 +200,7 @@
     "total_reserved_usd": 0.087304,
     "version": 1
   },
-  "status": "in_batch",
+  "status": "complete",
   "translation_attempts": 2,
   "translation_key": "49a576f333a99fd4be69761166551618147b75e83bad97ee3fe4e2759ebad603",
   "translation_model_actual": "gpt-6-luna"

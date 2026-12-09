@@ -1,0 +1,21 @@
+{
+  "findings": [
+    {
+      "location": "Article, opening paragraph",
+      "severity": "minor",
+      "source_quote": "We can pass some of the blessings on to the others who are reading.",
+      "suggested_fix": "Kwa njia hii tunaweza kuwashirikisha wasomaji wengine baadhi ya baraka hizo.",
+      "translation_quote": "Kwa njia hii tunaweza kuwashirikisha baadhi ya baraka wengine wanaosoma."
+    },
+    {
+      "location": "Letter from a pastor in Illinois",
+      "severity": "minor",
+      "source_quote": "A light shined in the dungeon of my heart.",
+      "suggested_fix": "...na nuru ikaangaza katika shimo la giza la moyo wangu.",
+      "translation_quote": "...na nuru ikamulika katika shimo la moyo wangu."
+    }
+  ],
+  "outcome": "quality_pass",
+  "reason": null,
+  "stage": "review2"
+}

@@ -1,0 +1,38 @@
+{
+  "provenance": {
+    "model": "gpt-6-luna",
+    "request_id": "da0e790b-b012-4672-8a38-d557b1ff6ad8",
+    "response_id": "chatcmpl-EtHr4PdsADCMFC9RDzs1diT2rFo5z",
+    "usage": {
+      "completion_tokens": 597,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 512,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 9138,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 8035,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 9735
+    }
+  },
+  "received_at": "2026-12-09T19:52:46+00:00",
+  "result": {
+    "findings": [
+      {
+        "location": "Erster Absatz, Schriftstellenangabe",
+        "severity": "major",
+        "source_quote": "(John 5:21)",
+        "suggested_fix": "(Johannes 5,21)",
+        "translation_quote": "(1. Johannes 5,21)"
+      }
+    ],
+    "findings_complete": true,
+    "passed": false,
+    "score": 93
+  }
+}

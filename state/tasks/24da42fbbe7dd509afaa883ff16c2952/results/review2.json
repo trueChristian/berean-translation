@@ -1,0 +1,38 @@
+{
+  "provenance": {
+    "model": "gpt-6-luna",
+    "request_id": "6be43fad-dc44-4fa3-97a0-fd6873674160",
+    "response_id": "chatcmpl-EtHpixzbPXF6AfZhHmC0HMyb8D4Jh",
+    "usage": {
+      "completion_tokens": 674,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 582,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 4660,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 3557,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 5334
+    }
+  },
+  "received_at": "2026-12-09T19:52:19+00:00",
+  "result": {
+    "findings": [
+      {
+        "location": "First paragraph",
+        "severity": "minor",
+        "source_quote": "“forfeit additional lives”",
+        "suggested_fix": "«θυσιάσουν κι άλλες ζωές»",
+        "translation_quote": "«θα διακινδυνεύσουν κι άλλες ζωές»"
+      }
+    ],
+    "findings_complete": true,
+    "passed": true,
+    "score": 99
+  }
+}

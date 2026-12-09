@@ -1,0 +1,38 @@
+{
+  "provenance": {
+    "model": "gpt-6-luna",
+    "request_id": "3d99a931-7497-47c1-bf96-534b1fe8ad52",
+    "response_id": "chatcmpl-EtHqTDyDGEUfLZ2UjIyV9UFRYPDrz",
+    "usage": {
+      "completion_tokens": 707,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 570,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 4869,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 3766,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 5576
+    }
+  },
+  "received_at": "2026-12-09T19:52:43+00:00",
+  "result": {
+    "findings": [
+      {
+        "location": "Paragraphe 6",
+        "severity": "major",
+        "source_quote": "“He must be a man who loves secret alms-giving, secret prayer, secret fasting.”",
+        "suggested_fix": "« Il doit être un homme qui aime faire l’aumône en secret, prier en secret et jeûner en secret. »",
+        "translation_quote": "« Il doit être un homme qui aime donner en secret, prier en secret et jeûner en secret. »"
+      }
+    ],
+    "findings_complete": true,
+    "passed": false,
+    "score": 94
+  }
+}

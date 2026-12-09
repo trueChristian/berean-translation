@@ -5,7 +5,6 @@
   "autonomous_recovery": false,
   "base_html_sha256": null,
   "base_metadata_sha256": null,
-  "batch": "836bfe198e5b45018ef1d460a2bdfbad",
   "campaign": "auto-6b746399947b0029d1cb60e16e7f970748d57c54131a2f28a8fe95625b5c9979",
   "created_at": "2026-12-04T10:43:46+00:00",
   "events": [
@@ -68,18 +67,68 @@
         },
         "total_tokens": 25854
       }
+    },
+    {
+      "model": "gpt-6-luna",
+      "stage": "review2",
+      "usage": {
+        "completion_tokens": 1370,
+        "completion_tokens_details": {
+          "accepted_prediction_tokens": 0,
+          "audio_tokens": 0,
+          "reasoning_tokens": 853,
+          "rejected_prediction_tokens": 0
+        },
+        "prompt_tokens": 17073,
+        "prompt_tokens_details": {
+          "audio_tokens": 0,
+          "cache_write_tokens": 15970,
+          "cached_tokens": 1100
+        },
+        "total_tokens": 18443
+      }
     }
   ],
-  "failure_kind": "structured_response",
+  "failure": "Final review failed; a recovery continuation must pass admission",
+  "failure_kind": "quality_rejection",
   "findings": [
     {
-      "location": "Maandishi baada ya kichwa “Kukiri mapungufu yetu”",
+      "location": "After entering the ministry, paragraph beginning “Not pointing out particular deliverances…”",
       "severity": "major",
-      "source_quote": "“Instead of the special particularization of the sin reproved”",
-      "suggested_fix": "“Badala ya kutaja dhambi inayokemewa kwa uwazi na kwa umahususi”",
-      "translation_quote": "“Badala ya kutaja dhambi inayokemewa kwa uwazi na kwa umahususi”"
+      "source_quote": "“Not pointing out particular deliverances and punishments; not learning from them”",
+      "suggested_fix": "“Kutoonyesha kwa uwazi matendo maalumu ya Mungu ya kuokoa na adhabu; kutojifunza kutokana nayo”",
+      "translation_quote": "“Kutoonyesha wokovu na adhabu mahususi; kutojifunza kutokana navyo”"
+    },
+    {
+      "location": "After entering the ministry, paragraph beginning “Not laying to heart the sad and heavy sufferings…”",
+      "severity": "major",
+      "source_quote": "“Refined hypocrisy; desiring to appear what, indeed, we are not.”",
+      "suggested_fix": "“Unafiki wa hila; kutamani kuonekana kuwa vile tusivyo.”",
+      "translation_quote": "“Unafiki wa hila; kutamani kuonekana kuwa jinsi tulivyo, kumbe sivyo.”"
+    },
+    {
+      "location": "Loving pleasure more than God, first paragraph",
+      "severity": "major",
+      "source_quote": "“Slighting Christian admonition from any of our flocks or others, as being below us”",
+      "suggested_fix": "“Kupuuza maonyo ya Kikristo kutoka kwa yeyote katika makundi yetu au kutoka kwa wengine, kana kwamba sisi ni bora kuliko wao”",
+      "translation_quote": "“Kupuuza maonyo ya Kikristo kutoka kwa yeyote wa makundi yetu au wengine, kana kwamba hayastahili sisi”"
+    },
+    {
+      "location": "Preaching self instead of Christ, second paragraph",
+      "severity": "major",
+      "source_quote": "“they were affected by our eloquence, touched by our appeals”",
+      "suggested_fix": "“waliguswa na ufasaha wetu, wakaguswa na maombi yetu ya kuwashawishi”",
+      "translation_quote": "“waliguswa na ufasaha wetu, waliathiriwa na maombi yetu”"
+    },
+    {
+      "location": "Preaching self instead of Christ, second paragraph",
+      "severity": "major",
+      "source_quote": "“by avoiding the offense of the cross and the foolishness of preaching”",
+      "suggested_fix": "“kwa kuepuka kashfa ya msalaba na upumbavu wa kuhubiri”",
+      "translation_quote": "“kwa kuepuka kosa la msalaba na upumbavu wa kuhubiri”"
     }
   ],
+  "finished_at": "2026-12-09T19:52:30+00:00",
   "id": "6d51cbcd2ff47549a8fbd43f36535c3a",
   "issue_id": "7b66dc2b-492e-5b1f-8104-be30583e6f80",
   "language": "swa",
@@ -168,7 +217,7 @@
     }
   },
   "protected": false,
-  "quality_score": 94,
+  "quality_score": 91,
   "rejection_reason": "Audit the full candidate against the authoritative English and substantiate each finding",
   "review_attempts": 2,
   "review_model": "gpt-6-luna",
@@ -188,7 +237,7 @@
     "total_reserved_usd": 0.132121,
     "version": 1
   },
-  "status": "in_batch",
+  "status": "not_ready",
   "translation_attempts": 2,
   "translation_key": "5802d9d1eaf5cd7f5f6d378decef8569db0a51f75eb14a9490eee1909b511c7f",
   "translation_model_actual": "gpt-6-luna"

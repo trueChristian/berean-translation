@@ -1,0 +1,14 @@
+{
+  "findings": [
+    {
+      "location": "Paragraph 5, sentence beginning “therefore, we the aforesaid judges”",
+      "severity": "minor",
+      "source_quote": "“in the name; and in the behalf, of his royal majesty”",
+      "suggested_fix": "Replace “ובשמו” with “ולמענו” so the phrase reads “בשם הוד מלכותו ולמענו, בתור רוזן הולנד”.",
+      "translation_quote": "“בשם הוד מלכותו המלכותית ובשמו, בתור רוזן הולנד”"
+    }
+  ],
+  "outcome": "complete",
+  "reason": null,
+  "stage": "terminal"
+}

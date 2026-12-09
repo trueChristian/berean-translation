@@ -5,7 +5,6 @@
   "autonomous_recovery": false,
   "base_html_sha256": null,
   "base_metadata_sha256": null,
-  "batch": "836bfe198e5b45018ef1d460a2bdfbad",
   "campaign": "auto-6b746399947b0029d1cb60e16e7f970748d57c54131a2f28a8fe95625b5c9979",
   "created_at": "2026-12-04T10:43:49+00:00",
   "events": [
@@ -68,18 +67,39 @@
         },
         "total_tokens": 6177
       }
+    },
+    {
+      "model": "gpt-6-luna",
+      "stage": "review2",
+      "usage": {
+        "completion_tokens": 789,
+        "completion_tokens_details": {
+          "accepted_prediction_tokens": 0,
+          "audio_tokens": 0,
+          "reasoning_tokens": 677,
+          "rejected_prediction_tokens": 0
+        },
+        "prompt_tokens": 4302,
+        "prompt_tokens_details": {
+          "audio_tokens": 0,
+          "cache_write_tokens": 3199,
+          "cached_tokens": 1100
+        },
+        "total_tokens": 5091
+      }
     }
   ],
   "failure_kind": "structured_response",
   "findings": [
     {
-      "location": "Paragraph 7, quotation from Luke",
-      "severity": "major",
-      "source_quote": "“The Son of man came to seek that which was lost”",
-      "suggested_fix": "’’ابنِ آدم اُس چیز کو ڈھونڈنے آیا جو کھو گئی تھی‘‘",
-      "translation_quote": "’’ابنِ آدم اُس چیز کو ڈھونڈنے اور نجات دینے آیا جو کھو گئی تھی‘‘"
+      "location": "Paragraph 6, Matthew 7:22 quotation",
+      "severity": "minor",
+      "source_quote": "“And in thy name done many wonderful works?”",
+      "suggested_fix": "’’اور تیرے نام سے بہت سے حیرت انگیز کام نہیں کیے؟‘‘",
+      "translation_quote": "’’اور تیرے نام سے بہت سے معجزے نہیں دکھائے؟‘‘"
     }
   ],
+  "finished_at": "2026-12-09T19:52:39+00:00",
   "id": "c4945b5db6535c4171b91dc0f7669626",
   "issue_id": "80483f58-63d9-4e25-ac7a-6dffabdec46a",
   "language": "urd",
@@ -168,7 +188,7 @@
     }
   },
   "protected": false,
-  "quality_score": 93,
+  "quality_score": 98,
   "rejection_reason": "Audit the full candidate against the authoritative English and substantiate each finding",
   "review_attempts": 2,
   "review_model": "gpt-6-luna",
@@ -188,7 +208,7 @@
     "total_reserved_usd": 0.087305,
     "version": 1
   },
-  "status": "in_batch",
+  "status": "complete",
   "translation_attempts": 2,
   "translation_key": "49a576f333a99fd4be69761166551618147b75e83bad97ee3fe4e2759ebad603",
   "translation_model_actual": "gpt-6-luna"

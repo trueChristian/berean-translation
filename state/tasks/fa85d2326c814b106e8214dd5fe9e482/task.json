@@ -5,7 +5,6 @@
   "autonomous_recovery": false,
   "base_html_sha256": null,
   "base_metadata_sha256": null,
-  "batch": "836bfe198e5b45018ef1d460a2bdfbad",
   "campaign": "auto-6b746399947b0029d1cb60e16e7f970748d57c54131a2f28a8fe95625b5c9979",
   "created_at": "2026-12-04T10:43:46+00:00",
   "events": [
@@ -68,32 +67,39 @@
         },
         "total_tokens": 25763
       }
+    },
+    {
+      "model": "gpt-6-luna",
+      "stage": "review2",
+      "usage": {
+        "completion_tokens": 1593,
+        "completion_tokens_details": {
+          "accepted_prediction_tokens": 0,
+          "audio_tokens": 0,
+          "reasoning_tokens": 1463,
+          "rejected_prediction_tokens": 0
+        },
+        "prompt_tokens": 16784,
+        "prompt_tokens_details": {
+          "audio_tokens": 0,
+          "cache_write_tokens": 15681,
+          "cached_tokens": 1100
+        },
+        "total_tokens": 18377
+      }
     }
   ],
   "failure_kind": "structured_response",
   "findings": [
     {
-      "location": "HTML, avsnittet ”Världslighet fördärvar samvetet”, stycket om Rom. 7:14",
-      "severity": "major",
-      "source_quote": "“I am carnal, sold under sin.” Ro. 7:14",
-      "suggested_fix": "Ändra citatet till ”Jag är köttslig, såld under synden.”",
-      "translation_quote": "”Jag är köttslig, såld till synden.” Rom. 7:14"
-    },
-    {
-      "location": "HTML, avsnittet ”Världslighet fördärvar samvetet”, stycket om Romarbrevet 15:2",
-      "severity": "major",
-      "source_quote": "“Let every one of us please his neighbor for his good to edification.”",
-      "suggested_fix": "Ändra citatet till ”Var och en av oss ska leva sin nästa till behag, för hans bästa och uppbyggelse.”",
-      "translation_quote": "”Var och en av oss ska leva sin nästa till behag, till hans bästa och uppbyggelse.”"
-    },
-    {
-      "location": "HTML, avsnittet ”Världslighet fördärvar samvetet”, stycket om Gal. 6:2",
-      "severity": "major",
-      "source_quote": "“We have not borne ‘one another’s burdens, and so fulfill the law of Christ.’ Ga. 6:2”",
-      "suggested_fix": "Behåll bibelcitatet men placera hänvisningen efter det: ”Vi har inte burit ’varandras bördor och så uppfyllt Kristi lag’. Gal. 6:2”",
-      "translation_quote": "”Vi har inte burit ’varandras bördor och så uppfyllt Kristi lag’.” Gal. 6:2"
+      "location": "Efter inträdet i tjänsten, stycket om samtal med andra",
+      "severity": "minor",
+      "source_quote": "“the people of God stumbled”",
+      "suggested_fix": "Ändra ”Guds folk förleds” till ”Guds folk kommer på fall” så att det återger att de blir en stötesten för Guds folk.",
+      "translation_quote": "“Guds folk förleds”"
     }
   ],
+  "finished_at": "2026-12-09T19:52:45+00:00",
   "id": "fa85d2326c814b106e8214dd5fe9e482",
   "issue_id": "7b66dc2b-492e-5b1f-8104-be30583e6f80",
   "language": "swe",
@@ -182,7 +188,7 @@
     }
   },
   "protected": false,
-  "quality_score": 92,
+  "quality_score": 98,
   "rejection_reason": "Audit the full candidate against the authoritative English and substantiate each finding",
   "review_attempts": 2,
   "review_model": "gpt-6-luna",
@@ -202,7 +208,7 @@
     "total_reserved_usd": 0.132125,
     "version": 1
   },
-  "status": "in_batch",
+  "status": "complete",
   "translation_attempts": 2,
   "translation_key": "5802d9d1eaf5cd7f5f6d378decef8569db0a51f75eb14a9490eee1909b511c7f",
   "translation_model_actual": "gpt-6-luna"

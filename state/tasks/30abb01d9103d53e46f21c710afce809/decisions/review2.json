@@ -1,0 +1,21 @@
+{
+  "findings": [
+    {
+      "location": "HTML, paragraph 2",
+      "severity": "minor",
+      "source_quote": "“prayer-saturated, Christ-centeredness”",
+      "suggested_fix": "Replace “oração intensa e centralidade em Cristo” with “oração constante e centralidade em Cristo” to retain the sense of preaching saturated in prayer.",
+      "translation_quote": "“oração intensa e centralidade em Cristo”"
+    },
+    {
+      "location": "HTML, paragraph 12",
+      "severity": "minor",
+      "source_quote": "“Unknown to far too many of our people”",
+      "suggested_fix": "Replace “Desconhecida por muitos de nosso povo” with “Desconhecida por muitos de nosso povo, em número excessivo” or another idiomatic rendering that preserves “far too many.”",
+      "translation_quote": "“Desconhecida por muitos de nosso povo”"
+    }
+  ],
+  "outcome": "quality_pass",
+  "reason": null,
+  "stage": "review2"
+}

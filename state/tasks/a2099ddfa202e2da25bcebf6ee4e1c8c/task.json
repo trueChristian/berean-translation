@@ -5,7 +5,6 @@
   "autonomous_recovery": false,
   "base_html_sha256": null,
   "base_metadata_sha256": null,
-  "batch": "836bfe198e5b45018ef1d460a2bdfbad",
   "campaign": "auto-6b746399947b0029d1cb60e16e7f970748d57c54131a2f28a8fe95625b5c9979",
   "created_at": "2026-12-04T10:43:47+00:00",
   "events": [
@@ -68,39 +67,39 @@
         },
         "total_tokens": 17335
       }
+    },
+    {
+      "model": "gpt-6-luna",
+      "stage": "review2",
+      "usage": {
+        "completion_tokens": 1004,
+        "completion_tokens_details": {
+          "accepted_prediction_tokens": 0,
+          "audio_tokens": 0,
+          "reasoning_tokens": 831,
+          "rejected_prediction_tokens": 0
+        },
+        "prompt_tokens": 11588,
+        "prompt_tokens_details": {
+          "audio_tokens": 0,
+          "cache_write_tokens": 10485,
+          "cached_tokens": 1100
+        },
+        "total_tokens": 12592
+      }
     }
   ],
   "failure_kind": "structured_response",
   "findings": [
     {
-      "location": "Paragraph under “It’s Not Your Turn,” quotation from Galatians 3:2",
-      "severity": "major",
-      "source_quote": "“…did ye receive the Spirit by the works of the law, or by the hearing of faith?”",
-      "suggested_fix": "«أبأعمال الناموس أخذتم الروح أم بخبر الإيمان؟»",
-      "translation_quote": "«أبالإيمان سمعتم بالروح أم بأعمال الناموس؟»"
-    },
-    {
-      "location": "Final paragraph, quotation from Hebrews 10:22-24",
-      "severity": "major",
-      "source_quote": "“hold fast the profession of your faith without wavering”",
-      "suggested_fix": "«تمسكوا بإقرار إيمانكم بلا تزعزع»",
-      "translation_quote": "«تمسكوا بإقرار الرجاء راسخًا»"
-    },
-    {
-      "location": "Paragraph under “The Promise,” Abraham’s journey",
+      "location": "الفقرة تحت عنوان «ما وراء التبرير»، اقتباس يعقوب 2:22",
       "severity": "minor",
-      "source_quote": "“not knowing whither he went”",
-      "suggested_fix": "«وهو لا يعلم إلى أين يذهب»",
-      "translation_quote": "«وهو لا يعلم إلى أين يأتي»"
-    },
-    {
-      "location": "Final paragraph, quotation from 1 Peter 1:8",
-      "severity": "minor",
-      "source_quote": "“joy unspeakable and full of Glory!”",
-      "suggested_fix": "«فرح لا يُنطق به ومجيد!»",
-      "translation_quote": "«الفرح الذي لا يُنطق به ومجيد!»"
+      "source_quote": "“Seest thou how faith wrought with his works and by works was faith made perfect?”",
+      "suggested_fix": "استبدل «أفتعلمون أن الإيمان عمل مع أعماله» بـ«أفترون كيف عمل الإيمان مع أعماله»؛ فالسؤال في المصدر هو «أفترون؟» لا «أتعلمون؟».",
+      "translation_quote": "«أفتعلمون أن الإيمان عمل مع أعماله، وبالأعمال أكمل الإيمان؟»"
     }
   ],
+  "finished_at": "2026-12-09T19:52:35+00:00",
   "id": "a2099ddfa202e2da25bcebf6ee4e1c8c",
   "issue_id": "7e269c60-16a4-417b-8702-44b7166801f8",
   "language": "ara",
@@ -189,7 +188,7 @@
     }
   },
   "protected": false,
-  "quality_score": 92,
+  "quality_score": 99,
   "rejection_reason": "Audit the full candidate against the authoritative English and substantiate each finding",
   "review_attempts": 2,
   "review_model": "gpt-6-luna",
@@ -209,7 +208,7 @@
     "total_reserved_usd": 0.091835,
     "version": 1
   },
-  "status": "in_batch",
+  "status": "complete",
   "translation_attempts": 2,
   "translation_key": "cef13a9c8cede16464ad7ba6031659bbe03e8584f0e7937dd5ff90ed9a1d0d28",
   "translation_model_actual": "gpt-6-luna"

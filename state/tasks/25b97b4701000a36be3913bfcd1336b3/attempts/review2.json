@@ -1,0 +1,32 @@
+{
+  "received_at": "2026-12-09T19:52:19+00:00",
+  "response": {
+    "content": "{\"findings\":[{\"location\":\"Paragraph beginning “Christians are much less spiritual…”\",\"severity\":\"minor\",\"source_quote\":\"“much less prevalent in prayers”\",\"suggested_fix\":\"“veel minder kragtig in gebed”\",\"translation_quote\":\"“veel minder volhardend in gebed”\"}],\"findings_complete\":true,\"passed\":true,\"score\":98}",
+    "content_bytes": 329,
+    "content_evidence_truncated": false,
+    "content_sha256": "da692312495bccdf6dbd06563725d467072770203c4547ab560f377a437f8ed8",
+    "finish_reason": "stop",
+    "model": "gpt-6-luna",
+    "outcome": "structured_response",
+    "provider_failure": null,
+    "usage": {
+      "completion_tokens": 760,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 664,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 11312,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 10209,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 12072
+    }
+  },
+  "review_attempts": 2,
+  "stage": "review2",
+  "translation_attempts": 2
+}

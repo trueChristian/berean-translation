@@ -1,0 +1,42 @@
+{
+  "findings": [
+    {
+      "location": "HTML, letter from England, paragraph beginning “Volevo scrivervi”",
+      "severity": "major",
+      "source_quote": "I wear hanging veils and cape dresses and jumpers.",
+      "suggested_fix": "Indosso veli portati pendenti, abiti a mantella e maglioni.",
+      "translation_quote": "Indosso veli lunghi e abiti a mantella e salopette."
+    },
+    {
+      "location": "HTML, letter from Texas, paragraph beginning “Il cuore mi batte”",
+      "severity": "major",
+      "source_quote": "my heart for my family",
+      "suggested_fix": "...per esprimere la profondità dell’amore che provo per la mia famiglia...",
+      "translation_quote": "...per esprimere la profondità dei sentimenti che provo per la mia famiglia..."
+    },
+    {
+      "location": "HTML, letter from Texas, paragraph beginning “Il cuore mi batte”",
+      "severity": "major",
+      "source_quote": "to-big-to-be-pure ministries that daily throngs of well-meaning but led astray outreaches absorbed into the masses of no longer effective “church programs”",
+      "suggested_fix": "...i ministeri materialistici e troppo grandi per restare puri, ai quali ogni giorno si accalcano iniziative animate da buone intenzioni ma fuorviate, assorbite dalla massa di «programmi ecclesiastici» ormai inefficaci...",
+      "translation_quote": "...ai ministeri materialistici e troppo grandi per restare puri, ai quali ogni giorno si aggregano in massa opere animate da buone intenzioni ma sviate, assorbite dalla massa di «programmi ecclesiastici» ormai inefficaci..."
+    },
+    {
+      "location": "HTML, letter from Texas, paragraph beginning “Il cuore mi batte”",
+      "severity": "major",
+      "source_quote": "You are breathing life into death",
+      "suggested_fix": "State infondendo vita nella morte",
+      "translation_quote": "State ridando vita ai morti"
+    },
+    {
+      "location": "HTML, letter from Japan, final paragraph",
+      "severity": "major",
+      "source_quote": "I listed my web site above; in case you want to read my writings on it.",
+      "suggested_fix": "Ho indicato sopra il mio sito web, nel caso vogliate leggere i miei scritti che vi ho pubblicato.",
+      "translation_quote": "Ho indicato sopra il mio sito web, nel caso vogliate leggere i miei scritti pubblicati lì."
+    }
+  ],
+  "outcome": "quality_rejection",
+  "reason": null,
+  "stage": "review2"
+}

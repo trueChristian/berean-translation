@@ -1,0 +1,52 @@
+{
+  "provenance": {
+    "model": "gpt-6-luna",
+    "request_id": "c01b7677-a637-4927-9529-5722178b3568",
+    "response_id": "chatcmpl-EtHqGcDGXMZKMbNBsUIcBM9whO68u",
+    "usage": {
+      "completion_tokens": 863,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 618,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 5082,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 3979,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 5945
+    }
+  },
+  "received_at": "2026-12-09T19:52:39+00:00",
+  "result": {
+    "findings": [
+      {
+        "location": "Paragraph 2",
+        "severity": "minor",
+        "source_quote": "“tearing up things from the Outer Banks to New York City”",
+        "suggested_fix": "“आउटर बैंक्स से लेकर न्यूयॉर्क शहर तक कई जगहों पर तबाही मचाते हुए”",
+        "translation_quote": "“आउटर बैंक्स से लेकर न्यूयॉर्क शहर तक सब कुछ तहस-नहस कर दिया”"
+      },
+      {
+        "location": "Paragraph 7",
+        "severity": "minor",
+        "source_quote": "“it’s just further ahead than originally thought”",
+        "suggested_fix": "“वह बस पहले सोचे गए समय से आगे है”",
+        "translation_quote": "“वह बस हमारी सोच से कहीं आगे होती है”"
+      },
+      {
+        "location": "Paragraph 7",
+        "severity": "minor",
+        "source_quote": "“It is simply further ahead than I originally thought.”",
+        "suggested_fix": "“वह बस मेरे पहले सोचे हुए समय से आगे है।”",
+        "translation_quote": "“वह बस मेरी सोच से कहीं आगे है।”"
+      }
+    ],
+    "findings_complete": true,
+    "passed": true,
+    "score": 97
+  }
+}

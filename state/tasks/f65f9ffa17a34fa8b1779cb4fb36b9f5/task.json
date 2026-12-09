@@ -5,7 +5,6 @@
   "autonomous_recovery": false,
   "base_html_sha256": null,
   "base_metadata_sha256": null,
-  "batch": "836bfe198e5b45018ef1d460a2bdfbad",
   "campaign": "auto-6b746399947b0029d1cb60e16e7f970748d57c54131a2f28a8fe95625b5c9979",
   "created_at": "2026-12-04T10:43:46+00:00",
   "events": [
@@ -68,116 +67,47 @@
         },
         "total_tokens": 41345
       }
+    },
+    {
+      "model": "gpt-6-luna",
+      "stage": "review2",
+      "usage": {
+        "completion_tokens": 204,
+        "completion_tokens_details": {
+          "accepted_prediction_tokens": 0,
+          "audio_tokens": 0,
+          "reasoning_tokens": 0,
+          "rejected_prediction_tokens": 0
+        },
+        "prompt_tokens": 25895,
+        "prompt_tokens_details": {
+          "audio_tokens": 0,
+          "cache_write_tokens": 24792,
+          "cached_tokens": 1100
+        },
+        "total_tokens": 26099
+      }
     }
   ],
-  "failure_kind": "structured_response",
+  "failure": "Final review failed; a recovery continuation must pass admission",
+  "failure_kind": "quality_rejection",
   "findings": [
     {
-      "location": "Kifungu cha “Into the hills,” maelezo ya makazi ya watu wa milimani",
+      "location": "P: April 18, 1863, visitor time",
       "severity": "major",
-      "source_quote": "“practically unchurched”",
-      "suggested_fix": "“kwa hakika hawakuwa na huduma ya kanisa”",
-      "translation_quote": "“kwa hakika hawakuwa na huduma ya kanisa”"
+      "source_quote": "John received a caller ... at 1 a.m.",
+      "suggested_fix": "Replace “saa 1 asubuhi” with “saa 1 usiku” (or another unambiguous rendering of 1 a.m.).",
+      "translation_quote": "John alipokea mgeni ... saa 1 asubuhi."
     },
     {
-      "location": "Kifungu cha “The preacher,” kichwa",
+      "location": "P: departure from Abe’s house time",
       "severity": "major",
-      "source_quote": "“The preacher”",
-      "suggested_fix": "“Mhubiri”",
-      "translation_quote": "“Mhuni”"
-    },
-    {
-      "location": "Kifungu cha “Into the hills,” nukuu ya shajara kuhusu dada maskini",
-      "severity": "major",
-      "source_quote": "“Her husband is somewhat dissipated”",
-      "suggested_fix": "“Mumewe anakunywa pombe kupita kiasi kwa kiasi fulani”",
-      "translation_quote": "“Mumewe amezama kwa kiasi fulani katika ulevi”"
-    },
-    {
-      "location": "Kifungu cha “The preacher,” nukuu ya mfano wa laurel",
-      "severity": "major",
-      "source_quote": "“‘down with the staggers.’ This last is the name of the disease which is brought on by taking laurel.”",
-      "suggested_fix": "“‘wakiwa wamelala kwa sababu ya ugonjwa wa kutetemeka.’ Hilo ndilo jina la ugonjwa unaosababishwa na kula laurel.”",
-      "translation_quote": "“‘yakitetemeka kwa ugonjwa.’ Hilo ndilo jina la ugonjwa unaosababishwa na kula laurel.”"
-    },
-    {
-      "location": "Kifungu cha “War,” historia ya Vita vya Mapinduzi",
-      "severity": "major",
-      "source_quote": "“they had been harangued by sympathizers of the American forces for refusing to partake in the rebellion against Great Britain.”",
-      "suggested_fix": "“waliwaudhiwa kwa maneno na wafuasi wa majeshi ya Amerika kwa kukataa kushiriki katika uasi dhidi ya Uingereza.”",
-      "translation_quote": "“waliwakashifu kwa maneno wafuasi wa majeshi ya Amerika kwa kukataa kushiriki katika uasi dhidi ya Uingereza.”"
-    },
-    {
-      "location": "Kifungu cha “Underground Railroad,” muda wa mgeni kufika",
-      "severity": "major",
-      "source_quote": "“at 1 a.m.”",
-      "suggested_fix": "“saa 1”",
-      "translation_quote": "“saa 1 asubuhi”"
-    },
-    {
-      "location": "Kifungu cha “Underground Railroad,” muda wa kundi kuondoka nyumbani kwa Abe",
-      "severity": "major",
-      "source_quote": "“Leaving Abe’s house about 11 p.m.”",
-      "suggested_fix": "“Baada ya kuondoka nyumbani kwa Abe karibu saa 11 usiku”",
-      "translation_quote": "“Baada ya kuondoka nyumbani kwa Abe karibu saa 11 jioni”"
-    },
-    {
-      "location": "Kifungu cha “John’s final days,” tarehe na eneo",
-      "severity": "major",
-      "source_quote": "“In 1864 he made a trip to Hagerstown, Indiana”",
-      "suggested_fix": "“Mwaka wa 1864 alisafiri hadi Hagerstown, Indiana”",
-      "translation_quote": "“Mwaka wa 1864 alisafiri hadi Hagerstown, Indiana”"
-    },
-    {
-      "location": "Kifungu cha “John’s final days,” nukuu ya hotuba ya mwisho",
-      "severity": "major",
-      "source_quote": "“to give knowledge to all around that one has not only been, but now is every day, with Jesus.”",
-      "suggested_fix": "“kuwajulisha wote wanaotuzunguka kwamba mtu amekuwa pamoja na Yesu, na kwamba sasa yuko pamoja naye kila siku.”",
-      "translation_quote": "“kuwajulisha wote wanaotuzunguka kwamba mtu amekuwa pamoja na Yesu, na kwamba sasa yuko pamoja naye kila siku.”"
-    },
-    {
-      "location": "Kifungu cha “John’s final days,” jinsi John alivyosafiri hadi Maryland",
-      "severity": "major",
-      "source_quote": "“he took the train back to Maryland”",
-      "suggested_fix": "“alisafiri kwa treni kurudi Maryland”",
-      "translation_quote": "“alipanda treni kurudi Maryland”"
-    },
-    {
-      "location": "Kifungu cha “John’s final days,” wakati wa safari ya Juni 15",
-      "severity": "major",
-      "source_quote": "“John went on Nell a few miles”",
-      "suggested_fix": "“John alisafiri na Nell umbali wa maili chache”",
-      "translation_quote": "“John alienda na Nell umbali wa maili chache”"
-    },
-    {
-      "location": "Kifungu cha “John’s final days,” maelezo kuhusu rafiki aliyekuwa hatarini",
-      "severity": "major",
-      "source_quote": "“a non-Brethren friend”",
-      "suggested_fix": "“rafiki ambaye hakuwa Mjumbe wa Brethren”",
-      "translation_quote": "“rafiki yake ambaye hakuwa Mbrethren”"
-    },
-    {
-      "location": "Kifungu cha “John’s final days,” maelezo ya kifo cha John",
-      "severity": "major",
-      "source_quote": "“his adherence to the principles of the kingdom of God certainly led up to his death.”",
-      "suggested_fix": "“kushikamana kwake na kanuni za ufalme wa Mungu bila shaka kulichangia kifo chake.”",
-      "translation_quote": "“kushikamana kwake na kanuni za ufalme wa Mungu bila shaka kuliongoza hadi kwenye kifo chake.”"
-    },
-    {
-      "location": "Kifungu cha “Dying at his post,” hitimisho la mwandishi",
-      "severity": "major",
-      "source_quote": "“May you and I follow him as he followed Christ.”",
-      "suggested_fix": "“Wewe na mimi na tumfuate kama alivyomfuata Kristo.”",
-      "translation_quote": "“Wewe na mimi na tumfuate kama alivyomfuata Kristo.”"
-    },
-    {
-      "location": "Kifungu cha “True Patriotism,” nukuu kuhusu upendo wa nchi",
-      "severity": "major",
-      "source_quote": "“Out of these affections spring the subordinate love for one’s country”",
-      "suggested_fix": "“Kutokana na mapenzi haya hutoka upendo wa nchi ulio wa pili”",
-      "translation_quote": "“Kutokana na mapenzi haya hutoka upendo wa pili kwa nchi ya mtu”"
+      "source_quote": "Leaving Abe’s house about 11 p.m.",
+      "suggested_fix": "Replace “karibu saa 11 usiku” with a rendering that preserves 11 p.m., such as “karibu saa 11 jioni (11 p.m.)”.",
+      "translation_quote": "Baada ya kuondoka nyumbani kwa Abe karibu saa 11 usiku"
     }
   ],
+  "finished_at": "2026-12-09T19:52:45+00:00",
   "id": "f65f9ffa17a34fa8b1779cb4fb36b9f5",
   "issue_id": "7b66dc2b-492e-5b1f-8104-be30583e6f80",
   "language": "swa",
@@ -266,7 +196,7 @@
     }
   },
   "protected": false,
-  "quality_score": 89,
+  "quality_score": 93,
   "rejection_reason": "Audit the full candidate against the authoritative English and substantiate each finding",
   "review_attempts": 2,
   "review_model": "gpt-6-luna",
@@ -286,7 +216,7 @@
     "total_reserved_usd": 0.13866,
     "version": 1
   },
-  "status": "in_batch",
+  "status": "not_ready",
   "translation_attempts": 2,
   "translation_key": "a3b0a00deb134fb89d39ee5e44a6022c9c017d6650aa8d079ae1240a2237c1a6",
   "translation_model_actual": "gpt-6-luna"

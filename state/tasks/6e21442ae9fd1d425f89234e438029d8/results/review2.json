@@ -1,0 +1,45 @@
+{
+  "provenance": {
+    "model": "gpt-6-luna",
+    "request_id": "0e9210b8-4a64-4a33-974b-339eb561c831",
+    "response_id": "chatcmpl-EtHpbDQcY8CSixgJ5U6MVVOZntyw1",
+    "usage": {
+      "completion_tokens": 888,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 704,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 4897,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 3794,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 5785
+    }
+  },
+  "received_at": "2026-12-09T19:52:30+00:00",
+  "result": {
+    "findings": [
+      {
+        "location": "First paragraph, Philippians 4:6–7 quotation",
+        "severity": "minor",
+        "source_quote": "let your requests be made known unto God",
+        "suggested_fix": "Vervang ‘uw verlangens’ door ‘uw verzoeken’ of ‘uw vragen’ om de betekenis van requests nauwkeuriger weer te geven.",
+        "translation_quote": "laat ... uw verlangens ... bekend worden bij God"
+      },
+      {
+        "location": "First paragraph, Philippians 4:6–7 quotation",
+        "severity": "minor",
+        "source_quote": "by prayer and thanksgiving",
+        "suggested_fix": "Laat ‘smeking’ weg, bijvoorbeeld: ‘door gebed en dankzegging’.",
+        "translation_quote": "door gebed en smeking, met dankzegging"
+      }
+    ],
+    "findings_complete": true,
+    "passed": true,
+    "score": 98
+  }
+}

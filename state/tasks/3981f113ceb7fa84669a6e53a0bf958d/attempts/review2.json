@@ -1,0 +1,32 @@
+{
+  "received_at": "2026-12-09T19:52:22+00:00",
+  "response": {
+    "content": "{\"findings\":[{\"location\":\"দ্বিতীয় উদ্ধৃতি, “your life is too sublime”\",\"severity\":\"minor\",\"source_quote\":\"“the life you live is too sublime”\",\"suggested_fix\":\"“আপনার জীবনযাপন খুবই উচ্চমার্গীয়।”\",\"translation_quote\":\"“আপনার জীবনযাপন বড় বেশি মহিমান্বিত।”\"}],\"findings_complete\":true,\"passed\":true,\"score\":98}",
+    "content_bytes": 477,
+    "content_evidence_truncated": false,
+    "content_sha256": "9ce73bbde7e35294b392c3f4cfab386bf8ecf1cb1dbb44413adf1773bf482581",
+    "finish_reason": "stop",
+    "model": "gpt-6-luna",
+    "outcome": "structured_response",
+    "provider_failure": null,
+    "usage": {
+      "completion_tokens": 934,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 824,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 8053,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 6950,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 8987
+    }
+  },
+  "review_attempts": 2,
+  "stage": "review2",
+  "translation_attempts": 2
+}

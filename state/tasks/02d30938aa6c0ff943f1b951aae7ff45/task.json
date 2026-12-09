@@ -5,7 +5,6 @@
   "autonomous_recovery": false,
   "base_html_sha256": null,
   "base_metadata_sha256": null,
-  "batch": "836bfe198e5b45018ef1d460a2bdfbad",
   "campaign": "auto-6b746399947b0029d1cb60e16e7f970748d57c54131a2f28a8fe95625b5c9979",
   "created_at": "2026-12-04T10:43:46+00:00",
   "events": [
@@ -68,18 +67,46 @@
         },
         "total_tokens": 4949
       }
+    },
+    {
+      "model": "gpt-6-luna",
+      "stage": "review2",
+      "usage": {
+        "completion_tokens": 780,
+        "completion_tokens_details": {
+          "accepted_prediction_tokens": 0,
+          "audio_tokens": 0,
+          "reasoning_tokens": 602,
+          "rejected_prediction_tokens": 0
+        },
+        "prompt_tokens": 3660,
+        "prompt_tokens_details": {
+          "audio_tokens": 0,
+          "cache_write_tokens": 2557,
+          "cached_tokens": 1100
+        },
+        "total_tokens": 4440
+      }
     }
   ],
   "failure_kind": "structured_response",
   "findings": [
     {
-      "location": "Första citatet; stycket som börjar ”När vi tänker på ståthållarens andra taktik”",
-      "severity": "major",
-      "source_quote": "“forty pious youths”; “These forty youths”",
-      "suggested_fix": "Ändra ”fyrtio fromma unga män” till ”fyrtio fromma ungdomar” i citatet och ”Dessa fyrtio unga män” till ”Dessa fyrtio ungdomar” i det senare stycket. Källtexten anger inte att de fyrtio var män.",
-      "translation_quote": "“fyrtio fromma unga män”; “Dessa fyrtio unga män skulle ha hotats”"
+      "location": "Paragraph 6",
+      "severity": "minor",
+      "source_quote": "All were probably hoping for a long life of service to the Lord Jesus",
+      "suggested_fix": "Alla hoppades förmodligen på ett långt liv i tjänst för Herren Jesus",
+      "translation_quote": "Alla hoppades förmodligen på ett långt liv i tjänst för Herren Jesus"
+    },
+    {
+      "location": "Paragraph 7",
+      "severity": "minor",
+      "source_quote": "accusing us of being somehow “holier than thou,”",
+      "suggested_fix": "anklaga oss för att på något sätt tro att vi är ”heligare än andra”,",
+      "translation_quote": "anklaga oss för att på något sätt vara ”heligare än du”"
     }
   ],
+  "finished_at": "2026-12-09T19:52:15+00:00",
   "id": "02d30938aa6c0ff943f1b951aae7ff45",
   "issue_id": "7b66dc2b-492e-5b1f-8104-be30583e6f80",
   "language": "swe",
@@ -168,7 +195,7 @@
     }
   },
   "protected": false,
-  "quality_score": 92,
+  "quality_score": 97,
   "rejection_reason": "Audit the full candidate against the authoritative English and substantiate each finding",
   "review_attempts": 2,
   "review_model": "gpt-6-luna",
@@ -188,7 +215,7 @@
     "total_reserved_usd": 0.0871,
     "version": 1
   },
-  "status": "in_batch",
+  "status": "complete",
   "translation_attempts": 2,
   "translation_key": "4d44ee4a03ce4a3c78d6b5e643104a7d00efaea42722376167f72f3ee1951f7e",
   "translation_model_actual": "gpt-6-luna"

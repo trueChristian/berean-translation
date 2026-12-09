@@ -1,0 +1,14 @@
+{
+  "findings": [
+    {
+      "location": "Article HTML, quotation of Revelation 3:20",
+      "severity": "major",
+      "source_quote": "I will come in to him, and will sup with him,",
+      "suggested_fix": "entrarei nele e cearei com ele,",
+      "translation_quote": "entrarei em sua casa e cearei com ele,"
+    }
+  ],
+  "outcome": "not_ready",
+  "reason": "Final review failed; a recovery continuation must pass admission",
+  "stage": "terminal"
+}

@@ -1,0 +1,35 @@
+{
+  "findings": [
+    {
+      "location": "Paragraf pembuka",
+      "severity": "major",
+      "source_quote": "“A man who refused to vacate, moved his wife up the ladder to their attic”",
+      "suggested_fix": "“Seorang pria yang menolak mengungsi menaikkan istrinya melalui tangga ke loteng mereka”",
+      "translation_quote": "“Seorang pria yang menolak mengungsi menaiki tangga sambil membawa istrinya ke loteng mereka”"
+    },
+    {
+      "location": "Paragraf tentang stres dan kuk Kristus",
+      "severity": "major",
+      "source_quote": "“Christ does affirm that His yoke is easy, but this extends no guarantee that our load will be removed.”",
+      "suggested_fix": "“Kristus memang menegaskan bahwa kuk-Nya enak, tetapi hal ini sama sekali tidak menjamin bahwa beban kita akan diangkat.”",
+      "translation_quote": "“Kristus memang menegaskan bahwa kuk-Nya enak, tetapi ini bukan jaminan bahwa beban kita akan diangkat.”"
+    },
+    {
+      "location": "Paragraf tentang pekerjaan dan istirahat",
+      "severity": "major",
+      "source_quote": "“There is a time to trim out good things and good people from our lives.”",
+      "suggested_fix": "“Ada saatnya kita perlu memangkas hal-hal baik dan orang-orang baik dari hidup kita.”",
+      "translation_quote": "“Ada saatnya kita perlu memangkas hal-hal baik dan orang-orang baik dari hidup kita.”"
+    },
+    {
+      "location": "Paragraf tentang fakta kehidupan",
+      "severity": "major",
+      "source_quote": "“These facts must not be deemed as handicaps but embraced in faith and accepted, even if we created them ourselves.”",
+      "suggested_fix": "“Fakta-fakta ini tidak boleh dianggap sebagai hambatan, melainkan harus dirangkul dengan iman dan diterima, bahkan jika kita sendiri yang menciptakannya.”",
+      "translation_quote": "“Fakta-fakta ini tidak boleh dianggap sebagai hambatan, melainkan harus diterima dengan iman, bahkan jika kita sendiri yang menciptakannya.”"
+    }
+  ],
+  "outcome": "not_ready",
+  "reason": "Final review failed; a recovery continuation must pass admission",
+  "stage": "terminal"
+}

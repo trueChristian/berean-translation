@@ -1,0 +1,21 @@
+{
+  "findings": [
+    {
+      "location": "Абзац, начинающийся «Божье правило — день за днём»",
+      "severity": "major",
+      "source_quote": "“as thy days, so shall thy strength be” (Deuteronomy 33:25).",
+      "suggested_fix": "«как дни твои, такова будет и сила твоя» (Второзаконие 33:25).",
+      "translation_quote": "«как дни твои, будет и умножаться крепость твоя» (Второзаконие 33:25)."
+    },
+    {
+      "location": "Абзац, начинающийся «И если кто-то сознаёт»",
+      "severity": "major",
+      "source_quote": "“sin is only blotted out of remembrance, both of God and the soul”",
+      "suggested_fix": "«грех изглаживается из памяти Бога и души лишь тогда, когда он исповедан и омыт кровью Иисуса»",
+      "translation_quote": "«грех стирается из памяти и Бога, и души лишь тогда, когда он исповедан и омыт кровью Иисуса»"
+    }
+  ],
+  "outcome": "quality_rejection",
+  "reason": null,
+  "stage": "review2"
+}

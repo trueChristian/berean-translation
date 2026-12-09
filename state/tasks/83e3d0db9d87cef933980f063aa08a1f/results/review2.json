@@ -1,0 +1,52 @@
+{
+  "provenance": {
+    "model": "gpt-6-luna",
+    "request_id": "e72413df-9752-4fb1-9122-2969d0f66218",
+    "response_id": "chatcmpl-EtHqCybY7tLwFTh9QPzvcEYXhJMCG",
+    "usage": {
+      "completion_tokens": 1497,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 1165,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 15862,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 14759,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 17359
+    }
+  },
+  "received_at": "2026-12-09T19:52:32+00:00",
+  "result": {
+    "findings": [
+      {
+        "location": "After entering the ministry, paragraph beginning “Fruitless conversations”",
+        "severity": "major",
+        "source_quote": "“Carnal familiarity with natural, wicked, and malignant men”",
+        "suggested_fix": "Replace «أناس طبيعيين» with «أناس غير متجددين» (or another established Arabic rendering of “natural” in this theological sense).",
+        "translation_quote": "«المخالطة الجسدية لأناس طبيعيين أشرار وخبيثين»"
+      },
+      {
+        "location": "Loving pleasure more than God, first paragraph",
+        "severity": "minor",
+        "source_quote": "“we have been more ready to speak of them than to them or to God for them.”",
+        "suggested_fix": "Replace «والاستعداد للحديث عنهم» with «وكوننا أسرع إلى الحديث عنهم» to express readiness rather than preparation.",
+        "translation_quote": "«والاستعداد للحديث عنهم أكثر من الحديث إليهم أو إلى الله لأجلهم»"
+      },
+      {
+        "location": "Loving pleasure more than God, first paragraph",
+        "severity": "minor",
+        "source_quote": "“Slighting Christian admonition from any of our flocks or others”",
+        "suggested_fix": "Replace «الوعظ المسيحي» with «النصح المسيحي» or «التوبيخ المسيحي» in this context of receiving admonition.",
+        "translation_quote": "«والاستخفاف بالوعظ المسيحي من أي فرد من رعيتنا أو غيرهم»"
+      }
+    ],
+    "findings_complete": true,
+    "passed": false,
+    "score": 94
+  }
+}

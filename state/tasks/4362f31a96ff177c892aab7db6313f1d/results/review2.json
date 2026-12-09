@@ -1,0 +1,45 @@
+{
+  "provenance": {
+    "model": "gpt-6-luna",
+    "request_id": "61109b16-9c9c-4788-9153-0fe0516f0d7f",
+    "response_id": "chatcmpl-EtHqoz3nAkGWE11Z4GO2SgPld8xRB",
+    "usage": {
+      "completion_tokens": 884,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 673,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 4714,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 3611,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 5598
+    }
+  },
+  "received_at": "2026-12-09T19:52:24+00:00",
+  "result": {
+    "findings": [
+      {
+        "location": "פסקאות 1–2, 8; תרגום המונח “legalistic”",
+        "severity": "minor",
+        "source_quote": "“legalistic”",
+        "suggested_fix": "השתמשו בעקביות במונח עברי טבעי וברור, כגון ״חוקי״ או ״דבק בחוק״, בהתאם להקשר.",
+        "translation_quote": "״חוקיקני״; ״חוקנות״"
+      },
+      {
+        "location": "פסקה 2",
+        "severity": "minor",
+        "source_quote": "“composed of prayer-saturated, Christ-centeredness”",
+        "suggested_fix": "נסחו באופן טבעי יותר, למשל: ״עשויה מתפילה רבה וממוקדת במשיח״.",
+        "translation_quote": "״מורכבת מתפילה מרובה וממרכוז במשיח״"
+      }
+    ],
+    "findings_complete": true,
+    "passed": true,
+    "score": 97
+  }
+}

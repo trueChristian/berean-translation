@@ -5,7 +5,6 @@
   "autonomous_recovery": false,
   "base_html_sha256": null,
   "base_metadata_sha256": null,
-  "batch": "836bfe198e5b45018ef1d460a2bdfbad",
   "campaign": "auto-6b746399947b0029d1cb60e16e7f970748d57c54131a2f28a8fe95625b5c9979",
   "created_at": "2026-12-04T10:43:48+00:00",
   "events": [
@@ -68,18 +67,39 @@
         },
         "total_tokens": 5416
       }
+    },
+    {
+      "model": "gpt-6-luna",
+      "stage": "review2",
+      "usage": {
+        "completion_tokens": 1048,
+        "completion_tokens_details": {
+          "accepted_prediction_tokens": 0,
+          "audio_tokens": 0,
+          "reasoning_tokens": 895,
+          "rejected_prediction_tokens": 0
+        },
+        "prompt_tokens": 3925,
+        "prompt_tokens_details": {
+          "audio_tokens": 0,
+          "cache_write_tokens": 2822,
+          "cached_tokens": 1100
+        },
+        "total_tokens": 4973
+      }
     }
   ],
   "failure_kind": "structured_response",
   "findings": [
     {
-      "location": "Paragraphs 1–2",
-      "severity": "major",
-      "source_quote": "“the papists (Roman Catholics.)”; “the deceitful papists”; “the tyrannous papists.”",
-      "suggested_fix": "Replace each use of אפיפיורים with קתולים (or קתולים רומים), including the forms in “האפיפיורים הרמאים” and “האפיפיורים העריצים,” so the text refers to Catholics, not popes.",
-      "translation_quote": "“מידי האפיפיורים (הקתולים הרומים)”; “מידי האפיפיורים הרמאים”; “לאפיפיורים העריצים”"
+      "location": "Paragraph 5, sentence beginning “therefore, we the aforesaid judges”",
+      "severity": "minor",
+      "source_quote": "“in the name; and in the behalf, of his royal majesty”",
+      "suggested_fix": "Replace “ובשמו” with “ולמענו” so the phrase reads “בשם הוד מלכותו ולמענו, בתור רוזן הולנד”.",
+      "translation_quote": "“בשם הוד מלכותו המלכותית ובשמו, בתור רוזן הולנד”"
     }
   ],
+  "finished_at": "2026-12-09T19:52:20+00:00",
   "id": "26f7927ccc96daffe30838fe7d317ae7",
   "issue_id": "7e2fda69-4f9b-450f-815c-39c3200bb634",
   "language": "heb",
@@ -168,7 +188,7 @@
     }
   },
   "protected": false,
-  "quality_score": 91,
+  "quality_score": 96,
   "rejection_reason": "Audit the full candidate against the authoritative English and substantiate each finding",
   "review_attempts": 2,
   "review_model": "gpt-6-luna",
@@ -188,7 +208,7 @@
     "total_reserved_usd": 0.087233,
     "version": 1
   },
-  "status": "in_batch",
+  "status": "complete",
   "translation_attempts": 2,
   "translation_key": "ea7a614a1e9d033f6c9e309c7472813f2baad5cff70216aded282159dcdbd7ab",
   "translation_model_actual": "gpt-6-luna"

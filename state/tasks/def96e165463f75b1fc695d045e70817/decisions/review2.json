@@ -1,0 +1,14 @@
+{
+  "findings": [
+    {
+      "location": "HTML, paragraph beginning «Når vi ser på den andre taktikken»",
+      "severity": "minor",
+      "source_quote": "accusing us of being somehow “holier than thou,”",
+      "suggested_fix": "beskylde oss for å opptre som om vi er «helligere enn andre»,",
+      "translation_quote": "beskylde oss for å mene at vi er «helligere enn andre»,"
+    }
+  ],
+  "outcome": "quality_pass",
+  "reason": null,
+  "stage": "review2"
+}

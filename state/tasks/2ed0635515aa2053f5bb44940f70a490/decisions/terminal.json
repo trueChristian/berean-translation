@@ -1,0 +1,21 @@
+{
+  "findings": [
+    {
+      "location": "Paragraf tentang visi bagi rumah tangga",
+      "severity": "minor",
+      "source_quote": "“When we begin to sigh and cry unto God with a longing aspiration”",
+      "suggested_fix": "“Ketika kita mulai meratap dan berseru kepada Allah dengan kerinduan yang mendalam”",
+      "translation_quote": "“Ketika kita mulai mengeluh dan berseru kepada Allah dengan kerinduan yang mendalam”"
+    },
+    {
+      "location": "Paragraf tentang visi bagi rumah tangga",
+      "severity": "minor",
+      "source_quote": "“our homes lack substance and direction”",
+      "suggested_fix": "“rumah tangga kita kekurangan substansi dan arah”",
+      "translation_quote": "“rumah tangga kita kekurangan keteguhan dan arah”"
+    }
+  ],
+  "outcome": "complete",
+  "reason": null,
+  "stage": "terminal"
+}

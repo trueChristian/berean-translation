@@ -1,0 +1,38 @@
+{
+  "provenance": {
+    "model": "gpt-6-luna",
+    "request_id": "cb702e71-d9a5-4746-b2f5-df41b9f2b6fb",
+    "response_id": "chatcmpl-EtHpb3y3zIrh6etICu7ktxIfI7S6f",
+    "usage": {
+      "completion_tokens": 631,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 512,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 4620,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 3517,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 5251
+    }
+  },
+  "received_at": "2026-12-09T19:52:35+00:00",
+  "result": {
+    "findings": [
+      {
+        "location": "HTML, paragraph 12",
+        "severity": "minor",
+        "source_quote": "“It seems that there is a lot of shaking going on these days in many churches and Christian circles.”",
+        "suggested_fix": "«Parece que en estos días hay muchas sacudidas en muchas iglesias y círculos cristianos.»",
+        "translation_quote": "«Parece que en estos días hay mucho movimiento en muchas iglesias y círculos cristianos.»"
+      }
+    ],
+    "findings_complete": true,
+    "passed": true,
+    "score": 98
+  }
+}

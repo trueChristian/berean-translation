@@ -1,0 +1,14 @@
+{
+  "findings": [
+    {
+      "location": "Opening paragraph",
+      "severity": "major",
+      "source_quote": "“the unquestioning trust of those whose love puts the tenderest construction on much that the world exaggerates and distorts”",
+      "suggested_fix": "Replace the clause with: ״ומתמסרים לאמון חסר סייג באנשים שאהבתם גורמת להם לפרש בנדיבות דברים רבים שהעולם מגזים בהם ומעוות את משמעותם״",
+      "translation_quote": "״ומתמסרים לאמון חסר סייג של אוהבים, שפירושם העדין ביותר הוא מה שהעולם מגזים בו ומעוות אותו״"
+    }
+  ],
+  "outcome": "not_ready",
+  "reason": "Final review failed; a recovery continuation must pass admission",
+  "stage": "terminal"
+}

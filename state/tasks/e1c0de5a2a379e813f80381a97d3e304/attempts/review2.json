@@ -1,0 +1,32 @@
+{
+  "received_at": "2026-12-09T19:52:42+00:00",
+  "response": {
+    "content": "{\"findings\":[{\"location\":\"First section, numbered list item 1\",\"severity\":\"minor\",\"source_quote\":\"A pastor must be sound and uncorrupt in his doctrine\",\"suggested_fix\":\"پاسبان کو اپنی تعلیم میں صحیح اور بے عیب ہونا چاہیے\",\"translation_quote\":\"پاسبان کو اپنے عقیدے میں صحیح اور بے عیب ہونا چاہیے\"},{\"location\":\"Second section, paragraph beginning “Christians, ‘The time is short’”\",\"severity\":\"minor\",\"source_quote\":\"they that use this world, as not abusing it\",\"suggested_fix\":\"اور دنیا کو استعمال کرنے والے ایسے ہوں کہ اس کا ناجائز استعمال نہ کریں\",\"translation_quote\":\"دنیا سے فائدہ اٹھانے والے ایسے کہ اس میں منہمک نہ ہوں\"}],\"findings_complete\":true,\"passed\":true,\"score\":97}",
+    "content_bytes": 866,
+    "content_evidence_truncated": false,
+    "content_sha256": "a31b508dcf906c666fffdb5664891aab3a73c06d5844c7107699d6e4afde3f08",
+    "finish_reason": "stop",
+    "model": "gpt-6-luna",
+    "outcome": "structured_response",
+    "provider_failure": null,
+    "usage": {
+      "completion_tokens": 825,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 637,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 11427,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 10324,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 12252
+    }
+  },
+  "review_attempts": 2,
+  "stage": "review2",
+  "translation_attempts": 2
+}

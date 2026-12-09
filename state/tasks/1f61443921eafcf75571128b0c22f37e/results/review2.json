@@ -1,0 +1,52 @@
+{
+  "provenance": {
+    "model": "gpt-6-luna",
+    "request_id": "b15da381-55e1-4757-823c-6cd1dbe8df18",
+    "response_id": "chatcmpl-EtHqNrBaq28S5ovGSrhXFBVLxtbJf",
+    "usage": {
+      "completion_tokens": 359,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 0,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 6848,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 5745,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 7207
+    }
+  },
+  "received_at": "2026-12-09T19:52:18+00:00",
+  "result": {
+    "findings": [
+      {
+        "location": "Quoted letter, first paragraph",
+        "severity": "major",
+        "source_quote": "“Tonight my books and students’ report cards must wait, for I am going to have a good talk with you.”",
+        "suggested_fix": "Vanaand sal my boeke en my studente se rapportkaarte moet wag, want ek gaan ’n goeie gesprek met jou hê.",
+        "translation_quote": "“Vanaand sal my boeke en studente se rapportkaarte moet wag, want ek gaan ’n goeie gesprek met jou hê.”"
+      },
+      {
+        "location": "Quoted letter, paragraph beginning “I think you would consider me...”",
+        "severity": "major",
+        "source_quote": "“...if I thought the peas would pick themselves...”",
+        "suggested_fix": "...as ek gedink het die ertjies sou hulself pluk...",
+        "translation_quote": "...as ek gedink het die ertjies sou hulself pluk..."
+      },
+      {
+        "location": "Quoted letter, paragraph beginning “I would be deluded...”",
+        "severity": "major",
+        "source_quote": "“I would be deluded to think that fruits of love would hop into my lap without any effort, or to think that there will likely not be any fruit of love.”",
+        "suggested_fix": "Ek sou myself mislei as ek dink die vrugte van liefde sal sonder enige moeite in my skoot spring, of as ek dink dat daar waarskynlik geen vrugte van liefde sal wees nie.",
+        "translation_quote": "Ek sou myself mislei as ek dink die vrugte van liefde sal sonder enige moeite in my skoot spring, of as ek dink dat daar waarskynlik geen vrugte van liefde sal wees nie."
+      }
+    ],
+    "findings_complete": true,
+    "passed": false,
+    "score": 89
+  }
+}

@@ -5,7 +5,6 @@
   "autonomous_recovery": false,
   "base_html_sha256": null,
   "base_metadata_sha256": null,
-  "batch": "836bfe198e5b45018ef1d460a2bdfbad",
   "campaign": "auto-6b746399947b0029d1cb60e16e7f970748d57c54131a2f28a8fe95625b5c9979",
   "created_at": "2026-12-04T10:43:48+00:00",
   "events": [
@@ -68,25 +67,53 @@
         },
         "total_tokens": 15303
       }
+    },
+    {
+      "model": "gpt-6-luna",
+      "stage": "review2",
+      "usage": {
+        "completion_tokens": 1074,
+        "completion_tokens_details": {
+          "accepted_prediction_tokens": 0,
+          "audio_tokens": 0,
+          "reasoning_tokens": 748,
+          "rejected_prediction_tokens": 0
+        },
+        "prompt_tokens": 10087,
+        "prompt_tokens_details": {
+          "audio_tokens": 0,
+          "cache_write_tokens": 8984,
+          "cached_tokens": 1100
+        },
+        "total_tokens": 11161
+      }
     }
   ],
   "failure_kind": "structured_response",
   "findings": [
     {
-      "location": "آخری پیراگراف، سیمینار کے لفظ کی تمہید",
-      "severity": "major",
-      "source_quote": "“Here is something I wrote while in Ephrata. It applied a bit to me and to what I heard when my dad was there. It is the word SEMINAR.”",
-      "suggested_fix": "یہ جملہ یوں درست کریں: ”یہ وہ چیز ہے جو میں نے ایفراتا میں رہتے ہوئے لکھی تھی۔ یہ کچھ حد تک مجھ پر اور اُس بات پر صادق آتی تھی جو میں نے اُس وقت سنی جب میرے والد وہاں تھے۔ یہ لفظ SEMINAR ہے۔“",
-      "translation_quote": "یہ وہ چیز ہے جو میں نے ایفراتا میں رہتے ہوئے لکھی تھی۔ یہ کچھ حد تک مجھ پر اور اُس بات پر صادق آتی تھی جو میں نے وہاں اپنے والد کے ہونے کے دوران سنی۔ یہ لفظ ”سیمینار“ ہے۔"
+      "location": "Paragraph beginning “Let no man despise thy youth”",
+      "severity": "minor",
+      "source_quote": "“give me as many spankings as you want to”",
+      "suggested_fix": "“آپ جتنی چاہیں مجھے چھڑیاں لگائیں”",
+      "translation_quote": "”آپ جتنی چاہیں مجھے سزا دیں“"
     },
     {
-      "location": "آخری نظم، SEMINAR کے حروف کی توضیح",
-      "severity": "major",
-      "source_quote": "“SEMInar”: S—Singing; E—Encouraging; M—Memories; I—Inspiration; N—New Zeal; A—Arrangements; R—Resting",
-      "suggested_fix": "حروفِ تہجی اور ان کے انگریزی الفاظ کو جوں کا توں رکھتے ہوئے ہر لفظ کا اردو مفہوم ساتھ دیں، مثلاً: S—گیت گانا، E—حوصلہ افزا، M—یادیں، I—الہام، N—نیا جوش، A—انتظامات، R—آرام کرنا۔",
-      "translation_quote": "S گیت گانا؛ E حوصلہ افزائی؛ M یادیں؛ I الہام؛ N نیا جوش؛ A ترتیبات؛ R آرام کرنا"
+      "location": "Paragraph beginning “I had fallen so much into sin”",
+      "severity": "minor",
+      "source_quote": "“Even an Aunt and Uncle came to talk to me.”",
+      "suggested_fix": "“یہاں تک کہ ایک خالہ/پھوپھی اور ایک ماموں/چچا بھی مجھ سے بات کرنے آئے۔”",
+      "translation_quote": "”ایک خالہ اور ایک ماموں بھی مجھ سے بات کرنے آئے۔“"
+    },
+    {
+      "location": "Final poem, class=\"poem\"",
+      "severity": "minor",
+      "source_quote": "The English initials spell “SEMINAR”: “Singing / Encouraging / Memories / Inspiration / New Zeal / Arrangements / Resting.”",
+      "suggested_fix": "Keep the English initials and add the corresponding English words alongside the Urdu translations, so the acrostic is understandable and its stated spelling is preserved.",
+      "translation_quote": "“Sگیت گانا / Eحوصلہ افزائی کرنا / Mیادیں / Iترغیب / Nنیا جوش / Aانتظامات / Rآرام کرنا”"
     }
   ],
+  "finished_at": "2026-12-09T19:52:33+00:00",
   "id": "898f49016fc561b38e8aaa90574fa6a7",
   "issue_id": "7e3000e6-c929-4986-9686-cde275f7c685",
   "language": "urd",
@@ -175,7 +202,7 @@
     }
   },
   "protected": false,
-  "quality_score": 90,
+  "quality_score": 96,
   "rejection_reason": "Audit the full candidate against the authoritative English and substantiate each finding",
   "review_attempts": 2,
   "review_model": "gpt-6-luna",
@@ -195,7 +222,7 @@
     "total_reserved_usd": 0.0901,
     "version": 1
   },
-  "status": "in_batch",
+  "status": "complete",
   "translation_attempts": 2,
   "translation_key": "d895a2c641b0de32b34f7fd41b4ebbf94fdc0f49862561b1daf9ded78bfb9478",
   "translation_model_actual": "gpt-6-luna"

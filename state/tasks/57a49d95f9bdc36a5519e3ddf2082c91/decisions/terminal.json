@@ -1,0 +1,14 @@
+{
+  "findings": [
+    {
+      "location": "Paragraph beginning “It is impossible to tell whose eyes…”",
+      "severity": "major",
+      "source_quote": "“Surely we are meant to be stewards; not storing up our Lord’s money for ourselves, but administering for Him…”",
+      "suggested_fix": "“یقیناً ہمیں امانت دار ہونا ہے؛ اپنے لیے اپنے آقا کا مال جمع کرنے کے بجائے، اُس کے لیے…”",
+      "translation_quote": "“یقیناً ہمیں مختار ہونا ہے؛ اپنے لیے اپنے آقا کا پیسہ جمع کرنے کے بجائے…”"
+    }
+  ],
+  "outcome": "not_ready",
+  "reason": "Final review failed; a recovery continuation must pass admission",
+  "stage": "terminal"
+}

@@ -1,0 +1,38 @@
+{
+  "provenance": {
+    "model": "gpt-6-luna",
+    "request_id": "7cdd6119-fd38-4e26-b77b-7233a8f366c4",
+    "response_id": "chatcmpl-EtHpxqL3iliwme5lVqR88UPzpvbcg",
+    "usage": {
+      "completion_tokens": 899,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 761,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 14553,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 13450,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 15452
+    }
+  },
+  "received_at": "2026-12-09T19:52:38+00:00",
+  "result": {
+    "findings": [
+      {
+        "location": "Paragraph beginning “Αυτό δεν θα έπρεπε να συμβαίνει”",
+        "severity": "minor",
+        "source_quote": "“as patient over a spoiled or late meal”",
+        "suggested_fix": "Replace «κακομαγειρεμένο ή καθυστερημένο γεύμα» with «χαλασμένο ή καθυστερημένο γεύμα».",
+        "translation_quote": "«με ένα κακομαγειρεμένο ή καθυστερημένο γεύμα»"
+      }
+    ],
+    "findings_complete": true,
+    "passed": true,
+    "score": 98
+  }
+}

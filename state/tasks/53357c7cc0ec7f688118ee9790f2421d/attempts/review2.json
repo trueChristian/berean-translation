@@ -1,0 +1,32 @@
+{
+  "received_at": "2026-12-09T19:52:26+00:00",
+  "response": {
+    "content": "{\"findings\":[{\"location\":\"Penultimate substantive paragraph, sentence about the television set\",\"severity\":\"major\",\"source_quote\":\"“please do not sell it; fix it once for all with a huge wrench or sledgehammer, in the name of Jesus.”\",\"suggested_fix\":\"“कृपया उसे बेचिए मत; यीशु के नाम में एक बड़े पाना या हथौड़े से उसे हमेशा के लिए तोड़ दीजिए।”\",\"translation_quote\":\"“कृपया उसे बेचिए मत; यीशु के नाम में एक बड़े पाना या हथौड़े से उसे हमेशा के लिए ठीक कर दीजिए।”\"}],\"findings_complete\":true,\"passed\":false,\"score\":91}",
+    "content_bytes": 810,
+    "content_evidence_truncated": false,
+    "content_sha256": "1266bda7e6de520a58c993947b5f1c2103982606a22b6eb7625fee51fdaa29e6",
+    "finish_reason": "stop",
+    "model": "gpt-6-luna",
+    "outcome": "structured_response",
+    "provider_failure": null,
+    "usage": {
+      "completion_tokens": 842,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 676,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 9986,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 8883,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 10828
+    }
+  },
+  "review_attempts": 2,
+  "stage": "review2",
+  "translation_attempts": 2
+}

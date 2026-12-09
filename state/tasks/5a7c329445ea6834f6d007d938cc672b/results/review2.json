@@ -1,0 +1,94 @@
+{
+  "provenance": {
+    "model": "gpt-6-luna",
+    "request_id": "cd332671-7440-4cad-88be-863b0d188237",
+    "response_id": "chatcmpl-EtHpsjZWWEAHJzzZWaoGwn1DeWDx7",
+    "usage": {
+      "completion_tokens": 835,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 0,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 7966,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 6863,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 8801
+    }
+  },
+  "received_at": "2026-12-09T19:52:27+00:00",
+  "result": {
+    "findings": [
+      {
+        "location": "ابتدائی منظر، ایڈنا کے کام کی تفصیل",
+        "severity": "major",
+        "source_quote": "“Washing and cooking for a dozen relief workers was strenuous work for Edna.”",
+        "suggested_fix": "»ایک درجن امدادی کارکنوں کے لیے کپڑے دھونا اور کھانا پکانا ایڈنا کے لیے مشقت طلب کام تھا۔«",
+        "translation_quote": "ایک درجن امدادی کارکنوں کے لیے کھانا پکانا اور کپڑے دھونا ایڈنا کے لیے مشقت طلب کام تھا۔"
+      },
+      {
+        "location": "پہلا صحیفہ حوالہ، یعقوب 5:16a",
+        "severity": "major",
+        "source_quote": "“Confess your faults one to another”",
+        "suggested_fix": "»ایک دوسرے کے سامنے اپنی خطاؤں کا اقرار کرو«",
+        "translation_quote": "آپس میں اپنے گناہوں کا اقرار کرو"
+      },
+      {
+        "location": "دشمن کی ڈھالوں والا پیراگراف",
+        "severity": "major",
+        "source_quote": "“He provides a faultless, impenetrable helmet”",
+        "suggested_fix": "»وہ ایک بے عیب، ناقابلِ نفوذ خود فراہم کرتا ہے۔«",
+        "translation_quote": "وہ ہمیں ایک بے عیب، ناقابلِ نفوذ خود فراہم کرتا ہے۔"
+      },
+      {
+        "location": "دوسرا صحیفہ حوالہ، 1 پطرس 3:8",
+        "severity": "major",
+        "source_quote": "“be pitiful, be courteous”",
+        "suggested_fix": "»رحم دل اور مہذب بنو«",
+        "translation_quote": "نرم دل اور فروتن بنو"
+      },
+      {
+        "location": "’’Be pitiful‘‘ کی وضاحت",
+        "severity": "major",
+        "source_quote": "“‘Be pitiful.’ My Spanish Bible says merciful.”",
+        "suggested_fix": "»’رحم دل بنو۔‘ میری ہسپانوی بائبل میں اس کا مطلب رحم دل ہونا ہے۔«",
+        "translation_quote": "’’نرم دل بنو۔‘‘ میری ہسپانوی بائبل میں اس کا مطلب رحم دل ہونا ہے۔"
+      },
+      {
+        "location": "’’Be courteous‘‘ کی وضاحت",
+        "severity": "major",
+        "source_quote": "“‘Be courteous.’ One definition of courteous is ‘marked by respect for, and consideration of, others.’”",
+        "suggested_fix": "»’مہذب بنو۔‘ مہذب ہونے کی ایک تعریف ہے: ’دوسروں کے لیے احترام اور لحاظ سے نمایاں ہونا۔‘«",
+        "translation_quote": "’’خوش اخلاق بنو۔‘‘ خوش اخلاقی کی ایک تعریف ہے: ’’دوسروں کے لیے احترام اور لحاظ سے نمایاں ہونا۔‘‘"
+      },
+      {
+        "location": "پڑوسن سو کے بارے میں پیراگراف",
+        "severity": "major",
+        "source_quote": "“The carnal response is to go by feelings”",
+        "suggested_fix": "»جسمانی/نفسانی ردِعمل یہ ہے کہ ہم اپنے احساسات کے مطابق چلیں اور خود سے وعدہ کریں…«",
+        "translation_quote": "جسمانی ردِعمل یہ ہے کہ ہم احساسات کے بہاؤ میں بہہ کر خود سے وعدہ کریں…"
+      },
+      {
+        "location": "ایلس کے بارے میں پیراگراف",
+        "severity": "major",
+        "source_quote": "“Alice does not know my besetting sins”",
+        "suggested_fix": "»ایلس میری بار بار غالب آنے والی گناہ آلود کمزوریوں کو نہیں جانتی…«",
+        "translation_quote": "ایلس میری اُن عادتوں کو نہیں جانتی جن پر میں قابو نہیں پا سکتی…"
+      },
+      {
+        "location": "شفافیت اور دانش مندی والا پیراگراف",
+        "severity": "minor",
+        "source_quote": "“God’s Spirit can help us discern when keeping our mouth shut is prudence”",
+        "suggested_fix": "»خدا کا روح ہمیں سمجھنے میں مدد دے سکتا ہے کہ کب خاموش رہنا دانش مندی ہے…«",
+        "translation_quote": "خدا کا روح ہمیں سمجھا سکتا ہے کہ کب خاموش رہنا دانش مندی ہے…"
+      }
+    ],
+    "findings_complete": true,
+    "passed": false,
+    "score": 83
+  }
+}

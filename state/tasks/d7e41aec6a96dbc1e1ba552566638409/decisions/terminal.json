@@ -1,0 +1,14 @@
+{
+  "findings": [
+    {
+      "location": "Sista stycket",
+      "severity": "major",
+      "source_quote": "I jabbed the starter button",
+      "suggested_fix": "Jag tryckte snabbt på startknappen",
+      "translation_quote": "Jag tryckte till startknappen"
+    }
+  ],
+  "outcome": "not_ready",
+  "reason": "Final review failed; a recovery continuation must pass admission",
+  "stage": "terminal"
+}

@@ -1,0 +1,38 @@
+{
+  "provenance": {
+    "model": "gpt-6-luna",
+    "request_id": "b7ce27b1-2532-440b-b7e9-daa9fe08157b",
+    "response_id": "chatcmpl-EtHqSCOapWluA6B96LbMEE5KAYDv2",
+    "usage": {
+      "completion_tokens": 597,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 465,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 3511,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 2408,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 4108
+    }
+  },
+  "received_at": "2026-12-09T19:52:42+00:00",
+  "result": {
+    "findings": [
+      {
+        "location": "Final paragraph, sentence about the two books",
+        "severity": "major",
+        "source_quote": "“I plan to mail you the 2 books I have written in paperback.”",
+        "suggested_fix": "“Ook ben ik van plan u, los van deze brief, de twee boeken te sturen die ik heb geschreven en als paperback heb uitgegeven.”",
+        "translation_quote": "“Ook ben ik van plan u, los van deze brief, de twee boeken te sturen die ik als paperback heb uitgegeven.”"
+      }
+    ],
+    "findings_complete": true,
+    "passed": false,
+    "score": 94
+  }
+}

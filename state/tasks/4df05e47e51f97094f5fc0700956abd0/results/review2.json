@@ -1,0 +1,38 @@
+{
+  "provenance": {
+    "model": "gpt-6-luna",
+    "request_id": "0a4b4784-f06d-4f99-9a01-fd576d060dbd",
+    "response_id": "chatcmpl-EtHpqnoBiOeQt3Ozo9aSjmXbMHkp9",
+    "usage": {
+      "completion_tokens": 975,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 882,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 7640,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 6537,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 8615
+    }
+  },
+  "received_at": "2026-12-09T19:52:25+00:00",
+  "result": {
+    "findings": [
+      {
+        "location": "标题“Refreshing”",
+        "severity": "minor",
+        "source_quote": "<h2>Refreshing</h2>",
+        "suggested_fix": "<h2>振奋</h2>",
+        "translation_quote": "<h2>更新振奋</h2>"
+      }
+    ],
+    "findings_complete": true,
+    "passed": true,
+    "score": 99
+  }
+}

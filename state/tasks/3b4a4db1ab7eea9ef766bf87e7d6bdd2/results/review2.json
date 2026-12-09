@@ -1,0 +1,38 @@
+{
+  "provenance": {
+    "model": "gpt-6-luna",
+    "request_id": "eedd2ec4-c079-4eed-b5b9-b733b1c8b4fd",
+    "response_id": "chatcmpl-EtHpalDJRdbUXxHjt8L1z8Jjin84F",
+    "usage": {
+      "completion_tokens": 679,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 602,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 8807,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 7704,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 9486
+    }
+  },
+  "received_at": "2026-12-09T19:52:23+00:00",
+  "result": {
+    "findings": [
+      {
+        "location": "title",
+        "severity": "major",
+        "source_quote": "Compromise Testimony",
+        "suggested_fix": "Testemunho sobre concessões",
+        "translation_quote": "Testemunho de Compromisso"
+      }
+    ],
+    "findings_complete": true,
+    "passed": false,
+    "score": 93
+  }
+}

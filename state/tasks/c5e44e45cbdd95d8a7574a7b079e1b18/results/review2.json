@@ -1,0 +1,45 @@
+{
+  "provenance": {
+    "model": "gpt-6-luna",
+    "request_id": "10e20d5d-e685-9016-ac49-d23c9226086c",
+    "response_id": "chatcmpl-EtHqHOYpEIoDG5lv4o0R6uD8dngu8",
+    "usage": {
+      "completion_tokens": 1054,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 855,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 4031,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 2928,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 5085
+    }
+  },
+  "received_at": "2026-12-09T19:52:39+00:00",
+  "result": {
+    "findings": [
+      {
+        "location": "Paragrafu ya hukumu, sentensi inayotaja cheo cha mtawala",
+        "severity": "minor",
+        "source_quote": "“as Count of Holland”",
+        "suggested_fix": "Badala ya “kama Count wa Holland,” tumia “kama Konte wa Holland.”",
+        "translation_quote": "“kama Count wa Holland”"
+      },
+      {
+        "location": "Aya ya pili, maelezo ya hali ya hewa",
+        "severity": "minor",
+        "source_quote": "“as there had been some frost”",
+        "suggested_fix": "Badala ya “kulikuwa na barafu kiasi,” tumia “kulikuwa na barafu iliyotokana na baridi” ili kutofautisha baridi kali na barafu yenyewe.",
+        "translation_quote": "“Kwa kuwa kulikuwa na barafu kiasi”"
+      }
+    ],
+    "findings_complete": true,
+    "passed": true,
+    "score": 98
+  }
+}

@@ -1,0 +1,21 @@
+{
+  "findings": [
+    {
+      "location": "P: April 18, 1863, visitor time",
+      "severity": "major",
+      "source_quote": "John received a caller ... at 1 a.m.",
+      "suggested_fix": "Replace “saa 1 asubuhi” with “saa 1 usiku” (or another unambiguous rendering of 1 a.m.).",
+      "translation_quote": "John alipokea mgeni ... saa 1 asubuhi."
+    },
+    {
+      "location": "P: departure from Abe’s house time",
+      "severity": "major",
+      "source_quote": "Leaving Abe’s house about 11 p.m.",
+      "suggested_fix": "Replace “karibu saa 11 usiku” with a rendering that preserves 11 p.m., such as “karibu saa 11 jioni (11 p.m.)”.",
+      "translation_quote": "Baada ya kuondoka nyumbani kwa Abe karibu saa 11 usiku"
+    }
+  ],
+  "outcome": "quality_rejection",
+  "reason": null,
+  "stage": "review2"
+}

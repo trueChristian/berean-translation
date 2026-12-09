@@ -1,0 +1,32 @@
+{
+  "received_at": "2026-12-09T19:52:28+00:00",
+  "response": {
+    "content": "{\"findings\":[{\"location\":\"Paragraph beginning “Christians are much less spiritual in revivals”\",\"severity\":\"major\",\"source_quote\":\"“much less prevalent in prayers”\",\"suggested_fix\":\"Vervang “gebeden hebben veel minder uitwerking” door “veel minder volhardend zijn in gebed” (of een gelijkwaardige formulering die minder gebed uitdrukt, niet minder effect van gebed).\",\"translation_quote\":\"“gebeden hebben veel minder uitwerking”\"},{\"location\":\"Paragraph beginning “There is much less probing of the heart”\",\"severity\":\"minor\",\"source_quote\":\"“the graces exhibited by converts”\",\"suggested_fix\":\"Gebruik hier “genade” of “christelijke deugden” in plaats van “genadegaven”, zodat het gaat om de geestelijke kwaliteiten van bekeerlingen en niet om geestelijke gaven.\",\"translation_quote\":\"“alle genadegaven die bekeerlingen bij recente opwekkingen tonen”\"},{\"location\":\"Paragraph beginning “If I am not entirely mistaken”\",\"severity\":\"major\",\"source_quote\":\"“legal, self-righteous, blustering, carnal, mechanical, unbelieving”\",\"suggested_fix\":\"Vervang “zelfgenoegzaam” door “eigengerechtigd” om “self-righteous” weer te geven.\",\"translation_quote\":\"“wettisch, zelfgenoegzaam, opschepperig, vleselijk, mechanisch en ongelovig”\"}],\"findings_complete\":true,\"passed\":false,\"score\":92}",
+    "content_bytes": 1346,
+    "content_evidence_truncated": false,
+    "content_sha256": "b2d3f6f3c26ecdacb40bed64cdbfb2c98eb138af0766a08da4df8d7e8bdb3988",
+    "finish_reason": "stop",
+    "model": "gpt-6-luna",
+    "outcome": "structured_response",
+    "provider_failure": null,
+    "usage": {
+      "completion_tokens": 1048,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 717,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 10785,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 9682,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 11833
+    }
+  },
+  "review_attempts": 2,
+  "stage": "review2",
+  "translation_attempts": 2
+}

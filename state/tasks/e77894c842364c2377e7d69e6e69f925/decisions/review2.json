@@ -1,0 +1,14 @@
+{
+  "findings": [
+    {
+      "location": "Third paragraph, description of Dirk at the stake",
+      "severity": "minor",
+      "source_quote": "as he stood at the stake",
+      "suggested_fix": "Replace “খুঁটির সঙ্গে বাঁধা অবস্থায় দাঁড়িয়েছিলেন” with “খুঁটির কাছে দাঁড়িয়েছিলেন” to avoid adding that he was tied to the stake.",
+      "translation_quote": "তিনি যখন খুঁটির সঙ্গে বাঁধা অবস্থায় দাঁড়িয়েছিলেন"
+    }
+  ],
+  "outcome": "quality_pass",
+  "reason": null,
+  "stage": "review2"
+}

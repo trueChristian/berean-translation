@@ -5,7 +5,6 @@
   "autonomous_recovery": false,
   "base_html_sha256": null,
   "base_metadata_sha256": null,
-  "batch": "836bfe198e5b45018ef1d460a2bdfbad",
   "campaign": "auto-6b746399947b0029d1cb60e16e7f970748d57c54131a2f28a8fe95625b5c9979",
   "created_at": "2026-12-04T10:43:49+00:00",
   "events": [
@@ -68,39 +67,61 @@
         },
         "total_tokens": 16178
       }
+    },
+    {
+      "model": "gpt-6-luna",
+      "stage": "review2",
+      "usage": {
+        "completion_tokens": 1173,
+        "completion_tokens_details": {
+          "accepted_prediction_tokens": 0,
+          "audio_tokens": 0,
+          "reasoning_tokens": 633,
+          "rejected_prediction_tokens": 0
+        },
+        "prompt_tokens": 10693,
+        "prompt_tokens_details": {
+          "audio_tokens": 0,
+          "cache_write_tokens": 9590,
+          "cached_tokens": 1100
+        },
+        "total_tokens": 11866
+      }
     }
   ],
-  "failure_kind": "structured_response",
+  "failure": "Final review failed; a recovery continuation must pass admission",
+  "failure_kind": "quality_rejection",
   "findings": [
     {
-      "location": "Основной текст, абзац «На вас лежит обязанность…»",
+      "location": "Первый раздел, абзац об Аврааме",
       "severity": "major",
-      "source_quote": "it gives you no license to distracting carefulness; neither does it allow you to strive to grasp the world in your heart, or bank account",
-      "suggested_fix": "«оно не даёт вам права предаваться чрезмерным заботам; оно также не позволяет стремиться завладеть миром ни сердцем, ни банковским счётом»",
-      "translation_quote": "оно не даёт вам права предаваться удушающим заботам; оно также не позволяет стремиться всем сердцем и всем счётом в банке завладеть миром"
+      "source_quote": "“This is one of the things for which God so highly commended his servant Abraham, and that with which his heart was so much affected by.”",
+      "suggested_fix": "«Именно за это Бог так высоко похвалил Своего служителя Авраама; этим особенно было затронуто сердце Авраама»",
+      "translation_quote": "«Именно за это Бог так высоко похвалил Своего служителя Авраама; это особенно тронуло Его сердце»"
     },
     {
-      "location": "Основной текст, абзац «Итак, говорю я…»",
+      "location": "Второй раздел, цитата о краткости времени",
       "severity": "major",
-      "source_quote": "(Eph 5:8, 29)",
-      "suggested_fix": "Исправить ссылку на «(Еф. 5:28, 29)» только если подтверждено английским оригиналом издания; в предоставленном источнике стоит «Еф. 5:8, 29», поэтому сохранить именно «(Еф. 5:8, 29)».",
-      "translation_quote": "(Еф. 5:28, 29)"
+      "source_quote": "“and they that use this world, as not abusing it”",
+      "suggested_fix": "Удалить вставленное соответствие «и покупающие, как не приобретающие», сохранив перевод только напечатанной в источнике фразы о пользовании миром без злоупотребления им.",
+      "translation_quote": "«и покупающие, как не приобретающие; и пользующиеся миром сим, как не пользующиеся»"
     },
     {
-      "location": "Список об обязанностях перед неверующей женой, пункт 1",
+      "location": "Раздел о поведении с неверующей женой, последний пункт",
       "severity": "major",
-      "source_quote": "Labor seriously after a sense of her miserable state, that your heart may yearn towards her soul.",
-      "suggested_fix": "«Серьёзно постарайтесь осознать её бедственное состояние, чтобы ваше сердце сострадало её душе»",
-      "translation_quote": "Всерьёз задумайтесь о её несчастном состоянии, чтобы ваше сердце возжелало спасения её души."
+      "source_quote": "“In meekness instructing those that oppose themselves, if—peradventure they may recover themselves out of the snare of the devil...”",
+      "suggested_fix": "Перевести напечатанный смысл без добавления слов о том, что Бог даст им покаяние, например: «с кротостью наставлять противников, не случится ли им прийти в себя и освободиться от сети диавола…»",
+      "translation_quote": "«С кротостью наставлять противников, не даст ли им Бог покаяния к познанию истины, чтобы они освободились от сети диавола…»"
     },
     {
-      "location": "Подпись под изображением, цитата Быт. 18:19а",
+      "location": "Раздел о поведении с неверующей женой, последний пункт, цитата 1 Кор. 7:16",
       "severity": "major",
-      "source_quote": "“For I know him, that he will command his children and his household after him, and they shall keep the way of the LORD....” Gen 18:19a",
-      "suggested_fix": "Перевести цитату согласно напечатанному тексту: «Ибо Я знаю его: он заповедает сынам своим и дому своему после себя, и они будут ходить путём Господним…»",
-      "translation_quote": "«Ибо Я избрал его для того, чтобы он заповедал сынам своим и дому своему после себя, ходить путём Господним...»"
+      "source_quote": "“And how knowest thou, O man, whether thou shalt save thy wife”",
+      "suggested_fix": "Заменить обращение к женщине на обращение к мужчине, например: «И откуда тебе знать, муж, не спасёшь ли ты своей жены?»",
+      "translation_quote": "«Откуда ты знаешь, жена, не спасёшь ли мужа?»"
     }
   ],
+  "finished_at": "2026-12-09T19:52:39+00:00",
   "id": "c77622c427f0383363395909b57f4d21",
   "issue_id": "80483f58-63d9-4e25-ac7a-6dffabdec46a",
   "language": "rus",
@@ -189,7 +210,7 @@
     }
   },
   "protected": false,
-  "quality_score": 91,
+  "quality_score": 88,
   "rejection_reason": "Audit the full candidate against the authoritative English and substantiate each finding",
   "review_attempts": 2,
   "review_model": "gpt-6-luna",
@@ -209,7 +230,7 @@
     "total_reserved_usd": 0.091055,
     "version": 1
   },
-  "status": "in_batch",
+  "status": "not_ready",
   "translation_attempts": 2,
   "translation_key": "63775849a21547210c5bc755f78d73436e7efe40d456da00031e53cfba6cbb60",
   "translation_model_actual": "gpt-6-luna"

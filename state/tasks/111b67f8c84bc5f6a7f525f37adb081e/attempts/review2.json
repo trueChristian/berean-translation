@@ -1,0 +1,32 @@
+{
+  "received_at": "2026-12-09T19:52:17+00:00",
+  "response": {
+    "content": "{\"findings\":[{\"location\":\"HTML, final paragraph\",\"severity\":\"minor\",\"source_quote\":\"“To be lost in the church when finds you, or the Lord returns, means to be forever lost.”\",\"suggested_fix\":\"“Kupotea ndani ya kanisa wakati unapokutokea, au Bwana anaporudi, kunamaanisha kupotea milele.”\",\"translation_quote\":\"“Kupotea ndani ya kanisa wakati [jambo hilo] linapokukuta, au Bwana anaporudi, kunamaanisha kupotea milele.”\"}],\"findings_complete\":true,\"passed\":true,\"score\":98}",
+    "content_bytes": 484,
+    "content_evidence_truncated": false,
+    "content_sha256": "acce9f7e2abbc618ce62193873b7a42048015c933f0304259978a7543a3f2b8b",
+    "finish_reason": "stop",
+    "model": "gpt-6-luna",
+    "outcome": "structured_response",
+    "provider_failure": null,
+    "usage": {
+      "completion_tokens": 634,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 489,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 4147,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 3044,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 4781
+    }
+  },
+  "review_attempts": 2,
+  "stage": "review2",
+  "translation_attempts": 2
+}

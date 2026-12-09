@@ -1,0 +1,49 @@
+{
+  "findings": [
+    {
+      "location": "Paragraf 3",
+      "severity": "major",
+      "source_quote": "“Chasten thy son (daughter) while there is hope, and let not thy soul spare for his (her) crying.”",
+      "suggested_fix": "“Didiklah anakmu (anak perempuanmu) selama masih ada harapan, dan jangan menginginkan kematiannya karena tangisnya.”",
+      "translation_quote": "“Hajarlah anakmu (anak perempuanmu) selama masih ada harapan, dan janganlah engkau menginginkan kematiannya karena tangisnya.”"
+    },
+    {
+      "location": "Paragraf tentang kesombongan dan Amsal 22:15",
+      "severity": "major",
+      "source_quote": "“Foolishness is bound in the heart of (Amanda) a child; but the rod of correction shall drive it far from him (her).”",
+      "suggested_fix": "“Kebodohan melekat pada hati (Amanda) seorang anak, tetapi tongkat didikan akan mengusirnya jauh dari dirinya.”",
+      "translation_quote": "“Kebodohan melekat pada hati (Amanda) orang muda, tetapi tongkat didikan akan mengusir itu daripadanya.”"
+    },
+    {
+      "location": "Paragraf tentang hari-hari, minggu-minggu, dan bulan-bulan yang menyedihkan",
+      "severity": "major",
+      "source_quote": "“In Feb. 2004, my Dad, Mom, Daniel, Joshua, & I went to the Men’s Seminar in PA.”",
+      "suggested_fix": "“Pada Februari 2004, Ayah, Ibu, Daniel, Joshua, dan aku pergi ke Seminar Pria di Pennsylvania.”",
+      "translation_quote": "“Pada Februari 2004, Ayah, Ibu, Daniel, Joshua, dan aku pergi ke Seminar Pria di PA.”"
+    },
+    {
+      "location": "Paragraf lagu yang diajarkan kepada anak-anak",
+      "severity": "major",
+      "source_quote": "“Without the way there is no going; Without the Truth there is no knowing; Without the Life there is no living”",
+      "suggested_fix": "“Tanpa jalan, tak ada perjalanan; tanpa Kebenaran, tak ada pengenalan; tanpa Hidup, tak ada kehidupan.”",
+      "translation_quote": "“Tanpa jalan, tak ada tujuan; tanpa Kebenaran, tak ada pengetahuan; tanpa Hidup, tak ada kehidupan.”"
+    },
+    {
+      "location": "Paragraf doa di ruang bawah tanah",
+      "severity": "major",
+      "source_quote": "“God took the key to the locks on my heart & gently, but slowly, unlatched the chains.”",
+      "suggested_fix": "“Tuhan mengambil kunci gembok-gembok di hatiku dan dengan lembut, tetapi perlahan-lahan, membuka kuncinya.”",
+      "translation_quote": "“Tuhan mengambil kunci untuk gembok-gembok di hatiku dan dengan lembut, tetapi perlahan-lahan, membuka rantai-rantainya.”"
+    },
+    {
+      "location": "Paragraf tentang Ephrata dan kata SEMINAR",
+      "severity": "major",
+      "source_quote": "“Here is something I wrote while in Ephrata. It applied a bit to me and to what I heard when my dad was there. It is the word SEMINAR.”",
+      "suggested_fix": "Pertahankan bentuk akrostik SEMINAR, tetapi terjemahkan setiap kata sehingga huruf awalnya tetap membentuk SEMINAR dan maknanya sesuai dengan kata-kata sumber: Singing, Encouraging, Memories, Inspiration, New Zeal, Arrangements, Resting.",
+      "translation_quote": "“Kata itu adalah SEMINAR.” Diikuti akrostik: “Bernyanyi / Menyemangati / Kenangan / Inspirasi / Semangat baru / Pengaturan / Beristirahat”"
+    }
+  ],
+  "outcome": "quality_rejection",
+  "reason": null,
+  "stage": "review2"
+}

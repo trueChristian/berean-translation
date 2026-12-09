@@ -1,0 +1,32 @@
+{
+  "received_at": "2026-12-09T19:52:42+00:00",
+  "response": {
+    "content": "{\"findings\":[{\"location\":\"Opening quotation, Scripture reference\",\"severity\":\"major\",\"source_quote\":\"“Little children, keep yourselves from idols. Amen.” (John 5:21)\",\"suggested_fix\":\"Change the reference to “(1 Giovanni 5:21)”. The quotation and the article’s later identification of it as the last verse of 1 John establish the intended Scripture reference.\",\"translation_quote\":\"«Figlioli, guardatevi dagli idoli. Amen.» (Giovanni 5:21)\"}],\"findings_complete\":true,\"passed\":false,\"score\":93}",
+    "content_bytes": 506,
+    "content_evidence_truncated": false,
+    "content_sha256": "e9a4f8d771bfac38bc65b282afcf9bc9ea0378136ab5da3fd67f46f379479436",
+    "finish_reason": "stop",
+    "model": "gpt-6-luna",
+    "outcome": "structured_response",
+    "provider_failure": null,
+    "usage": {
+      "completion_tokens": 778,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 636,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 9450,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 8347,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 10228
+    }
+  },
+  "review_attempts": 2,
+  "stage": "review2",
+  "translation_attempts": 2
+}

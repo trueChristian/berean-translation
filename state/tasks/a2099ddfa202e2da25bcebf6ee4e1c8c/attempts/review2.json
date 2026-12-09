@@ -1,0 +1,32 @@
+{
+  "received_at": "2026-12-09T19:52:35+00:00",
+  "response": {
+    "content": "{\"findings\":[{\"location\":\"الفقرة تحت عنوان «ما وراء التبرير»، اقتباس يعقوب 2:22\",\"severity\":\"minor\",\"source_quote\":\"“Seest thou how faith wrought with his works and by works was faith made perfect?”\",\"suggested_fix\":\"استبدل «أفتعلمون أن الإيمان عمل مع أعماله» بـ«أفترون كيف عمل الإيمان مع أعماله»؛ فالسؤال في المصدر هو «أفترون؟» لا «أتعلمون؟».\",\"translation_quote\":\"«أفتعلمون أن الإيمان عمل مع أعماله، وبالأعمال أكمل الإيمان؟»\"}],\"findings_complete\":true,\"passed\":true,\"score\":99}",
+    "content_bytes": 683,
+    "content_evidence_truncated": false,
+    "content_sha256": "22a749ea7ee2ea7dda2e53a95345c0f0b4d3a9448e4b6103a0a7af58b7699f2e",
+    "finish_reason": "stop",
+    "model": "gpt-6-luna",
+    "outcome": "structured_response",
+    "provider_failure": null,
+    "usage": {
+      "completion_tokens": 1004,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 831,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 11588,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 10485,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 12592
+    }
+  },
+  "review_attempts": 2,
+  "stage": "review2",
+  "translation_attempts": 2
+}

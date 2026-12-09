@@ -1,0 +1,38 @@
+{
+  "provenance": {
+    "model": "gpt-6-luna",
+    "request_id": "2d66e54c-76d9-4079-a72d-502c4524d96f",
+    "response_id": "chatcmpl-EtHpXrYV7XnPdsLEh3GC6VTiNftvY",
+    "usage": {
+      "completion_tokens": 775,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 675,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 7058,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 7055,
+        "cached_tokens": 0
+      },
+      "total_tokens": 7833
+    }
+  },
+  "received_at": "2026-12-09T19:52:15+00:00",
+  "result": {
+    "findings": [
+      {
+        "location": "Absatz beginnend „Schließlich verfügte der Stadtrat“",
+        "severity": "minor",
+        "source_quote": "“Many more martyrdoms followed.”",
+        "suggested_fix": "„Viele weitere Märtyrer starben.“",
+        "translation_quote": "„Viele weitere Märtyrer folgten.“"
+      }
+    ],
+    "findings_complete": true,
+    "passed": true,
+    "score": 99
+  }
+}

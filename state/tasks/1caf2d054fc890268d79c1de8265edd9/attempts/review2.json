@@ -1,0 +1,32 @@
+{
+  "received_at": "2026-12-09T19:52:18+00:00",
+  "response": {
+    "content": "{\"findings\":[{\"location\":\"Opening quotation, Scripture reference\",\"severity\":\"major\",\"source_quote\":\"“Little children, keep yourselves from idols. Amen.” (John 5:21)\",\"suggested_fix\":\"(১ যোহন 5:21)\",\"translation_quote\":\"“হে প্রিয় সন্তানেরা, প্রতিমা থেকে নিজেদের রক্ষা করো। আমেন।” (যোহন 5:21)\"}],\"findings_complete\":true,\"passed\":false,\"score\":93}",
+    "content_bytes": 471,
+    "content_evidence_truncated": false,
+    "content_sha256": "8bfa04d27020c5578ee29cf7991f8dc850860ded26b6fda1e0230ca28d0dad71",
+    "finish_reason": "stop",
+    "model": "gpt-6-luna",
+    "outcome": "structured_response",
+    "provider_failure": null,
+    "usage": {
+      "completion_tokens": 764,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 641,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 10146,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 9043,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 10910
+    }
+  },
+  "review_attempts": 2,
+  "stage": "review2",
+  "translation_attempts": 2
+}

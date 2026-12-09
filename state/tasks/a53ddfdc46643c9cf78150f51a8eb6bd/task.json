@@ -5,7 +5,6 @@
   "autonomous_recovery": false,
   "base_html_sha256": null,
   "base_metadata_sha256": null,
-  "batch": "836bfe198e5b45018ef1d460a2bdfbad",
   "campaign": "auto-6b746399947b0029d1cb60e16e7f970748d57c54131a2f28a8fe95625b5c9979",
   "created_at": "2026-12-04T10:43:46+00:00",
   "events": [
@@ -68,25 +67,40 @@
         },
         "total_tokens": 10808
       }
-    }
-  ],
-  "failure_kind": "structured_response",
-  "findings": [
-    {
-      "location": "Jakob 5:16a quotation and following paragraph",
-      "severity": "major",
-      "source_quote": "“Confess your faults one to another” / “Confess... Your... Faults...”",
-      "suggested_fix": "Bruk «bekjenn deres feil» i bibelverset, og «Bekjenn … feilene … deres …» i oppfølgingen, slik at teksten ikke snevrer «faults» inn til synder.",
-      "translation_quote": "«Bekjenn derfor syndene for hverandre» / «Bekjenn … syndene … deres …»"
     },
     {
-      "location": "1. Peter 3:8 quotation",
-      "severity": "major",
-      "source_quote": "“be pitiful, be courteous.”",
-      "suggested_fix": "Endre avslutningen til «vær barmhjertige og høflige» for å gjengi begge egenskapene i kildeteksten.",
-      "translation_quote": "«vær barmhjertige og ydmyke.»"
+      "model": "gpt-6-luna",
+      "stage": "review2",
+      "usage": {
+        "completion_tokens": 857,
+        "completion_tokens_details": {
+          "accepted_prediction_tokens": 0,
+          "audio_tokens": 0,
+          "reasoning_tokens": 720,
+          "rejected_prediction_tokens": 0
+        },
+        "prompt_tokens": 7414,
+        "prompt_tokens_details": {
+          "audio_tokens": 0,
+          "cache_write_tokens": 6311,
+          "cached_tokens": 1100
+        },
+        "total_tokens": 8271
+      }
     }
   ],
+  "failure": "Final review failed; a recovery continuation must pass admission",
+  "failure_kind": "quality_rejection",
+  "findings": [
+    {
+      "location": "Paragraph beginning “Er fasaden vår en velsignelse eller et hinder?”",
+      "severity": "major",
+      "source_quote": "«…comments I’ve heard made by friends from a non-plain background.»",
+      "suggested_fix": "«…kommentarer jeg har hørt fra venner som ikke kommer fra et plain-miljø.»",
+      "translation_quote": "«…kommentarer jeg har hørt fra venner med en bakgrunn utenfor det konservative kristne miljøet.»"
+    }
+  ],
+  "finished_at": "2026-12-09T19:52:36+00:00",
   "id": "a53ddfdc46643c9cf78150f51a8eb6bd",
   "issue_id": "788c32b7-cf6d-5b87-a325-a8acfd2f6fc5",
   "language": "nob",
@@ -175,7 +189,7 @@
     }
   },
   "protected": false,
-  "quality_score": 91,
+  "quality_score": 93,
   "rejection_reason": "Audit the full candidate against the authoritative English and substantiate each finding",
   "review_attempts": 2,
   "review_model": "gpt-6-luna",
@@ -195,7 +209,7 @@
     "total_reserved_usd": 0.089115,
     "version": 1
   },
-  "status": "in_batch",
+  "status": "not_ready",
   "translation_attempts": 2,
   "translation_key": "e1f46ad3568410bb97841912d69bc807e46fbe9e4f23050a22cf84961269bb71",
   "translation_model_actual": "gpt-6-luna"

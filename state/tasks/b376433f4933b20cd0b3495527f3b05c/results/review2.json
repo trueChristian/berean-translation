@@ -1,0 +1,38 @@
+{
+  "provenance": {
+    "model": "gpt-6-luna",
+    "request_id": "2bfafd80-255c-48c9-bc9d-8eb7c5420b01",
+    "response_id": "chatcmpl-EtHpbA2FFvekvNSMoOnJLQ1wo4QMk",
+    "usage": {
+      "completion_tokens": 1014,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 873,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 11795,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 10692,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 12809
+    }
+  },
+  "received_at": "2026-12-09T19:52:37+00:00",
+  "result": {
+    "findings": [
+      {
+        "location": "Paragraphe commençant par « Sa sainte indignation… »",
+        "severity": "minor",
+        "source_quote": "His interrogating indignation is a good lesson to us.",
+        "suggested_fix": "Remplacer « Sa sainte indignation et ses interrogations nous donnent une bonne leçon. » par « Son indignation exprimée sous forme de questions nous donne une bonne leçon. »",
+        "translation_quote": "Sa sainte indignation et ses interrogations nous donnent une bonne leçon."
+      }
+    ],
+    "findings_complete": true,
+    "passed": true,
+    "score": 98
+  }
+}

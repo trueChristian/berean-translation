@@ -1,0 +1,32 @@
+{
+  "received_at": "2026-12-09T19:52:31+00:00",
+  "response": {
+    "content": "{\"findings\":[{\"location\":\"Opening paragraph\",\"severity\":\"major\",\"source_quote\":\"“the unquestioning trust of those whose love puts the tenderest construction on much that the world exaggerates and distorts”\",\"suggested_fix\":\"Replace the clause with: ״ומתמסרים לאמון חסר סייג באנשים שאהבתם גורמת להם לפרש בנדיבות דברים רבים שהעולם מגזים בהם ומעוות את משמעותם״\",\"translation_quote\":\"״ומתמסרים לאמון חסר סייג של אוהבים, שפירושם העדין ביותר הוא מה שהעולם מגזים בו ומעוות אותו״\"}],\"findings_complete\":true,\"passed\":false,\"score\":93}",
+    "content_bytes": 696,
+    "content_evidence_truncated": false,
+    "content_sha256": "68e8ad999de06132e81d43e966e7250002d320470913e0f0893e6faf320a9fea",
+    "finish_reason": "stop",
+    "model": "gpt-6-luna",
+    "outcome": "structured_response",
+    "provider_failure": null,
+    "usage": {
+      "completion_tokens": 1191,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 1023,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 12623,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 11520,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 13814
+    }
+  },
+  "review_attempts": 2,
+  "stage": "review2",
+  "translation_attempts": 2
+}

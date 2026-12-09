@@ -1,0 +1,32 @@
+{
+  "received_at": "2026-12-09T19:52:23+00:00",
+  "response": {
+    "content": "{\"findings\":[{\"location\":\"अंतिम पाठक-पत्र, पहला वाक्य\",\"severity\":\"major\",\"source_quote\":\"“...when opportunities arise to share mine with others.” (“mine” refers to the godly wisdom mentioned immediately before.)\",\"suggested_fix\":\"परमेश्वर ने रेमनेंट को इतनी महान और ईश्वरीय बुद्धि से आशीषित किया है कि जब दूसरों के साथ उस बुद्धि को साझा करने के अवसर आते हैं, तो मुझे अपने भीतर स्वार्थ घुस आने से सावधान रहना पड़ता है।\",\"translation_quote\":\"“...जब दूसरों के साथ अपनी प्रति साझा करने के अवसर आते हैं...”\"}],\"findings_complete\":true,\"passed\":false,\"score\":92}",
+    "content_bytes": 993,
+    "content_evidence_truncated": false,
+    "content_sha256": "a83bb22ae17c91975822dd7b707bfc5bf1f493d8df72eea09f47dc63a6ba2e8b",
+    "finish_reason": "stop",
+    "model": "gpt-6-luna",
+    "outcome": "structured_response",
+    "provider_failure": null,
+    "usage": {
+      "completion_tokens": 559,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 392,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 3140,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 2037,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 3699
+    }
+  },
+  "review_attempts": 2,
+  "stage": "review2",
+  "translation_attempts": 2
+}

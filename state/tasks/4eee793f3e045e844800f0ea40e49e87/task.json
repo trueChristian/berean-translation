@@ -5,7 +5,6 @@
   "autonomous_recovery": false,
   "base_html_sha256": null,
   "base_metadata_sha256": null,
-  "batch": "836bfe198e5b45018ef1d460a2bdfbad",
   "campaign": "auto-6b746399947b0029d1cb60e16e7f970748d57c54131a2f28a8fe95625b5c9979",
   "created_at": "2026-12-04T10:43:46+00:00",
   "events": [
@@ -68,25 +67,47 @@
         },
         "total_tokens": 11813
       }
-    }
-  ],
-  "failure_kind": "structured_response",
-  "findings": [
-    {
-      "location": "본문, ‘우리의 겉치레는 복일까’ 단락",
-      "severity": "major",
-      "source_quote": "friends from a non-plain background",
-      "suggested_fix": "‘평범한 배경’ 대신 공동체 맥락에서 ‘비평복 배경’ 또는 ‘비평범파 배경’처럼 plain 공동체와 구별되는 뜻을 살려 번역하세요.",
-      "translation_quote": "평범한 배경을 지닌 친구들"
     },
     {
-      "location": "본문, 첫 번째 성경 인용 (야고보서 5:16a) 및 바로 뒤 문단",
-      "severity": "major",
-      "source_quote": "Confess your faults one to another",
-      "suggested_fix": "인용문의 ‘죄’를 ‘허물’로 고쳐 원문의 faults 의미를 살리세요. 이어지는 강조 문구도 ‘너희의… 허물을…’로 맞추세요.",
-      "translation_quote": "너희 죄를 서로 고백하며 … 고백하라… 너희의… 죄를…"
+      "model": "gpt-6-luna",
+      "stage": "review2",
+      "usage": {
+        "completion_tokens": 419,
+        "completion_tokens_details": {
+          "accepted_prediction_tokens": 0,
+          "audio_tokens": 0,
+          "reasoning_tokens": 0,
+          "rejected_prediction_tokens": 0
+        },
+        "prompt_tokens": 7831,
+        "prompt_tokens_details": {
+          "audio_tokens": 0,
+          "cache_write_tokens": 6728,
+          "cached_tokens": 1100
+        },
+        "total_tokens": 8250
+      }
     }
   ],
+  "failure": "Final review failed; a recovery continuation must pass admission",
+  "failure_kind": "quality_rejection",
+  "findings": [
+    {
+      "location": "본문, 대적과 투구에 관한 문단",
+      "severity": "major",
+      "source_quote": "Our enemy offers cover behind the wall of insecurity and comparison. He provides a faultless, impenetrable helmet for those times we lift our head above the wall to take a quick peek at our sisters.",
+      "suggested_fix": "우리의 대적은 불안과 비교의 벽 뒤에 숨을 곳을 마련해 준다. 우리가 벽 너머로 머리를 내밀어 자매들을 얼른 훔쳐볼 때면, 흠 없고 뚫리지 않는 투구를 씌워 준다.",
+      "translation_quote": "우리의 대적은 불안과 비교의 벽 뒤에 숨을 곳을 마련해 준다. 우리가 벽 너머로 머리를 내밀어 자매들을 얼른 훔쳐볼 때면, 흠 없고 뚫리지 않는 투구를 씌워 준다. 그가 즐겨 내미는 방패 두 개에는 “두려움”과 “그들은 이해하지 못할 거야”라고 적혀 있다. 우리는 다른 사람들에게 복을 끼치고 또 복을 받는 행복한 자매들을 부러운 눈으로 바라본다. 그들은 우리가 겪은 것 같은 상처를 한 번도 받은 적이 없을 것이다."
+    },
+    {
+      "location": "본문, 지역 자매와 나누는 걱정에 관한 문단",
+      "severity": "major",
+      "source_quote": "Concerns shared by local sisters should hold more weight than condolences from sisters afar.",
+      "suggested_fix": "지역 자매들이 나누는 걱정은 멀리 있는 자매들의 위로보다 더 큰 비중을 두어야 한다.",
+      "translation_quote": "지역 자매들이 나누는 걱정은 멀리 있는 자매들의 위로보다 더 큰 비중을 두어야 한다."
+    }
+  ],
+  "finished_at": "2026-12-09T19:52:25+00:00",
   "id": "4eee793f3e045e844800f0ea40e49e87",
   "issue_id": "788c32b7-cf6d-5b87-a325-a8acfd2f6fc5",
   "language": "kor",
@@ -175,7 +196,7 @@
     }
   },
   "protected": false,
-  "quality_score": 93,
+  "quality_score": 94,
   "rejection_reason": "Audit the full candidate against the authoritative English and substantiate each finding",
   "review_attempts": 2,
   "review_model": "gpt-6-luna",
@@ -195,7 +216,7 @@
     "total_reserved_usd": 0.089115,
     "version": 1
   },
-  "status": "in_batch",
+  "status": "not_ready",
   "translation_attempts": 2,
   "translation_key": "e1f46ad3568410bb97841912d69bc807e46fbe9e4f23050a22cf84961269bb71",
   "translation_model_actual": "gpt-6-luna"

@@ -1,0 +1,14 @@
+{
+  "findings": [
+    {
+      "location": "HTML, paragraph 7; quotation with reference Лк. 19:19",
+      "severity": "major",
+      "source_quote": "“The Son of man came to seek that which was lost”",
+      "suggested_fix": "«Сын Человеческий пришёл взыскать потерянное»",
+      "translation_quote": "«Сын Человеческий пришёл взыскать и спасти потерянное»"
+    }
+  ],
+  "outcome": "not_ready",
+  "reason": "Final review failed; a recovery continuation must pass admission",
+  "stage": "terminal"
+}

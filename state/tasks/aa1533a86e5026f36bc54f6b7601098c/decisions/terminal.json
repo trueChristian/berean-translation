@@ -1,0 +1,14 @@
+{
+  "findings": [
+    {
+      "location": "Paragraph beginning «في عصر الكنيسة»",
+      "severity": "major",
+      "source_quote": "the church took up the sword, infant baptism, penance, mass, indulgences",
+      "suggested_fix": "Replace «التوبة» with «سرّ التوبة» to preserve the reference to the Catholic practice of penance in this list.",
+      "translation_quote": "تبنّت الكنيسة السيف، ومعمودية الأطفال، والتوبة، والقداس، وصكوك الغفران"
+    }
+  ],
+  "outcome": "not_ready",
+  "reason": "Final review failed; a recovery continuation must pass admission",
+  "stage": "terminal"
+}

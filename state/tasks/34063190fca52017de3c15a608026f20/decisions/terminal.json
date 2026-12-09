@@ -1,0 +1,28 @@
+{
+  "findings": [
+    {
+      "location": "Article, paragraph beginning “While we all desire to be prudent…”",
+      "severity": "major",
+      "source_quote": "“While we all desire to be prudent in this world, there is a point that we must lay it aside as our God did.”",
+      "suggested_fix": "“এই জগতে বিচক্ষণ হতে আমরা সবাই চাই, কিন্তু এমন এক সময় আসে যখন আমাদের কাজকর্ম থামিয়ে রাখতে হয়, যেমন ঈশ্বরও তাঁর কাজ থেকে বিরত হয়েছিলেন।”",
+      "translation_quote": "“এই জগতে বিচক্ষণ হতে আমরা সবাই চাই, কিন্তু এমন এক সময় আসে যখন আমাদের তা সরিয়ে রাখতে হয়, যেমন আমাদের ঈশ্বর করেছিলেন।”"
+    },
+    {
+      "location": "Article, paragraph beginning “While we all desire to be prudent…”",
+      "severity": "major",
+      "source_quote": "“Our weak minds cannot handle the constant barrage of commerce without moments of vacated release.”",
+      "suggested_fix": "“মাঝেমধ্যে সবকিছু থেকে বিরতি না নিলে আমাদের দুর্বল মন বাণিজ্যিক কর্মকাণ্ডের অবিরাম চাপ সামলাতে পারে না।”",
+      "translation_quote": "“আমাদের দুর্বল মন বাণিজ্যিক কর্মকাণ্ডের অবিরাম আক্রমণ সামলাতে পারে না, যদি না মাঝেমধ্যে সবকিছু ছেড়ে বিশ্রাম নেওয়া যায়।”"
+    },
+    {
+      "location": "Article, paragraph beginning “Trouble and anguish have taken hold…”",
+      "severity": "major",
+      "source_quote": "“A time to meditate on the important things in life is an implicit requirement for our peace.”",
+      "suggested_fix": "“জীবনের গুরুত্বপূর্ণ বিষয়গুলো নিয়ে ধ্যান করার সময় আমাদের শান্তির জন্য একটি অন্তর্নিহিত প্রয়োজন।”",
+      "translation_quote": "“জীবনের গুরুত্বপূর্ণ বিষয়গুলো নিয়ে ধ্যান করার সময় আমাদের শান্তির জন্য অন্তর্নিহিত প্রয়োজন।”"
+    }
+  ],
+  "outcome": "not_ready",
+  "reason": "Final review failed; a recovery continuation must pass admission",
+  "stage": "terminal"
+}

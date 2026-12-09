@@ -1,0 +1,38 @@
+{
+  "provenance": {
+    "model": "gpt-6-luna",
+    "request_id": "e5605ad0-6871-4111-afb4-1c9f97febe91",
+    "response_id": "chatcmpl-EtHqTS8MnUxp7HDHDoYfFxqj0s7El",
+    "usage": {
+      "completion_tokens": 951,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 836,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 8948,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 7845,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 9899
+    }
+  },
+  "received_at": "2026-12-09T19:52:16+00:00",
+  "result": {
+    "findings": [
+      {
+        "location": "Opening quotation, Scripture reference",
+        "severity": "major",
+        "source_quote": "(John 5:21)",
+        "suggested_fix": "将经文标注改为“（约翰福音 5:21）”，保留原文印出的经文身份与节数。",
+        "translation_quote": "（约翰一书 5:21）"
+      }
+    ],
+    "findings_complete": true,
+    "passed": false,
+    "score": 94
+  }
+}

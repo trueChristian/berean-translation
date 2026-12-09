@@ -1,0 +1,14 @@
+{
+  "findings": [
+    {
+      "location": "Absatz mit der Überschrift „Zweitens:“ zur ungläubigen Ehefrau, letzter Listenpunkt",
+      "severity": "major",
+      "source_quote": "“In meekness instructing those that oppose themselves, if—peradventure they may recover themselves out of the snare of the devil, who are taken captive by him at his will”",
+      "suggested_fix": "„In Sanftmut sollst du die zurechtweisen, die sich widersetzen, ob sie vielleicht wieder zur Besinnung kommen und aus der Schlinge des Teufels herausfinden, von dem sie gefangen gehalten werden, damit sie seinen Willen tun.“",
+      "translation_quote": "„In Sanftmut sollst du die zurechtweisen, die sich widersetzen, ob ihnen Gott nicht vielleicht Umkehr gebe, damit sie aus der Schlinge des Teufels herauskommen, von dem sie gefangen gehalten werden, damit sie seinen Willen tun“"
+    }
+  ],
+  "outcome": "not_ready",
+  "reason": "Final review failed; a recovery continuation must pass admission",
+  "stage": "terminal"
+}

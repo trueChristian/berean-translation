@@ -5,7 +5,6 @@
   "autonomous_recovery": false,
   "base_html_sha256": null,
   "base_metadata_sha256": null,
-  "batch": "836bfe198e5b45018ef1d460a2bdfbad",
   "campaign": "auto-6b746399947b0029d1cb60e16e7f970748d57c54131a2f28a8fe95625b5c9979",
   "created_at": "2026-12-04T10:43:48+00:00",
   "events": [
@@ -68,25 +67,47 @@
         },
         "total_tokens": 5162
       }
-    }
-  ],
-  "failure_kind": "structured_response",
-  "findings": [
-    {
-      "location": "الرسالة من إيطاليا، الفقرة الثانية",
-      "severity": "major",
-      "source_quote": "Finally I have found a remnant and we have started home-churching since the beginning of November. ... when I receive the messages I listen to them and give a report to the others.",
-      "suggested_fix": "وأخيراً وجدت بقية، وبدأنا إقامة اجتماعات كنسية منزلية منذ بداية نوفمبر. ... لذلك، عندما تصلني العظات المسجلة، أستمع إليها وأقدم تقريراً عنها للآخرين.",
-      "translation_quote": "وأخيراً وجدت بقية، وبدأنا إقامة اجتماعات كنسية منزلية منذ بداية نوفمبر. ... لذلك، عندما تصلني الرسائل، أستمع إليها وأقدم تقريراً عنها للآخرين."
     },
     {
-      "location": "الرسالة من تكساس، الفقرة الثانية",
-      "severity": "major",
-      "source_quote": "shining light into darkness so deep it is like the Egyptian plague—it can be felt.",
-      "suggested_fix": "وتضيئون نوراً في ظلام شديد إلى حد أنه أشبه بإحدى ضربات مصر، حتى إنه يمكن الإحساس به.",
-      "translation_quote": "وتضيئون نوراً في ظلام شديد إلى حد أنه أشبه بوباء المصريين—إذ يمكن الإحساس به."
+      "model": "gpt-6-luna",
+      "stage": "review2",
+      "usage": {
+        "completion_tokens": 1042,
+        "completion_tokens_details": {
+          "accepted_prediction_tokens": 0,
+          "audio_tokens": 0,
+          "reasoning_tokens": 666,
+          "rejected_prediction_tokens": 0
+        },
+        "prompt_tokens": 3623,
+        "prompt_tokens_details": {
+          "audio_tokens": 0,
+          "cache_write_tokens": 2520,
+          "cached_tokens": 1100
+        },
+        "total_tokens": 4665
+      }
     }
   ],
+  "failure": "Final review failed; a recovery continuation must pass admission",
+  "failure_kind": "quality_rejection",
+  "findings": [
+    {
+      "location": "الفقرة التي تبدأ «يخفق قلبي بشدة»",
+      "severity": "major",
+      "source_quote": "“ministries that daily throngs of well-meaning but led astray outreaches absorbed into the masses of no longer effective ‘church programs’”",
+      "suggested_fix": "أعد صياغة هذا المقطع بحيث تكون المبادرات التبشيرية الحسنة النية التي ضلّت الطريق هي التي تُستوعَب في جماهير «برامج الكنيسة» التي لم تعد فعّالة؛ مثلاً: «الخدمات المادية، والكبيرة إلى حد لا تبقى معه نقية، التي تستوعب يوماً بعد يوم مبادراتٍ تبشيرية كثيرة حسنة النية لكنها ضلّت الطريق، فتندمج في جماهير «برامج الكنيسة» التي لم تعد فعّالة...»",
+      "translation_quote": "«الخدمات المادية، الكبيرة إلى حد لا تبقى معه نقية، تلك الخدمات التي تستوعبها يوماً بعد يوم حشود من المبادرات الحسنة النية، لكنها ضلّت الطريق، فتندمج في جماهير «برامج الكنيسة» التي لم تعد فعّالة»"
+    },
+    {
+      "location": "الفقرة التي تبدأ «تحية بالاسم العذب ليسوع»",
+      "severity": "minor",
+      "source_quote": "“I have been edified greatly by the messages.”",
+      "suggested_fix": "استبدل «لقد بنيتني الرسائل كثيراً» بـ«لقد انتفعت روحياً كثيراً من الرسائل» أو «لقد كانت الرسائل سبباً في بنياني الروحي كثيراً».",
+      "translation_quote": "«لقد بنيتني الرسائل كثيراً»"
+    }
+  ],
+  "finished_at": "2026-12-09T19:52:15+00:00",
   "id": "06b9ba0b62705880c5a312bb1d6950c9",
   "issue_id": "7e3000e6-c929-4986-9686-cde275f7c685",
   "language": "ara",
@@ -175,7 +196,7 @@
     }
   },
   "protected": false,
-  "quality_score": 91,
+  "quality_score": 92,
   "rejection_reason": "Audit the full candidate against the authoritative English and substantiate each finding",
   "review_attempts": 2,
   "review_model": "gpt-6-luna",
@@ -195,7 +216,7 @@
     "total_reserved_usd": 0.086959,
     "version": 1
   },
-  "status": "in_batch",
+  "status": "not_ready",
   "translation_attempts": 2,
   "translation_key": "1d4247c27365d9188e4e9ef69a69db78677179ff6482597cb4cad18b4ca6a875",
   "translation_model_actual": "gpt-6-luna"

@@ -5,7 +5,6 @@
   "autonomous_recovery": false,
   "base_html_sha256": null,
   "base_metadata_sha256": null,
-  "batch": "836bfe198e5b45018ef1d460a2bdfbad",
   "campaign": "auto-6b746399947b0029d1cb60e16e7f970748d57c54131a2f28a8fe95625b5c9979",
   "created_at": "2026-12-04T10:43:46+00:00",
   "events": [
@@ -68,25 +67,75 @@
         },
         "total_tokens": 9421
       }
-    }
-  ],
-  "failure_kind": "structured_response",
-  "findings": [
-    {
-      "location": "Final paragraph before the poem",
-      "severity": "major",
-      "source_quote": "“a harvest of the sweet fruits of love, joy, and peace.”",
-      "suggested_fix": "«en høst av kjærlighetens, gledens og fredens søte frukter.»",
-      "translation_quote": "«en høst av kjærlighetens søte frukter: glede og fred.»"
     },
     {
-      "location": "Alt text for image 3",
-      "severity": "minor",
-      "source_quote": "“A man hoeing a garden”",
-      "suggested_fix": "«En mann som hakker i en hage»",
-      "translation_quote": "«En mann luker i en hage»"
+      "model": "gpt-6-luna",
+      "stage": "review2",
+      "usage": {
+        "completion_tokens": 408,
+        "completion_tokens_details": {
+          "accepted_prediction_tokens": 0,
+          "audio_tokens": 0,
+          "reasoning_tokens": 0,
+          "rejected_prediction_tokens": 0
+        },
+        "prompt_tokens": 6640,
+        "prompt_tokens_details": {
+          "audio_tokens": 0,
+          "cache_write_tokens": 5537,
+          "cached_tokens": 1100
+        },
+        "total_tokens": 7048
+      }
     }
   ],
+  "failure": "Final review failed; a recovery continuation must pass admission",
+  "failure_kind": "quality_rejection",
+  "findings": [
+    {
+      "location": "Innledningen, avsnitt 2",
+      "severity": "minor",
+      "source_quote": "They lived about 600 miles apart",
+      "suggested_fix": "De bodde omtrent 600 miles fra hverandre",
+      "translation_quote": "De bodde omtrent 600 miles fra hverandre"
+    },
+    {
+      "location": "Brevets første avsnitt",
+      "severity": "major",
+      "source_quote": "I am planning to do some hoeing this summer",
+      "suggested_fix": "Jeg planlegger å hakke litt i jorden i sommer",
+      "translation_quote": "Jeg planlegger å luke litt i sommer"
+    },
+    {
+      "location": "Brevets første avsnitt",
+      "severity": "major",
+      "source_quote": "We will train the bean vines up the poles as they grow",
+      "suggested_fix": "Vi skal lede bønnerankene opp langs stengene etter hvert som de vokser",
+      "translation_quote": "Vi skal lede bønnerankene opp langs stengene etter hvert som de vokser"
+    },
+    {
+      "location": "Brevets avsnitt 2",
+      "severity": "major",
+      "source_quote": "the peas would pick themselves",
+      "suggested_fix": "ertene ville plukke seg selv",
+      "translation_quote": "ertene ville plukke seg selv"
+    },
+    {
+      "location": "Brevets avsnitt om «the family»",
+      "severity": "major",
+      "source_quote": "And if I had another chance (year), would I not do the same?",
+      "suggested_fix": "Og hvis jeg fikk en ny sjanse (et nytt år), ville jeg ikke gjort det samme?",
+      "translation_quote": "Og hvis jeg fikk en ny sjanse (et nytt år), ville jeg ikke gjort det samme?"
+    },
+    {
+      "location": "Diktet",
+      "severity": "minor",
+      "source_quote": "Thy joy to do the Father’s will.",
+      "suggested_fix": "Gled deg over å gjøre Faderens vilje.",
+      "translation_quote": "finn glede i å gjøre Faderens vilje."
+    }
+  ],
+  "finished_at": "2026-12-09T19:52:17+00:00",
   "id": "103caadb685c5e4fb299300036137067",
   "issue_id": "7b66dc2b-492e-5b1f-8104-be30583e6f80",
   "language": "nob",
@@ -195,7 +244,7 @@
     "total_reserved_usd": 0.088785,
     "version": 1
   },
-  "status": "in_batch",
+  "status": "not_ready",
   "translation_attempts": 2,
   "translation_key": "c29157c229fdb98afd005f62de9d6bbf85f6497471b7bd7e0104adda7f0174a3",
   "translation_model_actual": "gpt-6-luna"

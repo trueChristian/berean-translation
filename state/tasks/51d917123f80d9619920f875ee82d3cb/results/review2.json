@@ -1,0 +1,38 @@
+{
+  "provenance": {
+    "model": "gpt-6-luna",
+    "request_id": "5aae1027-8a91-4dd6-a743-49061bc35d05",
+    "response_id": "chatcmpl-EtHqFsiD470ueYj1O4ybsZXQBhcti",
+    "usage": {
+      "completion_tokens": 886,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 727,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 9631,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 8528,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 10517
+    }
+  },
+  "received_at": "2026-12-09T19:52:25+00:00",
+  "result": {
+    "findings": [
+      {
+        "location": "첫 문단의 성경 인용",
+        "severity": "major",
+        "source_quote": "“Little children, keep yourselves<br />from idols. Amen.” (John 5:21)",
+        "suggested_fix": "인용문과 뒤에서 언급하는 요한일서의 마지막 절에 맞춰 참조를 “(요한일서 5:21)”로 수정하세요.",
+        "translation_quote": "“어린 자녀들아, 너희 자신을<br />우상들로부터 지키라. 아멘.” (요한복음 5:21)"
+      }
+    ],
+    "findings_complete": true,
+    "passed": false,
+    "score": 94
+  }
+}

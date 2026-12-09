@@ -5,7 +5,6 @@
   "autonomous_recovery": false,
   "base_html_sha256": null,
   "base_metadata_sha256": null,
-  "batch": "836bfe198e5b45018ef1d460a2bdfbad",
   "campaign": "auto-6b746399947b0029d1cb60e16e7f970748d57c54131a2f28a8fe95625b5c9979",
   "created_at": "2026-12-04T10:43:47+00:00",
   "events": [
@@ -68,25 +67,31 @@
         },
         "total_tokens": 10697
       }
+    },
+    {
+      "model": "gpt-6-luna",
+      "stage": "review2",
+      "usage": {
+        "completion_tokens": 783,
+        "completion_tokens_details": {
+          "accepted_prediction_tokens": 0,
+          "audio_tokens": 0,
+          "reasoning_tokens": 745,
+          "rejected_prediction_tokens": 0
+        },
+        "prompt_tokens": 7238,
+        "prompt_tokens_details": {
+          "audio_tokens": 0,
+          "cache_write_tokens": 6135,
+          "cached_tokens": 1100
+        },
+        "total_tokens": 8021
+      }
     }
   ],
   "failure_kind": "structured_response",
-  "findings": [
-    {
-      "location": "Heading: Israel rejected God as their king",
-      "severity": "major",
-      "source_quote": "Israel rejected God as their king",
-      "suggested_fix": "ישראל דחתה את אלוהים כמלכה",
-      "translation_quote": "ישראל דחתה את אלוהים כמלכה"
-    },
-    {
-      "location": "Paragraph beginning “The Jews may have rejected their King”",
-      "severity": "major",
-      "source_quote": "“the head of the body, the church ... the firstborn from the dead; that in all things he might have the preeminence.”",
-      "suggested_fix": "„ראש הגוף, היא הכנסייה... הבכור מן המתים, כדי שיהיה הראשון בכל דבר”",
-      "translation_quote": "„ראש הגוף, היא הכנסייה... ראשית הבכורים מן המתים, כדי שיהיה הראשון בכל דבר”"
-    }
-  ],
+  "findings": [],
+  "finished_at": "2026-12-09T19:52:16+00:00",
   "id": "0e99ed555bd56232f0569db5323fee09",
   "issue_id": "7b66dc2b-492e-5b1f-8104-be30583e6f80",
   "language": "heb",
@@ -175,7 +180,7 @@
     }
   },
   "protected": false,
-  "quality_score": 92,
+  "quality_score": 100,
   "rejection_reason": "Audit the full candidate against the authoritative English and substantiate each finding",
   "review_attempts": 2,
   "review_model": "gpt-6-luna",
@@ -195,7 +200,7 @@
     "total_reserved_usd": 0.089109,
     "version": 1
   },
-  "status": "in_batch",
+  "status": "complete",
   "translation_attempts": 2,
   "translation_key": "0685aed8cb2044d649773bb48afaab0e46f7272c8e9ff7f1ebe1a17d59fa853d",
   "translation_model_actual": "gpt-6-luna"

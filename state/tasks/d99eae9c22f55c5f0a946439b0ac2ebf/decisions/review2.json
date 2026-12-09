@@ -1,0 +1,21 @@
+{
+  "findings": [
+    {
+      "location": "Primer párrafo después de la imagen inicial",
+      "severity": "minor",
+      "source_quote": "They lived about 600 miles apart",
+      "suggested_fix": "Vivían a unas 600 millas de distancia",
+      "translation_quote": "Vivían a unos 600 millas de distancia"
+    },
+    {
+      "location": "Párrafo que comienza «El joven se sorprendió mucho»",
+      "severity": "minor",
+      "source_quote": "they were planting an early garden",
+      "suggested_fix": "estaban plantando un huerto al comienzo de la temporada",
+      "translation_quote": "estaban plantando un huerto temprano"
+    }
+  ],
+  "outcome": "quality_pass",
+  "reason": null,
+  "stage": "review2"
+}

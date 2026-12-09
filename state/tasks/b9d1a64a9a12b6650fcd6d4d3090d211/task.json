@@ -5,7 +5,6 @@
   "autonomous_recovery": false,
   "base_html_sha256": null,
   "base_metadata_sha256": null,
-  "batch": "836bfe198e5b45018ef1d460a2bdfbad",
   "campaign": "auto-6b746399947b0029d1cb60e16e7f970748d57c54131a2f28a8fe95625b5c9979",
   "created_at": "2026-12-04T10:43:46+00:00",
   "events": [
@@ -68,25 +67,39 @@
         },
         "total_tokens": 4743
       }
+    },
+    {
+      "model": "gpt-6-luna",
+      "stage": "review2",
+      "usage": {
+        "completion_tokens": 631,
+        "completion_tokens_details": {
+          "accepted_prediction_tokens": 0,
+          "audio_tokens": 0,
+          "reasoning_tokens": 512,
+          "rejected_prediction_tokens": 0
+        },
+        "prompt_tokens": 3472,
+        "prompt_tokens_details": {
+          "audio_tokens": 0,
+          "cache_write_tokens": 2369,
+          "cached_tokens": 1100
+        },
+        "total_tokens": 4103
+      }
     }
   ],
   "failure_kind": "structured_response",
   "findings": [
     {
-      "location": "Article, opening paragraph",
-      "severity": "major",
-      "source_quote": "This is a time of great reason to war against the enemies of our soul",
-      "suggested_fix": "C’est un temps où nous avons de grandes raisons de faire la guerre aux ennemis de notre âme : un temps pour souffrir, un temps pour se sacrifier, un temps pour gémir, un temps pour mourir.",
-      "translation_quote": "C’est le moment, plus que jamais, de faire la guerre aux ennemis de notre âme"
-    },
-    {
-      "location": "Article, paragraph beginning « Here we are to consider »",
+      "location": "Paragraphe 2",
       "severity": "minor",
-      "source_quote": "the ceremonially religious mainstream “churches.”",
-      "suggested_fix": "les « Églises » dominantes, attachées aux rites religieux",
-      "translation_quote": "les « Églises » traditionnelles, religieuses et ritualistes"
+      "source_quote": "we seem to be losing our influence in the marketplace, schools, media, Internet",
+      "suggested_fix": "Remplacer « dans les commerces » par « dans la sphère publique » ou « sur le marché public », selon le sens visé.",
+      "translation_quote": "nous semblons perdre notre influence dans les commerces, les écoles, les médias, Internet"
     }
   ],
+  "finished_at": "2026-12-09T19:52:37+00:00",
   "id": "b9d1a64a9a12b6650fcd6d4d3090d211",
   "issue_id": "7b66dc2b-492e-5b1f-8104-be30583e6f80",
   "language": "fra",
@@ -175,7 +188,7 @@
     }
   },
   "protected": false,
-  "quality_score": 94,
+  "quality_score": 98,
   "rejection_reason": "Audit the full candidate against the authoritative English and substantiate each finding",
   "review_attempts": 2,
   "review_model": "gpt-6-luna",
@@ -195,7 +208,7 @@
     "total_reserved_usd": 0.08687,
     "version": 1
   },
-  "status": "in_batch",
+  "status": "complete",
   "translation_attempts": 2,
   "translation_key": "000a7f89e08eaa6db15ed6aebf573b02bf07e8dcf6b87de85ef253387688c5cd",
   "translation_model_actual": "gpt-6-luna"

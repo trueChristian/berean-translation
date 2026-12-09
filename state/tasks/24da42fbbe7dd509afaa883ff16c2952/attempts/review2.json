@@ -1,0 +1,32 @@
+{
+  "received_at": "2026-12-09T19:52:19+00:00",
+  "response": {
+    "content": "{\"findings\":[{\"location\":\"First paragraph\",\"severity\":\"minor\",\"source_quote\":\"“forfeit additional lives”\",\"suggested_fix\":\"«θυσιάσουν κι άλλες ζωές»\",\"translation_quote\":\"«θα διακινδυνεύσουν κι άλλες ζωές»\"}],\"findings_complete\":true,\"passed\":true,\"score\":99}",
+    "content_bytes": 315,
+    "content_evidence_truncated": false,
+    "content_sha256": "21124dff85c100490c2cceaf9a626e49729eae157fb02b67645a6615c203ee51",
+    "finish_reason": "stop",
+    "model": "gpt-6-luna",
+    "outcome": "structured_response",
+    "provider_failure": null,
+    "usage": {
+      "completion_tokens": 674,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 582,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 4660,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 3557,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 5334
+    }
+  },
+  "review_attempts": 2,
+  "stage": "review2",
+  "translation_attempts": 2
+}

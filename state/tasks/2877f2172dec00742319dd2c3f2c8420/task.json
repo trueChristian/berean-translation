@@ -5,7 +5,6 @@
   "autonomous_recovery": false,
   "base_html_sha256": null,
   "base_metadata_sha256": null,
-  "batch": "836bfe198e5b45018ef1d460a2bdfbad",
   "campaign": "auto-6b746399947b0029d1cb60e16e7f970748d57c54131a2f28a8fe95625b5c9979",
   "created_at": "2026-12-04T10:43:47+00:00",
   "events": [
@@ -68,25 +67,47 @@
         },
         "total_tokens": 17707
       }
-    }
-  ],
-  "failure_kind": "structured_response",
-  "findings": [
-    {
-      "location": "Paragraph 3, Scripture reference after “Довольно для тебя благодати Моей”",
-      "severity": "major",
-      "source_quote": "“My grace is sufficient for thee” (2 Corinthians 12:6)",
-      "suggested_fix": "Preserve the printed reference: «Довольно для тебя благодати Моей» (2 Коринфянам 12:6).",
-      "translation_quote": "«Довольно для тебя благодати Моей» (2 Коринфянам 12:9)"
     },
     {
-      "location": "Section “Илия также учит нас кротости перед лицом провокации,” paragraph 1",
-      "severity": "major",
-      "source_quote": "“Art thou come unto me to call my sin to remembrance, and to slay my son?” (1 Kings 17:18).",
-      "suggested_fix": "Remove the added opening clause so the quotation corresponds to the source: «Ты пришёл ко мне напомнить о грехе моём и умертвить сына моего?» (3 Царств 17:18).",
-      "translation_quote": "«Что мне и тебе, человек Божий? Ты пришёл ко мне напомнить о грехе моём и умертвить сына моего?» (3 Царств 17:18)"
+      "model": "gpt-6-luna",
+      "stage": "review2",
+      "usage": {
+        "completion_tokens": 1058,
+        "completion_tokens_details": {
+          "accepted_prediction_tokens": 0,
+          "audio_tokens": 0,
+          "reasoning_tokens": 795,
+          "rejected_prediction_tokens": 0
+        },
+        "prompt_tokens": 11852,
+        "prompt_tokens_details": {
+          "audio_tokens": 0,
+          "cache_write_tokens": 10749,
+          "cached_tokens": 1100
+        },
+        "total_tokens": 12910
+      }
     }
   ],
+  "failure": "Final review failed; a recovery continuation must pass admission",
+  "failure_kind": "quality_rejection",
+  "findings": [
+    {
+      "location": "Абзац, начинающийся «Божье правило — день за днём»",
+      "severity": "major",
+      "source_quote": "“as thy days, so shall thy strength be” (Deuteronomy 33:25).",
+      "suggested_fix": "«как дни твои, такова будет и сила твоя» (Второзаконие 33:25).",
+      "translation_quote": "«как дни твои, будет и умножаться крепость твоя» (Второзаконие 33:25)."
+    },
+    {
+      "location": "Абзац, начинающийся «И если кто-то сознаёт»",
+      "severity": "major",
+      "source_quote": "“sin is only blotted out of remembrance, both of God and the soul”",
+      "suggested_fix": "«грех изглаживается из памяти Бога и души лишь тогда, когда он исповедан и омыт кровью Иисуса»",
+      "translation_quote": "«грех стирается из памяти и Бога, и души лишь тогда, когда он исповедан и омыт кровью Иисуса»"
+    }
+  ],
+  "finished_at": "2026-12-09T19:52:20+00:00",
   "id": "2877f2172dec00742319dd2c3f2c8420",
   "issue_id": "7e269c60-16a4-417b-8702-44b7166801f8",
   "language": "rus",
@@ -195,7 +216,7 @@
     "total_reserved_usd": 0.092073,
     "version": 1
   },
-  "status": "in_batch",
+  "status": "not_ready",
   "translation_attempts": 2,
   "translation_key": "7c71282a5ce2b9af13f27af8159e56f3c34d01201d3f82b1957c932f3820f4b4",
   "translation_model_actual": "gpt-6-luna"

@@ -1,0 +1,32 @@
+{
+  "received_at": "2026-12-09T19:52:37+00:00",
+  "response": {
+    "content": "{\"findings\":[{\"location\":\"HTML, final reader letter, second sentence\",\"severity\":\"major\",\"source_quote\":\"“I have to be careful of selfishness creeping in when opportunities arise to share mine with others.”\",\"suggested_fix\":\"Replace “dela med mig av den” with “dela med mig av min egen vishet” to preserve that the writer is referring to his or her own wisdom.\",\"translation_quote\":\"“jag måste akta mig för att bli självisk när tillfällen ges att dela med mig av den till andra.”\"}],\"findings_complete\":true,\"passed\":false,\"score\":94}",
+    "content_bytes": 555,
+    "content_evidence_truncated": false,
+    "content_sha256": "46160f21947164239e5fbf71cdbb8430fcf8ce1304f3be60f640748d7233ca87",
+    "finish_reason": "stop",
+    "model": "gpt-6-luna",
+    "outcome": "structured_response",
+    "provider_failure": null,
+    "usage": {
+      "completion_tokens": 652,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 511,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 3041,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 1938,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 3693
+    }
+  },
+  "review_attempts": 2,
+  "stage": "review2",
+  "translation_attempts": 2
+}

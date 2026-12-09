@@ -1,0 +1,32 @@
+{
+  "received_at": "2026-12-09T19:52:21+00:00",
+  "response": {
+    "content": "{\"findings\":[{\"location\":\"HTML, paragraphs 1–2\",\"severity\":\"minor\",\"source_quote\":\"“the one twin asks” / “answered the other twin.”\",\"suggested_fix\":\"Use «το ένα από τα δίδυμα» and «το άλλο από τα δίδυμα» to make clear that each phrase refers to one individual twin.\",\"translation_quote\":\"«…» ρωτά το ένα δίδυμο. / … απαντά το άλλο δίδυμο.\"}],\"findings_complete\":true,\"passed\":true,\"score\":98}",
+    "content_bytes": 479,
+    "content_evidence_truncated": false,
+    "content_sha256": "80ae0e84658c4036613433065f1372179ae8f7a4befa29aba46e816d36e7381f",
+    "finish_reason": "stop",
+    "model": "gpt-6-luna",
+    "outcome": "structured_response",
+    "provider_failure": null,
+    "usage": {
+      "completion_tokens": 639,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 512,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 2489,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 1386,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 3128
+    }
+  },
+  "review_attempts": 2,
+  "stage": "review2",
+  "translation_attempts": 2
+}

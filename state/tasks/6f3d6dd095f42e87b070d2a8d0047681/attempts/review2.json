@@ -1,0 +1,32 @@
+{
+  "received_at": "2026-12-09T19:52:30+00:00",
+  "response": {
+    "content": "{\"findings\":[{\"location\":\"La alegoría, cita de Gálatas 4\",\"severity\":\"major\",\"source_quote\":\"“Which things are an allegory: for these are the two covenants”\",\"suggested_fix\":\"«Lo cual es una alegoría, pues estas cosas son los dos pactos»\",\"translation_quote\":\"«Lo cual es una alegoría, pues estas mujeres son los dos pactos»\"}],\"findings_complete\":true,\"passed\":false,\"score\":94}",
+    "content_bytes": 391,
+    "content_evidence_truncated": false,
+    "content_sha256": "70213f2771d02bc2a741e5bede026e1e27158db1c77d14fd91993bc5a4f15989",
+    "finish_reason": "stop",
+    "model": "gpt-6-luna",
+    "outcome": "structured_response",
+    "provider_failure": null,
+    "usage": {
+      "completion_tokens": 901,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 781,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 11353,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 10250,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 12254
+    }
+  },
+  "review_attempts": 2,
+  "stage": "review2",
+  "translation_attempts": 2
+}

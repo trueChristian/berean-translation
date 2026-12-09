@@ -1,0 +1,38 @@
+{
+  "provenance": {
+    "model": "gpt-6-luna",
+    "request_id": "2e685174-ffc6-470c-8b32-22460a902ac4",
+    "response_id": "chatcmpl-EtHqGjqxXBRo042BmEPJ5vW5yqe1y",
+    "usage": {
+      "completion_tokens": 821,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 708,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 8182,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 7079,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 9003
+    }
+  },
+  "received_at": "2026-12-09T19:52:25+00:00",
+  "result": {
+    "findings": [
+      {
+        "location": "Work section, list of revival expressions",
+        "severity": "minor",
+        "source_quote": "“The Late Happy Work of the Spirit of God.”",
+        "suggested_fix": "“Kazi ya Hivi Karibuni Yenye Baraka ya Roho wa Mungu.”",
+        "translation_quote": "“Kazi Njema ya Hivi Karibuni ya Roho wa Mungu.”"
+      }
+    ],
+    "findings_complete": true,
+    "passed": true,
+    "score": 98
+  }
+}

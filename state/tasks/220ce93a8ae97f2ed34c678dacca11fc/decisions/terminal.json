@@ -1,0 +1,21 @@
+{
+  "findings": [
+    {
+      "location": "Final poem, all seven lines",
+      "severity": "minor",
+      "source_quote": "“Singing / Encouraging / Memories / Inspiration / New Zeal / Arrangements / Resting”",
+      "suggested_fix": "Keep the SEMINAR acrostic, but format each initial together with its Italian expansion (for example, “S Canto” and “E Incoraggiamento”) so the lines read clearly as the poem’s entries.",
+      "translation_quote": "“S canto / E incoraggiamento / Memorie / Ispirazione / Nuovo zelo / Arrangiamenti / Riposo”"
+    },
+    {
+      "location": "Paragraph beginning “Cari giovani rinati”",
+      "severity": "minor",
+      "source_quote": "“Dear born again young people”",
+      "suggested_fix": "Replace “Cari giovani rinati” with “Cari giovani nati di nuovo” to express “born again” idiomatically in Italian.",
+      "translation_quote": "“Cari giovani rinati”"
+    }
+  ],
+  "outcome": "complete",
+  "reason": null,
+  "stage": "terminal"
+}

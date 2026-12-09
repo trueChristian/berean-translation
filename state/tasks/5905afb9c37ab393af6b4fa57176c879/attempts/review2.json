@@ -1,0 +1,32 @@
+{
+  "received_at": "2026-12-09T19:52:27+00:00",
+  "response": {
+    "content": "{\"findings\":[{\"location\":\"धर्मग्रंथों पर अनुच्छेद, याकूब 5:16 से पहले\",\"severity\":\"major\",\"source_quote\":\"“I’ll share a few Scriptures I found while searching for answers.”\",\"suggested_fix\":\"“जवाब खोजते हुए मुझे बाइबल के कुछ वचन मिले, उन्हें साझा करती हूँ।”\",\"translation_quote\":\"“जवाब खोजते हुए मुझे जो कुछ धर्मशास्त्र में मिला, उसमें से कुछ साझा करती हूँ।”\"},{\"location\":\"याकूब 5:16 की व्याख्या\",\"severity\":\"major\",\"source_quote\":\"“Confess... Your... Faults...”\",\"suggested_fix\":\"“अपने... दोष... स्वीकार करो...”\",\"translation_quote\":\"“अपने... दोष... स्वीकार करो...”\"},{\"location\":\"याकूब 5:16 की व्याख्या\",\"severity\":\"major\",\"source_quote\":\"“It is a command, not a suggestion. Confess... Your... Faults... But what will people think?”\",\"suggested_fix\":\"“यह आज्ञा है, सुझाव नहीं। अपने... दोष... स्वीकार करो... लेकिन लोग क्या सोचेंगे?”\",\"translation_quote\":\"“यह आज्ञा है, सुझाव नहीं। अपने... दोष... स्वीकार करो... लेकिन लोग क्या सोचेंगे?”\"},{\"location\":\"याकूब 5:16 की व्याख्या\",\"severity\":\"major\",\"source_quote\":\"“Confess... Your... Faults...”\",\"suggested_fix\":\"“अपने... दोष... स्वीकार करो...”\",\"translation_quote\":\"“अपने... दोष... स्वीकार करो...”\"},{\"location\":\"याकूब 5:16 की व्याख्या\",\"severity\":\"major\",\"source_quote\":\"“Confess... Your... Faults... But what will people think?”\",\"suggested_fix\":\"“अपने... दोष... स्वीकार करो... लेकिन लोग क्या सोचेंगे?”\",\"translation_quote\":\"“अपने... दोष... स्वीकार करो... लेकिन लोग क्या सोचेंगे?”\"}],\"findings_complete\":true,\"passed\":false,\"score\":85}",
+    "content_bytes": 2456,
+    "content_evidence_truncated": false,
+    "content_sha256": "b8bc7f64509f7bfd1bbf6a93e2b98aa412535b9643d2622eb037bbff5f8fc3b8",
+    "finish_reason": "stop",
+    "model": "gpt-6-luna",
+    "outcome": "structured_response",
+    "provider_failure": null,
+    "usage": {
+      "completion_tokens": 413,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 0,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 7897,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 6794,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 8310
+    }
+  },
+  "review_attempts": 2,
+  "stage": "review2",
+  "translation_attempts": 2
+}

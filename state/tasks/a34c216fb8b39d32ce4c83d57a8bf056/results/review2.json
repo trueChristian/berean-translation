@@ -1,0 +1,38 @@
+{
+  "provenance": {
+    "model": "gpt-6-luna",
+    "request_id": "5a23e4a0-7931-49e8-8b10-4409f05e21e1",
+    "response_id": "chatcmpl-EtHpejGiRtHKQxoYwidXLac2zG3aO",
+    "usage": {
+      "completion_tokens": 1159,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 1064,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 16732,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 15629,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 17891
+    }
+  },
+  "received_at": "2026-12-09T19:52:35+00:00",
+  "result": {
+    "findings": [
+      {
+        "location": "HTML, h2 «Seeking the Spirit’s strength»",
+        "severity": "minor",
+        "source_quote": "Seeking the Spirit’s strength",
+        "suggested_fix": "Å søke Åndens kraft",
+        "translation_quote": "Vi søkte Åndens kraft"
+      }
+    ],
+    "findings_complete": true,
+    "passed": true,
+    "score": 99
+  }
+}

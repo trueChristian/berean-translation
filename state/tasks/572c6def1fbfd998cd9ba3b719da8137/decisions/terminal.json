@@ -1,0 +1,21 @@
+{
+  "findings": [
+    {
+      "location": "Puisi, baris pertama",
+      "severity": "minor",
+      "source_quote": "Go, labor on; spend and be spent,",
+      "suggested_fix": "Majulah bekerja; curahkan dirimu dan habiskan tenagamu,",
+      "translation_quote": "Majulah bekerja; kerahkan seluruh daya,"
+    },
+    {
+      "location": "Teks alternatif gambar terakhir",
+      "severity": "minor",
+      "source_quote": "A still life of assorted garden vegetables",
+      "suggested_fix": "Berbagai sayuran kebun yang ditata sebagai komposisi benda mati",
+      "translation_quote": "Susunan aneka sayuran kebun sebagai benda mati"
+    }
+  ],
+  "outcome": "complete",
+  "reason": null,
+  "stage": "terminal"
+}

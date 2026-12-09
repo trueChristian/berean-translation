@@ -1,0 +1,32 @@
+{
+  "received_at": "2026-12-09T19:52:40+00:00",
+  "response": {
+    "content": "{\"findings\":[{\"location\":\"Citation references in the opening blockquote, paragraphs 1–4\",\"severity\":\"minor\",\"source_quote\":\"Ps. 101:3; De. 7:26; 1 Th. 5:22; Ez. 20:7\",\"suggested_fix\":\"Use conventional French book names or abbreviations while preserving the exact chapter and verse numbers: « Ps. 101:3 ; Dt. 7:26 ; 1 Th 5:22 ; Ez 20:7 » (or the full French book names).\",\"translation_quote\":\"Ps. 101:3; De. 7:26; 1 Th. 5:22; Ez. 20:7\"}],\"findings_complete\":true,\"passed\":true,\"score\":98}",
+    "content_bytes": 491,
+    "content_evidence_truncated": false,
+    "content_sha256": "c5fbb3f92e5227ab7000004c6a204466cad2383ccc4f656b4933e59dcd9222a6",
+    "finish_reason": "stop",
+    "model": "gpt-6-luna",
+    "outcome": "structured_response",
+    "provider_failure": null,
+    "usage": {
+      "completion_tokens": 902,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 718,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 4507,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 3404,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 5409
+    }
+  },
+  "review_attempts": 2,
+  "stage": "review2",
+  "translation_attempts": 2
+}

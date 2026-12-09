@@ -1,0 +1,21 @@
+{
+  "findings": [
+    {
+      "location": "Paragraph 4",
+      "severity": "major",
+      "source_quote": "they had been convicted (Luke 8)",
+      "suggested_fix": "Replace with wording meaning they had been spiritually convicted or inwardly moved, such as “walikuwa wameguswa mioyo yao (Luka 8)”.",
+      "translation_quote": "walikuwa wamehukumiwa kwa dhambi (Luka 8)"
+    },
+    {
+      "location": "Paragraph 5",
+      "severity": "major",
+      "source_quote": "He does not command us to be poor in spirit, to mourn, to be meek",
+      "suggested_fix": "Make the Lord the subject: “Bwana hatuamuru tuwe maskini wa roho, tuomboleze, tuwe wapole...”",
+      "translation_quote": "Hatuamuru tuwe maskini wa roho, tuomboleze, tuwe wapole"
+    }
+  ],
+  "outcome": "not_ready",
+  "reason": "Final review failed; a recovery continuation must pass admission",
+  "stage": "terminal"
+}

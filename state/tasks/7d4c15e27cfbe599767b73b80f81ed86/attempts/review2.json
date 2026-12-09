@@ -1,0 +1,32 @@
+{
+  "received_at": "2026-12-09T19:52:31+00:00",
+  "response": {
+    "content": "{\"findings\":[{\"location\":\"Absatz 11\",\"severity\":\"major\",\"source_quote\":\"“They dress differently, they worship differently, and they talk differently.”\",\"suggested_fix\":\"„Sie kleiden sich anders, feiern anders Gottesdienst und sprechen anders.“\",\"translation_quote\":\"„Sie kleiden sich anders, beten anders und sprechen anders.“\"}],\"findings_complete\":true,\"passed\":false,\"score\":94}",
+    "content_bytes": 393,
+    "content_evidence_truncated": false,
+    "content_sha256": "9d3de5a9bc46c46b87c6948a3b8832289552b0ad87a4a484008f737d7fdefa5c",
+    "finish_reason": "stop",
+    "model": "gpt-6-luna",
+    "outcome": "structured_response",
+    "provider_failure": null,
+    "usage": {
+      "completion_tokens": 825,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 719,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 6854,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 5751,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 7679
+    }
+  },
+  "review_attempts": 2,
+  "stage": "review2",
+  "translation_attempts": 2
+}

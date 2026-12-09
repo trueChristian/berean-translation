@@ -1,0 +1,14 @@
+{
+  "findings": [
+    {
+      "location": "Paragraf 2",
+      "severity": "minor",
+      "source_quote": "“the whole room was slightly shaking back and forth”",
+      "suggested_fix": "“seluruh ruangan sedikit bergoyang ke sana kemari”",
+      "translation_quote": "“seluruh ruangan sedikit bergoyang ke sana kemari”"
+    }
+  ],
+  "outcome": "incomplete_review",
+  "reason": "Review report is incomplete; all returned findings are retained for owner attention",
+  "stage": "review2"
+}

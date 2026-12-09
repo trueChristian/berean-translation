@@ -1,0 +1,32 @@
+{
+  "received_at": "2026-12-09T19:52:35+00:00",
+  "response": {
+    "content": "{\"findings\":[{\"location\":\"Paragraph 4\",\"severity\":\"major\",\"source_quote\":\"You may observe the ordinances of the household of God, which are right and proper for saved people\",\"suggested_fix\":\"ייתכן שאתה מקיים את טקסי בית אלוהים, הראויים והנכונים למי שנושעו\",\"translation_quote\":\"ייתכן שאתה מקיים את מצוות בית אלוהים, שהן נכונות וראויות למי שנושעו\"}],\"findings_complete\":true,\"passed\":false,\"score\":93}",
+    "content_bytes": 509,
+    "content_evidence_truncated": false,
+    "content_sha256": "43b1c6da4c92aa4b9ef7c827f827a6b03971da8f3467e977fc851b4e279cff83",
+    "finish_reason": "stop",
+    "model": "gpt-6-luna",
+    "outcome": "structured_response",
+    "provider_failure": null,
+    "usage": {
+      "completion_tokens": 810,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 679,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 3994,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 2891,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 4804
+    }
+  },
+  "review_attempts": 2,
+  "stage": "review2",
+  "translation_attempts": 2
+}

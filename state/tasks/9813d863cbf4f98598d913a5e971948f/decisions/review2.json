@@ -1,0 +1,28 @@
+{
+  "findings": [
+    {
+      "location": "First section, paragraph beginning “A pastor must be sound”; item 3, quotation from David",
+      "severity": "minor",
+      "source_quote": "“I will behave myself in a perfect way; I will walk in,” or before, “my house with a perfect heart”",
+      "suggested_fix": "הרחב את הציטוט כך שישמרו בו גם ההתחייבות להתהלך בדרך תמה וגם ההליכה לפני ביתו בלב תמים; למשל: ‘אתהלך בדרך תמים... אתהלך בתם לבבי בקרב ביתי’",
+      "translation_quote": "‘אתהלך בתום לבבי בקרב ביתי’"
+    },
+    {
+      "location": "First section, paragraph beginning “Do not allow any ungodly”; sentence about the books burned in Acts",
+      "severity": "minor",
+      "source_quote": "“who took their curious books and burned them before all men”",
+      "suggested_fix": "החלף את ‘ספריהם הכמוסים’ בתיאור שמשמר את משמעות הספרים הקשורים לכישוף, כגון ‘ספרי הכישוף שלהם’.",
+      "translation_quote": "“לקחו את ספריהם הכמוסים ושרפו אותם לעיני כול”"
+    },
+    {
+      "location": "Second section, paragraph beginning “Second, if your wife be unbelieving or carnal”",
+      "severity": "minor",
+      "source_quote": "“For that she lies liable every moment to eternal damnation.”",
+      "suggested_fix": "נסח כך שישתמר הרעיון שהיא נתונה בכל רגע לחיוב בדין של אבדון נצחי, ולא רק לסכנת אבדון.",
+      "translation_quote": "“היא נתונה בכל רגע לסכנת אבדון נצחי”"
+    }
+  ],
+  "outcome": "quality_pass",
+  "reason": null,
+  "stage": "review2"
+}

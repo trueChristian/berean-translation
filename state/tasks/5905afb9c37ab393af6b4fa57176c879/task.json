@@ -5,7 +5,6 @@
   "autonomous_recovery": false,
   "base_html_sha256": null,
   "base_metadata_sha256": null,
-  "batch": "836bfe198e5b45018ef1d460a2bdfbad",
   "campaign": "auto-6b746399947b0029d1cb60e16e7f970748d57c54131a2f28a8fe95625b5c9979",
   "created_at": "2026-12-04T10:43:46+00:00",
   "events": [
@@ -68,39 +67,68 @@
         },
         "total_tokens": 12028
       }
+    },
+    {
+      "model": "gpt-6-luna",
+      "stage": "review2",
+      "usage": {
+        "completion_tokens": 413,
+        "completion_tokens_details": {
+          "accepted_prediction_tokens": 0,
+          "audio_tokens": 0,
+          "reasoning_tokens": 0,
+          "rejected_prediction_tokens": 0
+        },
+        "prompt_tokens": 7897,
+        "prompt_tokens_details": {
+          "audio_tokens": 0,
+          "cache_write_tokens": 6794,
+          "cached_tokens": 1100
+        },
+        "total_tokens": 8310
+      }
     }
   ],
-  "failure_kind": "structured_response",
+  "failure": "Final review failed; a recovery continuation must pass admission",
+  "failure_kind": "quality_rejection",
   "findings": [
     {
-      "location": "आरंभिक अनुच्छेद, राहतकर्मियों के लिए एडना का काम",
+      "location": "धर्मग्रंथों पर अनुच्छेद, याकूब 5:16 से पहले",
       "severity": "major",
-      "source_quote": "Washing and cooking for a dozen relief workers was strenuous work for Edna.",
-      "suggested_fix": "“दर्जन भर राहतकर्मियों के लिए कपड़े धोना और खाना पकाना एडना के लिए थका देने वाला काम था।”",
-      "translation_quote": "दर्जन भर राहतकर्मियों के लिए खाना धोना और पकाना एडना के लिए थका देने वाला काम था।"
+      "source_quote": "“I’ll share a few Scriptures I found while searching for answers.”",
+      "suggested_fix": "“जवाब खोजते हुए मुझे बाइबल के कुछ वचन मिले, उन्हें साझा करती हूँ।”",
+      "translation_quote": "“जवाब खोजते हुए मुझे जो कुछ धर्मशास्त्र में मिला, उसमें से कुछ साझा करती हूँ।”"
     },
     {
-      "location": "याकूब 5:16 पर टिप्पणी",
+      "location": "याकूब 5:16 की व्याख्या",
       "severity": "major",
-      "source_quote": "Confess... Your... Faults...",
+      "source_quote": "“Confess... Your... Faults...”",
       "suggested_fix": "“अपने... दोष... स्वीकार करो...”",
-      "translation_quote": "अपने... दोष... मानो..."
+      "translation_quote": "“अपने... दोष... स्वीकार करो...”"
     },
     {
-      "location": "याकूब 5:16 के बाद, पादरी पति के उपदेश का उल्लेख",
+      "location": "याकूब 5:16 की व्याख्या",
       "severity": "major",
-      "source_quote": "“May I share some of our recent marriage bumps in my sermon about marriage tomorrow?” my minister husband asked.",
-      "suggested_fix": "“क्या मैं कल विवाह पर अपने उपदेश में हमारी शादी की हाल की कुछ परेशानियों के बारे में बता सकता हूँ?” मेरे पादरी पति ने पूछा।",
-      "translation_quote": "“क्या मैं कल विवाह पर अपने उपदेश में हमारी शादी की हाल की कुछ ठोकरों के बारे में बता सकता हूँ?” मेरे पादरी पति ने पूछा।"
+      "source_quote": "“It is a command, not a suggestion. Confess... Your... Faults... But what will people think?”",
+      "suggested_fix": "“यह आज्ञा है, सुझाव नहीं। अपने... दोष... स्वीकार करो... लेकिन लोग क्या सोचेंगे?”",
+      "translation_quote": "“यह आज्ञा है, सुझाव नहीं। अपने... दोष... स्वीकार करो... लेकिन लोग क्या सोचेंगे?”"
     },
     {
-      "location": "याकूब 5:16 के बाद, प्रार्थना-समूह वाला अनुच्छेद",
+      "location": "याकूब 5:16 की व्याख्या",
       "severity": "major",
-      "source_quote": "I have missed blessings by being too proud to share or considering my problem too insignificant with which to bother others.",
-      "suggested_fix": "“मैंने बहुत-सी आशीषें इसलिए खो दीं कि मैं अपनी बात साझा करने में बहुत घमंडी थी या अपनी समस्या को इतना मामूली समझती थी कि दूसरों को उससे परेशान करना ठीक नहीं लगा।”",
-      "translation_quote": "मैंने बहुत-सी आशीषें इसलिए खो दीं कि मैं अपनी बात साझा करने में बहुत घमंडी थी या अपनी समस्या को इतना मामूली समझती थी कि दूसरों को उससे परेशान करना ठीक नहीं लगा।"
+      "source_quote": "“Confess... Your... Faults...”",
+      "suggested_fix": "“अपने... दोष... स्वीकार करो...”",
+      "translation_quote": "“अपने... दोष... स्वीकार करो...”"
+    },
+    {
+      "location": "याकूब 5:16 की व्याख्या",
+      "severity": "major",
+      "source_quote": "“Confess... Your... Faults... But what will people think?”",
+      "suggested_fix": "“अपने... दोष... स्वीकार करो... लेकिन लोग क्या सोचेंगे?”",
+      "translation_quote": "“अपने... दोष... स्वीकार करो... लेकिन लोग क्या सोचेंगे?”"
     }
   ],
+  "finished_at": "2026-12-09T19:52:27+00:00",
   "id": "5905afb9c37ab393af6b4fa57176c879",
   "issue_id": "788c32b7-cf6d-5b87-a325-a8acfd2f6fc5",
   "language": "hin",
@@ -189,7 +217,7 @@
     }
   },
   "protected": false,
-  "quality_score": 90,
+  "quality_score": 85,
   "rejection_reason": "Audit the full candidate against the authoritative English and substantiate each finding",
   "review_attempts": 2,
   "review_model": "gpt-6-luna",
@@ -209,7 +237,7 @@
     "total_reserved_usd": 0.08911,
     "version": 1
   },
-  "status": "in_batch",
+  "status": "not_ready",
   "translation_attempts": 2,
   "translation_key": "e1f46ad3568410bb97841912d69bc807e46fbe9e4f23050a22cf84961269bb71",
   "translation_model_actual": "gpt-6-luna"

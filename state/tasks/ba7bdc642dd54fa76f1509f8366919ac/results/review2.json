@@ -1,0 +1,38 @@
+{
+  "provenance": {
+    "model": "gpt-6-luna",
+    "request_id": "2a2e1604-6e1b-4753-ade3-83607a597b83",
+    "response_id": "chatcmpl-EtHpmJnop1Q3C98B3UckxNdejwz3r",
+    "usage": {
+      "completion_tokens": 878,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 744,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 8900,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 7797,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 9778
+    }
+  },
+  "received_at": "2026-12-09T19:52:38+00:00",
+  "result": {
+    "findings": [
+      {
+        "location": "Opening epigraph, Scripture reference",
+        "severity": "major",
+        "source_quote": "“Little children, keep yourselves from idols. Amen.” (John 5:21)",
+        "suggested_fix": "Change the reference to «(1 Juan 5:21)»; the quoted words are from 1 John, not the Gospel of John.",
+        "translation_quote": "«Hijitos, guardaos de los ídolos. Amén.» (Juan 5:21)"
+      }
+    ],
+    "findings_complete": true,
+    "passed": false,
+    "score": 93
+  }
+}

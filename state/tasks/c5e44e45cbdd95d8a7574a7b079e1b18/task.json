@@ -5,7 +5,6 @@
   "autonomous_recovery": false,
   "base_html_sha256": null,
   "base_metadata_sha256": null,
-  "batch": "836bfe198e5b45018ef1d460a2bdfbad",
   "campaign": "auto-6b746399947b0029d1cb60e16e7f970748d57c54131a2f28a8fe95625b5c9979",
   "created_at": "2026-12-04T10:43:47+00:00",
   "events": [
@@ -68,18 +67,46 @@
         },
         "total_tokens": 5530
       }
+    },
+    {
+      "model": "gpt-6-luna",
+      "stage": "review2",
+      "usage": {
+        "completion_tokens": 1054,
+        "completion_tokens_details": {
+          "accepted_prediction_tokens": 0,
+          "audio_tokens": 0,
+          "reasoning_tokens": 855,
+          "rejected_prediction_tokens": 0
+        },
+        "prompt_tokens": 4031,
+        "prompt_tokens_details": {
+          "audio_tokens": 0,
+          "cache_write_tokens": 2928,
+          "cached_tokens": 1100
+        },
+        "total_tokens": 5085
+      }
     }
   ],
   "failure_kind": "structured_response",
   "findings": [
     {
-      "location": "Paragraph 3",
-      "severity": "major",
-      "source_quote": "“turning his back toward the place of execution”",
-      "suggested_fix": "Replace “mahali pa kunyong’wa” with “mahali pa kutekeleza hukumu” or “mahali pa kuuawa” so it does not imply execution by hanging.",
-      "translation_quote": "“akageuza mgongo wake kuelekea mahali pa kunyong’wa”"
+      "location": "Paragrafu ya hukumu, sentensi inayotaja cheo cha mtawala",
+      "severity": "minor",
+      "source_quote": "“as Count of Holland”",
+      "suggested_fix": "Badala ya “kama Count wa Holland,” tumia “kama Konte wa Holland.”",
+      "translation_quote": "“kama Count wa Holland”"
+    },
+    {
+      "location": "Aya ya pili, maelezo ya hali ya hewa",
+      "severity": "minor",
+      "source_quote": "“as there had been some frost”",
+      "suggested_fix": "Badala ya “kulikuwa na barafu kiasi,” tumia “kulikuwa na barafu iliyotokana na baridi” ili kutofautisha baridi kali na barafu yenyewe.",
+      "translation_quote": "“Kwa kuwa kulikuwa na barafu kiasi”"
     }
   ],
+  "finished_at": "2026-12-09T19:52:39+00:00",
   "id": "c5e44e45cbdd95d8a7574a7b079e1b18",
   "issue_id": "7e2fda69-4f9b-450f-815c-39c3200bb634",
   "language": "swa",
@@ -168,7 +195,7 @@
     }
   },
   "protected": false,
-  "quality_score": 94,
+  "quality_score": 98,
   "rejection_reason": "Audit the full candidate against the authoritative English and substantiate each finding",
   "review_attempts": 2,
   "review_model": "gpt-6-luna",
@@ -188,7 +215,7 @@
     "total_reserved_usd": 0.08722,
     "version": 1
   },
-  "status": "in_batch",
+  "status": "complete",
   "translation_attempts": 2,
   "translation_key": "ea7a614a1e9d033f6c9e309c7472813f2baad5cff70216aded282159dcdbd7ab",
   "translation_model_actual": "gpt-6-luna"

@@ -1,0 +1,14 @@
+{
+  "findings": [
+    {
+      "location": "Absatz beginnend „Schließlich verfügte der Stadtrat“",
+      "severity": "minor",
+      "source_quote": "“Many more martyrdoms followed.”",
+      "suggested_fix": "„Viele weitere Märtyrer starben.“",
+      "translation_quote": "„Viele weitere Märtyrer folgten.“"
+    }
+  ],
+  "outcome": "quality_pass",
+  "reason": null,
+  "stage": "review2"
+}

@@ -1,0 +1,21 @@
+{
+  "findings": [
+    {
+      "location": "Article list, item 8",
+      "severity": "minor",
+      "source_quote": "“base, vulgar, and unwholesome terms of speech”",
+      "suggested_fix": "Replace «ανθυγιεινές εκφράσεις» with «ακατάλληλες εκφράσεις» to convey “unwholesome” naturally in this context.",
+      "translation_quote": "«χυδαίες, πρόστυχες και ανθυγιεινές εκφράσεις»"
+    },
+    {
+      "location": "Article list, item 21",
+      "severity": "minor",
+      "source_quote": "“a powerfully curious and egocentric enemy of righteousness”",
+      "suggested_fix": "Replace «ισχυρά φιλοπερίεργος» with «έντονα περίεργος» for a more natural contemporary Greek rendering.",
+      "translation_quote": "«ένας ισχυρά φιλοπερίεργος και εγωκεντρικός εχθρός της δικαιοσύνης»"
+    }
+  ],
+  "outcome": "complete",
+  "reason": null,
+  "stage": "terminal"
+}

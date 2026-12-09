@@ -1,0 +1,32 @@
+{
+  "received_at": "2026-12-09T19:52:46+00:00",
+  "response": {
+    "content": "{\"findings\":[{\"location\":\"Paragraf pembuka\",\"severity\":\"major\",\"source_quote\":\"“A man who refused to vacate, moved his wife up the ladder to their attic”\",\"suggested_fix\":\"“Seorang pria yang menolak mengungsi menaikkan istrinya melalui tangga ke loteng mereka”\",\"translation_quote\":\"“Seorang pria yang menolak mengungsi menaiki tangga sambil membawa istrinya ke loteng mereka”\"},{\"location\":\"Paragraf tentang stres dan kuk Kristus\",\"severity\":\"major\",\"source_quote\":\"“Christ does affirm that His yoke is easy, but this extends no guarantee that our load will be removed.”\",\"suggested_fix\":\"“Kristus memang menegaskan bahwa kuk-Nya enak, tetapi hal ini sama sekali tidak menjamin bahwa beban kita akan diangkat.”\",\"translation_quote\":\"“Kristus memang menegaskan bahwa kuk-Nya enak, tetapi ini bukan jaminan bahwa beban kita akan diangkat.”\"},{\"location\":\"Paragraf tentang pekerjaan dan istirahat\",\"severity\":\"major\",\"source_quote\":\"“There is a time to trim out good things and good people from our lives.”\",\"suggested_fix\":\"“Ada saatnya kita perlu memangkas hal-hal baik dan orang-orang baik dari hidup kita.”\",\"translation_quote\":\"“Ada saatnya kita perlu memangkas hal-hal baik dan orang-orang baik dari hidup kita.”\"},{\"location\":\"Paragraf tentang fakta kehidupan\",\"severity\":\"major\",\"source_quote\":\"“These facts must not be deemed as handicaps but embraced in faith and accepted, even if we created them ourselves.”\",\"suggested_fix\":\"“Fakta-fakta ini tidak boleh dianggap sebagai hambatan, melainkan harus dirangkul dengan iman dan diterima, bahkan jika kita sendiri yang menciptakannya.”\",\"translation_quote\":\"“Fakta-fakta ini tidak boleh dianggap sebagai hambatan, melainkan harus diterima dengan iman, bahkan jika kita sendiri yang menciptakannya.”\"}],\"findings_complete\":true,\"passed\":false,\"score\":91}",
+    "content_bytes": 1856,
+    "content_evidence_truncated": false,
+    "content_sha256": "6a6e5ebdbfc6783bfec3a90cc278f0d275bc5fe22a26a6598c6decf224a004cf",
+    "finish_reason": "stop",
+    "model": "gpt-6-luna",
+    "outcome": "structured_response",
+    "provider_failure": null,
+    "usage": {
+      "completion_tokens": 428,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 0,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 9540,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 8437,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 9968
+    }
+  },
+  "review_attempts": 2,
+  "stage": "review2",
+  "translation_attempts": 2
+}

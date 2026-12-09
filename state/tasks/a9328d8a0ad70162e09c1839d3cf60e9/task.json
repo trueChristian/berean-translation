@@ -5,7 +5,6 @@
   "autonomous_recovery": false,
   "base_html_sha256": null,
   "base_metadata_sha256": null,
-  "batch": "836bfe198e5b45018ef1d460a2bdfbad",
   "campaign": "auto-6b746399947b0029d1cb60e16e7f970748d57c54131a2f28a8fe95625b5c9979",
   "created_at": "2026-12-04T10:43:48+00:00",
   "events": [
@@ -68,32 +67,54 @@
         },
         "total_tokens": 13749
       }
+    },
+    {
+      "model": "gpt-6-luna",
+      "stage": "review2",
+      "usage": {
+        "completion_tokens": 803,
+        "completion_tokens_details": {
+          "accepted_prediction_tokens": 0,
+          "audio_tokens": 0,
+          "reasoning_tokens": 512,
+          "rejected_prediction_tokens": 0
+        },
+        "prompt_tokens": 9297,
+        "prompt_tokens_details": {
+          "audio_tokens": 0,
+          "cache_write_tokens": 8194,
+          "cached_tokens": 1100
+        },
+        "total_tokens": 10100
+      }
     }
   ],
-  "failure_kind": "structured_response",
+  "failure": "Final review failed; a recovery continuation must pass admission",
+  "failure_kind": "quality_rejection",
   "findings": [
     {
-      "location": "Ordspråkene 19:18 quotation",
+      "location": "Luke 9:26 quotation",
       "severity": "major",
-      "source_quote": "“Chasten thy son (daughter) while there is hope, and let not thy soul spare for his (her) crying.”",
-      "suggested_fix": "«Tukt sønnen din (datteren din) mens det ennå er håp, og la deg ikke avholde fra det på grunn av gråten hans (hennes).»",
-      "translation_quote": "«Tukt din sønn (datter) mens det ennå er håp, og spar ikke din sjel for hans (hennes) gråt.»"
+      "source_quote": "“For whosoever shall be ashamed of me and of my words, of him shall the Son of man be ashamed, when he shall come in his own glory, and in his Father’s, and of the holy angels.”",
+      "suggested_fix": "«For den som skammer seg over meg og mine ord, skal Menneskesønnen skamme seg over ham når han kommer i sin herlighet og i Faderens og de hellige englers herlighet.»",
+      "translation_quote": "«For den som skammer seg over meg og mine ord, skal Menneskesønnen skamme seg over når han kommer i sin herlighet og i Faderens og de hellige englers herlighet.»"
     },
     {
-      "location": "Salme 126:3 quotation",
-      "severity": "major",
-      "source_quote": "“The Lord hath done great things for us; whereof we are glad.”",
-      "suggested_fix": "«Herren har gjort store ting for oss; derfor er vi glade.»",
-      "translation_quote": "«Herren har gjort store ting mot oss, og vi ble glade.»"
-    },
-    {
-      "location": "SEMINAR-diktet, E- og A-linjene",
+      "location": "Closing SEMINAR poem, E line",
       "severity": "minor",
-      "source_quote": "“Encouraging” / “Arrangements”",
-      "suggested_fix": "<strong>E</strong>Oppmuntring<br><strong>A</strong>Ordninger",
-      "translation_quote": "<strong>E</strong>ntusiasme<br><strong>A</strong>vtaler"
+      "source_quote": "Encouraging",
+      "suggested_fix": "<strong>E</strong>n oppmuntring",
+      "translation_quote": "<strong>E</strong>Oppmuntring"
+    },
+    {
+      "location": "Closing SEMINAR poem, A line",
+      "severity": "minor",
+      "source_quote": "Arrangements",
+      "suggested_fix": "<strong>A</strong>rrangementer",
+      "translation_quote": "<strong>A</strong>Ordninger"
     }
   ],
+  "finished_at": "2026-12-09T19:52:36+00:00",
   "id": "a9328d8a0ad70162e09c1839d3cf60e9",
   "issue_id": "7e3000e6-c929-4986-9686-cde275f7c685",
   "language": "nob",
@@ -182,7 +203,7 @@
     }
   },
   "protected": false,
-  "quality_score": 91,
+  "quality_score": 92,
   "rejection_reason": "Audit the full candidate against the authoritative English and substantiate each finding",
   "review_attempts": 2,
   "review_model": "gpt-6-luna",
@@ -202,7 +223,7 @@
     "total_reserved_usd": 0.090104,
     "version": 1
   },
-  "status": "in_batch",
+  "status": "not_ready",
   "translation_attempts": 2,
   "translation_key": "d895a2c641b0de32b34f7fd41b4ebbf94fdc0f49862561b1daf9ded78bfb9478",
   "translation_model_actual": "gpt-6-luna"

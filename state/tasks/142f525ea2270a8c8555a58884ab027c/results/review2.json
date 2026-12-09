@@ -1,0 +1,38 @@
+{
+  "provenance": {
+    "model": "gpt-6-luna",
+    "request_id": "67a12de4-c501-43a4-80b2-9b3de4471046",
+    "response_id": "chatcmpl-EtHpiTFYQca8j62nDOHuD3xjl30G8",
+    "usage": {
+      "completion_tokens": 730,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 636,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 7775,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 6672,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 8505
+    }
+  },
+  "received_at": "2026-12-09T19:52:17+00:00",
+  "result": {
+    "findings": [
+      {
+        "location": "HTML, paragraph under «العمل»",
+        "severity": "minor",
+        "source_quote": "“The Late Happy Work of the Spirit of God.”",
+        "suggested_fix": "«عمل روح الله المبارك الحديث»",
+        "translation_quote": "«عمل روح الله السعيد الأخير»"
+      }
+    ],
+    "findings_complete": true,
+    "passed": true,
+    "score": 98
+  }
+}

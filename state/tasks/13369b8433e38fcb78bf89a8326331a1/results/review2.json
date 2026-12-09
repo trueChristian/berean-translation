@@ -1,0 +1,45 @@
+{
+  "provenance": {
+    "model": "gpt-6-luna",
+    "request_id": "92d26c09-a0e4-47d0-b4a2-3d4048885232",
+    "response_id": "chatcmpl-EtHqTewctlDu8ervA9BqcFRcExwwP",
+    "usage": {
+      "completion_tokens": 654,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 500,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 2262,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 1159,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 2916
+    }
+  },
+  "received_at": "2026-12-09T19:52:17+00:00",
+  "result": {
+    "findings": [
+      {
+        "location": "Paragraph beginning “Ninavaa dirii ya haki”",
+        "severity": "major",
+        "source_quote": "May it guard my heart from evil",
+        "suggested_fix": "May ilinde moyo wangu dhidi ya uovu",
+        "translation_quote": "Uulinde moyo wangu dhidi ya uovu"
+      },
+      {
+        "location": "Paragraph beginning “Ninavaa chapeo ya wokovu”",
+        "severity": "major",
+        "source_quote": "May I keep my mind focused on You",
+        "suggested_fix": "Nidumishe mawazo yangu yakikuelekea Wewe",
+        "translation_quote": "Yafanye mawazo yangu yakuelekee Wewe"
+      }
+    ],
+    "findings_complete": true,
+    "passed": false,
+    "score": 92
+  }
+}

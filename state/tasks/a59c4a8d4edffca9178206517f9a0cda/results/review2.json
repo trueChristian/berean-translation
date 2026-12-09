@@ -1,0 +1,38 @@
+{
+  "provenance": {
+    "model": "gpt-6-luna",
+    "request_id": "163847a7-6570-468e-8c48-1afd1f16d6d8",
+    "response_id": "chatcmpl-EtHpbtVctPn5jowvRYq8g0bIad6x6",
+    "usage": {
+      "completion_tokens": 603,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 473,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 7358,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 6255,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 7961
+    }
+  },
+  "received_at": "2026-12-09T19:52:36+00:00",
+  "result": {
+    "findings": [
+      {
+        "location": "Paragraf yang dimulai “Apakah kepura-puraan kita merupakan berkat…”",
+        "severity": "minor",
+        "source_quote": "“friends from a non-plain background”",
+        "suggested_fix": "Ganti dengan “teman-teman yang berasal dari luar komunitas plain” atau padanan Indonesia yang menjelaskan bahwa “plain” merujuk pada komunitas bergaya hidup sederhana.",
+        "translation_quote": "“teman-teman berlatar belakang non-plain”"
+      }
+    ],
+    "findings_complete": true,
+    "passed": true,
+    "score": 98
+  }
+}

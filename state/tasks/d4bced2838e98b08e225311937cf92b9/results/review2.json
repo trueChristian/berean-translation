@@ -1,0 +1,38 @@
+{
+  "provenance": {
+    "model": "gpt-6-luna",
+    "request_id": "0e4f50e7-df2c-4d16-93df-b6f8d394950e",
+    "response_id": "chatcmpl-EtHqKB3H4KsYFrHuJx2SVw0fIbFv1",
+    "usage": {
+      "completion_tokens": 621,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 512,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 2490,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 1387,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 3111
+    }
+  },
+  "received_at": "2026-12-09T19:52:41+00:00",
+  "result": {
+    "findings": [
+      {
+        "location": "Poem, second stanza, line 10",
+        "severity": "minor",
+        "source_quote": "“If they only knew, then they too would seek.”",
+        "suggested_fix": "«لو أنهم عرفوا فحسب، لسعوا هم أيضًا إلى ما يبحثون عنه»",
+        "translation_quote": "«لو أنهم عرفوا فحسب، لسعوا هم أيضًا إلى الحقيقة»"
+      }
+    ],
+    "findings_complete": true,
+    "passed": true,
+    "score": 98
+  }
+}

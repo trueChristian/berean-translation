@@ -5,7 +5,6 @@
   "autonomous_recovery": false,
   "base_html_sha256": null,
   "base_metadata_sha256": null,
-  "batch": "836bfe198e5b45018ef1d460a2bdfbad",
   "campaign": "auto-6b746399947b0029d1cb60e16e7f970748d57c54131a2f28a8fe95625b5c9979",
   "created_at": "2026-12-04T10:43:46+00:00",
   "events": [
@@ -68,18 +67,53 @@
         },
         "total_tokens": 6920
       }
+    },
+    {
+      "model": "gpt-6-luna",
+      "stage": "review2",
+      "usage": {
+        "completion_tokens": 987,
+        "completion_tokens_details": {
+          "accepted_prediction_tokens": 0,
+          "audio_tokens": 0,
+          "reasoning_tokens": 750,
+          "rejected_prediction_tokens": 0
+        },
+        "prompt_tokens": 4749,
+        "prompt_tokens_details": {
+          "audio_tokens": 0,
+          "cache_write_tokens": 3646,
+          "cached_tokens": 1100
+        },
+        "total_tokens": 5736
+      }
     }
   ],
   "failure_kind": "structured_response",
   "findings": [
     {
-      "location": "Hebrews quotation, paragraph 8",
-      "severity": "major",
-      "source_quote": "“Wherefore we receiving a kingdom which cannot be moved, let us have grace, whereby we may serve God acceptably with reverence and godly fear”",
-      "suggested_fix": "„Darum lasst uns, da wir ein unerschütterliches Reich empfangen, an der Gnade festhalten, durch die wir Gott wohlgefällig mit Ehrfurcht und Gottesfurcht dienen können“",
-      "translation_quote": "„Darum wollen wir, die wir ein unerschütterliches Reich empfangen, dankbar sein und Gott so dienen, wie es ihm gefällt, mit Ehrfurcht und Gottesfurcht“"
+      "location": "Paragraph 3",
+      "severity": "minor",
+      "source_quote": "“a strange sense of anticipation or eagerness”",
+      "suggested_fix": "„ein seltsames Gefühl der Erwartung oder Vorfreude“",
+      "translation_quote": "„ein seltsames Gefühl der Erwartung oder sogar Ungeduld“"
+    },
+    {
+      "location": "Paragraph 5",
+      "severity": "minor",
+      "source_quote": "“and I get a bit eager”",
+      "suggested_fix": "„und werde ein wenig erwartungsvoll“",
+      "translation_quote": "„und werde ein wenig ungeduldig“"
+    },
+    {
+      "location": "Paragraph 8, Hebrews 12:26–29 quotation",
+      "severity": "minor",
+      "source_quote": "“let us have grace, whereby we may serve God acceptably”",
+      "suggested_fix": "„lasst uns Gnade haben, durch die wir Gott wohlgefällig dienen können“",
+      "translation_quote": "„lasst uns an der Gnade festhalten, durch die wir Gott wohlgefällig … dienen können“"
     }
   ],
+  "finished_at": "2026-12-09T19:52:20+00:00",
   "id": "272a2f7dff24d38495b26b2084b3d859",
   "issue_id": "7b66dc2b-492e-5b1f-8104-be30583e6f80",
   "language": "deu",
@@ -168,7 +202,7 @@
     }
   },
   "protected": false,
-  "quality_score": 93,
+  "quality_score": 96,
   "rejection_reason": "Audit the full candidate against the authoritative English and substantiate each finding",
   "review_attempts": 2,
   "review_model": "gpt-6-luna",
@@ -188,7 +222,7 @@
     "total_reserved_usd": 0.087785,
     "version": 1
   },
-  "status": "in_batch",
+  "status": "complete",
   "translation_attempts": 2,
   "translation_key": "f165aec5e2ce207582a85e44d1465a6e88263df6a22ff41564e077da2aa3e53c",
   "translation_model_actual": "gpt-6-luna"

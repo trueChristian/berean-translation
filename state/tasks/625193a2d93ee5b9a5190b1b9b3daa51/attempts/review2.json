@@ -1,0 +1,32 @@
+{
+  "received_at": "2026-12-09T19:52:28+00:00",
+  "response": {
+    "content": "{\"findings\":[{\"location\":\"Paragraph 3 and final paragraph, quotations of John 14:23\",\"severity\":\"major\",\"source_quote\":\"“If a man love Me he will keep My word”\",\"suggested_fix\":\"In both quotations, replace «holde fast på mitt ord» with «holde mitt ord» to convey keeping/obeying Christ’s word.\",\"translation_quote\":\"«Den som elsker meg, vil holde fast på mitt ord»\"}],\"findings_complete\":true,\"passed\":false,\"score\":94}",
+    "content_bytes": 433,
+    "content_evidence_truncated": false,
+    "content_sha256": "24389ddb39faa5c50342f9270953dab1dda6de96ad8d2e9f3245def478abaf26",
+    "finish_reason": "stop",
+    "model": "gpt-6-luna",
+    "outcome": "structured_response",
+    "provider_failure": null,
+    "usage": {
+      "completion_tokens": 694,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 568,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 4916,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 3813,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 5610
+    }
+  },
+  "review_attempts": 2,
+  "stage": "review2",
+  "translation_attempts": 2
+}

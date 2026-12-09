@@ -1,0 +1,35 @@
+{
+  "findings": [
+    {
+      "location": "Article, paragraph beginning “When we learn to walk…”",
+      "severity": "major",
+      "source_quote": "Our wise heavenly Father desires to turn…",
+      "suggested_fix": "Onze wijze hemelse Vader wil stress omzetten …",
+      "translation_quote": "Onze wijze hemelse Vader wil … omzetten."
+    },
+    {
+      "location": "Article, heading “Stress into Stability”",
+      "severity": "minor",
+      "source_quote": "…Stress into Stability",
+      "suggested_fix": "…Stress in stabiliteit",
+      "translation_quote": "…Stress in standvastigheid"
+    },
+    {
+      "location": "Article, paragraph beginning “Martha was no stranger…”",
+      "severity": "minor",
+      "source_quote": "Add to that a touch of ill health",
+      "suggested_fix": "Voeg daar een vleugje ongesteldheid aan toe",
+      "translation_quote": "Voeg daar een beetje malaise ... aan toe"
+    },
+    {
+      "location": "Article, paragraph beginning “There is a Divine rhythm…”",
+      "severity": "minor",
+      "source_quote": "The greatest musical compositions consist of a crescendo and decrescendo.",
+      "suggested_fix": "De mooiste muziekstukken bestaan uit een crescendo en een diminuendo.",
+      "translation_quote": "De mooiste muziekstukken bestaan uit een crescendo en een decrescendo."
+    }
+  ],
+  "outcome": "not_ready",
+  "reason": "Final review failed; a recovery continuation must pass admission",
+  "stage": "terminal"
+}

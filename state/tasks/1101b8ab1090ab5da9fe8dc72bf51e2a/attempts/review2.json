@@ -1,0 +1,32 @@
+{
+  "received_at": "2026-12-09T19:52:17+00:00",
+  "response": {
+    "content": "{\"findings\":[{\"location\":\"پہلا پیراگراف\",\"severity\":\"major\",\"source_quote\":\"This is a time of great reason to war against the enemies of our soul\",\"suggested_fix\":\"یہ ہماری جان کے دشمنوں کے خلاف جنگ کرنے کی ایک بڑی وجہ کا وقت ہے\",\"translation_quote\":\"یہ ہماری جان کے دشمنوں کے خلاف جنگ کرنے کا ایک نہایت موزوں وقت ہے\"}],\"findings_complete\":true,\"passed\":false,\"score\":93}",
+    "content_bytes": 483,
+    "content_evidence_truncated": false,
+    "content_sha256": "cfad3f39f13ba0ae28cd4d4e3c3e7eadcc6504dbbb180da238be51e89226083d",
+    "finish_reason": "stop",
+    "model": "gpt-6-luna",
+    "outcome": "structured_response",
+    "provider_failure": null,
+    "usage": {
+      "completion_tokens": 622,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 512,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 3633,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 2530,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 4255
+    }
+  },
+  "review_attempts": 2,
+  "stage": "review2",
+  "translation_attempts": 2
+}

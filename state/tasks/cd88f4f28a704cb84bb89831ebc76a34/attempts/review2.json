@@ -1,0 +1,32 @@
+{
+  "received_at": "2026-12-09T19:52:40+00:00",
+  "response": {
+    "content": "{\"findings\":[{\"location\":\"Paragrafo sotto «Oltre la giustificazione»\",\"severity\":\"minor\",\"source_quote\":\"make our election sure\",\"suggested_fix\":\"«rendere sicura la nostra elezione»\",\"translation_quote\":\"rendere sicura la nostra vocazione ed elezione\"}],\"findings_complete\":true,\"passed\":true,\"score\":99}",
+    "content_bytes": 308,
+    "content_evidence_truncated": false,
+    "content_sha256": "eeb438079ed49fd14d35f778fd253f721d4cb7e4fa1da1373bbdc354a04e6385",
+    "finish_reason": "stop",
+    "model": "gpt-6-luna",
+    "outcome": "structured_response",
+    "provider_failure": null,
+    "usage": {
+      "completion_tokens": 850,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 754,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 11920,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 10817,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 12770
+    }
+  },
+  "review_attempts": 2,
+  "stage": "review2",
+  "translation_attempts": 2
+}

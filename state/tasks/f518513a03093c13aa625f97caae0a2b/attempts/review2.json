@@ -1,0 +1,32 @@
+{
+  "received_at": "2026-12-09T19:52:45+00:00",
+  "response": {
+    "content": "{\"findings\":[{\"location\":\"শেষ অনুচ্ছেদ, সখরিয় ৯:৯ উদ্ধৃতি\",\"severity\":\"major\",\"source_quote\":\"“Behold, thy King cometh unto thee: he is just, and having salvation; lowly, and riding upon an ass, and upon a colt the foal of an ass.”\",\"suggested_fix\":\"“দেখ, তোমার রাজা তোমার কাছে আসছেন; তিনি ধার্মিক ও পরিত্রাণদাতা, নম্র, গর্দভের পিঠে, গর্দভীর বাচ্চার পিঠে চড়ে আসছেন।”\",\"translation_quote\":\"“দেখ, তোমার রাজা তোমার কাছে আসছেন; তিনি ধার্মিক ও পরিত্রাণদাতা, নম্র, গর্দভের ওপরে, গর্দভীর বাচ্চার ওপরে আরোহণ করে আসছেন।”\"},{\"location\":\"শেষ অনুচ্ছেদ, সখরিয় ১৪:৯ উদ্ধৃতি\",\"severity\":\"major\",\"source_quote\":\"“And the LORD shall be king over all the earth: in that day shall there be one LORD, and his name one.”\",\"suggested_fix\":\"“আর সদাপ্রভু সমস্ত পৃথিবীর রাজা হবেন; সেই দিনে এক সদাপ্রভুই থাকবেন, এবং তাঁর নামও এক হবে।”\",\"translation_quote\":\"“আর সদাপ্রভু সমস্ত পৃথিবীর রাজা হবেন; সেই দিনে একমাত্র সদাপ্রভুই হবেন, আর তাঁর নামও এক হবে।”\"},{\"location\":\"শেষ অনুচ্ছেদ, সখরিয় ৯:৯-এর উদ্ধৃতির পর\",\"severity\":\"minor\",\"source_quote\":\"“Ze. 9:9; Lu. 19:38”\",\"suggested_fix\":\"“সখরিয় ৯:৯; লূক ১৯:৩৮”\",\"translation_quote\":\"“সখরিয় ৯:৯; লূক ১৯:৩৮”\"}],\"findings_complete\":true,\"passed\":false,\"score\":94}",
+    "content_bytes": 2113,
+    "content_evidence_truncated": false,
+    "content_sha256": "e9b11b9fae119bf940e2edfa6c65e1d84be5386e71d3cfbf12d28d0611edd5d8",
+    "finish_reason": "stop",
+    "model": "gpt-6-luna",
+    "outcome": "structured_response",
+    "provider_failure": null,
+    "usage": {
+      "completion_tokens": 431,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 0,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 7824,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 6721,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 8255
+    }
+  },
+  "review_attempts": 2,
+  "stage": "review2",
+  "translation_attempts": 2
+}

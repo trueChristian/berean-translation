@@ -1,0 +1,14 @@
+{
+  "findings": [
+    {
+      "location": "Proverbs 31:10 quotation",
+      "severity": "major",
+      "source_quote": "“Who can find a virtuous woman? for her price is far above rubies.”",
+      "suggested_fix": "Replace “korale” with “robyne”: “Want haar waarde is ver bo robyne.”",
+      "translation_quote": "“Wie sal ’n deugsame vrou vind? Want haar waarde is ver bo korale.”"
+    }
+  ],
+  "outcome": "quality_rejection",
+  "reason": null,
+  "stage": "review2"
+}

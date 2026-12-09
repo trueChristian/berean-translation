@@ -1,0 +1,14 @@
+{
+  "findings": [
+    {
+      "location": "Paragraph beginning “Er fasaden vår en velsignelse eller et hinder?”",
+      "severity": "major",
+      "source_quote": "«…comments I’ve heard made by friends from a non-plain background.»",
+      "suggested_fix": "«…kommentarer jeg har hørt fra venner som ikke kommer fra et plain-miljø.»",
+      "translation_quote": "«…kommentarer jeg har hørt fra venner med en bakgrunn utenfor det konservative kristne miljøet.»"
+    }
+  ],
+  "outcome": "quality_rejection",
+  "reason": null,
+  "stage": "review2"
+}

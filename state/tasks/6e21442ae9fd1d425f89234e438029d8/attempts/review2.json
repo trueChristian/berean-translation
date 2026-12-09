@@ -1,0 +1,32 @@
+{
+  "received_at": "2026-12-09T19:52:30+00:00",
+  "response": {
+    "content": "{\"findings\":[{\"location\":\"First paragraph, Philippians 4:6–7 quotation\",\"severity\":\"minor\",\"source_quote\":\"let your requests be made known unto God\",\"suggested_fix\":\"Vervang ‘uw verlangens’ door ‘uw verzoeken’ of ‘uw vragen’ om de betekenis van requests nauwkeuriger weer te geven.\",\"translation_quote\":\"laat ... uw verlangens ... bekend worden bij God\"},{\"location\":\"First paragraph, Philippians 4:6–7 quotation\",\"severity\":\"minor\",\"source_quote\":\"by prayer and thanksgiving\",\"suggested_fix\":\"Laat ‘smeking’ weg, bijvoorbeeld: ‘door gebed en dankzegging’.\",\"translation_quote\":\"door gebed en smeking, met dankzegging\"}],\"findings_complete\":true,\"passed\":true,\"score\":98}",
+    "content_bytes": 695,
+    "content_evidence_truncated": false,
+    "content_sha256": "194f4120079bd26336a5604a21191c074d4051203fdb5172d6c9624806706140",
+    "finish_reason": "stop",
+    "model": "gpt-6-luna",
+    "outcome": "structured_response",
+    "provider_failure": null,
+    "usage": {
+      "completion_tokens": 888,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 704,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 4897,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 3794,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 5785
+    }
+  },
+  "review_attempts": 2,
+  "stage": "review2",
+  "translation_attempts": 2
+}

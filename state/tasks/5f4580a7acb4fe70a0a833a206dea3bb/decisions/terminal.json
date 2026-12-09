@@ -1,0 +1,21 @@
+{
+  "findings": [
+    {
+      "location": "HTML, paragraph beginning “Ik herinner me dat ik op een dag…”",
+      "severity": "minor",
+      "source_quote": "A humble looking man… a poor looking man with a beard.",
+      "suggested_fix": "Een eenvoudig uitziende man... een armoedig uitziende man met een baard.",
+      "translation_quote": "Een eenvoudig uitziende man... een arm uitziende man met een baard."
+    },
+    {
+      "location": "HTML, paragraph beginning “Mensen doen alsof…”",
+      "severity": "minor",
+      "source_quote": "People are acting like modesty isn’t important",
+      "suggested_fix": "Mensen doen alsof zedigheid niet belangrijk is",
+      "translation_quote": "Mensen doen alsof bescheidenheid niet belangrijk is"
+    }
+  ],
+  "outcome": "complete",
+  "reason": null,
+  "stage": "terminal"
+}

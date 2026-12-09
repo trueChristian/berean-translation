@@ -1,0 +1,21 @@
+{
+  "findings": [
+    {
+      "location": "Article paragraph beginning “El programa McJuventud”",
+      "severity": "minor",
+      "source_quote": "“to teen-sit them”",
+      "suggested_fix": "Replace “supervisarlos y entretenerlos, como si fueran adolescentes a su cargo” with “hacerles de niñera” (or “cuidarlos como si fueran adolescentes”), preserving the idea of parents being able to leave without worry.",
+      "translation_quote": "“supervisarlos y entretenerlos, como si fueran adolescentes a su cargo”"
+    },
+    {
+      "location": "Article paragraph beginning “El McIglesia”",
+      "severity": "minor",
+      "source_quote": "“McChurch is staffed”",
+      "suggested_fix": "Change “El McIglesia” to “La McIglesia” to agree with the feminine noun “iglesia.”",
+      "translation_quote": "“El McIglesia cuenta con personal”"
+    }
+  ],
+  "outcome": "complete",
+  "reason": null,
+  "stage": "terminal"
+}

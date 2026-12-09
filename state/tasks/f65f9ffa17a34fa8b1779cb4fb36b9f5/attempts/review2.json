@@ -1,0 +1,32 @@
+{
+  "received_at": "2026-12-09T19:52:45+00:00",
+  "response": {
+    "content": "{\"findings\":[{\"location\":\"P: April 18, 1863, visitor time\",\"severity\":\"major\",\"source_quote\":\"John received a caller ... at 1 a.m.\",\"suggested_fix\":\"Replace “saa 1 asubuhi” with “saa 1 usiku” (or another unambiguous rendering of 1 a.m.).\",\"translation_quote\":\"John alipokea mgeni ... saa 1 asubuhi.\"},{\"location\":\"P: departure from Abe’s house time\",\"severity\":\"major\",\"source_quote\":\"Leaving Abe’s house about 11 p.m.\",\"suggested_fix\":\"Replace “karibu saa 11 usiku” with a rendering that preserves 11 p.m., such as “karibu saa 11 jioni (11 p.m.)”.\",\"translation_quote\":\"Baada ya kuondoka nyumbani kwa Abe karibu saa 11 usiku\"}],\"findings_complete\":true,\"passed\":false,\"score\":93}",
+    "content_bytes": 700,
+    "content_evidence_truncated": false,
+    "content_sha256": "6cecef59709facd328de935feb1327058debb573c02d5e63d2edb1681eeb0f21",
+    "finish_reason": "stop",
+    "model": "gpt-6-luna",
+    "outcome": "structured_response",
+    "provider_failure": null,
+    "usage": {
+      "completion_tokens": 204,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 0,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 25895,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 24792,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 26099
+    }
+  },
+  "review_attempts": 2,
+  "stage": "review2",
+  "translation_attempts": 2
+}

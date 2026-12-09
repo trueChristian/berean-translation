@@ -1,0 +1,21 @@
+{
+  "findings": [
+    {
+      "location": "HTML, paragraph 3: date of salvation",
+      "severity": "minor",
+      "source_quote": "on February 18th, 1996",
+      "suggested_fix": "il 18 febbraio 1996",
+      "translation_quote": "il 18° febbraio 1996"
+    },
+    {
+      "location": "HTML, paragraph 5: wedding date",
+      "severity": "minor",
+      "source_quote": "on August 31st, 2002",
+      "suggested_fix": "il 31 agosto 2002",
+      "translation_quote": "il 31° agosto 2002"
+    }
+  ],
+  "outcome": "quality_pass",
+  "reason": null,
+  "stage": "review2"
+}

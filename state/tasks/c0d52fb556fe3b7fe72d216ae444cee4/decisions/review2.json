@@ -1,0 +1,14 @@
+{
+  "findings": [
+    {
+      "location": "शीर्षक; पूरे लेख में ‘revivals’ के अनुवाद",
+      "severity": "major",
+      "source_quote": "“Superficial Revival”; बार-बार “revivals of religion”",
+      "suggested_fix": "शीर्षक करें: “सतही धार्मिक पुनर्जागरण”; पूरे लेख में जहाँ संदर्भ धार्मिक पुनर्जागरण का है, वहाँ “धार्मिक पुनर्जागरण” या उपयुक्त बहुवचन रूप रखें।",
+      "translation_quote": "“सतही पुनर्जागरण”; लेख में बार-बार “पुनर्जागरण”"
+    }
+  ],
+  "outcome": "quality_rejection",
+  "reason": null,
+  "stage": "review2"
+}

@@ -1,0 +1,45 @@
+{
+  "provenance": {
+    "model": "gpt-6-luna",
+    "request_id": "e933eb33-944d-4a72-b5ce-1fddb0c59b8a",
+    "response_id": "chatcmpl-EtHpvy6zuhWFI9lUcyl5o57NrpS0U",
+    "usage": {
+      "completion_tokens": 850,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 662,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 7599,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 6496,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 8449
+    }
+  },
+  "received_at": "2026-12-09T19:52:21+00:00",
+  "result": {
+    "findings": [
+      {
+        "location": "Paragraf tentang visi bagi rumah tangga",
+        "severity": "minor",
+        "source_quote": "“When we begin to sigh and cry unto God with a longing aspiration”",
+        "suggested_fix": "“Ketika kita mulai meratap dan berseru kepada Allah dengan kerinduan yang mendalam”",
+        "translation_quote": "“Ketika kita mulai mengeluh dan berseru kepada Allah dengan kerinduan yang mendalam”"
+      },
+      {
+        "location": "Paragraf tentang visi bagi rumah tangga",
+        "severity": "minor",
+        "source_quote": "“our homes lack substance and direction”",
+        "suggested_fix": "“rumah tangga kita kekurangan substansi dan arah”",
+        "translation_quote": "“rumah tangga kita kekurangan keteguhan dan arah”"
+      }
+    ],
+    "findings_complete": true,
+    "passed": true,
+    "score": 97
+  }
+}

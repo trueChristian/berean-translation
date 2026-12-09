@@ -1,0 +1,45 @@
+{
+  "provenance": {
+    "model": "gpt-6-luna",
+    "request_id": "6e49453d-f3e3-461f-be18-bf6397490a26",
+    "response_id": "chatcmpl-EtHq0Ym6evVwbk5Qd9ImhEQ3QZOYH",
+    "usage": {
+      "completion_tokens": 1242,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 920,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 7690,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 6587,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 8932
+    }
+  },
+  "received_at": "2026-12-09T19:52:37+00:00",
+  "result": {
+    "findings": [
+      {
+        "location": "Paragraph beginning “Katika siku za mwisho za mtume Yohana”",
+        "severity": "minor",
+        "source_quote": "“Christ sent a message to the church at Laodicea, through him.”",
+        "suggested_fix": "Restore the detail that the message came through John, for example: “Kristo alimtumia kupitia Yohana ujumbe kanisa la Laodikia.”",
+        "translation_quote": "“Kristo alimtumia ujumbe kwa kanisa la Laodikia.”"
+      },
+      {
+        "location": "Scripture references throughout",
+        "severity": "minor",
+        "source_quote": "“I Sam. 3:1”; “II Cor. 3:3”; “Rom. 4:17b”; “Rev. 3:20”; “Eph. 3:20”",
+        "suggested_fix": "Use conventional Kiswahili book names and numbering in the references, such as “1 Samweli 3:1,” “2 Wakorintho 3:3,” “Warumi 4:17b,” “Ufunuo 3:20,” and “Waefeso 3:20,” preserving all chapter and verse numbers and suffixes.",
+        "translation_quote": "“I Sam. 3:1”; “II Kor. 3:3”; “Rum. 4:17b”; “Ufu. 3:20”; “Efe. 3:20”"
+      }
+    ],
+    "findings_complete": true,
+    "passed": true,
+    "score": 97
+  }
+}

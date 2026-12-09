@@ -1,0 +1,28 @@
+{
+  "findings": [
+    {
+      "location": "After entering the ministry, paragraph beginning “Fruitless conversations”",
+      "severity": "major",
+      "source_quote": "“Carnal familiarity with natural, wicked, and malignant men”",
+      "suggested_fix": "Replace «أناس طبيعيين» with «أناس غير متجددين» (or another established Arabic rendering of “natural” in this theological sense).",
+      "translation_quote": "«المخالطة الجسدية لأناس طبيعيين أشرار وخبيثين»"
+    },
+    {
+      "location": "Loving pleasure more than God, first paragraph",
+      "severity": "minor",
+      "source_quote": "“we have been more ready to speak of them than to them or to God for them.”",
+      "suggested_fix": "Replace «والاستعداد للحديث عنهم» with «وكوننا أسرع إلى الحديث عنهم» to express readiness rather than preparation.",
+      "translation_quote": "«والاستعداد للحديث عنهم أكثر من الحديث إليهم أو إلى الله لأجلهم»"
+    },
+    {
+      "location": "Loving pleasure more than God, first paragraph",
+      "severity": "minor",
+      "source_quote": "“Slighting Christian admonition from any of our flocks or others”",
+      "suggested_fix": "Replace «الوعظ المسيحي» with «النصح المسيحي» or «التوبيخ المسيحي» in this context of receiving admonition.",
+      "translation_quote": "«والاستخفاف بالوعظ المسيحي من أي فرد من رعيتنا أو غيرهم»"
+    }
+  ],
+  "outcome": "not_ready",
+  "reason": "Final review failed; a recovery continuation must pass admission",
+  "stage": "terminal"
+}

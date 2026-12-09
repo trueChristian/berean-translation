@@ -5,7 +5,6 @@
   "autonomous_recovery": false,
   "base_html_sha256": null,
   "base_metadata_sha256": null,
-  "batch": "836bfe198e5b45018ef1d460a2bdfbad",
   "campaign": "auto-6b746399947b0029d1cb60e16e7f970748d57c54131a2f28a8fe95625b5c9979",
   "created_at": "2026-12-04T10:43:46+00:00",
   "events": [
@@ -68,25 +67,54 @@
         },
         "total_tokens": 6506
       }
+    },
+    {
+      "model": "gpt-6-luna",
+      "stage": "review2",
+      "usage": {
+        "completion_tokens": 364,
+        "completion_tokens_details": {
+          "accepted_prediction_tokens": 0,
+          "audio_tokens": 0,
+          "reasoning_tokens": 0,
+          "rejected_prediction_tokens": 0
+        },
+        "prompt_tokens": 4477,
+        "prompt_tokens_details": {
+          "audio_tokens": 0,
+          "cache_write_tokens": 3374,
+          "cached_tokens": 1100
+        },
+        "total_tokens": 4841
+      }
     }
   ],
-  "failure_kind": "structured_response",
+  "failure": "Final review failed; a recovery continuation must pass admission",
+  "failure_kind": "quality_rejection",
   "findings": [
     {
       "location": "Absatz 3",
       "severity": "major",
       "source_quote": "He is a proper requirement for true spiritual ministration of the Word.",
-      "suggested_fix": "Replace „Dies ist eine angemessene Voraussetzung für einen wahrhaft geistlichen Dienst am Wort.“ with „Er ist eine angemessene Voraussetzung für einen wahrhaft geistlichen Dienst am Wort.“",
-      "translation_quote": "Dies ist eine angemessene Voraussetzung für einen wahrhaft geistlichen Dienst am Wort."
+      "suggested_fix": "Replace „Er ist eine angemessene Voraussetzung für einen wahrhaft geistlichen Dienst am Wort“ with „Das ist eine angemessene Voraussetzung für einen wahrhaft geistlichen Dienst am Wort“ (or „Das ist eine notwendige Voraussetzung …“).",
+      "translation_quote": "Er ist eine angemessene Voraussetzung für einen wahrhaft geistlichen Dienst am Wort."
     },
     {
-      "location": "Absatz 9",
+      "location": "Absatz 10",
       "severity": "major",
-      "source_quote": "Having done our duty we must still trust the Holy Spirit to bring conviction unto repentance with visible evidence, to the glory of God.",
-      "suggested_fix": "Replace „... dass der Heilige Geist Menschen zur Buße überführt, die sich durch sichtbare Beweise zeigt ...“ with „... dass der Heilige Geist Menschen zur Buße überführt, die sich durch sichtbare Beweise zeigt ...“",
-      "translation_quote": "... dass der Heilige Geist Menschen zur Buße überführt, die sich durch sichtbare Beweise zeigt ..."
+      "source_quote": "That tends to undermine the efforts of the home ministerial team to keep biblical order in the church.",
+      "suggested_fix": "Replace „Das schwächt tendenziell die Bemühungen des heimischen Predigerteams“ with „Das untergräbt tendenziell die Bemühungen des Gemeindepredigerteams“ so that “undermine” and “home” are conveyed correctly.",
+      "translation_quote": "Das schwächt tendenziell die Bemühungen des heimischen Predigerteams"
+    },
+    {
+      "location": "Absatz 11",
+      "severity": "major",
+      "source_quote": "But that alone ends in a certain incompleteness, without addressing also the exterior responses of the faith.",
+      "suggested_fix": "Correct the reversed meaning, for example: „Doch wenn es dabei bleibt, führt das zu einer gewissen Unvollständigkeit, weil auch die äußeren Reaktionen des Glaubens angesprochen werden müssen.“",
+      "translation_quote": "Doch wenn es dabei bleibt, führt das zu einer gewissen Unvollständigkeit, weil auch die äußeren Reaktionen des Glaubens angesprochen werden müssen."
     }
   ],
+  "finished_at": "2026-12-09T19:52:41+00:00",
   "id": "d3b6d2b79222d847013bfc4de1eebae6",
   "issue_id": "7b66dc2b-492e-5b1f-8104-be30583e6f80",
   "language": "deu",
@@ -175,7 +203,7 @@
     }
   },
   "protected": false,
-  "quality_score": 90,
+  "quality_score": 91,
   "rejection_reason": "Audit the full candidate against the authoritative English and substantiate each finding",
   "review_attempts": 2,
   "review_model": "gpt-6-luna",
@@ -195,7 +223,7 @@
     "total_reserved_usd": 0.087641,
     "version": 1
   },
-  "status": "in_batch",
+  "status": "not_ready",
   "translation_attempts": 2,
   "translation_key": "177efd01429cdde720c7ee8c58d1c372a2e51a2b7b20ffa32440b24002d04023",
   "translation_model_actual": "gpt-6-luna"

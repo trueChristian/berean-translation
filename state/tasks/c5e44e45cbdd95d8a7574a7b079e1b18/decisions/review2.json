@@ -1,0 +1,21 @@
+{
+  "findings": [
+    {
+      "location": "Paragrafu ya hukumu, sentensi inayotaja cheo cha mtawala",
+      "severity": "minor",
+      "source_quote": "“as Count of Holland”",
+      "suggested_fix": "Badala ya “kama Count wa Holland,” tumia “kama Konte wa Holland.”",
+      "translation_quote": "“kama Count wa Holland”"
+    },
+    {
+      "location": "Aya ya pili, maelezo ya hali ya hewa",
+      "severity": "minor",
+      "source_quote": "“as there had been some frost”",
+      "suggested_fix": "Badala ya “kulikuwa na barafu kiasi,” tumia “kulikuwa na barafu iliyotokana na baridi” ili kutofautisha baridi kali na barafu yenyewe.",
+      "translation_quote": "“Kwa kuwa kulikuwa na barafu kiasi”"
+    }
+  ],
+  "outcome": "quality_pass",
+  "reason": null,
+  "stage": "review2"
+}

@@ -1,0 +1,32 @@
+{
+  "received_at": "2026-12-09T19:52:39+00:00",
+  "response": {
+    "content": "{\"findings\":[{\"location\":\"Первый раздел, абзац об Аврааме\",\"severity\":\"major\",\"source_quote\":\"“This is one of the things for which God so highly commended his servant Abraham, and that with which his heart was so much affected by.”\",\"suggested_fix\":\"«Именно за это Бог так высоко похвалил Своего служителя Авраама; этим особенно было затронуто сердце Авраама»\",\"translation_quote\":\"«Именно за это Бог так высоко похвалил Своего служителя Авраама; это особенно тронуло Его сердце»\"},{\"location\":\"Второй раздел, цитата о краткости времени\",\"severity\":\"major\",\"source_quote\":\"“and they that use this world, as not abusing it”\",\"suggested_fix\":\"Удалить вставленное соответствие «и покупающие, как не приобретающие», сохранив перевод только напечатанной в источнике фразы о пользовании миром без злоупотребления им.\",\"translation_quote\":\"«и покупающие, как не приобретающие; и пользующиеся миром сим, как не пользующиеся»\"},{\"location\":\"Раздел о поведении с неверующей женой, последний пункт\",\"severity\":\"major\",\"source_quote\":\"“In meekness instructing those that oppose themselves, if—peradventure they may recover themselves out of the snare of the devil...”\",\"suggested_fix\":\"Перевести напечатанный смысл без добавления слов о том, что Бог даст им покаяние, например: «с кротостью наставлять противников, не случится ли им прийти в себя и освободиться от сети диавола…»\",\"translation_quote\":\"«С кротостью наставлять противников, не даст ли им Бог покаяния к познанию истины, чтобы они освободились от сети диавола…»\"},{\"location\":\"Раздел о поведении с неверующей женой, последний пункт, цитата 1 Кор. 7:16\",\"severity\":\"major\",\"source_quote\":\"“And how knowest thou, O man, whether thou shalt save thy wife”\",\"suggested_fix\":\"Заменить обращение к женщине на обращение к мужчине, например: «И откуда тебе знать, муж, не спасёшь ли ты своей жены?»\",\"translation_quote\":\"«Откуда ты знаешь, жена, не спасёшь ли мужа?»\"}],\"findings_complete\":true,\"passed\":false,\"score\":88}",
+    "content_bytes": 2929,
+    "content_evidence_truncated": false,
+    "content_sha256": "406e4981749a5b28efa645cd77fb18552c14dd6099b77565d098ce9e4e374dfa",
+    "finish_reason": "stop",
+    "model": "gpt-6-luna",
+    "outcome": "structured_response",
+    "provider_failure": null,
+    "usage": {
+      "completion_tokens": 1173,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 633,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 10693,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 9590,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 11866
+    }
+  },
+  "review_attempts": 2,
+  "stage": "review2",
+  "translation_attempts": 2
+}

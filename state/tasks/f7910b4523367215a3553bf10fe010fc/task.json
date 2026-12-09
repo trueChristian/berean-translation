@@ -5,7 +5,6 @@
   "autonomous_recovery": false,
   "base_html_sha256": null,
   "base_metadata_sha256": null,
-  "batch": "836bfe198e5b45018ef1d460a2bdfbad",
   "campaign": "auto-6b746399947b0029d1cb60e16e7f970748d57c54131a2f28a8fe95625b5c9979",
   "created_at": "2026-12-04T10:43:46+00:00",
   "events": [
@@ -68,39 +67,47 @@
         },
         "total_tokens": 11360
       }
+    },
+    {
+      "model": "gpt-6-luna",
+      "stage": "review2",
+      "usage": {
+        "completion_tokens": 1046,
+        "completion_tokens_details": {
+          "accepted_prediction_tokens": 0,
+          "audio_tokens": 0,
+          "reasoning_tokens": 848,
+          "rejected_prediction_tokens": 0
+        },
+        "prompt_tokens": 7554,
+        "prompt_tokens_details": {
+          "audio_tokens": 0,
+          "cache_write_tokens": 6451,
+          "cached_tokens": 1100
+        },
+        "total_tokens": 8600
+      }
     }
   ],
-  "failure_kind": "structured_response",
+  "failure": "Final review failed; a recovery continuation must pass admission",
+  "failure_kind": "quality_rejection",
   "findings": [
     {
       "location": "Paragraph beginning “Perhaps we think revealing weakness…”",
       "severity": "major",
       "source_quote": "“After all, isn’t our weakness a lack of availing ourselves of God’s grace?”",
-      "suggested_fix": "הרי חולשתנו אינה מעידה על כך שאיננו נשענות על חסדו של אלוהים?",
+      "suggested_fix": "הרי חולשתנו אינה נובעת מכך שאיננו נשענות על חסדו של אלוהים?",
       "translation_quote": "״הרי חולשתנו אינה מעידה על כך שאיננו נזקקות לחסדו של אלוהים?״"
     },
     {
-      "location": "Paragraph beginning “Our enemy offers cover…”",
-      "severity": "major",
-      "source_quote": "“He provides a faultless, impenetrable helmet”",
-      "suggested_fix": "״הוא מספק קסדה ללא רבב ובלתי חדירה״",
-      "translation_quote": "״הוא מספק קסדה ללא רבב וחדירת־מכשולים״"
-    },
-    {
-      "location": "Paragraph beginning “So, we unload our grievances to ‘Alice’…”",
-      "severity": "major",
-      "source_quote": "“Alice does not know my besetting sins, nor what a wretch I was in the situation I’m reporting to her.”",
-      "suggested_fix": "״אליס אינה מכירה את החטאים שאני נוטה להם, וגם לא יודעת איזה אדם אומלל וחוטא הייתי במצב שעליו אני מדווחת לה.״",
-      "translation_quote": "״אליס אינה מכירה את החטאים שאני נוטה להם, וגם לא יודעת כמה אומללה הייתי במצב שעליו אני מדווחת לה.״"
-    },
-    {
-      "location": "Paragraph beginning “Is our veneer a blessing or a hindrance?”",
+      "location": "Image alt text",
       "severity": "minor",
-      "source_quote": "“friends from a non-plain background”",
-      "suggested_fix": "״חברות מרקע שאינו שייך לקהילה ה׳פשוטה׳״",
-      "translation_quote": "״חברות מרקע שאינו ׳פשוט׳״"
+      "source_quote": "“Two heart-shaped soaps among purple flowers”",
+      "suggested_fix": "שני סבונים בצורת לב בין פרחים סגולים",
+      "translation_quote": "״שתי סבוניות בצורת לב בין פרחים סגולים״"
     }
   ],
+  "finished_at": "2026-12-09T19:52:45+00:00",
   "id": "f7910b4523367215a3553bf10fe010fc",
   "issue_id": "788c32b7-cf6d-5b87-a325-a8acfd2f6fc5",
   "language": "heb",
@@ -189,7 +196,7 @@
     }
   },
   "protected": false,
-  "quality_score": 88,
+  "quality_score": 93,
   "rejection_reason": "Audit the full candidate against the authoritative English and substantiate each finding",
   "review_attempts": 2,
   "review_model": "gpt-6-luna",
@@ -209,7 +216,7 @@
     "total_reserved_usd": 0.089118,
     "version": 1
   },
-  "status": "in_batch",
+  "status": "not_ready",
   "translation_attempts": 2,
   "translation_key": "e1f46ad3568410bb97841912d69bc807e46fbe9e4f23050a22cf84961269bb71",
   "translation_model_actual": "gpt-6-luna"

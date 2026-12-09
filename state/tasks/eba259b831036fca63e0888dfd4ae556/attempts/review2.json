@@ -1,0 +1,32 @@
+{
+  "received_at": "2026-12-09T19:52:44+00:00",
+  "response": {
+    "content": "{\"findings\":[{\"location\":\"Paragraph 13\",\"severity\":\"minor\",\"source_quote\":\"if the ministers in our land openly confessed and repented\",\"suggested_fix\":\"אם המטיפים בארצנו היו מתוודים בגלוי וחוזרים בתשובה\",\"translation_quote\":\"אילו שרי הקהילה בארצנו היו מתוודים בגלוי וחוזרים בתשובה\"}],\"findings_complete\":true,\"passed\":true,\"score\":97}",
+    "content_bytes": 424,
+    "content_evidence_truncated": false,
+    "content_sha256": "15a1146788b92c9807441407890fe8f7ccb9ac7974e8337a4c99814efe7b85d7",
+    "finish_reason": "stop",
+    "model": "gpt-6-luna",
+    "outcome": "structured_response",
+    "provider_failure": null,
+    "usage": {
+      "completion_tokens": 996,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 883,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 4834,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 3731,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 5830
+    }
+  },
+  "review_attempts": 2,
+  "stage": "review2",
+  "translation_attempts": 2
+}

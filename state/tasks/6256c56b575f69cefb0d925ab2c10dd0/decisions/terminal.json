@@ -1,0 +1,21 @@
+{
+  "findings": [
+    {
+      "location": "الفقرة التي تبدأ «أيها المسيحيون»، اقتباس كورنثوس الأولى 7:29-31",
+      "severity": "major",
+      "source_quote": "“and they that use this world, as not abusing it”",
+      "suggested_fix": "استبدل «والمستعملون هذا العالم كأنهم لا يستعملونه» بـ «والذين يستعملون هذا العالم كأنهم لا يسيئون استعماله».",
+      "translation_quote": "«والمستعملون هذا العالم كأنهم لا يستعملونه»"
+    },
+    {
+      "location": "العنوان",
+      "severity": "minor",
+      "source_quote": "Family Duty",
+      "suggested_fix": "«واجب تجاه الأسرة»",
+      "translation_quote": "واجب الأسرة"
+    }
+  ],
+  "outcome": "not_ready",
+  "reason": "Final review failed; a recovery continuation must pass admission",
+  "stage": "terminal"
+}

@@ -1,0 +1,38 @@
+{
+  "provenance": {
+    "model": "gpt-6-luna",
+    "request_id": "591e7da7-e4ec-4609-8683-cd8f19a5767b",
+    "response_id": "chatcmpl-EtHpcmLJRieHKPlCfUN30GMQYtBOb",
+    "usage": {
+      "completion_tokens": 705,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 532,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 4730,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 3627,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 5435
+    }
+  },
+  "received_at": "2026-12-09T19:52:43+00:00",
+  "result": {
+    "findings": [
+      {
+        "location": "Hebreerbrevet 12:26–29, citat",
+        "severity": "major",
+        "source_quote": "Wherefore we receiving a kingdom which cannot be moved, let us have grace, whereby we may serve God acceptably",
+        "suggested_fix": "Ändra till exempelvis: ”Eftersom vi får ett rike som inte kan skakas, låt oss ta emot nåd, så att vi kan tjäna Gud på ett sätt som behagar honom”",
+        "translation_quote": "Eftersom vi får ett rike som inte kan skakas, låt oss vara tacksamma och tjäna Gud på ett sätt som behagar honom"
+      }
+    ],
+    "findings_complete": true,
+    "passed": false,
+    "score": 93
+  }
+}

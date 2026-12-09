@@ -1,0 +1,32 @@
+{
+  "received_at": "2026-12-09T19:52:17+00:00",
+  "response": {
+    "content": "{\"findings\":[{\"location\":\"Avsnitt under «… stress til fred», siste setning\",\"severity\":\"minor\",\"source_quote\":\"“the song of the rose-breasted grosbeak”\",\"suggested_fix\":\"«sangen fra den rosenbrystede kardinalen»\",\"translation_quote\":\"«sangen fra rosensanger»\"}],\"findings_complete\":true,\"passed\":true,\"score\":98}",
+    "content_bytes": 324,
+    "content_evidence_truncated": false,
+    "content_sha256": "4a0b978c1c264b279f880855813fd09f595d1c704a23ef286892da054eb5f366",
+    "finish_reason": "stop",
+    "model": "gpt-6-luna",
+    "outcome": "structured_response",
+    "provider_failure": null,
+    "usage": {
+      "completion_tokens": 904,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 797,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 9446,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 8343,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 10350
+    }
+  },
+  "review_attempts": 2,
+  "stage": "review2",
+  "translation_attempts": 2
+}

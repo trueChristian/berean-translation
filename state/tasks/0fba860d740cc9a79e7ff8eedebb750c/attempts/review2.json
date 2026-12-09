@@ -1,0 +1,32 @@
+{
+  "received_at": "2026-12-09T19:52:16+00:00",
+  "response": {
+    "content": "{\"findings\":[{\"location\":\"Abrahams Ismael, stycke 1\",\"severity\":\"major\",\"source_quote\":\"“Coming back from the battle after rescuing his brother Lot”\",\"suggested_fix\":\"Ändra ”sin brorson Lot” till ”sin bror Lot” för att återge källtextens formulering.\",\"translation_quote\":\"“efter att ha räddat sin brorson Lot”\"},{\"location\":\"Avslutande stycket, bibelcitatet från Hebreerbrevet\",\"severity\":\"major\",\"source_quote\":\"“hold fast the profession of your faith without wavering”\",\"suggested_fix\":\"Ändra ”bekännelsen av ditt hopp” till ”bekännelsen av din tro”.\",\"translation_quote\":\"“håll fast vid bekännelsen av ditt hopp utan att vackla”\"}],\"findings_complete\":true,\"passed\":false,\"score\":91}",
+    "content_bytes": 730,
+    "content_evidence_truncated": false,
+    "content_sha256": "3ce2a9f5bf27a955713f3eedafa701fdb7f03b6ed4aad4237e4bda31002737cc",
+    "finish_reason": "stop",
+    "model": "gpt-6-luna",
+    "outcome": "structured_response",
+    "provider_failure": null,
+    "usage": {
+      "completion_tokens": 835,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 623,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 11912,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 10809,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 12747
+    }
+  },
+  "review_attempts": 2,
+  "stage": "review2",
+  "translation_attempts": 2
+}

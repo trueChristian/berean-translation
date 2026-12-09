@@ -1,0 +1,32 @@
+{
+  "received_at": "2026-12-09T19:52:44+00:00",
+  "response": {
+    "content": "{\"findings\":[{\"location\":\"প্রথম অনুচ্ছেদ\",\"severity\":\"minor\",\"source_quote\":\"This is a time of great reason to war against the enemies of our soul\",\"suggested_fix\":\"আমাদের আত্মার শত্রুদের বিরুদ্ধে যুদ্ধ করার যথেষ্ট কারণ রয়েছে—এমন এক সময় এটি\",\"translation_quote\":\"আমাদের আত্মার শত্রুদের বিরুদ্ধে যুদ্ধ করার যথেষ্ট কারণের এ এক সময়\"}],\"findings_complete\":true,\"passed\":true,\"score\":98}",
+    "content_bytes": 655,
+    "content_evidence_truncated": false,
+    "content_sha256": "dcd8835631eb4871548fc382aa633692425a1be285959fce757cd5f82444e841",
+    "finish_reason": "stop",
+    "model": "gpt-6-luna",
+    "outcome": "structured_response",
+    "provider_failure": null,
+    "usage": {
+      "completion_tokens": 625,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 512,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 3746,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 2643,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 4371
+    }
+  },
+  "review_attempts": 2,
+  "stage": "review2",
+  "translation_attempts": 2
+}

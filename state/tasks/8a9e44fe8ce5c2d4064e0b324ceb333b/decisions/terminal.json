@@ -1,0 +1,21 @@
+{
+  "findings": [
+    {
+      "location": "First paragraph",
+      "severity": "minor",
+      "source_quote": "a free flow of edification, inspiration and burden from us to you, and you to us",
+      "suggested_fix": "إننا نرغب في تعزيز تبادل حر للبنيان الروحي والإلهام والهموم بيننا وبينكم، وبينكم وبيننا.",
+      "translation_quote": "تعزيز تبادل حر للتشجيع والإلهام والأعباء بيننا وبينكم، وبينكم وبيننا"
+    },
+    {
+      "location": "Letter from England",
+      "severity": "minor",
+      "source_quote": "I have no one to fellowship with.",
+      "suggested_fix": "لكن ليس لدي من أشاركه الشركة الروحية.",
+      "translation_quote": "لكن ليس لدي من أشاركه العبادة."
+    }
+  ],
+  "outcome": "complete",
+  "reason": null,
+  "stage": "terminal"
+}

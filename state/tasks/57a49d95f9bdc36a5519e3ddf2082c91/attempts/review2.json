@@ -1,0 +1,32 @@
+{
+  "received_at": "2026-12-09T19:52:27+00:00",
+  "response": {
+    "content": "{\"findings\":[{\"location\":\"Paragraph beginning “It is impossible to tell whose eyes…”\",\"severity\":\"major\",\"source_quote\":\"“Surely we are meant to be stewards; not storing up our Lord’s money for ourselves, but administering for Him…”\",\"suggested_fix\":\"“یقیناً ہمیں امانت دار ہونا ہے؛ اپنے لیے اپنے آقا کا مال جمع کرنے کے بجائے، اُس کے لیے…”\",\"translation_quote\":\"“یقیناً ہمیں مختار ہونا ہے؛ اپنے لیے اپنے آقا کا پیسہ جمع کرنے کے بجائے…”\"}],\"findings_complete\":true,\"passed\":false,\"score\":92}",
+    "content_bytes": 639,
+    "content_evidence_truncated": false,
+    "content_sha256": "74f89e6934d2332089772086b618ff62202f2df511155358155e429ffbc748b0",
+    "finish_reason": "stop",
+    "model": "gpt-6-luna",
+    "outcome": "structured_response",
+    "provider_failure": null,
+    "usage": {
+      "completion_tokens": 991,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 839,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 12808,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 11705,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 13799
+    }
+  },
+  "review_attempts": 2,
+  "stage": "review2",
+  "translation_attempts": 2
+}

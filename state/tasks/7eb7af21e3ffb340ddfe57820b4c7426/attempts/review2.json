@@ -1,0 +1,32 @@
+{
+  "received_at": "2026-12-09T19:52:32+00:00",
+  "response": {
+    "content": "{\"findings\":[{\"location\":\"Первый абзац после первой горизонтальной черты\",\"severity\":\"minor\",\"source_quote\":\"newly-married Fonda, whom she had expected to help with the work\",\"suggested_fix\":\"А Фонда, недавно вышедшая замуж и от которой Эдна ожидала помощи по хозяйству, теперь проводила большую часть дня в своей комнате.\",\"translation_quote\":\"А Фонда, недавно вышедшая замуж и, как Эдна рассчитывала, готовая помогать по хозяйству, теперь проводила большую часть дня в своей комнате.\"}],\"findings_complete\":true,\"passed\":true,\"score\":99}",
+    "content_bytes": 802,
+    "content_evidence_truncated": false,
+    "content_sha256": "3e68322943afb2c4dc5278c54b1a62df1d713d3adbf751bccd0bb07983fc04a8",
+    "finish_reason": "stop",
+    "model": "gpt-6-luna",
+    "outcome": "structured_response",
+    "provider_failure": null,
+    "usage": {
+      "completion_tokens": 1055,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 902,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 7450,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 6347,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 8505
+    }
+  },
+  "review_attempts": 2,
+  "stage": "review2",
+  "translation_attempts": 2
+}

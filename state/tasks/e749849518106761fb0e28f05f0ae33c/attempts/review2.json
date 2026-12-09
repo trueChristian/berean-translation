@@ -1,0 +1,32 @@
+{
+  "received_at": "2026-12-09T19:52:43+00:00",
+  "response": {
+    "content": "{\"findings\":[{\"location\":\"Paragraph 7, quotation attributed to Luke\",\"severity\":\"major\",\"source_quote\":\"“The Son of man came to seek that which was lost” (Luke 19:19).\",\"suggested_fix\":\"Replace the quotation with «لأن ابن الإنسان قد جاء لكي يطلب ما قد هلك» and retain the printed reference (لوقا 19:19).\",\"translation_quote\":\"«لأن ابن الإنسان قد جاء لكي يطلب ويخلّص ما قد هلك» (لوقا 19:19).\"}],\"findings_complete\":true,\"passed\":false,\"score\":94}",
+    "content_bytes": 531,
+    "content_evidence_truncated": false,
+    "content_sha256": "0dbfe38af7afc5794d6dd2638b8fdbf75ea6d665c5bf929c97d02dfddc82853d",
+    "finish_reason": "stop",
+    "model": "gpt-6-luna",
+    "outcome": "structured_response",
+    "provider_failure": null,
+    "usage": {
+      "completion_tokens": 890,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 740,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 3935,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 2832,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 4825
+    }
+  },
+  "review_attempts": 2,
+  "stage": "review2",
+  "translation_attempts": 2
+}

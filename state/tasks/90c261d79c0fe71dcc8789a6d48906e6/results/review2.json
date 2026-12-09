@@ -1,0 +1,52 @@
+{
+  "provenance": {
+    "model": "gpt-6-luna",
+    "request_id": "b2453cd9-c725-41f1-9b3a-85b0a6efa059",
+    "response_id": "chatcmpl-EtHqPJT3TmgXIUOClYo2VHS3xTMOe",
+    "usage": {
+      "completion_tokens": 1153,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 945,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 13179,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 12076,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 14332
+    }
+  },
+  "received_at": "2026-12-09T19:52:33+00:00",
+  "result": {
+    "findings": [
+      {
+        "location": "First paragraph",
+        "severity": "minor",
+        "source_quote": "they suffered beyond measure for the name of the Lord",
+        "suggested_fix": "de led umåtelig for Herrens navns skyld",
+        "translation_quote": "led de mer enn menneskelig for navnet til Herren"
+      },
+      {
+        "location": "Paragraph beginning “Andronicus replied” after the command to heat the branding irons between his fingers",
+        "severity": "minor",
+        "source_quote": "O foolish despiser of God.",
+        "suggested_fix": "Din tåpelige gudsforakter.",
+        "translation_quote": "Din dåraktige forakter av Gud."
+      },
+      {
+        "location": "Paragraph beginning “The President said” about the princes’ peace",
+        "severity": "minor",
+        "source_quote": "so lasting and tranquil peace",
+        "suggested_fix": "så varig og fredelig en fred",
+        "translation_quote": "så varig og fredelig fred"
+      }
+    ],
+    "findings_complete": true,
+    "passed": true,
+    "score": 97
+  }
+}

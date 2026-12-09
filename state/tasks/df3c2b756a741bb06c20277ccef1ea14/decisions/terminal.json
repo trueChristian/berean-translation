@@ -1,0 +1,14 @@
+{
+  "findings": [
+    {
+      "location": "Final paragraph, sentence about the two books",
+      "severity": "major",
+      "source_quote": "“I plan to mail you the 2 books I have written in paperback.”",
+      "suggested_fix": "“Ook ben ik van plan u, los van deze brief, de twee boeken te sturen die ik heb geschreven en als paperback heb uitgegeven.”",
+      "translation_quote": "“Ook ben ik van plan u, los van deze brief, de twee boeken te sturen die ik als paperback heb uitgegeven.”"
+    }
+  ],
+  "outcome": "not_ready",
+  "reason": "Final review failed; a recovery continuation must pass admission",
+  "stage": "terminal"
+}

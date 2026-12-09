@@ -1,0 +1,45 @@
+{
+  "provenance": {
+    "model": "gpt-6-luna",
+    "request_id": "75de6185-1fdd-499a-ad39-d0c5cab1af39",
+    "response_id": "chatcmpl-EtHptBBdskuebJtPwcob0YE9BSw86",
+    "usage": {
+      "completion_tokens": 920,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 716,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 13615,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 12512,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 14535
+    }
+  },
+  "received_at": "2026-12-09T19:52:38+00:00",
+  "result": {
+    "findings": [
+      {
+        "location": "פסקת דברי אנדרוניקוס על ״הדבר המחיה״",
+        "severity": "minor",
+        "source_quote": "“The quickening word, by which we are quickened”",
+        "suggested_fix": "״הדבר המחיה, שבאמצעותו אנו מקבלים חיים״",
+        "translation_quote": "״הדבר המחיה, שבאמצעותו אנו מחיים״"
+      },
+      {
+        "location": "דברי אנדרוניקוס על השליטים, סמוך לסוף המאמר",
+        "severity": "minor",
+        "source_quote": "“as the pestilence, and as bloodhounds”",
+        "suggested_fix": "״כמגפה וככלבי ציד צמאי דם״",
+        "translation_quote": "״כמגפה וככלבי ציד של דם״"
+      }
+    ],
+    "findings_complete": true,
+    "passed": true,
+    "score": 97
+  }
+}

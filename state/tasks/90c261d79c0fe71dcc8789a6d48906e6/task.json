@@ -5,7 +5,6 @@
   "autonomous_recovery": false,
   "base_html_sha256": null,
   "base_metadata_sha256": null,
-  "batch": "836bfe198e5b45018ef1d460a2bdfbad",
   "campaign": "auto-6b746399947b0029d1cb60e16e7f970748d57c54131a2f28a8fe95625b5c9979",
   "created_at": "2026-12-04T10:43:48+00:00",
   "events": [
@@ -68,18 +67,53 @@
         },
         "total_tokens": 19509
       }
+    },
+    {
+      "model": "gpt-6-luna",
+      "stage": "review2",
+      "usage": {
+        "completion_tokens": 1153,
+        "completion_tokens_details": {
+          "accepted_prediction_tokens": 0,
+          "audio_tokens": 0,
+          "reasoning_tokens": 945,
+          "rejected_prediction_tokens": 0
+        },
+        "prompt_tokens": 13179,
+        "prompt_tokens_details": {
+          "audio_tokens": 0,
+          "cache_write_tokens": 12076,
+          "cached_tokens": 1100
+        },
+        "total_tokens": 14332
+      }
     }
   ],
   "failure_kind": "structured_response",
   "findings": [
     {
-      "location": "Andronicus’s reply to the President after he is placed on the rack",
-      "severity": "major",
-      "source_quote": "“May God never suffer thee, O tyrant, that I do aught against the law of God.”",
-      "suggested_fix": "«Må Gud aldri tillate at du, tyrann, får meg til å gjøre noe som strider mot Guds lov.»",
-      "translation_quote": "«Må Gud aldri la deg, tyrann, gjøre noe som strider mot Guds lov.»"
+      "location": "First paragraph",
+      "severity": "minor",
+      "source_quote": "they suffered beyond measure for the name of the Lord",
+      "suggested_fix": "de led umåtelig for Herrens navns skyld",
+      "translation_quote": "led de mer enn menneskelig for navnet til Herren"
+    },
+    {
+      "location": "Paragraph beginning “Andronicus replied” after the command to heat the branding irons between his fingers",
+      "severity": "minor",
+      "source_quote": "O foolish despiser of God.",
+      "suggested_fix": "Din tåpelige gudsforakter.",
+      "translation_quote": "Din dåraktige forakter av Gud."
+    },
+    {
+      "location": "Paragraph beginning “The President said” about the princes’ peace",
+      "severity": "minor",
+      "source_quote": "so lasting and tranquil peace",
+      "suggested_fix": "så varig og fredelig en fred",
+      "translation_quote": "så varig og fredelig fred"
     }
   ],
+  "finished_at": "2026-12-09T19:52:33+00:00",
   "id": "90c261d79c0fe71dcc8789a6d48906e6",
   "issue_id": "7e3000e6-c929-4986-9686-cde275f7c685",
   "language": "nob",
@@ -168,7 +202,7 @@
     }
   },
   "protected": false,
-  "quality_score": 95,
+  "quality_score": 97,
   "rejection_reason": "Audit the full candidate against the authoritative English and substantiate each finding",
   "review_attempts": 2,
   "review_model": "gpt-6-luna",
@@ -188,7 +222,7 @@
     "total_reserved_usd": 0.128241,
     "version": 1
   },
-  "status": "in_batch",
+  "status": "complete",
   "translation_attempts": 2,
   "translation_key": "e88c6a1c3f72c70900eb3452d46babf07bb65e7d6d215fe10def57941f52c8ab",
   "translation_model_actual": "gpt-6-luna"

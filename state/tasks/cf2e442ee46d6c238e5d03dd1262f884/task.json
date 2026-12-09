@@ -5,7 +5,6 @@
   "autonomous_recovery": false,
   "base_html_sha256": null,
   "base_metadata_sha256": null,
-  "batch": "836bfe198e5b45018ef1d460a2bdfbad",
   "campaign": "auto-6b746399947b0029d1cb60e16e7f970748d57c54131a2f28a8fe95625b5c9979",
   "created_at": "2026-12-04T10:43:47+00:00",
   "events": [
@@ -68,18 +67,47 @@
         },
         "total_tokens": 3655
       }
+    },
+    {
+      "model": "gpt-6-luna",
+      "stage": "review2",
+      "usage": {
+        "completion_tokens": 311,
+        "completion_tokens_details": {
+          "accepted_prediction_tokens": 0,
+          "audio_tokens": 0,
+          "reasoning_tokens": 0,
+          "rejected_prediction_tokens": 0
+        },
+        "prompt_tokens": 2752,
+        "prompt_tokens_details": {
+          "audio_tokens": 0,
+          "cache_write_tokens": 1649,
+          "cached_tokens": 1100
+        },
+        "total_tokens": 3063
+      }
     }
   ],
-  "failure_kind": "structured_response",
+  "failure": "Final review failed; a recovery continuation must pass admission",
+  "failure_kind": "quality_rejection",
   "findings": [
     {
-      "location": "Paragraph 1; paragraph 2 (the convert’s repeated reply); final paragraph (the quoted question)",
+      "location": "Paragraph 2, rescue and testimony",
       "severity": "major",
-      "source_quote": "“He has saved me!” ... “He has saved me!” ... “He has saved me”",
-      "suggested_fix": "Replace each “Amenisamehe!” with “Ameniokoa!” to preserve the source’s repeated claim that Jesus saved him, rather than forgave him.",
-      "translation_quote": "“Amenisamehe!” ... “Amenisamehe!” ... “Amenisamehe”"
+      "source_quote": "“There,” said he, “that is what the blessed Jesus has done for me: ... and He has given me, a poor dying worm, a place near His heart.”",
+      "suggested_fix": "Correct the final clause to preserve that Jesus gave the speaker, the poor dying worm, a place near His heart: “...naye amenipa mimi, mdudu maskini ninayekufa, mahali karibu na moyo wake.”",
+      "translation_quote": "“...na mimi, mdudu maskini ninayekufa, amenipa mahali karibu na moyo wake.”"
+    },
+    {
+      "location": "Paragraph 3, closing quotation (Isaiah 38:17)",
+      "severity": "major",
+      "source_quote": "“Thou hast in love to my soul delivered it from the pit of corruption: for Thou hast cast all my sins behind Thy back.”",
+      "suggested_fix": "Restore the explicit meaning that God delivered the soul from the pit of corruption out of love for it: “Kwa upendo wako kwa nafsi yangu, umeiokoa kutoka shimoni pa uharibifu; kwa maana umetupa dhambi zangu zote nyuma ya mgongo wako.”",
+      "translation_quote": "“Kwa upendo umeliokoa nafsi yangu kutoka shimoni pa uharibifu; kwa maana umetupa dhambi zangu zote nyuma ya mgongo wako.”"
     }
   ],
+  "finished_at": "2026-12-09T19:52:40+00:00",
   "id": "cf2e442ee46d6c238e5d03dd1262f884",
   "issue_id": "7e269c60-16a4-417b-8702-44b7166801f8",
   "language": "swa",
@@ -168,7 +196,7 @@
     }
   },
   "protected": false,
-  "quality_score": 88,
+  "quality_score": 92,
   "rejection_reason": "Audit the full candidate against the authoritative English and substantiate each finding",
   "review_attempts": 2,
   "review_model": "gpt-6-luna",
@@ -188,7 +216,7 @@
     "total_reserved_usd": 0.086389,
     "version": 1
   },
-  "status": "in_batch",
+  "status": "not_ready",
   "translation_attempts": 2,
   "translation_key": "975d391041b86d380e6f21c0077c959a2f4bff98b3e73647510f245789d6f2c2",
   "translation_model_actual": "gpt-6-luna"

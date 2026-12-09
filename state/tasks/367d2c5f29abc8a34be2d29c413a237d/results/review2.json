@@ -1,0 +1,45 @@
+{
+  "provenance": {
+    "model": "gpt-6-luna",
+    "request_id": "366444e9-de0a-4c1b-b6f6-88f0d3f35926",
+    "response_id": "chatcmpl-EtHqMPU9U5J3cRSaPcgyYYfVOPhxs",
+    "usage": {
+      "completion_tokens": 895,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 673,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 12767,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 11664,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 13662
+    }
+  },
+  "received_at": "2026-12-09T19:52:22+00:00",
+  "result": {
+    "findings": [
+      {
+        "location": "पहला अनुच्छेद, धर्म की तुलना वस्त्र से",
+        "severity": "minor",
+        "source_quote": "“when it is no longer a garment to be put off and on at will”",
+        "suggested_fix": "“जब वह मनचाहे समय पर पहने और उतारे जाने वाला वस्त्र न रह जाए”",
+        "translation_quote": "“जब वह मनचाहे समय पर उतार-चढ़ाव वाला वस्त्र न रहकर”"
+      },
+      {
+        "location": "पहला अनुच्छेद, उद्धरण और संदर्भ",
+        "severity": "major",
+        "source_quote": "“My grace is sufficient for thee” (2 Corinthians 12:6)",
+        "suggested_fix": "संदर्भ को स्रोत के अनुसार “(2 कुरिन्थियों 12:6)” करें।",
+        "translation_quote": "“मेरा अनुग्रह तेरे लिए पर्याप्त है” (2 कुरिन्थियों 12:9)"
+      }
+    ],
+    "findings_complete": true,
+    "passed": false,
+    "score": 92
+  }
+}

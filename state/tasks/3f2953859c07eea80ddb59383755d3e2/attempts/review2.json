@@ -1,0 +1,32 @@
+{
+  "received_at": "2026-12-09T19:52:23+00:00",
+  "response": {
+    "content": "{\"findings\":[{\"location\":\"শেষ অনুচ্ছেদ, শেষের আগে থাকা ক্রেডিট লাইন\",\"severity\":\"minor\",\"source_quote\":\"November 2004 Christ Life Ministries Feature Article at\",\"suggested_fix\":\"নভেম্বর ২০০৪-এ ক্রাইস্ট লাইফ মিনিস্ট্রিজের বিশেষ প্রবন্ধ\",\"translation_quote\":\"নভেম্বর ২০০৪-এর ক্রাইস্ট লাইফ মিনিস্ট্রিজের প্রধান প্রবন্ধ\"}],\"findings_complete\":true,\"passed\":true,\"score\":98}",
+    "content_bytes": 637,
+    "content_evidence_truncated": false,
+    "content_sha256": "ae03a17e143e4520f4ed2c416fc5bacd98588d347a793f5b40039c1bd2c9ec6b",
+    "finish_reason": "stop",
+    "model": "gpt-6-luna",
+    "outcome": "structured_response",
+    "provider_failure": null,
+    "usage": {
+      "completion_tokens": 778,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 653,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 3271,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 2168,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 4049
+    }
+  },
+  "review_attempts": 2,
+  "stage": "review2",
+  "translation_attempts": 2
+}

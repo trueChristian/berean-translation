@@ -1,0 +1,32 @@
+{
+  "received_at": "2026-12-09T19:52:30+00:00",
+  "response": {
+    "content": "{\"findings\":[{\"location\":\"HTML, paragraph beginning “Tutto questo sfocia…”\",\"severity\":\"minor\",\"source_quote\":\"“where the grill is scorching and the deep fry grease super hot”\",\"suggested_fix\":\"“dove la griglia è rovente e l’olio per friggere è caldissimo”\",\"translation_quote\":\"“dietro il quale la griglia è rovente e l’olio per friggere è caldissimo”\"}],\"findings_complete\":true,\"passed\":true,\"score\":98}",
+    "content_bytes": 432,
+    "content_evidence_truncated": false,
+    "content_sha256": "fc5d69f9067041c7f0c571c1263202f0b1360f25112afab2857b852a4f4b35c6",
+    "finish_reason": "stop",
+    "model": "gpt-6-luna",
+    "outcome": "structured_response",
+    "provider_failure": null,
+    "usage": {
+      "completion_tokens": 769,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 641,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 3013,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 1910,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 3782
+    }
+  },
+  "review_attempts": 2,
+  "stage": "review2",
+  "translation_attempts": 2
+}

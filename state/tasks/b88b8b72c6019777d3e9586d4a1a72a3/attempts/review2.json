@@ -1,0 +1,32 @@
+{
+  "received_at": "2026-12-09T19:52:37+00:00",
+  "response": {
+    "content": "{\"findings\":[{\"location\":\"Paragraf 2\",\"severity\":\"minor\",\"source_quote\":\"“the whole room was slightly shaking back and forth”\",\"suggested_fix\":\"“seluruh ruangan sedikit bergoyang ke sana kemari”\",\"translation_quote\":\"“seluruh ruangan sedikit bergoyang ke sana kemari”\"}],\"findings_complete\":false,\"passed\":false,\"score\":98}",
+    "content_bytes": 335,
+    "content_evidence_truncated": false,
+    "content_sha256": "a7d0fb0d3cfb835c4282dc4a624e269fc3d6cb5a46e5255675aed0657be0206c",
+    "finish_reason": "stop",
+    "model": "gpt-6-luna",
+    "outcome": "structured_response",
+    "provider_failure": null,
+    "usage": {
+      "completion_tokens": 91,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 0,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 4798,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 3695,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 4889
+    }
+  },
+  "review_attempts": 2,
+  "stage": "review2",
+  "translation_attempts": 2
+}

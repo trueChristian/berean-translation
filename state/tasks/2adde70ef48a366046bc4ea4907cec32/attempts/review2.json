@@ -1,0 +1,32 @@
+{
+  "received_at": "2026-12-09T19:52:20+00:00",
+  "response": {
+    "content": "{\"findings\":[{\"location\":\"Paragrafo sotto «…lo stress in stabilità»\",\"severity\":\"minor\",\"source_quote\":\"“the harvest of golden obedience required to redeem mankind”\",\"suggested_fix\":\"Replace «il raccolto di ubbidienza perfetta necessario» with «il raccolto di ubbidienza preziosa necessario» to retain the source’s “golden” image without adding “perfect.”\",\"translation_quote\":\"«il raccolto di ubbidienza perfetta necessario per redimere l’umanità»\"}],\"findings_complete\":true,\"passed\":true,\"score\":98}",
+    "content_bytes": 530,
+    "content_evidence_truncated": false,
+    "content_sha256": "78cbaa3c3cac16ef98fa0702db5e0071cdf45a7ee9e3bd6241a165d4c4b5d015",
+    "finish_reason": "stop",
+    "model": "gpt-6-luna",
+    "outcome": "structured_response",
+    "provider_failure": null,
+    "usage": {
+      "completion_tokens": 843,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 697,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 9635,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 8532,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 10478
+    }
+  },
+  "review_attempts": 2,
+  "stage": "review2",
+  "translation_attempts": 2
+}

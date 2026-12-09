@@ -7,9 +7,32 @@
       "event": "automatic_requested",
       "previous_task": null,
       "task": "a9e86b595dfce30870a7954808e91011"
+    },
+    {
+      "at": "2026-12-09T19:52:36+00:00",
+      "event": "complete",
+      "reason": null,
+      "task": "a9e86b595dfce30870a7954808e91011"
     }
   ],
   "language": "heb",
   "latest_task": "a9e86b595dfce30870a7954808e91011",
-  "published": null
+  "published": {
+    "html_path": "content/heb/articles/acb1ebb1-da00-427d-abb9-2cc88b0379ae.html",
+    "html_sha256": "a1a7fb0b5f4733123aa97231858b22fd37b36a394168077827d6e10a2675e2f1",
+    "human_review": null,
+    "human_reviewed": false,
+    "issue_id": "7e2fda69-4f9b-450f-815c-39c3200bb634",
+    "metadata_path": "content/heb/articles/acb1ebb1-da00-427d-abb9-2cc88b0379ae.json",
+    "metadata_sha256": "86f17c80897f3456ee659429479fc312235f76c5bf72797a6b54b582444ffaf0",
+    "model": "gpt-6-luna",
+    "notice_html": "<aside class=\"translation-notice\" data-translation-notice=\"ai\" lang=\"he\" dir=\"rtl\" role=\"note\">\n  <p>מאמר זה תורגם באמצעות בינה מלאכותית של OpenAI (מודל: gpt-6-luna) וטרם נבדק בידי אדם. המקור באנגלית הוא הגרסה המוסמכת. במקרה של ספק לגבי המשמעות, יש לעיין במקור באנגלית. <a href=\"/en/articles/acb1ebb1-da00-427d-abb9-2cc88b0379ae/\" data-source-article-id=\"acb1ebb1-da00-427d-abb9-2cc88b0379ae\" hreflang=\"en\">המקור באנגלית</a></p>\n</aside>",
+    "published_at": "2026-12-09T19:52:36+00:00",
+    "quality_score": 97,
+    "review_model": "gpt-6-luna",
+    "source_revision": "ccefc5a5c3d79409cc78319f94b5490718d30670",
+    "source_snapshot": "state/sources/64a7a2d3b8aa4c845828cb5473f99d8a6a988612fb263edb747474442bc62eb0.json",
+    "task": "a9e86b595dfce30870a7954808e91011",
+    "translation_key": "7df891d368d0227b4ea002cc386eb9e213b28e4da490ba27e68260d5398b2b9e"
+  }
 }

@@ -1,0 +1,38 @@
+{
+  "provenance": {
+    "model": "gpt-6-luna",
+    "request_id": "60005093-733c-4e07-847b-e214c51a431c",
+    "response_id": "chatcmpl-EtHpz0ux4skaNxVYGByiSD8ibPrr4",
+    "usage": {
+      "completion_tokens": 1055,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 902,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 7450,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 6347,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 8505
+    }
+  },
+  "received_at": "2026-12-09T19:52:32+00:00",
+  "result": {
+    "findings": [
+      {
+        "location": "Первый абзац после первой горизонтальной черты",
+        "severity": "minor",
+        "source_quote": "newly-married Fonda, whom she had expected to help with the work",
+        "suggested_fix": "А Фонда, недавно вышедшая замуж и от которой Эдна ожидала помощи по хозяйству, теперь проводила большую часть дня в своей комнате.",
+        "translation_quote": "А Фонда, недавно вышедшая замуж и, как Эдна рассчитывала, готовая помогать по хозяйству, теперь проводила большую часть дня в своей комнате."
+      }
+    ],
+    "findings_complete": true,
+    "passed": true,
+    "score": 99
+  }
+}

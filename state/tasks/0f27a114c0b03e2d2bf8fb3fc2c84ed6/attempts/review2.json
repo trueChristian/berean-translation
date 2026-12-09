@@ -1,0 +1,32 @@
+{
+  "received_at": "2026-12-09T19:52:16+00:00",
+  "response": {
+    "content": "{\"findings\":[{\"location\":\"Opening quotation, Scripture reference\",\"severity\":\"major\",\"source_quote\":\"(John 5:21)\",\"suggested_fix\":\"将经文标注改为“（约翰福音 5:21）”，保留原文印出的经文身份与节数。\",\"translation_quote\":\"（约翰一书 5:21）\"}],\"findings_complete\":true,\"passed\":false,\"score\":94}",
+    "content_bytes": 330,
+    "content_evidence_truncated": false,
+    "content_sha256": "a6551f67faf898399c878aa61a6abdf94525edfe88b1c1a0afc061631bddd702",
+    "finish_reason": "stop",
+    "model": "gpt-6-luna",
+    "outcome": "structured_response",
+    "provider_failure": null,
+    "usage": {
+      "completion_tokens": 951,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 836,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 8948,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 7845,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 9899
+    }
+  },
+  "review_attempts": 2,
+  "stage": "review2",
+  "translation_attempts": 2
+}

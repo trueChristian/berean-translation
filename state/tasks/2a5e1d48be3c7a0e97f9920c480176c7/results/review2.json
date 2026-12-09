@@ -1,0 +1,38 @@
+{
+  "provenance": {
+    "model": "gpt-6-luna",
+    "request_id": "b6bf076e-01c3-479b-aa3e-6e1036ca11f1",
+    "response_id": "chatcmpl-EtHqPwaFNKFCOpcLIuF43rH3FDDph",
+    "usage": {
+      "completion_tokens": 622,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 512,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 4768,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 3665,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 5390
+    }
+  },
+  "received_at": "2026-12-09T19:52:20+00:00",
+  "result": {
+    "findings": [
+      {
+        "location": "Avsnitt 3",
+        "severity": "minor",
+        "source_quote": "There’s something morbid about getting enthusiastic about oncoming catastrophic disasters",
+        "suggested_fix": "Det er noe morbidt ved å bli entusiastisk for katastrofer som nærmer seg",
+        "translation_quote": "Det er noe morbide over å bli entusiastisk for katastrofer som nærmer seg"
+      }
+    ],
+    "findings_complete": true,
+    "passed": true,
+    "score": 98
+  }
+}

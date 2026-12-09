@@ -1,0 +1,66 @@
+{
+  "provenance": {
+    "model": "gpt-6-luna",
+    "request_id": "e0edb691-e206-4a7c-a5a8-2f1598366610",
+    "response_id": "chatcmpl-EtHqxuhuOkawSRhxmnPacI67k9tYJ",
+    "usage": {
+      "completion_tokens": 1370,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 853,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 17073,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 15970,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 18443
+    }
+  },
+  "received_at": "2026-12-09T19:52:29+00:00",
+  "result": {
+    "findings": [
+      {
+        "location": "After entering the ministry, paragraph beginning “Not pointing out particular deliverances…”",
+        "severity": "major",
+        "source_quote": "“Not pointing out particular deliverances and punishments; not learning from them”",
+        "suggested_fix": "“Kutoonyesha kwa uwazi matendo maalumu ya Mungu ya kuokoa na adhabu; kutojifunza kutokana nayo”",
+        "translation_quote": "“Kutoonyesha wokovu na adhabu mahususi; kutojifunza kutokana navyo”"
+      },
+      {
+        "location": "After entering the ministry, paragraph beginning “Not laying to heart the sad and heavy sufferings…”",
+        "severity": "major",
+        "source_quote": "“Refined hypocrisy; desiring to appear what, indeed, we are not.”",
+        "suggested_fix": "“Unafiki wa hila; kutamani kuonekana kuwa vile tusivyo.”",
+        "translation_quote": "“Unafiki wa hila; kutamani kuonekana kuwa jinsi tulivyo, kumbe sivyo.”"
+      },
+      {
+        "location": "Loving pleasure more than God, first paragraph",
+        "severity": "major",
+        "source_quote": "“Slighting Christian admonition from any of our flocks or others, as being below us”",
+        "suggested_fix": "“Kupuuza maonyo ya Kikristo kutoka kwa yeyote katika makundi yetu au kutoka kwa wengine, kana kwamba sisi ni bora kuliko wao”",
+        "translation_quote": "“Kupuuza maonyo ya Kikristo kutoka kwa yeyote wa makundi yetu au wengine, kana kwamba hayastahili sisi”"
+      },
+      {
+        "location": "Preaching self instead of Christ, second paragraph",
+        "severity": "major",
+        "source_quote": "“they were affected by our eloquence, touched by our appeals”",
+        "suggested_fix": "“waliguswa na ufasaha wetu, wakaguswa na maombi yetu ya kuwashawishi”",
+        "translation_quote": "“waliguswa na ufasaha wetu, waliathiriwa na maombi yetu”"
+      },
+      {
+        "location": "Preaching self instead of Christ, second paragraph",
+        "severity": "major",
+        "source_quote": "“by avoiding the offense of the cross and the foolishness of preaching”",
+        "suggested_fix": "“kwa kuepuka kashfa ya msalaba na upumbavu wa kuhubiri”",
+        "translation_quote": "“kwa kuepuka kosa la msalaba na upumbavu wa kuhubiri”"
+      }
+    ],
+    "findings_complete": true,
+    "passed": false,
+    "score": 91
+  }
+}

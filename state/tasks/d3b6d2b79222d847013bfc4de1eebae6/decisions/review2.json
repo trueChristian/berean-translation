@@ -1,0 +1,28 @@
+{
+  "findings": [
+    {
+      "location": "Absatz 3",
+      "severity": "major",
+      "source_quote": "He is a proper requirement for true spiritual ministration of the Word.",
+      "suggested_fix": "Replace „Er ist eine angemessene Voraussetzung für einen wahrhaft geistlichen Dienst am Wort“ with „Das ist eine angemessene Voraussetzung für einen wahrhaft geistlichen Dienst am Wort“ (or „Das ist eine notwendige Voraussetzung …“).",
+      "translation_quote": "Er ist eine angemessene Voraussetzung für einen wahrhaft geistlichen Dienst am Wort."
+    },
+    {
+      "location": "Absatz 10",
+      "severity": "major",
+      "source_quote": "That tends to undermine the efforts of the home ministerial team to keep biblical order in the church.",
+      "suggested_fix": "Replace „Das schwächt tendenziell die Bemühungen des heimischen Predigerteams“ with „Das untergräbt tendenziell die Bemühungen des Gemeindepredigerteams“ so that “undermine” and “home” are conveyed correctly.",
+      "translation_quote": "Das schwächt tendenziell die Bemühungen des heimischen Predigerteams"
+    },
+    {
+      "location": "Absatz 11",
+      "severity": "major",
+      "source_quote": "But that alone ends in a certain incompleteness, without addressing also the exterior responses of the faith.",
+      "suggested_fix": "Correct the reversed meaning, for example: „Doch wenn es dabei bleibt, führt das zu einer gewissen Unvollständigkeit, weil auch die äußeren Reaktionen des Glaubens angesprochen werden müssen.“",
+      "translation_quote": "Doch wenn es dabei bleibt, führt das zu einer gewissen Unvollständigkeit, weil auch die äußeren Reaktionen des Glaubens angesprochen werden müssen."
+    }
+  ],
+  "outcome": "quality_rejection",
+  "reason": null,
+  "stage": "review2"
+}

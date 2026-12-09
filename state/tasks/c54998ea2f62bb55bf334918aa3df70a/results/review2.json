@@ -1,0 +1,38 @@
+{
+  "provenance": {
+    "model": "gpt-6-luna",
+    "request_id": "72dc7683-eb8d-4148-8717-ba82e7fe18ca",
+    "response_id": "chatcmpl-EtHq1UyRFkOwXYdyHtCRvZoL5BmxP",
+    "usage": {
+      "completion_tokens": 984,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 848,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 11394,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 10291,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 12378
+    }
+  },
+  "received_at": "2026-12-09T19:52:39+00:00",
+  "result": {
+    "findings": [
+      {
+        "location": "Paragraph beginning “Η θεραπεία που προτείνεται…”",
+        "severity": "minor",
+        "source_quote": "The natural health society exhorts us to a better diet and more exercise",
+        "suggested_fix": "Η εταιρεία φυσικής υγείας μάς προτρέπει να τρεφόμαστε καλύτερα και να ασκούμαστε περισσότερο",
+        "translation_quote": "Η εταιρεία φυσικής υγείας μάς προτρέπει να τρεφόμαστε καλύτερα και να ασκούμαστε περισσότερο"
+      }
+    ],
+    "findings_complete": true,
+    "passed": true,
+    "score": 98
+  }
+}

@@ -1,0 +1,21 @@
+{
+  "findings": [
+    {
+      "location": "Paragraph 6",
+      "severity": "minor",
+      "source_quote": "All were probably hoping for a long life of service to the Lord Jesus",
+      "suggested_fix": "Alla hoppades förmodligen på ett långt liv i tjänst för Herren Jesus",
+      "translation_quote": "Alla hoppades förmodligen på ett långt liv i tjänst för Herren Jesus"
+    },
+    {
+      "location": "Paragraph 7",
+      "severity": "minor",
+      "source_quote": "accusing us of being somehow “holier than thou,”",
+      "suggested_fix": "anklaga oss för att på något sätt tro att vi är ”heligare än andra”,",
+      "translation_quote": "anklaga oss för att på något sätt vara ”heligare än du”"
+    }
+  ],
+  "outcome": "quality_pass",
+  "reason": null,
+  "stage": "review2"
+}

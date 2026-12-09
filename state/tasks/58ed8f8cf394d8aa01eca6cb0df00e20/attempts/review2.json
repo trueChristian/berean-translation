@@ -1,0 +1,32 @@
+{
+  "received_at": "2026-12-09T19:52:27+00:00",
+  "response": {
+    "content": "{\"findings\":[{\"location\":\"Paragraph beginning “Je, mwonekano wetu wa nje…”\",\"severity\":\"major\",\"source_quote\":\"“friends from a non-plain background”\",\"suggested_fix\":\"Replace “marafiki waliotoka katika mazingira yasiyo ya kidesturi” with “marafiki waliotoka katika jamii isiyo ya Plain” to preserve the source’s reference to the Plain community rather than describing a nontraditional background.\",\"translation_quote\":\"“marafiki waliotoka katika mazingira yasiyo ya kidesturi”\"}],\"findings_complete\":true,\"passed\":false,\"score\":93}",
+    "content_bytes": 555,
+    "content_evidence_truncated": false,
+    "content_sha256": "b05df2ba46284b54496f51b5e2a8abd462ee26b098f69683cee551856c85f671",
+    "finish_reason": "stop",
+    "model": "gpt-6-luna",
+    "outcome": "structured_response",
+    "provider_failure": null,
+    "usage": {
+      "completion_tokens": 960,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 815,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 7599,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 6496,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 8559
+    }
+  },
+  "review_attempts": 2,
+  "stage": "review2",
+  "translation_attempts": 2
+}

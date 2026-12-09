@@ -1,0 +1,45 @@
+{
+  "provenance": {
+    "model": "gpt-6-luna",
+    "request_id": "1e1db1bc-402d-49ea-9802-a15390306fb0",
+    "response_id": "chatcmpl-EtHpcgJtJp6EbOBWQkSN1k5tWZkwF",
+    "usage": {
+      "completion_tokens": 698,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 539,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 2170,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 1067,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 2868
+    }
+  },
+  "received_at": "2026-12-09T19:52:40+00:00",
+  "result": {
+    "findings": [
+      {
+        "location": "HTML, poem stanza 4, line 1",
+        "severity": "minor",
+        "source_quote": "On the altar, Lord, I lay down,",
+        "suggested_fix": "Herr, auf den Altar lege ich nieder",
+        "translation_quote": "Auf den Altar lege ich, Herr, nieder"
+      },
+      {
+        "location": "HTML, poem stanza 2, line 1",
+        "severity": "minor",
+        "source_quote": "Life seems young, and looks inviting,",
+        "suggested_fix": "Jung scheint das Leben und wirkt verlockend,",
+        "translation_quote": "Jung scheint das Leben und lockt verlockend,"
+      }
+    ],
+    "findings_complete": true,
+    "passed": true,
+    "score": 97
+  }
+}

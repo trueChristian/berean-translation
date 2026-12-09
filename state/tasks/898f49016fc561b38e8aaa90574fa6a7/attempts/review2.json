@@ -1,0 +1,32 @@
+{
+  "received_at": "2026-12-09T19:52:33+00:00",
+  "response": {
+    "content": "{\"findings\":[{\"location\":\"Paragraph beginning “Let no man despise thy youth”\",\"severity\":\"minor\",\"source_quote\":\"“give me as many spankings as you want to”\",\"suggested_fix\":\"“آپ جتنی چاہیں مجھے چھڑیاں لگائیں”\",\"translation_quote\":\"”آپ جتنی چاہیں مجھے سزا دیں“\"},{\"location\":\"Paragraph beginning “I had fallen so much into sin”\",\"severity\":\"minor\",\"source_quote\":\"“Even an Aunt and Uncle came to talk to me.”\",\"suggested_fix\":\"“یہاں تک کہ ایک خالہ/پھوپھی اور ایک ماموں/چچا بھی مجھ سے بات کرنے آئے۔”\",\"translation_quote\":\"”ایک خالہ اور ایک ماموں بھی مجھ سے بات کرنے آئے۔“\"},{\"location\":\"Final poem, class=\\\"poem\\\"\",\"severity\":\"minor\",\"source_quote\":\"The English initials spell “SEMINAR”: “Singing / Encouraging / Memories / Inspiration / New Zeal / Arrangements / Resting.”\",\"suggested_fix\":\"Keep the English initials and add the corresponding English words alongside the Urdu translations, so the acrostic is understandable and its stated spelling is preserved.\",\"translation_quote\":\"“Sگیت گانا / Eحوصلہ افزائی کرنا / Mیادیں / Iترغیب / Nنیا جوش / Aانتظامات / Rآرام کرنا”\"}],\"findings_complete\":true,\"passed\":true,\"score\":96}",
+    "content_bytes": 1360,
+    "content_evidence_truncated": false,
+    "content_sha256": "68ae5d22387fea0365ccb6d0363f8e932a67aadfe6f16b5656afd10dd37ea55f",
+    "finish_reason": "stop",
+    "model": "gpt-6-luna",
+    "outcome": "structured_response",
+    "provider_failure": null,
+    "usage": {
+      "completion_tokens": 1074,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 748,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 10087,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 8984,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 11161
+    }
+  },
+  "review_attempts": 2,
+  "stage": "review2",
+  "translation_attempts": 2
+}

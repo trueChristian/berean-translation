@@ -1,0 +1,38 @@
+{
+  "provenance": {
+    "model": "gpt-6-luna",
+    "request_id": "7b515abd-8847-4d9b-ae40-69e3fe7c4e44",
+    "response_id": "chatcmpl-EtHqjdupUJTKEttQLfQh6LrIYbu3L",
+    "usage": {
+      "completion_tokens": 592,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 498,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 4047,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 2944,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 4639
+    }
+  },
+  "received_at": "2026-12-09T19:52:24+00:00",
+  "result": {
+    "findings": [
+      {
+        "location": "첫 번째 문단의 인용문",
+        "severity": "minor",
+        "source_quote": "“I will make thee ruler over many things”",
+        "suggested_fix": "“내가 많은 것을 다스리게 하겠다”",
+        "translation_quote": "“내가 많은 일을 네게 맡기겠다”"
+      }
+    ],
+    "findings_complete": true,
+    "passed": true,
+    "score": 98
+  }
+}

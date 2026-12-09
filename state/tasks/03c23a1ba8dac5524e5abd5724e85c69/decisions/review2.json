@@ -1,0 +1,14 @@
+{
+  "findings": [
+    {
+      "location": "HTML blockquote, Genesis 12:1-4",
+      "severity": "minor",
+      "source_quote": "“and in thee shall all the families of the earth be blessed.”",
+      "suggested_fix": "Vervang ‘In u zullen alle volken op aarde gezegend worden’ door ‘In u zullen alle families op aarde gezegend worden’ om ‘families’ uit de brongetrouwer weer te geven.",
+      "translation_quote": "‘In u zullen alle volken op aarde gezegend worden.’"
+    }
+  ],
+  "outcome": "quality_pass",
+  "reason": null,
+  "stage": "review2"
+}

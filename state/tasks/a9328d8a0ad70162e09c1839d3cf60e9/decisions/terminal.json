@@ -1,0 +1,28 @@
+{
+  "findings": [
+    {
+      "location": "Luke 9:26 quotation",
+      "severity": "major",
+      "source_quote": "“For whosoever shall be ashamed of me and of my words, of him shall the Son of man be ashamed, when he shall come in his own glory, and in his Father’s, and of the holy angels.”",
+      "suggested_fix": "«For den som skammer seg over meg og mine ord, skal Menneskesønnen skamme seg over ham når han kommer i sin herlighet og i Faderens og de hellige englers herlighet.»",
+      "translation_quote": "«For den som skammer seg over meg og mine ord, skal Menneskesønnen skamme seg over når han kommer i sin herlighet og i Faderens og de hellige englers herlighet.»"
+    },
+    {
+      "location": "Closing SEMINAR poem, E line",
+      "severity": "minor",
+      "source_quote": "Encouraging",
+      "suggested_fix": "<strong>E</strong>n oppmuntring",
+      "translation_quote": "<strong>E</strong>Oppmuntring"
+    },
+    {
+      "location": "Closing SEMINAR poem, A line",
+      "severity": "minor",
+      "source_quote": "Arrangements",
+      "suggested_fix": "<strong>A</strong>rrangementer",
+      "translation_quote": "<strong>A</strong>Ordninger"
+    }
+  ],
+  "outcome": "not_ready",
+  "reason": "Final review failed; a recovery continuation must pass admission",
+  "stage": "terminal"
+}

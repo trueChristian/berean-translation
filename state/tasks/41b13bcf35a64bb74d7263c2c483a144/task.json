@@ -5,7 +5,6 @@
   "autonomous_recovery": false,
   "base_html_sha256": null,
   "base_metadata_sha256": null,
-  "batch": "836bfe198e5b45018ef1d460a2bdfbad",
   "campaign": "auto-6b746399947b0029d1cb60e16e7f970748d57c54131a2f28a8fe95625b5c9979",
   "created_at": "2026-12-04T10:43:47+00:00",
   "events": [
@@ -68,25 +67,47 @@
         },
         "total_tokens": 7197
       }
+    },
+    {
+      "model": "gpt-6-luna",
+      "stage": "review2",
+      "usage": {
+        "completion_tokens": 1223,
+        "completion_tokens_details": {
+          "accepted_prediction_tokens": 0,
+          "audio_tokens": 0,
+          "reasoning_tokens": 1013,
+          "rejected_prediction_tokens": 0
+        },
+        "prompt_tokens": 5039,
+        "prompt_tokens_details": {
+          "audio_tokens": 0,
+          "cache_write_tokens": 3936,
+          "cached_tokens": 1100
+        },
+        "total_tokens": 6262
+      }
     }
   ],
-  "failure_kind": "structured_response",
+  "failure": "Final review failed; a recovery continuation must pass admission",
+  "failure_kind": "quality_rejection",
   "findings": [
     {
-      "location": "Paragraph 1",
+      "location": "Paragraph 4",
       "severity": "major",
-      "source_quote": "“Scores of Christians never know the peace of God”",
-      "suggested_fix": "“Wakristo wengi hawajui kamwe amani ya Mungu”",
-      "translation_quote": "“Makumi ya maelfu ya Wakristo hawajui kamwe amani ya Mungu”"
+      "source_quote": "they had been convicted (Luke 8)",
+      "suggested_fix": "Replace with wording meaning they had been spiritually convicted or inwardly moved, such as “walikuwa wameguswa mioyo yao (Luka 8)”.",
+      "translation_quote": "walikuwa wamehukumiwa kwa dhambi (Luka 8)"
     },
     {
       "location": "Paragraph 5",
       "severity": "major",
-      "source_quote": "“pray that he may have grace to love them and keep them”",
-      "suggested_fix": "“aombe daima ili apate neema ya kuyapenda na kuyashika”",
-      "translation_quote": "“kuomba daima ili apate neema ya kuzithamini na kuzishika”"
+      "source_quote": "He does not command us to be poor in spirit, to mourn, to be meek",
+      "suggested_fix": "Make the Lord the subject: “Bwana hatuamuru tuwe maskini wa roho, tuomboleze, tuwe wapole...”",
+      "translation_quote": "Hatuamuru tuwe maskini wa roho, tuomboleze, tuwe wapole"
     }
   ],
+  "finished_at": "2026-12-09T19:52:23+00:00",
   "id": "41b13bcf35a64bb74d7263c2c483a144",
   "issue_id": "7e269c60-16a4-417b-8702-44b7166801f8",
   "language": "swa",
@@ -195,7 +216,7 @@
     "total_reserved_usd": 0.087899,
     "version": 1
   },
-  "status": "in_batch",
+  "status": "not_ready",
   "translation_attempts": 2,
   "translation_key": "a52829a869ad03d4edaf8571eb56ded37223437e0f929c3c46d4eab8e6467fc7",
   "translation_model_actual": "gpt-6-luna"

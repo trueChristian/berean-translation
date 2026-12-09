@@ -1,0 +1,45 @@
+{
+  "provenance": {
+    "model": "gpt-6-luna",
+    "request_id": "9e5b38ff-a1cb-4ef2-870a-0ef553b33565",
+    "response_id": "chatcmpl-EtHqSa0Skyo43NFTbltDjWoiOBpn2",
+    "usage": {
+      "completion_tokens": 996,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 843,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 6368,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 5265,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 7364
+    }
+  },
+  "received_at": "2026-12-09T19:52:42+00:00",
+  "result": {
+    "findings": [
+      {
+        "location": "Primer párrafo después de la imagen inicial",
+        "severity": "minor",
+        "source_quote": "They lived about 600 miles apart",
+        "suggested_fix": "Vivían a unas 600 millas de distancia",
+        "translation_quote": "Vivían a unos 600 millas de distancia"
+      },
+      {
+        "location": "Párrafo que comienza «El joven se sorprendió mucho»",
+        "severity": "minor",
+        "source_quote": "they were planting an early garden",
+        "suggested_fix": "estaban plantando un huerto al comienzo de la temporada",
+        "translation_quote": "estaban plantando un huerto temprano"
+      }
+    ],
+    "findings_complete": true,
+    "passed": true,
+    "score": 98
+  }
+}

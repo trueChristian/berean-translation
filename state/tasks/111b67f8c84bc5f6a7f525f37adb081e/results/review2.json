@@ -1,0 +1,38 @@
+{
+  "provenance": {
+    "model": "gpt-6-luna",
+    "request_id": "f78cb577-4917-4f01-9a2d-a1a293de2a85",
+    "response_id": "chatcmpl-EtHpyKlnQ2hQodZYqmzuXZABDb3nj",
+    "usage": {
+      "completion_tokens": 634,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 489,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 4147,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 3044,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 4781
+    }
+  },
+  "received_at": "2026-12-09T19:52:17+00:00",
+  "result": {
+    "findings": [
+      {
+        "location": "HTML, final paragraph",
+        "severity": "minor",
+        "source_quote": "“To be lost in the church when finds you, or the Lord returns, means to be forever lost.”",
+        "suggested_fix": "“Kupotea ndani ya kanisa wakati unapokutokea, au Bwana anaporudi, kunamaanisha kupotea milele.”",
+        "translation_quote": "“Kupotea ndani ya kanisa wakati [jambo hilo] linapokukuta, au Bwana anaporudi, kunamaanisha kupotea milele.”"
+      }
+    ],
+    "findings_complete": true,
+    "passed": true,
+    "score": 98
+  }
+}

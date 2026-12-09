@@ -1,0 +1,32 @@
+{
+  "received_at": "2026-12-09T19:52:27+00:00",
+  "response": {
+    "content": "{\"findings\":[{\"location\":\"पैराग्राफ़: परिवार को सार्वजनिक आराधना में ले जाने का प्रयास\",\"severity\":\"minor\",\"source_quote\":\"“if perhaps God may convert their souls”\",\"suggested_fix\":\"“इस आशा में कि शायद परमेश्वर उनके प्राणों का उद्धार करे”\",\"translation_quote\":\"“इस आशा में कि शायद परमेश्वर उनके प्राणों का मन परिवर्तन कर दे”\"}],\"findings_complete\":true,\"passed\":true,\"score\":96}",
+    "content_bytes": 676,
+    "content_evidence_truncated": false,
+    "content_sha256": "6c3579e6d8449eccdda9acbf8654d032396a2cf1f73b0eee142f26e2ca3ab92d",
+    "finish_reason": "stop",
+    "model": "gpt-6-luna",
+    "outcome": "structured_response",
+    "provider_failure": null,
+    "usage": {
+      "completion_tokens": 1258,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 1127,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 11369,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 10266,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 12627
+    }
+  },
+  "review_attempts": 2,
+  "stage": "review2",
+  "translation_attempts": 2
+}

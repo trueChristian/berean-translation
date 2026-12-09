@@ -1,0 +1,21 @@
+{
+  "findings": [
+    {
+      "location": "First section, numbered list item 1",
+      "severity": "minor",
+      "source_quote": "A pastor must be sound and uncorrupt in his doctrine",
+      "suggested_fix": "پاسبان کو اپنی تعلیم میں صحیح اور بے عیب ہونا چاہیے",
+      "translation_quote": "پاسبان کو اپنے عقیدے میں صحیح اور بے عیب ہونا چاہیے"
+    },
+    {
+      "location": "Second section, paragraph beginning “Christians, ‘The time is short’”",
+      "severity": "minor",
+      "source_quote": "they that use this world, as not abusing it",
+      "suggested_fix": "اور دنیا کو استعمال کرنے والے ایسے ہوں کہ اس کا ناجائز استعمال نہ کریں",
+      "translation_quote": "دنیا سے فائدہ اٹھانے والے ایسے کہ اس میں منہمک نہ ہوں"
+    }
+  ],
+  "outcome": "quality_pass",
+  "reason": null,
+  "stage": "review2"
+}

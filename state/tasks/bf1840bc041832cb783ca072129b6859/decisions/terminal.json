@@ -1,0 +1,14 @@
+{
+  "findings": [
+    {
+      "location": "הציטוט, פסקה הפותחת „הלילה יצטרכו...”",
+      "severity": "major",
+      "source_quote": "“Tonight my books and students’ report cards must wait”",
+      "suggested_fix": "הלילה הספרים שלי ותעודות ההערכה של תלמידיי יצטרכו לחכות",
+      "translation_quote": "הלילה יצטרכו ספריי ותעודות ההערכה של התלמידים לחכות"
+    }
+  ],
+  "outcome": "not_ready",
+  "reason": "Final review failed; a recovery continuation must pass admission",
+  "stage": "terminal"
+}

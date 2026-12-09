@@ -1,0 +1,35 @@
+{
+  "findings": [
+    {
+      "location": "Основной текст, абзац о мире среди искушений",
+      "severity": "minor",
+      "source_quote": "“Even when there seems to be no way of escape, either on this side or on that”",
+      "suggested_fix": "«Даже когда, кажется, нет выхода ни с одной, ни с другой стороны»",
+      "translation_quote": "«Даже когда, кажется, нет пути к спасению ни с одной, ни с другой стороны»"
+    },
+    {
+      "location": "Подзаголовок «Время беды», первый абзац",
+      "severity": "minor",
+      "source_quote": "“Man is born to trouble.”",
+      "suggested_fix": "«Человек рождается для страданий»",
+      "translation_quote": "«Человек рождается на страдание»"
+    },
+    {
+      "location": "Заключительный абзац",
+      "severity": "minor",
+      "source_quote": "“strive to enter in at the strait gate”",
+      "suggested_fix": "«старайтесь войти узкими вратами»",
+      "translation_quote": "«старайтесь войти тесными вратами»"
+    },
+    {
+      "location": "Alt-текст первого изображения",
+      "severity": "minor",
+      "source_quote": "“An illustration of Jesus and a group of men looking toward a distant city.”",
+      "suggested_fix": "«Иллюстрация: Иисус и группа мужчин, смотрящих на далёкий город.»",
+      "translation_quote": "«Иисус и группа мужчин, смотрящих на далёкий город.»"
+    }
+  ],
+  "outcome": "complete",
+  "reason": null,
+  "stage": "terminal"
+}

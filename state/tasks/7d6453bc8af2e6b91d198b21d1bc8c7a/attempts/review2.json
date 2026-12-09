@@ -1,0 +1,32 @@
+{
+  "received_at": "2026-12-09T19:52:32+00:00",
+  "response": {
+    "content": "{\"findings\":[{\"location\":\"본문 7문단\",\"severity\":\"major\",\"source_quote\":\"First of all, it was old and, although we had taken good care of it, its brakes did not work as well as they should have, and they slipped easily.\",\"suggested_fix\":\"우선, 트랙터는 오래되었고 우리가 잘 관리해 왔지만 브레이크는 마땅히 그래야 할 만큼 잘 작동하지 않았으며 쉽게 미끄러졌습니다.\",\"translation_quote\":\"우선, 트랙터는 오래되었고 우리가 잘 관리해 왔지만 브레이크는 마땅히 그래야 할 만큼 잘 작동하지 않았으며 쉽게 미끄러졌습니다.\"},{\"location\":\"본문 11문단\",\"severity\":\"major\",\"source_quote\":\"If I didn’t do something quickly, the brakes wouldn’t hold, and the tractor would start rolling back down the hill.\",\"suggested_fix\":\"제가 얼른 무언가를 하지 않으면 브레이크가 버티지 못해 트랙터가 언덕 아래로 굴러 내려가기 시작할 것이었습니다.\",\"translation_quote\":\"제가 얼른 무언가를 하지 않으면 브레이크가 버티지 못해 트랙터가 언덕 아래로 굴러 내려가기 시작할 것이었습니다.\"}],\"findings_complete\":true,\"passed\":false,\"score\":87}",
+    "content_bytes": 1215,
+    "content_evidence_truncated": false,
+    "content_sha256": "7e42c22a080b7e48347bfabe838045a33976d5a646b7f3394f0c96eda97121f2",
+    "finish_reason": "stop",
+    "model": "gpt-6-luna",
+    "outcome": "structured_response",
+    "provider_failure": null,
+    "usage": {
+      "completion_tokens": 293,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 0,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 3655,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 2552,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 3948
+    }
+  },
+  "review_attempts": 2,
+  "stage": "review2",
+  "translation_attempts": 2
+}

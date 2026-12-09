@@ -5,7 +5,6 @@
   "autonomous_recovery": false,
   "base_html_sha256": null,
   "base_metadata_sha256": null,
-  "batch": "836bfe198e5b45018ef1d460a2bdfbad",
   "campaign": "auto-6b746399947b0029d1cb60e16e7f970748d57c54131a2f28a8fe95625b5c9979",
   "created_at": "2026-12-04T10:43:48+00:00",
   "events": [
@@ -68,18 +67,40 @@
         },
         "total_tokens": 17030
       }
+    },
+    {
+      "model": "gpt-6-luna",
+      "stage": "review2",
+      "usage": {
+        "completion_tokens": 1186,
+        "completion_tokens_details": {
+          "accepted_prediction_tokens": 0,
+          "audio_tokens": 0,
+          "reasoning_tokens": 1024,
+          "rejected_prediction_tokens": 0
+        },
+        "prompt_tokens": 11331,
+        "prompt_tokens_details": {
+          "audio_tokens": 0,
+          "cache_write_tokens": 10228,
+          "cached_tokens": 1100
+        },
+        "total_tokens": 12517
+      }
     }
   ],
-  "failure_kind": "structured_response",
+  "failure": "Final review failed; a recovery continuation must pass admission",
+  "failure_kind": "quality_rejection",
   "findings": [
     {
-      "location": "HTML, numbered list item 1",
+      "location": "Church Life without Revival, paragraph beginning “But to come nearer home”",
       "severity": "major",
-      "source_quote": "“Now it is not because the carnal mind is not still enmity against God”",
-      "suggested_fix": "“Sasa, si kwa sababu akili ya mwili haijaendelea kuwa adui wa Mungu”",
-      "translation_quote": "“Sasa, si kwa sababu akili ya mwili haichukii Mungu tena”"
+      "source_quote": "“can we or the present Church become anything less than an abomination and a curse to the world without revivals?”",
+      "suggested_fix": "“je, sisi au kanisa la sasa tunaweza kuwa kitu chochote kilicho chini ya chukizo na laana kwa ulimwengu bila miamsho?”",
+      "translation_quote": "“je, sisi au kanisa la sasa tunaweza kuwa kitu kisicho chukizo na laana kwa ulimwengu bila miamsho?”"
     }
   ],
+  "finished_at": "2026-12-09T19:52:18+00:00",
   "id": "1a49ea332178ee5aa578357cbd3ada22",
   "issue_id": "7e2fda69-4f9b-450f-815c-39c3200bb634",
   "language": "swa",
@@ -168,7 +189,7 @@
     }
   },
   "protected": false,
-  "quality_score": 92,
+  "quality_score": 93,
   "rejection_reason": "Audit the full candidate against the authoritative English and substantiate each finding",
   "review_attempts": 2,
   "review_model": "gpt-6-luna",
@@ -188,7 +209,7 @@
     "total_reserved_usd": 0.091903,
     "version": 1
   },
-  "status": "in_batch",
+  "status": "not_ready",
   "translation_attempts": 2,
   "translation_key": "7df891d368d0227b4ea002cc386eb9e213b28e4da490ba27e68260d5398b2b9e",
   "translation_model_actual": "gpt-6-luna"

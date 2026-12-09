@@ -1,0 +1,28 @@
+{
+  "findings": [
+    {
+      "location": "HTML, paragraph beginning « Je crois qu’il y en a ici ce soir… »",
+      "severity": "major",
+      "source_quote": "“Perhaps, sinner, you will not turn, perhaps you will perish”",
+      "suggested_fix": "« Peut-être, pécheur, ne te tourneras-tu pas vers Dieu ; peut-être périras-tu »",
+      "translation_quote": "« Peut-être, pécheur, ne te détourneras-tu pas ; peut-être périras-tu »"
+    },
+    {
+      "location": "HTML, heading « Le temps d’un ministère évangélique », first paragraph",
+      "severity": "minor",
+      "source_quote": "“God is very sovereign in giving and taking away this.”",
+      "suggested_fix": "« Dieu est souverain dans la manière dont il accorde et retire ce ministère. »",
+      "translation_quote": "« Dieu est souverain dans la manière dont il accorde et retire cette grâce. »"
+    },
+    {
+      "location": "HTML, dernier paragraphe avant « Amen. »",
+      "severity": "minor",
+      "source_quote": "“that I might weep day and night for the slain of the daughter of my people!”",
+      "suggested_fix": "« afin que je pleure jour et nuit sur ceux qui ont été tués parmi la fille de mon peuple ! »",
+      "translation_quote": "« afin que je pleure jour et nuit sur les morts de la fille de mon peuple ! »"
+    }
+  ],
+  "outcome": "quality_rejection",
+  "reason": null,
+  "stage": "review2"
+}

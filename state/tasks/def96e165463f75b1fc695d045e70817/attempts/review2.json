@@ -1,0 +1,32 @@
+{
+  "received_at": "2026-12-09T19:52:42+00:00",
+  "response": {
+    "content": "{\"findings\":[{\"location\":\"HTML, paragraph beginning «Når vi ser på den andre taktikken»\",\"severity\":\"minor\",\"source_quote\":\"accusing us of being somehow “holier than thou,”\",\"suggested_fix\":\"beskylde oss for å opptre som om vi er «helligere enn andre»,\",\"translation_quote\":\"beskylde oss for å mene at vi er «helligere enn andre»,\"}],\"findings_complete\":true,\"passed\":true,\"score\":99}",
+    "content_bytes": 398,
+    "content_evidence_truncated": false,
+    "content_sha256": "0a6641100c88ae8fdcdfc72ffe23fb7eab9dc2fdba59933aaf38d48df7e7dead",
+    "finish_reason": "stop",
+    "model": "gpt-6-luna",
+    "outcome": "structured_response",
+    "provider_failure": null,
+    "usage": {
+      "completion_tokens": 668,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 548,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 3687,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 2584,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 4355
+    }
+  },
+  "review_attempts": 2,
+  "stage": "review2",
+  "translation_attempts": 2
+}

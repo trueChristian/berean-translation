@@ -1,0 +1,32 @@
+{
+  "received_at": "2026-12-09T19:52:19+00:00",
+  "response": {
+    "content": "{\"findings\":[{\"location\":\"타라쿠스의 심문, 인두 고문에 관한 대답\",\"severity\":\"major\",\"source_quote\":\"“I shall still not depart from my God, who strengthens me, to endure all the weapons of your torturing.”\",\"suggested_fix\":\"“저를 강하게 하시는 하나님을 떠나지 않고, 당신의 모든 고문 도구를 견뎌 내겠습니다.”\",\"translation_quote\":\"“저를 강하게 하시는 하나님을 떠나 당신의 모든 고문 도구를 견디지 않겠다고 하지는 않을 것입니다.”\"},{\"location\":\"프로부스의 눈 고문 장면\",\"severity\":\"major\",\"source_quote\":\"“Thou who hast been tormented on thy whole body excepting the eyes”\",\"suggested_fix\":\"“눈만 제외하고 온몸을 고문당한 네가 감히 내게 그런 말을 하느냐?”\",\"translation_quote\":\"“눈을 빼고 온몸을 고문당한 네가 감히 내게 그런 말을 하느냐?”\"}],\"findings_complete\":true,\"passed\":false,\"score\":92}",
+    "content_bytes": 964,
+    "content_evidence_truncated": false,
+    "content_sha256": "66ce27b0b2fdb62b80e64ebfdf6690256a86937a4835c7a83de354551da417de",
+    "finish_reason": "stop",
+    "model": "gpt-6-luna",
+    "outcome": "structured_response",
+    "provider_failure": null,
+    "usage": {
+      "completion_tokens": 1066,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 813,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 13969,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 12866,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 15035
+    }
+  },
+  "review_attempts": 2,
+  "stage": "review2",
+  "translation_attempts": 2
+}

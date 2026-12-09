@@ -5,7 +5,6 @@
   "autonomous_recovery": false,
   "base_html_sha256": null,
   "base_metadata_sha256": null,
-  "batch": "836bfe198e5b45018ef1d460a2bdfbad",
   "campaign": "auto-6b746399947b0029d1cb60e16e7f970748d57c54131a2f28a8fe95625b5c9979",
   "created_at": "2026-12-04T10:43:48+00:00",
   "events": [
@@ -68,18 +67,47 @@
         },
         "total_tokens": 21063
       }
+    },
+    {
+      "model": "gpt-6-luna",
+      "stage": "review2",
+      "usage": {
+        "completion_tokens": 1066,
+        "completion_tokens_details": {
+          "accepted_prediction_tokens": 0,
+          "audio_tokens": 0,
+          "reasoning_tokens": 813,
+          "rejected_prediction_tokens": 0
+        },
+        "prompt_tokens": 13969,
+        "prompt_tokens_details": {
+          "audio_tokens": 0,
+          "cache_write_tokens": 12866,
+          "cached_tokens": 1100
+        },
+        "total_tokens": 15035
+      }
     }
   ],
-  "failure_kind": "structured_response",
+  "failure": "Final review failed; a recovery continuation must pass admission",
+  "failure_kind": "quality_rejection",
   "findings": [
     {
-      "location": "도입부 첫 문단",
+      "location": "타라쿠스의 심문, 인두 고문에 관한 대답",
       "severity": "major",
-      "source_quote": "“were brought to prison before the tribunal, and questioned”",
-      "suggested_fix": "“재판정 앞으로 끌려와 심문을 받았습니다”로 고쳐 재판정에 끌려와 심문받았다는 뜻을 살려 주세요.",
-      "translation_quote": "“재판정 앞에 있는 감옥으로 끌려와 심문을 받았습니다”"
+      "source_quote": "“I shall still not depart from my God, who strengthens me, to endure all the weapons of your torturing.”",
+      "suggested_fix": "“저를 강하게 하시는 하나님을 떠나지 않고, 당신의 모든 고문 도구를 견뎌 내겠습니다.”",
+      "translation_quote": "“저를 강하게 하시는 하나님을 떠나 당신의 모든 고문 도구를 견디지 않겠다고 하지는 않을 것입니다.”"
+    },
+    {
+      "location": "프로부스의 눈 고문 장면",
+      "severity": "major",
+      "source_quote": "“Thou who hast been tormented on thy whole body excepting the eyes”",
+      "suggested_fix": "“눈만 제외하고 온몸을 고문당한 네가 감히 내게 그런 말을 하느냐?”",
+      "translation_quote": "“눈을 빼고 온몸을 고문당한 네가 감히 내게 그런 말을 하느냐?”"
     }
   ],
+  "finished_at": "2026-12-09T19:52:19+00:00",
   "id": "24a8d729ce225e7b7038b00aa22d7951",
   "issue_id": "7e3000e6-c929-4986-9686-cde275f7c685",
   "language": "kor",
@@ -168,7 +196,7 @@
     }
   },
   "protected": false,
-  "quality_score": 94,
+  "quality_score": 92,
   "rejection_reason": "Audit the full candidate against the authoritative English and substantiate each finding",
   "review_attempts": 2,
   "review_model": "gpt-6-luna",
@@ -188,7 +216,7 @@
     "total_reserved_usd": 0.128244,
     "version": 1
   },
-  "status": "in_batch",
+  "status": "not_ready",
   "translation_attempts": 2,
   "translation_key": "e88c6a1c3f72c70900eb3452d46babf07bb65e7d6d215fe10def57941f52c8ab",
   "translation_model_actual": "gpt-6-luna"

@@ -1,0 +1,38 @@
+{
+  "provenance": {
+    "model": "gpt-6-luna",
+    "request_id": "923a2d8d-804c-48ca-879c-6f82eaa6aecf",
+    "response_id": "chatcmpl-EtHpry2osP0i1syZeaPquEqsrbvwM",
+    "usage": {
+      "completion_tokens": 1593,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 1463,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 16784,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 15681,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 18377
+    }
+  },
+  "received_at": "2026-12-09T19:52:45+00:00",
+  "result": {
+    "findings": [
+      {
+        "location": "Efter inträdet i tjänsten, stycket om samtal med andra",
+        "severity": "minor",
+        "source_quote": "“the people of God stumbled”",
+        "suggested_fix": "Ändra ”Guds folk förleds” till ”Guds folk kommer på fall” så att det återger att de blir en stötesten för Guds folk.",
+        "translation_quote": "“Guds folk förleds”"
+      }
+    ],
+    "findings_complete": true,
+    "passed": true,
+    "score": 98
+  }
+}

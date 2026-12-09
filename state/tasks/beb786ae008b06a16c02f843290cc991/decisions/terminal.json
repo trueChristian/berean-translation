@@ -1,0 +1,21 @@
+{
+  "findings": [
+    {
+      "location": "פסקת דברי אנדרוניקוס על ״הדבר המחיה״",
+      "severity": "minor",
+      "source_quote": "“The quickening word, by which we are quickened”",
+      "suggested_fix": "״הדבר המחיה, שבאמצעותו אנו מקבלים חיים״",
+      "translation_quote": "״הדבר המחיה, שבאמצעותו אנו מחיים״"
+    },
+    {
+      "location": "דברי אנדרוניקוס על השליטים, סמוך לסוף המאמר",
+      "severity": "minor",
+      "source_quote": "“as the pestilence, and as bloodhounds”",
+      "suggested_fix": "״כמגפה וככלבי ציד צמאי דם״",
+      "translation_quote": "״כמגפה וככלבי ציד של דם״"
+    }
+  ],
+  "outcome": "complete",
+  "reason": null,
+  "stage": "terminal"
+}

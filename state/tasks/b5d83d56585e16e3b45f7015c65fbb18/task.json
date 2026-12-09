@@ -5,7 +5,6 @@
   "autonomous_recovery": false,
   "base_html_sha256": null,
   "base_metadata_sha256": null,
-  "batch": "836bfe198e5b45018ef1d460a2bdfbad",
   "campaign": "auto-6b746399947b0029d1cb60e16e7f970748d57c54131a2f28a8fe95625b5c9979",
   "created_at": "2026-12-04T10:43:46+00:00",
   "events": [
@@ -68,25 +67,39 @@
         },
         "total_tokens": 24908
       }
+    },
+    {
+      "model": "gpt-6-luna",
+      "stage": "review2",
+      "usage": {
+        "completion_tokens": 1037,
+        "completion_tokens_details": {
+          "accepted_prediction_tokens": 0,
+          "audio_tokens": 0,
+          "reasoning_tokens": 907,
+          "rejected_prediction_tokens": 0
+        },
+        "prompt_tokens": 16476,
+        "prompt_tokens_details": {
+          "audio_tokens": 0,
+          "cache_write_tokens": 15373,
+          "cached_tokens": 1100
+        },
+        "total_tokens": 17513
+      }
     }
   ],
   "failure_kind": "structured_response",
   "findings": [
     {
-      "location": "Après « Nous avons été paresseux »",
-      "severity": "major",
-      "source_quote": "Even when we have been instant in season, we have not been so out of season",
-      "suggested_fix": "Même lorsque nous avons été assidus à prêcher en toute occasion, nous ne l’avons pas été hors de saison",
-      "translation_quote": "Même lorsque nous avons été assidus à prêcher à propos, nous ne l’avons pas été hors de propos"
-    },
-    {
-      "location": "« Se fier à nos propres capacités », paragraphe sur les pièges politiques",
-      "severity": "major",
-      "source_quote": "too much, too frequent, and unnecessary speaking by others of public business and transactions",
-      "suggested_fix": "et parler trop, trop souvent et sans nécessité des affaires et des événements publics",
-      "translation_quote": "parler trop, trop souvent et sans nécessité, par l’intermédiaire d’autres personnes, des affaires et des événements publics"
+      "location": "HTML, section « Craindre de dire toute la vérité »",
+      "severity": "minor",
+      "source_quote": "“our preaching of a free gospel”",
+      "suggested_fix": "Remplacer « notre prédication d’un Évangile gratuit » par « notre prédication d’un Évangile offert librement » afin de rendre le sens de l’Évangile librement offert.",
+      "translation_quote": "« notre prédication d’un Évangile gratuit »"
     }
   ],
+  "finished_at": "2026-12-09T19:52:37+00:00",
   "id": "b5d83d56585e16e3b45f7015c65fbb18",
   "issue_id": "7b66dc2b-492e-5b1f-8104-be30583e6f80",
   "language": "fra",
@@ -175,7 +188,7 @@
     }
   },
   "protected": false,
-  "quality_score": 93,
+  "quality_score": 98,
   "rejection_reason": "Audit the full candidate against the authoritative English and substantiate each finding",
   "review_attempts": 2,
   "review_model": "gpt-6-luna",
@@ -195,7 +208,7 @@
     "total_reserved_usd": 0.132132,
     "version": 1
   },
-  "status": "in_batch",
+  "status": "complete",
   "translation_attempts": 2,
   "translation_key": "5802d9d1eaf5cd7f5f6d378decef8569db0a51f75eb14a9490eee1909b511c7f",
   "translation_model_actual": "gpt-6-luna"

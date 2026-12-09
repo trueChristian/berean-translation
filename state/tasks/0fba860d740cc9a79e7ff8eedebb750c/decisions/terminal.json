@@ -1,0 +1,21 @@
+{
+  "findings": [
+    {
+      "location": "Abrahams Ismael, stycke 1",
+      "severity": "major",
+      "source_quote": "“Coming back from the battle after rescuing his brother Lot”",
+      "suggested_fix": "Ändra ”sin brorson Lot” till ”sin bror Lot” för att återge källtextens formulering.",
+      "translation_quote": "“efter att ha räddat sin brorson Lot”"
+    },
+    {
+      "location": "Avslutande stycket, bibelcitatet från Hebreerbrevet",
+      "severity": "major",
+      "source_quote": "“hold fast the profession of your faith without wavering”",
+      "suggested_fix": "Ändra ”bekännelsen av ditt hopp” till ”bekännelsen av din tro”.",
+      "translation_quote": "“håll fast vid bekännelsen av ditt hopp utan att vackla”"
+    }
+  ],
+  "outcome": "not_ready",
+  "reason": "Final review failed; a recovery continuation must pass admission",
+  "stage": "terminal"
+}

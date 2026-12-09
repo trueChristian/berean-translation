@@ -1,0 +1,32 @@
+{
+  "received_at": "2026-12-09T19:52:21+00:00",
+  "response": {
+    "content": "{\"findings\":[{\"location\":\"Paragraf tentang visi bagi rumah tangga\",\"severity\":\"minor\",\"source_quote\":\"“When we begin to sigh and cry unto God with a longing aspiration”\",\"suggested_fix\":\"“Ketika kita mulai meratap dan berseru kepada Allah dengan kerinduan yang mendalam”\",\"translation_quote\":\"“Ketika kita mulai mengeluh dan berseru kepada Allah dengan kerinduan yang mendalam”\"},{\"location\":\"Paragraf tentang visi bagi rumah tangga\",\"severity\":\"minor\",\"source_quote\":\"“our homes lack substance and direction”\",\"suggested_fix\":\"“rumah tangga kita kekurangan substansi dan arah”\",\"translation_quote\":\"“rumah tangga kita kekurangan keteguhan dan arah”\"}],\"findings_complete\":true,\"passed\":true,\"score\":97}",
+    "content_bytes": 727,
+    "content_evidence_truncated": false,
+    "content_sha256": "fa635e66c4d539f32227b47efcd499b81401aa144bfa213658529d3fbce5ee4d",
+    "finish_reason": "stop",
+    "model": "gpt-6-luna",
+    "outcome": "structured_response",
+    "provider_failure": null,
+    "usage": {
+      "completion_tokens": 850,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 662,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 7599,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 6496,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 8449
+    }
+  },
+  "review_attempts": 2,
+  "stage": "review2",
+  "translation_attempts": 2
+}

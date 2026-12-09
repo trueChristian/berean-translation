@@ -1,0 +1,59 @@
+{
+  "provenance": {
+    "model": "gpt-6-luna",
+    "request_id": "a1ecfb2e-037d-4fe4-b892-d027d4552d71",
+    "response_id": "chatcmpl-EtHqL5JlDqyoNHCtKdJ8cndF2Pv3p",
+    "usage": {
+      "completion_tokens": 259,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 0,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 9247,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 8144,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 9506
+    }
+  },
+  "received_at": "2026-12-09T19:52:33+00:00",
+  "result": {
+    "findings": [
+      {
+        "location": "Article, paragraph beginning “When we learn to walk…”",
+        "severity": "major",
+        "source_quote": "Our wise heavenly Father desires to turn…",
+        "suggested_fix": "Onze wijze hemelse Vader wil stress omzetten …",
+        "translation_quote": "Onze wijze hemelse Vader wil … omzetten."
+      },
+      {
+        "location": "Article, heading “Stress into Stability”",
+        "severity": "minor",
+        "source_quote": "…Stress into Stability",
+        "suggested_fix": "…Stress in stabiliteit",
+        "translation_quote": "…Stress in standvastigheid"
+      },
+      {
+        "location": "Article, paragraph beginning “Martha was no stranger…”",
+        "severity": "minor",
+        "source_quote": "Add to that a touch of ill health",
+        "suggested_fix": "Voeg daar een vleugje ongesteldheid aan toe",
+        "translation_quote": "Voeg daar een beetje malaise ... aan toe"
+      },
+      {
+        "location": "Article, paragraph beginning “There is a Divine rhythm…”",
+        "severity": "minor",
+        "source_quote": "The greatest musical compositions consist of a crescendo and decrescendo.",
+        "suggested_fix": "De mooiste muziekstukken bestaan uit een crescendo en een diminuendo.",
+        "translation_quote": "De mooiste muziekstukken bestaan uit een crescendo en een decrescendo."
+      }
+    ],
+    "findings_complete": true,
+    "passed": false,
+    "score": 93
+  }
+}

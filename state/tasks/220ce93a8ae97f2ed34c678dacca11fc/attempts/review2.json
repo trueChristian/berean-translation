@@ -1,0 +1,32 @@
+{
+  "received_at": "2026-12-09T19:52:19+00:00",
+  "response": {
+    "content": "{\"findings\":[{\"location\":\"Final poem, all seven lines\",\"severity\":\"minor\",\"source_quote\":\"“Singing / Encouraging / Memories / Inspiration / New Zeal / Arrangements / Resting”\",\"suggested_fix\":\"Keep the SEMINAR acrostic, but format each initial together with its Italian expansion (for example, “S Canto” and “E Incoraggiamento”) so the lines read clearly as the poem’s entries.\",\"translation_quote\":\"“S canto / E incoraggiamento / Memorie / Ispirazione / Nuovo zelo / Arrangiamenti / Riposo”\"},{\"location\":\"Paragraph beginning “Cari giovani rinati”\",\"severity\":\"minor\",\"source_quote\":\"“Dear born again young people”\",\"suggested_fix\":\"Replace “Cari giovani rinati” with “Cari giovani nati di nuovo” to express “born again” idiomatically in Italian.\",\"translation_quote\":\"“Cari giovani rinati”\"}],\"findings_complete\":true,\"passed\":true,\"score\":98}",
+    "content_bytes": 887,
+    "content_evidence_truncated": false,
+    "content_sha256": "85819c0398dd7d892e1023cc7a5d480944393ebe6bb606038c678d899b561104",
+    "finish_reason": "stop",
+    "model": "gpt-6-luna",
+    "outcome": "structured_response",
+    "provider_failure": null,
+    "usage": {
+      "completion_tokens": 966,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 740,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 9424,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 8321,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 10390
+    }
+  },
+  "review_attempts": 2,
+  "stage": "review2",
+  "translation_attempts": 2
+}

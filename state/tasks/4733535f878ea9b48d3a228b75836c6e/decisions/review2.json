@@ -1,0 +1,21 @@
+{
+  "findings": [
+    {
+      "location": "Sebelum memasuki pelayanan, paragraf 1",
+      "severity": "major",
+      "source_quote": "“opportunities of a living ministry”",
+      "suggested_fix": "Ganti frasa tersebut dengan “kesempatan-kesempatan dalam pelayanan yang hidup” agar tidak menyatakan bahwa mereka berkesempatan dilayani oleh pelayanan itu.",
+      "translation_quote": "“kesempatan untuk dilayani oleh pelayanan yang hidup”"
+    },
+    {
+      "location": "Sebelum memasuki pelayanan, paragraf 2",
+      "severity": "major",
+      "source_quote": "“without respect to a commission from Jesus Christ”",
+      "suggested_fix": "Ganti “panggilan dari Yesus Kristus” dengan “mandat dari Yesus Kristus” atau ungkapan lain yang menyatakan penugasan atau wewenang, bukan sekadar panggilan.",
+      "translation_quote": "“tanpa memperhatikan panggilan dari Yesus Kristus”"
+    }
+  ],
+  "outcome": "quality_rejection",
+  "reason": null,
+  "stage": "review2"
+}

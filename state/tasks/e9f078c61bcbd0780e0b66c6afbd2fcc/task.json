@@ -5,7 +5,6 @@
   "autonomous_recovery": false,
   "base_html_sha256": null,
   "base_metadata_sha256": null,
-  "batch": "836bfe198e5b45018ef1d460a2bdfbad",
   "campaign": "auto-6b746399947b0029d1cb60e16e7f970748d57c54131a2f28a8fe95625b5c9979",
   "created_at": "2026-12-04T10:43:46+00:00",
   "events": [
@@ -68,18 +67,46 @@
         },
         "total_tokens": 27637
       }
+    },
+    {
+      "model": "gpt-6-luna",
+      "stage": "review2",
+      "usage": {
+        "completion_tokens": 1071,
+        "completion_tokens_details": {
+          "accepted_prediction_tokens": 0,
+          "audio_tokens": 0,
+          "reasoning_tokens": 0,
+          "rejected_prediction_tokens": 0
+        },
+        "prompt_tokens": 17909,
+        "prompt_tokens_details": {
+          "audio_tokens": 0,
+          "cache_write_tokens": 16806,
+          "cached_tokens": 1100
+        },
+        "total_tokens": 18980
+      }
     }
   ],
   "failure_kind": "structured_response",
   "findings": [
     {
-      "location": "“অজুহাত খুঁজে পেতে আগ্রহী” অংশের অনুচ্ছেদে, নির্জন ও প্রকাশ্য বিনয়ের উল্লেখ",
-      "severity": "major",
-      "source_quote": "“Little conscience made of secret humiliation and fasting ... little applying of public humiliation to our own hearts. Finding of our own pleasure, when the Lord calls for our humiliation.”",
-      "suggested_fix": "“নিজেদের একান্তে ... বিনয় প্রকাশ ও উপবাসের ব্যাপারে বিবেকের তাগিদ খুব কম থাকা ... আর প্রকাশ্যভাবে বিনয় প্রকাশের বিষয়টি নিজেদের হৃদয়ে প্রয়োগ করা খুব কম হওয়া। প্রভু যখন আমাদের বিনয়ী হতে ডাকেন, তখন নিজেদের আনন্দ খুঁজে বেড়ানো।”",
-      "translation_quote": "“নির্জনে অনুতাপ ও উপবাসের ব্যাপারে বিবেকের তাগিদ খুব কম থাকা ... আর প্রকাশ্য অনুতাপকে নিজেদের হৃদয়ে প্রয়োগ করা খুব কম হওয়া। প্রভু যখন আমাদের অনুতপ্ত হতে ডাকেন”"
+      "location": "আমাদের ত্রুটি স্বীকার—অনুচ্ছেদ ১",
+      "severity": "minor",
+      "source_quote": "“unfaithful in the pulpit”",
+      "suggested_fix": "“প্রচারমঞ্চে অবিশ্বস্ত হয়েছি”",
+      "translation_quote": "“মঞ্চে ... অবিশ্বস্ত হয়েছি”"
+    },
+    {
+      "location": "ভূমিকা—উদ্ধৃত অনুচ্ছেদ",
+      "severity": "minor",
+      "source_quote": "“Whether we are an ordained minister or not”",
+      "suggested_fix": "“আমরা অভিষিক্ত পরিচর্যাকারী হই বা না হই” → “আমরা নিযুক্ত পরিচর্যাকারী হই বা না হই”",
+      "translation_quote": "“আমরা অভিষিক্ত পরিচর্যাকারী হই বা না হই”"
     }
   ],
+  "finished_at": "2026-12-09T19:52:44+00:00",
   "id": "e9f078c61bcbd0780e0b66c6afbd2fcc",
   "issue_id": "7b66dc2b-492e-5b1f-8104-be30583e6f80",
   "language": "ben",
@@ -168,7 +195,7 @@
     }
   },
   "protected": false,
-  "quality_score": 92,
+  "quality_score": 97,
   "rejection_reason": "Audit the full candidate against the authoritative English and substantiate each finding",
   "review_attempts": 2,
   "review_model": "gpt-6-luna",
@@ -188,7 +215,7 @@
     "total_reserved_usd": 0.132132,
     "version": 1
   },
-  "status": "in_batch",
+  "status": "complete",
   "translation_attempts": 2,
   "translation_key": "5802d9d1eaf5cd7f5f6d378decef8569db0a51f75eb14a9490eee1909b511c7f",
   "translation_model_actual": "gpt-6-luna"

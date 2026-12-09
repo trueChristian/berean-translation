@@ -1,0 +1,38 @@
+{
+  "provenance": {
+    "model": "gpt-6-luna",
+    "request_id": "fdd5eddd-8c3d-49d3-8b39-ddf7f7f8c1e7",
+    "response_id": "chatcmpl-EtHpuhTU850RiNLWiYMIP2LzmBTCC",
+    "usage": {
+      "completion_tokens": 111,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 0,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 9259,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 8156,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 9370
+    }
+  },
+  "received_at": "2026-12-09T19:52:19+00:00",
+  "result": {
+    "findings": [
+      {
+        "location": "الفقرة عن التردد في حضور دراسة الكتاب المقدس",
+        "severity": "major",
+        "source_quote": "“I believe if I would have stayed I wouldn’t have gotten a troubled conscious.”",
+        "suggested_fix": "أعتقد أنه لو بقيت، لما ساورني ضمير مضطرب.",
+        "translation_quote": "«أعتقد أنني لو بقيت، لما ساورني ضمير مضطرب.»"
+      }
+    ],
+    "findings_complete": true,
+    "passed": false,
+    "score": 94
+  }
+}

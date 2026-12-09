@@ -1,0 +1,38 @@
+{
+  "provenance": {
+    "model": "gpt-6-luna",
+    "request_id": "dc8cda9a-2665-4cdf-849f-a63b67781128",
+    "response_id": "chatcmpl-EtHpZ1VXaREZSBPnTswHnaBa7MiIs",
+    "usage": {
+      "completion_tokens": 760,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 664,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 11312,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 10209,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 12072
+    }
+  },
+  "received_at": "2026-12-09T19:52:19+00:00",
+  "result": {
+    "findings": [
+      {
+        "location": "Paragraph beginning “Christians are much less spiritual…”",
+        "severity": "minor",
+        "source_quote": "“much less prevalent in prayers”",
+        "suggested_fix": "“veel minder kragtig in gebed”",
+        "translation_quote": "“veel minder volhardend in gebed”"
+      }
+    ],
+    "findings_complete": true,
+    "passed": true,
+    "score": 98
+  }
+}

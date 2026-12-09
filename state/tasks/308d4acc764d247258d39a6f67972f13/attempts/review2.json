@@ -1,0 +1,32 @@
+{
+  "received_at": "2026-12-09T19:52:21+00:00",
+  "response": {
+    "content": "{\"findings\":[{\"location\":\"Confidare nelle nostre capacità, paragrafo che inizia «Trascurare, nella predicazione…»\",\"severity\":\"major\",\"source_quote\":\"«and too much, too frequent, and unnecessary speaking by others of public business and transactions»\",\"suggested_fix\":\"«e parlare troppo, troppo spesso e senza necessità di affari e vicende pubbliche»\",\"translation_quote\":\"«e lasciare che altri parlino troppo, troppo spesso e senza necessità di affari e vicende pubbliche»\"}],\"findings_complete\":true,\"passed\":false,\"score\":94}",
+    "content_bytes": 541,
+    "content_evidence_truncated": false,
+    "content_sha256": "fdb492ac33b2f6b1114da315532b915c80ba8e44d600653691a45351efa7bcf7",
+    "finish_reason": "stop",
+    "model": "gpt-6-luna",
+    "outcome": "structured_response",
+    "provider_failure": null,
+    "usage": {
+      "completion_tokens": 1270,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 1117,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 16709,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 15606,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 17979
+    }
+  },
+  "review_attempts": 2,
+  "stage": "review2",
+  "translation_attempts": 2
+}

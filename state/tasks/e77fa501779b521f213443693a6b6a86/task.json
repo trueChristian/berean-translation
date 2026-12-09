@@ -5,7 +5,6 @@
   "autonomous_recovery": false,
   "base_html_sha256": null,
   "base_metadata_sha256": null,
-  "batch": "836bfe198e5b45018ef1d460a2bdfbad",
   "campaign": "auto-6b746399947b0029d1cb60e16e7f970748d57c54131a2f28a8fe95625b5c9979",
   "created_at": "2026-12-04T10:43:47+00:00",
   "events": [
@@ -68,25 +67,39 @@
         },
         "total_tokens": 7238
       }
+    },
+    {
+      "model": "gpt-6-luna",
+      "stage": "review2",
+      "usage": {
+        "completion_tokens": 594,
+        "completion_tokens_details": {
+          "accepted_prediction_tokens": 0,
+          "audio_tokens": 0,
+          "reasoning_tokens": 430,
+          "rejected_prediction_tokens": 0
+        },
+        "prompt_tokens": 5054,
+        "prompt_tokens_details": {
+          "audio_tokens": 0,
+          "cache_write_tokens": 3951,
+          "cached_tokens": 1100
+        },
+        "total_tokens": 5648
+      }
     }
   ],
   "failure_kind": "structured_response",
   "findings": [
     {
-      "location": "Luke 4:18, first blockquote",
-      "severity": "major",
-      "source_quote": "“The Spirit of the LORD is upon me, because He hath anointed me to preach the gospel to the poor; he hath sent me to heal the brokenhearted, to preach deliverance to the captives, and recovering of sight to the blind”",
-      "suggested_fix": "Lägg till efter ”förkunna glädjebud för de fattiga”: ”Han har sänt mig för att hela dem som har förkrossade hjärtan,”",
-      "translation_quote": "”Herrens Ande är över mig, ty han har smort mig till att förkunna glädjebud för de fattiga. Han har sänt mig att ropa ut frihet för de fångna och syn för de blinda”"
-    },
-    {
-      "location": "2 Timoteusbrevet 1:7",
-      "severity": "major",
-      "source_quote": "“For God hath not given us a spirit of fear”",
-      "suggested_fix": "Ändra ”modlöshetens ande” till ”rädslans ande”.",
-      "translation_quote": "”Ty Gud har inte gett oss modlöshetens ande”"
+      "location": "HTML, paragraph 3 (date) and paragraph 6 (date)",
+      "severity": "minor",
+      "source_quote": "“on February 18th, 1996” and “on August 31st, 2002”",
+      "suggested_fix": "Render the Swedish dates without English-style ordinal suffixes: “den 18 februari 1996” and “den 31 augusti 2002” (remove the corresponding <sup> elements).",
+      "translation_quote": "“den 18<sup>e</sup> februari 1996” and “den 31<sup>a</sup> augusti 2002”"
     }
   ],
+  "finished_at": "2026-12-09T19:52:43+00:00",
   "id": "e77fa501779b521f213443693a6b6a86",
   "issue_id": "7e269c60-16a4-417b-8702-44b7166801f8",
   "language": "swe",
@@ -175,7 +188,7 @@
     }
   },
   "protected": false,
-  "quality_score": 92,
+  "quality_score": 98,
   "rejection_reason": "Audit the full candidate against the authoritative English and substantiate each finding",
   "review_attempts": 2,
   "review_model": "gpt-6-luna",
@@ -195,7 +208,7 @@
     "total_reserved_usd": 0.087644,
     "version": 1
   },
-  "status": "in_batch",
+  "status": "complete",
   "translation_attempts": 2,
   "translation_key": "8dc9c0ba474725751f445a04ee9db01791064bc15521a3add0ff55cfff9ef703",
   "translation_model_actual": "gpt-6-luna"

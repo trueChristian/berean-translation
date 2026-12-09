@@ -1,0 +1,38 @@
+{
+  "provenance": {
+    "model": "gpt-6-luna",
+    "request_id": "bc9e13ea-ed53-4536-9a8a-56288bed8ca1",
+    "response_id": "chatcmpl-EtHpq9yB5Wn1PIloCd5vmn5F9sTAQ",
+    "usage": {
+      "completion_tokens": 500,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 420,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 5328,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 4225,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 5828
+    }
+  },
+  "received_at": "2026-12-09T19:52:45+00:00",
+  "result": {
+    "findings": [
+      {
+        "location": "HTML, paragraph 5",
+        "severity": "minor",
+        "source_quote": "Restitutions were made.",
+        "suggested_fix": "Έγιναν επανορθώσεις.",
+        "translation_quote": "Έγιναν αποκαταστάσεις."
+      }
+    ],
+    "findings_complete": true,
+    "passed": true,
+    "score": 98
+  }
+}

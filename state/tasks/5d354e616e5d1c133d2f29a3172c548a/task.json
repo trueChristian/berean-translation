@@ -5,7 +5,6 @@
   "autonomous_recovery": false,
   "base_html_sha256": null,
   "base_metadata_sha256": null,
-  "batch": "836bfe198e5b45018ef1d460a2bdfbad",
   "campaign": "auto-6b746399947b0029d1cb60e16e7f970748d57c54131a2f28a8fe95625b5c9979",
   "created_at": "2026-12-04T10:43:48+00:00",
   "events": [
@@ -68,18 +67,39 @@
         },
         "total_tokens": 14021
       }
+    },
+    {
+      "model": "gpt-6-luna",
+      "stage": "review2",
+      "usage": {
+        "completion_tokens": 868,
+        "completion_tokens_details": {
+          "accepted_prediction_tokens": 0,
+          "audio_tokens": 0,
+          "reasoning_tokens": 769,
+          "rejected_prediction_tokens": 0
+        },
+        "prompt_tokens": 9459,
+        "prompt_tokens_details": {
+          "audio_tokens": 0,
+          "cache_write_tokens": 8356,
+          "cached_tokens": 1100
+        },
+        "total_tokens": 10327
+      }
     }
   ],
   "failure_kind": "structured_response",
   "findings": [
     {
-      "location": "Paragraph 3",
-      "severity": "major",
-      "source_quote": "I wanted His relationship above all else.",
-      "suggested_fix": "Ek het vir Hom gesê dat ek my verhouding met Hom bo alles wou stel.",
-      "translation_quote": "Ek ... vir Hom gesê dat ek sy verhouding bo alles wou stel."
+      "location": "Paragraph beginning “Ek het onmiddellik wakker geword”; clock time",
+      "severity": "minor",
+      "source_quote": "“it was 5:00 A.M.”",
+      "suggested_fix": "“dit was 5:00 vm.”",
+      "translation_quote": "“dit was 5:00.”"
     }
   ],
+  "finished_at": "2026-12-09T19:52:28+00:00",
   "id": "5d354e616e5d1c133d2f29a3172c548a",
   "issue_id": "7e2fda69-4f9b-450f-815c-39c3200bb634",
   "language": "afr",
@@ -168,7 +188,7 @@
     }
   },
   "protected": false,
-  "quality_score": 94,
+  "quality_score": 98,
   "rejection_reason": "Audit the full candidate against the authoritative English and substantiate each finding",
   "review_attempts": 2,
   "review_model": "gpt-6-luna",
@@ -188,7 +208,7 @@
     "total_reserved_usd": 0.09035,
     "version": 1
   },
-  "status": "in_batch",
+  "status": "complete",
   "translation_attempts": 2,
   "translation_key": "2ae670f66afcd0436fa36de51551893de166cc0cf3f43e228a2f830984c2a9a6",
   "translation_model_actual": "gpt-6-luna"

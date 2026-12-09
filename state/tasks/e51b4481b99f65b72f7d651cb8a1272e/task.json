@@ -5,7 +5,6 @@
   "autonomous_recovery": false,
   "base_html_sha256": null,
   "base_metadata_sha256": null,
-  "batch": "836bfe198e5b45018ef1d460a2bdfbad",
   "campaign": "auto-6b746399947b0029d1cb60e16e7f970748d57c54131a2f28a8fe95625b5c9979",
   "created_at": "2026-12-04T10:43:46+00:00",
   "events": [
@@ -68,18 +67,39 @@
         },
         "total_tokens": 4328
       }
+    },
+    {
+      "model": "gpt-6-luna",
+      "stage": "review2",
+      "usage": {
+        "completion_tokens": 659,
+        "completion_tokens_details": {
+          "accepted_prediction_tokens": 0,
+          "audio_tokens": 0,
+          "reasoning_tokens": 552,
+          "rejected_prediction_tokens": 0
+        },
+        "prompt_tokens": 3389,
+        "prompt_tokens_details": {
+          "audio_tokens": 0,
+          "cache_write_tokens": 2286,
+          "cached_tokens": 1100
+        },
+        "total_tokens": 4048
+      }
     }
   ],
   "failure_kind": "structured_response",
   "findings": [
     {
-      "location": "Párrafo 1",
-      "severity": "major",
+      "location": "Primer párrafo",
+      "severity": "minor",
       "source_quote": "This is a time of great reason to war against the enemies of our soul",
-      "suggested_fix": "Este es un tiempo de gran necesidad de luchar contra los enemigos de nuestra alma",
-      "translation_quote": "Este es un tiempo de gran razón para luchar contra los enemigos de nuestra alma"
+      "suggested_fix": "Este es un tiempo de gran motivo para luchar contra los enemigos de nuestra alma",
+      "translation_quote": "Este es un tiempo de gran necesidad de luchar contra los enemigos de nuestra alma"
     }
   ],
+  "finished_at": "2026-12-09T19:52:43+00:00",
   "id": "e51b4481b99f65b72f7d651cb8a1272e",
   "issue_id": "7b66dc2b-492e-5b1f-8104-be30583e6f80",
   "language": "spa",
@@ -168,7 +188,7 @@
     }
   },
   "protected": false,
-  "quality_score": 92,
+  "quality_score": 98,
   "rejection_reason": "Audit the full candidate against the authoritative English and substantiate each finding",
   "review_attempts": 2,
   "review_model": "gpt-6-luna",
@@ -188,7 +208,7 @@
     "total_reserved_usd": 0.086879,
     "version": 1
   },
-  "status": "in_batch",
+  "status": "complete",
   "translation_attempts": 2,
   "translation_key": "000a7f89e08eaa6db15ed6aebf573b02bf07e8dcf6b87de85ef253387688c5cd",
   "translation_model_actual": "gpt-6-luna"

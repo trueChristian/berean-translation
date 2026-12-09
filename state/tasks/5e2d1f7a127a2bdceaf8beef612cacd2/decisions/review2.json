@@ -1,0 +1,14 @@
+{
+  "findings": [
+    {
+      "location": "Paragraph 4",
+      "severity": "major",
+      "source_quote": "They had two houses rented side by side where they and the workers lived",
+      "suggested_fix": "De leide to hus ved siden av hverandre, der de og arbeiderne bodde",
+      "translation_quote": "De leide ut to hus som lå side om side, og der bodde de og arbeiderne"
+    }
+  ],
+  "outcome": "quality_rejection",
+  "reason": null,
+  "stage": "review2"
+}

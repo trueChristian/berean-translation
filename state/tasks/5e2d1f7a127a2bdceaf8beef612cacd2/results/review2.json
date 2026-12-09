@@ -1,0 +1,38 @@
+{
+  "provenance": {
+    "model": "gpt-6-luna",
+    "request_id": "db4b2528-1196-4aa1-8cf6-a650df262637",
+    "response_id": "chatcmpl-EtHq00jfUtwsI9nDPg0LMetrxsDDj",
+    "usage": {
+      "completion_tokens": 953,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 836,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 9224,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 8121,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 10177
+    }
+  },
+  "received_at": "2026-12-09T19:52:28+00:00",
+  "result": {
+    "findings": [
+      {
+        "location": "Paragraph 4",
+        "severity": "major",
+        "source_quote": "They had two houses rented side by side where they and the workers lived",
+        "suggested_fix": "De leide to hus ved siden av hverandre, der de og arbeiderne bodde",
+        "translation_quote": "De leide ut to hus som lå side om side, og der bodde de og arbeiderne"
+      }
+    ],
+    "findings_complete": true,
+    "passed": false,
+    "score": 93
+  }
+}

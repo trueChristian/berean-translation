@@ -1,0 +1,38 @@
+{
+  "provenance": {
+    "model": "gpt-6-luna",
+    "request_id": "0af0e7f0-345f-408b-9c00-7604345aecfa",
+    "response_id": "chatcmpl-EtHq9qqLebu8U0fBEEYvkSocek8r0",
+    "usage": {
+      "completion_tokens": 497,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 413,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 2135,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 1032,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 2632
+    }
+  },
+  "received_at": "2026-12-09T19:52:40+00:00",
+  "result": {
+    "findings": [
+      {
+        "location": "Block quotation, Proverbs 1:28",
+        "severity": "minor",
+        "source_quote": "“they shall seek me early”",
+        "suggested_fix": "“watanitafuta mapema”",
+        "translation_quote": "“watanitafta mapema”"
+      }
+    ],
+    "findings_complete": true,
+    "passed": true,
+    "score": 98
+  }
+}

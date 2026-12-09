@@ -1,0 +1,32 @@
+{
+  "received_at": "2026-12-09T19:52:24+00:00",
+  "response": {
+    "content": "{\"findings\":[{\"location\":\"Sebelum memasuki pelayanan, paragraf 1\",\"severity\":\"major\",\"source_quote\":\"“opportunities of a living ministry”\",\"suggested_fix\":\"Ganti frasa tersebut dengan “kesempatan-kesempatan dalam pelayanan yang hidup” agar tidak menyatakan bahwa mereka berkesempatan dilayani oleh pelayanan itu.\",\"translation_quote\":\"“kesempatan untuk dilayani oleh pelayanan yang hidup”\"},{\"location\":\"Sebelum memasuki pelayanan, paragraf 2\",\"severity\":\"major\",\"source_quote\":\"“without respect to a commission from Jesus Christ”\",\"suggested_fix\":\"Ganti “panggilan dari Yesus Kristus” dengan “mandat dari Yesus Kristus” atau ungkapan lain yang menyatakan penugasan atau wewenang, bukan sekadar panggilan.\",\"translation_quote\":\"“tanpa memperhatikan panggilan dari Yesus Kristus”\"}],\"findings_complete\":true,\"passed\":false,\"score\":93}",
+    "content_bytes": 861,
+    "content_evidence_truncated": false,
+    "content_sha256": "80b12dfe1cf073752a81547337306590173948eb72344a4b07629c0d048ced5f",
+    "finish_reason": "stop",
+    "model": "gpt-6-luna",
+    "outcome": "structured_response",
+    "provider_failure": null,
+    "usage": {
+      "completion_tokens": 938,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 719,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 16441,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 15338,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 17379
+    }
+  },
+  "review_attempts": 2,
+  "stage": "review2",
+  "translation_attempts": 2
+}

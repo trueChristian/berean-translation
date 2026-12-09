@@ -5,7 +5,6 @@
   "autonomous_recovery": false,
   "base_html_sha256": null,
   "base_metadata_sha256": null,
-  "batch": "836bfe198e5b45018ef1d460a2bdfbad",
   "campaign": "auto-6b746399947b0029d1cb60e16e7f970748d57c54131a2f28a8fe95625b5c9979",
   "created_at": "2026-12-04T10:43:48+00:00",
   "events": [
@@ -68,60 +67,46 @@
         },
         "total_tokens": 14562
       }
+    },
+    {
+      "model": "gpt-6-luna",
+      "stage": "review2",
+      "usage": {
+        "completion_tokens": 966,
+        "completion_tokens_details": {
+          "accepted_prediction_tokens": 0,
+          "audio_tokens": 0,
+          "reasoning_tokens": 740,
+          "rejected_prediction_tokens": 0
+        },
+        "prompt_tokens": 9424,
+        "prompt_tokens_details": {
+          "audio_tokens": 0,
+          "cache_write_tokens": 8321,
+          "cached_tokens": 1100
+        },
+        "total_tokens": 10390
+      }
     }
   ],
   "failure_kind": "structured_response",
   "findings": [
     {
-      "location": "HTML, citazione Proverbi 19:18",
-      "severity": "major",
-      "source_quote": "“Chasten thy son (daughter) while there is hope, and let not thy soul spare for his (her) crying.”",
-      "suggested_fix": "«Correggi tuo figlio (tua figlia) finché c'è speranza, e non trattenerti per il suo (la sua) pianto».",
-      "translation_quote": "«Correggi tuo figlio (tua figlia) finché c'è speranza, e non risparmiare la tua anima per il suo (la sua) pianto»."
-    },
-    {
-      "location": "HTML, citazione Proverbi 31:30",
-      "severity": "major",
-      "source_quote": "“Favor is deceitful”",
-      "suggested_fix": "«Il fascino è ingannevole»",
-      "translation_quote": "«La grazia è ingannevole»"
-    },
-    {
-      "location": "HTML, citazione 2 Cronache 30:8",
-      "severity": "major",
-      "source_quote": "“yield yourselves unto the LORD”",
-      "suggested_fix": "«sottomettetevi al Signore»",
-      "translation_quote": "«arrendetevi al Signore»"
-    },
-    {
-      "location": "HTML, citazione Proverbi 22:15",
-      "severity": "major",
-      "source_quote": "“the rod of correction shall drive it far from him (her)”",
-      "suggested_fix": "«la verga della correzione la allontanerà da lui (lei)»",
-      "translation_quote": "«la verga della correzione l'allontanerà da lei»"
-    },
-    {
-      "location": "HTML, paragrafo su Jody e lo studio biblico",
-      "severity": "major",
-      "source_quote": "“I believe if I would have stayed I wouldn’t have gotten a troubled conscious.”",
-      "suggested_fix": "«Credo che, se fossi rimasta, non avrei avuto la coscienza turbata»",
-      "translation_quote": "«Credo che, se fossi rimasta, non avrei avuto la coscienza turbata»"
-    },
-    {
-      "location": "HTML, preghiera dopo Proverbi 31:10",
+      "location": "Final poem, all seven lines",
       "severity": "minor",
-      "source_quote": "“Oh, God may you find me.”",
-      "suggested_fix": "«Oh, Dio, fa’ che tu mi trovi»",
-      "translation_quote": "«Oh, Dio, fa' che tu mi trovi»"
+      "source_quote": "“Singing / Encouraging / Memories / Inspiration / New Zeal / Arrangements / Resting”",
+      "suggested_fix": "Keep the SEMINAR acrostic, but format each initial together with its Italian expansion (for example, “S Canto” and “E Incoraggiamento”) so the lines read clearly as the poem’s entries.",
+      "translation_quote": "“S canto / E incoraggiamento / Memorie / Ispirazione / Nuovo zelo / Arrangiamenti / Riposo”"
     },
     {
-      "location": "HTML, poesia/acrostico SEMINAR",
-      "severity": "major",
-      "source_quote": "“Singing / Encouraging / Memories / Inspiration / New Zeal / Arrangements / Resting”",
-      "suggested_fix": "Preservare l'acrostico SEMINAR con sette voci italiane che inizino rispettivamente con S, E, M, I, N, A e R; per esempio: «S cantare / E incoraggiare / M ricordi / I ispirazione / N nuovo zelo / A accordi / R riposo».",
-      "translation_quote": "«S cantare / E incoraggiamento / M emorie / I spirazione / N uovo zelo / A ccordi / R iposo»"
+      "location": "Paragraph beginning “Cari giovani rinati”",
+      "severity": "minor",
+      "source_quote": "“Dear born again young people”",
+      "suggested_fix": "Replace “Cari giovani rinati” with “Cari giovani nati di nuovo” to express “born again” idiomatically in Italian.",
+      "translation_quote": "“Cari giovani rinati”"
     }
   ],
+  "finished_at": "2026-12-09T19:52:19+00:00",
   "id": "220ce93a8ae97f2ed34c678dacca11fc",
   "issue_id": "7e3000e6-c929-4986-9686-cde275f7c685",
   "language": "ita",
@@ -210,7 +195,7 @@
     }
   },
   "protected": false,
-  "quality_score": 91,
+  "quality_score": 98,
   "rejection_reason": "Audit the full candidate against the authoritative English and substantiate each finding",
   "review_attempts": 2,
   "review_model": "gpt-6-luna",
@@ -230,7 +215,7 @@
     "total_reserved_usd": 0.090095,
     "version": 1
   },
-  "status": "in_batch",
+  "status": "complete",
   "translation_attempts": 2,
   "translation_key": "d895a2c641b0de32b34f7fd41b4ebbf94fdc0f49862561b1daf9ded78bfb9478",
   "translation_model_actual": "gpt-6-luna"

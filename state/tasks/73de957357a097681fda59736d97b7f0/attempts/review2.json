@@ -1,0 +1,32 @@
+{
+  "received_at": "2026-12-09T19:52:30+00:00",
+  "response": {
+    "content": "{\"findings\":[{\"location\":\"अंतिम अनुच्छेद, नीतिवचन 25:25 का उद्धरण\",\"severity\":\"minor\",\"source_quote\":\"“As cold waters to a thirsty soul, so is good news from a far country.”\",\"suggested_fix\":\"“जैसे प्यासे प्राण के लिए ठंडा पानी, वैसे ही दूर देश से आया शुभ समाचार है।”\",\"translation_quote\":\"“जैसे प्यासे प्राण के लिए ठंडा पानी, वैसे ही दूर देश से आया शुभ समाचार है।”\"}],\"findings_complete\":true,\"passed\":true,\"score\":98}",
+    "content_bytes": 715,
+    "content_evidence_truncated": false,
+    "content_sha256": "2ed5cb669876535469f7ceb939a2725bc59afc7e4cdd8a4bfdc4b9592780d884",
+    "finish_reason": "stop",
+    "model": "gpt-6-luna",
+    "outcome": "structured_response",
+    "provider_failure": null,
+    "usage": {
+      "completion_tokens": 135,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 0,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 3681,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 2578,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 3816
+    }
+  },
+  "review_attempts": 2,
+  "stage": "review2",
+  "translation_attempts": 2
+}

@@ -1,0 +1,38 @@
+{
+  "provenance": {
+    "model": "gpt-6-luna",
+    "request_id": "295713ec-b4a7-45a9-9a7a-af1e016bf2d0",
+    "response_id": "chatcmpl-EtHqZZ3oXGQwKuIGoMNiwEjetyB1E",
+    "usage": {
+      "completion_tokens": 715,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 594,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 4096,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 2993,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 4811
+    }
+  },
+  "received_at": "2026-12-09T19:52:34+00:00",
+  "result": {
+    "findings": [
+      {
+        "location": "HTML, paragraph 7; quotation with reference Лк. 19:19",
+        "severity": "major",
+        "source_quote": "“The Son of man came to seek that which was lost”",
+        "suggested_fix": "«Сын Человеческий пришёл взыскать потерянное»",
+        "translation_quote": "«Сын Человеческий пришёл взыскать и спасти потерянное»"
+      }
+    ],
+    "findings_complete": true,
+    "passed": false,
+    "score": 94
+  }
+}

@@ -1,0 +1,45 @@
+{
+  "provenance": {
+    "model": "gpt-6-luna",
+    "request_id": "b681bea7-1c6c-47ed-9e8e-0da031ffdf93",
+    "response_id": "chatcmpl-EtHqTgUjEIfbxh5zRo8DEhophUzP7",
+    "usage": {
+      "completion_tokens": 818,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 633,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 10447,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 9344,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 11265
+    }
+  },
+  "received_at": "2026-12-09T19:52:28+00:00",
+  "result": {
+    "findings": [
+      {
+        "location": "الفقرة التي تبدأ «أيها المسيحيون»، اقتباس كورنثوس الأولى 7:29-31",
+        "severity": "major",
+        "source_quote": "“and they that use this world, as not abusing it”",
+        "suggested_fix": "استبدل «والمستعملون هذا العالم كأنهم لا يستعملونه» بـ «والذين يستعملون هذا العالم كأنهم لا يسيئون استعماله».",
+        "translation_quote": "«والمستعملون هذا العالم كأنهم لا يستعملونه»"
+      },
+      {
+        "location": "العنوان",
+        "severity": "minor",
+        "source_quote": "Family Duty",
+        "suggested_fix": "«واجب تجاه الأسرة»",
+        "translation_quote": "واجب الأسرة"
+      }
+    ],
+    "findings_complete": true,
+    "passed": false,
+    "score": 93
+  }
+}

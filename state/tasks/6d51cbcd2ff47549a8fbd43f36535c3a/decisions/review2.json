@@ -1,0 +1,42 @@
+{
+  "findings": [
+    {
+      "location": "After entering the ministry, paragraph beginning “Not pointing out particular deliverances…”",
+      "severity": "major",
+      "source_quote": "“Not pointing out particular deliverances and punishments; not learning from them”",
+      "suggested_fix": "“Kutoonyesha kwa uwazi matendo maalumu ya Mungu ya kuokoa na adhabu; kutojifunza kutokana nayo”",
+      "translation_quote": "“Kutoonyesha wokovu na adhabu mahususi; kutojifunza kutokana navyo”"
+    },
+    {
+      "location": "After entering the ministry, paragraph beginning “Not laying to heart the sad and heavy sufferings…”",
+      "severity": "major",
+      "source_quote": "“Refined hypocrisy; desiring to appear what, indeed, we are not.”",
+      "suggested_fix": "“Unafiki wa hila; kutamani kuonekana kuwa vile tusivyo.”",
+      "translation_quote": "“Unafiki wa hila; kutamani kuonekana kuwa jinsi tulivyo, kumbe sivyo.”"
+    },
+    {
+      "location": "Loving pleasure more than God, first paragraph",
+      "severity": "major",
+      "source_quote": "“Slighting Christian admonition from any of our flocks or others, as being below us”",
+      "suggested_fix": "“Kupuuza maonyo ya Kikristo kutoka kwa yeyote katika makundi yetu au kutoka kwa wengine, kana kwamba sisi ni bora kuliko wao”",
+      "translation_quote": "“Kupuuza maonyo ya Kikristo kutoka kwa yeyote wa makundi yetu au wengine, kana kwamba hayastahili sisi”"
+    },
+    {
+      "location": "Preaching self instead of Christ, second paragraph",
+      "severity": "major",
+      "source_quote": "“they were affected by our eloquence, touched by our appeals”",
+      "suggested_fix": "“waliguswa na ufasaha wetu, wakaguswa na maombi yetu ya kuwashawishi”",
+      "translation_quote": "“waliguswa na ufasaha wetu, waliathiriwa na maombi yetu”"
+    },
+    {
+      "location": "Preaching self instead of Christ, second paragraph",
+      "severity": "major",
+      "source_quote": "“by avoiding the offense of the cross and the foolishness of preaching”",
+      "suggested_fix": "“kwa kuepuka kashfa ya msalaba na upumbavu wa kuhubiri”",
+      "translation_quote": "“kwa kuepuka kosa la msalaba na upumbavu wa kuhubiri”"
+    }
+  ],
+  "outcome": "quality_rejection",
+  "reason": null,
+  "stage": "review2"
+}

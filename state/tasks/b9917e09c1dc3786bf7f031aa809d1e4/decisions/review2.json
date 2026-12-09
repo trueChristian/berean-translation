@@ -1,0 +1,21 @@
+{
+  "findings": [
+    {
+      "location": "Paragraph beginning “Katika siku za mwisho za mtume Yohana”",
+      "severity": "minor",
+      "source_quote": "“Christ sent a message to the church at Laodicea, through him.”",
+      "suggested_fix": "Restore the detail that the message came through John, for example: “Kristo alimtumia kupitia Yohana ujumbe kanisa la Laodikia.”",
+      "translation_quote": "“Kristo alimtumia ujumbe kwa kanisa la Laodikia.”"
+    },
+    {
+      "location": "Scripture references throughout",
+      "severity": "minor",
+      "source_quote": "“I Sam. 3:1”; “II Cor. 3:3”; “Rom. 4:17b”; “Rev. 3:20”; “Eph. 3:20”",
+      "suggested_fix": "Use conventional Kiswahili book names and numbering in the references, such as “1 Samweli 3:1,” “2 Wakorintho 3:3,” “Warumi 4:17b,” “Ufunuo 3:20,” and “Waefeso 3:20,” preserving all chapter and verse numbers and suffixes.",
+      "translation_quote": "“I Sam. 3:1”; “II Kor. 3:3”; “Rum. 4:17b”; “Ufu. 3:20”; “Efe. 3:20”"
+    }
+  ],
+  "outcome": "quality_pass",
+  "reason": null,
+  "stage": "review2"
+}

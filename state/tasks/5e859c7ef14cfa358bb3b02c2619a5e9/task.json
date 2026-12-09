@@ -5,7 +5,6 @@
   "autonomous_recovery": false,
   "base_html_sha256": null,
   "base_metadata_sha256": null,
-  "batch": "836bfe198e5b45018ef1d460a2bdfbad",
   "campaign": "auto-6b746399947b0029d1cb60e16e7f970748d57c54131a2f28a8fe95625b5c9979",
   "created_at": "2026-12-04T10:43:48+00:00",
   "events": [
@@ -68,25 +67,54 @@
         },
         "total_tokens": 15865
       }
-    }
-  ],
-  "failure_kind": "structured_response",
-  "findings": [
-    {
-      "location": "HTML, paragraph beginning “They have been urged to repent”",
-      "severity": "major",
-      "source_quote": "“to repent, before they have really understood the nature and desert of sin”",
-      "suggested_fix": "Vervang “de aard en de verdienste van de zonde” door “de aard en de strafwaardigheid van de zonde”.",
-      "translation_quote": "“berouw te hebben voordat ze de aard en de verdienste van de zonde werkelijk begrepen”"
     },
     {
-      "location": "HTML, paragraph beginning “Christians are much less spiritual”",
-      "severity": "minor",
-      "source_quote": "“much less prevalent in prayers”",
-      "suggested_fix": "Vervang “veel minder volhardend in gebed” door “veel minder krachtig in het gebed”.",
-      "translation_quote": "“veel minder volhardend in gebed”"
+      "model": "gpt-6-luna",
+      "stage": "review2",
+      "usage": {
+        "completion_tokens": 1048,
+        "completion_tokens_details": {
+          "accepted_prediction_tokens": 0,
+          "audio_tokens": 0,
+          "reasoning_tokens": 717,
+          "rejected_prediction_tokens": 0
+        },
+        "prompt_tokens": 10785,
+        "prompt_tokens_details": {
+          "audio_tokens": 0,
+          "cache_write_tokens": 9682,
+          "cached_tokens": 1100
+        },
+        "total_tokens": 11833
+      }
     }
   ],
+  "failure": "Final review failed; a recovery continuation must pass admission",
+  "failure_kind": "quality_rejection",
+  "findings": [
+    {
+      "location": "Paragraph beginning “Christians are much less spiritual in revivals”",
+      "severity": "major",
+      "source_quote": "“much less prevalent in prayers”",
+      "suggested_fix": "Vervang “gebeden hebben veel minder uitwerking” door “veel minder volhardend zijn in gebed” (of een gelijkwaardige formulering die minder gebed uitdrukt, niet minder effect van gebed).",
+      "translation_quote": "“gebeden hebben veel minder uitwerking”"
+    },
+    {
+      "location": "Paragraph beginning “There is much less probing of the heart”",
+      "severity": "minor",
+      "source_quote": "“the graces exhibited by converts”",
+      "suggested_fix": "Gebruik hier “genade” of “christelijke deugden” in plaats van “genadegaven”, zodat het gaat om de geestelijke kwaliteiten van bekeerlingen en niet om geestelijke gaven.",
+      "translation_quote": "“alle genadegaven die bekeerlingen bij recente opwekkingen tonen”"
+    },
+    {
+      "location": "Paragraph beginning “If I am not entirely mistaken”",
+      "severity": "major",
+      "source_quote": "“legal, self-righteous, blustering, carnal, mechanical, unbelieving”",
+      "suggested_fix": "Vervang “zelfgenoegzaam” door “eigengerechtigd” om “self-righteous” weer te geven.",
+      "translation_quote": "“wettisch, zelfgenoegzaam, opschepperig, vleselijk, mechanisch en ongelovig”"
+    }
+  ],
+  "finished_at": "2026-12-09T19:52:28+00:00",
   "id": "5e859c7ef14cfa358bb3b02c2619a5e9",
   "issue_id": "7e2fda69-4f9b-450f-815c-39c3200bb634",
   "language": "nld",
@@ -175,7 +203,7 @@
     }
   },
   "protected": false,
-  "quality_score": 93,
+  "quality_score": 92,
   "rejection_reason": "Audit the full candidate against the authoritative English and substantiate each finding",
   "review_attempts": 2,
   "review_model": "gpt-6-luna",
@@ -195,7 +223,7 @@
     "total_reserved_usd": 0.091905,
     "version": 1
   },
-  "status": "in_batch",
+  "status": "not_ready",
   "translation_attempts": 2,
   "translation_key": "7df891d368d0227b4ea002cc386eb9e213b28e4da490ba27e68260d5398b2b9e",
   "translation_model_actual": "gpt-6-luna"

@@ -1,0 +1,14 @@
+{
+  "findings": [
+    {
+      "location": "Paragraph beginning “Ek het onmiddellik wakker geword”; clock time",
+      "severity": "minor",
+      "source_quote": "“it was 5:00 A.M.”",
+      "suggested_fix": "“dit was 5:00 vm.”",
+      "translation_quote": "“dit was 5:00.”"
+    }
+  ],
+  "outcome": "quality_pass",
+  "reason": null,
+  "stage": "review2"
+}

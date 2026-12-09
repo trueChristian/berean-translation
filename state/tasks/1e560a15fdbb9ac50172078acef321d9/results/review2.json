@@ -1,0 +1,38 @@
+{
+  "provenance": {
+    "model": "gpt-6-luna",
+    "request_id": "0da469d2-d65c-427e-99cc-ca0c34fa73a3",
+    "response_id": "chatcmpl-EtHqDs2jXvnyb67yiaix4g34htkln",
+    "usage": {
+      "completion_tokens": 620,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 507,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 11836,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 10733,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 12456
+    }
+  },
+  "received_at": "2026-12-09T19:52:18+00:00",
+  "result": {
+    "findings": [
+      {
+        "location": "«Gled dere», avsnittet om kampen og Melkisedek",
+        "severity": "major",
+        "source_quote": "Coming back from the battle Melchizedek said to him",
+        "suggested_fix": "Da Abraham kom tilbake fra slaget, sa Melkisedek til ham:",
+        "translation_quote": "Da Melkisedek kom tilbake fra slaget, sa han til Abraham:"
+      }
+    ],
+    "findings_complete": true,
+    "passed": false,
+    "score": 94
+  }
+}

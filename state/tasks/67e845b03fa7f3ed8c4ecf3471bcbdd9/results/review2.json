@@ -1,0 +1,38 @@
+{
+  "provenance": {
+    "model": "gpt-6-luna",
+    "request_id": "0627cf07-8390-49ab-9a7b-b4a7bcfd4022",
+    "response_id": "chatcmpl-EtHqVlt8iaQVBZnCFXKh2h8ReuZij",
+    "usage": {
+      "completion_tokens": 847,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 744,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 2283,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 1180,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 3130
+    }
+  },
+  "received_at": "2026-12-09T19:52:29+00:00",
+  "result": {
+    "findings": [
+      {
+        "location": "Paragraph 2, line 5",
+        "severity": "minor",
+        "source_quote": "They feast on the fruits of the Spirit’s giving",
+        "suggested_fix": "הם סועדים על פירות שמעניקה רוח הקודש",
+        "translation_quote": "הם סועדים על פירות שהרוח מעניקה"
+      }
+    ],
+    "findings_complete": true,
+    "passed": true,
+    "score": 98
+  }
+}

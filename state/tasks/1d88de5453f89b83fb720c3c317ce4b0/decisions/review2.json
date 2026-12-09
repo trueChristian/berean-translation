@@ -1,0 +1,14 @@
+{
+  "findings": [
+    {
+      "location": "HTML, paragraph beginning “In preparazione a quel giorno” (Eb. 12:26-29)",
+      "severity": "minor",
+      "source_quote": "“Wherefore we receiving a kingdom which cannot be moved, let us have grace, whereby we may serve God acceptably…”",
+      "suggested_fix": "Sostituire «abbiamo la grazia di servire Dio» con «accogliamo la grazia per poter servire Dio» per conservare l’esortazione di “let us have grace”.",
+      "translation_quote": "«Perciò, poiché riceviamo un regno che non può essere scosso, abbiamo la grazia di servire Dio in modo a lui gradito…»"
+    }
+  ],
+  "outcome": "quality_pass",
+  "reason": null,
+  "stage": "review2"
+}

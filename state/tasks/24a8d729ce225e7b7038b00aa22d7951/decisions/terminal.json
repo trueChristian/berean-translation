@@ -1,0 +1,21 @@
+{
+  "findings": [
+    {
+      "location": "타라쿠스의 심문, 인두 고문에 관한 대답",
+      "severity": "major",
+      "source_quote": "“I shall still not depart from my God, who strengthens me, to endure all the weapons of your torturing.”",
+      "suggested_fix": "“저를 강하게 하시는 하나님을 떠나지 않고, 당신의 모든 고문 도구를 견뎌 내겠습니다.”",
+      "translation_quote": "“저를 강하게 하시는 하나님을 떠나 당신의 모든 고문 도구를 견디지 않겠다고 하지는 않을 것입니다.”"
+    },
+    {
+      "location": "프로부스의 눈 고문 장면",
+      "severity": "major",
+      "source_quote": "“Thou who hast been tormented on thy whole body excepting the eyes”",
+      "suggested_fix": "“눈만 제외하고 온몸을 고문당한 네가 감히 내게 그런 말을 하느냐?”",
+      "translation_quote": "“눈을 빼고 온몸을 고문당한 네가 감히 내게 그런 말을 하느냐?”"
+    }
+  ],
+  "outcome": "not_ready",
+  "reason": "Final review failed; a recovery continuation must pass admission",
+  "stage": "terminal"
+}

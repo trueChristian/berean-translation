@@ -1,0 +1,32 @@
+{
+  "received_at": "2026-12-09T19:52:20+00:00",
+  "response": {
+    "content": "{\"findings\":[{\"location\":\"Paragraph 3\",\"severity\":\"minor\",\"source_quote\":\"“a strange sense of anticipation or eagerness”\",\"suggested_fix\":\"„ein seltsames Gefühl der Erwartung oder Vorfreude“\",\"translation_quote\":\"„ein seltsames Gefühl der Erwartung oder sogar Ungeduld“\"},{\"location\":\"Paragraph 5\",\"severity\":\"minor\",\"source_quote\":\"“and I get a bit eager”\",\"suggested_fix\":\"„und werde ein wenig erwartungsvoll“\",\"translation_quote\":\"„und werde ein wenig ungeduldig“\"},{\"location\":\"Paragraph 8, Hebrews 12:26–29 quotation\",\"severity\":\"minor\",\"source_quote\":\"“let us have grace, whereby we may serve God acceptably”\",\"suggested_fix\":\"„lasst uns Gnade haben, durch die wir Gott wohlgefällig dienen können“\",\"translation_quote\":\"„lasst uns an der Gnade festhalten, durch die wir Gott wohlgefällig … dienen können“\"}],\"findings_complete\":true,\"passed\":true,\"score\":96}",
+    "content_bytes": 910,
+    "content_evidence_truncated": false,
+    "content_sha256": "3126d9968398c8bc580f42d042bfb6cc7becc69dd4000500b74384e782181714",
+    "finish_reason": "stop",
+    "model": "gpt-6-luna",
+    "outcome": "structured_response",
+    "provider_failure": null,
+    "usage": {
+      "completion_tokens": 987,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 750,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 4749,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 3646,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 5736
+    }
+  },
+  "review_attempts": 2,
+  "stage": "review2",
+  "translation_attempts": 2
+}

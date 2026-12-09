@@ -1,0 +1,32 @@
+{
+  "received_at": "2026-12-09T19:52:29+00:00",
+  "response": {
+    "content": "{\"findings\":[{\"location\":\"Текст альтернативного описания изображения (alt)\",\"severity\":\"minor\",\"source_quote\":\"“Judgment scene above flames.”\",\"suggested_fix\":\"«Сцена суда на фоне пламени.»\",\"translation_quote\":\"«Сцена суда над пламенем.»\"}],\"findings_complete\":true,\"passed\":true,\"score\":99}",
+    "content_bytes": 381,
+    "content_evidence_truncated": false,
+    "content_sha256": "d8b5305bde945aac42c5d661bb0782e8c00870388e59881efc15d759ea798a12",
+    "finish_reason": "stop",
+    "model": "gpt-6-luna",
+    "outcome": "structured_response",
+    "provider_failure": null,
+    "usage": {
+      "completion_tokens": 562,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 471,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 2103,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 1000,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 2665
+    }
+  },
+  "review_attempts": 2,
+  "stage": "review2",
+  "translation_attempts": 2
+}

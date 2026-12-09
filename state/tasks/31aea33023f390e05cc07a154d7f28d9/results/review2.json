@@ -1,0 +1,66 @@
+{
+  "provenance": {
+    "model": "gpt-6-luna",
+    "request_id": "be057d82-d857-402f-8e61-a2e9166acb6a",
+    "response_id": "chatcmpl-EtHqiv1kfYHa1UPmeBI6DTCYTAEEs",
+    "usage": {
+      "completion_tokens": 685,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 0,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 9421,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 8318,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 10106
+    }
+  },
+  "received_at": "2026-12-09T19:52:21+00:00",
+  "result": {
+    "findings": [
+      {
+        "location": "Основной текст, абзац о первом и втором игах",
+        "severity": "major",
+        "source_quote": "Christ does not necessarily remove any of these burdens from His followers. Instead, He offers us to trade in our single yoke for a plural one, a double yoke that will allow Him to walk beside us",
+        "suggested_fix": "Христос не обязательно снимает с последователей все эти тяготы. Вместо этого Он предлагает нам сменить одиночное иго на двойное, чтобы идти рядом с нами",
+        "translation_quote": "Христос не обязательно снимает с последователей все эти тяготы. Вместо этого Он предлагает нам сменить одиночное иго на двойное, чтобы Он мог идти рядом с нами"
+      },
+      {
+        "location": "Основной текст, абзац о предназначении труда",
+        "severity": "major",
+        "source_quote": "If we view labor merely as a frustrating drudgery that inevitably ends in the injustice of a melancholy existence",
+        "suggested_fix": "Если мы воспринимаем труд лишь как досадную рутину, неизбежно ведущую к несправедливости унылого существования",
+        "translation_quote": "Если мы воспринимаем труд лишь как досадную рутину, неизбежно ведущую к несправедливости унылого существования"
+      },
+      {
+        "location": "Основной текст, абзац о покое; цитата Евреям 4:10 и Иоанна 14:27",
+        "severity": "major",
+        "source_quote": "For he that is entered into his rest, he also hath ceased from his own works, as God did from his. -Hebrews 4:10 Peace I leave with you, my peace I give unto you: not as the world giveth, give I unto you.",
+        "suggested_fix": "…как и Бог от Своих. — Евреям 4:10. Мир оставляю вам, мир Мой даю вам; не так, как мир даёт, Я даю вам.",
+        "translation_quote": "…как и Бог от Своих. — Евреям 4:10 Мир оставляю вам, мир Мой даю вам; не так, как мир даёт, Я даю вам."
+      },
+      {
+        "location": "Основной текст, абзац о работе и отдыхе",
+        "severity": "major",
+        "source_quote": "There is a time to trim out good things and good people from our lives.",
+        "suggested_fix": "Иногда нужно исключить из своей жизни хорошие дела и хороших людей.",
+        "translation_quote": "Иногда нужно исключить из своей жизни хорошие дела и хороших людей."
+      },
+      {
+        "location": "Основной текст, заключительный абзац перед стихотворением",
+        "severity": "major",
+        "source_quote": "We never intentionally renounce God’s vision for our life, we simply lose sight of it through neglect.",
+        "suggested_fix": "Мы никогда сознательно не отрекаемся от Божьего замысла для нашей жизни — мы просто упускаем его из виду из-за пренебрежения.",
+        "translation_quote": "Мы никогда сознательно не отрекаемся от Божьего замысла для нашей жизни — мы просто упускаем его из виду из-за пренебрежения."
+      }
+    ],
+    "findings_complete": true,
+    "passed": false,
+    "score": 87
+  }
+}

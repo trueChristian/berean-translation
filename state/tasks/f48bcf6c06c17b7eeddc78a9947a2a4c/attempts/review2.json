@@ -1,0 +1,32 @@
+{
+  "received_at": "2026-12-09T19:52:44+00:00",
+  "response": {
+    "content": "{\"findings\":[{\"location\":\"Rubrik 1 och stycket direkt efter\",\"severity\":\"major\",\"source_quote\":\"“Confess your faults one to another” … “Confess... Your... Faults...”\",\"suggested_fix\":\"Ändra ”Bekänn era synder för varandra” och ”Bekänn … era … synder …” till ”Bekänn era fel för varandra” respektive ”Bekänn … era … fel …”, så att texten återger källans ”faults” snarare än att begränsa det till synder.\",\"translation_quote\":\"”Bekänn era synder för varandra” … ”Bekänn … era … synder …”\"},{\"location\":\"Bibelcitat 2 och stycket som börjar ”’Var barmhärtiga.’”\",\"severity\":\"major\",\"source_quote\":\"“be pitiful” … “My Spanish Bible says merciful.”\",\"suggested_fix\":\"Återge ”be pitiful” med ett uttryck som skiljer det från ”merciful”, exempelvis ”var ömsinta”. Ändra följande ”Var barmhärtiga” till ”Var ömsinta” och behåll att den spanska bibeln använder ”barmhärtiga”.\",\"translation_quote\":\"”Var … barmhärtiga” … ”I min spanska bibel står det ’barmhärtiga’.”\"},{\"location\":\"Bibelcitat 2\",\"severity\":\"major\",\"source_quote\":\"“be courteous”\",\"suggested_fix\":\"Ändra ”ödmjuka” till ”hövliga” i bibelcitatet; källan säger ”courteous”, och det efterföljande stycket förklarar just hövlighet.\",\"translation_quote\":\"”Var alla endräktiga, medkännande, kärleksfulla som bröder, barmhärtiga och ödmjuka.”\"}],\"findings_complete\":true,\"passed\":false,\"score\":88}",
+    "content_bytes": 1524,
+    "content_evidence_truncated": false,
+    "content_sha256": "4ef01994950f0b74739af276b014aa892181e28f0d5f14c093985ddd8e000d88",
+    "finish_reason": "stop",
+    "model": "gpt-6-luna",
+    "outcome": "structured_response",
+    "provider_failure": null,
+    "usage": {
+      "completion_tokens": 1087,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 654,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 7473,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 6370,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 8560
+    }
+  },
+  "review_attempts": 2,
+  "stage": "review2",
+  "translation_attempts": 2
+}

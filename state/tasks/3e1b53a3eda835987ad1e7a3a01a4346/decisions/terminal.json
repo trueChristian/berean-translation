@@ -1,0 +1,21 @@
+{
+  "findings": [
+    {
+      "location": "Final paragraph, concluding sentence",
+      "severity": "minor",
+      "source_quote": "“her home Gentile and heathen”",
+      "suggested_fix": "«la sua casa non era ebrea, ma pagana»",
+      "translation_quote": "«la sua casa pagana e gentile»"
+    },
+    {
+      "location": "Gentleness section, quotation from 1 Corinthians 13:4–7",
+      "severity": "minor",
+      "source_quote": "“beareth all things; believeth all things; hopeth all things; endureth all things”",
+      "suggested_fix": "«copre ogni cosa, crede ogni cosa, spera ogni cosa, sopporta ogni cosa»",
+      "translation_quote": "«sopporta ogni cosa, crede ogni cosa, spera ogni cosa, sopporta ogni cosa»"
+    }
+  ],
+  "outcome": "complete",
+  "reason": null,
+  "stage": "terminal"
+}

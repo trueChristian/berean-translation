@@ -1,0 +1,35 @@
+{
+  "findings": [
+    {
+      "location": "Absatz mit der Überschrift „1. Confess your faults…“",
+      "severity": "major",
+      "source_quote": "“Confess your faults”",
+      "suggested_fix": "Ändere „Bekennt … eure … Sünden …“ zu „Bekennt … einander eure … Verfehlungen …“, damit „faults“ nicht zu „Sünden“ verschärft wird.",
+      "translation_quote": "„Bekennt … eure … Sünden …“"
+    },
+    {
+      "location": "Absatz über Freundinnen aus einem non-plain background",
+      "severity": "minor",
+      "source_quote": "“friends from a non-plain background”",
+      "suggested_fix": "Ersetze „plain-Hintergrund“ durch eine verständliche deutsche Umschreibung, etwa „einem schlichten, konservativen religiösen Umfeld“.",
+      "translation_quote": "„Freundinnen gehört habe, die nicht aus einem plain-Hintergrund kommen.“"
+    },
+    {
+      "location": "Zitat unter „2. Finally, be ye all of one mind…“",
+      "severity": "major",
+      "source_quote": "“be pitiful, be courteous”",
+      "suggested_fix": "Ändere „seid barmherzig und demütig“ zu „seid barmherzig und höflich“ oder „… freundlich“, entsprechend dem Quelltext.",
+      "translation_quote": "„seid barmherzig und demütig.“"
+    },
+    {
+      "location": "Absatz beginnend „„Seid barmherzig.““",
+      "severity": "major",
+      "source_quote": "“My Spanish Bible says merciful.”",
+      "suggested_fix": "Ändere „In meiner spanischen Bibel steht ‚gnädig‘“ zu „In meiner spanischen Bibel steht ‚barmherzig‘“, entsprechend dem ausdrücklich genannten „merciful“.",
+      "translation_quote": "„In meiner spanischen Bibel steht ‚gnädig‘.“"
+    }
+  ],
+  "outcome": "quality_rejection",
+  "reason": null,
+  "stage": "review2"
+}

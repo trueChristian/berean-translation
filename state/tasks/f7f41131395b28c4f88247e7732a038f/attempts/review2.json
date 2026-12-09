@@ -1,0 +1,32 @@
+{
+  "received_at": "2026-12-09T19:52:45+00:00",
+  "response": {
+    "content": "{\"findings\":[{\"location\":\"HTML, paragraph 5\",\"severity\":\"minor\",\"source_quote\":\"Restitutions were made.\",\"suggested_fix\":\"Έγιναν επανορθώσεις.\",\"translation_quote\":\"Έγιναν αποκαταστάσεις.\"}],\"findings_complete\":true,\"passed\":true,\"score\":98}",
+    "content_bytes": 279,
+    "content_evidence_truncated": false,
+    "content_sha256": "7c4212bf922785419f7397b3c718edb9fc0b8065d278b3486a6cc5662ab99f8f",
+    "finish_reason": "stop",
+    "model": "gpt-6-luna",
+    "outcome": "structured_response",
+    "provider_failure": null,
+    "usage": {
+      "completion_tokens": 500,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 420,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 5328,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 4225,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 5828
+    }
+  },
+  "review_attempts": 2,
+  "stage": "review2",
+  "translation_attempts": 2
+}

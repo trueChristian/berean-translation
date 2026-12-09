@@ -1,0 +1,32 @@
+{
+  "received_at": "2026-12-09T19:52:44+00:00",
+  "response": {
+    "content": "{\"findings\":[{\"location\":\"আমাদের ত্রুটি স্বীকার—অনুচ্ছেদ ১\",\"severity\":\"minor\",\"source_quote\":\"“unfaithful in the pulpit”\",\"suggested_fix\":\"“প্রচারমঞ্চে অবিশ্বস্ত হয়েছি”\",\"translation_quote\":\"“মঞ্চে ... অবিশ্বস্ত হয়েছি”\"},{\"location\":\"ভূমিকা—উদ্ধৃত অনুচ্ছেদ\",\"severity\":\"minor\",\"source_quote\":\"“Whether we are an ordained minister or not”\",\"suggested_fix\":\"“আমরা অভিষিক্ত পরিচর্যাকারী হই বা না হই” → “আমরা নিযুক্ত পরিচর্যাকারী হই বা না হই”\",\"translation_quote\":\"“আমরা অভিষিক্ত পরিচর্যাকারী হই বা না হই”\"}],\"findings_complete\":true,\"passed\":true,\"score\":97}",
+    "content_bytes": 970,
+    "content_evidence_truncated": false,
+    "content_sha256": "774b7beebf4c5a663ef2ba5a9c30665cdc9c0285fec8d99a6de2f5031e12b433",
+    "finish_reason": "stop",
+    "model": "gpt-6-luna",
+    "outcome": "structured_response",
+    "provider_failure": null,
+    "usage": {
+      "completion_tokens": 1071,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 0,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 17909,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 16806,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 18980
+    }
+  },
+  "review_attempts": 2,
+  "stage": "review2",
+  "translation_attempts": 2
+}

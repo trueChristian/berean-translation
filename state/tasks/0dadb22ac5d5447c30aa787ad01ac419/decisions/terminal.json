@@ -1,0 +1,14 @@
+{
+  "findings": [
+    {
+      "location": "Paragraf yang mengutip 1 Raja-raja 17:18, setelah subjudul “Elia Juga Mengajarkan Kita Kelemahlembutan Saat Diprovokasi” dan paragraf tentang rangsangan mental",
+      "severity": "minor",
+      "source_quote": "“Art thou come unto me to call my sin to remembrance?”",
+      "suggested_fix": "Ganti “kesalahanku” dengan “dosaku” pada kedua kutipan agar makna “sin” tersampaikan secara lebih tepat: “Apakah engkau datang untuk mengingatkan aku akan dosaku?”",
+      "translation_quote": "“Apakah engkau datang untuk mengingatkan aku akan kesalahanku dan membunuh anakku?”; “Apakah engkau datang untuk mengingatkan aku akan kesalahanku?”"
+    }
+  ],
+  "outcome": "complete",
+  "reason": null,
+  "stage": "terminal"
+}

@@ -1,0 +1,32 @@
+{
+  "received_at": "2026-12-09T19:52:40+00:00",
+  "response": {
+    "content": "{\"findings\":[{\"location\":\"Paragraph 2, rescue and testimony\",\"severity\":\"major\",\"source_quote\":\"“There,” said he, “that is what the blessed Jesus has done for me: ... and He has given me, a poor dying worm, a place near His heart.”\",\"suggested_fix\":\"Correct the final clause to preserve that Jesus gave the speaker, the poor dying worm, a place near His heart: “...naye amenipa mimi, mdudu maskini ninayekufa, mahali karibu na moyo wake.”\",\"translation_quote\":\"“...na mimi, mdudu maskini ninayekufa, amenipa mahali karibu na moyo wake.”\"},{\"location\":\"Paragraph 3, closing quotation (Isaiah 38:17)\",\"severity\":\"major\",\"source_quote\":\"“Thou hast in love to my soul delivered it from the pit of corruption: for Thou hast cast all my sins behind Thy back.”\",\"suggested_fix\":\"Restore the explicit meaning that God delivered the soul from the pit of corruption out of love for it: “Kwa upendo wako kwa nafsi yangu, umeiokoa kutoka shimoni pa uharibifu; kwa maana umetupa dhambi zangu zote nyuma ya mgongo wako.”\",\"translation_quote\":\"“Kwa upendo umeliokoa nafsi yangu kutoka shimoni pa uharibifu; kwa maana umetupa dhambi zangu zote nyuma ya mgongo wako.”\"}],\"findings_complete\":true,\"passed\":false,\"score\":92}",
+    "content_bytes": 1233,
+    "content_evidence_truncated": false,
+    "content_sha256": "fff8b9831b4cb8dbc3ec9dff8e4e2bc996d6f78e681c286f60eb2da402ce7d92",
+    "finish_reason": "stop",
+    "model": "gpt-6-luna",
+    "outcome": "structured_response",
+    "provider_failure": null,
+    "usage": {
+      "completion_tokens": 311,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 0,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 2752,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 1649,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 3063
+    }
+  },
+  "review_attempts": 2,
+  "stage": "review2",
+  "translation_attempts": 2
+}

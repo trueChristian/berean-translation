@@ -1,0 +1,52 @@
+{
+  "provenance": {
+    "model": "gpt-6-luna",
+    "request_id": "303202fa-ddc6-4ee4-810c-ff59556ea183",
+    "response_id": "chatcmpl-EtHqO1WgDm7YO5pG60ZcBsg52afKn",
+    "usage": {
+      "completion_tokens": 364,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 0,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 4477,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 3374,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 4841
+    }
+  },
+  "received_at": "2026-12-09T19:52:40+00:00",
+  "result": {
+    "findings": [
+      {
+        "location": "Absatz 3",
+        "severity": "major",
+        "source_quote": "He is a proper requirement for true spiritual ministration of the Word.",
+        "suggested_fix": "Replace „Er ist eine angemessene Voraussetzung für einen wahrhaft geistlichen Dienst am Wort“ with „Das ist eine angemessene Voraussetzung für einen wahrhaft geistlichen Dienst am Wort“ (or „Das ist eine notwendige Voraussetzung …“).",
+        "translation_quote": "Er ist eine angemessene Voraussetzung für einen wahrhaft geistlichen Dienst am Wort."
+      },
+      {
+        "location": "Absatz 10",
+        "severity": "major",
+        "source_quote": "That tends to undermine the efforts of the home ministerial team to keep biblical order in the church.",
+        "suggested_fix": "Replace „Das schwächt tendenziell die Bemühungen des heimischen Predigerteams“ with „Das untergräbt tendenziell die Bemühungen des Gemeindepredigerteams“ so that “undermine” and “home” are conveyed correctly.",
+        "translation_quote": "Das schwächt tendenziell die Bemühungen des heimischen Predigerteams"
+      },
+      {
+        "location": "Absatz 11",
+        "severity": "major",
+        "source_quote": "But that alone ends in a certain incompleteness, without addressing also the exterior responses of the faith.",
+        "suggested_fix": "Correct the reversed meaning, for example: „Doch wenn es dabei bleibt, führt das zu einer gewissen Unvollständigkeit, weil auch die äußeren Reaktionen des Glaubens angesprochen werden müssen.“",
+        "translation_quote": "Doch wenn es dabei bleibt, führt das zu einer gewissen Unvollständigkeit, weil auch die äußeren Reaktionen des Glaubens angesprochen werden müssen."
+      }
+    ],
+    "findings_complete": true,
+    "passed": false,
+    "score": 91
+  }
+}

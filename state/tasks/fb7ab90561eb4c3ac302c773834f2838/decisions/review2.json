@@ -1,0 +1,21 @@
+{
+  "findings": [
+    {
+      "location": "Paragraph beginning “Hatujui kwa muda gani mama huyo...”",
+      "severity": "major",
+      "source_quote": "“He may have been struck down like the little fellow who cried, ‘My head! my head!’”",
+      "suggested_fix": "“Huenda mtoto huyo alipigwa na ugonjwa ghafla kama yule mvulana mdogo aliyepaza sauti, ‘Kichwa changu! Kichwa changu!’”",
+      "translation_quote": "“Huenda alikumbwa na ugonjwa ghafla kama yule mvulana mdogo aliyepaza sauti, ‘Kichwa changu! Kichwa changu!’”"
+    },
+    {
+      "location": "Paragraph beginning “Tunahitaji zaidi utauwa huu wa vitendo.”",
+      "severity": "major",
+      "source_quote": "“instead of the brier shall come up the myrtle tree”",
+      "suggested_fix": "“badala ya kichaka cha miiba utamea mhadasi”",
+      "translation_quote": "“badala ya kiwavi mchongoma utamea mihadasi”"
+    }
+  ],
+  "outcome": "quality_rejection",
+  "reason": null,
+  "stage": "review2"
+}

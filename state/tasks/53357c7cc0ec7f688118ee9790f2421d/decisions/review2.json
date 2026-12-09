@@ -1,0 +1,14 @@
+{
+  "findings": [
+    {
+      "location": "Penultimate substantive paragraph, sentence about the television set",
+      "severity": "major",
+      "source_quote": "“please do not sell it; fix it once for all with a huge wrench or sledgehammer, in the name of Jesus.”",
+      "suggested_fix": "“कृपया उसे बेचिए मत; यीशु के नाम में एक बड़े पाना या हथौड़े से उसे हमेशा के लिए तोड़ दीजिए।”",
+      "translation_quote": "“कृपया उसे बेचिए मत; यीशु के नाम में एक बड़े पाना या हथौड़े से उसे हमेशा के लिए ठीक कर दीजिए।”"
+    }
+  ],
+  "outcome": "quality_rejection",
+  "reason": null,
+  "stage": "review2"
+}

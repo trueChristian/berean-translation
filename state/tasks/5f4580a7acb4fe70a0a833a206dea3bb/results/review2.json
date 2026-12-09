@@ -1,0 +1,45 @@
+{
+  "provenance": {
+    "model": "gpt-6-luna",
+    "request_id": "517dcf9e-a17b-4978-86f6-481cdc93688f",
+    "response_id": "chatcmpl-EtHqD1fds38AMBhvCAfl6iZ05E4CK",
+    "usage": {
+      "completion_tokens": 823,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 643,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 6827,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 5724,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 7650
+    }
+  },
+  "received_at": "2026-12-09T19:52:28+00:00",
+  "result": {
+    "findings": [
+      {
+        "location": "HTML, paragraph beginning “Ik herinner me dat ik op een dag…”",
+        "severity": "minor",
+        "source_quote": "A humble looking man… a poor looking man with a beard.",
+        "suggested_fix": "Een eenvoudig uitziende man... een armoedig uitziende man met een baard.",
+        "translation_quote": "Een eenvoudig uitziende man... een arm uitziende man met een baard."
+      },
+      {
+        "location": "HTML, paragraph beginning “Mensen doen alsof…”",
+        "severity": "minor",
+        "source_quote": "People are acting like modesty isn’t important",
+        "suggested_fix": "Mensen doen alsof zedigheid niet belangrijk is",
+        "translation_quote": "Mensen doen alsof bescheidenheid niet belangrijk is"
+      }
+    ],
+    "findings_complete": true,
+    "passed": true,
+    "score": 97
+  }
+}

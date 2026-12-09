@@ -1,0 +1,32 @@
+{
+  "received_at": "2026-12-09T19:52:38+00:00",
+  "response": {
+    "content": "{\"findings\":[{\"location\":\"פסקת דברי אנדרוניקוס על ״הדבר המחיה״\",\"severity\":\"minor\",\"source_quote\":\"“The quickening word, by which we are quickened”\",\"suggested_fix\":\"״הדבר המחיה, שבאמצעותו אנו מקבלים חיים״\",\"translation_quote\":\"״הדבר המחיה, שבאמצעותו אנו מחיים״\"},{\"location\":\"דברי אנדרוניקוס על השליטים, סמוך לסוף המאמר\",\"severity\":\"minor\",\"source_quote\":\"“as the pestilence, and as bloodhounds”\",\"suggested_fix\":\"״כמגפה וככלבי ציד צמאי דם״\",\"translation_quote\":\"״כמגפה וככלבי ציד של דם״\"}],\"findings_complete\":true,\"passed\":true,\"score\":97}",
+    "content_bytes": 720,
+    "content_evidence_truncated": false,
+    "content_sha256": "d9f691455aa44bd7db1a617c8d5a5e6b56b774f3b2ac56a316c9b7de4ecc7e61",
+    "finish_reason": "stop",
+    "model": "gpt-6-luna",
+    "outcome": "structured_response",
+    "provider_failure": null,
+    "usage": {
+      "completion_tokens": 920,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 716,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 13615,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 12512,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 14535
+    }
+  },
+  "review_attempts": 2,
+  "stage": "review2",
+  "translation_attempts": 2
+}

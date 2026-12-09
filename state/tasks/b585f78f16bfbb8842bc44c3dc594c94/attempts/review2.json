@@ -1,0 +1,32 @@
+{
+  "received_at": "2026-12-09T19:52:37+00:00",
+  "response": {
+    "content": "{\"findings\":[{\"location\":\"HTML, item 9 and item 17\",\"severity\":\"minor\",\"source_quote\":\"“the 20<sup>th</sup> century”\",\"suggested_fix\":\"Restore the ordinal suffix in both instances: “karne ya 20<sup>th</sup>” (or use a standard Kiswahili ordinal form while preserving the meaning).\",\"translation_quote\":\"“karne ya 20<sup></sup>”\"}],\"findings_complete\":true,\"passed\":true,\"score\":97}",
+    "content_bytes": 393,
+    "content_evidence_truncated": false,
+    "content_sha256": "175a1e63977181e00bab68e2fcfba1d4daf84c8a36d9fede79b5fd04ef9a5031",
+    "finish_reason": "stop",
+    "model": "gpt-6-luna",
+    "outcome": "structured_response",
+    "provider_failure": null,
+    "usage": {
+      "completion_tokens": 636,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 512,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 4662,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 3559,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 5298
+    }
+  },
+  "review_attempts": 2,
+  "stage": "review2",
+  "translation_attempts": 2
+}

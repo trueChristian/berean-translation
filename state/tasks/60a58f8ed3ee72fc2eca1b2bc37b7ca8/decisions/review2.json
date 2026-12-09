@@ -1,0 +1,14 @@
+{
+  "findings": [
+    {
+      "location": "HTML poem, line beginning “My capacity”",
+      "severity": "minor",
+      "source_quote": "My capacity for being filled by Thee.",
+      "suggested_fix": "Την ικανότητά μου να γεμίζομαι από Εσένα.",
+      "translation_quote": "Την ικανότητά μου να γεμίζω από Εσένα."
+    }
+  ],
+  "outcome": "quality_pass",
+  "reason": null,
+  "stage": "review2"
+}

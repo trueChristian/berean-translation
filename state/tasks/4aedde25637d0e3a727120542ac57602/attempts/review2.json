@@ -1,0 +1,32 @@
+{
+  "received_at": "2026-12-09T19:52:24+00:00",
+  "response": {
+    "content": "{\"findings\":[{\"location\":\"Paragraph under “Furahini” (Romans 8:37)\",\"severity\":\"minor\",\"source_quote\":\"“more than conquerors through Him that loved us.”\",\"suggested_fix\":\"“washindi zaidi ya kawaida kwa njia yake yeye aliyetupenda.”\",\"translation_quote\":\"“washindi zaidi ya kushinda kwa yeye aliyetupenda.”\"}],\"findings_complete\":true,\"passed\":true,\"score\":97}",
+    "content_bytes": 375,
+    "content_evidence_truncated": false,
+    "content_sha256": "a17cf7140d0275db5d047fb03d8913ac9ed2c7de715b788818e14414bf459161",
+    "finish_reason": "stop",
+    "model": "gpt-6-luna",
+    "outcome": "structured_response",
+    "provider_failure": null,
+    "usage": {
+      "completion_tokens": 743,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 630,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 12221,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 11118,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 12964
+    }
+  },
+  "review_attempts": 2,
+  "stage": "review2",
+  "translation_attempts": 2
+}

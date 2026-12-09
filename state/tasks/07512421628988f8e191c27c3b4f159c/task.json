@@ -5,7 +5,6 @@
   "autonomous_recovery": false,
   "base_html_sha256": null,
   "base_metadata_sha256": null,
-  "batch": "836bfe198e5b45018ef1d460a2bdfbad",
   "campaign": "auto-6b746399947b0029d1cb60e16e7f970748d57c54131a2f28a8fe95625b5c9979",
   "created_at": "2026-12-04T10:43:49+00:00",
   "events": [
@@ -68,18 +67,40 @@
         },
         "total_tokens": 5839
       }
+    },
+    {
+      "model": "gpt-6-luna",
+      "stage": "review2",
+      "usage": {
+        "completion_tokens": 799,
+        "completion_tokens_details": {
+          "accepted_prediction_tokens": 0,
+          "audio_tokens": 0,
+          "reasoning_tokens": 658,
+          "rejected_prediction_tokens": 0
+        },
+        "prompt_tokens": 4054,
+        "prompt_tokens_details": {
+          "audio_tokens": 0,
+          "cache_write_tokens": 2951,
+          "cached_tokens": 1100
+        },
+        "total_tokens": 4853
+      }
     }
   ],
-  "failure_kind": "structured_response",
+  "failure": "Final review failed; a recovery continuation must pass admission",
+  "failure_kind": "quality_rejection",
   "findings": [
     {
-      "location": "HTML, paragraph 6, quotation from Matthew 7:22–23",
+      "location": "Sista stycket",
       "severity": "major",
-      "source_quote": "“Many shall say to me in that day, ‘Lord, Lord, have we not prophesied in thy name? And in thy name done many wonderful works?’”",
-      "suggested_fix": "Ta bort tillägget om att driva ut onda andar och återge bara det som finns i källan: ”Många ska säga till mig på den dagen: ’Herre, Herre, har vi inte profeterat i ditt namn och gjort många underbara gärningar i ditt namn?’”",
-      "translation_quote": "”Många ska säga till mig på den dagen: ’Herre, Herre, har vi inte profeterat i ditt namn och drivit ut onda andar i ditt namn och gjort många kraftgärningar i ditt namn?’”"
+      "source_quote": "To be lost in the church when finds you, or the Lord returns, means to be forever lost.",
+      "suggested_fix": "Att vara förlorad i kyrkan när döden finner dig, eller när Herren återvänder, innebär att vara förlorad för alltid.",
+      "translation_quote": "Att vara förlorad i kyrkan när den finner dig, eller när Herren återvänder, innebär att vara förlorad för alltid."
     }
   ],
+  "finished_at": "2026-12-09T19:52:16+00:00",
   "id": "07512421628988f8e191c27c3b4f159c",
   "issue_id": "80483f58-63d9-4e25-ac7a-6dffabdec46a",
   "language": "swe",
@@ -188,7 +209,7 @@
     "total_reserved_usd": 0.0873,
     "version": 1
   },
-  "status": "in_batch",
+  "status": "not_ready",
   "translation_attempts": 2,
   "translation_key": "49a576f333a99fd4be69761166551618147b75e83bad97ee3fe4e2759ebad603",
   "translation_model_actual": "gpt-6-luna"

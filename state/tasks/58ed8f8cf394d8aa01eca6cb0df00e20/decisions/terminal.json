@@ -1,0 +1,14 @@
+{
+  "findings": [
+    {
+      "location": "Paragraph beginning “Je, mwonekano wetu wa nje…”",
+      "severity": "major",
+      "source_quote": "“friends from a non-plain background”",
+      "suggested_fix": "Replace “marafiki waliotoka katika mazingira yasiyo ya kidesturi” with “marafiki waliotoka katika jamii isiyo ya Plain” to preserve the source’s reference to the Plain community rather than describing a nontraditional background.",
+      "translation_quote": "“marafiki waliotoka katika mazingira yasiyo ya kidesturi”"
+    }
+  ],
+  "outcome": "not_ready",
+  "reason": "Final review failed; a recovery continuation must pass admission",
+  "stage": "terminal"
+}

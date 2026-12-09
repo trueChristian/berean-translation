@@ -1,0 +1,32 @@
+{
+  "received_at": "2026-12-09T19:52:34+00:00",
+  "response": {
+    "content": "{\"findings\":[{\"location\":\"HTML, paragraph 7; quotation with reference Лк. 19:19\",\"severity\":\"major\",\"source_quote\":\"“The Son of man came to seek that which was lost”\",\"suggested_fix\":\"«Сын Человеческий пришёл взыскать потерянное»\",\"translation_quote\":\"«Сын Человеческий пришёл взыскать и спасти потерянное»\"}],\"findings_complete\":true,\"passed\":false,\"score\":94}",
+    "content_bytes": 456,
+    "content_evidence_truncated": false,
+    "content_sha256": "f71764c9417ea38155bd1bdc034c357f4948f9aa4b77e19207b82651dd2112d7",
+    "finish_reason": "stop",
+    "model": "gpt-6-luna",
+    "outcome": "structured_response",
+    "provider_failure": null,
+    "usage": {
+      "completion_tokens": 715,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 594,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 4096,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 2993,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 4811
+    }
+  },
+  "review_attempts": 2,
+  "stage": "review2",
+  "translation_attempts": 2
+}

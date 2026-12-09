@@ -1,0 +1,14 @@
+{
+  "findings": [
+    {
+      "location": "Абзац «Первые верующие…», цитата Деян. 17:7",
+      "severity": "major",
+      "source_quote": "“contrary to the decrees of Caesar, saying that there is another king, one Jesus.”",
+      "suggested_fix": "Заменить «против постановлений кесаря, почитая другого царя, Иисуса» на «против постановлений кесаря, провозглашая, что есть другой царь — Иисус».",
+      "translation_quote": "«против постановлений кесаря, почитая другого царя, Иисуса»"
+    }
+  ],
+  "outcome": "quality_rejection",
+  "reason": null,
+  "stage": "review2"
+}

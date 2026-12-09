@@ -1,0 +1,14 @@
+{
+  "findings": [
+    {
+      "location": "HTML, item 9 and item 17",
+      "severity": "minor",
+      "source_quote": "“the 20<sup>th</sup> century”",
+      "suggested_fix": "Restore the ordinal suffix in both instances: “karne ya 20<sup>th</sup>” (or use a standard Kiswahili ordinal form while preserving the meaning).",
+      "translation_quote": "“karne ya 20<sup></sup>”"
+    }
+  ],
+  "outcome": "complete",
+  "reason": null,
+  "stage": "terminal"
+}

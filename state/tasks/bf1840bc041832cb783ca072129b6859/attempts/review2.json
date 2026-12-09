@@ -1,0 +1,32 @@
+{
+  "received_at": "2026-12-09T19:52:38+00:00",
+  "response": {
+    "content": "{\"findings\":[{\"location\":\"הציטוט, פסקה הפותחת „הלילה יצטרכו...”\",\"severity\":\"major\",\"source_quote\":\"“Tonight my books and students’ report cards must wait”\",\"suggested_fix\":\"הלילה הספרים שלי ותעודות ההערכה של תלמידיי יצטרכו לחכות\",\"translation_quote\":\"הלילה יצטרכו ספריי ותעודות ההערכה של התלמידים לחכות\"}],\"findings_complete\":true,\"passed\":false,\"score\":93}",
+    "content_bytes": 486,
+    "content_evidence_truncated": false,
+    "content_sha256": "56bffceb5732bc752bc0a022c0e4b06513d5e2da95fb64e8b8b91c9b0fc9965f",
+    "finish_reason": "stop",
+    "model": "gpt-6-luna",
+    "outcome": "structured_response",
+    "provider_failure": null,
+    "usage": {
+      "completion_tokens": 115,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 0,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 6690,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 5587,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 6805
+    }
+  },
+  "review_attempts": 2,
+  "stage": "review2",
+  "translation_attempts": 2
+}

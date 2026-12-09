@@ -1,0 +1,32 @@
+{
+  "received_at": "2026-12-09T19:52:45+00:00",
+  "response": {
+    "content": "{\"findings\":[{\"location\":\"Абзац, начинающийся «Заложив это основание…»\",\"severity\":\"minor\",\"source_quote\":\"“I was working with God for His desire to seek a godly seed in me!”\",\"suggested_fix\":\"«я трудился вместе с Богом, Который желает взрастить во мне благочестивое потомство!»\",\"translation_quote\":\"«я трудился вместе с Богом, Который желает обрести во мне благочестивое потомство!»\"}],\"findings_complete\":true,\"passed\":true,\"score\":99}",
+    "content_bytes": 624,
+    "content_evidence_truncated": false,
+    "content_sha256": "ef478d941836e9a409e2157b9d62f054a315fc3290e8eb0521d03d7cf6fda232",
+    "finish_reason": "stop",
+    "model": "gpt-6-luna",
+    "outcome": "structured_response",
+    "provider_failure": null,
+    "usage": {
+      "completion_tokens": 933,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 788,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 8398,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 7295,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 9331
+    }
+  },
+  "review_attempts": 2,
+  "stage": "review2",
+  "translation_attempts": 2
+}

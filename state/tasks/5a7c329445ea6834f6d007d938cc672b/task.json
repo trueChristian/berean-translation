@@ -5,7 +5,6 @@
   "autonomous_recovery": false,
   "base_html_sha256": null,
   "base_metadata_sha256": null,
-  "batch": "836bfe198e5b45018ef1d460a2bdfbad",
   "campaign": "auto-6b746399947b0029d1cb60e16e7f970748d57c54131a2f28a8fe95625b5c9979",
   "created_at": "2026-12-04T10:43:46+00:00",
   "events": [
@@ -68,18 +67,96 @@
         },
         "total_tokens": 12046
       }
+    },
+    {
+      "model": "gpt-6-luna",
+      "stage": "review2",
+      "usage": {
+        "completion_tokens": 835,
+        "completion_tokens_details": {
+          "accepted_prediction_tokens": 0,
+          "audio_tokens": 0,
+          "reasoning_tokens": 0,
+          "rejected_prediction_tokens": 0
+        },
+        "prompt_tokens": 7966,
+        "prompt_tokens_details": {
+          "audio_tokens": 0,
+          "cache_write_tokens": 6863,
+          "cached_tokens": 1100
+        },
+        "total_tokens": 8801
+      }
     }
   ],
-  "failure_kind": "structured_response",
+  "failure": "Final review failed; a recovery continuation must pass admission",
+  "failure_kind": "quality_rejection",
   "findings": [
     {
-      "location": "پیراگراف: ’’ہمارا دشمن عدم تحفظ…‘‘؛ اختتامی پیراگراف: ’’شفافیت۔ رابطہ۔‘‘",
+      "location": "ابتدائی منظر، ایڈنا کے کام کی تفصیل",
       "severity": "major",
-      "source_quote": "“He provides a faultless, impenetrable helmet…”; “Take off your helmet, sister.”",
-      "suggested_fix": "پہلے مقام پر ’’وہ ہمیں دیوار سے سر ذرا سا باہر نکالنے کے وقت ایک بے عیب، ناقابلِ نفوذ خوذ فراہم کرتا ہے۔‘‘ اور اختتامی پیراگراف میں ’’بہن، اپنا خوذ اتار دو۔‘‘ لکھیں۔",
-      "translation_quote": "’’وہ ہمیں بے عیب اور ناقابلِ نفوذ خودی کا ایک خود فراہم کرتا ہے‘‘؛ ’’بہن، اپنا خود اتار دو۔‘‘"
+      "source_quote": "“Washing and cooking for a dozen relief workers was strenuous work for Edna.”",
+      "suggested_fix": "»ایک درجن امدادی کارکنوں کے لیے کپڑے دھونا اور کھانا پکانا ایڈنا کے لیے مشقت طلب کام تھا۔«",
+      "translation_quote": "ایک درجن امدادی کارکنوں کے لیے کھانا پکانا اور کپڑے دھونا ایڈنا کے لیے مشقت طلب کام تھا۔"
+    },
+    {
+      "location": "پہلا صحیفہ حوالہ، یعقوب 5:16a",
+      "severity": "major",
+      "source_quote": "“Confess your faults one to another”",
+      "suggested_fix": "»ایک دوسرے کے سامنے اپنی خطاؤں کا اقرار کرو«",
+      "translation_quote": "آپس میں اپنے گناہوں کا اقرار کرو"
+    },
+    {
+      "location": "دشمن کی ڈھالوں والا پیراگراف",
+      "severity": "major",
+      "source_quote": "“He provides a faultless, impenetrable helmet”",
+      "suggested_fix": "»وہ ایک بے عیب، ناقابلِ نفوذ خود فراہم کرتا ہے۔«",
+      "translation_quote": "وہ ہمیں ایک بے عیب، ناقابلِ نفوذ خود فراہم کرتا ہے۔"
+    },
+    {
+      "location": "دوسرا صحیفہ حوالہ، 1 پطرس 3:8",
+      "severity": "major",
+      "source_quote": "“be pitiful, be courteous”",
+      "suggested_fix": "»رحم دل اور مہذب بنو«",
+      "translation_quote": "نرم دل اور فروتن بنو"
+    },
+    {
+      "location": "’’Be pitiful‘‘ کی وضاحت",
+      "severity": "major",
+      "source_quote": "“‘Be pitiful.’ My Spanish Bible says merciful.”",
+      "suggested_fix": "»’رحم دل بنو۔‘ میری ہسپانوی بائبل میں اس کا مطلب رحم دل ہونا ہے۔«",
+      "translation_quote": "’’نرم دل بنو۔‘‘ میری ہسپانوی بائبل میں اس کا مطلب رحم دل ہونا ہے۔"
+    },
+    {
+      "location": "’’Be courteous‘‘ کی وضاحت",
+      "severity": "major",
+      "source_quote": "“‘Be courteous.’ One definition of courteous is ‘marked by respect for, and consideration of, others.’”",
+      "suggested_fix": "»’مہذب بنو۔‘ مہذب ہونے کی ایک تعریف ہے: ’دوسروں کے لیے احترام اور لحاظ سے نمایاں ہونا۔‘«",
+      "translation_quote": "’’خوش اخلاق بنو۔‘‘ خوش اخلاقی کی ایک تعریف ہے: ’’دوسروں کے لیے احترام اور لحاظ سے نمایاں ہونا۔‘‘"
+    },
+    {
+      "location": "پڑوسن سو کے بارے میں پیراگراف",
+      "severity": "major",
+      "source_quote": "“The carnal response is to go by feelings”",
+      "suggested_fix": "»جسمانی/نفسانی ردِعمل یہ ہے کہ ہم اپنے احساسات کے مطابق چلیں اور خود سے وعدہ کریں…«",
+      "translation_quote": "جسمانی ردِعمل یہ ہے کہ ہم احساسات کے بہاؤ میں بہہ کر خود سے وعدہ کریں…"
+    },
+    {
+      "location": "ایلس کے بارے میں پیراگراف",
+      "severity": "major",
+      "source_quote": "“Alice does not know my besetting sins”",
+      "suggested_fix": "»ایلس میری بار بار غالب آنے والی گناہ آلود کمزوریوں کو نہیں جانتی…«",
+      "translation_quote": "ایلس میری اُن عادتوں کو نہیں جانتی جن پر میں قابو نہیں پا سکتی…"
+    },
+    {
+      "location": "شفافیت اور دانش مندی والا پیراگراف",
+      "severity": "minor",
+      "source_quote": "“God’s Spirit can help us discern when keeping our mouth shut is prudence”",
+      "suggested_fix": "»خدا کا روح ہمیں سمجھنے میں مدد دے سکتا ہے کہ کب خاموش رہنا دانش مندی ہے…«",
+      "translation_quote": "خدا کا روح ہمیں سمجھا سکتا ہے کہ کب خاموش رہنا دانش مندی ہے…"
     }
   ],
+  "finished_at": "2026-12-09T19:52:27+00:00",
   "id": "5a7c329445ea6834f6d007d938cc672b",
   "issue_id": "788c32b7-cf6d-5b87-a325-a8acfd2f6fc5",
   "language": "urd",
@@ -168,7 +245,7 @@
     }
   },
   "protected": false,
-  "quality_score": 92,
+  "quality_score": 83,
   "rejection_reason": "Audit the full candidate against the authoritative English and substantiate each finding",
   "review_attempts": 2,
   "review_model": "gpt-6-luna",
@@ -188,7 +265,7 @@
     "total_reserved_usd": 0.089114,
     "version": 1
   },
-  "status": "in_batch",
+  "status": "not_ready",
   "translation_attempts": 2,
   "translation_key": "e1f46ad3568410bb97841912d69bc807e46fbe9e4f23050a22cf84961269bb71",
   "translation_model_actual": "gpt-6-luna"

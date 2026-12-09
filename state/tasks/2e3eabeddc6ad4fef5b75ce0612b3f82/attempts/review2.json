@@ -1,0 +1,32 @@
+{
+  "received_at": "2026-12-09T19:52:21+00:00",
+  "response": {
+    "content": "{\"findings\":[{\"location\":\"Основной текст, абзац о мире среди искушений\",\"severity\":\"minor\",\"source_quote\":\"“Even when there seems to be no way of escape, either on this side or on that”\",\"suggested_fix\":\"«Даже когда, кажется, нет выхода ни с одной, ни с другой стороны»\",\"translation_quote\":\"«Даже когда, кажется, нет пути к спасению ни с одной, ни с другой стороны»\"},{\"location\":\"Подзаголовок «Время беды», первый абзац\",\"severity\":\"minor\",\"source_quote\":\"“Man is born to trouble.”\",\"suggested_fix\":\"«Человек рождается для страданий»\",\"translation_quote\":\"«Человек рождается на страдание»\"},{\"location\":\"Заключительный абзац\",\"severity\":\"minor\",\"source_quote\":\"“strive to enter in at the strait gate”\",\"suggested_fix\":\"«старайтесь войти узкими вратами»\",\"translation_quote\":\"«старайтесь войти тесными вратами»\"},{\"location\":\"Alt-текст первого изображения\",\"severity\":\"minor\",\"source_quote\":\"“An illustration of Jesus and a group of men looking toward a distant city.”\",\"suggested_fix\":\"«Иллюстрация: Иисус и группа мужчин, смотрящих на далёкий город.»\",\"translation_quote\":\"«Иисус и группа мужчин, смотрящих на далёкий город.»\"}],\"findings_complete\":true,\"passed\":true,\"score\":97}",
+    "content_bytes": 1637,
+    "content_evidence_truncated": false,
+    "content_sha256": "a9405c60a4307020a85a1dc0a3e6c17cf2d08f5e1ce81b77b867acd8f711efa0",
+    "finish_reason": "stop",
+    "model": "gpt-6-luna",
+    "outcome": "structured_response",
+    "provider_failure": null,
+    "usage": {
+      "completion_tokens": 1205,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 872,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 9090,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 7987,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 10295
+    }
+  },
+  "review_attempts": 2,
+  "stage": "review2",
+  "translation_attempts": 2
+}

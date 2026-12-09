@@ -1,0 +1,28 @@
+{
+  "findings": [
+    {
+      "location": "Paragraph beginning “Christians are much less spiritual in revivals”",
+      "severity": "major",
+      "source_quote": "“much less prevalent in prayers”",
+      "suggested_fix": "Vervang “gebeden hebben veel minder uitwerking” door “veel minder volhardend zijn in gebed” (of een gelijkwaardige formulering die minder gebed uitdrukt, niet minder effect van gebed).",
+      "translation_quote": "“gebeden hebben veel minder uitwerking”"
+    },
+    {
+      "location": "Paragraph beginning “There is much less probing of the heart”",
+      "severity": "minor",
+      "source_quote": "“the graces exhibited by converts”",
+      "suggested_fix": "Gebruik hier “genade” of “christelijke deugden” in plaats van “genadegaven”, zodat het gaat om de geestelijke kwaliteiten van bekeerlingen en niet om geestelijke gaven.",
+      "translation_quote": "“alle genadegaven die bekeerlingen bij recente opwekkingen tonen”"
+    },
+    {
+      "location": "Paragraph beginning “If I am not entirely mistaken”",
+      "severity": "major",
+      "source_quote": "“legal, self-righteous, blustering, carnal, mechanical, unbelieving”",
+      "suggested_fix": "Vervang “zelfgenoegzaam” door “eigengerechtigd” om “self-righteous” weer te geven.",
+      "translation_quote": "“wettisch, zelfgenoegzaam, opschepperig, vleselijk, mechanisch en ongelovig”"
+    }
+  ],
+  "outcome": "quality_rejection",
+  "reason": null,
+  "stage": "review2"
+}
