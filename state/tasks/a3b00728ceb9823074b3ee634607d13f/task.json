@@ -5,7 +5,6 @@
   "autonomous_recovery": false,
   "base_html_sha256": null,
   "base_metadata_sha256": null,
-  "batch": "4b34087a94fc420fb3186f0bbc63314f",
   "campaign": "auto-6c199f742d26f47b500f94acd7b080da12ed2c765b6e472b6bea7fe78257e063",
   "created_at": "2026-12-04T10:59:00+00:00",
   "events": [
@@ -68,18 +67,61 @@
         },
         "total_tokens": 7878
       }
+    },
+    {
+      "model": "gpt-6-luna",
+      "stage": "review2",
+      "usage": {
+        "completion_tokens": 394,
+        "completion_tokens_details": {
+          "accepted_prediction_tokens": 0,
+          "audio_tokens": 0,
+          "reasoning_tokens": 0,
+          "rejected_prediction_tokens": 0
+        },
+        "prompt_tokens": 5548,
+        "prompt_tokens_details": {
+          "audio_tokens": 0,
+          "cache_write_tokens": 4445,
+          "cached_tokens": 1100
+        },
+        "total_tokens": 5942
+      }
     }
   ],
-  "failure_kind": "structured_response",
+  "failure": "Final review failed; a recovery continuation must pass admission",
+  "failure_kind": "quality_rejection",
   "findings": [
     {
-      "location": "Первое стихотворение, последняя строка",
+      "location": "Первый абзац",
       "severity": "major",
-      "source_quote": "Surely God doth send ten thousand blessings down.",
-      "suggested_fix": "Бог, несомненно, ниспосылает десять тысяч благословений.",
-      "translation_quote": "Бог, несомненно, ниспосылает в десять тысяч раз больше благословений."
+      "source_quote": "Unless you are willing to take up a life of prayer and keep it until the close, you had just as well not take up the Christian profession.",
+      "suggested_fix": "Если вы не готовы посвятить себя молитвенной жизни и оставаться верными ей до конца, вам лучше вовсе не исповедовать христианскую веру.",
+      "translation_quote": "Если вы не готовы посвятить жизнь молитве и оставаться верными ей до самого конца, вам лучше вовсе не исповедовать христианство."
+    },
+    {
+      "location": "Стихотворение, первая строфа",
+      "severity": "major",
+      "source_quote": "The arm that holds the shield and hand that takes the crown;",
+      "suggested_fix": "Рука, что держит щит, и рука, что принимает венец;",
+      "translation_quote": "Рука, что держит щит, и кисть, что принимает венец;"
+    },
+    {
+      "location": "Параграф «Взгляните на характер Иисуса»",
+      "severity": "major",
+      "source_quote": "As through the process of assimilation food is transformed into an active, living being",
+      "suggested_fix": "Как пища в процессе усвоения становится частью живого, деятельного существа,",
+      "translation_quote": "Подобно тому как в процессе усвоения пища превращается в живое, деятельное существо,"
+    },
+    {
+      "location": "Стихотворение, вторая строфа",
+      "severity": "major",
+      "source_quote": "Christian, bow before thy God in fervent prayer,",
+      "suggested_fix": "Христианин, преклонись перед Богом в усердной молитве,",
+      "translation_quote": "Христианин, смиренно пади пред Богом в усердной молитве,"
     }
   ],
+  "finished_at": "2026-12-09T21:23:46+00:00",
   "id": "a3b00728ceb9823074b3ee634607d13f",
   "issue_id": "c2a74b77-fa78-5891-9aa5-a22f70c4515d",
   "language": "rus",
@@ -168,7 +210,7 @@
     }
   },
   "protected": false,
-  "quality_score": 94,
+  "quality_score": 90,
   "rejection_reason": "Audit the full candidate against the authoritative English and substantiate each finding",
   "review_attempts": 2,
   "review_model": "gpt-6-luna",
@@ -188,7 +230,7 @@
     "total_reserved_usd": 0.08815,
     "version": 1
   },
-  "status": "in_batch",
+  "status": "not_ready",
   "translation_attempts": 2,
   "translation_key": "6834ea2c38cfd67cd636f85527a49fc11987abe86837dd045ce903ccf27b107f",
   "translation_model_actual": "gpt-6-luna"

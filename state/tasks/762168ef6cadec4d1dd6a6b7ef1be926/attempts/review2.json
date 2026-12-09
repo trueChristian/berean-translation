@@ -1,0 +1,32 @@
+{
+  "received_at": "2026-12-09T21:23:40+00:00",
+  "response": {
+    "content": "{\"findings\":[{\"location\":\"HTML, aya ya 3, nukuu kuhusu rehema\",\"severity\":\"major\",\"source_quote\":\"“Can my God His wrath forbear? Me, the chief of sinners, spare?”\",\"suggested_fix\":\"“Je, Mungu wangu anaweza kuizuia ghadhabu yake? Je, anaweza kuniokoa mimi, mkuu wa wenye dhambi?”\",\"translation_quote\":\"“Je, Mungu wangu anaweza kuizuia ghadhabu yake? Je, anaweza kuniokoa mimi, mkuu wa wenye dhambi?”\"},{\"location\":\"HTML, aya ya 6, nukuu kuhusu imani ya Abrahamu\",\"severity\":\"major\",\"source_quote\":\"“until at length it could cast aside even the mountain of physical impossibility”\",\"suggested_fix\":\"“mpaka hatimaye ikaweza kuondoa hata kizuizi kikubwa cha kutowezekana kimwili”\",\"translation_quote\":\"“mpaka hatimaye ikaweza kuiondoa hata milima ya kutowezekana kimwili”\"},{\"location\":\"HTML, aya ya 7, Isaya 52:8\",\"severity\":\"major\",\"source_quote\":\"“They shall see, eye to eye, when the Lord returneth to Zion” (Isa. 52:8).\",\"suggested_fix\":\"“Wataona uso kwa uso, Bwana atakaporudi Sayuni” (Isa. 52:8).\",\"translation_quote\":\"“Wataona, jicho kwa jicho, Bwana atakaporudi Sayuni” (Isa. 52:8).\"},{\"location\":\"HTML, aya ya 8\",\"severity\":\"major\",\"source_quote\":\"“he is stirred from desire to desperation.”\",\"suggested_fix\":\"“hamu yake huchochewa hadi kuwa shauku ya kukata tamaa.”\",\"translation_quote\":\"“hamu hiyo huchochewa na kuwa shauku kubwa ya kukata tamaa.”\"}],\"findings_complete\":true,\"passed\":false,\"score\":90}",
+    "content_bytes": 1458,
+    "content_evidence_truncated": false,
+    "content_sha256": "d23a9809460f179e6e7aa8278c96fb329d0cc63f1fd27a1aa4179641c2505073",
+    "finish_reason": "stop",
+    "model": "gpt-6-luna",
+    "outcome": "structured_response",
+    "provider_failure": null,
+    "usage": {
+      "completion_tokens": 417,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 0,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 4192,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 3089,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 4609
+    }
+  },
+  "review_attempts": 2,
+  "stage": "review2",
+  "translation_attempts": 2
+}

@@ -5,7 +5,6 @@
   "autonomous_recovery": false,
   "base_html_sha256": null,
   "base_metadata_sha256": null,
-  "batch": "4b34087a94fc420fb3186f0bbc63314f",
   "campaign": "auto-6c199f742d26f47b500f94acd7b080da12ed2c765b6e472b6bea7fe78257e063",
   "created_at": "2026-12-04T10:59:01+00:00",
   "events": [
@@ -68,18 +67,39 @@
         },
         "total_tokens": 17138
       }
+    },
+    {
+      "model": "gpt-6-luna",
+      "stage": "review2",
+      "usage": {
+        "completion_tokens": 655,
+        "completion_tokens_details": {
+          "accepted_prediction_tokens": 0,
+          "audio_tokens": 0,
+          "reasoning_tokens": 568,
+          "rejected_prediction_tokens": 0
+        },
+        "prompt_tokens": 11660,
+        "prompt_tokens_details": {
+          "audio_tokens": 0,
+          "cache_write_tokens": 10557,
+          "cached_tokens": 1100
+        },
+        "total_tokens": 12315
+      }
     }
   ],
   "failure_kind": "structured_response",
   "findings": [
     {
-      "location": "Under “Den sanne tro,” paragraph before the father’s letter",
-      "severity": "major",
-      "source_quote": "Like begets like, as the proverb goes, and this is never truer than in the home.",
-      "suggested_fix": "Som ordtaket sier: «Like avler like», og dette er aldri sannere enn i hjemmet.",
-      "translation_quote": "Like barn leker best, som ordtaket sier, og dette er aldri sannere enn i hjemmet."
+      "location": "title",
+      "severity": "minor",
+      "source_quote": "Godly Homes of the Martyrs",
+      "suggested_fix": "Martyrenes gudfryktige hjem",
+      "translation_quote": "Gudfryktige hjem hos martyrene"
     }
   ],
+  "finished_at": "2026-12-09T21:23:30+00:00",
   "id": "1dc0a1eee260688a349ac0ac417b1cd9",
   "issue_id": "c438f95a-c3cd-46ee-bbd5-a2d904c41870",
   "language": "nob",
@@ -168,7 +188,7 @@
     }
   },
   "protected": false,
-  "quality_score": 96,
+  "quality_score": 99,
   "rejection_reason": "Audit the full candidate against the authoritative English and substantiate each finding",
   "review_attempts": 2,
   "review_model": "gpt-6-luna",
@@ -188,7 +208,7 @@
     "total_reserved_usd": 0.09203,
     "version": 1
   },
-  "status": "in_batch",
+  "status": "complete",
   "translation_attempts": 2,
   "translation_key": "4468639ec2400a34780dcfb3fda63579ddb914c21a503f8b30fa0936e34b818d",
   "translation_model_actual": "gpt-6-luna"

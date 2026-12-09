@@ -1,0 +1,32 @@
+{
+  "received_at": "2026-12-09T21:23:34+00:00",
+  "response": {
+    "content": "{\"findings\":[{\"location\":\"HTML, párrafo 2; cita sobre la insignia de Cristo\",\"severity\":\"minor\",\"source_quote\":\"“in His humility, meekness, and lowliness”\",\"suggested_fix\":\"Cambiar «humildad, mansedumbre y sencillez» por «humildad, mansedumbre y humildad» o, para evitar la repetición, «humildad, mansedumbre y sumisión»; aquí «lowliness» alude a una disposición humilde, no a sencillez.\",\"translation_quote\":\"“en su humildad, mansedumbre y sencillez”\"}],\"findings_complete\":true,\"passed\":true,\"score\":98}",
+    "content_bytes": 526,
+    "content_evidence_truncated": false,
+    "content_sha256": "8937885369f38df7584d21f9cf5007f3e0fcb54002c5bf6fe7bc00fa2d08413b",
+    "finish_reason": "stop",
+    "model": "gpt-6-luna",
+    "outcome": "structured_response",
+    "provider_failure": null,
+    "usage": {
+      "completion_tokens": 531,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 371,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 3878,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 2775,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 4409
+    }
+  },
+  "review_attempts": 2,
+  "stage": "review2",
+  "translation_attempts": 2
+}

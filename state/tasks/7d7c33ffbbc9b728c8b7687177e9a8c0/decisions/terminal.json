@@ -1,0 +1,14 @@
+{
+  "findings": [
+    {
+      "location": "Paragraph beginning «Νομίζω ότι κάποιες από αυτές τις σκέψεις…»",
+      "severity": "major",
+      "source_quote": "“Lord, if your presence go not up with us, carry me not up hence.”",
+      "suggested_fix": "Change «μη μας ανεβάσεις από εδώ» to «μη με ανεβάσεις από εδώ» so the quoted singular «me» is preserved.",
+      "translation_quote": "«Κύριε, αν η παρουσία σου δεν πάει μαζί μας, μη μας ανεβάσεις από εδώ»."
+    }
+  ],
+  "outcome": "not_ready",
+  "reason": "Final review failed; a recovery continuation must pass admission",
+  "stage": "terminal"
+}

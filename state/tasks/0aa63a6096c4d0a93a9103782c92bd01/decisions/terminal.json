@@ -1,0 +1,14 @@
+{
+  "findings": [
+    {
+      "location": "First poem, fourth line",
+      "severity": "major",
+      "source_quote": "Not all, for I saw Christ and stalled—",
+      "suggested_fix": "Μα όχι τα πάντα, γιατί είδα τον Χριστό και δίστασα—",
+      "translation_quote": "όχι όλος, γιατί είδα τον Χριστό και δίστασα—"
+    }
+  ],
+  "outcome": "not_ready",
+  "reason": "Final review failed; a recovery continuation must pass admission",
+  "stage": "terminal"
+}

@@ -5,7 +5,6 @@
   "autonomous_recovery": false,
   "base_html_sha256": null,
   "base_metadata_sha256": null,
-  "batch": "4b34087a94fc420fb3186f0bbc63314f",
   "campaign": "auto-6c199f742d26f47b500f94acd7b080da12ed2c765b6e472b6bea7fe78257e063",
   "created_at": "2026-12-04T10:59:01+00:00",
   "events": [
@@ -68,221 +67,75 @@
         },
         "total_tokens": 16180
       }
+    },
+    {
+      "model": "gpt-6-luna",
+      "stage": "review2",
+      "usage": {
+        "completion_tokens": 769,
+        "completion_tokens_details": {
+          "accepted_prediction_tokens": 0,
+          "audio_tokens": 0,
+          "reasoning_tokens": 0,
+          "rejected_prediction_tokens": 0
+        },
+        "prompt_tokens": 9451,
+        "prompt_tokens_details": {
+          "audio_tokens": 0,
+          "cache_write_tokens": 8348,
+          "cached_tokens": 1100
+        },
+        "total_tokens": 10220
+      }
     }
   ],
-  "failure_kind": "structured_response",
+  "failure": "Final review failed; a recovery continuation must pass admission",
+  "failure_kind": "quality_rejection",
   "findings": [
     {
-      "location": "Paragraph 1",
+      "location": "Aya ya kwanza",
       "severity": "major",
-      "source_quote": "“He was not willing that any should perish!”",
-      "suggested_fix": "“Hakutaka mtu yeyote apotee!”",
-      "translation_quote": "“Hakutaka mtu yeyote aangamie!”"
+      "source_quote": "“He is the one, and the only one who WILLINGLY gave up everything he had, because of his UNWILLINGNESS for one thing.”",
+      "suggested_fix": "Badilisha sentensi ya kwanza iwe: “Yeye ndiye pekee aliyejitoa kwa HIARI na kuacha kila kitu alichokuwa nacho, kwa sababu HAKUTAKA jambo moja litokee.”",
+      "translation_quote": "“Yeye ndiye, na ndiye pekee, aliyejitoa kwa HIARI na kuacha kila kitu alichokuwa nacho, kwa sababu HAKUTAKA jambo moja litokee.”"
     },
     {
-      "location": "Paragraph 1, prayer in italics",
+      "location": "Aya ya kwanza",
       "severity": "major",
-      "source_quote": "“when You gave Your life and by that gift totally purchased their redemption”",
-      "suggested_fix": "“ulipotoa uhai wako na kwa zawadi hiyo ukawanunulia kabisa ukombozi wao”",
-      "translation_quote": "“ulitoa uhai wako na kwa zawadi hiyo ukainunua kabisa fidia yao”"
+      "source_quote": "“because of His desire that all would come to repentance”",
+      "suggested_fix": "Badilisha “shauku yake” kuwa “hamu yake” au “tamaa yake” katika sehemu hii, ili kueleza kwamba Kristo alitamani wote wafikie toba.",
+      "translation_quote": "“kwa sababu ya shauku yake kwamba wote wafikie toba”"
     },
     {
-      "location": "Paragraph 3",
+      "location": "Aya ya kwanza",
       "severity": "major",
-      "source_quote": "“the burden that I carry”",
-      "suggested_fix": "“mzigo ninaoubeba”",
-      "translation_quote": "“mzigo ninaoubeba”"
+      "source_quote": "“by abandoning everything that would hinder us and by pouring our lives out in the pursuit of what He died to achieve; an open path to God for all of mankind.”",
+      "suggested_fix": "Rekebisha mwisho uwe: “kwa kuacha kila kitu kinachotuzuia na kuyamwaga maisha yetu katika jitihada za kufanikisha jambo alilokufa kulipata: njia iliyo wazi kwa wanadamu wote kumfikia Mungu.”",
+      "translation_quote": "“kwa kuacha kila kitu kinachotuzuia na kumwaga maisha yetu katika kutimiza jambo alilokufa ili kulipata: njia iliyo wazi kwa wanadamu wote kumfikia Mungu.”"
     },
     {
-      "location": "Paragraph 3",
+      "location": "Aya ya kwanza, nukuu ya maombi",
       "severity": "major",
-      "source_quote": "“you cannot walk the trails that I walk”",
-      "suggested_fix": "“hamwezi kutembea kwenye njia ninazotembea”",
-      "translation_quote": "“hamwezi kutembea kwenye njia ninazotembea”"
+      "source_quote": "“when You gave Your life and by that gift totally purchased their redemption!”",
+      "suggested_fix": "Tafsiri kwa ufasaha kwamba Mungu alitoa uhai wake na kwa zawadi hiyo akalipia kikamilifu ukombozi wao; kwa mfano: “ulitoa uhai wako na kwa zawadi hiyo ukalipia kikamilifu ukombozi wao!”",
+      "translation_quote": "“ulitoa uhai wako na kwa zawadi hiyo ukawanunulia kabisa ukombozi wao!”"
     },
     {
-      "location": "Paragraph 3",
+      "location": "Aya ya pili baada ya nukuu ya Warumi 10:1",
       "severity": "major",
-      "source_quote": "“Therefore, somehow I must communicate enough of what I experience so that you will be able to share more fully in the burden I carry”",
-      "suggested_fix": "“Kwa hiyo, lazima kwa namna fulani niwasilishe vya kutosha yale ninayopitia ili muweze kushiriki kikamilifu zaidi mzigo ninaoubeba”",
-      "translation_quote": "“Kwa hiyo, kwa namna fulani lazima niwasilishe vya kutosha mambo ninayopitia ili muweze kushiriki kikamilifu zaidi katika mzigo ninaoubeba”"
+      "source_quote": "“We feel keenly the fact that we are not here alone. Many of you are laboring with us in heart and in prayer.”",
+      "suggested_fix": "Tafsiri “laboring with us” kama kufanya kazi/kushiriki nasi, si kushiriki nasi kwa moyo tu; kwa mfano: “Wengi wenu mnafanya kazi pamoja nasi kwa moyo na kwa maombi.”",
+      "translation_quote": "“Wengi wenu mnashiriki nasi katika kazi hii kwa moyo na kwa maombi.”"
     },
     {
-      "location": "Paragraph 3",
+      "location": "Aya ya mwisho kabla ya saini",
       "severity": "major",
-      "source_quote": "“because in many ways we are here on your behalf”",
-      "suggested_fix": "“kwa sababu kwa njia nyingi tuko hapa kwa niaba yenu”",
-      "translation_quote": "“kwa sababu kwa njia nyingi tuko hapa kwa niaba yenu”"
-    },
-    {
-      "location": "Paragraph 3",
-      "severity": "major",
-      "source_quote": "“many of you are laboring with us in heart and in prayer”",
-      "suggested_fix": "“wengi wenu mnashiriki nasi katika kazi hii kwa moyo na kwa maombi”",
-      "translation_quote": "“Wengi wenu mnafanya kazi pamoja nasi kwa moyo na kwa maombi”"
-    },
-    {
-      "location": "Paragraph 3",
-      "severity": "major",
-      "source_quote": "“we write to share our heart with you”",
-      "suggested_fix": "“tunawaandikia ili kushiriki nanyi yaliyo moyoni mwetu”",
-      "translation_quote": "“Tunawaandikia kushiriki mioyo yetu”"
-    },
-    {
-      "location": "Paragraph 3",
-      "severity": "major",
-      "source_quote": "“we wish for you to join in our praise”",
-      "suggested_fix": "“tunataka nanyi mshiriki katika sifa zetu”",
-      "translation_quote": "“tunataka mshiriki katika sifa zetu”"
-    },
-    {
-      "location": "Paragraph 3",
-      "severity": "major",
-      "source_quote": "“The resistance we encounter is against our shared offensive”",
-      "suggested_fix": "“Upinzani tunaokutana nao ni dhidi ya mashambulizi yetu ya pamoja”",
-      "translation_quote": "“Upinzani tunaokutana nao unaelekezwa dhidi ya juhudi zetu za pamoja”"
-    },
-    {
-      "location": "Paragraph 3",
-      "severity": "major",
-      "source_quote": "“We do not take your prayerful undergirding of this work for granted.”",
-      "suggested_fix": "“Hatuchukulii kuwa msaada wenu wa maombi katika kazi hii ni jambo la kawaida.”",
-      "translation_quote": "“Hatuchukulii kuwa maombi yenu yanayotutia nguvu katika kazi hii ni jambo la kawaida.”"
-    },
-    {
-      "location": "Paragraph 4",
-      "severity": "major",
-      "source_quote": "“Our burden is not our ministry, but it is the passion that fuels our outreach.”",
-      "suggested_fix": "“Mzigo wetu si huduma yetu, bali ni shauku inayochochea juhudi zetu za kuwafikia watu.”",
-      "translation_quote": "“Mzigo wetu si huduma yetu, bali ni shauku inayochochea kazi yetu ya kuwafikia watu.”"
-    },
-    {
-      "location": "Paragraph 4",
-      "severity": "major",
-      "source_quote": "“The view of the needs around us in the last few weeks have pulled our hearts deeper into God’s heart for our tribe.”",
-      "suggested_fix": "“Kuyaona mahitaji yanayotuzunguka katika majuma machache yaliyopita kumevuta mioyo yetu ndani zaidi ya moyo wa Mungu kwa ajili ya kabila letu.”",
-      "translation_quote": "“Kuyaona mahitaji yanayotuzunguka katika majuma machache yaliyopita kumevuta mioyo yetu ndani zaidi katika moyo wa Mungu kwa ajili ya kabila letu.”"
-    },
-    {
-      "location": "Paragraph 4",
-      "severity": "major",
-      "source_quote": "“this is our one desire that our people would be saved!”",
-      "suggested_fix": "“hili ndilo shauku yetu pekee: watu wetu waokolewe!”",
-      "translation_quote": "“hili ndilo shauku yetu pekee: watu wetu waokolewe!”"
-    },
-    {
-      "location": "Paragraph 5",
-      "severity": "major",
-      "source_quote": "“stand for the Konkombas of this area, where Philip stood for the Greeks”",
-      "suggested_fix": "“kuwatetea Wakonkomba wa eneo hili, kama Filipo alivyowatetea Wayunani”",
-      "translation_quote": "“kuwatetea Wakonkomba wa eneo hili, kama Filipo alivyowatetea Wayunani”"
-    },
-    {
-      "location": "Paragraph 6",
-      "severity": "major",
-      "source_quote": "“who have come to meet us”",
-      "suggested_fix": "“ambavyo vimekuja kukutana nasi”",
-      "translation_quote": "“ambavyo vimekuja kututafuta”"
-    },
-    {
-      "location": "Paragraph 6",
-      "severity": "major",
-      "source_quote": "“One was even discovered by the latest youth team from America”",
-      "suggested_fix": "“Kijiji kimoja kiligunduliwa hata na timu ya vijana ya hivi karibuni kutoka Amerika”",
-      "translation_quote": "“Kijiji kimoja kiligunduliwa hata na timu ya vijana ya hivi karibuni kutoka Amerika”"
-    },
-    {
-      "location": "Paragraph 7",
-      "severity": "major",
-      "source_quote": "“They come bearing gifts, a chicken and a dozen yams is not an uncommon one.”",
-      "suggested_fix": "“Wanakuja wakiwa wamebeba zawadi; kuku mmoja na viazi vikuu kumi na viwili ni zawadi ya kawaida.”",
-      "translation_quote": "“Wanakuja wakiwa wamebeba zawadi; kuku mmoja na viazi vikuu kumi na viwili si zawadi isiyo ya kawaida.”"
-    },
-    {
-      "location": "Paragraph 8, opening",
-      "severity": "major",
-      "source_quote": "“these are actual words pled with me”",
-      "suggested_fix": "“haya ni maneno halisi waliyonisihi nayo”",
-      "translation_quote": "“haya ni maneno halisi waliyonisihi nayo”"
-    },
-    {
-      "location": "Paragraph 9",
-      "severity": "major",
-      "source_quote": "“Some of them we promise a one time visit to survey the situation.”",
-      "suggested_fix": "“Baadhi yao tunawaahidi ziara ya mara moja ili kutathmini hali.”",
-      "translation_quote": "“Kwa baadhi yao tunaahidi kutembelea mara moja ili kutathmini hali.”"
-    },
-    {
-      "location": "Paragraph 10",
-      "severity": "major",
-      "source_quote": "“We are faced with being a Philip but not being able to answer the many queries we get of people seeking to see Jesus.”",
-      "suggested_fix": "“Tunakabiliwa na hali ya kuwa kama Filipo lakini tusijibu maswali mengi ya watu wanaotafuta kumwona Yesu.”",
-      "translation_quote": "“Tunakabiliwa na hali ya kuwa Filipo lakini tusijibu maombi mengi ya watu wanaotafuta kumwona Yesu.”"
-    },
-    {
-      "location": "Paragraph 10",
-      "severity": "major",
-      "source_quote": "“It is not that I think that all of these people are 100% sincere”",
-      "suggested_fix": "“Si kwamba ninafikiri watu hawa wote ni waaminifu kwa asilimia 100”",
-      "translation_quote": "“Si kwamba ninafikiri watu hawa wote wana nia ya dhati kwa asilimia 100”"
-    },
-    {
-      "location": "Paragraph 10",
-      "severity": "major",
-      "source_quote": "“every soul is won through war”",
-      "suggested_fix": "“kila nafsi hushindwa katika vita”",
-      "translation_quote": "“kila nafsi hupatikana kwa njia ya vita”"
-    },
-    {
-      "location": "Paragraph 11, reference",
-      "severity": "major",
-      "source_quote": "“Romans 9:26 & Hosea 1:10”",
-      "suggested_fix": "“Warumi 9:26 na Hosea 1:10”",
-      "translation_quote": "“Warumi 9:26 & Hosea 1:10”"
-    },
-    {
-      "location": "Paragraph 12",
-      "severity": "major",
-      "source_quote": "“maximize the initial influence to its highest potential”",
-      "suggested_fix": "“kuongeza ushawishi wa mwanzo hadi kiwango chake cha juu zaidi”",
-      "translation_quote": "“kuongeza ushawishi wa mwanzo kwa kiwango chake cha juu zaidi”"
-    },
-    {
-      "location": "Paragraph 13",
-      "severity": "major",
-      "source_quote": "“child-like faith in Christ”",
-      "suggested_fix": "“imani ya kitoto kwa Kristo”",
-      "translation_quote": "“imani yao ya kitoto kwa Kristo”"
-    },
-    {
-      "location": "Paragraph 14",
-      "severity": "major",
-      "source_quote": "“many coming to Christ and changing the moral climate of a people forever”",
-      "suggested_fix": "“wengi wakimjia Kristo na kubadili hali ya maadili ya watu milele”",
-      "translation_quote": "“wengi wakimjia Kristo na kubadili hali ya maadili ya watu milele”"
-    },
-    {
-      "location": "Paragraph 15",
-      "severity": "major",
-      "source_quote": "“for the sake of Christ’s name among the Gentiles”",
-      "suggested_fix": "“kwa ajili ya jina la Kristo miongoni mwa watu wa Mataifa”",
-      "translation_quote": "“kwa ajili ya jina la Kristo miongoni mwa Mataifa”"
-    },
-    {
-      "location": "Paragraph 15",
-      "severity": "major",
-      "source_quote": "“God wills it.”",
-      "suggested_fix": "“Tunajua bila shaka kwamba Mungu anataka jambo hilo.”",
-      "translation_quote": "“Bila shaka tunajua kwamba Mungu anataka jambo hili.”"
-    },
-    {
-      "location": "Paragraph 15",
-      "severity": "major",
-      "source_quote": "“the calls for teaching that come our way”",
-      "suggested_fix": "“maombi ya kufundishwa yanayotufikia”",
-      "translation_quote": "“maombi yote ya mafundisho tunayopokea”"
+      "source_quote": "“He is the one who willingly gave all because He was unwilling that any should perish!”",
+      "suggested_fix": "Rejesha wazo la “gave all” kwa kuongeza “kila kitu”: “Yeye ndiye aliyejitoa kwa hiari na kutoa kila kitu kwa sababu hakutaka mtu yeyote apotee!”",
+      "translation_quote": "“Yeye ndiye aliyejitoa kwa hiari kwa sababu hakutaka mtu yeyote apotee!”"
     }
   ],
+  "finished_at": "2026-12-09T21:23:34+00:00",
   "id": "3f2840e6e00f58d846c03242772cf86f",
   "issue_id": "c438f95a-c3cd-46ee-bbd5-a2d904c41870",
   "language": "swa",
@@ -371,7 +224,7 @@
     }
   },
   "protected": false,
-  "quality_score": 70,
+  "quality_score": 92,
   "rejection_reason": "Audit the full candidate against the authoritative English and substantiate each finding",
   "review_attempts": 2,
   "review_model": "gpt-6-luna",
@@ -391,7 +244,7 @@
     "total_reserved_usd": 0.090635,
     "version": 1
   },
-  "status": "in_batch",
+  "status": "not_ready",
   "translation_attempts": 2,
   "translation_key": "1ae07d6abbad23e0f7048514d833e3b72bffad5e657a9c0b466c3004869e7667",
   "translation_model_actual": "gpt-6-luna"

@@ -1,0 +1,35 @@
+{
+  "findings": [
+    {
+      "location": "HTML, aya ya 3, nukuu kuhusu rehema",
+      "severity": "major",
+      "source_quote": "“Can my God His wrath forbear? Me, the chief of sinners, spare?”",
+      "suggested_fix": "“Je, Mungu wangu anaweza kuizuia ghadhabu yake? Je, anaweza kuniokoa mimi, mkuu wa wenye dhambi?”",
+      "translation_quote": "“Je, Mungu wangu anaweza kuizuia ghadhabu yake? Je, anaweza kuniokoa mimi, mkuu wa wenye dhambi?”"
+    },
+    {
+      "location": "HTML, aya ya 6, nukuu kuhusu imani ya Abrahamu",
+      "severity": "major",
+      "source_quote": "“until at length it could cast aside even the mountain of physical impossibility”",
+      "suggested_fix": "“mpaka hatimaye ikaweza kuondoa hata kizuizi kikubwa cha kutowezekana kimwili”",
+      "translation_quote": "“mpaka hatimaye ikaweza kuiondoa hata milima ya kutowezekana kimwili”"
+    },
+    {
+      "location": "HTML, aya ya 7, Isaya 52:8",
+      "severity": "major",
+      "source_quote": "“They shall see, eye to eye, when the Lord returneth to Zion” (Isa. 52:8).",
+      "suggested_fix": "“Wataona uso kwa uso, Bwana atakaporudi Sayuni” (Isa. 52:8).",
+      "translation_quote": "“Wataona, jicho kwa jicho, Bwana atakaporudi Sayuni” (Isa. 52:8)."
+    },
+    {
+      "location": "HTML, aya ya 8",
+      "severity": "major",
+      "source_quote": "“he is stirred from desire to desperation.”",
+      "suggested_fix": "“hamu yake huchochewa hadi kuwa shauku ya kukata tamaa.”",
+      "translation_quote": "“hamu hiyo huchochewa na kuwa shauku kubwa ya kukata tamaa.”"
+    }
+  ],
+  "outcome": "quality_rejection",
+  "reason": null,
+  "stage": "review2"
+}

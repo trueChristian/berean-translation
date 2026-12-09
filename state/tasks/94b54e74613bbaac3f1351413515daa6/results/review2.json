@@ -1,0 +1,38 @@
+{
+  "provenance": {
+    "model": "gpt-6-luna",
+    "request_id": "6e823f66-0283-471f-bbaa-b14bdf30d8a7",
+    "response_id": "chatcmpl-EtJHQAgBpMFJ2oeaD1Rbh7mfnU1Ww",
+    "usage": {
+      "completion_tokens": 871,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 735,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 5106,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 4003,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 5977
+    }
+  },
+  "received_at": "2026-12-09T21:23:43+00:00",
+  "result": {
+    "findings": [
+      {
+        "location": "पहला अनुच्छेद",
+        "severity": "minor",
+        "source_quote": "We thank God for the many letters of counsel and encouragement we have been receiving.",
+        "suggested_fix": "हम सलाह और प्रोत्साहन के उन अनेक पत्रों के लिए परमेश्वर का धन्यवाद करते हैं जो हमें मिलते रहे हैं।",
+        "translation_quote": "हमें सलाह और प्रोत्साहन के उन अनेक पत्रों के लिए परमेश्वर का धन्यवाद करते हैं जो हमें मिलते रहे हैं।"
+      }
+    ],
+    "findings_complete": true,
+    "passed": true,
+    "score": 98
+  }
+}

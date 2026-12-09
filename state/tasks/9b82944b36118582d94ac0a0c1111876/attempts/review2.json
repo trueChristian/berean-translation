@@ -1,0 +1,32 @@
+{
+  "received_at": "2026-12-09T21:23:44+00:00",
+  "response": {
+    "content": "{\"findings\":[{\"location\":\"Opening paragraph\",\"severity\":\"major\",\"source_quote\":\"“because of his UNWILLINGNESS for one thing. He was not willing that any should perish!”\",\"suggested_fix\":\"Replace «بسبب عدم رضاه عن أمر واحد» with wording that conveys that he was unwilling for one thing to happen, for example: «لأنه لم يشأ أمرًا واحدًا: أن يهلك أحد!»\",\"translation_quote\":\"«بسبب عدم رضاه عن أمر واحد. لم يشأ أن يهلك أحد!»\"}],\"findings_complete\":true,\"passed\":false,\"score\":93}",
+    "content_bytes": 568,
+    "content_evidence_truncated": false,
+    "content_sha256": "964e9291b77c1e91e7195de1e0d694c728e34332f85fb9a7372a1b62e11d59f7",
+    "finish_reason": "stop",
+    "model": "gpt-6-luna",
+    "outcome": "structured_response",
+    "provider_failure": null,
+    "usage": {
+      "completion_tokens": 613,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 474,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 9073,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 7970,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 9686
+    }
+  },
+  "review_attempts": 2,
+  "stage": "review2",
+  "translation_attempts": 2
+}

@@ -1,0 +1,32 @@
+{
+  "received_at": "2026-12-09T21:23:46+00:00",
+  "response": {
+    "content": "{\"findings\":[{\"location\":\"Первый абзац\",\"severity\":\"major\",\"source_quote\":\"Unless you are willing to take up a life of prayer and keep it until the close, you had just as well not take up the Christian profession.\",\"suggested_fix\":\"Если вы не готовы посвятить себя молитвенной жизни и оставаться верными ей до конца, вам лучше вовсе не исповедовать христианскую веру.\",\"translation_quote\":\"Если вы не готовы посвятить жизнь молитве и оставаться верными ей до самого конца, вам лучше вовсе не исповедовать христианство.\"},{\"location\":\"Стихотворение, первая строфа\",\"severity\":\"major\",\"source_quote\":\"The arm that holds the shield and hand that takes the crown;\",\"suggested_fix\":\"Рука, что держит щит, и рука, что принимает венец;\",\"translation_quote\":\"Рука, что держит щит, и кисть, что принимает венец;\"},{\"location\":\"Параграф «Взгляните на характер Иисуса»\",\"severity\":\"major\",\"source_quote\":\"As through the process of assimilation food is transformed into an active, living being\",\"suggested_fix\":\"Как пища в процессе усвоения становится частью живого, деятельного существа,\",\"translation_quote\":\"Подобно тому как в процессе усвоения пища превращается в живое, деятельное существо,\"},{\"location\":\"Стихотворение, вторая строфа\",\"severity\":\"major\",\"source_quote\":\"Christian, bow before thy God in fervent prayer,\",\"suggested_fix\":\"Христианин, преклонись перед Богом в усердной молитве,\",\"translation_quote\":\"Христианин, смиренно пади пред Богом в усердной молитве,\"}],\"findings_complete\":true,\"passed\":false,\"score\":90}",
+    "content_bytes": 2141,
+    "content_evidence_truncated": false,
+    "content_sha256": "3cbf17c85e3049052c4b6041f1541efe9fe78d726c33db666b45fcad71eae7a0",
+    "finish_reason": "stop",
+    "model": "gpt-6-luna",
+    "outcome": "structured_response",
+    "provider_failure": null,
+    "usage": {
+      "completion_tokens": 394,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 0,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 5548,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 4445,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 5942
+    }
+  },
+  "review_attempts": 2,
+  "stage": "review2",
+  "translation_attempts": 2
+}

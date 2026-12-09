@@ -5,7 +5,6 @@
   "autonomous_recovery": false,
   "base_html_sha256": null,
   "base_metadata_sha256": null,
-  "batch": "4b34087a94fc420fb3186f0bbc63314f",
   "campaign": "auto-6c199f742d26f47b500f94acd7b080da12ed2c765b6e472b6bea7fe78257e063",
   "created_at": "2026-12-04T10:59:01+00:00",
   "events": [
@@ -68,39 +67,39 @@
         },
         "total_tokens": 4437
       }
+    },
+    {
+      "model": "gpt-6-luna",
+      "stage": "review2",
+      "usage": {
+        "completion_tokens": 618,
+        "completion_tokens_details": {
+          "accepted_prediction_tokens": 0,
+          "audio_tokens": 0,
+          "reasoning_tokens": 512,
+          "rejected_prediction_tokens": 0
+        },
+        "prompt_tokens": 3179,
+        "prompt_tokens_details": {
+          "audio_tokens": 0,
+          "cache_write_tokens": 2076,
+          "cached_tokens": 1100
+        },
+        "total_tokens": 3797
+      }
     }
   ],
   "failure_kind": "structured_response",
   "findings": [
     {
-      "location": "HTML, paragraph 4",
-      "severity": "major",
-      "source_quote": "“we were sensing the need for a real breaking among us.”",
-      "suggested_fix": "“kjente vi behovet for en virkelig sønderknuselse blant oss.”",
-      "translation_quote": "“kjente vi behovet for at noe virkelig skulle bryte løs blant oss.”"
-    },
-    {
-      "location": "HTML, paragraph 5",
+      "location": "Avsnitt 7",
       "severity": "minor",
-      "source_quote": "“The youth began responding on Monday night.”",
-      "suggested_fix": "“Ungdommene begynte å gi respons mandag kveld.”",
-      "translation_quote": "“Ungdommene begynte å svare mandag kveld.”"
-    },
-    {
-      "location": "HTML, paragraph 6",
-      "severity": "major",
-      "source_quote": "“Souls who needed to be saved began to break under the convicting power of the assembly.”",
-      "suggested_fix": "“Mennesker som trengte å bli frelst, begynte å bli sønderknust under forsamlingens overbevisende kraft.”",
-      "translation_quote": "“Sjeler som trengte å bli frelst, begynte å bryte sammen under forsamlingens overbevisende kraft.”"
-    },
-    {
-      "location": "HTML, opening Scripture quotation",
-      "severity": "minor",
-      "source_quote": "“Sanctify ye a fast”",
-      "suggested_fix": "“Lys ut en faste”",
-      "translation_quote": "“Hold en faste”"
+      "source_quote": "“under the convicting power of the assembly”",
+      "suggested_fix": "Consider «under den overbevisende kraften som preget samlingen» to clarify the sense of conviction rather than persuasive ability.",
+      "translation_quote": "«under forsamlingens overbevisende kraft»"
     }
   ],
+  "finished_at": "2026-12-09T21:23:28+00:00",
   "id": "174a7bc5d16c87ed17583fb6d5c795dd",
   "issue_id": "c438f95a-c3cd-46ee-bbd5-a2d904c41870",
   "language": "nob",
@@ -189,7 +188,7 @@
     }
   },
   "protected": false,
-  "quality_score": 91,
+  "quality_score": 97,
   "rejection_reason": "Audit the full candidate against the authoritative English and substantiate each finding",
   "review_attempts": 2,
   "review_model": "gpt-6-luna",
@@ -209,7 +208,7 @@
     "total_reserved_usd": 0.08674,
     "version": 1
   },
-  "status": "in_batch",
+  "status": "complete",
   "translation_attempts": 2,
   "translation_key": "3d6a8ded98bbf0b438332f262e187421bea283903e9a86d37e263c39f353dec0",
   "translation_model_actual": "gpt-6-luna"

@@ -5,7 +5,6 @@
   "autonomous_recovery": false,
   "base_html_sha256": null,
   "base_metadata_sha256": null,
-  "batch": "4b34087a94fc420fb3186f0bbc63314f",
   "campaign": "auto-6c199f742d26f47b500f94acd7b080da12ed2c765b6e472b6bea7fe78257e063",
   "created_at": "2026-12-04T10:59:02+00:00",
   "events": [
@@ -68,25 +67,46 @@
         },
         "total_tokens": 5557
       }
+    },
+    {
+      "model": "gpt-6-luna",
+      "stage": "review2",
+      "usage": {
+        "completion_tokens": 686,
+        "completion_tokens_details": {
+          "accepted_prediction_tokens": 0,
+          "audio_tokens": 0,
+          "reasoning_tokens": 508,
+          "rejected_prediction_tokens": 0
+        },
+        "prompt_tokens": 4085,
+        "prompt_tokens_details": {
+          "audio_tokens": 0,
+          "cache_write_tokens": 2982,
+          "cached_tokens": 1100
+        },
+        "total_tokens": 4771
+      }
     }
   ],
   "failure_kind": "structured_response",
   "findings": [
     {
-      "location": "Second paragraph, definition of revival",
-      "severity": "major",
-      "source_quote": "“the quickening of the saints”",
-      "suggested_fix": "«at de hellige blir åndelig levendegjort»",
-      "translation_quote": "«at de hellige blir styrket»"
+      "location": "Image alt text",
+      "severity": "minor",
+      "source_quote": "An engraving of people gathered indoors around a seated woman.",
+      "suggested_fix": "Et kobberstikk av mennesker samlet innendørs rundt en sittende kvinne.",
+      "translation_quote": "Et stikk av mennesker samlet innendørs rundt en sittende kvinne."
     },
     {
-      "location": "Third paragraph, root-and-fruit description",
-      "severity": "major",
-      "source_quote": "“The quickening of the saints is the root”",
-      "suggested_fix": "«At de hellige blir åndelig levendegjort, er roten»",
-      "translation_quote": "«At de hellige blir styrket, er roten»"
+      "location": "Paragraph 5",
+      "severity": "minor",
+      "source_quote": "The conditions are laid out for those who seek God for the blessing of revival",
+      "suggested_fix": "Vilkårene for dem som søker Gud om vekkelsens velsignelse, blir lagt fram",
+      "translation_quote": "Vilkårene for dem som søker Gud om velsignelsen vekkelse, blir lagt fram"
     }
   ],
+  "finished_at": "2026-12-09T21:23:28+00:00",
   "id": "179e658201d9b24c51c37ce4a7f9df02",
   "issue_id": "c53b0f7b-c173-4882-b9b2-5e9fd1f4083d",
   "language": "nob",
@@ -175,7 +195,7 @@
     }
   },
   "protected": false,
-  "quality_score": 92,
+  "quality_score": 98,
   "rejection_reason": "Audit the full candidate against the authoritative English and substantiate each finding",
   "review_attempts": 2,
   "review_model": "gpt-6-luna",
@@ -195,7 +215,7 @@
     "total_reserved_usd": 0.087329,
     "version": 1
   },
-  "status": "in_batch",
+  "status": "complete",
   "translation_attempts": 2,
   "translation_key": "12cc101bdd4250f317db62b66c3a0232b43cb58aefe5d7efbc0fbb3e3ffa36be",
   "translation_model_actual": "gpt-6-luna"

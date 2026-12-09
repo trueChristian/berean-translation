@@ -1,0 +1,45 @@
+{
+  "provenance": {
+    "model": "gpt-6-luna",
+    "request_id": "9e938f09-561f-4f9d-988b-fd1c4de351bd",
+    "response_id": "chatcmpl-EtJK3vhFDy3vRW5qJhCqt6ncdq0Ci",
+    "usage": {
+      "completion_tokens": 859,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 672,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 9651,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 8548,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 10510
+    }
+  },
+  "received_at": "2026-12-09T21:23:30+00:00",
+  "result": {
+    "findings": [
+      {
+        "location": "پہلا خزانہ: ازدواجی یکجہتی، شوہر کی یقین دہانی",
+        "severity": "minor",
+        "source_quote": "“Over and over again he assures me that I am his first ministry.”",
+        "suggested_fix": "وہ بار بار مجھے یقین دلاتا ہے کہ میں اس کی اولین خدمت کا مرکز ہوں۔",
+        "translation_quote": "وہ بار بار مجھے یقین دلاتا ہے کہ میری خدمت اس کی اولین خدمت ہے۔"
+      },
+      {
+        "location": "بچوں کا کردار، سرگرمی کی مثال",
+        "severity": "minor",
+        "source_quote": "“for example greeting card making.”",
+        "suggested_fix": "مثلاً مبارک باد کے کارڈ بنانا۔",
+        "translation_quote": "مثلاً سلامی کارڈ بنانا۔"
+      }
+    ],
+    "findings_complete": true,
+    "passed": true,
+    "score": 97
+  }
+}

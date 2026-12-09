@@ -1,0 +1,14 @@
+{
+  "findings": [
+    {
+      "location": "HTML, paragraph 2",
+      "severity": "major",
+      "source_quote": "“Have you ever experienced a multitude of fervent men worshipping God together?”",
+      "suggested_fix": "החליפו את „מתפללים לאלוהים בהתלהבות” בניסוח המשמר את פעולת הפולחן, כגון „עובדים את אלוהים בהתלהבות יחד”.",
+      "translation_quote": "„האם אי פעם חוויתם קהל רב של גברים המתפללים לאלוהים בהתלהבות יחד?”"
+    }
+  ],
+  "outcome": "quality_rejection",
+  "reason": null,
+  "stage": "review2"
+}

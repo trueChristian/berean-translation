@@ -5,7 +5,6 @@
   "autonomous_recovery": false,
   "base_html_sha256": null,
   "base_metadata_sha256": null,
-  "batch": "4b34087a94fc420fb3186f0bbc63314f",
   "campaign": "auto-6c199f742d26f47b500f94acd7b080da12ed2c765b6e472b6bea7fe78257e063",
   "created_at": "2026-12-04T10:59:01+00:00",
   "events": [
@@ -68,18 +67,39 @@
         },
         "total_tokens": 6941
       }
+    },
+    {
+      "model": "gpt-6-luna",
+      "stage": "review2",
+      "usage": {
+        "completion_tokens": 591,
+        "completion_tokens_details": {
+          "accepted_prediction_tokens": 0,
+          "audio_tokens": 0,
+          "reasoning_tokens": 466,
+          "rejected_prediction_tokens": 0
+        },
+        "prompt_tokens": 5050,
+        "prompt_tokens_details": {
+          "audio_tokens": 0,
+          "cache_write_tokens": 3947,
+          "cached_tokens": 1100
+        },
+        "total_tokens": 5641
+      }
     }
   ],
   "failure_kind": "structured_response",
   "findings": [
     {
-      "location": "Paragraph beginning “Welcome to Sharpened Words”",
-      "severity": "major",
-      "source_quote": "“They stand for nothing.”",
-      "suggested_fix": "Replace «فهم لا يؤمنون بشيء» with «فهم لا يدافعون عن أي مبدأ» to preserve the source’s meaning that they have no convictions or principles.",
-      "translation_quote": "«فهم لا يؤمنون بشيء.»"
+      "location": "عطية الوقت، اقتباس مزمور 90:12",
+      "severity": "minor",
+      "source_quote": "“Teach us to number our days, that we may apply our hearts unto wisdom.”",
+      "suggested_fix": "«علّمنا أن نعدّ أيامنا، لكي نوجّه قلوبنا إلى الحكمة»",
+      "translation_quote": "«علّمنا أن نعد أيامنا، لكي نؤتى قلب حكمة»"
     }
   ],
+  "finished_at": "2026-12-09T21:23:33+00:00",
   "id": "38835b663520df500cb536ea97447ff2",
   "issue_id": "c438f95a-c3cd-46ee-bbd5-a2d904c41870",
   "language": "ara",
@@ -168,7 +188,7 @@
     }
   },
   "protected": false,
-  "quality_score": 93,
+  "quality_score": 98,
   "rejection_reason": "Audit the full candidate against the authoritative English and substantiate each finding",
   "review_attempts": 2,
   "review_model": "gpt-6-luna",
@@ -188,7 +208,7 @@
     "total_reserved_usd": 0.087895,
     "version": 1
   },
-  "status": "in_batch",
+  "status": "complete",
   "translation_attempts": 2,
   "translation_key": "8f371f05e1c6ed54ef4663869db5192163527843371f382fcfb7b64556c2ab39",
   "translation_model_actual": "gpt-6-luna"

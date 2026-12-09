@@ -1,0 +1,32 @@
+{
+  "received_at": "2026-12-09T21:23:42+00:00",
+  "response": {
+    "content": "{\"findings\":[{\"location\":\"Paragraph beginning “ওহ, আমার প্রিয় বোনেরা…”\",\"severity\":\"major\",\"source_quote\":\"Our times spent together are a concentrated sweetness that more than makes up for the time we are away from each other.\",\"suggested_fix\":\"Replace “যা পরস্পর থেকে দূরে থাকার সময়ের অভাবও পুষিয়ে দেয়” with “যা পরস্পর থেকে দূরে কাটানো সময়ের অভাবও পুষিয়ে দেয়” to convey that their time together compensates for the time they are apart.\",\"translation_quote\":\"একসঙ্গে কাটানো সময়গুলো ঘন স্নিগ্ধতায় ভরা, যা পরস্পর থেকে দূরে থাকার সময়ের অভাবও পুষিয়ে দেয়।\"}],\"findings_complete\":true,\"passed\":false,\"score\":93}",
+    "content_bytes": 1003,
+    "content_evidence_truncated": false,
+    "content_sha256": "60a61783a64d9b6187e7a78ca5f3472a86ceba97c40ad1db0241b31a9ef9ef4b",
+    "finish_reason": "stop",
+    "model": "gpt-6-luna",
+    "outcome": "structured_response",
+    "provider_failure": null,
+    "usage": {
+      "completion_tokens": 693,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 512,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 5177,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 4074,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 5870
+    }
+  },
+  "review_attempts": 2,
+  "stage": "review2",
+  "translation_attempts": 2
+}

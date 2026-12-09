@@ -1,0 +1,32 @@
+{
+  "received_at": "2026-12-09T21:23:46+00:00",
+  "response": {
+    "content": "{\"findings\":[{\"location\":\"Poem, first stanza\",\"severity\":\"minor\",\"source_quote\":\"Sometimes I’ve seen her …\",\"suggested_fix\":\"Иногда я видела её…\",\"translation_quote\":\"Иногда я вижу её…\"},{\"location\":\"Poem, first stanza\",\"severity\":\"minor\",\"source_quote\":\"Hungry, but not for food,\",\"suggested_fix\":\"Голодная, но не телом,\",\"translation_quote\":\"Голодная, но не от нехватки еды,\"}],\"findings_complete\":true,\"passed\":true,\"score\":97}",
+    "content_bytes": 508,
+    "content_evidence_truncated": false,
+    "content_sha256": "573d7b4e563dc4efe82cfb82eb5c0567ca1b7374af59e267536f4b4d06e296e8",
+    "finish_reason": "stop",
+    "model": "gpt-6-luna",
+    "outcome": "structured_response",
+    "provider_failure": null,
+    "usage": {
+      "completion_tokens": 859,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 721,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 2568,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 1465,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 3427
+    }
+  },
+  "review_attempts": 2,
+  "stage": "review2",
+  "translation_attempts": 2
+}

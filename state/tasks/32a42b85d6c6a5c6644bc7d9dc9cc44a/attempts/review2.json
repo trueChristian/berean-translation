@@ -1,0 +1,32 @@
+{
+  "received_at": "2026-12-09T21:23:32+00:00",
+  "response": {
+    "content": "{\"findings\":[{\"location\":\"Section 6, first paragraph\",\"severity\":\"major\",\"source_quote\":\"“We are then joining with an intercession at the right hand of God” and “his redemption as now carrying on by an intercession in heaven”\",\"suggested_fix\":\"Replace both instances of “תפילת ההפגעה” with a clear Hebrew equivalent for intercession, such as “תפילה למען אחרים”; for example: “אנו מצטרפים לתפילה למען אחרים שלצד ימינו של אלוהים” and “גאולתו, המתממשת כעת בתפילה למען אחרים בשמים”.\",\"translation_quote\":\"“אנו מצטרפים לתפילת ההפגעה שבימינו הימנית של אלוהים” and “גאולתו, המתממשת כעת בתפילת הפגעה בשמים”\"}],\"findings_complete\":true,\"passed\":false,\"score\":93}",
+    "content_bytes": 863,
+    "content_evidence_truncated": false,
+    "content_sha256": "023b4b7308b323c86242a841529092b6f31f99245f6dbf5b14a6de3a3b98fef2",
+    "finish_reason": "stop",
+    "model": "gpt-6-luna",
+    "outcome": "structured_response",
+    "provider_failure": null,
+    "usage": {
+      "completion_tokens": 1034,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 818,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 11961,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 10858,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 12995
+    }
+  },
+  "review_attempts": 2,
+  "stage": "review2",
+  "translation_attempts": 2
+}

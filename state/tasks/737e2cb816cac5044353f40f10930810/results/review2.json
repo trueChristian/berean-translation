@@ -1,0 +1,38 @@
+{
+  "provenance": {
+    "model": "gpt-6-luna",
+    "request_id": "e2255738-f606-4ec7-9b8e-0efb881e6d1e",
+    "response_id": "chatcmpl-EtJHKrxZhlpEC3ZfQA5T7Rw542oIk",
+    "usage": {
+      "completion_tokens": 787,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 710,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 6703,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 5600,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 7490
+    }
+  },
+  "received_at": "2026-12-09T21:23:39+00:00",
+  "result": {
+    "findings": [
+      {
+        "location": "title",
+        "severity": "minor",
+        "source_quote": "DYING TO LIVE",
+        "suggested_fix": "Sterf om te lewe",
+        "translation_quote": "STERWEND OM TE LEWE"
+      }
+    ],
+    "findings_complete": true,
+    "passed": true,
+    "score": 98
+  }
+}

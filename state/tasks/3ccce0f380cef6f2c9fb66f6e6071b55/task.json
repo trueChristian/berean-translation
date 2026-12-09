@@ -5,7 +5,6 @@
   "autonomous_recovery": false,
   "base_html_sha256": null,
   "base_metadata_sha256": null,
-  "batch": "4b34087a94fc420fb3186f0bbc63314f",
   "campaign": "auto-6c199f742d26f47b500f94acd7b080da12ed2c765b6e472b6bea7fe78257e063",
   "created_at": "2026-12-04T10:59:00+00:00",
   "events": [
@@ -68,32 +67,39 @@
         },
         "total_tokens": 4316
       }
+    },
+    {
+      "model": "gpt-6-luna",
+      "stage": "review2",
+      "usage": {
+        "completion_tokens": 799,
+        "completion_tokens_details": {
+          "accepted_prediction_tokens": 0,
+          "audio_tokens": 0,
+          "reasoning_tokens": 668,
+          "rejected_prediction_tokens": 0
+        },
+        "prompt_tokens": 3140,
+        "prompt_tokens_details": {
+          "audio_tokens": 0,
+          "cache_write_tokens": 2037,
+          "cached_tokens": 1100
+        },
+        "total_tokens": 3939
+      }
     }
   ],
   "failure_kind": "structured_response",
   "findings": [
     {
-      "location": "Poem, stanza 1, line 3",
-      "severity": "major",
-      "source_quote": "“The angry, the ugly, the frightened, confused;”",
-      "suggested_fix": "“Wenye hasira, wasio na mvuto, walioogopa, waliochanganyikiwa;”",
-      "translation_quote": "“Wenye hasira, wabaya, walioogopa, waliochanganyikiwa;”"
-    },
-    {
-      "location": "Poem, stanza 5, line 4",
-      "severity": "major",
-      "source_quote": "“The lesbian, the hippie just ‘tryin’ to be real,’”",
-      "suggested_fix": "“Msagaji, hippie anayejitahidi tu ‘kuwa halisi,’”",
-      "translation_quote": "“Msagaji, mhuni anayejitahidi tu ‘kuwa halisi,’”"
-    },
-    {
-      "location": "Poem, stanza 7, line 4",
+      "location": "Poem, paragraph 4, line 2",
       "severity": "minor",
-      "source_quote": "“A toy, or a promise of some special gift.”",
-      "suggested_fix": "“Kifaa cha kuchezea, au ahadi ya zawadi ya pekee.”",
-      "translation_quote": "“Toyi, au ahadi ya zawadi ya pekee.”"
+      "source_quote": "The druggie who stares with a sad, vacant eye;",
+      "suggested_fix": "Mraibu wa dawa za kulevya anayekodolea macho kwa huzuni, macho yake yakiwa matupu;",
+      "translation_quote": "Mraibu wa dawa za kulevya anayekodolea macho kwa huzuni na bila matumaini;"
     }
   ],
+  "finished_at": "2026-12-09T21:23:33+00:00",
   "id": "3ccce0f380cef6f2c9fb66f6e6071b55",
   "issue_id": "c2a74b77-fa78-5891-9aa5-a22f70c4515d",
   "language": "swa",
@@ -182,7 +188,7 @@
     }
   },
   "protected": false,
-  "quality_score": 92,
+  "quality_score": 98,
   "rejection_reason": "Audit the full candidate against the authoritative English and substantiate each finding",
   "review_attempts": 2,
   "review_model": "gpt-6-luna",
@@ -202,7 +208,7 @@
     "total_reserved_usd": 0.086551,
     "version": 1
   },
-  "status": "in_batch",
+  "status": "complete",
   "translation_attempts": 2,
   "translation_key": "7f266e5601f5fbf38bad3ce6b4e5863051c72e42822c7a369e05dee57ede5a04",
   "translation_model_actual": "gpt-6-luna"

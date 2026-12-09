@@ -1,0 +1,32 @@
+{
+  "received_at": "2026-12-09T21:23:46+00:00",
+  "response": {
+    "content": "{\"findings\":[{\"location\":\"Article paragraph beginning “Now I am not saying…”\",\"severity\":\"major\",\"source_quote\":\"Christ has designed marriage to be a ONE PERSON relationship. We are one flesh.\",\"suggested_fix\":\"مسیح نے شادی کو ایک وحدت کا رشتہ بنایا ہے۔ ہم ایک جسم ہیں۔\",\"translation_quote\":\"مسیح نے شادی کو ایک ہی شخص کا رشتہ بنایا ہے۔ ہم ایک جسم ہیں۔\"}],\"findings_complete\":true,\"passed\":false,\"score\":93}",
+    "content_bytes": 504,
+    "content_evidence_truncated": false,
+    "content_sha256": "72bd81f73b5b85929b60d28a9df3c284ccbe6797f042a7953f17fe14f9abcdc4",
+    "finish_reason": "stop",
+    "model": "gpt-6-luna",
+    "outcome": "structured_response",
+    "provider_failure": null,
+    "usage": {
+      "completion_tokens": 719,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 595,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 5160,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 4057,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 5879
+    }
+  },
+  "review_attempts": 2,
+  "stage": "review2",
+  "translation_attempts": 2
+}

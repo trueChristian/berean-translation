@@ -1,0 +1,45 @@
+{
+  "provenance": {
+    "model": "gpt-6-luna",
+    "request_id": "875ee63f-1da9-4714-b17b-adb1b77eccab",
+    "response_id": "chatcmpl-EtJJpGqy7yeMJ76beCKjTsC1dSFVB",
+    "usage": {
+      "completion_tokens": 874,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 600,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 7793,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 6690,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 8667
+    }
+  },
+  "received_at": "2026-12-09T21:23:27+00:00",
+  "result": {
+    "findings": [
+      {
+        "location": "Figure caption after images 4 and 5",
+        "severity": "minor",
+        "source_quote": "“the original manuscript ... left blank spaces and pages ... probably because they expected that later generations who would live godly in Christ Jesus would need to be added.”",
+        "suggested_fix": "Das Originalmanuskript der Hutterischen Chroniken ließ in der Märtyrertabelle Stellen und Seiten frei, vermutlich weil man erwartete, dass Märtyrer aus späteren Generationen, die in Christus Jesus gottselig leben würden, ergänzt werden müssten.",
+        "translation_quote": "„... vermutlich weil man erwartete, dass spätere Generationen, die in Christus Jesus gottselig leben würden, ergänzt werden müssten.“"
+      },
+      {
+        "location": "Paragraph about Mose Stoltzfus’s preaching ministry",
+        "severity": "minor",
+        "source_quote": "“Bro. Mose witnessed many new births and zealous commitments during that time.”",
+        "suggested_fix": "„Bruder Mose erlebte in jener Zeit viele geistliche Wiedergeburten und eifrige Hingabe.“",
+        "translation_quote": "„... erlebte Bruder Mose in jener Zeit viele neue Geburten und eifrige Hingabe.“"
+      }
+    ],
+    "findings_complete": true,
+    "passed": true,
+    "score": 97
+  }
+}

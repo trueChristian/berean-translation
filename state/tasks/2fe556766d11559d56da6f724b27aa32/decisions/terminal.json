@@ -1,0 +1,14 @@
+{
+  "findings": [
+    {
+      "location": "Abschnitt „Überströmende Liebe“, Zitat des Sohnes an seine Mutter",
+      "severity": "major",
+      "source_quote": "“My dear mother, I wish you the gracious, eternal, merciful Father, and the love of God, and the comfort of the Holy Ghost.”",
+      "suggested_fix": "„Meine liebe Mutter, ich wünsche dir die Gnade des ewigen, barmherzigen Vaters, die Liebe Gottes und den Trost des Heiligen Geistes.“",
+      "translation_quote": "„Meine liebe Mutter, ich wünsche dir den gnädigen, ewigen, barmherzigen Vater, die Liebe Gottes und den Trost des Heiligen Geistes.“"
+    }
+  ],
+  "outcome": "not_ready",
+  "reason": "Final review failed; a recovery continuation must pass admission",
+  "stage": "terminal"
+}

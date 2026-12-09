@@ -1,0 +1,32 @@
+{
+  "received_at": "2026-12-09T21:23:37+00:00",
+  "response": {
+    "content": "{\"findings\":[{\"location\":\"Absatz über die neue Charity-Ministries-Website\",\"severity\":\"minor\",\"source_quote\":\"“three thousand solid visits per month”\",\"suggested_fix\":\"„monatlich dreitausend tatsächliche Besuche“\",\"translation_quote\":\"„monatlich dreitausend Besuche“\"}],\"findings_complete\":true,\"passed\":true,\"score\":97}",
+    "content_bytes": 334,
+    "content_evidence_truncated": false,
+    "content_sha256": "85c19927483b4e3e3d86ca22b10ea9abf307da90a070165ff7226e9994cace13",
+    "finish_reason": "stop",
+    "model": "gpt-6-luna",
+    "outcome": "structured_response",
+    "provider_failure": null,
+    "usage": {
+      "completion_tokens": 606,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 512,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 6680,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 5577,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 7286
+    }
+  },
+  "review_attempts": 2,
+  "stage": "review2",
+  "translation_attempts": 2
+}

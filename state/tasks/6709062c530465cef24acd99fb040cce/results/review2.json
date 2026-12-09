@@ -1,0 +1,45 @@
+{
+  "provenance": {
+    "model": "gpt-6-luna",
+    "request_id": "a6947f66-fc0d-4b47-914a-83b2156680c1",
+    "response_id": "chatcmpl-EtJGQTQUdsWzZYHcN0mf3syQf7nI0",
+    "usage": {
+      "completion_tokens": 1180,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 935,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 8536,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 7433,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 9716
+    }
+  },
+  "received_at": "2026-12-09T21:23:38+00:00",
+  "result": {
+    "findings": [
+      {
+        "location": "Paragraph under “HIS PARENTS” describing the historical setting",
+        "severity": "major",
+        "source_quote": "“Anti-slavery issues threatened to plunge the nation into a grievous civil war.”",
+        "suggested_fix": "Replace with: “סוגיות ההתנגדות לעבדות איימו להטיל את האומה למלחמת אזרחים קשה.”",
+        "translation_quote": "“סוגיית העבדות איימה להטיל את האומה למלחמת אזרחים קשה.”"
+      },
+      {
+        "location": "Paragraph under “HIS TRAINING AT HOME” describing the family’s church life",
+        "severity": "major",
+        "source_quote": "“The normal Sunday morning service was also in the day’s activities”",
+        "suggested_fix": "Replace “תפילת יום ראשון הרגילה” with “אספת יום ראשון בבוקר” so this refers to the regular worship service, not specifically a prayer.",
+        "translation_quote": "“גם תפילת יום ראשון הרגילה נכללה בפעילויות היום”"
+      }
+    ],
+    "findings_complete": true,
+    "passed": false,
+    "score": 92
+  }
+}

@@ -1,0 +1,32 @@
+{
+  "received_at": "2026-12-09T21:23:43+00:00",
+  "response": {
+    "content": "{\"findings\":[{\"location\":\"HTML, paragraph beginning “Я не утверждаю…”\",\"severity\":\"major\",\"source_quote\":\"Christ has designed marriage to be a ONE PERSON relationship. We are one flesh.\",\"suggested_fix\":\"Заменить «Христос задумал брак как союз ОДНОГО ЧЕЛОВЕКА С ДРУГИМ» на формулировку, сохраняющую смысл подчеркнутого единства: «Христос задумал брак как отношения, в которых двое становятся ОДНИМ ЦЕЛЫМ».\",\"translation_quote\":\"Христос задумал брак как союз ОДНОГО ЧЕЛОВЕКА С ДРУГИМ. Мы — одна плоть.\"},{\"location\":\"HTML, абзац, начинающийся «О, дорогие сестры…»\",\"severity\":\"major\",\"source_quote\":\"We can’t out-give God.\",\"suggested_fix\":\"«Нам не превзойти Бога в щедрости.»\",\"translation_quote\":\"Богу не переплюнуть в щедрости.\"}],\"findings_complete\":true,\"passed\":false,\"score\":88}",
+    "content_bytes": 1124,
+    "content_evidence_truncated": false,
+    "content_sha256": "126c1a515b0901d53ff761e26672c16c9852031a974d5141591f38829072e06d",
+    "finish_reason": "stop",
+    "model": "gpt-6-luna",
+    "outcome": "structured_response",
+    "provider_failure": null,
+    "usage": {
+      "completion_tokens": 1014,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 757,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 4872,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 3769,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 5886
+    }
+  },
+  "review_attempts": 2,
+  "stage": "review2",
+  "translation_attempts": 2
+}

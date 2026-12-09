@@ -1,0 +1,49 @@
+{
+  "findings": [
+    {
+      "location": "Aya ya kwanza",
+      "severity": "major",
+      "source_quote": "“He is the one, and the only one who WILLINGLY gave up everything he had, because of his UNWILLINGNESS for one thing.”",
+      "suggested_fix": "Badilisha sentensi ya kwanza iwe: “Yeye ndiye pekee aliyejitoa kwa HIARI na kuacha kila kitu alichokuwa nacho, kwa sababu HAKUTAKA jambo moja litokee.”",
+      "translation_quote": "“Yeye ndiye, na ndiye pekee, aliyejitoa kwa HIARI na kuacha kila kitu alichokuwa nacho, kwa sababu HAKUTAKA jambo moja litokee.”"
+    },
+    {
+      "location": "Aya ya kwanza",
+      "severity": "major",
+      "source_quote": "“because of His desire that all would come to repentance”",
+      "suggested_fix": "Badilisha “shauku yake” kuwa “hamu yake” au “tamaa yake” katika sehemu hii, ili kueleza kwamba Kristo alitamani wote wafikie toba.",
+      "translation_quote": "“kwa sababu ya shauku yake kwamba wote wafikie toba”"
+    },
+    {
+      "location": "Aya ya kwanza",
+      "severity": "major",
+      "source_quote": "“by abandoning everything that would hinder us and by pouring our lives out in the pursuit of what He died to achieve; an open path to God for all of mankind.”",
+      "suggested_fix": "Rekebisha mwisho uwe: “kwa kuacha kila kitu kinachotuzuia na kuyamwaga maisha yetu katika jitihada za kufanikisha jambo alilokufa kulipata: njia iliyo wazi kwa wanadamu wote kumfikia Mungu.”",
+      "translation_quote": "“kwa kuacha kila kitu kinachotuzuia na kumwaga maisha yetu katika kutimiza jambo alilokufa ili kulipata: njia iliyo wazi kwa wanadamu wote kumfikia Mungu.”"
+    },
+    {
+      "location": "Aya ya kwanza, nukuu ya maombi",
+      "severity": "major",
+      "source_quote": "“when You gave Your life and by that gift totally purchased their redemption!”",
+      "suggested_fix": "Tafsiri kwa ufasaha kwamba Mungu alitoa uhai wake na kwa zawadi hiyo akalipia kikamilifu ukombozi wao; kwa mfano: “ulitoa uhai wako na kwa zawadi hiyo ukalipia kikamilifu ukombozi wao!”",
+      "translation_quote": "“ulitoa uhai wako na kwa zawadi hiyo ukawanunulia kabisa ukombozi wao!”"
+    },
+    {
+      "location": "Aya ya pili baada ya nukuu ya Warumi 10:1",
+      "severity": "major",
+      "source_quote": "“We feel keenly the fact that we are not here alone. Many of you are laboring with us in heart and in prayer.”",
+      "suggested_fix": "Tafsiri “laboring with us” kama kufanya kazi/kushiriki nasi, si kushiriki nasi kwa moyo tu; kwa mfano: “Wengi wenu mnafanya kazi pamoja nasi kwa moyo na kwa maombi.”",
+      "translation_quote": "“Wengi wenu mnashiriki nasi katika kazi hii kwa moyo na kwa maombi.”"
+    },
+    {
+      "location": "Aya ya mwisho kabla ya saini",
+      "severity": "major",
+      "source_quote": "“He is the one who willingly gave all because He was unwilling that any should perish!”",
+      "suggested_fix": "Rejesha wazo la “gave all” kwa kuongeza “kila kitu”: “Yeye ndiye aliyejitoa kwa hiari na kutoa kila kitu kwa sababu hakutaka mtu yeyote apotee!”",
+      "translation_quote": "“Yeye ndiye aliyejitoa kwa hiari kwa sababu hakutaka mtu yeyote apotee!”"
+    }
+  ],
+  "outcome": "not_ready",
+  "reason": "Final review failed; a recovery continuation must pass admission",
+  "stage": "terminal"
+}

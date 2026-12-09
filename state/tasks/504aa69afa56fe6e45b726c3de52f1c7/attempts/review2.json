@@ -1,0 +1,32 @@
+{
+  "received_at": "2026-12-09T21:23:36+00:00",
+  "response": {
+    "content": "{\"findings\":[{\"location\":\"HTML, second poem stanza, line 4\",\"severity\":\"minor\",\"source_quote\":\"In swelling symphony it sang,\",\"suggested_fix\":\"Likaimba kama simfonia inayozidi kuvuma,\",\"translation_quote\":\"Likaimba katika sauti kuu zinazozidi kujaa,\"},{\"location\":\"HTML, third poem stanza, final line\",\"severity\":\"minor\",\"source_quote\":\"A long, cruel thorn is all there be.\",\"suggested_fix\":\"Kilichobaki ni mwiba mrefu na katili tu.\",\"translation_quote\":\"Kilichobaki ni mwiba mrefu na mkali tu.\"}],\"findings_complete\":true,\"passed\":true,\"score\":96}",
+    "content_bytes": 548,
+    "content_evidence_truncated": false,
+    "content_sha256": "ef2c55133706162c9060f6f8ec7773906f0eccc65424ea5a27448316d34e98c3",
+    "finish_reason": "stop",
+    "model": "gpt-6-luna",
+    "outcome": "structured_response",
+    "provider_failure": null,
+    "usage": {
+      "completion_tokens": 1001,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 836,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 2198,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 1095,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 3199
+    }
+  },
+  "review_attempts": 2,
+  "stage": "review2",
+  "translation_attempts": 2
+}

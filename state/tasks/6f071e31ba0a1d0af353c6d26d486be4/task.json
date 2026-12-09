@@ -5,7 +5,6 @@
   "autonomous_recovery": false,
   "base_html_sha256": null,
   "base_metadata_sha256": null,
-  "batch": "4b34087a94fc420fb3186f0bbc63314f",
   "campaign": "auto-6c199f742d26f47b500f94acd7b080da12ed2c765b6e472b6bea7fe78257e063",
   "created_at": "2026-12-04T10:59:01+00:00",
   "events": [
@@ -68,18 +67,39 @@
         },
         "total_tokens": 8791
       }
+    },
+    {
+      "model": "gpt-6-luna",
+      "stage": "review2",
+      "usage": {
+        "completion_tokens": 797,
+        "completion_tokens_details": {
+          "accepted_prediction_tokens": 0,
+          "audio_tokens": 0,
+          "reasoning_tokens": 688,
+          "rejected_prediction_tokens": 0
+        },
+        "prompt_tokens": 5957,
+        "prompt_tokens_details": {
+          "audio_tokens": 0,
+          "cache_write_tokens": 4854,
+          "cached_tokens": 1100
+        },
+        "total_tokens": 6754
+      }
     }
   ],
   "failure_kind": "structured_response",
   "findings": [
     {
-      "location": "Η λαγνεία της σάρκας, παράγραφος",
-      "severity": "major",
-      "source_quote": "Tell them the story of the Israelites who were so lustful that they ate quail before it was cooked.",
-      "suggested_fix": "Πείτε τους την ιστορία των Ισραηλιτών που είχαν τόσο ακόρεστη επιθυμία ώστε έφαγαν ορτύκια πριν ψηθούν.",
-      "translation_quote": "Πείτε τους την ιστορία των Ισραηλιτών που ήταν τόσο λαίμαργοι ώστε έφαγαν ορτύκια πριν ψηθούν."
+      "location": "The Lust for Flesh paragraph",
+      "severity": "minor",
+      "source_quote": "As the children sit down for family devotions",
+      "suggested_fix": "Όταν τα παιδιά καθίσουν για την οικογενειακή τους πνευματική ώρα",
+      "translation_quote": "Όταν τα παιδιά καθίσουν για την οικογενειακή τους λατρεία"
     }
   ],
+  "finished_at": "2026-12-09T21:23:39+00:00",
   "id": "6f071e31ba0a1d0af353c6d26d486be4",
   "issue_id": "c438f95a-c3cd-46ee-bbd5-a2d904c41870",
   "language": "ell",
@@ -168,7 +188,7 @@
     }
   },
   "protected": false,
-  "quality_score": 93,
+  "quality_score": 98,
   "rejection_reason": "Audit the full candidate against the authoritative English and substantiate each finding",
   "review_attempts": 2,
   "review_model": "gpt-6-luna",
@@ -188,7 +208,7 @@
     "total_reserved_usd": 0.087899,
     "version": 1
   },
-  "status": "in_batch",
+  "status": "complete",
   "translation_attempts": 2,
   "translation_key": "8f371f05e1c6ed54ef4663869db5192163527843371f382fcfb7b64556c2ab39",
   "translation_model_actual": "gpt-6-luna"

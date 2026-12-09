@@ -5,7 +5,6 @@
   "autonomous_recovery": false,
   "base_html_sha256": null,
   "base_metadata_sha256": null,
-  "batch": "4b34087a94fc420fb3186f0bbc63314f",
   "campaign": "auto-6c199f742d26f47b500f94acd7b080da12ed2c765b6e472b6bea7fe78257e063",
   "created_at": "2026-12-04T10:59:00+00:00",
   "events": [
@@ -68,18 +67,39 @@
         },
         "total_tokens": 21582
       }
+    },
+    {
+      "model": "gpt-6-luna",
+      "stage": "review2",
+      "usage": {
+        "completion_tokens": 934,
+        "completion_tokens_details": {
+          "accepted_prediction_tokens": 0,
+          "audio_tokens": 0,
+          "reasoning_tokens": 812,
+          "rejected_prediction_tokens": 0
+        },
+        "prompt_tokens": 14365,
+        "prompt_tokens_details": {
+          "audio_tokens": 0,
+          "cache_write_tokens": 13262,
+          "cached_tokens": 1100
+        },
+        "total_tokens": 15299
+      }
     }
   ],
   "failure_kind": "structured_response",
   "findings": [
     {
-      "location": "Bagian David Janzen, subbagian “Kompromi,” kutipan Ibrani 11:35–38",
-      "severity": "major",
-      "source_quote": "“... they were stoned, they were sawn asunder, were tempted, were slain with the sword ...”",
-      "suggested_fix": "Tambahkan “dicobai” di antara “digergaji” dan “dibunuh dengan pedang” agar seluruh rincian kutipan sumber tercakup.",
-      "translation_quote": "“Mereka dilempari batu, digergaji, dibunuh dengan pedang; mereka mengembara ...”"
+      "location": "Dean Taylor section, paragraph beginning “Bagaimana kita dapat menjadi…”",
+      "severity": "minor",
+      "source_quote": "God cannot change the person you or I are pretending to be.",
+      "suggested_fix": "Allah tidak dapat mengubah pribadi yang sedang kita pura-purakan, baik diri Anda maupun diri saya.",
+      "translation_quote": "Allah tidak dapat mengubah diri Anda atau saya yang hanya pura-pura kita menjadi."
     }
   ],
+  "finished_at": "2026-12-09T21:23:29+00:00",
   "id": "189b36441e96ef88b6c1fb91b0ba91a7",
   "issue_id": "c2131dad-e542-435d-b25f-41b6106cc717",
   "language": "ind",
@@ -168,7 +188,7 @@
     }
   },
   "protected": false,
-  "quality_score": 94,
+  "quality_score": 96,
   "rejection_reason": "Audit the full candidate against the authoritative English and substantiate each finding",
   "review_attempts": 2,
   "review_model": "gpt-6-luna",
@@ -188,7 +208,7 @@
     "total_reserved_usd": 0.129934,
     "version": 1
   },
-  "status": "in_batch",
+  "status": "complete",
   "translation_attempts": 2,
   "translation_key": "c4eb6698e827e1d9719f1560e4b8296fdd26758e7655716392923848db736545",
   "translation_model_actual": "gpt-6-luna"

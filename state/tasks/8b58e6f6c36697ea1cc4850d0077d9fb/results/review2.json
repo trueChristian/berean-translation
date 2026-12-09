@@ -1,0 +1,38 @@
+{
+  "provenance": {
+    "model": "gpt-6-luna",
+    "request_id": "4bc5fd28-4b59-4e3f-aa67-426281a5e35e",
+    "response_id": "chatcmpl-EtJLTejTdIJYpBQWPguxE6w788aEz",
+    "usage": {
+      "completion_tokens": 1068,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 925,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 4365,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 3262,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 5433
+    }
+  },
+  "received_at": "2026-12-09T21:23:42+00:00",
+  "result": {
+    "findings": [
+      {
+        "location": "HTML, paragraph 4, quotation beginning “Blessed collapse of all self-confidence”",
+        "severity": "major",
+        "source_quote": "the all-sufficient One, Who came to be my life",
+        "suggested_fix": "Replace “সেই সর্বসক্ষমজন, যিনি আমার জীবন” with “সেইজন, যিনি আমার জন্য সর্বতোভাবে যথেষ্ট এবং আমার জীবন” to convey that God is wholly sufficient, not merely capable.",
+        "translation_quote": "সেই সর্বসক্ষমজন, যিনি আমার জীবন"
+      }
+    ],
+    "findings_complete": true,
+    "passed": false,
+    "score": 94
+  }
+}

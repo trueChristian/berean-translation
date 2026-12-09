@@ -5,7 +5,6 @@
   "autonomous_recovery": false,
   "base_html_sha256": null,
   "base_metadata_sha256": null,
-  "batch": "4b34087a94fc420fb3186f0bbc63314f",
   "campaign": "auto-6c199f742d26f47b500f94acd7b080da12ed2c765b6e472b6bea7fe78257e063",
   "created_at": "2026-12-04T10:59:01+00:00",
   "events": [
@@ -68,25 +67,31 @@
         },
         "total_tokens": 6119
       }
+    },
+    {
+      "model": "gpt-6-luna",
+      "stage": "review2",
+      "usage": {
+        "completion_tokens": 689,
+        "completion_tokens_details": {
+          "accepted_prediction_tokens": 0,
+          "audio_tokens": 0,
+          "reasoning_tokens": 651,
+          "rejected_prediction_tokens": 0
+        },
+        "prompt_tokens": 4468,
+        "prompt_tokens_details": {
+          "audio_tokens": 0,
+          "cache_write_tokens": 3365,
+          "cached_tokens": 1100
+        },
+        "total_tokens": 5157
+      }
     }
   ],
   "failure_kind": "structured_response",
-  "findings": [
-    {
-      "location": "正文，第一组建议列表最后一项",
-      "severity": "major",
-      "source_quote": "The lost will be convicted and pointed to the cross.",
-      "suggested_fix": "将“失丧的人会受感动，转向十字架”改为“失丧的人会知罪，并被引向十字架”。",
-      "translation_quote": "失丧的人会受感动，转向十字架；"
-    },
-    {
-      "location": "正文末段",
-      "severity": "minor",
-      "source_quote": "Lord, open our eyes!",
-      "suggested_fix": "删除末尾多余的右引号，使句末为“主啊，求你开我们的眼睛！”",
-      "translation_quote": "主啊，求你开我们的眼睛！”"
-    }
-  ],
+  "findings": [],
+  "finished_at": "2026-12-09T21:23:29+00:00",
   "id": "1b65f0d79619e7da3718793ce6d168e2",
   "issue_id": "c438f95a-c3cd-46ee-bbd5-a2d904c41870",
   "language": "cmn",
@@ -175,7 +180,7 @@
     }
   },
   "protected": false,
-  "quality_score": 93,
+  "quality_score": 98,
   "rejection_reason": "Audit the full candidate against the authoritative English and substantiate each finding",
   "review_attempts": 2,
   "review_model": "gpt-6-luna",
@@ -195,7 +200,7 @@
     "total_reserved_usd": 0.087509,
     "version": 1
   },
-  "status": "in_batch",
+  "status": "complete",
   "translation_attempts": 2,
   "translation_key": "cab7d2acf99710444bfa1190b39026e286fe9ef9ec86f8769344724330f06e1c",
   "translation_model_actual": "gpt-6-luna"

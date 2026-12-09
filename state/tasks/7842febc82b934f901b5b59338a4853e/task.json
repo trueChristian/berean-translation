@@ -5,7 +5,6 @@
   "autonomous_recovery": false,
   "base_html_sha256": null,
   "base_metadata_sha256": null,
-  "batch": "4b34087a94fc420fb3186f0bbc63314f",
   "campaign": "auto-6c199f742d26f47b500f94acd7b080da12ed2c765b6e472b6bea7fe78257e063",
   "created_at": "2026-12-04T10:59:01+00:00",
   "events": [
@@ -68,18 +67,40 @@
         },
         "total_tokens": 18812
       }
+    },
+    {
+      "model": "gpt-6-luna",
+      "stage": "review2",
+      "usage": {
+        "completion_tokens": 136,
+        "completion_tokens_details": {
+          "accepted_prediction_tokens": 0,
+          "audio_tokens": 0,
+          "reasoning_tokens": 0,
+          "rejected_prediction_tokens": 0
+        },
+        "prompt_tokens": 12486,
+        "prompt_tokens_details": {
+          "audio_tokens": 0,
+          "cache_write_tokens": 11383,
+          "cached_tokens": 1100
+        },
+        "total_tokens": 12622
+      }
     }
   ],
-  "failure_kind": "structured_response",
+  "failure": "Final review failed; a recovery continuation must pass admission",
+  "failure_kind": "quality_rejection",
   "findings": [
     {
-      "location": "HTML, paragraph under “ازدواجی محبت اور یگانگت”",
+      "location": "حوالہ: شہادت کے بارے میں آخری چیلنج",
       "severity": "major",
-      "source_quote": "their fellowship with the Father and His Son was so sweet",
-      "suggested_fix": "سب سے پہلے، میں نے دیکھا کہ آسمانی باپ اور اُس کے بیٹے کے ساتھ اُن کی رفاقت اتنی شیریں تھی کہ وہ شوہر اور بیوی ہونے کے باوجود ایک دوسرے کو خداوند میں بھائی اور بہن کہتے تھے۔",
-      "translation_quote": "باپ اور اس کے بیٹے کے ساتھ ان کی رفاقت اتنی شیریں تھی"
+      "source_quote": "If the rapture was going to take care of everything, then why are people being martyred today?",
+      "suggested_fix": "اگر اُٹھا لیے جانے کا واقعہ ہر چیز کا خیال رکھنے والا ہوتا، تو آج لوگ شہید کیوں ہو رہے ہیں؟",
+      "translation_quote": "اگر اچک لیے جانے کا واقعہ ہر چیز کا خیال رکھنے والا تھا، تو آج لوگ شہید کیوں ہو رہے ہیں؟"
     }
   ],
+  "finished_at": "2026-12-09T21:23:40+00:00",
   "id": "7842febc82b934f901b5b59338a4853e",
   "issue_id": "c438f95a-c3cd-46ee-bbd5-a2d904c41870",
   "language": "urd",
@@ -188,7 +209,7 @@
     "total_reserved_usd": 0.092028,
     "version": 1
   },
-  "status": "in_batch",
+  "status": "not_ready",
   "translation_attempts": 2,
   "translation_key": "4468639ec2400a34780dcfb3fda63579ddb914c21a503f8b30fa0936e34b818d",
   "translation_model_actual": "gpt-6-luna"

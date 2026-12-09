@@ -5,7 +5,6 @@
   "autonomous_recovery": false,
   "base_html_sha256": null,
   "base_metadata_sha256": null,
-  "batch": "4b34087a94fc420fb3186f0bbc63314f",
   "campaign": "auto-6c199f742d26f47b500f94acd7b080da12ed2c765b6e472b6bea7fe78257e063",
   "created_at": "2026-12-04T10:59:00+00:00",
   "events": [
@@ -68,18 +67,46 @@
         },
         "total_tokens": 11275
       }
+    },
+    {
+      "model": "gpt-6-luna",
+      "stage": "review2",
+      "usage": {
+        "completion_tokens": 874,
+        "completion_tokens_details": {
+          "accepted_prediction_tokens": 0,
+          "audio_tokens": 0,
+          "reasoning_tokens": 600,
+          "rejected_prediction_tokens": 0
+        },
+        "prompt_tokens": 7793,
+        "prompt_tokens_details": {
+          "audio_tokens": 0,
+          "cache_write_tokens": 6690,
+          "cached_tokens": 1100
+        },
+        "total_tokens": 8667
+      }
     }
   ],
   "failure_kind": "structured_response",
   "findings": [
     {
-      "location": "HTML, first paragraph",
-      "severity": "major",
-      "source_quote": "Experiencing a challenging new level of brotherhood, we have already been stretched in many ways.",
-      "suggested_fix": "Wir erleben eine neue, herausfordernde Ebene der Bruderschaft und sind dadurch bereits in vielerlei Hinsicht herausgefordert worden.",
-      "translation_quote": "Wir erleben eine neue, herausfordernde Ebene der Bruderschaft und sind bereits in vielerlei Hinsicht über uns hinausgewachsen."
+      "location": "Figure caption after images 4 and 5",
+      "severity": "minor",
+      "source_quote": "“the original manuscript ... left blank spaces and pages ... probably because they expected that later generations who would live godly in Christ Jesus would need to be added.”",
+      "suggested_fix": "Das Originalmanuskript der Hutterischen Chroniken ließ in der Märtyrertabelle Stellen und Seiten frei, vermutlich weil man erwartete, dass Märtyrer aus späteren Generationen, die in Christus Jesus gottselig leben würden, ergänzt werden müssten.",
+      "translation_quote": "„... vermutlich weil man erwartete, dass spätere Generationen, die in Christus Jesus gottselig leben würden, ergänzt werden müssten.“"
+    },
+    {
+      "location": "Paragraph about Mose Stoltzfus’s preaching ministry",
+      "severity": "minor",
+      "source_quote": "“Bro. Mose witnessed many new births and zealous commitments during that time.”",
+      "suggested_fix": "„Bruder Mose erlebte in jener Zeit viele geistliche Wiedergeburten und eifrige Hingabe.“",
+      "translation_quote": "„... erlebte Bruder Mose in jener Zeit viele neue Geburten und eifrige Hingabe.“"
     }
   ],
+  "finished_at": "2026-12-09T21:23:27+00:00",
   "id": "0ad2aa5492e2cf2cfa96a4d262bc07c8",
   "issue_id": "c2a74b77-fa78-5891-9aa5-a22f70c4515d",
   "language": "deu",
@@ -168,7 +195,7 @@
     }
   },
   "protected": false,
-  "quality_score": 94,
+  "quality_score": 97,
   "rejection_reason": "Audit the full candidate against the authoritative English and substantiate each finding",
   "review_attempts": 2,
   "review_model": "gpt-6-luna",
@@ -188,7 +215,7 @@
     "total_reserved_usd": 0.08956,
     "version": 1
   },
-  "status": "in_batch",
+  "status": "complete",
   "translation_attempts": 2,
   "translation_key": "9184927b7a4c294565a402290556b06c1e5e5ab034e88bf9c2f1bfa1747e4f57",
   "translation_model_actual": "gpt-6-luna"

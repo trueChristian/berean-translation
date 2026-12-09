@@ -1,0 +1,32 @@
+{
+  "received_at": "2026-12-09T21:23:35+00:00",
+  "response": {
+    "content": "{\"findings\":[{\"location\":\"Poem, third stanza\",\"severity\":\"minor\",\"source_quote\":\"Drowning in sorrow of mind —\",\"suggested_fix\":\"Verdrinkend in geestelijk verdriet —\",\"translation_quote\":\"Verdrinkend in verdriet van geest —\"}],\"findings_complete\":true,\"passed\":true,\"score\":98}",
+    "content_bytes": 282,
+    "content_evidence_truncated": false,
+    "content_sha256": "6873093be1346418ac1fa74f4aec5701fed19d017d544bb76cf24afbf38c5358",
+    "finish_reason": "stop",
+    "model": "gpt-6-luna",
+    "outcome": "structured_response",
+    "provider_failure": null,
+    "usage": {
+      "completion_tokens": 657,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 570,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 2517,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 1414,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 3174
+    }
+  },
+  "review_attempts": 2,
+  "stage": "review2",
+  "translation_attempts": 2
+}

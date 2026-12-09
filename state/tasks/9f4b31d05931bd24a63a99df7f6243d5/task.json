@@ -5,7 +5,6 @@
   "autonomous_recovery": false,
   "base_html_sha256": null,
   "base_metadata_sha256": null,
-  "batch": "4b34087a94fc420fb3186f0bbc63314f",
   "campaign": "auto-6c199f742d26f47b500f94acd7b080da12ed2c765b6e472b6bea7fe78257e063",
   "created_at": "2026-12-04T10:59:00+00:00",
   "events": [
@@ -68,25 +67,47 @@
         },
         "total_tokens": 11763
       }
-    }
-  ],
-  "failure_kind": "structured_response",
-  "findings": [
-    {
-      "location": "Article paragraphs on renewed groups and persecution; “جدول الشهداء” paragraph",
-      "severity": "major",
-      "source_quote": "“like all renewed Anabaptist groups”; “Anabaptists all over Europe suffered terrible persecution”; “Anabaptist martyrs”",
-      "suggested_fix": "Replace “المعمدانية” / “المعمدانيين” in these references with conventional Arabic forms for Anabaptists, such as “الأنابابتية” / “الأنابابتست”، preserving the distinction from Baptists.",
-      "translation_quote": "“مثل جميع الجماعات المعمدانية المتجددة”; “عانى المعمدانيون ... اضطهادًا رهيبًا”; “الشهداء المعمدانيين”"
     },
     {
-      "location": "Quotation attributed to Jeronime Käls, second paragraph",
-      "severity": "major",
-      "source_quote": "“Satan comes upon us like a roaring lion or a wolf at nightfall.”",
-      "suggested_fix": "Change “كأسد زائر” to “كأسد زائرٍ يزمجر” or another faithful rendering of “a roaring lion.”",
-      "translation_quote": "“الشيطان يأتي علينا كأسد زائر أو ذئب عند حلول الظلام”"
+      "model": "gpt-6-luna",
+      "stage": "review2",
+      "usage": {
+        "completion_tokens": 987,
+        "completion_tokens_details": {
+          "accepted_prediction_tokens": 0,
+          "audio_tokens": 0,
+          "reasoning_tokens": 744,
+          "rejected_prediction_tokens": 0
+        },
+        "prompt_tokens": 7971,
+        "prompt_tokens_details": {
+          "audio_tokens": 0,
+          "cache_write_tokens": 6868,
+          "cached_tokens": 1100
+        },
+        "total_tokens": 8958
+      }
     }
   ],
+  "failure": "Final review failed; a recovery continuation must pass admission",
+  "failure_kind": "quality_rejection",
+  "findings": [
+    {
+      "location": "الفقرة التي تبدأ «كان الإخوة الذين تركوا تلك الفراغات...»",
+      "severity": "major",
+      "source_quote": "“One of their own, a Hutterite martyr and missionary years ago”",
+      "suggested_fix": "استبدل «وكان لأحد أبنائهم، وهو شهيد هوتريتي ومرسل قبل سنوات» بـ«وكان لأحدهم، وهو شهيد هوتريتي ومرسل قبل سنوات»",
+      "translation_quote": "«وكان لأحد أبنائهم، وهو شهيد هوتريتي ومرسل قبل سنوات»"
+    },
+    {
+      "location": "الاقتباس في رسالة جيرونيمه كيلز، الفقرة الثالثة",
+      "severity": "minor",
+      "source_quote": "“The fat cattle have already been butchered”",
+      "suggested_fix": "استبدل «لقد ذُبحت العجول السمينة» بـ«لقد ذُبحت الماشية السمينة»",
+      "translation_quote": "«لقد ذُبحت العجول السمينة»"
+    }
+  ],
+  "finished_at": "2026-12-09T21:23:45+00:00",
   "id": "9f4b31d05931bd24a63a99df7f6243d5",
   "issue_id": "c2a74b77-fa78-5891-9aa5-a22f70c4515d",
   "language": "ara",
@@ -175,7 +196,7 @@
     }
   },
   "protected": false,
-  "quality_score": 88,
+  "quality_score": 93,
   "rejection_reason": "Audit the full candidate against the authoritative English and substantiate each finding",
   "review_attempts": 2,
   "review_model": "gpt-6-luna",
@@ -195,7 +216,7 @@
     "total_reserved_usd": 0.089566,
     "version": 1
   },
-  "status": "in_batch",
+  "status": "not_ready",
   "translation_attempts": 2,
   "translation_key": "9184927b7a4c294565a402290556b06c1e5e5ab034e88bf9c2f1bfa1747e4f57",
   "translation_model_actual": "gpt-6-luna"

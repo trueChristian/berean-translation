@@ -1,0 +1,14 @@
+{
+  "findings": [
+    {
+      "location": "title; paragraph 3; final paragraph",
+      "severity": "major",
+      "source_quote": "“Those Who Die Win”; “those who die win”; “only those who die win.”",
+      "suggested_fix": "Use מי שמת מנצח for the title and both instances in the article, preserving the source’s emphasis that those who undergo death win.",
+      "translation_quote": "המתים הם המנצחים; המתים הם המנצחים"
+    }
+  ],
+  "outcome": "quality_rejection",
+  "reason": null,
+  "stage": "review2"
+}

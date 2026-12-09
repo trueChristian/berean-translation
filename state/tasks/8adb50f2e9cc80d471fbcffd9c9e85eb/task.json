@@ -5,7 +5,6 @@
   "autonomous_recovery": false,
   "base_html_sha256": null,
   "base_metadata_sha256": null,
-  "batch": "4b34087a94fc420fb3186f0bbc63314f",
   "campaign": "auto-6c199f742d26f47b500f94acd7b080da12ed2c765b6e472b6bea7fe78257e063",
   "created_at": "2026-12-04T10:59:02+00:00",
   "events": [
@@ -68,32 +67,40 @@
         },
         "total_tokens": 10996
       }
+    },
+    {
+      "model": "gpt-6-luna",
+      "stage": "review2",
+      "usage": {
+        "completion_tokens": 1024,
+        "completion_tokens_details": {
+          "accepted_prediction_tokens": 0,
+          "audio_tokens": 0,
+          "reasoning_tokens": 891,
+          "rejected_prediction_tokens": 0
+        },
+        "prompt_tokens": 6990,
+        "prompt_tokens_details": {
+          "audio_tokens": 0,
+          "cache_write_tokens": 5887,
+          "cached_tokens": 1100
+        },
+        "total_tokens": 8014
+      }
     }
   ],
-  "failure_kind": "structured_response",
+  "failure": "Final review failed; a recovery continuation must pass admission",
+  "failure_kind": "quality_rejection",
   "findings": [
     {
-      "location": "অনুচ্ছেদ: “আমরা কীভাবে পরিত্রাণ পেতে পারি?”—রোমীয় ১০-এর উদ্ধৃতি",
+      "location": "“আমি পরিত্রাণ পেয়েছি কি না, কীভাবে জানব?” অংশ, দ্বিতীয় অনুচ্ছেদ",
       "severity": "major",
-      "source_quote": "“How then shall they call on Him in whom they have not believed? And how shall they believe in Him whom they have not heard?”",
-      "suggested_fix": "উদ্ধৃতির দ্বিতীয় প্রশ্নটি মূলের অর্থে সংশোধন করুন: “তাঁর কথা না শুনলে তারা কীভাবে তাঁর ওপর বিশ্বাস করবে?”",
-      "translation_quote": "“তাহলে যাঁর ওপর তারা বিশ্বাস করেনি, তাঁকে কীভাবে ডাকবে? আর যাঁর কথা তারা শোনেনি, তাঁতে কীভাবে বিশ্বাস করবে?”"
-    },
-    {
-      "location": "অনুচ্ছেদ: “আমি পরিত্রাণ পেয়েছি কি না, কীভাবে জানব?”—যিহিষ্কেল ৩৬-এর উদ্ধৃতি",
-      "severity": "major",
-      "source_quote": "“I will give you a new heart and put a new spirit within you; I will take the heart of stone out of your flesh and give you a heart of flesh.”",
-      "suggested_fix": "উদ্ধৃতির প্রথম অংশটি উৎসের অর্থ অনুযায়ী সংশোধন করুন: “আমি তোমাদের একটি নতুন হৃদয় দেব এবং তোমাদের মধ্যে একটি নতুন আত্মা স্থাপন করব; তোমাদের দেহ থেকে পাথরের হৃদয় সরিয়ে তোমাদের মাংসের হৃদয় দেব।”",
-      "translation_quote": "“আমি তোমাদের একটি নতুন হৃদয় দেব এবং তোমাদের মধ্যে নতুন আত্মা রাখব; তোমাদের দেহ থেকে পাথরের হৃদয় সরিয়ে তোমাদের মাংসের হৃদয় দেব।”"
-    },
-    {
-      "location": "অনুচ্ছেদ: “আমি পরিত্রাণ পেয়েছি কি না, কীভাবে জানব?”—যিহিষ্কেল ৩৬-এর উদ্ধৃতি",
-      "severity": "major",
-      "source_quote": "“I will put My Spirit within you and cause you to walk in my statutes, and you will keep my judgments and do them.”",
-      "suggested_fix": "“আমার বিধিসমূহ অনুসারে চলতে তোমাদের পরিচালিত করব; তোমরা আমার বিধানগুলি পালন করবে ও সেগুলি কার্যকর করবে।”",
-      "translation_quote": "“আমি তোমাদের মধ্যে আমার আত্মা রাখব এবং তোমাদের আমার বিধি অনুসারে চলতে পরিচালিত করব; তোমরা আমার শাসনবিধি মেনে চলবে এবং তা পালন করবে।”"
+      "source_quote": "“The unconverted sinner can never overcome sin”",
+      "suggested_fix": "“অপরিবর্তিত পাপী কখনো পাপকে জয় করতে পারে না”",
+      "translation_quote": "“অনুতাপহীন পাপী কখনো পাপকে জয় করতে পারে না”"
     }
   ],
+  "finished_at": "2026-12-09T21:23:42+00:00",
   "id": "8adb50f2e9cc80d471fbcffd9c9e85eb",
   "issue_id": "c9a9c184-9c75-4029-a839-f6082d61542d",
   "language": "ben",
@@ -182,7 +189,7 @@
     }
   },
   "protected": false,
-  "quality_score": 91,
+  "quality_score": 94,
   "rejection_reason": "Audit the full candidate against the authoritative English and substantiate each finding",
   "review_attempts": 2,
   "review_model": "gpt-6-luna",
@@ -202,7 +209,7 @@
     "total_reserved_usd": 0.088739,
     "version": 1
   },
-  "status": "in_batch",
+  "status": "not_ready",
   "translation_attempts": 2,
   "translation_key": "9758af7100223c5c3bec547da78ad616c7ad21b722b0cacb8f044ed094e2dee1",
   "translation_model_actual": "gpt-6-luna"

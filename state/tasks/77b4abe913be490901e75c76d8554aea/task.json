@@ -5,7 +5,6 @@
   "autonomous_recovery": false,
   "base_html_sha256": null,
   "base_metadata_sha256": null,
-  "batch": "4b34087a94fc420fb3186f0bbc63314f",
   "campaign": "auto-6c199f742d26f47b500f94acd7b080da12ed2c765b6e472b6bea7fe78257e063",
   "created_at": "2026-12-04T10:59:01+00:00",
   "events": [
@@ -68,25 +67,46 @@
         },
         "total_tokens": 6010
       }
+    },
+    {
+      "model": "gpt-6-luna",
+      "stage": "review2",
+      "usage": {
+        "completion_tokens": 842,
+        "completion_tokens_details": {
+          "accepted_prediction_tokens": 0,
+          "audio_tokens": 0,
+          "reasoning_tokens": 689,
+          "rejected_prediction_tokens": 0
+        },
+        "prompt_tokens": 4281,
+        "prompt_tokens_details": {
+          "audio_tokens": 0,
+          "cache_write_tokens": 3178,
+          "cached_tokens": 1100
+        },
+        "total_tokens": 5123
+      }
     }
   ],
   "failure_kind": "structured_response",
   "findings": [
     {
-      "location": "HTML, paragraph 3",
-      "severity": "major",
+      "location": "Paragraph 4",
+      "severity": "minor",
       "source_quote": "the carnal mind and God’s mind",
-      "suggested_fix": "देहधारी मन के बजाय “शारीरिक मन” या “सांसारिक मन” लिखें, ताकि carnal mind का आशय बना रहे।",
-      "translation_quote": "देहधारी मन और परमेश्वर के मन"
+      "suggested_fix": "«देहपरायण मन और परमेश्वर के मन»",
+      "translation_quote": "शारीरिक मन और परमेश्वर के मन"
     },
     {
-      "location": "HTML, paragraph 3",
+      "location": "Paragraph 7",
       "severity": "minor",
-      "source_quote": "a doormat for people to walk on",
-      "suggested_fix": "“लोगों के पैरों तले आने वाली पायदान मात्र” के बजाय “लोगों के पैरों तले बिछी पायदान/चटाई जैसा” लिखें।",
-      "translation_quote": "लोगों के पैरों तले आने वाली पायदान मात्र"
+      "source_quote": "with their utter lack of self-consciousness",
+      "suggested_fix": "«जिनमें आत्म-सचेतनता का सर्वथा अभाव होता है»",
+      "translation_quote": "जिनमें आत्म-चेतना बिल्कुल नहीं होती"
     }
   ],
+  "finished_at": "2026-12-09T21:23:40+00:00",
   "id": "77b4abe913be490901e75c76d8554aea",
   "issue_id": "c438f95a-c3cd-46ee-bbd5-a2d904c41870",
   "language": "hin",
@@ -175,7 +195,7 @@
     }
   },
   "protected": false,
-  "quality_score": 92,
+  "quality_score": 97,
   "rejection_reason": "Audit the full candidate against the authoritative English and substantiate each finding",
   "review_attempts": 2,
   "review_model": "gpt-6-luna",
@@ -195,7 +215,7 @@
     "total_reserved_usd": 0.087274,
     "version": 1
   },
-  "status": "in_batch",
+  "status": "complete",
   "translation_attempts": 2,
   "translation_key": "1f3fe66541e73ac4ea8c732986be1ee399774a76373add6ab6661ac83d409c96",
   "translation_model_actual": "gpt-6-luna"

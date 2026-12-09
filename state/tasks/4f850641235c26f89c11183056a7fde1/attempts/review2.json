@@ -1,0 +1,32 @@
+{
+  "received_at": "2026-12-09T21:23:36+00:00",
+  "response": {
+    "content": "{\"findings\":[{\"location\":\"2 Peter quotation, paragraph under “যদি কোনো সদ্‌গুণ থাকে...”\",\"severity\":\"major\",\"source_quote\":\"“...His divine power hath given unto us all things that pertain unto life and godliness, through the knowledge of him that hath called us to glory and virtue...”\",\"suggested_fix\":\"“...তাঁর ঐশ্বরিক শক্তি তাঁকে জানার মাধ্যমে জীবন ও ভক্তির জন্য প্রয়োজনীয় সমস্ত কিছু আমাদের দিয়েছেন—তিনি আমাদের মহিমা ও সদ্‌গুণের জন্য আহ্বান করেছেন...”\",\"translation_quote\":\"“...তাঁর ঐশ্বরিক শক্তি আমাদের জীবন ও ভক্তির জন্য প্রয়োজনীয় সমস্ত কিছু দিয়েছেন, যিনি আমাদের নিজের মহিমা ও সদ্‌গুণের দ্বারা আহ্বান করেছেন তাঁকে জানার মাধ্যমে...”\"},{\"location\":\"Second paragraph under “যা কিছু মনোরম...”\",\"severity\":\"minor\",\"source_quote\":\"“a few stacks of old snow tires nearby”\",\"suggested_fix\":\"“কাছেই পুরোনো তুষার-চলার টায়ারের কয়েকটি স্তূপ ছিল”\",\"translation_quote\":\"“কাছেই পুরোনো শীতের টায়ারের কয়েকটি স্তূপ ছিল”\"}],\"findings_complete\":true,\"passed\":false,\"score\":92}",
+    "content_bytes": 1733,
+    "content_evidence_truncated": false,
+    "content_sha256": "b4cced6fe4762ee4eca6dea36a3299786013bb90003fe9c87d056987f7af5ab5",
+    "finish_reason": "stop",
+    "model": "gpt-6-luna",
+    "outcome": "structured_response",
+    "provider_failure": null,
+    "usage": {
+      "completion_tokens": 942,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 648,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 12361,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 11258,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 13303
+    }
+  },
+  "review_attempts": 2,
+  "stage": "review2",
+  "translation_attempts": 2
+}

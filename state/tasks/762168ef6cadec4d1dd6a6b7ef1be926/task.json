@@ -5,7 +5,6 @@
   "autonomous_recovery": false,
   "base_html_sha256": null,
   "base_metadata_sha256": null,
-  "batch": "4b34087a94fc420fb3186f0bbc63314f",
   "campaign": "auto-6c199f742d26f47b500f94acd7b080da12ed2c765b6e472b6bea7fe78257e063",
   "created_at": "2026-12-04T10:59:02+00:00",
   "events": [
@@ -68,32 +67,61 @@
         },
         "total_tokens": 5877
       }
+    },
+    {
+      "model": "gpt-6-luna",
+      "stage": "review2",
+      "usage": {
+        "completion_tokens": 417,
+        "completion_tokens_details": {
+          "accepted_prediction_tokens": 0,
+          "audio_tokens": 0,
+          "reasoning_tokens": 0,
+          "rejected_prediction_tokens": 0
+        },
+        "prompt_tokens": 4192,
+        "prompt_tokens_details": {
+          "audio_tokens": 0,
+          "cache_write_tokens": 3089,
+          "cached_tokens": 1100
+        },
+        "total_tokens": 4609
+      }
     }
   ],
-  "failure_kind": "structured_response",
+  "failure": "Final review failed; a recovery continuation must pass admission",
+  "failure_kind": "quality_rejection",
   "findings": [
     {
-      "location": "HTML, paragraph 7, quoted Scripture (Isa. 52:8)",
+      "location": "HTML, aya ya 3, nukuu kuhusu rehema",
       "severity": "major",
-      "source_quote": "“They shall see, eye to eye, when the Lord returneth to Zion”",
-      "suggested_fix": "“Wataona jicho kwa jicho, Bwana atakaporudi Sayuni”",
-      "translation_quote": "“Wataonana uso kwa uso, Bwana atakaporudi Sayuni”"
+      "source_quote": "“Can my God His wrath forbear? Me, the chief of sinners, spare?”",
+      "suggested_fix": "“Je, Mungu wangu anaweza kuizuia ghadhabu yake? Je, anaweza kuniokoa mimi, mkuu wa wenye dhambi?”",
+      "translation_quote": "“Je, Mungu wangu anaweza kuizuia ghadhabu yake? Je, anaweza kuniokoa mimi, mkuu wa wenye dhambi?”"
     },
     {
-      "location": "HTML, paragraph 6, quotation in “The Dynamics of Prayer”",
+      "location": "HTML, aya ya 6, nukuu kuhusu imani ya Abrahamu",
       "severity": "major",
-      "source_quote": "“When the improbable had become the impossible”",
-      "suggested_fix": "“Jambo lililoonekana kuwa lisilowezekana lilipokuwa lisilowezekana kabisa”",
-      "translation_quote": "“Jambo lisilowezekana lilipokuwa lisilowezekana kabisa”"
+      "source_quote": "“until at length it could cast aside even the mountain of physical impossibility”",
+      "suggested_fix": "“mpaka hatimaye ikaweza kuondoa hata kizuizi kikubwa cha kutowezekana kimwili”",
+      "translation_quote": "“mpaka hatimaye ikaweza kuiondoa hata milima ya kutowezekana kimwili”"
     },
     {
-      "location": "HTML, paragraph 9, final paragraph",
-      "severity": "minor",
-      "source_quote": "“a pure heart”",
-      "suggested_fix": "“moyo safi”",
-      "translation_quote": "“moyo mweupe”"
+      "location": "HTML, aya ya 7, Isaya 52:8",
+      "severity": "major",
+      "source_quote": "“They shall see, eye to eye, when the Lord returneth to Zion” (Isa. 52:8).",
+      "suggested_fix": "“Wataona uso kwa uso, Bwana atakaporudi Sayuni” (Isa. 52:8).",
+      "translation_quote": "“Wataona, jicho kwa jicho, Bwana atakaporudi Sayuni” (Isa. 52:8)."
+    },
+    {
+      "location": "HTML, aya ya 8",
+      "severity": "major",
+      "source_quote": "“he is stirred from desire to desperation.”",
+      "suggested_fix": "“hamu yake huchochewa hadi kuwa shauku ya kukata tamaa.”",
+      "translation_quote": "“hamu hiyo huchochewa na kuwa shauku kubwa ya kukata tamaa.”"
     }
   ],
+  "finished_at": "2026-12-09T21:23:40+00:00",
   "id": "762168ef6cadec4d1dd6a6b7ef1be926",
   "issue_id": "c53b0f7b-c173-4882-b9b2-5e9fd1f4083d",
   "language": "swa",
@@ -182,7 +210,7 @@
     }
   },
   "protected": false,
-  "quality_score": 92,
+  "quality_score": 90,
   "rejection_reason": "Audit the full candidate against the authoritative English and substantiate each finding",
   "review_attempts": 2,
   "review_model": "gpt-6-luna",
@@ -202,7 +230,7 @@
     "total_reserved_usd": 0.087315,
     "version": 1
   },
-  "status": "in_batch",
+  "status": "not_ready",
   "translation_attempts": 2,
   "translation_key": "12cc101bdd4250f317db62b66c3a0232b43cb58aefe5d7efbc0fbb3e3ffa36be",
   "translation_model_actual": "gpt-6-luna"

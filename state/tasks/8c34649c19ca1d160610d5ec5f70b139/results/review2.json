@@ -1,0 +1,45 @@
+{
+  "provenance": {
+    "model": "gpt-6-luna",
+    "request_id": "60660d6d-67ec-4d65-9a2a-6abb240e927f",
+    "response_id": "chatcmpl-EtJM7TgdcQrciGdkUQG0goFQcYMwf",
+    "usage": {
+      "completion_tokens": 976,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 742,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 6653,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 5550,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 7629
+    }
+  },
+  "received_at": "2026-12-09T21:23:43+00:00",
+  "result": {
+    "findings": [
+      {
+        "location": "Первый абзац, цитата Галатам 2:20",
+        "severity": "major",
+        "source_quote": "“I am crucified with Christ: nevertheless I live; yet not I, but Christ liveth in me”",
+        "suggested_fix": "«Я распят с Христом, но живу; и уже не я живу, но живёт во мне Христос»",
+        "translation_quote": "«Я распят с Христом, и уже не я живу, но живёт во мне Христос»"
+      },
+      {
+        "location": "Абзац с цитатой А. У. Тозера, первое предложение цитаты",
+        "severity": "major",
+        "source_quote": "“The new cross lets Adam live without interfering in his life.”",
+        "suggested_fix": "«Новый крест позволяет Адаму жить и не вмешивается в его жизнь»",
+        "translation_quote": "«Новый крест позволяет Адаму жить, не вмешиваясь в его жизнь»"
+      }
+    ],
+    "findings_complete": true,
+    "passed": false,
+    "score": 91
+  }
+}

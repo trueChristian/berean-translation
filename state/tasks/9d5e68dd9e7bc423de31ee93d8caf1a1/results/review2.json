@@ -1,0 +1,45 @@
+{
+  "provenance": {
+    "model": "gpt-6-luna",
+    "request_id": "f120838f-2c84-4f37-a762-445476e98fb5",
+    "response_id": "chatcmpl-EtJGIxIEbPVdBmAfesBF59SEt2C3f",
+    "usage": {
+      "completion_tokens": 1182,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 1023,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 2430,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 1327,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 3612
+    }
+  },
+  "received_at": "2026-12-09T21:23:45+00:00",
+  "result": {
+    "findings": [
+      {
+        "location": "Poem, stanza 5, line 2",
+        "severity": "minor",
+        "source_quote": "Such retribution fitting, just,",
+        "suggested_fix": "So ’n gepaste, regverdige beloning,",
+        "translation_quote": "So ’n gepaste, regverdige vergelding,"
+      },
+      {
+        "location": "Poem, stanza 7, line 2",
+        "severity": "minor",
+        "source_quote": "And yet My words explain away?",
+        "suggested_fix": "En redeneer julle My woorde tog weg?",
+        "translation_quote": "En verduidelik julle tog my woorde weg?"
+      }
+    ],
+    "findings_complete": true,
+    "passed": true,
+    "score": 97
+  }
+}

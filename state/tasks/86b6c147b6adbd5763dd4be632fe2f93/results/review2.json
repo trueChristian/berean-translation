@@ -1,0 +1,38 @@
+{
+  "provenance": {
+    "model": "gpt-6-luna",
+    "request_id": "cb59c810-fa00-4be8-8899-c750c186c85c",
+    "response_id": "chatcmpl-EtJGIevZ3h0fjcDPAtMHdwU64xVXI",
+    "usage": {
+      "completion_tokens": 600,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 512,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 4189,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 3086,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 4789
+    }
+  },
+  "received_at": "2026-12-09T21:23:42+00:00",
+  "result": {
+    "findings": [
+      {
+        "location": "Paragraph 8",
+        "severity": "minor",
+        "source_quote": "he is stirred from desire to desperation",
+        "suggested_fix": "word hy van verlange tot desperaatheid gedryf",
+        "translation_quote": "word hy van verlange tot ’n dringende verlange gedryf"
+      }
+    ],
+    "findings_complete": true,
+    "passed": true,
+    "score": 98
+  }
+}

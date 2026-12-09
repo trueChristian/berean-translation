@@ -1,0 +1,21 @@
+{
+  "findings": [
+    {
+      "location": "HTML, second poem stanza, line 4",
+      "severity": "minor",
+      "source_quote": "In swelling symphony it sang,",
+      "suggested_fix": "Likaimba kama simfonia inayozidi kuvuma,",
+      "translation_quote": "Likaimba katika sauti kuu zinazozidi kujaa,"
+    },
+    {
+      "location": "HTML, third poem stanza, final line",
+      "severity": "minor",
+      "source_quote": "A long, cruel thorn is all there be.",
+      "suggested_fix": "Kilichobaki ni mwiba mrefu na katili tu.",
+      "translation_quote": "Kilichobaki ni mwiba mrefu na mkali tu."
+    }
+  ],
+  "outcome": "complete",
+  "reason": null,
+  "stage": "terminal"
+}

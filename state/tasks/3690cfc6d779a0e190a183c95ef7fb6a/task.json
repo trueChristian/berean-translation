@@ -5,7 +5,6 @@
   "autonomous_recovery": false,
   "base_html_sha256": null,
   "base_metadata_sha256": null,
-  "batch": "4b34087a94fc420fb3186f0bbc63314f",
   "campaign": "auto-6c199f742d26f47b500f94acd7b080da12ed2c765b6e472b6bea7fe78257e063",
   "created_at": "2026-12-04T10:59:00+00:00",
   "events": [
@@ -68,18 +67,46 @@
         },
         "total_tokens": 13198
       }
+    },
+    {
+      "model": "gpt-6-luna",
+      "stage": "review2",
+      "usage": {
+        "completion_tokens": 723,
+        "completion_tokens_details": {
+          "accepted_prediction_tokens": 0,
+          "audio_tokens": 0,
+          "reasoning_tokens": 512,
+          "rejected_prediction_tokens": 0
+        },
+        "prompt_tokens": 8748,
+        "prompt_tokens_details": {
+          "audio_tokens": 0,
+          "cache_write_tokens": 7645,
+          "cached_tokens": 1100
+        },
+        "total_tokens": 9471
+      }
     }
   ],
   "failure_kind": "structured_response",
   "findings": [
     {
-      "location": "Paragraph beginning “The minister at Bon Homme”; paragraph beginning “There were many interesting things”",
-      "severity": "major",
-      "source_quote": "“The minister at Bon Homme entered carrying an old wooden box”; “one of the ministers drew [the comet] in the margins in 1585”",
-      "suggested_fix": "Replace “পরিচারক” with “উপাসনাসভার পরিচর্যাকারী” or another contextually accurate term for a church minister in both places; for example, “বন হোমের উপাসনাসভার পরিচর্যাকারী” and “একজন পরিচর্যাকারী” (or the same chosen term).",
-      "translation_quote": "“বন হোমের পরিচারক একটি পুরোনো কাঠের বাক্স হাতে নিয়ে ঢুকলেন”; “১৫৮৫ সালে একজন পরিচারক পাতার প্রান্তে যে ধূমকেতুটি এঁকেছিলেন”"
+      "location": "Opening paragraph",
+      "severity": "minor",
+      "source_quote": "Experiencing a challenging new level of brotherhood, we have already been stretched in many ways.",
+      "suggested_fix": "ভ্রাতৃত্বের এক কঠিন নতুন মাত্রার অভিজ্ঞতার মধ্য দিয়ে আমরা ইতিমধ্যেই নানাভাবে পরীক্ষিত হয়েছি।",
+      "translation_quote": "ভ্রাতৃত্বের এক কঠিন নতুন মাত্রার অভিজ্ঞতার মধ্য দিয়ে আমরা ইতিমধ্যেই নানাভাবে প্রসারিত হয়েছি।"
+    },
+    {
+      "location": "Final issue-summary paragraph",
+      "severity": "minor",
+      "source_quote": "two complementary articles on the high calling of being a keeper of the home",
+      "suggested_fix": "ঘর সামলানোর উচ্চ আহ্বান নিয়ে দুটি পরিপূরক প্রবন্ধ",
+      "translation_quote": "ঘরের রক্ষক হওয়ার উচ্চ আহ্বান নিয়ে দুটি পরিপূরক প্রবন্ধ"
     }
   ],
+  "finished_at": "2026-12-09T21:23:33+00:00",
   "id": "3690cfc6d779a0e190a183c95ef7fb6a",
   "issue_id": "c2a74b77-fa78-5891-9aa5-a22f70c4515d",
   "language": "ben",
@@ -168,7 +195,7 @@
     }
   },
   "protected": false,
-  "quality_score": 93,
+  "quality_score": 97,
   "rejection_reason": "Audit the full candidate against the authoritative English and substantiate each finding",
   "review_attempts": 2,
   "review_model": "gpt-6-luna",
@@ -188,7 +215,7 @@
     "total_reserved_usd": 0.089568,
     "version": 1
   },
-  "status": "in_batch",
+  "status": "complete",
   "translation_attempts": 2,
   "translation_key": "9184927b7a4c294565a402290556b06c1e5e5ab034e88bf9c2f1bfa1747e4f57",
   "translation_model_actual": "gpt-6-luna"

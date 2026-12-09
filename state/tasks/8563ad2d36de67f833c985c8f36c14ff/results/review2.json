@@ -1,0 +1,38 @@
+{
+  "provenance": {
+    "model": "gpt-6-luna",
+    "request_id": "1e7d07aa-97be-4e12-8690-77a482377a65",
+    "response_id": "chatcmpl-EtJKiNhbd2Gvy9QqiVIJ7aiFFEtJC",
+    "usage": {
+      "completion_tokens": 612,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 512,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 2000,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 897,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 2612
+    }
+  },
+  "received_at": "2026-12-09T21:23:41+00:00",
+  "result": {
+    "findings": [
+      {
+        "location": "Lyrics, second stanza, line 6",
+        "severity": "minor",
+        "source_quote": "Blessed Spirit, God of peace!",
+        "suggested_fix": "μακάριε Πνεύμα, Θεέ της ειρήνης!",
+        "translation_quote": "μακάριο Πνεύμα, Θεέ της ειρήνης!"
+      }
+    ],
+    "findings_complete": true,
+    "passed": true,
+    "score": 98
+  }
+}

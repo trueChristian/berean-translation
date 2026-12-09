@@ -1,0 +1,32 @@
+{
+  "received_at": "2026-12-09T21:23:46+00:00",
+  "response": {
+    "content": "{\"findings\":[{\"location\":\"subtitle; introductory paragraph\",\"severity\":\"minor\",\"source_quote\":\"“A Divine Fruit Inspector” / “allow a divine fruit inspector to check the trees”\",\"suggested_fix\":\"Use wording that identifies the inspector as divine rather than describing the fruit as divine, for example: “خدا کا مقرر کردہ پھلوں کا معائنہ کار” in the subtitle and “خدا کے مقرر کردہ پھلوں کے معائنہ کار کو درختوں کی جانچ کرنے دیں” in the paragraph.\",\"translation_quote\":\"“الٰہی پھلوں کا معائنہ کرنے والا” / “ایک الٰہی پھلوں کا معائنہ کرنے والے کو درختوں کی جانچ کرنے دی جائے”\"}],\"findings_complete\":true,\"passed\":true,\"score\":98}",
+    "content_bytes": 808,
+    "content_evidence_truncated": false,
+    "content_sha256": "85d8adc424a95eafcbadcdf2fc7923d7c2cc2935eaeb8f760aaa61e00152d366",
+    "finish_reason": "stop",
+    "model": "gpt-6-luna",
+    "outcome": "structured_response",
+    "provider_failure": null,
+    "usage": {
+      "completion_tokens": 1146,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 959,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 12690,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 11587,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 13836
+    }
+  },
+  "review_attempts": 2,
+  "stage": "review2",
+  "translation_attempts": 2
+}

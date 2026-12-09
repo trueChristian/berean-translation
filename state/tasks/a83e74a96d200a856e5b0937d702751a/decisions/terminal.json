@@ -1,0 +1,21 @@
+{
+  "findings": [
+    {
+      "location": "Poem, first stanza",
+      "severity": "minor",
+      "source_quote": "Sometimes I’ve seen her …",
+      "suggested_fix": "Иногда я видела её…",
+      "translation_quote": "Иногда я вижу её…"
+    },
+    {
+      "location": "Poem, first stanza",
+      "severity": "minor",
+      "source_quote": "Hungry, but not for food,",
+      "suggested_fix": "Голодная, но не телом,",
+      "translation_quote": "Голодная, но не от нехватки еды,"
+    }
+  ],
+  "outcome": "complete",
+  "reason": null,
+  "stage": "terminal"
+}

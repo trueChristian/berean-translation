@@ -1,0 +1,38 @@
+{
+  "provenance": {
+    "model": "gpt-6-luna",
+    "request_id": "d67e446d-7ecb-4138-a93f-f6faa8ccfcee",
+    "response_id": "chatcmpl-EtJGtWb883yCNPvxk25z7YRJxkqpA",
+    "usage": {
+      "completion_tokens": 1062,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 881,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 4963,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 3860,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 6025
+    }
+  },
+  "received_at": "2026-12-09T21:23:29+00:00",
+  "result": {
+    "findings": [
+      {
+        "location": "Section beginning “I very much enjoy the book reviews and home histories”",
+        "severity": "major",
+        "source_quote": "I have ordered the books that are highlighted in these sections and use them for devotions and/or homeschool studies.",
+        "suggested_fix": "Replace שיחות על אמונה with זמן התמסרות רוחני, so the sentence reads: הזמנתי את הספרים שמודגשים במדורים האלה, ואני משתמש בהם לזמן התמסרות רוחני ו/או ללימודי חינוך ביתי.",
+        "translation_quote": "הזמנתי את הספרים שמודגשים במדורים האלה, ואני משתמש בהם לשיחות על אמונה ו/או ללימודי חינוך ביתי."
+      }
+    ],
+    "findings_complete": true,
+    "passed": false,
+    "score": 94
+  }
+}

@@ -1,0 +1,28 @@
+{
+  "findings": [
+    {
+      "location": "Párrafo que comienza «Espero que puedas ver este hermoso paralelismo»",
+      "severity": "minor",
+      "source_quote": "“Son, press in to me a little while longer.”",
+      "suggested_fix": "«Hijo, acércate a mí y permanece un poco más».",
+      "translation_quote": "«Hijo, acércate más a mí un poco más.»"
+    },
+    {
+      "location": "Párrafo que comienza «¡Alabado sea Dios si te permite ver…»",
+      "severity": "minor",
+      "source_quote": "“Young person, I want this to be a lesson for you”",
+      "suggested_fix": "«Jóvenes, ¿les está llamando Dios a permanecer ocultos en el tabernáculo un poco más?»",
+      "translation_quote": "«Joven, quiero que esto sea una lección para ti» … «jóvenes, ¿te está llamando Dios a permanecer oculto en el tabernáculo un poco más?»"
+    },
+    {
+      "location": "Párrafo que comienza «A todos ustedes “Josués,”»",
+      "severity": "minor",
+      "source_quote": "“To all of you ‘Joshua’s,’ … If you don’t feel like you have a place to serve…”",
+      "suggested_fix": "«A todos ustedes “Josués”, ¿puedo rogarles: “Por favor, no se aparten del tabernáculo”? Si no sienten que tienen un lugar donde servir…»",
+      "translation_quote": "«A todos ustedes “Josués”, ¿puedo rogarles: “Por favor, no se aparten del tabernáculo”? Si no sientes que tienes un lugar donde servir…»"
+    }
+  ],
+  "outcome": "complete",
+  "reason": null,
+  "stage": "terminal"
+}

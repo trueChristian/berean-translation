@@ -5,7 +5,6 @@
   "autonomous_recovery": false,
   "base_html_sha256": null,
   "base_metadata_sha256": null,
-  "batch": "4b34087a94fc420fb3186f0bbc63314f",
   "campaign": "auto-6c199f742d26f47b500f94acd7b080da12ed2c765b6e472b6bea7fe78257e063",
   "created_at": "2026-12-04T10:59:01+00:00",
   "events": [
@@ -68,32 +67,39 @@
         },
         "total_tokens": 5224
       }
+    },
+    {
+      "model": "gpt-6-luna",
+      "stage": "review2",
+      "usage": {
+        "completion_tokens": 750,
+        "completion_tokens_details": {
+          "accepted_prediction_tokens": 0,
+          "audio_tokens": 0,
+          "reasoning_tokens": 625,
+          "rejected_prediction_tokens": 0
+        },
+        "prompt_tokens": 3875,
+        "prompt_tokens_details": {
+          "audio_tokens": 0,
+          "cache_write_tokens": 2772,
+          "cached_tokens": 1100
+        },
+        "total_tokens": 4625
+      }
     }
   ],
   "failure_kind": "structured_response",
   "findings": [
     {
-      "location": "HTML, third paragraph, quotation beginning “It isn’t the big shot”",
-      "severity": "major",
-      "source_quote": "God uses the man whom he has crushed until he is nothing but a doormat",
-      "suggested_fix": "Deus usa o homem que ele esmagou até que não seja nada além de um capacho",
-      "translation_quote": "Deus usa o homem que esmagou até que ele não seja nada além de um capacho"
-    },
-    {
-      "location": "HTML, seventh paragraph, children’s club rule",
-      "severity": "major",
-      "source_quote": "Nobody act big, nobody act small, everybody act medium.",
-      "suggested_fix": "Ninguém aja como se fosse importante, ninguém aja como se fosse insignificante, todos ajam de modo mediano.",
-      "translation_quote": "Ninguém se faça de importante, ninguém se faça de insignificante, todos ajam com naturalidade."
-    },
-    {
-      "location": "Metadata, title",
+      "location": "Paragraph 2, quotation about Christ’s insignia",
       "severity": "minor",
-      "source_quote": "Royal Insignia",
-      "suggested_fix": "Insígnia Real",
-      "translation_quote": "Royal Insignia"
+      "source_quote": "“in His humility, meekness, and lowliness”",
+      "suggested_fix": "Replace “humildade, mansidão e simplicidade” with “humildade, mansidão e modéstia” to preserve the sense of lowliness.",
+      "translation_quote": "“em sua humildade, mansidão e simplicidade”"
     }
   ],
+  "finished_at": "2026-12-09T21:23:36+00:00",
   "id": "5796b353779f65a628fb962952446de4",
   "issue_id": "c438f95a-c3cd-46ee-bbd5-a2d904c41870",
   "language": "por",
@@ -182,7 +188,7 @@
     }
   },
   "protected": false,
-  "quality_score": 92,
+  "quality_score": 98,
   "rejection_reason": "Audit the full candidate against the authoritative English and substantiate each finding",
   "review_attempts": 2,
   "review_model": "gpt-6-luna",
@@ -202,7 +208,7 @@
     "total_reserved_usd": 0.087289,
     "version": 1
   },
-  "status": "in_batch",
+  "status": "complete",
   "translation_attempts": 2,
   "translation_key": "1f3fe66541e73ac4ea8c732986be1ee399774a76373add6ab6661ac83d409c96",
   "translation_model_actual": "gpt-6-luna"

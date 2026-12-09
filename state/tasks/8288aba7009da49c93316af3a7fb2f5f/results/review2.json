@@ -1,0 +1,38 @@
+{
+  "provenance": {
+    "model": "gpt-6-luna",
+    "request_id": "024cc364-0fe5-41bd-8f63-c26436d29967",
+    "response_id": "chatcmpl-EtJIhYClpPjJ2ylShmfiIJZmFXANA",
+    "usage": {
+      "completion_tokens": 636,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 512,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 4865,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 3762,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 5501
+    }
+  },
+  "received_at": "2026-12-09T21:23:41+00:00",
+  "result": {
+    "findings": [
+      {
+        "location": "Brev från Plainfield, stycke 1",
+        "severity": "major",
+        "source_quote": "“we have never been taught this concept of godly brokenness.”",
+        "suggested_fix": "Ändra till exempelvis: ”har vi aldrig fått undervisning om detta begrepp: andlig förkrosselse.”",
+        "translation_quote": "“har vi aldrig fått undervisning om detta begrepp, gudomlig brustenhet.”"
+      }
+    ],
+    "findings_complete": true,
+    "passed": false,
+    "score": 94
+  }
+}

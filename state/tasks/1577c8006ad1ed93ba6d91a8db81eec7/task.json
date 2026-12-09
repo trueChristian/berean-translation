@@ -5,7 +5,6 @@
   "autonomous_recovery": false,
   "base_html_sha256": null,
   "base_metadata_sha256": null,
-  "batch": "4b34087a94fc420fb3186f0bbc63314f",
   "campaign": "auto-6c199f742d26f47b500f94acd7b080da12ed2c765b6e472b6bea7fe78257e063",
   "created_at": "2026-12-04T10:59:00+00:00",
   "events": [
@@ -68,18 +67,46 @@
         },
         "total_tokens": 38950
       }
+    },
+    {
+      "model": "gpt-6-luna",
+      "stage": "review2",
+      "usage": {
+        "completion_tokens": 786,
+        "completion_tokens_details": {
+          "accepted_prediction_tokens": 0,
+          "audio_tokens": 0,
+          "reasoning_tokens": 606,
+          "rejected_prediction_tokens": 0
+        },
+        "prompt_tokens": 25642,
+        "prompt_tokens_details": {
+          "audio_tokens": 0,
+          "cache_write_tokens": 24539,
+          "cached_tokens": 1100
+        },
+        "total_tokens": 26428
+      }
     }
   ],
   "failure_kind": "structured_response",
   "findings": [
     {
-      "location": "How does it work? paragraph",
-      "severity": "major",
-      "source_quote": "“The occult uses the same method, but prays to a familiar spirit.”",
-      "suggested_fix": "“Die okkulte gebruik dieselfde metode, maar bid tot ’n gees wat aan die persoon bekend is.”",
-      "translation_quote": "“Die okkulte gebruik dieselfde metode, maar bid tot ’n bekende gees.”"
+      "location": "My ervaring, paragraph beginning “Terwyl ek my lewenspad geloop het”",
+      "severity": "minor",
+      "source_quote": "“This young man came to a brothers’ meeting”",
+      "suggested_fix": "“Hierdie jong man het na ’n broersvergadering gekom”",
+      "translation_quote": "“Hierdie jong man het na ’n broederm vergadering gekom”"
+    },
+    {
+      "location": "Final paragraph before footnotes",
+      "severity": "minor",
+      "source_quote": "“The recorded message can also be obtained”",
+      "suggested_fix": "“Die opgeneemde boodskap kan ook verkry word”",
+      "translation_quote": "“Die opgeneemde boodskap kan ook verkry word”"
     }
   ],
+  "finished_at": "2026-12-09T21:23:28+00:00",
   "id": "1577c8006ad1ed93ba6d91a8db81eec7",
   "issue_id": "c2a74b77-fa78-5891-9aa5-a22f70c4515d",
   "language": "afr",
@@ -168,7 +195,7 @@
     }
   },
   "protected": false,
-  "quality_score": 96,
+  "quality_score": 98,
   "rejection_reason": "Audit the full candidate against the authoritative English and substantiate each finding",
   "review_attempts": 2,
   "review_model": "gpt-6-luna",
@@ -188,7 +215,7 @@
     "total_reserved_usd": 0.139115,
     "version": 1
   },
-  "status": "in_batch",
+  "status": "complete",
   "translation_attempts": 2,
   "translation_key": "638eda109142b0fcbe1da721235792498e00891ea0a40595267dcc457cbfafc1",
   "translation_model_actual": "gpt-6-luna"

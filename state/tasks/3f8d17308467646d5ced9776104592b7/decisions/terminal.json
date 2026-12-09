@@ -1,0 +1,42 @@
+{
+  "findings": [
+    {
+      "location": "Ενότητα «Η αγάπη που υπερισχύει», πρώτο παράθεμα",
+      "severity": "major",
+      "source_quote": "“My dear mother, I wish you the gracious, eternal, merciful Father, and the love of God, and the comfort of the Holy Ghost.”",
+      "suggested_fix": "Διόρθωση του νοήματος ώστε ο γιος να εύχεται στη μητέρα του τη χάρη, το έλεος και την παρηγοριά του Θεού, π.χ. «Αγαπητή μου μητέρα, εύχομαι να σου χαρίζει ο γεμάτος χάρη, αιώνιος και ελεήμων Πατέρας την αγάπη του Θεού και την παρηγοριά του Αγίου Πνεύματος».",
+      "translation_quote": "«Αγαπητή μου μητέρα, εύχομαι να έχεις τον γεμάτο χάρη, αιώνιο και ελεήμονα Πατέρα, την αγάπη του Θεού και την παρηγοριά του Αγίου Πνεύματος.»"
+    },
+    {
+      "location": "Ενότητα «Η αγάπη που υπερισχύει», πρώτο παράθεμα",
+      "severity": "major",
+      "source_quote": "“My very dear and affectionately beloved mother who bore me in your own body, and brought me into the world with great pain.”",
+      "suggested_fix": "Αποδώστε ότι η μητέρα τον κυοφόρησε στο σώμα της και τον γέννησε με μεγάλο πόνο, π.χ. «Πολυαγαπημένη μου μητέρα, που με κυοφόρησες στο σώμα σου και με έφερες στον κόσμο με μεγάλους πόνους».",
+      "translation_quote": "«Πολυαγαπημένη μου μητέρα, που με γέννησες από το ίδιο σου το σώμα και με έφερες στον κόσμο με μεγάλους πόνους.»"
+    },
+    {
+      "location": "Ενότητα «Η αγάπη που υπερισχύει», πρώτο παράθεμα",
+      "severity": "major",
+      "source_quote": "“Yes, your breasts have nourished me and you have nourished and instructed me in all truth.”",
+      "suggested_fix": "Διατηρήστε και τις δύο αναφορές στη μητρική φροντίδα και διδασκαλία: «Ναι, με έθρεψαν τα στήθη σου και με ανέθρεψες και με δίδαξες όλη την αλήθεια».",
+      "translation_quote": "«Ναι, με έθρεψαν τα στήθη σου και με ανέθρεψες και με δίδαξες όλη την αλήθεια.»"
+    },
+    {
+      "location": "Ενότητα «Μισούμε την αμαρτία και τον κόσμο», πρώτο παράθεμα",
+      "severity": "major",
+      "source_quote": "“The world is the place where suffering and persecution come. Don’t go out into it more than you have to.”",
+      "suggested_fix": "Αποδώστε ότι τα βάσανα και οι διωγμοί προέρχονται από τον κόσμο, όχι ότι «έρχονται» ως τόπος: «Ο κόσμος είναι ο τόπος απ’ όπου έρχονται τα βάσανα και οι διωγμοί. Μην βγαίνεις σε αυτόν περισσότερο απ’ όσο χρειάζεται».",
+      "translation_quote": "«Ο κόσμος είναι ο τόπος όπου έρχονται τα βάσανα και οι διωγμοί. Μην βγαίνεις σε αυτόν περισσότερο απ’ όσο χρειάζεται»."
+    },
+    {
+      "location": "Ενότητα «Η αληθινή πίστη», πρώτο παράθεμα",
+      "severity": "major",
+      "source_quote": "“Will our children die for it?”",
+      "suggested_fix": "Διατηρήστε το ερώτημα αν τα παιδιά θα πέθαιναν για την πίστη των γονιών: «Θα πέθαιναν τα παιδιά μας γι’ αυτήν;»",
+      "translation_quote": "«Θα πέθαιναν τα παιδιά μας γι’ αυτήν;»"
+    }
+  ],
+  "outcome": "not_ready",
+  "reason": "Final review failed; a recovery continuation must pass admission",
+  "stage": "terminal"
+}

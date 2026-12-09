@@ -1,0 +1,21 @@
+{
+  "findings": [
+    {
+      "location": "My ervaring, paragraph beginning “Terwyl ek my lewenspad geloop het”",
+      "severity": "minor",
+      "source_quote": "“This young man came to a brothers’ meeting”",
+      "suggested_fix": "“Hierdie jong man het na ’n broersvergadering gekom”",
+      "translation_quote": "“Hierdie jong man het na ’n broederm vergadering gekom”"
+    },
+    {
+      "location": "Final paragraph before footnotes",
+      "severity": "minor",
+      "source_quote": "“The recorded message can also be obtained”",
+      "suggested_fix": "“Die opgeneemde boodskap kan ook verkry word”",
+      "translation_quote": "“Die opgeneemde boodskap kan ook verkry word”"
+    }
+  ],
+  "outcome": "complete",
+  "reason": null,
+  "stage": "terminal"
+}

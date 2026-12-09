@@ -5,7 +5,6 @@
   "autonomous_recovery": false,
   "base_html_sha256": null,
   "base_metadata_sha256": null,
-  "batch": "4b34087a94fc420fb3186f0bbc63314f",
   "campaign": "auto-6c199f742d26f47b500f94acd7b080da12ed2c765b6e472b6bea7fe78257e063",
   "created_at": "2026-12-04T10:59:02+00:00",
   "events": [
@@ -68,18 +67,31 @@
         },
         "total_tokens": 3555
       }
+    },
+    {
+      "model": "gpt-6-luna",
+      "stage": "review2",
+      "usage": {
+        "completion_tokens": 448,
+        "completion_tokens_details": {
+          "accepted_prediction_tokens": 0,
+          "audio_tokens": 0,
+          "reasoning_tokens": 416,
+          "rejected_prediction_tokens": 0
+        },
+        "prompt_tokens": 2751,
+        "prompt_tokens_details": {
+          "audio_tokens": 0,
+          "cache_write_tokens": 1648,
+          "cached_tokens": 1100
+        },
+        "total_tokens": 3199
+      }
     }
   ],
   "failure_kind": "structured_response",
-  "findings": [
-    {
-      "location": "HTML, second figure caption",
-      "severity": "major",
-      "source_quote": "Charity<br>Gospel<br>Tape Ministry",
-      "suggested_fix": "Charity<br>Evangeliums-<br>Kassetten-Dienst",
-      "translation_quote": "Wohltätigkeits-<br>Evangeliums-<br>Kassetten-Dienst"
-    }
-  ],
+  "findings": [],
+  "finished_at": "2026-12-09T21:23:27+00:00",
   "id": "040cfa60ad2df3bd07a91a6abe445b06",
   "issue_id": "c53b0f7b-c173-4882-b9b2-5e9fd1f4083d",
   "language": "deu",
@@ -168,7 +180,7 @@
     }
   },
   "protected": false,
-  "quality_score": 93,
+  "quality_score": 98,
   "rejection_reason": "Audit the full candidate against the authoritative English and substantiate each finding",
   "review_attempts": 2,
   "review_model": "gpt-6-luna",
@@ -188,7 +200,7 @@
     "total_reserved_usd": 0.086463,
     "version": 1
   },
-  "status": "in_batch",
+  "status": "complete",
   "translation_attempts": 2,
   "translation_key": "507762e99d0b310aac6949426ba1dfca3c37cc2282af4a2332e3fc12129be22d",
   "translation_model_actual": "gpt-6-luna"

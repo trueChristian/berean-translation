@@ -5,7 +5,6 @@
   "autonomous_recovery": false,
   "base_html_sha256": null,
   "base_metadata_sha256": null,
-  "batch": "4b34087a94fc420fb3186f0bbc63314f",
   "campaign": "auto-6c199f742d26f47b500f94acd7b080da12ed2c765b6e472b6bea7fe78257e063",
   "created_at": "2026-12-04T10:58:59+00:00",
   "events": [
@@ -68,18 +67,39 @@
         },
         "total_tokens": 19137
       }
+    },
+    {
+      "model": "gpt-6-luna",
+      "stage": "review2",
+      "usage": {
+        "completion_tokens": 785,
+        "completion_tokens_details": {
+          "accepted_prediction_tokens": 0,
+          "audio_tokens": 0,
+          "reasoning_tokens": 661,
+          "rejected_prediction_tokens": 0
+        },
+        "prompt_tokens": 12703,
+        "prompt_tokens_details": {
+          "audio_tokens": 0,
+          "cache_write_tokens": 11600,
+          "cached_tokens": 1100
+        },
+        "total_tokens": 13488
+      }
     }
   ],
   "failure_kind": "structured_response",
   "findings": [
     {
-      "location": "본문, 초대 교회에 관한 문단",
-      "severity": "major",
-      "source_quote": "However, today many reap the reward for not compromising their faith by being friends with the world.",
-      "suggested_fix": "그러나 오늘날에는 세상과 벗이 되지 않음으로써 믿음을 타협하지 않은 사람들이 그 보상을 거두는 경우가 많습니다.",
-      "translation_quote": "그러나 오늘날에는 세상과 벗이 되어 믿음을 타협하지 않은 사람들이 그 보상을 거두는 경우가 많습니다."
+      "location": "이미지 설명, 세 번째 이미지 alt 텍스트",
+      "severity": "minor",
+      "source_quote": "A couple holding a rose with two figures walking away in the background",
+      "suggested_fix": "두 사람이 장미를 들고 있고, 배경에서는 두 인물이 멀어져 가는 모습",
+      "translation_quote": "두 사람이 장미를 들고 있고, 배경에서는 두 인물이 걸어가는 모습"
     }
   ],
+  "finished_at": "2026-12-09T21:23:38+00:00",
   "id": "68b13b47a7acfa7619428e3a6b694f1e",
   "issue_id": "c2131dad-e542-435d-b25f-41b6106cc717",
   "language": "kor",
@@ -168,7 +188,7 @@
     }
   },
   "protected": false,
-  "quality_score": 92,
+  "quality_score": 99,
   "rejection_reason": "Audit the full candidate against the authoritative English and substantiate each finding",
   "review_attempts": 2,
   "review_model": "gpt-6-luna",
@@ -188,7 +208,7 @@
     "total_reserved_usd": 0.091595,
     "version": 1
   },
-  "status": "in_batch",
+  "status": "complete",
   "translation_attempts": 2,
   "translation_key": "74bc8e1a33593dcef1c650ec3f06c2af8e48c8f2e2cc115cb316a57f6972855b",
   "translation_model_actual": "gpt-6-luna"

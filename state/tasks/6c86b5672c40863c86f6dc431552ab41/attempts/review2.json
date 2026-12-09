@@ -1,0 +1,32 @@
+{
+  "received_at": "2026-12-09T21:23:38+00:00",
+  "response": {
+    "content": "{\"findings\":[{\"location\":\"HTML, paragraph 2\",\"severity\":\"major\",\"source_quote\":\"“Have you ever experienced a multitude of fervent men worshipping God together?”\",\"suggested_fix\":\"החליפו את „מתפללים לאלוהים בהתלהבות” בניסוח המשמר את פעולת הפולחן, כגון „עובדים את אלוהים בהתלהבות יחד”.\" ,\"translation_quote\":\"„האם אי פעם חוויתם קהל רב של גברים המתפללים לאלוהים בהתלהבות יחד?”\"}],\"findings_complete\":true,\"passed\":false,\"score\":92}",
+    "content_bytes": 579,
+    "content_evidence_truncated": false,
+    "content_sha256": "097e90d658224bd4cd184d22463e0407e7c433ecce8bdcaa5cef304a1d1a4254",
+    "finish_reason": "stop",
+    "model": "gpt-6-luna",
+    "outcome": "structured_response",
+    "provider_failure": null,
+    "usage": {
+      "completion_tokens": 890,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 742,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 2807,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 1704,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 3697
+    }
+  },
+  "review_attempts": 2,
+  "stage": "review2",
+  "translation_attempts": 2
+}

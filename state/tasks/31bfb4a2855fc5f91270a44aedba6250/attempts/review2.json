@@ -1,0 +1,32 @@
+{
+  "received_at": "2026-12-09T21:23:32+00:00",
+  "response": {
+    "content": "{\"findings\":[{\"location\":\"title\",\"severity\":\"minor\",\"source_quote\":\"The Girl Who Could Be Me\",\"suggested_fix\":\"那个可能成为我的女孩\",\"translation_quote\":\"那个可能的我\"}],\"findings_complete\":true,\"passed\":true,\"score\":98}",
+    "content_bytes": 236,
+    "content_evidence_truncated": false,
+    "content_sha256": "84f8b3bbb5f599bb925bc36bd0d4e0d2ebc1da98f5acdfb80d859bfe977189c1",
+    "finish_reason": "stop",
+    "model": "gpt-6-luna",
+    "outcome": "structured_response",
+    "provider_failure": null,
+    "usage": {
+      "completion_tokens": 629,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 554,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 2634,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 1531,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 3263
+    }
+  },
+  "review_attempts": 2,
+  "stage": "review2",
+  "translation_attempts": 2
+}

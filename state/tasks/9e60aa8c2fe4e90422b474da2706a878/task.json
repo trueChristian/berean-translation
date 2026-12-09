@@ -5,7 +5,6 @@
   "autonomous_recovery": false,
   "base_html_sha256": null,
   "base_metadata_sha256": null,
-  "batch": "4b34087a94fc420fb3186f0bbc63314f",
   "campaign": "auto-6c199f742d26f47b500f94acd7b080da12ed2c765b6e472b6bea7fe78257e063",
   "created_at": "2026-12-04T10:59:00+00:00",
   "events": [
@@ -68,25 +67,31 @@
         },
         "total_tokens": 11551
       }
+    },
+    {
+      "model": "gpt-6-luna",
+      "stage": "review2",
+      "usage": {
+        "completion_tokens": 544,
+        "completion_tokens_details": {
+          "accepted_prediction_tokens": 0,
+          "audio_tokens": 0,
+          "reasoning_tokens": 512,
+          "rejected_prediction_tokens": 0
+        },
+        "prompt_tokens": 7755,
+        "prompt_tokens_details": {
+          "audio_tokens": 0,
+          "cache_write_tokens": 6652,
+          "cached_tokens": 1100
+        },
+        "total_tokens": 8299
+      }
     }
   ],
   "failure_kind": "structured_response",
-  "findings": [
-    {
-      "location": "অনুচ্ছেদ: নদীর ধারের শিশুদের আঠা ব্যবহার",
-      "severity": "major",
-      "source_quote": "The children on the river inhale 65 bags daily of glue.",
-      "suggested_fix": "নদীর ধারের শিশুরা প্রতিদিন আঠার ৬৫টি প্যাকেটের বাষ্প শ্বাসের সঙ্গে টানে।",
-      "translation_quote": "নদীর ধারের শিশুরা প্রতিদিন 65টি আঠার প্যাকেটের গন্ধ শোঁকে।"
-    },
-    {
-      "location": "অনুচ্ছেদ: লিমার নদীর তীরের শিশুদের বর্ণনা",
-      "severity": "major",
-      "source_quote": "They have some pretty serious needs. Very immoral. They have no parents.",
-      "suggested_fix": "তাদের বেশ গুরুতর চাহিদা রয়েছে। তারা অত্যন্ত অনৈতিক। তাদের কোনো বাবা-মা নেই।",
-      "translation_quote": "তাদের বেশ গুরুতর চাহিদা রয়েছে। তারা অত্যন্ত অনৈতিক পরিবেশে থাকে। তাদের কোনো বাবা-মা নেই।"
-    }
-  ],
+  "findings": [],
+  "finished_at": "2026-12-09T21:23:45+00:00",
   "id": "9e60aa8c2fe4e90422b474da2706a878",
   "issue_id": "c2131dad-e542-435d-b25f-41b6106cc717",
   "language": "ben",
@@ -175,7 +180,7 @@
     }
   },
   "protected": false,
-  "quality_score": 92,
+  "quality_score": 99,
   "rejection_reason": "Audit the full candidate against the authoritative English and substantiate each finding",
   "review_attempts": 2,
   "review_model": "gpt-6-luna",
@@ -195,7 +200,7 @@
     "total_reserved_usd": 0.089088,
     "version": 1
   },
-  "status": "in_batch",
+  "status": "complete",
   "translation_attempts": 2,
   "translation_key": "f6c013edb72926d2a660415f4f42f48215f6c8b068aa0bf66e6d4f2a01e508f6",
   "translation_model_actual": "gpt-6-luna"

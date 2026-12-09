@@ -5,7 +5,6 @@
   "autonomous_recovery": false,
   "base_html_sha256": null,
   "base_metadata_sha256": null,
-  "batch": "4b34087a94fc420fb3186f0bbc63314f",
   "campaign": "auto-6c199f742d26f47b500f94acd7b080da12ed2c765b6e472b6bea7fe78257e063",
   "created_at": "2026-12-04T10:59:01+00:00",
   "events": [
@@ -68,25 +67,31 @@
         },
         "total_tokens": 6410
       }
+    },
+    {
+      "model": "gpt-6-luna",
+      "stage": "review2",
+      "usage": {
+        "completion_tokens": 514,
+        "completion_tokens_details": {
+          "accepted_prediction_tokens": 0,
+          "audio_tokens": 0,
+          "reasoning_tokens": 482,
+          "rejected_prediction_tokens": 0
+        },
+        "prompt_tokens": 4712,
+        "prompt_tokens_details": {
+          "audio_tokens": 0,
+          "cache_write_tokens": 3609,
+          "cached_tokens": 1100
+        },
+        "total_tokens": 5226
+      }
     }
   ],
   "failure_kind": "structured_response",
-  "findings": [
-    {
-      "location": "title",
-      "severity": "major",
-      "source_quote": "My Lord, and My lord",
-      "suggested_fix": "我的主，和我的主人",
-      "translation_quote": "我的主，我的主"
-    },
-    {
-      "location": "Final paragraph, closing signature",
-      "severity": "major",
-      "source_quote": "Deeply in love with my Lord and my lord,",
-      "suggested_fix": "深深地爱着我的主和我的主人，",
-      "translation_quote": "深深地爱着我的主和我的主，"
-    }
-  ],
+  "findings": [],
+  "finished_at": "2026-12-09T21:23:31+00:00",
   "id": "2840c6fe1aba7a0efff18dc62eb0bd2d",
   "issue_id": "c438f95a-c3cd-46ee-bbd5-a2d904c41870",
   "language": "cmn",
@@ -175,7 +180,7 @@
     }
   },
   "protected": false,
-  "quality_score": 93,
+  "quality_score": 98,
   "rejection_reason": "Audit the full candidate against the authoritative English and substantiate each finding",
   "review_attempts": 2,
   "review_model": "gpt-6-luna",
@@ -195,7 +200,7 @@
     "total_reserved_usd": 0.087828,
     "version": 1
   },
-  "status": "in_batch",
+  "status": "complete",
   "translation_attempts": 2,
   "translation_key": "cd5ac08fcaba1533b5492691ba67b2f4438b519452511bee3bca2b2518f2d40a",
   "translation_model_actual": "gpt-6-luna"

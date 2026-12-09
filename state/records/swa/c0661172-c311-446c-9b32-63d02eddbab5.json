@@ -7,9 +7,32 @@
       "event": "automatic_requested",
       "previous_task": null,
       "task": "3ccce0f380cef6f2c9fb66f6e6071b55"
+    },
+    {
+      "at": "2026-12-09T21:23:33+00:00",
+      "event": "complete",
+      "reason": null,
+      "task": "3ccce0f380cef6f2c9fb66f6e6071b55"
     }
   ],
   "language": "swa",
   "latest_task": "3ccce0f380cef6f2c9fb66f6e6071b55",
-  "published": null
+  "published": {
+    "html_path": "content/swa/articles/c0661172-c311-446c-9b32-63d02eddbab5.html",
+    "html_sha256": "c269477f9ac47ebe78221a12283c37039eea5bafc63d7758cc382fab61941d69",
+    "human_review": null,
+    "human_reviewed": false,
+    "issue_id": "c2a74b77-fa78-5891-9aa5-a22f70c4515d",
+    "metadata_path": "content/swa/articles/c0661172-c311-446c-9b32-63d02eddbab5.json",
+    "metadata_sha256": "92e647f18aa37e1bf06370c1e863a5f7516b9ac1fe518bcaffa4f99cdae7b7be",
+    "model": "gpt-6-luna",
+    "notice_html": "<aside class=\"translation-notice\" data-translation-notice=\"ai\" lang=\"sw\" dir=\"ltr\" role=\"note\">\n  <p>Makala hii imetafsiriwa kwa akili bandia ya OpenAI (modeli: gpt-6-luna) na bado haijahakikiwa na binadamu. Maandishi asilia ya Kiingereza ndiyo toleo lenye mamlaka. Ikiwa kuna shaka kuhusu maana, tafadhali rejelea maandishi asilia ya Kiingereza. <a href=\"/en/articles/c0661172-c311-446c-9b32-63d02eddbab5/\" data-source-article-id=\"c0661172-c311-446c-9b32-63d02eddbab5\" hreflang=\"en\">Maandishi asilia ya Kiingereza</a></p>\n</aside>",
+    "published_at": "2026-12-09T21:23:33+00:00",
+    "quality_score": 98,
+    "review_model": "gpt-6-luna",
+    "source_revision": "ccefc5a5c3d79409cc78319f94b5490718d30670",
+    "source_snapshot": "state/sources/dae84127f5bcc5698b4f7644de656c6c38c8c774eeb4ded1d185977d91e32ec4.json",
+    "task": "3ccce0f380cef6f2c9fb66f6e6071b55",
+    "translation_key": "7f266e5601f5fbf38bad3ce6b4e5863051c72e42822c7a369e05dee57ede5a04"
+  }
 }

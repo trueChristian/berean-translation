@@ -1,0 +1,73 @@
+{
+  "provenance": {
+    "model": "gpt-6-luna",
+    "request_id": "92a036d0-8de0-48c6-8206-4c92e8488672",
+    "response_id": "chatcmpl-EtJIJzmT3EP5OQzYyIOzsSGRZse5L",
+    "usage": {
+      "completion_tokens": 774,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 0,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 6127,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 5024,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 6901
+    }
+  },
+  "received_at": "2026-12-09T21:23:27+00:00",
+  "result": {
+    "findings": [
+      {
+        "location": "H2 „Dazu geschaffen, den Haushalt zu führen“; erster Absatz",
+        "severity": "major",
+        "source_quote": "“a heart that has been changed by the hand of God through salvation from sin by Jesus’ blood”",
+        "suggested_fix": "Ändere die Stelle so, dass ausdrücklich die Erlösung von der Sünde durch Jesu Blut als der Weg genannt wird, auf dem Gottes Hand das Herz verändert: „ein Herz, das durch Gottes Hand verändert worden ist, indem es durch Jesu Blut von der Sünde erlöst wurde.“",
+        "translation_quote": "“ein Herz, das durch Gottes Hand verändert worden ist, indem Jesus uns durch sein Blut von der Sünde erlöst hat”"
+      },
+      {
+        "location": "Absatz über die Töchter",
+        "severity": "major",
+        "source_quote": "“Show them that He lives by letting Him change you from glory to glory, yielding your life to being conformed more and more into His image.”",
+        "suggested_fix": "Formuliere es so, dass Gott die Mutter verwandelt und sie ihr Leben der immer stärkeren Gleichgestaltung mit seinem Bild hingibt, etwa: „Zeig ihnen, dass er lebt, indem du zulässt, dass er dich von Herrlichkeit zu Herrlichkeit verwandelt, und dein Leben immer mehr seiner Gestalt gleichformen lässt.“",
+        "translation_quote": "“Zeig ihnen, dass er lebt, indem du zulässt, dass er dich von Herrlichkeit zu Herrlichkeit verwandelt, und dein Leben immer mehr danach ausrichtest, seinem Bild gleichgestaltet zu werden.”"
+      },
+      {
+        "location": "Absatz über die Töchter, Schlusssatz",
+        "severity": "major",
+        "source_quote": "“Teach them how to take their hopes and dreams to their Father in heaven who will perfect that which concerns each of His children.”",
+        "suggested_fix": "Ersetze „anvertrauen“ durch eine Wiedergabe von „ihre Hoffnungen und Träume zu ihrem Vater im Himmel bringen“, zum Beispiel: „Bring ihnen bei, ihre Hoffnungen und Träume zu ihrem Vater im Himmel zu bringen, der vollenden wird, was jedes seiner Kinder betrifft.“",
+        "translation_quote": "“Bring ihnen bei, ihre Hoffnungen und Träume ihrem Vater im Himmel anzuvertrauen, der vollenden wird, was jedes seiner Kinder betrifft.”"
+      },
+      {
+        "location": "H2 „Und vor allem ...“, Absatz über die tägliche Gemeinschaft",
+        "severity": "major",
+        "source_quote": "“Learn to be ‘instant in season and out of season,’ praying and singing and teaching as you go through the days.”",
+        "suggested_fix": "Gib die Aufforderung wieder, zu gelegener und ungelegener Zeit bereit zu sein, statt die Bereitschaft nur allgemein auszudrücken: „Lerne, zu gelegener und ungelegener Zeit bereit zu sein, während du im Alltag betest, singst und lehrst.“",
+        "translation_quote": "“Lerne, ‘gelegen oder ungelegen’ bereit zu sein, zu beten, zu singen und zu lehren, während du durch den Alltag gehst.”"
+      },
+      {
+        "location": "Titel",
+        "severity": "minor",
+        "source_quote": "“Dear Mother (and Future Mother)”",
+        "suggested_fix": "Erwäge als nähere Wiedergabe der Anrede: „Liebe Mutter (und werdende Mutter)“.",
+        "translation_quote": "“Liebe Mutter (und künftige Mutter)”"
+      },
+      {
+        "location": "Absatz über die Söhne",
+        "severity": "minor",
+        "source_quote": "“Teach them to be respectful of women and to honor their authority.”",
+        "suggested_fix": "„Bring ihnen bei, Frauen zu achten und ihre Autorität zu ehren.“",
+        "translation_quote": "“Bring ihnen bei, Frauen zu achten und ihre Autorität anzuerkennen.”"
+      }
+    ],
+    "findings_complete": true,
+    "passed": false,
+    "score": 91
+  }
+}

@@ -1,0 +1,21 @@
+{
+  "findings": [
+    {
+      "location": "Paragraph 8, describing Joshua’s future as a leader",
+      "severity": "major",
+      "source_quote": "“Joshua became a mighty leader of God’s people and a beautiful type of Jesus Christ.”",
+      "suggested_fix": "“Yoshua akawa kiongozi mkuu wa watu wa Mungu na mfano wa kinabii unaomwakilisha Yesu Kristo.”",
+      "translation_quote": "“Yoshua akawa kiongozi mkuu wa watu wa Mungu na mfano mzuri wa Yesu Kristo.”"
+    },
+    {
+      "location": "Paragraph 16, quotation attributed to Moses",
+      "severity": "major",
+      "source_quote": "“Lord, if your presence go not up with us, carry me not up hence.”",
+      "suggested_fix": "“Bwana, ikiwa uwepo wako hautakwenda pamoja nasi, usituongoze kupanda kutoka hapa.”",
+      "translation_quote": "“Bwana, ikiwa uwepo wako hautaenda pamoja nasi, usinipeleke huku tukitoka hapa.”"
+    }
+  ],
+  "outcome": "not_ready",
+  "reason": "Final review failed; a recovery continuation must pass admission",
+  "stage": "terminal"
+}

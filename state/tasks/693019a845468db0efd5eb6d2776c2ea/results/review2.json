@@ -1,0 +1,38 @@
+{
+  "provenance": {
+    "model": "gpt-6-luna",
+    "request_id": "d046d54e-d3b9-4284-bbd2-931aa0bd5529",
+    "response_id": "chatcmpl-EtJGwnv4WcnFTIky9P55shGBTdrnG",
+    "usage": {
+      "completion_tokens": 408,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 328,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 1747,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 644,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 2155
+    }
+  },
+  "received_at": "2026-12-09T21:23:38+00:00",
+  "result": {
+    "findings": [
+      {
+        "location": "Poema, primeira estrofe, segunda linha",
+        "severity": "minor",
+        "source_quote": "To heed and obey,",
+        "suggested_fix": "Para atender e obedecer,",
+        "translation_quote": "ouvir e obedecer,"
+      }
+    ],
+    "findings_complete": true,
+    "passed": true,
+    "score": 98
+  }
+}

@@ -1,0 +1,32 @@
+{
+  "received_at": "2026-12-09T21:23:36+00:00",
+  "response": {
+    "content": "{\"findings\":[{\"location\":\"Stanza 7, line 2\",\"severity\":\"major\",\"source_quote\":\"And yet My words explain away?\",\"suggested_fix\":\"और फिर भी मेरे वचनों को तर्क देकर निरर्थक ठहराते हो?\",\"translation_quote\":\"जबकि मेरे वचनों का अर्थ ही बदल देते हो?\"}],\"findings_complete\":true,\"passed\":false,\"score\":94}",
+    "content_bytes": 439,
+    "content_evidence_truncated": false,
+    "content_sha256": "625e53ab3d38f23e25329d3f6e7628f057b005f99129d2eb3425d7893418a34c",
+    "finish_reason": "stop",
+    "model": "gpt-6-luna",
+    "outcome": "structured_response",
+    "provider_failure": null,
+    "usage": {
+      "completion_tokens": 978,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 872,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 2484,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 1381,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 3462
+    }
+  },
+  "review_attempts": 2,
+  "stage": "review2",
+  "translation_attempts": 2
+}

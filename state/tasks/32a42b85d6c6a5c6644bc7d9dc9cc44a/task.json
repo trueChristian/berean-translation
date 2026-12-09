@@ -5,7 +5,6 @@
   "autonomous_recovery": false,
   "base_html_sha256": null,
   "base_metadata_sha256": null,
-  "batch": "4b34087a94fc420fb3186f0bbc63314f",
   "campaign": "auto-6c199f742d26f47b500f94acd7b080da12ed2c765b6e472b6bea7fe78257e063",
   "created_at": "2026-12-04T10:59:00+00:00",
   "events": [
@@ -68,18 +67,40 @@
         },
         "total_tokens": 17636
       }
+    },
+    {
+      "model": "gpt-6-luna",
+      "stage": "review2",
+      "usage": {
+        "completion_tokens": 1034,
+        "completion_tokens_details": {
+          "accepted_prediction_tokens": 0,
+          "audio_tokens": 0,
+          "reasoning_tokens": 818,
+          "rejected_prediction_tokens": 0
+        },
+        "prompt_tokens": 11961,
+        "prompt_tokens_details": {
+          "audio_tokens": 0,
+          "cache_write_tokens": 10858,
+          "cached_tokens": 1100
+        },
+        "total_tokens": 12995
+      }
     }
   ],
-  "failure_kind": "structured_response",
+  "failure": "Final review failed; a recovery continuation must pass admission",
+  "failure_kind": "quality_rejection",
   "findings": [
     {
-      "location": "Section 6, paragraph 1",
+      "location": "Section 6, first paragraph",
       "severity": "major",
-      "source_quote": "“We are then joining with an intercession at the right hand of God”",
-      "suggested_fix": "אז אנו מצטרפים להפגעה שלימינו של אלוהים",
-      "translation_quote": "„אז אנו מצטרפים לתפילת התחנונים שבימינו הימנית של אלוהים”"
+      "source_quote": "“We are then joining with an intercession at the right hand of God” and “his redemption as now carrying on by an intercession in heaven”",
+      "suggested_fix": "Replace both instances of “תפילת ההפגעה” with a clear Hebrew equivalent for intercession, such as “תפילה למען אחרים”; for example: “אנו מצטרפים לתפילה למען אחרים שלצד ימינו של אלוהים” and “גאולתו, המתממשת כעת בתפילה למען אחרים בשמים”.",
+      "translation_quote": "“אנו מצטרפים לתפילת ההפגעה שבימינו הימנית של אלוהים” and “גאולתו, המתממשת כעת בתפילת הפגעה בשמים”"
     }
   ],
+  "finished_at": "2026-12-09T21:23:32+00:00",
   "id": "32a42b85d6c6a5c6644bc7d9dc9cc44a",
   "issue_id": "c438f95a-c3cd-46ee-bbd5-a2d904c41870",
   "language": "heb",
@@ -168,7 +189,7 @@
     }
   },
   "protected": false,
-  "quality_score": 94,
+  "quality_score": 93,
   "rejection_reason": "Audit the full candidate against the authoritative English and substantiate each finding",
   "review_attempts": 2,
   "review_model": "gpt-6-luna",
@@ -188,7 +209,7 @@
     "total_reserved_usd": 0.128251,
     "version": 1
   },
-  "status": "in_batch",
+  "status": "not_ready",
   "translation_attempts": 2,
   "translation_key": "e16082cd5617daae2268b250fd23d6754243a47f94c4b4e1169db845689b0a0d",
   "translation_model_actual": "gpt-6-luna"

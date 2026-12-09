@@ -1,0 +1,14 @@
+{
+  "findings": [
+    {
+      "location": "Heading: “WHAT ARE WE SAVED FROM?”",
+      "severity": "major",
+      "source_quote": "WHAT ARE WE SAVED FROM?",
+      "suggested_fix": "हमें किससे बचाया जाना है?",
+      "translation_quote": "हम किससे उद्धार पाते हैं؟"
+    }
+  ],
+  "outcome": "not_ready",
+  "reason": "Final review failed; a recovery continuation must pass admission",
+  "stage": "terminal"
+}

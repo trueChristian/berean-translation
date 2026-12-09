@@ -5,7 +5,6 @@
   "autonomous_recovery": false,
   "base_html_sha256": null,
   "base_metadata_sha256": null,
-  "batch": "4b34087a94fc420fb3186f0bbc63314f",
   "campaign": "auto-6c199f742d26f47b500f94acd7b080da12ed2c765b6e472b6bea7fe78257e063",
   "created_at": "2026-12-04T10:59:00+00:00",
   "events": [
@@ -68,32 +67,40 @@
         },
         "total_tokens": 3421
       }
+    },
+    {
+      "model": "gpt-6-luna",
+      "stage": "review2",
+      "usage": {
+        "completion_tokens": 978,
+        "completion_tokens_details": {
+          "accepted_prediction_tokens": 0,
+          "audio_tokens": 0,
+          "reasoning_tokens": 872,
+          "rejected_prediction_tokens": 0
+        },
+        "prompt_tokens": 2484,
+        "prompt_tokens_details": {
+          "audio_tokens": 0,
+          "cache_write_tokens": 1381,
+          "cached_tokens": 1100
+        },
+        "total_tokens": 3462
+      }
     }
   ],
-  "failure_kind": "structured_response",
+  "failure": "Final review failed; a recovery continuation must pass admission",
+  "failure_kind": "quality_rejection",
   "findings": [
     {
-      "location": "Stanza 4, second line",
+      "location": "Stanza 7, line 2",
       "severity": "major",
-      "source_quote": "And scarce begrudged Him half His years",
-      "suggested_fix": "और उन्हें उनकी आधी उम्र भी देने में दुनिया ने मुश्किल से ही कंजूसी की",
-      "translation_quote": "और उन्हें आधे वर्ष भी देने में मुश्किल से राज़ी था"
-    },
-    {
-      "location": "Stanza 9, third and fourth lines",
-      "severity": "major",
-      "source_quote": "Obedience plain is better still / Than all religion’s vain display.",
-      "suggested_fix": "सीधी-सादी आज्ञाकारिता धर्म के सारे व्यर्थ दिखावे से भी उत्तम है।",
-      "translation_quote": "सीधी-सादी आज्ञाकारिता इससे भी उत्तम है / कि धर्म का सारा दिखावा व्यर्थ हो।"
-    },
-    {
-      "location": "Stanza 5, second line",
-      "severity": "minor",
-      "source_quote": "Such retribution fitting, just,",
-      "suggested_fix": "ऐसा प्रतिफल, उचित और न्यायसंगत,",
-      "translation_quote": "ऐसा प्रतिकार, उचित और न्यायसंगत,"
+      "source_quote": "And yet My words explain away?",
+      "suggested_fix": "और फिर भी मेरे वचनों को तर्क देकर निरर्थक ठहराते हो?",
+      "translation_quote": "जबकि मेरे वचनों का अर्थ ही बदल देते हो?"
     }
   ],
+  "finished_at": "2026-12-09T21:23:36+00:00",
   "id": "58c253f84d77660cf9eb457c0a3aab53",
   "issue_id": "c2131dad-e542-435d-b25f-41b6106cc717",
   "language": "hin",
@@ -182,7 +189,7 @@
     }
   },
   "protected": false,
-  "quality_score": 88,
+  "quality_score": 94,
   "rejection_reason": "Audit the full candidate against the authoritative English and substantiate each finding",
   "review_attempts": 2,
   "review_model": "gpt-6-luna",
@@ -202,7 +209,7 @@
     "total_reserved_usd": 0.086195,
     "version": 1
   },
-  "status": "in_batch",
+  "status": "not_ready",
   "translation_attempts": 2,
   "translation_key": "d34fd5148ea30913663a6f7e9726d942cbd54a0862a66f3a6851d18ee4d6a673",
   "translation_model_actual": "gpt-6-luna"

@@ -1,0 +1,35 @@
+{
+  "findings": [
+    {
+      "location": "पैराग्राफ 4",
+      "severity": "major",
+      "source_quote": "“Moses had heard God’s answer and now needed to go out and be a channel for God to speak to Israel; but Joshua didn’t.”",
+      "suggested_fix": "“मूसा परमेश्वर का उत्तर सुन चुका था और अब उसे बाहर जाकर इस्राएल से बात करने के लिए परमेश्वर का माध्यम बनना था; लेकिन यहोशू बाहर नहीं गया।”",
+      "translation_quote": "“मूसा परमेश्वर का उत्तर सुन चुका था और अब उसे बाहर जाकर इस्राएल से बात करने के लिए परमेश्वर का माध्यम बनना था; लेकिन यहोशू को ऐसा नहीं करना था।”"
+    },
+    {
+      "location": "पैराग्राफ 5",
+      "severity": "major",
+      "source_quote": "“A few million people were going to either be led into a glorious land flowing with milk and honey or they would be devastated and ruined by those around them.”",
+      "suggested_fix": "“कई लाख नहीं, बल्कि कुछ मिलियन लोगों को या तो दूध और मधु से बहने वाले महिमामय देश में ले जाया जाना था, या उनके आसपास के लोगों द्वारा तबाह और बरबाद कर दिया जाना था।”",
+      "translation_quote": "“कई लाख लोगों को या तो दूध और मधु से बहने वाले महिमामय देश में ले जाया जाना था, या उनके आसपास के लोगों द्वारा तबाह और बरबाद कर दिया जाना था।”"
+    },
+    {
+      "location": "पैराग्राफ 17",
+      "severity": "major",
+      "source_quote": "“Our enemies—the enemies of materialism, worldliness, and lukewarmness—striving to lull us to sleep.”",
+      "suggested_fix": "“हमारे शत्रु—भौतिकवाद, सांसारिकता और आत्मिक उदासीनता—हमें नींद में डालने की कोशिश कर रहे हैं।”",
+      "translation_quote": "“हमारे शत्रु—भौतिकवाद, संसारिकता और गुनगुनापन—हमें नींद में डालने की कोशिश कर रहे हैं।”"
+    },
+    {
+      "location": "पैराग्राफ 20",
+      "severity": "major",
+      "source_quote": "“Lord, in the light of these giants I’m just a grasshopper.”",
+      "suggested_fix": "“हे प्रभु, इन दानवाकार लोगों की तुलना में मैं तो बस एक टिड्डा हूँ।”",
+      "translation_quote": "“हे प्रभु, इन दानवों की तुलना में मैं तो बस एक टिड्डा हूँ।”"
+    }
+  ],
+  "outcome": "quality_rejection",
+  "reason": null,
+  "stage": "review2"
+}

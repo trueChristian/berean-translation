@@ -5,7 +5,6 @@
   "autonomous_recovery": false,
   "base_html_sha256": null,
   "base_metadata_sha256": null,
-  "batch": "4b34087a94fc420fb3186f0bbc63314f",
   "campaign": "auto-6c199f742d26f47b500f94acd7b080da12ed2c765b6e472b6bea7fe78257e063",
   "created_at": "2026-12-04T10:59:00+00:00",
   "events": [
@@ -68,25 +67,31 @@
         },
         "total_tokens": 3296
       }
+    },
+    {
+      "model": "gpt-6-luna",
+      "stage": "review2",
+      "usage": {
+        "completion_tokens": 461,
+        "completion_tokens_details": {
+          "accepted_prediction_tokens": 0,
+          "audio_tokens": 0,
+          "reasoning_tokens": 429,
+          "rejected_prediction_tokens": 0
+        },
+        "prompt_tokens": 2572,
+        "prompt_tokens_details": {
+          "audio_tokens": 0,
+          "cache_write_tokens": 1469,
+          "cached_tokens": 1100
+        },
+        "total_tokens": 3033
+      }
     }
   ],
   "failure_kind": "structured_response",
-  "findings": [
-    {
-      "location": "Poem, final stanza",
-      "severity": "major",
-      "source_quote": "“There but for the grace of God / Am I.”",
-      "suggested_fix": "Replace the final line with “Ningekuwa katika hali hiyo” to express that, but for God’s grace, the speaker could be in her situation.",
-      "translation_quote": "“Kama si neema ya Mungu / Ningekuwa mimi.”"
-    },
-    {
-      "location": "Poem, first stanza",
-      "severity": "minor",
-      "source_quote": "“Pale and pinched,”",
-      "suggested_fix": "Use “Mweupe na mwenye uso uliokonda” to convey a pale, drawn face rather than a wrinkled one.",
-      "translation_quote": "“Mweupe na wenye mikunjo,”"
-    }
-  ],
+  "findings": [],
+  "finished_at": "2026-12-09T21:23:40+00:00",
   "id": "77fcbbffa81498b9deae28a82f0ece9c",
   "issue_id": "c2a74b77-fa78-5891-9aa5-a22f70c4515d",
   "language": "swa",
@@ -175,7 +180,7 @@
     }
   },
   "protected": false,
-  "quality_score": 93,
+  "quality_score": 98,
   "rejection_reason": "Audit the full candidate against the authoritative English and substantiate each finding",
   "review_attempts": 2,
   "review_model": "gpt-6-luna",
@@ -195,7 +200,7 @@
     "total_reserved_usd": 0.086223,
     "version": 1
   },
-  "status": "in_batch",
+  "status": "complete",
   "translation_attempts": 2,
   "translation_key": "b9d3446524f87c6bb25c0e2e550ea876bbba578ba45c90402e1c92e0221ddaed",
   "translation_model_actual": "gpt-6-luna"

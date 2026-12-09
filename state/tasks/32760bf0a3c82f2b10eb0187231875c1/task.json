@@ -5,7 +5,6 @@
   "autonomous_recovery": false,
   "base_html_sha256": null,
   "base_metadata_sha256": null,
-  "batch": "4b34087a94fc420fb3186f0bbc63314f",
   "campaign": "auto-6c199f742d26f47b500f94acd7b080da12ed2c765b6e472b6bea7fe78257e063",
   "created_at": "2026-12-04T10:59:02+00:00",
   "events": [
@@ -68,32 +67,40 @@
         },
         "total_tokens": 7863
       }
+    },
+    {
+      "model": "gpt-6-luna",
+      "stage": "review2",
+      "usage": {
+        "completion_tokens": 958,
+        "completion_tokens_details": {
+          "accepted_prediction_tokens": 0,
+          "audio_tokens": 0,
+          "reasoning_tokens": 790,
+          "rejected_prediction_tokens": 0
+        },
+        "prompt_tokens": 5366,
+        "prompt_tokens_details": {
+          "audio_tokens": 0,
+          "cache_write_tokens": 4263,
+          "cached_tokens": 1100
+        },
+        "total_tokens": 6324
+      }
     }
   ],
-  "failure_kind": "structured_response",
+  "failure": "Final review failed; a recovery continuation must pass admission",
+  "failure_kind": "quality_rejection",
   "findings": [
     {
-      "location": "HTML, paragrafo 2",
+      "location": "HTML, paragraph beginning “But, take a third look at the altar”",
       "severity": "major",
-      "source_quote": "“I am every now and then missing friends, but I have a friend who calls me ‘My friend Abraham’”",
-      "suggested_fix": "«Di tanto in tanto mi mancano degli amici, ma ho un amico che mi chiama “Amico mio Abramo”»",
-      "translation_quote": "«Di tanto in tanto perdo degli amici, ma ho un amico che mi chiama “amico mio Abramo”»"
-    },
-    {
-      "location": "HTML, paragrafo 3",
-      "severity": "major",
-      "source_quote": "“the hope of the promised land deferred”",
-      "suggested_fix": "«con la speranza della terra promessa continuamente rimandata»",
-      "translation_quote": "«con la speranza della terra promessa rimandata»"
-    },
-    {
-      "location": "HTML, paragrafo 9",
-      "severity": "major",
-      "source_quote": "“and such foundation ‘whose builder and maker is God’”",
-      "suggested_fix": "«e le cui fondamenta “hanno Dio come architetto e costruttore”»",
-      "translation_quote": "«e tali fondamenta “il cui architetto e costruttore è Dio”»"
+      "source_quote": "“he looked for a city which hath foundations”, and such foundation “whose builder and maker is God”",
+      "suggested_fix": "Replace «e una tale fondazione» with «e di cui» so the passage reads: «aspettava una città che ha fondamenta», «il cui architetto e costruttore è Dio».",
+      "translation_quote": "«aspettava una città che ha fondamenta», e una tale fondazione «il cui architetto e costruttore è Dio»."
     }
   ],
+  "finished_at": "2026-12-09T21:23:32+00:00",
   "id": "32760bf0a3c82f2b10eb0187231875c1",
   "issue_id": "c9a9c184-9c75-4029-a839-f6082d61542d",
   "language": "ita",
@@ -182,7 +189,7 @@
     }
   },
   "protected": false,
-  "quality_score": 92,
+  "quality_score": 94,
   "rejection_reason": "Audit the full candidate against the authoritative English and substantiate each finding",
   "review_attempts": 2,
   "review_model": "gpt-6-luna",
@@ -202,7 +209,7 @@
     "total_reserved_usd": 0.08811,
     "version": 1
   },
-  "status": "in_batch",
+  "status": "not_ready",
   "translation_attempts": 2,
   "translation_key": "a1dc83e1e4826949926a16d560e2f78bd1171624ba7b9d4cac5848a1612a953a",
   "translation_model_actual": "gpt-6-luna"

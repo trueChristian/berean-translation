@@ -1,0 +1,38 @@
+{
+  "provenance": {
+    "model": "gpt-6-luna",
+    "request_id": "f56cc156-befe-4b43-9938-3433eff481ef",
+    "response_id": "chatcmpl-EtJGJnNeXrkGJo9WEm8TsQB3OZJ4F",
+    "usage": {
+      "completion_tokens": 613,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 474,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 9073,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 7970,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 9686
+    }
+  },
+  "received_at": "2026-12-09T21:23:45+00:00",
+  "result": {
+    "findings": [
+      {
+        "location": "Opening paragraph",
+        "severity": "major",
+        "source_quote": "“because of his UNWILLINGNESS for one thing. He was not willing that any should perish!”",
+        "suggested_fix": "Replace «بسبب عدم رضاه عن أمر واحد» with wording that conveys that he was unwilling for one thing to happen, for example: «لأنه لم يشأ أمرًا واحدًا: أن يهلك أحد!»",
+        "translation_quote": "«بسبب عدم رضاه عن أمر واحد. لم يشأ أن يهلك أحد!»"
+      }
+    ],
+    "findings_complete": true,
+    "passed": false,
+    "score": 93
+  }
+}

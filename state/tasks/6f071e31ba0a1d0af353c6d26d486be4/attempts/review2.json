@@ -1,0 +1,32 @@
+{
+  "received_at": "2026-12-09T21:23:39+00:00",
+  "response": {
+    "content": "{\"findings\":[{\"location\":\"The Lust for Flesh paragraph\",\"severity\":\"minor\",\"source_quote\":\"As the children sit down for family devotions\",\"suggested_fix\":\"Όταν τα παιδιά καθίσουν για την οικογενειακή τους πνευματική ώρα\",\"translation_quote\":\"Όταν τα παιδιά καθίσουν για την οικογενειακή τους λατρεία\"}],\"findings_complete\":true,\"passed\":true,\"score\":98}",
+    "content_bytes": 457,
+    "content_evidence_truncated": false,
+    "content_sha256": "b7d145ee94dd8fa299a13fc299af0e6c5a45a6f0cd4ca00ddda1a919062452b6",
+    "finish_reason": "stop",
+    "model": "gpt-6-luna",
+    "outcome": "structured_response",
+    "provider_failure": null,
+    "usage": {
+      "completion_tokens": 797,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 688,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 5957,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 4854,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 6754
+    }
+  },
+  "review_attempts": 2,
+  "stage": "review2",
+  "translation_attempts": 2
+}

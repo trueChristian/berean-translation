@@ -1,0 +1,38 @@
+{
+  "provenance": {
+    "model": "gpt-6-luna",
+    "request_id": "da7bc0fd-91ce-4f7a-9bfd-2d52eaa0c472",
+    "response_id": "chatcmpl-EtJGluBXvk1itIxwnAgJ7SFu7FJDp",
+    "usage": {
+      "completion_tokens": 525,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 404,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 2799,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 1696,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 3324
+    }
+  },
+  "received_at": "2026-12-09T21:23:40+00:00",
+  "result": {
+    "findings": [
+      {
+        "location": "title; paragraph 3; final paragraph",
+        "severity": "major",
+        "source_quote": "“Those Who Die Win”; “those who die win”; “only those who die win.”",
+        "suggested_fix": "Use מי שמת מנצח for the title and both instances in the article, preserving the source’s emphasis that those who undergo death win.",
+        "translation_quote": "המתים הם המנצחים; המתים הם המנצחים"
+      }
+    ],
+    "findings_complete": true,
+    "passed": false,
+    "score": 92
+  }
+}

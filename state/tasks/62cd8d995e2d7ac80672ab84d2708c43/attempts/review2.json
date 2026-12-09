@@ -1,0 +1,32 @@
+{
+  "received_at": "2026-12-09T21:23:37+00:00",
+  "response": {
+    "content": "{\"findings\":[{\"location\":\"Heading: “A Trusting Spirit”\",\"severity\":\"minor\",\"source_quote\":\"A Trusting Spirit\",\"suggested_fix\":\"Roho ya Kumtumaini\",\"translation_quote\":\"Roho ya Kumtumaini Mungu\"}],\"findings_complete\":true,\"passed\":true,\"score\":99}",
+    "content_bytes": 250,
+    "content_evidence_truncated": false,
+    "content_sha256": "535278a072cda94164e0304378a39a8b5067532acf00e521c65b309fce60467e",
+    "finish_reason": "stop",
+    "model": "gpt-6-luna",
+    "outcome": "structured_response",
+    "provider_failure": null,
+    "usage": {
+      "completion_tokens": 590,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 512,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 7041,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 5938,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 7631
+    }
+  },
+  "review_attempts": 2,
+  "stage": "review2",
+  "translation_attempts": 2
+}

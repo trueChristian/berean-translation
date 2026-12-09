@@ -1,0 +1,21 @@
+{
+  "findings": [
+    {
+      "location": "HTML, paragraph beginning “Я не утверждаю…”",
+      "severity": "major",
+      "source_quote": "Christ has designed marriage to be a ONE PERSON relationship. We are one flesh.",
+      "suggested_fix": "Заменить «Христос задумал брак как союз ОДНОГО ЧЕЛОВЕКА С ДРУГИМ» на формулировку, сохраняющую смысл подчеркнутого единства: «Христос задумал брак как отношения, в которых двое становятся ОДНИМ ЦЕЛЫМ».",
+      "translation_quote": "Христос задумал брак как союз ОДНОГО ЧЕЛОВЕКА С ДРУГИМ. Мы — одна плоть."
+    },
+    {
+      "location": "HTML, абзац, начинающийся «О, дорогие сестры…»",
+      "severity": "major",
+      "source_quote": "We can’t out-give God.",
+      "suggested_fix": "«Нам не превзойти Бога в щедрости.»",
+      "translation_quote": "Богу не переплюнуть в щедрости."
+    }
+  ],
+  "outcome": "quality_rejection",
+  "reason": null,
+  "stage": "review2"
+}

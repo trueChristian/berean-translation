@@ -1,0 +1,21 @@
+{
+  "findings": [
+    {
+      "location": "الفقرة التي تبدأ «كان الإخوة الذين تركوا تلك الفراغات...»",
+      "severity": "major",
+      "source_quote": "“One of their own, a Hutterite martyr and missionary years ago”",
+      "suggested_fix": "استبدل «وكان لأحد أبنائهم، وهو شهيد هوتريتي ومرسل قبل سنوات» بـ«وكان لأحدهم، وهو شهيد هوتريتي ومرسل قبل سنوات»",
+      "translation_quote": "«وكان لأحد أبنائهم، وهو شهيد هوتريتي ومرسل قبل سنوات»"
+    },
+    {
+      "location": "الاقتباس في رسالة جيرونيمه كيلز، الفقرة الثالثة",
+      "severity": "minor",
+      "source_quote": "“The fat cattle have already been butchered”",
+      "suggested_fix": "استبدل «لقد ذُبحت العجول السمينة» بـ«لقد ذُبحت الماشية السمينة»",
+      "translation_quote": "«لقد ذُبحت العجول السمينة»"
+    }
+  ],
+  "outcome": "quality_rejection",
+  "reason": null,
+  "stage": "review2"
+}

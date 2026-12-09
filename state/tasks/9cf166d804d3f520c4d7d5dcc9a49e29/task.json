@@ -5,7 +5,6 @@
   "autonomous_recovery": false,
   "base_html_sha256": null,
   "base_metadata_sha256": null,
-  "batch": "4b34087a94fc420fb3186f0bbc63314f",
   "campaign": "auto-6c199f742d26f47b500f94acd7b080da12ed2c765b6e472b6bea7fe78257e063",
   "created_at": "2026-12-04T10:59:02+00:00",
   "events": [
@@ -68,18 +67,40 @@
         },
         "total_tokens": 6502
       }
+    },
+    {
+      "model": "gpt-6-luna",
+      "stage": "review2",
+      "usage": {
+        "completion_tokens": 547,
+        "completion_tokens_details": {
+          "accepted_prediction_tokens": 0,
+          "audio_tokens": 0,
+          "reasoning_tokens": 440,
+          "rejected_prediction_tokens": 0
+        },
+        "prompt_tokens": 4767,
+        "prompt_tokens_details": {
+          "audio_tokens": 0,
+          "cache_write_tokens": 3664,
+          "cached_tokens": 1100
+        },
+        "total_tokens": 5314
+      }
     }
   ],
-  "failure_kind": "structured_response",
+  "failure": "Final review failed; a recovery continuation must pass admission",
+  "failure_kind": "quality_rejection",
   "findings": [
     {
-      "location": "HTML, section after Hamlin, NY, first paragraph",
+      "location": "Lewis letter, paragraph 1",
       "severity": "major",
-      "source_quote": "“It is godly and hard-hitting in self-denial and unworldliness.”",
-      "suggested_fix": "“Het is godvruchtig en stelt hoge eisen op het gebied van zelfverloochening en wereldmijding.”",
-      "translation_quote": "“Ze zijn godvruchtig en trekken krachtig ten strijde tegen zelfverloochening en wereldsgezindheid.”"
+      "source_quote": "he was holding local seances in his own home",
+      "suggested_fix": "Vervang ‘hield hij thuis seances voor mensen uit de omgeving’ door ‘hield hij thuis plaatselijke seances’",
+      "translation_quote": "hield hij thuis seances voor mensen uit de omgeving"
     }
   ],
+  "finished_at": "2026-12-09T21:23:45+00:00",
   "id": "9cf166d804d3f520c4d7d5dcc9a49e29",
   "issue_id": "c53b0f7b-c173-4882-b9b2-5e9fd1f4083d",
   "language": "nld",
@@ -168,7 +189,7 @@
     }
   },
   "protected": false,
-  "quality_score": 92,
+  "quality_score": 93,
   "rejection_reason": "Audit the full candidate against the authoritative English and substantiate each finding",
   "review_attempts": 2,
   "review_model": "gpt-6-luna",
@@ -188,7 +209,7 @@
     "total_reserved_usd": 0.087604,
     "version": 1
   },
-  "status": "in_batch",
+  "status": "not_ready",
   "translation_attempts": 2,
   "translation_key": "bab8430a933dfd9e5359795c8bbfa8b12e68e738c14b69d58ee9e9faf8c59431",
   "translation_model_actual": "gpt-6-luna"

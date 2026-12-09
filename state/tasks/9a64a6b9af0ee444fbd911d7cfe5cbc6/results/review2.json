@@ -1,0 +1,38 @@
+{
+  "provenance": {
+    "model": "gpt-6-luna",
+    "request_id": "8875f3da-0ced-4a86-ba4f-c1687a08ce08",
+    "response_id": "chatcmpl-EtJGWvo3kSShz7JmtNwGifgzmVTAk",
+    "usage": {
+      "completion_tokens": 761,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 632,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 6229,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 5126,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 6990
+    }
+  },
+  "received_at": "2026-12-09T21:23:44+00:00",
+  "result": {
+    "findings": [
+      {
+        "location": "Artikelns stycke som börjar ”Läs bibelberättelser”",
+        "severity": "major",
+        "source_quote": "“help them to memorize Scripture”",
+        "suggested_fix": "Ändra ”memorera Bibeln” till ”lära sig bibelord utantill” så att uppmaningen gäller Skriften, inte att memorera hela Bibeln.",
+        "translation_quote": "“hjälp dem att memorera Bibeln”"
+      }
+    ],
+    "findings_complete": true,
+    "passed": false,
+    "score": 94
+  }
+}

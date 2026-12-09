@@ -1,0 +1,45 @@
+{
+  "provenance": {
+    "model": "gpt-6-luna",
+    "request_id": "bcfac729-6bb7-4b8b-8ce8-707549503759",
+    "response_id": "chatcmpl-EtJKJeHNtPe0yvUA2COjcQpQM31fF",
+    "usage": {
+      "completion_tokens": 960,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 730,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 10750,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 9647,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 11710
+    }
+  },
+  "received_at": "2026-12-09T21:23:41+00:00",
+  "result": {
+    "findings": [
+      {
+        "location": "Paragraph 8, describing Joshua’s future as a leader",
+        "severity": "major",
+        "source_quote": "“Joshua became a mighty leader of God’s people and a beautiful type of Jesus Christ.”",
+        "suggested_fix": "“Yoshua akawa kiongozi mkuu wa watu wa Mungu na mfano wa kinabii unaomwakilisha Yesu Kristo.”",
+        "translation_quote": "“Yoshua akawa kiongozi mkuu wa watu wa Mungu na mfano mzuri wa Yesu Kristo.”"
+      },
+      {
+        "location": "Paragraph 16, quotation attributed to Moses",
+        "severity": "major",
+        "source_quote": "“Lord, if your presence go not up with us, carry me not up hence.”",
+        "suggested_fix": "“Bwana, ikiwa uwepo wako hautakwenda pamoja nasi, usituongoze kupanda kutoka hapa.”",
+        "translation_quote": "“Bwana, ikiwa uwepo wako hautaenda pamoja nasi, usinipeleke huku tukitoka hapa.”"
+      }
+    ],
+    "findings_complete": true,
+    "passed": false,
+    "score": 91
+  }
+}

@@ -1,0 +1,21 @@
+{
+  "findings": [
+    {
+      "location": "Poem, stanza 1",
+      "severity": "minor",
+      "source_quote": "“Pale and pinched,”",
+      "suggested_fix": "“חיוורות ושדופות,”",
+      "translation_quote": "“חיוורות וקמוטות,”"
+    },
+    {
+      "location": "Poem, stanza 3",
+      "severity": "minor",
+      "source_quote": "“Wretchedly poor in heart,”",
+      "suggested_fix": "“דלת רוח עד ייאוש,”",
+      "translation_quote": "“ענייה עד ייאוש בנפשה,”"
+    }
+  ],
+  "outcome": "complete",
+  "reason": null,
+  "stage": "terminal"
+}

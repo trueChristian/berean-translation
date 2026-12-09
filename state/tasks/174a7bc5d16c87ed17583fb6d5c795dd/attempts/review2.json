@@ -1,0 +1,32 @@
+{
+  "received_at": "2026-12-09T21:23:28+00:00",
+  "response": {
+    "content": "{\"findings\":[{\"location\":\"Avsnitt 7\",\"severity\":\"minor\",\"source_quote\":\"“under the convicting power of the assembly”\",\"suggested_fix\":\"Consider «under den overbevisende kraften som preget samlingen» to clarify the sense of conviction rather than persuasive ability.\",\"translation_quote\":\"«under forsamlingens overbevisende kraft»\"}],\"findings_complete\":true,\"passed\":true,\"score\":97}",
+    "content_bytes": 391,
+    "content_evidence_truncated": false,
+    "content_sha256": "3e65046623f53d21b0e032f31491369d25744cf3c9ec18cd2e6f14303718a508",
+    "finish_reason": "stop",
+    "model": "gpt-6-luna",
+    "outcome": "structured_response",
+    "provider_failure": null,
+    "usage": {
+      "completion_tokens": 618,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 512,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 3179,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 2076,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 3797
+    }
+  },
+  "review_attempts": 2,
+  "stage": "review2",
+  "translation_attempts": 2
+}

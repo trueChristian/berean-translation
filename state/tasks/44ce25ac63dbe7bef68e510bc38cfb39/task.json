@@ -5,7 +5,6 @@
   "autonomous_recovery": false,
   "base_html_sha256": null,
   "base_metadata_sha256": null,
-  "batch": "4b34087a94fc420fb3186f0bbc63314f",
   "campaign": "auto-6c199f742d26f47b500f94acd7b080da12ed2c765b6e472b6bea7fe78257e063",
   "created_at": "2026-12-04T10:59:00+00:00",
   "events": [
@@ -68,25 +67,46 @@
         },
         "total_tokens": 22095
       }
+    },
+    {
+      "model": "gpt-6-luna",
+      "stage": "review2",
+      "usage": {
+        "completion_tokens": 1079,
+        "completion_tokens_details": {
+          "accepted_prediction_tokens": 0,
+          "audio_tokens": 0,
+          "reasoning_tokens": 871,
+          "rejected_prediction_tokens": 0
+        },
+        "prompt_tokens": 14636,
+        "prompt_tokens_details": {
+          "audio_tokens": 0,
+          "cache_write_tokens": 13533,
+          "cached_tokens": 1100
+        },
+        "total_tokens": 15715
+      }
     }
   ],
   "failure_kind": "structured_response",
   "findings": [
     {
-      "location": "John D. Martin section, Beatitudes paragraph on persecution",
-      "severity": "major",
-      "source_quote": "“Blessed are they which are persecuted for righteousness’ sake”—If we are truly following Christ and advancing His kingdom, we can expect opposition.",
-      "suggested_fix": "“Heri wanaoteswa kwa ajili ya haki”—Tukimfuata Kristo kweli na kuendeleza ufalme wake, tunaweza kutarajia upinzani.",
-      "translation_quote": "“Heri wenye kuudhiwa kwa ajili ya haki”—Tukimfuata Kristo kweli na kuendeleza ufalme wake, tunaweza kutarajia upinzani."
+      "location": "Bethany Esh testimony",
+      "severity": "minor",
+      "source_quote": "He never gives up on me because He is living with expectation that He will see me face to face.",
+      "suggested_fix": "Haniachi kamwe kwa sababu anaishi akiwa na matarajio ya kuniona uso kwa uso.",
+      "translation_quote": "Hakatishii tamaa kunihusu kwa sababu anaishi akitarajia kuniona uso kwa uso."
     },
     {
-      "location": "Introduction, opening paragraph",
+      "location": "Dean Taylor section, paragraph beginning “Salvation is not a one-time decision.”",
       "severity": "minor",
-      "source_quote": "We heard many inspiring, challenging, and convicting messages",
-      "suggested_fix": "Tulisikia jumbe nyingi zenye kututia moyo, kutupa changamoto, na kutuchochea kutafakari na kutubu",
-      "translation_quote": "Tulisikia jumbe nyingi zenye kututia moyo, kutupa changamoto, na kutuhukumu"
+      "source_quote": "if their life is not constantly “ticking” in obedience to God",
+      "suggested_fix": "ikiwa maisha yake hayaendelei “kutiki” daima kwa utii kwa Mungu",
+      "translation_quote": "ikiwa maisha yake hayaendelei “kuashiria” utii kwa Mungu"
     }
   ],
+  "finished_at": "2026-12-09T21:23:34+00:00",
   "id": "44ce25ac63dbe7bef68e510bc38cfb39",
   "issue_id": "c2131dad-e542-435d-b25f-41b6106cc717",
   "language": "swa",
@@ -175,7 +195,7 @@
     }
   },
   "protected": false,
-  "quality_score": 94,
+  "quality_score": 97,
   "rejection_reason": "Audit the full candidate against the authoritative English and substantiate each finding",
   "review_attempts": 2,
   "review_model": "gpt-6-luna",
@@ -195,7 +215,7 @@
     "total_reserved_usd": 0.129931,
     "version": 1
   },
-  "status": "in_batch",
+  "status": "complete",
   "translation_attempts": 2,
   "translation_key": "c4eb6698e827e1d9719f1560e4b8296fdd26758e7655716392923848db736545",
   "translation_model_actual": "gpt-6-luna"

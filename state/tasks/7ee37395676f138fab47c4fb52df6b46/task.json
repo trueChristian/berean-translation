@@ -5,7 +5,6 @@
   "autonomous_recovery": false,
   "base_html_sha256": null,
   "base_metadata_sha256": null,
-  "batch": "4b34087a94fc420fb3186f0bbc63314f",
   "campaign": "auto-6c199f742d26f47b500f94acd7b080da12ed2c765b6e472b6bea7fe78257e063",
   "created_at": "2026-12-04T10:59:00+00:00",
   "events": [
@@ -68,32 +67,46 @@
         },
         "total_tokens": 8096
       }
+    },
+    {
+      "model": "gpt-6-luna",
+      "stage": "review2",
+      "usage": {
+        "completion_tokens": 1106,
+        "completion_tokens_details": {
+          "accepted_prediction_tokens": 0,
+          "audio_tokens": 0,
+          "reasoning_tokens": 965,
+          "rejected_prediction_tokens": 0
+        },
+        "prompt_tokens": 5442,
+        "prompt_tokens_details": {
+          "audio_tokens": 0,
+          "cache_write_tokens": 4339,
+          "cached_tokens": 1100
+        },
+        "total_tokens": 6548
+      }
     }
   ],
   "failure_kind": "structured_response",
   "findings": [
     {
-      "location": "Paragraph under “Umuhimu wa kufanya kazi nyumbani”",
-      "severity": "major",
-      "source_quote": "“doesn’t Satan still tempt us mothers with thoughts such as desiring a ‘sense of selfhood’ or ‘usefulness’?”",
-      "suggested_fix": "Replace the clause with “lakini je, Shetani bado anatujaribu sisi akina mama kwa mawazo kama vile kutamani ‘hisia ya kujitambua’ au ‘kuwa na manufaa’?”",
-      "translation_quote": "“lakini je, Shetani bado hawajaribu sisi akina mama kwa mawazo kama vile kutamani ‘hisia ya kujitambua’ au ‘kuwa na manufaa’?”"
+      "location": "Title",
+      "severity": "minor",
+      "source_quote": "At Home with Usefulness",
+      "suggested_fix": "Kuwa na manufaa nyumbani",
+      "translation_quote": "Nyumbani na Kuwa na Manufaa"
     },
     {
-      "location": "Paragraph beginning “Wakati huo wanawake wengi…”",
-      "severity": "major",
-      "source_quote": "“the influence of the immoral, outspoken women of the North”",
-      "suggested_fix": "Replace “wazinzi” with “wasio na maadili,” so the phrase reads “wanawake wa Kaskazini wasio na maadili na wenye kusema waziwazi.”",
-      "translation_quote": "“wanawake wa Kaskazini waliokuwa wazinzi na wenye kusema waziwazi”"
-    },
-    {
-      "location": "Final paragraph",
-      "severity": "major",
-      "source_quote": "“The friendship of this world is enmity with God.”",
-      "suggested_fix": "Translate the quoted idea as “Kuwa rafiki wa dunia ni kuwa adui wa Mungu.”",
-      "translation_quote": "“Kuipenda dunia ni kuwa adui wa Mungu.”"
+      "location": "Article paragraph beginning “Wakati huo wanawake wengi...”",
+      "severity": "minor",
+      "source_quote": "Until the late 19th century",
+      "suggested_fix": "Hadi mwishoni mwa karne ya 19",
+      "translation_quote": "Hadi mwishoni mwa karne ya 19th"
     }
   ],
+  "finished_at": "2026-12-09T21:23:41+00:00",
   "id": "7ee37395676f138fab47c4fb52df6b46",
   "issue_id": "c2a74b77-fa78-5891-9aa5-a22f70c4515d",
   "language": "swa",
@@ -182,7 +195,7 @@
     }
   },
   "protected": false,
-  "quality_score": 88,
+  "quality_score": 96,
   "rejection_reason": "Audit the full candidate against the authoritative English and substantiate each finding",
   "review_attempts": 2,
   "review_model": "gpt-6-luna",
@@ -202,7 +215,7 @@
     "total_reserved_usd": 0.088036,
     "version": 1
   },
-  "status": "in_batch",
+  "status": "complete",
   "translation_attempts": 2,
   "translation_key": "a1284222968999d10e65766fb5713f9327ddec3b2caf93b120ef646e8d8000a3",
   "translation_model_actual": "gpt-6-luna"

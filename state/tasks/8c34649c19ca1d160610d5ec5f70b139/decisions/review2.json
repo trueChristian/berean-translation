@@ -1,0 +1,21 @@
+{
+  "findings": [
+    {
+      "location": "Первый абзац, цитата Галатам 2:20",
+      "severity": "major",
+      "source_quote": "“I am crucified with Christ: nevertheless I live; yet not I, but Christ liveth in me”",
+      "suggested_fix": "«Я распят с Христом, но живу; и уже не я живу, но живёт во мне Христос»",
+      "translation_quote": "«Я распят с Христом, и уже не я живу, но живёт во мне Христос»"
+    },
+    {
+      "location": "Абзац с цитатой А. У. Тозера, первое предложение цитаты",
+      "severity": "major",
+      "source_quote": "“The new cross lets Adam live without interfering in his life.”",
+      "suggested_fix": "«Новый крест позволяет Адаму жить и не вмешивается в его жизнь»",
+      "translation_quote": "«Новый крест позволяет Адаму жить, не вмешиваясь в его жизнь»"
+    }
+  ],
+  "outcome": "quality_rejection",
+  "reason": null,
+  "stage": "review2"
+}

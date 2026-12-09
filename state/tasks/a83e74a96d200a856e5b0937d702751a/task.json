@@ -5,7 +5,6 @@
   "autonomous_recovery": false,
   "base_html_sha256": null,
   "base_metadata_sha256": null,
-  "batch": "4b34087a94fc420fb3186f0bbc63314f",
   "campaign": "auto-6c199f742d26f47b500f94acd7b080da12ed2c765b6e472b6bea7fe78257e063",
   "created_at": "2026-12-04T10:59:00+00:00",
   "events": [
@@ -68,32 +67,46 @@
         },
         "total_tokens": 3244
       }
+    },
+    {
+      "model": "gpt-6-luna",
+      "stage": "review2",
+      "usage": {
+        "completion_tokens": 859,
+        "completion_tokens_details": {
+          "accepted_prediction_tokens": 0,
+          "audio_tokens": 0,
+          "reasoning_tokens": 721,
+          "rejected_prediction_tokens": 0
+        },
+        "prompt_tokens": 2568,
+        "prompt_tokens_details": {
+          "audio_tokens": 0,
+          "cache_write_tokens": 1465,
+          "cached_tokens": 1100
+        },
+        "total_tokens": 3427
+      }
     }
   ],
   "failure_kind": "structured_response",
   "findings": [
     {
-      "location": "Стихотворение, первый абзац",
-      "severity": "major",
+      "location": "Poem, first stanza",
+      "severity": "minor",
+      "source_quote": "Sometimes I’ve seen her …",
+      "suggested_fix": "Иногда я видела её…",
+      "translation_quote": "Иногда я вижу её…"
+    },
+    {
+      "location": "Poem, first stanza",
+      "severity": "minor",
       "source_quote": "Hungry, but not for food,",
-      "suggested_fix": "Голодная, но не от нехватки еды,",
-      "translation_quote": "Она голодна, но не до еды,"
-    },
-    {
-      "location": "Стихотворение, первый абзац",
-      "severity": "minor",
-      "source_quote": "That always slants the wrong way, / Going crookedly,",
-      "suggested_fix": "Которая всё время тянет не туда, / Которая движется криво,",
-      "translation_quote": "Что всё время тянет не туда, / Она едет криво,"
-    },
-    {
-      "location": "Стихотворение, заключительная строфа",
-      "severity": "minor",
-      "source_quote": "With His two-edged sword / Cuts open my heart",
-      "suggested_fix": "Своим обоюдоострым мечом / Вскрывает моё сердце",
-      "translation_quote": "Своим обоюдоострым мечом / Не пронзит моё сердце,"
+      "suggested_fix": "Голодная, но не телом,",
+      "translation_quote": "Голодная, но не от нехватки еды,"
     }
   ],
+  "finished_at": "2026-12-09T21:23:46+00:00",
   "id": "a83e74a96d200a856e5b0937d702751a",
   "issue_id": "c2a74b77-fa78-5891-9aa5-a22f70c4515d",
   "language": "rus",
@@ -182,7 +195,7 @@
     }
   },
   "protected": false,
-  "quality_score": 92,
+  "quality_score": 97,
   "rejection_reason": "Audit the full candidate against the authoritative English and substantiate each finding",
   "review_attempts": 2,
   "review_model": "gpt-6-luna",
@@ -202,7 +215,7 @@
     "total_reserved_usd": 0.086225,
     "version": 1
   },
-  "status": "in_batch",
+  "status": "complete",
   "translation_attempts": 2,
   "translation_key": "b9d3446524f87c6bb25c0e2e550ea876bbba578ba45c90402e1c92e0221ddaed",
   "translation_model_actual": "gpt-6-luna"

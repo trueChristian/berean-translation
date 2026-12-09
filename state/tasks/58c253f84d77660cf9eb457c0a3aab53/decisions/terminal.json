@@ -1,0 +1,14 @@
+{
+  "findings": [
+    {
+      "location": "Stanza 7, line 2",
+      "severity": "major",
+      "source_quote": "And yet My words explain away?",
+      "suggested_fix": "और फिर भी मेरे वचनों को तर्क देकर निरर्थक ठहराते हो?",
+      "translation_quote": "जबकि मेरे वचनों का अर्थ ही बदल देते हो?"
+    }
+  ],
+  "outcome": "not_ready",
+  "reason": "Final review failed; a recovery continuation must pass admission",
+  "stage": "terminal"
+}

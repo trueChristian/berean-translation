@@ -1,0 +1,38 @@
+{
+  "provenance": {
+    "model": "gpt-6-luna",
+    "request_id": "2fcc36f8-c26a-4157-a16d-40f1f5c5f8d3",
+    "response_id": "chatcmpl-EtJJM0dboZWko6oVlN1nEeMysxPqy",
+    "usage": {
+      "completion_tokens": 682,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 512,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 11486,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 10383,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 12168
+    }
+  },
+  "received_at": "2026-12-09T21:23:31+00:00",
+  "result": {
+    "findings": [
+      {
+        "location": "Abschnitt „Überströmende Liebe“, Zitat des Sohnes an seine Mutter",
+        "severity": "major",
+        "source_quote": "“My dear mother, I wish you the gracious, eternal, merciful Father, and the love of God, and the comfort of the Holy Ghost.”",
+        "suggested_fix": "„Meine liebe Mutter, ich wünsche dir die Gnade des ewigen, barmherzigen Vaters, die Liebe Gottes und den Trost des Heiligen Geistes.“",
+        "translation_quote": "„Meine liebe Mutter, ich wünsche dir den gnädigen, ewigen, barmherzigen Vater, die Liebe Gottes und den Trost des Heiligen Geistes.“"
+      }
+    ],
+    "findings_complete": true,
+    "passed": false,
+    "score": 93
+  }
+}

@@ -1,0 +1,14 @@
+{
+  "findings": [
+    {
+      "location": "첫 번째 인용 시의 두 번째 행",
+      "severity": "minor",
+      "source_quote": "The arm that holds the shield and hand that takes the crown;",
+      "suggested_fix": "방패를 붙드는 팔과 면류관을 받는 손이라네;",
+      "translation_quote": "방패를 붙들고 면류관을 받는 손이라네;"
+    }
+  ],
+  "outcome": "complete",
+  "reason": null,
+  "stage": "terminal"
+}

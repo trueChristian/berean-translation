@@ -1,0 +1,32 @@
+{
+  "received_at": "2026-12-09T21:23:35+00:00",
+  "response": {
+    "content": "{\"findings\":[{\"location\":\"Paragraph beginning “Do you long for deeper joys?”\",\"severity\":\"minor\",\"source_quote\":\"“Do you desire to feel the holy flame of love burning in all its intensity in your soul?”\",\"suggested_fix\":\"“Tazama unyenyekevu wake, upole wake, utu wake mpole, na huruma yake ya dhati.”\",\"translation_quote\":\"“Tazama unyenyekevu wake, upole wake, upole wa moyo wake na huruma yake ya dhati.”\"},{\"location\":\"Second stanza of the poem, final line\",\"severity\":\"minor\",\"source_quote\":\"“For the day imploring His kind care.”\",\"suggested_fix\":\"“Ukiomba utunzaji wake wenye upendo kwa siku hiyo.”\",\"translation_quote\":\"“Ukiomba atujalie utunzaji wake wenye upendo kwa siku hiyo.”\"}],\"findings_complete\":true,\"passed\":true,\"score\":98}",
+    "content_bytes": 768,
+    "content_evidence_truncated": false,
+    "content_sha256": "3956fee49b5f8382e8d026cbb019d47872882458c9bbc58e5433b89cbc7ef905",
+    "finish_reason": "stop",
+    "model": "gpt-6-luna",
+    "outcome": "structured_response",
+    "provider_failure": null,
+    "usage": {
+      "completion_tokens": 1205,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 987,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 5651,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 4548,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 6856
+    }
+  },
+  "review_attempts": 2,
+  "stage": "review2",
+  "translation_attempts": 2
+}

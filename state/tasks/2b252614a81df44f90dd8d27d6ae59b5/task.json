@@ -5,7 +5,6 @@
   "autonomous_recovery": false,
   "base_html_sha256": null,
   "base_metadata_sha256": null,
-  "batch": "4b34087a94fc420fb3186f0bbc63314f",
   "campaign": "auto-6c199f742d26f47b500f94acd7b080da12ed2c765b6e472b6bea7fe78257e063",
   "created_at": "2026-12-04T10:59:01+00:00",
   "events": [
@@ -68,18 +67,31 @@
         },
         "total_tokens": 16225
       }
+    },
+    {
+      "model": "gpt-6-luna",
+      "stage": "review2",
+      "usage": {
+        "completion_tokens": 544,
+        "completion_tokens_details": {
+          "accepted_prediction_tokens": 0,
+          "audio_tokens": 0,
+          "reasoning_tokens": 511,
+          "rejected_prediction_tokens": 0
+        },
+        "prompt_tokens": 11148,
+        "prompt_tokens_details": {
+          "audio_tokens": 0,
+          "cache_write_tokens": 10045,
+          "cached_tokens": 1100
+        },
+        "total_tokens": 11692
+      }
     }
   ],
   "failure_kind": "structured_response",
-  "findings": [
-    {
-      "location": "Cita del padre a su hija, al final de «Aborrecemos el pecado y el mundo»",
-      "severity": "major",
-      "source_quote": "“for you will be saved through Him.”",
-      "suggested_fix": "«pues por medio de Cristo serás salva.»",
-      "translation_quote": "«pues por medio de él serás salva.»"
-    }
-  ],
+  "findings": [],
+  "finished_at": "2026-12-09T21:23:31+00:00",
   "id": "2b252614a81df44f90dd8d27d6ae59b5",
   "issue_id": "c438f95a-c3cd-46ee-bbd5-a2d904c41870",
   "language": "spa",
@@ -168,7 +180,7 @@
     }
   },
   "protected": false,
-  "quality_score": 92,
+  "quality_score": 98,
   "rejection_reason": "Audit the full candidate against the authoritative English and substantiate each finding",
   "review_attempts": 2,
   "review_model": "gpt-6-luna",
@@ -188,7 +200,7 @@
     "total_reserved_usd": 0.092035,
     "version": 1
   },
-  "status": "in_batch",
+  "status": "complete",
   "translation_attempts": 2,
   "translation_key": "4468639ec2400a34780dcfb3fda63579ddb914c21a503f8b30fa0936e34b818d",
   "translation_model_actual": "gpt-6-luna"

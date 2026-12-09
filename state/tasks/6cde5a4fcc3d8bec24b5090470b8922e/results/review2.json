@@ -1,0 +1,38 @@
+{
+  "provenance": {
+    "model": "gpt-6-luna",
+    "request_id": "6e558008-a88d-48e5-9c22-678c14bfff86",
+    "response_id": "chatcmpl-EtJGILUWU3T8VnLHD1IvlOc2iRfjw",
+    "usage": {
+      "completion_tokens": 734,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 615,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 5074,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 3971,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 5808
+    }
+  },
+  "received_at": "2026-12-09T21:23:38+00:00",
+  "result": {
+    "findings": [
+      {
+        "location": "Getting Out of Darkness, paragraph 1",
+        "severity": "major",
+        "source_quote": "“godly sorrow (mourning)”",
+        "suggested_fix": "Byt till ”gudfruktig sorg (sorg)” för att återge den kristna termen utan att antyda att sorgen är gudomlig.",
+        "translation_quote": "“gudomlig sorg (sorgsenhet)”"
+      }
+    ],
+    "findings_complete": true,
+    "passed": false,
+    "score": 94
+  }
+}

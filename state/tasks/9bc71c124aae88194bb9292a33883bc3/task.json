@@ -5,7 +5,6 @@
   "autonomous_recovery": false,
   "base_html_sha256": null,
   "base_metadata_sha256": null,
-  "batch": "4b34087a94fc420fb3186f0bbc63314f",
   "campaign": "auto-6c199f742d26f47b500f94acd7b080da12ed2c765b6e472b6bea7fe78257e063",
   "created_at": "2026-12-04T10:59:00+00:00",
   "events": [
@@ -68,25 +67,31 @@
         },
         "total_tokens": 8945
       }
+    },
+    {
+      "model": "gpt-6-luna",
+      "stage": "review2",
+      "usage": {
+        "completion_tokens": 667,
+        "completion_tokens_details": {
+          "accepted_prediction_tokens": 0,
+          "audio_tokens": 0,
+          "reasoning_tokens": 629,
+          "rejected_prediction_tokens": 0
+        },
+        "prompt_tokens": 6247,
+        "prompt_tokens_details": {
+          "audio_tokens": 0,
+          "cache_write_tokens": 5144,
+          "cached_tokens": 1100
+        },
+        "total_tokens": 6914
+      }
     }
   ],
   "failure_kind": "structured_response",
-  "findings": [
-    {
-      "location": "Paragraf tentang anak laki-laki",
-      "severity": "major",
-      "source_quote": "Teach them to be respectful of women and to honor their authority.",
-      "suggested_fix": "Ajari mereka untuk menghormati perempuan dan menghargai otoritas mereka.",
-      "translation_quote": "Ajari mereka menghormati perempuan dan menghargai kewenangan mereka."
-    },
-    {
-      "location": "Paragraf pembuka",
-      "severity": "minor",
-      "source_quote": "the joy of opening my home to the homeless child",
-      "suggested_fix": "sukacita membuka rumah saya bagi seorang anak yang tidak memiliki rumah",
-      "translation_quote": "sukacita membuka rumah saya bagi anak tunawisma"
-    }
-  ],
+  "findings": [],
+  "finished_at": "2026-12-09T21:23:45+00:00",
   "id": "9bc71c124aae88194bb9292a33883bc3",
   "issue_id": "c2a74b77-fa78-5891-9aa5-a22f70c4515d",
   "language": "ind",
@@ -175,7 +180,7 @@
     }
   },
   "protected": false,
-  "quality_score": 91,
+  "quality_score": 99,
   "rejection_reason": "Audit the full candidate against the authoritative English and substantiate each finding",
   "review_attempts": 2,
   "review_model": "gpt-6-luna",
@@ -195,7 +200,7 @@
     "total_reserved_usd": 0.088634,
     "version": 1
   },
-  "status": "in_batch",
+  "status": "complete",
   "translation_attempts": 2,
   "translation_key": "e365998d90b58284d87f493fc8aef563761d33e3482efc7144879aa05a65c2d5",
   "translation_model_actual": "gpt-6-luna"

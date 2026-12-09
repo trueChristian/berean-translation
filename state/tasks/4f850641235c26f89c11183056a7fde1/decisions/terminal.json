@@ -1,0 +1,21 @@
+{
+  "findings": [
+    {
+      "location": "2 Peter quotation, paragraph under “যদি কোনো সদ্‌গুণ থাকে...”",
+      "severity": "major",
+      "source_quote": "“...His divine power hath given unto us all things that pertain unto life and godliness, through the knowledge of him that hath called us to glory and virtue...”",
+      "suggested_fix": "“...তাঁর ঐশ্বরিক শক্তি তাঁকে জানার মাধ্যমে জীবন ও ভক্তির জন্য প্রয়োজনীয় সমস্ত কিছু আমাদের দিয়েছেন—তিনি আমাদের মহিমা ও সদ্‌গুণের জন্য আহ্বান করেছেন...”",
+      "translation_quote": "“...তাঁর ঐশ্বরিক শক্তি আমাদের জীবন ও ভক্তির জন্য প্রয়োজনীয় সমস্ত কিছু দিয়েছেন, যিনি আমাদের নিজের মহিমা ও সদ্‌গুণের দ্বারা আহ্বান করেছেন তাঁকে জানার মাধ্যমে...”"
+    },
+    {
+      "location": "Second paragraph under “যা কিছু মনোরম...”",
+      "severity": "minor",
+      "source_quote": "“a few stacks of old snow tires nearby”",
+      "suggested_fix": "“কাছেই পুরোনো তুষার-চলার টায়ারের কয়েকটি স্তূপ ছিল”",
+      "translation_quote": "“কাছেই পুরোনো শীতের টায়ারের কয়েকটি স্তূপ ছিল”"
+    }
+  ],
+  "outcome": "not_ready",
+  "reason": "Final review failed; a recovery continuation must pass admission",
+  "stage": "terminal"
+}

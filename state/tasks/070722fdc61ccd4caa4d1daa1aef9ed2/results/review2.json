@@ -1,0 +1,38 @@
+{
+  "provenance": {
+    "model": "gpt-6-luna",
+    "request_id": "7e520dcf-8966-4e34-b769-de7bea16906c",
+    "response_id": "chatcmpl-EtJImlwtX89xKZ4mQY5ZSEL0JYLTd",
+    "usage": {
+      "completion_tokens": 765,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 621,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 5811,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 4708,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 6576
+    }
+  },
+  "received_at": "2026-12-09T21:23:27+00:00",
+  "result": {
+    "findings": [
+      {
+        "location": "Paragraph 4, sentence about Lot",
+        "severity": "major",
+        "source_quote": "he has seen the blight upon his nephew Lot—Lot, like a withered branch",
+        "suggested_fix": "اس نے اپنے بھتیجے لوط پر پڑنے والی آفت دیکھی ہے—لوط، ایک سوکھی ہوئی شاخ کی مانند",
+        "translation_quote": "اس نے اپنے بھتیجے لوط کی تباہی دیکھی ہے—لوط، ایک سوکھی ہوئی شاخ کی مانند"
+      }
+    ],
+    "findings_complete": true,
+    "passed": false,
+    "score": 94
+  }
+}

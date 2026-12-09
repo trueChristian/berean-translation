@@ -1,0 +1,14 @@
+{
+  "findings": [
+    {
+      "location": "Paragraph beginning “Some of the recent decisions…”",
+      "severity": "major",
+      "source_quote": "“Daniel going from riding a motorcycle to using his bicycle for transportation as much as he can in all of his village ministry.”",
+      "suggested_fix": "„Eine der Entscheidungen, die wir nach Gebet getroffen haben, war, dass Daniel für seine gesamte Arbeit in den Dörfern so oft wie möglich statt des Motorrads sein Fahrrad benutzt.“",
+      "translation_quote": "„… dass Daniel nicht mehr Motorrad fährt, sondern für seine Fahrten zu möglichst vielen seiner Einsätze in den Dörfern das Fahrrad benutzt.“"
+    }
+  ],
+  "outcome": "quality_rejection",
+  "reason": null,
+  "stage": "review2"
+}

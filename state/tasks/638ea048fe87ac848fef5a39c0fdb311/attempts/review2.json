@@ -1,0 +1,32 @@
+{
+  "received_at": "2026-12-09T21:23:37+00:00",
+  "response": {
+    "content": "{\"findings\":[{\"location\":\"Stanza 8, line 3\",\"severity\":\"major\",\"source_quote\":\"The same whose will was sacrificed\",\"suggested_fix\":\"والمشيئة نفسها التي بُذلت\",\"translation_quote\":\"والمسيح نفسه، الذي ضحّى بمشيئته،\"},{\"location\":\"Stanza 3, line 1\",\"severity\":\"minor\",\"source_quote\":\"Each passing year poor maid and king\",\"suggested_fix\":\"في كل عام، تسبغ الخادمة الفقيرة والملك الاحترام\",\"translation_quote\":\"في كل عام، يسبغ الفقير والملك الاحترام\"}],\"findings_complete\":true,\"passed\":false,\"score\":91}",
+    "content_bytes": 621,
+    "content_evidence_truncated": false,
+    "content_sha256": "f7897f9abbe2a58007b8c08e8a9199288ae2215b353953e408c94fb0fcec825f",
+    "finish_reason": "stop",
+    "model": "gpt-6-luna",
+    "outcome": "structured_response",
+    "provider_failure": null,
+    "usage": {
+      "completion_tokens": 828,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 665,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 2442,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 1339,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 3270
+    }
+  },
+  "review_attempts": 2,
+  "stage": "review2",
+  "translation_attempts": 2
+}

@@ -1,0 +1,38 @@
+{
+  "provenance": {
+    "model": "gpt-6-luna",
+    "request_id": "8a5e34fc-f035-44b0-b2d7-f9e516dcc315",
+    "response_id": "chatcmpl-EtJGIYWZkjMNi8N23L9cLeKNWQOHe",
+    "usage": {
+      "completion_tokens": 921,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 805,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 3140,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 2037,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 4061
+    }
+  },
+  "received_at": "2026-12-09T21:23:46+00:00",
+  "result": {
+    "findings": [
+      {
+        "location": "Body, paragraph 1",
+        "severity": "minor",
+        "source_quote": "“If it starts on this high note, where will it end?”",
+        "suggested_fix": "«إذا بدأ الأمر بهذه الوتيرة المرتفعة، فإلى أي مدى سيصل؟»",
+        "translation_quote": "«إذا بدأ الأمر بهذه النبرة العالية، فإلى أين سينتهي؟»"
+      }
+    ],
+    "findings_complete": true,
+    "passed": true,
+    "score": 98
+  }
+}

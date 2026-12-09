@@ -1,0 +1,45 @@
+{
+  "provenance": {
+    "model": "gpt-6-luna",
+    "request_id": "266816d3-a9f3-4537-90ac-9ee9331ee009",
+    "response_id": "chatcmpl-EtJHCVNdLWUyfu3d5FMRO6cIMDzzU",
+    "usage": {
+      "completion_tokens": 900,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 694,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 6681,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 5578,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 7581
+    }
+  },
+  "received_at": "2026-12-09T21:23:45+00:00",
+  "result": {
+    "findings": [
+      {
+        "location": "Paragraph beginning «لنتعمق أكثر قليلًا»",
+        "severity": "minor",
+        "source_quote": "I believe in modest and moderate attire for the Christian.",
+        "suggested_fix": "Replace «للمسيحية» with «للمرأة المسيحية» so the phrase refers to a Christian woman’s attire.",
+        "translation_quote": "فأنا أؤمن باللباس المحتشم والمعتدل للمسيحية."
+      },
+      {
+        "location": "Paragraph beginning «يريد الله أن يستخدم حياتك المقدسة»",
+        "severity": "minor",
+        "source_quote": "he will be convicted, challenged and drawn to the Lord.",
+        "suggested_fix": "Use «سيتبكّت ويتحدّى وينجذب إلى الرب» to convey spiritual conviction rather than simply being persuaded.",
+        "translation_quote": "سيقتنع ويُتحدّى وينجذب إلى الرب."
+      }
+    ],
+    "findings_complete": true,
+    "passed": true,
+    "score": 97
+  }
+}

@@ -1,0 +1,32 @@
+{
+  "received_at": "2026-12-09T21:23:39+00:00",
+  "response": {
+    "content": "{\"findings\":[{\"location\":\"Citação do filho à mãe, parágrafo iniciado por “Minha querida mãe”\",\"severity\":\"major\",\"source_quote\":\"“I wish you the gracious, eternal, merciful Father, and the love of God, and the comfort of the Holy Ghost.”\",\"suggested_fix\":\"“Desejo-lhe a graça do Pai eterno e misericordioso, o amor de Deus e o consolo do Espírito Santo.”\",\"translation_quote\":\"“desejo-lhe um Pai gracioso, eterno e misericordioso, o amor de Deus e o consolo do Espírito Santo.”\"}],\"findings_complete\":true,\"passed\":false,\"score\":94}",
+    "content_bytes": 557,
+    "content_evidence_truncated": false,
+    "content_sha256": "0a38a8211db238eb3ca45420528b93e69b14d2442409790f23048e7e1119988c",
+    "finish_reason": "stop",
+    "model": "gpt-6-luna",
+    "outcome": "structured_response",
+    "provider_failure": null,
+    "usage": {
+      "completion_tokens": 765,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 609,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 11038,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 9935,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 11803
+    }
+  },
+  "review_attempts": 2,
+  "stage": "review2",
+  "translation_attempts": 2
+}

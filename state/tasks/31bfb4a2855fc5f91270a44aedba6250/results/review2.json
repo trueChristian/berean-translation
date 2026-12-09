@@ -1,0 +1,38 @@
+{
+  "provenance": {
+    "model": "gpt-6-luna",
+    "request_id": "72683945-3720-4dc3-a007-71ce4a246044",
+    "response_id": "chatcmpl-EtJHHVl97sHemsPszmGsjrMqBy2tf",
+    "usage": {
+      "completion_tokens": 629,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 554,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 2634,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 1531,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 3263
+    }
+  },
+  "received_at": "2026-12-09T21:23:32+00:00",
+  "result": {
+    "findings": [
+      {
+        "location": "title",
+        "severity": "minor",
+        "source_quote": "The Girl Who Could Be Me",
+        "suggested_fix": "那个可能成为我的女孩",
+        "translation_quote": "那个可能的我"
+      }
+    ],
+    "findings_complete": true,
+    "passed": true,
+    "score": 98
+  }
+}

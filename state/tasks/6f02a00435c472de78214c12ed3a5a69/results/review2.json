@@ -1,0 +1,38 @@
+{
+  "provenance": {
+    "model": "gpt-6-luna",
+    "request_id": "63af12c7-2806-4238-b5ea-52879e1d5697",
+    "response_id": "chatcmpl-EtJGI3rLbypwewfrDMsbb2zllBn24",
+    "usage": {
+      "completion_tokens": 981,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 655,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 3271,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 2168,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 4252
+    }
+  },
+  "received_at": "2026-12-09T21:23:39+00:00",
+  "result": {
+    "findings": [
+      {
+        "location": "Paragraphs 4–6 and 8",
+        "severity": "major",
+        "source_quote": "“the need for a real breaking among us”; “lack of brokenness that leads to prayer”; “on their faces in brokenness”; “began to break under the convicting power”",
+        "suggested_fix": "Use wording that consistently conveys spiritual brokenness or contrition, rather than replacing it with repentance or humility alone. For example: paragraph 4, “tulihisi kwamba tulihitaji kuvunjika moyo mbele za Mungu kwa dhati miongoni mwetu”; paragraph 5, “maombi na moyo uliovunjika” and “ukosefu wa moyo uliovunjika unaoongoza kwenye maombi”; paragraph 6, “wakiwa wameinama kifudifudi kwa moyo uliovunjika”; paragraph 8, “zilianza kuvunjika chini ya nguvu ya kusanyiko iliyozitia hatiani.”",
+        "translation_quote": "“tulihisi kwamba tulihitaji kutubu na kujinyenyekeza kwa dhati miongoni mwetu”; “maombi na toba ya unyenyekevu”; “kukosa unyenyekevu wa ndani kunakoongoza kwenye maombi”; “kwa toba na unyenyekevu”; “zilianza kuguswa na nguvu ya kusanyiko iliyowatia hatiani”"
+      }
+    ],
+    "findings_complete": true,
+    "passed": false,
+    "score": 92
+  }
+}

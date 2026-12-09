@@ -1,0 +1,38 @@
+{
+  "provenance": {
+    "model": "gpt-6-luna",
+    "request_id": "8699028e-cfc7-4346-b49f-201378395829",
+    "response_id": "chatcmpl-EtJHOvXxEC2CdGIpZlozgtJJHsS08",
+    "usage": {
+      "completion_tokens": 978,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 872,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 2484,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 1381,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 3462
+    }
+  },
+  "received_at": "2026-12-09T21:23:36+00:00",
+  "result": {
+    "findings": [
+      {
+        "location": "Stanza 7, line 2",
+        "severity": "major",
+        "source_quote": "And yet My words explain away?",
+        "suggested_fix": "और फिर भी मेरे वचनों को तर्क देकर निरर्थक ठहराते हो?",
+        "translation_quote": "जबकि मेरे वचनों का अर्थ ही बदल देते हो?"
+      }
+    ],
+    "findings_complete": true,
+    "passed": false,
+    "score": 94
+  }
+}

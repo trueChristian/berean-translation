@@ -1,0 +1,32 @@
+{
+  "received_at": "2026-12-09T21:23:36+00:00",
+  "response": {
+    "content": "{\"findings\":[{\"location\":\"पहला मुख्य अनुच्छेद, प्रश्न “पहनावे का मानदंड क्या है?” के उत्तर में\",\"severity\":\"major\",\"source_quote\":\"“Be sure, in all your equipage, and dress, and furniture, to that you have no fellowship with the designs and principles of those who are aiming to set off themselves, and to gain the applause of men.”\",\"suggested_fix\":\"“अपने सारे साज-सामान, पहनावे और घर की वस्तुओं में यह सुनिश्चित करो कि तुम्हारा उन लोगों के उद्देश्यों और सिद्धांतों से कोई संबंध न हो जो स्वयं को सजाकर दिखाना और लोगों की प्रशंसा पाना चाहते हैं।”\",\"translation_quote\":\"“अपने सारे साज-सामान, पहनावे और घर की वस्तुओं में यह निश्चित करो कि उन लोगों के उद्देश्यों और सिद्धांतों से तुम्हारा कोई मेल न हो, जो अपने आपको सजाकर दिखाना और लोगों की प्रशंसा पाना चाहते हैं।”\"}],\"findings_complete\":true,\"passed\":false,\"score\":92}",
+    "content_bytes": 1553,
+    "content_evidence_truncated": false,
+    "content_sha256": "f028a75129b849086e75b2f21142bd6140e14d8bd1530926ad3589219edc1365",
+    "finish_reason": "stop",
+    "model": "gpt-6-luna",
+    "outcome": "structured_response",
+    "provider_failure": null,
+    "usage": {
+      "completion_tokens": 227,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 0,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 10139,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 9036,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 10366
+    }
+  },
+  "review_attempts": 2,
+  "stage": "review2",
+  "translation_attempts": 2
+}

@@ -1,0 +1,45 @@
+{
+  "provenance": {
+    "model": "gpt-6-luna",
+    "request_id": "590ad6a2-e6d2-4ea8-8769-90caed67ffc8",
+    "response_id": "chatcmpl-EtJGvYYZIB58no0wi72XJF6v7EAhf",
+    "usage": {
+      "completion_tokens": 723,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 512,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 8748,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 7645,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 9471
+    }
+  },
+  "received_at": "2026-12-09T21:23:33+00:00",
+  "result": {
+    "findings": [
+      {
+        "location": "Opening paragraph",
+        "severity": "minor",
+        "source_quote": "Experiencing a challenging new level of brotherhood, we have already been stretched in many ways.",
+        "suggested_fix": "ভ্রাতৃত্বের এক কঠিন নতুন মাত্রার অভিজ্ঞতার মধ্য দিয়ে আমরা ইতিমধ্যেই নানাভাবে পরীক্ষিত হয়েছি।",
+        "translation_quote": "ভ্রাতৃত্বের এক কঠিন নতুন মাত্রার অভিজ্ঞতার মধ্য দিয়ে আমরা ইতিমধ্যেই নানাভাবে প্রসারিত হয়েছি।"
+      },
+      {
+        "location": "Final issue-summary paragraph",
+        "severity": "minor",
+        "source_quote": "two complementary articles on the high calling of being a keeper of the home",
+        "suggested_fix": "ঘর সামলানোর উচ্চ আহ্বান নিয়ে দুটি পরিপূরক প্রবন্ধ",
+        "translation_quote": "ঘরের রক্ষক হওয়ার উচ্চ আহ্বান নিয়ে দুটি পরিপূরক প্রবন্ধ"
+      }
+    ],
+    "findings_complete": true,
+    "passed": true,
+    "score": 97
+  }
+}

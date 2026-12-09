@@ -1,0 +1,21 @@
+{
+  "findings": [
+    {
+      "location": "Paragraph under “HIS PARENTS” describing the historical setting",
+      "severity": "major",
+      "source_quote": "“Anti-slavery issues threatened to plunge the nation into a grievous civil war.”",
+      "suggested_fix": "Replace with: “סוגיות ההתנגדות לעבדות איימו להטיל את האומה למלחמת אזרחים קשה.”",
+      "translation_quote": "“סוגיית העבדות איימה להטיל את האומה למלחמת אזרחים קשה.”"
+    },
+    {
+      "location": "Paragraph under “HIS TRAINING AT HOME” describing the family’s church life",
+      "severity": "major",
+      "source_quote": "“The normal Sunday morning service was also in the day’s activities”",
+      "suggested_fix": "Replace “תפילת יום ראשון הרגילה” with “אספת יום ראשון בבוקר” so this refers to the regular worship service, not specifically a prayer.",
+      "translation_quote": "“גם תפילת יום ראשון הרגילה נכללה בפעילויות היום”"
+    }
+  ],
+  "outcome": "not_ready",
+  "reason": "Final review failed; a recovery continuation must pass admission",
+  "stage": "terminal"
+}

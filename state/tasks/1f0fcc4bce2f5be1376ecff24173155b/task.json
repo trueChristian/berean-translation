@@ -5,7 +5,6 @@
   "autonomous_recovery": false,
   "base_html_sha256": null,
   "base_metadata_sha256": null,
-  "batch": "4b34087a94fc420fb3186f0bbc63314f",
   "campaign": "auto-6c199f742d26f47b500f94acd7b080da12ed2c765b6e472b6bea7fe78257e063",
   "created_at": "2026-12-04T10:59:00+00:00",
   "events": [
@@ -68,25 +67,47 @@
         },
         "total_tokens": 4866
       }
-    }
-  ],
-  "failure_kind": "structured_response",
-  "findings": [
-    {
-      "location": "Paragraph 3",
-      "severity": "major",
-      "source_quote": "“a commendable awakening of responsibility toward the Great Commission.”",
-      "suggested_fix": "Replace “הציווי הגדול” with “השליחות הגדולה” to preserve the reference to the Great Commission.",
-      "translation_quote": "“תחושת אחריות כלפי הציווי הגדול”"
     },
     {
-      "location": "Final paragraph (author biography)",
-      "severity": "major",
-      "source_quote": "“Shalom Mennonite Fellowship”",
-      "suggested_fix": "Render the group name as “קהילת שלום המנוניטית” (or another form that preserves “Mennonite Fellowship” without identifying it as Mennonite Brethren).",
-      "translation_quote": "“קהילת האחים המנוניטים שלום”"
+      "model": "gpt-6-luna",
+      "stage": "review2",
+      "usage": {
+        "completion_tokens": 898,
+        "completion_tokens_details": {
+          "accepted_prediction_tokens": 0,
+          "audio_tokens": 0,
+          "reasoning_tokens": 669,
+          "rejected_prediction_tokens": 0
+        },
+        "prompt_tokens": 3610,
+        "prompt_tokens_details": {
+          "audio_tokens": 0,
+          "cache_write_tokens": 2507,
+          "cached_tokens": 1100
+        },
+        "total_tokens": 4508
+      }
     }
   ],
+  "failure": "Final review failed; a recovery continuation must pass admission",
+  "failure_kind": "quality_rejection",
+  "findings": [
+    {
+      "location": "Paragraph 5",
+      "severity": "major",
+      "source_quote": "Realize that obsession with non-rules detracts just as much from knowing Christ as obsession with rules.",
+      "suggested_fix": "הבינו שאובססיה לדברים שאינם כללים גורעת מהכרת המשיח לא פחות מאובססיה לכללים.",
+      "translation_quote": "הבינו שאובססיה לאי־ציות לכללים גורעת מהכרת המשיח לא פחות מאובססיה לכללים."
+    },
+    {
+      "location": "Paragraph 4",
+      "severity": "minor",
+      "source_quote": "Go to church, your church, every service … Sunday School, too.",
+      "suggested_fix": "לכו לכנסייה, לכנסייה שלכם, לכל תפילה וטקס … גם לשיעורי יום ראשון.",
+      "translation_quote": "לכו לכנסייה, לכנסייה שלכם, לכל התפילות והאספות … גם לבית הספר של יום ראשון."
+    }
+  ],
+  "finished_at": "2026-12-09T21:23:30+00:00",
   "id": "1f0fcc4bce2f5be1376ecff24173155b",
   "issue_id": "c2131dad-e542-435d-b25f-41b6106cc717",
   "language": "heb",
@@ -175,7 +196,7 @@
     }
   },
   "protected": false,
-  "quality_score": 91,
+  "quality_score": 93,
   "rejection_reason": "Audit the full candidate against the authoritative English and substantiate each finding",
   "review_attempts": 2,
   "review_model": "gpt-6-luna",
@@ -195,7 +216,7 @@
     "total_reserved_usd": 0.086945,
     "version": 1
   },
-  "status": "in_batch",
+  "status": "not_ready",
   "translation_attempts": 2,
   "translation_key": "0068f4cedd9e978b18f3888c837813036d63dc8d15b3174fafcc10697236f7ea",
   "translation_model_actual": "gpt-6-luna"

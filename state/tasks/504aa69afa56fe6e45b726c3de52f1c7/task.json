@@ -5,7 +5,6 @@
   "autonomous_recovery": false,
   "base_html_sha256": null,
   "base_metadata_sha256": null,
-  "batch": "4b34087a94fc420fb3186f0bbc63314f",
   "campaign": "auto-6c199f742d26f47b500f94acd7b080da12ed2c765b6e472b6bea7fe78257e063",
   "created_at": "2026-12-04T10:58:59+00:00",
   "events": [
@@ -68,18 +67,46 @@
         },
         "total_tokens": 2713
       }
+    },
+    {
+      "model": "gpt-6-luna",
+      "stage": "review2",
+      "usage": {
+        "completion_tokens": 1001,
+        "completion_tokens_details": {
+          "accepted_prediction_tokens": 0,
+          "audio_tokens": 0,
+          "reasoning_tokens": 836,
+          "rejected_prediction_tokens": 0
+        },
+        "prompt_tokens": 2198,
+        "prompt_tokens_details": {
+          "audio_tokens": 0,
+          "cache_write_tokens": 1095,
+          "cached_tokens": 1100
+        },
+        "total_tokens": 3199
+      }
     }
   ],
   "failure_kind": "structured_response",
   "findings": [
     {
-      "location": "Last poem stanza, final line",
-      "severity": "major",
-      "source_quote": "Against the velvet roses calling thee.",
-      "suggested_fix": "Dhidi ya waridi za velvet zinazokuita.",
-      "translation_quote": "Dhidi ya maridi ya velvet yanayokuita."
+      "location": "HTML, second poem stanza, line 4",
+      "severity": "minor",
+      "source_quote": "In swelling symphony it sang,",
+      "suggested_fix": "Likaimba kama simfonia inayozidi kuvuma,",
+      "translation_quote": "Likaimba katika sauti kuu zinazozidi kujaa,"
+    },
+    {
+      "location": "HTML, third poem stanza, final line",
+      "severity": "minor",
+      "source_quote": "A long, cruel thorn is all there be.",
+      "suggested_fix": "Kilichobaki ni mwiba mrefu na katili tu.",
+      "translation_quote": "Kilichobaki ni mwiba mrefu na mkali tu."
     }
   ],
+  "finished_at": "2026-12-09T21:23:36+00:00",
   "id": "504aa69afa56fe6e45b726c3de52f1c7",
   "issue_id": "c2131dad-e542-435d-b25f-41b6106cc717",
   "language": "swa",
@@ -168,7 +195,7 @@
     }
   },
   "protected": false,
-  "quality_score": 91,
+  "quality_score": 96,
   "rejection_reason": "Audit the full candidate against the authoritative English and substantiate each finding",
   "review_attempts": 2,
   "review_model": "gpt-6-luna",
@@ -188,7 +215,7 @@
     "total_reserved_usd": 0.08605,
     "version": 1
   },
-  "status": "in_batch",
+  "status": "complete",
   "translation_attempts": 2,
   "translation_key": "d02e2a93b190a5298cab87a5928591912fd59438eaf88f9ab2f52622f04b9241",
   "translation_model_actual": "gpt-6-luna"

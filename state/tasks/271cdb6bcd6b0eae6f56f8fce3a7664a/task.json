@@ -5,7 +5,6 @@
   "autonomous_recovery": false,
   "base_html_sha256": null,
   "base_metadata_sha256": null,
-  "batch": "4b34087a94fc420fb3186f0bbc63314f",
   "campaign": "auto-6c199f742d26f47b500f94acd7b080da12ed2c765b6e472b6bea7fe78257e063",
   "created_at": "2026-12-04T10:59:01+00:00",
   "events": [
@@ -68,18 +67,39 @@
         },
         "total_tokens": 6901
       }
+    },
+    {
+      "model": "gpt-6-luna",
+      "stage": "review2",
+      "usage": {
+        "completion_tokens": 999,
+        "completion_tokens_details": {
+          "accepted_prediction_tokens": 0,
+          "audio_tokens": 0,
+          "reasoning_tokens": 838,
+          "rejected_prediction_tokens": 0
+        },
+        "prompt_tokens": 4754,
+        "prompt_tokens_details": {
+          "audio_tokens": 0,
+          "cache_write_tokens": 3651,
+          "cached_tokens": 1100
+        },
+        "total_tokens": 5753
+      }
     }
   ],
   "failure_kind": "structured_response",
   "findings": [
     {
-      "location": "HTML, paragraph 4, quotation beginning «Μακάρια η κατάρρευση κάθε αυτοπεποίθησης»",
-      "severity": "major",
-      "source_quote": "“for I now have the all-sufficient One”",
-      "suggested_fix": "Αντικαταστήστε το «τον Παντοδύναμο» με «Εκείνον που μου αρκεί απόλυτα» (ή άλλη διατύπωση που αποδίδει την επάρκεια, όχι την παντοδυναμία).",
-      "translation_quote": "«γιατί τώρα έχω τον Παντοδύναμο»"
+      "location": "HTML, opening paragraph and subsequent references to the book title",
+      "severity": "minor",
+      "source_quote": "Royal Insignia is the fruit of twenty years…",
+      "suggested_fix": "Use the plural article consistently with the translated title, for example: «Τα Βασιλικά Εμβλήματα είναι ο καρπός…» and «των Βασιλικών Εμβλημάτων».",
+      "translation_quote": "Βασιλικά Εμβλήματα είναι ο καρπός…; Το Βασιλικά Εμβλήματα αντιπροσωπεύει…; του Βασιλικά Εμβλήματα"
     }
   ],
+  "finished_at": "2026-12-09T21:23:31+00:00",
   "id": "271cdb6bcd6b0eae6f56f8fce3a7664a",
   "issue_id": "c438f95a-c3cd-46ee-bbd5-a2d904c41870",
   "language": "ell",
@@ -168,7 +188,7 @@
     }
   },
   "protected": false,
-  "quality_score": 94,
+  "quality_score": 97,
   "rejection_reason": "Audit the full candidate against the authoritative English and substantiate each finding",
   "review_attempts": 2,
   "review_model": "gpt-6-luna",
@@ -188,7 +208,7 @@
     "total_reserved_usd": 0.087278,
     "version": 1
   },
-  "status": "in_batch",
+  "status": "complete",
   "translation_attempts": 2,
   "translation_key": "1f3fe66541e73ac4ea8c732986be1ee399774a76373add6ab6661ac83d409c96",
   "translation_model_actual": "gpt-6-luna"

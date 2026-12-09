@@ -5,7 +5,6 @@
   "autonomous_recovery": false,
   "base_html_sha256": null,
   "base_metadata_sha256": null,
-  "batch": "4b34087a94fc420fb3186f0bbc63314f",
   "campaign": "auto-6c199f742d26f47b500f94acd7b080da12ed2c765b6e472b6bea7fe78257e063",
   "created_at": "2026-12-04T10:59:02+00:00",
   "events": [
@@ -68,39 +67,61 @@
         },
         "total_tokens": 17246
       }
+    },
+    {
+      "model": "gpt-6-luna",
+      "stage": "review2",
+      "usage": {
+        "completion_tokens": 1191,
+        "completion_tokens_details": {
+          "accepted_prediction_tokens": 0,
+          "audio_tokens": 0,
+          "reasoning_tokens": 635,
+          "rejected_prediction_tokens": 0
+        },
+        "prompt_tokens": 11259,
+        "prompt_tokens_details": {
+          "audio_tokens": 0,
+          "cache_write_tokens": 10156,
+          "cached_tokens": 1100
+        },
+        "total_tokens": 12450
+      }
     }
   ],
-  "failure_kind": "structured_response",
+  "failure": "Final review failed; a recovery continuation must pass admission",
+  "failure_kind": "quality_rejection",
   "findings": [
     {
-      "location": "अनुच्छेद 2",
+      "location": "पैराग्राफ 4",
       "severity": "major",
-      "source_quote": "Moses removed the tabernacle and pitched it without the camp because of the sin of the children of Israel.",
-      "suggested_fix": "इस्राएलियों के पाप के कारण मूसा ने तंबू को छावनी से बाहर हटाकर वहाँ खड़ा किया।",
-      "translation_quote": "इस्राएलियों के पाप के कारण मूसा ने तंबू को हटाकर छावनी के बाहर खड़ा किया।"
+      "source_quote": "“Moses had heard God’s answer and now needed to go out and be a channel for God to speak to Israel; but Joshua didn’t.”",
+      "suggested_fix": "“मूसा परमेश्वर का उत्तर सुन चुका था और अब उसे बाहर जाकर इस्राएल से बात करने के लिए परमेश्वर का माध्यम बनना था; लेकिन यहोशू बाहर नहीं गया।”",
+      "translation_quote": "“मूसा परमेश्वर का उत्तर सुन चुका था और अब उसे बाहर जाकर इस्राएल से बात करने के लिए परमेश्वर का माध्यम बनना था; लेकिन यहोशू को ऐसा नहीं करना था।”"
     },
     {
-      "location": "अनुच्छेद 16",
+      "location": "पैराग्राफ 5",
       "severity": "major",
-      "source_quote": "Lord, in the light of these giants I’m just a grasshopper.",
-      "suggested_fix": "हे प्रभु, इन दानवों की तुलना में मैं तो बस एक टिड्डा हूँ।",
-      "translation_quote": "हे प्रभु, इन दानवों के प्रकाश में मैं तो बस एक टिड्डा हूँ।"
+      "source_quote": "“A few million people were going to either be led into a glorious land flowing with milk and honey or they would be devastated and ruined by those around them.”",
+      "suggested_fix": "“कई लाख नहीं, बल्कि कुछ मिलियन लोगों को या तो दूध और मधु से बहने वाले महिमामय देश में ले जाया जाना था, या उनके आसपास के लोगों द्वारा तबाह और बरबाद कर दिया जाना था।”",
+      "translation_quote": "“कई लाख लोगों को या तो दूध और मधु से बहने वाले महिमामय देश में ले जाया जाना था, या उनके आसपास के लोगों द्वारा तबाह और बरबाद कर दिया जाना था।”"
     },
     {
-      "location": "अनुच्छेद 26",
+      "location": "पैराग्राफ 17",
       "severity": "major",
-      "source_quote": "“Depart not!” Joshua.",
-      "suggested_fix": "“बाहर मत निकलना, यहोशू!”",
-      "translation_quote": "“बाहर मत निकलना!” यहोशू।"
+      "source_quote": "“Our enemies—the enemies of materialism, worldliness, and lukewarmness—striving to lull us to sleep.”",
+      "suggested_fix": "“हमारे शत्रु—भौतिकवाद, सांसारिकता और आत्मिक उदासीनता—हमें नींद में डालने की कोशिश कर रहे हैं।”",
+      "translation_quote": "“हमारे शत्रु—भौतिकवाद, संसारिकता और गुनगुनापन—हमें नींद में डालने की कोशिश कर रहे हैं।”"
     },
     {
-      "location": "शीर्षक",
-      "severity": "minor",
-      "source_quote": "Joshua—A Young Man",
-      "suggested_fix": "यहोशू—एक जवान",
-      "translation_quote": "यहोशू—एक जवान"
+      "location": "पैराग्राफ 20",
+      "severity": "major",
+      "source_quote": "“Lord, in the light of these giants I’m just a grasshopper.”",
+      "suggested_fix": "“हे प्रभु, इन दानवाकार लोगों की तुलना में मैं तो बस एक टिड्डा हूँ।”",
+      "translation_quote": "“हे प्रभु, इन दानवों की तुलना में मैं तो बस एक टिड्डा हूँ।”"
     }
   ],
+  "finished_at": "2026-12-09T21:23:40+00:00",
   "id": "7b860f01a11f080bec8664bddf2a0cfb",
   "issue_id": "c9a9c184-9c75-4029-a839-f6082d61542d",
   "language": "hin",
@@ -189,7 +210,7 @@
     }
   },
   "protected": false,
-  "quality_score": 89,
+  "quality_score": 90,
   "rejection_reason": "Audit the full candidate against the authoritative English and substantiate each finding",
   "review_attempts": 2,
   "review_model": "gpt-6-luna",
@@ -209,7 +230,7 @@
     "total_reserved_usd": 0.091054,
     "version": 1
   },
-  "status": "in_batch",
+  "status": "not_ready",
   "translation_attempts": 2,
   "translation_key": "a5e22f3a51578cdff72aff91a6f1874b1ab0e883f152fd8ecff6e0d2e8774c82",
   "translation_model_actual": "gpt-6-luna"

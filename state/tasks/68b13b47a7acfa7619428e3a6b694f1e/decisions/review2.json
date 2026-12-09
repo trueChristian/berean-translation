@@ -1,0 +1,14 @@
+{
+  "findings": [
+    {
+      "location": "이미지 설명, 세 번째 이미지 alt 텍스트",
+      "severity": "minor",
+      "source_quote": "A couple holding a rose with two figures walking away in the background",
+      "suggested_fix": "두 사람이 장미를 들고 있고, 배경에서는 두 인물이 멀어져 가는 모습",
+      "translation_quote": "두 사람이 장미를 들고 있고, 배경에서는 두 인물이 걸어가는 모습"
+    }
+  ],
+  "outcome": "quality_pass",
+  "reason": null,
+  "stage": "review2"
+}

@@ -1,0 +1,14 @@
+{
+  "findings": [
+    {
+      "location": "Section beginning “I very much enjoy the book reviews and home histories”",
+      "severity": "major",
+      "source_quote": "I have ordered the books that are highlighted in these sections and use them for devotions and/or homeschool studies.",
+      "suggested_fix": "Replace שיחות על אמונה with זמן התמסרות רוחני, so the sentence reads: הזמנתי את הספרים שמודגשים במדורים האלה, ואני משתמש בהם לזמן התמסרות רוחני ו/או ללימודי חינוך ביתי.",
+      "translation_quote": "הזמנתי את הספרים שמודגשים במדורים האלה, ואני משתמש בהם לשיחות על אמונה ו/או ללימודי חינוך ביתי."
+    }
+  ],
+  "outcome": "not_ready",
+  "reason": "Final review failed; a recovery continuation must pass admission",
+  "stage": "terminal"
+}

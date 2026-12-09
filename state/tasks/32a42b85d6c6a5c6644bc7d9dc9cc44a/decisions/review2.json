@@ -1,0 +1,14 @@
+{
+  "findings": [
+    {
+      "location": "Section 6, first paragraph",
+      "severity": "major",
+      "source_quote": "“We are then joining with an intercession at the right hand of God” and “his redemption as now carrying on by an intercession in heaven”",
+      "suggested_fix": "Replace both instances of “תפילת ההפגעה” with a clear Hebrew equivalent for intercession, such as “תפילה למען אחרים”; for example: “אנו מצטרפים לתפילה למען אחרים שלצד ימינו של אלוהים” and “גאולתו, המתממשת כעת בתפילה למען אחרים בשמים”.",
+      "translation_quote": "“אנו מצטרפים לתפילת ההפגעה שבימינו הימנית של אלוהים” and “גאולתו, המתממשת כעת בתפילת הפגעה בשמים”"
+    }
+  ],
+  "outcome": "quality_rejection",
+  "reason": null,
+  "stage": "review2"
+}

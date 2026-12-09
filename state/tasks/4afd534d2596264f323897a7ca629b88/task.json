@@ -5,7 +5,6 @@
   "autonomous_recovery": false,
   "base_html_sha256": null,
   "base_metadata_sha256": null,
-  "batch": "4b34087a94fc420fb3186f0bbc63314f",
   "campaign": "auto-6c199f742d26f47b500f94acd7b080da12ed2c765b6e472b6bea7fe78257e063",
   "created_at": "2026-12-04T10:59:01+00:00",
   "events": [
@@ -68,25 +67,39 @@
         },
         "total_tokens": 5741
       }
+    },
+    {
+      "model": "gpt-6-luna",
+      "stage": "review2",
+      "usage": {
+        "completion_tokens": 982,
+        "completion_tokens_details": {
+          "accepted_prediction_tokens": 0,
+          "audio_tokens": 0,
+          "reasoning_tokens": 841,
+          "rejected_prediction_tokens": 0
+        },
+        "prompt_tokens": 4057,
+        "prompt_tokens_details": {
+          "audio_tokens": 0,
+          "cache_write_tokens": 2954,
+          "cached_tokens": 1100
+        },
+        "total_tokens": 5039
+      }
     }
   ],
   "failure_kind": "structured_response",
   "findings": [
     {
-      "location": "פסקה 4, ציטוט על קריסת הביטחון העצמי",
-      "severity": "major",
-      "source_quote": "Blessed collapse of all self-confidence",
-      "suggested_fix": "מבורכת קריסתו של כל ביטחון עצמי",
-      "translation_quote": "מבורסת קריסתו של כל ביטחון עצמי"
-    },
-    {
-      "location": "פסקה 6, ציטוט על מי שמקטין את עצמו",
-      "severity": "major",
-      "source_quote": "The belittler is chagrined that one as obviously superior as he should not have done better",
-      "suggested_fix": "מי שמקטין את עצמו מתמרמר על כך שהוא, הנעלה בעליל, לא הצליח יותר",
-      "translation_quote": "מי שמקטין את עצמו מתמרמר על כך שאדם נעלה ממנו בעליל לא הצליח יותר"
+      "location": "HTML paragraph 4, quotation about blessed ill health",
+      "severity": "minor",
+      "source_quote": "“the mighty virtue and healing that comes from Jesus”",
+      "suggested_fix": "Replace “הגבורה האדירה ועל המרפא הבאים מישוע” with “כוחו המרפא האדיר של ישוע” to convey the healing power meant by “virtue.”",
+      "translation_quote": "“הגבורה האדירה ועל המרפא הבאים מישוע”"
     }
   ],
+  "finished_at": "2026-12-09T21:23:35+00:00",
   "id": "4afd534d2596264f323897a7ca629b88",
   "issue_id": "c438f95a-c3cd-46ee-bbd5-a2d904c41870",
   "language": "heb",
@@ -175,7 +188,7 @@
     }
   },
   "protected": false,
-  "quality_score": 88,
+  "quality_score": 98,
   "rejection_reason": "Audit the full candidate against the authoritative English and substantiate each finding",
   "review_attempts": 2,
   "review_model": "gpt-6-luna",
@@ -195,7 +208,7 @@
     "total_reserved_usd": 0.08728,
     "version": 1
   },
-  "status": "in_batch",
+  "status": "complete",
   "translation_attempts": 2,
   "translation_key": "1f3fe66541e73ac4ea8c732986be1ee399774a76373add6ab6661ac83d409c96",
   "translation_model_actual": "gpt-6-luna"

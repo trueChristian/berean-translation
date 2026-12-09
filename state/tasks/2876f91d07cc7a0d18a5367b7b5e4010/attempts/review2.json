@@ -1,0 +1,32 @@
+{
+  "received_at": "2026-12-09T21:23:31+00:00",
+  "response": {
+    "content": "{\"findings\":[{\"location\":\"Remarks (by Finney), final paragraph\",\"severity\":\"major\",\"source_quote\":\"“a church like the first church”\",\"suggested_fix\":\"Replace «كنيسة العهد الأول» with «الكنيسة الأولى» to refer to the early Christian church, not the first covenant.\",\"translation_quote\":\"«كنيسة ككنيسة العهد الأول»\"},{\"location\":\"Remarks (by Finney), final paragraph\",\"severity\":\"minor\",\"source_quote\":\"“old professors”\",\"suggested_fix\":\"Replace «أصحاب الإيمان القديم» with «المسيحيين الذين يعلنون إيمانهم منذ زمن» or a similarly clear rendering of long-standing professing Christians.\",\"translation_quote\":\"«لقد عثر بهم أصحاب الإيمان القديم»\"},{\"location\":\"Answer to “What is the standard of dress?”\",\"severity\":\"minor\",\"source_quote\":\"“to that you have no fellowship with the designs and principles of those who are aiming to set off themselves”\",\"suggested_fix\":\"Clarify that the instruction is not to share in those people’s designs and principles, rather than not to associate with the people themselves; for example: «ألا تشاركوا في مقاصد ومبادئ الذين يسعون إلى إبراز أنفسهم»\",\"translation_quote\":\"«ألا تشاركوا أصحاب المقاصد والمبادئ الذين يسعون إلى التأنق واكتساب استحسان الناس»\"}],\"findings_complete\":true,\"passed\":false,\"score\":93}",
+    "content_bytes": 1514,
+    "content_evidence_truncated": false,
+    "content_sha256": "f80fed97f6278f7c3dbbee365c0d797ddf15b655bddb1f634505fc6cbfa2c0c5",
+    "finish_reason": "stop",
+    "model": "gpt-6-luna",
+    "outcome": "structured_response",
+    "provider_failure": null,
+    "usage": {
+      "completion_tokens": 1077,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 755,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 9474,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 8371,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 10551
+    }
+  },
+  "review_attempts": 2,
+  "stage": "review2",
+  "translation_attempts": 2
+}

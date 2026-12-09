@@ -1,0 +1,32 @@
+{
+  "received_at": "2026-12-09T21:23:27+00:00",
+  "response": {
+    "content": "{\"findings\":[{\"location\":\"Paragraph 4, sentence about Lot\",\"severity\":\"major\",\"source_quote\":\"he has seen the blight upon his nephew Lot—Lot, like a withered branch\",\"suggested_fix\":\"اس نے اپنے بھتیجے لوط پر پڑنے والی آفت دیکھی ہے—لوط، ایک سوکھی ہوئی شاخ کی مانند\",\"translation_quote\":\"اس نے اپنے بھتیجے لوط کی تباہی دیکھی ہے—لوط، ایک سوکھی ہوئی شاخ کی مانند\"}],\"findings_complete\":true,\"passed\":false,\"score\":94}",
+    "content_bytes": 539,
+    "content_evidence_truncated": false,
+    "content_sha256": "d0a0b90f7efa59ef808a71d9ba6d4b9fae31272f83f6ec0308dc7753fc6f0a44",
+    "finish_reason": "stop",
+    "model": "gpt-6-luna",
+    "outcome": "structured_response",
+    "provider_failure": null,
+    "usage": {
+      "completion_tokens": 765,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 621,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 5811,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 4708,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 6576
+    }
+  },
+  "review_attempts": 2,
+  "stage": "review2",
+  "translation_attempts": 2
+}

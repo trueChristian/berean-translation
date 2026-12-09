@@ -5,7 +5,6 @@
   "autonomous_recovery": false,
   "base_html_sha256": null,
   "base_metadata_sha256": null,
-  "batch": "4b34087a94fc420fb3186f0bbc63314f",
   "campaign": "auto-6c199f742d26f47b500f94acd7b080da12ed2c765b6e472b6bea7fe78257e063",
   "created_at": "2026-12-04T10:59:00+00:00",
   "events": [
@@ -68,25 +67,39 @@
         },
         "total_tokens": 19197
       }
+    },
+    {
+      "model": "gpt-6-luna",
+      "stage": "review2",
+      "usage": {
+        "completion_tokens": 1146,
+        "completion_tokens_details": {
+          "accepted_prediction_tokens": 0,
+          "audio_tokens": 0,
+          "reasoning_tokens": 959,
+          "rejected_prediction_tokens": 0
+        },
+        "prompt_tokens": 12690,
+        "prompt_tokens_details": {
+          "audio_tokens": 0,
+          "cache_write_tokens": 11587,
+          "cached_tokens": 1100
+        },
+        "total_tokens": 13836
+      }
     }
   ],
   "failure_kind": "structured_response",
   "findings": [
     {
-      "location": "Section 6, paragraph beginning “Whenever we are in the spirit of prayer”",
-      "severity": "major",
-      "source_quote": "Our prayers are only acceptable to God through the merits of Jesus Christ",
-      "suggested_fix": "ہماری دعائیں صرف یسوع مسیح کے استحقاق کے وسیلے ہی خدا کو قبول ہیں",
-      "translation_quote": "ہماری دعائیں صرف یسوع مسیح کے فضل و merit کے ذریعے خدا کو قبول ہیں"
-    },
-    {
-      "location": "Section 6, same paragraph",
-      "severity": "major",
-      "source_quote": "when we pray in the name of Christ and plead His merits in the highest manner we can",
-      "suggested_fix": "جب ہم مسیح کے نام میں دعا کرتے اور جس حد تک ممکن ہو اس کے استحقاق کو پیش کرتے ہیں",
-      "translation_quote": "جب ہم مسیح کے نام میں دعا کرتے اور جس حد تک ممکن ہو اس کے فضل و merit کی مناجات کرتے ہیں"
+      "location": "subtitle; introductory paragraph",
+      "severity": "minor",
+      "source_quote": "“A Divine Fruit Inspector” / “allow a divine fruit inspector to check the trees”",
+      "suggested_fix": "Use wording that identifies the inspector as divine rather than describing the fruit as divine, for example: “خدا کا مقرر کردہ پھلوں کا معائنہ کار” in the subtitle and “خدا کے مقرر کردہ پھلوں کے معائنہ کار کو درختوں کی جانچ کرنے دیں” in the paragraph.",
+      "translation_quote": "“الٰہی پھلوں کا معائنہ کرنے والا” / “ایک الٰہی پھلوں کا معائنہ کرنے والے کو درختوں کی جانچ کرنے دی جائے”"
     }
   ],
+  "finished_at": "2026-12-09T21:23:46+00:00",
   "id": "a8d6b5dd5697ca38392d81a3eb80d887",
   "issue_id": "c438f95a-c3cd-46ee-bbd5-a2d904c41870",
   "language": "urd",
@@ -175,7 +188,7 @@
     }
   },
   "protected": false,
-  "quality_score": 93,
+  "quality_score": 98,
   "rejection_reason": "Audit the full candidate against the authoritative English and substantiate each finding",
   "review_attempts": 2,
   "review_model": "gpt-6-luna",
@@ -195,7 +208,7 @@
     "total_reserved_usd": 0.128244,
     "version": 1
   },
-  "status": "in_batch",
+  "status": "complete",
   "translation_attempts": 2,
   "translation_key": "e16082cd5617daae2268b250fd23d6754243a47f94c4b4e1169db845689b0a0d",
   "translation_model_actual": "gpt-6-luna"

@@ -1,0 +1,21 @@
+{
+  "findings": [
+    {
+      "location": "Paragraph 5",
+      "severity": "major",
+      "source_quote": "Realize that obsession with non-rules detracts just as much from knowing Christ as obsession with rules.",
+      "suggested_fix": "הבינו שאובססיה לדברים שאינם כללים גורעת מהכרת המשיח לא פחות מאובססיה לכללים.",
+      "translation_quote": "הבינו שאובססיה לאי־ציות לכללים גורעת מהכרת המשיח לא פחות מאובססיה לכללים."
+    },
+    {
+      "location": "Paragraph 4",
+      "severity": "minor",
+      "source_quote": "Go to church, your church, every service … Sunday School, too.",
+      "suggested_fix": "לכו לכנסייה, לכנסייה שלכם, לכל תפילה וטקס … גם לשיעורי יום ראשון.",
+      "translation_quote": "לכו לכנסייה, לכנסייה שלכם, לכל התפילות והאספות … גם לבית הספר של יום ראשון."
+    }
+  ],
+  "outcome": "not_ready",
+  "reason": "Final review failed; a recovery continuation must pass admission",
+  "stage": "terminal"
+}

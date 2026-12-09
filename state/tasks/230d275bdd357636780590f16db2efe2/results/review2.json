@@ -1,0 +1,38 @@
+{
+  "provenance": {
+    "model": "gpt-6-luna",
+    "request_id": "2473336a-4cd1-4d2a-b9cf-30f9aa7cd494",
+    "response_id": "chatcmpl-EtJGH474kA102QkhzhohGTN3HAtr9",
+    "usage": {
+      "completion_tokens": 738,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 613,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 6953,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 5850,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 7691
+    }
+  },
+  "received_at": "2026-12-09T21:23:30+00:00",
+  "result": {
+    "findings": [
+      {
+        "location": "Parágrafo sobre a vida na favela de Lima",
+        "severity": "minor",
+        "source_quote": "The children don’t really have fathers, as they leave for work in Lima",
+        "suggested_fix": "As crianças, na prática, não têm os pais presentes, pois os pais saem para trabalhar em Lima",
+        "translation_quote": "As crianças, na prática, não têm os pais presentes, pois eles saem para trabalhar em Lima"
+      }
+    ],
+    "findings_complete": true,
+    "passed": true,
+    "score": 99
+  }
+}

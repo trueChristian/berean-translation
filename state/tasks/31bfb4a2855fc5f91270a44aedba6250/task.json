@@ -5,7 +5,6 @@
   "autonomous_recovery": false,
   "base_html_sha256": null,
   "base_metadata_sha256": null,
-  "batch": "4b34087a94fc420fb3186f0bbc63314f",
   "campaign": "auto-6c199f742d26f47b500f94acd7b080da12ed2c765b6e472b6bea7fe78257e063",
   "created_at": "2026-12-04T10:59:00+00:00",
   "events": [
@@ -68,32 +67,39 @@
         },
         "total_tokens": 3631
       }
+    },
+    {
+      "model": "gpt-6-luna",
+      "stage": "review2",
+      "usage": {
+        "completion_tokens": 629,
+        "completion_tokens_details": {
+          "accepted_prediction_tokens": 0,
+          "audio_tokens": 0,
+          "reasoning_tokens": 554,
+          "rejected_prediction_tokens": 0
+        },
+        "prompt_tokens": 2634,
+        "prompt_tokens_details": {
+          "audio_tokens": 0,
+          "cache_write_tokens": 1531,
+          "cached_tokens": 1100
+        },
+        "total_tokens": 3263
+      }
     }
   ],
   "failure_kind": "structured_response",
   "findings": [
     {
-      "location": "标题；诗歌第二节末句",
-      "severity": "major",
-      "source_quote": "Title: “The Girl Who Could Be Me”; poem: “She is the girl / Who could be me.”",
-      "suggested_fix": "标题改为“那个可能成为我的人”；诗句改为“她就是那个可能成为我的人。”",
-      "translation_quote": "标题：“那个可能成为我的女孩”；诗句：“她就是那个 / 可能成为我的女孩。”"
-    },
-    {
-      "location": "诗歌第二节，“Equally lost”之后",
-      "severity": "major",
-      "source_quote": "“Or just too busy to point the way / To become / Unlost.”",
-      "suggested_fix": "可改为：“或者只是忙得无暇为人指路，/ 帮助他们 / 不再迷失。”",
-      "translation_quote": "“或者只是忙得无暇指路，/ 以至于无法 / 找到方向。”"
-    },
-    {
-      "location": "诗歌第一节，“Hungry”所在句",
+      "location": "title",
       "severity": "minor",
-      "source_quote": "“Hungry, but not for food,”",
-      "suggested_fix": "可改为“饥渴，却不是为了食物，”以保留这里非字面的饥饿意象。",
-      "translation_quote": "“饥饿，却不是因为没有食物，”"
+      "source_quote": "The Girl Who Could Be Me",
+      "suggested_fix": "那个可能成为我的女孩",
+      "translation_quote": "那个可能的我"
     }
   ],
+  "finished_at": "2026-12-09T21:23:32+00:00",
   "id": "31bfb4a2855fc5f91270a44aedba6250",
   "issue_id": "c2a74b77-fa78-5891-9aa5-a22f70c4515d",
   "language": "cmn",
@@ -182,7 +188,7 @@
     }
   },
   "protected": false,
-  "quality_score": 90,
+  "quality_score": 98,
   "rejection_reason": "Audit the full candidate against the authoritative English and substantiate each finding",
   "review_attempts": 2,
   "review_model": "gpt-6-luna",
@@ -202,7 +208,7 @@
     "total_reserved_usd": 0.08624,
     "version": 1
   },
-  "status": "in_batch",
+  "status": "complete",
   "translation_attempts": 2,
   "translation_key": "b9d3446524f87c6bb25c0e2e550ea876bbba578ba45c90402e1c92e0221ddaed",
   "translation_model_actual": "gpt-6-luna"

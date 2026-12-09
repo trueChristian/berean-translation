@@ -1,0 +1,32 @@
+{
+  "received_at": "2026-12-09T21:23:41+00:00",
+  "response": {
+    "content": "{\"findings\":[{\"location\":\"HTML, surat dari Plainfield, paragraf kedua\",\"severity\":\"minor\",\"source_quote\":\"The Lord is using them to draw my family and I closer to Himself.\",\"suggested_fix\":\"Tuhan menggunakannya untuk mendekatkan saya dan keluarga saya kepada-Nya.\",\"translation_quote\":\"Tuhan menggunakannya untuk menarik keluarga saya dan saya lebih dekat kepada-Nya.\"}],\"findings_complete\":true,\"passed\":true,\"score\":97}",
+    "content_bytes": 421,
+    "content_evidence_truncated": false,
+    "content_sha256": "a1579843e145743f179396b1e62fd9359a2b131997797347df843f3fbd440d31",
+    "finish_reason": "stop",
+    "model": "gpt-6-luna",
+    "outcome": "structured_response",
+    "provider_failure": null,
+    "usage": {
+      "completion_tokens": 539,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 426,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 4815,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 3712,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 5354
+    }
+  },
+  "review_attempts": 2,
+  "stage": "review2",
+  "translation_attempts": 2
+}

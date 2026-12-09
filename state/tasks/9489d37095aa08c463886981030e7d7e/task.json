@@ -5,7 +5,6 @@
   "autonomous_recovery": false,
   "base_html_sha256": null,
   "base_metadata_sha256": null,
-  "batch": "4b34087a94fc420fb3186f0bbc63314f",
   "campaign": "auto-6c199f742d26f47b500f94acd7b080da12ed2c765b6e472b6bea7fe78257e063",
   "created_at": "2026-12-04T10:59:00+00:00",
   "events": [
@@ -68,25 +67,39 @@
         },
         "total_tokens": 4268
       }
+    },
+    {
+      "model": "gpt-6-luna",
+      "stage": "review2",
+      "usage": {
+        "completion_tokens": 491,
+        "completion_tokens_details": {
+          "accepted_prediction_tokens": 0,
+          "audio_tokens": 0,
+          "reasoning_tokens": 389,
+          "rejected_prediction_tokens": 0
+        },
+        "prompt_tokens": 3143,
+        "prompt_tokens_details": {
+          "audio_tokens": 0,
+          "cache_write_tokens": 2040,
+          "cached_tokens": 1100
+        },
+        "total_tokens": 3634
+      }
     }
   ],
   "failure_kind": "structured_response",
   "findings": [
     {
-      "location": "诗歌第5节，第3行",
-      "severity": "major",
-      "source_quote": "The gay man, the biker in leather and steel,",
-      "suggested_fix": "同性恋男子、穿着皮衣骑着钢铁坐骑的骑士；",
-      "translation_quote": "穿着皮衣、骑着钢铁坐骑的同性恋男子；"
-    },
-    {
-      "location": "诗歌第6节，第2行",
+      "location": "诗歌第5节第5行",
       "severity": "minor",
-      "source_quote": "The self-sufficient know-it-all, the snobby church crowd;",
-      "suggested_fix": "自给自足、自以为无所不知的人，自命不凡的教会人群；",
-      "translation_quote": "自以为无所不知、自命不凡的教会人群；"
+      "source_quote": "Beneath the rough surface, and past the façade,",
+      "suggested_fix": "粗粝的外表之下，越过表象，",
+      "translation_quote": "粗粝的外表之下，虚假的面具之后，"
     }
   ],
+  "finished_at": "2026-12-09T21:23:43+00:00",
   "id": "9489d37095aa08c463886981030e7d7e",
   "issue_id": "c2a74b77-fa78-5891-9aa5-a22f70c4515d",
   "language": "cmn",
@@ -175,7 +188,7 @@
     }
   },
   "protected": false,
-  "quality_score": 92,
+  "quality_score": 98,
   "rejection_reason": "Audit the full candidate against the authoritative English and substantiate each finding",
   "review_attempts": 2,
   "review_model": "gpt-6-luna",
@@ -195,7 +208,7 @@
     "total_reserved_usd": 0.08657,
     "version": 1
   },
-  "status": "in_batch",
+  "status": "complete",
   "translation_attempts": 2,
   "translation_key": "7f266e5601f5fbf38bad3ce6b4e5863051c72e42822c7a369e05dee57ede5a04",
   "translation_model_actual": "gpt-6-luna"

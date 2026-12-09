@@ -1,0 +1,21 @@
+{
+  "findings": [
+    {
+      "location": "Paragraph beginning «لنتعمق أكثر قليلًا»",
+      "severity": "minor",
+      "source_quote": "I believe in modest and moderate attire for the Christian.",
+      "suggested_fix": "Replace «للمسيحية» with «للمرأة المسيحية» so the phrase refers to a Christian woman’s attire.",
+      "translation_quote": "فأنا أؤمن باللباس المحتشم والمعتدل للمسيحية."
+    },
+    {
+      "location": "Paragraph beginning «يريد الله أن يستخدم حياتك المقدسة»",
+      "severity": "minor",
+      "source_quote": "he will be convicted, challenged and drawn to the Lord.",
+      "suggested_fix": "Use «سيتبكّت ويتحدّى وينجذب إلى الرب» to convey spiritual conviction rather than simply being persuaded.",
+      "translation_quote": "سيقتنع ويُتحدّى وينجذب إلى الرب."
+    }
+  ],
+  "outcome": "quality_pass",
+  "reason": null,
+  "stage": "review2"
+}

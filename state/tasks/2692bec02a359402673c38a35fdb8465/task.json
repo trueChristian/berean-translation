@@ -5,7 +5,6 @@
   "autonomous_recovery": false,
   "base_html_sha256": null,
   "base_metadata_sha256": null,
-  "batch": "4b34087a94fc420fb3186f0bbc63314f",
   "campaign": "auto-6c199f742d26f47b500f94acd7b080da12ed2c765b6e472b6bea7fe78257e063",
   "created_at": "2026-12-04T10:59:02+00:00",
   "events": [
@@ -68,25 +67,54 @@
         },
         "total_tokens": 9584
       }
-    }
-  ],
-  "failure_kind": "structured_response",
-  "findings": [
-    {
-      "location": "Bagian “BAGAIMANA KITA DAPAT DISELAMATKAN?”, kutipan Kisah Para Rasul 16:31",
-      "severity": "major",
-      "source_quote": "“believe on the Lord Jesus Christ, and you will be saved.”",
-      "suggested_fix": "“percayalah kepada Tuhan Yesus Kristus, maka engkau akan diselamatkan.”",
-      "translation_quote": "“percayalah kepada Tuhan Yesus, maka engkau akan diselamatkan.”"
     },
     {
-      "location": "Bagian “BAGAIMANA SAYA TAHU BAHWA SAYA SUDAH DISELAMATKAN?”, kutipan Yehezkiel 36",
-      "severity": "major",
-      "source_quote": "“I will take the heart of stone out of your flesh and give you a heart of flesh.”",
-      "suggested_fix": "“Aku akan mengambil hati yang keras dari tubuhmu dan memberikan kepadamu hati yang lembut.”",
-      "translation_quote": "“Aku akan menjauhkan dari tubuhmu hati yang keras dan memberikan kepadamu hati yang taat.”"
+      "model": "gpt-6-luna",
+      "stage": "review2",
+      "usage": {
+        "completion_tokens": 414,
+        "completion_tokens_details": {
+          "accepted_prediction_tokens": 0,
+          "audio_tokens": 0,
+          "reasoning_tokens": 0,
+          "rejected_prediction_tokens": 0
+        },
+        "prompt_tokens": 6531,
+        "prompt_tokens_details": {
+          "audio_tokens": 0,
+          "cache_write_tokens": 5428,
+          "cached_tokens": 1100
+        },
+        "total_tokens": 6945
+      }
     }
   ],
+  "failure": "Final review failed; a recovery continuation must pass admission",
+  "failure_kind": "quality_rejection",
+  "findings": [
+    {
+      "location": "Paragraf pembuka",
+      "severity": "major",
+      "source_quote": "There seems to be within man an inherent knowledge that something is missing in his heart. That there is a sovereign God somewhere that expects something from us.",
+      "suggested_fix": "Tulis: “Tampaknya ada pengetahuan bawaan dalam diri manusia bahwa ada sesuatu yang hilang dalam hatinya—bahwa di suatu tempat ada Allah yang berdaulat, yang mengharapkan sesuatu dari kita.”",
+      "translation_quote": "Tampaknya ada pengetahuan bawaan dalam diri manusia bahwa ada sesuatu yang hilang dalam hatinya. Bahwa di suatu tempat ada Allah yang berdaulat, yang mengharapkan sesuatu dari kita."
+    },
+    {
+      "location": "Bagian “DARI APA KITA DISELAMATKAN?”, paragraf tentang dosa dan neraka",
+      "severity": "major",
+      "source_quote": "And sin, when it is finished, brings forth death.",
+      "suggested_fix": "Ganti “apabila sudah matang” dengan “apabila sudah selesai” atau “apabila sudah mencapai puncaknya”, agar tidak mengubah gambaran dosa yang telah selesai bekerja menjadi dosa yang matang.",
+      "translation_quote": "Dan dosa, apabila sudah matang, melahirkan maut."
+    },
+    {
+      "location": "Bagian “BAGAIMANA KITA DAPAT DISELAMATKAN?”, paragraf tentang penebusan",
+      "severity": "major",
+      "source_quote": "God poured out His fury over our sins on His own Son and allowed men to put Him to death.",
+      "suggested_fix": "Ganti “membiarkan manusia membunuh-Nya” dengan “membiarkan manusia menghukum mati-Nya” atau padanan yang menyatakan bahwa manusia mengeksekusi-Nya, bukan sekadar membunuh-Nya.",
+      "translation_quote": "Allah mencurahkan murka-Nya atas dosa-dosa kita kepada Anak-Nya sendiri dan membiarkan manusia membunuh-Nya."
+    }
+  ],
+  "finished_at": "2026-12-09T21:23:30+00:00",
   "id": "2692bec02a359402673c38a35fdb8465",
   "issue_id": "c9a9c184-9c75-4029-a839-f6082d61542d",
   "language": "ind",
@@ -195,7 +223,7 @@
     "total_reserved_usd": 0.088733,
     "version": 1
   },
-  "status": "in_batch",
+  "status": "not_ready",
   "translation_attempts": 2,
   "translation_key": "9758af7100223c5c3bec547da78ad616c7ad21b722b0cacb8f044ed094e2dee1",
   "translation_model_actual": "gpt-6-luna"

@@ -5,7 +5,6 @@
   "autonomous_recovery": false,
   "base_html_sha256": null,
   "base_metadata_sha256": null,
-  "batch": "4b34087a94fc420fb3186f0bbc63314f",
   "campaign": "auto-6c199f742d26f47b500f94acd7b080da12ed2c765b6e472b6bea7fe78257e063",
   "created_at": "2026-12-04T10:59:01+00:00",
   "events": [
@@ -68,18 +67,40 @@
         },
         "total_tokens": 6983
       }
+    },
+    {
+      "model": "gpt-6-luna",
+      "stage": "review2",
+      "usage": {
+        "completion_tokens": 734,
+        "completion_tokens_details": {
+          "accepted_prediction_tokens": 0,
+          "audio_tokens": 0,
+          "reasoning_tokens": 615,
+          "rejected_prediction_tokens": 0
+        },
+        "prompt_tokens": 5074,
+        "prompt_tokens_details": {
+          "audio_tokens": 0,
+          "cache_write_tokens": 3971,
+          "cached_tokens": 1100
+        },
+        "total_tokens": 5808
+      }
     }
   ],
-  "failure_kind": "structured_response",
+  "failure": "Final review failed; a recovery continuation must pass admission",
+  "failure_kind": "quality_rejection",
   "findings": [
     {
-      "location": "HTML, “Att komma ut ur mörkret” paragraph",
+      "location": "Getting Out of Darkness, paragraph 1",
       "severity": "major",
-      "source_quote": "Here you will emphasize the principles of confession, godly sorrow (mourning) and repentance.",
-      "suggested_fix": "Här betonar du principerna bekännelse, sorg efter Guds vilja (sorgsenhet) och omvändelse.",
-      "translation_quote": "Här betonar du principerna bekännelse, gudomlig sorg (sorgsenhet) och omvändelse."
+      "source_quote": "“godly sorrow (mourning)”",
+      "suggested_fix": "Byt till ”gudfruktig sorg (sorg)” för att återge den kristna termen utan att antyda att sorgen är gudomlig.",
+      "translation_quote": "“gudomlig sorg (sorgsenhet)”"
     }
   ],
+  "finished_at": "2026-12-09T21:23:39+00:00",
   "id": "6cde5a4fcc3d8bec24b5090470b8922e",
   "issue_id": "c53b0f7b-c173-4882-b9b2-5e9fd1f4083d",
   "language": "swe",
@@ -188,7 +209,7 @@
     "total_reserved_usd": 0.087885,
     "version": 1
   },
-  "status": "in_batch",
+  "status": "not_ready",
   "translation_attempts": 2,
   "translation_key": "fa996785626bf1c440335384137f11e02c67b3df13dc3554f4787f1a1a5959a5",
   "translation_model_actual": "gpt-6-luna"

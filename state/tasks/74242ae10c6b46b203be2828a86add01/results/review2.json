@@ -1,0 +1,45 @@
+{
+  "provenance": {
+    "model": "gpt-6-luna",
+    "request_id": "4ff3a162-865e-4c5c-b4b5-26b98e1d2277",
+    "response_id": "chatcmpl-EtJHaWUgfMCVtlBKMWsetUWJq89n5",
+    "usage": {
+      "completion_tokens": 695,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 552,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 2539,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 1436,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 3234
+    }
+  },
+  "received_at": "2026-12-09T21:23:39+00:00",
+  "result": {
+    "findings": [
+      {
+        "location": "Poem, stanza 1",
+        "severity": "minor",
+        "source_quote": "“Pale and pinched,”",
+        "suggested_fix": "“חיוורות ושדופות,”",
+        "translation_quote": "“חיוורות וקמוטות,”"
+      },
+      {
+        "location": "Poem, stanza 3",
+        "severity": "minor",
+        "source_quote": "“Wretchedly poor in heart,”",
+        "suggested_fix": "“דלת רוח עד ייאוש,”",
+        "translation_quote": "“ענייה עד ייאוש בנפשה,”"
+      }
+    ],
+    "findings_complete": true,
+    "passed": true,
+    "score": 97
+  }
+}

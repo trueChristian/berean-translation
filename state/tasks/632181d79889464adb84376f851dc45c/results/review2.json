@@ -1,0 +1,38 @@
+{
+  "provenance": {
+    "model": "gpt-6-luna",
+    "request_id": "46f4e9c6-fa89-41e6-a327-29919a72620c",
+    "response_id": "chatcmpl-EtJLRPOjPJEVlvQmN9Vauojw7nmI8",
+    "usage": {
+      "completion_tokens": 606,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 512,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 6680,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 5577,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 7286
+    }
+  },
+  "received_at": "2026-12-09T21:23:37+00:00",
+  "result": {
+    "findings": [
+      {
+        "location": "Absatz über die neue Charity-Ministries-Website",
+        "severity": "minor",
+        "source_quote": "“three thousand solid visits per month”",
+        "suggested_fix": "„monatlich dreitausend tatsächliche Besuche“",
+        "translation_quote": "„monatlich dreitausend Besuche“"
+      }
+    ],
+    "findings_complete": true,
+    "passed": true,
+    "score": 97
+  }
+}

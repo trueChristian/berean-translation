@@ -1,0 +1,38 @@
+{
+  "provenance": {
+    "model": "gpt-6-luna",
+    "request_id": "ee912623-c15b-415d-96f3-b718a208574b",
+    "response_id": "chatcmpl-EtJGIb6xz1Aa3O78hKcsJMM7Hkr4X",
+    "usage": {
+      "completion_tokens": 831,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 652,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 8486,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 7383,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 9317
+    }
+  },
+  "received_at": "2026-12-09T21:23:34+00:00",
+  "result": {
+    "findings": [
+      {
+        "location": "Paragraph beginning “These blanks really made me think” (quotation of 2 Timothy 3:12)",
+        "severity": "major",
+        "source_quote": "“All that will live godly in Christ Jesus shall suffer persecution.” 2 Ti. 3:12",
+        "suggested_fix": "«جو کوئی بھی مسیح یسوع میں دیندار زندگی گزارے گا، وہ ظلم و ستم سہے گا۔» 2 تیمتھیس 3:12",
+        "translation_quote": "’’جو بھی مسیح یسوع میں دیندار زندگی گزارنا چاہیں گے، وہ ظلم و ستم سہیں گے۔‘‘ 2 تیمتھیس 3:12"
+      }
+    ],
+    "findings_complete": true,
+    "passed": false,
+    "score": 94
+  }
+}

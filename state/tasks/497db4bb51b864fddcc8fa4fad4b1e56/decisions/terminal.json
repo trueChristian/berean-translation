@@ -1,0 +1,21 @@
+{
+  "findings": [
+    {
+      "location": "Paragraph beginning “Do you long for deeper joys?”",
+      "severity": "minor",
+      "source_quote": "“Do you desire to feel the holy flame of love burning in all its intensity in your soul?”",
+      "suggested_fix": "“Tazama unyenyekevu wake, upole wake, utu wake mpole, na huruma yake ya dhati.”",
+      "translation_quote": "“Tazama unyenyekevu wake, upole wake, upole wa moyo wake na huruma yake ya dhati.”"
+    },
+    {
+      "location": "Second stanza of the poem, final line",
+      "severity": "minor",
+      "source_quote": "“For the day imploring His kind care.”",
+      "suggested_fix": "“Ukiomba utunzaji wake wenye upendo kwa siku hiyo.”",
+      "translation_quote": "“Ukiomba atujalie utunzaji wake wenye upendo kwa siku hiyo.”"
+    }
+  ],
+  "outcome": "complete",
+  "reason": null,
+  "stage": "terminal"
+}

@@ -1,0 +1,38 @@
+{
+  "provenance": {
+    "model": "gpt-6-luna",
+    "request_id": "4671cd10-62c8-4b94-bec4-02dce999a02d",
+    "response_id": "chatcmpl-EtJJ850NIqs7qPAIxiIgSONRsXZ7h",
+    "usage": {
+      "completion_tokens": 1037,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 848,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 12301,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 11198,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 13338
+    }
+  },
+  "received_at": "2026-12-09T21:23:31+00:00",
+  "result": {
+    "findings": [
+      {
+        "location": "Section 6, paragraph beginning “If prayer is also founded…”",
+        "severity": "minor",
+        "source_quote": "“worldly cares, false satisfactions, and vain pleasures are to be renounced”",
+        "suggested_fix": "Replace “avsakas” with “avstås från”: “Därför måste vi avstå från världsliga bekymmer, falska tillfredsställelser och fåfängliga njutningar, så att vi kan be verkningsfullt.”",
+        "translation_quote": "“Därför måste världsliga bekymmer, falska tillfredsställelser och fåfängliga njutningar avsakas, så att vi kan be verkningsfullt.”"
+      }
+    ],
+    "findings_complete": true,
+    "passed": true,
+    "score": 98
+  }
+}

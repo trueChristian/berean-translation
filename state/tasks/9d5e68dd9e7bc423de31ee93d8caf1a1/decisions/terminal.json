@@ -1,0 +1,21 @@
+{
+  "findings": [
+    {
+      "location": "Poem, stanza 5, line 2",
+      "severity": "minor",
+      "source_quote": "Such retribution fitting, just,",
+      "suggested_fix": "So ’n gepaste, regverdige beloning,",
+      "translation_quote": "So ’n gepaste, regverdige vergelding,"
+    },
+    {
+      "location": "Poem, stanza 7, line 2",
+      "severity": "minor",
+      "source_quote": "And yet My words explain away?",
+      "suggested_fix": "En redeneer julle My woorde tog weg?",
+      "translation_quote": "En verduidelik julle tog my woorde weg?"
+    }
+  ],
+  "outcome": "complete",
+  "reason": null,
+  "stage": "terminal"
+}

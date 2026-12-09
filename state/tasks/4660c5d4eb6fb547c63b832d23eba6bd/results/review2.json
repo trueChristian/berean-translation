@@ -1,0 +1,38 @@
+{
+  "provenance": {
+    "model": "gpt-6-luna",
+    "request_id": "b6210983-fb05-423b-b25d-de742ad0b318",
+    "response_id": "chatcmpl-EtJH7MXflTHCUhsGRkhjYSb09PTGC",
+    "usage": {
+      "completion_tokens": 679,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 551,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 3977,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 2874,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 4656
+    }
+  },
+  "received_at": "2026-12-09T21:23:35+00:00",
+  "result": {
+    "findings": [
+      {
+        "location": "HTML, paragraph beginning “Kleine kinderen” — quoted club rule",
+        "severity": "minor",
+        "source_quote": "“Nobody act big, nobody act small, everybody act medium.”",
+        "suggested_fix": "“Niemand moet zich belangrijk voordoen, niemand moet zich kleineren, iedereen moet zich gewoon gedragen.”",
+        "translation_quote": "“Niemand moet zich groter voordoen, niemand moet zich kleiner voordoen, iedereen moet zich gemiddeld gedragen.”"
+      }
+    ],
+    "findings_complete": true,
+    "passed": true,
+    "score": 98
+  }
+}

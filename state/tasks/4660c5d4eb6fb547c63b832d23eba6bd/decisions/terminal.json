@@ -1,0 +1,14 @@
+{
+  "findings": [
+    {
+      "location": "HTML, paragraph beginning “Kleine kinderen” — quoted club rule",
+      "severity": "minor",
+      "source_quote": "“Nobody act big, nobody act small, everybody act medium.”",
+      "suggested_fix": "“Niemand moet zich belangrijk voordoen, niemand moet zich kleineren, iedereen moet zich gewoon gedragen.”",
+      "translation_quote": "“Niemand moet zich groter voordoen, niemand moet zich kleiner voordoen, iedereen moet zich gemiddeld gedragen.”"
+    }
+  ],
+  "outcome": "complete",
+  "reason": null,
+  "stage": "terminal"
+}

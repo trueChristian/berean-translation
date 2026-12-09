@@ -5,7 +5,6 @@
   "autonomous_recovery": false,
   "base_html_sha256": null,
   "base_metadata_sha256": null,
-  "batch": "4b34087a94fc420fb3186f0bbc63314f",
   "campaign": "auto-6c199f742d26f47b500f94acd7b080da12ed2c765b6e472b6bea7fe78257e063",
   "created_at": "2026-12-04T10:59:00+00:00",
   "events": [
@@ -68,18 +67,40 @@
         },
         "total_tokens": 24054
       }
+    },
+    {
+      "model": "gpt-6-luna",
+      "stage": "review2",
+      "usage": {
+        "completion_tokens": 649,
+        "completion_tokens_details": {
+          "accepted_prediction_tokens": 0,
+          "audio_tokens": 0,
+          "reasoning_tokens": 471,
+          "rejected_prediction_tokens": 0
+        },
+        "prompt_tokens": 15668,
+        "prompt_tokens_details": {
+          "audio_tokens": 0,
+          "cache_write_tokens": 14565,
+          "cached_tokens": 1100
+        },
+        "total_tokens": 16317
+      }
     }
   ],
-  "failure_kind": "structured_response",
+  "failure": "Final review failed; a recovery continuation must pass admission",
+  "failure_kind": "quality_rejection",
   "findings": [
     {
-      "location": "শিক্ষার্থীদের সাক্ষ্য — বেথানি ইশ",
+      "location": "ডেভিড ইয়ানজেন অংশ, “পরিচয়” অনুচ্ছেদ",
       "severity": "major",
-      "source_quote": "He never gives up on me because He is living with expectation that He will see me face to face.",
-      "suggested_fix": "তিনি কখনো আমাকে ত্যাগ করেন না, কারণ তিনি এই প্রত্যাশায় বেঁচে আছেন যে তিনি আমাকে সামনাসামনি দেখবেন।",
-      "translation_quote": "তিনি কখনো আমার আশা ছেড়ে দেন না, কারণ তিনি এই প্রত্যাশায় বেঁচে আছেন যে তিনি আমাকে সামনাসামনি দেখবেন।"
+      "source_quote": "he chose to identify with the oppressed people of Israel instead of to live a life of ease and affluence in Egypt.",
+      "suggested_fix": "মিশরে স্বাচ্ছন্দ্য ও ঐশ্বর্যের জীবনযাপনের বদলে তিনি ইস্রায়েলের নিপীড়িত লোকদের সঙ্গে একাত্ম হতে বেছে নিয়েছিলেন।",
+      "translation_quote": "মিশরে স্বাচ্ছন্দ্য ও ঐশ্বর্যের জীবনযাপনের বদলে তিনি ইস্রায়েলের নিপীড়িত লোকদের সঙ্গে পরিচিত হতে বেছে নিয়েছিলেন।"
     }
   ],
+  "finished_at": "2026-12-09T21:23:31+00:00",
   "id": "2d4544f0d53158d2ed7d5cb39ea29d71",
   "issue_id": "c2131dad-e542-435d-b25f-41b6106cc717",
   "language": "ben",
@@ -188,7 +209,7 @@
     "total_reserved_usd": 0.129942,
     "version": 1
   },
-  "status": "in_batch",
+  "status": "not_ready",
   "translation_attempts": 2,
   "translation_key": "c4eb6698e827e1d9719f1560e4b8296fdd26758e7655716392923848db736545",
   "translation_model_actual": "gpt-6-luna"

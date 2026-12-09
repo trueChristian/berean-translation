@@ -1,0 +1,38 @@
+{
+  "provenance": {
+    "model": "gpt-6-luna",
+    "request_id": "1ccc1cc3-b8e5-478f-a740-2f82dc81a6c1",
+    "response_id": "chatcmpl-EtJGfAVsEHj2aBVbdfx9LZ7wx84Kx",
+    "usage": {
+      "completion_tokens": 1024,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 891,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 6990,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 5887,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 8014
+    }
+  },
+  "received_at": "2026-12-09T21:23:42+00:00",
+  "result": {
+    "findings": [
+      {
+        "location": "“আমি পরিত্রাণ পেয়েছি কি না, কীভাবে জানব?” অংশ, দ্বিতীয় অনুচ্ছেদ",
+        "severity": "major",
+        "source_quote": "“The unconverted sinner can never overcome sin”",
+        "suggested_fix": "“অপরিবর্তিত পাপী কখনো পাপকে জয় করতে পারে না”",
+        "translation_quote": "“অনুতাপহীন পাপী কখনো পাপকে জয় করতে পারে না”"
+      }
+    ],
+    "findings_complete": true,
+    "passed": false,
+    "score": 94
+  }
+}

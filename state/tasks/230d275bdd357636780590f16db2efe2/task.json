@@ -5,7 +5,6 @@
   "autonomous_recovery": false,
   "base_html_sha256": null,
   "base_metadata_sha256": null,
-  "batch": "4b34087a94fc420fb3186f0bbc63314f",
   "campaign": "auto-6c199f742d26f47b500f94acd7b080da12ed2c765b6e472b6bea7fe78257e063",
   "created_at": "2026-12-04T10:59:00+00:00",
   "events": [
@@ -68,18 +67,39 @@
         },
         "total_tokens": 9752
       }
+    },
+    {
+      "model": "gpt-6-luna",
+      "stage": "review2",
+      "usage": {
+        "completion_tokens": 738,
+        "completion_tokens_details": {
+          "accepted_prediction_tokens": 0,
+          "audio_tokens": 0,
+          "reasoning_tokens": 613,
+          "rejected_prediction_tokens": 0
+        },
+        "prompt_tokens": 6953,
+        "prompt_tokens_details": {
+          "audio_tokens": 0,
+          "cache_write_tokens": 5850,
+          "cached_tokens": 1100
+        },
+        "total_tokens": 7691
+      }
     }
   ],
   "failure_kind": "structured_response",
   "findings": [
     {
-      "location": "Parágrafo da resposta de Chris sobre as crianças em Lima",
-      "severity": "major",
-      "source_quote": "“The children don’t really have fathers, as they leave for work in Lima at about 6:00 in the morning and get home at 11:00 at night.”",
-      "suggested_fix": "“As crianças, na prática, não têm os pais presentes, pois os pais saem para trabalhar em Lima por volta das 6h da manhã e só voltam para casa às 23h.”",
-      "translation_quote": "“Na prática, as crianças não têm pais, porque eles saem para trabalhar em Lima por volta de 6:00 da manhã e só voltam para casa às 11:00 da noite.”"
+      "location": "Parágrafo sobre a vida na favela de Lima",
+      "severity": "minor",
+      "source_quote": "The children don’t really have fathers, as they leave for work in Lima",
+      "suggested_fix": "As crianças, na prática, não têm os pais presentes, pois os pais saem para trabalhar em Lima",
+      "translation_quote": "As crianças, na prática, não têm os pais presentes, pois eles saem para trabalhar em Lima"
     }
   ],
+  "finished_at": "2026-12-09T21:23:30+00:00",
   "id": "230d275bdd357636780590f16db2efe2",
   "issue_id": "c2131dad-e542-435d-b25f-41b6106cc717",
   "language": "por",
@@ -168,7 +188,7 @@
     }
   },
   "protected": false,
-  "quality_score": 93,
+  "quality_score": 99,
   "rejection_reason": "Audit the full candidate against the authoritative English and substantiate each finding",
   "review_attempts": 2,
   "review_model": "gpt-6-luna",
@@ -188,7 +208,7 @@
     "total_reserved_usd": 0.0891,
     "version": 1
   },
-  "status": "in_batch",
+  "status": "complete",
   "translation_attempts": 2,
   "translation_key": "f6c013edb72926d2a660415f4f42f48215f6c8b068aa0bf66e6d4f2a01e508f6",
   "translation_model_actual": "gpt-6-luna"

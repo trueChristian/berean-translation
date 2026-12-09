@@ -1,0 +1,38 @@
+{
+  "provenance": {
+    "model": "gpt-6-luna",
+    "request_id": "31b41e26-0355-45dd-914a-8bc47096ae1d",
+    "response_id": "chatcmpl-EtJHB80FxBNDgPwHaBzOzDuX0E82I",
+    "usage": {
+      "completion_tokens": 136,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 0,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 12486,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 11383,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 12622
+    }
+  },
+  "received_at": "2026-12-09T21:23:40+00:00",
+  "result": {
+    "findings": [
+      {
+        "location": "حوالہ: شہادت کے بارے میں آخری چیلنج",
+        "severity": "major",
+        "source_quote": "If the rapture was going to take care of everything, then why are people being martyred today?",
+        "suggested_fix": "اگر اُٹھا لیے جانے کا واقعہ ہر چیز کا خیال رکھنے والا ہوتا، تو آج لوگ شہید کیوں ہو رہے ہیں؟",
+        "translation_quote": "اگر اچک لیے جانے کا واقعہ ہر چیز کا خیال رکھنے والا تھا، تو آج لوگ شہید کیوں ہو رہے ہیں؟"
+      }
+    ],
+    "findings_complete": true,
+    "passed": false,
+    "score": 94
+  }
+}

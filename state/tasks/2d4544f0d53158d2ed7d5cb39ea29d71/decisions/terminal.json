@@ -1,0 +1,14 @@
+{
+  "findings": [
+    {
+      "location": "ডেভিড ইয়ানজেন অংশ, “পরিচয়” অনুচ্ছেদ",
+      "severity": "major",
+      "source_quote": "he chose to identify with the oppressed people of Israel instead of to live a life of ease and affluence in Egypt.",
+      "suggested_fix": "মিশরে স্বাচ্ছন্দ্য ও ঐশ্বর্যের জীবনযাপনের বদলে তিনি ইস্রায়েলের নিপীড়িত লোকদের সঙ্গে একাত্ম হতে বেছে নিয়েছিলেন।",
+      "translation_quote": "মিশরে স্বাচ্ছন্দ্য ও ঐশ্বর্যের জীবনযাপনের বদলে তিনি ইস্রায়েলের নিপীড়িত লোকদের সঙ্গে পরিচিত হতে বেছে নিয়েছিলেন।"
+    }
+  ],
+  "outcome": "not_ready",
+  "reason": "Final review failed; a recovery continuation must pass admission",
+  "stage": "terminal"
+}

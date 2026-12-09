@@ -1,0 +1,14 @@
+{
+  "findings": [
+    {
+      "location": "Article body, quotation of Matthew 22:37",
+      "severity": "major",
+      "source_quote": "“love the Lord thy God with all thy heart, and with all thy soul, and with all thy mind.”",
+      "suggested_fix": "Replace ״בכל מאודך״ with ״בכל דעתך״ so the translated quotation preserves “with all thy mind.”",
+      "translation_quote": "״ואהבת את יהוה אלוהיך בכל לבבך ובכל נפשך ובכל מאודך.״"
+    }
+  ],
+  "outcome": "quality_rejection",
+  "reason": null,
+  "stage": "review2"
+}

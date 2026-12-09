@@ -5,7 +5,6 @@
   "autonomous_recovery": false,
   "base_html_sha256": null,
   "base_metadata_sha256": null,
-  "batch": "4b34087a94fc420fb3186f0bbc63314f",
   "campaign": "auto-6c199f742d26f47b500f94acd7b080da12ed2c765b6e472b6bea7fe78257e063",
   "created_at": "2026-12-04T10:59:01+00:00",
   "events": [
@@ -68,25 +67,31 @@
         },
         "total_tokens": 8076
       }
+    },
+    {
+      "model": "gpt-6-luna",
+      "stage": "review2",
+      "usage": {
+        "completion_tokens": 700,
+        "completion_tokens_details": {
+          "accepted_prediction_tokens": 0,
+          "audio_tokens": 0,
+          "reasoning_tokens": 662,
+          "rejected_prediction_tokens": 0
+        },
+        "prompt_tokens": 5599,
+        "prompt_tokens_details": {
+          "audio_tokens": 0,
+          "cache_write_tokens": 4496,
+          "cached_tokens": 1100
+        },
+        "total_tokens": 6299
+      }
     }
   ],
   "failure_kind": "structured_response",
-  "findings": [
-    {
-      "location": "HTML, section 1, paragraph 3",
-      "severity": "major",
-      "source_quote": "We are a homeschooling family of four members",
-      "suggested_fix": "نحن عائلة مكوّنة من أربعة أفراد نتلقى أبناءنا تعليمهم في المنزل،",
-      "translation_quote": "نحن عائلة تتلقى أبناءها الأربعة تعليمهم في المنزل،"
-    },
-    {
-      "location": "HTML, section 1, paragraph 5",
-      "severity": "major",
-      "source_quote": "my child training was awful and my dear husband’s too",
-      "suggested_fix": "لكن تربيتي لأطفالي كانت سيئة للغاية، وكذلك تربية زوجي لأطفاله.",
-      "translation_quote": "لكن تربيتي لأطفالي كانت سيئة للغاية، وكذلك تربية زوجي العزيز لي."
-    }
-  ],
+  "findings": [],
+  "finished_at": "2026-12-09T21:23:46+00:00",
   "id": "a8f54c779ecb95c15990ada92e13fbf8",
   "issue_id": "c438f95a-c3cd-46ee-bbd5-a2d904c41870",
   "language": "ara",
@@ -175,7 +180,7 @@
     }
   },
   "protected": false,
-  "quality_score": 91,
+  "quality_score": 98,
   "rejection_reason": "Audit the full candidate against the authoritative English and substantiate each finding",
   "review_attempts": 2,
   "review_model": "gpt-6-luna",
@@ -195,7 +200,7 @@
     "total_reserved_usd": 0.088109,
     "version": 1
   },
-  "status": "in_batch",
+  "status": "complete",
   "translation_attempts": 2,
   "translation_key": "d80b249758dffc3eb9b286d4cb4614a552c6212680811ad4f369a0573b0dfa7a",
   "translation_model_actual": "gpt-6-luna"

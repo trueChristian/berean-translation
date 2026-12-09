@@ -1,0 +1,32 @@
+{
+  "received_at": "2026-12-09T21:23:35+00:00",
+  "response": {
+    "content": "{\"findings\":[{\"location\":\"HTML paragraph 4, quotation about blessed ill health\",\"severity\":\"minor\",\"source_quote\":\"“the mighty virtue and healing that comes from Jesus”\",\"suggested_fix\":\"Replace “הגבורה האדירה ועל המרפא הבאים מישוע” with “כוחו המרפא האדיר של ישוע” to convey the healing power meant by “virtue.”\",\"translation_quote\":\"“הגבורה האדירה ועל המרפא הבאים מישוע”\"}],\"findings_complete\":true,\"passed\":true,\"score\":98}",
+    "content_bytes": 525,
+    "content_evidence_truncated": false,
+    "content_sha256": "4b2e601761c7fc66e97e0f896dd81d3b06fc53b84172a78d34fb3e171273fd63",
+    "finish_reason": "stop",
+    "model": "gpt-6-luna",
+    "outcome": "structured_response",
+    "provider_failure": null,
+    "usage": {
+      "completion_tokens": 982,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 841,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 4057,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 2954,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 5039
+    }
+  },
+  "review_attempts": 2,
+  "stage": "review2",
+  "translation_attempts": 2
+}

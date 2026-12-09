@@ -5,7 +5,6 @@
   "autonomous_recovery": false,
   "base_html_sha256": null,
   "base_metadata_sha256": null,
-  "batch": "4b34087a94fc420fb3186f0bbc63314f",
   "campaign": "auto-6c199f742d26f47b500f94acd7b080da12ed2c765b6e472b6bea7fe78257e063",
   "created_at": "2026-12-04T10:58:59+00:00",
   "events": [
@@ -68,32 +67,40 @@
         },
         "total_tokens": 3106
       }
+    },
+    {
+      "model": "gpt-6-luna",
+      "stage": "review2",
+      "usage": {
+        "completion_tokens": 857,
+        "completion_tokens_details": {
+          "accepted_prediction_tokens": 0,
+          "audio_tokens": 0,
+          "reasoning_tokens": 748,
+          "rejected_prediction_tokens": 0
+        },
+        "prompt_tokens": 2311,
+        "prompt_tokens_details": {
+          "audio_tokens": 0,
+          "cache_write_tokens": 2308,
+          "cached_tokens": 0
+        },
+        "total_tokens": 3168
+      }
     }
   ],
-  "failure_kind": "structured_response",
+  "failure": "Final review failed; a recovery continuation must pass admission",
+  "failure_kind": "quality_rejection",
   "findings": [
     {
-      "location": "Πρώτη στροφή, τρίτος στίχος",
+      "location": "First poem, fourth line",
       "severity": "major",
-      "source_quote": "All my mind could see was that—",
-      "suggested_fix": "Ό,τι έβλεπε ο νους μου ήταν αυτό—",
-      "translation_quote": "αυτό έβλεπε όλος μου ο νους—"
-    },
-    {
-      "location": "Τέταρτη στροφή, πρώτος στίχος",
-      "severity": "minor",
-      "source_quote": "A thorn whose blood will dry,",
-      "suggested_fix": "Ένα αγκάθι που το αίμα του θα ξεραθεί,",
-      "translation_quote": "Ένα αγκάθι που θα πάψει να ματώνει,"
-    },
-    {
-      "location": "Alt text πρώτης εικόνας",
-      "severity": "minor",
-      "source_quote": "Cluster of roses",
-      "suggested_fix": "Συστάδα από τριαντάφυλλα",
-      "translation_quote": "Μπουκέτο από τριαντάφυλλα"
+      "source_quote": "Not all, for I saw Christ and stalled—",
+      "suggested_fix": "Μα όχι τα πάντα, γιατί είδα τον Χριστό και δίστασα—",
+      "translation_quote": "όχι όλος, γιατί είδα τον Χριστό και δίστασα—"
     }
   ],
+  "finished_at": "2026-12-09T21:23:27+00:00",
   "id": "0aa63a6096c4d0a93a9103782c92bd01",
   "issue_id": "c2131dad-e542-435d-b25f-41b6106cc717",
   "language": "ell",
@@ -182,7 +189,7 @@
     }
   },
   "protected": false,
-  "quality_score": 91,
+  "quality_score": 93,
   "rejection_reason": "Audit the full candidate against the authoritative English and substantiate each finding",
   "review_attempts": 2,
   "review_model": "gpt-6-luna",
@@ -202,7 +209,7 @@
     "total_reserved_usd": 0.08606,
     "version": 1
   },
-  "status": "in_batch",
+  "status": "not_ready",
   "translation_attempts": 2,
   "translation_key": "d02e2a93b190a5298cab87a5928591912fd59438eaf88f9ab2f52622f04b9241",
   "translation_model_actual": "gpt-6-luna"

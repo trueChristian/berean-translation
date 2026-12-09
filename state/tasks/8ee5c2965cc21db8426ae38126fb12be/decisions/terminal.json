@@ -1,0 +1,21 @@
+{
+  "findings": [
+    {
+      "location": "Poem, stanza 2, line 2",
+      "severity": "minor",
+      "source_quote": "The young man or young woman showing off a tattoo;",
+      "suggested_fix": "Den unge mannen eller den unga kvinnan som visar upp en tatuering;",
+      "translation_quote": "Den unge mannen eller kvinnan som visar upp en tatuering;"
+    },
+    {
+      "location": "Poem, stanza 7, line 2",
+      "severity": "minor",
+      "source_quote": "We can smile, hug, or visit, or hold hands in prayer.",
+      "suggested_fix": "Vi kan le, krama någon eller hälsa på, eller hålla händerna i bön.",
+      "translation_quote": "Vi kan le, kramas eller hälsa på, eller hålla händerna i bön."
+    }
+  ],
+  "outcome": "complete",
+  "reason": null,
+  "stage": "terminal"
+}

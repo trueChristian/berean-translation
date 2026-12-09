@@ -1,0 +1,32 @@
+{
+  "received_at": "2026-12-09T21:23:28+00:00",
+  "response": {
+    "content": "{\"findings\":[{\"location\":\"My ervaring, paragraph beginning “Terwyl ek my lewenspad geloop het”\",\"severity\":\"minor\",\"source_quote\":\"“This young man came to a brothers’ meeting”\",\"suggested_fix\":\"“Hierdie jong man het na ’n broersvergadering gekom”\",\"translation_quote\":\"“Hierdie jong man het na ’n broederm vergadering gekom”\"},{\"location\":\"Final paragraph before footnotes\",\"severity\":\"minor\",\"source_quote\":\"“The recorded message can also be obtained”\",\"suggested_fix\":\"“Die opgeneemde boodskap kan ook verkry word”\",\"translation_quote\":\"“Die opgeneemde boodskap kan ook verkry word”\"}],\"findings_complete\":true,\"passed\":true,\"score\":98}",
+    "content_bytes": 672,
+    "content_evidence_truncated": false,
+    "content_sha256": "6be9a96d10f6860f00bb5a425e903edae6da60bd57936e815253aa496bd3b56f",
+    "finish_reason": "stop",
+    "model": "gpt-6-luna",
+    "outcome": "structured_response",
+    "provider_failure": null,
+    "usage": {
+      "completion_tokens": 786,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 606,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 25642,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 24539,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 26428
+    }
+  },
+  "review_attempts": 2,
+  "stage": "review2",
+  "translation_attempts": 2
+}

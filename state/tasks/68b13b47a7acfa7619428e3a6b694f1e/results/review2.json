@@ -1,0 +1,38 @@
+{
+  "provenance": {
+    "model": "gpt-6-luna",
+    "request_id": "05954445-0831-49e9-950a-73e6c0d3f12e",
+    "response_id": "chatcmpl-EtJGLlMm4TvYkedgFhp0VzbCd7zCl",
+    "usage": {
+      "completion_tokens": 785,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 661,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 12703,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 11600,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 13488
+    }
+  },
+  "received_at": "2026-12-09T21:23:38+00:00",
+  "result": {
+    "findings": [
+      {
+        "location": "이미지 설명, 세 번째 이미지 alt 텍스트",
+        "severity": "minor",
+        "source_quote": "A couple holding a rose with two figures walking away in the background",
+        "suggested_fix": "두 사람이 장미를 들고 있고, 배경에서는 두 인물이 멀어져 가는 모습",
+        "translation_quote": "두 사람이 장미를 들고 있고, 배경에서는 두 인물이 걸어가는 모습"
+      }
+    ],
+    "findings_complete": true,
+    "passed": true,
+    "score": 99
+  }
+}

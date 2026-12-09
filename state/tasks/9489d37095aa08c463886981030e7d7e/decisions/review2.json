@@ -1,0 +1,14 @@
+{
+  "findings": [
+    {
+      "location": "诗歌第5节第5行",
+      "severity": "minor",
+      "source_quote": "Beneath the rough surface, and past the façade,",
+      "suggested_fix": "粗粝的外表之下，越过表象，",
+      "translation_quote": "粗粝的外表之下，虚假的面具之后，"
+    }
+  ],
+  "outcome": "quality_pass",
+  "reason": null,
+  "stage": "review2"
+}

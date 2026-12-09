@@ -1,0 +1,32 @@
+{
+  "received_at": "2026-12-09T21:23:30+00:00",
+  "response": {
+    "content": "{\"findings\":[{\"location\":\"Article title, h2 “La brama della carne”\",\"severity\":\"minor\",\"source_quote\":\"The Lust for Flesh\",\"suggested_fix\":\"Consider “La brama della carne” only if intended to preserve the source’s ambiguity; a more idiomatic title in this food-focused context would be “La brama di cibo” or “La gola”.\",\"translation_quote\":\"La brama della carne\"}],\"findings_complete\":true,\"passed\":true,\"score\":97}",
+    "content_bytes": 433,
+    "content_evidence_truncated": false,
+    "content_sha256": "9bb699510e30e8a20e837328b528db4c027a89a85b09dfb3e734443c940a5fba",
+    "finish_reason": "stop",
+    "model": "gpt-6-luna",
+    "outcome": "structured_response",
+    "provider_failure": null,
+    "usage": {
+      "completion_tokens": 629,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 512,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 5103,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 4000,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 5732
+    }
+  },
+  "review_attempts": 2,
+  "stage": "review2",
+  "translation_attempts": 2
+}

@@ -5,7 +5,6 @@
   "autonomous_recovery": false,
   "base_html_sha256": null,
   "base_metadata_sha256": null,
-  "batch": "4b34087a94fc420fb3186f0bbc63314f",
   "campaign": "auto-6c199f742d26f47b500f94acd7b080da12ed2c765b6e472b6bea7fe78257e063",
   "created_at": "2026-12-04T10:59:01+00:00",
   "events": [
@@ -68,32 +67,40 @@
         },
         "total_tokens": 9818
       }
+    },
+    {
+      "model": "gpt-6-luna",
+      "stage": "review2",
+      "usage": {
+        "completion_tokens": 157,
+        "completion_tokens_details": {
+          "accepted_prediction_tokens": 0,
+          "audio_tokens": 0,
+          "reasoning_tokens": 0,
+          "rejected_prediction_tokens": 0
+        },
+        "prompt_tokens": 6722,
+        "prompt_tokens_details": {
+          "audio_tokens": 0,
+          "cache_write_tokens": 5619,
+          "cached_tokens": 1100
+        },
+        "total_tokens": 6879
+      }
     }
   ],
-  "failure_kind": "structured_response",
+  "failure": "Final review failed; a recovery continuation must pass admission",
+  "failure_kind": "quality_rejection",
   "findings": [
     {
-      "location": "متن المقال، الفقرة التي تبدأ «لبّى الرب جميع الاحتياجات»",
+      "location": "الفقرة تحت العنوان «المجموعة 112»",
       "severity": "major",
-      "source_quote": "They moved here from Bedford, PA about the time of Bible school",
-      "suggested_fix": "انتقلت الأسرة إلى هنا من بيدفورد في بنسلفانيا في وقت مدرسة الكتاب المقدس تقريبًا",
-      "translation_quote": "انتقلوا إلى هنا من بيدفورد في بنسلفانيا في نحو موعد مدرسة الكتاب المقدس"
-    },
-    {
-      "location": "وصف المجموعة 112",
-      "severity": "major",
-      "source_quote": "Given in the form of a confession of faith, Brother. Denny covers sixteen clear areas of discipleship.",
-      "suggested_fix": "ويعرض الأخ ديني ستة عشر جانبًا واضحًا من جوانب التلمذة في صيغة اعتراف بالإيمان.",
-      "translation_quote": "ويعرض الأخ ديني ستة عشر جانبًا واضحًا من جوانب التلمذة في صيغة اعتراف بالإيمان."
-    },
-    {
-      "location": "وصف المجموعة 113",
-      "severity": "major",
-      "source_quote": "Four godly youth in the Bible are studied in this set: Joseph, David, Daniel, and Paul.",
-      "suggested_fix": "تتناول هذه المجموعة دراسة أربعة شبان أتقياء في الكتاب المقدس: يوسف وداود ودانيال وبولس.",
-      "translation_quote": "تتناول هذه المجموعة أربعة شبان أتقياء في الكتاب المقدس: يوسف وداود ودانيال وبولس."
+      "source_quote": "“Given in the form of a confession of faith, Brother. Denny covers sixteen clear areas of discipleship.”",
+      "suggested_fix": "هذا تعريف متعمق للتلمذة الحقيقية. ويعرض الأخ ديني ستة عشر جانبًا واضحًا من جوانب التلمذة في صيغة اعتراف بالإيمان.",
+      "translation_quote": "«هذا تعريف متعمق للتلمذة الحقيقية. ويعرض الأخ ديني ستة عشر جانبًا واضحًا من جوانب التلمذة في صيغة اعتراف بالإيمان.»"
     }
   ],
+  "finished_at": "2026-12-09T21:23:37+00:00",
   "id": "5cfe793743b4fb422ef36b0efbc97a12",
   "issue_id": "c438f95a-c3cd-46ee-bbd5-a2d904c41870",
   "language": "ara",
@@ -182,7 +189,7 @@
     }
   },
   "protected": false,
-  "quality_score": 92,
+  "quality_score": 94,
   "rejection_reason": "Audit the full candidate against the authoritative English and substantiate each finding",
   "review_attempts": 2,
   "review_model": "gpt-6-luna",
@@ -202,7 +209,7 @@
     "total_reserved_usd": 0.088528,
     "version": 1
   },
-  "status": "in_batch",
+  "status": "not_ready",
   "translation_attempts": 2,
   "translation_key": "37321aa125878905bf81cf4d26026fdd101a4b837b46b95bab4eeff62dbd284c",
   "translation_model_actual": "gpt-6-luna"

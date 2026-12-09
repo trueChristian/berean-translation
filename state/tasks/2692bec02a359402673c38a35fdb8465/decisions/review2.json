@@ -1,0 +1,28 @@
+{
+  "findings": [
+    {
+      "location": "Paragraf pembuka",
+      "severity": "major",
+      "source_quote": "There seems to be within man an inherent knowledge that something is missing in his heart. That there is a sovereign God somewhere that expects something from us.",
+      "suggested_fix": "Tulis: “Tampaknya ada pengetahuan bawaan dalam diri manusia bahwa ada sesuatu yang hilang dalam hatinya—bahwa di suatu tempat ada Allah yang berdaulat, yang mengharapkan sesuatu dari kita.”",
+      "translation_quote": "Tampaknya ada pengetahuan bawaan dalam diri manusia bahwa ada sesuatu yang hilang dalam hatinya. Bahwa di suatu tempat ada Allah yang berdaulat, yang mengharapkan sesuatu dari kita."
+    },
+    {
+      "location": "Bagian “DARI APA KITA DISELAMATKAN?”, paragraf tentang dosa dan neraka",
+      "severity": "major",
+      "source_quote": "And sin, when it is finished, brings forth death.",
+      "suggested_fix": "Ganti “apabila sudah matang” dengan “apabila sudah selesai” atau “apabila sudah mencapai puncaknya”, agar tidak mengubah gambaran dosa yang telah selesai bekerja menjadi dosa yang matang.",
+      "translation_quote": "Dan dosa, apabila sudah matang, melahirkan maut."
+    },
+    {
+      "location": "Bagian “BAGAIMANA KITA DAPAT DISELAMATKAN?”, paragraf tentang penebusan",
+      "severity": "major",
+      "source_quote": "God poured out His fury over our sins on His own Son and allowed men to put Him to death.",
+      "suggested_fix": "Ganti “membiarkan manusia membunuh-Nya” dengan “membiarkan manusia menghukum mati-Nya” atau padanan yang menyatakan bahwa manusia mengeksekusi-Nya, bukan sekadar membunuh-Nya.",
+      "translation_quote": "Allah mencurahkan murka-Nya atas dosa-dosa kita kepada Anak-Nya sendiri dan membiarkan manusia membunuh-Nya."
+    }
+  ],
+  "outcome": "quality_rejection",
+  "reason": null,
+  "stage": "review2"
+}

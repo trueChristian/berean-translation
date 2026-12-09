@@ -1,0 +1,38 @@
+{
+  "provenance": {
+    "model": "gpt-6-luna",
+    "request_id": "c9194872-75a6-497f-9738-18213f59b585",
+    "response_id": "chatcmpl-EtJHCGrFwzs8zZzkqeV1WB8wADbIk",
+    "usage": {
+      "completion_tokens": 491,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 389,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 3143,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 2040,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 3634
+    }
+  },
+  "received_at": "2026-12-09T21:23:43+00:00",
+  "result": {
+    "findings": [
+      {
+        "location": "诗歌第5节第5行",
+        "severity": "minor",
+        "source_quote": "Beneath the rough surface, and past the façade,",
+        "suggested_fix": "粗粝的外表之下，越过表象，",
+        "translation_quote": "粗粝的外表之下，虚假的面具之后，"
+      }
+    ],
+    "findings_complete": true,
+    "passed": true,
+    "score": 98
+  }
+}

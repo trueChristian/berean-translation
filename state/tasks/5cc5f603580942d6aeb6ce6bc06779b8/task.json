@@ -5,7 +5,6 @@
   "autonomous_recovery": false,
   "base_html_sha256": null,
   "base_metadata_sha256": null,
-  "batch": "4b34087a94fc420fb3186f0bbc63314f",
   "campaign": "auto-6c199f742d26f47b500f94acd7b080da12ed2c765b6e472b6bea7fe78257e063",
   "created_at": "2026-12-04T10:59:01+00:00",
   "events": [
@@ -68,46 +67,68 @@
         },
         "total_tokens": 10453
       }
-    }
-  ],
-  "failure_kind": "structured_response",
-  "findings": [
-    {
-      "location": "HTML, paragraph beginning “Tovuti mpya…”",
-      "severity": "major",
-      "source_quote": "“The new Charity Ministries web site is receiving three thousand solid visits per month”",
-      "suggested_fix": "Replace “wageni wa kweli elfu tatu” with “ziara halisi elfu tatu” or “ziara zenye maana elfu tatu” so “solid visits” describes substantial/quality visits, not truthful visitors.",
-      "translation_quote": "“Tovuti mpya ya Charity Ministries inapokea wageni wa kweli elfu tatu kwa mwezi”"
     },
     {
-      "location": "HTML, Set 115 title",
+      "model": "gpt-6-luna",
+      "stage": "review2",
+      "usage": {
+        "completion_tokens": 606,
+        "completion_tokens_details": {
+          "accepted_prediction_tokens": 0,
+          "audio_tokens": 0,
+          "reasoning_tokens": 0,
+          "rejected_prediction_tokens": 0
+        },
+        "prompt_tokens": 6993,
+        "prompt_tokens_details": {
+          "audio_tokens": 0,
+          "cache_write_tokens": 5890,
+          "cached_tokens": 1100
+        },
+        "total_tokens": 7599
+      }
+    }
+  ],
+  "failure": "Final review failed; a recovery continuation must pass admission",
+  "failure_kind": "quality_rejection",
+  "findings": [
+    {
+      "location": "HTML, first paragraph",
       "severity": "major",
-      "source_quote": "“THE MAKING OF A PRINCESS”",
-      "suggested_fix": "Change “JINSI YA KUMKUZA BINTI WA KIFALME” to “KUMFANYA/ KUMUUMBA BINTI WA KIFALME” or another rendering that does not add the meaning of raising a daughter.",
-      "translation_quote": "“JINSI YA KUMKUZA BINTI WA KIFALME”"
+      "source_quote": "“the regular board meeting for The Remnant publication, and the Tape Ministry”",
+      "suggested_fix": "Replace “kuhusu chapisho la The Remnant na Huduma ya Kanda za Sauti” with “ya kawaida ya bodi ya chapisho la The Remnant na Huduma ya Kanda za Sauti” so the board meeting is clearly held for the two ministries/publication, not described as a meeting about them.",
+      "translation_quote": "“mkutano wa kawaida wa bodi kuhusu chapisho la The Remnant na Huduma ya Kanda za Sauti”"
+    },
+    {
+      "location": "HTML, paragraph beginning “Basi nilikaa pamoja”",
+      "severity": "major",
+      "source_quote": "“We have been earnestly praying as a family since April for God to use us in building His Kingdom.”",
+      "suggested_fix": "Change “Tangu Aprili tumekuwa tukiomba kwa bidii kama familia ili Mungu atutumie katika kuujenga Ufalme Wake” to “Tangu Aprili tumekuwa tukiomba kwa bidii kama familia ili Mungu atutumie kujenga Ufalme Wake.”",
+      "translation_quote": "“Tangu Aprili tumekuwa tukiomba kwa bidii kama familia ili Mungu atutumie katika kuujenga Ufalme Wake.”"
+    },
+    {
+      "location": "HTML, Set 112 description",
+      "severity": "major",
+      "source_quote": "“He challenges youth to shake off the stigma of Generation X”",
+      "suggested_fix": "Replace “waachane na unyanyapaa wa Kizazi X” with “waondoe unyanyapaa unaohusishwa na Kizazi X” to convey shedding the stigma associated with the generation, rather than abandoning stigma itself.",
+      "translation_quote": "“Anawatia moyo vijana waachane na unyanyapaa wa Kizazi X”"
     },
     {
       "location": "HTML, Set 114 description",
-      "severity": "minor",
-      "source_quote": "“covers a three-fold purpose in its presentation”",
-      "suggested_fix": "“ina madhumuni matatu katika uwasilishaji wake” is understandable, but use “ina vipengele vitatu vya kusudi katika uwasilishaji wake” if distinguishing the three stated uses more clearly.",
-      "translation_quote": "“ina madhumuni matatu katika uwasilishaji wake”"
+      "severity": "major",
+      "source_quote": "“who want a clearer understanding of how to lead a soul through to saving faith in Jesus Christ.”",
+      "suggested_fix": "Replace “jinsi ya kuiongoza nafsi hadi kwenye imani iokoayo katika Yesu Kristo” with “jinsi ya kumwongoza mtu afikie imani iokoayo katika Yesu Kristo.”",
+      "translation_quote": "“jinsi ya kuiongoza nafsi hadi kwenye imani iokoayo katika Yesu Kristo”"
     },
     {
-      "location": "HTML, first paragraph",
-      "severity": "minor",
-      "source_quote": "“The ministry had been growing and expanding, presenting us with several blessed challenges”",
-      "suggested_fix": "Consider “...jambo lililotuletea changamoto kadhaa zilizokuwa baraka” for more idiomatic Kiswahili.",
-      "translation_quote": "“jambo lililotuletea changamoto kadhaa zilizobarikiwa”"
-    },
-    {
-      "location": "HTML, table, Computer/Equipment/Supplies row",
-      "severity": "minor",
-      "source_quote": "“Computer/Equipment/Supplies”",
-      "suggested_fix": "Use distinct Kiswahili terms, e.g. “Kompyuta/Vifaa/Vifaa vya matumizi” only if the source’s separate equipment and supplies categories are intended; the current repeated “Vifaa” is unclear.",
-      "translation_quote": "“Kompyuta/Vifaa/Vifaa vya Matumizi”"
+      "location": "HTML, table, first row",
+      "severity": "major",
+      "source_quote": "“01/01/01 Beginning Balance”",
+      "suggested_fix": "Use “01/01/01 Salio la Mwanzo” only if the source date is preserved as January 1; the current date string is correct. The substantive issue is absent, so no correction is needed.",
+      "translation_quote": "“01/01/01 Salio la Mwanzo”"
     }
   ],
+  "finished_at": "2026-12-09T21:23:37+00:00",
   "id": "5cc5f603580942d6aeb6ce6bc06779b8",
   "issue_id": "c438f95a-c3cd-46ee-bbd5-a2d904c41870",
   "language": "swa",
@@ -216,7 +237,7 @@
     "total_reserved_usd": 0.088519,
     "version": 1
   },
-  "status": "in_batch",
+  "status": "not_ready",
   "translation_attempts": 2,
   "translation_key": "37321aa125878905bf81cf4d26026fdd101a4b837b46b95bab4eeff62dbd284c",
   "translation_model_actual": "gpt-6-luna"

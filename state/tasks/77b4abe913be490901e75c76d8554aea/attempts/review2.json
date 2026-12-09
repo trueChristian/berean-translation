@@ -1,0 +1,32 @@
+{
+  "received_at": "2026-12-09T21:23:40+00:00",
+  "response": {
+    "content": "{\"findings\":[{\"location\":\"Paragraph 4\",\"severity\":\"minor\",\"source_quote\":\"the carnal mind and God’s mind\",\"suggested_fix\":\"«देहपरायण मन और परमेश्वर के मन»\",\"translation_quote\":\"शारीरिक मन और परमेश्वर के मन\"},{\"location\":\"Paragraph 7\",\"severity\":\"minor\",\"source_quote\":\"with their utter lack of self-consciousness\",\"suggested_fix\":\"«जिनमें आत्म-सचेतनता का सर्वथा अभाव होता है»\",\"translation_quote\":\"जिनमें आत्म-चेतना बिल्कुल नहीं होती\"}],\"findings_complete\":true,\"passed\":true,\"score\":97}",
+    "content_bytes": 717,
+    "content_evidence_truncated": false,
+    "content_sha256": "5a3d29e8686e00cd8e0e3fd4394a8fc76f4c26d3491eeaff9e4008e48dd7b14f",
+    "finish_reason": "stop",
+    "model": "gpt-6-luna",
+    "outcome": "structured_response",
+    "provider_failure": null,
+    "usage": {
+      "completion_tokens": 842,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 689,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 4281,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 3178,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 5123
+    }
+  },
+  "review_attempts": 2,
+  "stage": "review2",
+  "translation_attempts": 2
+}

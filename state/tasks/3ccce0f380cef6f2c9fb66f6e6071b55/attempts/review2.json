@@ -1,0 +1,32 @@
+{
+  "received_at": "2026-12-09T21:23:33+00:00",
+  "response": {
+    "content": "{\"findings\":[{\"location\":\"Poem, paragraph 4, line 2\",\"severity\":\"minor\",\"source_quote\":\"The druggie who stares with a sad, vacant eye;\",\"suggested_fix\":\"Mraibu wa dawa za kulevya anayekodolea macho kwa huzuni, macho yake yakiwa matupu;\",\"translation_quote\":\"Mraibu wa dawa za kulevya anayekodolea macho kwa huzuni na bila matumaini;\"}],\"findings_complete\":true,\"passed\":true,\"score\":98}",
+    "content_bytes": 386,
+    "content_evidence_truncated": false,
+    "content_sha256": "39651d4e6f69fca0783ff89458a1715168b47cb788a25902c14c1e45ee38a912",
+    "finish_reason": "stop",
+    "model": "gpt-6-luna",
+    "outcome": "structured_response",
+    "provider_failure": null,
+    "usage": {
+      "completion_tokens": 799,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 668,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 3140,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 2037,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 3939
+    }
+  },
+  "review_attempts": 2,
+  "stage": "review2",
+  "translation_attempts": 2
+}

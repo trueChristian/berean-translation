@@ -1,0 +1,14 @@
+{
+  "findings": [
+    {
+      "location": "Paragraph beginning “ওহ, আমার প্রিয় বোনেরা…”",
+      "severity": "major",
+      "source_quote": "Our times spent together are a concentrated sweetness that more than makes up for the time we are away from each other.",
+      "suggested_fix": "Replace “যা পরস্পর থেকে দূরে থাকার সময়ের অভাবও পুষিয়ে দেয়” with “যা পরস্পর থেকে দূরে কাটানো সময়ের অভাবও পুষিয়ে দেয়” to convey that their time together compensates for the time they are apart.",
+      "translation_quote": "একসঙ্গে কাটানো সময়গুলো ঘন স্নিগ্ধতায় ভরা, যা পরস্পর থেকে দূরে থাকার সময়ের অভাবও পুষিয়ে দেয়।"
+    }
+  ],
+  "outcome": "quality_rejection",
+  "reason": null,
+  "stage": "review2"
+}

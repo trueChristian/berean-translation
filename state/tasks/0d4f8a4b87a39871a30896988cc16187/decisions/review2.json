@@ -1,0 +1,21 @@
+{
+  "findings": [
+    {
+      "location": "Основной текст, абзац 2",
+      "severity": "minor",
+      "source_quote": "“Have you ever experienced a multitude of fervent men worshipping God together?”",
+      "suggested_fix": "«Доводилось ли вам видеть, как множество ревностных мужчин вместе поклоняются Богу?»",
+      "translation_quote": "«Доводилось ли вам видеть, как множество горячо верующих мужчин вместе поклоняются Богу?»"
+    },
+    {
+      "location": "Основной текст, абзац 2",
+      "severity": "minor",
+      "source_quote": "“There were times when we just stood in the presence of God with no one wanting to move.”",
+      "suggested_fix": "«Бывали моменты, когда мы просто стояли в присутствии Бога, и никто не хотел пошевелиться.»",
+      "translation_quote": "«Бывали моменты, когда мы просто стояли в присутствии Бога, и никто не хотел уходить.»"
+    }
+  ],
+  "outcome": "quality_pass",
+  "reason": null,
+  "stage": "review2"
+}

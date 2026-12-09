@@ -5,7 +5,6 @@
   "autonomous_recovery": false,
   "base_html_sha256": null,
   "base_metadata_sha256": null,
-  "batch": "4b34087a94fc420fb3186f0bbc63314f",
   "campaign": "auto-6c199f742d26f47b500f94acd7b080da12ed2c765b6e472b6bea7fe78257e063",
   "created_at": "2026-12-04T10:59:01+00:00",
   "events": [
@@ -68,18 +67,31 @@
         },
         "total_tokens": 6562
       }
+    },
+    {
+      "model": "gpt-6-luna",
+      "stage": "review2",
+      "usage": {
+        "completion_tokens": 475,
+        "completion_tokens_details": {
+          "accepted_prediction_tokens": 0,
+          "audio_tokens": 0,
+          "reasoning_tokens": 443,
+          "rejected_prediction_tokens": 0
+        },
+        "prompt_tokens": 4776,
+        "prompt_tokens_details": {
+          "audio_tokens": 0,
+          "cache_write_tokens": 3673,
+          "cached_tokens": 1100
+        },
+        "total_tokens": 5251
+      }
     }
   ],
   "failure_kind": "structured_response",
-  "findings": [
-    {
-      "location": "Paragraphe commençant par « Certaines des décisions… »",
-      "severity": "major",
-      "source_quote": "“he is sometimes gone overnight because he is not able to make it back before dark on his bicycle.”",
-      "suggested_fix": "« Il lui arrive d’être absent toute la nuit, car il ne peut pas rentrer à vélo avant la tombée de la nuit. »",
-      "translation_quote": "« il lui arrive de passer la nuit dehors, car il ne peut pas rentrer à vélo avant la tombée de la nuit. »"
-    }
-  ],
+  "findings": [],
+  "finished_at": "2026-12-09T21:23:33+00:00",
   "id": "35cf96953ed4b22a8eee266f64c4e2c2",
   "issue_id": "c438f95a-c3cd-46ee-bbd5-a2d904c41870",
   "language": "fra",
@@ -168,7 +180,7 @@
     }
   },
   "protected": false,
-  "quality_score": 94,
+  "quality_score": 100,
   "rejection_reason": "Audit the full candidate against the authoritative English and substantiate each finding",
   "review_attempts": 2,
   "review_model": "gpt-6-luna",
@@ -188,7 +200,7 @@
     "total_reserved_usd": 0.087819,
     "version": 1
   },
-  "status": "in_batch",
+  "status": "complete",
   "translation_attempts": 2,
   "translation_key": "cd5ac08fcaba1533b5492691ba67b2f4438b519452511bee3bca2b2518f2d40a",
   "translation_model_actual": "gpt-6-luna"

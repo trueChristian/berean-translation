@@ -1,0 +1,38 @@
+{
+  "provenance": {
+    "model": "gpt-6-luna",
+    "request_id": "6255dbb1-b12b-406d-b60f-16d8b50ee43e",
+    "response_id": "chatcmpl-EtJGHVeXL4opDZu8uSKCM9nQIt1rw",
+    "usage": {
+      "completion_tokens": 591,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 466,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 5050,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 3947,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 5641
+    }
+  },
+  "received_at": "2026-12-09T21:23:33+00:00",
+  "result": {
+    "findings": [
+      {
+        "location": "عطية الوقت، اقتباس مزمور 90:12",
+        "severity": "minor",
+        "source_quote": "“Teach us to number our days, that we may apply our hearts unto wisdom.”",
+        "suggested_fix": "«علّمنا أن نعدّ أيامنا، لكي نوجّه قلوبنا إلى الحكمة»",
+        "translation_quote": "«علّمنا أن نعد أيامنا، لكي نؤتى قلب حكمة»"
+      }
+    ],
+    "findings_complete": true,
+    "passed": true,
+    "score": 98
+  }
+}

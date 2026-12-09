@@ -5,7 +5,6 @@
   "autonomous_recovery": false,
   "base_html_sha256": null,
   "base_metadata_sha256": null,
-  "batch": "4b34087a94fc420fb3186f0bbc63314f",
   "campaign": "auto-6c199f742d26f47b500f94acd7b080da12ed2c765b6e472b6bea7fe78257e063",
   "created_at": "2026-12-04T10:59:01+00:00",
   "events": [
@@ -68,18 +67,31 @@
         },
         "total_tokens": 7250
       }
+    },
+    {
+      "model": "gpt-6-luna",
+      "stage": "review2",
+      "usage": {
+        "completion_tokens": 544,
+        "completion_tokens_details": {
+          "accepted_prediction_tokens": 0,
+          "audio_tokens": 0,
+          "reasoning_tokens": 512,
+          "rejected_prediction_tokens": 0
+        },
+        "prompt_tokens": 5010,
+        "prompt_tokens_details": {
+          "audio_tokens": 0,
+          "cache_write_tokens": 3907,
+          "cached_tokens": 1100
+        },
+        "total_tokens": 5554
+      }
     }
   ],
   "failure_kind": "structured_response",
-  "findings": [
-    {
-      "location": "title; paragraph beginning “남편이 죄를 용서할 수 있다는 말은 아닙니다”; paragraph beginning “사랑하는 자매 여러분”; closing signature",
-      "severity": "major",
-      "source_quote": "Title: “My Lord, and My lord”; body: “they ARE our earthly lord”; closing: “Deeply in love with my Lord and my lord”",
-      "suggested_fix": "대소문자로 구별되는 원문의 ‘Lord’(하나님)와 ‘lord’(남편)의 대비를 한국어에서도 살려 주세요. 예: 제목 “나의 주님, 그리고 나의 주인”, 본문의 “남편은 우리의 지상의 주인입니다”, 서명 “저의 주님과 제 주인을 깊이 사랑하며,”",
-      "translation_quote": "Title: “나의 주님, 그리고 나의 주님”; body: “남편은 우리의 지상에서의 주님입니다”; closing: “저의 주님과 제 주님을 깊이 사랑하며,”"
-    }
-  ],
+  "findings": [],
+  "finished_at": "2026-12-09T21:23:30+00:00",
   "id": "20797827d91ca7cc1f70e907dbba8d57",
   "issue_id": "c438f95a-c3cd-46ee-bbd5-a2d904c41870",
   "language": "kor",
@@ -168,7 +180,7 @@
     }
   },
   "protected": false,
-  "quality_score": 91,
+  "quality_score": 98,
   "rejection_reason": "Audit the full candidate against the authoritative English and substantiate each finding",
   "review_attempts": 2,
   "review_model": "gpt-6-luna",
@@ -188,7 +200,7 @@
     "total_reserved_usd": 0.087823,
     "version": 1
   },
-  "status": "in_batch",
+  "status": "complete",
   "translation_attempts": 2,
   "translation_key": "cd5ac08fcaba1533b5492691ba67b2f4438b519452511bee3bca2b2518f2d40a",
   "translation_model_actual": "gpt-6-luna"

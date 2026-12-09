@@ -1,0 +1,32 @@
+{
+  "received_at": "2026-12-09T21:23:32+00:00",
+  "response": {
+    "content": "{\"findings\":[{\"location\":\"HTML, paragraph beginning “But, take a third look at the altar”\",\"severity\":\"major\",\"source_quote\":\"“he looked for a city which hath foundations”, and such foundation “whose builder and maker is God”\",\"suggested_fix\":\"Replace «e una tale fondazione» with «e di cui» so the passage reads: «aspettava una città che ha fondamenta», «il cui architetto e costruttore è Dio».\",\"translation_quote\":\"«aspettava una città che ha fondamenta», e una tale fondazione «il cui architetto e costruttore è Dio».\"}],\"findings_complete\":true,\"passed\":false,\"score\":94}",
+    "content_bytes": 604,
+    "content_evidence_truncated": false,
+    "content_sha256": "bb485a35a15cac9c00f90cf949e497b8d0d51b25640f2493f056443f19c25a76",
+    "finish_reason": "stop",
+    "model": "gpt-6-luna",
+    "outcome": "structured_response",
+    "provider_failure": null,
+    "usage": {
+      "completion_tokens": 958,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 790,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 5366,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 4263,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 6324
+    }
+  },
+  "review_attempts": 2,
+  "stage": "review2",
+  "translation_attempts": 2
+}

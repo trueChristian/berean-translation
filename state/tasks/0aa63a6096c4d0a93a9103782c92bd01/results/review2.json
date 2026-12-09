@@ -1,0 +1,38 @@
+{
+  "provenance": {
+    "model": "gpt-6-luna",
+    "request_id": "13e9a937-3cd6-4bf7-8954-6b11697583be",
+    "response_id": "chatcmpl-EtJGHVex0pTxPKn7KsGVbALVMdMUM",
+    "usage": {
+      "completion_tokens": 857,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 748,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 2311,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 2308,
+        "cached_tokens": 0
+      },
+      "total_tokens": 3168
+    }
+  },
+  "received_at": "2026-12-09T21:23:27+00:00",
+  "result": {
+    "findings": [
+      {
+        "location": "First poem, fourth line",
+        "severity": "major",
+        "source_quote": "Not all, for I saw Christ and stalled—",
+        "suggested_fix": "Μα όχι τα πάντα, γιατί είδα τον Χριστό και δίστασα—",
+        "translation_quote": "όχι όλος, γιατί είδα τον Χριστό και δίστασα—"
+      }
+    ],
+    "findings_complete": true,
+    "passed": false,
+    "score": 93
+  }
+}

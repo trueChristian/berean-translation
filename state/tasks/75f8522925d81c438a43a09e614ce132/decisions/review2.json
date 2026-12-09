@@ -1,0 +1,14 @@
+{
+  "findings": [
+    {
+      "location": "Citação do filho à mãe, parágrafo iniciado por “Minha querida mãe”",
+      "severity": "major",
+      "source_quote": "“I wish you the gracious, eternal, merciful Father, and the love of God, and the comfort of the Holy Ghost.”",
+      "suggested_fix": "“Desejo-lhe a graça do Pai eterno e misericordioso, o amor de Deus e o consolo do Espírito Santo.”",
+      "translation_quote": "“desejo-lhe um Pai gracioso, eterno e misericordioso, o amor de Deus e o consolo do Espírito Santo.”"
+    }
+  ],
+  "outcome": "quality_rejection",
+  "reason": null,
+  "stage": "review2"
+}

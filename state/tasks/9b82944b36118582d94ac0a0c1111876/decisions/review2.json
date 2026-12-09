@@ -1,0 +1,14 @@
+{
+  "findings": [
+    {
+      "location": "Opening paragraph",
+      "severity": "major",
+      "source_quote": "“because of his UNWILLINGNESS for one thing. He was not willing that any should perish!”",
+      "suggested_fix": "Replace «بسبب عدم رضاه عن أمر واحد» with wording that conveys that he was unwilling for one thing to happen, for example: «لأنه لم يشأ أمرًا واحدًا: أن يهلك أحد!»",
+      "translation_quote": "«بسبب عدم رضاه عن أمر واحد. لم يشأ أن يهلك أحد!»"
+    }
+  ],
+  "outcome": "quality_rejection",
+  "reason": null,
+  "stage": "review2"
+}

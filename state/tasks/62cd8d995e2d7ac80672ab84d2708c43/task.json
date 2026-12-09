@@ -5,7 +5,6 @@
   "autonomous_recovery": false,
   "base_html_sha256": null,
   "base_metadata_sha256": null,
-  "batch": "4b34087a94fc420fb3186f0bbc63314f",
   "campaign": "auto-6c199f742d26f47b500f94acd7b080da12ed2c765b6e472b6bea7fe78257e063",
   "created_at": "2026-12-04T10:59:01+00:00",
   "events": [
@@ -68,18 +67,39 @@
         },
         "total_tokens": 10315
       }
+    },
+    {
+      "model": "gpt-6-luna",
+      "stage": "review2",
+      "usage": {
+        "completion_tokens": 590,
+        "completion_tokens_details": {
+          "accepted_prediction_tokens": 0,
+          "audio_tokens": 0,
+          "reasoning_tokens": 512,
+          "rejected_prediction_tokens": 0
+        },
+        "prompt_tokens": 7041,
+        "prompt_tokens_details": {
+          "audio_tokens": 0,
+          "cache_write_tokens": 5938,
+          "cached_tokens": 1100
+        },
+        "total_tokens": 7631
+      }
     }
   ],
   "failure_kind": "structured_response",
   "findings": [
     {
-      "location": "Paragraph beginning “Kuna maneno mengine…”; quoted phrase and following sentence",
-      "severity": "major",
-      "source_quote": "“They may, without the word, be won.” Your husband can be won without the word.",
-      "suggested_fix": "Replace both instances of “kuongozwa” with wording that conveys being won over, such as “waweze kuvutwa pasipo neno” and “Mume wako anaweza kuvutwa pasipo neno.”",
-      "translation_quote": "“waweze kuongozwa pasipo neno.” Mume wako anaweza kuongozwa pasipo neno."
+      "location": "Heading: “A Trusting Spirit”",
+      "severity": "minor",
+      "source_quote": "A Trusting Spirit",
+      "suggested_fix": "Roho ya Kumtumaini",
+      "translation_quote": "Roho ya Kumtumaini Mungu"
     }
   ],
+  "finished_at": "2026-12-09T21:23:37+00:00",
   "id": "62cd8d995e2d7ac80672ab84d2708c43",
   "issue_id": "c53b0f7b-c173-4882-b9b2-5e9fd1f4083d",
   "language": "swa",
@@ -168,7 +188,7 @@
     }
   },
   "protected": false,
-  "quality_score": 92,
+  "quality_score": 99,
   "rejection_reason": "Audit the full candidate against the authoritative English and substantiate each finding",
   "review_attempts": 2,
   "review_model": "gpt-6-luna",
@@ -188,7 +208,7 @@
     "total_reserved_usd": 0.089,
     "version": 1
   },
-  "status": "in_batch",
+  "status": "complete",
   "translation_attempts": 2,
   "translation_key": "6ff3de111ec3715f3fdb2988d75847429ccaaefc6dda558b9f7081aa3648e429",
   "translation_model_actual": "gpt-6-luna"

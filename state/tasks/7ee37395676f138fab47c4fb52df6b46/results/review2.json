@@ -1,0 +1,45 @@
+{
+  "provenance": {
+    "model": "gpt-6-luna",
+    "request_id": "e3c54e1e-a4c2-479c-92df-f7452439cf57",
+    "response_id": "chatcmpl-EtJIKf5r4tVtC7lXqN9hquxBhy44o",
+    "usage": {
+      "completion_tokens": 1106,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 965,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 5442,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 4339,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 6548
+    }
+  },
+  "received_at": "2026-12-09T21:23:41+00:00",
+  "result": {
+    "findings": [
+      {
+        "location": "Title",
+        "severity": "minor",
+        "source_quote": "At Home with Usefulness",
+        "suggested_fix": "Kuwa na manufaa nyumbani",
+        "translation_quote": "Nyumbani na Kuwa na Manufaa"
+      },
+      {
+        "location": "Article paragraph beginning “Wakati huo wanawake wengi...”",
+        "severity": "minor",
+        "source_quote": "Until the late 19th century",
+        "suggested_fix": "Hadi mwishoni mwa karne ya 19",
+        "translation_quote": "Hadi mwishoni mwa karne ya 19th"
+      }
+    ],
+    "findings_complete": true,
+    "passed": true,
+    "score": 96
+  }
+}

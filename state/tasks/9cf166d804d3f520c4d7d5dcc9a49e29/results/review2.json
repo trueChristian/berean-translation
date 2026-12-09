@@ -1,0 +1,38 @@
+{
+  "provenance": {
+    "model": "gpt-6-luna",
+    "request_id": "91b40c29-37c1-4c81-8058-4ec26cf41d8d",
+    "response_id": "chatcmpl-EtJHWh9hKaIjMyNlNe3T4k30BMuvI",
+    "usage": {
+      "completion_tokens": 547,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 440,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 4767,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 3664,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 5314
+    }
+  },
+  "received_at": "2026-12-09T21:23:45+00:00",
+  "result": {
+    "findings": [
+      {
+        "location": "Lewis letter, paragraph 1",
+        "severity": "major",
+        "source_quote": "he was holding local seances in his own home",
+        "suggested_fix": "Vervang ‘hield hij thuis seances voor mensen uit de omgeving’ door ‘hield hij thuis plaatselijke seances’",
+        "translation_quote": "hield hij thuis seances voor mensen uit de omgeving"
+      }
+    ],
+    "findings_complete": true,
+    "passed": false,
+    "score": 93
+  }
+}

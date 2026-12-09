@@ -1,0 +1,14 @@
+{
+  "findings": [
+    {
+      "location": "Poem, first stanza, line 1",
+      "severity": "major",
+      "source_quote": "The lonely, forgotten, the wealthy, the poor;",
+      "suggested_fix": "Il solitario, il dimenticato, il ricco, il povero;",
+      "translation_quote": "Il solo, il dimenticato, il ricco, il povero;"
+    }
+  ],
+  "outcome": "quality_rejection",
+  "reason": null,
+  "stage": "review2"
+}

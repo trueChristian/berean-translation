@@ -5,7 +5,6 @@
   "autonomous_recovery": false,
   "base_html_sha256": null,
   "base_metadata_sha256": null,
-  "batch": "4b34087a94fc420fb3186f0bbc63314f",
   "campaign": "auto-6c199f742d26f47b500f94acd7b080da12ed2c765b6e472b6bea7fe78257e063",
   "created_at": "2026-12-04T10:59:01+00:00",
   "events": [
@@ -68,25 +67,40 @@
         },
         "total_tokens": 7610
       }
-    }
-  ],
-  "failure_kind": "structured_response",
-  "findings": [
-    {
-      "location": "HTML paragraph 5",
-      "severity": "major",
-      "source_quote": "Our relationship with our husband is one and the same with God.",
-      "suggested_fix": "اپنے شوہر کے ساتھ ہمارا رشتہ خدا کے ساتھ ہمارے رشتے کا عین وہی رشتہ ہے۔",
-      "translation_quote": "اپنے شوہر کے ساتھ ہمارا رشتہ خدا کے ساتھ ہمارے رشتے جیسا ہی ہے۔"
     },
     {
-      "location": "HTML paragraph 5",
-      "severity": "major",
-      "source_quote": "My dear husband IS Jesus speaking into my life!",
-      "suggested_fix": "میرا عزیز شوہر ہی یسوع ہے جو میری زندگی میں بات کر رہا ہے!",
-      "translation_quote": "میرا عزیز شوہر میری زندگی میں یسوع ہی کی بات پہنچاتا ہے!"
+      "model": "gpt-6-luna",
+      "stage": "review2",
+      "usage": {
+        "completion_tokens": 719,
+        "completion_tokens_details": {
+          "accepted_prediction_tokens": 0,
+          "audio_tokens": 0,
+          "reasoning_tokens": 595,
+          "rejected_prediction_tokens": 0
+        },
+        "prompt_tokens": 5160,
+        "prompt_tokens_details": {
+          "audio_tokens": 0,
+          "cache_write_tokens": 4057,
+          "cached_tokens": 1100
+        },
+        "total_tokens": 5879
+      }
     }
   ],
+  "failure": "Final review failed; a recovery continuation must pass admission",
+  "failure_kind": "quality_rejection",
+  "findings": [
+    {
+      "location": "Article paragraph beginning “Now I am not saying…”",
+      "severity": "major",
+      "source_quote": "Christ has designed marriage to be a ONE PERSON relationship. We are one flesh.",
+      "suggested_fix": "مسیح نے شادی کو ایک وحدت کا رشتہ بنایا ہے۔ ہم ایک جسم ہیں۔",
+      "translation_quote": "مسیح نے شادی کو ایک ہی شخص کا رشتہ بنایا ہے۔ ہم ایک جسم ہیں۔"
+    }
+  ],
+  "finished_at": "2026-12-09T21:23:46+00:00",
   "id": "a5635e7535ca105a1ed357a19edd9282",
   "issue_id": "c438f95a-c3cd-46ee-bbd5-a2d904c41870",
   "language": "urd",
@@ -175,7 +189,7 @@
     }
   },
   "protected": false,
-  "quality_score": 88,
+  "quality_score": 93,
   "rejection_reason": "Audit the full candidate against the authoritative English and substantiate each finding",
   "review_attempts": 2,
   "review_model": "gpt-6-luna",
@@ -195,7 +209,7 @@
     "total_reserved_usd": 0.087819,
     "version": 1
   },
-  "status": "in_batch",
+  "status": "not_ready",
   "translation_attempts": 2,
   "translation_key": "cd5ac08fcaba1533b5492691ba67b2f4438b519452511bee3bca2b2518f2d40a",
   "translation_model_actual": "gpt-6-luna"

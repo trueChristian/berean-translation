@@ -1,0 +1,38 @@
+{
+  "provenance": {
+    "model": "gpt-6-luna",
+    "request_id": "9654e614-ae5e-4df6-8cff-c756bafd0bf0",
+    "response_id": "chatcmpl-EtJGkdLMu6AFhiCYiJAyo68uCosBe",
+    "usage": {
+      "completion_tokens": 934,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 812,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 14365,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 13262,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 15299
+    }
+  },
+  "received_at": "2026-12-09T21:23:29+00:00",
+  "result": {
+    "findings": [
+      {
+        "location": "Dean Taylor section, paragraph beginning “Bagaimana kita dapat menjadi…”",
+        "severity": "minor",
+        "source_quote": "God cannot change the person you or I are pretending to be.",
+        "suggested_fix": "Allah tidak dapat mengubah pribadi yang sedang kita pura-purakan, baik diri Anda maupun diri saya.",
+        "translation_quote": "Allah tidak dapat mengubah diri Anda atau saya yang hanya pura-pura kita menjadi."
+      }
+    ],
+    "findings_complete": true,
+    "passed": true,
+    "score": 96
+  }
+}

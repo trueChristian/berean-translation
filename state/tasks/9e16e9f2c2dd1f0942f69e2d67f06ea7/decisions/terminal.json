@@ -1,0 +1,14 @@
+{
+  "findings": [
+    {
+      "location": "HTML poem, third stanza, fourth line",
+      "severity": "minor",
+      "source_quote": "Wretchedly poor in heart,",
+      "suggested_fix": "मन से बेहद दरिद्र,",
+      "translation_quote": "दिल से बेहद दयनीय रूप से दरिद्र,"
+    }
+  ],
+  "outcome": "complete",
+  "reason": null,
+  "stage": "terminal"
+}

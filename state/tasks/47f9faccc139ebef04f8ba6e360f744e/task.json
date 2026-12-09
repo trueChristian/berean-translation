@@ -5,7 +5,6 @@
   "autonomous_recovery": false,
   "base_html_sha256": null,
   "base_metadata_sha256": null,
-  "batch": "4b34087a94fc420fb3186f0bbc63314f",
   "campaign": "auto-6c199f742d26f47b500f94acd7b080da12ed2c765b6e472b6bea7fe78257e063",
   "created_at": "2026-12-04T10:59:00+00:00",
   "events": [
@@ -68,18 +67,39 @@
         },
         "total_tokens": 3360
       }
+    },
+    {
+      "model": "gpt-6-luna",
+      "stage": "review2",
+      "usage": {
+        "completion_tokens": 657,
+        "completion_tokens_details": {
+          "accepted_prediction_tokens": 0,
+          "audio_tokens": 0,
+          "reasoning_tokens": 570,
+          "rejected_prediction_tokens": 0
+        },
+        "prompt_tokens": 2517,
+        "prompt_tokens_details": {
+          "audio_tokens": 0,
+          "cache_write_tokens": 1414,
+          "cached_tokens": 1100
+        },
+        "total_tokens": 3174
+      }
     }
   ],
   "failure_kind": "structured_response",
   "findings": [
     {
-      "location": "HTML, poem, second stanza",
-      "severity": "major",
-      "source_quote": "Or just too busy to point the way / To become / Unlost.",
-      "suggested_fix": "Of het gewoon te druk hebben om haar de weg te wijzen / Zodat ze / De weg terug kan vinden.",
-      "translation_quote": "Of het gewoon te druk hebben om de weg te wijzen / Om zelf / De weg terug te vinden."
+      "location": "Poem, third stanza",
+      "severity": "minor",
+      "source_quote": "Drowning in sorrow of mind —",
+      "suggested_fix": "Verdrinkend in geestelijk verdriet —",
+      "translation_quote": "Verdrinkend in verdriet van geest —"
     }
   ],
+  "finished_at": "2026-12-09T21:23:35+00:00",
   "id": "47f9faccc139ebef04f8ba6e360f744e",
   "issue_id": "c2a74b77-fa78-5891-9aa5-a22f70c4515d",
   "language": "nld",
@@ -168,7 +188,7 @@
     }
   },
   "protected": false,
-  "quality_score": 92,
+  "quality_score": 98,
   "rejection_reason": "Audit the full candidate against the authoritative English and substantiate each finding",
   "review_attempts": 2,
   "review_model": "gpt-6-luna",
@@ -188,7 +208,7 @@
     "total_reserved_usd": 0.086225,
     "version": 1
   },
-  "status": "in_batch",
+  "status": "complete",
   "translation_attempts": 2,
   "translation_key": "b9d3446524f87c6bb25c0e2e550ea876bbba578ba45c90402e1c92e0221ddaed",
   "translation_model_actual": "gpt-6-luna"

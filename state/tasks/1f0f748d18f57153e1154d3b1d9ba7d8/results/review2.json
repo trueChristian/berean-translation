@@ -1,0 +1,38 @@
+{
+  "provenance": {
+    "model": "gpt-6-luna",
+    "request_id": "7c9970b4-235a-44bd-ac03-887a528558e8",
+    "response_id": "chatcmpl-EtJHicFwhXrs0xGmrZq2pXBmlmNGR",
+    "usage": {
+      "completion_tokens": 629,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 512,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 5103,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 4000,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 5732
+    }
+  },
+  "received_at": "2026-12-09T21:23:30+00:00",
+  "result": {
+    "findings": [
+      {
+        "location": "Article title, h2 “La brama della carne”",
+        "severity": "minor",
+        "source_quote": "The Lust for Flesh",
+        "suggested_fix": "Consider “La brama della carne” only if intended to preserve the source’s ambiguity; a more idiomatic title in this food-focused context would be “La brama di cibo” or “La gola”.",
+        "translation_quote": "La brama della carne"
+      }
+    ],
+    "findings_complete": true,
+    "passed": true,
+    "score": 97
+  }
+}

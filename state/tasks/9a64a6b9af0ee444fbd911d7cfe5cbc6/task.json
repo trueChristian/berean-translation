@@ -5,7 +5,6 @@
   "autonomous_recovery": false,
   "base_html_sha256": null,
   "base_metadata_sha256": null,
-  "batch": "4b34087a94fc420fb3186f0bbc63314f",
   "campaign": "auto-6c199f742d26f47b500f94acd7b080da12ed2c765b6e472b6bea7fe78257e063",
   "created_at": "2026-12-04T10:59:00+00:00",
   "events": [
@@ -68,25 +67,40 @@
         },
         "total_tokens": 8956
       }
-    }
-  ],
-  "failure_kind": "structured_response",
-  "findings": [
-    {
-      "location": "Article, paragraph beginning “The last thing I want to share with you”",
-      "severity": "major",
-      "source_quote": "Learn to be “instant in season and out of season,” praying and singing and teaching as you go through the days.",
-      "suggested_fix": "Lär er att vara ”beredda i tid och otid”, be, sjung och undervisa medan ni går igenom dagarna.",
-      "translation_quote": "Lär er att vara ”ihärdiga i tid och otid”, be, sjung och undervisa medan ni går igenom dagarna."
     },
     {
-      "location": "Article, paragraph beginning “Love your children”",
-      "severity": "minor",
-      "source_quote": "Notice them when they talk to you.",
-      "suggested_fix": "Lägg märke till dem när de talar med dig.",
-      "translation_quote": "Se dem när de talar med dig."
+      "model": "gpt-6-luna",
+      "stage": "review2",
+      "usage": {
+        "completion_tokens": 761,
+        "completion_tokens_details": {
+          "accepted_prediction_tokens": 0,
+          "audio_tokens": 0,
+          "reasoning_tokens": 632,
+          "rejected_prediction_tokens": 0
+        },
+        "prompt_tokens": 6229,
+        "prompt_tokens_details": {
+          "audio_tokens": 0,
+          "cache_write_tokens": 5126,
+          "cached_tokens": 1100
+        },
+        "total_tokens": 6990
+      }
     }
   ],
+  "failure": "Final review failed; a recovery continuation must pass admission",
+  "failure_kind": "quality_rejection",
+  "findings": [
+    {
+      "location": "Artikelns stycke som börjar ”Läs bibelberättelser”",
+      "severity": "major",
+      "source_quote": "“help them to memorize Scripture”",
+      "suggested_fix": "Ändra ”memorera Bibeln” till ”lära sig bibelord utantill” så att uppmaningen gäller Skriften, inte att memorera hela Bibeln.",
+      "translation_quote": "“hjälp dem att memorera Bibeln”"
+    }
+  ],
+  "finished_at": "2026-12-09T21:23:44+00:00",
   "id": "9a64a6b9af0ee444fbd911d7cfe5cbc6",
   "issue_id": "c2a74b77-fa78-5891-9aa5-a22f70c4515d",
   "language": "swe",
@@ -175,7 +189,7 @@
     }
   },
   "protected": false,
-  "quality_score": 93,
+  "quality_score": 94,
   "rejection_reason": "Audit the full candidate against the authoritative English and substantiate each finding",
   "review_attempts": 2,
   "review_model": "gpt-6-luna",
@@ -195,7 +209,7 @@
     "total_reserved_usd": 0.088634,
     "version": 1
   },
-  "status": "in_batch",
+  "status": "not_ready",
   "translation_attempts": 2,
   "translation_key": "e365998d90b58284d87f493fc8aef563761d33e3482efc7144879aa05a65c2d5",
   "translation_model_actual": "gpt-6-luna"

@@ -1,0 +1,32 @@
+{
+  "received_at": "2026-12-09T21:23:29+00:00",
+  "response": {
+    "content": "{\"findings\":[{\"location\":\"Paragraph 6, quotation about Abraham\",\"severity\":\"minor\",\"source_quote\":\"Abraham’s faith grew strong\",\"suggested_fix\":\"حتى ازداد إيمان إبراهيم قوةً\",\"translation_quote\":\"وقد ثبت إيمان إبراهيم\"}],\"findings_complete\":true,\"passed\":true,\"score\":99}",
+    "content_bytes": 315,
+    "content_evidence_truncated": false,
+    "content_sha256": "7c015cc27df9badbf1dc24ae86b4aba6a54fdfc2a085794df7697710c3ee6752",
+    "finish_reason": "stop",
+    "model": "gpt-6-luna",
+    "outcome": "structured_response",
+    "provider_failure": null,
+    "usage": {
+      "completion_tokens": 585,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 506,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 3958,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 2855,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 4543
+    }
+  },
+  "review_attempts": 2,
+  "stage": "review2",
+  "translation_attempts": 2
+}

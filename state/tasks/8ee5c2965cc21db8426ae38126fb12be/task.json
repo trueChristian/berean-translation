@@ -5,7 +5,6 @@
   "autonomous_recovery": false,
   "base_html_sha256": null,
   "base_metadata_sha256": null,
-  "batch": "4b34087a94fc420fb3186f0bbc63314f",
   "campaign": "auto-6c199f742d26f47b500f94acd7b080da12ed2c765b6e472b6bea7fe78257e063",
   "created_at": "2026-12-04T10:59:00+00:00",
   "events": [
@@ -68,18 +67,46 @@
         },
         "total_tokens": 4121
       }
+    },
+    {
+      "model": "gpt-6-luna",
+      "stage": "review2",
+      "usage": {
+        "completion_tokens": 656,
+        "completion_tokens_details": {
+          "accepted_prediction_tokens": 0,
+          "audio_tokens": 0,
+          "reasoning_tokens": 471,
+          "rejected_prediction_tokens": 0
+        },
+        "prompt_tokens": 3058,
+        "prompt_tokens_details": {
+          "audio_tokens": 0,
+          "cache_write_tokens": 1955,
+          "cached_tokens": 1100
+        },
+        "total_tokens": 3714
+      }
     }
   ],
   "failure_kind": "structured_response",
   "findings": [
     {
-      "location": "Poem, stanza 4, line 3",
-      "severity": "major",
-      "source_quote": "The filthy, the neat freak, the hoarder next door,",
-      "suggested_fix": "Den smutsige, städnörden, hamstraren i huset intill,",
-      "translation_quote": "Den smutsige, pedanten, samlaren i huset intill,"
+      "location": "Poem, stanza 2, line 2",
+      "severity": "minor",
+      "source_quote": "The young man or young woman showing off a tattoo;",
+      "suggested_fix": "Den unge mannen eller den unga kvinnan som visar upp en tatuering;",
+      "translation_quote": "Den unge mannen eller kvinnan som visar upp en tatuering;"
+    },
+    {
+      "location": "Poem, stanza 7, line 2",
+      "severity": "minor",
+      "source_quote": "We can smile, hug, or visit, or hold hands in prayer.",
+      "suggested_fix": "Vi kan le, krama någon eller hälsa på, eller hålla händerna i bön.",
+      "translation_quote": "Vi kan le, kramas eller hälsa på, eller hålla händerna i bön."
     }
   ],
+  "finished_at": "2026-12-09T21:23:43+00:00",
   "id": "8ee5c2965cc21db8426ae38126fb12be",
   "issue_id": "c2a74b77-fa78-5891-9aa5-a22f70c4515d",
   "language": "swe",
@@ -168,7 +195,7 @@
     }
   },
   "protected": false,
-  "quality_score": 94,
+  "quality_score": 98,
   "rejection_reason": "Audit the full candidate against the authoritative English and substantiate each finding",
   "review_attempts": 2,
   "review_model": "gpt-6-luna",
@@ -188,7 +215,7 @@
     "total_reserved_usd": 0.086555,
     "version": 1
   },
-  "status": "in_batch",
+  "status": "complete",
   "translation_attempts": 2,
   "translation_key": "7f266e5601f5fbf38bad3ce6b4e5863051c72e42822c7a369e05dee57ede5a04",
   "translation_model_actual": "gpt-6-luna"

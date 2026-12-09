@@ -5,7 +5,6 @@
   "autonomous_recovery": false,
   "base_html_sha256": null,
   "base_metadata_sha256": null,
-  "batch": "4b34087a94fc420fb3186f0bbc63314f",
   "campaign": "auto-6c199f742d26f47b500f94acd7b080da12ed2c765b6e472b6bea7fe78257e063",
   "created_at": "2026-12-04T10:59:01+00:00",
   "events": [
@@ -68,18 +67,47 @@
         },
         "total_tokens": 6736
       }
+    },
+    {
+      "model": "gpt-6-luna",
+      "stage": "review2",
+      "usage": {
+        "completion_tokens": 1014,
+        "completion_tokens_details": {
+          "accepted_prediction_tokens": 0,
+          "audio_tokens": 0,
+          "reasoning_tokens": 757,
+          "rejected_prediction_tokens": 0
+        },
+        "prompt_tokens": 4872,
+        "prompt_tokens_details": {
+          "audio_tokens": 0,
+          "cache_write_tokens": 3769,
+          "cached_tokens": 1100
+        },
+        "total_tokens": 5886
+      }
     }
   ],
-  "failure_kind": "structured_response",
+  "failure": "Final review failed; a recovery continuation must pass admission",
+  "failure_kind": "quality_rejection",
   "findings": [
     {
-      "location": "HTML, paragraph beginning «Я не утверждаю…»",
+      "location": "HTML, paragraph beginning “Я не утверждаю…”",
       "severity": "major",
       "source_quote": "Christ has designed marriage to be a ONE PERSON relationship. We are one flesh.",
-      "suggested_fix": "Христос задумал брак как отношения двух людей, ставших одним целым. Мы — одна плоть.",
-      "translation_quote": "Христос задумал брак как отношения ДВУХ ЛЮДЕЙ. Мы — одна плоть."
+      "suggested_fix": "Заменить «Христос задумал брак как союз ОДНОГО ЧЕЛОВЕКА С ДРУГИМ» на формулировку, сохраняющую смысл подчеркнутого единства: «Христос задумал брак как отношения, в которых двое становятся ОДНИМ ЦЕЛЫМ».",
+      "translation_quote": "Христос задумал брак как союз ОДНОГО ЧЕЛОВЕКА С ДРУГИМ. Мы — одна плоть."
+    },
+    {
+      "location": "HTML, абзац, начинающийся «О, дорогие сестры…»",
+      "severity": "major",
+      "source_quote": "We can’t out-give God.",
+      "suggested_fix": "«Нам не превзойти Бога в щедрости.»",
+      "translation_quote": "Богу не переплюнуть в щедрости."
     }
   ],
+  "finished_at": "2026-12-09T21:23:43+00:00",
   "id": "8d03aae14049042f2934083971fda50c",
   "issue_id": "c438f95a-c3cd-46ee-bbd5-a2d904c41870",
   "language": "rus",
@@ -168,7 +196,7 @@
     }
   },
   "protected": false,
-  "quality_score": 93,
+  "quality_score": 88,
   "rejection_reason": "Audit the full candidate against the authoritative English and substantiate each finding",
   "review_attempts": 2,
   "review_model": "gpt-6-luna",
@@ -188,7 +216,7 @@
     "total_reserved_usd": 0.087814,
     "version": 1
   },
-  "status": "in_batch",
+  "status": "not_ready",
   "translation_attempts": 2,
   "translation_key": "cd5ac08fcaba1533b5492691ba67b2f4438b519452511bee3bca2b2518f2d40a",
   "translation_model_actual": "gpt-6-luna"

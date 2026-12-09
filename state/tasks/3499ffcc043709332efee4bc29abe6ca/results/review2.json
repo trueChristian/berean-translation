@@ -1,0 +1,52 @@
+{
+  "provenance": {
+    "model": "gpt-6-luna",
+    "request_id": "624252d8-374f-48bb-a887-a295379c0ec3",
+    "response_id": "chatcmpl-EtJGHSa8zNJiFuS80w3Z9oLkHg8di",
+    "usage": {
+      "completion_tokens": 1388,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 1118,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 12007,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 10904,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 13395
+    }
+  },
+  "received_at": "2026-12-09T21:23:32+00:00",
+  "result": {
+    "findings": [
+      {
+        "location": "Section “Imani ya Kweli,” quote from the father to his daughter",
+        "severity": "minor",
+        "source_quote": "They do not resist their enemies",
+        "suggested_fix": "Hawawapingi adui zao",
+        "translation_quote": "Hawapambani na adui zao"
+      },
+      {
+        "location": "Section “Tunachukia Dhambi na Ulimwengu,” quoted warning",
+        "severity": "minor",
+        "source_quote": "The world is the place where suffering and persecution come.",
+        "suggested_fix": "Ulimwengu ndio mahali ambapo mateso na dhuluma ya mateso ya imani hutokea.",
+        "translation_quote": "Ulimwengu ndio mahali ambako mateso na dhuluma hutokea."
+      },
+      {
+        "location": "Closing prayer",
+        "severity": "minor",
+        "source_quote": "Dear Father, wake us up. Before it is too late, wake us up.",
+        "suggested_fix": "Baba mpendwa, tuamshie. Kabla hatujachelewa, tuamshie.",
+        "translation_quote": "Baba mpendwa, tuamshie. Kabla hatujachelewa, tuamshie."
+      }
+    ],
+    "findings_complete": true,
+    "passed": true,
+    "score": 96
+  }
+}

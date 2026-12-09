@@ -1,0 +1,28 @@
+{
+  "findings": [
+    {
+      "location": "Remarks (by Finney), final paragraph",
+      "severity": "major",
+      "source_quote": "“a church like the first church”",
+      "suggested_fix": "Replace «كنيسة العهد الأول» with «الكنيسة الأولى» to refer to the early Christian church, not the first covenant.",
+      "translation_quote": "«كنيسة ككنيسة العهد الأول»"
+    },
+    {
+      "location": "Remarks (by Finney), final paragraph",
+      "severity": "minor",
+      "source_quote": "“old professors”",
+      "suggested_fix": "Replace «أصحاب الإيمان القديم» with «المسيحيين الذين يعلنون إيمانهم منذ زمن» or a similarly clear rendering of long-standing professing Christians.",
+      "translation_quote": "«لقد عثر بهم أصحاب الإيمان القديم»"
+    },
+    {
+      "location": "Answer to “What is the standard of dress?”",
+      "severity": "minor",
+      "source_quote": "“to that you have no fellowship with the designs and principles of those who are aiming to set off themselves”",
+      "suggested_fix": "Clarify that the instruction is not to share in those people’s designs and principles, rather than not to associate with the people themselves; for example: «ألا تشاركوا في مقاصد ومبادئ الذين يسعون إلى إبراز أنفسهم»",
+      "translation_quote": "«ألا تشاركوا أصحاب المقاصد والمبادئ الذين يسعون إلى التأنق واكتساب استحسان الناس»"
+    }
+  ],
+  "outcome": "quality_rejection",
+  "reason": null,
+  "stage": "review2"
+}

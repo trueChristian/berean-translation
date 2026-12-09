@@ -1,0 +1,52 @@
+{
+  "provenance": {
+    "model": "gpt-6-luna",
+    "request_id": "4f998704-21a5-4558-8370-f1692cc71ffa",
+    "response_id": "chatcmpl-EtJKN5jmDG1jMPFCSQNQbUDMEf2om",
+    "usage": {
+      "completion_tokens": 874,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 595,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 4036,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 2933,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 4910
+    }
+  },
+  "received_at": "2026-12-09T21:23:42+00:00",
+  "result": {
+    "findings": [
+      {
+        "location": "HTML, paragraph 2, quoted definition of revival",
+        "severity": "major",
+        "source_quote": "One may have any one of these without revival",
+        "suggested_fix": "Любое из перечисленного может происходить и без пробуждения",
+        "translation_quote": "Всё это может происходить и без пробуждения"
+      },
+      {
+        "location": "HTML, paragraph 2, quoted definition of revival",
+        "severity": "major",
+        "source_quote": "It is more than a great ingathering of souls.",
+        "suggested_fix": "Это больше, чем великое приобретение душ для Бога.",
+        "translation_quote": "Это больше, чем великое собрание душ."
+      },
+      {
+        "location": "HTML, paragraph 7, quoted text and Scripture reference",
+        "severity": "major",
+        "source_quote": "“They shall see, eye to eye, when the Lord returneth to Zion” (Isa. 52:8).",
+        "suggested_fix": "«Они увидят своими глазами, как Господь возвратится на Сион» (Ис. 52:8).",
+        "translation_quote": "«Увидят они друг друга лицом к лицу, когда Господь возвратится на Сион» (Ис. 52:8)."
+      }
+    ],
+    "findings_complete": true,
+    "passed": false,
+    "score": 91
+  }
+}

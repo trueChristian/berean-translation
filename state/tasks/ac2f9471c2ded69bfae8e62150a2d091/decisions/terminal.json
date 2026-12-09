@@ -1,0 +1,14 @@
+{
+  "findings": [
+    {
+      "location": "الفقرة 4، اقتباس بولس",
+      "severity": "major",
+      "source_quote": "“A great door and effectual is opened unto us, and there are many adversaries.”",
+      "suggested_fix": "«لقد فُتح لنا باب عظيم وفعّال، وهناك خصوم كثيرون.»",
+      "translation_quote": "«قد انفتح لنا باب عظيم وفعّال، وهناك خصوم كثيرون.»"
+    }
+  ],
+  "outcome": "not_ready",
+  "reason": "Final review failed; a recovery continuation must pass admission",
+  "stage": "terminal"
+}

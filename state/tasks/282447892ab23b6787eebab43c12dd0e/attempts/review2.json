@@ -1,0 +1,32 @@
+{
+  "received_at": "2026-12-09T21:23:31+00:00",
+  "response": {
+    "content": "{\"findings\":[{\"location\":\"Paragraph 5\",\"severity\":\"minor\",\"source_quote\":\"Many more have never “resisted unto blood,”\",\"suggested_fix\":\"Vele anderen hebben zich nooit ‘tot bloedens toe verzet’,\",\"translation_quote\":\"Velen hebben zich nooit ‘tot bloedens toe verzet’,\"}],\"findings_complete\":true,\"passed\":true,\"score\":99}",
+    "content_bytes": 332,
+    "content_evidence_truncated": false,
+    "content_sha256": "b639a4368f27efd6188a185a4855f34e447f03164824e8a56a3a850251288c1d",
+    "finish_reason": "stop",
+    "model": "gpt-6-luna",
+    "outcome": "structured_response",
+    "provider_failure": null,
+    "usage": {
+      "completion_tokens": 578,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 485,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 2742,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 1639,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 3320
+    }
+  },
+  "review_attempts": 2,
+  "stage": "review2",
+  "translation_attempts": 2
+}

@@ -1,0 +1,45 @@
+{
+  "provenance": {
+    "model": "gpt-6-luna",
+    "request_id": "81225c9c-4357-4ab9-bfac-0360fee33ee6",
+    "response_id": "chatcmpl-EtJHUVG9q4XqDAik45bwqfmkLrups",
+    "usage": {
+      "completion_tokens": 859,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 721,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 2568,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 1465,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 3427
+    }
+  },
+  "received_at": "2026-12-09T21:23:46+00:00",
+  "result": {
+    "findings": [
+      {
+        "location": "Poem, first stanza",
+        "severity": "minor",
+        "source_quote": "Sometimes I’ve seen her …",
+        "suggested_fix": "Иногда я видела её…",
+        "translation_quote": "Иногда я вижу её…"
+      },
+      {
+        "location": "Poem, first stanza",
+        "severity": "minor",
+        "source_quote": "Hungry, but not for food,",
+        "suggested_fix": "Голодная, но не телом,",
+        "translation_quote": "Голодная, но не от нехватки еды,"
+      }
+    ],
+    "findings_complete": true,
+    "passed": true,
+    "score": 97
+  }
+}

@@ -5,7 +5,6 @@
   "autonomous_recovery": false,
   "base_html_sha256": null,
   "base_metadata_sha256": null,
-  "batch": "4b34087a94fc420fb3186f0bbc63314f",
   "campaign": "auto-6c199f742d26f47b500f94acd7b080da12ed2c765b6e472b6bea7fe78257e063",
   "created_at": "2026-12-04T10:59:02+00:00",
   "events": [
@@ -68,18 +67,40 @@
         },
         "total_tokens": 20223
       }
+    },
+    {
+      "model": "gpt-6-luna",
+      "stage": "review2",
+      "usage": {
+        "completion_tokens": 741,
+        "completion_tokens_details": {
+          "accepted_prediction_tokens": 0,
+          "audio_tokens": 0,
+          "reasoning_tokens": 590,
+          "rejected_prediction_tokens": 0
+        },
+        "prompt_tokens": 12831,
+        "prompt_tokens_details": {
+          "audio_tokens": 0,
+          "cache_write_tokens": 11728,
+          "cached_tokens": 1100
+        },
+        "total_tokens": 13572
+      }
     }
   ],
-  "failure_kind": "structured_response",
+  "failure": "Final review failed; a recovery continuation must pass admission",
+  "failure_kind": "quality_rejection",
   "findings": [
     {
-      "location": "Τίτλος, υπότιτλος και σε όλο το άρθρο (συμπεριλαμβανομένου του παραθέματος της Εξόδου 33:11, των επικεφαλίδων και των παραπομπών)",
-      "severity": "critical",
-      "source_quote": "“Joshua—A Young Man”; “the servant Joshua, the son of Nun”; “Joshua became a mighty leader of God’s people and a beautiful type of Jesus Christ.”",
-      "suggested_fix": "Αποδώστε συστηματικά το Joshua ως «Ιησούς του Ναυή» ή «Ιησούς, ο γιος του Ναυή», ώστε να διακρίνεται από τον Ιησού Χριστό. Ενδεικτικά: τίτλος «Ο Ιησούς του Ναυή—ένας νέος», υπότιτλος «Μην φύγεις από τη σκηνή» και στο παράθεμα «ο υπηρέτης του, ο Ιησούς του Ναυή, ο γιος του Ναυή». Εφαρμόστε την ίδια διάκριση σε όλες τις αναφορές στο πρόσωπο του Ιησού του Ναυή, διατηρώντας τις αναφορές στον Ιησού Χριστό όπου το πρωτότυπο μιλά γι’ αυτόν.",
-      "translation_quote": "«Ο Ιησούς—ένας νέος»· «ο υπηρέτης του, ο Ιησούς, ο γιος του Ναυή»· «ο Ιησούς έγινε ισχυρός ηγέτης του λαού του Θεού και όμορφος τύπος του Ιησού Χριστού»"
+      "location": "Paragraph beginning «Νομίζω ότι κάποιες από αυτές τις σκέψεις…»",
+      "severity": "major",
+      "source_quote": "“Lord, if your presence go not up with us, carry me not up hence.”",
+      "suggested_fix": "Change «μη μας ανεβάσεις από εδώ» to «μη με ανεβάσεις από εδώ» so the quoted singular «me» is preserved.",
+      "translation_quote": "«Κύριε, αν η παρουσία σου δεν πάει μαζί μας, μη μας ανεβάσεις από εδώ»."
     }
   ],
+  "finished_at": "2026-12-09T21:23:41+00:00",
   "id": "7d7c33ffbbc9b728c8b7687177e9a8c0",
   "issue_id": "c9a9c184-9c75-4029-a839-f6082d61542d",
   "language": "ell",
@@ -168,7 +189,7 @@
     }
   },
   "protected": false,
-  "quality_score": 45,
+  "quality_score": 94,
   "rejection_reason": "Audit the full candidate against the authoritative English and substantiate each finding",
   "review_attempts": 2,
   "review_model": "gpt-6-luna",
@@ -188,7 +209,7 @@
     "total_reserved_usd": 0.091055,
     "version": 1
   },
-  "status": "in_batch",
+  "status": "not_ready",
   "translation_attempts": 2,
   "translation_key": "a5e22f3a51578cdff72aff91a6f1874b1ab0e883f152fd8ecff6e0d2e8774c82",
   "translation_model_actual": "gpt-6-luna"

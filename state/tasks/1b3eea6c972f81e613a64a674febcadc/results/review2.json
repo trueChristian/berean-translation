@@ -1,0 +1,38 @@
+{
+  "provenance": {
+    "model": "gpt-6-luna",
+    "request_id": "1a46950e-88c4-4dd9-a785-0b748bf21f88",
+    "response_id": "chatcmpl-EtJGJPwzi105w47CIigGeYTANNst0",
+    "usage": {
+      "completion_tokens": 921,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 811,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 6335,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 5232,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 7256
+    }
+  },
+  "received_at": "2026-12-09T21:23:29+00:00",
+  "result": {
+    "findings": [
+      {
+        "location": "Paragraph 3 under «كيف يمكننا أن نخلُص؟»",
+        "severity": "minor",
+        "source_quote": "God poured out His fury over our sins on His own Son",
+        "suggested_fix": "صبّ الله غضبه على ابنه بسبب خطايانا",
+        "translation_quote": "صبّ الله غضبه على خطايانا على ابنه"
+      }
+    ],
+    "findings_complete": true,
+    "passed": true,
+    "score": 98
+  }
+}

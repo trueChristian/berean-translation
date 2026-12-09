@@ -5,7 +5,6 @@
   "autonomous_recovery": false,
   "base_html_sha256": null,
   "base_metadata_sha256": null,
-  "batch": "4b34087a94fc420fb3186f0bbc63314f",
   "campaign": "auto-6c199f742d26f47b500f94acd7b080da12ed2c765b6e472b6bea7fe78257e063",
   "created_at": "2026-12-04T10:59:01+00:00",
   "events": [
@@ -68,32 +67,31 @@
         },
         "total_tokens": 7790
       }
+    },
+    {
+      "model": "gpt-6-luna",
+      "stage": "review2",
+      "usage": {
+        "completion_tokens": 725,
+        "completion_tokens_details": {
+          "accepted_prediction_tokens": 0,
+          "audio_tokens": 0,
+          "reasoning_tokens": 687,
+          "rejected_prediction_tokens": 0
+        },
+        "prompt_tokens": 5399,
+        "prompt_tokens_details": {
+          "audio_tokens": 0,
+          "cache_write_tokens": 4296,
+          "cached_tokens": 1100
+        },
+        "total_tokens": 6124
+      }
     }
   ],
   "failure_kind": "structured_response",
-  "findings": [
-    {
-      "location": "تاریکی سے نکلنا، پہلا پیراگراف",
-      "severity": "major",
-      "source_quote": "“In this lesson we are going to learn the steps involved in getting clear.”",
-      "suggested_fix": "«اس سبق میں ہم سیکھیں گے کہ دوبارہ صاف دیکھنے کے لیے کون سے قدم اٹھانے ہوتے ہیں۔»",
-      "translation_quote": "«اس سبق میں ہم سیکھیں گے کہ صفائی حاصل کرنے کے لیے کون سے قدم اٹھانے ہوتے ہیں۔»"
-    },
-    {
-      "location": "بونے والے کی تمثیل، پہلا پیراگراف",
-      "severity": "minor",
-      "source_quote": "“I should probably call this a combination home school project and family teaching.”",
-      "suggested_fix": "«شاید مجھے اسے گھر پر تعلیم دینے کے منصوبے اور خاندانی تعلیم کے امتزاج کا نام دینا چاہیے۔»",
-      "translation_quote": "«شاید مجھے اسے گھر پر تعلیم دینے کے ایک مشترکہ منصوبے کا نام دینا چاہیے۔»"
-    },
-    {
-      "location": "تاریکی سے نکلنا، پہلا پیراگراف",
-      "severity": "minor",
-      "source_quote": "“godly sorrow (mourning)”",
-      "suggested_fix": "«خدا کے حضور غم (افسوس)»",
-      "translation_quote": "«خدا پرستی کے مطابق غم (ماتم)»"
-    }
-  ],
+  "findings": [],
+  "finished_at": "2026-12-09T21:23:38+00:00",
   "id": "65c1af5e8a27a88e0967fe7b438de046",
   "issue_id": "c53b0f7b-c173-4882-b9b2-5e9fd1f4083d",
   "language": "urd",
@@ -182,7 +180,7 @@
     }
   },
   "protected": false,
-  "quality_score": 93,
+  "quality_score": 99,
   "rejection_reason": "Audit the full candidate against the authoritative English and substantiate each finding",
   "review_attempts": 2,
   "review_model": "gpt-6-luna",
@@ -202,7 +200,7 @@
     "total_reserved_usd": 0.08789,
     "version": 1
   },
-  "status": "in_batch",
+  "status": "complete",
   "translation_attempts": 2,
   "translation_key": "fa996785626bf1c440335384137f11e02c67b3df13dc3554f4787f1a1a5959a5",
   "translation_model_actual": "gpt-6-luna"

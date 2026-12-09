@@ -1,0 +1,32 @@
+{
+  "received_at": "2026-12-09T21:23:35+00:00",
+  "response": {
+    "content": "{\"findings\":[{\"location\":\"Poem, first stanza, line 1\",\"severity\":\"major\",\"source_quote\":\"The lonely, forgotten, the wealthy, the poor;\",\"suggested_fix\":\"Il solitario, il dimenticato, il ricco, il povero;\",\"translation_quote\":\"Il solo, il dimenticato, il ricco, il povero;\"}],\"findings_complete\":true,\"passed\":false,\"score\":94}",
+    "content_bytes": 326,
+    "content_evidence_truncated": false,
+    "content_sha256": "f49685ffc1ae3fa061161d4469efeda5ba46d80490e74b1b23a44ba4a1297e17",
+    "finish_reason": "stop",
+    "model": "gpt-6-luna",
+    "outcome": "structured_response",
+    "provider_failure": null,
+    "usage": {
+      "completion_tokens": 598,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 494,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 3083,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 1980,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 3681
+    }
+  },
+  "review_attempts": 2,
+  "stage": "review2",
+  "translation_attempts": 2
+}

@@ -1,0 +1,21 @@
+{
+  "findings": [
+    {
+      "location": "Set 113 title",
+      "severity": "major",
+      "source_quote": "YOUNG MEN WHO PLEASED GOD",
+      "suggested_fix": "UNGE MENN SOM BEHAGET GUD",
+      "translation_quote": "UNGE MENN SOM VILLE GLEDE GUD"
+    },
+    {
+      "location": "Set 114 title",
+      "severity": "minor",
+      "source_quote": "GOD’S PLAN OF SALVATION",
+      "suggested_fix": "GUDS FRELSESPLAN",
+      "translation_quote": "GUDS FRELSesPLAN"
+    }
+  ],
+  "outcome": "not_ready",
+  "reason": "Final review failed; a recovery continuation must pass admission",
+  "stage": "terminal"
+}

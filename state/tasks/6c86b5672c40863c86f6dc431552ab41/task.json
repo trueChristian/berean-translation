@@ -5,7 +5,6 @@
   "autonomous_recovery": false,
   "base_html_sha256": null,
   "base_metadata_sha256": null,
-  "batch": "4b34087a94fc420fb3186f0bbc63314f",
   "campaign": "auto-6c199f742d26f47b500f94acd7b080da12ed2c765b6e472b6bea7fe78257e063",
   "created_at": "2026-12-04T10:59:02+00:00",
   "events": [
@@ -68,18 +67,40 @@
         },
         "total_tokens": 3925
       }
+    },
+    {
+      "model": "gpt-6-luna",
+      "stage": "review2",
+      "usage": {
+        "completion_tokens": 890,
+        "completion_tokens_details": {
+          "accepted_prediction_tokens": 0,
+          "audio_tokens": 0,
+          "reasoning_tokens": 742,
+          "rejected_prediction_tokens": 0
+        },
+        "prompt_tokens": 2807,
+        "prompt_tokens_details": {
+          "audio_tokens": 0,
+          "cache_write_tokens": 1704,
+          "cached_tokens": 1100
+        },
+        "total_tokens": 3697
+      }
     }
   ],
-  "failure_kind": "structured_response",
+  "failure": "Final review failed; a recovery continuation must pass admission",
+  "failure_kind": "quality_rejection",
   "findings": [
     {
-      "location": "כיתוב התמונה השנייה, תיאור התמונה השלישית, והפסקה על המתנדבים",
+      "location": "HTML, paragraph 2",
       "severity": "major",
-      "source_quote": "“Charity Gospel Tape Ministry”; “Charity Christian Missions”; “the Charity and Ephrata fellowships”",
-      "suggested_fix": "שמרו על Charity כשם פרטי ותעתקו אותו בעקביות: בכיתוב „שירות קלטות הבשורה של צ'ריטי”; בתיאור התמונה „לוגו הגלובוס של מיסיוני צ'ריטי הנוצריים, ועליו המילים העולם מחכה”; ובפסקה „קהילות צ'ריטי ואפרתה”.",
-      "translation_quote": "„שירות קלטות הבשורה של צדקה”; „מיסיון הנוצרים צדקה”; „קהילות צדקה ואפרתה”"
+      "source_quote": "“Have you ever experienced a multitude of fervent men worshipping God together?”",
+      "suggested_fix": "החליפו את „מתפללים לאלוהים בהתלהבות” בניסוח המשמר את פעולת הפולחן, כגון „עובדים את אלוהים בהתלהבות יחד”.",
+      "translation_quote": "„האם אי פעם חוויתם קהל רב של גברים המתפללים לאלוהים בהתלהבות יחד?”"
     }
   ],
+  "finished_at": "2026-12-09T21:23:38+00:00",
   "id": "6c86b5672c40863c86f6dc431552ab41",
   "issue_id": "c53b0f7b-c173-4882-b9b2-5e9fd1f4083d",
   "language": "heb",
@@ -168,7 +189,7 @@
     }
   },
   "protected": false,
-  "quality_score": 91,
+  "quality_score": 92,
   "rejection_reason": "Audit the full candidate against the authoritative English and substantiate each finding",
   "review_attempts": 2,
   "review_model": "gpt-6-luna",
@@ -188,7 +209,7 @@
     "total_reserved_usd": 0.086473,
     "version": 1
   },
-  "status": "in_batch",
+  "status": "not_ready",
   "translation_attempts": 2,
   "translation_key": "507762e99d0b310aac6949426ba1dfca3c37cc2282af4a2332e3fc12129be22d",
   "translation_model_actual": "gpt-6-luna"

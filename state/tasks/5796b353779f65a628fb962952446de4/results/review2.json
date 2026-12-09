@@ -1,0 +1,38 @@
+{
+  "provenance": {
+    "model": "gpt-6-luna",
+    "request_id": "425d4256-f47d-44bc-85cf-a91c0ea8f201",
+    "response_id": "chatcmpl-EtJJOgJAbX86mhGWmVkMZFrzRr7kw",
+    "usage": {
+      "completion_tokens": 750,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 625,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 3875,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 2772,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 4625
+    }
+  },
+  "received_at": "2026-12-09T21:23:36+00:00",
+  "result": {
+    "findings": [
+      {
+        "location": "Paragraph 2, quotation about Christ’s insignia",
+        "severity": "minor",
+        "source_quote": "“in His humility, meekness, and lowliness”",
+        "suggested_fix": "Replace “humildade, mansidão e simplicidade” with “humildade, mansidão e modéstia” to preserve the sense of lowliness.",
+        "translation_quote": "“em sua humildade, mansidão e simplicidade”"
+      }
+    ],
+    "findings_complete": true,
+    "passed": true,
+    "score": 98
+  }
+}

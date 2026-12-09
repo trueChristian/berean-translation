@@ -1,0 +1,45 @@
+{
+  "provenance": {
+    "model": "gpt-6-luna",
+    "request_id": "14106e92-b8bf-4ab3-b34d-a55225bba6d1",
+    "response_id": "chatcmpl-EtJINxFjHK7HM6cyip4sStKmK62HY",
+    "usage": {
+      "completion_tokens": 777,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 637,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 6724,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 5621,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 7501
+    }
+  },
+  "received_at": "2026-12-09T21:23:47+00:00",
+  "result": {
+    "findings": [
+      {
+        "location": "Set 113 title",
+        "severity": "major",
+        "source_quote": "YOUNG MEN WHO PLEASED GOD",
+        "suggested_fix": "UNGE MENN SOM BEHAGET GUD",
+        "translation_quote": "UNGE MENN SOM VILLE GLEDE GUD"
+      },
+      {
+        "location": "Set 114 title",
+        "severity": "minor",
+        "source_quote": "GOD’S PLAN OF SALVATION",
+        "suggested_fix": "GUDS FRELSESPLAN",
+        "translation_quote": "GUDS FRELSesPLAN"
+      }
+    ],
+    "findings_complete": true,
+    "passed": false,
+    "score": 93
+  }
+}

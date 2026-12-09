@@ -5,7 +5,6 @@
   "autonomous_recovery": false,
   "base_html_sha256": null,
   "base_metadata_sha256": null,
-  "batch": "4b34087a94fc420fb3186f0bbc63314f",
   "campaign": "auto-6c199f742d26f47b500f94acd7b080da12ed2c765b6e472b6bea7fe78257e063",
   "created_at": "2026-12-04T10:59:01+00:00",
   "events": [
@@ -68,25 +67,40 @@
         },
         "total_tokens": 6170
       }
-    }
-  ],
-  "failure_kind": "structured_response",
-  "findings": [
-    {
-      "location": "Paragraph 4",
-      "severity": "major",
-      "source_quote": "“the great contrast between the carnal mind and God’s mind”",
-      "suggested_fix": "“পাপপ্রবণ মন ও ঈশ্বরের মনের মধ্যে কী গভীর বৈপরীত্য”",
-      "translation_quote": "“জাগতিক মন ও ঈশ্বরের মনের মধ্যে কী গভীর বৈপরীত্য”"
     },
     {
-      "location": "Paragraph 4, quoted passage",
-      "severity": "minor",
-      "source_quote": "“Blessed bereavement which casts me for companionship upon Jesus.”",
-      "suggested_fix": "“ধন্য সেই প্রিয়জন-বিয়োগ, যা সঙ্গের জন্য আমাকে যিশুর ওপর নির্ভরশীল করে।”",
-      "translation_quote": "“ধন্য সেই শোক, যা সঙ্গের জন্য আমাকে যিশুর ওপর নির্ভরশীল করে।”"
+      "model": "gpt-6-luna",
+      "stage": "review2",
+      "usage": {
+        "completion_tokens": 1068,
+        "completion_tokens_details": {
+          "accepted_prediction_tokens": 0,
+          "audio_tokens": 0,
+          "reasoning_tokens": 925,
+          "rejected_prediction_tokens": 0
+        },
+        "prompt_tokens": 4365,
+        "prompt_tokens_details": {
+          "audio_tokens": 0,
+          "cache_write_tokens": 3262,
+          "cached_tokens": 1100
+        },
+        "total_tokens": 5433
+      }
     }
   ],
+  "failure": "Final review failed; a recovery continuation must pass admission",
+  "failure_kind": "quality_rejection",
+  "findings": [
+    {
+      "location": "HTML, paragraph 4, quotation beginning “Blessed collapse of all self-confidence”",
+      "severity": "major",
+      "source_quote": "the all-sufficient One, Who came to be my life",
+      "suggested_fix": "Replace “সেই সর্বসক্ষমজন, যিনি আমার জীবন” with “সেইজন, যিনি আমার জন্য সর্বতোভাবে যথেষ্ট এবং আমার জীবন” to convey that God is wholly sufficient, not merely capable.",
+      "translation_quote": "সেই সর্বসক্ষমজন, যিনি আমার জীবন"
+    }
+  ],
+  "finished_at": "2026-12-09T21:23:42+00:00",
   "id": "8b58e6f6c36697ea1cc4850d0077d9fb",
   "issue_id": "c438f95a-c3cd-46ee-bbd5-a2d904c41870",
   "language": "ben",
@@ -175,7 +189,7 @@
     }
   },
   "protected": false,
-  "quality_score": 92,
+  "quality_score": 94,
   "rejection_reason": "Audit the full candidate against the authoritative English and substantiate each finding",
   "review_attempts": 2,
   "review_model": "gpt-6-luna",
@@ -195,7 +209,7 @@
     "total_reserved_usd": 0.087275,
     "version": 1
   },
-  "status": "in_batch",
+  "status": "not_ready",
   "translation_attempts": 2,
   "translation_key": "1f3fe66541e73ac4ea8c732986be1ee399774a76373add6ab6661ac83d409c96",
   "translation_model_actual": "gpt-6-luna"

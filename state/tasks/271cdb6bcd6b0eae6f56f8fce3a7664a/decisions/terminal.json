@@ -1,0 +1,14 @@
+{
+  "findings": [
+    {
+      "location": "HTML, opening paragraph and subsequent references to the book title",
+      "severity": "minor",
+      "source_quote": "Royal Insignia is the fruit of twenty years…",
+      "suggested_fix": "Use the plural article consistently with the translated title, for example: «Τα Βασιλικά Εμβλήματα είναι ο καρπός…» and «των Βασιλικών Εμβλημάτων».",
+      "translation_quote": "Βασιλικά Εμβλήματα είναι ο καρπός…; Το Βασιλικά Εμβλήματα αντιπροσωπεύει…; του Βασιλικά Εμβλήματα"
+    }
+  ],
+  "outcome": "complete",
+  "reason": null,
+  "stage": "terminal"
+}

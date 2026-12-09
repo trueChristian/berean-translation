@@ -1,0 +1,21 @@
+{
+  "findings": [
+    {
+      "location": "Image alt text",
+      "severity": "minor",
+      "source_quote": "An engraving of people gathered indoors around a seated woman.",
+      "suggested_fix": "Et kobberstikk av mennesker samlet innendørs rundt en sittende kvinne.",
+      "translation_quote": "Et stikk av mennesker samlet innendørs rundt en sittende kvinne."
+    },
+    {
+      "location": "Paragraph 5",
+      "severity": "minor",
+      "source_quote": "The conditions are laid out for those who seek God for the blessing of revival",
+      "suggested_fix": "Vilkårene for dem som søker Gud om vekkelsens velsignelse, blir lagt fram",
+      "translation_quote": "Vilkårene for dem som søker Gud om velsignelsen vekkelse, blir lagt fram"
+    }
+  ],
+  "outcome": "quality_pass",
+  "reason": null,
+  "stage": "review2"
+}

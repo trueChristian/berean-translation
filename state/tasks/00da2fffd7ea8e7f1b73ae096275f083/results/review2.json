@@ -1,0 +1,38 @@
+{
+  "provenance": {
+    "model": "gpt-6-luna",
+    "request_id": "d78ee6a0-f055-457c-83c2-3d85fb7bb63e",
+    "response_id": "chatcmpl-EtJIOAkSpfaniLtIesY5OnEkotIY5",
+    "usage": {
+      "completion_tokens": 992,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 878,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 6642,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 5539,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 7634
+    }
+  },
+  "received_at": "2026-12-09T21:23:26+00:00",
+  "result": {
+    "findings": [
+      {
+        "location": "অনুচ্ছেদ: “তোমার মেয়ে আছে?”",
+        "severity": "minor",
+        "source_quote": "“who will perfect that which concerns each of His children.”",
+        "suggested_fix": "“যিনি তাঁর প্রতিটি সন্তানের জন্য যা প্রয়োজন, তা সম্পন্ন করবেন।”",
+        "translation_quote": "“তিনি তাঁর প্রতিটি সন্তানের বিষয় সম্পূর্ণ করবেন।”"
+      }
+    ],
+    "findings_complete": true,
+    "passed": true,
+    "score": 98
+  }
+}

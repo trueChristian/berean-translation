@@ -5,7 +5,6 @@
   "autonomous_recovery": false,
   "base_html_sha256": null,
   "base_metadata_sha256": null,
-  "batch": "4b34087a94fc420fb3186f0bbc63314f",
   "campaign": "auto-6c199f742d26f47b500f94acd7b080da12ed2c765b6e472b6bea7fe78257e063",
   "created_at": "2026-12-04T10:59:00+00:00",
   "events": [
@@ -68,18 +67,39 @@
         },
         "total_tokens": 8317
       }
+    },
+    {
+      "model": "gpt-6-luna",
+      "stage": "review2",
+      "usage": {
+        "completion_tokens": 692,
+        "completion_tokens_details": {
+          "accepted_prediction_tokens": 0,
+          "audio_tokens": 0,
+          "reasoning_tokens": 578,
+          "rejected_prediction_tokens": 0
+        },
+        "prompt_tokens": 5822,
+        "prompt_tokens_details": {
+          "audio_tokens": 0,
+          "cache_write_tokens": 4719,
+          "cached_tokens": 1100
+        },
+        "total_tokens": 6514
+      }
     }
   ],
   "failure_kind": "structured_response",
   "findings": [
     {
-      "location": "첫 번째 시 인용문, 세 번째 행",
-      "severity": "major",
-      "source_quote": "Along the line on which a thousand faithful prayers ascend,",
-      "suggested_fix": "신실한 기도 천 번이 하늘로 오르는 그 길을 따라,",
-      "translation_quote": "신실한 기도 천만 번이 하늘로 오르는 그 길을 따라,"
+      "location": "첫 번째 인용 시의 두 번째 행",
+      "severity": "minor",
+      "source_quote": "The arm that holds the shield and hand that takes the crown;",
+      "suggested_fix": "방패를 붙드는 팔과 면류관을 받는 손이라네;",
+      "translation_quote": "방패를 붙들고 면류관을 받는 손이라네;"
     }
   ],
+  "finished_at": "2026-12-09T21:23:30+00:00",
   "id": "1de1c19676771289499f80c1a8b79d4b",
   "issue_id": "c2a74b77-fa78-5891-9aa5-a22f70c4515d",
   "language": "kor",
@@ -168,7 +188,7 @@
     }
   },
   "protected": false,
-  "quality_score": 94,
+  "quality_score": 99,
   "rejection_reason": "Audit the full candidate against the authoritative English and substantiate each finding",
   "review_attempts": 2,
   "review_model": "gpt-6-luna",
@@ -188,7 +208,7 @@
     "total_reserved_usd": 0.088159,
     "version": 1
   },
-  "status": "in_batch",
+  "status": "complete",
   "translation_attempts": 2,
   "translation_key": "6834ea2c38cfd67cd636f85527a49fc11987abe86837dd045ce903ccf27b107f",
   "translation_model_actual": "gpt-6-luna"

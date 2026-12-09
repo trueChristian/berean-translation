@@ -1,0 +1,32 @@
+{
+  "received_at": "2026-12-09T21:23:31+00:00",
+  "response": {
+    "content": "{\"findings\":[{\"location\":\"Paragraph beginning “Some of the recent decisions…”\",\"severity\":\"major\",\"source_quote\":\"“Daniel going from riding a motorcycle to using his bicycle for transportation as much as he can in all of his village ministry.”\",\"suggested_fix\":\"„Eine der Entscheidungen, die wir nach Gebet getroffen haben, war, dass Daniel für seine gesamte Arbeit in den Dörfern so oft wie möglich statt des Motorrads sein Fahrrad benutzt.“\",\"translation_quote\":\"„… dass Daniel nicht mehr Motorrad fährt, sondern für seine Fahrten zu möglichst vielen seiner Einsätze in den Dörfern das Fahrrad benutzt.“\"}],\"findings_complete\":true,\"passed\":false,\"score\":93}",
+    "content_bytes": 688,
+    "content_evidence_truncated": false,
+    "content_sha256": "8b17e5c7a668534d3fd892106ca0b31cc6bcce5776ad69e12b97b84ffebe33c1",
+    "finish_reason": "stop",
+    "model": "gpt-6-luna",
+    "outcome": "structured_response",
+    "provider_failure": null,
+    "usage": {
+      "completion_tokens": 589,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 435,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 4724,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 3621,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 5313
+    }
+  },
+  "review_attempts": 2,
+  "stage": "review2",
+  "translation_attempts": 2
+}

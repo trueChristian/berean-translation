@@ -5,7 +5,6 @@
   "autonomous_recovery": false,
   "base_html_sha256": null,
   "base_metadata_sha256": null,
-  "batch": "4b34087a94fc420fb3186f0bbc63314f",
   "campaign": "auto-6c199f742d26f47b500f94acd7b080da12ed2c765b6e472b6bea7fe78257e063",
   "created_at": "2026-12-04T10:59:00+00:00",
   "events": [
@@ -68,32 +67,40 @@
         },
         "total_tokens": 4005
       }
+    },
+    {
+      "model": "gpt-6-luna",
+      "stage": "review2",
+      "usage": {
+        "completion_tokens": 598,
+        "completion_tokens_details": {
+          "accepted_prediction_tokens": 0,
+          "audio_tokens": 0,
+          "reasoning_tokens": 494,
+          "rejected_prediction_tokens": 0
+        },
+        "prompt_tokens": 3083,
+        "prompt_tokens_details": {
+          "audio_tokens": 0,
+          "cache_write_tokens": 1980,
+          "cached_tokens": 1100
+        },
+        "total_tokens": 3681
+      }
     }
   ],
-  "failure_kind": "structured_response",
+  "failure": "Final review failed; a recovery continuation must pass admission",
+  "failure_kind": "quality_rejection",
   "findings": [
     {
-      "location": "Poema, strofa 1",
-      "severity": "minor",
-      "source_quote": "“Teeming masses abroad”",
-      "suggested_fix": "“Le folle brulicanti all’estero”",
-      "translation_quote": "“Le folle brulicanti lontano”"
-    },
-    {
-      "location": "Poema, strofa 3",
+      "location": "Poem, first stanza, line 1",
       "severity": "major",
-      "source_quote": "“The loser, the user”",
-      "suggested_fix": "“Il fallito, il tossicodipendente”",
-      "translation_quote": "“Il fallito, il consumatore”"
-    },
-    {
-      "location": "Poema, strofa 5",
-      "severity": "major",
-      "source_quote": "“The soldier, the veteran, the suicidal, depressed”",
-      "suggested_fix": "“Il soldato, il veterano, chi ha tendenze suicide, il depresso”",
-      "translation_quote": "“Il soldato, il veterano, il suicida, il depresso”"
+      "source_quote": "The lonely, forgotten, the wealthy, the poor;",
+      "suggested_fix": "Il solitario, il dimenticato, il ricco, il povero;",
+      "translation_quote": "Il solo, il dimenticato, il ricco, il povero;"
     }
   ],
+  "finished_at": "2026-12-09T21:23:36+00:00",
   "id": "4c37b2c3bb3c5858e8020f0e152d8e2d",
   "issue_id": "c2a74b77-fa78-5891-9aa5-a22f70c4515d",
   "language": "ita",
@@ -182,7 +189,7 @@
     }
   },
   "protected": false,
-  "quality_score": 91,
+  "quality_score": 94,
   "rejection_reason": "Audit the full candidate against the authoritative English and substantiate each finding",
   "review_attempts": 2,
   "review_model": "gpt-6-luna",
@@ -202,7 +209,7 @@
     "total_reserved_usd": 0.086555,
     "version": 1
   },
-  "status": "in_batch",
+  "status": "not_ready",
   "translation_attempts": 2,
   "translation_key": "7f266e5601f5fbf38bad3ce6b4e5863051c72e42822c7a369e05dee57ede5a04",
   "translation_model_actual": "gpt-6-luna"

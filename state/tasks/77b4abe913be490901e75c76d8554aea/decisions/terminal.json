@@ -1,0 +1,21 @@
+{
+  "findings": [
+    {
+      "location": "Paragraph 4",
+      "severity": "minor",
+      "source_quote": "the carnal mind and God’s mind",
+      "suggested_fix": "«देहपरायण मन और परमेश्वर के मन»",
+      "translation_quote": "शारीरिक मन और परमेश्वर के मन"
+    },
+    {
+      "location": "Paragraph 7",
+      "severity": "minor",
+      "source_quote": "with their utter lack of self-consciousness",
+      "suggested_fix": "«जिनमें आत्म-सचेतनता का सर्वथा अभाव होता है»",
+      "translation_quote": "जिनमें आत्म-चेतना बिल्कुल नहीं होती"
+    }
+  ],
+  "outcome": "complete",
+  "reason": null,
+  "stage": "terminal"
+}

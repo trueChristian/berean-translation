@@ -1,0 +1,52 @@
+{
+  "provenance": {
+    "model": "gpt-6-luna",
+    "request_id": "44e667a7-5aaa-4b1c-a8a5-86eeb0b2dc7d",
+    "response_id": "chatcmpl-EtJHVtPt4sKtwycthg6RNbVHAyGGI",
+    "usage": {
+      "completion_tokens": 414,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 0,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 6531,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 5428,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 6945
+    }
+  },
+  "received_at": "2026-12-09T21:23:30+00:00",
+  "result": {
+    "findings": [
+      {
+        "location": "Paragraf pembuka",
+        "severity": "major",
+        "source_quote": "There seems to be within man an inherent knowledge that something is missing in his heart. That there is a sovereign God somewhere that expects something from us.",
+        "suggested_fix": "Tulis: “Tampaknya ada pengetahuan bawaan dalam diri manusia bahwa ada sesuatu yang hilang dalam hatinya—bahwa di suatu tempat ada Allah yang berdaulat, yang mengharapkan sesuatu dari kita.”",
+        "translation_quote": "Tampaknya ada pengetahuan bawaan dalam diri manusia bahwa ada sesuatu yang hilang dalam hatinya. Bahwa di suatu tempat ada Allah yang berdaulat, yang mengharapkan sesuatu dari kita."
+      },
+      {
+        "location": "Bagian “DARI APA KITA DISELAMATKAN?”, paragraf tentang dosa dan neraka",
+        "severity": "major",
+        "source_quote": "And sin, when it is finished, brings forth death.",
+        "suggested_fix": "Ganti “apabila sudah matang” dengan “apabila sudah selesai” atau “apabila sudah mencapai puncaknya”, agar tidak mengubah gambaran dosa yang telah selesai bekerja menjadi dosa yang matang.",
+        "translation_quote": "Dan dosa, apabila sudah matang, melahirkan maut."
+      },
+      {
+        "location": "Bagian “BAGAIMANA KITA DAPAT DISELAMATKAN?”, paragraf tentang penebusan",
+        "severity": "major",
+        "source_quote": "God poured out His fury over our sins on His own Son and allowed men to put Him to death.",
+        "suggested_fix": "Ganti “membiarkan manusia membunuh-Nya” dengan “membiarkan manusia menghukum mati-Nya” atau padanan yang menyatakan bahwa manusia mengeksekusi-Nya, bukan sekadar membunuh-Nya.",
+        "translation_quote": "Allah mencurahkan murka-Nya atas dosa-dosa kita kepada Anak-Nya sendiri dan membiarkan manusia membunuh-Nya."
+      }
+    ],
+    "findings_complete": true,
+    "passed": false,
+    "score": 92
+  }
+}

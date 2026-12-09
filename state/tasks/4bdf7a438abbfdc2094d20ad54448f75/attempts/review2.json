@@ -1,0 +1,32 @@
+{
+  "received_at": "2026-12-09T21:23:35+00:00",
+  "response": {
+    "content": "{\"findings\":[{\"location\":\"title\",\"severity\":\"minor\",\"source_quote\":\"Sharpened Words for Little Ones\",\"suggested_fix\":\"छोटे बच्चों के लिए पैने शब्द\",\"translation_quote\":\"छोटे बच्चों के लिए निखरे हुए शब्द\"}],\"findings_complete\":true,\"passed\":true,\"score\":98}",
+    "content_bytes": 356,
+    "content_evidence_truncated": false,
+    "content_sha256": "d406eed3c0f449beb5b459f71e09752f7d7ebeebf7b71ea7fa8dad926fcfbb2f",
+    "finish_reason": "stop",
+    "model": "gpt-6-luna",
+    "outcome": "structured_response",
+    "provider_failure": null,
+    "usage": {
+      "completion_tokens": 860,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 773,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 5318,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 4215,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 6178
+    }
+  },
+  "review_attempts": 2,
+  "stage": "review2",
+  "translation_attempts": 2
+}

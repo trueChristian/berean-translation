@@ -1,0 +1,32 @@
+{
+  "received_at": "2026-12-09T21:23:30+00:00",
+  "response": {
+    "content": "{\"findings\":[{\"location\":\"첫 번째 인용 시의 두 번째 행\",\"severity\":\"minor\",\"source_quote\":\"The arm that holds the shield and hand that takes the crown;\",\"suggested_fix\":\"방패를 붙드는 팔과 면류관을 받는 손이라네;\",\"translation_quote\":\"방패를 붙들고 면류관을 받는 손이라네;\"}],\"findings_complete\":true,\"passed\":true,\"score\":99}",
+    "content_bytes": 371,
+    "content_evidence_truncated": false,
+    "content_sha256": "793e0b5d9ed2a70a660a6074e3a86b03cb3e16580d9959f9bac833931ed8f0be",
+    "finish_reason": "stop",
+    "model": "gpt-6-luna",
+    "outcome": "structured_response",
+    "provider_failure": null,
+    "usage": {
+      "completion_tokens": 692,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 578,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 5822,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 4719,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 6514
+    }
+  },
+  "review_attempts": 2,
+  "stage": "review2",
+  "translation_attempts": 2
+}

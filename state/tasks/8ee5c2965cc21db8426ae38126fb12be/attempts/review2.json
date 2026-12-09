@@ -1,0 +1,32 @@
+{
+  "received_at": "2026-12-09T21:23:43+00:00",
+  "response": {
+    "content": "{\"findings\":[{\"location\":\"Poem, stanza 2, line 2\",\"severity\":\"minor\",\"source_quote\":\"The young man or young woman showing off a tattoo;\",\"suggested_fix\":\"Den unge mannen eller den unga kvinnan som visar upp en tatuering;\",\"translation_quote\":\"Den unge mannen eller kvinnan som visar upp en tatuering;\"},{\"location\":\"Poem, stanza 7, line 2\",\"severity\":\"minor\",\"source_quote\":\"We can smile, hug, or visit, or hold hands in prayer.\",\"suggested_fix\":\"Vi kan le, krama någon eller hälsa på, eller hålla händerna i bön.\",\"translation_quote\":\"Vi kan le, kramas eller hälsa på, eller hålla händerna i bön.\"}],\"findings_complete\":true,\"passed\":true,\"score\":98}",
+    "content_bytes": 662,
+    "content_evidence_truncated": false,
+    "content_sha256": "f95e20ca69f03184a0e01ccfdb1d89224eb60ac18c59727fdb44c99c01e400d6",
+    "finish_reason": "stop",
+    "model": "gpt-6-luna",
+    "outcome": "structured_response",
+    "provider_failure": null,
+    "usage": {
+      "completion_tokens": 656,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 471,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 3058,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 1955,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 3714
+    }
+  },
+  "review_attempts": 2,
+  "stage": "review2",
+  "translation_attempts": 2
+}

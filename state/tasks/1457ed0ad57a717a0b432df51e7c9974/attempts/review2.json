@@ -1,0 +1,32 @@
+{
+  "received_at": "2026-12-09T21:23:28+00:00",
+  "response": {
+    "content": "{\"findings\":[{\"location\":\"Citazione biblica iniziale\",\"severity\":\"major\",\"source_quote\":\"“And the Lord spake unto Moses face to face, as a man speaketh unto his friend. And he turned again into the camp”\",\"suggested_fix\":\"«Il Signore parlava con Mosè faccia a faccia, come un uomo parla con il suo amico. Poi [Mosè] tornava all’accampamento…»\",\"translation_quote\":\"«E il Signore parlava con Mosè faccia a faccia, come un uomo parla con il suo amico. Poi egli tornava all’accampamento»\"}],\"findings_complete\":true,\"passed\":false,\"score\":92}",
+    "content_bytes": 556,
+    "content_evidence_truncated": false,
+    "content_sha256": "939772b7222d90384963905b31278f2fc16796083d2fefcaa6dbe17532205598",
+    "finish_reason": "stop",
+    "model": "gpt-6-luna",
+    "outcome": "structured_response",
+    "provider_failure": null,
+    "usage": {
+      "completion_tokens": 156,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 0,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 10616,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 9513,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 10772
+    }
+  },
+  "review_attempts": 2,
+  "stage": "review2",
+  "translation_attempts": 2
+}

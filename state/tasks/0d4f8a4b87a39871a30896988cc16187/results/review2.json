@@ -1,0 +1,45 @@
+{
+  "provenance": {
+    "model": "gpt-6-luna",
+    "request_id": "5d651b8d-4651-4808-9c6e-a0cd4e443164",
+    "response_id": "chatcmpl-EtJKEfVdHAU7zpStpQ7sYGyvMdKUb",
+    "usage": {
+      "completion_tokens": 666,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 447,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 2776,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 1673,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 3442
+    }
+  },
+  "received_at": "2026-12-09T21:23:27+00:00",
+  "result": {
+    "findings": [
+      {
+        "location": "Основной текст, абзац 2",
+        "severity": "minor",
+        "source_quote": "“Have you ever experienced a multitude of fervent men worshipping God together?”",
+        "suggested_fix": "«Доводилось ли вам видеть, как множество ревностных мужчин вместе поклоняются Богу?»",
+        "translation_quote": "«Доводилось ли вам видеть, как множество горячо верующих мужчин вместе поклоняются Богу?»"
+      },
+      {
+        "location": "Основной текст, абзац 2",
+        "severity": "minor",
+        "source_quote": "“There were times when we just stood in the presence of God with no one wanting to move.”",
+        "suggested_fix": "«Бывали моменты, когда мы просто стояли в присутствии Бога, и никто не хотел пошевелиться.»",
+        "translation_quote": "«Бывали моменты, когда мы просто стояли в присутствии Бога, и никто не хотел уходить.»"
+      }
+    ],
+    "findings_complete": true,
+    "passed": true,
+    "score": 97
+  }
+}

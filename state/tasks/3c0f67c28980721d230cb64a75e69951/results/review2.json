@@ -1,0 +1,52 @@
+{
+  "provenance": {
+    "model": "gpt-6-luna",
+    "request_id": "aa1d76c8-79e6-460c-8605-9f364f59c1a3",
+    "response_id": "chatcmpl-EtJHgGQlYAD0OWWvAOLHct1uGglK7",
+    "usage": {
+      "completion_tokens": 1311,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 942,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 10080,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 8977,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 11391
+    }
+  },
+  "received_at": "2026-12-09T21:23:33+00:00",
+  "result": {
+    "findings": [
+      {
+        "location": "Párrafo que comienza «Espero que puedas ver este hermoso paralelismo»",
+        "severity": "minor",
+        "source_quote": "“Son, press in to me a little while longer.”",
+        "suggested_fix": "«Hijo, acércate a mí y permanece un poco más».",
+        "translation_quote": "«Hijo, acércate más a mí un poco más.»"
+      },
+      {
+        "location": "Párrafo que comienza «¡Alabado sea Dios si te permite ver…»",
+        "severity": "minor",
+        "source_quote": "“Young person, I want this to be a lesson for you”",
+        "suggested_fix": "«Jóvenes, ¿les está llamando Dios a permanecer ocultos en el tabernáculo un poco más?»",
+        "translation_quote": "«Joven, quiero que esto sea una lección para ti» … «jóvenes, ¿te está llamando Dios a permanecer oculto en el tabernáculo un poco más?»"
+      },
+      {
+        "location": "Párrafo que comienza «A todos ustedes “Josués,”»",
+        "severity": "minor",
+        "source_quote": "“To all of you ‘Joshua’s,’ … If you don’t feel like you have a place to serve…”",
+        "suggested_fix": "«A todos ustedes “Josués”, ¿puedo rogarles: “Por favor, no se aparten del tabernáculo”? Si no sienten que tienen un lugar donde servir…»",
+        "translation_quote": "«A todos ustedes “Josués”, ¿puedo rogarles: “Por favor, no se aparten del tabernáculo”? Si no sientes que tienes un lugar donde servir…»"
+      }
+    ],
+    "findings_complete": true,
+    "passed": true,
+    "score": 97
+  }
+}

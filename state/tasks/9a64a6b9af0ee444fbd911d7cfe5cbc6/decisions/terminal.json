@@ -1,0 +1,14 @@
+{
+  "findings": [
+    {
+      "location": "Artikelns stycke som börjar ”Läs bibelberättelser”",
+      "severity": "major",
+      "source_quote": "“help them to memorize Scripture”",
+      "suggested_fix": "Ändra ”memorera Bibeln” till ”lära sig bibelord utantill” så att uppmaningen gäller Skriften, inte att memorera hela Bibeln.",
+      "translation_quote": "“hjälp dem att memorera Bibeln”"
+    }
+  ],
+  "outcome": "not_ready",
+  "reason": "Final review failed; a recovery continuation must pass admission",
+  "stage": "terminal"
+}

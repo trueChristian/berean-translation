@@ -5,7 +5,6 @@
   "autonomous_recovery": false,
   "base_html_sha256": null,
   "base_metadata_sha256": null,
-  "batch": "4b34087a94fc420fb3186f0bbc63314f",
   "campaign": "auto-6c199f742d26f47b500f94acd7b080da12ed2c765b6e472b6bea7fe78257e063",
   "created_at": "2026-12-04T10:59:02+00:00",
   "events": [
@@ -68,25 +67,46 @@
         },
         "total_tokens": 3752
       }
+    },
+    {
+      "model": "gpt-6-luna",
+      "stage": "review2",
+      "usage": {
+        "completion_tokens": 666,
+        "completion_tokens_details": {
+          "accepted_prediction_tokens": 0,
+          "audio_tokens": 0,
+          "reasoning_tokens": 447,
+          "rejected_prediction_tokens": 0
+        },
+        "prompt_tokens": 2776,
+        "prompt_tokens_details": {
+          "audio_tokens": 0,
+          "cache_write_tokens": 1673,
+          "cached_tokens": 1100
+        },
+        "total_tokens": 3442
+      }
     }
   ],
   "failure_kind": "structured_response",
   "findings": [
     {
-      "location": "figcaption under the second image",
-      "severity": "major",
-      "source_quote": "Charity Gospel Tape Ministry",
-      "suggested_fix": "Служение кассетного евангельского служения в Чарити",
-      "translation_quote": "Благотворительное служение евангельских кассет"
+      "location": "Основной текст, абзац 2",
+      "severity": "minor",
+      "source_quote": "“Have you ever experienced a multitude of fervent men worshipping God together?”",
+      "suggested_fix": "«Доводилось ли вам видеть, как множество ревностных мужчин вместе поклоняются Богу?»",
+      "translation_quote": "«Доводилось ли вам видеть, как множество горячо верующих мужчин вместе поклоняются Богу?»"
     },
     {
-      "location": "Paragraph beginning “Please remember us all”",
-      "severity": "major",
-      "source_quote": "“A great door and effectual is opened unto us, and there are many adversaries.”",
-      "suggested_fix": "«Для нас открылась великая и действенная дверь, и противников много»",
-      "translation_quote": "«для нас открылась великая и широкая дверь, но противников много»"
+      "location": "Основной текст, абзац 2",
+      "severity": "minor",
+      "source_quote": "“There were times when we just stood in the presence of God with no one wanting to move.”",
+      "suggested_fix": "«Бывали моменты, когда мы просто стояли в присутствии Бога, и никто не хотел пошевелиться.»",
+      "translation_quote": "«Бывали моменты, когда мы просто стояли в присутствии Бога, и никто не хотел уходить.»"
     }
   ],
+  "finished_at": "2026-12-09T21:23:27+00:00",
   "id": "0d4f8a4b87a39871a30896988cc16187",
   "issue_id": "c53b0f7b-c173-4882-b9b2-5e9fd1f4083d",
   "language": "rus",
@@ -175,7 +195,7 @@
     }
   },
   "protected": false,
-  "quality_score": 91,
+  "quality_score": 97,
   "rejection_reason": "Audit the full candidate against the authoritative English and substantiate each finding",
   "review_attempts": 2,
   "review_model": "gpt-6-luna",
@@ -195,7 +215,7 @@
     "total_reserved_usd": 0.086464,
     "version": 1
   },
-  "status": "in_batch",
+  "status": "complete",
   "translation_attempts": 2,
   "translation_key": "507762e99d0b310aac6949426ba1dfca3c37cc2282af4a2332e3fc12129be22d",
   "translation_model_actual": "gpt-6-luna"

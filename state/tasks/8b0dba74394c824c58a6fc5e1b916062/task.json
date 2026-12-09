@@ -5,7 +5,6 @@
   "autonomous_recovery": false,
   "base_html_sha256": null,
   "base_metadata_sha256": null,
-  "batch": "4b34087a94fc420fb3186f0bbc63314f",
   "campaign": "auto-6c199f742d26f47b500f94acd7b080da12ed2c765b6e472b6bea7fe78257e063",
   "created_at": "2026-12-04T10:59:01+00:00",
   "events": [
@@ -68,32 +67,40 @@
         },
         "total_tokens": 7598
       }
+    },
+    {
+      "model": "gpt-6-luna",
+      "stage": "review2",
+      "usage": {
+        "completion_tokens": 693,
+        "completion_tokens_details": {
+          "accepted_prediction_tokens": 0,
+          "audio_tokens": 0,
+          "reasoning_tokens": 512,
+          "rejected_prediction_tokens": 0
+        },
+        "prompt_tokens": 5177,
+        "prompt_tokens_details": {
+          "audio_tokens": 0,
+          "cache_write_tokens": 4074,
+          "cached_tokens": 1100
+        },
+        "total_tokens": 5870
+      }
     }
   ],
-  "failure_kind": "structured_response",
+  "failure": "Final review failed; a recovery continuation must pass admission",
+  "failure_kind": "quality_rejection",
   "findings": [
     {
-      "location": "Article, paragraph 5",
+      "location": "Paragraph beginning “ওহ, আমার প্রিয় বোনেরা…”",
       "severity": "major",
-      "source_quote": "Our relationship with our husband is one and the same with God.",
-      "suggested_fix": "স্বামীর সঙ্গে আমাদের সম্পর্ক ঈশ্বরের সঙ্গে আমাদের সম্পর্কের এক ও অভিন্ন।",
-      "translation_quote": "স্বামীর সঙ্গে আমাদের সম্পর্ক ঈশ্বরের সঙ্গে আমাদের সম্পর্কেরই সমতুল্য।"
-    },
-    {
-      "location": "Article, paragraph 8",
-      "severity": "major",
-      "source_quote": "One of the decisions we prayerfully made was Daniel going from riding a motorcycle to using his bicycle for transportation as much as he can in all of his village ministry.",
-      "suggested_fix": "প্রার্থনা করে নেওয়া সিদ্ধান্তগুলোর একটি ছিল, গ্রামের পরিচর্যার কাজে যাতায়াতের জন্য ড্যানিয়েল মোটরসাইকেলের বদলে যতটা সম্ভব সাইকেল ব্যবহার করবে।",
-      "translation_quote": "প্রার্থনা করে নেওয়া সিদ্ধান্তগুলোর একটি ছিল, ড্যানিয়েল যেন মোটরসাইকেলে যাতায়াত না করে, গ্রামের পরিচর্যার কাজে যতটা সম্ভব সাইকেল ব্যবহার করে।"
-    },
-    {
-      "location": "Title and final paragraph",
-      "severity": "minor",
-      "source_quote": "My Lord, and My lord; Deeply in love with my Lord and my lord,",
-      "suggested_fix": "দুটি সম্বোধনের পার্থক্য বাংলায় স্পষ্ট করতে, যেমন: শিরোনাম—“আমার প্রভু, আর আমার পার্থিব প্রভু”; সমাপ্তি—“আমার প্রভু ও আমার পার্থিব প্রভুর প্রতি গভীর প্রেমে,”",
-      "translation_quote": "আমার প্রভু, এবং আমার প্রভু; আমার প্রভু ও আমার প্রভুর প্রতি গভীর প্রেমে,"
+      "source_quote": "Our times spent together are a concentrated sweetness that more than makes up for the time we are away from each other.",
+      "suggested_fix": "Replace “যা পরস্পর থেকে দূরে থাকার সময়ের অভাবও পুষিয়ে দেয়” with “যা পরস্পর থেকে দূরে কাটানো সময়ের অভাবও পুষিয়ে দেয়” to convey that their time together compensates for the time they are apart.",
+      "translation_quote": "একসঙ্গে কাটানো সময়গুলো ঘন স্নিগ্ধতায় ভরা, যা পরস্পর থেকে দূরে থাকার সময়ের অভাবও পুষিয়ে দেয়।"
     }
   ],
+  "finished_at": "2026-12-09T21:23:42+00:00",
   "id": "8b0dba74394c824c58a6fc5e1b916062",
   "issue_id": "c438f95a-c3cd-46ee-bbd5-a2d904c41870",
   "language": "ben",
@@ -182,7 +189,7 @@
     }
   },
   "protected": false,
-  "quality_score": 91,
+  "quality_score": 93,
   "rejection_reason": "Audit the full candidate against the authoritative English and substantiate each finding",
   "review_attempts": 2,
   "review_model": "gpt-6-luna",
@@ -202,7 +209,7 @@
     "total_reserved_usd": 0.087819,
     "version": 1
   },
-  "status": "in_batch",
+  "status": "not_ready",
   "translation_attempts": 2,
   "translation_key": "cd5ac08fcaba1533b5492691ba67b2f4438b519452511bee3bca2b2518f2d40a",
   "translation_model_actual": "gpt-6-luna"

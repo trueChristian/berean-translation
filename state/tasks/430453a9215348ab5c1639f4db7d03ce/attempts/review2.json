@@ -1,0 +1,32 @@
+{
+  "received_at": "2026-12-09T21:23:34+00:00",
+  "response": {
+    "content": "{\"findings\":[{\"location\":\"Second image caption\",\"severity\":\"minor\",\"source_quote\":\"Charity<br>Gospel<br>Tape Ministry\",\"suggested_fix\":\"چیریٹی<br>انجیل<br>ٹیپ کی خدمت\",\"translation_quote\":\"خیراتی<br>انجیل<br>ٹیپ کی خدمت\"}],\"findings_complete\":true,\"passed\":true,\"score\":98}",
+    "content_bytes": 313,
+    "content_evidence_truncated": false,
+    "content_sha256": "cacb0bf4089d191adeb5e3b5a830261ecd0ab6458d1015cafa8bbe5282f3bf9d",
+    "finish_reason": "stop",
+    "model": "gpt-6-luna",
+    "outcome": "structured_response",
+    "provider_failure": null,
+    "usage": {
+      "completion_tokens": 441,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 347,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 2862,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 1759,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 3303
+    }
+  },
+  "review_attempts": 2,
+  "stage": "review2",
+  "translation_attempts": 2
+}
