@@ -5,7 +5,6 @@
   "autonomous_recovery": true,
   "base_html_sha256": null,
   "base_metadata_sha256": null,
-  "batch": "9da5f396e136462c9c42d8d37671bd6d",
   "campaign": "auto-6cc10056c18ff4b34a075a12775595e087dce7370e38da6c200803f25f9f2a6d",
   "created_at": "2026-12-07T08:32:01+00:00",
   "events": [
@@ -48,53 +47,31 @@
         },
         "total_tokens": 12471
       }
+    },
+    {
+      "model": "gpt-6.1-sol",
+      "stage": "review2",
+      "usage": {
+        "completion_tokens": 63,
+        "completion_tokens_details": {
+          "accepted_prediction_tokens": 0,
+          "audio_tokens": 0,
+          "reasoning_tokens": 31,
+          "rejected_prediction_tokens": 0
+        },
+        "prompt_tokens": 8009,
+        "prompt_tokens_details": {
+          "audio_tokens": 0,
+          "cache_write_tokens": 6906,
+          "cached_tokens": 1100
+        },
+        "total_tokens": 8072
+      }
     }
   ],
   "failure_kind": "structured_response",
-  "findings": [
-    {
-      "location": "html, абзац «А как насчёт всех этих…», цитата из Псалма",
-      "severity": "major",
-      "source_quote": "when countries and individuals …trust in chariots, and some in horses",
-      "suggested_fix": "Заменить «когда страны и люди <em>…на колесницы, иные на коней» на «когда страны и люди <em>…уповают на колесницы, а иные на коней».",
-      "translation_quote": "когда страны и люди <em>…на колесницы, иные на коней"
-    },
-    {
-      "location": "html, четыре ссылки на Псалмы в абзаце «А как насчёт всех этих…»",
-      "severity": "major",
-      "source_quote": "Psalm 20:7a; Psalm 20:8a; Psalm 20:7b; Psalm 20:8b",
-      "suggested_fix": "Сохранить номера главы и стихов, напечатанные в источнике: соответственно «Псалом 20:7а», «Псалом 20:8а», «Псалом 20:7б», «Псалом 20:8б».",
-      "translation_quote": "Псалом 19:8а; Псалом 19:9а; Псалом 19:8б; Псалом 19:9б"
-    },
-    {
-      "location": "html, абзац «На мой взгляд…», цитата из Откровения 9:4-6",
-      "severity": "major",
-      "source_quote": "should be tormented five months … and shall desire to die, and death shall flee from them",
-      "suggested_fix": "Заменить соответствующий фрагмент на «будут мучиться пять месяцев … и пожелают умереть, но смерть убежит от них», не добавляя опущенные в английской статье слова библейского текста.",
-      "translation_quote": "должны были мучиться пять месяцев … и будут искать смерти, но не найдут её; пожелают умереть, но смерть убежит от них"
-    },
-    {
-      "location": "html, заключительная цитата из Иуды 1:24-25",
-      "severity": "major",
-      "source_quote": "To the only wise God our Saviour, be glory and majesty, dominion and power, both now and ever.",
-      "suggested_fix": "Заменить соответствующую часть цитаты на «Единому Премудрому Богу, Спасителю нашему, слава и величие, сила и власть, ныне и во веки». В источнике нет слов «через Иисуса Христа Господа нашего» и «прежде всех веков».",
-      "translation_quote": "Единому Премудрому Богу, Спасителю нашему через Иисуса Христа Господа нашего, слава и величие, сила и власть прежде всех веков, ныне и во все веки."
-    },
-    {
-      "location": "html, второй абзац, последнее предложение",
-      "severity": "minor",
-      "source_quote": "in the same way as each new sighting of a rainbow",
-      "suggested_fix": "Заменить «как и каждый новый увиденный нами радугой» на «как и всякий раз, когда мы видим радугу».",
-      "translation_quote": "как и каждый новый увиденный нами радугой"
-    },
-    {
-      "location": "html, абзац «Бог устроил нас так…»",
-      "severity": "minor",
-      "source_quote": "when “the shoe is on the other foot”, so to speak",
-      "suggested_fix": "Заменить буквальную кальку «когда, как говорится, „ботинок окажется на другой ноге“» на «когда мы сами окажемся на их месте».",
-      "translation_quote": "когда, как говорится, «ботинок окажется на другой ноге»"
-    }
-  ],
+  "findings": [],
+  "finished_at": "2026-12-09T23:53:49+00:00",
   "id": "ca9416d894c7855a917bdd84f029d779",
   "issue_id": "04047b99-190c-5c0c-a347-0d069cfee669",
   "language": "rus",
@@ -183,7 +160,7 @@
     }
   },
   "protected": false,
-  "quality_score": 91,
+  "quality_score": 98,
   "rejection_reason": "Audit the full candidate against the authoritative English and substantiate each finding",
   "review_attempts": 2,
   "review_model": "gpt-6.1-sol",
@@ -202,7 +179,7 @@
     "total_reserved_usd": 0.772907,
     "version": 1
   },
-  "status": "in_batch",
+  "status": "complete",
   "translation_attempts": 1,
   "translation_key": "e0622a8bb1c0f31a62af348bbcdf1a1da1d53e0d8f3f815cb4fd5567f07e197c",
   "translation_model_actual": "gpt-6.1-sol"
