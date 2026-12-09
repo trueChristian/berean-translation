@@ -2,7 +2,7 @@
 
 Generated from the pinned source catalogue and durable work records. No API call is made by this report.
 
-Generated: 2026-12-09T13:13:12+00:00.
+Generated: 2026-12-09T13:22:00+00:00.
 Published means an accepted translation is exportable here; live deployment is verified separately.
 Target categories are disjoint. Accepted publications remain published during replacement work. Source-stale versions and replacement outcomes are reported separately.
 Ready means source-compatible and exportable here; live deployment is verified separately.
@@ -10,7 +10,7 @@ Finished means processing has stopped, not that every requested translation pass
 
 Observed English revision: `ccefc5a5c3d79409cc78319f94b5490718d30670`
 
-Total target: 23360 article/language pairs. published: 7745 | unstarted: 0 | queued: 15612 | active: 2 | held without publication: 1.
+Total target: 23360 article/language pairs. published: 7745 | unstarted: 0 | queued: 15613 | active: 2 | held without publication: 0.
 
 Last collection: 2026-12-09T13:12:55+00:00; newly published: 0; stop reason: wait_budget_exhausted; submitted batches remaining: 0.
 
@@ -93,7 +93,7 @@ New API batch submissions are spaced by 180 seconds. The next interval opens at 
 | `heartbeat-remnant-2025-spring` | 11 | 207 / 220 | 0 | 13 | 0 | 0 | 0 | 0 |
 | `heartbeat-remnant-2004-11` | 9 | 0 / 180 | 0 | 180 | 0 | 0 | 0 | 0 |
 | `heartbeat-remnant-2004-09` | 10 | 0 / 200 | 0 | 200 | 0 | 0 | 0 | 0 |
-| `heartbeat-remnant-2004-07` | 12 | 152 / 240 | 0 | 87 | 0 | 1 | 0 | 0 |
+| `heartbeat-remnant-2004-07` | 12 | 152 / 240 | 0 | 88 | 0 | 0 | 0 | 0 |
 | `heartbeat-remnant-2004-05` | 14 | 0 / 280 | 0 | 280 | 0 | 0 | 0 | 0 |
 | `heartbeat-remnant-2004-03` | 11 | 1 / 220 | 0 | 219 | 0 | 0 | 0 | 0 |
 | `heartbeat-remnant-2004-01` | 11 | 0 / 220 | 0 | 220 | 0 | 0 | 0 | 0 |
@@ -134,7 +134,7 @@ New API batch submissions are spaced by 180 seconds. The next interval opens at 
 | `urd` (ur) | 380 / 1168 | 0 | 788 | 0 | 0 | 12 | 5 | 0 | 120 |
 | `rus` (ru) | 373 / 1168 | 0 | 795 | 0 | 0 | 12 | 6 | 0 | 110 |
 | `deu` (de) | 377 / 1168 | 0 | 791 | 0 | 0 | 4 | 4 | 0 | 91 |
-| `nld` (nl) | 396 / 1168 | 0 | 771 | 0 | 1 | 12 | 9 | 0 | 124 |
+| `nld` (nl) | 396 / 1168 | 0 | 772 | 0 | 0 | 12 | 9 | 0 | 124 |
 | `afr` (af) | 400 / 1168 | 0 | 768 | 0 | 0 | 12 | 9 | 24 | 118 |
 | `swa` (sw) | 367 / 1168 | 0 | 801 | 0 | 0 | 7 | 7 | 0 | 105 |
 | `kor` (ko) | 383 / 1168 | 0 | 785 | 0 | 0 | 12 | 5 | 0 | 98 |
@@ -1661,7 +1661,7 @@ Every source issue and configured language appears, including unstarted work. Re
 | `heartbeat-remnant-2004-07` | `urd` | 7 / 12 | 0 | 5 | 0 | 0 | 0 |
 | `heartbeat-remnant-2004-07` | `rus` | 6 / 12 | 0 | 6 | 0 | 0 | 0 |
 | `heartbeat-remnant-2004-07` | `deu` | 7 / 12 | 0 | 5 | 0 | 0 | 0 |
-| `heartbeat-remnant-2004-07` | `nld` | 8 / 12 | 0 | 3 | 0 | 1 | 0 |
+| `heartbeat-remnant-2004-07` | `nld` | 8 / 12 | 0 | 4 | 0 | 0 | 0 |
 | `heartbeat-remnant-2004-07` | `afr` | 8 / 12 | 0 | 4 | 0 | 0 | 0 |
 | `heartbeat-remnant-2004-07` | `swa` | 7 / 12 | 0 | 5 | 0 | 0 | 0 |
 | `heartbeat-remnant-2004-07` | `kor` | 8 / 12 | 0 | 4 | 0 | 0 | 0 |
@@ -2165,7 +2165,7 @@ Progressing repairs can continue beyond three historical cycles. Repeated or unc
 Accepted shared allocations: $6.000000 across 6 runs. Allocations are not recycled after failure or cancellation.
 Separately authorized manual workflow allocations: $160.000000 across 10 accepted runs. Historical monetary limits are preserved as audit data and no longer restrict processing.
 [Recovery frontier](RECOVERY.json) lists missing work, admission holds, latest task outcomes and explicit blocking reasons. It is a derived report, not spending authority.
-active: 15823 | already_translated: 106 | eligible_automatic: 1 | human_reviewed_or_edited_protected: 2
+active: 15823 | already_translated: 106 | human_reviewed_or_edited_protected: 2 | pending_automatic_admission: 1
 A finished original campaign remains historical; current publication readiness is shown in the issue/language rows.
 
 ## Preserved overlong negative reviews

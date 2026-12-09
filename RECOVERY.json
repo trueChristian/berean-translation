@@ -7,8 +7,8 @@
   "counts": {
     "active": 15823,
     "already_translated": 106,
-    "eligible_automatic": 1,
-    "human_reviewed_or_edited_protected": 2
+    "human_reviewed_or_edited_protected": 2,
+    "pending_automatic_admission": 1
   },
   "derived": true,
   "format_version": "2",
@@ -81289,11 +81289,13 @@
     },
     {
       "accepted_cycles": 0,
+      "admission_status": "pending",
       "article_id": "c6596509-ad91-49b6-a55b-d850c3b72c14",
       "language": "nld",
       "latest_task": "aff9dbc17e367e516758be9fd14c1664",
-      "processing_status": "not_ready",
-      "reason": "eligible_automatic"
+      "processing_status": "queued",
+      "reason": "pending_automatic_admission",
+      "request_id": "auto-2ad681fedf6fe2239320cc76d6e4ef2e893691c540d7e62f5e73b4ed4b080d50"
     },
     {
       "accepted_cycles": 0,
