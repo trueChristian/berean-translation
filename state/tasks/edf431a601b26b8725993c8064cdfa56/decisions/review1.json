@@ -1,0 +1,126 @@
+{
+  "findings": [
+    {
+      "location": "html: притча, цитата Матфея 13:44",
+      "severity": "major",
+      "source_quote": "treasure hid in a field; the which when a man hath found, he hideth",
+      "suggested_fix": "Заменить начало цитаты на: «Ещё подобно Царство Небесное сокровищу, скрытому в поле, которое человек, найдя, спрятал». Сохранить тег em и ссылку.",
+      "translation_quote": "драгоценности, закопанной в поле; который, найдя, спрятал"
+    },
+    {
+      "location": "html: плод Духа, Галатам 5:22-23",
+      "severity": "major",
+      "source_quote": "longsuffering, gentleness, goodness, faith, meekness, temperance",
+      "suggested_fix": "Заменить перечисление на «долготерпение, доброта, благость, вера, кротость, воздержание», сохранив остальной текст и ссылку.",
+      "translation_quote": "долготерпение, кротость, благость, вера, кротость, воздержание"
+    },
+    {
+      "location": "html: абзацы о женщине в магазине и о собраниях на Гаити",
+      "severity": "major",
+      "source_quote": "we did not cause conviction in her heart; Light exposes darkness: it brings conviction",
+      "suggested_fix": "Заменить соответственно на «мы не пробудили в её сердце осознания греха» и «Свет обнажает тьму: он обличает грех». Здесь речь об обличении совести, а не уже совершившемся покаянии или неопределённом убеждении.",
+      "translation_quote": "мы не вызвали у неё покаяния; Свет обнажает тьму: он приносит убеждение"
+    },
+    {
+      "location": "html: абзац «Сегодня мы пытаемся…»",
+      "severity": "major",
+      "source_quote": "blaming our shortcomings on the fact that we are in the flesh",
+      "suggested_fix": "Заменить на «Мы умеем оправдывать свои недостатки тем, что живём по плоти». Не подменять нравственно-богословское понятие плоти простым пребыванием в теле.",
+      "translation_quote": "винить наши недостатки на то, что мы в теле"
+    },
+    {
+      "location": "html: Иеремии 17:9",
+      "severity": "major",
+      "source_quote": "The heart is deceitful above all things, and desperately wicked",
+      "suggested_fix": "Заменить начало цитаты на «Сердце лукавее всего и крайне порочно», сохранив вопрос и ссылку.",
+      "translation_quote": "Сердце неразумно более всего и чрезвычайно лукаво"
+    },
+    {
+      "location": "html: абзац «Происходят ли…»",
+      "severity": "major",
+      "source_quote": "we look down on the powerless altar calls",
+      "suggested_fix": "Заменить на «мы свысока смотрим на бессильные призывы выйти вперёд к алтарю для покаяния».",
+      "translation_quote": "презираем бессильные зовущие к покаянию призы в алтаре"
+    },
+    {
+      "location": "html: призыв покончить с пораженческой жизнью",
+      "severity": "major",
+      "source_quote": "Let’s put an end to the lukewarm living",
+      "suggested_fix": "Заменить на «Покончим с духовно теплохладной жизнью, принятой окружающим большинством!»",
+      "translation_quote": "Покончим с тёплой — принятой массами — жизнью!"
+    },
+    {
+      "location": "html: абзац «Дорогие…», первое предложение",
+      "severity": "major",
+      "source_quote": "God wants a people to call His own today just as much as He did in the beginning",
+      "suggested_fix": "Заменить предложение на «Дорогие, сегодня Бог так же, как и в начале, хочет иметь народ, который Он мог бы назвать Своим».",
+      "translation_quote": "Бог хочет иметь народ, чтобы называть Его, сегодня так же, как и в начале"
+    },
+    {
+      "location": "html: абзац «Дорогие…», образ дыхания жизни",
+      "severity": "major",
+      "source_quote": "He wants to breathe into us His breath—the Breath of Life",
+      "suggested_fix": "Заменить на «Он хочет вдохнуть в нас Своё дыхание — Дыхание Жизни». Сохранить отличие этого образа от упоминания Святого Духа в предыдущей части предложения.",
+      "translation_quote": "Он хочет вдохнуть в нас Свой Дух — Дух Жизни"
+    },
+    {
+      "location": "html: абзац «И список продолжается!»",
+      "severity": "minor",
+      "source_quote": "a failed culture with no power",
+      "suggested_fix": "Заменить на «несостоятельной культурой, лишённой силы», не добавляя отдельного утверждения о погружённости в грех.",
+      "translation_quote": "утопленной в грехе культурой без силы"
+    },
+    {
+      "location": "html: абзац о собрании на Гаити",
+      "severity": "minor",
+      "source_quote": "the ladies would pull at their miniskirts; Christians used to be hated by those around them",
+      "suggested_fix": "Заменить соответственно на «женщины одёргивали свои мини-юбки» и «Вот почему прежде окружающие ненавидели христиан».",
+      "translation_quote": "женщины тянулись за своими мини-юбками; Вот почему христиан ненавидели вокруг"
+    },
+    {
+      "location": "html: абзац об укрощении человеческой природы и цитата Иоанна 3:4",
+      "severity": "minor",
+      "source_quote": "We may try, like the masses, to tame our human nature; How can a man be born when he is old? can he enter the second time into his mother’s womb, and be born?",
+      "suggested_fix": "Заменить «упряжь» на «укротить». Оформить цитату едиными кавычками: «Как может человек родиться, будучи стар? Может ли он вторично войти в утробу своей матери и родиться?»",
+      "translation_quote": "Мы можем пытаться, как и массы, упряжь нашу человеческую природу; «Как может человек родиться, будучи стар?» не может ли войти он вторично в утробу матери своей и родиться?»"
+    },
+    {
+      "location": "html: абзац о сокровище",
+      "severity": "minor",
+      "source_quote": "it didn’t take days or weeks; Selling ‘most’ would not buy the field; this treasure was worth all the world to this man",
+      "suggested_fix": "Исправить соответственно на «не прошло ни дней, ни недель», «Продав „большую часть“, он не смог бы купить поле» и «для этого человека сокровище было дороже всего мира».",
+      "translation_quote": "И прошло не дни и не недели; Продать «большую часть» не купило бы поле; это сокровище стоило ему всего мира"
+    },
+    {
+      "location": "html: абзац о различных аспектах рождения свыше",
+      "severity": "minor",
+      "source_quote": "The great I AM, THAT I AM; becoming, of being, and of remaining born again; the outworking thereof, which continues to perpetuate the process of staying born again",
+      "suggested_fix": "Передать имя как «великий „Я ЕСМЬ ТОТ, КТО Я ЕСМЬ“». Заменить неестественные конструкции соответственно на «того, как родиться свыше, быть и оставаться рождённым свыше» и «проявление этого рождения, помогающее и дальше оставаться рождённым свыше».",
+      "translation_quote": "Вели́кого Я Есмь, Я ЕСМЬ; становления, бытия и сохранения в состоянии быть рожденным свыше; проявление того, что продолжает осуществлять процесс оставаться рожденным свыше"
+    },
+    {
+      "location": "html: абзац о козлах и овцах",
+      "severity": "minor",
+      "source_quote": "reform the goats among us; so they can become converted",
+      "suggested_fix": "Заменить соответственно на «исправить козлов среди нас» и «чтобы они могли обратиться к Богу».",
+      "translation_quote": "реформировать из числа нас козлов; чтобы они могли обращенно измениться"
+    },
+    {
+      "location": "html: призыв к борьбе и абзац о пленившем мире",
+      "severity": "minor",
+      "source_quote": "loving this present evil world; this sin-sick world",
+      "suggested_fix": "Заменить соответственно на «любовью к нынешнему злому миру» и «этот больной грехом мир».",
+      "translation_quote": "любовью к сему мира сему злому; этот грешно-больной мир"
+    },
+    {
+      "location": "html: первые абзацы",
+      "severity": "minor",
+      "source_quote": "holding firm to biblical teaching; Our businesses are improving; something that they are sure that they must have",
+      "suggested_fix": "Исправить соответственно на «Твёрдо ли церковь держится библейского учения», «Дела наших предприятий идут всё лучше» и «нечто, что, по их убеждению, им непременно нужно иметь».",
+      "translation_quote": "Держится ли церковь верно библейскому учению; Наш бизнес улучшается; нечто, в чем уверены, что должны иметь"
+    }
+  ],
+  "outcome": "quality_rejection",
+  "reason": null,
+  "stage": "review1"
+}
