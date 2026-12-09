@@ -46,6 +46,12 @@
       "event": "automatic_requested",
       "previous_task": "80dc44dc0bbed33e2d7ca815cf84b5aa",
       "task": "b9436969942032b97629a92ba5965fed"
+    },
+    {
+      "at": "2026-12-09T01:03:14+00:00",
+      "event": "not_ready",
+      "reason": "Translation has no text",
+      "task": "b9436969942032b97629a92ba5965fed"
     }
   ],
   "language": "ita",

@@ -1,0 +1,30 @@
+{
+  "provenance": {
+    "model": "gpt-6-astra",
+    "request_id": "f1efdaf7-47cb-4f10-bc17-e1963a172d98",
+    "response_id": "chatcmpl-Et0LzEkC82spMT2ghkzSa66zg4yHH",
+    "usage": {
+      "completion_tokens": 174,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 22,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 1439,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 0,
+        "cached_tokens": 1436
+      },
+      "total_tokens": 1613
+    }
+  },
+  "received_at": "2026-12-09T01:03:14+00:00",
+  "result": {
+    "html": "<article data-article-id=\"e85b8060-dfe6-4e23-b9e2-c23d57a6e2b7\">\n  <figure>\n    <img src=\"/images/articles/e85b8060-dfe6-4e23-b9e2-c23d57a6e2b7-1.png\" alt=\"תווים מוזיקליים למזמור „הריעו למשוח ה׳”, ובו שמונה בתים\">\n  </figure>\n</article>\n",
+    "section": null,
+    "subtitle": "תהילים 72",
+    "title": "הריעו למשוח ה׳"
+  }
+}

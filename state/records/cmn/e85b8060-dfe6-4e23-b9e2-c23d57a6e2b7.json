@@ -46,6 +46,12 @@
       "event": "automatic_requested",
       "previous_task": "cdf4223f003c97ed7aed21c511ac541a",
       "task": "9e913dc2096ef6a9fe28eed006b2ad4c"
+    },
+    {
+      "at": "2026-12-09T01:03:14+00:00",
+      "event": "not_ready",
+      "reason": "Translation has no text",
+      "task": "9e913dc2096ef6a9fe28eed006b2ad4c"
     }
   ],
   "language": "cmn",

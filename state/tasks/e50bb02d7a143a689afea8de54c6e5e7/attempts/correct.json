@@ -1,0 +1,32 @@
+{
+  "received_at": "2026-12-09T01:03:14+00:00",
+  "response": {
+    "content": "{\"html\":\"<article data-article-id=\\\"e85b8060-dfe6-4e23-b9e2-c23d57a6e2b7\\\">\\n  <figure>\\n    <img src=\\\"/images/articles/e85b8060-dfe6-4e23-b9e2-c23d57a6e2b7-1.png\\\" alt=\\\"Μουσική παρτιτούρα για το «Χαίρε, χρισμένε του Κυρίου», με οκτώ στροφές\\\">\\n  </figure>\\n</article>\\n\",\"section\":null,\"subtitle\":\"ΨΑΛΜΟΣ 72\",\"title\":\"Χαίρε, χρισμένε του Κυρίου\"}",
+    "content_bytes": 437,
+    "content_evidence_truncated": false,
+    "content_sha256": "ad82a648db1eb6d3749877311d4ef6dd1088dee4c1886f7b447a9db874b88d83",
+    "finish_reason": "stop",
+    "model": "gpt-6-astra",
+    "outcome": "structured_response",
+    "provider_failure": null,
+    "usage": {
+      "completion_tokens": 188,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 19,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 1457,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 0,
+        "cached_tokens": 1454
+      },
+      "total_tokens": 1645
+    }
+  },
+  "review_attempts": 0,
+  "stage": "correct",
+  "translation_attempts": 1
+}

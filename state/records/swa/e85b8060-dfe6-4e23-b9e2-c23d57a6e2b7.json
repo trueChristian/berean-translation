@@ -46,6 +46,12 @@
       "event": "automatic_requested",
       "previous_task": "24aada00ad2ef07368ac11f5632d46fb",
       "task": "32b34b1d28ce7fcc7bf47dc62223c86b"
+    },
+    {
+      "at": "2026-12-09T01:03:14+00:00",
+      "event": "not_ready",
+      "reason": "Translation has no text",
+      "task": "32b34b1d28ce7fcc7bf47dc62223c86b"
     }
   ],
   "language": "swa",

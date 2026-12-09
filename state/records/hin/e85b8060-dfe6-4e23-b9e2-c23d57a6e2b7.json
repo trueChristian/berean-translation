@@ -46,6 +46,12 @@
       "event": "automatic_requested",
       "previous_task": "171d6c1bbd8ab96414e8e43275a09aa0",
       "task": "fc03a7b6d05ae397cb158af9f7bf2b1e"
+    },
+    {
+      "at": "2026-12-09T01:03:14+00:00",
+      "event": "not_ready",
+      "reason": "Translation has no text",
+      "task": "fc03a7b6d05ae397cb158af9f7bf2b1e"
     }
   ],
   "language": "hin",

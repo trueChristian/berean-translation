@@ -46,6 +46,12 @@
       "event": "automatic_requested",
       "previous_task": "92db7fdc01cc1e4e1115bc40874ee14d",
       "task": "1f01b28b28522d66f956f97e45764192"
+    },
+    {
+      "at": "2026-12-09T01:03:14+00:00",
+      "event": "not_ready",
+      "reason": "Translation has no text",
+      "task": "1f01b28b28522d66f956f97e45764192"
     }
   ],
   "language": "ara",

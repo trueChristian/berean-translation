@@ -46,6 +46,12 @@
       "event": "automatic_requested",
       "previous_task": "f62fdffc1aad84e6987b8234bc28ba61",
       "task": "d7007d5db4964f41ab5143cbc1a1e8cd"
+    },
+    {
+      "at": "2026-12-09T01:03:14+00:00",
+      "event": "not_ready",
+      "reason": "Translation has no text",
+      "task": "d7007d5db4964f41ab5143cbc1a1e8cd"
     }
   ],
   "language": "ben",
