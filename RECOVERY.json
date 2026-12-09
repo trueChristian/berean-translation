@@ -3,9 +3,9 @@
   "automatic_enabled": true,
   "automatic_policy_version": 3,
   "budget_enforcement": "none",
-  "committed_usd": 2661.633375,
+  "committed_usd": 2661.547821,
   "counts": {
-    "active": 16113,
+    "active": 16112,
     "already_translated": 106,
     "human_reviewed_or_edited_protected": 2
   },
@@ -1875,7 +1875,7 @@
       "article_id": "4fa4c74d-d2b0-433f-8108-15ed3ef8a9db",
       "language": "afr",
       "latest_task": "e4a82ccad0804d2cd14286ddc6e30e89",
-      "processing_status": "queued",
+      "processing_status": "in_batch",
       "reason": "active"
     },
     {
@@ -4987,14 +4987,6 @@
       "article_id": "ca57e4d5-8b04-4b42-b0d8-2e384e3be5b3",
       "language": "afr",
       "latest_task": "5ab1ffeb3d6b4585e7992a51977fe8f1",
-      "processing_status": "queued",
-      "reason": "active"
-    },
-    {
-      "accepted_cycles": 0,
-      "article_id": "cac00fd8-ab2b-4033-92c7-bef44b4341db",
-      "language": "afr",
-      "latest_task": "31a79f76ead34e99a39a21595ba0f281",
       "processing_status": "queued",
       "reason": "active"
     },
@@ -129783,7 +129775,7 @@
       "reason": "active"
     }
   ],
-  "settled_unused_usd": 2083.655513,
+  "settled_unused_usd": 2083.741067,
   "source_revision": "ccefc5a5c3d79409cc78319f94b5490718d30670",
   "spending_policy": "owner-2026-10-29-provider-managed-spending",
   "usage_description": "Provider-reported usage priced at frozen rates; not invoice reconciliation"
