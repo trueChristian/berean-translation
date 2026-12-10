@@ -5,7 +5,6 @@
   "autonomous_recovery": true,
   "base_html_sha256": null,
   "base_metadata_sha256": null,
-  "batch": "717bf884c30a4410be6db261a8b71733",
   "campaign": "auto-349eaaf13bc293f8abda2c25f7cc24e9d599b810b2b5c2c189e4622a9ef8761d",
   "created_at": "2026-12-10T04:24:09+00:00",
   "events": [
@@ -28,18 +27,39 @@
         },
         "total_tokens": 15059
       }
+    },
+    {
+      "model": "gpt-6-astra",
+      "stage": "review2",
+      "usage": {
+        "completion_tokens": 292,
+        "completion_tokens_details": {
+          "accepted_prediction_tokens": 0,
+          "audio_tokens": 0,
+          "reasoning_tokens": 84,
+          "rejected_prediction_tokens": 0
+        },
+        "prompt_tokens": 9932,
+        "prompt_tokens_details": {
+          "audio_tokens": 0,
+          "cache_write_tokens": 8829,
+          "cached_tokens": 1100
+        },
+        "total_tokens": 10224
+      }
     }
   ],
   "failure_kind": "structured_response",
   "findings": [
     {
-      "location": "HTML/metadata contract",
-      "severity": "critical",
-      "source_quote": "",
-      "suggested_fix": "Malformed HTML closing tag: em",
-      "translation_quote": ""
+      "location": "translation.html: रोमियों 12:3 का उद्धरण",
+      "severity": "minor",
+      "source_quote": "not to think of himself more highly than he ought to think; but to think soberly",
+      "suggested_fix": "इस अंश को अधिक स्पष्ट करें: “अपने विषय में जितना <strong>सोचना</strong> चाहिए, उससे बढ़कर न <u>सोचे</u>; बल्कि परमेश्वर ने हर एक को विश्वास का जो माप दिया है, उसके अनुसार विवेक से <strong>सोचे</strong>।”",
+      "translation_quote": "अपने विषय में इतना ऊँचा न <u>सोचे</u>, जितना उसे <strong>सोचना</strong> नहीं चाहिए; बल्कि परमेश्वर ने हर एक को विश्वास का जो माप दिया है, उसके अनुसार विवेक से <strong>सोचे</strong>"
     }
   ],
+  "finished_at": "2026-12-10T04:46:07+00:00",
   "id": "772edea9d57cd5f074e14865fdc49fc9",
   "issue_id": "c2131dad-e542-435d-b25f-41b6106cc717",
   "language": "hin",
@@ -128,9 +148,11 @@
     }
   },
   "protected": false,
+  "quality_score": 98,
   "rejection_reason": "Audit the full candidate against the authoritative English and substantiate each finding",
   "review_attempts": 1,
   "review_model": "gpt-6-astra",
+  "review_model_actual": "gpt-6-astra",
   "source_snapshot": "state/sources/6972cc1e09593e77d66e04026ad61880af3ab2a056192b4442a1865b54e10e9a.json",
   "stage": "review2",
   "stage_budget": {
@@ -144,7 +166,7 @@
     "total_reserved_usd": 3.862994,
     "version": 1
   },
-  "status": "in_batch",
+  "status": "complete",
   "translation_attempts": 1,
   "translation_key": "40afa75f2b588f4b5e6748a4192c36704642ad911e53530ee8bd1d8237b77f0e",
   "translation_model_actual": "gpt-6-astra"

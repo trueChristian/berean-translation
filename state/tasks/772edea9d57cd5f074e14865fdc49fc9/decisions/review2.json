@@ -1,0 +1,14 @@
+{
+  "findings": [
+    {
+      "location": "translation.html: रोमियों 12:3 का उद्धरण",
+      "severity": "minor",
+      "source_quote": "not to think of himself more highly than he ought to think; but to think soberly",
+      "suggested_fix": "इस अंश को अधिक स्पष्ट करें: “अपने विषय में जितना <strong>सोचना</strong> चाहिए, उससे बढ़कर न <u>सोचे</u>; बल्कि परमेश्वर ने हर एक को विश्वास का जो माप दिया है, उसके अनुसार विवेक से <strong>सोचे</strong>।”",
+      "translation_quote": "अपने विषय में इतना ऊँचा न <u>सोचे</u>, जितना उसे <strong>सोचना</strong> नहीं चाहिए; बल्कि परमेश्वर ने हर एक को विश्वास का जो माप दिया है, उसके अनुसार विवेक से <strong>सोचे</strong>"
+    }
+  ],
+  "outcome": "quality_pass",
+  "reason": null,
+  "stage": "review2"
+}
