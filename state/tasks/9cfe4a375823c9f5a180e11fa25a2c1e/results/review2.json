@@ -1,0 +1,38 @@
+{
+  "provenance": {
+    "model": "gpt-6.1-sol",
+    "request_id": "3ec7a7af-43ae-4184-89cb-a57bc25aba49",
+    "response_id": "chatcmpl-EtLuxyIA9RmCd9QJnKaM1RHc4u7n8",
+    "usage": {
+      "completion_tokens": 169,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 68,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 5947,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 5944,
+        "cached_tokens": 0
+      },
+      "total_tokens": 6116
+    }
+  },
+  "received_at": "2026-12-10T00:11:36+00:00",
+  "result": {
+    "findings": [
+      {
+        "location": "html, avsnitt 3, sitatet om blinde veiledere",
+        "severity": "minor",
+        "source_quote": "veritable blind guides",
+        "suggested_fix": "Erstatt «som sant blinde veiledere» med «virkelig blinde veiledere».",
+        "translation_quote": "som sant blinde veiledere"
+      }
+    ],
+    "findings_complete": true,
+    "passed": true,
+    "score": 98
+  }
+}
