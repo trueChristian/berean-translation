@@ -1,0 +1,14 @@
+{
+  "findings": [
+    {
+      "location": "translation.html, τελευταία παράγραφος",
+      "severity": "minor",
+      "source_quote": "when I was reading the harmony of the Gospels",
+      "suggested_fix": "Αντικαταστήστε το «καθώς διάβαζα την αρμονία των Ευαγγελίων» με «καθώς διάβαζα μια εναρμονισμένη παράθεση των Ευαγγελίων».",
+      "translation_quote": "καθώς διάβαζα την αρμονία των Ευαγγελίων"
+    }
+  ],
+  "outcome": "quality_pass",
+  "reason": null,
+  "stage": "review2"
+}

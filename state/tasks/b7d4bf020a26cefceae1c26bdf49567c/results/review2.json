@@ -1,0 +1,38 @@
+{
+  "provenance": {
+    "model": "gpt-6.1-sol",
+    "request_id": "c9a2a723-d25b-97c5-961c-464d386ccfe1",
+    "response_id": "chatcmpl-EtOcBUIlDabOgLHv8bBKjO91rwNjX",
+    "usage": {
+      "completion_tokens": 252,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 83,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 11673,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 11670,
+        "cached_tokens": 0
+      },
+      "total_tokens": 11925
+    }
+  },
+  "received_at": "2026-12-10T03:20:06+00:00",
+  "result": {
+    "findings": [
+      {
+        "location": "translation.html, τελευταία παράγραφος",
+        "severity": "minor",
+        "source_quote": "when I was reading the harmony of the Gospels",
+        "suggested_fix": "Αντικαταστήστε το «καθώς διάβαζα την αρμονία των Ευαγγελίων» με «καθώς διάβαζα μια εναρμονισμένη παράθεση των Ευαγγελίων».",
+        "translation_quote": "καθώς διάβαζα την αρμονία των Ευαγγελίων"
+      }
+    ],
+    "findings_complete": true,
+    "passed": true,
+    "score": 98
+  }
+}

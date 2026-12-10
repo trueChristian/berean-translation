@@ -1,0 +1,32 @@
+{
+  "received_at": "2026-12-10T03:20:06+00:00",
+  "response": {
+    "content": "{\n  \"findings\": [\n    {\n      \"location\": \"translation.html, τελευταία παράγραφος\",\n      \"severity\": \"minor\",\n      \"source_quote\": \"when I was reading the harmony of the Gospels\",\n      \"suggested_fix\": \"Αντικαταστήστε το «καθώς διάβαζα την αρμονία των Ευαγγελίων» με «καθώς διάβαζα μια εναρμονισμένη παράθεση των Ευαγγελίων».\",\n      \"translation_quote\": \"καθώς διάβαζα την αρμονία των Ευαγγελίων\"\n    }\n  ],\n  \"findings_complete\": true,\n  \"passed\": true,\n  \"score\": 98\n}",
+    "content_bytes": 634,
+    "content_evidence_truncated": false,
+    "content_sha256": "ba75b3076bb5cff244ede69e86a7cb92c90c5495a5f32ea5f121678ece69c3d9",
+    "finish_reason": "stop",
+    "model": "gpt-6.1-sol",
+    "outcome": "structured_response",
+    "provider_failure": null,
+    "usage": {
+      "completion_tokens": 252,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 83,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 11673,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 11670,
+        "cached_tokens": 0
+      },
+      "total_tokens": 11925
+    }
+  },
+  "review_attempts": 1,
+  "stage": "review2",
+  "translation_attempts": 1
+}
