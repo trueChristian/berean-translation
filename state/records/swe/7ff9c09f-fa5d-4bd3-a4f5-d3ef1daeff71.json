@@ -7,6 +7,12 @@
       "event": "automatic_requested",
       "previous_task": null,
       "task": "4b4ec773664bac94af62b071b35774bf"
+    },
+    {
+      "at": "2026-12-10T00:30:30+00:00",
+      "event": "not_ready",
+      "reason": "HTML structure, IDs, links, or immutable attributes changed; first difference at signature[103]: source /article[1]/blockquote[4]/p[1]/sup[1] ('start', 'sup', ()); translation /article[1]/blockquote[4]/p[1] ('end', 'p')",
+      "task": "4b4ec773664bac94af62b071b35774bf"
     }
   ],
   "language": "swe",
