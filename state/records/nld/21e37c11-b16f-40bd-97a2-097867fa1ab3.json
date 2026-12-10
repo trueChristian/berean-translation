@@ -13,9 +13,16 @@
       "event": "not_ready",
       "reason": "Final review failed; a recovery continuation must pass admission",
       "task": "4b927dbf5ce230b75996c1a8deb3101d"
+    },
+    {
+      "at": "2026-12-10T08:28:40+00:00",
+      "campaign": "auto-7ed1f1a8a7c3a80261f96cbad4653711bad7d2a533990c0b4ad700ce3a5c97e5",
+      "event": "automatic_requested",
+      "previous_task": "4b927dbf5ce230b75996c1a8deb3101d",
+      "task": "6017768f3256ff06217598f69e87e313"
     }
   ],
   "language": "nld",
-  "latest_task": "4b927dbf5ce230b75996c1a8deb3101d",
+  "latest_task": "6017768f3256ff06217598f69e87e313",
   "published": null
 }
