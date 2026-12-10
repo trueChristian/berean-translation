@@ -2,7 +2,7 @@
 
 Generated from the pinned source catalogue and durable work records. No API call is made by this report.
 
-Generated: 2026-12-10T06:57:19+00:00.
+Generated: 2026-12-10T07:14:29+00:00.
 Published means an accepted translation is exportable here; live deployment is verified separately.
 Target categories are disjoint. Accepted publications remain published during replacement work. Source-stale versions and replacement outcomes are reported separately.
 Ready means source-compatible and exportable here; live deployment is verified separately.
@@ -10,11 +10,11 @@ Finished means processing has stopped, not that every requested translation pass
 
 Observed English revision: `ccefc5a5c3d79409cc78319f94b5490718d30670`
 
-Total target: 23360 article/language pairs. published: 11363 | unstarted: 0 | queued: 11350 | active: 647 | held without publication: 0.
+Total target: 23360 article/language pairs. published: 11363 | unstarted: 0 | queued: 11328 | active: 592 | held without publication: 77.
 
-Last collection: 2026-12-10T06:57:00+00:00; newly published: 236; stop reason: wait_budget_exhausted; submitted batches remaining: 3.
+Last collection: 2026-12-10T07:14:10+00:00; newly published: 0; stop reason: wait_budget_exhausted; submitted batches remaining: 2.
 
-New API batch submissions are spaced by 180 seconds. The next interval opens at 2026-12-10T06:53:25+00:00. Collection, reconciliation and publication continue during this interval.
+New API batch submissions are spaced by 180 seconds. The next interval opens at 2026-12-10T07:10:03+00:00. Collection, reconciliation and publication continue during this interval.
 
 | Issue selector | Articles | Published / target | Unstarted | Queued / admission | Active | Held without publication | Source stale | Failed replacements |
 | --- | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: |
@@ -33,7 +33,7 @@ New API batch submissions are spaced by 180 seconds. The next interval opens at 
 | `heartbeat-remnant-2021-winter` | 12 | 237 / 240 | 0 | 3 | 0 | 0 | 6 | 0 |
 | `heartbeat-remnant-2020-summer` | 10 | 194 / 200 | 0 | 6 | 0 | 0 | 15 | 0 |
 | `heartbeat-remnant-2020-spring` | 12 | 224 / 240 | 0 | 16 | 0 | 0 | 18 | 0 |
-| `heartbeat-remnant-2020-winter` | 13 | 247 / 260 | 0 | 5 | 8 | 0 | 19 | 0 |
+| `heartbeat-remnant-2020-winter` | 13 | 247 / 260 | 0 | 3 | 10 | 0 | 19 | 0 |
 | `heartbeat-remnant-2019-summer` | 11 | 218 / 220 | 0 | 2 | 0 | 0 | 20 | 27 |
 | `heartbeat-remnant-2019-spring` | 10 | 191 / 200 | 0 | 9 | 0 | 0 | 12 | 0 |
 | `heartbeat-remnant-2019-winter` | 12 | 0 / 240 | 0 | 240 | 0 | 0 | 0 | 0 |
@@ -49,7 +49,7 @@ New API batch submissions are spaced by 180 seconds. The next interval opens at 
 | `heartbeat-remnant-2013-05` | 9 | 0 / 180 | 0 | 180 | 0 | 0 | 0 | 0 |
 | `heartbeat-remnant-2013-03` | 10 | 141 / 200 | 0 | 58 | 1 | 0 | 0 | 0 |
 | `heartbeat-remnant-2013-01` | 9 | 172 / 180 | 0 | 8 | 0 | 0 | 0 | 0 |
-| `heartbeat-remnant-2012-11` | 10 | 45 / 200 | 0 | 18 | 137 | 0 | 0 | 0 |
+| `heartbeat-remnant-2012-11` | 10 | 45 / 200 | 0 | 16 | 123 | 16 | 0 | 0 |
 | `heartbeat-remnant-2012-09` | 7 | 113 / 140 | 0 | 27 | 0 | 0 | 0 | 0 |
 | `heartbeat-remnant-2012-07` | 14 | 0 / 280 | 0 | 280 | 0 | 0 | 0 | 0 |
 | `heartbeat-remnant-2012-05` | 12 | 199 / 240 | 0 | 41 | 0 | 0 | 0 | 0 |
@@ -64,7 +64,7 @@ New API batch submissions are spaced by 180 seconds. The next interval opens at 
 | `heartbeat-remnant-2010-11` | 12 | 0 / 240 | 0 | 240 | 0 | 0 | 0 | 0 |
 | `heartbeat-remnant-2007-special-edition` | 14 | 173 / 280 | 0 | 107 | 0 | 0 | 0 | 0 |
 | `heartbeat-remnant-2010-09` | 13 | 214 / 260 | 0 | 46 | 0 | 0 | 0 | 0 |
-| `heartbeat-remnant-2010-07` | 13 | 61 / 260 | 0 | 28 | 171 | 0 | 0 | 0 |
+| `heartbeat-remnant-2010-07` | 13 | 61 / 260 | 0 | 18 | 163 | 18 | 0 | 0 |
 | `heartbeat-remnant-2010-05` | 9 | 0 / 180 | 0 | 180 | 0 | 0 | 0 | 0 |
 | `heartbeat-remnant-2009-10` | 15 | 0 / 300 | 0 | 300 | 0 | 0 | 0 | 0 |
 | `heartbeat-remnant-2009-07` | 11 | 0 / 220 | 0 | 220 | 0 | 0 | 0 | 0 |
@@ -76,12 +76,12 @@ New API batch submissions are spaced by 180 seconds. The next interval opens at 
 | `heartbeat-remnant-2008-01` | 13 | 245 / 260 | 0 | 15 | 0 | 0 | 0 | 0 |
 | `heartbeat-remnant-2007-07` | 12 | 50 / 240 | 0 | 190 | 0 | 0 | 0 | 0 |
 | `heartbeat-remnant-2007-04` | 12 | 197 / 240 | 0 | 43 | 0 | 0 | 0 | 0 |
-| `heartbeat-remnant-2007-01` | 13 | 64 / 260 | 0 | 20 | 176 | 0 | 0 | 0 |
+| `heartbeat-remnant-2007-01` | 13 | 64 / 260 | 0 | 19 | 142 | 35 | 0 | 0 |
 | `heartbeat-remnant-2006-10` | 13 | 0 / 260 | 0 | 260 | 0 | 0 | 0 | 0 |
 | `heartbeat-remnant-2006-07` | 13 | 217 / 260 | 0 | 43 | 0 | 0 | 0 | 0 |
 | `heartbeat-remnant-2006-03` | 13 | 237 / 260 | 0 | 23 | 0 | 0 | 0 | 0 |
 | `heartbeat-remnant-2006-01` | 12 | 229 / 240 | 0 | 11 | 0 | 0 | 0 | 0 |
-| `heartbeat-remnant-2005-11` | 12 | 203 / 240 | 0 | 20 | 17 | 0 | 0 | 0 |
+| `heartbeat-remnant-2005-11` | 12 | 203 / 240 | 0 | 28 | 6 | 3 | 0 | 0 |
 | `heartbeat-remnant-2005-09` | 15 | 0 / 300 | 0 | 300 | 0 | 0 | 0 | 0 |
 | `heartbeat-remnant-2005-07` | 13 | 0 / 260 | 0 | 260 | 0 | 0 | 0 | 0 |
 | `heartbeat-remnant-2005-05` | 12 | 0 / 240 | 0 | 240 | 0 | 0 | 0 | 0 |
@@ -89,7 +89,7 @@ New API batch submissions are spaced by 180 seconds. The next interval opens at 
 | `heartbeat-remnant-2025-winter` | 11 | 202 / 220 | 0 | 18 | 0 | 0 | 0 | 0 |
 | `heartbeat-remnant-2005-01` | 11 | 179 / 220 | 0 | 41 | 0 | 0 | 0 | 0 |
 | `heartbeat-remnant-2025-autumn` | 10 | 0 / 200 | 0 | 200 | 0 | 0 | 0 | 0 |
-| `heartbeat-remnant-2025-summer` | 11 | 51 / 220 | 0 | 34 | 135 | 0 | 0 | 0 |
+| `heartbeat-remnant-2025-summer` | 11 | 51 / 220 | 0 | 19 | 145 | 5 | 0 | 0 |
 | `heartbeat-remnant-2025-spring` | 11 | 207 / 220 | 0 | 13 | 0 | 0 | 0 | 0 |
 | `heartbeat-remnant-2004-11` | 9 | 127 / 180 | 0 | 53 | 0 | 0 | 0 | 0 |
 | `heartbeat-remnant-2004-09` | 10 | 0 / 200 | 0 | 200 | 0 | 0 | 0 | 0 |
@@ -123,26 +123,26 @@ New API batch submissions are spaced by 180 seconds. The next interval opens at 
 
 | Language | Published / source articles | Unstarted | Queued / admission | Active | Held without publication | Source stale | Failed replacements | Human reviewed | Corrected candidates |
 | --- | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: |
-| `cmn` (zh-Hans) | 540 / 1168 | 0 | 587 | 41 | 0 | 9 | 5 | 0 | 175 |
-| `hin` (hi) | 551 / 1168 | 0 | 586 | 31 | 0 | 9 | 7 | 0 | 181 |
-| `spa` (es) | 592 / 1168 | 0 | 548 | 28 | 0 | 11 | 5 | 0 | 156 |
-| `ara` (ar) | 565 / 1168 | 0 | 568 | 35 | 0 | 8 | 9 | 0 | 196 |
-| `fra` (fr) | 583 / 1168 | 0 | 555 | 30 | 0 | 11 | 9 | 0 | 161 |
-| `ben` (bn) | 556 / 1168 | 0 | 578 | 34 | 0 | 10 | 7 | 0 | 167 |
-| `por` (pt) | 586 / 1168 | 0 | 545 | 37 | 0 | 9 | 6 | 0 | 146 |
-| `ind` (id) | 580 / 1168 | 0 | 555 | 33 | 0 | 16 | 6 | 0 | 157 |
-| `urd` (ur) | 555 / 1168 | 0 | 585 | 28 | 0 | 11 | 5 | 0 | 175 |
-| `rus` (ru) | 562 / 1168 | 0 | 577 | 29 | 0 | 10 | 6 | 0 | 184 |
-| `deu` (de) | 567 / 1168 | 0 | 568 | 33 | 0 | 4 | 4 | 0 | 153 |
-| `nld` (nl) | 584 / 1168 | 0 | 553 | 31 | 0 | 11 | 9 | 0 | 169 |
-| `afr` (af) | 592 / 1168 | 0 | 542 | 34 | 0 | 10 | 9 | 24 | 192 |
-| `swa` (sw) | 531 / 1168 | 0 | 602 | 35 | 0 | 7 | 7 | 0 | 179 |
-| `kor` (ko) | 557 / 1168 | 0 | 582 | 29 | 0 | 10 | 5 | 0 | 160 |
-| `ita` (it) | 582 / 1168 | 0 | 553 | 33 | 0 | 11 | 7 | 0 | 159 |
-| `heb` (he) | 555 / 1168 | 0 | 582 | 31 | 0 | 6 | 5 | 0 | 167 |
-| `ell` (el) | 579 / 1168 | 0 | 558 | 31 | 0 | 10 | 9 | 0 | 176 |
-| `swe` (sv) | 574 / 1168 | 0 | 561 | 33 | 0 | 7 | 7 | 0 | 169 |
-| `nob` (nb) | 572 / 1168 | 0 | 565 | 31 | 0 | 5 | 8 | 0 | 172 |
+| `cmn` (zh-Hans) | 540 / 1168 | 0 | 594 | 26 | 8 | 9 | 5 | 0 | 178 |
+| `hin` (hi) | 551 / 1168 | 0 | 583 | 28 | 6 | 9 | 7 | 0 | 189 |
+| `spa` (es) | 592 / 1168 | 0 | 545 | 26 | 5 | 11 | 5 | 0 | 161 |
+| `ara` (ar) | 565 / 1168 | 0 | 570 | 30 | 3 | 8 | 9 | 0 | 201 |
+| `fra` (fr) | 583 / 1168 | 0 | 553 | 29 | 3 | 11 | 9 | 0 | 166 |
+| `ben` (bn) | 556 / 1168 | 0 | 579 | 28 | 5 | 10 | 7 | 0 | 171 |
+| `por` (pt) | 586 / 1168 | 0 | 544 | 35 | 3 | 9 | 6 | 0 | 148 |
+| `ind` (id) | 580 / 1168 | 0 | 555 | 31 | 2 | 16 | 6 | 0 | 162 |
+| `urd` (ur) | 555 / 1168 | 0 | 584 | 23 | 6 | 11 | 5 | 0 | 180 |
+| `rus` (ru) | 562 / 1168 | 0 | 574 | 28 | 4 | 10 | 6 | 0 | 191 |
+| `deu` (de) | 567 / 1168 | 0 | 566 | 30 | 5 | 4 | 4 | 0 | 156 |
+| `nld` (nl) | 584 / 1168 | 0 | 550 | 33 | 1 | 11 | 9 | 0 | 178 |
+| `afr` (af) | 592 / 1168 | 0 | 544 | 30 | 2 | 10 | 9 | 24 | 194 |
+| `swa` (sw) | 531 / 1168 | 0 | 597 | 35 | 5 | 7 | 7 | 0 | 188 |
+| `kor` (ko) | 557 / 1168 | 0 | 580 | 27 | 4 | 10 | 5 | 0 | 169 |
+| `ita` (it) | 582 / 1168 | 0 | 554 | 28 | 4 | 11 | 7 | 0 | 162 |
+| `heb` (he) | 555 / 1168 | 0 | 578 | 31 | 4 | 6 | 5 | 0 | 174 |
+| `ell` (el) | 579 / 1168 | 0 | 557 | 30 | 2 | 10 | 9 | 0 | 182 |
+| `swe` (sv) | 574 / 1168 | 0 | 558 | 34 | 2 | 7 | 7 | 0 | 175 |
+| `nob` (nb) | 572 / 1168 | 0 | 563 | 30 | 3 | 5 | 8 | 0 | 175 |
 
 ## Issue / language work
 
@@ -463,10 +463,10 @@ Every source issue and configured language appears, including unstarted work. Re
 | `heartbeat-remnant-2020-winter` | `deu` | 11 / 13 | 0 | 0 | 2 | 0 | 0 |
 | `heartbeat-remnant-2020-winter` | `nld` | 13 / 13 | 0 | 0 | 0 | 0 | 0 |
 | `heartbeat-remnant-2020-winter` | `afr` | 12 / 13 | 0 | 0 | 1 | 0 | 0 |
-| `heartbeat-remnant-2020-winter` | `swa` | 12 / 13 | 0 | 1 | 0 | 0 | 0 |
+| `heartbeat-remnant-2020-winter` | `swa` | 12 / 13 | 0 | 0 | 1 | 0 | 0 |
 | `heartbeat-remnant-2020-winter` | `kor` | 12 / 13 | 0 | 1 | 0 | 0 | 0 |
 | `heartbeat-remnant-2020-winter` | `ita` | 13 / 13 | 0 | 0 | 0 | 0 | 0 |
-| `heartbeat-remnant-2020-winter` | `heb` | 11 / 13 | 0 | 1 | 1 | 0 | 0 |
+| `heartbeat-remnant-2020-winter` | `heb` | 11 / 13 | 0 | 0 | 2 | 0 | 0 |
 | `heartbeat-remnant-2020-winter` | `ell` | 13 / 13 | 0 | 0 | 0 | 0 | 0 |
 | `heartbeat-remnant-2020-winter` | `swe` | 12 / 13 | 0 | 0 | 1 | 0 | 0 |
 | `heartbeat-remnant-2020-winter` | `nob` | 12 / 13 | 0 | 0 | 1 | 0 | 0 |
@@ -770,26 +770,26 @@ Every source issue and configured language appears, including unstarted work. Re
 | `heartbeat-remnant-2013-01` | `ell` | 8 / 9 | 0 | 1 | 0 | 0 | 0 |
 | `heartbeat-remnant-2013-01` | `swe` | 7 / 9 | 0 | 2 | 0 | 0 | 0 |
 | `heartbeat-remnant-2013-01` | `nob` | 9 / 9 | 0 | 0 | 0 | 0 | 0 |
-| `heartbeat-remnant-2012-11` | `cmn` | 0 / 10 | 0 | 2 | 8 | 0 | 0 |
-| `heartbeat-remnant-2012-11` | `hin` | 1 / 10 | 0 | 1 | 8 | 0 | 0 |
-| `heartbeat-remnant-2012-11` | `spa` | 4 / 10 | 0 | 1 | 5 | 0 | 0 |
-| `heartbeat-remnant-2012-11` | `ara` | 1 / 10 | 0 | 0 | 9 | 0 | 0 |
-| `heartbeat-remnant-2012-11` | `fra` | 3 / 10 | 0 | 0 | 7 | 0 | 0 |
-| `heartbeat-remnant-2012-11` | `ben` | 2 / 10 | 0 | 1 | 7 | 0 | 0 |
+| `heartbeat-remnant-2012-11` | `cmn` | 0 / 10 | 0 | 0 | 8 | 2 | 0 |
+| `heartbeat-remnant-2012-11` | `hin` | 1 / 10 | 0 | 0 | 7 | 2 | 0 |
+| `heartbeat-remnant-2012-11` | `spa` | 4 / 10 | 0 | 1 | 4 | 1 | 0 |
+| `heartbeat-remnant-2012-11` | `ara` | 1 / 10 | 0 | 3 | 6 | 0 | 0 |
+| `heartbeat-remnant-2012-11` | `fra` | 3 / 10 | 0 | 1 | 6 | 0 | 0 |
+| `heartbeat-remnant-2012-11` | `ben` | 2 / 10 | 0 | 0 | 5 | 3 | 0 |
 | `heartbeat-remnant-2012-11` | `por` | 1 / 10 | 0 | 1 | 8 | 0 | 0 |
-| `heartbeat-remnant-2012-11` | `ind` | 2 / 10 | 0 | 2 | 6 | 0 | 0 |
-| `heartbeat-remnant-2012-11` | `urd` | 4 / 10 | 0 | 1 | 5 | 0 | 0 |
-| `heartbeat-remnant-2012-11` | `rus` | 3 / 10 | 0 | 0 | 7 | 0 | 0 |
-| `heartbeat-remnant-2012-11` | `deu` | 2 / 10 | 0 | 1 | 7 | 0 | 0 |
-| `heartbeat-remnant-2012-11` | `nld` | 4 / 10 | 0 | 2 | 4 | 0 | 0 |
+| `heartbeat-remnant-2012-11` | `ind` | 2 / 10 | 0 | 0 | 7 | 1 | 0 |
+| `heartbeat-remnant-2012-11` | `urd` | 4 / 10 | 0 | 0 | 3 | 3 | 0 |
+| `heartbeat-remnant-2012-11` | `rus` | 3 / 10 | 0 | 1 | 6 | 0 | 0 |
+| `heartbeat-remnant-2012-11` | `deu` | 2 / 10 | 0 | 0 | 7 | 1 | 0 |
+| `heartbeat-remnant-2012-11` | `nld` | 4 / 10 | 0 | 0 | 6 | 0 | 0 |
 | `heartbeat-remnant-2012-11` | `afr` | 2 / 10 | 0 | 0 | 8 | 0 | 0 |
-| `heartbeat-remnant-2012-11` | `swa` | 0 / 10 | 0 | 3 | 7 | 0 | 0 |
-| `heartbeat-remnant-2012-11` | `kor` | 1 / 10 | 0 | 1 | 8 | 0 | 0 |
-| `heartbeat-remnant-2012-11` | `ita` | 3 / 10 | 0 | 0 | 7 | 0 | 0 |
-| `heartbeat-remnant-2012-11` | `heb` | 1 / 10 | 0 | 0 | 9 | 0 | 0 |
-| `heartbeat-remnant-2012-11` | `ell` | 3 / 10 | 0 | 1 | 6 | 0 | 0 |
-| `heartbeat-remnant-2012-11` | `swe` | 4 / 10 | 0 | 1 | 5 | 0 | 0 |
-| `heartbeat-remnant-2012-11` | `nob` | 4 / 10 | 0 | 0 | 6 | 0 | 0 |
+| `heartbeat-remnant-2012-11` | `swa` | 0 / 10 | 0 | 1 | 9 | 0 | 0 |
+| `heartbeat-remnant-2012-11` | `kor` | 1 / 10 | 0 | 3 | 6 | 0 | 0 |
+| `heartbeat-remnant-2012-11` | `ita` | 3 / 10 | 0 | 2 | 5 | 0 | 0 |
+| `heartbeat-remnant-2012-11` | `heb` | 1 / 10 | 0 | 0 | 7 | 2 | 0 |
+| `heartbeat-remnant-2012-11` | `ell` | 3 / 10 | 0 | 3 | 4 | 0 | 0 |
+| `heartbeat-remnant-2012-11` | `swe` | 4 / 10 | 0 | 0 | 6 | 0 | 0 |
+| `heartbeat-remnant-2012-11` | `nob` | 4 / 10 | 0 | 0 | 5 | 1 | 0 |
 | `heartbeat-remnant-2012-09` | `cmn` | 4 / 7 | 0 | 3 | 0 | 0 | 0 |
 | `heartbeat-remnant-2012-09` | `hin` | 5 / 7 | 0 | 2 | 0 | 0 | 0 |
 | `heartbeat-remnant-2012-09` | `spa` | 7 / 7 | 0 | 0 | 0 | 0 | 0 |
@@ -1070,26 +1070,26 @@ Every source issue and configured language appears, including unstarted work. Re
 | `heartbeat-remnant-2010-09` | `ell` | 11 / 13 | 0 | 2 | 0 | 0 | 0 |
 | `heartbeat-remnant-2010-09` | `swe` | 11 / 13 | 0 | 2 | 0 | 0 | 0 |
 | `heartbeat-remnant-2010-09` | `nob` | 10 / 13 | 0 | 3 | 0 | 0 | 0 |
-| `heartbeat-remnant-2010-07` | `cmn` | 1 / 13 | 0 | 0 | 12 | 0 | 0 |
-| `heartbeat-remnant-2010-07` | `hin` | 4 / 13 | 0 | 1 | 8 | 0 | 0 |
-| `heartbeat-remnant-2010-07` | `spa` | 3 / 13 | 0 | 2 | 8 | 0 | 0 |
-| `heartbeat-remnant-2010-07` | `ara` | 2 / 13 | 0 | 2 | 9 | 0 | 0 |
-| `heartbeat-remnant-2010-07` | `fra` | 2 / 13 | 0 | 1 | 10 | 0 | 0 |
-| `heartbeat-remnant-2010-07` | `ben` | 4 / 13 | 0 | 0 | 9 | 0 | 0 |
-| `heartbeat-remnant-2010-07` | `por` | 3 / 13 | 0 | 0 | 10 | 0 | 0 |
-| `heartbeat-remnant-2010-07` | `ind` | 3 / 13 | 0 | 2 | 8 | 0 | 0 |
-| `heartbeat-remnant-2010-07` | `urd` | 1 / 13 | 0 | 2 | 10 | 0 | 0 |
-| `heartbeat-remnant-2010-07` | `rus` | 3 / 13 | 0 | 2 | 8 | 0 | 0 |
-| `heartbeat-remnant-2010-07` | `deu` | 4 / 13 | 0 | 1 | 8 | 0 | 0 |
+| `heartbeat-remnant-2010-07` | `cmn` | 1 / 13 | 0 | 3 | 7 | 2 | 0 |
+| `heartbeat-remnant-2010-07` | `hin` | 4 / 13 | 0 | 3 | 6 | 0 | 0 |
+| `heartbeat-remnant-2010-07` | `spa` | 3 / 13 | 0 | 0 | 9 | 1 | 0 |
+| `heartbeat-remnant-2010-07` | `ara` | 2 / 13 | 0 | 1 | 9 | 1 | 0 |
+| `heartbeat-remnant-2010-07` | `fra` | 2 / 13 | 0 | 0 | 10 | 1 | 0 |
+| `heartbeat-remnant-2010-07` | `ben` | 4 / 13 | 0 | 1 | 7 | 1 | 0 |
+| `heartbeat-remnant-2010-07` | `por` | 3 / 13 | 0 | 0 | 8 | 2 | 0 |
+| `heartbeat-remnant-2010-07` | `ind` | 3 / 13 | 0 | 1 | 9 | 0 | 0 |
+| `heartbeat-remnant-2010-07` | `urd` | 1 / 13 | 0 | 1 | 10 | 1 | 0 |
+| `heartbeat-remnant-2010-07` | `rus` | 3 / 13 | 0 | 0 | 8 | 2 | 0 |
+| `heartbeat-remnant-2010-07` | `deu` | 4 / 13 | 0 | 0 | 8 | 1 | 0 |
 | `heartbeat-remnant-2010-07` | `nld` | 3 / 13 | 0 | 1 | 9 | 0 | 0 |
-| `heartbeat-remnant-2010-07` | `afr` | 5 / 13 | 0 | 0 | 8 | 0 | 0 |
-| `heartbeat-remnant-2010-07` | `swa` | 1 / 13 | 0 | 2 | 10 | 0 | 0 |
-| `heartbeat-remnant-2010-07` | `kor` | 5 / 13 | 0 | 3 | 5 | 0 | 0 |
-| `heartbeat-remnant-2010-07` | `ita` | 4 / 13 | 0 | 1 | 8 | 0 | 0 |
-| `heartbeat-remnant-2010-07` | `heb` | 5 / 13 | 0 | 2 | 6 | 0 | 0 |
-| `heartbeat-remnant-2010-07` | `ell` | 3 / 13 | 0 | 3 | 7 | 0 | 0 |
-| `heartbeat-remnant-2010-07` | `swe` | 3 / 13 | 0 | 2 | 8 | 0 | 0 |
-| `heartbeat-remnant-2010-07` | `nob` | 2 / 13 | 0 | 1 | 10 | 0 | 0 |
+| `heartbeat-remnant-2010-07` | `afr` | 5 / 13 | 0 | 2 | 6 | 0 | 0 |
+| `heartbeat-remnant-2010-07` | `swa` | 1 / 13 | 0 | 1 | 9 | 2 | 0 |
+| `heartbeat-remnant-2010-07` | `kor` | 5 / 13 | 0 | 1 | 6 | 1 | 0 |
+| `heartbeat-remnant-2010-07` | `ita` | 4 / 13 | 0 | 0 | 8 | 1 | 0 |
+| `heartbeat-remnant-2010-07` | `heb` | 5 / 13 | 0 | 1 | 6 | 1 | 0 |
+| `heartbeat-remnant-2010-07` | `ell` | 3 / 13 | 0 | 1 | 8 | 1 | 0 |
+| `heartbeat-remnant-2010-07` | `swe` | 3 / 13 | 0 | 1 | 9 | 0 | 0 |
+| `heartbeat-remnant-2010-07` | `nob` | 2 / 13 | 0 | 0 | 11 | 0 | 0 |
 | `heartbeat-remnant-2010-05` | `cmn` | 0 / 9 | 0 | 9 | 0 | 0 | 0 |
 | `heartbeat-remnant-2010-05` | `hin` | 0 / 9 | 0 | 9 | 0 | 0 | 0 |
 | `heartbeat-remnant-2010-05` | `spa` | 0 / 9 | 0 | 9 | 0 | 0 | 0 |
@@ -1310,26 +1310,26 @@ Every source issue and configured language appears, including unstarted work. Re
 | `heartbeat-remnant-2007-04` | `ell` | 11 / 12 | 0 | 1 | 0 | 0 | 0 |
 | `heartbeat-remnant-2007-04` | `swe` | 10 / 12 | 0 | 2 | 0 | 0 | 0 |
 | `heartbeat-remnant-2007-04` | `nob` | 9 / 12 | 0 | 3 | 0 | 0 | 0 |
-| `heartbeat-remnant-2007-01` | `cmn` | 4 / 13 | 0 | 0 | 9 | 0 | 0 |
-| `heartbeat-remnant-2007-01` | `hin` | 0 / 13 | 0 | 2 | 11 | 0 | 0 |
-| `heartbeat-remnant-2007-01` | `spa` | 3 / 13 | 0 | 0 | 10 | 0 | 0 |
-| `heartbeat-remnant-2007-01` | `ara` | 3 / 13 | 0 | 0 | 10 | 0 | 0 |
-| `heartbeat-remnant-2007-01` | `fra` | 4 / 13 | 0 | 1 | 8 | 0 | 0 |
-| `heartbeat-remnant-2007-01` | `ben` | 1 / 13 | 0 | 2 | 10 | 0 | 0 |
-| `heartbeat-remnant-2007-01` | `por` | 2 / 13 | 0 | 1 | 10 | 0 | 0 |
-| `heartbeat-remnant-2007-01` | `ind` | 5 / 13 | 0 | 0 | 8 | 0 | 0 |
-| `heartbeat-remnant-2007-01` | `urd` | 5 / 13 | 0 | 0 | 8 | 0 | 0 |
-| `heartbeat-remnant-2007-01` | `rus` | 4 / 13 | 0 | 3 | 6 | 0 | 0 |
-| `heartbeat-remnant-2007-01` | `deu` | 5 / 13 | 0 | 0 | 8 | 0 | 0 |
-| `heartbeat-remnant-2007-01` | `nld` | 2 / 13 | 0 | 1 | 10 | 0 | 0 |
-| `heartbeat-remnant-2007-01` | `afr` | 4 / 13 | 0 | 0 | 9 | 0 | 0 |
-| `heartbeat-remnant-2007-01` | `swa` | 3 / 13 | 0 | 1 | 9 | 0 | 0 |
-| `heartbeat-remnant-2007-01` | `kor` | 1 / 13 | 0 | 2 | 10 | 0 | 0 |
-| `heartbeat-remnant-2007-01` | `ita` | 5 / 13 | 0 | 0 | 8 | 0 | 0 |
-| `heartbeat-remnant-2007-01` | `heb` | 5 / 13 | 0 | 2 | 6 | 0 | 0 |
-| `heartbeat-remnant-2007-01` | `ell` | 3 / 13 | 0 | 1 | 9 | 0 | 0 |
-| `heartbeat-remnant-2007-01` | `swe` | 1 / 13 | 0 | 2 | 10 | 0 | 0 |
-| `heartbeat-remnant-2007-01` | `nob` | 4 / 13 | 0 | 2 | 7 | 0 | 0 |
+| `heartbeat-remnant-2007-01` | `cmn` | 4 / 13 | 0 | 2 | 5 | 2 | 0 |
+| `heartbeat-remnant-2007-01` | `hin` | 0 / 13 | 0 | 1 | 8 | 4 | 0 |
+| `heartbeat-remnant-2007-01` | `spa` | 3 / 13 | 0 | 0 | 7 | 3 | 0 |
+| `heartbeat-remnant-2007-01` | `ara` | 3 / 13 | 0 | 2 | 7 | 1 | 0 |
+| `heartbeat-remnant-2007-01` | `fra` | 4 / 13 | 0 | 1 | 6 | 2 | 0 |
+| `heartbeat-remnant-2007-01` | `ben` | 1 / 13 | 0 | 2 | 9 | 1 | 0 |
+| `heartbeat-remnant-2007-01` | `por` | 2 / 13 | 0 | 0 | 10 | 1 | 0 |
+| `heartbeat-remnant-2007-01` | `ind` | 5 / 13 | 0 | 0 | 7 | 1 | 0 |
+| `heartbeat-remnant-2007-01` | `urd` | 5 / 13 | 0 | 1 | 5 | 2 | 0 |
+| `heartbeat-remnant-2007-01` | `rus` | 4 / 13 | 0 | 1 | 7 | 1 | 0 |
+| `heartbeat-remnant-2007-01` | `deu` | 5 / 13 | 0 | 0 | 5 | 3 | 0 |
+| `heartbeat-remnant-2007-01` | `nld` | 2 / 13 | 0 | 2 | 8 | 1 | 0 |
+| `heartbeat-remnant-2007-01` | `afr` | 4 / 13 | 0 | 1 | 6 | 2 | 0 |
+| `heartbeat-remnant-2007-01` | `swa` | 3 / 13 | 0 | 1 | 8 | 1 | 0 |
+| `heartbeat-remnant-2007-01` | `kor` | 1 / 13 | 0 | 2 | 7 | 3 | 0 |
+| `heartbeat-remnant-2007-01` | `ita` | 5 / 13 | 0 | 0 | 6 | 2 | 0 |
+| `heartbeat-remnant-2007-01` | `heb` | 5 / 13 | 0 | 0 | 7 | 1 | 0 |
+| `heartbeat-remnant-2007-01` | `ell` | 3 / 13 | 0 | 1 | 8 | 1 | 0 |
+| `heartbeat-remnant-2007-01` | `swe` | 1 / 13 | 0 | 1 | 9 | 2 | 0 |
+| `heartbeat-remnant-2007-01` | `nob` | 4 / 13 | 0 | 1 | 7 | 1 | 0 |
 | `heartbeat-remnant-2006-10` | `cmn` | 0 / 13 | 0 | 13 | 0 | 0 | 0 |
 | `heartbeat-remnant-2006-10` | `hin` | 0 / 13 | 0 | 13 | 0 | 0 | 0 |
 | `heartbeat-remnant-2006-10` | `spa` | 0 / 13 | 0 | 13 | 0 | 0 | 0 |
@@ -1410,23 +1410,23 @@ Every source issue and configured language appears, including unstarted work. Re
 | `heartbeat-remnant-2006-01` | `ell` | 11 / 12 | 0 | 1 | 0 | 0 | 0 |
 | `heartbeat-remnant-2006-01` | `swe` | 12 / 12 | 0 | 0 | 0 | 0 | 0 |
 | `heartbeat-remnant-2006-01` | `nob` | 12 / 12 | 0 | 0 | 0 | 0 | 0 |
-| `heartbeat-remnant-2005-11` | `cmn` | 8 / 12 | 0 | 2 | 2 | 0 | 0 |
+| `heartbeat-remnant-2005-11` | `cmn` | 8 / 12 | 0 | 3 | 1 | 0 | 0 |
 | `heartbeat-remnant-2005-11` | `hin` | 12 / 12 | 0 | 0 | 0 | 0 | 0 |
-| `heartbeat-remnant-2005-11` | `spa` | 10 / 12 | 0 | 1 | 1 | 0 | 0 |
-| `heartbeat-remnant-2005-11` | `ara` | 10 / 12 | 0 | 1 | 1 | 0 | 0 |
-| `heartbeat-remnant-2005-11` | `fra` | 9 / 12 | 0 | 2 | 1 | 0 | 0 |
-| `heartbeat-remnant-2005-11` | `ben` | 9 / 12 | 0 | 2 | 1 | 0 | 0 |
+| `heartbeat-remnant-2005-11` | `spa` | 10 / 12 | 0 | 2 | 0 | 0 | 0 |
+| `heartbeat-remnant-2005-11` | `ara` | 10 / 12 | 0 | 1 | 0 | 1 | 0 |
+| `heartbeat-remnant-2005-11` | `fra` | 9 / 12 | 0 | 3 | 0 | 0 | 0 |
+| `heartbeat-remnant-2005-11` | `ben` | 9 / 12 | 0 | 3 | 0 | 0 | 0 |
 | `heartbeat-remnant-2005-11` | `por` | 11 / 12 | 0 | 1 | 0 | 0 | 0 |
-| `heartbeat-remnant-2005-11` | `ind` | 11 / 12 | 0 | 0 | 1 | 0 | 0 |
-| `heartbeat-remnant-2005-11` | `urd` | 9 / 12 | 0 | 2 | 1 | 0 | 0 |
-| `heartbeat-remnant-2005-11` | `rus` | 10 / 12 | 0 | 1 | 1 | 0 | 0 |
+| `heartbeat-remnant-2005-11` | `ind` | 11 / 12 | 0 | 1 | 0 | 0 | 0 |
+| `heartbeat-remnant-2005-11` | `urd` | 9 / 12 | 0 | 3 | 0 | 0 | 0 |
+| `heartbeat-remnant-2005-11` | `rus` | 10 / 12 | 0 | 2 | 0 | 0 | 0 |
 | `heartbeat-remnant-2005-11` | `deu` | 11 / 12 | 0 | 0 | 1 | 0 | 0 |
-| `heartbeat-remnant-2005-11` | `nld` | 10 / 12 | 0 | 1 | 1 | 0 | 0 |
-| `heartbeat-remnant-2005-11` | `afr` | 11 / 12 | 0 | 1 | 0 | 0 | 0 |
-| `heartbeat-remnant-2005-11` | `swa` | 11 / 12 | 0 | 0 | 1 | 0 | 0 |
+| `heartbeat-remnant-2005-11` | `nld` | 10 / 12 | 0 | 2 | 0 | 0 | 0 |
+| `heartbeat-remnant-2005-11` | `afr` | 11 / 12 | 0 | 0 | 1 | 0 | 0 |
+| `heartbeat-remnant-2005-11` | `swa` | 11 / 12 | 0 | 0 | 0 | 1 | 0 |
 | `heartbeat-remnant-2005-11` | `kor` | 10 / 12 | 0 | 1 | 1 | 0 | 0 |
-| `heartbeat-remnant-2005-11` | `ita` | 10 / 12 | 0 | 1 | 1 | 0 | 0 |
-| `heartbeat-remnant-2005-11` | `heb` | 10 / 12 | 0 | 1 | 1 | 0 | 0 |
+| `heartbeat-remnant-2005-11` | `ita` | 10 / 12 | 0 | 1 | 0 | 1 | 0 |
+| `heartbeat-remnant-2005-11` | `heb` | 10 / 12 | 0 | 2 | 0 | 0 | 0 |
 | `heartbeat-remnant-2005-11` | `ell` | 11 / 12 | 0 | 1 | 0 | 0 | 0 |
 | `heartbeat-remnant-2005-11` | `swe` | 10 / 12 | 0 | 1 | 1 | 0 | 0 |
 | `heartbeat-remnant-2005-11` | `nob` | 10 / 12 | 0 | 1 | 1 | 0 | 0 |
@@ -1570,26 +1570,26 @@ Every source issue and configured language appears, including unstarted work. Re
 | `heartbeat-remnant-2025-autumn` | `ell` | 0 / 10 | 0 | 10 | 0 | 0 | 0 |
 | `heartbeat-remnant-2025-autumn` | `swe` | 0 / 10 | 0 | 10 | 0 | 0 | 0 |
 | `heartbeat-remnant-2025-autumn` | `nob` | 0 / 10 | 0 | 10 | 0 | 0 | 0 |
-| `heartbeat-remnant-2025-summer` | `cmn` | 0 / 11 | 0 | 1 | 10 | 0 | 0 |
-| `heartbeat-remnant-2025-summer` | `hin` | 3 / 11 | 0 | 4 | 4 | 0 | 0 |
-| `heartbeat-remnant-2025-summer` | `spa` | 5 / 11 | 0 | 2 | 4 | 0 | 0 |
-| `heartbeat-remnant-2025-summer` | `ara` | 3 / 11 | 0 | 3 | 5 | 0 | 0 |
-| `heartbeat-remnant-2025-summer` | `fra` | 4 / 11 | 0 | 3 | 4 | 0 | 0 |
+| `heartbeat-remnant-2025-summer` | `cmn` | 0 / 11 | 0 | 4 | 5 | 2 | 0 |
+| `heartbeat-remnant-2025-summer` | `hin` | 3 / 11 | 0 | 1 | 7 | 0 | 0 |
+| `heartbeat-remnant-2025-summer` | `spa` | 5 / 11 | 0 | 0 | 6 | 0 | 0 |
+| `heartbeat-remnant-2025-summer` | `ara` | 3 / 11 | 0 | 1 | 7 | 0 | 0 |
+| `heartbeat-remnant-2025-summer` | `fra` | 4 / 11 | 0 | 0 | 7 | 0 | 0 |
 | `heartbeat-remnant-2025-summer` | `ben` | 3 / 11 | 0 | 1 | 7 | 0 | 0 |
 | `heartbeat-remnant-2025-summer` | `por` | 4 / 11 | 0 | 0 | 7 | 0 | 0 |
-| `heartbeat-remnant-2025-summer` | `ind` | 1 / 11 | 0 | 0 | 10 | 0 | 0 |
-| `heartbeat-remnant-2025-summer` | `urd` | 5 / 11 | 0 | 2 | 4 | 0 | 0 |
-| `heartbeat-remnant-2025-summer` | `rus` | 3 / 11 | 0 | 1 | 7 | 0 | 0 |
+| `heartbeat-remnant-2025-summer` | `ind` | 1 / 11 | 0 | 2 | 8 | 0 | 0 |
+| `heartbeat-remnant-2025-summer` | `urd` | 5 / 11 | 0 | 1 | 5 | 0 | 0 |
+| `heartbeat-remnant-2025-summer` | `rus` | 3 / 11 | 0 | 0 | 7 | 1 | 0 |
 | `heartbeat-remnant-2025-summer` | `deu` | 4 / 11 | 0 | 1 | 6 | 0 | 0 |
-| `heartbeat-remnant-2025-summer` | `nld` | 0 / 11 | 0 | 4 | 7 | 0 | 0 |
+| `heartbeat-remnant-2025-summer` | `nld` | 0 / 11 | 0 | 1 | 10 | 0 | 0 |
 | `heartbeat-remnant-2025-summer` | `afr` | 2 / 11 | 0 | 1 | 8 | 0 | 0 |
-| `heartbeat-remnant-2025-summer` | `swa` | 1 / 11 | 0 | 2 | 8 | 0 | 0 |
-| `heartbeat-remnant-2025-summer` | `kor` | 3 / 11 | 0 | 3 | 5 | 0 | 0 |
+| `heartbeat-remnant-2025-summer` | `swa` | 1 / 11 | 0 | 1 | 8 | 1 | 0 |
+| `heartbeat-remnant-2025-summer` | `kor` | 3 / 11 | 0 | 1 | 7 | 0 | 0 |
 | `heartbeat-remnant-2025-summer` | `ita` | 1 / 11 | 0 | 1 | 9 | 0 | 0 |
-| `heartbeat-remnant-2025-summer` | `heb` | 1 / 11 | 0 | 2 | 8 | 0 | 0 |
-| `heartbeat-remnant-2025-summer` | `ell` | 0 / 11 | 0 | 2 | 9 | 0 | 0 |
+| `heartbeat-remnant-2025-summer` | `heb` | 1 / 11 | 0 | 1 | 9 | 0 | 0 |
+| `heartbeat-remnant-2025-summer` | `ell` | 0 / 11 | 0 | 1 | 10 | 0 | 0 |
 | `heartbeat-remnant-2025-summer` | `swe` | 2 / 11 | 0 | 1 | 8 | 0 | 0 |
-| `heartbeat-remnant-2025-summer` | `nob` | 6 / 11 | 0 | 0 | 5 | 0 | 0 |
+| `heartbeat-remnant-2025-summer` | `nob` | 6 / 11 | 0 | 0 | 4 | 1 | 0 |
 | `heartbeat-remnant-2025-spring` | `cmn` | 11 / 11 | 0 | 0 | 0 | 0 | 0 |
 | `heartbeat-remnant-2025-spring` | `hin` | 10 / 11 | 0 | 1 | 0 | 0 | 0 |
 | `heartbeat-remnant-2025-spring` | `spa` | 11 / 11 | 0 | 0 | 0 | 0 | 0 |
@@ -2165,7 +2165,7 @@ Progressing repairs can continue beyond three historical cycles. Repeated or unc
 Accepted shared allocations: $6.000000 across 6 runs. Allocations are not recycled after failure or cancellation.
 Separately authorized manual workflow allocations: $160.000000 across 10 accepted runs. Historical monetary limits are preserved as audit data and no longer restrict processing.
 [Recovery frontier](RECOVERY.json) lists missing work, admission holds, latest task outcomes and explicit blocking reasons. It is a derived report, not spending authority.
-active: 12176 | already_translated: 106 | human_reviewed_or_edited_protected: 2
+active: 12099 | already_translated: 106 | eligible_automatic: 77 | human_reviewed_or_edited_protected: 2
 A finished original campaign remains historical; current publication readiness is shown in the issue/language rows.
 
 ## Preserved overlong negative reviews
@@ -3567,7 +3567,7 @@ The edited working files are preserved. Their hash-verified last accepted versio
 | `auto-7144dd2ef59033dac905bf41a67cffb9b699200df0fadb8a9022122c9fff914e` | automatic archive | automatic | finished | 1 | 1 complete | 0.05250810 | 0.398651 | [state](state/campaigns/auto-7144dd2ef59033dac905bf41a67cffb9b699200df0fadb8a9022122c9fff914e.json) |
 | `auto-7159cecf4e33415b45852303c8d6a49df3ff9c6c0d50ab25d1d8a9e59e4c97d4` | automatic archive | automatic | finished | 1 | 1 held | 0.00604300 | 0.071274 | [state](state/campaigns/auto-7159cecf4e33415b45852303c8d6a49df3ff9c6c0d50ab25d1d8a9e59e4c97d4.json) |
 | `auto-717df53827de2e7bb44b1664a09bcb74eab49e28fd8beafa7e53e958dcbf1ed4` | automatic archive | automatic | finished | 1 | 1 complete | 0.00212925 | 0.059173 | [state](state/campaigns/auto-717df53827de2e7bb44b1664a09bcb74eab49e28fd8beafa7e53e958dcbf1ed4.json) |
-| `auto-718f4d4e11ba02cab9cc04561abbcfc39ded7db1ccec5a907a3ab9b49dfc8869` | automatic archive | automatic | active | 1 | 1 active | 0.00193743 | 0.016638 | [state](state/campaigns/auto-718f4d4e11ba02cab9cc04561abbcfc39ded7db1ccec5a907a3ab9b49dfc8869.json) |
+| `auto-718f4d4e11ba02cab9cc04561abbcfc39ded7db1ccec5a907a3ab9b49dfc8869` | automatic archive | automatic | active | 1 | 1 active | 0.00346989 | 0.021217 | [state](state/campaigns/auto-718f4d4e11ba02cab9cc04561abbcfc39ded7db1ccec5a907a3ab9b49dfc8869.json) |
 | `auto-719222783097be80f53c763ede2000e71835a67df59a46f37a9011bfacb60cbc` | automatic archive | automatic | finished | 1 | 1 complete | 0.07079475 | 0.397006 | [state](state/campaigns/auto-719222783097be80f53c763ede2000e71835a67df59a46f37a9011bfacb60cbc.json) |
 | `auto-720d0a3b229c73852456e99dd6bbf5f0f55df5e5687f320b71142297f5b31c76` | automatic archive | automatic | finished | 1 | 1 complete | 0.00048855 | 0.007723 | [state](state/campaigns/auto-720d0a3b229c73852456e99dd6bbf5f0f55df5e5687f320b71142297f5b31c76.json) |
 | `auto-720f51a69c99ed9c7668346cf03218d03a6b467795d7a2d5634faf283c436773` | automatic archive | automatic | finished | 1 | 1 held | 0.00607417 | 0.024389 | [state](state/campaigns/auto-720f51a69c99ed9c7668346cf03218d03a6b467795d7a2d5634faf283c436773.json) |
@@ -3575,7 +3575,7 @@ The edited working files are preserved. Their hash-verified last accepted versio
 | `auto-723022ccb3da69ec7ec095ca72557db7a172918430e5b90ebc7d45d0921d4020` | automatic archive | automatic | finished | 1 | 1 held | 0.00312436 | 0.012253 | [state](state/campaigns/auto-723022ccb3da69ec7ec095ca72557db7a172918430e5b90ebc7d45d0921d4020.json) |
 | `auto-723343bfb24be51ff0a8ae1812f62ce647b31480cf615caa1eb954791698b4ce` | automatic archive | automatic | finished | 1 | 1 complete | 0.04345615 | 0.404610 | [state](state/campaigns/auto-723343bfb24be51ff0a8ae1812f62ce647b31480cf615caa1eb954791698b4ce.json) |
 | `auto-7247c73bf30196f37698a4499a8872587398fc4376a798453118475614468735` | automatic archive | automatic | finished | 1 | 1 complete | 0.00111323 | 0.008693 | [state](state/campaigns/auto-7247c73bf30196f37698a4499a8872587398fc4376a798453118475614468735.json) |
-| `auto-725977ced2a7c5eebc4bb0c3fc8f43fbb49aa118d9149281493c80181b690ca7` | automatic archive | automatic | active | 1000 | 235 complete, 1 held, 764 active | 1.22930594 | 9.973409 | [state](state/campaigns/auto-725977ced2a7c5eebc4bb0c3fc8f43fbb49aa118d9149281493c80181b690ca7.json) |
+| `auto-725977ced2a7c5eebc4bb0c3fc8f43fbb49aa118d9149281493c80181b690ca7` | automatic archive | automatic | active | 1000 | 235 complete, 78 held, 687 active | 1.59501665 | 10.650960 | [state](state/campaigns/auto-725977ced2a7c5eebc4bb0c3fc8f43fbb49aa118d9149281493c80181b690ca7.json) |
 | `auto-72619dae2de73a748f47e55addfd9c00f8baceccb61c433850ee3a61bfc4dcf0` | automatic archive | automatic | finished | 1 | 1 complete | 0.00190617 | 0.017770 | [state](state/campaigns/auto-72619dae2de73a748f47e55addfd9c00f8baceccb61c433850ee3a61bfc4dcf0.json) |
 | `auto-728a33fa36a85d5dbaf4540acdfdf08fe4dc9fe721158f75c762fd6acdf02219` | automatic archive | automatic | finished | 1 | 1 complete | 0.00602327 | 0.020920 | [state](state/campaigns/auto-728a33fa36a85d5dbaf4540acdfdf08fe4dc9fe721158f75c762fd6acdf02219.json) |
 | `auto-72b13b7f68f7b44cc9399eb03e9d8b59e27b34d8e20cf47c9b1e52923f4ff0fd` | automatic archive | automatic | finished | 1 | 1 complete | 0.00655885 | 0.240382 | [state](state/campaigns/auto-72b13b7f68f7b44cc9399eb03e9d8b59e27b34d8e20cf47c9b1e52923f4ff0fd.json) |
@@ -5863,6 +5863,7 @@ Provider completion and local collection are separate clocks. Older records with
 | [1fbe63564c7244f193cb3f65b02dbee1](state/batches/1fbe63564c7244f193cb3f65b02dbee1/batch.json) / correct | collected / completed | 1 / 1 / 0 | 2026-11-14T01:50:00+00:00 | 2026-11-14T03:08:48+00:00 | 2026-11-14T03:08:48+00:00 |
 | [1fcc4b33e7a1422ca9b05b821e4746f9](state/batches/1fcc4b33e7a1422ca9b05b821e4746f9/batch.json) / translate | collected / completed | 1 / 1 / 0 | 2026-11-08T01:29:59+00:00 | 2026-11-08T02:45:36+00:00 | 2026-11-08T02:45:35+00:00 |
 | [1fd94f6fb4694f3293cee5677b52e6f7](state/batches/1fd94f6fb4694f3293cee5677b52e6f7/batch.json) / review2 | collected / completed | 1 / 1 / 0 | 2026-10-13T16:34:44+00:00 | 2026-10-13T17:49:30+00:00 | 2026-10-13T17:49:30+00:00 |
+| [1fec0a73850f40c4b92dcb915038e021](state/batches/1fec0a73850f40c4b92dcb915038e021/batch.json) / review2 | prepared / not recorded | ? / ? / ? | not recorded | not collected | not recorded |
 | [1ff5d66bef204ac0b6ac4e5530b825c8](state/batches/1ff5d66bef204ac0b6ac4e5530b825c8/batch.json) / translate | collected / completed | 1 / 1 / 0 | 2026-11-10T17:44:21+00:00 | 2026-11-10T17:49:24+00:00 | 2026-11-10T17:49:24+00:00 |
 | [200175e5b6714d90bce71f49c4a73954](state/batches/200175e5b6714d90bce71f49c4a73954/batch.json) / review1 | collected / completed | 1 / 1 / 0 | 2026-10-11T00:41:00+00:00 | 2026-10-11T01:50:04+00:00 | 2026-10-11T01:50:03+00:00 |
 | [20166ab832164afeb5470fb69e70b922](state/batches/20166ab832164afeb5470fb69e70b922/batch.json) / translate | collected / completed | 1 / 1 / 0 | 2026-11-06T22:25:32+00:00 | 2026-11-06T23:06:48+00:00 | 2026-11-06T23:06:47+00:00 |
@@ -6739,7 +6740,7 @@ Provider completion and local collection are separate clocks. Older records with
 | [4317c9e3b66a40ad9a78382a4f2d73f8](state/batches/4317c9e3b66a40ad9a78382a4f2d73f8/batch.json) / translate | collected / completed | 10 / 10 / 0 | 2026-10-01T19:15:42+00:00 | 2026-10-01T19:16:43+00:00 | 2026-10-01T19:16:42+00:00 |
 | [431fec279e484fdab38908c81c5a7654](state/batches/431fec279e484fdab38908c81c5a7654/batch.json) / review1 | collected / completed | 1 / 1 / 0 | 2026-12-04T08:41:23+00:00 | 2026-12-04T09:02:26+00:00 | 2026-12-04T09:02:26+00:00 |
 | [432cf31ff5564afead145237a4a1775e](state/batches/432cf31ff5564afead145237a4a1775e/batch.json) / translate | collected / completed | 1 / 1 / 0 | 2026-10-31T23:55:43+00:00 | 2026-11-01T01:02:37+00:00 | 2026-11-01T01:02:36+00:00 |
-| [432f5984acff40f898ad041bfe4a6bd0](state/batches/432f5984acff40f898ad041bfe4a6bd0/batch.json) / correct | submitted / in_progress | 158 / 146 / 0 | not recorded | not collected | 2026-12-10T06:54:52+00:00 |
+| [432f5984acff40f898ad041bfe4a6bd0](state/batches/432f5984acff40f898ad041bfe4a6bd0/batch.json) / correct | collected / completed | 158 / 158 / 0 | 2026-12-10T07:09:42+00:00 | 2026-12-10T07:11:51+00:00 | 2026-12-10T07:11:34+00:00 |
 | [433425574c474963855092447c4cc43e](state/batches/433425574c474963855092447c4cc43e/batch.json) / correct | collected / completed | 1 / 1 / 0 | 2026-11-14T10:43:13+00:00 | 2026-11-14T10:48:00+00:00 | 2026-11-14T10:48:00+00:00 |
 | [43348df54831418195c9034b8872dfdb](state/batches/43348df54831418195c9034b8872dfdb/batch.json) / review1 | collected / completed | 1 / 1 / 0 | 2026-10-11T12:04:29+00:00 | 2026-10-11T13:05:17+00:00 | 2026-10-11T13:05:17+00:00 |
 | [43422fa75a64424e94f1ddffc0863248](state/batches/43422fa75a64424e94f1ddffc0863248/batch.json) / review1 | collected / completed | 1 / 1 / 0 | 2026-11-02T00:00:21+00:00 | 2026-11-02T00:04:41+00:00 | 2026-11-02T00:04:41+00:00 |
@@ -7019,6 +7020,7 @@ Provider completion and local collection are separate clocks. Older records with
 | [4d806809f5e6453da7f6dd1f4382e306](state/batches/4d806809f5e6453da7f6dd1f4382e306/batch.json) / review1 | collected / completed | 1 / 1 / 0 | 2026-11-06T18:22:57+00:00 | 2026-11-06T18:28:04+00:00 | 2026-11-06T18:28:04+00:00 |
 | [4d9986ac80e042eb9d524817f0be614f](state/batches/4d9986ac80e042eb9d524817f0be614f/batch.json) / review1 | collected / completed | 1 / 1 / 0 | 2026-10-13T21:48:51+00:00 | 2026-10-13T21:59:37+00:00 | 2026-10-13T21:59:36+00:00 |
 | [4da822db438245ba80e884dcdce7f004](state/batches/4da822db438245ba80e884dcdce7f004/batch.json) / review2 | collected / completed | 1 / 1 / 0 | 2026-10-31T12:24:54+00:00 | 2026-10-31T12:30:15+00:00 | 2026-10-31T12:30:14+00:00 |
+| [4db7a9ea608f4cb49e801a51c10cceec](state/batches/4db7a9ea608f4cb49e801a51c10cceec/batch.json) / correct | submitted / in_progress | 106 / 87 / 0 | not recorded | not collected | 2026-12-10T07:12:04+00:00 |
 | [4dbc67d06b60478e9593a1293b8412e1](state/batches/4dbc67d06b60478e9593a1293b8412e1/batch.json) / correct | collected / completed | 1 / 1 / 0 | 2026-10-31T04:26:37+00:00 | 2026-10-31T05:22:01+00:00 | 2026-10-31T05:22:00+00:00 |
 | [4dbec4f4126c41e7a998173dcee25ec1](state/batches/4dbec4f4126c41e7a998173dcee25ec1/batch.json) / correct | collected / completed | 1 / 1 / 0 | 2026-10-31T13:37:40+00:00 | 2026-10-31T16:01:39+00:00 | 2026-10-31T16:01:38+00:00 |
 | [4dc85d918b114c59bc4745fe001b985a](state/batches/4dc85d918b114c59bc4745fe001b985a/batch.json) / correct | collected / completed | 1 / 1 / 0 | 2026-10-16T17:31:34+00:00 | 2026-10-16T17:31:54+00:00 | 2026-10-16T17:31:53+00:00 |
@@ -7106,7 +7108,7 @@ Provider completion and local collection are separate clocks. Older records with
 | [51da796e17524b2cb656a88d3538dec1](state/batches/51da796e17524b2cb656a88d3538dec1/batch.json) / review1 | collected / completed | 1 / 1 / 0 | 2026-11-12T23:28:07+00:00 | 2026-11-13T00:15:39+00:00 | 2026-11-13T00:15:39+00:00 |
 | [51dc4c4aa8534ddb85b98d771a666569](state/batches/51dc4c4aa8534ddb85b98d771a666569/batch.json) / review1 | collected / completed | 1 / 1 / 0 | 2026-10-21T19:05:37+00:00 | 2026-10-21T20:07:12+00:00 | 2026-10-21T20:07:11+00:00 |
 | [51e0cecbd74d4e26a0a63262fb9f9dba](state/batches/51e0cecbd74d4e26a0a63262fb9f9dba/batch.json) / review1 | collected / completed | 26 / 26 / 0 | 2026-12-04T12:57:07+00:00 | 2026-12-04T13:11:23+00:00 | 2026-12-04T13:11:22+00:00 |
-| [51e56d04d07341358401d52402a1c0a0](state/batches/51e56d04d07341358401d52402a1c0a0/batch.json) / correct | submitted / in_progress | 1 / 0 / 0 | not recorded | not collected | 2026-12-10T06:54:52+00:00 |
+| [51e56d04d07341358401d52402a1c0a0](state/batches/51e56d04d07341358401d52402a1c0a0/batch.json) / correct | collected / completed | 1 / 1 / 0 | 2026-12-10T07:11:32+00:00 | 2026-12-10T07:12:05+00:00 | 2026-12-10T07:12:04+00:00 |
 | [51e69c42a7394705b46e804708860859](state/batches/51e69c42a7394705b46e804708860859/batch.json) / correct | collected / completed | 1 / 1 / 0 | 2026-10-17T14:04:25+00:00 | 2026-10-17T14:05:02+00:00 | 2026-10-17T14:05:01+00:00 |
 | [51ecf389cc8a43e0b2311531bb4e01b8](state/batches/51ecf389cc8a43e0b2311531bb4e01b8/batch.json) / correct | collected / completed | 1 / 1 / 0 | 2026-10-31T20:01:43+00:00 | 2026-10-31T21:27:34+00:00 | 2026-10-31T21:27:33+00:00 |
 | [51fb609d2d624c22adf8bf255f849577](state/batches/51fb609d2d624c22adf8bf255f849577/batch.json) / correct | collected / completed | 1 / 1 / 0 | 2026-11-20T03:31:31+00:00 | 2026-11-20T03:37:13+00:00 | 2026-11-20T03:37:12+00:00 |
@@ -7750,7 +7752,7 @@ Provider completion and local collection are separate clocks. Older records with
 | [6ccca7f878854732bb0f8af0b5708505](state/batches/6ccca7f878854732bb0f8af0b5708505/batch.json) / translate | collected / completed | 1 / 1 / 0 | 2026-11-14T22:22:42+00:00 | 2026-11-14T23:28:16+00:00 | 2026-11-14T23:28:16+00:00 |
 | [6cd14f82dafa4fde887d917da9b856bd](state/batches/6cd14f82dafa4fde887d917da9b856bd/batch.json) / correct | collected / completed | 1 / 1 / 0 | 2026-11-20T20:39:15+00:00 | 2026-11-20T20:52:16+00:00 | 2026-11-20T20:52:16+00:00 |
 | [6ce0a3a8a6af4fec80f6310a6cfea989](state/batches/6ce0a3a8a6af4fec80f6310a6cfea989/batch.json) / review1 | collected / completed | 1 / 1 / 0 | 2026-10-16T15:11:35+00:00 | 2026-10-16T17:23:02+00:00 | 2026-10-16T17:23:02+00:00 |
-| [6ce64624b7c3496597aa03a0894aa4df](state/batches/6ce64624b7c3496597aa03a0894aa4df/batch.json) / review1 | submitted / in_progress | 500 / 498 / 0 | not recorded | not collected | 2026-12-10T06:54:52+00:00 |
+| [6ce64624b7c3496597aa03a0894aa4df](state/batches/6ce64624b7c3496597aa03a0894aa4df/batch.json) / review1 | submitted / in_progress | 500 / 498 / 0 | not recorded | not collected | 2026-12-10T07:12:10+00:00 |
 | [6ce6895f83de4419bb355d59efa98835](state/batches/6ce6895f83de4419bb355d59efa98835/batch.json) / translate | collected / completed | 1 / 1 / 0 | 2026-11-01T00:22:44+00:00 | 2026-11-01T01:05:21+00:00 | 2026-11-01T01:05:20+00:00 |
 | [6cfe0ca146b94f3c96c81e84ed20fd8e](state/batches/6cfe0ca146b94f3c96c81e84ed20fd8e/batch.json) / translate | collected / completed | 1 / 1 / 0 | 2026-10-17T09:18:48+00:00 | 2026-10-17T09:22:01+00:00 | 2026-10-17T09:22:01+00:00 |
 | [6d12ad448ec74b8594a35693bc0013e8](state/batches/6d12ad448ec74b8594a35693bc0013e8/batch.json) / review1 | collected / completed | 1 / 1 / 0 | 2026-11-05T05:14:37+00:00 | 2026-11-05T06:35:09+00:00 | 2026-11-05T06:35:08+00:00 |
