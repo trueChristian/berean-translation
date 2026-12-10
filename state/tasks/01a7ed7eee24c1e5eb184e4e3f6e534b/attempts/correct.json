@@ -1,0 +1,32 @@
+{
+  "received_at": "2026-12-10T00:55:20+00:00",
+  "response": {
+    "content": "{\"html\":\"<article data-article-id=\\\"44a6c7b2-3faa-4bbb-80db-2e0accaa191b\\\">\\n  <p>Kila mtu anatamani kujitoa kabisa kwa mtu fulani, kuwa na uhusiano wa kina wa moyoni na mwingine, kupendwa kikamilifu na bila kushiriki na mtu mwingine yeyote.<br>Lakini Mungu anasema hivi kwa kijana Mkristo:</p>\\n  <p>Hapana, si mpaka utosheke, utimizwe na uridhike nami peke yangu; kwa kujitoa kwako kikamilifu na bila kujizuia kwangu; kwa kuwa na uhusiano wa karibu sana, wa kibinafsi na wa pekee nami peke yangu. Si mpaka utambue kwamba ni ndani yangu tu ndipo utapata uridhisho wako. Ndipo utaweza kuwa na uhusiano mkamilifu wa kibinadamu ambao nimekupangia. Hutaunganishwa kamwe na mtu huyo wa pekee mwingine mpaka uunganishwe nami, bila tamaa au shauku nyingine yoyote. Nataka uache kupanga, uache kutamani, na uniruhusu nikupangie mpango wa kusisimua zaidi kwa maisha yako. Nataka uwe na kilicho bora zaidi. Tafadhali niruhusu nikuletee.</p>\\n  <p>Endelea tu kunitazama, ukitarajia mambo makuu zaidi. Endelea kupata uzoefu wa uridhisho ambao ninakupa. Unahitaji kuendelea kusikiliza na kujifunza mambo ninayokuambia. Subiri tu, ndivyo tu. Usiwe na wasiwasi. Usihangaike. Usitazame mambo ambayo wengine wamepata, wala yale niliyowapa. Endelea tu kuniangalia mimi, la sivyo utakosa kuona ninachotaka kukuonyesha. Kisha, utakapokuwa tayari, nitakushangaza kwa upendo ulio wa ajabu zaidi kuliko upendo wowote unaoweza kuuota.</p>\\n  <p>Unaona, mpaka utakapokuwa tayari na yule niliyekukusudia awe tayari, mpaka nyote wawili mridhike nami peke yangu na maisha niliyowaandalia, hamtaweza kuupitia upendo unaodhihirisha uhusiano wenu nami, nao ndio upendo mkamilifu. Na mpendwa, nataka uwe na upendo huu wa ajabu sana. Nataka uone kwa macho yako mwenyewe mfano wa uhusiano wako nami. Nataka ufurahie kimwili na kwa uhalisi muungano wa milele wa uzuri, ukamilifu na upendo.</p>\\n  <p>Ninajitoa kwako. Jua kwamba nakupenda kabisa, kwa moyo wangu wote, kwa maana mimi ni Mungu—amini hilo, na uridhike!</p>\\n</article>\\n\",\"section\":null,\"subtitle\":null,\"title\":\"Kuridhika katika Mungu\"}",
+    "content_bytes": 2067,
+    "content_evidence_truncated": false,
+    "content_sha256": "9b80e84b55d07e4068c8ac5151f25b5bbb307a6e2addd2b41e8a381af10489fc",
+    "finish_reason": "stop",
+    "model": "gpt-6-luna",
+    "outcome": "structured_response",
+    "provider_failure": null,
+    "usage": {
+      "completion_tokens": 841,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 193,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 2089,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 2086,
+        "cached_tokens": 0
+      },
+      "total_tokens": 2930
+    }
+  },
+  "review_attempts": 1,
+  "stage": "correct",
+  "translation_attempts": 2
+}

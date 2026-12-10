@@ -1,0 +1,32 @@
+{
+  "received_at": "2026-12-10T00:55:28+00:00",
+  "response": {
+    "content": "{\"html\":\"<article data-article-id=\\\"388a13e3-6075-4bdd-8dda-1304b5ee92c4\\\">\\n  <p class=\\\"poem\\\"><strong>Wir haben mit unseren Ohren gehört, o Gott, unsere Väter haben uns erzählt,<br>\\nwas du in ihren Tagen, in längst vergangenen Zeiten getan hast.<br>\\nWie du mit deiner Hand die Völker vertrieben und unsere Väter dort eingepflanzt hast;<br>\\nwie du das Volk bedrängt und sie hinausgeworfen hast.<br>\\nDenn nicht mit ihrem eigenen Schwert nahmen sie das Land in Besitz,<br>\\nund auch ihr eigener Arm rettete sie nicht, sondern deine rechte Hand und dein Arm<br>\\nund das Licht deines Angesichts, denn du hattest Wohlgefallen an ihnen.<br>\\nDu bist mein König, o Gott: gebiete Rettung für Jakob.<br>\\nDurch dich werden wir unsere Feinde niederwerfen;<br>\\nin deinem Namen werden wir die zertreten, die sich gegen uns erheben.<br>\\nDenn ich vertraue nicht auf meinen Bogen, und mein Schwert wird mich nicht retten.<br>\\nDoch du hast uns vor unseren Feinden gerettet<br>\\nund die beschämt, die uns hassten.<br>\\nIn Gott rühmen wir uns den ganzen Tag,<br>\\nund preisen deinen Namen für immer.<br>\\nSela.</strong></p>\\n  <p><strong>Psalm 44,1–8.</strong></p>\\n  <figure><img src=\\\"/images/articles/388a13e3-6075-4bdd-8dda-1304b5ee92c4-1.jpg\\\" alt=\\\"Abendsonne erhellt die Wolken\\\"></figure>\\n</article>\\n\\n\",\"section\":null,\"subtitle\":null,\"title\":null}",
+    "content_bytes": 1364,
+    "content_evidence_truncated": false,
+    "content_sha256": "e189f207b1a620c1ca56ffa648465661e3cd9c6ac842d9a8766ba15822814c2a",
+    "finish_reason": "stop",
+    "model": "gpt-6-luna",
+    "outcome": "structured_response",
+    "provider_failure": null,
+    "usage": {
+      "completion_tokens": 581,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 163,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 1722,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 1719,
+        "cached_tokens": 0
+      },
+      "total_tokens": 2303
+    }
+  },
+  "review_attempts": 1,
+  "stage": "correct",
+  "translation_attempts": 2
+}

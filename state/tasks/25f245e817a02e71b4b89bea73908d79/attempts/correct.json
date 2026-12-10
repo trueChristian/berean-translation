@@ -1,0 +1,32 @@
+{
+  "received_at": "2026-12-10T00:55:24+00:00",
+  "response": {
+    "content": "{\"html\":\"<article data-article-id=\\\"2f529a90-827a-4d07-9c2d-1a4aa8fc0eb7\\\">\\n  <figure>\\n    <img src=\\\"/images/articles/2f529a90-827a-4d07-9c2d-1a4aa8fc0eb7-1.jpg\\\" alt=\\\"Männer in einem kleinen Boot auf stürmischer See\\\">\\n  </figure>\\n  <p class=\\\"drop-cap\\\">Das ist zweifellos die Frage, die wir in klagendem Ton stellten: „Wenn du uns liebtest, Herr, dann rette uns.“ Wie schnell begannen sie, an ihm zu zweifeln! Wie schnell waren sie bereit, sich aufzulehnen, obwohl sie ihn Meister nannten! . . . „Kümmert sich Gott darum? Wenn ja, warum rettet er mich nicht? Die Wellen schlagen gegen das Schiff meines Lebens, und es läuft voll Wasser; er weiß, dass ich nicht mehr viel davon ertragen kann. Meister, kümmert es dich nicht, dass wir umkommen?“</p>\\n  <p>. . . So etwas wie ein Naturgesetz, das von selbst wirkt, gibt es nicht. Hinter jedem wirkenden Gesetz steht die Macht Gottes, und wenn wir vom Naturgesetz sprechen, beschreiben wir die Art und Weise, wie Gott wirkt. . . . Gott lässt die gewöhnlichen Gesetze der Zerstörung im Bereich des menschlichen Körpers weiterhin wirken. . . Er steht hinter jedem Gesetz, das er je geschaffen hat. Deshalb wirst du feststellen, dass so mancher Christ, der Zeiten unsäglichen Leidens und großer Not durchgemacht hat, diese Frage plötzlich geändert hat: „Meister, kümmert es dich nicht, dass ich umkomme?“ und sagen konnte: „Der Herr hat es getan; er soll tun, was in seinen Augen gut ist.“ Denn er hat erkannt, dass Gott nicht zulässt, dass der Sturm eines seiner Kinder überwältigt, ohne dass er einen Zweck damit verfolgt.</p>\\n  <p>. . . Gold kommt in den Schmelzofen, weil es Gold ist und geläutert werden muss; Abfall wirft man nicht in einen solchen Ofen. Getreide wird gedroschen, weil es Getreide ist, aber Unkraut macht man sich damit nicht die Mühe. Ein Diamant von außergewöhnlicher Schönheit und Qualität wird viel stärker geschliffen als jeder andere Stein, weil sein Besitzer noch mehr von seiner Schönheit hervorbringen möchte (Learning to Live, S. 50–52).</p>\\n  <p>Darum will ich mich am liebsten meiner Schwachheiten rühmen, damit die Kraft Christi auf mir ruhe“ (2. Korinther 12,9).</p>\\n</article>\\n\",\"section\":null,\"subtitle\":\"Kümmert sich Jesus darum?\",\"title\":\"Ein sinkendes Schiff\"}",
+    "content_bytes": 2307,
+    "content_evidence_truncated": false,
+    "content_sha256": "2ecf2a8a7330747ff04000ebf9942c8b803f0c25d7125eb869d40373d0918d5d",
+    "finish_reason": "stop",
+    "model": "gpt-6-luna",
+    "outcome": "structured_response",
+    "provider_failure": null,
+    "usage": {
+      "completion_tokens": 841,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 213,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 2211,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 2208,
+        "cached_tokens": 0
+      },
+      "total_tokens": 3052
+    }
+  },
+  "review_attempts": 1,
+  "stage": "correct",
+  "translation_attempts": 2
+}
