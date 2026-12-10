@@ -2,6 +2,7 @@
 from __future__ import annotations
 
 import copy
+from datetime import datetime, timezone
 import shutil
 import tempfile
 import unittest
@@ -79,15 +80,19 @@ class ReviewDiagnosticsTests(unittest.TestCase):
         self.state.write(self.raw_path, attempt)
 
     def immutable_bytes(self):
+        generated = {'state/automatic-status.json', 'state/monthly-budget-status.json'}
         return {path.relative_to(self.root).as_posix(): path.read_bytes()
                 for name in ('state', 'content')
                 for path in self.state.path(name).rglob('*')
-                if path.is_file() and path.name != 'automatic-status.json'}
+                if path.is_file() and path.relative_to(self.root).as_posix() not in generated}
 
     def assert_first_not_classified(self):
         self.assertNotIn(self.identity, {item['task_id'] for item in self.diagnostics()})
 
-    def test_actual_49_and_32_findings_preserve_hashes_publication_decisions_and_task_bytes(self):
+    @patch('berean_translation.state.datetime', wraps=datetime)
+    def test_actual_49_and_32_findings_preserve_hashes_publication_decisions_and_task_bytes(self, report_clock):
+        # Continuous budget accrual makes report identity meaningful at equal times.
+        report_clock.now.return_value = datetime(2026, 12, 10, tzinfo=timezone.utc)
         before = self.immutable_bytes()
         published = self.state.projection(self.config)
         recovery = frontier(self.config, self.state, self.state.tasks())
@@ -121,7 +126,9 @@ class ReviewDiagnosticsTests(unittest.TestCase):
         self.assertEqual(self.immutable_bytes(), before)
         self.assertEqual(self.state.read('index.json'), published)
         self.assertEqual(self.state.read('RECOVERY.json'), recovery)
-        generated = {name: self.state.path(name).read_bytes() for name in ('STATUS.md', 'index.json', 'RECOVERY.json')}
+        generated = {name: self.state.path(name).read_bytes() for name in (
+            'STATUS.md', 'index.json', 'RECOVERY.json',
+            'state/automatic-status.json', 'state/monthly-budget-status.json')}
         self.state.derive(self.config)
         self.assertEqual(generated, {name: self.state.path(name).read_bytes() for name in generated})
         self.assertEqual(self.immutable_bytes(), before)

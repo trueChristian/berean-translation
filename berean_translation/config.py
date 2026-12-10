@@ -75,6 +75,10 @@ class Config:
             raise ContractError('Automatic collection continuation must be boolean')
         from .submission_pacing import configure as configure_submission_pacing
         configure_submission_pacing(self)
+        monthly = self.runtime.get('monthly_budget_usd')
+        if monthly is not None and (type(monthly) not in (int, float)
+                or not math.isfinite(monthly) or monthly <= 0):
+            raise ContractError('Monthly budget must be null or a finite positive USD amount')
         from .autonomous import policy as autonomous_policy
         automatic = autonomous_policy(self)
         if type(self.runtime.get('automatic_new_translation')) is not bool or (self.runtime['automatic_new_translation'] and not automatic['enabled']):

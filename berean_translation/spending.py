@@ -1,8 +1,10 @@
-"""Provider-managed spending policy; repository cost records are informational.
+"""Historical campaign spending authority and immutable authorization records.
 
 The owner removed all repository monetary limits on 2026-10-29. Historical
 authorizations and estimates remain immutable evidence, never renewed balances.
 This policy does not relax content, identity, cancellation or submission checks.
+The December 10 shared calendar-month gate is implemented by monthly_budget;
+it applies to new purchases without rewriting these older campaign records.
 """
 from .common import ContractError, json_hash, money
 

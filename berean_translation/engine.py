@@ -1,4 +1,4 @@
-"""Resumable translation state machine with provider-managed spending.
+"""Resumable translation state machine with shared calendar-month spending pace.
 
 Manual and authorized source-refresh requests are immutable queue entries. Only the serialized worker mutates
 campaign/task/batch records. Checkpoints precede every potentially billable
@@ -7,6 +7,7 @@ Batch creation. Uncertain submissions are reconciled, never blindly retried.
 from __future__ import annotations
 import copy
 from datetime import datetime, timedelta, timezone
+from decimal import Decimal
 import math
 import re
 from collections import defaultdict
@@ -20,7 +21,7 @@ from .state import State, TERMINAL
 from .publication_cache import PublicationIndexInputs
 from .provider import BatchCreationBlocked, BatchCreationDeferred
 from . import downstream, autonomous, stage_budget, manual_admission
-from . import plain_policy, spending, submission_pacing
+from . import monthly_budget, plain_policy, spending, submission_pacing
 from .attempts import archive, decision
 
 BATCH_TERMINAL = {'completed','failed','expired','cancelled'}
@@ -550,6 +551,11 @@ class Engine:
 
     def recover(self, batch):
         manual_admission.validate_campaign(self.state, batch['campaign'])
+        campaign = self.state.read(f'state/campaigns/{batch["campaign"]}.json')
+        if campaign.get('cancel_requested'):
+            # Cancellation may have committed before its per-batch checkpoint.
+            # Reconcile the possible purchase, retaining the owner's decision.
+            batch['cancel_requested'] = True
         batch['last_reconciled_at'] = now()
         try:
             matches = self.provider.find(batch['id'])
@@ -605,6 +611,8 @@ class Engine:
         campaign = self.state.read(f'state/campaigns/{batch["campaign"]}.json')
         from .review_contract import frozen_version
         frozen_version(campaign)
+        if self.cancel_uncreated_batch(batch):
+            return
         if self.exclude_protected_prepared(batch):
             return
         campaign = self.state.read(f'state/campaigns/{batch["campaign"]}.json')
@@ -631,6 +639,8 @@ class Engine:
             raise ContractError('Persisted batch payload was changed; refusing submission')
         if submission_pacing.defer(self, batch):
             return
+        if self.partition_for_monthly_budget(batch, continue_work=continue_work):
+            return
         if not may_continue(continue_work):
             return
         if not batch.get('input_file_id'):
@@ -651,9 +661,14 @@ class Engine:
             self.checkpoint('runtime: persist OpenAI input file before creating a batch')
         if self.exclude_protected_prepared(batch):
             return  # A checkpoint may have incorporated a concurrent human edit.
+        if self.cancel_uncreated_batch(batch):
+            return
         if not may_continue(continue_work):
             return  # Prepared + uploaded is safe to resume without another upload.
         if submission_pacing.defer(self, batch):
+            return
+        if not monthly_budget.reserve(self, batch):
+            self.wait_for_monthly_budget(batch, monthly_budget.batch_cost(self.state, batch))
             return
         # Do not yield between intent and its result checkpoint. A durable intent
         # without a create response must take the conservative reconciliation path.
@@ -663,7 +678,28 @@ class Engine:
         self.checkpoint('runtime: record batch submission intent before the billable request')
         if self.exclude_protected_prepared(batch, before_create=True):
             return  # The intent push incorporated an edit; create has not been called.
+        if self.cancel_uncreated_batch(batch, before_create=True):
+            return
         manual_admission.validate_campaign(self.state, batch['campaign'])
+        if self.config.runtime.get('monthly_budget_usd') is not None:
+            checked_at = datetime.fromisoformat(now()).astimezone(timezone.utc)
+            intent_at = datetime.fromisoformat(batch['submission_started_at']).astimezone(timezone.utc)
+            financial = monthly_budget.snapshot(self.config, self.state, at=checked_at)
+            changed_period = checked_at.strftime('%Y-%m') != intent_at.strftime('%Y-%m') or checked_at < intent_at
+            if (changed_period or financial['issues']
+                    or Decimal(financial['committed_usd']) > Decimal(financial['released_usd'])):
+                # We are still before provider.create, so this is proven absence,
+                # not resolution of an uncertain provider outcome. Preserve the
+                # intent and its reservation before making it safely resumable.
+                batch.setdefault('uncreated_submission_intents', []).append({
+                    'submission_started_at': batch['submission_started_at'],
+                    'closed_at': checked_at.isoformat(),
+                    'reason': 'monthly_budget_period_changed' if changed_period else 'monthly_budget_allowance_changed'})
+                batch['status'] = 'prepared'
+                batch.pop('submission_started_at')
+                self.state.save_batch(batch)
+                self.checkpoint('runtime: defer a proven uncreated batch after its monthly allowance changed')
+                return
         try:
             remote = self.provider.create(batch['input_file_id'],batch['id'],batch['campaign'])
             batch.update(remote_id=remote['id'],status='submitted')
@@ -712,6 +748,113 @@ class Engine:
         submission_pacing.record(self, batch, at=now())
         self.state.save_batch(batch)
         self.checkpoint('runtime: persist OpenAI batch identity or uncertain-submission state')
+
+    def cancel_uncreated_batch(self, batch, *, before_create=False):
+        """Honor a durable cancellation, including one imported by a checkpoint.
+
+        The before_create path is called only by this invocation immediately
+        after its intent checkpoint, before the provider has been called.
+        Earlier uncertain outcomes remain on submit's reconciliation path.
+        """
+        campaign = self.state.read(f'state/campaigns/{batch["campaign"]}.json')
+        if campaign.get('dry_run'):
+            return True
+        if not (campaign.get('cancel_requested') or batch.get('cancel_requested')):
+            return False
+        fresh = before_create and batch['status'] == 'submitting'
+        if (batch.get('remote_id') or (not fresh and
+                (batch['status'] != 'prepared' or batch.get('submission_started_at')))):
+            raise ContractError('A potentially created batch must reconcile before cancellation')
+        for identity in batch['tasks']:
+            task = self.state.read(f'state/tasks/{identity}/task.json')
+            if task.get('batch') == batch['id'] and task['status'] not in TERMINAL:
+                self.finish(task, 'cancelled', 'Cancelled by explicit owner request')
+        batch.update(status='cancelled_before_submission', cancel_requested=True)
+        if fresh:
+            batch['create_not_called'] = True
+        self.state.save_batch(batch)
+        self.checkpoint('runtime: honor persisted cancellation before creating a paid batch')
+        return True
+
+    def wait_for_monthly_budget(self, batch, cost):
+        """Keep a prepared request resumable without consuming another attempt."""
+        status = monthly_budget.snapshot(self.config, self.state, cost=cost)
+        if not status['enabled'] or status['affordable']:
+            batch.pop('monthly_budget_wait', None)
+            return False
+        waiting = {'required_usd': str(cost), 'next_eligible_at': status['next_eligible_at'],
+                   'issues': status['issues']}
+        if batch.get('monthly_budget_wait') != waiting:
+            batch['monthly_budget_wait'] = waiting
+            self.state.save_batch(batch)
+        return True
+
+    def partition_for_monthly_budget(self, batch, *, continue_work=None):
+        """Fit existing unpaid payloads to released credit, preserving their bytes."""
+        status = monthly_budget.snapshot(self.config, self.state)
+        if not status['enabled']:
+            return False
+        if status['issues']:
+            self.wait_for_monthly_budget(batch, batch['reserved_usd'])
+            return True
+        costs = monthly_budget.request_costs(self.state, batch)
+        total = sum(costs.values(), Decimal(0))
+        if total <= Decimal(status['available_usd']):
+            batch.pop('monthly_budget_wait', None)
+            return False
+        identities, cost = [], Decimal(0)
+        for identity in batch['custom_ids']:
+            if cost + costs[identity] > Decimal(status['available_usd']):
+                break
+            identities.append(identity)
+            cost += costs[identity]
+        if not identities:
+            self.wait_for_monthly_budget(batch, costs[batch['custom_ids'][0]])
+            return True
+        if (batch['status'] != 'prepared' or batch.get('remote_id')
+                or batch.get('submission_started_at')):
+            raise ContractError('Only a proven never-created batch may be partitioned for monthly pacing')
+        payload = self.state.path(f'state/batches/{batch["id"]}/input.jsonl').read_bytes()
+        if digest(payload) != batch['payload_sha256']:
+            raise ContractError('Persisted batch payload changed before monthly partition')
+        rows = payload.splitlines(keepends=True)
+        ordered = [loads(row)['custom_id'] for row in rows]
+        if ordered != batch['custom_ids']:
+            raise ContractError('Monthly partition requires exact ordered request identities')
+        if batch['tasks'] != [identity.rsplit(':', 1)[0] for identity in ordered]:
+            raise ContractError('Monthly partition task identities disagree with its payload')
+        original_tasks = {identity: self.state.read(f'state/tasks/{identity}/task.json')
+                          for identity in batch['tasks']}
+        if any(not task or task.get('batch') != batch['id'] or task.get('status') != 'in_batch'
+               or task.get('stage') != batch['stage'] for task in original_tasks.values()):
+            raise ContractError('Monthly partition cannot transfer another batch or task attempt')
+        children = []
+        for portion in (rows[:len(identities)], rows[len(identities):]):
+            child_ids = [loads(row)['custom_id'] for row in portion]
+            child_tasks = [identity.rsplit(':', 1)[0] for identity in child_ids]
+            child_payload = b''.join(portion)
+            child_id = uuid4().hex
+            child = {key: copy.deepcopy(batch[key]) for key in ('campaign', 'stage', 'model')}
+            child.update(id=child_id, status='prepared', created_at=now(), tasks=child_tasks,
+                         custom_ids=child_ids, payload_sha256=digest(child_payload),
+                         reserved_usd=float(sum((costs[identity] for identity in child_ids), Decimal(0))),
+                         input_file_id=None, remote_id=None, budget_partition_parent=batch['id'])
+            write_text(self.state.path(f'state/batches/{child_id}/input.jsonl'), child_payload.decode('utf-8'))
+            self.state.save_batch(child)
+            children.append(child)
+            for identity in child_tasks:
+                task = original_tasks[identity]
+                task['batch'] = child_id
+                self.state.save_task(task)
+        batch.update(status='cancelled_before_submission',
+                     budget_partition_children=[child['id'] for child in children])
+        batch.pop('monthly_budget_wait', None)
+        self.state.save_batch(batch)
+        # Original payload, uploaded file identity, campaign reservation and task
+        # attempt counters remain intact. These children reuse those attempts.
+        self.checkpoint('runtime: partition unpaid batch within the released monthly allowance')
+        self.submit(children[0], continue_work=continue_work)
+        return True
 
     def exclude_protected_prepared(self, batch, *, before_create=False):
         """Partition an unsubmitted payload without another attempt or reservation."""
@@ -767,7 +910,8 @@ class Engine:
         collected = 0
         downstream.validate_history(self.config, self.state, {t['id']:t for t in self.state.tasks()})
         batches = self.state.batches()
-        paced = bool(submission_pacing.interval(self.config))
+        paced = (bool(submission_pacing.interval(self.config))
+                 or self.config.runtime.get('monthly_budget_usd') is not None)
         if continue_work is not None or paced:
             # A bounded pass must not repeatedly spend its whole window on the
             # same slow prefix. A worker visit is separate from provider polling
@@ -782,6 +926,12 @@ class Engine:
                 break
             if batch['status'] not in ('prepared','submitting','submission_unknown','submitted','cancelling'):
                 continue
+            campaign = self.state.read(f'state/campaigns/{batch["campaign"]}.json')
+            if campaign.get('cancel_requested') and not batch.get('cancel_requested'):
+                # Resume a cancellation interrupted after its campaign flag was
+                # persisted, before polling or accepting any already-paid result.
+                batch['cancel_requested'] = True
+                self.state.save_batch(batch)
             if continue_work is not None:
                 batch['last_collector_visit_at'] = now()
                 self.state.save_batch(batch)
@@ -883,6 +1033,21 @@ class Engine:
             return 0
         if not submission_pacing.ready(self.config, self.state):
             return 0
+        budget = monthly_budget.snapshot(self.config, self.state)
+        if budget['enabled']:
+            if budget['issues'] or Decimal(budget['available_usd']) <= 0:
+                return 0
+            # Already prepared work keeps its place. Otherwise cheap new work
+            # could continually spend the credit needed by an older request.
+            for pending in self.state.batches():
+                if pending['status'] != 'prepared':
+                    continue
+                owner = self.state.read(f'state/campaigns/{pending["campaign"]}.json')
+                if (not owner.get('cancel_requested') and not owner.get('dry_run')
+                        and (not owner.get('autonomous') or autonomous.enabled(self.config))
+                        and (not owner.get('downstream_recovery')
+                             or downstream.submission_enabled(self.config, owner))):
+                    return 0
         limit = self.config.runtime['max_batches_per_tick'] if max_batches is None else max_batches
         task_list = self.state.tasks()
         downstream.validate_history(self.config, self.state, {t['id']:t for t in task_list})
@@ -918,6 +1083,12 @@ class Engine:
                     for task in tasks:
                         self.finish(task,'cancelled','Campaign cancelled by owner')
                     break
+                budget = monthly_budget.snapshot(self.config, self.state)
+                if budget['enabled'] and (budget['issues'] or Decimal(budget['available_usd']) <= 0):
+                    return prepared_count
+                available = Decimal(budget['available_usd']) if budget['enabled'] else None
+                selected_cost = Decimal(0)
+                budget_waiting = False
                 selected, lines, costs, size = [],[],[],0
                 # No checkpoint or external operation occurs while constructing
                 # this payload. Reuse the coherent source inventory and frozen
@@ -962,8 +1133,16 @@ class Engine:
                         self.finish(task,'not_ready','Single request exceeds batch byte limit'); tasks.pop(0); continue
                     if size+len(raw) > self.config.runtime['max_batch_bytes']:
                         break
+                    if available is not None and selected_cost + Decimal(str(cost)) > available:
+                        budget_waiting = True
+                        break
+                    selected_cost += Decimal(str(cost))
                     selected.append(task); lines.append(raw); costs.append(cost); size += len(raw); tasks.pop(0)
                 if not selected:
+                    # Let credit accrue for this request instead of starving a
+                    # stronger or longer translation behind cheaper new work.
+                    if budget_waiting:
+                        return prepared_count
                     break
                 batch_id = uuid4().hex
                 payload = b''.join(lines)
@@ -983,6 +1162,8 @@ class Engine:
                 self.checkpoint('runtime: reserve task identities and record cost estimates before OpenAI submission')
                 self.submit(batch, continue_work=continue_work)
                 prepared_count += 1
+                if budget['enabled'] and batch['status'] == 'prepared':
+                    return prepared_count
         return prepared_count
 
     def cancel_campaign(self, identity):
@@ -1032,6 +1213,8 @@ class Engine:
         manual_admission.restore_orphans(self.state)
         self.state.sync_human_reviews(self.gitstore)
         spending.record(self)
+        if monthly_budget.ensure_policy(self):
+            self.checkpoint('runtime: record the owner-approved shared monthly spending pace')
         if not discover_only and may_continue(continue_work):
             self.retire_legacy_unsubmitted(continue_work=continue_work)
             # Already-funded results progress even if the English scan fails.

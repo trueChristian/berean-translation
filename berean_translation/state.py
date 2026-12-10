@@ -381,7 +381,7 @@ class State:
                      f'newly published: {last_collection.get("newly_published", 0)}; '
                      f'stop reason: {collection.get("stop_reason", "not recorded")}; '
                      f'submitted batches remaining: {collection.get("submitted_batches", "not recorded")}.', '']
-        from . import submission_pacing
+        from . import monthly_budget, submission_pacing
         spacing = submission_pacing.interval(config)
         if spacing:
             next_submission = submission_pacing.next_submission(config, self)
@@ -389,6 +389,28 @@ class State:
                      + (f'The next interval opens at {next_submission.isoformat()}. '
                         if next_submission else 'No prior submission is recorded. ')
                      + 'Collection, reconciliation and publication continue during this interval.', '']
+        budget_at = datetime.now(timezone.utc)
+        budget = monthly_budget.snapshot(config, self, at=budget_at)
+        if budget['enabled']:
+            budget['observed_at'] = budget_at.isoformat()
+            self.write('state/monthly-budget-status.json', budget)
+            rows += ['## Monthly spending pace', '',
+                     f'UTC month: {budget["period"]}. Monthly limit: ${budget["monthly_limit_usd"]}. '
+                     'Allowance is released continuously across the actual calendar month.',
+                     f'Released so far: ${budget["released_usd"]}. '
+                     f'Recorded usage at frozen prices: ${budget["priced_usage_usd"]}. '
+                     f'Unresolved request reservations: ${budget["reserved_usd"]}.',
+                     f'Available for a new request: ${budget["available_usd"]}. '
+                     f'Remaining monthly headroom: ${budget["remaining_usd"]}.',
+                     'Reservations are conservative potential charges, not a provider invoice. '
+                     'Collection, reconciliation and publication continue while new purchases wait.',
+                     f'Calculated at {budget["observed_at"]}. '
+                     '[Detailed allowance and accounting diagnostics](state/monthly-budget-status.json).', '']
+            if budget['issues']:
+                rows += ['New paid submissions are blocked by incomplete accounting evidence; '
+                         'inspect the detailed diagnostics above. Already-paid results remain collectable.', '']
+        elif self.read('state/monthly-budget-status.json') is not None:
+            self.write('state/monthly-budget-status.json', budget)
         backoff = self.read('state/provider-backoff.json', {})
         if (backoff.get('retry_not_before') and generated_at != 'not recorded'
                 and datetime.fromisoformat(backoff['retry_not_before']) > datetime.fromisoformat(generated_at)):
@@ -444,8 +466,9 @@ class State:
         recovery_frontier = autonomous.frontier(config, self, tasks, work_summary=work)
         self.write('RECOVERY.json', recovery_frontier)
         self.write('state/automatic-status.json', {
-            'budget_enforcement': 'none',
+            'budget_enforcement': recovery_frontier['budget_enforcement'],
             'spending_policy': recovery_frontier['spending_policy'],
+            **({'monthly_budget': budget} if budget['enabled'] else {}),
             'allocated_usd': recovery_frontier['committed_usd'],
             'approved_total_usd': recovery_frontier['approved_total_usd'],
             'pending_requests': work['pending_automatic_requests'],
@@ -455,7 +478,8 @@ class State:
                 f'Automatic policy enabled: {autonomous.enabled(config)}. '
                 'Scheduled discovery and collection create missing work across the whole archive and all configured languages. '
                 'Disable repository Actions to stop starting work; already submitted provider batches may finish.',
-                'Spending is managed by the owner at the AI provider. No repository monetary limits apply to new or existing work.',
+                ('Every new paid batch shares the monthly allowance described above.' if budget['enabled'] else
+                 'Spending is managed by the owner at the AI provider. No repository monetary limits apply to new or existing work.'),
                 f'Historical commitments and outstanding cost estimates: ${recovery_frontier["committed_usd"]:.6f}. '
                 'These records are informational, not a spending allowance or provider balance.',
                 'Usage is provider-reported and priced at frozen rates, not invoice reconciliation.',
@@ -468,7 +492,9 @@ class State:
                  'Allocations are not recycled after failure or cancellation.',
                  f'Separately authorized manual workflow allocations: ${funding["manual_workflow_usd"]:.6f} '
                  f'across {funding["manual_workflow_count"]} accepted runs. '
-                 'Historical monetary limits are preserved as audit data and no longer restrict processing.',
+                 + ('Historical per-campaign allocations remain audit data. Current global spending controls apply to new purchases.'
+                  if budget['enabled'] else
+                  'Historical monetary limits are preserved as audit data and no longer restrict processing.'),
                  '[Recovery frontier](RECOVERY.json) lists missing work, admission holds, latest task outcomes '
                  'and explicit blocking reasons. It is a derived report, not spending authority.',
                  ' | '.join(f'{reason}: {count}' for reason, count in recovery_frontier['counts'].items()),

@@ -17,6 +17,7 @@
   "max_result_bytes": 1000000,
   "max_batches_per_tick": null,
   "batch_submission_interval_seconds": 180,
+  "monthly_budget_usd": 120,
   "max_pending_campaigns_per_tick": null,
   "english_route": "/en/articles/{article_id}/",
   "prompt_version": "2.0.0",
