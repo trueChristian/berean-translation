@@ -5,7 +5,6 @@
   "autonomous_recovery": true,
   "base_html_sha256": null,
   "base_metadata_sha256": null,
-  "batch": "367e53150bd04d449ce04c200b7baba4",
   "campaign": "auto-6e58579a818e7c3171d2bbb79c86924eb1c95e81793a4f3abfa93e3bfdf6a5f0",
   "created_at": "2026-12-04T12:59:01+00:00",
   "events": [
@@ -28,9 +27,30 @@
         },
         "total_tokens": 11105
       }
+    },
+    {
+      "model": "gpt-6.1-sol",
+      "stage": "correct",
+      "usage": {
+        "completion_tokens": 4830,
+        "completion_tokens_details": {
+          "accepted_prediction_tokens": 0,
+          "audio_tokens": 0,
+          "reasoning_tokens": 51,
+          "rejected_prediction_tokens": 0
+        },
+        "prompt_tokens": 10723,
+        "prompt_tokens_details": {
+          "audio_tokens": 0,
+          "cache_write_tokens": 9688,
+          "cached_tokens": 1032
+        },
+        "total_tokens": 15553
+      }
     }
   ],
-  "failure_kind": "structured_response",
+  "failure": "HTML structure, IDs, links, or immutable attributes changed; first difference at signature[26]: source /article[1]/ul[1]/li[3]/em[1] ('end', 'em'); translation /article[1]/ul[1]/li[3]/em[1]/strong[3] ('start', 'strong', ())",
+  "failure_kind": "invalid_result",
   "findings": [
     {
       "location": "translation.html, erste Schriftstellenliste, 1. Timotheus 2,11-14",
@@ -89,6 +109,7 @@
       "translation_quote": "Hinweis der Redakteurin:"
     }
   ],
+  "finished_at": "2026-12-10T01:57:03+00:00",
   "id": "c022fb5edcecb91d1b765c82d4c74a4b",
   "issue_id": "1a7070c9-fd4f-546b-a220-f267ddb8cf5f",
   "language": "deu",
@@ -196,8 +217,8 @@
     "total_reserved_usd": 0.783322,
     "version": 1
   },
-  "status": "in_batch",
+  "status": "not_ready",
   "translation_attempts": 1,
   "translation_key": "ad61f4b9009ceb692738e67bfe8cebef4cb378ea1ea96cae5a9794b4be22a0d2",
-  "translation_model_actual": "gpt-5-mini-2025-08-07"
+  "translation_model_actual": "gpt-6.1-sol"
 }
