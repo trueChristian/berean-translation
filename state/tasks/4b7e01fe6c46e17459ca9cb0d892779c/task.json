@@ -1,0 +1,331 @@
+{
+  "article_id": "3feab4dd-c830-4ead-ad57-24d853847088",
+  "automatic_previous_task": "402dd8ba67c8cb6a38ccb87d50fc56ac",
+  "autonomous": true,
+  "autonomous_recovery": true,
+  "base_html_sha256": null,
+  "base_metadata_sha256": null,
+  "campaign": "auto-f4a3035db2cd1e09d4b7d3adc638175d2da1bec72821442d8a32de378e2ec863",
+  "created_at": "2026-12-10T04:24:24+00:00",
+  "events": [],
+  "findings": [
+    {
+      "location": "html, paragraph 1",
+      "severity": "major",
+      "source_quote": "hold sway over their fellow man",
+      "suggested_fix": "החליפו את „לשלוט על סמכיהם” ב„לשלוט בבני אדם אחרים”.",
+      "translation_quote": "לשלוט על סמכיהם"
+    },
+    {
+      "location": "html, paragraph 3",
+      "severity": "major",
+      "source_quote": "a full 1500 years earlier",
+      "suggested_fix": "החליפו ב„אלף וחמש מאות שנים תמימות קודם לכן”.",
+      "translation_quote": "לפני כמאה וחמש־מאות שנים"
+    },
+    {
+      "location": "html, paragraph 4",
+      "severity": "major",
+      "source_quote": "students, clergy, and commoners",
+      "suggested_fix": "החליפו את „תלמידים, אנשי רוח ואזרחים פשוטים” ב„תלמידים, אנשי כמורה ופשוטי עם”.",
+      "translation_quote": "תלמידים, אנשי רוח ואזרחים פשוטים"
+    },
+    {
+      "location": "html, paragraph 5",
+      "severity": "major",
+      "source_quote": "he was drowned in the River Limmat",
+      "suggested_fix": "כתבו „הוא הוטבע בנהר הלימט”.",
+      "translation_quote": "הוא נחנק למוות בנהר הלימט"
+    },
+    {
+      "location": "html, paragraph 8",
+      "severity": "major",
+      "source_quote": "the small castle, Wadenswil",
+      "suggested_fix": "תקנו את שם הטירה ל„ודנסוויל”.",
+      "translation_quote": "לטירה הקטנה ודנצוויביל"
+    },
+    {
+      "location": "html, paragraph 8",
+      "severity": "major",
+      "source_quote": "Bachman, a smith and well-known troublemaker, who had also been recently converted",
+      "suggested_fix": "כתבו „באכמן, נפח ועושה צרות ידוע, שגם הוא הצטרף לאחרונה לאמונה האנאבפטיסטית”. אין מדובר בגיור ליהדות.",
+      "translation_quote": "באכמן, נפח ומרושע ידוע, שגם הוא התגייר לאחרונה"
+    },
+    {
+      "location": "html, paragraph 8",
+      "severity": "major",
+      "source_quote": "a namesake of the original re-baptizer",
+      "suggested_fix": "החליפו את „נושא שם של אותו מחרטט־טבילה המקורי” ב„בעל אותו שם כמו המטביל מחדש המקורי”.",
+      "translation_quote": "נושא שם של אותו מחרטט־טבילה המקורי"
+    },
+    {
+      "location": "html, paragraph 8",
+      "severity": "major",
+      "source_quote": "causing ripples in the attendance of rural parishes ... Dropping attendance presented several difficulties",
+      "suggested_fix": "תקנו ל„דבר שהשפיע על מספר המשתתפים בקהילות הכפריות של הכנסייה הפרוטסטנטית. הירידה במספר המשתתפים הציבה כמה קשיים בפני השלטון המשותף של הכנסייה והמדינה.”",
+      "translation_quote": "מה שגרם לפיח בכמות המצקיעים ... ירידה בהשתתפות הכניסה הציגה קשיים"
+    },
+    {
+      "location": "html, paragraph 9",
+      "severity": "major",
+      "source_quote": "drew vast funds from its parishioners",
+      "suggested_fix": "כתבו „קיבלה סכומי כסף עצומים מבני קהילותיה”; המקור אינו מציין מעשרות או אזרחים.",
+      "translation_quote": "שאבה כספים עצומים ממעשרות אזרחיה"
+    },
+    {
+      "location": "html, paragraph 10",
+      "severity": "major",
+      "source_quote": "the forests, barns, and even Hans Landis’ home",
+      "suggested_fix": "החליפו את „אשנבים” ב„אסמים”.",
+      "translation_quote": "כיערות, אשנבים, ואף ביתו של הנס לנדיס"
+    },
+    {
+      "location": "html, paragraphs 10 and 18",
+      "severity": "major",
+      "source_quote": "Deacon Jacob Isler",
+      "suggested_fix": "בשני המקומות החליפו את „השדכן יעקב איזלר” ב„הדיאקון יעקב איזלר”.",
+      "translation_quote": "השדכן יעקב איזלר"
+    },
+    {
+      "location": "html, paragraph 11",
+      "severity": "major",
+      "source_quote": "referring to them as “subjects” ... “you separated from our church and … started a separate sect.”",
+      "suggested_fix": "החליפו את „נושבים” ב„נתינים”, ואת הציטוט השני ב„נפרדתם מכנסייתנו ו... הקמתם כת נפרדת”.",
+      "translation_quote": "כ\"נושבים\" ... \"הפרדתם מעמנו ואתם ... התחלתם כת זרוע נפרדת.\""
+    },
+    {
+      "location": "html, paragraph 12",
+      "severity": "major",
+      "source_quote": "questioning their interest ... “nothing else than what Christ taught and what the apostles wrote.”",
+      "suggested_fix": "כתבו „לפני ששאל מדוע הם מתעניינים באמונות האנאבפטיסטים, שכן לדבריו כבר שמעו אותן פעמים רבות”; תקנו את הציטוט ל„אינה אלא מה שהמשיח לימד ומה שכתבו השליחים”.",
+      "translation_quote": "לפני שהתעניין בעמדתם ... \"שום דבר אחר ממה שיש ליח המשיח ללמד ומה שכתבו השליחים.\""
+    },
+    {
+      "location": "html, paragraph 14",
+      "severity": "major",
+      "source_quote": "one of the local rowdies",
+      "suggested_fix": "החליפו את „כאחד מהשרברים המקומיים” ב„כאחד מהבריונים המקומיים”.",
+      "translation_quote": "כאחד מהשרברים המקומיים"
+    },
+    {
+      "location": "html, paragraph 15",
+      "severity": "major",
+      "source_quote": "ending with this quote from Sirach: “Whoever stirs in pitch will be smudged.”",
+      "suggested_fix": "כתבו „וסיימה בציטוט מבן סירא: ׳כל הבוחש בזפת יתלכלך.׳”",
+      "translation_quote": "וסיממה בציטוט מהספר סיראכ: \"כל המעורב בחמר יתלכלך.\""
+    },
+    {
+      "location": "html, paragraph 16",
+      "severity": "major",
+      "source_quote": "contention flaring around communion",
+      "suggested_fix": "החליפו את „סביב ההודאה בקומוניון” ב„סביב סעודת האדון”.",
+      "translation_quote": "סביב ההודאה בקומוניון"
+    },
+    {
+      "location": "html, paragraph 18",
+      "severity": "major",
+      "source_quote": "repeatedly cajoled, interrogated, and threatened",
+      "suggested_fix": "כתבו „ושוב ושוב ניסו לשדלם, חקרו אותם ואיימו עליהם”.",
+      "translation_quote": "ונחקרו, עוררו ותוחנכו שוב ושוב"
+    },
+    {
+      "location": "html, paragraphs 18–20",
+      "severity": "major",
+      "source_quote": "sentenced as galley slaves to row aboard the ships of France ... sentencing all six to the galleys ... a young, healthy galley slave",
+      "suggested_fix": "בפסקה 18 כתבו „נידונו לעבדות כחותרים בספינות המשוטים של צרפת בים התיכון”; בפסקה 19 „גזרה על כל השישה עבדות כחותרים בספינות משוטים”; ובפסקה 20 „עבד חתירה צעיר ובריא”.",
+      "translation_quote": "ככלי חתירה כאחראים לספינות של צרפת ... כחוטרי ספינות ... חוטרי ספינות צעירים ובריאים"
+    },
+    {
+      "location": "html, paragraph 21",
+      "severity": "major",
+      "source_quote": "a file was secretly slipped into their cell",
+      "suggested_fix": "החליפו את „הוחדרה סיווגה בסתר לתא שלהם” ב„הוברחה פצירה בסתר לתאם”.",
+      "translation_quote": "הוחדרה סיווגה בסתר לתא שלהם"
+    },
+    {
+      "location": "html, paragraph 22",
+      "severity": "major",
+      "source_quote": "helping the poor of the community through food and no-interest loans",
+      "suggested_fix": "החליפו את „בתרומות ובהלוואות ללא ריבית” ב„במזון ובהלוואות ללא ריבית”.",
+      "translation_quote": "וסייעו לעניים בקהילה בתרומות ובהלוואות ללא ריבית"
+    },
+    {
+      "location": "html, paragraphs 23, 26–28 and 32",
+      "severity": "major",
+      "source_quote": "If he would not recant ... unwilling either to recant ... persuade him to recant ... admonished him to recant ... refusing to recant",
+      "suggested_fix": "תרגמו את החזרה מן האמונה במפורש: בפסקה 23 „אם לא יחזור בו מאמונתו”; בפסקה 26 „שאינו מוכן לחזור בו מאמונתו או לעזוב את הקנטון”; בפסקה 27 „לשכנעו לחזור בו מאמונתו”; בפסקה 28 „דחקו בו לחזור בו מאמונתו”; ובפסקה 32 „סירבו לחזור בהם מאמונתם”.",
+      "translation_quote": "אם לא יתנצל ... וסירב שהתחרט ... לשכנעו להתחרט ... דחקו בו להתחרט ... וסירבו להתחרט"
+    },
+    {
+      "location": "html, paragraph 25",
+      "severity": "major",
+      "source_quote": "“stubborn, seditious resistance of wicked people.”",
+      "suggested_fix": "החליפו את „ההתנגדות הסטורנית והמרדנית” ב„ההתנגדות העיקשת והמרדנית”.",
+      "translation_quote": "ההתנגדות הסטורנית והמרדנית של אנשים רשעים"
+    },
+    {
+      "location": "html, paragraph 26",
+      "severity": "major",
+      "source_quote": "publicly cutting off Hans’ ear ... Hans Landis would be publicly beheaded at once.",
+      "suggested_fix": "כתבו „לכרות בפומבי את אוזנו של הנס ולהגלותו” ו„ראשו של הנס לנדיס ייערף בפומבי מיד.”",
+      "translation_quote": "הציעו בכוונה לכרות את אזנו ... הנס לנדיס יוסק מיד להורג בחרב פומבית"
+    },
+    {
+      "location": "html, paragraph 28",
+      "severity": "major",
+      "source_quote": "Vollmar let go of Hans ... Vollmar raised his hands to God ... Hans, smiling, forgave the man",
+      "suggested_fix": "כתבו „וולמר הרפה מאחיזתו בהנס, כאילו אפשר לו להימלט”; „וולמר הרים את ידיו לאלוהים”; ו„הנס חייך וסלח לאיש”.",
+      "translation_quote": "וולמר עצמו אפשר לנד לו מנשקו ... וולמר פנה אל אלוהים ... הנס, מחייך, שבת למותח"
+    },
+    {
+      "location": "html, paragraph 29",
+      "severity": "major",
+      "source_quote": "come to a knowledge of their sins and repent, that they might be saved",
+      "suggested_fix": "כתבו „יכירו בחטאיהם וישובו בתשובה, כדי שייוושעו”.",
+      "translation_quote": "יבואו לידי ידיעת חטאותיהם ויתחננו, כדי שיוכלו להינצל"
+    },
+    {
+      "location": "html, paragraph 30",
+      "severity": "major",
+      "source_quote": "he knelt and bowed his head",
+      "suggested_fix": "החליפו את „הוא כרע ונטל את ראשו” ב„הוא כרע והרכין את ראשו”.",
+      "translation_quote": "הוא כרע ונטל את ראשו"
+    },
+    {
+      "location": "html, paragraphs 30–31",
+      "severity": "major",
+      "source_quote": "“Have I executed this man rightly?” ... “you have executed this poor man.”",
+      "suggested_fix": "הוסיפו את המילים החסרות: „האם הוצאתי את האיש הזה להורג כראוי?” ו„הוצאת להורג את האיש המסכן הזה.”",
+      "translation_quote": "האם הוצאתי את האיש הזה כראוי? ... הוצאת את האיש המסכן הזה"
+    },
+    {
+      "location": "html, paragraph 1",
+      "severity": "minor",
+      "source_quote": "through their own thoughts and reasonings",
+      "suggested_fix": "החליפו את „דרך מחשבותיהם והשכלתם” ב„באמצעות מחשבותיהם והיסקיהם שלהם”.",
+      "translation_quote": "דרך מחשבותיהם והשכלתם"
+    },
+    {
+      "location": "html, paragraph 17",
+      "severity": "minor",
+      "source_quote": "Following this plea, the mayor deliberated ... given leave to go without arrest",
+      "suggested_fix": "כתבו „בעקבות תחינה זו שקל ראש העיר את הדברים, ולבסוף החליט לאפשר לאחים ללכת בלי לעצור אותם”.",
+      "translation_quote": "בעקבות תפילה זו שיער ראש העיר ... האחים יזומנו ללכת ללא מעצר"
+    },
+    {
+      "location": "html, paragraph 22",
+      "severity": "minor",
+      "source_quote": "This renewed activity angered and frightened the authorities",
+      "suggested_fix": "החליפו את „הכעיסה ופחדה את הרשויות” ב„הכעיסה והפחידה את הרשויות”.",
+      "translation_quote": "פעילות מחודשת זו הכעיסה ופחדה את הרשויות"
+    }
+  ],
+  "id": "4b7e01fe6c46e17459ca9cb0d892779c",
+  "issue_id": "1a7070c9-fd4f-546b-a220-f267ddb8cf5f",
+  "language": "heb",
+  "model": "gpt-6-astra",
+  "models": {
+    "gpt-4.1": {
+      "api_model": "gpt-4.1-2025-04-14",
+      "context_tokens": 1047576,
+      "input_batch_usd_per_million": 1.0,
+      "max_output_tokens": 32768,
+      "output_batch_usd_per_million": 4.0,
+      "quality_note": "Higher-cost translation or reviewer option.",
+      "reasoning_effort": null
+    },
+    "gpt-4.1-mini": {
+      "api_model": "gpt-4.1-mini-2025-04-14",
+      "context_tokens": 1047576,
+      "input_batch_usd_per_million": 0.2,
+      "max_output_tokens": 32768,
+      "output_batch_usd_per_million": 0.8,
+      "quality_note": "Default cost-conscious candidate; not certified for theological accuracy in every language.",
+      "reasoning_effort": null
+    },
+    "gpt-4.1-nano": {
+      "api_model": "gpt-4.1-nano-2025-04-14",
+      "context_tokens": 1047576,
+      "input_batch_usd_per_million": 0.05,
+      "max_output_tokens": 32768,
+      "output_batch_usd_per_million": 0.2,
+      "quality_note": "Lowest-cost option in this registry; benchmark before bulk publication.",
+      "reasoning_effort": null
+    },
+    "gpt-5-mini": {
+      "api_model": "gpt-5-mini-2025-08-07",
+      "context_tokens": 400000,
+      "input_batch_usd_per_million": 0.125,
+      "max_output_tokens": 128000,
+      "output_batch_usd_per_million": 1.0,
+      "quality_note": "Reasoning tokens consume output budget; benchmark total cost and quality.",
+      "reasoning_effort": "low"
+    },
+    "gpt-6-astra": {
+      "api_model": "gpt-6-astra",
+      "cache_write_batch_usd_per_million": 6.25,
+      "cached_input_batch_usd_per_million": 0.5,
+      "context_tokens": 1050000,
+      "input_batch_usd_per_million": 5.0,
+      "long_context_input_multiplier": 2.0,
+      "long_context_output_multiplier": 1.5,
+      "long_context_threshold_tokens": 272000,
+      "max_output_tokens": 128000,
+      "output_batch_usd_per_million": 25.0,
+      "pricing_verified_on": "2026-10-02",
+      "quality_note": "Higher-cost manual recovery option. Documented API alias; no dated snapshot is published. Reasoning shares the output cap. Quality gates remain required.",
+      "reasoning_effort": "low"
+    },
+    "gpt-6-luna": {
+      "api_model": "gpt-6-luna",
+      "cache_write_batch_usd_per_million": 0.0625,
+      "cached_input_batch_usd_per_million": 0.005,
+      "context_tokens": 1050000,
+      "input_batch_usd_per_million": 0.05,
+      "long_context_input_multiplier": 2.0,
+      "long_context_output_multiplier": 1.5,
+      "long_context_threshold_tokens": 272000,
+      "max_output_tokens": 128000,
+      "output_batch_usd_per_million": 0.25,
+      "pricing_verified_on": "2026-10-02",
+      "quality_note": "Affordable default for new manual translation and review campaigns. Documented API alias; no dated snapshot is published. Reasoning shares the output cap. Benchmark theological accuracy; quality gates remain required.",
+      "reasoning_effort": "low"
+    },
+    "gpt-6.1-sol": {
+      "api_model": "gpt-6.1-sol",
+      "cache_write_batch_usd_per_million": 1.25,
+      "cached_input_batch_usd_per_million": 0.05,
+      "context_tokens": 1050000,
+      "input_batch_usd_per_million": 1.0,
+      "long_context_input_multiplier": 2.0,
+      "long_context_output_multiplier": 1.5,
+      "long_context_threshold_tokens": 272000,
+      "max_output_tokens": 128000,
+      "output_batch_usd_per_million": 5.0,
+      "pricing_verified_on": "2026-10-02",
+      "quality_note": "Stronger downstream recovery option. Documented API alias; no dated snapshot is published. Reasoning shares the output cap. Quality gates remain required.",
+      "reasoning_effort": "low"
+    }
+  },
+  "protected": false,
+  "rejection_reason": "Audit the full candidate against the authoritative English and substantiate each finding",
+  "review_attempts": 0,
+  "review_model": "gpt-6-astra",
+  "source_snapshot": "state/sources/71da96b1e9fc7ad8418f514e41f429009d9b72f0f1b0b1b636d343ab0a681930.json",
+  "stage": "correct",
+  "stage_budget": {
+    "initial_stage": "correct",
+    "max_candidate_bytes": 120000,
+    "max_findings_bytes": 32768,
+    "stages_usd": {
+      "correct": 1.198538,
+      "review2": 2.081969
+    },
+    "total_reserved_usd": 3.280507,
+    "version": 1
+  },
+  "status": "queued",
+  "translation_attempts": 0,
+  "translation_key": "37240e01def41772640b0e9565ef16f1adfbc8d9f2aa56662e8ee18b41e3288d",
+  "translation_model_actual": "gpt-5-mini-2025-08-07"
+}
