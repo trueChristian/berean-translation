@@ -1,0 +1,14 @@
+{
+  "findings": [
+    {
+      "location": "Poem, stanza beginning “No robes too starched”",
+      "severity": "minor",
+      "source_quote": "No robes too starched, no minds too great, / To stoop and lift a fallen mate,",
+      "suggested_fix": "Ни слишком накрахмаленные ризы, ни слишком великий ум не помешают / склониться и поднять упавшего товарища,",
+      "translation_quote": "Ни слишком накрахмаленных риз, ни слишком великих умов, / Чтобы склониться и поднять упавшего товарища"
+    }
+  ],
+  "outcome": "complete",
+  "reason": null,
+  "stage": "terminal"
+}

@@ -5,7 +5,6 @@
   "autonomous_recovery": false,
   "base_html_sha256": null,
   "base_metadata_sha256": null,
-  "batch": "ff95c1005eaf495997468fd01ceed572",
   "campaign": "auto-725977ced2a7c5eebc4bb0c3fc8f43fbb49aa118d9149281493c80181b690ca7",
   "created_at": "2026-12-04T11:24:16+00:00",
   "events": [
@@ -28,10 +27,39 @@
         },
         "total_tokens": 26065
       }
+    },
+    {
+      "model": "gpt-6-luna",
+      "stage": "review1",
+      "usage": {
+        "completion_tokens": 1312,
+        "completion_tokens_details": {
+          "accepted_prediction_tokens": 0,
+          "audio_tokens": 0,
+          "reasoning_tokens": 1165,
+          "rejected_prediction_tokens": 0
+        },
+        "prompt_tokens": 26419,
+        "prompt_tokens_details": {
+          "audio_tokens": 0,
+          "cache_write_tokens": 25316,
+          "cached_tokens": 1100
+        },
+        "total_tokens": 27731
+      }
     }
   ],
   "failure_kind": "structured_response",
-  "findings": [],
+  "findings": [
+    {
+      "location": "Article paragraphs discussing the speaker’s community and the church’s materialism",
+      "severity": "minor",
+      "source_quote": "“even in our Plain communities”; “in our Plain churches”",
+      "suggested_fix": "Use “ons Plain-gemeenskappe” and “ons Plain-kerke” (or another established Afrikaans term for these specific communities), rather than wording that suggests ordinary communities and churches.",
+      "translation_quote": "“selfs in ons gewone gemeenskappe”; “in ons gewone kerke”"
+    }
+  ],
+  "finished_at": "2026-12-10T06:55:09+00:00",
   "id": "bc3ee87067aab81089b698c966ba1a90",
   "issue_id": "e4a7fc78-9aac-5bb1-9566-12c2a6c03eff",
   "language": "afr",
@@ -120,9 +148,11 @@
     }
   },
   "protected": false,
+  "quality_score": 98,
   "rejection_reason": "Audit the full candidate against the authoritative English and substantiate each finding",
   "review_attempts": 1,
   "review_model": "gpt-6-luna",
+  "review_model_actual": "gpt-6-luna",
   "source_snapshot": "state/sources/16e9ec026a3f8ee93067448d8dae005a3c2da253ca1e93ba1a8e3f97d617f7fc.json",
   "stage": "review1",
   "stage_budget": {
@@ -138,7 +168,7 @@
     "total_reserved_usd": 0.139004,
     "version": 1
   },
-  "status": "in_batch",
+  "status": "complete",
   "translation_attempts": 1,
   "translation_key": "04b8d0bd0c661c7c1e08511390c13857b08a26a0c950e7f8a20a1402f175f118",
   "translation_model_actual": "gpt-6-luna"

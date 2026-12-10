@@ -1,0 +1,32 @@
+{
+  "received_at": "2026-12-10T06:55:26+00:00",
+  "response": {
+    "content": "{\"findings\":[{\"location\":\"Paragraf terakhir\",\"severity\":\"minor\",\"source_quote\":\"“he firmly decided he was done with being dishonest.”\",\"suggested_fix\":\"“maka ia pun bertekad kuat untuk tidak lagi bersikap tidak jujur.”\",\"translation_quote\":\"“maka ia pun bertekad kuat untuk tidak lagi berbuat curang.”\"},{\"location\":\"Paragraf kedua dari akhir\",\"severity\":\"minor\",\"source_quote\":\"“Johnny heard his mother call up the stairs.”\",\"suggested_fix\":\"“Johnny mendengar ibunya memanggil dari bawah ke atas tangga.”\",\"translation_quote\":\"“Johnny mendengar ibunya memanggil dari atas tangga.”\"}],\"findings_complete\":true,\"passed\":true,\"score\":97}",
+    "content_bytes": 659,
+    "content_evidence_truncated": false,
+    "content_sha256": "a88249a41a4906505fbd5fdced595b1ddfeba4018101b75124d31891ec314af0",
+    "finish_reason": "stop",
+    "model": "gpt-6-luna",
+    "outcome": "structured_response",
+    "provider_failure": null,
+    "usage": {
+      "completion_tokens": 592,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 421,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 3777,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 2674,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 4369
+    }
+  },
+  "review_attempts": 1,
+  "stage": "review1",
+  "translation_attempts": 1
+}

@@ -1,0 +1,45 @@
+{
+  "provenance": {
+    "model": "gpt-6-luna",
+    "request_id": "aa8c128b-4c52-42fd-a7fc-4e2931194011",
+    "response_id": "chatcmpl-EtSHTBek9D6L83Gx2dkTJRaxqRUJO",
+    "usage": {
+      "completion_tokens": 893,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 674,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 3354,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 2251,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 4247
+    }
+  },
+  "received_at": "2026-12-10T06:55:22+00:00",
+  "result": {
+    "findings": [
+      {
+        "location": "Prayer paragraph; John 13:35",
+        "severity": "minor",
+        "source_quote": "“by our loving one another, that all men shall see that we are Your disciples”",
+        "suggested_fix": "Change יידעו to יראו to preserve the source’s “shall see”: “כי באהבתנו איש את רעהו יראו הכול שאנחנו תלמידיך”",
+        "translation_quote": "“כי באהבתנו איש את רעהו יידעו הכול שאנחנו תלמידיך”"
+      },
+      {
+        "location": "Prayer paragraph; Psalm 63:8",
+        "severity": "minor",
+        "source_quote": "“yea, our souls will follow hard after You”",
+        "suggested_fix": "Use wording that conveys ardently pursuing or following after God, for example: “אכן, נפשותינו ירדפו אחריך”",
+        "translation_quote": "“אכן, נפשותינו ידבקו בך”"
+      }
+    ],
+    "findings_complete": true,
+    "passed": true,
+    "score": 96
+  }
+}

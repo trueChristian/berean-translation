@@ -1,0 +1,38 @@
+{
+  "provenance": {
+    "model": "gpt-6-luna",
+    "request_id": "64e167f5-9044-464f-8a9c-4d2f64ae83de",
+    "response_id": "chatcmpl-EtSHfsIIzpGTrmLjQ2rORtqoy1Zps",
+    "usage": {
+      "completion_tokens": 793,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 648,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 3914,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 2811,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 4707
+    }
+  },
+  "received_at": "2026-12-10T06:55:10+00:00",
+  "result": {
+    "findings": [
+      {
+        "location": "HTML, paragraph 2",
+        "severity": "major",
+        "source_quote": "their 15-passenger van",
+        "suggested_fix": "استبدل «بشاحنتهم الصغيرة ذات المقاعد الخمسة عشر» بـ«بشاحنتهم ذات المقاعد الخمسة عشر» أو «بسيارتهم الفان ذات المقاعد الخمسة عشر» للحفاظ على أن المركبة كانت فانًا لا شاحنة.",
+        "translation_quote": "بشاحنتهم الصغيرة ذات المقاعد الخمسة عشر"
+      }
+    ],
+    "findings_complete": true,
+    "passed": false,
+    "score": 94
+  }
+}

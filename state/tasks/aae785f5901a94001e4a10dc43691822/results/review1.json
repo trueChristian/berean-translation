@@ -1,0 +1,45 @@
+{
+  "provenance": {
+    "model": "gpt-6-luna",
+    "request_id": "4cb3f09a-d2d8-4545-9813-3075bed56caa",
+    "response_id": "chatcmpl-EtSHgLjpG7iBnR1wpIFSAjdEM1vl1",
+    "usage": {
+      "completion_tokens": 888,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 702,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 2531,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 1428,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 3419
+    }
+  },
+  "received_at": "2026-12-10T06:55:00+00:00",
+  "result": {
+    "findings": [
+      {
+        "location": "HTML, poem 2, third line",
+        "severity": "minor",
+        "source_quote": "Single eye, single goal, singleness of heart and soul,",
+        "suggested_fix": "Foco único, objetivo único, coração e alma indivisos,",
+        "translation_quote": "Olhar único, objetivo único, coração e alma indivisos,"
+      },
+      {
+        "location": "HTML, Chorus, first line",
+        "severity": "minor",
+        "source_quote": "Be it therefore to Thine handmaid, Lord according to Thy Word,",
+        "suggested_fix": "Faça-se, pois, à Tua serva, Senhor, segundo a Tua Palavra;",
+        "translation_quote": "Seja feito, pois, à Tua serva, Senhor, segundo a Tua Palavra;"
+      }
+    ],
+    "findings_complete": true,
+    "passed": true,
+    "score": 98
+  }
+}

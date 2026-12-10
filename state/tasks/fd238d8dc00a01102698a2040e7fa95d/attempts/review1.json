@@ -1,0 +1,32 @@
+{
+  "received_at": "2026-12-10T06:55:39+00:00",
+  "response": {
+    "content": "{\"findings\":[{\"location\":\"John Huss paragraph\",\"severity\":\"major\",\"source_quote\":\"“Predictably, Huss was eventually burned at the stake.”\",\"suggested_fix\":\"Replace «سولی پر جلا دیا گیا» with «چتا پر زندہ جلا دیا گیا» to preserve the method of execution.\",\"translation_quote\":\"“بالآخر ہس کو سولی پر جلا دیا گیا۔”\"}],\"findings_complete\":true,\"passed\":false,\"score\":93}",
+    "content_bytes": 437,
+    "content_evidence_truncated": false,
+    "content_sha256": "53646cf02bd053a9394b68777f9e8676227d0c3727595ef2b0944a8e44f9b53e",
+    "finish_reason": "stop",
+    "model": "gpt-6-luna",
+    "outcome": "structured_response",
+    "provider_failure": null,
+    "usage": {
+      "completion_tokens": 598,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 488,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 9830,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 8727,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 10428
+    }
+  },
+  "review_attempts": 1,
+  "stage": "review1",
+  "translation_attempts": 1
+}

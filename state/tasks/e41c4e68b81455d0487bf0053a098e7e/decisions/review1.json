@@ -1,0 +1,14 @@
+{
+  "findings": [
+    {
+      "location": "Quoted passage about John Huss",
+      "severity": "major",
+      "source_quote": "“...but within 100 years there will arise a swan that you will not be able to catch nor harm.”",
+      "suggested_fix": "Replace “swan” with a Kiswahili equivalent, such as “swani,” so the full quotation and the goose-to-swan metaphor are conveyed in Kiswahili.",
+      "translation_quote": "“...lakini kabla ya miaka 100 kupita atatokea swan ambaye hamtaweza kumkamata wala kumdhuru.”"
+    }
+  ],
+  "outcome": "quality_rejection",
+  "reason": null,
+  "stage": "review1"
+}

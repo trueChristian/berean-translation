@@ -1,0 +1,21 @@
+{
+  "findings": [
+    {
+      "location": "Opening paragraph about John’s church role",
+      "severity": "major",
+      "source_quote": "John was a minister in their church just west of Burkesville, Kentucky.",
+      "suggested_fix": "Ο Τζον ήταν λειτουργός στην εκκλησία τους, λίγο δυτικά του Μπέρκσβιλ στο Κεντάκι.",
+      "translation_quote": "Ο Τζον ήταν διάκονος στην εκκλησία τους, λίγο δυτικά του Μπέρκσβιλ στο Κεντάκι."
+    },
+    {
+      "location": "John’s letter, paragraph beginning “It is possible to have all these things”",
+      "severity": "major",
+      "source_quote": "...with a heart that is spotted with sin, unwashed in the blood of Christ...",
+      "suggested_fix": "...με καρδιά κηλιδωμένη από την αμαρτία, που δεν έχει καθαριστεί με το αίμα του Χριστού...",
+      "translation_quote": "...με καρδιά κηλιδωμένη από την αμαρτία, ακάθαρτη από το αίμα του Χριστού..."
+    }
+  ],
+  "outcome": "quality_rejection",
+  "reason": null,
+  "stage": "review1"
+}

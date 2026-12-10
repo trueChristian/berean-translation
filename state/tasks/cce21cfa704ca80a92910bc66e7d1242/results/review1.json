@@ -1,0 +1,52 @@
+{
+  "provenance": {
+    "model": "gpt-6-luna",
+    "request_id": "d2aadddf-c57b-4e97-b86c-97f5626b47f2",
+    "response_id": "chatcmpl-EtSHyWU6tSTL1KqTm2ESnvKnyAUe3",
+    "usage": {
+      "completion_tokens": 640,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 411,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 3594,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 2491,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 4234
+    }
+  },
+  "received_at": "2026-12-10T06:55:17+00:00",
+  "result": {
+    "findings": [
+      {
+        "location": "HTML, fourth paragraph, quotation from “An Inconvenient Revival”",
+        "severity": "major",
+        "source_quote": "“We have enough insincere people in the church”",
+        "suggested_fix": "”Vi har tillräckligt många o uppriktiga människor i kyrkan”",
+        "translation_quote": "”Vi har tillräckligt många uppriktiga människor i kyrkan”"
+      },
+      {
+        "location": "HTML, fourth paragraph",
+        "severity": "major",
+        "source_quote": "“immodesty”",
+        "suggested_fix": "”oanständighet”",
+        "translation_quote": "”omåttlighet”"
+      },
+      {
+        "location": "HTML, second paragraph",
+        "severity": "minor",
+        "source_quote": "“the Dark Ages (c. 5th–15th centuries)”",
+        "suggested_fix": "”den mörka medeltiden (cirka 500-talet–1500-talet)”",
+        "translation_quote": "”den mörka medeltiden (cirka 500–1500-talet)”"
+      }
+    ],
+    "findings_complete": true,
+    "passed": false,
+    "score": 88
+  }
+}

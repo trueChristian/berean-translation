@@ -1,0 +1,38 @@
+{
+  "provenance": {
+    "model": "gpt-6-luna",
+    "request_id": "2d2e0635-cc0d-4b1e-9850-68e0a92bb7da",
+    "response_id": "chatcmpl-EtSI5dmObFbF8CUMei9rhP7vMj6Ws",
+    "usage": {
+      "completion_tokens": 611,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 512,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 3626,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 2523,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 4237
+    }
+  },
+  "received_at": "2026-12-10T06:55:25+00:00",
+  "result": {
+    "findings": [
+      {
+        "location": "Absatz 1",
+        "severity": "major",
+        "source_quote": "“the company sponsoring the credit card was none other than General Motors”",
+        "suggested_fix": "„dass ausgerechnet General Motors die Kreditkarte sponserte“",
+        "translation_quote": "„dass ausgerechnet General Motors die Kreditkarte herausgab“"
+      }
+    ],
+    "findings_complete": true,
+    "passed": false,
+    "score": 94
+  }
+}

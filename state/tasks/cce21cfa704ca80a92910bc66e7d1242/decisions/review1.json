@@ -1,0 +1,28 @@
+{
+  "findings": [
+    {
+      "location": "HTML, fourth paragraph, quotation from “An Inconvenient Revival”",
+      "severity": "major",
+      "source_quote": "“We have enough insincere people in the church”",
+      "suggested_fix": "”Vi har tillräckligt många o uppriktiga människor i kyrkan”",
+      "translation_quote": "”Vi har tillräckligt många uppriktiga människor i kyrkan”"
+    },
+    {
+      "location": "HTML, fourth paragraph",
+      "severity": "major",
+      "source_quote": "“immodesty”",
+      "suggested_fix": "”oanständighet”",
+      "translation_quote": "”omåttlighet”"
+    },
+    {
+      "location": "HTML, second paragraph",
+      "severity": "minor",
+      "source_quote": "“the Dark Ages (c. 5th–15th centuries)”",
+      "suggested_fix": "”den mörka medeltiden (cirka 500-talet–1500-talet)”",
+      "translation_quote": "”den mörka medeltiden (cirka 500–1500-talet)”"
+    }
+  ],
+  "outcome": "quality_rejection",
+  "reason": null,
+  "stage": "review1"
+}

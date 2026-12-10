@@ -5,7 +5,6 @@
   "autonomous_recovery": false,
   "base_html_sha256": null,
   "base_metadata_sha256": null,
-  "batch": "ff95c1005eaf495997468fd01ceed572",
   "campaign": "auto-725977ced2a7c5eebc4bb0c3fc8f43fbb49aa118d9149281493c80181b690ca7",
   "created_at": "2026-12-04T11:24:15+00:00",
   "events": [
@@ -28,10 +27,38 @@
         },
         "total_tokens": 9220
       }
+    },
+    {
+      "model": "gpt-6-luna",
+      "stage": "review1",
+      "usage": {
+        "completion_tokens": 870,
+        "completion_tokens_details": {
+          "accepted_prediction_tokens": 0,
+          "audio_tokens": 0,
+          "reasoning_tokens": 719,
+          "rejected_prediction_tokens": 0
+        },
+        "prompt_tokens": 9574,
+        "prompt_tokens_details": {
+          "audio_tokens": 0,
+          "cache_write_tokens": 8471,
+          "cached_tokens": 1100
+        },
+        "total_tokens": 10444
+      }
     }
   ],
   "failure_kind": "structured_response",
-  "findings": [],
+  "findings": [
+    {
+      "location": "Quoted passage about John Huss",
+      "severity": "major",
+      "source_quote": "“...but within 100 years there will arise a swan that you will not be able to catch nor harm.”",
+      "suggested_fix": "Replace “swan” with a Kiswahili equivalent, such as “swani,” so the full quotation and the goose-to-swan metaphor are conveyed in Kiswahili.",
+      "translation_quote": "“...lakini kabla ya miaka 100 kupita atatokea swan ambaye hamtaweza kumkamata wala kumdhuru.”"
+    }
+  ],
   "id": "e41c4e68b81455d0487bf0053a098e7e",
   "issue_id": "e0397047-e2ff-4ec0-bacc-8c286b979f15",
   "language": "swa",
@@ -120,11 +147,13 @@
     }
   },
   "protected": false,
+  "quality_score": 94,
   "rejection_reason": "Audit the full candidate against the authoritative English and substantiate each finding",
   "review_attempts": 1,
   "review_model": "gpt-6-luna",
+  "review_model_actual": "gpt-6-luna",
   "source_snapshot": "state/sources/5527a501a40af8db2a751f9def5185f3e214ba69c6f2f9eb3cb5660e3c55c7f3.json",
-  "stage": "review1",
+  "stage": "correct",
   "stage_budget": {
     "initial_stage": "translate",
     "max_candidate_bytes": 120000,
@@ -138,7 +167,7 @@
     "total_reserved_usd": 0.09048,
     "version": 1
   },
-  "status": "in_batch",
+  "status": "queued",
   "translation_attempts": 1,
   "translation_key": "4cbe2106d7ed6106c78724544bf86ffadbe3f0ff315a23ef8c063e816a84ecbb",
   "translation_model_actual": "gpt-6-luna"

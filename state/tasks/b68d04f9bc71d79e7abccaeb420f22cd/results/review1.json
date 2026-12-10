@@ -1,0 +1,38 @@
+{
+  "provenance": {
+    "model": "gpt-6-luna",
+    "request_id": "5c9527d6-327e-41c4-84f4-66d00407dd5f",
+    "response_id": "chatcmpl-EtSIbNMBnJPjJgy5zVSvWUBkcJV8i",
+    "usage": {
+      "completion_tokens": 708,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 615,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 1921,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 818,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 2629
+    }
+  },
+  "received_at": "2026-12-10T06:55:07+00:00",
+  "result": {
+    "findings": [
+      {
+        "location": "HTML blockquote, second sentence",
+        "severity": "major",
+        "source_quote": "an all-knowing, unfailing Father",
+        "suggested_fix": "en allvetande Fader som aldrig sviker",
+        "translation_quote": "en allvetande och ofelbar Fader"
+      }
+    ],
+    "findings_complete": true,
+    "passed": false,
+    "score": 96
+  }
+}

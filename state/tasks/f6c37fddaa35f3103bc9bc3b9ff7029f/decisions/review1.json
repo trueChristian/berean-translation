@@ -1,0 +1,21 @@
+{
+  "findings": [
+    {
+      "location": "Teaching hymns and songs to preschoolers, paragraph beginning “They hear them throughout the day”",
+      "severity": "minor",
+      "source_quote": "“they hear them sung by a person rather than on a recording”",
+      "suggested_fix": "Replace «las oyen cantar a una persona» with «oyen a una persona cantarlas» to make clear that a person sings the songs.",
+      "translation_quote": "«las oyen cantar a una persona, en vez de escucharlas en una grabación»"
+    },
+    {
+      "location": "Teaching hymns and songs to preschoolers, paragraph beginning “Try to encourage them to sing out”",
+      "severity": "minor",
+      "source_quote": "“Try to encourage them to sing out, but sing sweetly—not just loudly.”",
+      "suggested_fix": "Replace «cantar con voz clara» with «cantar con fuerza» or «cantar con voz fuerte», preserving the contrast with singing sweetly.",
+      "translation_quote": "«Trata de animarlos a cantar con voz clara, pero con dulzura, no solo fuerte.»"
+    }
+  ],
+  "outcome": "quality_pass",
+  "reason": null,
+  "stage": "review1"
+}

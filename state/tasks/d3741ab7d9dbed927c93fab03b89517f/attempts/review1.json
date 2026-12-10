@@ -1,0 +1,32 @@
+{
+  "received_at": "2026-12-10T06:55:20+00:00",
+  "response": {
+    "content": "{\"findings\":[{\"location\":\"Paragraph beginning “ہم سب یہ جانتے ہیں”\",\"severity\":\"minor\",\"source_quote\":\"a royal priesthood\",\"suggested_fix\":\"شاہی کاہنوں کی جماعت\",\"translation_quote\":\"شاہی کاہنوں کا فرقہ\"},{\"location\":\"Paragraph beginning “نبی سموئیل نے”\",\"severity\":\"minor\",\"source_quote\":\"thou shall prophesy and shall be turned into another man\",\"suggested_fix\":\"تو نبوت کرے گا اور ایک نیا انسان بن جائے گا\",\"translation_quote\":\"تو نبوت کرے گا اور ایک دوسرے آدمی میں بدل جائے گا\"}],\"findings_complete\":true,\"passed\":true,\"score\":98}",
+    "content_bytes": 671,
+    "content_evidence_truncated": false,
+    "content_sha256": "b77d196b6879ece07f92504055f2216fb4bd363327967413921f7914d054ce39",
+    "finish_reason": "stop",
+    "model": "gpt-6-luna",
+    "outcome": "structured_response",
+    "provider_failure": null,
+    "usage": {
+      "completion_tokens": 919,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 755,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 8807,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 7704,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 9726
+    }
+  },
+  "review_attempts": 1,
+  "stage": "review1",
+  "translation_attempts": 1
+}

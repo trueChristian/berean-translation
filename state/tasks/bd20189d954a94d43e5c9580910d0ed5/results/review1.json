@@ -1,0 +1,45 @@
+{
+  "provenance": {
+    "model": "gpt-6-luna",
+    "request_id": "001c7568-ac10-472f-af46-bff0bdfa74dd",
+    "response_id": "chatcmpl-EtSIFGBtlbcXzZMAdGuc19VRGCLWU",
+    "usage": {
+      "completion_tokens": 756,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 604,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 2669,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 1566,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 3425
+    }
+  },
+  "received_at": "2026-12-10T06:55:10+00:00",
+  "result": {
+    "findings": [
+      {
+        "location": "HTML, paragraph 1",
+        "severity": "major",
+        "source_quote": "those who name the Name of Christ",
+        "suggested_fix": "dem som bekjenner seg til Kristus",
+        "translation_quote": "dem som påkaller Kristi navn"
+      },
+      {
+        "location": "HTML, lyrics, stanza 1, line 3",
+        "severity": "minor",
+        "source_quote": "Thirsting for more and deeper communion,",
+        "suggested_fix": "jeg tørster etter mer og dypere fellesskap,",
+        "translation_quote": "jeg tørster etter dypere fellesskap,"
+      }
+    ],
+    "findings_complete": true,
+    "passed": false,
+    "score": 96
+  }
+}

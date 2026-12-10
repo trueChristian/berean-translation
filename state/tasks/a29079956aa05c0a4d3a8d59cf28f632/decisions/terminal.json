@@ -1,0 +1,21 @@
+{
+  "findings": [
+    {
+      "location": "title",
+      "severity": "minor",
+      "source_quote": "Precious Letters from Our Readers",
+      "suggested_fix": "Preziose lettere dei nostri lettori",
+      "translation_quote": "Care lettere dei nostri lettori"
+    },
+    {
+      "location": "HTML, second paragraph",
+      "severity": "minor",
+      "source_quote": "I feel like she knows me, and it causes conviction with tears.",
+      "suggested_fix": "Mi sembra che mi conosca, e questo mi convince profondamente, fino alle lacrime.",
+      "translation_quote": "Mi sembra che mi conosca, e questo mi induce a riflettere con le lacrime agli occhi."
+    }
+  ],
+  "outcome": "complete",
+  "reason": null,
+  "stage": "terminal"
+}

@@ -1,0 +1,45 @@
+{
+  "provenance": {
+    "model": "gpt-6-luna",
+    "request_id": "df31452f-4d85-4122-b01c-49217809ba99",
+    "response_id": "chatcmpl-EtSHRU1Bi6SzKWTQFj8kwtGDq26WE",
+    "usage": {
+      "completion_tokens": 758,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 565,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 3765,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 2662,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 4523
+    }
+  },
+  "received_at": "2026-12-10T06:55:09+00:00",
+  "result": {
+    "findings": [
+      {
+        "location": "Paragraph 5",
+        "severity": "minor",
+        "source_quote": "A nagging feeling of guilt settled over him at the thought of being so deceptive.",
+        "suggested_fix": "Replace «så utspekulert» with «så uærlig» to convey the deception in the source.",
+        "translation_quote": "En gnagende skyldfølelse meldte seg ved tanken på å være så utspekulert."
+      },
+      {
+        "location": "Paragraph 9",
+        "severity": "minor",
+        "source_quote": "“Johnny, why did you sign your mother’s name?”",
+        "suggested_fix": "Replace «skrev morens navn» with «signerte morens navn» to preserve that Leah is asking about signing the letter.",
+        "translation_quote": "«Johnny, hvorfor skrev du morens navn?»"
+      }
+    ],
+    "findings_complete": true,
+    "passed": true,
+    "score": 97
+  }
+}

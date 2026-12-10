@@ -1,0 +1,21 @@
+{
+  "findings": [
+    {
+      "location": "Первый стихотворный абзац",
+      "severity": "minor",
+      "source_quote": "To Judah, He is a lion,",
+      "suggested_fix": "Для колена Иудина Он — лев,",
+      "translation_quote": "Для Иуды Он — лев,"
+    },
+    {
+      "location": "Четвёртый стихотворный абзац",
+      "severity": "minor",
+      "source_quote": "But as God is not a man,",
+      "suggested_fix": "Но поскольку Бог — не человек,",
+      "translation_quote": "Но как Бог не есть человек,"
+    }
+  ],
+  "outcome": "complete",
+  "reason": null,
+  "stage": "terminal"
+}

@@ -1,0 +1,32 @@
+{
+  "received_at": "2026-12-10T06:54:56+00:00",
+  "response": {
+    "content": "{\"findings\":[{\"location\":\"Paragraphs beginning “They were not evil…” and “Maybe it’s a good description of us also”; paragraph beginning “They moved in the realm…”\",\"severity\":\"minor\",\"source_quote\":\"“they were moving in the natural rather than in the spiritual”; “we move in the natural, rather than the spiritual”; “They moved in the realm of the natural”\",\"suggested_fix\":\"Use wording that more clearly preserves the contrast between the natural and spiritual, such as “waliishi katika hali ya kibinadamu badala ya hali ya kiroho” (and adjust the repeated instances accordingly).\",\"translation_quote\":\"“walikuwa wakitembea katika ulimwengu wa kawaida badala ya ule wa kiroho”; “tunaishi katika ulimwengu wa kawaida badala ya ule wa kiroho”; “waliishi katika ulimwengu wa kawaida”\"}],\"findings_complete\":true,\"passed\":true,\"score\":98}",
+    "content_bytes": 882,
+    "content_evidence_truncated": false,
+    "content_sha256": "1ccf33ee2f29c4e2bfe51856ae2196d0e98eec1b8530ff74d01edcf42d1ef763",
+    "finish_reason": "stop",
+    "model": "gpt-6-luna",
+    "outcome": "structured_response",
+    "provider_failure": null,
+    "usage": {
+      "completion_tokens": 1019,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 803,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 8603,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 7500,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 9622
+    }
+  },
+  "review_attempts": 1,
+  "stage": "review1",
+  "translation_attempts": 1
+}

@@ -1,0 +1,38 @@
+{
+  "provenance": {
+    "model": "gpt-6-luna",
+    "request_id": "5ae8cd6b-2e1c-4e09-ac41-55ef7698eea1",
+    "response_id": "chatcmpl-EtSIEYteaK2xXwPyUHuTmQIFaLln6",
+    "usage": {
+      "completion_tokens": 421,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 328,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 1771,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 668,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 2192
+    }
+  },
+  "received_at": "2026-12-10T06:54:53+00:00",
+  "result": {
+    "findings": [
+      {
+        "location": "पहला अनुच्छेद, उद्धरण: “My God”",
+        "severity": "minor",
+        "source_quote": "‘My God,’ you will say",
+        "suggested_fix": "‘हे मेरे परमेश्वर,’ आप कहेंगे",
+        "translation_quote": "‘हे परमेश्वर,’ आप कहेंगे"
+      }
+    ],
+    "findings_complete": true,
+    "passed": true,
+    "score": 98
+  }
+}

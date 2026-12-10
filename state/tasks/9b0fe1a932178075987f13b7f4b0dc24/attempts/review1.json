@@ -1,0 +1,32 @@
+{
+  "received_at": "2026-12-10T06:54:53+00:00",
+  "response": {
+    "content": "{\"findings\":[{\"location\":\"Article, paragraph beginning “Ikke lenge etter opplevde Shabasch…”\",\"severity\":\"minor\",\"source_quote\":\"“in the neighboring villages of Wachquatnach and Pachgatgoch”\",\"suggested_fix\":\"Replace «nab landsbyene» with «nabolandsbyene».\",\"translation_quote\":\"«i nab landsbyene Wachquatnach og Pachgatgoch»\"},{\"location\":\"Article, paragraph beginning “Selv om de elsket landsbyen sin…”\",\"severity\":\"minor\",\"source_quote\":\"“Gnaddenhutten [shelters of grace]”\",\"suggested_fix\":\"Correct the broken word to «nådens tilfluktssteder».\",\"translation_quote\":\"«Gnaddenhutten [n ådens tilfluktssteder]»\"},{\"location\":\"Article, paragraph beginning “Tschoop skulle aldri bli den samme igjen!”\",\"severity\":\"minor\",\"source_quote\":\"“The old drunken, carousing, self-centered warrior”\",\"suggested_fix\":\"Use a grammatically parallel phrasing, for example «Den gamle, drukkenbolten, festløven og selvopptatte krigeren».\",\"translation_quote\":\"«Den gamle, drukkenbolten, festløven og selvopptatte krigeren»\"}],\"findings_complete\":true,\"passed\":true,\"score\":98}",
+    "content_bytes": 1105,
+    "content_evidence_truncated": false,
+    "content_sha256": "c70740b5f00f8d7d118bf77c41f1ccb63e172a62201038bf1560d58f72d741c5",
+    "finish_reason": "stop",
+    "model": "gpt-6-luna",
+    "outcome": "structured_response",
+    "provider_failure": null,
+    "usage": {
+      "completion_tokens": 1289,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 993,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 20103,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 19000,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 21392
+    }
+  },
+  "review_attempts": 1,
+  "stage": "review1",
+  "translation_attempts": 1
+}

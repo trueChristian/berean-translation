@@ -1,0 +1,21 @@
+{
+  "findings": [
+    {
+      "location": "Chorus, first line",
+      "severity": "major",
+      "source_quote": "Be it therefore to Thine handmaid, Lord according to Thy Word,",
+      "suggested_fix": "Да будет же мне, служанке Твоей, Господи, по слову Твоему,",
+      "translation_quote": "Да будет же со служанкой Твоей, Господи, по слову Твоему,"
+    },
+    {
+      "location": "Chorus, second line",
+      "severity": "major",
+      "source_quote": "Let Thy servant wash the feet of the servants of my Lord.",
+      "suggested_fix": "Пусть служанка Твоя омоет ноги слугам Господа моего.",
+      "translation_quote": "Пусть служанка Твоя омоет ноги слугам господина моего."
+    }
+  ],
+  "outcome": "quality_rejection",
+  "reason": null,
+  "stage": "review1"
+}

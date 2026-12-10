@@ -1,0 +1,14 @@
+{
+  "findings": [
+    {
+      "location": "HTML body, “Prendere una decisione”, paragraph beginning “Il motivo principale”",
+      "severity": "major",
+      "source_quote": "“Getting one of these vaccines certainly would help to avoid those disease-induced problems along with the possibility that COVID could also cause some heart damage.”",
+      "suggested_fix": "Replace the final clause with wording that also connects vaccination to avoiding the possible COVID-related heart damage, for example: “Fare uno di questi vaccini aiuterebbe certamente a evitare questi problemi causati dalla malattia e anche i possibili danni al cuore causati dal COVID.”",
+      "translation_quote": "“Fare uno di questi vaccini aiuterebbe certamente a evitare questi problemi causati dalla malattia, oltre alla possibilità che il COVID provochi anche danni al cuore.”"
+    }
+  ],
+  "outcome": "quality_rejection",
+  "reason": null,
+  "stage": "review1"
+}

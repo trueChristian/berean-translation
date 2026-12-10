@@ -1,0 +1,32 @@
+{
+  "received_at": "2026-12-10T06:55:30+00:00",
+  "response": {
+    "content": "{\"findings\":[{\"location\":\"Part 2, paragraph beginning «Ora che ero certa...»\",\"severity\":\"minor\",\"source_quote\":\"I could certainly relate to being able to sing as it were a new song that no man could relate to except the hundred and forty and four thousand singles.\",\"suggested_fix\":\"Sostituire «Riuscivo senz’altro a identificarmi con la possibilità di cantare un cantico nuovo a cui nessun uomo poteva unirsi, tranne i centoquarantaquattromila single» con «Riuscivo senz’altro a identificarmi con il cantare un cantico nuovo che nessun uomo, tranne i centoquarantaquattromila single, poteva comprendere».\",\"translation_quote\":\"Riuscivo senz’altro a identificarmi con la possibilità di cantare un cantico nuovo a cui nessun uomo poteva unirsi, tranne i centoquarantaquattromila single.\"}],\"findings_complete\":true,\"passed\":true,\"score\":98}",
+    "content_bytes": 854,
+    "content_evidence_truncated": false,
+    "content_sha256": "2042e36beeaa0c9eb33055cf7b0350f242745c10a69edbd02b7f2466929982be",
+    "finish_reason": "stop",
+    "model": "gpt-6-luna",
+    "outcome": "structured_response",
+    "provider_failure": null,
+    "usage": {
+      "completion_tokens": 831,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 599,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 8538,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 7435,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 9369
+    }
+  },
+  "review_attempts": 1,
+  "stage": "review1",
+  "translation_attempts": 1
+}

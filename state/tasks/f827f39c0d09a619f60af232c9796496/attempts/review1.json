@@ -1,0 +1,32 @@
+{
+  "received_at": "2026-12-10T06:55:36+00:00",
+  "response": {
+    "content": "{\"findings\":[{\"location\":\"Poem, stanza 6, first line\",\"severity\":\"minor\",\"source_quote\":\"Through calm, through gale, through dreadful night,\",\"suggested_fix\":\"शांत मौसम में, आँधी में, भयानक रात में,\",\"translation_quote\":\"शांति में, आँधी में, भयानक रात में,\"}],\"findings_complete\":true,\"passed\":true,\"score\":98}",
+    "content_bytes": 420,
+    "content_evidence_truncated": false,
+    "content_sha256": "9e391d0212cc34ef9adaa3da8d1f75b60e617bf0b3ddfa14e1253bb4e6d30a0e",
+    "finish_reason": "stop",
+    "model": "gpt-6-luna",
+    "outcome": "structured_response",
+    "provider_failure": null,
+    "usage": {
+      "completion_tokens": 1041,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 934,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 3319,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 2216,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 4360
+    }
+  },
+  "review_attempts": 1,
+  "stage": "review1",
+  "translation_attempts": 1
+}

@@ -1,0 +1,28 @@
+{
+  "findings": [
+    {
+      "location": "Lukasevangeliet 16, citatet om mammon",
+      "severity": "major",
+      "source_quote": "“Make to yourselves friends of the mammon of unrighteousness; that, when ye fail, they may receive you into everlasting habitations.”",
+      "suggested_fix": "Ändra slutet till ”så att de tar emot er i de eviga boningarna när ni dör.”",
+      "translation_quote": "”Skaffa er vänner med den orättfärdiga mammon, så att de tar emot er i de eviga boningarna när den tar slut för er.”"
+    },
+    {
+      "location": "Resurserna, stycket om vad 15 dollar i månaden skulle åstadkomma",
+      "severity": "minor",
+      "source_quote": "“it would supply safe drinking water for all children and educate every child not in school.”",
+      "suggested_fix": "Förtydliga att det handlar om barn som inte går i skolan: ”det skulle också ge alla barn tillgång till säkert dricksvatten och ge skolgång åt varje barn som inte går i skolan.”",
+      "translation_quote": "”det skulle också ge alla barn tillgång till säkert dricksvatten och skolgång.”"
+    },
+    {
+      "location": "Berättelsen om SS United States, första citatstycket",
+      "severity": "minor",
+      "source_quote": "“a troop carrier for the navy, the likes of which had never been built before”",
+      "suggested_fix": "Återge jämförelsen utan att lägga till påståendena att fartyget var större och snabbare: ”ett trupptransportfartyg åt flottan, olikt allt som tidigare hade byggts.”",
+      "translation_quote": "”ett trupptransportfartyg åt flottan, större och snabbare än något som tidigare hade byggts”"
+    }
+  ],
+  "outcome": "quality_rejection",
+  "reason": null,
+  "stage": "review1"
+}

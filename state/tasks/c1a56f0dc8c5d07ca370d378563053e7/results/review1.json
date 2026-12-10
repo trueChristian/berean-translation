@@ -1,0 +1,45 @@
+{
+  "provenance": {
+    "model": "gpt-6-luna",
+    "request_id": "ae3bef72-177a-4204-84c0-f69971df5316",
+    "response_id": "chatcmpl-EtSHzL3UChzcXrCpxZhccoIfJkFdL",
+    "usage": {
+      "completion_tokens": 870,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 727,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 3317,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 2214,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 4187
+    }
+  },
+  "received_at": "2026-12-10T06:55:11+00:00",
+  "result": {
+    "findings": [
+      {
+        "location": "Prayer paragraph, phrase before (نشيد الأنشاد 1:4)",
+        "severity": "minor",
+        "source_quote": "O Thou, the Altogether Lovely One",
+        "suggested_fix": "يا كامل الجمال",
+        "translation_quote": "أيها الجميل بالكلية"
+      },
+      {
+        "location": "List item citing Zechariah 8:23",
+        "severity": "minor",
+        "source_quote": "The Gentiles shall say it of Israel.",
+        "suggested_fix": "ستقول الأمم ذلك عن إسرائيل.",
+        "translation_quote": "سيقول الأمم ذلك عن إسرائيل."
+      }
+    ],
+    "findings_complete": true,
+    "passed": true,
+    "score": 98
+  }
+}

@@ -1,0 +1,38 @@
+{
+  "provenance": {
+    "model": "gpt-6-luna",
+    "request_id": "3d2b0aa3-a33d-44e3-a941-6d38346357ec",
+    "response_id": "chatcmpl-EtSHS10F79cgKOeMwub47u2AnBoId",
+    "usage": {
+      "completion_tokens": 486,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 406,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 1972,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 869,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 2458
+    }
+  },
+  "received_at": "2026-12-10T06:54:59+00:00",
+  "result": {
+    "findings": [
+      {
+        "location": "诗歌第一节",
+        "severity": "minor",
+        "source_quote": "The heart within is rent!",
+        "suggested_fix": "内心被撕裂！",
+        "translation_quote": "心中的心灵已被撕裂！"
+      }
+    ],
+    "findings_complete": true,
+    "passed": true,
+    "score": 99
+  }
+}

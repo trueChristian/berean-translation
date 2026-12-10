@@ -1,0 +1,38 @@
+{
+  "provenance": {
+    "model": "gpt-6-luna",
+    "request_id": "a0d584f1-9aeb-4fcb-8eee-a3d03d0fa7e1",
+    "response_id": "chatcmpl-EtSHK5PUkMAveAC8TLKiIBmPSaWTF",
+    "usage": {
+      "completion_tokens": 796,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 695,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 6840,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 5737,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 7636
+    }
+  },
+  "received_at": "2026-12-10T06:54:55+00:00",
+  "result": {
+    "findings": [
+      {
+        "location": "HTML, heading “Ketidakpuasan,” first Scripture quotation",
+        "severity": "major",
+        "source_quote": "“Not that I speak in respect of want”",
+        "suggested_fix": "“Bukan karena aku berbicara tentang kekurangan”",
+        "translation_quote": "“Bukan karena aku berkata demikian”"
+      }
+    ],
+    "findings_complete": true,
+    "passed": false,
+    "score": 93
+  }
+}

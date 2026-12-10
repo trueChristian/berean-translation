@@ -1,0 +1,38 @@
+{
+  "provenance": {
+    "model": "gpt-6-luna",
+    "request_id": "e57435b0-2887-495c-8bd1-b62d593559cd",
+    "response_id": "chatcmpl-EtSJ6viBPzqUPJQuqTnmIOSLhHViG",
+    "usage": {
+      "completion_tokens": 1021,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 894,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 6253,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 5150,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 7274
+    }
+  },
+  "received_at": "2026-12-10T06:55:27+00:00",
+  "result": {
+    "findings": [
+      {
+        "location": "Paragraph beginning “Ludwig van Beethoven alikuwa…”",
+        "severity": "major",
+        "source_quote": "“piano concertos, nine symphonies, and string quartets”",
+        "suggested_fix": "“konsati za piano, simfonia tisa, na kvarteti za ala za nyuzi”",
+        "translation_quote": "“makonsati yake ya piano, simfonia tisa, na robo za nyuzi”"
+      }
+    ],
+    "findings_complete": true,
+    "passed": false,
+    "score": 94
+  }
+}

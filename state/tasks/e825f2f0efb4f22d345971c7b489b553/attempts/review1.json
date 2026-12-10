@@ -1,0 +1,32 @@
+{
+  "received_at": "2026-12-10T06:55:29+00:00",
+  "response": {
+    "content": "{\"findings\":[{\"location\":\"Paragraph beginning “By 1710”\",\"severity\":\"major\",\"source_quote\":\"They sought and received a patent for 10,000 acres of this richly forested valley.\",\"suggested_fix\":\"“उन्होंने इस घने जंगलों वाली घाटी की 10,000 एकड़ भूमि का अधिकार-पत्र प्राप्त किया।”\",\"translation_quote\":\"उन्होंने इस घने जंगलों वाली उपजाऊ घाटी की 10,000 एकड़ भूमि का पट्टा प्राप्त किया।\"},{\"location\":\"Paragraph beginning “Where are the Cloister brethren”\",\"severity\":\"major\",\"source_quote\":\"It is often easier to see the mistakes and weaknesses of others than it is to see our own mistakes, while thinking we are stronger.\",\"suggested_fix\":\"“यह सोचना कि हम अधिक मज़बूत हैं, अक्सर हमें दूसरों की गलतियाँ और कमज़ोरियाँ देखने में आसान लगता है; अपनी गलतियाँ देखना उससे कठिन होता है।”\",\"translation_quote\":\"अपनी गलतियों को मज़बूत समझते हुए देखना जितना कठिन है, दूसरों की गलतियाँ और कमज़ोरियाँ देखना अक्सर उससे आसान होता है।\"}],\"findings_complete\":true,\"passed\":false,\"score\":91}",
+    "content_bytes": 1636,
+    "content_evidence_truncated": false,
+    "content_sha256": "c7cbb651198a2eda328c261f6e87c747c099af9e6ea06092d6cfe4cbb2250eae",
+    "finish_reason": "stop",
+    "model": "gpt-6-luna",
+    "outcome": "structured_response",
+    "provider_failure": null,
+    "usage": {
+      "completion_tokens": 1093,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 823,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 10673,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 9570,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 11766
+    }
+  },
+  "review_attempts": 1,
+  "stage": "review1",
+  "translation_attempts": 1
+}

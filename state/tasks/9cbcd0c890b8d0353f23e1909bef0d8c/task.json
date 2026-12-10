@@ -5,7 +5,6 @@
   "autonomous_recovery": false,
   "base_html_sha256": null,
   "base_metadata_sha256": null,
-  "batch": "ff95c1005eaf495997468fd01ceed572",
   "campaign": "auto-725977ced2a7c5eebc4bb0c3fc8f43fbb49aa118d9149281493c80181b690ca7",
   "created_at": "2026-12-04T11:24:17+00:00",
   "events": [
@@ -28,10 +27,39 @@
         },
         "total_tokens": 2795
       }
+    },
+    {
+      "model": "gpt-6-luna",
+      "stage": "review1",
+      "usage": {
+        "completion_tokens": 622,
+        "completion_tokens_details": {
+          "accepted_prediction_tokens": 0,
+          "audio_tokens": 0,
+          "reasoning_tokens": 533,
+          "rejected_prediction_tokens": 0
+        },
+        "prompt_tokens": 3005,
+        "prompt_tokens_details": {
+          "audio_tokens": 0,
+          "cache_write_tokens": 1902,
+          "cached_tokens": 1100
+        },
+        "total_tokens": 3627
+      }
     }
   ],
   "failure_kind": "structured_response",
-  "findings": [],
+  "findings": [
+    {
+      "location": "title",
+      "severity": "minor",
+      "source_quote": "Precious Letters from Our Readers",
+      "suggested_fix": "Barua za Thamani kutoka kwa Wasomaji Wetu",
+      "translation_quote": "Barua Adimu kutoka kwa Wasomaji Wetu"
+    }
+  ],
+  "finished_at": "2026-12-10T06:54:53+00:00",
   "id": "9cbcd0c890b8d0353f23e1909bef0d8c",
   "issue_id": "e782e138-2ae7-4159-adcb-8df536c52447",
   "language": "swa",
@@ -120,9 +148,11 @@
     }
   },
   "protected": false,
+  "quality_score": 98,
   "rejection_reason": "Audit the full candidate against the authoritative English and substantiate each finding",
   "review_attempts": 1,
   "review_model": "gpt-6-luna",
+  "review_model_actual": "gpt-6-luna",
   "source_snapshot": "state/sources/2fbb3ad8d339d0aa6c7953b6b47b008af92728117f2c0b408be735d5e53166a7.json",
   "stage": "review1",
   "stage_budget": {
@@ -138,7 +168,7 @@
     "total_reserved_usd": 0.086598,
     "version": 1
   },
-  "status": "in_batch",
+  "status": "complete",
   "translation_attempts": 1,
   "translation_key": "cd3febaf87f9f11edbc26b95405bbb691221a106d27535c174122de48193d16e",
   "translation_model_actual": "gpt-6-luna"

@@ -1,0 +1,32 @@
+{
+  "received_at": "2026-12-10T06:55:08+00:00",
+  "response": {
+    "content": "{\"findings\":[{\"location\":\"HTML body, “Prendere una decisione”, paragraph beginning “Il motivo principale”\",\"severity\":\"major\",\"source_quote\":\"“Getting one of these vaccines certainly would help to avoid those disease-induced problems along with the possibility that COVID could also cause some heart damage.”\",\"suggested_fix\":\"Replace the final clause with wording that also connects vaccination to avoiding the possible COVID-related heart damage, for example: “Fare uno di questi vaccini aiuterebbe certamente a evitare questi problemi causati dalla malattia e anche i possibili danni al cuore causati dal COVID.”\",\"translation_quote\":\"“Fare uno di questi vaccini aiuterebbe certamente a evitare questi problemi causati dalla malattia, oltre alla possibilità che il COVID provochi anche danni al cuore.”\"}],\"findings_complete\":true,\"passed\":false,\"score\":93}",
+    "content_bytes": 881,
+    "content_evidence_truncated": false,
+    "content_sha256": "74cab930f7a3f62c94907f80dac1b1ad73c10860159bc24fbada1d6d47cbbeda",
+    "finish_reason": "stop",
+    "model": "gpt-6-luna",
+    "outcome": "structured_response",
+    "provider_failure": null,
+    "usage": {
+      "completion_tokens": 1041,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 846,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 9092,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 7989,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 10133
+    }
+  },
+  "review_attempts": 1,
+  "stage": "review1",
+  "translation_attempts": 1
+}

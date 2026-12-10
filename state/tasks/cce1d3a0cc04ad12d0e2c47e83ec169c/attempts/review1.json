@@ -1,0 +1,32 @@
+{
+  "received_at": "2026-12-10T06:55:17+00:00",
+  "response": {
+    "content": "{\"findings\":[{\"location\":\"Absatz unter „Prüfungen des wahren Glaubens“, Einheit zu Jakobus 3\",\"severity\":\"minor\",\"source_quote\":\"This was a convicting session.\",\"suggested_fix\":\"Diese Einheit führte uns zur Überführung.\",\"translation_quote\":\"Diese Einheit ging uns zu Herzen.\"},{\"location\":\"Absatz unter „Lehre über die Herrschaft Christi“, Zitat zu Zerbruch\",\"severity\":\"minor\",\"source_quote\":\"many sought God on their knees for brokenness in response to this message.\",\"suggested_fix\":\"Viele knieten nieder und baten Gott als Antwort auf diese Botschaft um Zerbruch.\",\"translation_quote\":\"viele suchten als Antwort auf diese Botschaft auf den Knien Gott um Zerbruch.\"}],\"findings_complete\":true,\"passed\":true,\"score\":98}",
+    "content_bytes": 735,
+    "content_evidence_truncated": false,
+    "content_sha256": "5928fcb07ba93f5fe890f13a54b0b5b157caddafddf52c4e56dde0e7a48c2a24",
+    "finish_reason": "stop",
+    "model": "gpt-6-luna",
+    "outcome": "structured_response",
+    "provider_failure": null,
+    "usage": {
+      "completion_tokens": 880,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 695,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 8224,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 7121,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 9104
+    }
+  },
+  "review_attempts": 1,
+  "stage": "review1",
+  "translation_attempts": 1
+}

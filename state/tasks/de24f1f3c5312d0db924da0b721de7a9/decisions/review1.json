@@ -1,0 +1,28 @@
+{
+  "findings": [
+    {
+      "location": "Poem, stanza beginning “In them let all mankind behold”",
+      "severity": "major",
+      "source_quote": "Mighty their envious woes to move,",
+      "suggested_fix": "তাদের ঈর্ষান্বিত শত্রুদের বিচলিত করার শক্তিতে মহান,",
+      "translation_quote": "তাদের ঈর্ষান্বিত দুঃখ জাগানোর শক্তিতে মহান,"
+    },
+    {
+      "location": "Poem, stanza beginning “Jesus, from whom all blessings flow”",
+      "severity": "major",
+      "source_quote": "Great Builder of thy Church below,",
+      "suggested_fix": "পৃথিবীতে তোমার মণ্ডলীর মহান নির্মাতা,",
+      "translation_quote": "পৃথিবীর নিচে তোমার মণ্ডলীর মহান নির্মাতা,"
+    },
+    {
+      "location": "Closing source attribution",
+      "severity": "minor",
+      "source_quote": "Taken from",
+      "suggested_fix": "<em>উৎস থেকে নেওয়া হয়েছে</em>",
+      "translation_quote": "<em>গৃহীত হয়েছে</em>"
+    }
+  ],
+  "outcome": "quality_rejection",
+  "reason": null,
+  "stage": "review1"
+}

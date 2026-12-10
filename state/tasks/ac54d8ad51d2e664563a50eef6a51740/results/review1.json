@@ -1,0 +1,38 @@
+{
+  "provenance": {
+    "model": "gpt-6-luna",
+    "request_id": "c17be339-d346-42dc-99f1-6798966c9ba3",
+    "response_id": "chatcmpl-EtSIZwCbpv85Xgwt4jwrfgWjrnvpP",
+    "usage": {
+      "completion_tokens": 601,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 448,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 8491,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 7388,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 9092
+    }
+  },
+  "received_at": "2026-12-10T06:55:01+00:00",
+  "result": {
+    "findings": [
+      {
+        "location": "Myth 6, paragraph beginning «Сатана настолько широко внедрил…»",
+        "severity": "minor",
+        "source_quote": "“we ought to carefully examine health therapies from any source”",
+        "suggested_fix": "Исправить опечатку и согласование: «…тщательно проверять методы лечения, кем бы они ни рекомендовались, в том числе врачами и братьями и сёстрами по церкви»",
+        "translation_quote": "«…нам следует тщательно проверять методы лечения, кем бы они ни рекомендовалиcь, в том числе врачами…»"
+      }
+    ],
+    "findings_complete": true,
+    "passed": true,
+    "score": 99
+  }
+}

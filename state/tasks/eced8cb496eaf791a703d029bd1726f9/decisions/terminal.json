@@ -1,0 +1,21 @@
+{
+  "findings": [
+    {
+      "location": "Poem, stanza 4, line 2",
+      "severity": "minor",
+      "source_quote": "I hardened my heart and I turned from His plea.",
+      "suggested_fix": "Forherdet jeg hjertet mitt og vendte meg bort fra hans inntrengende bønnfalling.",
+      "translation_quote": "Forherdet jeg hjertet mitt og vendte meg bort fra hans bønn."
+    },
+    {
+      "location": "Poem, stanza 8, line 2",
+      "severity": "minor",
+      "source_quote": "God’s Word so declares it that all men must die.",
+      "suggested_fix": "Guds ord erklærer det slik: Alle mennesker må dø.",
+      "translation_quote": "Guds ord erklærer så tydelig at alle mennesker må dø."
+    }
+  ],
+  "outcome": "complete",
+  "reason": null,
+  "stage": "terminal"
+}

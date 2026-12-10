@@ -1,0 +1,14 @@
+{
+  "findings": [
+    {
+      "location": "인용문, 출애굽기 12:13",
+      "severity": "major",
+      "source_quote": "“and the plague shall not be upon you to destroy you, when I smite the land of Egypt”",
+      "suggested_fix": "“내가 이집트 땅을 칠 때에 너희를 멸하려는 재앙이 너희에게 닥치지 아니하리라”로 고쳐, 재앙이 너희에게 닥치지 않는다는 뜻을 분명히 해 주세요.",
+      "translation_quote": "“내가 이집트 땅을 칠 때에 재앙이 너희에게 내려 너희를 멸하지 못하리라”"
+    }
+  ],
+  "outcome": "quality_rejection",
+  "reason": null,
+  "stage": "review1"
+}

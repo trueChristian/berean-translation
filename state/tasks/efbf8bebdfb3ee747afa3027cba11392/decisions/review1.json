@@ -1,0 +1,14 @@
+{
+  "findings": [
+    {
+      "location": "HTML, paragraph beginning « Mais, comme toujours »",
+      "severity": "major",
+      "source_quote": "“They just had to hear what in the world we were doing there. Didn’t we know they were Mennonites?”",
+      "suggested_fix": "Ils tenaient absolument à savoir ce que nous faisions là. Ne savions-nous pas qu’ils étaient mennonites ?",
+      "translation_quote": "Ils tenaient absolument à savoir ce que nous faisions là. Ils ne savaient donc pas que nous savions qu’ils étaient mennonites ?"
+    }
+  ],
+  "outcome": "quality_rejection",
+  "reason": null,
+  "stage": "review1"
+}

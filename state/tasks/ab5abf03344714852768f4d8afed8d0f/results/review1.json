@@ -1,0 +1,38 @@
+{
+  "provenance": {
+    "model": "gpt-6-luna",
+    "request_id": "43d13fc2-4900-42c1-b6e5-b42166d29bd8",
+    "response_id": "chatcmpl-EtSHcotK7TkfAjQMWti5Xr32A1xaT",
+    "usage": {
+      "completion_tokens": 493,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 407,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 2392,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 1289,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 2885
+    }
+  },
+  "received_at": "2026-12-10T06:55:00+00:00",
+  "result": {
+    "findings": [
+      {
+        "location": "دوسرے بند، ساتویں مصرعے",
+        "severity": "major",
+        "source_quote": "He was called a devil,",
+        "suggested_fix": "اُسے شیطان کہا گیا،",
+        "translation_quote": "اُسے بدروح کہا گیا،"
+      }
+    ],
+    "findings_complete": true,
+    "passed": false,
+    "score": 94
+  }
+}

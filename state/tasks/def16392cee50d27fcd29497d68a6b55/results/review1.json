@@ -1,0 +1,38 @@
+{
+  "provenance": {
+    "model": "gpt-6-luna",
+    "request_id": "d27d1440-d296-4084-add3-6ea4fe1c30d7",
+    "response_id": "chatcmpl-EtSI6WGw9UIl8CNUePXyusYKxjIBT",
+    "usage": {
+      "completion_tokens": 613,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 512,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 6888,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 5785,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 7501
+    }
+  },
+  "received_at": "2026-12-10T06:55:26+00:00",
+  "result": {
+    "findings": [
+      {
+        "location": "Paragraph beginning “Esther, the queen…”",
+        "severity": "minor",
+        "source_quote": "Esther, the queen was faced with a serious dilemma.",
+        "suggested_fix": "Dronning Ester sto overfor et alvorlig dilemma.",
+        "translation_quote": "Esters, dronningens, valg sto overfor et alvorlig dilemma."
+      }
+    ],
+    "findings_complete": true,
+    "passed": true,
+    "score": 98
+  }
+}

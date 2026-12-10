@@ -1,0 +1,38 @@
+{
+  "provenance": {
+    "model": "gpt-6-luna",
+    "request_id": "cab6d1f6-e8ef-4909-aabd-85a0e9808124",
+    "response_id": "chatcmpl-EtSIs5I7TKDiFDzNAj38BP1YmU8f8",
+    "usage": {
+      "completion_tokens": 550,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 445,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 6775,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 5672,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 7325
+    }
+  },
+  "received_at": "2026-12-10T06:55:16+00:00",
+  "result": {
+    "findings": [
+      {
+        "location": "Seção 7, primeiro parágrafo",
+        "severity": "minor",
+        "source_quote": "“keeping an up-to-date house and wearing all the newest”",
+        "suggested_fix": "“manter a casa sempre em dia e vestir as últimas novidades da moda”",
+        "translation_quote": "“mantendo a casa sempre atualizada e usando todas as últimas novidades”"
+      }
+    ],
+    "findings_complete": true,
+    "passed": true,
+    "score": 98
+  }
+}

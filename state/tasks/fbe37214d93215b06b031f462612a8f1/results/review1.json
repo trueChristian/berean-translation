@@ -1,0 +1,38 @@
+{
+  "provenance": {
+    "model": "gpt-6-luna",
+    "request_id": "cec1de50-3ed0-4e47-ae79-cdcd834d9339",
+    "response_id": "chatcmpl-EtSIdfL2njFq9FqVZIWpBhZP5sUb6",
+    "usage": {
+      "completion_tokens": 736,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 590,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 10253,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 9150,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 10989
+    }
+  },
+  "received_at": "2026-12-10T06:55:38+00:00",
+  "result": {
+    "findings": [
+      {
+        "location": "Article paragraph beginning “Muchos de ustedes están creciendo…”",
+        "severity": "major",
+        "source_quote": "As a young lady—“I’m not open to hearing a request from anyone unless it comes through Dad.”",
+        "suggested_fix": "Como joven mujer: «No estaré dispuesta a escuchar una petición de nadie, a menos que llegue por medio de papá».",
+        "translation_quote": "Como joven: «No estaré dispuesta a escuchar una petición de nadie, a menos que llegue por medio de papá»."
+      }
+    ],
+    "findings_complete": true,
+    "passed": false,
+    "score": 96
+  }
+}

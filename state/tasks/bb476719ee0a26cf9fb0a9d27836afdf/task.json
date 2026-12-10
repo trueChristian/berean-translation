@@ -5,7 +5,6 @@
   "autonomous_recovery": false,
   "base_html_sha256": null,
   "base_metadata_sha256": null,
-  "batch": "ff95c1005eaf495997468fd01ceed572",
   "campaign": "auto-725977ced2a7c5eebc4bb0c3fc8f43fbb49aa118d9149281493c80181b690ca7",
   "created_at": "2026-12-04T11:24:17+00:00",
   "events": [
@@ -28,10 +27,52 @@
         },
         "total_tokens": 4611
       }
+    },
+    {
+      "model": "gpt-6-luna",
+      "stage": "review1",
+      "usage": {
+        "completion_tokens": 1204,
+        "completion_tokens_details": {
+          "accepted_prediction_tokens": 0,
+          "audio_tokens": 0,
+          "reasoning_tokens": 748,
+          "rejected_prediction_tokens": 0
+        },
+        "prompt_tokens": 4869,
+        "prompt_tokens_details": {
+          "audio_tokens": 0,
+          "cache_write_tokens": 3766,
+          "cached_tokens": 1100
+        },
+        "total_tokens": 6073
+      }
     }
   ],
   "failure_kind": "structured_response",
-  "findings": [],
+  "findings": [
+    {
+      "location": "Poem, stanza beginning “The fulness of thy grace receive”",
+      "severity": "major",
+      "source_quote": "“The fulness of thy grace receive, / And simply to thy glory live; / Strongly reflect the light divine, / And in a land of darkness shine.”",
+      "suggested_fix": "«Пусть они примут полноту Твоей благодати, / И просто живут во славу Твою; / Ярко отражают божественный свет / И сияют в стране тьмы.»",
+      "translation_quote": "«Прими полноту Твоей благодати / И живи лишь во славу Твою; / Ярко отражай божественный свет / И сияй в стране тьмы.»"
+    },
+    {
+      "location": "Poem, stanza beginning “Jesus, from whom all blessings flow”",
+      "severity": "minor",
+      "source_quote": "“If now thy Spirit moves my breast”",
+      "suggested_fix": "«Если ныне Дух Твой волнует моё сердце»",
+      "translation_quote": "«Если ныне Дух Твой движет моей грудью»"
+    },
+    {
+      "location": "Poem, stanza beginning “The few that truly call thee Lord”",
+      "severity": "minor",
+      "source_quote": "“The few that truly call thee Lord, / And wait thy sanctifying word, / And thee their utmost Savior own, / Unite, and perfect them in one.”",
+      "suggested_fix": "«Тех немногих, кто истинно называет Тебя Господом, / Ожидает Твоего освящающего слова / И признаёт Тебя своим совершенным Спасителем, / Объедини и доведи до единства.»",
+      "translation_quote": "«Немногих, кто истинно называет Тебя Господом, / Ожидает Твоего освящающего слова / И признаёт Тебя своим совершенным Спасителем, / Объедини и усовершенствуй в единстве.»"
+    }
+  ],
   "id": "bb476719ee0a26cf9fb0a9d27836afdf",
   "issue_id": "e782e138-2ae7-4159-adcb-8df536c52447",
   "language": "rus",
@@ -120,11 +161,13 @@
     }
   },
   "protected": false,
+  "quality_score": 92,
   "rejection_reason": "Audit the full candidate against the authoritative English and substantiate each finding",
   "review_attempts": 1,
   "review_model": "gpt-6-luna",
+  "review_model_actual": "gpt-6-luna",
   "source_snapshot": "state/sources/bb995360e8b4b1511af16040b693830fb38085b495079a314f936c42e2cf95cc.json",
-  "stage": "review1",
+  "stage": "correct",
   "stage_budget": {
     "initial_stage": "translate",
     "max_candidate_bytes": 120000,
@@ -138,7 +181,7 @@
     "total_reserved_usd": 0.087394,
     "version": 1
   },
-  "status": "in_batch",
+  "status": "queued",
   "translation_attempts": 1,
   "translation_key": "d84ac32ff728e83569548baf30dd444882e1d15c16bfa4fae0d45f0dd607985c",
   "translation_model_actual": "gpt-6-luna"

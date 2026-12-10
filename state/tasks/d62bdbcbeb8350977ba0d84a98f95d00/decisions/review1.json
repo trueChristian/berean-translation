@@ -1,0 +1,14 @@
+{
+  "findings": [
+    {
+      "location": "본문, 존 에시의 편지 중 “Assure your hearts because of Him.” 문장",
+      "severity": "major",
+      "source_quote": "Assure your hearts because of Him.",
+      "suggested_fix": "그분으로 인해 여러분의 마음에 확신을 가지십시오.",
+      "translation_quote": "그분으로 인해 여러분의 마음을 굳게 하십시오."
+    }
+  ],
+  "outcome": "quality_rejection",
+  "reason": null,
+  "stage": "review1"
+}

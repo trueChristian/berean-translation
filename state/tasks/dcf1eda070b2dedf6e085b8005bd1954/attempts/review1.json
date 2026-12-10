@@ -1,0 +1,32 @@
+{
+  "received_at": "2026-12-10T06:55:25+00:00",
+  "response": {
+    "content": "{\"findings\":[{\"location\":\"Poem stanza beginning “Lord, if I now thy drawings feel”\",\"severity\":\"major\",\"source_quote\":\"“Lord, if I now thy drawings feel”\",\"suggested_fix\":\"Vervang “uw trekken voel” door “uw leiding voel” (of “uw roepstem voel”), zodat het verwijst naar Gods innerlijke aandrang en niet naar zijn gelaatstrekken.\",\"translation_quote\":\"“Heer, als ik nu uw trekken voel”\"},{\"location\":\"Laatste gedichtsstrofe, eerste regel\",\"severity\":\"major\",\"source_quote\":\"“Tell me, or thou shalt never go”\",\"suggested_fix\":\"Vervang “Zeg mij, of Gij zult nooit gaan” door “Zeg mij, anders zult Gij nooit gaan”, zodat de voorwaarde en het verzoek behouden blijven.\",\"translation_quote\":\"“Zeg mij, of Gij zult nooit gaan”\"}],\"findings_complete\":true,\"passed\":false,\"score\":91}",
+    "content_bytes": 814,
+    "content_evidence_truncated": false,
+    "content_sha256": "1616383289594102a6b9af460f2f277d89d193cfdaf788ae7fd3b77dc3687409",
+    "finish_reason": "stop",
+    "model": "gpt-6-luna",
+    "outcome": "structured_response",
+    "provider_failure": null,
+    "usage": {
+      "completion_tokens": 730,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 512,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 4661,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 3558,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 5391
+    }
+  },
+  "review_attempts": 1,
+  "stage": "review1",
+  "translation_attempts": 1
+}

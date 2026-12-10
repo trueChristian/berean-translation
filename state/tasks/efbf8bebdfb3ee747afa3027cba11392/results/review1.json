@@ -1,0 +1,38 @@
+{
+  "provenance": {
+    "model": "gpt-6-luna",
+    "request_id": "948b09e0-55a8-9b74-a391-34536adf1066",
+    "response_id": "chatcmpl-EtSII5pCtLVcUOMQuh5rpaC74CES1",
+    "usage": {
+      "completion_tokens": 508,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 365,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 6874,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 5771,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 7382
+    }
+  },
+  "received_at": "2026-12-10T06:55:32+00:00",
+  "result": {
+    "findings": [
+      {
+        "location": "HTML, paragraph beginning « Mais, comme toujours »",
+        "severity": "major",
+        "source_quote": "“They just had to hear what in the world we were doing there. Didn’t we know they were Mennonites?”",
+        "suggested_fix": "Ils tenaient absolument à savoir ce que nous faisions là. Ne savions-nous pas qu’ils étaient mennonites ?",
+        "translation_quote": "Ils tenaient absolument à savoir ce que nous faisions là. Ils ne savaient donc pas que nous savions qu’ils étaient mennonites ?"
+      }
+    ],
+    "findings_complete": true,
+    "passed": false,
+    "score": 94
+  }
+}

@@ -1,0 +1,32 @@
+{
+  "received_at": "2026-12-10T06:55:17+00:00",
+  "response": {
+    "content": "{\"findings\":[{\"location\":\"Paragraph beginning “Brethren, new covenant reality comes through”\",\"severity\":\"minor\",\"source_quote\":\"“the overwhelming presence of the living God”\",\"suggested_fix\":\"Replace “נוכחותו הגואה של האל החי” with “נוכחותו המכרעת של האל החי” or “הנוכחות העצומה של האל החי” to convey the overwhelming presence more clearly.\",\"translation_quote\":\"“נוכחותו הגואה של האל החי”\"},{\"location\":\"Final recording-information paragraph\",\"severity\":\"minor\",\"source_quote\":\"“Ask for tape index #2873.”\",\"suggested_fix\":\"Change “בקשו את מספר הקלטת 2873.” to “בקשו את מפתח הקלטות, מספר 2873.”\",\"translation_quote\":\"“בקשו את מספר הקלטת 2873.”\"}],\"findings_complete\":true,\"passed\":true,\"score\":97}",
+    "content_bytes": 871,
+    "content_evidence_truncated": false,
+    "content_sha256": "edc10109edf5cbc2cbbf649797ab1d3e1789620dc77e0b6ef97ed5b2973c1ed2",
+    "finish_reason": "stop",
+    "model": "gpt-6-luna",
+    "outcome": "structured_response",
+    "provider_failure": null,
+    "usage": {
+      "completion_tokens": 1492,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 1270,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 8284,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 7181,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 9776
+    }
+  },
+  "review_attempts": 1,
+  "stage": "review1",
+  "translation_attempts": 1
+}

@@ -1,0 +1,32 @@
+{
+  "received_at": "2026-12-10T06:55:25+00:00",
+  "response": {
+    "content": "{\"findings\":[{\"location\":\"লূক ১৬-এর উদ্ধৃতি\",\"severity\":\"major\",\"source_quote\":\"“Make to yourselves friends of the mammon of unrighteousness; that, when ye fail, they may receive you into everlasting habitations.”\",\"suggested_fix\":\"“অন্যায়ের ধন দিয়ে নিজেদের জন্য বন্ধু তৈরি করো, যাতে তোমাদের জীবন শেষ হলে তারা তোমাদের অনন্ত আবাসে গ্রহণ করে।”\",\"translation_quote\":\"“আমি তোমাদের বলছি, অন্যায়ের ধন দিয়ে নিজেদের জন্য বন্ধু তৈরি করো, যাতে তা ফুরিয়ে গেলে তারা তোমাদের অনন্ত আবাসে গ্রহণ করে।”\"}],\"findings_complete\":true,\"passed\":false,\"score\":94}",
+    "content_bytes": 965,
+    "content_evidence_truncated": false,
+    "content_sha256": "103839e0ce90a392771c6b8fbec759e018f80f78a8973591774e4dbeb87414a1",
+    "finish_reason": "stop",
+    "model": "gpt-6-luna",
+    "outcome": "structured_response",
+    "provider_failure": null,
+    "usage": {
+      "completion_tokens": 948,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 783,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 27958,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 26855,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 28906
+    }
+  },
+  "review_attempts": 1,
+  "stage": "review1",
+  "translation_attempts": 1
+}

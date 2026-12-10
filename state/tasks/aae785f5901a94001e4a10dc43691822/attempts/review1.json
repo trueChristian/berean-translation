@@ -1,0 +1,32 @@
+{
+  "received_at": "2026-12-10T06:55:00+00:00",
+  "response": {
+    "content": "{\"findings\":[{\"location\":\"HTML, poem 2, third line\",\"severity\":\"minor\",\"source_quote\":\"Single eye, single goal, singleness of heart and soul,\",\"suggested_fix\":\"Foco único, objetivo único, coração e alma indivisos,\",\"translation_quote\":\"Olhar único, objetivo único, coração e alma indivisos,\"},{\"location\":\"HTML, Chorus, first line\",\"severity\":\"minor\",\"source_quote\":\"Be it therefore to Thine handmaid, Lord according to Thy Word,\",\"suggested_fix\":\"Faça-se, pois, à Tua serva, Senhor, segundo a Tua Palavra;\",\"translation_quote\":\"Seja feito, pois, à Tua serva, Senhor, segundo a Tua Palavra;\"}],\"findings_complete\":true,\"passed\":true,\"score\":98}",
+    "content_bytes": 655,
+    "content_evidence_truncated": false,
+    "content_sha256": "e0dfe381ce783da137456c174d82371e8a8150830eee69b8108172b488ed0cf4",
+    "finish_reason": "stop",
+    "model": "gpt-6-luna",
+    "outcome": "structured_response",
+    "provider_failure": null,
+    "usage": {
+      "completion_tokens": 888,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 702,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 2531,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 1428,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 3419
+    }
+  },
+  "review_attempts": 1,
+  "stage": "review1",
+  "translation_attempts": 1
+}

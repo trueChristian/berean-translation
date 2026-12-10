@@ -1,0 +1,21 @@
+{
+  "findings": [
+    {
+      "location": "Article paragraph 1",
+      "severity": "major",
+      "source_quote": "The order was that the first-born should be struck by death all through Egypt.",
+      "suggested_fix": "আদেশ ছিল, সমগ্র মিশরে প্রথমজাত সন্তানদের মৃত্যু ঘটবে।",
+      "translation_quote": "আদেশ ছিল, সমগ্র মিশরে প্রথম সন্তানদের মৃত্যুদণ্ড দেওয়া হবে।"
+    },
+    {
+      "location": "Article paragraph 1",
+      "severity": "minor",
+      "source_quote": "who would have been a victim on that night",
+      "suggested_fix": "সেই রাতেই ছেলেটি মৃত্যুর শিকার হতো।",
+      "translation_quote": "সেই রাতেই ছেলেটি বলির শিকার হতো।"
+    }
+  ],
+  "outcome": "quality_rejection",
+  "reason": null,
+  "stage": "review1"
+}

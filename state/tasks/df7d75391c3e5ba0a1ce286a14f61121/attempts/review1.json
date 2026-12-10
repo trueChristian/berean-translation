@@ -1,0 +1,32 @@
+{
+  "received_at": "2026-12-10T06:55:26+00:00",
+  "response": {
+    "content": "{\"findings\":[{\"location\":\"“Is RAD a Disorder or a Choice?” section, Hebrews 12:6–8 quotation\",\"severity\":\"major\",\"source_quote\":\"“If ye endure chastening, God dealeth with you as with sons”\",\"suggested_fix\":\"将对应句改为：“你们若忍受管教，上帝就待你们如同儿子。”\",\"translation_quote\":\"“你们所忍受的，是上帝管教你们，待你们如同待儿子一样”\"}],\"findings_complete\":true,\"passed\":false,\"score\":92}",
+    "content_bytes": 461,
+    "content_evidence_truncated": false,
+    "content_sha256": "c3724d5e19c907c936163776501ecd9bd8a9cf910c5dc78cd05cc7106f34bf17",
+    "finish_reason": "stop",
+    "model": "gpt-6-luna",
+    "outcome": "structured_response",
+    "provider_failure": null,
+    "usage": {
+      "completion_tokens": 649,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 512,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 9068,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 7965,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 9717
+    }
+  },
+  "review_attempts": 1,
+  "stage": "review1",
+  "translation_attempts": 1
+}

@@ -5,7 +5,6 @@
   "autonomous_recovery": false,
   "base_html_sha256": null,
   "base_metadata_sha256": null,
-  "batch": "ff95c1005eaf495997468fd01ceed572",
   "campaign": "auto-725977ced2a7c5eebc4bb0c3fc8f43fbb49aa118d9149281493c80181b690ca7",
   "created_at": "2026-12-04T11:24:16+00:00",
   "events": [
@@ -28,10 +27,46 @@
         },
         "total_tokens": 3689
       }
+    },
+    {
+      "model": "gpt-6-luna",
+      "stage": "review1",
+      "usage": {
+        "completion_tokens": 742,
+        "completion_tokens_details": {
+          "accepted_prediction_tokens": 0,
+          "audio_tokens": 0,
+          "reasoning_tokens": 498,
+          "rejected_prediction_tokens": 0
+        },
+        "prompt_tokens": 4043,
+        "prompt_tokens_details": {
+          "audio_tokens": 0,
+          "cache_write_tokens": 2940,
+          "cached_tokens": 1100
+        },
+        "total_tokens": 4785
+      }
     }
   ],
   "failure_kind": "structured_response",
-  "findings": [],
+  "findings": [
+    {
+      "location": "HTML paragraph 2",
+      "severity": "minor",
+      "source_quote": "“Finally, in exasperation, Teacher Leah made him sit with his head on his desk with his arms around his head.”",
+      "suggested_fix": "झुँझलाकर शिक्षिका लिआ ने उसे सिर डेस्क पर रखकर और बाँहों से सिर को घेरे हुए बैठा दिया।",
+      "translation_quote": "“आखिरकार, झुँझलाकर शिक्षिका लिआ ने उसे अपनी बाँहों से सिर को घेरे हुए, सिर डेस्क पर रखकर बैठने को कहा।”"
+    },
+    {
+      "location": "HTML paragraph 15",
+      "severity": "minor",
+      "source_quote": "“When his mom and dad confronted him, he admitted to what he had done.”",
+      "suggested_fix": "जब माँ-पिताजी ने उससे उसके किए के बारे में सामना करके पूछा, तो उसने अपना किया मान लिया।",
+      "translation_quote": "“जब माँ-पिताजी ने उससे इस बारे में पूछा, तो उसने मान लिया कि उसने क्या किया था।”"
+    }
+  ],
+  "finished_at": "2026-12-10T06:55:24+00:00",
   "id": "d9cf9d650b1b0977ec66f7f1cd303f7b",
   "issue_id": "e0ce36a8-9040-4c54-94ea-6db6d0dcd0b7",
   "language": "hin",
@@ -120,9 +155,11 @@
     }
   },
   "protected": false,
+  "quality_score": 97,
   "rejection_reason": "Audit the full candidate against the authoritative English and substantiate each finding",
   "review_attempts": 1,
   "review_model": "gpt-6-luna",
+  "review_model_actual": "gpt-6-luna",
   "source_snapshot": "state/sources/9a953b482daef7ba9eafc4390644f7aea255784001f25dbbbe02731c5845dfce.json",
   "stage": "review1",
   "stage_budget": {
@@ -138,7 +175,7 @@
     "total_reserved_usd": 0.087119,
     "version": 1
   },
-  "status": "in_batch",
+  "status": "complete",
   "translation_attempts": 1,
   "translation_key": "bd15ba0284c6fa4038b0e3e125511f789a326217ca9980e3037cb07a5c130566",
   "translation_model_actual": "gpt-6-luna"

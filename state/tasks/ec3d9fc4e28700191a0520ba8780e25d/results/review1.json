@@ -1,0 +1,38 @@
+{
+  "provenance": {
+    "model": "gpt-6-luna",
+    "request_id": "de8857c0-880b-44e3-8825-cd6c8f6ac08c",
+    "response_id": "chatcmpl-EtSHe34Wiy11b6HrH15ZABjy7FUpQ",
+    "usage": {
+      "completion_tokens": 1015,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 920,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 15580,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 14477,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 16595
+    }
+  },
+  "received_at": "2026-12-10T06:55:31+00:00",
+  "result": {
+    "findings": [
+      {
+        "location": "Opening paragraph, second paragraph",
+        "severity": "minor",
+        "source_quote": "“align ourselves to the teaching of Jesus”",
+        "suggested_fix": "“ons aan die lering van Jesus onderwerp”",
+        "translation_quote": "“ons by die lering van Jesus te skaar”"
+      }
+    ],
+    "findings_complete": true,
+    "passed": true,
+    "score": 98
+  }
+}

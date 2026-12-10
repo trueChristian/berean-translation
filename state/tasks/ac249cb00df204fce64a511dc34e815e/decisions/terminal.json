@@ -1,0 +1,14 @@
+{
+  "findings": [
+    {
+      "location": "시 3연 3~4행",
+      "severity": "minor",
+      "source_quote": "“For child, when they are lifted / ‘Tis half the battle won”",
+      "suggested_fix": "앞의 ‘왜’와 ‘어째서’를 가리키는 대명사와 ‘lifted’의 의미가 드러나도록, 예를 들어 “아이야, 그것들을 들어 올리면 / 싸움은 이미 반쯤 이긴 셈이니까요”처럼 옮기는 것을 고려해 보세요.",
+      "translation_quote": "“아이야, 그것들을 내려놓으면 / 싸움은 이미 반쯤 이긴 셈이니까요”"
+    }
+  ],
+  "outcome": "complete",
+  "reason": null,
+  "stage": "terminal"
+}

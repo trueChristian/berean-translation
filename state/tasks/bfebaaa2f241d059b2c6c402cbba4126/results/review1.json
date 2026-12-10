@@ -1,0 +1,38 @@
+{
+  "provenance": {
+    "model": "gpt-6-luna",
+    "request_id": "090801e4-900f-4214-8128-5abc99dd9381",
+    "response_id": "chatcmpl-EtSIBmSO5nvPcMwDMamz2iB0Rg15d",
+    "usage": {
+      "completion_tokens": 1052,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 951,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 8327,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 7224,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 9379
+    }
+  },
+  "received_at": "2026-12-10T06:55:11+00:00",
+  "result": {
+    "findings": [
+      {
+        "location": "Prayer, first blockquote",
+        "severity": "minor",
+        "source_quote": "“anoint this day with your presence”",
+        "suggested_fix": "«вновь помазал этот день Своим присутствием»",
+        "translation_quote": "«вновь освятил этот день Своим присутствием»"
+      }
+    ],
+    "findings_complete": true,
+    "passed": true,
+    "score": 98
+  }
+}

@@ -1,0 +1,45 @@
+{
+  "provenance": {
+    "model": "gpt-6-luna",
+    "request_id": "5634af4b-6efe-4209-88e3-0fa7f1dce495",
+    "response_id": "chatcmpl-EtSIeyFnJ5VTvVSALC9cFL6H2ZvQC",
+    "usage": {
+      "completion_tokens": 802,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 566,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 7071,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 5968,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 7873
+    }
+  },
+  "received_at": "2026-12-10T06:55:26+00:00",
+  "result": {
+    "findings": [
+      {
+        "location": "HTML paragraph 1",
+        "severity": "major",
+        "source_quote": "God has always had a called-out people, a chosen generation",
+        "suggested_fix": "ο Θεός είχε πάντοτε έναν λαό που είχε ξεχωρίσει για τον εαυτό Του, μια εκλεκτή γενιά",
+        "translation_quote": "ο Θεός είχε πάντοτε έναν λαό που τον κάλεσε κοντά Του, μια εκλεκτή γενιά"
+      },
+      {
+        "location": "HTML paragraph 17",
+        "severity": "minor",
+        "source_quote": "So I am just a meliorist, believing that He wills to make the world better",
+        "suggested_fix": "Είμαι λοιπόν απλώς ένας άνθρωπος που πιστεύει ότι ο κόσμος μπορεί να γίνει καλύτερος και ότι Εκείνος θέλει να τον κάνει καλύτερο",
+        "translation_quote": "Είμαι λοιπόν απλώς μελισιοδοξιστής, πιστεύω ότι Εκείνος θέλει να κάνει τον κόσμο καλύτερο"
+      }
+    ],
+    "findings_complete": true,
+    "passed": false,
+    "score": 93
+  }
+}

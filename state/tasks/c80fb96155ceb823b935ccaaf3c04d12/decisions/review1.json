@@ -1,0 +1,28 @@
+{
+  "findings": [
+    {
+      "location": "Die kloosterlewe, paragraaf 1",
+      "severity": "major",
+      "source_quote": "“although he still honored him by not pursuing the Brethren”",
+      "suggested_fix": "Vervang “deur nie die Broeders te vervolg nie” met “deur nie die Broeders na te jaag nie” om die bron se “pursuing” weer te gee, nie “persecuting” nie.",
+      "translation_quote": "“hoewel hy hom steeds geëer het deur nie die Broeders te vervolg nie”"
+    },
+    {
+      "location": "Die kloosterlewe, paragraaf 2",
+      "severity": "major",
+      "source_quote": "“from 9:00 PM to midnight”; “From 2:00 AM until 5:00 AM”",
+      "suggested_fix": "Maak die tydperke ondubbelsinnig: “van 21:00 tot middernag” en “Van 02:00 tot 05:00”.",
+      "translation_quote": "“van 9:00 tot middernag”; “Van 2:00 tot 5:00”"
+    },
+    {
+      "location": "Contentions, paragraaf 5",
+      "severity": "major",
+      "source_quote": "“at a bank barn between Rothsville and Akron, PA”",
+      "suggested_fix": "Vervang “by ’n skuur met ’n bank aan die buitekant” met “by ’n skuur wat teen ’n helling gebou was”.",
+      "translation_quote": "“by ’n skuur met ’n bank aan die buitekant, tussen Rothsville en Akron, Pennsilvanië”"
+    }
+  ],
+  "outcome": "quality_rejection",
+  "reason": null,
+  "stage": "review1"
+}

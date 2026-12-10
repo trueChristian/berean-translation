@@ -1,0 +1,21 @@
+{
+  "findings": [
+    {
+      "location": "Letter, paragraph beginning “I have many regrets”",
+      "severity": "minor",
+      "source_quote": "I have many regrets.",
+      "suggested_fix": "مجھے بہت سے پچھتاوے ہیں۔",
+      "translation_quote": "مجھے بہت افسوس ہے۔"
+    },
+    {
+      "location": "Letter, paragraph beginning “Oh, please, please”",
+      "severity": "minor",
+      "source_quote": "Assure your hearts because of Him.",
+      "suggested_fix": "اُن کے سبب اپنے دلوں کو یقین دلائیں۔",
+      "translation_quote": "ان کی خاطر اپنے دلوں کو یقین دلائیں۔"
+    }
+  ],
+  "outcome": "complete",
+  "reason": null,
+  "stage": "terminal"
+}

@@ -1,0 +1,38 @@
+{
+  "provenance": {
+    "model": "gpt-6-luna",
+    "request_id": "58d9bfbf-1d9f-402b-ba33-2e5efed82f45",
+    "response_id": "chatcmpl-EtSI0mdFHfS50wy8NLrdatNwDanW6",
+    "usage": {
+      "completion_tokens": 573,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 473,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 1980,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 877,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 2553
+    }
+  },
+  "received_at": "2026-12-10T06:55:20+00:00",
+  "result": {
+    "findings": [
+      {
+        "location": "HTML blockquote, first sentence",
+        "severity": "minor",
+        "source_quote": "Although discouraged, these words came out",
+        "suggested_fix": "אף שהייתי מדוכדך, המילים האלה נבעו ממני",
+        "translation_quote": "אף שהתייאשתי, המילים האלה נבעו ממני"
+      }
+    ],
+    "findings_complete": true,
+    "passed": true,
+    "score": 97
+  }
+}

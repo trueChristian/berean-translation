@@ -1,0 +1,32 @@
+{
+  "received_at": "2026-12-10T06:55:34+00:00",
+  "response": {
+    "content": "{\"findings\":[{\"location\":\"Paragraph 2\",\"severity\":\"minor\",\"source_quote\":\"she hurried and hid in another\",\"suggested_fix\":\"«… og skyndte seg å gjemme seg i en annen.»\",\"translation_quote\":\"og skyndte seg selv med å gjemme seg i en annen\"},{\"location\":\"Paragraph 3\",\"severity\":\"minor\",\"source_quote\":\"by the One who is the strong arm\",\"suggested_fix\":\"«… av ham som er den sterke armen …»\",\"translation_quote\":\"av ham som er den sterke arm\"}],\"findings_complete\":true,\"passed\":true,\"score\":97}",
+    "content_bytes": 504,
+    "content_evidence_truncated": false,
+    "content_sha256": "7dc247c1f02c47e2c7c2918bfc617319973d49ce6e101d2a73b6d3d545b86a70",
+    "finish_reason": "stop",
+    "model": "gpt-6-luna",
+    "outcome": "structured_response",
+    "provider_failure": null,
+    "usage": {
+      "completion_tokens": 717,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 571,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 1917,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 814,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 2634
+    }
+  },
+  "review_attempts": 1,
+  "stage": "review1",
+  "translation_attempts": 1
+}

@@ -1,0 +1,21 @@
+{
+  "findings": [
+    {
+      "location": "Four poem stanzas: each opening line; final stanza, lines 8–9",
+      "severity": "major",
+      "source_quote": "“This man is a man of contrasts!” (repeated with “real,” “true,” and “eternal”); “The contrasts in Jesus”",
+      "suggested_fix": "Replace “pertentangan” in these lines with “kontras” (for example, “Orang ini penuh dengan kontras!” and “Kontras dalam diri Yesus”).",
+      "translation_quote": "“Orang ini penuh dengan pertentangan!” (repeated in the stanza openings); “Pertentangan dalam diri Yesus”"
+    },
+    {
+      "location": "Fourth stanza, line 4",
+      "severity": "minor",
+      "source_quote": "“The eternally righteous son of God,”",
+      "suggested_fix": "Use “Anak Allah yang senantiasa benar” to convey “righteous” more clearly.",
+      "translation_quote": "“Anak Allah yang benar selama-lamanya,”"
+    }
+  ],
+  "outcome": "quality_rejection",
+  "reason": null,
+  "stage": "review1"
+}

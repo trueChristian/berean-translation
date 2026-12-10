@@ -1,0 +1,32 @@
+{
+  "received_at": "2026-12-10T06:54:57+00:00",
+  "response": {
+    "content": "{\"findings\":[{\"location\":\"Contrastes, paragraph beginning «En 1679»\",\"severity\":\"minor\",\"source_quote\":\"“a stable, wealthy grain miller”\",\"suggested_fix\":\"«un molinero de grano económicamente estable y próspero»\",\"translation_quote\":\"“un molinero de grano próspero y respetado”\"}],\"findings_complete\":true,\"passed\":true,\"score\":99}",
+    "content_bytes": 346,
+    "content_evidence_truncated": false,
+    "content_sha256": "b4fac4622b1be58445b73b70457239ea975a93dd85b7b987406b0f6b46b4490d",
+    "finish_reason": "stop",
+    "model": "gpt-6-luna",
+    "outcome": "structured_response",
+    "provider_failure": null,
+    "usage": {
+      "completion_tokens": 723,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 613,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 9571,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 8468,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 10294
+    }
+  },
+  "review_attempts": 1,
+  "stage": "review1",
+  "translation_attempts": 1
+}

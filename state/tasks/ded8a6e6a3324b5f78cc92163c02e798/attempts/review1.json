@@ -1,0 +1,32 @@
+{
+  "received_at": "2026-12-10T06:55:26+00:00",
+  "response": {
+    "content": "{\"findings\":[{\"location\":\"בית 3, שורה 6\",\"severity\":\"minor\",\"source_quote\":\"“Let us live within the moment—worship at the Master’s feet!”\",\"suggested_fix\":\"הבה נחיה את הרגע — ונשתחווה לרגלי האדון!\",\"translation_quote\":\"הבה נחיה את הרגע — ונעבוד את רגלי האדון!\"}],\"findings_complete\":true,\"passed\":true,\"score\":97}",
+    "content_bytes": 393,
+    "content_evidence_truncated": false,
+    "content_sha256": "b456aa1f30cb74f32740e076161c40958e9f85e88689908cda6e6887b0d752d8",
+    "finish_reason": "stop",
+    "model": "gpt-6-luna",
+    "outcome": "structured_response",
+    "provider_failure": null,
+    "usage": {
+      "completion_tokens": 896,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 775,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 2615,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 1512,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 3511
+    }
+  },
+  "review_attempts": 1,
+  "stage": "review1",
+  "translation_attempts": 1
+}

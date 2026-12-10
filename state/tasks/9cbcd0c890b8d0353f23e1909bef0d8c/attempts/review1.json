@@ -1,0 +1,32 @@
+{
+  "received_at": "2026-12-10T06:54:53+00:00",
+  "response": {
+    "content": "{\"findings\":[{\"location\":\"title\",\"severity\":\"minor\",\"source_quote\":\"Precious Letters from Our Readers\",\"suggested_fix\":\"Barua za Thamani kutoka kwa Wasomaji Wetu\",\"translation_quote\":\"Barua Adimu kutoka kwa Wasomaji Wetu\"}],\"findings_complete\":true,\"passed\":true,\"score\":98}",
+    "content_bytes": 274,
+    "content_evidence_truncated": false,
+    "content_sha256": "a3ae6ca1e1b2b75fe46a1da4d60511a3b6dbdd87fd3597d455904c0463e6f848",
+    "finish_reason": "stop",
+    "model": "gpt-6-luna",
+    "outcome": "structured_response",
+    "provider_failure": null,
+    "usage": {
+      "completion_tokens": 622,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 533,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 3005,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 1902,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 3627
+    }
+  },
+  "review_attempts": 1,
+  "stage": "review1",
+  "translation_attempts": 1
+}

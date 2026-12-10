@@ -1,0 +1,21 @@
+{
+  "findings": [
+    {
+      "location": "Titel",
+      "severity": "minor",
+      "source_quote": "Modesty for Men",
+      "suggested_fix": "Schicklichkeit für Männer",
+      "translation_quote": "Bescheidenheit für Männer"
+    },
+    {
+      "location": "Schlussabsatz vor dem Spurgeon-Zitat",
+      "severity": "minor",
+      "source_quote": "the latest “moussed” hair fashions",
+      "suggested_fix": "den neuesten Frisuren mit Schaumfestiger",
+      "translation_quote": "den neuesten „aufgeschäumten“ Frisuren"
+    }
+  ],
+  "outcome": "quality_pass",
+  "reason": null,
+  "stage": "review1"
+}

@@ -1,0 +1,14 @@
+{
+  "findings": [
+    {
+      "location": "Poem, stanza 6, first line",
+      "severity": "minor",
+      "source_quote": "Through calm, through gale, through dreadful night,",
+      "suggested_fix": "शांत मौसम में, आँधी में, भयानक रात में,",
+      "translation_quote": "शांति में, आँधी में, भयानक रात में,"
+    }
+  ],
+  "outcome": "complete",
+  "reason": null,
+  "stage": "terminal"
+}

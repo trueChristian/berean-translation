@@ -1,0 +1,32 @@
+{
+  "received_at": "2026-12-10T06:55:10+00:00",
+  "response": {
+    "content": "{\"findings\":[{\"location\":\"第二节诗句“他没有枕头的地方”\",\"severity\":\"major\",\"source_quote\":\"He has no place to lay His head,\",\"suggested_fix\":\"他没有枕头可枕的地方 → 他没有枕头可枕的地方\",\"translation_quote\":\"他没有枕头的地方，\"}],\"findings_complete\":true,\"passed\":false,\"score\":93}",
+    "content_bytes": 329,
+    "content_evidence_truncated": false,
+    "content_sha256": "0f7c0920f37ce753a9a45b2b729c89e0cde686a6eeeed2ac51c13c683b115481",
+    "finish_reason": "stop",
+    "model": "gpt-6-luna",
+    "outcome": "structured_response",
+    "provider_failure": null,
+    "usage": {
+      "completion_tokens": 609,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 505,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 2390,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 1287,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 2999
+    }
+  },
+  "review_attempts": 1,
+  "stage": "review1",
+  "translation_attempts": 1
+}

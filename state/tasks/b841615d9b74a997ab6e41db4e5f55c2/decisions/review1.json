@@ -1,0 +1,21 @@
+{
+  "findings": [
+    {
+      "location": "Párrafo que introduce la lista de consejos",
+      "severity": "minor",
+      "source_quote": "“in any walk of his life”",
+      "suggested_fix": "“en cualquier situación de su vida”",
+      "translation_quote": "“en cualquier etapa de su vida”"
+    },
+    {
+      "location": "Poema, primer verso de cierre",
+      "severity": "minor",
+      "source_quote": "“for the revival of homes”",
+      "suggested_fix": "“por el avivamiento de los hogares”",
+      "translation_quote": "“por la renovación espiritual de los hogares”"
+    }
+  ],
+  "outcome": "quality_pass",
+  "reason": null,
+  "stage": "review1"
+}

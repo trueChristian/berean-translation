@@ -1,0 +1,21 @@
+{
+  "findings": [
+    {
+      "location": "Paragraf terakhir",
+      "severity": "minor",
+      "source_quote": "“he firmly decided he was done with being dishonest.”",
+      "suggested_fix": "“maka ia pun bertekad kuat untuk tidak lagi bersikap tidak jujur.”",
+      "translation_quote": "“maka ia pun bertekad kuat untuk tidak lagi berbuat curang.”"
+    },
+    {
+      "location": "Paragraf kedua dari akhir",
+      "severity": "minor",
+      "source_quote": "“Johnny heard his mother call up the stairs.”",
+      "suggested_fix": "“Johnny mendengar ibunya memanggil dari bawah ke atas tangga.”",
+      "translation_quote": "“Johnny mendengar ibunya memanggil dari atas tangga.”"
+    }
+  ],
+  "outcome": "quality_pass",
+  "reason": null,
+  "stage": "review1"
+}

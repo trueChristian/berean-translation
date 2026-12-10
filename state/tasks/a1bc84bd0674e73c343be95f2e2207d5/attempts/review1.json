@@ -1,0 +1,32 @@
+{
+  "received_at": "2026-12-10T06:54:56+00:00",
+  "response": {
+    "content": "{\"findings\":[{\"location\":\"Aside, first paragraph\",\"severity\":\"minor\",\"source_quote\":\"The Birth, Life, and Death of the Bohemian Revival can be read online or downloaded\",\"suggested_fix\":\"Το βιβλίο <em>Η γέννηση, η ζωή και ο θάνατος της αναγέννησης της Βοημίας</em> μπορείτε να το διαβάσετε διαδικτυακά ή να το κατεβάσετε\",\"translation_quote\":\"Το <em>Η γέννηση, η ζωή και ο θάνατος της αναγέννησης της Βοημίας</em> μπορείτε να το διαβάσετε διαδικτυακά ή να το κατεβάσετε\"}],\"findings_complete\":true,\"passed\":true,\"score\":99}",
+    "content_bytes": 721,
+    "content_evidence_truncated": false,
+    "content_sha256": "8e2bce5dc82b4a6e9d6c8c26cdd66c7b203b0d4478106dfb313c3226c0dd9c3c",
+    "finish_reason": "stop",
+    "model": "gpt-6-luna",
+    "outcome": "structured_response",
+    "provider_failure": null,
+    "usage": {
+      "completion_tokens": 1012,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 830,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 10987,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 9884,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 11999
+    }
+  },
+  "review_attempts": 1,
+  "stage": "review1",
+  "translation_attempts": 1
+}

@@ -1,0 +1,38 @@
+{
+  "provenance": {
+    "model": "gpt-6-luna",
+    "request_id": "fcd2600b-2a5e-4a9b-af50-ca762e2a336e",
+    "response_id": "chatcmpl-EtSHrtUKZhePv1mzmz74G5miyz5zm",
+    "usage": {
+      "completion_tokens": 752,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 626,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 20140,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 19037,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 20892
+    }
+  },
+  "received_at": "2026-12-10T06:55:18+00:00",
+  "result": {
+    "findings": [
+      {
+        "location": "Сноска 10",
+        "severity": "minor",
+        "source_quote": "“apples of gold upon silver platters”",
+        "suggested_fix": "Заменить «золотым яблокам в серебряных прозрачных сосудах» на «золотым яблокам на серебряных блюдах».",
+        "translation_quote": "«золотым яблокам в серебряных прозрачных сосудах»"
+      }
+    ],
+    "findings_complete": true,
+    "passed": true,
+    "score": 99
+  }
+}

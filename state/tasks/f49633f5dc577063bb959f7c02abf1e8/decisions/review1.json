@@ -1,0 +1,14 @@
+{
+  "findings": [
+    {
+      "location": "פסקה 1: תיאור סימון הדלתות והשיחה עם האב, עד סוף הסיפור",
+      "severity": "major",
+      "source_quote": "“if the protecting blood were not sprinkled on the doorposts”; “if the blood was sprinkled on the door-posts”; “put the blood upon the posts”; “sprinkled it on the posts”",
+      "suggested_fix": "החליפו בכל ארבעת המקומות את הניסוח שמשמעותו מריחה בניסוח שמשמעותו הזאה, למשל: ״הדם המגן לא הוזה על מזוזות הדלת״; ״אם הדם הוזה על מזוזות הדלת״; ״לא היזה את הדם על המזוזות״; ״היזו אותו על המזוזות״.",
+      "translation_quote": "״אילו לא נמרח דם ההגנה על מזוזות בית אביה״; ״אם הדם נמרח על מזוזות הדלת״; ״לא מרח את הדם על המזוזות״; ״מרחו אותו על המזוזות״"
+    }
+  ],
+  "outcome": "quality_rejection",
+  "reason": null,
+  "stage": "review1"
+}

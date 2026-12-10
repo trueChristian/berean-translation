@@ -1,0 +1,14 @@
+{
+  "findings": [
+    {
+      "location": "HTML blockquote, first sentence",
+      "severity": "minor",
+      "source_quote": "Although discouraged, these words came out",
+      "suggested_fix": "אף שהייתי מדוכדך, המילים האלה נבעו ממני",
+      "translation_quote": "אף שהתייאשתי, המילים האלה נבעו ממני"
+    }
+  ],
+  "outcome": "complete",
+  "reason": null,
+  "stage": "terminal"
+}

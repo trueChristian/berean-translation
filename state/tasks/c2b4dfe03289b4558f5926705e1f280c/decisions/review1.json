@@ -1,0 +1,14 @@
+{
+  "findings": [
+    {
+      "location": "HTML, section 4, paragraph 2",
+      "severity": "major",
+      "source_quote": "we were rarely without someone extra in our home",
+      "suggested_fix": "mais il y avait presque toujours quelqu’un d’autre chez nous",
+      "translation_quote": "mais il y avait rarement quelqu’un de plus chez nous"
+    }
+  ],
+  "outcome": "quality_rejection",
+  "reason": null,
+  "stage": "review1"
+}

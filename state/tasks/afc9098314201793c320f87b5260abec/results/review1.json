@@ -1,0 +1,38 @@
+{
+  "provenance": {
+    "model": "gpt-6-luna",
+    "request_id": "f988cd2a-d217-4c37-a67e-7478843ca9e1",
+    "response_id": "chatcmpl-EtSHjtokUtiv99H2dqQVbMA3dvKUn",
+    "usage": {
+      "completion_tokens": 668,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 510,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 4642,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 3539,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 5310
+    }
+  },
+  "received_at": "2026-12-10T06:55:03+00:00",
+  "result": {
+    "findings": [
+      {
+        "location": "Daftar kutipan, Mzm. 32:8",
+        "severity": "major",
+        "source_quote": "“I will guide thee with mine eye.” Ps. 32:8",
+        "suggested_fix": "Ganti kutipan dengan terjemahan yang mempertahankan makna teks sumber, misalnya: “Aku akan membimbing engkau dengan mata-Ku.” Mzm. 32:8",
+        "translation_quote": "“Aku hendak mengajar dan menunjukkan kepadamu jalan yang harus kautempuh; Aku hendak memberi nasihat, mata-Ku tertuju kepadamu.” Mzm. 32:8"
+      }
+    ],
+    "findings_complete": true,
+    "passed": false,
+    "score": 91
+  }
+}

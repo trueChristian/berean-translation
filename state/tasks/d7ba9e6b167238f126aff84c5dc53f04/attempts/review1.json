@@ -1,0 +1,32 @@
+{
+  "received_at": "2026-12-10T06:55:22+00:00",
+  "response": {
+    "content": "{\"findings\":[{\"location\":\"Paragraph beginning “As I pastored the church in Haiti”\",\"severity\":\"major\",\"source_quote\":\"“If you’re not tired of your sin and want to walk away from it forever, you can’t return.”\",\"suggested_fix\":\"“Se non siete stanchi del vostro peccato e volete abbandonarlo per sempre, non potete tornare.”\",\"translation_quote\":\"“se non siete stanchi del vostro peccato e non volete abbandonarlo per sempre, non potete tornare.”\"}],\"findings_complete\":true,\"passed\":false,\"score\":93}",
+    "content_bytes": 519,
+    "content_evidence_truncated": false,
+    "content_sha256": "a9e13c6203678e41baf5ec084c8dbc90eda256c22e7ea9fa7ce3a7def89cf561",
+    "finish_reason": "stop",
+    "model": "gpt-6-luna",
+    "outcome": "structured_response",
+    "provider_failure": null,
+    "usage": {
+      "completion_tokens": 883,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 736,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 7209,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 6106,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 8092
+    }
+  },
+  "review_attempts": 1,
+  "stage": "review1",
+  "translation_attempts": 1
+}

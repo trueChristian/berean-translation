@@ -1,0 +1,32 @@
+{
+  "received_at": "2026-12-10T06:54:55+00:00",
+  "response": {
+    "content": "{\"findings\":[{\"location\":\"Article paragraph 1\",\"severity\":\"minor\",\"source_quote\":\"was set to music with some minor changes to the wording\",\"suggested_fix\":\"ble tonesatt med noen mindre endringer i ordlyden\",\"translation_quote\":\"ble satt musikk til med noen mindre endringer i ordlyden\"}],\"findings_complete\":true,\"passed\":true,\"score\":98}",
+    "content_bytes": 338,
+    "content_evidence_truncated": false,
+    "content_sha256": "2a41691bc693b8e07e49729e9e92c21f0c43f7f30fb58ca74e065be25ce8a522",
+    "finish_reason": "stop",
+    "model": "gpt-6-luna",
+    "outcome": "structured_response",
+    "provider_failure": null,
+    "usage": {
+      "completion_tokens": 399,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 305,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 1935,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 832,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 2334
+    }
+  },
+  "review_attempts": 1,
+  "stage": "review1",
+  "translation_attempts": 1
+}

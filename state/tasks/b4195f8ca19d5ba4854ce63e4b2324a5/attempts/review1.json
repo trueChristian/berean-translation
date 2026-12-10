@@ -1,0 +1,32 @@
+{
+  "received_at": "2026-12-10T06:55:05+00:00",
+  "response": {
+    "content": "{\"findings\":[{\"location\":\"HTML, paragraph 2\",\"severity\":\"minor\",\"source_quote\":\"Herein lies the real place of Christian scholarship.\",\"suggested_fix\":\"Di sinilah letak peran sebenarnya dari keilmuan Kristen.\",\"translation_quote\":\"Di sinilah letak tujuan sebenarnya dari keilmuan Kristen.\"},{\"location\":\"HTML, paragraph 2\",\"severity\":\"minor\",\"source_quote\":\"without the Bible coming too close\",\"suggested_fix\":\"tanpa Alkitab menjadi terlalu dekat\",\"translation_quote\":\"tanpa membiarkan Alkitab mendekat terlalu dekat\"}],\"findings_complete\":true,\"passed\":true,\"score\":98}",
+    "content_bytes": 569,
+    "content_evidence_truncated": false,
+    "content_sha256": "29672c2075dc0010c3cd609bf210461a2c14b4a5b2c70036635a1367634502d0",
+    "finish_reason": "stop",
+    "model": "gpt-6-luna",
+    "outcome": "structured_response",
+    "provider_failure": null,
+    "usage": {
+      "completion_tokens": 557,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 412,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 1741,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 638,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 2298
+    }
+  },
+  "review_attempts": 1,
+  "stage": "review1",
+  "translation_attempts": 1
+}

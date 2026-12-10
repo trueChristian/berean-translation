@@ -1,0 +1,21 @@
+{
+  "findings": [
+    {
+      "location": "HTML, paragraph beginning “Não consigo pensar”",
+      "severity": "minor",
+      "source_quote": "“my 50th birthday”",
+      "suggested_fix": "“do meu 50º aniversário”",
+      "translation_quote": "“do meu aniversário de 50º aniversário”"
+    },
+    {
+      "location": "HTML, DEFCON levels list, item 2",
+      "severity": "minor",
+      "source_quote": "“Normal but increased intelligence and security.”",
+      "suggested_fix": "“Prontidão normal, mas com maior coleta de informações e segurança.”",
+      "translation_quote": "“Normal, mas com aumento da inteligência e da segurança.”"
+    }
+  ],
+  "outcome": "quality_pass",
+  "reason": null,
+  "stage": "review1"
+}

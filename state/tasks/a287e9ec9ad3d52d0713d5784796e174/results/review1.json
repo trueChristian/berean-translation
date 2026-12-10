@@ -1,0 +1,45 @@
+{
+  "provenance": {
+    "model": "gpt-6-luna",
+    "request_id": "8cd3b349-fa1a-4ae1-bbf9-95da86cbf323",
+    "response_id": "chatcmpl-EtSHg4VsVC2FBmcAnKTD4nVGq8Dn2",
+    "usage": {
+      "completion_tokens": 1305,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 1147,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 3725,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 2622,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 5030
+    }
+  },
+  "received_at": "2026-12-10T06:54:56+00:00",
+  "result": {
+    "findings": [
+      {
+        "location": "Цитата, Втор. 32:28",
+        "severity": "minor",
+        "source_quote": "For they are a nation void of counsel",
+        "suggested_fix": "Ибо это народ, лишенный совета",
+        "translation_quote": "Ибо это народ, потерявший рассудок"
+      },
+      {
+        "location": "Цитата, Втор. 32:34",
+        "severity": "minor",
+        "source_quote": "Is not this laid up in store with me",
+        "suggested_fix": "Не хранится ли это у Меня",
+        "translation_quote": "Не сокрыто ли это у Меня"
+      }
+    ],
+    "findings_complete": true,
+    "passed": true,
+    "score": 95
+  }
+}

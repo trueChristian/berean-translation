@@ -1,0 +1,32 @@
+{
+  "received_at": "2026-12-10T06:55:01+00:00",
+  "response": {
+    "content": "{\"findings\":[{\"location\":\"Myth 6, paragraph beginning «Сатана настолько широко внедрил…»\",\"severity\":\"minor\",\"source_quote\":\"“we ought to carefully examine health therapies from any source”\",\"suggested_fix\":\"Исправить опечатку и согласование: «…тщательно проверять методы лечения, кем бы они ни рекомендовались, в том числе врачами и братьями и сёстрами по церкви»\",\"translation_quote\":\"«…нам следует тщательно проверять методы лечения, кем бы они ни рекомендовалиcь, в том числе врачами…»\"}],\"findings_complete\":true,\"passed\":true,\"score\":99}",
+    "content_bytes": 798,
+    "content_evidence_truncated": false,
+    "content_sha256": "b9424438ea23c36c328b2e66e8873fcfd1eb14d6736dc20a48414c3f672703d6",
+    "finish_reason": "stop",
+    "model": "gpt-6-luna",
+    "outcome": "structured_response",
+    "provider_failure": null,
+    "usage": {
+      "completion_tokens": 601,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 448,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 8491,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 7388,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 9092
+    }
+  },
+  "review_attempts": 1,
+  "stage": "review1",
+  "translation_attempts": 1
+}

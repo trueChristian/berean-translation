@@ -1,0 +1,32 @@
+{
+  "received_at": "2026-12-10T06:55:07+00:00",
+  "response": {
+    "content": "{\"findings\":[{\"location\":\"Párrafo que introduce la lista de consejos\",\"severity\":\"minor\",\"source_quote\":\"“in any walk of his life”\",\"suggested_fix\":\"“en cualquier situación de su vida”\",\"translation_quote\":\"“en cualquier etapa de su vida”\"},{\"location\":\"Poema, primer verso de cierre\",\"severity\":\"minor\",\"source_quote\":\"“for the revival of homes”\",\"suggested_fix\":\"“por el avivamiento de los hogares”\",\"translation_quote\":\"“por la renovación espiritual de los hogares”\"}],\"findings_complete\":true,\"passed\":true,\"score\":98}",
+    "content_bytes": 549,
+    "content_evidence_truncated": false,
+    "content_sha256": "37631d260a380910671610186e371adca8834022e14be43853a7ca42bb849ac5",
+    "finish_reason": "stop",
+    "model": "gpt-6-luna",
+    "outcome": "structured_response",
+    "provider_failure": null,
+    "usage": {
+      "completion_tokens": 644,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 505,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 4451,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 3348,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 5095
+    }
+  },
+  "review_attempts": 1,
+  "stage": "review1",
+  "translation_attempts": 1
+}

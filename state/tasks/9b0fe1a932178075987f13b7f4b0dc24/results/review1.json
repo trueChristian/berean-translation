@@ -1,0 +1,52 @@
+{
+  "provenance": {
+    "model": "gpt-6-luna",
+    "request_id": "2e747e78-39b1-464b-a9f4-c8c46a5262d8",
+    "response_id": "chatcmpl-EtSJ8zcv0staQ2OzucOu10zN9feFL",
+    "usage": {
+      "completion_tokens": 1289,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 993,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 20103,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 19000,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 21392
+    }
+  },
+  "received_at": "2026-12-10T06:54:53+00:00",
+  "result": {
+    "findings": [
+      {
+        "location": "Article, paragraph beginning “Ikke lenge etter opplevde Shabasch…”",
+        "severity": "minor",
+        "source_quote": "“in the neighboring villages of Wachquatnach and Pachgatgoch”",
+        "suggested_fix": "Replace «nab landsbyene» with «nabolandsbyene».",
+        "translation_quote": "«i nab landsbyene Wachquatnach og Pachgatgoch»"
+      },
+      {
+        "location": "Article, paragraph beginning “Selv om de elsket landsbyen sin…”",
+        "severity": "minor",
+        "source_quote": "“Gnaddenhutten [shelters of grace]”",
+        "suggested_fix": "Correct the broken word to «nådens tilfluktssteder».",
+        "translation_quote": "«Gnaddenhutten [n ådens tilfluktssteder]»"
+      },
+      {
+        "location": "Article, paragraph beginning “Tschoop skulle aldri bli den samme igjen!”",
+        "severity": "minor",
+        "source_quote": "“The old drunken, carousing, self-centered warrior”",
+        "suggested_fix": "Use a grammatically parallel phrasing, for example «Den gamle, drukkenbolten, festløven og selvopptatte krigeren».",
+        "translation_quote": "«Den gamle, drukkenbolten, festløven og selvopptatte krigeren»"
+      }
+    ],
+    "findings_complete": true,
+    "passed": true,
+    "score": 98
+  }
+}

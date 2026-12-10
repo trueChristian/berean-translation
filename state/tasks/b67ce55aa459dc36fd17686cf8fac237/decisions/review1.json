@@ -1,0 +1,21 @@
+{
+  "findings": [
+    {
+      "location": "Mathayo 6:1–4 quotation",
+      "severity": "major",
+      "source_quote": "“...and thy Father which seeth in secret himself shall reward thee openly.”",
+      "suggested_fix": "“...na Baba yako aonaye sirini mwenyewe atakuthawabia waziwazi.”",
+      "translation_quote": "“... na Baba yako aonaye sirini atakujazi.”"
+    },
+    {
+      "location": "Baada ya Kimbunga Katrina, kauli ya daktari Myahudi",
+      "severity": "major",
+      "source_quote": "“There are no longer any agnostics in New Orleans.”",
+      "suggested_fix": "“Hakuna tena watu wanaoamini kwamba haiwezekani kujua kama Mungu yupo huko New Orleans.”",
+      "translation_quote": "“Hakuna tena watu wasioamini Mungu huko New Orleans.”"
+    }
+  ],
+  "outcome": "quality_rejection",
+  "reason": null,
+  "stage": "review1"
+}

@@ -1,0 +1,38 @@
+{
+  "provenance": {
+    "model": "gpt-6-luna",
+    "request_id": "3dea880d-3679-4f56-acb4-de59559f18b9",
+    "response_id": "chatcmpl-EtSHO43LGNPbrEr2vBoMT6Kh36IdW",
+    "usage": {
+      "completion_tokens": 584,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 487,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 7329,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 6226,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 7913
+    }
+  },
+  "received_at": "2026-12-10T06:55:08+00:00",
+  "result": {
+    "findings": [
+      {
+        "location": "فہرستِ زبور کے اقتباسات، زبور 52:9b",
+        "severity": "minor",
+        "source_quote": "I will wait on thy name.",
+        "suggested_fix": "میں تیرے نام پر آس رکھوں گا۔",
+        "translation_quote": "میں تیرے نام کا انتظار کروں گا۔"
+      }
+    ],
+    "findings_complete": true,
+    "passed": true,
+    "score": 98
+  }
+}

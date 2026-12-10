@@ -1,0 +1,45 @@
+{
+  "provenance": {
+    "model": "gpt-6-luna",
+    "request_id": "208709bb-38e1-43ec-8d51-a69695910baf",
+    "response_id": "chatcmpl-EtSHhqD34xvn2VlGkGqIiEnWIzmnG",
+    "usage": {
+      "completion_tokens": 833,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 574,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 4569,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 3466,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 5402
+    }
+  },
+  "received_at": "2026-12-10T06:55:30+00:00",
+  "result": {
+    "findings": [
+      {
+        "location": "Opening paragraph about John’s church role",
+        "severity": "major",
+        "source_quote": "John was a minister in their church just west of Burkesville, Kentucky.",
+        "suggested_fix": "Ο Τζον ήταν λειτουργός στην εκκλησία τους, λίγο δυτικά του Μπέρκσβιλ στο Κεντάκι.",
+        "translation_quote": "Ο Τζον ήταν διάκονος στην εκκλησία τους, λίγο δυτικά του Μπέρκσβιλ στο Κεντάκι."
+      },
+      {
+        "location": "John’s letter, paragraph beginning “It is possible to have all these things”",
+        "severity": "major",
+        "source_quote": "...with a heart that is spotted with sin, unwashed in the blood of Christ...",
+        "suggested_fix": "...με καρδιά κηλιδωμένη από την αμαρτία, που δεν έχει καθαριστεί με το αίμα του Χριστού...",
+        "translation_quote": "...με καρδιά κηλιδωμένη από την αμαρτία, ακάθαρτη από το αίμα του Χριστού..."
+      }
+    ],
+    "findings_complete": true,
+    "passed": false,
+    "score": 91
+  }
+}

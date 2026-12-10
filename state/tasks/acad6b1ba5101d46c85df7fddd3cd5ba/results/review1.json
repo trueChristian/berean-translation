@@ -1,0 +1,38 @@
+{
+  "provenance": {
+    "model": "gpt-6-luna",
+    "request_id": "fadc402c-4f65-4d01-b07c-4cf6190f5843",
+    "response_id": "chatcmpl-EtSI65MjsLTNmhgMKjFxIKuBXohtE",
+    "usage": {
+      "completion_tokens": 636,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 512,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 4741,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 3638,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 5377
+    }
+  },
+  "received_at": "2026-12-10T06:55:02+00:00",
+  "result": {
+    "findings": [
+      {
+        "location": "Dernière strophe, dernière ligne du poème",
+        "severity": "minor",
+        "source_quote": "“Shall with thy people live and die.”",
+        "suggested_fix": "Remplacer « et je / Vivre et mourir avec ton peuple » par « et je / vivrai et mourrai avec ton peuple. »",
+        "translation_quote": "« La parole est sortie de tes lèvres — et je<br>Vivre et mourir avec ton peuple. »"
+      }
+    ],
+    "findings_complete": true,
+    "passed": true,
+    "score": 98
+  }
+}

@@ -1,0 +1,14 @@
+{
+  "findings": [
+    {
+      "location": "HTML blockquote, second sentence",
+      "severity": "major",
+      "source_quote": "an all-knowing, unfailing Father",
+      "suggested_fix": "en allvetande Fader som aldrig sviker",
+      "translation_quote": "en allvetande och ofelbar Fader"
+    }
+  ],
+  "outcome": "quality_rejection",
+  "reason": null,
+  "stage": "review1"
+}

@@ -1,0 +1,21 @@
+{
+  "findings": [
+    {
+      "location": "Title; article paragraphs 1–5 (all instances of “castaway”)",
+      "severity": "major",
+      "source_quote": "Title: “CASTAWAY”; paragraph 1: “I myself should be a castaway”; paragraph 5: “you are already a castaway.”",
+      "suggested_fix": "Use wording that conveys being disqualified or rejected, rather than useless: for example, title “अयोग्य ठहराया गया” and, in the paragraphs, grammatical forms such as “अयोग्य ठहरूँ” and “अयोग्य ठहर चुके हों।” Apply consistently to every instance.",
+      "translation_quote": "Title: “निकम्मा ठहराया गया”; paragraph 1: “मैं स्वयं निकम्मा ठहरूँ”; paragraph 5: “आप पहले से ही निकम्मे ठहर चुके हों।”"
+    },
+    {
+      "location": "Image alt text",
+      "severity": "minor",
+      "source_quote": "“A man on a rocky shore reaching toward a distant ship”",
+      "suggested_fix": "Replace “दूर जाते जहाज़” with “दूर के जहाज़” so the description does not add that the ship is moving away.",
+      "translation_quote": "“चट्टानी किनारे पर खड़ा एक आदमी दूर जाते जहाज़ की ओर हाथ बढ़ा रहा है”"
+    }
+  ],
+  "outcome": "quality_rejection",
+  "reason": null,
+  "stage": "review1"
+}

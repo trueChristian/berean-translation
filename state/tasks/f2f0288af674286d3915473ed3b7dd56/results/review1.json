@@ -1,0 +1,52 @@
+{
+  "provenance": {
+    "model": "gpt-6-luna",
+    "request_id": "583c0419-d7eb-4688-ae55-d8cce28156cb",
+    "response_id": "chatcmpl-EtSIQDVgtbqhL1J1Q6KHcsC6xHJ7x",
+    "usage": {
+      "completion_tokens": 1118,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 875,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 4782,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 3679,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 5900
+    }
+  },
+  "received_at": "2026-12-10T06:55:34+00:00",
+  "result": {
+    "findings": [
+      {
+        "location": "Second stanza, fourth line",
+        "severity": "major",
+        "source_quote": "And drank the Spirit of their Head.",
+        "suggested_fix": "Och drack sin Huvuds Ande.",
+        "translation_quote": "Och drack sin Herres Ande."
+      },
+      {
+        "location": "Eighth stanza, fourth line",
+        "severity": "major",
+        "source_quote": "Are ‘minished from the sons of men.",
+        "suggested_fix": "Har minskat bland människors barn.",
+        "translation_quote": "Har blivit allt färre bland människors barn."
+      },
+      {
+        "location": "Twenty-fourth stanza, third and fourth lines",
+        "severity": "major",
+        "source_quote": "Mighty their envious woes to move, / A proverb of reproach - and love.",
+        "suggested_fix": "Mäktiga att röra upp deras avundsjuka sorger, / Ett ordspråk för smälek – och kärlek.",
+        "translation_quote": "Mäktiga att väcka avund och vrede, / Ett ordspråk för smälek – och kärlek."
+      }
+    ],
+    "findings_complete": true,
+    "passed": false,
+    "score": 88
+  }
+}

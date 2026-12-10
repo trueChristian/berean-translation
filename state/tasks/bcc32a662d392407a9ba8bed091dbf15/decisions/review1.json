@@ -1,0 +1,14 @@
+{
+  "findings": [
+    {
+      "location": "HTML, paragraph 2",
+      "severity": "major",
+      "source_quote": "their 15-passenger van",
+      "suggested_fix": "استبدل «بشاحنتهم الصغيرة ذات المقاعد الخمسة عشر» بـ«بشاحنتهم ذات المقاعد الخمسة عشر» أو «بسيارتهم الفان ذات المقاعد الخمسة عشر» للحفاظ على أن المركبة كانت فانًا لا شاحنة.",
+      "translation_quote": "بشاحنتهم الصغيرة ذات المقاعد الخمسة عشر"
+    }
+  ],
+  "outcome": "quality_rejection",
+  "reason": null,
+  "stage": "review1"
+}

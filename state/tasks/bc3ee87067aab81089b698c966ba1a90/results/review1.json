@@ -1,0 +1,38 @@
+{
+  "provenance": {
+    "model": "gpt-6-luna",
+    "request_id": "42c99586-c21e-4f06-b742-2a22b7131678",
+    "response_id": "chatcmpl-EtSHuj5TmiMQmnkyjcIO4hzjGRxSf",
+    "usage": {
+      "completion_tokens": 1312,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 1165,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 26419,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 25316,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 27731
+    }
+  },
+  "received_at": "2026-12-10T06:55:09+00:00",
+  "result": {
+    "findings": [
+      {
+        "location": "Article paragraphs discussing the speaker’s community and the church’s materialism",
+        "severity": "minor",
+        "source_quote": "“even in our Plain communities”; “in our Plain churches”",
+        "suggested_fix": "Use “ons Plain-gemeenskappe” and “ons Plain-kerke” (or another established Afrikaans term for these specific communities), rather than wording that suggests ordinary communities and churches.",
+        "translation_quote": "“selfs in ons gewone gemeenskappe”; “in ons gewone kerke”"
+      }
+    ],
+    "findings_complete": true,
+    "passed": true,
+    "score": 98
+  }
+}

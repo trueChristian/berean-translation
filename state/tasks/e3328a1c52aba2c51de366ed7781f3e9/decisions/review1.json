@@ -1,0 +1,21 @@
+{
+  "findings": [
+    {
+      "location": "Article, third lyrics paragraph",
+      "severity": "major",
+      "source_quote": "Dead to the world would I be, O Father!",
+      "suggested_fix": "אב, מי ייתן ואהיה מת לעולם הזה!",
+      "translation_quote": "אב, מי ייתן ואהיה מת לעולם!"
+    },
+    {
+      "location": "Title",
+      "severity": "minor",
+      "source_quote": "Sober Minded",
+      "suggested_fix": "שקול דעת",
+      "translation_quote": "שקולי דעת"
+    }
+  ],
+  "outcome": "quality_rejection",
+  "reason": null,
+  "stage": "review1"
+}

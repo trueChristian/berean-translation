@@ -1,0 +1,52 @@
+{
+  "provenance": {
+    "model": "gpt-6-luna",
+    "request_id": "ff03111a-daba-4514-ba7e-a77959c5b244",
+    "response_id": "chatcmpl-EtSHZ8gIrZJfTlFNgS9xd1XnsXA3q",
+    "usage": {
+      "completion_tokens": 1255,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 861,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 7104,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 6001,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 8359
+    }
+  },
+  "received_at": "2026-12-10T06:55:33+00:00",
+  "result": {
+    "findings": [
+      {
+        "location": "Paragraph beginning “As I pastored the church in Haiti”",
+        "severity": "major",
+        "source_quote": "“If you’re not tired of your sin and want to walk away from it forever, you can’t return.”",
+        "suggested_fix": "Replace the corresponding Hebrew sentence with: ״אם אינכם עייפים מן החטא שלכם ורוצים לנטוש אותו לעד, אינכם יכולים לחזור.״",
+        "translation_quote": "״אם אינכם עייפים מן החטא שלכם ואינכם רוצים לנטוש אותו לעד, אינכם יכולים לחזור.״"
+      },
+      {
+        "location": "Paragraph beginning “As I took the pulpit that morning”",
+        "severity": "minor",
+        "source_quote": "“I told them that if they are living in sin and don’t feel the need to leave it, they were not welcome to come back.”",
+        "suggested_fix": "Replace the sentence’s ending with ״לא יהיו רצויים אם יחזרו״ to preserve the third-person reference and the meaning that they were not welcome to return.",
+        "translation_quote": "״אמרתי להם שאם הם חיים בחטא ואינם מרגישים שעליהם לעזוב אותו, אינכם רצויים כאן אם תחזרו.״"
+      },
+      {
+        "location": "Paragraph beginning “As I pastored the church in Haiti”",
+        "severity": "minor",
+        "source_quote": "“I had a rude awakening one morning.”",
+        "suggested_fix": "Remove the duplicated time expression: ״כשהייתי כומר הקהילה בהאיטי, התפכחתי באורח מטלטל בוקר אחד.״",
+        "translation_quote": "״כשהייתי כומר הקהילה בהאיטי, התעוררתי יום אחד בוקר אחד להתפכחות קשה.״"
+      }
+    ],
+    "findings_complete": true,
+    "passed": false,
+    "score": 93
+  }
+}

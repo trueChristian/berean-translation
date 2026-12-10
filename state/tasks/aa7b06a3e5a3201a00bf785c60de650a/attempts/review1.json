@@ -1,0 +1,32 @@
+{
+  "received_at": "2026-12-10T06:55:00+00:00",
+  "response": {
+    "content": "{\"findings\":[{\"location\":\"Paragraphe commençant par « Alors que j’étais pasteur de l’Église en Haïti »\",\"severity\":\"major\",\"source_quote\":\"If you’re not tired of your sin and want to walk away from it forever, you can’t return.\",\"suggested_fix\":\"Si vous n’êtes pas las de votre péché et voulez vous en détourner pour toujours, vous ne pouvez pas revenir.\",\"translation_quote\":\"Si vous n’êtes pas las de votre péché et ne voulez pas vous en détourner pour toujours, vous ne pouvez pas revenir.\"}],\"findings_complete\":true,\"passed\":false,\"score\":95}",
+    "content_bytes": 573,
+    "content_evidence_truncated": false,
+    "content_sha256": "f8c1b24388d3d4c72d57d1a27527fa863558031c223c53482b872bffa6c4efa7",
+    "finish_reason": "stop",
+    "model": "gpt-6-luna",
+    "outcome": "structured_response",
+    "provider_failure": null,
+    "usage": {
+      "completion_tokens": 859,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 702,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 7193,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 6090,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 8052
+    }
+  },
+  "review_attempts": 1,
+  "stage": "review1",
+  "translation_attempts": 1
+}

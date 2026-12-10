@@ -1,0 +1,32 @@
+{
+  "received_at": "2026-12-10T06:55:32+00:00",
+  "response": {
+    "content": "{\"findings\":[{\"location\":\"Prayer paragraph\",\"severity\":\"minor\",\"source_quote\":\"As You, the Altogether Lovely One, draw us\",\"suggested_fix\":\"Mientras tú, el totalmente hermoso, nos atraes\",\"translation_quote\":\"Mientras tú, el completamente hermoso, nos atraes\"}],\"findings_complete\":true,\"passed\":true,\"score\":98}",
+    "content_bytes": 314,
+    "content_evidence_truncated": false,
+    "content_sha256": "e94b409f961e0b41f7bd2b6e99440cf45d18dc265f1c1f5666b4975839a38744",
+    "finish_reason": "stop",
+    "model": "gpt-6-luna",
+    "outcome": "structured_response",
+    "provider_failure": null,
+    "usage": {
+      "completion_tokens": 720,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 628,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 3282,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 2179,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 4002
+    }
+  },
+  "review_attempts": 1,
+  "stage": "review1",
+  "translation_attempts": 1
+}

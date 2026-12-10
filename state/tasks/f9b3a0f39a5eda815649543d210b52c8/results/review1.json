@@ -1,0 +1,38 @@
+{
+  "provenance": {
+    "model": "gpt-6-luna",
+    "request_id": "9515c05c-44b4-428d-88b6-6d0195782d69",
+    "response_id": "chatcmpl-EtSI71CLQbQ8C8x2EA2TlCuTu4Tt9",
+    "usage": {
+      "completion_tokens": 785,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 680,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 2291,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 1188,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 3076
+    }
+  },
+  "received_at": "2026-12-10T06:55:37+00:00",
+  "result": {
+    "findings": [
+      {
+        "location": "Scripture reference in the first paragraph",
+        "severity": "minor",
+        "source_quote": "1 Cor 9:27",
+        "suggested_fix": "Use a conventional Hebrew book name, for example: „הראשונה אל הקורינתים ט׳:27”.",
+        "translation_quote": "1 לקורינתים ט׳:27"
+      }
+    ],
+    "findings_complete": true,
+    "passed": true,
+    "score": 98
+  }
+}

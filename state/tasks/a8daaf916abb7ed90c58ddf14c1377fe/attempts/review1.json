@@ -1,0 +1,32 @@
+{
+  "received_at": "2026-12-10T06:54:59+00:00",
+  "response": {
+    "content": "{\"findings\":[{\"location\":\"Lied, eerste couplet\",\"severity\":\"minor\",\"source_quote\":\"Into Thy holy likeness to grow;\",\"suggested_fix\":\"Te groeien naar Uw heilig beeld;\",\"translation_quote\":\"Te groeien naar Uw heiligheid;\"},{\"location\":\"Lied, eerste couplet\",\"severity\":\"minor\",\"source_quote\":\"Yearning Thy love more fully to know.\",\"suggested_fix\":\"Verlangend Uw liefde vollediger te kennen.\",\"translation_quote\":\"Verlangend Uw liefde beter te kennen.\"},{\"location\":\"Lied, refrein\",\"severity\":\"minor\",\"source_quote\":\"Cleanse and refine my tho’t and affection,\",\"suggested_fix\":\"Reinig en louter mijn gedachten en gevoelens,\",\"translation_quote\":\"Reinig en louter mijn gedachten en verlangens,\"}],\"findings_complete\":true,\"passed\":true,\"score\":97}",
+    "content_bytes": 746,
+    "content_evidence_truncated": false,
+    "content_sha256": "673c50a68467c677669e8ec74f57ecff5c3a4a6875c8418e1983f22bb32058cd",
+    "finish_reason": "stop",
+    "model": "gpt-6-luna",
+    "outcome": "structured_response",
+    "provider_failure": null,
+    "usage": {
+      "completion_tokens": 819,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 625,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 2623,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 1520,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 3442
+    }
+  },
+  "review_attempts": 1,
+  "stage": "review1",
+  "translation_attempts": 1
+}

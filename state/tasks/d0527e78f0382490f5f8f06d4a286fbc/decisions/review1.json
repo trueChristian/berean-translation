@@ -1,0 +1,14 @@
+{
+  "findings": [
+    {
+      "location": "HTML paragraph beginning “The Bible speaks of spiritual warfare”",
+      "severity": "major",
+      "source_quote": "“spiritual armor in Ephesians chapter 6” and “spiritual armor in Ephesians chapter 6”",
+      "suggested_fix": "दोनों जगह <em>आत्मिक हथियार</em> के बजाय <em>आत्मिक कवच</em> लिखें; हथियार कवच का अर्थ नहीं देता।",
+      "translation_quote": "“इफिसियों अध्याय 6 में <em>आत्मिक हथियार</em>” and “इफिसियों अध्याय 6 में <em>आत्मिक हथियार</em>”"
+    }
+  ],
+  "outcome": "quality_rejection",
+  "reason": null,
+  "stage": "review1"
+}

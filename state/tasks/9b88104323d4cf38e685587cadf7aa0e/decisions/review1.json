@@ -1,0 +1,14 @@
+{
+  "findings": [
+    {
+      "location": "Poem stanza beginning “No robes too starched”",
+      "severity": "major",
+      "source_quote": "No robes too starched, no minds too great, / To stoop and lift a fallen mate,",
+      "suggested_fix": "아무리 빳빳한 예복을 입고 아무리 뛰어난 지성을 지녔어도, 쓰러진 동료를 굽혀 일으키거나",
+      "translation_quote": "너무 빳빳한 예복도, 너무 뛰어난 지성도 없어, / 쓰러진 동료를 굽혀 일으키거나,"
+    }
+  ],
+  "outcome": "quality_rejection",
+  "reason": null,
+  "stage": "review1"
+}

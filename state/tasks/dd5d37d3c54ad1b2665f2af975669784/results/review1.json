@@ -1,0 +1,38 @@
+{
+  "provenance": {
+    "model": "gpt-6-luna",
+    "request_id": "587198ae-5c66-4cb4-b039-7464ee497d53",
+    "response_id": "chatcmpl-EtSHU0NdASZbf8uHYyQ9sVWC8mNAr",
+    "usage": {
+      "completion_tokens": 983,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 869,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 19648,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 18545,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 20631
+    }
+  },
+  "received_at": "2026-12-10T06:55:25+00:00",
+  "result": {
+    "findings": [
+      {
+        "location": "Tussen de alinea over de monumentsteen en de alinea over de Moravische zendingsposten",
+        "severity": "minor",
+        "source_quote": "<h2>Tragedies</h2>",
+        "suggested_fix": "<h2>Tragedies</h2>",
+        "translation_quote": "<h2>Tragedies</h2>"
+      }
+    ],
+    "findings_complete": true,
+    "passed": true,
+    "score": 99
+  }
+}

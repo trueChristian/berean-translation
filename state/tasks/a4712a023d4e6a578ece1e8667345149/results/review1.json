@@ -1,0 +1,38 @@
+{
+  "provenance": {
+    "model": "gpt-6-luna",
+    "request_id": "b9841de2-d346-4fca-a785-2b781793a639",
+    "response_id": "chatcmpl-EtSIpIHj9wFzVmn4MJSSO3JIAJ8Yr",
+    "usage": {
+      "completion_tokens": 649,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 505,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 6977,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 5874,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 7626
+    }
+  },
+  "received_at": "2026-12-10T06:54:58+00:00",
+  "result": {
+    "findings": [
+      {
+        "location": "Abschnitt 5, Zitat aus *Beholding and Becoming*",
+        "severity": "minor",
+        "source_quote": "“Given a choice, I would rather have the Lord send me to Africa than clean out my pantry.”",
+        "suggested_fix": "„Wenn ich wählen könnte, würde ich lieber vom Herrn nach Afrika geschickt werden, als meine Vorratskammer auszuräumen.“",
+        "translation_quote": "„Wenn ich wählen könnte, würde ich lieber wollen, dass der Herr mich nach Afrika schickt, als meine Vorratskammer auszuräumen.“"
+      }
+    ],
+    "findings_complete": true,
+    "passed": true,
+    "score": 99
+  }
+}

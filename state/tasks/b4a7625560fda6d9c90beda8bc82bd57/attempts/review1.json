@@ -1,0 +1,32 @@
+{
+  "received_at": "2026-12-10T06:55:06+00:00",
+  "response": {
+    "content": "{\"findings\":[{\"location\":\"HTML, paragraph beginning “John Huss, awakened by Lollard evangelists…”\",\"severity\":\"major\",\"source_quote\":\"Huss spoke out against the immorality of the Roman Catholic clergy\",\"suggested_fix\":\"הוס יצא נגד אי־המוסריות של אנשי הכמורה של הכנסייה הקתולית\",\"translation_quote\":\"הוס יצא נגד אי־המוסריות של אנשי הכמורה הקתולית ברומא\"}],\"findings_complete\":true,\"passed\":false,\"score\":94}",
+    "content_bytes": 504,
+    "content_evidence_truncated": false,
+    "content_sha256": "acaff2794a9a3edc8736b23795a9cf14cb27a6ad14baa4bd670ac0402d494d73",
+    "finish_reason": "stop",
+    "model": "gpt-6-luna",
+    "outcome": "structured_response",
+    "provider_failure": null,
+    "usage": {
+      "completion_tokens": 816,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 682,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 9403,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 8300,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 10219
+    }
+  },
+  "review_attempts": 1,
+  "stage": "review1",
+  "translation_attempts": 1
+}

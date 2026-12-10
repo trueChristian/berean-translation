@@ -1,0 +1,38 @@
+{
+  "provenance": {
+    "model": "gpt-6-luna",
+    "request_id": "81796ccc-d7e5-4af9-bfed-af6566980dcf",
+    "response_id": "chatcmpl-EtSHLtxRSouGR6dLoZNr5ik4vnKpg",
+    "usage": {
+      "completion_tokens": 745,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 611,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 3791,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 2688,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 4536
+    }
+  },
+  "received_at": "2026-12-10T06:54:57+00:00",
+  "result": {
+    "findings": [
+      {
+        "location": "HTML, paragraphe 14",
+        "severity": "minor",
+        "source_quote": "The following Sunday evening, Johnny’s family was at a church supper and hymn singing.",
+        "suggested_fix": "Le dimanche soir suivant, la famille de Johnny participait à un repas organisé par l’église, suivi de chants de cantiques.",
+        "translation_quote": "Le dimanche soir suivant, la famille de Johnny assistait à un repas paroissial suivi de chants de cantiques."
+      }
+    ],
+    "findings_complete": true,
+    "passed": true,
+    "score": 99
+  }
+}

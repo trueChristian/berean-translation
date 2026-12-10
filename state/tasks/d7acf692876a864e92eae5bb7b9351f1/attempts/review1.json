@@ -1,0 +1,32 @@
+{
+  "received_at": "2026-12-10T06:55:22+00:00",
+  "response": {
+    "content": "{\"findings\":[{\"location\":\"Lead, Psalm 91:1\",\"severity\":\"major\",\"source_quote\":\"“shall abide under the shadow of the Almighty”\",\"suggested_fix\":\"Vervang “zal overnachten in de schaduw van de Almachtige” door “zal verblijven in de schaduw van de Almachtige”.\",\"translation_quote\":\"“zal overnachten in de schaduw van de Almachtige”\"}],\"findings_complete\":true,\"passed\":false,\"score\":93}",
+    "content_bytes": 399,
+    "content_evidence_truncated": false,
+    "content_sha256": "913b378489c644f9c7a78e65c20a0623ba9bd25764ab94980960f22caae64473",
+    "finish_reason": "stop",
+    "model": "gpt-6-luna",
+    "outcome": "structured_response",
+    "provider_failure": null,
+    "usage": {
+      "completion_tokens": 625,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 512,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 4432,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 3329,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 5057
+    }
+  },
+  "review_attempts": 1,
+  "stage": "review1",
+  "translation_attempts": 1
+}

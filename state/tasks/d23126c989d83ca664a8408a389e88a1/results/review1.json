@@ -1,0 +1,38 @@
+{
+  "provenance": {
+    "model": "gpt-6-luna",
+    "request_id": "4656c29b-f0f6-48b0-8140-57a55970635d",
+    "response_id": "chatcmpl-EtSHiZHl3xNxvpTRe2FXBuVNxfGkZ",
+    "usage": {
+      "completion_tokens": 860,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 708,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 3288,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 2185,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 4148
+    }
+  },
+  "received_at": "2026-12-10T06:55:19+00:00",
+  "result": {
+    "findings": [
+      {
+        "location": "Poem, stanza beginning “No robes too starched”",
+        "severity": "minor",
+        "source_quote": "No robes too starched, no minds too great, / To stoop and lift a fallen mate,",
+        "suggested_fix": "Ни слишком накрахмаленные ризы, ни слишком великий ум не помешают / склониться и поднять упавшего товарища,",
+        "translation_quote": "Ни слишком накрахмаленных риз, ни слишком великих умов, / Чтобы склониться и поднять упавшего товарища"
+      }
+    ],
+    "findings_complete": true,
+    "passed": true,
+    "score": 97
+  }
+}

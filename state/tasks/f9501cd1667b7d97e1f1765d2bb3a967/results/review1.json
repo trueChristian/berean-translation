@@ -1,0 +1,38 @@
+{
+  "provenance": {
+    "model": "gpt-6-luna",
+    "request_id": "e3ef0e17-8deb-4815-9074-3cd7ceb0cdd2",
+    "response_id": "chatcmpl-EtSHgGU0uFW68gXCpnpBmIFRWd3LV",
+    "usage": {
+      "completion_tokens": 618,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 512,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 6561,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 5458,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 7179
+    }
+  },
+  "received_at": "2026-12-10T06:55:37+00:00",
+  "result": {
+    "findings": [
+      {
+        "location": "Lista de perguntas, item 1",
+        "severity": "minor",
+        "source_quote": "Do you need more of an “I will” attitude in your life?",
+        "suggested_fix": "Você precisa de uma atitude mais “Eu farei” em sua vida?",
+        "translation_quote": "Você precisa ter mais uma atitude de “Eu farei” em sua vida?"
+      }
+    ],
+    "findings_complete": true,
+    "passed": true,
+    "score": 98
+  }
+}

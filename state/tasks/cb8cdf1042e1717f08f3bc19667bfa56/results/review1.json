@@ -1,0 +1,45 @@
+{
+  "provenance": {
+    "model": "gpt-6-luna",
+    "request_id": "5149f6fe-41a5-4ed1-9196-8ac32f97388d",
+    "response_id": "chatcmpl-EtSICc1Sj5OEr2imldVv38jKEBGLK",
+    "usage": {
+      "completion_tokens": 994,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 758,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 2590,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 1487,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 3584
+    }
+  },
+  "received_at": "2026-12-10T06:55:16+00:00",
+  "result": {
+    "findings": [
+      {
+        "location": "المقطع الأول، السطر الثاني",
+        "severity": "minor",
+        "source_quote": "Old maid, young maid, single ladies—no such titles in God’s Word.",
+        "suggested_fix": "للدقة، استخدمي «امرأة عانس، فتاة غير متزوجة، نساء غير متزوجات» بدلًا من «عذراء شابة»، التي تعني تحديدًا فتاة لم تمارس الجنس.",
+        "translation_quote": "عانس، عذراء شابة، نساء عازبات—لا وجود لمثل هذه الألقاب في كلمة الله."
+      },
+      {
+        "location": "المقطع الثاني، السطر الثالث",
+        "severity": "minor",
+        "source_quote": "Single eye, single goal, singleness of heart and soul,",
+        "suggested_fix": "استبدلي «عين واحدة» بتعبير يدل على وحدة التركيز، مثل «نظرة واحدة، هدف واحد، وحدة القلب والروح».",
+        "translation_quote": "عين واحدة، هدف واحد، وحدة القلب والروح،"
+      }
+    ],
+    "findings_complete": true,
+    "passed": true,
+    "score": 96
+  }
+}

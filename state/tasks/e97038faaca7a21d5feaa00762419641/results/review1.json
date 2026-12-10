@@ -1,0 +1,45 @@
+{
+  "provenance": {
+    "model": "gpt-6-luna",
+    "request_id": "20604d7d-aae5-498f-b3b9-c6d0a3362dc8",
+    "response_id": "chatcmpl-EtSHoGJeT9rBBbOOdJUBJm72Z7sQF",
+    "usage": {
+      "completion_tokens": 702,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 539,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 2133,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 1030,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 2835
+    }
+  },
+  "received_at": "2026-12-10T06:55:30+00:00",
+  "result": {
+    "findings": [
+      {
+        "location": "Article paragraph, opening sentence",
+        "severity": "minor",
+        "source_quote": "the doorposts of her father’s house",
+        "suggested_fix": "Change „seines Vaters“ to „ihres Vaters“, preserving the pronoun in the source.",
+        "translation_quote": "an die Türpfosten des Hauses seines Vaters"
+      },
+      {
+        "location": "Title",
+        "severity": "minor",
+        "source_quote": "Is There BLOOD On The Doorpost?",
+        "suggested_fix": "Use the singular „Türpfosten“, for example: „Ist BLUT am Türpfosten?“",
+        "translation_quote": "Ist BLUT an den Türpfosten?"
+      }
+    ],
+    "findings_complete": true,
+    "passed": true,
+    "score": 98
+  }
+}

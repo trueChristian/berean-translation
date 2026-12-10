@@ -1,0 +1,14 @@
+{
+  "findings": [
+    {
+      "location": "HTML, paragraph 7, quoted plea",
+      "severity": "major",
+      "source_quote": "“Lord, if you wilt, you canst make me whole.”",
+      "suggested_fix": "“Senhor, se quiseres, podes curar-me.”",
+      "translation_quote": "“Senhor, se quiseres, podes purificar-me.”"
+    }
+  ],
+  "outcome": "quality_rejection",
+  "reason": null,
+  "stage": "review1"
+}

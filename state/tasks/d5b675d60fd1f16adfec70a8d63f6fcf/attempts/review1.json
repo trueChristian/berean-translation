@@ -1,0 +1,32 @@
+{
+  "received_at": "2026-12-10T06:55:21+00:00",
+  "response": {
+    "content": "{\"findings\":[{\"location\":\"Quotation, Deuteronomy 32:32\",\"severity\":\"minor\",\"source_quote\":\"“their grapes are grapes of gall”\",\"suggested_fix\":\"Vervang “hulle druiwe is giftige druiwe” met “hulle druiwe is druiwe van gal” om die beeldspraak van die bron te behou.\",\"translation_quote\":\"“hulle druiwe is giftige druiwe”\"}],\"findings_complete\":true,\"passed\":true,\"score\":98}",
+    "content_bytes": 387,
+    "content_evidence_truncated": false,
+    "content_sha256": "9c40d9aaee486e0e71aa7defa6d3609c38d80b879be4917b3032a48de541435c",
+    "finish_reason": "stop",
+    "model": "gpt-6-luna",
+    "outcome": "structured_response",
+    "provider_failure": null,
+    "usage": {
+      "completion_tokens": 750,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 621,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 3755,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 2652,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 4505
+    }
+  },
+  "review_attempts": 1,
+  "stage": "review1",
+  "translation_attempts": 1
+}

@@ -1,0 +1,32 @@
+{
+  "received_at": "2026-12-10T06:55:05+00:00",
+  "response": {
+    "content": "{\"findings\":[{\"location\":\"1 Timoteo 2:9, cita bíblica\",\"severity\":\"major\",\"source_quote\":\"“not with broided hair”\",\"suggested_fix\":\"Sustituir «no con peinados ostentosos» por «no con cabello trenzado» para conservar el elemento concreto de la cita fuente.\",\"translation_quote\":\"«no con peinados ostentosos»\"},{\"location\":\"Lista de aplicaciones, primer elemento\",\"severity\":\"minor\",\"source_quote\":\"If it is unzipped—zip it.\",\"suggested_fix\":\"Cambiar «Si está desabrochado, abróchalo» por «Si tiene la cremallera abierta, ciérrala» para conservar la referencia a una cremallera.\",\"translation_quote\":\"Si está desabrochado, abróchalo.\"}],\"findings_complete\":true,\"passed\":false,\"score\":93}",
+    "content_bytes": 708,
+    "content_evidence_truncated": false,
+    "content_sha256": "e8d468a1894658de624ce68cb757932e196170f438061f45923a6a1d6b6e03b7",
+    "finish_reason": "stop",
+    "model": "gpt-6-luna",
+    "outcome": "structured_response",
+    "provider_failure": null,
+    "usage": {
+      "completion_tokens": 846,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 639,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 15126,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 14023,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 15972
+    }
+  },
+  "review_attempts": 1,
+  "stage": "review1",
+  "translation_attempts": 1
+}

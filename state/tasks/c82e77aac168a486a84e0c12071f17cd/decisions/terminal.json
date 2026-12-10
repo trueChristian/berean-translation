@@ -1,0 +1,21 @@
+{
+  "findings": [
+    {
+      "location": "Contrastes, 1er paragraphe",
+      "severity": "minor",
+      "source_quote": "“a stable, wealthy grain miller in Schriesheim”",
+      "suggested_fix": "“un meunier prospère et bien établi à Schriesheim”",
+      "translation_quote": "“dans une famille stable et aisée de meuniers”"
+    },
+    {
+      "location": "Note de bas de page 1",
+      "severity": "minor",
+      "source_quote": "“families who had settled in the Conestoga Valley by 1717”",
+      "suggested_fix": "“familles établies dans la vallée de Conestoga en 1717 au plus tard”",
+      "translation_quote": "“familles établies dans la vallée de Conestoga avant 1717”"
+    }
+  ],
+  "outcome": "complete",
+  "reason": null,
+  "stage": "terminal"
+}

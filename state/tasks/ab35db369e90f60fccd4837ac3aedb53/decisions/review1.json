@@ -1,0 +1,21 @@
+{
+  "findings": [
+    {
+      "location": "Первый абзац, прямая речь отца",
+      "severity": "major",
+      "source_quote": "“carry one stick at a time.”",
+      "suggested_fix": "Заменить на: «Носи по одному полену за раз».",
+      "translation_quote": "«Носи по одной поленнице за раз»"
+    },
+    {
+      "location": "Второй абзац, первое предложение",
+      "severity": "minor",
+      "source_quote": "our wise and gracious Lord",
+      "suggested_fix": "Заменить на: «наш мудрый и милостивый Господь».",
+      "translation_quote": "наши мудрый и милостивый Господь"
+    }
+  ],
+  "outcome": "quality_rejection",
+  "reason": null,
+  "stage": "review1"
+}

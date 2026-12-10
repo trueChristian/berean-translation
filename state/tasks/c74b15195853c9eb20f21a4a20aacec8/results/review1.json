@@ -1,0 +1,38 @@
+{
+  "provenance": {
+    "model": "gpt-6-luna",
+    "request_id": "bbf8e07c-cc55-4883-afd1-49c6d2528666",
+    "response_id": "chatcmpl-EtSIxCkbt1MUVWezEVbkrj6se5Qov",
+    "usage": {
+      "completion_tokens": 1023,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 870,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 3621,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 2518,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 4644
+    }
+  },
+  "received_at": "2026-12-10T06:55:14+00:00",
+  "result": {
+    "findings": [
+      {
+        "location": "Poem, stanza beginning “Their aristocracy, their pride”",
+        "severity": "major",
+        "source_quote": "Their aristocracy, their pride, / Their past has all been laid aside,",
+        "suggested_fix": "Την αριστοκρατική τους θέση, την περηφάνια τους, το παρελθόν τους — όλα τα άφησαν πίσω τους·",
+        "translation_quote": "Την αριστοκρατική τους καταγωγή, την περηφάνια τους, / όλα τα άφησαν πίσω τους·"
+      }
+    ],
+    "findings_complete": true,
+    "passed": false,
+    "score": 94
+  }
+}

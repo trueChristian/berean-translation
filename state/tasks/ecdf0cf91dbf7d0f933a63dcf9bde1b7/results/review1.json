@@ -1,0 +1,38 @@
+{
+  "provenance": {
+    "model": "gpt-6-luna",
+    "request_id": "eabef27c-e0d5-4583-8e39-63ba2aa63396",
+    "response_id": "chatcmpl-EtSHjNPZsL9GPxgvBtB5yuxNIpkC3",
+    "usage": {
+      "completion_tokens": 841,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 718,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 8750,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 7647,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 9591
+    }
+  },
+  "received_at": "2026-12-10T06:55:31+00:00",
+  "result": {
+    "findings": [
+      {
+        "location": "Paragraph beginning “Sometimes a whole county…”",
+        "severity": "major",
+        "source_quote": "“Sometimes a whole county can be caught off guard”",
+        "suggested_fix": "Vervang “’n hele land” met “’n hele distrik” om die bron se verwysing na ’n county te behou.",
+        "translation_quote": "“Soms kan ’n hele land onverhoeds betrap word”"
+      }
+    ],
+    "findings_complete": true,
+    "passed": false,
+    "score": 94
+  }
+}

@@ -1,0 +1,14 @@
+{
+  "findings": [
+    {
+      "location": "John Huss paragraph",
+      "severity": "major",
+      "source_quote": "“Predictably, Huss was eventually burned at the stake.”",
+      "suggested_fix": "Replace «سولی پر جلا دیا گیا» with «چتا پر زندہ جلا دیا گیا» to preserve the method of execution.",
+      "translation_quote": "“بالآخر ہس کو سولی پر جلا دیا گیا۔”"
+    }
+  ],
+  "outcome": "quality_rejection",
+  "reason": null,
+  "stage": "review1"
+}

@@ -1,0 +1,45 @@
+{
+  "provenance": {
+    "model": "gpt-6-luna",
+    "request_id": "fad19573-5f86-41f2-af3a-8e7be7635092",
+    "response_id": "chatcmpl-EtSIAZlMc1eKsvUcZMq3CQaQ2YLyJ",
+    "usage": {
+      "completion_tokens": 968,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 637,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 10528,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 9425,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 11496
+    }
+  },
+  "received_at": "2026-12-10T06:55:27+00:00",
+  "result": {
+    "findings": [
+      {
+        "location": "Throughout article, including opening paragraph, the paragraph beginning «يا ابني، أعطني قلبك» before the parents section, and the paragraph beginning «اقتَنِ الحكمة»; also the opening description and related references to courtship",
+        "severity": "major",
+        "source_quote": "“A Christ-centered Courtship”; “the blessing of a Christ-centered courtship”; “this Godly Courtship series”",
+        "suggested_fix": "استبدل «مغازلة» ومشتقاتها في هذه المواضع بتعبير يدل على الارتباط المقصود به الزواج، مثل «التعارف بقصد الزواج»؛ مثلاً: «التعارف بقصد الزواج المتمحور حول المسيح» و«سلسلة التعارف التقوي بقصد الزواج».",
+        "translation_quote": "«مغازلة تتمحور حول المسيح»؛ «بركة مغازلة تتمحور حول المسيح»؛ «سلسلة المغازلة التقوية»"
+      },
+      {
+        "location": "الفقرة التي تبدأ «أحب أمك»",
+        "severity": "major",
+        "source_quote": "“your Mom might be worn out, tired, and slow because of you!”",
+        "suggested_fix": "غيّر العبارة إلى: «بل ربما تكون أمك قد أرهقتها وأتعبتها وأبطأت وتيرتها!»",
+        "translation_quote": "«بل ربما أرهقتك أمك وأتعبتها وأبطأتها!»"
+      }
+    ],
+    "findings_complete": true,
+    "passed": false,
+    "score": 87
+  }
+}

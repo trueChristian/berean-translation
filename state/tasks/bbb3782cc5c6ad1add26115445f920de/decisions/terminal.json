@@ -1,0 +1,14 @@
+{
+  "findings": [
+    {
+      "location": "Paragraph beginning ״ילדי הגן כנראה לא ילמדו מזמורים״",
+      "severity": "minor",
+      "source_quote": "“a mental ‘library’ of songs that they are familiar with and can help sing”",
+      "suggested_fix": "Replace the ending with ״של שירים שהם מכירים ויכולים להצטרף ולשיר״ to make clear that the children can join in singing the songs.",
+      "translation_quote": "״לתת להם «ספרייה» מחשבתית של שירים שהם מכירים ויכולים להצטרף לשירתם״"
+    }
+  ],
+  "outcome": "complete",
+  "reason": null,
+  "stage": "terminal"
+}

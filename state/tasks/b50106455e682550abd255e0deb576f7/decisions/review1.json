@@ -1,0 +1,14 @@
+{
+  "findings": [
+    {
+      "location": "HTML, first body paragraph",
+      "severity": "minor",
+      "source_quote": "How wonderfully glorious it must be!",
+      "suggested_fix": "Så vidunderlig herlig den må være!",
+      "translation_quote": "Så underbart herlig det må være!"
+    }
+  ],
+  "outcome": "quality_pass",
+  "reason": null,
+  "stage": "review1"
+}

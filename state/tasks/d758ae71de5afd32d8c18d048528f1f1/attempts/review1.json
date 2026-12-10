@@ -1,0 +1,32 @@
+{
+  "received_at": "2026-12-10T06:55:22+00:00",
+  "response": {
+    "content": "{\"findings\":[{\"location\":\"HTML, opening paragraph\",\"severity\":\"major\",\"source_quote\":\"The evil of yesterday is gone\",\"suggested_fix\":\"Mabaya ya jana yamekwisha\",\"translation_quote\":\"Uovu wa jana umepita\"},{\"location\":\"Title\",\"severity\":\"minor\",\"source_quote\":\"One Stick at a Time\",\"suggested_fix\":\"Kijiti Kimoja Baada ya Kingine\",\"translation_quote\":\"Kijiti Kimoja kwa Wakati\"},{\"location\":\"HTML, opening paragraph, father's instruction\",\"severity\":\"minor\",\"source_quote\":\"carry one stick at a time\",\"suggested_fix\":\"beba kijiti kimoja baada ya kingine\",\"translation_quote\":\"beba kijiti kimoja kwa wakati\"}],\"findings_complete\":true,\"passed\":false,\"score\":92}",
+    "content_bytes": 659,
+    "content_evidence_truncated": false,
+    "content_sha256": "03370934e2f3a59a467be56586db238542745fac737376555f9ed61c67a6ba3f",
+    "finish_reason": "stop",
+    "model": "gpt-6-luna",
+    "outcome": "structured_response",
+    "provider_failure": null,
+    "usage": {
+      "completion_tokens": 877,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 694,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 2033,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 930,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 2910
+    }
+  },
+  "review_attempts": 1,
+  "stage": "review1",
+  "translation_attempts": 1
+}

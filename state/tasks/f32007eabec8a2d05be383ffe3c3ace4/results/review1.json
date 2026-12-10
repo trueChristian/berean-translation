@@ -1,0 +1,38 @@
+{
+  "provenance": {
+    "model": "gpt-6-luna",
+    "request_id": "062f3bfb-8f94-406f-b10f-271e727ee7ba",
+    "response_id": "chatcmpl-EtSI1GRdYBvixERpkptFj9l0Zu5E3",
+    "usage": {
+      "completion_tokens": 605,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 512,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 8470,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 7367,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 9075
+    }
+  },
+  "received_at": "2026-12-10T06:55:34+00:00",
+  "result": {
+    "findings": [
+      {
+        "location": "HTML, paragraph beginning «Por desgracia…»",
+        "severity": "major",
+        "source_quote": "“those of us who follow two centuries later”",
+        "suggested_fix": "«quienes lo seguimos dos siglos después»",
+        "translation_quote": "«quienes lo seguimos dos milenios después»"
+      }
+    ],
+    "findings_complete": true,
+    "passed": false,
+    "score": 93
+  }
+}

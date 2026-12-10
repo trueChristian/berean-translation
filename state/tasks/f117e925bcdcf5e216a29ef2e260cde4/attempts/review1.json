@@ -1,0 +1,32 @@
+{
+  "received_at": "2026-12-10T06:55:33+00:00",
+  "response": {
+    "content": "{\"findings\":[{\"location\":\"HTML, stanza beginning “Une toda alma que olha para ti”\",\"severity\":\"major\",\"source_quote\":\"“Now, Lord, the glorious fullness give. / And all in all for ever live!”\",\"suggested_fix\":\"“Agora, Senhor, concede a gloriosa plenitude. / E que todos vivam para sempre em ti, que és tudo em todos!”\",\"translation_quote\":\"“Agora, Senhor, concede a gloriosa plenitude. / E vive para sempre em todos e em tudo!”\"}],\"findings_complete\":true,\"passed\":false,\"score\":93}",
+    "content_bytes": 498,
+    "content_evidence_truncated": false,
+    "content_sha256": "165d7132ceaa6a7adc269cbf50138c549e25d7162a7e02a06716688cfec29d5f",
+    "finish_reason": "stop",
+    "model": "gpt-6-luna",
+    "outcome": "structured_response",
+    "provider_failure": null,
+    "usage": {
+      "completion_tokens": 901,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 758,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 4579,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 3476,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 5480
+    }
+  },
+  "review_attempts": 1,
+  "stage": "review1",
+  "translation_attempts": 1
+}

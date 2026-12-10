@@ -1,0 +1,21 @@
+{
+  "findings": [
+    {
+      "location": "HTML, poem 2, third line",
+      "severity": "minor",
+      "source_quote": "Single eye, single goal, singleness of heart and soul,",
+      "suggested_fix": "Foco único, objetivo único, coração e alma indivisos,",
+      "translation_quote": "Olhar único, objetivo único, coração e alma indivisos,"
+    },
+    {
+      "location": "HTML, Chorus, first line",
+      "severity": "minor",
+      "source_quote": "Be it therefore to Thine handmaid, Lord according to Thy Word,",
+      "suggested_fix": "Faça-se, pois, à Tua serva, Senhor, segundo a Tua Palavra;",
+      "translation_quote": "Seja feito, pois, à Tua serva, Senhor, segundo a Tua Palavra;"
+    }
+  ],
+  "outcome": "quality_pass",
+  "reason": null,
+  "stage": "review1"
+}

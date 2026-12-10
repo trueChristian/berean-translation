@@ -1,0 +1,32 @@
+{
+  "received_at": "2026-12-10T06:55:21+00:00",
+  "response": {
+    "content": "{\"findings\":[{\"location\":\"Ποίημα, πρώτη στροφή, στίχος 7\",\"severity\":\"minor\",\"source_quote\":\"Despairing and despondent\",\"suggested_fix\":\"Απελπισμένος κι αποκαρδιωμένος\",\"translation_quote\":\"Απελπισμένη και αποκαρδιωμένη\"},{\"location\":\"Ποίημα, τρίτη στροφή, στίχος 7\",\"severity\":\"minor\",\"source_quote\":\"When God doth bear beside you\",\"suggested_fix\":\"Όταν ο Θεός κουβαλά δίπλα σου\",\"translation_quote\":\"Όταν ο Θεός σηκώνει μαζί σου\"}],\"findings_complete\":true,\"passed\":true,\"score\":97}",
+    "content_bytes": 632,
+    "content_evidence_truncated": false,
+    "content_sha256": "b825ac7e2365e5a42fe0f5235094ed76ad5ebc567269b07d0cf2595fa3eca800",
+    "finish_reason": "stop",
+    "model": "gpt-6-luna",
+    "outcome": "structured_response",
+    "provider_failure": null,
+    "usage": {
+      "completion_tokens": 898,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 728,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 2039,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 936,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 2937
+    }
+  },
+  "review_attempts": 1,
+  "stage": "review1",
+  "translation_attempts": 1
+}

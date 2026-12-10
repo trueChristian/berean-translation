@@ -1,0 +1,14 @@
+{
+  "findings": [
+    {
+      "location": "Paragraphs beginning “They were not evil…” and “Maybe it’s a good description of us also”; paragraph beginning “They moved in the realm…”",
+      "severity": "minor",
+      "source_quote": "“they were moving in the natural rather than in the spiritual”; “we move in the natural, rather than the spiritual”; “They moved in the realm of the natural”",
+      "suggested_fix": "Use wording that more clearly preserves the contrast between the natural and spiritual, such as “waliishi katika hali ya kibinadamu badala ya hali ya kiroho” (and adjust the repeated instances accordingly).",
+      "translation_quote": "“walikuwa wakitembea katika ulimwengu wa kawaida badala ya ule wa kiroho”; “tunaishi katika ulimwengu wa kawaida badala ya ule wa kiroho”; “waliishi katika ulimwengu wa kawaida”"
+    }
+  ],
+  "outcome": "quality_pass",
+  "reason": null,
+  "stage": "review1"
+}

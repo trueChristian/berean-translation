@@ -1,0 +1,45 @@
+{
+  "provenance": {
+    "model": "gpt-6-luna",
+    "request_id": "66bfcd2e-584c-4322-9ddb-75cfea7b6396",
+    "response_id": "chatcmpl-EtSIS2iAIhle68dOat8wCEFCvVqPh",
+    "usage": {
+      "completion_tokens": 977,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 754,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 17186,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 16083,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 18163
+    }
+  },
+  "received_at": "2026-12-10T06:55:01+00:00",
+  "result": {
+    "findings": [
+      {
+        "location": "HTML, paragraph under “Good causes”",
+        "severity": "major",
+        "source_quote": "“un-American, and yes, even un-Christian <em>not</em> to get involved.”",
+        "suggested_fix": "“kutokujihusisha”",
+        "translation_quote": "“kut kujihusisha”"
+      },
+      {
+        "location": "HTML, paragraph after the quotation from the Colony Mennonites of Paraguay",
+        "severity": "major",
+        "source_quote": "“one is drawn involuntarily under the spell of the Führer and can do nothing else than confess oneself a National Socialist.”",
+        "suggested_fix": "Replace “Mzalendo wa Kitaifa” with “Mwanasoshalisti wa Kitaifa” to retain the specific political identity in the quotation.",
+        "translation_quote": "“anavutwa bila hiari na mvuto wa Führer na hawezi kufanya jingine ila kujikiri kuwa Mzalendo wa Kitaifa.”"
+      }
+    ],
+    "findings_complete": true,
+    "passed": false,
+    "score": 91
+  }
+}

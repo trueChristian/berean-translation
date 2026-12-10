@@ -1,0 +1,52 @@
+{
+  "provenance": {
+    "model": "gpt-6-luna",
+    "request_id": "ae7779d6-0e17-4818-a340-50d6309209b0",
+    "response_id": "chatcmpl-EtSHcg7n4XKQCd8SU2927cmVNr3Hm",
+    "usage": {
+      "completion_tokens": 970,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 659,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 15743,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 14640,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 16713
+    }
+  },
+  "received_at": "2026-12-10T06:55:31+00:00",
+  "result": {
+    "findings": [
+      {
+        "location": "Bildunterschrift zum Bild der Fernheim-Kolonie",
+        "severity": "major",
+        "source_quote": "Gemeinnutz vor Eigennutz! (Roughly translated, “Community before self-interest.”)",
+        "suggested_fix": "Die Bildunterschrift um die fehlende Übersetzung ergänzen: „(sinngemäß übersetzt: ‚Gemeinschaftsnutzen vor Eigennutz.‘)“",
+        "translation_quote": "Gemeinnutz vor Eigennutz!"
+      },
+      {
+        "location": "Fußnote 17",
+        "severity": "major",
+        "source_quote": "“Emil Händiges offered his public repentance at the Fourth Mennonite World Conference in 1948.”",
+        "suggested_fix": "„Emil Händiges tat 1948 auf der Vierten Mennonitischen Weltkonferenz öffentlich Buße.“",
+        "translation_quote": "„Emil Händiges bekannte sich 1948 auf der Vierten Mennonitischen Weltkonferenz öffentlich schuldig.“"
+      },
+      {
+        "location": "Bildunterschrift zum Bild der Koppelschließe",
+        "severity": "minor",
+        "source_quote": "Nazi belt buckle",
+        "suggested_fix": "„Koppelschließe eines Nazi-Soldaten, mit der Aufschrift ‚Gott mit uns‘.“",
+        "translation_quote": "Eine Koppelschließe der Wehrmacht mit der Aufschrift „Gott mit uns“."
+      }
+    ],
+    "findings_complete": true,
+    "passed": false,
+    "score": 91
+  }
+}

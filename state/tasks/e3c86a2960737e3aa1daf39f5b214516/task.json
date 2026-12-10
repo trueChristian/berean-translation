@@ -5,7 +5,6 @@
   "autonomous_recovery": false,
   "base_html_sha256": null,
   "base_metadata_sha256": null,
-  "batch": "ff95c1005eaf495997468fd01ceed572",
   "campaign": "auto-725977ced2a7c5eebc4bb0c3fc8f43fbb49aa118d9149281493c80181b690ca7",
   "created_at": "2026-12-04T11:24:17+00:00",
   "events": [
@@ -28,10 +27,45 @@
         },
         "total_tokens": 8055
       }
+    },
+    {
+      "model": "gpt-6-luna",
+      "stage": "review1",
+      "usage": {
+        "completion_tokens": 1081,
+        "completion_tokens_details": {
+          "accepted_prediction_tokens": 0,
+          "audio_tokens": 0,
+          "reasoning_tokens": 780,
+          "rejected_prediction_tokens": 0
+        },
+        "prompt_tokens": 8364,
+        "prompt_tokens_details": {
+          "audio_tokens": 0,
+          "cache_write_tokens": 7261,
+          "cached_tokens": 1100
+        },
+        "total_tokens": 9445
+      }
     }
   ],
   "failure_kind": "structured_response",
-  "findings": [],
+  "findings": [
+    {
+      "location": "Prayer, opening paragraph",
+      "severity": "major",
+      "source_quote": "“anoint this day with your presence”",
+      "suggested_fix": "Byt ut ”välsigna denna dag med din närvaro” mot ”smörja denna dag med din närvaro” för att bevara predikantens uttryck.",
+      "translation_quote": "”välsigna denna dag med din närvaro”"
+    },
+    {
+      "location": "Citatet om dagen efter pingsten; även upprepningen i stycket som börjar ”Det är ett läromässigt uttalande”",
+      "severity": "major",
+      "source_quote": "“I will not leave you comfortless, Peter. I will come to you.” / “I will not leave you comfortless, I will come to you.”",
+      "suggested_fix": "Översätt ”comfortless” med ”utan tröst” i båda citaten, exempelvis ”Jag ska inte lämna er utan tröst, Petrus. Jag ska komma till er.” och ”Jag ska inte lämna er utan tröst, jag ska komma till er.”",
+      "translation_quote": "”Jag ska inte lämna er faderlösa, Petrus. Jag ska komma till er.” / ”Jag ska inte lämna er faderlösa, jag ska komma till er.”"
+    }
+  ],
   "id": "e3c86a2960737e3aa1daf39f5b214516",
   "issue_id": "e782e138-2ae7-4159-adcb-8df536c52447",
   "language": "swe",
@@ -120,11 +154,13 @@
     }
   },
   "protected": false,
+  "quality_score": 91,
   "rejection_reason": "Audit the full candidate against the authoritative English and substantiate each finding",
   "review_attempts": 1,
   "review_model": "gpt-6-luna",
+  "review_model_actual": "gpt-6-luna",
   "source_snapshot": "state/sources/ce622b65907f4af067e269b3edf2072c2afdeec4cf925b5b44dfd8772f431b41.json",
-  "stage": "review1",
+  "stage": "correct",
   "stage_budget": {
     "initial_stage": "translate",
     "max_candidate_bytes": 120000,
@@ -138,7 +174,7 @@
     "total_reserved_usd": 0.089828,
     "version": 1
   },
-  "status": "in_batch",
+  "status": "queued",
   "translation_attempts": 1,
   "translation_key": "6589b6a346b59b1ac73053a44fdbffffd8824c1bb64fd1ddd16a7a91b3317868",
   "translation_model_actual": "gpt-6-luna"

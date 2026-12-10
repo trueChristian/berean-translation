@@ -1,0 +1,38 @@
+{
+  "provenance": {
+    "model": "gpt-6-luna",
+    "request_id": "cb9864f1-10cc-4755-ab25-097b3864f58e",
+    "response_id": "chatcmpl-EtSHWhmpV8BUbbvQw89kwXPLkoSk2",
+    "usage": {
+      "completion_tokens": 747,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 655,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 4617,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 3514,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 5364
+    }
+  },
+  "received_at": "2026-12-10T06:54:58+00:00",
+  "result": {
+    "findings": [
+      {
+        "location": "Paragraph 3",
+        "severity": "minor",
+        "source_quote": "Rejoice, and be exceeding glad",
+        "suggested_fix": "Gled deg, og vær overmåte glad",
+        "translation_quote": "Gled dere, ja, vær overmåte glade"
+      }
+    ],
+    "findings_complete": true,
+    "passed": true,
+    "score": 98
+  }
+}

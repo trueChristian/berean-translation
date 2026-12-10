@@ -1,0 +1,32 @@
+{
+  "received_at": "2026-12-10T06:55:17+00:00",
+  "response": {
+    "content": "{\"findings\":[{\"location\":\"Letter, paragraph beginning “I have many regrets”\",\"severity\":\"minor\",\"source_quote\":\"I have many regrets.\",\"suggested_fix\":\"مجھے بہت سے پچھتاوے ہیں۔\",\"translation_quote\":\"مجھے بہت افسوس ہے۔\"},{\"location\":\"Letter, paragraph beginning “Oh, please, please”\",\"severity\":\"minor\",\"source_quote\":\"Assure your hearts because of Him.\",\"suggested_fix\":\"اُن کے سبب اپنے دلوں کو یقین دلائیں۔\",\"translation_quote\":\"ان کی خاطر اپنے دلوں کو یقین دلائیں۔\"}],\"findings_complete\":true,\"passed\":true,\"score\":97}",
+    "content_bytes": 620,
+    "content_evidence_truncated": false,
+    "content_sha256": "7d75965fbbf3c3d6c7034aa510e945b9715bbd1e99e723999e7831afb7dcb8db",
+    "finish_reason": "stop",
+    "model": "gpt-6-luna",
+    "outcome": "structured_response",
+    "provider_failure": null,
+    "usage": {
+      "completion_tokens": 989,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 837,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 4086,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 2983,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 5075
+    }
+  },
+  "review_attempts": 1,
+  "stage": "review1",
+  "translation_attempts": 1
+}

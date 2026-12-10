@@ -1,0 +1,38 @@
+{
+  "provenance": {
+    "model": "gpt-6-luna",
+    "request_id": "20afd6a0-8cb0-4e70-acda-d1eabe327b05",
+    "response_id": "chatcmpl-EtSHeUoYAZeH8w0CpCojWVZ4gkvV7",
+    "usage": {
+      "completion_tokens": 765,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 670,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 3882,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 2779,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 4647
+    }
+  },
+  "received_at": "2026-12-10T06:55:18+00:00",
+  "result": {
+    "findings": [
+      {
+        "location": "Sista stycket",
+        "severity": "minor",
+        "source_quote": "May the Lord be with all those that are concerned.",
+        "suggested_fix": "Må Herren vara med alla som bryr sig.",
+        "translation_quote": "Må Herren vara med alla dem som känner omsorg."
+      }
+    ],
+    "findings_complete": true,
+    "passed": true,
+    "score": 98
+  }
+}

@@ -1,0 +1,45 @@
+{
+  "provenance": {
+    "model": "gpt-6-luna",
+    "request_id": "6c7a3d57-8dbc-4d6d-995e-6a84e20c32c2",
+    "response_id": "chatcmpl-EtSHRo54VzDHKdxNcsPeRzZhl6zGn",
+    "usage": {
+      "completion_tokens": 808,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 617,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 3578,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 2475,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 4386
+    }
+  },
+  "received_at": "2026-12-10T06:55:00+00:00",
+  "result": {
+    "findings": [
+      {
+        "location": "Paragraph 2",
+        "severity": "minor",
+        "source_quote": "“During the Dark Ages (c. 5th–15th centuries)”",
+        "suggested_fix": "«I middelalderen (omtrent fra 500- til 1400-tallet)»",
+        "translation_quote": "«I middelalderen (omtrent 500–1500-tallet)»"
+      },
+      {
+        "location": "Paragraph 6",
+        "severity": "minor",
+        "source_quote": "“Our British friends have no like-minded believers to fellowship with.”",
+        "suggested_fix": "«Våre britiske venner har ingen likesinnede troende å ha fellesskap med.»",
+        "translation_quote": "«Våre britiske venner har ingen trosfeller å ha fellesskap med.»"
+      }
+    ],
+    "findings_complete": true,
+    "passed": true,
+    "score": 98
+  }
+}

@@ -1,0 +1,38 @@
+{
+  "provenance": {
+    "model": "gpt-6-luna",
+    "request_id": "d8557592-8119-4d64-9265-415d6f23a36c",
+    "response_id": "chatcmpl-EtSHPh97E0xj8qqDls4D8GZU896da",
+    "usage": {
+      "completion_tokens": 790,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 651,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 3967,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 2864,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 4757
+    }
+  },
+  "received_at": "2026-12-10T06:55:12+00:00",
+  "result": {
+    "findings": [
+      {
+        "location": "HTML, eerste alinea",
+        "severity": "minor",
+        "source_quote": "Personally, it sort of rubs us the wrong way when magazines only print reader letters that are “positive”",
+        "suggested_fix": "Persoonlijk voelt het voor ons een beetje wrang wanneer tijdschriften alleen ‘positieve’ lezersbrieven afdrukken",
+        "translation_quote": "Persoonlijk vinden we het een beetje verkeerd voelen wanneer tijdschriften alleen ‘positieve’ lezersbrieven afdrukken"
+      }
+    ],
+    "findings_complete": true,
+    "passed": true,
+    "score": 98
+  }
+}

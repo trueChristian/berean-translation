@@ -1,0 +1,38 @@
+{
+  "provenance": {
+    "model": "gpt-6-luna",
+    "request_id": "4d8908bc-5731-4147-80dc-c5b6a3cfc62d",
+    "response_id": "chatcmpl-EtSIAHdAGlGEYrrgkGqWs8wHxXfy0",
+    "usage": {
+      "completion_tokens": 723,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 613,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 9571,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 8468,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 10294
+    }
+  },
+  "received_at": "2026-12-10T06:54:57+00:00",
+  "result": {
+    "findings": [
+      {
+        "location": "Contrastes, paragraph beginning «En 1679»",
+        "severity": "minor",
+        "source_quote": "“a stable, wealthy grain miller”",
+        "suggested_fix": "«un molinero de grano económicamente estable y próspero»",
+        "translation_quote": "“un molinero de grano próspero y respetado”"
+      }
+    ],
+    "findings_complete": true,
+    "passed": true,
+    "score": 99
+  }
+}

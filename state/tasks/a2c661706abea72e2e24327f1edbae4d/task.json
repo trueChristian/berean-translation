@@ -5,7 +5,6 @@
   "autonomous_recovery": false,
   "base_html_sha256": null,
   "base_metadata_sha256": null,
-  "batch": "ff95c1005eaf495997468fd01ceed572",
   "campaign": "auto-725977ced2a7c5eebc4bb0c3fc8f43fbb49aa118d9149281493c80181b690ca7",
   "created_at": "2026-12-04T11:24:17+00:00",
   "events": [
@@ -28,10 +27,46 @@
         },
         "total_tokens": 8009
       }
+    },
+    {
+      "model": "gpt-6-luna",
+      "stage": "review1",
+      "usage": {
+        "completion_tokens": 778,
+        "completion_tokens_details": {
+          "accepted_prediction_tokens": 0,
+          "audio_tokens": 0,
+          "reasoning_tokens": 512,
+          "rejected_prediction_tokens": 0
+        },
+        "prompt_tokens": 8316,
+        "prompt_tokens_details": {
+          "audio_tokens": 0,
+          "cache_write_tokens": 7213,
+          "cached_tokens": 1100
+        },
+        "total_tokens": 9094
+      }
     }
   ],
   "failure_kind": "structured_response",
-  "findings": [],
+  "findings": [
+    {
+      "location": "Énumération des réalités spirituelles, phrase sur Romains 8",
+      "severity": "minor",
+      "source_quote": "“In Romans chapter 8 it speaks of a spiritual mindedness.”",
+      "suggested_fix": "« Dans le chapitre 8 de l’Épître aux Romains, elle parle d’un état d’esprit spirituel. »",
+      "translation_quote": "« Dans le chapitre 8 de l’Épître aux Romains, elle parle d’attitude spirituelle. »"
+    },
+    {
+      "location": "Analogie de l’exécuteur testamentaire",
+      "severity": "minor",
+      "source_quote": "“that executor is the one who mediates the will to those who are written in the will. He dispenses to those the things that are written in the will”",
+      "suggested_fix": "« cet exécuteur est celui qui transmet les dispositions du testament à ceux qui y sont nommés. Il leur distribue ce qui est prévu dans le testament. »",
+      "translation_quote": "« c’est lui qui exécute les dispositions du testament au profit de ceux qui y sont nommés. Il leur distribue les biens indiqués dans le testament. »"
+    }
+  ],
+  "finished_at": "2026-12-10T06:54:57+00:00",
   "id": "a2c661706abea72e2e24327f1edbae4d",
   "issue_id": "e782e138-2ae7-4159-adcb-8df536c52447",
   "language": "fra",
@@ -120,9 +155,11 @@
     }
   },
   "protected": false,
+  "quality_score": 97,
   "rejection_reason": "Audit the full candidate against the authoritative English and substantiate each finding",
   "review_attempts": 1,
   "review_model": "gpt-6-luna",
+  "review_model_actual": "gpt-6-luna",
   "source_snapshot": "state/sources/ce622b65907f4af067e269b3edf2072c2afdeec4cf925b5b44dfd8772f431b41.json",
   "stage": "review1",
   "stage_budget": {
@@ -138,7 +175,7 @@
     "total_reserved_usd": 0.089831,
     "version": 1
   },
-  "status": "in_batch",
+  "status": "complete",
   "translation_attempts": 1,
   "translation_key": "6589b6a346b59b1ac73053a44fdbffffd8824c1bb64fd1ddd16a7a91b3317868",
   "translation_model_actual": "gpt-6-luna"

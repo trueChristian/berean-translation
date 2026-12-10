@@ -1,0 +1,45 @@
+{
+  "provenance": {
+    "model": "gpt-6-luna",
+    "request_id": "9d9dc0d5-a083-4a98-8150-d0a5846c2d1c",
+    "response_id": "chatcmpl-EtSIExpAkgN9NhXVDk4jhiB6U6Th4",
+    "usage": {
+      "completion_tokens": 989,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 837,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 4086,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 2983,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 5075
+    }
+  },
+  "received_at": "2026-12-10T06:55:17+00:00",
+  "result": {
+    "findings": [
+      {
+        "location": "Letter, paragraph beginning “I have many regrets”",
+        "severity": "minor",
+        "source_quote": "I have many regrets.",
+        "suggested_fix": "مجھے بہت سے پچھتاوے ہیں۔",
+        "translation_quote": "مجھے بہت افسوس ہے۔"
+      },
+      {
+        "location": "Letter, paragraph beginning “Oh, please, please”",
+        "severity": "minor",
+        "source_quote": "Assure your hearts because of Him.",
+        "suggested_fix": "اُن کے سبب اپنے دلوں کو یقین دلائیں۔",
+        "translation_quote": "ان کی خاطر اپنے دلوں کو یقین دلائیں۔"
+      }
+    ],
+    "findings_complete": true,
+    "passed": true,
+    "score": 97
+  }
+}

@@ -1,0 +1,45 @@
+{
+  "provenance": {
+    "model": "gpt-6-luna",
+    "request_id": "b25fde82-8c14-438e-a1e8-4af630162394",
+    "response_id": "chatcmpl-EtSHZr86M9UBPSxFktaDQrHBzBBgg",
+    "usage": {
+      "completion_tokens": 742,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 498,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 4043,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 2940,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 4785
+    }
+  },
+  "received_at": "2026-12-10T06:55:24+00:00",
+  "result": {
+    "findings": [
+      {
+        "location": "HTML paragraph 2",
+        "severity": "minor",
+        "source_quote": "“Finally, in exasperation, Teacher Leah made him sit with his head on his desk with his arms around his head.”",
+        "suggested_fix": "झुँझलाकर शिक्षिका लिआ ने उसे सिर डेस्क पर रखकर और बाँहों से सिर को घेरे हुए बैठा दिया।",
+        "translation_quote": "“आखिरकार, झुँझलाकर शिक्षिका लिआ ने उसे अपनी बाँहों से सिर को घेरे हुए, सिर डेस्क पर रखकर बैठने को कहा।”"
+      },
+      {
+        "location": "HTML paragraph 15",
+        "severity": "minor",
+        "source_quote": "“When his mom and dad confronted him, he admitted to what he had done.”",
+        "suggested_fix": "जब माँ-पिताजी ने उससे उसके किए के बारे में सामना करके पूछा, तो उसने अपना किया मान लिया।",
+        "translation_quote": "“जब माँ-पिताजी ने उससे इस बारे में पूछा, तो उसने मान लिया कि उसने क्या किया था।”"
+      }
+    ],
+    "findings_complete": true,
+    "passed": true,
+    "score": 97
+  }
+}

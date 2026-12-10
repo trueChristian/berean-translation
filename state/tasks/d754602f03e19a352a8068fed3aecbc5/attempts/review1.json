@@ -1,0 +1,32 @@
+{
+  "received_at": "2026-12-10T06:55:22+00:00",
+  "response": {
+    "content": "{\"findings\":[{\"location\":\"본문, ‘원수들이 일어나다’ 절의 마지막 문단\",\"severity\":\"major\",\"source_quote\":\"The salvation of the Moravian teachers brought conversion and power over sin, while drunks were lying at the door of their retractors.\",\"suggested_fix\":\"모라비아 선교사들이 전한 구원은 개종과 죄를 이기는 능력을 가져왔지만, 그들을 비난하는 사람들의 문 앞에는 술 취한 이들이 누워 있었습니다.\",\"translation_quote\":\"모라비아 교사들의 구원은 회개와 죄를 이기는 능력을 가져왔지만, 그들을 비난하는 사람들의 문 앞에는 술 취한 이들이 누워 있었습니다.\"}],\"findings_complete\":true,\"passed\":false,\"score\":94}",
+    "content_bytes": 735,
+    "content_evidence_truncated": false,
+    "content_sha256": "42a04c17af7efd9a17ddfa1736acc2a12e5753b167bdeefad95a6ce8eefc3b6f",
+    "finish_reason": "stop",
+    "model": "gpt-6-luna",
+    "outcome": "structured_response",
+    "provider_failure": null,
+    "usage": {
+      "completion_tokens": 1671,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 1472,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 21211,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 20108,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 22882
+    }
+  },
+  "review_attempts": 1,
+  "stage": "review1",
+  "translation_attempts": 1
+}

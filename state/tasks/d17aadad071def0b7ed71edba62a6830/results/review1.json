@@ -1,0 +1,38 @@
+{
+  "provenance": {
+    "model": "gpt-6-luna",
+    "request_id": "1b224931-28e4-4ce8-8a6d-0c47c0422cd8",
+    "response_id": "chatcmpl-EtSIQ4tA1DbV4V97f9RxDlXSjjEbm",
+    "usage": {
+      "completion_tokens": 575,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 445,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 1937,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 834,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 2512
+    }
+  },
+  "received_at": "2026-12-10T06:55:19+00:00",
+  "result": {
+    "findings": [
+      {
+        "location": "第三段，末句",
+        "severity": "minor",
+        "source_quote": "by the One who is the strong arm",
+        "suggested_fix": "将“受到那位有力臂膀者的护佑”改为“倚靠那位大能的膀臂”，以保留原文将救主喻为力量之源的表达。",
+        "translation_quote": "受到那位有力臂膀者的护佑"
+      }
+    ],
+    "findings_complete": true,
+    "passed": true,
+    "score": 98
+  }
+}

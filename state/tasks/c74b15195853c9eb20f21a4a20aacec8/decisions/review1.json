@@ -1,0 +1,14 @@
+{
+  "findings": [
+    {
+      "location": "Poem, stanza beginning “Their aristocracy, their pride”",
+      "severity": "major",
+      "source_quote": "Their aristocracy, their pride, / Their past has all been laid aside,",
+      "suggested_fix": "Την αριστοκρατική τους θέση, την περηφάνια τους, το παρελθόν τους — όλα τα άφησαν πίσω τους·",
+      "translation_quote": "Την αριστοκρατική τους καταγωγή, την περηφάνια τους, / όλα τα άφησαν πίσω τους·"
+    }
+  ],
+  "outcome": "quality_rejection",
+  "reason": null,
+  "stage": "review1"
+}

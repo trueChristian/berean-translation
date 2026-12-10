@@ -1,0 +1,21 @@
+{
+  "findings": [
+    {
+      "location": "Paragraph beginning «Εξαιτίας της υπερηφάνειάς μου»",
+      "severity": "minor",
+      "source_quote": "“no longer styling her hair”",
+      "suggested_fix": "Replace «να πάψει να χτενίζει τα μαλλιά της με συγκεκριμένο τρόπο» with «να πάψει να φτιάχνει τα μαλλιά της» to convey that she no longer styled her hair.",
+      "translation_quote": "«να πάψει να χτενίζει τα μαλλιά της με συγκεκριμένο τρόπο»"
+    },
+    {
+      "location": "List under «Η συγκρατημένη δύναμη της πραότητας», first and fourth items",
+      "severity": "minor",
+      "source_quote": "“If it is unzipped—zip it.” / “If it is unbuttoned—button it.”",
+      "suggested_fix": "Distinguish the two actions: render the first as «Αν είναι ανοιχτό το φερμουάρ—κλείσ’ το» and keep the fourth as «Αν είναι ξεκούμπωτο—κούμπωσέ το».",
+      "translation_quote": "«Αν είναι ξεκούμπωτο—κούμπωσέ το.» / «Αν είναι ξεκούμπωτο—κούμπωσέ το.»"
+    }
+  ],
+  "outcome": "quality_pass",
+  "reason": null,
+  "stage": "review1"
+}

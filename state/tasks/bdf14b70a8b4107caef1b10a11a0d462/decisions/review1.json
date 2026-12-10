@@ -1,0 +1,14 @@
+{
+  "findings": [
+    {
+      "location": "第二节诗句“他没有枕头的地方”",
+      "severity": "major",
+      "source_quote": "He has no place to lay His head,",
+      "suggested_fix": "他没有枕头可枕的地方 → 他没有枕头可枕的地方",
+      "translation_quote": "他没有枕头的地方，"
+    }
+  ],
+  "outcome": "quality_rejection",
+  "reason": null,
+  "stage": "review1"
+}

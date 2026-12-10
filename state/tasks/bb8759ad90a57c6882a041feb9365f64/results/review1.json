@@ -1,0 +1,38 @@
+{
+  "provenance": {
+    "model": "gpt-6-luna",
+    "request_id": "82d69f99-883f-4f5e-8795-dd27307b1968",
+    "response_id": "chatcmpl-EtSHzqHec3pVlD1HZG2aBrxJdp9fH",
+    "usage": {
+      "completion_tokens": 999,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 890,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 6807,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 5704,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 7806
+    }
+  },
+  "received_at": "2026-12-10T06:55:09+00:00",
+  "result": {
+    "findings": [
+      {
+        "location": "Paragraph beginning «Я хочу рассмотреть…»",
+        "severity": "major",
+        "source_quote": "how a God-directed “I will” can change our perspective",
+        "suggested_fix": "как направляемое Богом «Я буду» может изменить наш взгляд",
+        "translation_quote": "как обращённое к Богу «Я буду» может изменить наш взгляд"
+      }
+    ],
+    "findings_complete": true,
+    "passed": false,
+    "score": 94
+  }
+}

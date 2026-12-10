@@ -1,0 +1,14 @@
+{
+  "findings": [
+    {
+      "location": "Section 5, quotation from *Beholding and Becoming*",
+      "severity": "major",
+      "source_quote": "“Send me, Lord! as long as He doesn’t send us to . . . the unseen work of sowing the truth of God’s Word right within the walls of our messy home.”",
+      "suggested_fix": "Replace the final portion of the quotation with: ‘প্রভু, আমাকে পাঠান!’—তবে তিনি যেন আমাদের না পাঠান . . . আমাদের অগোছালো ঘরের দেয়ালের মধ্যেই ঈশ্বরের বাক্যের সত্য বপনের অদৃশ্য কাজে।”",
+      "translation_quote": "‘প্রভু, আমাকে পাঠান!’—যতক্ষণ না তিনি আমাদের পাঠান . . . আমাদের অগোছালো ঘরের দেয়ালের মধ্যেই ঈশ্বরের বাক্যের সত্য বপনের অদৃশ্য কাজে।”"
+    }
+  ],
+  "outcome": "quality_rejection",
+  "reason": null,
+  "stage": "review1"
+}

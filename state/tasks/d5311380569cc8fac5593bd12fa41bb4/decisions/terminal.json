@@ -1,0 +1,21 @@
+{
+  "findings": [
+    {
+      "location": "Ποίημα, πρώτη στροφή, στίχος 7",
+      "severity": "minor",
+      "source_quote": "Despairing and despondent",
+      "suggested_fix": "Απελπισμένος κι αποκαρδιωμένος",
+      "translation_quote": "Απελπισμένη και αποκαρδιωμένη"
+    },
+    {
+      "location": "Ποίημα, τρίτη στροφή, στίχος 7",
+      "severity": "minor",
+      "source_quote": "When God doth bear beside you",
+      "suggested_fix": "Όταν ο Θεός κουβαλά δίπλα σου",
+      "translation_quote": "Όταν ο Θεός σηκώνει μαζί σου"
+    }
+  ],
+  "outcome": "complete",
+  "reason": null,
+  "stage": "terminal"
+}

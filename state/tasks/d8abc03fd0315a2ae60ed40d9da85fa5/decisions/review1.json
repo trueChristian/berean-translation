@@ -1,0 +1,14 @@
+{
+  "findings": [
+    {
+      "location": "HTML, lista de citas, Sal. 31:20",
+      "severity": "major",
+      "source_quote": "“Thou shalt keep them secretly in a pavilion from the strife of tongues.”",
+      "suggested_fix": "«Los guardarás en secreto en un pabellón, a salvo de la contienda de lenguas.»",
+      "translation_quote": "«los guardarás en secreto en un pabellón de la contienda de lenguas.»"
+    }
+  ],
+  "outcome": "quality_rejection",
+  "reason": null,
+  "stage": "review1"
+}

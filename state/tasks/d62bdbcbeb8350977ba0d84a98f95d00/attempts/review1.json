@@ -1,0 +1,32 @@
+{
+  "received_at": "2026-12-10T06:55:21+00:00",
+  "response": {
+    "content": "{\"findings\":[{\"location\":\"본문, 존 에시의 편지 중 “Assure your hearts because of Him.” 문장\",\"severity\":\"major\",\"source_quote\":\"Assure your hearts because of Him.\",\"suggested_fix\":\"그분으로 인해 여러분의 마음에 확신을 가지십시오.\",\"translation_quote\":\"그분으로 인해 여러분의 마음을 굳게 하십시오.\"}],\"findings_complete\":true,\"passed\":false,\"score\":94}",
+    "content_bytes": 406,
+    "content_evidence_truncated": false,
+    "content_sha256": "612b1424266cfeb5ee5e9f93b73ea097f350b3c1d6e0ee19da56318d6875f999",
+    "finish_reason": "stop",
+    "model": "gpt-6-luna",
+    "outcome": "structured_response",
+    "provider_failure": null,
+    "usage": {
+      "completion_tokens": 796,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 683,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 4048,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 2945,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 4844
+    }
+  },
+  "review_attempts": 1,
+  "stage": "review1",
+  "translation_attempts": 1
+}

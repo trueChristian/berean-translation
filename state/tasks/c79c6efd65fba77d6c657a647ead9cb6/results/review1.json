@@ -1,0 +1,38 @@
+{
+  "provenance": {
+    "model": "gpt-6-luna",
+    "request_id": "6e0c3666-fc90-4813-8276-d3cfea18dbfc",
+    "response_id": "chatcmpl-EtSIHWXhUNqdEedQ7ebFZlHKPnHa7",
+    "usage": {
+      "completion_tokens": 855,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 748,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 3791,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 2688,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 4646
+    }
+  },
+  "received_at": "2026-12-10T06:55:14+00:00",
+  "result": {
+    "findings": [
+      {
+        "location": "Absatz zur Amish-Lebensweise",
+        "severity": "minor",
+        "source_quote": "The life-style made it needful to be more self-sufficient",
+        "suggested_fix": "Die Lebensweise machte es nötig, sich stärker selbst zu versorgen:",
+        "translation_quote": "Die Lebensweise machte es nötig, unabhängiger zu sein:"
+      }
+    ],
+    "findings_complete": true,
+    "passed": true,
+    "score": 99
+  }
+}

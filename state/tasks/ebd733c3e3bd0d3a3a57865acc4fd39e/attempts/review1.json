@@ -1,0 +1,32 @@
+{
+  "received_at": "2026-12-10T06:55:31+00:00",
+  "response": {
+    "content": "{\"findings\":[{\"location\":\"Bildunterschrift zum Bild der Fernheim-Kolonie\",\"severity\":\"major\",\"source_quote\":\"Gemeinnutz vor Eigennutz! (Roughly translated, “Community before self-interest.”)\",\"suggested_fix\":\"Die Bildunterschrift um die fehlende Übersetzung ergänzen: „(sinngemäß übersetzt: ‚Gemeinschaftsnutzen vor Eigennutz.‘)“\",\"translation_quote\":\"Gemeinnutz vor Eigennutz!\"},{\"location\":\"Fußnote 17\",\"severity\":\"major\",\"source_quote\":\"“Emil Händiges offered his public repentance at the Fourth Mennonite World Conference in 1948.”\",\"suggested_fix\":\"„Emil Händiges tat 1948 auf der Vierten Mennonitischen Weltkonferenz öffentlich Buße.“\",\"translation_quote\":\"„Emil Händiges bekannte sich 1948 auf der Vierten Mennonitischen Weltkonferenz öffentlich schuldig.“\"},{\"location\":\"Bildunterschrift zum Bild der Koppelschließe\",\"severity\":\"minor\",\"source_quote\":\"Nazi belt buckle\",\"suggested_fix\":\"„Koppelschließe eines Nazi-Soldaten, mit der Aufschrift ‚Gott mit uns‘.“\",\"translation_quote\":\"Eine Koppelschließe der Wehrmacht mit der Aufschrift „Gott mit uns“.\"}],\"findings_complete\":true,\"passed\":false,\"score\":91}",
+    "content_bytes": 1164,
+    "content_evidence_truncated": false,
+    "content_sha256": "5bf253ffc1a587b20840e76c61212ed2439a73ab84f04c90782908bca28b485a",
+    "finish_reason": "stop",
+    "model": "gpt-6-luna",
+    "outcome": "structured_response",
+    "provider_failure": null,
+    "usage": {
+      "completion_tokens": 970,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 659,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 15743,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 14640,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 16713
+    }
+  },
+  "review_attempts": 1,
+  "stage": "review1",
+  "translation_attempts": 1
+}

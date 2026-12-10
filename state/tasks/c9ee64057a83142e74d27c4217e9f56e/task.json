@@ -5,7 +5,6 @@
   "autonomous_recovery": false,
   "base_html_sha256": null,
   "base_metadata_sha256": null,
-  "batch": "ff95c1005eaf495997468fd01ceed572",
   "campaign": "auto-725977ced2a7c5eebc4bb0c3fc8f43fbb49aa118d9149281493c80181b690ca7",
   "created_at": "2026-12-04T11:24:15+00:00",
   "events": [
@@ -28,10 +27,46 @@
         },
         "total_tokens": 6539
       }
+    },
+    {
+      "model": "gpt-6-luna",
+      "stage": "review1",
+      "usage": {
+        "completion_tokens": 647,
+        "completion_tokens_details": {
+          "accepted_prediction_tokens": 0,
+          "audio_tokens": 0,
+          "reasoning_tokens": 460,
+          "rejected_prediction_tokens": 0
+        },
+        "prompt_tokens": 6893,
+        "prompt_tokens_details": {
+          "audio_tokens": 0,
+          "cache_write_tokens": 5790,
+          "cached_tokens": 1100
+        },
+        "total_tokens": 7540
+      }
     }
   ],
   "failure_kind": "structured_response",
-  "findings": [],
+  "findings": [
+    {
+      "location": "Stycket under rubriken ”Missnöje”",
+      "severity": "minor",
+      "source_quote": "for you as a woman of God",
+      "suggested_fix": "Byt ”som en gudskvinna” mot ”som en kvinna av Gud” eller ”som en kvinna som tillhör Gud”.",
+      "translation_quote": "för dig som en gudskvinna"
+    },
+    {
+      "location": "Stycket om Ester",
+      "severity": "minor",
+      "source_quote": "Esther, the queen was faced with a serious dilemma.",
+      "suggested_fix": "Ändra inledningen till ”Drottning Ester ställdes inför ett allvarligt dilemma.”",
+      "translation_quote": "Esters, drottningens, ställdes inför ett allvarligt dilemma."
+    }
+  ],
+  "finished_at": "2026-12-10T06:55:15+00:00",
   "id": "c9ee64057a83142e74d27c4217e9f56e",
   "issue_id": "da792693-72ef-5710-88dc-6b10ec428ba6",
   "language": "swe",
@@ -120,9 +155,11 @@
     }
   },
   "protected": false,
+  "quality_score": 96,
   "rejection_reason": "Audit the full candidate against the authoritative English and substantiate each finding",
   "review_attempts": 1,
   "review_model": "gpt-6-luna",
+  "review_model_actual": "gpt-6-luna",
   "source_snapshot": "state/sources/b2f19481a48521c4d0322aae6704a95f20e957ce5577b440de831e16df290fcb.json",
   "stage": "review1",
   "stage_budget": {
@@ -138,7 +175,7 @@
     "total_reserved_usd": 0.088769,
     "version": 1
   },
-  "status": "in_batch",
+  "status": "complete",
   "translation_attempts": 1,
   "translation_key": "9b139dcc19047f916d902b0877182776363814fcc8a0e6d49a2d647192f4495e",
   "translation_model_actual": "gpt-6-luna"

@@ -1,0 +1,32 @@
+{
+  "received_at": "2026-12-10T06:55:34+00:00",
+  "response": {
+    "content": "{\"findings\":[{\"location\":\"HTML, paragraph beginning “Hizi hapa ni baadhi ya njia...”\",\"severity\":\"major\",\"source_quote\":\"“your heart is bleeding for him to rise up”\",\"suggested_fix\":\"Replace “moyo wako unamuumiza ukitamani ainuke” with “moyo wako unaumia kwa ajili yake, ukitamani ainuke”.\",\"translation_quote\":\"“moyo wako unamuumiza ukitamani ainuke”\"},{\"location\":\"HTML, paragraph beginning “Mpende baba/mume...”\",\"severity\":\"minor\",\"source_quote\":\"“God never lies and He never forsakes His own.”\",\"suggested_fix\":\"Change “wala hawaachi walio wake” to “wala hawaachi walio wake” is not needed; instead use singular verb agreement: “wala haachi walio wake.”\",\"translation_quote\":\"“Mungu hasemi uongo kamwe, wala hawaachi walio wake.”\"},{\"location\":\"HTML, paragraph beginning “Acha nyakati hizi za kungoja...”\",\"severity\":\"minor\",\"source_quote\":\"“Let the dross of your own heart fall away”\",\"suggested_fix\":\"Replace “takataka zilizo moyoni mwako ziondoke” with “uchafu ulio moyoni mwako uondoke” to preserve the image of dross being removed.\",\"translation_quote\":\"“Acha takataka zilizo moyoni mwako ziondoke”\"}],\"findings_complete\":true,\"passed\":false,\"score\":94}",
+    "content_bytes": 1227,
+    "content_evidence_truncated": false,
+    "content_sha256": "4daec295818d30b8cc4d9522e97765de39206a902d17236393eea5cb453c32c9",
+    "finish_reason": "stop",
+    "model": "gpt-6-luna",
+    "outcome": "structured_response",
+    "provider_failure": null,
+    "usage": {
+      "completion_tokens": 1072,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 750,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 4701,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 3598,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 5773
+    }
+  },
+  "review_attempts": 1,
+  "stage": "review1",
+  "translation_attempts": 1
+}

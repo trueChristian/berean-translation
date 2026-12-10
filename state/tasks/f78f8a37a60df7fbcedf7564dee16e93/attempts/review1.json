@@ -1,0 +1,32 @@
+{
+  "received_at": "2026-12-10T06:55:35+00:00",
+  "response": {
+    "content": "{\"findings\":[{\"location\":\"Último parágrafo\",\"severity\":\"minor\",\"source_quote\":\"May your heart be lifted up with this issue of <em>The Heartbeat of the Remnant!</em>\",\"suggested_fix\":\"Que seu coração seja elevado com esta edição de <em>The Heartbeat of the Remnant!</em>\",\"translation_quote\":\"Que esta edição eleve o seu coração! <em>The Heartbeat of the Remnant!</em>\"}],\"findings_complete\":true,\"passed\":true,\"score\":98}",
+    "content_bytes": 431,
+    "content_evidence_truncated": false,
+    "content_sha256": "6424c9d0aa75fe94575ec8eb235bb3068b5d0ac95dbc0cb185a4b58bc2b74d80",
+    "finish_reason": "stop",
+    "model": "gpt-6-luna",
+    "outcome": "structured_response",
+    "provider_failure": null,
+    "usage": {
+      "completion_tokens": 608,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 487,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 3618,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 2515,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 4226
+    }
+  },
+  "review_attempts": 1,
+  "stage": "review1",
+  "translation_attempts": 1
+}

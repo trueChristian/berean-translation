@@ -1,0 +1,32 @@
+{
+  "received_at": "2026-12-10T06:54:52+00:00",
+  "response": {
+    "content": "{\"findings\":[{\"location\":\"أفكار ختامية، اقتباس عبرانيين 12:12–13\",\"severity\":\"major\",\"source_quote\":\"“lift your drooping hands . . . so that what is lame . . . may be healed”\",\"suggested_fix\":\"احذف المادة المضافة وحافظ على مواضع الحذف في الاقتباس، مثل: «قوّموا الأيادي المسترخية ... لكي يُشفى ما هو أعرج ...»\",\"translation_quote\":\"«نقوّم الأيادي المسترخية والركب المخلّعة، ونصنع لأرجلنا مسالك مستقيمة، لكي لا يزلّ الأعرج بل بالحري يُشفى»\"}],\"findings_complete\":true,\"passed\":false,\"score\":92}",
+    "content_bytes": 704,
+    "content_evidence_truncated": false,
+    "content_sha256": "2daa5129ff56793fe8541bde43258d81d298a5ab666f61396ac4975881546ea8",
+    "finish_reason": "stop",
+    "model": "gpt-6-luna",
+    "outcome": "structured_response",
+    "provider_failure": null,
+    "usage": {
+      "completion_tokens": 834,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 648,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 9383,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 8280,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 10217
+    }
+  },
+  "review_attempts": 1,
+  "stage": "review1",
+  "translation_attempts": 1
+}

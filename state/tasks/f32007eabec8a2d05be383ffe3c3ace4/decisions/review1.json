@@ -1,0 +1,14 @@
+{
+  "findings": [
+    {
+      "location": "HTML, paragraph beginning «Por desgracia…»",
+      "severity": "major",
+      "source_quote": "“those of us who follow two centuries later”",
+      "suggested_fix": "«quienes lo seguimos dos siglos después»",
+      "translation_quote": "«quienes lo seguimos dos milenios después»"
+    }
+  ],
+  "outcome": "quality_rejection",
+  "reason": null,
+  "stage": "review1"
+}

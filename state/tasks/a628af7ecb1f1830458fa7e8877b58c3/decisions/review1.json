@@ -1,0 +1,28 @@
+{
+  "findings": [
+    {
+      "location": "HTML, paragraph 2",
+      "severity": "major",
+      "source_quote": "“During the Dark Ages (c. 5th–15th centuries)”",
+      "suggested_fix": "«في العصور المظلمة (نحو الفترة الممتدة من القرن الخامس إلى القرن الخامس عشر)»",
+      "translation_quote": "«ففي العصور المظلمة (نحو القرنين الخامس والخامس عشر)»"
+    },
+    {
+      "location": "HTML, paragraph 4, cited article title",
+      "severity": "minor",
+      "source_quote": "“An Inconvenient Revival”",
+      "suggested_fix": "«نهضة روحية غير مريحة»",
+      "translation_quote": "«نهضة روحية غير ملائمة»"
+    },
+    {
+      "location": "HTML, final paragraph",
+      "severity": "minor",
+      "source_quote": "“Let us ‘be watchful, and strengthen the things which remain’”",
+      "suggested_fix": "«لنكن ساهرين، ولنشدّد ما بقي»",
+      "translation_quote": "«لنكن ساهرين، وشدّدوا ما بقي»"
+    }
+  ],
+  "outcome": "quality_rejection",
+  "reason": null,
+  "stage": "review1"
+}

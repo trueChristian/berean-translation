@@ -1,0 +1,32 @@
+{
+  "received_at": "2026-12-10T06:55:09+00:00",
+  "response": {
+    "content": "{\"findings\":[{\"location\":\"Other Vaccines, first paragraph\",\"severity\":\"major\",\"source_quote\":\"“they grow the virus, then kill it, and then give small doses of the killed virus to trigger the immune response.”\",\"suggested_fix\":\"“ze kweken het virus, doden het vervolgens en dienen daarna kleine doses van het gedode virus toe om de immuunrespons op te wekken.”\",\"translation_quote\":\"“ze kweken het virus, doden het vervolgens en dienen daarna kleine doses van het gedode virus toe om de immuunrespons op te wekken. Zo ontstaat immuniteit.”\"}],\"findings_complete\":true,\"passed\":false,\"score\":93}",
+    "content_bytes": 605,
+    "content_evidence_truncated": false,
+    "content_sha256": "4bf13e72c27cb554e36a7a8e71cb156ede9a44ef9ff8ef912d5893de3f365271",
+    "finish_reason": "stop",
+    "model": "gpt-6-luna",
+    "outcome": "structured_response",
+    "provider_failure": null,
+    "usage": {
+      "completion_tokens": 147,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 0,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 8811,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 7708,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 8958
+    }
+  },
+  "review_attempts": 1,
+  "stage": "review1",
+  "translation_attempts": 1
+}

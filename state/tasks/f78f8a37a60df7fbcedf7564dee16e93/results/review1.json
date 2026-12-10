@@ -1,0 +1,38 @@
+{
+  "provenance": {
+    "model": "gpt-6-luna",
+    "request_id": "b263b159-73da-4693-ae1e-9beb75a4acf1",
+    "response_id": "chatcmpl-EtSHfdzG1HrWityrV4qOvTUEA2CQG",
+    "usage": {
+      "completion_tokens": 608,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 487,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 3618,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 2515,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 4226
+    }
+  },
+  "received_at": "2026-12-10T06:55:36+00:00",
+  "result": {
+    "findings": [
+      {
+        "location": "Último parágrafo",
+        "severity": "minor",
+        "source_quote": "May your heart be lifted up with this issue of <em>The Heartbeat of the Remnant!</em>",
+        "suggested_fix": "Que seu coração seja elevado com esta edição de <em>The Heartbeat of the Remnant!</em>",
+        "translation_quote": "Que esta edição eleve o seu coração! <em>The Heartbeat of the Remnant!</em>"
+      }
+    ],
+    "findings_complete": true,
+    "passed": true,
+    "score": 98
+  }
+}

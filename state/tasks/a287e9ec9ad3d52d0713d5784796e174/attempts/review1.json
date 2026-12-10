@@ -1,0 +1,32 @@
+{
+  "received_at": "2026-12-10T06:54:56+00:00",
+  "response": {
+    "content": "{\"findings\":[{\"location\":\"Цитата, Втор. 32:28\",\"severity\":\"minor\",\"source_quote\":\"For they are a nation void of counsel\",\"suggested_fix\":\"Ибо это народ, лишенный совета\",\"translation_quote\":\"Ибо это народ, потерявший рассудок\"},{\"location\":\"Цитата, Втор. 32:34\",\"severity\":\"minor\",\"source_quote\":\"Is not this laid up in store with me\",\"suggested_fix\":\"Не хранится ли это у Меня\",\"translation_quote\":\"Не сокрыто ли это у Меня\"}],\"findings_complete\":true,\"passed\":true,\"score\":95}",
+    "content_bytes": 591,
+    "content_evidence_truncated": false,
+    "content_sha256": "86b57a8100b778468b4984494219f59581401c784ed2261a731b3bf00a04acd6",
+    "finish_reason": "stop",
+    "model": "gpt-6-luna",
+    "outcome": "structured_response",
+    "provider_failure": null,
+    "usage": {
+      "completion_tokens": 1305,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 1147,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 3725,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 2622,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 5030
+    }
+  },
+  "review_attempts": 1,
+  "stage": "review1",
+  "translation_attempts": 1
+}

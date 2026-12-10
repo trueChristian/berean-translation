@@ -1,0 +1,38 @@
+{
+  "provenance": {
+    "model": "gpt-6-luna",
+    "request_id": "56de78d1-5a61-4c76-ad46-b11ab0177ee6",
+    "response_id": "chatcmpl-EtSHRnsfDje9MALg30vaHq7AfcFrG",
+    "usage": {
+      "completion_tokens": 935,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 808,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 6898,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 5795,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 7833
+    }
+  },
+  "received_at": "2026-12-10T06:55:18+00:00",
+  "result": {
+    "findings": [
+      {
+        "location": "Elenco dei «Io farò», Salmo 52:9b",
+        "severity": "minor",
+        "source_quote": "“I will wait on thy name.”",
+        "suggested_fix": "Sostituire «Io attenderò il tuo nome» con «Confiderò nel tuo nome» per esprimere l’attesa fiduciosa implicita nel passo.",
+        "translation_quote": "«Io attenderò il tuo nome.»"
+      }
+    ],
+    "findings_complete": true,
+    "passed": true,
+    "score": 97
+  }
+}

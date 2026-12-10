@@ -1,0 +1,38 @@
+{
+  "provenance": {
+    "model": "gpt-6-luna",
+    "request_id": "63b10226-be9d-46ac-aa73-7f61b8067814",
+    "response_id": "chatcmpl-EtSHuH8byojxdUYthaphlyKu3BobP",
+    "usage": {
+      "completion_tokens": 639,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 512,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 3862,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 2759,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 4501
+    }
+  },
+  "received_at": "2026-12-10T06:55:38+00:00",
+  "result": {
+    "findings": [
+      {
+        "location": "Didascalia dell’immagine",
+        "severity": "minor",
+        "source_quote": "“Brethren, my heart's desire and prayer to God for Israel is ...”",
+        "suggested_fix": "«Fratelli, il desiderio del mio cuore e la mia preghiera a Dio per Israele sono ...»",
+        "translation_quote": "«Fratelli, il desiderio del mio cuore e la mia preghiera a Dio per Israele è ...»"
+      }
+    ],
+    "findings_complete": true,
+    "passed": true,
+    "score": 99
+  }
+}

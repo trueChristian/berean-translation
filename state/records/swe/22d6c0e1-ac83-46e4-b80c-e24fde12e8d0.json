@@ -7,9 +7,32 @@
       "event": "automatic_requested",
       "previous_task": null,
       "task": "f8f02687595b655be871127fe95eec4f"
+    },
+    {
+      "at": "2026-12-10T06:55:36+00:00",
+      "event": "complete",
+      "reason": null,
+      "task": "f8f02687595b655be871127fe95eec4f"
     }
   ],
   "language": "swe",
   "latest_task": "f8f02687595b655be871127fe95eec4f",
-  "published": null
+  "published": {
+    "html_path": "content/swe/articles/22d6c0e1-ac83-46e4-b80c-e24fde12e8d0.html",
+    "html_sha256": "748154689ec8d4a612add88d0817935b2b333f1fc95f7eabb47fbeeb2b3e8ad5",
+    "human_review": null,
+    "human_reviewed": false,
+    "issue_id": "e4a7fc78-9aac-5bb1-9566-12c2a6c03eff",
+    "metadata_path": "content/swe/articles/22d6c0e1-ac83-46e4-b80c-e24fde12e8d0.json",
+    "metadata_sha256": "11004085b45b54c4c9415a0f36050e1bccf7b1d024af2fcdac6e95d0a5086f03",
+    "model": "gpt-6-luna",
+    "notice_html": "<aside class=\"translation-notice\" data-translation-notice=\"ai\" lang=\"sv\" dir=\"ltr\" role=\"note\">\n  <p>Denna artikel har översatts med artificiell intelligens från OpenAI (modell: gpt-6-luna) och har ännu inte granskats av en människa. Det engelska originalet är den auktoritativa versionen. Vid osäkerhet om innebörden, se det engelska originalet. <a href=\"/en/articles/22d6c0e1-ac83-46e4-b80c-e24fde12e8d0/\" data-source-article-id=\"22d6c0e1-ac83-46e4-b80c-e24fde12e8d0\" hreflang=\"en\">Engelskt original</a></p>\n</aside>",
+    "published_at": "2026-12-10T06:55:36+00:00",
+    "quality_score": 98,
+    "review_model": "gpt-6-luna",
+    "source_revision": "ccefc5a5c3d79409cc78319f94b5490718d30670",
+    "source_snapshot": "state/sources/e7a1641b3d6e8f92e2ff4fff1a1a1d2d371bf57877e79953c956e85489118e64.json",
+    "task": "f8f02687595b655be871127fe95eec4f",
+    "translation_key": "99aed5017819eddc0c6d9ae57c26c8c6eadb0fd761bc88139be9985276802188"
+  }
 }

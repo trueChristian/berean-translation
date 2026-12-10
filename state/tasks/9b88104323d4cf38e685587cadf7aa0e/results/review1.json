@@ -1,0 +1,38 @@
+{
+  "provenance": {
+    "model": "gpt-6-luna",
+    "request_id": "2f7b3e83-4a8b-41fd-9d34-7094ab4fc63b",
+    "response_id": "chatcmpl-EtSHseszikApCzNVHRwHEyeErcTyD",
+    "usage": {
+      "completion_tokens": 951,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 788,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 3391,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 2288,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 4342
+    }
+  },
+  "received_at": "2026-12-10T06:54:53+00:00",
+  "result": {
+    "findings": [
+      {
+        "location": "Poem stanza beginning “No robes too starched”",
+        "severity": "major",
+        "source_quote": "No robes too starched, no minds too great, / To stoop and lift a fallen mate,",
+        "suggested_fix": "아무리 빳빳한 예복을 입고 아무리 뛰어난 지성을 지녔어도, 쓰러진 동료를 굽혀 일으키거나",
+        "translation_quote": "너무 빳빳한 예복도, 너무 뛰어난 지성도 없어, / 쓰러진 동료를 굽혀 일으키거나,"
+      }
+    ],
+    "findings_complete": true,
+    "passed": false,
+    "score": 94
+  }
+}

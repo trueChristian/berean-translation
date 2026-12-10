@@ -1,0 +1,32 @@
+{
+  "received_at": "2026-12-10T06:55:31+00:00",
+  "response": {
+    "content": "{\"findings\":[{\"location\":\"Poem, stanza 4, line 2\",\"severity\":\"minor\",\"source_quote\":\"I hardened my heart and I turned from His plea.\",\"suggested_fix\":\"Forherdet jeg hjertet mitt og vendte meg bort fra hans inntrengende bønnfalling.\",\"translation_quote\":\"Forherdet jeg hjertet mitt og vendte meg bort fra hans bønn.\"},{\"location\":\"Poem, stanza 8, line 2\",\"severity\":\"minor\",\"source_quote\":\"God’s Word so declares it that all men must die.\",\"suggested_fix\":\"Guds ord erklærer det slik: Alle mennesker må dø.\",\"translation_quote\":\"Guds ord erklærer så tydelig at alle mennesker må dø.\"}],\"findings_complete\":true,\"passed\":true,\"score\":98}",
+    "content_bytes": 646,
+    "content_evidence_truncated": false,
+    "content_sha256": "4cc6ff1206052ff1bfa6c3d0b7c66c67d5ad21b910afa94f68f3c571cdbe2b9a",
+    "finish_reason": "stop",
+    "model": "gpt-6-luna",
+    "outcome": "structured_response",
+    "provider_failure": null,
+    "usage": {
+      "completion_tokens": 765,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 579,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 2563,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 1460,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 3328
+    }
+  },
+  "review_attempts": 1,
+  "stage": "review1",
+  "translation_attempts": 1
+}

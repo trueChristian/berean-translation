@@ -1,0 +1,28 @@
+{
+  "findings": [
+    {
+      "location": "HTML, paragraph beginning “Hizi hapa ni baadhi ya njia...”",
+      "severity": "major",
+      "source_quote": "“your heart is bleeding for him to rise up”",
+      "suggested_fix": "Replace “moyo wako unamuumiza ukitamani ainuke” with “moyo wako unaumia kwa ajili yake, ukitamani ainuke”.",
+      "translation_quote": "“moyo wako unamuumiza ukitamani ainuke”"
+    },
+    {
+      "location": "HTML, paragraph beginning “Mpende baba/mume...”",
+      "severity": "minor",
+      "source_quote": "“God never lies and He never forsakes His own.”",
+      "suggested_fix": "Change “wala hawaachi walio wake” to “wala hawaachi walio wake” is not needed; instead use singular verb agreement: “wala haachi walio wake.”",
+      "translation_quote": "“Mungu hasemi uongo kamwe, wala hawaachi walio wake.”"
+    },
+    {
+      "location": "HTML, paragraph beginning “Acha nyakati hizi za kungoja...”",
+      "severity": "minor",
+      "source_quote": "“Let the dross of your own heart fall away”",
+      "suggested_fix": "Replace “takataka zilizo moyoni mwako ziondoke” with “uchafu ulio moyoni mwako uondoke” to preserve the image of dross being removed.",
+      "translation_quote": "“Acha takataka zilizo moyoni mwako ziondoke”"
+    }
+  ],
+  "outcome": "quality_rejection",
+  "reason": null,
+  "stage": "review1"
+}

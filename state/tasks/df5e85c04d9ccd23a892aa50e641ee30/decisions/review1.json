@@ -1,0 +1,21 @@
+{
+  "findings": [
+    {
+      "location": "Einleitender Absatz, Absatz zu den fünf Zielen, Absatz zu „Gib mir dein Herz“, Absatz über Lebenspartner, Abschnitt „3. Kaufe Wahrheit“, Abschnitt „7. Gib mir dein Herz“ sowie Titel",
+      "severity": "major",
+      "source_quote": "“A Christ-centered Courtship” / “godly courtship” / “the blessing of a Christ-centered courtship” / “finding a life partner”",
+      "suggested_fix": "Übersetze „courtship“ durchgehend als „Partnersuche“ bzw. „Beziehung zur Ehe“ statt als „Partnerwahl“, die eher den Auswahlakt bezeichnet. Beispielsweise: „Christuszentrierte Partnersuche“ für den Titel und „gottesfürchtige Partnersuche“ für die Reihe.",
+      "translation_quote": "„Eine Christus-zentrierte Partnerwahl“; „gottesfürchtige Partnerwahl“; „einer Christus-zentrierten Partnerwahl“; „die Frage nach einem Lebenspartner“; „Bei der Suche nach einem Lebenspartner“; „Wenn es darum geht, einen Lebenspartner zu finden“; Titel: „Gib mir dein Herz“"
+    },
+    {
+      "location": "Abschnitt „4. Kaufe Weisheit.“",
+      "severity": "minor",
+      "source_quote": "“Seek the counsel of God, precept upon precept, and line upon line.”",
+      "suggested_fix": "Ersetze „Satzung um Satzung“ durch eine idiomatische Wiedergabe wie „Weisung um Weisung und Zeile um Zeile“.",
+      "translation_quote": "„Suche den Rat Gottes, Satzung um Satzung und Zeile um Zeile.“"
+    }
+  ],
+  "outcome": "quality_rejection",
+  "reason": null,
+  "stage": "review1"
+}

@@ -5,7 +5,6 @@
   "autonomous_recovery": false,
   "base_html_sha256": null,
   "base_metadata_sha256": null,
-  "batch": "ff95c1005eaf495997468fd01ceed572",
   "campaign": "auto-725977ced2a7c5eebc4bb0c3fc8f43fbb49aa118d9149281493c80181b690ca7",
   "created_at": "2026-12-04T11:24:17+00:00",
   "events": [
@@ -28,10 +27,38 @@
         },
         "total_tokens": 1840
       }
+    },
+    {
+      "model": "gpt-6-luna",
+      "stage": "review1",
+      "usage": {
+        "completion_tokens": 797,
+        "completion_tokens_details": {
+          "accepted_prediction_tokens": 0,
+          "audio_tokens": 0,
+          "reasoning_tokens": 614,
+          "rejected_prediction_tokens": 0
+        },
+        "prompt_tokens": 2194,
+        "prompt_tokens_details": {
+          "audio_tokens": 0,
+          "cache_write_tokens": 1091,
+          "cached_tokens": 1100
+        },
+        "total_tokens": 2991
+      }
     }
   ],
   "failure_kind": "structured_response",
-  "findings": [],
+  "findings": [
+    {
+      "location": "인용문, 출애굽기 12:13",
+      "severity": "major",
+      "source_quote": "“and the plague shall not be upon you to destroy you, when I smite the land of Egypt”",
+      "suggested_fix": "“내가 이집트 땅을 칠 때에 너희를 멸하려는 재앙이 너희에게 닥치지 아니하리라”로 고쳐, 재앙이 너희에게 닥치지 않는다는 뜻을 분명히 해 주세요.",
+      "translation_quote": "“내가 이집트 땅을 칠 때에 재앙이 너희에게 내려 너희를 멸하지 못하리라”"
+    }
+  ],
   "id": "9e59e3a20758a4763721ad0b8fc4465d",
   "issue_id": "e782e138-2ae7-4159-adcb-8df536c52447",
   "language": "kor",
@@ -120,11 +147,13 @@
     }
   },
   "protected": false,
+  "quality_score": 93,
   "rejection_reason": "Audit the full candidate against the authoritative English and substantiate each finding",
   "review_attempts": 1,
   "review_model": "gpt-6-luna",
+  "review_model_actual": "gpt-6-luna",
   "source_snapshot": "state/sources/506b8d94aa65f4167efce8245268772a753c830f8ced43aef76828aa0d6a7a6a.json",
-  "stage": "review1",
+  "stage": "correct",
   "stage_budget": {
     "initial_stage": "translate",
     "max_candidate_bytes": 120000,
@@ -138,7 +167,7 @@
     "total_reserved_usd": 0.086125,
     "version": 1
   },
-  "status": "in_batch",
+  "status": "queued",
   "translation_attempts": 1,
   "translation_key": "801b5d3eea14f7b5b9ca98b825267b2636f388454ff3a1d24cd067933750763a",
   "translation_model_actual": "gpt-6-luna"

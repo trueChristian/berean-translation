@@ -1,0 +1,32 @@
+{
+  "received_at": "2026-12-10T06:55:37+00:00",
+  "response": {
+    "content": "{\"findings\":[{\"location\":\"Scripture reference in the first paragraph\",\"severity\":\"minor\",\"source_quote\":\"1 Cor 9:27\",\"suggested_fix\":\"Use a conventional Hebrew book name, for example: „הראשונה אל הקורינתים ט׳:27”.\",\"translation_quote\":\"1 לקורינתים ט׳:27\"}],\"findings_complete\":true,\"passed\":true,\"score\":98}",
+    "content_bytes": 342,
+    "content_evidence_truncated": false,
+    "content_sha256": "79cfb83e03a717a682dc32d6399f15aaf9414e032b50ba4d9402836c47da22bb",
+    "finish_reason": "stop",
+    "model": "gpt-6-luna",
+    "outcome": "structured_response",
+    "provider_failure": null,
+    "usage": {
+      "completion_tokens": 785,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 680,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 2291,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 1188,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 3076
+    }
+  },
+  "review_attempts": 1,
+  "stage": "review1",
+  "translation_attempts": 1
+}

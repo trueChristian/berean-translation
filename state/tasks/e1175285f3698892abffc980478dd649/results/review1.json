@@ -1,0 +1,45 @@
+{
+  "provenance": {
+    "model": "gpt-6-luna",
+    "request_id": "fea4c4cf-bd7e-4096-b33b-212d99da9169",
+    "response_id": "chatcmpl-EtSHZwqMZtUQKeXLM9gMtlqTi17ts",
+    "usage": {
+      "completion_tokens": 880,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 668,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 15759,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 14656,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 16639
+    }
+  },
+  "received_at": "2026-12-10T06:55:27+00:00",
+  "result": {
+    "findings": [
+      {
+        "location": "Lead paragraph",
+        "severity": "major",
+        "source_quote": "a plainly dressed, Old-Order Mennonite lady",
+        "suggested_fix": "Replace “conservatieve mennonitische dame” with “oud-ordemennonitische dame” (or “dame uit de Old Order-mennonieten”).",
+        "translation_quote": "een eenvoudig geklede, conservatieve mennonitische dame"
+      },
+      {
+        "location": "Paragraph beginning “Een jeugdleider”",
+        "severity": "major",
+        "source_quote": "One youth leader writing home to Paraguay, while studying in Germany, wrote:",
+        "suggested_fix": "Clarify that he was studying in Germany, for example: “Een jeugdleider die tijdens zijn studie in Duitsland een brief naar Paraguay schreef, schreef:”.",
+        "translation_quote": "Een jeugdleider die vanuit Duitsland een brief naar Paraguay schreef, waar hij studeerde, schreef:"
+      }
+    ],
+    "findings_complete": true,
+    "passed": false,
+    "score": 92
+  }
+}

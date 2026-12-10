@@ -1,0 +1,32 @@
+{
+  "received_at": "2026-12-10T06:55:12+00:00",
+  "response": {
+    "content": "{\"findings\":[{\"location\":\"HTML, section 4, paragraph 2\",\"severity\":\"major\",\"source_quote\":\"we were rarely without someone extra in our home\",\"suggested_fix\":\"mais il y avait presque toujours quelqu’un d’autre chez nous\",\"translation_quote\":\"mais il y avait rarement quelqu’un de plus chez nous\"}],\"findings_complete\":true,\"passed\":false,\"score\":91}",
+    "content_bytes": 354,
+    "content_evidence_truncated": false,
+    "content_sha256": "2a1d988978ca8828c27dbdd42f6c51d1d1634376bb24ed4119e6b3fbb9197db4",
+    "finish_reason": "stop",
+    "model": "gpt-6-luna",
+    "outcome": "structured_response",
+    "provider_failure": null,
+    "usage": {
+      "completion_tokens": 432,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 338,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 7084,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 5981,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 7516
+    }
+  },
+  "review_attempts": 1,
+  "stage": "review1",
+  "translation_attempts": 1
+}

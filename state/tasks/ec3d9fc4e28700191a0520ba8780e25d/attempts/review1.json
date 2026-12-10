@@ -1,0 +1,32 @@
+{
+  "received_at": "2026-12-10T06:55:31+00:00",
+  "response": {
+    "content": "{\"findings\":[{\"location\":\"Opening paragraph, second paragraph\",\"severity\":\"minor\",\"source_quote\":\"“align ourselves to the teaching of Jesus”\",\"suggested_fix\":\"“ons aan die lering van Jesus onderwerp”\",\"translation_quote\":\"“ons by die lering van Jesus te skaar”\"}],\"findings_complete\":true,\"passed\":true,\"score\":98}",
+    "content_bytes": 326,
+    "content_evidence_truncated": false,
+    "content_sha256": "ddf6062981b7702c992f865adf071397403a04ed556afcbf266de7e3be299706",
+    "finish_reason": "stop",
+    "model": "gpt-6-luna",
+    "outcome": "structured_response",
+    "provider_failure": null,
+    "usage": {
+      "completion_tokens": 1015,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 920,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 15580,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 14477,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 16595
+    }
+  },
+  "review_attempts": 1,
+  "stage": "review1",
+  "translation_attempts": 1
+}

@@ -1,0 +1,28 @@
+{
+  "findings": [
+    {
+      "location": "Paragraf di bawah heading “Pemisahan”",
+      "severity": "major",
+      "source_quote": "“most Christians today will promptly reach for their favorite misquotation of Paul’s ministry to the Greeks and Jews”",
+      "suggested_fix": "Ganti bagian tersebut menjadi “kebanyakan orang Kristen sekarang akan segera mengutip secara keliru bagian yang mereka sukai tentang pelayanan Paulus kepada orang Yunani dan orang Yahudi” agar makna “misquotation” dan susunan kalimatnya tersampaikan dengan jelas.",
+      "translation_quote": "“kebanyakan orang Kristen sekarang akan segera mengutip salah secara favorit pelayanan Paulus kepada orang Yunani dan Yahudi”"
+    },
+    {
+      "location": "Bagian “Biblical principles summed up in three biblical words,” paragraf pengantar kutipan 1 Timotius 2:8-10 dan paragraf sesudah kutipan",
+      "severity": "major",
+      "source_quote": "“shamefacedness” / “the women’s dress guidelines, such as shamefacedness and sobriety”",
+      "suggested_fix": "Gunakan istilah yang menyampaikan kesopanan atau sikap tahu malu dalam konteks pedoman berpakaian, misalnya “kesopanan” secara konsisten: “berhias, kesopanan, dan kesederhanaan.”",
+      "translation_quote": "“rasa malu” / “pedoman berpakaian bagi perempuan, seperti rasa malu dan kesederhanaan”"
+    },
+    {
+      "location": "Paragraf rangkuman konsep sebelum daftar penerapan",
+      "severity": "major",
+      "source_quote": "“Shamefacedness and sobriety, as taking them at face value: i.e. shamefacedness and sobriety mean shamefacedness and sobriety.”",
+      "suggested_fix": "Terjemahkan istilah itu sebagai kesopanan atau sikap tahu malu, bukan sekadar perasaan malu; misalnya: “Kesopanan dan kesederhanaan, sebagaimana makna harfiahnya: kesopanan dan kesederhanaan berarti kesopanan dan kesederhanaan.”",
+      "translation_quote": "“Rasa malu dan kesederhanaan, sebagaimana makna harfiahnya: yaitu, rasa malu dan kesederhanaan berarti rasa malu dan kesederhanaan.”"
+    }
+  ],
+  "outcome": "quality_rejection",
+  "reason": null,
+  "stage": "review1"
+}

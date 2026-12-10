@@ -1,0 +1,56 @@
+{
+  "findings": [
+    {
+      "location": "Παράγραφος για τις εκκλησίες που παρακολουθούσαν, Kathleen",
+      "severity": "major",
+      "source_quote": "but not one ever taught on divorce/remarriage, modest apparel, or the dangers of “eternal security” teachings.",
+      "suggested_fix": "...αλλά καμία δεν δίδαξε ποτέ για το διαζύγιο και τον νέο γάμο, τη σεμνή ενδυμασία ή τους κινδύνους των διδασκαλιών περί «αιώνιας ασφάλειας».",
+      "translation_quote": "αλλά καμία δεν δίδαξε ποτέ για το διαζύγιο και τον νέο γάμο, την σεμνή ενδυμασία ή τους κινδύνους των διδασκαλιών περί «αιώνιας ασφάλειας»."
+    },
+    {
+      "location": "Παράγραφος για την κατασκήνωση και την «αποδοχή του Ιησού», Joanne",
+      "severity": "major",
+      "source_quote": "she helped “lead me to Christ.”",
+      "suggested_fix": "εκείνη με βοήθησε να «οδηγηθώ στον Χριστό».",
+      "translation_quote": "εκείνη με βοήθησε να «έρθω στον Χριστό»."
+    },
+    {
+      "location": "Παράγραφος για την κατασκήνωση και την «αποδοχή του Ιησού», Joanne",
+      "severity": "major",
+      "source_quote": "Could He split up and go into other hearts too?",
+      "suggested_fix": "Μπορούσε να διαιρεθεί και να πάει και σε άλλες καρδιές;",
+      "translation_quote": "Μπορούσε να χωριστεί και να πάει και σε άλλες καρδιές;"
+    },
+    {
+      "location": "Παράγραφος για τον γάμο με τον Bobby, Joanne",
+      "severity": "major",
+      "source_quote": "I did not intend to date, but for some reason I went ahead and did it anyway.",
+      "suggested_fix": "Δεν είχα σκοπό να βγω ραντεβού, αλλά για κάποιον λόγο προχώρησα και το έκανα παρ’ όλα αυτά.",
+      "translation_quote": "Δεν είχα σκοπό να βγω ραντεβού, αλλά για κάποιον λόγο το έκανα τελικά."
+    },
+    {
+      "location": "Παράγραφος για τη μελέτη της Ρωμαίους 7, Joanne",
+      "severity": "major",
+      "source_quote": "she is in adultery with that person.",
+      "suggested_fix": "μοιχεύει με εκείνον τον άνθρωπο.",
+      "translation_quote": "μοιχεύεται μαζί του."
+    },
+    {
+      "location": "Παράγραφος για την εκπαίδευση στο σπίτι, Joanne",
+      "severity": "major",
+      "source_quote": "I was the minority in every group we visited.",
+      "suggested_fix": "ήμουν η μειοψηφία σε κάθε ομάδα που επισκεπτόμασταν.",
+      "translation_quote": "ήμουν η εξαίρεση σε κάθε ομάδα που επισκεπτόμασταν."
+    },
+    {
+      "location": "Παράγραφος για την εκκλησία της Monett, Joanne",
+      "severity": "major",
+      "source_quote": "and “Teaching them to observe all things whatsoever I have commanded you.”",
+      "suggested_fix": "και να «τους διδάσκει να τηρούν όλα όσα σας έχω παραγγείλει».",
+      "translation_quote": "και να «τους διδάσκει να τηρούν όλα όσα σας παρήγγειλα»."
+    }
+  ],
+  "outcome": "quality_rejection",
+  "reason": null,
+  "stage": "review1"
+}

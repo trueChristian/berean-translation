@@ -1,0 +1,32 @@
+{
+  "received_at": "2026-12-10T06:54:54+00:00",
+  "response": {
+    "content": "{\"findings\":[{\"location\":\"인용문, 출애굽기 12:13\",\"severity\":\"major\",\"source_quote\":\"“and the plague shall not be upon you to destroy you, when I smite the land of Egypt”\",\"suggested_fix\":\"“내가 이집트 땅을 칠 때에 너희를 멸하려는 재앙이 너희에게 닥치지 아니하리라”로 고쳐, 재앙이 너희에게 닥치지 않는다는 뜻을 분명히 해 주세요.\",\"translation_quote\":\"“내가 이집트 땅을 칠 때에 재앙이 너희에게 내려 너희를 멸하지 못하리라”\"}],\"findings_complete\":true,\"passed\":false,\"score\":93}",
+    "content_bytes": 582,
+    "content_evidence_truncated": false,
+    "content_sha256": "ad04482dd9716db62cff2533b5e82b70c90117726895588d8e1f96e2156246ba",
+    "finish_reason": "stop",
+    "model": "gpt-6-luna",
+    "outcome": "structured_response",
+    "provider_failure": null,
+    "usage": {
+      "completion_tokens": 797,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 614,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 2194,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 1091,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 2991
+    }
+  },
+  "review_attempts": 1,
+  "stage": "review1",
+  "translation_attempts": 1
+}

@@ -1,0 +1,21 @@
+{
+  "findings": [
+    {
+      "location": "Paragraph 2",
+      "severity": "minor",
+      "source_quote": "“During the Dark Ages (c. 5th–15th centuries)”",
+      "suggested_fix": "«I middelalderen (omtrent fra 500- til 1400-tallet)»",
+      "translation_quote": "«I middelalderen (omtrent 500–1500-tallet)»"
+    },
+    {
+      "location": "Paragraph 6",
+      "severity": "minor",
+      "source_quote": "“Our British friends have no like-minded believers to fellowship with.”",
+      "suggested_fix": "«Våre britiske venner har ingen likesinnede troende å ha fellesskap med.»",
+      "translation_quote": "«Våre britiske venner har ingen trosfeller å ha fellesskap med.»"
+    }
+  ],
+  "outcome": "quality_pass",
+  "reason": null,
+  "stage": "review1"
+}

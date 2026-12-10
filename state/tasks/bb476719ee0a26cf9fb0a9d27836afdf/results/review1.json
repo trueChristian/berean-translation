@@ -1,0 +1,52 @@
+{
+  "provenance": {
+    "model": "gpt-6-luna",
+    "request_id": "2808f52c-0671-4613-9c51-9b31eb5b111d",
+    "response_id": "chatcmpl-EtSHYgu3acM0Iw2tOAQghOnHJhyCd",
+    "usage": {
+      "completion_tokens": 1204,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 748,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 4869,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 3766,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 6073
+    }
+  },
+  "received_at": "2026-12-10T06:55:09+00:00",
+  "result": {
+    "findings": [
+      {
+        "location": "Poem, stanza beginning “The fulness of thy grace receive”",
+        "severity": "major",
+        "source_quote": "“The fulness of thy grace receive, / And simply to thy glory live; / Strongly reflect the light divine, / And in a land of darkness shine.”",
+        "suggested_fix": "«Пусть они примут полноту Твоей благодати, / И просто живут во славу Твою; / Ярко отражают божественный свет / И сияют в стране тьмы.»",
+        "translation_quote": "«Прими полноту Твоей благодати / И живи лишь во славу Твою; / Ярко отражай божественный свет / И сияй в стране тьмы.»"
+      },
+      {
+        "location": "Poem, stanza beginning “Jesus, from whom all blessings flow”",
+        "severity": "minor",
+        "source_quote": "“If now thy Spirit moves my breast”",
+        "suggested_fix": "«Если ныне Дух Твой волнует моё сердце»",
+        "translation_quote": "«Если ныне Дух Твой движет моей грудью»"
+      },
+      {
+        "location": "Poem, stanza beginning “The few that truly call thee Lord”",
+        "severity": "minor",
+        "source_quote": "“The few that truly call thee Lord, / And wait thy sanctifying word, / And thee their utmost Savior own, / Unite, and perfect them in one.”",
+        "suggested_fix": "«Тех немногих, кто истинно называет Тебя Господом, / Ожидает Твоего освящающего слова / И признаёт Тебя своим совершенным Спасителем, / Объедини и доведи до единства.»",
+        "translation_quote": "«Немногих, кто истинно называет Тебя Господом, / Ожидает Твоего освящающего слова / И признаёт Тебя своим совершенным Спасителем, / Объедини и усовершенствуй в единстве.»"
+      }
+    ],
+    "findings_complete": true,
+    "passed": false,
+    "score": 92
+  }
+}

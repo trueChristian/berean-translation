@@ -1,0 +1,21 @@
+{
+  "findings": [
+    {
+      "location": "Первый абзац цитаты",
+      "severity": "minor",
+      "source_quote": "“Take any words in the New Testament and forget everything except pledging yourself to act accordingly.”",
+      "suggested_fix": "«Возьмите любые слова из Нового Завета и забудьте обо всём, кроме обязательства поступать в соответствии с ними».",
+      "translation_quote": "«Возьмите любые слова из Нового Завета и забудьте обо всём, кроме обещания поступать соответственно»."
+    },
+    {
+      "location": "Второй абзац цитаты",
+      "severity": "minor",
+      "source_quote": "“Herein lies the real place of Christian scholarship.”",
+      "suggested_fix": "«В этом и состоит подлинная роль христианской учёности».",
+      "translation_quote": "«В этом и состоит подлинное место христианской учёности»."
+    }
+  ],
+  "outcome": "complete",
+  "reason": null,
+  "stage": "terminal"
+}

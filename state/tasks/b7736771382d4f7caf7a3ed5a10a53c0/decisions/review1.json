@@ -1,0 +1,21 @@
+{
+  "findings": [
+    {
+      "location": "마지막 문단",
+      "severity": "major",
+      "source_quote": "whether it may not be possible that this very moment you are already a castaway.",
+      "suggested_fix": "그리고 존경과 겸손을 담아, 그러나 깊이 살피며, 듣는 여러분에게 묻습니다. 바로 지금 이 순간 여러분이 이미 버림받은 사람일 수도 있지 않겠습니까?",
+      "translation_quote": "바로 지금 이 순간 여러분은 이미 버림받은 사람이 아닐 수도 있겠습니까?"
+    },
+    {
+      "location": "두 번째 문단 첫 문장",
+      "severity": "minor",
+      "source_quote": "Paul was too eager and too practical a man to dally with a bogy dread.",
+      "suggested_fix": "바울은 근거 없는 두려움에 한가로이 빠져 있을 만큼 열의가 부족하거나 현실 감각이 없는 사람이 아니었습니다.",
+      "translation_quote": "바울은 근거 없는 두려움에 한가로이 사로잡혀 있을 만큼 열의가 부족하거나 비현실적인 사람이 아니었습니다."
+    }
+  ],
+  "outcome": "quality_rejection",
+  "reason": null,
+  "stage": "review1"
+}

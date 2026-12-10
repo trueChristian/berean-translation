@@ -1,0 +1,21 @@
+{
+  "findings": [
+    {
+      "location": "Цитата, Втор. 32:28",
+      "severity": "minor",
+      "source_quote": "For they are a nation void of counsel",
+      "suggested_fix": "Ибо это народ, лишенный совета",
+      "translation_quote": "Ибо это народ, потерявший рассудок"
+    },
+    {
+      "location": "Цитата, Втор. 32:34",
+      "severity": "minor",
+      "source_quote": "Is not this laid up in store with me",
+      "suggested_fix": "Не хранится ли это у Меня",
+      "translation_quote": "Не сокрыто ли это у Меня"
+    }
+  ],
+  "outcome": "quality_pass",
+  "reason": null,
+  "stage": "review1"
+}

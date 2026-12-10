@@ -1,0 +1,38 @@
+{
+  "provenance": {
+    "model": "gpt-6-luna",
+    "request_id": "9af839c0-fcfa-427a-a105-6934dca44171",
+    "response_id": "chatcmpl-EtSHgJXcZmUaj1kNDrkDhTd0EBEjX",
+    "usage": {
+      "completion_tokens": 698,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 610,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 3696,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 2593,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 4394
+    }
+  },
+  "received_at": "2026-12-10T06:55:25+00:00",
+  "result": {
+    "findings": [
+      {
+        "location": "First paragraph",
+        "severity": "minor",
+        "source_quote": "“the world-leading capitalist country”",
+        "suggested_fix": "« le premier pays capitaliste du monde »",
+        "translation_quote": "« le pays capitaliste le plus puissant du monde »"
+      }
+    ],
+    "findings_complete": true,
+    "passed": true,
+    "score": 98
+  }
+}

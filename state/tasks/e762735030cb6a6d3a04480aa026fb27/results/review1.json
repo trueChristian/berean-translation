@@ -1,0 +1,38 @@
+{
+  "provenance": {
+    "model": "gpt-6-luna",
+    "request_id": "acebaf52-f7dd-4b90-830d-e4597e4d67fc",
+    "response_id": "chatcmpl-EtSI6PVbW7lmzaWAsyHLHdSBhTVzM",
+    "usage": {
+      "completion_tokens": 341,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 256,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 1546,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 443,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 1887
+    }
+  },
+  "received_at": "2026-12-10T06:55:29+00:00",
+  "result": {
+    "findings": [
+      {
+        "location": "Poem, stanza 3, line 1",
+        "severity": "minor",
+        "source_quote": "And in this my bound liberty,",
+        "suggested_fix": "E, nessa minha liberdade cativa,",
+        "translation_quote": "E, nessa minha liberdade limitada,"
+      }
+    ],
+    "findings_complete": true,
+    "passed": true,
+    "score": 98
+  }
+}

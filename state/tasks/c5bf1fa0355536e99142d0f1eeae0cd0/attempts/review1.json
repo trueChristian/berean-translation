@@ -1,0 +1,32 @@
+{
+  "received_at": "2026-12-10T06:55:13+00:00",
+  "response": {
+    "content": "{\"findings\":[{\"location\":\"List of names given to non-physical power\",\"severity\":\"minor\",\"source_quote\":\"Vital Force<br>Life Force\",\"suggested_fix\":\"Translate the first item as “Vitale krag” and retain “Lewenskrag” for the second, preserving the distinction between the two source terms.\",\"translation_quote\":\"Lewenskrag<br>Lewenskrag\"}],\"findings_complete\":true,\"passed\":true,\"score\":99}",
+    "content_bytes": 395,
+    "content_evidence_truncated": false,
+    "content_sha256": "19c222e164f93b33a75ae38705f143a9c7ee80dfcf807e0ace72d667ea8ee0ec",
+    "finish_reason": "stop",
+    "model": "gpt-6-luna",
+    "outcome": "structured_response",
+    "provider_failure": null,
+    "usage": {
+      "completion_tokens": 498,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 389,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 8694,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 7591,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 9192
+    }
+  },
+  "review_attempts": 1,
+  "stage": "review1",
+  "translation_attempts": 1
+}

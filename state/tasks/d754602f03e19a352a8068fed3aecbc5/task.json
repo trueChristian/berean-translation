@@ -5,7 +5,6 @@
   "autonomous_recovery": false,
   "base_html_sha256": null,
   "base_metadata_sha256": null,
-  "batch": "ff95c1005eaf495997468fd01ceed572",
   "campaign": "auto-725977ced2a7c5eebc4bb0c3fc8f43fbb49aa118d9149281493c80181b690ca7",
   "created_at": "2026-12-04T11:24:16+00:00",
   "events": [
@@ -28,10 +27,38 @@
         },
         "total_tokens": 20857
       }
+    },
+    {
+      "model": "gpt-6-luna",
+      "stage": "review1",
+      "usage": {
+        "completion_tokens": 1671,
+        "completion_tokens_details": {
+          "accepted_prediction_tokens": 0,
+          "audio_tokens": 0,
+          "reasoning_tokens": 1472,
+          "rejected_prediction_tokens": 0
+        },
+        "prompt_tokens": 21211,
+        "prompt_tokens_details": {
+          "audio_tokens": 0,
+          "cache_write_tokens": 20108,
+          "cached_tokens": 1100
+        },
+        "total_tokens": 22882
+      }
     }
   ],
   "failure_kind": "structured_response",
-  "findings": [],
+  "findings": [
+    {
+      "location": "본문, ‘원수들이 일어나다’ 절의 마지막 문단",
+      "severity": "major",
+      "source_quote": "The salvation of the Moravian teachers brought conversion and power over sin, while drunks were lying at the door of their retractors.",
+      "suggested_fix": "모라비아 선교사들이 전한 구원은 개종과 죄를 이기는 능력을 가져왔지만, 그들을 비난하는 사람들의 문 앞에는 술 취한 이들이 누워 있었습니다.",
+      "translation_quote": "모라비아 교사들의 구원은 회개와 죄를 이기는 능력을 가져왔지만, 그들을 비난하는 사람들의 문 앞에는 술 취한 이들이 누워 있었습니다."
+    }
+  ],
   "id": "d754602f03e19a352a8068fed3aecbc5",
   "issue_id": "e4a7fc78-9aac-5bb1-9566-12c2a6c03eff",
   "language": "kor",
@@ -120,11 +147,13 @@
     }
   },
   "protected": false,
+  "quality_score": 94,
   "rejection_reason": "Audit the full candidate against the authoritative English and substantiate each finding",
   "review_attempts": 1,
   "review_model": "gpt-6-luna",
+  "review_model_actual": "gpt-6-luna",
   "source_snapshot": "state/sources/7fa74643a185b38a2d7a64c79a1a7965adb50df20f5312cec9bb3d36b378408f.json",
-  "stage": "review1",
+  "stage": "correct",
   "stage_budget": {
     "initial_stage": "translate",
     "max_candidate_bytes": 120000,
@@ -138,7 +167,7 @@
     "total_reserved_usd": 0.134505,
     "version": 1
   },
-  "status": "in_batch",
+  "status": "queued",
   "translation_attempts": 1,
   "translation_key": "eed3603d0fed5f5f897b2f9bf17691baed8dde0a87efb5d5343ffabb01551cbe",
   "translation_model_actual": "gpt-6-luna"

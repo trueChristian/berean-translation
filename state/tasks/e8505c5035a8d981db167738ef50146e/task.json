@@ -5,7 +5,6 @@
   "autonomous_recovery": false,
   "base_html_sha256": null,
   "base_metadata_sha256": null,
-  "batch": "ff95c1005eaf495997468fd01ceed572",
   "campaign": "auto-725977ced2a7c5eebc4bb0c3fc8f43fbb49aa118d9149281493c80181b690ca7",
   "created_at": "2026-12-04T11:24:15+00:00",
   "events": [
@@ -28,10 +27,39 @@
         },
         "total_tokens": 8184
       }
+    },
+    {
+      "model": "gpt-6-luna",
+      "stage": "review1",
+      "usage": {
+        "completion_tokens": 831,
+        "completion_tokens_details": {
+          "accepted_prediction_tokens": 0,
+          "audio_tokens": 0,
+          "reasoning_tokens": 599,
+          "rejected_prediction_tokens": 0
+        },
+        "prompt_tokens": 8538,
+        "prompt_tokens_details": {
+          "audio_tokens": 0,
+          "cache_write_tokens": 7435,
+          "cached_tokens": 1100
+        },
+        "total_tokens": 9369
+      }
     }
   ],
   "failure_kind": "structured_response",
-  "findings": [],
+  "findings": [
+    {
+      "location": "Part 2, paragraph beginning «Ora che ero certa...»",
+      "severity": "minor",
+      "source_quote": "I could certainly relate to being able to sing as it were a new song that no man could relate to except the hundred and forty and four thousand singles.",
+      "suggested_fix": "Sostituire «Riuscivo senz’altro a identificarmi con la possibilità di cantare un cantico nuovo a cui nessun uomo poteva unirsi, tranne i centoquarantaquattromila single» con «Riuscivo senz’altro a identificarmi con il cantare un cantico nuovo che nessun uomo, tranne i centoquarantaquattromila single, poteva comprendere».",
+      "translation_quote": "Riuscivo senz’altro a identificarmi con la possibilità di cantare un cantico nuovo a cui nessun uomo poteva unirsi, tranne i centoquarantaquattromila single."
+    }
+  ],
+  "finished_at": "2026-12-10T06:55:30+00:00",
   "id": "e8505c5035a8d981db167738ef50146e",
   "issue_id": "e0397047-e2ff-4ec0-bacc-8c286b979f15",
   "language": "ita",
@@ -120,9 +148,11 @@
     }
   },
   "protected": false,
+  "quality_score": 98,
   "rejection_reason": "Audit the full candidate against the authoritative English and substantiate each finding",
   "review_attempts": 1,
   "review_model": "gpt-6-luna",
+  "review_model_actual": "gpt-6-luna",
   "source_snapshot": "state/sources/82380ab9a313874358cba8b6ee9cc9943cd149b6bc363e7b9690928a02bdd670.json",
   "stage": "review1",
   "stage_budget": {
@@ -138,7 +168,7 @@
     "total_reserved_usd": 0.089914,
     "version": 1
   },
-  "status": "in_batch",
+  "status": "complete",
   "translation_attempts": 1,
   "translation_key": "d11b4848c1dffeaf8f6c02cf3139d337d3be47bf3a7bf27a06f69a5038aacbdd",
   "translation_model_actual": "gpt-6-luna"

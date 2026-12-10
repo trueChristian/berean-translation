@@ -1,0 +1,38 @@
+{
+  "provenance": {
+    "model": "gpt-6-luna",
+    "request_id": "d85316f1-90f8-4078-8e08-13f9a28ebb92",
+    "response_id": "chatcmpl-EtSHY9taEskbARpjhO98dTOkmoj5y",
+    "usage": {
+      "completion_tokens": 821,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 637,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 6515,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 5412,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 7336
+    }
+  },
+  "received_at": "2026-12-10T06:54:56+00:00",
+  "result": {
+    "findings": [
+      {
+        "location": "عنوان؛ مضمون کے پیراگراف 5، 6، 18، 19، 22، 25 اور آخری تصویر کا alt متن",
+        "severity": "major",
+        "source_quote": "“Joyful, Joyful, We Adore Thee”",
+        "suggested_fix": "ہر جگہ عنوان کو ایسا ترجمہ دیں جو خداوند کی شادمانی سے عبادت کا مفہوم دے، مثلاً ”شادمانی سے، شادمانی سے، ہم تیری پرستش کرتے ہیں“؛ اسی مفہوم کے مطابق عنوان اور آخری تصویر کا alt متن بھی درست کریں۔",
+        "translation_quote": "”اے خوشی، ہم تیری پرستش کرتے ہیں“"
+      }
+    ],
+    "findings_complete": true,
+    "passed": false,
+    "score": 93
+  }
+}

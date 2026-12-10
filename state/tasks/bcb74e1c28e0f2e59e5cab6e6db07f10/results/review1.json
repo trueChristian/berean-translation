@@ -1,0 +1,45 @@
+{
+  "provenance": {
+    "model": "gpt-6-luna",
+    "request_id": "07122b62-5d19-4fe1-9332-f8e5fa6e300d",
+    "response_id": "chatcmpl-EtSHOIiaCzW2U8GYoSc2w0hEAU6hc",
+    "usage": {
+      "completion_tokens": 1047,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 850,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 2703,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 1600,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 3750
+    }
+  },
+  "received_at": "2026-12-10T06:55:10+00:00",
+  "result": {
+    "findings": [
+      {
+        "location": "Stanza 2, second line",
+        "severity": "minor",
+        "source_quote": "Free to care for things above, offering heart and hands of love.",
+        "suggested_fix": "ऊपर की बातों की चिंता करने को स्वतंत्र",
+        "translation_quote": "ऊपर की बातों की चिंता करने को स्वतंत्र, प्रेम से हृदय और हाथ अर्पित करते हुए।"
+      },
+      {
+        "location": "Stanza 3, third line",
+        "severity": "minor",
+        "source_quote": "But positions of true honor, jewels kept with jealous care,",
+        "suggested_fix": "बल्कि सच्चे सम्मान के पद हैं, बड़ी सावधानी से सँभाले गए रत्न,",
+        "translation_quote": "बल्कि सच्चे सम्मान के पद हैं, ईर्ष्यापूर्वक सँभाले गए रत्न,"
+      }
+    ],
+    "findings_complete": true,
+    "passed": true,
+    "score": 97
+  }
+}

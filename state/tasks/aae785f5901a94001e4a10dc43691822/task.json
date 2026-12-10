@@ -5,7 +5,6 @@
   "autonomous_recovery": false,
   "base_html_sha256": null,
   "base_metadata_sha256": null,
-  "batch": "ff95c1005eaf495997468fd01ceed572",
   "campaign": "auto-725977ced2a7c5eebc4bb0c3fc8f43fbb49aa118d9149281493c80181b690ca7",
   "created_at": "2026-12-04T11:24:15+00:00",
   "events": [
@@ -28,10 +27,46 @@
         },
         "total_tokens": 2177
       }
+    },
+    {
+      "model": "gpt-6-luna",
+      "stage": "review1",
+      "usage": {
+        "completion_tokens": 888,
+        "completion_tokens_details": {
+          "accepted_prediction_tokens": 0,
+          "audio_tokens": 0,
+          "reasoning_tokens": 702,
+          "rejected_prediction_tokens": 0
+        },
+        "prompt_tokens": 2531,
+        "prompt_tokens_details": {
+          "audio_tokens": 0,
+          "cache_write_tokens": 1428,
+          "cached_tokens": 1100
+        },
+        "total_tokens": 3419
+      }
     }
   ],
   "failure_kind": "structured_response",
-  "findings": [],
+  "findings": [
+    {
+      "location": "HTML, poem 2, third line",
+      "severity": "minor",
+      "source_quote": "Single eye, single goal, singleness of heart and soul,",
+      "suggested_fix": "Foco único, objetivo único, coração e alma indivisos,",
+      "translation_quote": "Olhar único, objetivo único, coração e alma indivisos,"
+    },
+    {
+      "location": "HTML, Chorus, first line",
+      "severity": "minor",
+      "source_quote": "Be it therefore to Thine handmaid, Lord according to Thy Word,",
+      "suggested_fix": "Faça-se, pois, à Tua serva, Senhor, segundo a Tua Palavra;",
+      "translation_quote": "Seja feito, pois, à Tua serva, Senhor, segundo a Tua Palavra;"
+    }
+  ],
+  "finished_at": "2026-12-10T06:55:00+00:00",
   "id": "aae785f5901a94001e4a10dc43691822",
   "issue_id": "e0397047-e2ff-4ec0-bacc-8c286b979f15",
   "language": "por",
@@ -120,9 +155,11 @@
     }
   },
   "protected": false,
+  "quality_score": 98,
   "rejection_reason": "Audit the full candidate against the authoritative English and substantiate each finding",
   "review_attempts": 1,
   "review_model": "gpt-6-luna",
+  "review_model_actual": "gpt-6-luna",
   "source_snapshot": "state/sources/11213009bc4ea86629971a1345fd0d826852a196831daf345ed0f7d3a988456d.json",
   "stage": "review1",
   "stage_budget": {
@@ -138,7 +175,7 @@
     "total_reserved_usd": 0.086335,
     "version": 1
   },
-  "status": "in_batch",
+  "status": "complete",
   "translation_attempts": 1,
   "translation_key": "4e534a5d95c99d366da809d7ca5a5220ab345582fecbbdd22a04448b61bb96df",
   "translation_model_actual": "gpt-6-luna"

@@ -1,0 +1,21 @@
+{
+  "findings": [
+    {
+      "location": "Énumération des réalités spirituelles, phrase sur Romains 8",
+      "severity": "minor",
+      "source_quote": "“In Romans chapter 8 it speaks of a spiritual mindedness.”",
+      "suggested_fix": "« Dans le chapitre 8 de l’Épître aux Romains, elle parle d’un état d’esprit spirituel. »",
+      "translation_quote": "« Dans le chapitre 8 de l’Épître aux Romains, elle parle d’attitude spirituelle. »"
+    },
+    {
+      "location": "Analogie de l’exécuteur testamentaire",
+      "severity": "minor",
+      "source_quote": "“that executor is the one who mediates the will to those who are written in the will. He dispenses to those the things that are written in the will”",
+      "suggested_fix": "« cet exécuteur est celui qui transmet les dispositions du testament à ceux qui y sont nommés. Il leur distribue ce qui est prévu dans le testament. »",
+      "translation_quote": "« c’est lui qui exécute les dispositions du testament au profit de ceux qui y sont nommés. Il leur distribue les biens indiqués dans le testament. »"
+    }
+  ],
+  "outcome": "complete",
+  "reason": null,
+  "stage": "terminal"
+}

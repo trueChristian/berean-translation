@@ -1,0 +1,32 @@
+{
+  "received_at": "2026-12-10T06:55:07+00:00",
+  "response": {
+    "content": "{\"findings\":[{\"location\":\"Paragraph 4\",\"severity\":\"minor\",\"source_quote\":\"God, who feeds the sparrows.\",\"suggested_fix\":\"Replace „הציפורים” with „הדרורים” to preserve the specific reference to sparrows.\",\"translation_quote\":\"באלוהים, המאכיל את הציפורים.\"}],\"findings_complete\":true,\"passed\":true,\"score\":98}",
+    "content_bytes": 353,
+    "content_evidence_truncated": false,
+    "content_sha256": "3e9930d6f7e127cadc3b958d13a148258eb3d355a22f85b31956b4f69de85e2b",
+    "finish_reason": "stop",
+    "model": "gpt-6-luna",
+    "outcome": "structured_response",
+    "provider_failure": null,
+    "usage": {
+      "completion_tokens": 859,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 757,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 3715,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 2612,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 4574
+    }
+  },
+  "review_attempts": 1,
+  "stage": "review1",
+  "translation_attempts": 1
+}

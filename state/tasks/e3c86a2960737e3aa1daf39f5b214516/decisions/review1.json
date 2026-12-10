@@ -1,0 +1,21 @@
+{
+  "findings": [
+    {
+      "location": "Prayer, opening paragraph",
+      "severity": "major",
+      "source_quote": "“anoint this day with your presence”",
+      "suggested_fix": "Byt ut ”välsigna denna dag med din närvaro” mot ”smörja denna dag med din närvaro” för att bevara predikantens uttryck.",
+      "translation_quote": "”välsigna denna dag med din närvaro”"
+    },
+    {
+      "location": "Citatet om dagen efter pingsten; även upprepningen i stycket som börjar ”Det är ett läromässigt uttalande”",
+      "severity": "major",
+      "source_quote": "“I will not leave you comfortless, Peter. I will come to you.” / “I will not leave you comfortless, I will come to you.”",
+      "suggested_fix": "Översätt ”comfortless” med ”utan tröst” i båda citaten, exempelvis ”Jag ska inte lämna er utan tröst, Petrus. Jag ska komma till er.” och ”Jag ska inte lämna er utan tröst, jag ska komma till er.”",
+      "translation_quote": "”Jag ska inte lämna er faderlösa, Petrus. Jag ska komma till er.” / ”Jag ska inte lämna er faderlösa, jag ska komma till er.”"
+    }
+  ],
+  "outcome": "quality_rejection",
+  "reason": null,
+  "stage": "review1"
+}

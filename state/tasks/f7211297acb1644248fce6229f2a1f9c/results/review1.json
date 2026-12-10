@@ -1,0 +1,38 @@
+{
+  "provenance": {
+    "model": "gpt-6-luna",
+    "request_id": "0f2e0d0b-c5f5-443d-95fb-e1e9f9864e21",
+    "response_id": "chatcmpl-EtSILsgBshkEAU2lUG9teO20UghGd",
+    "usage": {
+      "completion_tokens": 114,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 0,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 3645,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 2542,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 3759
+    }
+  },
+  "received_at": "2026-12-10T06:55:35+00:00",
+  "result": {
+    "findings": [
+      {
+        "location": "Laatste alinea",
+        "severity": "major",
+        "source_quote": "May your heart be lifted up with this issue of The Heartbeat of the Remnant!",
+        "suggested_fix": "Moge je hart worden opgebeurd door dit nummer van <em>The Heartbeat of the Remnant!</em>",
+        "translation_quote": "Moge dit nummer je hart verheffen! <em>The Heartbeat of the Remnant!</em>"
+      }
+    ],
+    "findings_complete": true,
+    "passed": false,
+    "score": 93
+  }
+}

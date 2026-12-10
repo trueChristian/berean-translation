@@ -1,0 +1,38 @@
+{
+  "provenance": {
+    "model": "gpt-6-luna",
+    "request_id": "0c24090b-027f-4a27-a8f2-7dec81b590a6",
+    "response_id": "chatcmpl-EtSHy0ySW4yy70UMskIXn82RVA5Fp",
+    "usage": {
+      "completion_tokens": 862,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 742,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 8113,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 7010,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 8975
+    }
+  },
+  "received_at": "2026-12-10T06:55:27+00:00",
+  "result": {
+    "findings": [
+      {
+        "location": "Moderation in Everything, paragraph 2",
+        "severity": "major",
+        "source_quote": "Only kings and nobles could have had the option to eat richer foods",
+        "suggested_fix": "왕과 귀족만 더 풍성하고 고급스러운 음식을 먹을 수 있었을 것이며",
+        "translation_quote": "왕과 귀족만 더 기름진 음식을 먹을 수 있었을 것이며"
+      }
+    ],
+    "findings_complete": true,
+    "passed": false,
+    "score": 96
+  }
+}

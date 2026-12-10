@@ -1,0 +1,14 @@
+{
+  "findings": [
+    {
+      "location": "Article paragraph, exchange about whether the blood was seen on the doorposts",
+      "severity": "major",
+      "source_quote": "He asked him if he had seen it there. He said no",
+      "suggested_fix": "Ρώτησε τον πατέρα του αν είχε δει το αίμα εκεί. Εκείνος είπε όχι",
+      "translation_quote": "Το ρώτησε αν το είχε δει εκεί. Εκείνος είπε όχι"
+    }
+  ],
+  "outcome": "quality_rejection",
+  "reason": null,
+  "stage": "review1"
+}

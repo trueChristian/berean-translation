@@ -1,0 +1,45 @@
+{
+  "provenance": {
+    "model": "gpt-6-luna",
+    "request_id": "53891fba-93a3-468a-a33f-270ecaed4f9e",
+    "response_id": "chatcmpl-EtSHMYxmJCj98GIx6tBbJac13c14i",
+    "usage": {
+      "completion_tokens": 846,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 639,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 15126,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 14023,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 15972
+    }
+  },
+  "received_at": "2026-12-10T06:55:05+00:00",
+  "result": {
+    "findings": [
+      {
+        "location": "1 Timoteo 2:9, cita bíblica",
+        "severity": "major",
+        "source_quote": "“not with broided hair”",
+        "suggested_fix": "Sustituir «no con peinados ostentosos» por «no con cabello trenzado» para conservar el elemento concreto de la cita fuente.",
+        "translation_quote": "«no con peinados ostentosos»"
+      },
+      {
+        "location": "Lista de aplicaciones, primer elemento",
+        "severity": "minor",
+        "source_quote": "If it is unzipped—zip it.",
+        "suggested_fix": "Cambiar «Si está desabrochado, abróchalo» por «Si tiene la cremallera abierta, ciérrala» para conservar la referencia a una cremallera.",
+        "translation_quote": "Si está desabrochado, abróchalo."
+      }
+    ],
+    "findings_complete": true,
+    "passed": false,
+    "score": 93
+  }
+}

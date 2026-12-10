@@ -1,0 +1,38 @@
+{
+  "provenance": {
+    "model": "gpt-6-luna",
+    "request_id": "7544a5b9-1b6a-4c1f-9eef-1c3303780556",
+    "response_id": "chatcmpl-EtSHaSEUJVzdM10DhgT192Bu4Xl7Q",
+    "usage": {
+      "completion_tokens": 746,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 657,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 2389,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 1286,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 3135
+    }
+  },
+  "received_at": "2026-12-10T06:54:58+00:00",
+  "result": {
+    "findings": [
+      {
+        "location": "Second poem, line 9",
+        "severity": "major",
+        "source_quote": "He was called a devil,",
+        "suggested_fix": "उसे शैतान कहा गया,",
+        "translation_quote": "उसे दुष्टात्मा कहा गया,"
+      }
+    ],
+    "findings_complete": true,
+    "passed": false,
+    "score": 94
+  }
+}

@@ -1,0 +1,32 @@
+{
+  "received_at": "2026-12-10T06:55:24+00:00",
+  "response": {
+    "content": "{\"findings\":[{\"location\":\"Lordship Teaching, final quoted paragraph\",\"severity\":\"major\",\"source_quote\":\"“There’s nothing wrong with ________, but whose voice are you hearing?”\",\"suggested_fix\":\"«Det er ikke noe galt med ________, men hvem sin stemme er det du hører på?»\",\"translation_quote\":\"«Det er ikke noe galt med ________, men hvis stemme hører du på?»\"}],\"findings_complete\":true,\"passed\":false,\"score\":94}",
+    "content_bytes": 427,
+    "content_evidence_truncated": false,
+    "content_sha256": "68583a73a9eaaee78d8a16b9ce19954c5ace04fe175c41812b2a62d759664f50",
+    "finish_reason": "stop",
+    "model": "gpt-6-luna",
+    "outcome": "structured_response",
+    "provider_failure": null,
+    "usage": {
+      "completion_tokens": 619,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 506,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 8318,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 7215,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 8937
+    }
+  },
+  "review_attempts": 1,
+  "stage": "review1",
+  "translation_attempts": 1
+}

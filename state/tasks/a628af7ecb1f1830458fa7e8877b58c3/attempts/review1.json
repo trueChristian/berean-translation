@@ -1,0 +1,32 @@
+{
+  "received_at": "2026-12-10T06:54:59+00:00",
+  "response": {
+    "content": "{\"findings\":[{\"location\":\"HTML, paragraph 2\",\"severity\":\"major\",\"source_quote\":\"“During the Dark Ages (c. 5th–15th centuries)”\",\"suggested_fix\":\"«في العصور المظلمة (نحو الفترة الممتدة من القرن الخامس إلى القرن الخامس عشر)»\",\"translation_quote\":\"«ففي العصور المظلمة (نحو القرنين الخامس والخامس عشر)»\"},{\"location\":\"HTML, paragraph 4, cited article title\",\"severity\":\"minor\",\"source_quote\":\"“An Inconvenient Revival”\",\"suggested_fix\":\"«نهضة روحية غير مريحة»\",\"translation_quote\":\"«نهضة روحية غير ملائمة»\"},{\"location\":\"HTML, final paragraph\",\"severity\":\"minor\",\"source_quote\":\"“Let us ‘be watchful, and strengthen the things which remain’”\",\"suggested_fix\":\"«لنكن ساهرين، ولنشدّد ما بقي»\",\"translation_quote\":\"«لنكن ساهرين، وشدّدوا ما بقي»\"}],\"findings_complete\":true,\"passed\":false,\"score\":92}",
+    "content_bytes": 1006,
+    "content_evidence_truncated": false,
+    "content_sha256": "65a3881eb8278990bc0c0b3fb9804d4738d41d62f8c9cf83cd0c2e605a225661",
+    "finish_reason": "stop",
+    "model": "gpt-6-luna",
+    "outcome": "structured_response",
+    "provider_failure": null,
+    "usage": {
+      "completion_tokens": 979,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 735,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 3539,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 2436,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 4518
+    }
+  },
+  "review_attempts": 1,
+  "stage": "review1",
+  "translation_attempts": 1
+}

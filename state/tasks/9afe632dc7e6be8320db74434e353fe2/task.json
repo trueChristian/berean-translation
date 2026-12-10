@@ -5,7 +5,6 @@
   "autonomous_recovery": false,
   "base_html_sha256": null,
   "base_metadata_sha256": null,
-  "batch": "ff95c1005eaf495997468fd01ceed572",
   "campaign": "auto-725977ced2a7c5eebc4bb0c3fc8f43fbb49aa118d9149281493c80181b690ca7",
   "created_at": "2026-12-04T11:24:17+00:00",
   "events": [
@@ -28,10 +27,46 @@
         },
         "total_tokens": 4918
       }
+    },
+    {
+      "model": "gpt-6-luna",
+      "stage": "review1",
+      "usage": {
+        "completion_tokens": 1001,
+        "completion_tokens_details": {
+          "accepted_prediction_tokens": 0,
+          "audio_tokens": 0,
+          "reasoning_tokens": 842,
+          "rejected_prediction_tokens": 0
+        },
+        "prompt_tokens": 5272,
+        "prompt_tokens_details": {
+          "audio_tokens": 0,
+          "cache_write_tokens": 4169,
+          "cached_tokens": 1100
+        },
+        "total_tokens": 6273
+      }
     }
   ],
   "failure_kind": "structured_response",
-  "findings": [],
+  "findings": [
+    {
+      "location": "Paragraf 1",
+      "severity": "minor",
+      "source_quote": "delivers from the guilt and power of sin",
+      "suggested_fix": "...membebaskan dari rasa bersalah dan kuasa dosa...",
+      "translation_quote": "membebaskan dari kesalahan dan kuasa dosa"
+    },
+    {
+      "location": "Paragraf 4",
+      "severity": "minor",
+      "source_quote": "will do everything that you want to have done in you",
+      "suggested_fix": "akan melakukan segala sesuatu yang ingin engkau alami dalam dirimu",
+      "translation_quote": "akan melakukan segala sesuatu yang ingin kaulakukan dalam dirimu"
+    }
+  ],
+  "finished_at": "2026-12-10T06:54:53+00:00",
   "id": "9afe632dc7e6be8320db74434e353fe2",
   "issue_id": "e4a7fc78-9aac-5bb1-9566-12c2a6c03eff",
   "language": "ind",
@@ -120,9 +155,11 @@
     }
   },
   "protected": false,
+  "quality_score": 98,
   "rejection_reason": "Audit the full candidate against the authoritative English and substantiate each finding",
   "review_attempts": 1,
   "review_model": "gpt-6-luna",
+  "review_model_actual": "gpt-6-luna",
   "source_snapshot": "state/sources/bfbeae5fd39af481761767e48b0a50f9db0a492dff486aeaa0383d376f449970.json",
   "stage": "review1",
   "stage_budget": {
@@ -138,7 +175,7 @@
     "total_reserved_usd": 0.088055,
     "version": 1
   },
-  "status": "in_batch",
+  "status": "complete",
   "translation_attempts": 1,
   "translation_key": "850926ba17e8070275b1a775fc07905107f9a396f0c46d539a047ce2950a25d5",
   "translation_model_actual": "gpt-6-luna"

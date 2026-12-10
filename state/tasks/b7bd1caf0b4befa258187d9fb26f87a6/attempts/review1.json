@@ -1,0 +1,32 @@
+{
+  "received_at": "2026-12-10T06:55:07+00:00",
+  "response": {
+    "content": "{\"findings\":[{\"location\":\"长篇读者来信，第1段\",\"severity\":\"major\",\"source_quote\":\"All of these people who are “saved,” yet have a disdain, if not an outright hatred, of the commands of Christ and His Apostles.\",\"suggested_fix\":\"请把我的名字加入你们的邮寄名单。我在保罗·格雷伯的葬礼上拿到了一份刊物。那一期登有《被劫持》一文，我读后便知道，这正是我一直在寻找的答案。所有这些已经“得救”的人，却蔑视基督和祂的使徒所吩咐的事，甚至公然憎恨这些诫命。\",\"translation_quote\":\"所有这些人都声称自己“得救”了，却蔑视基督和祂的使徒所吩咐的事，甚至公然憎恨这些诫命。\"}],\"findings_complete\":true,\"passed\":false,\"score\":93}",
+    "content_bytes": 774,
+    "content_evidence_truncated": false,
+    "content_sha256": "4f673f3e8b5bdb314501d1f72b8a1995768b25a5efac82c5c6cdfd0aed797476",
+    "finish_reason": "stop",
+    "model": "gpt-6-luna",
+    "outcome": "structured_response",
+    "provider_failure": null,
+    "usage": {
+      "completion_tokens": 930,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 691,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 3993,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 2890,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 4923
+    }
+  },
+  "review_attempts": 1,
+  "stage": "review1",
+  "translation_attempts": 1
+}

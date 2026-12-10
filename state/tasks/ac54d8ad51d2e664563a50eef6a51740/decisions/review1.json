@@ -1,0 +1,14 @@
+{
+  "findings": [
+    {
+      "location": "Myth 6, paragraph beginning «Сатана настолько широко внедрил…»",
+      "severity": "minor",
+      "source_quote": "“we ought to carefully examine health therapies from any source”",
+      "suggested_fix": "Исправить опечатку и согласование: «…тщательно проверять методы лечения, кем бы они ни рекомендовались, в том числе врачами и братьями и сёстрами по церкви»",
+      "translation_quote": "«…нам следует тщательно проверять методы лечения, кем бы они ни рекомендовалиcь, в том числе врачами…»"
+    }
+  ],
+  "outcome": "quality_pass",
+  "reason": null,
+  "stage": "review1"
+}

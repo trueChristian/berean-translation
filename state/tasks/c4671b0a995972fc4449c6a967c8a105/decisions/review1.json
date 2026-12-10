@@ -1,0 +1,28 @@
+{
+  "findings": [
+    {
+      "location": "Paragraph 3",
+      "severity": "major",
+      "source_quote": "a stable, wealthy grain miller",
+      "suggested_fix": "mtu aliyekuwa amejisimamisha vizuri na mwenye mali nyingi, aliyekuwa akisaga nafaka",
+      "translation_quote": "mnyakuzi wa nafaka aliyekuwa na shamba na mali nyingi"
+    },
+    {
+      "location": "Paragraph 3",
+      "severity": "major",
+      "source_quote": "following his Father’s footsteps as a Miller",
+      "suggested_fix": "akifuata nyayo za baba yake akiwa msagaji wa nafaka",
+      "translation_quote": "akifuata nyayo za Baba yake akiwa mnyakuzi"
+    },
+    {
+      "location": "Title and heading “The Cloistered Life”",
+      "severity": "minor",
+      "source_quote": "The Cloistered Life",
+      "suggested_fix": "Maisha ya Kujitenga katika Cloister",
+      "translation_quote": "Maisha ya Kifungo cha Kimonaki"
+    }
+  ],
+  "outcome": "quality_rejection",
+  "reason": null,
+  "stage": "review1"
+}

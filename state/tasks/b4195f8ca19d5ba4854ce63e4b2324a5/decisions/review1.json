@@ -1,0 +1,21 @@
+{
+  "findings": [
+    {
+      "location": "HTML, paragraph 2",
+      "severity": "minor",
+      "source_quote": "Herein lies the real place of Christian scholarship.",
+      "suggested_fix": "Di sinilah letak peran sebenarnya dari keilmuan Kristen.",
+      "translation_quote": "Di sinilah letak tujuan sebenarnya dari keilmuan Kristen."
+    },
+    {
+      "location": "HTML, paragraph 2",
+      "severity": "minor",
+      "source_quote": "without the Bible coming too close",
+      "suggested_fix": "tanpa Alkitab menjadi terlalu dekat",
+      "translation_quote": "tanpa membiarkan Alkitab mendekat terlalu dekat"
+    }
+  ],
+  "outcome": "quality_pass",
+  "reason": null,
+  "stage": "review1"
+}

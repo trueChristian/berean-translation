@@ -1,0 +1,45 @@
+{
+  "provenance": {
+    "model": "gpt-6-luna",
+    "request_id": "3afd4690-518e-4c9a-a627-dfb29c241a20",
+    "response_id": "chatcmpl-EtSHSezHqZL3GPp1qfoobmZq8eaoN",
+    "usage": {
+      "completion_tokens": 616,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 423,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 1901,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 798,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 2517
+    }
+  },
+  "received_at": "2026-12-10T06:55:09+00:00",
+  "result": {
+    "findings": [
+      {
+        "location": "HTML, blockquote",
+        "severity": "major",
+        "source_quote": "I could fall back on an all-knowing, unfailing Father",
+        "suggested_fix": "Replace «un Padre omnisciente e infalible» with «un Padre omnisciente que nunca falla» to preserve the sense of dependable faithfulness, rather than inability to err.",
+        "translation_quote": "un Padre omnisciente e infalible"
+      },
+      {
+        "location": "HTML, blockquote",
+        "severity": "minor",
+        "source_quote": "Although discouraged, these words came out",
+        "suggested_fix": "Replace «escribí estas palabras» with «aunque desanimado, surgieron estas palabras» to retain the sense that the words emerged, rather than stating simply that he wrote them.",
+        "translation_quote": "Aunque desanimado, escribí estas palabras"
+      }
+    ],
+    "findings_complete": true,
+    "passed": false,
+    "score": 92
+  }
+}

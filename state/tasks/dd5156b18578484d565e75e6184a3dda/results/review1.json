@@ -1,0 +1,38 @@
+{
+  "provenance": {
+    "model": "gpt-6-luna",
+    "request_id": "289bfb63-a84a-46cf-9bcf-5031a4e40435",
+    "response_id": "chatcmpl-EtSIGT28KAQXvF7HqLrFuG5wisAaf",
+    "usage": {
+      "completion_tokens": 1116,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 689,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 6832,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 5729,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 7948
+    }
+  },
+  "received_at": "2026-12-10T06:55:25+00:00",
+  "result": {
+    "findings": [
+      {
+        "location": "The “I will” list and the Fear section: Scripture references for Psalms 18:1, 18:3a, 39:1b, 52:9b, 56:3b, 56:4b, 69:30a, 77:11a, and 77:12",
+        "severity": "major",
+        "source_quote": "“–Psalm 18:1”; “–Psalm 18:3a”; “–Psalm 39:1b”; “–Psalm 52:9b”; “–Psalm 56:3b”; “–Psalm 56:4b”; “–Psalm 69:30a”; “–Psalm 77:11a”; “–Psalm 77:12”; and “–Psalm 56:3.”",
+        "suggested_fix": "Use the exact chapter and verse numbers printed in the source for these references: תהילים י״ח:א׳, י״ח:ג׳, ל״ט:א׳, נ״ב:ט׳, נ״ו:ג׳, נ״ו:ד׳, ס״ט:ל׳, ע״ז:י״א, ע״ז:י״ב, and נ״ו:ג׳, respectively. Preserve the source’s verse-letter qualifiers where present.",
+        "translation_quote": "The corresponding references are rendered as “תהילים י״ח:ב׳”; “תהילים י״ח:ד׳”; “תהילים ל״ט:ב׳”; “תהילים נ״ב:י״א”; “תהילים נ״ו:ד׳”; “תהילים נ״ו:ה׳”; “תהילים ס״ט:ל״א”; “תהילים ע״ז:י״ב”; “תהילים ע״ז:י״ג”; and “תהילים נ״ו:ד׳.”"
+      }
+    ],
+    "findings_complete": true,
+    "passed": false,
+    "score": 91
+  }
+}

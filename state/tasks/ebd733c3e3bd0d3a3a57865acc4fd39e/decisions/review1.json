@@ -1,0 +1,28 @@
+{
+  "findings": [
+    {
+      "location": "Bildunterschrift zum Bild der Fernheim-Kolonie",
+      "severity": "major",
+      "source_quote": "Gemeinnutz vor Eigennutz! (Roughly translated, “Community before self-interest.”)",
+      "suggested_fix": "Die Bildunterschrift um die fehlende Übersetzung ergänzen: „(sinngemäß übersetzt: ‚Gemeinschaftsnutzen vor Eigennutz.‘)“",
+      "translation_quote": "Gemeinnutz vor Eigennutz!"
+    },
+    {
+      "location": "Fußnote 17",
+      "severity": "major",
+      "source_quote": "“Emil Händiges offered his public repentance at the Fourth Mennonite World Conference in 1948.”",
+      "suggested_fix": "„Emil Händiges tat 1948 auf der Vierten Mennonitischen Weltkonferenz öffentlich Buße.“",
+      "translation_quote": "„Emil Händiges bekannte sich 1948 auf der Vierten Mennonitischen Weltkonferenz öffentlich schuldig.“"
+    },
+    {
+      "location": "Bildunterschrift zum Bild der Koppelschließe",
+      "severity": "minor",
+      "source_quote": "Nazi belt buckle",
+      "suggested_fix": "„Koppelschließe eines Nazi-Soldaten, mit der Aufschrift ‚Gott mit uns‘.“",
+      "translation_quote": "Eine Koppelschließe der Wehrmacht mit der Aufschrift „Gott mit uns“."
+    }
+  ],
+  "outcome": "quality_rejection",
+  "reason": null,
+  "stage": "review1"
+}

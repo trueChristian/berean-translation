@@ -1,0 +1,32 @@
+{
+  "received_at": "2026-12-10T06:54:59+00:00",
+  "response": {
+    "content": "{\"findings\":[{\"location\":\"The list of possible RAD behaviors, first bullet\",\"severity\":\"minor\",\"source_quote\":\"Resist comfort or affection, even when offered sincerely\",\"suggested_fix\":\"“Troos of liefdevolle toenadering weerstaan, selfs wanneer dit opreg aangebied word”\",\"translation_quote\":\"Gerief of liefdevolle toenadering weerstaan, selfs wanneer dit opreg aangebied word\"}],\"findings_complete\":true,\"passed\":true,\"score\":98}",
+    "content_bytes": 434,
+    "content_evidence_truncated": false,
+    "content_sha256": "242941506381e1dbfbc284bd2d224a0c1e818bd94f4e3cac91a6a03b4da6d8ed",
+    "finish_reason": "stop",
+    "model": "gpt-6-luna",
+    "outcome": "structured_response",
+    "provider_failure": null,
+    "usage": {
+      "completion_tokens": 780,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 664,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 9496,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 8393,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 10276
+    }
+  },
+  "review_attempts": 1,
+  "stage": "review1",
+  "translation_attempts": 1
+}

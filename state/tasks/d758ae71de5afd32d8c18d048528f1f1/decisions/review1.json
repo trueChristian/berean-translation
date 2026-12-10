@@ -1,0 +1,28 @@
+{
+  "findings": [
+    {
+      "location": "HTML, opening paragraph",
+      "severity": "major",
+      "source_quote": "The evil of yesterday is gone",
+      "suggested_fix": "Mabaya ya jana yamekwisha",
+      "translation_quote": "Uovu wa jana umepita"
+    },
+    {
+      "location": "Title",
+      "severity": "minor",
+      "source_quote": "One Stick at a Time",
+      "suggested_fix": "Kijiti Kimoja Baada ya Kingine",
+      "translation_quote": "Kijiti Kimoja kwa Wakati"
+    },
+    {
+      "location": "HTML, opening paragraph, father's instruction",
+      "severity": "minor",
+      "source_quote": "carry one stick at a time",
+      "suggested_fix": "beba kijiti kimoja baada ya kingine",
+      "translation_quote": "beba kijiti kimoja kwa wakati"
+    }
+  ],
+  "outcome": "quality_rejection",
+  "reason": null,
+  "stage": "review1"
+}

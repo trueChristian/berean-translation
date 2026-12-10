@@ -1,0 +1,38 @@
+{
+  "provenance": {
+    "model": "gpt-6-luna",
+    "request_id": "a5d551ac-1ede-4c6d-90cf-62ef9fa6aabc",
+    "response_id": "chatcmpl-EtSI6uWs25Z6cmyNdO5XNLU8hLv0X",
+    "usage": {
+      "completion_tokens": 674,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 512,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 11986,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 10883,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 12660
+    }
+  },
+  "received_at": "2026-12-10T06:55:04+00:00",
+  "result": {
+    "findings": [
+      {
+        "location": "HTML, paragraph beginning «Μέχρι το 1710»",
+        "severity": "major",
+        "source_quote": "“They sought and received a patent for 10,000 acres of this richly forested valley.”",
+        "suggested_fix": "«Ζήτησαν και έλαβαν τίτλο ιδιοκτησίας για 40.469 στρέμματα σε αυτή την πλούσια σε δάση κοιλάδα.»",
+        "translation_quote": "«Ζήτησαν και έλαβαν τίτλο ιδιοκτησίας για 10.000 άκρα σε αυτή την πλούσια σε δάση κοιλάδα.»"
+      }
+    ],
+    "findings_complete": true,
+    "passed": false,
+    "score": 92
+  }
+}

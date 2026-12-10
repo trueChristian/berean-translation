@@ -1,0 +1,32 @@
+{
+  "received_at": "2026-12-10T06:55:17+00:00",
+  "response": {
+    "content": "{\"findings\":[{\"location\":\"Sista stycket\",\"severity\":\"minor\",\"source_quote\":\"May the Lord be with all those that are concerned.\",\"suggested_fix\":\"Må Herren vara med alla som bryr sig.\",\"translation_quote\":\"Må Herren vara med alla dem som känner omsorg.\"}],\"findings_complete\":true,\"passed\":true,\"score\":98}",
+    "content_bytes": 308,
+    "content_evidence_truncated": false,
+    "content_sha256": "d29e240ab3b1683ebd4c49d82db6e09b427fe13664cd8d8049a39143288b83e5",
+    "finish_reason": "stop",
+    "model": "gpt-6-luna",
+    "outcome": "structured_response",
+    "provider_failure": null,
+    "usage": {
+      "completion_tokens": 765,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 670,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 3882,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 2779,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 4647
+    }
+  },
+  "review_attempts": 1,
+  "stage": "review1",
+  "translation_attempts": 1
+}

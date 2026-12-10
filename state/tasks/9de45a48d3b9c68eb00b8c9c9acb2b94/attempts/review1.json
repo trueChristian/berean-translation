@@ -1,0 +1,32 @@
+{
+  "received_at": "2026-12-10T06:54:54+00:00",
+  "response": {
+    "content": "{\"findings\":[{\"location\":\"Image alt text\",\"severity\":\"minor\",\"source_quote\":\"with an inset interior view\",\"suggested_fix\":\"Ein Zug fährt aus einem Tunnel in einem Berg; mit einer eingefügten Innenansicht des Tunnels\",\"translation_quote\":\"daneben eine Innenansicht des Tunnels\"}],\"findings_complete\":true,\"passed\":true,\"score\":99}",
+    "content_bytes": 331,
+    "content_evidence_truncated": false,
+    "content_sha256": "68b1bf163d5b5cdb22bb7305113317fe535c2f95f5396beff07ba4d00baf0053",
+    "finish_reason": "stop",
+    "model": "gpt-6-luna",
+    "outcome": "structured_response",
+    "provider_failure": null,
+    "usage": {
+      "completion_tokens": 631,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 533,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 1897,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 794,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 2528
+    }
+  },
+  "review_attempts": 1,
+  "stage": "review1",
+  "translation_attempts": 1
+}

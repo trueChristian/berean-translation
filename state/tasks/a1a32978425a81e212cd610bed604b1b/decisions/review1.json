@@ -1,0 +1,14 @@
+{
+  "findings": [
+    {
+      "location": "عنوان؛ مضمون کے پیراگراف 5، 6، 18، 19، 22، 25 اور آخری تصویر کا alt متن",
+      "severity": "major",
+      "source_quote": "“Joyful, Joyful, We Adore Thee”",
+      "suggested_fix": "ہر جگہ عنوان کو ایسا ترجمہ دیں جو خداوند کی شادمانی سے عبادت کا مفہوم دے، مثلاً ”شادمانی سے، شادمانی سے، ہم تیری پرستش کرتے ہیں“؛ اسی مفہوم کے مطابق عنوان اور آخری تصویر کا alt متن بھی درست کریں۔",
+      "translation_quote": "”اے خوشی، ہم تیری پرستش کرتے ہیں“"
+    }
+  ],
+  "outcome": "quality_rejection",
+  "reason": null,
+  "stage": "review1"
+}

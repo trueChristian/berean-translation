@@ -1,0 +1,38 @@
+{
+  "provenance": {
+    "model": "gpt-6-luna",
+    "request_id": "b9b9c84f-5060-41cc-bf02-09c2355b911e",
+    "response_id": "chatcmpl-EtSHMSuR9kb9rxHh53Ny8QKQJKQHD",
+    "usage": {
+      "completion_tokens": 859,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 740,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 7013,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 5910,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 7872
+    }
+  },
+  "received_at": "2026-12-10T06:55:03+00:00",
+  "result": {
+    "findings": [
+      {
+        "location": "List of David’s “I wills,” Psalm 52:9b",
+        "severity": "major",
+        "source_quote": "I will wait on thy name.",
+        "suggested_fix": "<li><em><strong>Nitalitegemea</strong> jina lako.</em> –Zaburi 52:9b</li>",
+        "translation_quote": "Nitalingojea jina lako."
+      }
+    ],
+    "findings_complete": true,
+    "passed": false,
+    "score": 94
+  }
+}

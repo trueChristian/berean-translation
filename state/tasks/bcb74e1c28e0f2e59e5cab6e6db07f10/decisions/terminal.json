@@ -1,0 +1,21 @@
+{
+  "findings": [
+    {
+      "location": "Stanza 2, second line",
+      "severity": "minor",
+      "source_quote": "Free to care for things above, offering heart and hands of love.",
+      "suggested_fix": "ऊपर की बातों की चिंता करने को स्वतंत्र",
+      "translation_quote": "ऊपर की बातों की चिंता करने को स्वतंत्र, प्रेम से हृदय और हाथ अर्पित करते हुए।"
+    },
+    {
+      "location": "Stanza 3, third line",
+      "severity": "minor",
+      "source_quote": "But positions of true honor, jewels kept with jealous care,",
+      "suggested_fix": "बल्कि सच्चे सम्मान के पद हैं, बड़ी सावधानी से सँभाले गए रत्न,",
+      "translation_quote": "बल्कि सच्चे सम्मान के पद हैं, ईर्ष्यापूर्वक सँभाले गए रत्न,"
+    }
+  ],
+  "outcome": "complete",
+  "reason": null,
+  "stage": "terminal"
+}

@@ -1,0 +1,38 @@
+{
+  "provenance": {
+    "model": "gpt-6-luna",
+    "request_id": "10b04095-9ad3-47de-a2e8-936450ef4c44",
+    "response_id": "chatcmpl-EtSHN2NFDUsP01P1MleWdqWQm1nkV",
+    "usage": {
+      "completion_tokens": 930,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 691,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 3993,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 2890,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 4923
+    }
+  },
+  "received_at": "2026-12-10T06:55:07+00:00",
+  "result": {
+    "findings": [
+      {
+        "location": "长篇读者来信，第1段",
+        "severity": "major",
+        "source_quote": "All of these people who are “saved,” yet have a disdain, if not an outright hatred, of the commands of Christ and His Apostles.",
+        "suggested_fix": "请把我的名字加入你们的邮寄名单。我在保罗·格雷伯的葬礼上拿到了一份刊物。那一期登有《被劫持》一文，我读后便知道，这正是我一直在寻找的答案。所有这些已经“得救”的人，却蔑视基督和祂的使徒所吩咐的事，甚至公然憎恨这些诫命。",
+        "translation_quote": "所有这些人都声称自己“得救”了，却蔑视基督和祂的使徒所吩咐的事，甚至公然憎恨这些诫命。"
+      }
+    ],
+    "findings_complete": true,
+    "passed": false,
+    "score": 93
+  }
+}

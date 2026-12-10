@@ -1,0 +1,38 @@
+{
+  "provenance": {
+    "model": "gpt-6-luna",
+    "request_id": "d939b7cb-48a0-445a-b2ab-8c60b119c929",
+    "response_id": "chatcmpl-EtSHObbSerVgcBWyWL2V5qqKigts6",
+    "usage": {
+      "completion_tokens": 1041,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 846,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 9092,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 7989,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 10133
+    }
+  },
+  "received_at": "2026-12-10T06:55:08+00:00",
+  "result": {
+    "findings": [
+      {
+        "location": "HTML body, “Prendere una decisione”, paragraph beginning “Il motivo principale”",
+        "severity": "major",
+        "source_quote": "“Getting one of these vaccines certainly would help to avoid those disease-induced problems along with the possibility that COVID could also cause some heart damage.”",
+        "suggested_fix": "Replace the final clause with wording that also connects vaccination to avoiding the possible COVID-related heart damage, for example: “Fare uno di questi vaccini aiuterebbe certamente a evitare questi problemi causati dalla malattia e anche i possibili danni al cuore causati dal COVID.”",
+        "translation_quote": "“Fare uno di questi vaccini aiuterebbe certamente a evitare questi problemi causati dalla malattia, oltre alla possibilità che il COVID provochi anche danni al cuore.”"
+      }
+    ],
+    "findings_complete": true,
+    "passed": false,
+    "score": 93
+  }
+}

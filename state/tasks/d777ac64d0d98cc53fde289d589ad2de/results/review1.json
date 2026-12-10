@@ -1,0 +1,38 @@
+{
+  "provenance": {
+    "model": "gpt-6-luna",
+    "request_id": "ca055360-1bb0-4e0a-88f3-16eb424b8896",
+    "response_id": "chatcmpl-EtSHpFQzdEslHmvkGgOhzVTeQrwPx",
+    "usage": {
+      "completion_tokens": 752,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 655,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 1983,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 880,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 2735
+    }
+  },
+  "received_at": "2026-12-10T06:55:22+00:00",
+  "result": {
+    "findings": [
+      {
+        "location": "Third poem, line 3",
+        "severity": "minor",
+        "source_quote": "For child, when they are lifted",
+        "suggested_fix": "কারণ, সন্তান, যখন সেগুলো সরিয়ে নেওয়া হয়",
+        "translation_quote": "কারণ, সন্তান, সেগুলো তুলে রাখলে"
+      }
+    ],
+    "findings_complete": true,
+    "passed": true,
+    "score": 98
+  }
+}

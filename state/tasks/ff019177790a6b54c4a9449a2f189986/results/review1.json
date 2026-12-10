@@ -1,0 +1,38 @@
+{
+  "provenance": {
+    "model": "gpt-6-luna",
+    "request_id": "540569a9-d049-4419-8e7a-161fc1dece03",
+    "response_id": "chatcmpl-EtSHg3ZM4JXJRY9AN1QEulHutEI0U",
+    "usage": {
+      "completion_tokens": 757,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 675,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 6116,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 5013,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 6873
+    }
+  },
+  "received_at": "2026-12-10T06:55:39+00:00",
+  "result": {
+    "findings": [
+      {
+        "location": "Alt text of the final image",
+        "severity": "minor",
+        "source_quote": "shape-note score",
+        "suggested_fix": "партитура в системе shape-note",
+        "translation_quote": "в нотной записи shape note"
+      }
+    ],
+    "findings_complete": true,
+    "passed": true,
+    "score": 98
+  }
+}

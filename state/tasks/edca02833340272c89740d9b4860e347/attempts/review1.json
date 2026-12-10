@@ -1,0 +1,32 @@
+{
+  "received_at": "2026-12-10T06:55:32+00:00",
+  "response": {
+    "content": "{\"findings\":[{\"location\":\"Article HTML, image 7 caption and concluding paragraph\",\"severity\":\"minor\",\"source_quote\":\"“Man got himself into a pit from which he could not escape.” / “a pit he could not escape from”\",\"suggested_fix\":\"Use “keluar dari” or “meloloskan diri dari” for “escape from,” rather than “menghindari.” For example: “Manusia membuat dirinya sendiri terjerumus ke dalam lubang yang tak dapat ia keluari.”\",\"translation_quote\":\"“Manusia membuat dirinya sendiri terjerumus ke dalam lubang yang tak dapat ia hindari.”\"}],\"findings_complete\":true,\"passed\":true,\"score\":98}",
+    "content_bytes": 617,
+    "content_evidence_truncated": false,
+    "content_sha256": "2cfa3d9caf578d46cfbfaa6e090c9056f98c89fe1227107303a6a9974165087e",
+    "finish_reason": "stop",
+    "model": "gpt-6-luna",
+    "outcome": "structured_response",
+    "provider_failure": null,
+    "usage": {
+      "completion_tokens": 1134,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 972,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 17296,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 16193,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 18430
+    }
+  },
+  "review_attempts": 1,
+  "stage": "review1",
+  "translation_attempts": 1
+}

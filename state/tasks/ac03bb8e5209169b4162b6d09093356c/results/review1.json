@@ -1,0 +1,38 @@
+{
+  "provenance": {
+    "model": "gpt-6-luna",
+    "request_id": "0f314a3f-6c95-4ce6-b197-dc435982b763",
+    "response_id": "chatcmpl-EtSIUcLDdM4If0bA6TmWYHnAEV4Ql",
+    "usage": {
+      "completion_tokens": 645,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 511,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 9194,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 8091,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 9839
+    }
+  },
+  "received_at": "2026-12-10T06:55:01+00:00",
+  "result": {
+    "findings": [
+      {
+        "location": "Citazione su John Huss, paragrafo del mulo sepolto",
+        "severity": "major",
+        "source_quote": "all arch-heretics stink pretty bad after they die",
+        "suggested_fix": "Sostituire «tutti gli arcinemici della fede puzzano parecchio dopo morti» con «tutti gli arci-eretici puzzano parecchio dopo morti».",
+        "translation_quote": "tutti gli arcinemici della fede puzzano parecchio dopo morti"
+      }
+    ],
+    "findings_complete": true,
+    "passed": false,
+    "score": 96
+  }
+}

@@ -1,0 +1,21 @@
+{
+  "findings": [
+    {
+      "location": "Paragraph beginning “I ask the question”",
+      "severity": "minor",
+      "source_quote": "“Have we been too distracted to see where we are”",
+      "suggested_fix": "“क्या हम यह देखने से चूकने जितने विचलित रहे हैं कि हम कहाँ हैं”",
+      "translation_quote": "“क्या हम यह देखने में इतने व्यस्त रहे हैं कि हम कहाँ हैं”"
+    },
+    {
+      "location": "Paragraph beginning “Sometimes a whole county”",
+      "severity": "minor",
+      "source_quote": "“Sometimes a whole county can be caught off guard”",
+      "suggested_fix": "“कभी-कभी पूरा काउंटी अचानक हमले का शिकार हो सकता है”",
+      "translation_quote": "“कभी-कभी पूरा देश अचानक हमले का शिकार हो सकता है”"
+    }
+  ],
+  "outcome": "complete",
+  "reason": null,
+  "stage": "terminal"
+}

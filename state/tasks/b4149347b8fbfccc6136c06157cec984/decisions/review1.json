@@ -1,0 +1,21 @@
+{
+  "findings": [
+    {
+      "location": "1 Timoteo 2:9, cita bíblica",
+      "severity": "major",
+      "source_quote": "“not with broided hair”",
+      "suggested_fix": "Sustituir «no con peinados ostentosos» por «no con cabello trenzado» para conservar el elemento concreto de la cita fuente.",
+      "translation_quote": "«no con peinados ostentosos»"
+    },
+    {
+      "location": "Lista de aplicaciones, primer elemento",
+      "severity": "minor",
+      "source_quote": "If it is unzipped—zip it.",
+      "suggested_fix": "Cambiar «Si está desabrochado, abróchalo» por «Si tiene la cremallera abierta, ciérrala» para conservar la referencia a una cremallera.",
+      "translation_quote": "Si está desabrochado, abróchalo."
+    }
+  ],
+  "outcome": "quality_rejection",
+  "reason": null,
+  "stage": "review1"
+}

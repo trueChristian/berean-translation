@@ -1,0 +1,21 @@
+{
+  "findings": [
+    {
+      "location": "HTML, paragraph beginning “Almost any song in praise of God…”",
+      "severity": "major",
+      "source_quote": "Songs such as <em>Praise to the Lord the Almighty</em> give praise to God for who He is",
+      "suggested_fix": "Ersätt med en svensk titel som motsvarar just hymnen “Praise to the Lord, the Almighty”, till exempel <em>Lova Herren, den mäktige konung</em>.",
+      "translation_quote": "Sånger som <em>Lova Herren, min själ</em> prisar Gud för den han är"
+    },
+    {
+      "location": "HTML, paragraph beginning “Almost any song in praise of God…”",
+      "severity": "minor",
+      "source_quote": "refocus my attention from the last-minute rush of supper preparations",
+      "suggested_fix": "Ändra till exempel till “riktar min uppmärksamhet bort från den hektiska sista minuten av middagsförberedelserna”.",
+      "translation_quote": "riktar min uppmärksamhet bort från den sista minuten av middagsförberedelserna"
+    }
+  ],
+  "outcome": "quality_rejection",
+  "reason": null,
+  "stage": "review1"
+}

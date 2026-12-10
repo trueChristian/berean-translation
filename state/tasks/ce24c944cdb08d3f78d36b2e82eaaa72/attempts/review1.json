@@ -1,0 +1,32 @@
+{
+  "received_at": "2026-12-10T06:55:18+00:00",
+  "response": {
+    "content": "{\"findings\":[{\"location\":\"Poem stanza beginning “In them let all mankind behold”\",\"severity\":\"minor\",\"source_quote\":\"“Mighty their envious woes to move, / A proverb of reproach - and love.”\",\"suggested_fix\":\"Pertahankan gagasan bahwa mereka membangkitkan kecemburuan para penentang dan menjadi buah bibir yang dicela sekaligus dikasihi; misalnya: “Sungguh membangkitkan iri hati para lawan mereka, / Menjadi buah bibir yang dicela—dan dikasihi.”\",\"translation_quote\":\"“Hingga kecemburuan mereka yang menderita bergolak, / Menjadi buah bibir yang mencela—dan mengasihi.”\"}],\"findings_complete\":true,\"passed\":true,\"score\":97}",
+    "content_bytes": 643,
+    "content_evidence_truncated": false,
+    "content_sha256": "720edc702a275638c281e1d7fadaee2289cc05e9eaf6ac29387396fad100ff78",
+    "finish_reason": "stop",
+    "model": "gpt-6-luna",
+    "outcome": "structured_response",
+    "provider_failure": null,
+    "usage": {
+      "completion_tokens": 1027,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 840,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 4905,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 3802,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 5932
+    }
+  },
+  "review_attempts": 1,
+  "stage": "review1",
+  "translation_attempts": 1
+}

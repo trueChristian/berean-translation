@@ -1,0 +1,14 @@
+{
+  "findings": [
+    {
+      "location": "HTML, stanza beginning “Une toda alma que olha para ti”",
+      "severity": "major",
+      "source_quote": "“Now, Lord, the glorious fullness give. / And all in all for ever live!”",
+      "suggested_fix": "“Agora, Senhor, concede a gloriosa plenitude. / E que todos vivam para sempre em ti, que és tudo em todos!”",
+      "translation_quote": "“Agora, Senhor, concede a gloriosa plenitude. / E vive para sempre em todos e em tudo!”"
+    }
+  ],
+  "outcome": "quality_rejection",
+  "reason": null,
+  "stage": "review1"
+}

@@ -1,0 +1,21 @@
+{
+  "findings": [
+    {
+      "location": "Poème, strophe 2, vers 7",
+      "severity": "major",
+      "source_quote": "Any of my heart’s desire, any of my first true love;",
+      "suggested_fix": "Aucun de mes désirs les plus profonds, aucun de mon premier véritable amour ;",
+      "translation_quote": "Aucun de mes désirs les plus profonds, aucun de mes premiers amours véritables ;"
+    },
+    {
+      "location": "Poème, strophe 1, vers 5",
+      "severity": "minor",
+      "source_quote": "Such an honor, such a calling for His humble handmaid fair,",
+      "suggested_fix": "Quel honneur, quelle vocation pour sa belle et humble servante !",
+      "translation_quote": "Quel honneur, quelle vocation pour son humble servante fidèle !"
+    }
+  ],
+  "outcome": "quality_rejection",
+  "reason": null,
+  "stage": "review1"
+}

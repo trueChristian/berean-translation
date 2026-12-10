@@ -1,0 +1,35 @@
+{
+  "findings": [
+    {
+      "location": "Premier paragraphe citant Malachie 4:5–6",
+      "severity": "major",
+      "source_quote": "“lest I come and smite the earth with a curse”",
+      "suggested_fix": "Remplacer « de peur que je ne vienne frapper le pays d’interdit » par « de peur que je ne vienne frapper le pays d’une malédiction ».",
+      "translation_quote": "« de peur que je ne vienne frapper le pays d’interdit »"
+    },
+    {
+      "location": "Paragraphe « Revenons à Malachie 4:6 »",
+      "severity": "major",
+      "source_quote": "“lest I come and smite the earth with a curse”",
+      "suggested_fix": "Remplacer « de peur que je ne vienne frapper le pays d’interdit » par « de peur que je ne vienne frapper le pays d’une malédiction ».",
+      "translation_quote": "« de peur que je ne vienne frapper le pays d’interdit »"
+    },
+    {
+      "location": "Citation de Proverbes 23:22–26",
+      "severity": "major",
+      "source_quote": "“let thine eyes observe my ways”",
+      "suggested_fix": "Remplacer « que tes yeux se plaisent dans mes voies » par « que tes yeux observent mes voies ».",
+      "translation_quote": "« que tes yeux se plaisent dans mes voies »"
+    },
+    {
+      "location": "Section 7, citation de Proverbes 23:26",
+      "severity": "major",
+      "source_quote": "“Let your eyes observe my ways”",
+      "suggested_fix": "Remplacer « Que tes yeux se plaisent dans mes voies » par « Que tes yeux observent mes voies ».",
+      "translation_quote": "« Que tes yeux se plaisent dans mes voies »"
+    }
+  ],
+  "outcome": "quality_rejection",
+  "reason": null,
+  "stage": "review1"
+}

@@ -1,0 +1,14 @@
+{
+  "findings": [
+    {
+      "location": "Dernière strophe, dernière ligne du poème",
+      "severity": "minor",
+      "source_quote": "“Shall with thy people live and die.”",
+      "suggested_fix": "Remplacer « et je / Vivre et mourir avec ton peuple » par « et je / vivrai et mourrai avec ton peuple. »",
+      "translation_quote": "« La parole est sortie de tes lèvres — et je<br>Vivre et mourir avec ton peuple. »"
+    }
+  ],
+  "outcome": "complete",
+  "reason": null,
+  "stage": "terminal"
+}

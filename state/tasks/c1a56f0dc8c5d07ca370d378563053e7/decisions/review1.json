@@ -1,0 +1,21 @@
+{
+  "findings": [
+    {
+      "location": "Prayer paragraph, phrase before (نشيد الأنشاد 1:4)",
+      "severity": "minor",
+      "source_quote": "O Thou, the Altogether Lovely One",
+      "suggested_fix": "يا كامل الجمال",
+      "translation_quote": "أيها الجميل بالكلية"
+    },
+    {
+      "location": "List item citing Zechariah 8:23",
+      "severity": "minor",
+      "source_quote": "The Gentiles shall say it of Israel.",
+      "suggested_fix": "ستقول الأمم ذلك عن إسرائيل.",
+      "translation_quote": "سيقول الأمم ذلك عن إسرائيل."
+    }
+  ],
+  "outcome": "quality_pass",
+  "reason": null,
+  "stage": "review1"
+}

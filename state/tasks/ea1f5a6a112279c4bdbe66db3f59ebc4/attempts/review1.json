@@ -1,0 +1,32 @@
+{
+  "received_at": "2026-12-10T06:55:30+00:00",
+  "response": {
+    "content": "{\"findings\":[{\"location\":\"Strofa 2, terzo verso\",\"severity\":\"minor\",\"source_quote\":\"Single eye, single goal, singleness of heart and soul,\",\"suggested_fix\":\"Un solo sguardo, un solo obiettivo, un cuore e un’anima indivisi,\",\"translation_quote\":\"Un solo sguardo, un solo obiettivo, un cuore e un’anima indivisi,\"}],\"findings_complete\":true,\"passed\":true,\"score\":98}",
+    "content_bytes": 368,
+    "content_evidence_truncated": false,
+    "content_sha256": "2f6ca530466b3574f84713f179427d93e588220f74183a1bf7e36fe3740912a1",
+    "finish_reason": "stop",
+    "model": "gpt-6-luna",
+    "outcome": "structured_response",
+    "provider_failure": null,
+    "usage": {
+      "completion_tokens": 989,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 868,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 2588,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 1485,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 3577
+    }
+  },
+  "review_attempts": 1,
+  "stage": "review1",
+  "translation_attempts": 1
+}

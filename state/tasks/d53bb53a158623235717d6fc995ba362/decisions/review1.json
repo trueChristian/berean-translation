@@ -1,0 +1,14 @@
+{
+  "findings": [
+    {
+      "location": "Цитата Притчей 23:22–26 и повтор цитаты в разделе «3. Купи истину.»",
+      "severity": "major",
+      "source_quote": "“Buy the truth, and sell it not; also wisdom, and instruction, and understanding.”",
+      "suggested_fix": "В обоих местах исправить цитату на: «Купи истину и не продавай ее; также приобретай мудрость, наставление и разум».",
+      "translation_quote": "«Купи истину, и не продавай мудрости, и учения, и разума»"
+    }
+  ],
+  "outcome": "quality_rejection",
+  "reason": null,
+  "stage": "review1"
+}

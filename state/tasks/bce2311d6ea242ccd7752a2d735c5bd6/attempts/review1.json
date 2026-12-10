@@ -1,0 +1,32 @@
+{
+  "received_at": "2026-12-10T06:55:10+00:00",
+  "response": {
+    "content": "{\"findings\":[{\"location\":\"Article paragraph, exchange about whether the blood was seen on the doorposts\",\"severity\":\"major\",\"source_quote\":\"He asked him if he had seen it there. He said no\",\"suggested_fix\":\"Ρώτησε τον πατέρα του αν είχε δει το αίμα εκεί. Εκείνος είπε όχι\",\"translation_quote\":\"Το ρώτησε αν το είχε δει εκεί. Εκείνος είπε όχι\"}],\"findings_complete\":true,\"passed\":false,\"score\":92}",
+    "content_bytes": 484,
+    "content_evidence_truncated": false,
+    "content_sha256": "987849f1fd7b8afaba78582b8d2cb14df1c5d31b5412165503b98b78358b0b97",
+    "finish_reason": "stop",
+    "model": "gpt-6-luna",
+    "outcome": "structured_response",
+    "provider_failure": null,
+    "usage": {
+      "completion_tokens": 967,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 842,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 2287,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 1184,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 3254
+    }
+  },
+  "review_attempts": 1,
+  "stage": "review1",
+  "translation_attempts": 1
+}

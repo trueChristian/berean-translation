@@ -1,0 +1,14 @@
+{
+  "findings": [
+    {
+      "location": "Lead, Psalm 91:1",
+      "severity": "major",
+      "source_quote": "“shall abide under the shadow of the Almighty”",
+      "suggested_fix": "Vervang “zal overnachten in de schaduw van de Almachtige” door “zal verblijven in de schaduw van de Almachtige”.",
+      "translation_quote": "“zal overnachten in de schaduw van de Almachtige”"
+    }
+  ],
+  "outcome": "quality_rejection",
+  "reason": null,
+  "stage": "review1"
+}

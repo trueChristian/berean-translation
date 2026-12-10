@@ -5,7 +5,6 @@
   "autonomous_recovery": false,
   "base_html_sha256": null,
   "base_metadata_sha256": null,
-  "batch": "ff95c1005eaf495997468fd01ceed572",
   "campaign": "auto-725977ced2a7c5eebc4bb0c3fc8f43fbb49aa118d9149281493c80181b690ca7",
   "created_at": "2026-12-04T11:24:16+00:00",
   "events": [
@@ -28,10 +27,45 @@
         },
         "total_tokens": 6717
       }
+    },
+    {
+      "model": "gpt-6-luna",
+      "stage": "review1",
+      "usage": {
+        "completion_tokens": 802,
+        "completion_tokens_details": {
+          "accepted_prediction_tokens": 0,
+          "audio_tokens": 0,
+          "reasoning_tokens": 566,
+          "rejected_prediction_tokens": 0
+        },
+        "prompt_tokens": 7071,
+        "prompt_tokens_details": {
+          "audio_tokens": 0,
+          "cache_write_tokens": 5968,
+          "cached_tokens": 1100
+        },
+        "total_tokens": 7873
+      }
     }
   ],
   "failure_kind": "structured_response",
-  "findings": [],
+  "findings": [
+    {
+      "location": "HTML paragraph 1",
+      "severity": "major",
+      "source_quote": "God has always had a called-out people, a chosen generation",
+      "suggested_fix": "ο Θεός είχε πάντοτε έναν λαό που είχε ξεχωρίσει για τον εαυτό Του, μια εκλεκτή γενιά",
+      "translation_quote": "ο Θεός είχε πάντοτε έναν λαό που τον κάλεσε κοντά Του, μια εκλεκτή γενιά"
+    },
+    {
+      "location": "HTML paragraph 17",
+      "severity": "minor",
+      "source_quote": "So I am just a meliorist, believing that He wills to make the world better",
+      "suggested_fix": "Είμαι λοιπόν απλώς ένας άνθρωπος που πιστεύει ότι ο κόσμος μπορεί να γίνει καλύτερος και ότι Εκείνος θέλει να τον κάνει καλύτερο",
+      "translation_quote": "Είμαι λοιπόν απλώς μελισιοδοξιστής, πιστεύω ότι Εκείνος θέλει να κάνει τον κόσμο καλύτερο"
+    }
+  ],
   "id": "dfdc8912bc291b92c3749677b9d8016f",
   "issue_id": "e0ce36a8-9040-4c54-94ea-6db6d0dcd0b7",
   "language": "ell",
@@ -120,11 +154,13 @@
     }
   },
   "protected": false,
+  "quality_score": 93,
   "rejection_reason": "Audit the full candidate against the authoritative English and substantiate each finding",
   "review_attempts": 1,
   "review_model": "gpt-6-luna",
+  "review_model_actual": "gpt-6-luna",
   "source_snapshot": "state/sources/0437db6cc1db869b331a5392207e00d8ec01408bcec23bf43a9edacef0057aba.json",
-  "stage": "review1",
+  "stage": "correct",
   "stage_budget": {
     "initial_stage": "translate",
     "max_candidate_bytes": 120000,
@@ -138,7 +174,7 @@
     "total_reserved_usd": 0.088409,
     "version": 1
   },
-  "status": "in_batch",
+  "status": "queued",
   "translation_attempts": 1,
   "translation_key": "eed2c8bf93aeb5a52905d52c3e22299274130809c8a7fdf4a1b3abc03a373a6b",
   "translation_model_actual": "gpt-6-luna"

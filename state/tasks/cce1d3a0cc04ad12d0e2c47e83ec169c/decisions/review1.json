@@ -1,0 +1,21 @@
+{
+  "findings": [
+    {
+      "location": "Absatz unter „Prüfungen des wahren Glaubens“, Einheit zu Jakobus 3",
+      "severity": "minor",
+      "source_quote": "This was a convicting session.",
+      "suggested_fix": "Diese Einheit führte uns zur Überführung.",
+      "translation_quote": "Diese Einheit ging uns zu Herzen."
+    },
+    {
+      "location": "Absatz unter „Lehre über die Herrschaft Christi“, Zitat zu Zerbruch",
+      "severity": "minor",
+      "source_quote": "many sought God on their knees for brokenness in response to this message.",
+      "suggested_fix": "Viele knieten nieder und baten Gott als Antwort auf diese Botschaft um Zerbruch.",
+      "translation_quote": "viele suchten als Antwort auf diese Botschaft auf den Knien Gott um Zerbruch."
+    }
+  ],
+  "outcome": "quality_pass",
+  "reason": null,
+  "stage": "review1"
+}

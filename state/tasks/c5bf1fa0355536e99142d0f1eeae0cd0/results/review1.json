@@ -1,0 +1,38 @@
+{
+  "provenance": {
+    "model": "gpt-6-luna",
+    "request_id": "61192816-2531-450b-b594-0442eb6c900d",
+    "response_id": "chatcmpl-EtSIqLaO7vKkjmFYCAMn5IlZRSRNM",
+    "usage": {
+      "completion_tokens": 498,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 389,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 8694,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 7591,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 9192
+    }
+  },
+  "received_at": "2026-12-10T06:55:13+00:00",
+  "result": {
+    "findings": [
+      {
+        "location": "List of names given to non-physical power",
+        "severity": "minor",
+        "source_quote": "Vital Force<br>Life Force",
+        "suggested_fix": "Translate the first item as “Vitale krag” and retain “Lewenskrag” for the second, preserving the distinction between the two source terms.",
+        "translation_quote": "Lewenskrag<br>Lewenskrag"
+      }
+    ],
+    "findings_complete": true,
+    "passed": true,
+    "score": 99
+  }
+}

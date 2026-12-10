@@ -1,0 +1,21 @@
+{
+  "findings": [
+    {
+      "location": "المقطع الأول، السطر الثاني",
+      "severity": "minor",
+      "source_quote": "Old maid, young maid, single ladies—no such titles in God’s Word.",
+      "suggested_fix": "للدقة، استخدمي «امرأة عانس، فتاة غير متزوجة، نساء غير متزوجات» بدلًا من «عذراء شابة»، التي تعني تحديدًا فتاة لم تمارس الجنس.",
+      "translation_quote": "عانس، عذراء شابة، نساء عازبات—لا وجود لمثل هذه الألقاب في كلمة الله."
+    },
+    {
+      "location": "المقطع الثاني، السطر الثالث",
+      "severity": "minor",
+      "source_quote": "Single eye, single goal, singleness of heart and soul,",
+      "suggested_fix": "استبدلي «عين واحدة» بتعبير يدل على وحدة التركيز، مثل «نظرة واحدة، هدف واحد، وحدة القلب والروح».",
+      "translation_quote": "عين واحدة، هدف واحد، وحدة القلب والروح،"
+    }
+  ],
+  "outcome": "complete",
+  "reason": null,
+  "stage": "terminal"
+}

@@ -1,0 +1,21 @@
+{
+  "findings": [
+    {
+      "location": "الفقرة الثانية",
+      "severity": "minor",
+      "source_quote": "Paul was too eager and too practical a man",
+      "suggested_fix": "كان بولس رجلًا شديد الحماسة وعمليًا جدًا",
+      "translation_quote": "كان بولس رجلًا شديد الحماسة والعملية"
+    },
+    {
+      "location": "الفقرة الأخيرة",
+      "severity": "minor",
+      "source_quote": "I ask you, my hearer",
+      "suggested_fix": "أسألك، أيها المستمع",
+      "translation_quote": "أسألكم يا سامعيّ"
+    }
+  ],
+  "outcome": "complete",
+  "reason": null,
+  "stage": "terminal"
+}

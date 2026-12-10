@@ -1,0 +1,38 @@
+{
+  "provenance": {
+    "model": "gpt-6-luna",
+    "request_id": "78ef126c-365f-42c7-a961-e816fdfeeafc",
+    "response_id": "chatcmpl-EtSHauWZyHlps9goJI7ENFzCxoBnL",
+    "usage": {
+      "completion_tokens": 1003,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 869,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 4865,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 3762,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 5868
+    }
+  },
+  "received_at": "2026-12-10T06:55:15+00:00",
+  "result": {
+    "findings": [
+      {
+        "location": "诗歌第24节第3行",
+        "severity": "minor",
+        "source_quote": "Mighty their envious woes to move,",
+        "suggested_fix": "请按原文印出的“woes”处理这一处，避免将其明确改成“仇敌”；可译作“足以触动嫉妒者的忧患”。",
+        "translation_quote": "他们能激起嫉妒者强烈的忧愤，"
+      }
+    ],
+    "findings_complete": true,
+    "passed": true,
+    "score": 97
+  }
+}

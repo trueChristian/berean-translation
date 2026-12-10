@@ -1,0 +1,21 @@
+{
+  "findings": [
+    {
+      "location": "Article paragraph, opening sentence",
+      "severity": "minor",
+      "source_quote": "the doorposts of her father’s house",
+      "suggested_fix": "Change „seines Vaters“ to „ihres Vaters“, preserving the pronoun in the source.",
+      "translation_quote": "an die Türpfosten des Hauses seines Vaters"
+    },
+    {
+      "location": "Title",
+      "severity": "minor",
+      "source_quote": "Is There BLOOD On The Doorpost?",
+      "suggested_fix": "Use the singular „Türpfosten“, for example: „Ist BLUT am Türpfosten?“",
+      "translation_quote": "Ist BLUT an den Türpfosten?"
+    }
+  ],
+  "outcome": "quality_pass",
+  "reason": null,
+  "stage": "review1"
+}

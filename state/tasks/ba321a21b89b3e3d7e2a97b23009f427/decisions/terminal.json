@@ -1,0 +1,21 @@
+{
+  "findings": [
+    {
+      "location": "Paragraph 5",
+      "severity": "minor",
+      "source_quote": "A nagging feeling of guilt settled over him at the thought of being so deceptive.",
+      "suggested_fix": "Replace «så utspekulert» with «så uærlig» to convey the deception in the source.",
+      "translation_quote": "En gnagende skyldfølelse meldte seg ved tanken på å være så utspekulert."
+    },
+    {
+      "location": "Paragraph 9",
+      "severity": "minor",
+      "source_quote": "“Johnny, why did you sign your mother’s name?”",
+      "suggested_fix": "Replace «skrev morens navn» with «signerte morens navn» to preserve that Leah is asking about signing the letter.",
+      "translation_quote": "«Johnny, hvorfor skrev du morens navn?»"
+    }
+  ],
+  "outcome": "complete",
+  "reason": null,
+  "stage": "terminal"
+}

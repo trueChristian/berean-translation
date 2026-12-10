@@ -1,0 +1,14 @@
+{
+  "findings": [
+    {
+      "location": "HTML, Part 1, opening paragraph",
+      "severity": "major",
+      "source_quote": "Only “odd” girls with “queer dispositions” didn’t marry.",
+      "suggested_fix": "لم تكن تتزوج إلا الفتيات «الغريبات» ذوات «الميول الشاذة».",
+      "translation_quote": "لم تكن تتزوج إلا الفتيات «الغريبات» ذوات «الميول الشاذة»."
+    }
+  ],
+  "outcome": "quality_rejection",
+  "reason": null,
+  "stage": "review1"
+}

@@ -1,0 +1,38 @@
+{
+  "provenance": {
+    "model": "gpt-6-luna",
+    "request_id": "d954ff5e-ca51-4249-8f46-f740d5945488",
+    "response_id": "chatcmpl-EtSHPPE3IaiYKScVeYBFJtGhbTQkI",
+    "usage": {
+      "completion_tokens": 923,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 818,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 2661,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 1558,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 3584
+    }
+  },
+  "received_at": "2026-12-10T06:55:12+00:00",
+  "result": {
+    "findings": [
+      {
+        "location": "시 3연, 4행",
+        "severity": "minor",
+        "source_quote": "How little I thought of the day I would die.",
+        "suggested_fix": "내가 죽을 날을 얼마나 염두에 두지 않았던가.",
+        "translation_quote": "내가 죽을 날을 얼마나 생각하지 않았던가."
+      }
+    ],
+    "findings_complete": true,
+    "passed": true,
+    "score": 98
+  }
+}

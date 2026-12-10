@@ -1,0 +1,38 @@
+{
+  "provenance": {
+    "model": "gpt-6-luna",
+    "request_id": "599db20e-8c79-4264-a6f2-0d6b71f09d33",
+    "response_id": "chatcmpl-EtSIKxTzYGWFi20fyEaHMnLtQi9CC",
+    "usage": {
+      "completion_tokens": 568,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 420,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 8392,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 7289,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 8960
+    }
+  },
+  "received_at": "2026-12-10T06:55:36+00:00",
+  "result": {
+    "findings": [
+      {
+        "location": "Liste der Bezeichnungen für nichtphysische Kräfte",
+        "severity": "minor",
+        "source_quote": "“Vital Energy … Vital Force … Life Force”",
+        "suggested_fix": "<strong>Lebensenergie<br>Lebenskraft<br>Universelle Energie<br>Angeborene Intelligenz<br>Heilkraft<br>Lebensenergie<br>Elektromagnetische Energie<br>Elektrizität<br>Meridiane<br>Chi</strong>",
+        "translation_quote": "“Lebensenergie … Lebenskraft … Heilkraft<br>Lebenskraft”"
+      }
+    ],
+    "findings_complete": true,
+    "passed": true,
+    "score": 99
+  }
+}

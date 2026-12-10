@@ -1,0 +1,32 @@
+{
+  "received_at": "2026-12-10T06:55:16+00:00",
+  "response": {
+    "content": "{\"findings\":[{\"location\":\"Article, paragraph beginning “Unge mennesker har skarpe og kvikke hoder”\",\"severity\":\"major\",\"source_quote\":\"A 44-year-old dad isn’t going to think at the same speed as an 18- or 20-year-old son is going to think.\",\"suggested_fix\":\"«En far på 44 år tenker ikke like raskt som en sønn på 18 eller 20 år.»\",\"translation_quote\":\"En far på 44 år tenker ikke like raskt som en sønn på 18 eller 20 år.\"}],\"findings_complete\":true,\"passed\":false,\"score\":99}",
+    "content_bytes": 494,
+    "content_evidence_truncated": false,
+    "content_sha256": "9be6f8eaf5a5ecf8a1512d1c5c5ce9de937d2919ba5791e34ee9a663efcd2aab",
+    "finish_reason": "stop",
+    "model": "gpt-6-luna",
+    "outcome": "structured_response",
+    "provider_failure": null,
+    "usage": {
+      "completion_tokens": 144,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 0,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 10681,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 9578,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 10825
+    }
+  },
+  "review_attempts": 1,
+  "stage": "review1",
+  "translation_attempts": 1
+}

@@ -1,0 +1,28 @@
+{
+  "findings": [
+    {
+      "location": "Article, paragraph beginning “Ikke lenge etter opplevde Shabasch…”",
+      "severity": "minor",
+      "source_quote": "“in the neighboring villages of Wachquatnach and Pachgatgoch”",
+      "suggested_fix": "Replace «nab landsbyene» with «nabolandsbyene».",
+      "translation_quote": "«i nab landsbyene Wachquatnach og Pachgatgoch»"
+    },
+    {
+      "location": "Article, paragraph beginning “Selv om de elsket landsbyen sin…”",
+      "severity": "minor",
+      "source_quote": "“Gnaddenhutten [shelters of grace]”",
+      "suggested_fix": "Correct the broken word to «nådens tilfluktssteder».",
+      "translation_quote": "«Gnaddenhutten [n ådens tilfluktssteder]»"
+    },
+    {
+      "location": "Article, paragraph beginning “Tschoop skulle aldri bli den samme igjen!”",
+      "severity": "minor",
+      "source_quote": "“The old drunken, carousing, self-centered warrior”",
+      "suggested_fix": "Use a grammatically parallel phrasing, for example «Den gamle, drukkenbolten, festløven og selvopptatte krigeren».",
+      "translation_quote": "«Den gamle, drukkenbolten, festløven og selvopptatte krigeren»"
+    }
+  ],
+  "outcome": "quality_pass",
+  "reason": null,
+  "stage": "review1"
+}

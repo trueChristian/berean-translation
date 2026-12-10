@@ -1,0 +1,32 @@
+{
+  "received_at": "2026-12-10T06:55:06+00:00",
+  "response": {
+    "content": "{\"findings\":[{\"location\":\"HTML, first body paragraph\",\"severity\":\"minor\",\"source_quote\":\"How wonderfully glorious it must be!\",\"suggested_fix\":\"Så vidunderlig herlig den må være!\",\"translation_quote\":\"Så underbart herlig det må være!\"}],\"findings_complete\":true,\"passed\":true,\"score\":99}",
+    "content_bytes": 293,
+    "content_evidence_truncated": false,
+    "content_sha256": "35c7ba2d0a2836a275b090816280a4d91a8c9740654bdb073ae3b830d93bcc6b",
+    "finish_reason": "stop",
+    "model": "gpt-6-luna",
+    "outcome": "structured_response",
+    "provider_failure": null,
+    "usage": {
+      "completion_tokens": 813,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 723,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 4484,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 3381,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 5297
+    }
+  },
+  "review_attempts": 1,
+  "stage": "review1",
+  "translation_attempts": 1
+}

@@ -1,0 +1,32 @@
+{
+  "received_at": "2026-12-10T06:55:38+00:00",
+  "response": {
+    "content": "{\"findings\":[{\"location\":\"عہدِ قدیم کی تنبیہات، حزقی ایل 16:49 کا اقتباس\",\"severity\":\"minor\",\"source_quote\":\"“Pride, fullness of bread, and abundance of idleness was in her and in her daughters”\",\"suggested_fix\":\"”غرور، روٹی کی فراوانی اور بے کاری اس میں اور اس کی بیٹیوں میں تھی“\",\"translation_quote\":\"”غرور، روٹی کی فراوانی اور بے فکری اس میں اور اس کی بیٹیوں میں تھی“\"}],\"findings_complete\":true,\"passed\":true,\"score\":98}",
+    "content_bytes": 571,
+    "content_evidence_truncated": false,
+    "content_sha256": "a6c43d3d699fb8c95c7df715388bf54fe120c47a57c984936bcb823c0e69177b",
+    "finish_reason": "stop",
+    "model": "gpt-6-luna",
+    "outcome": "structured_response",
+    "provider_failure": null,
+    "usage": {
+      "completion_tokens": 994,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 843,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 27666,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 26563,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 28660
+    }
+  },
+  "review_attempts": 1,
+  "stage": "review1",
+  "translation_attempts": 1
+}

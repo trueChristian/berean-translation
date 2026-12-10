@@ -1,0 +1,45 @@
+{
+  "provenance": {
+    "model": "gpt-6-luna",
+    "request_id": "e562a8a4-aafc-446e-a2de-ac0a6943b6cb",
+    "response_id": "chatcmpl-EtSHwiAxs1pkJi32eX1Yzvnyjqm1Y",
+    "usage": {
+      "completion_tokens": 627,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 309,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 6490,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 5387,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 7117
+    }
+  },
+  "received_at": "2026-12-10T06:54:58+00:00",
+  "result": {
+    "findings": [
+      {
+        "location": "पैराग्राफ 4, 5, 6 तथा अंतिम अनुच्छेद",
+        "severity": "major",
+        "source_quote": "“Revival is not identified…”; “what this hymn … has to do with revival?”; “One of the prominent marks of true revival…”; “a heart revived”",
+        "suggested_fix": "इन संदर्भों में “पुनरुत्थान” के स्थान पर “आत्मिक जागृति” या “आत्मिक नवीनीकरण” का प्रयोग करें; उदाहरण: “सच्ची आत्मिक जागृति के प्रमुख चिह्नों में से एक आनंद है।”",
+        "translation_quote": "“पुनरुत्थान की पहचान…”; “इस भजन… का पुनरुत्थान से क्या संबंध है?”; “सच्चे पुनरुत्थान के प्रमुख चिह्नों में से एक…”; “जो नया हुआ है”"
+      },
+      {
+        "location": "पैराग्राफ 7",
+        "severity": "major",
+        "source_quote": "“known for his anti-abolitionist views during the pre-Civil War period”",
+        "suggested_fix": "“जो गृहयुद्ध-पूर्व दौर में दासप्रथा उन्मूलन के विरोधी विचारों के लिए जाने जाते थे।”",
+        "translation_quote": "“जो गृहयुद्ध से पहले के दौर में दासप्रथा-विरोधी विचारों के लिए जाने जाते थे।”"
+      }
+    ],
+    "findings_complete": true,
+    "passed": false,
+    "score": 82
+  }
+}

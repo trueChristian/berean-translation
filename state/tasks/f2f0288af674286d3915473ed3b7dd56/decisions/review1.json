@@ -1,0 +1,28 @@
+{
+  "findings": [
+    {
+      "location": "Second stanza, fourth line",
+      "severity": "major",
+      "source_quote": "And drank the Spirit of their Head.",
+      "suggested_fix": "Och drack sin Huvuds Ande.",
+      "translation_quote": "Och drack sin Herres Ande."
+    },
+    {
+      "location": "Eighth stanza, fourth line",
+      "severity": "major",
+      "source_quote": "Are ‘minished from the sons of men.",
+      "suggested_fix": "Har minskat bland människors barn.",
+      "translation_quote": "Har blivit allt färre bland människors barn."
+    },
+    {
+      "location": "Twenty-fourth stanza, third and fourth lines",
+      "severity": "major",
+      "source_quote": "Mighty their envious woes to move, / A proverb of reproach - and love.",
+      "suggested_fix": "Mäktiga att röra upp deras avundsjuka sorger, / Ett ordspråk för smälek – och kärlek.",
+      "translation_quote": "Mäktiga att väcka avund och vrede, / Ett ordspråk för smälek – och kärlek."
+    }
+  ],
+  "outcome": "quality_rejection",
+  "reason": null,
+  "stage": "review1"
+}

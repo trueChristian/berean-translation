@@ -1,0 +1,32 @@
+{
+  "received_at": "2026-12-10T06:55:32+00:00",
+  "response": {
+    "content": "{\"findings\":[{\"location\":\"HTML, paragraph 3\",\"severity\":\"minor\",\"source_quote\":\"“with a fervency and vehemency of a servant of that great man of God”\",\"suggested_fix\":\"«med den glød og iver som sømmer seg for en tjener for denne store Guds mannen»\",\"translation_quote\":\"«med den glød og kraft som sømmer seg for en tjener av denne store Guds mannen»\"},{\"location\":\"HTML, paragraph 13\",\"severity\":\"minor\",\"source_quote\":\"“He spent the next 20 years serving as a minister in the church.”\",\"suggested_fix\":\"«De neste 20 årene virket han som prest i kirken.»\",\"translation_quote\":\"«De neste 20 årene tjente han som prest i kirken.»\"}],\"findings_complete\":true,\"passed\":true,\"score\":98}",
+    "content_bytes": 703,
+    "content_evidence_truncated": false,
+    "content_sha256": "ccaaab33194394e8f9cabeac4c823519d6ef491a4ac2b46cdeb6474915dc5dd6",
+    "finish_reason": "stop",
+    "model": "gpt-6-luna",
+    "outcome": "structured_response",
+    "provider_failure": null,
+    "usage": {
+      "completion_tokens": 940,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 737,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 6058,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 4955,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 6998
+    }
+  },
+  "review_attempts": 1,
+  "stage": "review1",
+  "translation_attempts": 1
+}

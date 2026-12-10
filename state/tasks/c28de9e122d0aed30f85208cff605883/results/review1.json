@@ -1,0 +1,38 @@
+{
+  "provenance": {
+    "model": "gpt-6-luna",
+    "request_id": "144f5c84-5c54-47af-a727-1575772cefb0",
+    "response_id": "chatcmpl-EtSHZj8SmyjePYbfqoCExJqnlSsUU",
+    "usage": {
+      "completion_tokens": 484,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 389,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 1918,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 815,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 2402
+    }
+  },
+  "received_at": "2026-12-10T06:55:12+00:00",
+  "result": {
+    "findings": [
+      {
+        "location": "HTML, ultimo paragrafo",
+        "severity": "minor",
+        "source_quote": "“by the One who is the strong arm”",
+        "suggested_fix": "Sostituire «dal Colui» con «da Colui».",
+        "translation_quote": "«dal Colui che è il braccio forte»"
+      }
+    ],
+    "findings_complete": true,
+    "passed": true,
+    "score": 99
+  }
+}

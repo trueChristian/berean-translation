@@ -1,0 +1,21 @@
+{
+  "findings": [
+    {
+      "location": "הציטוט ממשלי כ״ג:22, בפסקה המתחילה ״משלי כ״ג:22–26 יהיה הקטע״; וגם בפסקה המתחילה ״באותו פסוק״ ובסעיף 1, ״שמע לאביך״",
+      "severity": "major",
+      "source_quote": "“Hearken unto thy father that begat thee” (Proverbs 23:22).",
+      "suggested_fix": "בכל שלושת המקומות החליפו את ״שמע לאביך זה ילדך״ ב״שמע לאביך אשר ילדך״. בציטוט הארוך: ״שמע לאביך אשר ילדך, ואל תבוז כי זקנה אמך״.",
+      "translation_quote": "״שמע לאביך זה ילדך״ (משלי כ״ג:22); ובציטוט הארוך: ״שמע לאביך זה ילדך, ואל תבוז כי זקנה אמך״."
+    },
+    {
+      "location": "פסקה תחת הכותרת ״5. קנה מוסר״",
+      "severity": "minor",
+      "source_quote": "“I’m going to spend time and soul money on getting instruction.”",
+      "suggested_fix": "הוסיפו את רכיב ״נפש״: ״אני עומד להשקיע זמן ומשאבי נפש כדי לקבל מוסר״.",
+      "translation_quote": "״אני עומד להשקיע זמן וכסף כדי לקבל מוסר״."
+    }
+  ],
+  "outcome": "quality_rejection",
+  "reason": null,
+  "stage": "review1"
+}

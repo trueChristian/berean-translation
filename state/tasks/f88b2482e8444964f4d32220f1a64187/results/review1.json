@@ -1,0 +1,38 @@
+{
+  "provenance": {
+    "model": "gpt-6-luna",
+    "request_id": "73c53a6c-c549-4c9a-b079-97e3a8cc2a33",
+    "response_id": "chatcmpl-EtSITOHW2ivdPfTS8L5Vc7nKceB79",
+    "usage": {
+      "completion_tokens": 847,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 698,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 10288,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 9185,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 11135
+    }
+  },
+  "received_at": "2026-12-10T06:55:36+00:00",
+  "result": {
+    "findings": [
+      {
+        "location": "Spreuken 23:22–26-citaat; ook onder kop 7, ‘Geef mij uw hart’ (Spreuken 23:26)",
+        "severity": "major",
+        "source_quote": "“let thine eyes observe my ways”",
+        "suggested_fix": "Vertaal dit in beide citaten als: „en laat uw ogen op mijn wegen letten” (of een gelijkwaardige formulering die ‘observe’ weergeeft).",
+        "translation_quote": "„laten uw ogen behagen scheppen in mijn wegen”"
+      }
+    ],
+    "findings_complete": true,
+    "passed": false,
+    "score": 94
+  }
+}

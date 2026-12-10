@@ -1,0 +1,32 @@
+{
+  "received_at": "2026-12-10T06:55:39+00:00",
+  "response": {
+    "content": "{\"findings\":[{\"location\":\"Paragraph beginning ״וזה אכן היה נכון!״\",\"severity\":\"major\",\"source_quote\":\"“We’re Gods’ people!”\",\"suggested_fix\":\"״אנחנו עמו של אלוהים!״\",\"translation_quote\":\"״אנחנו עם אלוהים!״\"},{\"location\":\"Paragraph beginning ״אבל כרגיל — אלוהים נאמן״\",\"severity\":\"major\",\"source_quote\":\"A couple of vile drunks at a Sunday night party\",\"suggested_fix\":\"זוג שיכורים נאלחים במסיבה ביום ראשון בערב\",\"translation_quote\":\"זוג שיכורים נאלחים במסיבה במוצאי שבת\"}],\"findings_complete\":true,\"passed\":false,\"score\":92}",
+    "content_bytes": 668,
+    "content_evidence_truncated": false,
+    "content_sha256": "7b5bfb44e1f2cbcb75ecfc869122ba9c8219c1348389b8eb332ae9269cd82bca",
+    "finish_reason": "stop",
+    "model": "gpt-6-luna",
+    "outcome": "structured_response",
+    "provider_failure": null,
+    "usage": {
+      "completion_tokens": 774,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 604,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 6884,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 5781,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 7658
+    }
+  },
+  "review_attempts": 1,
+  "stage": "review1",
+  "translation_attempts": 1
+}

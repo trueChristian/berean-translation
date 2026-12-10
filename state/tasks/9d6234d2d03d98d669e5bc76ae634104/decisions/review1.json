@@ -1,0 +1,14 @@
+{
+  "findings": [
+    {
+      "location": "Заключение, первый абзац",
+      "severity": "minor",
+      "source_quote": "I understand that others’ comfort level may be lower with these new vaccines",
+      "suggested_fix": "Я понимаю, что другие могут чувствовать себя менее уверенно в отношении этих новых вакцин; если это так, я бы подождал.",
+      "translation_quote": "Я понимаю, что другие могут испытывать меньше доверия к этим новым вакцинам"
+    }
+  ],
+  "outcome": "quality_pass",
+  "reason": null,
+  "stage": "review1"
+}

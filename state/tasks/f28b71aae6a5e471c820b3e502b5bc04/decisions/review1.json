@@ -1,0 +1,14 @@
+{
+  "findings": [
+    {
+      "location": "Poem, stanza 1, lines 2–3",
+      "severity": "minor",
+      "source_quote": "“Old maid, young maid, single ladies—no such titles in God’s Word.” / “Yet there is a title given when a maiden walks with God”",
+      "suggested_fix": "Use “jonge ongehuwde vrouw” in line 2 and “jonge vrouw” in line 3 to avoid implying virginity, which the English does not specify.",
+      "translation_quote": "“Oude vrijster, jonge maagd, ongetrouwde vrouw—zulke titels kent Gods Woord niet.” / “Toch is er een titel voor een maagd die met God wandelt,”"
+    }
+  ],
+  "outcome": "quality_pass",
+  "reason": null,
+  "stage": "review1"
+}

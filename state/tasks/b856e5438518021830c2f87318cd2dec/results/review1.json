@@ -1,0 +1,38 @@
+{
+  "provenance": {
+    "model": "gpt-6-luna",
+    "request_id": "4bdf8b5f-08dd-4e76-bb35-d22b1883002c",
+    "response_id": "chatcmpl-EtSHzNBMs3yWZaJV1Kq9nECl7BKkC",
+    "usage": {
+      "completion_tokens": 1040,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 906,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 2602,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 1499,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 3642
+    }
+  },
+  "received_at": "2026-12-10T06:55:08+00:00",
+  "result": {
+    "findings": [
+      {
+        "location": "HTML, stanza 1, line beginning “Such an honor”",
+        "severity": "minor",
+        "source_quote": "“Such an honor, such a calling for His humble handmaid fair,”",
+        "suggested_fix": "“Sungguh kehormatan, sungguh panggilan bagi hamba-Nya yang rendah hati dan elok,”",
+        "translation_quote": "“Sungguh kehormatan, sungguh panggilan bagi hamba-Nya yang rendah hati,”"
+      }
+    ],
+    "findings_complete": true,
+    "passed": true,
+    "score": 98
+  }
+}

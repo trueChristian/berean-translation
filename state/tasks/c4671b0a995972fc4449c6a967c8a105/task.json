@@ -5,7 +5,6 @@
   "autonomous_recovery": false,
   "base_html_sha256": null,
   "base_metadata_sha256": null,
-  "batch": "ff95c1005eaf495997468fd01ceed572",
   "campaign": "auto-725977ced2a7c5eebc4bb0c3fc8f43fbb49aa118d9149281493c80181b690ca7",
   "created_at": "2026-12-04T11:24:16+00:00",
   "events": [
@@ -28,10 +27,52 @@
         },
         "total_tokens": 10145
       }
+    },
+    {
+      "model": "gpt-6-luna",
+      "stage": "review1",
+      "usage": {
+        "completion_tokens": 872,
+        "completion_tokens_details": {
+          "accepted_prediction_tokens": 0,
+          "audio_tokens": 0,
+          "reasoning_tokens": 654,
+          "rejected_prediction_tokens": 0
+        },
+        "prompt_tokens": 10499,
+        "prompt_tokens_details": {
+          "audio_tokens": 0,
+          "cache_write_tokens": 9396,
+          "cached_tokens": 1100
+        },
+        "total_tokens": 11371
+      }
     }
   ],
   "failure_kind": "structured_response",
-  "findings": [],
+  "findings": [
+    {
+      "location": "Paragraph 3",
+      "severity": "major",
+      "source_quote": "a stable, wealthy grain miller",
+      "suggested_fix": "mtu aliyekuwa amejisimamisha vizuri na mwenye mali nyingi, aliyekuwa akisaga nafaka",
+      "translation_quote": "mnyakuzi wa nafaka aliyekuwa na shamba na mali nyingi"
+    },
+    {
+      "location": "Paragraph 3",
+      "severity": "major",
+      "source_quote": "following his Father’s footsteps as a Miller",
+      "suggested_fix": "akifuata nyayo za baba yake akiwa msagaji wa nafaka",
+      "translation_quote": "akifuata nyayo za Baba yake akiwa mnyakuzi"
+    },
+    {
+      "location": "Title and heading “The Cloistered Life”",
+      "severity": "minor",
+      "source_quote": "The Cloistered Life",
+      "suggested_fix": "Maisha ya Kujitenga katika Cloister",
+      "translation_quote": "Maisha ya Kifungo cha Kimonaki"
+    }
+  ],
   "id": "c4671b0a995972fc4449c6a967c8a105",
   "issue_id": "e0ce36a8-9040-4c54-94ea-6db6d0dcd0b7",
   "language": "swa",
@@ -120,11 +161,13 @@
     }
   },
   "protected": false,
+  "quality_score": 91,
   "rejection_reason": "Audit the full candidate against the authoritative English and substantiate each finding",
   "review_attempts": 1,
   "review_model": "gpt-6-luna",
+  "review_model_actual": "gpt-6-luna",
   "source_snapshot": "state/sources/a81d6eb7dd404167a14fad588b6eea9c378e1669fd392cd2e833eeae50b255e9.json",
-  "stage": "review1",
+  "stage": "correct",
   "stage_budget": {
     "initial_stage": "translate",
     "max_candidate_bytes": 120000,
@@ -138,7 +181,7 @@
     "total_reserved_usd": 0.090765,
     "version": 1
   },
-  "status": "in_batch",
+  "status": "queued",
   "translation_attempts": 1,
   "translation_key": "b87859730616fbb402693c8534d9ba78eae40ffc55a064b4e39e1404f2e16c7e",
   "translation_model_actual": "gpt-6-luna"

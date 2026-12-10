@@ -1,0 +1,32 @@
+{
+  "received_at": "2026-12-10T06:54:54+00:00",
+  "response": {
+    "content": "{\"findings\":[{\"location\":\"The speaker’s response after the visiting elder’s comment\",\"severity\":\"major\",\"source_quote\":\"My response was simple, “America will not have it.”\",\"suggested_fix\":\"Mijn antwoord was eenvoudig: ‘Amerika zal dit niet krijgen.’\",\"translation_quote\":\"Mijn antwoord was eenvoudig: ‘Amerika wil dit niet.’\"}],\"findings_complete\":true,\"passed\":false,\"score\":96}",
+    "content_bytes": 396,
+    "content_evidence_truncated": false,
+    "content_sha256": "d140e69e846352342374d7510655f626fb7fb7f9f9f395c99d3eb7235900c494",
+    "finish_reason": "stop",
+    "model": "gpt-6-luna",
+    "outcome": "structured_response",
+    "provider_failure": null,
+    "usage": {
+      "completion_tokens": 551,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 451,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 6904,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 5801,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 7455
+    }
+  },
+  "review_attempts": 1,
+  "stage": "review1",
+  "translation_attempts": 1
+}

@@ -1,0 +1,21 @@
+{
+  "findings": [
+    {
+      "location": "HTML, paragraph under “Good causes”",
+      "severity": "major",
+      "source_quote": "“un-American, and yes, even un-Christian <em>not</em> to get involved.”",
+      "suggested_fix": "“kutokujihusisha”",
+      "translation_quote": "“kut kujihusisha”"
+    },
+    {
+      "location": "HTML, paragraph after the quotation from the Colony Mennonites of Paraguay",
+      "severity": "major",
+      "source_quote": "“one is drawn involuntarily under the spell of the Führer and can do nothing else than confess oneself a National Socialist.”",
+      "suggested_fix": "Replace “Mzalendo wa Kitaifa” with “Mwanasoshalisti wa Kitaifa” to retain the specific political identity in the quotation.",
+      "translation_quote": "“anavutwa bila hiari na mvuto wa Führer na hawezi kufanya jingine ila kujikiri kuwa Mzalendo wa Kitaifa.”"
+    }
+  ],
+  "outcome": "quality_rejection",
+  "reason": null,
+  "stage": "review1"
+}

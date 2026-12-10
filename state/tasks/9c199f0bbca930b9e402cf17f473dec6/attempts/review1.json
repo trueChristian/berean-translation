@@ -1,0 +1,32 @@
+{
+  "received_at": "2026-12-10T06:54:53+00:00",
+  "response": {
+    "content": "{\"findings\":[{\"location\":\"Section 5, quoted passage from Beholding and Becoming\",\"severity\":\"major\",\"source_quote\":\"“Given a choice, I would rather have the Lord send me to Africa than clean out my pantry.”\",\"suggested_fix\":\"“Als ik mocht kiezen, zou ik liever willen dat de Heer mij naar Afrika stuurde dan dat ik mijn voorraadkast opruimde.”\",\"translation_quote\":\"“Als ik mocht kiezen, zou ik de Heer liever naar Afrika laten sturen dan mijn voorraadkast opruimen.”\"}],\"findings_complete\":true,\"passed\":false,\"score\":93}",
+    "content_bytes": 534,
+    "content_evidence_truncated": false,
+    "content_sha256": "d9dc3c4e6b16c28f474097977e7448cefd47724f08b7c357b292ef0f929b7437",
+    "finish_reason": "stop",
+    "model": "gpt-6-luna",
+    "outcome": "structured_response",
+    "provider_failure": null,
+    "usage": {
+      "completion_tokens": 498,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 362,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 6878,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 5775,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 7376
+    }
+  },
+  "review_attempts": 1,
+  "stage": "review1",
+  "translation_attempts": 1
+}

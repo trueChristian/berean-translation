@@ -1,0 +1,45 @@
+{
+  "provenance": {
+    "model": "gpt-6-luna",
+    "request_id": "bab27660-2451-4385-8304-2286717816a1",
+    "response_id": "chatcmpl-EtSIg3Gu1UMlEvA38NgbF1IAQOEJK",
+    "usage": {
+      "completion_tokens": 726,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 581,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 2316,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 1213,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 3042
+    }
+  },
+  "received_at": "2026-12-10T06:55:24+00:00",
+  "result": {
+    "findings": [
+      {
+        "location": "Первый стихотворный абзац",
+        "severity": "minor",
+        "source_quote": "To Judah, He is a lion,",
+        "suggested_fix": "Для колена Иудина Он — лев,",
+        "translation_quote": "Для Иуды Он — лев,"
+      },
+      {
+        "location": "Четвёртый стихотворный абзац",
+        "severity": "minor",
+        "source_quote": "But as God is not a man,",
+        "suggested_fix": "Но поскольку Бог — не человек,",
+        "translation_quote": "Но как Бог не есть человек,"
+      }
+    ],
+    "findings_complete": true,
+    "passed": true,
+    "score": 98
+  }
+}

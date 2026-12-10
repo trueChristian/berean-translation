@@ -1,0 +1,45 @@
+{
+  "provenance": {
+    "model": "gpt-6-luna",
+    "request_id": "538e0e8f-41af-426f-90fc-ca391620d236",
+    "response_id": "chatcmpl-EtSIr49RadRgx4Iwl1AyqlyNl4MJ0",
+    "usage": {
+      "completion_tokens": 592,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 421,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 3777,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 2674,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 4369
+    }
+  },
+  "received_at": "2026-12-10T06:55:26+00:00",
+  "result": {
+    "findings": [
+      {
+        "location": "Paragraf terakhir",
+        "severity": "minor",
+        "source_quote": "“he firmly decided he was done with being dishonest.”",
+        "suggested_fix": "“maka ia pun bertekad kuat untuk tidak lagi bersikap tidak jujur.”",
+        "translation_quote": "“maka ia pun bertekad kuat untuk tidak lagi berbuat curang.”"
+      },
+      {
+        "location": "Paragraf kedua dari akhir",
+        "severity": "minor",
+        "source_quote": "“Johnny heard his mother call up the stairs.”",
+        "suggested_fix": "“Johnny mendengar ibunya memanggil dari bawah ke atas tangga.”",
+        "translation_quote": "“Johnny mendengar ibunya memanggil dari atas tangga.”"
+      }
+    ],
+    "findings_complete": true,
+    "passed": true,
+    "score": 97
+  }
+}

@@ -1,0 +1,21 @@
+{
+  "findings": [
+    {
+      "location": "Throughout article, including opening paragraph, the paragraph beginning «يا ابني، أعطني قلبك» before the parents section, and the paragraph beginning «اقتَنِ الحكمة»; also the opening description and related references to courtship",
+      "severity": "major",
+      "source_quote": "“A Christ-centered Courtship”; “the blessing of a Christ-centered courtship”; “this Godly Courtship series”",
+      "suggested_fix": "استبدل «مغازلة» ومشتقاتها في هذه المواضع بتعبير يدل على الارتباط المقصود به الزواج، مثل «التعارف بقصد الزواج»؛ مثلاً: «التعارف بقصد الزواج المتمحور حول المسيح» و«سلسلة التعارف التقوي بقصد الزواج».",
+      "translation_quote": "«مغازلة تتمحور حول المسيح»؛ «بركة مغازلة تتمحور حول المسيح»؛ «سلسلة المغازلة التقوية»"
+    },
+    {
+      "location": "الفقرة التي تبدأ «أحب أمك»",
+      "severity": "major",
+      "source_quote": "“your Mom might be worn out, tired, and slow because of you!”",
+      "suggested_fix": "غيّر العبارة إلى: «بل ربما تكون أمك قد أرهقتها وأتعبتها وأبطأت وتيرتها!»",
+      "translation_quote": "«بل ربما أرهقتك أمك وأتعبتها وأبطأتها!»"
+    }
+  ],
+  "outcome": "quality_rejection",
+  "reason": null,
+  "stage": "review1"
+}

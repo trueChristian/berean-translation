@@ -1,0 +1,45 @@
+{
+  "provenance": {
+    "model": "gpt-6-luna",
+    "request_id": "b632f302-d2bc-46a4-9dad-228cfb6f3129",
+    "response_id": "chatcmpl-EtSHnUIZPHEFgIz0gqkRMsZwXCp71",
+    "usage": {
+      "completion_tokens": 1007,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 813,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 2557,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 1454,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 3564
+    }
+  },
+  "received_at": "2026-12-10T06:55:13+00:00",
+  "result": {
+    "findings": [
+      {
+        "location": "Poème, strophe 2, vers 7",
+        "severity": "major",
+        "source_quote": "Any of my heart’s desire, any of my first true love;",
+        "suggested_fix": "Aucun de mes désirs les plus profonds, aucun de mon premier véritable amour ;",
+        "translation_quote": "Aucun de mes désirs les plus profonds, aucun de mes premiers amours véritables ;"
+      },
+      {
+        "location": "Poème, strophe 1, vers 5",
+        "severity": "minor",
+        "source_quote": "Such an honor, such a calling for His humble handmaid fair,",
+        "suggested_fix": "Quel honneur, quelle vocation pour sa belle et humble servante !",
+        "translation_quote": "Quel honneur, quelle vocation pour son humble servante fidèle !"
+      }
+    ],
+    "findings_complete": true,
+    "passed": false,
+    "score": 92
+  }
+}

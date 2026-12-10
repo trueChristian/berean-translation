@@ -1,0 +1,45 @@
+{
+  "provenance": {
+    "model": "gpt-6-luna",
+    "request_id": "16206995-88b1-46d4-9d03-b078e112d262",
+    "response_id": "chatcmpl-EtSHPOjfzpkn6VW2qwBkcRj59DoI5",
+    "usage": {
+      "completion_tokens": 638,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 441,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 3814,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 2711,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 4452
+    }
+  },
+  "received_at": "2026-12-10T06:55:02+00:00",
+  "result": {
+    "findings": [
+      {
+        "location": "الفقرة الرابعة",
+        "severity": "minor",
+        "source_quote": "Johnny racked his brain, trying to figure out what he could do with that letter.",
+        "suggested_fix": "أجهد جوني فكره محاولًا أن يكتشف ما يمكنه فعله بتلك الرسالة.",
+        "translation_quote": "أعمل جوني فكره محاولًا أن يكتشف ما يمكنه فعله بتلك الرسالة."
+      },
+      {
+        "location": "الفقرة الأولى",
+        "severity": "minor",
+        "source_quote": "a note written by his teacher",
+        "suggested_fix": "كان يمسك بيده رسالة كتبتها معلمته، وكان من المفترض أن يوصلها إلى والديه.",
+        "translation_quote": "كان يمسك بيده رسالة كتبها معلمه، وكان من المفترض أن يوصلها إلى والديه."
+      }
+    ],
+    "findings_complete": true,
+    "passed": true,
+    "score": 97
+  }
+}

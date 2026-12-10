@@ -1,0 +1,45 @@
+{
+  "provenance": {
+    "model": "gpt-6-luna",
+    "request_id": "f3f46c3f-b68f-4fe4-83c5-7cc4f543a67b",
+    "response_id": "chatcmpl-EtSHeTzP1C23OOOe9As9t01la00xO",
+    "usage": {
+      "completion_tokens": 644,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 505,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 4451,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 3348,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 5095
+    }
+  },
+  "received_at": "2026-12-10T06:55:08+00:00",
+  "result": {
+    "findings": [
+      {
+        "location": "Párrafo que introduce la lista de consejos",
+        "severity": "minor",
+        "source_quote": "“in any walk of his life”",
+        "suggested_fix": "“en cualquier situación de su vida”",
+        "translation_quote": "“en cualquier etapa de su vida”"
+      },
+      {
+        "location": "Poema, primer verso de cierre",
+        "severity": "minor",
+        "source_quote": "“for the revival of homes”",
+        "suggested_fix": "“por el avivamiento de los hogares”",
+        "translation_quote": "“por la renovación espiritual de los hogares”"
+      }
+    ],
+    "findings_complete": true,
+    "passed": true,
+    "score": 98
+  }
+}

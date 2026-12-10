@@ -1,0 +1,32 @@
+{
+  "received_at": "2026-12-10T06:55:17+00:00",
+  "response": {
+    "content": "{\"findings\":[{\"location\":\"HTML, fourth paragraph, quotation from “An Inconvenient Revival”\",\"severity\":\"major\",\"source_quote\":\"“We have enough insincere people in the church”\",\"suggested_fix\":\"”Vi har tillräckligt många o uppriktiga människor i kyrkan”\",\"translation_quote\":\"”Vi har tillräckligt många uppriktiga människor i kyrkan”\"},{\"location\":\"HTML, fourth paragraph\",\"severity\":\"major\",\"source_quote\":\"“immodesty”\",\"suggested_fix\":\"”oanständighet”\",\"translation_quote\":\"”omåttlighet”\"},{\"location\":\"HTML, second paragraph\",\"severity\":\"minor\",\"source_quote\":\"“the Dark Ages (c. 5th–15th centuries)”\",\"suggested_fix\":\"”den mörka medeltiden (cirka 500-talet–1500-talet)”\",\"translation_quote\":\"”den mörka medeltiden (cirka 500–1500-talet)”\"}],\"findings_complete\":true,\"passed\":false,\"score\":88}",
+    "content_bytes": 851,
+    "content_evidence_truncated": false,
+    "content_sha256": "891012a45b5c902186c485f7ac5cd253f1994dbb95c33f9f8ae61d8afe104330",
+    "finish_reason": "stop",
+    "model": "gpt-6-luna",
+    "outcome": "structured_response",
+    "provider_failure": null,
+    "usage": {
+      "completion_tokens": 640,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 411,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 3594,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 2491,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 4234
+    }
+  },
+  "review_attempts": 1,
+  "stage": "review1",
+  "translation_attempts": 1
+}

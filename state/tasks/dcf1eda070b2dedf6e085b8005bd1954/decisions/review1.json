@@ -1,0 +1,21 @@
+{
+  "findings": [
+    {
+      "location": "Poem stanza beginning “Lord, if I now thy drawings feel”",
+      "severity": "major",
+      "source_quote": "“Lord, if I now thy drawings feel”",
+      "suggested_fix": "Vervang “uw trekken voel” door “uw leiding voel” (of “uw roepstem voel”), zodat het verwijst naar Gods innerlijke aandrang en niet naar zijn gelaatstrekken.",
+      "translation_quote": "“Heer, als ik nu uw trekken voel”"
+    },
+    {
+      "location": "Laatste gedichtsstrofe, eerste regel",
+      "severity": "major",
+      "source_quote": "“Tell me, or thou shalt never go”",
+      "suggested_fix": "Vervang “Zeg mij, of Gij zult nooit gaan” door “Zeg mij, anders zult Gij nooit gaan”, zodat de voorwaarde en het verzoek behouden blijven.",
+      "translation_quote": "“Zeg mij, of Gij zult nooit gaan”"
+    }
+  ],
+  "outcome": "quality_rejection",
+  "reason": null,
+  "stage": "review1"
+}

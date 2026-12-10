@@ -1,0 +1,21 @@
+{
+  "findings": [
+    {
+      "location": "HTML, paragraph 3",
+      "severity": "minor",
+      "source_quote": "“with a fervency and vehemency of a servant of that great man of God”",
+      "suggested_fix": "«med den glød og iver som sømmer seg for en tjener for denne store Guds mannen»",
+      "translation_quote": "«med den glød og kraft som sømmer seg for en tjener av denne store Guds mannen»"
+    },
+    {
+      "location": "HTML, paragraph 13",
+      "severity": "minor",
+      "source_quote": "“He spent the next 20 years serving as a minister in the church.”",
+      "suggested_fix": "«De neste 20 årene virket han som prest i kirken.»",
+      "translation_quote": "«De neste 20 årene tjente han som prest i kirken.»"
+    }
+  ],
+  "outcome": "quality_pass",
+  "reason": null,
+  "stage": "review1"
+}

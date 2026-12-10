@@ -1,0 +1,14 @@
+{
+  "findings": [
+    {
+      "location": "HTML, list of names for non-physical power",
+      "severity": "minor",
+      "source_quote": "“Vital Force” and “Life Force”",
+      "suggested_fix": "Translate these as distinct terms, for example « Force vitale » and « Force de vie », so the two separate source entries are not rendered identically.",
+      "translation_quote": "« Force vitale » appears for both “Vital Force” and “Life Force”"
+    }
+  ],
+  "outcome": "quality_pass",
+  "reason": null,
+  "stage": "review1"
+}

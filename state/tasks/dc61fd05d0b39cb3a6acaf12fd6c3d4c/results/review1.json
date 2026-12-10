@@ -1,0 +1,45 @@
+{
+  "provenance": {
+    "model": "gpt-6-luna",
+    "request_id": "b2b348bb-bb3c-40d8-abde-6c86eaa58dce",
+    "response_id": "chatcmpl-EtSHo6PavJqFw7mUjgcukofADJ7Bn",
+    "usage": {
+      "completion_tokens": 1065,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 863,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 8308,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 7205,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 9373
+    }
+  },
+  "received_at": "2026-12-10T06:55:25+00:00",
+  "result": {
+    "findings": [
+      {
+        "location": "HTML, paragraph beginning «Brødre, det er dette salvelsen …»",
+        "severity": "minor",
+        "source_quote": "“it’s the longing of the heart of God”",
+        "suggested_fix": "Erstatt «hjertelængsel» med «hjertelengsel».",
+        "translation_quote": "«Guds hjertelængsel»"
+      },
+      {
+        "location": "HTML, paragraph beginning «Se det for dere sammen med meg …»; also paragraph beginning «Det er en læresetning …»",
+        "severity": "minor",
+        "source_quote": "“He dwelleth with you”",
+        "suggested_fix": "Bruk «Han er hos dere» i stedet for «Han blir hos dere» for å bevare betydningen «he is with you».",
+        "translation_quote": "«Han blir hos dere»"
+      }
+    ],
+    "findings_complete": true,
+    "passed": true,
+    "score": 98
+  }
+}

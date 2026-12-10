@@ -1,0 +1,52 @@
+{
+  "provenance": {
+    "model": "gpt-6-luna",
+    "request_id": "5d015cf7-8f44-4de0-82f7-a737b623da21",
+    "response_id": "chatcmpl-EtSHcAh1U9ofgkBamq0IUtfFqs4zn",
+    "usage": {
+      "completion_tokens": 1114,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 674,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 9822,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 8719,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 10936
+    }
+  },
+  "received_at": "2026-12-10T06:55:03+00:00",
+  "result": {
+    "findings": [
+      {
+        "location": "source.title / translation.title; repeated throughout article and book-title mentions",
+        "severity": "major",
+        "source_quote": "The Birth, Life, and Death of the Bohemian Revival",
+        "suggested_fix": "बोहीमिया के नवजागरण का जन्म, जीवन और मृत्यु (और लेख में इस आंदोलन के लिए “बोहीमियन नवजागरण”); शीर्षक और संबंधित उल्लेखों में “पुनर्जागरण” की जगह “नवजागरण” करें।",
+        "translation_quote": "बोहीमियन पुनर्जागरण का जन्म, जीवन और मृत्यु; बोहीमियन पुनर्जागरण"
+      },
+      {
+        "location": "पैराग्राफ 5",
+        "severity": "major",
+        "source_quote": "Predictably, Huss was eventually burned at the stake.",
+        "suggested_fix": "जैसा कि अनुमान था, अंततः हस को खंभे से बाँधकर जिंदा जला दिया गया।",
+        "translation_quote": "जैसा कि अनुमान था, अंततः हस को सूली पर जला दिया गया।"
+      },
+      {
+        "location": "जॉन हस का उद्धरण",
+        "severity": "major",
+        "source_quote": "“Today you roast a live goose”—the name Huss meant goose in Bohemian—“but within 100 years there will arise a swan that you will not be able to catch nor harm.”",
+        "suggested_fix": "“आज तुम एक जीवित कलहंस को भून रहे हो”—बोहीमियन भाषा में हस नाम का अर्थ कलहंस था—“लेकिन सौ साल के भीतर एक हंस उठेगा, जिसे तुम न पकड़ सकोगे, न नुकसान पहुँचा सकोगे।”",
+        "translation_quote": "“आज तुम एक जीवित हंस को भून रहे हो”—बोहीमियन भाषा में हस नाम का अर्थ हंस था—“लेकिन सौ साल के भीतर एक हंस उठेगा, जिसे तुम न पकड़ सकोगे, न नुकसान पहुँचा सकोगे।”"
+      }
+    ],
+    "findings_complete": true,
+    "passed": false,
+    "score": 88
+  }
+}

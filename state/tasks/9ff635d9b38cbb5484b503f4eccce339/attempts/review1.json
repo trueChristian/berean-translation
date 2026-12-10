@@ -1,0 +1,32 @@
+{
+  "received_at": "2026-12-10T06:54:55+00:00",
+  "response": {
+    "content": "{\"findings\":[{\"location\":\"Article opening; paragraph beginning “Give me thine heart”; paragraph beginning “My child, give me thine heart.”\",\"severity\":\"major\",\"source_quote\":\"“A Christ-centered Courtship”; “the blessing of a Christ-centered courtship”; “this Godly Courtship series”\",\"suggested_fix\":\"ہر جگہ “معاشرت” کی جگہ قبل از ازدواج رشتہ سازی/تعلق کے معنی کا لفظ لائیں، مثلاً: “مسیح پر مرکوز رشتہ سازی”؛ متعلقہ جملوں میں “خدا ترس رشتہ سازی کا سلسلہ” استعمال کریں۔\",\"translation_quote\":\"“مسیح مرکزانہ معاشرت”; “مسیح مرکزانہ معاشرت کی برکت”; “خدا ترس معاشرت کا سلسلہ”\"},{\"location\":\"“2۔ اپنی ماں کو حقیر نہ جانو” کے تحت، ماں کی قربانیوں والا پیراگراف\",\"severity\":\"major\",\"source_quote\":\"“She may not be skipping and running around anymore because she gave her life to you!”\",\"suggested_fix\":\"اسے یوں درست کریں: “شاید اب وہ اچھلتی کودتی اور ادھر ادھر نہیں دوڑتی، کیونکہ اس نے اپنی زندگی تمہیں دے دی!”\",\"translation_quote\":\"“شاید اب وہ اچھلتی کودتی اور ادھر ادھر دوڑتی پھرے، کیونکہ اس نے اپنی زندگی تمہیں دے دی!”\"},{\"location\":\"امثال 23:22 کا اقتباس، “1۔ اپنے باپ کی بات سنو” کے آغاز میں\",\"severity\":\"minor\",\"source_quote\":\"“Hearken unto thy father that begat thee”\",\"suggested_fix\":\"“اپنے اُس باپ کی بات سن جس نے تجھے جنا” (یا اسی مفہوم کی رواں عبارت) لکھیں۔\",\"translation_quote\":\"“اپنے باپ کی بات سن جو تیرا باپ ہے”\"}],\"findings_complete\":true,\"passed\":false,\"score\":88}",
+    "content_bytes": 1956,
+    "content_evidence_truncated": false,
+    "content_sha256": "bb8d5dab0e013806571b000b1300661d2dd0e50dfdfa2e47654187d26c6b55bf",
+    "finish_reason": "stop",
+    "model": "gpt-6-luna",
+    "outcome": "structured_response",
+    "provider_failure": null,
+    "usage": {
+      "completion_tokens": 1198,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 763,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 11413,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 10310,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 12611
+    }
+  },
+  "review_attempts": 1,
+  "stage": "review1",
+  "translation_attempts": 1
+}

@@ -1,0 +1,32 @@
+{
+  "received_at": "2026-12-10T06:55:28+00:00",
+  "response": {
+    "content": "{\"findings\":[{\"location\":\"Prayer, opening paragraph\",\"severity\":\"major\",\"source_quote\":\"“anoint this day with your presence”\",\"suggested_fix\":\"Byt ut ”välsigna denna dag med din närvaro” mot ”smörja denna dag med din närvaro” för att bevara predikantens uttryck.\",\"translation_quote\":\"”välsigna denna dag med din närvaro”\"},{\"location\":\"Citatet om dagen efter pingsten; även upprepningen i stycket som börjar ”Det är ett läromässigt uttalande”\",\"severity\":\"major\",\"source_quote\":\"“I will not leave you comfortless, Peter. I will come to you.” / “I will not leave you comfortless, I will come to you.”\",\"suggested_fix\":\"Översätt ”comfortless” med ”utan tröst” i båda citaten, exempelvis ”Jag ska inte lämna er utan tröst, Petrus. Jag ska komma till er.” och ”Jag ska inte lämna er utan tröst, jag ska komma till er.”\",\"translation_quote\":\"”Jag ska inte lämna er faderlösa, Petrus. Jag ska komma till er.” / ”Jag ska inte lämna er faderlösa, jag ska komma till er.”\"}],\"findings_complete\":true,\"passed\":false,\"score\":91}",
+    "content_bytes": 1094,
+    "content_evidence_truncated": false,
+    "content_sha256": "4130179ed44c4f7a0a2d73fd28c09245bb1b7be9975cba5ef939e5bd5fb3623e",
+    "finish_reason": "stop",
+    "model": "gpt-6-luna",
+    "outcome": "structured_response",
+    "provider_failure": null,
+    "usage": {
+      "completion_tokens": 1081,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 780,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 8364,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 7261,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 9445
+    }
+  },
+  "review_attempts": 1,
+  "stage": "review1",
+  "translation_attempts": 1
+}

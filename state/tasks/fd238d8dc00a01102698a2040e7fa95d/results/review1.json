@@ -1,0 +1,38 @@
+{
+  "provenance": {
+    "model": "gpt-6-luna",
+    "request_id": "48fa1e9d-15e4-4aee-a41c-3d98458d93da",
+    "response_id": "chatcmpl-EtSHxxqe9goudj9r0ti69FAQQmAK2",
+    "usage": {
+      "completion_tokens": 598,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 488,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 9830,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 8727,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 10428
+    }
+  },
+  "received_at": "2026-12-10T06:55:39+00:00",
+  "result": {
+    "findings": [
+      {
+        "location": "John Huss paragraph",
+        "severity": "major",
+        "source_quote": "“Predictably, Huss was eventually burned at the stake.”",
+        "suggested_fix": "Replace «سولی پر جلا دیا گیا» with «چتا پر زندہ جلا دیا گیا» to preserve the method of execution.",
+        "translation_quote": "“بالآخر ہس کو سولی پر جلا دیا گیا۔”"
+      }
+    ],
+    "findings_complete": true,
+    "passed": false,
+    "score": 93
+  }
+}

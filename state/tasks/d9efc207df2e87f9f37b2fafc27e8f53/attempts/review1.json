@@ -1,0 +1,32 @@
+{
+  "received_at": "2026-12-10T06:55:24+00:00",
+  "response": {
+    "content": "{\"findings\":[{\"location\":\"HTML, list of names for non-physical power\",\"severity\":\"minor\",\"source_quote\":\"“Vital Force” and “Life Force”\",\"suggested_fix\":\"Translate these as distinct terms, for example « Force vitale » and « Force de vie », so the two separate source entries are not rendered identically.\",\"translation_quote\":\"« Force vitale » appears for both “Vital Force” and “Life Force”\"}],\"findings_complete\":true,\"passed\":true,\"score\":98}",
+    "content_bytes": 467,
+    "content_evidence_truncated": false,
+    "content_sha256": "e017cf5493c7c96c5b3bb7678d6feb69eac541e9f3c5189f1a3afa3031f271ff",
+    "finish_reason": "stop",
+    "model": "gpt-6-luna",
+    "outcome": "structured_response",
+    "provider_failure": null,
+    "usage": {
+      "completion_tokens": 631,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 512,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 8469,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 7366,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 9100
+    }
+  },
+  "review_attempts": 1,
+  "stage": "review1",
+  "translation_attempts": 1
+}

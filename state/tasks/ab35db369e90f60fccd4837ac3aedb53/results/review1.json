@@ -1,0 +1,45 @@
+{
+  "provenance": {
+    "model": "gpt-6-luna",
+    "request_id": "b80915d8-bdb4-45b5-b019-ccb74d799400",
+    "response_id": "chatcmpl-EtSHzDCNo3twZfrcNOh1HjEOYbyyt",
+    "usage": {
+      "completion_tokens": 596,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 430,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 2006,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 903,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 2602
+    }
+  },
+  "received_at": "2026-12-10T06:55:00+00:00",
+  "result": {
+    "findings": [
+      {
+        "location": "Первый абзац, прямая речь отца",
+        "severity": "major",
+        "source_quote": "“carry one stick at a time.”",
+        "suggested_fix": "Заменить на: «Носи по одному полену за раз».",
+        "translation_quote": "«Носи по одной поленнице за раз»"
+      },
+      {
+        "location": "Второй абзац, первое предложение",
+        "severity": "minor",
+        "source_quote": "our wise and gracious Lord",
+        "suggested_fix": "Заменить на: «наш мудрый и милостивый Господь».",
+        "translation_quote": "наши мудрый и милостивый Господь"
+      }
+    ],
+    "findings_complete": true,
+    "passed": false,
+    "score": 92
+  }
+}

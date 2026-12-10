@@ -1,0 +1,28 @@
+{
+  "findings": [
+    {
+      "location": "Article paragraph 3",
+      "severity": "minor",
+      "source_quote": "A very elementary perusal of the New Testament",
+      "suggested_fix": "Una lettura molto elementare del Nuovo Testamento",
+      "translation_quote": "Una rapidissima lettura del Nuovo Testamento"
+    },
+    {
+      "location": "Lyrics, chorus and third stanza",
+      "severity": "minor",
+      "source_quote": "Seal me and make me pure as Thou art.",
+      "suggested_fix": "Sigillami e rendimi puro/a come Tu sei.",
+      "translation_quote": "segnami e rendimi pura come Tu sei."
+    },
+    {
+      "location": "Lyrics, third stanza",
+      "severity": "minor",
+      "source_quote": "Emptied of sin and self may I be.",
+      "suggested_fix": "possa essere svuotato/a dal peccato e da me stesso/a.",
+      "translation_quote": "possa essere svuotato dal peccato e da me stesso."
+    }
+  ],
+  "outcome": "quality_pass",
+  "reason": null,
+  "stage": "review1"
+}

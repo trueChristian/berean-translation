@@ -1,0 +1,38 @@
+{
+  "provenance": {
+    "model": "gpt-6-luna",
+    "request_id": "bb528c16-71c5-452d-9672-a0a47c34f7d5",
+    "response_id": "chatcmpl-EtSHxjBwoRswwm6IutnZyfBuqnvKW",
+    "usage": {
+      "completion_tokens": 614,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 512,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 5165,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 4062,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 5779
+    }
+  },
+  "received_at": "2026-12-10T06:54:57+00:00",
+  "result": {
+    "findings": [
+      {
+        "location": "HTML, paragraph 7",
+        "severity": "minor",
+        "source_quote": "“Lord, if you wilt, you canst make me whole.”",
+        "suggested_fix": "« Seigneur, si tu le veux, tu peux me guérir. »",
+        "translation_quote": "« Seigneur, si tu le veux, tu peux me rendre sain. »"
+      }
+    ],
+    "findings_complete": true,
+    "passed": true,
+    "score": 99
+  }
+}

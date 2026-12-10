@@ -1,0 +1,28 @@
+{
+  "findings": [
+    {
+      "location": "First paragraph",
+      "severity": "minor",
+      "source_quote": "“unsanctified, nominal living”",
+      "suggested_fix": "Ändra till exempelvis ”ett ohelgat, nominellt liv”.",
+      "translation_quote": "”osanctifierade och nominella livsföring”"
+    },
+    {
+      "location": "Paragraph beginning “Although Conrad met with the Swiss Brethren”",
+      "severity": "minor",
+      "source_quote": "“60 miles away in Germantown”",
+      "suggested_fix": "Skriv exempelvis ”nästan 100 kilometer därifrån i Germantown” för en tydlig svensk måttenhet.",
+      "translation_quote": "”60 miles därifrån i Germantown”"
+    },
+    {
+      "location": "Paragraph beginning “The group was consistently nonresistant”",
+      "severity": "minor",
+      "source_quote": "“some of the most detailed and beautiful Fraktur art”",
+      "suggested_fix": "Ändra ”frakturmålningarna” till exempelvis ”frakturkonsten” så att det inte begränsas till målningar.",
+      "translation_quote": "”de mest detaljerade och vackra frakturmålningarna”"
+    }
+  ],
+  "outcome": "quality_pass",
+  "reason": null,
+  "stage": "review1"
+}

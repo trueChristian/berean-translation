@@ -1,0 +1,38 @@
+{
+  "provenance": {
+    "model": "gpt-6-luna",
+    "request_id": "f6217472-5158-4bde-aa31-23e6ec9f3f62",
+    "response_id": "chatcmpl-EtSIGG2Nl2xU3vxwKtc2ue0TWjTId",
+    "usage": {
+      "completion_tokens": 742,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 604,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 6902,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 5799,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 7644
+    }
+  },
+  "received_at": "2026-12-10T06:55:28+00:00",
+  "result": {
+    "findings": [
+      {
+        "location": "HTML paragraph beginning «Братья приходили на их вечеринки…»",
+        "severity": "major",
+        "source_quote": "These angry and violent young people were acting out the hatred of their parents!",
+        "suggested_fix": "Заменить на: «Эти озлобленные и жестокие молодые люди выражали ненависть своих родителей!»",
+        "translation_quote": "Эти озлобленные и жестокие молодые люди проявляли ненависть своих родителей!"
+      }
+    ],
+    "findings_complete": true,
+    "passed": false,
+    "score": 93
+  }
+}

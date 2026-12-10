@@ -1,0 +1,38 @@
+{
+  "provenance": {
+    "model": "gpt-6-luna",
+    "request_id": "d423f2b1-58c2-4701-85dd-a1c7cdd77a1b",
+    "response_id": "chatcmpl-EtSHkarM5XCS1l2limq3WJcAqU5iz",
+    "usage": {
+      "completion_tokens": 765,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 637,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 2879,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 1776,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 3644
+    }
+  },
+  "received_at": "2026-12-10T06:55:04+00:00",
+  "result": {
+    "findings": [
+      {
+        "location": "الفقرة الثانية، رسالة L. Walker",
+        "severity": "minor",
+        "source_quote": "I feel like she knows me, and it causes conviction with tears.",
+        "suggested_fix": "أشعر بأنها تعرفني، وهذا يوقظ فيّ تبكيتًا مصحوبًا بالدموع.",
+        "translation_quote": "أشعر بأنها تعرفني، وهذا يوقظ فيّ التبكيت ويذرف الدموع."
+      }
+    ],
+    "findings_complete": true,
+    "passed": true,
+    "score": 98
+  }
+}

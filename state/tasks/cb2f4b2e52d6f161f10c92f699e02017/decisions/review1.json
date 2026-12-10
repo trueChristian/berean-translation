@@ -1,0 +1,14 @@
+{
+  "findings": [
+    {
+      "location": "Gedicht, eerste strofe, regel 2",
+      "severity": "major",
+      "source_quote": "When others have entered the land of the blest?",
+      "suggested_fix": "Terwijl anderen het land der gezegenden zijn binnengegaan?",
+      "translation_quote": "Terwijl een ander het land der gezegenden ziet?"
+    }
+  ],
+  "outcome": "quality_rejection",
+  "reason": null,
+  "stage": "review1"
+}

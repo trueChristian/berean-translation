@@ -5,7 +5,6 @@
   "autonomous_recovery": false,
   "base_html_sha256": null,
   "base_metadata_sha256": null,
-  "batch": "ff95c1005eaf495997468fd01ceed572",
   "campaign": "auto-725977ced2a7c5eebc4bb0c3fc8f43fbb49aa118d9149281493c80181b690ca7",
   "created_at": "2026-12-04T11:24:16+00:00",
   "events": [
@@ -28,10 +27,53 @@
         },
         "total_tokens": 19750
       }
+    },
+    {
+      "model": "gpt-6-luna",
+      "stage": "review1",
+      "usage": {
+        "completion_tokens": 1289,
+        "completion_tokens_details": {
+          "accepted_prediction_tokens": 0,
+          "audio_tokens": 0,
+          "reasoning_tokens": 993,
+          "rejected_prediction_tokens": 0
+        },
+        "prompt_tokens": 20103,
+        "prompt_tokens_details": {
+          "audio_tokens": 0,
+          "cache_write_tokens": 19000,
+          "cached_tokens": 1100
+        },
+        "total_tokens": 21392
+      }
     }
   ],
   "failure_kind": "structured_response",
-  "findings": [],
+  "findings": [
+    {
+      "location": "Article, paragraph beginning “Ikke lenge etter opplevde Shabasch…”",
+      "severity": "minor",
+      "source_quote": "“in the neighboring villages of Wachquatnach and Pachgatgoch”",
+      "suggested_fix": "Replace «nab landsbyene» with «nabolandsbyene».",
+      "translation_quote": "«i nab landsbyene Wachquatnach og Pachgatgoch»"
+    },
+    {
+      "location": "Article, paragraph beginning “Selv om de elsket landsbyen sin…”",
+      "severity": "minor",
+      "source_quote": "“Gnaddenhutten [shelters of grace]”",
+      "suggested_fix": "Correct the broken word to «nådens tilfluktssteder».",
+      "translation_quote": "«Gnaddenhutten [n ådens tilfluktssteder]»"
+    },
+    {
+      "location": "Article, paragraph beginning “Tschoop skulle aldri bli den samme igjen!”",
+      "severity": "minor",
+      "source_quote": "“The old drunken, carousing, self-centered warrior”",
+      "suggested_fix": "Use a grammatically parallel phrasing, for example «Den gamle, drukkenbolten, festløven og selvopptatte krigeren».",
+      "translation_quote": "«Den gamle, drukkenbolten, festløven og selvopptatte krigeren»"
+    }
+  ],
+  "finished_at": "2026-12-10T06:54:53+00:00",
   "id": "9b0fe1a932178075987f13b7f4b0dc24",
   "issue_id": "e4a7fc78-9aac-5bb1-9566-12c2a6c03eff",
   "language": "nob",
@@ -120,9 +162,11 @@
     }
   },
   "protected": false,
+  "quality_score": 98,
   "rejection_reason": "Audit the full candidate against the authoritative English and substantiate each finding",
   "review_attempts": 1,
   "review_model": "gpt-6-luna",
+  "review_model_actual": "gpt-6-luna",
   "source_snapshot": "state/sources/7fa74643a185b38a2d7a64c79a1a7965adb50df20f5312cec9bb3d36b378408f.json",
   "stage": "review1",
   "stage_budget": {
@@ -138,7 +182,7 @@
     "total_reserved_usd": 0.134503,
     "version": 1
   },
-  "status": "in_batch",
+  "status": "complete",
   "translation_attempts": 1,
   "translation_key": "eed3603d0fed5f5f897b2f9bf17691baed8dde0a87efb5d5343ffabb01551cbe",
   "translation_model_actual": "gpt-6-luna"

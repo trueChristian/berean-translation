@@ -1,0 +1,38 @@
+{
+  "provenance": {
+    "model": "gpt-6-luna",
+    "request_id": "af0ca95a-e084-4fb0-a567-c0dd5eee81e0",
+    "response_id": "chatcmpl-EtSIBVE0IDy95WyYw9Hnw95Xkxd7E",
+    "usage": {
+      "completion_tokens": 698,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 572,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 3348,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 2245,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 4046
+    }
+  },
+  "received_at": "2026-12-10T06:55:18+00:00",
+  "result": {
+    "findings": [
+      {
+        "location": "Final prayer, Psalm 63:8",
+        "severity": "minor",
+        "source_quote": "“yea, our souls will follow hard after You”",
+        "suggested_fix": "Pour conserver l’idée de poursuivre ardemment, remplacer « nos âmes s’attacheront à toi » par « nos âmes te suivront avec ardeur ».",
+        "translation_quote": "« oui, nos âmes s’attacheront à toi »"
+      }
+    ],
+    "findings_complete": true,
+    "passed": true,
+    "score": 98
+  }
+}

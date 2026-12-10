@@ -1,0 +1,59 @@
+{
+  "provenance": {
+    "model": "gpt-6-luna",
+    "request_id": "83f450b1-a8f9-4644-a026-d6b6108ff21e",
+    "response_id": "chatcmpl-EtSIP0qXp6jPfIcx5xMcdXDZ4rssu",
+    "usage": {
+      "completion_tokens": 859,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 474,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 10673,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 9570,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 11532
+    }
+  },
+  "received_at": "2026-12-10T06:54:55+00:00",
+  "result": {
+    "findings": [
+      {
+        "location": "Premier paragraphe citant Malachie 4:5–6",
+        "severity": "major",
+        "source_quote": "“lest I come and smite the earth with a curse”",
+        "suggested_fix": "Remplacer « de peur que je ne vienne frapper le pays d’interdit » par « de peur que je ne vienne frapper le pays d’une malédiction ».",
+        "translation_quote": "« de peur que je ne vienne frapper le pays d’interdit »"
+      },
+      {
+        "location": "Paragraphe « Revenons à Malachie 4:6 »",
+        "severity": "major",
+        "source_quote": "“lest I come and smite the earth with a curse”",
+        "suggested_fix": "Remplacer « de peur que je ne vienne frapper le pays d’interdit » par « de peur que je ne vienne frapper le pays d’une malédiction ».",
+        "translation_quote": "« de peur que je ne vienne frapper le pays d’interdit »"
+      },
+      {
+        "location": "Citation de Proverbes 23:22–26",
+        "severity": "major",
+        "source_quote": "“let thine eyes observe my ways”",
+        "suggested_fix": "Remplacer « que tes yeux se plaisent dans mes voies » par « que tes yeux observent mes voies ».",
+        "translation_quote": "« que tes yeux se plaisent dans mes voies »"
+      },
+      {
+        "location": "Section 7, citation de Proverbes 23:26",
+        "severity": "major",
+        "source_quote": "“Let your eyes observe my ways”",
+        "suggested_fix": "Remplacer « Que tes yeux se plaisent dans mes voies » par « Que tes yeux observent mes voies ».",
+        "translation_quote": "« Que tes yeux se plaisent dans mes voies »"
+      }
+    ],
+    "findings_complete": true,
+    "passed": false,
+    "score": 91
+  }
+}

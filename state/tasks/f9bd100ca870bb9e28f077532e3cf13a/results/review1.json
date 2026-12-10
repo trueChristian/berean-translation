@@ -1,0 +1,38 @@
+{
+  "provenance": {
+    "model": "gpt-6-luna",
+    "request_id": "615b4783-847c-4131-a4b6-0e9d07ed277d",
+    "response_id": "chatcmpl-EtSHa03WyW7PDNNwjC4oPjR20MR4N",
+    "usage": {
+      "completion_tokens": 1133,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 1024,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 14645,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 13542,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 15778
+    }
+  },
+  "received_at": "2026-12-10T06:55:37+00:00",
+  "result": {
+    "findings": [
+      {
+        "location": "Joanne Smith testimony, final paragraph",
+        "severity": "minor",
+        "source_quote": "“Teaching them to observe all things whatsoever I have commanded you.”",
+        "suggested_fix": "„sie zu lehren, alles zu halten, was ich euch geboten habe“",
+        "translation_quote": "„sie zu halten alles, was ich euch befohlen habe“"
+      }
+    ],
+    "findings_complete": true,
+    "passed": true,
+    "score": 97
+  }
+}

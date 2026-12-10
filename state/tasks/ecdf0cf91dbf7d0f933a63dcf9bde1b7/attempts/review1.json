@@ -1,0 +1,32 @@
+{
+  "received_at": "2026-12-10T06:55:31+00:00",
+  "response": {
+    "content": "{\"findings\":[{\"location\":\"Paragraph beginning “Sometimes a whole county…”\",\"severity\":\"major\",\"source_quote\":\"“Sometimes a whole county can be caught off guard”\",\"suggested_fix\":\"Vervang “’n hele land” met “’n hele distrik” om die bron se verwysing na ’n county te behou.\",\"translation_quote\":\"“Soms kan ’n hele land onverhoeds betrap word”\"}],\"findings_complete\":true,\"passed\":false,\"score\":94}",
+    "content_bytes": 425,
+    "content_evidence_truncated": false,
+    "content_sha256": "c9b65443b8678044d31cce41df9d2441600c1c77ec6da226a2ea828dfaf56283",
+    "finish_reason": "stop",
+    "model": "gpt-6-luna",
+    "outcome": "structured_response",
+    "provider_failure": null,
+    "usage": {
+      "completion_tokens": 841,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 718,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 8750,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 7647,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 9591
+    }
+  },
+  "review_attempts": 1,
+  "stage": "review1",
+  "translation_attempts": 1
+}

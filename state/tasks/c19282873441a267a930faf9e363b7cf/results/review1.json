@@ -1,0 +1,38 @@
+{
+  "provenance": {
+    "model": "gpt-6-luna",
+    "request_id": "a7487d9b-cf8d-4f82-9890-f56c2de571b5",
+    "response_id": "chatcmpl-EtSHa4sYkr1xTikH4FuxoJwlHX8F0",
+    "usage": {
+      "completion_tokens": 654,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 443,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 7574,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 6471,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 8228
+    }
+  },
+  "received_at": "2026-12-10T06:55:11+00:00",
+  "result": {
+    "findings": [
+      {
+        "location": "Section 5, quotation from *Beholding and Becoming*",
+        "severity": "major",
+        "source_quote": "“Send me, Lord! as long as He doesn’t send us to . . . the unseen work of sowing the truth of God’s Word right within the walls of our messy home.”",
+        "suggested_fix": "Replace the final portion of the quotation with: ‘প্রভু, আমাকে পাঠান!’—তবে তিনি যেন আমাদের না পাঠান . . . আমাদের অগোছালো ঘরের দেয়ালের মধ্যেই ঈশ্বরের বাক্যের সত্য বপনের অদৃশ্য কাজে।”",
+        "translation_quote": "‘প্রভু, আমাকে পাঠান!’—যতক্ষণ না তিনি আমাদের পাঠান . . . আমাদের অগোছালো ঘরের দেয়ালের মধ্যেই ঈশ্বরের বাক্যের সত্য বপনের অদৃশ্য কাজে।”"
+      }
+    ],
+    "findings_complete": true,
+    "passed": false,
+    "score": 92
+  }
+}

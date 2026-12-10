@@ -1,0 +1,32 @@
+{
+  "received_at": "2026-12-10T06:55:16+00:00",
+  "response": {
+    "content": "{\"findings\":[{\"location\":\"Gedicht, eerste strofe, regel 2\",\"severity\":\"major\",\"source_quote\":\"When others have entered the land of the blest?\",\"suggested_fix\":\"Terwijl anderen het land der gezegenden zijn binnengegaan?\",\"translation_quote\":\"Terwijl een ander het land der gezegenden ziet?\"}],\"findings_complete\":true,\"passed\":false,\"score\":93}",
+    "content_bytes": 343,
+    "content_evidence_truncated": false,
+    "content_sha256": "233a506b42a4ccad026971061e6928d0cd534f2d32210586792089a85476efb4",
+    "finish_reason": "stop",
+    "model": "gpt-6-luna",
+    "outcome": "structured_response",
+    "provider_failure": null,
+    "usage": {
+      "completion_tokens": 612,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 512,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 2530,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 1427,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 3142
+    }
+  },
+  "review_attempts": 1,
+  "stage": "review1",
+  "translation_attempts": 1
+}

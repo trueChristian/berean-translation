@@ -1,0 +1,45 @@
+{
+  "provenance": {
+    "model": "gpt-6-luna",
+    "request_id": "230346ae-604c-468e-a2fc-8fe34f30bfab",
+    "response_id": "chatcmpl-EtSIDNBjyoo3fxYc3WU6nyH4l3ued",
+    "usage": {
+      "completion_tokens": 1019,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 771,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 6346,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 5243,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 7365
+    }
+  },
+  "received_at": "2026-12-10T06:55:35+00:00",
+  "result": {
+    "findings": [
+      {
+        "location": "Teaching hymns and songs to preschoolers, paragraph beginning “They hear them throughout the day”",
+        "severity": "minor",
+        "source_quote": "“they hear them sung by a person rather than on a recording”",
+        "suggested_fix": "Replace «las oyen cantar a una persona» with «oyen a una persona cantarlas» to make clear that a person sings the songs.",
+        "translation_quote": "«las oyen cantar a una persona, en vez de escucharlas en una grabación»"
+      },
+      {
+        "location": "Teaching hymns and songs to preschoolers, paragraph beginning “Try to encourage them to sing out”",
+        "severity": "minor",
+        "source_quote": "“Try to encourage them to sing out, but sing sweetly—not just loudly.”",
+        "suggested_fix": "Replace «cantar con voz clara» with «cantar con fuerza» or «cantar con voz fuerte», preserving the contrast with singing sweetly.",
+        "translation_quote": "«Trata de animarlos a cantar con voz clara, pero con dulzura, no solo fuerte.»"
+      }
+    ],
+    "findings_complete": true,
+    "passed": true,
+    "score": 96
+  }
+}

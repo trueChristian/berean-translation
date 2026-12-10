@@ -1,0 +1,45 @@
+{
+  "provenance": {
+    "model": "gpt-6-luna",
+    "request_id": "f7d634e9-34bc-4db0-a4b3-22c509fe10c9",
+    "response_id": "chatcmpl-EtSHYPUBn9kSbZDZ9QBopHXQx2eqN",
+    "usage": {
+      "completion_tokens": 1419,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 1116,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 18853,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 17750,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 20272
+    }
+  },
+  "received_at": "2026-12-10T06:55:33+00:00",
+  "result": {
+    "findings": [
+      {
+        "location": "Paragraph beginning «Εξαιτίας της υπερηφάνειάς μου»",
+        "severity": "minor",
+        "source_quote": "“no longer styling her hair”",
+        "suggested_fix": "Replace «να πάψει να χτενίζει τα μαλλιά της με συγκεκριμένο τρόπο» with «να πάψει να φτιάχνει τα μαλλιά της» to convey that she no longer styled her hair.",
+        "translation_quote": "«να πάψει να χτενίζει τα μαλλιά της με συγκεκριμένο τρόπο»"
+      },
+      {
+        "location": "List under «Η συγκρατημένη δύναμη της πραότητας», first and fourth items",
+        "severity": "minor",
+        "source_quote": "“If it is unzipped—zip it.” / “If it is unbuttoned—button it.”",
+        "suggested_fix": "Distinguish the two actions: render the first as «Αν είναι ανοιχτό το φερμουάρ—κλείσ’ το» and keep the fourth as «Αν είναι ξεκούμπωτο—κούμπωσέ το».",
+        "translation_quote": "«Αν είναι ξεκούμπωτο—κούμπωσέ το.» / «Αν είναι ξεκούμπωτο—κούμπωσέ το.»"
+      }
+    ],
+    "findings_complete": true,
+    "passed": true,
+    "score": 96
+  }
+}

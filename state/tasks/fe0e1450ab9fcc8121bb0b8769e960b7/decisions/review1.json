@@ -1,0 +1,21 @@
+{
+  "findings": [
+    {
+      "location": "Paragraph beginning ״וזה אכן היה נכון!״",
+      "severity": "major",
+      "source_quote": "“We’re Gods’ people!”",
+      "suggested_fix": "״אנחנו עמו של אלוהים!״",
+      "translation_quote": "״אנחנו עם אלוהים!״"
+    },
+    {
+      "location": "Paragraph beginning ״אבל כרגיל — אלוהים נאמן״",
+      "severity": "major",
+      "source_quote": "A couple of vile drunks at a Sunday night party",
+      "suggested_fix": "זוג שיכורים נאלחים במסיבה ביום ראשון בערב",
+      "translation_quote": "זוג שיכורים נאלחים במסיבה במוצאי שבת"
+    }
+  ],
+  "outcome": "quality_rejection",
+  "reason": null,
+  "stage": "review1"
+}

@@ -1,0 +1,52 @@
+{
+  "provenance": {
+    "model": "gpt-6-luna",
+    "request_id": "2c4959b4-e0e4-4cdf-b8e6-8837725880c2",
+    "response_id": "chatcmpl-EtSIJANKi0cQa7PL2hN7T893EkkBG",
+    "usage": {
+      "completion_tokens": 1366,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 1077,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 2655,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 1552,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 4021
+    }
+  },
+  "received_at": "2026-12-10T06:55:15+00:00",
+  "result": {
+    "findings": [
+      {
+        "location": "Stanza 1, line 6",
+        "severity": "minor",
+        "source_quote": "Let me cherish every moment He’s entrusted to my care.",
+        "suggested_fix": "Naomba nithamini kila dakika aliyonikabidhi.",
+        "translation_quote": "Naomba nithamini kila dakika aliyoniweka chini ya uangalizi wangu."
+      },
+      {
+        "location": "Stanza 2, line 2",
+        "severity": "minor",
+        "source_quote": "Free to care for things above, offering heart and hands of love.",
+        "suggested_fix": "Nina uhuru wa kujishughulisha na mambo ya mbinguni, nikitoa moyo na mikono kwa upendo.",
+        "translation_quote": "Nina uhuru wa kushughulikia mambo ya juu, nikitoa moyo na mikono kwa upendo."
+      },
+      {
+        "location": "Stanza 2, line 6",
+        "severity": "minor",
+        "source_quote": "If He offers me “Prince Charming,” yet may it never dim",
+        "suggested_fix": "Akiniandalia “mchumba wa ndoto zangu,” naomba hilo lisififishe kamwe",
+        "translation_quote": "Akiniandalia “mfalme wa kupendeza,” naomba hilo lisififishe kamwe"
+      }
+    ],
+    "findings_complete": true,
+    "passed": true,
+    "score": 96
+  }
+}

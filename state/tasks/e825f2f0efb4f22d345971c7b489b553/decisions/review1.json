@@ -1,0 +1,21 @@
+{
+  "findings": [
+    {
+      "location": "Paragraph beginning “By 1710”",
+      "severity": "major",
+      "source_quote": "They sought and received a patent for 10,000 acres of this richly forested valley.",
+      "suggested_fix": "“उन्होंने इस घने जंगलों वाली घाटी की 10,000 एकड़ भूमि का अधिकार-पत्र प्राप्त किया।”",
+      "translation_quote": "उन्होंने इस घने जंगलों वाली उपजाऊ घाटी की 10,000 एकड़ भूमि का पट्टा प्राप्त किया।"
+    },
+    {
+      "location": "Paragraph beginning “Where are the Cloister brethren”",
+      "severity": "major",
+      "source_quote": "It is often easier to see the mistakes and weaknesses of others than it is to see our own mistakes, while thinking we are stronger.",
+      "suggested_fix": "“यह सोचना कि हम अधिक मज़बूत हैं, अक्सर हमें दूसरों की गलतियाँ और कमज़ोरियाँ देखने में आसान लगता है; अपनी गलतियाँ देखना उससे कठिन होता है।”",
+      "translation_quote": "अपनी गलतियों को मज़बूत समझते हुए देखना जितना कठिन है, दूसरों की गलतियाँ और कमज़ोरियाँ देखना अक्सर उससे आसान होता है।"
+    }
+  ],
+  "outcome": "quality_rejection",
+  "reason": null,
+  "stage": "review1"
+}

@@ -1,0 +1,32 @@
+{
+  "received_at": "2026-12-10T06:55:00+00:00",
+  "response": {
+    "content": "{\"findings\":[{\"location\":\"Paragraph 2\",\"severity\":\"minor\",\"source_quote\":\"“During the Dark Ages (c. 5th–15th centuries)”\",\"suggested_fix\":\"«I middelalderen (omtrent fra 500- til 1400-tallet)»\",\"translation_quote\":\"«I middelalderen (omtrent 500–1500-tallet)»\"},{\"location\":\"Paragraph 6\",\"severity\":\"minor\",\"source_quote\":\"“Our British friends have no like-minded believers to fellowship with.”\",\"suggested_fix\":\"«Våre britiske venner har ingen likesinnede troende å ha fellesskap med.»\",\"translation_quote\":\"«Våre britiske venner har ingen trosfeller å ha fellesskap med.»\"}],\"findings_complete\":true,\"passed\":true,\"score\":98}",
+    "content_bytes": 649,
+    "content_evidence_truncated": false,
+    "content_sha256": "eb7ffdfc9b893d50ba0e38ff44e8e1c781be8f37461477e3f6c4ace85d66cb08",
+    "finish_reason": "stop",
+    "model": "gpt-6-luna",
+    "outcome": "structured_response",
+    "provider_failure": null,
+    "usage": {
+      "completion_tokens": 808,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 617,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 3578,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 2475,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 4386
+    }
+  },
+  "review_attempts": 1,
+  "stage": "review1",
+  "translation_attempts": 1
+}

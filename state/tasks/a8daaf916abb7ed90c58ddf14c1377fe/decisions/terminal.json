@@ -1,0 +1,28 @@
+{
+  "findings": [
+    {
+      "location": "Lied, eerste couplet",
+      "severity": "minor",
+      "source_quote": "Into Thy holy likeness to grow;",
+      "suggested_fix": "Te groeien naar Uw heilig beeld;",
+      "translation_quote": "Te groeien naar Uw heiligheid;"
+    },
+    {
+      "location": "Lied, eerste couplet",
+      "severity": "minor",
+      "source_quote": "Yearning Thy love more fully to know.",
+      "suggested_fix": "Verlangend Uw liefde vollediger te kennen.",
+      "translation_quote": "Verlangend Uw liefde beter te kennen."
+    },
+    {
+      "location": "Lied, refrein",
+      "severity": "minor",
+      "source_quote": "Cleanse and refine my tho’t and affection,",
+      "suggested_fix": "Reinig en louter mijn gedachten en gevoelens,",
+      "translation_quote": "Reinig en louter mijn gedachten en verlangens,"
+    }
+  ],
+  "outcome": "complete",
+  "reason": null,
+  "stage": "terminal"
+}

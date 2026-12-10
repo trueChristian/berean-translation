@@ -1,0 +1,21 @@
+{
+  "findings": [
+    {
+      "location": "Stycket under rubriken ”Missnöje”",
+      "severity": "minor",
+      "source_quote": "for you as a woman of God",
+      "suggested_fix": "Byt ”som en gudskvinna” mot ”som en kvinna av Gud” eller ”som en kvinna som tillhör Gud”.",
+      "translation_quote": "för dig som en gudskvinna"
+    },
+    {
+      "location": "Stycket om Ester",
+      "severity": "minor",
+      "source_quote": "Esther, the queen was faced with a serious dilemma.",
+      "suggested_fix": "Ändra inledningen till ”Drottning Ester ställdes inför ett allvarligt dilemma.”",
+      "translation_quote": "Esters, drottningens, ställdes inför ett allvarligt dilemma."
+    }
+  ],
+  "outcome": "quality_pass",
+  "reason": null,
+  "stage": "review1"
+}

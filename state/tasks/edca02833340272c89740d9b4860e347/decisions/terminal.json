@@ -1,0 +1,14 @@
+{
+  "findings": [
+    {
+      "location": "Article HTML, image 7 caption and concluding paragraph",
+      "severity": "minor",
+      "source_quote": "“Man got himself into a pit from which he could not escape.” / “a pit he could not escape from”",
+      "suggested_fix": "Use “keluar dari” or “meloloskan diri dari” for “escape from,” rather than “menghindari.” For example: “Manusia membuat dirinya sendiri terjerumus ke dalam lubang yang tak dapat ia keluari.”",
+      "translation_quote": "“Manusia membuat dirinya sendiri terjerumus ke dalam lubang yang tak dapat ia hindari.”"
+    }
+  ],
+  "outcome": "complete",
+  "reason": null,
+  "stage": "terminal"
+}

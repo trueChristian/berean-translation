@@ -1,0 +1,14 @@
+{
+  "findings": [
+    {
+      "location": "HTML paragraph beginning «Братья приходили на их вечеринки…»",
+      "severity": "major",
+      "source_quote": "These angry and violent young people were acting out the hatred of their parents!",
+      "suggested_fix": "Заменить на: «Эти озлобленные и жестокие молодые люди выражали ненависть своих родителей!»",
+      "translation_quote": "Эти озлобленные и жестокие молодые люди проявляли ненависть своих родителей!"
+    }
+  ],
+  "outcome": "quality_rejection",
+  "reason": null,
+  "stage": "review1"
+}

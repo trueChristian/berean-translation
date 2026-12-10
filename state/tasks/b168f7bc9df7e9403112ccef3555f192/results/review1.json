@@ -1,0 +1,38 @@
+{
+  "provenance": {
+    "model": "gpt-6-luna",
+    "request_id": "365a2558-cd46-436d-a71d-802d553a9a2e",
+    "response_id": "chatcmpl-EtSIJRq6L5XyIKe2LPSyR6VaK9sYh",
+    "usage": {
+      "completion_tokens": 604,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 512,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 6806,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 5703,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 7410
+    }
+  },
+  "received_at": "2026-12-10T06:55:04+00:00",
+  "result": {
+    "findings": [
+      {
+        "location": "Párrafo que comienza «Mientras pastoreaba la iglesia en Haití»",
+        "severity": "minor",
+        "source_quote": "I had a rude awakening one morning.",
+        "suggested_fix": "«una mañana tuve un duro despertar»",
+        "translation_quote": "una mañana me llevé un duro despertar"
+      }
+    ],
+    "findings_complete": true,
+    "passed": true,
+    "score": 99
+  }
+}

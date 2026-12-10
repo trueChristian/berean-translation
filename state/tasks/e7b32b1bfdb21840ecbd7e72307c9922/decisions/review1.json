@@ -1,0 +1,28 @@
+{
+  "findings": [
+    {
+      "location": "Lead paragraph",
+      "severity": "major",
+      "source_quote": "He had just become engaged to Rachel",
+      "suggested_fix": "Alikuwa ametoka tu kuchumbiwa na Rachel",
+      "translation_quote": "Alikuwa amechumbiana na Rachel"
+    },
+    {
+      "location": "Paragraph beginning “Nina majuto mengi”",
+      "severity": "minor",
+      "source_quote": "Seek to lose confidence in your own ability, but find confidence in Christ.",
+      "suggested_fix": "Jitahidini kuacha kujitegemea kwa uwezo wenu wenyewe, bali mpate uhakika katika Kristo.",
+      "translation_quote": "Jitahidini kupoteza imani katika uwezo wenu wenyewe, lakini mpate imani katika Kristo."
+    },
+    {
+      "location": "Paragraph beginning “Walikuwa safarini kuelekea Iowa”",
+      "severity": "minor",
+      "source_quote": "his cab caught on fire",
+      "suggested_fix": "sehemu ya dereva ya lori lake kushika moto",
+      "translation_quote": "teksi ya lori lake kushika moto"
+    }
+  ],
+  "outcome": "quality_rejection",
+  "reason": null,
+  "stage": "review1"
+}

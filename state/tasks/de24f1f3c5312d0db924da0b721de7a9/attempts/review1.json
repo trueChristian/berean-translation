@@ -1,0 +1,32 @@
+{
+  "received_at": "2026-12-10T06:55:26+00:00",
+  "response": {
+    "content": "{\"findings\":[{\"location\":\"Poem, stanza beginning “In them let all mankind behold”\",\"severity\":\"major\",\"source_quote\":\"Mighty their envious woes to move,\",\"suggested_fix\":\"তাদের ঈর্ষান্বিত শত্রুদের বিচলিত করার শক্তিতে মহান,\",\"translation_quote\":\"তাদের ঈর্ষান্বিত দুঃখ জাগানোর শক্তিতে মহান,\"},{\"location\":\"Poem, stanza beginning “Jesus, from whom all blessings flow”\",\"severity\":\"major\",\"source_quote\":\"Great Builder of thy Church below,\",\"suggested_fix\":\"পৃথিবীতে তোমার মণ্ডলীর মহান নির্মাতা,\",\"translation_quote\":\"পৃথিবীর নিচে তোমার মণ্ডলীর মহান নির্মাতা,\"},{\"location\":\"Closing source attribution\",\"severity\":\"minor\",\"source_quote\":\"Taken from\",\"suggested_fix\":\"<em>উৎস থেকে নেওয়া হয়েছে</em>\",\"translation_quote\":\"<em>গৃহীত হয়েছে</em>\"}],\"findings_complete\":true,\"passed\":false,\"score\":89}",
+    "content_bytes": 1157,
+    "content_evidence_truncated": false,
+    "content_sha256": "509c67119b2643bd3e99f32f3bd818cd6d9b5b4b8f5a59cef4e81f3786d65dc2",
+    "finish_reason": "stop",
+    "model": "gpt-6-luna",
+    "outcome": "structured_response",
+    "provider_failure": null,
+    "usage": {
+      "completion_tokens": 742,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 512,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 5208,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 4105,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 5950
+    }
+  },
+  "review_attempts": 1,
+  "stage": "review1",
+  "translation_attempts": 1
+}

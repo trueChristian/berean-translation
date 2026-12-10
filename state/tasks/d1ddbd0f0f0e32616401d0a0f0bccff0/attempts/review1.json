@@ -1,0 +1,32 @@
+{
+  "received_at": "2026-12-10T06:55:19+00:00",
+  "response": {
+    "content": "{\"findings\":[{\"location\":\"반응성 설명 문단\",\"severity\":\"major\",\"source_quote\":\"“how a child reacts or fails to react appropriately to attempts at emotional bonding or care from others, particularly caregivers”\",\"suggested_fix\":\"“특히 양육자를 비롯한 다른 사람들이 정서적 유대를 맺거나 보살피려는 시도에 아이가 어떻게 반응하거나 적절히 반응하지 못하는지를”로 수정해, 유대와 보살핌을 시도하는 주체가 다른 사람임을 분명히 해 주세요.\",\"translation_quote\":\"“정서적 유대나 다른 사람, 특히 양육자의 보살핌을 받고자 하는 시도에 아이가 어떻게 반응하거나 적절히 반응하지 못하는지를”\"},{\"location\":\"‘징계’라는 말의 의미를 설명하는 문단\",\"severity\":\"major\",\"source_quote\":\"“if they refuse to see that their discipline or correction is an act of love”\",\"suggested_fix\":\"“징계나 교정이 사랑의 행위임을 인정하기를 거부한다면”으로 수정해 주세요.\",\"translation_quote\":\"“징계나 교정이 사랑의 행위임을 깨닫지 못하기를 거부한다면”\"}],\"findings_complete\":true,\"passed\":false,\"score\":90}",
+    "content_bytes": 1208,
+    "content_evidence_truncated": false,
+    "content_sha256": "e108e07b5c8f36f82efae2b44031a0ee89bac2d539de78edfaeba5499caf8955",
+    "finish_reason": "stop",
+    "model": "gpt-6-luna",
+    "outcome": "structured_response",
+    "provider_failure": null,
+    "usage": {
+      "completion_tokens": 1087,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 790,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 9682,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 8579,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 10769
+    }
+  },
+  "review_attempts": 1,
+  "stage": "review1",
+  "translation_attempts": 1
+}

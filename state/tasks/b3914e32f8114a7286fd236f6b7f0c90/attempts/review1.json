@@ -1,0 +1,32 @@
+{
+  "received_at": "2026-12-10T06:55:05+00:00",
+  "response": {
+    "content": "{\"findings\":[{\"location\":\"HTML, paragraph beginning “Não consigo pensar”\",\"severity\":\"minor\",\"source_quote\":\"“my 50th birthday”\",\"suggested_fix\":\"“do meu 50º aniversário”\",\"translation_quote\":\"“do meu aniversário de 50º aniversário”\"},{\"location\":\"HTML, DEFCON levels list, item 2\",\"severity\":\"minor\",\"source_quote\":\"“Normal but increased intelligence and security.”\",\"suggested_fix\":\"“Prontidão normal, mas com maior coleta de informações e segurança.”\",\"translation_quote\":\"“Normal, mas com aumento da inteligência e da segurança.”\"}],\"findings_complete\":true,\"passed\":true,\"score\":98}",
+    "content_bytes": 627,
+    "content_evidence_truncated": false,
+    "content_sha256": "679fbdd61f7fd3c6a878b0e2681b515325ac3ccf9aa22008be2da2dec755ddfa",
+    "finish_reason": "stop",
+    "model": "gpt-6-luna",
+    "outcome": "structured_response",
+    "provider_failure": null,
+    "usage": {
+      "completion_tokens": 867,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 709,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 8097,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 6994,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 8964
+    }
+  },
+  "review_attempts": 1,
+  "stage": "review1",
+  "translation_attempts": 1
+}

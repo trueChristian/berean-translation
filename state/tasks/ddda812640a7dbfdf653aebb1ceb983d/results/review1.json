@@ -1,0 +1,38 @@
+{
+  "provenance": {
+    "model": "gpt-6-luna",
+    "request_id": "a4b8cd7f-524c-4055-a976-47129deeb4a3",
+    "response_id": "chatcmpl-EtSHc20lX56VAoGWveB8OkqvWD7jS",
+    "usage": {
+      "completion_tokens": 978,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 740,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 7567,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 6464,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 8545
+    }
+  },
+  "received_at": "2026-12-10T06:55:26+00:00",
+  "result": {
+    "findings": [
+      {
+        "location": "शीर्षक और पूरे लेख में “revival” के अनुवाद; उदाहरण: अनुच्छेद 1, 2 और अंतिम अनुच्छेद",
+        "severity": "major",
+        "source_quote": "“The Inconvenient Revival”; “As the fires of revival spread”; “We need to pray for revival to spark.”",
+        "suggested_fix": "“revival” के लिए पूरे लेख में “आत्मिक जागृति” या संदर्भानुसार “जागृति” का प्रयोग करें; उदाहरणतः शीर्षक “असुविधाजनक आत्मिक जागृति” और “पुनरुत्थान की आग” के स्थान पर “जागृति की आग”।",
+        "translation_quote": "“असुविधाजनक पुनरुत्थान”; “जैसे-जैसे पुनरुत्थान की आग फैलती है”; “हमें पुनरुत्थान की चिंगारी भड़कने के लिए प्रार्थना करनी चाहिए।”"
+      }
+    ],
+    "findings_complete": true,
+    "passed": false,
+    "score": 92
+  }
+}

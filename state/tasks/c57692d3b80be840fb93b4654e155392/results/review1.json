@@ -1,0 +1,38 @@
+{
+  "provenance": {
+    "model": "gpt-6-luna",
+    "request_id": "03a56360-0221-45f9-ba17-f34239acc66c",
+    "response_id": "chatcmpl-EtSIhlBqiVRhHIr8F3ANVridzGqmd",
+    "usage": {
+      "completion_tokens": 668,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 512,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 1781,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 678,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 2449
+    }
+  },
+  "received_at": "2026-12-10T06:55:13+00:00",
+  "result": {
+    "findings": [
+      {
+        "location": "অনুচ্ছেদ ২",
+        "severity": "minor",
+        "source_quote": "Christian scholarship is the Church’s prodigious invention to defend itself against the Bible",
+        "suggested_fix": "বাইবেলের বিরুদ্ধে গির্জাকে রক্ষা করার জন্য খ্রিষ্টীয় পাণ্ডিত্যই গির্জার এক অসাধারণ উদ্ভাবন।",
+        "translation_quote": "বাইবেলের বিরুদ্ধে নিজেদের রক্ষা করতে, যাতে বাইবেল খুব কাছে না এসেও আমরা ভালো খ্রিষ্টান হয়ে থাকতে পারি—তা নিশ্চিত করতেই গির্জা এই অসাধারণ উদ্ভাবন করেছে।"
+      }
+    ],
+    "findings_complete": true,
+    "passed": true,
+    "score": 97
+  }
+}

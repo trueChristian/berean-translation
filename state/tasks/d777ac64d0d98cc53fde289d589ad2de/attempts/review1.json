@@ -1,0 +1,32 @@
+{
+  "received_at": "2026-12-10T06:55:22+00:00",
+  "response": {
+    "content": "{\"findings\":[{\"location\":\"Third poem, line 3\",\"severity\":\"minor\",\"source_quote\":\"For child, when they are lifted\",\"suggested_fix\":\"কারণ, সন্তান, যখন সেগুলো সরিয়ে নেওয়া হয়\",\"translation_quote\":\"কারণ, সন্তান, সেগুলো তুলে রাখলে\"}],\"findings_complete\":true,\"passed\":true,\"score\":98}",
+    "content_bytes": 399,
+    "content_evidence_truncated": false,
+    "content_sha256": "968ac93b142a6bacb0dc139fe97c3a79eb2e9826db053353964e5484809e815b",
+    "finish_reason": "stop",
+    "model": "gpt-6-luna",
+    "outcome": "structured_response",
+    "provider_failure": null,
+    "usage": {
+      "completion_tokens": 752,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 655,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 1983,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 880,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 2735
+    }
+  },
+  "review_attempts": 1,
+  "stage": "review1",
+  "translation_attempts": 1
+}

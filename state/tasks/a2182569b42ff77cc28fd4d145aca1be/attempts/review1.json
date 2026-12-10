@@ -1,0 +1,32 @@
+{
+  "received_at": "2026-12-10T06:54:56+00:00",
+  "response": {
+    "content": "{\"findings\":[{\"location\":\"הציטוט ממשלי כ״ג:22, בפסקה המתחילה ״משלי כ״ג:22–26 יהיה הקטע״; וגם בפסקה המתחילה ״באותו פסוק״ ובסעיף 1, ״שמע לאביך״\",\"severity\":\"major\",\"source_quote\":\"“Hearken unto thy father that begat thee” (Proverbs 23:22).\",\"suggested_fix\":\"בכל שלושת המקומות החליפו את ״שמע לאביך זה ילדך״ ב״שמע לאביך אשר ילדך״. בציטוט הארוך: ״שמע לאביך אשר ילדך, ואל תבוז כי זקנה אמך״.\",\"translation_quote\":\"״שמע לאביך זה ילדך״ (משלי כ״ג:22); ובציטוט הארוך: ״שמע לאביך זה ילדך, ואל תבוז כי זקנה אמך״.\"},{\"location\":\"פסקה תחת הכותרת ״5. קנה מוסר״\",\"severity\":\"minor\",\"source_quote\":\"“I’m going to spend time and soul money on getting instruction.”\",\"suggested_fix\":\"הוסיפו את רכיב ״נפש״: ״אני עומד להשקיע זמן ומשאבי נפש כדי לקבל מוסר״.\",\"translation_quote\":\"״אני עומד להשקיע זמן וכסף כדי לקבל מוסר״.\"}],\"findings_complete\":true,\"passed\":false,\"score\":93}",
+    "content_bytes": 1227,
+    "content_evidence_truncated": false,
+    "content_sha256": "b426801a89972fa2ed08777558229a8c8e5b199f34cff48c5019ebe45a1910f5",
+    "finish_reason": "stop",
+    "model": "gpt-6-luna",
+    "outcome": "structured_response",
+    "provider_failure": null,
+    "usage": {
+      "completion_tokens": 1246,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 893,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 10699,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 9596,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 11945
+    }
+  },
+  "review_attempts": 1,
+  "stage": "review1",
+  "translation_attempts": 1
+}

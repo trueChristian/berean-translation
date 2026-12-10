@@ -1,0 +1,14 @@
+{
+  "findings": [
+    {
+      "location": "Poem, stanza 1 line 3 and stanza 3 line 1",
+      "severity": "major",
+      "source_quote": "“So many ‘whys’ and ‘wherefores’” / “Oh change the ‘whys’ and ‘wherefores’”",
+      "suggested_fix": "Replace «hvorfor» og «hvordan» with wording that conveys reasons and explanations, for example «hvorfor-spørsmål og forklaringer» in both lines.",
+      "translation_quote": "«Så mange «hvorfor» og «hvordan»» / «Å, bytt ut «hvorfor» og «hvordan»»"
+    }
+  ],
+  "outcome": "quality_rejection",
+  "reason": null,
+  "stage": "review1"
+}

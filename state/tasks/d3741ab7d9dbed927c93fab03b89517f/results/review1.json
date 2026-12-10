@@ -1,0 +1,45 @@
+{
+  "provenance": {
+    "model": "gpt-6-luna",
+    "request_id": "4f310e35-9bbe-46ee-b3e4-309820fef095",
+    "response_id": "chatcmpl-EtSHSQobakmQznNvrQGMKVXUIP8IP",
+    "usage": {
+      "completion_tokens": 919,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 755,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 8807,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 7704,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 9726
+    }
+  },
+  "received_at": "2026-12-10T06:55:20+00:00",
+  "result": {
+    "findings": [
+      {
+        "location": "Paragraph beginning “ہم سب یہ جانتے ہیں”",
+        "severity": "minor",
+        "source_quote": "a royal priesthood",
+        "suggested_fix": "شاہی کاہنوں کی جماعت",
+        "translation_quote": "شاہی کاہنوں کا فرقہ"
+      },
+      {
+        "location": "Paragraph beginning “نبی سموئیل نے”",
+        "severity": "minor",
+        "source_quote": "thou shall prophesy and shall be turned into another man",
+        "suggested_fix": "تو نبوت کرے گا اور ایک نیا انسان بن جائے گا",
+        "translation_quote": "تو نبوت کرے گا اور ایک دوسرے آدمی میں بدل جائے گا"
+      }
+    ],
+    "findings_complete": true,
+    "passed": true,
+    "score": 98
+  }
+}

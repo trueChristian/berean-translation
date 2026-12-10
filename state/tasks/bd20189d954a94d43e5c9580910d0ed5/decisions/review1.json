@@ -1,0 +1,21 @@
+{
+  "findings": [
+    {
+      "location": "HTML, paragraph 1",
+      "severity": "major",
+      "source_quote": "those who name the Name of Christ",
+      "suggested_fix": "dem som bekjenner seg til Kristus",
+      "translation_quote": "dem som påkaller Kristi navn"
+    },
+    {
+      "location": "HTML, lyrics, stanza 1, line 3",
+      "severity": "minor",
+      "source_quote": "Thirsting for more and deeper communion,",
+      "suggested_fix": "jeg tørster etter mer og dypere fellesskap,",
+      "translation_quote": "jeg tørster etter dypere fellesskap,"
+    }
+  ],
+  "outcome": "quality_rejection",
+  "reason": null,
+  "stage": "review1"
+}

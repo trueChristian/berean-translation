@@ -1,0 +1,38 @@
+{
+  "provenance": {
+    "model": "gpt-6-luna",
+    "request_id": "0c9648a2-bbb6-4b8c-b8ac-e662c69f8153",
+    "response_id": "chatcmpl-EtSHlXgM6iP9s990K1GwQpXGGw58l",
+    "usage": {
+      "completion_tokens": 791,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 618,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 1923,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 820,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 2714
+    }
+  },
+  "received_at": "2026-12-10T06:55:23+00:00",
+  "result": {
+    "findings": [
+      {
+        "location": "Poem, stanza 1 line 3 and stanza 3 line 1",
+        "severity": "major",
+        "source_quote": "“So many ‘whys’ and ‘wherefores’” / “Oh change the ‘whys’ and ‘wherefores’”",
+        "suggested_fix": "Replace «hvorfor» og «hvordan» with wording that conveys reasons and explanations, for example «hvorfor-spørsmål og forklaringer» in both lines.",
+        "translation_quote": "«Så mange «hvorfor» og «hvordan»» / «Å, bytt ut «hvorfor» og «hvordan»»"
+      }
+    ],
+    "findings_complete": true,
+    "passed": false,
+    "score": 94
+  }
+}

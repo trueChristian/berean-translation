@@ -1,0 +1,32 @@
+{
+  "received_at": "2026-12-10T06:55:35+00:00",
+  "response": {
+    "content": "{\"findings\":[{\"location\":\"Cita sobre la ejecución de Juan Hus\",\"severity\":\"minor\",\"source_quote\":\"“all arch-heretics stink pretty bad after they die.”\",\"suggested_fix\":\"Replace «arch herejes» with «herejes consumados» or «herejes de primera categoría» to avoid the incorrect separation of the prefix and to convey the expression naturally.\",\"translation_quote\":\"«todos los arch herejes apestan bastante después de morir»\"}],\"findings_complete\":true,\"passed\":true,\"score\":98}",
+    "content_bytes": 489,
+    "content_evidence_truncated": false,
+    "content_sha256": "1cc0c5f2dc732220bfd13252b4e6d600fe8553b855a1af297f5449e1075e78d0",
+    "finish_reason": "stop",
+    "model": "gpt-6-luna",
+    "outcome": "structured_response",
+    "provider_failure": null,
+    "usage": {
+      "completion_tokens": 633,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 512,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 8753,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 7650,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 9386
+    }
+  },
+  "review_attempts": 1,
+  "stage": "review1",
+  "translation_attempts": 1
+}

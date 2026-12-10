@@ -1,0 +1,14 @@
+{
+  "findings": [
+    {
+      "location": "Lordship Teaching, final quoted paragraph",
+      "severity": "major",
+      "source_quote": "“There’s nothing wrong with ________, but whose voice are you hearing?”",
+      "suggested_fix": "«Det er ikke noe galt med ________, men hvem sin stemme er det du hører på?»",
+      "translation_quote": "«Det er ikke noe galt med ________, men hvis stemme hører du på?»"
+    }
+  ],
+  "outcome": "quality_rejection",
+  "reason": null,
+  "stage": "review1"
+}

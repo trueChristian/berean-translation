@@ -1,0 +1,21 @@
+{
+  "findings": [
+    {
+      "location": "الفقرة الرابعة",
+      "severity": "minor",
+      "source_quote": "Johnny racked his brain, trying to figure out what he could do with that letter.",
+      "suggested_fix": "أجهد جوني فكره محاولًا أن يكتشف ما يمكنه فعله بتلك الرسالة.",
+      "translation_quote": "أعمل جوني فكره محاولًا أن يكتشف ما يمكنه فعله بتلك الرسالة."
+    },
+    {
+      "location": "الفقرة الأولى",
+      "severity": "minor",
+      "source_quote": "a note written by his teacher",
+      "suggested_fix": "كان يمسك بيده رسالة كتبتها معلمته، وكان من المفترض أن يوصلها إلى والديه.",
+      "translation_quote": "كان يمسك بيده رسالة كتبها معلمه، وكان من المفترض أن يوصلها إلى والديه."
+    }
+  ],
+  "outcome": "complete",
+  "reason": null,
+  "stage": "terminal"
+}

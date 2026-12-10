@@ -5,7 +5,6 @@
   "autonomous_recovery": false,
   "base_html_sha256": "5cf5e17e27efaa48b418c9df664eff52b84275d8d82b03b4ef49410d626d8aff",
   "base_metadata_sha256": "a7901e144345aec44ee3c4d98e8e4cc0ddd06fc33627cab75a5554a11624b1fc",
-  "batch": "ff95c1005eaf495997468fd01ceed572",
   "campaign": "auto-725977ced2a7c5eebc4bb0c3fc8f43fbb49aa118d9149281493c80181b690ca7",
   "created_at": "2026-12-04T11:24:15+00:00",
   "events": [
@@ -28,10 +27,39 @@
         },
         "total_tokens": 6544
       }
+    },
+    {
+      "model": "gpt-6-luna",
+      "stage": "review1",
+      "usage": {
+        "completion_tokens": 935,
+        "completion_tokens_details": {
+          "accepted_prediction_tokens": 0,
+          "audio_tokens": 0,
+          "reasoning_tokens": 808,
+          "rejected_prediction_tokens": 0
+        },
+        "prompt_tokens": 6898,
+        "prompt_tokens_details": {
+          "audio_tokens": 0,
+          "cache_write_tokens": 5795,
+          "cached_tokens": 1100
+        },
+        "total_tokens": 7833
+      }
     }
   ],
   "failure_kind": "structured_response",
-  "findings": [],
+  "findings": [
+    {
+      "location": "Elenco dei «Io farò», Salmo 52:9b",
+      "severity": "minor",
+      "source_quote": "“I will wait on thy name.”",
+      "suggested_fix": "Sostituire «Io attenderò il tuo nome» con «Confiderò nel tuo nome» per esprimere l’attesa fiduciosa implicita nel passo.",
+      "translation_quote": "«Io attenderò il tuo nome.»"
+    }
+  ],
+  "finished_at": "2026-12-10T06:55:18+00:00",
   "id": "cea17716d0a92544416465b891ee9efc",
   "issue_id": "da792693-72ef-5710-88dc-6b10ec428ba6",
   "language": "ita",
@@ -120,9 +148,11 @@
     }
   },
   "protected": false,
+  "quality_score": 97,
   "rejection_reason": "Audit the full candidate against the authoritative English and substantiate each finding",
   "review_attempts": 1,
   "review_model": "gpt-6-luna",
+  "review_model_actual": "gpt-6-luna",
   "source_snapshot": "state/sources/b2f19481a48521c4d0322aae6704a95f20e957ce5577b440de831e16df290fcb.json",
   "stage": "review1",
   "stage_budget": {
@@ -138,7 +168,7 @@
     "total_reserved_usd": 0.088769,
     "version": 1
   },
-  "status": "in_batch",
+  "status": "complete",
   "translation_attempts": 1,
   "translation_key": "9b139dcc19047f916d902b0877182776363814fcc8a0e6d49a2d647192f4495e",
   "translation_model_actual": "gpt-6-luna"

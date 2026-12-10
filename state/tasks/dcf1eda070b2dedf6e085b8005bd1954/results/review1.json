@@ -1,0 +1,45 @@
+{
+  "provenance": {
+    "model": "gpt-6-luna",
+    "request_id": "93e4e567-0885-4e86-a923-376162c76224",
+    "response_id": "chatcmpl-EtSHxd127qKhRCCHZfaD11T0fkg0o",
+    "usage": {
+      "completion_tokens": 730,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 512,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 4661,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 3558,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 5391
+    }
+  },
+  "received_at": "2026-12-10T06:55:25+00:00",
+  "result": {
+    "findings": [
+      {
+        "location": "Poem stanza beginning “Lord, if I now thy drawings feel”",
+        "severity": "major",
+        "source_quote": "“Lord, if I now thy drawings feel”",
+        "suggested_fix": "Vervang “uw trekken voel” door “uw leiding voel” (of “uw roepstem voel”), zodat het verwijst naar Gods innerlijke aandrang en niet naar zijn gelaatstrekken.",
+        "translation_quote": "“Heer, als ik nu uw trekken voel”"
+      },
+      {
+        "location": "Laatste gedichtsstrofe, eerste regel",
+        "severity": "major",
+        "source_quote": "“Tell me, or thou shalt never go”",
+        "suggested_fix": "Vervang “Zeg mij, of Gij zult nooit gaan” door “Zeg mij, anders zult Gij nooit gaan”, zodat de voorwaarde en het verzoek behouden blijven.",
+        "translation_quote": "“Zeg mij, of Gij zult nooit gaan”"
+      }
+    ],
+    "findings_complete": true,
+    "passed": false,
+    "score": 91
+  }
+}

@@ -1,0 +1,38 @@
+{
+  "provenance": {
+    "model": "gpt-6-luna",
+    "request_id": "19ff0448-a10b-4319-aea5-3908b3007b4e",
+    "response_id": "chatcmpl-EtSHTPOAXgu7iX9BXMgPhHMrwrdLH",
+    "usage": {
+      "completion_tokens": 881,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 693,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 3276,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 2173,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 4157
+    }
+  },
+  "received_at": "2026-12-10T06:55:23+00:00",
+  "result": {
+    "findings": [
+      {
+        "location": "Poem stanza beginning “No robes too starched”",
+        "severity": "minor",
+        "source_quote": "No robes too starched, no minds too great, / To stoop and lift a fallen mate,",
+        "suggested_fix": "<p class=\"poem\">Geen kleed te styf gestyfsel, geen verstand te groot,<br>Om af te buk en ’n gevalle maat op te help,<br>Of in ’n troebel golf in te duik<br>Om ’n sterwende sondaar se lewe te red nie.</p>",
+        "translation_quote": "Geen te stywe klere, geen te groot verstand,<br>Om af te buk en ’n gevalle maat op te help,"
+      }
+    ],
+    "findings_complete": true,
+    "passed": true,
+    "score": 98
+  }
+}
