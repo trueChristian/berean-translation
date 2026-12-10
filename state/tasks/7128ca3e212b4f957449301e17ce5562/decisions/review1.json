@@ -1,0 +1,14 @@
+{
+  "findings": [
+    {
+      "location": "Poem, first and third stanzas",
+      "severity": "major",
+      "source_quote": "“So many ‘whys’ and ‘wherefores’ / Are in that burden stowed” and “Oh change the ‘whys’ and ‘wherefores’”",
+      "suggested_fix": "Replace “porquês” e “como assim” in both locations with “porquês” e “razões” (or another wording that conveys causes and reasons, not “how so”).",
+      "translation_quote": "“Tantos ‘porquês’ e ‘como assim’ / Estão nesse peso guardados” and “Oh, mude os ‘porquês’ e ‘como assim’”"
+    }
+  ],
+  "outcome": "quality_rejection",
+  "reason": null,
+  "stage": "review1"
+}

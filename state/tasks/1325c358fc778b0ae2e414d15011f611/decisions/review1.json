@@ -1,0 +1,14 @@
+{
+  "findings": [
+    {
+      "location": "Poème, strophe commençant par « Ils aiment tant que cet amour déborde »",
+      "severity": "minor",
+      "source_quote": "“Then when from billowy depths of sin / A drowning man is brought safe in,”",
+      "suggested_fix": "Remplacer les deux vers concernés par « Qu’il n’est plus grande joie pour un membre d’équipage / Que de ramener sain et sauf un homme qui se noyait / Des profondeurs houleuses du péché, » en adaptant la coupure des vers si nécessaire.",
+      "translation_quote": "« Aucune joie plus grande ne connaît un membre d’équipage / Que celle d’accueillir sain et sauf, / Des profondeurs houleuses du péché, un homme qui se noyait, »"
+    }
+  ],
+  "outcome": "quality_pass",
+  "reason": null,
+  "stage": "review1"
+}

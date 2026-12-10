@@ -1,0 +1,14 @@
+{
+  "findings": [
+    {
+      "location": "Paragraph 2",
+      "severity": "minor",
+      "source_quote": "“I feel like she knows me, and it causes conviction with tears.”",
+      "suggested_fix": "Replace „מעורר בי הרשעה ומעלה דמעות בעיניי” with „מעורר בי תחושת תוכחה ומעלה דמעות בעיניי” to convey spiritual conviction rather than guilt or condemnation.",
+      "translation_quote": "„אני מרגיש שהיא מכירה אותי, והדבר מעורר בי הרשעה ומעלה דמעות בעיניי.”"
+    }
+  ],
+  "outcome": "quality_pass",
+  "reason": null,
+  "stage": "review1"
+}

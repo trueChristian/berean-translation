@@ -1,0 +1,14 @@
+{
+  "findings": [
+    {
+      "location": "Lucas 16, citação: “E eu vos digo...”",
+      "severity": "major",
+      "source_quote": "“Make to yourselves friends of the mammon of unrighteousness; that, when ye fail, they may receive you into everlasting habitations.”",
+      "suggested_fix": "Substitua “para que, quando elas faltarem” por “para que, quando falhardes” (ou formulação equivalente que se refira às pessoas, não às riquezas).",
+      "translation_quote": "“E eu vos digo: fazei amigos com as riquezas injustas, para que, quando elas faltarem, vos recebam nas moradas eternas.”"
+    }
+  ],
+  "outcome": "quality_rejection",
+  "reason": null,
+  "stage": "review1"
+}

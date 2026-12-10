@@ -1,0 +1,52 @@
+{
+  "provenance": {
+    "model": "gpt-6-luna",
+    "request_id": "06eb3a14-4795-4628-872e-4c8af4f9cf3e",
+    "response_id": "chatcmpl-EtS9RIYDPWYdq7vWSktz9iTL6QT5r",
+    "usage": {
+      "completion_tokens": 1046,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 761,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 25384,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 24281,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 26430
+    }
+  },
+  "received_at": "2026-12-10T07:23:54+00:00",
+  "result": {
+    "findings": [
+      {
+        "location": "Absatz zum Familienalltag, beginnend „Ich wuchs auf einem Bauernhof auf“",
+        "severity": "major",
+        "source_quote": "“Mom washed on Monday morning, all the clothes for a family of 13”",
+        "suggested_fix": "Ändern zu „Mutter wusch am Montagmorgen die gesamte Wäsche für eine 13-köpfige Familie“.",
+        "translation_quote": "„Mutter wusch am Montagmorgen die gesamte Wäsche für eine Familie mit 13 Kindern“"
+      },
+      {
+        "location": "Absatz über die SS United States, Ausstattung nach dem Umbau",
+        "severity": "major",
+        "source_quote": "“five acres of open deck”",
+        "suggested_fix": "Die Flächenangabe sachgerecht wiedergeben, etwa als „rund zwei Hektar offene Deckfläche“.",
+        "translation_quote": "„fünf Morgen offene Deckfläche“"
+      },
+      {
+        "location": "Absatz über Eric Camille",
+        "severity": "minor",
+        "source_quote": "“Anabaptism is beautiful!”",
+        "suggested_fix": "Ändern zu „Der Täufertum ist wunderschön!“ beziehungsweise grammatisch korrekt „Das Täufertum ist wunderschön!“",
+        "translation_quote": "„Der Täufertum ist wunderschön!“"
+      }
+    ],
+    "findings_complete": true,
+    "passed": false,
+    "score": 92
+  }
+}

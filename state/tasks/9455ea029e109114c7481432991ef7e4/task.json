@@ -5,7 +5,6 @@
   "autonomous_recovery": false,
   "base_html_sha256": null,
   "base_metadata_sha256": null,
-  "batch": "6ce64624b7c3496597aa03a0894aa4df",
   "campaign": "auto-725977ced2a7c5eebc4bb0c3fc8f43fbb49aa118d9149281493c80181b690ca7",
   "created_at": "2026-12-04T11:24:16+00:00",
   "events": [
@@ -28,10 +27,46 @@
         },
         "total_tokens": 25104
       }
+    },
+    {
+      "model": "gpt-6-luna",
+      "stage": "review1",
+      "usage": {
+        "completion_tokens": 1082,
+        "completion_tokens_details": {
+          "accepted_prediction_tokens": 0,
+          "audio_tokens": 0,
+          "reasoning_tokens": 842,
+          "rejected_prediction_tokens": 0
+        },
+        "prompt_tokens": 25433,
+        "prompt_tokens_details": {
+          "audio_tokens": 0,
+          "cache_write_tokens": 24330,
+          "cached_tokens": 1100
+        },
+        "total_tokens": 26515
+      }
     }
   ],
   "failure_kind": "structured_response",
-  "findings": [],
+  "findings": [
+    {
+      "location": "Paragraph beginning «هل تعرفون الكلمة اليونانية التي تعني»",
+      "severity": "minor",
+      "source_quote": "“Hilaros!” from which we get our English word “hilarious.”",
+      "suggested_fix": "استبدل «هilarious» بـ«hilarious»؛ فهي كلمة إنجليزية مذكورة في المصدر، أما الصيغة الحالية فتمزج حرفًا عربيًا بحروف لاتينية.",
+      "translation_quote": "«هيلاروس!» ومنها اشتُقت كلمتنا الإنجليزية «هilarious» التي تعني شديد المرح."
+    },
+    {
+      "location": "Paragraph beginning «عندما كنت صبيًا، لم نكن نتصل بأحد»",
+      "severity": "minor",
+      "source_quote": "We children would say to our parents",
+      "suggested_fix": "استبدل «وكان أولادنا يقولون لوالدينا» بـ«وكنا نحن الأطفال نقول لوالدينا».",
+      "translation_quote": "وكان أولادنا يقولون لوالدينا"
+    }
+  ],
+  "finished_at": "2026-12-10T07:24:09+00:00",
   "id": "9455ea029e109114c7481432991ef7e4",
   "issue_id": "e4a7fc78-9aac-5bb1-9566-12c2a6c03eff",
   "language": "ara",
@@ -120,9 +155,11 @@
     }
   },
   "protected": false,
+  "quality_score": 98,
   "rejection_reason": "Audit the full candidate against the authoritative English and substantiate each finding",
   "review_attempts": 1,
   "review_model": "gpt-6-luna",
+  "review_model_actual": "gpt-6-luna",
   "source_snapshot": "state/sources/16e9ec026a3f8ee93067448d8dae005a3c2da253ca1e93ba1a8e3f97d617f7fc.json",
   "stage": "review1",
   "stage_budget": {
@@ -138,7 +175,7 @@
     "total_reserved_usd": 0.13901,
     "version": 1
   },
-  "status": "in_batch",
+  "status": "complete",
   "translation_attempts": 1,
   "translation_key": "04b8d0bd0c661c7c1e08511390c13857b08a26a0c950e7f8a20a1402f175f118",
   "translation_model_actual": "gpt-6-luna"

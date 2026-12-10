@@ -1,0 +1,45 @@
+{
+  "provenance": {
+    "model": "gpt-6-luna",
+    "request_id": "300b06f6-5126-4685-8f22-8ccf2076a053",
+    "response_id": "chatcmpl-EtSA66yNnPJfXfCsX0LUrKl0hmO6s",
+    "usage": {
+      "completion_tokens": 1189,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 898,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 27418,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 26315,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 28607
+    }
+  },
+  "received_at": "2026-12-10T07:24:05+00:00",
+  "result": {
+    "findings": [
+      {
+        "location": "「황금률」 절, 크리스마스 선물 지출에 관한 문단",
+        "severity": "major",
+        "source_quote": "For $3 billion a year, 500,000 people could be saved from blindness that occurs simply from the lack of vitamin A.",
+        "suggested_fix": "한 해 30억 달러면 비타민 A 부족만으로 생기는 실명으로부터 50만 명을 구할 수 있습니다.",
+        "translation_quote": "한 해 30억 달러면 비타민 A 부족만으로 생기는 실명을 막아 500,000명의 생명을 구할 수 있습니다."
+      },
+      {
+        "location": "「구약의 훈계」 절, 에스겔 16:49 다음 문단; 같은 절의 다음 문단",
+        "severity": "minor",
+        "source_quote": "God takes our attitude about the poor … very seriously. He takes it very seriously!",
+        "suggested_fix": "해당 두 문단의 “매우 गंभीर하게”를 각각 “매우 심각하게”로 고치십시오.",
+        "translation_quote": "하나님께서는 우리가 가난한 사람을 대하는 태도를 매우 गंभीर하게 여기십니다. … 하나님께서는 이를 매우 गंभीर하게 여기십니다!"
+      }
+    ],
+    "findings_complete": true,
+    "passed": false,
+    "score": 91
+  }
+}

@@ -1,0 +1,32 @@
+{
+  "received_at": "2026-12-10T07:24:12+00:00",
+  "response": {
+    "content": "{\"findings\":[{\"location\":\"Lesson list, Lesson 1\",\"severity\":\"minor\",\"source_quote\":\"Lesson 1 - Drift. How do we respond to drift that happens in our movement?\",\"suggested_fix\":\"Leçon 1 - L’éloignement. Comment réagissons-nous à l’éloignement qui se produit dans notre mouvement ?\",\"translation_quote\":\"Leçon 1 - Le déclin. Comment réagissons-nous au déclin qui se produit dans notre mouvement ?\"}],\"findings_complete\":true,\"passed\":true,\"score\":98}",
+    "content_bytes": 461,
+    "content_evidence_truncated": false,
+    "content_sha256": "ceffb96a1016808661704140faa9dedbd285c011f50491917268e9853e3315ec",
+    "finish_reason": "stop",
+    "model": "gpt-6-luna",
+    "outcome": "structured_response",
+    "provider_failure": null,
+    "usage": {
+      "completion_tokens": 642,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 512,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 9054,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 7951,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 9696
+    }
+  },
+  "review_attempts": 1,
+  "stage": "review1",
+  "translation_attempts": 1
+}

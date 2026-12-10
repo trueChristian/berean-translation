@@ -1,0 +1,14 @@
+{
+  "findings": [
+    {
+      "location": "第二节",
+      "severity": "minor",
+      "source_quote": "I say I am bound; Yet I am free / For service, / For love, / For submission to the will of my God.",
+      "suggested_fix": "我说我受着束缚；<br>然而我为服侍而自由，<br>为爱而自由，<br>为顺服我上帝的旨意而自由。",
+      "translation_quote": "我说我受制于束缚；<br>然而我自由地<br>服侍，<br>去爱，<br>顺服我上帝的旨意。"
+    }
+  ],
+  "outcome": "quality_pass",
+  "reason": null,
+  "stage": "review1"
+}

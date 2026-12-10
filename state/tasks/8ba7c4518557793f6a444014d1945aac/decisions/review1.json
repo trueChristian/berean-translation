@@ -1,0 +1,14 @@
+{
+  "findings": [
+    {
+      "location": "HTML blockquote, paragraphs 1 and 2",
+      "severity": "major",
+      "source_quote": "“The Bible is very easy to understand.” / “to defend itself against the Bible”",
+      "suggested_fix": "Replace ״התנ״ך״ with ״כתבי הקודש״ in both places, so the wording refers to the Bible generally rather than specifically to the Hebrew Bible.",
+      "translation_quote": "״קל מאוד להבין את התנ״ך״ / ״להגן על עצמה מפני התנ״ך״"
+    }
+  ],
+  "outcome": "quality_rejection",
+  "reason": null,
+  "stage": "review1"
+}

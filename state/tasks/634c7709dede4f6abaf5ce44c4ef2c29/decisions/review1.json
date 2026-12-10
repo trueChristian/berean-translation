@@ -1,0 +1,14 @@
+{
+  "findings": [
+    {
+      "location": "Paragraph beginning “Immaginate con me…”",
+      "severity": "major",
+      "source_quote": "“I will not leave you comfortless, Peter. I will come to you.”",
+      "suggested_fix": "Replace “Non vi lascerò orfani, Pietro” with “Non vi lascerò senza conforto, Pietro” to preserve the source’s distinction between being left without comfort and being left as an orphan, which appears separately later.",
+      "translation_quote": "«Non vi lascerò orfani, Pietro. Verrò da voi»"
+    }
+  ],
+  "outcome": "quality_rejection",
+  "reason": null,
+  "stage": "review1"
+}

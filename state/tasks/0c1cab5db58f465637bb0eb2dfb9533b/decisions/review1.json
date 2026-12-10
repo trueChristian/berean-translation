@@ -1,0 +1,14 @@
+{
+  "findings": [
+    {
+      "location": "Deuteronomy 32:30, quoted passage",
+      "severity": "major",
+      "source_quote": "How should one chase a thousand, and two put ten thousand to flight, except their Rock had sold them, and the LORD had shut them up?",
+      "suggested_fix": "Replace «اگر اُن کی چٹان نے اُنہیں نہ بیچ دیا ہوتا، اور خداوند نے اُنہیں حوالے نہ کر دیا ہوتا؟» with «سوائے اس کے کہ اُن کی چٹان نے اُنہیں بیچ دیا ہو، اور خداوند نے اُنہیں حوالے کر دیا ہو؟» تاکہ عبارت یہ معنی دے کہ ان کی شکست اس لیے ہوئی کہ خداوند نے انہیں دشمنوں کے حوالے کر دیا۔",
+      "translation_quote": "ایک ہزار کو ایک کس طرح بھگا سکتا، اور دو دس ہزار کو کس طرح مار بھگا سکتے، اگر اُن کی چٹان نے اُنہیں نہ بیچ دیا ہوتا، اور خداوند نے اُنہیں حوالے نہ کر دیا ہوتا؟"
+    }
+  ],
+  "outcome": "quality_rejection",
+  "reason": null,
+  "stage": "review1"
+}

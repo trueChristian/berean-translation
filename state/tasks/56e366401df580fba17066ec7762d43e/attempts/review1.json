@@ -1,0 +1,32 @@
+{
+  "received_at": "2026-12-10T07:23:45+00:00",
+  "response": {
+    "content": "{\"findings\":[{\"location\":\"HTML, paragraph beginning “Een andere gelegenheid om nieuwe liedjes te oefenen”\",\"severity\":\"major\",\"source_quote\":\"Another place to practice new songs is during family worship. We have done this several ways\",\"suggested_fix\":\"Vervang ‘tijdens de gezinsdienst’ door ‘tijdens de gezinsviering’ of ‘tijdens onze gezinsdevotie’ en gebruik dezelfde term in dit artikel voor ‘family worship’.\",\"translation_quote\":\"Een andere gelegenheid om nieuwe liedjes te oefenen is tijdens de gezinsdienst. We hebben dat op verschillende manieren gedaan\"},{\"location\":\"HTML, paragraph beginning “Ik probeer hem ook aan te moedigen”\",\"severity\":\"major\",\"source_quote\":\"At one point, we started at the beginning of the hymnal and sang in family worship the hymns that we sing frequently in church.\",\"suggested_fix\":\"Vervang ‘tijdens de gezinsdienst’ door dezelfde term voor huiselijke gezinsaanbidding die je gebruikt voor ‘family worship’, bijvoorbeeld ‘tijdens onze gezinsdevotie’.\",\"translation_quote\":\"Op een gegeven moment zijn we vooraan in het gezangboek begonnen en hebben we tijdens de gezinsdienst de gezangen gezongen die we vaak in de kerk zingen.\"}],\"findings_complete\":true,\"passed\":false,\"score\":93}",
+    "content_bytes": 1257,
+    "content_evidence_truncated": false,
+    "content_sha256": "6ceb71176725c846832af966b7bfc310aa37c2d546c19bf8f7b9bfc5183aa1e3",
+    "finish_reason": "stop",
+    "model": "gpt-6-luna",
+    "outcome": "structured_response",
+    "provider_failure": null,
+    "usage": {
+      "completion_tokens": 801,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 512,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 6353,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 5250,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 7154
+    }
+  },
+  "review_attempts": 1,
+  "stage": "review1",
+  "translation_attempts": 1
+}

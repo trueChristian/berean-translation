@@ -1,0 +1,21 @@
+{
+  "findings": [
+    {
+      "location": "첫 번째 문단",
+      "severity": "minor",
+      "source_quote": "A Christ-centered Courtship <em>is a series of messages",
+      "suggested_fix": "그리스도 중심의 구애는 <em>폴 허시버거가 설교한 경건한 구애에 관한 메시지 연재입니다.",
+      "translation_quote": "그리스도 중심의 구애 <em>는 폴 허시버거가 설교한 경건한 구애에 관한 메시지 연재입니다."
+    },
+    {
+      "location": "목표 4",
+      "severity": "minor",
+      "source_quote": "mature in their manners and character",
+      "suggested_fix": "태도와 품행이 성숙해져야 한다는 부담을 품게 하는 것.",
+      "translation_quote": "태도와 인격이 성숙해져야 한다는 부담을 품게 하는 것."
+    }
+  ],
+  "outcome": "complete",
+  "reason": null,
+  "stage": "terminal"
+}

@@ -1,0 +1,45 @@
+{
+  "provenance": {
+    "model": "gpt-6-luna",
+    "request_id": "0c1fbdf2-faa2-42a6-a873-7b2906d69b4b",
+    "response_id": "chatcmpl-EtS9r66QpouOmcIBkyw5uAr6SeqFx",
+    "usage": {
+      "completion_tokens": 1003,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 772,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 2591,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 1488,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 3594
+    }
+  },
+  "received_at": "2026-12-10T07:23:25+00:00",
+  "result": {
+    "findings": [
+      {
+        "location": "Stanza 2, lines 7–8",
+        "severity": "major",
+        "source_quote": "“Any of my heart’s desire, any of my first true love”",
+        "suggested_fix": "Replace “irgendeine meiner ersten wahren Lieben” with “meine erste wahre Liebe” to preserve the singular first love and avoid suggesting multiple romantic loves.",
+        "translation_quote": "“irgendeinen Wunsch meines Herzens, irgendeine meiner ersten wahren Lieben”"
+      },
+      {
+        "location": "Stanza 3, line 5",
+        "severity": "major",
+        "source_quote": "“Whether called to joyful singlehood, or called to marriage sweet”",
+        "suggested_fix": "Replace “Ehelosigkeit” with wording for being unmarried, such as “unverheiratetes Leben,” so the line does not imply celibacy or a vow.",
+        "translation_quote": "“Ob wir zur freudigen Ehelosigkeit oder zur schönen Ehe berufen sind”"
+      }
+    ],
+    "findings_complete": true,
+    "passed": false,
+    "score": 92
+  }
+}

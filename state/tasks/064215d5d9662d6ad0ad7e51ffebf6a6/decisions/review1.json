@@ -1,0 +1,14 @@
+{
+  "findings": [
+    {
+      "location": "Stanza beginning «ingen altfor stivede kapper»",
+      "severity": "major",
+      "source_quote": "“No robes too starched, no minds too great, / To stoop and lift a fallen mate”",
+      "suggested_fix": "Replace the second line with «ingen sinn så store at de ikke bøyer seg og løfter en fallen kamerat,» so the lines convey that none are too grand to help a fallen crewmate.",
+      "translation_quote": "“ingen altfor stivede kapper, ingen altfor store sinn, / som vegrer seg for å bøye seg og løfte en fallen kamerat,”"
+    }
+  ],
+  "outcome": "quality_rejection",
+  "reason": null,
+  "stage": "review1"
+}

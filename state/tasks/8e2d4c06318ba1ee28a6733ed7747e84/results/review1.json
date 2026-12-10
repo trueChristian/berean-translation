@@ -1,0 +1,45 @@
+{
+  "provenance": {
+    "model": "gpt-6-luna",
+    "request_id": "58cddf9b-ccd2-4b10-a69e-8a6e1ecdaf5b",
+    "response_id": "chatcmpl-EtSBOhRqJKO6n74ZCIL2xhmWJbOFl",
+    "usage": {
+      "completion_tokens": 882,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 743,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 1888,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 785,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 2770
+    }
+  },
+  "received_at": "2026-12-10T07:24:07+00:00",
+  "result": {
+    "findings": [
+      {
+        "location": "HTML, first stanza, line 4",
+        "severity": "minor",
+        "source_quote": "Are in that burden stowed",
+        "suggested_fix": "Zitten in die last opgeborgen",
+        "translation_quote": "Zijn in die last gepakt"
+      },
+      {
+        "location": "HTML, third stanza, line 3",
+        "severity": "minor",
+        "source_quote": "For child, when they are lifted",
+        "suggested_fix": "Want kind, wanneer ze worden opgeheven",
+        "translation_quote": "Want kind, als die zijn losgelaten"
+      }
+    ],
+    "findings_complete": true,
+    "passed": true,
+    "score": 97
+  }
+}

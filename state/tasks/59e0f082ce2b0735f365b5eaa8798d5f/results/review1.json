@@ -1,0 +1,45 @@
+{
+  "provenance": {
+    "model": "gpt-6-luna",
+    "request_id": "476d9ec3-debf-4216-a901-0cc09acd9936",
+    "response_id": "chatcmpl-EtS9aVYZp3AaYLAmKqj9xliCJhR7I",
+    "usage": {
+      "completion_tokens": 906,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 687,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 8542,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 7439,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 9448
+    }
+  },
+  "received_at": "2026-12-10T07:23:46+00:00",
+  "result": {
+    "findings": [
+      {
+        "location": "Paragraph beginning “As I pastored the church in Haiti,”",
+        "severity": "major",
+        "source_quote": "If you're not tired of your sin and want to walk away from it forever, you can’t return.",
+        "suggested_fix": "Αν δεν έχεις κουραστεί από την αμαρτία σου και θέλεις να την εγκαταλείψεις για πάντα, δεν μπορείς να επιστρέψεις.",
+        "translation_quote": "Αν δεν έχεις κουραστεί από την αμαρτία σου και δεν θέλεις να την εγκαταλείψεις για πάντα, δεν μπορείς να επιστρέψεις."
+      },
+      {
+        "location": "Paragraph beginning “Freedom from sin is the message”",
+        "severity": "minor",
+        "source_quote": "the unregenerate soul",
+        "suggested_fix": "την ψυχή που δεν έχει αναγεννηθεί",
+        "translation_quote": "την αμετανόητη ψυχή"
+      }
+    ],
+    "findings_complete": true,
+    "passed": false,
+    "score": 92
+  }
+}

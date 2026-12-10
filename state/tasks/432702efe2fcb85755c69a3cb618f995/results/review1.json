@@ -1,0 +1,38 @@
+{
+  "provenance": {
+    "model": "gpt-6-luna",
+    "request_id": "772e480b-a08b-46a5-bf5a-25a696f8338b",
+    "response_id": "chatcmpl-EtS9QRTZMvKM0xUgOcL0WZsIHvNmN",
+    "usage": {
+      "completion_tokens": 901,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 781,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 9853,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 8750,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 10754
+    }
+  },
+  "received_at": "2026-12-10T07:23:37+00:00",
+  "result": {
+    "findings": [
+      {
+        "location": "Paragraf pertama",
+        "severity": "minor",
+        "source_quote": "many soon fell back into their careless state of unsanctified, nominal living",
+        "suggested_fix": "banyak orang segera kembali menjalani kehidupan beragama yang hanya nominal, tanpa kesungguhan dan tanpa pengudusan",
+        "translation_quote": "banyak orang segera kembali menjalani kehidupan nominal yang lalai dan tidak dikuduskan"
+      }
+    ],
+    "findings_complete": true,
+    "passed": true,
+    "score": 98
+  }
+}

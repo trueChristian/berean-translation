@@ -1,0 +1,14 @@
+{
+  "findings": [
+    {
+      "location": "Poème, strophe 6, deuxième vers",
+      "severity": "major",
+      "source_quote": "For Satan and demons this only was planned.",
+      "suggested_fix": "Cela n’était destiné qu’à Satan et aux démons.",
+      "translation_quote": "C’est uniquement cela que Satan et les démons avaient préparé."
+    }
+  ],
+  "outcome": "quality_rejection",
+  "reason": null,
+  "stage": "review1"
+}

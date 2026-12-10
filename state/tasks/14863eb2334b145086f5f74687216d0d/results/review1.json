@@ -1,0 +1,38 @@
+{
+  "provenance": {
+    "model": "gpt-6-luna",
+    "request_id": "b0d4cb9a-7ac8-400a-ac65-0f9a21776758",
+    "response_id": "chatcmpl-EtS9g5FHJZCVaQzBsriuJhiquQlcv",
+    "usage": {
+      "completion_tokens": 740,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 641,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 4481,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 3378,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 5221
+    }
+  },
+  "received_at": "2026-12-10T07:23:19+00:00",
+  "result": {
+    "findings": [
+      {
+        "location": "Paragraph 2",
+        "severity": "minor",
+        "source_quote": "God has all things taken care of for you.",
+        "suggested_fix": "Regozije-se e alegre-se muito, pois Deus tem tudo cuidado para você.",
+        "translation_quote": "Deus cuidou de todas as coisas por você."
+      }
+    ],
+    "findings_complete": true,
+    "passed": true,
+    "score": 98
+  }
+}

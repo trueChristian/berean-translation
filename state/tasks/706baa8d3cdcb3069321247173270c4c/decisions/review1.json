@@ -1,0 +1,14 @@
+{
+  "findings": [
+    {
+      "location": "HTML, tercer párrafo",
+      "severity": "minor",
+      "source_quote": "their “New Order Amish” and conservative “Beachy Amish” churches",
+      "suggested_fix": "sus iglesias «amish del Nuevo Orden» y sus iglesias «amish Beachy» conservadoras",
+      "translation_quote": "sus iglesias «amish del Nuevo Orden» y «amish Beachy» conservadoras"
+    }
+  ],
+  "outcome": "quality_pass",
+  "reason": null,
+  "stage": "review1"
+}

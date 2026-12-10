@@ -1,0 +1,38 @@
+{
+  "provenance": {
+    "model": "gpt-6-luna",
+    "request_id": "1ffc63ad-6826-4400-ba94-f615d036ad10",
+    "response_id": "chatcmpl-EtS9j8gZANJk8df5OprbC9OPUrAA0",
+    "usage": {
+      "completion_tokens": 677,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 512,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 4904,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 3801,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 5581
+    }
+  },
+  "received_at": "2026-12-10T07:23:39+00:00",
+  "result": {
+    "findings": [
+      {
+        "location": "마지막 기도 문단",
+        "severity": "major",
+        "source_quote": "May women everywhere lift up holy hands to heaven in prayer for their husbands, in whatever way they are choosing to live their lives.",
+        "suggested_fix": "어디에 있든 여성들이 남편들이 어떤 방식으로 살아가기로 선택했든 그들을 위해 기도하며 거룩한 손을 하늘로 들어 올리기를 바랍니다.",
+        "translation_quote": "어디에 있든 여성들이 각자의 삶을 어떤 방식으로 살아가기로 했든, 남편들을 위해 기도하며 거룩한 손을 하늘로 들어 올리기를 바랍니다."
+      }
+    ],
+    "findings_complete": true,
+    "passed": false,
+    "score": 93
+  }
+}

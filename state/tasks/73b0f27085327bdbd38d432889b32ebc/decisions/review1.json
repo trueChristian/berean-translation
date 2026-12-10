@@ -1,0 +1,21 @@
+{
+  "findings": [
+    {
+      "location": "HTML, paragraph beginning “Whole foods help this…”",
+      "severity": "minor",
+      "source_quote": "“have natural probiotics (healthy bacteria) in them”",
+      "suggested_fix": "Replace “viuatilifu-asili” with “probiotiki asilia” or “bakteria rafiki wa asili,” retaining the parenthetical explanation.",
+      "translation_quote": "“vina viuatilifu-asili (bakteria wenye afya) ndani yake”"
+    },
+    {
+      "location": "HTML, paragraph beginning “Inflammation is not necessarily a bad thing.”",
+      "severity": "minor",
+      "source_quote": "“step into a hole, and twist your ankle”",
+      "suggested_fix": "Change “unajikongoja kifundo cha mguu” to “unajikanyaga vibaya na kujikunjua kifundo cha mguu” or another natural phrasing that conveys twisting/spraining the ankle.",
+      "translation_quote": "“unakanyaga shimo na kujikongoja kifundo cha mguu”"
+    }
+  ],
+  "outcome": "quality_pass",
+  "reason": null,
+  "stage": "review1"
+}

@@ -5,7 +5,6 @@
   "autonomous_recovery": false,
   "base_html_sha256": null,
   "base_metadata_sha256": null,
-  "batch": "6ce64624b7c3496597aa03a0894aa4df",
   "campaign": "auto-725977ced2a7c5eebc4bb0c3fc8f43fbb49aa118d9149281493c80181b690ca7",
   "created_at": "2026-12-04T11:24:15+00:00",
   "events": [
@@ -28,10 +27,39 @@
         },
         "total_tokens": 8204
       }
+    },
+    {
+      "model": "gpt-6-luna",
+      "stage": "review1",
+      "usage": {
+        "completion_tokens": 876,
+        "completion_tokens_details": {
+          "accepted_prediction_tokens": 0,
+          "audio_tokens": 0,
+          "reasoning_tokens": 756,
+          "rejected_prediction_tokens": 0
+        },
+        "prompt_tokens": 8558,
+        "prompt_tokens_details": {
+          "audio_tokens": 0,
+          "cache_write_tokens": 7455,
+          "cached_tokens": 1100
+        },
+        "total_tokens": 9434
+      }
     }
   ],
   "failure_kind": "structured_response",
-  "findings": [],
+  "findings": [
+    {
+      "location": "HTML, Del 1, første avsnitt",
+      "severity": "minor",
+      "source_quote": "to someday be swept off my feet by “Prince Charming.”",
+      "suggested_fix": "En av dem var at Drømmeprinsen en dag skulle komme og feie meg av banen.",
+      "translation_quote": "En av dem var en dag å bli feid av banen av «Drømmeprinsen»."
+    }
+  ],
+  "finished_at": "2026-12-10T07:23:26+00:00",
   "id": "254813b4e6e61d123720e1f423014aff",
   "issue_id": "e0397047-e2ff-4ec0-bacc-8c286b979f15",
   "language": "nob",
@@ -120,9 +148,11 @@
     }
   },
   "protected": false,
+  "quality_score": 98,
   "rejection_reason": "Audit the full candidate against the authoritative English and substantiate each finding",
   "review_attempts": 1,
   "review_model": "gpt-6-luna",
+  "review_model_actual": "gpt-6-luna",
   "source_snapshot": "state/sources/82380ab9a313874358cba8b6ee9cc9943cd149b6bc363e7b9690928a02bdd670.json",
   "stage": "review1",
   "stage_budget": {
@@ -138,7 +168,7 @@
     "total_reserved_usd": 0.08992,
     "version": 1
   },
-  "status": "in_batch",
+  "status": "complete",
   "translation_attempts": 1,
   "translation_key": "d11b4848c1dffeaf8f6c02cf3139d337d3be47bf3a7bf27a06f69a5038aacbdd",
   "translation_model_actual": "gpt-6-luna"

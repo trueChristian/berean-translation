@@ -5,7 +5,6 @@
   "autonomous_recovery": false,
   "base_html_sha256": null,
   "base_metadata_sha256": null,
-  "batch": "6ce64624b7c3496597aa03a0894aa4df",
   "campaign": "auto-725977ced2a7c5eebc4bb0c3fc8f43fbb49aa118d9149281493c80181b690ca7",
   "created_at": "2026-12-04T11:24:16+00:00",
   "events": [
@@ -28,10 +27,45 @@
         },
         "total_tokens": 3391
       }
+    },
+    {
+      "model": "gpt-6-luna",
+      "stage": "review1",
+      "usage": {
+        "completion_tokens": 947,
+        "completion_tokens_details": {
+          "accepted_prediction_tokens": 0,
+          "audio_tokens": 0,
+          "reasoning_tokens": 620,
+          "rejected_prediction_tokens": 0
+        },
+        "prompt_tokens": 3745,
+        "prompt_tokens_details": {
+          "audio_tokens": 0,
+          "cache_write_tokens": 2642,
+          "cached_tokens": 1100
+        },
+        "total_tokens": 4692
+      }
     }
   ],
   "failure_kind": "structured_response",
-  "findings": [],
+  "findings": [
+    {
+      "location": "Article paragraphs 2–4",
+      "severity": "major",
+      "source_quote": "“the revival fire of the Reformation”; “the revival flames continued”; “ingredients for personal and corporate revival today”; “An Inconvenient Revival”",
+      "suggested_fix": "इन संदर्भों में “पुनरुत्थान” के बजाय “आत्मिक जागृति” का प्रयोग करें—जैसे “धर्मसुधार आंदोलन की आत्मिक जागृति की आग,” “आत्मिक जागृति की लपटें,” “व्यक्तिगत और सामूहिक आत्मिक जागृति,” और शीर्षक “एक असुविधाजनक आत्मिक जागृति।”",
+      "translation_quote": "“धर्मसुधार आंदोलन की पुनरुत्थान की आग”; “पुनरुत्थान की लपटें”; “व्यक्तिगत और सामूहिक पुनरुत्थान”; “एक असुविधाजनक पुनरुत्थान”"
+    },
+    {
+      "location": "Final image alt text",
+      "severity": "minor",
+      "source_quote": "“A stone church with a square tower stands beside old gravestones.”",
+      "suggested_fix": "“चौकोर मीनार वाला पत्थर का चर्च पुराने समाधि-पत्थरों के पास खड़ा है।”",
+      "translation_quote": "“पुराने समाधि-लेखों के पास चौकोर मीनार वाला पत्थर का चर्च खड़ा है।”"
+    }
+  ],
   "id": "3167c3cfce626b800f62e0e8e8e90524",
   "issue_id": "e0ce36a8-9040-4c54-94ea-6db6d0dcd0b7",
   "language": "hin",
@@ -120,11 +154,13 @@
     }
   },
   "protected": false,
+  "quality_score": 92,
   "rejection_reason": "Audit the full candidate against the authoritative English and substantiate each finding",
   "review_attempts": 1,
   "review_model": "gpt-6-luna",
+  "review_model_actual": "gpt-6-luna",
   "source_snapshot": "state/sources/905e36277d1d953fe841b0f8c03e4d8d04f4e5e881fdf4529782029eb6520eb5.json",
-  "stage": "review1",
+  "stage": "correct",
   "stage_budget": {
     "initial_stage": "translate",
     "max_candidate_bytes": 120000,
@@ -138,7 +174,7 @@
     "total_reserved_usd": 0.08698,
     "version": 1
   },
-  "status": "in_batch",
+  "status": "queued",
   "translation_attempts": 1,
   "translation_key": "93f7b366f9de8eac4218b99806d42fb056a5ae226bf42e7403bc8feea1034b5f",
   "translation_model_actual": "gpt-6-luna"

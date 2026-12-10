@@ -1,0 +1,32 @@
+{
+  "received_at": "2026-12-10T07:23:58+00:00",
+  "response": {
+    "content": "{\"findings\":[{\"location\":\"Paragraph beginning “Patrick Waldner shared on…”\",\"severity\":\"major\",\"source_quote\":\"The Transforming Power of The Living Word.\",\"suggested_fix\":\"Replace “Nguvu Ib transformative ya Neno Hai” with “Nguvu Yenye Kubadilisha ya Neno Hai”.\",\"translation_quote\":\"Nguvu Ib transformative ya Neno Hai.\"},{\"location\":\"Paragraph beginning “Brother Dale stressed…”\",\"severity\":\"minor\",\"source_quote\":\"Brother Dale’s message on brokenness stirred conviction in our hearts\",\"suggested_fix\":\"Replace “ulichochea hatia ya dhambi mioyoni mwetu” with “ulichochea usadikisho mioyoni mwetu”.\",\"translation_quote\":\"Ujumbe wa Ndugu Dale kuhusu kuvunjika ulichochea hatia ya dhambi mioyoni mwetu\"}],\"findings_complete\":true,\"passed\":false,\"score\":91}",
+    "content_bytes": 785,
+    "content_evidence_truncated": false,
+    "content_sha256": "429a21fec9ea2d0471ba29885516f8235a5941c442cc1a374a83551a98fce8fb",
+    "finish_reason": "stop",
+    "model": "gpt-6-luna",
+    "outcome": "structured_response",
+    "provider_failure": null,
+    "usage": {
+      "completion_tokens": 856,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 654,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 8677,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 7574,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 9533
+    }
+  },
+  "review_attempts": 1,
+  "stage": "review1",
+  "translation_attempts": 1
+}

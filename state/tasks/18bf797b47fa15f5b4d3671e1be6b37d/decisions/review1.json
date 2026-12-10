@@ -1,0 +1,42 @@
+{
+  "findings": [
+    {
+      "location": "दूसरा पद, तीसरी पंक्ति",
+      "severity": "minor",
+      "source_quote": "Brake the commemorative bread,",
+      "suggested_fix": "स्मरण की रोटी तोड़ते,",
+      "translation_quote": "स्मरण का रोटी तोड़ते,"
+    },
+    {
+      "location": "दूसरा पद, चौथी पंक्ति",
+      "severity": "minor",
+      "source_quote": "And drank the Spirit of their Head.",
+      "suggested_fix": "और अपने प्रधान के आत्मा का प्याला पीते थे।",
+      "translation_quote": "और अपने सिर के आत्मा का प्याला पीते थे।"
+    },
+    {
+      "location": "इक्कीसवाँ पद, तीसरी पंक्ति",
+      "severity": "minor",
+      "source_quote": "If now thy Spirit moves my breast,",
+      "suggested_fix": "यदि अब तेरी आत्मा मेरे हृदय को प्रेरित करती है,",
+      "translation_quote": "यदि अब तेरा आत्मा मेरे हृदय को प्रेरित करता है,"
+    },
+    {
+      "location": "पच्चीसवाँ पद, पहली पंक्ति",
+      "severity": "minor",
+      "source_quote": "O let them all thy mind express,",
+      "suggested_fix": "ओह, वे सब तेरी मनोवृत्ति प्रकट करें,",
+      "translation_quote": "ओह, वे सब तेरे मन को प्रकट करें,"
+    },
+    {
+      "location": "तीसवाँ पद, तीसरी पंक्ति",
+      "severity": "minor",
+      "source_quote": "Spirit of peace and unity,",
+      "suggested_fix": "शांति और एकता की आत्मा,",
+      "translation_quote": "शांति और एकता के आत्मा,"
+    }
+  ],
+  "outcome": "quality_pass",
+  "reason": null,
+  "stage": "review1"
+}

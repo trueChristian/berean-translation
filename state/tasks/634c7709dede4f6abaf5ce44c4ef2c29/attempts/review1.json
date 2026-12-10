@@ -1,0 +1,32 @@
+{
+  "received_at": "2026-12-10T07:23:49+00:00",
+  "response": {
+    "content": "{\"findings\":[{\"location\":\"Paragraph beginning “Immaginate con me…”\",\"severity\":\"major\",\"source_quote\":\"“I will not leave you comfortless, Peter. I will come to you.”\",\"suggested_fix\":\"Replace “Non vi lascerò orfani, Pietro” with “Non vi lascerò senza conforto, Pietro” to preserve the source’s distinction between being left without comfort and being left as an orphan, which appears separately later.\",\"translation_quote\":\"«Non vi lascerò orfani, Pietro. Verrò da voi»\"}],\"findings_complete\":true,\"passed\":false,\"score\":94}",
+    "content_bytes": 550,
+    "content_evidence_truncated": false,
+    "content_sha256": "e5c5336e861c5b1ed634b35e7821157528a73be2099e88902eb3b62646062d3d",
+    "finish_reason": "stop",
+    "model": "gpt-6-luna",
+    "outcome": "structured_response",
+    "provider_failure": null,
+    "usage": {
+      "completion_tokens": 797,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 650,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 8328,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 7225,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 9125
+    }
+  },
+  "review_attempts": 1,
+  "stage": "review1",
+  "translation_attempts": 1
+}

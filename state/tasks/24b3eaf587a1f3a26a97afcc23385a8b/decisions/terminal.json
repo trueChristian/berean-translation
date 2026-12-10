@@ -1,0 +1,28 @@
+{
+  "findings": [
+    {
+      "location": "Kathleen’s testimony, paragraph beginning “Ik ben mijn Heer zo dankbaar”",
+      "severity": "minor",
+      "source_quote": "“How He sustains me! How He carries me!”",
+      "suggested_fix": "“Wat ondersteunt Hij mij! Wat draagt Hij mij!”",
+      "translation_quote": "“Wat onderhoudt Hij mij! Wat draagt Hij mij!”"
+    },
+    {
+      "location": "Mark’s testimony, final paragraph",
+      "severity": "minor",
+      "source_quote": "“I thank the Lord that He put it into my heart to ask David Cooper for forgiveness”",
+      "suggested_fix": "“Ik dank de Heer dat Hij het in mijn hart legde om David Cooper om vergeving te vragen”",
+      "translation_quote": "“Ik dank de Heer dat Hij het in mijn hart legde David Cooper om vergeving te vragen”"
+    },
+    {
+      "location": "Scripture references throughout the article, including 1 Pe. 5:12, Ro. 7:2-3, Lu. 16:18, and He. 4:12",
+      "severity": "minor",
+      "source_quote": "“1 Pe. 5:12”; “Ro. 7:2-3”; “Lu. 16:18”; “He. 4:12”",
+      "suggested_fix": "Use conventional Dutch book abbreviations, for example “1 Petr. 5:12”, “Rom. 7:2-3”, “Luk. 16:18” and “Hebr. 4:12”, preserving all chapter and verse numbers.",
+      "translation_quote": "“1 Pe. 5:12”; “Ro. 7:2-3”; “Lu. 16:18”; “He. 4:12”"
+    }
+  ],
+  "outcome": "complete",
+  "reason": null,
+  "stage": "terminal"
+}

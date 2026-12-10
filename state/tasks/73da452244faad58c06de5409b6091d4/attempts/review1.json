@@ -1,0 +1,32 @@
+{
+  "received_at": "2026-12-10T07:23:56+00:00",
+  "response": {
+    "content": "{\"findings\":[{\"location\":\"Image caption\",\"severity\":\"major\",\"source_quote\":\"“Brethren, my heart's desire and prayer to God for Israel is ...”\",\"suggested_fix\":\"“ভাইয়েরা, ইস্রায়েলের জন্য আমার হৃদয়ের আকাঙ্ক্ষা ও ঈশ্বরের কাছে প্রার্থনা হলো ...”\",\"translation_quote\":\"“ভাইয়েরা, ইস্রায়েলের জন্য আমার হৃদয়ের আকাঙ্ক্ষা<br>ও ঈশ্বরের কাছে প্রার্থনা হলো ...”\"}],\"findings_complete\":true,\"passed\":false,\"score\":94}",
+    "content_bytes": 689,
+    "content_evidence_truncated": false,
+    "content_sha256": "eef35074cda82c3149c4777b3aea94ae6cea6c89aaf992efb2ca5db82ebcbb10",
+    "finish_reason": "stop",
+    "model": "gpt-6-luna",
+    "outcome": "structured_response",
+    "provider_failure": null,
+    "usage": {
+      "completion_tokens": 746,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 602,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 4198,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 3095,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 4944
+    }
+  },
+  "review_attempts": 1,
+  "stage": "review1",
+  "translation_attempts": 1
+}

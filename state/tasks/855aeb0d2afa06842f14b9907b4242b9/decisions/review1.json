@@ -1,0 +1,14 @@
+{
+  "findings": [
+    {
+      "location": "첫 문단",
+      "severity": "major",
+      "source_quote": "“why was a company that was borrowing billions of dollars from a country that is borrowing trillions of dollars from another country”",
+      "suggested_fix": "“수십억 달러를 빌리고 있는 회사가, 다른 나라에서 수조 달러를 빌리고 있는 국가로부터 왜 …”로 고쳐 금액과 차입 주체의 관계를 바로잡으세요.",
+      "translation_quote": "“수십억 달러를 빌리고 있는 나라에서 수조 달러를 빌리는 회사가”"
+    }
+  ],
+  "outcome": "quality_rejection",
+  "reason": null,
+  "stage": "review1"
+}

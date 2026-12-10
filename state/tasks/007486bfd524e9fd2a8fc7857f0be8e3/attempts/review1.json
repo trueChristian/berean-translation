@@ -1,0 +1,32 @@
+{
+  "received_at": "2026-12-10T07:23:10+00:00",
+  "response": {
+    "content": "{\"findings\":[{\"location\":\"Paragraph beginning “From the start of the Anabaptist movement”\",\"severity\":\"major\",\"source_quote\":\"“the Roman Catholic theologian Franz Agricola”\",\"suggested_fix\":\"“התאולוג הקתולי פרנץ אגריקולה”\",\"translation_quote\":\"“התאולוג הקתולי רומן פרנץ אגריקולה”\"},{\"location\":\"Paragraph beginning “In 1 Timothy 2:8-10”\",\"severity\":\"minor\",\"source_quote\":\"“adorn, shamefacedness, and sobriety”\",\"suggested_fix\":\"“להתקשט, צניעות ואיפוק”\",\"translation_quote\":\"“להתקשט, בושה וצניעות, ו... מתינות”\"},{\"location\":\"Alt text for image c830db53-56e5-4b70-8021-8471740a3aa3-2.jpg\",\"severity\":\"minor\",\"source_quote\":\"“Team of workhorses standing in a plowed field”\",\"suggested_fix\":\"“קבוצת סוסי עבודה עומדת בשדה חרוש”\",\"translation_quote\":\"“צמד סוסי עבודה עומדים בשדה חרוש”\"},{\"location\":\"Quotation following “Gerald Heard, speaking of the ancient Greek word praos says”\",\"severity\":\"minor\",\"source_quote\":\"“The tamed are not the tame ...”\",\"suggested_fix\":\"“המאולפים אינם סתם חיות מאולפות ...”\",\"translation_quote\":\"“המאולפים אינם חסרי כוח ...”\"}],\"findings_complete\":true,\"passed\":false,\"score\":93}",
+    "content_bytes": 1361,
+    "content_evidence_truncated": false,
+    "content_sha256": "c2db1c456c1e16a2ec4f1694c33e77c6bc36f959895c58b04f9fe12c7087cfa2",
+    "finish_reason": "stop",
+    "model": "gpt-6-luna",
+    "outcome": "structured_response",
+    "provider_failure": null,
+    "usage": {
+      "completion_tokens": 1593,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 1232,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 15967,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 14864,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 17560
+    }
+  },
+  "review_attempts": 1,
+  "stage": "review1",
+  "translation_attempts": 1
+}

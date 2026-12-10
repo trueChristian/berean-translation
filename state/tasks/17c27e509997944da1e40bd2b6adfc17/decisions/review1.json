@@ -1,0 +1,21 @@
+{
+  "findings": [
+    {
+      "location": "कविता, पहला पद",
+      "severity": "minor",
+      "source_quote": "To pleasure,",
+      "suggested_fix": "«आनंद से,» या «सुख से,»",
+      "translation_quote": "सुखभोग से,"
+    },
+    {
+      "location": "कविता, पहला पद",
+      "severity": "minor",
+      "source_quote": "the opinions of your peers.",
+      "suggested_fix": "«अपने साथियों की राय से।»",
+      "translation_quote": "अपने समवयस्कों की राय से।"
+    }
+  ],
+  "outcome": "quality_pass",
+  "reason": null,
+  "stage": "review1"
+}

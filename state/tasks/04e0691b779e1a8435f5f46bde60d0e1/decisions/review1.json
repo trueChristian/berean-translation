@@ -1,0 +1,14 @@
+{
+  "findings": [
+    {
+      "location": "Citation biblique, Exode 12:13",
+      "severity": "minor",
+      "source_quote": "“upon the houses where ye are”",
+      "suggested_fix": "Remplacer « où vous serez » par « où vous êtes » pour conserver le présent de la citation.",
+      "translation_quote": "« sur les maisons où vous serez »"
+    }
+  ],
+  "outcome": "quality_pass",
+  "reason": null,
+  "stage": "review1"
+}

@@ -1,0 +1,14 @@
+{
+  "findings": [
+    {
+      "location": "Liste des psaumes, Psaume 52:9b",
+      "severity": "major",
+      "source_quote": "“I will wait on thy name.”",
+      "suggested_fix": "Remplacer « Je m’attacherai à ton nom » par « Je m’attendrai à ton nom » pour préserver l’idée d’attendre en s’appuyant sur le nom du Seigneur.",
+      "translation_quote": "« Je m’attacherai à ton nom. »"
+    }
+  ],
+  "outcome": "quality_rejection",
+  "reason": null,
+  "stage": "review1"
+}

@@ -1,0 +1,32 @@
+{
+  "received_at": "2026-12-10T07:23:48+00:00",
+  "response": {
+    "content": "{\"findings\":[{\"location\":\"Alt text da primeira imagem\",\"severity\":\"major\",\"source_quote\":\"“Isn’t it terrible how the Muslims make their women dress conservative while the men look like everyone else?”\",\"suggested_fix\":\"Substituir «obrigam suas mulheres» por «fazem suas mulheres» para preservar o sentido do original, que não afirma coerção.\",\"translation_quote\":\"“Não é terrível como os muçulmanos obrigam suas mulheres a se vestir de maneira conservadora enquanto os homens parecem todos os outros?”\"},{\"location\":\"Nota de rodapé 3\",\"severity\":\"minor\",\"source_quote\":\"The Ante-Nicene Fathers, Vol. IV, p. 12\",\"suggested_fix\":\"Traduzir o título da obra, preservando volume e página: «Os Pais Ante-Nicenos, vol. IV, p. 12».\",\"translation_quote\":\"The Ante-Nicene Fathers, vol. IV, p. 12\"},{\"location\":\"Nota de rodapé 4\",\"severity\":\"minor\",\"source_quote\":\"The Ante-Nicene Fathers, Vol. V, pp. 275\",\"suggested_fix\":\"Traduzir o título da obra, preservando volume e página: «Os Pais Ante-Nicenos, vol. V, p. 275».\",\"translation_quote\":\"The Ante-Nicene Fathers, vol. V, pp. 275\"},{\"location\":\"Nota de rodapé 5\",\"severity\":\"minor\",\"source_quote\":\"Sermons, Volume 2, Sermon 116, The Works of the Rev. John Wesley, A.M.\",\"suggested_fix\":\"Traduzir os títulos descritivos, mantendo nomes próprios, dados bibliográficos e URL: «Sermões, volume 2, sermão 116, As obras do reverendo John Wesley, A.M.»\",\"translation_quote\":\"Sermons, Volume 2, Sermon 116, The Works of the Rev. John Wesley, A.M.\"},{\"location\":\"Nota de rodapé 6\",\"severity\":\"minor\",\"source_quote\":\"Sermon 88, The Works of the Rev. John Wesley, A.M.\",\"suggested_fix\":\"Traduzir os títulos descritivos: «Sermão 88, As obras do reverendo John Wesley, A.M.»\",\"translation_quote\":\"Sermon 88, The Works of the Rev. John Wesley, A.M.\"},{\"location\":\"Nota de rodapé 7\",\"severity\":\"minor\",\"source_quote\":\"Finney, Charles, In Regards to Fashion:\",\"suggested_fix\":\"Traduzir o título do ensaio, preservando autor e URL: «Finney, Charles, Em relação à moda:»\",\"translation_quote\":\"Finney, Charles, In Regards to Fashion:\"},{\"location\":\"Última citação, atribuição bibliográfica\",\"severity\":\"minor\",\"source_quote\":\"Charles Spurgeon, Sermon Collection, vol. 1, pp. 516, 517.\",\"suggested_fix\":\"Traduzir o título descritivo, mantendo a atribuição e os dados bibliográficos: «Charles Spurgeon, Coleção de sermões, vol. 1, pp. 516, 517.»\",\"translation_quote\":\"Charles Spurgeon, Sermon Collection, vol. 1, pp. 516, 517.\"}],\"findings_complete\":true,\"passed\":true,\"score\":96}",
+    "content_bytes": 2567,
+    "content_evidence_truncated": false,
+    "content_sha256": "c4ea2f0be2e72ad6b66cc68cf1a1fb21f25639faab865e715dbdd80f10c29436",
+    "finish_reason": "stop",
+    "model": "gpt-6-luna",
+    "outcome": "structured_response",
+    "provider_failure": null,
+    "usage": {
+      "completion_tokens": 701,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 0,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 15018,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 13915,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 15719
+    }
+  },
+  "review_attempts": 1,
+  "stage": "review1",
+  "translation_attempts": 1
+}

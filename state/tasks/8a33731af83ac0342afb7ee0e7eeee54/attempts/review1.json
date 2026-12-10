@@ -1,0 +1,32 @@
+{
+  "received_at": "2026-12-10T07:24:05+00:00",
+  "response": {
+    "content": "{\"findings\":[{\"location\":\"Closing Spurgeon quotation\",\"severity\":\"major\",\"source_quote\":\"“adorn the doctrine of God our Savior in all things.”\",\"suggested_fix\":\"« ornez en toutes choses la doctrine de Dieu notre Sauveur. »\",\"translation_quote\":\"« que votre parure soit la doctrine de Dieu notre Sauveur en toutes choses. »\"}],\"findings_complete\":true,\"passed\":false,\"score\":94}",
+    "content_bytes": 385,
+    "content_evidence_truncated": false,
+    "content_sha256": "158ff788dcc6f301eb361545a855a265d1d8b8e080612373b7c5299dcedae04d",
+    "finish_reason": "stop",
+    "model": "gpt-6-luna",
+    "outcome": "structured_response",
+    "provider_failure": null,
+    "usage": {
+      "completion_tokens": 673,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 562,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 15555,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 14452,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 16228
+    }
+  },
+  "review_attempts": 1,
+  "stage": "review1",
+  "translation_attempts": 1
+}

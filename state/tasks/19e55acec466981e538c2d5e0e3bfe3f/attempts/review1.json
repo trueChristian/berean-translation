@@ -1,0 +1,32 @@
+{
+  "received_at": "2026-12-10T07:23:21+00:00",
+  "response": {
+    "content": "{\"findings\":[{\"location\":\"Isaiah 40:9–11 quotation\",\"severity\":\"major\",\"source_quote\":\"“his reward is with him, and his work before him.”\",\"suggested_fix\":\"Replace «lønnen hans er med ham, og belønningen går foran ham» with «lønnen hans er med ham, og hans verk er foran ham» to preserve the two distinct clauses.\",\"translation_quote\":\"«lønnen hans er med ham, og belønningen går foran ham.»\"}],\"findings_complete\":true,\"passed\":false,\"score\":94}",
+    "content_bytes": 465,
+    "content_evidence_truncated": false,
+    "content_sha256": "db514b67b5fd3e918cf78122e128ff0de43571e83e8d289f4af661fd6dff22c6",
+    "finish_reason": "stop",
+    "model": "gpt-6-luna",
+    "outcome": "structured_response",
+    "provider_failure": null,
+    "usage": {
+      "completion_tokens": 645,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 512,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 17315,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 16212,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 17960
+    }
+  },
+  "review_attempts": 1,
+  "stage": "review1",
+  "translation_attempts": 1
+}

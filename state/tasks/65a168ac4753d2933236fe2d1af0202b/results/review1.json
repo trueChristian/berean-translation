@@ -1,0 +1,38 @@
+{
+  "provenance": {
+    "model": "gpt-6-luna",
+    "request_id": "992237c4-b0af-4434-a368-102b13ed8d04",
+    "response_id": "chatcmpl-EtSACVL2CuOKUbm2iO0LQ4tftYEuW",
+    "usage": {
+      "completion_tokens": 734,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 606,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 3252,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 2149,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 3986
+    }
+  },
+  "received_at": "2026-12-10T07:23:51+00:00",
+  "result": {
+    "findings": [
+      {
+        "location": "Poem, stanza beginning “Love is the watchword”",
+        "severity": "minor",
+        "source_quote": "With love they reach out to the wrecks / Of other ships around them lost",
+        "suggested_fix": "con amore tendono la mano ai naufraghi / delle altre navi perdute intorno a loro",
+        "translation_quote": "con amore tendono la mano ai relitti / delle altre navi perdute intorno a loro"
+      }
+    ],
+    "findings_complete": true,
+    "passed": true,
+    "score": 97
+  }
+}

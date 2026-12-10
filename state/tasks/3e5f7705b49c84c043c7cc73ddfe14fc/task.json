@@ -5,7 +5,6 @@
   "autonomous_recovery": false,
   "base_html_sha256": null,
   "base_metadata_sha256": null,
-  "batch": "6ce64624b7c3496597aa03a0894aa4df",
   "campaign": "auto-725977ced2a7c5eebc4bb0c3fc8f43fbb49aa118d9149281493c80181b690ca7",
   "created_at": "2026-12-04T11:24:15+00:00",
   "events": [
@@ -28,10 +27,46 @@
         },
         "total_tokens": 2467
       }
+    },
+    {
+      "model": "gpt-6-luna",
+      "stage": "review1",
+      "usage": {
+        "completion_tokens": 1163,
+        "completion_tokens_details": {
+          "accepted_prediction_tokens": 0,
+          "audio_tokens": 0,
+          "reasoning_tokens": 963,
+          "rejected_prediction_tokens": 0
+        },
+        "prompt_tokens": 2615,
+        "prompt_tokens_details": {
+          "audio_tokens": 0,
+          "cache_write_tokens": 1512,
+          "cached_tokens": 1100
+        },
+        "total_tokens": 3778
+      }
     }
   ],
   "failure_kind": "structured_response",
-  "findings": [],
+  "findings": [
+    {
+      "location": "Verse 2, stanza 2",
+      "severity": "minor",
+      "source_quote": "Single eye, single goal, singleness of heart and soul,",
+      "suggested_fix": "Ett odelat fokus, ett enda mål, ett enda hjärta och en enda själ,",
+      "translation_quote": "En enda blick, ett enda mål, ett enda hjärta och en enda själ,"
+    },
+    {
+      "location": "Verse 3, stanza 3",
+      "severity": "minor",
+      "source_quote": "But positions of true honor, jewels kept with jealous care,",
+      "suggested_fix": "Men verkligt hedersamma ställningar, juveler som skyddas med omsorg,",
+      "translation_quote": "Nej, det är hedersamma uppgifter, juveler som bevaras med omsorg,"
+    }
+  ],
+  "finished_at": "2026-12-10T07:23:36+00:00",
   "id": "3e5f7705b49c84c043c7cc73ddfe14fc",
   "issue_id": "e0397047-e2ff-4ec0-bacc-8c286b979f15",
   "language": "swe",
@@ -120,9 +155,11 @@
     }
   },
   "protected": false,
+  "quality_score": 97,
   "rejection_reason": "Audit the full candidate against the authoritative English and substantiate each finding",
   "review_attempts": 1,
   "review_model": "gpt-6-luna",
+  "review_model_actual": "gpt-6-luna",
   "source_snapshot": "state/sources/11213009bc4ea86629971a1345fd0d826852a196831daf345ed0f7d3a988456d.json",
   "stage": "review1",
   "stage_budget": {
@@ -138,7 +175,7 @@
     "total_reserved_usd": 0.086318,
     "version": 1
   },
-  "status": "in_batch",
+  "status": "complete",
   "translation_attempts": 1,
   "translation_key": "4e534a5d95c99d366da809d7ca5a5220ab345582fecbbdd22a04448b61bb96df",
   "translation_model_actual": "gpt-6-luna"

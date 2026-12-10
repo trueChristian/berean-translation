@@ -5,7 +5,6 @@
   "autonomous_recovery": false,
   "base_html_sha256": null,
   "base_metadata_sha256": null,
-  "batch": "6ce64624b7c3496597aa03a0894aa4df",
   "campaign": "auto-725977ced2a7c5eebc4bb0c3fc8f43fbb49aa118d9149281493c80181b690ca7",
   "created_at": "2026-12-04T11:24:16+00:00",
   "events": [
@@ -28,10 +27,45 @@
         },
         "total_tokens": 9052
       }
+    },
+    {
+      "model": "gpt-6-luna",
+      "stage": "review1",
+      "usage": {
+        "completion_tokens": 1155,
+        "completion_tokens_details": {
+          "accepted_prediction_tokens": 0,
+          "audio_tokens": 0,
+          "reasoning_tokens": 813,
+          "rejected_prediction_tokens": 0
+        },
+        "prompt_tokens": 9375,
+        "prompt_tokens_details": {
+          "audio_tokens": 0,
+          "cache_write_tokens": 8272,
+          "cached_tokens": 1100
+        },
+        "total_tokens": 10530
+      }
     }
   ],
   "failure_kind": "structured_response",
-  "findings": [],
+  "findings": [
+    {
+      "location": "Заключительные мысли, цитата из Евреям 12:12–13",
+      "severity": "major",
+      "source_quote": "“lift your drooping hands . . . so that what is lame . . . may be healed”",
+      "suggested_fix": "Сохранить пропуски и напечатанный смысл цитаты, например: «поднимите опустившиеся руки… чтобы хромое… могло быть исцелено»; не добавлять слова, опущенные в источнике.",
+      "translation_quote": "«Поднимите опустившиеся руки и ослабевшие колени, и ходите прямо ногами вашими, дабы хромлющее не совратилось, а лучше исправилось»"
+    },
+    {
+      "location": "Заголовок «Роль библейского наставления в исцелении» и абзацы под ним",
+      "severity": "major",
+      "source_quote": "“The Role of Biblical Discipline in Healing”; “True discipline is not cold or mechanical—it is relational.”",
+      "suggested_fix": "Заменить «наставление» в заголовке и там, где оно передаёт discipline, на формулировку о дисциплинарном воспитании или наказании, сохранив отдельно смысл relational — «основано на отношениях».",
+      "translation_quote": "«Роль библейского наставления в исцелении»; «Настоящее наставление не бывает холодным или механическим — оно строится на отношениях»"
+    }
+  ],
   "id": "1a78b8bbede8765fc3d04bacb0fc7b65",
   "issue_id": "e0ce36a8-9040-4c54-94ea-6db6d0dcd0b7",
   "language": "rus",
@@ -120,11 +154,13 @@
     }
   },
   "protected": false,
+  "quality_score": 91,
   "rejection_reason": "Audit the full candidate against the authoritative English and substantiate each finding",
   "review_attempts": 1,
   "review_model": "gpt-6-luna",
+  "review_model_actual": "gpt-6-luna",
   "source_snapshot": "state/sources/b3667773b599cd305aa3dda9fc6473f86e1e14e58e47ffd7ad83ee1052e95b79.json",
-  "stage": "review1",
+  "stage": "correct",
   "stage_budget": {
     "initial_stage": "translate",
     "max_candidate_bytes": 120000,
@@ -138,7 +174,7 @@
     "total_reserved_usd": 0.090553,
     "version": 1
   },
-  "status": "in_batch",
+  "status": "queued",
   "translation_attempts": 1,
   "translation_key": "05dc265d1e71f29b3b089f643c5ee4e5466aa05c785e5b2fed3eaa2b0d050bc5",
   "translation_model_actual": "gpt-6-luna"

@@ -1,0 +1,32 @@
+{
+  "received_at": "2026-12-10T07:23:19+00:00",
+  "response": {
+    "content": "{\"findings\":[{\"location\":\"قائمة الاقتباسات، مزمور 31:20\",\"severity\":\"major\",\"source_quote\":\"“Thou shalt hide them in the secret of his presence from the pride of man”\",\"suggested_fix\":\"استبدل «عن مكائد الناس» بـ «عن كبرياء الناس» أو «عن تكبّر الناس» لنقل معنى pride of man.\",\"translation_quote\":\"«تسترهم بستر وجهك عن مكائد الناس. تخفيهم في مظلة عن مخاصمة الألسنة». مز 31:20\"}],\"findings_complete\":true,\"passed\":false,\"score\":93}",
+    "content_bytes": 571,
+    "content_evidence_truncated": false,
+    "content_sha256": "f6f72251dff30a884d65c48b15be3efcf66379ac5d70002e7e80a111ec9c32f8",
+    "finish_reason": "stop",
+    "model": "gpt-6-luna",
+    "outcome": "structured_response",
+    "provider_failure": null,
+    "usage": {
+      "completion_tokens": 647,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 501,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 4310,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 3207,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 4957
+    }
+  },
+  "review_attempts": 1,
+  "stage": "review1",
+  "translation_attempts": 1
+}

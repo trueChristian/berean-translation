@@ -1,0 +1,32 @@
+{
+  "received_at": "2026-12-10T07:23:31+00:00",
+  "response": {
+    "content": "{\"findings\":[{\"location\":\"그 밖의 질문, 마이크로칩 투여 바늘에 관한 문단\",\"severity\":\"minor\",\"source_quote\":\"a very small caliber (21 gauge or smaller)\",\"suggested_fix\":\"“21게이지 또는 그보다 가는”으로 고치십시오.\",\"translation_quote\":\"매우 가늘어서(21게이지 또는 그보다 가늠)\"}],\"findings_complete\":true,\"passed\":true,\"score\":99}",
+    "content_bytes": 386,
+    "content_evidence_truncated": false,
+    "content_sha256": "4435c358c23cd373655b2c6f866de828e2d9aff25730ca0c495e722cd1800ce1",
+    "finish_reason": "stop",
+    "model": "gpt-6-luna",
+    "outcome": "structured_response",
+    "provider_failure": null,
+    "usage": {
+      "completion_tokens": 686,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 569,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 9324,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 8221,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 10010
+    }
+  },
+  "review_attempts": 1,
+  "stage": "review1",
+  "translation_attempts": 1
+}

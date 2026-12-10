@@ -1,0 +1,32 @@
+{
+  "received_at": "2026-12-10T07:23:39+00:00",
+  "response": {
+    "content": "{\"findings\":[{\"location\":\"Part 1, first paragraph\",\"severity\":\"minor\",\"source_quote\":\"“Prince Charming.”\",\"suggested_fix\":\"Replace “van mijn voeten te worden geveegd” with the idiomatic Dutch “van mijn sokken te worden geveegd”.\",\"translation_quote\":\"‘Prince Charming’ van mijn voeten te worden geveegd\"},{\"location\":\"Part 2, Scripture quotation, Revelation 14:3–5\",\"severity\":\"minor\",\"source_quote\":\"“These are they which were not defiled with women; for they are virgins.”\",\"suggested_fix\":\"Change “want zij zijn maagd” to “want zij zijn maagden” to agree with the plural subject.\",\"translation_quote\":\"Zij zijn het die zich niet met vrouwen hebben bezoedeld, want zij zijn maagd.\"},{\"location\":\"Part 2, paragraph beginning “I was utterly overwhelmed!”\",\"severity\":\"minor\",\"source_quote\":\"“I was the apple of His eye.”\",\"suggested_fix\":\"Use the standard Dutch idiom “Ik was Zijn oogappel.”\",\"translation_quote\":\"Ik was de appel van Zijn oog.\"}],\"findings_complete\":true,\"passed\":true,\"score\":98}",
+    "content_bytes": 1039,
+    "content_evidence_truncated": false,
+    "content_sha256": "ad29bc2117d5b29cb514c0c8f388b17e51fdc98ad98c68e7543808f84dcfe8d0",
+    "finish_reason": "stop",
+    "model": "gpt-6-luna",
+    "outcome": "structured_response",
+    "provider_failure": null,
+    "usage": {
+      "completion_tokens": 1069,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 805,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 8313,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 7210,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 9382
+    }
+  },
+  "review_attempts": 1,
+  "stage": "review1",
+  "translation_attempts": 1
+}

@@ -1,0 +1,14 @@
+{
+  "findings": [
+    {
+      "location": "Closing Spurgeon quotation",
+      "severity": "major",
+      "source_quote": "“adorn the doctrine of God our Savior in all things.”",
+      "suggested_fix": "« ornez en toutes choses la doctrine de Dieu notre Sauveur. »",
+      "translation_quote": "« que votre parure soit la doctrine de Dieu notre Sauveur en toutes choses. »"
+    }
+  ],
+  "outcome": "quality_rejection",
+  "reason": null,
+  "stage": "review1"
+}

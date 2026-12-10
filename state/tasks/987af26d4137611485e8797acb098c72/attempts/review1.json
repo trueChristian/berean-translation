@@ -1,0 +1,32 @@
+{
+  "received_at": "2026-12-10T07:24:11+00:00",
+  "response": {
+    "content": "{\"findings\":[{\"location\":\"Kathleen Naylor testimony, opening paragraph\",\"severity\":\"minor\",\"source_quote\":\"Dear readers,\",\"suggested_fix\":\"प्रिय पाठकों,\",\"translation_quote\":\"प्रिय पाठको,\"}],\"findings_complete\":true,\"passed\":true,\"score\":98}",
+    "content_bytes": 283,
+    "content_evidence_truncated": false,
+    "content_sha256": "c80d3eb0d9ef4e41a3b2a802aace978d697bba7ba64da7b0264a6b6699ada9d6",
+    "finish_reason": "stop",
+    "model": "gpt-6-luna",
+    "outcome": "structured_response",
+    "provider_failure": null,
+    "usage": {
+      "completion_tokens": 964,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 888,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 16103,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 15000,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 17067
+    }
+  },
+  "review_attempts": 1,
+  "stage": "review1",
+  "translation_attempts": 1
+}

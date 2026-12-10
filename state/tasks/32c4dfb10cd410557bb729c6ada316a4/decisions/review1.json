@@ -1,0 +1,14 @@
+{
+  "findings": [
+    {
+      "location": "그 밖의 질문, 마이크로칩 투여 바늘에 관한 문단",
+      "severity": "minor",
+      "source_quote": "a very small caliber (21 gauge or smaller)",
+      "suggested_fix": "“21게이지 또는 그보다 가는”으로 고치십시오.",
+      "translation_quote": "매우 가늘어서(21게이지 또는 그보다 가늠)"
+    }
+  ],
+  "outcome": "quality_pass",
+  "reason": null,
+  "stage": "review1"
+}

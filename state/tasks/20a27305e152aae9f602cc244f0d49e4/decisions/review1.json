@@ -1,0 +1,14 @@
+{
+  "findings": [
+    {
+      "location": "HTML, paragraph beginning “Nosso primeiro encontro...”",
+      "severity": "minor",
+      "source_quote": "“Family disowns you”",
+      "suggested_fix": "“A família o rejeitará”",
+      "translation_quote": "“A família o deserdará”"
+    }
+  ],
+  "outcome": "quality_pass",
+  "reason": null,
+  "stage": "review1"
+}

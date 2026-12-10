@@ -5,7 +5,6 @@
   "autonomous_recovery": false,
   "base_html_sha256": null,
   "base_metadata_sha256": null,
-  "batch": "6ce64624b7c3496597aa03a0894aa4df",
   "campaign": "auto-725977ced2a7c5eebc4bb0c3fc8f43fbb49aa118d9149281493c80181b690ca7",
   "created_at": "2026-12-04T11:24:15+00:00",
   "events": [
@@ -28,10 +27,39 @@
         },
         "total_tokens": 1215
       }
+    },
+    {
+      "model": "gpt-6-luna",
+      "stage": "review1",
+      "usage": {
+        "completion_tokens": 849,
+        "completion_tokens_details": {
+          "accepted_prediction_tokens": 0,
+          "audio_tokens": 0,
+          "reasoning_tokens": 676,
+          "rejected_prediction_tokens": 0
+        },
+        "prompt_tokens": 1569,
+        "prompt_tokens_details": {
+          "audio_tokens": 0,
+          "cache_write_tokens": 466,
+          "cached_tokens": 1100
+        },
+        "total_tokens": 2418
+      }
     }
   ],
   "failure_kind": "structured_response",
-  "findings": [],
+  "findings": [
+    {
+      "location": "第二节",
+      "severity": "minor",
+      "source_quote": "I say I am bound; Yet I am free / For service, / For love, / For submission to the will of my God.",
+      "suggested_fix": "我说我受着束缚；<br>然而我为服侍而自由，<br>为爱而自由，<br>为顺服我上帝的旨意而自由。",
+      "translation_quote": "我说我受制于束缚；<br>然而我自由地<br>服侍，<br>去爱，<br>顺服我上帝的旨意。"
+    }
+  ],
+  "finished_at": "2026-12-10T07:23:33+00:00",
   "id": "36dc53b6449051ee0ea3c5cf2866b0c7",
   "issue_id": "e0397047-e2ff-4ec0-bacc-8c286b979f15",
   "language": "cmn",
@@ -120,9 +148,11 @@
     }
   },
   "protected": false,
+  "quality_score": 98,
   "rejection_reason": "Audit the full candidate against the authoritative English and substantiate each finding",
   "review_attempts": 1,
   "review_model": "gpt-6-luna",
+  "review_model_actual": "gpt-6-luna",
   "source_snapshot": "state/sources/b25f61b50075fac0d23869ff43ddef62f8c1717f0c2c1f393619841daf619a31.json",
   "stage": "review1",
   "stage_budget": {
@@ -138,7 +168,7 @@
     "total_reserved_usd": 0.08577,
     "version": 1
   },
-  "status": "in_batch",
+  "status": "complete",
   "translation_attempts": 1,
   "translation_key": "c38582f8786a992765911fd38e3fadee49667b0cdd709f69b761f80c6c369c83",
   "translation_model_actual": "gpt-6-luna"

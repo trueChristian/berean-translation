@@ -1,0 +1,32 @@
+{
+  "received_at": "2026-12-10T07:23:52+00:00",
+  "response": {
+    "content": "{\"findings\":[{\"location\":\"Title\",\"severity\":\"minor\",\"source_quote\":\"Vaccinated. . . To Be or Not To Be?\",\"suggested_fix\":\"Divaksinasi… atau Tidak?\",\"translation_quote\":\"Divaksinasi… Jadi atau Tidak?\"},{\"location\":\"Vaksin Lain, paragraf pertama\",\"severity\":\"minor\",\"source_quote\":\"to trigger the immune response. create immunity.\",\"suggested_fix\":\"untuk memicu respons kekebalan dan menciptakan kekebalan.\",\"translation_quote\":\"untuk memicu respons kekebalan. menciptakan kekebalan.\"},{\"location\":\"Vaksin-Vaksin Awal, paragraf ketiga\",\"severity\":\"minor\",\"source_quote\":\"the spike protein on the COVID virus\",\"suggested_fix\":\"protein lonjakan pada virus COVID\",\"translation_quote\":\"protein paku pada virus COVID\"}],\"findings_complete\":true,\"passed\":true,\"score\":97}",
+    "content_bytes": 767,
+    "content_evidence_truncated": false,
+    "content_sha256": "5eccd44aeeebab24f64226d930267679d3df39dc2e92ab0fc198ca2aa18e529d",
+    "finish_reason": "stop",
+    "model": "gpt-6-luna",
+    "outcome": "structured_response",
+    "provider_failure": null,
+    "usage": {
+      "completion_tokens": 895,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 686,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 8776,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 7673,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 9671
+    }
+  },
+  "review_attempts": 1,
+  "stage": "review1",
+  "translation_attempts": 1
+}

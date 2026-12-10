@@ -1,0 +1,52 @@
+{
+  "provenance": {
+    "model": "gpt-6-luna",
+    "request_id": "cdce0dc2-9b23-4fce-84be-cafe274db9f7",
+    "response_id": "chatcmpl-EtSAaSrCcrukKPgL6kqSDZmfU4IG9",
+    "usage": {
+      "completion_tokens": 905,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 614,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 3530,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 2427,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 4435
+    }
+  },
+  "received_at": "2026-12-10T07:23:37+00:00",
+  "result": {
+    "findings": [
+      {
+        "location": "HTML, opening paragraph (Psalm 85:4–6)",
+        "severity": "major",
+        "source_quote": "“Turn us, O God of our salvation”",
+        "suggested_fix": "Replace „Wende dich uns zu“ with „Führe uns zurück“ or another rendering that makes „uns“ the object being restored.",
+        "translation_quote": "„Wende dich uns zu, Gott unseres Heils“"
+      },
+      {
+        "location": "HTML, fourth paragraph",
+        "severity": "major",
+        "source_quote": "“The nominal churches’ acceptance of things like divorce, promotion of wealth, and immodesty”",
+        "suggested_fix": "Replace „Unzüchtigkeit“ with a rendering of „immodesty“, such as „Unanständigkeit“ or „Unzüchtigkeit in der Kleidung“, as appropriate to the intended sense.",
+        "translation_quote": "„Die Akzeptanz von Dingen wie Scheidung, der Förderung von Reichtum und Unzüchtigkeit durch die nominellen Kirchen“"
+      },
+      {
+        "location": "title and section",
+        "severity": "minor",
+        "source_quote": "“From the EDITOR”",
+        "suggested_fix": "Use the idiomatic German heading „Vom HERAUSGEBER“ in both fields.",
+        "translation_quote": "„Aus dem HERAUSGEBER“"
+      }
+    ],
+    "findings_complete": true,
+    "passed": false,
+    "score": 91
+  }
+}

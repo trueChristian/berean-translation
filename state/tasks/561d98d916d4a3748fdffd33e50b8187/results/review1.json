@@ -1,0 +1,38 @@
+{
+  "provenance": {
+    "model": "gpt-6-luna",
+    "request_id": "bf6422a2-34da-4ad1-b3cd-3a3fb50706f2",
+    "response_id": "chatcmpl-EtSA6MK8vOE3O2m6CAdyimIVn97Jp",
+    "usage": {
+      "completion_tokens": 1002,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 764,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 15708,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 14605,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 16710
+    }
+  },
+  "received_at": "2026-12-10T07:23:45+00:00",
+  "result": {
+    "findings": [
+      {
+        "location": "H2 «Den beherskede styrken i ydmykhet» and the following paragraph; also the sidebar «Har du møtt en ydmyk arbeidshest?»",
+        "severity": "major",
+        "source_quote": "“The restrained strength of meekness”; “Perhaps the most appropriate word ... would be the word ‘meek.’ Numbers 12 tells us that ‘Moses was very meek’”; “Meekness is not weakness!”",
+        "suggested_fix": "Use «saktmodighet» / «saktmodig» consistently for “meekness” / “meek” in this section and sidebar, including the heading and the repeated expressions. This preserves the article’s distinction between meekness and humility.",
+        "translation_quote": "«Den beherskede styrken i ydmykhet»; «ordet ‘ydmyk’»; «Moses var svært ydmyk»; «Ydmykhet er ikke svakhet!»"
+      }
+    ],
+    "findings_complete": true,
+    "passed": false,
+    "score": 93
+  }
+}

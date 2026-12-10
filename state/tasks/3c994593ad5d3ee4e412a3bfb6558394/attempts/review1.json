@@ -1,0 +1,32 @@
+{
+  "received_at": "2026-12-10T07:23:35+00:00",
+  "response": {
+    "content": "{\"findings\":[{\"location\":\"HTML, first paragraph\",\"severity\":\"major\",\"source_quote\":\"not all the letters we receive are “negative” (meaning, challenging what we have published.\",\"suggested_fix\":\"Replace the parenthetical with «δηλαδή, επιστολές που αμφισβητούν όσα έχουμε δημοσιεύσει» so it defines “negative” as challenging the published material.\",\"translation_quote\":\"δεν είναι όλες οι επιστολές που λαβαίνουμε «αρνητικές» (δηλαδή, δεν αμφισβητούν όλες όσα έχουμε δημοσιεύσει.\"}],\"findings_complete\":true,\"passed\":false,\"score\":93}",
+    "content_bytes": 683,
+    "content_evidence_truncated": false,
+    "content_sha256": "508a1e5c2d3093ede49c67c47605cb36404d3af727aa2d38860bf45bca8f2a31",
+    "finish_reason": "stop",
+    "model": "gpt-6-luna",
+    "outcome": "structured_response",
+    "provider_failure": null,
+    "usage": {
+      "completion_tokens": 599,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 448,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 4666,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 3563,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 5265
+    }
+  },
+  "review_attempts": 1,
+  "stage": "review1",
+  "translation_attempts": 1
+}

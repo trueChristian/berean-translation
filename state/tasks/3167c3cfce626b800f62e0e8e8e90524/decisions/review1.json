@@ -1,0 +1,21 @@
+{
+  "findings": [
+    {
+      "location": "Article paragraphs 2–4",
+      "severity": "major",
+      "source_quote": "“the revival fire of the Reformation”; “the revival flames continued”; “ingredients for personal and corporate revival today”; “An Inconvenient Revival”",
+      "suggested_fix": "इन संदर्भों में “पुनरुत्थान” के बजाय “आत्मिक जागृति” का प्रयोग करें—जैसे “धर्मसुधार आंदोलन की आत्मिक जागृति की आग,” “आत्मिक जागृति की लपटें,” “व्यक्तिगत और सामूहिक आत्मिक जागृति,” और शीर्षक “एक असुविधाजनक आत्मिक जागृति।”",
+      "translation_quote": "“धर्मसुधार आंदोलन की पुनरुत्थान की आग”; “पुनरुत्थान की लपटें”; “व्यक्तिगत और सामूहिक पुनरुत्थान”; “एक असुविधाजनक पुनरुत्थान”"
+    },
+    {
+      "location": "Final image alt text",
+      "severity": "minor",
+      "source_quote": "“A stone church with a square tower stands beside old gravestones.”",
+      "suggested_fix": "“चौकोर मीनार वाला पत्थर का चर्च पुराने समाधि-पत्थरों के पास खड़ा है।”",
+      "translation_quote": "“पुराने समाधि-लेखों के पास चौकोर मीनार वाला पत्थर का चर्च खड़ा है।”"
+    }
+  ],
+  "outcome": "quality_rejection",
+  "reason": null,
+  "stage": "review1"
+}

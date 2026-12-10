@@ -1,0 +1,38 @@
+{
+  "provenance": {
+    "model": "gpt-6-luna",
+    "request_id": "72a9895a-e6fa-44cf-8fe3-74bb307ebc3c",
+    "response_id": "chatcmpl-EtS9PlYceJorWz3KZeMQbndEYBsaj",
+    "usage": {
+      "completion_tokens": 523,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 448,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 2016,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 913,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 2539
+    }
+  },
+  "received_at": "2026-12-10T07:23:15+00:00",
+  "result": {
+    "findings": [
+      {
+        "location": "开篇段落",
+        "severity": "minor",
+        "source_quote": "The evil of yesterday is gone",
+        "suggested_fix": "昨日的患难已经过去",
+        "translation_quote": "昨天的邪恶已经过去"
+      }
+    ],
+    "findings_complete": true,
+    "passed": true,
+    "score": 97
+  }
+}

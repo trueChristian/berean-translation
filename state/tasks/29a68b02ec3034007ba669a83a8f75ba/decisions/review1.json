@@ -1,0 +1,28 @@
+{
+  "findings": [
+    {
+      "location": "Paragraaf 7, citaat van de zieken",
+      "severity": "major",
+      "source_quote": "“Lord, if you wilt, you canst make me whole.”",
+      "suggested_fix": "Vervang ‘rein maken’ door ‘genezen’, bijvoorbeeld: ‘Heer, als U wilt, kunt U mij genezen.’",
+      "translation_quote": "‘Heer, als U wilt, kunt U mij rein maken.’"
+    },
+    {
+      "location": "Paragraaf 7, opsomming van mensen die Christus vonden",
+      "severity": "major",
+      "source_quote": "“the lame and blind, the lunatic and leper”",
+      "suggested_fix": "Vervang ‘bezetenen’ door ‘krankzinnigen’ om ‘the lunatic’ weer te geven.",
+      "translation_quote": "‘de verlamden en blinden, de bezetenen en melaatsen’"
+    },
+    {
+      "location": "Paragraaf 1, eerste zin",
+      "severity": "minor",
+      "source_quote": "“this most certain truth”",
+      "suggested_fix": "Wijzig ‘dit hoogst zekere waarheid’ in ‘deze hoogst zekere waarheid’.",
+      "translation_quote": "‘dit hoogst zekere waarheid’"
+    }
+  ],
+  "outcome": "quality_rejection",
+  "reason": null,
+  "stage": "review1"
+}

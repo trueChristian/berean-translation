@@ -1,0 +1,38 @@
+{
+  "provenance": {
+    "model": "gpt-6-luna",
+    "request_id": "8502de4e-49fe-40ed-8d1f-bbf8c65b21bf",
+    "response_id": "chatcmpl-EtS9rgPXBUv4s88Yjys6zWDGXzczx",
+    "usage": {
+      "completion_tokens": 921,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 751,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 2632,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 1529,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 3553
+    }
+  },
+  "received_at": "2026-12-10T07:23:11+00:00",
+  "result": {
+    "findings": [
+      {
+        "location": "Poem, stanza 2, lines 5–7",
+        "severity": "minor",
+        "source_quote": "If He offers me “Prince Charming,” yet may it never dim / Any of my heart’s desire, any of my first true love;",
+        "suggested_fix": "As Hy my “Prins Sjarme” aanbied, mag dit tog nooit enige begeerte van my hart of my eerste ware liefde laat verflou nie;",
+        "translation_quote": "As Hy my “Prins Sjarme” aanbied, mag dit tog nooit / Enige begeerte van my hart, enige deel van my eerste ware liefde, verflou nie;"
+      }
+    ],
+    "findings_complete": true,
+    "passed": true,
+    "score": 97
+  }
+}

@@ -1,0 +1,45 @@
+{
+  "provenance": {
+    "model": "gpt-6-luna",
+    "request_id": "cf15de45-c736-4912-9df8-ec21b5d20e9d",
+    "response_id": "chatcmpl-EtS9kc3VvGzzJivFhI0H3xHDswQxS",
+    "usage": {
+      "completion_tokens": 889,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 703,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 7152,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 6049,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 8041
+    }
+  },
+  "received_at": "2026-12-10T07:23:29+00:00",
+  "result": {
+    "findings": [
+      {
+        "location": "ابتدائی پیراگراف، گاڑی میں انتظار والا منظر",
+        "severity": "minor",
+        "source_quote": "it’s time to go home and take naps",
+        "suggested_fix": "اب گھر جا کر بچوں کے قیلولے کا وقت ہے",
+        "translation_quote": "اب گھر جا کر قیلولہ کرنے کا وقت ہے"
+      },
+      {
+        "location": "گرجا گھر میں گانا، گیت اسے نہ آنے کی صورت",
+        "severity": "minor",
+        "source_quote": "telling him to “sing the alleluias.”",
+        "suggested_fix": "اسے کہتی ہوں کہ ”ہلیلویہ کے الفاظ گاؤ۔“",
+        "translation_quote": "اسے کہتی ہوں کہ ”حمدیہ الفاظ گاؤ۔“"
+      }
+    ],
+    "findings_complete": true,
+    "passed": true,
+    "score": 97
+  }
+}

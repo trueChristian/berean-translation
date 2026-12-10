@@ -1,0 +1,38 @@
+{
+  "provenance": {
+    "model": "gpt-6-luna",
+    "request_id": "0e8afa65-c189-4b92-b1bc-c60b0959d345",
+    "response_id": "chatcmpl-EtS9L0jzRUKtd6fflamv80XenIQ9v",
+    "usage": {
+      "completion_tokens": 663,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 512,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 2336,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 1233,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 2999
+    }
+  },
+  "received_at": "2026-12-10T07:23:42+00:00",
+  "result": {
+    "findings": [
+      {
+        "location": "Poem, opening lines of paragraphs 1–4",
+        "severity": "minor",
+        "source_quote": "“a man of contrasts”; “a man of real contrasts”; “a man of true contrasts”; “a man of eternal contrasts”",
+        "suggested_fix": "For a clearer recurring contrast motif, use wording such as “mtu mwenye mambo yanayokinzana” in these lines, adapting each line as needed.",
+        "translation_quote": "“mtu mwenye tofauti nyingi”; “ana tofauti za kweli kabisa”; “ana tofauti za kweli”; “mwenye tofauti za milele”"
+      }
+    ],
+    "findings_complete": true,
+    "passed": true,
+    "score": 97
+  }
+}

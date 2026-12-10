@@ -1,0 +1,14 @@
+{
+  "findings": [
+    {
+      "location": "HTML, paragraph 3",
+      "severity": "major",
+      "source_quote": "Truth is no longer relevant but relative.",
+      "suggested_fix": "Заменить на: «Истина больше не имеет значения, а стала относительной.»",
+      "translation_quote": "Истина больше не считается абсолютной, а стала относительной."
+    }
+  ],
+  "outcome": "quality_rejection",
+  "reason": null,
+  "stage": "review1"
+}

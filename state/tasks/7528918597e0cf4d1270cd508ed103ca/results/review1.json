@@ -1,0 +1,38 @@
+{
+  "provenance": {
+    "model": "gpt-6-luna",
+    "request_id": "2deb830b-74a6-4fe2-9d61-7ef71d963067",
+    "response_id": "chatcmpl-EtSA3gHeJuzLJY5sTLtiMj8zWle9n",
+    "usage": {
+      "completion_tokens": 654,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 512,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 9414,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 8311,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 10068
+    }
+  },
+  "received_at": "2026-12-10T07:23:56+00:00",
+  "result": {
+    "findings": [
+      {
+        "location": "Betydningen av bibelsk tukt for helbredelse, avsnitt 2",
+        "severity": "minor",
+        "source_quote": "This emotional connection, combined with consistency and affection, can be a turning point for the child.",
+        "suggested_fix": "Erstatt «sammen med konsekvens og hengivenhet» med «sammen med konsekventhet og hengivenhet».",
+        "translation_quote": "Denne følelsesmessige kontakten, sammen med konsekvens og hengivenhet, kan bli et vendepunkt for barnet."
+      }
+    ],
+    "findings_complete": true,
+    "passed": true,
+    "score": 98
+  }
+}

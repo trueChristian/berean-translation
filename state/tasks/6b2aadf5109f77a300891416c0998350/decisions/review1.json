@@ -1,0 +1,14 @@
+{
+  "findings": [
+    {
+      "location": "Titre et ensemble de l’article, notamment les intertitres « Les aliments complets », « Les aliments complets aident à maîtriser le poids » et les paragraphes qui définissent ou décrivent ce concept",
+      "severity": "major",
+      "source_quote": "“Whole foods include meat, vegetables, fruits, and grains. The idea is simply that they have minimal amounts of processing.”",
+      "suggested_fix": "Remplacer de façon cohérente « aliments complets » par « aliments peu transformés » (y compris dans le titre et les intertitres), afin de désigner les aliments définis dans le texte comme ayant subi peu de transformation.",
+      "translation_quote": "« Les aliments complets comprennent la viande, les légumes, les fruits et les céréales. L’idée est simplement qu’ils ont subi très peu de transformation. »"
+    }
+  ],
+  "outcome": "quality_rejection",
+  "reason": null,
+  "stage": "review1"
+}

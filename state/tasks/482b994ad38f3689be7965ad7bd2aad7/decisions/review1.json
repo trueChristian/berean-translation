@@ -1,0 +1,28 @@
+{
+  "findings": [
+    {
+      "location": "第10段",
+      "severity": "major",
+      "source_quote": "It is nothing less than tapping into the power of Satan and his demonic forces.",
+      "suggested_fix": "这无非是汲取撒但及其邪灵势力的力量。",
+      "translation_quote": "这无非是接触撒但及其邪灵势力的能力。"
+    },
+    {
+      "location": "迷思8引用，以弗所书5:11-12",
+      "severity": "major",
+      "source_quote": "“And have no fellowship with the unfruitful works of darkness, but rather reprove them.”",
+      "suggested_fix": "“不要与黑暗无益的事有份，倒要责备这些事。”",
+      "translation_quote": "“不要与黑暗无益的事有份，倒要责备行这事的人。”"
+    },
+    {
+      "location": "列举非物质力量名称",
+      "severity": "minor",
+      "source_quote": "Vital Energy ... Vital Force ... Life Force",
+      "suggested_fix": "生命能量<br>生命力<br>……<br>生命力量",
+      "translation_quote": "生命能量<br>生命力<br>……<br>生命力"
+    }
+  ],
+  "outcome": "quality_rejection",
+  "reason": null,
+  "stage": "review1"
+}

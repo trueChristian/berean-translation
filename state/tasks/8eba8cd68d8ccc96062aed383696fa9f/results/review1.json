@@ -1,0 +1,45 @@
+{
+  "provenance": {
+    "model": "gpt-6-luna",
+    "request_id": "8d9f5989-780a-46e5-967d-3c3d53fbebe9",
+    "response_id": "chatcmpl-EtS9MYd7D14gHbqBV2YsDDDgf7TzE",
+    "usage": {
+      "completion_tokens": 712,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 581,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 3520,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 2417,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 4232
+    }
+  },
+  "received_at": "2026-12-10T07:24:07+00:00",
+  "result": {
+    "findings": [
+      {
+        "location": "Prayer, sentence beginning “हे यीशु”",
+        "severity": "major",
+        "source_quote": "cause us to approach unto You",
+        "suggested_fix": "हमें अपने पास आने को प्रेरित कर",
+        "translation_quote": "हमें अपने पास आने का कारण दे"
+      },
+      {
+        "location": "Prayer, opening sentence",
+        "severity": "minor",
+        "source_quote": "by Your Spirit",
+        "suggested_fix": "तेरी आत्मा के द्वारा",
+        "translation_quote": "तेरे आत्मा के द्वारा"
+      }
+    ],
+    "findings_complete": true,
+    "passed": false,
+    "score": 93
+  }
+}

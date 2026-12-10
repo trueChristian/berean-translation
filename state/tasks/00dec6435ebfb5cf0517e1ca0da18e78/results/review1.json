@@ -1,0 +1,38 @@
+{
+  "provenance": {
+    "model": "gpt-6-luna",
+    "request_id": "70b7659b-4757-4f79-ad54-1e860d80613b",
+    "response_id": "chatcmpl-EtS9k4ovSdVbVWyro34pWihAt5ux0",
+    "usage": {
+      "completion_tokens": 635,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 512,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 7924,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 6821,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 8559
+    }
+  },
+  "received_at": "2026-12-10T07:23:11+00:00",
+  "result": {
+    "findings": [
+      {
+        "location": "Paragraph beginning «Ήταν μια επιλογή»",
+        "severity": "major",
+        "source_quote": "A choice for which she could not take days or weeks to prepare.",
+        "suggested_fix": "Μια επιλογή για την οποία δεν είχε μέρες ή εβδομάδες να προετοιμαστεί.",
+        "translation_quote": "Μια επιλογή για την οποία δεν μπορούσε να χρειαστεί μέρες ή εβδομάδες προετοιμασίας."
+      }
+    ],
+    "findings_complete": true,
+    "passed": false,
+    "score": 92
+  }
+}

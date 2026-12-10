@@ -1,0 +1,52 @@
+{
+  "provenance": {
+    "model": "gpt-6-luna",
+    "request_id": "f2c00d15-34f5-442b-8b92-468583bcddda",
+    "response_id": "chatcmpl-EtS9sqk8E3FmuHyxSTCVqiAOJ5EU9",
+    "usage": {
+      "completion_tokens": 800,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 511,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 5254,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 4151,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 6054
+    }
+  },
+  "received_at": "2026-12-10T07:23:39+00:00",
+  "result": {
+    "findings": [
+      {
+        "location": "Paragraph 1",
+        "severity": "major",
+        "source_quote": "“the nature, life, and Spirit of Jesus Christ”",
+        "suggested_fix": "Replace “טבעם, חייהם ורוחם של ישוע המשיח” with “טבעו, חייו ורוחו של ישוע המשיח”.",
+        "translation_quote": "“טבעם, חייהם ורוחם של ישוע המשיח”"
+      },
+      {
+        "location": "Paragraph 7",
+        "severity": "major",
+        "source_quote": "“the lame and blind, the lunatic and leper”",
+        "suggested_fix": "Replace “אחוז השד” with “אחוז טירוף” (or an equivalent rendering of “lunatic” that does not imply demonic possession).",
+        "translation_quote": "“הפיסח והעיוור, אחוז השד והמצורע”"
+      },
+      {
+        "location": "Paragraph 7, quoted plea",
+        "severity": "major",
+        "source_quote": "“Lord, if you wilt, you canst make me whole.”",
+        "suggested_fix": "Replace “תוכל לטהרני” with “תוכל לרפא אותי” to convey healing rather than ritual purification.",
+        "translation_quote": "“אדוני, אם תרצה, תוכל לטהרני.”"
+      }
+    ],
+    "findings_complete": true,
+    "passed": false,
+    "score": 91
+  }
+}

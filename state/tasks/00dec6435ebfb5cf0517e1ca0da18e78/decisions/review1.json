@@ -1,0 +1,14 @@
+{
+  "findings": [
+    {
+      "location": "Paragraph beginning «Ήταν μια επιλογή»",
+      "severity": "major",
+      "source_quote": "A choice for which she could not take days or weeks to prepare.",
+      "suggested_fix": "Μια επιλογή για την οποία δεν είχε μέρες ή εβδομάδες να προετοιμαστεί.",
+      "translation_quote": "Μια επιλογή για την οποία δεν μπορούσε να χρειαστεί μέρες ή εβδομάδες προετοιμασίας."
+    }
+  ],
+  "outcome": "quality_rejection",
+  "reason": null,
+  "stage": "review1"
+}

@@ -5,7 +5,6 @@
   "autonomous_recovery": false,
   "base_html_sha256": null,
   "base_metadata_sha256": null,
-  "batch": "6ce64624b7c3496597aa03a0894aa4df",
   "campaign": "auto-725977ced2a7c5eebc4bb0c3fc8f43fbb49aa118d9149281493c80181b690ca7",
   "created_at": "2026-12-04T11:24:16+00:00",
   "events": [
@@ -28,10 +27,52 @@
         },
         "total_tokens": 25030
       }
+    },
+    {
+      "model": "gpt-6-luna",
+      "stage": "review1",
+      "usage": {
+        "completion_tokens": 1046,
+        "completion_tokens_details": {
+          "accepted_prediction_tokens": 0,
+          "audio_tokens": 0,
+          "reasoning_tokens": 761,
+          "rejected_prediction_tokens": 0
+        },
+        "prompt_tokens": 25384,
+        "prompt_tokens_details": {
+          "audio_tokens": 0,
+          "cache_write_tokens": 24281,
+          "cached_tokens": 1100
+        },
+        "total_tokens": 26430
+      }
     }
   ],
   "failure_kind": "structured_response",
-  "findings": [],
+  "findings": [
+    {
+      "location": "Absatz zum Familienalltag, beginnend „Ich wuchs auf einem Bauernhof auf“",
+      "severity": "major",
+      "source_quote": "“Mom washed on Monday morning, all the clothes for a family of 13”",
+      "suggested_fix": "Ändern zu „Mutter wusch am Montagmorgen die gesamte Wäsche für eine 13-köpfige Familie“.",
+      "translation_quote": "„Mutter wusch am Montagmorgen die gesamte Wäsche für eine Familie mit 13 Kindern“"
+    },
+    {
+      "location": "Absatz über die SS United States, Ausstattung nach dem Umbau",
+      "severity": "major",
+      "source_quote": "“five acres of open deck”",
+      "suggested_fix": "Die Flächenangabe sachgerecht wiedergeben, etwa als „rund zwei Hektar offene Deckfläche“.",
+      "translation_quote": "„fünf Morgen offene Deckfläche“"
+    },
+    {
+      "location": "Absatz über Eric Camille",
+      "severity": "minor",
+      "source_quote": "“Anabaptism is beautiful!”",
+      "suggested_fix": "Ändern zu „Der Täufertum ist wunderschön!“ beziehungsweise grammatisch korrekt „Das Täufertum ist wunderschön!“",
+      "translation_quote": "„Der Täufertum ist wunderschön!“"
+    }
+  ],
   "id": "6f0f678426707d9208502954d8eef297",
   "issue_id": "e4a7fc78-9aac-5bb1-9566-12c2a6c03eff",
   "language": "deu",
@@ -120,11 +161,13 @@
     }
   },
   "protected": false,
+  "quality_score": 92,
   "rejection_reason": "Audit the full candidate against the authoritative English and substantiate each finding",
   "review_attempts": 1,
   "review_model": "gpt-6-luna",
+  "review_model_actual": "gpt-6-luna",
   "source_snapshot": "state/sources/16e9ec026a3f8ee93067448d8dae005a3c2da253ca1e93ba1a8e3f97d617f7fc.json",
-  "stage": "review1",
+  "stage": "correct",
   "stage_budget": {
     "initial_stage": "translate",
     "max_candidate_bytes": 120000,
@@ -138,7 +181,7 @@
     "total_reserved_usd": 0.139002,
     "version": 1
   },
-  "status": "in_batch",
+  "status": "queued",
   "translation_attempts": 1,
   "translation_key": "04b8d0bd0c661c7c1e08511390c13857b08a26a0c950e7f8a20a1402f175f118",
   "translation_model_actual": "gpt-6-luna"

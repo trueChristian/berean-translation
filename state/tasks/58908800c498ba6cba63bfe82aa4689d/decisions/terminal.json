@@ -1,0 +1,28 @@
+{
+  "findings": [
+    {
+      "location": "HTML, poem beginning “In them let all mankind behold”",
+      "severity": "minor",
+      "source_quote": "“Mighty their envious woes to move”",
+      "suggested_fix": "“Possano suscitare con forza il dolore degli invidiosi”",
+      "translation_quote": "“Possano suscitare con forza l’invidia e il dolore”"
+    },
+    {
+      "location": "HTML, poem beginning “O make them of one soul and heart”",
+      "severity": "minor",
+      "source_quote": "“The all-conforming mind impart”",
+      "suggested_fix": "“Concedi loro la mente che a te si conforma in ogni cosa”",
+      "translation_quote": "“Concedi loro una mente che uniformi ogni cosa”"
+    },
+    {
+      "location": "HTML, poem beginning “Mansueti e semplici seguaci dell’Agnello”",
+      "severity": "minor",
+      "source_quote": "“Brake the commemorative bread”",
+      "suggested_fix": "“Spez­zavano il pane commemorativo”",
+      "translation_quote": "“Spez­zavano il pane della memoria”"
+    }
+  ],
+  "outcome": "complete",
+  "reason": null,
+  "stage": "terminal"
+}

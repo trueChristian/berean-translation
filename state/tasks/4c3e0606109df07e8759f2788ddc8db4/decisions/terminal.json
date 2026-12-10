@@ -1,0 +1,21 @@
+{
+  "findings": [
+    {
+      "location": "HTML, paragraph beginning “Preschoolers will probably not memorize…”",
+      "severity": "minor",
+      "source_quote": "They will understand what they are saying/singing better as they grow.",
+      "suggested_fix": "Watayaelewa vizuri zaidi wanapokua yale wanayosema/wanayoimba.",
+      "translation_quote": "Watakayo yasemayo/wayaimbayo watayaelewa zaidi wanapokua."
+    },
+    {
+      "location": "HTML, final biographical paragraph",
+      "severity": "minor",
+      "source_quote": "in assisting others in their congregation with homeschooling",
+      "suggested_fix": "katika kuwasaidia watu wengine wa kusanyiko lao kuwafundisha watoto wao nyumbani",
+      "translation_quote": "kuwasaidia watu wengine katika kusanyiko lao kwa elimu ya nyumbani"
+    }
+  ],
+  "outcome": "complete",
+  "reason": null,
+  "stage": "terminal"
+}

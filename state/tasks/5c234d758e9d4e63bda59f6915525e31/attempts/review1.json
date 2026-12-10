@@ -1,0 +1,32 @@
+{
+  "received_at": "2026-12-10T07:23:47+00:00",
+  "response": {
+    "content": "{\"findings\":[{\"location\":\"Surat pembaca panjang, paragraf pertama\",\"severity\":\"major\",\"source_quote\":\"All of these people who are “saved,” yet have a disdain, if not an outright hatred, of the commands of Christ and His Apostles.\",\"suggested_fix\":\"Semua orang ini “diselamatkan”, tetapi memandang rendah, bahkan terang-terangan membenci, perintah Kristus dan para rasul-Nya.\",\"translation_quote\":\"Semua orang ini mengaku “diselamatkan”, tetapi memandang rendah, bahkan terang-terangan membenci, perintah Kristus dan para rasul-Nya.\"}],\"findings_complete\":true,\"passed\":false,\"score\":94}",
+    "content_bytes": 598,
+    "content_evidence_truncated": false,
+    "content_sha256": "fab8620c8e8bfc8f862d7937ef4d27378b798a5562f3b946a50de573e6a4aeb2",
+    "finish_reason": "stop",
+    "model": "gpt-6-luna",
+    "outcome": "structured_response",
+    "provider_failure": null,
+    "usage": {
+      "completion_tokens": 659,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 501,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 4081,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 2978,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 4740
+    }
+  },
+  "review_attempts": 1,
+  "stage": "review1",
+  "translation_attempts": 1
+}

@@ -1,0 +1,32 @@
+{
+  "received_at": "2026-12-10T07:23:14+00:00",
+  "response": {
+    "content": "{\"findings\":[{\"location\":\"آخری جملہ\",\"severity\":\"minor\",\"source_quote\":\"See to it that you are safe in Christ!\",\"suggested_fix\":\"یقینی بناؤ کہ تم مسیح میں محفوظ ہو!\",\"translation_quote\":\"دیکھو کہ تم مسیح میں محفوظ ہو!\"}],\"findings_complete\":true,\"passed\":true,\"score\":98}",
+    "content_bytes": 329,
+    "content_evidence_truncated": false,
+    "content_sha256": "8e281dae0800281cb1b37bcaf093d0fd969db14b3d1d15e0292435bab0f27503",
+    "finish_reason": "stop",
+    "model": "gpt-6-luna",
+    "outcome": "structured_response",
+    "provider_failure": null,
+    "usage": {
+      "completion_tokens": 510,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 417,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 2190,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 1087,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 2700
+    }
+  },
+  "review_attempts": 1,
+  "stage": "review1",
+  "translation_attempts": 1
+}

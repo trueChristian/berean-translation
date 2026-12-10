@@ -1,0 +1,32 @@
+{
+  "received_at": "2026-12-10T07:23:59+00:00",
+  "response": {
+    "content": "{\"findings\":[{\"location\":\"Ufunuo 14:3–5 quotation and all later mentions of the 144,000 (including the paragraphs beginning “Nilikumbuka kumsikia ndugu…” and “Sasa nilipokuwa na uhakika…”, and the conclusion)\",\"severity\":\"major\",\"source_quote\":\"“the hundred and forty and four thousand” / “the hundred and forty and four thousand singles”\",\"suggested_fix\":\"Replace each occurrence of “mia moja na elfu arobaini na nne” with “elfu mia moja arobaini na nne” so the number is 144,000, not 44,100.\",\"translation_quote\":\"“wale mia moja na elfu arobaini na nne” / “waseja mia moja na elfu arobaini na nne”\"}],\"findings_complete\":true,\"passed\":false,\"score\":91}",
+    "content_bytes": 692,
+    "content_evidence_truncated": false,
+    "content_sha256": "d6e451b443b134abb1b3643bcd17a68133930d9171f4eb2db6cd10562bfd2975",
+    "finish_reason": "stop",
+    "model": "gpt-6-luna",
+    "outcome": "structured_response",
+    "provider_failure": null,
+    "usage": {
+      "completion_tokens": 709,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 512,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 8818,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 7715,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 9527
+    }
+  },
+  "review_attempts": 1,
+  "stage": "review1",
+  "translation_attempts": 1
+}

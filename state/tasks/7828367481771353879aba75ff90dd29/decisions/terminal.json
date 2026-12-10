@@ -1,0 +1,21 @@
+{
+  "findings": [
+    {
+      "location": "Paragraph beginning “Em 1679”",
+      "severity": "minor",
+      "source_quote": "“a stable, wealthy grain miller”",
+      "suggested_fix": "Replace “dono de uma propriedade estável” with “moleiro de grãos bem estabelecido e próspero” to describe the miller, not a property.",
+      "translation_quote": "“um próspero moleiro de grãos, dono de uma propriedade estável”"
+    },
+    {
+      "location": "Paragraph beginning “Os membros do Claustro vestiam”",
+      "severity": "minor",
+      "source_quote": "“from 9:00 PM to midnight”",
+      "suggested_fix": "Render the time as “das 21:00 à meia-noite” or “das 9:00 da noite à meia-noite” so the printed PM period is preserved.",
+      "translation_quote": "“das 9:00 à meia-noite”"
+    }
+  ],
+  "outcome": "complete",
+  "reason": null,
+  "stage": "terminal"
+}

@@ -1,0 +1,38 @@
+{
+  "provenance": {
+    "model": "gpt-6-luna",
+    "request_id": "bc2c7a27-d354-4a90-992c-02d0e4856a59",
+    "response_id": "chatcmpl-EtSASwAr27sq0YyLjFRDB6CGF2Sye",
+    "usage": {
+      "completion_tokens": 583,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 495,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 5179,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 4076,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 5762
+    }
+  },
+  "received_at": "2026-12-10T07:23:50+00:00",
+  "result": {
+    "findings": [
+      {
+        "location": "HTML, párrafo que comienza «En tercer lugar»",
+        "severity": "minor",
+        "source_quote": "“all prayer for all saints”",
+        "suggested_fix": "«toda oración por todos los santos»",
+        "translation_quote": "«la oración por todos los santos»"
+      }
+    ],
+    "findings_complete": true,
+    "passed": true,
+    "score": 99
+  }
+}

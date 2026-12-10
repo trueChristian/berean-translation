@@ -1,0 +1,38 @@
+{
+  "provenance": {
+    "model": "gpt-6-luna",
+    "request_id": "41097e4c-f80e-4416-b5f0-6a81d86226bb",
+    "response_id": "chatcmpl-EtSALd2XxtB9aFELEFeRXyAnV4qpe",
+    "usage": {
+      "completion_tokens": 818,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 722,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 6608,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 5505,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 7426
+    }
+  },
+  "received_at": "2026-12-10T07:23:34+00:00",
+  "result": {
+    "findings": [
+      {
+        "location": "Final paragraph",
+        "severity": "major",
+        "source_quote": "God has promised to perfect the things which concern you",
+        "suggested_fix": "God heeft beloofd te volmaken wat jou aangaat",
+        "translation_quote": "God heeft beloofd de dingen die jou aangaan tot stand te brengen"
+      }
+    ],
+    "findings_complete": true,
+    "passed": false,
+    "score": 93
+  }
+}

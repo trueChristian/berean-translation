@@ -1,0 +1,38 @@
+{
+  "provenance": {
+    "model": "gpt-6-luna",
+    "request_id": "2ba86f19-d380-433f-9e89-0729ceefbb73",
+    "response_id": "chatcmpl-EtS9XtgKN1VSzU0E5s0vCt3xGgMhp",
+    "usage": {
+      "completion_tokens": 567,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 428,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 1756,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 653,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 2323
+    }
+  },
+  "received_at": "2026-12-10T07:24:05+00:00",
+  "result": {
+    "findings": [
+      {
+        "location": "HTML blockquote, paragraphs 1 and 2",
+        "severity": "major",
+        "source_quote": "“The Bible is very easy to understand.” / “to defend itself against the Bible”",
+        "suggested_fix": "Replace ״התנ״ך״ with ״כתבי הקודש״ in both places, so the wording refers to the Bible generally rather than specifically to the Hebrew Bible.",
+        "translation_quote": "״קל מאוד להבין את התנ״ך״ / ״להגן על עצמה מפני התנ״ך״"
+      }
+    ],
+    "findings_complete": true,
+    "passed": false,
+    "score": 92
+  }
+}

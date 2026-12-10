@@ -1,0 +1,21 @@
+{
+  "findings": [
+    {
+      "location": "HTML, paragraph 2",
+      "severity": "minor",
+      "source_quote": "During the Dark Ages (c. 5th–15th centuries)",
+      "suggested_fix": "Κατά τους Σκοτεινούς Αιώνες (περ. 5ος–15ος αιώνας)",
+      "translation_quote": "Κατά τον Μεσαίωνα (περ. 5ος–15ος αιώνας)"
+    },
+    {
+      "location": "HTML, alt text for the third image",
+      "severity": "minor",
+      "source_quote": "A stone church with a square tower stands beside old gravestones.",
+      "suggested_fix": "Μια πέτρινη εκκλησία με τετράγωνο πύργο βρίσκεται δίπλα σε παλιές επιτύμβιες πλάκες.",
+      "translation_quote": "Μια πέτρινη εκκλησία με τετράγωνο πύργο βρίσκεται δίπλα σε παλιούς τάφους."
+    }
+  ],
+  "outcome": "quality_pass",
+  "reason": null,
+  "stage": "review1"
+}

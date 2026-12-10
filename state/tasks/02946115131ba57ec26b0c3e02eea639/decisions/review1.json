@@ -1,0 +1,21 @@
+{
+  "findings": [
+    {
+      "location": "Hymn list, third title",
+      "severity": "minor",
+      "source_quote": "Great God, Indulge My Humble Claim (23)",
+      "suggested_fix": "Store Gud, oppfyll min ydmyke bønn (23)",
+      "translation_quote": "Store Gud, hør mitt ydmyke bønnens krav (23)"
+    },
+    {
+      "location": "Section «Å synge i kirken», paragraph beginning «Jeg prøver også å oppmuntre ham»",
+      "severity": "minor",
+      "source_quote": "“lines that are sung louder or softer” ... “sing loudly or softly”",
+      "suggested_fix": "Use «sterkere eller svakere» for lines sung louder or softer, and «synge sterkt eller svakt» for singing loudly or softly.",
+      "translation_quote": "«linjer som synges høyere eller lavere enn andre» ... «synge høyt eller lavt»"
+    }
+  ],
+  "outcome": "quality_pass",
+  "reason": null,
+  "stage": "review1"
+}

@@ -1,0 +1,59 @@
+{
+  "provenance": {
+    "model": "gpt-6-luna",
+    "request_id": "fc35047c-9ca0-4d4f-9560-8d647f104c3e",
+    "response_id": "chatcmpl-EtS9M4U0BsRh53USXdko1RrrdzASC",
+    "usage": {
+      "completion_tokens": 946,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 588,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 5228,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 4125,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 6174
+    }
+  },
+  "received_at": "2026-12-10T07:24:06+00:00",
+  "result": {
+    "findings": [
+      {
+        "location": "Абзац 4",
+        "severity": "major",
+        "source_quote": "“For this new birth in Christ thus firmly believed, and continually desired”",
+        "suggested_fix": "“Ибо это новое рождение во Христе, в которое твердо верят и которого непрестанно желают”",
+        "translation_quote": "“Ибо эта твердо исповедуемая и непрестанно желанная новая жизнь во Христе”"
+      },
+      {
+        "location": "Абзац 7",
+        "severity": "major",
+        "source_quote": "“the lame and blind, the lunatic and leper”",
+        "suggested_fix": "“хромые и слепые, душевнобольные и прокаженные”",
+        "translation_quote": "“хромые и слепые, бесноватые и прокаженные”"
+      },
+      {
+        "location": "Абзац 7",
+        "severity": "major",
+        "source_quote": "“Lord, if you wilt, you canst make me whole.”",
+        "suggested_fix": "“Господи, если хочешь, Ты можешь исцелить меня”",
+        "translation_quote": "“Господи, если хочешь, Ты можешь очистить меня”"
+      },
+      {
+        "location": "Абзац 10",
+        "severity": "major",
+        "source_quote": "“His renunciation of the spirit, wisdom, and honors of this world”",
+        "suggested_fix": "“Его отречение от духа этого мира, его мудрости и почестей”",
+        "translation_quote": "“Его отвержение духа, мудрости и почестей этого мира”"
+      }
+    ],
+    "findings_complete": true,
+    "passed": false,
+    "score": 89
+  }
+}

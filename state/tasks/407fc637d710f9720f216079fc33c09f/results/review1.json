@@ -1,0 +1,52 @@
+{
+  "provenance": {
+    "model": "gpt-6-luna",
+    "request_id": "1acdbe3f-a1f1-4fbe-8962-319e3186cf85",
+    "response_id": "chatcmpl-EtSA6vcS7sh3F6B30jyYNSMU7YWEj",
+    "usage": {
+      "completion_tokens": 993,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 666,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 5691,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 4588,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 6684
+    }
+  },
+  "received_at": "2026-12-10T07:23:36+00:00",
+  "result": {
+    "findings": [
+      {
+        "location": "Article paragraph beginning “Secondly, the Lord asks…”",
+        "severity": "major",
+        "source_quote": "“ONLY positive, definite, and persisted-in unbelief and disobedience”",
+        "suggested_fix": "Replace “صرف مثبت، قطعی اور مسلسل بے ایمانی اور نافرمانی” with “صرف صریح، قطعی اور مسلسل بے اعتقادی اور نافرمانی” so “unbelief” is not rendered as dishonesty.",
+        "translation_quote": "“صرف مثبت، قطعی اور مسلسل بے ایمانی اور نافرمانی”"
+      },
+      {
+        "location": "Article paragraph beginning “Secondly, the Lord asks…”; quoted speech",
+        "severity": "major",
+        "source_quote": "“Look here, My child, I love you”",
+        "suggested_fix": "Replace “دیکھو میرے بچو” with “دیکھو، میرے بچے” to preserve the singular form of address.",
+        "translation_quote": "“دیکھو میرے بچو، میں تم سے محبت کرتا ہوں”"
+      },
+      {
+        "location": "First article paragraph, sentence beginning “There is also a mistaken kindness…”",
+        "severity": "minor",
+        "source_quote": "“There is also a mistaken kindness in this omission”",
+        "suggested_fix": "Replace “اس omission میں” with “اس حذف میں” or “اس کوتاہی میں” to translate the English word and keep the sentence idiomatic.",
+        "translation_quote": "“اس omission میں ایک غلط فہمی پر مبنی مہربانی بھی ہے”"
+      }
+    ],
+    "findings_complete": true,
+    "passed": false,
+    "score": 91
+  }
+}

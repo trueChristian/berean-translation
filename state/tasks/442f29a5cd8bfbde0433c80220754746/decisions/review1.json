@@ -1,0 +1,21 @@
+{
+  "findings": [
+    {
+      "location": "title",
+      "severity": "minor",
+      "source_quote": "Vaccinated. . . To Be or Not To Be?",
+      "suggested_fix": "التطعيم... أكون أم لا أكون؟",
+      "translation_quote": "التطعيم... أأفعله أم لا؟"
+    },
+    {
+      "location": "Editor’s Note, third paragraph",
+      "severity": "minor",
+      "source_quote": "as a board, we second the comments",
+      "suggested_fix": "نحن، بوصفنا مجلسًا، نؤيد التعليقات",
+      "translation_quote": "فإننا، بوصفنا هيئة تحرير، نؤيد التعليقات"
+    }
+  ],
+  "outcome": "quality_pass",
+  "reason": null,
+  "stage": "review1"
+}

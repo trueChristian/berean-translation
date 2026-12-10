@@ -1,0 +1,38 @@
+{
+  "provenance": {
+    "model": "gpt-6-luna",
+    "request_id": "d97ea368-0d5f-4a1a-b27a-92f8a18e78d1",
+    "response_id": "chatcmpl-EtS9Ix9bbPoKxiYrACbGVfoodqXio",
+    "usage": {
+      "completion_tokens": 1022,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 813,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 12641,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 11538,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 13663
+    }
+  },
+  "received_at": "2026-12-10T07:23:23+00:00",
+  "result": {
+    "findings": [
+      {
+        "location": "Title and article, especially opening paragraph and the sentence “if you want the blessing…”",
+        "severity": "major",
+        "source_quote": "“A Christ-centered Courtship”; “a series of messages on godly courtship”; “the blessing of a Christ-centered courtship”",
+        "suggested_fix": "Use a Greek expression that conveys an intentional relationship process directed toward finding a life partner, rather than flirtation—for example, «γνωριμία με σκοπό τον γάμο» where the context supports it. Apply consistently to the title and relevant occurrences in the article.",
+        "translation_quote": "«Μια ερωτοτροπία με επίκεντρο τον Χριστό»; «θεάρεστη ερωτοτροπία»; «μιας ερωτοτροπίας με επίκεντρο τον Χριστό»"
+      }
+    ],
+    "findings_complete": true,
+    "passed": false,
+    "score": 94
+  }
+}

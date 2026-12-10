@@ -1,0 +1,21 @@
+{
+  "findings": [
+    {
+      "location": "Paragraph beginning «Στο Ιωάννης 15»",
+      "severity": "minor",
+      "source_quote": "In John 15, Jesus says",
+      "suggested_fix": "Change «Στο Ιωάννης 15» to «Στο Ιωάννη 15» for correct Greek case.",
+      "translation_quote": "Στο Ιωάννης 15, ο Ιησούς λέει"
+    },
+    {
+      "location": "Section 7, paragraph beginning «Όλες περνάμε περιόδους»",
+      "severity": "minor",
+      "source_quote": "it’s all we can do to keep life floating",
+      "suggested_fix": "Use «και με το ζόρι καταφέρνουμε να κρατήσουμε τη ζωή μας σε μια στοιχειώδη πορεία» or another idiomatic rendering of barely keeping life afloat.",
+      "translation_quote": "και το μόνο που μπορούμε να κάνουμε είναι να κρατάμε τη ζωή σε ισορροπία"
+    }
+  ],
+  "outcome": "complete",
+  "reason": null,
+  "stage": "terminal"
+}

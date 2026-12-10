@@ -1,0 +1,38 @@
+{
+  "provenance": {
+    "model": "gpt-6-luna",
+    "request_id": "b6695619-01c5-405a-b449-becfd1361dfd",
+    "response_id": "chatcmpl-EtSAHSjrOD3w1smw8kNKIVgQuYCaw",
+    "usage": {
+      "completion_tokens": 571,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 475,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 1956,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 853,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 2527
+    }
+  },
+  "received_at": "2026-12-10T07:23:49+00:00",
+  "result": {
+    "findings": [
+      {
+        "location": "Article body, quoted paragraph",
+        "severity": "minor",
+        "source_quote": "“an all-knowing, unfailing Father”",
+        "suggested_fix": "“Baba ajuaye yote, asiyeangusha kamwe”",
+        "translation_quote": "“Baba ajuaye yote, asiyeshindwa kamwe”"
+      }
+    ],
+    "findings_complete": true,
+    "passed": true,
+    "score": 99
+  }
+}

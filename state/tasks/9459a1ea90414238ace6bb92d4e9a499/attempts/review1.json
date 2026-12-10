@@ -1,0 +1,32 @@
+{
+  "received_at": "2026-12-10T07:24:09+00:00",
+  "response": {
+    "content": "{\"findings\":[{\"location\":\"Paragraph beginning «Люби отца или мужа…»; Scripture reference\",\"severity\":\"major\",\"source_quote\":\"Ps. 138:8\",\"suggested_fix\":\"Заменить «Пс. 137:8» на «Пс. 138:8», сохранив номер главы источника.\",\"translation_quote\":\"Пс. 137:8\"}],\"findings_complete\":true,\"passed\":false,\"score\":93}",
+    "content_bytes": 374,
+    "content_evidence_truncated": false,
+    "content_sha256": "a7fe95c5038578913b4b26c8465385b6fb86c71b33fd649fe515f8a321cf3f1e",
+    "finish_reason": "stop",
+    "model": "gpt-6-luna",
+    "outcome": "structured_response",
+    "provider_failure": null,
+    "usage": {
+      "completion_tokens": 810,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 694,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 4612,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 3509,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 5422
+    }
+  },
+  "review_attempts": 1,
+  "stage": "review1",
+  "translation_attempts": 1
+}

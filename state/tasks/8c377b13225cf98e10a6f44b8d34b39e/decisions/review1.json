@@ -1,0 +1,21 @@
+{
+  "findings": [
+    {
+      "location": "Poem, stanza 1, line 3",
+      "severity": "minor",
+      "source_quote": "So many “whys” and “wherefores”",
+      "suggested_fix": "So viele „Warums“ und „Weshalbs“",
+      "translation_quote": "So viele „Warum“ und „Weshalb“"
+    },
+    {
+      "location": "Poem, stanza 3, final two lines",
+      "severity": "minor",
+      "source_quote": "When God doth bear beside you<br>That crushing load of lead!",
+      "suggested_fix": "Wenn Gott an deiner Seite jene<br>erdrückende Bleilast trägt!",
+      "translation_quote": "Wenn Gott an deiner Seite jene<br>Erdrückende Bleilast trägt!"
+    }
+  ],
+  "outcome": "quality_pass",
+  "reason": null,
+  "stage": "review1"
+}

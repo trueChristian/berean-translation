@@ -1,0 +1,32 @@
+{
+  "received_at": "2026-12-10T07:23:54+00:00",
+  "response": {
+    "content": "{\"findings\":[{\"location\":\"Poem, first and third stanzas\",\"severity\":\"major\",\"source_quote\":\"“So many ‘whys’ and ‘wherefores’ / Are in that burden stowed” and “Oh change the ‘whys’ and ‘wherefores’”\",\"suggested_fix\":\"Replace “porquês” e “como assim” in both locations with “porquês” e “razões” (or another wording that conveys causes and reasons, not “how so”).\",\"translation_quote\":\"“Tantos ‘porquês’ e ‘como assim’ / Estão nesse peso guardados” and “Oh, mude os ‘porquês’ e ‘como assim’”\"}],\"findings_complete\":true,\"passed\":false,\"score\":91}",
+    "content_bytes": 617,
+    "content_evidence_truncated": false,
+    "content_sha256": "aada113f5ab3d3ad93482333b2192a6ae1903be434eedb17291eb380299d7b19",
+    "finish_reason": "stop",
+    "model": "gpt-6-luna",
+    "outcome": "structured_response",
+    "provider_failure": null,
+    "usage": {
+      "completion_tokens": 615,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 437,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 1910,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 807,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 2525
+    }
+  },
+  "review_attempts": 1,
+  "stage": "review1",
+  "translation_attempts": 1
+}

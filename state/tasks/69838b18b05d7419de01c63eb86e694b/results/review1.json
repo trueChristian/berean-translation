@@ -1,0 +1,38 @@
+{
+  "provenance": {
+    "model": "gpt-6-luna",
+    "request_id": "0e3a8cfe-ab07-4a3e-aa4c-2e9c80e6229c",
+    "response_id": "chatcmpl-EtS9uuMmZIsT3H25RxVrrKu0dztiw",
+    "usage": {
+      "completion_tokens": 573,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 392,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 10103,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 9000,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 10676
+    }
+  },
+  "received_at": "2026-12-10T07:23:52+00:00",
+  "result": {
+    "findings": [
+      {
+        "location": "Paragraph beginning «Οι υπερφυσικές πρακτικές φροντίδας της υγείας…»",
+        "severity": "major",
+        "source_quote": "The sin of witchcraft was one of the reasons God drove out the Canaanites before Israel.",
+        "suggested_fix": "Η αμαρτία της μαγείας ήταν ένας από τους λόγους για τους οποίους ο Θεός έδιωξε τους Χαναναίους μπροστά από τον Ισραήλ.",
+        "translation_quote": "Η αμαρτία της μαγείας ήταν ένας από τους λόγους για τους οποίους ο Θεός έδιωξε τους Χαναναίους από τη γη πριν από τον Ισραήλ."
+      }
+    ],
+    "findings_complete": true,
+    "passed": false,
+    "score": 93
+  }
+}

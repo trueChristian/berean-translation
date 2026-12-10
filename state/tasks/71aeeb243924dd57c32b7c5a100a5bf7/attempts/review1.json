@@ -1,0 +1,32 @@
+{
+  "received_at": "2026-12-10T07:23:55+00:00",
+  "response": {
+    "content": "{\"findings\":[{\"location\":\"HTML, stanza 4\",\"severity\":\"major\",\"source_quote\":\"Brave men they are, both young and old;\",\"suggested_fix\":\"De är modiga män, både unga och gamla;\",\"translation_quote\":\"Modiga män är de, både unga och gamla;\"},{\"location\":\"HTML, stanza 5\",\"severity\":\"minor\",\"source_quote\":\"their calling and commitment sure,\",\"suggested_fix\":\"deras kallelse och engagemang är säkra,\",\"translation_quote\":\"deras kallelse och hängivenhet är säkra,\"},{\"location\":\"HTML, stanza 8\",\"severity\":\"major\",\"source_quote\":\"No robes too starched, no minds too great, / To stoop and lift a fallen mate,\",\"suggested_fix\":\"Inga stärkta kåpor eller överlägsna sinnen är för fina för att böja sig ner och lyfta en fallen kamrat,\",\"translation_quote\":\"inga alltför stärkta kåpor, inga alltför stora sinnen, / för att böja sig ner och lyfta en fallen kamrat,\"},{\"location\":\"HTML, stanza 10\",\"severity\":\"major\",\"source_quote\":\"Unswerving from the Pilot’s plan,\",\"suggested_fix\":\"De viker inte av från lotsens plan,\",\"translation_quote\":\"orubbliga i sin följsamhet till lotsens plan,\"},{\"location\":\"HTML, stanza 11\",\"severity\":\"major\",\"source_quote\":\"For Him. In this, in this alone / These varying men are all made one ...\",\"suggested_fix\":\"För honom. Endast genom detta, genom detta, blir dessa olikartade män ett ...\",\"translation_quote\":\"sin sista droppe blod. Det är bara i detta, / i detta, som dessa olikartade män blir ett ...\"},{\"location\":\"HTML, stanza 15\",\"severity\":\"major\",\"source_quote\":\"No greater joy a Crew mate knows / Then when from billowy depths of sin / A drowning man is brought safe in,\",\"suggested_fix\":\"Ingen större glädje känner en besättningskamrat / än när en drunknande människa förs i säkerhet / från syndens vågiga djup,\",\"translation_quote\":\"ingen större glädje känner en besättningskamrat / än när en drunknande människa förs i säkerhet / från syndens vågiga djup,\"}],\"findings_complete\":true,\"passed\":false,\"score\":89}",
+    "content_bytes": 1998,
+    "content_evidence_truncated": false,
+    "content_sha256": "1ca05205c595d99e00d84a40607ed650b440e0f29515dd86483dc35b48b1248f",
+    "finish_reason": "stop",
+    "model": "gpt-6-luna",
+    "outcome": "structured_response",
+    "provider_failure": null,
+    "usage": {
+      "completion_tokens": 519,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 0,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 3278,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 2175,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 3797
+    }
+  },
+  "review_attempts": 1,
+  "stage": "review1",
+  "translation_attempts": 1
+}

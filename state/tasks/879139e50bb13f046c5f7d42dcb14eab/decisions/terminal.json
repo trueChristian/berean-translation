@@ -1,0 +1,14 @@
+{
+  "findings": [
+    {
+      "location": "HTML, first paragraph",
+      "severity": "minor",
+      "source_quote": "my 12-year-old son received a credit card application in the mail",
+      "suggested_fix": "Replace “ett kreditkortserbjudande med posten” with “en kreditkortsansökan med posten” to preserve that he received an application, not an offer.",
+      "translation_quote": "fick min 12-årige son ett kreditkortserbjudande med posten"
+    }
+  ],
+  "outcome": "complete",
+  "reason": null,
+  "stage": "terminal"
+}

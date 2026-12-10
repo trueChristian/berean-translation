@@ -1,0 +1,28 @@
+{
+  "findings": [
+    {
+      "location": "Article paragraph beginning “Secondly, the Lord asks…”",
+      "severity": "major",
+      "source_quote": "“ONLY positive, definite, and persisted-in unbelief and disobedience”",
+      "suggested_fix": "Replace “صرف مثبت، قطعی اور مسلسل بے ایمانی اور نافرمانی” with “صرف صریح، قطعی اور مسلسل بے اعتقادی اور نافرمانی” so “unbelief” is not rendered as dishonesty.",
+      "translation_quote": "“صرف مثبت، قطعی اور مسلسل بے ایمانی اور نافرمانی”"
+    },
+    {
+      "location": "Article paragraph beginning “Secondly, the Lord asks…”; quoted speech",
+      "severity": "major",
+      "source_quote": "“Look here, My child, I love you”",
+      "suggested_fix": "Replace “دیکھو میرے بچو” with “دیکھو، میرے بچے” to preserve the singular form of address.",
+      "translation_quote": "“دیکھو میرے بچو، میں تم سے محبت کرتا ہوں”"
+    },
+    {
+      "location": "First article paragraph, sentence beginning “There is also a mistaken kindness…”",
+      "severity": "minor",
+      "source_quote": "“There is also a mistaken kindness in this omission”",
+      "suggested_fix": "Replace “اس omission میں” with “اس حذف میں” or “اس کوتاہی میں” to translate the English word and keep the sentence idiomatic.",
+      "translation_quote": "“اس omission میں ایک غلط فہمی پر مبنی مہربانی بھی ہے”"
+    }
+  ],
+  "outcome": "quality_rejection",
+  "reason": null,
+  "stage": "review1"
+}

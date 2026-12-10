@@ -5,7 +5,6 @@
   "autonomous_recovery": false,
   "base_html_sha256": null,
   "base_metadata_sha256": null,
-  "batch": "6ce64624b7c3496597aa03a0894aa4df",
   "campaign": "auto-725977ced2a7c5eebc4bb0c3fc8f43fbb49aa118d9149281493c80181b690ca7",
   "created_at": "2026-12-04T11:24:17+00:00",
   "events": [
@@ -28,10 +27,45 @@
         },
         "total_tokens": 5854
       }
+    },
+    {
+      "model": "gpt-6-luna",
+      "stage": "review1",
+      "usage": {
+        "completion_tokens": 961,
+        "completion_tokens_details": {
+          "accepted_prediction_tokens": 0,
+          "audio_tokens": 0,
+          "reasoning_tokens": 760,
+          "rejected_prediction_tokens": 0
+        },
+        "prompt_tokens": 6208,
+        "prompt_tokens_details": {
+          "audio_tokens": 0,
+          "cache_write_tokens": 5105,
+          "cached_tokens": 1100
+        },
+        "total_tokens": 7169
+      }
     }
   ],
   "failure_kind": "structured_response",
-  "findings": [],
+  "findings": [
+    {
+      "location": "Paragraph 7",
+      "severity": "major",
+      "source_quote": "“the lame and blind, the lunatic and leper”",
+      "suggested_fix": "«ο χωλός και ο τυφλός, ο πάσχων από μανία και ο λεπρός»",
+      "translation_quote": "«ο χωλός και ο τυφλός, ο δαιμονισμένος και ο λεπρός»"
+    },
+    {
+      "location": "Paragraph 8",
+      "severity": "major",
+      "source_quote": "“by His power and merits with God”",
+      "suggested_fix": "«με τη δύναμη και την αξιομισθία Του ενώπιον του Θεού»",
+      "translation_quote": "«με τη δύναμη και τα αξιώματά Του ενώπιον του Θεού»"
+    }
+  ],
   "id": "5b7fa67abe33987e7f3c0a1614739ebb",
   "issue_id": "e4a7fc78-9aac-5bb1-9566-12c2a6c03eff",
   "language": "ell",
@@ -120,11 +154,13 @@
     }
   },
   "protected": false,
+  "quality_score": 91,
   "rejection_reason": "Audit the full candidate against the authoritative English and substantiate each finding",
   "review_attempts": 1,
   "review_model": "gpt-6-luna",
+  "review_model_actual": "gpt-6-luna",
   "source_snapshot": "state/sources/bfbeae5fd39af481761767e48b0a50f9db0a492dff486aeaa0383d376f449970.json",
-  "stage": "review1",
+  "stage": "correct",
   "stage_budget": {
     "initial_stage": "translate",
     "max_candidate_bytes": 120000,
@@ -138,7 +174,7 @@
     "total_reserved_usd": 0.088061,
     "version": 1
   },
-  "status": "in_batch",
+  "status": "queued",
   "translation_attempts": 1,
   "translation_key": "850926ba17e8070275b1a775fc07905107f9a396f0c46d539a047ce2950a25d5",
   "translation_model_actual": "gpt-6-luna"

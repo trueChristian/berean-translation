@@ -1,0 +1,38 @@
+{
+  "provenance": {
+    "model": "gpt-6-luna",
+    "request_id": "47199fa0-89f2-43ed-a52a-38efa36fce28",
+    "response_id": "chatcmpl-EtS9vLl2OAhtJdM34D8Ynd3jj6C00",
+    "usage": {
+      "completion_tokens": 139,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 0,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 7531,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 6428,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 7670
+    }
+  },
+  "received_at": "2026-12-10T07:23:32+00:00",
+  "result": {
+    "findings": [
+      {
+        "location": "HTML, párrafo bajo «Reducción de los problemas gastrointestinales»",
+        "severity": "major",
+        "source_quote": "“Too many of the wrong bacteria lead to indigestion, as well as obesity and higher levels of inflammation.”",
+        "suggested_fix": "«Un exceso de bacterias perjudiciales puede causar indigestión, además de obesidad y niveles más altos de inflamación».",
+        "translation_quote": "«El exceso de bacterias perjudiciales causa indigestión, además de obesidad y niveles más altos de inflamación»."
+      }
+    ],
+    "findings_complete": true,
+    "passed": false,
+    "score": 94
+  }
+}

@@ -1,0 +1,14 @@
+{
+  "findings": [
+    {
+      "location": "Titel und durchgehend im Artikel; insbesondere die Überschriften „Unverarbeitete Lebensmittel“, „Unverarbeitete Lebensmittel helfen beim Gewichthalten“ sowie die Absätze zur Definition, zu Ballaststoffen und zu den gesundheitlichen Wirkungen",
+      "severity": "major",
+      "source_quote": "“Whole Foods”; “Whole foods include meat, vegetables, fruits, and grains. The idea is simply that they have minimal amounts of processing. If they are preserved through canning or freezing, it is without additives.”",
+      "suggested_fix": "Verwende durchgehend eine Bezeichnung wie „möglichst naturbelassene Lebensmittel“ statt „unverarbeitete Lebensmittel“ und passe Titel sowie Überschriften entsprechend an. Der Ausgangstext schließt minimal verarbeitete sowie durch Einmachen oder Einfrieren haltbar gemachte Lebensmittel ausdrücklich ein; „unverarbeitet“ bildet diese Kategorie nicht zuverlässig ab.",
+      "translation_quote": "„Gesundheitliche Vorteile unverarbeiteter Lebensmittel“; „Zu unverarbeiteten Lebensmitteln gehören Fleisch, Gemüse, Obst und Getreide. Gemeint ist einfach, dass sie nur minimal verarbeitet sind.“"
+    }
+  ],
+  "outcome": "quality_rejection",
+  "reason": null,
+  "stage": "review1"
+}

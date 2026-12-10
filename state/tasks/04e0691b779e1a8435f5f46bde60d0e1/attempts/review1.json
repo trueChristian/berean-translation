@@ -1,0 +1,32 @@
+{
+  "received_at": "2026-12-10T07:23:12+00:00",
+  "response": {
+    "content": "{\"findings\":[{\"location\":\"Citation biblique, Exode 12:13\",\"severity\":\"minor\",\"source_quote\":\"“upon the houses where ye are”\",\"suggested_fix\":\"Remplacer « où vous serez » par « où vous êtes » pour conserver le présent de la citation.\",\"translation_quote\":\"« sur les maisons où vous serez »\"}],\"findings_complete\":true,\"passed\":true,\"score\":98}",
+    "content_bytes": 357,
+    "content_evidence_truncated": false,
+    "content_sha256": "4679495c4e15b5a85260816d5ca3af166f61bf4704fa4fdbefb580cf3d4354fc",
+    "finish_reason": "stop",
+    "model": "gpt-6-luna",
+    "outcome": "structured_response",
+    "provider_failure": null,
+    "usage": {
+      "completion_tokens": 557,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 458,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 2141,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 1038,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 2698
+    }
+  },
+  "review_attempts": 1,
+  "stage": "review1",
+  "translation_attempts": 1
+}

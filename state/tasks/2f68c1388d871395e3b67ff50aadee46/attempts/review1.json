@@ -1,0 +1,32 @@
+{
+  "received_at": "2026-12-10T07:23:30+00:00",
+  "response": {
+    "content": "{\"findings\":[{\"location\":\"Paragraph beginning «Στο Ιωάννης 15»\",\"severity\":\"minor\",\"source_quote\":\"In John 15, Jesus says\",\"suggested_fix\":\"Change «Στο Ιωάννης 15» to «Στο Ιωάννη 15» for correct Greek case.\",\"translation_quote\":\"Στο Ιωάννης 15, ο Ιησούς λέει\"},{\"location\":\"Section 7, paragraph beginning «Όλες περνάμε περιόδους»\",\"severity\":\"minor\",\"source_quote\":\"it’s all we can do to keep life floating\",\"suggested_fix\":\"Use «και με το ζόρι καταφέρνουμε να κρατήσουμε τη ζωή μας σε μια στοιχειώδη πορεία» or another idiomatic rendering of barely keeping life afloat.\",\"translation_quote\":\"και το μόνο που μπορούμε να κάνουμε είναι να κρατάμε τη ζωή σε ισορροπία\"}],\"findings_complete\":true,\"passed\":true,\"score\":97}",
+    "content_bytes": 924,
+    "content_evidence_truncated": false,
+    "content_sha256": "0f040ca2f24ea6bef0111368078dfd602fb8e6c8e15fae0bd0ef070d28b04668",
+    "finish_reason": "stop",
+    "model": "gpt-6-luna",
+    "outcome": "structured_response",
+    "provider_failure": null,
+    "usage": {
+      "completion_tokens": 733,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 512,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 8389,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 7286,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 9122
+    }
+  },
+  "review_attempts": 1,
+  "stage": "review1",
+  "translation_attempts": 1
+}

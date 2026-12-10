@@ -1,0 +1,32 @@
+{
+  "received_at": "2026-12-10T07:23:54+00:00",
+  "response": {
+    "content": "{\"findings\":[{\"location\":\"HTML, tercer párrafo\",\"severity\":\"minor\",\"source_quote\":\"their “New Order Amish” and conservative “Beachy Amish” churches\",\"suggested_fix\":\"sus iglesias «amish del Nuevo Orden» y sus iglesias «amish Beachy» conservadoras\",\"translation_quote\":\"sus iglesias «amish del Nuevo Orden» y «amish Beachy» conservadoras\"}],\"findings_complete\":true,\"passed\":true,\"score\":98}",
+    "content_bytes": 407,
+    "content_evidence_truncated": false,
+    "content_sha256": "9c7a6ca89b1d77c829c80d114e4f5ea813007827d6aa58cded702eb148f0b8f7",
+    "finish_reason": "stop",
+    "model": "gpt-6-luna",
+    "outcome": "structured_response",
+    "provider_failure": null,
+    "usage": {
+      "completion_tokens": 597,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 487,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 3737,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 2634,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 4334
+    }
+  },
+  "review_attempts": 1,
+  "stage": "review1",
+  "translation_attempts": 1
+}

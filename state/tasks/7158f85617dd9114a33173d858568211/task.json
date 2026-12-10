@@ -5,7 +5,6 @@
   "autonomous_recovery": false,
   "base_html_sha256": null,
   "base_metadata_sha256": null,
-  "batch": "6ce64624b7c3496597aa03a0894aa4df",
   "campaign": "auto-725977ced2a7c5eebc4bb0c3fc8f43fbb49aa118d9149281493c80181b690ca7",
   "created_at": "2026-12-04T11:24:15+00:00",
   "events": [
@@ -28,10 +27,59 @@
         },
         "total_tokens": 2330
       }
+    },
+    {
+      "model": "gpt-6-luna",
+      "stage": "review1",
+      "usage": {
+        "completion_tokens": 323,
+        "completion_tokens_details": {
+          "accepted_prediction_tokens": 0,
+          "audio_tokens": 0,
+          "reasoning_tokens": 0,
+          "rejected_prediction_tokens": 0
+        },
+        "prompt_tokens": 2684,
+        "prompt_tokens_details": {
+          "audio_tokens": 0,
+          "cache_write_tokens": 1581,
+          "cached_tokens": 1100
+        },
+        "total_tokens": 3007
+      }
     }
   ],
   "failure_kind": "structured_response",
-  "findings": [],
+  "findings": [
+    {
+      "location": "الفقرة 4",
+      "severity": "major",
+      "source_quote": "feasting on the swill of those who are spiritually famished?",
+      "suggested_fix": "أَنهدر حياتنا بحماقة في التهام غثاء أولئك الذين هم جياع روحيًا؟",
+      "translation_quote": "أَنهدر حياتنا بحماقة في التهام ما يقدمه أولئك الجياع روحيًا من غثاء؟"
+    },
+    {
+      "location": "الترنيمة، المقطع الثاني، السطر الثالث",
+      "severity": "major",
+      "source_quote": "Cleanse and refine my tho’t and affection,",
+      "suggested_fix": "طهّر أفكاري وميولي ونقِّها،",
+      "translation_quote": "طهّر أفكاري وعواطفي ونقِّها،"
+    },
+    {
+      "location": "الترنيمة، المقطع الثالث، السطر الثالث",
+      "severity": "major",
+      "source_quote": "Crucify all the earthly within me,",
+      "suggested_fix": "اصلب كل ما هو أرضي في داخلي،",
+      "translation_quote": "صلب كل ما هو أرضي في داخلي،"
+    },
+    {
+      "location": "الترنيمة، المقطع الرابع، السطر الأخير",
+      "severity": "major",
+      "source_quote": "Showers of grace send down from above.",
+      "suggested_fix": "أرسل من العلاء زخّاتٍ من النعمة.",
+      "translation_quote": "وأنزل من العلاء وابلاً من النعمة."
+    }
+  ],
   "id": "7158f85617dd9114a33173d858568211",
   "issue_id": "e0397047-e2ff-4ec0-bacc-8c286b979f15",
   "language": "ara",
@@ -120,11 +168,13 @@
     }
   },
   "protected": false,
+  "quality_score": 88,
   "rejection_reason": "Audit the full candidate against the authoritative English and substantiate each finding",
   "review_attempts": 1,
   "review_model": "gpt-6-luna",
+  "review_model_actual": "gpt-6-luna",
   "source_snapshot": "state/sources/82f657842bd59c301da7d1ac3b3c9babbb794cab9187ad913aea4231dadd63cd.json",
-  "stage": "review1",
+  "stage": "correct",
   "stage_budget": {
     "initial_stage": "translate",
     "max_candidate_bytes": 120000,
@@ -138,7 +188,7 @@
     "total_reserved_usd": 0.086365,
     "version": 1
   },
-  "status": "in_batch",
+  "status": "queued",
   "translation_attempts": 1,
   "translation_key": "3f42f018636b7a50eb031574995fb9beec13c4d740d78eef3b02828c37ef55b2",
   "translation_model_actual": "gpt-6-luna"

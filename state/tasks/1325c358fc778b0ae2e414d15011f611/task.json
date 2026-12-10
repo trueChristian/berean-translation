@@ -5,7 +5,6 @@
   "autonomous_recovery": false,
   "base_html_sha256": null,
   "base_metadata_sha256": null,
-  "batch": "6ce64624b7c3496597aa03a0894aa4df",
   "campaign": "auto-725977ced2a7c5eebc4bb0c3fc8f43fbb49aa118d9149281493c80181b690ca7",
   "created_at": "2026-12-04T11:24:15+00:00",
   "events": [
@@ -28,10 +27,39 @@
         },
         "total_tokens": 2994
       }
+    },
+    {
+      "model": "gpt-6-luna",
+      "stage": "review1",
+      "usage": {
+        "completion_tokens": 996,
+        "completion_tokens_details": {
+          "accepted_prediction_tokens": 0,
+          "audio_tokens": 0,
+          "reasoning_tokens": 798,
+          "rejected_prediction_tokens": 0
+        },
+        "prompt_tokens": 3255,
+        "prompt_tokens_details": {
+          "audio_tokens": 0,
+          "cache_write_tokens": 2152,
+          "cached_tokens": 1100
+        },
+        "total_tokens": 4251
+      }
     }
   ],
   "failure_kind": "structured_response",
-  "findings": [],
+  "findings": [
+    {
+      "location": "Poème, strophe commençant par « Ils aiment tant que cet amour déborde »",
+      "severity": "minor",
+      "source_quote": "“Then when from billowy depths of sin / A drowning man is brought safe in,”",
+      "suggested_fix": "Remplacer les deux vers concernés par « Qu’il n’est plus grande joie pour un membre d’équipage / Que de ramener sain et sauf un homme qui se noyait / Des profondeurs houleuses du péché, » en adaptant la coupure des vers si nécessaire.",
+      "translation_quote": "« Aucune joie plus grande ne connaît un membre d’équipage / Que celle d’accueillir sain et sauf, / Des profondeurs houleuses du péché, un homme qui se noyait, »"
+    }
+  ],
+  "finished_at": "2026-12-10T07:23:19+00:00",
   "id": "1325c358fc778b0ae2e414d15011f611",
   "issue_id": "e0397047-e2ff-4ec0-bacc-8c286b979f15",
   "language": "fra",
@@ -120,9 +148,11 @@
     }
   },
   "protected": false,
+  "quality_score": 97,
   "rejection_reason": "Audit the full candidate against the authoritative English and substantiate each finding",
   "review_attempts": 1,
   "review_model": "gpt-6-luna",
+  "review_model_actual": "gpt-6-luna",
   "source_snapshot": "state/sources/65a7f377c707576b9aeec11ff01017669601f757b93911101c493e9f54c84604.json",
   "stage": "review1",
   "stage_budget": {
@@ -138,7 +168,7 @@
     "total_reserved_usd": 0.086604,
     "version": 1
   },
-  "status": "in_batch",
+  "status": "complete",
   "translation_attempts": 1,
   "translation_key": "ecf1a7f7196f1952bafcde77a4ee1c3ae090962f6d036565c63a6301af942aab",
   "translation_model_actual": "gpt-6-luna"

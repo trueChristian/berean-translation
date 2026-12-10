@@ -1,0 +1,14 @@
+{
+  "findings": [
+    {
+      "location": "HTML, first paragraph",
+      "severity": "minor",
+      "source_quote": "This the child did easily, till he had removed the whole pile.",
+      "suggested_fix": "«Dette klarte barnet lett, helt til det hadde fjernet hele stabelen.»",
+      "translation_quote": "Dette gjorde barnet lett, helt til det hadde fjernet hele stabelen."
+    }
+  ],
+  "outcome": "complete",
+  "reason": null,
+  "stage": "terminal"
+}

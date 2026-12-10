@@ -1,0 +1,32 @@
+{
+  "received_at": "2026-12-10T07:24:08+00:00",
+  "response": {
+    "content": "{\"findings\":[{\"location\":\"Paragraf tentang ibadah keluarga, bagian mengajarkan lagu baru\",\"severity\":\"minor\",\"source_quote\":\"“until we have all learned it”\",\"suggested_fix\":\"Ganti “sampai kami semua menghafalnya” menjadi “sampai kami semua mempelajarinya” agar tidak mempersempit makna “learned” menjadi hafalan.\",\"translation_quote\":\"“sampai kami semua menghafalnya”\"}],\"findings_complete\":true,\"passed\":true,\"score\":98}",
+    "content_bytes": 441,
+    "content_evidence_truncated": false,
+    "content_sha256": "7b2f1a2ef1cfb94978431449f307456c9cf04a12cb975ba95c539dc12fca913e",
+    "finish_reason": "stop",
+    "model": "gpt-6-luna",
+    "outcome": "structured_response",
+    "provider_failure": null,
+    "usage": {
+      "completion_tokens": 726,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 596,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 6578,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 5475,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 7304
+    }
+  },
+  "review_attempts": 1,
+  "stage": "review1",
+  "translation_attempts": 1
+}

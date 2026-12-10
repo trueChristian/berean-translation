@@ -1,0 +1,28 @@
+{
+  "findings": [
+    {
+      "location": "Paragraph 6",
+      "severity": "major",
+      "source_quote": "“the lame and blind, the lunatic and leper”",
+      "suggested_fix": "“de lama och blinda, de vansinniga och spetälska”",
+      "translation_quote": "“de lama och blinda, de besatta och spetälska”"
+    },
+    {
+      "location": "Paragraph 6",
+      "severity": "major",
+      "source_quote": "“Lord, if you wilt, you canst make me whole.”",
+      "suggested_fix": "“Herre, om du vill, kan du göra mig frisk.”",
+      "translation_quote": "“Herre, om du vill, kan du göra mig ren.”"
+    },
+    {
+      "location": "Paragraph 6",
+      "severity": "major",
+      "source_quote": "“where Christ is born, or his Spirit rises up in the soul, there all self is denied and obliged to leave.”",
+      "suggested_fix": "“där förnekas allt eget och måste lämna.”",
+      "translation_quote": "“där förnekas allt själviskt och måste ge sig av.”"
+    }
+  ],
+  "outcome": "quality_rejection",
+  "reason": null,
+  "stage": "review1"
+}

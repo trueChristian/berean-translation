@@ -1,0 +1,21 @@
+{
+  "findings": [
+    {
+      "location": "Prayer, sentence beginning “हे यीशु”",
+      "severity": "major",
+      "source_quote": "cause us to approach unto You",
+      "suggested_fix": "हमें अपने पास आने को प्रेरित कर",
+      "translation_quote": "हमें अपने पास आने का कारण दे"
+    },
+    {
+      "location": "Prayer, opening sentence",
+      "severity": "minor",
+      "source_quote": "by Your Spirit",
+      "suggested_fix": "तेरी आत्मा के द्वारा",
+      "translation_quote": "तेरे आत्मा के द्वारा"
+    }
+  ],
+  "outcome": "quality_rejection",
+  "reason": null,
+  "stage": "review1"
+}

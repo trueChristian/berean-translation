@@ -1,0 +1,32 @@
+{
+  "received_at": "2026-12-10T07:24:08+00:00",
+  "response": {
+    "content": "{\"findings\":[{\"location\":\"المقطع الشعري الثالث، السطر الرابع\",\"severity\":\"major\",\"source_quote\":\"For child, when they are lifted / ‘Tis half the battle won\",\"suggested_fix\":\"فيا بنيّ، حين تُرفع هذه التساؤلات عن كاهلك / يكون نصف المعركة قد حُسم\",\"translation_quote\":\"فيا بنيّ، حين تُرفع هذه الأسئلة / يكون نصف المعركة قد حُسم\"},{\"location\":\"المقطع الشعري الثالث، السطر السابع\",\"severity\":\"minor\",\"source_quote\":\"When God doth bear beside you\",\"suggested_fix\":\"حين يحمل الله ذلك الحمل معك\",\"translation_quote\":\"حين يحمل الله إلى جانبك\"}],\"findings_complete\":true,\"passed\":false,\"score\":92}",
+    "content_bytes": 791,
+    "content_evidence_truncated": false,
+    "content_sha256": "4e95b3113e1b989defc432f2b760d37dc82bc01758a18822232635ff08a872d7",
+    "finish_reason": "stop",
+    "model": "gpt-6-luna",
+    "outcome": "structured_response",
+    "provider_failure": null,
+    "usage": {
+      "completion_tokens": 859,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 681,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 1943,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 840,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 2802
+    }
+  },
+  "review_attempts": 1,
+  "stage": "review1",
+  "translation_attempts": 1
+}

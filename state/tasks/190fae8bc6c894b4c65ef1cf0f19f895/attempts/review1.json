@@ -1,0 +1,32 @@
+{
+  "received_at": "2026-12-10T07:23:21+00:00",
+  "response": {
+    "content": "{\"findings\":[{\"location\":\"HTML, poem stanza beginning “They know their Captain!”\",\"severity\":\"minor\",\"source_quote\":\"Oh, what a motley, joyous Crew!\",\"suggested_fix\":\"O, wat een bonte en vreugdevolle bemanning!\",\"translation_quote\":\"O, wat een bont en vreugdevol gezelschap!\"}],\"findings_complete\":true,\"passed\":true,\"score\":98}",
+    "content_bytes": 332,
+    "content_evidence_truncated": false,
+    "content_sha256": "9640c98a03c48d7255fa969cc58ac5ebe1681a5b4aa1b233263d0658f51e1ea6",
+    "finish_reason": "stop",
+    "model": "gpt-6-luna",
+    "outcome": "structured_response",
+    "provider_failure": null,
+    "usage": {
+      "completion_tokens": 853,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 746,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 3211,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 2108,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 4064
+    }
+  },
+  "review_attempts": 1,
+  "stage": "review1",
+  "translation_attempts": 1
+}

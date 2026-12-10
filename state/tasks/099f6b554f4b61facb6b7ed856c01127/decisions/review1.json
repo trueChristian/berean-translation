@@ -1,0 +1,21 @@
+{
+  "findings": [
+    {
+      "location": "HTML, blockquote",
+      "severity": "major",
+      "source_quote": "Although discouraged, these words came out",
+      "suggested_fix": "Anche se ero scoraggiato, queste parole sono venute fuori",
+      "translation_quote": "Anche se scoraggiate, queste parole sono venute fuori"
+    },
+    {
+      "location": "HTML, blockquote",
+      "severity": "major",
+      "source_quote": "an all-knowing, unfailing Father",
+      "suggested_fix": "un Padre onnisciente, che non viene mai meno",
+      "translation_quote": "un Padre onnisciente e infallibile"
+    }
+  ],
+  "outcome": "quality_rejection",
+  "reason": null,
+  "stage": "review1"
+}

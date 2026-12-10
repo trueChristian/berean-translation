@@ -1,0 +1,45 @@
+{
+  "provenance": {
+    "model": "gpt-6-luna",
+    "request_id": "0fc13c34-e718-4640-a860-5ca288cd3935",
+    "response_id": "chatcmpl-EtS9oQ7Kx4bOCKzL1KiX1T61LnaEm",
+    "usage": {
+      "completion_tokens": 776,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 608,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 8636,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 7533,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 9412
+    }
+  },
+  "received_at": "2026-12-10T07:23:11+00:00",
+  "result": {
+    "findings": [
+      {
+        "location": "Del 2, stycket som börjar ”En kväll”",
+        "severity": "minor",
+        "source_quote": "nothing seemed to stand out",
+        "suggested_fix": "Ändra till ”ingenting verkade sticka ut” eller ”inget verkade särskilt framträdande”.",
+        "translation_quote": "tycktes ingenting stå ut"
+      },
+      {
+        "location": "Del 1, stycket som börjar ”Tiden gick”",
+        "severity": "minor",
+        "source_quote": "home situations",
+        "suggested_fix": "Överväg ”hemförhållanden” i stället för ”hemsituationer”.",
+        "translation_quote": "hemsituationer"
+      }
+    ],
+    "findings_complete": true,
+    "passed": true,
+    "score": 98
+  }
+}

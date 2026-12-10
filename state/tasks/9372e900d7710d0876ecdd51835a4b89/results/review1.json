@@ -1,0 +1,38 @@
+{
+  "provenance": {
+    "model": "gpt-6-luna",
+    "request_id": "fd725070-3230-4593-86ce-7f7c5f6b67e5",
+    "response_id": "chatcmpl-EtS9hDJmUfExBfsT9dA9aGEe8mqV2",
+    "usage": {
+      "completion_tokens": 990,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 854,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 7276,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 6173,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 8266
+    }
+  },
+  "received_at": "2026-12-10T07:24:09+00:00",
+  "result": {
+    "findings": [
+      {
+        "location": "Article, paragraph beginning “Our first meeting with the believers there”",
+        "severity": "minor",
+        "source_quote": "Our first meeting with the believers there felt like a reunion with old friends.",
+        "suggested_fix": "وہاں کے ایمانداروں سے ہماری پہلی ملاقات پرانے دوستوں سے دوبارہ ملنے جیسی محسوس ہوئی۔",
+        "translation_quote": "وہاں کے ایمانداروں سے ہماری پہلی ملاقات پرانا دوستوں سے دوبارہ ملنے جیسی محسوس ہوئی۔"
+      }
+    ],
+    "findings_complete": true,
+    "passed": true,
+    "score": 98
+  }
+}

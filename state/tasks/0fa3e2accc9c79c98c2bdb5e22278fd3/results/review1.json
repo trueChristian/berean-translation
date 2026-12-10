@@ -1,0 +1,45 @@
+{
+  "provenance": {
+    "model": "gpt-6-luna",
+    "request_id": "48ac82ad-4b55-4f62-9675-f0284a895e1b",
+    "response_id": "chatcmpl-EtS9jUxixVo8THVGMsSLEsRFiZ95W",
+    "usage": {
+      "completion_tokens": 1146,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 983,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 4626,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 3523,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 5772
+    }
+  },
+  "received_at": "2026-12-10T07:23:17+00:00",
+  "result": {
+    "findings": [
+      {
+        "location": "Poem stanza beginning “Vosotras, distintas sectas”",
+        "severity": "minor",
+        "source_quote": "Your stronger proofs divinely give",
+        "suggested_fix": "«Dad pruebas más sólidas por inspiración divina»",
+        "translation_quote": "Dad pruebas más sólidas, divinamente inspiradas"
+      },
+      {
+        "location": "Poem stanza beginning “¡Oh, haz que todos expresen tu voluntad”",
+        "severity": "minor",
+        "source_quote": "The all-conforming mind impart",
+        "suggested_fix": "«Concédeles una mente plenamente conforme a la tuya»",
+        "translation_quote": "concédeles la mente que todo lo conforma"
+      }
+    ],
+    "findings_complete": true,
+    "passed": true,
+    "score": 97
+  }
+}

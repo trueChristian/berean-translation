@@ -1,0 +1,14 @@
+{
+  "findings": [
+    {
+      "location": "Абзац о гимнах, третий абзац статьи",
+      "severity": "major",
+      "source_quote": "refocus my attention from the last-minute rush of supper preparations",
+      "suggested_fix": "«помогают мне переключить внимание с предпоследней суеты последних приготовлений ужина на Того…»",
+      "translation_quote": "переключить внимание с предпраздничной суеты на кухне"
+    }
+  ],
+  "outcome": "quality_rejection",
+  "reason": null,
+  "stage": "review1"
+}

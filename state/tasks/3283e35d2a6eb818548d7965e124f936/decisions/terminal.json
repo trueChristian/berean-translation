@@ -1,0 +1,14 @@
+{
+  "findings": [
+    {
+      "location": "HTML, second paragraph",
+      "severity": "minor",
+      "source_quote": "Herein lies the real place of Christian scholarship.",
+      "suggested_fix": "Her ligger den kristne lærdommens egentlige funksjon.",
+      "translation_quote": "Her ligger den kristne lærdommens egentlige plass."
+    }
+  ],
+  "outcome": "complete",
+  "reason": null,
+  "stage": "terminal"
+}

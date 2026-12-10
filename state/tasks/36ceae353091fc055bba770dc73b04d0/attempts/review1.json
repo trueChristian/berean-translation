@@ -1,0 +1,32 @@
+{
+  "received_at": "2026-12-10T07:23:33+00:00",
+  "response": {
+    "content": "{\"findings\":[{\"location\":\"Paragraph beginning “Gereja-gereja ini menghasilkan anak-anak muda”\",\"severity\":\"minor\",\"source_quote\":\"“sowing wild oats”\",\"suggested_fix\":\"Ganti “menabur benih liar” dengan “berperilaku liar saat muda” agar makna ungkapan—perilaku sembrono yang dianggap sebagai fase muda—tersampaikan alami.\",\"translation_quote\":\"“menabur benih liar”\"}],\"findings_complete\":true,\"passed\":true,\"score\":98}",
+    "content_bytes": 440,
+    "content_evidence_truncated": false,
+    "content_sha256": "d87db77f4f99724f5d8568bc4783cba967965af56ae7a9cb7cff526b6111e2b5",
+    "finish_reason": "stop",
+    "model": "gpt-6-luna",
+    "outcome": "structured_response",
+    "provider_failure": null,
+    "usage": {
+      "completion_tokens": 785,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 656,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 6801,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 5698,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 7586
+    }
+  },
+  "review_attempts": 1,
+  "stage": "review1",
+  "translation_attempts": 1
+}

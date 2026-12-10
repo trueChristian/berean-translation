@@ -1,0 +1,32 @@
+{
+  "received_at": "2026-12-10T07:24:07+00:00",
+  "response": {
+    "content": "{\"findings\":[{\"location\":\"Quoted reader letter, paragraph 1\",\"severity\":\"major\",\"source_quote\":\"“All of these people who are ‘saved,’ yet have a disdain, if not an outright hatred, of the commands of Christ and His Apostles.”\",\"suggested_fix\":\"“ये सभी लोग ‘उद्धार पाए हुए’ हैं, फिर भी मसीह और उनके प्रेरितों की आज्ञाओं के प्रति तिरस्कार रखते हैं—या उनसे खुली घृणा करते हैं।”\",\"translation_quote\":\"“ये सभी लोग ‘उद्धार पाए हुए’ हैं, फिर भी उन्हें मसीह और उनके प्रेरितों की आज्ञाओं से घृणा है—या कम-से-कम वे उनका खुला विरोध करते हैं।”\"}],\"findings_complete\":true,\"passed\":false,\"score\":93}",
+    "content_bytes": 1016,
+    "content_evidence_truncated": false,
+    "content_sha256": "95fa2194033b60cc2e4991d4690afb9eee226e1c51f62fd053f0c7fb7cab7722",
+    "finish_reason": "stop",
+    "model": "gpt-6-luna",
+    "outcome": "structured_response",
+    "provider_failure": null,
+    "usage": {
+      "completion_tokens": 696,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 512,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 4309,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 3206,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 5005
+    }
+  },
+  "review_attempts": 1,
+  "stage": "review1",
+  "translation_attempts": 1
+}

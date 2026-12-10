@@ -1,0 +1,32 @@
+{
+  "received_at": "2026-12-10T07:23:21+00:00",
+  "response": {
+    "content": "{\"findings\":[{\"location\":\"Paragraph beginning «Ja, vi forstår hvilken rolle …»\",\"severity\":\"minor\",\"source_quote\":\"the role of civil government in restraining unregenerate man\",\"suggested_fix\":\"«rollen de sivile myndighetene har i å holde det ugjenfødte mennesket i sjakk»\",\"translation_quote\":\"rollen den sivile regjeringen har i å holde det ugjenfødte mennesket i sjakk\"}],\"findings_complete\":true,\"passed\":true,\"score\":99}",
+    "content_bytes": 436,
+    "content_evidence_truncated": false,
+    "content_sha256": "03262cf97be3764200d19521bc2495524cd39a0ef87a21bccf8c941ea60046ad",
+    "finish_reason": "stop",
+    "model": "gpt-6-luna",
+    "outcome": "structured_response",
+    "provider_failure": null,
+    "usage": {
+      "completion_tokens": 841,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 713,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 8454,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 7351,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 9295
+    }
+  },
+  "review_attempts": 1,
+  "stage": "review1",
+  "translation_attempts": 1
+}

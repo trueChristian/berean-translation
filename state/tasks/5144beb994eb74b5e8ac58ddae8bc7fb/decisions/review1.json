@@ -1,0 +1,21 @@
+{
+  "findings": [
+    {
+      "location": "पहला अनुच्छेद",
+      "severity": "minor",
+      "source_quote": "“built small clefts here and there through the tunnel”",
+      "suggested_fix": "“सुरंग में जगह-जगह छोटे-छोटे खाँचे बनाए थे”",
+      "translation_quote": "“सुरंग में जगह-जगह छोटी-छोटी खाँचें बनाई थीं”"
+    },
+    {
+      "location": "तीसरा अनुच्छेद",
+      "severity": "minor",
+      "source_quote": "“he is sheltered by the Rock ‘that is higher than I,’ by the One who is the strong arm, and the Savior who is mighty and willing to save.”",
+      "suggested_fix": "“वह उस चट्टान की शरण में है ‘जो मुझसे ऊँची है’—उसकी, जिसकी भुजा बलवान है, और उस उद्धारकर्ता की, जो सामर्थी है और बचाने को तत्पर है।”",
+      "translation_quote": "“वह उस चट्टान की शरण में है ‘जो मुझसे ऊँची है,’ उस बलवान भुजा वाले के द्वारा, और उस उद्धारकर्ता के द्वारा जो सामर्थी है और बचाने को तत्पर है।”"
+    }
+  ],
+  "outcome": "quality_pass",
+  "reason": null,
+  "stage": "review1"
+}

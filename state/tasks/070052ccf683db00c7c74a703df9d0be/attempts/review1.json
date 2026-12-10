@@ -1,0 +1,32 @@
+{
+  "received_at": "2026-12-10T07:23:13+00:00",
+  "response": {
+    "content": "{\"findings\":[{\"location\":\"Párrafo que comienza «Al contemplar las majestuosas montañas…»\",\"severity\":\"minor\",\"source_quote\":\"With each word, he painted a vivid picture of adoration for the “God of glory, Lord of love,” his heart unfurling “like flowers before Thee, opening to the sun above.”\",\"suggested_fix\":\"Con cada palabra, plasmó una vívida imagen de adoración al «Dios de gloria, Señor de amor», mientras su corazón se desplegaba «como flores ante ti, que se abren al sol de lo alto».\",\"translation_quote\":\"Con cada palabra, plasmó una vívida imagen de adoración al «Dios de gloria, Señor de amor», cuyo corazón se despliega «como flores ante ti, que se abren al sol de lo alto».\"}],\"findings_complete\":true,\"passed\":true,\"score\":98}",
+    "content_bytes": 772,
+    "content_evidence_truncated": false,
+    "content_sha256": "13a6fb1359f689777d14ef8f25c53095c1a137317b4c3a56a73288fa0858bd3e",
+    "finish_reason": "stop",
+    "model": "gpt-6-luna",
+    "outcome": "structured_response",
+    "provider_failure": null,
+    "usage": {
+      "completion_tokens": 796,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 586,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 5837,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 4734,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 6633
+    }
+  },
+  "review_attempts": 1,
+  "stage": "review1",
+  "translation_attempts": 1
+}

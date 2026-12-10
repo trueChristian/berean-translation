@@ -1,0 +1,14 @@
+{
+  "findings": [
+    {
+      "location": "Quoted reader letter, paragraph 1",
+      "severity": "major",
+      "source_quote": "“All of these people who are ‘saved,’ yet have a disdain, if not an outright hatred, of the commands of Christ and His Apostles.”",
+      "suggested_fix": "“ये सभी लोग ‘उद्धार पाए हुए’ हैं, फिर भी मसीह और उनके प्रेरितों की आज्ञाओं के प्रति तिरस्कार रखते हैं—या उनसे खुली घृणा करते हैं।”",
+      "translation_quote": "“ये सभी लोग ‘उद्धार पाए हुए’ हैं, फिर भी उन्हें मसीह और उनके प्रेरितों की आज्ञाओं से घृणा है—या कम-से-कम वे उनका खुला विरोध करते हैं।”"
+    }
+  ],
+  "outcome": "quality_rejection",
+  "reason": null,
+  "stage": "review1"
+}

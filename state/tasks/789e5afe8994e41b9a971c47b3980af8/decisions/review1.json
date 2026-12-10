@@ -1,0 +1,14 @@
+{
+  "findings": [
+    {
+      "location": "پہلا پیراگراف، گیت کے تعارف کا جملہ",
+      "severity": "minor",
+      "source_quote": "a song by E.A. Hoffman",
+      "suggested_fix": "گیت نگار کے نام کو اردو املا میں لکھیں: «ای۔ اے۔ ہوفمین»۔",
+      "translation_quote": "ای۔ اے۔ ہوفمین کے ایک گیت"
+    }
+  ],
+  "outcome": "quality_pass",
+  "reason": null,
+  "stage": "review1"
+}

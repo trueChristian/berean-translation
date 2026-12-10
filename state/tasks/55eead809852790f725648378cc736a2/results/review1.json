@@ -1,0 +1,38 @@
+{
+  "provenance": {
+    "model": "gpt-6-luna",
+    "request_id": "52528331-370e-4487-8884-44d9fa01d975",
+    "response_id": "chatcmpl-EtS9LGvF257edhRmbKcO9BMOU0oLa",
+    "usage": {
+      "completion_tokens": 762,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 637,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 5358,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 4255,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 6120
+    }
+  },
+  "received_at": "2026-12-10T07:23:45+00:00",
+  "result": {
+    "findings": [
+      {
+        "location": "HTML, paragraph beginning «Есть и много других причин…»",
+        "severity": "minor",
+        "source_quote": "“an experience or phase which cannot be shared by another”",
+        "suggested_fix": "Заменить на «таким переживанием или периодом, которым никто не может с нами поделиться»",
+        "translation_quote": "«таким переживанием или периодом, которым не может разделить с нами никто»"
+      }
+    ],
+    "findings_complete": true,
+    "passed": true,
+    "score": 97
+  }
+}

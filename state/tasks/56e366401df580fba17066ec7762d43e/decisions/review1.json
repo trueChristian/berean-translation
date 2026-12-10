@@ -1,0 +1,21 @@
+{
+  "findings": [
+    {
+      "location": "HTML, paragraph beginning “Een andere gelegenheid om nieuwe liedjes te oefenen”",
+      "severity": "major",
+      "source_quote": "Another place to practice new songs is during family worship. We have done this several ways",
+      "suggested_fix": "Vervang ‘tijdens de gezinsdienst’ door ‘tijdens de gezinsviering’ of ‘tijdens onze gezinsdevotie’ en gebruik dezelfde term in dit artikel voor ‘family worship’.",
+      "translation_quote": "Een andere gelegenheid om nieuwe liedjes te oefenen is tijdens de gezinsdienst. We hebben dat op verschillende manieren gedaan"
+    },
+    {
+      "location": "HTML, paragraph beginning “Ik probeer hem ook aan te moedigen”",
+      "severity": "major",
+      "source_quote": "At one point, we started at the beginning of the hymnal and sang in family worship the hymns that we sing frequently in church.",
+      "suggested_fix": "Vervang ‘tijdens de gezinsdienst’ door dezelfde term voor huiselijke gezinsaanbidding die je gebruikt voor ‘family worship’, bijvoorbeeld ‘tijdens onze gezinsdevotie’.",
+      "translation_quote": "Op een gegeven moment zijn we vooraan in het gezangboek begonnen en hebben we tijdens de gezinsdienst de gezangen gezongen die we vaak in de kerk zingen."
+    }
+  ],
+  "outcome": "quality_rejection",
+  "reason": null,
+  "stage": "review1"
+}

@@ -1,0 +1,38 @@
+{
+  "provenance": {
+    "model": "gpt-6-luna",
+    "request_id": "8a1da3ff-7cdb-40be-920d-003bbf7ece43",
+    "response_id": "chatcmpl-EtS9IcoOzsZLx7Apf1u1IUWs3S8UX",
+    "usage": {
+      "completion_tokens": 636,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 512,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 6827,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 5724,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 7463
+    }
+  },
+  "received_at": "2026-12-10T07:23:13+00:00",
+  "result": {
+    "findings": [
+      {
+        "location": "Liste des psaumes, Psaume 52:9b",
+        "severity": "major",
+        "source_quote": "“I will wait on thy name.”",
+        "suggested_fix": "Remplacer « Je m’attacherai à ton nom » par « Je m’attendrai à ton nom » pour préserver l’idée d’attendre en s’appuyant sur le nom du Seigneur.",
+        "translation_quote": "« Je m’attacherai à ton nom. »"
+      }
+    ],
+    "findings_complete": true,
+    "passed": false,
+    "score": 94
+  }
+}

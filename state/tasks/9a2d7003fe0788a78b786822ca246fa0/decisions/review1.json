@@ -1,0 +1,14 @@
+{
+  "findings": [
+    {
+      "location": "Poem, stanza beginning “Verbinde jede Seele”",
+      "severity": "major",
+      "source_quote": "“Now, Lord, the glorious fullness give. And all in all for ever live!”",
+      "suggested_fix": "„Gib nun, Herr, die herrliche Fülle, und lass uns für immer in dir und in allen leben!“",
+      "translation_quote": "„Gib nun, Herr, die herrliche Fülle. Und lebe für immer alles in allem!“"
+    }
+  ],
+  "outcome": "quality_rejection",
+  "reason": null,
+  "stage": "review1"
+}

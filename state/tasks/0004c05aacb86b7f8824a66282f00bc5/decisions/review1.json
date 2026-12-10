@@ -1,0 +1,21 @@
+{
+  "findings": [
+    {
+      "location": "Paragrafo che inizia «Quando Mosè commise il suo grave errore»",
+      "severity": "minor",
+      "source_quote": "“he was an overwrought man”",
+      "suggested_fix": "«era un uomo molto provato»",
+      "translation_quote": "«fosse un uomo esasperato»"
+    },
+    {
+      "location": "Paragrafo che inizia «In secondo luogo»",
+      "severity": "minor",
+      "source_quote": "“ONLY positive, definite, and persisted-in unbelief and disobedience”",
+      "suggested_fix": "«SOLO un’incredulità e una disobbedienza attive, deliberate e persistenti»",
+      "translation_quote": "«SOLO un’incredulità e una disobbedienza positive, deliberate e persistenti»"
+    }
+  ],
+  "outcome": "quality_pass",
+  "reason": null,
+  "stage": "review1"
+}

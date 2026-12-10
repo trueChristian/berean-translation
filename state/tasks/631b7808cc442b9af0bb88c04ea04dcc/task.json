@@ -5,7 +5,6 @@
   "autonomous_recovery": false,
   "base_html_sha256": null,
   "base_metadata_sha256": null,
-  "batch": "6ce64624b7c3496597aa03a0894aa4df",
   "campaign": "auto-725977ced2a7c5eebc4bb0c3fc8f43fbb49aa118d9149281493c80181b690ca7",
   "created_at": "2026-12-04T11:24:16+00:00",
   "events": [
@@ -28,10 +27,45 @@
         },
         "total_tokens": 6854
       }
+    },
+    {
+      "model": "gpt-6-luna",
+      "stage": "review1",
+      "usage": {
+        "completion_tokens": 310,
+        "completion_tokens_details": {
+          "accepted_prediction_tokens": 0,
+          "audio_tokens": 0,
+          "reasoning_tokens": 0,
+          "rejected_prediction_tokens": 0
+        },
+        "prompt_tokens": 7208,
+        "prompt_tokens_details": {
+          "audio_tokens": 0,
+          "cache_write_tokens": 6105,
+          "cached_tokens": 1100
+        },
+        "total_tokens": 7518
+      }
     }
   ],
   "failure_kind": "structured_response",
-  "findings": [],
+  "findings": [
+    {
+      "location": "Section 7, paragraph 3",
+      "severity": "major",
+      "source_quote": "“To make another baby, to learn lessons of patience, to heal, and to focus on family. This, then, is the assignment God has for you.”",
+      "suggested_fix": "Herstel die frase as ’n beskrywing van die opdrag vir die huidige fase, sonder om dit as ’n opdrag om nog ’n baba te hê te stel: “Dit is dan die opdrag wat God vir jou het: om geduldig te wees, te genees en op die gesin te fokus.”",
+      "translation_quote": "“Dít is dan die taak wat God vir jou het: om nog ’n baba te hê, geduld te leer, te genees en op die gesin te fokus.”"
+    },
+    {
+      "location": "Section 7, paragraph 3",
+      "severity": "major",
+      "source_quote": "“The important thing is to tune in to what God wants to do in us, through us, by his spirit”",
+      "suggested_fix": "Herstel die verhouding waarin God se Gees die middel is waardeur Hy werk, byvoorbeeld: “Die belangrike ding is om te luister na wat God deur sy Gees in ons en deur ons wil doen ...”",
+      "translation_quote": "“Die belangrike ding is om in te luister na wat God deur sy Gees in ons en deur ons wil doen”"
+    }
+  ],
   "id": "631b7808cc442b9af0bb88c04ea04dcc",
   "issue_id": "e0ce36a8-9040-4c54-94ea-6db6d0dcd0b7",
   "language": "afr",
@@ -120,11 +154,13 @@
     }
   },
   "protected": false,
+  "quality_score": 91,
   "rejection_reason": "Audit the full candidate against the authoritative English and substantiate each finding",
   "review_attempts": 1,
   "review_model": "gpt-6-luna",
+  "review_model_actual": "gpt-6-luna",
   "source_snapshot": "state/sources/81ef63a9282296fe7862209feaf203b158c8fc713ae790735ba2116a8bea9328.json",
-  "stage": "review1",
+  "stage": "correct",
   "stage_budget": {
     "initial_stage": "translate",
     "max_candidate_bytes": 120000,
@@ -138,7 +174,7 @@
     "total_reserved_usd": 0.089145,
     "version": 1
   },
-  "status": "in_batch",
+  "status": "queued",
   "translation_attempts": 1,
   "translation_key": "5550f4440ebba2fe7bc02b61fab5044241ad93ee24ddd7fc2d122af07321edff",
   "translation_model_actual": "gpt-6-luna"

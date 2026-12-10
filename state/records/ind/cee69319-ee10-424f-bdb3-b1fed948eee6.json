@@ -19,26 +19,39 @@
       "event": "automatic_requested",
       "previous_task": "fc25a8028f5b65949a24879004535e23",
       "task": "6b62b2d223c57e56e3db6fa08010880b"
+    },
+    {
+      "archive": "state/publication-history/ind/cee69319-ee10-424f-bdb3-b1fed948eee6/5efe8bafe08b2e46ec9021d25dfcf6ed5ec2c5d08968cbb4a22203b33490302e.json",
+      "at": "2026-12-10T07:23:53+00:00",
+      "event": "publication_replaced",
+      "previous_task": "fc25a8028f5b65949a24879004535e23",
+      "task": "6b62b2d223c57e56e3db6fa08010880b"
+    },
+    {
+      "at": "2026-12-10T07:23:53+00:00",
+      "event": "complete",
+      "reason": null,
+      "task": "6b62b2d223c57e56e3db6fa08010880b"
     }
   ],
   "language": "ind",
   "latest_task": "6b62b2d223c57e56e3db6fa08010880b",
   "published": {
     "html_path": "content/ind/articles/cee69319-ee10-424f-bdb3-b1fed948eee6.html",
-    "html_sha256": "747ee92a5f743bda29023cd3620d28593587289180b1644000fd5018c2c2906c",
+    "html_sha256": "fa877c15aeb4ca73619a161476f3c7095427b523880f0c16d7b74a65dc95a81a",
     "human_review": null,
     "human_reviewed": false,
     "issue_id": "da792693-72ef-5710-88dc-6b10ec428ba6",
     "metadata_path": "content/ind/articles/cee69319-ee10-424f-bdb3-b1fed948eee6.json",
-    "metadata_sha256": "ab4431331affa924216139211acd03349460d6f58f862e7aa7fe00ad2cf80d5a",
+    "metadata_sha256": "2af7756827784fd7d30659376333b77882670378d19af53598d9dcd79f3f658f",
     "model": "gpt-6-luna",
     "notice_html": "<aside class=\"translation-notice\" data-translation-notice=\"ai\" lang=\"id\" dir=\"ltr\" role=\"note\">\n  <p>Artikel ini diterjemahkan menggunakan kecerdasan buatan OpenAI (model: gpt-6-luna) dan belum ditinjau oleh manusia. Naskah asli berbahasa Inggris merupakan versi yang berwenang. Jika terdapat keraguan mengenai maknanya, silakan merujuk pada naskah asli berbahasa Inggris. <a href=\"/en/articles/cee69319-ee10-424f-bdb3-b1fed948eee6/\" data-source-article-id=\"cee69319-ee10-424f-bdb3-b1fed948eee6\" hreflang=\"en\">Naskah asli bahasa Inggris</a></p>\n</aside>",
-    "published_at": "2026-10-05T13:23:06+00:00",
-    "quality_score": 99,
+    "published_at": "2026-12-10T07:23:53+00:00",
+    "quality_score": 97,
     "review_model": "gpt-6-luna",
-    "source_revision": "4abee09be2b86df87635a1cdad1cab0a9693df12",
-    "source_snapshot": "state/sources/702d4021b12e5a0d79f71b05d6aa7f9ff72c7c54ea85ac392be77c3161eda24f.json",
-    "task": "fc25a8028f5b65949a24879004535e23",
-    "translation_key": "8ceae8db8be424ea71f28c6f16f87e584da5e2973ea32ca19fd1e65694a1caf4"
+    "source_revision": "ccefc5a5c3d79409cc78319f94b5490718d30670",
+    "source_snapshot": "state/sources/3a96748ecff07ccabba314a50dbe4c47933eb117ca37907d7b1be1c7fd992151.json",
+    "task": "6b62b2d223c57e56e3db6fa08010880b",
+    "translation_key": "a7c0aaf0ac2c13272cdc4f617b118d306cdcbffb9b2fb7a743a004cba9080d73"
   }
 }

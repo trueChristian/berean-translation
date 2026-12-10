@@ -1,0 +1,38 @@
+{
+  "provenance": {
+    "model": "gpt-6-luna",
+    "request_id": "5a2d2a09-2de4-4420-9307-e053915d7ce4",
+    "response_id": "chatcmpl-EtS9V9NZUlP133Jn6R5rS7ivnWhpo",
+    "usage": {
+      "completion_tokens": 790,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 659,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 7505,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 6402,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 8295
+    }
+  },
+  "received_at": "2026-12-10T07:24:03+00:00",
+  "result": {
+    "findings": [
+      {
+        "location": "Paragraph 9",
+        "severity": "minor",
+        "source_quote": "Freedom from sin is the message that convicts the unregenerate soul.",
+        "suggested_fix": "گناہ سے آزادی وہ پیغام ہے جو نئے سرے سے پیدا نہ ہونے والی جان کو گناہ کا احساس دلاتا ہے۔",
+        "translation_quote": "گناہ سے آزادی وہ پیغام ہے جو نئے سرے سے پیدا نہ ہونے والی جان کو قائل کرتا ہے۔"
+      }
+    ],
+    "findings_complete": true,
+    "passed": true,
+    "score": 98
+  }
+}

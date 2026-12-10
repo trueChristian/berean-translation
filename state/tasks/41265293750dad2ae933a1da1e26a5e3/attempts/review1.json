@@ -1,0 +1,32 @@
+{
+  "received_at": "2026-12-10T07:23:36+00:00",
+  "response": {
+    "content": "{\"findings\":[{\"location\":\"Absatz beginnend „Zweitens verlangt der Herr“\",\"severity\":\"minor\",\"source_quote\":\"“ONLY positive, definite, and persisted-in unbelief and disobedience”\",\"suggested_fix\":\"„NUR anhaltender, klarer und entschiedener Unglaube und Ungehorsam“\",\"translation_quote\":\"„NUR wenn Unglaube und Ungehorsam positiv, entschieden und beharrlich sind“\"}],\"findings_complete\":true,\"passed\":true,\"score\":99}",
+    "content_bytes": 431,
+    "content_evidence_truncated": false,
+    "content_sha256": "8722c52551440edfb6c004c7e1e71e4ca4a98c1352b120d88df6b10ee2e3db16",
+    "finish_reason": "stop",
+    "model": "gpt-6-luna",
+    "outcome": "structured_response",
+    "provider_failure": null,
+    "usage": {
+      "completion_tokens": 835,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 704,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 5296,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 4193,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 6131
+    }
+  },
+  "review_attempts": 1,
+  "stage": "review1",
+  "translation_attempts": 1
+}

@@ -1,0 +1,32 @@
+{
+  "received_at": "2026-12-10T07:23:56+00:00",
+  "response": {
+    "content": "{\"findings\":[{\"location\":\"alt text\",\"severity\":\"minor\",\"source_quote\":\"“chalk stars”\",\"suggested_fix\":\"Αντικαταστήστε το «κιμωλιαστά αστέρια» με το «αστέρια σχεδιασμένα με κιμωλία».\",\"translation_quote\":\"«κιμωλιαστά αστέρια»\"},{\"location\":\"Παράγραφος 15\",\"severity\":\"minor\",\"source_quote\":\"“at a church supper and hymn singing”\",\"suggested_fix\":\"Αντικαταστήστε το «σε ένα εκκλησιαστικό δείπνο και ύμνους» με το «σε ένα εκκλησιαστικό δείπνο και σε μια εκδήλωση με ύμνους».\",\"translation_quote\":\"«σε ένα εκκλησιαστικό δείπνο και ύμνους»\"}],\"findings_complete\":true,\"passed\":true,\"score\":96}",
+    "content_bytes": 833,
+    "content_evidence_truncated": false,
+    "content_sha256": "adab37a2f009dcb9a98e3ad64de68421dab8eda6ad8aebce92e33c2ffd428e01",
+    "finish_reason": "stop",
+    "model": "gpt-6-luna",
+    "outcome": "structured_response",
+    "provider_failure": null,
+    "usage": {
+      "completion_tokens": 689,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 484,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 4465,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 3362,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 5154
+    }
+  },
+  "review_attempts": 1,
+  "stage": "review1",
+  "translation_attempts": 1
+}

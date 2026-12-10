@@ -5,7 +5,6 @@
   "autonomous_recovery": false,
   "base_html_sha256": null,
   "base_metadata_sha256": null,
-  "batch": "6ce64624b7c3496597aa03a0894aa4df",
   "campaign": "auto-725977ced2a7c5eebc4bb0c3fc8f43fbb49aa118d9149281493c80181b690ca7",
   "created_at": "2026-12-04T11:24:16+00:00",
   "events": [
@@ -28,10 +27,53 @@
         },
         "total_tokens": 6712
       }
+    },
+    {
+      "model": "gpt-6-luna",
+      "stage": "review1",
+      "usage": {
+        "completion_tokens": 934,
+        "completion_tokens_details": {
+          "accepted_prediction_tokens": 0,
+          "audio_tokens": 0,
+          "reasoning_tokens": 676,
+          "rejected_prediction_tokens": 0
+        },
+        "prompt_tokens": 7041,
+        "prompt_tokens_details": {
+          "audio_tokens": 0,
+          "cache_write_tokens": 5938,
+          "cached_tokens": 1100
+        },
+        "total_tokens": 7975
+      }
     }
   ],
   "failure_kind": "structured_response",
-  "findings": [],
+  "findings": [
+    {
+      "location": "Раздел 1, цитата из Иоанна 15",
+      "severity": "minor",
+      "source_quote": "unless it abides in the vine",
+      "suggested_fix": "как ветвь не может приносить плод сама собой, если не пребывает на лозе",
+      "translation_quote": "если не будет на лозе"
+    },
+    {
+      "location": "Раздел 6, цитата из Титу 2:3–5",
+      "severity": "minor",
+      "source_quote": "The older women likewise are to be reverent in behavior",
+      "suggested_fix": "«Чтобы пожилые женщины также были благоговейны в поведении…",
+      "translation_quote": "«Чтобы пожилые женщины также были достойны поведения…"
+    },
+    {
+      "location": "Раздел 4, абзац о гостях в доме родителей",
+      "severity": "minor",
+      "source_quote": "being patient with different cultures, people, and personalities",
+      "suggested_fix": "учились терпению по отношению к людям разных культур и характеров",
+      "translation_quote": "мы бесконечно упражнялись в терпении к людям разных культур, людям и характерам"
+    }
+  ],
+  "finished_at": "2026-12-10T07:23:46+00:00",
   "id": "59c4488dd9939c3e44238434a6a70f52",
   "issue_id": "e0ce36a8-9040-4c54-94ea-6db6d0dcd0b7",
   "language": "rus",
@@ -120,9 +162,11 @@
     }
   },
   "protected": false,
+  "quality_score": 97,
   "rejection_reason": "Audit the full candidate against the authoritative English and substantiate each finding",
   "review_attempts": 1,
   "review_model": "gpt-6-luna",
+  "review_model_actual": "gpt-6-luna",
   "source_snapshot": "state/sources/81ef63a9282296fe7862209feaf203b158c8fc713ae790735ba2116a8bea9328.json",
   "stage": "review1",
   "stage_budget": {
@@ -138,7 +182,7 @@
     "total_reserved_usd": 0.089144,
     "version": 1
   },
-  "status": "in_batch",
+  "status": "complete",
   "translation_attempts": 1,
   "translation_key": "5550f4440ebba2fe7bc02b61fab5044241ad93ee24ddd7fc2d122af07321edff",
   "translation_model_actual": "gpt-6-luna"

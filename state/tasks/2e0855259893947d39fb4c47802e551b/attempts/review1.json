@@ -1,0 +1,32 @@
+{
+  "received_at": "2026-12-10T07:23:29+00:00",
+  "response": {
+    "content": "{\"findings\":[{\"location\":\"ציטוט ישעיהו נ״ב 7\",\"severity\":\"minor\",\"source_quote\":\"Thy God reigneth!\",\"suggested_fix\":\"החליפו את ״מלך אלוהייך!״ ב״אלוהייך מולך!״ כדי לשמר במפורש את משמעות הפועל ״מולך״.\",\"translation_quote\":\"אומר לציון: מלך אלוהייך!\"}],\"findings_complete\":true,\"passed\":true,\"score\":99}",
+    "content_bytes": 398,
+    "content_evidence_truncated": false,
+    "content_sha256": "f63600c39e4de027f050f79546be65d4f30fb6030eccc6435bf005982811617f",
+    "finish_reason": "stop",
+    "model": "gpt-6-luna",
+    "outcome": "structured_response",
+    "provider_failure": null,
+    "usage": {
+      "completion_tokens": 1293,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 1162,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 17338,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 16235,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 18631
+    }
+  },
+  "review_attempts": 1,
+  "stage": "review1",
+  "translation_attempts": 1
+}

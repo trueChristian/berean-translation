@@ -5,7 +5,6 @@
   "autonomous_recovery": false,
   "base_html_sha256": null,
   "base_metadata_sha256": null,
-  "batch": "6ce64624b7c3496597aa03a0894aa4df",
   "campaign": "auto-725977ced2a7c5eebc4bb0c3fc8f43fbb49aa118d9149281493c80181b690ca7",
   "created_at": "2026-12-04T11:24:17+00:00",
   "events": [
@@ -28,10 +27,52 @@
         },
         "total_tokens": 5168
       }
+    },
+    {
+      "model": "gpt-6-luna",
+      "stage": "review1",
+      "usage": {
+        "completion_tokens": 942,
+        "completion_tokens_details": {
+          "accepted_prediction_tokens": 0,
+          "audio_tokens": 0,
+          "reasoning_tokens": 642,
+          "rejected_prediction_tokens": 0
+        },
+        "prompt_tokens": 5522,
+        "prompt_tokens_details": {
+          "audio_tokens": 0,
+          "cache_write_tokens": 4419,
+          "cached_tokens": 1100
+        },
+        "total_tokens": 6464
+      }
     }
   ],
   "failure_kind": "structured_response",
-  "findings": [],
+  "findings": [
+    {
+      "location": "पहला अनुच्छेद",
+      "severity": "major",
+      "source_quote": "“the nature and necessity of regeneration”",
+      "suggested_fix": "“नए जन्म के स्वरूप और उसकी आवश्यकता”",
+      "translation_quote": "“पुनर्जन्म के स्वरूप और उसकी आवश्यकता”"
+    },
+    {
+      "location": "पहला अनुच्छेद",
+      "severity": "major",
+      "source_quote": "“this alone redeems, renews, and regains the first life of God in the soul of man”",
+      "suggested_fix": "“यही मनुष्य की आत्मा में परमेश्वर के प्रथम जीवन का छुटकारा दिलाता, नवीनीकरण करता और उसे फिर से स्थापित करता है।”",
+      "translation_quote": "“यही मनुष्य की आत्मा में परमेश्वर के प्रथम जीवन को छुड़ाता, नया करता और फिर से प्राप्त करता है।”"
+    },
+    {
+      "location": "ग्यारहवाँ अनुच्छेद",
+      "severity": "major",
+      "source_quote": "“their long robes, their broad phylacteries, and greetings in the markets”",
+      "suggested_fix": "“अपने लंबे चोगों, चौड़े तफ़िलीन और बाज़ारों में अभिवादन”",
+      "translation_quote": "“अपने लंबे चोगों, चौड़े ताबीज़ों और बाज़ारों में अभिवादन”"
+    }
+  ],
   "id": "52e6100b9059915913a920219cf7bf5d",
   "issue_id": "e4a7fc78-9aac-5bb1-9566-12c2a6c03eff",
   "language": "hin",
@@ -120,11 +161,13 @@
     }
   },
   "protected": false,
+  "quality_score": 89,
   "rejection_reason": "Audit the full candidate against the authoritative English and substantiate each finding",
   "review_attempts": 1,
   "review_model": "gpt-6-luna",
+  "review_model_actual": "gpt-6-luna",
   "source_snapshot": "state/sources/bfbeae5fd39af481761767e48b0a50f9db0a492dff486aeaa0383d376f449970.json",
-  "stage": "review1",
+  "stage": "correct",
   "stage_budget": {
     "initial_stage": "translate",
     "max_candidate_bytes": 120000,
@@ -138,7 +181,7 @@
     "total_reserved_usd": 0.088059,
     "version": 1
   },
-  "status": "in_batch",
+  "status": "queued",
   "translation_attempts": 1,
   "translation_key": "850926ba17e8070275b1a775fc07905107f9a396f0c46d539a047ce2950a25d5",
   "translation_model_actual": "gpt-6-luna"

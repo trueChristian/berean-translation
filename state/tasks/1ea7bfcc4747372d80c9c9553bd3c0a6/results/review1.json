@@ -1,0 +1,45 @@
+{
+  "provenance": {
+    "model": "gpt-6-luna",
+    "request_id": "ff112a6d-6802-46ef-8562-940f04286976",
+    "response_id": "chatcmpl-EtS9U3WjDfn3Af1TuLwMfR09mAWEz",
+    "usage": {
+      "completion_tokens": 784,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 512,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 10757,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 9654,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 11541
+    }
+  },
+  "received_at": "2026-12-10T07:23:24+00:00",
+  "result": {
+    "findings": [
+      {
+        "location": "Malaki 4:5–6, first quotation; repeated in the quotation under “Fäder, vänd era hjärtan till era barn” and in the later Malaki 4:6 quotation",
+        "severity": "major",
+        "source_quote": "“lest I come and smite the earth with a curse”",
+        "suggested_fix": "Ändra återgivningen av slutet till exempelvis: ”annars kommer jag och slår jorden med förbannelse” (och gör samma ändring i de upprepade citaten).",
+        "translation_quote": "“så att jag inte kommer och slår jorden med förbannelse”"
+      },
+      {
+        "location": "Ordspråksboken 23:22, in the quotation introducing the passage and in the heading 1 quotation",
+        "severity": "major",
+        "source_quote": "“Hearken unto thy father that begat thee”",
+        "suggested_fix": "Ändra ”som har fött dig” till ”som har avlat dig” i båda citaten, så att fadern inte beskrivs som den som födde barnet.",
+        "translation_quote": "“Lyssna till din far, som har fött dig”"
+      }
+    ],
+    "findings_complete": true,
+    "passed": false,
+    "score": 91
+  }
+}

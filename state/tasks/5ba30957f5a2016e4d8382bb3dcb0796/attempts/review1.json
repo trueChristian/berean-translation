@@ -1,0 +1,32 @@
+{
+  "received_at": "2026-12-10T07:23:47+00:00",
+  "response": {
+    "content": "{\"findings\":[{\"location\":\"Section 6, Titus 2:3–5 quotation\",\"severity\":\"major\",\"source_quote\":\"“they are to teach what is good and so train the young women to love their husbands and children, to be self-controlled, pure, working at home, kind, and submissive to their own husbands”\",\"suggested_fix\":\"Replace “متقی، پاک دامن” with “خود ضبط، پاک دامن” to translate “self-controlled, pure” without adding “godly.”\",\"translation_quote\":\"“جوان عورتوں کو تربیت دیں کہ اپنے شوہروں اور بچوں سے محبت رکھیں، اور متقی، پاک دامن، گھر کا کام کرنے والی، نیک اور اپنے اپنے شوہروں کے تابع ہوں”\"}],\"findings_complete\":true,\"passed\":false,\"score\":93}",
+    "content_bytes": 798,
+    "content_evidence_truncated": false,
+    "content_sha256": "c61ed9cd473b9e811d171d502820c7f2a9303d7a7b4f757deb8f033531d6a0d1",
+    "finish_reason": "stop",
+    "model": "gpt-6-luna",
+    "outcome": "structured_response",
+    "provider_failure": null,
+    "usage": {
+      "completion_tokens": 651,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 464,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 7638,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 6535,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 8289
+    }
+  },
+  "review_attempts": 1,
+  "stage": "review1",
+  "translation_attempts": 1
+}

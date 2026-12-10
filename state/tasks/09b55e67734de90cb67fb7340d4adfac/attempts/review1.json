@@ -1,0 +1,32 @@
+{
+  "received_at": "2026-12-10T07:23:14+00:00",
+  "response": {
+    "content": "{\"findings\":[{\"location\":\"Absatz 2\",\"severity\":\"major\",\"source_quote\":\"Everything besides this is self\",\"suggested_fix\":\"„Alles andere ist das eigene Ich, ist Einbildung, ist Ansehen, ist Eigenwille …“\",\"translation_quote\":\"Alles andere ist Selbstsucht, ist Einbildung, ist Anstand, ist Eigenwille\"}],\"findings_complete\":true,\"passed\":true,\"score\":96}",
+    "content_bytes": 357,
+    "content_evidence_truncated": false,
+    "content_sha256": "7d9d6955b66dba9c96149e268a63d909fe39197c62b8dd26b904f1b400a7b9c1",
+    "finish_reason": "stop",
+    "model": "gpt-6-luna",
+    "outcome": "structured_response",
+    "provider_failure": null,
+    "usage": {
+      "completion_tokens": 97,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 0,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 5163,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 4060,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 5260
+    }
+  },
+  "review_attempts": 1,
+  "stage": "review1",
+  "translation_attempts": 1
+}

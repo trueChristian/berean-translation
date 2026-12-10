@@ -1,0 +1,32 @@
+{
+  "received_at": "2026-12-10T07:23:22+00:00",
+  "response": {
+    "content": "{\"findings\":[{\"location\":\"Заключительные мысли, цитата из Евреям 12:12–13\",\"severity\":\"major\",\"source_quote\":\"“lift your drooping hands . . . so that what is lame . . . may be healed”\",\"suggested_fix\":\"Сохранить пропуски и напечатанный смысл цитаты, например: «поднимите опустившиеся руки… чтобы хромое… могло быть исцелено»; не добавлять слова, опущенные в источнике.\",\"translation_quote\":\"«Поднимите опустившиеся руки и ослабевшие колени, и ходите прямо ногами вашими, дабы хромлющее не совратилось, а лучше исправилось»\"},{\"location\":\"Заголовок «Роль библейского наставления в исцелении» и абзацы под ним\",\"severity\":\"major\",\"source_quote\":\"“The Role of Biblical Discipline in Healing”; “True discipline is not cold or mechanical—it is relational.”\",\"suggested_fix\":\"Заменить «наставление» в заголовке и там, где оно передаёт discipline, на формулировку о дисциплинарном воспитании или наказании, сохранив отдельно смысл relational — «основано на отношениях».\",\"translation_quote\":\"«Роль библейского наставления в исцелении»; «Настоящее наставление не бывает холодным или механическим — оно строится на отношениях»\"}],\"findings_complete\":true,\"passed\":false,\"score\":91}",
+    "content_bytes": 1796,
+    "content_evidence_truncated": false,
+    "content_sha256": "0e29989aafae1c23210c3708da6d5e5009f5bae6490c26e7661c3ec9e88d2e40",
+    "finish_reason": "stop",
+    "model": "gpt-6-luna",
+    "outcome": "structured_response",
+    "provider_failure": null,
+    "usage": {
+      "completion_tokens": 1155,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 813,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 9375,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 8272,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 10530
+    }
+  },
+  "review_attempts": 1,
+  "stage": "review1",
+  "translation_attempts": 1
+}

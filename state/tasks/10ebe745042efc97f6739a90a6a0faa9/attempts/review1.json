@@ -1,0 +1,32 @@
+{
+  "received_at": "2026-12-10T07:23:17+00:00",
+  "response": {
+    "content": "{\"findings\":[{\"location\":\"Estribillo, primera línea\",\"severity\":\"major\",\"source_quote\":\"Be it therefore to Thine handmaid, Lord according to Thy Word,\",\"suggested_fix\":\"Hágase, pues, en tu sierva, Señor, conforme a tu Palabra;\",\"translation_quote\":\"Que se haga, pues, con tu sierva, Señor, conforme a tu Palabra;\"}],\"findings_complete\":true,\"passed\":false,\"score\":93}",
+    "content_bytes": 371,
+    "content_evidence_truncated": false,
+    "content_sha256": "092f727e7bac9f036a5c72b0c9a43c2e5157f388672743ceb583c3c82813318d",
+    "finish_reason": "stop",
+    "model": "gpt-6-luna",
+    "outcome": "structured_response",
+    "provider_failure": null,
+    "usage": {
+      "completion_tokens": 1007,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 889,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 2521,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 1418,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 3528
+    }
+  },
+  "review_attempts": 1,
+  "stage": "review1",
+  "translation_attempts": 1
+}

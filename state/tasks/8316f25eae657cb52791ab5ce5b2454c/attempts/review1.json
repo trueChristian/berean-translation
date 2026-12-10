@@ -1,0 +1,32 @@
+{
+  "received_at": "2026-12-10T07:24:02+00:00",
+  "response": {
+    "content": "{\"findings\":[{\"location\":\"Bagian “5. Belilah didikan,” paragraf pertama\",\"severity\":\"minor\",\"source_quote\":\"“The first definition of instruction is ‘chastisement.’” / “But who likes chastisement?”\",\"suggested_fix\":\"Terjemahkan “chastisement” sebagai “pendisiplinan” atau “didikan”, misalnya: “Definisi pertama dari didikan adalah ‘pendisiplinan.’ ... Namun, siapa yang suka didisiplinkan?”\",\"translation_quote\":\"“Definisi pertama dari didikan adalah ‘hukuman.’” / “Namun, siapa yang suka dihukum?”\"}],\"findings_complete\":true,\"passed\":true,\"score\":98}",
+    "content_bytes": 599,
+    "content_evidence_truncated": false,
+    "content_sha256": "3a22ba1db1307f34f2952464163f62549d2343b90f4ffcf9ab3ef9157d95dea8",
+    "finish_reason": "stop",
+    "model": "gpt-6-luna",
+    "outcome": "structured_response",
+    "provider_failure": null,
+    "usage": {
+      "completion_tokens": 878,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 714,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 10570,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 9467,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 11448
+    }
+  },
+  "review_attempts": 1,
+  "stage": "review1",
+  "translation_attempts": 1
+}

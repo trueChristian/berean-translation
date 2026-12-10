@@ -5,7 +5,6 @@
   "autonomous_recovery": false,
   "base_html_sha256": null,
   "base_metadata_sha256": null,
-  "batch": "6ce64624b7c3496597aa03a0894aa4df",
   "campaign": "auto-725977ced2a7c5eebc4bb0c3fc8f43fbb49aa118d9149281493c80181b690ca7",
   "created_at": "2026-12-04T11:24:17+00:00",
   "events": [
@@ -28,10 +27,45 @@
         },
         "total_tokens": 8205
       }
+    },
+    {
+      "model": "gpt-6-luna",
+      "stage": "review1",
+      "usage": {
+        "completion_tokens": 1135,
+        "completion_tokens_details": {
+          "accepted_prediction_tokens": 0,
+          "audio_tokens": 0,
+          "reasoning_tokens": 715,
+          "rejected_prediction_tokens": 0
+        },
+        "prompt_tokens": 8559,
+        "prompt_tokens_details": {
+          "audio_tokens": 0,
+          "cache_write_tokens": 7456,
+          "cached_tokens": 1100
+        },
+        "total_tokens": 9694
+      }
     }
   ],
   "failure_kind": "structured_response",
-  "findings": [],
+  "findings": [
+    {
+      "location": "Paragrafo sotto “Insegnamenti sulla signoria di Cristo” che inizia «Non potete essere al servizio…»",
+      "severity": "major",
+      "source_quote": "“Your brokenness is a big part of your beauty. God can’t use your talents until you’re broken. The anointing is not going to be on your life until you’re broken . . .” ... “Brokenness is a mindset.” ... “many sought God on their knees for brokenness”",
+      "suggested_fix": "Sostituire qui «contrizione» con una resa di “brokenness” coerente con l’immagine spirituale del testo, ad esempio «cuore spezzato» o «umiltà davanti a Dio»; per “sought God ... for brokenness”, usare «cercare Dio chiedendogli un cuore spezzato».",
+      "translation_quote": "«La vostra contrizione è una parte importante della vostra bellezza. Dio non può usare i vostri talenti finché non sarete spezzati. L’unzione non sarà sulla vostra vita finché non sarete spezzati... La contrizione è una disposizione d’animo» ... «si sono inginocchiati per cercare Dio e chiedergli di spezzarli»."
+    },
+    {
+      "location": "Stesso paragrafo, frase conclusiva",
+      "severity": "minor",
+      "source_quote": "“Brother Dale’s message on brokenness stirred conviction in our hearts”",
+      "suggested_fix": "Sostituire «ha suscitato nei nostri cuori un profondo senso di colpa» con «ha suscitato nei nostri cuori un profondo senso di convinzione» o una resa equivalente di “conviction”.",
+      "translation_quote": "«Il messaggio del fratello Dale sulla contrizione ha suscitato nei nostri cuori un profondo senso di colpa»"
+    }
+  ],
   "id": "29939661b433b17a4b91a843c531cc91",
   "issue_id": "e782e138-2ae7-4159-adcb-8df536c52447",
   "language": "ita",
@@ -120,11 +154,13 @@
     }
   },
   "protected": false,
+  "quality_score": 92,
   "rejection_reason": "Audit the full candidate against the authoritative English and substantiate each finding",
   "review_attempts": 1,
   "review_model": "gpt-6-luna",
+  "review_model_actual": "gpt-6-luna",
   "source_snapshot": "state/sources/def553e09d6550f9956d488ea60b2c2f979cde290e40eba94ee730be6c1b8dc4.json",
-  "stage": "review1",
+  "stage": "correct",
   "stage_budget": {
     "initial_stage": "translate",
     "max_candidate_bytes": 120000,
@@ -138,7 +174,7 @@
     "total_reserved_usd": 0.08983,
     "version": 1
   },
-  "status": "in_batch",
+  "status": "queued",
   "translation_attempts": 1,
   "translation_key": "e22db095bb2ac3f790fe96b6354d8ce4fe9daf4998bdc7ca6f82521927cdab4d",
   "translation_model_actual": "gpt-6-luna"

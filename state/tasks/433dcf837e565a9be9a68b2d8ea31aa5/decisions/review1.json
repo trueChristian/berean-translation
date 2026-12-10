@@ -1,0 +1,21 @@
+{
+  "findings": [
+    {
+      "location": "시의 9연, 3행",
+      "severity": "major",
+      "source_quote": "Your stronger proofs divinely give, / And show me where the Christians live.",
+      "suggested_fix": "더 강력한 증거를 보여 주고, / 그리스도인들이 사는 곳을 내게 보여 다오.",
+      "translation_quote": "더 확실한 증거를 / 하나님께서 주셨음을 보이고, 그리스도인들이 사는 곳을 내게 보여 다오."
+    },
+    {
+      "location": "시의 3연, 3행",
+      "severity": "minor",
+      "source_quote": "They claim’d the grace, through Jesus given;",
+      "suggested_fix": "예수께서 주신 은혜를 붙들었네.",
+      "translation_quote": "예수께서 주신 은혜를 구했고,"
+    }
+  ],
+  "outcome": "quality_rejection",
+  "reason": null,
+  "stage": "review1"
+}

@@ -1,0 +1,38 @@
+{
+  "provenance": {
+    "model": "gpt-6-luna",
+    "request_id": "c07970e0-2eaf-4bfe-a80d-260657e8ee5a",
+    "response_id": "chatcmpl-EtSAZsP9AwdipXmoGIak4KSYhRxhQ",
+    "usage": {
+      "completion_tokens": 959,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 854,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 4834,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 3731,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 5793
+    }
+  },
+  "received_at": "2026-12-10T07:24:03+00:00",
+  "result": {
+    "findings": [
+      {
+        "location": "Poem stanza beginning “In them let all mankind behold”",
+        "severity": "major",
+        "source_quote": "Mighty their envious woes to move,",
+        "suggested_fix": "وليكونوا أقوياء في تحريك أعدائهم الحاسدين،",
+        "translation_quote": "ولتثر أحزانهم الحاسدين،"
+      }
+    ],
+    "findings_complete": true,
+    "passed": false,
+    "score": 92
+  }
+}

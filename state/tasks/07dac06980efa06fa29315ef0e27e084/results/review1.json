@@ -1,0 +1,45 @@
+{
+  "provenance": {
+    "model": "gpt-6-luna",
+    "request_id": "5529aadc-af4a-4c37-bbe6-36555469a2db",
+    "response_id": "chatcmpl-EtS9hs1AgspFgD82ge6cftUAn2Y9F",
+    "usage": {
+      "completion_tokens": 543,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 396,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 1922,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 819,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 2465
+    }
+  },
+  "received_at": "2026-12-10T07:23:13+00:00",
+  "result": {
+    "findings": [
+      {
+        "location": "Paragraf 2, seruan sang kakak",
+        "severity": "minor",
+        "source_quote": "“Johnny, cling close to the rock!”",
+        "suggested_fix": "“Johnny, berpeganglah erat pada batu!”",
+        "translation_quote": "“Johnny, rapatlah ke batu!”"
+      },
+      {
+        "location": "Paragraf 3",
+        "severity": "minor",
+        "source_quote": "“by the One who is the strong arm”",
+        "suggested_fix": "“oleh Dia yang memiliki tangan perkasa”",
+        "translation_quote": "“oleh Dia yang adalah lengan yang kuat”"
+      }
+    ],
+    "findings_complete": true,
+    "passed": true,
+    "score": 97
+  }
+}

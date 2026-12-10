@@ -1,0 +1,14 @@
+{
+  "findings": [
+    {
+      "location": "Poem paragraph beginning “Love is the watchword on the decks”",
+      "severity": "major",
+      "source_quote": "Love is the watchword on the decks;",
+      "suggested_fix": "عرشوں کو عرشے سے بدلیں، مثلاً: «عرشے پر محبت ہی ان کا نعرہ ہے؛»",
+      "translation_quote": "عرشوں پر محبت ہی ان کا نعرہ ہے؛"
+    }
+  ],
+  "outcome": "quality_rejection",
+  "reason": null,
+  "stage": "review1"
+}

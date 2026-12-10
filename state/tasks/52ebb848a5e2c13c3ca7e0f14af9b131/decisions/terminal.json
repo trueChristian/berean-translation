@@ -1,0 +1,21 @@
+{
+  "findings": [
+    {
+      "location": "Article, paragraph beginning “Uiteindelijk hadden de Duitse Baptisten er genoeg van.”",
+      "severity": "minor",
+      "source_quote": "“a bank barn between Rothsville and Akron, PA”",
+      "suggested_fix": "Vervang „in een schuur met dwarsbalken tussen Rothsville en Akron” door „in een bank barn (een schuur tegen een helling) tussen Rothsville en Akron” om het specifieke gebouwtype te behouden.",
+      "translation_quote": "“in een schuur met dwarsbalken tussen Rothsville en Akron”"
+    },
+    {
+      "location": "Article, same paragraph",
+      "severity": "minor",
+      "source_quote": "“They laid a split rail on the barn hill”",
+      "suggested_fix": "Vervang „een gespleten rail” door „een gespleten hekpaal” of „een gespleten houten paal”.",
+      "translation_quote": "“Zij legden een gespleten rail op de heuvel bij de schuur”"
+    }
+  ],
+  "outcome": "complete",
+  "reason": null,
+  "stage": "terminal"
+}

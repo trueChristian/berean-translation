@@ -1,0 +1,28 @@
+{
+  "findings": [
+    {
+      "location": "الفقرة التي تبدأ «أحبي الأب أو الزوج»",
+      "severity": "major",
+      "source_quote": "Love the father/husband God placed over you.",
+      "suggested_fix": "أحبي الأب أو الزوج الذي وضعه الله فوقكِ.",
+      "translation_quote": "أحبي الأب أو الزوج الذي أقامه الله عليكِ."
+    },
+    {
+      "location": "الفقرة التي تبدأ «اجعلي أوقات الانتظار»",
+      "severity": "major",
+      "source_quote": "Let the dross of your own heart fall away",
+      "suggested_fix": "دعي زغل قلبكِ أنتِ يتلاشى",
+      "translation_quote": "دعي خبث قلبكِ يتلاشى"
+    },
+    {
+      "location": "الفقرة التي تبدأ «نعم، في الواقع»",
+      "severity": "major",
+      "source_quote": "There will be a never-ending desire to have him step up to the plate",
+      "suggested_fix": "وستظل هناك رغبة لا تنتهي في أن ينهض ويتحمل مسؤولياته",
+      "translation_quote": "وستظل الرغبة في أن ينهض ويتحمل مسؤوليته بلا نهاية"
+    }
+  ],
+  "outcome": "quality_rejection",
+  "reason": null,
+  "stage": "review1"
+}

@@ -1,0 +1,21 @@
+{
+  "findings": [
+    {
+      "location": "Paragraph beginning “בשנת 1679”",
+      "severity": "major",
+      "source_quote": "“In 1679, a son was born to a stable, wealthy grain miller in Schriesheim, Germany. This man, a member of the Reformed Church, was named Alexander Mack.”",
+      "suggested_fix": "Clarify that Alexander Mack was the son born to the miller, for example: “בשנת 1679 נולד בן לטוחן תבואה אמיד ומבוסס בשאריסהיים שבגרמניה. הבן הזה, שהיה חבר בכנסייה הרפורמית, נקרא אלכסנדר מאק.”",
+      "translation_quote": "“בשנת 1679 נולד בן לטוחן תבואה אמיד ומבוסס בשאריסהיים שבגרמניה. שמו של האיש, שהיה חבר בכנסייה הרפורמית, היה אלכסנדר מאק.”"
+    },
+    {
+      "location": "Paragraph beginning “חברי המנזר לבשו”",
+      "severity": "minor",
+      "source_quote": "“The single members lay down to rest on their wooden pillows and bench beds from 9:00 PM to midnight.”",
+      "suggested_fix": "Preserve the printed PM period, for example: “החברים הרווקים נשכבו לנוח על כריות העץ שלהם ובמיטות הספסל משעה 9:00 בערב עד חצות.”",
+      "translation_quote": "“החברים הרווקים נשכבו לנוח על כריות העץ שלהם ובמיטות הספסל משעה 9:00 עד חצות.”"
+    }
+  ],
+  "outcome": "quality_rejection",
+  "reason": null,
+  "stage": "review1"
+}

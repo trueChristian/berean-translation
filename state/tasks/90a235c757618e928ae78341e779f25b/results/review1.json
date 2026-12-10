@@ -1,0 +1,38 @@
+{
+  "provenance": {
+    "model": "gpt-6-luna",
+    "request_id": "29b175c5-3401-4555-b250-b0847a064d15",
+    "response_id": "chatcmpl-EtS9zV0M50lTzHb7aQo3gYuYBsHPs",
+    "usage": {
+      "completion_tokens": 731,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 582,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 9476,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 8373,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 10207
+    }
+  },
+  "received_at": "2026-12-10T07:24:08+00:00",
+  "result": {
+    "findings": [
+      {
+        "location": "Stycket under ”Barns dubbla natur” som börjar ”För det andra har ditt barn…”",
+        "severity": "minor",
+        "source_quote": "“a nature with a tendency toward foolishness and naughtiness”",
+        "suggested_fix": "Ändra ”dårskap och olydnad” till exempelvis ”dårskap och busighet” för att återge ”naughtiness” utan att precisera det som olydnad.",
+        "translation_quote": "”med en benägenhet för dårskap och olydnad”"
+      }
+    ],
+    "findings_complete": true,
+    "passed": true,
+    "score": 99
+  }
+}

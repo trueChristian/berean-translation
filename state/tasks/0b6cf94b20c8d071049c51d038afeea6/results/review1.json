@@ -1,0 +1,45 @@
+{
+  "provenance": {
+    "model": "gpt-6-luna",
+    "request_id": "216b69c0-d1ed-4e11-8e9e-97edc25fb227",
+    "response_id": "chatcmpl-EtSA4BIJgBoTeTtje4bWX8A0qmV41",
+    "usage": {
+      "completion_tokens": 648,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 424,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 8983,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 7880,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 9631
+    }
+  },
+  "received_at": "2026-12-10T07:23:15+00:00",
+  "result": {
+    "findings": [
+      {
+        "location": "Why Adopted Children Often Feel They Don’t Belong; paragraph 1",
+        "severity": "minor",
+        "source_quote": "“possibly with different cultural, genetic, or temperamental backgrounds”",
+        "suggested_fix": "Replace “een andere culturele, genetische of temperamentvolle achtergrond” with “een andere culturele of genetische achtergrond, of een ander temperament” to convey the differences in temperament naturally.",
+        "translation_quote": "“mogelijk met een andere culturele, genetische of temperamentvolle achtergrond”"
+      },
+      {
+        "location": "What Is Reactive Attachment Disorder?; paragraph 1, and The Adoption Dynamic: More Than Just a New Family; paragraph 2",
+        "severity": "minor",
+        "source_quote": "“inconsistent caregiving”; “inconsistent care”",
+        "suggested_fix": "Consider replacing “inconsistente zorg” in both locations with “wisselende zorg” or “onvoorspelbare zorg” for more idiomatic Dutch.",
+        "translation_quote": "“inconsistente zorg”"
+      }
+    ],
+    "findings_complete": true,
+    "passed": true,
+    "score": 98
+  }
+}

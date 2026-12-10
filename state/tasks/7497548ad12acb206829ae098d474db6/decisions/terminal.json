@@ -1,0 +1,21 @@
+{
+  "findings": [
+    {
+      "location": "HTML, paragraph beginning “Fast jedes Lied”",
+      "severity": "minor",
+      "source_quote": "Songs that are actual Scripture verses set to music",
+      "suggested_fix": "Auch Lieder, bei denen tatsächliche Bibelverse vertont wurden, helfen, meinen Sinn und mein Herz neu auszurichten.",
+      "translation_quote": "Lieder, deren Melodien mit tatsächlichen Bibelversen unterlegt sind"
+    },
+    {
+      "location": "HTML, paragraph beginning “Ich versuche auch, darauf zu achten”",
+      "severity": "minor",
+      "source_quote": "during the children’s message",
+      "suggested_fix": "während der Ansprache für die Kinder",
+      "translation_quote": "während der Kinderandacht"
+    }
+  ],
+  "outcome": "complete",
+  "reason": null,
+  "stage": "terminal"
+}

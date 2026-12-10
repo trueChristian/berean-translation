@@ -1,0 +1,45 @@
+{
+  "provenance": {
+    "model": "gpt-6-luna",
+    "request_id": "0c7b1264-ad12-429d-bfcb-04e3d493ca21",
+    "response_id": "chatcmpl-EtSA6MW0165aFW6yCoOIEEBfowmJL",
+    "usage": {
+      "completion_tokens": 935,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 740,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 6889,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 5786,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 7824
+    }
+  },
+  "received_at": "2026-12-10T07:23:41+00:00",
+  "result": {
+    "findings": [
+      {
+        "location": "HTML, paragraph beginning “Preschoolers will probably not memorize…”",
+        "severity": "minor",
+        "source_quote": "They will understand what they are saying/singing better as they grow.",
+        "suggested_fix": "Watayaelewa vizuri zaidi wanapokua yale wanayosema/wanayoimba.",
+        "translation_quote": "Watakayo yasemayo/wayaimbayo watayaelewa zaidi wanapokua."
+      },
+      {
+        "location": "HTML, final biographical paragraph",
+        "severity": "minor",
+        "source_quote": "in assisting others in their congregation with homeschooling",
+        "suggested_fix": "katika kuwasaidia watu wengine wa kusanyiko lao kuwafundisha watoto wao nyumbani",
+        "translation_quote": "kuwasaidia watu wengine katika kusanyiko lao kwa elimu ya nyumbani"
+      }
+    ],
+    "findings_complete": true,
+    "passed": true,
+    "score": 97
+  }
+}

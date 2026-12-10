@@ -1,0 +1,38 @@
+{
+  "provenance": {
+    "model": "gpt-6-luna",
+    "request_id": "ae864cdd-1477-42dd-a39c-d269b3cb3125",
+    "response_id": "chatcmpl-EtS9OEie9zrSFo4BbQJIX4c8ASoBm",
+    "usage": {
+      "completion_tokens": 908,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 687,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 25938,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 24835,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 26846
+    }
+  },
+  "received_at": "2026-12-10T07:23:42+00:00",
+  "result": {
+    "findings": [
+      {
+        "location": "Proverbi 24:11-12, citazione",
+        "severity": "major",
+        "source_quote": "“If thou forbear to deliver them that are drawn unto death ... and those that are ready to be slain; If thou sayest, Behold, we knew it not.”",
+        "suggested_fix": "Rendi la citazione come condizionale, per esempio: «Se ti astieni dal liberare quelli che sono trascinati alla morte e quelli che vacillano verso il massacro, se dici: “Ecco, non lo sapevamo”»; evita l’imperativo «Libera» che cambia la forma e il senso del passo.",
+        "translation_quote": "«Libera quelli che sono trascinati alla morte [...] e salva quelli che vacillano verso il massacro; se dici: “Ecco, non lo sapevamo”»."
+      }
+    ],
+    "findings_complete": true,
+    "passed": false,
+    "score": 92
+  }
+}

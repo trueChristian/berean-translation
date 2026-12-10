@@ -1,0 +1,14 @@
+{
+  "findings": [
+    {
+      "location": "HTML, poem stanza 1, line 4",
+      "severity": "minor",
+      "source_quote": "I heard it and heard it, again and again.",
+      "suggested_fix": "ich hörte es, immer wieder und wieder.",
+      "translation_quote": "ich hörte davon, immer wieder und wieder."
+    }
+  ],
+  "outcome": "complete",
+  "reason": null,
+  "stage": "terminal"
+}

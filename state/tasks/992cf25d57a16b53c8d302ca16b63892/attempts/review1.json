@@ -1,0 +1,32 @@
+{
+  "received_at": "2026-12-10T07:24:11+00:00",
+  "response": {
+    "content": "{\"findings\":[{\"location\":\"HTML blockquote, sentence 2\",\"severity\":\"major\",\"source_quote\":\"an all-knowing, unfailing Father\",\"suggested_fix\":\"«έναν παντογνώστη Πατέρα, που δεν αποτυγχάνει ποτέ»\",\"translation_quote\":\"έναν παντογνώστη και αλάνθαστο Πατέρα\"}],\"findings_complete\":true,\"passed\":false,\"score\":93}",
+    "content_bytes": 384,
+    "content_evidence_truncated": false,
+    "content_sha256": "6e5c470ed83f170bcc853a8dbbaa3439ba89702ecc4add1bb680e039fa805994",
+    "finish_reason": "stop",
+    "model": "gpt-6-luna",
+    "outcome": "structured_response",
+    "provider_failure": null,
+    "usage": {
+      "completion_tokens": 429,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 326,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 2043,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 940,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 2472
+    }
+  },
+  "review_attempts": 1,
+  "stage": "review1",
+  "translation_attempts": 1
+}

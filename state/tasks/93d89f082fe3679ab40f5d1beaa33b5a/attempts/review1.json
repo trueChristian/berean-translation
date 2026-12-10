@@ -1,0 +1,32 @@
+{
+  "received_at": "2026-12-10T07:24:09+00:00",
+  "response": {
+    "content": "{\"findings\":[{\"location\":\"HTML, final paragraph\",\"severity\":\"major\",\"source_quote\":\"“any particular value which the Lord already has, or is seeking to have, in us” / “that particular value might not be possible”\",\"suggested_fix\":\"Byt i båda leden ut ”uppgift” mot ”värde” eller ”egenskap”: exempelvis ”varje särskilt värde som Herren redan har i oss eller söker få fram i oss” och ”just det värdet kanske inte skulle vara möjligt”.\",\"translation_quote\":\"“varje särskild uppgift som Herren redan har gett oss eller söker ge oss” / “just den uppgiften kanske inte skulle vara möjlig”\"}],\"findings_complete\":true,\"passed\":false,\"score\":93}",
+    "content_bytes": 683,
+    "content_evidence_truncated": false,
+    "content_sha256": "139c9a3b4c3061aeff385ad951183ebd318120815ec1bdf15f531f84e2c68510",
+    "finish_reason": "stop",
+    "model": "gpt-6-luna",
+    "outcome": "structured_response",
+    "provider_failure": null,
+    "usage": {
+      "completion_tokens": 757,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 578,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 5404,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 4301,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 6161
+    }
+  },
+  "review_attempts": 1,
+  "stage": "review1",
+  "translation_attempts": 1
+}

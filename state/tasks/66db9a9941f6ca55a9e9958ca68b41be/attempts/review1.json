@@ -1,0 +1,32 @@
+{
+  "received_at": "2026-12-10T07:23:51+00:00",
+  "response": {
+    "content": "{\"findings\":[{\"location\":\"§ «Μη συμμόρφωση με τον κόσμο», παράγραφος για την οπτική ψυχαγωγία\",\"severity\":\"major\",\"source_quote\":\"“‘Amuse’ means ‘not to think.’”\",\"suggested_fix\":\"<em>«Η λέξη “amuse” σημαίνει “δεν σκέφτομαι”».</em>\",\"translation_quote\":\"<em>«Το “διασκεδάζω” σημαίνει “δεν σκέφτομαι”».</em>\"},{\"location\":\"§ «Διδασκαλία για την κυριότητα του Κυρίου», τελευταία παράγραφος\",\"severity\":\"major\",\"source_quote\":\"“Satan’s first step was to get Jesus to hear Satan’s voice and to do what He could never prove wrong by Scripture.”\",\"suggested_fix\":\"«Το πρώτο βήμα του Σατανά ήταν να κάνει τον Ιησού να ακούσει τη φωνή του Σατανά και να κάνει κάτι που δεν θα μπορούσε ποτέ να αποδείξει ότι ήταν σωστό με βάση τη Γραφή.»\",\"translation_quote\":\"«Το πρώτο βήμα του Σατανά ήταν να κάνει τον Ιησού να ακούσει τη φωνή του Σατανά και να κάνει κάτι που δεν θα μπορούσε ποτέ να αποδείξει ότι ήταν λάθος με βάση τη Γραφή.»\"},{\"location\":\"§ «Διδασκαλία για την κυριότητα του Κυρίου», τελευταία παράγραφος\",\"severity\":\"major\",\"source_quote\":\"“Drift takes time before it takes toll.”\",\"suggested_fix\":\"«Η παρέκκλιση χρειάζεται χρόνο προτού αρχίσει να έχει συνέπειες.»\",\"translation_quote\":\"«Χρειάζεται χρόνος για να φανεί το τίμημα της παρέκκλισης.»\"},{\"location\":\"§ «Διδασκαλία για την κυριότητα του Κυρίου», τελευταία παράγραφος\",\"severity\":\"major\",\"source_quote\":\"“Does it perfect holiness in the fear of God?”\",\"suggested_fix\":\"«Καλλιεργεί την αγιότητα μέσα στον φόβο του Θεού;»\",\"translation_quote\":\"«Τελειοποιεί την αγιότητα με φόβο Θεού;»\"}],\"findings_complete\":true,\"passed\":false,\"score\":91}",
+    "content_bytes": 2375,
+    "content_evidence_truncated": false,
+    "content_sha256": "0c10bc3257dd6b0cc5b28d78e764896a41164a1033aafc724d2fca42b9cb9ac6",
+    "finish_reason": "stop",
+    "model": "gpt-6-luna",
+    "outcome": "structured_response",
+    "provider_failure": null,
+    "usage": {
+      "completion_tokens": 505,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 0,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 10266,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 9163,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 10771
+    }
+  },
+  "review_attempts": 1,
+  "stage": "review1",
+  "translation_attempts": 1
+}

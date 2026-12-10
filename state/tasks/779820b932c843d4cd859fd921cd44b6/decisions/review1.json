@@ -1,0 +1,14 @@
+{
+  "findings": [
+    {
+      "location": "Final paragraph, magazine title",
+      "severity": "major",
+      "source_quote": "this issue of The Heartbeat of the Remnant!",
+      "suggested_fix": "Είθε η καρδιά σας να αναπτερωθεί με αυτό το τεύχος του <em>Ο Παλμός του Πιστού Υπολοίπου!</em> ~Αδελφός Dean",
+      "translation_quote": "αυτό το τεύχος του <em>Ο Παλμός της Υπόλοιπης Εκκλησίας!</em>"
+    }
+  ],
+  "outcome": "quality_rejection",
+  "reason": null,
+  "stage": "review1"
+}

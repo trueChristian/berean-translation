@@ -1,0 +1,38 @@
+{
+  "provenance": {
+    "model": "gpt-6-luna",
+    "request_id": "a960d2ca-8d54-4540-98bd-6d85965caed2",
+    "response_id": "chatcmpl-EtSADgXHe8rJEjlaR7azIk8WXDoAh",
+    "usage": {
+      "completion_tokens": 894,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 796,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 6892,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 5789,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 7786
+    }
+  },
+  "received_at": "2026-12-10T07:23:12+00:00",
+  "result": {
+    "findings": [
+      {
+        "location": "最后一段",
+        "severity": "minor",
+        "source_quote": "Let us lay down our lives, our opinions, our sins",
+        "suggested_fix": "让我们献上自己的生命，放下自己的意见和罪，",
+        "translation_quote": "让我们献上自己的生命、意见和罪"
+      }
+    ],
+    "findings_complete": true,
+    "passed": true,
+    "score": 97
+  }
+}

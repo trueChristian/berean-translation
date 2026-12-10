@@ -1,0 +1,32 @@
+{
+  "received_at": "2026-12-10T07:23:25+00:00",
+  "response": {
+    "content": "{\"findings\":[{\"location\":\"Kathleen’s testimony, paragraph beginning “Ik ben mijn Heer zo dankbaar”\",\"severity\":\"minor\",\"source_quote\":\"“How He sustains me! How He carries me!”\",\"suggested_fix\":\"“Wat ondersteunt Hij mij! Wat draagt Hij mij!”\",\"translation_quote\":\"“Wat onderhoudt Hij mij! Wat draagt Hij mij!”\"},{\"location\":\"Mark’s testimony, final paragraph\",\"severity\":\"minor\",\"source_quote\":\"“I thank the Lord that He put it into my heart to ask David Cooper for forgiveness”\",\"suggested_fix\":\"“Ik dank de Heer dat Hij het in mijn hart legde om David Cooper om vergeving te vragen”\",\"translation_quote\":\"“Ik dank de Heer dat Hij het in mijn hart legde David Cooper om vergeving te vragen”\"},{\"location\":\"Scripture references throughout the article, including 1 Pe. 5:12, Ro. 7:2-3, Lu. 16:18, and He. 4:12\",\"severity\":\"minor\",\"source_quote\":\"“1 Pe. 5:12”; “Ro. 7:2-3”; “Lu. 16:18”; “He. 4:12”\",\"suggested_fix\":\"Use conventional Dutch book abbreviations, for example “1 Petr. 5:12”, “Rom. 7:2-3”, “Luk. 16:18” and “Hebr. 4:12”, preserving all chapter and verse numbers.\",\"translation_quote\":\"“1 Pe. 5:12”; “Ro. 7:2-3”; “Lu. 16:18”; “He. 4:12”\"}],\"findings_complete\":true,\"passed\":true,\"score\":97}",
+    "content_bytes": 1277,
+    "content_evidence_truncated": false,
+    "content_sha256": "5c9e101b5a9fd8af9463ad59194037ee57f6804ce75ad56e23b71a5b06219ecb",
+    "finish_reason": "stop",
+    "model": "gpt-6-luna",
+    "outcome": "structured_response",
+    "provider_failure": null,
+    "usage": {
+      "completion_tokens": 1221,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 840,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 14522,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 13419,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 15743
+    }
+  },
+  "review_attempts": 1,
+  "stage": "review1",
+  "translation_attempts": 1
+}

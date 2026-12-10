@@ -5,7 +5,6 @@
   "autonomous_recovery": false,
   "base_html_sha256": null,
   "base_metadata_sha256": null,
-  "batch": "6ce64624b7c3496597aa03a0894aa4df",
   "campaign": "auto-725977ced2a7c5eebc4bb0c3fc8f43fbb49aa118d9149281493c80181b690ca7",
   "created_at": "2026-12-04T11:24:17+00:00",
   "events": [
@@ -28,10 +27,38 @@
         },
         "total_tokens": 4256
       }
+    },
+    {
+      "model": "gpt-6-luna",
+      "stage": "review1",
+      "usage": {
+        "completion_tokens": 824,
+        "completion_tokens_details": {
+          "accepted_prediction_tokens": 0,
+          "audio_tokens": 0,
+          "reasoning_tokens": 497,
+          "rejected_prediction_tokens": 0
+        },
+        "prompt_tokens": 4610,
+        "prompt_tokens_details": {
+          "audio_tokens": 0,
+          "cache_write_tokens": 3507,
+          "cached_tokens": 1100
+        },
+        "total_tokens": 5434
+      }
     }
   ],
   "failure_kind": "structured_response",
-  "findings": [],
+  "findings": [
+    {
+      "location": "HTML, paragraph beginning “The shadow of the Lord!”",
+      "severity": "major",
+      "source_quote": "“A shadow is the representation which anything makes of itself. If you hold your hand between a light and the wall, there will be a shadow, or a representation of your hand on the wall. The shadow of God is the representation of God. To represent is to show, to exhibit, to bring into sight.”",
+      "suggested_fix": "Vervang “weerkaatsing” in hierdie beeldspraak met “beeld” of “afbeelding”, byvoorbeeld: “’n Skaduwee is die beeld wat iets van homself vorm. As jy jou hand tussen ’n lig en die muur hou, sal daar ’n skaduwee wees, of ’n beeld van jou hand op die muur. Die skaduwee van God is ’n beeld van God. Om uit te beeld, beteken om te toon, te vertoon, sigbaar te maak.”",
+      "translation_quote": "“’n Skaduwee is die weerkaatsing wat enigiets van homself maak. As jy jou hand tussen ’n lig en die muur hou, sal daar ’n skaduwee wees, of ’n weerkaatsing van jou hand op die muur. Die skaduwee van God is ’n weerkaatsing van God. Om te weerkaats, beteken om te toon, te vertoon, sigbaar te maak.”"
+    }
+  ],
   "id": "99d216e315df39f1c721e27903f78db7",
   "issue_id": "e4a7fc78-9aac-5bb1-9566-12c2a6c03eff",
   "language": "afr",
@@ -120,11 +147,13 @@
     }
   },
   "protected": false,
+  "quality_score": 92,
   "rejection_reason": "Audit the full candidate against the authoritative English and substantiate each finding",
   "review_attempts": 1,
   "review_model": "gpt-6-luna",
+  "review_model_actual": "gpt-6-luna",
   "source_snapshot": "state/sources/e813598f9d590a6f2981a2f3e359b79e1ba35c96e56f8d03caaeda6514d6b661.json",
-  "stage": "review1",
+  "stage": "correct",
   "stage_budget": {
     "initial_stage": "translate",
     "max_candidate_bytes": 120000,
@@ -138,7 +167,7 @@
     "total_reserved_usd": 0.087434,
     "version": 1
   },
-  "status": "in_batch",
+  "status": "queued",
   "translation_attempts": 1,
   "translation_key": "bbdca49608c4cac66fec2e51f6f2fdba2c100e777f9f8acb35f98506f6a62069",
   "translation_model_actual": "gpt-6-luna"

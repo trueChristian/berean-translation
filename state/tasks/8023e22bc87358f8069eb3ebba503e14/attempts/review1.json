@@ -1,0 +1,32 @@
+{
+  "received_at": "2026-12-10T07:24:00+00:00",
+  "response": {
+    "content": "{\"findings\":[{\"location\":\"Paragraf yang dimulai “Kedua, Tuhan tidak meminta lebih...”\",\"severity\":\"minor\",\"source_quote\":\"“ONLY positive, definite, and persisted-in unbelief and disobedience...”\",\"suggested_fix\":\"Ganti “ketidakpercayaan dan ketidaktaatan yang positif, disengaja, dan terus-menerus” menjadi “ketidakpercayaan dan ketidaktaatan yang nyata, tegas, dan terus-menerus” agar makna positive dan definite lebih alami dalam Bahasa Indonesia.\",\"translation_quote\":\"“HANYA ketidakpercayaan dan ketidaktaatan yang positif, disengaja, dan terus-menerus...”\"}],\"findings_complete\":true,\"passed\":true,\"score\":98}",
+    "content_bytes": 634,
+    "content_evidence_truncated": false,
+    "content_sha256": "033c6c11c8cf7da289fcb5c873a139b52aee3395ebcad15331f1b999fd440e93",
+    "finish_reason": "stop",
+    "model": "gpt-6-luna",
+    "outcome": "structured_response",
+    "provider_failure": null,
+    "usage": {
+      "completion_tokens": 818,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 643,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 5403,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 4300,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 6221
+    }
+  },
+  "review_attempts": 1,
+  "stage": "review1",
+  "translation_attempts": 1
+}

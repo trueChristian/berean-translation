@@ -1,0 +1,14 @@
+{
+  "findings": [
+    {
+      "location": "HTML, quoted letter, paragraph beginning “Please add my name”",
+      "severity": "minor",
+      "source_quote": "“sound, serious literature”",
+      "suggested_fix": "«здравое, серьёзное назидательное чтение»",
+      "translation_quote": "«здравомысленная, серьёзная литература»"
+    }
+  ],
+  "outcome": "complete",
+  "reason": null,
+  "stage": "terminal"
+}

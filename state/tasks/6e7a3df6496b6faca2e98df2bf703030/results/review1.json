@@ -1,0 +1,38 @@
+{
+  "provenance": {
+    "model": "gpt-6-luna",
+    "request_id": "5974ee72-2d57-42b7-8534-1359a1e5a3db",
+    "response_id": "chatcmpl-EtS9MIDE4ZqshF1fOORZk8u3CbVvP",
+    "usage": {
+      "completion_tokens": 554,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 450,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 2023,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 920,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 2577
+    }
+  },
+  "received_at": "2026-12-10T07:23:54+00:00",
+  "result": {
+    "findings": [
+      {
+        "location": "HTML, first paragraph",
+        "severity": "minor",
+        "source_quote": "This the child did easily, till he had removed the whole pile.",
+        "suggested_fix": "«Dette klarte barnet lett, helt til det hadde fjernet hele stabelen.»",
+        "translation_quote": "Dette gjorde barnet lett, helt til det hadde fjernet hele stabelen."
+      }
+    ],
+    "findings_complete": true,
+    "passed": true,
+    "score": 98
+  }
+}

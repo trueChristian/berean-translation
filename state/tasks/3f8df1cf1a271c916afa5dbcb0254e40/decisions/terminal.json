@@ -1,0 +1,21 @@
+{
+  "findings": [
+    {
+      "location": "Параграф «Предостережения Ветхого Завета», цитата из Притчей 24:11–12",
+      "severity": "minor",
+      "source_quote": "“If thou forbear to deliver them that are drawn unto death [and I have just given you some of those accounts] and those that are ready to be slain”",
+      "suggested_fix": "Добавить пропущенное пояснение в скобках, например: «[и я только что привёл несколько таких примеров]».",
+      "translation_quote": "«Спасай взятых на смерть, и неужели откажешься от обречённых на убиение?»"
+    },
+    {
+      "location": "Параграф «Золотое правило»",
+      "severity": "minor",
+      "source_quote": "“some rich teenager could have saved your life if she hadn’t needed that sixth pair of shoes”",
+      "suggested_fix": "Заменить на «какая-нибудь богатая девушка-подросток могла бы спасти вам жизнь, если бы ей не понадобилась шестая пара обуви».",
+      "translation_quote": "«какая-то богатая подросток могла бы спасти вам жизнь, если бы ей не понадобилась шестая пара обуви»"
+    }
+  ],
+  "outcome": "complete",
+  "reason": null,
+  "stage": "terminal"
+}

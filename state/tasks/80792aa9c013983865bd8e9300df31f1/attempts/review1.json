@@ -1,0 +1,32 @@
+{
+  "received_at": "2026-12-10T07:24:01+00:00",
+  "response": {
+    "content": "{\"findings\":[{\"location\":\"HTML, second blockquote paragraph\",\"severity\":\"minor\",\"source_quote\":\"Herein lies the real place of Christian scholarship.\",\"suggested_fix\":\"Hierin lê die werklike rol van Christelike geleerdheid.\",\"translation_quote\":\"Hierin lê die werklike bestaansrede van Christelike geleerdheid.\"}],\"findings_complete\":true,\"passed\":true,\"score\":98}",
+    "content_bytes": 365,
+    "content_evidence_truncated": false,
+    "content_sha256": "2b63ee5ffe058d329657f02efa9ebcca34818eff17ee214a0a2b7c4751cf1b3f",
+    "finish_reason": "stop",
+    "model": "gpt-6-luna",
+    "outcome": "structured_response",
+    "provider_failure": null,
+    "usage": {
+      "completion_tokens": 435,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 338,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 1758,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 655,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 2193
+    }
+  },
+  "review_attempts": 1,
+  "stage": "review1",
+  "translation_attempts": 1
+}

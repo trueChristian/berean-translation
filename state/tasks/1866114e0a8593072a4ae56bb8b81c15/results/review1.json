@@ -1,0 +1,45 @@
+{
+  "provenance": {
+    "model": "gpt-6-luna",
+    "request_id": "3a0141f8-b8af-4284-bcd0-bc01c5f9aaca",
+    "response_id": "chatcmpl-EtSA8GAsnkAMM3auzgwboSkIjjFql",
+    "usage": {
+      "completion_tokens": 1076,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 867,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 4825,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 3722,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 5901
+    }
+  },
+  "received_at": "2026-12-10T07:23:21+00:00",
+  "result": {
+    "findings": [
+      {
+        "location": "Poem, stanza beginning “Join every soul”",
+        "severity": "major",
+        "source_quote": "“Now, Lord, the glorious fullness give. / And all in all for ever live!”",
+        "suggested_fix": "“Sasa, Bwana, tupe utimilifu mtukufu. / Na uishi ndani yetu sote milele!”",
+        "translation_quote": "“Sasa, Bwana, tupe utimilifu mtukufu. / Na tuishi ndani ya yote milele!”"
+      },
+      {
+        "location": "Poem, stanza beginning “Lord, if I now thy drawings feel”",
+        "severity": "major",
+        "source_quote": "“Confirm the prayer, the seal impart,”",
+        "suggested_fix": "“Thibitisha ombi hili, unipe muhuri,”",
+        "translation_quote": "“Thibitisha ombi hili, nitoe muhuri,”"
+      }
+    ],
+    "findings_complete": true,
+    "passed": false,
+    "score": 93
+  }
+}

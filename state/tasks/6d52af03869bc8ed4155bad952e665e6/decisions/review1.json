@@ -1,0 +1,21 @@
+{
+  "findings": [
+    {
+      "location": "Paragraphs 2, 10, 11, and 12",
+      "severity": "major",
+      "source_quote": "“a group of radical Christians”; “a community was birthed that became an oasis of radical Christian living”; “these radical groups”; “other radical movements”",
+      "suggested_fix": "In these instances, replace “মৌলবাদী” with wording that conveys radical/committed Christian practice without implying fundamentalism, such as “প্রচলিত ধারার বাইরে” or “আমূল” as contextually appropriate. For example: “আমূল খ্রিস্টীয় জীবনযাপনের মরূদ্যান” and “এই ধরনের আমূলপন্থী গোষ্ঠী।”",
+      "translation_quote": "“মৌলবাদী খ্রিস্টান”; “মৌলবাদী খ্রিস্টীয় জীবনযাপনের মরূদ্যান”; “মৌলবাদী গোষ্ঠী”; “মৌলবাদী আন্দোলন”"
+    },
+    {
+      "location": "Quote beginning “In their ‘brotherly agreement’”",
+      "severity": "major",
+      "source_quote": "“be involved with astrology, witchcraft, or alchemy”",
+      "suggested_fix": "Replace “রসায়নচর্চায়” with “আলকেমি চর্চায়” so the specific historical practice of alchemy is not changed into chemistry.",
+      "translation_quote": "“জ্যোতিষ, জাদুবিদ্যা বা রসায়নচর্চায় যুক্ত হবে না”"
+    }
+  ],
+  "outcome": "quality_rejection",
+  "reason": null,
+  "stage": "review1"
+}

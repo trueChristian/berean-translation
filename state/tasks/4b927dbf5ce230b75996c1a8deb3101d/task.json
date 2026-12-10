@@ -5,7 +5,6 @@
   "autonomous_recovery": false,
   "base_html_sha256": null,
   "base_metadata_sha256": null,
-  "batch": "6ce64624b7c3496597aa03a0894aa4df",
   "campaign": "auto-725977ced2a7c5eebc4bb0c3fc8f43fbb49aa118d9149281493c80181b690ca7",
   "created_at": "2026-12-04T11:24:16+00:00",
   "events": [
@@ -28,10 +27,59 @@
         },
         "total_tokens": 24889
       }
+    },
+    {
+      "model": "gpt-6-luna",
+      "stage": "review1",
+      "usage": {
+        "completion_tokens": 527,
+        "completion_tokens_details": {
+          "accepted_prediction_tokens": 0,
+          "audio_tokens": 0,
+          "reasoning_tokens": 0,
+          "rejected_prediction_tokens": 0
+        },
+        "prompt_tokens": 25182,
+        "prompt_tokens_details": {
+          "audio_tokens": 0,
+          "cache_write_tokens": 24079,
+          "cached_tokens": 1100
+        },
+        "total_tokens": 25709
+      }
     }
   ],
   "failure_kind": "structured_response",
-  "findings": [],
+  "findings": [
+    {
+      "location": "Paragraaf over de anabaptistische boer",
+      "severity": "major",
+      "source_quote": "“My cows stay in the herd for many years, instead of 2 or 3 years like the cows on farms where they are pushed with energy.”",
+      "suggested_fix": "Vervang «met krachtvoer worden opgefokt» door «met energievoer worden opgejaagd» of een vergelijkbare formulering die het contrast met de koeien op de andere boerderijen behoudt.",
+      "translation_quote": "“Mijn koeien blijven jarenlang in de kudde, in plaats van twee of drie jaar zoals de koeien op boerderijen waar ze met krachtvoer worden opgefokt.”"
+    },
+    {
+      "location": "Matteüs 6:1–4-citaat, laatste zin",
+      "severity": "major",
+      "source_quote": "“and thy Father which seeth in secret himself shall reward thee openly.”",
+      "suggested_fix": "Herstel dat de Vader zelf degene is die in het openbaar beloont, bijvoorbeeld: «… en uw Vader, Die in het verborgene ziet, zal u in het openbaar belonen.»",
+      "translation_quote": "“… en uw Vader, Die in het verborgene ziet, zal het u in het openbaar vergelden.”"
+    },
+    {
+      "location": "Alinea over wat Paulus in Filippenzen 4:17 wist",
+      "severity": "major",
+      "source_quote": "“because he knew what the result would be a blessing on their account.”",
+      "suggested_fix": "Vervang «een zegen voor hun rekening zou zijn» door «dat het hun tot zegen zou zijn»; het gaat om de zegen voor de gevers, niet om een zegen die op hun rekening wordt bijgeschreven.",
+      "translation_quote": "“omdat hij wist dat het resultaat een zegen voor hun rekening zou zijn.”"
+    },
+    {
+      "location": "Alinea over de geschiedenis van de kerk",
+      "severity": "major",
+      "source_quote": "“Coupled with nonresistance, obeying Christ in hilarious giving would be the most powerful testimony in the world.”",
+      "suggested_fix": "Vervang «In combinatie met geweldloosheid» door «In combinatie met niet-verzet» of «In combinatie met geweldloosheid uit principe van niet-verzet», zodat de specifieke christelijke leer van nonresistance behouden blijft.",
+      "translation_quote": "“In combinatie met geweldloosheid zou gehoorzaamheid aan Christus door hilarisch blijmoedig te geven het krachtigste getuigenis ter wereld zijn.”"
+    }
+  ],
   "id": "4b927dbf5ce230b75996c1a8deb3101d",
   "issue_id": "e4a7fc78-9aac-5bb1-9566-12c2a6c03eff",
   "language": "nld",
@@ -120,11 +168,13 @@
     }
   },
   "protected": false,
+  "quality_score": 91,
   "rejection_reason": "Audit the full candidate against the authoritative English and substantiate each finding",
   "review_attempts": 1,
   "review_model": "gpt-6-luna",
+  "review_model_actual": "gpt-6-luna",
   "source_snapshot": "state/sources/16e9ec026a3f8ee93067448d8dae005a3c2da253ca1e93ba1a8e3f97d617f7fc.json",
-  "stage": "review1",
+  "stage": "correct",
   "stage_budget": {
     "initial_stage": "translate",
     "max_candidate_bytes": 120000,
@@ -138,7 +188,7 @@
     "total_reserved_usd": 0.139,
     "version": 1
   },
-  "status": "in_batch",
+  "status": "queued",
   "translation_attempts": 1,
   "translation_key": "04b8d0bd0c661c7c1e08511390c13857b08a26a0c950e7f8a20a1402f175f118",
   "translation_model_actual": "gpt-6-luna"

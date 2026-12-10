@@ -1,0 +1,28 @@
+{
+  "findings": [
+    {
+      "location": "Part 1, first paragraph",
+      "severity": "minor",
+      "source_quote": "“Prince Charming.”",
+      "suggested_fix": "Replace “van mijn voeten te worden geveegd” with the idiomatic Dutch “van mijn sokken te worden geveegd”.",
+      "translation_quote": "‘Prince Charming’ van mijn voeten te worden geveegd"
+    },
+    {
+      "location": "Part 2, Scripture quotation, Revelation 14:3–5",
+      "severity": "minor",
+      "source_quote": "“These are they which were not defiled with women; for they are virgins.”",
+      "suggested_fix": "Change “want zij zijn maagd” to “want zij zijn maagden” to agree with the plural subject.",
+      "translation_quote": "Zij zijn het die zich niet met vrouwen hebben bezoedeld, want zij zijn maagd."
+    },
+    {
+      "location": "Part 2, paragraph beginning “I was utterly overwhelmed!”",
+      "severity": "minor",
+      "source_quote": "“I was the apple of His eye.”",
+      "suggested_fix": "Use the standard Dutch idiom “Ik was Zijn oogappel.”",
+      "translation_quote": "Ik was de appel van Zijn oog."
+    }
+  ],
+  "outcome": "complete",
+  "reason": null,
+  "stage": "terminal"
+}

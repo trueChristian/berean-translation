@@ -1,0 +1,21 @@
+{
+  "findings": [
+    {
+      "location": "Paragraph 1",
+      "severity": "major",
+      "source_quote": "“over $2.5 trillion from Communist China”",
+      "suggested_fix": "Replace «2,5 trilioni» with «2,5 bilioni» or «2.500 miliardi» to preserve the English amount.",
+      "translation_quote": "«oltre 2,5 trilioni di dollari dalla Cina comunista»"
+    },
+    {
+      "location": "Deuteronomy quotation",
+      "severity": "minor",
+      "source_quote": "“their grapes are grapes of gall, their clusters are bitter”",
+      "suggested_fix": "For closer correspondence, render this as «i loro acini sono acini velenosi, i loro grappoli sono amari».",
+      "translation_quote": "«i loro grappoli sono grappoli velenosi, i loro acini sono amari»"
+    }
+  ],
+  "outcome": "quality_rejection",
+  "reason": null,
+  "stage": "review1"
+}

@@ -1,0 +1,28 @@
+{
+  "findings": [
+    {
+      "location": "Абзац о встрече в амбаре в 1728 году",
+      "severity": "major",
+      "source_quote": "“They laid a split rail on the barn hill, with Conrad on one side”",
+      "suggested_fix": "«На холме у амбара они положили расколотую деревянную рейку; Конрад встал с одной стороны…»",
+      "translation_quote": "«На холме у амбара они положили поперек рельс расколотое бревно, Конрад встал с одной стороны…»"
+    },
+    {
+      "location": "Абзац о крещении 17 новообращённых",
+      "severity": "minor",
+      "source_quote": "“They ordained the only man they knew, Conrad Beissel, to be the first elder of that new congregation.”",
+      "suggested_fix": "«Они рукоположили единственного известного им человека, Конрада Байсселя, в качестве первого старейшины новой общины.»",
+      "translation_quote": "«Они рукоположили единственного известного им человека, Конрада Байсселя, в первые старейшины новой общины.»"
+    },
+    {
+      "location": "Абзац о распорядке дня общины",
+      "severity": "minor",
+      "source_quote": "“The single members lay down to rest on their wooden pillows and bench beds…”",
+      "suggested_fix": "Заменить «Одинокие члены общины» на «Неженатые члены общины» или «Безбрачные члены общины».",
+      "translation_quote": "«Одинокие члены общины ложились отдыхать на деревянные подушки и кровати-скамьи…»"
+    }
+  ],
+  "outcome": "quality_rejection",
+  "reason": null,
+  "stage": "review1"
+}

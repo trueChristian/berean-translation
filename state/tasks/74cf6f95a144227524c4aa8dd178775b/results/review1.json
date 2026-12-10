@@ -1,0 +1,38 @@
+{
+  "provenance": {
+    "model": "gpt-6-luna",
+    "request_id": "40e745ed-85c6-417b-b047-c4641c465bea",
+    "response_id": "chatcmpl-EtS9t3kW9eYuKlYP24SxZfGmN59HO",
+    "usage": {
+      "completion_tokens": 392,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 242,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 2015,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 912,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 2407
+    }
+  },
+  "received_at": "2026-12-10T07:23:56+00:00",
+  "result": {
+    "findings": [
+      {
+        "location": "Title and both paragraphs",
+        "severity": "minor",
+        "source_quote": "“One Stick at a Time”; “carry one stick at a time”; “carry one stick every day”",
+        "suggested_fix": "Use “stok” rather than the more general “stuk” to preserve the recurring stick image: “Een stok op ’n slag”; “Dra een stok op ’n slag”; “elke dag een stok dra.”",
+        "translation_quote": "“Een stuk op ’n slag”; “Dra een stuk op ’n slag”; “elke dag een stuk dra.”"
+      }
+    ],
+    "findings_complete": true,
+    "passed": true,
+    "score": 98
+  }
+}

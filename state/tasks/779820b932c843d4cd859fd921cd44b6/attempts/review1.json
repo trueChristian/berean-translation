@@ -1,0 +1,32 @@
+{
+  "received_at": "2026-12-10T07:23:57+00:00",
+  "response": {
+    "content": "{\"findings\":[{\"location\":\"Final paragraph, magazine title\",\"severity\":\"major\",\"source_quote\":\"this issue of The Heartbeat of the Remnant!\",\"suggested_fix\":\"Είθε η καρδιά σας να αναπτερωθεί με αυτό το τεύχος του <em>Ο Παλμός του Πιστού Υπολοίπου!</em> ~Αδελφός Dean\",\"translation_quote\":\"αυτό το τεύχος του <em>Ο Παλμός της Υπόλοιπης Εκκλησίας!</em>\"}],\"findings_complete\":true,\"passed\":false,\"score\":92}",
+    "content_bytes": 522,
+    "content_evidence_truncated": false,
+    "content_sha256": "bad1229992ccd7dade44c711b21ae9760a27ae7e25bff820d492b92d03694737",
+    "finish_reason": "stop",
+    "model": "gpt-6-luna",
+    "outcome": "structured_response",
+    "provider_failure": null,
+    "usage": {
+      "completion_tokens": 821,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 674,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 4346,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 3243,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 5167
+    }
+  },
+  "review_attempts": 1,
+  "stage": "review1",
+  "translation_attempts": 1
+}

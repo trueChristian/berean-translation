@@ -1,0 +1,38 @@
+{
+  "provenance": {
+    "model": "gpt-6-luna",
+    "request_id": "fb1d47e3-8b55-4559-b5ce-b25bde1107d2",
+    "response_id": "chatcmpl-EtSA9nrmqbU0GXFM5RaqPzH9cJmaZ",
+    "usage": {
+      "completion_tokens": 629,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 512,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 4777,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 3674,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 5406
+    }
+  },
+  "received_at": "2026-12-10T07:23:26+00:00",
+  "result": {
+    "findings": [
+      {
+        "location": "উদ্ধৃতির তালিকা, প্রথম পঙ্‌ক্তি; পরবর্তী অনুচ্ছেদে একই উদ্ধৃতির পুনরাবৃত্তি",
+        "severity": "major",
+        "source_quote": "“Cover thee with his feathers.”",
+        "suggested_fix": "“তিনি তাঁর পালক দিয়ে তোমাকে ঢেকে রাখবেন।”",
+        "translation_quote": "“তিনি তাঁর পালকে তোমাকে ঢেকে রাখবেন।”"
+      }
+    ],
+    "findings_complete": true,
+    "passed": false,
+    "score": 91
+  }
+}

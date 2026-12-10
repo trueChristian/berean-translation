@@ -1,0 +1,32 @@
+{
+  "received_at": "2026-12-10T07:23:35+00:00",
+  "response": {
+    "content": "{\"findings\":[{\"location\":\"الفقرة التي تبدأ «أحبي الأب أو الزوج»\",\"severity\":\"major\",\"source_quote\":\"Love the father/husband God placed over you.\",\"suggested_fix\":\"أحبي الأب أو الزوج الذي وضعه الله فوقكِ.\",\"translation_quote\":\"أحبي الأب أو الزوج الذي أقامه الله عليكِ.\"},{\"location\":\"الفقرة التي تبدأ «اجعلي أوقات الانتظار»\",\"severity\":\"major\",\"source_quote\":\"Let the dross of your own heart fall away\",\"suggested_fix\":\"دعي زغل قلبكِ أنتِ يتلاشى\",\"translation_quote\":\"دعي خبث قلبكِ يتلاشى\"},{\"location\":\"الفقرة التي تبدأ «نعم، في الواقع»\",\"severity\":\"major\",\"source_quote\":\"There will be a never-ending desire to have him step up to the plate\",\"suggested_fix\":\"وستظل هناك رغبة لا تنتهي في أن ينهض ويتحمل مسؤولياته\",\"translation_quote\":\"وستظل الرغبة في أن ينهض ويتحمل مسؤوليته بلا نهاية\"}],\"findings_complete\":true,\"passed\":false,\"score\":92}",
+    "content_bytes": 1119,
+    "content_evidence_truncated": false,
+    "content_sha256": "5ccae96549ee1efb96ab750a6f792dae97ee17d3675a7ee4f7f995cef5dbd5a0",
+    "finish_reason": "stop",
+    "model": "gpt-6-luna",
+    "outcome": "structured_response",
+    "provider_failure": null,
+    "usage": {
+      "completion_tokens": 247,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 0,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 4638,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 3535,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 4885
+    }
+  },
+  "review_attempts": 1,
+  "stage": "review1",
+  "translation_attempts": 1
+}

@@ -1,0 +1,32 @@
+{
+  "received_at": "2026-12-10T07:24:10+00:00",
+  "response": {
+    "content": "{\"findings\":[{\"location\":\"p: “Revival swept the world for thousands of years.”\",\"severity\":\"major\",\"source_quote\":\"Revival swept the world for thousands of years.\",\"suggested_fix\":\"হাজার হাজার বছর ধরে পুনর্জাগরণ সারা বিশ্বে বয়ে গেছে।\",\"translation_quote\":\"হাজার হাজার বছর ধরে পুনর্জাগরণ সারা বিশ্বে ছড়িয়ে পড়েছে।\"},{\"location\":\"p: “more than 30 souls had been added to the fold”\",\"severity\":\"major\",\"source_quote\":\"more than 30 souls had been added to the fold during those three weeks\",\"suggested_fix\":\"ওই তিন সপ্তাহে ত্রিশেরও বেশি আত্মা ঈশ্বরের পালের সঙ্গে যুক্ত হয়েছিল।\",\"translation_quote\":\"ওই তিন সপ্তাহে ত্রিশেরও বেশি আত্মা মণ্ডলীর পালে যুক্ত হয়েছিল।\"},{\"location\":\"p: “I battled with this for some time.”\",\"severity\":\"major\",\"source_quote\":\"I battled with this for some time.\",\"suggested_fix\":\"এ নিয়ে আমি কিছুদিন মানসিক দ্বন্দ্বে ভুগেছি।\",\"translation_quote\":\"এ নিয়ে আমি কিছুদিন দ্বিধায় লড়েছি।\"},{\"location\":\"p: “As I took the pulpit that morning”\",\"severity\":\"major\",\"source_quote\":\"As I took the pulpit that morning, I had a different message to share.\",\"suggested_fix\":\"সেদিন সকালে প্রচারমঞ্চে দাঁড়িয়ে আমার দেওয়ার মতো এক ভিন্ন বার্তা ছিল।\",\"translation_quote\":\"সেদিন সকালে মঞ্চে দাঁড়িয়ে আমার দেওয়ার মতো এক ভিন্ন বার্তা ছিল।\"},{\"location\":\"p: “here in the States”\",\"severity\":\"major\",\"source_quote\":\"I truly feel this is what we need in our churches here in the States.\",\"suggested_fix\":\"আমার সত্যিই মনে হয়, যুক্তরাষ্ট্রে আমাদের মণ্ডলীগুলোর এটাই দরকার।\",\"translation_quote\":\"আমার সত্যিই মনে হয়, এখানকার রাজ্যগুলোতে আমাদের মণ্ডলীগুলোর এটাই দরকার।\"},{\"location\":\"title\",\"severity\":\"minor\",\"source_quote\":\"The Inconvenient Revival\",\"suggested_fix\":\"অসুবিধাজনক পুনর্জাগরণ\",\"translation_quote\":\"অসুবিধাজনক পুনর্জাগরণ\"}],\"findings_complete\":true,\"passed\":false,\"score\":88}",
+    "content_bytes": 2910,
+    "content_evidence_truncated": false,
+    "content_sha256": "350e8f9b9b4d4a38d7a064c0d2da4b435fed662637f52178d1e82a90d420f1e5",
+    "finish_reason": "stop",
+    "model": "gpt-6-luna",
+    "outcome": "structured_response",
+    "provider_failure": null,
+    "usage": {
+      "completion_tokens": 498,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 0,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 7743,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 6640,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 8241
+    }
+  },
+  "review_attempts": 1,
+  "stage": "review1",
+  "translation_attempts": 1
+}

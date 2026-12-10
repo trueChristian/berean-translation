@@ -1,0 +1,14 @@
+{
+  "findings": [
+    {
+      "location": "Lead paragraph",
+      "severity": "major",
+      "source_quote": "Two other single daughters, Rose and Anna, went with them as well.",
+      "suggested_fix": "שתי בנות נוספות, רווקות, רוז ואנה, הלכו גם הן אל האדון יחד איתם.",
+      "translation_quote": "שתי בנות נוספות, רווקות, רוז ואנה, נסעו איתם גם הן."
+    }
+  ],
+  "outcome": "quality_rejection",
+  "reason": null,
+  "stage": "review1"
+}

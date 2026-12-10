@@ -1,0 +1,32 @@
+{
+  "received_at": "2026-12-10T07:23:36+00:00",
+  "response": {
+    "content": "{\"findings\":[{\"location\":\"Параграф «Предостережения Ветхого Завета», цитата из Притчей 24:11–12\",\"severity\":\"minor\",\"source_quote\":\"“If thou forbear to deliver them that are drawn unto death [and I have just given you some of those accounts] and those that are ready to be slain”\",\"suggested_fix\":\"Добавить пропущенное пояснение в скобках, например: «[и я только что привёл несколько таких примеров]».\" ,\"translation_quote\":\"«Спасай взятых на смерть, и неужели откажешься от обречённых на убиение?»\"} ,{\"location\":\"Параграф «Золотое правило»\",\"severity\":\"minor\",\"source_quote\":\"“some rich teenager could have saved your life if she hadn’t needed that sixth pair of shoes”\",\"suggested_fix\":\"Заменить на «какая-нибудь богатая девушка-подросток могла бы спасти вам жизнь, если бы ей не понадобилась шестая пара обуви».\" ,\"translation_quote\":\"«какая-то богатая подросток могла бы спасти вам жизнь, если бы ей не понадобилась шестая пара обуви»\"}],\"findings_complete\":true,\"passed\":true,\"score\":97}",
+    "content_bytes": 1415,
+    "content_evidence_truncated": false,
+    "content_sha256": "9160dd6083d382d69bbbff2103afc1cbca3b5647863f552126bd901c9c5ac8c1",
+    "finish_reason": "stop",
+    "model": "gpt-6-luna",
+    "outcome": "structured_response",
+    "provider_failure": null,
+    "usage": {
+      "completion_tokens": 1183,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 891,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 25821,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 24718,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 27004
+    }
+  },
+  "review_attempts": 1,
+  "stage": "review1",
+  "translation_attempts": 1
+}

@@ -1,0 +1,38 @@
+{
+  "provenance": {
+    "model": "gpt-6-luna",
+    "request_id": "3aa6280e-f230-4502-8b8f-75bcbac115d3",
+    "response_id": "chatcmpl-EtS9il4a9CQP8PQoSbf911RkM3EW1",
+    "usage": {
+      "completion_tokens": 591,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 491,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 4662,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 3559,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 5253
+    }
+  },
+  "received_at": "2026-12-10T07:23:35+00:00",
+  "result": {
+    "findings": [
+      {
+        "location": "HTML, paragraph beginning “Love the father/husband…”",
+        "severity": "minor",
+        "source_quote": "Love the father/husband God placed over you.",
+        "suggested_fix": "Ama il padre/marito che Dio ha posto sopra di te.",
+        "translation_quote": " ama il padre/marito che Dio ha posto sopra di te."
+      }
+    ],
+    "findings_complete": true,
+    "passed": true,
+    "score": 99
+  }
+}

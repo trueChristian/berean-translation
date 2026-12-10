@@ -1,0 +1,38 @@
+{
+  "provenance": {
+    "model": "gpt-6-luna",
+    "request_id": "ee1d3271-63a3-4265-a28c-1afbef5860c7",
+    "response_id": "chatcmpl-EtSA38n4be7vAFBpoYniavHWXyzF1",
+    "usage": {
+      "completion_tokens": 768,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 661,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 4083,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 2980,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 4851
+    }
+  },
+  "received_at": "2026-12-10T07:23:33+00:00",
+  "result": {
+    "findings": [
+      {
+        "location": "Paragraph 2",
+        "severity": "minor",
+        "source_quote": "If anything, we have been in the opposite ditch the last while.",
+        "suggested_fix": "في الواقع، كنا في الفترة الأخيرة في الخندق المقابل.",
+        "translation_quote": "إن كان هناك ما يصدق، فقد كنا في الفترة الأخيرة في الخندق المقابل."
+      }
+    ],
+    "findings_complete": true,
+    "passed": true,
+    "score": 97
+  }
+}

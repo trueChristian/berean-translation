@@ -5,7 +5,6 @@
   "autonomous_recovery": false,
   "base_html_sha256": null,
   "base_metadata_sha256": null,
-  "batch": "6ce64624b7c3496597aa03a0894aa4df",
   "campaign": "auto-725977ced2a7c5eebc4bb0c3fc8f43fbb49aa118d9149281493c80181b690ca7",
   "created_at": "2026-12-04T11:24:16+00:00",
   "events": [
@@ -28,10 +27,46 @@
         },
         "total_tokens": 9354
       }
+    },
+    {
+      "model": "gpt-6-luna",
+      "stage": "review1",
+      "usage": {
+        "completion_tokens": 1186,
+        "completion_tokens_details": {
+          "accepted_prediction_tokens": 0,
+          "audio_tokens": 0,
+          "reasoning_tokens": 950,
+          "rejected_prediction_tokens": 0
+        },
+        "prompt_tokens": 9708,
+        "prompt_tokens_details": {
+          "audio_tokens": 0,
+          "cache_write_tokens": 8605,
+          "cached_tokens": 1100
+        },
+        "total_tokens": 10894
+      }
     }
   ],
   "failure_kind": "structured_response",
-  "findings": [],
+  "findings": [
+    {
+      "location": "Article, paragraph beginning “Uiteindelijk hadden de Duitse Baptisten er genoeg van.”",
+      "severity": "minor",
+      "source_quote": "“a bank barn between Rothsville and Akron, PA”",
+      "suggested_fix": "Vervang „in een schuur met dwarsbalken tussen Rothsville en Akron” door „in een bank barn (een schuur tegen een helling) tussen Rothsville en Akron” om het specifieke gebouwtype te behouden.",
+      "translation_quote": "“in een schuur met dwarsbalken tussen Rothsville en Akron”"
+    },
+    {
+      "location": "Article, same paragraph",
+      "severity": "minor",
+      "source_quote": "“They laid a split rail on the barn hill”",
+      "suggested_fix": "Vervang „een gespleten rail” door „een gespleten hekpaal” of „een gespleten houten paal”.",
+      "translation_quote": "“Zij legden een gespleten rail op de heuvel bij de schuur”"
+    }
+  ],
+  "finished_at": "2026-12-10T07:23:43+00:00",
   "id": "52ebb848a5e2c13c3ca7e0f14af9b131",
   "issue_id": "e0ce36a8-9040-4c54-94ea-6db6d0dcd0b7",
   "language": "nld",
@@ -120,9 +155,11 @@
     }
   },
   "protected": false,
+  "quality_score": 97,
   "rejection_reason": "Audit the full candidate against the authoritative English and substantiate each finding",
   "review_attempts": 1,
   "review_model": "gpt-6-luna",
+  "review_model_actual": "gpt-6-luna",
   "source_snapshot": "state/sources/a81d6eb7dd404167a14fad588b6eea9c378e1669fd392cd2e833eeae50b255e9.json",
   "stage": "review1",
   "stage_budget": {
@@ -138,7 +175,7 @@
     "total_reserved_usd": 0.090766,
     "version": 1
   },
-  "status": "in_batch",
+  "status": "complete",
   "translation_attempts": 1,
   "translation_key": "b87859730616fbb402693c8534d9ba78eae40ffc55a064b4e39e1404f2e16c7e",
   "translation_model_actual": "gpt-6-luna"

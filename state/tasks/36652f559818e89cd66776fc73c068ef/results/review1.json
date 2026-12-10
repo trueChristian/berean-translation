@@ -1,0 +1,45 @@
+{
+  "provenance": {
+    "model": "gpt-6-luna",
+    "request_id": "122cc3fa-4676-42ec-a74d-25d0ef548bd9",
+    "response_id": "chatcmpl-EtS9JtqvQv5EySwJpSNwm8zVwXLK2",
+    "usage": {
+      "completion_tokens": 907,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 712,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 2626,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 1523,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 3533
+    }
+  },
+  "received_at": "2026-12-10T07:23:33+00:00",
+  "result": {
+    "findings": [
+      {
+        "location": "HTML, stanza 2, line 3",
+        "severity": "minor",
+        "source_quote": "Single eye, single goal, singleness of heart and soul,",
+        "suggested_fix": "Ett fokus, ett mål, et helt og udelt hjerte og sinn,",
+        "translation_quote": "Ett blikk, ett mål, et helt og udelt hjerte og sinn,"
+      },
+      {
+        "location": "HTML, stanza 3, line 7",
+        "severity": "minor",
+        "source_quote": "True fulfillment in our life will come by resting in His will,",
+        "suggested_fix": "Vårt liv blir virkelig meningsfylt når vi hviler i hans vilje,",
+        "translation_quote": "Vårt liv blir virkelig fullkomment når vi hviler i hans vilje,"
+      }
+    ],
+    "findings_complete": true,
+    "passed": true,
+    "score": 97
+  }
+}

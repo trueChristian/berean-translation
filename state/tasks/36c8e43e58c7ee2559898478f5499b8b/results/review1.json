@@ -1,0 +1,38 @@
+{
+  "provenance": {
+    "model": "gpt-6-luna",
+    "request_id": "850014b2-529c-4f8c-a66e-807d42542160",
+    "response_id": "chatcmpl-EtSAIUNgUjn1zqeI2Gj6QaDsn0dex",
+    "usage": {
+      "completion_tokens": 816,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 684,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 6770,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 5667,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 7586
+    }
+  },
+  "received_at": "2026-12-10T07:23:33+00:00",
+  "result": {
+    "findings": [
+      {
+        "location": "قائمة عبارات «سأفعل»، مزمور 66:16ب",
+        "severity": "major",
+        "source_quote": "I will declare what he hath done for my soul.",
+        "suggested_fix": "<li><em><strong>سأخبر</strong> بما صنعه من أجل روحي.</em> –مزمور 66:16ب</li>",
+        "translation_quote": "سأخبر بما صنعه من أجل نفسي."
+      }
+    ],
+    "findings_complete": true,
+    "passed": false,
+    "score": 94
+  }
+}

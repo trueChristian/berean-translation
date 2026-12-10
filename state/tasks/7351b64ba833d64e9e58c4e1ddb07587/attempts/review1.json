@@ -1,0 +1,32 @@
+{
+  "received_at": "2026-12-10T07:23:55+00:00",
+  "response": {
+    "content": "{\"findings\":[{\"location\":\"Mitos 5, paragraf kedua\",\"severity\":\"minor\",\"source_quote\":\"“health care remedies” and “an issue with such far-reaching consequences as this one”\",\"suggested_fix\":\"Ganti “pengobatan kesehatan” dengan “pengobatan” atau “perawatan kesehatan”, dan ganti “masalah dengan konsekuensi sejauh ini” dengan “masalah dengan konsekuensi seluas ini” atau “dampak sebesar ini”.\",\"translation_quote\":\"“pendapat yang sangat beragam mengenai pengobatan kesehatan” and “masalah dengan konsekuensi sejauh ini seperti masalah ini”\"}],\"findings_complete\":true,\"passed\":true,\"score\":98}",
+    "content_bytes": 631,
+    "content_evidence_truncated": false,
+    "content_sha256": "d0f7ceec66d536e71f5d9ec89723a4b0b505262e8cafdcb20f36be23bf72850d",
+    "finish_reason": "stop",
+    "model": "gpt-6-luna",
+    "outcome": "structured_response",
+    "provider_failure": null,
+    "usage": {
+      "completion_tokens": 673,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 512,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 8373,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 7270,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 9046
+    }
+  },
+  "review_attempts": 1,
+  "stage": "review1",
+  "translation_attempts": 1
+}

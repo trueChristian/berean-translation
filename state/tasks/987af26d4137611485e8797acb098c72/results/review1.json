@@ -1,0 +1,38 @@
+{
+  "provenance": {
+    "model": "gpt-6-luna",
+    "request_id": "0ede87a9-3598-4843-8978-a03930bc2c6f",
+    "response_id": "chatcmpl-EtSB4sdlUgZjz8msRJmVzVhPdasBX",
+    "usage": {
+      "completion_tokens": 964,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 888,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 16103,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 15000,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 17067
+    }
+  },
+  "received_at": "2026-12-10T07:24:11+00:00",
+  "result": {
+    "findings": [
+      {
+        "location": "Kathleen Naylor testimony, opening paragraph",
+        "severity": "minor",
+        "source_quote": "Dear readers,",
+        "suggested_fix": "प्रिय पाठकों,",
+        "translation_quote": "प्रिय पाठको,"
+      }
+    ],
+    "findings_complete": true,
+    "passed": true,
+    "score": 98
+  }
+}

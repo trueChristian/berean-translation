@@ -1,0 +1,14 @@
+{
+  "findings": [
+    {
+      "location": "HTML, paragraph beginning “The shadow of the Lord!”",
+      "severity": "major",
+      "source_quote": "“A shadow is the representation which anything makes of itself. If you hold your hand between a light and the wall, there will be a shadow, or a representation of your hand on the wall. The shadow of God is the representation of God. To represent is to show, to exhibit, to bring into sight.”",
+      "suggested_fix": "Vervang “weerkaatsing” in hierdie beeldspraak met “beeld” of “afbeelding”, byvoorbeeld: “’n Skaduwee is die beeld wat iets van homself vorm. As jy jou hand tussen ’n lig en die muur hou, sal daar ’n skaduwee wees, of ’n beeld van jou hand op die muur. Die skaduwee van God is ’n beeld van God. Om uit te beeld, beteken om te toon, te vertoon, sigbaar te maak.”",
+      "translation_quote": "“’n Skaduwee is die weerkaatsing wat enigiets van homself maak. As jy jou hand tussen ’n lig en die muur hou, sal daar ’n skaduwee wees, of ’n weerkaatsing van jou hand op die muur. Die skaduwee van God is ’n weerkaatsing van God. Om te weerkaats, beteken om te toon, te vertoon, sigbaar te maak.”"
+    }
+  ],
+  "outcome": "quality_rejection",
+  "reason": null,
+  "stage": "review1"
+}

@@ -1,0 +1,38 @@
+{
+  "provenance": {
+    "model": "gpt-6-luna",
+    "request_id": "50eaf0a2-b30e-4d3c-83c1-c7058d6fba9c",
+    "response_id": "chatcmpl-EtS9Wy3yp2s7dbLYd3uH0CgSmVgUU",
+    "usage": {
+      "completion_tokens": 560,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 462,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 1802,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 699,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 2362
+    }
+  },
+  "received_at": "2026-12-10T07:23:45+00:00",
+  "result": {
+    "findings": [
+      {
+        "location": "본문, 두 번째 문단",
+        "severity": "minor",
+        "source_quote": "Herein lies the real place of Christian scholarship.",
+        "suggested_fix": "여기에 그리스도교 학문의 진정한 역할이 있습니다.",
+        "translation_quote": "여기에 그리스도교 학문의 진정한 존재 이유가 있습니다."
+      }
+    ],
+    "findings_complete": true,
+    "passed": true,
+    "score": 98
+  }
+}

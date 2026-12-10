@@ -1,0 +1,38 @@
+{
+  "provenance": {
+    "model": "gpt-6-luna",
+    "request_id": "ce7f6449-ede0-4715-b154-ff1c63ae625b",
+    "response_id": "chatcmpl-EtS9abQfrwpIfhvFvHfNKxwaGGAOZ",
+    "usage": {
+      "completion_tokens": 863,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 702,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 4680,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 3577,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 5543
+    }
+  },
+  "received_at": "2026-12-10T07:23:47+00:00",
+  "result": {
+    "findings": [
+      {
+        "location": "Paragraph beginning “If you long for your husband/father”; sentence citing 1 Peter 3:1–2",
+        "severity": "major",
+        "source_quote": "“your faithful example and walk with the Lord can win Him to the Lord”",
+        "suggested_fix": "Replace with wording that conveys conversion, for example: ״דוגמתך הנאמנה והליכתך עם האדון יכולות להביא אותו אל האדון״.",
+        "translation_quote": "“דוגמתך הנאמנה והליכתך עם האדון יכולות לקרב אותו אל האדון”"
+      }
+    ],
+    "findings_complete": true,
+    "passed": false,
+    "score": 94
+  }
+}

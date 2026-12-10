@@ -1,0 +1,45 @@
+{
+  "provenance": {
+    "model": "gpt-6-luna",
+    "request_id": "501c564d-5d19-4966-999d-7764e93f85b7",
+    "response_id": "chatcmpl-EtS9TFf0ACYZhn7TPolA3C1wZMFUL",
+    "usage": {
+      "completion_tokens": 1230,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 1024,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 4744,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 3641,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 5974
+    }
+  },
+  "received_at": "2026-12-10T07:23:52+00:00",
+  "result": {
+    "findings": [
+      {
+        "location": "Poem, stanza beginning “To Jesus they perform’d their vows”",
+        "severity": "minor",
+        "source_quote": "“They joyfully conspired to raise / Their ceaseless sacrifice of praise.”",
+        "suggested_fix": "«De gikk med glede sammen om / å bringe sitt uopphørlige lovprisningsoffer.»",
+        "translation_quote": "«De gledet seg over å samle seg om / Sitt uopphørlige lovprisningsoffer.»"
+      },
+      {
+        "location": "Poem, stanza beginning “O find them out some calm recess”",
+        "severity": "minor",
+        "source_quote": "“And hide and feed ‘the woman’ there.”",
+        "suggested_fix": "«Og skjul og fø kvinnen der.»",
+        "translation_quote": "«Og skjul og fø de «kvinnen» der.»"
+      }
+    ],
+    "findings_complete": true,
+    "passed": true,
+    "score": 96
+  }
+}

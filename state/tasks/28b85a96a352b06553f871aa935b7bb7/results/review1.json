@@ -1,0 +1,38 @@
+{
+  "provenance": {
+    "model": "gpt-6-luna",
+    "request_id": "7a501377-3e9f-4488-940d-0ba3b80e2de2",
+    "response_id": "chatcmpl-EtSA4641KyFfq1pAfCKqgZQ0HgsCv",
+    "usage": {
+      "completion_tokens": 824,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 710,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 4086,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 2983,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 4910
+    }
+  },
+  "received_at": "2026-12-10T07:23:27+00:00",
+  "result": {
+    "findings": [
+      {
+        "location": "Letter paragraph beginning “मुझे बहुत पछतावे हैं”",
+        "severity": "minor",
+        "source_quote": "Please, Christian Amish, help your brethren",
+        "suggested_fix": "कृपया, मसीही अमिश लोगोँ, अपने भाइयों की सहायता करें",
+        "translation_quote": "कृपया, मसीही अमिश लोगो, अपने भाइयों को"
+      }
+    ],
+    "findings_complete": true,
+    "passed": true,
+    "score": 98
+  }
+}

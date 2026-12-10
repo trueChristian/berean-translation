@@ -1,0 +1,38 @@
+{
+  "provenance": {
+    "model": "gpt-6-luna",
+    "request_id": "92e63158-4db0-42bd-a62e-5a49357f678e",
+    "response_id": "chatcmpl-EtS9qlJiD5RimzfFczZ0rU9AoXUc6",
+    "usage": {
+      "completion_tokens": 605,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 512,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 4170,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 3067,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 4775
+    }
+  },
+  "received_at": "2026-12-10T07:23:42+00:00",
+  "result": {
+    "findings": [
+      {
+        "location": "HTML, paragraph beginning “If anything”",
+        "severity": "minor",
+        "source_quote": "we have been in the opposite ditch the last while",
+        "suggested_fix": "אם כבר, בזמן האחרון היינו דווקא בבור השני.",
+        "translation_quote": "בזמן האחרון היינו בבור ההפוך"
+      }
+    ],
+    "findings_complete": true,
+    "passed": true,
+    "score": 98
+  }
+}

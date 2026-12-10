@@ -1,0 +1,32 @@
+{
+  "received_at": "2026-12-10T07:24:07+00:00",
+  "response": {
+    "content": "{\"findings\":[{\"location\":\"첫 번째 문단\",\"severity\":\"minor\",\"source_quote\":\"A Christ-centered Courtship <em>is a series of messages\",\"suggested_fix\":\"그리스도 중심의 구애는 <em>폴 허시버거가 설교한 경건한 구애에 관한 메시지 연재입니다.\",\"translation_quote\":\"그리스도 중심의 구애 <em>는 폴 허시버거가 설교한 경건한 구애에 관한 메시지 연재입니다.\"},{\"location\":\"목표 4\",\"severity\":\"minor\",\"source_quote\":\"mature in their manners and character\",\"suggested_fix\":\"태도와 품행이 성숙해져야 한다는 부담을 품게 하는 것.\",\"translation_quote\":\"태도와 인격이 성숙해져야 한다는 부담을 품게 하는 것.\"}],\"findings_complete\":true,\"passed\":true,\"score\":98}",
+    "content_bytes": 760,
+    "content_evidence_truncated": false,
+    "content_sha256": "70b9daea32debd65d4d92c8bd2f8efa826f3ab3f7da77e305027e76d26885eeb",
+    "finish_reason": "stop",
+    "model": "gpt-6-luna",
+    "outcome": "structured_response",
+    "provider_failure": null,
+    "usage": {
+      "completion_tokens": 1183,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 971,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 11101,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 9998,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 12284
+    }
+  },
+  "review_attempts": 1,
+  "stage": "review1",
+  "translation_attempts": 1
+}

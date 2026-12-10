@@ -1,0 +1,14 @@
+{
+  "findings": [
+    {
+      "location": "第7段",
+      "severity": "minor",
+      "source_quote": "the lunatic and leper",
+      "suggested_fix": "将“癫痫病人”改为“疯癫者”或“精神失常者”，避免把原文较宽泛的称谓限定为癫痫患者。",
+      "translation_quote": "癫痫病人、麻风病人"
+    }
+  ],
+  "outcome": "quality_pass",
+  "reason": null,
+  "stage": "review1"
+}

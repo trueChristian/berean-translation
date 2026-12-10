@@ -1,0 +1,32 @@
+{
+  "received_at": "2026-12-10T07:23:47+00:00",
+  "response": {
+    "content": "{\"findings\":[{\"location\":\"List of names for the non-physical power\",\"severity\":\"minor\",\"source_quote\":\"Vital Force<br>...<br>Life Force\",\"suggested_fix\":\"Översätt de två skilda uttrycken olika, till exempel: <strong>Vital kraft<br>...<br>Livskraft</strong>.\",\"translation_quote\":\"Livskraft<br>...<br>Livskraft\"}],\"findings_complete\":true,\"passed\":true,\"score\":99}",
+    "content_bytes": 366,
+    "content_evidence_truncated": false,
+    "content_sha256": "1911b406d561de3f34220d1837474a76faedab4b5681c8f28d371d041ee4b955",
+    "finish_reason": "stop",
+    "model": "gpt-6-luna",
+    "outcome": "structured_response",
+    "provider_failure": null,
+    "usage": {
+      "completion_tokens": 674,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 556,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 8608,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 7505,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 9282
+    }
+  },
+  "review_attempts": 1,
+  "stage": "review1",
+  "translation_attempts": 1
+}

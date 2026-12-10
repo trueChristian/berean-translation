@@ -5,7 +5,6 @@
   "autonomous_recovery": false,
   "base_html_sha256": null,
   "base_metadata_sha256": null,
-  "batch": "6ce64624b7c3496597aa03a0894aa4df",
   "campaign": "auto-725977ced2a7c5eebc4bb0c3fc8f43fbb49aa118d9149281493c80181b690ca7",
   "created_at": "2026-12-04T11:24:17+00:00",
   "events": [
@@ -28,10 +27,46 @@
         },
         "total_tokens": 7590
       }
+    },
+    {
+      "model": "gpt-6-luna",
+      "stage": "review1",
+      "usage": {
+        "completion_tokens": 873,
+        "completion_tokens_details": {
+          "accepted_prediction_tokens": 0,
+          "audio_tokens": 0,
+          "reasoning_tokens": 607,
+          "rejected_prediction_tokens": 0
+        },
+        "prompt_tokens": 7944,
+        "prompt_tokens_details": {
+          "audio_tokens": 0,
+          "cache_write_tokens": 6841,
+          "cached_tokens": 1100
+        },
+        "total_tokens": 8817
+      }
     }
   ],
   "failure_kind": "structured_response",
-  "findings": [],
+  "findings": [
+    {
+      "location": "HTML, parágrafo iniciado por “Qual é o efeito da unção do Espírito Santo na vida dos crentes?”",
+      "severity": "minor",
+      "source_quote": "“holy people, with holy hearts, living holy lives, filled with holy character”",
+      "suggested_fix": "Ajustar a concordância com “povo”: “um povo santo, com corações santos, vivendo vidas santas, cheio de caráter santo” (ou reformular a frase para manter a concordância).",
+      "translation_quote": "“um povo santo, com corações santos, vivendo vidas santas, cheios de caráter santo”"
+    },
+    {
+      "location": "HTML, parágrafo final, informação sobre como obter as gravações",
+      "severity": "minor",
+      "source_quote": "“available by calling Charity Ministries at 1-800-227-7902”",
+      "suggested_fix": "Reformular como “está disponível ligando para a Charity Ministries pelo número 1-800-227-7902” para deixar claro que o número é o telefone de contato.",
+      "translation_quote": "“está disponível pelo telefone Charity Ministries 1-800-227-7902”"
+    }
+  ],
+  "finished_at": "2026-12-10T07:23:18+00:00",
   "id": "11b3f66186e4da138424b3a4997e20a3",
   "issue_id": "e782e138-2ae7-4159-adcb-8df536c52447",
   "language": "por",
@@ -120,9 +155,11 @@
     }
   },
   "protected": false,
+  "quality_score": 98,
   "rejection_reason": "Audit the full candidate against the authoritative English and substantiate each finding",
   "review_attempts": 1,
   "review_model": "gpt-6-luna",
+  "review_model_actual": "gpt-6-luna",
   "source_snapshot": "state/sources/ce622b65907f4af067e269b3edf2072c2afdeec4cf925b5b44dfd8772f431b41.json",
   "stage": "review1",
   "stage_budget": {
@@ -138,7 +175,7 @@
     "total_reserved_usd": 0.089845,
     "version": 1
   },
-  "status": "in_batch",
+  "status": "complete",
   "translation_attempts": 1,
   "translation_key": "6589b6a346b59b1ac73053a44fdbffffd8824c1bb64fd1ddd16a7a91b3317868",
   "translation_model_actual": "gpt-6-luna"

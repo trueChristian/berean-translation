@@ -1,0 +1,21 @@
+{
+  "findings": [
+    {
+      "location": "Poem, line 2",
+      "severity": "minor",
+      "source_quote": "for the revival of homes",
+      "suggested_fix": "för väckelse i hemmen",
+      "translation_quote": "för förnyelse i hemmen"
+    },
+    {
+      "location": "Practical ways list, second item",
+      "severity": "minor",
+      "source_quote": "Learn to love filling this God-designed role for you.",
+      "suggested_fix": "Lär dig att älska att fylla den här rollen som Gud har utformat för dig.",
+      "translation_quote": "Lär dig att älska att fylla den här roll som Gud har utformat för dig."
+    }
+  ],
+  "outcome": "quality_pass",
+  "reason": null,
+  "stage": "review1"
+}

@@ -1,0 +1,21 @@
+{
+  "findings": [
+    {
+      "location": "HTML, parágrafo iniciado por “Qual é o efeito da unção do Espírito Santo na vida dos crentes?”",
+      "severity": "minor",
+      "source_quote": "“holy people, with holy hearts, living holy lives, filled with holy character”",
+      "suggested_fix": "Ajustar a concordância com “povo”: “um povo santo, com corações santos, vivendo vidas santas, cheio de caráter santo” (ou reformular a frase para manter a concordância).",
+      "translation_quote": "“um povo santo, com corações santos, vivendo vidas santas, cheios de caráter santo”"
+    },
+    {
+      "location": "HTML, parágrafo final, informação sobre como obter as gravações",
+      "severity": "minor",
+      "source_quote": "“available by calling Charity Ministries at 1-800-227-7902”",
+      "suggested_fix": "Reformular como “está disponível ligando para a Charity Ministries pelo número 1-800-227-7902” para deixar claro que o número é o telefone de contato.",
+      "translation_quote": "“está disponível pelo telefone Charity Ministries 1-800-227-7902”"
+    }
+  ],
+  "outcome": "complete",
+  "reason": null,
+  "stage": "terminal"
+}

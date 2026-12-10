@@ -5,7 +5,6 @@
   "autonomous_recovery": false,
   "base_html_sha256": null,
   "base_metadata_sha256": null,
-  "batch": "6ce64624b7c3496597aa03a0894aa4df",
   "campaign": "auto-725977ced2a7c5eebc4bb0c3fc8f43fbb49aa118d9149281493c80181b690ca7",
   "created_at": "2026-12-04T11:24:16+00:00",
   "events": [
@@ -28,10 +27,46 @@
         },
         "total_tokens": 25468
       }
+    },
+    {
+      "model": "gpt-6-luna",
+      "stage": "review1",
+      "usage": {
+        "completion_tokens": 1183,
+        "completion_tokens_details": {
+          "accepted_prediction_tokens": 0,
+          "audio_tokens": 0,
+          "reasoning_tokens": 891,
+          "rejected_prediction_tokens": 0
+        },
+        "prompt_tokens": 25821,
+        "prompt_tokens_details": {
+          "audio_tokens": 0,
+          "cache_write_tokens": 24718,
+          "cached_tokens": 1100
+        },
+        "total_tokens": 27004
+      }
     }
   ],
   "failure_kind": "structured_response",
-  "findings": [],
+  "findings": [
+    {
+      "location": "Параграф «Предостережения Ветхого Завета», цитата из Притчей 24:11–12",
+      "severity": "minor",
+      "source_quote": "“If thou forbear to deliver them that are drawn unto death [and I have just given you some of those accounts] and those that are ready to be slain”",
+      "suggested_fix": "Добавить пропущенное пояснение в скобках, например: «[и я только что привёл несколько таких примеров]».",
+      "translation_quote": "«Спасай взятых на смерть, и неужели откажешься от обречённых на убиение?»"
+    },
+    {
+      "location": "Параграф «Золотое правило»",
+      "severity": "minor",
+      "source_quote": "“some rich teenager could have saved your life if she hadn’t needed that sixth pair of shoes”",
+      "suggested_fix": "Заменить на «какая-нибудь богатая девушка-подросток могла бы спасти вам жизнь, если бы ей не понадобилась шестая пара обуви».",
+      "translation_quote": "«какая-то богатая подросток могла бы спасти вам жизнь, если бы ей не понадобилась шестая пара обуви»"
+    }
+  ],
+  "finished_at": "2026-12-10T07:23:36+00:00",
   "id": "3f8df1cf1a271c916afa5dbcb0254e40",
   "issue_id": "e4a7fc78-9aac-5bb1-9566-12c2a6c03eff",
   "language": "rus",
@@ -120,9 +155,11 @@
     }
   },
   "protected": false,
+  "quality_score": 97,
   "rejection_reason": "Audit the full candidate against the authoritative English and substantiate each finding",
   "review_attempts": 1,
   "review_model": "gpt-6-luna",
+  "review_model_actual": "gpt-6-luna",
   "source_snapshot": "state/sources/16e9ec026a3f8ee93067448d8dae005a3c2da253ca1e93ba1a8e3f97d617f7fc.json",
   "stage": "review1",
   "stage_budget": {
@@ -138,7 +175,7 @@
     "total_reserved_usd": 0.139003,
     "version": 1
   },
-  "status": "in_batch",
+  "status": "complete",
   "translation_attempts": 1,
   "translation_key": "04b8d0bd0c661c7c1e08511390c13857b08a26a0c950e7f8a20a1402f175f118",
   "translation_model_actual": "gpt-6-luna"

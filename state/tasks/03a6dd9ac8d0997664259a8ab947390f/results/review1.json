@@ -1,0 +1,38 @@
+{
+  "provenance": {
+    "model": "gpt-6-luna",
+    "request_id": "f8f8edd3-99f9-4a7f-a65c-38c03f64a3ba",
+    "response_id": "chatcmpl-EtS9b6ajOWQ9z6P7pgpqRPsK0THPh",
+    "usage": {
+      "completion_tokens": 792,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 670,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 9071,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 7968,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 9863
+    }
+  },
+  "received_at": "2026-12-10T07:23:11+00:00",
+  "result": {
+    "findings": [
+      {
+        "location": "الفقرة المقتبسة عن «اتفاقهم الأخوي»",
+        "severity": "minor",
+        "source_quote": "or be involved with astrology, witchcraft, or alchemy.",
+        "suggested_fix": "استبدل «الكيمياء القديمة» بـ«الخيمياء» في هذه العبارة.",
+        "translation_quote": "أو ينخرط في التنجيم أو السحر أو الكيمياء القديمة."
+      }
+    ],
+    "findings_complete": true,
+    "passed": true,
+    "score": 98
+  }
+}

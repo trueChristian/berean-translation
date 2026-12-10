@@ -1,0 +1,14 @@
+{
+  "findings": [
+    {
+      "location": "Poem, stanzas 1 and 3",
+      "severity": "minor",
+      "source_quote": "“whys” and “wherefores”",
+      "suggested_fix": "Use “waaroms en redes” in both places to distinguish the questions from their reasons.",
+      "translation_quote": "“waaroms” en “hoekom”"
+    }
+  ],
+  "outcome": "complete",
+  "reason": null,
+  "stage": "terminal"
+}

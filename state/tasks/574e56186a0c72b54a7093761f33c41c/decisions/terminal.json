@@ -1,0 +1,14 @@
+{
+  "findings": [
+    {
+      "location": "본문, 두 번째 문단",
+      "severity": "minor",
+      "source_quote": "Herein lies the real place of Christian scholarship.",
+      "suggested_fix": "여기에 그리스도교 학문의 진정한 역할이 있습니다.",
+      "translation_quote": "여기에 그리스도교 학문의 진정한 존재 이유가 있습니다."
+    }
+  ],
+  "outcome": "complete",
+  "reason": null,
+  "stage": "terminal"
+}

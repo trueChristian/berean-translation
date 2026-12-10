@@ -1,0 +1,45 @@
+{
+  "provenance": {
+    "model": "gpt-6-luna",
+    "request_id": "f0a72ad1-dbef-4ee2-aae5-0207bad9896b",
+    "response_id": "chatcmpl-EtS9MOa6awHlQQvE1kwvvYlKpRIbv",
+    "usage": {
+      "completion_tokens": 601,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 476,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 2928,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 1825,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 3529
+    }
+  },
+  "received_at": "2026-12-10T07:24:02+00:00",
+  "result": {
+    "findings": [
+      {
+        "location": "title",
+        "severity": "minor",
+        "source_quote": "Precious Letters from Our Readers",
+        "suggested_fix": "Драгоценные письма наших читателей",
+        "translation_quote": "Дорогие письма наших читателей"
+      },
+      {
+        "location": "HTML, sign-off after the paragraph about controversial issues",
+        "severity": "minor",
+        "source_quote": "Your servant in Christ",
+        "suggested_fix": "Ваш слуга во Христе",
+        "translation_quote": "Ваш брат во Христе"
+      }
+    ],
+    "findings_complete": true,
+    "passed": true,
+    "score": 97
+  }
+}

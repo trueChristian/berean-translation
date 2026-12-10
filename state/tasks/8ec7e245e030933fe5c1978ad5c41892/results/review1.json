@@ -1,0 +1,38 @@
+{
+  "provenance": {
+    "model": "gpt-6-luna",
+    "request_id": "d8013013-1b47-47a8-b57d-96ae45574667",
+    "response_id": "chatcmpl-EtS9MaXaOoK1Hyl2JdDyNiplz0yqO",
+    "usage": {
+      "completion_tokens": 780,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 681,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 8005,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 6902,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 8785
+    }
+  },
+  "received_at": "2026-12-10T07:24:07+00:00",
+  "result": {
+    "findings": [
+      {
+        "location": "第2段",
+        "severity": "minor",
+        "source_quote": "Let’s stand for a word of prayer. Can we do that?",
+        "suggested_fix": "让我们站起来祷告，好吗？",
+        "translation_quote": "让我们为祷告的话站起来。可以吗？"
+      }
+    ],
+    "findings_complete": true,
+    "passed": true,
+    "score": 98
+  }
+}

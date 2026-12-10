@@ -1,0 +1,38 @@
+{
+  "provenance": {
+    "model": "gpt-6-luna",
+    "request_id": "d3891646-30e6-415d-96a7-c78dbbafccdc",
+    "response_id": "chatcmpl-EtS9UFcWdX59YdkOJOssiZuV38k2L",
+    "usage": {
+      "completion_tokens": 687,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 596,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 1929,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 826,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 2616
+    }
+  },
+  "received_at": "2026-12-10T07:23:52+00:00",
+  "result": {
+    "findings": [
+      {
+        "location": "Third stanza, line 2",
+        "severity": "minor",
+        "source_quote": "And let God’s will be done",
+        "suggested_fix": "ותן לרצון האל להתגשם",
+        "translation_quote": "והנח לרצון האל להיעשות"
+      }
+    ],
+    "findings_complete": true,
+    "passed": true,
+    "score": 97
+  }
+}

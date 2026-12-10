@@ -1,0 +1,21 @@
+{
+  "findings": [
+    {
+      "location": "Poem, stanza beginning “The gates of hell”",
+      "severity": "minor",
+      "source_quote": "“Ah! join me to thy secret ones!”",
+      "suggested_fix": "Replace “נאמניך” with “הנסתרים שלך” (for example, “אה, צרף אותי אל הנסתרים שלך!”) to preserve the sense of God’s hidden people.",
+      "translation_quote": "“אה, צרף אותי לנאמניך הנסתרים!”"
+    },
+    {
+      "location": "Poem, stanza beginning “Join every soul”",
+      "severity": "minor",
+      "source_quote": "“And all in all for ever live!”",
+      "suggested_fix": "Revise “וחיה בכול ובכל לעולם!” to convey the theological sense of living as “all in all,” for example: “והיה הכול בכול לעולם!”",
+      "translation_quote": "“וחיה בכול ובכל לעולם!”"
+    }
+  ],
+  "outcome": "quality_pass",
+  "reason": null,
+  "stage": "review1"
+}

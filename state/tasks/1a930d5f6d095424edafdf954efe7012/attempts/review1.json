@@ -1,0 +1,32 @@
+{
+  "received_at": "2026-12-10T07:23:22+00:00",
+  "response": {
+    "content": "{\"findings\":[{\"location\":\"HTML, citation block\",\"severity\":\"minor\",\"source_quote\":\"Although discouraged, these words came out\",\"suggested_fix\":\"Même si j’étais découragé, ces paroles me sont venues\",\"translation_quote\":\"Bien que découragé, ces paroles me sont venues\"}],\"findings_complete\":true,\"passed\":true,\"score\":98}",
+    "content_bytes": 328,
+    "content_evidence_truncated": false,
+    "content_sha256": "54b05325d9939bea43b520dd38692ee7619d686208b6e5312f27a6eb87425780",
+    "finish_reason": "stop",
+    "model": "gpt-6-luna",
+    "outcome": "structured_response",
+    "provider_failure": null,
+    "usage": {
+      "completion_tokens": 429,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 341,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 1918,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 815,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 2347
+    }
+  },
+  "review_attempts": 1,
+  "stage": "review1",
+  "translation_attempts": 1
+}

@@ -1,0 +1,32 @@
+{
+  "received_at": "2026-12-10T07:23:53+00:00",
+  "response": {
+    "content": "{\"findings\":[{\"location\":\"HTML, second paragraph\",\"severity\":\"minor\",\"source_quote\":\"we have been in the opposite ditch the last while\",\"suggested_fix\":\"« ces derniers temps, nous avons plutôt été dans l’excès inverse »\",\"translation_quote\":\"nous avons été dans le fossé opposé ces derniers temps\"},{\"location\":\"HTML, second paragraph\",\"severity\":\"minor\",\"source_quote\":\"we receive probably five “positive” ones\",\"suggested_fix\":\"« nous en recevons probablement cinq “positives” »\",\"translation_quote\":\"nous recevons probablement cinq « positifs »\"}],\"findings_complete\":true,\"passed\":true,\"score\":97}",
+    "content_bytes": 625,
+    "content_evidence_truncated": false,
+    "content_sha256": "a47d026e95213e91648d767faf14bcd8fe00fd4c142398bff8fd8a7fd330b9af",
+    "finish_reason": "stop",
+    "model": "gpt-6-luna",
+    "outcome": "structured_response",
+    "provider_failure": null,
+    "usage": {
+      "completion_tokens": 621,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 473,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 4036,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 2933,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 4657
+    }
+  },
+  "review_attempts": 1,
+  "stage": "review1",
+  "translation_attempts": 1
+}

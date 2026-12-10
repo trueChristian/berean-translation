@@ -1,0 +1,38 @@
+{
+  "provenance": {
+    "model": "gpt-6-luna",
+    "request_id": "1da681df-bb45-4aba-8729-f58af270ce03",
+    "response_id": "chatcmpl-EtS9bKIzOGjwAiKUIylYV0VgtFQwR",
+    "usage": {
+      "completion_tokens": 583,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 462,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 7753,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 6650,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 8336
+    }
+  },
+  "received_at": "2026-12-10T07:24:05+00:00",
+  "result": {
+    "findings": [
+      {
+        "location": "Conclusion, final paragraph",
+        "severity": "minor",
+        "source_quote": "By eating a diet full of whole foods, we can reduce our need for some of these other things",
+        "suggested_fix": "Dengan menjalani pola makan yang kaya akan makanan utuh, kita dapat mengurangi kebutuhan akan beberapa hal lain ini",
+        "translation_quote": "Dengan mengonsumsi makanan yang dipenuhi makanan utuh, kita dapat mengurangi kebutuhan akan beberapa hal lain ini"
+      }
+    ],
+    "findings_complete": true,
+    "passed": true,
+    "score": 99
+  }
+}

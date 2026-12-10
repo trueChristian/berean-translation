@@ -1,0 +1,28 @@
+{
+  "findings": [
+    {
+      "location": "Paragraph 1",
+      "severity": "major",
+      "source_quote": "“the nature, life, and Spirit of Jesus Christ”",
+      "suggested_fix": "Replace “טבעם, חייהם ורוחם של ישוע המשיח” with “טבעו, חייו ורוחו של ישוע המשיח”.",
+      "translation_quote": "“טבעם, חייהם ורוחם של ישוע המשיח”"
+    },
+    {
+      "location": "Paragraph 7",
+      "severity": "major",
+      "source_quote": "“the lame and blind, the lunatic and leper”",
+      "suggested_fix": "Replace “אחוז השד” with “אחוז טירוף” (or an equivalent rendering of “lunatic” that does not imply demonic possession).",
+      "translation_quote": "“הפיסח והעיוור, אחוז השד והמצורע”"
+    },
+    {
+      "location": "Paragraph 7, quoted plea",
+      "severity": "major",
+      "source_quote": "“Lord, if you wilt, you canst make me whole.”",
+      "suggested_fix": "Replace “תוכל לטהרני” with “תוכל לרפא אותי” to convey healing rather than ritual purification.",
+      "translation_quote": "“אדוני, אם תרצה, תוכל לטהרני.”"
+    }
+  ],
+  "outcome": "quality_rejection",
+  "reason": null,
+  "stage": "review1"
+}

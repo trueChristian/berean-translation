@@ -1,0 +1,32 @@
+{
+  "received_at": "2026-12-10T07:23:16+00:00",
+  "response": {
+    "content": "{\"findings\":[{\"location\":\"पुराने नियम की चेतावनियाँ, यहेजकेल 16:49 का उद्धरण\",\"severity\":\"major\",\"source_quote\":\"“Pride, fullness of bread, and abundance of idleness was in her and in her daughters”\",\"suggested_fix\":\"“घमण्ड, भरपूर भोजन और आलस्य की बहुतायत उसमें और उसकी बेटियों में थी”\",\"translation_quote\":\"“घमण्ड, भरपूर भोजन और निश्चिन्त सुख उसे और उसकी बेटियों को था”\"},{\"location\":\"उदारता से काटना, गलातियों 6:7–10 का उद्धरण\",\"severity\":\"major\",\"source_quote\":\"“Be not deceived . . . he that soweth to the Spirit shall of the Spirit reap life everlasting.”\",\"suggested_fix\":\"“धोखा न खाओ… जो आत्मा के लिए बोता है, वह आत्मा से अनन्त जीवन की फ़सल काटेगा।”\",\"translation_quote\":\"“धोखा न खाओ… जो शरीर के लिए बोता है, वह शरीर से विनाश की फ़सल काटेगा; और जो आत्मा के लिए बोता है, वह आत्मा से अनन्त जीवन की फ़सल काटेगा।”\"}],\"findings_complete\":true,\"passed\":false,\"score\":92}",
+    "content_bytes": 1551,
+    "content_evidence_truncated": false,
+    "content_sha256": "d062b09289ee15ce50ee2dbce3cd538a2d6477ea1460e13636da49bfe33044aa",
+    "finish_reason": "stop",
+    "model": "gpt-6-luna",
+    "outcome": "structured_response",
+    "provider_failure": null,
+    "usage": {
+      "completion_tokens": 927,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 638,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 27589,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 26486,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 28516
+    }
+  },
+  "review_attempts": 1,
+  "stage": "review1",
+  "translation_attempts": 1
+}

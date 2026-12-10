@@ -1,0 +1,45 @@
+{
+  "provenance": {
+    "model": "gpt-6-luna",
+    "request_id": "ba3ade6a-6c12-47d7-9d56-19f8fe65fcde",
+    "response_id": "chatcmpl-EtS9LbZ9JpqFs7oDnJOdrJfigW8Tw",
+    "usage": {
+      "completion_tokens": 886,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 718,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 3329,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 2226,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 4215
+    }
+  },
+  "received_at": "2026-12-10T07:23:45+00:00",
+  "result": {
+    "findings": [
+      {
+        "location": "Poem, stanza 1, line 1",
+        "severity": "minor",
+        "source_quote": "That awesome Ship",
+        "suggested_fix": "Meli hiyo ya kutisha → Meli hiyo ya kutukuka",
+        "translation_quote": "Meli hiyo ya kutisha"
+      },
+      {
+        "location": "Poem, stanza 3, line 4",
+        "severity": "minor",
+        "source_quote": "On this immortal, heavenly trip!",
+        "suggested_fix": "Katika safari hii ya mbinguni, isiyokoma! → Katika safari hii ya mbinguni, ya milele!",
+        "translation_quote": "Katika safari hii ya mbinguni, isiyokoma!"
+      }
+    ],
+    "findings_complete": true,
+    "passed": true,
+    "score": 97
+  }
+}

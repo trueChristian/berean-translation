@@ -1,0 +1,14 @@
+{
+  "findings": [
+    {
+      "location": "HTML, poem stanza beginning “They know their Captain!”",
+      "severity": "minor",
+      "source_quote": "Oh, what a motley, joyous Crew!",
+      "suggested_fix": "O, wat een bonte en vreugdevolle bemanning!",
+      "translation_quote": "O, wat een bont en vreugdevol gezelschap!"
+    }
+  ],
+  "outcome": "complete",
+  "reason": null,
+  "stage": "terminal"
+}

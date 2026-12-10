@@ -1,0 +1,21 @@
+{
+  "findings": [
+    {
+      "location": "Paragraf di bawah judul “Kasih yang berkorban berbicara lantang”",
+      "severity": "major",
+      "source_quote": "“Will we be remembered as the generation that rose up for the cause of world poverty the best we could with our small numbers?”",
+      "suggested_fix": "Ganti “memperjuangkan kemiskinan dunia” dengan “memperjuangkan pengentasan kemiskinan dunia” agar jelas bahwa yang diperjuangkan adalah pengentasan kemiskinan.",
+      "translation_quote": "“Akankah kita dikenang sebagai generasi yang bangkit memperjuangkan kemiskinan dunia dengan kemampuan terbaik, sekalipun jumlah kita sedikit?”"
+    },
+    {
+      "location": "Paragraf tentang pekerja anak, sebelum kutipan kisah nyata",
+      "severity": "major",
+      "source_quote": "“In our world, 246 million children are in the bonds of child labor.”",
+      "suggested_fix": "Ganti “terjerat dalam kerja paksa” dengan “terjerat dalam pekerja anak” atau “terpaksa melakukan pekerjaan anak” agar tidak mengubah kategori child labor menjadi kerja paksa.",
+      "translation_quote": "“Di dunia kita, 246 juta anak terjerat dalam kerja paksa.”"
+    }
+  ],
+  "outcome": "quality_rejection",
+  "reason": null,
+  "stage": "review1"
+}

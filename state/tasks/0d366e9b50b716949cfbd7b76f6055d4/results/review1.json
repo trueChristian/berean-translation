@@ -1,0 +1,45 @@
+{
+  "provenance": {
+    "model": "gpt-6-luna",
+    "request_id": "a5a89b03-7cf7-43ef-aff3-bf6de8d811c5",
+    "response_id": "chatcmpl-EtS9WgkbZZWAulmzJ65BfjXqfvozE",
+    "usage": {
+      "completion_tokens": 927,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 638,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 27589,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 26486,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 28516
+    }
+  },
+  "received_at": "2026-12-10T07:23:16+00:00",
+  "result": {
+    "findings": [
+      {
+        "location": "पुराने नियम की चेतावनियाँ, यहेजकेल 16:49 का उद्धरण",
+        "severity": "major",
+        "source_quote": "“Pride, fullness of bread, and abundance of idleness was in her and in her daughters”",
+        "suggested_fix": "“घमण्ड, भरपूर भोजन और आलस्य की बहुतायत उसमें और उसकी बेटियों में थी”",
+        "translation_quote": "“घमण्ड, भरपूर भोजन और निश्चिन्त सुख उसे और उसकी बेटियों को था”"
+      },
+      {
+        "location": "उदारता से काटना, गलातियों 6:7–10 का उद्धरण",
+        "severity": "major",
+        "source_quote": "“Be not deceived . . . he that soweth to the Spirit shall of the Spirit reap life everlasting.”",
+        "suggested_fix": "“धोखा न खाओ… जो आत्मा के लिए बोता है, वह आत्मा से अनन्त जीवन की फ़सल काटेगा।”",
+        "translation_quote": "“धोखा न खाओ… जो शरीर के लिए बोता है, वह शरीर से विनाश की फ़सल काटेगा; और जो आत्मा के लिए बोता है, वह आत्मा से अनन्त जीवन की फ़सल काटेगा।”"
+      }
+    ],
+    "findings_complete": true,
+    "passed": false,
+    "score": 92
+  }
+}

@@ -5,7 +5,6 @@
   "autonomous_recovery": false,
   "base_html_sha256": null,
   "base_metadata_sha256": null,
-  "batch": "6ce64624b7c3496597aa03a0894aa4df",
   "campaign": "auto-725977ced2a7c5eebc4bb0c3fc8f43fbb49aa118d9149281493c80181b690ca7",
   "created_at": "2026-12-04T11:24:16+00:00",
   "events": [
@@ -28,10 +27,45 @@
         },
         "total_tokens": 10403
       }
+    },
+    {
+      "model": "gpt-6-luna",
+      "stage": "review1",
+      "usage": {
+        "completion_tokens": 784,
+        "completion_tokens_details": {
+          "accepted_prediction_tokens": 0,
+          "audio_tokens": 0,
+          "reasoning_tokens": 512,
+          "rejected_prediction_tokens": 0
+        },
+        "prompt_tokens": 10757,
+        "prompt_tokens_details": {
+          "audio_tokens": 0,
+          "cache_write_tokens": 9654,
+          "cached_tokens": 1100
+        },
+        "total_tokens": 11541
+      }
     }
   ],
   "failure_kind": "structured_response",
-  "findings": [],
+  "findings": [
+    {
+      "location": "Malaki 4:5–6, first quotation; repeated in the quotation under “Fäder, vänd era hjärtan till era barn” and in the later Malaki 4:6 quotation",
+      "severity": "major",
+      "source_quote": "“lest I come and smite the earth with a curse”",
+      "suggested_fix": "Ändra återgivningen av slutet till exempelvis: ”annars kommer jag och slår jorden med förbannelse” (och gör samma ändring i de upprepade citaten).",
+      "translation_quote": "“så att jag inte kommer och slår jorden med förbannelse”"
+    },
+    {
+      "location": "Ordspråksboken 23:22, in the quotation introducing the passage and in the heading 1 quotation",
+      "severity": "major",
+      "source_quote": "“Hearken unto thy father that begat thee”",
+      "suggested_fix": "Ändra ”som har fött dig” till ”som har avlat dig” i båda citaten, så att fadern inte beskrivs som den som födde barnet.",
+      "translation_quote": "“Lyssna till din far, som har fött dig”"
+    }
+  ],
   "id": "1ea7bfcc4747372d80c9c9553bd3c0a6",
   "issue_id": "e0ce36a8-9040-4c54-94ea-6db6d0dcd0b7",
   "language": "swe",
@@ -120,11 +154,13 @@
     }
   },
   "protected": false,
+  "quality_score": 91,
   "rejection_reason": "Audit the full candidate against the authoritative English and substantiate each finding",
   "review_attempts": 1,
   "review_model": "gpt-6-luna",
+  "review_model_actual": "gpt-6-luna",
   "source_snapshot": "state/sources/1541de9360908254f4c976c96f1de3242d34a93b4a5d267b2798ed9244c32833.json",
-  "stage": "review1",
+  "stage": "correct",
   "stage_budget": {
     "initial_stage": "translate",
     "max_candidate_bytes": 120000,
@@ -138,7 +174,7 @@
     "total_reserved_usd": 0.091176,
     "version": 1
   },
-  "status": "in_batch",
+  "status": "queued",
   "translation_attempts": 1,
   "translation_key": "af774244fbdd8ce2c252f4809af475d03627ed67e251dbf13230ba2e58845bc1",
   "translation_model_actual": "gpt-6-luna"

@@ -1,0 +1,38 @@
+{
+  "provenance": {
+    "model": "gpt-6-luna",
+    "request_id": "5bdf333b-2fe6-4f0c-94e3-4eb41761dc5b",
+    "response_id": "chatcmpl-EtS9n2U6TevyeTeyiBm4pUC1Ch8sV",
+    "usage": {
+      "completion_tokens": 682,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 567,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 4492,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 3389,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 5174
+    }
+  },
+  "received_at": "2026-12-10T07:23:47+00:00",
+  "result": {
+    "findings": [
+      {
+        "location": "Elenco puntato, settimo riferimento",
+        "severity": "major",
+        "source_quote": "“He will be our guide even unto death.” Ps. 4:14",
+        "suggested_fix": "«Egli sarà la nostra guida fino alla morte». Sal. 4:14",
+        "translation_quote": "«Egli sarà la nostra guida fino alla morte». Sal. 48:14"
+      }
+    ],
+    "findings_complete": true,
+    "passed": false,
+    "score": 96
+  }
+}

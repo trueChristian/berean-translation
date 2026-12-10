@@ -1,0 +1,38 @@
+{
+  "provenance": {
+    "model": "gpt-6-luna",
+    "request_id": "d56241cf-ce04-4ee3-88d8-1066b5f0a50f",
+    "response_id": "chatcmpl-EtS9RBqap4WqHiIFKGAiLuEc9RR4W",
+    "usage": {
+      "completion_tokens": 895,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 771,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 3404,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 2301,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 4299
+    }
+  },
+  "received_at": "2026-12-10T07:23:40+00:00",
+  "result": {
+    "findings": [
+      {
+        "location": "Poem paragraph beginning “Love is the watchword on the decks”",
+        "severity": "major",
+        "source_quote": "Love is the watchword on the decks;",
+        "suggested_fix": "عرشوں کو عرشے سے بدلیں، مثلاً: «عرشے پر محبت ہی ان کا نعرہ ہے؛»",
+        "translation_quote": "عرشوں پر محبت ہی ان کا نعرہ ہے؛"
+      }
+    ],
+    "findings_complete": true,
+    "passed": false,
+    "score": 93
+  }
+}

@@ -1,0 +1,45 @@
+{
+  "provenance": {
+    "model": "gpt-6-luna",
+    "request_id": "ad4cc80f-8206-4161-8186-ebef7b9f51be",
+    "response_id": "chatcmpl-EtS9oBhNclsoudh5aQPyveBJeIagD",
+    "usage": {
+      "completion_tokens": 851,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 713,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 2684,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 1581,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 3535
+    }
+  },
+  "received_at": "2026-12-10T07:23:46+00:00",
+  "result": {
+    "findings": [
+      {
+        "location": "歌词，第3节第4行",
+        "severity": "major",
+        "source_quote": "Emptied of sin and self may I be.",
+        "suggested_fix": "愿我脱离罪与自我，得以洁净。",
+        "translation_quote": "愿我脱离罪与自我，成为空虚无有。"
+      },
+      {
+        "location": "标题",
+        "severity": "minor",
+        "source_quote": "Sober Minded",
+        "suggested_fix": "清醒自守",
+        "translation_quote": "谨守清醒"
+      }
+    ],
+    "findings_complete": true,
+    "passed": false,
+    "score": 93
+  }
+}

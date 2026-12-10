@@ -1,0 +1,21 @@
+{
+  "findings": [
+    {
+      "location": "Paragrafo sotto “Insegnamenti sulla signoria di Cristo” che inizia «Non potete essere al servizio…»",
+      "severity": "major",
+      "source_quote": "“Your brokenness is a big part of your beauty. God can’t use your talents until you’re broken. The anointing is not going to be on your life until you’re broken . . .” ... “Brokenness is a mindset.” ... “many sought God on their knees for brokenness”",
+      "suggested_fix": "Sostituire qui «contrizione» con una resa di “brokenness” coerente con l’immagine spirituale del testo, ad esempio «cuore spezzato» o «umiltà davanti a Dio»; per “sought God ... for brokenness”, usare «cercare Dio chiedendogli un cuore spezzato».",
+      "translation_quote": "«La vostra contrizione è una parte importante della vostra bellezza. Dio non può usare i vostri talenti finché non sarete spezzati. L’unzione non sarà sulla vostra vita finché non sarete spezzati... La contrizione è una disposizione d’animo» ... «si sono inginocchiati per cercare Dio e chiedergli di spezzarli»."
+    },
+    {
+      "location": "Stesso paragrafo, frase conclusiva",
+      "severity": "minor",
+      "source_quote": "“Brother Dale’s message on brokenness stirred conviction in our hearts”",
+      "suggested_fix": "Sostituire «ha suscitato nei nostri cuori un profondo senso di colpa» con «ha suscitato nei nostri cuori un profondo senso di convinzione» o una resa equivalente di “conviction”.",
+      "translation_quote": "«Il messaggio del fratello Dale sulla contrizione ha suscitato nei nostri cuori un profondo senso di colpa»"
+    }
+  ],
+  "outcome": "quality_rejection",
+  "reason": null,
+  "stage": "review1"
+}

@@ -1,0 +1,32 @@
+{
+  "received_at": "2026-12-10T07:23:28+00:00",
+  "response": {
+    "content": "{\"findings\":[{\"location\":\"Section 5, first paragraph\",\"severity\":\"minor\",\"source_quote\":\"The years of babies and diapers are precious years\",\"suggested_fix\":\"शिशुओं और डायपर के वर्षों को अनमोल वर्ष कहा जा सकता है\",\"translation_quote\":\"शिशुओं और नैपी के वर्ष अनमोल\"}],\"findings_complete\":true,\"passed\":true,\"score\":98}",
+    "content_bytes": 449,
+    "content_evidence_truncated": false,
+    "content_sha256": "a437c56a53b1edaa6921dab62bf854f400ee2179959e66d3d0c5443456f768e7",
+    "finish_reason": "stop",
+    "model": "gpt-6-luna",
+    "outcome": "structured_response",
+    "provider_failure": null,
+    "usage": {
+      "completion_tokens": 720,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 618,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 7569,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 6466,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 8289
+    }
+  },
+  "review_attempts": 1,
+  "stage": "review1",
+  "translation_attempts": 1
+}

@@ -1,0 +1,38 @@
+{
+  "provenance": {
+    "model": "gpt-6-luna",
+    "request_id": "c7c36073-f7f6-4c70-9589-f3e8d98a7558",
+    "response_id": "chatcmpl-EtS9X4wzgr92L9gcLalTBMAUhL51o",
+    "usage": {
+      "completion_tokens": 605,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 512,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 4187,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 3084,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 4792
+    }
+  },
+  "received_at": "2026-12-10T07:23:54+00:00",
+  "result": {
+    "findings": [
+      {
+        "location": "Paragraph 3",
+        "severity": "minor",
+        "source_quote": "“to keep this magazine going”",
+        "suggested_fix": "Change “magazeti haya” to “gazeti hili” to preserve the singular reference.",
+        "translation_quote": "“ili kuiwezesha magazeti haya kuendelea”"
+      }
+    ],
+    "findings_complete": true,
+    "passed": true,
+    "score": 98
+  }
+}

@@ -1,0 +1,32 @@
+{
+  "received_at": "2026-12-10T07:23:30+00:00",
+  "response": {
+    "content": "{\"findings\":[{\"location\":\"Image 1 alt text\",\"severity\":\"minor\",\"source_quote\":\"An oil lamp beside a rough wall\",\"suggested_fix\":\"’n Olielamp langs ’n growwe muur\",\"translation_quote\":\"’n Olie lamp langs ’n growwe muur\"}],\"findings_complete\":true,\"passed\":true,\"score\":98}",
+    "content_bytes": 279,
+    "content_evidence_truncated": false,
+    "content_sha256": "70d43e8ae132f89b6e676605145a7ccb85117ae5a1e875de8b7dfe13fabcbe05",
+    "finish_reason": "stop",
+    "model": "gpt-6-luna",
+    "outcome": "structured_response",
+    "provider_failure": null,
+    "usage": {
+      "completion_tokens": 1115,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 1022,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 4783,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 3680,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 5898
+    }
+  },
+  "review_attempts": 1,
+  "stage": "review1",
+  "translation_attempts": 1
+}

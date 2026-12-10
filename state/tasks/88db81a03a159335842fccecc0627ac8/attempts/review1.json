@@ -1,0 +1,32 @@
+{
+  "received_at": "2026-12-10T07:24:04+00:00",
+  "response": {
+    "content": "{\"findings\":[{\"location\":\"Paragraph 6\",\"severity\":\"major\",\"source_quote\":\"“the lame and blind, the lunatic and leper”\",\"suggested_fix\":\"“de lama och blinda, de vansinniga och spetälska”\",\"translation_quote\":\"“de lama och blinda, de besatta och spetälska”\"},{\"location\":\"Paragraph 6\",\"severity\":\"major\",\"source_quote\":\"“Lord, if you wilt, you canst make me whole.”\",\"suggested_fix\":\"“Herre, om du vill, kan du göra mig frisk.”\",\"translation_quote\":\"“Herre, om du vill, kan du göra mig ren.”\"},{\"location\":\"Paragraph 6\",\"severity\":\"major\",\"source_quote\":\"“where Christ is born, or his Spirit rises up in the soul, there all self is denied and obliged to leave.”\",\"suggested_fix\":\"“där förnekas allt eget och måste lämna.”\",\"translation_quote\":\"“där förnekas allt själviskt och måste ge sig av.”\"}],\"findings_complete\":true,\"passed\":false,\"score\":91}",
+    "content_bytes": 895,
+    "content_evidence_truncated": false,
+    "content_sha256": "2d71a18393f16004c8f7c72c99a53b461a79c7e4e783537471fb714607d616e5",
+    "finish_reason": "stop",
+    "model": "gpt-6-luna",
+    "outcome": "structured_response",
+    "provider_failure": null,
+    "usage": {
+      "completion_tokens": 741,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 495,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 5342,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 4239,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 6083
+    }
+  },
+  "review_attempts": 1,
+  "stage": "review1",
+  "translation_attempts": 1
+}

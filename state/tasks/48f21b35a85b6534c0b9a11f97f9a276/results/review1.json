@@ -1,0 +1,38 @@
+{
+  "provenance": {
+    "model": "gpt-6-luna",
+    "request_id": "48e27e55-8630-41c3-8b8c-bd39f5bed9fd",
+    "response_id": "chatcmpl-EtSAQfnZdoNiurZOZE9OScKJb3Co2",
+    "usage": {
+      "completion_tokens": 805,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 708,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 3312,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 2209,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 4117
+    }
+  },
+  "received_at": "2026-12-10T07:23:40+00:00",
+  "result": {
+    "findings": [
+      {
+        "location": "Poem, stanza 13",
+        "severity": "minor",
+        "source_quote": "Love is the watchword on the decks;",
+        "suggested_fix": "אהבה היא הסיסמה על הסיפונים;",
+        "translation_quote": "אהבה היא מילת הצופן על הסיפונים;"
+      }
+    ],
+    "findings_complete": true,
+    "passed": true,
+    "score": 97
+  }
+}

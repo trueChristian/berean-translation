@@ -1,0 +1,21 @@
+{
+  "findings": [
+    {
+      "location": "HTML, paragraph 2",
+      "severity": "minor",
+      "source_quote": "If anything, we have been in the opposite ditch the last while.",
+      "suggested_fix": "Se há algo, temos estado no extremo oposto ultimamente.",
+      "translation_quote": "Se alguma coisa, temos estado no extremo oposto ultimamente."
+    },
+    {
+      "location": "HTML, first blockquote",
+      "severity": "minor",
+      "source_quote": "Thank you for this edifying and stirring publication.",
+      "suggested_fix": "Obrigado por esta publicação edificante e inspiradora.",
+      "translation_quote": "Obrigado por esta publicação edificante e comovente."
+    }
+  ],
+  "outcome": "complete",
+  "reason": null,
+  "stage": "terminal"
+}

@@ -1,0 +1,32 @@
+{
+  "received_at": "2026-12-10T07:23:46+00:00",
+  "response": {
+    "content": "{\"findings\":[{\"location\":\"Paragraph 7\",\"severity\":\"major\",\"source_quote\":\"“the lame and blind, the lunatic and leper”\",\"suggested_fix\":\"«ο χωλός και ο τυφλός, ο πάσχων από μανία και ο λεπρός»\",\"translation_quote\":\"«ο χωλός και ο τυφλός, ο δαιμονισμένος και ο λεπρός»\"},{\"location\":\"Paragraph 8\",\"severity\":\"major\",\"source_quote\":\"“by His power and merits with God”\",\"suggested_fix\":\"«με τη δύναμη και την αξιομισθία Του ενώπιον του Θεού»\",\"translation_quote\":\"«με τη δύναμη και τα αξιώματά Του ενώπιον του Θεού»\"}],\"findings_complete\":true,\"passed\":false,\"score\":91}",
+    "content_bytes": 746,
+    "content_evidence_truncated": false,
+    "content_sha256": "e83b86da31e4bb0378da3f06af3587f572a9ba0f41e7796a8281110ef5939f8d",
+    "finish_reason": "stop",
+    "model": "gpt-6-luna",
+    "outcome": "structured_response",
+    "provider_failure": null,
+    "usage": {
+      "completion_tokens": 961,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 760,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 6208,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 5105,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 7169
+    }
+  },
+  "review_attempts": 1,
+  "stage": "review1",
+  "translation_attempts": 1
+}

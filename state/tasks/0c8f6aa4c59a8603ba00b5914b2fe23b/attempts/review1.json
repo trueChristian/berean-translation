@@ -1,0 +1,32 @@
+{
+  "received_at": "2026-12-10T07:23:15+00:00",
+  "response": {
+    "content": "{\"findings\":[{\"location\":\"Article, paragraph beginning “The American church…”\",\"severity\":\"minor\",\"source_quote\":\"“preach until the crowds drown them out”\",\"suggested_fix\":\"“preek totdat die skare hulle oorstem”\",\"translation_quote\":\"“te preek totdat die skare hulle uitdoof”\"}],\"findings_complete\":true,\"passed\":true,\"score\":98}",
+    "content_bytes": 347,
+    "content_evidence_truncated": false,
+    "content_sha256": "74763954ac9beda8d78d457008955e2ae0b0dd705909dbe3cbfeecf046fcc036",
+    "finish_reason": "stop",
+    "model": "gpt-6-luna",
+    "outcome": "structured_response",
+    "provider_failure": null,
+    "usage": {
+      "completion_tokens": 779,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 677,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 7235,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 6132,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 8014
+    }
+  },
+  "review_attempts": 1,
+  "stage": "review1",
+  "translation_attempts": 1
+}

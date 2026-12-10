@@ -5,7 +5,6 @@
   "autonomous_recovery": false,
   "base_html_sha256": null,
   "base_metadata_sha256": null,
-  "batch": "6ce64624b7c3496597aa03a0894aa4df",
   "campaign": "auto-725977ced2a7c5eebc4bb0c3fc8f43fbb49aa118d9149281493c80181b690ca7",
   "created_at": "2026-12-04T11:24:17+00:00",
   "events": [
@@ -28,10 +27,38 @@
         },
         "total_tokens": 3031
       }
+    },
+    {
+      "model": "gpt-6-luna",
+      "stage": "review1",
+      "usage": {
+        "completion_tokens": 1015,
+        "completion_tokens_details": {
+          "accepted_prediction_tokens": 0,
+          "audio_tokens": 0,
+          "reasoning_tokens": 815,
+          "rejected_prediction_tokens": 0
+        },
+        "prompt_tokens": 3385,
+        "prompt_tokens_details": {
+          "audio_tokens": 0,
+          "cache_write_tokens": 2282,
+          "cached_tokens": 1100
+        },
+        "total_tokens": 4400
+      }
     }
   ],
   "failure_kind": "structured_response",
-  "findings": [],
+  "findings": [
+    {
+      "location": "Заключительная молитва: ссылки на Псалом 16:8, Псалом 140:13 и Псалом 63:8",
+      "severity": "major",
+      "source_quote": "“(Ps. 16.8)” … “(Ps. 140.13)” … “(Ps. 63.8)”",
+      "suggested_fix": "Сохранить номера глав и стихов, указанные в оригинале: «(Пс. 16:8)», «(Пс. 140:13)» и «(Пс. 63:8)».",
+      "translation_quote": "“(Пс. 15:8)” … “(Пс. 139:13)” … “(Пс. 62:9)”"
+    }
+  ],
   "id": "1ac63dfb33babfc946d5796b467a9db5",
   "issue_id": "e4a7fc78-9aac-5bb1-9566-12c2a6c03eff",
   "language": "rus",
@@ -120,11 +147,13 @@
     }
   },
   "protected": false,
+  "quality_score": 93,
   "rejection_reason": "Audit the full candidate against the authoritative English and substantiate each finding",
   "review_attempts": 1,
   "review_model": "gpt-6-luna",
+  "review_model_actual": "gpt-6-luna",
   "source_snapshot": "state/sources/917d5e615b6ce76331f0796d91b992be4923bc898644dd4fb8df2c5267649df5.json",
-  "stage": "review1",
+  "stage": "correct",
   "stage_budget": {
     "initial_stage": "translate",
     "max_candidate_bytes": 120000,
@@ -138,7 +167,7 @@
     "total_reserved_usd": 0.086683,
     "version": 1
   },
-  "status": "in_batch",
+  "status": "queued",
   "translation_attempts": 1,
   "translation_key": "ab1ed9494bf40129521343b3ee636c61f037698048fb4506994df4a5db685ed6",
   "translation_model_actual": "gpt-6-luna"

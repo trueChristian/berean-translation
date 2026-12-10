@@ -1,0 +1,32 @@
+{
+  "received_at": "2026-12-10T07:24:11+00:00",
+  "response": {
+    "content": "{\"findings\":[{\"location\":\"Hymn list, item 3\",\"severity\":\"minor\",\"source_quote\":\"Great God, Indulge My Humble Claim\",\"suggested_fix\":\"Grand Dieu, accueille mon humble prière (23)\",\"translation_quote\":\"Grand Dieu, accueille ma humble prière (23)\"}],\"findings_complete\":true,\"passed\":true,\"score\":99}",
+    "content_bytes": 299,
+    "content_evidence_truncated": false,
+    "content_sha256": "7f462a9bed036a8117143edf2bc875c20456d8933ffbc1e4d19a71e3d6f1e1c4",
+    "finish_reason": "stop",
+    "model": "gpt-6-luna",
+    "outcome": "structured_response",
+    "provider_failure": null,
+    "usage": {
+      "completion_tokens": 706,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 607,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 6603,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 5500,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 7309
+    }
+  },
+  "review_attempts": 1,
+  "stage": "review1",
+  "translation_attempts": 1
+}

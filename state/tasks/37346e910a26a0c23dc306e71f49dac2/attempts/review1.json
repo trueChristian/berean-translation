@@ -1,0 +1,32 @@
+{
+  "received_at": "2026-12-10T07:23:34+00:00",
+  "response": {
+    "content": "{\"findings\":[{\"location\":\"Final paragraph\",\"severity\":\"major\",\"source_quote\":\"God has promised to perfect the things which concern you\",\"suggested_fix\":\"God heeft beloofd te volmaken wat jou aangaat\",\"translation_quote\":\"God heeft beloofd de dingen die jou aangaan tot stand te brengen\"}],\"findings_complete\":true,\"passed\":false,\"score\":93}",
+    "content_bytes": 340,
+    "content_evidence_truncated": false,
+    "content_sha256": "8791aa938558c8df9f81a58fdc4ddac38a53a5239a97111305179acf076dd19a",
+    "finish_reason": "stop",
+    "model": "gpt-6-luna",
+    "outcome": "structured_response",
+    "provider_failure": null,
+    "usage": {
+      "completion_tokens": 818,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 722,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 6608,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 5505,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 7426
+    }
+  },
+  "review_attempts": 1,
+  "stage": "review1",
+  "translation_attempts": 1
+}

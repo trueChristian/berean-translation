@@ -5,7 +5,6 @@
   "autonomous_recovery": false,
   "base_html_sha256": null,
   "base_metadata_sha256": null,
-  "batch": "6ce64624b7c3496597aa03a0894aa4df",
   "campaign": "auto-725977ced2a7c5eebc4bb0c3fc8f43fbb49aa118d9149281493c80181b690ca7",
   "created_at": "2026-12-04T11:24:15+00:00",
   "events": [
@@ -28,10 +27,45 @@
         },
         "total_tokens": 9676
       }
+    },
+    {
+      "model": "gpt-6-luna",
+      "stage": "review1",
+      "usage": {
+        "completion_tokens": 1128,
+        "completion_tokens_details": {
+          "accepted_prediction_tokens": 0,
+          "audio_tokens": 0,
+          "reasoning_tokens": 785,
+          "rejected_prediction_tokens": 0
+        },
+        "prompt_tokens": 10030,
+        "prompt_tokens_details": {
+          "audio_tokens": 0,
+          "cache_write_tokens": 8927,
+          "cached_tokens": 1100
+        },
+        "total_tokens": 11158
+      }
     }
   ],
   "failure_kind": "structured_response",
-  "findings": [],
+  "findings": [
+    {
+      "location": "Paragraphs 2, 10, 11, and 12",
+      "severity": "major",
+      "source_quote": "“a group of radical Christians”; “a community was birthed that became an oasis of radical Christian living”; “these radical groups”; “other radical movements”",
+      "suggested_fix": "In these instances, replace “মৌলবাদী” with wording that conveys radical/committed Christian practice without implying fundamentalism, such as “প্রচলিত ধারার বাইরে” or “আমূল” as contextually appropriate. For example: “আমূল খ্রিস্টীয় জীবনযাপনের মরূদ্যান” and “এই ধরনের আমূলপন্থী গোষ্ঠী।”",
+      "translation_quote": "“মৌলবাদী খ্রিস্টান”; “মৌলবাদী খ্রিস্টীয় জীবনযাপনের মরূদ্যান”; “মৌলবাদী গোষ্ঠী”; “মৌলবাদী আন্দোলন”"
+    },
+    {
+      "location": "Quote beginning “In their ‘brotherly agreement’”",
+      "severity": "major",
+      "source_quote": "“be involved with astrology, witchcraft, or alchemy”",
+      "suggested_fix": "Replace “রসায়নচর্চায়” with “আলকেমি চর্চায়” so the specific historical practice of alchemy is not changed into chemistry.",
+      "translation_quote": "“জ্যোতিষ, জাদুবিদ্যা বা রসায়নচর্চায় যুক্ত হবে না”"
+    }
+  ],
   "id": "6d52af03869bc8ed4155bad952e665e6",
   "issue_id": "e0397047-e2ff-4ec0-bacc-8c286b979f15",
   "language": "ben",
@@ -120,11 +154,13 @@
     }
   },
   "protected": false,
+  "quality_score": 91,
   "rejection_reason": "Audit the full candidate against the authoritative English and substantiate each finding",
   "review_attempts": 1,
   "review_model": "gpt-6-luna",
+  "review_model_actual": "gpt-6-luna",
   "source_snapshot": "state/sources/5527a501a40af8db2a751f9def5185f3e214ba69c6f2f9eb3cb5660e3c55c7f3.json",
-  "stage": "review1",
+  "stage": "correct",
   "stage_budget": {
     "initial_stage": "translate",
     "max_candidate_bytes": 120000,
@@ -138,7 +174,7 @@
     "total_reserved_usd": 0.090489,
     "version": 1
   },
-  "status": "in_batch",
+  "status": "queued",
   "translation_attempts": 1,
   "translation_key": "4cbe2106d7ed6106c78724544bf86ffadbe3f0ff315a23ef8c063e816a84ecbb",
   "translation_model_actual": "gpt-6-luna"

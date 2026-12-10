@@ -1,0 +1,52 @@
+{
+  "provenance": {
+    "model": "gpt-6-luna",
+    "request_id": "794a461b-112a-4cc9-8bbf-00cacc557199",
+    "response_id": "chatcmpl-EtSAl60lyrx0TXTTejTvhPAWzM046",
+    "usage": {
+      "completion_tokens": 1247,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 865,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 10106,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 9003,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 11353
+    }
+  },
+  "received_at": "2026-12-10T07:24:10+00:00",
+  "result": {
+    "findings": [
+      {
+        "location": "Абзац о встрече в амбаре в 1728 году",
+        "severity": "major",
+        "source_quote": "“They laid a split rail on the barn hill, with Conrad on one side”",
+        "suggested_fix": "«На холме у амбара они положили расколотую деревянную рейку; Конрад встал с одной стороны…»",
+        "translation_quote": "«На холме у амбара они положили поперек рельс расколотое бревно, Конрад встал с одной стороны…»"
+      },
+      {
+        "location": "Абзац о крещении 17 новообращённых",
+        "severity": "minor",
+        "source_quote": "“They ordained the only man they knew, Conrad Beissel, to be the first elder of that new congregation.”",
+        "suggested_fix": "«Они рукоположили единственного известного им человека, Конрада Байсселя, в качестве первого старейшины новой общины.»",
+        "translation_quote": "«Они рукоположили единственного известного им человека, Конрада Байсселя, в первые старейшины новой общины.»"
+      },
+      {
+        "location": "Абзац о распорядке дня общины",
+        "severity": "minor",
+        "source_quote": "“The single members lay down to rest on their wooden pillows and bench beds…”",
+        "suggested_fix": "Заменить «Одинокие члены общины» на «Неженатые члены общины» или «Безбрачные члены общины».",
+        "translation_quote": "«Одинокие члены общины ложились отдыхать на деревянные подушки и кровати-скамьи…»"
+      }
+    ],
+    "findings_complete": true,
+    "passed": false,
+    "score": 94
+  }
+}

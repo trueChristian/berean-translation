@@ -1,0 +1,32 @@
+{
+  "received_at": "2026-12-10T07:23:58+00:00",
+  "response": {
+    "content": "{\"findings\":[{\"location\":\"Paragraph 2\",\"severity\":\"major\",\"source_quote\":\"Everything besides this is self, is fiction, is respectability, is self will\",\"suggested_fix\":\"Replace “aansienlikheid” with “fatsoenlikheid” or “respektabiliteit” to convey “respectability.”\",\"translation_quote\":\"Alles behalwe dit is self, is fiksie, is aansienlikheid, is eiewilligheid\"},{\"location\":\"Title\",\"severity\":\"minor\",\"source_quote\":\"The True Way of Turning to God\",\"suggested_fix\":\"Die ware weg om jou tot God te wend\",\"translation_quote\":\"Die ware weg na God\"}],\"findings_complete\":true,\"passed\":false,\"score\":92}",
+    "content_bytes": 616,
+    "content_evidence_truncated": false,
+    "content_sha256": "550f007d5ec28e5836aafaa96b83fa643af906b1da9147174a0c6a5183a9260c",
+    "finish_reason": "stop",
+    "model": "gpt-6-luna",
+    "outcome": "structured_response",
+    "provider_failure": null,
+    "usage": {
+      "completion_tokens": 717,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 543,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 5324,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 4221,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 6041
+    }
+  },
+  "review_attempts": 1,
+  "stage": "review1",
+  "translation_attempts": 1
+}

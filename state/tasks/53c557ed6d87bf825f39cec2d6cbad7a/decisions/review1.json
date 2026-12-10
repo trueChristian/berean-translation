@@ -1,0 +1,14 @@
+{
+  "findings": [
+    {
+      "location": "HTML, section 6, Titus 2:3–5 quotation",
+      "severity": "major",
+      "source_quote": "“they are to teach what is good and so train the young women ... to be ... working at home”",
+      "suggested_fix": "Replace «aconsejar a las jóvenes» with «formar a las jóvenes» and «cuidadosas de su hogar» with «trabajadoras en casa» to preserve the printed meaning.",
+      "translation_quote": "«deben enseñar lo bueno y aconsejar a las jóvenes ... cuidadosas de su hogar»"
+    }
+  ],
+  "outcome": "quality_rejection",
+  "reason": null,
+  "stage": "review1"
+}

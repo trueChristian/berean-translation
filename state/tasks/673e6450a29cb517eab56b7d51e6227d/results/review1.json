@@ -1,0 +1,38 @@
+{
+  "provenance": {
+    "model": "gpt-6-luna",
+    "request_id": "3f830b2b-c92a-4d4b-97b4-1498ee06fd5e",
+    "response_id": "chatcmpl-EtS9ooTlYnt7jQBTK3Ww76fs2E5wW",
+    "usage": {
+      "completion_tokens": 638,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 512,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 8095,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 6992,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 8733
+    }
+  },
+  "received_at": "2026-12-10T07:23:51+00:00",
+  "result": {
+    "findings": [
+      {
+        "location": "פסקה תחת הכותרת „איך להתחיל”",
+        "severity": "minor",
+        "source_quote": "Begin eating more raw fruits and vegetables.",
+        "suggested_fix": "החליפו את „פירות וירקות טריים” ב„פירות וירקות לא מבושלים” כדי לשמר את ההנחיה לאכול אותם כשהם נאים.",
+        "translation_quote": "התחילו לאכול יותר פירות וירקות טריים."
+      }
+    ],
+    "findings_complete": true,
+    "passed": true,
+    "score": 98
+  }
+}

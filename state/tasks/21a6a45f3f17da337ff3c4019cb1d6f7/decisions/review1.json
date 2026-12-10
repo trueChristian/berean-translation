@@ -1,0 +1,21 @@
+{
+  "findings": [
+    {
+      "location": "Stanza 2, lines 7–8",
+      "severity": "major",
+      "source_quote": "“Any of my heart’s desire, any of my first true love”",
+      "suggested_fix": "Replace “irgendeine meiner ersten wahren Lieben” with “meine erste wahre Liebe” to preserve the singular first love and avoid suggesting multiple romantic loves.",
+      "translation_quote": "“irgendeinen Wunsch meines Herzens, irgendeine meiner ersten wahren Lieben”"
+    },
+    {
+      "location": "Stanza 3, line 5",
+      "severity": "major",
+      "source_quote": "“Whether called to joyful singlehood, or called to marriage sweet”",
+      "suggested_fix": "Replace “Ehelosigkeit” with wording for being unmarried, such as “unverheiratetes Leben,” so the line does not imply celibacy or a vow.",
+      "translation_quote": "“Ob wir zur freudigen Ehelosigkeit oder zur schönen Ehe berufen sind”"
+    }
+  ],
+  "outcome": "quality_rejection",
+  "reason": null,
+  "stage": "review1"
+}

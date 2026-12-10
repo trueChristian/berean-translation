@@ -1,0 +1,14 @@
+{
+  "findings": [
+    {
+      "location": "Poem stanza beginning “In them let all mankind behold”",
+      "severity": "major",
+      "source_quote": "Mighty their envious woes to move,",
+      "suggested_fix": "وليكونوا أقوياء في تحريك أعدائهم الحاسدين،",
+      "translation_quote": "ولتثر أحزانهم الحاسدين،"
+    }
+  ],
+  "outcome": "quality_rejection",
+  "reason": null,
+  "stage": "review1"
+}

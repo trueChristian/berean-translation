@@ -1,0 +1,45 @@
+{
+  "provenance": {
+    "model": "gpt-6-luna",
+    "request_id": "1d545280-3ff1-4887-8cbc-154f479cac36",
+    "response_id": "chatcmpl-EtS9rqkZennzK6aVQ1slVnPC1qoF1",
+    "usage": {
+      "completion_tokens": 711,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 512,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 5080,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 3977,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 5791
+    }
+  },
+  "received_at": "2026-12-10T07:23:37+00:00",
+  "result": {
+    "findings": [
+      {
+        "location": "시의 9연, 3행",
+        "severity": "major",
+        "source_quote": "Your stronger proofs divinely give, / And show me where the Christians live.",
+        "suggested_fix": "더 강력한 증거를 보여 주고, / 그리스도인들이 사는 곳을 내게 보여 다오.",
+        "translation_quote": "더 확실한 증거를 / 하나님께서 주셨음을 보이고, 그리스도인들이 사는 곳을 내게 보여 다오."
+      },
+      {
+        "location": "시의 3연, 3행",
+        "severity": "minor",
+        "source_quote": "They claim’d the grace, through Jesus given;",
+        "suggested_fix": "예수께서 주신 은혜를 붙들었네.",
+        "translation_quote": "예수께서 주신 은혜를 구했고,"
+      }
+    ],
+    "findings_complete": true,
+    "passed": false,
+    "score": 92
+  }
+}

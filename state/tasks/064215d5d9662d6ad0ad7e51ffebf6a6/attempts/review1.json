@@ -1,0 +1,32 @@
+{
+  "received_at": "2026-12-10T07:23:13+00:00",
+  "response": {
+    "content": "{\"findings\":[{\"location\":\"Stanza beginning «ingen altfor stivede kapper»\",\"severity\":\"major\",\"source_quote\":\"“No robes too starched, no minds too great, / To stoop and lift a fallen mate”\",\"suggested_fix\":\"Replace the second line with «ingen sinn så store at de ikke bøyer seg og løfter en fallen kamerat,» so the lines convey that none are too grand to help a fallen crewmate.\",\"translation_quote\":\"“ingen altfor stivede kapper, ingen altfor store sinn, / som vegrer seg for å bøye seg og løfte en fallen kamerat,”\"}],\"findings_complete\":true,\"passed\":false,\"score\":93}",
+    "content_bytes": 588,
+    "content_evidence_truncated": false,
+    "content_sha256": "c4688f80d251c03d52e262c49a60cc3afd52e7d578585693375556a01a076302",
+    "finish_reason": "stop",
+    "model": "gpt-6-luna",
+    "outcome": "structured_response",
+    "provider_failure": null,
+    "usage": {
+      "completion_tokens": 786,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 617,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 3259,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 2156,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 4045
+    }
+  },
+  "review_attempts": 1,
+  "stage": "review1",
+  "translation_attempts": 1
+}

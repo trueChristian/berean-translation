@@ -1,0 +1,14 @@
+{
+  "findings": [
+    {
+      "location": "Poem stanza 9, first line",
+      "severity": "minor",
+      "source_quote": "Their aristocracy, their pride,",
+      "suggested_fix": "Ihr aristokratischer Stand, ihr Stolz,",
+      "translation_quote": "Ihr Standesdünkel, ihr Stolz,"
+    }
+  ],
+  "outcome": "complete",
+  "reason": null,
+  "stage": "terminal"
+}

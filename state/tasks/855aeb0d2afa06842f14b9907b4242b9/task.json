@@ -5,7 +5,6 @@
   "autonomous_recovery": false,
   "base_html_sha256": null,
   "base_metadata_sha256": null,
-  "batch": "6ce64624b7c3496597aa03a0894aa4df",
   "campaign": "auto-725977ced2a7c5eebc4bb0c3fc8f43fbb49aa118d9149281493c80181b690ca7",
   "created_at": "2026-12-04T11:24:15+00:00",
   "events": [
@@ -28,10 +27,38 @@
         },
         "total_tokens": 3491
       }
+    },
+    {
+      "model": "gpt-6-luna",
+      "stage": "review1",
+      "usage": {
+        "completion_tokens": 581,
+        "completion_tokens_details": {
+          "accepted_prediction_tokens": 0,
+          "audio_tokens": 0,
+          "reasoning_tokens": 427,
+          "rejected_prediction_tokens": 0
+        },
+        "prompt_tokens": 3845,
+        "prompt_tokens_details": {
+          "audio_tokens": 0,
+          "cache_write_tokens": 2742,
+          "cached_tokens": 1100
+        },
+        "total_tokens": 4426
+      }
     }
   ],
   "failure_kind": "structured_response",
-  "findings": [],
+  "findings": [
+    {
+      "location": "첫 문단",
+      "severity": "major",
+      "source_quote": "“why was a company that was borrowing billions of dollars from a country that is borrowing trillions of dollars from another country”",
+      "suggested_fix": "“수십억 달러를 빌리고 있는 회사가, 다른 나라에서 수조 달러를 빌리고 있는 국가로부터 왜 …”로 고쳐 금액과 차입 주체의 관계를 바로잡으세요.",
+      "translation_quote": "“수십억 달러를 빌리고 있는 나라에서 수조 달러를 빌리는 회사가”"
+    }
+  ],
   "id": "855aeb0d2afa06842f14b9907b4242b9",
   "issue_id": "e0397047-e2ff-4ec0-bacc-8c286b979f15",
   "language": "kor",
@@ -120,11 +147,13 @@
     }
   },
   "protected": false,
+  "quality_score": 91,
   "rejection_reason": "Audit the full candidate against the authoritative English and substantiate each finding",
   "review_attempts": 1,
   "review_model": "gpt-6-luna",
+  "review_model_actual": "gpt-6-luna",
   "source_snapshot": "state/sources/64d081048b84989b27789550f5bb3de0d5761e9021ee6bf90dbebf93d3d2466d.json",
-  "stage": "review1",
+  "stage": "correct",
   "stage_budget": {
     "initial_stage": "translate",
     "max_candidate_bytes": 120000,
@@ -138,7 +167,7 @@
     "total_reserved_usd": 0.08714,
     "version": 1
   },
-  "status": "in_batch",
+  "status": "queued",
   "translation_attempts": 1,
   "translation_key": "49ddc4eb4b3e5dd2bf64b2486b4c7c8160502019ee0b5e0661a9eb80c5b51108",
   "translation_model_actual": "gpt-6-luna"

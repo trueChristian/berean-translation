@@ -1,0 +1,28 @@
+{
+  "findings": [
+    {
+      "location": "Citazione di Isaia 40:9-11",
+      "severity": "major",
+      "source_quote": "“his reward is with him, and his work before him.”",
+      "suggested_fix": "«il suo premio è con lui e la sua opera è davanti a lui»",
+      "translation_quote": "«il suo premio è con lui e la sua ricompensa lo precede»"
+    },
+    {
+      "location": "Citazione di Deuteronomio 34:9-12",
+      "severity": "major",
+      "source_quote": "“and in all the great terror which Moses shewed in the sight of all Israel.”",
+      "suggested_fix": "«e per tutto il grande terrore che Mosè suscitò agli occhi di tutto Israele»",
+      "translation_quote": "«e per tutti i grandi prodigi che Mosè compì davanti agli occhi di tutto Israele»"
+    },
+    {
+      "location": "Citazione attribuita a Napoleone",
+      "severity": "minor",
+      "source_quote": "“and to this very day millions will die for Him.”",
+      "suggested_fix": "«e ancora oggi milioni di persone moriranno per lui»",
+      "translation_quote": "«e ancora oggi milioni di persone morirebbero per lui»"
+    }
+  ],
+  "outcome": "quality_rejection",
+  "reason": null,
+  "stage": "review1"
+}

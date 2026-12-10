@@ -1,0 +1,38 @@
+{
+  "provenance": {
+    "model": "gpt-6-luna",
+    "request_id": "96d08672-594b-4fc6-b94f-887703eb85dc",
+    "response_id": "chatcmpl-EtSA35eZORC17ABErr3LlqMo4C8zq",
+    "usage": {
+      "completion_tokens": 477,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 383,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 2350,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 1247,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 2827
+    }
+  },
+  "received_at": "2026-12-10T07:23:43+00:00",
+  "result": {
+    "findings": [
+      {
+        "location": "Poem, fourth stanza, line 4",
+        "severity": "minor",
+        "source_quote": "The eternally righteous son of God,",
+        "suggested_fix": "Die ewig regverdige Seun van God,",
+        "translation_quote": "Die ewigdurend regverdige Seun van God,"
+      }
+    ],
+    "findings_complete": true,
+    "passed": true,
+    "score": 99
+  }
+}

@@ -1,0 +1,21 @@
+{
+  "findings": [
+    {
+      "location": "Testimonio de Kathleen, párrafo sobre Mark y los hijos",
+      "severity": "major",
+      "source_quote": "We had two children.",
+      "suggested_fix": "We had two daughters.",
+      "translation_quote": "Tuvimos dos hijos."
+    },
+    {
+      "location": "Testimonio de Kathleen, párrafo sobre su búsqueda en la librería",
+      "severity": "major",
+      "source_quote": "I nearly wore those tapes out over the next year of my seeking God",
+      "suggested_fix": "Casi desgasté esas cintas durante el año siguiente mientras buscaba a Dios.",
+      "translation_quote": "Casi desgasté esas cintas durante el año siguiente, mientras buscaba a Dios"
+    }
+  ],
+  "outcome": "quality_rejection",
+  "reason": null,
+  "stage": "review1"
+}

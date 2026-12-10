@@ -1,0 +1,38 @@
+{
+  "provenance": {
+    "model": "gpt-6-luna",
+    "request_id": "5b6bddc2-d221-41ea-984d-914ea01ce59f",
+    "response_id": "chatcmpl-EtS9Uuun136wJHXa1toNAAMwyvXf4",
+    "usage": {
+      "completion_tokens": 766,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 662,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 8502,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 7399,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 9268
+    }
+  },
+  "received_at": "2026-12-10T07:23:52+00:00",
+  "result": {
+    "findings": [
+      {
+        "location": "Paragraph beginning “Sometimes a whole county…”",
+        "severity": "major",
+        "source_quote": "“Sometimes a whole county can be caught off guard”",
+        "suggested_fix": "“Ibland kan ett helt county bli överrumplat”",
+        "translation_quote": "“Ibland kan ett helt land bli överrumplat”"
+      }
+    ],
+    "findings_complete": true,
+    "passed": false,
+    "score": 92
+  }
+}

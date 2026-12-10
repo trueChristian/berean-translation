@@ -1,0 +1,21 @@
+{
+  "findings": [
+    {
+      "location": "الفقرة الأولى",
+      "severity": "minor",
+      "source_quote": "“His most used and representative servants”",
+      "suggested_fix": "استبدل «خدامه الأكثر استخدامًا وتمثيلًا» بـ«خدامه الذين استخدمهم أكثر من غيرهم والذين يمثلون غيرهم» أو صياغة عربية طبيعية مماثلة.",
+      "translation_quote": "«خدامه الأكثر استخدامًا وتمثيلًا»"
+    },
+    {
+      "location": "الفقرة الرابعة",
+      "severity": "minor",
+      "source_quote": "“plowing a lonely furrow”",
+      "suggested_fix": "استخدم تعبيرًا عربيًا طبيعيًا يحفظ معنى خوض مسار منفرد، مثل «يشقّ طريقًا منفردًا».",
+      "translation_quote": "«ويحرث أخدودًا وحيدًا»"
+    }
+  ],
+  "outcome": "quality_pass",
+  "reason": null,
+  "stage": "review1"
+}

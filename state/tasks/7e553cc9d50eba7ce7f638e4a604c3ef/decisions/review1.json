@@ -1,0 +1,21 @@
+{
+  "findings": [
+    {
+      "location": "Poem stanza 8, line 1",
+      "severity": "major",
+      "source_quote": "No robes too starched, no minds too great, / To stoop and lift a fallen mate,",
+      "suggested_fix": "لا ثيابٌ شديدة النشا، ولا عقولٌ متعاليةٌ تحول دون الانحناء لرفع رفيقٍ سقط،",
+      "translation_quote": "لا ثيابٌ شديدة النشا، ولا عقولٌ متعالية، / تأنف من الانحناء لرفع رفيقٍ سقط،"
+    },
+    {
+      "location": "Poem stanza 9, line 3",
+      "severity": "major",
+      "source_quote": "Ah, what a Crew! Unlikely Crew,",
+      "suggested_fix": "آه، يا له من طاقم! طاقمٌ غير متوقَّع،",
+      "translation_quote": "آه، يا له من طاقم! طاقمٌ لا يُتوقع منه ذلك،"
+    }
+  ],
+  "outcome": "quality_rejection",
+  "reason": null,
+  "stage": "review1"
+}

@@ -1,0 +1,38 @@
+{
+  "provenance": {
+    "model": "gpt-6-luna",
+    "request_id": "821a7472-ddd4-401b-96d1-570b336cfb07",
+    "response_id": "chatcmpl-EtS9Lnoctc119ngbllZZBEqNiv8Ye",
+    "usage": {
+      "completion_tokens": 617,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 467,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 2028,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 925,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 2645
+    }
+  },
+  "received_at": "2026-12-10T07:23:45+00:00",
+  "result": {
+    "findings": [
+      {
+        "location": "Τρίτη παράγραφος, πρώτη πρόταση",
+        "severity": "minor",
+        "source_quote": "“The ‘Rock of Ages’ may be beaten by the storms and waves of adversity”",
+        "suggested_fix": "Ο «Βράχος των Αιώνων» μπορεί να χτυπιέται από τις θύελλες και τα κύματα των αντιξοοτήτων",
+        "translation_quote": "Ο «Βράχος των Αιώνων» μπορεί να δοκιμάζεται από τις θύελλες και τα κύματα των αντιξοοτήτων"
+      }
+    ],
+    "findings_complete": true,
+    "passed": true,
+    "score": 98
+  }
+}

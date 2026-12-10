@@ -1,0 +1,32 @@
+{
+  "received_at": "2026-12-10T07:23:58+00:00",
+  "response": {
+    "content": "{\"findings\":[{\"location\":\"Section 7, first paragraph\",\"severity\":\"minor\",\"source_quote\":\"“we’re also keeping an up-to-date house”\",\"suggested_fix\":\"«vi holder også hjemmet vårt moderne»\",\"translation_quote\":\"«men vi holder også huset oppdatert»\"}],\"findings_complete\":true,\"passed\":true,\"score\":98}",
+    "content_bytes": 311,
+    "content_evidence_truncated": false,
+    "content_sha256": "8051f14545b3edee3b1078f2582efeb6506946eeb9842f15594a794e0db190e0",
+    "finish_reason": "stop",
+    "model": "gpt-6-luna",
+    "outcome": "structured_response",
+    "provider_failure": null,
+    "usage": {
+      "completion_tokens": 601,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 512,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 7120,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 6017,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 7721
+    }
+  },
+  "review_attempts": 1,
+  "stage": "review1",
+  "translation_attempts": 1
+}

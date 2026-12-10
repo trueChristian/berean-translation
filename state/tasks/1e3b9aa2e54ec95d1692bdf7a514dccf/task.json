@@ -5,7 +5,6 @@
   "autonomous_recovery": false,
   "base_html_sha256": null,
   "base_metadata_sha256": null,
-  "batch": "6ce64624b7c3496597aa03a0894aa4df",
   "campaign": "auto-725977ced2a7c5eebc4bb0c3fc8f43fbb49aa118d9149281493c80181b690ca7",
   "created_at": "2026-12-04T11:24:16+00:00",
   "events": [
@@ -28,10 +27,67 @@
         },
         "total_tokens": 2469
       }
+    },
+    {
+      "model": "gpt-6-luna",
+      "stage": "review1",
+      "usage": {
+        "completion_tokens": 413,
+        "completion_tokens_details": {
+          "accepted_prediction_tokens": 0,
+          "audio_tokens": 0,
+          "reasoning_tokens": 0,
+          "rejected_prediction_tokens": 0
+        },
+        "prompt_tokens": 2595,
+        "prompt_tokens_details": {
+          "audio_tokens": 0,
+          "cache_write_tokens": 1492,
+          "cached_tokens": 1100
+        },
+        "total_tokens": 3008
+      }
     }
   ],
   "failure_kind": "structured_response",
-  "findings": [],
+  "findings": [
+    {
+      "location": "Ubeti wa 1, mstari wa 1",
+      "severity": "minor",
+      "source_quote": "Oh, why am I here in this place of unrest",
+      "suggested_fix": "Loo, kwa nini niko hapa, mahali hapa pasipo na amani,",
+      "translation_quote": "Loo, kwa nini niko hapa, mahali hapa pa taabu,"
+    },
+    {
+      "location": "Ubeti wa 2, mstari wa 3",
+      "severity": "minor",
+      "source_quote": "For vain earthly pleasures my soul did I sell",
+      "suggested_fix": "Kwa anasa za dunia zisizo na maana niliiuza nafsi yangu;",
+      "translation_quote": "Niliiuza nafsi yangu kwa anasa za dunia zisizo na maana;"
+    },
+    {
+      "location": "Ubeti wa 4, mstari wa 2",
+      "severity": "minor",
+      "source_quote": "I hardened my heart and I turned from His plea.",
+      "suggested_fix": "Niliufanya moyo wangu kuwa mgumu na nikapuuza ombi Lake.",
+      "translation_quote": "Niliufanya moyo wangu kuwa mgumu na nikakataa ombi Lake."
+    },
+    {
+      "location": "Ubeti wa 6, mstari wa 1",
+      "severity": "minor",
+      "source_quote": "This torture and suff’ring, how long can I stand?",
+      "suggested_fix": "Mateso haya na dhiki hii, nitawezaje kustahimili?",
+      "translation_quote": "Mateso haya, maumivu haya, nitawezaje kuyavumilia kwa muda gani?"
+    },
+    {
+      "location": "Ubeti wa 7, mstari wa 3",
+      "severity": "minor",
+      "source_quote": "The price I must pay is too horrid to tell",
+      "suggested_fix": "Gharama ninayopaswa kulipa inatisha mno kueleza;",
+      "translation_quote": "Gharama nitakayolipa ni ya kutisha mno kueleza;"
+    }
+  ],
+  "finished_at": "2026-12-10T07:23:23+00:00",
   "id": "1e3b9aa2e54ec95d1692bdf7a514dccf",
   "issue_id": "e0ce36a8-9040-4c54-94ea-6db6d0dcd0b7",
   "language": "swa",
@@ -120,9 +176,11 @@
     }
   },
   "protected": false,
+  "quality_score": 97,
   "rejection_reason": "Audit the full candidate against the authoritative English and substantiate each finding",
   "review_attempts": 1,
   "review_model": "gpt-6-luna",
+  "review_model_actual": "gpt-6-luna",
   "source_snapshot": "state/sources/43ac40f94f455da6c0baf2e20140c154816080662a0da5c7a1c11608b651d511.json",
   "stage": "review1",
   "stage_budget": {
@@ -138,7 +196,7 @@
     "total_reserved_usd": 0.086264,
     "version": 1
   },
-  "status": "in_batch",
+  "status": "complete",
   "translation_attempts": 1,
   "translation_key": "8f0bb74bb929e6159c238175c53723174db14e4ebfcabf6b47ae67c643d6b81e",
   "translation_model_actual": "gpt-6-luna"

@@ -1,0 +1,32 @@
+{
+  "received_at": "2026-12-10T07:23:34+00:00",
+  "response": {
+    "content": "{\"findings\":[{\"location\":\"HTML, quoted letter, paragraph beginning “Please add my name”\",\"severity\":\"minor\",\"source_quote\":\"“sound, serious literature”\",\"suggested_fix\":\"«здравое, серьёзное назидательное чтение»\",\"translation_quote\":\"«здравомысленная, серьёзная литература»\"}],\"findings_complete\":true,\"passed\":true,\"score\":97}",
+    "content_bytes": 408,
+    "content_evidence_truncated": false,
+    "content_sha256": "2a9bf5201e507d992399c3d8672c6823c09f37cee1dfb41f939de84a4cc11e74",
+    "finish_reason": "stop",
+    "model": "gpt-6-luna",
+    "outcome": "structured_response",
+    "provider_failure": null,
+    "usage": {
+      "completion_tokens": 611,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 512,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 4087,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 2984,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 4698
+    }
+  },
+  "review_attempts": 1,
+  "stage": "review1",
+  "translation_attempts": 1
+}

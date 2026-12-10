@@ -1,0 +1,28 @@
+{
+  "findings": [
+    {
+      "location": "Paragraph 7",
+      "severity": "major",
+      "source_quote": "His father, Henry Jackson van Dyke Sr., was a prominent Presbyterian clergyman, known for his anti-abolitionist views during the pre-Civil War period.",
+      "suggested_fix": "Zijn vader, Henry Jackson van Dyke Sr., was een vooraanstaand presbyteriaans geestelijke, bekend om zijn standpunten tegen de afschaffing van de slavernij in de periode vóór de Burgeroorlog.",
+      "translation_quote": "Zijn vader, Henry Jackson van Dyke Sr., was een vooraanstaande presbyteriaanse geestelijke, bekend om zijn abolitionistische standpunten in de periode vóór de Burgeroorlog."
+    },
+    {
+      "location": "Paragraph 5",
+      "severity": "minor",
+      "source_quote": "As the second fruit of the Spirit mentioned in Galatians 5:22, joy or joyfulness is right next to love in this list of Christian fruits.",
+      "suggested_fix": "Vreugde, de tweede vrucht van de Geest die in Galaten 5:22 wordt genoemd, staat in deze lijst van christelijke vruchten direct na de liefde.",
+      "translation_quote": "Vreugde, het tweede vrucht van de Geest dat in Galaten 5:22 wordt genoemd, staat in deze lijst van christelijke vruchten direct na de liefde."
+    },
+    {
+      "location": "Section metadata",
+      "severity": "minor",
+      "source_quote": "HYMN HISTORY",
+      "suggested_fix": "HYMNEGESCHIEDENIS",
+      "translation_quote": "HYMN HISTORY"
+    }
+  ],
+  "outcome": "quality_rejection",
+  "reason": null,
+  "stage": "review1"
+}

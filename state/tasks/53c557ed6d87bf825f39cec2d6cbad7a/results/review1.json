@@ -1,0 +1,38 @@
+{
+  "provenance": {
+    "model": "gpt-6-luna",
+    "request_id": "c67a5409-464c-4093-88bc-662ea1587c70",
+    "response_id": "chatcmpl-EtS9LepJ1wa3MSNxtgoZtPseClHOD",
+    "usage": {
+      "completion_tokens": 785,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 632,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 6778,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 5675,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 7563
+    }
+  },
+  "received_at": "2026-12-10T07:23:44+00:00",
+  "result": {
+    "findings": [
+      {
+        "location": "HTML, section 6, Titus 2:3–5 quotation",
+        "severity": "major",
+        "source_quote": "“they are to teach what is good and so train the young women ... to be ... working at home”",
+        "suggested_fix": "Replace «aconsejar a las jóvenes» with «formar a las jóvenes» and «cuidadosas de su hogar» with «trabajadoras en casa» to preserve the printed meaning.",
+        "translation_quote": "«deben enseñar lo bueno y aconsejar a las jóvenes ... cuidadosas de su hogar»"
+      }
+    ],
+    "findings_complete": true,
+    "passed": false,
+    "score": 93
+  }
+}

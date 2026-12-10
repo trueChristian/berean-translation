@@ -1,0 +1,14 @@
+{
+  "findings": [
+    {
+      "location": "Paragraphs 1 and 3",
+      "severity": "minor",
+      "source_quote": "“my 12-year-old son” (paragraph 1); “my 12-year-old” (paragraph 3)",
+      "suggested_fix": "Where the source specifies a son, use “mwanangu wa kiume wa miaka 12” to preserve that detail.",
+      "translation_quote": "“mwanangu wa miaka 12” (paragraph 1); “mwanangu wa miaka 12” (paragraph 3)"
+    }
+  ],
+  "outcome": "complete",
+  "reason": null,
+  "stage": "terminal"
+}

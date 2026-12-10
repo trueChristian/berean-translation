@@ -1,0 +1,45 @@
+{
+  "provenance": {
+    "model": "gpt-6-luna",
+    "request_id": "ffbc64e0-1b5b-4922-9c23-f622f2d82e1a",
+    "response_id": "chatcmpl-EtS9bOqskf4KFsCSx4Etkv8mhmDtl",
+    "usage": {
+      "completion_tokens": 863,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 645,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 9532,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 8429,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 10395
+    }
+  },
+  "received_at": "2026-12-10T07:23:57+00:00",
+  "result": {
+    "findings": [
+      {
+        "location": "Paragraph beginning “Em 1679”",
+        "severity": "minor",
+        "source_quote": "“a stable, wealthy grain miller”",
+        "suggested_fix": "Replace “dono de uma propriedade estável” with “moleiro de grãos bem estabelecido e próspero” to describe the miller, not a property.",
+        "translation_quote": "“um próspero moleiro de grãos, dono de uma propriedade estável”"
+      },
+      {
+        "location": "Paragraph beginning “Os membros do Claustro vestiam”",
+        "severity": "minor",
+        "source_quote": "“from 9:00 PM to midnight”",
+        "suggested_fix": "Render the time as “das 21:00 à meia-noite” or “das 9:00 da noite à meia-noite” so the printed PM period is preserved.",
+        "translation_quote": "“das 9:00 à meia-noite”"
+      }
+    ],
+    "findings_complete": true,
+    "passed": true,
+    "score": 97
+  }
+}

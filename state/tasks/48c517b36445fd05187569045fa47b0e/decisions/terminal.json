@@ -1,0 +1,14 @@
+{
+  "findings": [
+    {
+      "location": "HTML, deuxième paragraphe de la citation",
+      "severity": "minor",
+      "source_quote": "Dreadful it is to fall into the hands of the living God.",
+      "suggested_fix": "Il est terrible de tomber entre les mains du Dieu vivant.",
+      "translation_quote": "Terrible est le fait de tomber entre les mains du Dieu vivant."
+    }
+  ],
+  "outcome": "complete",
+  "reason": null,
+  "stage": "terminal"
+}

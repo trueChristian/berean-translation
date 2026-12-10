@@ -1,0 +1,32 @@
+{
+  "received_at": "2026-12-10T07:23:48+00:00",
+  "response": {
+    "content": "{\"findings\":[{\"location\":\"Цитата о казни Яна Гуса\",\"severity\":\"minor\",\"source_quote\":\"all arch-heretics stink pretty bad after they die\",\"suggested_fix\":\"«все главные еретики после смерти ужасно воняют»\",\"translation_quote\":\"все закоренелые еретики после смерти ужасно воняют\"}],\"findings_complete\":true,\"passed\":true,\"score\":99}",
+    "content_bytes": 434,
+    "content_evidence_truncated": false,
+    "content_sha256": "6df874e694f0a29170af6aa4195dbb105b6155694df335106589f86c7f9b17e2",
+    "finish_reason": "stop",
+    "model": "gpt-6-luna",
+    "outcome": "structured_response",
+    "provider_failure": null,
+    "usage": {
+      "completion_tokens": 947,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 835,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 9205,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 8102,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 10152
+    }
+  },
+  "review_attempts": 1,
+  "stage": "review1",
+  "translation_attempts": 1
+}

@@ -1,0 +1,45 @@
+{
+  "provenance": {
+    "model": "gpt-6-luna",
+    "request_id": "c0bf17a5-5ff3-4396-9cb5-ee30c2fafba9",
+    "response_id": "chatcmpl-EtS9kNHdaG4Vb90m3hfG3pOKAYhqy",
+    "usage": {
+      "completion_tokens": 970,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 786,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 1900,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 797,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 2870
+    }
+  },
+  "received_at": "2026-12-10T07:24:06+00:00",
+  "result": {
+    "findings": [
+      {
+        "location": "Poem, stanza 1, line 3",
+        "severity": "minor",
+        "source_quote": "So many “whys” and “wherefores”",
+        "suggested_fix": "So viele „Warums“ und „Weshalbs“",
+        "translation_quote": "So viele „Warum“ und „Weshalb“"
+      },
+      {
+        "location": "Poem, stanza 3, final two lines",
+        "severity": "minor",
+        "source_quote": "When God doth bear beside you<br>That crushing load of lead!",
+        "suggested_fix": "Wenn Gott an deiner Seite jene<br>erdrückende Bleilast trägt!",
+        "translation_quote": "Wenn Gott an deiner Seite jene<br>Erdrückende Bleilast trägt!"
+      }
+    ],
+    "findings_complete": true,
+    "passed": true,
+    "score": 97
+  }
+}

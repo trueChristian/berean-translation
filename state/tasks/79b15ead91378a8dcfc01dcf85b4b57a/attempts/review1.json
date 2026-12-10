@@ -1,0 +1,32 @@
+{
+  "received_at": "2026-12-10T07:23:58+00:00",
+  "response": {
+    "content": "{\"findings\":[{\"location\":\"Paragraphe sur l’éducation et la vie de l’Église amish\",\"severity\":\"minor\",\"source_quote\":\"“much interaction”\",\"suggested_fix\":\"Remplacer « les nombreuses interactions » par « les nombreux échanges » pour une formulation plus idiomatique en français.\",\"translation_quote\":\"« les nombreuses interactions »\"}],\"findings_complete\":true,\"passed\":true,\"score\":99}",
+    "content_bytes": 402,
+    "content_evidence_truncated": false,
+    "content_sha256": "9f04d834be164a8128a7a9c4c0ed64240625cefa4727362463edcf5da44408f6",
+    "finish_reason": "stop",
+    "model": "gpt-6-luna",
+    "outcome": "structured_response",
+    "provider_failure": null,
+    "usage": {
+      "completion_tokens": 827,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 721,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 3847,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 2744,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 4674
+    }
+  },
+  "review_attempts": 1,
+  "stage": "review1",
+  "translation_attempts": 1
+}

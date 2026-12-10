@@ -1,0 +1,38 @@
+{
+  "provenance": {
+    "model": "gpt-6-luna",
+    "request_id": "b5d24e7c-9bc5-416e-8852-a3120a0b17a8",
+    "response_id": "chatcmpl-EtS9MQQyiBB6HGOVE2Ys9IDOlSdpu",
+    "usage": {
+      "completion_tokens": 838,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 703,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 4681,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 3578,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 5519
+    }
+  },
+  "received_at": "2026-12-10T07:24:12+00:00",
+  "result": {
+    "findings": [
+      {
+        "location": "Poem, stanza beginning “Verbinde jede Seele”",
+        "severity": "major",
+        "source_quote": "“Now, Lord, the glorious fullness give. And all in all for ever live!”",
+        "suggested_fix": "„Gib nun, Herr, die herrliche Fülle, und lass uns für immer in dir und in allen leben!“",
+        "translation_quote": "„Gib nun, Herr, die herrliche Fülle. Und lebe für immer alles in allem!“"
+      }
+    ],
+    "findings_complete": true,
+    "passed": false,
+    "score": 92
+  }
+}

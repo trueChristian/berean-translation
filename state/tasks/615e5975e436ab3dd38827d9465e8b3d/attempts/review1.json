@@ -1,0 +1,32 @@
+{
+  "received_at": "2026-12-10T07:23:49+00:00",
+  "response": {
+    "content": "{\"findings\":[{\"location\":\"تیسرا نثری پیراگراف\",\"severity\":\"major\",\"source_quote\":\"God cannot any more get sick than He can hate.\",\"suggested_fix\":\"خدا بیمار نہیں ہو سکتا، بالکل اسی طرح جیسے وہ نفرت نہیں کر سکتا۔\",\"translation_quote\":\"خدا اتنا ہی بیمار نہیں ہو سکتا جتنا وہ نفرت کر سکتا ہے۔\"},{\"location\":\"زندگی کی فکروں پر غور کرنے والا پیراگراف\",\"severity\":\"minor\",\"source_quote\":\"The commotion, the turmoil, the confusion, the strife of tongues cannot reach you when God’s wing is spread over you.\",\"suggested_fix\":\"جب خدا کا پر آپ پر سایہ فگن ہو تو شور و ہنگامہ، ابتری، الجھن اور زبانوں کا جھگڑا آپ تک نہیں پہنچ سکتا۔\",\"translation_quote\":\"جب خدا کا بازو آپ پر سایہ فگن ہو تو شور و ہنگامہ، ابتری، الجھن اور زبانوں کا جھگڑا آپ تک نہیں پہنچ سکتا۔\"}],\"findings_complete\":true,\"passed\":false,\"score\":92}",
+    "content_bytes": 1108,
+    "content_evidence_truncated": false,
+    "content_sha256": "cf3df123b7ce566be1ebc8ca82c717f30912ced43182363d0544e097265b0789",
+    "finish_reason": "stop",
+    "model": "gpt-6-luna",
+    "outcome": "structured_response",
+    "provider_failure": null,
+    "usage": {
+      "completion_tokens": 894,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 641,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 4651,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 3548,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 5545
+    }
+  },
+  "review_attempts": 1,
+  "stage": "review1",
+  "translation_attempts": 1
+}

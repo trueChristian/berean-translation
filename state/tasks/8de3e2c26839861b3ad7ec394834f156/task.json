@@ -5,7 +5,6 @@
   "autonomous_recovery": false,
   "base_html_sha256": null,
   "base_metadata_sha256": null,
-  "batch": "6ce64624b7c3496597aa03a0894aa4df",
   "campaign": "auto-725977ced2a7c5eebc4bb0c3fc8f43fbb49aa118d9149281493c80181b690ca7",
   "created_at": "2026-12-04T11:24:17+00:00",
   "events": [
@@ -28,10 +27,59 @@
         },
         "total_tokens": 4874
       }
+    },
+    {
+      "model": "gpt-6-luna",
+      "stage": "review1",
+      "usage": {
+        "completion_tokens": 946,
+        "completion_tokens_details": {
+          "accepted_prediction_tokens": 0,
+          "audio_tokens": 0,
+          "reasoning_tokens": 588,
+          "rejected_prediction_tokens": 0
+        },
+        "prompt_tokens": 5228,
+        "prompt_tokens_details": {
+          "audio_tokens": 0,
+          "cache_write_tokens": 4125,
+          "cached_tokens": 1100
+        },
+        "total_tokens": 6174
+      }
     }
   ],
   "failure_kind": "structured_response",
-  "findings": [],
+  "findings": [
+    {
+      "location": "Абзац 4",
+      "severity": "major",
+      "source_quote": "“For this new birth in Christ thus firmly believed, and continually desired”",
+      "suggested_fix": "“Ибо это новое рождение во Христе, в которое твердо верят и которого непрестанно желают”",
+      "translation_quote": "“Ибо эта твердо исповедуемая и непрестанно желанная новая жизнь во Христе”"
+    },
+    {
+      "location": "Абзац 7",
+      "severity": "major",
+      "source_quote": "“the lame and blind, the lunatic and leper”",
+      "suggested_fix": "“хромые и слепые, душевнобольные и прокаженные”",
+      "translation_quote": "“хромые и слепые, бесноватые и прокаженные”"
+    },
+    {
+      "location": "Абзац 7",
+      "severity": "major",
+      "source_quote": "“Lord, if you wilt, you canst make me whole.”",
+      "suggested_fix": "“Господи, если хочешь, Ты можешь исцелить меня”",
+      "translation_quote": "“Господи, если хочешь, Ты можешь очистить меня”"
+    },
+    {
+      "location": "Абзац 10",
+      "severity": "major",
+      "source_quote": "“His renunciation of the spirit, wisdom, and honors of this world”",
+      "suggested_fix": "“Его отречение от духа этого мира, его мудрости и почестей”",
+      "translation_quote": "“Его отвержение духа, мудрости и почестей этого мира”"
+    }
+  ],
   "id": "8de3e2c26839861b3ad7ec394834f156",
   "issue_id": "e4a7fc78-9aac-5bb1-9566-12c2a6c03eff",
   "language": "rus",
@@ -120,11 +168,13 @@
     }
   },
   "protected": false,
+  "quality_score": 89,
   "rejection_reason": "Audit the full candidate against the authoritative English and substantiate each finding",
   "review_attempts": 1,
   "review_model": "gpt-6-luna",
+  "review_model_actual": "gpt-6-luna",
   "source_snapshot": "state/sources/bfbeae5fd39af481761767e48b0a50f9db0a492dff486aeaa0383d376f449970.json",
-  "stage": "review1",
+  "stage": "correct",
   "stage_budget": {
     "initial_stage": "translate",
     "max_candidate_bytes": 120000,
@@ -138,7 +188,7 @@
     "total_reserved_usd": 0.088055,
     "version": 1
   },
-  "status": "in_batch",
+  "status": "queued",
   "translation_attempts": 1,
   "translation_key": "850926ba17e8070275b1a775fc07905107f9a396f0c46d539a047ce2950a25d5",
   "translation_model_actual": "gpt-6-luna"

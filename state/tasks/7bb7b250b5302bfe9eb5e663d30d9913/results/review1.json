@@ -1,0 +1,38 @@
+{
+  "provenance": {
+    "model": "gpt-6-luna",
+    "request_id": "c14ffb7a-ad56-4ba3-b34a-0e7b4082606c",
+    "response_id": "chatcmpl-EtSAbRgDhJYO7Ip7JRXWkRoxKLuyH",
+    "usage": {
+      "completion_tokens": 709,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 512,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 8818,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 7715,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 9527
+    }
+  },
+  "received_at": "2026-12-10T07:23:59+00:00",
+  "result": {
+    "findings": [
+      {
+        "location": "Ufunuo 14:3–5 quotation and all later mentions of the 144,000 (including the paragraphs beginning “Nilikumbuka kumsikia ndugu…” and “Sasa nilipokuwa na uhakika…”, and the conclusion)",
+        "severity": "major",
+        "source_quote": "“the hundred and forty and four thousand” / “the hundred and forty and four thousand singles”",
+        "suggested_fix": "Replace each occurrence of “mia moja na elfu arobaini na nne” with “elfu mia moja arobaini na nne” so the number is 144,000, not 44,100.",
+        "translation_quote": "“wale mia moja na elfu arobaini na nne” / “waseja mia moja na elfu arobaini na nne”"
+      }
+    ],
+    "findings_complete": true,
+    "passed": false,
+    "score": 91
+  }
+}

@@ -1,0 +1,32 @@
+{
+  "received_at": "2026-12-10T07:23:59+00:00",
+  "response": {
+    "content": "{\"findings\":[{\"location\":\"Article paragraph beginning “Johnny het verlig buitentoe gehardloop”\",\"severity\":\"major\",\"source_quote\":\"“Be sure your sin will find you out” (Numbers 32:23).\",\"suggested_fix\":\"“Wees verseker: julle sonde sal julle agterhaal” (Numeri 32:23).\",\"translation_quote\":\"“Wees seker, julle sonde sal julle uitvind” (Numeri 32:23).\"},{\"location\":\"Image alt text\",\"severity\":\"minor\",\"source_quote\":\"A full chalkboard\",\"suggested_fix\":\"’n Vol skryfbord\",\"translation_quote\":\"’n Vol bord\"}],\"findings_complete\":true,\"passed\":false,\"score\":91}",
+    "content_bytes": 577,
+    "content_evidence_truncated": false,
+    "content_sha256": "192125393c5f199001a57774ba435752c599567ec5158165a576ab80a34ae511",
+    "finish_reason": "stop",
+    "model": "gpt-6-luna",
+    "outcome": "structured_response",
+    "provider_failure": null,
+    "usage": {
+      "completion_tokens": 667,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 500,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 3911,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 2808,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 4578
+    }
+  },
+  "review_attempts": 1,
+  "stage": "review1",
+  "translation_attempts": 1
+}

@@ -1,0 +1,14 @@
+{
+  "findings": [
+    {
+      "location": "Poem, stanza beginning “Love is the watchword”",
+      "severity": "minor",
+      "source_quote": "With love they reach out to the wrecks / Of other ships around them lost",
+      "suggested_fix": "con amor tienden la mano a los barcos naufragados / de otros navíos perdidos a su alrededor",
+      "translation_quote": "con amor tienden la mano a los náufragos / de otros barcos perdidos a su alrededor"
+    }
+  ],
+  "outcome": "quality_pass",
+  "reason": null,
+  "stage": "review1"
+}

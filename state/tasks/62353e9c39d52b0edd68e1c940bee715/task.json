@@ -5,7 +5,6 @@
   "autonomous_recovery": false,
   "base_html_sha256": null,
   "base_metadata_sha256": null,
-  "batch": "6ce64624b7c3496597aa03a0894aa4df",
   "campaign": "auto-725977ced2a7c5eebc4bb0c3fc8f43fbb49aa118d9149281493c80181b690ca7",
   "created_at": "2026-12-04T11:24:15+00:00",
   "events": [
@@ -28,10 +27,45 @@
         },
         "total_tokens": 9055
       }
+    },
+    {
+      "model": "gpt-6-luna",
+      "stage": "review1",
+      "usage": {
+        "completion_tokens": 1017,
+        "completion_tokens_details": {
+          "accepted_prediction_tokens": 0,
+          "audio_tokens": 0,
+          "reasoning_tokens": 733,
+          "rejected_prediction_tokens": 0
+        },
+        "prompt_tokens": 9409,
+        "prompt_tokens_details": {
+          "audio_tokens": 0,
+          "cache_write_tokens": 8306,
+          "cached_tokens": 1100
+        },
+        "total_tokens": 10426
+      }
     }
   ],
   "failure_kind": "structured_response",
-  "findings": [],
+  "findings": [
+    {
+      "location": "§ “Verander mRNA DNA?”",
+      "severity": "major",
+      "source_quote": "“the various gene-editing therapies, such as CRISPR”",
+      "suggested_fix": "Vervang “geensplitsingsterapieë” met “geenredigeringsterapieë” om die bron se verwysing na geenredigering, soos CRISPR, te behou.",
+      "translation_quote": "“die verskillende geensplitsingsterapieë, soos CRISPR”"
+    },
+    {
+      "location": "§ “Almal anders”, eerste paragraaf (ook die sin oor gesondheidsorgwerkers)",
+      "severity": "major",
+      "source_quote": "“I would certainly lean towards getting the vaccine”; “I would lean towards getting one of the vaccines.”",
+      "suggested_fix": "Vervang die twee aanbevelingsformulerings met: “sou ek beslis geneig wees om die entstof te kry” en “sou ek geneig wees om een van die entstowwe te kry”.",
+      "translation_quote": "“sou ek beslis geneig wees om inenting aan te beveel”; “sou ek geneig wees om een van die entstowwe aan te beveel”"
+    }
+  ],
   "id": "62353e9c39d52b0edd68e1c940bee715",
   "issue_id": "da792693-72ef-5710-88dc-6b10ec428ba6",
   "language": "afr",
@@ -120,11 +154,13 @@
     }
   },
   "protected": false,
+  "quality_score": 92,
   "rejection_reason": "Audit the full candidate against the authoritative English and substantiate each finding",
   "review_attempts": 1,
   "review_model": "gpt-6-luna",
+  "review_model_actual": "gpt-6-luna",
   "source_snapshot": "state/sources/3a96748ecff07ccabba314a50dbe4c47933eb117ca37907d7b1be1c7fd992151.json",
-  "stage": "review1",
+  "stage": "correct",
   "stage_budget": {
     "initial_stage": "translate",
     "max_candidate_bytes": 120000,
@@ -138,7 +174,7 @@
     "total_reserved_usd": 0.090451,
     "version": 1
   },
-  "status": "in_batch",
+  "status": "queued",
   "translation_attempts": 1,
   "translation_key": "a7c0aaf0ac2c13272cdc4f617b118d306cdcbffb9b2fb7a743a004cba9080d73",
   "translation_model_actual": "gpt-6-luna"

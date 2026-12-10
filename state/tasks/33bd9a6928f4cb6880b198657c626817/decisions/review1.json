@@ -1,0 +1,14 @@
+{
+  "findings": [
+    {
+      "location": "Paragraph 3, Scripture references",
+      "severity": "minor",
+      "source_quote": "(I Th. 5:6, 8; I Ti. 3:2, 11; Ti. 1:8; 2:2, 4, 6; I Pe. 1:13, 4:7, 5:8)",
+      "suggested_fix": "(1 Tess. 5:6, 8; 1 Tim. 3:2, 11; Tit. 1:8; 2:2, 4, 6; 1 Pet. 1:13, 4:7, 5:8)",
+      "translation_quote": "(I Th. 5:6, 8; I Ti. 3:2, 11; Ti. 1:8; 2:2, 4, 6; I Pe. 1:13, 4:7, 5:8)"
+    }
+  ],
+  "outcome": "quality_pass",
+  "reason": null,
+  "stage": "review1"
+}

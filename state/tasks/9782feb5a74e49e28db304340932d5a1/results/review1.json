@@ -1,0 +1,38 @@
+{
+  "provenance": {
+    "model": "gpt-6-luna",
+    "request_id": "bbbdf1f3-290c-43dc-9f8b-549ed93d6e93",
+    "response_id": "chatcmpl-EtS9Utts9oDwLr8z05UESSOwkLvsi",
+    "usage": {
+      "completion_tokens": 949,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 821,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 4551,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 3448,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 5500
+    }
+  },
+  "received_at": "2026-12-10T07:24:11+00:00",
+  "result": {
+    "findings": [
+      {
+        "location": "List quotation, Psalm 31:20",
+        "severity": "minor",
+        "source_quote": "“Thou shalt hide them in the secret of his presence from the pride of man”",
+        "suggested_fix": "“Utawaficha katika siri ya uwepo wako ili kuwalinda dhidi ya kiburi cha wanadamu”",
+        "translation_quote": "“Utawaficha katika siri ya uwepo wako wasifikie kiburi cha mwanadamu”"
+      }
+    ],
+    "findings_complete": true,
+    "passed": true,
+    "score": 98
+  }
+}

@@ -1,0 +1,38 @@
+{
+  "provenance": {
+    "model": "gpt-6-luna",
+    "request_id": "f77563eb-baf3-4ed9-bb47-fb9608d47f3c",
+    "response_id": "chatcmpl-EtS9JvqckeQVKDQDfD2T9wyrP9I78",
+    "usage": {
+      "completion_tokens": 662,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 512,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 1920,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 817,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 2582
+    }
+  },
+  "received_at": "2026-12-10T07:23:30+00:00",
+  "result": {
+    "findings": [
+      {
+        "location": "Poem, stanzas 1 and 3",
+        "severity": "major",
+        "source_quote": "“So many ‘whys’ and ‘wherefores’” / “Oh change the ‘whys’ and ‘wherefores’”",
+        "suggested_fix": "Replace « pourquoi » et « comment » in both places with « pourquoi » et « raisons » to preserve the source’s reference to questions and reasons.",
+        "translation_quote": "“Tant de « pourquoi » et de « comment »” / “Oh, transforme ces « pourquoi » et ces « comment »”"
+      }
+    ],
+    "findings_complete": true,
+    "passed": false,
+    "score": 94
+  }
+}

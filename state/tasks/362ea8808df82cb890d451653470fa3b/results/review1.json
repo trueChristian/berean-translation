@@ -1,0 +1,45 @@
+{
+  "provenance": {
+    "model": "gpt-6-luna",
+    "request_id": "e0a7c22c-c111-41d2-95ee-d335e310661a",
+    "response_id": "chatcmpl-EtS9kedgtgF6iXw4fs3hqTAQ1p1s9",
+    "usage": {
+      "completion_tokens": 834,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 632,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 5252,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 4149,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 6086
+    }
+  },
+  "received_at": "2026-12-10T07:23:33+00:00",
+  "result": {
+    "findings": [
+      {
+        "location": "الفقرة الأولى",
+        "severity": "minor",
+        "source_quote": "“His most used and representative servants”",
+        "suggested_fix": "استبدل «خدامه الأكثر استخدامًا وتمثيلًا» بـ«خدامه الذين استخدمهم أكثر من غيرهم والذين يمثلون غيرهم» أو صياغة عربية طبيعية مماثلة.",
+        "translation_quote": "«خدامه الأكثر استخدامًا وتمثيلًا»"
+      },
+      {
+        "location": "الفقرة الرابعة",
+        "severity": "minor",
+        "source_quote": "“plowing a lonely furrow”",
+        "suggested_fix": "استخدم تعبيرًا عربيًا طبيعيًا يحفظ معنى خوض مسار منفرد، مثل «يشقّ طريقًا منفردًا».",
+        "translation_quote": "«ويحرث أخدودًا وحيدًا»"
+      }
+    ],
+    "findings_complete": true,
+    "passed": true,
+    "score": 97
+  }
+}

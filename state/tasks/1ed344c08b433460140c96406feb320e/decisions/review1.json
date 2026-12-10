@@ -1,0 +1,14 @@
+{
+  "findings": [
+    {
+      "location": "Paragraph beginning «ازداد عدد المتحولين الهنود»",
+      "severity": "major",
+      "source_quote": "the chapel had to be enlarged only three years after it was built in 1746",
+      "suggested_fix": "ازداد عدد المتحولين الهنود حتى بلغ نحو 500، واضطروا إلى توسيع الكنيسة الصغيرة عام 1746، بعد ثلاث سنوات فقط من بنائها.",
+      "translation_quote": "واضطروا إلى توسيع الكنيسة الصغيرة بعد ثلاث سنوات فقط من بنائها عام 1746"
+    }
+  ],
+  "outcome": "quality_rejection",
+  "reason": null,
+  "stage": "review1"
+}

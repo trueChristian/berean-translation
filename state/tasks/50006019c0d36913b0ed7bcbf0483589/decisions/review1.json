@@ -1,0 +1,14 @@
+{
+  "findings": [
+    {
+      "location": "HTML, paragraph beginning “If anything”",
+      "severity": "minor",
+      "source_quote": "we have been in the opposite ditch the last while",
+      "suggested_fix": "אם כבר, בזמן האחרון היינו דווקא בבור השני.",
+      "translation_quote": "בזמן האחרון היינו בבור ההפוך"
+    }
+  ],
+  "outcome": "quality_pass",
+  "reason": null,
+  "stage": "review1"
+}

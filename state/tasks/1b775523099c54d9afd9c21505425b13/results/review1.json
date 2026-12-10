@@ -1,0 +1,38 @@
+{
+  "provenance": {
+    "model": "gpt-6-luna",
+    "request_id": "e4278300-356d-4c3f-b771-bbcf1c81a27f",
+    "response_id": "chatcmpl-EtSA410TzGMInPsEJZhYr25OFjmn3",
+    "usage": {
+      "completion_tokens": 559,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 425,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 10171,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 9068,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 10730
+    }
+  },
+  "received_at": "2026-12-10T07:23:22+00:00",
+  "result": {
+    "findings": [
+      {
+        "location": "Parágrafo iniciado por “Ele não se limita a dizer ‘compra a verdade’”",
+        "severity": "major",
+        "source_quote": "“Buy the truth and sell it not. Buy the truth and don’t surrender it.”",
+        "suggested_fix": "“Comprem a verdade e não a vendam. Comprem a verdade e não abram mão dela.”",
+        "translation_quote": "“Comprem a verdade e não a vendam. Comprem a verdade e não se rendam a ela.”"
+      }
+    ],
+    "findings_complete": true,
+    "passed": false,
+    "score": 94
+  }
+}

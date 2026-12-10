@@ -5,7 +5,6 @@
   "autonomous_recovery": false,
   "base_html_sha256": null,
   "base_metadata_sha256": null,
-  "batch": "6ce64624b7c3496597aa03a0894aa4df",
   "campaign": "auto-725977ced2a7c5eebc4bb0c3fc8f43fbb49aa118d9149281493c80181b690ca7",
   "created_at": "2026-12-04T11:24:15+00:00",
   "events": [
@@ -28,10 +27,53 @@
         },
         "total_tokens": 7959
       }
+    },
+    {
+      "model": "gpt-6-luna",
+      "stage": "review1",
+      "usage": {
+        "completion_tokens": 1069,
+        "completion_tokens_details": {
+          "accepted_prediction_tokens": 0,
+          "audio_tokens": 0,
+          "reasoning_tokens": 805,
+          "rejected_prediction_tokens": 0
+        },
+        "prompt_tokens": 8313,
+        "prompt_tokens_details": {
+          "audio_tokens": 0,
+          "cache_write_tokens": 7210,
+          "cached_tokens": 1100
+        },
+        "total_tokens": 9382
+      }
     }
   ],
   "failure_kind": "structured_response",
-  "findings": [],
+  "findings": [
+    {
+      "location": "Part 1, first paragraph",
+      "severity": "minor",
+      "source_quote": "“Prince Charming.”",
+      "suggested_fix": "Replace “van mijn voeten te worden geveegd” with the idiomatic Dutch “van mijn sokken te worden geveegd”.",
+      "translation_quote": "‘Prince Charming’ van mijn voeten te worden geveegd"
+    },
+    {
+      "location": "Part 2, Scripture quotation, Revelation 14:3–5",
+      "severity": "minor",
+      "source_quote": "“These are they which were not defiled with women; for they are virgins.”",
+      "suggested_fix": "Change “want zij zijn maagd” to “want zij zijn maagden” to agree with the plural subject.",
+      "translation_quote": "Zij zijn het die zich niet met vrouwen hebben bezoedeld, want zij zijn maagd."
+    },
+    {
+      "location": "Part 2, paragraph beginning “I was utterly overwhelmed!”",
+      "severity": "minor",
+      "source_quote": "“I was the apple of His eye.”",
+      "suggested_fix": "Use the standard Dutch idiom “Ik was Zijn oogappel.”",
+      "translation_quote": "Ik was de appel van Zijn oog."
+    }
+  ],
+  "finished_at": "2026-12-10T07:23:39+00:00",
   "id": "46d2fd27df3b38765db04fc3ca07e3f0",
   "issue_id": "e0397047-e2ff-4ec0-bacc-8c286b979f15",
   "language": "nld",
@@ -120,9 +162,11 @@
     }
   },
   "protected": false,
+  "quality_score": 98,
   "rejection_reason": "Audit the full candidate against the authoritative English and substantiate each finding",
   "review_attempts": 1,
   "review_model": "gpt-6-luna",
+  "review_model_actual": "gpt-6-luna",
   "source_snapshot": "state/sources/82380ab9a313874358cba8b6ee9cc9943cd149b6bc363e7b9690928a02bdd670.json",
   "stage": "review1",
   "stage_budget": {
@@ -138,7 +182,7 @@
     "total_reserved_usd": 0.08991,
     "version": 1
   },
-  "status": "in_batch",
+  "status": "complete",
   "translation_attempts": 1,
   "translation_key": "d11b4848c1dffeaf8f6c02cf3139d337d3be47bf3a7bf27a06f69a5038aacbdd",
   "translation_model_actual": "gpt-6-luna"

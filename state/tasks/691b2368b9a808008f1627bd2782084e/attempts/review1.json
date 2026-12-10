@@ -1,0 +1,32 @@
+{
+  "received_at": "2026-12-10T07:23:52+00:00",
+  "response": {
+    "content": "{\"findings\":[{\"location\":\"Aya ya 7, nukuu ya wenye ukoma\",\"severity\":\"major\",\"source_quote\":\"“Lord, if you wilt, you canst make me whole.”\",\"suggested_fix\":\"Badilisha “Bwana, ukitaka, waweza kunitakasa” kuwa “Bwana, ukitaka, waweza kuniponya.”\",\"translation_quote\":\"“Bwana, ukitaka, waweza kunitakasa.”\"},{\"location\":\"Aya ya 10, orodha ya sifa za Kristo\",\"severity\":\"major\",\"source_quote\":\"“His mortification and self-denial”\",\"suggested_fix\":\"Badilisha “kujinyima na kujikana kwake” kuwa “kuua tamaa za mwili na kujikana kwake.”\",\"translation_quote\":\"“kujinyima na kujikana kwake”\"},{\"location\":\"Aya ya 14, sentensi ya mwisho\",\"severity\":\"major\",\"source_quote\":\"“is rejected as gross enthusiasm.”\",\"suggested_fix\":\"Tumia tafsiri inayosema kwamba Kristo huyo anakatalia mbali kama shauku ya kidini iliyopitiliza; kwa mfano, “anakatalia mbali kuwa ni ushabiki wa kidini uliopitiliza.”\",\"translation_quote\":\"“anakatalia mbaliwa kama shauku ya kupita kiasi.”\"}],\"findings_complete\":true,\"passed\":false,\"score\":91}",
+    "content_bytes": 1054,
+    "content_evidence_truncated": false,
+    "content_sha256": "5e0f2a29642040604ab33648e93153729cbdeb7bb1b198e788f9e28ba36619dd",
+    "finish_reason": "stop",
+    "model": "gpt-6-luna",
+    "outcome": "structured_response",
+    "provider_failure": null,
+    "usage": {
+      "completion_tokens": 294,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 0,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 5382,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 4279,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 5676
+    }
+  },
+  "review_attempts": 1,
+  "stage": "review1",
+  "translation_attempts": 1
+}

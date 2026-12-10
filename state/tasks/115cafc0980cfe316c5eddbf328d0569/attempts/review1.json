@@ -1,0 +1,32 @@
+{
+  "received_at": "2026-12-10T07:23:18+00:00",
+  "response": {
+    "content": "{\"findings\":[{\"location\":\"Paragraph 7\",\"severity\":\"major\",\"source_quote\":\"His father, Henry Jackson van Dyke Sr., was a prominent Presbyterian clergyman, known for his anti-abolitionist views during the pre-Civil War period.\",\"suggested_fix\":\"Zijn vader, Henry Jackson van Dyke Sr., was een vooraanstaand presbyteriaans geestelijke, bekend om zijn standpunten tegen de afschaffing van de slavernij in de periode vóór de Burgeroorlog.\",\"translation_quote\":\"Zijn vader, Henry Jackson van Dyke Sr., was een vooraanstaande presbyteriaanse geestelijke, bekend om zijn abolitionistische standpunten in de periode vóór de Burgeroorlog.\"},{\"location\":\"Paragraph 5\",\"severity\":\"minor\",\"source_quote\":\"As the second fruit of the Spirit mentioned in Galatians 5:22, joy or joyfulness is right next to love in this list of Christian fruits.\",\"suggested_fix\":\"Vreugde, de tweede vrucht van de Geest die in Galaten 5:22 wordt genoemd, staat in deze lijst van christelijke vruchten direct na de liefde.\",\"translation_quote\":\"Vreugde, het tweede vrucht van de Geest dat in Galaten 5:22 wordt genoemd, staat in deze lijst van christelijke vruchten direct na de liefde.\"},{\"location\":\"Section metadata\",\"severity\":\"minor\",\"source_quote\":\"HYMN HISTORY\",\"suggested_fix\":\"HYMNEGESCHIEDENIS\",\"translation_quote\":\"HYMN HISTORY\"}],\"findings_complete\":true,\"passed\":false,\"score\":91}",
+    "content_bytes": 1362,
+    "content_evidence_truncated": false,
+    "content_sha256": "821707839e05ab8533c9bc0a6225c82788fc9304995efc1e5735a19dbbd30300",
+    "finish_reason": "stop",
+    "model": "gpt-6-luna",
+    "outcome": "structured_response",
+    "provider_failure": null,
+    "usage": {
+      "completion_tokens": 838,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 500,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 5939,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 4836,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 6777
+    }
+  },
+  "review_attempts": 1,
+  "stage": "review1",
+  "translation_attempts": 1
+}

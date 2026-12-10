@@ -1,0 +1,14 @@
+{
+  "findings": [
+    {
+      "location": "উদ্ধৃতির তালিকা, প্রথম পঙ্‌ক্তি; পরবর্তী অনুচ্ছেদে একই উদ্ধৃতির পুনরাবৃত্তি",
+      "severity": "major",
+      "source_quote": "“Cover thee with his feathers.”",
+      "suggested_fix": "“তিনি তাঁর পালক দিয়ে তোমাকে ঢেকে রাখবেন।”",
+      "translation_quote": "“তিনি তাঁর পালকে তোমাকে ঢেকে রাখবেন।”"
+    }
+  ],
+  "outcome": "quality_rejection",
+  "reason": null,
+  "stage": "review1"
+}

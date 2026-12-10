@@ -1,0 +1,21 @@
+{
+  "findings": [
+    {
+      "location": "alt text",
+      "severity": "minor",
+      "source_quote": "“chalk stars”",
+      "suggested_fix": "Αντικαταστήστε το «κιμωλιαστά αστέρια» με το «αστέρια σχεδιασμένα με κιμωλία».",
+      "translation_quote": "«κιμωλιαστά αστέρια»"
+    },
+    {
+      "location": "Παράγραφος 15",
+      "severity": "minor",
+      "source_quote": "“at a church supper and hymn singing”",
+      "suggested_fix": "Αντικαταστήστε το «σε ένα εκκλησιαστικό δείπνο και ύμνους» με το «σε ένα εκκλησιαστικό δείπνο και σε μια εκδήλωση με ύμνους».",
+      "translation_quote": "«σε ένα εκκλησιαστικό δείπνο και ύμνους»"
+    }
+  ],
+  "outcome": "quality_pass",
+  "reason": null,
+  "stage": "review1"
+}

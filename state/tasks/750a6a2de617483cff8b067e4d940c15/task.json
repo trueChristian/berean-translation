@@ -5,7 +5,6 @@
   "autonomous_recovery": false,
   "base_html_sha256": null,
   "base_metadata_sha256": null,
-  "batch": "6ce64624b7c3496597aa03a0894aa4df",
   "campaign": "auto-725977ced2a7c5eebc4bb0c3fc8f43fbb49aa118d9149281493c80181b690ca7",
   "created_at": "2026-12-04T11:24:17+00:00",
   "events": [
@@ -28,10 +27,38 @@
         },
         "total_tokens": 1999
       }
+    },
+    {
+      "model": "gpt-6-luna",
+      "stage": "review1",
+      "usage": {
+        "completion_tokens": 775,
+        "completion_tokens_details": {
+          "accepted_prediction_tokens": 0,
+          "audio_tokens": 0,
+          "reasoning_tokens": 512,
+          "rejected_prediction_tokens": 0
+        },
+        "prompt_tokens": 2353,
+        "prompt_tokens_details": {
+          "audio_tokens": 0,
+          "cache_write_tokens": 1250,
+          "cached_tokens": 1100
+        },
+        "total_tokens": 3128
+      }
     }
   ],
   "failure_kind": "structured_response",
-  "findings": [],
+  "findings": [
+    {
+      "location": "پہلا، دوسرا، تیسرا، چوتھا اور پانچواں پیراگراف؛ ہر جگہ جہاں “castaway” آیا ہے",
+      "severity": "major",
+      "source_quote": "“I myself should be a castaway”; “he might himself be a castaway”; “I may yet be a castaway”; “I, too, am to be a castaway”; “you are already a castaway.”",
+      "suggested_fix": "ان تمام مقامات پر “نامقبول ٹھہروں/ٹھہرے/ٹھہر چکے ہوں” کی جگہ سیاق کے مطابق “مسترد کیا جاؤں” یا “نااہل قرار پاؤں” استعمال کریں، تاکہ خدا کے ہاں مسترد یا نااہل قرار پانے کا مفہوم واضح رہے۔",
+      "translation_quote": "“میں خود نامقبول ٹھہروں”؛ “وہ خود نامقبول نہ ٹھہرے”؛ “شاید میں آخرکار نامقبول ٹھہروں”؛ “میں بھی نامقبول ٹھہروں”؛ “آپ پہلے ہی نامقبول ٹھہر چکے ہوں”"
+    }
+  ],
   "id": "750a6a2de617483cff8b067e4d940c15",
   "issue_id": "e782e138-2ae7-4159-adcb-8df536c52447",
   "language": "urd",
@@ -120,11 +147,13 @@
     }
   },
   "protected": false,
+  "quality_score": 92,
   "rejection_reason": "Audit the full candidate against the authoritative English and substantiate each finding",
   "review_attempts": 1,
   "review_model": "gpt-6-luna",
+  "review_model_actual": "gpt-6-luna",
   "source_snapshot": "state/sources/aa7c687c1fd44fd77590156c3e734633980809fa6d42a79786cc0e48c24cfa92.json",
-  "stage": "review1",
+  "stage": "correct",
   "stage_budget": {
     "initial_stage": "translate",
     "max_candidate_bytes": 120000,
@@ -138,7 +167,7 @@
     "total_reserved_usd": 0.086209,
     "version": 1
   },
-  "status": "in_batch",
+  "status": "queued",
   "translation_attempts": 1,
   "translation_key": "271e4b09ce2c0744d37242ea84d7cd1a5dda22842df13486c8f9a3ea6a0365ae",
   "translation_model_actual": "gpt-6-luna"

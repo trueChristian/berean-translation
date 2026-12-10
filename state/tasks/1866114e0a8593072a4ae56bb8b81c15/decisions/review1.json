@@ -1,0 +1,21 @@
+{
+  "findings": [
+    {
+      "location": "Poem, stanza beginning “Join every soul”",
+      "severity": "major",
+      "source_quote": "“Now, Lord, the glorious fullness give. / And all in all for ever live!”",
+      "suggested_fix": "“Sasa, Bwana, tupe utimilifu mtukufu. / Na uishi ndani yetu sote milele!”",
+      "translation_quote": "“Sasa, Bwana, tupe utimilifu mtukufu. / Na tuishi ndani ya yote milele!”"
+    },
+    {
+      "location": "Poem, stanza beginning “Lord, if I now thy drawings feel”",
+      "severity": "major",
+      "source_quote": "“Confirm the prayer, the seal impart,”",
+      "suggested_fix": "“Thibitisha ombi hili, unipe muhuri,”",
+      "translation_quote": "“Thibitisha ombi hili, nitoe muhuri,”"
+    }
+  ],
+  "outcome": "quality_rejection",
+  "reason": null,
+  "stage": "review1"
+}

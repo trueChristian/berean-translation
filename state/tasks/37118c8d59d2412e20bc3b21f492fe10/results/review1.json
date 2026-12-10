@@ -1,0 +1,38 @@
+{
+  "provenance": {
+    "model": "gpt-6-luna",
+    "request_id": "12eeadfa-cecb-4c70-9dbc-644cd2d1527c",
+    "response_id": "chatcmpl-EtS9JbUED6NTbW9tfZ0jWRl2lghsp",
+    "usage": {
+      "completion_tokens": 797,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 608,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 15140,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 14037,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 15937
+    }
+  },
+  "received_at": "2026-12-10T07:23:33+00:00",
+  "result": {
+    "findings": [
+      {
+        "location": "Цитаты из Писания: абзацы с Пс. 12:6, Пс. 112:1 и Пс. 66:16",
+        "severity": "major",
+        "source_quote": "“Ps. 12:6”; “Ps. 112:1”; “Ps. 66:16”",
+        "suggested_fix": "Сохранить номера глав и стихов оригинала: заменить ссылки на «Пс. 12:6», «Пс. 112:1» и «Пс. 66:16».",
+        "translation_quote": "«Пс. 11:7»; «Пс. 111:1»; «Пс. 65:16»"
+      }
+    ],
+    "findings_complete": true,
+    "passed": false,
+    "score": 91
+  }
+}

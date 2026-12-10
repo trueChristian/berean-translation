@@ -1,0 +1,14 @@
+{
+  "findings": [
+    {
+      "location": "Poem, opening lines of paragraphs 1–4",
+      "severity": "minor",
+      "source_quote": "“a man of contrasts”; “a man of real contrasts”; “a man of true contrasts”; “a man of eternal contrasts”",
+      "suggested_fix": "For a clearer recurring contrast motif, use wording such as “mtu mwenye mambo yanayokinzana” in these lines, adapting each line as needed.",
+      "translation_quote": "“mtu mwenye tofauti nyingi”; “ana tofauti za kweli kabisa”; “ana tofauti za kweli”; “mwenye tofauti za milele”"
+    }
+  ],
+  "outcome": "quality_pass",
+  "reason": null,
+  "stage": "review1"
+}

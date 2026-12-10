@@ -1,0 +1,14 @@
+{
+  "findings": [
+    {
+      "location": "Genomgående, bland annat rubriken ”Hela livsmedel” och styckena som definierar begreppet",
+      "severity": "minor",
+      "source_quote": "“Whole foods include meat, vegetables, fruits, and grains. The idea is simply that they have minimal amounts of processing.”",
+      "suggested_fix": "Använd exempelvis ”minimalt processade livsmedel” konsekvent i stället för ”hela livsmedel”, så att den svenska termen tydligt förmedlar begreppets definition.",
+      "translation_quote": "”Hela livsmedel omfattar kött, grönsaker, frukt och spannmål. Tanken är helt enkelt att de har bearbetats i så liten utsträckning som möjligt.”"
+    }
+  ],
+  "outcome": "quality_pass",
+  "reason": null,
+  "stage": "review1"
+}

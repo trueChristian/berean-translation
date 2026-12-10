@@ -1,0 +1,14 @@
+{
+  "findings": [
+    {
+      "location": "HTML blockquote, sentence 2",
+      "severity": "major",
+      "source_quote": "an all-knowing, unfailing Father",
+      "suggested_fix": "«έναν παντογνώστη Πατέρα, που δεν αποτυγχάνει ποτέ»",
+      "translation_quote": "έναν παντογνώστη και αλάνθαστο Πατέρα"
+    }
+  ],
+  "outcome": "quality_rejection",
+  "reason": null,
+  "stage": "review1"
+}

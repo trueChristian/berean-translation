@@ -1,0 +1,28 @@
+{
+  "findings": [
+    {
+      "location": "হিতোপদেশ ২৩:২২–২৬ উদ্ধৃতি; অনুচ্ছেদটি “এই প্রবন্ধের বাকি অংশের ভিত্তি হবে” দিয়ে শুরু",
+      "severity": "major",
+      "source_quote": "“let thine eyes observe my ways.”",
+      "suggested_fix": "“তোমার চোখ যেন আমার পথ লক্ষ্য করে।”",
+      "translation_quote": "“তোমার চক্ষু আমার পথে প্রীত হউক।”"
+    },
+    {
+      "location": "হিতোপদেশ ২৩:২৬ উদ্ধৃতি; “৭. আমাকে তোমার হৃদয় দাও।” অংশ",
+      "severity": "major",
+      "source_quote": "“Let your eyes observe my ways”",
+      "suggested_fix": "“তোমার চোখ যেন আমার পথ লক্ষ্য করে”",
+      "translation_quote": "“তোমার চক্ষু আমার পথে প্রীত হউক”"
+    },
+    {
+      "location": "“তোমার হৃদয় পিতা ও মাতার কাছে নিয়ে এসো” দিয়ে শুরু অনুচ্ছেদ",
+      "severity": "major",
+      "source_quote": "“make a commitment not to let your emotions go to anyone until Mom and Dad approve.”",
+      "suggested_fix": "“মা-বাবা অনুমোদন না দেওয়া পর্যন্ত কাউকে নিয়ে আবেগে জড়িয়ে না পড়ার অঙ্গীকার করো।”",
+      "translation_quote": "“মা-বাবা অনুমোদন না দেওয়া পর্যন্ত তুমি কাউকে তোমার আবেগের কাছে আসতে দেবে না।”"
+    }
+  ],
+  "outcome": "quality_rejection",
+  "reason": null,
+  "stage": "review1"
+}

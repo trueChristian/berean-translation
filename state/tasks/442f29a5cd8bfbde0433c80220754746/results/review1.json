@@ -1,0 +1,45 @@
+{
+  "provenance": {
+    "model": "gpt-6-luna",
+    "request_id": "e6d8acae-758b-486a-b39b-76b6cc7381ba",
+    "response_id": "chatcmpl-EtS9KnGuJ3VlyD9jBvM5r7ZdbcQOk",
+    "usage": {
+      "completion_tokens": 912,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 755,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 9329,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 8226,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 10241
+    }
+  },
+  "received_at": "2026-12-10T07:23:38+00:00",
+  "result": {
+    "findings": [
+      {
+        "location": "title",
+        "severity": "minor",
+        "source_quote": "Vaccinated. . . To Be or Not To Be?",
+        "suggested_fix": "التطعيم... أكون أم لا أكون؟",
+        "translation_quote": "التطعيم... أأفعله أم لا؟"
+      },
+      {
+        "location": "Editor’s Note, third paragraph",
+        "severity": "minor",
+        "source_quote": "as a board, we second the comments",
+        "suggested_fix": "نحن، بوصفنا مجلسًا، نؤيد التعليقات",
+        "translation_quote": "فإننا، بوصفنا هيئة تحرير، نؤيد التعليقات"
+      }
+    ],
+    "findings_complete": true,
+    "passed": true,
+    "score": 98
+  }
+}

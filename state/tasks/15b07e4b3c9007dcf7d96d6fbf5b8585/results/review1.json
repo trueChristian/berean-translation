@@ -1,0 +1,45 @@
+{
+  "provenance": {
+    "model": "gpt-6-luna",
+    "request_id": "344d78ff-2f44-4c21-96f2-d95f79ba9bdc",
+    "response_id": "chatcmpl-EtS9jC0rwgZnIOxI0gTPekwvNfHtK",
+    "usage": {
+      "completion_tokens": 710,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 487,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 3786,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 2683,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 4496
+    }
+  },
+  "received_at": "2026-12-10T07:23:19+00:00",
+  "result": {
+    "findings": [
+      {
+        "location": "Paragraph 12, Scripture quotation",
+        "severity": "minor",
+        "source_quote": "“Be sure your sin will find you out”",
+        "suggested_fix": "Överväg en idiomatisk formulering som ”Var säkra på att er synd kommer att avslöja er” för att tydligare återge att synden kommer att bli upptäckt.",
+        "translation_quote": "”Var säkra på att er synd ska finna er”"
+      },
+      {
+        "location": "Sista stycket",
+        "severity": "minor",
+        "source_quote": "he firmly decided he was done with being dishonest",
+        "suggested_fix": "Byt till exempel till ”så han bestämde sig bestämt för att sluta vara oärlig” endast om redundansen omformuleras, exempelvis ”så han bestämde sig för att aldrig mer vara oärlig”.",
+        "translation_quote": "så han bestämde sig bestämt för att sluta vara oärlig"
+      }
+    ],
+    "findings_complete": true,
+    "passed": true,
+    "score": 98
+  }
+}

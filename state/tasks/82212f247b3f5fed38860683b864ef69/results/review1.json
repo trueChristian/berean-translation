@@ -1,0 +1,38 @@
+{
+  "provenance": {
+    "model": "gpt-6-luna",
+    "request_id": "3597ce1f-8900-4495-8b24-c89d1849178c",
+    "response_id": "chatcmpl-EtSA90Okb8BwctcHxIlsl3i2yWrlR",
+    "usage": {
+      "completion_tokens": 828,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 690,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 15853,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 14750,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 16681
+    }
+  },
+  "received_at": "2026-12-10T07:24:02+00:00",
+  "result": {
+    "findings": [
+      {
+        "location": "Paragraf di bawah “Joseph Stalin and Marxism”",
+        "severity": "minor",
+        "source_quote": "These farms became sitting ducks to Stalin’s forced economic plans of state ownership.",
+        "suggested_fix": "Lahan-lahan ini menjadi sasaran empuk bagi rencana Stalin untuk memaksakan kepemilikan negara atas kegiatan ekonomi.",
+        "translation_quote": "Lahan-lahan ini menjadi sasaran empuk bagi rencana ekonomi paksa Stalin yang mengambil alih kepemilikan negara."
+      }
+    ],
+    "findings_complete": true,
+    "passed": true,
+    "score": 98
+  }
+}

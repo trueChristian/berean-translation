@@ -1,0 +1,45 @@
+{
+  "provenance": {
+    "model": "gpt-6-luna",
+    "request_id": "911bb082-eb5e-49bb-80fe-055ee6791efe",
+    "response_id": "chatcmpl-EtS9LKJZbPHB6jSU4l2UVRXbAjabR",
+    "usage": {
+      "completion_tokens": 971,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 734,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 9565,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 8462,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 10536
+    }
+  },
+  "received_at": "2026-12-10T07:23:41+00:00",
+  "result": {
+    "findings": [
+      {
+        "location": "अन्य टीके, एस्ट्राज़ेनेका टीके का संभावित जारी होना",
+        "severity": "major",
+        "source_quote": "“The Astra Zeneca vaccine probably will be released before too long.”",
+        "suggested_fix": "“एस्ट्राज़ेनेका का टीका शायद जल्द ही जारी कर दिया जाएगा।”",
+        "translation_quote": "“एस्ट्राज़ेनेका का टीका शायद बहुत देर होने से पहले जारी कर दिया जाएगा।”"
+      },
+      {
+        "location": "बाकी सभी लोग, स्वास्थ्य सेवा में काम करने वालों के लिए लेखक की स्थिति",
+        "severity": "major",
+        "source_quote": "“For those who are working in health care, I would lean towards getting one of the vaccines.”",
+        "suggested_fix": "“स्वास्थ्य सेवा में काम करने वालों के लिए, मैं किसी एक टीके को लगवाने की ओर झुकूँगा।”",
+        "translation_quote": "“स्वास्थ्य सेवा में काम करने वालों को मैं किसी एक टीके को लगवाने की सलाह दूँगा।”"
+      }
+    ],
+    "findings_complete": true,
+    "passed": false,
+    "score": 91
+  }
+}

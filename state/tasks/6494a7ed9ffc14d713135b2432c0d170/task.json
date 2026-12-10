@@ -5,7 +5,6 @@
   "autonomous_recovery": false,
   "base_html_sha256": null,
   "base_metadata_sha256": null,
-  "batch": "6ce64624b7c3496597aa03a0894aa4df",
   "campaign": "auto-725977ced2a7c5eebc4bb0c3fc8f43fbb49aa118d9149281493c80181b690ca7",
   "created_at": "2026-12-04T11:24:17+00:00",
   "events": [
@@ -28,10 +27,45 @@
         },
         "total_tokens": 8039
       }
+    },
+    {
+      "model": "gpt-6-luna",
+      "stage": "review1",
+      "usage": {
+        "completion_tokens": 894,
+        "completion_tokens_details": {
+          "accepted_prediction_tokens": 0,
+          "audio_tokens": 0,
+          "reasoning_tokens": 574,
+          "rejected_prediction_tokens": 0
+        },
+        "prompt_tokens": 8340,
+        "prompt_tokens_details": {
+          "audio_tokens": 0,
+          "cache_write_tokens": 7237,
+          "cached_tokens": 1100
+        },
+        "total_tokens": 9234
+      }
     }
   ],
   "failure_kind": "structured_response",
-  "findings": [],
+  "findings": [
+    {
+      "location": "Lordship Teaching, three paragraphs on brokenness (including the paragraph beginning “You cannot be of service…”); also the final quotation’s “whose voice” paragraph is unrelated",
+      "severity": "major",
+      "source_quote": "“Your brokenness is a big part of your beauty. God can’t use your talents until you’re broken. The anointing is not going to be on your life until you’re broken . . .”",
+      "suggested_fix": "Replace the repeated rendering “kehancuran diri” for “brokenness” with a phrase conveying spiritual brokenness or a humbled, contrite heart, such as “hati yang hancur” or “keremukan hati,” while preserving the sentence structure and emphasis.",
+      "translation_quote": "“Kehancuran diri Anda merupakan bagian besar dari keindahan Anda. Allah tidak dapat memakai bakat Anda sampai Anda hancur. Urapan tidak akan turun atas hidup Anda sampai Anda hancur . . .”"
+    },
+    {
+      "location": "Lordship Teaching, Thursday-session quotation on sowing and reaping",
+      "severity": "major",
+      "source_quote": "“you reap later than you sow”",
+      "suggested_fix": "Translate as “Anda menuai lebih kemudian daripada saat Anda menabur” or another natural equivalent meaning that the harvest comes later than the sowing.",
+      "translation_quote": "“Anda menuai lebih lama daripada saat Anda menabur”"
+    }
+  ],
   "id": "6494a7ed9ffc14d713135b2432c0d170",
   "issue_id": "e782e138-2ae7-4159-adcb-8df536c52447",
   "language": "ind",
@@ -120,11 +154,13 @@
     }
   },
   "protected": false,
+  "quality_score": 90,
   "rejection_reason": "Audit the full candidate against the authoritative English and substantiate each finding",
   "review_attempts": 1,
   "review_model": "gpt-6-luna",
+  "review_model_actual": "gpt-6-luna",
   "source_snapshot": "state/sources/def553e09d6550f9956d488ea60b2c2f979cde290e40eba94ee730be6c1b8dc4.json",
-  "stage": "review1",
+  "stage": "correct",
   "stage_budget": {
     "initial_stage": "translate",
     "max_candidate_bytes": 120000,
@@ -138,7 +174,7 @@
     "total_reserved_usd": 0.08983,
     "version": 1
   },
-  "status": "in_batch",
+  "status": "queued",
   "translation_attempts": 1,
   "translation_key": "e22db095bb2ac3f790fe96b6354d8ce4fe9daf4998bdc7ca6f82521927cdab4d",
   "translation_model_actual": "gpt-6-luna"

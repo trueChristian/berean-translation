@@ -1,0 +1,28 @@
+{
+  "findings": [
+    {
+      "location": "Aya ya 7, nukuu ya wenye ukoma",
+      "severity": "major",
+      "source_quote": "“Lord, if you wilt, you canst make me whole.”",
+      "suggested_fix": "Badilisha “Bwana, ukitaka, waweza kunitakasa” kuwa “Bwana, ukitaka, waweza kuniponya.”",
+      "translation_quote": "“Bwana, ukitaka, waweza kunitakasa.”"
+    },
+    {
+      "location": "Aya ya 10, orodha ya sifa za Kristo",
+      "severity": "major",
+      "source_quote": "“His mortification and self-denial”",
+      "suggested_fix": "Badilisha “kujinyima na kujikana kwake” kuwa “kuua tamaa za mwili na kujikana kwake.”",
+      "translation_quote": "“kujinyima na kujikana kwake”"
+    },
+    {
+      "location": "Aya ya 14, sentensi ya mwisho",
+      "severity": "major",
+      "source_quote": "“is rejected as gross enthusiasm.”",
+      "suggested_fix": "Tumia tafsiri inayosema kwamba Kristo huyo anakatalia mbali kama shauku ya kidini iliyopitiliza; kwa mfano, “anakatalia mbali kuwa ni ushabiki wa kidini uliopitiliza.”",
+      "translation_quote": "“anakatalia mbaliwa kama shauku ya kupita kiasi.”"
+    }
+  ],
+  "outcome": "quality_rejection",
+  "reason": null,
+  "stage": "review1"
+}

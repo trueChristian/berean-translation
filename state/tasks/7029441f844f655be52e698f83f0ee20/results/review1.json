@@ -1,0 +1,38 @@
+{
+  "provenance": {
+    "model": "gpt-6-luna",
+    "request_id": "2f7b8266-346f-48da-8cef-3256865b71e2",
+    "response_id": "chatcmpl-EtS9bAgw8VHiBmdGHkSmXszP32vui",
+    "usage": {
+      "completion_tokens": 822,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 710,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 3657,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 2554,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 4479
+    }
+  },
+  "received_at": "2026-12-10T07:23:54+00:00",
+  "result": {
+    "findings": [
+      {
+        "location": "শেষ প্রার্থনা, গীতসংহিতা ৬৫:৪; যোহন ১৫:১৯-সংবলিত বাক্য",
+        "severity": "minor",
+        "source_quote": "cause us to approach unto You",
+        "suggested_fix": "আমাদের তোমার কাছে টেনে আনো",
+        "translation_quote": "আমাদের তোমার কাছে আসতে দাও"
+      }
+    ],
+    "findings_complete": true,
+    "passed": true,
+    "score": 99
+  }
+}

@@ -1,0 +1,45 @@
+{
+  "provenance": {
+    "model": "gpt-6-luna",
+    "request_id": "63c2cc76-6812-47eb-a50f-652e68addea9",
+    "response_id": "chatcmpl-EtS9LcDfqMuieaKYeapChLZzA59cB",
+    "usage": {
+      "completion_tokens": 621,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 473,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 4036,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 2933,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 4657
+    }
+  },
+  "received_at": "2026-12-10T07:23:53+00:00",
+  "result": {
+    "findings": [
+      {
+        "location": "HTML, second paragraph",
+        "severity": "minor",
+        "source_quote": "we have been in the opposite ditch the last while",
+        "suggested_fix": "« ces derniers temps, nous avons plutôt été dans l’excès inverse »",
+        "translation_quote": "nous avons été dans le fossé opposé ces derniers temps"
+      },
+      {
+        "location": "HTML, second paragraph",
+        "severity": "minor",
+        "source_quote": "we receive probably five “positive” ones",
+        "suggested_fix": "« nous en recevons probablement cinq “positives” »",
+        "translation_quote": "nous recevons probablement cinq « positifs »"
+      }
+    ],
+    "findings_complete": true,
+    "passed": true,
+    "score": 97
+  }
+}

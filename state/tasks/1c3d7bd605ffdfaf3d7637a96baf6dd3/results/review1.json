@@ -1,0 +1,38 @@
+{
+  "provenance": {
+    "model": "gpt-6-luna",
+    "request_id": "15c9f171-7129-4a87-8475-cdccde655080",
+    "response_id": "chatcmpl-EtS9jSKBr4NBAe1kNe3RdIGJYPE86",
+    "usage": {
+      "completion_tokens": 705,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 600,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 1917,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 814,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 2622
+    }
+  },
+  "received_at": "2026-12-10T07:23:22+00:00",
+  "result": {
+    "findings": [
+      {
+        "location": "Poem, stanzas 1 and 3",
+        "severity": "minor",
+        "source_quote": "“whys” and “wherefores”",
+        "suggested_fix": "Use “waaroms en redes” in both places to distinguish the questions from their reasons.",
+        "translation_quote": "“waaroms” en “hoekom”"
+      }
+    ],
+    "findings_complete": true,
+    "passed": true,
+    "score": 97
+  }
+}

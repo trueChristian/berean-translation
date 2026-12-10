@@ -1,0 +1,14 @@
+{
+  "findings": [
+    {
+      "location": "Söndagsmorgonens predikan, citatet om Kains väg",
+      "severity": "major",
+      "source_quote": "“to take the way of Cain, as Jude says”",
+      "suggested_fix": "Ändra till exempelvis ”att ta Kains väg, som Judasbrevet säger” för att tydligt hänvisa till bibelboken Judasbrevet.",
+      "translation_quote": "”att ta Kains väg, som Judas säger”"
+    }
+  ],
+  "outcome": "quality_rejection",
+  "reason": null,
+  "stage": "review1"
+}

@@ -5,7 +5,6 @@
   "autonomous_recovery": false,
   "base_html_sha256": null,
   "base_metadata_sha256": null,
-  "batch": "6ce64624b7c3496597aa03a0894aa4df",
   "campaign": "auto-725977ced2a7c5eebc4bb0c3fc8f43fbb49aa118d9149281493c80181b690ca7",
   "created_at": "2026-12-04T11:24:16+00:00",
   "events": [
@@ -28,10 +27,39 @@
         },
         "total_tokens": 7180
       }
+    },
+    {
+      "model": "gpt-6-luna",
+      "stage": "review1",
+      "usage": {
+        "completion_tokens": 790,
+        "completion_tokens_details": {
+          "accepted_prediction_tokens": 0,
+          "audio_tokens": 0,
+          "reasoning_tokens": 659,
+          "rejected_prediction_tokens": 0
+        },
+        "prompt_tokens": 7505,
+        "prompt_tokens_details": {
+          "audio_tokens": 0,
+          "cache_write_tokens": 6402,
+          "cached_tokens": 1100
+        },
+        "total_tokens": 8295
+      }
     }
   ],
   "failure_kind": "structured_response",
-  "findings": [],
+  "findings": [
+    {
+      "location": "Paragraph 9",
+      "severity": "minor",
+      "source_quote": "Freedom from sin is the message that convicts the unregenerate soul.",
+      "suggested_fix": "گناہ سے آزادی وہ پیغام ہے جو نئے سرے سے پیدا نہ ہونے والی جان کو گناہ کا احساس دلاتا ہے۔",
+      "translation_quote": "گناہ سے آزادی وہ پیغام ہے جو نئے سرے سے پیدا نہ ہونے والی جان کو قائل کرتا ہے۔"
+    }
+  ],
+  "finished_at": "2026-12-10T07:24:03+00:00",
   "id": "852019241c66b79521f192667ebf37af",
   "issue_id": "e0ce36a8-9040-4c54-94ea-6db6d0dcd0b7",
   "language": "urd",
@@ -120,9 +148,11 @@
     }
   },
   "protected": false,
+  "quality_score": 98,
   "rejection_reason": "Audit the full candidate against the authoritative English and substantiate each finding",
   "review_attempts": 1,
   "review_model": "gpt-6-luna",
+  "review_model_actual": "gpt-6-luna",
   "source_snapshot": "state/sources/8775977bf11b150a358658b5f6d37e8c3e063a29819b777bf4576449a883ded7.json",
   "stage": "review1",
   "stage_budget": {
@@ -138,7 +168,7 @@
     "total_reserved_usd": 0.089103,
     "version": 1
   },
-  "status": "in_batch",
+  "status": "complete",
   "translation_attempts": 1,
   "translation_key": "caca62c207853f6f3d61d0a4efbfa3bf54676601f4544a53646d94ad313897ab",
   "translation_model_actual": "gpt-6-luna"

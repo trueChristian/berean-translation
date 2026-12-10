@@ -1,0 +1,32 @@
+{
+  "received_at": "2026-12-10T07:23:29+00:00",
+  "response": {
+    "content": "{\"findings\":[{\"location\":\"Other Vaccines, first paragraph\",\"severity\":\"major\",\"source_quote\":\"Janssen (Johnson and Johnson) Pharmaceuticals\",\"suggested_fix\":\"جانسن (جانسن اینڈ جانسن) فارماسیوٹیکلز\",\"translation_quote\":\"جانسن (جانسن اینڈ جانسن) فارماسیوٹیکلز\"}],\"findings_complete\":true,\"passed\":false,\"score\":94}",
+    "content_bytes": 376,
+    "content_evidence_truncated": false,
+    "content_sha256": "5f8cc791f0cf821c5964960dd90cd653473cf4930dbf42b97f5f02685d614b0d",
+    "finish_reason": "stop",
+    "model": "gpt-6-luna",
+    "outcome": "structured_response",
+    "provider_failure": null,
+    "usage": {
+      "completion_tokens": 724,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 618,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 9786,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 8683,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 10510
+    }
+  },
+  "review_attempts": 1,
+  "stage": "review1",
+  "translation_attempts": 1
+}

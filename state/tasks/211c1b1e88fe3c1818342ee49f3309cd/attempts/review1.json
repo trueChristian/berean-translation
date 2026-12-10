@@ -1,0 +1,32 @@
+{
+  "received_at": "2026-12-10T07:23:25+00:00",
+  "response": {
+    "content": "{\"findings\":[{\"location\":\"Poem, stanza 2, line 2\",\"severity\":\"minor\",\"source_quote\":\"Within each laden day\",\"suggested_fix\":\"हर बोझ से दबे दिन में\",\"translation_quote\":\"हर बोझिल दिन के भीतर\"}],\"findings_complete\":true,\"passed\":true,\"score\":99}",
+    "content_bytes": 307,
+    "content_evidence_truncated": false,
+    "content_sha256": "206aaf6742bfadf09c17842ad26aaf37407bf7f7d42e847aca1a9cb6671542b8",
+    "finish_reason": "stop",
+    "model": "gpt-6-luna",
+    "outcome": "structured_response",
+    "provider_failure": null,
+    "usage": {
+      "completion_tokens": 739,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 651,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 1972,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 869,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 2711
+    }
+  },
+  "review_attempts": 1,
+  "stage": "review1",
+  "translation_attempts": 1
+}

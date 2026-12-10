@@ -1,0 +1,32 @@
+{
+  "received_at": "2026-12-10T07:23:28+00:00",
+  "response": {
+    "content": "{\"findings\":[{\"location\":\"Paragraph 2\",\"severity\":\"minor\",\"source_quote\":\"“I feel like she knows me, and it causes conviction with tears.”\",\"suggested_fix\":\"Replace „מעורר בי הרשעה ומעלה דמעות בעיניי” with „מעורר בי תחושת תוכחה ומעלה דמעות בעיניי” to convey spiritual conviction rather than guilt or condemnation.\",\"translation_quote\":\"„אני מרגיש שהיא מכירה אותי, והדבר מעורר בי הרשעה ומעלה דמעות בעיניי.”\"}],\"findings_complete\":true,\"passed\":true,\"score\":97}",
+    "content_bytes": 590,
+    "content_evidence_truncated": false,
+    "content_sha256": "fdbee7e86be534b8194f000f7d13b40c9cf3dc009ff06e6557c95c16fffe6afd",
+    "finish_reason": "stop",
+    "model": "gpt-6-luna",
+    "outcome": "structured_response",
+    "provider_failure": null,
+    "usage": {
+      "completion_tokens": 894,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 751,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 2963,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 1860,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 3857
+    }
+  },
+  "review_attempts": 1,
+  "stage": "review1",
+  "translation_attempts": 1
+}

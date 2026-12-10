@@ -1,0 +1,32 @@
+{
+  "received_at": "2026-12-10T07:24:07+00:00",
+  "response": {
+    "content": "{\"findings\":[{\"location\":\"HTML, list item quoting Psalm 31:20\",\"severity\":\"major\",\"source_quote\":\"“Thou shalt hide them in the secret of his presence from the pride of man”\",\"suggested_fix\":\"„Du wirst sie im Verborgenen seiner Gegenwart vor dem Hochmut der Menschen verbergen“\",\"translation_quote\":\"„Du wirst sie im Verborgenen deiner Gegenwart vor dem Hochmut der Menschen verbergen“\"}],\"findings_complete\":true,\"passed\":false,\"score\":94}",
+    "content_bytes": 451,
+    "content_evidence_truncated": false,
+    "content_sha256": "96bc3eab8bb94e15d8b3caf81ac37674bd174e80f8ead4226f278bdf7251d203",
+    "finish_reason": "stop",
+    "model": "gpt-6-luna",
+    "outcome": "structured_response",
+    "provider_failure": null,
+    "usage": {
+      "completion_tokens": 823,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 696,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 4393,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 3290,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 5216
+    }
+  },
+  "review_attempts": 1,
+  "stage": "review1",
+  "translation_attempts": 1
+}

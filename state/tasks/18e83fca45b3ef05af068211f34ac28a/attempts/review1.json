@@ -1,0 +1,32 @@
+{
+  "received_at": "2026-12-10T07:23:21+00:00",
+  "response": {
+    "content": "{\"findings\":[{\"location\":\"Final paragraph, hospital-room description\",\"severity\":\"major\",\"source_quote\":\"“the rooms we occupy (we’ve moved into and out of the PICU during our stay)”\",\"suggested_fix\":\"Replace the parenthetical with “(ons het tydens ons verblyf die PICU binnegegaan en weer daaruit verskuif)” to preserve the source without specifying other departments.\",\"translation_quote\":\"“die kamers waarin ons is (tydens ons verblyf het ons tussen die PICU en ander afdelings beweeg)”\"}],\"findings_complete\":true,\"passed\":false,\"score\":93}",
+    "content_bytes": 557,
+    "content_evidence_truncated": false,
+    "content_sha256": "53ab2f6648713a4b097baeb9780912440a1b5c48c32e0ef0dff3f14b3c375d75",
+    "finish_reason": "stop",
+    "model": "gpt-6-luna",
+    "outcome": "structured_response",
+    "provider_failure": null,
+    "usage": {
+      "completion_tokens": 888,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 738,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 6690,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 5587,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 7578
+    }
+  },
+  "review_attempts": 1,
+  "stage": "review1",
+  "translation_attempts": 1
+}

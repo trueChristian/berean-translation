@@ -1,0 +1,38 @@
+{
+  "provenance": {
+    "model": "gpt-6-luna",
+    "request_id": "1e670587-41c2-4ca9-b451-24d1dc9fa465",
+    "response_id": "chatcmpl-EtS9LsWjRrR6YxcInAOLdCkw6IYiA",
+    "usage": {
+      "completion_tokens": 651,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 464,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 7638,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 6535,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 8289
+    }
+  },
+  "received_at": "2026-12-10T07:23:47+00:00",
+  "result": {
+    "findings": [
+      {
+        "location": "Section 6, Titus 2:3–5 quotation",
+        "severity": "major",
+        "source_quote": "“they are to teach what is good and so train the young women to love their husbands and children, to be self-controlled, pure, working at home, kind, and submissive to their own husbands”",
+        "suggested_fix": "Replace “متقی، پاک دامن” with “خود ضبط، پاک دامن” to translate “self-controlled, pure” without adding “godly.”",
+        "translation_quote": "“جوان عورتوں کو تربیت دیں کہ اپنے شوہروں اور بچوں سے محبت رکھیں، اور متقی، پاک دامن، گھر کا کام کرنے والی، نیک اور اپنے اپنے شوہروں کے تابع ہوں”"
+      }
+    ],
+    "findings_complete": true,
+    "passed": false,
+    "score": 93
+  }
+}

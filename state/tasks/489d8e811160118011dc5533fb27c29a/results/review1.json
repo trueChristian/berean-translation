@@ -1,0 +1,52 @@
+{
+  "provenance": {
+    "model": "gpt-6-luna",
+    "request_id": "8519235b-d7bc-4e6f-81d0-88b226b9b14a",
+    "response_id": "chatcmpl-EtSA7bjzmvWWgqavtuYDbGzbePEYW",
+    "usage": {
+      "completion_tokens": 790,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 477,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 3341,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 2238,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 4131
+    }
+  },
+  "received_at": "2026-12-10T07:23:40+00:00",
+  "result": {
+    "findings": [
+      {
+        "location": "First bold paragraph",
+        "severity": "minor",
+        "source_quote": "a free flow of edification, inspiration and burden from us to you, and you to us",
+        "suggested_fix": "...την ελεύθερη ανταλλαγή οικοδομής, έμπνευσης και πνευματικού φορτίου από εμάς προς εσάς και από εσάς προς εμάς.",
+        "translation_quote": "την ελεύθερη ανταλλαγή οικοδομής, έμπνευσης και προβληματισμών από εμάς προς εσάς και από εσάς προς εμάς"
+      },
+      {
+        "location": "First reader letter, sentence about Rachel Weaver",
+        "severity": "minor",
+        "source_quote": "I feel like she knows me, and it causes conviction with tears.",
+        "suggested_fix": "Νιώθω σαν να με γνωρίζει, και αυτό με ελέγχει, με δάκρυα.",
+        "translation_quote": "Νιώθω σαν να με γνωρίζει, και αυτό με οδηγεί σε μετάνοια, με δάκρυα."
+      },
+      {
+        "location": "Final paragraph",
+        "severity": "minor",
+        "source_quote": "A Sister from Georgia",
+        "suggested_fix": "Μια αδελφή από τη Τζόρτζια",
+        "translation_quote": "Μια αδελφή από τη Τζόρτζια"
+      }
+    ],
+    "findings_complete": true,
+    "passed": true,
+    "score": 97
+  }
+}

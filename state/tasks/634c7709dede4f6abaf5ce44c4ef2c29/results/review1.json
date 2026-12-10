@@ -1,0 +1,38 @@
+{
+  "provenance": {
+    "model": "gpt-6-luna",
+    "request_id": "082be351-e207-445e-ad97-2df056b94481",
+    "response_id": "chatcmpl-EtS9lOOCYPdWAMDc5h2UStmR8Lzm2",
+    "usage": {
+      "completion_tokens": 797,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 650,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 8328,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 7225,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 9125
+    }
+  },
+  "received_at": "2026-12-10T07:23:49+00:00",
+  "result": {
+    "findings": [
+      {
+        "location": "Paragraph beginning “Immaginate con me…”",
+        "severity": "major",
+        "source_quote": "“I will not leave you comfortless, Peter. I will come to you.”",
+        "suggested_fix": "Replace “Non vi lascerò orfani, Pietro” with “Non vi lascerò senza conforto, Pietro” to preserve the source’s distinction between being left without comfort and being left as an orphan, which appears separately later.",
+        "translation_quote": "«Non vi lascerò orfani, Pietro. Verrò da voi»"
+      }
+    ],
+    "findings_complete": true,
+    "passed": false,
+    "score": 94
+  }
+}

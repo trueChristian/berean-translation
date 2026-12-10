@@ -1,0 +1,32 @@
+{
+  "received_at": "2026-12-10T07:24:09+00:00",
+  "response": {
+    "content": "{\"findings\":[{\"location\":\"হিতোপদেশ ২৩:২২–২৬ উদ্ধৃতি; অনুচ্ছেদটি “এই প্রবন্ধের বাকি অংশের ভিত্তি হবে” দিয়ে শুরু\",\"severity\":\"major\",\"source_quote\":\"“let thine eyes observe my ways.”\",\"suggested_fix\":\"“তোমার চোখ যেন আমার পথ লক্ষ্য করে।”\",\"translation_quote\":\"“তোমার চক্ষু আমার পথে প্রীত হউক।”\"},{\"location\":\"হিতোপদেশ ২৩:২৬ উদ্ধৃতি; “৭. আমাকে তোমার হৃদয় দাও।” অংশ\",\"severity\":\"major\",\"source_quote\":\"“Let your eyes observe my ways”\",\"suggested_fix\":\"“তোমার চোখ যেন আমার পথ লক্ষ্য করে”\",\"translation_quote\":\"“তোমার চক্ষু আমার পথে প্রীত হউক”\"},{\"location\":\"“তোমার হৃদয় পিতা ও মাতার কাছে নিয়ে এসো” দিয়ে শুরু অনুচ্ছেদ\",\"severity\":\"major\",\"source_quote\":\"“make a commitment not to let your emotions go to anyone until Mom and Dad approve.”\",\"suggested_fix\":\"“মা-বাবা অনুমোদন না দেওয়া পর্যন্ত কাউকে নিয়ে আবেগে জড়িয়ে না পড়ার অঙ্গীকার করো।”\",\"translation_quote\":\"“মা-বাবা অনুমোদন না দেওয়া পর্যন্ত তুমি কাউকে তোমার আবেগের কাছে আসতে দেবে না।”\"}],\"findings_complete\":true,\"passed\":false,\"score\":87}",
+    "content_bytes": 1837,
+    "content_evidence_truncated": false,
+    "content_sha256": "dcf0b4cc8207b2bb7d7c3565df0bebc318b9cd91322687290a3dba7bc7d2d694",
+    "finish_reason": "stop",
+    "model": "gpt-6-luna",
+    "outcome": "structured_response",
+    "provider_failure": null,
+    "usage": {
+      "completion_tokens": 1019,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 695,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 11700,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 10597,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 12719
+    }
+  },
+  "review_attempts": 1,
+  "stage": "review1",
+  "translation_attempts": 1
+}

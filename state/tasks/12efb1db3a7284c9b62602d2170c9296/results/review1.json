@@ -1,0 +1,38 @@
+{
+  "provenance": {
+    "model": "gpt-6-luna",
+    "request_id": "c8a5ec9a-2d13-4986-8c2c-9c35953a2ea0",
+    "response_id": "chatcmpl-EtS9IVSJVHc3rDPH80iOExOP6eONJ",
+    "usage": {
+      "completion_tokens": 915,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 680,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 5175,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 4072,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 6090
+    }
+  },
+  "received_at": "2026-12-10T07:23:18+00:00",
+  "result": {
+    "findings": [
+      {
+        "location": "Lead; paragraphs 1 and 9",
+        "severity": "minor",
+        "source_quote": "“shall abide under the shadow of the Almighty”; “abide under the shadow of God”",
+        "suggested_fix": "Για να αποδοθεί καθαρότερα η έννοια του «μένω/παραμένω», χρησιμοποιήστε «θα μένει κάτω από τη σκιά του Παντοδύναμου» στο lead και «να μένουν κάτω από τη σκιά του Θεού» στην παράγραφο 1· αντίστοιχα, στην παράγραφο 9: «να μένεις κάτω από τη σκιά του Παντοδύναμου».",
+        "translation_quote": "«θα αναπαύεται κάτω από τη σκιά του Παντοδύναμου»; «να αναπαύονται κάτω από τη σκιά του Θεού»; «να αναπαύεσαι κάτω από τη σκιά του Παντοδύναμου»"
+      }
+    ],
+    "findings_complete": true,
+    "passed": true,
+    "score": 98
+  }
+}

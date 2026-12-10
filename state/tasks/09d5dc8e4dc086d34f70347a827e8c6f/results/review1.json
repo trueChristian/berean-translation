@@ -1,0 +1,45 @@
+{
+  "provenance": {
+    "model": "gpt-6-luna",
+    "request_id": "14e28758-6919-4ccb-83bf-902028ffef63",
+    "response_id": "chatcmpl-EtS9zU84tb1atjcPld7gU58MbadKQ",
+    "usage": {
+      "completion_tokens": 1161,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 796,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 10259,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 9156,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 11420
+    }
+  },
+  "received_at": "2026-12-10T07:23:14+00:00",
+  "result": {
+    "findings": [
+      {
+        "location": "Paragraph beginning “בשנת 1679”",
+        "severity": "major",
+        "source_quote": "“In 1679, a son was born to a stable, wealthy grain miller in Schriesheim, Germany. This man, a member of the Reformed Church, was named Alexander Mack.”",
+        "suggested_fix": "Clarify that Alexander Mack was the son born to the miller, for example: “בשנת 1679 נולד בן לטוחן תבואה אמיד ומבוסס בשאריסהיים שבגרמניה. הבן הזה, שהיה חבר בכנסייה הרפורמית, נקרא אלכסנדר מאק.”",
+        "translation_quote": "“בשנת 1679 נולד בן לטוחן תבואה אמיד ומבוסס בשאריסהיים שבגרמניה. שמו של האיש, שהיה חבר בכנסייה הרפורמית, היה אלכסנדר מאק.”"
+      },
+      {
+        "location": "Paragraph beginning “חברי המנזר לבשו”",
+        "severity": "minor",
+        "source_quote": "“The single members lay down to rest on their wooden pillows and bench beds from 9:00 PM to midnight.”",
+        "suggested_fix": "Preserve the printed PM period, for example: “החברים הרווקים נשכבו לנוח על כריות העץ שלהם ובמיטות הספסל משעה 9:00 בערב עד חצות.”",
+        "translation_quote": "“החברים הרווקים נשכבו לנוח על כריות העץ שלהם ובמיטות הספסל משעה 9:00 עד חצות.”"
+      }
+    ],
+    "findings_complete": true,
+    "passed": false,
+    "score": 92
+  }
+}

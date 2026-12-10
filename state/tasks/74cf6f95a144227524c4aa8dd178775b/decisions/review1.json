@@ -1,0 +1,14 @@
+{
+  "findings": [
+    {
+      "location": "Title and both paragraphs",
+      "severity": "minor",
+      "source_quote": "“One Stick at a Time”; “carry one stick at a time”; “carry one stick every day”",
+      "suggested_fix": "Use “stok” rather than the more general “stuk” to preserve the recurring stick image: “Een stok op ’n slag”; “Dra een stok op ’n slag”; “elke dag een stok dra.”",
+      "translation_quote": "“Een stuk op ’n slag”; “Dra een stuk op ’n slag”; “elke dag een stuk dra.”"
+    }
+  ],
+  "outcome": "quality_pass",
+  "reason": null,
+  "stage": "review1"
+}

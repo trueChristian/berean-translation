@@ -1,0 +1,38 @@
+{
+  "provenance": {
+    "model": "gpt-6-luna",
+    "request_id": "29ebe794-8558-43d4-b377-c2758203d641",
+    "response_id": "chatcmpl-EtSAPNE0TzOAyZfHFFQIzvY8x5DDZ",
+    "usage": {
+      "completion_tokens": 453,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 363,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 1763,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 660,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 2216
+    }
+  },
+  "received_at": "2026-12-10T07:23:31+00:00",
+  "result": {
+    "findings": [
+      {
+        "location": "HTML, second paragraph",
+        "severity": "minor",
+        "source_quote": "Herein lies the real place of Christian scholarship.",
+        "suggested_fix": "Her ligger den kristne lærdommens egentlige funksjon.",
+        "translation_quote": "Her ligger den kristne lærdommens egentlige plass."
+      }
+    ],
+    "findings_complete": true,
+    "passed": true,
+    "score": 98
+  }
+}

@@ -1,0 +1,21 @@
+{
+  "findings": [
+    {
+      "location": "HTML, section “5. Acquista l’istruzione,” first sentence",
+      "severity": "minor",
+      "source_quote": "“The first definition of instruction is ‘chastisement.’”",
+      "suggested_fix": "Replace «correzione» with «castigo» or «punizione» to preserve the sense of chastisement.",
+      "translation_quote": "«La prima definizione di istruzione è “correzione”.»"
+    },
+    {
+      "location": "HTML, paragraph beginning “Abbiamo tutti sentito il detto”",
+      "severity": "minor",
+      "source_quote": "“The hand that rocks the cradle rules the world.”",
+      "suggested_fix": "For a more idiomatic Italian rendering, use «La mano che dondola la culla governa il mondo».",
+      "translation_quote": "«La mano che culla la culla governa il mondo»."
+    }
+  ],
+  "outcome": "complete",
+  "reason": null,
+  "stage": "terminal"
+}

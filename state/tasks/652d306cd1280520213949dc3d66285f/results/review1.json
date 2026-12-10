@@ -1,0 +1,38 @@
+{
+  "provenance": {
+    "model": "gpt-6-luna",
+    "request_id": "41661b11-308a-4032-8507-34c403db3640",
+    "response_id": "chatcmpl-EtSA9Zvot81Zcp7mEk4Mh0Kaj8zzo",
+    "usage": {
+      "completion_tokens": 505,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 425,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 1904,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 801,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 2409
+    }
+  },
+  "received_at": "2026-12-10T07:23:51+00:00",
+  "result": {
+    "findings": [
+      {
+        "location": "Dernier paragraphe",
+        "severity": "minor",
+        "source_quote": "by the One who is the strong arm",
+        "suggested_fix": "par Celui qui est le bras puissant",
+        "translation_quote": "par Celui qui est un bras puissant"
+      }
+    ],
+    "findings_complete": true,
+    "passed": true,
+    "score": 98
+  }
+}

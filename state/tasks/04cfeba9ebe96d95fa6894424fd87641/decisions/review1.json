@@ -1,0 +1,21 @@
+{
+  "findings": [
+    {
+      "location": "Paragraph 2, sentence 3",
+      "severity": "minor",
+      "source_quote": "it causes conviction with tears",
+      "suggested_fix": "Det känns som om hon känner mig, och det väcker syndanöd och tårar.",
+      "translation_quote": "Det känns som om hon känner mig, och det väcker överbevisning med tårar."
+    },
+    {
+      "location": "Title",
+      "severity": "minor",
+      "source_quote": "Precious Letters from Our Readers",
+      "suggested_fix": "Dyrbara brev från våra läsare",
+      "translation_quote": "Kära brev från våra läsare"
+    }
+  ],
+  "outcome": "quality_pass",
+  "reason": null,
+  "stage": "review1"
+}

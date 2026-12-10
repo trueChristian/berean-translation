@@ -1,0 +1,32 @@
+{
+  "received_at": "2026-12-10T07:24:02+00:00",
+  "response": {
+    "content": "{\"findings\":[{\"location\":\"HTML, deuxième strophe\",\"severity\":\"minor\",\"source_quote\":\"He was called a devil,\",\"suggested_fix\":\"Il a été traité de diable,\",\"translation_quote\":\"Il a été traité de démon,\"}],\"findings_complete\":true,\"passed\":true,\"score\":98}",
+    "content_bytes": 262,
+    "content_evidence_truncated": false,
+    "content_sha256": "f99910d1accf6a029e2eccb8ef386bfd6ca47fa423f21b7caec6ec683cc4218f",
+    "finish_reason": "stop",
+    "model": "gpt-6-luna",
+    "outcome": "structured_response",
+    "provider_failure": null,
+    "usage": {
+      "completion_tokens": 591,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 512,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 2340,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 1237,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 2931
+    }
+  },
+  "review_attempts": 1,
+  "stage": "review1",
+  "translation_attempts": 1
+}

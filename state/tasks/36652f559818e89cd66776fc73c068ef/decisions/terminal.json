@@ -1,0 +1,21 @@
+{
+  "findings": [
+    {
+      "location": "HTML, stanza 2, line 3",
+      "severity": "minor",
+      "source_quote": "Single eye, single goal, singleness of heart and soul,",
+      "suggested_fix": "Ett fokus, ett mål, et helt og udelt hjerte og sinn,",
+      "translation_quote": "Ett blikk, ett mål, et helt og udelt hjerte og sinn,"
+    },
+    {
+      "location": "HTML, stanza 3, line 7",
+      "severity": "minor",
+      "source_quote": "True fulfillment in our life will come by resting in His will,",
+      "suggested_fix": "Vårt liv blir virkelig meningsfylt når vi hviler i hans vilje,",
+      "translation_quote": "Vårt liv blir virkelig fullkomment når vi hviler i hans vilje,"
+    }
+  ],
+  "outcome": "complete",
+  "reason": null,
+  "stage": "terminal"
+}

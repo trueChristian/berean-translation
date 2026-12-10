@@ -1,0 +1,21 @@
+{
+  "findings": [
+    {
+      "location": "Paragraph 12, Scripture quotation",
+      "severity": "minor",
+      "source_quote": "“Be sure your sin will find you out”",
+      "suggested_fix": "Överväg en idiomatisk formulering som ”Var säkra på att er synd kommer att avslöja er” för att tydligare återge att synden kommer att bli upptäckt.",
+      "translation_quote": "”Var säkra på att er synd ska finna er”"
+    },
+    {
+      "location": "Sista stycket",
+      "severity": "minor",
+      "source_quote": "he firmly decided he was done with being dishonest",
+      "suggested_fix": "Byt till exempel till ”så han bestämde sig bestämt för att sluta vara oärlig” endast om redundansen omformuleras, exempelvis ”så han bestämde sig för att aldrig mer vara oärlig”.",
+      "translation_quote": "så han bestämde sig bestämt för att sluta vara oärlig"
+    }
+  ],
+  "outcome": "quality_pass",
+  "reason": null,
+  "stage": "review1"
+}

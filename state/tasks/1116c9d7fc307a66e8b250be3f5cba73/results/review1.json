@@ -1,0 +1,38 @@
+{
+  "provenance": {
+    "model": "gpt-6-luna",
+    "request_id": "8489ad88-e9bb-4e30-bdb8-20399c8018f7",
+    "response_id": "chatcmpl-EtS9Qmty8eriMsykVVuLw4nR09c2P",
+    "usage": {
+      "completion_tokens": 539,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 442,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 2576,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 1473,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 3115
+    }
+  },
+  "received_at": "2026-12-10T07:23:18+00:00",
+  "result": {
+    "findings": [
+      {
+        "location": "HTML, stanza 4, line 1",
+        "severity": "major",
+        "source_quote": "When God’s Holy Spirit was pleading with me,",
+        "suggested_fix": "כשרוח הקודש של אלוהים הפצירה בי,",
+        "translation_quote": "כשדוחה בי רוח קודשו של אלוהים,"
+      }
+    ],
+    "findings_complete": true,
+    "passed": false,
+    "score": 93
+  }
+}

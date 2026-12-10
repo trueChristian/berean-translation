@@ -1,0 +1,38 @@
+{
+  "provenance": {
+    "model": "gpt-6-luna",
+    "request_id": "8112c860-7c07-46e4-a489-cef0a955a256",
+    "response_id": "chatcmpl-EtS9nQuaAcqaHC8AbpsSO88qsxwlr",
+    "usage": {
+      "completion_tokens": 405,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 276,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 3723,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 2620,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 4128
+    }
+  },
+  "received_at": "2026-12-10T07:23:22+00:00",
+  "result": {
+    "findings": [
+      {
+        "location": "Last paragraph",
+        "severity": "major",
+        "source_quote": "the next day, a very repentant little Johnny approached Teacher Leah to apologize for his misdeeds.",
+        "suggested_fix": "De volgende dag ging een diep berouwvolle kleine Johnny naar juf Leah toe om zijn excuses aan te bieden voor zijn wangedrag.",
+        "translation_quote": "De volgende dag ging een diep berouwvolle kleine Johnny naar juf Leah toe om zijn wangedrag te verontschuldigen."
+      }
+    ],
+    "findings_complete": true,
+    "passed": false,
+    "score": 94
+  }
+}

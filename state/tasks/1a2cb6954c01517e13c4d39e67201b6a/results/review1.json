@@ -1,0 +1,38 @@
+{
+  "provenance": {
+    "model": "gpt-6-luna",
+    "request_id": "f3d8a4e5-6884-46c8-8df4-8d982acea771",
+    "response_id": "chatcmpl-EtS9bnUAjSSGJaWg21QUIkLhC6jvO",
+    "usage": {
+      "completion_tokens": 440,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 316,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 1979,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 876,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 2419
+    }
+  },
+  "received_at": "2026-12-10T07:23:22+00:00",
+  "result": {
+    "findings": [
+      {
+        "location": "पहली छवि का alt पाठ",
+        "severity": "minor",
+        "source_quote": "Sheet music and five verses of Trust in God by Jeremiah Stump.",
+        "suggested_fix": "जेरमायाह स्टंप के ‘ईश्वर पर भरोसा’ गीत की स्वरलिपि और पाँच अंतरे।",
+        "translation_quote": "जेरमायाह स्टंप का ‘ईश्वर पर भरोसा’ गीत का शीट संगीत और पाँच अंतरे।"
+      }
+    ],
+    "findings_complete": true,
+    "passed": true,
+    "score": 98
+  }
+}

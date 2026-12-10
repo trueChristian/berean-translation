@@ -1,0 +1,32 @@
+{
+  "received_at": "2026-12-10T07:23:33+00:00",
+  "response": {
+    "content": "{\"findings\":[{\"location\":\"الفقرة الأولى\",\"severity\":\"minor\",\"source_quote\":\"“His most used and representative servants”\",\"suggested_fix\":\"استبدل «خدامه الأكثر استخدامًا وتمثيلًا» بـ«خدامه الذين استخدمهم أكثر من غيرهم والذين يمثلون غيرهم» أو صياغة عربية طبيعية مماثلة.\",\"translation_quote\":\"«خدامه الأكثر استخدامًا وتمثيلًا»\"},{\"location\":\"الفقرة الرابعة\",\"severity\":\"minor\",\"source_quote\":\"“plowing a lonely furrow”\",\"suggested_fix\":\"استخدم تعبيرًا عربيًا طبيعيًا يحفظ معنى خوض مسار منفرد، مثل «يشقّ طريقًا منفردًا».\",\"translation_quote\":\"«ويحرث أخدودًا وحيدًا»\"}],\"findings_complete\":true,\"passed\":true,\"score\":97}",
+    "content_bytes": 877,
+    "content_evidence_truncated": false,
+    "content_sha256": "a4371818809ae9af820efd7e8ab8471819d07306fafa3cdfebea597bc3d7b38e",
+    "finish_reason": "stop",
+    "model": "gpt-6-luna",
+    "outcome": "structured_response",
+    "provider_failure": null,
+    "usage": {
+      "completion_tokens": 834,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 632,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 5252,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 4149,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 6086
+    }
+  },
+  "review_attempts": 1,
+  "stage": "review1",
+  "translation_attempts": 1
+}

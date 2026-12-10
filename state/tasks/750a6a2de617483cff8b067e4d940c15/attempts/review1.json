@@ -1,0 +1,32 @@
+{
+  "received_at": "2026-12-10T07:23:56+00:00",
+  "response": {
+    "content": "{\"findings\":[{\"location\":\"پہلا، دوسرا، تیسرا، چوتھا اور پانچواں پیراگراف؛ ہر جگہ جہاں “castaway” آیا ہے\",\"severity\":\"major\",\"source_quote\":\"“I myself should be a castaway”; “he might himself be a castaway”; “I may yet be a castaway”; “I, too, am to be a castaway”; “you are already a castaway.”\",\"suggested_fix\":\"ان تمام مقامات پر “نامقبول ٹھہروں/ٹھہرے/ٹھہر چکے ہوں” کی جگہ سیاق کے مطابق “مسترد کیا جاؤں” یا “نااہل قرار پاؤں” استعمال کریں، تاکہ خدا کے ہاں مسترد یا نااہل قرار پانے کا مفہوم واضح رہے۔\",\"translation_quote\":\"“میں خود نامقبول ٹھہروں”؛ “وہ خود نامقبول نہ ٹھہرے”؛ “شاید میں آخرکار نامقبول ٹھہروں”؛ “میں بھی نامقبول ٹھہروں”؛ “آپ پہلے ہی نامقبول ٹھہر چکے ہوں”\"}],\"findings_complete\":true,\"passed\":false,\"score\":92}",
+    "content_bytes": 1090,
+    "content_evidence_truncated": false,
+    "content_sha256": "6da7ab1ac000aec6d63419952f524b2876589c3127d90027f3ddf940fd22902f",
+    "finish_reason": "stop",
+    "model": "gpt-6-luna",
+    "outcome": "structured_response",
+    "provider_failure": null,
+    "usage": {
+      "completion_tokens": 775,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 512,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 2353,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 1250,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 3128
+    }
+  },
+  "review_attempts": 1,
+  "stage": "review1",
+  "translation_attempts": 1
+}

@@ -1,0 +1,38 @@
+{
+  "provenance": {
+    "model": "gpt-6-luna",
+    "request_id": "5023e8b0-63b9-4452-8047-2260a5c569b8",
+    "response_id": "chatcmpl-EtS9X2c7c0ZsVrba6bCmKQfhzVNY3",
+    "usage": {
+      "completion_tokens": 964,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 790,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 24586,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 23483,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 25550
+    }
+  },
+  "received_at": "2026-12-10T07:24:01+00:00",
+  "result": {
+    "findings": [
+      {
+        "location": "Lucas 16, citação: “E eu vos digo...”",
+        "severity": "major",
+        "source_quote": "“Make to yourselves friends of the mammon of unrighteousness; that, when ye fail, they may receive you into everlasting habitations.”",
+        "suggested_fix": "Substitua “para que, quando elas faltarem” por “para que, quando falhardes” (ou formulação equivalente que se refira às pessoas, não às riquezas).",
+        "translation_quote": "“E eu vos digo: fazei amigos com as riquezas injustas, para que, quando elas faltarem, vos recebam nas moradas eternas.”"
+      }
+    ],
+    "findings_complete": true,
+    "passed": false,
+    "score": 93
+  }
+}

@@ -1,0 +1,32 @@
+{
+  "received_at": "2026-12-10T07:23:22+00:00",
+  "response": {
+    "content": "{\"findings\":[{\"location\":\"Абзац о гимнах, третий абзац статьи\",\"severity\":\"major\",\"source_quote\":\"refocus my attention from the last-minute rush of supper preparations\",\"suggested_fix\":\"«помогают мне переключить внимание с предпоследней суеты последних приготовлений ужина на Того…»\",\"translation_quote\":\"переключить внимание с предпраздничной суеты на кухне\"}],\"findings_complete\":true,\"passed\":false,\"score\":94}",
+    "content_bytes": 575,
+    "content_evidence_truncated": false,
+    "content_sha256": "62b42d160b37fb823cec906180adfcc47ab9b3a3013dc83019d7ca1fb56a4764",
+    "finish_reason": "stop",
+    "model": "gpt-6-luna",
+    "outcome": "structured_response",
+    "provider_failure": null,
+    "usage": {
+      "completion_tokens": 693,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 567,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 6603,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 5500,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 7296
+    }
+  },
+  "review_attempts": 1,
+  "stage": "review1",
+  "translation_attempts": 1
+}

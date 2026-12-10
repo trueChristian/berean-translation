@@ -1,0 +1,21 @@
+{
+  "findings": [
+    {
+      "location": "Verse 2, stanza 2",
+      "severity": "minor",
+      "source_quote": "Single eye, single goal, singleness of heart and soul,",
+      "suggested_fix": "Ett odelat fokus, ett enda mål, ett enda hjärta och en enda själ,",
+      "translation_quote": "En enda blick, ett enda mål, ett enda hjärta och en enda själ,"
+    },
+    {
+      "location": "Verse 3, stanza 3",
+      "severity": "minor",
+      "source_quote": "But positions of true honor, jewels kept with jealous care,",
+      "suggested_fix": "Men verkligt hedersamma ställningar, juveler som skyddas med omsorg,",
+      "translation_quote": "Nej, det är hedersamma uppgifter, juveler som bevaras med omsorg,"
+    }
+  ],
+  "outcome": "complete",
+  "reason": null,
+  "stage": "terminal"
+}

@@ -1,0 +1,14 @@
+{
+  "findings": [
+    {
+      "location": "HTML, paragraph beginning «Есть и много других причин…»",
+      "severity": "minor",
+      "source_quote": "“an experience or phase which cannot be shared by another”",
+      "suggested_fix": "Заменить на «таким переживанием или периодом, которым никто не может с нами поделиться»",
+      "translation_quote": "«таким переживанием или периодом, которым не может разделить с нами никто»"
+    }
+  ],
+  "outcome": "quality_pass",
+  "reason": null,
+  "stage": "review1"
+}

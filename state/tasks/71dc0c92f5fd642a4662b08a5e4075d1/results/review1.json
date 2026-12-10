@@ -1,0 +1,59 @@
+{
+  "provenance": {
+    "model": "gpt-6-luna",
+    "request_id": "c7345b87-bd7d-4d3c-9135-d4b3f1c79629",
+    "response_id": "chatcmpl-EtS9jIPHV0VhQhDxG2aWaRBbCRv68",
+    "usage": {
+      "completion_tokens": 624,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 0,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 9713,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 8610,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 10337
+    }
+  },
+  "received_at": "2026-12-10T07:23:55+00:00",
+  "result": {
+    "findings": [
+      {
+        "location": "h2 “Kwa Nini Huchukuliwa kuwa Tatizo” and following paragraph",
+        "severity": "major",
+        "source_quote": "“From a clinical standpoint, these attachment patterns are seen as indicators of emotional and relational dysfunction that will follow the individual for life.”",
+        "suggested_fix": "Replace “zitakazomfuata mtu huyo maishani mwake” with “zinazoweza kumfuata mtu huyo maishani mwake,” preserving the source’s claim that these are seen clinically as indicators expected to follow the person for life, without changing that expectation to certainty only if the source warrants that qualification. More directly: “zinazomfuata mtu huyo maisha yake yote.”",
+        "translation_quote": "“Kwa mtazamo wa kitabibu, mifumo hii ya ufungamano huonekana kuwa ishara za hitilafu za kihisia na kimahusiano zitakazomfuata mtu huyo maishani mwake.”"
+      },
+      {
+        "location": "Paragraph beginning “RAD kimsingi si tatizo la ubongo”",
+        "severity": "major",
+        "source_quote": "“psychiatric medications will not address the root cause. In fact, they may hinder the healing process.”",
+        "suggested_fix": "Correct the categorical rendering “hazitashughulikia” to “huenda zisishughulikie,” and preserve the source’s qualification “may hinder” as “huenda zikazuia/kutatiza mchakato wa uponyaji.”",
+        "translation_quote": "“Kwa kuwa RAD si tatizo la ubongo, dawa za magonjwa ya akili hazitashughulikia chanzo halisi. Kwa kweli, zinaweza kuzuia mchakato wa uponyaji.”"
+      },
+      {
+        "location": "Paragraph beginning “Neno ‘kuadhibu’ humaanisha”",
+        "severity": "major",
+        "source_quote": "“The word ‘chastisement’ means ‘to be separated from.’”",
+        "suggested_fix": "Translate this as “Neno ‘kuadibu’ humaanisha ‘kutenganishwa na’” or otherwise preserve the source’s definition of “chastisement”; “kuadhibu” means to punish and does not faithfully render the term being defined.",
+        "translation_quote": "“Neno ‘kuadhibu’ humaanisha ‘kutenganishwa na.’”"
+      },
+      {
+        "location": "Paragraph beginning “RAD si tatizo ambalo mtu amenaswa nalo”",
+        "severity": "major",
+        "source_quote": "“RAD isn’t a disorder someone is stuck with—it’s a choice.”",
+        "suggested_fix": "Replace “tatizo” with the established term “hali/tatizo la RAD” only if needed for idiom, but preserve the source’s assertion that RAD is not a disorder someone is stuck with and is instead a choice; for example: “RAD si hali ambayo mtu amenaswa nayo—ni chaguo.”",
+        "translation_quote": "“RAD si tatizo ambalo mtu amenaswa nalo—ni chaguo.”"
+      }
+    ],
+    "findings_complete": true,
+    "passed": false,
+    "score": 91
+  }
+}

@@ -1,0 +1,38 @@
+{
+  "provenance": {
+    "model": "gpt-6-luna",
+    "request_id": "f695fb03-4f72-47b3-b999-b57603081b15",
+    "response_id": "chatcmpl-EtS9Url0i6nwSW6BIVaEKXiT0kFp7",
+    "usage": {
+      "completion_tokens": 728,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 626,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 9202,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 8099,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 9930
+    }
+  },
+  "received_at": "2026-12-10T07:23:17+00:00",
+  "result": {
+    "findings": [
+      {
+        "location": "First image alt text",
+        "severity": "minor",
+        "source_quote": "An open case holding bottles and medical instruments",
+        "suggested_fix": "کھلا ہوا کیس جس میں بوتلیں اور طبی آلات رکھے ہیں",
+        "translation_quote": "کھلی ہوئی الماری جس میں بوتلیں اور طبی آلات رکھے ہیں"
+      }
+    ],
+    "findings_complete": true,
+    "passed": true,
+    "score": 99
+  }
+}

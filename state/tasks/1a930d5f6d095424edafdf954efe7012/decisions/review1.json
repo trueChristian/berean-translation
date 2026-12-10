@@ -1,0 +1,14 @@
+{
+  "findings": [
+    {
+      "location": "HTML, citation block",
+      "severity": "minor",
+      "source_quote": "Although discouraged, these words came out",
+      "suggested_fix": "Même si j’étais découragé, ces paroles me sont venues",
+      "translation_quote": "Bien que découragé, ces paroles me sont venues"
+    }
+  ],
+  "outcome": "quality_pass",
+  "reason": null,
+  "stage": "review1"
+}

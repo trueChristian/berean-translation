@@ -1,0 +1,38 @@
+{
+  "provenance": {
+    "model": "gpt-6-luna",
+    "request_id": "db68aa2c-d887-4540-be71-ba8834a7eea0",
+    "response_id": "chatcmpl-EtS9JMmQI5k168IYuG8cB3ANW675O",
+    "usage": {
+      "completion_tokens": 1293,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 1162,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 17338,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 16235,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 18631
+    }
+  },
+  "received_at": "2026-12-10T07:23:29+00:00",
+  "result": {
+    "findings": [
+      {
+        "location": "ציטוט ישעיהו נ״ב 7",
+        "severity": "minor",
+        "source_quote": "Thy God reigneth!",
+        "suggested_fix": "החליפו את ״מלך אלוהייך!״ ב״אלוהייך מולך!״ כדי לשמר במפורש את משמעות הפועל ״מולך״.",
+        "translation_quote": "אומר לציון: מלך אלוהייך!"
+      }
+    ],
+    "findings_complete": true,
+    "passed": true,
+    "score": 99
+  }
+}

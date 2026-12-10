@@ -5,7 +5,6 @@
   "autonomous_recovery": false,
   "base_html_sha256": null,
   "base_metadata_sha256": null,
-  "batch": "6ce64624b7c3496597aa03a0894aa4df",
   "campaign": "auto-725977ced2a7c5eebc4bb0c3fc8f43fbb49aa118d9149281493c80181b690ca7",
   "created_at": "2026-12-04T11:24:17+00:00",
   "events": [
@@ -28,10 +27,59 @@
         },
         "total_tokens": 4580
       }
+    },
+    {
+      "model": "gpt-6-luna",
+      "stage": "review1",
+      "usage": {
+        "completion_tokens": 1027,
+        "completion_tokens_details": {
+          "accepted_prediction_tokens": 0,
+          "audio_tokens": 0,
+          "reasoning_tokens": 559,
+          "rejected_prediction_tokens": 0
+        },
+        "prompt_tokens": 4934,
+        "prompt_tokens_details": {
+          "audio_tokens": 0,
+          "cache_write_tokens": 3831,
+          "cached_tokens": 1100
+        },
+        "total_tokens": 5961
+      }
     }
   ],
   "failure_kind": "structured_response",
-  "findings": [],
+  "findings": [
+    {
+      "location": "Paragraph beginning “Rejoice, and be exceeding glad”",
+      "severity": "minor",
+      "source_quote": "“those cares about the things in your home that do not match God’s heartbeat for you”",
+      "suggested_fix": "“अपने घर की उन बातों की चिंता लेकर प्रार्थना करो जो तुम्हारे लिए परमेश्वर की इच्छा से मेल नहीं खातीं।”",
+      "translation_quote": "“उन बातों के लिए प्रार्थना करो—अपने घर की उन बातों की चिंता करो जो तुम्हारे लिए परमेश्वर की इच्छा से मेल नहीं खातीं।”"
+    },
+    {
+      "location": "Paragraph beginning “Let these times of waiting”",
+      "severity": "minor",
+      "source_quote": "“let Him purify you and grow your roots strong and sure in His word”",
+      "suggested_fix": "“उसे तुम्हें शुद्ध करने और उसके वचन में तुम्हारी जड़ों को दृढ़ और स्थिर करने दो।”",
+      "translation_quote": "“उसे तुम्हें शुद्ध करने देती हो, और उसकी वाणी में अपनी जड़ों को दृढ़ और स्थिर होने देती हो।”"
+    },
+    {
+      "location": "Poem, first line after the opening line",
+      "severity": "major",
+      "source_quote": "“for the revival of homes”",
+      "suggested_fix": "“घरों में आत्मिक जागृति के लिए”",
+      "translation_quote": "“घरों के पुनरुत्थान के लिए”"
+    },
+    {
+      "location": "Poem, final line",
+      "severity": "minor",
+      "source_quote": "“by the power of the Holy Spirit He has sent to guide us into all truth”",
+      "suggested_fix": "“और पवित्र आत्मा की सामर्थ्य से अनुग्रह और हमारे प्रभु यीशु मसीह के ज्ञान में बढ़ने के लिए—उस पवित्र आत्मा की, जिसे उसने हमें सारी सच्चाई में मार्गदर्शन देने के लिए भेजा है।”",
+      "translation_quote": "“और पवित्र आत्मा की सामर्थ्य से अनुग्रह और हमारे प्रभु यीशु मसीह के ज्ञान में बढ़ने के लिए, जिसे उसने हमें सारी सच्चाई में मार्गदर्शन करने को भेजा है।”"
+    }
+  ],
   "id": "049596244f4979ea15187475758cbff6",
   "issue_id": "e4a7fc78-9aac-5bb1-9566-12c2a6c03eff",
   "language": "hin",
@@ -120,11 +168,13 @@
     }
   },
   "protected": false,
+  "quality_score": 92,
   "rejection_reason": "Audit the full candidate against the authoritative English and substantiate each finding",
   "review_attempts": 1,
   "review_model": "gpt-6-luna",
+  "review_model_actual": "gpt-6-luna",
   "source_snapshot": "state/sources/2d25656db2c80fe3642a6c2b2444b99a88bb5591ac221d1c2ad512d4601af7f6.json",
-  "stage": "review1",
+  "stage": "correct",
   "stage_budget": {
     "initial_stage": "translate",
     "max_candidate_bytes": 120000,
@@ -138,7 +188,7 @@
     "total_reserved_usd": 0.087555,
     "version": 1
   },
-  "status": "in_batch",
+  "status": "queued",
   "translation_attempts": 1,
   "translation_key": "09e683aa6249e32e4548aac6a073f838c40d420a9021912d47e76fe52a1fb168",
   "translation_model_actual": "gpt-6-luna"

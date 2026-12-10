@@ -1,0 +1,38 @@
+{
+  "provenance": {
+    "model": "gpt-6-luna",
+    "request_id": "5a982272-c9d9-452e-9e74-632db85f51dc",
+    "response_id": "chatcmpl-EtS9PNsl9GAWMSZNTFIkl1c2VkZB5",
+    "usage": {
+      "completion_tokens": 742,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 605,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 3866,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 2763,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 4608
+    }
+  },
+  "received_at": "2026-12-10T07:23:29+00:00",
+  "result": {
+    "findings": [
+      {
+        "location": "Paragraph 2",
+        "severity": "major",
+        "source_quote": "“crossed the medium strip and hit their 15-passenger van head-on”",
+        "suggested_fix": "Replace «на полной скорости врезался» with «лоб в лоб врезался», preserving the head-on collision and removing the unsupported speed detail.",
+        "translation_quote": "«он пересек разделительную полосу и на полной скорости врезался в их пятнадцатиместный фургон»"
+      }
+    ],
+    "findings_complete": true,
+    "passed": false,
+    "score": 93
+  }
+}

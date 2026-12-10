@@ -1,0 +1,38 @@
+{
+  "provenance": {
+    "model": "gpt-6-luna",
+    "request_id": "9cfd06ee-8566-4e02-998b-f367525d70ad",
+    "response_id": "chatcmpl-EtS9wHSIzPGGAQZoeCUpuLJSkpIMb",
+    "usage": {
+      "completion_tokens": 553,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 438,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 5158,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 4055,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 5711
+    }
+  },
+  "received_at": "2026-12-10T07:24:09+00:00",
+  "result": {
+    "findings": [
+      {
+        "location": "第7段",
+        "severity": "minor",
+        "source_quote": "the lunatic and leper",
+        "suggested_fix": "将“癫痫病人”改为“疯癫者”或“精神失常者”，避免把原文较宽泛的称谓限定为癫痫患者。",
+        "translation_quote": "癫痫病人、麻风病人"
+      }
+    ],
+    "findings_complete": true,
+    "passed": true,
+    "score": 98
+  }
+}

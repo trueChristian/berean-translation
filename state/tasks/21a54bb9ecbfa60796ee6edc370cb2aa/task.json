@@ -5,7 +5,6 @@
   "autonomous_recovery": false,
   "base_html_sha256": null,
   "base_metadata_sha256": null,
-  "batch": "6ce64624b7c3496597aa03a0894aa4df",
   "campaign": "auto-725977ced2a7c5eebc4bb0c3fc8f43fbb49aa118d9149281493c80181b690ca7",
   "created_at": "2026-12-04T11:24:16+00:00",
   "events": [
@@ -28,10 +27,52 @@
         },
         "total_tokens": 8303
       }
+    },
+    {
+      "model": "gpt-6-luna",
+      "stage": "review1",
+      "usage": {
+        "completion_tokens": 1127,
+        "completion_tokens_details": {
+          "accepted_prediction_tokens": 0,
+          "audio_tokens": 0,
+          "reasoning_tokens": 700,
+          "rejected_prediction_tokens": 0
+        },
+        "prompt_tokens": 8657,
+        "prompt_tokens_details": {
+          "audio_tokens": 0,
+          "cache_write_tokens": 7554,
+          "cached_tokens": 1100
+        },
+        "total_tokens": 9784
+      }
     }
   ],
   "failure_kind": "structured_response",
-  "findings": [],
+  "findings": [
+    {
+      "location": "Throughout the article, including the title, section headings, and body paragraphs using “whole foods”",
+      "severity": "major",
+      "source_quote": "“Whole Foods”; “Whole foods include meat, vegetables, fruits, and grains.”",
+      "suggested_fix": "Use a consistent Bengali equivalent that conveys whole or minimally processed foods, such as “পূর্ণাঙ্গ খাবার” or “অপ্রক্রিয়াজাত পূর্ণাঙ্গ খাবার,” rather than “সম্পূর্ণ প্রাকৃতিক খাবার.” For example, change the title to “পূর্ণাঙ্গ খাবার খাওয়ার স্বাস্থ্যগত উপকারিতা” and make the same correction at each occurrence while preserving the existing HTML structure.",
+      "translation_quote": "“সম্পূর্ণ প্রাকৃতিক খাবার”; “সম্পূর্ণ প্রাকৃতিক খাবারের মধ্যে রয়েছে মাংস, শাকসবজি, ফল ও শস্য।”"
+    },
+    {
+      "location": "Paragraph beginning “In many ways, we are healthier despite our diet.”",
+      "severity": "minor",
+      "source_quote": "“In many ways, we are healthier despite our diet.”",
+      "suggested_fix": "Remove the added comparison with the past; for example: “অনেক দিক থেকেই, আমাদের খাদ্যাভ্যাস সত্ত্বেও আমরা স্বাস্থ্যবান।”",
+      "translation_quote": "“অনেক দিক থেকেই, আমাদের খাদ্যাভ্যাস সত্ত্বেও আমরা আগের চেয়ে স্বাস্থ্যবান।”"
+    },
+    {
+      "location": "Paragraph beginning “Simply reducing your sugar intake will produce some improvement fairly quickly”",
+      "severity": "minor",
+      "source_quote": "“our sugar levels won’t be climbing and then dropping.”",
+      "suggested_fix": "Convey the pattern of rising and then falling sugar levels rather than saying the levels will no longer rise or fall at all; for example: “আমাদের রক্তে চিনির মাত্রা আর বাড়তে বাড়তে পরে কমে যাবে না।”",
+      "translation_quote": "“আমাদের রক্তে চিনির মাত্রা আর বাড়বে না, পরে কমেও যাবে না।”"
+    }
+  ],
   "id": "21a54bb9ecbfa60796ee6edc370cb2aa",
   "issue_id": "e0ce36a8-9040-4c54-94ea-6db6d0dcd0b7",
   "language": "ben",
@@ -120,11 +161,13 @@
     }
   },
   "protected": false,
+  "quality_score": 91,
   "rejection_reason": "Audit the full candidate against the authoritative English and substantiate each finding",
   "review_attempts": 1,
   "review_model": "gpt-6-luna",
+  "review_model_actual": "gpt-6-luna",
   "source_snapshot": "state/sources/278ea93de2c5368ae5c33b31e1b4a07912001eaa14dde0e9af521c1bb700e94f.json",
-  "stage": "review1",
+  "stage": "correct",
   "stage_budget": {
     "initial_stage": "translate",
     "max_candidate_bytes": 120000,
@@ -138,7 +181,7 @@
     "total_reserved_usd": 0.089605,
     "version": 1
   },
-  "status": "in_batch",
+  "status": "queued",
   "translation_attempts": 1,
   "translation_key": "80b5b4132cb14d85d9e709b46e41ed8362917630adc99a77acf11e3dd1dc8838",
   "translation_model_actual": "gpt-6-luna"

@@ -1,0 +1,32 @@
+{
+  "received_at": "2026-12-10T07:24:06+00:00",
+  "response": {
+    "content": "{\"findings\":[{\"location\":\"Paragraf pertama\",\"severity\":\"minor\",\"source_quote\":\"The evil of yesterday is gone\",\"suggested_fix\":\"Kesusahan kemarin telah berlalu\",\"translation_quote\":\"Kejahatan kemarin telah berlalu\"}],\"findings_complete\":true,\"passed\":true,\"score\":98}",
+    "content_bytes": 266,
+    "content_evidence_truncated": false,
+    "content_sha256": "70aacf7d8f7bf69ca2cd3f66eec92e1fc200db45d61ec5f7bad5c80a1be74acc",
+    "finish_reason": "stop",
+    "model": "gpt-6-luna",
+    "outcome": "structured_response",
+    "provider_failure": null,
+    "usage": {
+      "completion_tokens": 384,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 304,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 2030,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 927,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 2414
+    }
+  },
+  "review_attempts": 1,
+  "stage": "review1",
+  "translation_attempts": 1
+}

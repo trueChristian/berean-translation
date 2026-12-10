@@ -1,0 +1,45 @@
+{
+  "provenance": {
+    "model": "gpt-6-luna",
+    "request_id": "6e966f11-4aca-4082-8768-4e0acdfad3e8",
+    "response_id": "chatcmpl-EtS9I6BmryRUwdjAQbLIC6M1jVIGu",
+    "usage": {
+      "completion_tokens": 951,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 802,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 3908,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 2805,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 4859
+    }
+  },
+  "received_at": "2026-12-10T07:23:20+00:00",
+  "result": {
+    "findings": [
+      {
+        "location": "Letter, paragraph beginning “Oh, please, please”",
+        "severity": "minor",
+        "source_quote": "Assure your hearts because of Him.",
+        "suggested_fix": "Stel julle harte ter wille van Hom gerus.",
+        "translation_quote": "Gee julle harte gerusstelling ter wille van Hom."
+      },
+      {
+        "location": "Introduction, paragraph beginning “John was a minister”",
+        "severity": "minor",
+        "source_quote": "the people of his birth",
+        "suggested_fix": "die mense onder wie hy gebore is",
+        "translation_quote": "die mense van sy geboorteherkoms"
+      }
+    ],
+    "findings_complete": true,
+    "passed": true,
+    "score": 97
+  }
+}

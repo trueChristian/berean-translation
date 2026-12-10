@@ -5,7 +5,6 @@
   "autonomous_recovery": false,
   "base_html_sha256": null,
   "base_metadata_sha256": null,
-  "batch": "6ce64624b7c3496597aa03a0894aa4df",
   "campaign": "auto-725977ced2a7c5eebc4bb0c3fc8f43fbb49aa118d9149281493c80181b690ca7",
   "created_at": "2026-12-04T11:24:16+00:00",
   "events": [
@@ -28,10 +27,52 @@
         },
         "total_tokens": 3176
       }
+    },
+    {
+      "model": "gpt-6-luna",
+      "stage": "review1",
+      "usage": {
+        "completion_tokens": 905,
+        "completion_tokens_details": {
+          "accepted_prediction_tokens": 0,
+          "audio_tokens": 0,
+          "reasoning_tokens": 614,
+          "rejected_prediction_tokens": 0
+        },
+        "prompt_tokens": 3530,
+        "prompt_tokens_details": {
+          "audio_tokens": 0,
+          "cache_write_tokens": 2427,
+          "cached_tokens": 1100
+        },
+        "total_tokens": 4435
+      }
     }
   ],
   "failure_kind": "structured_response",
-  "findings": [],
+  "findings": [
+    {
+      "location": "HTML, opening paragraph (Psalm 85:4–6)",
+      "severity": "major",
+      "source_quote": "“Turn us, O God of our salvation”",
+      "suggested_fix": "Replace „Wende dich uns zu“ with „Führe uns zurück“ or another rendering that makes „uns“ the object being restored.",
+      "translation_quote": "„Wende dich uns zu, Gott unseres Heils“"
+    },
+    {
+      "location": "HTML, fourth paragraph",
+      "severity": "major",
+      "source_quote": "“The nominal churches’ acceptance of things like divorce, promotion of wealth, and immodesty”",
+      "suggested_fix": "Replace „Unzüchtigkeit“ with a rendering of „immodesty“, such as „Unanständigkeit“ or „Unzüchtigkeit in der Kleidung“, as appropriate to the intended sense.",
+      "translation_quote": "„Die Akzeptanz von Dingen wie Scheidung, der Förderung von Reichtum und Unzüchtigkeit durch die nominellen Kirchen“"
+    },
+    {
+      "location": "title and section",
+      "severity": "minor",
+      "source_quote": "“From the EDITOR”",
+      "suggested_fix": "Use the idiomatic German heading „Vom HERAUSGEBER“ in both fields.",
+      "translation_quote": "„Aus dem HERAUSGEBER“"
+    }
+  ],
   "id": "4282d5ac23b22b60feb3bee3cb3ef618",
   "issue_id": "e0ce36a8-9040-4c54-94ea-6db6d0dcd0b7",
   "language": "deu",
@@ -120,11 +161,13 @@
     }
   },
   "protected": false,
+  "quality_score": 91,
   "rejection_reason": "Audit the full candidate against the authoritative English and substantiate each finding",
   "review_attempts": 1,
   "review_model": "gpt-6-luna",
+  "review_model_actual": "gpt-6-luna",
   "source_snapshot": "state/sources/905e36277d1d953fe841b0f8c03e4d8d04f4e5e881fdf4529782029eb6520eb5.json",
-  "stage": "review1",
+  "stage": "correct",
   "stage_budget": {
     "initial_stage": "translate",
     "max_candidate_bytes": 120000,
@@ -138,7 +181,7 @@
     "total_reserved_usd": 0.086975,
     "version": 1
   },
-  "status": "in_batch",
+  "status": "queued",
   "translation_attempts": 1,
   "translation_key": "93f7b366f9de8eac4218b99806d42fb056a5ae226bf42e7403bc8feea1034b5f",
   "translation_model_actual": "gpt-6-luna"

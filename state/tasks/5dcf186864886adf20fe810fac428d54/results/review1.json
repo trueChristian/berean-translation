@@ -1,0 +1,38 @@
+{
+  "provenance": {
+    "model": "gpt-6-luna",
+    "request_id": "a25bc68c-f286-4913-b226-963f0ec671ae",
+    "response_id": "chatcmpl-EtSAJgeKG0mla1Ml8PgYgUa7UtIkp",
+    "usage": {
+      "completion_tokens": 1117,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 1024,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 9277,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 8174,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 10394
+    }
+  },
+  "received_at": "2026-12-10T07:23:48+00:00",
+  "result": {
+    "findings": [
+      {
+        "location": "Author introduction, paragraph 3",
+        "severity": "minor",
+        "source_quote": "to minister to the needs of those who are hurting",
+        "suggested_fix": "לשרת את צורכיהם של הסובלים",
+        "translation_quote": "ולשרת את מי שנפגעו"
+      }
+    ],
+    "findings_complete": true,
+    "passed": true,
+    "score": 99
+  }
+}

@@ -1,0 +1,45 @@
+{
+  "provenance": {
+    "model": "gpt-6-luna",
+    "request_id": "68127285-fe9c-4a41-9523-44f0d0aab8cc",
+    "response_id": "chatcmpl-EtS9crCQTNCBLcAXuAYK1gjVculki",
+    "usage": {
+      "completion_tokens": 1094,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 800,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 8606,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 7503,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 9700
+    }
+  },
+  "received_at": "2026-12-10T07:23:24+00:00",
+  "result": {
+    "findings": [
+      {
+        "location": "פסקת יום ראשון, תפילת הבוקר",
+        "severity": "major",
+        "source_quote": "In the morning service brother Mose Stoltzfus gave the main message",
+        "suggested_fix": "בתוך פסקת יום ראשון, החליפו את ״בתפילת הבוקר״ ב״באספת הבוקר״: ״באספת הבוקר נשא האח מוזס סטולצפוס את המסר המרכזי״.",
+        "translation_quote": "בתפילת הבוקר נשא האח מוזס סטולצפוס את המסר המרכזי"
+      },
+      {
+        "location": "הפסקה האחרונה על יום ראשון בערב",
+        "severity": "major",
+        "source_quote": "families and friends from far and near gathered for the Chorus sharing and evening service with Jerry Mawhorr",
+        "suggested_fix": "החליפו את ״לתפילת הערב״ ב״לאספת הערב״: ״התכנסו משפחות וחברים מקרוב ומרחוק לשירת המקהלה ולאספת הערב עם ג׳רי מווהור״.",
+        "translation_quote": "התכנסו משפחות וחברים מקרוב ומרחוק לשירת המקהלה ולתפילת הערב עם ג׳רי מווהור"
+      }
+    ],
+    "findings_complete": true,
+    "passed": false,
+    "score": 93
+  }
+}

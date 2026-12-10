@@ -1,0 +1,14 @@
+{
+  "findings": [
+    {
+      "location": "HTML, third lyrics paragraph, first line",
+      "severity": "major",
+      "source_quote": "Dead to the world would I be, O Father!",
+      "suggested_fix": "Aku ingin mati terhadap dunia, ya Bapa!",
+      "translation_quote": "Bagi dunia aku ingin mati, ya Bapa!"
+    }
+  ],
+  "outcome": "quality_rejection",
+  "reason": null,
+  "stage": "review1"
+}

@@ -1,0 +1,14 @@
+{
+  "findings": [
+    {
+      "location": "Poem stanza 8",
+      "severity": "major",
+      "source_quote": "No robes too starched, no minds too great, / To stoop and lift a fallen mate,",
+      "suggested_fix": "এমন কড়া মাড় দেওয়া পোশাক নয়, এমন উচ্চমনা কেউও নয় যে নুয়ে পড়ে বিপন্ন সঙ্গীকে তুলতে পারে না,",
+      "translation_quote": "অতিমাড় দেওয়া পোশাক নয়, এমন মহামতি মনও নয়, / যে নুয়ে পড়ে বিপন্ন সঙ্গীকে তুলে নেবে, অথবা ঘোলা ঢেউয়ে ঝাঁপিয়ে পড়বে"
+    }
+  ],
+  "outcome": "quality_rejection",
+  "reason": null,
+  "stage": "review1"
+}

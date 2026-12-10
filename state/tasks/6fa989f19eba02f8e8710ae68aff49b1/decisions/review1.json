@@ -1,0 +1,21 @@
+{
+  "findings": [
+    {
+      "location": "Joanne Smith’s testimony, paragraph beginning “Not too long after that”",
+      "severity": "major",
+      "source_quote": "“Anabaptist.”",
+      "suggested_fix": "Replace the quiz result with the standard Urdu transliteration: ’’اینابپٹسٹ۔‘‘",
+      "translation_quote": "’’اینا بپٹسٹ۔‘‘"
+    },
+    {
+      "location": "Kathleen Naylor’s testimony, paragraphs beginning “I spoke to Mark” and “I nearly crumpled to the floor”",
+      "severity": "minor",
+      "source_quote": "“our daughter Kelsi’s room” / “you and Kelsi take the big room”",
+      "suggested_fix": "Correct the mixed-script name to ’’کیلسi‘‘ → ’’کیلسi‘‘? Use a consistent Urdu transliteration, for example ’’کیلسِی‘‘, in both places.",
+      "translation_quote": "’’اپنی بیٹی کیلسi کے کمرے‘‘ / ’’تم اور کیلسi بڑا کمرہ لے لو‘‘"
+    }
+  ],
+  "outcome": "quality_rejection",
+  "reason": null,
+  "stage": "review1"
+}

@@ -1,0 +1,38 @@
+{
+  "provenance": {
+    "model": "gpt-6-luna",
+    "request_id": "63ade613-2058-4b25-951d-892868186d05",
+    "response_id": "chatcmpl-EtS9zJBH9BuEOhd7032X3vLpqweTA",
+    "usage": {
+      "completion_tokens": 651,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 512,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 8826,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 7723,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 9477
+    }
+  },
+  "received_at": "2026-12-10T07:24:06+00:00",
+  "result": {
+    "findings": [
+      {
+        "location": "HTML, parágrafo sob “Por que as crianças adotadas muitas vezes sentem que não pertencem”",
+        "severity": "minor",
+        "source_quote": "the child may push away the very affection they crave",
+        "suggested_fix": "E a criança pode afastar justamente o carinho por que tanto anseia, reforçando um ciclo de alienação e frustração.",
+        "translation_quote": "E a criança pode afastar justamente o carinho de que tanto anseia, reforçando um ciclo de alienação e frustração."
+      }
+    ],
+    "findings_complete": true,
+    "passed": true,
+    "score": 99
+  }
+}

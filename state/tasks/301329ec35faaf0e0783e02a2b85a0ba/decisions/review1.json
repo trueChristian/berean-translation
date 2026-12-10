@@ -1,0 +1,14 @@
+{
+  "findings": [
+    {
+      "location": "Poem, stanzas 1 and 3",
+      "severity": "major",
+      "source_quote": "“So many ‘whys’ and ‘wherefores’” / “Oh change the ‘whys’ and ‘wherefores’”",
+      "suggested_fix": "Replace « pourquoi » et « comment » in both places with « pourquoi » et « raisons » to preserve the source’s reference to questions and reasons.",
+      "translation_quote": "“Tant de « pourquoi » et de « comment »” / “Oh, transforme ces « pourquoi » et ces « comment »”"
+    }
+  ],
+  "outcome": "quality_rejection",
+  "reason": null,
+  "stage": "review1"
+}

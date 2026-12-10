@@ -1,0 +1,28 @@
+{
+  "findings": [
+    {
+      "location": "HTML, opening paragraph (Psalm 85:4–6)",
+      "severity": "major",
+      "source_quote": "“Turn us, O God of our salvation”",
+      "suggested_fix": "Replace „Wende dich uns zu“ with „Führe uns zurück“ or another rendering that makes „uns“ the object being restored.",
+      "translation_quote": "„Wende dich uns zu, Gott unseres Heils“"
+    },
+    {
+      "location": "HTML, fourth paragraph",
+      "severity": "major",
+      "source_quote": "“The nominal churches’ acceptance of things like divorce, promotion of wealth, and immodesty”",
+      "suggested_fix": "Replace „Unzüchtigkeit“ with a rendering of „immodesty“, such as „Unanständigkeit“ or „Unzüchtigkeit in der Kleidung“, as appropriate to the intended sense.",
+      "translation_quote": "„Die Akzeptanz von Dingen wie Scheidung, der Förderung von Reichtum und Unzüchtigkeit durch die nominellen Kirchen“"
+    },
+    {
+      "location": "title and section",
+      "severity": "minor",
+      "source_quote": "“From the EDITOR”",
+      "suggested_fix": "Use the idiomatic German heading „Vom HERAUSGEBER“ in both fields.",
+      "translation_quote": "„Aus dem HERAUSGEBER“"
+    }
+  ],
+  "outcome": "quality_rejection",
+  "reason": null,
+  "stage": "review1"
+}

@@ -1,0 +1,32 @@
+{
+  "received_at": "2026-12-10T07:23:31+00:00",
+  "response": {
+    "content": "{\"findings\":[{\"location\":\"Párrafo que introduce la lista de preguntas\",\"severity\":\"minor\",\"source_quote\":\"I encourage each of you to prayerfully evaluate your own emotional responses\",\"suggested_fix\":\"«Las animo a cada una a evaluar en oración sus propias respuestas emocionales»\",\"translation_quote\":\"Los animo a cada una a evaluar en oración sus propias respuestas emocionales\"}],\"findings_complete\":true,\"passed\":true,\"score\":98}",
+    "content_bytes": 437,
+    "content_evidence_truncated": false,
+    "content_sha256": "2267cdfd7f5267b4b298726478d450dc4c06a343ecc6d374af621842f40bfbe5",
+    "finish_reason": "stop",
+    "model": "gpt-6-luna",
+    "outcome": "structured_response",
+    "provider_failure": null,
+    "usage": {
+      "completion_tokens": 602,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 495,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 6546,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 5443,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 7148
+    }
+  },
+  "review_attempts": 1,
+  "stage": "review1",
+  "translation_attempts": 1
+}

@@ -1,0 +1,45 @@
+{
+  "provenance": {
+    "model": "gpt-6-luna",
+    "request_id": "23cebc9b-4cc9-4549-9ba3-1776246dab6f",
+    "response_id": "chatcmpl-EtS9hXX73gFEgx51BUS6li5HvaRNF",
+    "usage": {
+      "completion_tokens": 310,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 0,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 7208,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 6105,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 7518
+    }
+  },
+  "received_at": "2026-12-10T07:23:49+00:00",
+  "result": {
+    "findings": [
+      {
+        "location": "Section 7, paragraph 3",
+        "severity": "major",
+        "source_quote": "“To make another baby, to learn lessons of patience, to heal, and to focus on family. This, then, is the assignment God has for you.”",
+        "suggested_fix": "Herstel die frase as ’n beskrywing van die opdrag vir die huidige fase, sonder om dit as ’n opdrag om nog ’n baba te hê te stel: “Dit is dan die opdrag wat God vir jou het: om geduldig te wees, te genees en op die gesin te fokus.”",
+        "translation_quote": "“Dít is dan die taak wat God vir jou het: om nog ’n baba te hê, geduld te leer, te genees en op die gesin te fokus.”"
+      },
+      {
+        "location": "Section 7, paragraph 3",
+        "severity": "major",
+        "source_quote": "“The important thing is to tune in to what God wants to do in us, through us, by his spirit”",
+        "suggested_fix": "Herstel die verhouding waarin God se Gees die middel is waardeur Hy werk, byvoorbeeld: “Die belangrike ding is om te luister na wat God deur sy Gees in ons en deur ons wil doen ...”",
+        "translation_quote": "“Die belangrike ding is om in te luister na wat God deur sy Gees in ons en deur ons wil doen”"
+      }
+    ],
+    "findings_complete": true,
+    "passed": false,
+    "score": 91
+  }
+}

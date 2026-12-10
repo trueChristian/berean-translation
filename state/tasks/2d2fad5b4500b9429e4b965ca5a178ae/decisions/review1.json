@@ -1,0 +1,14 @@
+{
+  "findings": [
+    {
+      "location": "Paragraph 2",
+      "severity": "major",
+      "source_quote": "“crossed the medium strip and hit their 15-passenger van head-on”",
+      "suggested_fix": "Replace «на полной скорости врезался» with «лоб в лоб врезался», preserving the head-on collision and removing the unsupported speed detail.",
+      "translation_quote": "«он пересек разделительную полосу и на полной скорости врезался в их пятнадцатиместный фургон»"
+    }
+  ],
+  "outcome": "quality_rejection",
+  "reason": null,
+  "stage": "review1"
+}

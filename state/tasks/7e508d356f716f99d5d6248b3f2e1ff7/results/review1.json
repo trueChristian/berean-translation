@@ -1,0 +1,38 @@
+{
+  "provenance": {
+    "model": "gpt-6-luna",
+    "request_id": "6b345307-f74c-4e9e-9e6e-8408790d543a",
+    "response_id": "chatcmpl-EtS9hvTsWK3ZMmXZkcq3BiS7hi1zN",
+    "usage": {
+      "completion_tokens": 572,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 476,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 2893,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 1790,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 3465
+    }
+  },
+  "received_at": "2026-12-10T07:23:59+00:00",
+  "result": {
+    "findings": [
+      {
+        "location": "HTML, third reader letter, first paragraph",
+        "severity": "minor",
+        "source_quote": "I have found it to be spiritually challenging and edifying.",
+        "suggested_fix": "Ich finde sie geistlich herausfordernd und erbaulich.",
+        "translation_quote": "Ich finde sie geistlich herausfordernd und erbauen."
+      }
+    ],
+    "findings_complete": true,
+    "passed": true,
+    "score": 98
+  }
+}

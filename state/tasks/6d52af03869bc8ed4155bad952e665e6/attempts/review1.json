@@ -1,0 +1,32 @@
+{
+  "received_at": "2026-12-10T07:23:53+00:00",
+  "response": {
+    "content": "{\"findings\":[{\"location\":\"Paragraphs 2, 10, 11, and 12\",\"severity\":\"major\",\"source_quote\":\"“a group of radical Christians”; “a community was birthed that became an oasis of radical Christian living”; “these radical groups”; “other radical movements”\",\"suggested_fix\":\"In these instances, replace “মৌলবাদী” with wording that conveys radical/committed Christian practice without implying fundamentalism, such as “প্রচলিত ধারার বাইরে” or “আমূল” as contextually appropriate. For example: “আমূল খ্রিস্টীয় জীবনযাপনের মরূদ্যান” and “এই ধরনের আমূলপন্থী গোষ্ঠী।”\",\"translation_quote\":\"“মৌলবাদী খ্রিস্টান”; “মৌলবাদী খ্রিস্টীয় জীবনযাপনের মরূদ্যান”; “মৌলবাদী গোষ্ঠী”; “মৌলবাদী আন্দোলন”\"},{\"location\":\"Quote beginning “In their ‘brotherly agreement’”\",\"severity\":\"major\",\"source_quote\":\"“be involved with astrology, witchcraft, or alchemy”\",\"suggested_fix\":\"Replace “রসায়নচর্চায়” with “আলকেমি চর্চায়” so the specific historical practice of alchemy is not changed into chemistry.\",\"translation_quote\":\"“জ্যোতিষ, জাদুবিদ্যা বা রসায়নচর্চায় যুক্ত হবে না”\"}],\"findings_complete\":true,\"passed\":false,\"score\":91}",
+    "content_bytes": 1633,
+    "content_evidence_truncated": false,
+    "content_sha256": "44b4e3ac0b709c58249e7274a7a0d64b94be76d8fb74849d0da48905001def5c",
+    "finish_reason": "stop",
+    "model": "gpt-6-luna",
+    "outcome": "structured_response",
+    "provider_failure": null,
+    "usage": {
+      "completion_tokens": 1128,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 785,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 10030,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 8927,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 11158
+    }
+  },
+  "review_attempts": 1,
+  "stage": "review1",
+  "translation_attempts": 1
+}

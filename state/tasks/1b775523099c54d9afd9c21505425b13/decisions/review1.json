@@ -1,0 +1,14 @@
+{
+  "findings": [
+    {
+      "location": "Parágrafo iniciado por “Ele não se limita a dizer ‘compra a verdade’”",
+      "severity": "major",
+      "source_quote": "“Buy the truth and sell it not. Buy the truth and don’t surrender it.”",
+      "suggested_fix": "“Comprem a verdade e não a vendam. Comprem a verdade e não abram mão dela.”",
+      "translation_quote": "“Comprem a verdade e não a vendam. Comprem a verdade e não se rendam a ela.”"
+    }
+  ],
+  "outcome": "quality_rejection",
+  "reason": null,
+  "stage": "review1"
+}

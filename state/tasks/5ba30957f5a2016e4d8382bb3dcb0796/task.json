@@ -5,7 +5,6 @@
   "autonomous_recovery": false,
   "base_html_sha256": null,
   "base_metadata_sha256": null,
-  "batch": "6ce64624b7c3496597aa03a0894aa4df",
   "campaign": "auto-725977ced2a7c5eebc4bb0c3fc8f43fbb49aa118d9149281493c80181b690ca7",
   "created_at": "2026-12-04T11:24:16+00:00",
   "events": [
@@ -28,10 +27,38 @@
         },
         "total_tokens": 7314
       }
+    },
+    {
+      "model": "gpt-6-luna",
+      "stage": "review1",
+      "usage": {
+        "completion_tokens": 651,
+        "completion_tokens_details": {
+          "accepted_prediction_tokens": 0,
+          "audio_tokens": 0,
+          "reasoning_tokens": 464,
+          "rejected_prediction_tokens": 0
+        },
+        "prompt_tokens": 7638,
+        "prompt_tokens_details": {
+          "audio_tokens": 0,
+          "cache_write_tokens": 6535,
+          "cached_tokens": 1100
+        },
+        "total_tokens": 8289
+      }
     }
   ],
   "failure_kind": "structured_response",
-  "findings": [],
+  "findings": [
+    {
+      "location": "Section 6, Titus 2:3–5 quotation",
+      "severity": "major",
+      "source_quote": "“they are to teach what is good and so train the young women to love their husbands and children, to be self-controlled, pure, working at home, kind, and submissive to their own husbands”",
+      "suggested_fix": "Replace “متقی، پاک دامن” with “خود ضبط، پاک دامن” to translate “self-controlled, pure” without adding “godly.”",
+      "translation_quote": "“جوان عورتوں کو تربیت دیں کہ اپنے شوہروں اور بچوں سے محبت رکھیں، اور متقی، پاک دامن، گھر کا کام کرنے والی، نیک اور اپنے اپنے شوہروں کے تابع ہوں”"
+    }
+  ],
   "id": "5ba30957f5a2016e4d8382bb3dcb0796",
   "issue_id": "e0ce36a8-9040-4c54-94ea-6db6d0dcd0b7",
   "language": "urd",
@@ -120,11 +147,13 @@
     }
   },
   "protected": false,
+  "quality_score": 93,
   "rejection_reason": "Audit the full candidate against the authoritative English and substantiate each finding",
   "review_attempts": 1,
   "review_model": "gpt-6-luna",
+  "review_model_actual": "gpt-6-luna",
   "source_snapshot": "state/sources/81ef63a9282296fe7862209feaf203b158c8fc713ae790735ba2116a8bea9328.json",
-  "stage": "review1",
+  "stage": "correct",
   "stage_budget": {
     "initial_stage": "translate",
     "max_candidate_bytes": 120000,
@@ -138,7 +167,7 @@
     "total_reserved_usd": 0.089149,
     "version": 1
   },
-  "status": "in_batch",
+  "status": "queued",
   "translation_attempts": 1,
   "translation_key": "5550f4440ebba2fe7bc02b61fab5044241ad93ee24ddd7fc2d122af07321edff",
   "translation_model_actual": "gpt-6-luna"

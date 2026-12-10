@@ -1,0 +1,32 @@
+{
+  "received_at": "2026-12-10T07:23:19+00:00",
+  "response": {
+    "content": "{\"findings\":[{\"location\":\"HTML, section “5. Acquista l’istruzione,” first sentence\",\"severity\":\"minor\",\"source_quote\":\"“The first definition of instruction is ‘chastisement.’”\",\"suggested_fix\":\"Replace «correzione» with «castigo» or «punizione» to preserve the sense of chastisement.\",\"translation_quote\":\"«La prima definizione di istruzione è “correzione”.»\"},{\"location\":\"HTML, paragraph beginning “Abbiamo tutti sentito il detto”\",\"severity\":\"minor\",\"source_quote\":\"“The hand that rocks the cradle rules the world.”\",\"suggested_fix\":\"For a more idiomatic Italian rendering, use «La mano che dondola la culla governa il mondo».\",\"translation_quote\":\"«La mano che culla la culla governa il mondo».\"}],\"findings_complete\":true,\"passed\":true,\"score\":98}",
+    "content_bytes": 791,
+    "content_evidence_truncated": false,
+    "content_sha256": "3f73dc6a91ead37120559982ea4a344cc32036cedf8abdf6225b7264d73556d4",
+    "finish_reason": "stop",
+    "model": "gpt-6-luna",
+    "outcome": "structured_response",
+    "provider_failure": null,
+    "usage": {
+      "completion_tokens": 821,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 613,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 10744,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 9641,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 11565
+    }
+  },
+  "review_attempts": 1,
+  "stage": "review1",
+  "translation_attempts": 1
+}

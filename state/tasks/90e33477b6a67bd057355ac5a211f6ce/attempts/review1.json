@@ -1,0 +1,32 @@
+{
+  "received_at": "2026-12-10T07:24:08+00:00",
+  "response": {
+    "content": "{\"findings\":[{\"location\":\"Citazione di Isaia 40:9-11\",\"severity\":\"major\",\"source_quote\":\"“his reward is with him, and his work before him.”\",\"suggested_fix\":\"«il suo premio è con lui e la sua opera è davanti a lui»\",\"translation_quote\":\"«il suo premio è con lui e la sua ricompensa lo precede»\"},{\"location\":\"Citazione di Deuteronomio 34:9-12\",\"severity\":\"major\",\"source_quote\":\"“and in all the great terror which Moses shewed in the sight of all Israel.”\",\"suggested_fix\":\"«e per tutto il grande terrore che Mosè suscitò agli occhi di tutto Israele»\",\"translation_quote\":\"«e per tutti i grandi prodigi che Mosè compì davanti agli occhi di tutto Israele»\"},{\"location\":\"Citazione attribuita a Napoleone\",\"severity\":\"minor\",\"source_quote\":\"“and to this very day millions will die for Him.”\",\"suggested_fix\":\"«e ancora oggi milioni di persone moriranno per lui»\",\"translation_quote\":\"«e ancora oggi milioni di persone morirebbero per lui»\"}],\"findings_complete\":true,\"passed\":false,\"score\":91}",
+    "content_bytes": 1022,
+    "content_evidence_truncated": false,
+    "content_sha256": "3e89dc3320ebf772a6c1fe246e2f2064504c628f166ebc2caae0150b706ec73d",
+    "finish_reason": "stop",
+    "model": "gpt-6-luna",
+    "outcome": "structured_response",
+    "provider_failure": null,
+    "usage": {
+      "completion_tokens": 900,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 625,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 17531,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 16428,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 18431
+    }
+  },
+  "review_attempts": 1,
+  "stage": "review1",
+  "translation_attempts": 1
+}

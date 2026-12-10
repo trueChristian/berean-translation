@@ -1,0 +1,28 @@
+{
+  "findings": [
+    {
+      "location": "पहला अनुच्छेद",
+      "severity": "major",
+      "source_quote": "“the nature and necessity of regeneration”",
+      "suggested_fix": "“नए जन्म के स्वरूप और उसकी आवश्यकता”",
+      "translation_quote": "“पुनर्जन्म के स्वरूप और उसकी आवश्यकता”"
+    },
+    {
+      "location": "पहला अनुच्छेद",
+      "severity": "major",
+      "source_quote": "“this alone redeems, renews, and regains the first life of God in the soul of man”",
+      "suggested_fix": "“यही मनुष्य की आत्मा में परमेश्वर के प्रथम जीवन का छुटकारा दिलाता, नवीनीकरण करता और उसे फिर से स्थापित करता है।”",
+      "translation_quote": "“यही मनुष्य की आत्मा में परमेश्वर के प्रथम जीवन को छुड़ाता, नया करता और फिर से प्राप्त करता है।”"
+    },
+    {
+      "location": "ग्यारहवाँ अनुच्छेद",
+      "severity": "major",
+      "source_quote": "“their long robes, their broad phylacteries, and greetings in the markets”",
+      "suggested_fix": "“अपने लंबे चोगों, चौड़े तफ़िलीन और बाज़ारों में अभिवादन”",
+      "translation_quote": "“अपने लंबे चोगों, चौड़े ताबीज़ों और बाज़ारों में अभिवादन”"
+    }
+  ],
+  "outcome": "quality_rejection",
+  "reason": null,
+  "stage": "review1"
+}

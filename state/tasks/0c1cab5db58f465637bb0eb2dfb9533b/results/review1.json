@@ -1,0 +1,38 @@
+{
+  "provenance": {
+    "model": "gpt-6-luna",
+    "request_id": "95f4e3f6-6340-4dfa-90c3-d51beb91a789",
+    "response_id": "chatcmpl-EtS9IeDhz4YTAfWTseXZZK6LuhGr3",
+    "usage": {
+      "completion_tokens": 915,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 681,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 3961,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 2858,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 4876
+    }
+  },
+  "received_at": "2026-12-10T07:23:15+00:00",
+  "result": {
+    "findings": [
+      {
+        "location": "Deuteronomy 32:30, quoted passage",
+        "severity": "major",
+        "source_quote": "How should one chase a thousand, and two put ten thousand to flight, except their Rock had sold them, and the LORD had shut them up?",
+        "suggested_fix": "Replace «اگر اُن کی چٹان نے اُنہیں نہ بیچ دیا ہوتا، اور خداوند نے اُنہیں حوالے نہ کر دیا ہوتا؟» with «سوائے اس کے کہ اُن کی چٹان نے اُنہیں بیچ دیا ہو، اور خداوند نے اُنہیں حوالے کر دیا ہو؟» تاکہ عبارت یہ معنی دے کہ ان کی شکست اس لیے ہوئی کہ خداوند نے انہیں دشمنوں کے حوالے کر دیا۔",
+        "translation_quote": "ایک ہزار کو ایک کس طرح بھگا سکتا، اور دو دس ہزار کو کس طرح مار بھگا سکتے، اگر اُن کی چٹان نے اُنہیں نہ بیچ دیا ہوتا، اور خداوند نے اُنہیں حوالے نہ کر دیا ہوتا؟"
+      }
+    ],
+    "findings_complete": true,
+    "passed": false,
+    "score": 93
+  }
+}

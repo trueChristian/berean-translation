@@ -1,0 +1,38 @@
+{
+  "provenance": {
+    "model": "gpt-6-luna",
+    "request_id": "c40568e4-4578-434f-a9ad-1c01a8b19e3f",
+    "response_id": "chatcmpl-EtSAX4EeYKprtwBdMVwRv2ZRkdFwH",
+    "usage": {
+      "completion_tokens": 530,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 334,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 1751,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 648,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 2281
+    }
+  },
+  "received_at": "2026-12-10T07:24:10+00:00",
+  "result": {
+    "findings": [
+      {
+        "location": "HTML, second paragraph of the blockquote",
+        "severity": "minor",
+        "source_quote": "“Herein lies the real place of Christian scholarship. Christian scholarship is the Church’s prodigious invention…”",
+        "suggested_fix": "Per rendere più direttamente l’idea di attività erudita o di studio, sostituire entrambe le occorrenze di «cultura teologica cristiana» con «studi teologici cristiani»; ad esempio: «Qui sta il vero ruolo degli studi teologici cristiani. Gli studi teologici cristiani sono la prodigiosa invenzione della Chiesa…»",
+        "translation_quote": "«Qui sta il vero ruolo della cultura teologica cristiana. La cultura teologica cristiana è la prodigiosa invenzione della Chiesa…»"
+      }
+    ],
+    "findings_complete": true,
+    "passed": true,
+    "score": 97
+  }
+}

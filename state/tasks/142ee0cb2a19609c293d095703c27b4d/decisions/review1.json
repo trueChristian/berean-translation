@@ -1,0 +1,14 @@
+{
+  "findings": [
+    {
+      "location": "HTML, section “Onbewerkte voeding helpt bij gewichtsbeheersing,” paragraph beginning “Daarom kunnen mensen…”",
+      "severity": "minor",
+      "source_quote": "“Not only will the whole foods stick with us longer, but they also make us feel full faster.”",
+      "suggested_fix": "Replace “Niet alleen blijven onbewerkte voedingsmiddelen langer in ons lichaam” with “Niet alleen zorgen onbewerkte voedingsmiddelen ervoor dat we langer verzadigd blijven” to convey the intended sense of staying full longer.",
+      "translation_quote": "“Niet alleen blijven onbewerkte voedingsmiddelen langer in ons lichaam, ze geven ons ook sneller een vol gevoel.”"
+    }
+  ],
+  "outcome": "quality_pass",
+  "reason": null,
+  "stage": "review1"
+}

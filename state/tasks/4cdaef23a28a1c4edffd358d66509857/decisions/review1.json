@@ -1,0 +1,14 @@
+{
+  "findings": [
+    {
+      "location": "HTML, list item citing Psalm 31:20",
+      "severity": "major",
+      "source_quote": "“Thou shalt hide them in the secret of his presence from the pride of man”",
+      "suggested_fix": "«Ты укроешь их в тайне лица Твоего от гордости людской; скроешь их под кровом от распрей языка»",
+      "translation_quote": "«Ты укроешь их в тайне лица Твоего от мятежей людских; скроешь их под кровом от распрей языка»"
+    }
+  ],
+  "outcome": "quality_rejection",
+  "reason": null,
+  "stage": "review1"
+}

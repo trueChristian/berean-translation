@@ -1,0 +1,38 @@
+{
+  "provenance": {
+    "model": "gpt-6-luna",
+    "request_id": "5b6df5a0-8a28-44a5-95a5-a8e11c39f38f",
+    "response_id": "chatcmpl-EtS9KPJQbTfYzTV4lhUITpKrO9Jn7",
+    "usage": {
+      "completion_tokens": 658,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 512,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 4502,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 3399,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 5160
+    }
+  },
+  "received_at": "2026-12-10T07:23:41+00:00",
+  "result": {
+    "findings": [
+      {
+        "location": "HTML, list item citing Psalm 31:20",
+        "severity": "major",
+        "source_quote": "“Thou shalt hide them in the secret of his presence from the pride of man”",
+        "suggested_fix": "«Ты укроешь их в тайне лица Твоего от гордости людской; скроешь их под кровом от распрей языка»",
+        "translation_quote": "«Ты укроешь их в тайне лица Твоего от мятежей людских; скроешь их под кровом от распрей языка»"
+      }
+    ],
+    "findings_complete": true,
+    "passed": false,
+    "score": 92
+  }
+}

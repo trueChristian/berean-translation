@@ -1,0 +1,38 @@
+{
+  "provenance": {
+    "model": "gpt-6-luna",
+    "request_id": "330c1c60-7a8a-4e24-9400-cc4dd7676bc7",
+    "response_id": "chatcmpl-EtS9bt1NNKZA31bsNCGiI0xY9h0pK",
+    "usage": {
+      "completion_tokens": 557,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 458,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 2141,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 1038,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 2698
+    }
+  },
+  "received_at": "2026-12-10T07:23:12+00:00",
+  "result": {
+    "findings": [
+      {
+        "location": "Citation biblique, Exode 12:13",
+        "severity": "minor",
+        "source_quote": "“upon the houses where ye are”",
+        "suggested_fix": "Remplacer « où vous serez » par « où vous êtes » pour conserver le présent de la citation.",
+        "translation_quote": "« sur les maisons où vous serez »"
+      }
+    ],
+    "findings_complete": true,
+    "passed": true,
+    "score": 98
+  }
+}

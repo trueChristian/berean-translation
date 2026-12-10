@@ -1,0 +1,38 @@
+{
+  "provenance": {
+    "model": "gpt-6-luna",
+    "request_id": "331b2e99-9100-459c-ac53-8889388aca97",
+    "response_id": "chatcmpl-EtS9U4MJoeIUVM997MinQf3FUuqo0",
+    "usage": {
+      "completion_tokens": 824,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 497,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 4610,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 3507,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 5434
+    }
+  },
+  "received_at": "2026-12-10T07:24:12+00:00",
+  "result": {
+    "findings": [
+      {
+        "location": "HTML, paragraph beginning “The shadow of the Lord!”",
+        "severity": "major",
+        "source_quote": "“A shadow is the representation which anything makes of itself. If you hold your hand between a light and the wall, there will be a shadow, or a representation of your hand on the wall. The shadow of God is the representation of God. To represent is to show, to exhibit, to bring into sight.”",
+        "suggested_fix": "Vervang “weerkaatsing” in hierdie beeldspraak met “beeld” of “afbeelding”, byvoorbeeld: “’n Skaduwee is die beeld wat iets van homself vorm. As jy jou hand tussen ’n lig en die muur hou, sal daar ’n skaduwee wees, of ’n beeld van jou hand op die muur. Die skaduwee van God is ’n beeld van God. Om uit te beeld, beteken om te toon, te vertoon, sigbaar te maak.”",
+        "translation_quote": "“’n Skaduwee is die weerkaatsing wat enigiets van homself maak. As jy jou hand tussen ’n lig en die muur hou, sal daar ’n skaduwee wees, of ’n weerkaatsing van jou hand op die muur. Die skaduwee van God is ’n weerkaatsing van God. Om te weerkaats, beteken om te toon, te vertoon, sigbaar te maak.”"
+      }
+    ],
+    "findings_complete": true,
+    "passed": false,
+    "score": 92
+  }
+}

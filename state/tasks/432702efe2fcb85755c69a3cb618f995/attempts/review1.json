@@ -1,0 +1,32 @@
+{
+  "received_at": "2026-12-10T07:23:37+00:00",
+  "response": {
+    "content": "{\"findings\":[{\"location\":\"Paragraf pertama\",\"severity\":\"minor\",\"source_quote\":\"many soon fell back into their careless state of unsanctified, nominal living\",\"suggested_fix\":\"banyak orang segera kembali menjalani kehidupan beragama yang hanya nominal, tanpa kesungguhan dan tanpa pengudusan\",\"translation_quote\":\"banyak orang segera kembali menjalani kehidupan nominal yang lalai dan tidak dikuduskan\"}],\"findings_complete\":true,\"passed\":true,\"score\":98}",
+    "content_bytes": 454,
+    "content_evidence_truncated": false,
+    "content_sha256": "a70318ad2d75da151ec13917324743c4b4dacf3e265ba20ab201bd19b8fe3108",
+    "finish_reason": "stop",
+    "model": "gpt-6-luna",
+    "outcome": "structured_response",
+    "provider_failure": null,
+    "usage": {
+      "completion_tokens": 901,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 781,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 9853,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 8750,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 10754
+    }
+  },
+  "review_attempts": 1,
+  "stage": "review1",
+  "translation_attempts": 1
+}

@@ -1,0 +1,32 @@
+{
+  "received_at": "2026-12-10T07:23:33+00:00",
+  "response": {
+    "content": "{\"findings\":[{\"location\":\"Цитаты из Писания: абзацы с Пс. 12:6, Пс. 112:1 и Пс. 66:16\",\"severity\":\"major\",\"source_quote\":\"“Ps. 12:6”; “Ps. 112:1”; “Ps. 66:16”\",\"suggested_fix\":\"Сохранить номера глав и стихов оригинала: заменить ссылки на «Пс. 12:6», «Пс. 112:1» и «Пс. 66:16».\",\"translation_quote\":\"«Пс. 11:7»; «Пс. 111:1»; «Пс. 65:16»\"}],\"findings_complete\":true,\"passed\":false,\"score\":91}",
+    "content_bytes": 507,
+    "content_evidence_truncated": false,
+    "content_sha256": "c75e663e441e43334239ecbda80ca1e6a9d3a8c05823720a5c2d301db02f49ce",
+    "finish_reason": "stop",
+    "model": "gpt-6-luna",
+    "outcome": "structured_response",
+    "provider_failure": null,
+    "usage": {
+      "completion_tokens": 797,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 608,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 15140,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 14037,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 15937
+    }
+  },
+  "review_attempts": 1,
+  "stage": "review1",
+  "translation_attempts": 1
+}

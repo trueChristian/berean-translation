@@ -1,0 +1,45 @@
+{
+  "provenance": {
+    "model": "gpt-6-luna",
+    "request_id": "d71da007-b03d-4539-81ac-0167e7e08242",
+    "response_id": "chatcmpl-EtS9X5TythJf70k2XszrC7lrLX94J",
+    "usage": {
+      "completion_tokens": 1220,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 933,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 9693,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 8590,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 10913
+    }
+  },
+  "received_at": "2026-12-10T07:23:48+00:00",
+  "result": {
+    "findings": [
+      {
+        "location": "HTML, paragraph beginning „Schließlich hatten die deutschen Baptisten genug“",
+        "severity": "minor",
+        "source_quote": "“at a bank barn between Rothsville and Akron, PA. They laid a split rail on the barn hill”",
+        "suggested_fix": "Replace „in einer Scheunenbank“ with „an einer Hangscheune“ and „eine Stange aus gespaltenem Holz auf den Boden“ with „eine gespaltene Zaunlatte am Hang der Scheune“ to convey the barn and the rail placed on its hillside.",
+        "translation_quote": "„in einer Scheunenbank zwischen Rothsville und Akron, Pennsylvania“; „eine Stange aus gespaltenem Holz auf den Boden“"
+      },
+      {
+        "location": "HTML, paragraph beginning „Bis 1710 waren sie bereit“",
+        "severity": "minor",
+        "source_quote": "“They sought and received a patent for 10,000 acres of this richly forested valley.”",
+        "suggested_fix": "Use „Sie beantragten und erhielten eine Landurkunde über 10.000 Acres dieses dicht bewaldeten Tals.“",
+        "translation_quote": "„Sie beantragten und erhielten ein Patent für 10.000 Acres dieses dicht bewaldeten Tals.“"
+      }
+    ],
+    "findings_complete": true,
+    "passed": true,
+    "score": 97
+  }
+}

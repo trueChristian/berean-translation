@@ -1,0 +1,38 @@
+{
+  "provenance": {
+    "model": "gpt-6-luna",
+    "request_id": "3f23050e-9886-4cbf-a827-21302ad5fd4e",
+    "response_id": "chatcmpl-EtSA0xE0iyYo8PvPbICgualli2C54",
+    "usage": {
+      "completion_tokens": 965,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 768,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 3622,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 2519,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 4587
+    }
+  },
+  "received_at": "2026-12-10T07:23:24+00:00",
+  "result": {
+    "findings": [
+      {
+        "location": "Paragraph 4",
+        "severity": "major",
+        "source_quote": "The nominal churches’ acceptance of things like divorce, promotion of wealth, and immodesty, in turn, is putting pressure on the conservative churches to adapt and change as well.",
+        "suggested_fix": "קבלתן של הכנסיות הנומינליות דברים כגון גירושין, קידום העושר וחוסר צניעות מפעילה בתורה לחץ גם על הכנסיות השמרניות להסתגל ולהשתנות.",
+        "translation_quote": "קבלתן של הכנסיות הנומינליות דברים כגון גירושין, קידום העושר וחוסר צניעות מפעילה בתורה לחץ גם על הכנסיות השמרניות להסתגל ולהשתנות."
+      }
+    ],
+    "findings_complete": true,
+    "passed": false,
+    "score": 93
+  }
+}

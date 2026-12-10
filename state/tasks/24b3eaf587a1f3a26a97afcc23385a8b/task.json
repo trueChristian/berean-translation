@@ -5,7 +5,6 @@
   "autonomous_recovery": false,
   "base_html_sha256": null,
   "base_metadata_sha256": null,
-  "batch": "6ce64624b7c3496597aa03a0894aa4df",
   "campaign": "auto-725977ced2a7c5eebc4bb0c3fc8f43fbb49aa118d9149281493c80181b690ca7",
   "created_at": "2026-12-04T11:24:15+00:00",
   "events": [
@@ -28,10 +27,53 @@
         },
         "total_tokens": 14198
       }
+    },
+    {
+      "model": "gpt-6-luna",
+      "stage": "review1",
+      "usage": {
+        "completion_tokens": 1221,
+        "completion_tokens_details": {
+          "accepted_prediction_tokens": 0,
+          "audio_tokens": 0,
+          "reasoning_tokens": 840,
+          "rejected_prediction_tokens": 0
+        },
+        "prompt_tokens": 14522,
+        "prompt_tokens_details": {
+          "audio_tokens": 0,
+          "cache_write_tokens": 13419,
+          "cached_tokens": 1100
+        },
+        "total_tokens": 15743
+      }
     }
   ],
   "failure_kind": "structured_response",
-  "findings": [],
+  "findings": [
+    {
+      "location": "Kathleen’s testimony, paragraph beginning “Ik ben mijn Heer zo dankbaar”",
+      "severity": "minor",
+      "source_quote": "“How He sustains me! How He carries me!”",
+      "suggested_fix": "“Wat ondersteunt Hij mij! Wat draagt Hij mij!”",
+      "translation_quote": "“Wat onderhoudt Hij mij! Wat draagt Hij mij!”"
+    },
+    {
+      "location": "Mark’s testimony, final paragraph",
+      "severity": "minor",
+      "source_quote": "“I thank the Lord that He put it into my heart to ask David Cooper for forgiveness”",
+      "suggested_fix": "“Ik dank de Heer dat Hij het in mijn hart legde om David Cooper om vergeving te vragen”",
+      "translation_quote": "“Ik dank de Heer dat Hij het in mijn hart legde David Cooper om vergeving te vragen”"
+    },
+    {
+      "location": "Scripture references throughout the article, including 1 Pe. 5:12, Ro. 7:2-3, Lu. 16:18, and He. 4:12",
+      "severity": "minor",
+      "source_quote": "“1 Pe. 5:12”; “Ro. 7:2-3”; “Lu. 16:18”; “He. 4:12”",
+      "suggested_fix": "Use conventional Dutch book abbreviations, for example “1 Petr. 5:12”, “Rom. 7:2-3”, “Luk. 16:18” and “Hebr. 4:12”, preserving all chapter and verse numbers.",
+      "translation_quote": "“1 Pe. 5:12”; “Ro. 7:2-3”; “Lu. 16:18”; “He. 4:12”"
+    }
+  ],
+  "finished_at": "2026-12-10T07:23:25+00:00",
   "id": "24b3eaf587a1f3a26a97afcc23385a8b",
   "issue_id": "e0397047-e2ff-4ec0-bacc-8c286b979f15",
   "language": "nld",
@@ -120,9 +162,11 @@
     }
   },
   "protected": false,
+  "quality_score": 97,
   "rejection_reason": "Audit the full candidate against the authoritative English and substantiate each finding",
   "review_attempts": 1,
   "review_model": "gpt-6-luna",
+  "review_model_actual": "gpt-6-luna",
   "source_snapshot": "state/sources/828336b8b24b2b91b6ff8d8f94830ced3dee17fae4f285d3c8315b11040d52cd.json",
   "stage": "review1",
   "stage_budget": {
@@ -138,7 +182,7 @@
     "total_reserved_usd": 0.130428,
     "version": 1
   },
-  "status": "in_batch",
+  "status": "complete",
   "translation_attempts": 1,
   "translation_key": "ad0fa07f54f002dd6cd5e98925cda5b90cdf7634ce3284a13c2559eb8e702758",
   "translation_model_actual": "gpt-6-luna"

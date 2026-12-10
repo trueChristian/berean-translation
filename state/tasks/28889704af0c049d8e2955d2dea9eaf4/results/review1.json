@@ -1,0 +1,38 @@
+{
+  "provenance": {
+    "model": "gpt-6-luna",
+    "request_id": "81e42baa-13dd-4817-804b-038f06008c1d",
+    "response_id": "chatcmpl-EtSA1X5JqAwV1zX4aTLXqxN8Padey",
+    "usage": {
+      "completion_tokens": 637,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 512,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 7210,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 6107,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 7847
+    }
+  },
+  "received_at": "2026-12-10T07:23:27+00:00",
+  "result": {
+    "findings": [
+      {
+        "location": "Section 6, Titus 2:3–5 quotation",
+        "severity": "major",
+        "source_quote": "“The older women likewise are to be reverent in behavior”",
+        "suggested_fix": "Replace „ראויות בהתנהגותן” with „מכובדות בהתנהגותן” to convey “reverent in behavior.”",
+        "translation_quote": "„הנשים הזקנות אף הן תהיינה ראויות בהתנהגותן”"
+      }
+    ],
+    "findings_complete": true,
+    "passed": false,
+    "score": 94
+  }
+}

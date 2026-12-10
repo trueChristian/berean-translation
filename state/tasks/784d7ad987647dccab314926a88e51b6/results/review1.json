@@ -1,0 +1,38 @@
+{
+  "provenance": {
+    "model": "gpt-6-luna",
+    "request_id": "189d0378-fd29-4952-a94c-be44cb7d382c",
+    "response_id": "chatcmpl-EtS9M0cexKwHi8Gq3rvSeVxisUswX",
+    "usage": {
+      "completion_tokens": 767,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 694,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 9148,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 8045,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 9915
+    }
+  },
+  "received_at": "2026-12-10T07:23:58+00:00",
+  "result": {
+    "findings": [
+      {
+        "location": "section",
+        "severity": "minor",
+        "source_quote": "The Sisters’ Corner",
+        "suggested_fix": "자매들의 코너",
+        "translation_quote": "자매들의 이야기"
+      }
+    ],
+    "findings_complete": true,
+    "passed": true,
+    "score": 98
+  }
+}

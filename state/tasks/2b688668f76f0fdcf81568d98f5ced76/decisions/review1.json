@@ -1,0 +1,14 @@
+{
+  "findings": [
+    {
+      "location": "Paragraph in the quotation describing the community’s rules",
+      "severity": "major",
+      "source_quote": "“do civil service of any kind”",
+      "suggested_fix": "Replace “utföra någon form av samhällstjänst” with “ha någon form av civil tjänst” to convey service in a civil or government role, rather than community service.",
+      "translation_quote": "“utföra någon form av samhällstjänst”"
+    }
+  ],
+  "outcome": "quality_rejection",
+  "reason": null,
+  "stage": "review1"
+}

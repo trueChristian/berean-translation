@@ -1,0 +1,14 @@
+{
+  "findings": [
+    {
+      "location": "HTML, párrafo que comienza «En tercer lugar»",
+      "severity": "minor",
+      "source_quote": "“all prayer for all saints”",
+      "suggested_fix": "«toda oración por todos los santos»",
+      "translation_quote": "«la oración por todos los santos»"
+    }
+  ],
+  "outcome": "complete",
+  "reason": null,
+  "stage": "terminal"
+}

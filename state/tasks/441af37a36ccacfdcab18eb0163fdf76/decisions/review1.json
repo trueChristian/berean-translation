@@ -1,0 +1,14 @@
+{
+  "findings": [
+    {
+      "location": "Verse 2, poem line 3",
+      "severity": "minor",
+      "source_quote": "Single eye, single goal, singleness of heart and soul,",
+      "suggested_fix": "Με αταλάντευτο βλέμμα, έναν στόχο, ενότητα καρδιάς και ψυχής,",
+      "translation_quote": "Ένα βλέμμα, ένας στόχος, ενότητα καρδιάς και ψυχής,"
+    }
+  ],
+  "outcome": "quality_pass",
+  "reason": null,
+  "stage": "review1"
+}

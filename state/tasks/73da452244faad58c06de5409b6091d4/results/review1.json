@@ -1,0 +1,38 @@
+{
+  "provenance": {
+    "model": "gpt-6-luna",
+    "request_id": "f369bc1a-2514-4df2-bbe5-42ae0691bfbe",
+    "response_id": "chatcmpl-EtS9MNtn7RAoucu9wKJI1N51Y4nN6",
+    "usage": {
+      "completion_tokens": 746,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 602,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 4198,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 3095,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 4944
+    }
+  },
+  "received_at": "2026-12-10T07:23:56+00:00",
+  "result": {
+    "findings": [
+      {
+        "location": "Image caption",
+        "severity": "major",
+        "source_quote": "“Brethren, my heart's desire and prayer to God for Israel is ...”",
+        "suggested_fix": "“ভাইয়েরা, ইস্রায়েলের জন্য আমার হৃদয়ের আকাঙ্ক্ষা ও ঈশ্বরের কাছে প্রার্থনা হলো ...”",
+        "translation_quote": "“ভাইয়েরা, ইস্রায়েলের জন্য আমার হৃদয়ের আকাঙ্ক্ষা<br>ও ঈশ্বরের কাছে প্রার্থনা হলো ...”"
+      }
+    ],
+    "findings_complete": true,
+    "passed": false,
+    "score": 94
+  }
+}

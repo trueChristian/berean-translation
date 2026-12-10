@@ -1,0 +1,45 @@
+{
+  "provenance": {
+    "model": "gpt-6-luna",
+    "request_id": "4f9441bc-1239-4ad4-b93d-43ad98ddc87a",
+    "response_id": "chatcmpl-EtS9dGJPjP3jdvgY1h6EEqPm23MCB",
+    "usage": {
+      "completion_tokens": 1017,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 733,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 9409,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 8306,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 10426
+    }
+  },
+  "received_at": "2026-12-10T07:23:49+00:00",
+  "result": {
+    "findings": [
+      {
+        "location": "§ “Verander mRNA DNA?”",
+        "severity": "major",
+        "source_quote": "“the various gene-editing therapies, such as CRISPR”",
+        "suggested_fix": "Vervang “geensplitsingsterapieë” met “geenredigeringsterapieë” om die bron se verwysing na geenredigering, soos CRISPR, te behou.",
+        "translation_quote": "“die verskillende geensplitsingsterapieë, soos CRISPR”"
+      },
+      {
+        "location": "§ “Almal anders”, eerste paragraaf (ook die sin oor gesondheidsorgwerkers)",
+        "severity": "major",
+        "source_quote": "“I would certainly lean towards getting the vaccine”; “I would lean towards getting one of the vaccines.”",
+        "suggested_fix": "Vervang die twee aanbevelingsformulerings met: “sou ek beslis geneig wees om die entstof te kry” en “sou ek geneig wees om een van die entstowwe te kry”.",
+        "translation_quote": "“sou ek beslis geneig wees om inenting aan te beveel”; “sou ek geneig wees om een van die entstowwe aan te beveel”"
+      }
+    ],
+    "findings_complete": true,
+    "passed": false,
+    "score": 92
+  }
+}

@@ -1,0 +1,45 @@
+{
+  "provenance": {
+    "model": "gpt-6-luna",
+    "request_id": "820bbe62-dcac-4d08-b0ad-a45065de7bfc",
+    "response_id": "chatcmpl-EtSAOjTtnvgeqNv5hLb2wUpS8pcF4",
+    "usage": {
+      "completion_tokens": 723,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 494,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 3590,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 2487,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 4313
+    }
+  },
+  "received_at": "2026-12-10T07:24:10+00:00",
+  "result": {
+    "findings": [
+      {
+        "location": "마지막 기도문, 첫 번째 성경 참조",
+        "severity": "major",
+        "source_quote": "“by Your Spirit (1 Co. 3.18)”",
+        "suggested_fix": "인쇄된 참조를 그대로 반영해 “(고린도전서 3:18)”로 수정하세요.",
+        "translation_quote": "“주님의 영으로 말미암아 … 변화되기를 원합니다(고린도후서 3:18).”"
+      },
+      {
+        "location": "이미지 대체 텍스트",
+        "severity": "minor",
+        "source_quote": "“A closed black Holy Bible with a ribbon bookmark”",
+        "suggested_fix": "‘덮여 있는’ 대신 성경이 닫혀 있음을 나타내도록 “리본 책갈피가 꽂힌 닫힌 검은색 성경”으로 수정하세요.",
+        "translation_quote": "“리본 책갈피가 꽂힌, 덮여 있는 검은색 성경”"
+      }
+    ],
+    "findings_complete": true,
+    "passed": false,
+    "score": 94
+  }
+}

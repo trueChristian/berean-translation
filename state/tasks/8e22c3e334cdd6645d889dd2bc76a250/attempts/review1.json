@@ -1,0 +1,32 @@
+{
+  "received_at": "2026-12-10T07:24:07+00:00",
+  "response": {
+    "content": "{\"findings\":[{\"location\":\"HTML, paragraph after the list of possible RAD behaviors\",\"severity\":\"major\",\"source_quote\":\"It feels so hopeless to have a child intentionally react against your love for them\",\"suggested_fix\":\"È davvero sconfortante vedere un figlio reagire intenzionalmente contro l’amore che gli dimostri\",\"translation_quote\":\"È davvero sconfortante vedere un figlio reagire intenzionalmente contro il proprio amore per lui\"}],\"findings_complete\":true,\"passed\":false,\"score\":94}",
+    "content_bytes": 495,
+    "content_evidence_truncated": false,
+    "content_sha256": "7ccf523f5db77f3ee82ffe9c68ea91f784932a440ac1f50c2d5645514f1af7c5",
+    "finish_reason": "stop",
+    "model": "gpt-6-luna",
+    "outcome": "structured_response",
+    "provider_failure": null,
+    "usage": {
+      "completion_tokens": 825,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 698,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 9377,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 8274,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 10202
+    }
+  },
+  "review_attempts": 1,
+  "stage": "review1",
+  "translation_attempts": 1
+}

@@ -1,0 +1,45 @@
+{
+  "provenance": {
+    "model": "gpt-6-luna",
+    "request_id": "6bb6c1fb-386e-41f5-9c50-89f9ba9759eb",
+    "response_id": "chatcmpl-EtS9Oqye9wI4Swc6BjNdTOsUM2FFs",
+    "usage": {
+      "completion_tokens": 655,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 512,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 7136,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 6033,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 7791
+    }
+  },
+  "received_at": "2026-12-10T07:23:17+00:00",
+  "result": {
+    "findings": [
+      {
+        "location": "Section 4, paragraph 2",
+        "severity": "minor",
+        "source_quote": "“we were rarely without someone extra in our home”",
+        "suggested_fix": "“vi hade nästan alltid någon mer hemma hos oss”",
+        "translation_quote": "“vi hade sällan inte någon extra person hemma hos oss”"
+      },
+      {
+        "location": "Section 4, paragraph 2",
+        "severity": "minor",
+        "source_quote": "“lonely single moms”",
+        "suggested_fix": "“ensamma mammor”",
+        "translation_quote": "“ensamma ensamstående mammor”"
+      }
+    ],
+    "findings_complete": true,
+    "passed": true,
+    "score": 98
+  }
+}

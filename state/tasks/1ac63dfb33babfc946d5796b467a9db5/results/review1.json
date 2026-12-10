@@ -1,0 +1,38 @@
+{
+  "provenance": {
+    "model": "gpt-6-luna",
+    "request_id": "cd7c2a61-9822-474b-8d42-ac824439b9f8",
+    "response_id": "chatcmpl-EtS9NtAK66ZqjQZdtsV0GQDW0sXfO",
+    "usage": {
+      "completion_tokens": 1015,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 815,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 3385,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 2282,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 4400
+    }
+  },
+  "received_at": "2026-12-10T07:23:22+00:00",
+  "result": {
+    "findings": [
+      {
+        "location": "Заключительная молитва: ссылки на Псалом 16:8, Псалом 140:13 и Псалом 63:8",
+        "severity": "major",
+        "source_quote": "“(Ps. 16.8)” … “(Ps. 140.13)” … “(Ps. 63.8)”",
+        "suggested_fix": "Сохранить номера глав и стихов, указанные в оригинале: «(Пс. 16:8)», «(Пс. 140:13)» и «(Пс. 63:8)».",
+        "translation_quote": "“(Пс. 15:8)” … “(Пс. 139:13)” … “(Пс. 62:9)”"
+      }
+    ],
+    "findings_complete": true,
+    "passed": false,
+    "score": 93
+  }
+}

@@ -1,0 +1,45 @@
+{
+  "provenance": {
+    "model": "gpt-6-luna",
+    "request_id": "a529c049-9ba3-4869-960d-d084d7aa12ee",
+    "response_id": "chatcmpl-EtS9jwMmpAIY0u03zl7G44QIsxOix",
+    "usage": {
+      "completion_tokens": 535,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 392,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 1924,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 821,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 2459
+    }
+  },
+  "received_at": "2026-12-10T07:23:14+00:00",
+  "result": {
+    "findings": [
+      {
+        "location": "HTML, blockquote",
+        "severity": "major",
+        "source_quote": "Although discouraged, these words came out",
+        "suggested_fix": "Anche se ero scoraggiato, queste parole sono venute fuori",
+        "translation_quote": "Anche se scoraggiate, queste parole sono venute fuori"
+      },
+      {
+        "location": "HTML, blockquote",
+        "severity": "major",
+        "source_quote": "an all-knowing, unfailing Father",
+        "suggested_fix": "un Padre onnisciente, che non viene mai meno",
+        "translation_quote": "un Padre onnisciente e infallibile"
+      }
+    ],
+    "findings_complete": true,
+    "passed": false,
+    "score": 91
+  }
+}

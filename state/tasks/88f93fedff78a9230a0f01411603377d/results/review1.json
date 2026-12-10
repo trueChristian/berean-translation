@@ -1,0 +1,38 @@
+{
+  "provenance": {
+    "model": "gpt-6-luna",
+    "request_id": "43693696-b4eb-4922-893c-b922c4886fb3",
+    "response_id": "chatcmpl-EtS9MTuF0cl7GYZOOjdQ6QKHeFNt8",
+    "usage": {
+      "completion_tokens": 846,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 735,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 2561,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 1458,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 3407
+    }
+  },
+  "received_at": "2026-12-10T07:24:05+00:00",
+  "result": {
+    "findings": [
+      {
+        "location": "Последняя строфа, строка 3",
+        "severity": "major",
+        "source_quote": "From hell and its terrors, Oh, flee while you may!",
+        "suggested_fix": "Беги от ада и его ужасов, пока ещё можешь!",
+        "translation_quote": "Беги из ада и от его ужасов, пока ещё можешь!"
+      }
+    ],
+    "findings_complete": true,
+    "passed": false,
+    "score": 94
+  }
+}

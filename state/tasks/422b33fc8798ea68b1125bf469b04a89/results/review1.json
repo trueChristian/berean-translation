@@ -1,0 +1,38 @@
+{
+  "provenance": {
+    "model": "gpt-6-luna",
+    "request_id": "fb660225-0f64-4b42-b760-7ae7d8cbe36d",
+    "response_id": "chatcmpl-EtSAQbMpyQqBepYGLqP5Y4pHE4geW",
+    "usage": {
+      "completion_tokens": 614,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 512,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 8412,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 7309,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 9026
+    }
+  },
+  "received_at": "2026-12-10T07:23:37+00:00",
+  "result": {
+    "findings": [
+      {
+        "location": "Absatz beginnend „Manchmal kann ein ganzes Land überrascht werden“",
+        "severity": "minor",
+        "source_quote": "“Sometimes a whole county can be caught off guard”",
+        "suggested_fix": "„Manchmal kann ein ganzer Landkreis überrascht werden“",
+        "translation_quote": "„Manchmal kann ein ganzes Land überrascht werden“"
+      }
+    ],
+    "findings_complete": true,
+    "passed": true,
+    "score": 98
+  }
+}

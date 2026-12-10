@@ -1,0 +1,21 @@
+{
+  "findings": [
+    {
+      "location": "Opening Scripture quotation, Malachi 4:5–6; repeated quotation in the paragraph beginning “Kom ons keer terug na Maleagi 4:6”",
+      "severity": "major",
+      "source_quote": "“lest I come and smite the earth with a curse”",
+      "suggested_fix": "Vertaal die waarskuwing as ’n gevolg, byvoorbeeld: “anders kom Ek en tref die land met ’n banvloek.” Pas dieselfde regstelling in die herhaalde aanhaling toe.",
+      "translation_quote": "“sodat Ek nie hoef te kom en die land met die banvloek tref nie”"
+    },
+    {
+      "location": "“3. Koop die waarheid,” paragraph beginning “Die woord koop het betekenisse”",
+      "severity": "major",
+      "source_quote": "“Buy the truth, own it, procure it, and redeem it.”",
+      "suggested_fix": "Vervang “los dit los” met “loskoop dit” of ’n ander gepaste vertaling van “redeem it.”",
+      "translation_quote": "“Koop die waarheid, besit dit, verkry dit en los dit los.”"
+    }
+  ],
+  "outcome": "quality_rejection",
+  "reason": null,
+  "stage": "review1"
+}

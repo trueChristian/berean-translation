@@ -1,0 +1,32 @@
+{
+  "received_at": "2026-12-10T07:23:39+00:00",
+  "response": {
+    "content": "{\"findings\":[{\"location\":\"Paragraph 1\",\"severity\":\"major\",\"source_quote\":\"“the nature, life, and Spirit of Jesus Christ”\",\"suggested_fix\":\"Replace “טבעם, חייהם ורוחם של ישוע המשיח” with “טבעו, חייו ורוחו של ישוע המשיח”.\",\"translation_quote\":\"“טבעם, חייהם ורוחם של ישוע המשיח”\"},{\"location\":\"Paragraph 7\",\"severity\":\"major\",\"source_quote\":\"“the lame and blind, the lunatic and leper”\",\"suggested_fix\":\"Replace “אחוז השד” with “אחוז טירוף” (or an equivalent rendering of “lunatic” that does not imply demonic possession).\",\"translation_quote\":\"“הפיסח והעיוור, אחוז השד והמצורע”\"},{\"location\":\"Paragraph 7, quoted plea\",\"severity\":\"major\",\"source_quote\":\"“Lord, if you wilt, you canst make me whole.”\",\"suggested_fix\":\"Replace “תוכל לטהרני” with “תוכל לרפא אותי” to convey healing rather than ritual purification.\",\"translation_quote\":\"“אדוני, אם תרצה, תוכל לטהרני.”\"}],\"findings_complete\":true,\"passed\":false,\"score\":91}",
+    "content_bytes": 1129,
+    "content_evidence_truncated": false,
+    "content_sha256": "0899e8da1ad938282ac91bb453539b2df46bc6356f4e4d10cb6e7587535d27f1",
+    "finish_reason": "stop",
+    "model": "gpt-6-luna",
+    "outcome": "structured_response",
+    "provider_failure": null,
+    "usage": {
+      "completion_tokens": 800,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 511,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 5254,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 4151,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 6054
+    }
+  },
+  "review_attempts": 1,
+  "stage": "review1",
+  "translation_attempts": 1
+}

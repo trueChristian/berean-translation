@@ -1,0 +1,32 @@
+{
+  "received_at": "2026-12-10T07:23:42+00:00",
+  "response": {
+    "content": "{\"findings\":[{\"location\":\"Proverbi 24:11-12, citazione\",\"severity\":\"major\",\"source_quote\":\"“If thou forbear to deliver them that are drawn unto death ... and those that are ready to be slain; If thou sayest, Behold, we knew it not.”\",\"suggested_fix\":\"Rendi la citazione come condizionale, per esempio: «Se ti astieni dal liberare quelli che sono trascinati alla morte e quelli che vacillano verso il massacro, se dici: “Ecco, non lo sapevamo”»; evita l’imperativo «Libera» che cambia la forma e il senso del passo.\",\"translation_quote\":\"«Libera quelli che sono trascinati alla morte [...] e salva quelli che vacillano verso il massacro; se dici: “Ecco, non lo sapevamo”».\"}],\"findings_complete\":true,\"passed\":false,\"score\":92}",
+    "content_bytes": 746,
+    "content_evidence_truncated": false,
+    "content_sha256": "d65c8449f82d755d762fa7e168eef14068690de414b6f30ac071bacf5038ba4a",
+    "finish_reason": "stop",
+    "model": "gpt-6-luna",
+    "outcome": "structured_response",
+    "provider_failure": null,
+    "usage": {
+      "completion_tokens": 908,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 687,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 25938,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 24835,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 26846
+    }
+  },
+  "review_attempts": 1,
+  "stage": "review1",
+  "translation_attempts": 1
+}

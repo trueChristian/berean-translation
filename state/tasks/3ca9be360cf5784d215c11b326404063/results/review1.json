@@ -1,0 +1,38 @@
+{
+  "provenance": {
+    "model": "gpt-6-luna",
+    "request_id": "6485cae1-fcd0-40c5-ae72-90a2e2930c35",
+    "response_id": "chatcmpl-EtS9OVxvuzQQ1RCCELApi1X9Q3yFW",
+    "usage": {
+      "completion_tokens": 587,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 492,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 1971,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 868,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 2558
+    }
+  },
+  "received_at": "2026-12-10T07:23:35+00:00",
+  "result": {
+    "findings": [
+      {
+        "location": "Третья строфа, строка 3",
+        "severity": "minor",
+        "source_quote": "For child, when they are lifted",
+        "suggested_fix": "Дитя, когда их вознесёшь [к Богу],",
+        "translation_quote": "Дитя, когда их отложишь,"
+      }
+    ],
+    "findings_complete": true,
+    "passed": true,
+    "score": 96
+  }
+}

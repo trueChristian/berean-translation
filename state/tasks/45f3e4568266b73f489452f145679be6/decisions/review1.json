@@ -1,0 +1,21 @@
+{
+  "findings": [
+    {
+      "location": "Luc 16:9, citation en bloc",
+      "severity": "major",
+      "source_quote": "“that, when ye fail, they may receive you into everlasting habitations.”",
+      "suggested_fix": "Rendre la défaillance des personnes, et non le manque de richesses, par exemple : « afin que, lorsque vous viendrez à manquer, ils vous reçoivent dans les demeures éternelles. »",
+      "translation_quote": "« afin qu’ils vous reçoivent dans les demeures éternelles, quand elles viendront à vous manquer. »"
+    },
+    {
+      "location": "Paragraphe commençant par « Si vous avez plus que ce qu’il vous faut »",
+      "severity": "minor",
+      "source_quote": "“there is only one reason: so you can help those who do not have enough.”",
+      "suggested_fix": "Remplacer « il n’y a qu’une seule raison : vous aider ceux qui n’ont pas assez » par « il n’y a qu’une seule raison : c’est pour que vous puissiez aider ceux qui n’ont pas assez ».",
+      "translation_quote": "« il n’y a qu’une seule raison : vous aider ceux qui n’ont pas assez. »"
+    }
+  ],
+  "outcome": "quality_rejection",
+  "reason": null,
+  "stage": "review1"
+}

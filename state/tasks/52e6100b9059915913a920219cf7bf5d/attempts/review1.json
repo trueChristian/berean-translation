@@ -1,0 +1,32 @@
+{
+  "received_at": "2026-12-10T07:23:43+00:00",
+  "response": {
+    "content": "{\"findings\":[{\"location\":\"पहला अनुच्छेद\",\"severity\":\"major\",\"source_quote\":\"“the nature and necessity of regeneration”\",\"suggested_fix\":\"“नए जन्म के स्वरूप और उसकी आवश्यकता”\",\"translation_quote\":\"“पुनर्जन्म के स्वरूप और उसकी आवश्यकता”\"},{\"location\":\"पहला अनुच्छेद\",\"severity\":\"major\",\"source_quote\":\"“this alone redeems, renews, and regains the first life of God in the soul of man”\",\"suggested_fix\":\"“यही मनुष्य की आत्मा में परमेश्वर के प्रथम जीवन का छुटकारा दिलाता, नवीनीकरण करता और उसे फिर से स्थापित करता है।”\",\"translation_quote\":\"“यही मनुष्य की आत्मा में परमेश्वर के प्रथम जीवन को छुड़ाता, नया करता और फिर से प्राप्त करता है।”\"},{\"location\":\"ग्यारहवाँ अनुच्छेद\",\"severity\":\"major\",\"source_quote\":\"“their long robes, their broad phylacteries, and greetings in the markets”\",\"suggested_fix\":\"“अपने लंबे चोगों, चौड़े तफ़िलीन और बाज़ारों में अभिवादन”\",\"translation_quote\":\"“अपने लंबे चोगों, चौड़े ताबीज़ों और बाज़ारों में अभिवादन”\"}],\"findings_complete\":true,\"passed\":false,\"score\":89}",
+    "content_bytes": 1733,
+    "content_evidence_truncated": false,
+    "content_sha256": "8732a3cb53956d794e4f031248cc7de3f0f4ae6242a91c58cc8efe394eb3f14f",
+    "finish_reason": "stop",
+    "model": "gpt-6-luna",
+    "outcome": "structured_response",
+    "provider_failure": null,
+    "usage": {
+      "completion_tokens": 942,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 642,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 5522,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 4419,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 6464
+    }
+  },
+  "review_attempts": 1,
+  "stage": "review1",
+  "translation_attempts": 1
+}

@@ -1,0 +1,14 @@
+{
+  "findings": [
+    {
+      "location": "Párrafo que comienza «Al contemplar las majestuosas montañas…»",
+      "severity": "minor",
+      "source_quote": "With each word, he painted a vivid picture of adoration for the “God of glory, Lord of love,” his heart unfurling “like flowers before Thee, opening to the sun above.”",
+      "suggested_fix": "Con cada palabra, plasmó una vívida imagen de adoración al «Dios de gloria, Señor de amor», mientras su corazón se desplegaba «como flores ante ti, que se abren al sol de lo alto».",
+      "translation_quote": "Con cada palabra, plasmó una vívida imagen de adoración al «Dios de gloria, Señor de amor», cuyo corazón se despliega «como flores ante ti, que se abren al sol de lo alto»."
+    }
+  ],
+  "outcome": "complete",
+  "reason": null,
+  "stage": "terminal"
+}

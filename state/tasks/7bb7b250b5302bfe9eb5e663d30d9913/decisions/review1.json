@@ -1,0 +1,14 @@
+{
+  "findings": [
+    {
+      "location": "Ufunuo 14:3–5 quotation and all later mentions of the 144,000 (including the paragraphs beginning “Nilikumbuka kumsikia ndugu…” and “Sasa nilipokuwa na uhakika…”, and the conclusion)",
+      "severity": "major",
+      "source_quote": "“the hundred and forty and four thousand” / “the hundred and forty and four thousand singles”",
+      "suggested_fix": "Replace each occurrence of “mia moja na elfu arobaini na nne” with “elfu mia moja arobaini na nne” so the number is 144,000, not 44,100.",
+      "translation_quote": "“wale mia moja na elfu arobaini na nne” / “waseja mia moja na elfu arobaini na nne”"
+    }
+  ],
+  "outcome": "quality_rejection",
+  "reason": null,
+  "stage": "review1"
+}

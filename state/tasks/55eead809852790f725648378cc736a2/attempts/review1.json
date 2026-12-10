@@ -1,0 +1,32 @@
+{
+  "received_at": "2026-12-10T07:23:45+00:00",
+  "response": {
+    "content": "{\"findings\":[{\"location\":\"HTML, paragraph beginning «Есть и много других причин…»\",\"severity\":\"minor\",\"source_quote\":\"“an experience or phase which cannot be shared by another”\",\"suggested_fix\":\"Заменить на «таким переживанием или периодом, которым никто не может с нами поделиться»\",\"translation_quote\":\"«таким переживанием или периодом, которым не может разделить с нами никто»\"}],\"findings_complete\":true,\"passed\":true,\"score\":97}",
+    "content_bytes": 600,
+    "content_evidence_truncated": false,
+    "content_sha256": "413a8d253ef8075be07f6ce738b0d2f36d01ad7a6163c38d7c9c0cd5d9087f18",
+    "finish_reason": "stop",
+    "model": "gpt-6-luna",
+    "outcome": "structured_response",
+    "provider_failure": null,
+    "usage": {
+      "completion_tokens": 762,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 637,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 5358,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 4255,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 6120
+    }
+  },
+  "review_attempts": 1,
+  "stage": "review1",
+  "translation_attempts": 1
+}

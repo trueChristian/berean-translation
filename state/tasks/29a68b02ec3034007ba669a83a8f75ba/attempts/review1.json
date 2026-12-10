@@ -1,0 +1,32 @@
+{
+  "received_at": "2026-12-10T07:23:28+00:00",
+  "response": {
+    "content": "{\"findings\":[{\"location\":\"Paragraaf 7, citaat van de zieken\",\"severity\":\"major\",\"source_quote\":\"“Lord, if you wilt, you canst make me whole.”\",\"suggested_fix\":\"Vervang ‘rein maken’ door ‘genezen’, bijvoorbeeld: ‘Heer, als U wilt, kunt U mij genezen.’\",\"translation_quote\":\"‘Heer, als U wilt, kunt U mij rein maken.’\"},{\"location\":\"Paragraaf 7, opsomming van mensen die Christus vonden\",\"severity\":\"major\",\"source_quote\":\"“the lame and blind, the lunatic and leper”\",\"suggested_fix\":\"Vervang ‘bezetenen’ door ‘krankzinnigen’ om ‘the lunatic’ weer te geven.\",\"translation_quote\":\"‘de verlamden en blinden, de bezetenen en melaatsen’\"},{\"location\":\"Paragraaf 1, eerste zin\",\"severity\":\"minor\",\"source_quote\":\"“this most certain truth”\",\"suggested_fix\":\"Wijzig ‘dit hoogst zekere waarheid’ in ‘deze hoogst zekere waarheid’.\",\"translation_quote\":\"‘dit hoogst zekere waarheid’\"}],\"findings_complete\":true,\"passed\":false,\"score\":91}",
+    "content_bytes": 981,
+    "content_evidence_truncated": false,
+    "content_sha256": "9666a6429593c2f89a006e6cd1f8cdeb15bc82d6c71caab68ace3806857736af",
+    "finish_reason": "stop",
+    "model": "gpt-6-luna",
+    "outcome": "structured_response",
+    "provider_failure": null,
+    "usage": {
+      "completion_tokens": 669,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 399,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 5144,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 4041,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 5813
+    }
+  },
+  "review_attempts": 1,
+  "stage": "review1",
+  "translation_attempts": 1
+}

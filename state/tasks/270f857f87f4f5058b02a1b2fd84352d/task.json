@@ -5,7 +5,6 @@
   "autonomous_recovery": false,
   "base_html_sha256": null,
   "base_metadata_sha256": null,
-  "batch": "6ce64624b7c3496597aa03a0894aa4df",
   "campaign": "auto-725977ced2a7c5eebc4bb0c3fc8f43fbb49aa118d9149281493c80181b690ca7",
   "created_at": "2026-12-04T11:24:16+00:00",
   "events": [
@@ -28,10 +27,53 @@
         },
         "total_tokens": 4021
       }
+    },
+    {
+      "model": "gpt-6-luna",
+      "stage": "review1",
+      "usage": {
+        "completion_tokens": 767,
+        "completion_tokens_details": {
+          "accepted_prediction_tokens": 0,
+          "audio_tokens": 0,
+          "reasoning_tokens": 428,
+          "rejected_prediction_tokens": 0
+        },
+        "prompt_tokens": 4375,
+        "prompt_tokens_details": {
+          "audio_tokens": 0,
+          "cache_write_tokens": 3272,
+          "cached_tokens": 1100
+        },
+        "total_tokens": 5142
+      }
     }
   ],
   "failure_kind": "structured_response",
-  "findings": [],
+  "findings": [
+    {
+      "location": "শেষের দীর্ঘ চিঠি, প্রথম অনুচ্ছেদ",
+      "severity": "minor",
+      "source_quote": "“had accumulated a library”",
+      "suggested_fix": "ব্যক্তিগত বইয়ের সংগ্রহ বোঝাতে “একটি গ্রন্থাগার গড়ে তুলেছিলাম” বদলে “বইয়ের একটি বড় সংগ্রহ গড়ে তুলেছিলাম” লিখুন।",
+      "translation_quote": "“একটি গ্রন্থাগার গড়ে তুলেছিলাম”"
+    },
+    {
+      "location": "পল গ্রাবারের অন্ত্যেষ্টিক্রিয়া-সংক্রান্ত চিঠি, প্রথম অনুচ্ছেদ",
+      "severity": "minor",
+      "source_quote": "“sound, serious literature”",
+      "suggested_fix": "এখানে “sound” অর্থ নির্ভরযোগ্য বা সুস্থ—“বিশুদ্ধ” নয়। লিখুন, যেমন: “নির্ভরযোগ্য ও গম্ভীর সাহিত্য”।",
+      "translation_quote": "“বিশুদ্ধ ও গম্ভীর সাহিত্য”"
+    },
+    {
+      "location": "পল গ্রাবারের অন্ত্যেষ্টিক্রিয়া-সংক্রান্ত চিঠি, প্রথম বাক্য",
+      "severity": "minor",
+      "source_quote": "“Please add my name to your mailing list.”",
+      "suggested_fix": "“আপনারদের” বদলে প্রমিত “আপনাদের” ব্যবহার করুন; যেমন: “অনুগ্রহ করে আপনাদের ডাক-প্রাপকের তালিকায় আমার নাম যোগ করুন।”",
+      "translation_quote": "“অনুগ্রহ করে আপনারদের ডাক-প্রাপকের তালিকায় আমার নাম যোগ করুন।”"
+    }
+  ],
+  "finished_at": "2026-12-10T07:23:27+00:00",
   "id": "270f857f87f4f5058b02a1b2fd84352d",
   "issue_id": "e4a7fc78-9aac-5bb1-9566-12c2a6c03eff",
   "language": "ben",
@@ -120,9 +162,11 @@
     }
   },
   "protected": false,
+  "quality_score": 96,
   "rejection_reason": "Audit the full candidate against the authoritative English and substantiate each finding",
   "review_attempts": 1,
   "review_model": "gpt-6-luna",
+  "review_model_actual": "gpt-6-luna",
   "source_snapshot": "state/sources/3842df32a1dac6cff56d8f48e70a41f1fc77e98f28a4ba92571336d9f56acd01.json",
   "stage": "review1",
   "stage_budget": {
@@ -138,7 +182,7 @@
     "total_reserved_usd": 0.08726,
     "version": 1
   },
-  "status": "in_batch",
+  "status": "complete",
   "translation_attempts": 1,
   "translation_key": "f41c7fe8203ac0a17151fa1ae865da3d8ae1ca44b64d6d3d6c5d2e53881e5796",
   "translation_model_actual": "gpt-6-luna"

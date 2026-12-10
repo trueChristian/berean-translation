@@ -1,0 +1,45 @@
+{
+  "provenance": {
+    "model": "gpt-6-luna",
+    "request_id": "8394e755-05f4-4a26-a10d-b203b909146e",
+    "response_id": "chatcmpl-EtSAAnNMWlRdDlrSwxZPy3X7BD3D1",
+    "usage": {
+      "completion_tokens": 720,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 443,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 1957,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 854,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 2677
+    }
+  },
+  "received_at": "2026-12-10T07:23:42+00:00",
+  "result": {
+    "findings": [
+      {
+        "location": "पहला अनुच्छेद",
+        "severity": "minor",
+        "source_quote": "“built small clefts here and there through the tunnel”",
+        "suggested_fix": "“सुरंग में जगह-जगह छोटे-छोटे खाँचे बनाए थे”",
+        "translation_quote": "“सुरंग में जगह-जगह छोटी-छोटी खाँचें बनाई थीं”"
+      },
+      {
+        "location": "तीसरा अनुच्छेद",
+        "severity": "minor",
+        "source_quote": "“he is sheltered by the Rock ‘that is higher than I,’ by the One who is the strong arm, and the Savior who is mighty and willing to save.”",
+        "suggested_fix": "“वह उस चट्टान की शरण में है ‘जो मुझसे ऊँची है’—उसकी, जिसकी भुजा बलवान है, और उस उद्धारकर्ता की, जो सामर्थी है और बचाने को तत्पर है।”",
+        "translation_quote": "“वह उस चट्टान की शरण में है ‘जो मुझसे ऊँची है,’ उस बलवान भुजा वाले के द्वारा, और उस उद्धारकर्ता के द्वारा जो सामर्थी है और बचाने को तत्पर है।”"
+      }
+    ],
+    "findings_complete": true,
+    "passed": true,
+    "score": 96
+  }
+}

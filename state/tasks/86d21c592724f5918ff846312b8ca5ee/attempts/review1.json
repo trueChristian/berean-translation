@@ -1,0 +1,32 @@
+{
+  "received_at": "2026-12-10T07:24:03+00:00",
+  "response": {
+    "content": "{\"findings\":[{\"location\":\"Subtitle; paragraphs 6–8, 10, 13, 18, 22; Myth 7 heading and paragraph; paragraph before James 5:13–16\",\"severity\":\"major\",\"source_quote\":\"“Medical, Natural, or Supernatural”; “the supernatural”; “supernatural remedies”; “a supernatural therapy”; “a supernatural therapy that falls outside of Biblical guidelines”\",\"suggested_fix\":\"Replace “kimiujiza” in these references to the article’s supernatural category with a contextually clear rendering such as “ya nguvu zisizo za kawaida (za kiroho),” preserving the source’s distinction between natural and supernatural health practices.\",\"translation_quote\":\"“Ya Kitabibu, ya Asili, au ya Kimiujiza”; “la kimiujiza”; “tiba za kimiujiza”; “tiba ya kimiujiza”\"} ,{\"location\":\"Myth 7 paragraph\",\"severity\":\"minor\",\"source_quote\":\"“Most of these remedies will work even without prayer”\",\"suggested_fix\":\"Change “Zaidi ya tiba hizi” to “Nyingi ya tiba hizi” or “Tiba hizi nyingi” to convey “most,” not “more than.”\",\"translation_quote\":\"“Zaidi ya tiba hizi zitafanya kazi hata bila maombi”\"}],\"findings_complete\":true,\"passed\":false,\"score\":89}",
+    "content_bytes": 1192,
+    "content_evidence_truncated": false,
+    "content_sha256": "d4ca3ad1cf72a586f9a891c8e4215c3df9c95dcae405e68d823b857e5f6f0c03",
+    "finish_reason": "stop",
+    "model": "gpt-6-luna",
+    "outcome": "structured_response",
+    "provider_failure": null,
+    "usage": {
+      "completion_tokens": 808,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 512,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 8780,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 7677,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 9588
+    }
+  },
+  "review_attempts": 1,
+  "stage": "review1",
+  "translation_attempts": 1
+}

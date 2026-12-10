@@ -1,0 +1,32 @@
+{
+  "received_at": "2026-12-10T07:23:40+00:00",
+  "response": {
+    "content": "{\"findings\":[{\"location\":\"HTML, deuxième paragraphe de la citation\",\"severity\":\"minor\",\"source_quote\":\"Dreadful it is to fall into the hands of the living God.\",\"suggested_fix\":\"Il est terrible de tomber entre les mains du Dieu vivant.\",\"translation_quote\":\"Terrible est le fait de tomber entre les mains du Dieu vivant.\"}],\"findings_complete\":true,\"passed\":true,\"score\":98}",
+    "content_bytes": 375,
+    "content_evidence_truncated": false,
+    "content_sha256": "fb9a8d43b14958f51114dc85baefd641ecadb0860a34c7b701e97173d0cd34fd",
+    "finish_reason": "stop",
+    "model": "gpt-6-luna",
+    "outcome": "structured_response",
+    "provider_failure": null,
+    "usage": {
+      "completion_tokens": 499,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 398,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 1753,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 650,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 2252
+    }
+  },
+  "review_attempts": 1,
+  "stage": "review1",
+  "translation_attempts": 1
+}

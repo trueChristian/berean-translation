@@ -1,0 +1,32 @@
+{
+  "received_at": "2026-12-10T07:24:00+00:00",
+  "response": {
+    "content": "{\"findings\":[{\"location\":\"Testimonio de Kathleen, párrafo sobre Mark y los hijos\",\"severity\":\"major\",\"source_quote\":\"We had two children.\",\"suggested_fix\":\"We had two daughters.\",\"translation_quote\":\"Tuvimos dos hijos.\"},{\"location\":\"Testimonio de Kathleen, párrafo sobre su búsqueda en la librería\",\"severity\":\"major\",\"source_quote\":\"I nearly wore those tapes out over the next year of my seeking God\",\"suggested_fix\":\"Casi desgasté esas cintas durante el año siguiente mientras buscaba a Dios.\" ,\"translation_quote\":\"Casi desgasté esas cintas durante el año siguiente, mientras buscaba a Dios\"}],\"findings_complete\":true,\"passed\":false,\"score\":93}",
+    "content_bytes": 657,
+    "content_evidence_truncated": false,
+    "content_sha256": "43919c60494ebe5915c7c98534f67605615d315ea0ef44eccb07351d13407788",
+    "finish_reason": "stop",
+    "model": "gpt-6-luna",
+    "outcome": "structured_response",
+    "provider_failure": null,
+    "usage": {
+      "completion_tokens": 157,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 0,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 14410,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 13307,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 14567
+    }
+  },
+  "review_attempts": 1,
+  "stage": "review1",
+  "translation_attempts": 1
+}

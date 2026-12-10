@@ -1,0 +1,21 @@
+{
+  "findings": [
+    {
+      "location": "Poem, stanza beginning “To Jesus they perform’d their vows”",
+      "severity": "minor",
+      "source_quote": "“They joyfully conspired to raise / Their ceaseless sacrifice of praise.”",
+      "suggested_fix": "«De gikk med glede sammen om / å bringe sitt uopphørlige lovprisningsoffer.»",
+      "translation_quote": "«De gledet seg over å samle seg om / Sitt uopphørlige lovprisningsoffer.»"
+    },
+    {
+      "location": "Poem, stanza beginning “O find them out some calm recess”",
+      "severity": "minor",
+      "source_quote": "“And hide and feed ‘the woman’ there.”",
+      "suggested_fix": "«Og skjul og fø kvinnen der.»",
+      "translation_quote": "«Og skjul og fø de «kvinnen» der.»"
+    }
+  ],
+  "outcome": "quality_pass",
+  "reason": null,
+  "stage": "review1"
+}

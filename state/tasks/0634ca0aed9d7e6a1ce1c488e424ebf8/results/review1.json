@@ -1,0 +1,38 @@
+{
+  "provenance": {
+    "model": "gpt-6-luna",
+    "request_id": "27f18be7-a22c-42c5-b4d0-4ad8481f09f2",
+    "response_id": "chatcmpl-EtSA5sd0hj4VKUTEMSex9T9ayiKXi",
+    "usage": {
+      "completion_tokens": 565,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 471,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 4032,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 2929,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 4597
+    }
+  },
+  "received_at": "2026-12-10T07:23:13+00:00",
+  "result": {
+    "findings": [
+      {
+        "location": "HTML, paragraph 2",
+        "severity": "minor",
+        "source_quote": "we have been in the opposite ditch",
+        "suggested_fix": "På sistone har vi snarare hamnat i det motsatta diket.",
+        "translation_quote": "På sistone har vi snarare hamnat i den motsatta diket."
+      }
+    ],
+    "findings_complete": true,
+    "passed": true,
+    "score": 99
+  }
+}

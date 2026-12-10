@@ -1,0 +1,32 @@
+{
+  "received_at": "2026-12-10T07:24:09+00:00",
+  "response": {
+    "content": "{\"findings\":[{\"location\":\"title\",\"severity\":\"major\",\"source_quote\":\"The Inconvenient Revival\",\"suggested_fix\":\"Uamsho Unaosumbua\",\"translation_quote\":\"Uamsho Usiofaa\"},{\"location\":\"Paragraph beginning “As the church leaders discussed who should preach...”\",\"severity\":\"major\",\"source_quote\":\"“If we truly seek the Lord for revival and take the condition of our churches seriously, we will become desperate.”\",\"suggested_fix\":\"“Tukimtafuta Bwana kwa dhati ili apate kuleta uamsho na tukichukulia kwa uzito hali ya makanisa yetu, tutakuwa na hamu kubwa ya uamsho.”\",\"translation_quote\":\"“Tukimtafuta Bwana kwa dhati ili apate kuleta uamsho na tukichukulia kwa uzito hali ya makanisa yetu, tutakata tamaa.”\"},{\"location\":\"Paragraph beginning “The American church has been deceived...”\",\"severity\":\"major\",\"source_quote\":\"“Pray for a man of God who will come and sacrifice his reputation and ego...”\",\"suggested_fix\":\"“Ombeni Mungu amlete mtu wake atakayehatarisha sifa yake na kujikana majivuno yake, na kuhubiri ukweli kuhusu hali ya makanisa yetu.”\",\"translation_quote\":\"“Ombeni Mungu amlete mtu wake atakayejitoa mhanga kwa ajili ya sifa na majivuno yake, na kuhubiri ukweli kuhusu hali ya makanisa yetu.”\"},{\"location\":\"Paragraph beginning “As I pastored the church in Haiti...”\",\"severity\":\"major\",\"source_quote\":\"“If you’re not tired of your sin and want to walk away from it forever, you can’t return.”\",\"suggested_fix\":\"“Ikiwa hujachoshwa na dhambi yako na unataka kuiacha milele, huwezi kurudi.”\",\"translation_quote\":\"“Ikiwa hujachoshwa na dhambi yako na hutaki kuiacha milele, huwezi kurudi.”\"}],\"findings_complete\":true,\"passed\":false,\"score\":84}",
+    "content_bytes": 1706,
+    "content_evidence_truncated": false,
+    "content_sha256": "56dd166c5742f0084d325a5d901e39b85363cf6822b80d58a5d81c713d8eb65a",
+    "finish_reason": "stop",
+    "model": "gpt-6-luna",
+    "outcome": "structured_response",
+    "provider_failure": null,
+    "usage": {
+      "completion_tokens": 1412,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 967,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 7288,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 6185,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 8700
+    }
+  },
+  "review_attempts": 1,
+  "stage": "review1",
+  "translation_attempts": 1
+}

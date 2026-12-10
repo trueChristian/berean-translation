@@ -1,0 +1,45 @@
+{
+  "provenance": {
+    "model": "gpt-6-luna",
+    "request_id": "6d87e1d7-1e0a-4603-b01e-0498b1d60d37",
+    "response_id": "chatcmpl-EtS9UihF8CoSb5WGvjIVp3szSDfOQ",
+    "usage": {
+      "completion_tokens": 706,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 512,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 3781,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 2678,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 4487
+    }
+  },
+  "received_at": "2026-12-10T07:23:30+00:00",
+  "result": {
+    "findings": [
+      {
+        "location": "Paragraph 1",
+        "severity": "major",
+        "source_quote": "“over $2.5 trillion from Communist China”",
+        "suggested_fix": "Replace «2,5 trilioni» with «2,5 bilioni» or «2.500 miliardi» to preserve the English amount.",
+        "translation_quote": "«oltre 2,5 trilioni di dollari dalla Cina comunista»"
+      },
+      {
+        "location": "Deuteronomy quotation",
+        "severity": "minor",
+        "source_quote": "“their grapes are grapes of gall, their clusters are bitter”",
+        "suggested_fix": "For closer correspondence, render this as «i loro acini sono acini velenosi, i loro grappoli sono amari».",
+        "translation_quote": "«i loro grappoli sono grappoli velenosi, i loro acini sono amari»"
+      }
+    ],
+    "findings_complete": true,
+    "passed": false,
+    "score": 90
+  }
+}

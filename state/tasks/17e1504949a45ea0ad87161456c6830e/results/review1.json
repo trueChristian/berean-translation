@@ -1,0 +1,38 @@
+{
+  "provenance": {
+    "model": "gpt-6-luna",
+    "request_id": "37fb8283-9165-4333-818d-9464c13ec00f",
+    "response_id": "chatcmpl-EtS9TltYEPThVw7bsjANkpQVcT01i",
+    "usage": {
+      "completion_tokens": 583,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 512,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 3382,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 2279,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 3965
+    }
+  },
+  "received_at": "2026-12-10T07:23:20+00:00",
+  "result": {
+    "findings": [
+      {
+        "location": "title",
+        "severity": "minor",
+        "source_quote": "In the Image of Christ",
+        "suggested_fix": "基督的形象",
+        "translation_quote": "效法基督的形象"
+      }
+    ],
+    "findings_complete": true,
+    "passed": true,
+    "score": 98
+  }
+}

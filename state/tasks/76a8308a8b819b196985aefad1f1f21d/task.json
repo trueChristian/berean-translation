@@ -5,7 +5,6 @@
   "autonomous_recovery": false,
   "base_html_sha256": null,
   "base_metadata_sha256": null,
-  "batch": "6ce64624b7c3496597aa03a0894aa4df",
   "campaign": "auto-725977ced2a7c5eebc4bb0c3fc8f43fbb49aa118d9149281493c80181b690ca7",
   "created_at": "2026-12-04T11:24:15+00:00",
   "events": [
@@ -28,10 +27,52 @@
         },
         "total_tokens": 16454
       }
+    },
+    {
+      "model": "gpt-6-luna",
+      "stage": "review1",
+      "usage": {
+        "completion_tokens": 956,
+        "completion_tokens_details": {
+          "accepted_prediction_tokens": 0,
+          "audio_tokens": 0,
+          "reasoning_tokens": 630,
+          "rejected_prediction_tokens": 0
+        },
+        "prompt_tokens": 16779,
+        "prompt_tokens_details": {
+          "audio_tokens": 0,
+          "cache_write_tokens": 15676,
+          "cached_tokens": 1100
+        },
+        "total_tokens": 17735
+      }
     }
   ],
   "failure_kind": "structured_response",
-  "findings": [],
+  "findings": [
+    {
+      "location": "Opening paragraphs; also recurring phrase in the Isaiah 61 reflection, conclusion, and final question",
+      "severity": "major",
+      "source_quote": "“good spell” ... “good news”",
+      "suggested_fix": "Translate the recurring phrase into Arabic throughout (for example, «بشرى» or «خبر سار»), including where the article explicitly explains the wordplay; do not leave the substantive phrase in English.",
+      "translation_quote": "«good spell» ... «أخبار سارة»"
+    },
+    {
+      "location": "The problem, paragraph beginning “But … God knew man was unable…”",
+      "severity": "major",
+      "source_quote": "“God submitted man in hope and began to share promises”",
+      "suggested_fix": "Revise to convey that God subjected humanity while giving hope, for example: «أخضع الله الإنسان، لكنه فعل ذلك على رجاء، وبدأ يعلن وعودًا...»",
+      "translation_quote": "«لكن الله أخضع الإنسان للرجاء وبدأ يعلن وعودًا»"
+    },
+    {
+      "location": "Final bold paragraph",
+      "severity": "minor",
+      "source_quote": "“Have you let the Messiah speak to you His law”",
+      "suggested_fix": "Use natural Arabic object pronouns: «هل سمحتَ للمسيح أن يكلمك بشريعته ... وأن يعيدك إلى الله...»",
+      "translation_quote": "«هل سمحتَ أنت للمسيح أن يكلم أنت بشريعته ... وأن يعيد أنت إلى الله»"
+    }
+  ],
   "id": "76a8308a8b819b196985aefad1f1f21d",
   "issue_id": "e0397047-e2ff-4ec0-bacc-8c286b979f15",
   "language": "ara",
@@ -120,11 +161,13 @@
     }
   },
   "protected": false,
+  "quality_score": 89,
   "rejection_reason": "Audit the full candidate against the authoritative English and substantiate each finding",
   "review_attempts": 1,
   "review_model": "gpt-6-luna",
+  "review_model_actual": "gpt-6-luna",
   "source_snapshot": "state/sources/12290482bca645d6f8bc4eea6d4df854e1f95971442fe7d913464a016011f291.json",
-  "stage": "review1",
+  "stage": "correct",
   "stage_budget": {
     "initial_stage": "translate",
     "max_candidate_bytes": 120000,
@@ -138,7 +181,7 @@
     "total_reserved_usd": 0.132098,
     "version": 1
   },
-  "status": "in_batch",
+  "status": "queued",
   "translation_attempts": 1,
   "translation_key": "cfa317479a3174d1f89fcaa3912b0afaf1faff4de61f2e77ec373d84b4d0090a",
   "translation_model_actual": "gpt-6-luna"

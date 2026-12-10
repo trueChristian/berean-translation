@@ -1,0 +1,32 @@
+{
+  "received_at": "2026-12-10T07:23:19+00:00",
+  "response": {
+    "content": "{\"findings\":[{\"location\":\"Paragraph 12, Scripture quotation\",\"severity\":\"minor\",\"source_quote\":\"“Be sure your sin will find you out”\",\"suggested_fix\":\"Överväg en idiomatisk formulering som ”Var säkra på att er synd kommer att avslöja er” för att tydligare återge att synden kommer att bli upptäckt.\",\"translation_quote\":\"”Var säkra på att er synd ska finna er”\"},{\"location\":\"Sista stycket\",\"severity\":\"minor\",\"source_quote\":\"he firmly decided he was done with being dishonest\",\"suggested_fix\":\"Byt till exempel till ”så han bestämde sig bestämt för att sluta vara oärlig” endast om redundansen omformuleras, exempelvis ”så han bestämde sig för att aldrig mer vara oärlig”.\",\"translation_quote\":\"så han bestämde sig bestämt för att sluta vara oärlig\"}],\"findings_complete\":true,\"passed\":true,\"score\":98}",
+    "content_bytes": 847,
+    "content_evidence_truncated": false,
+    "content_sha256": "21413826f3e30f074a9f9808d839f35b21a2497408d6c5951385f3561d0f210d",
+    "finish_reason": "stop",
+    "model": "gpt-6-luna",
+    "outcome": "structured_response",
+    "provider_failure": null,
+    "usage": {
+      "completion_tokens": 710,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 487,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 3786,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 2683,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 4496
+    }
+  },
+  "review_attempts": 1,
+  "stage": "review1",
+  "translation_attempts": 1
+}

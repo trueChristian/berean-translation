@@ -1,0 +1,32 @@
+{
+  "received_at": "2026-12-10T07:23:12+00:00",
+  "response": {
+    "content": "{\"findings\":[{\"location\":\"HTML list, Psalm 17:15b; repeated in the “Unzufriedenheit” paragraph\",\"severity\":\"major\",\"source_quote\":\"I will be satisfied when I awake with Thy likeness.\",\"suggested_fix\":\"<em><strong>Ich will</strong> zufrieden sein, wenn ich erwache und dir gleich bin.</em>\",\"translation_quote\":\"Ich will zufrieden sein, wenn ich erwache und dein Bild sehe.\"},{\"location\":\"“Unzufriedenheit,” Philippians 4:11 quotation\",\"severity\":\"major\",\"source_quote\":\"I have learned, in whatsoever state I am, therewith to be content\",\"suggested_fix\":\"<em>Ich sage das nicht, weil ich Mangel leide; denn ich habe gelernt, in welchem Zustand ich auch bin, zufrieden zu sein –Philipper 4,11.</em>\",\"translation_quote\":\"Ich sage das nicht, weil ich Mangel leide; denn ich habe gelernt, mit dem zufrieden zu sein, was ich habe –Philipper 4,11.\"}],\"findings_complete\":true,\"passed\":false,\"score\":92}",
+    "content_bytes": 908,
+    "content_evidence_truncated": false,
+    "content_sha256": "808760fc596ba3ba9afa5a30bc5b453917cc61ac6b58340751be7ef6e16c5de5",
+    "finish_reason": "stop",
+    "model": "gpt-6-luna",
+    "outcome": "structured_response",
+    "provider_failure": null,
+    "usage": {
+      "completion_tokens": 921,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 673,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 6707,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 5604,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 7628
+    }
+  },
+  "review_attempts": 1,
+  "stage": "review1",
+  "translation_attempts": 1
+}

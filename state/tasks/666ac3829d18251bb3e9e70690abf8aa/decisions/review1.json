@@ -1,0 +1,14 @@
+{
+  "findings": [
+    {
+      "location": "HTML, tweede alinea",
+      "severity": "major",
+      "source_quote": "we can not or will not lay it down at night",
+      "suggested_fix": "Vervang door: “<em>het niet kunnen</em> of <em>niet willen</em> neerleggen”.",
+      "translation_quote": "leggen we, nadat we het stuk de hele dag hebben gedragen, het ’s avonds <em>niet neer</em> of <em>willen we het niet neerleggen</em>"
+    }
+  ],
+  "outcome": "quality_rejection",
+  "reason": null,
+  "stage": "review1"
+}

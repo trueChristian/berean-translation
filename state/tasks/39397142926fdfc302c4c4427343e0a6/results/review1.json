@@ -1,0 +1,38 @@
+{
+  "provenance": {
+    "model": "gpt-6-luna",
+    "request_id": "7a0e9f0a-b437-490c-9291-ad7be9b229e3",
+    "response_id": "chatcmpl-EtS9SPGYGeeBx1Uf25V4fFvAPeHai",
+    "usage": {
+      "completion_tokens": 611,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 512,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 4087,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 2984,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 4698
+    }
+  },
+  "received_at": "2026-12-10T07:23:34+00:00",
+  "result": {
+    "findings": [
+      {
+        "location": "HTML, quoted letter, paragraph beginning “Please add my name”",
+        "severity": "minor",
+        "source_quote": "“sound, serious literature”",
+        "suggested_fix": "«здравое, серьёзное назидательное чтение»",
+        "translation_quote": "«здравомысленная, серьёзная литература»"
+      }
+    ],
+    "findings_complete": true,
+    "passed": true,
+    "score": 97
+  }
+}

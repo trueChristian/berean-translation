@@ -1,0 +1,32 @@
+{
+  "received_at": "2026-12-10T07:23:37+00:00",
+  "response": {
+    "content": "{\"findings\":[{\"location\":\"시의 9연, 3행\",\"severity\":\"major\",\"source_quote\":\"Your stronger proofs divinely give, / And show me where the Christians live.\",\"suggested_fix\":\"더 강력한 증거를 보여 주고, / 그리스도인들이 사는 곳을 내게 보여 다오.\",\"translation_quote\":\"더 확실한 증거를 / 하나님께서 주셨음을 보이고, 그리스도인들이 사는 곳을 내게 보여 다오.\"},{\"location\":\"시의 3연, 3행\",\"severity\":\"minor\",\"source_quote\":\"They claim’d the grace, through Jesus given;\",\"suggested_fix\":\"예수께서 주신 은혜를 붙들었네.\",\"translation_quote\":\"예수께서 주신 은혜를 구했고,\"}],\"findings_complete\":true,\"passed\":false,\"score\":92}",
+    "content_bytes": 715,
+    "content_evidence_truncated": false,
+    "content_sha256": "8f9a6f116d95c75dbf6e16b25fd71416d3d88c848d583cba92e9e4979ee1827f",
+    "finish_reason": "stop",
+    "model": "gpt-6-luna",
+    "outcome": "structured_response",
+    "provider_failure": null,
+    "usage": {
+      "completion_tokens": 711,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 512,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 5080,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 3977,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 5791
+    }
+  },
+  "review_attempts": 1,
+  "stage": "review1",
+  "translation_attempts": 1
+}

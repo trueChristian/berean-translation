@@ -1,0 +1,14 @@
+{
+  "findings": [
+    {
+      "location": "پہلا، دوسرا، تیسرا، چوتھا اور پانچواں پیراگراف؛ ہر جگہ جہاں “castaway” آیا ہے",
+      "severity": "major",
+      "source_quote": "“I myself should be a castaway”; “he might himself be a castaway”; “I may yet be a castaway”; “I, too, am to be a castaway”; “you are already a castaway.”",
+      "suggested_fix": "ان تمام مقامات پر “نامقبول ٹھہروں/ٹھہرے/ٹھہر چکے ہوں” کی جگہ سیاق کے مطابق “مسترد کیا جاؤں” یا “نااہل قرار پاؤں” استعمال کریں، تاکہ خدا کے ہاں مسترد یا نااہل قرار پانے کا مفہوم واضح رہے۔",
+      "translation_quote": "“میں خود نامقبول ٹھہروں”؛ “وہ خود نامقبول نہ ٹھہرے”؛ “شاید میں آخرکار نامقبول ٹھہروں”؛ “میں بھی نامقبول ٹھہروں”؛ “آپ پہلے ہی نامقبول ٹھہر چکے ہوں”"
+    }
+  ],
+  "outcome": "quality_rejection",
+  "reason": null,
+  "stage": "review1"
+}

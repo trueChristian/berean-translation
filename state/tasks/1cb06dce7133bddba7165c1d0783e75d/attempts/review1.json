@@ -1,0 +1,32 @@
+{
+  "received_at": "2026-12-10T07:23:22+00:00",
+  "response": {
+    "content": "{\"findings\":[{\"location\":\"Reflexiones finales, último párrafo\",\"severity\":\"major\",\"source_quote\":\"“so that what is lame . . . may be healed” (Hebrews 12:12–13 ESV)\",\"suggested_fix\":\"Reemplace «para que lo cojo no se salga del camino, sino que sea sanado» por «para que lo cojo... sea sanado», conservando la elipsis del original sin añadir una idea ajena al pasaje citado.\",\"translation_quote\":\"«para que lo cojo no se salga del camino, sino que sea sanado» (Hebreos 12:12–13 ESV)\"}],\"findings_complete\":true,\"passed\":false,\"score\":92}",
+    "content_bytes": 552,
+    "content_evidence_truncated": false,
+    "content_sha256": "59e52b1886d0f6d24007c12cafdb5162cd7458555b27c9e124f361ae13ac7a57",
+    "finish_reason": "stop",
+    "model": "gpt-6-luna",
+    "outcome": "structured_response",
+    "provider_failure": null,
+    "usage": {
+      "completion_tokens": 665,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 498,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 8850,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 7747,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 9515
+    }
+  },
+  "review_attempts": 1,
+  "stage": "review1",
+  "translation_attempts": 1
+}

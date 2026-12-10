@@ -1,0 +1,38 @@
+{
+  "provenance": {
+    "model": "gpt-6-luna",
+    "request_id": "9f947e67-0d3e-4843-98c4-52dc203ae438",
+    "response_id": "chatcmpl-EtS9NE18rDOST9IgsOyXdOABHqa7D",
+    "usage": {
+      "completion_tokens": 577,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 497,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 4591,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 3488,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 5168
+    }
+  },
+  "received_at": "2026-12-10T07:23:34+00:00",
+  "result": {
+    "findings": [
+      {
+        "location": "Poem, line 2",
+        "severity": "minor",
+        "source_quote": "for the revival of homes",
+        "suggested_fix": "für die Erweckung der Familien",
+        "translation_quote": "für die Erneuerung der Familien"
+      }
+    ],
+    "findings_complete": true,
+    "passed": true,
+    "score": 98
+  }
+}

@@ -1,0 +1,21 @@
+{
+  "findings": [
+    {
+      "location": "HTML, first stanza, line 4",
+      "severity": "minor",
+      "source_quote": "Are in that burden stowed",
+      "suggested_fix": "Zitten in die last opgeborgen",
+      "translation_quote": "Zijn in die last gepakt"
+    },
+    {
+      "location": "HTML, third stanza, line 3",
+      "severity": "minor",
+      "source_quote": "For child, when they are lifted",
+      "suggested_fix": "Want kind, wanneer ze worden opgeheven",
+      "translation_quote": "Want kind, als die zijn losgelaten"
+    }
+  ],
+  "outcome": "complete",
+  "reason": null,
+  "stage": "terminal"
+}

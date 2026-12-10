@@ -1,0 +1,32 @@
+{
+  "received_at": "2026-12-10T07:23:20+00:00",
+  "response": {
+    "content": "{\"findings\":[{\"location\":\"Letter, paragraph beginning “Oh, please, please”\",\"severity\":\"minor\",\"source_quote\":\"Assure your hearts because of Him.\",\"suggested_fix\":\"Stel julle harte ter wille van Hom gerus.\",\"translation_quote\":\"Gee julle harte gerusstelling ter wille van Hom.\"},{\"location\":\"Introduction, paragraph beginning “John was a minister”\",\"severity\":\"minor\",\"source_quote\":\"the people of his birth\",\"suggested_fix\":\"die mense onder wie hy gebore is\",\"translation_quote\":\"die mense van sy geboorteherkoms\"}],\"findings_complete\":true,\"passed\":true,\"score\":97}",
+    "content_bytes": 575,
+    "content_evidence_truncated": false,
+    "content_sha256": "a53201c1002f29614769458bc675aa9f8767b574b3c9af53811b38a3e97f15ef",
+    "finish_reason": "stop",
+    "model": "gpt-6-luna",
+    "outcome": "structured_response",
+    "provider_failure": null,
+    "usage": {
+      "completion_tokens": 951,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 802,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 3908,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 2805,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 4859
+    }
+  },
+  "review_attempts": 1,
+  "stage": "review1",
+  "translation_attempts": 1
+}

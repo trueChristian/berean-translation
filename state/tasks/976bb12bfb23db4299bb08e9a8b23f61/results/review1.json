@@ -1,0 +1,45 @@
+{
+  "provenance": {
+    "model": "gpt-6-luna",
+    "request_id": "228d89f0-0853-47ef-ac8a-3480450ecf06",
+    "response_id": "chatcmpl-EtSAqr4WLSCXntheXxuTdyUCKwN1L",
+    "usage": {
+      "completion_tokens": 723,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 496,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 4511,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 3408,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 5234
+    }
+  },
+  "received_at": "2026-12-10T07:24:10+00:00",
+  "result": {
+    "findings": [
+      {
+        "location": "HTML list, Psalm 27:5 quotation",
+        "severity": "major",
+        "source_quote": "“In the time of trouble He shall hide me in His pavilion; in the secret of his tabernacle shall he hide me.”",
+        "suggested_fix": "将第一分句改为“我遭遇患难时，他必把我藏在他的亭子里；在他帐幕的隐密处把我藏起来。”，保留“亭子里”这一意象。",
+        "translation_quote": "“我遭遇患难，他必暗暗地保守我；在他帐幕的隐密处把我藏起来。”"
+      },
+      {
+        "location": "第二张图片的 alt 文本",
+        "severity": "minor",
+        "source_quote": "A hen sitting with chicks on a nest",
+        "suggested_fix": "改为“母鸡坐在巢上，陪着小鸡”。",
+        "translation_quote": "母鸡与 nest 上的小鸡待在一起"
+      }
+    ],
+    "findings_complete": true,
+    "passed": false,
+    "score": 92
+  }
+}

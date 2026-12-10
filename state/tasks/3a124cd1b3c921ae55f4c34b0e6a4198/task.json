@@ -5,7 +5,6 @@
   "autonomous_recovery": false,
   "base_html_sha256": null,
   "base_metadata_sha256": null,
-  "batch": "6ce64624b7c3496597aa03a0894aa4df",
   "campaign": "auto-725977ced2a7c5eebc4bb0c3fc8f43fbb49aa118d9149281493c80181b690ca7",
   "created_at": "2026-12-04T11:24:16+00:00",
   "events": [
@@ -28,10 +27,66 @@
         },
         "total_tokens": 5882
       }
+    },
+    {
+      "model": "gpt-6-luna",
+      "stage": "review1",
+      "usage": {
+        "completion_tokens": 582,
+        "completion_tokens_details": {
+          "accepted_prediction_tokens": 0,
+          "audio_tokens": 0,
+          "reasoning_tokens": 0,
+          "rejected_prediction_tokens": 0
+        },
+        "prompt_tokens": 6236,
+        "prompt_tokens_details": {
+          "audio_tokens": 0,
+          "cache_write_tokens": 5133,
+          "cached_tokens": 1100
+        },
+        "total_tokens": 6818
+      }
     }
   ],
   "failure_kind": "structured_response",
-  "findings": [],
+  "findings": [
+    {
+      "location": "פסקה 3, הציטוט מדברי אלישע",
+      "severity": "major",
+      "source_quote": "“Where is the Lord God of Elijah!?”",
+      "suggested_fix": "„אֵי ה׳ אֱלֹהֵי אֵלִיָּהוּ?”",
+      "translation_quote": "„אֵי אֱלֹהֵי אֵלִיָּהוּ?”"
+    },
+    {
+      "location": "פסקה 3, תיאור הרוח הכפולה",
+      "severity": "major",
+      "source_quote": "“This first demonstration of the double portion of the spirit of Elijah”",
+      "suggested_fix": "„ההתגלות הראשונה הזאת של פי שניים מרוחו של אליהו”",
+      "translation_quote": "„ההתגלות הראשונה הזאת של חלק כפול מרוחו של אליהו”"
+    },
+    {
+      "location": "פסקה 17, דברי ואן דייק על השקפתו",
+      "severity": "major",
+      "source_quote": "“So I am just a meliorist, believing that He wills to make the world better”",
+      "suggested_fix": "„לכן אני פשוט מאמין בשיפור הדרגתי, ומאמין שהוא רוצה להפוך את העולם לטוב יותר”",
+      "translation_quote": "„לכן אני פשוט מאמין שהמצב יכול להשתפר, מאמין שהוא רוצה להפוך את העולם לטוב יותר”"
+    },
+    {
+      "location": "פסקה 22, תיאור היצירה המוזיקלית",
+      "severity": "major",
+      "source_quote": "“The only music that could match the splendor of these words was this moving piece from Ludwig van Beethoven’s Ninth Symphony.”",
+      "suggested_fix": "„המוזיקה היחידה שיכלה להשתוות להדרן של המילים האלה הייתה היצירה המרגשת הזאת מתוך הסימפוניה התשיעית של לודוויג ואן בטהובן.”",
+      "translation_quote": "„היצירה המרגשת הזאת, מתוך הסימפוניה התשיעית של לודוויג ואן בטהובן, הייתה המוזיקה היחידה שיכלה להשתוות להדרן של המילים האלה.”"
+    },
+    {
+      "location": "כיתוב התמונה השנייה, פסקה אחרונה",
+      "severity": "minor",
+      "source_quote": "“The published four-stanza shape-note score”",
+      "suggested_fix": "„התווים המודפסים של המזמור ‘שמחים, שמחים, אנו מעריצים אותך’ בארבעה בתים, בשיטת תווי הצורה”",
+      "translation_quote": "„התווים המודפסים של המזמור ‘שמחים, שמחים, אנו מעריצים אותך’ בארבעה בתים, בתווי צורה”"
+    }
+  ],
   "id": "3a124cd1b3c921ae55f4c34b0e6a4198",
   "issue_id": "e0ce36a8-9040-4c54-94ea-6db6d0dcd0b7",
   "language": "heb",
@@ -120,11 +175,13 @@
     }
   },
   "protected": false,
+  "quality_score": 90,
   "rejection_reason": "Audit the full candidate against the authoritative English and substantiate each finding",
   "review_attempts": 1,
   "review_model": "gpt-6-luna",
+  "review_model_actual": "gpt-6-luna",
   "source_snapshot": "state/sources/0437db6cc1db869b331a5392207e00d8ec01408bcec23bf43a9edacef0057aba.json",
-  "stage": "review1",
+  "stage": "correct",
   "stage_budget": {
     "initial_stage": "translate",
     "max_candidate_bytes": 120000,
@@ -138,7 +195,7 @@
     "total_reserved_usd": 0.08841,
     "version": 1
   },
-  "status": "in_batch",
+  "status": "queued",
   "translation_attempts": 1,
   "translation_key": "eed2c8bf93aeb5a52905d52c3e22299274130809c8a7fdf4a1b3abc03a373a6b",
   "translation_model_actual": "gpt-6-luna"

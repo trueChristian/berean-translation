@@ -1,0 +1,21 @@
+{
+  "findings": [
+    {
+      "location": "마지막 기도문, 첫 번째 성경 참조",
+      "severity": "major",
+      "source_quote": "“by Your Spirit (1 Co. 3.18)”",
+      "suggested_fix": "인쇄된 참조를 그대로 반영해 “(고린도전서 3:18)”로 수정하세요.",
+      "translation_quote": "“주님의 영으로 말미암아 … 변화되기를 원합니다(고린도후서 3:18).”"
+    },
+    {
+      "location": "이미지 대체 텍스트",
+      "severity": "minor",
+      "source_quote": "“A closed black Holy Bible with a ribbon bookmark”",
+      "suggested_fix": "‘덮여 있는’ 대신 성경이 닫혀 있음을 나타내도록 “리본 책갈피가 꽂힌 닫힌 검은색 성경”으로 수정하세요.",
+      "translation_quote": "“리본 책갈피가 꽂힌, 덮여 있는 검은색 성경”"
+    }
+  ],
+  "outcome": "quality_rejection",
+  "reason": null,
+  "stage": "review1"
+}

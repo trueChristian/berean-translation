@@ -1,0 +1,21 @@
+{
+  "findings": [
+    {
+      "location": "Paragraph beginning “Patrick Waldner shared on…”",
+      "severity": "major",
+      "source_quote": "The Transforming Power of The Living Word.",
+      "suggested_fix": "Replace “Nguvu Ib transformative ya Neno Hai” with “Nguvu Yenye Kubadilisha ya Neno Hai”.",
+      "translation_quote": "Nguvu Ib transformative ya Neno Hai."
+    },
+    {
+      "location": "Paragraph beginning “Brother Dale stressed…”",
+      "severity": "minor",
+      "source_quote": "Brother Dale’s message on brokenness stirred conviction in our hearts",
+      "suggested_fix": "Replace “ulichochea hatia ya dhambi mioyoni mwetu” with “ulichochea usadikisho mioyoni mwetu”.",
+      "translation_quote": "Ujumbe wa Ndugu Dale kuhusu kuvunjika ulichochea hatia ya dhambi mioyoni mwetu"
+    }
+  ],
+  "outcome": "quality_rejection",
+  "reason": null,
+  "stage": "review1"
+}

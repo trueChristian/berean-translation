@@ -1,0 +1,32 @@
+{
+  "received_at": "2026-12-10T07:23:42+00:00",
+  "response": {
+    "content": "{\"findings\":[{\"location\":\"HTML, paragraph beginning “If anything”\",\"severity\":\"minor\",\"source_quote\":\"we have been in the opposite ditch the last while\",\"suggested_fix\":\"אם כבר, בזמן האחרון היינו דווקא בבור השני.\",\"translation_quote\":\"בזמן האחרון היינו בבור ההפוך\"}],\"findings_complete\":true,\"passed\":true,\"score\":98}",
+    "content_bytes": 378,
+    "content_evidence_truncated": false,
+    "content_sha256": "1f935b8a99e12dd6ff381541cc04b9c87975cff2c651f1db455d236a2d7ceecd",
+    "finish_reason": "stop",
+    "model": "gpt-6-luna",
+    "outcome": "structured_response",
+    "provider_failure": null,
+    "usage": {
+      "completion_tokens": 605,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 512,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 4170,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 3067,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 4775
+    }
+  },
+  "review_attempts": 1,
+  "stage": "review1",
+  "translation_attempts": 1
+}

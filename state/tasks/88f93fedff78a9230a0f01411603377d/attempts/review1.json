@@ -1,0 +1,32 @@
+{
+  "received_at": "2026-12-10T07:24:05+00:00",
+  "response": {
+    "content": "{\"findings\":[{\"location\":\"Последняя строфа, строка 3\",\"severity\":\"major\",\"source_quote\":\"From hell and its terrors, Oh, flee while you may!\",\"suggested_fix\":\"Беги от ада и его ужасов, пока ещё можешь!\",\"translation_quote\":\"Беги из ада и от его ужасов, пока ещё можешь!\"}],\"findings_complete\":true,\"passed\":false,\"score\":94}",
+    "content_bytes": 410,
+    "content_evidence_truncated": false,
+    "content_sha256": "1cd1ae268732466b55d187a55d8b87e40564766e8c9802df053efac4f28a238f",
+    "finish_reason": "stop",
+    "model": "gpt-6-luna",
+    "outcome": "structured_response",
+    "provider_failure": null,
+    "usage": {
+      "completion_tokens": 846,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 735,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 2561,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 1458,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 3407
+    }
+  },
+  "review_attempts": 1,
+  "stage": "review1",
+  "translation_attempts": 1
+}

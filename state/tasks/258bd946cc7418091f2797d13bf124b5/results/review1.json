@@ -1,0 +1,38 @@
+{
+  "provenance": {
+    "model": "gpt-6-luna",
+    "request_id": "d5e5c49f-210d-4605-b44f-d8dd66e32d0a",
+    "response_id": "chatcmpl-EtSA5VOWO10dJDxtLvJdPGSeulvO4",
+    "usage": {
+      "completion_tokens": 755,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 658,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 2313,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 1210,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 3068
+    }
+  },
+  "received_at": "2026-12-10T07:23:26+00:00",
+  "result": {
+    "findings": [
+      {
+        "location": "Paragraph 4",
+        "severity": "minor",
+        "source_quote": "a man ever reaches his highest development",
+        "suggested_fix": "en människa någonsin når sin högsta utveckling",
+        "translation_quote": "en människa någonsin når sin fulla utveckling"
+      }
+    ],
+    "findings_complete": true,
+    "passed": true,
+    "score": 98
+  }
+}

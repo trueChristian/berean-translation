@@ -1,0 +1,32 @@
+{
+  "received_at": "2026-12-10T07:24:08+00:00",
+  "response": {
+    "content": "{\"findings\":[{\"location\":\"הפסקה המתחילה „הבשורה מלאה בתורות ובאזהרות מפני חומרנות”\",\"severity\":\"minor\",\"source_quote\":\"“everybody wrings their hands in our Plain churches”\",\"suggested_fix\":\"„כולם מתייסרים בכנסיות הקהילות האנבפטיסטיות שלנו”\",\"translation_quote\":\"„כולם מצקצקים בכנסיות הפשוטות שלנו”\"},{\"location\":\"הפסקה המתחילה „למה שלא תעשו מה שהאיש הזה עשה?”\",\"severity\":\"minor\",\"source_quote\":\"“what it will do for you”\",\"suggested_fix\":\"„תופתעו לגלות מה זה יעשה למענכם!”\",\"translation_quote\":\"„תופתעו לגלות מה זה יעשה למען כם!”\"},{\"location\":\"הפסקה המתחילה „יש סיבה לכך שבעת מותו של וסלי”\",\"severity\":\"minor\",\"source_quote\":\"“a tattered Bible”\",\"suggested_fix\":\"„ותנ״ך מרופט”\",\"translation_quote\":\"„כתנ״ך מרופט”\"}],\"findings_complete\":true,\"passed\":true,\"score\":97}",
+    "content_bytes": 1074,
+    "content_evidence_truncated": false,
+    "content_sha256": "3622f16be5b9a2e45fbdd1ded8ba52eb90bca56af5286dfdce31cef46a2690d7",
+    "finish_reason": "stop",
+    "model": "gpt-6-luna",
+    "outcome": "structured_response",
+    "provider_failure": null,
+    "usage": {
+      "completion_tokens": 1470,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 1195,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 26547,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 25444,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 28017
+    }
+  },
+  "review_attempts": 1,
+  "stage": "review1",
+  "translation_attempts": 1
+}

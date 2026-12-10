@@ -1,0 +1,32 @@
+{
+  "received_at": "2026-12-10T07:23:35+00:00",
+  "response": {
+    "content": "{\"findings\":[{\"location\":\"Третья строфа, строка 3\",\"severity\":\"minor\",\"source_quote\":\"For child, when they are lifted\",\"suggested_fix\":\"Дитя, когда их вознесёшь [к Богу],\",\"translation_quote\":\"Дитя, когда их отложишь,\"}],\"findings_complete\":true,\"passed\":true,\"score\":96}",
+    "content_bytes": 333,
+    "content_evidence_truncated": false,
+    "content_sha256": "fd8bcda9f9174024f4688c9fe6cde0421dad534750935aa0b02d9fff35661383",
+    "finish_reason": "stop",
+    "model": "gpt-6-luna",
+    "outcome": "structured_response",
+    "provider_failure": null,
+    "usage": {
+      "completion_tokens": 587,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 492,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 1971,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 868,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 2558
+    }
+  },
+  "review_attempts": 1,
+  "stage": "review1",
+  "translation_attempts": 1
+}

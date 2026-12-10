@@ -1,0 +1,38 @@
+{
+  "provenance": {
+    "model": "gpt-6-luna",
+    "request_id": "7e9a9e0d-6c29-46ad-b4fc-c09f2713a962",
+    "response_id": "chatcmpl-EtS9sST04LfVdI61ueks2LNX896UE",
+    "usage": {
+      "completion_tokens": 581,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 485,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 2559,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 1456,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 3140
+    }
+  },
+  "received_at": "2026-12-10T07:23:27+00:00",
+  "result": {
+    "findings": [
+      {
+        "location": "Poème, strophe 6, deuxième vers",
+        "severity": "major",
+        "source_quote": "For Satan and demons this only was planned.",
+        "suggested_fix": "Cela n’était destiné qu’à Satan et aux démons.",
+        "translation_quote": "C’est uniquement cela que Satan et les démons avaient préparé."
+      }
+    ],
+    "findings_complete": true,
+    "passed": false,
+    "score": 92
+  }
+}

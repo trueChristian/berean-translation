@@ -1,0 +1,38 @@
+{
+  "provenance": {
+    "model": "gpt-6-luna",
+    "request_id": "f7c47ef7-0f22-47b3-9f37-9d7cce7a13bf",
+    "response_id": "chatcmpl-EtS9XKO3f3gFlV5YNYUhlbjMumRFI",
+    "usage": {
+      "completion_tokens": 514,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 419,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 3648,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 2545,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 4162
+    }
+  },
+  "received_at": "2026-12-10T07:23:47+00:00",
+  "result": {
+    "findings": [
+      {
+        "location": "HTML, paragraph 2",
+        "severity": "minor",
+        "source_quote": "with his head on his desk with his arms around his head",
+        "suggested_fix": "com a cabeça sobre a carteira e os braços em volta da cabeça",
+        "translation_quote": "com a cabeça sobre a carteira e os braços ao redor dela"
+      }
+    ],
+    "findings_complete": true,
+    "passed": true,
+    "score": 98
+  }
+}

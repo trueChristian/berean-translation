@@ -1,0 +1,45 @@
+{
+  "provenance": {
+    "model": "gpt-6-luna",
+    "request_id": "baedb73c-1eea-4af6-bc7b-5d60818ebe12",
+    "response_id": "chatcmpl-EtSAByHhgT8BQHysRUW2Sq2HMkwvs",
+    "usage": {
+      "completion_tokens": 942,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 769,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 8198,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 7095,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 9140
+    }
+  },
+  "received_at": "2026-12-10T07:23:25+00:00",
+  "result": {
+    "findings": [
+      {
+        "location": "الخاتمة، الفقرة الأخيرة",
+        "severity": "major",
+        "source_quote": "Let us who have tasted of His workings fan the flame in our hearts",
+        "suggested_fix": "فلنؤجّج الجذوة في قلوبنا نحن الذين ذقنا عمله",
+        "translation_quote": "فلنُذْكِ جذوة الله في قلوبنا نحن الذين ذقنا عمله"
+      },
+      {
+        "location": "الخاتمة، الفقرة الأخيرة",
+        "severity": "minor",
+        "source_quote": "Let’s not lose our first love.",
+        "suggested_fix": "لئلا نفقد محبتنا الأولى.",
+        "translation_quote": "لنفعل ألا نفقد محبتنا الأولى."
+      }
+    ],
+    "findings_complete": true,
+    "passed": false,
+    "score": 92
+  }
+}

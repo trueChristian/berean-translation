@@ -1,0 +1,45 @@
+{
+  "provenance": {
+    "model": "gpt-6-luna",
+    "request_id": "c59ce8e7-7f57-4432-ac6a-aa756f78616d",
+    "response_id": "chatcmpl-EtS9X8oixCxNwsZKQ6nhECeXEglgx",
+    "usage": {
+      "completion_tokens": 479,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 349,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 1585,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 482,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 2064
+    }
+  },
+  "received_at": "2026-12-10T07:23:20+00:00",
+  "result": {
+    "findings": [
+      {
+        "location": "कविता, पहला पद",
+        "severity": "minor",
+        "source_quote": "To pleasure,",
+        "suggested_fix": "«आनंद से,» या «सुख से,»",
+        "translation_quote": "सुखभोग से,"
+      },
+      {
+        "location": "कविता, पहला पद",
+        "severity": "minor",
+        "source_quote": "the opinions of your peers.",
+        "suggested_fix": "«अपने साथियों की राय से।»",
+        "translation_quote": "अपने समवयस्कों की राय से।"
+      }
+    ],
+    "findings_complete": true,
+    "passed": true,
+    "score": 97
+  }
+}

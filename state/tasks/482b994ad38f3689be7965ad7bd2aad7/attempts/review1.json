@@ -1,0 +1,32 @@
+{
+  "received_at": "2026-12-10T07:23:40+00:00",
+  "response": {
+    "content": "{\"findings\":[{\"location\":\"第10段\",\"severity\":\"major\",\"source_quote\":\"It is nothing less than tapping into the power of Satan and his demonic forces.\",\"suggested_fix\":\"这无非是汲取撒但及其邪灵势力的力量。\",\"translation_quote\":\"这无非是接触撒但及其邪灵势力的能力。\"},{\"location\":\"迷思8引用，以弗所书5:11-12\",\"severity\":\"major\",\"source_quote\":\"“And have no fellowship with the unfruitful works of darkness, but rather reprove them.”\",\"suggested_fix\":\"“不要与黑暗无益的事有份，倒要责备这些事。”\",\"translation_quote\":\"“不要与黑暗无益的事有份，倒要责备行这事的人。”\"},{\"location\":\"列举非物质力量名称\",\"severity\":\"minor\",\"source_quote\":\"Vital Energy ... Vital Force ... Life Force\",\"suggested_fix\":\"生命能量<br>生命力<br>……<br>生命力量\",\"translation_quote\":\"生命能量<br>生命力<br>……<br>生命力\"}],\"findings_complete\":true,\"passed\":false,\"score\":91}",
+    "content_bytes": 979,
+    "content_evidence_truncated": false,
+    "content_sha256": "5fcecc70fbc78442dec84f3283c0e808d5b577c6c77950bae16db2aea77bcbe3",
+    "finish_reason": "stop",
+    "model": "gpt-6-luna",
+    "outcome": "structured_response",
+    "provider_failure": null,
+    "usage": {
+      "completion_tokens": 777,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 512,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 8091,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 6988,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 8868
+    }
+  },
+  "review_attempts": 1,
+  "stage": "review1",
+  "translation_attempts": 1
+}

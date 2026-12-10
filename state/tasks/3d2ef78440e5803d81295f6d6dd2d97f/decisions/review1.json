@@ -1,0 +1,14 @@
+{
+  "findings": [
+    {
+      "location": "본문, “The problem” 절의 구원 작전에 관한 문단",
+      "severity": "major",
+      "source_quote": "“The rescue was to occur later on in history, but God submitted man in hope”",
+      "suggested_fix": "“구원은 훗날 역사 속에서 이루어질 것이었지만, 하나님께서는 인간을 소망 가운데 복종시키시고…”",
+      "translation_quote": "“구원은 훗날 역사 속에서 이루어질 것이었지만, 하나님께서는 인간을 소망 가운데 두시고…”"
+    }
+  ],
+  "outcome": "quality_rejection",
+  "reason": null,
+  "stage": "review1"
+}

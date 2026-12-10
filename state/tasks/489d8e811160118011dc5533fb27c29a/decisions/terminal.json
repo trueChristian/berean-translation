@@ -1,0 +1,28 @@
+{
+  "findings": [
+    {
+      "location": "First bold paragraph",
+      "severity": "minor",
+      "source_quote": "a free flow of edification, inspiration and burden from us to you, and you to us",
+      "suggested_fix": "...την ελεύθερη ανταλλαγή οικοδομής, έμπνευσης και πνευματικού φορτίου από εμάς προς εσάς και από εσάς προς εμάς.",
+      "translation_quote": "την ελεύθερη ανταλλαγή οικοδομής, έμπνευσης και προβληματισμών από εμάς προς εσάς και από εσάς προς εμάς"
+    },
+    {
+      "location": "First reader letter, sentence about Rachel Weaver",
+      "severity": "minor",
+      "source_quote": "I feel like she knows me, and it causes conviction with tears.",
+      "suggested_fix": "Νιώθω σαν να με γνωρίζει, και αυτό με ελέγχει, με δάκρυα.",
+      "translation_quote": "Νιώθω σαν να με γνωρίζει, και αυτό με οδηγεί σε μετάνοια, με δάκρυα."
+    },
+    {
+      "location": "Final paragraph",
+      "severity": "minor",
+      "source_quote": "A Sister from Georgia",
+      "suggested_fix": "Μια αδελφή από τη Τζόρτζια",
+      "translation_quote": "Μια αδελφή από τη Τζόρτζια"
+    }
+  ],
+  "outcome": "complete",
+  "reason": null,
+  "stage": "terminal"
+}

@@ -1,0 +1,32 @@
+{
+  "received_at": "2026-12-10T07:23:36+00:00",
+  "response": {
+    "content": "{\"findings\":[{\"location\":\"Part 2, paragraph beginning “Firstfruits!”\",\"severity\":\"major\",\"source_quote\":\"I was redeemed from among men.\",\"suggested_fix\":\"مجھے انسانوں میں سے فدیہ دے کر چھڑایا گیا تھا۔\",\"translation_quote\":\"مجھے انسانوں میں سے مولا گیا تھا۔\"}],\"findings_complete\":true,\"passed\":false,\"score\":92}",
+    "content_bytes": 379,
+    "content_evidence_truncated": false,
+    "content_sha256": "d2abda91a45be352ffc0241161bd98b1b27915105e2fcc42821d57a40af38db6",
+    "finish_reason": "stop",
+    "model": "gpt-6-luna",
+    "outcome": "structured_response",
+    "provider_failure": null,
+    "usage": {
+      "completion_tokens": 592,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 494,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 9139,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 8036,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 9731
+    }
+  },
+  "review_attempts": 1,
+  "stage": "review1",
+  "translation_attempts": 1
+}

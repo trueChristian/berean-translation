@@ -1,0 +1,14 @@
+{
+  "findings": [
+    {
+      "location": "الفقرة التي تبدأ «أخواتي، لدينا فرصة رائعة...»",
+      "severity": "major",
+      "source_quote": "because she knows that God is in control.",
+      "suggested_fix": "لأنها تعرف أن الله يدبّر الأمور.",
+      "translation_quote": "لأنها تعرف أن الله هو المتسلط."
+    }
+  ],
+  "outcome": "quality_rejection",
+  "reason": null,
+  "stage": "review1"
+}

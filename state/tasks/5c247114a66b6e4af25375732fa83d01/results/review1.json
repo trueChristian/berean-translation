@@ -1,0 +1,38 @@
+{
+  "provenance": {
+    "model": "gpt-6-luna",
+    "request_id": "fb364a0a-7c25-4553-b76a-65fa5eb25a26",
+    "response_id": "chatcmpl-EtS9cqtwQ9POf96WkvbORCz8LzkJ9",
+    "usage": {
+      "completion_tokens": 972,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 828,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 3848,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 2745,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 4820
+    }
+  },
+  "received_at": "2026-12-10T07:23:47+00:00",
+  "result": {
+    "findings": [
+      {
+        "location": "Paragraphs 1 and 3",
+        "severity": "minor",
+        "source_quote": "“my 12-year-old son” (paragraph 1); “my 12-year-old” (paragraph 3)",
+        "suggested_fix": "Where the source specifies a son, use “mwanangu wa kiume wa miaka 12” to preserve that detail.",
+        "translation_quote": "“mwanangu wa miaka 12” (paragraph 1); “mwanangu wa miaka 12” (paragraph 3)"
+      }
+    ],
+    "findings_complete": true,
+    "passed": true,
+    "score": 98
+  }
+}

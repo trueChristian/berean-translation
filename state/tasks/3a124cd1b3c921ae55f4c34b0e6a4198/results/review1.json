@@ -1,0 +1,66 @@
+{
+  "provenance": {
+    "model": "gpt-6-luna",
+    "request_id": "e6a07e2f-e630-4149-9c95-3b810e6e072c",
+    "response_id": "chatcmpl-EtS9JKcSvohG8CC5phbiozQJHIMID",
+    "usage": {
+      "completion_tokens": 582,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 0,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 6236,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 5133,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 6818
+    }
+  },
+  "received_at": "2026-12-10T07:23:34+00:00",
+  "result": {
+    "findings": [
+      {
+        "location": "פסקה 3, הציטוט מדברי אלישע",
+        "severity": "major",
+        "source_quote": "“Where is the Lord God of Elijah!?”",
+        "suggested_fix": "„אֵי ה׳ אֱלֹהֵי אֵלִיָּהוּ?”",
+        "translation_quote": "„אֵי אֱלֹהֵי אֵלִיָּהוּ?”"
+      },
+      {
+        "location": "פסקה 3, תיאור הרוח הכפולה",
+        "severity": "major",
+        "source_quote": "“This first demonstration of the double portion of the spirit of Elijah”",
+        "suggested_fix": "„ההתגלות הראשונה הזאת של פי שניים מרוחו של אליהו”",
+        "translation_quote": "„ההתגלות הראשונה הזאת של חלק כפול מרוחו של אליהו”"
+      },
+      {
+        "location": "פסקה 17, דברי ואן דייק על השקפתו",
+        "severity": "major",
+        "source_quote": "“So I am just a meliorist, believing that He wills to make the world better”",
+        "suggested_fix": "„לכן אני פשוט מאמין בשיפור הדרגתי, ומאמין שהוא רוצה להפוך את העולם לטוב יותר”",
+        "translation_quote": "„לכן אני פשוט מאמין שהמצב יכול להשתפר, מאמין שהוא רוצה להפוך את העולם לטוב יותר”"
+      },
+      {
+        "location": "פסקה 22, תיאור היצירה המוזיקלית",
+        "severity": "major",
+        "source_quote": "“The only music that could match the splendor of these words was this moving piece from Ludwig van Beethoven’s Ninth Symphony.”",
+        "suggested_fix": "„המוזיקה היחידה שיכלה להשתוות להדרן של המילים האלה הייתה היצירה המרגשת הזאת מתוך הסימפוניה התשיעית של לודוויג ואן בטהובן.”",
+        "translation_quote": "„היצירה המרגשת הזאת, מתוך הסימפוניה התשיעית של לודוויג ואן בטהובן, הייתה המוזיקה היחידה שיכלה להשתוות להדרן של המילים האלה.”"
+      },
+      {
+        "location": "כיתוב התמונה השנייה, פסקה אחרונה",
+        "severity": "minor",
+        "source_quote": "“The published four-stanza shape-note score”",
+        "suggested_fix": "„התווים המודפסים של המזמור ‘שמחים, שמחים, אנו מעריצים אותך’ בארבעה בתים, בשיטת תווי הצורה”",
+        "translation_quote": "„התווים המודפסים של המזמור ‘שמחים, שמחים, אנו מעריצים אותך’ בארבעה בתים, בתווי צורה”"
+      }
+    ],
+    "findings_complete": true,
+    "passed": false,
+    "score": 90
+  }
+}

@@ -1,0 +1,14 @@
+{
+  "findings": [
+    {
+      "location": "HTML, first paragraph",
+      "severity": "major",
+      "source_quote": "not all the letters we receive are “negative” (meaning, challenging what we have published.",
+      "suggested_fix": "Replace the parenthetical with «δηλαδή, επιστολές που αμφισβητούν όσα έχουμε δημοσιεύσει» so it defines “negative” as challenging the published material.",
+      "translation_quote": "δεν είναι όλες οι επιστολές που λαβαίνουμε «αρνητικές» (δηλαδή, δεν αμφισβητούν όλες όσα έχουμε δημοσιεύσει."
+    }
+  ],
+  "outcome": "quality_rejection",
+  "reason": null,
+  "stage": "review1"
+}

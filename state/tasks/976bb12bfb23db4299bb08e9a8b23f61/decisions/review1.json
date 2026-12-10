@@ -1,0 +1,21 @@
+{
+  "findings": [
+    {
+      "location": "HTML list, Psalm 27:5 quotation",
+      "severity": "major",
+      "source_quote": "“In the time of trouble He shall hide me in His pavilion; in the secret of his tabernacle shall he hide me.”",
+      "suggested_fix": "将第一分句改为“我遭遇患难时，他必把我藏在他的亭子里；在他帐幕的隐密处把我藏起来。”，保留“亭子里”这一意象。",
+      "translation_quote": "“我遭遇患难，他必暗暗地保守我；在他帐幕的隐密处把我藏起来。”"
+    },
+    {
+      "location": "第二张图片的 alt 文本",
+      "severity": "minor",
+      "source_quote": "A hen sitting with chicks on a nest",
+      "suggested_fix": "改为“母鸡坐在巢上，陪着小鸡”。",
+      "translation_quote": "母鸡与 nest 上的小鸡待在一起"
+    }
+  ],
+  "outcome": "quality_rejection",
+  "reason": null,
+  "stage": "review1"
+}

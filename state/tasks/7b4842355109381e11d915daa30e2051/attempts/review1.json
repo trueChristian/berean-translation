@@ -1,0 +1,32 @@
+{
+  "received_at": "2026-12-10T07:23:59+00:00",
+  "response": {
+    "content": "{\"findings\":[{\"location\":\"Titel und durchgehend im Artikel; insbesondere die Überschriften „Unverarbeitete Lebensmittel“, „Unverarbeitete Lebensmittel helfen beim Gewichthalten“ sowie die Absätze zur Definition, zu Ballaststoffen und zu den gesundheitlichen Wirkungen\",\"severity\":\"major\",\"source_quote\":\"“Whole Foods”; “Whole foods include meat, vegetables, fruits, and grains. The idea is simply that they have minimal amounts of processing. If they are preserved through canning or freezing, it is without additives.”\",\"suggested_fix\":\"Verwende durchgehend eine Bezeichnung wie „möglichst naturbelassene Lebensmittel“ statt „unverarbeitete Lebensmittel“ und passe Titel sowie Überschriften entsprechend an. Der Ausgangstext schließt minimal verarbeitete sowie durch Einmachen oder Einfrieren haltbar gemachte Lebensmittel ausdrücklich ein; „unverarbeitet“ bildet diese Kategorie nicht zuverlässig ab.\",\"translation_quote\":\"„Gesundheitliche Vorteile unverarbeiteter Lebensmittel“; „Zu unverarbeiteten Lebensmitteln gehören Fleisch, Gemüse, Obst und Getreide. Gemeint ist einfach, dass sie nur minimal verarbeitet sind.“\"}],\"findings_complete\":true,\"passed\":false,\"score\":92}",
+    "content_bytes": 1220,
+    "content_evidence_truncated": false,
+    "content_sha256": "dc556827027eb6d413e288353b0bab6118210aa81486cf4d91bf573e42b12d64",
+    "finish_reason": "stop",
+    "model": "gpt-6-luna",
+    "outcome": "structured_response",
+    "provider_failure": null,
+    "usage": {
+      "completion_tokens": 925,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 656,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 7829,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 6726,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 8754
+    }
+  },
+  "review_attempts": 1,
+  "stage": "review1",
+  "translation_attempts": 1
+}

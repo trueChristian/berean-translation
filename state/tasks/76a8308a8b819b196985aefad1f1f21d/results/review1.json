@@ -1,0 +1,52 @@
+{
+  "provenance": {
+    "model": "gpt-6-luna",
+    "request_id": "f149a76f-eca5-4c2c-b3a8-a76f8c272195",
+    "response_id": "chatcmpl-EtS9zDhPUmWtsqesnV6w08URqEF0K",
+    "usage": {
+      "completion_tokens": 956,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 630,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 16779,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 15676,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 17735
+    }
+  },
+  "received_at": "2026-12-10T07:23:57+00:00",
+  "result": {
+    "findings": [
+      {
+        "location": "Opening paragraphs; also recurring phrase in the Isaiah 61 reflection, conclusion, and final question",
+        "severity": "major",
+        "source_quote": "“good spell” ... “good news”",
+        "suggested_fix": "Translate the recurring phrase into Arabic throughout (for example, «بشرى» or «خبر سار»), including where the article explicitly explains the wordplay; do not leave the substantive phrase in English.",
+        "translation_quote": "«good spell» ... «أخبار سارة»"
+      },
+      {
+        "location": "The problem, paragraph beginning “But … God knew man was unable…”",
+        "severity": "major",
+        "source_quote": "“God submitted man in hope and began to share promises”",
+        "suggested_fix": "Revise to convey that God subjected humanity while giving hope, for example: «أخضع الله الإنسان، لكنه فعل ذلك على رجاء، وبدأ يعلن وعودًا...»",
+        "translation_quote": "«لكن الله أخضع الإنسان للرجاء وبدأ يعلن وعودًا»"
+      },
+      {
+        "location": "Final bold paragraph",
+        "severity": "minor",
+        "source_quote": "“Have you let the Messiah speak to you His law”",
+        "suggested_fix": "Use natural Arabic object pronouns: «هل سمحتَ للمسيح أن يكلمك بشريعته ... وأن يعيدك إلى الله...»",
+        "translation_quote": "«هل سمحتَ أنت للمسيح أن يكلم أنت بشريعته ... وأن يعيد أنت إلى الله»"
+      }
+    ],
+    "findings_complete": true,
+    "passed": false,
+    "score": 89
+  }
+}

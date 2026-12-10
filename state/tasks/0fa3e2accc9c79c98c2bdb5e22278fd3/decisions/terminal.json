@@ -1,0 +1,21 @@
+{
+  "findings": [
+    {
+      "location": "Poem stanza beginning “Vosotras, distintas sectas”",
+      "severity": "minor",
+      "source_quote": "Your stronger proofs divinely give",
+      "suggested_fix": "«Dad pruebas más sólidas por inspiración divina»",
+      "translation_quote": "Dad pruebas más sólidas, divinamente inspiradas"
+    },
+    {
+      "location": "Poem stanza beginning “¡Oh, haz que todos expresen tu voluntad”",
+      "severity": "minor",
+      "source_quote": "The all-conforming mind impart",
+      "suggested_fix": "«Concédeles una mente plenamente conforme a la tuya»",
+      "translation_quote": "concédeles la mente que todo lo conforma"
+    }
+  ],
+  "outcome": "complete",
+  "reason": null,
+  "stage": "terminal"
+}

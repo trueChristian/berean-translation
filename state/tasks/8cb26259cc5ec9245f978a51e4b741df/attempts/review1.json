@@ -1,0 +1,32 @@
+{
+  "received_at": "2026-12-10T07:24:06+00:00",
+  "response": {
+    "content": "{\"findings\":[{\"location\":\"Avsnitt 7\",\"severity\":\"major\",\"source_quote\":\"the lunatic and leper\",\"suggested_fix\":\"«den sinnssyke og den spedalske»\",\"translation_quote\":\"den besatte og spedalske\"},{\"location\":\"Avsnitt 7\",\"severity\":\"major\",\"source_quote\":\"“Lord, if you wilt, you canst make me whole.”\",\"suggested_fix\":\"«Herre, om du vil, kan du gjøre meg frisk.»\",\"translation_quote\":\"«Herre, om du vil, kan du gjøre meg ren.»\"},{\"location\":\"Avsnitt 6\",\"severity\":\"major\",\"source_quote\":\"There all self is denied and obliged to leave.\",\"suggested_fix\":\"«Der fornektes alt selvet, som må vike.»\",\"translation_quote\":\"Der ... må alt selvisk fornektes og vike.\"}],\"findings_complete\":true,\"passed\":false,\"score\":91}",
+    "content_bytes": 726,
+    "content_evidence_truncated": false,
+    "content_sha256": "8acb006affc81b0abf76b8d590e9c74d3f156874051e509b7fc78e1d4ae5c0e3",
+    "finish_reason": "stop",
+    "model": "gpt-6-luna",
+    "outcome": "structured_response",
+    "provider_failure": null,
+    "usage": {
+      "completion_tokens": 771,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 555,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 5286,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 4183,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 6057
+    }
+  },
+  "review_attempts": 1,
+  "stage": "review1",
+  "translation_attempts": 1
+}

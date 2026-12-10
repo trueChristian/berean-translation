@@ -1,0 +1,14 @@
+{
+  "findings": [
+    {
+      "location": "HTML, final paragraph",
+      "severity": "major",
+      "source_quote": "“any particular value which the Lord already has, or is seeking to have, in us” / “that particular value might not be possible”",
+      "suggested_fix": "Byt i båda leden ut ”uppgift” mot ”värde” eller ”egenskap”: exempelvis ”varje särskilt värde som Herren redan har i oss eller söker få fram i oss” och ”just det värdet kanske inte skulle vara möjligt”.",
+      "translation_quote": "“varje särskild uppgift som Herren redan har gett oss eller söker ge oss” / “just den uppgiften kanske inte skulle vara möjlig”"
+    }
+  ],
+  "outcome": "quality_rejection",
+  "reason": null,
+  "stage": "review1"
+}

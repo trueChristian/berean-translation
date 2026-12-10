@@ -1,0 +1,45 @@
+{
+  "provenance": {
+    "model": "gpt-6-luna",
+    "request_id": "98c0e709-e4af-4f27-b260-a0f7c0807f66",
+    "response_id": "chatcmpl-EtS9zgRSwqKqy1TnernIN5eXp7cpv",
+    "usage": {
+      "completion_tokens": 1079,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 816,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 10703,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 9600,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 11782
+    }
+  },
+  "received_at": "2026-12-10T07:23:50+00:00",
+  "result": {
+    "findings": [
+      {
+        "location": "Opening Scripture quotation, Malachi 4:5–6; repeated quotation in the paragraph beginning “Kom ons keer terug na Maleagi 4:6”",
+        "severity": "major",
+        "source_quote": "“lest I come and smite the earth with a curse”",
+        "suggested_fix": "Vertaal die waarskuwing as ’n gevolg, byvoorbeeld: “anders kom Ek en tref die land met ’n banvloek.” Pas dieselfde regstelling in die herhaalde aanhaling toe.",
+        "translation_quote": "“sodat Ek nie hoef te kom en die land met die banvloek tref nie”"
+      },
+      {
+        "location": "“3. Koop die waarheid,” paragraph beginning “Die woord koop het betekenisse”",
+        "severity": "major",
+        "source_quote": "“Buy the truth, own it, procure it, and redeem it.”",
+        "suggested_fix": "Vervang “los dit los” met “loskoop dit” of ’n ander gepaste vertaling van “redeem it.”",
+        "translation_quote": "“Koop die waarheid, besit dit, verkry dit en los dit los.”"
+      }
+    ],
+    "findings_complete": true,
+    "passed": false,
+    "score": 91
+  }
+}

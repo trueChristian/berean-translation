@@ -1,0 +1,14 @@
+{
+  "findings": [
+    {
+      "location": "قائمة الاقتباسات، مزمور 31:20",
+      "severity": "major",
+      "source_quote": "“Thou shalt hide them in the secret of his presence from the pride of man”",
+      "suggested_fix": "استبدل «عن مكائد الناس» بـ «عن كبرياء الناس» أو «عن تكبّر الناس» لنقل معنى pride of man.",
+      "translation_quote": "«تسترهم بستر وجهك عن مكائد الناس. تخفيهم في مظلة عن مخاصمة الألسنة». مز 31:20"
+    }
+  ],
+  "outcome": "quality_rejection",
+  "reason": null,
+  "stage": "review1"
+}

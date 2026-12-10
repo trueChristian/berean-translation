@@ -1,0 +1,45 @@
+{
+  "provenance": {
+    "model": "gpt-6-luna",
+    "request_id": "61b5c562-c13f-4127-b629-1b16b20955e4",
+    "response_id": "chatcmpl-EtS9njAgGiPLHD44KGcyI4p9EhVRr",
+    "usage": {
+      "completion_tokens": 1163,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 963,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 2615,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 1512,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 3778
+    }
+  },
+  "received_at": "2026-12-10T07:23:35+00:00",
+  "result": {
+    "findings": [
+      {
+        "location": "Verse 2, stanza 2",
+        "severity": "minor",
+        "source_quote": "Single eye, single goal, singleness of heart and soul,",
+        "suggested_fix": "Ett odelat fokus, ett enda mål, ett enda hjärta och en enda själ,",
+        "translation_quote": "En enda blick, ett enda mål, ett enda hjärta och en enda själ,"
+      },
+      {
+        "location": "Verse 3, stanza 3",
+        "severity": "minor",
+        "source_quote": "But positions of true honor, jewels kept with jealous care,",
+        "suggested_fix": "Men verkligt hedersamma ställningar, juveler som skyddas med omsorg,",
+        "translation_quote": "Nej, det är hedersamma uppgifter, juveler som bevaras med omsorg,"
+      }
+    ],
+    "findings_complete": true,
+    "passed": true,
+    "score": 97
+  }
+}

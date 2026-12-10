@@ -1,0 +1,32 @@
+{
+  "received_at": "2026-12-10T07:23:42+00:00",
+  "response": {
+    "content": "{\"findings\":[{\"location\":\"Poem, opening lines of paragraphs 1–4\",\"severity\":\"minor\",\"source_quote\":\"“a man of contrasts”; “a man of real contrasts”; “a man of true contrasts”; “a man of eternal contrasts”\",\"suggested_fix\":\"For a clearer recurring contrast motif, use wording such as “mtu mwenye mambo yanayokinzana” in these lines, adapting each line as needed.\",\"translation_quote\":\"“mtu mwenye tofauti nyingi”; “ana tofauti za kweli kabisa”; “ana tofauti za kweli”; “mwenye tofauti za milele”\"}],\"findings_complete\":true,\"passed\":true,\"score\":97}",
+    "content_bytes": 586,
+    "content_evidence_truncated": false,
+    "content_sha256": "62c7417bb6097f58c33fb3273691d58ab167d9b113c3efa4f42ed238bffde6a6",
+    "finish_reason": "stop",
+    "model": "gpt-6-luna",
+    "outcome": "structured_response",
+    "provider_failure": null,
+    "usage": {
+      "completion_tokens": 663,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 512,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 2336,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 1233,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 2999
+    }
+  },
+  "review_attempts": 1,
+  "stage": "review1",
+  "translation_attempts": 1
+}

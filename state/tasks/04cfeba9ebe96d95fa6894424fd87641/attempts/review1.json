@@ -1,0 +1,32 @@
+{
+  "received_at": "2026-12-10T07:23:12+00:00",
+  "response": {
+    "content": "{\"findings\":[{\"location\":\"Paragraph 2, sentence 3\",\"severity\":\"minor\",\"source_quote\":\"it causes conviction with tears\",\"suggested_fix\":\"Det känns som om hon känner mig, och det väcker syndanöd och tårar.\",\"translation_quote\":\"Det känns som om hon känner mig, och det väcker överbevisning med tårar.\"},{\"location\":\"Title\",\"severity\":\"minor\",\"source_quote\":\"Precious Letters from Our Readers\",\"suggested_fix\":\"Dyrbara brev från våra läsare\",\"translation_quote\":\"Kära brev från våra läsare\"}],\"findings_complete\":true,\"passed\":true,\"score\":97}",
+    "content_bytes": 557,
+    "content_evidence_truncated": false,
+    "content_sha256": "75a3d31df89f595ba508d3b79f59490ebcdccc536e0b57707c4389101317253e",
+    "finish_reason": "stop",
+    "model": "gpt-6-luna",
+    "outcome": "structured_response",
+    "provider_failure": null,
+    "usage": {
+      "completion_tokens": 780,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 625,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 2912,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 1809,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 3692
+    }
+  },
+  "review_attempts": 1,
+  "stage": "review1",
+  "translation_attempts": 1
+}

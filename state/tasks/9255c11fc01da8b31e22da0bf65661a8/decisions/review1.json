@@ -1,0 +1,28 @@
+{
+  "findings": [
+    {
+      "location": "הפסקה המתחילה „הבשורה מלאה בתורות ובאזהרות מפני חומרנות”",
+      "severity": "minor",
+      "source_quote": "“everybody wrings their hands in our Plain churches”",
+      "suggested_fix": "„כולם מתייסרים בכנסיות הקהילות האנבפטיסטיות שלנו”",
+      "translation_quote": "„כולם מצקצקים בכנסיות הפשוטות שלנו”"
+    },
+    {
+      "location": "הפסקה המתחילה „למה שלא תעשו מה שהאיש הזה עשה?”",
+      "severity": "minor",
+      "source_quote": "“what it will do for you”",
+      "suggested_fix": "„תופתעו לגלות מה זה יעשה למענכם!”",
+      "translation_quote": "„תופתעו לגלות מה זה יעשה למען כם!”"
+    },
+    {
+      "location": "הפסקה המתחילה „יש סיבה לכך שבעת מותו של וסלי”",
+      "severity": "minor",
+      "source_quote": "“a tattered Bible”",
+      "suggested_fix": "„ותנ״ך מרופט”",
+      "translation_quote": "„כתנ״ך מרופט”"
+    }
+  ],
+  "outcome": "quality_pass",
+  "reason": null,
+  "stage": "review1"
+}

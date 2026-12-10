@@ -1,0 +1,32 @@
+{
+  "received_at": "2026-12-10T07:23:20+00:00",
+  "response": {
+    "content": "{\"findings\":[{\"location\":\"कविता, पहला पद\",\"severity\":\"minor\",\"source_quote\":\"To pleasure,\",\"suggested_fix\":\"«आनंद से,» या «सुख से,»\",\"translation_quote\":\"सुखभोग से,\"},{\"location\":\"कविता, पहला पद\",\"severity\":\"minor\",\"source_quote\":\"the opinions of your peers.\",\"suggested_fix\":\"«अपने साथियों की राय से।»\",\"translation_quote\":\"अपने समवयस्कों की राय से।\"}],\"findings_complete\":true,\"passed\":true,\"score\":97}",
+    "content_bytes": 576,
+    "content_evidence_truncated": false,
+    "content_sha256": "cc83786dd62deb2d14857c3e34f64fc923a135d6503218da1d1cd87e1ad7f89a",
+    "finish_reason": "stop",
+    "model": "gpt-6-luna",
+    "outcome": "structured_response",
+    "provider_failure": null,
+    "usage": {
+      "completion_tokens": 479,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 349,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 1585,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 482,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 2064
+    }
+  },
+  "review_attempts": 1,
+  "stage": "review1",
+  "translation_attempts": 1
+}

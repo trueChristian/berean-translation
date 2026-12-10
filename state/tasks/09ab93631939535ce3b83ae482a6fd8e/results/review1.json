@@ -1,0 +1,45 @@
+{
+  "provenance": {
+    "model": "gpt-6-luna",
+    "request_id": "67efd335-418e-495a-bbc9-b4b3a2cbc88a",
+    "response_id": "chatcmpl-EtS9IleJA2ttch1s6CEtOLpqwlf9I",
+    "usage": {
+      "completion_tokens": 874,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 715,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 8451,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 7348,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 9325
+    }
+  },
+  "received_at": "2026-12-10T07:23:14+00:00",
+  "result": {
+    "findings": [
+      {
+        "location": "Parágrafo antes de «Nossas posições»",
+        "severity": "minor",
+        "source_quote": "“It is selfiship.”",
+        "suggested_fix": "“É um ‘euísmo’.”",
+        "translation_quote": "“É egoísmo.”"
+      },
+      {
+        "location": "Parágrafo iniciado por «Infelizmente, a maioria dos crentes hoje...»",
+        "severity": "minor",
+        "source_quote": "“the same well-traveled path of nominal retreat”",
+        "suggested_fix": "“o mesmo caminho tão percorrido da retirada meramente nominal”",
+        "translation_quote": "“o caminho conhecido e tão percorrido da retirada superficial”"
+      }
+    ],
+    "findings_complete": true,
+    "passed": true,
+    "score": 98
+  }
+}

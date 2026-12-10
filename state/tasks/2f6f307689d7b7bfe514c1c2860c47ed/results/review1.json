@@ -1,0 +1,38 @@
+{
+  "provenance": {
+    "model": "gpt-6-luna",
+    "request_id": "d866d936-67fa-4eb0-ae32-5357e5520e45",
+    "response_id": "chatcmpl-EtS9JyqfX6W1q8zVs3ZQp424KbmnC",
+    "usage": {
+      "completion_tokens": 629,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 512,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 4471,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 3368,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 5100
+    }
+  },
+  "received_at": "2026-12-10T07:23:30+00:00",
+  "result": {
+    "findings": [
+      {
+        "location": "פסקה אחרונה",
+        "severity": "minor",
+        "source_quote": "The place where God tells secrets to His children is called “the secret place.”",
+        "suggested_fix": "המקום שבו אלוהים מגלה סודות לילדיו נקרא ״המקום הסודי״.",
+        "translation_quote": "המקום שבו אלוהים מגלה סודות לילדיו נקרא ״המקום הסתר״."
+      }
+    ],
+    "findings_complete": true,
+    "passed": true,
+    "score": 98
+  }
+}

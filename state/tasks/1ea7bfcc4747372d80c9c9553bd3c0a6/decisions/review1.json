@@ -1,0 +1,21 @@
+{
+  "findings": [
+    {
+      "location": "Malaki 4:5–6, first quotation; repeated in the quotation under “Fäder, vänd era hjärtan till era barn” and in the later Malaki 4:6 quotation",
+      "severity": "major",
+      "source_quote": "“lest I come and smite the earth with a curse”",
+      "suggested_fix": "Ändra återgivningen av slutet till exempelvis: ”annars kommer jag och slår jorden med förbannelse” (och gör samma ändring i de upprepade citaten).",
+      "translation_quote": "“så att jag inte kommer och slår jorden med förbannelse”"
+    },
+    {
+      "location": "Ordspråksboken 23:22, in the quotation introducing the passage and in the heading 1 quotation",
+      "severity": "major",
+      "source_quote": "“Hearken unto thy father that begat thee”",
+      "suggested_fix": "Ändra ”som har fött dig” till ”som har avlat dig” i båda citaten, så att fadern inte beskrivs som den som födde barnet.",
+      "translation_quote": "“Lyssna till din far, som har fött dig”"
+    }
+  ],
+  "outcome": "quality_rejection",
+  "reason": null,
+  "stage": "review1"
+}

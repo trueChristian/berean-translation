@@ -1,0 +1,32 @@
+{
+  "received_at": "2026-12-10T07:23:38+00:00",
+  "response": {
+    "content": "{\"findings\":[{\"location\":\"Paragraph beginning “Några år efter hans bortgång”\",\"severity\":\"minor\",\"source_quote\":\"a marble tombstone\",\"suggested_fix\":\"Ändra ”marm gravsten” till ”marmorgravsten”.\",\"translation_quote\":\"en marm gravsten\"}],\"findings_complete\":true,\"passed\":true,\"score\":99}",
+    "content_bytes": 303,
+    "content_evidence_truncated": false,
+    "content_sha256": "86f7df8960db1b8fc2f926fc826594c53e32510a7ea763090a6095149d6c2467",
+    "finish_reason": "stop",
+    "model": "gpt-6-luna",
+    "outcome": "structured_response",
+    "provider_failure": null,
+    "usage": {
+      "completion_tokens": 1263,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 1161,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 20123,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 19020,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 21386
+    }
+  },
+  "review_attempts": 1,
+  "stage": "review1",
+  "translation_attempts": 1
+}

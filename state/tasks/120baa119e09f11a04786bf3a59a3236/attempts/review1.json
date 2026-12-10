@@ -1,0 +1,32 @@
+{
+  "received_at": "2026-12-10T07:23:18+00:00",
+  "response": {
+    "content": "{\"findings\":[{\"location\":\"HTML, 2 Corinthians 8:14–15 quotation\",\"severity\":\"major\",\"source_quote\":\"“that now at this time your abundance may be a supply for their want, that their abundance also may be a supply for your want”\",\"suggested_fix\":\"«Nå skal deres overflod avhjelpe deres mangel, så deres overflod en annen gang kan avhjelpe deres mangel» → «Nå skal deres overflod avhjelpe deres mangel, så deres overflod en annen gang kan avhjelpe deres behov»\",\"translation_quote\":\"«Nå skal deres overflod avhjelpe deres mangel, så deres overflod en annen gang kan avhjelpe deres mangel.»\"},{\"location\":\"HTML, 2 Corinthians 9:8 quotation\",\"severity\":\"major\",\"source_quote\":\"“And God is able to make all grace abound toward you”\",\"suggested_fix\":\"«Og Gud har makt til å la all nåde strømme rikelig over dere»\",\"translation_quote\":\"«Og Gud har makt til å gi dere all sin gave i rikt mål»\"},{\"location\":\"HTML, Luke 16 quotation, “Make to yourselves friends…”\",\"severity\":\"major\",\"source_quote\":\"“that, when ye fail, they may receive you into everlasting habitations”\",\"suggested_fix\":\"«så de kan ta imot dere i de evige boliger når dere dør»\",\"translation_quote\":\"«så de kan ta imot dere i de evige boliger når den tar slutt.»\"}],\"findings_complete\":true,\"passed\":false,\"score\":91}",
+    "content_bytes": 1328,
+    "content_evidence_truncated": false,
+    "content_sha256": "e1ced339d37ad07a278032ee0e0e7e03ae0193d282ccae461f2c6d7f02b97a5a",
+    "finish_reason": "stop",
+    "model": "gpt-6-luna",
+    "outcome": "structured_response",
+    "provider_failure": null,
+    "usage": {
+      "completion_tokens": 1135,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 775,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 25736,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 24633,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 26871
+    }
+  },
+  "review_attempts": 1,
+  "stage": "review1",
+  "translation_attempts": 1
+}

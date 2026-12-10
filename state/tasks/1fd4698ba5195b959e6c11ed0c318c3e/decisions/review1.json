@@ -1,0 +1,21 @@
+{
+  "findings": [
+    {
+      "location": "פסקת יום ראשון, תפילת הבוקר",
+      "severity": "major",
+      "source_quote": "In the morning service brother Mose Stoltzfus gave the main message",
+      "suggested_fix": "בתוך פסקת יום ראשון, החליפו את ״בתפילת הבוקר״ ב״באספת הבוקר״: ״באספת הבוקר נשא האח מוזס סטולצפוס את המסר המרכזי״.",
+      "translation_quote": "בתפילת הבוקר נשא האח מוזס סטולצפוס את המסר המרכזי"
+    },
+    {
+      "location": "הפסקה האחרונה על יום ראשון בערב",
+      "severity": "major",
+      "source_quote": "families and friends from far and near gathered for the Chorus sharing and evening service with Jerry Mawhorr",
+      "suggested_fix": "החליפו את ״לתפילת הערב״ ב״לאספת הערב״: ״התכנסו משפחות וחברים מקרוב ומרחוק לשירת המקהלה ולאספת הערב עם ג׳רי מווהור״.",
+      "translation_quote": "התכנסו משפחות וחברים מקרוב ומרחוק לשירת המקהלה ולתפילת הערב עם ג׳רי מווהור"
+    }
+  ],
+  "outcome": "quality_rejection",
+  "reason": null,
+  "stage": "review1"
+}

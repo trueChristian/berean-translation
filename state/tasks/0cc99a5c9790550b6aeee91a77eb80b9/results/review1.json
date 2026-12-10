@@ -1,0 +1,38 @@
+{
+  "provenance": {
+    "model": "gpt-6-luna",
+    "request_id": "6598bfed-dba7-4526-adc2-a25e7dc7ec72",
+    "response_id": "chatcmpl-EtS9S6VlKLyzlV3ikmZtRO9MMPHsT",
+    "usage": {
+      "completion_tokens": 620,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 499,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 4788,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 3685,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 5408
+    }
+  },
+  "received_at": "2026-12-10T07:23:16+00:00",
+  "result": {
+    "findings": [
+      {
+        "location": "HTML, paragraph 4",
+        "severity": "minor",
+        "source_quote": "“God cannot hate with a carnal hate because He is love”",
+        "suggested_fix": "“परमेश्वर सांसारिक/पापमय घृणा नहीं कर सकता, क्योंकि वह प्रेम है”",
+        "translation_quote": "“परमेश्वर शारीरिक घृणा से घृणा नहीं कर सकता, क्योंकि वह प्रेम है”"
+      }
+    ],
+    "findings_complete": true,
+    "passed": true,
+    "score": 98
+  }
+}

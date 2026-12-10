@@ -1,0 +1,38 @@
+{
+  "provenance": {
+    "model": "gpt-6-luna",
+    "request_id": "39896439-06d3-442d-9e09-691f030599c9",
+    "response_id": "chatcmpl-EtS9lwB0TEig93CtNZC7y0Lddchcu",
+    "usage": {
+      "completion_tokens": 623,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 512,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 1922,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 819,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 2545
+    }
+  },
+  "received_at": "2026-12-10T07:23:42+00:00",
+  "result": {
+    "findings": [
+      {
+        "location": "Tredje strofen, de två sista raderna",
+        "severity": "minor",
+        "source_quote": "When God doth bear beside you / That crushing load of lead!",
+        "suggested_fix": "När Gud bär den tillsammans med dig / Den blytunga bördan!",
+        "translation_quote": "När Gud bär den vid din sida / Den blytunga bördan!"
+      }
+    ],
+    "findings_complete": true,
+    "passed": true,
+    "score": 98
+  }
+}

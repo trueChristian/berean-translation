@@ -1,0 +1,32 @@
+{
+  "received_at": "2026-12-10T07:24:00+00:00",
+  "response": {
+    "content": "{\"findings\":[{\"location\":\"Poem stanza 8, line 1\",\"severity\":\"major\",\"source_quote\":\"No robes too starched, no minds too great, / To stoop and lift a fallen mate,\",\"suggested_fix\":\"لا ثيابٌ شديدة النشا، ولا عقولٌ متعاليةٌ تحول دون الانحناء لرفع رفيقٍ سقط،\",\"translation_quote\":\"لا ثيابٌ شديدة النشا، ولا عقولٌ متعالية، / تأنف من الانحناء لرفع رفيقٍ سقط،\"},{\"location\":\"Poem stanza 9, line 3\",\"severity\":\"major\",\"source_quote\":\"Ah, what a Crew! Unlikely Crew,\",\"suggested_fix\":\"آه، يا له من طاقم! طاقمٌ غير متوقَّع،\",\"translation_quote\":\"آه، يا له من طاقم! طاقمٌ لا يُتوقع منه ذلك،\"}],\"findings_complete\":true,\"passed\":false,\"score\":92}",
+    "content_bytes": 819,
+    "content_evidence_truncated": false,
+    "content_sha256": "ce0bd57f5a0c14aba73077852d2ee328ff55579c31733084a6a0d63e45be34d8",
+    "finish_reason": "stop",
+    "model": "gpt-6-luna",
+    "outcome": "structured_response",
+    "provider_failure": null,
+    "usage": {
+      "completion_tokens": 222,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 0,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 3402,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 2299,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 3624
+    }
+  },
+  "review_attempts": 1,
+  "stage": "review1",
+  "translation_attempts": 1
+}

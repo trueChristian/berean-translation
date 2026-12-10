@@ -1,0 +1,38 @@
+{
+  "provenance": {
+    "model": "gpt-6-luna",
+    "request_id": "1558ee75-fb9c-4cbc-845a-e10dfdb663dc",
+    "response_id": "chatcmpl-EtS9UAJHgkP2DKrgbK4mcsNowGiou",
+    "usage": {
+      "completion_tokens": 888,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 738,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 6690,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 5587,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 7578
+    }
+  },
+  "received_at": "2026-12-10T07:23:21+00:00",
+  "result": {
+    "findings": [
+      {
+        "location": "Final paragraph, hospital-room description",
+        "severity": "major",
+        "source_quote": "“the rooms we occupy (we’ve moved into and out of the PICU during our stay)”",
+        "suggested_fix": "Replace the parenthetical with “(ons het tydens ons verblyf die PICU binnegegaan en weer daaruit verskuif)” to preserve the source without specifying other departments.",
+        "translation_quote": "“die kamers waarin ons is (tydens ons verblyf het ons tussen die PICU en ander afdelings beweeg)”"
+      }
+    ],
+    "findings_complete": true,
+    "passed": false,
+    "score": 93
+  }
+}

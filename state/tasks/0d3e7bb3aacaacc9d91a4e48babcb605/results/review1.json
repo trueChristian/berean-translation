@@ -1,0 +1,45 @@
+{
+  "provenance": {
+    "model": "gpt-6-luna",
+    "request_id": "c3c48728-7872-45e6-b667-2c277c58f3ab",
+    "response_id": "chatcmpl-EtS9ZMSsKDxD6e4hkpgTBdNnS6K9l",
+    "usage": {
+      "completion_tokens": 216,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 0,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 8661,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 7558,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 8877
+    }
+  },
+  "received_at": "2026-12-10T07:23:16+00:00",
+  "result": {
+    "findings": [
+      {
+        "location": "Outras vacinas, primeiro parágrafo",
+        "severity": "major",
+        "source_quote": "“to trigger the immune response. create immunity.”",
+        "suggested_fix": "Remova o fragmento duplicado “criar imunidade” e deixe a frase terminar em “desencadear a resposta imunológica.”",
+        "translation_quote": "“para desencadear a resposta imunológica. criar imunidade.”"
+      },
+      {
+        "location": "Outras vacinas, segundo parágrafo",
+        "severity": "major",
+        "source_quote": "“both grown on HEK293 fetal cells, which are derived from an aborted infant.”",
+        "suggested_fix": "Corrija para “ambas são cultivadas em células fetais HEK293, derivadas de um bebê abortado”, esclarecendo que as células HEK293 são derivadas do bebê abortado.",
+        "translation_quote": "“ambas são cultivadas em células fetais HEK293, derivadas de um bebê abortado.”"
+      }
+    ],
+    "findings_complete": true,
+    "passed": false,
+    "score": 93
+  }
+}

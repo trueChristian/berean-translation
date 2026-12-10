@@ -1,0 +1,38 @@
+{
+  "provenance": {
+    "model": "gpt-6-luna",
+    "request_id": "253d5268-76d4-4ea4-9df3-72ebf5aeb008",
+    "response_id": "chatcmpl-EtS9QnGveNQb0WhZmogtTTzXLKOFf",
+    "usage": {
+      "completion_tokens": 442,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 307,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 1974,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 871,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 2416
+    }
+  },
+  "received_at": "2026-12-10T07:23:51+00:00",
+  "result": {
+    "findings": [
+      {
+        "location": "HTML, tweede alinea",
+        "severity": "major",
+        "source_quote": "we can not or will not lay it down at night",
+        "suggested_fix": "Vervang door: “<em>het niet kunnen</em> of <em>niet willen</em> neerleggen”.",
+        "translation_quote": "leggen we, nadat we het stuk de hele dag hebben gedragen, het ’s avonds <em>niet neer</em> of <em>willen we het niet neerleggen</em>"
+      }
+    ],
+    "findings_complete": true,
+    "passed": false,
+    "score": 93
+  }
+}

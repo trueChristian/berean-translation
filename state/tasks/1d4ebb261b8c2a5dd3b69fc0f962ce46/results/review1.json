@@ -1,0 +1,38 @@
+{
+  "provenance": {
+    "model": "gpt-6-luna",
+    "request_id": "09556475-da91-4e4e-b30d-42e34872d6b5",
+    "response_id": "chatcmpl-EtS9m30i9TUWjXQIPhlO0J6tXGk8F",
+    "usage": {
+      "completion_tokens": 572,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 484,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 2228,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 1125,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 2800
+    }
+  },
+  "received_at": "2026-12-10T07:23:23+00:00",
+  "result": {
+    "findings": [
+      {
+        "location": "HTML, segundo párrafo",
+        "severity": "minor",
+        "source_quote": "Paul was too eager and too practical a man",
+        "suggested_fix": "Pablo era un hombre demasiado entusiasta y práctico",
+        "translation_quote": "Pablo era un hombre demasiado diligente y práctico"
+      }
+    ],
+    "findings_complete": true,
+    "passed": true,
+    "score": 98
+  }
+}

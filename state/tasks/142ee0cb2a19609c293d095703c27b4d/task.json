@@ -5,7 +5,6 @@
   "autonomous_recovery": false,
   "base_html_sha256": null,
   "base_metadata_sha256": null,
-  "batch": "6ce64624b7c3496597aa03a0894aa4df",
   "campaign": "auto-725977ced2a7c5eebc4bb0c3fc8f43fbb49aa118d9149281493c80181b690ca7",
   "created_at": "2026-12-04T11:24:16+00:00",
   "events": [
@@ -28,10 +27,39 @@
         },
         "total_tokens": 7308
       }
+    },
+    {
+      "model": "gpt-6-luna",
+      "stage": "review1",
+      "usage": {
+        "completion_tokens": 778,
+        "completion_tokens_details": {
+          "accepted_prediction_tokens": 0,
+          "audio_tokens": 0,
+          "reasoning_tokens": 603,
+          "rejected_prediction_tokens": 0
+        },
+        "prompt_tokens": 7625,
+        "prompt_tokens_details": {
+          "audio_tokens": 0,
+          "cache_write_tokens": 6522,
+          "cached_tokens": 1100
+        },
+        "total_tokens": 8403
+      }
     }
   ],
   "failure_kind": "structured_response",
-  "findings": [],
+  "findings": [
+    {
+      "location": "HTML, section “Onbewerkte voeding helpt bij gewichtsbeheersing,” paragraph beginning “Daarom kunnen mensen…”",
+      "severity": "minor",
+      "source_quote": "“Not only will the whole foods stick with us longer, but they also make us feel full faster.”",
+      "suggested_fix": "Replace “Niet alleen blijven onbewerkte voedingsmiddelen langer in ons lichaam” with “Niet alleen zorgen onbewerkte voedingsmiddelen ervoor dat we langer verzadigd blijven” to convey the intended sense of staying full longer.",
+      "translation_quote": "“Niet alleen blijven onbewerkte voedingsmiddelen langer in ons lichaam, ze geven ons ook sneller een vol gevoel.”"
+    }
+  ],
+  "finished_at": "2026-12-10T07:23:19+00:00",
   "id": "142ee0cb2a19609c293d095703c27b4d",
   "issue_id": "e0ce36a8-9040-4c54-94ea-6db6d0dcd0b7",
   "language": "nld",
@@ -120,9 +148,11 @@
     }
   },
   "protected": false,
+  "quality_score": 98,
   "rejection_reason": "Audit the full candidate against the authoritative English and substantiate each finding",
   "review_attempts": 1,
   "review_model": "gpt-6-luna",
+  "review_model_actual": "gpt-6-luna",
   "source_snapshot": "state/sources/278ea93de2c5368ae5c33b31e1b4a07912001eaa14dde0e9af521c1bb700e94f.json",
   "stage": "review1",
   "stage_budget": {
@@ -138,7 +168,7 @@
     "total_reserved_usd": 0.089599,
     "version": 1
   },
-  "status": "in_batch",
+  "status": "complete",
   "translation_attempts": 1,
   "translation_key": "80b5b4132cb14d85d9e709b46e41ed8362917630adc99a77acf11e3dd1dc8838",
   "translation_model_actual": "gpt-6-luna"

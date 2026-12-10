@@ -1,0 +1,14 @@
+{
+  "findings": [
+    {
+      "location": "Цитаты из Писания: абзацы с Пс. 12:6, Пс. 112:1 и Пс. 66:16",
+      "severity": "major",
+      "source_quote": "“Ps. 12:6”; “Ps. 112:1”; “Ps. 66:16”",
+      "suggested_fix": "Сохранить номера глав и стихов оригинала: заменить ссылки на «Пс. 12:6», «Пс. 112:1» и «Пс. 66:16».",
+      "translation_quote": "«Пс. 11:7»; «Пс. 111:1»; «Пс. 65:16»"
+    }
+  ],
+  "outcome": "quality_rejection",
+  "reason": null,
+  "stage": "review1"
+}

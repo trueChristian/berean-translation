@@ -1,0 +1,38 @@
+{
+  "provenance": {
+    "model": "gpt-6-luna",
+    "request_id": "8d91528c-2634-491d-99a8-0dd90f1167b2",
+    "response_id": "chatcmpl-EtSA3NJX96OanKkeFGES30C0TNAqU",
+    "usage": {
+      "completion_tokens": 830,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 680,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 2010,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 907,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 2840
+    }
+  },
+  "received_at": "2026-12-10T07:23:37+00:00",
+  "result": {
+    "findings": [
+      {
+        "location": "শেষ অনুচ্ছেদ",
+        "severity": "minor",
+        "source_quote": "by the One who is the strong arm, and the Savior who is mighty and willing to save",
+        "suggested_fix": "“যিনি শক্তির বাহু, এবং সেই পরাক্রমী ও উদ্ধার করতে ইচ্ছুক ত্রাণকর্তা”",
+        "translation_quote": "তাঁর কাছ থেকে যিনি শক্তিশালী বাহু, এবং সেই পরাক্রমী ও ইচ্ছুক ত্রাণকর্তার কাছ থেকে, যিনি উদ্ধার করতে সক্ষম ও প্রস্তুত"
+      }
+    ],
+    "findings_complete": true,
+    "passed": true,
+    "score": 97
+  }
+}

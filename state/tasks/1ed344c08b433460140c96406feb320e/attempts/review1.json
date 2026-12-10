@@ -1,0 +1,32 @@
+{
+  "received_at": "2026-12-10T07:23:24+00:00",
+  "response": {
+    "content": "{\"findings\":[{\"location\":\"Paragraph beginning «ازداد عدد المتحولين الهنود»\",\"severity\":\"major\",\"source_quote\":\"the chapel had to be enlarged only three years after it was built in 1746\",\"suggested_fix\":\"ازداد عدد المتحولين الهنود حتى بلغ نحو 500، واضطروا إلى توسيع الكنيسة الصغيرة عام 1746، بعد ثلاث سنوات فقط من بنائها.\",\"translation_quote\":\"واضطروا إلى توسيع الكنيسة الصغيرة بعد ثلاث سنوات فقط من بنائها عام 1746\"}],\"findings_complete\":true,\"passed\":false,\"score\":93}",
+    "content_bytes": 638,
+    "content_evidence_truncated": false,
+    "content_sha256": "9d4c6eb861f43daf9153b21e0404b19e62956f3f0db7c1203b8d565eb07dc61a",
+    "finish_reason": "stop",
+    "model": "gpt-6-luna",
+    "outcome": "structured_response",
+    "provider_failure": null,
+    "usage": {
+      "completion_tokens": 1171,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 1024,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 20006,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 18903,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 21177
+    }
+  },
+  "review_attempts": 1,
+  "stage": "review1",
+  "translation_attempts": 1
+}

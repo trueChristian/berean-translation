@@ -1,0 +1,38 @@
+{
+  "provenance": {
+    "model": "gpt-6-luna",
+    "request_id": "fbabb46b-cb5a-45f4-acd0-13b7a36db3e5",
+    "response_id": "chatcmpl-EtSAVqXn7w5X6u0utyi1WZDpQAIYz",
+    "usage": {
+      "completion_tokens": 878,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 714,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 10570,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 9467,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 11448
+    }
+  },
+  "received_at": "2026-12-10T07:24:02+00:00",
+  "result": {
+    "findings": [
+      {
+        "location": "Bagian “5. Belilah didikan,” paragraf pertama",
+        "severity": "minor",
+        "source_quote": "“The first definition of instruction is ‘chastisement.’” / “But who likes chastisement?”",
+        "suggested_fix": "Terjemahkan “chastisement” sebagai “pendisiplinan” atau “didikan”, misalnya: “Definisi pertama dari didikan adalah ‘pendisiplinan.’ ... Namun, siapa yang suka didisiplinkan?”",
+        "translation_quote": "“Definisi pertama dari didikan adalah ‘hukuman.’” / “Namun, siapa yang suka dihukum?”"
+      }
+    ],
+    "findings_complete": true,
+    "passed": true,
+    "score": 98
+  }
+}

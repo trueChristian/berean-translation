@@ -5,7 +5,6 @@
   "autonomous_recovery": false,
   "base_html_sha256": null,
   "base_metadata_sha256": null,
-  "batch": "6ce64624b7c3496597aa03a0894aa4df",
   "campaign": "auto-725977ced2a7c5eebc4bb0c3fc8f43fbb49aa118d9149281493c80181b690ca7",
   "created_at": "2026-12-04T11:24:16+00:00",
   "events": [
@@ -28,10 +27,46 @@
         },
         "total_tokens": 3680
       }
+    },
+    {
+      "model": "gpt-6-luna",
+      "stage": "review1",
+      "usage": {
+        "completion_tokens": 944,
+        "completion_tokens_details": {
+          "accepted_prediction_tokens": 0,
+          "audio_tokens": 0,
+          "reasoning_tokens": 711,
+          "rejected_prediction_tokens": 0
+        },
+        "prompt_tokens": 4034,
+        "prompt_tokens_details": {
+          "audio_tokens": 0,
+          "cache_write_tokens": 2931,
+          "cached_tokens": 1100
+        },
+        "total_tokens": 4978
+      }
     }
   ],
   "failure_kind": "structured_response",
-  "findings": [],
+  "findings": [
+    {
+      "location": "HTML, paragraph 2",
+      "severity": "minor",
+      "source_quote": "During the Dark Ages (c. 5th–15th centuries)",
+      "suggested_fix": "Κατά τους Σκοτεινούς Αιώνες (περ. 5ος–15ος αιώνας)",
+      "translation_quote": "Κατά τον Μεσαίωνα (περ. 5ος–15ος αιώνας)"
+    },
+    {
+      "location": "HTML, alt text for the third image",
+      "severity": "minor",
+      "source_quote": "A stone church with a square tower stands beside old gravestones.",
+      "suggested_fix": "Μια πέτρινη εκκλησία με τετράγωνο πύργο βρίσκεται δίπλα σε παλιές επιτύμβιες πλάκες.",
+      "translation_quote": "Μια πέτρινη εκκλησία με τετράγωνο πύργο βρίσκεται δίπλα σε παλιούς τάφους."
+    }
+  ],
+  "finished_at": "2026-12-10T07:23:20+00:00",
   "id": "178573af94e847894972a175f1f82554",
   "issue_id": "e0ce36a8-9040-4c54-94ea-6db6d0dcd0b7",
   "language": "ell",
@@ -120,9 +155,11 @@
     }
   },
   "protected": false,
+  "quality_score": 98,
   "rejection_reason": "Audit the full candidate against the authoritative English and substantiate each finding",
   "review_attempts": 1,
   "review_model": "gpt-6-luna",
+  "review_model_actual": "gpt-6-luna",
   "source_snapshot": "state/sources/905e36277d1d953fe841b0f8c03e4d8d04f4e5e881fdf4529782029eb6520eb5.json",
   "stage": "review1",
   "stage_budget": {
@@ -138,7 +175,7 @@
     "total_reserved_usd": 0.086984,
     "version": 1
   },
-  "status": "in_batch",
+  "status": "complete",
   "translation_attempts": 1,
   "translation_key": "93f7b366f9de8eac4218b99806d42fb056a5ae226bf42e7403bc8feea1034b5f",
   "translation_model_actual": "gpt-6-luna"

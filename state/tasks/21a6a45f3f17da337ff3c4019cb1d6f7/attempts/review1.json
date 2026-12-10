@@ -1,0 +1,32 @@
+{
+  "received_at": "2026-12-10T07:23:25+00:00",
+  "response": {
+    "content": "{\"findings\":[{\"location\":\"Stanza 2, lines 7–8\",\"severity\":\"major\",\"source_quote\":\"“Any of my heart’s desire, any of my first true love”\",\"suggested_fix\":\"Replace “irgendeine meiner ersten wahren Lieben” with “meine erste wahre Liebe” to preserve the singular first love and avoid suggesting multiple romantic loves.\",\"translation_quote\":\"“irgendeinen Wunsch meines Herzens, irgendeine meiner ersten wahren Lieben”\"},{\"location\":\"Stanza 3, line 5\",\"severity\":\"major\",\"source_quote\":\"“Whether called to joyful singlehood, or called to marriage sweet”\",\"suggested_fix\":\"Replace “Ehelosigkeit” with wording for being unmarried, such as “unverheiratetes Leben,” so the line does not imply celibacy or a vow.\",\"translation_quote\":\"“Ob wir zur freudigen Ehelosigkeit oder zur schönen Ehe berufen sind”\"}],\"findings_complete\":true,\"passed\":false,\"score\":92}",
+    "content_bytes": 886,
+    "content_evidence_truncated": false,
+    "content_sha256": "152249beb6b188df19d7b20962e2b8e4a61e74f861d45a0998bdc594ba3d8b5e",
+    "finish_reason": "stop",
+    "model": "gpt-6-luna",
+    "outcome": "structured_response",
+    "provider_failure": null,
+    "usage": {
+      "completion_tokens": 1003,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 772,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 2591,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 1488,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 3594
+    }
+  },
+  "review_attempts": 1,
+  "stage": "review1",
+  "translation_attempts": 1
+}

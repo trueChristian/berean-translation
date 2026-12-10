@@ -1,0 +1,21 @@
+{
+  "findings": [
+    {
+      "location": "§ “Verander mRNA DNA?”",
+      "severity": "major",
+      "source_quote": "“the various gene-editing therapies, such as CRISPR”",
+      "suggested_fix": "Vervang “geensplitsingsterapieë” met “geenredigeringsterapieë” om die bron se verwysing na geenredigering, soos CRISPR, te behou.",
+      "translation_quote": "“die verskillende geensplitsingsterapieë, soos CRISPR”"
+    },
+    {
+      "location": "§ “Almal anders”, eerste paragraaf (ook die sin oor gesondheidsorgwerkers)",
+      "severity": "major",
+      "source_quote": "“I would certainly lean towards getting the vaccine”; “I would lean towards getting one of the vaccines.”",
+      "suggested_fix": "Vervang die twee aanbevelingsformulerings met: “sou ek beslis geneig wees om die entstof te kry” en “sou ek geneig wees om een van die entstowwe te kry”.",
+      "translation_quote": "“sou ek beslis geneig wees om inenting aan te beveel”; “sou ek geneig wees om een van die entstowwe aan te beveel”"
+    }
+  ],
+  "outcome": "quality_rejection",
+  "reason": null,
+  "stage": "review1"
+}

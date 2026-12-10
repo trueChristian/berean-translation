@@ -1,0 +1,32 @@
+{
+  "received_at": "2026-12-10T07:23:57+00:00",
+  "response": {
+    "content": "{\"findings\":[{\"location\":\"1 Timoteüs 2:8-10, uitleg van de parallel\",\"severity\":\"major\",\"source_quote\":\"“are given in the context of being ‘in like manner’ to the holy/worshipping behavior of the men”\",\"suggested_fix\":\"Vervang “als aanvulling op” door “op dezelfde wijze als” om de vergelijking uit de bron te behouden.\",\"translation_quote\":\"“worden gegeven in de context van ‘evenzo’, als aanvulling op het heilige, aanbiddende gedrag van de mannen”\"},{\"location\":\"2 Korintiërs 6:14, Schriftcitaat\",\"severity\":\"major\",\"source_quote\":\"“for what fellowship hath righteousness with unrighteousness?”\",\"suggested_fix\":\"Vertaal “unrighteousness” hier als “onrechtvaardigheid”, bijvoorbeeld: “want wat hebben gerechtigheid en onrechtvaardigheid met elkaar gemeen?”\",\"translation_quote\":\"“want wat hebben gerechtigheid en wetteloosheid met elkaar gemeen?”\"}],\"findings_complete\":true,\"passed\":false,\"score\":94}",
+    "content_bytes": 950,
+    "content_evidence_truncated": false,
+    "content_sha256": "8fbb9c195e4942fb65cb9b36f1f2b1a6647d548aca5856c5382aa393e4ae498e",
+    "finish_reason": "stop",
+    "model": "gpt-6-luna",
+    "outcome": "structured_response",
+    "provider_failure": null,
+    "usage": {
+      "completion_tokens": 1023,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 779,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 15200,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 14097,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 16223
+    }
+  },
+  "review_attempts": 1,
+  "stage": "review1",
+  "translation_attempts": 1
+}

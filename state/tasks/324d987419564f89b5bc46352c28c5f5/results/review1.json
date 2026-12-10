@@ -1,0 +1,45 @@
+{
+  "provenance": {
+    "model": "gpt-6-luna",
+    "request_id": "52aaf8fc-52ed-4e8a-9d4f-efbffade5381",
+    "response_id": "chatcmpl-EtS9TH42ONz3IdJL3SXsgGhWn6E50",
+    "usage": {
+      "completion_tokens": 630,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 474,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 4622,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 3519,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 5252
+    }
+  },
+  "received_at": "2026-12-10T07:23:31+00:00",
+  "result": {
+    "findings": [
+      {
+        "location": "Poem, line 2",
+        "severity": "minor",
+        "source_quote": "for the revival of homes",
+        "suggested_fix": "för väckelse i hemmen",
+        "translation_quote": "för förnyelse i hemmen"
+      },
+      {
+        "location": "Practical ways list, second item",
+        "severity": "minor",
+        "source_quote": "Learn to love filling this God-designed role for you.",
+        "suggested_fix": "Lär dig att älska att fylla den här rollen som Gud har utformat för dig.",
+        "translation_quote": "Lär dig att älska att fylla den här roll som Gud har utformat för dig."
+      }
+    ],
+    "findings_complete": true,
+    "passed": true,
+    "score": 98
+  }
+}

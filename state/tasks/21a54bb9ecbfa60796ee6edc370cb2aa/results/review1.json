@@ -1,0 +1,52 @@
+{
+  "provenance": {
+    "model": "gpt-6-luna",
+    "request_id": "3d319fa2-46a2-49e8-92dd-bb4bea07544d",
+    "response_id": "chatcmpl-EtS9ymF20BeosIbD6kZ5iBKXoUeui",
+    "usage": {
+      "completion_tokens": 1127,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 700,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 8657,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 7554,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 9784
+    }
+  },
+  "received_at": "2026-12-10T07:23:25+00:00",
+  "result": {
+    "findings": [
+      {
+        "location": "Throughout the article, including the title, section headings, and body paragraphs using “whole foods”",
+        "severity": "major",
+        "source_quote": "“Whole Foods”; “Whole foods include meat, vegetables, fruits, and grains.”",
+        "suggested_fix": "Use a consistent Bengali equivalent that conveys whole or minimally processed foods, such as “পূর্ণাঙ্গ খাবার” or “অপ্রক্রিয়াজাত পূর্ণাঙ্গ খাবার,” rather than “সম্পূর্ণ প্রাকৃতিক খাবার.” For example, change the title to “পূর্ণাঙ্গ খাবার খাওয়ার স্বাস্থ্যগত উপকারিতা” and make the same correction at each occurrence while preserving the existing HTML structure.",
+        "translation_quote": "“সম্পূর্ণ প্রাকৃতিক খাবার”; “সম্পূর্ণ প্রাকৃতিক খাবারের মধ্যে রয়েছে মাংস, শাকসবজি, ফল ও শস্য।”"
+      },
+      {
+        "location": "Paragraph beginning “In many ways, we are healthier despite our diet.”",
+        "severity": "minor",
+        "source_quote": "“In many ways, we are healthier despite our diet.”",
+        "suggested_fix": "Remove the added comparison with the past; for example: “অনেক দিক থেকেই, আমাদের খাদ্যাভ্যাস সত্ত্বেও আমরা স্বাস্থ্যবান।”",
+        "translation_quote": "“অনেক দিক থেকেই, আমাদের খাদ্যাভ্যাস সত্ত্বেও আমরা আগের চেয়ে স্বাস্থ্যবান।”"
+      },
+      {
+        "location": "Paragraph beginning “Simply reducing your sugar intake will produce some improvement fairly quickly”",
+        "severity": "minor",
+        "source_quote": "“our sugar levels won’t be climbing and then dropping.”",
+        "suggested_fix": "Convey the pattern of rising and then falling sugar levels rather than saying the levels will no longer rise or fall at all; for example: “আমাদের রক্তে চিনির মাত্রা আর বাড়তে বাড়তে পরে কমে যাবে না।”",
+        "translation_quote": "“আমাদের রক্তে চিনির মাত্রা আর বাড়বে না, পরে কমেও যাবে না।”"
+      }
+    ],
+    "findings_complete": true,
+    "passed": false,
+    "score": 91
+  }
+}

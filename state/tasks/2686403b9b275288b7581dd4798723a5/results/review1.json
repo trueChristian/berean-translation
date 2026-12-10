@@ -1,0 +1,38 @@
+{
+  "provenance": {
+    "model": "gpt-6-luna",
+    "request_id": "f08b6a12-62f3-4a50-8b69-22db1278964b",
+    "response_id": "chatcmpl-EtS9qZwoBjYhzMl1IoFfEJuB1FlnL",
+    "usage": {
+      "completion_tokens": 617,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 512,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 10068,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 8965,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 10685
+    }
+  },
+  "received_at": "2026-12-10T07:23:26+00:00",
+  "result": {
+    "findings": [
+      {
+        "location": "الفقرة الأولى",
+        "severity": "major",
+        "source_quote": "“other nonconforming Christian groups”",
+        "suggested_fix": "استبدل «جماعات مسيحية أخرى غير conforming» بـ«جماعات مسيحية أخرى غير ممتثلة»",
+        "translation_quote": "«جماعات مسيحية أخرى غير conforming»"
+      }
+    ],
+    "findings_complete": true,
+    "passed": false,
+    "score": 92
+  }
+}

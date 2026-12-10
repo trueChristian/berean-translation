@@ -1,0 +1,38 @@
+{
+  "provenance": {
+    "model": "gpt-6-luna",
+    "request_id": "214057d0-cf25-48b6-b982-a8b80e9c0412",
+    "response_id": "chatcmpl-EtS9M36inAnnvvURjYUU0jCHD9twt",
+    "usage": {
+      "completion_tokens": 689,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 579,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 3574,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 2471,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 4263
+    }
+  },
+  "received_at": "2026-12-10T07:24:01+00:00",
+  "result": {
+    "findings": [
+      {
+        "location": "HTML, paragraph 2",
+        "severity": "minor",
+        "source_quote": "During the Dark Ages (c. 5th–15th centuries)",
+        "suggested_fix": "В тёмные века (примерно с V по XV век)",
+        "translation_quote": "В эпоху Средневековья (примерно с V по XV век)"
+      }
+    ],
+    "findings_complete": true,
+    "passed": true,
+    "score": 98
+  }
+}

@@ -1,0 +1,32 @@
+{
+  "received_at": "2026-12-10T07:23:51+00:00",
+  "response": {
+    "content": "{\"findings\":[{\"location\":\"Opening paragraph\",\"severity\":\"major\",\"source_quote\":\"The seventeenth century was a time of considerable unrest in Europe.\",\"suggested_fix\":\"1600-tallet var en tid med betydelig uro i Europa.\",\"translation_quote\":\"1700-tallet var en tid med betydelig uro i Europa.\"},{\"location\":\"Paragraph beginning “I 1708, nær Schwartzenau”\",\"severity\":\"major\",\"source_quote\":\"eight believers, (including Alexander) convinced of the need for believer’s baptism, immersed each other.\",\"suggested_fix\":\"åtte troende, deriblant Alexander, som var overbevist om behovet for troendes dåp, døpte hverandre ved neddykking.\",\"translation_quote\":\"åtte troende hverandre ved neddykking, fordi de var overbevist om at troendes dåp var nødvendig.\"},{\"location\":\"Paragraph beginning “Innen 1710”\",\"severity\":\"major\",\"source_quote\":\"They sought and received a patent for 10,000 acres of this richly forested valley.\",\"suggested_fix\":\"De søkte om og fikk skjøte på 10 000 acres (om lag 4 047 hektar) av denne frodig skogkledde dalen.\",\"translation_quote\":\"De søkte om og fikk skjøte på 10 000 mål av denne frodig skogkledde dalen.\"},{\"location\":\"Paragraph beginning “Til slutt hadde de tyske baptistene fått nok”\",\"severity\":\"major\",\"source_quote\":\"at a bank barn between Rothsville and Akron, PA.\",\"suggested_fix\":\"i en låve bygget inn i en skråning mellom Rothsville og Akron i Pennsylvania.\",\"translation_quote\":\"i en låve med gjennomkjøring mellom Rothsville og Akron i Pennsylvania.\"}],\"findings_complete\":true,\"passed\":false,\"score\":85}",
+    "content_bytes": 1572,
+    "content_evidence_truncated": false,
+    "content_sha256": "c12fc05126a610bb19f853a6b0b2bb078154f1c58576ca5b9983b84edbe44afc",
+    "finish_reason": "stop",
+    "model": "gpt-6-luna",
+    "outcome": "structured_response",
+    "provider_failure": null,
+    "usage": {
+      "completion_tokens": 1015,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 613,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 9982,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 8879,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 10997
+    }
+  },
+  "review_attempts": 1,
+  "stage": "review1",
+  "translation_attempts": 1
+}

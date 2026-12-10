@@ -1,0 +1,14 @@
+{
+  "findings": [
+    {
+      "location": "Final paragraph, hospital-room description",
+      "severity": "major",
+      "source_quote": "“the rooms we occupy (we’ve moved into and out of the PICU during our stay)”",
+      "suggested_fix": "Replace the parenthetical with “(ons het tydens ons verblyf die PICU binnegegaan en weer daaruit verskuif)” to preserve the source without specifying other departments.",
+      "translation_quote": "“die kamers waarin ons is (tydens ons verblyf het ons tussen die PICU en ander afdelings beweeg)”"
+    }
+  ],
+  "outcome": "quality_rejection",
+  "reason": null,
+  "stage": "review1"
+}

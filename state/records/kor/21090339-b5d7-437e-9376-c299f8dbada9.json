@@ -7,9 +7,32 @@
       "event": "automatic_requested",
       "previous_task": null,
       "task": "8ad8f0e6816f60dc9c3ec3f01098d2c6"
+    },
+    {
+      "at": "2026-12-10T07:24:05+00:00",
+      "event": "complete",
+      "reason": null,
+      "task": "8ad8f0e6816f60dc9c3ec3f01098d2c6"
     }
   ],
   "language": "kor",
   "latest_task": "8ad8f0e6816f60dc9c3ec3f01098d2c6",
-  "published": null
+  "published": {
+    "html_path": "content/kor/articles/21090339-b5d7-437e-9376-c299f8dbada9.html",
+    "html_sha256": "21b0b08c408046de30685ebff73f4f6022fa64f08b9101fc118350d771087f91",
+    "human_review": null,
+    "human_reviewed": false,
+    "issue_id": "e79821c1-b5b2-4e3c-b7e1-2fbddec2a742",
+    "metadata_path": "content/kor/articles/21090339-b5d7-437e-9376-c299f8dbada9.json",
+    "metadata_sha256": "9c4a935f76cd83019873fc84ed1752e0ccc207957ad7b6cd9b5f9ecdba79b3bc",
+    "model": "gpt-6-luna",
+    "notice_html": "<aside class=\"translation-notice\" data-translation-notice=\"ai\" lang=\"ko\" dir=\"ltr\" role=\"note\">\n  <p>이 글은 OpenAI의 인공지능(모델: gpt-6-luna)으로 번역되었으며 아직 사람의 검토를 거치지 않았습니다. 영어 원문이 권위 있는 기준입니다. 의미가 불확실한 경우 영어 원문을 확인해 주십시오. <a href=\"/en/articles/21090339-b5d7-437e-9376-c299f8dbada9/\" data-source-article-id=\"21090339-b5d7-437e-9376-c299f8dbada9\" hreflang=\"en\">영어 원문</a></p>\n</aside>",
+    "published_at": "2026-12-10T07:24:05+00:00",
+    "quality_score": 100,
+    "review_model": "gpt-6-luna",
+    "source_revision": "ccefc5a5c3d79409cc78319f94b5490718d30670",
+    "source_snapshot": "state/sources/c450e3fe6f9e81d14ba562819e46598cb18bee1227e19c0c578efafce00dd7e9.json",
+    "task": "8ad8f0e6816f60dc9c3ec3f01098d2c6",
+    "translation_key": "f81f47f74cfa359a15c2b643e092de0ce0864e6e3957b880fe7c375645585789"
+  }
 }

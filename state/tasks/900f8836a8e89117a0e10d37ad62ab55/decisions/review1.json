@@ -1,0 +1,21 @@
+{
+  "findings": [
+    {
+      "location": "المقطع الشعري الثالث، السطر الرابع",
+      "severity": "major",
+      "source_quote": "For child, when they are lifted / ‘Tis half the battle won",
+      "suggested_fix": "فيا بنيّ، حين تُرفع هذه التساؤلات عن كاهلك / يكون نصف المعركة قد حُسم",
+      "translation_quote": "فيا بنيّ، حين تُرفع هذه الأسئلة / يكون نصف المعركة قد حُسم"
+    },
+    {
+      "location": "المقطع الشعري الثالث، السطر السابع",
+      "severity": "minor",
+      "source_quote": "When God doth bear beside you",
+      "suggested_fix": "حين يحمل الله ذلك الحمل معك",
+      "translation_quote": "حين يحمل الله إلى جانبك"
+    }
+  ],
+  "outcome": "quality_rejection",
+  "reason": null,
+  "stage": "review1"
+}

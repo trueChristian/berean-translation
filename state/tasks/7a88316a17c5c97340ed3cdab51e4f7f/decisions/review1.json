@@ -1,0 +1,21 @@
+{
+  "findings": [
+    {
+      "location": "Paragraph 2",
+      "severity": "major",
+      "source_quote": "Everything besides this is self, is fiction, is respectability, is self will",
+      "suggested_fix": "Replace “aansienlikheid” with “fatsoenlikheid” or “respektabiliteit” to convey “respectability.”",
+      "translation_quote": "Alles behalwe dit is self, is fiksie, is aansienlikheid, is eiewilligheid"
+    },
+    {
+      "location": "Title",
+      "severity": "minor",
+      "source_quote": "The True Way of Turning to God",
+      "suggested_fix": "Die ware weg om jou tot God te wend",
+      "translation_quote": "Die ware weg na God"
+    }
+  ],
+  "outcome": "quality_rejection",
+  "reason": null,
+  "stage": "review1"
+}

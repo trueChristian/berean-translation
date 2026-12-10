@@ -1,0 +1,32 @@
+{
+  "received_at": "2026-12-10T07:23:41+00:00",
+  "response": {
+    "content": "{\"findings\":[{\"location\":\"HTML, list item citing Psalm 31:20\",\"severity\":\"major\",\"source_quote\":\"“Thou shalt hide them in the secret of his presence from the pride of man”\",\"suggested_fix\":\"«Ты укроешь их в тайне лица Твоего от гордости людской; скроешь их под кровом от распрей языка»\",\"translation_quote\":\"«Ты укроешь их в тайне лица Твоего от мятежей людских; скроешь их под кровом от распрей языка»\"}],\"findings_complete\":true,\"passed\":false,\"score\":92}",
+    "content_bytes": 616,
+    "content_evidence_truncated": false,
+    "content_sha256": "94cef412bd2ffbd9d5efe6add61cd4a40ac27fc7867a3777d3f03bfe2de5c800",
+    "finish_reason": "stop",
+    "model": "gpt-6-luna",
+    "outcome": "structured_response",
+    "provider_failure": null,
+    "usage": {
+      "completion_tokens": 658,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 512,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 4502,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 3399,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 5160
+    }
+  },
+  "review_attempts": 1,
+  "stage": "review1",
+  "translation_attempts": 1
+}

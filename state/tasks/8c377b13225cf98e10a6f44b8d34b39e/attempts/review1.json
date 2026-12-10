@@ -1,0 +1,32 @@
+{
+  "received_at": "2026-12-10T07:24:05+00:00",
+  "response": {
+    "content": "{\"findings\":[{\"location\":\"Poem, stanza 1, line 3\",\"severity\":\"minor\",\"source_quote\":\"So many “whys” and “wherefores”\",\"suggested_fix\":\"So viele „Warums“ und „Weshalbs“\",\"translation_quote\":\"So viele „Warum“ und „Weshalb“\"},{\"location\":\"Poem, stanza 3, final two lines\",\"severity\":\"minor\",\"source_quote\":\"When God doth bear beside you<br>That crushing load of lead!\",\"suggested_fix\":\"Wenn Gott an deiner Seite jene<br>erdrückende Bleilast trägt!\",\"translation_quote\":\"Wenn Gott an deiner Seite jene<br>Erdrückende Bleilast trägt!\"}],\"findings_complete\":true,\"passed\":true,\"score\":97}",
+    "content_bytes": 610,
+    "content_evidence_truncated": false,
+    "content_sha256": "72317a32d64c7ea7a67429f4c5fa5ba7885a9841ff48f638812d848a5745ca20",
+    "finish_reason": "stop",
+    "model": "gpt-6-luna",
+    "outcome": "structured_response",
+    "provider_failure": null,
+    "usage": {
+      "completion_tokens": 970,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 786,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 1900,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 797,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 2870
+    }
+  },
+  "review_attempts": 1,
+  "stage": "review1",
+  "translation_attempts": 1
+}

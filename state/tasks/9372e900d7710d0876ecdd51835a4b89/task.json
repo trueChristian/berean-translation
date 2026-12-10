@@ -5,7 +5,6 @@
   "autonomous_recovery": false,
   "base_html_sha256": null,
   "base_metadata_sha256": null,
-  "batch": "6ce64624b7c3496597aa03a0894aa4df",
   "campaign": "auto-725977ced2a7c5eebc4bb0c3fc8f43fbb49aa118d9149281493c80181b690ca7",
   "created_at": "2026-12-04T11:24:17+00:00",
   "events": [
@@ -28,10 +27,39 @@
         },
         "total_tokens": 6952
       }
+    },
+    {
+      "model": "gpt-6-luna",
+      "stage": "review1",
+      "usage": {
+        "completion_tokens": 990,
+        "completion_tokens_details": {
+          "accepted_prediction_tokens": 0,
+          "audio_tokens": 0,
+          "reasoning_tokens": 854,
+          "rejected_prediction_tokens": 0
+        },
+        "prompt_tokens": 7276,
+        "prompt_tokens_details": {
+          "audio_tokens": 0,
+          "cache_write_tokens": 6173,
+          "cached_tokens": 1100
+        },
+        "total_tokens": 8266
+      }
     }
   ],
   "failure_kind": "structured_response",
-  "findings": [],
+  "findings": [
+    {
+      "location": "Article, paragraph beginning “Our first meeting with the believers there”",
+      "severity": "minor",
+      "source_quote": "Our first meeting with the believers there felt like a reunion with old friends.",
+      "suggested_fix": "وہاں کے ایمانداروں سے ہماری پہلی ملاقات پرانے دوستوں سے دوبارہ ملنے جیسی محسوس ہوئی۔",
+      "translation_quote": "وہاں کے ایمانداروں سے ہماری پہلی ملاقات پرانا دوستوں سے دوبارہ ملنے جیسی محسوس ہوئی۔"
+    }
+  ],
+  "finished_at": "2026-12-10T07:24:09+00:00",
   "id": "9372e900d7710d0876ecdd51835a4b89",
   "issue_id": "e782e138-2ae7-4159-adcb-8df536c52447",
   "language": "urd",
@@ -120,9 +148,11 @@
     }
   },
   "protected": false,
+  "quality_score": 98,
   "rejection_reason": "Audit the full candidate against the authoritative English and substantiate each finding",
   "review_attempts": 1,
   "review_model": "gpt-6-luna",
+  "review_model_actual": "gpt-6-luna",
   "source_snapshot": "state/sources/b4248981bb2adfb174683f6061f834a696320f637a82fb62482cb7e8cc61cfe2.json",
   "stage": "review1",
   "stage_budget": {
@@ -138,7 +168,7 @@
     "total_reserved_usd": 0.089038,
     "version": 1
   },
-  "status": "in_batch",
+  "status": "complete",
   "translation_attempts": 1,
   "translation_key": "359486b5a8541e018b2b081bfadedf58103f3cb9fdf7d811bce9f234a49a076f",
   "translation_model_actual": "gpt-6-luna"

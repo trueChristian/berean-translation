@@ -1,0 +1,21 @@
+{
+  "findings": [
+    {
+      "location": "Del 2, stycket som börjar ”En kväll”",
+      "severity": "minor",
+      "source_quote": "nothing seemed to stand out",
+      "suggested_fix": "Ändra till ”ingenting verkade sticka ut” eller ”inget verkade särskilt framträdande”.",
+      "translation_quote": "tycktes ingenting stå ut"
+    },
+    {
+      "location": "Del 1, stycket som börjar ”Tiden gick”",
+      "severity": "minor",
+      "source_quote": "home situations",
+      "suggested_fix": "Överväg ”hemförhållanden” i stället för ”hemsituationer”.",
+      "translation_quote": "hemsituationer"
+    }
+  ],
+  "outcome": "quality_pass",
+  "reason": null,
+  "stage": "review1"
+}

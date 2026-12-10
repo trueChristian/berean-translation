@@ -1,0 +1,32 @@
+{
+  "received_at": "2026-12-10T07:23:16+00:00",
+  "response": {
+    "content": "{\"findings\":[{\"location\":\"§ «Μείωση της φλεγμονής», παράγραφος 4\",\"severity\":\"minor\",\"source_quote\":\"“The point is not that simply eating whole foods will eliminate these issues”\",\"suggested_fix\":\"«Το ζητούμενο δεν είναι ότι η απλή κατανάλωση τροφίμων ολικής μορφής θα εξαλείψει αυτά τα προβλήματα»\",\"translation_quote\":\"«Το ζητούμενο δεν είναι ότι η κατανάλωση αποκλειστικά τροφίμων ολικής μορφής θα εξαλείψει αυτά τα προβλήματα»\"},{\"location\":\"Σε όλο το άρθρο, ιδίως τίτλοι «Τρόφιμα ολικής μορφής» και «Τα τρόφιμα ολικής μορφής βοηθούν στον έλεγχο του βάρους»\",\"severity\":\"minor\",\"source_quote\":\"“Whole Foods”\",\"suggested_fix\":\"Χρησιμοποιήστε με συνέπεια έναν πιο φυσικό και σαφή όρο, όπως «μη επεξεργασμένα ή ελάχιστα επεξεργασμένα τρόφιμα», προσαρμόζοντας ανάλογα τις σχετικές φράσεις.\",\"translation_quote\":\"«τρόφιμα ολικής μορφής»\"}],\"findings_complete\":true,\"passed\":true,\"score\":96}",
+    "content_bytes": 1361,
+    "content_evidence_truncated": false,
+    "content_sha256": "4deef02265d194721e7e08adf5d367c34960a0687af055eac7685ce5ab434d39",
+    "finish_reason": "stop",
+    "model": "gpt-6-luna",
+    "outcome": "structured_response",
+    "provider_failure": null,
+    "usage": {
+      "completion_tokens": 1272,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 969,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 9590,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 8487,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 10862
+    }
+  },
+  "review_attempts": 1,
+  "stage": "review1",
+  "translation_attempts": 1
+}

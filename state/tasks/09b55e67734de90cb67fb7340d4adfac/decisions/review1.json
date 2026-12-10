@@ -1,0 +1,14 @@
+{
+  "findings": [
+    {
+      "location": "Absatz 2",
+      "severity": "major",
+      "source_quote": "Everything besides this is self",
+      "suggested_fix": "„Alles andere ist das eigene Ich, ist Einbildung, ist Ansehen, ist Eigenwille …“",
+      "translation_quote": "Alles andere ist Selbstsucht, ist Einbildung, ist Anstand, ist Eigenwille"
+    }
+  ],
+  "outcome": "quality_rejection",
+  "reason": null,
+  "stage": "review1"
+}

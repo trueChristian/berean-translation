@@ -5,7 +5,6 @@
   "autonomous_recovery": false,
   "base_html_sha256": null,
   "base_metadata_sha256": null,
-  "batch": "6ce64624b7c3496597aa03a0894aa4df",
   "campaign": "auto-725977ced2a7c5eebc4bb0c3fc8f43fbb49aa118d9149281493c80181b690ca7",
   "created_at": "2026-12-04T11:24:17+00:00",
   "events": [
@@ -28,10 +27,46 @@
         },
         "total_tokens": 4442
       }
+    },
+    {
+      "model": "gpt-6-luna",
+      "stage": "review1",
+      "usage": {
+        "completion_tokens": 1365,
+        "completion_tokens_details": {
+          "accepted_prediction_tokens": 0,
+          "audio_tokens": 0,
+          "reasoning_tokens": 1139,
+          "rejected_prediction_tokens": 0
+        },
+        "prompt_tokens": 4796,
+        "prompt_tokens_details": {
+          "audio_tokens": 0,
+          "cache_write_tokens": 3693,
+          "cached_tokens": 1100
+        },
+        "total_tokens": 6161
+      }
     }
   ],
   "failure_kind": "structured_response",
-  "findings": [],
+  "findings": [
+    {
+      "location": "Poem, stanza beginning “The gates of hell”",
+      "severity": "minor",
+      "source_quote": "“Ah! join me to thy secret ones!”",
+      "suggested_fix": "Replace “נאמניך” with “הנסתרים שלך” (for example, “אה, צרף אותי אל הנסתרים שלך!”) to preserve the sense of God’s hidden people.",
+      "translation_quote": "“אה, צרף אותי לנאמניך הנסתרים!”"
+    },
+    {
+      "location": "Poem, stanza beginning “Join every soul”",
+      "severity": "minor",
+      "source_quote": "“And all in all for ever live!”",
+      "suggested_fix": "Revise “וחיה בכול ובכל לעולם!” to convey the theological sense of living as “all in all,” for example: “והיה הכול בכול לעולם!”",
+      "translation_quote": "“וחיה בכול ובכל לעולם!”"
+    }
+  ],
+  "finished_at": "2026-12-10T07:23:54+00:00",
   "id": "6e89f4836616caf78709df984e38a761",
   "issue_id": "e782e138-2ae7-4159-adcb-8df536c52447",
   "language": "heb",
@@ -120,9 +155,11 @@
     }
   },
   "protected": false,
+  "quality_score": 97,
   "rejection_reason": "Audit the full candidate against the authoritative English and substantiate each finding",
   "review_attempts": 1,
   "review_model": "gpt-6-luna",
+  "review_model_actual": "gpt-6-luna",
   "source_snapshot": "state/sources/bb995360e8b4b1511af16040b693830fb38085b495079a314f936c42e2cf95cc.json",
   "stage": "review1",
   "stage_budget": {
@@ -138,7 +175,7 @@
     "total_reserved_usd": 0.087404,
     "version": 1
   },
-  "status": "in_batch",
+  "status": "complete",
   "translation_attempts": 1,
   "translation_key": "d84ac32ff728e83569548baf30dd444882e1d15c16bfa4fae0d45f0dd607985c",
   "translation_model_actual": "gpt-6-luna"

@@ -1,0 +1,38 @@
+{
+  "provenance": {
+    "model": "gpt-6-luna",
+    "request_id": "74bc81fd-1859-4bb4-ba92-ffeb30dbf2f7",
+    "response_id": "chatcmpl-EtS9Rpo6o5JTOj8wHrhd2BZnQhuML",
+    "usage": {
+      "completion_tokens": 1051,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 914,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 5745,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 4642,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 6796
+    }
+  },
+  "received_at": "2026-12-10T07:23:57+00:00",
+  "result": {
+    "findings": [
+      {
+        "location": "মূল লেখার “দ্বিতীয়ত” অনুচ্ছেদ",
+        "severity": "major",
+        "source_quote": "ONLY positive, definite, and persisted-in unbelief and disobedience",
+        "suggested_fix": "“কেবল সচেতন, সুনির্দিষ্ট ও অব্যাহত অবিশ্বাস এবং অবাধ্যতাই”",
+        "translation_quote": "কেবল ইতিবাচক, সুনির্দিষ্ট ও অব্যাহত অবিশ্বাস এবং অবাধ্যতাই"
+      }
+    ],
+    "findings_complete": true,
+    "passed": false,
+    "score": 93
+  }
+}

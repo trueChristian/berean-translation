@@ -1,0 +1,14 @@
+{
+  "findings": [
+    {
+      "location": "HTML, párrafo bajo «Reducción de los problemas gastrointestinales»",
+      "severity": "major",
+      "source_quote": "“Too many of the wrong bacteria lead to indigestion, as well as obesity and higher levels of inflammation.”",
+      "suggested_fix": "«Un exceso de bacterias perjudiciales puede causar indigestión, además de obesidad y niveles más altos de inflamación».",
+      "translation_quote": "«El exceso de bacterias perjudiciales causa indigestión, además de obesidad y niveles más altos de inflamación»."
+    }
+  ],
+  "outcome": "quality_rejection",
+  "reason": null,
+  "stage": "review1"
+}

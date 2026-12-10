@@ -1,0 +1,32 @@
+{
+  "received_at": "2026-12-10T07:23:57+00:00",
+  "response": {
+    "content": "{\"findings\":[{\"location\":\"Paragraph 4\",\"severity\":\"minor\",\"source_quote\":\"The moral decline of the world slowly infiltrated professing Christianity.\",\"suggested_fix\":\"Die wêreld se morele agteruitgang het geleidelik die Christendom binnegedring wat bely dat dit Christelik is.\",\"translation_quote\":\"Die wêreld se morele agteruitgang het geleidelik die Christendom wat belydende Christenskap voorgee, binnegedring.\"}],\"findings_complete\":true,\"passed\":true,\"score\":97}",
+    "content_bytes": 469,
+    "content_evidence_truncated": false,
+    "content_sha256": "dd8a1cc094a63387d90825c2d8ba9bdf721da00922e13716ee2ab15564ca9347",
+    "finish_reason": "stop",
+    "model": "gpt-6-luna",
+    "outcome": "structured_response",
+    "provider_failure": null,
+    "usage": {
+      "completion_tokens": 858,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 727,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 3636,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 2533,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 4494
+    }
+  },
+  "review_attempts": 1,
+  "stage": "review1",
+  "translation_attempts": 1
+}

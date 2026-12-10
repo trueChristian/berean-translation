@@ -1,0 +1,38 @@
+{
+  "provenance": {
+    "model": "gpt-6-luna",
+    "request_id": "9b7c1d13-9ba6-459e-8719-4fd3461fae88",
+    "response_id": "chatcmpl-EtS9p248mZgPRUElsQqwEme2TU3RJ",
+    "usage": {
+      "completion_tokens": 435,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 338,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 1758,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 655,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 2193
+    }
+  },
+  "received_at": "2026-12-10T07:24:01+00:00",
+  "result": {
+    "findings": [
+      {
+        "location": "HTML, second blockquote paragraph",
+        "severity": "minor",
+        "source_quote": "Herein lies the real place of Christian scholarship.",
+        "suggested_fix": "Hierin lê die werklike rol van Christelike geleerdheid.",
+        "translation_quote": "Hierin lê die werklike bestaansrede van Christelike geleerdheid."
+      }
+    ],
+    "findings_complete": true,
+    "passed": true,
+    "score": 98
+  }
+}

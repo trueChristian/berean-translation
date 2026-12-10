@@ -1,0 +1,28 @@
+{
+  "findings": [
+    {
+      "location": "শেষের দীর্ঘ চিঠি, প্রথম অনুচ্ছেদ",
+      "severity": "minor",
+      "source_quote": "“had accumulated a library”",
+      "suggested_fix": "ব্যক্তিগত বইয়ের সংগ্রহ বোঝাতে “একটি গ্রন্থাগার গড়ে তুলেছিলাম” বদলে “বইয়ের একটি বড় সংগ্রহ গড়ে তুলেছিলাম” লিখুন।",
+      "translation_quote": "“একটি গ্রন্থাগার গড়ে তুলেছিলাম”"
+    },
+    {
+      "location": "পল গ্রাবারের অন্ত্যেষ্টিক্রিয়া-সংক্রান্ত চিঠি, প্রথম অনুচ্ছেদ",
+      "severity": "minor",
+      "source_quote": "“sound, serious literature”",
+      "suggested_fix": "এখানে “sound” অর্থ নির্ভরযোগ্য বা সুস্থ—“বিশুদ্ধ” নয়। লিখুন, যেমন: “নির্ভরযোগ্য ও গম্ভীর সাহিত্য”।",
+      "translation_quote": "“বিশুদ্ধ ও গম্ভীর সাহিত্য”"
+    },
+    {
+      "location": "পল গ্রাবারের অন্ত্যেষ্টিক্রিয়া-সংক্রান্ত চিঠি, প্রথম বাক্য",
+      "severity": "minor",
+      "source_quote": "“Please add my name to your mailing list.”",
+      "suggested_fix": "“আপনারদের” বদলে প্রমিত “আপনাদের” ব্যবহার করুন; যেমন: “অনুগ্রহ করে আপনাদের ডাক-প্রাপকের তালিকায় আমার নাম যোগ করুন।”",
+      "translation_quote": "“অনুগ্রহ করে আপনারদের ডাক-প্রাপকের তালিকায় আমার নাম যোগ করুন।”"
+    }
+  ],
+  "outcome": "complete",
+  "reason": null,
+  "stage": "terminal"
+}

@@ -1,0 +1,28 @@
+{
+  "findings": [
+    {
+      "location": "Title",
+      "severity": "minor",
+      "source_quote": "Vaccinated. . . To Be or Not To Be?",
+      "suggested_fix": "Divaksinasi… atau Tidak?",
+      "translation_quote": "Divaksinasi… Jadi atau Tidak?"
+    },
+    {
+      "location": "Vaksin Lain, paragraf pertama",
+      "severity": "minor",
+      "source_quote": "to trigger the immune response. create immunity.",
+      "suggested_fix": "untuk memicu respons kekebalan dan menciptakan kekebalan.",
+      "translation_quote": "untuk memicu respons kekebalan. menciptakan kekebalan."
+    },
+    {
+      "location": "Vaksin-Vaksin Awal, paragraf ketiga",
+      "severity": "minor",
+      "source_quote": "the spike protein on the COVID virus",
+      "suggested_fix": "protein lonjakan pada virus COVID",
+      "translation_quote": "protein paku pada virus COVID"
+    }
+  ],
+  "outcome": "complete",
+  "reason": null,
+  "stage": "terminal"
+}

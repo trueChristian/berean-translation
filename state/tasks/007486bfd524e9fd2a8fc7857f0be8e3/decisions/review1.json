@@ -1,0 +1,35 @@
+{
+  "findings": [
+    {
+      "location": "Paragraph beginning “From the start of the Anabaptist movement”",
+      "severity": "major",
+      "source_quote": "“the Roman Catholic theologian Franz Agricola”",
+      "suggested_fix": "“התאולוג הקתולי פרנץ אגריקולה”",
+      "translation_quote": "“התאולוג הקתולי רומן פרנץ אגריקולה”"
+    },
+    {
+      "location": "Paragraph beginning “In 1 Timothy 2:8-10”",
+      "severity": "minor",
+      "source_quote": "“adorn, shamefacedness, and sobriety”",
+      "suggested_fix": "“להתקשט, צניעות ואיפוק”",
+      "translation_quote": "“להתקשט, בושה וצניעות, ו... מתינות”"
+    },
+    {
+      "location": "Alt text for image c830db53-56e5-4b70-8021-8471740a3aa3-2.jpg",
+      "severity": "minor",
+      "source_quote": "“Team of workhorses standing in a plowed field”",
+      "suggested_fix": "“קבוצת סוסי עבודה עומדת בשדה חרוש”",
+      "translation_quote": "“צמד סוסי עבודה עומדים בשדה חרוש”"
+    },
+    {
+      "location": "Quotation following “Gerald Heard, speaking of the ancient Greek word praos says”",
+      "severity": "minor",
+      "source_quote": "“The tamed are not the tame ...”",
+      "suggested_fix": "“המאולפים אינם סתם חיות מאולפות ...”",
+      "translation_quote": "“המאולפים אינם חסרי כוח ...”"
+    }
+  ],
+  "outcome": "quality_rejection",
+  "reason": null,
+  "stage": "review1"
+}

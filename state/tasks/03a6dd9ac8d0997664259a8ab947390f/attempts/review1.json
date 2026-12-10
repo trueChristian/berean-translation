@@ -1,0 +1,32 @@
+{
+  "received_at": "2026-12-10T07:23:11+00:00",
+  "response": {
+    "content": "{\"findings\":[{\"location\":\"الفقرة المقتبسة عن «اتفاقهم الأخوي»\",\"severity\":\"minor\",\"source_quote\":\"or be involved with astrology, witchcraft, or alchemy.\",\"suggested_fix\":\"استبدل «الكيمياء القديمة» بـ«الخيمياء» في هذه العبارة.\",\"translation_quote\":\"أو ينخرط في التنجيم أو السحر أو الكيمياء القديمة.\"}],\"findings_complete\":true,\"passed\":true,\"score\":98}",
+    "content_bytes": 469,
+    "content_evidence_truncated": false,
+    "content_sha256": "c214333645e64354a9a6faf7c89675d3c81dd0587ed113138838987c792359d3",
+    "finish_reason": "stop",
+    "model": "gpt-6-luna",
+    "outcome": "structured_response",
+    "provider_failure": null,
+    "usage": {
+      "completion_tokens": 792,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 670,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 9071,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 7968,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 9863
+    }
+  },
+  "review_attempts": 1,
+  "stage": "review1",
+  "translation_attempts": 1
+}

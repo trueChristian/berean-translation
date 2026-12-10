@@ -1,0 +1,38 @@
+{
+  "provenance": {
+    "model": "gpt-6-luna",
+    "request_id": "f50a21e1-4575-45d8-a6c6-5295e3e391ad",
+    "response_id": "chatcmpl-EtS9JaVu3KTljOMOOqPXcFeZaS7iW",
+    "usage": {
+      "completion_tokens": 807,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 656,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 10082,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 8979,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 10889
+    }
+  },
+  "received_at": "2026-12-10T07:23:28+00:00",
+  "result": {
+    "findings": [
+      {
+        "location": "La vita claustrale, primo paragrafo",
+        "severity": "major",
+        "source_quote": "“Conrad rejected the counsel of Alexander Mack, although he still honored him by not pursuing the Brethren.”",
+        "suggested_fix": "«Conrad respinse i consigli di Alexander Mack, anche se continuò a onorarlo evitando di cercare di attirare a sé i Fratelli.»",
+        "translation_quote": "“Conrad respinse i consigli di Alexander Mack, anche se continuò a onorarlo evitando di perseguire i Fratelli.”"
+      }
+    ],
+    "findings_complete": true,
+    "passed": false,
+    "score": 94
+  }
+}

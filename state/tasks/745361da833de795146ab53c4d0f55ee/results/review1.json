@@ -1,0 +1,45 @@
+{
+  "provenance": {
+    "model": "gpt-6-luna",
+    "request_id": "fb3b5750-98fa-4d4e-bf1a-1b6a7a1385e7",
+    "response_id": "chatcmpl-EtS9MUqLbgQzmFBT4q9XOmc9MZcsn",
+    "usage": {
+      "completion_tokens": 689,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 484,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 4465,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 3362,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 5154
+    }
+  },
+  "received_at": "2026-12-10T07:23:56+00:00",
+  "result": {
+    "findings": [
+      {
+        "location": "alt text",
+        "severity": "minor",
+        "source_quote": "“chalk stars”",
+        "suggested_fix": "Αντικαταστήστε το «κιμωλιαστά αστέρια» με το «αστέρια σχεδιασμένα με κιμωλία».",
+        "translation_quote": "«κιμωλιαστά αστέρια»"
+      },
+      {
+        "location": "Παράγραφος 15",
+        "severity": "minor",
+        "source_quote": "“at a church supper and hymn singing”",
+        "suggested_fix": "Αντικαταστήστε το «σε ένα εκκλησιαστικό δείπνο και ύμνους» με το «σε ένα εκκλησιαστικό δείπνο και σε μια εκδήλωση με ύμνους».",
+        "translation_quote": "«σε ένα εκκλησιαστικό δείπνο και ύμνους»"
+      }
+    ],
+    "findings_complete": true,
+    "passed": true,
+    "score": 96
+  }
+}
