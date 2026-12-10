@@ -1,0 +1,28 @@
+{
+  "findings": [
+    {
+      "location": "Opening paragraphs; also recurring phrase in the Isaiah 61 reflection, conclusion, and final question",
+      "severity": "major",
+      "source_quote": "“good spell” ... “good news”",
+      "suggested_fix": "Translate the recurring phrase into Arabic throughout (for example, «بشرى» or «خبر سار»), including where the article explicitly explains the wordplay; do not leave the substantive phrase in English.",
+      "translation_quote": "«good spell» ... «أخبار سارة»"
+    },
+    {
+      "location": "The problem, paragraph beginning “But … God knew man was unable…”",
+      "severity": "major",
+      "source_quote": "“God submitted man in hope and began to share promises”",
+      "suggested_fix": "Revise to convey that God subjected humanity while giving hope, for example: «أخضع الله الإنسان، لكنه فعل ذلك على رجاء، وبدأ يعلن وعودًا...»",
+      "translation_quote": "«لكن الله أخضع الإنسان للرجاء وبدأ يعلن وعودًا»"
+    },
+    {
+      "location": "Final bold paragraph",
+      "severity": "minor",
+      "source_quote": "“Have you let the Messiah speak to you His law”",
+      "suggested_fix": "Use natural Arabic object pronouns: «هل سمحتَ للمسيح أن يكلمك بشريعته ... وأن يعيدك إلى الله...»",
+      "translation_quote": "«هل سمحتَ أنت للمسيح أن يكلم أنت بشريعته ... وأن يعيد أنت إلى الله»"
+    }
+  ],
+  "outcome": "not_ready",
+  "reason": "HTML structure, IDs, links, or immutable attributes changed; first difference at signature[368]: source /article[1]/p[63]/strong[1]/em[4] ('start', 'em', ()); translation /article[1]/p[63]/strong[1] ('end', 'strong')",
+  "stage": "terminal"
+}

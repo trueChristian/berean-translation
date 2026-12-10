@@ -1,0 +1,32 @@
+{
+  "received_at": "2026-12-10T08:07:59+00:00",
+  "response": {
+    "content": "{\"html\":\"<article data-article-id=\\\"22d6c0e1-ac83-46e4-b80c-e24fde12e8d0\\\">\\n  <blockquote>\\n    <p>״העניין פשוט למדי. קל מאוד להבין את כתבי הקודש. אבל אנחנו, הנוצרים, חבורה של רמאים תחמנים. אנחנו מעמידים פנים שאיננו מסוגלים להבין אותם, כי אנחנו יודעים היטב שברגע שנבין, נהיה מחויבים לפעול בהתאם. קחו כל מילה בברית החדשה ושכחו הכול מלבד התחייבותכם לפעול בהתאם. ׳אלוהים אדירים,׳ תאמרו, ׳אם אעשה זאת, כל חיי ייהרסו.׳</p>\\n    <p>כאן טמון מקומה האמיתי של המלומדות הנוצרית. המלומדות הנוצרית היא המצאה אדירה של הכנסייה, שנועדה להגן על עצמה מפני כתבי הקודש, כדי שנוכל להמשיך להיות נוצרים טובים בלי שכתבי הקודש יתקרבו אלינו יותר מדי. נורא ליפול לידיו של האל החי. כן, נורא אפילו להיות לבד עם הברית החדשה.״</p>\\n  </blockquote>\\n  <p>—סרן קירקגור</p>\\n</article>\\n\",\"section\":null,\"subtitle\":null,\"title\":\"העניין פשוט למדי\"}",
+    "content_bytes": 1306,
+    "content_evidence_truncated": false,
+    "content_sha256": "a52842313bd5b8e9d2fc4e7e05b93ac20142bc6eda6ce0309182524451ee011a",
+    "finish_reason": "stop",
+    "model": "gpt-6-luna",
+    "outcome": "structured_response",
+    "provider_failure": null,
+    "usage": {
+      "completion_tokens": 491,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 164,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 1563,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 1560,
+        "cached_tokens": 0
+      },
+      "total_tokens": 2054
+    }
+  },
+  "review_attempts": 1,
+  "stage": "correct",
+  "translation_attempts": 2
+}

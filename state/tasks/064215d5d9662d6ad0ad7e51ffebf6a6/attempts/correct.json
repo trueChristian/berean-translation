@@ -1,0 +1,32 @@
+{
+  "received_at": "2026-12-10T08:07:43+00:00",
+  "response": {
+    "content": "{\"html\":\"<article data-article-id=\\\"1c6bc9f7-00f7-490f-8b4e-97310b31eb9e\\\">\\n  <figure><img src=\\\"/images/articles/1c6bc9f7-00f7-490f-8b4e-97310b31eb9e-1.jpg\\\" alt=\\\"Sjøfolk på riggen og dekket på et skip.\\\"></figure>\\n  <p class=\\\"poem\\\">Å, for en besetning! Besetningen som bemanner<br>det mektige skipet, hvis ferd går<br>fra jorden til himmelen, over tidens hav,<br>en utvalgt besetning, et strålende skip.</p>\\n  <p class=\\\"poem\\\">En besetning ulik alle andre, om bord<br>på et skip ulikt alle andre; Herren<br>og kapteinen, som står ved roret,<br>er Kristus selv. Rundt ham kneler</p>\\n  <p class=\\\"poem\\\">den tilbedende besetningen. De vil dø, de vil leve,<br>de vil gi sin svette, sitt strev og sine tårer<br>for bare å få bemanne hans skip<br>på denne udødelige, himmelske ferden!</p>\\n  <p class=\\\"poem\\\">De er modige menn, både unge og gamle;<br>gjort tapre av sin fullstendige troskap,<br>fra hver nasjon kommer de for å tjene<br>med arm og muskel, hjerte og mot,</p>\\n  <p class=\\\"poem\\\">de flykter ikke fra fare, kjenner ingen frykt;<br>troen deres er fast, oppdraget klart;<br>kallet og hengivenheten er urokkelige,<br>hjertene og motivene deres er helt rene</p>\\n  <p class=\\\"poem\\\">i stille vær, i storm, gjennom fryktelige netter,<br>gamle sjøfolk, veteraner fra kampen –<br>nye sjøfolk, som gjør alt de kan –<br>de er alle bare elever av mannen</p>\\n  <p class=\\\"poem\\\">som styrer skipet. Ikke berømte menn,<br>ikke en dyktig elite som har skapt seg et navn,<br>ikke pompøse kirkemenn i drakter<br>av kunstig hellighet;</p>\\n  <p class=\\\"poem\\\">Ingen kapper så stivede, ingen sinn så store<br>at de ikke bøyer seg og løfter en fallen kamerat,<br>eller dykker ned i en grumsete bølge<br>for å redde livet til en døende synder.</p>\\n  <p class=\\\"poem\\\">Deres adel, deres stolthet,<br>alt fra fortiden har de lagt bak seg.<br>Å, for en besetning! En usannsynlig besetning,<br>hver og én unik, men hver og én trofast;</p>\\n  <p class=\\\"poem\\\">særegne, ekte, skapt<br>til sin egen plass (ingen spiller en rolle),<br>uten å vike fra losens plan,<br>deres eneste forbilde er den mannen!</p>\\n  <p class=\\\"poem\\\">For dem kjempet han, led og blødde,<br>nå ville de gi sin siste bloddråpe<br>for ham. I dette, bare i dette,<br>blir disse så ulike mennene ett ...</p>\\n  <p class=\\\"poem\\\">De kjenner kapteinen sin! For et liv!<br>De er løskjøpt; ingen storm eller strid<br>kan ta gleden fra dem. Frigjort, gjort nye,<br>å, for en mangfoldig, gledelig besetning!</p>\\n  <p class=\\\"poem\\\">Kjærlighet er løsenet på dekk;<br>i kjærlighet rekker de ut til vrakene<br>fra andre skip som har gått tapt rundt dem,<br>til sjeler som kastes omkring på bølgene.</p>\\n  <p class=\\\"poem\\\">Med hjerter like ømme som Herrens<br>møter de fienden og trekker sverdene<br>sine, og driver helvetes hærskarer på flukt.<br>En kjærlighet som aldri kjenner nederlag.</p>\\n  <p class=\\\"poem\\\">De elsker så høyt at kjærligheten flommer over;<br>ingen større glede kjenner en i besetningen<br>enn når en druknende mann trygt blir brakt inn<br>fra syndens bølgende dyp,</p>\\n  <p class=\\\"poem\\\">finner glede og et liv som for alltid er nytt,<br>og fellesskap blant besetningen.</p>\\n  <p>—James Troyer<br>—Santiago, Costa Rica</p>\\n</article>\\n\",\"section\":null,\"subtitle\":null,\"title\":\"Å, for en mangfoldig besetning!\"}",
+    "content_bytes": 3367,
+    "content_evidence_truncated": false,
+    "content_sha256": "e2008b4da15a39254f0bdee7a1e08058a110de4b3ff455cb0ef872f5fb3fd1b2",
+    "finish_reason": "stop",
+    "model": "gpt-6-luna",
+    "outcome": "structured_response",
+    "provider_failure": null,
+    "usage": {
+      "completion_tokens": 1314,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 173,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 3090,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 3087,
+        "cached_tokens": 0
+      },
+      "total_tokens": 4404
+    }
+  },
+  "review_attempts": 1,
+  "stage": "correct",
+  "translation_attempts": 2
+}

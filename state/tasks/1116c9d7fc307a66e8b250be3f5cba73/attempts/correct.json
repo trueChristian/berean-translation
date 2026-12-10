@@ -1,0 +1,32 @@
+{
+  "received_at": "2026-12-10T08:07:45+00:00",
+  "response": {
+    "content": "{\"html\":\"<article data-article-id=\\\"ba84cac6-413c-49f5-a229-d74ed4913f69\\\">\\n  <p class=\\\"poem\\\">הו, מדוע אני כאן, במקום הזה של ייסורים<br />\\nכשאחרים נכנסו אל נחלת המבורכים?<br />\\nדרך הישועה של אלוהים הוכרזה לבני אדם;<br />\\nשמעתי אותה ושמעתי, שוב ושוב.</p>\\n  <p class=\\\"poem\\\">מדוע לא הקשבתי ולא שבתי מחטאי<br />\\nולא פתחתי את לבי והנחתי לישוע להיכנס?<br />\\nאת נפשי מכרתי תמורת תענוגות העולם החולפים,<br />\\nהדרך שבחרתי הביאה אותי לגיהינום.</p>\\n  <p class=\\\"poem\\\">הלוואי שהייתי חולם, אך אבוי, זו האמת.<br />\\nאת הדרך להיוושע שמעתי וידעתי;<br />\\nימיי עלי אדמות חלפו כה מהר,<br />\\nכמה מעט חשבתי על היום שבו אמות.</p>\\n  <p class=\\\"poem\\\">כשרוח הקודש של אלוהים הפצירה בי,<br />\\nהקשיתי את לבי והפניתי עורף לתחינתה.<br />\\nבדרך החטא, בשביל הרחב,<br />\\nבחרתי והלכתי עד יום מותי.</p>\\n  <p class=\\\"poem\\\">לעד עליי לשכון במקום הזה.<br />\\nהלוואי שיכולתי למחוק מזיכרוני<br />\\nאת מחשבות העבר שרודפות אותי כל כך.<br />\\nהו, היכן יש מחסה שאליו אוכל ללכת?</p>\\n  <p class=\\\"poem\\\">העינוי והסבל האלה — כמה זמן אוכל לשאתם?<br />\\nרק עבור השטן והשדים תוכננו אלה.<br />\\nמחסהו של אלוהים הוא ישוע, זה שדחיתי;<br />\\nהוא הציע ישועה, אך אני הפניתי לו עורף.</p>\\n  <p class=\\\"poem\\\">אחיי ואחיותיי, הלוואי שיכולתי להזהיר אתכם.<br />\\nמוטב היה אילו לא נולדתי.<br />\\nהמחיר שעליי לשלם נורא מכדי לתאר,<br />\\nחיי בלי אלוהים הובילו היישר לגיהינום.</p>\\n  <p class=\\\"poem\\\">הו, נשמה בלי המשיח, האם אלה יהיו מילות זעקתך?<br />\\nדבר אלוהים מצהיר בבירור שכל בני האדם חייבים למות.<br />\\nהימלטו מן הגיהינום ומאימותיו בעודכם יכולים!<br />\\nבואו אל המושיע; הוא יושיע אתכם היום!</p>\\n  <figure><img src=\\\"/images/articles/ba84cac6-413c-49f5-a229-d74ed4913f69-1.jpg\\\" alt=\\\"להבות צהובות וכתומות בוהקות על רקע כהה.\\\" /></figure>\\n</article>\\n\",\"section\":\"שיר\",\"subtitle\":null,\"title\":\"קול מן הגיהינום\"}",
+    "content_bytes": 2700,
+    "content_evidence_truncated": false,
+    "content_sha256": "2a8b79db46226d6e0e2879aeabc111d66bf21625e46a106a4a7e257deb8a437c",
+    "finish_reason": "stop",
+    "model": "gpt-6-luna",
+    "outcome": "structured_response",
+    "provider_failure": null,
+    "usage": {
+      "completion_tokens": 1040,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 275,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 2341,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 2338,
+        "cached_tokens": 0
+      },
+      "total_tokens": 3381
+    }
+  },
+  "review_attempts": 1,
+  "stage": "correct",
+  "translation_attempts": 2
+}

@@ -1,0 +1,32 @@
+{
+  "received_at": "2026-12-10T08:07:54+00:00",
+  "response": {
+    "content": "{\"html\":\"<article data-article-id=\\\"bfff16aa-7646-43a4-b51a-e96de425fc88\\\">\\n<p class=\\\"drop-cap\\\">Het kwaad van gisteren is voorbij; wat voor morgen bestemd is, is nog niet aangebroken. Zou het niet goed zijn als we dag voor dag met de Heer konden leven? Dit doet me denken aan een fabel. Een vader vroeg een jong kind om een grote stapel hout te dragen. Het kind probeerde het, maar de stapel was te zwaar voor hem; hij kon hem niet optillen. Toen maakte de vader de banden los en zei: ‘Draag één stuk hout tegelijk.’ Dat deed het kind gemakkelijk, totdat het de hele stapel had weggehaald.</p>\\n<figure>\\n  <img src=\\\"/images/articles/bfff16aa-7646-43a4-b51a-e96de425fc88-1.jpg\\\" alt=\\\"Een oudere man naast een jongere man die een bundel hout draagt\\\">\\n</figure>\\n<p>Zo worden de zorgen van een maand of een jaar, die voor ons te zwaar zouden zijn als ze allemaal tegelijk kwamen, door onze wijze en genadige Heer verdeeld in dagelijkse porties. We hoeven als het ware elke dag maar één stuk hout te dragen. Maar vaak <em>kunnen we het niet</em> of <em>willen we het niet</em> ’s avonds neerleggen, nadat we het stuk de hele dag hebben gedragen. En we nemen de stukken hout op die voor toekomstige dagen of weken zijn bestemd, lang voordat de tijd daarvoor is aangebroken. Geen wonder dat we zeggen: ‘O, wat een zware last!’ ‘O, wat ben ik moe.’ Welnu, de dag komt waarop we hopen elke last neer te leggen en voor altijd afscheid te nemen van zonde, verdriet en zorgen.</p>\\n</article>\\n\",\"section\":null,\"subtitle\":null,\"title\":\"Eén stuk hout tegelijk\"}",
+    "content_bytes": 1576,
+    "content_evidence_truncated": false,
+    "content_sha256": "a96dda6301900263e81d6f7e65324d5d6919a3e492783a2b36df92091191c93d",
+    "finish_reason": "stop",
+    "model": "gpt-6-luna",
+    "outcome": "structured_response",
+    "provider_failure": null,
+    "usage": {
+      "completion_tokens": 808,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 384,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 1777,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 1774,
+        "cached_tokens": 0
+      },
+      "total_tokens": 2585
+    }
+  },
+  "review_attempts": 1,
+  "stage": "correct",
+  "translation_attempts": 2
+}

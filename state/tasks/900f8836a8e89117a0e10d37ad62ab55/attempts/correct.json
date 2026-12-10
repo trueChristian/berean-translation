@@ -1,0 +1,32 @@
+{
+  "received_at": "2026-12-10T08:08:00+00:00",
+  "response": {
+    "content": "{\"html\":\"<article data-article-id=\\\"7a286672-8be3-4e14-a9ca-f1780d9845b6\\\">\\n<figure>\\n  <img src=\\\"/images/articles/7a286672-8be3-4e14-a9ca-f1780d9845b6-1.jpg\\\" alt=\\\"رجل يمشي مستندًا إلى عصا، بينما ينحني تحت عبء ثقيل\\\">\\n</figure>\\n<p class=\\\"poem\\\"><strong>أرى شخصًا ينحني<br>تحت حملٍ ثقيل<br>كم من «لماذا» و«كيف»<br>تختبئ في ذلك العبء<br>يزداد الثقل كل يوم<br>ويزداد الظهر انحناءً<br>وقد خاب رجاؤه واستبد به اليأس<br>وانفطر القلب في صدره!</strong></p>\\n<p class=\\\"poem\\\"><strong>لكن أيادي ممدودة تنتظر<br>في كل يوم مثقل بالأعباء<br>وصوت هامس يتوسل<br>في دربه المظلم<br>ألقِ عنك عبئك يا عزيزي<br>وسلّمه إليّ فحسب<br>عندها تستطيع أن تمشي منتصبًا<br>وترى طريقي بوضوح أكبر!</strong></p>\\n<p class=\\\"poem\\\"><strong>آه، غيّر «لماذا» و«كيف»<br>ودع مشيئة الله تكن<br>فيا بنيّ، حين تُرفع هذه التساؤلات عن كاهلك<br>يكون نصف المعركة قد حُسم<br>ويغدو الحمل أخف بكثير<br>ويصبح الطريق أمامك أكثر سلاسة<br>حين يحمل الله ذلك الحمل معك<br>ذلك الحمل الساحق كالرصاص!</strong></p>\\n</article>\\n\",\"section\":null,\"subtitle\":null,\"title\":\"أرى شخصًا ينحني\"}",
+    "content_bytes": 1534,
+    "content_evidence_truncated": false,
+    "content_sha256": "f917310eedd7181f123d7ca42c80d9f9f8706b19d502dd4cf25dc047ca8a6c81",
+    "finish_reason": "stop",
+    "model": "gpt-6-luna",
+    "outcome": "structured_response",
+    "provider_failure": null,
+    "usage": {
+      "completion_tokens": 625,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 192,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 1783,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 1780,
+        "cached_tokens": 0
+      },
+      "total_tokens": 2408
+    }
+  },
+  "review_attempts": 1,
+  "stage": "correct",
+  "translation_attempts": 2
+}
