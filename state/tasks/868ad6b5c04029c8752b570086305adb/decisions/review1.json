@@ -1,0 +1,14 @@
+{
+  "findings": [
+    {
+      "location": "Final paragraph quoting Psalm 139:23",
+      "severity": "major",
+      "source_quote": "“see if there be any wicked way in me”",
+      "suggested_fix": "„und sieh, ob ein böser Weg in mir ist“",
+      "translation_quote": "„und sieh, ob ein Weg der Mühsal bei mir ist“"
+    }
+  ],
+  "outcome": "quality_rejection",
+  "reason": null,
+  "stage": "review1"
+}

@@ -1,0 +1,32 @@
+{
+  "received_at": "2026-12-10T06:47:10+00:00",
+  "response": {
+    "content": "{\"findings\":[{\"location\":\"Final paragraph quoting Psalm 139:23\",\"severity\":\"major\",\"source_quote\":\"“see if there be any wicked way in me”\",\"suggested_fix\":\"„und sieh, ob ein böser Weg in mir ist“\",\"translation_quote\":\"„und sieh, ob ein Weg der Mühsal bei mir ist“\"}],\"findings_complete\":true,\"passed\":false,\"score\":94}",
+    "content_bytes": 332,
+    "content_evidence_truncated": false,
+    "content_sha256": "71306e8684fef1ba6da27b8d5539df54fb57e9cc4c62e2e4551959d12855d601",
+    "finish_reason": "stop",
+    "model": "gpt-6-luna",
+    "outcome": "structured_response",
+    "provider_failure": null,
+    "usage": {
+      "completion_tokens": 572,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 470,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 8462,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 8459,
+        "cached_tokens": 0
+      },
+      "total_tokens": 9034
+    }
+  },
+  "review_attempts": 1,
+  "stage": "review1",
+  "translation_attempts": 1
+}
