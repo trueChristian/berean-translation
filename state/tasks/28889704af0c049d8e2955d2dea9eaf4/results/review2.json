@@ -1,0 +1,59 @@
+{
+  "provenance": {
+    "model": "gpt-6-luna",
+    "request_id": "ef683558-418c-4709-9a9e-dc002505bef3",
+    "response_id": "chatcmpl-EtTYfsrY0eqcN2cpwYG9fnuYBDGus",
+    "usage": {
+      "completion_tokens": 994,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 654,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 7211,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 6108,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 8205
+    }
+  },
+  "received_at": "2026-12-10T08:24:58+00:00",
+  "result": {
+    "findings": [
+      {
+        "location": "פתיחה",
+        "severity": "minor",
+        "source_quote": "“a busy mother of children”",
+        "suggested_fix": "החליפי ל־„אם עסוקה עם ילדים” כדי להשתמש בצירוף טבעי בעברית.",
+        "translation_quote": "„אם עסוקה לילדים”"
+      },
+      {
+        "location": "כותרת סעיף 6",
+        "severity": "minor",
+        "source_quote": "“We believe it is our husband who has the calling to minister.”",
+        "suggested_fix": "נסחי: „אנו מאמינות שבעלינו הוא שנקרא לשרת.”",
+        "translation_quote": "„אנו מאמינות שלבעלנו הוא שנקרא לשרת.”"
+      },
+      {
+        "location": "סעיף 7, פסקה ראשונה",
+        "severity": "minor",
+        "source_quote": "“we’re also keeping an up-to-date house”",
+        "suggested_fix": "החליפי ל־„מקפידות גם שביתנו יישאר מעודכן” או ניסוח טבעי מקביל.",
+        "translation_quote": "„אך גם שומרות על בית מעודכן”"
+      },
+      {
+        "location": "סיום",
+        "severity": "minor",
+        "source_quote": "“We have only one life to live”",
+        "suggested_fix": "תקני ל־„יש לנו רק חיים אחד לחיות” → „יש לנו רק חיים אחדים לחיות” או, באופן טבעי יותר, „יש לנו רק חיים אחד, ועלינו לחיות אותם...”",
+        "translation_quote": "„יש לנו רק חיים אחד לחיות”"
+      }
+    ],
+    "findings_complete": true,
+    "passed": true,
+    "score": 97
+  }
+}

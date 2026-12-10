@@ -1,0 +1,32 @@
+{
+  "received_at": "2026-12-10T08:25:25+00:00",
+  "response": {
+    "content": "{\"findings\":[{\"location\":\"Lista de citas bíblicas, Sal. 27:5\",\"severity\":\"minor\",\"source_quote\":\"“In the time of trouble He shall hide me in His pavilion; in the secret of his tabernacle shall he hide me.”\",\"suggested_fix\":\"«En el día de la angustia me esconderá en su pabellón; en lo secreto de su tabernáculo me esconderá».\",\"translation_quote\":\"«En el día de la angustia me esconderá en su tabernáculo; en lo secreto de su tabernáculo me esconderá»\"}],\"findings_complete\":true,\"passed\":true,\"score\":98}",
+    "content_bytes": 524,
+    "content_evidence_truncated": false,
+    "content_sha256": "8dc586441552b730007a14fa478137cc09c59f4aaeca8a83022d5adbb2926003",
+    "finish_reason": "stop",
+    "model": "gpt-6-luna",
+    "outcome": "structured_response",
+    "provider_failure": null,
+    "usage": {
+      "completion_tokens": 581,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 430,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 4346,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 3243,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 4927
+    }
+  },
+  "review_attempts": 2,
+  "stage": "review2",
+  "translation_attempts": 2
+}

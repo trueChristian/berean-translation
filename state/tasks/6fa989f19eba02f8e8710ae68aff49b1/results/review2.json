@@ -1,0 +1,38 @@
+{
+  "provenance": {
+    "model": "gpt-6-luna",
+    "request_id": "5e8728b6-2ced-4996-88d2-b4eec4a77b38",
+    "response_id": "chatcmpl-EtTYQgrlMB6Z2lvr1xEWyytWk0oUb",
+    "usage": {
+      "completion_tokens": 1081,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 877,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 16231,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 15128,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 17312
+    }
+  },
+  "received_at": "2026-12-10T08:25:09+00:00",
+  "result": {
+    "findings": [
+      {
+        "location": "جوآن اسمتھ کی شہادت، آٹھ برس کی عمر میں کیمپ سے گھر واپسی",
+        "severity": "minor",
+        "source_quote": "“I remember I was ‘saved’ while in the back of my grandma’s car riding home from camp. For some reason I was sitting on the floor.”",
+        "suggested_fix": "پہلے جملے میں ’’پچھلی نشست‘‘ کے بجائے ’’گاڑی کے پچھلے حصے‘‘ لکھیں تاکہ اگلے جملے میں فرش پر بیٹھنے کی بات سے تضاد نہ ہو۔",
+        "translation_quote": "”مجھے یاد ہے کہ کیمپ سے گھر جاتے ہوئے دادی کی گاڑی کی پچھلی نشست میں میری ’نجات ہوئی۔‘ کسی وجہ سے میں فرش پر بیٹھی تھی۔“"
+      }
+    ],
+    "findings_complete": true,
+    "passed": true,
+    "score": 98
+  }
+}

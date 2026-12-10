@@ -1,0 +1,14 @@
+{
+  "findings": [
+    {
+      "location": "HTML, kutipan di bawah judul “Membandingkan Diri”",
+      "severity": "major",
+      "source_quote": "but they measuring themselves by themselves, and comparing themselves among themselves",
+      "suggested_fix": "Ganti bagian tersebut menjadi: “tetapi mereka mengukur diri dengan diri sendiri dan membandingkan diri di antara mereka sendiri”",
+      "translation_quote": "tetapi ketika mereka mengukur diri dengan diri sendiri dan membandingkan diri dengan diri sendiri"
+    }
+  ],
+  "outcome": "not_ready",
+  "reason": "Final review failed; a recovery continuation must pass admission",
+  "stage": "terminal"
+}

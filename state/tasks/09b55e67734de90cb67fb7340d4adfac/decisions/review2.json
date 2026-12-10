@@ -1,0 +1,21 @@
+{
+  "findings": [
+    {
+      "location": "Absatz 7",
+      "severity": "major",
+      "source_quote": "“Lord, if you wilt, you canst make me whole.”",
+      "suggested_fix": "„Herr, wenn du willst, kannst du mich gesund machen.“",
+      "translation_quote": "„Herr, wenn du willst, kannst du mich gesund machen.“"
+    },
+    {
+      "location": "Absatz 11",
+      "severity": "major",
+      "source_quote": "“the carnal Jew, the deep-read scribe, the learned rabbi, the religious Pharisee”",
+      "suggested_fix": "„die fleischlich gesinnten Juden, die tief belesenen Schriftgelehrten, die gelehrten Rabbiner und die frommen Pharisäer“",
+      "translation_quote": "„die fleischlich gesinnten Juden, die tief belesenen Schriftgelehrten, die gelehrten Rabbiner und die frommen Pharisäer“"
+    }
+  ],
+  "outcome": "quality_rejection",
+  "reason": null,
+  "stage": "review2"
+}

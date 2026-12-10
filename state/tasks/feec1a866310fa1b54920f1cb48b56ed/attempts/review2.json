@@ -1,0 +1,32 @@
+{
+  "received_at": "2026-12-10T08:25:31+00:00",
+  "response": {
+    "content": "{\"findings\":[{\"location\":\"Poem 1, line 2\",\"severity\":\"minor\",\"source_quote\":\"“Old maid, young maid, single ladies”\",\"suggested_fix\":\"“عمر رسیدہ غیر شادی شدہ عورتیں، نوجوان غیر شادی شدہ عورتیں، غیر شادی شدہ خواتین”\",\"translation_quote\":\"“بوڑھی کنواری، جوان کنواری، غیر شادی شدہ خواتین”\"},{\"location\":\"Poem 1, line 5\",\"severity\":\"minor\",\"source_quote\":\"“His humble handmaid fair”\",\"suggested_fix\":\"“اس کی خوبصورت فروتن کنیز”\",\"translation_quote\":\"“اس کی فروتن کنیز”\"}],\"findings_complete\":true,\"passed\":true,\"score\":97}",
+    "content_bytes": 677,
+    "content_evidence_truncated": false,
+    "content_sha256": "66e4ef6ac86927066a9abaa877cc869fb48e0cb1c8912b2771c41180e43bc724",
+    "finish_reason": "stop",
+    "model": "gpt-6-luna",
+    "outcome": "structured_response",
+    "provider_failure": null,
+    "usage": {
+      "completion_tokens": 985,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 808,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 2706,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 1603,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 3691
+    }
+  },
+  "review_attempts": 2,
+  "stage": "review2",
+  "translation_attempts": 2
+}

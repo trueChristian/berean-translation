@@ -1,0 +1,38 @@
+{
+  "provenance": {
+    "model": "gpt-6-luna",
+    "request_id": "3b750011-93d0-42a1-a82a-e2c51ef26044",
+    "response_id": "chatcmpl-EtTZCNsm6nzrnzVkeuDJRfXw3vuhI",
+    "usage": {
+      "completion_tokens": 888,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 775,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 14411,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 13308,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 15299
+    }
+  },
+  "received_at": "2026-12-10T08:25:11+00:00",
+  "result": {
+    "findings": [
+      {
+        "location": "Joanne Smith testimony, paragraph beginning “A whole new world opened up”",
+        "severity": "minor",
+        "source_quote": "“I was the minority in every group we visited.”",
+        "suggested_fix": "“yo era una minoría en todos los grupos que visitábamos.”",
+        "translation_quote": "“yo era la única excepción en todos los grupos que visitábamos.”"
+      }
+    ],
+    "findings_complete": true,
+    "passed": true,
+    "score": 98
+  }
+}

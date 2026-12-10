@@ -1,0 +1,32 @@
+{
+  "received_at": "2026-12-10T08:25:06+00:00",
+  "response": {
+    "content": "{\"findings\":[{\"location\":\"HTML, paragraph beginning «اجعلي أوقات الغناء مسترخية وممتعة»\",\"severity\":\"minor\",\"source_quote\":\"Sing every day for just a little bit longer\",\"suggested_fix\":\"غنّي كل يوم مدة أطول قليلًا فحسب\",\"translation_quote\":\"غني كل يوم مدة أطول قليلًا فحسب\"}],\"findings_complete\":true,\"passed\":true,\"score\":99}",
+    "content_bytes": 408,
+    "content_evidence_truncated": false,
+    "content_sha256": "aabe1804b01bfee2d1edce059526b50977d8fc8306f0561ae02fcf2f8afbffe7",
+    "finish_reason": "stop",
+    "model": "gpt-6-luna",
+    "outcome": "structured_response",
+    "provider_failure": null,
+    "usage": {
+      "completion_tokens": 678,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 568,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 6646,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 5543,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 7324
+    }
+  },
+  "review_attempts": 2,
+  "stage": "review2",
+  "translation_attempts": 2
+}

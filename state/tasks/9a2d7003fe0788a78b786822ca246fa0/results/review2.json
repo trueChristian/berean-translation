@@ -1,0 +1,38 @@
+{
+  "provenance": {
+    "model": "gpt-6-luna",
+    "request_id": "73d6c2d7-7e1e-4ee3-967e-80a7ee22cd50",
+    "response_id": "chatcmpl-EtTY3qfEplZq9BUtge2kwQdvSoA4P",
+    "usage": {
+      "completion_tokens": 1095,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 968,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 4680,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 3577,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 5775
+    }
+  },
+  "received_at": "2026-12-10T08:25:15+00:00",
+  "result": {
+    "findings": [
+      {
+        "location": "Poem, stanza beginning “In them let all mankind behold”",
+        "severity": "major",
+        "source_quote": "“Mighty their envious woes to move,”",
+        "suggested_fix": "Den Sinn der gedruckten Zeile präziser wiedergeben, zum Beispiel: „Mächtig, das Leid der Neidischen zu bewegen,“",
+        "translation_quote": "“mächtig, ihren Neid und ihr Leid zu wecken,”"
+      }
+    ],
+    "findings_complete": true,
+    "passed": false,
+    "score": 92
+  }
+}

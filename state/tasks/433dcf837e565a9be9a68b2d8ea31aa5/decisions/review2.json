@@ -1,0 +1,21 @@
+{
+  "findings": [
+    {
+      "location": "시 7번째 연, 4행",
+      "severity": "minor",
+      "source_quote": "Anointed kings and priests to God.",
+      "suggested_fix": "하나님을 섬기도록 기름 부음 받은 왕과 제사장들이여.",
+      "translation_quote": "하나님께 기름 부음 받은 왕과 제사장들이여."
+    },
+    {
+      "location": "시 23번째 연, 3행",
+      "severity": "minor",
+      "source_quote": "Mighty their envious woes to move,",
+      "suggested_fix": "그들의 시기 어린 슬픔을 크게 움직이며,",
+      "translation_quote": "시기하는 이들의 마음을 크게 움직여,"
+    }
+  ],
+  "outcome": "quality_pass",
+  "reason": null,
+  "stage": "review2"
+}

@@ -1,0 +1,32 @@
+{
+  "received_at": "2026-12-10T08:24:56+00:00",
+  "response": {
+    "content": "{\"findings\":[{\"location\":\"HTML, final paragraph\",\"severity\":\"minor\",\"source_quote\":\"so he firmly decided he was done with being dishonest.\",\"suggested_fix\":\"Daarom nam hij zich vast voor om niet langer oneerlijk te zijn.\",\"translation_quote\":\"Daarom nam hij vastbesloten het besluit dat hij niet langer oneerlijk zou zijn.\"}],\"findings_complete\":true,\"passed\":true,\"score\":98}",
+    "content_bytes": 376,
+    "content_evidence_truncated": false,
+    "content_sha256": "ae38ba5a7aec21028fbbfae4a7e4121412eecead75fa83b3f914c29bd3365225",
+    "finish_reason": "stop",
+    "model": "gpt-6-luna",
+    "outcome": "structured_response",
+    "provider_failure": null,
+    "usage": {
+      "completion_tokens": 587,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 486,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 3725,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 0,
+        "cached_tokens": 0
+      },
+      "total_tokens": 4312
+    }
+  },
+  "review_attempts": 2,
+  "stage": "review2",
+  "translation_attempts": 2
+}

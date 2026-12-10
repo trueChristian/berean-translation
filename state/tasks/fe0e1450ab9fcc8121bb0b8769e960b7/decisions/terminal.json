@@ -1,0 +1,14 @@
+{
+  "findings": [
+    {
+      "location": "HTML, paragraph beginning “How our burden grew”; repeated in the paragraph beginning “And it was true!”",
+      "severity": "major",
+      "source_quote": "“You dare not carry a Bible to church…”; “Don’t read to us from that no-good English Bible!”",
+      "suggested_fix": "Replace “תנ״ך” in both places with “כתבי הקודש” to refer accurately to the Christian Bible, including the New Testament.",
+      "translation_quote": "“אסור לכם בשום אופן להביא תנ״ך לכנסייה…”; “אל תקראו לנו מהתנ״ך האנגלי העלוב הזה!”"
+    }
+  ],
+  "outcome": "not_ready",
+  "reason": "Final review failed; a recovery continuation must pass admission",
+  "stage": "terminal"
+}

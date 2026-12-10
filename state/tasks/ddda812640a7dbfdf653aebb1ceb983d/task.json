@@ -5,7 +5,6 @@
   "autonomous_recovery": false,
   "base_html_sha256": null,
   "base_metadata_sha256": null,
-  "batch": "00b52d61c52d419a89ab9e0c87359c8d",
   "campaign": "auto-725977ced2a7c5eebc4bb0c3fc8f43fbb49aa118d9149281493c80181b690ca7",
   "created_at": "2026-12-04T11:24:16+00:00",
   "events": [
@@ -68,18 +67,31 @@
         },
         "total_tokens": 11232
       }
+    },
+    {
+      "model": "gpt-6-luna",
+      "stage": "review2",
+      "usage": {
+        "completion_tokens": 607,
+        "completion_tokens_details": {
+          "accepted_prediction_tokens": 0,
+          "audio_tokens": 0,
+          "reasoning_tokens": 569,
+          "rejected_prediction_tokens": 0
+        },
+        "prompt_tokens": 7552,
+        "prompt_tokens_details": {
+          "audio_tokens": 0,
+          "cache_write_tokens": 6449,
+          "cached_tokens": 1100
+        },
+        "total_tokens": 8159
+      }
     }
   ],
   "failure_kind": "structured_response",
-  "findings": [
-    {
-      "location": "शीर्षक और पूरे लेख में “revival” के अनुवाद; उदाहरण: अनुच्छेद 1, 2 और अंतिम अनुच्छेद",
-      "severity": "major",
-      "source_quote": "“The Inconvenient Revival”; “As the fires of revival spread”; “We need to pray for revival to spark.”",
-      "suggested_fix": "“revival” के लिए पूरे लेख में “आत्मिक जागृति” या संदर्भानुसार “जागृति” का प्रयोग करें; उदाहरणतः शीर्षक “असुविधाजनक आत्मिक जागृति” और “पुनरुत्थान की आग” के स्थान पर “जागृति की आग”।",
-      "translation_quote": "“असुविधाजनक पुनरुत्थान”; “जैसे-जैसे पुनरुत्थान की आग फैलती है”; “हमें पुनरुत्थान की चिंगारी भड़कने के लिए प्रार्थना करनी चाहिए।”"
-    }
-  ],
+  "findings": [],
+  "finished_at": "2026-12-10T08:25:26+00:00",
   "id": "ddda812640a7dbfdf653aebb1ceb983d",
   "issue_id": "e0ce36a8-9040-4c54-94ea-6db6d0dcd0b7",
   "language": "hin",
@@ -168,7 +180,7 @@
     }
   },
   "protected": false,
-  "quality_score": 92,
+  "quality_score": 98,
   "rejection_reason": "Audit the full candidate against the authoritative English and substantiate each finding",
   "review_attempts": 2,
   "review_model": "gpt-6-luna",
@@ -188,7 +200,7 @@
     "total_reserved_usd": 0.0891,
     "version": 1
   },
-  "status": "in_batch",
+  "status": "complete",
   "translation_attempts": 2,
   "translation_key": "caca62c207853f6f3d61d0a4efbfa3bf54676601f4544a53646d94ad313897ab",
   "translation_model_actual": "gpt-6-luna"

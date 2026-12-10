@@ -5,7 +5,6 @@
   "autonomous_recovery": false,
   "base_html_sha256": null,
   "base_metadata_sha256": null,
-  "batch": "00b52d61c52d419a89ab9e0c87359c8d",
   "campaign": "auto-725977ced2a7c5eebc4bb0c3fc8f43fbb49aa118d9149281493c80181b690ca7",
   "created_at": "2026-12-04T11:24:15+00:00",
   "events": [
@@ -68,18 +67,39 @@
         },
         "total_tokens": 22643
       }
+    },
+    {
+      "model": "gpt-6-luna",
+      "stage": "review2",
+      "usage": {
+        "completion_tokens": 995,
+        "completion_tokens_details": {
+          "accepted_prediction_tokens": 0,
+          "audio_tokens": 0,
+          "reasoning_tokens": 860,
+          "rejected_prediction_tokens": 0
+        },
+        "prompt_tokens": 15140,
+        "prompt_tokens_details": {
+          "audio_tokens": 0,
+          "cache_write_tokens": 14037,
+          "cached_tokens": 1100
+        },
+        "total_tokens": 16135
+      }
     }
   ],
   "failure_kind": "structured_response",
   "findings": [
     {
-      "location": "Цитаты из Писания: абзацы с Пс. 12:6, Пс. 112:1 и Пс. 66:16",
-      "severity": "major",
-      "source_quote": "“Ps. 12:6”; “Ps. 112:1”; “Ps. 66:16”",
-      "suggested_fix": "Сохранить номера глав и стихов оригинала: заменить ссылки на «Пс. 12:6», «Пс. 112:1» и «Пс. 66:16».",
-      "translation_quote": "«Пс. 11:7»; «Пс. 111:1»; «Пс. 65:16»"
+      "location": "Kathleen testimony, quoted Psalm 12:6",
+      "severity": "minor",
+      "source_quote": "“as silver tried in a furnace of earth”",
+      "suggested_fix": "Replace «серебро, очищенное от земли в горниле» with «серебро, испытанное в горниле земном» to preserve the image of silver tested in an earthen furnace.",
+      "translation_quote": "«серебро, очищенное от земли в горниле»"
     }
   ],
+  "finished_at": "2026-12-10T08:25:01+00:00",
   "id": "37118c8d59d2412e20bc3b21f492fe10",
   "issue_id": "e0397047-e2ff-4ec0-bacc-8c286b979f15",
   "language": "rus",
@@ -168,7 +188,7 @@
     }
   },
   "protected": false,
-  "quality_score": 91,
+  "quality_score": 98,
   "rejection_reason": "Audit the full candidate against the authoritative English and substantiate each finding",
   "review_attempts": 2,
   "review_model": "gpt-6-luna",
@@ -188,7 +208,7 @@
     "total_reserved_usd": 0.130429,
     "version": 1
   },
-  "status": "in_batch",
+  "status": "complete",
   "translation_attempts": 2,
   "translation_key": "ad0fa07f54f002dd6cd5e98925cda5b90cdf7634ce3284a13c2559eb8e702758",
   "translation_model_actual": "gpt-6-luna"

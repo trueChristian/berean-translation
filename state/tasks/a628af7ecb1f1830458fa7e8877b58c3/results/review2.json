@@ -1,0 +1,38 @@
+{
+  "provenance": {
+    "model": "gpt-6-luna",
+    "request_id": "fd63da6b-eefa-4ac3-b170-f273953cd89b",
+    "response_id": "chatcmpl-EtTYo3qqhIKwTyLVdQQhqZEiYncM7",
+    "usage": {
+      "completion_tokens": 947,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 809,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 3539,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 2436,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 4486
+    }
+  },
+  "received_at": "2026-12-10T08:25:17+00:00",
+  "result": {
+    "findings": [
+      {
+        "location": "Paragraph 5",
+        "severity": "major",
+        "source_quote": "“my wife and I, along with one of our daughters and another couple from church”",
+        "suggested_fix": "Replace «برفقة إحدى بناتنا وزوج آخر من الكنيسة» with «برفقة إحدى بناتنا وزوجين آخرين من الكنيسة» to preserve that another couple (two people) joined the visit.",
+        "translation_quote": "«برفقة إحدى بناتنا وزوج آخر من الكنيسة»"
+      }
+    ],
+    "findings_complete": true,
+    "passed": false,
+    "score": 94
+  }
+}

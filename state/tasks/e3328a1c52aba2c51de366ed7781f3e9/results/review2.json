@@ -1,0 +1,38 @@
+{
+  "provenance": {
+    "model": "gpt-6-luna",
+    "request_id": "5b9bb495-6c57-48b0-8d49-3eadf3695e66",
+    "response_id": "chatcmpl-EtTYmXryLWqY74Rs8UDGnKCwEdxBR",
+    "usage": {
+      "completion_tokens": 761,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 637,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 2714,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 1611,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 3475
+    }
+  },
+  "received_at": "2026-12-10T08:25:27+00:00",
+  "result": {
+    "findings": [
+      {
+        "location": "Paragraph 4",
+        "severity": "minor",
+        "source_quote": "feasting on the swill of those who are spiritually famished?",
+        "suggested_fix": "האם נבזבז את חיינו בטיפשות ונזלול את הסחי של אלה הרעבים מבחינה רוחנית?",
+        "translation_quote": "נזלול את מזונם התפל של אלה הרעבים מבחינה רוחנית?"
+      }
+    ],
+    "findings_complete": true,
+    "passed": true,
+    "score": 98
+  }
+}

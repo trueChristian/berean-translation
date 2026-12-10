@@ -1,0 +1,32 @@
+{
+  "received_at": "2026-12-10T08:24:58+00:00",
+  "response": {
+    "content": "{\"findings\":[{\"location\":\"HTML, párrafo 3\",\"severity\":\"minor\",\"source_quote\":\"Let this be your Christianity, your church, and your religion.\",\"suggested_fix\":\"Que este sea tu cristianismo, tu iglesia y tu religión.\",\"translation_quote\":\"Que esta sea tu cristiandad, tu iglesia y tu religión.\"}],\"findings_complete\":true,\"passed\":true,\"score\":98}",
+    "content_bytes": 348,
+    "content_evidence_truncated": false,
+    "content_sha256": "84e1e7d87eb579caa0d5995abb8d99affc28c3825facb595960e3d117b15cc41",
+    "finish_reason": "stop",
+    "model": "gpt-6-luna",
+    "outcome": "structured_response",
+    "provider_failure": null,
+    "usage": {
+      "completion_tokens": 576,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 477,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 5038,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 3935,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 5614
+    }
+  },
+  "review_attempts": 1,
+  "stage": "review2",
+  "translation_attempts": 2
+}

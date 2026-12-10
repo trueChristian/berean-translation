@@ -1,0 +1,38 @@
+{
+  "provenance": {
+    "model": "gpt-6-luna",
+    "request_id": "00b7c1a9-9c22-4e4d-8615-de783b795a73",
+    "response_id": "chatcmpl-EtTZFWtdIZI4miEHCHTTn2l0f7waG",
+    "usage": {
+      "completion_tokens": 623,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 552,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 9193,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 8090,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 9816
+    }
+  },
+  "received_at": "2026-12-10T08:25:18+00:00",
+  "result": {
+    "findings": [
+      {
+        "location": "section",
+        "severity": "minor",
+        "source_quote": "The Book Shelf",
+        "suggested_fix": "Lo scaffale dei libri",
+        "translation_quote": "La libreria"
+      }
+    ],
+    "findings_complete": true,
+    "passed": true,
+    "score": 99
+  }
+}

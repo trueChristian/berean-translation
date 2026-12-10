@@ -1,0 +1,45 @@
+{
+  "provenance": {
+    "model": "gpt-6-luna",
+    "request_id": "21c8d8f8-229b-45fd-971f-ec01d156e595",
+    "response_id": "chatcmpl-EtTYYIN2ZcPvMuLkWAqBnxWxmNjg6",
+    "usage": {
+      "completion_tokens": 687,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 486,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 3377,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 2274,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 4064
+    }
+  },
+  "received_at": "2026-12-10T08:24:56+00:00",
+  "result": {
+    "findings": [
+      {
+        "location": "Заключительная молитва, ссылка после «Твоим Духом»",
+        "severity": "major",
+        "source_quote": "«by Your Spirit (1 Co. 3.18)»",
+        "suggested_fix": "Сохранить ссылку, указанную в оригинале: «(1 Кор. 3:18)».",
+        "translation_quote": "«Твоим Духом (2 Кор. 3:18)»"
+      },
+      {
+        "location": "Текст альтернативы, alt у изображения",
+        "severity": "minor",
+        "source_quote": "«with a ribbon bookmark»",
+        "suggested_fix": "Исправить грамматическую форму: «Закрытая чёрная Библия с ленточной закладкой».",
+        "translation_quote": "«Закрытая чёрная Библия со ленточной закладкой»"
+      }
+    ],
+    "findings_complete": true,
+    "passed": false,
+    "score": 94
+  }
+}

@@ -1,0 +1,21 @@
+{
+  "findings": [
+    {
+      "location": "Poem 1, line 2",
+      "severity": "minor",
+      "source_quote": "“Old maid, young maid, single ladies”",
+      "suggested_fix": "“عمر رسیدہ غیر شادی شدہ عورتیں، نوجوان غیر شادی شدہ عورتیں، غیر شادی شدہ خواتین”",
+      "translation_quote": "“بوڑھی کنواری، جوان کنواری، غیر شادی شدہ خواتین”"
+    },
+    {
+      "location": "Poem 1, line 5",
+      "severity": "minor",
+      "source_quote": "“His humble handmaid fair”",
+      "suggested_fix": "“اس کی خوبصورت فروتن کنیز”",
+      "translation_quote": "“اس کی فروتن کنیز”"
+    }
+  ],
+  "outcome": "quality_pass",
+  "reason": null,
+  "stage": "review2"
+}

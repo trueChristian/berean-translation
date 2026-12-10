@@ -5,7 +5,6 @@
   "autonomous_recovery": false,
   "base_html_sha256": null,
   "base_metadata_sha256": null,
-  "batch": "00b52d61c52d419a89ab9e0c87359c8d",
   "campaign": "auto-725977ced2a7c5eebc4bb0c3fc8f43fbb49aa118d9149281493c80181b690ca7",
   "created_at": "2026-12-04T11:24:16+00:00",
   "events": [
@@ -68,32 +67,31 @@
         },
         "total_tokens": 15175
       }
+    },
+    {
+      "model": "gpt-6-luna",
+      "stage": "review2",
+      "usage": {
+        "completion_tokens": 811,
+        "completion_tokens_details": {
+          "accepted_prediction_tokens": 0,
+          "audio_tokens": 0,
+          "reasoning_tokens": 773,
+          "rejected_prediction_tokens": 0
+        },
+        "prompt_tokens": 10108,
+        "prompt_tokens_details": {
+          "audio_tokens": 0,
+          "cache_write_tokens": 9005,
+          "cached_tokens": 1100
+        },
+        "total_tokens": 10919
+      }
     }
   ],
   "failure_kind": "structured_response",
-  "findings": [
-    {
-      "location": "Абзац о встрече в амбаре в 1728 году",
-      "severity": "major",
-      "source_quote": "“They laid a split rail on the barn hill, with Conrad on one side”",
-      "suggested_fix": "«На холме у амбара они положили расколотую деревянную рейку; Конрад встал с одной стороны…»",
-      "translation_quote": "«На холме у амбара они положили поперек рельс расколотое бревно, Конрад встал с одной стороны…»"
-    },
-    {
-      "location": "Абзац о крещении 17 новообращённых",
-      "severity": "minor",
-      "source_quote": "“They ordained the only man they knew, Conrad Beissel, to be the first elder of that new congregation.”",
-      "suggested_fix": "«Они рукоположили единственного известного им человека, Конрада Байсселя, в качестве первого старейшины новой общины.»",
-      "translation_quote": "«Они рукоположили единственного известного им человека, Конрада Байсселя, в первые старейшины новой общины.»"
-    },
-    {
-      "location": "Абзац о распорядке дня общины",
-      "severity": "minor",
-      "source_quote": "“The single members lay down to rest on their wooden pillows and bench beds…”",
-      "suggested_fix": "Заменить «Одинокие члены общины» на «Неженатые члены общины» или «Безбрачные члены общины».",
-      "translation_quote": "«Одинокие члены общины ложились отдыхать на деревянные подушки и кровати-скамьи…»"
-    }
-  ],
+  "findings": [],
+  "finished_at": "2026-12-10T08:25:14+00:00",
   "id": "97010d0354e0971881822d9923e5686b",
   "issue_id": "e0ce36a8-9040-4c54-94ea-6db6d0dcd0b7",
   "language": "rus",
@@ -182,7 +180,7 @@
     }
   },
   "protected": false,
-  "quality_score": 94,
+  "quality_score": 98,
   "rejection_reason": "Audit the full candidate against the authoritative English and substantiate each finding",
   "review_attempts": 2,
   "review_model": "gpt-6-luna",
@@ -202,7 +200,7 @@
     "total_reserved_usd": 0.090769,
     "version": 1
   },
-  "status": "in_batch",
+  "status": "complete",
   "translation_attempts": 2,
   "translation_key": "b87859730616fbb402693c8534d9ba78eae40ffc55a064b4e39e1404f2e16c7e",
   "translation_model_actual": "gpt-6-luna"

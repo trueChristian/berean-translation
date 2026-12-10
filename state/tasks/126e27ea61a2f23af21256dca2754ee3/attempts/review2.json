@@ -1,0 +1,32 @@
+{
+  "received_at": "2026-12-10T08:24:55+00:00",
+  "response": {
+    "content": "{\"findings\":[{\"location\":\"অনুচ্ছেদ ৪\",\"severity\":\"major\",\"source_quote\":\"“the mere thought of having my wife wear dresses really stretched me.”\",\"suggested_fix\":\"“শুরু থেকেই, আমার স্ত্রীকে পোশাক পরতে বলার নিছক ধারণাটিই আমার কাছে বড় পরিবর্তনের বিষয় ছিল।”\",\"translation_quote\":\"“শুরু থেকেই আমার স্ত্রীকে পোশাক পরতে দেখার নিছক ধারণাটিও আমার কাছে বড় পরিবর্তনের বিষয় ছিল।”\"},{\"location\":\"“কালজয়ী শিক্ষা” বিভাগ, সাইপ্রিয়ান-সংক্রান্ত অনুচ্ছেদ\",\"severity\":\"major\",\"source_quote\":\"“Cyprian, writing in the later 200s”\",\"suggested_fix\":\"“সাইপ্রিয়ান, যিনি তৃতীয় শতাব্দীর শেষভাগে লিখেছিলেন,”\",\"translation_quote\":\"“সাইপ্রিয়ান, যিনি দ্বিতীয় শতাব্দীর শেষভাগে লিখেছিলেন,”\"}],\"findings_complete\":true,\"passed\":false,\"score\":93}",
+    "content_bytes": 1349,
+    "content_evidence_truncated": false,
+    "content_sha256": "b201a47a3b4b3470ac184431a7c9d316964d2622ae97fe9bba2e03420e2f4339",
+    "finish_reason": "stop",
+    "model": "gpt-6-luna",
+    "outcome": "structured_response",
+    "provider_failure": null,
+    "usage": {
+      "completion_tokens": 882,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 647,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 17010,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 15907,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 17892
+    }
+  },
+  "review_attempts": 1,
+  "stage": "review2",
+  "translation_attempts": 2
+}

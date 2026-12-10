@@ -1,0 +1,52 @@
+{
+  "provenance": {
+    "model": "gpt-6-luna",
+    "request_id": "30da63c6-222b-4d85-83a0-a52fb91c30a2",
+    "response_id": "chatcmpl-EtTYj2zG8HAgdcvfaoKqGXaZPUv6g",
+    "usage": {
+      "completion_tokens": 1193,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 831,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 8684,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 7581,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 9877
+    }
+  },
+  "received_at": "2026-12-10T08:25:03+00:00",
+  "result": {
+    "findings": [
+      {
+        "location": "第二段",
+        "severity": "major",
+        "source_quote": "“Perhaps those who immediately recognized it as a hard saying understood His intent better than those of us who follow two centuries later.”",
+        "suggested_fix": "将“两千年后”改为“两百年后”，如：“也许，那些立刻认出这话难懂的人，比我们这些两百年后跟随祂的人更明白祂的意图。”",
+        "translation_quote": "“也许，那些立刻认出这话难懂的人，比我们这些两千年后跟随祂的人更明白祂的意图。”"
+      },
+      {
+        "location": "“这并不意味着什么”下第一段，马太福音26:26–28引文",
+        "severity": "major",
+        "source_quote": "“which is shed for many”",
+        "suggested_fix": "删除“使罪得赦”，使译文只表达原文所印出的“为多人流出来”。",
+        "translation_quote": "“为多人流出来，使罪得赦。”"
+      },
+      {
+        "location": "“我们的财物”段，路加福音18:22–26引文",
+        "severity": "major",
+        "source_quote": "“Sell all that thou hast, and distribute unto the poor”",
+        "suggested_fix": "删除引文开头额外添加的“你还缺少一件：”，并从“要变卖你一切所有的”开始翻译。",
+        "translation_quote": "“你还缺少一件：要变卖你一切所有的，分给穷人……”"
+      }
+    ],
+    "findings_complete": true,
+    "passed": false,
+    "score": 88
+  }
+}

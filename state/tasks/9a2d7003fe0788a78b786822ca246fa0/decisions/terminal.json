@@ -1,0 +1,14 @@
+{
+  "findings": [
+    {
+      "location": "Poem, stanza beginning “In them let all mankind behold”",
+      "severity": "major",
+      "source_quote": "“Mighty their envious woes to move,”",
+      "suggested_fix": "Den Sinn der gedruckten Zeile präziser wiedergeben, zum Beispiel: „Mächtig, das Leid der Neidischen zu bewegen,“",
+      "translation_quote": "“mächtig, ihren Neid und ihr Leid zu wecken,”"
+    }
+  ],
+  "outcome": "not_ready",
+  "reason": "Final review failed; a recovery continuation must pass admission",
+  "stage": "terminal"
+}

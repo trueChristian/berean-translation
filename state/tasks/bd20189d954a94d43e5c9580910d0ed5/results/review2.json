@@ -1,0 +1,45 @@
+{
+  "provenance": {
+    "model": "gpt-6-luna",
+    "request_id": "320585a0-c26a-4bda-a704-31b710db4f55",
+    "response_id": "chatcmpl-EtTYPvGkNqimRuO2pizqV8e3wuG5S",
+    "usage": {
+      "completion_tokens": 962,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 767,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 2671,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 1568,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 3633
+    }
+  },
+  "received_at": "2026-12-10T08:25:21+00:00",
+  "result": {
+    "findings": [
+      {
+        "location": "Paragraph 3",
+        "severity": "minor",
+        "source_quote": "the injunction to be “SOBER.”",
+        "suggested_fix": "Endre «SINDE» til «SINNIGE» for grammatisk korrekt Bokmål og samsvar med «sindige» i avsnittet over.",
+        "translation_quote": "formaningen om å være «SINDE»"
+      },
+      {
+        "location": "Paragraph 3",
+        "severity": "minor",
+        "source_quote": "A very elementary perusal of the New Testament",
+        "suggested_fix": "Vurder «En svært grunnleggende gjennomgang av Det nye testamentet» i stedet for «En svært overflatisk gjennomgang», som betyr en overfladisk gjennomgang.",
+        "translation_quote": "En svært overflatisk gjennomgang av Det nye testamentet"
+      }
+    ],
+    "findings_complete": true,
+    "passed": true,
+    "score": 97
+  }
+}

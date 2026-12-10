@@ -1,0 +1,32 @@
+{
+  "received_at": "2026-12-10T08:24:59+00:00",
+  "response": {
+    "content": "{\"findings\":[{\"location\":\"본문, “새로운 신앙” 절, 에미 아르놀트의 인용문\",\"severity\":\"major\",\"source_quote\":\"“Better hookworm, than hooked cross (swastika).”\",\"suggested_fix\":\"“갈고리충에 걸리는 편이 갈고리 십자가(만자)를 다는 것보다 낫다.”처럼, 기생충인 hookworm과 나치 상징인 갈고리 십자가를 대조하는 말장난을 살려 옮기세요.\",\"translation_quote\":\"“십자가에 걸리는 것보다 구충에 걸리는 편이 낫다.”\"}],\"findings_complete\":true,\"passed\":false,\"score\":93}",
+    "content_bytes": 566,
+    "content_evidence_truncated": false,
+    "content_sha256": "cb01a8b70bb055c1038c45aabc3e4db758a732d0e9239e374f06b9fc6ad3e757",
+    "finish_reason": "stop",
+    "model": "gpt-6-luna",
+    "outcome": "structured_response",
+    "provider_failure": null,
+    "usage": {
+      "completion_tokens": 880,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 706,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 17142,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 16039,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 18022
+    }
+  },
+  "review_attempts": 1,
+  "stage": "review2",
+  "translation_attempts": 2
+}

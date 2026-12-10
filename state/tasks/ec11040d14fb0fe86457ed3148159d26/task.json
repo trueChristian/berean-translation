@@ -5,7 +5,6 @@
   "autonomous_recovery": false,
   "base_html_sha256": null,
   "base_metadata_sha256": null,
-  "batch": "00b52d61c52d419a89ab9e0c87359c8d",
   "campaign": "auto-725977ced2a7c5eebc4bb0c3fc8f43fbb49aa118d9149281493c80181b690ca7",
   "created_at": "2026-12-04T11:24:17+00:00",
   "events": [
@@ -48,18 +47,46 @@
         },
         "total_tokens": 12737
       }
+    },
+    {
+      "model": "gpt-6-luna",
+      "stage": "review2",
+      "usage": {
+        "completion_tokens": 981,
+        "completion_tokens_details": {
+          "accepted_prediction_tokens": 0,
+          "audio_tokens": 0,
+          "reasoning_tokens": 773,
+          "rejected_prediction_tokens": 0
+        },
+        "prompt_tokens": 8632,
+        "prompt_tokens_details": {
+          "audio_tokens": 0,
+          "cache_write_tokens": 7529,
+          "cached_tokens": 1100
+        },
+        "total_tokens": 9613
+      }
     }
   ],
   "failure_kind": "structured_response",
   "findings": [
     {
-      "location": "HTML/metadata contract",
-      "severity": "critical",
-      "source_quote": "",
-      "suggested_fix": "HTML structure, IDs, links, or immutable attributes changed; first difference at signature[11]: source /article[1]/p[3]/sup[1] ('start', 'sup', ()); translation /article[1]/p[3] ('end', 'p')",
-      "translation_quote": ""
+      "location": "Абзац, начинающийся «7 августа 1990 года…»",
+      "severity": "minor",
+      "source_quote": "The US military was sent to be a deterrent to Iraq and to protect Saudi Arabia.",
+      "suggested_fix": "Вооружённые силы США были направлены туда, чтобы сдержать Ирак и защитить Саудовскую Аравию.",
+      "translation_quote": "Вооружённые силы США направили туда, чтобы сдержать Ирак и защитить Саудовскую Аравию."
+    },
+    {
+      "location": "Абзац, начинающийся «Не могу представить…»",
+      "severity": "minor",
+      "source_quote": "the first few hours of my 50th birthday",
+      "suggested_fix": "первые несколько часов моего 50-го дня рождения",
+      "translation_quote": "первые несколько часов моего 50-летия"
     }
   ],
+  "finished_at": "2026-12-10T08:25:29+00:00",
   "id": "ec11040d14fb0fe86457ed3148159d26",
   "issue_id": "e79821c1-b5b2-4e3c-b7e1-2fbddec2a742",
   "language": "rus",
@@ -148,9 +175,11 @@
     }
   },
   "protected": false,
+  "quality_score": 98,
   "rejection_reason": "Audit the full candidate against the authoritative English and substantiate each finding",
   "review_attempts": 1,
   "review_model": "gpt-6-luna",
+  "review_model_actual": "gpt-6-luna",
   "source_snapshot": "state/sources/c450e3fe6f9e81d14ba562819e46598cb18bee1227e19c0c578efafce00dd7e9.json",
   "stage": "review2",
   "stage_budget": {
@@ -166,7 +195,7 @@
     "total_reserved_usd": 0.089811,
     "version": 1
   },
-  "status": "in_batch",
+  "status": "complete",
   "translation_attempts": 2,
   "translation_key": "f81f47f74cfa359a15c2b643e092de0ce0864e6e3957b880fe7c375645585789",
   "translation_model_actual": "gpt-6-luna"

@@ -1,0 +1,45 @@
+{
+  "provenance": {
+    "model": "gpt-6-luna",
+    "request_id": "cd5b2ff2-cca3-4022-9cc8-493d2ec1ef67",
+    "response_id": "chatcmpl-EtTYxmO2PUvo2yyYvctjUVbxE0WbB",
+    "usage": {
+      "completion_tokens": 952,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 736,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 8126,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 7023,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 9078
+    }
+  },
+  "received_at": "2026-12-10T08:25:22+00:00",
+  "result": {
+    "findings": [
+      {
+        "location": "Paragraaf over Dale Gish, citaat over gebrokenheid",
+        "severity": "major",
+        "source_quote": "“you might look good, but not God.”",
+        "suggested_fix": "Vervang door: ‘<strong>jij</strong> ziet er misschien goed uit, maar <strong>God</strong> niet.’",
+        "translation_quote": "‘<strong>jij</strong> ziet er misschien goed uit, maar <strong>God.</strong>’"
+      },
+      {
+        "location": "Paragraaf over zaterdagmiddag",
+        "severity": "major",
+        "source_quote": "“the student body assembled for chorus rehearsal and a testimony service”",
+        "suggested_fix": "Vervang ‘de studentenvereniging’ door ‘de studenten’ of ‘de studentengroep’.",
+        "translation_quote": "“kwam de studentenvereniging bijeen voor een koorrepetitie en een getuigenisdienst”"
+      }
+    ],
+    "findings_complete": true,
+    "passed": false,
+    "score": 91
+  }
+}

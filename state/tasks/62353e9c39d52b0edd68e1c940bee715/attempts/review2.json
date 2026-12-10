@@ -1,0 +1,32 @@
+{
+  "received_at": "2026-12-10T08:25:06+00:00",
+  "response": {
+    "content": "{\"findings\":[{\"location\":\"Article paragraphs under “Die aanvanklike entstowwe” and “Doeltreffendheid”\",\"severity\":\"major\",\"source_quote\":\"“the spike protein on the COVID virus” / “an antibody to the spike protein”\",\"suggested_fix\":\"Vervang “aarproteïen” in albei gevalle met “spykerproteïen” (of ’n ander gevestigde Afrikaanse term vir die virus se spike protein).\",\"translation_quote\":\"“die aarproteïen op die COVID-virus” / “’n teenliggaam teen die aarproteïen”\"}],\"findings_complete\":true,\"passed\":false,\"score\":92}",
+    "content_bytes": 558,
+    "content_evidence_truncated": false,
+    "content_sha256": "47fbbb6d82b7ff0077a11b73ba6d6793cd92856e4fdb72be3c663507b8d07ab7",
+    "finish_reason": "stop",
+    "model": "gpt-6-luna",
+    "outcome": "structured_response",
+    "provider_failure": null,
+    "usage": {
+      "completion_tokens": 555,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 398,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 9407,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 8304,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 9962
+    }
+  },
+  "review_attempts": 2,
+  "stage": "review2",
+  "translation_attempts": 2
+}

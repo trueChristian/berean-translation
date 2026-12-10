@@ -5,7 +5,6 @@
   "autonomous_recovery": false,
   "base_html_sha256": null,
   "base_metadata_sha256": null,
-  "batch": "00b52d61c52d419a89ab9e0c87359c8d",
   "campaign": "auto-725977ced2a7c5eebc4bb0c3fc8f43fbb49aa118d9149281493c80181b690ca7",
   "created_at": "2026-12-04T11:24:15+00:00",
   "events": [
@@ -48,18 +47,47 @@
         },
         "total_tokens": 26321
       }
+    },
+    {
+      "model": "gpt-6-luna",
+      "stage": "review2",
+      "usage": {
+        "completion_tokens": 882,
+        "completion_tokens_details": {
+          "accepted_prediction_tokens": 0,
+          "audio_tokens": 0,
+          "reasoning_tokens": 647,
+          "rejected_prediction_tokens": 0
+        },
+        "prompt_tokens": 17010,
+        "prompt_tokens_details": {
+          "audio_tokens": 0,
+          "cache_write_tokens": 15907,
+          "cached_tokens": 1100
+        },
+        "total_tokens": 17892
+      }
     }
   ],
-  "failure_kind": "structured_response",
+  "failure": "Final review failed; a recovery continuation must pass admission",
+  "failure_kind": "quality_rejection",
   "findings": [
     {
-      "location": "HTML/metadata contract",
-      "severity": "critical",
-      "source_quote": "",
-      "suggested_fix": "HTML structure, IDs, links, or immutable attributes changed; first difference at signature[91]: source /article[1]/blockquote[5]/p[1]/em[1]/strong[2] ('start', 'strong', ()); translation /article[1]/blockquote[5]/p[1]/em[1] ('end', 'em')",
-      "translation_quote": ""
+      "location": "অনুচ্ছেদ ৪",
+      "severity": "major",
+      "source_quote": "“the mere thought of having my wife wear dresses really stretched me.”",
+      "suggested_fix": "“শুরু থেকেই, আমার স্ত্রীকে পোশাক পরতে বলার নিছক ধারণাটিই আমার কাছে বড় পরিবর্তনের বিষয় ছিল।”",
+      "translation_quote": "“শুরু থেকেই আমার স্ত্রীকে পোশাক পরতে দেখার নিছক ধারণাটিও আমার কাছে বড় পরিবর্তনের বিষয় ছিল।”"
+    },
+    {
+      "location": "“কালজয়ী শিক্ষা” বিভাগ, সাইপ্রিয়ান-সংক্রান্ত অনুচ্ছেদ",
+      "severity": "major",
+      "source_quote": "“Cyprian, writing in the later 200s”",
+      "suggested_fix": "“সাইপ্রিয়ান, যিনি তৃতীয় শতাব্দীর শেষভাগে লিখেছিলেন,”",
+      "translation_quote": "“সাইপ্রিয়ান, যিনি দ্বিতীয় শতাব্দীর শেষভাগে লিখেছিলেন,”"
     }
   ],
+  "finished_at": "2026-12-10T08:24:55+00:00",
   "id": "126e27ea61a2f23af21256dca2754ee3",
   "issue_id": "e0397047-e2ff-4ec0-bacc-8c286b979f15",
   "language": "ben",
@@ -148,9 +176,11 @@
     }
   },
   "protected": false,
+  "quality_score": 93,
   "rejection_reason": "Audit the full candidate against the authoritative English and substantiate each finding",
   "review_attempts": 1,
   "review_model": "gpt-6-luna",
+  "review_model_actual": "gpt-6-luna",
   "source_snapshot": "state/sources/8b360f68cc849bed58b6dd8f038ae2284fe6385e146c8eaf75d5bc2e9c84b115.json",
   "stage": "review2",
   "stage_budget": {
@@ -166,7 +196,7 @@
     "total_reserved_usd": 0.130834,
     "version": 1
   },
-  "status": "in_batch",
+  "status": "not_ready",
   "translation_attempts": 2,
   "translation_key": "48766baf36d5138ccae34130476e9a75f95c903e80d02ee2c372acd4838841d1",
   "translation_model_actual": "gpt-6-luna"

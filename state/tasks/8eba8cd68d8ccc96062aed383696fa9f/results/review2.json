@@ -1,0 +1,38 @@
+{
+  "provenance": {
+    "model": "gpt-6-luna",
+    "request_id": "84ef6a3d-fc37-4970-96c6-62d4c81a3394",
+    "response_id": "chatcmpl-EtTYsDnyMPaOEMNuyV7w6Rgj1ycAj",
+    "usage": {
+      "completion_tokens": 692,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 570,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 3522,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 2419,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 4214
+    }
+  },
+  "received_at": "2026-12-10T08:25:13+00:00",
+  "result": {
+    "findings": [
+      {
+        "location": "अंतिम अनुच्छेद",
+        "severity": "minor",
+        "source_quote": "We will deny ourselves, take up our cross, and follow You each day",
+        "suggested_fix": "हम हर दिन अपने आप का इनकार करेंगे, अपना क्रूस उठाएँगे और तेरे पीछे चलेंगे",
+        "translation_quote": "हम हर दिन अपना इनकार करेंगे, अपना क्रूस उठाएँगे और तेरे पीछे चलेंगे"
+      }
+    ],
+    "findings_complete": true,
+    "passed": true,
+    "score": 98
+  }
+}

@@ -1,0 +1,21 @@
+{
+  "findings": [
+    {
+      "location": "Paragraph 3",
+      "severity": "minor",
+      "source_quote": "the injunction to be “SOBER.”",
+      "suggested_fix": "Endre «SINDE» til «SINNIGE» for grammatisk korrekt Bokmål og samsvar med «sindige» i avsnittet over.",
+      "translation_quote": "formaningen om å være «SINDE»"
+    },
+    {
+      "location": "Paragraph 3",
+      "severity": "minor",
+      "source_quote": "A very elementary perusal of the New Testament",
+      "suggested_fix": "Vurder «En svært grunnleggende gjennomgang av Det nye testamentet» i stedet for «En svært overflatisk gjennomgang», som betyr en overfladisk gjennomgang.",
+      "translation_quote": "En svært overflatisk gjennomgang av Det nye testamentet"
+    }
+  ],
+  "outcome": "quality_pass",
+  "reason": null,
+  "stage": "review2"
+}

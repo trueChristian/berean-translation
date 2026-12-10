@@ -1,0 +1,21 @@
+{
+  "findings": [
+    {
+      "location": "Article, list of David’s “I wills,” Psalm citations (Psalm 32:5b, 66:16b, 71:16a, 17:15b)",
+      "severity": "minor",
+      "source_quote": "–Psalm 32:5b; –Psalm 66:16b; –Psalm 71:16a; –Psalm 17:15b",
+      "suggested_fix": "Restore the printed subverse markers in the Hebrew citations: תהילים ל״ב:ה׳ ב׳; תהילים ס״ו:ט״ז ב׳; תהילים ע״א:ט״ז א׳; תהילים י״ז:ט״ו ב׳.",
+      "translation_quote": "–תהילים ל״ב:ה׳; –תהילים ס״ו:ט״ז; –תהילים ע״א:ט״ז; –תהילים י״ז:ט״ו"
+    },
+    {
+      "location": "Article, Gossip section, Ephesians 4:29 quotation",
+      "severity": "minor",
+      "source_quote": "Let no corrupt communication proceed out of your mouth",
+      "suggested_fix": "Use a broader rendering such as „אל יצא מפיכם שום דיבור משחית” to convey corrupt/harmful speech, rather than only obscene speech.",
+      "translation_quote": "אל תצא מפיכם שום דיבור ניבול"
+    }
+  ],
+  "outcome": "quality_pass",
+  "reason": null,
+  "stage": "review2"
+}

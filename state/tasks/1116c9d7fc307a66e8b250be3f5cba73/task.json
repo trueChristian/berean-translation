@@ -5,7 +5,6 @@
   "autonomous_recovery": false,
   "base_html_sha256": null,
   "base_metadata_sha256": null,
-  "batch": "00b52d61c52d419a89ab9e0c87359c8d",
   "campaign": "auto-725977ced2a7c5eebc4bb0c3fc8f43fbb49aa118d9149281493c80181b690ca7",
   "created_at": "2026-12-04T11:24:16+00:00",
   "events": [
@@ -68,18 +67,31 @@
         },
         "total_tokens": 3381
       }
+    },
+    {
+      "model": "gpt-6-luna",
+      "stage": "review2",
+      "usage": {
+        "completion_tokens": 638,
+        "completion_tokens_details": {
+          "accepted_prediction_tokens": 0,
+          "audio_tokens": 0,
+          "reasoning_tokens": 600,
+          "rejected_prediction_tokens": 0
+        },
+        "prompt_tokens": 2578,
+        "prompt_tokens_details": {
+          "audio_tokens": 0,
+          "cache_write_tokens": 1475,
+          "cached_tokens": 1100
+        },
+        "total_tokens": 3216
+      }
     }
   ],
   "failure_kind": "structured_response",
-  "findings": [
-    {
-      "location": "HTML, stanza 4, line 1",
-      "severity": "major",
-      "source_quote": "When God’s Holy Spirit was pleading with me,",
-      "suggested_fix": "כשרוח הקודש של אלוהים הפצירה בי,",
-      "translation_quote": "כשדוחה בי רוח קודשו של אלוהים,"
-    }
-  ],
+  "findings": [],
+  "finished_at": "2026-12-10T08:24:55+00:00",
   "id": "1116c9d7fc307a66e8b250be3f5cba73",
   "issue_id": "e0ce36a8-9040-4c54-94ea-6db6d0dcd0b7",
   "language": "heb",
@@ -168,7 +180,7 @@
     }
   },
   "protected": false,
-  "quality_score": 93,
+  "quality_score": 99,
   "rejection_reason": "Audit the full candidate against the authoritative English and substantiate each finding",
   "review_attempts": 2,
   "review_model": "gpt-6-luna",
@@ -188,7 +200,7 @@
     "total_reserved_usd": 0.086278,
     "version": 1
   },
-  "status": "in_batch",
+  "status": "complete",
   "translation_attempts": 2,
   "translation_key": "8f0bb74bb929e6159c238175c53723174db14e4ebfcabf6b47ae67c643d6b81e",
   "translation_model_actual": "gpt-6-luna"

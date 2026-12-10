@@ -5,7 +5,6 @@
   "autonomous_recovery": false,
   "base_html_sha256": null,
   "base_metadata_sha256": null,
-  "batch": "00b52d61c52d419a89ab9e0c87359c8d",
   "campaign": "auto-725977ced2a7c5eebc4bb0c3fc8f43fbb49aa118d9149281493c80181b690ca7",
   "created_at": "2026-12-04T11:24:15+00:00",
   "events": [
@@ -68,18 +67,31 @@
         },
         "total_tokens": 4404
       }
+    },
+    {
+      "model": "gpt-6-luna",
+      "stage": "review2",
+      "usage": {
+        "completion_tokens": 544,
+        "completion_tokens_details": {
+          "accepted_prediction_tokens": 0,
+          "audio_tokens": 0,
+          "reasoning_tokens": 512,
+          "rejected_prediction_tokens": 0
+        },
+        "prompt_tokens": 3253,
+        "prompt_tokens_details": {
+          "audio_tokens": 0,
+          "cache_write_tokens": 2150,
+          "cached_tokens": 1100
+        },
+        "total_tokens": 3797
+      }
     }
   ],
   "failure_kind": "structured_response",
-  "findings": [
-    {
-      "location": "Stanza beginning «ingen altfor stivede kapper»",
-      "severity": "major",
-      "source_quote": "“No robes too starched, no minds too great, / To stoop and lift a fallen mate”",
-      "suggested_fix": "Replace the second line with «ingen sinn så store at de ikke bøyer seg og løfter en fallen kamerat,» so the lines convey that none are too grand to help a fallen crewmate.",
-      "translation_quote": "“ingen altfor stivede kapper, ingen altfor store sinn, / som vegrer seg for å bøye seg og løfte en fallen kamerat,”"
-    }
-  ],
+  "findings": [],
+  "finished_at": "2026-12-10T08:24:53+00:00",
   "id": "064215d5d9662d6ad0ad7e51ffebf6a6",
   "issue_id": "e0397047-e2ff-4ec0-bacc-8c286b979f15",
   "language": "nob",
@@ -168,7 +180,7 @@
     }
   },
   "protected": false,
-  "quality_score": 93,
+  "quality_score": 97,
   "rejection_reason": "Audit the full candidate against the authoritative English and substantiate each finding",
   "review_attempts": 2,
   "review_model": "gpt-6-luna",
@@ -188,7 +200,7 @@
     "total_reserved_usd": 0.086606,
     "version": 1
   },
-  "status": "in_batch",
+  "status": "complete",
   "translation_attempts": 2,
   "translation_key": "ecf1a7f7196f1952bafcde77a4ee1c3ae090962f6d036565c63a6301af942aab",
   "translation_model_actual": "gpt-6-luna"

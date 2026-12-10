@@ -1,0 +1,32 @@
+{
+  "received_at": "2026-12-10T08:25:25+00:00",
+  "response": {
+    "content": "{\"findings\":[{\"location\":\"Poem, stanza beginning “Verenig elke ziel”\",\"severity\":\"major\",\"source_quote\":\"“Now, Lord, the glorious fullness give. / And all in all for ever live!”\",\"suggested_fix\":\"“Geef nu, Heer, de heerlijke volheid. / En wees voor eeuwig alles in allen!”\",\"translation_quote\":\"“Geef nu, Heer, de heerlijke volheid. / En laat allen voor eeuwig in alles leven!”\"}],\"findings_complete\":true,\"passed\":false,\"score\":94}",
+    "content_bytes": 448,
+    "content_evidence_truncated": false,
+    "content_sha256": "268132a6a5bde66f6e18f88f0ade14ac10859395770c77ccd969f214d5eac41b",
+    "finish_reason": "stop",
+    "model": "gpt-6-luna",
+    "outcome": "structured_response",
+    "provider_failure": null,
+    "usage": {
+      "completion_tokens": 888,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 753,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 4661,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 3558,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 5549
+    }
+  },
+  "review_attempts": 2,
+  "stage": "review2",
+  "translation_attempts": 2
+}

@@ -5,7 +5,6 @@
   "autonomous_recovery": false,
   "base_html_sha256": null,
   "base_metadata_sha256": null,
-  "batch": "00b52d61c52d419a89ab9e0c87359c8d",
   "campaign": "auto-725977ced2a7c5eebc4bb0c3fc8f43fbb49aa118d9149281493c80181b690ca7",
   "created_at": "2026-12-04T11:24:15+00:00",
   "events": [
@@ -48,18 +47,54 @@
         },
         "total_tokens": 25513
       }
+    },
+    {
+      "model": "gpt-6-luna",
+      "stage": "review2",
+      "usage": {
+        "completion_tokens": 1076,
+        "completion_tokens_details": {
+          "accepted_prediction_tokens": 0,
+          "audio_tokens": 0,
+          "reasoning_tokens": 810,
+          "rejected_prediction_tokens": 0
+        },
+        "prompt_tokens": 16714,
+        "prompt_tokens_details": {
+          "audio_tokens": 0,
+          "cache_write_tokens": 15611,
+          "cached_tokens": 1100
+        },
+        "total_tokens": 17790
+      }
     }
   ],
-  "failure_kind": "structured_response",
+  "failure": "Final review failed; a recovery continuation must pass admission",
+  "failure_kind": "quality_rejection",
   "findings": [
     {
-      "location": "HTML/metadata contract",
-      "severity": "critical",
-      "source_quote": "",
-      "suggested_fix": "HTML structure, IDs, links, or immutable attributes changed; first difference at signature[91]: source /article[1]/blockquote[5]/p[1]/em[1]/strong[2] ('start', 'strong', ()); translation /article[1]/blockquote[5]/p[1]/em[1] ('end', 'em')",
-      "translation_quote": ""
+      "location": "चित्र के बाद वाला साइडबार, लगाम और घोड़ों वाला अनुच्छेद",
+      "severity": "major",
+      "source_quote": "“those five or six tons of muscle and bones”",
+      "suggested_fix": "“उन पाँच-छह टन मांसपेशियों और हड्डियों वाले घोड़े”",
+      "translation_quote": "“उन पाँच-छह टन वाले घोड़ों में से हर एक”"
+    },
+    {
+      "location": "2 कुरिन्थियों 6:14-16 का उद्धरण",
+      "severity": "major",
+      "source_quote": "“for ye are the temple of the living God”",
+      "suggested_fix": "“क्योंकि तुम जीवते परमेश्वर के मंदिर हो”",
+      "translation_quote": "“क्योंकि हम जीवते परमेश्वर के मंदिर हैं”"
+    },
+    {
+      "location": "पाँचवाँ अनुच्छेद, पत्नी के बदलावों का वर्णन",
+      "severity": "minor",
+      "source_quote": "“not longer styling her hair”",
+      "suggested_fix": "“अपने बाल सँवारना बंद करना”",
+      "translation_quote": "“अपने बालों को नए ढंग से सँवारना बंद करना”"
     }
   ],
+  "finished_at": "2026-12-10T08:25:30+00:00",
   "id": "f6e05daf5d972f4bf091277ec453b1e3",
   "issue_id": "e0397047-e2ff-4ec0-bacc-8c286b979f15",
   "language": "hin",
@@ -148,9 +183,11 @@
     }
   },
   "protected": false,
+  "quality_score": 93,
   "rejection_reason": "Audit the full candidate against the authoritative English and substantiate each finding",
   "review_attempts": 1,
   "review_model": "gpt-6-luna",
+  "review_model_actual": "gpt-6-luna",
   "source_snapshot": "state/sources/8b360f68cc849bed58b6dd8f038ae2284fe6385e146c8eaf75d5bc2e9c84b115.json",
   "stage": "review2",
   "stage_budget": {
@@ -166,7 +203,7 @@
     "total_reserved_usd": 0.13083,
     "version": 1
   },
-  "status": "in_batch",
+  "status": "not_ready",
   "translation_attempts": 2,
   "translation_key": "48766baf36d5138ccae34130476e9a75f95c903e80d02ee2c372acd4838841d1",
   "translation_model_actual": "gpt-6-luna"

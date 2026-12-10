@@ -1,0 +1,38 @@
+{
+  "provenance": {
+    "model": "gpt-6-luna",
+    "request_id": "30466f9a-bd83-4dc8-b7e2-45c9376d8820",
+    "response_id": "chatcmpl-EtTY2cMLrZtNdrBEJ2SsqPUP1ily6",
+    "usage": {
+      "completion_tokens": 837,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 715,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 15202,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 14099,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 16039
+    }
+  },
+  "received_at": "2026-12-10T08:25:10+00:00",
+  "result": {
+    "findings": [
+      {
+        "location": "1 Timoteüs 2:8–10, Bijbelcitaat",
+        "severity": "major",
+        "source_quote": "“without wrath and doubting.”",
+        "suggested_fix": "Vervang “zonder toorn en onenigheid” door “zonder toorn en twijfel” om de betekenis van de geciteerde tekst te behouden.",
+        "translation_quote": "“zonder toorn en onenigheid.”"
+      }
+    ],
+    "findings_complete": true,
+    "passed": false,
+    "score": 94
+  }
+}

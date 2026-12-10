@@ -1,0 +1,38 @@
+{
+  "provenance": {
+    "model": "gpt-6-luna",
+    "request_id": "dd0b27b8-081b-4ebf-8d41-8781a62420ea",
+    "response_id": "chatcmpl-EtTZG2RZygreUlM8SuW6XVtdsnu8n",
+    "usage": {
+      "completion_tokens": 646,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 512,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 3993,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 2890,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 4639
+    }
+  },
+  "received_at": "2026-12-10T08:25:28+00:00",
+  "result": {
+    "findings": [
+      {
+        "location": "HTML paragraph 3",
+        "severity": "minor",
+        "source_quote": "His family also formed a gospel singing group called The Eshes.",
+        "suggested_fix": "Familia yake pia ilianzisha kikundi cha uimbaji wa nyimbo za injili kilichoitwa <em>The Eshes</em>.",
+        "translation_quote": "Familia yake pia ilikuwa na kikundi cha uimbaji wa nyimbo za injili kilichoitwa <em>The Eshes</em>."
+      }
+    ],
+    "findings_complete": true,
+    "passed": true,
+    "score": 98
+  }
+}

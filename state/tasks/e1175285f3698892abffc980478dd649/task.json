@@ -5,7 +5,6 @@
   "autonomous_recovery": false,
   "base_html_sha256": null,
   "base_metadata_sha256": null,
-  "batch": "00b52d61c52d419a89ab9e0c87359c8d",
   "campaign": "auto-725977ced2a7c5eebc4bb0c3fc8f43fbb49aa118d9149281493c80181b690ca7",
   "created_at": "2026-12-04T11:24:16+00:00",
   "events": [
@@ -68,25 +67,53 @@
         },
         "total_tokens": 23538
       }
+    },
+    {
+      "model": "gpt-6-luna",
+      "stage": "review2",
+      "usage": {
+        "completion_tokens": 366,
+        "completion_tokens_details": {
+          "accepted_prediction_tokens": 0,
+          "audio_tokens": 0,
+          "reasoning_tokens": 0,
+          "rejected_prediction_tokens": 0
+        },
+        "prompt_tokens": 15758,
+        "prompt_tokens_details": {
+          "audio_tokens": 0,
+          "cache_write_tokens": 14655,
+          "cached_tokens": 1100
+        },
+        "total_tokens": 16124
+      }
     }
   ],
   "failure_kind": "structured_response",
   "findings": [
     {
-      "location": "Lead paragraph",
+      "location": "Artikel, alinea ‘Het nieuwe plan’",
       "severity": "major",
-      "source_quote": "a plainly dressed, Old-Order Mennonite lady",
-      "suggested_fix": "Replace “conservatieve mennonitische dame” with “oud-ordemennonitische dame” (or “dame uit de Old Order-mennonieten”).",
-      "translation_quote": "een eenvoudig geklede, conservatieve mennonitische dame"
+      "source_quote": "‘The Protestants were so happy that they even took down the cross that rested over the very castle where Martin Luther had translated the Bible, and put up a Swastika in its place.’",
+      "suggested_fix": "‘De protestanten waren zo blij dat ze zelfs het kruis weghaalden dat boven het kasteel hing waar Maarten Luther de Bijbel had vertaald, en er een hakenkruis voor in de plaats zetten.’",
+      "translation_quote": "‘De protestanten waren zo blij dat ze zelfs het kruis weghaalden dat boven het kasteel hing waar Maarten Luther de Bijbel had vertaald, en er een hakenkruis voor in de plaats zetten.’"
     },
     {
-      "location": "Paragraph beginning “Een jeugdleider”",
+      "location": "Artikel, alinea ‘Een fris geloof’",
       "severity": "major",
-      "source_quote": "One youth leader writing home to Paraguay, while studying in Germany, wrote:",
-      "suggested_fix": "Clarify that he was studying in Germany, for example: “Een jeugdleider die tijdens zijn studie in Duitsland een brief naar Paraguay schreef, schreef:”.",
-      "translation_quote": "Een jeugdleider die vanuit Duitsland een brief naar Paraguay schreef, waar hij studeerde, schreef:"
+      "source_quote": "‘The Hutterites’ radical theological and, particularly, their strong economic stance was more than the Nazis would stand for.’",
+      "suggested_fix": "‘De radicale theologie van de hutterieten en vooral hun uitgesproken economische standpunt gingen de nazi’s te ver.’",
+      "translation_quote": "‘De radicale theologie van de hutterieten en vooral hun uitgesproken economische standpunt gingen de nazi’s te ver.’"
+    },
+    {
+      "location": "Artikel, alinea ‘De oorlog eindigt’",
+      "severity": "major",
+      "source_quote": "‘Mennonite leaders even repented publically.’",
+      "suggested_fix": "‘Mennonitische leiders hadden zelfs in het openbaar berouw.’",
+      "translation_quote": "‘Mennonitische leiders hadden zelfs in het openbaar berouw.’"
     }
   ],
+  "finished_at": "2026-12-10T08:25:27+00:00",
   "id": "e1175285f3698892abffc980478dd649",
   "issue_id": "e4a7fc78-9aac-5bb1-9566-12c2a6c03eff",
   "language": "nld",
@@ -175,7 +202,7 @@
     }
   },
   "protected": false,
-  "quality_score": 92,
+  "quality_score": 97,
   "rejection_reason": "Audit the full candidate against the authoritative English and substantiate each finding",
   "review_attempts": 2,
   "review_model": "gpt-6-luna",
@@ -195,7 +222,7 @@
     "total_reserved_usd": 0.131302,
     "version": 1
   },
-  "status": "in_batch",
+  "status": "complete",
   "translation_attempts": 2,
   "translation_key": "8d9b2a68e401317ae9b11bb9855c37ee873f71da87c03b3dd1d5255fa10c922c",
   "translation_model_actual": "gpt-6-luna"

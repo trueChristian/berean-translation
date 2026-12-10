@@ -5,7 +5,6 @@
   "autonomous_recovery": false,
   "base_html_sha256": null,
   "base_metadata_sha256": null,
-  "batch": "00b52d61c52d419a89ab9e0c87359c8d",
   "campaign": "auto-725977ced2a7c5eebc4bb0c3fc8f43fbb49aa118d9149281493c80181b690ca7",
   "created_at": "2026-12-04T11:24:17+00:00",
   "events": [
@@ -68,18 +67,31 @@
         },
         "total_tokens": 2585
       }
+    },
+    {
+      "model": "gpt-6-luna",
+      "stage": "review2",
+      "usage": {
+        "completion_tokens": 352,
+        "completion_tokens_details": {
+          "accepted_prediction_tokens": 0,
+          "audio_tokens": 0,
+          "reasoning_tokens": 320,
+          "rejected_prediction_tokens": 0
+        },
+        "prompt_tokens": 1974,
+        "prompt_tokens_details": {
+          "audio_tokens": 0,
+          "cache_write_tokens": 0,
+          "cached_tokens": 0
+        },
+        "total_tokens": 2326
+      }
     }
   ],
   "failure_kind": "structured_response",
-  "findings": [
-    {
-      "location": "HTML, tweede alinea",
-      "severity": "major",
-      "source_quote": "we can not or will not lay it down at night",
-      "suggested_fix": "Vervang door: “<em>het niet kunnen</em> of <em>niet willen</em> neerleggen”.",
-      "translation_quote": "leggen we, nadat we het stuk de hele dag hebben gedragen, het ’s avonds <em>niet neer</em> of <em>willen we het niet neerleggen</em>"
-    }
-  ],
+  "findings": [],
+  "finished_at": "2026-12-10T08:25:07+00:00",
   "id": "666ac3829d18251bb3e9e70690abf8aa",
   "issue_id": "e782e138-2ae7-4159-adcb-8df536c52447",
   "language": "nld",
@@ -168,7 +180,7 @@
     }
   },
   "protected": false,
-  "quality_score": 93,
+  "quality_score": 99,
   "rejection_reason": "Audit the full candidate against the authoritative English and substantiate each finding",
   "review_attempts": 2,
   "review_model": "gpt-6-luna",
@@ -188,7 +200,7 @@
     "total_reserved_usd": 0.086044,
     "version": 1
   },
-  "status": "in_batch",
+  "status": "complete",
   "translation_attempts": 2,
   "translation_key": "cd691297f41b8e008ea992219f5269e9740ae05de55695f1324e572eae09a967",
   "translation_model_actual": "gpt-6-luna"

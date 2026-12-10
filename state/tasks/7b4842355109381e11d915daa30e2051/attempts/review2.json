@@ -1,0 +1,32 @@
+{
+  "received_at": "2026-12-10T08:25:10+00:00",
+  "response": {
+    "content": "{\"findings\":[{\"location\":\"Überschrift „Whole Foods Help with Weight“\",\"severity\":\"minor\",\"source_quote\":\"“Whole Foods Help with Weight”\",\"suggested_fix\":\"„Naturbelassene Lebensmittel helfen beim Abnehmen“\",\"translation_quote\":\"„Möglichst naturbelassene Lebensmittel helfen beim Gewicht“\"}],\"findings_complete\":true,\"passed\":true,\"score\":98}",
+    "content_bytes": 358,
+    "content_evidence_truncated": false,
+    "content_sha256": "cb9d234ddc8ce0cece32c8193985610751100203e2403de957012b794ed6619d",
+    "finish_reason": "stop",
+    "model": "gpt-6-luna",
+    "outcome": "structured_response",
+    "provider_failure": null,
+    "usage": {
+      "completion_tokens": 788,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 688,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 7859,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 6756,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 8647
+    }
+  },
+  "review_attempts": 2,
+  "stage": "review2",
+  "translation_attempts": 2
+}

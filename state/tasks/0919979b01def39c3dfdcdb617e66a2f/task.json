@@ -5,7 +5,6 @@
   "autonomous_recovery": false,
   "base_html_sha256": null,
   "base_metadata_sha256": null,
-  "batch": "00b52d61c52d419a89ab9e0c87359c8d",
   "campaign": "auto-725977ced2a7c5eebc4bb0c3fc8f43fbb49aa118d9149281493c80181b690ca7",
   "created_at": "2026-12-04T11:24:17+00:00",
   "events": [
@@ -48,18 +47,46 @@
         },
         "total_tokens": 12161
       }
+    },
+    {
+      "model": "gpt-6-luna",
+      "stage": "review2",
+      "usage": {
+        "completion_tokens": 604,
+        "completion_tokens_details": {
+          "accepted_prediction_tokens": 0,
+          "audio_tokens": 0,
+          "reasoning_tokens": 415,
+          "rejected_prediction_tokens": 0
+        },
+        "prompt_tokens": 8368,
+        "prompt_tokens_details": {
+          "audio_tokens": 0,
+          "cache_write_tokens": 7265,
+          "cached_tokens": 1100
+        },
+        "total_tokens": 8972
+      }
     }
   ],
   "failure_kind": "structured_response",
   "findings": [
     {
-      "location": "HTML/metadata contract",
-      "severity": "critical",
-      "source_quote": "",
-      "suggested_fix": "HTML structure, IDs, links, or immutable attributes changed; first difference at signature[11]: source /article[1]/p[3]/sup[1] ('start', 'sup', ()); translation /article[1]/p[3] ('end', 'p')",
-      "translation_quote": ""
+      "location": "Ulang tahun ke-50",
+      "severity": "minor",
+      "source_quote": "“my 50<sup>th</sup> birthday”",
+      "suggested_fix": "Hapus akhiran bahasa Inggris “th” agar menjadi “ulang tahun saya yang ke-50”.",
+      "translation_quote": "“ulang tahun saya yang ke-50<sup>th</sup>”"
+    },
+    {
+      "location": "Daftar tingkat kesiagaan, tingkat 4",
+      "severity": "minor",
+      "source_quote": "“Normal but increased intelligence and security.”",
+      "suggested_fix": "Ganti “Kecerdasan” dengan “intelijen”, misalnya: “Tingkat intelijen dan keamanan normal, tetapi ditingkatkan.”",
+      "translation_quote": "“Kecerdasan dan keamanan normal tetapi ditingkatkan.”"
     }
   ],
+  "finished_at": "2026-12-10T08:24:54+00:00",
   "id": "0919979b01def39c3dfdcdb617e66a2f",
   "issue_id": "e79821c1-b5b2-4e3c-b7e1-2fbddec2a742",
   "language": "ind",
@@ -148,9 +175,11 @@
     }
   },
   "protected": false,
+  "quality_score": 97,
   "rejection_reason": "Audit the full candidate against the authoritative English and substantiate each finding",
   "review_attempts": 1,
   "review_model": "gpt-6-luna",
+  "review_model_actual": "gpt-6-luna",
   "source_snapshot": "state/sources/c450e3fe6f9e81d14ba562819e46598cb18bee1227e19c0c578efafce00dd7e9.json",
   "stage": "review2",
   "stage_budget": {
@@ -166,7 +195,7 @@
     "total_reserved_usd": 0.08981,
     "version": 1
   },
-  "status": "in_batch",
+  "status": "complete",
   "translation_attempts": 2,
   "translation_key": "f81f47f74cfa359a15c2b643e092de0ce0864e6e3957b880fe7c375645585789",
   "translation_model_actual": "gpt-6-luna"

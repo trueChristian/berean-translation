@@ -1,0 +1,38 @@
+{
+  "provenance": {
+    "model": "gpt-6-luna",
+    "request_id": "2424f0ac-8cfb-4a2f-9d70-e943db02cfc1",
+    "response_id": "chatcmpl-EtTYX1KgugBiyoozCzEHXCSDMQ3UL",
+    "usage": {
+      "completion_tokens": 832,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 664,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 8702,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 7599,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 9534
+    }
+  },
+  "received_at": "2026-12-10T08:25:17+00:00",
+  "result": {
+    "findings": [
+      {
+        "location": "본문 전반(‘마술의 죄’가 반복되는 문장 및 통념 1–8)",
+        "severity": "minor",
+        "source_quote": "“the sin of witchcraft” / “witchcraft”",
+        "suggested_fix": "오컬트적 행위라는 문맥에 맞게 반복되는 ‘마술’을 ‘주술’로 바꾸고, 첫 언급은 ‘주술(마술)’처럼 병기하는 방안을 검토해 주세요.",
+        "translation_quote": "“마술의 죄” / “마술이라면 그리스도인에게는 효과가 없을 것이다.”"
+      }
+    ],
+    "findings_complete": true,
+    "passed": true,
+    "score": 97
+  }
+}

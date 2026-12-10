@@ -5,7 +5,6 @@
   "autonomous_recovery": false,
   "base_html_sha256": null,
   "base_metadata_sha256": null,
-  "batch": "00b52d61c52d419a89ab9e0c87359c8d",
   "campaign": "auto-725977ced2a7c5eebc4bb0c3fc8f43fbb49aa118d9149281493c80181b690ca7",
   "created_at": "2026-12-04T11:24:15+00:00",
   "events": [
@@ -68,18 +67,46 @@
         },
         "total_tokens": 4905
       }
+    },
+    {
+      "model": "gpt-6-luna",
+      "stage": "review2",
+      "usage": {
+        "completion_tokens": 876,
+        "completion_tokens_details": {
+          "accepted_prediction_tokens": 0,
+          "audio_tokens": 0,
+          "reasoning_tokens": 660,
+          "rejected_prediction_tokens": 0
+        },
+        "prompt_tokens": 3477,
+        "prompt_tokens_details": {
+          "audio_tokens": 0,
+          "cache_write_tokens": 2374,
+          "cached_tokens": 1100
+        },
+        "total_tokens": 4353
+      }
     }
   ],
   "failure_kind": "structured_response",
   "findings": [
     {
-      "location": "Poem stanza 8",
-      "severity": "major",
-      "source_quote": "No robes too starched, no minds too great, / To stoop and lift a fallen mate,",
-      "suggested_fix": "এমন কড়া মাড় দেওয়া পোশাক নয়, এমন উচ্চমনা কেউও নয় যে নুয়ে পড়ে বিপন্ন সঙ্গীকে তুলতে পারে না,",
-      "translation_quote": "অতিমাড় দেওয়া পোশাক নয়, এমন মহামতি মনও নয়, / যে নুয়ে পড়ে বিপন্ন সঙ্গীকে তুলে নেবে, অথবা ঘোলা ঢেউয়ে ঝাঁপিয়ে পড়বে"
+      "location": "Poem stanza 13, final line",
+      "severity": "minor",
+      "source_quote": "“And fellowship among the Crew.”",
+      "suggested_fix": "“আর নাবিকদলের সঙ্গে সহভাগিতা।”",
+      "translation_quote": "“আর নাবিকদলের মাঝে ভ্রাতৃত্বের বন্ধন।”"
+    },
+    {
+      "location": "Poem stanza 12, lines 3–4",
+      "severity": "minor",
+      "source_quote": "“With love they reach out to the wrecks / Of other ships around them lost,”",
+      "suggested_fix": "“ভালোবাসা নিয়ে তারা হাত বাড়ায় / চারপাশে হারিয়ে যাওয়া ডুবে যাওয়া জাহাজগুলোর দিকে,”",
+      "translation_quote": "“ভালোবাসা নিয়ে তারা হাত বাড়ায় / চারপাশে হারিয়ে যাওয়া অন্য জাহাজগুলোর / ভগ্নাবশেষের দিকে,”"
     }
   ],
+  "finished_at": "2026-12-10T08:25:00+00:00",
   "id": "32d93e830e227d10ca609278feff973b",
   "issue_id": "e0397047-e2ff-4ec0-bacc-8c286b979f15",
   "language": "ben",
@@ -168,7 +195,7 @@
     }
   },
   "protected": false,
-  "quality_score": 94,
+  "quality_score": 97,
   "rejection_reason": "Audit the full candidate against the authoritative English and substantiate each finding",
   "review_attempts": 2,
   "review_model": "gpt-6-luna",
@@ -188,7 +215,7 @@
     "total_reserved_usd": 0.086605,
     "version": 1
   },
-  "status": "in_batch",
+  "status": "complete",
   "translation_attempts": 2,
   "translation_key": "ecf1a7f7196f1952bafcde77a4ee1c3ae090962f6d036565c63a6301af942aab",
   "translation_model_actual": "gpt-6-luna"

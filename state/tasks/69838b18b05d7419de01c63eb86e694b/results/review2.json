@@ -1,0 +1,38 @@
+{
+  "provenance": {
+    "model": "gpt-6-luna",
+    "request_id": "2db62fb2-032b-402c-a6cf-a1564a66d4cc",
+    "response_id": "chatcmpl-EtTY9q35AOn9bLdAq9re8Soi9mm57",
+    "usage": {
+      "completion_tokens": 639,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 548,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 10101,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 8998,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 10740
+    }
+  },
+  "received_at": "2026-12-10T08:25:08+00:00",
+  "result": {
+    "findings": [
+      {
+        "location": "Article therapy list, item following «Βελονισμός»",
+        "severity": "major",
+        "source_quote": "Acupressure",
+        "suggested_fix": "Πιεσοθεραπεία",
+        "translation_quote": "Βελονισμός με πίεση"
+      }
+    ],
+    "findings_complete": true,
+    "passed": false,
+    "score": 94
+  }
+}

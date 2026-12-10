@@ -1,0 +1,14 @@
+{
+  "findings": [
+    {
+      "location": "Párrafo que comienza «A veces, todo un país...»",
+      "severity": "minor",
+      "source_quote": "“Sometimes a whole county can be caught off guard”",
+      "suggested_fix": "Cambiar «todo un país» por «todo un condado» para conservar la escala geográfica del original.",
+      "translation_quote": "«A veces, todo un país puede ser tomado por sorpresa»"
+    }
+  ],
+  "outcome": "quality_pass",
+  "reason": null,
+  "stage": "review2"
+}

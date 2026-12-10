@@ -1,0 +1,32 @@
+{
+  "received_at": "2026-12-10T08:25:04+00:00",
+  "response": {
+    "content": "{\"findings\":[{\"location\":\"HTML paragraph 3\",\"severity\":\"major\",\"source_quote\":\"the first few hours of my 50<sup>th</sup> birthday\",\"suggested_fix\":\"আমার ৫০<sup>তম</sup> জন্মদিনের প্রথম কয়েক ঘণ্টা\",\"translation_quote\":\"আমার <sup>তম</sup> জন্মদিনের প্রথম কয়েক ঘণ্টা\"}],\"findings_complete\":true,\"passed\":false,\"score\":94}",
+    "content_bytes": 444,
+    "content_evidence_truncated": false,
+    "content_sha256": "e93b75d249d11a3e6a67f61aadbea11c0a5e559178fc257dcc4c33f9b5525a5c",
+    "finish_reason": "stop",
+    "model": "gpt-6-luna",
+    "outcome": "structured_response",
+    "provider_failure": null,
+    "usage": {
+      "completion_tokens": 801,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 686,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 9400,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 8297,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 10201
+    }
+  },
+  "review_attempts": 1,
+  "stage": "review2",
+  "translation_attempts": 2
+}

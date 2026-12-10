@@ -1,0 +1,32 @@
+{
+  "received_at": "2026-12-10T08:25:02+00:00",
+  "response": {
+    "content": "{\"findings\":[{\"location\":\"Part 1, paragraph beginning “What if I had gotten what I had wanted?”\",\"severity\":\"major\",\"source_quote\":\"“I would a thousand times rather be in my shoes than in hers!”\",\"suggested_fix\":\"Replace with: ”میں ہزار بار اس کی جگہ کے بجائے اپنی جگہ ہونا پسند کرتی!“\",\"translation_quote\":\"”میں ہزار بار اس کی جگہ اپنی جگہ رہنا پسند کرتی!“\"}],\"findings_complete\":true,\"passed\":false,\"score\":93}",
+    "content_bytes": 507,
+    "content_evidence_truncated": false,
+    "content_sha256": "41c06f6feb6fdb9f0083c77e9b8b8a0a9e72e1de9a732dad47f111c51211c7d7",
+    "finish_reason": "stop",
+    "model": "gpt-6-luna",
+    "outcome": "structured_response",
+    "provider_failure": null,
+    "usage": {
+      "completion_tokens": 686,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 561,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 9145,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 8042,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 9831
+    }
+  },
+  "review_attempts": 2,
+  "stage": "review2",
+  "translation_attempts": 2
+}

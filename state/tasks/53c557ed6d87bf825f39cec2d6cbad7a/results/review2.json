@@ -1,0 +1,38 @@
+{
+  "provenance": {
+    "model": "gpt-6-luna",
+    "request_id": "511fc15b-816e-49bf-965b-236ed867a742",
+    "response_id": "chatcmpl-EtTY2G9JYyGu5QyrEyaYUUsS8BB9k",
+    "usage": {
+      "completion_tokens": 484,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 409,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 6776,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 5673,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 7260
+    }
+  },
+  "received_at": "2026-12-10T08:25:04+00:00",
+  "result": {
+    "findings": [
+      {
+        "location": "HTML, sección 7, primer párrafo",
+        "severity": "minor",
+        "source_quote": "Sewing new dresses",
+        "suggested_fix": "Coser vestidos nuevos",
+        "translation_quote": "Cosernos vestidos nuevos"
+      }
+    ],
+    "findings_complete": true,
+    "passed": true,
+    "score": 99
+  }
+}

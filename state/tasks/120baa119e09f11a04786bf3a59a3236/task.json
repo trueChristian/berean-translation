@@ -5,7 +5,6 @@
   "autonomous_recovery": false,
   "base_html_sha256": null,
   "base_metadata_sha256": null,
-  "batch": "00b52d61c52d419a89ab9e0c87359c8d",
   "campaign": "auto-725977ced2a7c5eebc4bb0c3fc8f43fbb49aa118d9149281493c80181b690ca7",
   "created_at": "2026-12-04T11:24:17+00:00",
   "events": [
@@ -68,32 +67,47 @@
         },
         "total_tokens": 38935
       }
+    },
+    {
+      "model": "gpt-6-luna",
+      "stage": "review2",
+      "usage": {
+        "completion_tokens": 936,
+        "completion_tokens_details": {
+          "accepted_prediction_tokens": 0,
+          "audio_tokens": 0,
+          "reasoning_tokens": 731,
+          "rejected_prediction_tokens": 0
+        },
+        "prompt_tokens": 25704,
+        "prompt_tokens_details": {
+          "audio_tokens": 0,
+          "cache_write_tokens": 24601,
+          "cached_tokens": 1100
+        },
+        "total_tokens": 26640
+      }
     }
   ],
-  "failure_kind": "structured_response",
+  "failure": "Final review failed; a recovery continuation must pass admission",
+  "failure_kind": "quality_rejection",
   "findings": [
     {
-      "location": "HTML, 2 Corinthians 8:14–15 quotation",
+      "location": "Lead paragraph",
       "severity": "major",
-      "source_quote": "“that now at this time your abundance may be a supply for their want, that their abundance also may be a supply for your want”",
-      "suggested_fix": "«Nå skal deres overflod avhjelpe deres mangel, så deres overflod en annen gang kan avhjelpe deres mangel» → «Nå skal deres overflod avhjelpe deres mangel, så deres overflod en annen gang kan avhjelpe deres behov»",
-      "translation_quote": "«Nå skal deres overflod avhjelpe deres mangel, så deres overflod en annen gang kan avhjelpe deres mangel.»"
+      "source_quote": "“a South Seas island”",
+      "suggested_fix": "Replace «en øy i Sørishavet» with «en øy i Sørhavet» (or «en øy i Sør-Stillehavet») to preserve the source’s South Seas setting.",
+      "translation_quote": "«en øy i Sørishavet»"
     },
     {
-      "location": "HTML, 2 Corinthians 9:8 quotation",
+      "location": "Battleship, or luxury liner? — troop-ship description",
       "severity": "major",
-      "source_quote": "“And God is able to make all grace abound toward you”",
-      "suggested_fix": "«Og Gud har makt til å la all nåde strømme rikelig over dere»",
-      "translation_quote": "«Og Gud har makt til å gi dere all sin gave i rikt mål»"
-    },
-    {
-      "location": "HTML, Luke 16 quotation, “Make to yourselves friends…”",
-      "severity": "major",
-      "source_quote": "“that, when ye fail, they may receive you into everlasting habitations”",
-      "suggested_fix": "«så de kan ta imot dere i de evige boliger når dere dør»",
-      "translation_quote": "«så de kan ta imot dere i de evige boliger når den tar slutt.»"
+      "source_quote": "“five acres of open deck”",
+      "suggested_fix": "Replace «fem mål åpent dekk» with «om lag 20 mål åpent dekk» (or retain «fem acres»); five acres is approximately 20 Norwegian mål.",
+      "translation_quote": "«fem mål åpent dekk»"
     }
   ],
+  "finished_at": "2026-12-10T08:24:55+00:00",
   "id": "120baa119e09f11a04786bf3a59a3236",
   "issue_id": "e4a7fc78-9aac-5bb1-9566-12c2a6c03eff",
   "language": "nob",
@@ -182,7 +196,7 @@
     }
   },
   "protected": false,
-  "quality_score": 91,
+  "quality_score": 92,
   "rejection_reason": "Audit the full candidate against the authoritative English and substantiate each finding",
   "review_attempts": 2,
   "review_model": "gpt-6-luna",
@@ -202,7 +216,7 @@
     "total_reserved_usd": 0.139013,
     "version": 1
   },
-  "status": "in_batch",
+  "status": "not_ready",
   "translation_attempts": 2,
   "translation_key": "04b8d0bd0c661c7c1e08511390c13857b08a26a0c950e7f8a20a1402f175f118",
   "translation_model_actual": "gpt-6-luna"

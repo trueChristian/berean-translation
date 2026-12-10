@@ -1,0 +1,32 @@
+{
+  "received_at": "2026-12-10T08:25:27+00:00",
+  "response": {
+    "content": "{\"findings\":[{\"location\":\"HTML, section ٥: اقتنِ التأديب، paragraph 1\",\"severity\":\"minor\",\"source_quote\":\"“If you are willing to die to yourself so you can spring forth in newness of life”\",\"suggested_fix\":\"استبدل «لكي تنبعث إلى جدة الحياة» بعبارة طبيعية مثل «لكي تنشأ في جدة الحياة» أو «لكي تبدأ حياة جديدة».\",\"translation_quote\":\"«إذا كنت مستعداً أن تموت عن ذاتك لكي تنبعث إلى جدة الحياة»\"}],\"findings_complete\":true,\"passed\":true,\"score\":98}",
+    "content_bytes": 592,
+    "content_evidence_truncated": false,
+    "content_sha256": "474b529753e67439c6d2377dfcdb6ed2750610f24720ec3958cb898112ed8b7f",
+    "finish_reason": "stop",
+    "model": "gpt-6-luna",
+    "outcome": "structured_response",
+    "provider_failure": null,
+    "usage": {
+      "completion_tokens": 658,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 512,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 10540,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 9437,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 11198
+    }
+  },
+  "review_attempts": 2,
+  "stage": "review2",
+  "translation_attempts": 2
+}

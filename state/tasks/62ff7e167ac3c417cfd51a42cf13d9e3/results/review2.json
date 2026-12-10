@@ -1,0 +1,38 @@
+{
+  "provenance": {
+    "model": "gpt-6-luna",
+    "request_id": "98e192d5-6e99-9dfc-8798-c5d45eaa2dcd",
+    "response_id": "chatcmpl-EtTY2dvTYP42BcbQlRQkfmFSCBNzc",
+    "usage": {
+      "completion_tokens": 848,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 708,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 8728,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 7625,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 9576
+    }
+  },
+  "received_at": "2026-12-10T08:25:06+00:00",
+  "result": {
+    "findings": [
+      {
+        "location": "الفقرة الأولى بعد العنوان «ما لا تعنيه»؛ جملة «لعلنا لو فهمنا...»",
+        "severity": "minor",
+        "source_quote": "Perhaps if we understood the depth of this volatile metaphor, we would be offended also.",
+        "suggested_fix": "لعلنا لو فهمنا عمق هذه الاستعارة المستفزة لاستأينا نحن أيضًا.",
+        "translation_quote": "لعلنا لو فهمنا عمق هذه الاستعارة المستفزة لاستأينا نحن أيضًا."
+      }
+    ],
+    "findings_complete": true,
+    "passed": true,
+    "score": 99
+  }
+}

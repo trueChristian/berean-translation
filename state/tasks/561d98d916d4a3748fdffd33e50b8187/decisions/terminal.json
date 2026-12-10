@@ -1,0 +1,14 @@
+{
+  "findings": [
+    {
+      "location": "First paragraph, CNN quotation",
+      "severity": "major",
+      "source_quote": "“Even the granddaughter of Ayatollah Ruhollah Khomeini, the architect of the Islamic Republic, voiced frustration at the way women are treated.”",
+      "suggested_fix": "«Selv barnebarnet til Ayatollah Ruhollah Khomeini, som var arkitekten bak Den islamske republikken, uttrykte frustrasjon over måten kvinner blir behandlet på.»",
+      "translation_quote": "«Selv Ayatollah Ruhollah Khomeinis barnebarn, arkitekten bak Den islamske republikken, uttrykte frustrasjon over måten kvinner blir behandlet på.»"
+    }
+  ],
+  "outcome": "not_ready",
+  "reason": "Final review failed; a recovery continuation must pass admission",
+  "stage": "terminal"
+}

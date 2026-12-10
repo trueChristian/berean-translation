@@ -1,0 +1,32 @@
+{
+  "received_at": "2026-12-10T08:25:27+00:00",
+  "response": {
+    "content": "{\"findings\":[{\"location\":\"Paragraph 4\",\"severity\":\"minor\",\"source_quote\":\"feasting on the swill of those who are spiritually famished?\",\"suggested_fix\":\"האם נבזבז את חיינו בטיפשות ונזלול את הסחי של אלה הרעבים מבחינה רוחנית?\",\"translation_quote\":\"נזלול את מזונם התפל של אלה הרעבים מבחינה רוחנית?\"}],\"findings_complete\":true,\"passed\":true,\"score\":98}",
+    "content_bytes": 444,
+    "content_evidence_truncated": false,
+    "content_sha256": "5a7862ab947423edb8f194a23e0d796ca967e0ba12258febdba30961af7c7b93",
+    "finish_reason": "stop",
+    "model": "gpt-6-luna",
+    "outcome": "structured_response",
+    "provider_failure": null,
+    "usage": {
+      "completion_tokens": 761,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 637,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 2714,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 1611,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 3475
+    }
+  },
+  "review_attempts": 2,
+  "stage": "review2",
+  "translation_attempts": 2
+}

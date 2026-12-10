@@ -1,0 +1,38 @@
+{
+  "provenance": {
+    "model": "gpt-6-luna",
+    "request_id": "f1a4270a-3b58-4db8-849d-1c81b7591b54",
+    "response_id": "chatcmpl-EtTYgyoEKUXzf8WciPgByq25whpq0",
+    "usage": {
+      "completion_tokens": 699,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 485,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 2390,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 1287,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 3089
+    }
+  },
+  "received_at": "2026-12-10T08:25:22+00:00",
+  "result": {
+    "findings": [
+      {
+        "location": "诗歌第1至第4节：各节开头及第4节末两行",
+        "severity": "major",
+        "source_quote": "“This man is a man of contrasts!”；“This man is man of real contrasts!”；“This man is a man of true contrasts!”；“This man, yes! a man of eternal contrasts!”；“The contrasts in Jesus”",
+        "suggested_fix": "将这些位置的“矛盾”改为“反差”（例如“这个人充满了反差！”、“耶稣身上的反差”），以表达诗中所说的不同特质之间的对照，而不是彼此冲突或不一致。",
+        "translation_quote": "“这个人充满了矛盾！”（第1至第4节开头）；“耶稣身上的矛盾”"
+      }
+    ],
+    "findings_complete": true,
+    "passed": false,
+    "score": 91
+  }
+}

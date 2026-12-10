@@ -1,0 +1,14 @@
+{
+  "findings": [
+    {
+      "location": "HTML, paragraph beginning “Nel 1679 nacque…”",
+      "severity": "minor",
+      "source_quote": "“a stable, wealthy grain miller”",
+      "suggested_fix": "Consider “un mugnaio affermato e benestante” for a more natural rendering of “stable” in this context.",
+      "translation_quote": "“un mugnaio stabile e benestante”"
+    }
+  ],
+  "outcome": "quality_pass",
+  "reason": null,
+  "stage": "review2"
+}

@@ -1,0 +1,38 @@
+{
+  "provenance": {
+    "model": "gpt-6-luna",
+    "request_id": "c67c6472-66c2-450c-9ec3-ed2701c78e92",
+    "response_id": "chatcmpl-EtTYU7lBFD666xfu4QcUPv9W8fEPn",
+    "usage": {
+      "completion_tokens": 624,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 512,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 8142,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 7039,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 8766
+    }
+  },
+  "received_at": "2026-12-10T08:25:19+00:00",
+  "result": {
+    "findings": [
+      {
+        "location": "Párrafo que comienza «A veces, todo un país...»",
+        "severity": "minor",
+        "source_quote": "“Sometimes a whole county can be caught off guard”",
+        "suggested_fix": "Cambiar «todo un país» por «todo un condado» para conservar la escala geográfica del original.",
+        "translation_quote": "«A veces, todo un país puede ser tomado por sorpresa»"
+      }
+    ],
+    "findings_complete": true,
+    "passed": true,
+    "score": 98
+  }
+}

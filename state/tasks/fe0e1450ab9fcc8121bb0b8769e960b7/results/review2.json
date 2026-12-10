@@ -1,0 +1,38 @@
+{
+  "provenance": {
+    "model": "gpt-6-luna",
+    "request_id": "515f999c-0cbc-412a-abbb-365c64ee2072",
+    "response_id": "chatcmpl-EtTY4z7Sj2pWAcmq9GWaviPJHyAin",
+    "usage": {
+      "completion_tokens": 867,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 699,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 6886,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 5783,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 7753
+    }
+  },
+  "received_at": "2026-12-10T08:25:31+00:00",
+  "result": {
+    "findings": [
+      {
+        "location": "HTML, paragraph beginning “How our burden grew”; repeated in the paragraph beginning “And it was true!”",
+        "severity": "major",
+        "source_quote": "“You dare not carry a Bible to church…”; “Don’t read to us from that no-good English Bible!”",
+        "suggested_fix": "Replace “תנ״ך” in both places with “כתבי הקודש” to refer accurately to the Christian Bible, including the New Testament.",
+        "translation_quote": "“אסור לכם בשום אופן להביא תנ״ך לכנסייה…”; “אל תקראו לנו מהתנ״ך האנגלי העלוב הזה!”"
+      }
+    ],
+    "findings_complete": true,
+    "passed": false,
+    "score": 94
+  }
+}

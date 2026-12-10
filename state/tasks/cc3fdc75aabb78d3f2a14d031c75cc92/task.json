@@ -5,7 +5,6 @@
   "autonomous_recovery": false,
   "base_html_sha256": null,
   "base_metadata_sha256": null,
-  "batch": "00b52d61c52d419a89ab9e0c87359c8d",
   "campaign": "auto-725977ced2a7c5eebc4bb0c3fc8f43fbb49aa118d9149281493c80181b690ca7",
   "created_at": "2026-12-04T11:24:15+00:00",
   "events": [
@@ -68,32 +67,31 @@
         },
         "total_tokens": 23735
       }
+    },
+    {
+      "model": "gpt-6-luna",
+      "stage": "review2",
+      "usage": {
+        "completion_tokens": 794,
+        "completion_tokens_details": {
+          "accepted_prediction_tokens": 0,
+          "audio_tokens": 0,
+          "reasoning_tokens": 756,
+          "rejected_prediction_tokens": 0
+        },
+        "prompt_tokens": 15708,
+        "prompt_tokens_details": {
+          "audio_tokens": 0,
+          "cache_write_tokens": 14605,
+          "cached_tokens": 1100
+        },
+        "total_tokens": 16502
+      }
     }
   ],
   "failure_kind": "structured_response",
-  "findings": [
-    {
-      "location": "Paragraf di bawah heading “Pemisahan”",
-      "severity": "major",
-      "source_quote": "“most Christians today will promptly reach for their favorite misquotation of Paul’s ministry to the Greeks and Jews”",
-      "suggested_fix": "Ganti bagian tersebut menjadi “kebanyakan orang Kristen sekarang akan segera mengutip secara keliru bagian yang mereka sukai tentang pelayanan Paulus kepada orang Yunani dan orang Yahudi” agar makna “misquotation” dan susunan kalimatnya tersampaikan dengan jelas.",
-      "translation_quote": "“kebanyakan orang Kristen sekarang akan segera mengutip salah secara favorit pelayanan Paulus kepada orang Yunani dan Yahudi”"
-    },
-    {
-      "location": "Bagian “Biblical principles summed up in three biblical words,” paragraf pengantar kutipan 1 Timotius 2:8-10 dan paragraf sesudah kutipan",
-      "severity": "major",
-      "source_quote": "“shamefacedness” / “the women’s dress guidelines, such as shamefacedness and sobriety”",
-      "suggested_fix": "Gunakan istilah yang menyampaikan kesopanan atau sikap tahu malu dalam konteks pedoman berpakaian, misalnya “kesopanan” secara konsisten: “berhias, kesopanan, dan kesederhanaan.”",
-      "translation_quote": "“rasa malu” / “pedoman berpakaian bagi perempuan, seperti rasa malu dan kesederhanaan”"
-    },
-    {
-      "location": "Paragraf rangkuman konsep sebelum daftar penerapan",
-      "severity": "major",
-      "source_quote": "“Shamefacedness and sobriety, as taking them at face value: i.e. shamefacedness and sobriety mean shamefacedness and sobriety.”",
-      "suggested_fix": "Terjemahkan istilah itu sebagai kesopanan atau sikap tahu malu, bukan sekadar perasaan malu; misalnya: “Kesopanan dan kesederhanaan, sebagaimana makna harfiahnya: kesopanan dan kesederhanaan berarti kesopanan dan kesederhanaan.”",
-      "translation_quote": "“Rasa malu dan kesederhanaan, sebagaimana makna harfiahnya: yaitu, rasa malu dan kesederhanaan berarti rasa malu dan kesederhanaan.”"
-    }
-  ],
+  "findings": [],
+  "finished_at": "2026-12-10T08:25:23+00:00",
   "id": "cc3fdc75aabb78d3f2a14d031c75cc92",
   "issue_id": "e0397047-e2ff-4ec0-bacc-8c286b979f15",
   "language": "ind",
@@ -182,7 +180,7 @@
     }
   },
   "protected": false,
-  "quality_score": 90,
+  "quality_score": 99,
   "rejection_reason": "Audit the full candidate against the authoritative English and substantiate each finding",
   "review_attempts": 2,
   "review_model": "gpt-6-luna",
@@ -202,7 +200,7 @@
     "total_reserved_usd": 0.130827,
     "version": 1
   },
-  "status": "in_batch",
+  "status": "complete",
   "translation_attempts": 2,
   "translation_key": "48766baf36d5138ccae34130476e9a75f95c903e80d02ee2c372acd4838841d1",
   "translation_model_actual": "gpt-6-luna"

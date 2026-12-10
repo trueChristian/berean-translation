@@ -1,0 +1,38 @@
+{
+  "provenance": {
+    "model": "gpt-6-luna",
+    "request_id": "d4551f8c-d0a2-4333-84e2-3f48005e882b",
+    "response_id": "chatcmpl-EtTY95uZUjTBI0yzOBrtqYDUns1Eh",
+    "usage": {
+      "completion_tokens": 745,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 645,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 6905,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 5802,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 7650
+    }
+  },
+  "received_at": "2026-12-10T08:25:16+00:00",
+  "result": {
+    "findings": [
+      {
+        "location": "Paragraph 14",
+        "severity": "major",
+        "source_quote": "My response was simple, “America will not have it.”",
+        "suggested_fix": "Mijn antwoord was eenvoudig: ‘Amerika zal dit niet krijgen.’",
+        "translation_quote": "Mijn antwoord was eenvoudig: ‘Amerika wil dit niet hebben.’"
+      }
+    ],
+    "findings_complete": true,
+    "passed": false,
+    "score": 94
+  }
+}

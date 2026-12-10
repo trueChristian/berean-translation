@@ -5,7 +5,6 @@
   "autonomous_recovery": false,
   "base_html_sha256": null,
   "base_metadata_sha256": null,
-  "batch": "00b52d61c52d419a89ab9e0c87359c8d",
   "campaign": "auto-725977ced2a7c5eebc4bb0c3fc8f43fbb49aa118d9149281493c80181b690ca7",
   "created_at": "2026-12-04T11:24:15+00:00",
   "events": [
@@ -68,53 +67,39 @@
         },
         "total_tokens": 4849
       }
+    },
+    {
+      "model": "gpt-6-luna",
+      "stage": "review2",
+      "usage": {
+        "completion_tokens": 907,
+        "completion_tokens_details": {
+          "accepted_prediction_tokens": 0,
+          "audio_tokens": 0,
+          "reasoning_tokens": 751,
+          "rejected_prediction_tokens": 0
+        },
+        "prompt_tokens": 3265,
+        "prompt_tokens_details": {
+          "audio_tokens": 0,
+          "cache_write_tokens": 2162,
+          "cached_tokens": 1100
+        },
+        "total_tokens": 4172
+      }
     }
   ],
   "failure_kind": "structured_response",
   "findings": [
     {
-      "location": "HTML, stanza 4",
-      "severity": "major",
-      "source_quote": "Brave men they are, both young and old;",
-      "suggested_fix": "De är modiga män, både unga och gamla;",
-      "translation_quote": "Modiga män är de, både unga och gamla;"
-    },
-    {
-      "location": "HTML, stanza 5",
+      "location": "Poem, stanza beginning “No robes too starched”",
       "severity": "minor",
-      "source_quote": "their calling and commitment sure,",
-      "suggested_fix": "deras kallelse och engagemang är säkra,",
-      "translation_quote": "deras kallelse och hängivenhet är säkra,"
-    },
-    {
-      "location": "HTML, stanza 8",
-      "severity": "major",
       "source_quote": "No robes too starched, no minds too great, / To stoop and lift a fallen mate,",
-      "suggested_fix": "Inga stärkta kåpor eller överlägsna sinnen är för fina för att böja sig ner och lyfta en fallen kamrat,",
-      "translation_quote": "inga alltför stärkta kåpor, inga alltför stora sinnen, / för att böja sig ner och lyfta en fallen kamrat,"
-    },
-    {
-      "location": "HTML, stanza 10",
-      "severity": "major",
-      "source_quote": "Unswerving from the Pilot’s plan,",
-      "suggested_fix": "De viker inte av från lotsens plan,",
-      "translation_quote": "orubbliga i sin följsamhet till lotsens plan,"
-    },
-    {
-      "location": "HTML, stanza 11",
-      "severity": "major",
-      "source_quote": "For Him. In this, in this alone / These varying men are all made one ...",
-      "suggested_fix": "För honom. Endast genom detta, genom detta, blir dessa olikartade män ett ...",
-      "translation_quote": "sin sista droppe blod. Det är bara i detta, / i detta, som dessa olikartade män blir ett ..."
-    },
-    {
-      "location": "HTML, stanza 15",
-      "severity": "major",
-      "source_quote": "No greater joy a Crew mate knows / Then when from billowy depths of sin / A drowning man is brought safe in,",
-      "suggested_fix": "Ingen större glädje känner en besättningskamrat / än när en drunknande människa förs i säkerhet / från syndens vågiga djup,",
-      "translation_quote": "ingen större glädje känner en besättningskamrat / än när en drunknande människa förs i säkerhet / från syndens vågiga djup,"
+      "suggested_fix": "Inga alltför stärkta kläder, inga alltför stora sinnen är för fina / för att böja sig ner och lyfta en fallen kamrat,",
+      "translation_quote": "Inga stärkta kåpor, inga stora sinnen är för fina / för att böja sig ner och lyfta en fallen kamrat,"
     }
   ],
+  "finished_at": "2026-12-10T08:25:09+00:00",
   "id": "71aeeb243924dd57c32b7c5a100a5bf7",
   "issue_id": "e0397047-e2ff-4ec0-bacc-8c286b979f15",
   "language": "swe",
@@ -203,7 +188,7 @@
     }
   },
   "protected": false,
-  "quality_score": 89,
+  "quality_score": 97,
   "rejection_reason": "Audit the full candidate against the authoritative English and substantiate each finding",
   "review_attempts": 2,
   "review_model": "gpt-6-luna",
@@ -223,7 +208,7 @@
     "total_reserved_usd": 0.086599,
     "version": 1
   },
-  "status": "in_batch",
+  "status": "complete",
   "translation_attempts": 2,
   "translation_key": "ecf1a7f7196f1952bafcde77a4ee1c3ae090962f6d036565c63a6301af942aab",
   "translation_model_actual": "gpt-6-luna"

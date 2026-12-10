@@ -5,7 +5,6 @@
   "autonomous_recovery": false,
   "base_html_sha256": null,
   "base_metadata_sha256": null,
-  "batch": "00b52d61c52d419a89ab9e0c87359c8d",
   "campaign": "auto-725977ced2a7c5eebc4bb0c3fc8f43fbb49aa118d9149281493c80181b690ca7",
   "created_at": "2026-12-04T11:24:16+00:00",
   "events": [
@@ -68,25 +67,31 @@
         },
         "total_tokens": 2280
       }
+    },
+    {
+      "model": "gpt-6-luna",
+      "stage": "review2",
+      "usage": {
+        "completion_tokens": 223,
+        "completion_tokens_details": {
+          "accepted_prediction_tokens": 0,
+          "audio_tokens": 0,
+          "reasoning_tokens": 191,
+          "rejected_prediction_tokens": 0
+        },
+        "prompt_tokens": 1901,
+        "prompt_tokens_details": {
+          "audio_tokens": 0,
+          "cache_write_tokens": 798,
+          "cached_tokens": 1100
+        },
+        "total_tokens": 2124
+      }
     }
   ],
   "failure_kind": "structured_response",
-  "findings": [
-    {
-      "location": "HTML, blockquote",
-      "severity": "major",
-      "source_quote": "I could fall back on an all-knowing, unfailing Father",
-      "suggested_fix": "Replace «un Padre omnisciente e infalible» with «un Padre omnisciente que nunca falla» to preserve the sense of dependable faithfulness, rather than inability to err.",
-      "translation_quote": "un Padre omnisciente e infalible"
-    },
-    {
-      "location": "HTML, blockquote",
-      "severity": "minor",
-      "source_quote": "Although discouraged, these words came out",
-      "suggested_fix": "Replace «escribí estas palabras» with «aunque desanimado, surgieron estas palabras» to retain the sense that the words emerged, rather than stating simply that he wrote them.",
-      "translation_quote": "Aunque desanimado, escribí estas palabras"
-    }
-  ],
+  "findings": [],
+  "finished_at": "2026-12-10T08:25:21+00:00",
   "id": "baa7c877c97a6a37699fe80abb489b84",
   "issue_id": "e0397047-e2ff-4ec0-bacc-8c286b979f15",
   "language": "spa",
@@ -175,7 +180,7 @@
     }
   },
   "protected": false,
-  "quality_score": 92,
+  "quality_score": 100,
   "rejection_reason": "Audit the full candidate against the authoritative English and substantiate each finding",
   "review_attempts": 2,
   "review_model": "gpt-6-luna",
@@ -195,7 +200,7 @@
     "total_reserved_usd": 0.08599,
     "version": 1
   },
-  "status": "in_batch",
+  "status": "complete",
   "translation_attempts": 2,
   "translation_key": "4626509f11b31bf8db15b066edb1a4451d1dc955bf6a0613ca8fb1f417609248",
   "translation_model_actual": "gpt-6-luna"

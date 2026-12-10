@@ -1,0 +1,32 @@
+{
+  "received_at": "2026-12-10T08:25:03+00:00",
+  "response": {
+    "content": "{\"findings\":[{\"location\":\"迷思 3，关于上帝警告的段落\",\"severity\":\"major\",\"source_quote\":\"God has warned His people not to dabble in the occult, and God doesn’t warn us about things that are not possible for us to do.\",\"suggested_fix\":\"上帝曾警告祂的子民不要涉足神秘学；上帝不会警告我们提防那些我们不可能去做的事。\",\"translation_quote\":\"上帝曾警告祂的子民不要涉足神秘学；上帝不会警告我们去做那些我们不可能做的事。\"},{\"location\":\"列举符合超自然疗法特征的疗法\",\"severity\":\"minor\",\"source_quote\":\"Radiesthesia (pendulums, etc.)\",\"suggested_fix\":\"辐射感应术（摆锤等）\",\"translation_quote\":\"辐射测定法（摆锤等）\"}],\"findings_complete\":true,\"passed\":false,\"score\":92}",
+    "content_bytes": 785,
+    "content_evidence_truncated": false,
+    "content_sha256": "80fec01b7795f7e25cfd665dd106b7e11ee55dcb54fc703d86e1dbdc1f1deaa5",
+    "finish_reason": "stop",
+    "model": "gpt-6-luna",
+    "outcome": "structured_response",
+    "provider_failure": null,
+    "usage": {
+      "completion_tokens": 814,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 581,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 8090,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 6987,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 8904
+    }
+  },
+  "review_attempts": 2,
+  "stage": "review2",
+  "translation_attempts": 2
+}

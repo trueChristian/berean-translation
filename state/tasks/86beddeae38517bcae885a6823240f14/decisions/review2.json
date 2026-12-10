@@ -1,0 +1,14 @@
+{
+  "findings": [
+    {
+      "location": "HTML, fourth poem stanza",
+      "severity": "major",
+      "source_quote": "“They joyfully conspired to raise / Their ceaseless sacrifice of praise.”",
+      "suggested_fix": "Replace «تآمروا بفرح ليقيموا» with «تعاونوا بفرح ليقيموا» to convey joyful cooperation, not plotting.",
+      "translation_quote": "«تآمروا بفرح ليقيموا»"
+    }
+  ],
+  "outcome": "quality_rejection",
+  "reason": null,
+  "stage": "review2"
+}

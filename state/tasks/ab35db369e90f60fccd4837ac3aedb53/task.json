@@ -5,7 +5,6 @@
   "autonomous_recovery": false,
   "base_html_sha256": null,
   "base_metadata_sha256": null,
-  "batch": "00b52d61c52d419a89ab9e0c87359c8d",
   "campaign": "auto-725977ced2a7c5eebc4bb0c3fc8f43fbb49aa118d9149281493c80181b690ca7",
   "created_at": "2026-12-04T11:24:17+00:00",
   "events": [
@@ -68,25 +67,31 @@
         },
         "total_tokens": 2482
       }
+    },
+    {
+      "model": "gpt-6-luna",
+      "stage": "review2",
+      "usage": {
+        "completion_tokens": 266,
+        "completion_tokens_details": {
+          "accepted_prediction_tokens": 0,
+          "audio_tokens": 0,
+          "reasoning_tokens": 234,
+          "rejected_prediction_tokens": 0
+        },
+        "prompt_tokens": 2008,
+        "prompt_tokens_details": {
+          "audio_tokens": 0,
+          "cache_write_tokens": 905,
+          "cached_tokens": 1100
+        },
+        "total_tokens": 2274
+      }
     }
   ],
   "failure_kind": "structured_response",
-  "findings": [
-    {
-      "location": "Первый абзац, прямая речь отца",
-      "severity": "major",
-      "source_quote": "“carry one stick at a time.”",
-      "suggested_fix": "Заменить на: «Носи по одному полену за раз».",
-      "translation_quote": "«Носи по одной поленнице за раз»"
-    },
-    {
-      "location": "Второй абзац, первое предложение",
-      "severity": "minor",
-      "source_quote": "our wise and gracious Lord",
-      "suggested_fix": "Заменить на: «наш мудрый и милостивый Господь».",
-      "translation_quote": "наши мудрый и милостивый Господь"
-    }
-  ],
+  "findings": [],
+  "finished_at": "2026-12-10T08:25:18+00:00",
   "id": "ab35db369e90f60fccd4837ac3aedb53",
   "issue_id": "e782e138-2ae7-4159-adcb-8df536c52447",
   "language": "rus",
@@ -175,7 +180,7 @@
     }
   },
   "protected": false,
-  "quality_score": 92,
+  "quality_score": 100,
   "rejection_reason": "Audit the full candidate against the authoritative English and substantiate each finding",
   "review_attempts": 2,
   "review_model": "gpt-6-luna",
@@ -195,7 +200,7 @@
     "total_reserved_usd": 0.086044,
     "version": 1
   },
-  "status": "in_batch",
+  "status": "complete",
   "translation_attempts": 2,
   "translation_key": "cd691297f41b8e008ea992219f5269e9740ae05de55695f1324e572eae09a967",
   "translation_model_actual": "gpt-6-luna"

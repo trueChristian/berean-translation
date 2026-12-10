@@ -1,0 +1,32 @@
+{
+  "received_at": "2026-12-10T08:25:00+00:00",
+  "response": {
+    "content": "{\"findings\":[{\"location\":\"Poem stanza 13, final line\",\"severity\":\"minor\",\"source_quote\":\"“And fellowship among the Crew.”\",\"suggested_fix\":\"“আর নাবিকদলের সঙ্গে সহভাগিতা।”\",\"translation_quote\":\"“আর নাবিকদলের মাঝে ভ্রাতৃত্বের বন্ধন।”\"},{\"location\":\"Poem stanza 12, lines 3–4\",\"severity\":\"minor\",\"source_quote\":\"“With love they reach out to the wrecks / Of other ships around them lost,”\",\"suggested_fix\":\"“ভালোবাসা নিয়ে তারা হাত বাড়ায় / চারপাশে হারিয়ে যাওয়া ডুবে যাওয়া জাহাজগুলোর দিকে,”\",\"translation_quote\":\"“ভালোবাসা নিয়ে তারা হাত বাড়ায় / চারপাশে হারিয়ে যাওয়া অন্য জাহাজগুলোর / ভগ্নাবশেষের দিকে,”\"}],\"findings_complete\":true,\"passed\":true,\"score\":97}",
+    "content_bytes": 1095,
+    "content_evidence_truncated": false,
+    "content_sha256": "af4e40166f86a78e7c9584d7c9fe6e75bf00eccdc834a49dbe60c20f59685670",
+    "finish_reason": "stop",
+    "model": "gpt-6-luna",
+    "outcome": "structured_response",
+    "provider_failure": null,
+    "usage": {
+      "completion_tokens": 876,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 660,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 3477,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 2374,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 4353
+    }
+  },
+  "review_attempts": 2,
+  "stage": "review2",
+  "translation_attempts": 2
+}

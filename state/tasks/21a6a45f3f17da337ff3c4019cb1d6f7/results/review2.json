@@ -1,0 +1,38 @@
+{
+  "provenance": {
+    "model": "gpt-6-luna",
+    "request_id": "af7f2213-0006-4c04-86fe-b89401e76033",
+    "response_id": "chatcmpl-EtTYAKE6N8bGUrvsNVQA0bANNwve5",
+    "usage": {
+      "completion_tokens": 744,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 630,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 2591,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 1488,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 3335
+    }
+  },
+  "received_at": "2026-12-10T08:24:58+00:00",
+  "result": {
+    "findings": [
+      {
+        "location": "Strophe 1, Zeile 3",
+        "severity": "minor",
+        "source_quote": "Yet there is a title given when a maiden walks with God,",
+        "suggested_fix": "Doch gibt es einen Titel für die unverheiratete Frau, die mit Gott geht:",
+        "translation_quote": "Doch gibt es einen Titel für die Jungfrau, die mit Gott geht:"
+      }
+    ],
+    "findings_complete": true,
+    "passed": true,
+    "score": 98
+  }
+}

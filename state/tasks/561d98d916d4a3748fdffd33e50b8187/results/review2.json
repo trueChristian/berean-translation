@@ -1,0 +1,38 @@
+{
+  "provenance": {
+    "model": "gpt-6-luna",
+    "request_id": "146d1e47-76e3-48d0-804d-9dbb3d5f900d",
+    "response_id": "chatcmpl-EtTZMR9z4GJkLLfDjde572wlZE0Fh",
+    "usage": {
+      "completion_tokens": 827,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 651,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 15706,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 14603,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 16533
+    }
+  },
+  "received_at": "2026-12-10T08:25:04+00:00",
+  "result": {
+    "findings": [
+      {
+        "location": "First paragraph, CNN quotation",
+        "severity": "major",
+        "source_quote": "“Even the granddaughter of Ayatollah Ruhollah Khomeini, the architect of the Islamic Republic, voiced frustration at the way women are treated.”",
+        "suggested_fix": "«Selv barnebarnet til Ayatollah Ruhollah Khomeini, som var arkitekten bak Den islamske republikken, uttrykte frustrasjon over måten kvinner blir behandlet på.»",
+        "translation_quote": "«Selv Ayatollah Ruhollah Khomeinis barnebarn, arkitekten bak Den islamske republikken, uttrykte frustrasjon over måten kvinner blir behandlet på.»"
+      }
+    ],
+    "findings_complete": true,
+    "passed": false,
+    "score": 93
+  }
+}

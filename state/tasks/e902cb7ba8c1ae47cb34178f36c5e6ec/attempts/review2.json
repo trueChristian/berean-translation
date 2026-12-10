@@ -1,0 +1,32 @@
+{
+  "received_at": "2026-12-10T08:25:28+00:00",
+  "response": {
+    "content": "{\"findings\":[{\"location\":\"مسیح کی آزمائش پر جمعرات کا اقتباس؛ بونے اور کاٹنے کے اصول کا جملہ\",\"severity\":\"minor\",\"source_quote\":\"“you reap later than you sow”\",\"suggested_fix\":\"اسے یوں کریں: «آپ جو بوتے ہیں، اُس کی فصل بعد میں کاٹتے ہیں»۔\",\"translation_quote\":\"«اور جتنی دیر میں بوتے ہیں اُس سے بعد میں کاٹتے ہیں»\"}],\"findings_complete\":true,\"passed\":true,\"score\":98}",
+    "content_bytes": 512,
+    "content_evidence_truncated": false,
+    "content_sha256": "f0bf82f79aa71298fc64f3ae88c3677013a6b7f2204747aa464eaabf607829b4",
+    "finish_reason": "stop",
+    "model": "gpt-6-luna",
+    "outcome": "structured_response",
+    "provider_failure": null,
+    "usage": {
+      "completion_tokens": 930,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 794,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 8950,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 7847,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 9880
+    }
+  },
+  "review_attempts": 1,
+  "stage": "review2",
+  "translation_attempts": 2
+}

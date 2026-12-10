@@ -1,0 +1,32 @@
+{
+  "received_at": "2026-12-10T08:24:56+00:00",
+  "response": {
+    "content": "{\"findings\":[{\"location\":\"HTML, seção “3. Comprem a verdade”, definição de “verdade”\",\"severity\":\"minor\",\"source_quote\":\"“stability, certainty, truth, and truth-worthiness.”\",\"suggested_fix\":\"“estabilidade, certeza, verdade e confiabilidade”\",\"translation_quote\":\"“estabilidade, certeza, verdade e fidelidade”\"}],\"findings_complete\":true,\"passed\":true,\"score\":98}",
+    "content_bytes": 387,
+    "content_evidence_truncated": false,
+    "content_sha256": "20530b24ed8a0f3eb3a9d9f87fe7240511d4e946561b95906a179fe0739bdabe",
+    "finish_reason": "stop",
+    "model": "gpt-6-luna",
+    "outcome": "structured_response",
+    "provider_failure": null,
+    "usage": {
+      "completion_tokens": 793,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 683,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 10171,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 9068,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 10964
+    }
+  },
+  "review_attempts": 2,
+  "stage": "review2",
+  "translation_attempts": 2
+}

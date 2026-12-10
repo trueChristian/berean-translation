@@ -1,0 +1,45 @@
+{
+  "provenance": {
+    "model": "gpt-6-luna",
+    "request_id": "8c6c5c06-9f7c-4e85-a809-17b5125a237a",
+    "response_id": "chatcmpl-EtTYOG8aLa7ann7kGLLe5ge0HuH7z",
+    "usage": {
+      "completion_tokens": 1037,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 727,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 17527,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 16424,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 18564
+    }
+  },
+  "received_at": "2026-12-10T08:25:14+00:00",
+  "result": {
+    "findings": [
+      {
+        "location": "HTML, paragrafo sotto «Il Vangelo secondo Luca»",
+        "severity": "minor",
+        "source_quote": "“apostello,” which looks very much like our English word “apostle.”",
+        "suggested_fix": "Rendi il gioco di parole senza usare «apostolato», che in italiano indica l’attività apostolica: per esempio, «Gabriele fu reso apostolo, cioè incaricato come messaggero di Dio»",
+        "translation_quote": "«apostello», che assomiglia molto alla nostra parola italiana «apostolo». E c’è un motivo: è esattamente quello che accadde. Gabriele fu «apostolato», ovvero incaricato come messaggero di Dio."
+      },
+      {
+        "location": "HTML, riferimenti biblici in «Il Vangelo secondo Luca» e «Un profeta simile a Mosè»",
+        "severity": "minor",
+        "source_quote": "“Lu. 1:30-33”; “De. 18:15”",
+        "suggested_fix": "Usa abbreviazioni italiane convenzionali, mantenendo esattamente numeri e intervalli: «Lc 1:30-33» e «Deut 18:15».",
+        "translation_quote": "«Lu. 1:30-33»; «De. 18:15»"
+      }
+    ],
+    "findings_complete": true,
+    "passed": true,
+    "score": 97
+  }
+}

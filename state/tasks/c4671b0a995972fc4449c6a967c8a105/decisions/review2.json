@@ -1,0 +1,28 @@
+{
+  "findings": [
+    {
+      "location": "Alt text, image 3",
+      "severity": "minor",
+      "source_quote": "“with musical notation”",
+      "suggested_fix": "Badilisha “nukuu za muziki” kuwa “noti za muziki” ili kueleza alama za muziki zilizoandikwa.",
+      "translation_quote": "“chenye nukuu za muziki”"
+    },
+    {
+      "location": "Maisha ya Kimonaki, paragraph 2",
+      "severity": "minor",
+      "source_quote": "“from 9:00 PM to midnight”",
+      "suggested_fix": "Ongeza “usiku” baada ya “9:00” ili kuhifadhi muda wa usiku ulioainishwa kwenye chanzo: “kuanzia 9:00 usiku hadi usiku wa manane.”",
+      "translation_quote": "“kuanzia 9:00 hadi usiku wa manane”"
+    },
+    {
+      "location": "Maisha ya Kimonaki, paragraph 3",
+      "severity": "minor",
+      "source_quote": "“operated a large bakery”",
+      "suggested_fix": "Badilisha “kampuni kubwa ya kuoka mikate” kuwa “duka kubwa la mikate” au “kiwanda kikubwa cha kuoka mikate” ili kueleza bakery, si kampuni.",
+      "translation_quote": "“kiliendesha kampuni kubwa ya kuoka mikate”"
+    }
+  ],
+  "outcome": "quality_pass",
+  "reason": null,
+  "stage": "review2"
+}

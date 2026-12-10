@@ -1,0 +1,45 @@
+{
+  "provenance": {
+    "model": "gpt-6-luna",
+    "request_id": "260bc10b-62cc-4d05-a50c-3aca06627b7f",
+    "response_id": "chatcmpl-EtTY1WjR3iZrrtWUKhuykXFO2PyU7",
+    "usage": {
+      "completion_tokens": 1065,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 834,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 25178,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 24075,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 26243
+    }
+  },
+  "received_at": "2026-12-10T08:25:03+00:00",
+  "result": {
+    "findings": [
+      {
+        "location": "Luke 16 quotation, paragraph beginning “En Ik zeg u”",
+        "severity": "major",
+        "source_quote": "“that, when ye fail, they may receive you into everlasting habitations.”",
+        "suggested_fix": "Vervang “wanneer u tekortschiet” door “wanneer u sterft”, zodat de verwijzing naar de dood behouden blijft.",
+        "translation_quote": "“opdat zij u, wanneer u tekortschiet, in de eeuwige woningen ontvangen.”"
+      },
+      {
+        "location": "Luke 16 quotation, paragraph beginning “Jezus legt vervolgens uit”",
+        "severity": "major",
+        "source_quote": "“who will commit to your trust the true riches?”",
+        "suggested_fix": "Vertaal “the true riches” als “de ware rijkdom” of “de ware rijkdommen”; bijvoorbeeld: “wie zal u de ware rijkdom toevertrouwen?”",
+        "translation_quote": "“wie zal u het ware toevertrouwen?”"
+      }
+    ],
+    "findings_complete": true,
+    "passed": false,
+    "score": 92
+  }
+}

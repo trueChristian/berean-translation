@@ -1,0 +1,21 @@
+{
+  "findings": [
+    {
+      "location": "HTML paragraph beginning “I Elias fall…”",
+      "severity": "minor",
+      "source_quote": "“the prophets reported by Obadiah to have been hidden might still be in that underground faithfulness”",
+      "suggested_fix": "Replace “leva i denna trohet under jorden” with “fortfarande kunna leva troget i det fördolda” to convey that they remained faithful while hidden.",
+      "translation_quote": "“fortfarande kunde leva i denna trohet under jorden”"
+    },
+    {
+      "location": "HTML paragraph beginning “För det andra ber Herren…”",
+      "severity": "minor",
+      "source_quote": "“ONLY positive, definite, and persisted-in unbelief and disobedience”",
+      "suggested_fix": "Consider “ENDAST medveten, beslutsam och ihärdig otro och olydnad” for clearer Swedish conveying deliberate, persistent unbelief and disobedience.",
+      "translation_quote": "“ENDAST en positiv, bestämd och ihärdig otro och olydnad”"
+    }
+  ],
+  "outcome": "quality_pass",
+  "reason": null,
+  "stage": "review2"
+}

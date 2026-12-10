@@ -1,0 +1,32 @@
+{
+  "received_at": "2026-12-10T08:25:04+00:00",
+  "response": {
+    "content": "{\"findings\":[{\"location\":\"HTML, sección 7, primer párrafo\",\"severity\":\"minor\",\"source_quote\":\"Sewing new dresses\",\"suggested_fix\":\"Coser vestidos nuevos\",\"translation_quote\":\"Cosernos vestidos nuevos\"}],\"findings_complete\":true,\"passed\":true,\"score\":99}",
+    "content_bytes": 255,
+    "content_evidence_truncated": false,
+    "content_sha256": "0524bd4227887bddf7410bd02a43b70645fff299b13f3f68a75d17c5bf4dc5de",
+    "finish_reason": "stop",
+    "model": "gpt-6-luna",
+    "outcome": "structured_response",
+    "provider_failure": null,
+    "usage": {
+      "completion_tokens": 484,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 409,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 6776,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 5673,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 7260
+    }
+  },
+  "review_attempts": 2,
+  "stage": "review2",
+  "translation_attempts": 2
+}

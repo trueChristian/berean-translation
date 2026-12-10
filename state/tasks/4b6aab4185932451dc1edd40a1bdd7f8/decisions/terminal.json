@@ -1,0 +1,28 @@
+{
+  "findings": [
+    {
+      "location": "第二段",
+      "severity": "major",
+      "source_quote": "“Perhaps those who immediately recognized it as a hard saying understood His intent better than those of us who follow two centuries later.”",
+      "suggested_fix": "将“两千年后”改为“两百年后”，如：“也许，那些立刻认出这话难懂的人，比我们这些两百年后跟随祂的人更明白祂的意图。”",
+      "translation_quote": "“也许，那些立刻认出这话难懂的人，比我们这些两千年后跟随祂的人更明白祂的意图。”"
+    },
+    {
+      "location": "“这并不意味着什么”下第一段，马太福音26:26–28引文",
+      "severity": "major",
+      "source_quote": "“which is shed for many”",
+      "suggested_fix": "删除“使罪得赦”，使译文只表达原文所印出的“为多人流出来”。",
+      "translation_quote": "“为多人流出来，使罪得赦。”"
+    },
+    {
+      "location": "“我们的财物”段，路加福音18:22–26引文",
+      "severity": "major",
+      "source_quote": "“Sell all that thou hast, and distribute unto the poor”",
+      "suggested_fix": "删除引文开头额外添加的“你还缺少一件：”，并从“要变卖你一切所有的”开始翻译。",
+      "translation_quote": "“你还缺少一件：要变卖你一切所有的，分给穷人……”"
+    }
+  ],
+  "outcome": "not_ready",
+  "reason": "Final review failed; a recovery continuation must pass admission",
+  "stage": "terminal"
+}

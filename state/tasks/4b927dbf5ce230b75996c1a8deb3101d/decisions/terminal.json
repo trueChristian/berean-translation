@@ -1,0 +1,21 @@
+{
+  "findings": [
+    {
+      "location": "Luke 16 quotation, paragraph beginning “En Ik zeg u”",
+      "severity": "major",
+      "source_quote": "“that, when ye fail, they may receive you into everlasting habitations.”",
+      "suggested_fix": "Vervang “wanneer u tekortschiet” door “wanneer u sterft”, zodat de verwijzing naar de dood behouden blijft.",
+      "translation_quote": "“opdat zij u, wanneer u tekortschiet, in de eeuwige woningen ontvangen.”"
+    },
+    {
+      "location": "Luke 16 quotation, paragraph beginning “Jezus legt vervolgens uit”",
+      "severity": "major",
+      "source_quote": "“who will commit to your trust the true riches?”",
+      "suggested_fix": "Vertaal “the true riches” als “de ware rijkdom” of “de ware rijkdommen”; bijvoorbeeld: “wie zal u de ware rijkdom toevertrouwen?”",
+      "translation_quote": "“wie zal u het ware toevertrouwen?”"
+    }
+  ],
+  "outcome": "not_ready",
+  "reason": "Final review failed; a recovery continuation must pass admission",
+  "stage": "terminal"
+}

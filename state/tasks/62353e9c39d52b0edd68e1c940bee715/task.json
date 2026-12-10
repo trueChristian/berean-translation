@@ -5,7 +5,6 @@
   "autonomous_recovery": false,
   "base_html_sha256": null,
   "base_metadata_sha256": null,
-  "batch": "00b52d61c52d419a89ab9e0c87359c8d",
   "campaign": "auto-725977ced2a7c5eebc4bb0c3fc8f43fbb49aa118d9149281493c80181b690ca7",
   "created_at": "2026-12-04T11:24:15+00:00",
   "events": [
@@ -68,25 +67,40 @@
         },
         "total_tokens": 14145
       }
-    }
-  ],
-  "failure_kind": "structured_response",
-  "findings": [
-    {
-      "location": "§ “Verander mRNA DNA?”",
-      "severity": "major",
-      "source_quote": "“the various gene-editing therapies, such as CRISPR”",
-      "suggested_fix": "Vervang “geensplitsingsterapieë” met “geenredigeringsterapieë” om die bron se verwysing na geenredigering, soos CRISPR, te behou.",
-      "translation_quote": "“die verskillende geensplitsingsterapieë, soos CRISPR”"
     },
     {
-      "location": "§ “Almal anders”, eerste paragraaf (ook die sin oor gesondheidsorgwerkers)",
-      "severity": "major",
-      "source_quote": "“I would certainly lean towards getting the vaccine”; “I would lean towards getting one of the vaccines.”",
-      "suggested_fix": "Vervang die twee aanbevelingsformulerings met: “sou ek beslis geneig wees om die entstof te kry” en “sou ek geneig wees om een van die entstowwe te kry”.",
-      "translation_quote": "“sou ek beslis geneig wees om inenting aan te beveel”; “sou ek geneig wees om een van die entstowwe aan te beveel”"
+      "model": "gpt-6-luna",
+      "stage": "review2",
+      "usage": {
+        "completion_tokens": 555,
+        "completion_tokens_details": {
+          "accepted_prediction_tokens": 0,
+          "audio_tokens": 0,
+          "reasoning_tokens": 398,
+          "rejected_prediction_tokens": 0
+        },
+        "prompt_tokens": 9407,
+        "prompt_tokens_details": {
+          "audio_tokens": 0,
+          "cache_write_tokens": 8304,
+          "cached_tokens": 1100
+        },
+        "total_tokens": 9962
+      }
     }
   ],
+  "failure": "Final review failed; a recovery continuation must pass admission",
+  "failure_kind": "quality_rejection",
+  "findings": [
+    {
+      "location": "Article paragraphs under “Die aanvanklike entstowwe” and “Doeltreffendheid”",
+      "severity": "major",
+      "source_quote": "“the spike protein on the COVID virus” / “an antibody to the spike protein”",
+      "suggested_fix": "Vervang “aarproteïen” in albei gevalle met “spykerproteïen” (of ’n ander gevestigde Afrikaanse term vir die virus se spike protein).",
+      "translation_quote": "“die aarproteïen op die COVID-virus” / “’n teenliggaam teen die aarproteïen”"
+    }
+  ],
+  "finished_at": "2026-12-10T08:25:06+00:00",
   "id": "62353e9c39d52b0edd68e1c940bee715",
   "issue_id": "da792693-72ef-5710-88dc-6b10ec428ba6",
   "language": "afr",
@@ -195,7 +209,7 @@
     "total_reserved_usd": 0.090451,
     "version": 1
   },
-  "status": "in_batch",
+  "status": "not_ready",
   "translation_attempts": 2,
   "translation_key": "a7c0aaf0ac2c13272cdc4f617b118d306cdcbffb9b2fb7a743a004cba9080d73",
   "translation_model_actual": "gpt-6-luna"

@@ -5,7 +5,6 @@
   "autonomous_recovery": false,
   "base_html_sha256": null,
   "base_metadata_sha256": null,
-  "batch": "00b52d61c52d419a89ab9e0c87359c8d",
   "campaign": "auto-725977ced2a7c5eebc4bb0c3fc8f43fbb49aa118d9149281493c80181b690ca7",
   "created_at": "2026-12-04T11:24:17+00:00",
   "events": [
@@ -68,18 +67,40 @@
         },
         "total_tokens": 15720
       }
+    },
+    {
+      "model": "gpt-6-luna",
+      "stage": "review2",
+      "usage": {
+        "completion_tokens": 639,
+        "completion_tokens_details": {
+          "accepted_prediction_tokens": 0,
+          "audio_tokens": 0,
+          "reasoning_tokens": 548,
+          "rejected_prediction_tokens": 0
+        },
+        "prompt_tokens": 10101,
+        "prompt_tokens_details": {
+          "audio_tokens": 0,
+          "cache_write_tokens": 8998,
+          "cached_tokens": 1100
+        },
+        "total_tokens": 10740
+      }
     }
   ],
-  "failure_kind": "structured_response",
+  "failure": "Final review failed; a recovery continuation must pass admission",
+  "failure_kind": "quality_rejection",
   "findings": [
     {
-      "location": "Paragraph beginning «Οι υπερφυσικές πρακτικές φροντίδας της υγείας…»",
+      "location": "Article therapy list, item following «Βελονισμός»",
       "severity": "major",
-      "source_quote": "The sin of witchcraft was one of the reasons God drove out the Canaanites before Israel.",
-      "suggested_fix": "Η αμαρτία της μαγείας ήταν ένας από τους λόγους για τους οποίους ο Θεός έδιωξε τους Χαναναίους μπροστά από τον Ισραήλ.",
-      "translation_quote": "Η αμαρτία της μαγείας ήταν ένας από τους λόγους για τους οποίους ο Θεός έδιωξε τους Χαναναίους από τη γη πριν από τον Ισραήλ."
+      "source_quote": "Acupressure",
+      "suggested_fix": "Πιεσοθεραπεία",
+      "translation_quote": "Βελονισμός με πίεση"
     }
   ],
+  "finished_at": "2026-12-10T08:25:08+00:00",
   "id": "69838b18b05d7419de01c63eb86e694b",
   "issue_id": "e782e138-2ae7-4159-adcb-8df536c52447",
   "language": "ell",
@@ -168,7 +189,7 @@
     }
   },
   "protected": false,
-  "quality_score": 93,
+  "quality_score": 94,
   "rejection_reason": "Audit the full candidate against the authoritative English and substantiate each finding",
   "review_attempts": 2,
   "review_model": "gpt-6-luna",
@@ -188,7 +209,7 @@
     "total_reserved_usd": 0.090085,
     "version": 1
   },
-  "status": "in_batch",
+  "status": "not_ready",
   "translation_attempts": 2,
   "translation_key": "93d6ea2c05e1da040bc485d2ac0d60daac65e6796e5894ef04431754dbab7d52",
   "translation_model_actual": "gpt-6-luna"

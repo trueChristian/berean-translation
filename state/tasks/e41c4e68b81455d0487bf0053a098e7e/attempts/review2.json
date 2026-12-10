@@ -1,0 +1,32 @@
+{
+  "received_at": "2026-12-10T08:25:27+00:00",
+  "response": {
+    "content": "{\"findings\":[{\"location\":\"Nukuu ya “kundi dogo” kwa “kundi kubwa” (mwisho wa nukuu)\",\"severity\":\"major\",\"source_quote\":\"Heaven and earth will pass away before the least of His words.\",\"suggested_fix\":\"Badilisha sentensi ya mwisho iwe: “Mbingu na dunia zitapita kabla hata neno lake dogo zaidi halijapita.”\",\"translation_quote\":\"Mbingu na dunia zitapita kabla hata neno lake moja dogo zaidi halijatimia.\"}],\"findings_complete\":true,\"passed\":false,\"score\":94}",
+    "content_bytes": 469,
+    "content_evidence_truncated": false,
+    "content_sha256": "f7e6172fe280aff5fa0fd9ca014ca68dfe66aec8d9c015aff4cf59aa4af77a52",
+    "finish_reason": "stop",
+    "model": "gpt-6-luna",
+    "outcome": "structured_response",
+    "provider_failure": null,
+    "usage": {
+      "completion_tokens": 776,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 630,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 9574,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 8471,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 10350
+    }
+  },
+  "review_attempts": 2,
+  "stage": "review2",
+  "translation_attempts": 2
+}

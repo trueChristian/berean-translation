@@ -5,7 +5,6 @@
   "autonomous_recovery": false,
   "base_html_sha256": null,
   "base_metadata_sha256": null,
-  "batch": "00b52d61c52d419a89ab9e0c87359c8d",
   "campaign": "auto-725977ced2a7c5eebc4bb0c3fc8f43fbb49aa118d9149281493c80181b690ca7",
   "created_at": "2026-12-04T11:24:16+00:00",
   "events": [
@@ -68,25 +67,46 @@
         },
         "total_tokens": 15603
       }
+    },
+    {
+      "model": "gpt-6-luna",
+      "stage": "review2",
+      "usage": {
+        "completion_tokens": 899,
+        "completion_tokens_details": {
+          "accepted_prediction_tokens": 0,
+          "audio_tokens": 0,
+          "reasoning_tokens": 693,
+          "rejected_prediction_tokens": 0
+        },
+        "prompt_tokens": 10261,
+        "prompt_tokens_details": {
+          "audio_tokens": 0,
+          "cache_write_tokens": 9158,
+          "cached_tokens": 1100
+        },
+        "total_tokens": 11160
+      }
     }
   ],
   "failure_kind": "structured_response",
   "findings": [
     {
-      "location": "Paragraph beginning “בשנת 1679”",
-      "severity": "major",
-      "source_quote": "“In 1679, a son was born to a stable, wealthy grain miller in Schriesheim, Germany. This man, a member of the Reformed Church, was named Alexander Mack.”",
-      "suggested_fix": "Clarify that Alexander Mack was the son born to the miller, for example: “בשנת 1679 נולד בן לטוחן תבואה אמיד ומבוסס בשאריסהיים שבגרמניה. הבן הזה, שהיה חבר בכנסייה הרפורמית, נקרא אלכסנדר מאק.”",
-      "translation_quote": "“בשנת 1679 נולד בן לטוחן תבואה אמיד ומבוסס בשאריסהיים שבגרמניה. שמו של האיש, שהיה חבר בכנסייה הרפורמית, היה אלכסנדר מאק.”"
+      "location": "Image 3 alt text",
+      "severity": "minor",
+      "source_quote": "Two facing pages of a handwritten Cloister song book with musical notation.",
+      "suggested_fix": "שני דפים זה מול זה מתוך ספר שירים בכתב יד של המנזר, הכולל תווים מוזיקליים.",
+      "translation_quote": "שני עמודים זה מול זה מתוך ספר שירים בכתב יד של המנזר, הכולל תווים מוזיקליים."
     },
     {
-      "location": "Paragraph beginning “חברי המנזר לבשו”",
+      "location": "Paragraph beginning “The group was consistently nonresistant”",
       "severity": "minor",
-      "source_quote": "“The single members lay down to rest on their wooden pillows and bench beds from 9:00 PM to midnight.”",
-      "suggested_fix": "Preserve the printed PM period, for example: “החברים הרווקים נשכבו לנוח על כריות העץ שלהם ובמיטות הספסל משעה 9:00 בערב עד חצות.”",
-      "translation_quote": "“החברים הרווקים נשכבו לנוח על כריות העץ שלהם ובמיטות הספסל משעה 9:00 עד חצות.”"
+      "source_quote": "one of the rare colonial-period print shops",
+      "suggested_fix": "אחד מבתי הדפוס הנדירים של התקופה הקולוניאלית",
+      "translation_quote": "אחת מבתי הדפוס הנדירים של התקופה הקולוניאלית"
     }
   ],
+  "finished_at": "2026-12-10T08:24:54+00:00",
   "id": "09d5dc8e4dc086d34f70347a827e8c6f",
   "issue_id": "e0ce36a8-9040-4c54-94ea-6db6d0dcd0b7",
   "language": "heb",
@@ -175,7 +195,7 @@
     }
   },
   "protected": false,
-  "quality_score": 92,
+  "quality_score": 98,
   "rejection_reason": "Audit the full candidate against the authoritative English and substantiate each finding",
   "review_attempts": 2,
   "review_model": "gpt-6-luna",
@@ -195,7 +215,7 @@
     "total_reserved_usd": 0.090779,
     "version": 1
   },
-  "status": "in_batch",
+  "status": "complete",
   "translation_attempts": 2,
   "translation_key": "b87859730616fbb402693c8534d9ba78eae40ffc55a064b4e39e1404f2e16c7e",
   "translation_model_actual": "gpt-6-luna"

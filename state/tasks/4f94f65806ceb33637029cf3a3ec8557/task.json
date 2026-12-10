@@ -5,7 +5,6 @@
   "autonomous_recovery": false,
   "base_html_sha256": null,
   "base_metadata_sha256": null,
-  "batch": "00b52d61c52d419a89ab9e0c87359c8d",
   "campaign": "auto-725977ced2a7c5eebc4bb0c3fc8f43fbb49aa118d9149281493c80181b690ca7",
   "created_at": "2026-12-04T11:24:15+00:00",
   "events": [
@@ -68,18 +67,39 @@
         },
         "total_tokens": 3447
       }
+    },
+    {
+      "model": "gpt-6-luna",
+      "stage": "review2",
+      "usage": {
+        "completion_tokens": 737,
+        "completion_tokens_details": {
+          "accepted_prediction_tokens": 0,
+          "audio_tokens": 0,
+          "reasoning_tokens": 635,
+          "rejected_prediction_tokens": 0
+        },
+        "prompt_tokens": 2703,
+        "prompt_tokens_details": {
+          "audio_tokens": 0,
+          "cache_write_tokens": 1600,
+          "cached_tokens": 1100
+        },
+        "total_tokens": 3440
+      }
     }
   ],
   "failure_kind": "structured_response",
   "findings": [
     {
-      "location": "Lyrics, third stanza, final line",
-      "severity": "major",
-      "source_quote": "Emptied of sin and self may I be.",
-      "suggested_fix": "Nijazwe bila dhambi na ubinafsi.",
-      "translation_quote": "Nisiwe na dhambi wala nafsi yangu mwenyewe."
+      "location": "Lyrics, final line of the first stanza",
+      "severity": "minor",
+      "source_quote": "Yearning Thy love more fully to know.",
+      "suggested_fix": "Nikitamani kuujua upendo wako kikamilifu zaidi.",
+      "translation_quote": "Nikitamani kuijua upendo wako kikamilifu zaidi."
     }
   ],
+  "finished_at": "2026-12-10T08:25:03+00:00",
   "id": "4f94f65806ceb33637029cf3a3ec8557",
   "issue_id": "e0397047-e2ff-4ec0-bacc-8c286b979f15",
   "language": "swa",
@@ -168,7 +188,7 @@
     }
   },
   "protected": false,
-  "quality_score": 92,
+  "quality_score": 98,
   "rejection_reason": "Audit the full candidate against the authoritative English and substantiate each finding",
   "review_attempts": 2,
   "review_model": "gpt-6-luna",
@@ -188,7 +208,7 @@
     "total_reserved_usd": 0.086359,
     "version": 1
   },
-  "status": "in_batch",
+  "status": "complete",
   "translation_attempts": 2,
   "translation_key": "3f42f018636b7a50eb031574995fb9beec13c4d740d78eef3b02828c37ef55b2",
   "translation_model_actual": "gpt-6-luna"

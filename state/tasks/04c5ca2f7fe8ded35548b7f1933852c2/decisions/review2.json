@@ -1,0 +1,14 @@
+{
+  "findings": [
+    {
+      "location": "Paragraph beginning “Yes, we understand the role of civil government…”",
+      "severity": "major",
+      "source_quote": "“the role of civil government in restraining unregenerate man”",
+      "suggested_fix": "Replace “غیر مبدل انسان” with “غیر نجات یافتہ انسان” or “غیر ایماندار انسان” to convey the theological sense of “unregenerate.”",
+      "translation_quote": "“غیر مبدل انسان کو قابو میں رکھنے میں شہری حکومت کا کیا کردار ہے”"
+    }
+  ],
+  "outcome": "quality_rejection",
+  "reason": null,
+  "stage": "review2"
+}

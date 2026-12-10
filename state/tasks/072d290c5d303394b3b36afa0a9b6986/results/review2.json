@@ -1,0 +1,38 @@
+{
+  "provenance": {
+    "model": "gpt-6-luna",
+    "request_id": "936dfd3d-2d75-4767-9a98-5eb488a2477f",
+    "response_id": "chatcmpl-EtTYqMCbS3YeYjTcOPgkaFcQT8Vtx",
+    "usage": {
+      "completion_tokens": 782,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 645,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 6827,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 5724,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 7609
+    }
+  },
+  "received_at": "2026-12-10T08:24:53+00:00",
+  "result": {
+    "findings": [
+      {
+        "location": "HTML, heading « Le mécontentement », citation de 1 Timothée 6:8",
+        "severity": "minor",
+        "source_quote": "“having food and raiment let us be therewith content”",
+        "suggested_fix": "Replace « cela nous suffira » with « contentons-nous de cela » to preserve the source’s emphasis on being content with food and clothing.",
+        "translation_quote": "« Si donc nous avons la nourriture et le vêtement, cela nous suffira »"
+      }
+    ],
+    "findings_complete": true,
+    "passed": true,
+    "score": 97
+  }
+}

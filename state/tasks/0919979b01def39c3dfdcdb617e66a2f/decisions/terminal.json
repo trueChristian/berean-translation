@@ -1,0 +1,21 @@
+{
+  "findings": [
+    {
+      "location": "Ulang tahun ke-50",
+      "severity": "minor",
+      "source_quote": "“my 50<sup>th</sup> birthday”",
+      "suggested_fix": "Hapus akhiran bahasa Inggris “th” agar menjadi “ulang tahun saya yang ke-50”.",
+      "translation_quote": "“ulang tahun saya yang ke-50<sup>th</sup>”"
+    },
+    {
+      "location": "Daftar tingkat kesiagaan, tingkat 4",
+      "severity": "minor",
+      "source_quote": "“Normal but increased intelligence and security.”",
+      "suggested_fix": "Ganti “Kecerdasan” dengan “intelijen”, misalnya: “Tingkat intelijen dan keamanan normal, tetapi ditingkatkan.”",
+      "translation_quote": "“Kecerdasan dan keamanan normal tetapi ditingkatkan.”"
+    }
+  ],
+  "outcome": "complete",
+  "reason": null,
+  "stage": "terminal"
+}

@@ -1,0 +1,32 @@
+{
+  "received_at": "2026-12-10T08:25:20+00:00",
+  "response": {
+    "content": "{\"findings\":[{\"location\":\"Paragraph beginning “Christians do practice this principle…”\",\"severity\":\"major\",\"source_quote\":\"“There are no longer any agnostics in New Orleans.”\",\"suggested_fix\":\"“Hakuna tena watu wanaoshuku au wasiojua kama Mungu yupo huko New Orleans.”\",\"translation_quote\":\"“Hakuna tena watu wasioamini kwamba haiwezekani kujua kama Mungu yupo huko New Orleans.”\"},{\"location\":\"Paragraph beginning “In the United States, 160 million adults…”\",\"severity\":\"major\",\"source_quote\":\"“We are talking only in hypothetical figures here.”\",\"suggested_fix\":\"“Hapa tunazungumza tu kwa kutumia makadirio ya kinadharia.”\",\"translation_quote\":\"“Hapa tunazungumza tu kwa kutumia takwimu za kubuni.”\"},{\"location\":\"Paragraph beginning “We are in a battle. I will finish with a story:”\",\"severity\":\"minor\",\"source_quote\":\"“Have we turned the church into a luxury liner?”\",\"suggested_fix\":\"“Je, tumeligeuza kanisa kuwa meli ya anasa?”\",\"translation_quote\":\"“Je, tumel geuza kanisa kuwa meli ya anasa?”\"}],\"findings_complete\":true,\"passed\":false,\"score\":92}",
+    "content_bytes": 1107,
+    "content_evidence_truncated": false,
+    "content_sha256": "d5e87561b53f8b9cab8712db10c36d088fe2cd92688c0fc1ac326240fbb2d6d0",
+    "finish_reason": "stop",
+    "model": "gpt-6-luna",
+    "outcome": "structured_response",
+    "provider_failure": null,
+    "usage": {
+      "completion_tokens": 1206,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 925,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 26614,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 25511,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 27820
+    }
+  },
+  "review_attempts": 2,
+  "stage": "review2",
+  "translation_attempts": 2
+}

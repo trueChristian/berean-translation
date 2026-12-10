@@ -1,0 +1,32 @@
+{
+  "received_at": "2026-12-10T08:24:59+00:00",
+  "response": {
+    "content": "{\"findings\":[{\"location\":\"Stycket som börjar ”Du måste läsa boken…”\",\"severity\":\"minor\",\"source_quote\":\"“Compromise after compromise, Mike traces how small changes eventually yielded big consequences”\",\"suggested_fix\":\"Skriv exempelvis: ”Mike följer kompromiss efter kompromiss och visar hur små förändringar till slut fick stora följder …”\",\"translation_quote\":\"”Kompromiss efter kompromiss följer Mike hur små förändringar till slut fick stora följder”\"}],\"findings_complete\":true,\"passed\":true,\"score\":98}",
+    "content_bytes": 541,
+    "content_evidence_truncated": false,
+    "content_sha256": "402638dad9ecb62840e739c15cfb48aaab3f4f0aeef9fcdbb6a452f73f9525b3",
+    "finish_reason": "stop",
+    "model": "gpt-6-luna",
+    "outcome": "structured_response",
+    "provider_failure": null,
+    "usage": {
+      "completion_tokens": 805,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 669,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 9208,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 8105,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 10013
+    }
+  },
+  "review_attempts": 2,
+  "stage": "review2",
+  "translation_attempts": 2
+}

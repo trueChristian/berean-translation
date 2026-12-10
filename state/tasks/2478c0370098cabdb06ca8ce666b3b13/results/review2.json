@@ -1,0 +1,45 @@
+{
+  "provenance": {
+    "model": "gpt-6-luna",
+    "request_id": "a730f04c-d707-4e9b-95ff-cf1cfa7e6261",
+    "response_id": "chatcmpl-EtTY16XTOwsK56XuLIuK1unzffB2E",
+    "usage": {
+      "completion_tokens": 993,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 812,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 8197,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 7094,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 9190
+    }
+  },
+  "received_at": "2026-12-10T08:24:58+00:00",
+  "result": {
+    "findings": [
+      {
+        "location": "Chorus, translated song title «Come, Gracious Spirit, Heavenly Dove»",
+        "severity": "minor",
+        "source_quote": "“Come, Gracious Spirit, Heavenly Dove,”",
+        "suggested_fix": "«تعالَ أيها الروح الكريم، أيها الحمام السماوي»",
+        "translation_quote": "«تعالَ أيها الروح النعمة، أيها الحمام السماوي»"
+      },
+      {
+        "location": "Chorus, translated song title «All Hail, Immanuel»",
+        "severity": "minor",
+        "source_quote": "“All Hail, Immanuel,”",
+        "suggested_fix": "«المجد لإيمانوئيل»",
+        "translation_quote": "«السلام كله لإيمانوئيل»"
+      }
+    ],
+    "findings_complete": true,
+    "passed": true,
+    "score": 97
+  }
+}

@@ -1,0 +1,14 @@
+{
+  "findings": [
+    {
+      "location": "HTML, tercer párrafo, cita de Juan 6:66",
+      "severity": "minor",
+      "source_quote": "“From that time many of his disciples went back, and walked no more with him” (John 6:66).",
+      "suggested_fix": "Añadir el signo de cierre de comillas antes de la referencia: «Desde entonces, muchos de sus discípulos volvieron atrás y ya no andaban con él» (Juan 6:66).",
+      "translation_quote": "«Por eso, muchos de sus discípulos, al oírlo, dijeron: “Dura es esta palabra; ¿quién puede oírla? . . . Desde entonces, muchos de sus discípulos volvieron atrás y ya no andaban con él (Juan 6:66)."
+    }
+  ],
+  "outcome": "complete",
+  "reason": null,
+  "stage": "terminal"
+}

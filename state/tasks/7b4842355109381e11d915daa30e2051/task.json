@@ -5,7 +5,6 @@
   "autonomous_recovery": false,
   "base_html_sha256": null,
   "base_metadata_sha256": null,
-  "batch": "00b52d61c52d419a89ab9e0c87359c8d",
   "campaign": "auto-725977ced2a7c5eebc4bb0c3fc8f43fbb49aa118d9149281493c80181b690ca7",
   "created_at": "2026-12-04T11:24:16+00:00",
   "events": [
@@ -68,18 +67,39 @@
         },
         "total_tokens": 11621
       }
+    },
+    {
+      "model": "gpt-6-luna",
+      "stage": "review2",
+      "usage": {
+        "completion_tokens": 788,
+        "completion_tokens_details": {
+          "accepted_prediction_tokens": 0,
+          "audio_tokens": 0,
+          "reasoning_tokens": 688,
+          "rejected_prediction_tokens": 0
+        },
+        "prompt_tokens": 7859,
+        "prompt_tokens_details": {
+          "audio_tokens": 0,
+          "cache_write_tokens": 6756,
+          "cached_tokens": 1100
+        },
+        "total_tokens": 8647
+      }
     }
   ],
   "failure_kind": "structured_response",
   "findings": [
     {
-      "location": "Titel und durchgehend im Artikel; insbesondere die Überschriften „Unverarbeitete Lebensmittel“, „Unverarbeitete Lebensmittel helfen beim Gewichthalten“ sowie die Absätze zur Definition, zu Ballaststoffen und zu den gesundheitlichen Wirkungen",
-      "severity": "major",
-      "source_quote": "“Whole Foods”; “Whole foods include meat, vegetables, fruits, and grains. The idea is simply that they have minimal amounts of processing. If they are preserved through canning or freezing, it is without additives.”",
-      "suggested_fix": "Verwende durchgehend eine Bezeichnung wie „möglichst naturbelassene Lebensmittel“ statt „unverarbeitete Lebensmittel“ und passe Titel sowie Überschriften entsprechend an. Der Ausgangstext schließt minimal verarbeitete sowie durch Einmachen oder Einfrieren haltbar gemachte Lebensmittel ausdrücklich ein; „unverarbeitet“ bildet diese Kategorie nicht zuverlässig ab.",
-      "translation_quote": "„Gesundheitliche Vorteile unverarbeiteter Lebensmittel“; „Zu unverarbeiteten Lebensmitteln gehören Fleisch, Gemüse, Obst und Getreide. Gemeint ist einfach, dass sie nur minimal verarbeitet sind.“"
+      "location": "Überschrift „Whole Foods Help with Weight“",
+      "severity": "minor",
+      "source_quote": "“Whole Foods Help with Weight”",
+      "suggested_fix": "„Naturbelassene Lebensmittel helfen beim Abnehmen“",
+      "translation_quote": "„Möglichst naturbelassene Lebensmittel helfen beim Gewicht“"
     }
   ],
+  "finished_at": "2026-12-10T08:25:10+00:00",
   "id": "7b4842355109381e11d915daa30e2051",
   "issue_id": "e0ce36a8-9040-4c54-94ea-6db6d0dcd0b7",
   "language": "deu",
@@ -168,7 +188,7 @@
     }
   },
   "protected": false,
-  "quality_score": 92,
+  "quality_score": 98,
   "rejection_reason": "Audit the full candidate against the authoritative English and substantiate each finding",
   "review_attempts": 2,
   "review_model": "gpt-6-luna",
@@ -188,7 +208,7 @@
     "total_reserved_usd": 0.089599,
     "version": 1
   },
-  "status": "in_batch",
+  "status": "complete",
   "translation_attempts": 2,
   "translation_key": "80b5b4132cb14d85d9e709b46e41ed8362917630adc99a77acf11e3dd1dc8838",
   "translation_model_actual": "gpt-6-luna"

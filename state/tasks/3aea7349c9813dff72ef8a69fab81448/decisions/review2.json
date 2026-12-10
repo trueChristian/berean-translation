@@ -1,0 +1,14 @@
+{
+  "findings": [
+    {
+      "location": "Paragraph beginning «Καθώς πατέρες αποκήρυσσαν…»",
+      "severity": "major",
+      "source_quote": "Seeing this beautiful truth in “shoe leather” made our entire trip worthwhile.",
+      "suggested_fix": "Βλέποντας αυτή την όμορφη αλήθεια «στην πράξη» έκανε ολόκληρο το ταξίδι μας να αξίζει.",
+      "translation_quote": "Βλέποντας αυτή την όμορφη αλήθεια «στην πράξη» αξιώθηκε ολόκληρο το ταξίδι μας."
+    }
+  ],
+  "outcome": "quality_rejection",
+  "reason": null,
+  "stage": "review2"
+}

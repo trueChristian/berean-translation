@@ -1,0 +1,14 @@
+{
+  "findings": [
+    {
+      "location": "HTML, paragraph beginning «Πολλοί πιστεύουν ότι ο Χριστός απλώς αναφέρεται…»",
+      "severity": "minor",
+      "source_quote": "the principles portrayed in John 6",
+      "suggested_fix": "Change «στο Ιωάννης 6» to «στον Ιωάννη 6».",
+      "translation_quote": "οι αρχές που παρουσιάζονται στο Ιωάννης 6"
+    }
+  ],
+  "outcome": "complete",
+  "reason": null,
+  "stage": "terminal"
+}

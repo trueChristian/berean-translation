@@ -1,0 +1,32 @@
+{
+  "received_at": "2026-12-10T08:24:57+00:00",
+  "response": {
+    "content": "{\"findings\":[{\"location\":\"HTML paragraph 4\",\"severity\":\"minor\",\"source_quote\":\"“the complacency of the worldly church”\",\"suggested_fix\":\"Replace הכנסייה העולם־הזו with הכנסייה המושפעת מערכי העולם (or another natural Hebrew equivalent for “the worldly church”).\",\"translation_quote\":\"„...ולשאננות של הכנסייה העולם־הזו.”\"}],\"findings_complete\":true,\"passed\":true,\"score\":97}",
+    "content_bytes": 450,
+    "content_evidence_truncated": false,
+    "content_sha256": "525450c4c955f2278c8486904d0a9209fd0f3aca6afc2c8e3be85affaf836128",
+    "finish_reason": "stop",
+    "model": "gpt-6-luna",
+    "outcome": "structured_response",
+    "provider_failure": null,
+    "usage": {
+      "completion_tokens": 852,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 734,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 3625,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 2522,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 4477
+    }
+  },
+  "review_attempts": 2,
+  "stage": "review2",
+  "translation_attempts": 2
+}

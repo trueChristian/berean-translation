@@ -5,7 +5,6 @@
   "autonomous_recovery": false,
   "base_html_sha256": null,
   "base_metadata_sha256": null,
-  "batch": "00b52d61c52d419a89ab9e0c87359c8d",
   "campaign": "auto-725977ced2a7c5eebc4bb0c3fc8f43fbb49aa118d9149281493c80181b690ca7",
   "created_at": "2026-12-04T11:24:17+00:00",
   "events": [
@@ -68,25 +67,31 @@
         },
         "total_tokens": 3136
       }
+    },
+    {
+      "model": "gpt-6-luna",
+      "stage": "review2",
+      "usage": {
+        "completion_tokens": 533,
+        "completion_tokens_details": {
+          "accepted_prediction_tokens": 0,
+          "audio_tokens": 0,
+          "reasoning_tokens": 501,
+          "rejected_prediction_tokens": 0
+        },
+        "prompt_tokens": 2345,
+        "prompt_tokens_details": {
+          "audio_tokens": 0,
+          "cache_write_tokens": 1242,
+          "cached_tokens": 1100
+        },
+        "total_tokens": 2878
+      }
     }
   ],
   "failure_kind": "structured_response",
-  "findings": [
-    {
-      "location": "Title; article paragraphs 1–5 (all instances of “castaway”)",
-      "severity": "major",
-      "source_quote": "Title: “CASTAWAY”; paragraph 1: “I myself should be a castaway”; paragraph 5: “you are already a castaway.”",
-      "suggested_fix": "Use wording that conveys being disqualified or rejected, rather than useless: for example, title “अयोग्य ठहराया गया” and, in the paragraphs, grammatical forms such as “अयोग्य ठहरूँ” and “अयोग्य ठहर चुके हों।” Apply consistently to every instance.",
-      "translation_quote": "Title: “निकम्मा ठहराया गया”; paragraph 1: “मैं स्वयं निकम्मा ठहरूँ”; paragraph 5: “आप पहले से ही निकम्मे ठहर चुके हों।”"
-    },
-    {
-      "location": "Image alt text",
-      "severity": "minor",
-      "source_quote": "“A man on a rocky shore reaching toward a distant ship”",
-      "suggested_fix": "Replace “दूर जाते जहाज़” with “दूर के जहाज़” so the description does not add that the ship is moving away.",
-      "translation_quote": "“चट्टानी किनारे पर खड़ा एक आदमी दूर जाते जहाज़ की ओर हाथ बढ़ा रहा है”"
-    }
-  ],
+  "findings": [],
+  "finished_at": "2026-12-10T08:25:30+00:00",
   "id": "faaa4d5dc4fdc23a05a4117ef7e92a91",
   "issue_id": "e782e138-2ae7-4159-adcb-8df536c52447",
   "language": "hin",
@@ -175,7 +180,7 @@
     }
   },
   "protected": false,
-  "quality_score": 91,
+  "quality_score": 100,
   "rejection_reason": "Audit the full candidate against the authoritative English and substantiate each finding",
   "review_attempts": 2,
   "review_model": "gpt-6-luna",
@@ -195,7 +200,7 @@
     "total_reserved_usd": 0.086206,
     "version": 1
   },
-  "status": "in_batch",
+  "status": "complete",
   "translation_attempts": 2,
   "translation_key": "271e4b09ce2c0744d37242ea84d7cd1a5dda22842df13486c8f9a3ea6a0365ae",
   "translation_model_actual": "gpt-6-luna"

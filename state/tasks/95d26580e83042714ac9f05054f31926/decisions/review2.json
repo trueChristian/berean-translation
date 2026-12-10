@@ -1,0 +1,14 @@
+{
+  "findings": [
+    {
+      "location": "본문 7문단, 인용문",
+      "severity": "major",
+      "source_quote": "“Lord, if you wilt, you canst make me whole.”",
+      "suggested_fix": "“주님, 원하시면 저를 낫게 하실 수 있습니다.”",
+      "translation_quote": "“주님, 원하시면 저를 깨끗하게 하실 수 있습니다.”"
+    }
+  ],
+  "outcome": "quality_rejection",
+  "reason": null,
+  "stage": "review2"
+}

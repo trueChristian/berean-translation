@@ -1,0 +1,35 @@
+{
+  "findings": [
+    {
+      "location": "פתיחה",
+      "severity": "minor",
+      "source_quote": "“a busy mother of children”",
+      "suggested_fix": "החליפי ל־„אם עסוקה עם ילדים” כדי להשתמש בצירוף טבעי בעברית.",
+      "translation_quote": "„אם עסוקה לילדים”"
+    },
+    {
+      "location": "כותרת סעיף 6",
+      "severity": "minor",
+      "source_quote": "“We believe it is our husband who has the calling to minister.”",
+      "suggested_fix": "נסחי: „אנו מאמינות שבעלינו הוא שנקרא לשרת.”",
+      "translation_quote": "„אנו מאמינות שלבעלנו הוא שנקרא לשרת.”"
+    },
+    {
+      "location": "סעיף 7, פסקה ראשונה",
+      "severity": "minor",
+      "source_quote": "“we’re also keeping an up-to-date house”",
+      "suggested_fix": "החליפי ל־„מקפידות גם שביתנו יישאר מעודכן” או ניסוח טבעי מקביל.",
+      "translation_quote": "„אך גם שומרות על בית מעודכן”"
+    },
+    {
+      "location": "סיום",
+      "severity": "minor",
+      "source_quote": "“We have only one life to live”",
+      "suggested_fix": "תקני ל־„יש לנו רק חיים אחד לחיות” → „יש לנו רק חיים אחדים לחיות” או, באופן טבעי יותר, „יש לנו רק חיים אחד, ועלינו לחיות אותם...”",
+      "translation_quote": "„יש לנו רק חיים אחד לחיות”"
+    }
+  ],
+  "outcome": "complete",
+  "reason": null,
+  "stage": "terminal"
+}

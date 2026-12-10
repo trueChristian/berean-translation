@@ -1,0 +1,32 @@
+{
+  "received_at": "2026-12-10T08:24:56+00:00",
+  "response": {
+    "content": "{\"findings\":[{\"location\":\"Opening bold paragraph\",\"severity\":\"minor\",\"source_quote\":\"“a free flow of edification, inspiration and burden from us to you, and you to us”\",\"suggested_fix\":\"Consider “’n vrye uitruiling van stigting, inspirasie en bekommernisse tussen ons en julle” for a more idiomatic rendering of sharing a burden.\",\"translation_quote\":\"“’n vrye vloei van stigting, inspirasie en laste van ons na julle, en van julle na ons”\"}],\"findings_complete\":true,\"passed\":true,\"score\":98}",
+    "content_bytes": 509,
+    "content_evidence_truncated": false,
+    "content_sha256": "b6189f1ec74ceee99e26517d64bb52869e5b187ab1e1747a0318d64e7860ed00",
+    "finish_reason": "stop",
+    "model": "gpt-6-luna",
+    "outcome": "structured_response",
+    "provider_failure": null,
+    "usage": {
+      "completion_tokens": 579,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 438,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 2944,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 1841,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 3523
+    }
+  },
+  "review_attempts": 1,
+  "stage": "review2",
+  "translation_attempts": 2
+}

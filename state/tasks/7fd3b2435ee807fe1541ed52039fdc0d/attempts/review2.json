@@ -1,0 +1,32 @@
+{
+  "received_at": "2026-12-10T08:25:11+00:00",
+  "response": {
+    "content": "{\"findings\":[{\"location\":\"Final note to fellow firstfruits\",\"severity\":\"minor\",\"source_quote\":\"Whatever God has a special design for, the devil will take extra pains to tear down\",\"suggested_fix\":\"Για οτιδήποτε έχει ξεχωριστό σχέδιο ο Θεός, ο διάβολος θα καταβάλει ιδιαίτερη προσπάθεια για να το υπονομεύσει\",\"translation_quote\":\"Ό,τι έχει ξεχωριστό σχέδιο ο Θεός, ο διάβολος θα καταβάλει ιδιαίτερη προσπάθεια για να το υπονομεύσει\"}],\"findings_complete\":true,\"passed\":true,\"score\":99}",
+    "content_bytes": 662,
+    "content_evidence_truncated": false,
+    "content_sha256": "2937b0efaa68f2b8ed99403ced4faa120ea3ebf91cdeb342e701eceee03b022e",
+    "finish_reason": "stop",
+    "model": "gpt-6-luna",
+    "outcome": "structured_response",
+    "provider_failure": null,
+    "usage": {
+      "completion_tokens": 920,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 762,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 10110,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 9007,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 11030
+    }
+  },
+  "review_attempts": 1,
+  "stage": "review2",
+  "translation_attempts": 2
+}

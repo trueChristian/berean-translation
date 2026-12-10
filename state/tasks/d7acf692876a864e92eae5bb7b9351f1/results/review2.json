@@ -1,0 +1,38 @@
+{
+  "provenance": {
+    "model": "gpt-6-luna",
+    "request_id": "9aac5d15-a837-4d43-ba0b-41d2ecf0511f",
+    "response_id": "chatcmpl-EtTY3bafw6nwx30OYguIKgFlGiXyb",
+    "usage": {
+      "completion_tokens": 688,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 571,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 4433,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 3330,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 5121
+    }
+  },
+  "received_at": "2026-12-10T08:25:24+00:00",
+  "result": {
+    "findings": [
+      {
+        "location": "Article, paragraph beginning ‘Hij zal je met Zijn veren bedekken’",
+        "severity": "minor",
+        "source_quote": "‘Like as a hen gathers her brood under her wing,’",
+        "suggested_fix": "‘Zoals een hen haar kuikens onder haar vleugel verzamelt,’",
+        "translation_quote": "‘Zoals een hen haar kuikens onder haar vleugels verzamelt,’"
+      }
+    ],
+    "findings_complete": true,
+    "passed": true,
+    "score": 99
+  }
+}

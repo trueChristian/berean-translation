@@ -1,0 +1,52 @@
+{
+  "provenance": {
+    "model": "gpt-6-luna",
+    "request_id": "5073c760-0ccf-4064-838d-327b28a2400b",
+    "response_id": "chatcmpl-EtTYx3VAZ3LXe32z6SC7pctWFaVz5",
+    "usage": {
+      "completion_tokens": 1142,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 826,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 25942,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 24839,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 27084
+    }
+  },
+  "received_at": "2026-12-10T08:25:04+00:00",
+  "result": {
+    "findings": [
+      {
+        "location": "HTML, quoted testimony about the ten-year-old girl",
+        "severity": "minor",
+        "source_quote": "“Every morning at 7 o-clock she goes to the bonded-labor man.”",
+        "suggested_fix": "“Ogni mattina alle 7 va dall’uomo che la tiene in servitù per debiti.”",
+        "translation_quote": "“Ogni mattina alle 7 o-clock va dall’uomo che la tiene in servitù per debiti.”"
+      },
+      {
+        "location": "HTML, paragraph beginning “The gospel is full of teachings…” and paragraph beginning “The United States is the richest nation…”",
+        "severity": "minor",
+        "source_quote": "“our Plain churches”; “our Plain communities”",
+        "suggested_fix": "Replace “plain” in both locations with an Italian description appropriate to the intended communities, such as “anabattiste tradizionali”.",
+        "translation_quote": "“le nostre chiese plain”; “le nostre comunità plain”"
+      },
+      {
+        "location": "HTML, Matthew 6:1–4 quotation",
+        "severity": "minor",
+        "source_quote": "“and thy Father which seeth in secret himself shall reward thee openly.”",
+        "suggested_fix": "“e il Padre tuo, che vede nel segreto, ti ricompenserà apertamente.”",
+        "translation_quote": "“e il Padre tuo, che vede nel segreto, te ne darà la ricompensa”"
+      }
+    ],
+    "findings_complete": true,
+    "passed": true,
+    "score": 97
+  }
+}

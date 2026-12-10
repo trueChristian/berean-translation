@@ -1,0 +1,32 @@
+{
+  "received_at": "2026-12-10T08:25:15+00:00",
+  "response": {
+    "content": "{\"findings\":[{\"location\":\"Bagian 1, paragraf pembuka\",\"severity\":\"minor\",\"source_quote\":\"“Prince Charming.”\",\"suggested_fix\":\"... suatu hari nanti jatuh cinta dan dipikat oleh “Pangeran Tampan.”\",\"translation_quote\":\"“Pangeran Tampan.”\"},{\"location\":\"Bagian 2, paragraf setelah uraian tentang buah sulung\",\"severity\":\"minor\",\"source_quote\":\"“my opinion of what man thought dropped away.”\",\"suggested_fix\":\"“Pada saat itu, kepedulian saya terhadap pendapat manusia lenyap begitu saja.”\",\"translation_quote\":\"“pendapat saya tentang apa yang dipikirkan manusia lenyap begitu saja.”\"}],\"findings_complete\":true,\"passed\":true,\"score\":97}",
+    "content_bytes": 656,
+    "content_evidence_truncated": false,
+    "content_sha256": "2f612d4ac0fd30267bf3535cc1c9538aeecd93ca3084bc689e84635414f8ea0b",
+    "finish_reason": "stop",
+    "model": "gpt-6-luna",
+    "outcome": "structured_response",
+    "provider_failure": null,
+    "usage": {
+      "completion_tokens": 837,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 659,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 8532,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 7429,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 9369
+    }
+  },
+  "review_attempts": 1,
+  "stage": "review2",
+  "translation_attempts": 2
+}

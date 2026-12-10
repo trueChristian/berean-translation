@@ -1,0 +1,32 @@
+{
+  "received_at": "2026-12-10T08:25:30+00:00",
+  "response": {
+    "content": "{\"findings\":[{\"location\":\"The section “5. Koop onderricht,” first paragraph\",\"severity\":\"minor\",\"source_quote\":\"“I’m going to spend time and soul money on getting instruction.”\",\"suggested_fix\":\"“Ik ga tijd en de middelen van mijn ziel besteden aan het verwerven van onderricht.”\",\"translation_quote\":\"“Ik ga tijd en geld uit mijn ziel besteden om onderricht te ontvangen.”\"}],\"findings_complete\":true,\"passed\":true,\"score\":97}",
+    "content_bytes": 445,
+    "content_evidence_truncated": false,
+    "content_sha256": "1c8dda85122244dbbad928c264cdec4fa94ee416a22a701806d34507f21c4e19",
+    "finish_reason": "stop",
+    "model": "gpt-6-luna",
+    "outcome": "structured_response",
+    "provider_failure": null,
+    "usage": {
+      "completion_tokens": 622,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 509,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 10281,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 9178,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 10903
+    }
+  },
+  "review_attempts": 2,
+  "stage": "review2",
+  "translation_attempts": 2
+}

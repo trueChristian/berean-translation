@@ -5,7 +5,6 @@
   "autonomous_recovery": false,
   "base_html_sha256": null,
   "base_metadata_sha256": null,
-  "batch": "00b52d61c52d419a89ab9e0c87359c8d",
   "campaign": "auto-725977ced2a7c5eebc4bb0c3fc8f43fbb49aa118d9149281493c80181b690ca7",
   "created_at": "2026-12-04T11:24:17+00:00",
   "events": [
@@ -68,18 +67,39 @@
         },
         "total_tokens": 6904
       }
+    },
+    {
+      "model": "gpt-6-luna",
+      "stage": "review2",
+      "usage": {
+        "completion_tokens": 633,
+        "completion_tokens_details": {
+          "accepted_prediction_tokens": 0,
+          "audio_tokens": 0,
+          "reasoning_tokens": 504,
+          "rejected_prediction_tokens": 0
+        },
+        "prompt_tokens": 5018,
+        "prompt_tokens_details": {
+          "audio_tokens": 0,
+          "cache_write_tokens": 3915,
+          "cached_tokens": 1100
+        },
+        "total_tokens": 5651
+      }
     }
   ],
   "failure_kind": "structured_response",
   "findings": [
     {
-      "location": "HTML, paragraph 7, quoted plea",
-      "severity": "major",
-      "source_quote": "“Lord, if you wilt, you canst make me whole.”",
-      "suggested_fix": "“Senhor, se quiseres, podes curar-me.”",
-      "translation_quote": "“Senhor, se quiseres, podes purificar-me.”"
+      "location": "Paragraph 12",
+      "severity": "minor",
+      "source_quote": "and would have none of His salvation",
+      "suggested_fix": "Por isso crucificaram seu querido Redentor e rejeitaram por completo a salvação que ele oferecia, pois ela consistia inteiramente numa mudança de sua natureza...",
+      "translation_quote": "Por isso crucificaram seu querido Redentor e não quiseram nenhuma de sua salvação, pois ela consistia inteiramente numa mudança de sua natureza..."
     }
   ],
+  "finished_at": "2026-12-10T08:25:19+00:00",
   "id": "b24eef60e6e00577ae4bb1aa1d6b67fc",
   "issue_id": "e4a7fc78-9aac-5bb1-9566-12c2a6c03eff",
   "language": "por",
@@ -168,7 +188,7 @@
     }
   },
   "protected": false,
-  "quality_score": 94,
+  "quality_score": 98,
   "rejection_reason": "Audit the full candidate against the authoritative English and substantiate each finding",
   "review_attempts": 2,
   "review_model": "gpt-6-luna",
@@ -188,7 +208,7 @@
     "total_reserved_usd": 0.088074,
     "version": 1
   },
-  "status": "in_batch",
+  "status": "complete",
   "translation_attempts": 2,
   "translation_key": "850926ba17e8070275b1a775fc07905107f9a396f0c46d539a047ce2950a25d5",
   "translation_model_actual": "gpt-6-luna"

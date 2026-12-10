@@ -1,0 +1,14 @@
+{
+  "findings": [
+    {
+      "location": "Абзац, начинающийся «Поощряйте их петь громко…»",
+      "severity": "minor",
+      "source_quote": "“Try to encourage them to sing out, but sing sweetly—not just loudly.”",
+      "suggested_fix": "«Поощряйте их петь громко, но мягко и приятно, а не просто во весь голос.»",
+      "translation_quote": "«Поощряйте их петь громко, но красиво, а не просто во весь голос.»"
+    }
+  ],
+  "outcome": "quality_pass",
+  "reason": null,
+  "stage": "review2"
+}

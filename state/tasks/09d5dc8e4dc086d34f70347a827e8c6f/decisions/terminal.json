@@ -1,0 +1,21 @@
+{
+  "findings": [
+    {
+      "location": "Image 3 alt text",
+      "severity": "minor",
+      "source_quote": "Two facing pages of a handwritten Cloister song book with musical notation.",
+      "suggested_fix": "שני דפים זה מול זה מתוך ספר שירים בכתב יד של המנזר, הכולל תווים מוזיקליים.",
+      "translation_quote": "שני עמודים זה מול זה מתוך ספר שירים בכתב יד של המנזר, הכולל תווים מוזיקליים."
+    },
+    {
+      "location": "Paragraph beginning “The group was consistently nonresistant”",
+      "severity": "minor",
+      "source_quote": "one of the rare colonial-period print shops",
+      "suggested_fix": "אחד מבתי הדפוס הנדירים של התקופה הקולוניאלית",
+      "translation_quote": "אחת מבתי הדפוס הנדירים של התקופה הקולוניאלית"
+    }
+  ],
+  "outcome": "complete",
+  "reason": null,
+  "stage": "terminal"
+}

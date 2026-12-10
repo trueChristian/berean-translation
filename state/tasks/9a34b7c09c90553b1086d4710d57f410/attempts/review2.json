@@ -1,0 +1,32 @@
+{
+  "received_at": "2026-12-10T08:25:15+00:00",
+  "response": {
+    "content": "{\"findings\":[{\"location\":\"Luke 16 quotation, sentence beginning “Aku berkata kepadamu”\",\"severity\":\"major\",\"source_quote\":\"“that, when ye fail, they may receive you into everlasting habitations.”\",\"suggested_fix\":\"“supaya apabila kamu mati, mereka menyambut kamu ke dalam tempat kediaman yang kekal.”\",\"translation_quote\":\"“supaya apabila mamon itu tidak ada lagi, mereka menyambut kamu ke dalam tempat kediaman yang kekal.”\"}],\"findings_complete\":true,\"passed\":false,\"score\":93}",
+    "content_bytes": 495,
+    "content_evidence_truncated": false,
+    "content_sha256": "14385f138f861cb8a29ab3b9150e75d208b5157ffbadb7c9a48a97ee7231926b",
+    "finish_reason": "stop",
+    "model": "gpt-6-luna",
+    "outcome": "structured_response",
+    "provider_failure": null,
+    "usage": {
+      "completion_tokens": 642,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 512,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 25785,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 24682,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 26427
+    }
+  },
+  "review_attempts": 2,
+  "stage": "review2",
+  "translation_attempts": 2
+}

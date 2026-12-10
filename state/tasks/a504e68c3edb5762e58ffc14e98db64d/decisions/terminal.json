@@ -1,0 +1,21 @@
+{
+  "findings": [
+    {
+      "location": "Verse 3, lines 2 and 5",
+      "severity": "major",
+      "source_quote": "“Singlehood is not a curse” and “Whether called to joyful singlehood”",
+      "suggested_fix": "Use “незамужняя жизнь” or another wording that means being unmarried, not “безбрачие” (celibacy), in both lines. For example: “Незамужняя жизнь — не проклятие…” and “Призваны ли мы к радостной незамужней жизни…”",
+      "translation_quote": "“Безбрачие — не проклятие…” and “Призваны ли мы к радостному безбрачию…”"
+    },
+    {
+      "location": "Verse 2, line 1",
+      "severity": "minor",
+      "source_quote": "“Free to travel”",
+      "suggested_fix": "Render the freedom to travel explicitly, for example “Свободна путешествовать”.",
+      "translation_quote": "“Свободна в пути”"
+    }
+  ],
+  "outcome": "not_ready",
+  "reason": "Final review failed; a recovery continuation must pass admission",
+  "stage": "terminal"
+}

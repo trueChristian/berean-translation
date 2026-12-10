@@ -1,0 +1,38 @@
+{
+  "provenance": {
+    "model": "gpt-6-luna",
+    "request_id": "82d1c3d6-7ddb-4bda-aeca-c95ba1c659da",
+    "response_id": "chatcmpl-EtTYMZef0z1Bz9NytjH27M97aGqNA",
+    "usage": {
+      "completion_tokens": 1005,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 870,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 17749,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 16646,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 18754
+    }
+  },
+  "received_at": "2026-12-10T08:25:04+00:00",
+  "result": {
+    "findings": [
+      {
+        "location": "Paragraph after Deuteronomy 34:9-12 quotation",
+        "severity": "major",
+        "source_quote": "“We see that the author knows about Joshua”",
+        "suggested_fix": "Change “die skrywer van Josua weet” to “die skrywer weet van Josua” so it says the author knows about Joshua, not that the author of the book of Joshua knows.",
+        "translation_quote": "“Ons sien dat die skrywer van Josua weet”"
+      }
+    ],
+    "findings_complete": true,
+    "passed": false,
+    "score": 96
+  }
+}

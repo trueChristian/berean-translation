@@ -5,7 +5,6 @@
   "autonomous_recovery": false,
   "base_html_sha256": null,
   "base_metadata_sha256": null,
-  "batch": "00b52d61c52d419a89ab9e0c87359c8d",
   "campaign": "auto-725977ced2a7c5eebc4bb0c3fc8f43fbb49aa118d9149281493c80181b690ca7",
   "created_at": "2026-12-04T11:24:16+00:00",
   "events": [
@@ -68,18 +67,40 @@
         },
         "total_tokens": 15511
       }
+    },
+    {
+      "model": "gpt-6-luna",
+      "stage": "review2",
+      "usage": {
+        "completion_tokens": 997,
+        "completion_tokens_details": {
+          "accepted_prediction_tokens": 0,
+          "audio_tokens": 0,
+          "reasoning_tokens": 788,
+          "rejected_prediction_tokens": 0
+        },
+        "prompt_tokens": 10518,
+        "prompt_tokens_details": {
+          "audio_tokens": 0,
+          "cache_write_tokens": 9415,
+          "cached_tokens": 1100
+        },
+        "total_tokens": 11515
+      }
     }
   ],
-  "failure_kind": "structured_response",
+  "failure": "Final review failed; a recovery continuation must pass admission",
+  "failure_kind": "quality_rejection",
   "findings": [
     {
-      "location": "Цитата Притчей 23:22–26 и повтор цитаты в разделе «3. Купи истину.»",
+      "location": "Абзац, начинающийся «Сначала я хочу обратиться…»",
       "severity": "major",
-      "source_quote": "“Buy the truth, and sell it not; also wisdom, and instruction, and understanding.”",
-      "suggested_fix": "В обоих местах исправить цитату на: «Купи истину и не продавай ее; также приобретай мудрость, наставление и разум».",
-      "translation_quote": "«Купи истину, и не продавай мудрости, и учения, и разума»"
+      "source_quote": "“If you lack a spiritual authority in your life, I encourage you to pray about it, seek the Lord, and find one.”",
+      "suggested_fix": "«Если в вашей жизни нет духовного авторитета, я призываю вас молиться об этом, искать Господа и найти такого человека». Далее: «Найдите духовного авторитета, которому сможете подчиниться и у которого сможете искать совета».",
+      "translation_quote": "«Если в вашей жизни нет духовного наставника, я призываю вас молиться об этом, искать Господа и найти такого наставника»; «Найдите духовного наставника, которому сможете подчиниться и у которого сможете искать совета»."
     }
   ],
+  "finished_at": "2026-12-10T08:25:24+00:00",
   "id": "d53bb53a158623235717d6fc995ba362",
   "issue_id": "e0ce36a8-9040-4c54-94ea-6db6d0dcd0b7",
   "language": "rus",
@@ -168,7 +189,7 @@
     }
   },
   "protected": false,
-  "quality_score": 91,
+  "quality_score": 93,
   "rejection_reason": "Audit the full candidate against the authoritative English and substantiate each finding",
   "review_attempts": 2,
   "review_model": "gpt-6-luna",
@@ -188,7 +209,7 @@
     "total_reserved_usd": 0.091176,
     "version": 1
   },
-  "status": "in_batch",
+  "status": "not_ready",
   "translation_attempts": 2,
   "translation_key": "af774244fbdd8ce2c252f4809af475d03627ed67e251dbf13230ba2e58845bc1",
   "translation_model_actual": "gpt-6-luna"

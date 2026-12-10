@@ -5,7 +5,6 @@
   "autonomous_recovery": false,
   "base_html_sha256": null,
   "base_metadata_sha256": null,
-  "batch": "00b52d61c52d419a89ab9e0c87359c8d",
   "campaign": "auto-725977ced2a7c5eebc4bb0c3fc8f43fbb49aa118d9149281493c80181b690ca7",
   "created_at": "2026-12-04T11:24:15+00:00",
   "events": [
@@ -48,18 +47,54 @@
         },
         "total_tokens": 23929
       }
+    },
+    {
+      "model": "gpt-6-luna",
+      "stage": "review2",
+      "usage": {
+        "completion_tokens": 897,
+        "completion_tokens_details": {
+          "accepted_prediction_tokens": 0,
+          "audio_tokens": 0,
+          "reasoning_tokens": 583,
+          "rejected_prediction_tokens": 0
+        },
+        "prompt_tokens": 15668,
+        "prompt_tokens_details": {
+          "audio_tokens": 0,
+          "cache_write_tokens": 14565,
+          "cached_tokens": 1100
+        },
+        "total_tokens": 16565
+      }
     }
   ],
-  "failure_kind": "structured_response",
+  "failure": "Final review failed; a recovery continuation must pass admission",
+  "failure_kind": "quality_rejection",
   "findings": [
     {
-      "location": "HTML/metadata contract",
-      "severity": "critical",
-      "source_quote": "",
-      "suggested_fix": "HTML structure, IDs, links, or immutable attributes changed; first difference at signature[6]: source /article[1]/p[1]/em[1] ('start', 'em', ()); translation /article[1]/p[1]/br[3] ('start', 'br', ())",
-      "translation_quote": ""
+      "location": "Joanne Smith testimony, paragraph beginning “Nilimkutana na Bobby”",
+      "severity": "major",
+      "source_quote": "I met Bobby when Corban was about a year old.",
+      "suggested_fix": "Nilimkutana na Bobby Corban alipokuwa na umri wa takriban mwaka mmoja.",
+      "translation_quote": "Nilimkutana na Bobby Corban alipokuwa na umri wa takriban mwaka mmoja."
+    },
+    {
+      "location": "Joanne Smith testimony, paragraph about being “saved” in her grandmother’s car",
+      "severity": "major",
+      "source_quote": "My grandma’s dear friend was in the front passenger seat—she helped “lead me to Christ.”",
+      "suggested_fix": "Rafiki mpendwa wa bibi yangu alikuwa kwenye kiti cha mbele cha abiria—alinisaidia na kuniongoza kwa Kristo.",
+      "translation_quote": "Rafiki mpendwa wa bibi yangu alikuwa kwenye kiti cha mbele cha abiria—alinisaidia “kumwelekeza kwa Kristo.”"
+    },
+    {
+      "location": "Joanne Smith testimony, paragraph about homeschooling",
+      "severity": "minor",
+      "source_quote": "I was the minority in every group we visited.",
+      "suggested_fix": "Mimi nilikuwa miongoni mwa wachache katika kila kikundi tulichotembelea.",
+      "translation_quote": "mimi nilikuwa wachache katika kila kikundi tulichotembelea."
     }
   ],
+  "finished_at": "2026-12-10T08:25:01+00:00",
   "id": "3aeba9aa183873e37849a2501b090dd8",
   "issue_id": "e0397047-e2ff-4ec0-bacc-8c286b979f15",
   "language": "swa",
@@ -148,9 +183,11 @@
     }
   },
   "protected": false,
+  "quality_score": 92,
   "rejection_reason": "Audit the full candidate against the authoritative English and substantiate each finding",
   "review_attempts": 1,
   "review_model": "gpt-6-luna",
+  "review_model_actual": "gpt-6-luna",
   "source_snapshot": "state/sources/828336b8b24b2b91b6ff8d8f94830ced3dee17fae4f285d3c8315b11040d52cd.json",
   "stage": "review2",
   "stage_budget": {
@@ -166,7 +203,7 @@
     "total_reserved_usd": 0.130424,
     "version": 1
   },
-  "status": "in_batch",
+  "status": "not_ready",
   "translation_attempts": 2,
   "translation_key": "ad0fa07f54f002dd6cd5e98925cda5b90cdf7634ce3284a13c2559eb8e702758",
   "translation_model_actual": "gpt-6-luna"

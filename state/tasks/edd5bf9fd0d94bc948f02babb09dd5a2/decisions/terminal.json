@@ -1,0 +1,14 @@
+{
+  "findings": [
+    {
+      "location": "HTML, paragraph beginning «Hvor langmodig vår Gud må være»",
+      "severity": "major",
+      "source_quote": "“an ungodly deal that traded rich farmland and freedom from army enlistment for the Mennonite’s commitment not to evangelize!”",
+      "suggested_fix": "«en ugudelig avtale der mennonittene forpliktet seg til ikke å evangelisere i bytte mot rik jordbruksjord og fritak fra militærtjeneste»",
+      "translation_quote": "«en ugudelig avtale der de byttet bort evangelisering mot rik jordbruksjord og fritak fra militærtjeneste»"
+    }
+  ],
+  "outcome": "not_ready",
+  "reason": "Final review failed; a recovery continuation must pass admission",
+  "stage": "terminal"
+}

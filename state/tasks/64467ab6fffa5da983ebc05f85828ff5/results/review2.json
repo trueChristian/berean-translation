@@ -1,0 +1,38 @@
+{
+  "provenance": {
+    "model": "gpt-6-luna",
+    "request_id": "9a7ffc2b-de91-4790-8674-c80edfe16c72",
+    "response_id": "chatcmpl-EtTYNVVh8a6kBgXO1hWpzQ4nD6EJQ",
+    "usage": {
+      "completion_tokens": 678,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 568,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 6646,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 5543,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 7324
+    }
+  },
+  "received_at": "2026-12-10T08:25:07+00:00",
+  "result": {
+    "findings": [
+      {
+        "location": "HTML, paragraph beginning «اجعلي أوقات الغناء مسترخية وممتعة»",
+        "severity": "minor",
+        "source_quote": "Sing every day for just a little bit longer",
+        "suggested_fix": "غنّي كل يوم مدة أطول قليلًا فحسب",
+        "translation_quote": "غني كل يوم مدة أطول قليلًا فحسب"
+      }
+    ],
+    "findings_complete": true,
+    "passed": true,
+    "score": 99
+  }
+}

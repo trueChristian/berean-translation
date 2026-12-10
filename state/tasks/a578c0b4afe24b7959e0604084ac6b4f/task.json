@@ -5,7 +5,6 @@
   "autonomous_recovery": false,
   "base_html_sha256": null,
   "base_metadata_sha256": null,
-  "batch": "00b52d61c52d419a89ab9e0c87359c8d",
   "campaign": "auto-725977ced2a7c5eebc4bb0c3fc8f43fbb49aa118d9149281493c80181b690ca7",
   "created_at": "2026-12-04T11:24:16+00:00",
   "events": [
@@ -68,25 +67,31 @@
         },
         "total_tokens": 9752
       }
+    },
+    {
+      "model": "gpt-6-luna",
+      "stage": "review2",
+      "usage": {
+        "completion_tokens": 481,
+        "completion_tokens_details": {
+          "accepted_prediction_tokens": 0,
+          "audio_tokens": 0,
+          "reasoning_tokens": 448,
+          "rejected_prediction_tokens": 0
+        },
+        "prompt_tokens": 6492,
+        "prompt_tokens_details": {
+          "audio_tokens": 0,
+          "cache_write_tokens": 5389,
+          "cached_tokens": 1100
+        },
+        "total_tokens": 6973
+      }
     }
   ],
   "failure_kind": "structured_response",
-  "findings": [
-    {
-      "location": "पैराग्राफ 4, 5, 6 तथा अंतिम अनुच्छेद",
-      "severity": "major",
-      "source_quote": "“Revival is not identified…”; “what this hymn … has to do with revival?”; “One of the prominent marks of true revival…”; “a heart revived”",
-      "suggested_fix": "इन संदर्भों में “पुनरुत्थान” के स्थान पर “आत्मिक जागृति” या “आत्मिक नवीनीकरण” का प्रयोग करें; उदाहरण: “सच्ची आत्मिक जागृति के प्रमुख चिह्नों में से एक आनंद है।”",
-      "translation_quote": "“पुनरुत्थान की पहचान…”; “इस भजन… का पुनरुत्थान से क्या संबंध है?”; “सच्चे पुनरुत्थान के प्रमुख चिह्नों में से एक…”; “जो नया हुआ है”"
-    },
-    {
-      "location": "पैराग्राफ 7",
-      "severity": "major",
-      "source_quote": "“known for his anti-abolitionist views during the pre-Civil War period”",
-      "suggested_fix": "“जो गृहयुद्ध-पूर्व दौर में दासप्रथा उन्मूलन के विरोधी विचारों के लिए जाने जाते थे।”",
-      "translation_quote": "“जो गृहयुद्ध से पहले के दौर में दासप्रथा-विरोधी विचारों के लिए जाने जाते थे।”"
-    }
-  ],
+  "findings": [],
+  "finished_at": "2026-12-10T08:25:17+00:00",
   "id": "a578c0b4afe24b7959e0604084ac6b4f",
   "issue_id": "e0ce36a8-9040-4c54-94ea-6db6d0dcd0b7",
   "language": "hin",
@@ -175,7 +180,7 @@
     }
   },
   "protected": false,
-  "quality_score": 82,
+  "quality_score": 99,
   "rejection_reason": "Audit the full candidate against the authoritative English and substantiate each finding",
   "review_attempts": 2,
   "review_model": "gpt-6-luna",
@@ -195,7 +200,7 @@
     "total_reserved_usd": 0.088404,
     "version": 1
   },
-  "status": "in_batch",
+  "status": "complete",
   "translation_attempts": 2,
   "translation_key": "eed2c8bf93aeb5a52905d52c3e22299274130809c8a7fdf4a1b3abc03a373a6b",
   "translation_model_actual": "gpt-6-luna"

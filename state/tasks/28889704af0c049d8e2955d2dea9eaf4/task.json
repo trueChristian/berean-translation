@@ -5,7 +5,6 @@
   "autonomous_recovery": false,
   "base_html_sha256": null,
   "base_metadata_sha256": null,
-  "batch": "00b52d61c52d419a89ab9e0c87359c8d",
   "campaign": "auto-725977ced2a7c5eebc4bb0c3fc8f43fbb49aa118d9149281493c80181b690ca7",
   "created_at": "2026-12-04T11:24:16+00:00",
   "events": [
@@ -68,18 +67,60 @@
         },
         "total_tokens": 10404
       }
+    },
+    {
+      "model": "gpt-6-luna",
+      "stage": "review2",
+      "usage": {
+        "completion_tokens": 994,
+        "completion_tokens_details": {
+          "accepted_prediction_tokens": 0,
+          "audio_tokens": 0,
+          "reasoning_tokens": 654,
+          "rejected_prediction_tokens": 0
+        },
+        "prompt_tokens": 7211,
+        "prompt_tokens_details": {
+          "audio_tokens": 0,
+          "cache_write_tokens": 6108,
+          "cached_tokens": 1100
+        },
+        "total_tokens": 8205
+      }
     }
   ],
   "failure_kind": "structured_response",
   "findings": [
     {
-      "location": "Section 6, Titus 2:3–5 quotation",
-      "severity": "major",
-      "source_quote": "“The older women likewise are to be reverent in behavior”",
-      "suggested_fix": "Replace „ראויות בהתנהגותן” with „מכובדות בהתנהגותן” to convey “reverent in behavior.”",
-      "translation_quote": "„הנשים הזקנות אף הן תהיינה ראויות בהתנהגותן”"
+      "location": "פתיחה",
+      "severity": "minor",
+      "source_quote": "“a busy mother of children”",
+      "suggested_fix": "החליפי ל־„אם עסוקה עם ילדים” כדי להשתמש בצירוף טבעי בעברית.",
+      "translation_quote": "„אם עסוקה לילדים”"
+    },
+    {
+      "location": "כותרת סעיף 6",
+      "severity": "minor",
+      "source_quote": "“We believe it is our husband who has the calling to minister.”",
+      "suggested_fix": "נסחי: „אנו מאמינות שבעלינו הוא שנקרא לשרת.”",
+      "translation_quote": "„אנו מאמינות שלבעלנו הוא שנקרא לשרת.”"
+    },
+    {
+      "location": "סעיף 7, פסקה ראשונה",
+      "severity": "minor",
+      "source_quote": "“we’re also keeping an up-to-date house”",
+      "suggested_fix": "החליפי ל־„מקפידות גם שביתנו יישאר מעודכן” או ניסוח טבעי מקביל.",
+      "translation_quote": "„אך גם שומרות על בית מעודכן”"
+    },
+    {
+      "location": "סיום",
+      "severity": "minor",
+      "source_quote": "“We have only one life to live”",
+      "suggested_fix": "תקני ל־„יש לנו רק חיים אחד לחיות” → „יש לנו רק חיים אחדים לחיות” או, באופן טבעי יותר, „יש לנו רק חיים אחד, ועלינו לחיות אותם...”",
+      "translation_quote": "„יש לנו רק חיים אחד לחיות”"
     }
   ],
+  "finished_at": "2026-12-10T08:24:58+00:00",
   "id": "28889704af0c049d8e2955d2dea9eaf4",
   "issue_id": "e0ce36a8-9040-4c54-94ea-6db6d0dcd0b7",
   "language": "heb",
@@ -168,7 +209,7 @@
     }
   },
   "protected": false,
-  "quality_score": 94,
+  "quality_score": 97,
   "rejection_reason": "Audit the full candidate against the authoritative English and substantiate each finding",
   "review_attempts": 2,
   "review_model": "gpt-6-luna",
@@ -188,7 +229,7 @@
     "total_reserved_usd": 0.089154,
     "version": 1
   },
-  "status": "in_batch",
+  "status": "complete",
   "translation_attempts": 2,
   "translation_key": "5550f4440ebba2fe7bc02b61fab5044241ad93ee24ddd7fc2d122af07321edff",
   "translation_model_actual": "gpt-6-luna"

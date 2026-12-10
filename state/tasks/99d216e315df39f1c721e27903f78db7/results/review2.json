@@ -1,0 +1,38 @@
+{
+  "provenance": {
+    "model": "gpt-6-luna",
+    "request_id": "b99b85d0-b084-44e3-a2bc-130a59efe3e4",
+    "response_id": "chatcmpl-EtTYBZAIdUnm6Njiz6L2M9Q3Vdapu",
+    "usage": {
+      "completion_tokens": 712,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 594,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 4596,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 3493,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 5308
+    }
+  },
+  "received_at": "2026-12-10T08:25:15+00:00",
+  "result": {
+    "findings": [
+      {
+        "location": "HTML, list item quoting Psalm 27:5",
+        "severity": "minor",
+        "source_quote": "“in the secret of his tabernacle shall he hide me.”",
+        "suggested_fix": "“in die afgesonderde plek van sy tabernakel sal Hy my wegsteek.”",
+        "translation_quote": "“in die geheim van sy tabernakel sal Hy my wegsteek.”"
+      }
+    ],
+    "findings_complete": true,
+    "passed": true,
+    "score": 98
+  }
+}

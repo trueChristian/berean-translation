@@ -5,7 +5,6 @@
   "autonomous_recovery": false,
   "base_html_sha256": null,
   "base_metadata_sha256": null,
-  "batch": "00b52d61c52d419a89ab9e0c87359c8d",
   "campaign": "auto-725977ced2a7c5eebc4bb0c3fc8f43fbb49aa118d9149281493c80181b690ca7",
   "created_at": "2026-12-04T11:24:16+00:00",
   "events": [
@@ -68,18 +67,39 @@
         },
         "total_tokens": 14975
       }
+    },
+    {
+      "model": "gpt-6-luna",
+      "stage": "review2",
+      "usage": {
+        "completion_tokens": 622,
+        "completion_tokens_details": {
+          "accepted_prediction_tokens": 0,
+          "audio_tokens": 0,
+          "reasoning_tokens": 509,
+          "rejected_prediction_tokens": 0
+        },
+        "prompt_tokens": 10281,
+        "prompt_tokens_details": {
+          "audio_tokens": 0,
+          "cache_write_tokens": 9178,
+          "cached_tokens": 1100
+        },
+        "total_tokens": 10903
+      }
     }
   ],
   "failure_kind": "structured_response",
   "findings": [
     {
-      "location": "Spreuken 23:22–26-citaat; ook onder kop 7, ‘Geef mij uw hart’ (Spreuken 23:26)",
-      "severity": "major",
-      "source_quote": "“let thine eyes observe my ways”",
-      "suggested_fix": "Vertaal dit in beide citaten als: „en laat uw ogen op mijn wegen letten” (of een gelijkwaardige formulering die ‘observe’ weergeeft).",
-      "translation_quote": "„laten uw ogen behagen scheppen in mijn wegen”"
+      "location": "The section “5. Koop onderricht,” first paragraph",
+      "severity": "minor",
+      "source_quote": "“I’m going to spend time and soul money on getting instruction.”",
+      "suggested_fix": "“Ik ga tijd en de middelen van mijn ziel besteden aan het verwerven van onderricht.”",
+      "translation_quote": "“Ik ga tijd en geld uit mijn ziel besteden om onderricht te ontvangen.”"
     }
   ],
+  "finished_at": "2026-12-10T08:25:30+00:00",
   "id": "f88b2482e8444964f4d32220f1a64187",
   "issue_id": "e0ce36a8-9040-4c54-94ea-6db6d0dcd0b7",
   "language": "nld",
@@ -168,7 +188,7 @@
     }
   },
   "protected": false,
-  "quality_score": 94,
+  "quality_score": 97,
   "rejection_reason": "Audit the full candidate against the authoritative English and substantiate each finding",
   "review_attempts": 2,
   "review_model": "gpt-6-luna",
@@ -188,7 +208,7 @@
     "total_reserved_usd": 0.091175,
     "version": 1
   },
-  "status": "in_batch",
+  "status": "complete",
   "translation_attempts": 2,
   "translation_key": "af774244fbdd8ce2c252f4809af475d03627ed67e251dbf13230ba2e58845bc1",
   "translation_model_actual": "gpt-6-luna"

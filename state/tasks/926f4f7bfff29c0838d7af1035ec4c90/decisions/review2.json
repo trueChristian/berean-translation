@@ -1,0 +1,14 @@
+{
+  "findings": [
+    {
+      "location": "HTML, অনুচ্ছেদ: “There is safety and protection under the umbrella...”",
+      "severity": "major",
+      "source_quote": "“The reason young people resist yielding their hearts to their parents is that they are saying...”",
+      "suggested_fix": "“তরুণেরা বাবা-মায়ের কাছে হৃদয় সমর্পণ করতে অনীহা দেখায়, কারণ তারা বলে...”",
+      "translation_quote": "“তরুণেরা বাবা-মায়ের কাছে হৃদয় সমর্পণ করতে বাধা দেয়, কারণ তারা বলে...”"
+    }
+  ],
+  "outcome": "quality_rejection",
+  "reason": null,
+  "stage": "review2"
+}

@@ -1,0 +1,14 @@
+{
+  "findings": [
+    {
+      "location": "첫 문단, 시편 85:5 인용",
+      "severity": "minor",
+      "source_quote": "“wilt thou draw out thine anger to all generations?”",
+      "suggested_fix": "“주의 진노를 대대로 이어 가시겠나이까?”처럼 자연스럽게 다듬습니다.",
+      "translation_quote": "“주의 진노를 대대로 끌고 가시겠나이까?”"
+    }
+  ],
+  "outcome": "quality_pass",
+  "reason": null,
+  "stage": "review2"
+}

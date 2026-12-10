@@ -1,0 +1,14 @@
+{
+  "findings": [
+    {
+      "location": "Mark Naylor testimony, paragraph beginning «في نوفمبر 2007»",
+      "severity": "major",
+      "source_quote": "Kathleen was afraid that I would be upset, but I respected her wishes and moved out.",
+      "suggested_fix": "استبدل «وانتقلت إلى الخارج» بـ«وانتقلت إلى منزل آخر» أو «غادرت المنزل»؛ فالمقصود أنه انتقل من المنزل المشترك، لا أنه سافر إلى خارج البلاد.",
+      "translation_quote": "خافت كاثلين أن أغضب، لكنني احترمت رغبتها وانتقلت إلى الخارج."
+    }
+  ],
+  "outcome": "quality_rejection",
+  "reason": null,
+  "stage": "review2"
+}

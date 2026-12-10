@@ -1,0 +1,28 @@
+{
+  "findings": [
+    {
+      "location": "Paragraph beginning “De broeders kwamen naar hun feesten”",
+      "severity": "major",
+      "source_quote": "“The brothers showed up at their parties to witness to those who would hear”",
+      "suggested_fix": "Vervang “om te getuigen tegen wie wilde luisteren” door “om te getuigen tegenover wie wilde luisteren”.",
+      "translation_quote": "“De broeders kwamen naar hun feesten om te getuigen tegen wie wilde luisteren”"
+    },
+    {
+      "location": "Paragraph beginning “De mannen wilden meteen beginnen”",
+      "severity": "minor",
+      "source_quote": "“where we had heard that many Mennonite young people buy strong drink”",
+      "suggested_fix": "Vervang “waar volgens ons veel jonge Mennonieten sterke drank kochten” door “waar we hadden gehoord dat veel jonge Mennonieten sterke drank kochten”.",
+      "translation_quote": "“waar volgens ons veel jonge Mennonieten sterke drank kochten”"
+    },
+    {
+      "location": "Paragraph beginning “De broeders kwamen naar hun feesten”",
+      "severity": "minor",
+      "source_quote": "“went to their weekend hang-outs to share with those who questioned them”",
+      "suggested_fix": "Vervang “om met degenen te praten die hun vragen stelden” door “om het Evangelie te delen met degenen die hen ter discussie stelden”.",
+      "translation_quote": "“om met degenen te praten die hun vragen stelden”"
+    }
+  ],
+  "outcome": "quality_rejection",
+  "reason": null,
+  "stage": "review2"
+}

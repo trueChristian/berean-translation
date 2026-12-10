@@ -1,0 +1,14 @@
+{
+  "findings": [
+    {
+      "location": "Our Possessions, final sentence",
+      "severity": "major",
+      "source_quote": "“whosoever doth not bear his cross, and come after me, cannot be my disciple”",
+      "suggested_fix": "“যে কেউ নিজের ক্রুশ বহন না করে এবং আমার পিছনে না আসে, সে আমার শিষ্য হতে পারে না”",
+      "translation_quote": "“যে কেউ নিজের ক্রুশ বহন করে আমার পিছনে না আসে, সে আমার শিষ্য হতে পারে না”"
+    }
+  ],
+  "outcome": "quality_rejection",
+  "reason": null,
+  "stage": "review2"
+}

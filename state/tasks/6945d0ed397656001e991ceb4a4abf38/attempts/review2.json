@@ -1,0 +1,32 @@
+{
+  "received_at": "2026-12-10T08:25:08+00:00",
+  "response": {
+    "content": "{\"findings\":[{\"location\":\"Part 2, paragraph beginning “Suddenly my decision was clear”\",\"severity\":\"minor\",\"source_quote\":\"“now that I know how He truly feels about me”\",\"suggested_fix\":\"Replace “מה הוא באמת חושב עליי” with “מה הוא באמת מרגיש כלפיי” to preserve the source’s reference to how God feels about her.\",\"translation_quote\":\"“עכשיו כשאני יודעת מה הוא באמת חושב עליי”\"}],\"findings_complete\":true,\"passed\":true,\"score\":97}",
+    "content_bytes": 520,
+    "content_evidence_truncated": false,
+    "content_sha256": "9bf0cab84c0ff6c137ffc6cda3f826370def73b2a134ffdc10ce2cc919e77515",
+    "finish_reason": "stop",
+    "model": "gpt-6-luna",
+    "outcome": "structured_response",
+    "provider_failure": null,
+    "usage": {
+      "completion_tokens": 1157,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 1024,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 8543,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 7440,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 9700
+    }
+  },
+  "review_attempts": 1,
+  "stage": "review2",
+  "translation_attempts": 2
+}

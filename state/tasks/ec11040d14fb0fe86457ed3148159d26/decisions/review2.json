@@ -1,0 +1,21 @@
+{
+  "findings": [
+    {
+      "location": "Абзац, начинающийся «7 августа 1990 года…»",
+      "severity": "minor",
+      "source_quote": "The US military was sent to be a deterrent to Iraq and to protect Saudi Arabia.",
+      "suggested_fix": "Вооружённые силы США были направлены туда, чтобы сдержать Ирак и защитить Саудовскую Аравию.",
+      "translation_quote": "Вооружённые силы США направили туда, чтобы сдержать Ирак и защитить Саудовскую Аравию."
+    },
+    {
+      "location": "Абзац, начинающийся «Не могу представить…»",
+      "severity": "minor",
+      "source_quote": "the first few hours of my 50th birthday",
+      "suggested_fix": "первые несколько часов моего 50-го дня рождения",
+      "translation_quote": "первые несколько часов моего 50-летия"
+    }
+  ],
+  "outcome": "quality_pass",
+  "reason": null,
+  "stage": "review2"
+}

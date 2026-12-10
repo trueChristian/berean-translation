@@ -1,0 +1,14 @@
+{
+  "findings": [
+    {
+      "location": "Joanne Smith testimony, paragraph beginning “When I was eight years old”",
+      "severity": "minor",
+      "source_quote": "“I remember I was ‘saved’ while in the back of my grandma’s car… For some reason I was sitting on the floor.”",
+      "suggested_fix": "Replace “দাদির গাড়ির পেছনের আসনে” with “দাদির গাড়ির পেছনের অংশে” so the sentence does not say she was sitting on a seat and then on the floor.",
+      "translation_quote": "“ক্যাম্প থেকে বাড়ি ফেরার সময় দাদির গাড়ির পেছনের আসনে ‘পরিত্রাণ পাওয়ার’ কথা মনে আছে। কী কারণে যেন মেঝেতে বসেছিলাম।”"
+    }
+  ],
+  "outcome": "complete",
+  "reason": null,
+  "stage": "terminal"
+}

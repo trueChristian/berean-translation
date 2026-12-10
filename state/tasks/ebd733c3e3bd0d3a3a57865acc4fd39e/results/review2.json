@@ -1,0 +1,38 @@
+{
+  "provenance": {
+    "model": "gpt-6-luna",
+    "request_id": "aaa21883-ed58-4a8b-afec-75297fdeef83",
+    "response_id": "chatcmpl-EtTYQBnmmjZO8YVifePsFTvqytWuM",
+    "usage": {
+      "completion_tokens": 1031,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 847,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 15765,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 14662,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 16796
+    }
+  },
+  "received_at": "2026-12-10T08:25:28+00:00",
+  "result": {
+    "findings": [
+      {
+        "location": "Abschnitt „Wie konnte das den Mennoniten passieren?“, Absatz 1",
+        "severity": "minor",
+        "source_quote": "the decree of separation from the world and shunning of earthly government that was espoused by the early Anabaptists in the words of the Schleitheim Confession of 1527",
+        "suggested_fix": "„… das die frühen Täufer in der Schleitheimer Bekenntnis von 1527 verkündeten.“ → „… das die frühen Täufer im Schleitheimer Bekenntnis von 1527 verkündeten.“",
+        "translation_quote": "„… das die frühen Täufer in der Schleitheimer Bekenntnis von 1527 verkündeten.“"
+      }
+    ],
+    "findings_complete": true,
+    "passed": true,
+    "score": 98
+  }
+}

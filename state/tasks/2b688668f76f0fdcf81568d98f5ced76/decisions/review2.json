@@ -1,0 +1,14 @@
+{
+  "findings": [
+    {
+      "location": "Stycket som börjar ”Du måste läsa boken…”",
+      "severity": "minor",
+      "source_quote": "“Compromise after compromise, Mike traces how small changes eventually yielded big consequences”",
+      "suggested_fix": "Skriv exempelvis: ”Mike följer kompromiss efter kompromiss och visar hur små förändringar till slut fick stora följder …”",
+      "translation_quote": "”Kompromiss efter kompromiss följer Mike hur små förändringar till slut fick stora följder”"
+    }
+  ],
+  "outcome": "quality_pass",
+  "reason": null,
+  "stage": "review2"
+}

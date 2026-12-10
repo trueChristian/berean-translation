@@ -5,7 +5,6 @@
   "autonomous_recovery": false,
   "base_html_sha256": null,
   "base_metadata_sha256": null,
-  "batch": "00b52d61c52d419a89ab9e0c87359c8d",
   "campaign": "auto-725977ced2a7c5eebc4bb0c3fc8f43fbb49aa118d9149281493c80181b690ca7",
   "created_at": "2026-12-04T11:24:15+00:00",
   "events": [
@@ -68,25 +67,40 @@
         },
         "total_tokens": 22561
       }
-    }
-  ],
-  "failure_kind": "structured_response",
-  "findings": [
-    {
-      "location": "1 Timoteüs 2:8-10, uitleg van de parallel",
-      "severity": "major",
-      "source_quote": "“are given in the context of being ‘in like manner’ to the holy/worshipping behavior of the men”",
-      "suggested_fix": "Vervang “als aanvulling op” door “op dezelfde wijze als” om de vergelijking uit de bron te behouden.",
-      "translation_quote": "“worden gegeven in de context van ‘evenzo’, als aanvulling op het heilige, aanbiddende gedrag van de mannen”"
     },
     {
-      "location": "2 Korintiërs 6:14, Schriftcitaat",
-      "severity": "major",
-      "source_quote": "“for what fellowship hath righteousness with unrighteousness?”",
-      "suggested_fix": "Vertaal “unrighteousness” hier als “onrechtvaardigheid”, bijvoorbeeld: “want wat hebben gerechtigheid en onrechtvaardigheid met elkaar gemeen?”",
-      "translation_quote": "“want wat hebben gerechtigheid en wetteloosheid met elkaar gemeen?”"
+      "model": "gpt-6-luna",
+      "stage": "review2",
+      "usage": {
+        "completion_tokens": 837,
+        "completion_tokens_details": {
+          "accepted_prediction_tokens": 0,
+          "audio_tokens": 0,
+          "reasoning_tokens": 715,
+          "rejected_prediction_tokens": 0
+        },
+        "prompt_tokens": 15202,
+        "prompt_tokens_details": {
+          "audio_tokens": 0,
+          "cache_write_tokens": 14099,
+          "cached_tokens": 1100
+        },
+        "total_tokens": 16039
+      }
     }
   ],
+  "failure": "Final review failed; a recovery continuation must pass admission",
+  "failure_kind": "quality_rejection",
+  "findings": [
+    {
+      "location": "1 Timoteüs 2:8–10, Bijbelcitaat",
+      "severity": "major",
+      "source_quote": "“without wrath and doubting.”",
+      "suggested_fix": "Vervang “zonder toorn en onenigheid” door “zonder toorn en twijfel” om de betekenis van de geciteerde tekst te behouden.",
+      "translation_quote": "“zonder toorn en onenigheid.”"
+    }
+  ],
+  "finished_at": "2026-12-10T08:25:10+00:00",
   "id": "75d817751bc4c069b68d5c170ab0085e",
   "issue_id": "e0397047-e2ff-4ec0-bacc-8c286b979f15",
   "language": "nld",
@@ -195,7 +209,7 @@
     "total_reserved_usd": 0.130826,
     "version": 1
   },
-  "status": "in_batch",
+  "status": "not_ready",
   "translation_attempts": 2,
   "translation_key": "48766baf36d5138ccae34130476e9a75f95c903e80d02ee2c372acd4838841d1",
   "translation_model_actual": "gpt-6-luna"

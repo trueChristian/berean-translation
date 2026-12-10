@@ -1,0 +1,38 @@
+{
+  "provenance": {
+    "model": "gpt-6-luna",
+    "request_id": "a3184af4-b48e-44ce-91d6-e524130df09b",
+    "response_id": "chatcmpl-EtTYoSdn8heiGpN9L4oIV3eYH7fdI",
+    "usage": {
+      "completion_tokens": 839,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 685,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 9678,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 8575,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 10517
+    }
+  },
+  "received_at": "2026-12-10T08:25:24+00:00",
+  "result": {
+    "findings": [
+      {
+        "location": "맺는말, 히브리서 12:12–13 인용",
+        "severity": "major",
+        "source_quote": "“lift your drooping hands . . . so that what is lame . . . may be healed”",
+        "suggested_fix": "“축 처진 손을 들고… 저는 것이… 고침을 받게 하라”처럼, 저는 것이 고침을 받는다는 뜻과 인용문의 목적 관계를 살려 주세요.",
+        "translation_quote": "“축 처진 손을 들고… 저는 다리를 고쳐”"
+      }
+    ],
+    "findings_complete": true,
+    "passed": false,
+    "score": 94
+  }
+}

@@ -1,0 +1,32 @@
+{
+  "received_at": "2026-12-10T08:25:17+00:00",
+  "response": {
+    "content": "{\"findings\":[{\"location\":\"Article, section “4. קנה חכמה,” paragraph beginning “קנו חכמה.”\",\"severity\":\"minor\",\"source_quote\":\"“That’s a rare commodity in young people today, but it’s still available”\",\"suggested_fix\":\"Replace “זו מצרך נדיר בקרב צעירים כיום, אך היא עדיין זמינה” with “זהו מצרך נדיר בקרב צעירים כיום, אך הוא עדיין זמין” to agree with the masculine noun מצרך.\",\"translation_quote\":\"“זו מצרך נדיר בקרב צעירים כיום, אך היא עדיין זמינה”\"}],\"findings_complete\":true,\"passed\":true,\"score\":98}",
+    "content_bytes": 664,
+    "content_evidence_truncated": false,
+    "content_sha256": "9bb09d449079bc52c38c4a6172d83bff9a19b2c032a33a705f948f32d897a86b",
+    "finish_reason": "stop",
+    "model": "gpt-6-luna",
+    "outcome": "structured_response",
+    "provider_failure": null,
+    "usage": {
+      "completion_tokens": 967,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 803,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 10702,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 9599,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 11669
+    }
+  },
+  "review_attempts": 2,
+  "stage": "review2",
+  "translation_attempts": 2
+}

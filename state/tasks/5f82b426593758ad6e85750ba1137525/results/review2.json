@@ -1,0 +1,45 @@
+{
+  "provenance": {
+    "model": "gpt-6-luna",
+    "request_id": "caab89f6-727f-4932-95c9-6f288cb686a3",
+    "response_id": "chatcmpl-EtTYDxGJGkOesIQu8TXM0nqTFgDW3",
+    "usage": {
+      "completion_tokens": 622,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 349,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 5990,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 4887,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 6612
+    }
+  },
+  "received_at": "2026-12-10T08:25:05+00:00",
+  "result": {
+    "findings": [
+      {
+        "location": "第3段",
+        "severity": "major",
+        "source_quote": "“the double portion of the spirit of Elijah”",
+        "suggested_fix": "将“以利亚灵里的双倍恩典”改为“以利亚之灵的双倍分”或“以利亚之灵的双倍份额”。",
+        "translation_quote": "“以利沙第一次彰显以利亚灵里的双倍恩典”"
+      },
+      {
+        "location": "第5段，引述诗篇 85:6",
+        "severity": "major",
+        "source_quote": "“Wilt thou not revive us again: that thy people may rejoice in thee?”",
+        "suggested_fix": "改为表达祈求上帝再次复兴百姓的问句，例如：“你岂不再使我们复兴，好叫你的百姓因你欢喜吗？”",
+        "translation_quote": "“你不再使我们复兴，使你的百姓因你欢喜吗？”"
+      }
+    ],
+    "findings_complete": true,
+    "passed": false,
+    "score": 91
+  }
+}

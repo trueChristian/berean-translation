@@ -5,7 +5,6 @@
   "autonomous_recovery": false,
   "base_html_sha256": null,
   "base_metadata_sha256": null,
-  "batch": "00b52d61c52d419a89ab9e0c87359c8d",
   "campaign": "auto-725977ced2a7c5eebc4bb0c3fc8f43fbb49aa118d9149281493c80181b690ca7",
   "created_at": "2026-12-04T11:24:16+00:00",
   "events": [
@@ -68,18 +67,39 @@
         },
         "total_tokens": 4955
       }
+    },
+    {
+      "model": "gpt-6-luna",
+      "stage": "review2",
+      "usage": {
+        "completion_tokens": 596,
+        "completion_tokens_details": {
+          "accepted_prediction_tokens": 0,
+          "audio_tokens": 0,
+          "reasoning_tokens": 478,
+          "rejected_prediction_tokens": 0
+        },
+        "prompt_tokens": 3661,
+        "prompt_tokens_details": {
+          "audio_tokens": 0,
+          "cache_write_tokens": 2558,
+          "cached_tokens": 1100
+        },
+        "total_tokens": 4257
+      }
     }
   ],
   "failure_kind": "structured_response",
   "findings": [
     {
-      "location": "본문 4문단, 디모데후서 3장 인용",
-      "severity": "major",
-      "source_quote": "“This know also, that in the last days perilous times shall come.”",
-      "suggested_fix": "“이것을 알라. 말세에 위험한 때가 이르리니.”",
-      "translation_quote": "“이것을 알라. 말세에 고통하는 때가 이르리니.”"
+      "location": "첫 문단, 시편 85:5 인용",
+      "severity": "minor",
+      "source_quote": "“wilt thou draw out thine anger to all generations?”",
+      "suggested_fix": "“주의 진노를 대대로 이어 가시겠나이까?”처럼 자연스럽게 다듬습니다.",
+      "translation_quote": "“주의 진노를 대대로 끌고 가시겠나이까?”"
     }
   ],
+  "finished_at": "2026-12-10T08:25:15+00:00",
   "id": "9b859c01d88f5648b34c3b40211d2724",
   "issue_id": "e0ce36a8-9040-4c54-94ea-6db6d0dcd0b7",
   "language": "kor",
@@ -168,7 +188,7 @@
     }
   },
   "protected": false,
-  "quality_score": 93,
+  "quality_score": 98,
   "rejection_reason": "Audit the full candidate against the authoritative English and substantiate each finding",
   "review_attempts": 2,
   "review_model": "gpt-6-luna",
@@ -188,7 +208,7 @@
     "total_reserved_usd": 0.086985,
     "version": 1
   },
-  "status": "in_batch",
+  "status": "complete",
   "translation_attempts": 2,
   "translation_key": "93f7b366f9de8eac4218b99806d42fb056a5ae226bf42e7403bc8feea1034b5f",
   "translation_model_actual": "gpt-6-luna"

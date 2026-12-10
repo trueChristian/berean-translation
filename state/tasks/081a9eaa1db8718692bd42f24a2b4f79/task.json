@@ -5,7 +5,6 @@
   "autonomous_recovery": false,
   "base_html_sha256": null,
   "base_metadata_sha256": null,
-  "batch": "00b52d61c52d419a89ab9e0c87359c8d",
   "campaign": "auto-725977ced2a7c5eebc4bb0c3fc8f43fbb49aa118d9149281493c80181b690ca7",
   "created_at": "2026-12-04T11:24:16+00:00",
   "events": [
@@ -48,18 +47,40 @@
         },
         "total_tokens": 13436
       }
+    },
+    {
+      "model": "gpt-6-luna",
+      "stage": "review2",
+      "usage": {
+        "completion_tokens": 934,
+        "completion_tokens_details": {
+          "accepted_prediction_tokens": 0,
+          "audio_tokens": 0,
+          "reasoning_tokens": 784,
+          "rejected_prediction_tokens": 0
+        },
+        "prompt_tokens": 9064,
+        "prompt_tokens_details": {
+          "audio_tokens": 0,
+          "cache_write_tokens": 7961,
+          "cached_tokens": 1100
+        },
+        "total_tokens": 9998
+      }
     }
   ],
-  "failure_kind": "structured_response",
+  "failure": "Final review failed; a recovery continuation must pass admission",
+  "failure_kind": "quality_rejection",
   "findings": [
     {
-      "location": "HTML/metadata contract",
-      "severity": "critical",
-      "source_quote": "",
-      "suggested_fix": "HTML structure, IDs, links, or immutable attributes changed; first difference at signature[9]: source /article[1]/p[3]/em[1] ('start', 'em', ()); translation /article[1]/p[3] ('end', 'p')",
-      "translation_quote": ""
+      "location": "Paragraph beginning “Dit is nie aanbidding…”",
+      "severity": "major",
+      "source_quote": "We cannot claim to follow Him when we first esteem . . .",
+      "suggested_fix": "We cannot claim to follow Him when we first esteem . . . → “Ons kan nie beweer dat ons Hom volg wanneer ons eers . . . hoog ag” (remove the final “nie” so the translation does not negate the clause).",
+      "translation_quote": "Ons kan nie beweer dat ons Hom volg wanneer ons eers . . . hoog ag nie"
     }
   ],
+  "finished_at": "2026-12-10T08:24:53+00:00",
   "id": "081a9eaa1db8718692bd42f24a2b4f79",
   "issue_id": "e0ce36a8-9040-4c54-94ea-6db6d0dcd0b7",
   "language": "afr",
@@ -148,9 +169,11 @@
     }
   },
   "protected": false,
+  "quality_score": 92,
   "rejection_reason": "Audit the full candidate against the authoritative English and substantiate each finding",
   "review_attempts": 1,
   "review_model": "gpt-6-luna",
+  "review_model_actual": "gpt-6-luna",
   "source_snapshot": "state/sources/72bb12e681266a634250b298607f6f8f87d0aa50639ddd57a132f3ad80e30b48.json",
   "stage": "review2",
   "stage_budget": {
@@ -166,7 +189,7 @@
     "total_reserved_usd": 0.090234,
     "version": 1
   },
-  "status": "in_batch",
+  "status": "not_ready",
   "translation_attempts": 2,
   "translation_key": "940a583c816b57e1e0d911ca21736a7905fee27a37b223058ed55f5245834e41",
   "translation_model_actual": "gpt-6-luna"

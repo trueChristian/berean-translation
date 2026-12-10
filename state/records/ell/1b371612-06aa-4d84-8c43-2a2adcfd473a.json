@@ -19,26 +19,39 @@
       "event": "automatic_requested",
       "previous_task": "3bee19a338cc6d02573caf877ff36e4a",
       "task": "00dec6435ebfb5cf0517e1ca0da18e78"
+    },
+    {
+      "archive": "state/publication-history/ell/1b371612-06aa-4d84-8c43-2a2adcfd473a/5ac814056ae197811750c02f4073216530029a6c803f1a81ffb3ee36dfdd683b.json",
+      "at": "2026-12-10T08:24:52+00:00",
+      "event": "publication_replaced",
+      "previous_task": "3bee19a338cc6d02573caf877ff36e4a",
+      "task": "00dec6435ebfb5cf0517e1ca0da18e78"
+    },
+    {
+      "at": "2026-12-10T08:24:52+00:00",
+      "event": "complete",
+      "reason": null,
+      "task": "00dec6435ebfb5cf0517e1ca0da18e78"
     }
   ],
   "language": "ell",
   "latest_task": "00dec6435ebfb5cf0517e1ca0da18e78",
   "published": {
     "html_path": "content/ell/articles/1b371612-06aa-4d84-8c43-2a2adcfd473a.html",
-    "html_sha256": "9cf18bfdfe65bba94207d3dfb04278b50e934a208ff19240aa0191ae755cfeb2",
+    "html_sha256": "257534f1c0bfd60da7509f7123dfc4a3f0c79789a00423c3590ee246c1050494",
     "human_review": null,
     "human_reviewed": false,
     "issue_id": "da792693-72ef-5710-88dc-6b10ec428ba6",
     "metadata_path": "content/ell/articles/1b371612-06aa-4d84-8c43-2a2adcfd473a.json",
-    "metadata_sha256": "fff41481d662a723eedf0e6a57f4841add6b0bf6fb8d81d3b301075be743f8f7",
+    "metadata_sha256": "a15751c23393dc67c0ceef147319db3a84966fa03861251900e7e0492f9a69e5",
     "model": "gpt-6-luna",
     "notice_html": "<aside class=\"translation-notice\" data-translation-notice=\"ai\" lang=\"el\" dir=\"ltr\" role=\"note\">\n  <p>Το άρθρο αυτό μεταφράστηκε με τεχνητή νοημοσύνη της OpenAI (μοντέλο: gpt-6-luna) και δεν έχει ακόμη ελεγχθεί από άνθρωπο. Το αγγλικό πρωτότυπο αποτελεί την αυθεντική έκδοση αναφοράς. Σε περίπτωση αμφιβολίας για το νόημα, συμβουλευτείτε το αγγλικό πρωτότυπο. <a href=\"/en/articles/1b371612-06aa-4d84-8c43-2a2adcfd473a/\" data-source-article-id=\"1b371612-06aa-4d84-8c43-2a2adcfd473a\" hreflang=\"en\">Αγγλικό πρωτότυπο</a></p>\n</aside>",
-    "published_at": "2026-10-04T00:10:10+00:00",
-    "quality_score": 98,
+    "published_at": "2026-12-10T08:24:52+00:00",
+    "quality_score": 99,
     "review_model": "gpt-6-luna",
-    "source_revision": "4abee09be2b86df87635a1cdad1cab0a9693df12",
-    "source_snapshot": "state/sources/98abc0390fdbb46f66dcb82de8d581a1c56a439f30cc6e8f9cd39ef03636cafa.json",
-    "task": "3bee19a338cc6d02573caf877ff36e4a",
-    "translation_key": "595d449e9d2c12285bcb7fab13a341eed0404fd10558cd14499ddcfbfbca7011"
+    "source_revision": "ccefc5a5c3d79409cc78319f94b5490718d30670",
+    "source_snapshot": "state/sources/b2f19481a48521c4d0322aae6704a95f20e957ce5577b440de831e16df290fcb.json",
+    "task": "00dec6435ebfb5cf0517e1ca0da18e78",
+    "translation_key": "9b139dcc19047f916d902b0877182776363814fcc8a0e6d49a2d647192f4495e"
   }
 }

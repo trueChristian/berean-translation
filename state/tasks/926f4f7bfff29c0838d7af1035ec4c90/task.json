@@ -5,7 +5,6 @@
   "autonomous_recovery": false,
   "base_html_sha256": null,
   "base_metadata_sha256": null,
-  "batch": "00b52d61c52d419a89ab9e0c87359c8d",
   "campaign": "auto-725977ced2a7c5eebc4bb0c3fc8f43fbb49aa118d9149281493c80181b690ca7",
   "created_at": "2026-12-04T11:24:16+00:00",
   "events": [
@@ -68,32 +67,40 @@
         },
         "total_tokens": 17996
       }
+    },
+    {
+      "model": "gpt-6-luna",
+      "stage": "review2",
+      "usage": {
+        "completion_tokens": 872,
+        "completion_tokens_details": {
+          "accepted_prediction_tokens": 0,
+          "audio_tokens": 0,
+          "reasoning_tokens": 725,
+          "rejected_prediction_tokens": 0
+        },
+        "prompt_tokens": 11691,
+        "prompt_tokens_details": {
+          "audio_tokens": 0,
+          "cache_write_tokens": 10588,
+          "cached_tokens": 1100
+        },
+        "total_tokens": 12563
+      }
     }
   ],
-  "failure_kind": "structured_response",
+  "failure": "Final review failed; a recovery continuation must pass admission",
+  "failure_kind": "quality_rejection",
   "findings": [
     {
-      "location": "হিতোপদেশ ২৩:২২–২৬ উদ্ধৃতি; অনুচ্ছেদটি “এই প্রবন্ধের বাকি অংশের ভিত্তি হবে” দিয়ে শুরু",
+      "location": "HTML, অনুচ্ছেদ: “There is safety and protection under the umbrella...”",
       "severity": "major",
-      "source_quote": "“let thine eyes observe my ways.”",
-      "suggested_fix": "“তোমার চোখ যেন আমার পথ লক্ষ্য করে।”",
-      "translation_quote": "“তোমার চক্ষু আমার পথে প্রীত হউক।”"
-    },
-    {
-      "location": "হিতোপদেশ ২৩:২৬ উদ্ধৃতি; “৭. আমাকে তোমার হৃদয় দাও।” অংশ",
-      "severity": "major",
-      "source_quote": "“Let your eyes observe my ways”",
-      "suggested_fix": "“তোমার চোখ যেন আমার পথ লক্ষ্য করে”",
-      "translation_quote": "“তোমার চক্ষু আমার পথে প্রীত হউক”"
-    },
-    {
-      "location": "“তোমার হৃদয় পিতা ও মাতার কাছে নিয়ে এসো” দিয়ে শুরু অনুচ্ছেদ",
-      "severity": "major",
-      "source_quote": "“make a commitment not to let your emotions go to anyone until Mom and Dad approve.”",
-      "suggested_fix": "“মা-বাবা অনুমোদন না দেওয়া পর্যন্ত কাউকে নিয়ে আবেগে জড়িয়ে না পড়ার অঙ্গীকার করো।”",
-      "translation_quote": "“মা-বাবা অনুমোদন না দেওয়া পর্যন্ত তুমি কাউকে তোমার আবেগের কাছে আসতে দেবে না।”"
+      "source_quote": "“The reason young people resist yielding their hearts to their parents is that they are saying...”",
+      "suggested_fix": "“তরুণেরা বাবা-মায়ের কাছে হৃদয় সমর্পণ করতে অনীহা দেখায়, কারণ তারা বলে...”",
+      "translation_quote": "“তরুণেরা বাবা-মায়ের কাছে হৃদয় সমর্পণ করতে বাধা দেয়, কারণ তারা বলে...”"
     }
   ],
+  "finished_at": "2026-12-10T08:25:14+00:00",
   "id": "926f4f7bfff29c0838d7af1035ec4c90",
   "issue_id": "e0ce36a8-9040-4c54-94ea-6db6d0dcd0b7",
   "language": "ben",
@@ -182,7 +189,7 @@
     }
   },
   "protected": false,
-  "quality_score": 87,
+  "quality_score": 94,
   "rejection_reason": "Audit the full candidate against the authoritative English and substantiate each finding",
   "review_attempts": 2,
   "review_model": "gpt-6-luna",
@@ -202,7 +209,7 @@
     "total_reserved_usd": 0.091183,
     "version": 1
   },
-  "status": "in_batch",
+  "status": "not_ready",
   "translation_attempts": 2,
   "translation_key": "af774244fbdd8ce2c252f4809af475d03627ed67e251dbf13230ba2e58845bc1",
   "translation_model_actual": "gpt-6-luna"

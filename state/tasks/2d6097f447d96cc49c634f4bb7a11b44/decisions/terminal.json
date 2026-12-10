@@ -1,0 +1,14 @@
+{
+  "findings": [
+    {
+      "location": "脚注1：姓氏列表",
+      "severity": "minor",
+      "source_quote": "Newcomer",
+      "suggested_fix": "将“新来者”改为姓氏音译，例如“纽科默”，以免把姓氏误译成普通词语。",
+      "translation_quote": "新来者"
+    }
+  ],
+  "outcome": "complete",
+  "reason": null,
+  "stage": "terminal"
+}

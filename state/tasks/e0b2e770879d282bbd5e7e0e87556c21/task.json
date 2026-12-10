@@ -5,7 +5,6 @@
   "autonomous_recovery": false,
   "base_html_sha256": null,
   "base_metadata_sha256": null,
-  "batch": "00b52d61c52d419a89ab9e0c87359c8d",
   "campaign": "auto-725977ced2a7c5eebc4bb0c3fc8f43fbb49aa118d9149281493c80181b690ca7",
   "created_at": "2026-12-04T11:24:16+00:00",
   "events": [
@@ -68,18 +67,46 @@
         },
         "total_tokens": 9010
       }
+    },
+    {
+      "model": "gpt-6-luna",
+      "stage": "review2",
+      "usage": {
+        "completion_tokens": 889,
+        "completion_tokens_details": {
+          "accepted_prediction_tokens": 0,
+          "audio_tokens": 0,
+          "reasoning_tokens": 628,
+          "rejected_prediction_tokens": 0
+        },
+        "prompt_tokens": 6256,
+        "prompt_tokens_details": {
+          "audio_tokens": 0,
+          "cache_write_tokens": 5153,
+          "cached_tokens": 1100
+        },
+        "total_tokens": 7145
+      }
     }
   ],
   "failure_kind": "structured_response",
   "findings": [
     {
-      "location": "Paragraph beginning “Ludwig van Beethoven alikuwa…”",
-      "severity": "major",
-      "source_quote": "“piano concertos, nine symphonies, and string quartets”",
-      "suggested_fix": "“konsati za piano, simfonia tisa, na kvarteti za ala za nyuzi”",
-      "translation_quote": "“makonsati yake ya piano, simfonia tisa, na robo za nyuzi”"
+      "location": "Paragraph beginning “Maono yake kuhusu ukuu”; phrase “melodia ya furaha”",
+      "severity": "minor",
+      "source_quote": "“let the melody of joy lead us sunward”",
+      "suggested_fix": "Replace “melodia ya furaha” with “melodi ya furaha” (or “wimbo wa furaha”) for standard Kiswahili.",
+      "translation_quote": "“uruhusu melodia ya furaha ituongoze kuelekea jua.”"
+    },
+    {
+      "location": "Final image alt text",
+      "severity": "minor",
+      "source_quote": "“The published four-stanza shape-note score of Joyful, Joyful, We Adore Thee”",
+      "suggested_fix": "Clarify the musical notation term, for example: “Alama ya muziki ya noti za umbo maalumu, iliyochapishwa ikiwa na beti nne za ‘Furaha, Furaha, Tunakuabudu’...”",
+      "translation_quote": "“Alama ya noti ya umbo la noti iliyochapishwa yenye beti nne ya Furaha, Furaha, Tunakuabudu...”"
     }
   ],
+  "finished_at": "2026-12-10T08:25:26+00:00",
   "id": "e0b2e770879d282bbd5e7e0e87556c21",
   "issue_id": "e0ce36a8-9040-4c54-94ea-6db6d0dcd0b7",
   "language": "swa",
@@ -168,7 +195,7 @@
     }
   },
   "protected": false,
-  "quality_score": 94,
+  "quality_score": 97,
   "rejection_reason": "Audit the full candidate against the authoritative English and substantiate each finding",
   "review_attempts": 2,
   "review_model": "gpt-6-luna",
@@ -188,7 +215,7 @@
     "total_reserved_usd": 0.088398,
     "version": 1
   },
-  "status": "in_batch",
+  "status": "complete",
   "translation_attempts": 2,
   "translation_key": "eed2c8bf93aeb5a52905d52c3e22299274130809c8a7fdf4a1b3abc03a373a6b",
   "translation_model_actual": "gpt-6-luna"

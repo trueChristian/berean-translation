@@ -1,0 +1,38 @@
+{
+  "provenance": {
+    "model": "gpt-6-luna",
+    "request_id": "b143da6b-cb71-4de6-9611-7fee701d2a5b",
+    "response_id": "chatcmpl-EtTYAExAuiRef0UQv15xjo0VTCW3c",
+    "usage": {
+      "completion_tokens": 987,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 797,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 16399,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 15296,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 17386
+    }
+  },
+  "received_at": "2026-12-10T08:25:11+00:00",
+  "result": {
+    "findings": [
+      {
+        "location": "Joanne Smith testimony, paragraph beginning “When I was eight years old”",
+        "severity": "minor",
+        "source_quote": "“I remember I was ‘saved’ while in the back of my grandma’s car… For some reason I was sitting on the floor.”",
+        "suggested_fix": "Replace “দাদির গাড়ির পেছনের আসনে” with “দাদির গাড়ির পেছনের অংশে” so the sentence does not say she was sitting on a seat and then on the floor.",
+        "translation_quote": "“ক্যাম্প থেকে বাড়ি ফেরার সময় দাদির গাড়ির পেছনের আসনে ‘পরিত্রাণ পাওয়ার’ কথা মনে আছে। কী কারণে যেন মেঝেতে বসেছিলাম।”"
+      }
+    ],
+    "findings_complete": true,
+    "passed": true,
+    "score": 98
+  }
+}

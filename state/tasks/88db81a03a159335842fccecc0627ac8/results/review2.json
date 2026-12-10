@@ -1,0 +1,45 @@
+{
+  "provenance": {
+    "model": "gpt-6-luna",
+    "request_id": "fc14a1de-8158-4af5-ae6d-b98aed89d71a",
+    "response_id": "chatcmpl-EtTYHd1KzvJFwMJH8W9cyGNn1rll8",
+    "usage": {
+      "completion_tokens": 534,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 387,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 5342,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 4239,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 5876
+    }
+  },
+  "received_at": "2026-12-10T08:25:12+00:00",
+  "result": {
+    "findings": [
+      {
+        "location": "title",
+        "severity": "minor",
+        "source_quote": "The True Way of Turning to God",
+        "suggested_fix": "Den sanna vägen att vända sig till Gud",
+        "translation_quote": "Den sanna vägen till Gud"
+      },
+      {
+        "location": "Sista stycket",
+        "severity": "minor",
+        "source_quote": "is rejected as gross enthusiasm",
+        "suggested_fix": "förkastas som grov svärmiskt entusiasm → förkastas som grov svärmiskt svärmeri",
+        "translation_quote": "förkastas ... som grov svärmiskt entusiasm"
+      }
+    ],
+    "findings_complete": true,
+    "passed": true,
+    "score": 97
+  }
+}

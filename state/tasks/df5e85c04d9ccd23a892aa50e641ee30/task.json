@@ -5,7 +5,6 @@
   "autonomous_recovery": false,
   "base_html_sha256": null,
   "base_metadata_sha256": null,
-  "batch": "00b52d61c52d419a89ab9e0c87359c8d",
   "campaign": "auto-725977ced2a7c5eebc4bb0c3fc8f43fbb49aa118d9149281493c80181b690ca7",
   "created_at": "2026-12-04T11:24:16+00:00",
   "events": [
@@ -68,25 +67,46 @@
         },
         "total_tokens": 15548
       }
+    },
+    {
+      "model": "gpt-6-luna",
+      "stage": "review2",
+      "usage": {
+        "completion_tokens": 725,
+        "completion_tokens_details": {
+          "accepted_prediction_tokens": 0,
+          "audio_tokens": 0,
+          "reasoning_tokens": 512,
+          "rejected_prediction_tokens": 0
+        },
+        "prompt_tokens": 10433,
+        "prompt_tokens_details": {
+          "audio_tokens": 0,
+          "cache_write_tokens": 9330,
+          "cached_tokens": 1100
+        },
+        "total_tokens": 11158
+      }
     }
   ],
   "failure_kind": "structured_response",
   "findings": [
     {
-      "location": "Einleitender Absatz, Absatz zu den fünf Zielen, Absatz zu „Gib mir dein Herz“, Absatz über Lebenspartner, Abschnitt „3. Kaufe Wahrheit“, Abschnitt „7. Gib mir dein Herz“ sowie Titel",
-      "severity": "major",
-      "source_quote": "“A Christ-centered Courtship” / “godly courtship” / “the blessing of a Christ-centered courtship” / “finding a life partner”",
-      "suggested_fix": "Übersetze „courtship“ durchgehend als „Partnersuche“ bzw. „Beziehung zur Ehe“ statt als „Partnerwahl“, die eher den Auswahlakt bezeichnet. Beispielsweise: „Christuszentrierte Partnersuche“ für den Titel und „gottesfürchtige Partnersuche“ für die Reihe.",
-      "translation_quote": "„Eine Christus-zentrierte Partnerwahl“; „gottesfürchtige Partnerwahl“; „einer Christus-zentrierten Partnerwahl“; „die Frage nach einem Lebenspartner“; „Bei der Suche nach einem Lebenspartner“; „Wenn es darum geht, einen Lebenspartner zu finden“; Titel: „Gib mir dein Herz“"
+      "location": "Abschnitt „5. Kaufe Zucht“, Absatz 1",
+      "severity": "minor",
+      "source_quote": "“I’m going to spend time and soul money on getting instruction.”",
+      "suggested_fix": "„Ich werde Zeit und seelische Kraft dafür aufwenden, Unterweisung zu bekommen.“",
+      "translation_quote": "„Ich werde Zeit und seelisches Geld dafür aufwenden, Unterweisung zu bekommen.“"
     },
     {
-      "location": "Abschnitt „4. Kaufe Weisheit.“",
+      "location": "Abschnitt „5. Kaufe Zucht“, Absatz 1",
       "severity": "minor",
-      "source_quote": "“Seek the counsel of God, precept upon precept, and line upon line.”",
-      "suggested_fix": "Ersetze „Satzung um Satzung“ durch eine idiomatische Wiedergabe wie „Weisung um Weisung und Zeile um Zeile“.",
-      "translation_quote": "„Suche den Rat Gottes, Satzung um Satzung und Zeile um Zeile.“"
+      "source_quote": "“If you are willing to die to yourself so you can spring forth in newness of life”",
+      "suggested_fix": "„Wenn du bereit bist, deinem Ich abzusterben, damit neues Leben in dir hervorbrechen kann“",
+      "translation_quote": "„Wenn du bereit bist, dir selbst zu sterben, damit neues Leben in dir hervorbrechen kann“"
     }
   ],
+  "finished_at": "2026-12-10T08:25:26+00:00",
   "id": "df5e85c04d9ccd23a892aa50e641ee30",
   "issue_id": "e0ce36a8-9040-4c54-94ea-6db6d0dcd0b7",
   "language": "deu",
@@ -175,7 +195,7 @@
     }
   },
   "protected": false,
-  "quality_score": 92,
+  "quality_score": 98,
   "rejection_reason": "Audit the full candidate against the authoritative English and substantiate each finding",
   "review_attempts": 2,
   "review_model": "gpt-6-luna",
@@ -195,7 +215,7 @@
     "total_reserved_usd": 0.091175,
     "version": 1
   },
-  "status": "in_batch",
+  "status": "complete",
   "translation_attempts": 2,
   "translation_key": "af774244fbdd8ce2c252f4809af475d03627ed67e251dbf13230ba2e58845bc1",
   "translation_model_actual": "gpt-6-luna"

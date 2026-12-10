@@ -1,0 +1,32 @@
+{
+  "received_at": "2026-12-10T08:25:06+00:00",
+  "response": {
+    "content": "{\"findings\":[{\"location\":\"الفقرة الأولى بعد العنوان «ما لا تعنيه»؛ جملة «لعلنا لو فهمنا...»\",\"severity\":\"minor\",\"source_quote\":\"Perhaps if we understood the depth of this volatile metaphor, we would be offended also.\",\"suggested_fix\":\"لعلنا لو فهمنا عمق هذه الاستعارة المستفزة لاستأينا نحن أيضًا.\",\"translation_quote\":\"لعلنا لو فهمنا عمق هذه الاستعارة المستفزة لاستأينا نحن أيضًا.\"}],\"findings_complete\":true,\"passed\":true,\"score\":99}",
+    "content_bytes": 588,
+    "content_evidence_truncated": false,
+    "content_sha256": "9d02e8b0372d06c6a00961b1639871a00f0dfb256d1edce1f4f98a8964cd1a47",
+    "finish_reason": "stop",
+    "model": "gpt-6-luna",
+    "outcome": "structured_response",
+    "provider_failure": null,
+    "usage": {
+      "completion_tokens": 848,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 708,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 8728,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 7625,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 9576
+    }
+  },
+  "review_attempts": 1,
+  "stage": "review2",
+  "translation_attempts": 2
+}

@@ -5,7 +5,6 @@
   "autonomous_recovery": false,
   "base_html_sha256": null,
   "base_metadata_sha256": null,
-  "batch": "00b52d61c52d419a89ab9e0c87359c8d",
   "campaign": "auto-725977ced2a7c5eebc4bb0c3fc8f43fbb49aa118d9149281493c80181b690ca7",
   "created_at": "2026-12-04T11:24:15+00:00",
   "events": [
@@ -68,25 +67,39 @@
         },
         "total_tokens": 25009
       }
+    },
+    {
+      "model": "gpt-6-luna",
+      "stage": "review2",
+      "usage": {
+        "completion_tokens": 1081,
+        "completion_tokens_details": {
+          "accepted_prediction_tokens": 0,
+          "audio_tokens": 0,
+          "reasoning_tokens": 877,
+          "rejected_prediction_tokens": 0
+        },
+        "prompt_tokens": 16231,
+        "prompt_tokens_details": {
+          "audio_tokens": 0,
+          "cache_write_tokens": 15128,
+          "cached_tokens": 1100
+        },
+        "total_tokens": 17312
+      }
     }
   ],
   "failure_kind": "structured_response",
   "findings": [
     {
-      "location": "Joanne Smith’s testimony, paragraph beginning “Not too long after that”",
-      "severity": "major",
-      "source_quote": "“Anabaptist.”",
-      "suggested_fix": "Replace the quiz result with the standard Urdu transliteration: ’’اینابپٹسٹ۔‘‘",
-      "translation_quote": "’’اینا بپٹسٹ۔‘‘"
-    },
-    {
-      "location": "Kathleen Naylor’s testimony, paragraphs beginning “I spoke to Mark” and “I nearly crumpled to the floor”",
+      "location": "جوآن اسمتھ کی شہادت، آٹھ برس کی عمر میں کیمپ سے گھر واپسی",
       "severity": "minor",
-      "source_quote": "“our daughter Kelsi’s room” / “you and Kelsi take the big room”",
-      "suggested_fix": "Correct the mixed-script name to ’’کیلسi‘‘ → ’’کیلسi‘‘? Use a consistent Urdu transliteration, for example ’’کیلسِی‘‘, in both places.",
-      "translation_quote": "’’اپنی بیٹی کیلسi کے کمرے‘‘ / ’’تم اور کیلسi بڑا کمرہ لے لو‘‘"
+      "source_quote": "“I remember I was ‘saved’ while in the back of my grandma’s car riding home from camp. For some reason I was sitting on the floor.”",
+      "suggested_fix": "پہلے جملے میں ’’پچھلی نشست‘‘ کے بجائے ’’گاڑی کے پچھلے حصے‘‘ لکھیں تاکہ اگلے جملے میں فرش پر بیٹھنے کی بات سے تضاد نہ ہو۔",
+      "translation_quote": "”مجھے یاد ہے کہ کیمپ سے گھر جاتے ہوئے دادی کی گاڑی کی پچھلی نشست میں میری ’نجات ہوئی۔‘ کسی وجہ سے میں فرش پر بیٹھی تھی۔“"
     }
   ],
+  "finished_at": "2026-12-10T08:25:09+00:00",
   "id": "6fa989f19eba02f8e8710ae68aff49b1",
   "issue_id": "e0397047-e2ff-4ec0-bacc-8c286b979f15",
   "language": "urd",
@@ -175,7 +188,7 @@
     }
   },
   "protected": false,
-  "quality_score": 92,
+  "quality_score": 98,
   "rejection_reason": "Audit the full candidate against the authoritative English and substantiate each finding",
   "review_attempts": 2,
   "review_model": "gpt-6-luna",
@@ -195,7 +208,7 @@
     "total_reserved_usd": 0.130438,
     "version": 1
   },
-  "status": "in_batch",
+  "status": "complete",
   "translation_attempts": 2,
   "translation_key": "ad0fa07f54f002dd6cd5e98925cda5b90cdf7634ce3284a13c2559eb8e702758",
   "translation_model_actual": "gpt-6-luna"

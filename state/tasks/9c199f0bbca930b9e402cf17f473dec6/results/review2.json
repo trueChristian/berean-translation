@@ -1,0 +1,38 @@
+{
+  "provenance": {
+    "model": "gpt-6-luna",
+    "request_id": "3351e061-dd3a-4f8b-945c-42433eae96c7",
+    "response_id": "chatcmpl-EtTY86TfrbMpkG2MXbPvU1svWnpHK",
+    "usage": {
+      "completion_tokens": 780,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 668,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 6883,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 5780,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 7663
+    }
+  },
+  "received_at": "2026-12-10T08:25:16+00:00",
+  "result": {
+    "findings": [
+      {
+        "location": "Section 4, paragraph 2",
+        "severity": "minor",
+        "source_quote": "“we were rarely without someone extra in our home”",
+        "suggested_fix": "Replace with “er was bijna altijd iemand extra bij ons thuis” to express that there was usually someone extra in the home.",
+        "translation_quote": "“er was zelden niemand extra bij ons thuis”"
+      }
+    ],
+    "findings_complete": true,
+    "passed": true,
+    "score": 98
+  }
+}

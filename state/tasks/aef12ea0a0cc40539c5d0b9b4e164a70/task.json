@@ -5,7 +5,6 @@
   "autonomous_recovery": false,
   "base_html_sha256": null,
   "base_metadata_sha256": null,
-  "batch": "00b52d61c52d419a89ab9e0c87359c8d",
   "campaign": "auto-725977ced2a7c5eebc4bb0c3fc8f43fbb49aa118d9149281493c80181b690ca7",
   "created_at": "2026-12-04T11:24:15+00:00",
   "events": [
@@ -68,32 +67,31 @@
         },
         "total_tokens": 15006
       }
+    },
+    {
+      "model": "gpt-6-luna",
+      "stage": "review2",
+      "usage": {
+        "completion_tokens": 733,
+        "completion_tokens_details": {
+          "accepted_prediction_tokens": 0,
+          "audio_tokens": 0,
+          "reasoning_tokens": 695,
+          "rejected_prediction_tokens": 0
+        },
+        "prompt_tokens": 9814,
+        "prompt_tokens_details": {
+          "audio_tokens": 0,
+          "cache_write_tokens": 8711,
+          "cached_tokens": 1100
+        },
+        "total_tokens": 10547
+      }
     }
   ],
   "failure_kind": "structured_response",
-  "findings": [
-    {
-      "location": "source.title / translation.title; repeated throughout article and book-title mentions",
-      "severity": "major",
-      "source_quote": "The Birth, Life, and Death of the Bohemian Revival",
-      "suggested_fix": "बोहीमिया के नवजागरण का जन्म, जीवन और मृत्यु (और लेख में इस आंदोलन के लिए “बोहीमियन नवजागरण”); शीर्षक और संबंधित उल्लेखों में “पुनर्जागरण” की जगह “नवजागरण” करें।",
-      "translation_quote": "बोहीमियन पुनर्जागरण का जन्म, जीवन और मृत्यु; बोहीमियन पुनर्जागरण"
-    },
-    {
-      "location": "पैराग्राफ 5",
-      "severity": "major",
-      "source_quote": "Predictably, Huss was eventually burned at the stake.",
-      "suggested_fix": "जैसा कि अनुमान था, अंततः हस को खंभे से बाँधकर जिंदा जला दिया गया।",
-      "translation_quote": "जैसा कि अनुमान था, अंततः हस को सूली पर जला दिया गया।"
-    },
-    {
-      "location": "जॉन हस का उद्धरण",
-      "severity": "major",
-      "source_quote": "“Today you roast a live goose”—the name Huss meant goose in Bohemian—“but within 100 years there will arise a swan that you will not be able to catch nor harm.”",
-      "suggested_fix": "“आज तुम एक जीवित कलहंस को भून रहे हो”—बोहीमियन भाषा में हस नाम का अर्थ कलहंस था—“लेकिन सौ साल के भीतर एक हंस उठेगा, जिसे तुम न पकड़ सकोगे, न नुकसान पहुँचा सकोगे।”",
-      "translation_quote": "“आज तुम एक जीवित हंस को भून रहे हो”—बोहीमियन भाषा में हस नाम का अर्थ हंस था—“लेकिन सौ साल के भीतर एक हंस उठेगा, जिसे तुम न पकड़ सकोगे, न नुकसान पहुँचा सकोगे।”"
-    }
-  ],
+  "findings": [],
+  "finished_at": "2026-12-10T08:25:19+00:00",
   "id": "aef12ea0a0cc40539c5d0b9b4e164a70",
   "issue_id": "e0397047-e2ff-4ec0-bacc-8c286b979f15",
   "language": "hin",
@@ -182,7 +180,7 @@
     }
   },
   "protected": false,
-  "quality_score": 88,
+  "quality_score": 99,
   "rejection_reason": "Audit the full candidate against the authoritative English and substantiate each finding",
   "review_attempts": 2,
   "review_model": "gpt-6-luna",
@@ -202,7 +200,7 @@
     "total_reserved_usd": 0.090485,
     "version": 1
   },
-  "status": "in_batch",
+  "status": "complete",
   "translation_attempts": 2,
   "translation_key": "4cbe2106d7ed6106c78724544bf86ffadbe3f0ff315a23ef8c063e816a84ecbb",
   "translation_model_actual": "gpt-6-luna"

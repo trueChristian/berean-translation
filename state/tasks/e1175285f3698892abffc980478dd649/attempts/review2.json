@@ -1,0 +1,32 @@
+{
+  "received_at": "2026-12-10T08:25:26+00:00",
+  "response": {
+    "content": "{\"findings\":[{\"location\":\"Artikel, alinea ‘Het nieuwe plan’\",\"severity\":\"major\",\"source_quote\":\"‘The Protestants were so happy that they even took down the cross that rested over the very castle where Martin Luther had translated the Bible, and put up a Swastika in its place.’\",\"suggested_fix\":\"‘De protestanten waren zo blij dat ze zelfs het kruis weghaalden dat boven het kasteel hing waar Maarten Luther de Bijbel had vertaald, en er een hakenkruis voor in de plaats zetten.’\",\"translation_quote\":\"‘De protestanten waren zo blij dat ze zelfs het kruis weghaalden dat boven het kasteel hing waar Maarten Luther de Bijbel had vertaald, en er een hakenkruis voor in de plaats zetten.’\"},{\"location\":\"Artikel, alinea ‘Een fris geloof’\",\"severity\":\"major\",\"source_quote\":\"‘The Hutterites’ radical theological and, particularly, their strong economic stance was more than the Nazis would stand for.’\",\"suggested_fix\":\"‘De radicale theologie van de hutterieten en vooral hun uitgesproken economische standpunt gingen de nazi’s te ver.’\",\"translation_quote\":\"‘De radicale theologie van de hutterieten en vooral hun uitgesproken economische standpunt gingen de nazi’s te ver.’\"},{\"location\":\"Artikel, alinea ‘De oorlog eindigt’\",\"severity\":\"major\",\"source_quote\":\"‘Mennonite leaders even repented publically.’\",\"suggested_fix\":\"‘Mennonitische leiders hadden zelfs in het openbaar berouw.’\",\"translation_quote\":\"‘Mennonitische leiders hadden zelfs in het openbaar berouw.’\"}],\"findings_complete\":true,\"passed\":true,\"score\":97}",
+    "content_bytes": 1574,
+    "content_evidence_truncated": false,
+    "content_sha256": "cf38e4e8e9ed5568644382596c9004328ee907acf0f781b2886ca4aefa25b63e",
+    "finish_reason": "stop",
+    "model": "gpt-6-luna",
+    "outcome": "structured_response",
+    "provider_failure": null,
+    "usage": {
+      "completion_tokens": 366,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 0,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 15758,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 14655,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 16124
+    }
+  },
+  "review_attempts": 2,
+  "stage": "review2",
+  "translation_attempts": 2
+}

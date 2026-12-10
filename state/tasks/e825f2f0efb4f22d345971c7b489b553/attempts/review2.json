@@ -1,0 +1,32 @@
+{
+  "received_at": "2026-12-10T08:25:28+00:00",
+  "response": {
+    "content": "{\"findings\":[{\"location\":\"दूसरा उद्धरण, 2 तीमुथियुस 1:5\",\"severity\":\"minor\",\"source_quote\":\"“When I call to remembrance the unfeigned faith that is in thee, which dwelt first in thy Grandmother, Lois; and thy Mother Eunice”\",\"suggested_fix\":\"“मुझे तेरे उस निष्कपट विश्वास की सुधि आती है, जो पहिले तेरी दादी/नानी लोइस और तेरी माता यूनीके में था; और मुझे निश्चय है, कि तुझ में भी है”\",\"translation_quote\":\"“मुझे तेरे उस निष्कपट विश्वास की सुधि आती है, जो पहिले तेरी नानी लोइस और तेरी माता यूनीके में था; और मुझे निश्चय है, कि तुझ में भी है”\"}],\"findings_complete\":true,\"passed\":true,\"score\":99}",
+    "content_bytes": 1056,
+    "content_evidence_truncated": false,
+    "content_sha256": "4045085d1ebd95ed7701a055acc07c11cb1e8b4f6b4957ba7d30364c81a6a4b1",
+    "finish_reason": "stop",
+    "model": "gpt-6-luna",
+    "outcome": "structured_response",
+    "provider_failure": null,
+    "usage": {
+      "completion_tokens": 1159,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 950,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 10679,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 9576,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 11838
+    }
+  },
+  "review_attempts": 2,
+  "stage": "review2",
+  "translation_attempts": 2
+}

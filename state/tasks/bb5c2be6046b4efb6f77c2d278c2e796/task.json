@@ -5,7 +5,6 @@
   "autonomous_recovery": false,
   "base_html_sha256": "250f5f6db3a5ed5564cb2ea338e113498c6ee9bfd012ca76dd04b513fc7c0da6",
   "base_metadata_sha256": "378c302c45de005cf13876749230f3047ab7a408629a92ffb6287c1191090eb1",
-  "batch": "00b52d61c52d419a89ab9e0c87359c8d",
   "campaign": "auto-725977ced2a7c5eebc4bb0c3fc8f43fbb49aa118d9149281493c80181b690ca7",
   "created_at": "2026-12-04T11:24:15+00:00",
   "events": [
@@ -68,18 +67,31 @@
         },
         "total_tokens": 12974
       }
+    },
+    {
+      "model": "gpt-6-luna",
+      "stage": "review2",
+      "usage": {
+        "completion_tokens": 544,
+        "completion_tokens_details": {
+          "accepted_prediction_tokens": 0,
+          "audio_tokens": 0,
+          "reasoning_tokens": 512,
+          "rejected_prediction_tokens": 0
+        },
+        "prompt_tokens": 8811,
+        "prompt_tokens_details": {
+          "audio_tokens": 0,
+          "cache_write_tokens": 7708,
+          "cached_tokens": 1100
+        },
+        "total_tokens": 9355
+      }
     }
   ],
   "failure_kind": "structured_response",
-  "findings": [
-    {
-      "location": "Other Vaccines, first paragraph",
-      "severity": "major",
-      "source_quote": "“they grow the virus, then kill it, and then give small doses of the killed virus to trigger the immune response.”",
-      "suggested_fix": "“ze kweken het virus, doden het vervolgens en dienen daarna kleine doses van het gedode virus toe om de immuunrespons op te wekken.”",
-      "translation_quote": "“ze kweken het virus, doden het vervolgens en dienen daarna kleine doses van het gedode virus toe om de immuunrespons op te wekken. Zo ontstaat immuniteit.”"
-    }
-  ],
+  "findings": [],
+  "finished_at": "2026-12-10T08:25:21+00:00",
   "id": "bb5c2be6046b4efb6f77c2d278c2e796",
   "issue_id": "da792693-72ef-5710-88dc-6b10ec428ba6",
   "language": "nld",
@@ -168,7 +180,7 @@
     }
   },
   "protected": false,
-  "quality_score": 93,
+  "quality_score": 99,
   "rejection_reason": "Audit the full candidate against the authoritative English and substantiate each finding",
   "review_attempts": 2,
   "review_model": "gpt-6-luna",
@@ -188,7 +200,7 @@
     "total_reserved_usd": 0.09045,
     "version": 1
   },
-  "status": "in_batch",
+  "status": "complete",
   "translation_attempts": 2,
   "translation_key": "a7c0aaf0ac2c13272cdc4f617b118d306cdcbffb9b2fb7a743a004cba9080d73",
   "translation_model_actual": "gpt-6-luna"

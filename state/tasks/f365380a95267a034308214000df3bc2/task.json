@@ -5,7 +5,6 @@
   "autonomous_recovery": false,
   "base_html_sha256": null,
   "base_metadata_sha256": null,
-  "batch": "00b52d61c52d419a89ab9e0c87359c8d",
   "campaign": "auto-725977ced2a7c5eebc4bb0c3fc8f43fbb49aa118d9149281493c80181b690ca7",
   "created_at": "2026-12-04T11:24:17+00:00",
   "events": [
@@ -68,32 +67,39 @@
         },
         "total_tokens": 6743
       }
+    },
+    {
+      "model": "gpt-6-luna",
+      "stage": "review2",
+      "usage": {
+        "completion_tokens": 791,
+        "completion_tokens_details": {
+          "accepted_prediction_tokens": 0,
+          "audio_tokens": 0,
+          "reasoning_tokens": 678,
+          "rejected_prediction_tokens": 0
+        },
+        "prompt_tokens": 4702,
+        "prompt_tokens_details": {
+          "audio_tokens": 0,
+          "cache_write_tokens": 3599,
+          "cached_tokens": 1100
+        },
+        "total_tokens": 5493
+      }
     }
   ],
   "failure_kind": "structured_response",
   "findings": [
     {
-      "location": "HTML, paragraph beginning “Hizi hapa ni baadhi ya njia...”",
-      "severity": "major",
-      "source_quote": "“your heart is bleeding for him to rise up”",
-      "suggested_fix": "Replace “moyo wako unamuumiza ukitamani ainuke” with “moyo wako unaumia kwa ajili yake, ukitamani ainuke”.",
-      "translation_quote": "“moyo wako unamuumiza ukitamani ainuke”"
-    },
-    {
-      "location": "HTML, paragraph beginning “Mpende baba/mume...”",
+      "location": "Paragraph 2",
       "severity": "minor",
-      "source_quote": "“God never lies and He never forsakes His own.”",
-      "suggested_fix": "Change “wala hawaachi walio wake” to “wala hawaachi walio wake” is not needed; instead use singular verb agreement: “wala haachi walio wake.”",
-      "translation_quote": "“Mungu hasemi uongo kamwe, wala hawaachi walio wake.”"
-    },
-    {
-      "location": "HTML, paragraph beginning “Acha nyakati hizi za kungoja...”",
-      "severity": "minor",
-      "source_quote": "“Let the dross of your own heart fall away”",
-      "suggested_fix": "Replace “takataka zilizo moyoni mwako ziondoke” with “uchafu ulio moyoni mwako uondoke” to preserve the image of dross being removed.",
-      "translation_quote": "“Acha takataka zilizo moyoni mwako ziondoke”"
+      "source_quote": "He has the heart of your leader and He turns it wherever He will.",
+      "suggested_fix": "Yeye anautawala moyo wa kiongozi wako na huugeuza popote apendapo.",
+      "translation_quote": "Yeye ana moyo wa kiongozi wako na huugeuza popote apendapo."
     }
   ],
+  "finished_at": "2026-12-10T08:25:30+00:00",
   "id": "f365380a95267a034308214000df3bc2",
   "issue_id": "e4a7fc78-9aac-5bb1-9566-12c2a6c03eff",
   "language": "swa",
@@ -182,7 +188,7 @@
     }
   },
   "protected": false,
-  "quality_score": 94,
+  "quality_score": 98,
   "rejection_reason": "Audit the full candidate against the authoritative English and substantiate each finding",
   "review_attempts": 2,
   "review_model": "gpt-6-luna",
@@ -202,7 +208,7 @@
     "total_reserved_usd": 0.087549,
     "version": 1
   },
-  "status": "in_batch",
+  "status": "complete",
   "translation_attempts": 2,
   "translation_key": "09e683aa6249e32e4548aac6a073f838c40d420a9021912d47e76fe52a1fb168",
   "translation_model_actual": "gpt-6-luna"

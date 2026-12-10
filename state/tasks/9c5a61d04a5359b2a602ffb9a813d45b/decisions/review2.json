@@ -1,0 +1,14 @@
+{
+  "findings": [
+    {
+      "location": "조앤 간증, 첫 문단",
+      "severity": "minor",
+      "source_quote": "with my dad and my brother",
+      "suggested_fix": "아버지와 형제와 함께",
+      "translation_quote": "아버지와 오빠와 함께"
+    }
+  ],
+  "outcome": "quality_pass",
+  "reason": null,
+  "stage": "review2"
+}

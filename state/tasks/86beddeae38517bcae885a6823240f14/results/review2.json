@@ -1,0 +1,38 @@
+{
+  "provenance": {
+    "model": "gpt-6-luna",
+    "request_id": "120fc70f-2ef5-4d72-bf86-498d397c4792",
+    "response_id": "chatcmpl-EtTY7B2tSZT1SwB6QQUovxruig2ZU",
+    "usage": {
+      "completion_tokens": 721,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 596,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 4842,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 3739,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 5563
+    }
+  },
+  "received_at": "2026-12-10T08:25:12+00:00",
+  "result": {
+    "findings": [
+      {
+        "location": "HTML, fourth poem stanza",
+        "severity": "major",
+        "source_quote": "“They joyfully conspired to raise / Their ceaseless sacrifice of praise.”",
+        "suggested_fix": "Replace «تآمروا بفرح ليقيموا» with «تعاونوا بفرح ليقيموا» to convey joyful cooperation, not plotting.",
+        "translation_quote": "«تآمروا بفرح ليقيموا»"
+      }
+    ],
+    "findings_complete": true,
+    "passed": false,
+    "score": 92
+  }
+}

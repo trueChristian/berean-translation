@@ -1,0 +1,14 @@
+{
+  "findings": [
+    {
+      "location": "Luke 16 quotation, sentence beginning “Aku berkata kepadamu”",
+      "severity": "major",
+      "source_quote": "“that, when ye fail, they may receive you into everlasting habitations.”",
+      "suggested_fix": "“supaya apabila kamu mati, mereka menyambut kamu ke dalam tempat kediaman yang kekal.”",
+      "translation_quote": "“supaya apabila mamon itu tidak ada lagi, mereka menyambut kamu ke dalam tempat kediaman yang kekal.”"
+    }
+  ],
+  "outcome": "not_ready",
+  "reason": "Final review failed; a recovery continuation must pass admission",
+  "stage": "terminal"
+}

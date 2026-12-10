@@ -5,7 +5,6 @@
   "autonomous_recovery": false,
   "base_html_sha256": null,
   "base_metadata_sha256": null,
-  "batch": "00b52d61c52d419a89ab9e0c87359c8d",
   "campaign": "auto-725977ced2a7c5eebc4bb0c3fc8f43fbb49aa118d9149281493c80181b690ca7",
   "created_at": "2026-12-04T11:24:16+00:00",
   "events": [
@@ -68,32 +67,39 @@
         },
         "total_tokens": 23674
       }
+    },
+    {
+      "model": "gpt-6-luna",
+      "stage": "review2",
+      "usage": {
+        "completion_tokens": 1031,
+        "completion_tokens_details": {
+          "accepted_prediction_tokens": 0,
+          "audio_tokens": 0,
+          "reasoning_tokens": 847,
+          "rejected_prediction_tokens": 0
+        },
+        "prompt_tokens": 15765,
+        "prompt_tokens_details": {
+          "audio_tokens": 0,
+          "cache_write_tokens": 14662,
+          "cached_tokens": 1100
+        },
+        "total_tokens": 16796
+      }
     }
   ],
   "failure_kind": "structured_response",
   "findings": [
     {
-      "location": "Bildunterschrift zum Bild der Fernheim-Kolonie",
-      "severity": "major",
-      "source_quote": "Gemeinnutz vor Eigennutz! (Roughly translated, “Community before self-interest.”)",
-      "suggested_fix": "Die Bildunterschrift um die fehlende Übersetzung ergänzen: „(sinngemäß übersetzt: ‚Gemeinschaftsnutzen vor Eigennutz.‘)“",
-      "translation_quote": "Gemeinnutz vor Eigennutz!"
-    },
-    {
-      "location": "Fußnote 17",
-      "severity": "major",
-      "source_quote": "“Emil Händiges offered his public repentance at the Fourth Mennonite World Conference in 1948.”",
-      "suggested_fix": "„Emil Händiges tat 1948 auf der Vierten Mennonitischen Weltkonferenz öffentlich Buße.“",
-      "translation_quote": "„Emil Händiges bekannte sich 1948 auf der Vierten Mennonitischen Weltkonferenz öffentlich schuldig.“"
-    },
-    {
-      "location": "Bildunterschrift zum Bild der Koppelschließe",
+      "location": "Abschnitt „Wie konnte das den Mennoniten passieren?“, Absatz 1",
       "severity": "minor",
-      "source_quote": "Nazi belt buckle",
-      "suggested_fix": "„Koppelschließe eines Nazi-Soldaten, mit der Aufschrift ‚Gott mit uns‘.“",
-      "translation_quote": "Eine Koppelschließe der Wehrmacht mit der Aufschrift „Gott mit uns“."
+      "source_quote": "the decree of separation from the world and shunning of earthly government that was espoused by the early Anabaptists in the words of the Schleitheim Confession of 1527",
+      "suggested_fix": "„… das die frühen Täufer in der Schleitheimer Bekenntnis von 1527 verkündeten.“ → „… das die frühen Täufer im Schleitheimer Bekenntnis von 1527 verkündeten.“",
+      "translation_quote": "„… das die frühen Täufer in der Schleitheimer Bekenntnis von 1527 verkündeten.“"
     }
   ],
+  "finished_at": "2026-12-10T08:25:28+00:00",
   "id": "ebd733c3e3bd0d3a3a57865acc4fd39e",
   "issue_id": "e4a7fc78-9aac-5bb1-9566-12c2a6c03eff",
   "language": "deu",
@@ -182,7 +188,7 @@
     }
   },
   "protected": false,
-  "quality_score": 91,
+  "quality_score": 98,
   "rejection_reason": "Audit the full candidate against the authoritative English and substantiate each finding",
   "review_attempts": 2,
   "review_model": "gpt-6-luna",
@@ -202,7 +208,7 @@
     "total_reserved_usd": 0.131303,
     "version": 1
   },
-  "status": "in_batch",
+  "status": "complete",
   "translation_attempts": 2,
   "translation_key": "8d9b2a68e401317ae9b11bb9855c37ee873f71da87c03b3dd1d5255fa10c922c",
   "translation_model_actual": "gpt-6-luna"

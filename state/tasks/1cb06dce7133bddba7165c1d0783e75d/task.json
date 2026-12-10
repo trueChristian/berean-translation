@@ -5,7 +5,6 @@
   "autonomous_recovery": false,
   "base_html_sha256": null,
   "base_metadata_sha256": null,
-  "batch": "00b52d61c52d419a89ab9e0c87359c8d",
   "campaign": "auto-725977ced2a7c5eebc4bb0c3fc8f43fbb49aa118d9149281493c80181b690ca7",
   "created_at": "2026-12-04T11:24:16+00:00",
   "events": [
@@ -68,18 +67,31 @@
         },
         "total_tokens": 12991
       }
+    },
+    {
+      "model": "gpt-6-luna",
+      "stage": "review2",
+      "usage": {
+        "completion_tokens": 510,
+        "completion_tokens_details": {
+          "accepted_prediction_tokens": 0,
+          "audio_tokens": 0,
+          "reasoning_tokens": 478,
+          "rejected_prediction_tokens": 0
+        },
+        "prompt_tokens": 8843,
+        "prompt_tokens_details": {
+          "audio_tokens": 0,
+          "cache_write_tokens": 7740,
+          "cached_tokens": 1100
+        },
+        "total_tokens": 9353
+      }
     }
   ],
   "failure_kind": "structured_response",
-  "findings": [
-    {
-      "location": "Reflexiones finales, último párrafo",
-      "severity": "major",
-      "source_quote": "“so that what is lame . . . may be healed” (Hebrews 12:12–13 ESV)",
-      "suggested_fix": "Reemplace «para que lo cojo no se salga del camino, sino que sea sanado» por «para que lo cojo... sea sanado», conservando la elipsis del original sin añadir una idea ajena al pasaje citado.",
-      "translation_quote": "«para que lo cojo no se salga del camino, sino que sea sanado» (Hebreos 12:12–13 ESV)"
-    }
-  ],
+  "findings": [],
+  "finished_at": "2026-12-10T08:24:57+00:00",
   "id": "1cb06dce7133bddba7165c1d0783e75d",
   "issue_id": "e0ce36a8-9040-4c54-94ea-6db6d0dcd0b7",
   "language": "spa",
@@ -168,7 +180,7 @@
     }
   },
   "protected": false,
-  "quality_score": 92,
+  "quality_score": 100,
   "rejection_reason": "Audit the full candidate against the authoritative English and substantiate each finding",
   "review_attempts": 2,
   "review_model": "gpt-6-luna",
@@ -188,7 +200,7 @@
     "total_reserved_usd": 0.090565,
     "version": 1
   },
-  "status": "in_batch",
+  "status": "complete",
   "translation_attempts": 2,
   "translation_key": "05dc265d1e71f29b3b089f643c5ee4e5466aa05c785e5b2fed3eaa2b0d050bc5",
   "translation_model_actual": "gpt-6-luna"

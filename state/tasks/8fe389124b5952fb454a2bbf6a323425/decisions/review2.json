@@ -1,0 +1,14 @@
+{
+  "findings": [
+    {
+      "location": "दूसरा अनुच्छेद",
+      "severity": "major",
+      "source_quote": "that ratio may bounce up to 10 (or even 20) to 1.",
+      "suggested_fix": "अनुपात 1 के मुकाबले 10 (या यहाँ तक कि 20) तक बढ़ सकता है।",
+      "translation_quote": "तो यह अनुपात बढ़कर 10 (या यहाँ तक कि 20) के मुकाबले 1 हो सकता है।"
+    }
+  ],
+  "outcome": "quality_rejection",
+  "reason": null,
+  "stage": "review2"
+}

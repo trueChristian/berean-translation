@@ -1,0 +1,14 @@
+{
+  "findings": [
+    {
+      "location": "HTML, Part 1, first paragraph",
+      "severity": "major",
+      "source_quote": "Only “odd” girls with “queer dispositions” didn’t marry.",
+      "suggested_fix": "الفتيات «الغريبات» ذوات «الميول الشاذة» وحدهنّ هنّ اللواتي لم يتزوجن.",
+      "translation_quote": "لم تكن تتزوج إلا الفتيات «الغريبات» ذوات «الميول الشاذة»."
+    }
+  ],
+  "outcome": "not_ready",
+  "reason": "Final review failed; a recovery continuation must pass admission",
+  "stage": "terminal"
+}

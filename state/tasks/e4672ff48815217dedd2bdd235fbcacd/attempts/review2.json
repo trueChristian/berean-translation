@@ -1,0 +1,32 @@
+{
+  "received_at": "2026-12-10T08:25:27+00:00",
+  "response": {
+    "content": "{\"findings\":[{\"location\":\"Абзац о гонениях в Германии и соглашении с Екатериной Великой\",\"severity\":\"minor\",\"source_quote\":\"“He has patiently continued to strive with these people”\",\"suggested_fix\":\"«Он терпеливо продолжает взывать к этим людям»\",\"translation_quote\":\"«Он терпеливо продолжает бороться за этих людей»\"},{\"location\":\"Абзац о молодых людях из меннонитских церквей\",\"severity\":\"minor\",\"source_quote\":\"“sowing wild oats”\",\"suggested_fix\":\"Заменить буквальную кальку на понятное русское выражение, например: «гулять напропалую в молодости».\",\"translation_quote\":\"«посев дикого овса»\"}],\"findings_complete\":true,\"passed\":true,\"score\":98}",
+    "content_bytes": 931,
+    "content_evidence_truncated": false,
+    "content_sha256": "fa8a693d5b3221a05cf559a6395ce2077b610aaea7b34b09db4449c5b6bf1ab8",
+    "finish_reason": "stop",
+    "model": "gpt-6-luna",
+    "outcome": "structured_response",
+    "provider_failure": null,
+    "usage": {
+      "completion_tokens": 1076,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 886,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 6901,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 5798,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 7977
+    }
+  },
+  "review_attempts": 2,
+  "stage": "review2",
+  "translation_attempts": 2
+}

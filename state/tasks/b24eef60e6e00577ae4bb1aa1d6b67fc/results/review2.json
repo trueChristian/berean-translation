@@ -1,0 +1,38 @@
+{
+  "provenance": {
+    "model": "gpt-6-luna",
+    "request_id": "280bb614-cf0f-4f65-9097-2dfd2a9dad72",
+    "response_id": "chatcmpl-EtTZX6nZQ2vSaCVkPpqedGfifpDzN",
+    "usage": {
+      "completion_tokens": 633,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 504,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 5018,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 3915,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 5651
+    }
+  },
+  "received_at": "2026-12-10T08:25:19+00:00",
+  "result": {
+    "findings": [
+      {
+        "location": "Paragraph 12",
+        "severity": "minor",
+        "source_quote": "and would have none of His salvation",
+        "suggested_fix": "Por isso crucificaram seu querido Redentor e rejeitaram por completo a salvação que ele oferecia, pois ela consistia inteiramente numa mudança de sua natureza...",
+        "translation_quote": "Por isso crucificaram seu querido Redentor e não quiseram nenhuma de sua salvação, pois ela consistia inteiramente numa mudança de sua natureza..."
+      }
+    ],
+    "findings_complete": true,
+    "passed": true,
+    "score": 98
+  }
+}

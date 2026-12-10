@@ -1,0 +1,21 @@
+{
+  "findings": [
+    {
+      "location": "Paragraph beginning «Η εκκλησία των Μεννονιτών στην Ολλανδία…»",
+      "severity": "minor",
+      "source_quote": "“diluted the German Mennonites—almost completely—into mainline society.”",
+      "suggested_fix": "Replace «μέσα στην κοινωνία των καθιερωμένων εκκλησιών» with «μέσα στην κυρίαρχη κοινωνία» to convey integration into mainstream society, not specifically established churches.",
+      "translation_quote": "«αραίωσαν σταδιακά τους Γερμανούς Μεννονίτες—σχεδόν ολοκληρωτικά—μέσα στην κοινωνία των καθιερωμένων εκκλησιών»"
+    },
+    {
+      "location": "Paragraph beginning «Μετά τον Α΄ Παγκόσμιο Πόλεμο οι συνθήκες…»",
+      "severity": "minor",
+      "source_quote": "“The penalties placed on the German people by America and their allies crippled the economic stability of Germany.”",
+      "suggested_fix": "Consider «κατέστρεψαν» or «παρέλυσαν» instead of «κλόνισαν» to retain the force of “crippled.”",
+      "translation_quote": "«Οι κυρώσεις που επέβαλαν οι Ηνωμένες Πολιτείες και οι σύμμαχοί τους στον γερμανικό λαό κλόνισαν την οικονομική σταθερότητα της Γερμανίας.»"
+    }
+  ],
+  "outcome": "quality_pass",
+  "reason": null,
+  "stage": "review2"
+}

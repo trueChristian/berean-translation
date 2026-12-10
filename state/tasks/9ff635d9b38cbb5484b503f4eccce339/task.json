@@ -5,7 +5,6 @@
   "autonomous_recovery": false,
   "base_html_sha256": null,
   "base_metadata_sha256": null,
-  "batch": "00b52d61c52d419a89ab9e0c87359c8d",
   "campaign": "auto-725977ced2a7c5eebc4bb0c3fc8f43fbb49aa118d9149281493c80181b690ca7",
   "created_at": "2026-12-04T11:24:16+00:00",
   "events": [
@@ -68,32 +67,31 @@
         },
         "total_tokens": 17603
       }
+    },
+    {
+      "model": "gpt-6-luna",
+      "stage": "review2",
+      "usage": {
+        "completion_tokens": 854,
+        "completion_tokens_details": {
+          "accepted_prediction_tokens": 0,
+          "audio_tokens": 0,
+          "reasoning_tokens": 816,
+          "rejected_prediction_tokens": 0
+        },
+        "prompt_tokens": 11416,
+        "prompt_tokens_details": {
+          "audio_tokens": 0,
+          "cache_write_tokens": 10313,
+          "cached_tokens": 1100
+        },
+        "total_tokens": 12270
+      }
     }
   ],
   "failure_kind": "structured_response",
-  "findings": [
-    {
-      "location": "Article opening; paragraph beginning “Give me thine heart”; paragraph beginning “My child, give me thine heart.”",
-      "severity": "major",
-      "source_quote": "“A Christ-centered Courtship”; “the blessing of a Christ-centered courtship”; “this Godly Courtship series”",
-      "suggested_fix": "ہر جگہ “معاشرت” کی جگہ قبل از ازدواج رشتہ سازی/تعلق کے معنی کا لفظ لائیں، مثلاً: “مسیح پر مرکوز رشتہ سازی”؛ متعلقہ جملوں میں “خدا ترس رشتہ سازی کا سلسلہ” استعمال کریں۔",
-      "translation_quote": "“مسیح مرکزانہ معاشرت”; “مسیح مرکزانہ معاشرت کی برکت”; “خدا ترس معاشرت کا سلسلہ”"
-    },
-    {
-      "location": "“2۔ اپنی ماں کو حقیر نہ جانو” کے تحت، ماں کی قربانیوں والا پیراگراف",
-      "severity": "major",
-      "source_quote": "“She may not be skipping and running around anymore because she gave her life to you!”",
-      "suggested_fix": "اسے یوں درست کریں: “شاید اب وہ اچھلتی کودتی اور ادھر ادھر نہیں دوڑتی، کیونکہ اس نے اپنی زندگی تمہیں دے دی!”",
-      "translation_quote": "“شاید اب وہ اچھلتی کودتی اور ادھر ادھر دوڑتی پھرے، کیونکہ اس نے اپنی زندگی تمہیں دے دی!”"
-    },
-    {
-      "location": "امثال 23:22 کا اقتباس، “1۔ اپنے باپ کی بات سنو” کے آغاز میں",
-      "severity": "minor",
-      "source_quote": "“Hearken unto thy father that begat thee”",
-      "suggested_fix": "“اپنے اُس باپ کی بات سن جس نے تجھے جنا” (یا اسی مفہوم کی رواں عبارت) لکھیں۔",
-      "translation_quote": "“اپنے باپ کی بات سن جو تیرا باپ ہے”"
-    }
-  ],
+  "findings": [],
+  "finished_at": "2026-12-10T08:25:16+00:00",
   "id": "9ff635d9b38cbb5484b503f4eccce339",
   "issue_id": "e0ce36a8-9040-4c54-94ea-6db6d0dcd0b7",
   "language": "urd",
@@ -182,7 +180,7 @@
     }
   },
   "protected": false,
-  "quality_score": 88,
+  "quality_score": 98,
   "rejection_reason": "Audit the full candidate against the authoritative English and substantiate each finding",
   "review_attempts": 2,
   "review_model": "gpt-6-luna",
@@ -202,7 +200,7 @@
     "total_reserved_usd": 0.091183,
     "version": 1
   },
-  "status": "in_batch",
+  "status": "complete",
   "translation_attempts": 2,
   "translation_key": "af774244fbdd8ce2c252f4809af475d03627ed67e251dbf13230ba2e58845bc1",
   "translation_model_actual": "gpt-6-luna"

@@ -5,7 +5,6 @@
   "autonomous_recovery": false,
   "base_html_sha256": null,
   "base_metadata_sha256": null,
-  "batch": "00b52d61c52d419a89ab9e0c87359c8d",
   "campaign": "auto-725977ced2a7c5eebc4bb0c3fc8f43fbb49aa118d9149281493c80181b690ca7",
   "created_at": "2026-12-04T11:24:17+00:00",
   "events": [
@@ -48,18 +47,39 @@
         },
         "total_tokens": 12409
       }
+    },
+    {
+      "model": "gpt-6-luna",
+      "stage": "review2",
+      "usage": {
+        "completion_tokens": 861,
+        "completion_tokens_details": {
+          "accepted_prediction_tokens": 0,
+          "audio_tokens": 0,
+          "reasoning_tokens": 739,
+          "rejected_prediction_tokens": 0
+        },
+        "prompt_tokens": 8424,
+        "prompt_tokens_details": {
+          "audio_tokens": 0,
+          "cache_write_tokens": 7321,
+          "cached_tokens": 1100
+        },
+        "total_tokens": 9285
+      }
     }
   ],
   "failure_kind": "structured_response",
   "findings": [
     {
-      "location": "HTML/metadata contract",
-      "severity": "critical",
-      "source_quote": "",
-      "suggested_fix": "HTML structure, IDs, links, or immutable attributes changed; first difference at signature[101]: source /article[1]/p[17]/em[1]/u[4] ('start', 'u', ()); translation /article[1]/p[17]/em[1] ('end', 'em')",
-      "translation_quote": ""
+      "location": "Абзац с заключительной цитатой брата Дейла об искушении Христа",
+      "severity": "minor",
+      "source_quote": "“Does it perfect holiness in the fear of God?”",
+      "suggested_fix": "«Помогает ли это достичь святости в страхе Божьем?»",
+      "translation_quote": "«Совершает ли это святость в страхе Божьем?»"
     }
   ],
+  "finished_at": "2026-12-10T08:25:05+00:00",
   "id": "5b3edf274ae7a7794fe6e5c28ccd6877",
   "issue_id": "e782e138-2ae7-4159-adcb-8df536c52447",
   "language": "rus",
@@ -148,9 +168,11 @@
     }
   },
   "protected": false,
+  "quality_score": 98,
   "rejection_reason": "Audit the full candidate against the authoritative English and substantiate each finding",
   "review_attempts": 1,
   "review_model": "gpt-6-luna",
+  "review_model_actual": "gpt-6-luna",
   "source_snapshot": "state/sources/def553e09d6550f9956d488ea60b2c2f979cde290e40eba94ee730be6c1b8dc4.json",
   "stage": "review2",
   "stage_budget": {
@@ -166,7 +188,7 @@
     "total_reserved_usd": 0.08983,
     "version": 1
   },
-  "status": "in_batch",
+  "status": "complete",
   "translation_attempts": 2,
   "translation_key": "e22db095bb2ac3f790fe96b6354d8ce4fe9daf4998bdc7ca6f82521927cdab4d",
   "translation_model_actual": "gpt-6-luna"

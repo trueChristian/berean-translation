@@ -1,0 +1,38 @@
+{
+  "provenance": {
+    "model": "gpt-6-luna",
+    "request_id": "7bb8be01-4a1b-452a-9b54-a321b0ee6457",
+    "response_id": "chatcmpl-EtTYMzpbJYNzoGsvSQAUocX2Tk3AF",
+    "usage": {
+      "completion_tokens": 607,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 512,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 1757,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 654,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 2364
+    }
+  },
+  "received_at": "2026-12-10T08:25:04+00:00",
+  "result": {
+    "findings": [
+      {
+        "location": "HTML, الفقرة الثانية من الاقتباس",
+        "severity": "minor",
+        "source_quote": "Christian scholarship is the Church’s prodigious invention",
+        "suggested_fix": "«الدراسات المسيحية» اختراع الكنيسة الهائل",
+        "translation_quote": "فالعلم المسيحي اختراع الكنيسة الهائل"
+      }
+    ],
+    "findings_complete": true,
+    "passed": true,
+    "score": 98
+  }
+}

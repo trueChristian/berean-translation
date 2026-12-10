@@ -1,0 +1,21 @@
+{
+  "findings": [
+    {
+      "location": "Article, question list, item 6",
+      "severity": "minor",
+      "source_quote": "Do you struggle with unhealthy eating habits?",
+      "suggested_fix": "Вам трудно справляться с нездоровыми привычками в питании?",
+      "translation_quote": "Вам трудно отказаться от нездоровых привычек в питании?"
+    },
+    {
+      "location": "Article, Comparison section",
+      "severity": "minor",
+      "source_quote": "our desire for human reassurance and acceptance",
+      "suggested_fix": "наше желание получить поддержку и принятие от людей",
+      "translation_quote": "наше желание человеческого одобрения и принятия"
+    }
+  ],
+  "outcome": "quality_pass",
+  "reason": null,
+  "stage": "review2"
+}

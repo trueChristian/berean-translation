@@ -1,0 +1,32 @@
+{
+  "received_at": "2026-12-10T08:25:21+00:00",
+  "response": {
+    "content": "{\"findings\":[{\"location\":\"Article, question list, item 6\",\"severity\":\"minor\",\"source_quote\":\"Do you struggle with unhealthy eating habits?\",\"suggested_fix\":\"Вам трудно справляться с нездоровыми привычками в питании?\",\"translation_quote\":\"Вам трудно отказаться от нездоровых привычек в питании?\"},{\"location\":\"Article, Comparison section\",\"severity\":\"minor\",\"source_quote\":\"our desire for human reassurance and acceptance\",\"suggested_fix\":\"наше желание получить поддержку и принятие от людей\",\"translation_quote\":\"наше желание человеческого одобрения и принятия\"}],\"findings_complete\":true,\"passed\":true,\"score\":98}",
+    "content_bytes": 797,
+    "content_evidence_truncated": false,
+    "content_sha256": "fdacf355bb2ea3698ed2b39cd87596afbb12740680dcc47dcfbf0c98b29c883b",
+    "finish_reason": "stop",
+    "model": "gpt-6-luna",
+    "outcome": "structured_response",
+    "provider_failure": null,
+    "usage": {
+      "completion_tokens": 819,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 663,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 6806,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 5703,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 7625
+    }
+  },
+  "review_attempts": 2,
+  "stage": "review2",
+  "translation_attempts": 2
+}

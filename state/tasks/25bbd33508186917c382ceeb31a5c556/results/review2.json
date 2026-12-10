@@ -1,0 +1,38 @@
+{
+  "provenance": {
+    "model": "gpt-6-luna",
+    "request_id": "20920b06-6338-4ab3-ab3d-3ca1bee3f3f5",
+    "response_id": "chatcmpl-EtTYQRMOwuwX0vH36d4gmTkAe7KwI",
+    "usage": {
+      "completion_tokens": 576,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 477,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 5038,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 3935,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 5614
+    }
+  },
+  "received_at": "2026-12-10T08:24:58+00:00",
+  "result": {
+    "findings": [
+      {
+        "location": "HTML, párrafo 3",
+        "severity": "minor",
+        "source_quote": "Let this be your Christianity, your church, and your religion.",
+        "suggested_fix": "Que este sea tu cristianismo, tu iglesia y tu religión.",
+        "translation_quote": "Que esta sea tu cristiandad, tu iglesia y tu religión."
+      }
+    ],
+    "findings_complete": true,
+    "passed": true,
+    "score": 98
+  }
+}

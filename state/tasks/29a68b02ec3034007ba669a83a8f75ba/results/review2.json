@@ -1,0 +1,38 @@
+{
+  "provenance": {
+    "model": "gpt-6-luna",
+    "request_id": "352af7fa-c5ad-42e5-a46f-411911a91faa",
+    "response_id": "chatcmpl-EtTY1y7k4WzP3XH67OxOgRo6Kl1Tc",
+    "usage": {
+      "completion_tokens": 768,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 648,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 5148,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 4045,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 5916
+    }
+  },
+  "received_at": "2026-12-10T08:24:59+00:00",
+  "result": {
+    "findings": [
+      {
+        "location": "Alinea 6",
+        "severity": "major",
+        "source_quote": "There all self is denied and obliged to leave.",
+        "suggested_fix": "Vervang ‘alle eigenbelang wordt afgewezen en moet het wijken’ door ‘het eigen ik wordt daar geheel verloochend en moet wijken’.",
+        "translation_quote": "wordt alle eigenbelang afgewezen en moet het wijken."
+      }
+    ],
+    "findings_complete": true,
+    "passed": false,
+    "score": 94
+  }
+}

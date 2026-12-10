@@ -1,0 +1,32 @@
+{
+  "received_at": "2026-12-10T08:25:12+00:00",
+  "response": {
+    "content": "{\"findings\":[{\"location\":\"HTML, fourth poem stanza\",\"severity\":\"major\",\"source_quote\":\"“They joyfully conspired to raise / Their ceaseless sacrifice of praise.”\",\"suggested_fix\":\"Replace «تآمروا بفرح ليقيموا» with «تعاونوا بفرح ليقيموا» to convey joyful cooperation, not plotting.\",\"translation_quote\":\"«تآمروا بفرح ليقيموا»\"}],\"findings_complete\":true,\"passed\":false,\"score\":92}",
+    "content_bytes": 441,
+    "content_evidence_truncated": false,
+    "content_sha256": "08b6a26d034b4c0e34ac008e5d1bd3d81b5e59e71793308feaa3d72f53683fa6",
+    "finish_reason": "stop",
+    "model": "gpt-6-luna",
+    "outcome": "structured_response",
+    "provider_failure": null,
+    "usage": {
+      "completion_tokens": 721,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 596,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 4842,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 3739,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 5563
+    }
+  },
+  "review_attempts": 2,
+  "stage": "review2",
+  "translation_attempts": 2
+}

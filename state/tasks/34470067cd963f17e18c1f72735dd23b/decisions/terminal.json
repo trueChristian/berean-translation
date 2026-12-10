@@ -1,0 +1,21 @@
+{
+  "findings": [
+    {
+      "location": "Psalm 103:2–5 quotation",
+      "severity": "minor",
+      "source_quote": "who redeemeth thy life from destruction",
+      "suggested_fix": "”han räddar ditt liv från fördärvet”",
+      "translation_quote": "han räddar ditt liv från graven"
+    },
+    {
+      "location": "Matthew 26:26–28 quotation",
+      "severity": "minor",
+      "source_quote": "this is my blood of the new testament",
+      "suggested_fix": "”Detta är det nya förbundets blod”",
+      "translation_quote": "Detta är mitt förbundsblod"
+    }
+  ],
+  "outcome": "complete",
+  "reason": null,
+  "stage": "terminal"
+}

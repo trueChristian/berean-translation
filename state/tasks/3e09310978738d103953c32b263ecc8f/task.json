@@ -5,7 +5,6 @@
   "autonomous_recovery": false,
   "base_html_sha256": null,
   "base_metadata_sha256": null,
-  "batch": "00b52d61c52d419a89ab9e0c87359c8d",
   "campaign": "auto-725977ced2a7c5eebc4bb0c3fc8f43fbb49aa118d9149281493c80181b690ca7",
   "created_at": "2026-12-04T11:24:17+00:00",
   "events": [
@@ -68,32 +67,31 @@
         },
         "total_tokens": 6457
       }
+    },
+    {
+      "model": "gpt-6-luna",
+      "stage": "review2",
+      "usage": {
+        "completion_tokens": 399,
+        "completion_tokens_details": {
+          "accepted_prediction_tokens": 0,
+          "audio_tokens": 0,
+          "reasoning_tokens": 367,
+          "rejected_prediction_tokens": 0
+        },
+        "prompt_tokens": 4642,
+        "prompt_tokens_details": {
+          "audio_tokens": 0,
+          "cache_write_tokens": 3539,
+          "cached_tokens": 1100
+        },
+        "total_tokens": 5041
+      }
     }
   ],
   "failure_kind": "structured_response",
-  "findings": [
-    {
-      "location": "الفقرة التي تبدأ «أحبي الأب أو الزوج»",
-      "severity": "major",
-      "source_quote": "Love the father/husband God placed over you.",
-      "suggested_fix": "أحبي الأب أو الزوج الذي وضعه الله فوقكِ.",
-      "translation_quote": "أحبي الأب أو الزوج الذي أقامه الله عليكِ."
-    },
-    {
-      "location": "الفقرة التي تبدأ «اجعلي أوقات الانتظار»",
-      "severity": "major",
-      "source_quote": "Let the dross of your own heart fall away",
-      "suggested_fix": "دعي زغل قلبكِ أنتِ يتلاشى",
-      "translation_quote": "دعي خبث قلبكِ يتلاشى"
-    },
-    {
-      "location": "الفقرة التي تبدأ «نعم، في الواقع»",
-      "severity": "major",
-      "source_quote": "There will be a never-ending desire to have him step up to the plate",
-      "suggested_fix": "وستظل هناك رغبة لا تنتهي في أن ينهض ويتحمل مسؤولياته",
-      "translation_quote": "وستظل الرغبة في أن ينهض ويتحمل مسؤوليته بلا نهاية"
-    }
-  ],
+  "findings": [],
+  "finished_at": "2026-12-10T08:25:01+00:00",
   "id": "3e09310978738d103953c32b263ecc8f",
   "issue_id": "e4a7fc78-9aac-5bb1-9566-12c2a6c03eff",
   "language": "ara",
@@ -182,7 +180,7 @@
     }
   },
   "protected": false,
-  "quality_score": 92,
+  "quality_score": 100,
   "rejection_reason": "Audit the full candidate against the authoritative English and substantiate each finding",
   "review_attempts": 2,
   "review_model": "gpt-6-luna",
@@ -202,7 +200,7 @@
     "total_reserved_usd": 0.087558,
     "version": 1
   },
-  "status": "in_batch",
+  "status": "complete",
   "translation_attempts": 2,
   "translation_key": "09e683aa6249e32e4548aac6a073f838c40d420a9021912d47e76fe52a1fb168",
   "translation_model_actual": "gpt-6-luna"

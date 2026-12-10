@@ -1,0 +1,21 @@
+{
+  "findings": [
+    {
+      "location": "Абзац 10",
+      "severity": "major",
+      "source_quote": "His renunciation of the spirit, wisdom, and honors of this world",
+      "suggested_fix": "Его отречение от духа, мудрости и почестей этого мира",
+      "translation_quote": "Его отречение от духа, мудрости и почестей этого мира"
+    },
+    {
+      "location": "Абзац 14",
+      "severity": "major",
+      "source_quote": "a Christ within us, an inward Savior raising a birth of His own nature, life, and Spirit within us is rejected as gross enthusiasm.",
+      "suggested_fix": "Христа внутри нас — внутреннего Спасителя, рождающего в нас Свою природу, жизнь и Дух, — отвергают как крайний религиозный энтузиазм.",
+      "translation_quote": "Христа внутри нас — внутреннего Спасителя, рождающего в нас Свою природу, жизнь и Дух, — отвергают как вопиющее фанатическое заблуждение."
+    }
+  ],
+  "outcome": "quality_rejection",
+  "reason": null,
+  "stage": "review2"
+}

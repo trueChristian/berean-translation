@@ -1,0 +1,32 @@
+{
+  "received_at": "2026-12-10T08:25:16+00:00",
+  "response": {
+    "content": "{\"findings\":[{\"location\":\"조앤 간증, 첫 문단\",\"severity\":\"minor\",\"source_quote\":\"with my dad and my brother\",\"suggested_fix\":\"아버지와 형제와 함께\",\"translation_quote\":\"아버지와 오빠와 함께\"}],\"findings_complete\":true,\"passed\":true,\"score\":99}",
+    "content_bytes": 268,
+    "content_evidence_truncated": false,
+    "content_sha256": "f133b518627cdde231c742d7ad8697d8f3f1dba15a54d956807fd6900e9fd06a",
+    "finish_reason": "stop",
+    "model": "gpt-6-luna",
+    "outcome": "structured_response",
+    "provider_failure": null,
+    "usage": {
+      "completion_tokens": 1167,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 1072,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 15931,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 14828,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 17098
+    }
+  },
+  "review_attempts": 2,
+  "stage": "review2",
+  "translation_attempts": 2
+}

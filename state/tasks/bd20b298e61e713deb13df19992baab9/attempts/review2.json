@@ -1,0 +1,32 @@
+{
+  "received_at": "2026-12-10T08:25:21+00:00",
+  "response": {
+    "content": "{\"findings\":[{\"location\":\"Teaching hymns and songs to preschoolers, paragraph beginning “I started to think about that”\",\"severity\":\"minor\",\"source_quote\":\"“We do have a singing time in the evening while I am finishing making supper.”\",\"suggested_fix\":\"“傍晚我还在做晚饭时，我们确实会安排一段唱歌时间。”\",\"translation_quote\":\"“傍晚我做完晚饭时，我们确实会安排一段唱歌时间。”\"},{\"location\":\"First section, paragraph beginning “This is not always easy”\",\"severity\":\"minor\",\"source_quote\":\"“God gives grace through my feeble effort”\",\"suggested_fix\":\"“但上帝借着我微弱的努力赐下恩典”\",\"translation_quote\":\"“但上帝因我微弱的努力赐下恩典”\"}],\"findings_complete\":true,\"passed\":true,\"score\":98}",
+    "content_bytes": 795,
+    "content_evidence_truncated": false,
+    "content_sha256": "c744ee1929d917a6c0ae67f191479ddc10f976f1b4d0a626a643db9f1bcdea2b",
+    "finish_reason": "stop",
+    "model": "gpt-6-luna",
+    "outcome": "structured_response",
+    "provider_failure": null,
+    "usage": {
+      "completion_tokens": 719,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 512,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 6344,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 5241,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 7063
+    }
+  },
+  "review_attempts": 1,
+  "stage": "review2",
+  "translation_attempts": 2
+}

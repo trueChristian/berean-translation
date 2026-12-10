@@ -1,0 +1,38 @@
+{
+  "provenance": {
+    "model": "gpt-6-luna",
+    "request_id": "3efa5785-8fcb-4b15-9443-71a541a710b6",
+    "response_id": "chatcmpl-EtTY7j8xbWMkAGEzpG19me9iOlRqy",
+    "usage": {
+      "completion_tokens": 872,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 725,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 11691,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 10588,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 12563
+    }
+  },
+  "received_at": "2026-12-10T08:25:14+00:00",
+  "result": {
+    "findings": [
+      {
+        "location": "HTML, অনুচ্ছেদ: “There is safety and protection under the umbrella...”",
+        "severity": "major",
+        "source_quote": "“The reason young people resist yielding their hearts to their parents is that they are saying...”",
+        "suggested_fix": "“তরুণেরা বাবা-মায়ের কাছে হৃদয় সমর্পণ করতে অনীহা দেখায়, কারণ তারা বলে...”",
+        "translation_quote": "“তরুণেরা বাবা-মায়ের কাছে হৃদয় সমর্পণ করতে বাধা দেয়, কারণ তারা বলে...”"
+      }
+    ],
+    "findings_complete": true,
+    "passed": false,
+    "score": 94
+  }
+}

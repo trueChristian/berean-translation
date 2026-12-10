@@ -1,0 +1,14 @@
+{
+  "findings": [
+    {
+      "location": "الفقرة الأخيرة، الجملة الثانية",
+      "severity": "major",
+      "source_quote": "We have enough insincere people in the church",
+      "suggested_fix": "لدينا ما يكفي من الناس غير الصادقين في الكنيسة",
+      "translation_quote": "لدينا ما يكفي من غير المخلصين في الكنيسة"
+    }
+  ],
+  "outcome": "not_ready",
+  "reason": "Final review failed; a recovery continuation must pass admission",
+  "stage": "terminal"
+}

@@ -1,0 +1,45 @@
+{
+  "provenance": {
+    "model": "gpt-6-luna",
+    "request_id": "b46ddc95-946d-4e7a-af76-f7d44647bdc5",
+    "response_id": "chatcmpl-EtTYPVmmFldz9D4GeE9yHn6rUX8Ix",
+    "usage": {
+      "completion_tokens": 845,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 615,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 8475,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 7372,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 9320
+    }
+  },
+  "received_at": "2026-12-10T08:25:10+00:00",
+  "result": {
+    "findings": [
+      {
+        "location": "Paragraphe commençant par « Parfois… »",
+        "severity": "major",
+        "source_quote": "“Sometimes a whole county can be caught off guard”",
+        "suggested_fix": "Remplacer « un pays tout entier » par « un comté tout entier » pour conserver l’échelle géographique de l’original.",
+        "translation_quote": "« Parfois, un pays tout entier peut être pris au dépourvu »"
+      },
+      {
+        "location": "Paragraphe commençant par « Une stratégie est la méthode… »",
+        "severity": "minor",
+        "source_quote": "“Please understand that this in an earthly example of warfare”",
+        "suggested_fix": "Remplacer « un exemple de guerre terrestre » par « un exemple de guerre dans le monde matériel » afin de rendre ici le sens de « earthly » (par opposition au combat par la prière).",
+        "translation_quote": "« Comprenez bien qu’il s’agit là d’un exemple de guerre terrestre »"
+      }
+    ],
+    "findings_complete": true,
+    "passed": false,
+    "score": 94
+  }
+}

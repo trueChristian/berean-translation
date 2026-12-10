@@ -5,7 +5,6 @@
   "autonomous_recovery": false,
   "base_html_sha256": null,
   "base_metadata_sha256": null,
-  "batch": "00b52d61c52d419a89ab9e0c87359c8d",
   "campaign": "auto-725977ced2a7c5eebc4bb0c3fc8f43fbb49aa118d9149281493c80181b690ca7",
   "created_at": "2026-12-04T11:24:16+00:00",
   "events": [
@@ -68,25 +67,31 @@
         },
         "total_tokens": 42590
       }
+    },
+    {
+      "model": "gpt-6-luna",
+      "stage": "review2",
+      "usage": {
+        "completion_tokens": 640,
+        "completion_tokens_details": {
+          "accepted_prediction_tokens": 0,
+          "audio_tokens": 0,
+          "reasoning_tokens": 602,
+          "rejected_prediction_tokens": 0
+        },
+        "prompt_tokens": 27570,
+        "prompt_tokens_details": {
+          "audio_tokens": 0,
+          "cache_write_tokens": 26467,
+          "cached_tokens": 1100
+        },
+        "total_tokens": 28210
+      }
     }
   ],
   "failure_kind": "structured_response",
-  "findings": [
-    {
-      "location": "पुराने नियम की चेतावनियाँ, यहेजकेल 16:49 का उद्धरण",
-      "severity": "major",
-      "source_quote": "“Pride, fullness of bread, and abundance of idleness was in her and in her daughters”",
-      "suggested_fix": "“घमण्ड, भरपूर भोजन और आलस्य की बहुतायत उसमें और उसकी बेटियों में थी”",
-      "translation_quote": "“घमण्ड, भरपूर भोजन और निश्चिन्त सुख उसे और उसकी बेटियों को था”"
-    },
-    {
-      "location": "उदारता से काटना, गलातियों 6:7–10 का उद्धरण",
-      "severity": "major",
-      "source_quote": "“Be not deceived . . . he that soweth to the Spirit shall of the Spirit reap life everlasting.”",
-      "suggested_fix": "“धोखा न खाओ… जो आत्मा के लिए बोता है, वह आत्मा से अनन्त जीवन की फ़सल काटेगा।”",
-      "translation_quote": "“धोखा न खाओ… जो शरीर के लिए बोता है, वह शरीर से विनाश की फ़सल काटेगा; और जो आत्मा के लिए बोता है, वह आत्मा से अनन्त जीवन की फ़सल काटेगा।”"
-    }
-  ],
+  "findings": [],
+  "finished_at": "2026-12-10T08:24:54+00:00",
   "id": "0d366e9b50b716949cfbd7b76f6055d4",
   "issue_id": "e4a7fc78-9aac-5bb1-9566-12c2a6c03eff",
   "language": "hin",
@@ -175,7 +180,7 @@
     }
   },
   "protected": false,
-  "quality_score": 92,
+  "quality_score": 98,
   "rejection_reason": "Audit the full candidate against the authoritative English and substantiate each finding",
   "review_attempts": 2,
   "review_model": "gpt-6-luna",
@@ -195,7 +200,7 @@
     "total_reserved_usd": 0.139006,
     "version": 1
   },
-  "status": "in_batch",
+  "status": "complete",
   "translation_attempts": 2,
   "translation_key": "04b8d0bd0c661c7c1e08511390c13857b08a26a0c950e7f8a20a1402f175f118",
   "translation_model_actual": "gpt-6-luna"

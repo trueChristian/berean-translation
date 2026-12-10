@@ -1,0 +1,38 @@
+{
+  "provenance": {
+    "model": "gpt-6-luna",
+    "request_id": "c2094ee8-afc3-4877-87a8-5435d4755dee",
+    "response_id": "chatcmpl-EtTYJOfWF7vJPxeQ2r5M81mG6w8YT",
+    "usage": {
+      "completion_tokens": 818,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 641,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 10674,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 9571,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 11492
+    }
+  },
+  "received_at": "2026-12-10T08:25:16+00:00",
+  "result": {
+    "findings": [
+      {
+        "location": "Paragraphe commençant par « Dans notre pays, la situation est désolante… »",
+        "severity": "major",
+        "source_quote": "“We are in a sad state in our country regarding children turning their hearts to their fathers.”",
+        "suggested_fix": "Remplacer « en ce qui concerne les enfants dont le cœur se tourne vers leurs pères » par « en ce qui concerne les enfants qui détournent leur cœur de leurs pères » afin de préserver le sens négatif confirmé par la phrase suivante.",
+        "translation_quote": "« Dans notre pays, la situation est désolante en ce qui concerne les enfants dont le cœur se tourne vers leurs pères. »"
+      }
+    ],
+    "findings_complete": true,
+    "passed": false,
+    "score": 94
+  }
+}

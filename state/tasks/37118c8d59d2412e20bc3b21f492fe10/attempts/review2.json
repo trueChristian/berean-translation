@@ -1,0 +1,32 @@
+{
+  "received_at": "2026-12-10T08:25:00+00:00",
+  "response": {
+    "content": "{\"findings\":[{\"location\":\"Kathleen testimony, quoted Psalm 12:6\",\"severity\":\"minor\",\"source_quote\":\"“as silver tried in a furnace of earth”\",\"suggested_fix\":\"Replace «серебро, очищенное от земли в горниле» with «серебро, испытанное в горниле земном» to preserve the image of silver tested in an earthen furnace.\",\"translation_quote\":\"«серебро, очищенное от земли в горниле»\"}],\"findings_complete\":true,\"passed\":true,\"score\":98}",
+    "content_bytes": 530,
+    "content_evidence_truncated": false,
+    "content_sha256": "ba9fd44d949c00f91a3ecce6a7d7f2c03f6e1138cb790af6062e1aaa237e5ce6",
+    "finish_reason": "stop",
+    "model": "gpt-6-luna",
+    "outcome": "structured_response",
+    "provider_failure": null,
+    "usage": {
+      "completion_tokens": 995,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 860,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 15140,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 14037,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 16135
+    }
+  },
+  "review_attempts": 2,
+  "stage": "review2",
+  "translation_attempts": 2
+}

@@ -1,0 +1,32 @@
+{
+  "received_at": "2026-12-10T08:25:14+00:00",
+  "response": {
+    "content": "{\"findings\":[{\"location\":\"Paragraph quoting Acts 17:6\",\"severity\":\"major\",\"source_quote\":\"“And when they found them not, they drew Jason and certain brethren unto the rulers of the city”\",\"suggested_fix\":\"Change “Nao walipokosa kuwakaribia” to “Nao walipokosa kuwaona” so it conveys that they could not find them, rather than that they could not approach them.\",\"translation_quote\":\"“Nao walipokosa kuwakaribia, wakamkokota Yasoni na ndugu wengine mbele ya watawala wa mji”\"}],\"findings_complete\":true,\"passed\":false,\"score\":94}",
+    "content_bytes": 544,
+    "content_evidence_truncated": false,
+    "content_sha256": "3225cc3e0f0de30a22f0cca370bbc44154cb19f83192358a382119ed881a9630",
+    "finish_reason": "stop",
+    "model": "gpt-6-luna",
+    "outcome": "structured_response",
+    "provider_failure": null,
+    "usage": {
+      "completion_tokens": 816,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 661,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 7292,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 6189,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 8108
+    }
+  },
+  "review_attempts": 2,
+  "stage": "review2",
+  "translation_attempts": 2
+}

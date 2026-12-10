@@ -5,7 +5,6 @@
   "autonomous_recovery": false,
   "base_html_sha256": null,
   "base_metadata_sha256": null,
-  "batch": "00b52d61c52d419a89ab9e0c87359c8d",
   "campaign": "auto-725977ced2a7c5eebc4bb0c3fc8f43fbb49aa118d9149281493c80181b690ca7",
   "created_at": "2026-12-04T11:24:17+00:00",
   "events": [
@@ -68,32 +67,40 @@
         },
         "total_tokens": 39792
       }
+    },
+    {
+      "model": "gpt-6-luna",
+      "stage": "review2",
+      "usage": {
+        "completion_tokens": 986,
+        "completion_tokens_details": {
+          "accepted_prediction_tokens": 0,
+          "audio_tokens": 0,
+          "reasoning_tokens": 826,
+          "rejected_prediction_tokens": 0
+        },
+        "prompt_tokens": 26021,
+        "prompt_tokens_details": {
+          "audio_tokens": 0,
+          "cache_write_tokens": 24918,
+          "cached_tokens": 1100
+        },
+        "total_tokens": 27007
+      }
     }
   ],
-  "failure_kind": "structured_response",
+  "failure": "Final review failed; a recovery continuation must pass admission",
+  "failure_kind": "quality_rejection",
   "findings": [
     {
-      "location": "Lukasevangeliet 16, citatet om mammon",
+      "location": "Paragraph beginning “God has repeatedly admonished…”",
       "severity": "major",
-      "source_quote": "“Make to yourselves friends of the mammon of unrighteousness; that, when ye fail, they may receive you into everlasting habitations.”",
-      "suggested_fix": "Ändra slutet till ”så att de tar emot er i de eviga boningarna när ni dör.”",
-      "translation_quote": "”Skaffa er vänner med den orättfärdiga mammon, så att de tar emot er i de eviga boningarna när den tar slut för er.”"
-    },
-    {
-      "location": "Resurserna, stycket om vad 15 dollar i månaden skulle åstadkomma",
-      "severity": "minor",
-      "source_quote": "“it would supply safe drinking water for all children and educate every child not in school.”",
-      "suggested_fix": "Förtydliga att det handlar om barn som inte går i skolan: ”det skulle också ge alla barn tillgång till säkert dricksvatten och ge skolgång åt varje barn som inte går i skolan.”",
-      "translation_quote": "”det skulle också ge alla barn tillgång till säkert dricksvatten och skolgång.”"
-    },
-    {
-      "location": "Berättelsen om SS United States, första citatstycket",
-      "severity": "minor",
-      "source_quote": "“a troop carrier for the navy, the likes of which had never been built before”",
-      "suggested_fix": "Återge jämförelsen utan att lägga till påståendena att fartyget var större och snabbare: ”ett trupptransportfartyg åt flottan, olikt allt som tidigare hade byggts.”",
-      "translation_quote": "”ett trupptransportfartyg åt flottan, större och snabbare än något som tidigare hade byggts”"
+      "source_quote": "“your indulgence is someone else’s suffering. Indulgence cannot be practiced with impunity.”",
+      "suggested_fix": "Replace “ditt överflöd” with “ditt överdåd” and “överflöd” with “överdåd” in these sentences, so the claim concerns self-indulgence rather than abundance itself.",
+      "translation_quote": "“ditt överflöd innebär någon annans lidande. Man kan inte hänge sig åt överflöd utan konsekvenser.”"
     }
   ],
+  "finished_at": "2026-12-10T08:25:24+00:00",
   "id": "d222adf6b34a4b01888b371eed89e4b7",
   "issue_id": "e4a7fc78-9aac-5bb1-9566-12c2a6c03eff",
   "language": "swe",
@@ -182,7 +189,7 @@
     }
   },
   "protected": false,
-  "quality_score": 92,
+  "quality_score": 94,
   "rejection_reason": "Audit the full candidate against the authoritative English and substantiate each finding",
   "review_attempts": 2,
   "review_model": "gpt-6-luna",
@@ -202,7 +209,7 @@
     "total_reserved_usd": 0.139003,
     "version": 1
   },
-  "status": "in_batch",
+  "status": "not_ready",
   "translation_attempts": 2,
   "translation_key": "04b8d0bd0c661c7c1e08511390c13857b08a26a0c950e7f8a20a1402f175f118",
   "translation_model_actual": "gpt-6-luna"

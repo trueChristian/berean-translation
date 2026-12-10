@@ -1,0 +1,32 @@
+{
+  "received_at": "2026-12-10T08:25:22+00:00",
+  "response": {
+    "content": "{\"findings\":[{\"location\":\"Alt text, image 3\",\"severity\":\"minor\",\"source_quote\":\"“with musical notation”\",\"suggested_fix\":\"Badilisha “nukuu za muziki” kuwa “noti za muziki” ili kueleza alama za muziki zilizoandikwa.\",\"translation_quote\":\"“chenye nukuu za muziki”\"},{\"location\":\"Maisha ya Kimonaki, paragraph 2\",\"severity\":\"minor\",\"source_quote\":\"“from 9:00 PM to midnight”\",\"suggested_fix\":\"Ongeza “usiku” baada ya “9:00” ili kuhifadhi muda wa usiku ulioainishwa kwenye chanzo: “kuanzia 9:00 usiku hadi usiku wa manane.”\",\"translation_quote\":\"“kuanzia 9:00 hadi usiku wa manane”\"},{\"location\":\"Maisha ya Kimonaki, paragraph 3\",\"severity\":\"minor\",\"source_quote\":\"“operated a large bakery”\",\"suggested_fix\":\"Badilisha “kampuni kubwa ya kuoka mikate” kuwa “duka kubwa la mikate” au “kiwanda kikubwa cha kuoka mikate” ili kueleza bakery, si kampuni.\",\"translation_quote\":\"“kiliendesha kampuni kubwa ya kuoka mikate”\"}],\"findings_complete\":true,\"passed\":true,\"score\":97}",
+    "content_bytes": 1020,
+    "content_evidence_truncated": false,
+    "content_sha256": "c5970cb03417caa4395c2fb7524a9acb267dc55c5acba857e0cceccfa698c07f",
+    "finish_reason": "stop",
+    "model": "gpt-6-luna",
+    "outcome": "structured_response",
+    "provider_failure": null,
+    "usage": {
+      "completion_tokens": 1089,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 790,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 10491,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 9388,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 11580
+    }
+  },
+  "review_attempts": 2,
+  "stage": "review2",
+  "translation_attempts": 2
+}

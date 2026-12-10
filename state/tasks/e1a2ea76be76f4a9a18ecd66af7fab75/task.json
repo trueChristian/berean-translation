@@ -5,7 +5,6 @@
   "autonomous_recovery": false,
   "base_html_sha256": null,
   "base_metadata_sha256": null,
-  "batch": "00b52d61c52d419a89ab9e0c87359c8d",
   "campaign": "auto-725977ced2a7c5eebc4bb0c3fc8f43fbb49aa118d9149281493c80181b690ca7",
   "created_at": "2026-12-04T11:24:16+00:00",
   "events": [
@@ -68,25 +67,39 @@
         },
         "total_tokens": 15543
       }
+    },
+    {
+      "model": "gpt-6-luna",
+      "stage": "review2",
+      "usage": {
+        "completion_tokens": 658,
+        "completion_tokens_details": {
+          "accepted_prediction_tokens": 0,
+          "audio_tokens": 0,
+          "reasoning_tokens": 512,
+          "rejected_prediction_tokens": 0
+        },
+        "prompt_tokens": 10540,
+        "prompt_tokens_details": {
+          "audio_tokens": 0,
+          "cache_write_tokens": 9437,
+          "cached_tokens": 1100
+        },
+        "total_tokens": 11198
+      }
     }
   ],
   "failure_kind": "structured_response",
   "findings": [
     {
-      "location": "Throughout article, including opening paragraph, the paragraph beginning «يا ابني، أعطني قلبك» before the parents section, and the paragraph beginning «اقتَنِ الحكمة»; also the opening description and related references to courtship",
-      "severity": "major",
-      "source_quote": "“A Christ-centered Courtship”; “the blessing of a Christ-centered courtship”; “this Godly Courtship series”",
-      "suggested_fix": "استبدل «مغازلة» ومشتقاتها في هذه المواضع بتعبير يدل على الارتباط المقصود به الزواج، مثل «التعارف بقصد الزواج»؛ مثلاً: «التعارف بقصد الزواج المتمحور حول المسيح» و«سلسلة التعارف التقوي بقصد الزواج».",
-      "translation_quote": "«مغازلة تتمحور حول المسيح»؛ «بركة مغازلة تتمحور حول المسيح»؛ «سلسلة المغازلة التقوية»"
-    },
-    {
-      "location": "الفقرة التي تبدأ «أحب أمك»",
-      "severity": "major",
-      "source_quote": "“your Mom might be worn out, tired, and slow because of you!”",
-      "suggested_fix": "غيّر العبارة إلى: «بل ربما تكون أمك قد أرهقتها وأتعبتها وأبطأت وتيرتها!»",
-      "translation_quote": "«بل ربما أرهقتك أمك وأتعبتها وأبطأتها!»"
+      "location": "HTML, section ٥: اقتنِ التأديب، paragraph 1",
+      "severity": "minor",
+      "source_quote": "“If you are willing to die to yourself so you can spring forth in newness of life”",
+      "suggested_fix": "استبدل «لكي تنبعث إلى جدة الحياة» بعبارة طبيعية مثل «لكي تنشأ في جدة الحياة» أو «لكي تبدأ حياة جديدة».",
+      "translation_quote": "«إذا كنت مستعداً أن تموت عن ذاتك لكي تنبعث إلى جدة الحياة»"
     }
   ],
+  "finished_at": "2026-12-10T08:25:27+00:00",
   "id": "e1a2ea76be76f4a9a18ecd66af7fab75",
   "issue_id": "e0ce36a8-9040-4c54-94ea-6db6d0dcd0b7",
   "language": "ara",
@@ -175,7 +188,7 @@
     }
   },
   "protected": false,
-  "quality_score": 87,
+  "quality_score": 98,
   "rejection_reason": "Audit the full candidate against the authoritative English and substantiate each finding",
   "review_attempts": 2,
   "review_model": "gpt-6-luna",
@@ -195,7 +208,7 @@
     "total_reserved_usd": 0.091181,
     "version": 1
   },
-  "status": "in_batch",
+  "status": "complete",
   "translation_attempts": 2,
   "translation_key": "af774244fbdd8ce2c252f4809af475d03627ed67e251dbf13230ba2e58845bc1",
   "translation_model_actual": "gpt-6-luna"

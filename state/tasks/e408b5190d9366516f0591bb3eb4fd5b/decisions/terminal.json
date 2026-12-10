@@ -1,0 +1,14 @@
+{
+  "findings": [
+    {
+      "location": "Абзац с письмом Эмми Арнольд",
+      "severity": "minor",
+      "source_quote": "“Better hookworm, than hooked cross (swastika).”",
+      "suggested_fix": "«Лучше анкилостомы, чем креста с крючком (свастикой)».",
+      "translation_quote": "«Лучше анкилостомы, чем зацепиться за крест со свастикой»."
+    }
+  ],
+  "outcome": "complete",
+  "reason": null,
+  "stage": "terminal"
+}

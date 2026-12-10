@@ -1,0 +1,14 @@
+{
+  "findings": [
+    {
+      "location": "HTML paragraph 3",
+      "severity": "major",
+      "source_quote": "the first few hours of my 50<sup>th</sup> birthday",
+      "suggested_fix": "আমার ৫০<sup>তম</sup> জন্মদিনের প্রথম কয়েক ঘণ্টা",
+      "translation_quote": "আমার <sup>তম</sup> জন্মদিনের প্রথম কয়েক ঘণ্টা"
+    }
+  ],
+  "outcome": "quality_rejection",
+  "reason": null,
+  "stage": "review2"
+}

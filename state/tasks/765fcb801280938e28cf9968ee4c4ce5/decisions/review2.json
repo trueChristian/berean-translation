@@ -1,0 +1,21 @@
+{
+  "findings": [
+    {
+      "location": "প্রথম অনুচ্ছেদ",
+      "severity": "minor",
+      "source_quote": "“it would harm their subjects, weaken the testimony”",
+      "suggested_fix": "“তাঁদের ক্ষতি করবে, সাক্ষ্য দুর্বল করবে”",
+      "translation_quote": "“তাঁদের বিষয়বস্তুর ক্ষতি হবে, সাক্ষ্য দুর্বল হবে”"
+    },
+    {
+      "location": "“দ্বিতীয়ত” দিয়ে শুরু অনুচ্ছেদ",
+      "severity": "minor",
+      "source_quote": "“the Lord asks for nothing more than a heart toward Himself”",
+      "suggested_fix": "“প্রভু নিজের প্রতি নিবেদিত একটি হৃদয় ছাড়া আর কিছুই চান না।”",
+      "translation_quote": "“প্রভু নিজের প্রতি একটি হৃদয় ছাড়া আর কিছুই চান না।”"
+    }
+  ],
+  "outcome": "quality_pass",
+  "reason": null,
+  "stage": "review2"
+}

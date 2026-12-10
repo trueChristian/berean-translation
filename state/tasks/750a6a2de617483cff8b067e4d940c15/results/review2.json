@@ -1,0 +1,45 @@
+{
+  "provenance": {
+    "model": "gpt-6-luna",
+    "request_id": "09ca4009-ba73-45de-bbad-989a73a9751f",
+    "response_id": "chatcmpl-EtTY3OKnS1kVm4ISY6WdlTDw1Aa1H",
+    "usage": {
+      "completion_tokens": 868,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 695,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 2356,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 1253,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 3224
+    }
+  },
+  "received_at": "2026-12-10T08:25:09+00:00",
+  "result": {
+    "findings": [
+      {
+        "location": "پہلا پیراگراف، آخری اقتباس",
+        "severity": "minor",
+        "source_quote": "“Good God, has the time come at last to me…”",
+        "suggested_fix": "”خدایا، کیا آخرکار میرے لیے وہ وقت آ پہنچا ہے…“",
+        "translation_quote": "”اے خداوند، کیا آخرکار میرے لیے بھی وہ وقت آ پہنچا ہے…“"
+      },
+      {
+        "location": "عنوان",
+        "severity": "minor",
+        "source_quote": "CASTAWAY",
+        "suggested_fix": "”رد شدہ“ یا کوئی دوسرا مختصر عنوان جو castaway کا مفہوم دے۔",
+        "translation_quote": "نااہل قرار دیا گیا"
+      }
+    ],
+    "findings_complete": true,
+    "passed": true,
+    "score": 97
+  }
+}

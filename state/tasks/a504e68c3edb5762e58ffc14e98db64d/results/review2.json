@@ -1,0 +1,45 @@
+{
+  "provenance": {
+    "model": "gpt-6-luna",
+    "request_id": "8a2ccef8-6b48-482e-93bf-1d0ced42bb6d",
+    "response_id": "chatcmpl-EtTYN2BdEPPrAVqAt4bjnzoH0q9IB",
+    "usage": {
+      "completion_tokens": 899,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 663,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 2593,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 1490,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 3492
+    }
+  },
+  "received_at": "2026-12-10T08:25:17+00:00",
+  "result": {
+    "findings": [
+      {
+        "location": "Verse 3, lines 2 and 5",
+        "severity": "major",
+        "source_quote": "“Singlehood is not a curse” and “Whether called to joyful singlehood”",
+        "suggested_fix": "Use “незамужняя жизнь” or another wording that means being unmarried, not “безбрачие” (celibacy), in both lines. For example: “Незамужняя жизнь — не проклятие…” and “Призваны ли мы к радостной незамужней жизни…”",
+        "translation_quote": "“Безбрачие — не проклятие…” and “Призваны ли мы к радостному безбрачию…”"
+      },
+      {
+        "location": "Verse 2, line 1",
+        "severity": "minor",
+        "source_quote": "“Free to travel”",
+        "suggested_fix": "Render the freedom to travel explicitly, for example “Свободна путешествовать”.",
+        "translation_quote": "“Свободна в пути”"
+      }
+    ],
+    "findings_complete": true,
+    "passed": false,
+    "score": 92
+  }
+}

@@ -1,0 +1,32 @@
+{
+  "received_at": "2026-12-10T08:25:02+00:00",
+  "response": {
+    "content": "{\"findings\":[{\"location\":\"시 7번째 연, 4행\",\"severity\":\"minor\",\"source_quote\":\"Anointed kings and priests to God.\",\"suggested_fix\":\"하나님을 섬기도록 기름 부음 받은 왕과 제사장들이여.\",\"translation_quote\":\"하나님께 기름 부음 받은 왕과 제사장들이여.\"},{\"location\":\"시 23번째 연, 3행\",\"severity\":\"minor\",\"source_quote\":\"Mighty their envious woes to move,\",\"suggested_fix\":\"그들의 시기 어린 슬픔을 크게 움직이며,\",\"translation_quote\":\"시기하는 이들의 마음을 크게 움직여,\"}],\"findings_complete\":true,\"passed\":true,\"score\":96}",
+    "content_bytes": 602,
+    "content_evidence_truncated": false,
+    "content_sha256": "596e66c140998b1d6b51ee24adc24ba911695644d163cb343088593bdca48f1a",
+    "finish_reason": "stop",
+    "model": "gpt-6-luna",
+    "outcome": "structured_response",
+    "provider_failure": null,
+    "usage": {
+      "completion_tokens": 818,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 644,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 5082,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 3979,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 5900
+    }
+  },
+  "review_attempts": 2,
+  "stage": "review2",
+  "translation_attempts": 2
+}

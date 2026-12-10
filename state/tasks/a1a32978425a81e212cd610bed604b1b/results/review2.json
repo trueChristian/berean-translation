@@ -1,0 +1,38 @@
+{
+  "provenance": {
+    "model": "gpt-6-luna",
+    "request_id": "2aaea85a-9a99-4bf5-98c9-8f692855e95f",
+    "response_id": "chatcmpl-EtTYJQFhxjwdHgitbq9xmglDbvgxc",
+    "usage": {
+      "completion_tokens": 708,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 610,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 6539,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 5436,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 7247
+    }
+  },
+  "received_at": "2026-12-10T08:25:16+00:00",
+  "result": {
+    "findings": [
+      {
+        "location": "پاراگراف 11",
+        "severity": "major",
+        "source_quote": "In 1869, he completed his schooling",
+        "suggested_fix": "1869ء میں اُنہوں نے اپنی تعلیم مکمل کی",
+        "translation_quote": "1869ء میں اُنہوں نے اپنی ابتدائی تعلیم مکمل کی"
+      }
+    ],
+    "findings_complete": true,
+    "passed": false,
+    "score": 94
+  }
+}

@@ -1,0 +1,32 @@
+{
+  "received_at": "2026-12-10T08:25:28+00:00",
+  "response": {
+    "content": "{\"findings\":[{\"location\":\"Letter, paragraph beginning “Έχω πολλές λύπες”\",\"severity\":\"minor\",\"source_quote\":\"I have many regrets.\",\"suggested_fix\":\"Έχω πολλές μεταμέλειες.\",\"translation_quote\":\"Έχω πολλές λύπες και μεταμέλειες.\"},{\"location\":\"Letter, paragraph beginning “Έχω πολλές λύπες”\",\"severity\":\"minor\",\"source_quote\":\"family devotions\",\"suggested_fix\":\"οικογενειακές κατ’ οίκον προσευχές\",\"translation_quote\":\"οικογενειακές λατρευτικές συνάξεις\"}],\"findings_complete\":true,\"passed\":true,\"score\":97}",
+    "content_bytes": 654,
+    "content_evidence_truncated": false,
+    "content_sha256": "9fdb9bd7fcf5902eabbb556d741cff0f714fa9e6c3e550f15877b67e8aaca4da",
+    "finish_reason": "stop",
+    "model": "gpt-6-luna",
+    "outcome": "structured_response",
+    "provider_failure": null,
+    "usage": {
+      "completion_tokens": 662,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 512,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 4570,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 3467,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 5232
+    }
+  },
+  "review_attempts": 2,
+  "stage": "review2",
+  "translation_attempts": 2
+}

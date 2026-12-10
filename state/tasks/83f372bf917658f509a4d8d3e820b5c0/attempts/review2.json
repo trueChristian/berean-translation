@@ -1,0 +1,32 @@
+{
+  "received_at": "2026-12-10T08:25:11+00:00",
+  "response": {
+    "content": "{\"findings\":[{\"location\":\"Timeless teaching, paragraph on the three words; 1 Timothy 2:8–10 quotation; paragraph beginning “Hoewel die kwessies”; paragraph beginning “Die woord ‘versier’”; and the summary of the concepts\",\"severity\":\"major\",\"source_quote\":\"“adorn, shamefacedness, and sobriety”; “with shamefacedness and sobriety”\",\"suggested_fix\":\"Use “beskeidenheid” for “shamefacedness” in these linked passages, including the quotation: for example, “versier, beskeidenheid en nugterheid” and “met beskeidenheid en nugterheid.”\",\"translation_quote\":\"“versier, skaamte, en nugterheid”; “met skaamte en nugterheid”; “skaamte en nugterheid beteken skaamte en nugterheid”\"},{\"location\":\"Timeless teaching, first paragraph\",\"severity\":\"major\",\"source_quote\":\"“As the world further twists God’s pattern, and continually tries new angles for us to copy”\",\"suggested_fix\":\"Translate the sense that the world keeps devising new fashions or approaches for Christians to imitate; for example, “Namate die wêreld God se patroon verder verdraai en aanhoudend nuwe maniere bedink wat ons kan navolg...”\",\"translation_quote\":\"“Namate die wêreld God se patroon verder verdraai en aanhoudend nuwe maniere probeer om ons na te boots”\"}],\"findings_complete\":true,\"passed\":false,\"score\":91}",
+    "content_bytes": 1340,
+    "content_evidence_truncated": false,
+    "content_sha256": "835a52f622f04832335be1ded6738df9fee727fc688d89b1004f5338f12766c3",
+    "finish_reason": "stop",
+    "model": "gpt-6-luna",
+    "outcome": "structured_response",
+    "provider_failure": null,
+    "usage": {
+      "completion_tokens": 1094,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 754,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 16026,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 14923,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 17120
+    }
+  },
+  "review_attempts": 1,
+  "stage": "review2",
+  "translation_attempts": 2
+}

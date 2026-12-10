@@ -1,0 +1,14 @@
+{
+  "findings": [
+    {
+      "location": "Абзац с заключительной цитатой брата Дейла об искушении Христа",
+      "severity": "minor",
+      "source_quote": "“Does it perfect holiness in the fear of God?”",
+      "suggested_fix": "«Помогает ли это достичь святости в страхе Божьем?»",
+      "translation_quote": "«Совершает ли это святость в страхе Божьем?»"
+    }
+  ],
+  "outcome": "quality_pass",
+  "reason": null,
+  "stage": "review2"
+}

@@ -1,0 +1,32 @@
+{
+  "received_at": "2026-12-10T08:25:01+00:00",
+  "response": {
+    "content": "{\"findings\":[{\"location\":\"Paragraph beginning “I’m not sure how to balance this”\",\"severity\":\"minor\",\"source_quote\":\"Philippians 1:27-28a\",\"suggested_fix\":\"אל הפיליפים א׳ 27–28א\",\"translation_quote\":\"אל הפיליפים א׳ 1:27–28א\"}],\"findings_complete\":true,\"passed\":true,\"score\":98}",
+    "content_bytes": 313,
+    "content_evidence_truncated": false,
+    "content_sha256": "9bd02a97dc7642a1fdb118a7e552a878947519116450eb2dc95be0c2049882cb",
+    "finish_reason": "stop",
+    "model": "gpt-6-luna",
+    "outcome": "structured_response",
+    "provider_failure": null,
+    "usage": {
+      "completion_tokens": 1015,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 910,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 8619,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 7516,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 9634
+    }
+  },
+  "review_attempts": 1,
+  "stage": "review2",
+  "translation_attempts": 2
+}

@@ -5,7 +5,6 @@
   "autonomous_recovery": false,
   "base_html_sha256": null,
   "base_metadata_sha256": null,
-  "batch": "00b52d61c52d419a89ab9e0c87359c8d",
   "campaign": "auto-725977ced2a7c5eebc4bb0c3fc8f43fbb49aa118d9149281493c80181b690ca7",
   "created_at": "2026-12-04T11:24:16+00:00",
   "events": [
@@ -48,18 +47,47 @@
         },
         "total_tokens": 8596
       }
+    },
+    {
+      "model": "gpt-6-luna",
+      "stage": "review2",
+      "usage": {
+        "completion_tokens": 622,
+        "completion_tokens_details": {
+          "accepted_prediction_tokens": 0,
+          "audio_tokens": 0,
+          "reasoning_tokens": 349,
+          "rejected_prediction_tokens": 0
+        },
+        "prompt_tokens": 5990,
+        "prompt_tokens_details": {
+          "audio_tokens": 0,
+          "cache_write_tokens": 4887,
+          "cached_tokens": 1100
+        },
+        "total_tokens": 6612
+      }
     }
   ],
-  "failure_kind": "structured_response",
+  "failure": "Final review failed; a recovery continuation must pass admission",
+  "failure_kind": "quality_rejection",
   "findings": [
     {
-      "location": "HTML/metadata contract",
-      "severity": "critical",
-      "source_quote": "",
-      "suggested_fix": "HTML structure, IDs, links, or immutable attributes changed; first difference at signature[51]: source /article[1]/p[21]/em[1] ('start', 'em', ()); translation /article[1]/p[21] ('end', 'p')",
-      "translation_quote": ""
+      "location": "第3段",
+      "severity": "major",
+      "source_quote": "“the double portion of the spirit of Elijah”",
+      "suggested_fix": "将“以利亚灵里的双倍恩典”改为“以利亚之灵的双倍分”或“以利亚之灵的双倍份额”。",
+      "translation_quote": "“以利沙第一次彰显以利亚灵里的双倍恩典”"
+    },
+    {
+      "location": "第5段，引述诗篇 85:6",
+      "severity": "major",
+      "source_quote": "“Wilt thou not revive us again: that thy people may rejoice in thee?”",
+      "suggested_fix": "改为表达祈求上帝再次复兴百姓的问句，例如：“你岂不再使我们复兴，好叫你的百姓因你欢喜吗？”",
+      "translation_quote": "“你不再使我们复兴，使你的百姓因你欢喜吗？”"
     }
   ],
+  "finished_at": "2026-12-10T08:25:06+00:00",
   "id": "5f82b426593758ad6e85750ba1137525",
   "issue_id": "e0ce36a8-9040-4c54-94ea-6db6d0dcd0b7",
   "language": "cmn",
@@ -148,9 +176,11 @@
     }
   },
   "protected": false,
+  "quality_score": 91,
   "rejection_reason": "Audit the full candidate against the authoritative English and substantiate each finding",
   "review_attempts": 1,
   "review_model": "gpt-6-luna",
+  "review_model_actual": "gpt-6-luna",
   "source_snapshot": "state/sources/0437db6cc1db869b331a5392207e00d8ec01408bcec23bf43a9edacef0057aba.json",
   "stage": "review2",
   "stage_budget": {
@@ -166,7 +196,7 @@
     "total_reserved_usd": 0.088415,
     "version": 1
   },
-  "status": "in_batch",
+  "status": "not_ready",
   "translation_attempts": 2,
   "translation_key": "eed2c8bf93aeb5a52905d52c3e22299274130809c8a7fdf4a1b3abc03a373a6b",
   "translation_model_actual": "gpt-6-luna"

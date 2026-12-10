@@ -1,0 +1,32 @@
+{
+  "received_at": "2026-12-10T08:25:16+00:00",
+  "response": {
+    "content": "{\"findings\":[{\"location\":\"HTML, paragraph beginning “Segundo Zinzendorf”\",\"severity\":\"major\",\"source_quote\":\"“This life of the Messiah would flow into vengeful men and turn them into gentle, forgiving gentlemen.”\",\"suggested_fix\":\"“Essa vida do Messias fluiria para dentro de homens vingativos e os transformaria em homens gentis e perdoadores.”\",\"translation_quote\":\"“Essa vida do Messias fluiria para dentro de homens vingativos e os transformaria em homens gentis e perdoados.”\"}],\"findings_complete\":true,\"passed\":false,\"score\":96}",
+    "content_bytes": 551,
+    "content_evidence_truncated": false,
+    "content_sha256": "fb6d3b2a53b994ab3da4dfc1ab3eb311bb4cfe7c7518cfbc6adcde4dcfa415fe",
+    "finish_reason": "stop",
+    "model": "gpt-6-luna",
+    "outcome": "structured_response",
+    "provider_failure": null,
+    "usage": {
+      "completion_tokens": 1038,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 891,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 19130,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 18027,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 20168
+    }
+  },
+  "review_attempts": 1,
+  "stage": "review2",
+  "translation_attempts": 2
+}

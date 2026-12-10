@@ -1,0 +1,21 @@
+{
+  "findings": [
+    {
+      "location": "Bagian 1, paragraf pembuka",
+      "severity": "minor",
+      "source_quote": "“Prince Charming.”",
+      "suggested_fix": "... suatu hari nanti jatuh cinta dan dipikat oleh “Pangeran Tampan.”",
+      "translation_quote": "“Pangeran Tampan.”"
+    },
+    {
+      "location": "Bagian 2, paragraf setelah uraian tentang buah sulung",
+      "severity": "minor",
+      "source_quote": "“my opinion of what man thought dropped away.”",
+      "suggested_fix": "“Pada saat itu, kepedulian saya terhadap pendapat manusia lenyap begitu saja.”",
+      "translation_quote": "“pendapat saya tentang apa yang dipikirkan manusia lenyap begitu saja.”"
+    }
+  ],
+  "outcome": "quality_pass",
+  "reason": null,
+  "stage": "review2"
+}

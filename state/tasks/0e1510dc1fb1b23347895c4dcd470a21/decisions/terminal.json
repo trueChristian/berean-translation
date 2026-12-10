@@ -1,0 +1,14 @@
+{
+  "findings": [
+    {
+      "location": "Final paragraph, Scripture quotation (John 4:35)",
+      "severity": "major",
+      "source_quote": "“lift up our eyes, and look on the fields; for they are white already to harvest.”",
+      "suggested_fix": "<em>tuinue macho yetu na kuyaangalia mashamba; maana yamekwisha kuwa meupe tayari kwa mavuno.</em>",
+      "translation_quote": "<em>tutainua macho yetu na kuangalia mashamba; maana yamekwisha kuwa meupe tayari kwa mavuno.</em>"
+    }
+  ],
+  "outcome": "not_ready",
+  "reason": "Final review failed; a recovery continuation must pass admission",
+  "stage": "terminal"
+}

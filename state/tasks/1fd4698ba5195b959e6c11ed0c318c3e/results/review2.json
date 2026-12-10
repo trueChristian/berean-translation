@@ -1,0 +1,38 @@
+{
+  "provenance": {
+    "model": "gpt-6-luna",
+    "request_id": "59f59a2f-2e6f-456d-b7e3-2c790279f937",
+    "response_id": "chatcmpl-EtTY6i783VhPLg9acgZy9svBQ2cNK",
+    "usage": {
+      "completion_tokens": 893,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 764,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 8605,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 7502,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 9498
+    }
+  },
+  "received_at": "2026-12-10T08:24:57+00:00",
+  "result": {
+    "findings": [
+      {
+        "location": "HTML, paragraph beginning “Patrick Waldner shared”; lecture title",
+        "severity": "major",
+        "source_quote": "The Transforming Power of The Living Word",
+        "suggested_fix": "Replace ״הדבר החי״ with ״דבר אלוהים החי״ in the title: ״ועל הכוח המחולל שינוי של דבר אלוהים החי״.",
+        "translation_quote": "ועל הכוח המחולל שינוי של הדבר החי"
+      }
+    ],
+    "findings_complete": true,
+    "passed": false,
+    "score": 94
+  }
+}

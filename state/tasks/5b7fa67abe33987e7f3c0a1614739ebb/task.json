@@ -5,7 +5,6 @@
   "autonomous_recovery": false,
   "base_html_sha256": null,
   "base_metadata_sha256": null,
-  "batch": "00b52d61c52d419a89ab9e0c87359c8d",
   "campaign": "auto-725977ced2a7c5eebc4bb0c3fc8f43fbb49aa118d9149281493c80181b690ca7",
   "created_at": "2026-12-04T11:24:17+00:00",
   "events": [
@@ -68,25 +67,46 @@
         },
         "total_tokens": 9386
       }
+    },
+    {
+      "model": "gpt-6-luna",
+      "stage": "review2",
+      "usage": {
+        "completion_tokens": 907,
+        "completion_tokens_details": {
+          "accepted_prediction_tokens": 0,
+          "audio_tokens": 0,
+          "reasoning_tokens": 648,
+          "rejected_prediction_tokens": 0
+        },
+        "prompt_tokens": 6213,
+        "prompt_tokens_details": {
+          "audio_tokens": 0,
+          "cache_write_tokens": 5110,
+          "cached_tokens": 1100
+        },
+        "total_tokens": 7120
+      }
     }
   ],
   "failure_kind": "structured_response",
   "findings": [
     {
-      "location": "Paragraph 7",
-      "severity": "major",
-      "source_quote": "“the lame and blind, the lunatic and leper”",
-      "suggested_fix": "«ο χωλός και ο τυφλός, ο πάσχων από μανία και ο λεπρός»",
-      "translation_quote": "«ο χωλός και ο τυφλός, ο δαιμονισμένος και ο λεπρός»"
+      "location": "Paragraph 9",
+      "severity": "minor",
+      "source_quote": "“the blind to see, the lame to walk, and the dumb to speak”",
+      "suggested_fix": "Replace «τους κωφάλαλους να μιλήσουν» with «τους άλαλους να μιλήσουν», to preserve the source’s reference to people unable to speak without adding deafness.",
+      "translation_quote": "«τους τυφλούς να δουν, τους χωλούς να περπατήσουν και τους κωφάλαλους να μιλήσουν»"
     },
     {
-      "location": "Paragraph 8",
-      "severity": "major",
-      "source_quote": "“by His power and merits with God”",
-      "suggested_fix": "«με τη δύναμη και την αξιομισθία Του ενώπιον του Θεού»",
-      "translation_quote": "«με τη δύναμη και τα αξιώματά Του ενώπιον του Θεού»"
+      "location": "Paragraph 3",
+      "severity": "minor",
+      "source_quote": "“Let this be your Christianity, your church, and your religion.”",
+      "suggested_fix": "Replace «η χριστιανική σου πίστη» with «ο χριστιανισμός σου» to retain the source’s reference to Christianity, rather than specifically to faith.",
+      "translation_quote": "«Αυτή ας είναι η χριστιανική σου πίστη, η εκκλησία σου και η θρησκεία σου.»"
     }
   ],
+  "finished_at": "2026-12-10T08:25:05+00:00",
   "id": "5b7fa67abe33987e7f3c0a1614739ebb",
   "issue_id": "e4a7fc78-9aac-5bb1-9566-12c2a6c03eff",
   "language": "ell",
@@ -175,7 +195,7 @@
     }
   },
   "protected": false,
-  "quality_score": 91,
+  "quality_score": 97,
   "rejection_reason": "Audit the full candidate against the authoritative English and substantiate each finding",
   "review_attempts": 2,
   "review_model": "gpt-6-luna",
@@ -195,7 +215,7 @@
     "total_reserved_usd": 0.088061,
     "version": 1
   },
-  "status": "in_batch",
+  "status": "complete",
   "translation_attempts": 2,
   "translation_key": "850926ba17e8070275b1a775fc07905107f9a396f0c46d539a047ce2950a25d5",
   "translation_model_actual": "gpt-6-luna"

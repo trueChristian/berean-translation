@@ -1,0 +1,38 @@
+{
+  "provenance": {
+    "model": "gpt-6-luna",
+    "request_id": "bb142c11-669c-41fa-a017-f8de02a92dd2",
+    "response_id": "chatcmpl-EtTY8ZYy7fjX4x9FlnRuk3A7DJA0K",
+    "usage": {
+      "completion_tokens": 786,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 663,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 3753,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 2650,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 4539
+    }
+  },
+  "received_at": "2026-12-10T08:25:11+00:00",
+  "result": {
+    "findings": [
+      {
+        "location": "Brief, alinea beginnend ‘O, alsjeblieft’",
+        "severity": "minor",
+        "source_quote": "He wants to get rid of our self-life; will you lay it down?",
+        "suggested_fix": "Hij wil ons zelfgerichte leven wegnemen; wilt u het neerleggen?",
+        "translation_quote": "Hij wil ons zelfgerichte leven kwijtraken; wilt u het neerleggen?"
+      }
+    ],
+    "findings_complete": true,
+    "passed": true,
+    "score": 99
+  }
+}

@@ -5,7 +5,6 @@
   "autonomous_recovery": false,
   "base_html_sha256": "a4f17cad1b6d51186f4ef779304fbbd2daf43c4c00f689155bc5617fe4ab710b",
   "base_metadata_sha256": "b1c824db592c6eedadd398d2b7f5d196db624938309bbf3efcc856d64eb68d3d",
-  "batch": "00b52d61c52d419a89ab9e0c87359c8d",
   "campaign": "auto-725977ced2a7c5eebc4bb0c3fc8f43fbb49aa118d9149281493c80181b690ca7",
   "created_at": "2026-12-04T11:24:15+00:00",
   "events": [
@@ -68,18 +67,46 @@
         },
         "total_tokens": 9785
       }
+    },
+    {
+      "model": "gpt-6-luna",
+      "stage": "review2",
+      "usage": {
+        "completion_tokens": 819,
+        "completion_tokens_details": {
+          "accepted_prediction_tokens": 0,
+          "audio_tokens": 0,
+          "reasoning_tokens": 663,
+          "rejected_prediction_tokens": 0
+        },
+        "prompt_tokens": 6806,
+        "prompt_tokens_details": {
+          "audio_tokens": 0,
+          "cache_write_tokens": 5703,
+          "cached_tokens": 1100
+        },
+        "total_tokens": 7625
+      }
     }
   ],
   "failure_kind": "structured_response",
   "findings": [
     {
-      "location": "Paragraph beginning «Я хочу рассмотреть…»",
-      "severity": "major",
-      "source_quote": "how a God-directed “I will” can change our perspective",
-      "suggested_fix": "как направляемое Богом «Я буду» может изменить наш взгляд",
-      "translation_quote": "как обращённое к Богу «Я буду» может изменить наш взгляд"
+      "location": "Article, question list, item 6",
+      "severity": "minor",
+      "source_quote": "Do you struggle with unhealthy eating habits?",
+      "suggested_fix": "Вам трудно справляться с нездоровыми привычками в питании?",
+      "translation_quote": "Вам трудно отказаться от нездоровых привычек в питании?"
+    },
+    {
+      "location": "Article, Comparison section",
+      "severity": "minor",
+      "source_quote": "our desire for human reassurance and acceptance",
+      "suggested_fix": "наше желание получить поддержку и принятие от людей",
+      "translation_quote": "наше желание человеческого одобрения и принятия"
     }
   ],
+  "finished_at": "2026-12-10T08:25:21+00:00",
   "id": "bb8759ad90a57c6882a041feb9365f64",
   "issue_id": "da792693-72ef-5710-88dc-6b10ec428ba6",
   "language": "rus",
@@ -168,7 +195,7 @@
     }
   },
   "protected": false,
-  "quality_score": 94,
+  "quality_score": 98,
   "rejection_reason": "Audit the full candidate against the authoritative English and substantiate each finding",
   "review_attempts": 2,
   "review_model": "gpt-6-luna",
@@ -188,7 +215,7 @@
     "total_reserved_usd": 0.088769,
     "version": 1
   },
-  "status": "in_batch",
+  "status": "complete",
   "translation_attempts": 2,
   "translation_key": "9b139dcc19047f916d902b0877182776363814fcc8a0e6d49a2d647192f4495e",
   "translation_model_actual": "gpt-6-luna"

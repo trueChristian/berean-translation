@@ -1,0 +1,32 @@
+{
+  "received_at": "2026-12-10T08:25:00+00:00",
+  "response": {
+    "content": "{\"findings\":[{\"location\":\"Título, encabezados y artículo: todas las apariciones de «whole foods»\",\"severity\":\"major\",\"source_quote\":\"“Whole Foods”; “Whole foods include meat, vegetables, fruits, and grains.”\",\"suggested_fix\":\"Use «alimentos poco procesados» consistently for «whole foods» (including the title and headings). For example: «Beneficios para la salud de comer alimentos poco procesados» and «Estos incluyen carne, verduras, frutas y granos, y se caracterizan por haber sido procesados muy poco»; revise todas las demás apariciones de «alimentos integrales» de la misma manera.\",\"translation_quote\":\"«Alimentos integrales»; «Los alimentos integrales incluyen carne, verduras, frutas y granos»; también aparece en el título y varios encabezados y párrafos.\"},{\"location\":\"Párrafo que empieza «This is why people can eat so many potato chips»\",\"severity\":\"minor\",\"source_quote\":\"“This is why people can eat so many potato chips at a sitting”\",\"suggested_fix\":\"Replace «papas fritas» with «papas fritas de bolsa» to distinguish the snack from French fries.\",\"translation_quote\":\"«Por eso la gente puede comer tantas papas fritas de una sentada»\"}],\"findings_complete\":true,\"passed\":false,\"score\":91}",
+    "content_bytes": 1251,
+    "content_evidence_truncated": false,
+    "content_sha256": "85907278dd64e6b2802b03c22d3a365edf23deda3e9a17e33fdfb3f892aee7c7",
+    "finish_reason": "stop",
+    "model": "gpt-6-luna",
+    "outcome": "structured_response",
+    "provider_failure": null,
+    "usage": {
+      "completion_tokens": 789,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 495,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 7532,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 6429,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 8321
+    }
+  },
+  "review_attempts": 2,
+  "stage": "review2",
+  "translation_attempts": 2
+}

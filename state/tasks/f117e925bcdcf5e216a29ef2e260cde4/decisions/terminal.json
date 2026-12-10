@@ -1,0 +1,14 @@
+{
+  "findings": [
+    {
+      "location": "HTML, poem beginning “Une toute alma” (line 4)",
+      "severity": "major",
+      "source_quote": "“Now, Lord, the glorious fullness give. / And all in all for ever live!”",
+      "suggested_fix": "“Agora, Senhor, concede a gloriosa plenitude. / E vivamos para sempre tendo-te como tudo em todos!”",
+      "translation_quote": "“Agora, Senhor, concede a gloriosa plenitude. / E vive para sempre como tudo em todos!”"
+    }
+  ],
+  "outcome": "not_ready",
+  "reason": "Final review failed; a recovery continuation must pass admission",
+  "stage": "terminal"
+}

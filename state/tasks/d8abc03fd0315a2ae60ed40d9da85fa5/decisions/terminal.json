@@ -1,0 +1,14 @@
+{
+  "findings": [
+    {
+      "location": "Lista de citas bíblicas, Sal. 27:5",
+      "severity": "minor",
+      "source_quote": "“In the time of trouble He shall hide me in His pavilion; in the secret of his tabernacle shall he hide me.”",
+      "suggested_fix": "«En el día de la angustia me esconderá en su pabellón; en lo secreto de su tabernáculo me esconderá».",
+      "translation_quote": "«En el día de la angustia me esconderá en su tabernáculo; en lo secreto de su tabernáculo me esconderá»"
+    }
+  ],
+  "outcome": "complete",
+  "reason": null,
+  "stage": "terminal"
+}

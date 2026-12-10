@@ -1,0 +1,38 @@
+{
+  "provenance": {
+    "model": "gpt-6-luna",
+    "request_id": "26804883-308e-4742-ab6c-d8b34d46ca4d",
+    "response_id": "chatcmpl-EtTYjeklccBzjMymU7Hw2SpivnRAu",
+    "usage": {
+      "completion_tokens": 861,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 757,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 9258,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 8155,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 10119
+    }
+  },
+  "received_at": "2026-12-10T08:25:22+00:00",
+  "result": {
+    "findings": [
+      {
+        "location": "Paragraph 3, quotation of John 6:53",
+        "severity": "minor",
+        "source_quote": "Except ye eat the flesh of the Son of man",
+        "suggested_fix": "“Msipoula mwili wa Mwana wa Adamu”",
+        "translation_quote": "Msipoula mwili wake Mwana wa Adamu"
+      }
+    ],
+    "findings_complete": true,
+    "passed": true,
+    "score": 98
+  }
+}

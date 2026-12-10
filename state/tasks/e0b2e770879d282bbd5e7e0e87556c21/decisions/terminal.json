@@ -1,0 +1,21 @@
+{
+  "findings": [
+    {
+      "location": "Paragraph beginning “Maono yake kuhusu ukuu”; phrase “melodia ya furaha”",
+      "severity": "minor",
+      "source_quote": "“let the melody of joy lead us sunward”",
+      "suggested_fix": "Replace “melodia ya furaha” with “melodi ya furaha” (or “wimbo wa furaha”) for standard Kiswahili.",
+      "translation_quote": "“uruhusu melodia ya furaha ituongoze kuelekea jua.”"
+    },
+    {
+      "location": "Final image alt text",
+      "severity": "minor",
+      "source_quote": "“The published four-stanza shape-note score of Joyful, Joyful, We Adore Thee”",
+      "suggested_fix": "Clarify the musical notation term, for example: “Alama ya muziki ya noti za umbo maalumu, iliyochapishwa ikiwa na beti nne za ‘Furaha, Furaha, Tunakuabudu’...”",
+      "translation_quote": "“Alama ya noti ya umbo la noti iliyochapishwa yenye beti nne ya Furaha, Furaha, Tunakuabudu...”"
+    }
+  ],
+  "outcome": "complete",
+  "reason": null,
+  "stage": "terminal"
+}

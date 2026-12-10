@@ -1,0 +1,32 @@
+{
+  "received_at": "2026-12-10T08:24:58+00:00",
+  "response": {
+    "content": "{\"findings\":[{\"location\":\"2 Corinthians 7:1 quotation\",\"severity\":\"major\",\"source_quote\":\"“let us cleanse ourselves from all filthiness of the flesh and spirit”\",\"suggested_fix\":\"将“身体和灵魂一切的污秽”改为“肉体和灵一切的污秽”，以保留原文“flesh and spirit”的对照。\",\"translation_quote\":\"“除去身体和灵魂一切的污秽”\"},{\"location\":\"结尾司布真引文\",\"severity\":\"major\",\"source_quote\":\"“adorn the doctrine of God our Savior in all things.”\",\"suggested_fix\":\"将“尊荣我们救主上帝的道理”改为“凡事都要装饰我们救主上帝的道理”或其他能表达“adorn”的译法。\",\"translation_quote\":\"“凡事都要尊荣我们救主上帝的道理”\"}],\"findings_complete\":true,\"passed\":false,\"score\":93}",
+    "content_bytes": 797,
+    "content_evidence_truncated": false,
+    "content_sha256": "83d68529f221a9bc3d38996a94117a63b57d3a58429959d8fce82a7598b00793",
+    "finish_reason": "stop",
+    "model": "gpt-6-luna",
+    "outcome": "structured_response",
+    "provider_failure": null,
+    "usage": {
+      "completion_tokens": 690,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 461,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 15075,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 13972,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 15765
+    }
+  },
+  "review_attempts": 1,
+  "stage": "review2",
+  "translation_attempts": 2
+}

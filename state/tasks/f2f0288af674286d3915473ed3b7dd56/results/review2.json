@@ -1,0 +1,38 @@
+{
+  "provenance": {
+    "model": "gpt-6-luna",
+    "request_id": "81bb2af8-7dc0-4a49-93cd-89668d61b98e",
+    "response_id": "chatcmpl-EtTYrRKhWpdah2TrusYH6la0fPN4n",
+    "usage": {
+      "completion_tokens": 877,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 774,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 4784,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 3681,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 5661
+    }
+  },
+  "received_at": "2026-12-10T08:25:29+00:00",
+  "result": {
+    "findings": [
+      {
+        "location": "Dikten, strofen som börjar ”Tell me”",
+        "severity": "major",
+        "source_quote": "“Tell me, or thou shalt never go”",
+        "suggested_fix": "”Säg mig, annars får du aldrig gå”",
+        "translation_quote": "”Säg mig, annars lämnar du mig aldrig”"
+      }
+    ],
+    "findings_complete": true,
+    "passed": false,
+    "score": 92
+  }
+}

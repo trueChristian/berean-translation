@@ -1,0 +1,14 @@
+{
+  "findings": [
+    {
+      "location": "Dikten, strofen som börjar ”Tell me”",
+      "severity": "major",
+      "source_quote": "“Tell me, or thou shalt never go”",
+      "suggested_fix": "”Säg mig, annars får du aldrig gå”",
+      "translation_quote": "”Säg mig, annars lämnar du mig aldrig”"
+    }
+  ],
+  "outcome": "not_ready",
+  "reason": "Final review failed; a recovery continuation must pass admission",
+  "stage": "terminal"
+}

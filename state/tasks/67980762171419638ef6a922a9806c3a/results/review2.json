@@ -1,0 +1,38 @@
+{
+  "provenance": {
+    "model": "gpt-6-luna",
+    "request_id": "08980970-95b8-4a15-8922-5a26f27655b2",
+    "response_id": "chatcmpl-EtTYAXAHcmcVpt5mGS9Mqqy8AVa7x",
+    "usage": {
+      "completion_tokens": 848,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 730,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 8502,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 7399,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 9350
+    }
+  },
+  "received_at": "2026-12-10T08:25:07+00:00",
+  "result": {
+    "findings": [
+      {
+        "location": "Paragraph beginning “Ibland kan ett helt county...”",
+        "severity": "minor",
+        "source_quote": "Sometimes a whole county can be caught off guard",
+        "suggested_fix": "Översätt eller förklara termen, till exempel: ”Ibland kan ett helt administrativt område bli överrumplat”.",
+        "translation_quote": "Ibland kan ett helt county bli överrumplat"
+      }
+    ],
+    "findings_complete": true,
+    "passed": true,
+    "score": 98
+  }
+}

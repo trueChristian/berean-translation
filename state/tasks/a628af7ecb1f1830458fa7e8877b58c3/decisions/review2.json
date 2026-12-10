@@ -1,0 +1,14 @@
+{
+  "findings": [
+    {
+      "location": "Paragraph 5",
+      "severity": "major",
+      "source_quote": "“my wife and I, along with one of our daughters and another couple from church”",
+      "suggested_fix": "Replace «برفقة إحدى بناتنا وزوج آخر من الكنيسة» with «برفقة إحدى بناتنا وزوجين آخرين من الكنيسة» to preserve that another couple (two people) joined the visit.",
+      "translation_quote": "«برفقة إحدى بناتنا وزوج آخر من الكنيسة»"
+    }
+  ],
+  "outcome": "quality_rejection",
+  "reason": null,
+  "stage": "review2"
+}

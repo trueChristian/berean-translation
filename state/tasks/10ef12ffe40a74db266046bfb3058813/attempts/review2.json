@@ -1,0 +1,32 @@
+{
+  "received_at": "2026-12-10T08:24:55+00:00",
+  "response": {
+    "content": "{\"findings\":[{\"location\":\"पैराग्राफ 4, मत्ती 26:26–28 का उद्धरण\",\"severity\":\"major\",\"source_quote\":\"“for this is my blood of the new testament, which is shed for many”\",\"suggested_fix\":\"उद्धरण से “पापों की क्षमा के निमित्त” हटाएँ, ताकि यह केवल स्रोत में छपे अर्थ को व्यक्त करे: “क्योंकि यह वाचा का मेरा लहू है, जो बहुतों के लिए बहाया जाता है।”\",\"translation_quote\":\"“क्योंकि यह वाचा का मेरा लहू है, जो बहुतों के लिए पापों की क्षमा के निमित्त बहाया जाता है”\"},{\"location\":\"पैराग्राफ 6, कुलुस्सियों 3:11 का उद्धरण\",\"severity\":\"major\",\"source_quote\":\"“Barbarian, Scythian”\",\"suggested_fix\":\"“न बर्बर, न शूकर” को “न बर्बर, न स्कूती” (या कोई अन्य प्रचलित हिन्दी रूप) करें; “Scythian” का अर्थ सूअर नहीं है।\",\"translation_quote\":\"“न बर्बर, न शूकर”\"}],\"findings_complete\":true,\"passed\":false,\"score\":89}",
+    "content_bytes": 1475,
+    "content_evidence_truncated": false,
+    "content_sha256": "dc9fdd4c0a2921803f64f975223b64c947802d54020942fce03445dca3e710f6",
+    "finish_reason": "stop",
+    "model": "gpt-6-luna",
+    "outcome": "structured_response",
+    "provider_failure": null,
+    "usage": {
+      "completion_tokens": 794,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 512,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 9520,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 8417,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 10314
+    }
+  },
+  "review_attempts": 1,
+  "stage": "review2",
+  "translation_attempts": 2
+}

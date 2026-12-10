@@ -1,0 +1,38 @@
+{
+  "provenance": {
+    "model": "gpt-6-luna",
+    "request_id": "fe19d076-00ed-465e-ae78-afcab9432d01",
+    "response_id": "chatcmpl-EtTYCXcCUcRqMsn6RcGKy4P0RTGk2",
+    "usage": {
+      "completion_tokens": 790,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 651,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 3076,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 1973,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 3866
+    }
+  },
+  "received_at": "2026-12-10T08:25:21+00:00",
+  "result": {
+    "findings": [
+      {
+        "location": "HTML, second paragraph",
+        "severity": "minor",
+        "source_quote": "“I feel like she knows me, and it causes conviction with tears.”",
+        "suggested_fix": "“मुझे लगता है कि वह मुझे जानती हैं, और इससे आँसुओं के साथ मेरे भीतर आत्मिक दृढ़ विश्वास जागता है।”",
+        "translation_quote": "“मुझे लगता है कि वह मुझे जानती हैं, और इससे आँसुओं के साथ मेरे हृदय में दोष-बोध जागता है।”"
+      }
+    ],
+    "findings_complete": true,
+    "passed": true,
+    "score": 98
+  }
+}

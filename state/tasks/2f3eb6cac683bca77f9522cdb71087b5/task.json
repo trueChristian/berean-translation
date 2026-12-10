@@ -5,7 +5,6 @@
   "autonomous_recovery": false,
   "base_html_sha256": null,
   "base_metadata_sha256": null,
-  "batch": "00b52d61c52d419a89ab9e0c87359c8d",
   "campaign": "auto-725977ced2a7c5eebc4bb0c3fc8f43fbb49aa118d9149281493c80181b690ca7",
   "created_at": "2026-12-04T11:24:16+00:00",
   "events": [
@@ -48,18 +47,40 @@
         },
         "total_tokens": 26304
       }
+    },
+    {
+      "model": "gpt-6-luna",
+      "stage": "review2",
+      "usage": {
+        "completion_tokens": 880,
+        "completion_tokens_details": {
+          "accepted_prediction_tokens": 0,
+          "audio_tokens": 0,
+          "reasoning_tokens": 706,
+          "rejected_prediction_tokens": 0
+        },
+        "prompt_tokens": 17142,
+        "prompt_tokens_details": {
+          "audio_tokens": 0,
+          "cache_write_tokens": 16039,
+          "cached_tokens": 1100
+        },
+        "total_tokens": 18022
+      }
     }
   ],
-  "failure_kind": "structured_response",
+  "failure": "Final review failed; a recovery continuation must pass admission",
+  "failure_kind": "quality_rejection",
   "findings": [
     {
-      "location": "HTML/metadata contract",
-      "severity": "critical",
-      "source_quote": "",
-      "suggested_fix": "HTML structure, IDs, links, or immutable attributes changed; first difference at signature[29]: source /article[1]/p[10]/em[1] ('start', 'em', ()); translation /article[1]/p[10] ('end', 'p')",
-      "translation_quote": ""
+      "location": "본문, “새로운 신앙” 절, 에미 아르놀트의 인용문",
+      "severity": "major",
+      "source_quote": "“Better hookworm, than hooked cross (swastika).”",
+      "suggested_fix": "“갈고리충에 걸리는 편이 갈고리 십자가(만자)를 다는 것보다 낫다.”처럼, 기생충인 hookworm과 나치 상징인 갈고리 십자가를 대조하는 말장난을 살려 옮기세요.",
+      "translation_quote": "“십자가에 걸리는 것보다 구충에 걸리는 편이 낫다.”"
     }
   ],
+  "finished_at": "2026-12-10T08:24:59+00:00",
   "id": "2f3eb6cac683bca77f9522cdb71087b5",
   "issue_id": "e4a7fc78-9aac-5bb1-9566-12c2a6c03eff",
   "language": "kor",
@@ -148,9 +169,11 @@
     }
   },
   "protected": false,
+  "quality_score": 93,
   "rejection_reason": "Audit the full candidate against the authoritative English and substantiate each finding",
   "review_attempts": 1,
   "review_model": "gpt-6-luna",
+  "review_model_actual": "gpt-6-luna",
   "source_snapshot": "state/sources/92d18bd217f668458b3ca22fb7a2aa8a00d002382936280159ab50b40e3aea29.json",
   "stage": "review2",
   "stage_budget": {
@@ -166,7 +189,7 @@
     "total_reserved_usd": 0.131317,
     "version": 1
   },
-  "status": "in_batch",
+  "status": "not_ready",
   "translation_attempts": 2,
   "translation_key": "8d9b2a68e401317ae9b11bb9855c37ee873f71da87c03b3dd1d5255fa10c922c",
   "translation_model_actual": "gpt-6-luna"

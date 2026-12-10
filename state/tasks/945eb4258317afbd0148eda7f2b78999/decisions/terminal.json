@@ -1,0 +1,14 @@
+{
+  "findings": [
+    {
+      "location": "Υποσημείωση 3",
+      "severity": "major",
+      "source_quote": "The “tsch” in German has a “ch” sound.",
+      "suggested_fix": "Στα γερμανικά, το «tsch» έχει ήχο σαν το αγγλικό «ch».",
+      "translation_quote": "Στα γερμανικά, το «tsch» προφέρεται όπως το «τσ»."
+    }
+  ],
+  "outcome": "not_ready",
+  "reason": "Final review failed; a recovery continuation must pass admission",
+  "stage": "terminal"
+}

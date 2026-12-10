@@ -1,0 +1,21 @@
+{
+  "findings": [
+    {
+      "location": "HTML, paragrafo sotto «Il Vangelo secondo Luca»",
+      "severity": "minor",
+      "source_quote": "“apostello,” which looks very much like our English word “apostle.”",
+      "suggested_fix": "Rendi il gioco di parole senza usare «apostolato», che in italiano indica l’attività apostolica: per esempio, «Gabriele fu reso apostolo, cioè incaricato come messaggero di Dio»",
+      "translation_quote": "«apostello», che assomiglia molto alla nostra parola italiana «apostolo». E c’è un motivo: è esattamente quello che accadde. Gabriele fu «apostolato», ovvero incaricato come messaggero di Dio."
+    },
+    {
+      "location": "HTML, riferimenti biblici in «Il Vangelo secondo Luca» e «Un profeta simile a Mosè»",
+      "severity": "minor",
+      "source_quote": "“Lu. 1:30-33”; “De. 18:15”",
+      "suggested_fix": "Usa abbreviazioni italiane convenzionali, mantenendo esattamente numeri e intervalli: «Lc 1:30-33» e «Deut 18:15».",
+      "translation_quote": "«Lu. 1:30-33»; «De. 18:15»"
+    }
+  ],
+  "outcome": "quality_pass",
+  "reason": null,
+  "stage": "review2"
+}

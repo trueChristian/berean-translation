@@ -1,0 +1,45 @@
+{
+  "provenance": {
+    "model": "gpt-6-luna",
+    "request_id": "cb9b67df-351d-47c7-942c-2260c7be01ef",
+    "response_id": "chatcmpl-EtTYj0Rg36vafvx6beptd77V4rYiX",
+    "usage": {
+      "completion_tokens": 1162,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 958,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 25845,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 24742,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 27007
+    }
+  },
+  "received_at": "2026-12-10T08:25:02+00:00",
+  "result": {
+    "findings": [
+      {
+        "location": "L’obéissance joyeuse, citation du courriel",
+        "severity": "minor",
+        "source_quote": "“all the baby clothes our son has grown out of”",
+        "suggested_fix": "Remplacer par « tous les vêtements de bébé que notre fils avait cessé de porter » (ou une formulation équivalente).",
+        "translation_quote": "« tous les vêtements de bébé dont notre fils avait grandi »"
+      },
+      {
+        "location": "Progresser ?, paragraphe sur les églises plaines",
+        "severity": "minor",
+        "source_quote": "“in our Plain churches”",
+        "suggested_fix": "Remplacer « nos Églises plaines » par une formulation française intelligible dans ce contexte, par exemple « nos Églises anabaptistes traditionalistes ».",
+        "translation_quote": "« dans nos Églises plaines »"
+      }
+    ],
+    "findings_complete": true,
+    "passed": true,
+    "score": 97
+  }
+}

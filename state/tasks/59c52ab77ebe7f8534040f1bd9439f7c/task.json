@@ -5,7 +5,6 @@
   "autonomous_recovery": false,
   "base_html_sha256": null,
   "base_metadata_sha256": null,
-  "batch": "00b52d61c52d419a89ab9e0c87359c8d",
   "campaign": "auto-725977ced2a7c5eebc4bb0c3fc8f43fbb49aa118d9149281493c80181b690ca7",
   "created_at": "2026-12-04T11:24:15+00:00",
   "events": [
@@ -68,25 +67,40 @@
         },
         "total_tokens": 3584
       }
-    }
-  ],
-  "failure_kind": "structured_response",
-  "findings": [
-    {
-      "location": "歌词，第3节第4行",
-      "severity": "major",
-      "source_quote": "Emptied of sin and self may I be.",
-      "suggested_fix": "愿我脱离罪与自我，得以洁净。",
-      "translation_quote": "愿我脱离罪与自我，成为空虚无有。"
     },
     {
-      "location": "标题",
-      "severity": "minor",
-      "source_quote": "Sober Minded",
-      "suggested_fix": "清醒自守",
-      "translation_quote": "谨守清醒"
+      "model": "gpt-6-luna",
+      "stage": "review2",
+      "usage": {
+        "completion_tokens": 780,
+        "completion_tokens_details": {
+          "accepted_prediction_tokens": 0,
+          "audio_tokens": 0,
+          "reasoning_tokens": 680,
+          "rejected_prediction_tokens": 0
+        },
+        "prompt_tokens": 2681,
+        "prompt_tokens_details": {
+          "audio_tokens": 0,
+          "cache_write_tokens": 1578,
+          "cached_tokens": 1100
+        },
+        "total_tokens": 3461
+      }
     }
   ],
+  "failure": "Final review failed; a recovery continuation must pass admission",
+  "failure_kind": "quality_rejection",
+  "findings": [
+    {
+      "location": "HTML paragraph 3",
+      "severity": "major",
+      "source_quote": "Truth is no longer relevant but relative.",
+      "suggested_fix": "真理不再受到重视，而被视为相对的。",
+      "translation_quote": "真理不再是绝对的，而成了相对的。"
+    }
+  ],
+  "finished_at": "2026-12-10T08:25:05+00:00",
   "id": "59c52ab77ebe7f8534040f1bd9439f7c",
   "issue_id": "e0397047-e2ff-4ec0-bacc-8c286b979f15",
   "language": "cmn",
@@ -175,7 +189,7 @@
     }
   },
   "protected": false,
-  "quality_score": 93,
+  "quality_score": 94,
   "rejection_reason": "Audit the full candidate against the authoritative English and substantiate each finding",
   "review_attempts": 2,
   "review_model": "gpt-6-luna",
@@ -195,7 +209,7 @@
     "total_reserved_usd": 0.086375,
     "version": 1
   },
-  "status": "in_batch",
+  "status": "not_ready",
   "translation_attempts": 2,
   "translation_key": "3f42f018636b7a50eb031574995fb9beec13c4d740d78eef3b02828c37ef55b2",
   "translation_model_actual": "gpt-6-luna"

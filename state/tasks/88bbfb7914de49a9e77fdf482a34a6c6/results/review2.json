@@ -1,0 +1,38 @@
+{
+  "provenance": {
+    "model": "gpt-6-luna",
+    "request_id": "3650983a-4ea2-4b50-9e68-0c147a8de27a",
+    "response_id": "chatcmpl-EtTZ3ZVj88e0SGQ8hLcUOg8dlfMgs",
+    "usage": {
+      "completion_tokens": 756,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 652,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 4008,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 2905,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 4764
+    }
+  },
+  "received_at": "2026-12-10T08:25:12+00:00",
+  "result": {
+    "findings": [
+      {
+        "location": "Letter paragraph beginning “Oh, please, please, there is a way”",
+        "severity": "minor",
+        "source_quote": "“Assure your hearts because of Him.”",
+        "suggested_fix": "היו בטוחים בלבכם בזכותו.",
+        "translation_quote": "“חזקו את לבכם בזכותו.”"
+      }
+    ],
+    "findings_complete": true,
+    "passed": true,
+    "score": 99
+  }
+}

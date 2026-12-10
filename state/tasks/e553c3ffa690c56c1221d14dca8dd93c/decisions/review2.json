@@ -1,0 +1,21 @@
+{
+  "findings": [
+    {
+      "location": "A prophet like unto Moses, paragraph after Deuteronomy 34:9-12 quotation",
+      "severity": "major",
+      "source_quote": "We see that the author knows about Joshua, but then goes right on to say that Joshua was not equal to Moses.",
+      "suggested_fix": "We zien dat de schrijver weet van Jozua, maar vervolgens meteen zegt dat Jozua niet gelijk was aan Mozes.",
+      "translation_quote": "We zien dat de schrijver van Jozua weet, maar vervolgens meteen zegt dat Jozua niet gelijk was aan Mozes."
+    },
+    {
+      "location": "The problem, paragraph beginning “But … God knew”",
+      "severity": "major",
+      "source_quote": "The rescue was to occur later on in history, but God submitted man in hope",
+      "suggested_fix": "De redding zou later in de geschiedenis plaatsvinden, maar God onderwierp de mens in hoop",
+      "translation_quote": "De redding zou later in de geschiedenis plaatsvinden, maar God stelde de mens in hoop onder"
+    }
+  ],
+  "outcome": "quality_rejection",
+  "reason": null,
+  "stage": "review2"
+}

@@ -1,0 +1,32 @@
+{
+  "received_at": "2026-12-10T08:25:06+00:00",
+  "response": {
+    "content": "{\"findings\":[{\"location\":\"Section 4, paragraph 2\",\"severity\":\"minor\",\"source_quote\":\"“we were rarely without someone extra in our home”\",\"suggested_fix\":\"Change to “meestal was daar iemand ekstra in ons huis” to express that there was usually someone extra in the home.\",\"translation_quote\":\"“daar was selde nie iemand ekstra in ons huis nie”\"},{\"location\":\"Section 5, quoted passage\",\"severity\":\"minor\",\"source_quote\":\"“clean out my pantry”\",\"suggested_fix\":\"Change “my spens uit te pak” to “my spens uit te ruim” or “my spens skoon te maak” to convey clearing or cleaning out the pantry.\",\"translation_quote\":\"“my spens uit te pak”\"}],\"findings_complete\":true,\"passed\":true,\"score\":98}",
+    "content_bytes": 719,
+    "content_evidence_truncated": false,
+    "content_sha256": "7bb57ef6bd88818d5edbaab990461e6d4600d00d5671f70bdc2a6f5197c1bf75",
+    "finish_reason": "stop",
+    "model": "gpt-6-luna",
+    "outcome": "structured_response",
+    "provider_failure": null,
+    "usage": {
+      "completion_tokens": 891,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 701,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 7207,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 6104,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 8098
+    }
+  },
+  "review_attempts": 2,
+  "stage": "review2",
+  "translation_attempts": 2
+}

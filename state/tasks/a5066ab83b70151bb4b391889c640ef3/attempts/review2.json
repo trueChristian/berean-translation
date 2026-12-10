@@ -1,0 +1,32 @@
+{
+  "received_at": "2026-12-10T08:25:17+00:00",
+  "response": {
+    "content": "{\"findings\":[{\"location\":\"HTML, paragraph beginning «Πολλοί πιστεύουν ότι ο Χριστός απλώς αναφέρεται…»\",\"severity\":\"minor\",\"source_quote\":\"the principles portrayed in John 6\",\"suggested_fix\":\"Change «στο Ιωάννης 6» to «στον Ιωάννη 6».\",\"translation_quote\":\"οι αρχές που παρουσιάζονται στο Ιωάννης 6\"}],\"findings_complete\":true,\"passed\":true,\"score\":98}",
+    "content_bytes": 455,
+    "content_evidence_truncated": false,
+    "content_sha256": "77a8fc937b5c3a0ab2ece9a060670cb80d40b3fb40e42f7ecdeea91e5c7415df",
+    "finish_reason": "stop",
+    "model": "gpt-6-luna",
+    "outcome": "structured_response",
+    "provider_failure": null,
+    "usage": {
+      "completion_tokens": 719,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 592,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 10633,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 9530,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 11352
+    }
+  },
+  "review_attempts": 1,
+  "stage": "review2",
+  "translation_attempts": 2
+}

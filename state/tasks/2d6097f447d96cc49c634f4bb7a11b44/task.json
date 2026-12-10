@@ -5,7 +5,6 @@
   "autonomous_recovery": false,
   "base_html_sha256": null,
   "base_metadata_sha256": null,
-  "batch": "00b52d61c52d419a89ab9e0c87359c8d",
   "campaign": "auto-725977ced2a7c5eebc4bb0c3fc8f43fbb49aa118d9149281493c80181b690ca7",
   "created_at": "2026-12-04T11:24:16+00:00",
   "events": [
@@ -48,18 +47,39 @@
         },
         "total_tokens": 14405
       }
+    },
+    {
+      "model": "gpt-6-luna",
+      "stage": "review2",
+      "usage": {
+        "completion_tokens": 876,
+        "completion_tokens_details": {
+          "accepted_prediction_tokens": 0,
+          "audio_tokens": 0,
+          "reasoning_tokens": 773,
+          "rejected_prediction_tokens": 0
+        },
+        "prompt_tokens": 9725,
+        "prompt_tokens_details": {
+          "audio_tokens": 0,
+          "cache_write_tokens": 8622,
+          "cached_tokens": 1100
+        },
+        "total_tokens": 10601
+      }
     }
   ],
   "failure_kind": "structured_response",
   "findings": [
     {
-      "location": "HTML/metadata contract",
-      "severity": "critical",
-      "source_quote": "",
-      "suggested_fix": "HTML structure, IDs, links, or immutable attributes changed; first difference at signature[67]: source /article[1]/p[18]/em[1] ('start', 'em', ()); translation /article[1]/p[18] ('end', 'p')",
-      "translation_quote": ""
+      "location": "脚注1：姓氏列表",
+      "severity": "minor",
+      "source_quote": "Newcomer",
+      "suggested_fix": "将“新来者”改为姓氏音译，例如“纽科默”，以免把姓氏误译成普通词语。",
+      "translation_quote": "新来者"
     }
   ],
+  "finished_at": "2026-12-10T08:24:59+00:00",
   "id": "2d6097f447d96cc49c634f4bb7a11b44",
   "issue_id": "e0ce36a8-9040-4c54-94ea-6db6d0dcd0b7",
   "language": "cmn",
@@ -148,9 +168,11 @@
     }
   },
   "protected": false,
+  "quality_score": 98,
   "rejection_reason": "Audit the full candidate against the authoritative English and substantiate each finding",
   "review_attempts": 1,
   "review_model": "gpt-6-luna",
+  "review_model_actual": "gpt-6-luna",
   "source_snapshot": "state/sources/a81d6eb7dd404167a14fad588b6eea9c378e1669fd392cd2e833eeae50b255e9.json",
   "stage": "review2",
   "stage_budget": {
@@ -166,7 +188,7 @@
     "total_reserved_usd": 0.090783,
     "version": 1
   },
-  "status": "in_batch",
+  "status": "complete",
   "translation_attempts": 2,
   "translation_key": "b87859730616fbb402693c8534d9ba78eae40ffc55a064b4e39e1404f2e16c7e",
   "translation_model_actual": "gpt-6-luna"

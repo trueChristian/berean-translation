@@ -5,7 +5,6 @@
   "autonomous_recovery": false,
   "base_html_sha256": null,
   "base_metadata_sha256": null,
-  "batch": "00b52d61c52d419a89ab9e0c87359c8d",
   "campaign": "auto-725977ced2a7c5eebc4bb0c3fc8f43fbb49aa118d9149281493c80181b690ca7",
   "created_at": "2026-12-04T11:24:16+00:00",
   "events": [
@@ -68,18 +67,39 @@
         },
         "total_tokens": 14821
       }
+    },
+    {
+      "model": "gpt-6-luna",
+      "stage": "review2",
+      "usage": {
+        "completion_tokens": 837,
+        "completion_tokens_details": {
+          "accepted_prediction_tokens": 0,
+          "audio_tokens": 0,
+          "reasoning_tokens": 708,
+          "rejected_prediction_tokens": 0
+        },
+        "prompt_tokens": 10068,
+        "prompt_tokens_details": {
+          "audio_tokens": 0,
+          "cache_write_tokens": 8965,
+          "cached_tokens": 1100
+        },
+        "total_tokens": 10905
+      }
     }
   ],
   "failure_kind": "structured_response",
   "findings": [
     {
-      "location": "الفقرة الأولى",
-      "severity": "major",
-      "source_quote": "“other nonconforming Christian groups”",
-      "suggested_fix": "استبدل «جماعات مسيحية أخرى غير conforming» بـ«جماعات مسيحية أخرى غير ممتثلة»",
-      "translation_quote": "«جماعات مسيحية أخرى غير conforming»"
+      "location": "Scripture quotation, Galatians 6:1",
+      "severity": "minor",
+      "source_quote": "“considering thyself, lest thou also be tempted”",
+      "suggested_fix": "Replace «ناظرين إلى نفسك» with «ناظرًا كلٌّ إلى نفسه» to keep the singular address consistent with «نفسك».",
+      "translation_quote": "«ناظرين إلى نفسك لئلا تُجرّب أنت أيضًا»"
     }
   ],
+  "finished_at": "2026-12-10T08:24:58+00:00",
   "id": "2686403b9b275288b7581dd4798723a5",
   "issue_id": "e0ce36a8-9040-4c54-94ea-6db6d0dcd0b7",
   "language": "ara",
@@ -168,7 +188,7 @@
     }
   },
   "protected": false,
-  "quality_score": 92,
+  "quality_score": 99,
   "rejection_reason": "Audit the full candidate against the authoritative English and substantiate each finding",
   "review_attempts": 2,
   "review_model": "gpt-6-luna",
@@ -188,7 +208,7 @@
     "total_reserved_usd": 0.090774,
     "version": 1
   },
-  "status": "in_batch",
+  "status": "complete",
   "translation_attempts": 2,
   "translation_key": "b87859730616fbb402693c8534d9ba78eae40ffc55a064b4e39e1404f2e16c7e",
   "translation_model_actual": "gpt-6-luna"

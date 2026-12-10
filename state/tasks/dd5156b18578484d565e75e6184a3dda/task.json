@@ -5,7 +5,6 @@
   "autonomous_recovery": false,
   "base_html_sha256": null,
   "base_metadata_sha256": null,
-  "batch": "00b52d61c52d419a89ab9e0c87359c8d",
   "campaign": "auto-725977ced2a7c5eebc4bb0c3fc8f43fbb49aa118d9149281493c80181b690ca7",
   "created_at": "2026-12-04T11:24:15+00:00",
   "events": [
@@ -68,18 +67,46 @@
         },
         "total_tokens": 10179
       }
+    },
+    {
+      "model": "gpt-6-luna",
+      "stage": "review2",
+      "usage": {
+        "completion_tokens": 1112,
+        "completion_tokens_details": {
+          "accepted_prediction_tokens": 0,
+          "audio_tokens": 0,
+          "reasoning_tokens": 798,
+          "rejected_prediction_tokens": 0
+        },
+        "prompt_tokens": 6844,
+        "prompt_tokens_details": {
+          "audio_tokens": 0,
+          "cache_write_tokens": 5741,
+          "cached_tokens": 1100
+        },
+        "total_tokens": 7956
+      }
     }
   ],
   "failure_kind": "structured_response",
   "findings": [
     {
-      "location": "The “I will” list and the Fear section: Scripture references for Psalms 18:1, 18:3a, 39:1b, 52:9b, 56:3b, 56:4b, 69:30a, 77:11a, and 77:12",
-      "severity": "major",
-      "source_quote": "“–Psalm 18:1”; “–Psalm 18:3a”; “–Psalm 39:1b”; “–Psalm 52:9b”; “–Psalm 56:3b”; “–Psalm 56:4b”; “–Psalm 69:30a”; “–Psalm 77:11a”; “–Psalm 77:12”; and “–Psalm 56:3.”",
-      "suggested_fix": "Use the exact chapter and verse numbers printed in the source for these references: תהילים י״ח:א׳, י״ח:ג׳, ל״ט:א׳, נ״ב:ט׳, נ״ו:ג׳, נ״ו:ד׳, ס״ט:ל׳, ע״ז:י״א, ע״ז:י״ב, and נ״ו:ג׳, respectively. Preserve the source’s verse-letter qualifiers where present.",
-      "translation_quote": "The corresponding references are rendered as “תהילים י״ח:ב׳”; “תהילים י״ח:ד׳”; “תהילים ל״ט:ב׳”; “תהילים נ״ב:י״א”; “תהילים נ״ו:ד׳”; “תהילים נ״ו:ה׳”; “תהילים ס״ט:ל״א”; “תהילים ע״ז:י״ב”; “תהילים ע״ז:י״ג”; and “תהילים נ״ו:ד׳.”"
+      "location": "Article, list of David’s “I wills,” Psalm citations (Psalm 32:5b, 66:16b, 71:16a, 17:15b)",
+      "severity": "minor",
+      "source_quote": "–Psalm 32:5b; –Psalm 66:16b; –Psalm 71:16a; –Psalm 17:15b",
+      "suggested_fix": "Restore the printed subverse markers in the Hebrew citations: תהילים ל״ב:ה׳ ב׳; תהילים ס״ו:ט״ז ב׳; תהילים ע״א:ט״ז א׳; תהילים י״ז:ט״ו ב׳.",
+      "translation_quote": "–תהילים ל״ב:ה׳; –תהילים ס״ו:ט״ז; –תהילים ע״א:ט״ז; –תהילים י״ז:ט״ו"
+    },
+    {
+      "location": "Article, Gossip section, Ephesians 4:29 quotation",
+      "severity": "minor",
+      "source_quote": "Let no corrupt communication proceed out of your mouth",
+      "suggested_fix": "Use a broader rendering such as „אל יצא מפיכם שום דיבור משחית” to convey corrupt/harmful speech, rather than only obscene speech.",
+      "translation_quote": "אל תצא מפיכם שום דיבור ניבול"
     }
   ],
+  "finished_at": "2026-12-10T08:25:26+00:00",
   "id": "dd5156b18578484d565e75e6184a3dda",
   "issue_id": "da792693-72ef-5710-88dc-6b10ec428ba6",
   "language": "heb",
@@ -168,7 +195,7 @@
     }
   },
   "protected": false,
-  "quality_score": 91,
+  "quality_score": 97,
   "rejection_reason": "Audit the full candidate against the authoritative English and substantiate each finding",
   "review_attempts": 2,
   "review_model": "gpt-6-luna",
@@ -188,7 +215,7 @@
     "total_reserved_usd": 0.088778,
     "version": 1
   },
-  "status": "in_batch",
+  "status": "complete",
   "translation_attempts": 2,
   "translation_key": "9b139dcc19047f916d902b0877182776363814fcc8a0e6d49a2d647192f4495e",
   "translation_model_actual": "gpt-6-luna"

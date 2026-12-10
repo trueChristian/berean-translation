@@ -1,0 +1,21 @@
+{
+  "findings": [
+    {
+      "location": "Заключительная молитва, ссылка после «Твоим Духом»",
+      "severity": "major",
+      "source_quote": "«by Your Spirit (1 Co. 3.18)»",
+      "suggested_fix": "Сохранить ссылку, указанную в оригинале: «(1 Кор. 3:18)».",
+      "translation_quote": "«Твоим Духом (2 Кор. 3:18)»"
+    },
+    {
+      "location": "Текст альтернативы, alt у изображения",
+      "severity": "minor",
+      "source_quote": "«with a ribbon bookmark»",
+      "suggested_fix": "Исправить грамматическую форму: «Закрытая чёрная Библия с ленточной закладкой».",
+      "translation_quote": "«Закрытая чёрная Библия со ленточной закладкой»"
+    }
+  ],
+  "outcome": "not_ready",
+  "reason": "Final review failed; a recovery continuation must pass admission",
+  "stage": "terminal"
+}

@@ -1,0 +1,14 @@
+{
+  "findings": [
+    {
+      "location": "Article, section “4. קנה חכמה,” paragraph beginning “קנו חכמה.”",
+      "severity": "minor",
+      "source_quote": "“That’s a rare commodity in young people today, but it’s still available”",
+      "suggested_fix": "Replace “זו מצרך נדיר בקרב צעירים כיום, אך היא עדיין זמינה” with “זהו מצרך נדיר בקרב צעירים כיום, אך הוא עדיין זמין” to agree with the masculine noun מצרך.",
+      "translation_quote": "“זו מצרך נדיר בקרב צעירים כיום, אך היא עדיין זמינה”"
+    }
+  ],
+  "outcome": "quality_pass",
+  "reason": null,
+  "stage": "review2"
+}

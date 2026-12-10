@@ -1,0 +1,21 @@
+{
+  "findings": [
+    {
+      "location": "Paragraph 3",
+      "severity": "major",
+      "source_quote": "“The unforgettableness of that moment when, for the first time, the spirit of the master is displayed in the servant.”",
+      "suggested_fix": "Replace „רוחו של האדון מתגלה במשרתו” with „רוחו של רבו מתגלה במשרתו” to preserve the reference to Elijah as Elisha’s master.",
+      "translation_quote": "„בפעם הראשונה רוחו של האדון מתגלה במשרתו.”"
+    },
+    {
+      "location": "Paragraph 16",
+      "severity": "minor",
+      "source_quote": "“So I am just a meliorist, believing that He wills to make the world better”",
+      "suggested_fix": "Preserve the idea of identifying as a meliorist, for example: „לכן אני פשוט מאמין בשיפור הדרגתי של העולם, ומאמין שאלוהים רוצה לעשות את העולם טוב יותר...”",
+      "translation_quote": "„לכן אני פשוט מאמין שאפשר לשפר את העולם, מאמין שהוא רוצה להפוך את העולם לטוב יותר...”"
+    }
+  ],
+  "outcome": "quality_rejection",
+  "reason": null,
+  "stage": "review2"
+}

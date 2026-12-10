@@ -5,7 +5,6 @@
   "autonomous_recovery": false,
   "base_html_sha256": null,
   "base_metadata_sha256": null,
-  "batch": "00b52d61c52d419a89ab9e0c87359c8d",
   "campaign": "auto-725977ced2a7c5eebc4bb0c3fc8f43fbb49aa118d9149281493c80181b690ca7",
   "created_at": "2026-12-04T11:24:17+00:00",
   "events": [
@@ -68,18 +67,31 @@
         },
         "total_tokens": 6111
       }
+    },
+    {
+      "model": "gpt-6-luna",
+      "stage": "review2",
+      "usage": {
+        "completion_tokens": 476,
+        "completion_tokens_details": {
+          "accepted_prediction_tokens": 0,
+          "audio_tokens": 0,
+          "reasoning_tokens": 444,
+          "rejected_prediction_tokens": 0
+        },
+        "prompt_tokens": 4393,
+        "prompt_tokens_details": {
+          "audio_tokens": 0,
+          "cache_write_tokens": 3290,
+          "cached_tokens": 1100
+        },
+        "total_tokens": 4869
+      }
     }
   ],
   "failure_kind": "structured_response",
-  "findings": [
-    {
-      "location": "HTML, list item quoting Psalm 31:20",
-      "severity": "major",
-      "source_quote": "“Thou shalt hide them in the secret of his presence from the pride of man”",
-      "suggested_fix": "„Du wirst sie im Verborgenen seiner Gegenwart vor dem Hochmut der Menschen verbergen“",
-      "translation_quote": "„Du wirst sie im Verborgenen deiner Gegenwart vor dem Hochmut der Menschen verbergen“"
-    }
-  ],
+  "findings": [],
+  "finished_at": "2026-12-10T08:25:13+00:00",
   "id": "8f6441d904682298e3b852b42b097f26",
   "issue_id": "e4a7fc78-9aac-5bb1-9566-12c2a6c03eff",
   "language": "deu",
@@ -168,7 +180,7 @@
     }
   },
   "protected": false,
-  "quality_score": 94,
+  "quality_score": 98,
   "rejection_reason": "Audit the full candidate against the authoritative English and substantiate each finding",
   "review_attempts": 2,
   "review_model": "gpt-6-luna",
@@ -188,7 +200,7 @@
     "total_reserved_usd": 0.08743,
     "version": 1
   },
-  "status": "in_batch",
+  "status": "complete",
   "translation_attempts": 2,
   "translation_key": "bbdca49608c4cac66fec2e51f6f2fdba2c100e777f9f8acb35f98506f6a62069",
   "translation_model_actual": "gpt-6-luna"

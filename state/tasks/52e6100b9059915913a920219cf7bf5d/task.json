@@ -5,7 +5,6 @@
   "autonomous_recovery": false,
   "base_html_sha256": null,
   "base_metadata_sha256": null,
-  "batch": "00b52d61c52d419a89ab9e0c87359c8d",
   "campaign": "auto-725977ced2a7c5eebc4bb0c3fc8f43fbb49aa118d9149281493c80181b690ca7",
   "created_at": "2026-12-04T11:24:17+00:00",
   "events": [
@@ -68,32 +67,47 @@
         },
         "total_tokens": 8224
       }
+    },
+    {
+      "model": "gpt-6-luna",
+      "stage": "review2",
+      "usage": {
+        "completion_tokens": 958,
+        "completion_tokens_details": {
+          "accepted_prediction_tokens": 0,
+          "audio_tokens": 0,
+          "reasoning_tokens": 722,
+          "rejected_prediction_tokens": 0
+        },
+        "prompt_tokens": 5520,
+        "prompt_tokens_details": {
+          "audio_tokens": 0,
+          "cache_write_tokens": 4417,
+          "cached_tokens": 1100
+        },
+        "total_tokens": 6478
+      }
     }
   ],
-  "failure_kind": "structured_response",
+  "failure": "Final review failed; a recovery continuation must pass admission",
+  "failure_kind": "quality_rejection",
   "findings": [
     {
-      "location": "पहला अनुच्छेद",
+      "location": "पैराग्राफ 7",
       "severity": "major",
-      "source_quote": "“the nature and necessity of regeneration”",
-      "suggested_fix": "“नए जन्म के स्वरूप और उसकी आवश्यकता”",
-      "translation_quote": "“पुनर्जन्म के स्वरूप और उसकी आवश्यकता”"
+      "source_quote": "“the lunatic and leper”",
+      "suggested_fix": "“मानसिक रूप से बीमार और कोढ़ी”",
+      "translation_quote": "“मिरगी के रोगी और कोढ़ी”"
     },
     {
-      "location": "पहला अनुच्छेद",
+      "location": "पैराग्राफ 7",
       "severity": "major",
-      "source_quote": "“this alone redeems, renews, and regains the first life of God in the soul of man”",
-      "suggested_fix": "“यही मनुष्य की आत्मा में परमेश्वर के प्रथम जीवन का छुटकारा दिलाता, नवीनीकरण करता और उसे फिर से स्थापित करता है।”",
-      "translation_quote": "“यही मनुष्य की आत्मा में परमेश्वर के प्रथम जीवन को छुड़ाता, नया करता और फिर से प्राप्त करता है।”"
-    },
-    {
-      "location": "ग्यारहवाँ अनुच्छेद",
-      "severity": "major",
-      "source_quote": "“their long robes, their broad phylacteries, and greetings in the markets”",
-      "suggested_fix": "“अपने लंबे चोगों, चौड़े तफ़िलीन और बाज़ारों में अभिवादन”",
-      "translation_quote": "“अपने लंबे चोगों, चौड़े ताबीज़ों और बाज़ारों में अभिवादन”"
+      "source_quote": "“found Christ to be their Savior and to do all that for them, which they wanted to be done to them”",
+      "suggested_fix": "“मसीह को अपना उद्धारकर्ता पाया और उनसे अपने लिए वह सब करवाया जो वे चाहते थे कि उनके लिए किया जाए” के बजाय लिखें: “मसीह को अपना उद्धारकर्ता पाया, और उन्होंने उनके लिए वह सब किया जो वे चाहते थे कि उनके लिए किया जाए।”",
+      "translation_quote": "“वे मसीह को अपना उद्धारकर्ता कैसे पाए, और उनसे वह सब कैसे करवाया जिसकी उन्हें आवश्यकता थी?”"
     }
   ],
+  "finished_at": "2026-12-10T08:25:04+00:00",
   "id": "52e6100b9059915913a920219cf7bf5d",
   "issue_id": "e4a7fc78-9aac-5bb1-9566-12c2a6c03eff",
   "language": "hin",
@@ -182,7 +196,7 @@
     }
   },
   "protected": false,
-  "quality_score": 89,
+  "quality_score": 91,
   "rejection_reason": "Audit the full candidate against the authoritative English and substantiate each finding",
   "review_attempts": 2,
   "review_model": "gpt-6-luna",
@@ -202,7 +216,7 @@
     "total_reserved_usd": 0.088059,
     "version": 1
   },
-  "status": "in_batch",
+  "status": "not_ready",
   "translation_attempts": 2,
   "translation_key": "850926ba17e8070275b1a775fc07905107f9a396f0c46d539a047ce2950a25d5",
   "translation_model_actual": "gpt-6-luna"

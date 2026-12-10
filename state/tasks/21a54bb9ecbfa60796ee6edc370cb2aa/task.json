@@ -5,7 +5,6 @@
   "autonomous_recovery": false,
   "base_html_sha256": null,
   "base_metadata_sha256": null,
-  "batch": "00b52d61c52d419a89ab9e0c87359c8d",
   "campaign": "auto-725977ced2a7c5eebc4bb0c3fc8f43fbb49aa118d9149281493c80181b690ca7",
   "created_at": "2026-12-04T11:24:16+00:00",
   "events": [
@@ -68,32 +67,47 @@
         },
         "total_tokens": 13435
       }
+    },
+    {
+      "model": "gpt-6-luna",
+      "stage": "review2",
+      "usage": {
+        "completion_tokens": 895,
+        "completion_tokens_details": {
+          "accepted_prediction_tokens": 0,
+          "audio_tokens": 0,
+          "reasoning_tokens": 512,
+          "rejected_prediction_tokens": 0
+        },
+        "prompt_tokens": 8717,
+        "prompt_tokens_details": {
+          "audio_tokens": 0,
+          "cache_write_tokens": 7614,
+          "cached_tokens": 1100
+        },
+        "total_tokens": 9612
+      }
     }
   ],
-  "failure_kind": "structured_response",
+  "failure": "Final review failed; a recovery continuation must pass admission",
+  "failure_kind": "quality_rejection",
   "findings": [
     {
-      "location": "Throughout the article, including the title, section headings, and body paragraphs using “whole foods”",
+      "location": "শিরোনাম, সংশ্লিষ্ট উপশিরোনামগুলো এবং পুরো নিবন্ধে “whole foods” শব্দবন্ধের অনুবাদ",
       "severity": "major",
-      "source_quote": "“Whole Foods”; “Whole foods include meat, vegetables, fruits, and grains.”",
-      "suggested_fix": "Use a consistent Bengali equivalent that conveys whole or minimally processed foods, such as “পূর্ণাঙ্গ খাবার” or “অপ্রক্রিয়াজাত পূর্ণাঙ্গ খাবার,” rather than “সম্পূর্ণ প্রাকৃতিক খাবার.” For example, change the title to “পূর্ণাঙ্গ খাবার খাওয়ার স্বাস্থ্যগত উপকারিতা” and make the same correction at each occurrence while preserving the existing HTML structure.",
-      "translation_quote": "“সম্পূর্ণ প্রাকৃতিক খাবার”; “সম্পূর্ণ প্রাকৃতিক খাবারের মধ্যে রয়েছে মাংস, শাকসবজি, ফল ও শস্য।”"
+      "source_quote": "“Whole Foods” and “Whole foods include meat, vegetables, fruits, and grains. The idea is simply that they have minimal amounts of processing. If they are preserved through canning or freezing, it is without additives.”",
+      "suggested_fix": "“whole foods”-এর জন্য ধারাবাহিকভাবে “পূর্ণাঙ্গ খাবার” (বা সমতুল্য এমন শব্দবন্ধ যা ‘অপ্রক্রিয়াজাত’ বোঝায় না) ব্যবহার করুন। সংজ্ঞায় বলা হয়েছে, এসব খাবার ন্যূনতম প্রক্রিয়াজাত হতে পারে এবং কৌটাজাত বা হিমায়িতও হতে পারে—তাই এগুলোকে পুরো নিবন্ধে “অপ্রক্রিয়াজাত” বলা মূল ধারণাটিকে ভুলভাবে সীমিত করে।",
+      "translation_quote": "“অপ্রক্রিয়াজাত পূর্ণাঙ্গ খাবার”; যেমন, “অপ্রক্রিয়াজাত পূর্ণাঙ্গ খাবারের মধ্যে রয়েছে মাংস, শাকসবজি, ফল ও শস্য” এবং শিরোনাম “অপ্রক্রিয়াজাত পূর্ণাঙ্গ খাবার”"
     },
     {
-      "location": "Paragraph beginning “In many ways, we are healthier despite our diet.”",
+      "location": "“Whole Foods Help with Weight” অংশের প্রথম অনুচ্ছেদ",
       "severity": "minor",
-      "source_quote": "“In many ways, we are healthier despite our diet.”",
-      "suggested_fix": "Remove the added comparison with the past; for example: “অনেক দিক থেকেই, আমাদের খাদ্যাভ্যাস সত্ত্বেও আমরা স্বাস্থ্যবান।”",
-      "translation_quote": "“অনেক দিক থেকেই, আমাদের খাদ্যাভ্যাস সত্ত্বেও আমরা আগের চেয়ে স্বাস্থ্যবান।”"
-    },
-    {
-      "location": "Paragraph beginning “Simply reducing your sugar intake will produce some improvement fairly quickly”",
-      "severity": "minor",
-      "source_quote": "“our sugar levels won’t be climbing and then dropping.”",
-      "suggested_fix": "Convey the pattern of rising and then falling sugar levels rather than saying the levels will no longer rise or fall at all; for example: “আমাদের রক্তে চিনির মাত্রা আর বাড়তে বাড়তে পরে কমে যাবে না।”",
-      "translation_quote": "“আমাদের রক্তে চিনির মাত্রা আর বাড়বে না, পরে কমেও যাবে না।”"
+      "source_quote": "“Even though fruit has natural sugar in it, it has fewer calories.”",
+      "suggested_fix": "“ফলে প্রাকৃতিক চিনি থাকলেও, তাতে ক্যালরি কম।”",
+      "translation_quote": "“ফলে ফলে প্রাকৃতিক চিনি থাকলেও, তাতে ক্যালরি কম।”"
     }
   ],
+  "finished_at": "2026-12-10T08:24:57+00:00",
   "id": "21a54bb9ecbfa60796ee6edc370cb2aa",
   "issue_id": "e0ce36a8-9040-4c54-94ea-6db6d0dcd0b7",
   "language": "ben",
@@ -182,7 +196,7 @@
     }
   },
   "protected": false,
-  "quality_score": 91,
+  "quality_score": 92,
   "rejection_reason": "Audit the full candidate against the authoritative English and substantiate each finding",
   "review_attempts": 2,
   "review_model": "gpt-6-luna",
@@ -202,7 +216,7 @@
     "total_reserved_usd": 0.089605,
     "version": 1
   },
-  "status": "in_batch",
+  "status": "not_ready",
   "translation_attempts": 2,
   "translation_key": "80b5b4132cb14d85d9e709b46e41ed8362917630adc99a77acf11e3dd1dc8838",
   "translation_model_actual": "gpt-6-luna"

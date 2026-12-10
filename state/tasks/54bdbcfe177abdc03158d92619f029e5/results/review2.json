@@ -1,0 +1,38 @@
+{
+  "provenance": {
+    "model": "gpt-6-luna",
+    "request_id": "3fd78ef2-cde0-425d-b0e4-8efcce669748",
+    "response_id": "chatcmpl-EtTYeB5RoJK4xPWR9HSvzkfn5TWKR",
+    "usage": {
+      "completion_tokens": 801,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 686,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 9400,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 8297,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 10201
+    }
+  },
+  "received_at": "2026-12-10T08:25:04+00:00",
+  "result": {
+    "findings": [
+      {
+        "location": "HTML paragraph 3",
+        "severity": "major",
+        "source_quote": "the first few hours of my 50<sup>th</sup> birthday",
+        "suggested_fix": "আমার ৫০<sup>তম</sup> জন্মদিনের প্রথম কয়েক ঘণ্টা",
+        "translation_quote": "আমার <sup>তম</sup> জন্মদিনের প্রথম কয়েক ঘণ্টা"
+      }
+    ],
+    "findings_complete": true,
+    "passed": false,
+    "score": 94
+  }
+}

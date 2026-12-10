@@ -1,0 +1,21 @@
+{
+  "findings": [
+    {
+      "location": "Quoted passage, Deuteronomy 32:33",
+      "severity": "major",
+      "source_quote": "“Their wine is the poison of dragons”",
+      "suggested_fix": "Replace «serpenti» with «draghi» to preserve the creature named in the source: «Il loro vino è veleno di draghi, veleno crudele di vipere.»",
+      "translation_quote": "«Il loro vino è veleno di serpenti, veleno crudele di vipere.»"
+    },
+    {
+      "location": "Quoted passage, Deuteronomy 32:32",
+      "severity": "minor",
+      "source_quote": "“their grapes are grapes of gall”",
+      "suggested_fix": "Render «gall» as bitterness rather than simply as poison, for example: «i loro acini sono acini amari».",
+      "translation_quote": "«i loro acini sono acini velenosi»"
+    }
+  ],
+  "outcome": "not_ready",
+  "reason": "Final review failed; a recovery continuation must pass admission",
+  "stage": "terminal"
+}

@@ -1,0 +1,38 @@
+{
+  "provenance": {
+    "model": "gpt-6-luna",
+    "request_id": "0d89ba72-0630-4d11-9f67-afdc790653b6",
+    "response_id": "chatcmpl-EtTYXgN8xJRLMO325uqpAE49VAHpb",
+    "usage": {
+      "completion_tokens": 835,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 716,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 10695,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 9592,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 11530
+    }
+  },
+  "received_at": "2026-12-10T08:25:06+00:00",
+  "result": {
+    "findings": [
+      {
+        "location": "Introduction, first paragraph",
+        "severity": "minor",
+        "source_quote": "“After printing all five articles in The Heartbeat of the Remnant”",
+        "suggested_fix": "“Nadat al vyf artikels in The Heartbeat of the Remnant gedruk is”",
+        "translation_quote": "“Nadat al vyf artikels in The Heartbeat of the Remnant gepubliseer is”"
+      }
+    ],
+    "findings_complete": true,
+    "passed": true,
+    "score": 97
+  }
+}

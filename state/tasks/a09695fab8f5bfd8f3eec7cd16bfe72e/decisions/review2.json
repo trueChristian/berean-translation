@@ -1,0 +1,14 @@
+{
+  "findings": [
+    {
+      "location": "Paragraphe commençant par « Dans notre pays, la situation est désolante… »",
+      "severity": "major",
+      "source_quote": "“We are in a sad state in our country regarding children turning their hearts to their fathers.”",
+      "suggested_fix": "Remplacer « en ce qui concerne les enfants dont le cœur se tourne vers leurs pères » par « en ce qui concerne les enfants qui détournent leur cœur de leurs pères » afin de préserver le sens négatif confirmé par la phrase suivante.",
+      "translation_quote": "« Dans notre pays, la situation est désolante en ce qui concerne les enfants dont le cœur se tourne vers leurs pères. »"
+    }
+  ],
+  "outcome": "quality_rejection",
+  "reason": null,
+  "stage": "review2"
+}

@@ -1,0 +1,21 @@
+{
+  "findings": [
+    {
+      "location": "Paragraph 1",
+      "severity": "major",
+      "source_quote": "those who name the Name of Christ",
+      "suggested_fix": "لكن الأشد إثارة للصدمة هو الهراء الذي يلفظه أولئك الذين ينتسبون إلى المسيح.",
+      "translation_quote": "أولئك الذين يدعون اسم المسيح"
+    },
+    {
+      "location": "Lyrics, refrain",
+      "severity": "minor",
+      "source_quote": "Pour the rich streams deep into my heart",
+      "suggested_fix": "واسكب الجداول الغنية في أعماق قلبي؛",
+      "translation_quote": "واسكب غزير جداولك في أعماق قلبي؛"
+    }
+  ],
+  "outcome": "not_ready",
+  "reason": "Final review failed; a recovery continuation must pass admission",
+  "stage": "terminal"
+}

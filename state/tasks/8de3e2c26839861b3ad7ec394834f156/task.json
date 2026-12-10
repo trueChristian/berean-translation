@@ -5,7 +5,6 @@
   "autonomous_recovery": false,
   "base_html_sha256": null,
   "base_metadata_sha256": null,
-  "batch": "00b52d61c52d419a89ab9e0c87359c8d",
   "campaign": "auto-725977ced2a7c5eebc4bb0c3fc8f43fbb49aa118d9149281493c80181b690ca7",
   "created_at": "2026-12-04T11:24:17+00:00",
   "events": [
@@ -68,39 +67,47 @@
         },
         "total_tokens": 7630
       }
+    },
+    {
+      "model": "gpt-6-luna",
+      "stage": "review2",
+      "usage": {
+        "completion_tokens": 874,
+        "completion_tokens_details": {
+          "accepted_prediction_tokens": 0,
+          "audio_tokens": 0,
+          "reasoning_tokens": 624,
+          "rejected_prediction_tokens": 0
+        },
+        "prompt_tokens": 5235,
+        "prompt_tokens_details": {
+          "audio_tokens": 0,
+          "cache_write_tokens": 4132,
+          "cached_tokens": 1100
+        },
+        "total_tokens": 6109
+      }
     }
   ],
-  "failure_kind": "structured_response",
+  "failure": "Final review failed; a recovery continuation must pass admission",
+  "failure_kind": "quality_rejection",
   "findings": [
-    {
-      "location": "Абзац 4",
-      "severity": "major",
-      "source_quote": "“For this new birth in Christ thus firmly believed, and continually desired”",
-      "suggested_fix": "“Ибо это новое рождение во Христе, в которое твердо верят и которого непрестанно желают”",
-      "translation_quote": "“Ибо эта твердо исповедуемая и непрестанно желанная новая жизнь во Христе”"
-    },
-    {
-      "location": "Абзац 7",
-      "severity": "major",
-      "source_quote": "“the lame and blind, the lunatic and leper”",
-      "suggested_fix": "“хромые и слепые, душевнобольные и прокаженные”",
-      "translation_quote": "“хромые и слепые, бесноватые и прокаженные”"
-    },
-    {
-      "location": "Абзац 7",
-      "severity": "major",
-      "source_quote": "“Lord, if you wilt, you canst make me whole.”",
-      "suggested_fix": "“Господи, если хочешь, Ты можешь исцелить меня”",
-      "translation_quote": "“Господи, если хочешь, Ты можешь очистить меня”"
-    },
     {
       "location": "Абзац 10",
       "severity": "major",
-      "source_quote": "“His renunciation of the spirit, wisdom, and honors of this world”",
-      "suggested_fix": "“Его отречение от духа этого мира, его мудрости и почестей”",
-      "translation_quote": "“Его отвержение духа, мудрости и почестей этого мира”"
+      "source_quote": "His renunciation of the spirit, wisdom, and honors of this world",
+      "suggested_fix": "Его отречение от духа, мудрости и почестей этого мира",
+      "translation_quote": "Его отречение от духа, мудрости и почестей этого мира"
+    },
+    {
+      "location": "Абзац 14",
+      "severity": "major",
+      "source_quote": "a Christ within us, an inward Savior raising a birth of His own nature, life, and Spirit within us is rejected as gross enthusiasm.",
+      "suggested_fix": "Христа внутри нас — внутреннего Спасителя, рождающего в нас Свою природу, жизнь и Дух, — отвергают как крайний религиозный энтузиазм.",
+      "translation_quote": "Христа внутри нас — внутреннего Спасителя, рождающего в нас Свою природу, жизнь и Дух, — отвергают как вопиющее фанатическое заблуждение."
     }
   ],
+  "finished_at": "2026-12-10T08:25:13+00:00",
   "id": "8de3e2c26839861b3ad7ec394834f156",
   "issue_id": "e4a7fc78-9aac-5bb1-9566-12c2a6c03eff",
   "language": "rus",
@@ -189,7 +196,7 @@
     }
   },
   "protected": false,
-  "quality_score": 89,
+  "quality_score": 92,
   "rejection_reason": "Audit the full candidate against the authoritative English and substantiate each finding",
   "review_attempts": 2,
   "review_model": "gpt-6-luna",
@@ -209,7 +216,7 @@
     "total_reserved_usd": 0.088055,
     "version": 1
   },
-  "status": "in_batch",
+  "status": "not_ready",
   "translation_attempts": 2,
   "translation_key": "850926ba17e8070275b1a775fc07905107f9a396f0c46d539a047ce2950a25d5",
   "translation_model_actual": "gpt-6-luna"

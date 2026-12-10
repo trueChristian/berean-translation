@@ -1,0 +1,32 @@
+{
+  "received_at": "2026-12-10T08:25:29+00:00",
+  "response": {
+    "content": "{\"findings\":[{\"location\":\"HTML, poem beginning “Une toute alma” (line 4)\",\"severity\":\"major\",\"source_quote\":\"“Now, Lord, the glorious fullness give. / And all in all for ever live!”\",\"suggested_fix\":\"“Agora, Senhor, concede a gloriosa plenitude. / E vivamos para sempre tendo-te como tudo em todos!”\",\"translation_quote\":\"“Agora, Senhor, concede a gloriosa plenitude. / E vive para sempre como tudo em todos!”\"}],\"findings_complete\":true,\"passed\":false,\"score\":94}",
+    "content_bytes": 480,
+    "content_evidence_truncated": false,
+    "content_sha256": "b4d311c968e2e1b38b6d7752b68ebad2b898f5b14fafe89005a03431871cc8a5",
+    "finish_reason": "stop",
+    "model": "gpt-6-luna",
+    "outcome": "structured_response",
+    "provider_failure": null,
+    "usage": {
+      "completion_tokens": 1130,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 991,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 4578,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 3475,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 5708
+    }
+  },
+  "review_attempts": 2,
+  "stage": "review2",
+  "translation_attempts": 2
+}

@@ -1,0 +1,32 @@
+{
+  "received_at": "2026-12-10T08:25:25+00:00",
+  "response": {
+    "content": "{\"findings\":[{\"location\":\"HTML: conclusion paragraph\",\"severity\":\"minor\",\"source_quote\":\"“my singlehood journey”\",\"suggested_fix\":\"Заменить «о своём пути в одиночестве» на «о своём пути незамужней женщины» или «о своём опыте жизни без брака», чтобы речь шла о незамужнем статусе, а не об одиночестве.\",\"translation_quote\":\"«о своём пути в одиночестве»\"}],\"findings_complete\":true,\"passed\":true,\"score\":97}",
+    "content_bytes": 571,
+    "content_evidence_truncated": false,
+    "content_sha256": "0cb5669e48f876546c4abd2c114fbc00757cc3139780b11409f6776bc203b183",
+    "finish_reason": "stop",
+    "model": "gpt-6-luna",
+    "outcome": "structured_response",
+    "provider_failure": null,
+    "usage": {
+      "completion_tokens": 958,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 822,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 8603,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 7500,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 9561
+    }
+  },
+  "review_attempts": 2,
+  "stage": "review2",
+  "translation_attempts": 2
+}

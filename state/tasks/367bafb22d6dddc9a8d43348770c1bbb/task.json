@@ -5,7 +5,6 @@
   "autonomous_recovery": false,
   "base_html_sha256": null,
   "base_metadata_sha256": null,
-  "batch": "00b52d61c52d419a89ab9e0c87359c8d",
   "campaign": "auto-725977ced2a7c5eebc4bb0c3fc8f43fbb49aa118d9149281493c80181b690ca7",
   "created_at": "2026-12-04T11:24:16+00:00",
   "events": [
@@ -68,18 +67,40 @@
         },
         "total_tokens": 10203
       }
+    },
+    {
+      "model": "gpt-6-luna",
+      "stage": "review2",
+      "usage": {
+        "completion_tokens": 813,
+        "completion_tokens_details": {
+          "accepted_prediction_tokens": 0,
+          "audio_tokens": 0,
+          "reasoning_tokens": 709,
+          "rejected_prediction_tokens": 0
+        },
+        "prompt_tokens": 6958,
+        "prompt_tokens_details": {
+          "audio_tokens": 0,
+          "cache_write_tokens": 5855,
+          "cached_tokens": 1100
+        },
+        "total_tokens": 7771
+      }
     }
   ],
-  "failure_kind": "structured_response",
+  "failure": "Final review failed; a recovery continuation must pass admission",
+  "failure_kind": "quality_rejection",
   "findings": [
     {
-      "location": "Final paragraph",
+      "location": "الفقرة الأخيرة، الجملة الثانية",
       "severity": "major",
-      "source_quote": "Let us lay down our lives, our opinions, our sins, and take up our cross and follow Him!",
-      "suggested_fix": "فلنبذل حياتنا ونتخلَّ عن آرائنا وخطايانا، ولنحمل صليبنا ونتبعه!",
-      "translation_quote": "فلنبذل حياتنا وآراءنا وخطايانا، ولنحمل صليبنا ونتبعه!"
+      "source_quote": "We have enough insincere people in the church",
+      "suggested_fix": "لدينا ما يكفي من الناس غير الصادقين في الكنيسة",
+      "translation_quote": "لدينا ما يكفي من غير المخلصين في الكنيسة"
     }
   ],
+  "finished_at": "2026-12-10T08:25:00+00:00",
   "id": "367bafb22d6dddc9a8d43348770c1bbb",
   "issue_id": "e0ce36a8-9040-4c54-94ea-6db6d0dcd0b7",
   "language": "ara",
@@ -188,7 +209,7 @@
     "total_reserved_usd": 0.089103,
     "version": 1
   },
-  "status": "in_batch",
+  "status": "not_ready",
   "translation_attempts": 2,
   "translation_key": "caca62c207853f6f3d61d0a4efbfa3bf54676601f4544a53646d94ad313897ab",
   "translation_model_actual": "gpt-6-luna"

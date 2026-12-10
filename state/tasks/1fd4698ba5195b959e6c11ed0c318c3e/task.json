@@ -5,7 +5,6 @@
   "autonomous_recovery": false,
   "base_html_sha256": null,
   "base_metadata_sha256": null,
-  "batch": "00b52d61c52d419a89ab9e0c87359c8d",
   "campaign": "auto-725977ced2a7c5eebc4bb0c3fc8f43fbb49aa118d9149281493c80181b690ca7",
   "created_at": "2026-12-04T11:24:17+00:00",
   "events": [
@@ -68,25 +67,40 @@
         },
         "total_tokens": 12873
       }
-    }
-  ],
-  "failure_kind": "structured_response",
-  "findings": [
-    {
-      "location": "פסקת יום ראשון, תפילת הבוקר",
-      "severity": "major",
-      "source_quote": "In the morning service brother Mose Stoltzfus gave the main message",
-      "suggested_fix": "בתוך פסקת יום ראשון, החליפו את ״בתפילת הבוקר״ ב״באספת הבוקר״: ״באספת הבוקר נשא האח מוזס סטולצפוס את המסר המרכזי״.",
-      "translation_quote": "בתפילת הבוקר נשא האח מוזס סטולצפוס את המסר המרכזי"
     },
     {
-      "location": "הפסקה האחרונה על יום ראשון בערב",
-      "severity": "major",
-      "source_quote": "families and friends from far and near gathered for the Chorus sharing and evening service with Jerry Mawhorr",
-      "suggested_fix": "החליפו את ״לתפילת הערב״ ב״לאספת הערב״: ״התכנסו משפחות וחברים מקרוב ומרחוק לשירת המקהלה ולאספת הערב עם ג׳רי מווהור״.",
-      "translation_quote": "התכנסו משפחות וחברים מקרוב ומרחוק לשירת המקהלה ולתפילת הערב עם ג׳רי מווהור"
+      "model": "gpt-6-luna",
+      "stage": "review2",
+      "usage": {
+        "completion_tokens": 893,
+        "completion_tokens_details": {
+          "accepted_prediction_tokens": 0,
+          "audio_tokens": 0,
+          "reasoning_tokens": 764,
+          "rejected_prediction_tokens": 0
+        },
+        "prompt_tokens": 8605,
+        "prompt_tokens_details": {
+          "audio_tokens": 0,
+          "cache_write_tokens": 7502,
+          "cached_tokens": 1100
+        },
+        "total_tokens": 9498
+      }
     }
   ],
+  "failure": "Final review failed; a recovery continuation must pass admission",
+  "failure_kind": "quality_rejection",
+  "findings": [
+    {
+      "location": "HTML, paragraph beginning “Patrick Waldner shared”; lecture title",
+      "severity": "major",
+      "source_quote": "The Transforming Power of The Living Word",
+      "suggested_fix": "Replace ״הדבר החי״ with ״דבר אלוהים החי״ in the title: ״ועל הכוח המחולל שינוי של דבר אלוהים החי״.",
+      "translation_quote": "ועל הכוח המחולל שינוי של הדבר החי"
+    }
+  ],
+  "finished_at": "2026-12-10T08:24:57+00:00",
   "id": "1fd4698ba5195b959e6c11ed0c318c3e",
   "issue_id": "e782e138-2ae7-4159-adcb-8df536c52447",
   "language": "heb",
@@ -175,7 +189,7 @@
     }
   },
   "protected": false,
-  "quality_score": 93,
+  "quality_score": 94,
   "rejection_reason": "Audit the full candidate against the authoritative English and substantiate each finding",
   "review_attempts": 2,
   "review_model": "gpt-6-luna",
@@ -195,7 +209,7 @@
     "total_reserved_usd": 0.08984,
     "version": 1
   },
-  "status": "in_batch",
+  "status": "not_ready",
   "translation_attempts": 2,
   "translation_key": "e22db095bb2ac3f790fe96b6354d8ce4fe9daf4998bdc7ca6f82521927cdab4d",
   "translation_model_actual": "gpt-6-luna"

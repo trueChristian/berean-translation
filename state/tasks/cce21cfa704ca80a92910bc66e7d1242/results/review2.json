@@ -1,0 +1,45 @@
+{
+  "provenance": {
+    "model": "gpt-6-luna",
+    "request_id": "be04effc-1e62-4f91-a297-9a40ea05abe9",
+    "response_id": "chatcmpl-EtTYh3BGLGMZDdFCujqQWRLiynFWT",
+    "usage": {
+      "completion_tokens": 744,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 578,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 3595,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 2492,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 4339
+    }
+  },
+  "received_at": "2026-12-10T08:25:23+00:00",
+  "result": {
+    "findings": [
+      {
+        "location": "HTML, paragraph 2",
+        "severity": "minor",
+        "source_quote": "During the Dark Ages (c. 5th–15th centuries)",
+        "suggested_fix": "Under den mörka medeltiden (cirka 400-talet–1400-talet)",
+        "translation_quote": "Under den mörka medeltiden (cirka 400–1400-talen)"
+      },
+      {
+        "location": "HTML, paragraph 4, quoted article text",
+        "severity": "minor",
+        "source_quote": "We need to clean house.",
+        "suggested_fix": "Vi behöver städa upp i kyrkan.",
+        "translation_quote": "Vi behöver städa upp hemma."
+      }
+    ],
+    "findings_complete": true,
+    "passed": true,
+    "score": 98
+  }
+}

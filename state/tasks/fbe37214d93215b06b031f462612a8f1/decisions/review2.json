@@ -1,0 +1,21 @@
+{
+  "findings": [
+    {
+      "location": "Article, section “Padres, vuelvan su corazón hacia sus hijos,” paragraph beginning “Todos hemos oído el dicho”",
+      "severity": "minor",
+      "source_quote": "“Perhaps the reason that ‘the hand that rocks the cradle rules the world’ is that fathers have slacked off.”",
+      "suggested_fix": "«Tal vez la razón por la que “la mano que mece la cuna gobierna el mundo” sea que los padres se han descuidado».",
+      "translation_quote": "«Tal vez la razón por la que “la mano que mece la cuna gobierna el mundo” sea que los padres han aflojado el paso»."
+    },
+    {
+      "location": "Article, section “5. Compra instrucción,” first paragraph",
+      "severity": "minor",
+      "source_quote": "“The first definition of instruction is ‘chastisement.’”",
+      "suggested_fix": "«La primera definición de instrucción es “disciplina”».",
+      "translation_quote": "«La primera definición de instrucción es “corrección”»."
+    }
+  ],
+  "outcome": "quality_pass",
+  "reason": null,
+  "stage": "review2"
+}

@@ -1,0 +1,32 @@
+{
+  "received_at": "2026-12-10T08:25:02+00:00",
+  "response": {
+    "content": "{\"findings\":[{\"location\":\"L’obéissance joyeuse, citation du courriel\",\"severity\":\"minor\",\"source_quote\":\"“all the baby clothes our son has grown out of”\",\"suggested_fix\":\"Remplacer par « tous les vêtements de bébé que notre fils avait cessé de porter » (ou une formulation équivalente).\",\"translation_quote\":\"« tous les vêtements de bébé dont notre fils avait grandi »\"},{\"location\":\"Progresser ?, paragraphe sur les églises plaines\",\"severity\":\"minor\",\"source_quote\":\"“in our Plain churches”\",\"suggested_fix\":\"Remplacer « nos Églises plaines » par une formulation française intelligible dans ce contexte, par exemple « nos Églises anabaptistes traditionalistes ».\",\"translation_quote\":\"« dans nos Églises plaines »\"}],\"findings_complete\":true,\"passed\":true,\"score\":97}",
+    "content_bytes": 803,
+    "content_evidence_truncated": false,
+    "content_sha256": "fa288c9328eb26269a12ce56ca1ad7693b84af656e3e6f067ce2b269dc4a8b31",
+    "finish_reason": "stop",
+    "model": "gpt-6-luna",
+    "outcome": "structured_response",
+    "provider_failure": null,
+    "usage": {
+      "completion_tokens": 1162,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 958,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 25845,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 24742,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 27007
+    }
+  },
+  "review_attempts": 2,
+  "stage": "review2",
+  "translation_attempts": 2
+}

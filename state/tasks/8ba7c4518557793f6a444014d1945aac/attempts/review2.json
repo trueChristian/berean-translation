@@ -1,0 +1,32 @@
+{
+  "received_at": "2026-12-10T08:25:12+00:00",
+  "response": {
+    "content": "{\"findings\":[{\"location\":\"HTML, blockquote, second paragraph (both occurrences)\",\"severity\":\"minor\",\"source_quote\":\"“Christian scholarship. Christian scholarship is the Church’s prodigious invention”\",\"suggested_fix\":\"Consider replacing both instances of ״המלומדות הנוצרית״ with ״המחקר האקדמי הנוצרי״ for more idiomatic contemporary Hebrew in this context.\",\"translation_quote\":\"״המלומדות הנוצרית. המלומדות הנוצרית היא המצאה אדירה של הכנסייה״\"}],\"findings_complete\":true,\"passed\":true,\"score\":98}",
+    "content_bytes": 592,
+    "content_evidence_truncated": false,
+    "content_sha256": "2b28e4cd1045266e674d99b7fdd6ccb06291077981b4c34513902029c2e3cbc0",
+    "finish_reason": "stop",
+    "model": "gpt-6-luna",
+    "outcome": "structured_response",
+    "provider_failure": null,
+    "usage": {
+      "completion_tokens": 601,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 461,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 1759,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 656,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 2360
+    }
+  },
+  "review_attempts": 2,
+  "stage": "review2",
+  "translation_attempts": 2
+}

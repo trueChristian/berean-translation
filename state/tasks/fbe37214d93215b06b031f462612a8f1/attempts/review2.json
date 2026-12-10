@@ -1,0 +1,32 @@
+{
+  "received_at": "2026-12-10T08:25:30+00:00",
+  "response": {
+    "content": "{\"findings\":[{\"location\":\"Article, section “Padres, vuelvan su corazón hacia sus hijos,” paragraph beginning “Todos hemos oído el dicho”\",\"severity\":\"minor\",\"source_quote\":\"“Perhaps the reason that ‘the hand that rocks the cradle rules the world’ is that fathers have slacked off.”\",\"suggested_fix\":\"«Tal vez la razón por la que “la mano que mece la cuna gobierna el mundo” sea que los padres se han descuidado».\" ,\"translation_quote\":\"«Tal vez la razón por la que “la mano que mece la cuna gobierna el mundo” sea que los padres han aflojado el paso».\"},{\"location\":\"Article, section “5. Compra instrucción,” first paragraph\",\"severity\":\"minor\",\"source_quote\":\"“The first definition of instruction is ‘chastisement.’”\",\"suggested_fix\":\"«La primera definición de instrucción es “disciplina”».\" ,\"translation_quote\":\"«La primera definición de instrucción es “corrección”».\"}],\"findings_complete\":true,\"passed\":true,\"score\":98}",
+    "content_bytes": 986,
+    "content_evidence_truncated": false,
+    "content_sha256": "0f64d48c2873b7f5bc43f119bd6fa9eec984a9f8d9e48fe797daf28396d30ab3",
+    "finish_reason": "stop",
+    "model": "gpt-6-luna",
+    "outcome": "structured_response",
+    "provider_failure": null,
+    "usage": {
+      "completion_tokens": 753,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 512,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 10254,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 9151,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 11007
+    }
+  },
+  "review_attempts": 2,
+  "stage": "review2",
+  "translation_attempts": 2
+}

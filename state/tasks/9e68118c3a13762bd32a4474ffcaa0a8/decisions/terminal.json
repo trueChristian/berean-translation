@@ -1,0 +1,14 @@
+{
+  "findings": [
+    {
+      "location": "Paragraph 14",
+      "severity": "major",
+      "source_quote": "My response was simple, “America will not have it.”",
+      "suggested_fix": "Mijn antwoord was eenvoudig: ‘Amerika zal dit niet krijgen.’",
+      "translation_quote": "Mijn antwoord was eenvoudig: ‘Amerika wil dit niet hebben.’"
+    }
+  ],
+  "outcome": "not_ready",
+  "reason": "Final review failed; a recovery continuation must pass admission",
+  "stage": "terminal"
+}

@@ -1,0 +1,32 @@
+{
+  "received_at": "2026-12-10T08:25:26+00:00",
+  "response": {
+    "content": "{\"findings\":[{\"location\":\"Article, list of David’s “I wills,” Psalm citations (Psalm 32:5b, 66:16b, 71:16a, 17:15b)\",\"severity\":\"minor\",\"source_quote\":\"–Psalm 32:5b; –Psalm 66:16b; –Psalm 71:16a; –Psalm 17:15b\",\"suggested_fix\":\"Restore the printed subverse markers in the Hebrew citations: תהילים ל״ב:ה׳ ב׳; תהילים ס״ו:ט״ז ב׳; תהילים ע״א:ט״ז א׳; תהילים י״ז:ט״ו ב׳.\",\"translation_quote\":\"–תהילים ל״ב:ה׳; –תהילים ס״ו:ט״ז; –תהילים ע״א:ט״ז; –תהילים י״ז:ט״ו\"} ,{\"location\":\"Article, Gossip section, Ephesians 4:29 quotation\",\"severity\":\"minor\",\"source_quote\":\"Let no corrupt communication proceed out of your mouth\",\"suggested_fix\":\"Use a broader rendering such as „אל יצא מפיכם שום דיבור משחית” to convey corrupt/harmful speech, rather than only obscene speech.\",\"translation_quote\":\"אל תצא מפיכם שום דיבור ניבול\"}],\"findings_complete\":true,\"passed\":true,\"score\":97}",
+    "content_bytes": 1036,
+    "content_evidence_truncated": false,
+    "content_sha256": "dfc8356a3686d212abaf37b72d8382a45c03361d34492f9bad355d9e4c024493",
+    "finish_reason": "stop",
+    "model": "gpt-6-luna",
+    "outcome": "structured_response",
+    "provider_failure": null,
+    "usage": {
+      "completion_tokens": 1112,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 798,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 6844,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 5741,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 7956
+    }
+  },
+  "review_attempts": 2,
+  "stage": "review2",
+  "translation_attempts": 2
+}

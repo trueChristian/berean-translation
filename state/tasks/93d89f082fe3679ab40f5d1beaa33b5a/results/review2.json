@@ -1,0 +1,45 @@
+{
+  "provenance": {
+    "model": "gpt-6-luna",
+    "request_id": "7006a22c-41fc-4de1-9c1b-ad949a22097f",
+    "response_id": "chatcmpl-EtTZ9Xn9PHIw3HhwHfvJBJxHtrFvo",
+    "usage": {
+      "completion_tokens": 893,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 658,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 5403,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 4300,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 6296
+    }
+  },
+  "received_at": "2026-12-10T08:25:14+00:00",
+  "result": {
+    "findings": [
+      {
+        "location": "HTML paragraph beginning “I Elias fall…”",
+        "severity": "minor",
+        "source_quote": "“the prophets reported by Obadiah to have been hidden might still be in that underground faithfulness”",
+        "suggested_fix": "Replace “leva i denna trohet under jorden” with “fortfarande kunna leva troget i det fördolda” to convey that they remained faithful while hidden.",
+        "translation_quote": "“fortfarande kunde leva i denna trohet under jorden”"
+      },
+      {
+        "location": "HTML paragraph beginning “För det andra ber Herren…”",
+        "severity": "minor",
+        "source_quote": "“ONLY positive, definite, and persisted-in unbelief and disobedience”",
+        "suggested_fix": "Consider “ENDAST medveten, beslutsam och ihärdig otro och olydnad” for clearer Swedish conveying deliberate, persistent unbelief and disobedience.",
+        "translation_quote": "“ENDAST en positiv, bestämd och ihärdig otro och olydnad”"
+      }
+    ],
+    "findings_complete": true,
+    "passed": true,
+    "score": 97
+  }
+}

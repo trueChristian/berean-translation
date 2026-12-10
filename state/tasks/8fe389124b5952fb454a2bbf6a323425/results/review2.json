@@ -1,0 +1,38 @@
+{
+  "provenance": {
+    "model": "gpt-6-luna",
+    "request_id": "1392d004-af0e-4c75-a7bb-cd760a7cbdb1",
+    "response_id": "chatcmpl-EtTYMGOg3c0fFTbpcIZp9LkIIM6c5",
+    "usage": {
+      "completion_tokens": 576,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 452,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 4309,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 3206,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 4885
+    }
+  },
+  "received_at": "2026-12-10T08:25:13+00:00",
+  "result": {
+    "findings": [
+      {
+        "location": "दूसरा अनुच्छेद",
+        "severity": "major",
+        "source_quote": "that ratio may bounce up to 10 (or even 20) to 1.",
+        "suggested_fix": "अनुपात 1 के मुकाबले 10 (या यहाँ तक कि 20) तक बढ़ सकता है।",
+        "translation_quote": "तो यह अनुपात बढ़कर 10 (या यहाँ तक कि 20) के मुकाबले 1 हो सकता है।"
+      }
+    ],
+    "findings_complete": true,
+    "passed": false,
+    "score": 93
+  }
+}

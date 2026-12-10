@@ -1,0 +1,38 @@
+{
+  "provenance": {
+    "model": "gpt-6-luna",
+    "request_id": "31fd3993-c0de-4cbe-a518-73e03171b746",
+    "response_id": "chatcmpl-EtTYrPfT4wOBhSLcDt2WAOiPmcQcH",
+    "usage": {
+      "completion_tokens": 520,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 392,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 6686,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 5583,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 7206
+    }
+  },
+  "received_at": "2026-12-10T08:24:56+00:00",
+  "result": {
+    "findings": [
+      {
+        "location": "Teaching hymns and songs to preschoolers, paragraph beginning “Try to encourage them to sing out”",
+        "severity": "minor",
+        "source_quote": "“Try to encourage them to sing out, but sing sweetly—not just loudly.”",
+        "suggested_fix": "“Moedig hulle aan om voluit te sing, maar mooi—nie net luid nie.”",
+        "translation_quote": "“Moedig hulle aan om hardop te sing, maar mooi—nie net luid nie.”"
+      }
+    ],
+    "findings_complete": true,
+    "passed": true,
+    "score": 99
+  }
+}

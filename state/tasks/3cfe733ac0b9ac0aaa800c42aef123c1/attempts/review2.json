@@ -1,0 +1,32 @@
+{
+  "received_at": "2026-12-10T08:25:01+00:00",
+  "response": {
+    "content": "{\"findings\":[{\"location\":\"HTML, paragraph 3, quotation of John 6:66\",\"severity\":\"minor\",\"source_quote\":\"“Many therefore of his disciples, when they had heard this, said, This is an hard saying; who can hear it? . . . From that time many of his disciples went back, and walked no more with him” (John 6:66).\",\"suggested_fix\":\"Close the inner quotation after «... non andavano più con lui» before the reference, for example: «... dissero: “... . . . ... con lui”» (Giovanni 6:66).\",\"translation_quote\":\"«Perciò molti dei suoi discepoli, dopo aver udito questo, dissero: “Questo parlare è duro; chi lo può ascoltare? . . . Da allora molti dei suoi discepoli si tirarono indietro e non andavano più con lui» (Giovanni 6:66).\"}],\"findings_complete\":true,\"passed\":true,\"score\":99}",
+    "content_bytes": 795,
+    "content_evidence_truncated": false,
+    "content_sha256": "92bfa7eab643ae41783a464f91f815353b9b47f6c4dac89d26bb0b4cd6aa0ed1",
+    "finish_reason": "stop",
+    "model": "gpt-6-luna",
+    "outcome": "structured_response",
+    "provider_failure": null,
+    "usage": {
+      "completion_tokens": 927,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 691,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 8956,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 7853,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 9883
+    }
+  },
+  "review_attempts": 1,
+  "stage": "review2",
+  "translation_attempts": 2
+}

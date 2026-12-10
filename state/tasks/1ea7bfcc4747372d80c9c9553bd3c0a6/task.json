@@ -5,7 +5,6 @@
   "autonomous_recovery": false,
   "base_html_sha256": null,
   "base_metadata_sha256": null,
-  "batch": "00b52d61c52d419a89ab9e0c87359c8d",
   "campaign": "auto-725977ced2a7c5eebc4bb0c3fc8f43fbb49aa118d9149281493c80181b690ca7",
   "created_at": "2026-12-04T11:24:16+00:00",
   "events": [
@@ -68,25 +67,60 @@
         },
         "total_tokens": 16092
       }
+    },
+    {
+      "model": "gpt-6-luna",
+      "stage": "review2",
+      "usage": {
+        "completion_tokens": 870,
+        "completion_tokens_details": {
+          "accepted_prediction_tokens": 0,
+          "audio_tokens": 0,
+          "reasoning_tokens": 503,
+          "rejected_prediction_tokens": 0
+        },
+        "prompt_tokens": 10755,
+        "prompt_tokens_details": {
+          "audio_tokens": 0,
+          "cache_write_tokens": 9652,
+          "cached_tokens": 1100
+        },
+        "total_tokens": 11625
+      }
     }
   ],
   "failure_kind": "structured_response",
   "findings": [
     {
-      "location": "Malaki 4:5–6, first quotation; repeated in the quotation under “Fäder, vänd era hjärtan till era barn” and in the later Malaki 4:6 quotation",
-      "severity": "major",
-      "source_quote": "“lest I come and smite the earth with a curse”",
-      "suggested_fix": "Ändra återgivningen av slutet till exempelvis: ”annars kommer jag och slår jorden med förbannelse” (och gör samma ändring i de upprepade citaten).",
-      "translation_quote": "“så att jag inte kommer och slår jorden med förbannelse”"
+      "location": "Article body, paragraph beginning “Om du saknar en andlig auktoritet”",
+      "severity": "minor",
+      "source_quote": "“I encourage you to pray about it”",
+      "suggested_fix": "Ändra ”be om saken” till ”be över saken” eller ”be om vägledning i bön”.",
+      "translation_quote": "“uppmuntrar jag dig att be om saken”"
     },
     {
-      "location": "Ordspråksboken 23:22, in the quotation introducing the passage and in the heading 1 quotation",
-      "severity": "major",
-      "source_quote": "“Hearken unto thy father that begat thee”",
-      "suggested_fix": "Ändra ”som har fött dig” till ”som har avlat dig” i båda citaten, så att fadern inte beskrivs som den som födde barnet.",
-      "translation_quote": "“Lyssna till din far, som har fött dig”"
+      "location": "Article body, paragraph beginning “Du kanske bor hemma hos dina föräldrar”",
+      "severity": "minor",
+      "source_quote": "“there may be an issue in your heart”",
+      "suggested_fix": "Ändra ”en fråga i ditt hjärta” till exempelvis ”ett problem i ditt hjärta”.",
+      "translation_quote": "“det kan finnas en fråga i ditt hjärta”"
+    },
+    {
+      "location": "Article body, paragraph beginning “Ordet hjärta har flera betydelser”",
+      "severity": "minor",
+      "source_quote": "“Young person, my plea is”",
+      "suggested_fix": "Ändra ”Unga människa” till ”Du som är ung” eller ”Unga människor”.",
+      "translation_quote": "“Unga människa, min vädjan är”"
+    },
+    {
+      "location": "Article body, paragraph beginning “Den första definitionen av fostran”",
+      "severity": "minor",
+      "source_quote": "“spend time and soul money on getting instruction”",
+      "suggested_fix": "Ersätt det oidiomatiska ”tid och själspengar” med exempelvis ”lägga tid och kraft på att få vägledning”.",
+      "translation_quote": "“lägga tid och själspengar på att få fostran”"
     }
   ],
+  "finished_at": "2026-12-10T08:24:57+00:00",
   "id": "1ea7bfcc4747372d80c9c9553bd3c0a6",
   "issue_id": "e0ce36a8-9040-4c54-94ea-6db6d0dcd0b7",
   "language": "swe",
@@ -175,7 +209,7 @@
     }
   },
   "protected": false,
-  "quality_score": 91,
+  "quality_score": 97,
   "rejection_reason": "Audit the full candidate against the authoritative English and substantiate each finding",
   "review_attempts": 2,
   "review_model": "gpt-6-luna",
@@ -195,7 +229,7 @@
     "total_reserved_usd": 0.091176,
     "version": 1
   },
-  "status": "in_batch",
+  "status": "complete",
   "translation_attempts": 2,
   "translation_key": "af774244fbdd8ce2c252f4809af475d03627ed67e251dbf13230ba2e58845bc1",
   "translation_model_actual": "gpt-6-luna"

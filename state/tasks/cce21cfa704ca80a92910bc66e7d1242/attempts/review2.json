@@ -1,0 +1,32 @@
+{
+  "received_at": "2026-12-10T08:25:23+00:00",
+  "response": {
+    "content": "{\"findings\":[{\"location\":\"HTML, paragraph 2\",\"severity\":\"minor\",\"source_quote\":\"During the Dark Ages (c. 5th–15th centuries)\",\"suggested_fix\":\"Under den mörka medeltiden (cirka 400-talet–1400-talet)\",\"translation_quote\":\"Under den mörka medeltiden (cirka 400–1400-talen)\"},{\"location\":\"HTML, paragraph 4, quoted article text\",\"severity\":\"minor\",\"source_quote\":\"We need to clean house.\",\"suggested_fix\":\"Vi behöver städa upp i kyrkan.\",\"translation_quote\":\"Vi behöver städa upp hemma.\"}],\"findings_complete\":true,\"passed\":true,\"score\":98}",
+    "content_bytes": 549,
+    "content_evidence_truncated": false,
+    "content_sha256": "b00715c267c4e6960383bae05ee62d09ef446b579ee0b84d05dc5e18dc222248",
+    "finish_reason": "stop",
+    "model": "gpt-6-luna",
+    "outcome": "structured_response",
+    "provider_failure": null,
+    "usage": {
+      "completion_tokens": 744,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 578,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 3595,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 2492,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 4339
+    }
+  },
+  "review_attempts": 2,
+  "stage": "review2",
+  "translation_attempts": 2
+}

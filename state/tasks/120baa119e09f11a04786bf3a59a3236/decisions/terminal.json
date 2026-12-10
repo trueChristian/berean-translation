@@ -1,0 +1,21 @@
+{
+  "findings": [
+    {
+      "location": "Lead paragraph",
+      "severity": "major",
+      "source_quote": "“a South Seas island”",
+      "suggested_fix": "Replace «en øy i Sørishavet» with «en øy i Sørhavet» (or «en øy i Sør-Stillehavet») to preserve the source’s South Seas setting.",
+      "translation_quote": "«en øy i Sørishavet»"
+    },
+    {
+      "location": "Battleship, or luxury liner? — troop-ship description",
+      "severity": "major",
+      "source_quote": "“five acres of open deck”",
+      "suggested_fix": "Replace «fem mål åpent dekk» with «om lag 20 mål åpent dekk» (or retain «fem acres»); five acres is approximately 20 Norwegian mål.",
+      "translation_quote": "«fem mål åpent dekk»"
+    }
+  ],
+  "outcome": "not_ready",
+  "reason": "Final review failed; a recovery continuation must pass admission",
+  "stage": "terminal"
+}

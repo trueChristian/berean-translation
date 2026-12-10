@@ -1,0 +1,32 @@
+{
+  "received_at": "2026-12-10T08:25:16+00:00",
+  "response": {
+    "content": "{\"findings\":[{\"location\":\"Section 4, paragraph 2\",\"severity\":\"minor\",\"source_quote\":\"“we were rarely without someone extra in our home”\",\"suggested_fix\":\"Replace with “er was bijna altijd iemand extra bij ons thuis” to express that there was usually someone extra in the home.\",\"translation_quote\":\"“er was zelden niemand extra bij ons thuis”\"}],\"findings_complete\":true,\"passed\":true,\"score\":98}",
+    "content_bytes": 408,
+    "content_evidence_truncated": false,
+    "content_sha256": "cd8426fa53074a3eab83956314f38ce7fd89f4144161cd643a0d52302cdf66f2",
+    "finish_reason": "stop",
+    "model": "gpt-6-luna",
+    "outcome": "structured_response",
+    "provider_failure": null,
+    "usage": {
+      "completion_tokens": 780,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 668,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 6883,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 5780,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 7663
+    }
+  },
+  "review_attempts": 2,
+  "stage": "review2",
+  "translation_attempts": 2
+}

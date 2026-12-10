@@ -5,7 +5,6 @@
   "autonomous_recovery": false,
   "base_html_sha256": null,
   "base_metadata_sha256": null,
-  "batch": "00b52d61c52d419a89ab9e0c87359c8d",
   "campaign": "auto-725977ced2a7c5eebc4bb0c3fc8f43fbb49aa118d9149281493c80181b690ca7",
   "created_at": "2026-12-04T11:24:15+00:00",
   "events": [
@@ -68,18 +67,31 @@
         },
         "total_tokens": 27752
       }
+    },
+    {
+      "model": "gpt-6-luna",
+      "stage": "review2",
+      "usage": {
+        "completion_tokens": 908,
+        "completion_tokens_details": {
+          "accepted_prediction_tokens": 0,
+          "audio_tokens": 0,
+          "reasoning_tokens": 870,
+          "rejected_prediction_tokens": 0
+        },
+        "prompt_tokens": 18206,
+        "prompt_tokens_details": {
+          "audio_tokens": 0,
+          "cache_write_tokens": 17103,
+          "cached_tokens": 1100
+        },
+        "total_tokens": 19114
+      }
     }
   ],
   "failure_kind": "structured_response",
-  "findings": [
-    {
-      "location": "본문, “The problem” 절의 구원 작전에 관한 문단",
-      "severity": "major",
-      "source_quote": "“The rescue was to occur later on in history, but God submitted man in hope”",
-      "suggested_fix": "“구원은 훗날 역사 속에서 이루어질 것이었지만, 하나님께서는 인간을 소망 가운데 복종시키시고…”",
-      "translation_quote": "“구원은 훗날 역사 속에서 이루어질 것이었지만, 하나님께서는 인간을 소망 가운데 두시고…”"
-    }
-  ],
+  "findings": [],
+  "finished_at": "2026-12-10T08:25:01+00:00",
   "id": "3d2ef78440e5803d81295f6d6dd2d97f",
   "issue_id": "e0397047-e2ff-4ec0-bacc-8c286b979f15",
   "language": "kor",
@@ -168,7 +180,7 @@
     }
   },
   "protected": false,
-  "quality_score": 93,
+  "quality_score": 98,
   "rejection_reason": "Audit the full candidate against the authoritative English and substantiate each finding",
   "review_attempts": 2,
   "review_model": "gpt-6-luna",
@@ -188,7 +200,7 @@
     "total_reserved_usd": 0.132104,
     "version": 1
   },
-  "status": "in_batch",
+  "status": "complete",
   "translation_attempts": 2,
   "translation_key": "cfa317479a3174d1f89fcaa3912b0afaf1faff4de61f2e77ec373d84b4d0090a",
   "translation_model_actual": "gpt-6-luna"

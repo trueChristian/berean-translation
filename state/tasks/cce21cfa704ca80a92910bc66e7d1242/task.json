@@ -5,7 +5,6 @@
   "autonomous_recovery": false,
   "base_html_sha256": null,
   "base_metadata_sha256": null,
-  "batch": "00b52d61c52d419a89ab9e0c87359c8d",
   "campaign": "auto-725977ced2a7c5eebc4bb0c3fc8f43fbb49aa118d9149281493c80181b690ca7",
   "created_at": "2026-12-04T11:24:16+00:00",
   "events": [
@@ -68,32 +67,46 @@
         },
         "total_tokens": 5088
       }
+    },
+    {
+      "model": "gpt-6-luna",
+      "stage": "review2",
+      "usage": {
+        "completion_tokens": 744,
+        "completion_tokens_details": {
+          "accepted_prediction_tokens": 0,
+          "audio_tokens": 0,
+          "reasoning_tokens": 578,
+          "rejected_prediction_tokens": 0
+        },
+        "prompt_tokens": 3595,
+        "prompt_tokens_details": {
+          "audio_tokens": 0,
+          "cache_write_tokens": 2492,
+          "cached_tokens": 1100
+        },
+        "total_tokens": 4339
+      }
     }
   ],
   "failure_kind": "structured_response",
   "findings": [
     {
-      "location": "HTML, fourth paragraph, quotation from “An Inconvenient Revival”",
-      "severity": "major",
-      "source_quote": "“We have enough insincere people in the church”",
-      "suggested_fix": "”Vi har tillräckligt många o uppriktiga människor i kyrkan”",
-      "translation_quote": "”Vi har tillräckligt många uppriktiga människor i kyrkan”"
-    },
-    {
-      "location": "HTML, fourth paragraph",
-      "severity": "major",
-      "source_quote": "“immodesty”",
-      "suggested_fix": "”oanständighet”",
-      "translation_quote": "”omåttlighet”"
-    },
-    {
-      "location": "HTML, second paragraph",
+      "location": "HTML, paragraph 2",
       "severity": "minor",
-      "source_quote": "“the Dark Ages (c. 5th–15th centuries)”",
-      "suggested_fix": "”den mörka medeltiden (cirka 500-talet–1500-talet)”",
-      "translation_quote": "”den mörka medeltiden (cirka 500–1500-talet)”"
+      "source_quote": "During the Dark Ages (c. 5th–15th centuries)",
+      "suggested_fix": "Under den mörka medeltiden (cirka 400-talet–1400-talet)",
+      "translation_quote": "Under den mörka medeltiden (cirka 400–1400-talen)"
+    },
+    {
+      "location": "HTML, paragraph 4, quoted article text",
+      "severity": "minor",
+      "source_quote": "We need to clean house.",
+      "suggested_fix": "Vi behöver städa upp i kyrkan.",
+      "translation_quote": "Vi behöver städa upp hemma."
     }
   ],
+  "finished_at": "2026-12-10T08:25:23+00:00",
   "id": "cce21cfa704ca80a92910bc66e7d1242",
   "issue_id": "e0ce36a8-9040-4c54-94ea-6db6d0dcd0b7",
   "language": "swe",
@@ -182,7 +195,7 @@
     }
   },
   "protected": false,
-  "quality_score": 88,
+  "quality_score": 98,
   "rejection_reason": "Audit the full candidate against the authoritative English and substantiate each finding",
   "review_attempts": 2,
   "review_model": "gpt-6-luna",
@@ -202,7 +215,7 @@
     "total_reserved_usd": 0.086976,
     "version": 1
   },
-  "status": "in_batch",
+  "status": "complete",
   "translation_attempts": 2,
   "translation_key": "93f7b366f9de8eac4218b99806d42fb056a5ae226bf42e7403bc8feea1034b5f",
   "translation_model_actual": "gpt-6-luna"

@@ -5,7 +5,6 @@
   "autonomous_recovery": false,
   "base_html_sha256": null,
   "base_metadata_sha256": null,
-  "batch": "00b52d61c52d419a89ab9e0c87359c8d",
   "campaign": "auto-725977ced2a7c5eebc4bb0c3fc8f43fbb49aa118d9149281493c80181b690ca7",
   "created_at": "2026-12-04T11:24:15+00:00",
   "events": [
@@ -68,18 +67,54 @@
         },
         "total_tokens": 13276
       }
+    },
+    {
+      "model": "gpt-6-luna",
+      "stage": "review2",
+      "usage": {
+        "completion_tokens": 1258,
+        "completion_tokens_details": {
+          "accepted_prediction_tokens": 0,
+          "audio_tokens": 0,
+          "reasoning_tokens": 916,
+          "rejected_prediction_tokens": 0
+        },
+        "prompt_tokens": 8814,
+        "prompt_tokens_details": {
+          "audio_tokens": 0,
+          "cache_write_tokens": 7711,
+          "cached_tokens": 1100
+        },
+        "total_tokens": 10072
+      }
     }
   ],
-  "failure_kind": "structured_response",
+  "failure": "Final review failed; a recovery continuation must pass admission",
+  "failure_kind": "quality_rejection",
   "findings": [
     {
-      "location": "Ufunuo 14:3–5 quotation and all later mentions of the 144,000 (including the paragraphs beginning “Nilikumbuka kumsikia ndugu…” and “Sasa nilipokuwa na uhakika…”, and the conclusion)",
+      "location": "Part 2, paragraph beginning “One night”; Scripture quotation; paragraph beginning “Now that I was certain”; conclusion",
       "severity": "major",
-      "source_quote": "“the hundred and forty and four thousand” / “the hundred and forty and four thousand singles”",
-      "suggested_fix": "Replace each occurrence of “mia moja na elfu arobaini na nne” with “elfu mia moja arobaini na nne” so the number is 144,000, not 44,100.",
-      "translation_quote": "“wale mia moja na elfu arobaini na nne” / “waseja mia moja na elfu arobaini na nne”"
+      "source_quote": "“the hundred and forty and four thousand” (Re. 14:3-5); “the hundred and forty and four thousand singles”; “God’s hundred and forty and four thousand firstfruits”",
+      "suggested_fix": "At each occurrence, render 144,000 as “laki moja na elfu arobaini na nne” (including the quoted Scripture), preserving the reference as Ufu. 14:3-5.",
+      "translation_quote": "“elfu mia moja arobaini na nne” (Ufu. 14:3-5); “waseja elfu mia moja arobaini na nne”; “malimbuko Wake elfu mia moja arobaini na nne”"
+    },
+    {
+      "location": "Image 4 alt text",
+      "severity": "minor",
+      "source_quote": "“Pineapple, pears, and citrus fruit”",
+      "suggested_fix": "Replace “mapera” with “peari” to describe the pears shown in the source caption.",
+      "translation_quote": "“Nanasi, mapera na matunda ya jamii ya machungwa”"
+    },
+    {
+      "location": "Section metadata",
+      "severity": "minor",
+      "source_quote": "“The Sisters’ Corner”",
+      "suggested_fix": "Use “Kona ya Dada” to retain the meaning of “Corner” in the section name.",
+      "translation_quote": "“Sehemu ya Dada”"
     }
   ],
+  "finished_at": "2026-12-10T08:25:10+00:00",
   "id": "7bb7b250b5302bfe9eb5e663d30d9913",
   "issue_id": "e0397047-e2ff-4ec0-bacc-8c286b979f15",
   "language": "swa",
@@ -168,7 +203,7 @@
     }
   },
   "protected": false,
-  "quality_score": 91,
+  "quality_score": 92,
   "rejection_reason": "Audit the full candidate against the authoritative English and substantiate each finding",
   "review_attempts": 2,
   "review_model": "gpt-6-luna",
@@ -188,7 +223,7 @@
     "total_reserved_usd": 0.08991,
     "version": 1
   },
-  "status": "in_batch",
+  "status": "not_ready",
   "translation_attempts": 2,
   "translation_key": "d11b4848c1dffeaf8f6c02cf3139d337d3be47bf3a7bf27a06f69a5038aacbdd",
   "translation_model_actual": "gpt-6-luna"

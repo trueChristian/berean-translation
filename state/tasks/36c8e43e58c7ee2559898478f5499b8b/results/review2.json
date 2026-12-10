@@ -1,0 +1,38 @@
+{
+  "provenance": {
+    "model": "gpt-6-luna",
+    "request_id": "6401366b-cec2-4341-8e81-fce99fd87d23",
+    "response_id": "chatcmpl-EtTY1AqtFIJuHLavWuXIRNNyXvEjF",
+    "usage": {
+      "completion_tokens": 858,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 731,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 6770,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 5667,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 7628
+    }
+  },
+  "received_at": "2026-12-10T08:25:00+00:00",
+  "result": {
+    "findings": [
+      {
+        "location": "List of David’s “I wills,” Psalm 66:16b",
+        "severity": "major",
+        "source_quote": "I will declare what he hath done for my soul.",
+        "suggested_fix": "<li><em><strong>سأخبر</strong> بما صنعه من أجل نفسي.</em> –مزمور 66:16ب</li>",
+        "translation_quote": "سأخبر بما صنعه من أجل نفسي."
+      }
+    ],
+    "findings_complete": true,
+    "passed": false,
+    "score": 94
+  }
+}

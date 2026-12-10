@@ -1,0 +1,38 @@
+{
+  "provenance": {
+    "model": "gpt-6-luna",
+    "request_id": "bc870daa-feb3-444b-b760-687962f576fb",
+    "response_id": "chatcmpl-EtTYAwwpRS8d4d3iEooK4pqwfUxuG",
+    "usage": {
+      "completion_tokens": 737,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 635,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 2703,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 1600,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 3440
+    }
+  },
+  "received_at": "2026-12-10T08:25:03+00:00",
+  "result": {
+    "findings": [
+      {
+        "location": "Lyrics, final line of the first stanza",
+        "severity": "minor",
+        "source_quote": "Yearning Thy love more fully to know.",
+        "suggested_fix": "Nikitamani kuujua upendo wako kikamilifu zaidi.",
+        "translation_quote": "Nikitamani kuijua upendo wako kikamilifu zaidi."
+      }
+    ],
+    "findings_complete": true,
+    "passed": true,
+    "score": 98
+  }
+}

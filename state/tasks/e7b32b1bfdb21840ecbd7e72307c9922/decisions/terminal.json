@@ -1,0 +1,14 @@
+{
+  "findings": [
+    {
+      "location": "HTML paragraph 3",
+      "severity": "minor",
+      "source_quote": "His family also formed a gospel singing group called The Eshes.",
+      "suggested_fix": "Familia yake pia ilianzisha kikundi cha uimbaji wa nyimbo za injili kilichoitwa <em>The Eshes</em>.",
+      "translation_quote": "Familia yake pia ilikuwa na kikundi cha uimbaji wa nyimbo za injili kilichoitwa <em>The Eshes</em>."
+    }
+  ],
+  "outcome": "complete",
+  "reason": null,
+  "stage": "terminal"
+}

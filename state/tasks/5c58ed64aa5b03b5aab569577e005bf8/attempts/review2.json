@@ -1,0 +1,32 @@
+{
+  "received_at": "2026-12-10T08:25:05+00:00",
+  "response": {
+    "content": "{\"findings\":[{\"location\":\"Paragraph beginning «Ti coprirà con le sue penne»\",\"severity\":\"minor\",\"source_quote\":\"“takes the fret, worry, and anxiety out of life”\",\"suggested_fix\":\"«libera la vita dall’inquietudine, dalle preoccupazioni e dall’ansia»\",\"translation_quote\":\"«libera la vita dall’irritazione, dalle preoccupazioni e dall’ansia»\"}],\"findings_complete\":true,\"passed\":true,\"score\":98}",
+    "content_bytes": 412,
+    "content_evidence_truncated": false,
+    "content_sha256": "f60afbf0c60a302c4e1a95359a43c92eb5c9a7152eee9af82318e2bda37c86af",
+    "finish_reason": "stop",
+    "model": "gpt-6-luna",
+    "outcome": "structured_response",
+    "provider_failure": null,
+    "usage": {
+      "completion_tokens": 669,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 543,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 4492,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 3389,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 5161
+    }
+  },
+  "review_attempts": 2,
+  "stage": "review2",
+  "translation_attempts": 2
+}

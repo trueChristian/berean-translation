@@ -5,7 +5,6 @@
   "autonomous_recovery": false,
   "base_html_sha256": null,
   "base_metadata_sha256": null,
-  "batch": "00b52d61c52d419a89ab9e0c87359c8d",
   "campaign": "auto-725977ced2a7c5eebc4bb0c3fc8f43fbb49aa118d9149281493c80181b690ca7",
   "created_at": "2026-12-04T11:24:15+00:00",
   "events": [
@@ -68,25 +67,31 @@
         },
         "total_tokens": 12614
       }
+    },
+    {
+      "model": "gpt-6-luna",
+      "stage": "review2",
+      "usage": {
+        "completion_tokens": 522,
+        "completion_tokens_details": {
+          "accepted_prediction_tokens": 0,
+          "audio_tokens": 0,
+          "reasoning_tokens": 490,
+          "rejected_prediction_tokens": 0
+        },
+        "prompt_tokens": 8659,
+        "prompt_tokens_details": {
+          "audio_tokens": 0,
+          "cache_write_tokens": 7556,
+          "cached_tokens": 1100
+        },
+        "total_tokens": 9181
+      }
     }
   ],
   "failure_kind": "structured_response",
-  "findings": [
-    {
-      "location": "Outras vacinas, primeiro parágrafo",
-      "severity": "major",
-      "source_quote": "“to trigger the immune response. create immunity.”",
-      "suggested_fix": "Remova o fragmento duplicado “criar imunidade” e deixe a frase terminar em “desencadear a resposta imunológica.”",
-      "translation_quote": "“para desencadear a resposta imunológica. criar imunidade.”"
-    },
-    {
-      "location": "Outras vacinas, segundo parágrafo",
-      "severity": "major",
-      "source_quote": "“both grown on HEK293 fetal cells, which are derived from an aborted infant.”",
-      "suggested_fix": "Corrija para “ambas são cultivadas em células fetais HEK293, derivadas de um bebê abortado”, esclarecendo que as células HEK293 são derivadas do bebê abortado.",
-      "translation_quote": "“ambas são cultivadas em células fetais HEK293, derivadas de um bebê abortado.”"
-    }
-  ],
+  "findings": [],
+  "finished_at": "2026-12-10T08:24:54+00:00",
   "id": "0d3e7bb3aacaacc9d91a4e48babcb605",
   "issue_id": "da792693-72ef-5710-88dc-6b10ec428ba6",
   "language": "por",
@@ -175,7 +180,7 @@
     }
   },
   "protected": false,
-  "quality_score": 93,
+  "quality_score": 99,
   "rejection_reason": "Audit the full candidate against the authoritative English and substantiate each finding",
   "review_attempts": 2,
   "review_model": "gpt-6-luna",
@@ -195,7 +200,7 @@
     "total_reserved_usd": 0.090469,
     "version": 1
   },
-  "status": "in_batch",
+  "status": "complete",
   "translation_attempts": 2,
   "translation_key": "a7c0aaf0ac2c13272cdc4f617b118d306cdcbffb9b2fb7a743a004cba9080d73",
   "translation_model_actual": "gpt-6-luna"

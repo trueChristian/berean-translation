@@ -1,0 +1,45 @@
+{
+  "provenance": {
+    "model": "gpt-6-luna",
+    "request_id": "82b8e40c-6197-4ea2-964e-bcc5febc44b2",
+    "response_id": "chatcmpl-EtTYLXzrkUjsjAe59g5qDmaBqGBD9",
+    "usage": {
+      "completion_tokens": 837,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 659,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 8532,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 7429,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 9369
+    }
+  },
+  "received_at": "2026-12-10T08:25:15+00:00",
+  "result": {
+    "findings": [
+      {
+        "location": "Bagian 1, paragraf pembuka",
+        "severity": "minor",
+        "source_quote": "“Prince Charming.”",
+        "suggested_fix": "... suatu hari nanti jatuh cinta dan dipikat oleh “Pangeran Tampan.”",
+        "translation_quote": "“Pangeran Tampan.”"
+      },
+      {
+        "location": "Bagian 2, paragraf setelah uraian tentang buah sulung",
+        "severity": "minor",
+        "source_quote": "“my opinion of what man thought dropped away.”",
+        "suggested_fix": "“Pada saat itu, kepedulian saya terhadap pendapat manusia lenyap begitu saja.”",
+        "translation_quote": "“pendapat saya tentang apa yang dipikirkan manusia lenyap begitu saja.”"
+      }
+    ],
+    "findings_complete": true,
+    "passed": true,
+    "score": 97
+  }
+}

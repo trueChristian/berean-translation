@@ -1,0 +1,38 @@
+{
+  "provenance": {
+    "model": "gpt-6-luna",
+    "request_id": "4ec3603a-bc2d-400e-b959-f3a6fc3ae4ab",
+    "response_id": "chatcmpl-EtTYOqc4lkM3scyXWrLBE0TSbqSFk",
+    "usage": {
+      "completion_tokens": 974,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 786,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 8678,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 7575,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 9652
+    }
+  },
+  "received_at": "2026-12-10T08:25:10+00:00",
+  "result": {
+    "findings": [
+      {
+        "location": "Nonconformity to the World section, list of topics",
+        "severity": "major",
+        "source_quote": "“The Nonconformity topics were: Nonresistance, The Biblical Principles of Godly Dress, and The Principles of Godly Music.”",
+        "suggested_fix": "“Mada za kutofuata ulimwengu zilikuwa: Kutopinga kwa nguvu, Kanuni za Kibiblia za Mavazi ya Kiungu, na Kanuni za Muziki wa Kiungu.”",
+        "translation_quote": "“Mada za kutofuata ulimwengu zilikuwa: Kutolipiza Kisasi, Kanuni za Kibiblia za Mavazi ya Kiungu, na Kanuni za Muziki wa Kiungu.”"
+      }
+    ],
+    "findings_complete": true,
+    "passed": false,
+    "score": 93
+  }
+}

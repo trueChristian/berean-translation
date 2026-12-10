@@ -1,0 +1,38 @@
+{
+  "provenance": {
+    "model": "gpt-6-luna",
+    "request_id": "eaca55d9-138e-428d-9e00-05e8fbf5923a",
+    "response_id": "chatcmpl-EtTY1pDGyEgbipv1Zvn3Qx75z13Ho",
+    "usage": {
+      "completion_tokens": 837,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 708,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 10068,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 8965,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 10905
+    }
+  },
+  "received_at": "2026-12-10T08:24:58+00:00",
+  "result": {
+    "findings": [
+      {
+        "location": "Scripture quotation, Galatians 6:1",
+        "severity": "minor",
+        "source_quote": "“considering thyself, lest thou also be tempted”",
+        "suggested_fix": "Replace «ناظرين إلى نفسك» with «ناظرًا كلٌّ إلى نفسه» to keep the singular address consistent with «نفسك».",
+        "translation_quote": "«ناظرين إلى نفسك لئلا تُجرّب أنت أيضًا»"
+      }
+    ],
+    "findings_complete": true,
+    "passed": true,
+    "score": 99
+  }
+}

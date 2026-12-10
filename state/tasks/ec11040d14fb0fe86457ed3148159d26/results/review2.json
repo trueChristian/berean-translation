@@ -1,0 +1,45 @@
+{
+  "provenance": {
+    "model": "gpt-6-luna",
+    "request_id": "e28190d7-0379-4f36-a5cf-5f0490f3143c",
+    "response_id": "chatcmpl-EtTYQscpGFAaSgmPideQsfb9KdNNu",
+    "usage": {
+      "completion_tokens": 981,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 773,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 8632,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 7529,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 9613
+    }
+  },
+  "received_at": "2026-12-10T08:25:28+00:00",
+  "result": {
+    "findings": [
+      {
+        "location": "Абзац, начинающийся «7 августа 1990 года…»",
+        "severity": "minor",
+        "source_quote": "The US military was sent to be a deterrent to Iraq and to protect Saudi Arabia.",
+        "suggested_fix": "Вооружённые силы США были направлены туда, чтобы сдержать Ирак и защитить Саудовскую Аравию.",
+        "translation_quote": "Вооружённые силы США направили туда, чтобы сдержать Ирак и защитить Саудовскую Аравию."
+      },
+      {
+        "location": "Абзац, начинающийся «Не могу представить…»",
+        "severity": "minor",
+        "source_quote": "the first few hours of my 50th birthday",
+        "suggested_fix": "первые несколько часов моего 50-го дня рождения",
+        "translation_quote": "первые несколько часов моего 50-летия"
+      }
+    ],
+    "findings_complete": true,
+    "passed": true,
+    "score": 98
+  }
+}

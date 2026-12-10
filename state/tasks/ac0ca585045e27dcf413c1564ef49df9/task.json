@@ -5,7 +5,6 @@
   "autonomous_recovery": false,
   "base_html_sha256": null,
   "base_metadata_sha256": null,
-  "batch": "00b52d61c52d419a89ab9e0c87359c8d",
   "campaign": "auto-725977ced2a7c5eebc4bb0c3fc8f43fbb49aa118d9149281493c80181b690ca7",
   "created_at": "2026-12-04T11:24:15+00:00",
   "events": [
@@ -68,60 +67,31 @@
         },
         "total_tokens": 29053
       }
+    },
+    {
+      "model": "gpt-6-luna",
+      "stage": "review2",
+      "usage": {
+        "completion_tokens": 821,
+        "completion_tokens_details": {
+          "accepted_prediction_tokens": 0,
+          "audio_tokens": 0,
+          "reasoning_tokens": 783,
+          "rejected_prediction_tokens": 0
+        },
+        "prompt_tokens": 18074,
+        "prompt_tokens_details": {
+          "audio_tokens": 0,
+          "cache_write_tokens": 16971,
+          "cached_tokens": 1100
+        },
+        "total_tokens": 18895
+      }
     }
   ],
   "failure_kind": "structured_response",
-  "findings": [
-    {
-      "location": "Παράγραφος για τις εκκλησίες που παρακολουθούσαν, Kathleen",
-      "severity": "major",
-      "source_quote": "but not one ever taught on divorce/remarriage, modest apparel, or the dangers of “eternal security” teachings.",
-      "suggested_fix": "...αλλά καμία δεν δίδαξε ποτέ για το διαζύγιο και τον νέο γάμο, τη σεμνή ενδυμασία ή τους κινδύνους των διδασκαλιών περί «αιώνιας ασφάλειας».",
-      "translation_quote": "αλλά καμία δεν δίδαξε ποτέ για το διαζύγιο και τον νέο γάμο, την σεμνή ενδυμασία ή τους κινδύνους των διδασκαλιών περί «αιώνιας ασφάλειας»."
-    },
-    {
-      "location": "Παράγραφος για την κατασκήνωση και την «αποδοχή του Ιησού», Joanne",
-      "severity": "major",
-      "source_quote": "she helped “lead me to Christ.”",
-      "suggested_fix": "εκείνη με βοήθησε να «οδηγηθώ στον Χριστό».",
-      "translation_quote": "εκείνη με βοήθησε να «έρθω στον Χριστό»."
-    },
-    {
-      "location": "Παράγραφος για την κατασκήνωση και την «αποδοχή του Ιησού», Joanne",
-      "severity": "major",
-      "source_quote": "Could He split up and go into other hearts too?",
-      "suggested_fix": "Μπορούσε να διαιρεθεί και να πάει και σε άλλες καρδιές;",
-      "translation_quote": "Μπορούσε να χωριστεί και να πάει και σε άλλες καρδιές;"
-    },
-    {
-      "location": "Παράγραφος για τον γάμο με τον Bobby, Joanne",
-      "severity": "major",
-      "source_quote": "I did not intend to date, but for some reason I went ahead and did it anyway.",
-      "suggested_fix": "Δεν είχα σκοπό να βγω ραντεβού, αλλά για κάποιον λόγο προχώρησα και το έκανα παρ’ όλα αυτά.",
-      "translation_quote": "Δεν είχα σκοπό να βγω ραντεβού, αλλά για κάποιον λόγο το έκανα τελικά."
-    },
-    {
-      "location": "Παράγραφος για τη μελέτη της Ρωμαίους 7, Joanne",
-      "severity": "major",
-      "source_quote": "she is in adultery with that person.",
-      "suggested_fix": "μοιχεύει με εκείνον τον άνθρωπο.",
-      "translation_quote": "μοιχεύεται μαζί του."
-    },
-    {
-      "location": "Παράγραφος για την εκπαίδευση στο σπίτι, Joanne",
-      "severity": "major",
-      "source_quote": "I was the minority in every group we visited.",
-      "suggested_fix": "ήμουν η μειοψηφία σε κάθε ομάδα που επισκεπτόμασταν.",
-      "translation_quote": "ήμουν η εξαίρεση σε κάθε ομάδα που επισκεπτόμασταν."
-    },
-    {
-      "location": "Παράγραφος για την εκκλησία της Monett, Joanne",
-      "severity": "major",
-      "source_quote": "and “Teaching them to observe all things whatsoever I have commanded you.”",
-      "suggested_fix": "και να «τους διδάσκει να τηρούν όλα όσα σας έχω παραγγείλει».",
-      "translation_quote": "και να «τους διδάσκει να τηρούν όλα όσα σας παρήγγειλα»."
-    }
-  ],
+  "findings": [],
+  "finished_at": "2026-12-10T08:25:18+00:00",
   "id": "ac0ca585045e27dcf413c1564ef49df9",
   "issue_id": "e0397047-e2ff-4ec0-bacc-8c286b979f15",
   "language": "ell",
@@ -210,7 +180,7 @@
     }
   },
   "protected": false,
-  "quality_score": 88,
+  "quality_score": 98,
   "rejection_reason": "Audit the full candidate against the authoritative English and substantiate each finding",
   "review_attempts": 2,
   "review_model": "gpt-6-luna",
@@ -230,7 +200,7 @@
     "total_reserved_usd": 0.130438,
     "version": 1
   },
-  "status": "in_batch",
+  "status": "complete",
   "translation_attempts": 2,
   "translation_key": "ad0fa07f54f002dd6cd5e98925cda5b90cdf7634ce3284a13c2559eb8e702758",
   "translation_model_actual": "gpt-6-luna"

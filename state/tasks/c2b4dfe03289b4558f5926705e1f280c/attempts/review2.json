@@ -1,0 +1,32 @@
+{
+  "received_at": "2026-12-10T08:25:22+00:00",
+  "response": {
+    "content": "{\"findings\":[{\"location\":\"Paragraphe 5, citation de Ruth Chou Simons\",\"severity\":\"minor\",\"source_quote\":\"“Eeew, it smells sick in here.”\",\"suggested_fix\":\"« Beurk, ça sent la maladie ici. »\",\"translation_quote\":\"« Beurk, ça sent le malade ici. »\"},{\"location\":\"Section 7, paragraphe 1\",\"severity\":\"minor\",\"source_quote\":\"“wearing all the newest”\",\"suggested_fix\":\"« porter les vêtements les plus à la mode »\",\"translation_quote\":\"« en portant les dernières nouveautés »\"}],\"findings_complete\":true,\"passed\":true,\"score\":98}",
+    "content_bytes": 545,
+    "content_evidence_truncated": false,
+    "content_sha256": "c9f7b25027ed39f6cb13c2608e2fd47db46d0fab78aa3433d5082cd722751486",
+    "finish_reason": "stop",
+    "model": "gpt-6-luna",
+    "outcome": "structured_response",
+    "provider_failure": null,
+    "usage": {
+      "completion_tokens": 804,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 646,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 7085,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 5982,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 7889
+    }
+  },
+  "review_attempts": 2,
+  "stage": "review2",
+  "translation_attempts": 2
+}

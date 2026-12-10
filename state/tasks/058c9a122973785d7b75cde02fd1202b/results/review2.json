@@ -1,0 +1,38 @@
+{
+  "provenance": {
+    "model": "gpt-6-luna",
+    "request_id": "cef282bd-655a-4746-a395-1697c82ae0bb",
+    "response_id": "chatcmpl-EtTZTNE3ZHcRr0fb0rvxXHS4WB2ve",
+    "usage": {
+      "completion_tokens": 886,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 759,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 8437,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 7334,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 9323
+    }
+  },
+  "received_at": "2026-12-10T08:24:53+00:00",
+  "result": {
+    "findings": [
+      {
+        "location": "HTML, paragraph beginning “På onsdagsmorgonen”",
+        "severity": "minor",
+        "source_quote": "“The tongue, perhaps more than anything else, is a super ‘heartometer.’”",
+        "suggested_fix": "“Tungan är kanske mer än något annat en superhjärtemätare.”",
+        "translation_quote": "“Tungan är kanske mer än något annat en superbra ’hjärtemätare’.”"
+      }
+    ],
+    "findings_complete": true,
+    "passed": true,
+    "score": 98
+  }
+}

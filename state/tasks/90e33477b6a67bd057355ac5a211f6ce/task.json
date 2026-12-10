@@ -5,7 +5,6 @@
   "autonomous_recovery": false,
   "base_html_sha256": null,
   "base_metadata_sha256": null,
-  "batch": "00b52d61c52d419a89ab9e0c87359c8d",
   "campaign": "auto-725977ced2a7c5eebc4bb0c3fc8f43fbb49aa118d9149281493c80181b690ca7",
   "created_at": "2026-12-04T11:24:15+00:00",
   "events": [
@@ -68,32 +67,46 @@
         },
         "total_tokens": 26523
       }
+    },
+    {
+      "model": "gpt-6-luna",
+      "stage": "review2",
+      "usage": {
+        "completion_tokens": 1037,
+        "completion_tokens_details": {
+          "accepted_prediction_tokens": 0,
+          "audio_tokens": 0,
+          "reasoning_tokens": 727,
+          "rejected_prediction_tokens": 0
+        },
+        "prompt_tokens": 17527,
+        "prompt_tokens_details": {
+          "audio_tokens": 0,
+          "cache_write_tokens": 16424,
+          "cached_tokens": 1100
+        },
+        "total_tokens": 18564
+      }
     }
   ],
   "failure_kind": "structured_response",
   "findings": [
     {
-      "location": "Citazione di Isaia 40:9-11",
-      "severity": "major",
-      "source_quote": "“his reward is with him, and his work before him.”",
-      "suggested_fix": "«il suo premio è con lui e la sua opera è davanti a lui»",
-      "translation_quote": "«il suo premio è con lui e la sua ricompensa lo precede»"
-    },
-    {
-      "location": "Citazione di Deuteronomio 34:9-12",
-      "severity": "major",
-      "source_quote": "“and in all the great terror which Moses shewed in the sight of all Israel.”",
-      "suggested_fix": "«e per tutto il grande terrore che Mosè suscitò agli occhi di tutto Israele»",
-      "translation_quote": "«e per tutti i grandi prodigi che Mosè compì davanti agli occhi di tutto Israele»"
-    },
-    {
-      "location": "Citazione attribuita a Napoleone",
+      "location": "HTML, paragrafo sotto «Il Vangelo secondo Luca»",
       "severity": "minor",
-      "source_quote": "“and to this very day millions will die for Him.”",
-      "suggested_fix": "«e ancora oggi milioni di persone moriranno per lui»",
-      "translation_quote": "«e ancora oggi milioni di persone morirebbero per lui»"
+      "source_quote": "“apostello,” which looks very much like our English word “apostle.”",
+      "suggested_fix": "Rendi il gioco di parole senza usare «apostolato», che in italiano indica l’attività apostolica: per esempio, «Gabriele fu reso apostolo, cioè incaricato come messaggero di Dio»",
+      "translation_quote": "«apostello», che assomiglia molto alla nostra parola italiana «apostolo». E c’è un motivo: è esattamente quello che accadde. Gabriele fu «apostolato», ovvero incaricato come messaggero di Dio."
+    },
+    {
+      "location": "HTML, riferimenti biblici in «Il Vangelo secondo Luca» e «Un profeta simile a Mosè»",
+      "severity": "minor",
+      "source_quote": "“Lu. 1:30-33”; “De. 18:15”",
+      "suggested_fix": "Usa abbreviazioni italiane convenzionali, mantenendo esattamente numeri e intervalli: «Lc 1:30-33» e «Deut 18:15».",
+      "translation_quote": "«Lu. 1:30-33»; «De. 18:15»"
     }
   ],
+  "finished_at": "2026-12-10T08:25:14+00:00",
   "id": "90e33477b6a67bd057355ac5a211f6ce",
   "issue_id": "e0397047-e2ff-4ec0-bacc-8c286b979f15",
   "language": "ita",
@@ -182,7 +195,7 @@
     }
   },
   "protected": false,
-  "quality_score": 91,
+  "quality_score": 97,
   "rejection_reason": "Audit the full candidate against the authoritative English and substantiate each finding",
   "review_attempts": 2,
   "review_model": "gpt-6-luna",
@@ -202,7 +215,7 @@
     "total_reserved_usd": 0.132091,
     "version": 1
   },
-  "status": "in_batch",
+  "status": "complete",
   "translation_attempts": 2,
   "translation_key": "cfa317479a3174d1f89fcaa3912b0afaf1faff4de61f2e77ec373d84b4d0090a",
   "translation_model_actual": "gpt-6-luna"

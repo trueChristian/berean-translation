@@ -1,0 +1,28 @@
+{
+  "findings": [
+    {
+      "location": "Artikel, alinea ‘Het nieuwe plan’",
+      "severity": "major",
+      "source_quote": "‘The Protestants were so happy that they even took down the cross that rested over the very castle where Martin Luther had translated the Bible, and put up a Swastika in its place.’",
+      "suggested_fix": "‘De protestanten waren zo blij dat ze zelfs het kruis weghaalden dat boven het kasteel hing waar Maarten Luther de Bijbel had vertaald, en er een hakenkruis voor in de plaats zetten.’",
+      "translation_quote": "‘De protestanten waren zo blij dat ze zelfs het kruis weghaalden dat boven het kasteel hing waar Maarten Luther de Bijbel had vertaald, en er een hakenkruis voor in de plaats zetten.’"
+    },
+    {
+      "location": "Artikel, alinea ‘Een fris geloof’",
+      "severity": "major",
+      "source_quote": "‘The Hutterites’ radical theological and, particularly, their strong economic stance was more than the Nazis would stand for.’",
+      "suggested_fix": "‘De radicale theologie van de hutterieten en vooral hun uitgesproken economische standpunt gingen de nazi’s te ver.’",
+      "translation_quote": "‘De radicale theologie van de hutterieten en vooral hun uitgesproken economische standpunt gingen de nazi’s te ver.’"
+    },
+    {
+      "location": "Artikel, alinea ‘De oorlog eindigt’",
+      "severity": "major",
+      "source_quote": "‘Mennonite leaders even repented publically.’",
+      "suggested_fix": "‘Mennonitische leiders hadden zelfs in het openbaar berouw.’",
+      "translation_quote": "‘Mennonitische leiders hadden zelfs in het openbaar berouw.’"
+    }
+  ],
+  "outcome": "complete",
+  "reason": null,
+  "stage": "terminal"
+}

@@ -1,0 +1,14 @@
+{
+  "findings": [
+    {
+      "location": "HTML, paragraph beginning “Segundo Zinzendorf”",
+      "severity": "major",
+      "source_quote": "“This life of the Messiah would flow into vengeful men and turn them into gentle, forgiving gentlemen.”",
+      "suggested_fix": "“Essa vida do Messias fluiria para dentro de homens vingativos e os transformaria em homens gentis e perdoadores.”",
+      "translation_quote": "“Essa vida do Messias fluiria para dentro de homens vingativos e os transformaria em homens gentis e perdoados.”"
+    }
+  ],
+  "outcome": "quality_rejection",
+  "reason": null,
+  "stage": "review2"
+}

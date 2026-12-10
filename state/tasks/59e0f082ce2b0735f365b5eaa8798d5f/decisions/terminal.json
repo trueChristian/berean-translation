@@ -1,0 +1,14 @@
+{
+  "findings": [
+    {
+      "location": "HTML, opening paragraph",
+      "severity": "minor",
+      "source_quote": "“The ruthless, lying serpent is overcome.”",
+      "suggested_fix": "Replace «Το ανελέητο, ψεύτικο φίδι νικιέται.» with «Το ανελέητο, δόλιο φίδι νικιέται.»",
+      "translation_quote": "«Το ανελέητο, ψεύτικο φίδι νικιέται.»"
+    }
+  ],
+  "outcome": "complete",
+  "reason": null,
+  "stage": "terminal"
+}

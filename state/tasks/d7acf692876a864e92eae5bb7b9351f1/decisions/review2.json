@@ -1,0 +1,14 @@
+{
+  "findings": [
+    {
+      "location": "Article, paragraph beginning ‘Hij zal je met Zijn veren bedekken’",
+      "severity": "minor",
+      "source_quote": "‘Like as a hen gathers her brood under her wing,’",
+      "suggested_fix": "‘Zoals een hen haar kuikens onder haar vleugel verzamelt,’",
+      "translation_quote": "‘Zoals een hen haar kuikens onder haar vleugels verzamelt,’"
+    }
+  ],
+  "outcome": "quality_pass",
+  "reason": null,
+  "stage": "review2"
+}

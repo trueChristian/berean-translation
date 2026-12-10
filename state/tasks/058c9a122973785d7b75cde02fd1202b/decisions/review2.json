@@ -1,0 +1,14 @@
+{
+  "findings": [
+    {
+      "location": "HTML, paragraph beginning “På onsdagsmorgonen”",
+      "severity": "minor",
+      "source_quote": "“The tongue, perhaps more than anything else, is a super ‘heartometer.’”",
+      "suggested_fix": "“Tungan är kanske mer än något annat en superhjärtemätare.”",
+      "translation_quote": "“Tungan är kanske mer än något annat en superbra ’hjärtemätare’.”"
+    }
+  ],
+  "outcome": "quality_pass",
+  "reason": null,
+  "stage": "review2"
+}

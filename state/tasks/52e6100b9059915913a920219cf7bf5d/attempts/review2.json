@@ -1,0 +1,32 @@
+{
+  "received_at": "2026-12-10T08:25:04+00:00",
+  "response": {
+    "content": "{\"findings\":[{\"location\":\"पैराग्राफ 7\",\"severity\":\"major\",\"source_quote\":\"“the lunatic and leper”\",\"suggested_fix\":\"“मानसिक रूप से बीमार और कोढ़ी”\",\"translation_quote\":\"“मिरगी के रोगी और कोढ़ी”\"},{\"location\":\"पैराग्राफ 7\",\"severity\":\"major\",\"source_quote\":\"“found Christ to be their Savior and to do all that for them, which they wanted to be done to them”\",\"suggested_fix\":\"“मसीह को अपना उद्धारकर्ता पाया और उनसे अपने लिए वह सब करवाया जो वे चाहते थे कि उनके लिए किया जाए” के बजाय लिखें: “मसीह को अपना उद्धारकर्ता पाया, और उन्होंने उनके लिए वह सब किया जो वे चाहते थे कि उनके लिए किया जाए।”\",\"translation_quote\":\"“वे मसीह को अपना उद्धारकर्ता कैसे पाए, और उनसे वह सब कैसे करवाया जिसकी उन्हें आवश्यकता थी?”\"}],\"findings_complete\":true,\"passed\":false,\"score\":91}",
+    "content_bytes": 1374,
+    "content_evidence_truncated": false,
+    "content_sha256": "87d3c43c6a37f2f29b350dcb2ca72770c476005dd73872eb05889068fa5fcfae",
+    "finish_reason": "stop",
+    "model": "gpt-6-luna",
+    "outcome": "structured_response",
+    "provider_failure": null,
+    "usage": {
+      "completion_tokens": 958,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 722,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 5520,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 4417,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 6478
+    }
+  },
+  "review_attempts": 2,
+  "stage": "review2",
+  "translation_attempts": 2
+}

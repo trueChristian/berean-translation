@@ -1,0 +1,32 @@
+{
+  "received_at": "2026-12-10T08:25:11+00:00",
+  "response": {
+    "content": "{\"findings\":[{\"location\":\"Joanne Smith testimony, paragraph beginning “When I was eight years old”\",\"severity\":\"minor\",\"source_quote\":\"“I remember I was ‘saved’ while in the back of my grandma’s car… For some reason I was sitting on the floor.”\",\"suggested_fix\":\"Replace “দাদির গাড়ির পেছনের আসনে” with “দাদির গাড়ির পেছনের অংশে” so the sentence does not say she was sitting on a seat and then on the floor.\",\"translation_quote\":\"“ক্যাম্প থেকে বাড়ি ফেরার সময় দাদির গাড়ির পেছনের আসনে ‘পরিত্রাণ পাওয়ার’ কথা মনে আছে। কী কারণে যেন মেঝেতে বসেছিলাম।”\"}],\"findings_complete\":true,\"passed\":true,\"score\":98}",
+    "content_bytes": 910,
+    "content_evidence_truncated": false,
+    "content_sha256": "762dc16267229be85576118b1017bb1c66f16858354b07590f73971f5f8dfbf1",
+    "finish_reason": "stop",
+    "model": "gpt-6-luna",
+    "outcome": "structured_response",
+    "provider_failure": null,
+    "usage": {
+      "completion_tokens": 987,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 797,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 16399,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 15296,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 17386
+    }
+  },
+  "review_attempts": 2,
+  "stage": "review2",
+  "translation_attempts": 2
+}

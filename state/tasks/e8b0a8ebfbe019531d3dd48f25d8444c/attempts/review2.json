@@ -1,0 +1,32 @@
+{
+  "received_at": "2026-12-10T08:25:28+00:00",
+  "response": {
+    "content": "{\"findings\":[{\"location\":\"HTML, Part 1, first paragraph\",\"severity\":\"major\",\"source_quote\":\"Only “odd” girls with “queer dispositions” didn’t marry.\",\"suggested_fix\":\"الفتيات «الغريبات» ذوات «الميول الشاذة» وحدهنّ هنّ اللواتي لم يتزوجن.\",\"translation_quote\":\"لم تكن تتزوج إلا الفتيات «الغريبات» ذوات «الميول الشاذة».\"}],\"findings_complete\":true,\"passed\":false,\"score\":92}",
+    "content_bytes": 488,
+    "content_evidence_truncated": false,
+    "content_sha256": "4ab472c99e53231bb768c40154c3185dd3bd51ec28c7a3839b86850939317c19",
+    "finish_reason": "stop",
+    "model": "gpt-6-luna",
+    "outcome": "structured_response",
+    "provider_failure": null,
+    "usage": {
+      "completion_tokens": 860,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 730,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 8507,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 7404,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 9367
+    }
+  },
+  "review_attempts": 2,
+  "stage": "review2",
+  "translation_attempts": 2
+}

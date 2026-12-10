@@ -1,0 +1,38 @@
+{
+  "provenance": {
+    "model": "gpt-6-luna",
+    "request_id": "6f1b3fef-74bf-4d40-923c-756214367124",
+    "response_id": "chatcmpl-EtTYD5tUXg8qAdMP1qBXmnRcoTsUK",
+    "usage": {
+      "completion_tokens": 774,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 644,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 8542,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 7439,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 9316
+    }
+  },
+  "received_at": "2026-12-10T08:25:05+00:00",
+  "result": {
+    "findings": [
+      {
+        "location": "HTML, opening paragraph",
+        "severity": "minor",
+        "source_quote": "“The ruthless, lying serpent is overcome.”",
+        "suggested_fix": "Replace «Το ανελέητο, ψεύτικο φίδι νικιέται.» with «Το ανελέητο, δόλιο φίδι νικιέται.»",
+        "translation_quote": "«Το ανελέητο, ψεύτικο φίδι νικιέται.»"
+      }
+    ],
+    "findings_complete": true,
+    "passed": true,
+    "score": 99
+  }
+}

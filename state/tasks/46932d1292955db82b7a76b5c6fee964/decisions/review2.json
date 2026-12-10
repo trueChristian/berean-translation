@@ -1,0 +1,21 @@
+{
+  "findings": [
+    {
+      "location": "Paragraph 4",
+      "severity": "major",
+      "source_quote": "“it will bring all that is good into you”",
+      "suggested_fix": "استبدل «ويأتي بك بكل ما هو صالح» بـ«ويُدخل فيك كل ما هو صالح»؛ فالمقصود أن الخير يدخل إلى الإنسان، لا أن يُؤتى بالإنسان ومعه الخير.",
+      "translation_quote": "«ويأتي بك بكل ما هو صالح»"
+    },
+    {
+      "location": "Paragraph 6",
+      "severity": "major",
+      "source_quote": "“There all carnal wisdom, arts of advancement, with every pride and glory of this life, are as so many heathen idols all willingly renounced”",
+      "suggested_fix": "استبدل «وهناك تُنبذ طوعًا كل حكمة جسدية، وفنون الترقي، وكل كبرياء ومجد هذه الحياة، كما تُنبذ أصنام وثنية كثيرة» بـ«وهناك تُنبذ طوعًا كل حكمة جسدية وفنون الترقي، وكل كبرياء ومجد هذه الحياة، كما تُنبذ أصنام وثنية كثيرة» مع صياغة توضّح أن هذه الأمور نفسها تُرفض كما تُرفض الأصنام الوثنية، لا أنها تُرفض بطريقة مماثلة لنبذ أصنام أخرى.",
+      "translation_quote": "«وهناك تُنبذ طوعًا كل حكمة جسدية، وفنون الترقي، وكل كبرياء ومجد هذه الحياة، كما تُنبذ أصنام وثنية كثيرة»"
+    }
+  ],
+  "outcome": "quality_rejection",
+  "reason": null,
+  "stage": "review2"
+}

@@ -1,0 +1,21 @@
+{
+  "findings": [
+    {
+      "location": "迷思 3，关于上帝警告的段落",
+      "severity": "major",
+      "source_quote": "God has warned His people not to dabble in the occult, and God doesn’t warn us about things that are not possible for us to do.",
+      "suggested_fix": "上帝曾警告祂的子民不要涉足神秘学；上帝不会警告我们提防那些我们不可能去做的事。",
+      "translation_quote": "上帝曾警告祂的子民不要涉足神秘学；上帝不会警告我们去做那些我们不可能做的事。"
+    },
+    {
+      "location": "列举符合超自然疗法特征的疗法",
+      "severity": "minor",
+      "source_quote": "Radiesthesia (pendulums, etc.)",
+      "suggested_fix": "辐射感应术（摆锤等）",
+      "translation_quote": "辐射测定法（摆锤等）"
+    }
+  ],
+  "outcome": "not_ready",
+  "reason": "Final review failed; a recovery continuation must pass admission",
+  "stage": "terminal"
+}

@@ -5,7 +5,6 @@
   "autonomous_recovery": false,
   "base_html_sha256": null,
   "base_metadata_sha256": null,
-  "batch": "00b52d61c52d419a89ab9e0c87359c8d",
   "campaign": "auto-725977ced2a7c5eebc4bb0c3fc8f43fbb49aa118d9149281493c80181b690ca7",
   "created_at": "2026-12-04T11:24:17+00:00",
   "events": [
@@ -68,18 +67,31 @@
         },
         "total_tokens": 2448
       }
+    },
+    {
+      "model": "gpt-6-luna",
+      "stage": "review2",
+      "usage": {
+        "completion_tokens": 508,
+        "completion_tokens_details": {
+          "accepted_prediction_tokens": 0,
+          "audio_tokens": 0,
+          "reasoning_tokens": 476,
+          "rejected_prediction_tokens": 0
+        },
+        "prompt_tokens": 1918,
+        "prompt_tokens_details": {
+          "audio_tokens": 0,
+          "cache_write_tokens": 815,
+          "cached_tokens": 1100
+        },
+        "total_tokens": 2426
+      }
     }
   ],
   "failure_kind": "structured_response",
-  "findings": [
-    {
-      "location": "Poem, stanza 1 line 3 and stanza 3 line 1",
-      "severity": "major",
-      "source_quote": "“So many ‘whys’ and ‘wherefores’” / “Oh change the ‘whys’ and ‘wherefores’”",
-      "suggested_fix": "Replace «hvorfor» og «hvordan» with wording that conveys reasons and explanations, for example «hvorfor-spørsmål og forklaringer» in both lines.",
-      "translation_quote": "«Så mange «hvorfor» og «hvordan»» / «Å, bytt ut «hvorfor» og «hvordan»»"
-    }
-  ],
+  "findings": [],
+  "finished_at": "2026-12-10T08:25:25+00:00",
   "id": "d936035968d1ce9b21fd610a1e480bec",
   "issue_id": "e782e138-2ae7-4159-adcb-8df536c52447",
   "language": "nob",
@@ -168,7 +180,7 @@
     }
   },
   "protected": false,
-  "quality_score": 94,
+  "quality_score": 98,
   "rejection_reason": "Audit the full candidate against the authoritative English and substantiate each finding",
   "review_attempts": 2,
   "review_model": "gpt-6-luna",
@@ -188,7 +200,7 @@
     "total_reserved_usd": 0.08597,
     "version": 1
   },
-  "status": "in_batch",
+  "status": "complete",
   "translation_attempts": 2,
   "translation_key": "9a2c70ea8e2d69363e52ac1c5c225969e605fe5adfb682c574f9b2851685002a",
   "translation_model_actual": "gpt-6-luna"

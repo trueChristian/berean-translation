@@ -1,0 +1,32 @@
+{
+  "received_at": "2026-12-10T08:25:24+00:00",
+  "response": {
+    "content": "{\"findings\":[{\"location\":\"Paragraph beginning “God has repeatedly admonished…”\",\"severity\":\"major\",\"source_quote\":\"“your indulgence is someone else’s suffering. Indulgence cannot be practiced with impunity.”\",\"suggested_fix\":\"Replace “ditt överflöd” with “ditt överdåd” and “överflöd” with “överdåd” in these sentences, so the claim concerns self-indulgence rather than abundance itself.\",\"translation_quote\":\"“ditt överflöd innebär någon annans lidande. Man kan inte hänge sig åt överflöd utan konsekvenser.”\"}],\"findings_complete\":true,\"passed\":false,\"score\":94}",
+    "content_bytes": 612,
+    "content_evidence_truncated": false,
+    "content_sha256": "7ec6c25987f446aca727cc9791dc85afdb39d5880c83a0b0819bf109eec63133",
+    "finish_reason": "stop",
+    "model": "gpt-6-luna",
+    "outcome": "structured_response",
+    "provider_failure": null,
+    "usage": {
+      "completion_tokens": 986,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 826,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 26021,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 24918,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 27007
+    }
+  },
+  "review_attempts": 2,
+  "stage": "review2",
+  "translation_attempts": 2
+}

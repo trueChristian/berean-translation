@@ -1,0 +1,45 @@
+{
+  "provenance": {
+    "model": "gpt-6-luna",
+    "request_id": "46b4b607-ae46-4596-bc67-79aace56b621",
+    "response_id": "chatcmpl-EtTZ4687TRHGW86Bf10r8TE4TMEqc",
+    "usage": {
+      "completion_tokens": 782,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 591,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 5743,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 4640,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 6525
+    }
+  },
+  "received_at": "2026-12-10T08:25:10+00:00",
+  "result": {
+    "findings": [
+      {
+        "location": "প্রথম অনুচ্ছেদ",
+        "severity": "minor",
+        "source_quote": "“it would harm their subjects, weaken the testimony”",
+        "suggested_fix": "“তাঁদের ক্ষতি করবে, সাক্ষ্য দুর্বল করবে”",
+        "translation_quote": "“তাঁদের বিষয়বস্তুর ক্ষতি হবে, সাক্ষ্য দুর্বল হবে”"
+      },
+      {
+        "location": "“দ্বিতীয়ত” দিয়ে শুরু অনুচ্ছেদ",
+        "severity": "minor",
+        "source_quote": "“the Lord asks for nothing more than a heart toward Himself”",
+        "suggested_fix": "“প্রভু নিজের প্রতি নিবেদিত একটি হৃদয় ছাড়া আর কিছুই চান না।”",
+        "translation_quote": "“প্রভু নিজের প্রতি একটি হৃদয় ছাড়া আর কিছুই চান না।”"
+      }
+    ],
+    "findings_complete": true,
+    "passed": true,
+    "score": 98
+  }
+}

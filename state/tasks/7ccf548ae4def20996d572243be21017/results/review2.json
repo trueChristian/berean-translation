@@ -1,0 +1,52 @@
+{
+  "provenance": {
+    "model": "gpt-6-luna",
+    "request_id": "df29c617-b87c-427a-ac86-21162a75c83c",
+    "response_id": "chatcmpl-EtTYJXdakfs5dPGUG0GSg2S8M9TT9",
+    "usage": {
+      "completion_tokens": 1086,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 771,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 6592,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 5489,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 7678
+    }
+  },
+  "received_at": "2026-12-10T08:25:10+00:00",
+  "result": {
+    "findings": [
+      {
+        "location": "Paragraph beginning “De broeders kwamen naar hun feesten”",
+        "severity": "major",
+        "source_quote": "“The brothers showed up at their parties to witness to those who would hear”",
+        "suggested_fix": "Vervang “om te getuigen tegen wie wilde luisteren” door “om te getuigen tegenover wie wilde luisteren”.",
+        "translation_quote": "“De broeders kwamen naar hun feesten om te getuigen tegen wie wilde luisteren”"
+      },
+      {
+        "location": "Paragraph beginning “De mannen wilden meteen beginnen”",
+        "severity": "minor",
+        "source_quote": "“where we had heard that many Mennonite young people buy strong drink”",
+        "suggested_fix": "Vervang “waar volgens ons veel jonge Mennonieten sterke drank kochten” door “waar we hadden gehoord dat veel jonge Mennonieten sterke drank kochten”.",
+        "translation_quote": "“waar volgens ons veel jonge Mennonieten sterke drank kochten”"
+      },
+      {
+        "location": "Paragraph beginning “De broeders kwamen naar hun feesten”",
+        "severity": "minor",
+        "source_quote": "“went to their weekend hang-outs to share with those who questioned them”",
+        "suggested_fix": "Vervang “om met degenen te praten die hun vragen stelden” door “om het Evangelie te delen met degenen die hen ter discussie stelden”.",
+        "translation_quote": "“om met degenen te praten die hun vragen stelden”"
+      }
+    ],
+    "findings_complete": true,
+    "passed": false,
+    "score": 93
+  }
+}

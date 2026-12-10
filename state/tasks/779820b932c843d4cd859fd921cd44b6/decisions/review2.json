@@ -1,0 +1,14 @@
+{
+  "findings": [
+    {
+      "location": "Scripture quotation, Deuteronomy 32:33",
+      "severity": "minor",
+      "source_quote": "“Their wine is the poison of dragons”",
+      "suggested_fix": "Αντικαταστήστε το «φιδιών» με «δρακόντων» ώστε να διατηρηθεί η εικόνα του πρωτοτύπου: «το κρασί τους είναι δηλητήριο δρακόντων».",
+      "translation_quote": "«το κρασί τους είναι δηλητήριο φιδιών»"
+    }
+  ],
+  "outcome": "quality_pass",
+  "reason": null,
+  "stage": "review2"
+}

@@ -5,7 +5,6 @@
   "autonomous_recovery": false,
   "base_html_sha256": null,
   "base_metadata_sha256": null,
-  "batch": "00b52d61c52d419a89ab9e0c87359c8d",
   "campaign": "auto-725977ced2a7c5eebc4bb0c3fc8f43fbb49aa118d9149281493c80181b690ca7",
   "created_at": "2026-12-04T11:24:17+00:00",
   "events": [
@@ -68,18 +67,39 @@
         },
         "total_tokens": 12293
       }
+    },
+    {
+      "model": "gpt-6-luna",
+      "stage": "review2",
+      "usage": {
+        "completion_tokens": 886,
+        "completion_tokens_details": {
+          "accepted_prediction_tokens": 0,
+          "audio_tokens": 0,
+          "reasoning_tokens": 759,
+          "rejected_prediction_tokens": 0
+        },
+        "prompt_tokens": 8437,
+        "prompt_tokens_details": {
+          "audio_tokens": 0,
+          "cache_write_tokens": 7334,
+          "cached_tokens": 1100
+        },
+        "total_tokens": 9323
+      }
     }
   ],
   "failure_kind": "structured_response",
   "findings": [
     {
-      "location": "Söndagsmorgonens predikan, citatet om Kains väg",
-      "severity": "major",
-      "source_quote": "“to take the way of Cain, as Jude says”",
-      "suggested_fix": "Ändra till exempelvis ”att ta Kains väg, som Judasbrevet säger” för att tydligt hänvisa till bibelboken Judasbrevet.",
-      "translation_quote": "”att ta Kains väg, som Judas säger”"
+      "location": "HTML, paragraph beginning “På onsdagsmorgonen”",
+      "severity": "minor",
+      "source_quote": "“The tongue, perhaps more than anything else, is a super ‘heartometer.’”",
+      "suggested_fix": "“Tungan är kanske mer än något annat en superhjärtemätare.”",
+      "translation_quote": "“Tungan är kanske mer än något annat en superbra ’hjärtemätare’.”"
     }
   ],
+  "finished_at": "2026-12-10T08:24:53+00:00",
   "id": "058c9a122973785d7b75cde02fd1202b",
   "issue_id": "e782e138-2ae7-4159-adcb-8df536c52447",
   "language": "swe",
@@ -168,7 +188,7 @@
     }
   },
   "protected": false,
-  "quality_score": 93,
+  "quality_score": 98,
   "rejection_reason": "Audit the full candidate against the authoritative English and substantiate each finding",
   "review_attempts": 2,
   "review_model": "gpt-6-luna",
@@ -188,7 +208,7 @@
     "total_reserved_usd": 0.08983,
     "version": 1
   },
-  "status": "in_batch",
+  "status": "complete",
   "translation_attempts": 2,
   "translation_key": "e22db095bb2ac3f790fe96b6354d8ce4fe9daf4998bdc7ca6f82521927cdab4d",
   "translation_model_actual": "gpt-6-luna"

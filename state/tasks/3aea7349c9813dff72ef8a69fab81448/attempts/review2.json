@@ -1,0 +1,32 @@
+{
+  "received_at": "2026-12-10T08:25:01+00:00",
+  "response": {
+    "content": "{\"findings\":[{\"location\":\"Paragraph beginning «Καθώς πατέρες αποκήρυσσαν…»\",\"severity\":\"major\",\"source_quote\":\"Seeing this beautiful truth in “shoe leather” made our entire trip worthwhile.\",\"suggested_fix\":\"Βλέποντας αυτή την όμορφη αλήθεια «στην πράξη» έκανε ολόκληρο το ταξίδι μας να αξίζει.\",\"translation_quote\":\"Βλέποντας αυτή την όμορφη αλήθεια «στην πράξη» αξιώθηκε ολόκληρο το ταξίδι μας.\"}],\"findings_complete\":true,\"passed\":false,\"score\":94}",
+    "content_bytes": 621,
+    "content_evidence_truncated": false,
+    "content_sha256": "dd1f267b33fdbccce185b2e878aa61572ec8a3d22dc70bf4377a4f2f92b32f6c",
+    "finish_reason": "stop",
+    "model": "gpt-6-luna",
+    "outcome": "structured_response",
+    "provider_failure": null,
+    "usage": {
+      "completion_tokens": 1010,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 859,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 8166,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 7063,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 9176
+    }
+  },
+  "review_attempts": 1,
+  "stage": "review2",
+  "translation_attempts": 2
+}

@@ -5,7 +5,6 @@
   "autonomous_recovery": false,
   "base_html_sha256": null,
   "base_metadata_sha256": null,
-  "batch": "00b52d61c52d419a89ab9e0c87359c8d",
   "campaign": "auto-725977ced2a7c5eebc4bb0c3fc8f43fbb49aa118d9149281493c80181b690ca7",
   "created_at": "2026-12-04T11:24:16+00:00",
   "events": [
@@ -68,32 +67,40 @@
         },
         "total_tokens": 4904
       }
+    },
+    {
+      "model": "gpt-6-luna",
+      "stage": "review2",
+      "usage": {
+        "completion_tokens": 947,
+        "completion_tokens_details": {
+          "accepted_prediction_tokens": 0,
+          "audio_tokens": 0,
+          "reasoning_tokens": 809,
+          "rejected_prediction_tokens": 0
+        },
+        "prompt_tokens": 3539,
+        "prompt_tokens_details": {
+          "audio_tokens": 0,
+          "cache_write_tokens": 2436,
+          "cached_tokens": 1100
+        },
+        "total_tokens": 4486
+      }
     }
   ],
-  "failure_kind": "structured_response",
+  "failure": "Final review failed; a recovery continuation must pass admission",
+  "failure_kind": "quality_rejection",
   "findings": [
     {
-      "location": "HTML, paragraph 2",
+      "location": "Paragraph 5",
       "severity": "major",
-      "source_quote": "“During the Dark Ages (c. 5th–15th centuries)”",
-      "suggested_fix": "«في العصور المظلمة (نحو الفترة الممتدة من القرن الخامس إلى القرن الخامس عشر)»",
-      "translation_quote": "«ففي العصور المظلمة (نحو القرنين الخامس والخامس عشر)»"
-    },
-    {
-      "location": "HTML, paragraph 4, cited article title",
-      "severity": "minor",
-      "source_quote": "“An Inconvenient Revival”",
-      "suggested_fix": "«نهضة روحية غير مريحة»",
-      "translation_quote": "«نهضة روحية غير ملائمة»"
-    },
-    {
-      "location": "HTML, final paragraph",
-      "severity": "minor",
-      "source_quote": "“Let us ‘be watchful, and strengthen the things which remain’”",
-      "suggested_fix": "«لنكن ساهرين، ولنشدّد ما بقي»",
-      "translation_quote": "«لنكن ساهرين، وشدّدوا ما بقي»"
+      "source_quote": "“my wife and I, along with one of our daughters and another couple from church”",
+      "suggested_fix": "Replace «برفقة إحدى بناتنا وزوج آخر من الكنيسة» with «برفقة إحدى بناتنا وزوجين آخرين من الكنيسة» to preserve that another couple (two people) joined the visit.",
+      "translation_quote": "«برفقة إحدى بناتنا وزوج آخر من الكنيسة»"
     }
   ],
+  "finished_at": "2026-12-10T08:25:17+00:00",
   "id": "a628af7ecb1f1830458fa7e8877b58c3",
   "issue_id": "e0ce36a8-9040-4c54-94ea-6db6d0dcd0b7",
   "language": "ara",
@@ -182,7 +189,7 @@
     }
   },
   "protected": false,
-  "quality_score": 92,
+  "quality_score": 94,
   "rejection_reason": "Audit the full candidate against the authoritative English and substantiate each finding",
   "review_attempts": 2,
   "review_model": "gpt-6-luna",
@@ -202,7 +209,7 @@
     "total_reserved_usd": 0.086981,
     "version": 1
   },
-  "status": "in_batch",
+  "status": "not_ready",
   "translation_attempts": 2,
   "translation_key": "93f7b366f9de8eac4218b99806d42fb056a5ae226bf42e7403bc8feea1034b5f",
   "translation_model_actual": "gpt-6-luna"

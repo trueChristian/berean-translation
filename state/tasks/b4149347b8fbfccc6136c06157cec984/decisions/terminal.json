@@ -1,0 +1,21 @@
+{
+  "findings": [
+    {
+      "location": "1 Timoteo 2:8-10, cita bíblica",
+      "severity": "major",
+      "source_quote": "“without wrath and doubting.”",
+      "suggested_fix": "«sin ira ni dudas»",
+      "translation_quote": "«sin ira ni contienda»"
+    },
+    {
+      "location": "Cita final de Charles Spurgeon, segundo párrafo",
+      "severity": "major",
+      "source_quote": "“while I would not spare any man’s soul”",
+      "suggested_fix": "«y, aunque no dejaría de advertir a ningún hombre por el bien de su alma»",
+      "translation_quote": "«y, aunque no perdonaría el alma de ningún hombre»"
+    }
+  ],
+  "outcome": "not_ready",
+  "reason": "Final review failed; a recovery continuation must pass admission",
+  "stage": "terminal"
+}

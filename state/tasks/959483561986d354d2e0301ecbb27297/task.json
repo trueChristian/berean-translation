@@ -5,7 +5,6 @@
   "autonomous_recovery": false,
   "base_html_sha256": null,
   "base_metadata_sha256": null,
-  "batch": "00b52d61c52d419a89ab9e0c87359c8d",
   "campaign": "auto-725977ced2a7c5eebc4bb0c3fc8f43fbb49aa118d9149281493c80181b690ca7",
   "created_at": "2026-12-04T11:24:16+00:00",
   "events": [
@@ -68,53 +67,40 @@
         },
         "total_tokens": 11872
       }
+    },
+    {
+      "model": "gpt-6-luna",
+      "stage": "review2",
+      "usage": {
+        "completion_tokens": 838,
+        "completion_tokens_details": {
+          "accepted_prediction_tokens": 0,
+          "audio_tokens": 0,
+          "reasoning_tokens": 682,
+          "rejected_prediction_tokens": 0
+        },
+        "prompt_tokens": 7744,
+        "prompt_tokens_details": {
+          "audio_tokens": 0,
+          "cache_write_tokens": 6641,
+          "cached_tokens": 1100
+        },
+        "total_tokens": 8582
+      }
     }
   ],
-  "failure_kind": "structured_response",
+  "failure": "Final review failed; a recovery continuation must pass admission",
+  "failure_kind": "quality_rejection",
   "findings": [
     {
-      "location": "p: “Revival swept the world for thousands of years.”",
+      "location": "Article paragraph beginning “As I pastored the church in Haiti”",
       "severity": "major",
-      "source_quote": "Revival swept the world for thousands of years.",
-      "suggested_fix": "হাজার হাজার বছর ধরে পুনর্জাগরণ সারা বিশ্বে বয়ে গেছে।",
-      "translation_quote": "হাজার হাজার বছর ধরে পুনর্জাগরণ সারা বিশ্বে ছড়িয়ে পড়েছে।"
-    },
-    {
-      "location": "p: “more than 30 souls had been added to the fold”",
-      "severity": "major",
-      "source_quote": "more than 30 souls had been added to the fold during those three weeks",
-      "suggested_fix": "ওই তিন সপ্তাহে ত্রিশেরও বেশি আত্মা ঈশ্বরের পালের সঙ্গে যুক্ত হয়েছিল।",
-      "translation_quote": "ওই তিন সপ্তাহে ত্রিশেরও বেশি আত্মা মণ্ডলীর পালে যুক্ত হয়েছিল।"
-    },
-    {
-      "location": "p: “I battled with this for some time.”",
-      "severity": "major",
-      "source_quote": "I battled with this for some time.",
-      "suggested_fix": "এ নিয়ে আমি কিছুদিন মানসিক দ্বন্দ্বে ভুগেছি।",
-      "translation_quote": "এ নিয়ে আমি কিছুদিন দ্বিধায় লড়েছি।"
-    },
-    {
-      "location": "p: “As I took the pulpit that morning”",
-      "severity": "major",
-      "source_quote": "As I took the pulpit that morning, I had a different message to share.",
-      "suggested_fix": "সেদিন সকালে প্রচারমঞ্চে দাঁড়িয়ে আমার দেওয়ার মতো এক ভিন্ন বার্তা ছিল।",
-      "translation_quote": "সেদিন সকালে মঞ্চে দাঁড়িয়ে আমার দেওয়ার মতো এক ভিন্ন বার্তা ছিল।"
-    },
-    {
-      "location": "p: “here in the States”",
-      "severity": "major",
-      "source_quote": "I truly feel this is what we need in our churches here in the States.",
-      "suggested_fix": "আমার সত্যিই মনে হয়, যুক্তরাষ্ট্রে আমাদের মণ্ডলীগুলোর এটাই দরকার।",
-      "translation_quote": "আমার সত্যিই মনে হয়, এখানকার রাজ্যগুলোতে আমাদের মণ্ডলীগুলোর এটাই দরকার।"
-    },
-    {
-      "location": "title",
-      "severity": "minor",
-      "source_quote": "The Inconvenient Revival",
-      "suggested_fix": "অসুবিধাজনক পুনর্জাগরণ",
-      "translation_quote": "অসুবিধাজনক পুনর্জাগরণ"
+      "source_quote": "If you’re not tired of your sin and want to walk away from it forever, you can’t return.",
+      "suggested_fix": "তুমি যদি পাপে ক্লান্ত না হও এবং তা চিরতরে ছেড়ে যেতে চাও, তবে তুমি ফিরে আসতে পারবে না।",
+      "translation_quote": "তুমি যদি পাপে ক্লান্ত না হও এবং তা চিরতরে ছেড়ে যেতে না চাও, তবে তুমি ফিরে আসতে পারবে না।"
     }
   ],
+  "finished_at": "2026-12-10T08:25:14+00:00",
   "id": "959483561986d354d2e0301ecbb27297",
   "issue_id": "e0ce36a8-9040-4c54-94ea-6db6d0dcd0b7",
   "language": "ben",
@@ -203,7 +189,7 @@
     }
   },
   "protected": false,
-  "quality_score": 88,
+  "quality_score": 93,
   "rejection_reason": "Audit the full candidate against the authoritative English and substantiate each finding",
   "review_attempts": 2,
   "review_model": "gpt-6-luna",
@@ -223,7 +209,7 @@
     "total_reserved_usd": 0.089104,
     "version": 1
   },
-  "status": "in_batch",
+  "status": "not_ready",
   "translation_attempts": 2,
   "translation_key": "caca62c207853f6f3d61d0a4efbfa3bf54676601f4544a53646d94ad313897ab",
   "translation_model_actual": "gpt-6-luna"

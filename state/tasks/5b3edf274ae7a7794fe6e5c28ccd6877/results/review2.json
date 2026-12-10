@@ -1,0 +1,38 @@
+{
+  "provenance": {
+    "model": "gpt-6-luna",
+    "request_id": "42c02b3b-0df2-4371-806a-05e19ea76a6f",
+    "response_id": "chatcmpl-EtTYLmo5HpRlY736wleoFR2gru9Ye",
+    "usage": {
+      "completion_tokens": 861,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 739,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 8424,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 7321,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 9285
+    }
+  },
+  "received_at": "2026-12-10T08:25:05+00:00",
+  "result": {
+    "findings": [
+      {
+        "location": "Абзац с заключительной цитатой брата Дейла об искушении Христа",
+        "severity": "minor",
+        "source_quote": "“Does it perfect holiness in the fear of God?”",
+        "suggested_fix": "«Помогает ли это достичь святости в страхе Божьем?»",
+        "translation_quote": "«Совершает ли это святость в страхе Божьем?»"
+      }
+    ],
+    "findings_complete": true,
+    "passed": true,
+    "score": 98
+  }
+}

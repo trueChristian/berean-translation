@@ -1,0 +1,38 @@
+{
+  "provenance": {
+    "model": "gpt-6-luna",
+    "request_id": "185b2499-1180-4d72-877d-c50f35a7394c",
+    "response_id": "chatcmpl-EtTZ3sbnwtw4sVuW4Oct3pUivN91H",
+    "usage": {
+      "completion_tokens": 929,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 752,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 27957,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 26854,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 28886
+    }
+  },
+  "received_at": "2026-12-10T08:25:25+00:00",
+  "result": {
+    "findings": [
+      {
+        "location": "অনুচ্ছেদ: “সখীয় খ্রিষ্টের কাছে এসে…”; পরের অনুচ্ছেদ: “যোহন বাপ্তাইজক, সখীয়…”",
+        "severity": "major",
+        "source_quote": "“Zacchaeus came to Christ…”; “According to John the Baptist, Zacchaeus…”",
+        "suggested_fix": "দুই জায়গাতেই “সখীয়” বদলে বাইবেলীয় ব্যক্তিনামের প্রচলিত বাংলা রূপ “সখ্কেয়” ব্যবহার করুন।",
+        "translation_quote": "“সখীয় খ্রিষ্টের কাছে এসে…”; “যোহন বাপ্তাইজক, সখীয় এবং…”"
+      }
+    ],
+    "findings_complete": true,
+    "passed": false,
+    "score": 94
+  }
+}

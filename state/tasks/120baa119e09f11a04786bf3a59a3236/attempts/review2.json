@@ -1,0 +1,32 @@
+{
+  "received_at": "2026-12-10T08:24:55+00:00",
+  "response": {
+    "content": "{\"findings\":[{\"location\":\"Lead paragraph\",\"severity\":\"major\",\"source_quote\":\"“a South Seas island”\",\"suggested_fix\":\"Replace «en øy i Sørishavet» with «en øy i Sørhavet» (or «en øy i Sør-Stillehavet») to preserve the source’s South Seas setting.\",\"translation_quote\":\"«en øy i Sørishavet»\"},{\"location\":\"Battleship, or luxury liner? — troop-ship description\",\"severity\":\"major\",\"source_quote\":\"“five acres of open deck”\",\"suggested_fix\":\"Replace «fem mål åpent dekk» with «om lag 20 mål åpent dekk» (or retain «fem acres»); five acres is approximately 20 Norwegian mål.\",\"translation_quote\":\"«fem mål åpent dekk»\"}],\"findings_complete\":true,\"passed\":false,\"score\":92}",
+    "content_bytes": 710,
+    "content_evidence_truncated": false,
+    "content_sha256": "47c7bde0b4195f457dd9959cc1174a6e2e0c5fea4f946899d03be6b427809377",
+    "finish_reason": "stop",
+    "model": "gpt-6-luna",
+    "outcome": "structured_response",
+    "provider_failure": null,
+    "usage": {
+      "completion_tokens": 936,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 731,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 25704,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 24601,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 26640
+    }
+  },
+  "review_attempts": 2,
+  "stage": "review2",
+  "translation_attempts": 2
+}

@@ -1,0 +1,14 @@
+{
+  "findings": [
+    {
+      "location": "HTML, paragraph beginning “Patrick Waldner shared”; lecture title",
+      "severity": "major",
+      "source_quote": "The Transforming Power of The Living Word",
+      "suggested_fix": "Replace ״הדבר החי״ with ״דבר אלוהים החי״ in the title: ״ועל הכוח המחולל שינוי של דבר אלוהים החי״.",
+      "translation_quote": "ועל הכוח המחולל שינוי של הדבר החי"
+    }
+  ],
+  "outcome": "not_ready",
+  "reason": "Final review failed; a recovery continuation must pass admission",
+  "stage": "terminal"
+}

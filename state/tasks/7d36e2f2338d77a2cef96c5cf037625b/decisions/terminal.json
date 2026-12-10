@@ -1,0 +1,21 @@
+{
+  "findings": [
+    {
+      "location": "Paragraphe commençant par « Parfois… »",
+      "severity": "major",
+      "source_quote": "“Sometimes a whole county can be caught off guard”",
+      "suggested_fix": "Remplacer « un pays tout entier » par « un comté tout entier » pour conserver l’échelle géographique de l’original.",
+      "translation_quote": "« Parfois, un pays tout entier peut être pris au dépourvu »"
+    },
+    {
+      "location": "Paragraphe commençant par « Une stratégie est la méthode… »",
+      "severity": "minor",
+      "source_quote": "“Please understand that this in an earthly example of warfare”",
+      "suggested_fix": "Remplacer « un exemple de guerre terrestre » par « un exemple de guerre dans le monde matériel » afin de rendre ici le sens de « earthly » (par opposition au combat par la prière).",
+      "translation_quote": "« Comprenez bien qu’il s’agit là d’un exemple de guerre terrestre »"
+    }
+  ],
+  "outcome": "not_ready",
+  "reason": "Final review failed; a recovery continuation must pass admission",
+  "stage": "terminal"
+}

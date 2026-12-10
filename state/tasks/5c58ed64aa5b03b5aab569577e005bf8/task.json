@@ -5,7 +5,6 @@
   "autonomous_recovery": false,
   "base_html_sha256": null,
   "base_metadata_sha256": null,
-  "batch": "00b52d61c52d419a89ab9e0c87359c8d",
   "campaign": "auto-725977ced2a7c5eebc4bb0c3fc8f43fbb49aa118d9149281493c80181b690ca7",
   "created_at": "2026-12-04T11:24:17+00:00",
   "events": [
@@ -68,18 +67,39 @@
         },
         "total_tokens": 6209
       }
+    },
+    {
+      "model": "gpt-6-luna",
+      "stage": "review2",
+      "usage": {
+        "completion_tokens": 669,
+        "completion_tokens_details": {
+          "accepted_prediction_tokens": 0,
+          "audio_tokens": 0,
+          "reasoning_tokens": 543,
+          "rejected_prediction_tokens": 0
+        },
+        "prompt_tokens": 4492,
+        "prompt_tokens_details": {
+          "audio_tokens": 0,
+          "cache_write_tokens": 3389,
+          "cached_tokens": 1100
+        },
+        "total_tokens": 5161
+      }
     }
   ],
   "failure_kind": "structured_response",
   "findings": [
     {
-      "location": "Elenco puntato, settimo riferimento",
-      "severity": "major",
-      "source_quote": "“He will be our guide even unto death.” Ps. 4:14",
-      "suggested_fix": "«Egli sarà la nostra guida fino alla morte». Sal. 4:14",
-      "translation_quote": "«Egli sarà la nostra guida fino alla morte». Sal. 48:14"
+      "location": "Paragraph beginning «Ti coprirà con le sue penne»",
+      "severity": "minor",
+      "source_quote": "“takes the fret, worry, and anxiety out of life”",
+      "suggested_fix": "«libera la vita dall’inquietudine, dalle preoccupazioni e dall’ansia»",
+      "translation_quote": "«libera la vita dall’irritazione, dalle preoccupazioni e dall’ansia»"
     }
   ],
+  "finished_at": "2026-12-10T08:25:05+00:00",
   "id": "5c58ed64aa5b03b5aab569577e005bf8",
   "issue_id": "e4a7fc78-9aac-5bb1-9566-12c2a6c03eff",
   "language": "ita",
@@ -168,7 +188,7 @@
     }
   },
   "protected": false,
-  "quality_score": 96,
+  "quality_score": 98,
   "rejection_reason": "Audit the full candidate against the authoritative English and substantiate each finding",
   "review_attempts": 2,
   "review_model": "gpt-6-luna",
@@ -188,7 +208,7 @@
     "total_reserved_usd": 0.087433,
     "version": 1
   },
-  "status": "in_batch",
+  "status": "complete",
   "translation_attempts": 2,
   "translation_key": "bbdca49608c4cac66fec2e51f6f2fdba2c100e777f9f8acb35f98506f6a62069",
   "translation_model_actual": "gpt-6-luna"

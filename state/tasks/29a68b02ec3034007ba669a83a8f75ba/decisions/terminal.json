@@ -1,0 +1,14 @@
+{
+  "findings": [
+    {
+      "location": "Alinea 6",
+      "severity": "major",
+      "source_quote": "There all self is denied and obliged to leave.",
+      "suggested_fix": "Vervang ‘alle eigenbelang wordt afgewezen en moet het wijken’ door ‘het eigen ik wordt daar geheel verloochend en moet wijken’.",
+      "translation_quote": "wordt alle eigenbelang afgewezen en moet het wijken."
+    }
+  ],
+  "outcome": "not_ready",
+  "reason": "Final review failed; a recovery continuation must pass admission",
+  "stage": "terminal"
+}

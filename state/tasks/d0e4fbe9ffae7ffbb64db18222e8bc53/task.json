@@ -5,7 +5,6 @@
   "autonomous_recovery": false,
   "base_html_sha256": null,
   "base_metadata_sha256": null,
-  "batch": "00b52d61c52d419a89ab9e0c87359c8d",
   "campaign": "auto-725977ced2a7c5eebc4bb0c3fc8f43fbb49aa118d9149281493c80181b690ca7",
   "created_at": "2026-12-04T11:24:17+00:00",
   "events": [
@@ -68,25 +67,31 @@
         },
         "total_tokens": 2928
       }
+    },
+    {
+      "model": "gpt-6-luna",
+      "stage": "review2",
+      "usage": {
+        "completion_tokens": 425,
+        "completion_tokens_details": {
+          "accepted_prediction_tokens": 0,
+          "audio_tokens": 0,
+          "reasoning_tokens": 393,
+          "rejected_prediction_tokens": 0
+        },
+        "prompt_tokens": 2296,
+        "prompt_tokens_details": {
+          "audio_tokens": 0,
+          "cache_write_tokens": 1193,
+          "cached_tokens": 1100
+        },
+        "total_tokens": 2721
+      }
     }
   ],
   "failure_kind": "structured_response",
-  "findings": [
-    {
-      "location": "Four poem stanzas: each opening line; final stanza, lines 8–9",
-      "severity": "major",
-      "source_quote": "“This man is a man of contrasts!” (repeated with “real,” “true,” and “eternal”); “The contrasts in Jesus”",
-      "suggested_fix": "Replace “pertentangan” in these lines with “kontras” (for example, “Orang ini penuh dengan kontras!” and “Kontras dalam diri Yesus”).",
-      "translation_quote": "“Orang ini penuh dengan pertentangan!” (repeated in the stanza openings); “Pertentangan dalam diri Yesus”"
-    },
-    {
-      "location": "Fourth stanza, line 4",
-      "severity": "minor",
-      "source_quote": "“The eternally righteous son of God,”",
-      "suggested_fix": "Use “Anak Allah yang senantiasa benar” to convey “righteous” more clearly.",
-      "translation_quote": "“Anak Allah yang benar selama-lamanya,”"
-    }
-  ],
+  "findings": [],
+  "finished_at": "2026-12-10T08:25:24+00:00",
   "id": "d0e4fbe9ffae7ffbb64db18222e8bc53",
   "issue_id": "e4a7fc78-9aac-5bb1-9566-12c2a6c03eff",
   "language": "ind",
@@ -175,7 +180,7 @@
     }
   },
   "protected": false,
-  "quality_score": 91,
+  "quality_score": 99,
   "rejection_reason": "Audit the full candidate against the authoritative English and substantiate each finding",
   "review_attempts": 2,
   "review_model": "gpt-6-luna",
@@ -195,7 +200,7 @@
     "total_reserved_usd": 0.08612,
     "version": 1
   },
-  "status": "in_batch",
+  "status": "complete",
   "translation_attempts": 2,
   "translation_key": "fa2be013e7b0f9f25c457c646fe92ba25831363cc265e44937218d1f0e425a95",
   "translation_model_actual": "gpt-6-luna"

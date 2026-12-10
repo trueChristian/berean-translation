@@ -1,0 +1,32 @@
+{
+  "received_at": "2026-12-10T08:25:02+00:00",
+  "response": {
+    "content": "{\"findings\":[{\"location\":\"Paragraph 4\",\"severity\":\"major\",\"source_quote\":\"“it will bring all that is good into you”\",\"suggested_fix\":\"استبدل «ويأتي بك بكل ما هو صالح» بـ«ويُدخل فيك كل ما هو صالح»؛ فالمقصود أن الخير يدخل إلى الإنسان، لا أن يُؤتى بالإنسان ومعه الخير.\",\"translation_quote\":\"«ويأتي بك بكل ما هو صالح»\"},{\"location\":\"Paragraph 6\",\"severity\":\"major\",\"source_quote\":\"“There all carnal wisdom, arts of advancement, with every pride and glory of this life, are as so many heathen idols all willingly renounced”\",\"suggested_fix\":\"استبدل «وهناك تُنبذ طوعًا كل حكمة جسدية، وفنون الترقي، وكل كبرياء ومجد هذه الحياة، كما تُنبذ أصنام وثنية كثيرة» بـ«وهناك تُنبذ طوعًا كل حكمة جسدية وفنون الترقي، وكل كبرياء ومجد هذه الحياة، كما تُنبذ أصنام وثنية كثيرة» مع صياغة توضّح أن هذه الأمور نفسها تُرفض كما تُرفض الأصنام الوثنية، لا أنها تُرفض بطريقة مماثلة لنبذ أصنام أخرى.\",\"translation_quote\":\"«وهناك تُنبذ طوعًا كل حكمة جسدية، وفنون الترقي، وكل كبرياء ومجد هذه الحياة، كما تُنبذ أصنام وثنية كثيرة»\"}],\"findings_complete\":true,\"passed\":false,\"score\":92}",
+    "content_bytes": 1543,
+    "content_evidence_truncated": false,
+    "content_sha256": "7780794b305f0a9af4800b23eb0dd9eea53dd13233b366f4724dd2a1696b5d09",
+    "finish_reason": "stop",
+    "model": "gpt-6-luna",
+    "outcome": "structured_response",
+    "provider_failure": null,
+    "usage": {
+      "completion_tokens": 814,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 482,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 5174,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 4071,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 5988
+    }
+  },
+  "review_attempts": 1,
+  "stage": "review2",
+  "translation_attempts": 2
+}

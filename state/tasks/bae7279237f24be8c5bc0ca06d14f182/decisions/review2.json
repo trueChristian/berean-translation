@@ -1,0 +1,14 @@
+{
+  "findings": [
+    {
+      "location": "HTML, second paragraph",
+      "severity": "minor",
+      "source_quote": "“I feel like she knows me, and it causes conviction with tears.”",
+      "suggested_fix": "“मुझे लगता है कि वह मुझे जानती हैं, और इससे आँसुओं के साथ मेरे भीतर आत्मिक दृढ़ विश्वास जागता है।”",
+      "translation_quote": "“मुझे लगता है कि वह मुझे जानती हैं, और इससे आँसुओं के साथ मेरे हृदय में दोष-बोध जागता है।”"
+    }
+  ],
+  "outcome": "quality_pass",
+  "reason": null,
+  "stage": "review2"
+}

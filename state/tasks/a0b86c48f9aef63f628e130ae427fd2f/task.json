@@ -5,7 +5,6 @@
   "autonomous_recovery": false,
   "base_html_sha256": "aa823019d4d9013d5306439c8fecbcf58a0932eafe7e58763837e8b678832b00",
   "base_metadata_sha256": "d0d91859839b006c46db7d379682c9fb70f4401ffd84c75441fec7c9e46f15d5",
-  "batch": "00b52d61c52d419a89ab9e0c87359c8d",
   "campaign": "auto-725977ced2a7c5eebc4bb0c3fc8f43fbb49aa118d9149281493c80181b690ca7",
   "created_at": "2026-12-04T11:24:15+00:00",
   "events": [
@@ -68,18 +67,40 @@
         },
         "total_tokens": 9819
       }
+    },
+    {
+      "model": "gpt-6-luna",
+      "stage": "review2",
+      "usage": {
+        "completion_tokens": 762,
+        "completion_tokens_details": {
+          "accepted_prediction_tokens": 0,
+          "audio_tokens": 0,
+          "reasoning_tokens": 631,
+          "rejected_prediction_tokens": 0
+        },
+        "prompt_tokens": 6844,
+        "prompt_tokens_details": {
+          "audio_tokens": 0,
+          "cache_write_tokens": 5741,
+          "cached_tokens": 1100
+        },
+        "total_tokens": 7606
+      }
     }
   ],
-  "failure_kind": "structured_response",
+  "failure": "Final review failed; a recovery continuation must pass admission",
+  "failure_kind": "quality_rejection",
   "findings": [
     {
-      "location": "HTML, heading “Ketidakpuasan,” first Scripture quotation",
+      "location": "HTML, kutipan di bawah judul “Membandingkan Diri”",
       "severity": "major",
-      "source_quote": "“Not that I speak in respect of want”",
-      "suggested_fix": "“Bukan karena aku berbicara tentang kekurangan”",
-      "translation_quote": "“Bukan karena aku berkata demikian”"
+      "source_quote": "but they measuring themselves by themselves, and comparing themselves among themselves",
+      "suggested_fix": "Ganti bagian tersebut menjadi: “tetapi mereka mengukur diri dengan diri sendiri dan membandingkan diri di antara mereka sendiri”",
+      "translation_quote": "tetapi ketika mereka mengukur diri dengan diri sendiri dan membandingkan diri dengan diri sendiri"
     }
   ],
+  "finished_at": "2026-12-10T08:25:16+00:00",
   "id": "a0b86c48f9aef63f628e130ae427fd2f",
   "issue_id": "da792693-72ef-5710-88dc-6b10ec428ba6",
   "language": "ind",
@@ -168,7 +189,7 @@
     }
   },
   "protected": false,
-  "quality_score": 93,
+  "quality_score": 94,
   "rejection_reason": "Audit the full candidate against the authoritative English and substantiate each finding",
   "review_attempts": 2,
   "review_model": "gpt-6-luna",
@@ -188,7 +209,7 @@
     "total_reserved_usd": 0.088768,
     "version": 1
   },
-  "status": "in_batch",
+  "status": "not_ready",
   "translation_attempts": 2,
   "translation_key": "9b139dcc19047f916d902b0877182776363814fcc8a0e6d49a2d647192f4495e",
   "translation_model_actual": "gpt-6-luna"

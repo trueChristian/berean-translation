@@ -1,0 +1,21 @@
+{
+  "findings": [
+    {
+      "location": "Paragraph 14",
+      "severity": "major",
+      "source_quote": "By then, he felt ready and prepared to enter the ministry.",
+      "suggested_fix": "Τότε ένιωθε έτοιμος και προετοιμασμένος να αναλάβει εκκλησιαστική διακονία.",
+      "translation_quote": "Τότε ένιωθε έτοιμος και προετοιμασμένος να εισέλθει στην ιεροσύνη."
+    },
+    {
+      "location": "Paragraph 20",
+      "severity": "minor",
+      "source_quote": "join in the jubilant chorus",
+      "suggested_fix": "ας ενωθούμε στη χαρμόσυνη χορωδία",
+      "translation_quote": "ας ενωθούμε στον χαρμόσυνο χορό"
+    }
+  ],
+  "outcome": "quality_rejection",
+  "reason": null,
+  "stage": "review2"
+}

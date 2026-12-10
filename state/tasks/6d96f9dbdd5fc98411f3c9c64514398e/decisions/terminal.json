@@ -1,0 +1,14 @@
+{
+  "findings": [
+    {
+      "location": "Absatz 8",
+      "severity": "major",
+      "source_quote": "“In fact, He purposely offended them to bring their false front to an end.”",
+      "suggested_fix": "„Tatsächlich erregte er absichtlich Anstoß, um ihrer falschen Fassade ein Ende zu bereiten.“",
+      "translation_quote": "„Tatsächlich nahm er absichtlich Anstoß, um ihrer falschen Fassade ein Ende zu bereiten.“"
+    }
+  ],
+  "outcome": "not_ready",
+  "reason": "Final review failed; a recovery continuation must pass admission",
+  "stage": "terminal"
+}

@@ -1,0 +1,38 @@
+{
+  "provenance": {
+    "model": "gpt-6-luna",
+    "request_id": "2e4931b9-73e7-402d-9be8-8d60793ef2c9",
+    "response_id": "chatcmpl-EtTY6YZARprlbsEpyknS0okilodqF",
+    "usage": {
+      "completion_tokens": 658,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 541,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 5482,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 4379,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 6140
+    }
+  },
+  "received_at": "2026-12-10T08:25:14+00:00",
+  "result": {
+    "findings": [
+      {
+        "location": "본문 7문단, 인용문",
+        "severity": "major",
+        "source_quote": "“Lord, if you wilt, you canst make me whole.”",
+        "suggested_fix": "“주님, 원하시면 저를 낫게 하실 수 있습니다.”",
+        "translation_quote": "“주님, 원하시면 저를 깨끗하게 하실 수 있습니다.”"
+      }
+    ],
+    "findings_complete": true,
+    "passed": false,
+    "score": 94
+  }
+}

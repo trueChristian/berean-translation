@@ -1,0 +1,32 @@
+{
+  "received_at": "2026-12-10T08:24:52+00:00",
+  "response": {
+    "content": "{\"findings\":[{\"location\":\"Image 1, alt text\",\"severity\":\"major\",\"source_quote\":\"“Isn’t it terrible how the Muslims make their women dress conservative while the men look like everyone else?”\",\"suggested_fix\":\"Replace „המוסלמים מכריחים את נשותיהם להתלבש בצניעות” with „המוסלמים מצפים מנשותיהם להתלבש באופן שמרני” to avoid adding the explicit claim that they force them.\",\"translation_quote\":\"„האין זה נורא שהמוסלמים מכריחים את נשותיהם להתלבש בצניעות, בעוד הגברים נראים כמו כולם?”\"},{\"location\":\"2 Corinthians 6:14–16 quotation\",\"severity\":\"major\",\"source_quote\":\"“And what agreement hath the temple of God with idols?”\",\"suggested_fix\":\"Change „ומה הסכמה בין מקדש האלילים למקדש אלוהים?” to „ומה הסכמה בין מקדש אלוהים לאלילים?”\",\"translation_quote\":\"„ומה הסכמה בין מקדש האלילים למקדש אלוהים?”\"}],\"findings_complete\":true,\"passed\":false,\"score\":93}",
+    "content_bytes": 1119,
+    "content_evidence_truncated": false,
+    "content_sha256": "adea8c8944fd1e26ab7d51e33fd8a0717aedb0f99b07c428700e7a51ce9f60e3",
+    "finish_reason": "stop",
+    "model": "gpt-6-luna",
+    "outcome": "structured_response",
+    "provider_failure": null,
+    "usage": {
+      "completion_tokens": 786,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 525,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 15968,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 14865,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 16754
+    }
+  },
+  "review_attempts": 2,
+  "stage": "review2",
+  "translation_attempts": 2
+}

@@ -1,0 +1,14 @@
+{
+  "findings": [
+    {
+      "location": "본문 전반(‘마술의 죄’가 반복되는 문장 및 통념 1–8)",
+      "severity": "minor",
+      "source_quote": "“the sin of witchcraft” / “witchcraft”",
+      "suggested_fix": "오컬트적 행위라는 문맥에 맞게 반복되는 ‘마술’을 ‘주술’로 바꾸고, 첫 언급은 ‘주술(마술)’처럼 병기하는 방안을 검토해 주세요.",
+      "translation_quote": "“마술의 죄” / “마술이라면 그리스도인에게는 효과가 없을 것이다.”"
+    }
+  ],
+  "outcome": "quality_pass",
+  "reason": null,
+  "stage": "review2"
+}

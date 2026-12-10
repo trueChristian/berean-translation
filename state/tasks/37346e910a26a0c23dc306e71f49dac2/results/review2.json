@@ -1,0 +1,38 @@
+{
+  "provenance": {
+    "model": "gpt-6-luna",
+    "request_id": "49da5faf-f97a-45fd-8729-49378194770f",
+    "response_id": "chatcmpl-EtTY14pVipEeCWDCgE0lIFLP1Zp0g",
+    "usage": {
+      "completion_tokens": 682,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 567,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 6607,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 5504,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 7289
+    }
+  },
+  "received_at": "2026-12-10T08:25:01+00:00",
+  "result": {
+    "findings": [
+      {
+        "location": "Angst section, Scripture quotation",
+        "severity": "minor",
+        "source_quote": "“What time I am afraid, I will trust in thee”",
+        "suggested_fix": "Vertaal de toezegging expliciet, bijvoorbeeld: “Wanneer ik bang ben, zal ik op U vertrouwen.”",
+        "translation_quote": "“Op de dag dat ik vrees, vertrouw ik op U”"
+      }
+    ],
+    "findings_complete": true,
+    "passed": true,
+    "score": 98
+  }
+}

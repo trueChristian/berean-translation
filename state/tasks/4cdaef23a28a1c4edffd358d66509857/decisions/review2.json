@@ -1,0 +1,14 @@
+{
+  "findings": [
+    {
+      "location": "HTML, paragraph beginning “The shadow of the Lord!”",
+      "severity": "minor",
+      "source_quote": "“Sick folks were brought into the streets and laid where the shadow of Peter might overshadow them.”",
+      "suggested_fix": "Replace «чтобы хотя бы тень проходящего Петра осенила кого-нибудь из них» with «чтобы тень Петра могла осенить их» to avoid adding that Peter was passing by and narrowing the plural “them” to “someone.”",
+      "translation_quote": "«Больных выносили на улицы и клали там, чтобы хотя бы тень проходящего Петра осенила кого-нибудь из них»."
+    }
+  ],
+  "outcome": "quality_pass",
+  "reason": null,
+  "stage": "review2"
+}

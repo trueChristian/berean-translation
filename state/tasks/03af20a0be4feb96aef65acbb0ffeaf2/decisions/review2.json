@@ -1,0 +1,21 @@
+{
+  "findings": [
+    {
+      "location": "Lyrics, stanza 3, line 4",
+      "severity": "major",
+      "source_quote": "Emptied of sin and self may I be.",
+      "suggested_fix": "Освободившись от греха и своего «я», да буду я.",
+      "translation_quote": "Освободив меня от греха и себялюбия."
+    },
+    {
+      "location": "Lyrics, stanza 1, line 2",
+      "severity": "minor",
+      "source_quote": "Into Thy holy likeness to grow;",
+      "suggested_fix": "Жажду расти, становясь подобным Тебе святому;",
+      "translation_quote": "Жажду расти, уподобляясь Тебе;"
+    }
+  ],
+  "outcome": "quality_rejection",
+  "reason": null,
+  "stage": "review2"
+}

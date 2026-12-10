@@ -1,0 +1,14 @@
+{
+  "findings": [
+    {
+      "location": "অনুচ্ছেদ: “ছোট দলটি” থেকে “বড় দলটির” উদ্দেশে উদ্ধৃতি, শেষ বাক্য",
+      "severity": "major",
+      "source_quote": "Heaven and earth will pass away before the least of His words.",
+      "suggested_fix": "Replace the final sentence with: “তাঁর কথার সামান্যতমটিও লুপ্ত হওয়ার আগেই আকাশ ও পৃথিবী লুপ্ত হবে।”",
+      "translation_quote": "তাঁর কথাগুলোর সামান্যতমটিও পূর্ণ হওয়ার আগে আকাশ ও পৃথিবী লুপ্ত হবে।"
+    }
+  ],
+  "outcome": "quality_rejection",
+  "reason": null,
+  "stage": "review2"
+}

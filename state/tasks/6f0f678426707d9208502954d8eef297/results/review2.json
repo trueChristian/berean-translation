@@ -1,0 +1,38 @@
+{
+  "provenance": {
+    "model": "gpt-6-luna",
+    "request_id": "371929b1-11b6-4bf6-af61-d4b36c9580a8",
+    "response_id": "chatcmpl-EtTYVqNttvdp2eNtJCXDihW8h5gVg",
+    "usage": {
+      "completion_tokens": 932,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 741,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 25389,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 24286,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 26321
+    }
+  },
+  "received_at": "2026-12-10T08:25:08+00:00",
+  "result": {
+    "findings": [
+      {
+        "location": "Lukas 16, Abschnitt „Macht euch Freunde …“",
+        "severity": "major",
+        "source_quote": "“Make to yourselves friends of the mammon of unrighteousness; that, when ye fail, they may receive you into everlasting habitations.”",
+        "suggested_fix": "Ändere „wenn er zu Ende geht“ zu einer Formulierung, die sich auf „ihr“ bezieht, etwa „wenn ihr am Ende seid“ oder „wenn ihr sterbt“; der englische Text sagt „when ye fail“, nicht dass der Mammon zu Ende geht.",
+        "translation_quote": "„Macht euch Freunde mit dem ungerechten Mammon, damit sie euch, wenn er zu Ende geht, in die ewigen Wohnungen aufnehmen.“"
+      }
+    ],
+    "findings_complete": true,
+    "passed": false,
+    "score": 94
+  }
+}

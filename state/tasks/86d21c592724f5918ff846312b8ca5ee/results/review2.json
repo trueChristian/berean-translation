@@ -1,0 +1,38 @@
+{
+  "provenance": {
+    "model": "gpt-6-luna",
+    "request_id": "dfb805df-3c7e-42a9-915e-826a7d0baa31",
+    "response_id": "chatcmpl-EtTYQpX2iKxyLqhIv3cc7oncyT3gF",
+    "usage": {
+      "completion_tokens": 708,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 583,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 8810,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 7707,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 9518
+    }
+  },
+  "received_at": "2026-12-10T08:25:12+00:00",
+  "result": {
+    "findings": [
+      {
+        "location": "Paragraph beginning “Tiba fulani inapokuwa na sifa zote tatu…”",
+        "severity": "minor",
+        "source_quote": "“We ought therefore to avoid it, pray against it”",
+        "suggested_fix": "Replace “kuiombea dhidi yake” with “kuomba dhidi yake” so the phrase means “pray against it.”",
+        "translation_quote": "“tunapaswa kuiepuka, kuiombea dhidi yake”"
+      }
+    ],
+    "findings_complete": true,
+    "passed": true,
+    "score": 98
+  }
+}

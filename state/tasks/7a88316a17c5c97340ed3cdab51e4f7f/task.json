@@ -5,7 +5,6 @@
   "autonomous_recovery": false,
   "base_html_sha256": null,
   "base_metadata_sha256": null,
-  "batch": "00b52d61c52d419a89ab9e0c87359c8d",
   "campaign": "auto-725977ced2a7c5eebc4bb0c3fc8f43fbb49aa118d9149281493c80181b690ca7",
   "created_at": "2026-12-04T11:24:17+00:00",
   "events": [
@@ -68,25 +67,39 @@
         },
         "total_tokens": 7575
       }
+    },
+    {
+      "model": "gpt-6-luna",
+      "stage": "review2",
+      "usage": {
+        "completion_tokens": 738,
+        "completion_tokens_details": {
+          "accepted_prediction_tokens": 0,
+          "audio_tokens": 0,
+          "reasoning_tokens": 611,
+          "rejected_prediction_tokens": 0
+        },
+        "prompt_tokens": 5330,
+        "prompt_tokens_details": {
+          "audio_tokens": 0,
+          "cache_write_tokens": 4227,
+          "cached_tokens": 1100
+        },
+        "total_tokens": 6068
+      }
     }
   ],
   "failure_kind": "structured_response",
   "findings": [
     {
-      "location": "Paragraph 2",
-      "severity": "major",
-      "source_quote": "Everything besides this is self, is fiction, is respectability, is self will",
-      "suggested_fix": "Replace “aansienlikheid” with “fatsoenlikheid” or “respektabiliteit” to convey “respectability.”",
-      "translation_quote": "Alles behalwe dit is self, is fiksie, is aansienlikheid, is eiewilligheid"
-    },
-    {
-      "location": "Title",
+      "location": "Paragraph 7",
       "severity": "minor",
-      "source_quote": "The True Way of Turning to God",
-      "suggested_fix": "Die ware weg om jou tot God te wend",
-      "translation_quote": "Die ware weg na God"
+      "source_quote": "“...to do all that for them, which they wanted to be done to them”",
+      "suggested_fix": "Change “wat hulle nodig gehad het” to “wat hulle wou hê aan hulle gedoen moes word” to preserve the source’s emphasis on what they wanted done.",
+      "translation_quote": "“...Hom alles vir hulle laat doen wat hulle nodig gehad het”"
     }
   ],
+  "finished_at": "2026-12-10T08:25:10+00:00",
   "id": "7a88316a17c5c97340ed3cdab51e4f7f",
   "issue_id": "e4a7fc78-9aac-5bb1-9566-12c2a6c03eff",
   "language": "afr",
@@ -175,7 +188,7 @@
     }
   },
   "protected": false,
-  "quality_score": 92,
+  "quality_score": 99,
   "rejection_reason": "Audit the full candidate against the authoritative English and substantiate each finding",
   "review_attempts": 2,
   "review_model": "gpt-6-luna",
@@ -195,7 +208,7 @@
     "total_reserved_usd": 0.088055,
     "version": 1
   },
-  "status": "in_batch",
+  "status": "complete",
   "translation_attempts": 2,
   "translation_key": "850926ba17e8070275b1a775fc07905107f9a396f0c46d539a047ce2950a25d5",
   "translation_model_actual": "gpt-6-luna"

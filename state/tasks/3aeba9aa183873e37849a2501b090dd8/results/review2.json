@@ -1,0 +1,52 @@
+{
+  "provenance": {
+    "model": "gpt-6-luna",
+    "request_id": "2ab6d26e-cb33-4eb3-8fcc-0a03d4356002",
+    "response_id": "chatcmpl-EtTY4qm0WffgNoIxlP9mhn4anE0Li",
+    "usage": {
+      "completion_tokens": 897,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 583,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 15668,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 14565,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 16565
+    }
+  },
+  "received_at": "2026-12-10T08:25:01+00:00",
+  "result": {
+    "findings": [
+      {
+        "location": "Joanne Smith testimony, paragraph beginning “Nilimkutana na Bobby”",
+        "severity": "major",
+        "source_quote": "I met Bobby when Corban was about a year old.",
+        "suggested_fix": "Nilimkutana na Bobby Corban alipokuwa na umri wa takriban mwaka mmoja.",
+        "translation_quote": "Nilimkutana na Bobby Corban alipokuwa na umri wa takriban mwaka mmoja."
+      },
+      {
+        "location": "Joanne Smith testimony, paragraph about being “saved” in her grandmother’s car",
+        "severity": "major",
+        "source_quote": "My grandma’s dear friend was in the front passenger seat—she helped “lead me to Christ.”",
+        "suggested_fix": "Rafiki mpendwa wa bibi yangu alikuwa kwenye kiti cha mbele cha abiria—alinisaidia na kuniongoza kwa Kristo.",
+        "translation_quote": "Rafiki mpendwa wa bibi yangu alikuwa kwenye kiti cha mbele cha abiria—alinisaidia “kumwelekeza kwa Kristo.”"
+      },
+      {
+        "location": "Joanne Smith testimony, paragraph about homeschooling",
+        "severity": "minor",
+        "source_quote": "I was the minority in every group we visited.",
+        "suggested_fix": "Mimi nilikuwa miongoni mwa wachache katika kila kikundi tulichotembelea.",
+        "translation_quote": "mimi nilikuwa wachache katika kila kikundi tulichotembelea."
+      }
+    ],
+    "findings_complete": true,
+    "passed": false,
+    "score": 92
+  }
+}

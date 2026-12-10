@@ -5,7 +5,6 @@
   "autonomous_recovery": false,
   "base_html_sha256": null,
   "base_metadata_sha256": null,
-  "batch": "00b52d61c52d419a89ab9e0c87359c8d",
   "campaign": "auto-725977ced2a7c5eebc4bb0c3fc8f43fbb49aa118d9149281493c80181b690ca7",
   "created_at": "2026-12-04T11:24:16+00:00",
   "events": [
@@ -68,32 +67,39 @@
         },
         "total_tokens": 5743
       }
+    },
+    {
+      "model": "gpt-6-luna",
+      "stage": "review2",
+      "usage": {
+        "completion_tokens": 646,
+        "completion_tokens_details": {
+          "accepted_prediction_tokens": 0,
+          "audio_tokens": 0,
+          "reasoning_tokens": 512,
+          "rejected_prediction_tokens": 0
+        },
+        "prompt_tokens": 3993,
+        "prompt_tokens_details": {
+          "audio_tokens": 0,
+          "cache_write_tokens": 2890,
+          "cached_tokens": 1100
+        },
+        "total_tokens": 4639
+      }
     }
   ],
   "failure_kind": "structured_response",
   "findings": [
     {
-      "location": "Lead paragraph",
-      "severity": "major",
-      "source_quote": "He had just become engaged to Rachel",
-      "suggested_fix": "Alikuwa ametoka tu kuchumbiwa na Rachel",
-      "translation_quote": "Alikuwa amechumbiana na Rachel"
-    },
-    {
-      "location": "Paragraph beginning “Nina majuto mengi”",
+      "location": "HTML paragraph 3",
       "severity": "minor",
-      "source_quote": "Seek to lose confidence in your own ability, but find confidence in Christ.",
-      "suggested_fix": "Jitahidini kuacha kujitegemea kwa uwezo wenu wenyewe, bali mpate uhakika katika Kristo.",
-      "translation_quote": "Jitahidini kupoteza imani katika uwezo wenu wenyewe, lakini mpate imani katika Kristo."
-    },
-    {
-      "location": "Paragraph beginning “Walikuwa safarini kuelekea Iowa”",
-      "severity": "minor",
-      "source_quote": "his cab caught on fire",
-      "suggested_fix": "sehemu ya dereva ya lori lake kushika moto",
-      "translation_quote": "teksi ya lori lake kushika moto"
+      "source_quote": "His family also formed a gospel singing group called The Eshes.",
+      "suggested_fix": "Familia yake pia ilianzisha kikundi cha uimbaji wa nyimbo za injili kilichoitwa <em>The Eshes</em>.",
+      "translation_quote": "Familia yake pia ilikuwa na kikundi cha uimbaji wa nyimbo za injili kilichoitwa <em>The Eshes</em>."
     }
   ],
+  "finished_at": "2026-12-10T08:25:28+00:00",
   "id": "e7b32b1bfdb21840ecbd7e72307c9922",
   "issue_id": "e0397047-e2ff-4ec0-bacc-8c286b979f15",
   "language": "swa",
@@ -182,7 +188,7 @@
     }
   },
   "protected": false,
-  "quality_score": 92,
+  "quality_score": 98,
   "rejection_reason": "Audit the full candidate against the authoritative English and substantiate each finding",
   "review_attempts": 2,
   "review_model": "gpt-6-luna",
@@ -202,7 +208,7 @@
     "total_reserved_usd": 0.087119,
     "version": 1
   },
-  "status": "in_batch",
+  "status": "complete",
   "translation_attempts": 2,
   "translation_key": "76c195e69ad688895e3a2dfb11ed81b960dc95280b824bf55a1916df48f827f9",
   "translation_model_actual": "gpt-6-luna"

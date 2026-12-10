@@ -1,0 +1,38 @@
+{
+  "provenance": {
+    "model": "gpt-6-luna",
+    "request_id": "e87d627d-e2b6-4313-9461-7b3dec72224f",
+    "response_id": "chatcmpl-EtTYATNS40DnrdrlJvUdXPJsJFPLf",
+    "usage": {
+      "completion_tokens": 930,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 794,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 8950,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 7847,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 9880
+    }
+  },
+  "received_at": "2026-12-10T08:25:28+00:00",
+  "result": {
+    "findings": [
+      {
+        "location": "مسیح کی آزمائش پر جمعرات کا اقتباس؛ بونے اور کاٹنے کے اصول کا جملہ",
+        "severity": "minor",
+        "source_quote": "“you reap later than you sow”",
+        "suggested_fix": "اسے یوں کریں: «آپ جو بوتے ہیں، اُس کی فصل بعد میں کاٹتے ہیں»۔",
+        "translation_quote": "«اور جتنی دیر میں بوتے ہیں اُس سے بعد میں کاٹتے ہیں»"
+      }
+    ],
+    "findings_complete": true,
+    "passed": true,
+    "score": 98
+  }
+}

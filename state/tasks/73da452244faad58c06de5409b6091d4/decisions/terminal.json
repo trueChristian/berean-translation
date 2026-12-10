@@ -1,0 +1,14 @@
+{
+  "findings": [
+    {
+      "location": "অনুচ্ছেদ ৩",
+      "severity": "major",
+      "source_quote": "John was a minister in their church just west of Burkesville, Kentucky.",
+      "suggested_fix": "জন কেন্টাকির বার্কসভিলের ঠিক পশ্চিমে তাঁদের গির্জায় একজন ধর্মযাজক ছিলেন।",
+      "translation_quote": "জন কেন্টাকির বার্কসভিলের ঠিক পশ্চিমে তাঁদের গির্জায় একজন পরিচারক ছিলেন।"
+    }
+  ],
+  "outcome": "not_ready",
+  "reason": "Final review failed; a recovery continuation must pass admission",
+  "stage": "terminal"
+}

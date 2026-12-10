@@ -5,7 +5,6 @@
   "autonomous_recovery": false,
   "base_html_sha256": null,
   "base_metadata_sha256": null,
-  "batch": "00b52d61c52d419a89ab9e0c87359c8d",
   "campaign": "auto-725977ced2a7c5eebc4bb0c3fc8f43fbb49aa118d9149281493c80181b690ca7",
   "created_at": "2026-12-04T11:24:15+00:00",
   "events": [
@@ -68,25 +67,31 @@
         },
         "total_tokens": 23702
       }
+    },
+    {
+      "model": "gpt-6-luna",
+      "stage": "review2",
+      "usage": {
+        "completion_tokens": 693,
+        "completion_tokens_details": {
+          "accepted_prediction_tokens": 0,
+          "audio_tokens": 0,
+          "reasoning_tokens": 655,
+          "rejected_prediction_tokens": 0
+        },
+        "prompt_tokens": 15789,
+        "prompt_tokens_details": {
+          "audio_tokens": 0,
+          "cache_write_tokens": 14686,
+          "cached_tokens": 1100
+        },
+        "total_tokens": 16482
+      }
     }
   ],
   "failure_kind": "structured_response",
-  "findings": [
-    {
-      "location": "Opening paragraph, CNN quotation",
-      "severity": "major",
-      "source_quote": "“Even the granddaughter of Ayatollah Ruhollah Khomeini, the architect of the Islamic Republic, voiced frustration…”",
-      "suggested_fix": "Ändra till exempel till: ”Till och med barnbarnet till Ayatollah Ruhollah Khomeini, som var den islamiska republikens arkitekt, uttryckte frustration …”",
-      "translation_quote": "”Till och med Ayatollah Ruhollah Khomeinis barnbarn, arkitekten bakom den islamiska republiken, uttryckte frustration …”"
-    },
-    {
-      "location": "Avslutande citat av Charles Spurgeon, sista stycket",
-      "severity": "major",
-      "source_quote": "“the man or the woman who is arrayed in the jewels of a holy life and godly conversation”",
-      "suggested_fix": "Byt ”ett gudfruktigt samtals juveler” mot exempelvis ”ett gudfruktigt uppförandes juveler” eller ”ett gudfruktigt livs juveler”.",
-      "translation_quote": "”den man eller kvinna som är klädd i ett heligt livs och ett gudfruktigt samtals juveler”"
-    }
-  ],
+  "findings": [],
+  "finished_at": "2026-12-10T08:24:54+00:00",
   "id": "0b6fe272ecd37778154869efed25e596",
   "issue_id": "e0397047-e2ff-4ec0-bacc-8c286b979f15",
   "language": "swe",
@@ -175,7 +180,7 @@
     }
   },
   "protected": false,
-  "quality_score": 92,
+  "quality_score": 99,
   "rejection_reason": "Audit the full candidate against the authoritative English and substantiate each finding",
   "review_attempts": 2,
   "review_model": "gpt-6-luna",
@@ -195,7 +200,7 @@
     "total_reserved_usd": 0.130827,
     "version": 1
   },
-  "status": "in_batch",
+  "status": "complete",
   "translation_attempts": 2,
   "translation_key": "48766baf36d5138ccae34130476e9a75f95c903e80d02ee2c372acd4838841d1",
   "translation_model_actual": "gpt-6-luna"

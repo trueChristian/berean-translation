@@ -5,7 +5,6 @@
   "autonomous_recovery": false,
   "base_html_sha256": null,
   "base_metadata_sha256": null,
-  "batch": "00b52d61c52d419a89ab9e0c87359c8d",
   "campaign": "auto-725977ced2a7c5eebc4bb0c3fc8f43fbb49aa118d9149281493c80181b690ca7",
   "created_at": "2026-12-04T11:24:17+00:00",
   "events": [
@@ -68,25 +67,39 @@
         },
         "total_tokens": 4889
       }
+    },
+    {
+      "model": "gpt-6-luna",
+      "stage": "review2",
+      "usage": {
+        "completion_tokens": 692,
+        "completion_tokens_details": {
+          "accepted_prediction_tokens": 0,
+          "audio_tokens": 0,
+          "reasoning_tokens": 570,
+          "rejected_prediction_tokens": 0
+        },
+        "prompt_tokens": 3522,
+        "prompt_tokens_details": {
+          "audio_tokens": 0,
+          "cache_write_tokens": 2419,
+          "cached_tokens": 1100
+        },
+        "total_tokens": 4214
+      }
     }
   ],
   "failure_kind": "structured_response",
   "findings": [
     {
-      "location": "Prayer, sentence beginning “हे यीशु”",
-      "severity": "major",
-      "source_quote": "cause us to approach unto You",
-      "suggested_fix": "हमें अपने पास आने को प्रेरित कर",
-      "translation_quote": "हमें अपने पास आने का कारण दे"
-    },
-    {
-      "location": "Prayer, opening sentence",
+      "location": "अंतिम अनुच्छेद",
       "severity": "minor",
-      "source_quote": "by Your Spirit",
-      "suggested_fix": "तेरी आत्मा के द्वारा",
-      "translation_quote": "तेरे आत्मा के द्वारा"
+      "source_quote": "We will deny ourselves, take up our cross, and follow You each day",
+      "suggested_fix": "हम हर दिन अपने आप का इनकार करेंगे, अपना क्रूस उठाएँगे और तेरे पीछे चलेंगे",
+      "translation_quote": "हम हर दिन अपना इनकार करेंगे, अपना क्रूस उठाएँगे और तेरे पीछे चलेंगे"
     }
   ],
+  "finished_at": "2026-12-10T08:25:13+00:00",
   "id": "8eba8cd68d8ccc96062aed383696fa9f",
   "issue_id": "e4a7fc78-9aac-5bb1-9566-12c2a6c03eff",
   "language": "hin",
@@ -175,7 +188,7 @@
     }
   },
   "protected": false,
-  "quality_score": 93,
+  "quality_score": 98,
   "rejection_reason": "Audit the full candidate against the authoritative English and substantiate each finding",
   "review_attempts": 2,
   "review_model": "gpt-6-luna",
@@ -195,7 +208,7 @@
     "total_reserved_usd": 0.086685,
     "version": 1
   },
-  "status": "in_batch",
+  "status": "complete",
   "translation_attempts": 2,
   "translation_key": "ab1ed9494bf40129521343b3ee636c61f037698048fb4506994df4a5db685ed6",
   "translation_model_actual": "gpt-6-luna"

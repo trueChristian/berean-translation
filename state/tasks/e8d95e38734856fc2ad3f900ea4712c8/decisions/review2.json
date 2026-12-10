@@ -1,0 +1,21 @@
+{
+  "findings": [
+    {
+      "location": "Letter, paragraph beginning “Έχω πολλές λύπες”",
+      "severity": "minor",
+      "source_quote": "I have many regrets.",
+      "suggested_fix": "Έχω πολλές μεταμέλειες.",
+      "translation_quote": "Έχω πολλές λύπες και μεταμέλειες."
+    },
+    {
+      "location": "Letter, paragraph beginning “Έχω πολλές λύπες”",
+      "severity": "minor",
+      "source_quote": "family devotions",
+      "suggested_fix": "οικογενειακές κατ’ οίκον προσευχές",
+      "translation_quote": "οικογενειακές λατρευτικές συνάξεις"
+    }
+  ],
+  "outcome": "quality_pass",
+  "reason": null,
+  "stage": "review2"
+}

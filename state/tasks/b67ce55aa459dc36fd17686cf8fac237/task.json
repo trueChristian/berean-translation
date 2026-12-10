@@ -5,7 +5,6 @@
   "autonomous_recovery": false,
   "base_html_sha256": null,
   "base_metadata_sha256": null,
-  "batch": "00b52d61c52d419a89ab9e0c87359c8d",
   "campaign": "auto-725977ced2a7c5eebc4bb0c3fc8f43fbb49aa118d9149281493c80181b690ca7",
   "created_at": "2026-12-04T11:24:16+00:00",
   "events": [
@@ -68,25 +67,54 @@
         },
         "total_tokens": 40566
       }
-    }
-  ],
-  "failure_kind": "structured_response",
-  "findings": [
-    {
-      "location": "Mathayo 6:1–4 quotation",
-      "severity": "major",
-      "source_quote": "“...and thy Father which seeth in secret himself shall reward thee openly.”",
-      "suggested_fix": "“...na Baba yako aonaye sirini mwenyewe atakuthawabia waziwazi.”",
-      "translation_quote": "“... na Baba yako aonaye sirini atakujazi.”"
     },
     {
-      "location": "Baada ya Kimbunga Katrina, kauli ya daktari Myahudi",
-      "severity": "major",
-      "source_quote": "“There are no longer any agnostics in New Orleans.”",
-      "suggested_fix": "“Hakuna tena watu wanaoamini kwamba haiwezekani kujua kama Mungu yupo huko New Orleans.”",
-      "translation_quote": "“Hakuna tena watu wasioamini Mungu huko New Orleans.”"
+      "model": "gpt-6-luna",
+      "stage": "review2",
+      "usage": {
+        "completion_tokens": 1206,
+        "completion_tokens_details": {
+          "accepted_prediction_tokens": 0,
+          "audio_tokens": 0,
+          "reasoning_tokens": 925,
+          "rejected_prediction_tokens": 0
+        },
+        "prompt_tokens": 26614,
+        "prompt_tokens_details": {
+          "audio_tokens": 0,
+          "cache_write_tokens": 25511,
+          "cached_tokens": 1100
+        },
+        "total_tokens": 27820
+      }
     }
   ],
+  "failure": "Final review failed; a recovery continuation must pass admission",
+  "failure_kind": "quality_rejection",
+  "findings": [
+    {
+      "location": "Paragraph beginning “Christians do practice this principle…”",
+      "severity": "major",
+      "source_quote": "“There are no longer any agnostics in New Orleans.”",
+      "suggested_fix": "“Hakuna tena watu wanaoshuku au wasiojua kama Mungu yupo huko New Orleans.”",
+      "translation_quote": "“Hakuna tena watu wasioamini kwamba haiwezekani kujua kama Mungu yupo huko New Orleans.”"
+    },
+    {
+      "location": "Paragraph beginning “In the United States, 160 million adults…”",
+      "severity": "major",
+      "source_quote": "“We are talking only in hypothetical figures here.”",
+      "suggested_fix": "“Hapa tunazungumza tu kwa kutumia makadirio ya kinadharia.”",
+      "translation_quote": "“Hapa tunazungumza tu kwa kutumia takwimu za kubuni.”"
+    },
+    {
+      "location": "Paragraph beginning “We are in a battle. I will finish with a story:”",
+      "severity": "minor",
+      "source_quote": "“Have we turned the church into a luxury liner?”",
+      "suggested_fix": "“Je, tumeligeuza kanisa kuwa meli ya anasa?”",
+      "translation_quote": "“Je, tumel geuza kanisa kuwa meli ya anasa?”"
+    }
+  ],
+  "finished_at": "2026-12-10T08:25:20+00:00",
   "id": "b67ce55aa459dc36fd17686cf8fac237",
   "issue_id": "e4a7fc78-9aac-5bb1-9566-12c2a6c03eff",
   "language": "swa",
@@ -195,7 +223,7 @@
     "total_reserved_usd": 0.138999,
     "version": 1
   },
-  "status": "in_batch",
+  "status": "not_ready",
   "translation_attempts": 2,
   "translation_key": "04b8d0bd0c661c7c1e08511390c13857b08a26a0c950e7f8a20a1402f175f118",
   "translation_model_actual": "gpt-6-luna"

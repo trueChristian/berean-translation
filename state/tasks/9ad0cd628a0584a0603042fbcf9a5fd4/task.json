@@ -5,7 +5,6 @@
   "autonomous_recovery": false,
   "base_html_sha256": null,
   "base_metadata_sha256": null,
-  "batch": "00b52d61c52d419a89ab9e0c87359c8d",
   "campaign": "auto-725977ced2a7c5eebc4bb0c3fc8f43fbb49aa118d9149281493c80181b690ca7",
   "created_at": "2026-12-04T11:24:16+00:00",
   "events": [
@@ -68,18 +67,40 @@
         },
         "total_tokens": 14014
       }
+    },
+    {
+      "model": "gpt-6-luna",
+      "stage": "review2",
+      "usage": {
+        "completion_tokens": 832,
+        "completion_tokens_details": {
+          "accepted_prediction_tokens": 0,
+          "audio_tokens": 0,
+          "reasoning_tokens": 660,
+          "rejected_prediction_tokens": 0
+        },
+        "prompt_tokens": 9358,
+        "prompt_tokens_details": {
+          "audio_tokens": 0,
+          "cache_write_tokens": 8255,
+          "cached_tokens": 1100
+        },
+        "total_tokens": 10190
+      }
     }
   ],
-  "failure_kind": "structured_response",
+  "failure": "Final review failed; a recovery continuation must pass admission",
+  "failure_kind": "quality_rejection",
   "findings": [
     {
-      "location": "أفكار ختامية، اقتباس عبرانيين 12:12–13",
+      "location": "Paragraph under “Why It’s Perceived as a Disorder”",
       "severity": "major",
-      "source_quote": "“lift your drooping hands . . . so that what is lame . . . may be healed”",
-      "suggested_fix": "احذف المادة المضافة وحافظ على مواضع الحذف في الاقتباس، مثل: «قوّموا الأيادي المسترخية ... لكي يُشفى ما هو أعرج ...»",
-      "translation_quote": "«نقوّم الأيادي المسترخية والركب المخلّعة، ونصنع لأرجلنا مسالك مستقيمة، لكي لا يزلّ الأعرج بل بالحري يُشفى»"
+      "source_quote": "When touched in his heart by the Love of God, this child who tends toward aloofness may learn and experience the deep bonds of love.",
+      "suggested_fix": "Replace «وعندما يمسّ محبة الله قلب هذا الطفل» with «وعندما تمسّ محبةُ الله قلبَ هذا الطفل» so God’s love is the thing touching the child’s heart.",
+      "translation_quote": "وعندما يمسّ محبة الله قلب هذا الطفل الذي يميل إلى الجفاء، فقد يتعلم ويختبر روابط المحبة العميقة."
     }
   ],
+  "finished_at": "2026-12-10T08:25:15+00:00",
   "id": "9ad0cd628a0584a0603042fbcf9a5fd4",
   "issue_id": "e0ce36a8-9040-4c54-94ea-6db6d0dcd0b7",
   "language": "ara",
@@ -168,7 +189,7 @@
     }
   },
   "protected": false,
-  "quality_score": 92,
+  "quality_score": 96,
   "rejection_reason": "Audit the full candidate against the authoritative English and substantiate each finding",
   "review_attempts": 2,
   "review_model": "gpt-6-luna",
@@ -188,7 +209,7 @@
     "total_reserved_usd": 0.090558,
     "version": 1
   },
-  "status": "in_batch",
+  "status": "not_ready",
   "translation_attempts": 2,
   "translation_key": "05dc265d1e71f29b3b089f643c5ee4e5466aa05c785e5b2fed3eaa2b0d050bc5",
   "translation_model_actual": "gpt-6-luna"

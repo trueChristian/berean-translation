@@ -1,0 +1,21 @@
+{
+  "findings": [
+    {
+      "location": "第3段",
+      "severity": "major",
+      "source_quote": "“the double portion of the spirit of Elijah”",
+      "suggested_fix": "将“以利亚灵里的双倍恩典”改为“以利亚之灵的双倍分”或“以利亚之灵的双倍份额”。",
+      "translation_quote": "“以利沙第一次彰显以利亚灵里的双倍恩典”"
+    },
+    {
+      "location": "第5段，引述诗篇 85:6",
+      "severity": "major",
+      "source_quote": "“Wilt thou not revive us again: that thy people may rejoice in thee?”",
+      "suggested_fix": "改为表达祈求上帝再次复兴百姓的问句，例如：“你岂不再使我们复兴，好叫你的百姓因你欢喜吗？”",
+      "translation_quote": "“你不再使我们复兴，使你的百姓因你欢喜吗？”"
+    }
+  ],
+  "outcome": "quality_rejection",
+  "reason": null,
+  "stage": "review2"
+}

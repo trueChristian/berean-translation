@@ -5,7 +5,6 @@
   "autonomous_recovery": false,
   "base_html_sha256": null,
   "base_metadata_sha256": null,
-  "batch": "00b52d61c52d419a89ab9e0c87359c8d",
   "campaign": "auto-725977ced2a7c5eebc4bb0c3fc8f43fbb49aa118d9149281493c80181b690ca7",
   "created_at": "2026-12-04T11:24:17+00:00",
   "events": [
@@ -48,18 +47,39 @@
         },
         "total_tokens": 4222
       }
+    },
+    {
+      "model": "gpt-6-luna",
+      "stage": "review2",
+      "usage": {
+        "completion_tokens": 790,
+        "completion_tokens_details": {
+          "accepted_prediction_tokens": 0,
+          "audio_tokens": 0,
+          "reasoning_tokens": 651,
+          "rejected_prediction_tokens": 0
+        },
+        "prompt_tokens": 3076,
+        "prompt_tokens_details": {
+          "audio_tokens": 0,
+          "cache_write_tokens": 1973,
+          "cached_tokens": 1100
+        },
+        "total_tokens": 3866
+      }
     }
   ],
   "failure_kind": "structured_response",
   "findings": [
     {
-      "location": "HTML/metadata contract",
-      "severity": "critical",
-      "source_quote": "",
-      "suggested_fix": "HTML structure, IDs, links, or immutable attributes changed; first difference at signature[34]: source /article[1]/p[10] ('end', 'p'); translation /article[1]/p[10]/em[1] ('start', 'em', ())",
-      "translation_quote": ""
+      "location": "HTML, second paragraph",
+      "severity": "minor",
+      "source_quote": "“I feel like she knows me, and it causes conviction with tears.”",
+      "suggested_fix": "“मुझे लगता है कि वह मुझे जानती हैं, और इससे आँसुओं के साथ मेरे भीतर आत्मिक दृढ़ विश्वास जागता है।”",
+      "translation_quote": "“मुझे लगता है कि वह मुझे जानती हैं, और इससे आँसुओं के साथ मेरे हृदय में दोष-बोध जागता है।”"
     }
   ],
+  "finished_at": "2026-12-10T08:25:21+00:00",
   "id": "bae7279237f24be8c5bc0ca06d14f182",
   "issue_id": "e782e138-2ae7-4159-adcb-8df536c52447",
   "language": "hin",
@@ -148,9 +168,11 @@
     }
   },
   "protected": false,
+  "quality_score": 98,
   "rejection_reason": "Audit the full candidate against the authoritative English and substantiate each finding",
   "review_attempts": 1,
   "review_model": "gpt-6-luna",
+  "review_model_actual": "gpt-6-luna",
   "source_snapshot": "state/sources/2fbb3ad8d339d0aa6c7953b6b47b008af92728117f2c0b408be735d5e53166a7.json",
   "stage": "review2",
   "stage_budget": {
@@ -166,7 +188,7 @@
     "total_reserved_usd": 0.086604,
     "version": 1
   },
-  "status": "in_batch",
+  "status": "complete",
   "translation_attempts": 2,
   "translation_key": "cd3febaf87f9f11edbc26b95405bbb691221a106d27535c174122de48193d16e",
   "translation_model_actual": "gpt-6-luna"

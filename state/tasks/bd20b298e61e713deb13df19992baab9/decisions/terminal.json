@@ -1,0 +1,21 @@
+{
+  "findings": [
+    {
+      "location": "Teaching hymns and songs to preschoolers, paragraph beginning “I started to think about that”",
+      "severity": "minor",
+      "source_quote": "“We do have a singing time in the evening while I am finishing making supper.”",
+      "suggested_fix": "“傍晚我还在做晚饭时，我们确实会安排一段唱歌时间。”",
+      "translation_quote": "“傍晚我做完晚饭时，我们确实会安排一段唱歌时间。”"
+    },
+    {
+      "location": "First section, paragraph beginning “This is not always easy”",
+      "severity": "minor",
+      "source_quote": "“God gives grace through my feeble effort”",
+      "suggested_fix": "“但上帝借着我微弱的努力赐下恩典”",
+      "translation_quote": "“但上帝因我微弱的努力赐下恩典”"
+    }
+  ],
+  "outcome": "complete",
+  "reason": null,
+  "stage": "terminal"
+}

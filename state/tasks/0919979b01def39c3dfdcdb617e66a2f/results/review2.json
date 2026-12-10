@@ -1,0 +1,45 @@
+{
+  "provenance": {
+    "model": "gpt-6-luna",
+    "request_id": "eff06814-873e-4fb7-83b6-21baa0af5948",
+    "response_id": "chatcmpl-EtTYuyBqd8oPL8LKg9qLWiribcC4b",
+    "usage": {
+      "completion_tokens": 604,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 415,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 8368,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 7265,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 8972
+    }
+  },
+  "received_at": "2026-12-10T08:24:53+00:00",
+  "result": {
+    "findings": [
+      {
+        "location": "Ulang tahun ke-50",
+        "severity": "minor",
+        "source_quote": "“my 50<sup>th</sup> birthday”",
+        "suggested_fix": "Hapus akhiran bahasa Inggris “th” agar menjadi “ulang tahun saya yang ke-50”.",
+        "translation_quote": "“ulang tahun saya yang ke-50<sup>th</sup>”"
+      },
+      {
+        "location": "Daftar tingkat kesiagaan, tingkat 4",
+        "severity": "minor",
+        "source_quote": "“Normal but increased intelligence and security.”",
+        "suggested_fix": "Ganti “Kecerdasan” dengan “intelijen”, misalnya: “Tingkat intelijen dan keamanan normal, tetapi ditingkatkan.”",
+        "translation_quote": "“Kecerdasan dan keamanan normal tetapi ditingkatkan.”"
+      }
+    ],
+    "findings_complete": true,
+    "passed": true,
+    "score": 97
+  }
+}

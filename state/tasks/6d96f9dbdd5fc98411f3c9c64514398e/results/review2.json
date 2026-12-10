@@ -1,0 +1,38 @@
+{
+  "provenance": {
+    "model": "gpt-6-luna",
+    "request_id": "32510152-6ec1-4dac-bc6d-cbec153bc754",
+    "response_id": "chatcmpl-EtTYOdzSh06tih9n8EYhiFcnOQLLR",
+    "usage": {
+      "completion_tokens": 816,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 688,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 8676,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 7573,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 9492
+    }
+  },
+  "received_at": "2026-12-10T08:25:08+00:00",
+  "result": {
+    "findings": [
+      {
+        "location": "Absatz 8",
+        "severity": "major",
+        "source_quote": "“In fact, He purposely offended them to bring their false front to an end.”",
+        "suggested_fix": "„Tatsächlich erregte er absichtlich Anstoß, um ihrer falschen Fassade ein Ende zu bereiten.“",
+        "translation_quote": "„Tatsächlich nahm er absichtlich Anstoß, um ihrer falschen Fassade ein Ende zu bereiten.“"
+      }
+    ],
+    "findings_complete": true,
+    "passed": false,
+    "score": 96
+  }
+}

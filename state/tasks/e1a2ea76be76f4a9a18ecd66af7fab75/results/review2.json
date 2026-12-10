@@ -1,0 +1,38 @@
+{
+  "provenance": {
+    "model": "gpt-6-luna",
+    "request_id": "21245bae-e0bf-4bda-bbf2-9b74050c2544",
+    "response_id": "chatcmpl-EtTY4S7eCbf9WCtBoDeFcNZ4TrYmF",
+    "usage": {
+      "completion_tokens": 658,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 512,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 10540,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 9437,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 11198
+    }
+  },
+  "received_at": "2026-12-10T08:25:27+00:00",
+  "result": {
+    "findings": [
+      {
+        "location": "HTML, section ٥: اقتنِ التأديب، paragraph 1",
+        "severity": "minor",
+        "source_quote": "“If you are willing to die to yourself so you can spring forth in newness of life”",
+        "suggested_fix": "استبدل «لكي تنبعث إلى جدة الحياة» بعبارة طبيعية مثل «لكي تنشأ في جدة الحياة» أو «لكي تبدأ حياة جديدة».",
+        "translation_quote": "«إذا كنت مستعداً أن تموت عن ذاتك لكي تنبعث إلى جدة الحياة»"
+      }
+    ],
+    "findings_complete": true,
+    "passed": true,
+    "score": 98
+  }
+}

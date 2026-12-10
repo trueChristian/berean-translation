@@ -1,0 +1,21 @@
+{
+  "findings": [
+    {
+      "location": "Section 4, paragraph 2",
+      "severity": "minor",
+      "source_quote": "“we were rarely without someone extra in our home”",
+      "suggested_fix": "Change to “meestal was daar iemand ekstra in ons huis” to express that there was usually someone extra in the home.",
+      "translation_quote": "“daar was selde nie iemand ekstra in ons huis nie”"
+    },
+    {
+      "location": "Section 5, quoted passage",
+      "severity": "minor",
+      "source_quote": "“clean out my pantry”",
+      "suggested_fix": "Change “my spens uit te pak” to “my spens uit te ruim” or “my spens skoon te maak” to convey clearing or cleaning out the pantry.",
+      "translation_quote": "“my spens uit te pak”"
+    }
+  ],
+  "outcome": "complete",
+  "reason": null,
+  "stage": "terminal"
+}

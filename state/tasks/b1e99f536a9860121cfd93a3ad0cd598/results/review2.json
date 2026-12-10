@@ -1,0 +1,38 @@
+{
+  "provenance": {
+    "model": "gpt-6-luna",
+    "request_id": "fadc2ef3-430e-4434-a1a8-2f0277917345",
+    "response_id": "chatcmpl-EtTZWxBUHbv4yySehxpX7zEZo7NoC",
+    "usage": {
+      "completion_tokens": 930,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 821,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 12000,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 10897,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 12930
+    }
+  },
+  "received_at": "2026-12-10T08:25:19+00:00",
+  "result": {
+    "findings": [
+      {
+        "location": "First paragraph",
+        "severity": "minor",
+        "source_quote": "the bloody 30 Years War raged",
+        "suggested_fix": "ο αιματηρός Τριακονταετής Πόλεμος μαινόταν",
+        "translation_quote": "ο αιματηρός Τριακονταετής Πόλεμος μαίνονταν"
+      }
+    ],
+    "findings_complete": true,
+    "passed": true,
+    "score": 99
+  }
+}

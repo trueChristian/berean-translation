@@ -1,0 +1,52 @@
+{
+  "provenance": {
+    "model": "gpt-6-luna",
+    "request_id": "7e79b615-38c6-4005-a16c-4650f8deb08e",
+    "response_id": "chatcmpl-EtTZAVnkcvudRzAgZcIvmy3J2NnFl",
+    "usage": {
+      "completion_tokens": 1076,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 810,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 16714,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 15611,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 17790
+    }
+  },
+  "received_at": "2026-12-10T08:25:30+00:00",
+  "result": {
+    "findings": [
+      {
+        "location": "चित्र के बाद वाला साइडबार, लगाम और घोड़ों वाला अनुच्छेद",
+        "severity": "major",
+        "source_quote": "“those five or six tons of muscle and bones”",
+        "suggested_fix": "“उन पाँच-छह टन मांसपेशियों और हड्डियों वाले घोड़े”",
+        "translation_quote": "“उन पाँच-छह टन वाले घोड़ों में से हर एक”"
+      },
+      {
+        "location": "2 कुरिन्थियों 6:14-16 का उद्धरण",
+        "severity": "major",
+        "source_quote": "“for ye are the temple of the living God”",
+        "suggested_fix": "“क्योंकि तुम जीवते परमेश्वर के मंदिर हो”",
+        "translation_quote": "“क्योंकि हम जीवते परमेश्वर के मंदिर हैं”"
+      },
+      {
+        "location": "पाँचवाँ अनुच्छेद, पत्नी के बदलावों का वर्णन",
+        "severity": "minor",
+        "source_quote": "“not longer styling her hair”",
+        "suggested_fix": "“अपने बाल सँवारना बंद करना”",
+        "translation_quote": "“अपने बालों को नए ढंग से सँवारना बंद करना”"
+      }
+    ],
+    "findings_complete": true,
+    "passed": false,
+    "score": 93
+  }
+}

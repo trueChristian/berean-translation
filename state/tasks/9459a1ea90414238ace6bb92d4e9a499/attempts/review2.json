@@ -1,0 +1,32 @@
+{
+  "received_at": "2026-12-10T08:25:14+00:00",
+  "response": {
+    "content": "{\"findings\":[{\"location\":\"HTML, practical suggestions, second list item\",\"severity\":\"minor\",\"source_quote\":\"to be that keeper of the home God designed you to be\",\"suggested_fix\":\"чтобы быть той хранительницей домашнего очага, какой Бог задумал тебя\",\"translation_quote\":\"чтобы быть хранительницей домашнего очага, какой Бог задумал тебя\"}],\"findings_complete\":true,\"passed\":true,\"score\":98}",
+    "content_bytes": 505,
+    "content_evidence_truncated": false,
+    "content_sha256": "8aa118aeff81c74492a7ec6dfe58861a8b739c767b88a7a8a7ce4bc018d53d9a",
+    "finish_reason": "stop",
+    "model": "gpt-6-luna",
+    "outcome": "structured_response",
+    "provider_failure": null,
+    "usage": {
+      "completion_tokens": 776,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 664,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 4612,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 3509,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 5388
+    }
+  },
+  "review_attempts": 2,
+  "stage": "review2",
+  "translation_attempts": 2
+}

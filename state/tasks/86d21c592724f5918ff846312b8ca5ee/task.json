@@ -5,7 +5,6 @@
   "autonomous_recovery": false,
   "base_html_sha256": null,
   "base_metadata_sha256": null,
-  "batch": "00b52d61c52d419a89ab9e0c87359c8d",
   "campaign": "auto-725977ced2a7c5eebc4bb0c3fc8f43fbb49aa118d9149281493c80181b690ca7",
   "created_at": "2026-12-04T11:24:17+00:00",
   "events": [
@@ -68,25 +67,39 @@
         },
         "total_tokens": 13254
       }
+    },
+    {
+      "model": "gpt-6-luna",
+      "stage": "review2",
+      "usage": {
+        "completion_tokens": 708,
+        "completion_tokens_details": {
+          "accepted_prediction_tokens": 0,
+          "audio_tokens": 0,
+          "reasoning_tokens": 583,
+          "rejected_prediction_tokens": 0
+        },
+        "prompt_tokens": 8810,
+        "prompt_tokens_details": {
+          "audio_tokens": 0,
+          "cache_write_tokens": 7707,
+          "cached_tokens": 1100
+        },
+        "total_tokens": 9518
+      }
     }
   ],
   "failure_kind": "structured_response",
   "findings": [
     {
-      "location": "Subtitle; paragraphs 6–8, 10, 13, 18, 22; Myth 7 heading and paragraph; paragraph before James 5:13–16",
-      "severity": "major",
-      "source_quote": "“Medical, Natural, or Supernatural”; “the supernatural”; “supernatural remedies”; “a supernatural therapy”; “a supernatural therapy that falls outside of Biblical guidelines”",
-      "suggested_fix": "Replace “kimiujiza” in these references to the article’s supernatural category with a contextually clear rendering such as “ya nguvu zisizo za kawaida (za kiroho),” preserving the source’s distinction between natural and supernatural health practices.",
-      "translation_quote": "“Ya Kitabibu, ya Asili, au ya Kimiujiza”; “la kimiujiza”; “tiba za kimiujiza”; “tiba ya kimiujiza”"
-    },
-    {
-      "location": "Myth 7 paragraph",
+      "location": "Paragraph beginning “Tiba fulani inapokuwa na sifa zote tatu…”",
       "severity": "minor",
-      "source_quote": "“Most of these remedies will work even without prayer”",
-      "suggested_fix": "Change “Zaidi ya tiba hizi” to “Nyingi ya tiba hizi” or “Tiba hizi nyingi” to convey “most,” not “more than.”",
-      "translation_quote": "“Zaidi ya tiba hizi zitafanya kazi hata bila maombi”"
+      "source_quote": "“We ought therefore to avoid it, pray against it”",
+      "suggested_fix": "Replace “kuiombea dhidi yake” with “kuomba dhidi yake” so the phrase means “pray against it.”",
+      "translation_quote": "“tunapaswa kuiepuka, kuiombea dhidi yake”"
     }
   ],
+  "finished_at": "2026-12-10T08:25:12+00:00",
   "id": "86d21c592724f5918ff846312b8ca5ee",
   "issue_id": "e782e138-2ae7-4159-adcb-8df536c52447",
   "language": "swa",
@@ -175,7 +188,7 @@
     }
   },
   "protected": false,
-  "quality_score": 89,
+  "quality_score": 98,
   "rejection_reason": "Audit the full candidate against the authoritative English and substantiate each finding",
   "review_attempts": 2,
   "review_model": "gpt-6-luna",
@@ -195,7 +208,7 @@
     "total_reserved_usd": 0.090075,
     "version": 1
   },
-  "status": "in_batch",
+  "status": "complete",
   "translation_attempts": 2,
   "translation_key": "93d6ea2c05e1da040bc485d2ac0d60daac65e6796e5894ef04431754dbab7d52",
   "translation_model_actual": "gpt-6-luna"

@@ -5,7 +5,6 @@
   "autonomous_recovery": false,
   "base_html_sha256": null,
   "base_metadata_sha256": null,
-  "batch": "00b52d61c52d419a89ab9e0c87359c8d",
   "campaign": "auto-725977ced2a7c5eebc4bb0c3fc8f43fbb49aa118d9149281493c80181b690ca7",
   "created_at": "2026-12-04T11:24:16+00:00",
   "events": [
@@ -68,18 +67,31 @@
         },
         "total_tokens": 5617
       }
+    },
+    {
+      "model": "gpt-6-luna",
+      "stage": "review2",
+      "usage": {
+        "completion_tokens": 403,
+        "completion_tokens_details": {
+          "accepted_prediction_tokens": 0,
+          "audio_tokens": 0,
+          "reasoning_tokens": 371,
+          "rejected_prediction_tokens": 0
+        },
+        "prompt_tokens": 4079,
+        "prompt_tokens_details": {
+          "audio_tokens": 0,
+          "cache_write_tokens": 2976,
+          "cached_tokens": 1100
+        },
+        "total_tokens": 4482
+      }
     }
   ],
   "failure_kind": "structured_response",
-  "findings": [
-    {
-      "location": "Surat pembaca panjang, paragraf pertama",
-      "severity": "major",
-      "source_quote": "All of these people who are “saved,” yet have a disdain, if not an outright hatred, of the commands of Christ and His Apostles.",
-      "suggested_fix": "Semua orang ini “diselamatkan”, tetapi memandang rendah, bahkan terang-terangan membenci, perintah Kristus dan para rasul-Nya.",
-      "translation_quote": "Semua orang ini mengaku “diselamatkan”, tetapi memandang rendah, bahkan terang-terangan membenci, perintah Kristus dan para rasul-Nya."
-    }
-  ],
+  "findings": [],
+  "finished_at": "2026-12-10T08:25:05+00:00",
   "id": "5c234d758e9d4e63bda59f6915525e31",
   "issue_id": "e4a7fc78-9aac-5bb1-9566-12c2a6c03eff",
   "language": "ind",
@@ -168,7 +180,7 @@
     }
   },
   "protected": false,
-  "quality_score": 94,
+  "quality_score": 99,
   "rejection_reason": "Audit the full candidate against the authoritative English and substantiate each finding",
   "review_attempts": 2,
   "review_model": "gpt-6-luna",
@@ -188,7 +200,7 @@
     "total_reserved_usd": 0.087255,
     "version": 1
   },
-  "status": "in_batch",
+  "status": "complete",
   "translation_attempts": 2,
   "translation_key": "f41c7fe8203ac0a17151fa1ae865da3d8ae1ca44b64d6d3d6c5d2e53881e5796",
   "translation_model_actual": "gpt-6-luna"

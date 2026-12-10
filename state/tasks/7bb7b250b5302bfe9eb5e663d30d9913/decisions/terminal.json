@@ -1,0 +1,28 @@
+{
+  "findings": [
+    {
+      "location": "Part 2, paragraph beginning “One night”; Scripture quotation; paragraph beginning “Now that I was certain”; conclusion",
+      "severity": "major",
+      "source_quote": "“the hundred and forty and four thousand” (Re. 14:3-5); “the hundred and forty and four thousand singles”; “God’s hundred and forty and four thousand firstfruits”",
+      "suggested_fix": "At each occurrence, render 144,000 as “laki moja na elfu arobaini na nne” (including the quoted Scripture), preserving the reference as Ufu. 14:3-5.",
+      "translation_quote": "“elfu mia moja arobaini na nne” (Ufu. 14:3-5); “waseja elfu mia moja arobaini na nne”; “malimbuko Wake elfu mia moja arobaini na nne”"
+    },
+    {
+      "location": "Image 4 alt text",
+      "severity": "minor",
+      "source_quote": "“Pineapple, pears, and citrus fruit”",
+      "suggested_fix": "Replace “mapera” with “peari” to describe the pears shown in the source caption.",
+      "translation_quote": "“Nanasi, mapera na matunda ya jamii ya machungwa”"
+    },
+    {
+      "location": "Section metadata",
+      "severity": "minor",
+      "source_quote": "“The Sisters’ Corner”",
+      "suggested_fix": "Use “Kona ya Dada” to retain the meaning of “Corner” in the section name.",
+      "translation_quote": "“Sehemu ya Dada”"
+    }
+  ],
+  "outcome": "not_ready",
+  "reason": "Final review failed; a recovery continuation must pass admission",
+  "stage": "terminal"
+}

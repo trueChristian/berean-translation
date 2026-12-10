@@ -1,0 +1,14 @@
+{
+  "findings": [
+    {
+      "location": "Paragraph beginning “Dit is nie aanbidding…”",
+      "severity": "major",
+      "source_quote": "We cannot claim to follow Him when we first esteem . . .",
+      "suggested_fix": "We cannot claim to follow Him when we first esteem . . . → “Ons kan nie beweer dat ons Hom volg wanneer ons eers . . . hoog ag” (remove the final “nie” so the translation does not negate the clause).",
+      "translation_quote": "Ons kan nie beweer dat ons Hom volg wanneer ons eers . . . hoog ag nie"
+    }
+  ],
+  "outcome": "quality_rejection",
+  "reason": null,
+  "stage": "review2"
+}

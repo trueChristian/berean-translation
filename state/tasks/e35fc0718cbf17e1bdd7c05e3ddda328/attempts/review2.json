@@ -1,0 +1,32 @@
+{
+  "received_at": "2026-12-10T08:25:27+00:00",
+  "response": {
+    "content": "{\"findings\":[{\"location\":\"title\",\"severity\":\"minor\",\"source_quote\":\"Working the Fields\",\"suggested_fix\":\"ক্ষেতের ফসল কাটার কাজে নিয়োজিত\",\"translation_quote\":\"ক্ষেতের কাজে নিয়োজিত\"}],\"findings_complete\":true,\"passed\":true,\"score\":99}",
+    "content_bytes": 326,
+    "content_evidence_truncated": false,
+    "content_sha256": "32008285a5d8d579607607b73d02ee71d4c438a69f12355377c27b6f8548bfd2",
+    "finish_reason": "stop",
+    "model": "gpt-6-luna",
+    "outcome": "structured_response",
+    "provider_failure": null,
+    "usage": {
+      "completion_tokens": 759,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 678,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 7550,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 6447,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 8309
+    }
+  },
+  "review_attempts": 1,
+  "stage": "review2",
+  "translation_attempts": 2
+}

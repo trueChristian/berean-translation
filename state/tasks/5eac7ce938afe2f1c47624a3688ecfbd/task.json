@@ -5,7 +5,6 @@
   "autonomous_recovery": false,
   "base_html_sha256": null,
   "base_metadata_sha256": null,
-  "batch": "00b52d61c52d419a89ab9e0c87359c8d",
   "campaign": "auto-725977ced2a7c5eebc4bb0c3fc8f43fbb49aa118d9149281493c80181b690ca7",
   "created_at": "2026-12-04T11:24:15+00:00",
   "events": [
@@ -68,60 +67,40 @@
         },
         "total_tokens": 22670
       }
+    },
+    {
+      "model": "gpt-6-luna",
+      "stage": "review2",
+      "usage": {
+        "completion_tokens": 639,
+        "completion_tokens_details": {
+          "accepted_prediction_tokens": 0,
+          "audio_tokens": 0,
+          "reasoning_tokens": 512,
+          "rejected_prediction_tokens": 0
+        },
+        "prompt_tokens": 15016,
+        "prompt_tokens_details": {
+          "audio_tokens": 0,
+          "cache_write_tokens": 13913,
+          "cached_tokens": 1100
+        },
+        "total_tokens": 15655
+      }
     }
   ],
-  "failure_kind": "structured_response",
+  "failure": "Final review failed; a recovery continuation must pass admission",
+  "failure_kind": "quality_rejection",
   "findings": [
     {
-      "location": "Alt text da primeira imagem",
+      "location": "Aside “Já viu um cavalo de trabalho manso?”, paragraph beginning “Ao ouvir uma palavra...”",
       "severity": "major",
-      "source_quote": "“Isn’t it terrible how the Muslims make their women dress conservative while the men look like everyone else?”",
-      "suggested_fix": "Substituir «obrigam suas mulheres» por «fazem suas mulheres» para preservar o sentido do original, que não afirma coerção.",
-      "translation_quote": "“Não é terrível como os muçulmanos obrigam suas mulheres a se vestir de maneira conservadora enquanto os homens parecem todos os outros?”"
-    },
-    {
-      "location": "Nota de rodapé 3",
-      "severity": "minor",
-      "source_quote": "The Ante-Nicene Fathers, Vol. IV, p. 12",
-      "suggested_fix": "Traduzir o título da obra, preservando volume e página: «Os Pais Ante-Nicenos, vol. IV, p. 12».",
-      "translation_quote": "The Ante-Nicene Fathers, vol. IV, p. 12"
-    },
-    {
-      "location": "Nota de rodapé 4",
-      "severity": "minor",
-      "source_quote": "The Ante-Nicene Fathers, Vol. V, pp. 275",
-      "suggested_fix": "Traduzir o título da obra, preservando volume e página: «Os Pais Ante-Nicenos, vol. V, p. 275».",
-      "translation_quote": "The Ante-Nicene Fathers, vol. V, pp. 275"
-    },
-    {
-      "location": "Nota de rodapé 5",
-      "severity": "minor",
-      "source_quote": "Sermons, Volume 2, Sermon 116, The Works of the Rev. John Wesley, A.M.",
-      "suggested_fix": "Traduzir os títulos descritivos, mantendo nomes próprios, dados bibliográficos e URL: «Sermões, volume 2, sermão 116, As obras do reverendo John Wesley, A.M.»",
-      "translation_quote": "Sermons, Volume 2, Sermon 116, The Works of the Rev. John Wesley, A.M."
-    },
-    {
-      "location": "Nota de rodapé 6",
-      "severity": "minor",
-      "source_quote": "Sermon 88, The Works of the Rev. John Wesley, A.M.",
-      "suggested_fix": "Traduzir os títulos descritivos: «Sermão 88, As obras do reverendo John Wesley, A.M.»",
-      "translation_quote": "Sermon 88, The Works of the Rev. John Wesley, A.M."
-    },
-    {
-      "location": "Nota de rodapé 7",
-      "severity": "minor",
-      "source_quote": "Finney, Charles, In Regards to Fashion:",
-      "suggested_fix": "Traduzir o título do ensaio, preservando autor e URL: «Finney, Charles, Em relação à moda:»",
-      "translation_quote": "Finney, Charles, In Regards to Fashion:"
-    },
-    {
-      "location": "Última citação, atribuição bibliográfica",
-      "severity": "minor",
-      "source_quote": "Charles Spurgeon, Sermon Collection, vol. 1, pp. 516, 517.",
-      "suggested_fix": "Traduzir o título descritivo, mantendo a atribuição e os dados bibliográficos: «Charles Spurgeon, Coleção de sermões, vol. 1, pp. 516, 517.»",
-      "translation_quote": "Charles Spurgeon, Sermon Collection, vol. 1, pp. 516, 517."
+      "source_quote": "“those five or six tons of muscle and bones”",
+      "suggested_fix": "Substitua “aquelas duas ou três toneladas de músculos e ossos” por “aquelas cinco ou seis toneladas de músculos e ossos”.",
+      "translation_quote": "“aquelas duas ou três toneladas de músculos e ossos”"
     }
   ],
+  "finished_at": "2026-12-10T08:25:05+00:00",
   "id": "5eac7ce938afe2f1c47624a3688ecfbd",
   "issue_id": "e0397047-e2ff-4ec0-bacc-8c286b979f15",
   "language": "por",
@@ -210,7 +189,7 @@
     }
   },
   "protected": false,
-  "quality_score": 96,
+  "quality_score": 94,
   "rejection_reason": "Audit the full candidate against the authoritative English and substantiate each finding",
   "review_attempts": 2,
   "review_model": "gpt-6-luna",
@@ -230,7 +209,7 @@
     "total_reserved_usd": 0.130851,
     "version": 1
   },
-  "status": "in_batch",
+  "status": "not_ready",
   "translation_attempts": 2,
   "translation_key": "48766baf36d5138ccae34130476e9a75f95c903e80d02ee2c372acd4838841d1",
   "translation_model_actual": "gpt-6-luna"

@@ -1,0 +1,38 @@
+{
+  "provenance": {
+    "model": "gpt-6-luna",
+    "request_id": "9af31205-b0ba-44df-9b5c-60763fb056f8",
+    "response_id": "chatcmpl-EtTYIMRX1hGUm3XeMYRLsA49mojmg",
+    "usage": {
+      "completion_tokens": 964,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 860,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 3649,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 2546,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 4613
+    }
+  },
+  "received_at": "2026-12-10T08:25:30+00:00",
+  "result": {
+    "findings": [
+      {
+        "location": "HTML paragraph 7",
+        "severity": "minor",
+        "source_quote": "the good news of deliverance into another kingdom",
+        "suggested_fix": "het goede nieuws van bevrijding en overbrenging naar een ander koninkrijk",
+        "translation_quote": "het goede nieuws van bevrijding en toegang tot een ander koninkrijk"
+      }
+    ],
+    "findings_complete": true,
+    "passed": true,
+    "score": 97
+  }
+}

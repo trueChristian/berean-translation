@@ -1,0 +1,45 @@
+{
+  "provenance": {
+    "model": "gpt-6-luna",
+    "request_id": "fb7a5a8d-b7df-48d3-b5fe-2613b8db248a",
+    "response_id": "chatcmpl-EtTYmssgE7E6uQqDtUGcNOuFFxiXs",
+    "usage": {
+      "completion_tokens": 926,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 757,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 15125,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 14022,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 16051
+    }
+  },
+  "received_at": "2026-12-10T08:25:20+00:00",
+  "result": {
+    "findings": [
+      {
+        "location": "1 Timoteo 2:8-10, cita bíblica",
+        "severity": "major",
+        "source_quote": "“without wrath and doubting.”",
+        "suggested_fix": "«sin ira ni dudas»",
+        "translation_quote": "«sin ira ni contienda»"
+      },
+      {
+        "location": "Cita final de Charles Spurgeon, segundo párrafo",
+        "severity": "major",
+        "source_quote": "“while I would not spare any man’s soul”",
+        "suggested_fix": "«y, aunque no dejaría de advertir a ningún hombre por el bien de su alma»",
+        "translation_quote": "«y, aunque no perdonaría el alma de ningún hombre»"
+      }
+    ],
+    "findings_complete": true,
+    "passed": false,
+    "score": 92
+  }
+}

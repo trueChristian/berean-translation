@@ -1,0 +1,21 @@
+{
+  "findings": [
+    {
+      "location": "HTML, paragraph 2",
+      "severity": "minor",
+      "source_quote": "During the Dark Ages (c. 5th–15th centuries)",
+      "suggested_fix": "Under den mörka medeltiden (cirka 400-talet–1400-talet)",
+      "translation_quote": "Under den mörka medeltiden (cirka 400–1400-talen)"
+    },
+    {
+      "location": "HTML, paragraph 4, quoted article text",
+      "severity": "minor",
+      "source_quote": "We need to clean house.",
+      "suggested_fix": "Vi behöver städa upp i kyrkan.",
+      "translation_quote": "Vi behöver städa upp hemma."
+    }
+  ],
+  "outcome": "complete",
+  "reason": null,
+  "stage": "terminal"
+}

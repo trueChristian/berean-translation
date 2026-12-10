@@ -1,0 +1,38 @@
+{
+  "provenance": {
+    "model": "gpt-6-luna",
+    "request_id": "da994243-776d-4261-a8c5-e278a2b8eca5",
+    "response_id": "chatcmpl-EtTYgaQ6sj7uJOGeOcV43ztTRhVfv",
+    "usage": {
+      "completion_tokens": 1027,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 872,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 24586,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 23483,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 25613
+    }
+  },
+  "received_at": "2026-12-10T08:25:11+00:00",
+  "result": {
+    "findings": [
+      {
+        "location": "Lucas 16, citação sobre o administrador injusto",
+        "severity": "major",
+        "source_quote": "“Make to yourselves friends of the mammon of unrighteousness; that, when ye fail, they may receive you into everlasting habitations.”",
+        "suggested_fix": "Substitua “quando falhardes” por “quando morrerdes” para transmitir o sentido de “when ye fail” neste contexto.",
+        "translation_quote": "“fazei amigos com as riquezas injustas, para que, quando falhardes, vos recebam nas moradas eternas.”"
+      }
+    ],
+    "findings_complete": true,
+    "passed": false,
+    "score": 96
+  }
+}

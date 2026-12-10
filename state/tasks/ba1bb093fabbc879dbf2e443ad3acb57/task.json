@@ -5,7 +5,6 @@
   "autonomous_recovery": false,
   "base_html_sha256": "5bb4ec2d813df875af6dd6257c31a3ee9a2124268aa30d4b7354b8489a8e13fa",
   "base_metadata_sha256": "822443f3ecce982116d3595a1ed548fd75dc2cc1bab4bc7137c46f38d099edd3",
-  "batch": "00b52d61c52d419a89ab9e0c87359c8d",
   "campaign": "auto-725977ced2a7c5eebc4bb0c3fc8f43fbb49aa118d9149281493c80181b690ca7",
   "created_at": "2026-12-04T11:24:15+00:00",
   "events": [
@@ -68,18 +67,31 @@
         },
         "total_tokens": 13362
       }
+    },
+    {
+      "model": "gpt-6-luna",
+      "stage": "review2",
+      "usage": {
+        "completion_tokens": 466,
+        "completion_tokens_details": {
+          "accepted_prediction_tokens": 0,
+          "audio_tokens": 0,
+          "reasoning_tokens": 434,
+          "rejected_prediction_tokens": 0
+        },
+        "prompt_tokens": 9091,
+        "prompt_tokens_details": {
+          "audio_tokens": 0,
+          "cache_write_tokens": 7988,
+          "cached_tokens": 1100
+        },
+        "total_tokens": 9557
+      }
     }
   ],
   "failure_kind": "structured_response",
-  "findings": [
-    {
-      "location": "HTML body, “Prendere una decisione”, paragraph beginning “Il motivo principale”",
-      "severity": "major",
-      "source_quote": "“Getting one of these vaccines certainly would help to avoid those disease-induced problems along with the possibility that COVID could also cause some heart damage.”",
-      "suggested_fix": "Replace the final clause with wording that also connects vaccination to avoiding the possible COVID-related heart damage, for example: “Fare uno di questi vaccini aiuterebbe certamente a evitare questi problemi causati dalla malattia e anche i possibili danni al cuore causati dal COVID.”",
-      "translation_quote": "“Fare uno di questi vaccini aiuterebbe certamente a evitare questi problemi causati dalla malattia, oltre alla possibilità che il COVID provochi anche danni al cuore.”"
-    }
-  ],
+  "findings": [],
+  "finished_at": "2026-12-10T08:25:20+00:00",
   "id": "ba1bb093fabbc879dbf2e443ad3acb57",
   "issue_id": "da792693-72ef-5710-88dc-6b10ec428ba6",
   "language": "ita",
@@ -168,7 +180,7 @@
     }
   },
   "protected": false,
-  "quality_score": 93,
+  "quality_score": 99,
   "rejection_reason": "Audit the full candidate against the authoritative English and substantiate each finding",
   "review_attempts": 2,
   "review_model": "gpt-6-luna",
@@ -188,7 +200,7 @@
     "total_reserved_usd": 0.09045,
     "version": 1
   },
-  "status": "in_batch",
+  "status": "complete",
   "translation_attempts": 2,
   "translation_key": "a7c0aaf0ac2c13272cdc4f617b118d306cdcbffb9b2fb7a743a004cba9080d73",
   "translation_model_actual": "gpt-6-luna"

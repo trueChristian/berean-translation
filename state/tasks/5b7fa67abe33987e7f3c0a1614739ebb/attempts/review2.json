@@ -1,0 +1,32 @@
+{
+  "received_at": "2026-12-10T08:25:05+00:00",
+  "response": {
+    "content": "{\"findings\":[{\"location\":\"Paragraph 9\",\"severity\":\"minor\",\"source_quote\":\"“the blind to see, the lame to walk, and the dumb to speak”\",\"suggested_fix\":\"Replace «τους κωφάλαλους να μιλήσουν» with «τους άλαλους να μιλήσουν», to preserve the source’s reference to people unable to speak without adding deafness.\",\"translation_quote\":\"«τους τυφλούς να δουν, τους χωλούς να περπατήσουν και τους κωφάλαλους να μιλήσουν»\"},{\"location\":\"Paragraph 3\",\"severity\":\"minor\",\"source_quote\":\"“Let this be your Christianity, your church, and your religion.”\",\"suggested_fix\":\"Replace «η χριστιανική σου πίστη» with «ο χριστιανισμός σου» to retain the source’s reference to Christianity, rather than specifically to faith.\",\"translation_quote\":\"«Αυτή ας είναι η χριστιανική σου πίστη, η εκκλησία σου και η θρησκεία σου.»\"}],\"findings_complete\":true,\"passed\":true,\"score\":97}",
+    "content_bytes": 1088,
+    "content_evidence_truncated": false,
+    "content_sha256": "a19089c35e3e01e7076f21efdf1e9856cfacb36e6fbc2965712ea938090a2e87",
+    "finish_reason": "stop",
+    "model": "gpt-6-luna",
+    "outcome": "structured_response",
+    "provider_failure": null,
+    "usage": {
+      "completion_tokens": 907,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 648,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 6213,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 5110,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 7120
+    }
+  },
+  "review_attempts": 2,
+  "stage": "review2",
+  "translation_attempts": 2
+}

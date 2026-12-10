@@ -5,7 +5,6 @@
   "autonomous_recovery": false,
   "base_html_sha256": null,
   "base_metadata_sha256": null,
-  "batch": "00b52d61c52d419a89ab9e0c87359c8d",
   "campaign": "auto-725977ced2a7c5eebc4bb0c3fc8f43fbb49aa118d9149281493c80181b690ca7",
   "created_at": "2026-12-04T11:24:17+00:00",
   "events": [
@@ -48,18 +47,47 @@
         },
         "total_tokens": 7406
       }
+    },
+    {
+      "model": "gpt-6-luna",
+      "stage": "review2",
+      "usage": {
+        "completion_tokens": 814,
+        "completion_tokens_details": {
+          "accepted_prediction_tokens": 0,
+          "audio_tokens": 0,
+          "reasoning_tokens": 482,
+          "rejected_prediction_tokens": 0
+        },
+        "prompt_tokens": 5174,
+        "prompt_tokens_details": {
+          "audio_tokens": 0,
+          "cache_write_tokens": 4071,
+          "cached_tokens": 1100
+        },
+        "total_tokens": 5988
+      }
     }
   ],
-  "failure_kind": "structured_response",
+  "failure": "Final review failed; a recovery continuation must pass admission",
+  "failure_kind": "quality_rejection",
   "findings": [
     {
-      "location": "HTML/metadata contract",
-      "severity": "critical",
-      "source_quote": "",
-      "suggested_fix": "HTML structure, IDs, links, or immutable attributes changed; first difference at signature[22]: source /article[1]/p[9]/em[2] ('start', 'em', ()); translation /article[1]/p[9] ('end', 'p')",
-      "translation_quote": ""
+      "location": "Paragraph 4",
+      "severity": "major",
+      "source_quote": "“it will bring all that is good into you”",
+      "suggested_fix": "استبدل «ويأتي بك بكل ما هو صالح» بـ«ويُدخل فيك كل ما هو صالح»؛ فالمقصود أن الخير يدخل إلى الإنسان، لا أن يُؤتى بالإنسان ومعه الخير.",
+      "translation_quote": "«ويأتي بك بكل ما هو صالح»"
+    },
+    {
+      "location": "Paragraph 6",
+      "severity": "major",
+      "source_quote": "“There all carnal wisdom, arts of advancement, with every pride and glory of this life, are as so many heathen idols all willingly renounced”",
+      "suggested_fix": "استبدل «وهناك تُنبذ طوعًا كل حكمة جسدية، وفنون الترقي، وكل كبرياء ومجد هذه الحياة، كما تُنبذ أصنام وثنية كثيرة» بـ«وهناك تُنبذ طوعًا كل حكمة جسدية وفنون الترقي، وكل كبرياء ومجد هذه الحياة، كما تُنبذ أصنام وثنية كثيرة» مع صياغة توضّح أن هذه الأمور نفسها تُرفض كما تُرفض الأصنام الوثنية، لا أنها تُرفض بطريقة مماثلة لنبذ أصنام أخرى.",
+      "translation_quote": "«وهناك تُنبذ طوعًا كل حكمة جسدية، وفنون الترقي، وكل كبرياء ومجد هذه الحياة، كما تُنبذ أصنام وثنية كثيرة»"
     }
   ],
+  "finished_at": "2026-12-10T08:25:02+00:00",
   "id": "46932d1292955db82b7a76b5c6fee964",
   "issue_id": "e4a7fc78-9aac-5bb1-9566-12c2a6c03eff",
   "language": "ara",
@@ -148,9 +176,11 @@
     }
   },
   "protected": false,
+  "quality_score": 92,
   "rejection_reason": "Audit the full candidate against the authoritative English and substantiate each finding",
   "review_attempts": 1,
   "review_model": "gpt-6-luna",
+  "review_model_actual": "gpt-6-luna",
   "source_snapshot": "state/sources/bfbeae5fd39af481761767e48b0a50f9db0a492dff486aeaa0383d376f449970.json",
   "stage": "review2",
   "stage_budget": {
@@ -166,7 +196,7 @@
     "total_reserved_usd": 0.08806,
     "version": 1
   },
-  "status": "in_batch",
+  "status": "not_ready",
   "translation_attempts": 2,
   "translation_key": "850926ba17e8070275b1a775fc07905107f9a396f0c46d539a047ce2950a25d5",
   "translation_model_actual": "gpt-6-luna"

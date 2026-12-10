@@ -1,0 +1,14 @@
+{
+  "findings": [
+    {
+      "location": "Poem, stanza beginning “No robes too starched”",
+      "severity": "minor",
+      "source_quote": "No robes too starched, no minds too great, / To stoop and lift a fallen mate,",
+      "suggested_fix": "Inga alltför stärkta kläder, inga alltför stora sinnen är för fina / för att böja sig ner och lyfta en fallen kamrat,",
+      "translation_quote": "Inga stärkta kåpor, inga stora sinnen är för fina / för att böja sig ner och lyfta en fallen kamrat,"
+    }
+  ],
+  "outcome": "complete",
+  "reason": null,
+  "stage": "terminal"
+}

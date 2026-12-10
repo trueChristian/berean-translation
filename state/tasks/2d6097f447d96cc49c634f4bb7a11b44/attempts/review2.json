@@ -1,0 +1,32 @@
+{
+  "received_at": "2026-12-10T08:24:59+00:00",
+  "response": {
+    "content": "{\"findings\":[{\"location\":\"脚注1：姓氏列表\",\"severity\":\"minor\",\"source_quote\":\"Newcomer\",\"suggested_fix\":\"将“新来者”改为姓氏音译，例如“纽科默”，以免把姓氏误译成普通词语。\",\"translation_quote\":\"新来者\"}],\"findings_complete\":true,\"passed\":true,\"score\":98}",
+    "content_bytes": 300,
+    "content_evidence_truncated": false,
+    "content_sha256": "949968fc4e95f525f1ab0390b669af37f1e5bb7e78af47a8acaadc6ec73514c8",
+    "finish_reason": "stop",
+    "model": "gpt-6-luna",
+    "outcome": "structured_response",
+    "provider_failure": null,
+    "usage": {
+      "completion_tokens": 876,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 773,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 9725,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 8622,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 10601
+    }
+  },
+  "review_attempts": 1,
+  "stage": "review2",
+  "translation_attempts": 2
+}

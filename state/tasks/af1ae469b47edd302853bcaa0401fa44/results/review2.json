@@ -1,0 +1,38 @@
+{
+  "provenance": {
+    "model": "gpt-6-luna",
+    "request_id": "55d38c40-080f-47f4-9502-6899d000ca32",
+    "response_id": "chatcmpl-EtTYTLbUL8kj8YEUCMNzuFY9IRpsy",
+    "usage": {
+      "completion_tokens": 666,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 512,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 7013,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 5910,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 7679
+    }
+  },
+  "received_at": "2026-12-10T08:25:19+00:00",
+  "result": {
+    "findings": [
+      {
+        "location": "Paragraph beginning “Most of David’s ‘I wills’”",
+        "severity": "minor",
+        "source_quote": "“Without emotions, this world would be a cold, hard place unable to be inhabited by God’s Spirit.”",
+        "suggested_fix": "“Bila hisia, ulimwengu huu ungekuwa mahali pa baridi na pagumu, pasipoweza kukaliwa na Roho wa Mungu.”",
+        "translation_quote": "“Bila hisia, ulimwengu huu ungekuwa mahali pagumu na pasipo uhai, pasipoweza kukaliwa na Roho wa Mungu.”"
+      }
+    ],
+    "findings_complete": true,
+    "passed": true,
+    "score": 98
+  }
+}

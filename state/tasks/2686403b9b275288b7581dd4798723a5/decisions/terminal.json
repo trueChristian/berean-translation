@@ -1,0 +1,14 @@
+{
+  "findings": [
+    {
+      "location": "Scripture quotation, Galatians 6:1",
+      "severity": "minor",
+      "source_quote": "“considering thyself, lest thou also be tempted”",
+      "suggested_fix": "Replace «ناظرين إلى نفسك» with «ناظرًا كلٌّ إلى نفسه» to keep the singular address consistent with «نفسك».",
+      "translation_quote": "«ناظرين إلى نفسك لئلا تُجرّب أنت أيضًا»"
+    }
+  ],
+  "outcome": "complete",
+  "reason": null,
+  "stage": "terminal"
+}

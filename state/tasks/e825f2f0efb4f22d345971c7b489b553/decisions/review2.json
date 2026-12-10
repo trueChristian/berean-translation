@@ -1,0 +1,14 @@
+{
+  "findings": [
+    {
+      "location": "दूसरा उद्धरण, 2 तीमुथियुस 1:5",
+      "severity": "minor",
+      "source_quote": "“When I call to remembrance the unfeigned faith that is in thee, which dwelt first in thy Grandmother, Lois; and thy Mother Eunice”",
+      "suggested_fix": "“मुझे तेरे उस निष्कपट विश्वास की सुधि आती है, जो पहिले तेरी दादी/नानी लोइस और तेरी माता यूनीके में था; और मुझे निश्चय है, कि तुझ में भी है”",
+      "translation_quote": "“मुझे तेरे उस निष्कपट विश्वास की सुधि आती है, जो पहिले तेरी नानी लोइस और तेरी माता यूनीके में था; और मुझे निश्चय है, कि तुझ में भी है”"
+    }
+  ],
+  "outcome": "quality_pass",
+  "reason": null,
+  "stage": "review2"
+}

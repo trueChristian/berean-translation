@@ -5,7 +5,6 @@
   "autonomous_recovery": false,
   "base_html_sha256": null,
   "base_metadata_sha256": null,
-  "batch": "00b52d61c52d419a89ab9e0c87359c8d",
   "campaign": "auto-725977ced2a7c5eebc4bb0c3fc8f43fbb49aa118d9149281493c80181b690ca7",
   "created_at": "2026-12-04T11:24:15+00:00",
   "events": [
@@ -68,25 +67,47 @@
         },
         "total_tokens": 22409
       }
-    }
-  ],
-  "failure_kind": "structured_response",
-  "findings": [
-    {
-      "location": "1 Timoteo 2:9, cita bíblica",
-      "severity": "major",
-      "source_quote": "“not with broided hair”",
-      "suggested_fix": "Sustituir «no con peinados ostentosos» por «no con cabello trenzado» para conservar el elemento concreto de la cita fuente.",
-      "translation_quote": "«no con peinados ostentosos»"
     },
     {
-      "location": "Lista de aplicaciones, primer elemento",
-      "severity": "minor",
-      "source_quote": "If it is unzipped—zip it.",
-      "suggested_fix": "Cambiar «Si está desabrochado, abróchalo» por «Si tiene la cremallera abierta, ciérrala» para conservar la referencia a una cremallera.",
-      "translation_quote": "Si está desabrochado, abróchalo."
+      "model": "gpt-6-luna",
+      "stage": "review2",
+      "usage": {
+        "completion_tokens": 926,
+        "completion_tokens_details": {
+          "accepted_prediction_tokens": 0,
+          "audio_tokens": 0,
+          "reasoning_tokens": 757,
+          "rejected_prediction_tokens": 0
+        },
+        "prompt_tokens": 15125,
+        "prompt_tokens_details": {
+          "audio_tokens": 0,
+          "cache_write_tokens": 14022,
+          "cached_tokens": 1100
+        },
+        "total_tokens": 16051
+      }
     }
   ],
+  "failure": "Final review failed; a recovery continuation must pass admission",
+  "failure_kind": "quality_rejection",
+  "findings": [
+    {
+      "location": "1 Timoteo 2:8-10, cita bíblica",
+      "severity": "major",
+      "source_quote": "“without wrath and doubting.”",
+      "suggested_fix": "«sin ira ni dudas»",
+      "translation_quote": "«sin ira ni contienda»"
+    },
+    {
+      "location": "Cita final de Charles Spurgeon, segundo párrafo",
+      "severity": "major",
+      "source_quote": "“while I would not spare any man’s soul”",
+      "suggested_fix": "«y, aunque no dejaría de advertir a ningún hombre por el bien de su alma»",
+      "translation_quote": "«y, aunque no perdonaría el alma de ningún hombre»"
+    }
+  ],
+  "finished_at": "2026-12-10T08:25:20+00:00",
   "id": "b4149347b8fbfccc6136c06157cec984",
   "issue_id": "e0397047-e2ff-4ec0-bacc-8c286b979f15",
   "language": "spa",
@@ -175,7 +196,7 @@
     }
   },
   "protected": false,
-  "quality_score": 93,
+  "quality_score": 92,
   "rejection_reason": "Audit the full candidate against the authoritative English and substantiate each finding",
   "review_attempts": 2,
   "review_model": "gpt-6-luna",
@@ -195,7 +216,7 @@
     "total_reserved_usd": 0.130844,
     "version": 1
   },
-  "status": "in_batch",
+  "status": "not_ready",
   "translation_attempts": 2,
   "translation_key": "48766baf36d5138ccae34130476e9a75f95c903e80d02ee2c372acd4838841d1",
   "translation_model_actual": "gpt-6-luna"

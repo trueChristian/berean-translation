@@ -5,7 +5,6 @@
   "autonomous_recovery": false,
   "base_html_sha256": null,
   "base_metadata_sha256": null,
-  "batch": "00b52d61c52d419a89ab9e0c87359c8d",
   "campaign": "auto-725977ced2a7c5eebc4bb0c3fc8f43fbb49aa118d9149281493c80181b690ca7",
   "created_at": "2026-12-04T11:24:16+00:00",
   "events": [
@@ -68,18 +67,39 @@
         },
         "total_tokens": 12006
       }
+    },
+    {
+      "model": "gpt-6-luna",
+      "stage": "review2",
+      "usage": {
+        "completion_tokens": 865,
+        "completion_tokens_details": {
+          "accepted_prediction_tokens": 0,
+          "audio_tokens": 0,
+          "reasoning_tokens": 667,
+          "rejected_prediction_tokens": 0
+        },
+        "prompt_tokens": 8468,
+        "prompt_tokens_details": {
+          "audio_tokens": 0,
+          "cache_write_tokens": 7365,
+          "cached_tokens": 1100
+        },
+        "total_tokens": 9333
+      }
     }
   ],
   "failure_kind": "structured_response",
   "findings": [
     {
-      "location": "HTML, paragraph beginning «Por desgracia…»",
-      "severity": "major",
-      "source_quote": "“those of us who follow two centuries later”",
-      "suggested_fix": "«quienes lo seguimos dos siglos después»",
-      "translation_quote": "«quienes lo seguimos dos milenios después»"
+      "location": "HTML, tercer párrafo, cita de Juan 6:66",
+      "severity": "minor",
+      "source_quote": "“From that time many of his disciples went back, and walked no more with him” (John 6:66).",
+      "suggested_fix": "Añadir el signo de cierre de comillas antes de la referencia: «Desde entonces, muchos de sus discípulos volvieron atrás y ya no andaban con él» (Juan 6:66).",
+      "translation_quote": "«Por eso, muchos de sus discípulos, al oírlo, dijeron: “Dura es esta palabra; ¿quién puede oírla? . . . Desde entonces, muchos de sus discípulos volvieron atrás y ya no andaban con él (Juan 6:66)."
     }
   ],
+  "finished_at": "2026-12-10T08:25:29+00:00",
   "id": "f32007eabec8a2d05be383ffe3c3ace4",
   "issue_id": "e0ce36a8-9040-4c54-94ea-6db6d0dcd0b7",
   "language": "spa",
@@ -168,7 +188,7 @@
     }
   },
   "protected": false,
-  "quality_score": 93,
+  "quality_score": 99,
   "rejection_reason": "Audit the full candidate against the authoritative English and substantiate each finding",
   "review_attempts": 2,
   "review_model": "gpt-6-luna",
@@ -188,7 +208,7 @@
     "total_reserved_usd": 0.090245,
     "version": 1
   },
-  "status": "in_batch",
+  "status": "complete",
   "translation_attempts": 2,
   "translation_key": "940a583c816b57e1e0d911ca21736a7905fee27a37b223058ed55f5245834e41",
   "translation_model_actual": "gpt-6-luna"

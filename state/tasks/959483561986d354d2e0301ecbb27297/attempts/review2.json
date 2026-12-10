@@ -1,0 +1,32 @@
+{
+  "received_at": "2026-12-10T08:25:14+00:00",
+  "response": {
+    "content": "{\"findings\":[{\"location\":\"Article paragraph beginning “As I pastored the church in Haiti”\",\"severity\":\"major\",\"source_quote\":\"If you’re not tired of your sin and want to walk away from it forever, you can’t return.\",\"suggested_fix\":\"তুমি যদি পাপে ক্লান্ত না হও এবং তা চিরতরে ছেড়ে যেতে চাও, তবে তুমি ফিরে আসতে পারবে না।\",\"translation_quote\":\"তুমি যদি পাপে ক্লান্ত না হও এবং তা চিরতরে ছেড়ে যেতে না চাও, তবে তুমি ফিরে আসতে পারবে না।\"}],\"findings_complete\":true,\"passed\":false,\"score\":93}",
+    "content_bytes": 770,
+    "content_evidence_truncated": false,
+    "content_sha256": "24fc474f79681138426a02fdcebbccfe9a7a462872d8bb2bcd197d9122938b9d",
+    "finish_reason": "stop",
+    "model": "gpt-6-luna",
+    "outcome": "structured_response",
+    "provider_failure": null,
+    "usage": {
+      "completion_tokens": 838,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 682,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 7744,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 6641,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 8582
+    }
+  },
+  "review_attempts": 2,
+  "stage": "review2",
+  "translation_attempts": 2
+}

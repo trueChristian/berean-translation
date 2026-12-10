@@ -5,7 +5,6 @@
   "autonomous_recovery": false,
   "base_html_sha256": null,
   "base_metadata_sha256": null,
-  "batch": "00b52d61c52d419a89ab9e0c87359c8d",
   "campaign": "auto-725977ced2a7c5eebc4bb0c3fc8f43fbb49aa118d9149281493c80181b690ca7",
   "created_at": "2026-12-04T11:24:17+00:00",
   "events": [
@@ -68,18 +67,31 @@
         },
         "total_tokens": 9990
       }
+    },
+    {
+      "model": "gpt-6-luna",
+      "stage": "review2",
+      "usage": {
+        "completion_tokens": 544,
+        "completion_tokens_details": {
+          "accepted_prediction_tokens": 0,
+          "audio_tokens": 0,
+          "reasoning_tokens": 512,
+          "rejected_prediction_tokens": 0
+        },
+        "prompt_tokens": 6869,
+        "prompt_tokens_details": {
+          "audio_tokens": 0,
+          "cache_write_tokens": 5766,
+          "cached_tokens": 1100
+        },
+        "total_tokens": 7413
+      }
     }
   ],
   "failure_kind": "structured_response",
-  "findings": [
-    {
-      "location": "HTML, paragraph beginning « Mais, comme toujours »",
-      "severity": "major",
-      "source_quote": "“They just had to hear what in the world we were doing there. Didn’t we know they were Mennonites?”",
-      "suggested_fix": "Ils tenaient absolument à savoir ce que nous faisions là. Ne savions-nous pas qu’ils étaient mennonites ?",
-      "translation_quote": "Ils tenaient absolument à savoir ce que nous faisions là. Ils ne savaient donc pas que nous savions qu’ils étaient mennonites ?"
-    }
-  ],
+  "findings": [],
+  "finished_at": "2026-12-10T08:25:29+00:00",
   "id": "efbf8bebdfb3ee747afa3027cba11392",
   "issue_id": "e782e138-2ae7-4159-adcb-8df536c52447",
   "language": "fra",
@@ -168,7 +180,7 @@
     }
   },
   "protected": false,
-  "quality_score": 94,
+  "quality_score": 99,
   "rejection_reason": "Audit the full candidate against the authoritative English and substantiate each finding",
   "review_attempts": 2,
   "review_model": "gpt-6-luna",
@@ -188,7 +200,7 @@
     "total_reserved_usd": 0.089035,
     "version": 1
   },
-  "status": "in_batch",
+  "status": "complete",
   "translation_attempts": 2,
   "translation_key": "359486b5a8541e018b2b081bfadedf58103f3cb9fdf7d811bce9f234a49a076f",
   "translation_model_actual": "gpt-6-luna"

@@ -1,0 +1,14 @@
+{
+  "findings": [
+    {
+      "location": "Lukas 16, Abschnitt „Macht euch Freunde …“",
+      "severity": "major",
+      "source_quote": "“Make to yourselves friends of the mammon of unrighteousness; that, when ye fail, they may receive you into everlasting habitations.”",
+      "suggested_fix": "Ändere „wenn er zu Ende geht“ zu einer Formulierung, die sich auf „ihr“ bezieht, etwa „wenn ihr am Ende seid“ oder „wenn ihr sterbt“; der englische Text sagt „when ye fail“, nicht dass der Mammon zu Ende geht.",
+      "translation_quote": "„Macht euch Freunde mit dem ungerechten Mammon, damit sie euch, wenn er zu Ende geht, in die ewigen Wohnungen aufnehmen.“"
+    }
+  ],
+  "outcome": "not_ready",
+  "reason": "Final review failed; a recovery continuation must pass admission",
+  "stage": "terminal"
+}

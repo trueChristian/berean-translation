@@ -1,0 +1,38 @@
+{
+  "provenance": {
+    "model": "gpt-6-luna",
+    "request_id": "91dd5caa-50a2-4bb2-9f33-b30018b627bb",
+    "response_id": "chatcmpl-EtTYBiODiZsIPTbWcw3tkD0BWsze0",
+    "usage": {
+      "completion_tokens": 585,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 451,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 6603,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 5500,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 7188
+    }
+  },
+  "received_at": "2026-12-10T08:24:57+00:00",
+  "result": {
+    "findings": [
+      {
+        "location": "Абзац, начинающийся «Поощряйте их петь громко…»",
+        "severity": "minor",
+        "source_quote": "“Try to encourage them to sing out, but sing sweetly—not just loudly.”",
+        "suggested_fix": "«Поощряйте их петь громко, но мягко и приятно, а не просто во весь голос.»",
+        "translation_quote": "«Поощряйте их петь громко, но красиво, а не просто во весь голос.»"
+      }
+    ],
+    "findings_complete": true,
+    "passed": true,
+    "score": 98
+  }
+}

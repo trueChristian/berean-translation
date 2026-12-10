@@ -1,0 +1,14 @@
+{
+  "findings": [
+    {
+      "location": "HTML, list item quoting Psalm 27:5",
+      "severity": "minor",
+      "source_quote": "“in the secret of his tabernacle shall he hide me.”",
+      "suggested_fix": "“in die afgesonderde plek van sy tabernakel sal Hy my wegsteek.”",
+      "translation_quote": "“in die geheim van sy tabernakel sal Hy my wegsteek.”"
+    }
+  ],
+  "outcome": "quality_pass",
+  "reason": null,
+  "stage": "review2"
+}

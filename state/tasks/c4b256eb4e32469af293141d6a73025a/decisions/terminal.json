@@ -1,0 +1,21 @@
+{
+  "findings": [
+    {
+      "location": "Paragraaf over Dale Gish, citaat over gebrokenheid",
+      "severity": "major",
+      "source_quote": "“you might look good, but not God.”",
+      "suggested_fix": "Vervang door: ‘<strong>jij</strong> ziet er misschien goed uit, maar <strong>God</strong> niet.’",
+      "translation_quote": "‘<strong>jij</strong> ziet er misschien goed uit, maar <strong>God.</strong>’"
+    },
+    {
+      "location": "Paragraaf over zaterdagmiddag",
+      "severity": "major",
+      "source_quote": "“the student body assembled for chorus rehearsal and a testimony service”",
+      "suggested_fix": "Vervang ‘de studentenvereniging’ door ‘de studenten’ of ‘de studentengroep’.",
+      "translation_quote": "“kwam de studentenvereniging bijeen voor een koorrepetitie en een getuigenisdienst”"
+    }
+  ],
+  "outcome": "not_ready",
+  "reason": "Final review failed; a recovery continuation must pass admission",
+  "stage": "terminal"
+}

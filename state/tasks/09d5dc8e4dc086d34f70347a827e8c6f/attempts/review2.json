@@ -1,0 +1,32 @@
+{
+  "received_at": "2026-12-10T08:24:54+00:00",
+  "response": {
+    "content": "{\"findings\":[{\"location\":\"Image 3 alt text\",\"severity\":\"minor\",\"source_quote\":\"Two facing pages of a handwritten Cloister song book with musical notation.\",\"suggested_fix\":\"שני דפים זה מול זה מתוך ספר שירים בכתב יד של המנזר, הכולל תווים מוזיקליים.\",\"translation_quote\":\"שני עמודים זה מול זה מתוך ספר שירים בכתב יד של המנזר, הכולל תווים מוזיקליים.\"},{\"location\":\"Paragraph beginning “The group was consistently nonresistant”\",\"severity\":\"minor\",\"source_quote\":\"one of the rare colonial-period print shops\",\"suggested_fix\":\"אחד מבתי הדפוס הנדירים של התקופה הקולוניאלית\",\"translation_quote\":\"אחת מבתי הדפוס הנדירים של התקופה הקולוניאלית\"}],\"findings_complete\":true,\"passed\":true,\"score\":98}",
+    "content_bytes": 885,
+    "content_evidence_truncated": false,
+    "content_sha256": "d6e87598d9f3568c803759158b308a63a6fe959a935e03c9b14cf7240a1a54fa",
+    "finish_reason": "stop",
+    "model": "gpt-6-luna",
+    "outcome": "structured_response",
+    "provider_failure": null,
+    "usage": {
+      "completion_tokens": 899,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 693,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 10261,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 9158,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 11160
+    }
+  },
+  "review_attempts": 2,
+  "stage": "review2",
+  "translation_attempts": 2
+}

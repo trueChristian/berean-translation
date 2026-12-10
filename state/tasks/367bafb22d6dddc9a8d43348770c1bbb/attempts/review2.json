@@ -1,0 +1,32 @@
+{
+  "received_at": "2026-12-10T08:25:00+00:00",
+  "response": {
+    "content": "{\"findings\":[{\"location\":\"الفقرة الأخيرة، الجملة الثانية\",\"severity\":\"major\",\"source_quote\":\"We have enough insincere people in the church\",\"suggested_fix\":\"لدينا ما يكفي من الناس غير الصادقين في الكنيسة\",\"translation_quote\":\"لدينا ما يكفي من غير المخلصين في الكنيسة\"}],\"findings_complete\":true,\"passed\":false,\"score\":93}",
+    "content_bytes": 419,
+    "content_evidence_truncated": false,
+    "content_sha256": "d407e19c460cb5594cba71308ee55d847fa6884fcf0616ebcb6bb65ccfcf3391",
+    "finish_reason": "stop",
+    "model": "gpt-6-luna",
+    "outcome": "structured_response",
+    "provider_failure": null,
+    "usage": {
+      "completion_tokens": 813,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 709,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 6958,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 5855,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 7771
+    }
+  },
+  "review_attempts": 2,
+  "stage": "review2",
+  "translation_attempts": 2
+}

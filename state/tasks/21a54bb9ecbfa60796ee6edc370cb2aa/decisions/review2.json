@@ -1,0 +1,21 @@
+{
+  "findings": [
+    {
+      "location": "শিরোনাম, সংশ্লিষ্ট উপশিরোনামগুলো এবং পুরো নিবন্ধে “whole foods” শব্দবন্ধের অনুবাদ",
+      "severity": "major",
+      "source_quote": "“Whole Foods” and “Whole foods include meat, vegetables, fruits, and grains. The idea is simply that they have minimal amounts of processing. If they are preserved through canning or freezing, it is without additives.”",
+      "suggested_fix": "“whole foods”-এর জন্য ধারাবাহিকভাবে “পূর্ণাঙ্গ খাবার” (বা সমতুল্য এমন শব্দবন্ধ যা ‘অপ্রক্রিয়াজাত’ বোঝায় না) ব্যবহার করুন। সংজ্ঞায় বলা হয়েছে, এসব খাবার ন্যূনতম প্রক্রিয়াজাত হতে পারে এবং কৌটাজাত বা হিমায়িতও হতে পারে—তাই এগুলোকে পুরো নিবন্ধে “অপ্রক্রিয়াজাত” বলা মূল ধারণাটিকে ভুলভাবে সীমিত করে।",
+      "translation_quote": "“অপ্রক্রিয়াজাত পূর্ণাঙ্গ খাবার”; যেমন, “অপ্রক্রিয়াজাত পূর্ণাঙ্গ খাবারের মধ্যে রয়েছে মাংস, শাকসবজি, ফল ও শস্য” এবং শিরোনাম “অপ্রক্রিয়াজাত পূর্ণাঙ্গ খাবার”"
+    },
+    {
+      "location": "“Whole Foods Help with Weight” অংশের প্রথম অনুচ্ছেদ",
+      "severity": "minor",
+      "source_quote": "“Even though fruit has natural sugar in it, it has fewer calories.”",
+      "suggested_fix": "“ফলে প্রাকৃতিক চিনি থাকলেও, তাতে ক্যালরি কম।”",
+      "translation_quote": "“ফলে ফলে প্রাকৃতিক চিনি থাকলেও, তাতে ক্যালরি কম।”"
+    }
+  ],
+  "outcome": "quality_rejection",
+  "reason": null,
+  "stage": "review2"
+}

@@ -1,0 +1,38 @@
+{
+  "provenance": {
+    "model": "gpt-6-luna",
+    "request_id": "e29cf38c-b401-4160-af8e-9bf67b37e64d",
+    "response_id": "chatcmpl-EtTYUiyXnhasMu5nDPXha5bMWM9VU",
+    "usage": {
+      "completion_tokens": 646,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 483,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 6734,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 5631,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 7380
+    }
+  },
+  "received_at": "2026-12-10T08:25:29+00:00",
+  "result": {
+    "findings": [
+      {
+        "location": "HTML, paragraph beginning «Hvor langmodig vår Gud må være»",
+        "severity": "major",
+        "source_quote": "“an ungodly deal that traded rich farmland and freedom from army enlistment for the Mennonite’s commitment not to evangelize!”",
+        "suggested_fix": "«en ugudelig avtale der mennonittene forpliktet seg til ikke å evangelisere i bytte mot rik jordbruksjord og fritak fra militærtjeneste»",
+        "translation_quote": "«en ugudelig avtale der de byttet bort evangelisering mot rik jordbruksjord og fritak fra militærtjeneste»"
+      }
+    ],
+    "findings_complete": true,
+    "passed": false,
+    "score": 92
+  }
+}

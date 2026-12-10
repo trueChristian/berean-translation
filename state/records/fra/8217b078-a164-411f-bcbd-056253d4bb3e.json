@@ -7,9 +7,32 @@
       "event": "automatic_requested",
       "previous_task": null,
       "task": "aa7b06a3e5a3201a00bf785c60de650a"
+    },
+    {
+      "at": "2026-12-10T08:25:18+00:00",
+      "event": "complete",
+      "reason": null,
+      "task": "aa7b06a3e5a3201a00bf785c60de650a"
     }
   ],
   "language": "fra",
   "latest_task": "aa7b06a3e5a3201a00bf785c60de650a",
-  "published": null
+  "published": {
+    "html_path": "content/fra/articles/8217b078-a164-411f-bcbd-056253d4bb3e.html",
+    "html_sha256": "bc3cce40fd1c83cd93458c81b7599e9cffd23277154e090f36b9cd2532b2879c",
+    "human_review": null,
+    "human_reviewed": false,
+    "issue_id": "e0ce36a8-9040-4c54-94ea-6db6d0dcd0b7",
+    "metadata_path": "content/fra/articles/8217b078-a164-411f-bcbd-056253d4bb3e.json",
+    "metadata_sha256": "ab31aef1d61f979aa4c6b2a7118e9715a7f20c6e1d62bbf9d679be6ea6d9e714",
+    "model": "gpt-6-luna",
+    "notice_html": "<aside class=\"translation-notice\" data-translation-notice=\"ai\" lang=\"fr\" dir=\"ltr\" role=\"note\">\n  <p>Cet article a été traduit par intelligence artificielle avec OpenAI (modèle : gpt-6-luna) et n’a pas encore fait l’objet d’une révision humaine. Le texte original anglais fait autorité. En cas de doute sur le sens, veuillez consulter l’original anglais. <a href=\"/en/articles/8217b078-a164-411f-bcbd-056253d4bb3e/\" data-source-article-id=\"8217b078-a164-411f-bcbd-056253d4bb3e\" hreflang=\"en\">Original anglais</a></p>\n</aside>",
+    "published_at": "2026-12-10T08:25:18+00:00",
+    "quality_score": 98,
+    "review_model": "gpt-6-luna",
+    "source_revision": "ccefc5a5c3d79409cc78319f94b5490718d30670",
+    "source_snapshot": "state/sources/8775977bf11b150a358658b5f6d37e8c3e063a29819b777bf4576449a883ded7.json",
+    "task": "aa7b06a3e5a3201a00bf785c60de650a",
+    "translation_key": "caca62c207853f6f3d61d0a4efbfa3bf54676601f4544a53646d94ad313897ab"
+  }
 }

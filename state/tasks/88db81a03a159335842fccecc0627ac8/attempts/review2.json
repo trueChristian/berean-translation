@@ -1,0 +1,32 @@
+{
+  "received_at": "2026-12-10T08:25:12+00:00",
+  "response": {
+    "content": "{\"findings\":[{\"location\":\"title\",\"severity\":\"minor\",\"source_quote\":\"The True Way of Turning to God\",\"suggested_fix\":\"Den sanna vägen att vända sig till Gud\",\"translation_quote\":\"Den sanna vägen till Gud\"},{\"location\":\"Sista stycket\",\"severity\":\"minor\",\"source_quote\":\"is rejected as gross enthusiasm\",\"suggested_fix\":\"förkastas som grov svärmiskt entusiasm → förkastas som grov svärmiskt svärmeri\",\"translation_quote\":\"förkastas ... som grov svärmiskt entusiasm\"}],\"findings_complete\":true,\"passed\":true,\"score\":97}",
+    "content_bytes": 527,
+    "content_evidence_truncated": false,
+    "content_sha256": "148fbc8b1923c5b40d522b96f936122e9d9b88ebfcaebaf264add752e6dafc21",
+    "finish_reason": "stop",
+    "model": "gpt-6-luna",
+    "outcome": "structured_response",
+    "provider_failure": null,
+    "usage": {
+      "completion_tokens": 534,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 387,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 5342,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 4239,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 5876
+    }
+  },
+  "review_attempts": 2,
+  "stage": "review2",
+  "translation_attempts": 2
+}

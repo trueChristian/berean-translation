@@ -1,0 +1,14 @@
+{
+  "findings": [
+    {
+      "location": "پاراگراف 11",
+      "severity": "major",
+      "source_quote": "In 1869, he completed his schooling",
+      "suggested_fix": "1869ء میں اُنہوں نے اپنی تعلیم مکمل کی",
+      "translation_quote": "1869ء میں اُنہوں نے اپنی ابتدائی تعلیم مکمل کی"
+    }
+  ],
+  "outcome": "not_ready",
+  "reason": "Final review failed; a recovery continuation must pass admission",
+  "stage": "terminal"
+}

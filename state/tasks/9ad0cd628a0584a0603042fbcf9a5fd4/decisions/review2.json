@@ -1,0 +1,14 @@
+{
+  "findings": [
+    {
+      "location": "Paragraph under “Why It’s Perceived as a Disorder”",
+      "severity": "major",
+      "source_quote": "When touched in his heart by the Love of God, this child who tends toward aloofness may learn and experience the deep bonds of love.",
+      "suggested_fix": "Replace «وعندما يمسّ محبة الله قلب هذا الطفل» with «وعندما تمسّ محبةُ الله قلبَ هذا الطفل» so God’s love is the thing touching the child’s heart.",
+      "translation_quote": "وعندما يمسّ محبة الله قلب هذا الطفل الذي يميل إلى الجفاء، فقد يتعلم ويختبر روابط المحبة العميقة."
+    }
+  ],
+  "outcome": "quality_rejection",
+  "reason": null,
+  "stage": "review2"
+}

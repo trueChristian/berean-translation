@@ -1,0 +1,21 @@
+{
+  "findings": [
+    {
+      "location": "L’obéissance joyeuse, citation du courriel",
+      "severity": "minor",
+      "source_quote": "“all the baby clothes our son has grown out of”",
+      "suggested_fix": "Remplacer par « tous les vêtements de bébé que notre fils avait cessé de porter » (ou une formulation équivalente).",
+      "translation_quote": "« tous les vêtements de bébé dont notre fils avait grandi »"
+    },
+    {
+      "location": "Progresser ?, paragraphe sur les églises plaines",
+      "severity": "minor",
+      "source_quote": "“in our Plain churches”",
+      "suggested_fix": "Remplacer « nos Églises plaines » par une formulation française intelligible dans ce contexte, par exemple « nos Églises anabaptistes traditionalistes ».",
+      "translation_quote": "« dans nos Églises plaines »"
+    }
+  ],
+  "outcome": "quality_pass",
+  "reason": null,
+  "stage": "review2"
+}

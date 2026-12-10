@@ -1,0 +1,14 @@
+{
+  "findings": [
+    {
+      "location": "Part 1, paragraph beginning “What if I had gotten what I had wanted?”",
+      "severity": "major",
+      "source_quote": "“I would a thousand times rather be in my shoes than in hers!”",
+      "suggested_fix": "Replace with: ”میں ہزار بار اس کی جگہ کے بجائے اپنی جگہ ہونا پسند کرتی!“",
+      "translation_quote": "”میں ہزار بار اس کی جگہ اپنی جگہ رہنا پسند کرتی!“"
+    }
+  ],
+  "outcome": "not_ready",
+  "reason": "Final review failed; a recovery continuation must pass admission",
+  "stage": "terminal"
+}

@@ -1,0 +1,32 @@
+{
+  "received_at": "2026-12-10T08:25:28+00:00",
+  "response": {
+    "content": "{\"findings\":[{\"location\":\"A prophet like unto Moses, paragraph after Deuteronomy 34:9-12 quotation\",\"severity\":\"major\",\"source_quote\":\"We see that the author knows about Joshua, but then goes right on to say that Joshua was not equal to Moses.\",\"suggested_fix\":\"We zien dat de schrijver weet van Jozua, maar vervolgens meteen zegt dat Jozua niet gelijk was aan Mozes.\",\"translation_quote\":\"We zien dat de schrijver van Jozua weet, maar vervolgens meteen zegt dat Jozua niet gelijk was aan Mozes.\"},{\"location\":\"The problem, paragraph beginning “But … God knew”\",\"severity\":\"major\",\"source_quote\":\"The rescue was to occur later on in history, but God submitted man in hope\",\"suggested_fix\":\"De redding zou later in de geschiedenis plaatsvinden, maar God onderwierp de mens in hoop\",\"translation_quote\":\"De redding zou later in de geschiedenis plaatsvinden, maar God stelde de mens in hoop onder\"}],\"findings_complete\":true,\"passed\":false,\"score\":91}",
+    "content_bytes": 954,
+    "content_evidence_truncated": false,
+    "content_sha256": "29b829e365e64646d31c7a693c472d6f14d1c0e2775e4a5143a11ab3fabb9c7f",
+    "finish_reason": "stop",
+    "model": "gpt-6-luna",
+    "outcome": "structured_response",
+    "provider_failure": null,
+    "usage": {
+      "completion_tokens": 848,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 613,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 17041,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 15938,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 17889
+    }
+  },
+  "review_attempts": 1,
+  "stage": "review2",
+  "translation_attempts": 2
+}

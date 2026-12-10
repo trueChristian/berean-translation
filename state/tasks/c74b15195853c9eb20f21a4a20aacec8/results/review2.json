@@ -1,0 +1,38 @@
+{
+  "provenance": {
+    "model": "gpt-6-luna",
+    "request_id": "a58597c4-648d-4f60-8bf2-dc7b0ae80191",
+    "response_id": "chatcmpl-EtTYQWMTSyjj8EfBW8rx4BIM8J7J0",
+    "usage": {
+      "completion_tokens": 981,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 876,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 3626,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 2523,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 4607
+    }
+  },
+  "received_at": "2026-12-10T08:25:23+00:00",
+  "result": {
+    "findings": [
+      {
+        "location": "Ποίημα, στροφή 12",
+        "severity": "minor",
+        "source_quote": "no storms or strife",
+        "suggested_fix": "«καμιά θύελλα, καμιά διαμάχη»",
+        "translation_quote": "καμιά θύελλα, καμιά σύγκρουση"
+      }
+    ],
+    "findings_complete": true,
+    "passed": true,
+    "score": 98
+  }
+}

@@ -1,0 +1,38 @@
+{
+  "provenance": {
+    "model": "gpt-6-luna",
+    "request_id": "f3285d9f-9ad8-4e75-a0fc-ddd1abebb873",
+    "response_id": "chatcmpl-EtTYNRgIezRZlxjWfzBheoukBkYiu",
+    "usage": {
+      "completion_tokens": 997,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 788,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 10518,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 9415,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 11515
+    }
+  },
+  "received_at": "2026-12-10T08:25:24+00:00",
+  "result": {
+    "findings": [
+      {
+        "location": "Абзац, начинающийся «Сначала я хочу обратиться…»",
+        "severity": "major",
+        "source_quote": "“If you lack a spiritual authority in your life, I encourage you to pray about it, seek the Lord, and find one.”",
+        "suggested_fix": "«Если в вашей жизни нет духовного авторитета, я призываю вас молиться об этом, искать Господа и найти такого человека». Далее: «Найдите духовного авторитета, которому сможете подчиниться и у которого сможете искать совета».",
+        "translation_quote": "«Если в вашей жизни нет духовного наставника, я призываю вас молиться об этом, искать Господа и найти такого наставника»; «Найдите духовного наставника, которому сможете подчиниться и у которого сможете искать совета»."
+      }
+    ],
+    "findings_complete": true,
+    "passed": false,
+    "score": 93
+  }
+}

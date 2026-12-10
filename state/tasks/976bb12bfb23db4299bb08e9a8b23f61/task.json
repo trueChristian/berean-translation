@@ -5,7 +5,6 @@
   "autonomous_recovery": false,
   "base_html_sha256": null,
   "base_metadata_sha256": null,
-  "batch": "00b52d61c52d419a89ab9e0c87359c8d",
   "campaign": "auto-725977ced2a7c5eebc4bb0c3fc8f43fbb49aa118d9149281493c80181b690ca7",
   "created_at": "2026-12-04T11:24:17+00:00",
   "events": [
@@ -68,25 +67,31 @@
         },
         "total_tokens": 6365
       }
+    },
+    {
+      "model": "gpt-6-luna",
+      "stage": "review2",
+      "usage": {
+        "completion_tokens": 439,
+        "completion_tokens_details": {
+          "accepted_prediction_tokens": 0,
+          "audio_tokens": 0,
+          "reasoning_tokens": 407,
+          "rejected_prediction_tokens": 0
+        },
+        "prompt_tokens": 4516,
+        "prompt_tokens_details": {
+          "audio_tokens": 0,
+          "cache_write_tokens": 3413,
+          "cached_tokens": 1100
+        },
+        "total_tokens": 4955
+      }
     }
   ],
   "failure_kind": "structured_response",
-  "findings": [
-    {
-      "location": "HTML list, Psalm 27:5 quotation",
-      "severity": "major",
-      "source_quote": "“In the time of trouble He shall hide me in His pavilion; in the secret of his tabernacle shall he hide me.”",
-      "suggested_fix": "将第一分句改为“我遭遇患难时，他必把我藏在他的亭子里；在他帐幕的隐密处把我藏起来。”，保留“亭子里”这一意象。",
-      "translation_quote": "“我遭遇患难，他必暗暗地保守我；在他帐幕的隐密处把我藏起来。”"
-    },
-    {
-      "location": "第二张图片的 alt 文本",
-      "severity": "minor",
-      "source_quote": "A hen sitting with chicks on a nest",
-      "suggested_fix": "改为“母鸡坐在巢上，陪着小鸡”。",
-      "translation_quote": "母鸡与 nest 上的小鸡待在一起"
-    }
-  ],
+  "findings": [],
+  "finished_at": "2026-12-10T08:25:15+00:00",
   "id": "976bb12bfb23db4299bb08e9a8b23f61",
   "issue_id": "e4a7fc78-9aac-5bb1-9566-12c2a6c03eff",
   "language": "cmn",
@@ -175,7 +180,7 @@
     }
   },
   "protected": false,
-  "quality_score": 92,
+  "quality_score": 100,
   "rejection_reason": "Audit the full candidate against the authoritative English and substantiate each finding",
   "review_attempts": 2,
   "review_model": "gpt-6-luna",
@@ -195,7 +200,7 @@
     "total_reserved_usd": 0.087445,
     "version": 1
   },
-  "status": "in_batch",
+  "status": "complete",
   "translation_attempts": 2,
   "translation_key": "bbdca49608c4cac66fec2e51f6f2fdba2c100e777f9f8acb35f98506f6a62069",
   "translation_model_actual": "gpt-6-luna"

@@ -1,0 +1,38 @@
+{
+  "provenance": {
+    "model": "gpt-6-luna",
+    "request_id": "60d929e0-7b01-4429-9f5c-a45642bb417e",
+    "response_id": "chatcmpl-EtTYwx69i1s7CWdlNKz1424VVO5MC",
+    "usage": {
+      "completion_tokens": 943,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 815,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 16292,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 15189,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 17235
+    }
+  },
+  "received_at": "2026-12-10T08:25:27+00:00",
+  "result": {
+    "findings": [
+      {
+        "location": "Абзац с письмом Эмми Арнольд",
+        "severity": "minor",
+        "source_quote": "“Better hookworm, than hooked cross (swastika).”",
+        "suggested_fix": "«Лучше анкилостомы, чем креста с крючком (свастикой)».",
+        "translation_quote": "«Лучше анкилостомы, чем зацепиться за крест со свастикой»."
+      }
+    ],
+    "findings_complete": true,
+    "passed": true,
+    "score": 97
+  }
+}

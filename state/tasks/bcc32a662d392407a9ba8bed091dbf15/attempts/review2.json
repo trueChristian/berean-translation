@@ -1,0 +1,32 @@
+{
+  "received_at": "2026-12-10T08:25:21+00:00",
+  "response": {
+    "content": "{\"findings\":[{\"location\":\"Lead paragraph\",\"severity\":\"minor\",\"source_quote\":\"“Also privileged to go with them was Joel Gingrich.”\",\"suggested_fix\":\"وكان من الذين تشرّفوا بالرحيل معهم جويل غينغريتش.\",\"translation_quote\":\"“وكان جويل غينغريتش محظوظًا أيضًا بالرحيل معهم.”\"}],\"findings_complete\":true,\"passed\":true,\"score\":99}",
+    "content_bytes": 410,
+    "content_evidence_truncated": false,
+    "content_sha256": "50ee4c616413bb09f612554d5d2b94369ca429d044d86e968cd93b982d13b794",
+    "finish_reason": "stop",
+    "model": "gpt-6-luna",
+    "outcome": "structured_response",
+    "provider_failure": null,
+    "usage": {
+      "completion_tokens": 768,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 657,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 3919,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 2816,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 4687
+    }
+  },
+  "review_attempts": 2,
+  "stage": "review2",
+  "translation_attempts": 2
+}

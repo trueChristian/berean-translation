@@ -1,0 +1,38 @@
+{
+  "provenance": {
+    "model": "gpt-6-luna",
+    "request_id": "4d542c4e-1e69-47a9-8762-6809e3853670",
+    "response_id": "chatcmpl-EtTYyz1zlucvQLWb60rtqcPL9U1FU",
+    "usage": {
+      "completion_tokens": 762,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 631,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 6844,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 5741,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 7606
+    }
+  },
+  "received_at": "2026-12-10T08:25:16+00:00",
+  "result": {
+    "findings": [
+      {
+        "location": "HTML, kutipan di bawah judul “Membandingkan Diri”",
+        "severity": "major",
+        "source_quote": "but they measuring themselves by themselves, and comparing themselves among themselves",
+        "suggested_fix": "Ganti bagian tersebut menjadi: “tetapi mereka mengukur diri dengan diri sendiri dan membandingkan diri di antara mereka sendiri”",
+        "translation_quote": "tetapi ketika mereka mengukur diri dengan diri sendiri dan membandingkan diri dengan diri sendiri"
+      }
+    ],
+    "findings_complete": true,
+    "passed": false,
+    "score": 94
+  }
+}

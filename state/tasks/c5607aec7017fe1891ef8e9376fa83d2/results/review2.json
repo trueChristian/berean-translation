@@ -1,0 +1,38 @@
+{
+  "provenance": {
+    "model": "gpt-6-luna",
+    "request_id": "468bec61-d960-4230-823a-84fa5f1cd309",
+    "response_id": "chatcmpl-EtTYPt1K904ZNLMk9QfipegmdVnyH",
+    "usage": {
+      "completion_tokens": 856,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 753,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 2554,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 1451,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 3410
+    }
+  },
+  "received_at": "2026-12-10T08:25:22+00:00",
+  "result": {
+    "findings": [
+      {
+        "location": "Strophe 3, quatrième vers",
+        "severity": "minor",
+        "source_quote": "Chosen for a special purpose, being for His work prepared.",
+        "suggested_fix": "Choisie pour un dessein particulier, préparée pour Son œuvre.",
+        "translation_quote": "Choisi pour un dessein particulier, préparé à Son œuvre."
+      }
+    ],
+    "findings_complete": true,
+    "passed": true,
+    "score": 98
+  }
+}

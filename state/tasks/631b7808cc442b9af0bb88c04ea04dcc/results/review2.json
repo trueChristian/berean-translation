@@ -1,0 +1,45 @@
+{
+  "provenance": {
+    "model": "gpt-6-luna",
+    "request_id": "0bd8a13b-bfef-4a48-aeb6-4b892ba4a94e",
+    "response_id": "chatcmpl-EtTYPa4zlOZaDYHAS4Hl1P3X1Edmt",
+    "usage": {
+      "completion_tokens": 891,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 701,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 7207,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 6104,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 8098
+    }
+  },
+  "received_at": "2026-12-10T08:25:06+00:00",
+  "result": {
+    "findings": [
+      {
+        "location": "Section 4, paragraph 2",
+        "severity": "minor",
+        "source_quote": "“we were rarely without someone extra in our home”",
+        "suggested_fix": "Change to “meestal was daar iemand ekstra in ons huis” to express that there was usually someone extra in the home.",
+        "translation_quote": "“daar was selde nie iemand ekstra in ons huis nie”"
+      },
+      {
+        "location": "Section 5, quoted passage",
+        "severity": "minor",
+        "source_quote": "“clean out my pantry”",
+        "suggested_fix": "Change “my spens uit te pak” to “my spens uit te ruim” or “my spens skoon te maak” to convey clearing or cleaning out the pantry.",
+        "translation_quote": "“my spens uit te pak”"
+      }
+    ],
+    "findings_complete": true,
+    "passed": true,
+    "score": 98
+  }
+}

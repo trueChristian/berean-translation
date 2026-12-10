@@ -1,0 +1,38 @@
+{
+  "provenance": {
+    "model": "gpt-6-luna",
+    "request_id": "ae9214a8-5854-4eff-9894-b17ac83553b4",
+    "response_id": "chatcmpl-EtTYubPZXw7ERoIaYHSVEsqeYE8QM",
+    "usage": {
+      "completion_tokens": 759,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 678,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 7550,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 6447,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 8309
+    }
+  },
+  "received_at": "2026-12-10T08:25:27+00:00",
+  "result": {
+    "findings": [
+      {
+        "location": "title",
+        "severity": "minor",
+        "source_quote": "Working the Fields",
+        "suggested_fix": "ক্ষেতের ফসল কাটার কাজে নিয়োজিত",
+        "translation_quote": "ক্ষেতের কাজে নিয়োজিত"
+      }
+    ],
+    "findings_complete": true,
+    "passed": true,
+    "score": 99
+  }
+}

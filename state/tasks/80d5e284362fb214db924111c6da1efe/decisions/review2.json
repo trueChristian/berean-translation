@@ -1,0 +1,14 @@
+{
+  "findings": [
+    {
+      "location": "Lucas 16, citação sobre o administrador injusto",
+      "severity": "major",
+      "source_quote": "“Make to yourselves friends of the mammon of unrighteousness; that, when ye fail, they may receive you into everlasting habitations.”",
+      "suggested_fix": "Substitua “quando falhardes” por “quando morrerdes” para transmitir o sentido de “when ye fail” neste contexto.",
+      "translation_quote": "“fazei amigos com as riquezas injustas, para que, quando falhardes, vos recebam nas moradas eternas.”"
+    }
+  ],
+  "outcome": "quality_rejection",
+  "reason": null,
+  "stage": "review2"
+}

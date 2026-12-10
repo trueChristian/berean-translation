@@ -1,0 +1,35 @@
+{
+  "findings": [
+    {
+      "location": "Article body, paragraph beginning “Om du saknar en andlig auktoritet”",
+      "severity": "minor",
+      "source_quote": "“I encourage you to pray about it”",
+      "suggested_fix": "Ändra ”be om saken” till ”be över saken” eller ”be om vägledning i bön”.",
+      "translation_quote": "“uppmuntrar jag dig att be om saken”"
+    },
+    {
+      "location": "Article body, paragraph beginning “Du kanske bor hemma hos dina föräldrar”",
+      "severity": "minor",
+      "source_quote": "“there may be an issue in your heart”",
+      "suggested_fix": "Ändra ”en fråga i ditt hjärta” till exempelvis ”ett problem i ditt hjärta”.",
+      "translation_quote": "“det kan finnas en fråga i ditt hjärta”"
+    },
+    {
+      "location": "Article body, paragraph beginning “Ordet hjärta har flera betydelser”",
+      "severity": "minor",
+      "source_quote": "“Young person, my plea is”",
+      "suggested_fix": "Ändra ”Unga människa” till ”Du som är ung” eller ”Unga människor”.",
+      "translation_quote": "“Unga människa, min vädjan är”"
+    },
+    {
+      "location": "Article body, paragraph beginning “Den första definitionen av fostran”",
+      "severity": "minor",
+      "source_quote": "“spend time and soul money on getting instruction”",
+      "suggested_fix": "Ersätt det oidiomatiska ”tid och själspengar” med exempelvis ”lägga tid och kraft på att få vägledning”.",
+      "translation_quote": "“lägga tid och själspengar på att få fostran”"
+    }
+  ],
+  "outcome": "complete",
+  "reason": null,
+  "stage": "terminal"
+}

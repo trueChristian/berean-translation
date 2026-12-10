@@ -1,0 +1,32 @@
+{
+  "received_at": "2026-12-10T08:25:20+00:00",
+  "response": {
+    "content": "{\"findings\":[{\"location\":\"Lesson 2, second question\",\"severity\":\"minor\",\"source_quote\":\"What affect did losing these applications have on the communities?\",\"suggested_fix\":\"כיצד השפיע אובדן היישומים האלה על הקהילות?\",\"translation_quote\":\"כיצד השפיעה על הקהילות אובדן היישומים האלה?\"}],\"findings_complete\":true,\"passed\":true,\"score\":99}",
+    "content_bytes": 406,
+    "content_evidence_truncated": false,
+    "content_sha256": "690ff68f127f895d1c1049731e33134abc91b086902e4af1acce8e009bf14235",
+    "finish_reason": "stop",
+    "model": "gpt-6-luna",
+    "outcome": "structured_response",
+    "provider_failure": null,
+    "usage": {
+      "completion_tokens": 789,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 679,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 9404,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 8301,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 10193
+    }
+  },
+  "review_attempts": 2,
+  "stage": "review2",
+  "translation_attempts": 2
+}

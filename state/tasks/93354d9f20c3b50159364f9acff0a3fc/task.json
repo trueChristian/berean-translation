@@ -5,7 +5,6 @@
   "autonomous_recovery": false,
   "base_html_sha256": null,
   "base_metadata_sha256": null,
-  "batch": "00b52d61c52d419a89ab9e0c87359c8d",
   "campaign": "auto-725977ced2a7c5eebc4bb0c3fc8f43fbb49aa118d9149281493c80181b690ca7",
   "created_at": "2026-12-04T11:24:16+00:00",
   "events": [
@@ -68,39 +67,40 @@
         },
         "total_tokens": 11055
       }
+    },
+    {
+      "model": "gpt-6-luna",
+      "stage": "review2",
+      "usage": {
+        "completion_tokens": 816,
+        "completion_tokens_details": {
+          "accepted_prediction_tokens": 0,
+          "audio_tokens": 0,
+          "reasoning_tokens": 661,
+          "rejected_prediction_tokens": 0
+        },
+        "prompt_tokens": 7292,
+        "prompt_tokens_details": {
+          "audio_tokens": 0,
+          "cache_write_tokens": 6189,
+          "cached_tokens": 1100
+        },
+        "total_tokens": 8108
+      }
     }
   ],
-  "failure_kind": "structured_response",
+  "failure": "Final review failed; a recovery continuation must pass admission",
+  "failure_kind": "quality_rejection",
   "findings": [
     {
-      "location": "title",
+      "location": "Paragraph quoting Acts 17:6",
       "severity": "major",
-      "source_quote": "The Inconvenient Revival",
-      "suggested_fix": "Uamsho Unaosumbua",
-      "translation_quote": "Uamsho Usiofaa"
-    },
-    {
-      "location": "Paragraph beginning “As the church leaders discussed who should preach...”",
-      "severity": "major",
-      "source_quote": "“If we truly seek the Lord for revival and take the condition of our churches seriously, we will become desperate.”",
-      "suggested_fix": "“Tukimtafuta Bwana kwa dhati ili apate kuleta uamsho na tukichukulia kwa uzito hali ya makanisa yetu, tutakuwa na hamu kubwa ya uamsho.”",
-      "translation_quote": "“Tukimtafuta Bwana kwa dhati ili apate kuleta uamsho na tukichukulia kwa uzito hali ya makanisa yetu, tutakata tamaa.”"
-    },
-    {
-      "location": "Paragraph beginning “The American church has been deceived...”",
-      "severity": "major",
-      "source_quote": "“Pray for a man of God who will come and sacrifice his reputation and ego...”",
-      "suggested_fix": "“Ombeni Mungu amlete mtu wake atakayehatarisha sifa yake na kujikana majivuno yake, na kuhubiri ukweli kuhusu hali ya makanisa yetu.”",
-      "translation_quote": "“Ombeni Mungu amlete mtu wake atakayejitoa mhanga kwa ajili ya sifa na majivuno yake, na kuhubiri ukweli kuhusu hali ya makanisa yetu.”"
-    },
-    {
-      "location": "Paragraph beginning “As I pastored the church in Haiti...”",
-      "severity": "major",
-      "source_quote": "“If you’re not tired of your sin and want to walk away from it forever, you can’t return.”",
-      "suggested_fix": "“Ikiwa hujachoshwa na dhambi yako na unataka kuiacha milele, huwezi kurudi.”",
-      "translation_quote": "“Ikiwa hujachoshwa na dhambi yako na hutaki kuiacha milele, huwezi kurudi.”"
+      "source_quote": "“And when they found them not, they drew Jason and certain brethren unto the rulers of the city”",
+      "suggested_fix": "Change “Nao walipokosa kuwakaribia” to “Nao walipokosa kuwaona” so it conveys that they could not find them, rather than that they could not approach them.",
+      "translation_quote": "“Nao walipokosa kuwakaribia, wakamkokota Yasoni na ndugu wengine mbele ya watawala wa mji”"
     }
   ],
+  "finished_at": "2026-12-10T08:25:14+00:00",
   "id": "93354d9f20c3b50159364f9acff0a3fc",
   "issue_id": "e0ce36a8-9040-4c54-94ea-6db6d0dcd0b7",
   "language": "swa",
@@ -189,7 +189,7 @@
     }
   },
   "protected": false,
-  "quality_score": 84,
+  "quality_score": 94,
   "rejection_reason": "Audit the full candidate against the authoritative English and substantiate each finding",
   "review_attempts": 2,
   "review_model": "gpt-6-luna",
@@ -209,7 +209,7 @@
     "total_reserved_usd": 0.089094,
     "version": 1
   },
-  "status": "in_batch",
+  "status": "not_ready",
   "translation_attempts": 2,
   "translation_key": "caca62c207853f6f3d61d0a4efbfa3bf54676601f4544a53646d94ad313897ab",
   "translation_model_actual": "gpt-6-luna"

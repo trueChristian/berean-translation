@@ -5,7 +5,6 @@
   "autonomous_recovery": false,
   "base_html_sha256": null,
   "base_metadata_sha256": null,
-  "batch": "00b52d61c52d419a89ab9e0c87359c8d",
   "campaign": "auto-725977ced2a7c5eebc4bb0c3fc8f43fbb49aa118d9149281493c80181b690ca7",
   "created_at": "2026-12-04T11:24:16+00:00",
   "events": [
@@ -68,18 +67,39 @@
         },
         "total_tokens": 19654
       }
+    },
+    {
+      "model": "gpt-6-luna",
+      "stage": "review2",
+      "usage": {
+        "completion_tokens": 765,
+        "completion_tokens_details": {
+          "accepted_prediction_tokens": 0,
+          "audio_tokens": 0,
+          "reasoning_tokens": 615,
+          "rejected_prediction_tokens": 0
+        },
+        "prompt_tokens": 12662,
+        "prompt_tokens_details": {
+          "audio_tokens": 0,
+          "cache_write_tokens": 11559,
+          "cached_tokens": 1100
+        },
+        "total_tokens": 13427
+      }
     }
   ],
   "failure_kind": "structured_response",
   "findings": [
     {
-      "location": "Title and article, especially opening paragraph and the sentence “if you want the blessing…”",
-      "severity": "major",
-      "source_quote": "“A Christ-centered Courtship”; “a series of messages on godly courtship”; “the blessing of a Christ-centered courtship”",
-      "suggested_fix": "Use a Greek expression that conveys an intentional relationship process directed toward finding a life partner, rather than flirtation—for example, «γνωριμία με σκοπό τον γάμο» where the context supports it. Apply consistently to the title and relevant occurrences in the article.",
-      "translation_quote": "«Μια ερωτοτροπία με επίκεντρο τον Χριστό»; «θεάρεστη ερωτοτροπία»; «μιας ερωτοτροπίας με επίκεντρο τον Χριστό»"
+      "location": "Paragraph beginning «Το Παροιμίες 23:22–26»",
+      "severity": "minor",
+      "source_quote": "Proverbs 23:22–26 will be the text for the rest of this article:",
+      "suggested_fix": "Οι Παροιμίες 23:22–26 θα είναι το κείμενο για το υπόλοιπο αυτού του άρθρου:",
+      "translation_quote": "Το Παροιμίες 23:22–26 θα είναι το κείμενο για το υπόλοιπο αυτού του άρθρου:"
     }
   ],
+  "finished_at": "2026-12-10T08:24:57+00:00",
   "id": "1db067feadcacc0cbb614103d1d1485f",
   "issue_id": "e0ce36a8-9040-4c54-94ea-6db6d0dcd0b7",
   "language": "ell",
@@ -168,7 +188,7 @@
     }
   },
   "protected": false,
-  "quality_score": 94,
+  "quality_score": 99,
   "rejection_reason": "Audit the full candidate against the authoritative English and substantiate each finding",
   "review_attempts": 2,
   "review_model": "gpt-6-luna",
@@ -188,7 +208,7 @@
     "total_reserved_usd": 0.091184,
     "version": 1
   },
-  "status": "in_batch",
+  "status": "complete",
   "translation_attempts": 2,
   "translation_key": "af774244fbdd8ce2c252f4809af475d03627ed67e251dbf13230ba2e58845bc1",
   "translation_model_actual": "gpt-6-luna"

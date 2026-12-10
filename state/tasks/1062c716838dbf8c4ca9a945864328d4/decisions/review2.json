@@ -1,0 +1,14 @@
+{
+  "findings": [
+    {
+      "location": "Paragraph quoting the Paraguayan Mennonites’ statement",
+      "severity": "major",
+      "source_quote": "“after a long time, a government that freely and openly professes God as Creator stands at the head of the nation”",
+      "suggested_fix": "Sostituire «dopo tanto tempo, sia al governo una guida della nazione che professa liberamente e apertamente la fede in Dio come Creatore» con «dopo tanto tempo, un governo che professa liberamente e apertamente Dio come Creatore è alla guida della nazione».",
+      "translation_quote": "«dopo tanto tempo, sia al governo una guida della nazione che professa liberamente e apertamente la fede in Dio come Creatore»"
+    }
+  ],
+  "outcome": "quality_rejection",
+  "reason": null,
+  "stage": "review2"
+}

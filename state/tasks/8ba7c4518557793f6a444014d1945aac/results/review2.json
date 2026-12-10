@@ -1,0 +1,38 @@
+{
+  "provenance": {
+    "model": "gpt-6-luna",
+    "request_id": "6d1f7610-c73c-4677-90aa-7bad899709d2",
+    "response_id": "chatcmpl-EtTY36STqnvaCVADvj5KPx9zdMeZ5",
+    "usage": {
+      "completion_tokens": 601,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 461,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 1759,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 656,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 2360
+    }
+  },
+  "received_at": "2026-12-10T08:25:12+00:00",
+  "result": {
+    "findings": [
+      {
+        "location": "HTML, blockquote, second paragraph (both occurrences)",
+        "severity": "minor",
+        "source_quote": "“Christian scholarship. Christian scholarship is the Church’s prodigious invention”",
+        "suggested_fix": "Consider replacing both instances of ״המלומדות הנוצרית״ with ״המחקר האקדמי הנוצרי״ for more idiomatic contemporary Hebrew in this context.",
+        "translation_quote": "״המלומדות הנוצרית. המלומדות הנוצרית היא המצאה אדירה של הכנסייה״"
+      }
+    ],
+    "findings_complete": true,
+    "passed": true,
+    "score": 98
+  }
+}

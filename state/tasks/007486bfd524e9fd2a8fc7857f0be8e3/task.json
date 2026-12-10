@@ -5,7 +5,6 @@
   "autonomous_recovery": false,
   "base_html_sha256": null,
   "base_metadata_sha256": null,
-  "batch": "00b52d61c52d419a89ab9e0c87359c8d",
   "campaign": "auto-725977ced2a7c5eebc4bb0c3fc8f43fbb49aa118d9149281493c80181b690ca7",
   "created_at": "2026-12-04T11:24:15+00:00",
   "events": [
@@ -68,39 +67,47 @@
         },
         "total_tokens": 24128
       }
+    },
+    {
+      "model": "gpt-6-luna",
+      "stage": "review2",
+      "usage": {
+        "completion_tokens": 786,
+        "completion_tokens_details": {
+          "accepted_prediction_tokens": 0,
+          "audio_tokens": 0,
+          "reasoning_tokens": 525,
+          "rejected_prediction_tokens": 0
+        },
+        "prompt_tokens": 15968,
+        "prompt_tokens_details": {
+          "audio_tokens": 0,
+          "cache_write_tokens": 14865,
+          "cached_tokens": 1100
+        },
+        "total_tokens": 16754
+      }
     }
   ],
-  "failure_kind": "structured_response",
+  "failure": "Final review failed; a recovery continuation must pass admission",
+  "failure_kind": "quality_rejection",
   "findings": [
     {
-      "location": "Paragraph beginning “From the start of the Anabaptist movement”",
+      "location": "Image 1, alt text",
       "severity": "major",
-      "source_quote": "“the Roman Catholic theologian Franz Agricola”",
-      "suggested_fix": "“התאולוג הקתולי פרנץ אגריקולה”",
-      "translation_quote": "“התאולוג הקתולי רומן פרנץ אגריקולה”"
+      "source_quote": "“Isn’t it terrible how the Muslims make their women dress conservative while the men look like everyone else?”",
+      "suggested_fix": "Replace „המוסלמים מכריחים את נשותיהם להתלבש בצניעות” with „המוסלמים מצפים מנשותיהם להתלבש באופן שמרני” to avoid adding the explicit claim that they force them.",
+      "translation_quote": "„האין זה נורא שהמוסלמים מכריחים את נשותיהם להתלבש בצניעות, בעוד הגברים נראים כמו כולם?”"
     },
     {
-      "location": "Paragraph beginning “In 1 Timothy 2:8-10”",
-      "severity": "minor",
-      "source_quote": "“adorn, shamefacedness, and sobriety”",
-      "suggested_fix": "“להתקשט, צניעות ואיפוק”",
-      "translation_quote": "“להתקשט, בושה וצניעות, ו... מתינות”"
-    },
-    {
-      "location": "Alt text for image c830db53-56e5-4b70-8021-8471740a3aa3-2.jpg",
-      "severity": "minor",
-      "source_quote": "“Team of workhorses standing in a plowed field”",
-      "suggested_fix": "“קבוצת סוסי עבודה עומדת בשדה חרוש”",
-      "translation_quote": "“צמד סוסי עבודה עומדים בשדה חרוש”"
-    },
-    {
-      "location": "Quotation following “Gerald Heard, speaking of the ancient Greek word praos says”",
-      "severity": "minor",
-      "source_quote": "“The tamed are not the tame ...”",
-      "suggested_fix": "“המאולפים אינם סתם חיות מאולפות ...”",
-      "translation_quote": "“המאולפים אינם חסרי כוח ...”"
+      "location": "2 Corinthians 6:14–16 quotation",
+      "severity": "major",
+      "source_quote": "“And what agreement hath the temple of God with idols?”",
+      "suggested_fix": "Change „ומה הסכמה בין מקדש האלילים למקדש אלוהים?” to „ומה הסכמה בין מקדש אלוהים לאלילים?”",
+      "translation_quote": "„ומה הסכמה בין מקדש האלילים למקדש אלוהים?”"
     }
   ],
+  "finished_at": "2026-12-10T08:24:52+00:00",
   "id": "007486bfd524e9fd2a8fc7857f0be8e3",
   "issue_id": "e0397047-e2ff-4ec0-bacc-8c286b979f15",
   "language": "heb",
@@ -209,7 +216,7 @@
     "total_reserved_usd": 0.130841,
     "version": 1
   },
-  "status": "in_batch",
+  "status": "not_ready",
   "translation_attempts": 2,
   "translation_key": "48766baf36d5138ccae34130476e9a75f95c903e80d02ee2c372acd4838841d1",
   "translation_model_actual": "gpt-6-luna"

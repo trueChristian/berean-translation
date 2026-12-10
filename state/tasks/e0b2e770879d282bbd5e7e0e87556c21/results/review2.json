@@ -1,0 +1,45 @@
+{
+  "provenance": {
+    "model": "gpt-6-luna",
+    "request_id": "1540919b-1106-4687-8a2a-925734967d21",
+    "response_id": "chatcmpl-EtTYSZ0HeCE3880d1VC40YPzyQzMN",
+    "usage": {
+      "completion_tokens": 889,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 628,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 6256,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 5153,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 7145
+    }
+  },
+  "received_at": "2026-12-10T08:25:26+00:00",
+  "result": {
+    "findings": [
+      {
+        "location": "Paragraph beginning “Maono yake kuhusu ukuu”; phrase “melodia ya furaha”",
+        "severity": "minor",
+        "source_quote": "“let the melody of joy lead us sunward”",
+        "suggested_fix": "Replace “melodia ya furaha” with “melodi ya furaha” (or “wimbo wa furaha”) for standard Kiswahili.",
+        "translation_quote": "“uruhusu melodia ya furaha ituongoze kuelekea jua.”"
+      },
+      {
+        "location": "Final image alt text",
+        "severity": "minor",
+        "source_quote": "“The published four-stanza shape-note score of Joyful, Joyful, We Adore Thee”",
+        "suggested_fix": "Clarify the musical notation term, for example: “Alama ya muziki ya noti za umbo maalumu, iliyochapishwa ikiwa na beti nne za ‘Furaha, Furaha, Tunakuabudu’...”",
+        "translation_quote": "“Alama ya noti ya umbo la noti iliyochapishwa yenye beti nne ya Furaha, Furaha, Tunakuabudu...”"
+      }
+    ],
+    "findings_complete": true,
+    "passed": true,
+    "score": 97
+  }
+}

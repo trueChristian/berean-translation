@@ -1,0 +1,28 @@
+{
+  "findings": [
+    {
+      "location": "Joanne Smith testimony, paragraph beginning “Nilimkutana na Bobby”",
+      "severity": "major",
+      "source_quote": "I met Bobby when Corban was about a year old.",
+      "suggested_fix": "Nilimkutana na Bobby Corban alipokuwa na umri wa takriban mwaka mmoja.",
+      "translation_quote": "Nilimkutana na Bobby Corban alipokuwa na umri wa takriban mwaka mmoja."
+    },
+    {
+      "location": "Joanne Smith testimony, paragraph about being “saved” in her grandmother’s car",
+      "severity": "major",
+      "source_quote": "My grandma’s dear friend was in the front passenger seat—she helped “lead me to Christ.”",
+      "suggested_fix": "Rafiki mpendwa wa bibi yangu alikuwa kwenye kiti cha mbele cha abiria—alinisaidia na kuniongoza kwa Kristo.",
+      "translation_quote": "Rafiki mpendwa wa bibi yangu alikuwa kwenye kiti cha mbele cha abiria—alinisaidia “kumwelekeza kwa Kristo.”"
+    },
+    {
+      "location": "Joanne Smith testimony, paragraph about homeschooling",
+      "severity": "minor",
+      "source_quote": "I was the minority in every group we visited.",
+      "suggested_fix": "Mimi nilikuwa miongoni mwa wachache katika kila kikundi tulichotembelea.",
+      "translation_quote": "mimi nilikuwa wachache katika kila kikundi tulichotembelea."
+    }
+  ],
+  "outcome": "quality_rejection",
+  "reason": null,
+  "stage": "review2"
+}

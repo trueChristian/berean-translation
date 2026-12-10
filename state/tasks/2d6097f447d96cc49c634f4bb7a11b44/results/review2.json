@@ -1,0 +1,38 @@
+{
+  "provenance": {
+    "model": "gpt-6-luna",
+    "request_id": "1f17f90c-d1df-4e9b-a06e-799084ab93c9",
+    "response_id": "chatcmpl-EtTY19iJa487maDZSPqu0BDzjsyK8",
+    "usage": {
+      "completion_tokens": 876,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 773,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 9725,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 8622,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 10601
+    }
+  },
+  "received_at": "2026-12-10T08:24:59+00:00",
+  "result": {
+    "findings": [
+      {
+        "location": "脚注1：姓氏列表",
+        "severity": "minor",
+        "source_quote": "Newcomer",
+        "suggested_fix": "将“新来者”改为姓氏音译，例如“纽科默”，以免把姓氏误译成普通词语。",
+        "translation_quote": "新来者"
+      }
+    ],
+    "findings_complete": true,
+    "passed": true,
+    "score": 98
+  }
+}

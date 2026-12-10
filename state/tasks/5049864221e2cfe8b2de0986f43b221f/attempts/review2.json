@@ -1,0 +1,32 @@
+{
+  "received_at": "2026-12-10T08:25:03+00:00",
+  "response": {
+    "content": "{\"findings\":[{\"location\":\"HTML, quoted testimony about the ten-year-old girl\",\"severity\":\"minor\",\"source_quote\":\"“Every morning at 7 o-clock she goes to the bonded-labor man.”\",\"suggested_fix\":\"“Ogni mattina alle 7 va dall’uomo che la tiene in servitù per debiti.”\",\"translation_quote\":\"“Ogni mattina alle 7 o-clock va dall’uomo che la tiene in servitù per debiti.”\"},{\"location\":\"HTML, paragraph beginning “The gospel is full of teachings…” and paragraph beginning “The United States is the richest nation…”\",\"severity\":\"minor\",\"source_quote\":\"“our Plain churches”; “our Plain communities”\",\"suggested_fix\":\"Replace “plain” in both locations with an Italian description appropriate to the intended communities, such as “anabattiste tradizionali”.\",\"translation_quote\":\"“le nostre chiese plain”; “le nostre comunità plain”\"},{\"location\":\"HTML, Matthew 6:1–4 quotation\",\"severity\":\"minor\",\"source_quote\":\"“and thy Father which seeth in secret himself shall reward thee openly.”\",\"suggested_fix\":\"“e il Padre tuo, che vede nel segreto, ti ricompenserà apertamente.”\",\"translation_quote\":\"“e il Padre tuo, che vede nel segreto, te ne darà la ricompensa”\"}],\"findings_complete\":true,\"passed\":true,\"score\":97}",
+    "content_bytes": 1275,
+    "content_evidence_truncated": false,
+    "content_sha256": "e5c794fc95891fa546dbe8bf8ac6b3914543fac92db02b5408235302e56667b9",
+    "finish_reason": "stop",
+    "model": "gpt-6-luna",
+    "outcome": "structured_response",
+    "provider_failure": null,
+    "usage": {
+      "completion_tokens": 1142,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 826,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 25942,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 24839,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 27084
+    }
+  },
+  "review_attempts": 2,
+  "stage": "review2",
+  "translation_attempts": 2
+}

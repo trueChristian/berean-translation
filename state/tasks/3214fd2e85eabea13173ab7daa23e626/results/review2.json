@@ -1,0 +1,38 @@
+{
+  "provenance": {
+    "model": "gpt-6-luna",
+    "request_id": "87cbd35e-ba58-43e7-88cd-a9d6f2113980",
+    "response_id": "chatcmpl-EtTYyeTsxlBM9nSWAT5UdqFV1N4qM",
+    "usage": {
+      "completion_tokens": 814,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 690,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 8289,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 7186,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 9103
+    }
+  },
+  "received_at": "2026-12-10T08:25:00+00:00",
+  "result": {
+    "findings": [
+      {
+        "location": "Quote from the World War II general",
+        "severity": "minor",
+        "source_quote": "“Yours is the profession of arms”",
+        "suggested_fix": "Vervang “Jullie beroep is de krijgsmacht” door bijvoorbeeld “Jullie dienen in de krijgsmacht” zodat de zin niet zegt dat de krijgsmacht zelf hun beroep is.",
+        "translation_quote": "‘Jullie beroep is de krijgsmacht’"
+      }
+    ],
+    "findings_complete": true,
+    "passed": true,
+    "score": 98
+  }
+}

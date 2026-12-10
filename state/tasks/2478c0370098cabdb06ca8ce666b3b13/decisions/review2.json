@@ -1,0 +1,21 @@
+{
+  "findings": [
+    {
+      "location": "Chorus, translated song title «Come, Gracious Spirit, Heavenly Dove»",
+      "severity": "minor",
+      "source_quote": "“Come, Gracious Spirit, Heavenly Dove,”",
+      "suggested_fix": "«تعالَ أيها الروح الكريم، أيها الحمام السماوي»",
+      "translation_quote": "«تعالَ أيها الروح النعمة، أيها الحمام السماوي»"
+    },
+    {
+      "location": "Chorus, translated song title «All Hail, Immanuel»",
+      "severity": "minor",
+      "source_quote": "“All Hail, Immanuel,”",
+      "suggested_fix": "«المجد لإيمانوئيل»",
+      "translation_quote": "«السلام كله لإيمانوئيل»"
+    }
+  ],
+  "outcome": "quality_pass",
+  "reason": null,
+  "stage": "review2"
+}

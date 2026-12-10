@@ -1,0 +1,32 @@
+{
+  "received_at": "2026-12-10T08:24:54+00:00",
+  "response": {
+    "content": "{\"findings\":[{\"location\":\"Final paragraph, Scripture quotation (John 4:35)\",\"severity\":\"major\",\"source_quote\":\"“lift up our eyes, and look on the fields; for they are white already to harvest.”\",\"suggested_fix\":\"<em>tuinue macho yetu na kuyaangalia mashamba; maana yamekwisha kuwa meupe tayari kwa mavuno.</em>\",\"translation_quote\":\"<em>tutainua macho yetu na kuangalia mashamba; maana yamekwisha kuwa meupe tayari kwa mavuno.</em>\"}],\"findings_complete\":true,\"passed\":false,\"score\":94}",
+    "content_bytes": 490,
+    "content_evidence_truncated": false,
+    "content_sha256": "554191b81b3bfb5b1d193f6bb47924bded3d0a9ff24af3e1acfc1da860943e0d",
+    "finish_reason": "stop",
+    "model": "gpt-6-luna",
+    "outcome": "structured_response",
+    "provider_failure": null,
+    "usage": {
+      "completion_tokens": 852,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 701,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 7093,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 5990,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 7945
+    }
+  },
+  "review_attempts": 1,
+  "stage": "review2",
+  "translation_attempts": 2
+}

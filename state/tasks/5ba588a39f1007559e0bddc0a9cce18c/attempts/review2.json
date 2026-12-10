@@ -1,0 +1,32 @@
+{
+  "received_at": "2026-12-10T08:25:05+00:00",
+  "response": {
+    "content": "{\"findings\":[{\"location\":\"Article body, practical suggestions, second list item\",\"severity\":\"minor\",\"source_quote\":\"Simple beauty is much easier to keep clean and tended.\",\"suggested_fix\":\"יופי פשוט מקל הרבה יותר לשמור על הבית נקי ומטופח.\",\"translation_quote\":\"יופי פשוט קל הרבה יותר לשמור נקי ומטופח.\"}],\"findings_complete\":true,\"passed\":true,\"score\":98}",
+    "content_bytes": 426,
+    "content_evidence_truncated": false,
+    "content_sha256": "5459639e3548619d9b5629f9ad4aefb9b29fc277ddd1f8d6e9a4917890251a6b",
+    "finish_reason": "stop",
+    "model": "gpt-6-luna",
+    "outcome": "structured_response",
+    "provider_failure": null,
+    "usage": {
+      "completion_tokens": 733,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 623,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 4680,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 3577,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 5413
+    }
+  },
+  "review_attempts": 2,
+  "stage": "review2",
+  "translation_attempts": 2
+}

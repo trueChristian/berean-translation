@@ -5,7 +5,6 @@
   "autonomous_recovery": false,
   "base_html_sha256": null,
   "base_metadata_sha256": null,
-  "batch": "00b52d61c52d419a89ab9e0c87359c8d",
   "campaign": "auto-725977ced2a7c5eebc4bb0c3fc8f43fbb49aa118d9149281493c80181b690ca7",
   "created_at": "2026-12-04T11:24:17+00:00",
   "events": [
@@ -68,18 +67,39 @@
         },
         "total_tokens": 2054
       }
+    },
+    {
+      "model": "gpt-6-luna",
+      "stage": "review2",
+      "usage": {
+        "completion_tokens": 601,
+        "completion_tokens_details": {
+          "accepted_prediction_tokens": 0,
+          "audio_tokens": 0,
+          "reasoning_tokens": 461,
+          "rejected_prediction_tokens": 0
+        },
+        "prompt_tokens": 1759,
+        "prompt_tokens_details": {
+          "audio_tokens": 0,
+          "cache_write_tokens": 656,
+          "cached_tokens": 1100
+        },
+        "total_tokens": 2360
+      }
     }
   ],
   "failure_kind": "structured_response",
   "findings": [
     {
-      "location": "HTML blockquote, paragraphs 1 and 2",
-      "severity": "major",
-      "source_quote": "“The Bible is very easy to understand.” / “to defend itself against the Bible”",
-      "suggested_fix": "Replace ״התנ״ך״ with ״כתבי הקודש״ in both places, so the wording refers to the Bible generally rather than specifically to the Hebrew Bible.",
-      "translation_quote": "״קל מאוד להבין את התנ״ך״ / ״להגן על עצמה מפני התנ״ך״"
+      "location": "HTML, blockquote, second paragraph (both occurrences)",
+      "severity": "minor",
+      "source_quote": "“Christian scholarship. Christian scholarship is the Church’s prodigious invention”",
+      "suggested_fix": "Consider replacing both instances of ״המלומדות הנוצרית״ with ״המחקר האקדמי הנוצרי״ for more idiomatic contemporary Hebrew in this context.",
+      "translation_quote": "״המלומדות הנוצרית. המלומדות הנוצרית היא המצאה אדירה של הכנסייה״"
     }
   ],
+  "finished_at": "2026-12-10T08:25:13+00:00",
   "id": "8ba7c4518557793f6a444014d1945aac",
   "issue_id": "e4a7fc78-9aac-5bb1-9566-12c2a6c03eff",
   "language": "heb",
@@ -168,7 +188,7 @@
     }
   },
   "protected": false,
-  "quality_score": 92,
+  "quality_score": 98,
   "rejection_reason": "Audit the full candidate against the authoritative English and substantiate each finding",
   "review_attempts": 2,
   "review_model": "gpt-6-luna",
@@ -188,7 +208,7 @@
     "total_reserved_usd": 0.08592,
     "version": 1
   },
-  "status": "in_batch",
+  "status": "complete",
   "translation_attempts": 2,
   "translation_key": "99aed5017819eddc0c6d9ae57c26c8c6eadb0fd761bc88139be9985276802188",
   "translation_model_actual": "gpt-6-luna"

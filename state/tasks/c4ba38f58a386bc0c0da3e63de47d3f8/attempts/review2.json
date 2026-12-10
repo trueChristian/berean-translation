@@ -1,0 +1,32 @@
+{
+  "received_at": "2026-12-10T08:25:22+00:00",
+  "response": {
+    "content": "{\"findings\":[{\"location\":\"الفقرة تحت عنوان «جوزيف ستالين والماركسية»\",\"severity\":\"minor\",\"source_quote\":\"the German Mennonite Brethren in Russia\",\"suggested_fix\":\"للدلالة على اسم الجماعة، استخدم «الإخوة المينونايت الألمان» بصيغة تُظهر أنها تسمية طائفية، مثل «جماعة الإخوة المينونايت الألمان في روسيا».\",\"translation_quote\":\"الإخوة المينونايت الألمان في روسيا\"}],\"findings_complete\":true,\"passed\":true,\"score\":97}",
+    "content_bytes": 597,
+    "content_evidence_truncated": false,
+    "content_sha256": "c71c17d2994737bca134a4eee81a01f155a107dbc7e96c6d7926600ab62871be",
+    "finish_reason": "stop",
+    "model": "gpt-6-luna",
+    "outcome": "structured_response",
+    "provider_failure": null,
+    "usage": {
+      "completion_tokens": 978,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 832,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 16304,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 15201,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 17282
+    }
+  },
+  "review_attempts": 1,
+  "stage": "review2",
+  "translation_attempts": 2
+}

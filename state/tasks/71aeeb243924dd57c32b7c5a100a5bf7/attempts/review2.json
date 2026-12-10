@@ -1,0 +1,32 @@
+{
+  "received_at": "2026-12-10T08:25:09+00:00",
+  "response": {
+    "content": "{\"findings\":[{\"location\":\"Poem, stanza beginning “No robes too starched”\",\"severity\":\"minor\",\"source_quote\":\"No robes too starched, no minds too great, / To stoop and lift a fallen mate,\",\"suggested_fix\":\"Inga alltför stärkta kläder, inga alltför stora sinnen är för fina / för att böja sig ner och lyfta en fallen kamrat,\",\"translation_quote\":\"Inga stärkta kåpor, inga stora sinnen är för fina / för att böja sig ner och lyfta en fallen kamrat,\"}],\"findings_complete\":true,\"passed\":true,\"score\":97}",
+    "content_bytes": 517,
+    "content_evidence_truncated": false,
+    "content_sha256": "e8897dae13a690afd0a2987e9a204ac661ced7677eb174430616d75789fa756e",
+    "finish_reason": "stop",
+    "model": "gpt-6-luna",
+    "outcome": "structured_response",
+    "provider_failure": null,
+    "usage": {
+      "completion_tokens": 907,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 751,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 3265,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 2162,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 4172
+    }
+  },
+  "review_attempts": 2,
+  "stage": "review2",
+  "translation_attempts": 2
+}

@@ -1,0 +1,21 @@
+{
+  "findings": [
+    {
+      "location": "پہلا پیراگراف، آخری اقتباس",
+      "severity": "minor",
+      "source_quote": "“Good God, has the time come at last to me…”",
+      "suggested_fix": "”خدایا، کیا آخرکار میرے لیے وہ وقت آ پہنچا ہے…“",
+      "translation_quote": "”اے خداوند، کیا آخرکار میرے لیے بھی وہ وقت آ پہنچا ہے…“"
+    },
+    {
+      "location": "عنوان",
+      "severity": "minor",
+      "source_quote": "CASTAWAY",
+      "suggested_fix": "”رد شدہ“ یا کوئی دوسرا مختصر عنوان جو castaway کا مفہوم دے۔",
+      "translation_quote": "نااہل قرار دیا گیا"
+    }
+  ],
+  "outcome": "quality_pass",
+  "reason": null,
+  "stage": "review2"
+}

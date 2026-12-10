@@ -1,0 +1,21 @@
+{
+  "findings": [
+    {
+      "location": "অনুচ্ছেদ ৪",
+      "severity": "major",
+      "source_quote": "“the mere thought of having my wife wear dresses really stretched me.”",
+      "suggested_fix": "“শুরু থেকেই, আমার স্ত্রীকে পোশাক পরতে বলার নিছক ধারণাটিই আমার কাছে বড় পরিবর্তনের বিষয় ছিল।”",
+      "translation_quote": "“শুরু থেকেই আমার স্ত্রীকে পোশাক পরতে দেখার নিছক ধারণাটিও আমার কাছে বড় পরিবর্তনের বিষয় ছিল।”"
+    },
+    {
+      "location": "“কালজয়ী শিক্ষা” বিভাগ, সাইপ্রিয়ান-সংক্রান্ত অনুচ্ছেদ",
+      "severity": "major",
+      "source_quote": "“Cyprian, writing in the later 200s”",
+      "suggested_fix": "“সাইপ্রিয়ান, যিনি তৃতীয় শতাব্দীর শেষভাগে লিখেছিলেন,”",
+      "translation_quote": "“সাইপ্রিয়ান, যিনি দ্বিতীয় শতাব্দীর শেষভাগে লিখেছিলেন,”"
+    }
+  ],
+  "outcome": "not_ready",
+  "reason": "Final review failed; a recovery continuation must pass admission",
+  "stage": "terminal"
+}

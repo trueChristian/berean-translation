@@ -1,0 +1,14 @@
+{
+  "findings": [
+    {
+      "location": "Paragraph after Deuteronomy 34:9-12 quotation",
+      "severity": "major",
+      "source_quote": "“We see that the author knows about Joshua”",
+      "suggested_fix": "Change “die skrywer van Josua weet” to “die skrywer weet van Josua” so it says the author knows about Joshua, not that the author of the book of Joshua knows.",
+      "translation_quote": "“Ons sien dat die skrywer van Josua weet”"
+    }
+  ],
+  "outcome": "not_ready",
+  "reason": "Final review failed; a recovery continuation must pass admission",
+  "stage": "terminal"
+}

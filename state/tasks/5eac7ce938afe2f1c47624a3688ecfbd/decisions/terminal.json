@@ -1,0 +1,14 @@
+{
+  "findings": [
+    {
+      "location": "Aside “Já viu um cavalo de trabalho manso?”, paragraph beginning “Ao ouvir uma palavra...”",
+      "severity": "major",
+      "source_quote": "“those five or six tons of muscle and bones”",
+      "suggested_fix": "Substitua “aquelas duas ou três toneladas de músculos e ossos” por “aquelas cinco ou seis toneladas de músculos e ossos”.",
+      "translation_quote": "“aquelas duas ou três toneladas de músculos e ossos”"
+    }
+  ],
+  "outcome": "not_ready",
+  "reason": "Final review failed; a recovery continuation must pass admission",
+  "stage": "terminal"
+}

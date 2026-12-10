@@ -5,7 +5,6 @@
   "autonomous_recovery": false,
   "base_html_sha256": null,
   "base_metadata_sha256": null,
-  "batch": "00b52d61c52d419a89ab9e0c87359c8d",
   "campaign": "auto-725977ced2a7c5eebc4bb0c3fc8f43fbb49aa118d9149281493c80181b690ca7",
   "created_at": "2026-12-04T11:24:17+00:00",
   "events": [
@@ -68,18 +67,40 @@
         },
         "total_tokens": 6398
       }
+    },
+    {
+      "model": "gpt-6-luna",
+      "stage": "review2",
+      "usage": {
+        "completion_tokens": 859,
+        "completion_tokens_details": {
+          "accepted_prediction_tokens": 0,
+          "audio_tokens": 0,
+          "reasoning_tokens": 732,
+          "rejected_prediction_tokens": 0
+        },
+        "prompt_tokens": 4623,
+        "prompt_tokens_details": {
+          "audio_tokens": 0,
+          "cache_write_tokens": 3520,
+          "cached_tokens": 1100
+        },
+        "total_tokens": 5482
+      }
     }
   ],
-  "failure_kind": "structured_response",
+  "failure": "Final review failed; a recovery continuation must pass admission",
+  "failure_kind": "quality_rejection",
   "findings": [
     {
-      "location": "Daftar kutipan, Mzm. 32:8",
+      "location": "Paragraf 12",
       "severity": "major",
-      "source_quote": "“I will guide thee with mine eye.” Ps. 32:8",
-      "suggested_fix": "Ganti kutipan dengan terjemahan yang mempertahankan makna teks sumber, misalnya: “Aku akan membimbing engkau dengan mata-Ku.” Mzm. 32:8",
-      "translation_quote": "“Aku hendak mengajar dan menunjukkan kepadamu jalan yang harus kautempuh; Aku hendak memberi nasihat, mata-Ku tertuju kepadamu.” Mzm. 32:8"
+      "source_quote": "It is those who dwell “in the secret place of the most High.”",
+      "suggested_fix": "Ganti kutipan itu menjadi “dalam tempat rahasia Yang Mahatinggi” agar gagasan tentang tempat rahasia tetap jelas dalam penjelasan yang mengikutinya.",
+      "translation_quote": "Mereka yang tinggal “dalam naungan Yang Mahatinggi.”"
     }
   ],
+  "finished_at": "2026-12-10T08:25:19+00:00",
   "id": "afc9098314201793c320f87b5260abec",
   "issue_id": "e4a7fc78-9aac-5bb1-9566-12c2a6c03eff",
   "language": "ind",
@@ -168,7 +189,7 @@
     }
   },
   "protected": false,
-  "quality_score": 91,
+  "quality_score": 93,
   "rejection_reason": "Audit the full candidate against the authoritative English and substantiate each finding",
   "review_attempts": 2,
   "review_model": "gpt-6-luna",
@@ -188,7 +209,7 @@
     "total_reserved_usd": 0.087431,
     "version": 1
   },
-  "status": "in_batch",
+  "status": "not_ready",
   "translation_attempts": 2,
   "translation_key": "bbdca49608c4cac66fec2e51f6f2fdba2c100e777f9f8acb35f98506f6a62069",
   "translation_model_actual": "gpt-6-luna"

@@ -1,0 +1,38 @@
+{
+  "provenance": {
+    "model": "gpt-6-luna",
+    "request_id": "85fa4e90-7d64-4f4d-9506-af5abc341ac9",
+    "response_id": "chatcmpl-EtTYgfRpR5R93tZtqt9EX3K6Fo3s3",
+    "usage": {
+      "completion_tokens": 792,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 690,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 8575,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 7472,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 9367
+    }
+  },
+  "received_at": "2026-12-10T08:24:58+00:00",
+  "result": {
+    "findings": [
+      {
+        "location": "HTML, paragrafo sull’intrattenimento visivo",
+        "severity": "minor",
+        "source_quote": "The TV is the plug-in drug.",
+        "suggested_fix": "La televisione è una droga che basta collegare alla presa.",
+        "translation_quote": "La televisione è una droga da collegare alla presa."
+      }
+    ],
+    "findings_complete": true,
+    "passed": true,
+    "score": 98
+  }
+}

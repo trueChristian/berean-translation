@@ -1,0 +1,38 @@
+{
+  "provenance": {
+    "model": "gpt-6-luna",
+    "request_id": "24180627-2b1c-4885-92e5-358987f24282",
+    "response_id": "chatcmpl-EtTYSS5V9WQc7af20WXvOWphpGLW0",
+    "usage": {
+      "completion_tokens": 609,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 512,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 8328,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 7225,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 8937
+    }
+  },
+  "received_at": "2026-12-10T08:25:06+00:00",
+  "result": {
+    "findings": [
+      {
+        "location": "alt text, second image",
+        "severity": "minor",
+        "source_quote": "A robed man speaking to a gathered crowd",
+        "suggested_fix": "Un uomo in abiti ampi parla a una folla riunita",
+        "translation_quote": "Un uomo in abiti talari parla a una folla riunita"
+      }
+    ],
+    "findings_complete": true,
+    "passed": true,
+    "score": 98
+  }
+}

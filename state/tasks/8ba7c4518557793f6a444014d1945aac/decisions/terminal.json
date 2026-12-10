@@ -1,0 +1,14 @@
+{
+  "findings": [
+    {
+      "location": "HTML, blockquote, second paragraph (both occurrences)",
+      "severity": "minor",
+      "source_quote": "“Christian scholarship. Christian scholarship is the Church’s prodigious invention”",
+      "suggested_fix": "Consider replacing both instances of ״המלומדות הנוצרית״ with ״המחקר האקדמי הנוצרי״ for more idiomatic contemporary Hebrew in this context.",
+      "translation_quote": "״המלומדות הנוצרית. המלומדות הנוצרית היא המצאה אדירה של הכנסייה״"
+    }
+  ],
+  "outcome": "complete",
+  "reason": null,
+  "stage": "terminal"
+}

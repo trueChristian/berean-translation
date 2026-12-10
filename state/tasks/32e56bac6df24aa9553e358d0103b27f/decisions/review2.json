@@ -1,0 +1,21 @@
+{
+  "findings": [
+    {
+      "location": "Título, encabezados y artículo: todas las apariciones de «whole foods»",
+      "severity": "major",
+      "source_quote": "“Whole Foods”; “Whole foods include meat, vegetables, fruits, and grains.”",
+      "suggested_fix": "Use «alimentos poco procesados» consistently for «whole foods» (including the title and headings). For example: «Beneficios para la salud de comer alimentos poco procesados» and «Estos incluyen carne, verduras, frutas y granos, y se caracterizan por haber sido procesados muy poco»; revise todas las demás apariciones de «alimentos integrales» de la misma manera.",
+      "translation_quote": "«Alimentos integrales»; «Los alimentos integrales incluyen carne, verduras, frutas y granos»; también aparece en el título y varios encabezados y párrafos."
+    },
+    {
+      "location": "Párrafo que empieza «This is why people can eat so many potato chips»",
+      "severity": "minor",
+      "source_quote": "“This is why people can eat so many potato chips at a sitting”",
+      "suggested_fix": "Replace «papas fritas» with «papas fritas de bolsa» to distinguish the snack from French fries.",
+      "translation_quote": "«Por eso la gente puede comer tantas papas fritas de una sentada»"
+    }
+  ],
+  "outcome": "quality_rejection",
+  "reason": null,
+  "stage": "review2"
+}

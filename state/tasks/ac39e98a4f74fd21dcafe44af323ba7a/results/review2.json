@@ -1,0 +1,38 @@
+{
+  "provenance": {
+    "model": "gpt-6-luna",
+    "request_id": "f3bb853e-48bd-4c62-a1dc-82ff285d14a4",
+    "response_id": "chatcmpl-EtTYJWonG2IwafLFclrCiMDPUsUEH",
+    "usage": {
+      "completion_tokens": 972,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 838,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 17187,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 16084,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 18159
+    }
+  },
+  "received_at": "2026-12-10T08:25:18+00:00",
+  "result": {
+    "findings": [
+      {
+        "location": "Paragraph under “Kushawishi kwa haraka”",
+        "severity": "major",
+        "source_quote": "“stopped asking for special treatment as conscientious objectors from war”",
+        "suggested_fix": "“waliacha kuomba kutendewa kwa namna ya pekee kama watu waliokataa kushiriki vitani kwa sababu ya dhamiri zao”",
+        "translation_quote": "“waliacha kuomba msamaha maalumu kama wapinzani wa dhamiri ya vita”"
+      }
+    ],
+    "findings_complete": true,
+    "passed": false,
+    "score": 92
+  }
+}

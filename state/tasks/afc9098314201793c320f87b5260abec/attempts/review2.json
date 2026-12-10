@@ -1,0 +1,32 @@
+{
+  "received_at": "2026-12-10T08:25:19+00:00",
+  "response": {
+    "content": "{\"findings\":[{\"location\":\"Paragraf 12\",\"severity\":\"major\",\"source_quote\":\"It is those who dwell “in the secret place of the most High.”\",\"suggested_fix\":\"Ganti kutipan itu menjadi “dalam tempat rahasia Yang Mahatinggi” agar gagasan tentang tempat rahasia tetap jelas dalam penjelasan yang mengikutinya.\",\"translation_quote\":\"Mereka yang tinggal “dalam naungan Yang Mahatinggi.”\"}],\"findings_complete\":true,\"passed\":false,\"score\":93}",
+    "content_bytes": 444,
+    "content_evidence_truncated": false,
+    "content_sha256": "126b2a208d6c322d3d761807a1676cf5753b79aeb20a8925c06e7f2ccb61d118",
+    "finish_reason": "stop",
+    "model": "gpt-6-luna",
+    "outcome": "structured_response",
+    "provider_failure": null,
+    "usage": {
+      "completion_tokens": 859,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 732,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 4623,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 3520,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 5482
+    }
+  },
+  "review_attempts": 2,
+  "stage": "review2",
+  "translation_attempts": 2
+}

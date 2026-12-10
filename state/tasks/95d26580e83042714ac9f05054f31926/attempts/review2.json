@@ -1,0 +1,32 @@
+{
+  "received_at": "2026-12-10T08:25:14+00:00",
+  "response": {
+    "content": "{\"findings\":[{\"location\":\"본문 7문단, 인용문\",\"severity\":\"major\",\"source_quote\":\"“Lord, if you wilt, you canst make me whole.”\",\"suggested_fix\":\"“주님, 원하시면 저를 낫게 하실 수 있습니다.”\",\"translation_quote\":\"“주님, 원하시면 저를 깨끗하게 하실 수 있습니다.”\"}],\"findings_complete\":true,\"passed\":false,\"score\":94}",
+    "content_bytes": 370,
+    "content_evidence_truncated": false,
+    "content_sha256": "e6a05f09e5847f128ab07406ff6094381542d889ce6d457c565eb3de743e0c3f",
+    "finish_reason": "stop",
+    "model": "gpt-6-luna",
+    "outcome": "structured_response",
+    "provider_failure": null,
+    "usage": {
+      "completion_tokens": 658,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 541,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 5482,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 4379,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 6140
+    }
+  },
+  "review_attempts": 1,
+  "stage": "review2",
+  "translation_attempts": 2
+}

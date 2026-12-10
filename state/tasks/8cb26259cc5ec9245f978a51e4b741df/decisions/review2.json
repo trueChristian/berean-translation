@@ -1,0 +1,21 @@
+{
+  "findings": [
+    {
+      "location": "Paragraph 1",
+      "severity": "minor",
+      "source_quote": "Be persuaded therefore to fully believe, and firmly to settle in your mind, this most certain truth",
+      "suggested_fix": "La deg derfor overbevise om å tro fullt og fast på denne høyst sikre sannheten og slå den fast i ditt sinn",
+      "translation_quote": "La deg derfor overbevise om fullt og fast å tro og slå deg til ro med denne høyst sikre sannheten"
+    },
+    {
+      "location": "Paragraph 7",
+      "severity": "minor",
+      "source_quote": "found Christ to be their Savior and to do all that for them, which they wanted to be done to them",
+      "suggested_fix": "fant Kristus som sin frelser, og opplevde at han gjorde alt det de ønsket at skulle bli gjort for dem",
+      "translation_quote": "fant Kristus som sin frelser, og fikk ham til å gjøre alt det de ønsket skulle bli gjort for dem"
+    }
+  ],
+  "outcome": "quality_pass",
+  "reason": null,
+  "stage": "review2"
+}

@@ -5,7 +5,6 @@
   "autonomous_recovery": false,
   "base_html_sha256": null,
   "base_metadata_sha256": null,
-  "batch": "00b52d61c52d419a89ab9e0c87359c8d",
   "campaign": "auto-725977ced2a7c5eebc4bb0c3fc8f43fbb49aa118d9149281493c80181b690ca7",
   "created_at": "2026-12-04T11:24:15+00:00",
   "events": [
@@ -68,18 +67,40 @@
         },
         "total_tokens": 14387
       }
+    },
+    {
+      "model": "gpt-6-luna",
+      "stage": "review2",
+      "usage": {
+        "completion_tokens": 776,
+        "completion_tokens_details": {
+          "accepted_prediction_tokens": 0,
+          "audio_tokens": 0,
+          "reasoning_tokens": 630,
+          "rejected_prediction_tokens": 0
+        },
+        "prompt_tokens": 9574,
+        "prompt_tokens_details": {
+          "audio_tokens": 0,
+          "cache_write_tokens": 8471,
+          "cached_tokens": 1100
+        },
+        "total_tokens": 10350
+      }
     }
   ],
-  "failure_kind": "structured_response",
+  "failure": "Final review failed; a recovery continuation must pass admission",
+  "failure_kind": "quality_rejection",
   "findings": [
     {
-      "location": "Quoted passage about John Huss",
+      "location": "Nukuu ya “kundi dogo” kwa “kundi kubwa” (mwisho wa nukuu)",
       "severity": "major",
-      "source_quote": "“...but within 100 years there will arise a swan that you will not be able to catch nor harm.”",
-      "suggested_fix": "Replace “swan” with a Kiswahili equivalent, such as “swani,” so the full quotation and the goose-to-swan metaphor are conveyed in Kiswahili.",
-      "translation_quote": "“...lakini kabla ya miaka 100 kupita atatokea swan ambaye hamtaweza kumkamata wala kumdhuru.”"
+      "source_quote": "Heaven and earth will pass away before the least of His words.",
+      "suggested_fix": "Badilisha sentensi ya mwisho iwe: “Mbingu na dunia zitapita kabla hata neno lake dogo zaidi halijapita.”",
+      "translation_quote": "Mbingu na dunia zitapita kabla hata neno lake moja dogo zaidi halijatimia."
     }
   ],
+  "finished_at": "2026-12-10T08:25:27+00:00",
   "id": "e41c4e68b81455d0487bf0053a098e7e",
   "issue_id": "e0397047-e2ff-4ec0-bacc-8c286b979f15",
   "language": "swa",
@@ -188,7 +209,7 @@
     "total_reserved_usd": 0.09048,
     "version": 1
   },
-  "status": "in_batch",
+  "status": "not_ready",
   "translation_attempts": 2,
   "translation_key": "4cbe2106d7ed6106c78724544bf86ffadbe3f0ff315a23ef8c063e816a84ecbb",
   "translation_model_actual": "gpt-6-luna"
