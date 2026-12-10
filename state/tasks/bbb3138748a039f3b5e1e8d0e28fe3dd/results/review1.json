@@ -1,0 +1,45 @@
+{
+  "provenance": {
+    "model": "gpt-6.1-sol",
+    "request_id": "3cdc38ed-5cb0-4a79-a9be-f4954c8cd967",
+    "response_id": "chatcmpl-EtVL4tpNmlzjr73Kp8rltr1nhmXeu",
+    "usage": {
+      "completion_tokens": 429,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 90,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 8390,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 7287,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 8819
+    }
+  },
+  "received_at": "2026-12-10T10:10:52+00:00",
+  "result": {
+    "findings": [
+      {
+        "location": "translation.html, Absatz zum Lebensalter vor der Sintflut",
+        "severity": "minor",
+        "source_quote": "in the 21<sup>st</sup> century (AD)",
+        "suggested_fix": "Die Zeitangabe durch „im 21. Jahrhundert (n. Chr.)“ ersetzen; die im Deutschen überflüssige hochgestellte Endung entfernen.",
+        "translation_quote": "im 21.<sup>ten</sup> Jahrhundert (n. Chr.)"
+      },
+      {
+        "location": "translation.html, Schriftzitate unter „Abschließende Gedanken“",
+        "severity": "minor",
+        "source_quote": "<em>Fear thou not; for I am with thee: … –Isaiah 41:10.</em> / <em>Therefore take no thought, saying, … –Matthew 6:31-34.</em>",
+        "suggested_fix": "Bei beiden Schriftzitaten die ursprünglichen <em>-Tags wiederherstellen und jeweils das gesamte Zitat einschließlich der Bibelstellenangabe damit umschließen. Den deutschen Wortlaut beibehalten.",
+        "translation_quote": "\"Fürchte dich nicht, denn ich bin bei dir; …\" – Jesaja 41,10. / „Sorgt euch nun nicht und sagt nicht: …“ – Matthäus 6,31–34."
+      }
+    ],
+    "findings_complete": true,
+    "passed": true,
+    "score": 98
+  }
+}

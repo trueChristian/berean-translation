@@ -1,0 +1,21 @@
+{
+  "findings": [
+    {
+      "location": "translation.html, Absatz zum Lebensalter vor der Sintflut",
+      "severity": "minor",
+      "source_quote": "in the 21<sup>st</sup> century (AD)",
+      "suggested_fix": "Die Zeitangabe durch „im 21. Jahrhundert (n. Chr.)“ ersetzen; die im Deutschen überflüssige hochgestellte Endung entfernen.",
+      "translation_quote": "im 21.<sup>ten</sup> Jahrhundert (n. Chr.)"
+    },
+    {
+      "location": "translation.html, Schriftzitate unter „Abschließende Gedanken“",
+      "severity": "minor",
+      "source_quote": "<em>Fear thou not; for I am with thee: … –Isaiah 41:10.</em> / <em>Therefore take no thought, saying, … –Matthew 6:31-34.</em>",
+      "suggested_fix": "Bei beiden Schriftzitaten die ursprünglichen <em>-Tags wiederherstellen und jeweils das gesamte Zitat einschließlich der Bibelstellenangabe damit umschließen. Den deutschen Wortlaut beibehalten.",
+      "translation_quote": "\"Fürchte dich nicht, denn ich bin bei dir; …\" – Jesaja 41,10. / „Sorgt euch nun nicht und sagt nicht: …“ – Matthäus 6,31–34."
+    }
+  ],
+  "outcome": "not_ready",
+  "reason": "HTML structure, IDs, links, or immutable attributes changed; first difference at signature[132]: source /article[1]/p[50]/em[1] ('start', 'em', ()); translation /article[1]/p[50] ('end', 'p')",
+  "stage": "terminal"
+}

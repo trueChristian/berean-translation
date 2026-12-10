@@ -1,0 +1,32 @@
+{
+  "received_at": "2026-12-10T10:10:52+00:00",
+  "response": {
+    "content": "{\n  \"findings\": [\n    {\n      \"location\": \"translation.html, Absatz zum Lebensalter vor der Sintflut\",\n      \"severity\": \"minor\",\n      \"source_quote\": \"in the 21<sup>st</sup> century (AD)\",\n      \"suggested_fix\": \"Die Zeitangabe durch „im 21. Jahrhundert (n. Chr.)“ ersetzen; die im Deutschen überflüssige hochgestellte Endung entfernen.\",\n      \"translation_quote\": \"im 21.<sup>ten</sup> Jahrhundert (n. Chr.)\"\n    },\n    {\n      \"location\": \"translation.html, Schriftzitate unter „Abschließende Gedanken“\",\n      \"severity\": \"minor\",\n      \"source_quote\": \"<em>Fear thou not; for I am with thee: … –Isaiah 41:10.</em> / <em>Therefore take no thought, saying, … –Matthew 6:31-34.</em>\",\n      \"suggested_fix\": \"Bei beiden Schriftzitaten die ursprünglichen <em>-Tags wiederherstellen und jeweils das gesamte Zitat einschließlich der Bibelstellenangabe damit umschließen. Den deutschen Wortlaut beibehalten.\",\n      \"translation_quote\": \"\\\"Fürchte dich nicht, denn ich bin bei dir; …\\\" – Jesaja 41,10. / „Sorgt euch nun nicht und sagt nicht: …“ – Matthäus 6,31–34.\"\n    }\n  ],\n  \"findings_complete\": true,\n  \"passed\": true,\n  \"score\": 98\n}",
+    "content_bytes": 1177,
+    "content_evidence_truncated": false,
+    "content_sha256": "137a83baa318411a5ce8635a8856081ca5477fa96400c56f41155f69a60e189e",
+    "finish_reason": "stop",
+    "model": "gpt-6.1-sol",
+    "outcome": "structured_response",
+    "provider_failure": null,
+    "usage": {
+      "completion_tokens": 429,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 90,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 8390,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 7287,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 8819
+    }
+  },
+  "review_attempts": 1,
+  "stage": "review1",
+  "translation_attempts": 0
+}

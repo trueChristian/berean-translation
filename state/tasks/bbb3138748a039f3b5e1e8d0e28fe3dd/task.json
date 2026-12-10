@@ -5,11 +5,49 @@
   "autonomous_recovery": true,
   "base_html_sha256": null,
   "base_metadata_sha256": null,
-  "batch": "f2099208fa9a4263831446a3bb211eb4",
   "campaign": "auto-73b01b42c2eb76b808a0c7b0b2e4b4b3aeeeb3c347c29ee98f8e1658ad0d2b4c",
   "created_at": "2026-12-04T13:00:08+00:00",
-  "events": [],
-  "findings": [],
+  "events": [
+    {
+      "model": "gpt-6.1-sol",
+      "stage": "review1",
+      "usage": {
+        "completion_tokens": 429,
+        "completion_tokens_details": {
+          "accepted_prediction_tokens": 0,
+          "audio_tokens": 0,
+          "reasoning_tokens": 90,
+          "rejected_prediction_tokens": 0
+        },
+        "prompt_tokens": 8390,
+        "prompt_tokens_details": {
+          "audio_tokens": 0,
+          "cache_write_tokens": 7287,
+          "cached_tokens": 1100
+        },
+        "total_tokens": 8819
+      }
+    }
+  ],
+  "failure": "HTML structure, IDs, links, or immutable attributes changed; first difference at signature[132]: source /article[1]/p[50]/em[1] ('start', 'em', ()); translation /article[1]/p[50] ('end', 'p')",
+  "failure_kind": "invalid_result",
+  "findings": [
+    {
+      "location": "translation.html, Absatz zum Lebensalter vor der Sintflut",
+      "severity": "minor",
+      "source_quote": "in the 21<sup>st</sup> century (AD)",
+      "suggested_fix": "Die Zeitangabe durch „im 21. Jahrhundert (n. Chr.)“ ersetzen; die im Deutschen überflüssige hochgestellte Endung entfernen.",
+      "translation_quote": "im 21.<sup>ten</sup> Jahrhundert (n. Chr.)"
+    },
+    {
+      "location": "translation.html, Schriftzitate unter „Abschließende Gedanken“",
+      "severity": "minor",
+      "source_quote": "<em>Fear thou not; for I am with thee: … –Isaiah 41:10.</em> / <em>Therefore take no thought, saying, … –Matthew 6:31-34.</em>",
+      "suggested_fix": "Bei beiden Schriftzitaten die ursprünglichen <em>-Tags wiederherstellen und jeweils das gesamte Zitat einschließlich der Bibelstellenangabe damit umschließen. Den deutschen Wortlaut beibehalten.",
+      "translation_quote": "\"Fürchte dich nicht, denn ich bin bei dir; …\" – Jesaja 41,10. / „Sorgt euch nun nicht und sagt nicht: …“ – Matthäus 6,31–34."
+    }
+  ],
+  "finished_at": "2026-12-10T10:10:52+00:00",
   "id": "bbb3138748a039f3b5e1e8d0e28fe3dd",
   "issue_id": "1a7070c9-fd4f-546b-a220-f267ddb8cf5f",
   "language": "deu",
@@ -98,9 +136,11 @@
     }
   },
   "protected": false,
+  "quality_score": 98,
   "rejection_reason": "Audit the full candidate against the authoritative English and substantiate each finding",
   "review_attempts": 1,
   "review_model": "gpt-6.1-sol",
+  "review_model_actual": "gpt-6.1-sol",
   "source_snapshot": "state/sources/c359f5eb7511bee303f2540e716a2b918a181459a9c7bd95ec949a6df55470c5.json",
   "stage": "review1",
   "stage_budget": {
@@ -115,7 +155,7 @@
     "total_reserved_usd": 0.763812,
     "version": 1
   },
-  "status": "in_batch",
+  "status": "not_ready",
   "translation_attempts": 0,
   "translation_key": "48e3cf7ce54a82130b52527f677657d3f940e34281e04d33a0d21d610cf9910a",
   "translation_model_actual": "gpt-5-mini-2025-08-07"
