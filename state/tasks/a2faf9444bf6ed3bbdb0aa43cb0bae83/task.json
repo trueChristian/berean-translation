@@ -5,11 +5,124 @@
   "autonomous_recovery": true,
   "base_html_sha256": null,
   "base_metadata_sha256": null,
-  "batch": "eaebf23ae7db468bb581deae62379a4e",
   "campaign": "auto-738aca5ca92bb77323cf3edd2acdc323f0705f3f892c2233897201fa4fce9978",
   "created_at": "2026-12-07T09:08:26+00:00",
-  "events": [],
-  "findings": [],
+  "events": [
+    {
+      "model": "gpt-6.1-sol",
+      "stage": "review1",
+      "usage": {
+        "completion_tokens": 3647,
+        "completion_tokens_details": {
+          "accepted_prediction_tokens": 0,
+          "audio_tokens": 0,
+          "reasoning_tokens": 77,
+          "rejected_prediction_tokens": 0
+        },
+        "prompt_tokens": 8509,
+        "prompt_tokens_details": {
+          "audio_tokens": 0,
+          "cache_write_tokens": 7406,
+          "cached_tokens": 1100
+        },
+        "total_tokens": 12156
+      }
+    }
+  ],
+  "failure_kind": "structured_response",
+  "findings": [
+    {
+      "location": "translation.html: শেষ অনুচ্ছেদ থেকে article-এর শেষ পর্যন্ত",
+      "severity": "critical",
+      "source_quote": "We need to have faith in the God of the Bible—The great I AM, THAT I AM. ... Twenty first century Christian, what will you do? ... <img src=\"/images/articles/391d4642-07e2-4003-83db-fa33dc08a8ca-1.jpg\" alt=\"A pale crocus blooming through melting snow\">",
+      "suggested_fix": "‘আমাদের বিশ্বাস বাইবেলের ঈশ্বর—মহান’ দিয়ে থেমে যাওয়া অনুচ্ছেদটি সম্পূর্ণ করুন এবং তার পরের সমস্ত অনুচ্ছেদ, ‘The Bible is full of promises’ শিরোনাম, চারটি শাস্ত্রবচনের তালিকা ও শেষ প্রশ্ন বাংলায় অনুবাদ করে পুনঃস্থাপন করুন। এতে প্রকাশ্য বিশ্বাস, অনুতাপ, বাপ্তিস্ম, নতুন জন্ম, রূপান্তর, জাগতিক আপস, বিজয়ী জীবন, পুরোনো মানুষের মৃত্যু ও আত্মিক যুদ্ধ সম্পর্কে মূলের সমস্ত বক্তব্য থাকতে হবে। যিহিষ্কেল ৩৬:২৬-২৭, মথি ৭:৭-৮, ১ করিন্থীয় ১০:১৩, মথি ২১:২১ এবং গালাতীয় ৫:১৬-এর উদ্ধৃতিগুলিও অনুবাদ করুন। মূলের HTML কাঠামো, figure ও img-এর src অক্ষুণ্ণ রেখে alt দিন ‘গলতে থাকা তুষার ভেদ করে ফুটে ওঠা একটি ফ্যাকাশে ক্রোকাস ফুল’; শেষে article ট্যাগ বন্ধ করুন।",
+      "translation_quote": "এখানে আমরা দেখি পুনর্জন্ম হওয়ার, পুনর্জন্ম থাকার এবং পুনর্জন্ম অব্যাহত রাখার বিভিন্ন উপাদান রয়েছে। আমাদের এমন এক পূর্ণ ও অচঞ্চল বিশ্বাস থাকা প্রয়োজন। আমাদের বিশ্বাস বাইবেলের ঈশ্বর—মহান "
+    },
+    {
+      "location": "translation.html: গুপ্তধনের দৃষ্টান্ত এবং আত্মার ফলসংক্রান্ত অনুচ্ছেদের em",
+      "severity": "major",
+      "source_quote": "Again, the kingdom of heaven is like unto treasure hid in a field; the which when a man hath found, he hideth, and for joy thereof goeth and selleth all that he hath, and buyeth that field –Matthew 13:44. / love, joy, peace, longsuffering, gentleness, goodness, faith, meekness, temperance… –Galatians 5:22-23",
+      "suggested_fix": "দুটি em-এর ইংরেজি পাঠ যথাক্রমে প্রতিস্থাপন করুন: ‘আবার, স্বর্গরাজ্য এমন গুপ্তধনের মতো যা একটি ক্ষেতে লুকানো ছিল; এক ব্যক্তি তা খুঁজে পেয়ে আবার লুকিয়ে রাখল, এবং আনন্দে গিয়ে তার যা কিছু ছিল সব বিক্রি করে সেই ক্ষেতটি কিনল –মথি ১৩:৪৪।’ এবং ‘প্রেম, আনন্দ, শান্তি, ধৈর্য, কোমলতা, মঙ্গলভাব, বিশ্বাস, নম্রতা, আত্মসংযম… –গালাতীয় ৫:২২-২৩’।",
+      "translation_quote": "Again, the kingdom of heaven is like unto treasure hid in a field; the which when a man hath found, he hideth, and for joy thereof goeth and selleth all that he hath, and buyeth that field –Matthew 13:44. / love, joy, peace, longsuffering, gentleness, goodness, faith, meekness, temperance… –Galatians 5:22-23"
+    },
+    {
+      "location": "translation.html: নিকোদিমের আগমন থেকে প্রথম ul-এর আগের অনুচ্ছেদ পর্যন্ত সমস্ত ইংরেজি em",
+      "severity": "major",
+      "source_quote": "John 3:2; John 3:3; John 3:6; Jeremiah 17:9; Jeremiah 17:10; John 3:4; John 3:14; John 3:20; Galatians 5:24",
+      "suggested_fix": "বর্তমান em ট্যাগ ও উদ্ধৃতির অবস্থান অক্ষুণ্ণ রেখে ইংরেজি উদ্ধৃতিগুলি যথাক্রমে করুন: ‘…আমরা জানি, আপনি ঈশ্বরের কাছ থেকে আসা একজন শিক্ষক; কারণ ঈশ্বর সঙ্গে না থাকলে আপনি যে অলৌকিক কাজগুলি করেন, তা কেউ করতে পারে না –যোহন ৩:২।’; ‘…সত্যি, সত্যি, আমি তোমাকে বলছি, কেউ নতুন জন্ম না পেলে ঈশ্বরের রাজ্য দেখতে পারে না –যোহন ৩:৩।’; ‘মাংস থেকে যা জন্মে তা মাংস; আর আত্মা থেকে যা জন্মে তা আত্মা –যোহন ৩:৬।’; ‘হৃদয় সবকিছুর চেয়ে প্রতারণাপূর্ণ এবং ভীষণ দুষ্ট; কে তা জানতে পারে? –যিরমিয় ১৭:৯।’; ‘আমি সদাপ্রভু হৃদয় অনুসন্ধান করি, অন্তর পরীক্ষা করি… –যিরমিয় ১৭:১০।’; ‘…মানুষ বৃদ্ধ হলে কীভাবে জন্মাতে পারে? সে কি দ্বিতীয়বার মায়ের গর্ভে প্রবেশ করে জন্মাতে পারে? –যোহন ৩:৪।’; ‘…মোশি যেমন প্রান্তরে সাপকে উঁচুতে তুলেছিলেন, তেমনি মনুষ্যপুত্রকেও উঁচুতে তোলা আবশ্যক –যোহন ৩:১৪।’; ‘…যে মন্দ কাজ করে সে আলোকে ঘৃণা করে এবং আলোতে আসে না, পাছে তার কাজের ভর্ৎসনা হয় –যোহন ৩:২০’; ‘আর যারা খ্রিস্টের, তারা কামনা ও লালসাসহ মাংসকে ক্রুশে দিয়েছে –গালাতীয় ৫:২৪।’",
+      "translation_quote": "…we know that thou art a teacher come from God ... –John 3:2. / …Verily, verily, I say unto thee ... –John 3:3. / That which is born of the flesh is flesh ... –John 3:6. / The heart is deceitful above all things ... –Jeremiah 17:9. / I the LORD search the heart, I try the reins… –Jeremiah 17:10. / …How can a man be born when he is old? ... –John 3:4. / …as Moses lifted up the serpent in the wilderness ... –John 3:14. / …every one that doeth evil hateth the light ... –John 3:20 / And they that are Christ’s have crucified the flesh ... –Galatians 5:24."
+    },
+    {
+      "location": "translation.html: প্রথম ul, দশটি li",
+      "severity": "major",
+      "source_quote": "That if thou shalt confess with thy mouth the Lord Jesus ... –Romans 10:9-10. / Then Peter said unto them, Repent ... –Acts 2:38. / …the word preached did not profit them ... –Hebrews 4:2. / But without faith it is impossible to please him… –Hebrews 11:6. / And he came … preaching the baptism of repentance ... –Luke 3:3. / I am the door ... –John 10:9. / …Whosoever will come after me ... –Mark 8:34-35. / Behold, I stand at the door, and knock ... –Revelation 3:20. / …And Jesus said unto him, Thou hast both seen him ... –John 9:35-38. / For by grace are ye saved through faith ... –Ephesians 2:8-9.",
+      "suggested_fix": "li ও em অক্ষুণ্ণ রেখে দশটি উদ্ধৃতি যথাক্রমে বাংলায় দিন: ‘যদি তুমি মুখে প্রভু যীশুকে স্বীকার কর এবং হৃদয়ে বিশ্বাস কর যে ঈশ্বর তাঁকে মৃতদের মধ্য থেকে উঠিয়েছেন, তবে তুমি পরিত্রাণ পাবে… –রোমীয় ১০:৯-১০।’; ‘তখন পিতর তাঁদের বললেন, অনুতাপ করো, আর পাপের ক্ষমার জন্য তোমরা প্রত্যেকে যীশু খ্রিস্টের নামে বাপ্তিস্ম গ্রহণ করো; তাতে তোমরা পবিত্র আত্মার দান পাবে –প্রেরিত ২:৩৮।’; ‘…প্রচারিত বাক্য তাদের কোনো উপকার করেনি, কারণ শ্রোতাদের মধ্যে তা বিশ্বাসের সঙ্গে মিশ্রিত হয়নি –ইব্রীয় ৪:২।’; ‘কিন্তু বিশ্বাস ছাড়া তাঁকে সন্তুষ্ট করা অসম্ভব… –ইব্রীয় ১১:৬।’; ‘আর তিনি এলেন … পাপের ক্ষমার জন্য অনুতাপের বাপ্তিস্ম প্রচার করতে করতে –লূক ৩:৩।’; ‘আমিই দরজা; আমার মধ্য দিয়ে কেউ প্রবেশ করলে সে পরিত্রাণ পাবে… –যোহন ১০:৯।’; ‘…কেউ যদি আমার অনুসরণ করতে চায়, সে নিজেকে অস্বীকার করুক, নিজের ক্রুশ তুলে নিক এবং আমাকে অনুসরণ করুক… –মার্ক ৮:৩৪-৩৫।’; ‘দেখো, আমি দরজায় দাঁড়িয়ে আঘাত করছি; কেউ যদি আমার স্বর শোনে ও দরজা খোলে, তবে আমি তার কাছে প্রবেশ করব এবং তার সঙ্গে আহার করব, আর সেও আমার সঙ্গে আহার করবে –প্রকাশিত বাক্য ৩:২০।’; ‘…আর যীশু তাকে বললেন, তুমি তাঁকে দেখেছ, এবং যিনি তোমার সঙ্গে কথা বলছেন তিনিই সেই ব্যক্তি। সে বলল, প্রভু, আমি বিশ্বাস করি। আর সে তাঁকে উপাসনা করল –যোহন ৯:৩৫-৩৮।’; ‘কারণ অনুগ্রহেই বিশ্বাসের মাধ্যমে তোমরা পরিত্রাণ পেয়েছ … এটি ঈশ্বরের দান; কাজের ফলে নয়… –ইফিষীয় ২:৮-৯।’",
+      "translation_quote": "দশটি li-ই ইংরেজিতে রয়েছে: ‘That if thou shalt confess with thy mouth the Lord Jesus…’, ‘Then Peter said unto them, Repent…’, ‘…the word preached did not profit them…’, ‘But without faith it is impossible to please him…’, ‘And he came … preaching the baptism of repentance…’, ‘I am the door…’, ‘…Whosoever will come after me…’, ‘Behold, I stand at the door, and knock…’, ‘…And Jesus said unto him, Thou hast both seen him…’, ‘For by grace are ye saved through faith…’।"
+    },
+    {
+      "location": "translation.html: ‘আজ আমরা’ দিয়ে শুরু অনুচ্ছেদ",
+      "severity": "major",
+      "source_quote": "Flesh is flesh, not spirit. And spirit is spirit, not flesh. We are born with an adamic nature (a bent towards doing evil) from our mother’s womb.",
+      "suggested_fix": "সংশ্লিষ্ট বাক্যগুলি করুন: ‘মাংস মাংসই, আত্মা নয়। আর আত্মা আত্মাই, মাংস নয়। আমরা মায়ের গর্ভ থেকেই আদমীয় স্বভাব (মন্দ কাজ করার প্রবণতা) নিয়ে জন্মাই।’",
+      "translation_quote": "মাংশ মাংশ, আত্মা আত্মা। আমরা আদামীয় স্বভাব নিয়ে জন্মাই (ভালোচেস্টায় কণ্ঠপ্রবণতা)।"
+    },
+    {
+      "location": "translation.html: প্রথম অনুচ্ছেদ",
+      "severity": "major",
+      "source_quote": "Clearly evil is taking control.",
+      "suggested_fix": "বাক্যটি করুন: ‘স্পষ্টতই মন্দ নিয়ন্ত্রণ নিচ্ছে।’",
+      "translation_quote": "স্পষ্টতই অসভ্য শক্তি নিয়ন্ত্রণ নিচ্ছে।"
+    },
+    {
+      "location": "translation.html: গুপ্তধনের দৃষ্টান্তের পরিচয়",
+      "severity": "minor",
+      "source_quote": "Jesus tells the parable of a field containing a lost or hidden treasure",
+      "suggested_fix": "করুন: ‘যীশু এমন একটি ক্ষেতের দৃষ্টান্ত বলেন যেখানে হারিয়ে যাওয়া বা লুকানো গুপ্তধন ছিল’। মূল পাঠে ক্ষেতটি ধানের বলে নির্দিষ্ট করা হয়নি।",
+      "translation_quote": "ইশূয়া ধানের ক্ষেতে লুকানো বা হারিয়ে যাওয়া রত্নের দৃষ্টান্ত বলেন"
+    },
+    {
+      "location": "translation.html: গুপ্তধন পাওয়া ব্যক্তির দীর্ঘ অনুচ্ছেদ",
+      "severity": "major",
+      "source_quote": "No one needed to force him to take action. / he will perish—forever.",
+      "suggested_fix": "প্রথম বাক্যটি করুন ‘তাকে পদক্ষেপ নিতে কারও বাধ্য করার প্রয়োজন হয়নি।’ এবং পরের অংশটি করুন ‘তবে সে চিরতরে বিনষ্ট হবে।’",
+      "translation_quote": "কোনো বাধ্যবাধকতা ছিল না যে তাকে কাজ করতে হবে। / তবে সে চিরতরে নশ্বর হয়ে যাবে।"
+    },
+    {
+      "location": "translation.html: আত্মার ফলসংক্রান্ত অনুচ্ছেদ",
+      "severity": "major",
+      "source_quote": "He holds no grudges and loves even his enemies.",
+      "suggested_fix": "করুন: ‘সে কোনো বিদ্বেষ পুষে রাখে না এবং এমনকি তার শত্রুদেরও ভালোবাসে।’",
+      "translation_quote": "সে কদাচিৎ বিদ্বেষ রাখে না এবং তার শত্রুও ভালোবাসে।"
+    },
+    {
+      "location": "translation.html: আত্মার ফলসংক্রান্ত অনুচ্ছেদের শেষ",
+      "severity": "minor",
+      "source_quote": "Then, lo and behold, others begin to sell what they have",
+      "suggested_fix": "‘তারপর, হায়রে’ বদলে দিন ‘তারপর, আশ্চর্য ব্যাপার’ দিয়ে; এখানে বিস্ময় বোঝানো হয়েছে, আক্ষেপ নয়।",
+      "translation_quote": "তারপর, হায়রে, অন্যরাও তাদের যা আছে তা বিক্রি করে"
+    },
+    {
+      "location": "translation.html: বিভিন্ন সম্প্রদায় পরিদর্শনের অনুচ্ছেদ",
+      "severity": "minor",
+      "source_quote": "I have wondered why they continue to look different from the world while they seem to have the same values.",
+      "suggested_fix": "‘আমি মহৎ ভাবে ভেবেছি’ বদলে দিন ‘আমি ভেবেছি’ দিয়ে।",
+      "translation_quote": "আমি মহৎ ভাবে ভেবেছি কেন তারা দেখতে আলাদা থাকলেও একই মূল্যবোধ বহন করে।"
+    },
+    {
+      "location": "translation.html: মানবস্বভাব দমনসংক্রান্ত অনুচ্ছেদ",
+      "severity": "major",
+      "source_quote": "We may try, like the masses, to tame our human nature with all of its desires and passions.",
+      "suggested_fix": "করুন: ‘আমরা হয়তো অধিকাংশ মানুষের মতো আমাদের মানবস্বভাবকে তার সমস্ত কামনা ও আবেগসহ বশে আনার চেষ্টা করি।’",
+      "translation_quote": "আমরা ভিড়ের মতো চেষ্টা করতে পারি আমাদের মানব স্বভাবকে এর সবই ইচ্ছা ও আকাঙ্ক্ষা দিয়ে দমন করতে।"
+    },
+    {
+      "location": "translation.html: প্রেরিত পুস্তকসংক্রান্ত অনুচ্ছেদ; translation.section",
+      "severity": "minor",
+      "source_quote": "the book of Acts / MUSINGS OF A MISSIONARY",
+      "suggested_fix": "‘অ্যাক্টস বইটি’ বদলে প্রচলিত বাংলা নাম ‘প্রেরিত পুস্তকটি’ ব্যবহার করুন। section করুন ‘একজন মিশনারির ভাবনা’; ‘একা’ এখানে অনুপস্থিত একাকিত্বের অর্থ যোগ করেছে।",
+      "translation_quote": "অ্যাক্টস বইটি / একা মিশনারির চিন্তাধারা"
+    }
+  ],
   "id": "a2faf9444bf6ed3bbdb0aa43cb0bae83",
   "issue_id": "1a7070c9-fd4f-546b-a220-f267ddb8cf5f",
   "language": "ben",
@@ -98,11 +211,13 @@
     }
   },
   "protected": false,
+  "quality_score": 32,
   "rejection_reason": "Audit the full candidate against the authoritative English and substantiate each finding",
   "review_attempts": 1,
   "review_model": "gpt-6.1-sol",
+  "review_model_actual": "gpt-6.1-sol",
   "source_snapshot": "state/sources/fd006f3144de976329b408867c5ed33ed80fe393c62d7c79f01f54f10a8134c7.json",
-  "stage": "review1",
+  "stage": "correct",
   "stage_budget": {
     "initial_stage": "review1",
     "max_candidate_bytes": 120000,
@@ -115,7 +230,7 @@
     "total_reserved_usd": 0.779376,
     "version": 1
   },
-  "status": "in_batch",
+  "status": "queued",
   "translation_attempts": 0,
   "translation_key": "d14a8e9ac7f4c07525900d0c21ec1a6c29c2da40405328d077639b18af091bf1",
   "translation_model_actual": "gpt-5-mini-2025-08-07"
