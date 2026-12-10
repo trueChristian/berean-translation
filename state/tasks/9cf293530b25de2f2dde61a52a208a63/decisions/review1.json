@@ -1,0 +1,21 @@
+{
+  "findings": [
+    {
+      "location": "پہلا پیراگراف؛ جملہ 2",
+      "severity": "minor",
+      "source_quote": "“an ever-gracious Providence”",
+      "suggested_fix": "“ہمیشہ مہربان خدا کی تدبیر”",
+      "translation_quote": "“ہمیشہ مہربانی کرنے والی تقدیر”"
+    },
+    {
+      "location": "تصویر 3، alt متن",
+      "severity": "minor",
+      "source_quote": "“Adults and children gathered around a table with hands clasped”",
+      "suggested_fix": "“بالغ افراد اور بچے میز کے گرد ہاتھ جوڑے جمع ہیں”",
+      "translation_quote": "“بالغ افراد اور بچے میز کے گرد ہاتھ باندھے جمع ہیں”"
+    }
+  ],
+  "outcome": "quality_pass",
+  "reason": null,
+  "stage": "review1"
+}

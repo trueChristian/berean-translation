@@ -5,7 +5,6 @@
   "autonomous_recovery": false,
   "base_html_sha256": null,
   "base_metadata_sha256": null,
-  "batch": "b94d426d744e49f5b4aac62ce859ad90",
   "campaign": "auto-6d2c6dce4c5f91c1c06dcdf49200bf3063f29e1ff859831c1107407ad24eac27",
   "created_at": "2026-12-04T11:20:39+00:00",
   "events": [
@@ -28,10 +27,38 @@
         },
         "total_tokens": 4528
       }
+    },
+    {
+      "model": "gpt-6-luna",
+      "stage": "review1",
+      "usage": {
+        "completion_tokens": 1148,
+        "completion_tokens_details": {
+          "accepted_prediction_tokens": 0,
+          "audio_tokens": 0,
+          "reasoning_tokens": 941,
+          "rejected_prediction_tokens": 0
+        },
+        "prompt_tokens": 4882,
+        "prompt_tokens_details": {
+          "audio_tokens": 0,
+          "cache_write_tokens": 3779,
+          "cached_tokens": 1100
+        },
+        "total_tokens": 6030
+      }
     }
   ],
   "failure_kind": "structured_response",
-  "findings": [],
+  "findings": [
+    {
+      "location": "Prisoner’s letter, paragraph beginning “God is establishing…”",
+      "severity": "major",
+      "source_quote": "“men in prison can not be fathers and husbands”",
+      "suggested_fix": "Replace “vaders en eggenote” with “vaders en eggenote” is not suitable; use “vaders en eggenote” only if referring to wives. To convey “fathers and husbands,” write: “mans in die tronk nie vaders en eggenote kan wees nie” → “mans in die tronk nie vaders en eggenote kan wees nie” is still incorrect; use “mans in die tronk nie vaders en eggenote (mans) kan wees nie.”",
+      "translation_quote": "“mans in die tronk nie vaders en eggenote kan wees nie”"
+    }
+  ],
   "id": "df521549f888ebdedbfa2ca14f975f92",
   "issue_id": "535e096a-7dbd-4c94-9d0b-76b121c8bed1",
   "language": "afr",
@@ -120,11 +147,13 @@
     }
   },
   "protected": false,
+  "quality_score": 92,
   "rejection_reason": "Audit the full candidate against the authoritative English and substantiate each finding",
   "review_attempts": 1,
   "review_model": "gpt-6-luna",
+  "review_model_actual": "gpt-6-luna",
   "source_snapshot": "state/sources/885e2a88177a8fd11f602aaaf7c64b5b874f60077e07b8fed3fd953410824bad.json",
-  "stage": "review1",
+  "stage": "correct",
   "stage_budget": {
     "initial_stage": "translate",
     "max_candidate_bytes": 120000,
@@ -138,7 +167,7 @@
     "total_reserved_usd": 0.087664,
     "version": 1
   },
-  "status": "in_batch",
+  "status": "queued",
   "translation_attempts": 1,
   "translation_key": "3d387c69dcc8afbb21ccab49ccee09dcf963f53ed2bd5ae63bfbcc6187e59021",
   "translation_model_actual": "gpt-6-luna"

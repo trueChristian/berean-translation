@@ -1,0 +1,32 @@
+{
+  "received_at": "2026-12-10T00:56:28+00:00",
+  "response": {
+    "content": "{\"findings\":[{\"location\":\"HTML, Absatz 2\",\"severity\":\"minor\",\"source_quote\":\"“...and really emancipated with the freedom which belongs to the citizens of the kingdom of God…”\",\"suggested_fix\":\"„… und wirklich in die Freiheit geführt, die den Bürgern des Reiches Gottes zukommt …“\",\"translation_quote\":\"„… und wirklich mit der Freiheit emanzipiert, die den Bürgern des Reiches Gottes zukommt …“\"}],\"findings_complete\":true,\"passed\":true,\"score\":98}",
+    "content_bytes": 472,
+    "content_evidence_truncated": false,
+    "content_sha256": "e1865ad02b4cf78042283c2076fa89e38ac782bb18f6236c84942b13d14fb023",
+    "finish_reason": "stop",
+    "model": "gpt-6-luna",
+    "outcome": "structured_response",
+    "provider_failure": null,
+    "usage": {
+      "completion_tokens": 708,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 577,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 5152,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 4049,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 5860
+    }
+  },
+  "review_attempts": 1,
+  "stage": "review1",
+  "translation_attempts": 1
+}

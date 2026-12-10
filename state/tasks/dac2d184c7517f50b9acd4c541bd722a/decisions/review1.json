@@ -1,0 +1,14 @@
+{
+  "findings": [
+    {
+      "location": "Paragraph beginning “I fratelli devono imparare…”",
+      "severity": "major",
+      "source_quote": "“While still other matters probably have to be prayed three or five times before the various burdens for them are discharged.”",
+      "suggested_fix": "Replace “Altre ancora probabilmente richiedono cinque preghiere prima che i vari pesi relativi siano deposti” with “Altre ancora probabilmente richiedono tre o cinque preghiere prima che i vari pesi relativi siano deposti.”",
+      "translation_quote": "“Altre ancora probabilmente richiedono cinque preghiere prima che i vari pesi relativi siano deposti.”"
+    }
+  ],
+  "outcome": "quality_rejection",
+  "reason": null,
+  "stage": "review1"
+}

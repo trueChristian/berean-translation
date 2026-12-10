@@ -1,0 +1,32 @@
+{
+  "received_at": "2026-12-10T00:56:15+00:00",
+  "response": {
+    "content": "{\"findings\":[{\"location\":\"Section 2, paragraph 3\",\"severity\":\"minor\",\"source_quote\":\"“as He answered our cry in such an overwhelming manner”\",\"suggested_fix\":\"«καθώς Εκείνος απάντησε στην έκκλησή μας με τόσο εντυπωσιακό τρόπο»\",\"translation_quote\":\"«καθώς Εκείνος απάντησε στην έκκλησή μας με τόσο συντριπτικό τρόπο»\"},{\"location\":\"Section 3, paragraph 2\",\"severity\":\"minor\",\"source_quote\":\"“I have developed a Charity mindset—‘What would Charity say about this or that.’”\",\"suggested_fix\":\"«έχω αναπτύξει μια νοοτροπία προσανατολισμένη στην Charity —“Τι θα έλεγε η Charity γι’ αυτό ή για εκείνο;”»\",\"translation_quote\":\"«έχω αναπτύξει μια νοοτροπία εξάρτησης από την Charity —“Τι θα έλεγε η Charity γι’ αυτό ή για εκείνο;”»\"}],\"findings_complete\":true,\"passed\":true,\"score\":97}",
+    "content_bytes": 1063,
+    "content_evidence_truncated": false,
+    "content_sha256": "df7611397507403798bde4978164f8f12393ee583825c2ce16861539d42e97d4",
+    "finish_reason": "stop",
+    "model": "gpt-6-luna",
+    "outcome": "structured_response",
+    "provider_failure": null,
+    "usage": {
+      "completion_tokens": 1194,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 937,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 8052,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 6949,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 9246
+    }
+  },
+  "review_attempts": 1,
+  "stage": "review1",
+  "translation_attempts": 1
+}

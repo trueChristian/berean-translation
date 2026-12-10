@@ -1,0 +1,28 @@
+{
+  "findings": [
+    {
+      "location": "Título",
+      "severity": "minor",
+      "source_quote": "“Sharpened Words for Little Ones”",
+      "suggested_fix": "Considere “Palavras afiadas para os pequeninos” para preservar a metáfora de “sharpened”.",
+      "translation_quote": "“Palavras aprimoradas para os pequeninos”"
+    },
+    {
+      "location": "Autocontrole, lista de exemplos",
+      "severity": "minor",
+      "source_quote": "“Appetites that are out of control”",
+      "suggested_fix": "Use “apetites descontrolados” ou “desejos físicos descontrolados”, conforme o sentido pretendido; “desejos descontrolados” é mais amplo.",
+      "translation_quote": "“Desejos descontrolados”"
+    },
+    {
+      "location": "União familiar, parágrafo introdutório",
+      "severity": "minor",
+      "source_quote": "“their faith had been tested and stretched”",
+      "suggested_fix": "Acrescente a ideia de que a fé foi ampliada, por exemplo: “a fé deles havia sido provada e ampliada”.",
+      "translation_quote": "“a fé deles havia sido provada e fortalecida”"
+    }
+  ],
+  "outcome": "quality_pass",
+  "reason": null,
+  "stage": "review1"
+}

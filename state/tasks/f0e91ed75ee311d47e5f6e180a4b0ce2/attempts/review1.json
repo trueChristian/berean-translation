@@ -1,0 +1,32 @@
+{
+  "received_at": "2026-12-10T00:56:40+00:00",
+  "response": {
+    "content": "{\"findings\":[{\"location\":\"HTML, paragraph 6\",\"severity\":\"major\",\"source_quote\":\"However, when Mr. Talmage had prayed a short time with him, David said, Go to Jacob, he needs you more than I do now, I presume.\",\"suggested_fix\":\"Tuttavia, dopo aver pregato con lui per un po’, David disse: «Vai da Jacob; ora, suppongo, ha più bisogno di te di quanto ne abbia io. È nella rimessa dei carri».\",\"translation_quote\":\"Tuttavia, dopo aver pregato con lui per un po’, il signor Talmage disse: «Vai da Jacob; ora, suppongo, ha più bisogno di te di quanto ne abbia io. È nella rimessa dei carri».\"}],\"findings_complete\":true,\"passed\":false,\"score\":92}",
+    "content_bytes": 653,
+    "content_evidence_truncated": false,
+    "content_sha256": "fdce12284b33d399b3336a83c47d7ad6bd9a5aceed7a1966296cdece12d93f23",
+    "finish_reason": "stop",
+    "model": "gpt-6-luna",
+    "outcome": "structured_response",
+    "provider_failure": null,
+    "usage": {
+      "completion_tokens": 538,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 350,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 2675,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 1572,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 3213
+    }
+  },
+  "review_attempts": 1,
+  "stage": "review1",
+  "translation_attempts": 1
+}

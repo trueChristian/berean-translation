@@ -1,0 +1,21 @@
+{
+  "findings": [
+    {
+      "location": "Absatz über Gewohnheiten, Satz über Pünktlichkeit",
+      "severity": "major",
+      "source_quote": "It is something to have punctuality in the observance of two hours each day, enforced from the very dawn of life.",
+      "suggested_fix": "Es ist etwas, wenn die Pünktlichkeit bei der Einhaltung von zwei Stunden täglich schon von frühester Kindheit an eingefordert wird.",
+      "translation_quote": "Es ist nicht belanglos, wenn die Pünktlichkeit bei der Einhaltung zweier täglicher Gebetszeiten schon von frühester Kindheit an eingefordert wird."
+    },
+    {
+      "location": "Absatz über das Vorlesen der Bibel, Satz über die Familie",
+      "severity": "minor",
+      "source_quote": "A family thus trained cannot be ignorant of the Word.",
+      "suggested_fix": "Eine so erzogene Familie kann das Wort Gottes nicht verkennen.",
+      "translation_quote": "Eine so erzogene Familie kann das Wort nicht nicht kennen."
+    }
+  ],
+  "outcome": "quality_rejection",
+  "reason": null,
+  "stage": "review1"
+}

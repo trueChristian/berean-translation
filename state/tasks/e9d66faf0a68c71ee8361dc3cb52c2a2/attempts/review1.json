@@ -1,0 +1,32 @@
+{
+  "received_at": "2026-12-10T00:56:37+00:00",
+  "response": {
+    "content": "{\"findings\":[{\"location\":\"Article title\",\"severity\":\"minor\",\"source_quote\":\"Sharpened Words for Little Ones\",\"suggested_fix\":\"Palabras que agudizan a los más pequeños\",\"translation_quote\":\"Palabras que forman a los más pequeños\"},{\"location\":\"Opening paragraph\",\"severity\":\"minor\",\"source_quote\":\"There is a sober, deep felt joy and satisfaction in the heart of the craftsman\",\"suggested_fix\":\"El corazón del artesano siente un gozo solemne y profundo, así como satisfacción\",\"translation_quote\":\"El corazón del artesano siente un gozo y una satisfacción serios y profundos\"},{\"location\":\"Paragraph beginning “Padres, Dios está con ustedes”\",\"severity\":\"minor\",\"source_quote\":\"Pick up the tools with your hands and open it\",\"suggested_fix\":\"Tomen las herramientas con las manos, ábranlas y comiencen a hablar.\",\"translation_quote\":\"Tomen las herramientas con las manos, ábranla y comiencen a hablar.\"},{\"location\":\"Paragraph beginning “No hace mucho”\",\"severity\":\"minor\",\"source_quote\":\"their faith had been tested and stretched\",\"suggested_fix\":\"su fe había sido puesta a prueba y ensanchada\",\"translation_quote\":\"su fe había sido puesta a prueba y fortalecida\"}],\"findings_complete\":true,\"passed\":true,\"score\":97}",
+    "content_bytes": 1237,
+    "content_evidence_truncated": false,
+    "content_sha256": "0c32a9b00be31fec0fe884025671267351061013370baa8eec028ed50beda8c6",
+    "finish_reason": "stop",
+    "model": "gpt-6-luna",
+    "outcome": "structured_response",
+    "provider_failure": null,
+    "usage": {
+      "completion_tokens": 756,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 474,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 4511,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 3408,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 5267
+    }
+  },
+  "review_attempts": 1,
+  "stage": "review1",
+  "translation_attempts": 1
+}

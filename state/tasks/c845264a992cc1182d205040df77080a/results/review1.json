@@ -1,0 +1,52 @@
+{
+  "provenance": {
+    "model": "gpt-6-luna",
+    "request_id": "fe117853-8a87-4f28-b69d-bce80d7fa0b0",
+    "response_id": "chatcmpl-EtMUuXpjHkeROIMLk3iBYYhvgSoDp",
+    "usage": {
+      "completion_tokens": 843,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 602,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 2424,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 1321,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 3267
+    }
+  },
+  "received_at": "2026-12-10T00:56:26+00:00",
+  "result": {
+    "findings": [
+      {
+        "location": "Paragraph 2",
+        "severity": "minor",
+        "source_quote": "with giving yourself totally and unreservedly to me",
+        "suggested_fix": "جب تک تم خود کو مکمل طور پر اور بے قید و شرط میرے حوالے کرنے ... سے مطمئن نہ ہو جاؤ۔",
+        "translation_quote": "جب تک تم خود کو مکمل طور پر اور بلا تحفظ میرے حوالے کرنے ... سے مطمئن نہ ہو جاؤ۔"
+      },
+      {
+        "location": "Paragraph 4",
+        "severity": "minor",
+        "source_quote": "a picture of your relationship with me",
+        "suggested_fix": "میں چاہتا ہوں کہ تم مجسم صورت میں میرے ساتھ اپنے تعلق کی تصویر دیکھو۔",
+        "translation_quote": "میں چاہتا ہوں کہ تم مجسم صورت میں اپنے میرے ساتھ تعلق کی تصویر دیکھو۔"
+      },
+      {
+        "location": "Paragraph 5",
+        "severity": "minor",
+        "source_quote": "I offer you myself.",
+        "suggested_fix": "میں اپنے آپ کو تمہارے لیے پیش کرتا ہوں۔",
+        "translation_quote": "میں خود کو تمہارے سپرد کرتا ہوں۔"
+      }
+    ],
+    "findings_complete": true,
+    "passed": true,
+    "score": 96
+  }
+}

@@ -1,0 +1,32 @@
+{
+  "received_at": "2026-12-10T00:56:47+00:00",
+  "response": {
+    "content": "{\"findings\":[{\"location\":\"blockquote, 2 Cor. 12:8\",\"severity\":\"minor\",\"source_quote\":\"“Concerning this thing I besought the Lord thrice”\",\"suggested_fix\":\"«Об этом я трижды молил Господа, чтобы Он удалил это от меня».\",\"translation_quote\":\"«По этой причине я трижды молил Господа, чтобы удалил его от меня»\"},{\"location\":\"Second image alt text\",\"severity\":\"minor\",\"source_quote\":\"alt=\\\"A man praying with other kneeling people behind him\\\"\",\"suggested_fix\":\"alt=\\\"Мужчина молится, а позади него другие люди тоже молятся на коленях\\\"\",\"translation_quote\":\"alt=\\\"Мужчина молится, а позади него на коленях стоят другие люди\\\"\"}],\"findings_complete\":true,\"passed\":true,\"score\":98}",
+    "content_bytes": 887,
+    "content_evidence_truncated": false,
+    "content_sha256": "4d75624c620526e86713ea278d10745ee23e799bfe666cdbb82a9153c8fde808",
+    "finish_reason": "stop",
+    "model": "gpt-6-luna",
+    "outcome": "structured_response",
+    "provider_failure": null,
+    "usage": {
+      "completion_tokens": 638,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 445,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 4826,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 3723,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 5464
+    }
+  },
+  "review_attempts": 1,
+  "stage": "review1",
+  "translation_attempts": 1
+}

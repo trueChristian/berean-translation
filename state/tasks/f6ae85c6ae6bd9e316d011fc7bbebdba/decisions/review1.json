@@ -1,0 +1,21 @@
+{
+  "findings": [
+    {
+      "location": "Paragraphe 1",
+      "severity": "minor",
+      "source_quote": "All of us mothers have those times",
+      "suggested_fix": "Nous, les mères, avons toutes ces moments",
+      "translation_quote": "Nous, les mères, avons toutes ces moments"
+    },
+    {
+      "location": "Paragraphe 14",
+      "severity": "minor",
+      "source_quote": "We have learned that this means listening to things rehearsed in great detail that we have already heard or don’t feel are greatly important.",
+      "suggested_fix": "Nous avons appris que cela signifie écouter attentivement des choses racontées dans les moindres détails, même si nous les avons déjà entendues ou ne les jugeons pas très importantes.",
+      "translation_quote": "Nous avons appris que cela signifie écouter, racontés dans les moindres détails, des faits que nous avons déjà entendus ou qui ne nous semblent pas très importants."
+    }
+  ],
+  "outcome": "quality_pass",
+  "reason": null,
+  "stage": "review1"
+}

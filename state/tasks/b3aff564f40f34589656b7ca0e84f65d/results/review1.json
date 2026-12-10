@@ -1,0 +1,38 @@
+{
+  "provenance": {
+    "model": "gpt-6-luna",
+    "request_id": "6f9935ad-627b-48f1-9184-34df80666b7f",
+    "response_id": "chatcmpl-EtMUvYxh4eofkf0kQOBdtP1M2QZ2I",
+    "usage": {
+      "completion_tokens": 784,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 646,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 3033,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 1930,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 3817
+    }
+  },
+  "received_at": "2026-12-10T00:56:18+00:00",
+  "result": {
+    "findings": [
+      {
+        "location": "Paragraph 3",
+        "severity": "major",
+        "source_quote": "“your sinful lusts, your worldly affections, and vain conversations”",
+        "suggested_fix": "Replace “mazungumzo yenu ya bure” with “mwenendo wenu wa ubatili” to convey the archaic sense of “vain conversations” as vain conduct.",
+        "translation_quote": "“tamaa zenu za dhambi, mapenzi yenu ya kidunia na mazungumzo yenu ya bure”"
+      }
+    ],
+    "findings_complete": true,
+    "passed": false,
+    "score": 93
+  }
+}

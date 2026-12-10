@@ -1,0 +1,35 @@
+{
+  "findings": [
+    {
+      "location": "Article title",
+      "severity": "minor",
+      "source_quote": "Sharpened Words for Little Ones",
+      "suggested_fix": "Palabras que agudizan a los más pequeños",
+      "translation_quote": "Palabras que forman a los más pequeños"
+    },
+    {
+      "location": "Opening paragraph",
+      "severity": "minor",
+      "source_quote": "There is a sober, deep felt joy and satisfaction in the heart of the craftsman",
+      "suggested_fix": "El corazón del artesano siente un gozo solemne y profundo, así como satisfacción",
+      "translation_quote": "El corazón del artesano siente un gozo y una satisfacción serios y profundos"
+    },
+    {
+      "location": "Paragraph beginning “Padres, Dios está con ustedes”",
+      "severity": "minor",
+      "source_quote": "Pick up the tools with your hands and open it",
+      "suggested_fix": "Tomen las herramientas con las manos, ábranlas y comiencen a hablar.",
+      "translation_quote": "Tomen las herramientas con las manos, ábranla y comiencen a hablar."
+    },
+    {
+      "location": "Paragraph beginning “No hace mucho”",
+      "severity": "minor",
+      "source_quote": "their faith had been tested and stretched",
+      "suggested_fix": "su fe había sido puesta a prueba y ensanchada",
+      "translation_quote": "su fe había sido puesta a prueba y fortalecida"
+    }
+  ],
+  "outcome": "quality_pass",
+  "reason": null,
+  "stage": "review1"
+}

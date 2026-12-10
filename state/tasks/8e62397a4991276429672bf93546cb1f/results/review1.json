@@ -1,0 +1,38 @@
+{
+  "provenance": {
+    "model": "gpt-6-luna",
+    "request_id": "9efb7546-4dab-41f1-a758-082b8ce68663",
+    "response_id": "chatcmpl-EtMUi28xyq1yw048xkv8YB2X7nky7",
+    "usage": {
+      "completion_tokens": 875,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 687,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 2460,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 1357,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 3335
+    }
+  },
+  "received_at": "2026-12-10T00:56:04+00:00",
+  "result": {
+    "findings": [
+      {
+        "location": "마지막 문단, 고린도후서 12:9 인용",
+        "severity": "major",
+        "source_quote": "“Most gladly therefore I will rather glory in my infirmities, that the power of Christ may rest upon me”",
+        "suggested_fix": "그러므로 나는 오히려 나의 약한 것들을 더욱 기쁘게 자랑하겠습니다. 이는 그리스도의 능력이 내게 머물게 하려는 것입니다”(고린도후서 12:9).",
+        "translation_quote": "“그러므로 나는 오히려 나의 약한 것들을 더욱 기쁘게 자랑하여 그리스도의 능력이 내게 머물게 하겠습니다”(고린도후서 12:9)."
+      }
+    ],
+    "findings_complete": true,
+    "passed": false,
+    "score": 92
+  }
+}

@@ -1,0 +1,38 @@
+{
+  "provenance": {
+    "model": "gpt-6-luna",
+    "request_id": "b705aa0f-011d-481c-8922-e11999e712eb",
+    "response_id": "chatcmpl-EtMVOsWiEUpr7I55MSnAorN82ieBw",
+    "usage": {
+      "completion_tokens": 688,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 604,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 1930,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 827,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 2618
+    }
+  },
+  "received_at": "2026-12-10T00:56:42+00:00",
+  "result": {
+    "findings": [
+      {
+        "location": "Poem, final two lines",
+        "severity": "minor",
+        "source_quote": "and praise thy name for ever.",
+        "suggested_fix": "ונהלל את שמך לעולם.",
+        "translation_quote": "ונודה לשמך לעולם."
+      }
+    ],
+    "findings_complete": true,
+    "passed": true,
+    "score": 98
+  }
+}

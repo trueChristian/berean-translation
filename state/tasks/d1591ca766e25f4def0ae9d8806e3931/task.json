@@ -5,7 +5,6 @@
   "autonomous_recovery": false,
   "base_html_sha256": null,
   "base_metadata_sha256": null,
-  "batch": "b94d426d744e49f5b4aac62ce859ad90",
   "campaign": "auto-6d2c6dce4c5f91c1c06dcdf49200bf3063f29e1ff859831c1107407ad24eac27",
   "created_at": "2026-12-04T11:20:40+00:00",
   "events": [
@@ -28,10 +27,39 @@
         },
         "total_tokens": 17996
       }
+    },
+    {
+      "model": "gpt-6-luna",
+      "stage": "review1",
+      "usage": {
+        "completion_tokens": 1058,
+        "completion_tokens_details": {
+          "accepted_prediction_tokens": 0,
+          "audio_tokens": 0,
+          "reasoning_tokens": 908,
+          "rejected_prediction_tokens": 0
+        },
+        "prompt_tokens": 18313,
+        "prompt_tokens_details": {
+          "audio_tokens": 0,
+          "cache_write_tokens": 17210,
+          "cached_tokens": 1100
+        },
+        "total_tokens": 19371
+      }
     }
   ],
   "failure_kind": "structured_response",
-  "findings": [],
+  "findings": [
+    {
+      "location": "Acróstico, linhas 4–6",
+      "severity": "minor",
+      "source_quote": "“To (1 Timothy)” and “Teach (Titus)”",
+      "suggested_fix": "Ajuste as palavras em português para que o acróstico e as referências correspondam entre si; por exemplo, use “A (1 Timóteo)” e “Ensina (Tito)” sem destacar letras que não correspondem às palavras ou referências.",
+      "translation_quote": "“A (A Timóteo)” and “Ensina (Tito)”"
+    }
+  ],
+  "finished_at": "2026-12-10T00:56:29+00:00",
   "id": "d1591ca766e25f4def0ae9d8806e3931",
   "issue_id": "5506718d-515a-46be-9107-b916f8f90710",
   "language": "por",
@@ -120,9 +148,11 @@
     }
   },
   "protected": false,
+  "quality_score": 97,
   "rejection_reason": "Audit the full candidate against the authoritative English and substantiate each finding",
   "review_attempts": 1,
   "review_model": "gpt-6-luna",
+  "review_model_actual": "gpt-6-luna",
   "source_snapshot": "state/sources/b8833b2a9c9dbba2ace54ecd04583fb1b53fbcaef16b801be0ca100e52350e64.json",
   "stage": "review1",
   "stage_budget": {
@@ -138,7 +168,7 @@
     "total_reserved_usd": 0.133963,
     "version": 1
   },
-  "status": "in_batch",
+  "status": "complete",
   "translation_attempts": 1,
   "translation_key": "9d3bd09429fe199d5e480bdd27bc92c3f4f26fe96bcbf6b9438b17947b5d49ce",
   "translation_model_actual": "gpt-6-luna"

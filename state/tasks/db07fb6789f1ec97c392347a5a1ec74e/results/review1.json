@@ -1,0 +1,45 @@
+{
+  "provenance": {
+    "model": "gpt-6-luna",
+    "request_id": "e8a3ec7b-7f8b-4d64-b5a4-842571a6c4d5",
+    "response_id": "chatcmpl-EtMVk9Iu7gdnhgu1j7lCsI0Ol0dEq",
+    "usage": {
+      "completion_tokens": 799,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 590,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 4853,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 3750,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 5652
+    }
+  },
+  "received_at": "2026-12-10T00:56:32+00:00",
+  "result": {
+    "findings": [
+      {
+        "location": "Letter from Michigan, paragraph beginning “חיי התפילה שלנו”",
+        "severity": "major",
+        "source_quote": "“what it is to travail in prayer”",
+        "suggested_fix": "Replace “להיאנח בתפילה” with “להיאבק בתפילה” or “להתייסר בתפילה” to convey the intense, laborious struggle described in the source.",
+        "translation_quote": "“מה פירוש הדבר להיאנח בתפילה”"
+      },
+      {
+        "location": "Letter from Texas, paragraph beginning “אלוהים מכונן”",
+        "severity": "minor",
+        "source_quote": "“in our dayroom”",
+        "suggested_fix": "Replace “בחדר היום שלנו” with “בחדר המשותף שלנו” to refer idiomatically to the shared room in a prison.",
+        "translation_quote": "“בחדר היום שלנו”"
+      }
+    ],
+    "findings_complete": true,
+    "passed": false,
+    "score": 91
+  }
+}

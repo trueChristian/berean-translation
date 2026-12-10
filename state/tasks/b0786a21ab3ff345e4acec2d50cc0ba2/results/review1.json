@@ -1,0 +1,45 @@
+{
+  "provenance": {
+    "model": "gpt-6-luna",
+    "request_id": "1c615c50-8fc5-437e-87dc-8ee4745f4e4c",
+    "response_id": "chatcmpl-EtMUoupEzgnYgdOlpDnGvNopWSwKk",
+    "usage": {
+      "completion_tokens": 791,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 634,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 4934,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 3831,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 5725
+    }
+  },
+  "received_at": "2026-12-10T00:56:16+00:00",
+  "result": {
+    "findings": [
+      {
+        "location": "First paragraph",
+        "severity": "minor",
+        "source_quote": "“May God grant us all discerning hearts”",
+        "suggested_fix": "«Må Gud gi oss alle evne til å skjelne»",
+        "translation_quote": "«Må Gud gi oss alle et skjelneevnefullt hjerte»"
+      },
+      {
+        "location": "Paragraph beginning “Helligdommens rektor”",
+        "severity": "minor",
+        "source_quote": "“a universalistic place of vocation”",
+        "suggested_fix": "«et universelt sted for kall»",
+        "translation_quote": "«et universelt kallsted»"
+      }
+    ],
+    "findings_complete": true,
+    "passed": true,
+    "score": 97
+  }
+}

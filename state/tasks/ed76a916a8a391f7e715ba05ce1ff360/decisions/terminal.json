@@ -1,0 +1,21 @@
+{
+  "findings": [
+    {
+      "location": "HTML, paragraph beginning « Trois hommes commencèrent… »",
+      "severity": "minor",
+      "source_quote": "“to see his hand stir the lives of those around them”",
+      "suggested_fix": "Remplacer « bouleverser la vie » par « agir dans la vie » pour éviter l’idée de bouleversement ou de perturbation.",
+      "translation_quote": "« voir sa main bouleverser la vie de ceux qui les entouraient »"
+    },
+    {
+      "location": "HTML, paragraphe beginning « Bientôt, le groupe compta quatre hommes… »",
+      "severity": "minor",
+      "source_quote": "“each one desperate to see God move”",
+      "suggested_fix": "Remplacer « chacun désespérant de voir Dieu agir » par « chacun brûlant de voir Dieu agir » ou « chacun aspirant ardemment à voir Dieu agir ».",
+      "translation_quote": "« chacun désespérant de voir Dieu agir »"
+    }
+  ],
+  "outcome": "complete",
+  "reason": null,
+  "stage": "terminal"
+}

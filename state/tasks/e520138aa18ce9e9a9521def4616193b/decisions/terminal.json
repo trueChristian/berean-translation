@@ -1,0 +1,14 @@
+{
+  "findings": [
+    {
+      "location": "Paragraph beginning “על העם היהודי...” — quotation from the Catechism",
+      "severity": "minor",
+      "source_quote": "“To the Jews ‘belong the sonship, the glory, the covenants…’”",
+      "suggested_fix": "Replace ״שייכים הבנים״ with ״שייך מעמד הבנים״ to convey the status of sonship rather than the sons themselves.",
+      "translation_quote": "״שייכים הבנים, הכבוד, הבריתות…״"
+    }
+  ],
+  "outcome": "complete",
+  "reason": null,
+  "stage": "terminal"
+}

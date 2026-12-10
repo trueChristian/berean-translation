@@ -1,0 +1,32 @@
+{
+  "received_at": "2026-12-10T00:56:30+00:00",
+  "response": {
+    "content": "{\"findings\":[{\"location\":\"Paragraph beginning “Riconosciamo, io e voi…”\",\"severity\":\"major\",\"source_quote\":\"“working by His Spirit alone to bring them to the knowledge of Himself and their need of Him”\",\"suggested_fix\":\"Replace “alla conoscenza di sé” with “alla conoscenza di lui”, so the sentence reads: “operando soltanto attraverso il suo Spirito per condurli alla conoscenza di lui e del loro bisogno di lui”.\" ,\"translation_quote\":\"“operando soltanto attraverso il suo Spirito per condurli alla conoscenza di sé e del loro bisogno di lui”\"}],\"findings_complete\":true,\"passed\":false,\"score\":94}",
+    "content_bytes": 627,
+    "content_evidence_truncated": false,
+    "content_sha256": "b9a0bc4808bd513f88f3f68ef08575cd23a9a0800d160eacdf4c6b6c3d8662e3",
+    "finish_reason": "stop",
+    "model": "gpt-6-luna",
+    "outcome": "structured_response",
+    "provider_failure": null,
+    "usage": {
+      "completion_tokens": 1126,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 961,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 11321,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 10218,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 12447
+    }
+  },
+  "review_attempts": 1,
+  "stage": "review1",
+  "translation_attempts": 1
+}

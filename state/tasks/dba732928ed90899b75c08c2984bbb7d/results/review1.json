@@ -1,0 +1,38 @@
+{
+  "provenance": {
+    "model": "gpt-6-luna",
+    "request_id": "39c08b12-dea1-4021-949d-8c880ee4b9de",
+    "response_id": "chatcmpl-EtMUodgAq8vnJv5FR2YTtJn02B5CL",
+    "usage": {
+      "completion_tokens": 679,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 480,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 6608,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 5505,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 7287
+    }
+  },
+  "received_at": "2026-12-10T00:56:33+00:00",
+  "result": {
+    "findings": [
+      {
+        "location": "HTML, first section, paragraph beginning „Der Herr war uns gnädig“",
+        "severity": "major",
+        "source_quote": "“many hearts were changed and spirits were provoked by the Holy Spirit into personal revival, something for which I have been crying to the Lord for, for quite some time now.”",
+        "suggested_fix": "Der Herr war uns gnädig, und viele Herzen wurden verändert; der Heilige Geist entfachte in vielen Menschen eine persönliche Erweckung – etwas, worum ich den Herrn schon seit geraumer Zeit angefleht habe.",
+        "translation_quote": "“Der Herr war uns gnädig, und viele Herzen wurden verändert; der Heilige Geist entfachte in vielen Menschen eine persönliche Erweckung. Darum flehe ich den Herrn schon seit geraumer Zeit an.”"
+      }
+    ],
+    "findings_complete": true,
+    "passed": false,
+    "score": 92
+  }
+}

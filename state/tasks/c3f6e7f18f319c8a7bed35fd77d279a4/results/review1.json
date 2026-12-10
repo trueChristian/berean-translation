@@ -1,0 +1,38 @@
+{
+  "provenance": {
+    "model": "gpt-6-luna",
+    "request_id": "0b10b27c-4e1f-4cd2-81ce-2cc3e3f972d2",
+    "response_id": "chatcmpl-EtMV3EpkuEnPV0E9oYudlPNzPknma",
+    "usage": {
+      "completion_tokens": 758,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 651,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 2395,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 1292,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 3153
+    }
+  },
+  "received_at": "2026-12-10T00:56:24+00:00",
+  "result": {
+    "findings": [
+      {
+        "location": "HTML, first paragraph",
+        "severity": "major",
+        "source_quote": "“If you loved us, Lord, then rescue us.”",
+        "suggested_fix": "“As U ons liefgehad het, Here, red ons dan.”",
+        "translation_quote": "“As U ons liefgehad het, Here, sou U ons gered het.”"
+      }
+    ],
+    "findings_complete": true,
+    "passed": false,
+    "score": 93
+  }
+}

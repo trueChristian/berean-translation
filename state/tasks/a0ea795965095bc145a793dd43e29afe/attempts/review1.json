@@ -1,0 +1,32 @@
+{
+  "received_at": "2026-12-10T00:56:11+00:00",
+  "response": {
+    "content": "{\"findings\":[{\"location\":\"শেষ অনুচ্ছেদ\",\"severity\":\"minor\",\"source_quote\":\"The work of soul winning is wise because of the eternal rewards that this laborer will experience.\",\"suggested_fix\":\"আত্মা জয়ের কাজ জ্ঞানপূর্ণ, কারণ এই কাজে নিয়োজিত ব্যক্তি অনন্ত পুরস্কার লাভ করবে।\",\"translation_quote\":\"আত্মা জয়ের কাজ জ্ঞানপূর্ণ, কারণ এই পরিশ্রমী যে অনন্ত পুরস্কার লাভ করবে।\"}],\"findings_complete\":true,\"passed\":true,\"score\":97}",
+    "content_bytes": 703,
+    "content_evidence_truncated": false,
+    "content_sha256": "a0d91ee3831ef1de0ad8fbf023e0c454b0a4b0dda72cce860f040a68c60f1c66",
+    "finish_reason": "stop",
+    "model": "gpt-6-luna",
+    "outcome": "structured_response",
+    "provider_failure": null,
+    "usage": {
+      "completion_tokens": 794,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 660,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 3977,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 2874,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 4771
+    }
+  },
+  "review_attempts": 1,
+  "stage": "review1",
+  "translation_attempts": 1
+}

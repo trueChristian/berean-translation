@@ -1,0 +1,32 @@
+{
+  "received_at": "2026-12-10T00:56:41+00:00",
+  "response": {
+    "content": "{\"findings\":[{\"location\":\"HTML, paragraph 2\",\"severity\":\"major\",\"source_quote\":\"Karaga is a town about thirty minutes west of Gushiegu and is possibly the area where Mel and Barbie will base out of in the future.\",\"suggested_fix\":\"Karaga è una cittadina a circa trenta minuti a ovest di Gushiegu e potrebbe essere la zona in cui Mel e Barbie stabiliranno la loro base in futuro.\",\"translation_quote\":\"Karaga è una cittadina a circa trenta minuti a ovest di Gushiegu e potrebbe essere la zona da cui Mel e Barbie partiranno in futuro.\"}],\"findings_complete\":true,\"passed\":false,\"score\":94}",
+    "content_bytes": 590,
+    "content_evidence_truncated": false,
+    "content_sha256": "a99c38595472d058e3265c9105359160eef15b6fc8f08aeb0fd68da2debff971",
+    "finish_reason": "stop",
+    "model": "gpt-6-luna",
+    "outcome": "structured_response",
+    "provider_failure": null,
+    "usage": {
+      "completion_tokens": 669,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 512,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 5315,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 4212,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 5984
+    }
+  },
+  "review_attempts": 1,
+  "stage": "review1",
+  "translation_attempts": 1
+}

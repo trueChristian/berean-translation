@@ -1,0 +1,45 @@
+{
+  "provenance": {
+    "model": "gpt-6-luna",
+    "request_id": "660913c4-49cc-4a27-a51a-30ec3333ce97",
+    "response_id": "chatcmpl-EtMUlEoiuhKkr7bVBDhHkVdXkjlu4",
+    "usage": {
+      "completion_tokens": 800,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 632,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 1740,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 637,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 2540
+    }
+  },
+  "received_at": "2026-12-10T00:56:44+00:00",
+  "result": {
+    "findings": [
+      {
+        "location": "Poem, stanza 1, line 3",
+        "severity": "major",
+        "source_quote": "I hear thee sung as mighty in the land,",
+        "suggested_fix": "Ouço-te celebrado em canto como poderoso na terra,",
+        "translation_quote": "Ouço-te cantar como poderoso na terra,"
+      },
+      {
+        "location": "Poem, stanza 2, line 3",
+        "severity": "major",
+        "source_quote": "Leaned me against the tree to die, and rent",
+        "suggested_fix": "Apoiei-me à árvore para morrer, e, dilacerado",
+        "translation_quote": "Encostaram-me à árvore para morrer, e, dilacerado"
+      }
+    ],
+    "findings_complete": true,
+    "passed": false,
+    "score": 90
+  }
+}

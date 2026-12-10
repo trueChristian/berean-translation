@@ -1,0 +1,32 @@
+{
+  "received_at": "2026-12-10T00:56:19+00:00",
+  "response": {
+    "content": "{\"findings\":[{\"location\":\"Paragraf 2\",\"severity\":\"minor\",\"source_quote\":\"“after his immunization shots at the doctor”\",\"suggested_fix\":\"“setelah menerima suntikan imunisasi di tempat praktik dokter”\",\"translation_quote\":\"“setelah menerima suntikan imunisasi di dokter”\"}],\"findings_complete\":true,\"passed\":true,\"score\":99}",
+    "content_bytes": 334,
+    "content_evidence_truncated": false,
+    "content_sha256": "6da2ed21d1d47d703e8096d4c53651e6a245d0009163c8b4aca7b9a4950773ea",
+    "finish_reason": "stop",
+    "model": "gpt-6-luna",
+    "outcome": "structured_response",
+    "provider_failure": null,
+    "usage": {
+      "completion_tokens": 801,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 703,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 6178,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 5075,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 6979
+    }
+  },
+  "review_attempts": 1,
+  "stage": "review1",
+  "translation_attempts": 1
+}

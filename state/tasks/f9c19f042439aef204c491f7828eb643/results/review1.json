@@ -1,0 +1,38 @@
+{
+  "provenance": {
+    "model": "gpt-6-luna",
+    "request_id": "48f0054b-f919-4af1-ae7f-3d82848da90c",
+    "response_id": "chatcmpl-EtMVHUTpqnrOsC9PIgOA1CO5ofnN7",
+    "usage": {
+      "completion_tokens": 602,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 512,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 4658,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 3555,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 5260
+    }
+  },
+  "received_at": "2026-12-10T00:56:45+00:00",
+  "result": {
+    "findings": [
+      {
+        "location": "Opening letter, paragraph 2",
+        "severity": "minor",
+        "source_quote": "their faith had been tested and stretched",
+        "suggested_fix": "их вера подвергалась испытаниям и расширялась",
+        "translation_quote": "их вера подвергалась испытаниям и укреплялась"
+      }
+    ],
+    "findings_complete": true,
+    "passed": true,
+    "score": 98
+  }
+}

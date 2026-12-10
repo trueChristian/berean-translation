@@ -1,0 +1,32 @@
+{
+  "received_at": "2026-12-10T00:56:40+00:00",
+  "response": {
+    "content": "{\"findings\":[{\"location\":\"Article body, Sam’s paragraph beginning “From that moment everything has been different”\",\"severity\":\"major\",\"source_quote\":\"“If any household be in Christ, it is a new house.”\",\"suggested_fix\":\"“Jika suatu rumah tangga ada di dalam Kristus, rumah tangga itu menjadi rumah tangga yang baru.”\",\"translation_quote\":\"“Jika seseorang ada di dalam Kristus, ia adalah ciptaan baru.”\"},{\"location\":\"Article body, Susanna’s paragraph beginning “In the next two weeks that followed”\",\"severity\":\"major\",\"source_quote\":\"“He saved me, even though I am not worthy and in spite of all the evil that I had done.”\",\"suggested_fix\":\"“Dia menyelamatkan saya, meskipun saya tidak layak dan meskipun saya telah melakukan begitu banyak kejahatan.”\",\"translation_quote\":\"“Dia menyelamatkan saya, meskipun saya tidak layak dan terlepas dari segala kejahatan yang telah saya lakukan.”\"}],\"findings_complete\":true,\"passed\":false,\"score\":91}",
+    "content_bytes": 978,
+    "content_evidence_truncated": false,
+    "content_sha256": "0772c2fe6d0a502ff39b2cd893ad491f0b25c938c48b370cd515a0170641d31b",
+    "finish_reason": "stop",
+    "model": "gpt-6-luna",
+    "outcome": "structured_response",
+    "provider_failure": null,
+    "usage": {
+      "completion_tokens": 892,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 648,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 6332,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 5229,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 7224
+    }
+  },
+  "review_attempts": 1,
+  "stage": "review1",
+  "translation_attempts": 1
+}

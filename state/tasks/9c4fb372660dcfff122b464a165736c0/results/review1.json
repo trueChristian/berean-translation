@@ -1,0 +1,38 @@
+{
+  "provenance": {
+    "model": "gpt-6-luna",
+    "request_id": "a9248e71-531d-4966-b066-9496534173e4",
+    "response_id": "chatcmpl-EtMV4DWnxVyl6cf7gTNxagNKXViP4",
+    "usage": {
+      "completion_tokens": 632,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 488,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 8584,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 7481,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 9216
+    }
+  },
+  "received_at": "2026-12-10T00:56:09+00:00",
+  "result": {
+    "findings": [
+      {
+        "location": "Parágrafo final",
+        "severity": "minor",
+        "source_quote": "“pulling down the strongholds of unbelief, walking by feelings, discouragement, and distractions in your prayer life”",
+        "suggested_fix": "“derrubar as fortalezas da incredulidade, de se deixar guiar pelos sentimentos, do desânimo e das distrações em sua vida de oração”",
+        "translation_quote": "“derrubar as fortalezas da incredulidade, de andar pelos sentimentos, do desânimo e das distrações em sua vida de oração”"
+      }
+    ],
+    "findings_complete": true,
+    "passed": true,
+    "score": 99
+  }
+}

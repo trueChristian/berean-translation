@@ -1,0 +1,32 @@
+{
+  "received_at": "2026-12-10T00:56:04+00:00",
+  "response": {
+    "content": "{\"findings\":[{\"location\":\"تیسرے خط کا دوسرا پیراگراف\",\"severity\":\"major\",\"source_quote\":\"we are warring against the flesh that hinders the Bible studies we have started.\",\"suggested_fix\":\"خدا ہمارے کامن روم میں ایمانداروں کی ایک جماعت قائم کر رہا ہے، اور ہم اُس گناہ آلودہ فطرت کے خلاف جنگ کر رہے ہیں جو ہمارے شروع کردہ بائبل مطالعوں میں رکاوٹ بنتی ہے۔\",\"translation_quote\":\"ہم اُس جسمانی خواہش کے خلاف جنگ کر رہے ہیں جو ہمارے شروع کردہ بائبل مطالعوں میں رکاوٹ بنتی ہے۔\"}],\"findings_complete\":true,\"passed\":false,\"score\":94}",
+    "content_bytes": 751,
+    "content_evidence_truncated": false,
+    "content_sha256": "777afcfd8386ae526361842f9a843e0e8487e02d552fe3fe89eaa9156c44f884",
+    "finish_reason": "stop",
+    "model": "gpt-6-luna",
+    "outcome": "structured_response",
+    "provider_failure": null,
+    "usage": {
+      "completion_tokens": 811,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 638,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 5129,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 4026,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 5940
+    }
+  },
+  "review_attempts": 1,
+  "stage": "review1",
+  "translation_attempts": 1
+}

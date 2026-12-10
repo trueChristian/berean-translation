@@ -5,7 +5,6 @@
   "autonomous_recovery": false,
   "base_html_sha256": null,
   "base_metadata_sha256": null,
-  "batch": "b94d426d744e49f5b4aac62ce859ad90",
   "campaign": "auto-6d2c6dce4c5f91c1c06dcdf49200bf3063f29e1ff859831c1107407ad24eac27",
   "created_at": "2026-12-04T11:20:38+00:00",
   "events": [
@@ -28,10 +27,46 @@
         },
         "total_tokens": 2798
       }
+    },
+    {
+      "model": "gpt-6-luna",
+      "stage": "review1",
+      "usage": {
+        "completion_tokens": 676,
+        "completion_tokens_details": {
+          "accepted_prediction_tokens": 0,
+          "audio_tokens": 0,
+          "reasoning_tokens": 532,
+          "rejected_prediction_tokens": 0
+        },
+        "prompt_tokens": 2978,
+        "prompt_tokens_details": {
+          "audio_tokens": 0,
+          "cache_write_tokens": 1875,
+          "cached_tokens": 1100
+        },
+        "total_tokens": 3654
+      }
     }
   ],
   "failure_kind": "structured_response",
-  "findings": [],
+  "findings": [
+    {
+      "location": "Avsnitt 2",
+      "severity": "minor",
+      "source_quote": "“through patient continuance in well-doing”",
+      "suggested_fix": "«ved å holde stand i gode gjerninger»",
+      "translation_quote": "«gjennom utholdende godhet»"
+    },
+    {
+      "location": "Avsnitt 3",
+      "severity": "minor",
+      "source_quote": "“your worldly affections”",
+      "suggested_fix": "«deres verdslige bindinger»",
+      "translation_quote": "«deres verdslige hengivenhet»"
+    }
+  ],
+  "finished_at": "2026-12-10T00:56:13+00:00",
   "id": "a59d8eea4f985166de4c6a6cc77acce0",
   "issue_id": "52c67fc6-2d91-51a3-ae55-c8134ad2ed53",
   "language": "nob",
@@ -120,9 +155,11 @@
     }
   },
   "protected": false,
+  "quality_score": 98,
   "rejection_reason": "Audit the full candidate against the authoritative English and substantiate each finding",
   "review_attempts": 1,
   "review_model": "gpt-6-luna",
+  "review_model_actual": "gpt-6-luna",
   "source_snapshot": "state/sources/13610a82e5b1e049b15d1c83b906cb99f89d54032a333c64c4f26f061ca1a25c.json",
   "stage": "review1",
   "stage_budget": {
@@ -138,7 +175,7 @@
     "total_reserved_usd": 0.086615,
     "version": 1
   },
-  "status": "in_batch",
+  "status": "complete",
   "translation_attempts": 1,
   "translation_key": "60c5b2abb4642a254b1901d331b035c66d038cf3b5debb78dbe91a6221812496",
   "translation_model_actual": "gpt-6-luna"

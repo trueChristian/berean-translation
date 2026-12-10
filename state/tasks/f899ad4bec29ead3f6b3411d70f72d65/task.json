@@ -5,7 +5,6 @@
   "autonomous_recovery": false,
   "base_html_sha256": null,
   "base_metadata_sha256": null,
-  "batch": "b94d426d744e49f5b4aac62ce859ad90",
   "campaign": "auto-6d2c6dce4c5f91c1c06dcdf49200bf3063f29e1ff859831c1107407ad24eac27",
   "created_at": "2026-12-04T11:20:40+00:00",
   "events": [
@@ -28,10 +27,52 @@
         },
         "total_tokens": 6301
       }
+    },
+    {
+      "model": "gpt-6-luna",
+      "stage": "review1",
+      "usage": {
+        "completion_tokens": 982,
+        "completion_tokens_details": {
+          "accepted_prediction_tokens": 0,
+          "audio_tokens": 0,
+          "reasoning_tokens": 724,
+          "rejected_prediction_tokens": 0
+        },
+        "prompt_tokens": 6655,
+        "prompt_tokens_details": {
+          "audio_tokens": 0,
+          "cache_write_tokens": 5552,
+          "cached_tokens": 1100
+        },
+        "total_tokens": 7637
+      }
     }
   ],
   "failure_kind": "structured_response",
-  "findings": [],
+  "findings": [
+    {
+      "location": "Paragraph beginning “While walking around a garden one day”",
+      "severity": "major",
+      "source_quote": "“While walking around a garden one day, a child was asked why he thought a certain tree grew crooked.”",
+      "suggested_fix": "En dag när ett barn gick runt i en trädgård frågade någon barnet varför det trodde att ett visst träd växte snett.",
+      "translation_quote": "“En dag när en man gick runt i en trädgård frågade ett barn varför han trodde att ett visst träd växte snett.”"
+    },
+    {
+      "location": "J.H. Hunter quotation, second paragraph",
+      "severity": "minor",
+      "source_quote": "“Just some slighting remark”",
+      "suggested_fix": "“Bara någon nedlåtande kommentar”",
+      "translation_quote": "“Bara en förbigående kommentar”"
+    },
+    {
+      "location": "Final quotation",
+      "severity": "minor",
+      "source_quote": "“the soul of her little child”",
+      "suggested_fix": "“i sitt lilla barns själ”",
+      "translation_quote": "“i sin lilla barns själ”"
+    }
+  ],
   "id": "f899ad4bec29ead3f6b3411d70f72d65",
   "issue_id": "58e5607a-c1e0-472f-9c84-1527f23cc887",
   "language": "swe",
@@ -120,11 +161,13 @@
     }
   },
   "protected": false,
+  "quality_score": 94,
   "rejection_reason": "Audit the full candidate against the authoritative English and substantiate each finding",
   "review_attempts": 1,
   "review_model": "gpt-6-luna",
+  "review_model_actual": "gpt-6-luna",
   "source_snapshot": "state/sources/9a541ca5080c878040f579babcfaa263a0d202d57772ac955cc62d02c5268cb4.json",
-  "stage": "review1",
+  "stage": "correct",
   "stage_budget": {
     "initial_stage": "translate",
     "max_candidate_bytes": 120000,
@@ -138,7 +181,7 @@
     "total_reserved_usd": 0.088555,
     "version": 1
   },
-  "status": "in_batch",
+  "status": "queued",
   "translation_attempts": 1,
   "translation_key": "584f6d527420faa202b97a3006163d51d76c2e589a848bf23bf21bc350e1dde1",
   "translation_model_actual": "gpt-6-luna"

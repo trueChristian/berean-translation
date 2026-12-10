@@ -1,0 +1,52 @@
+{
+  "provenance": {
+    "model": "gpt-6-luna",
+    "request_id": "08a5eea6-a374-48cc-aca4-20f83611772e",
+    "response_id": "chatcmpl-EtMV9J4DRDBWV86QUuGbG6Xf9BxEt",
+    "usage": {
+      "completion_tokens": 890,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 641,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 2749,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 1646,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 3639
+    }
+  },
+  "received_at": "2026-12-10T00:56:34+00:00",
+  "result": {
+    "findings": [
+      {
+        "location": "3문단",
+        "severity": "major",
+        "source_quote": "passed their mother’s door at two o’clock",
+        "suggested_fix": "“어머니의 방문 앞을 지나며 두 시에”처럼 ‘새벽’을 빼고, 원문에 명시되지 않은 오전·오후를 덧붙이지 마세요.",
+        "translation_quote": "돌아오는 길에 새벽 두 시에 어머니의 방문 앞을 지나며"
+      },
+      {
+        "location": "1문단",
+        "severity": "minor",
+        "source_quote": "with his brother Jacob",
+        "suggested_fix": "“형 제이컵”을 나이를 단정하지 않는 “형제 제이컵”으로 바꾸세요.",
+        "translation_quote": "형 제이컵"
+      },
+      {
+        "location": "9문단",
+        "severity": "minor",
+        "source_quote": "produced a tremendous sensation",
+        "suggested_fix": "부정적인 소동의 뉘앙스가 없는 “큰 반향을 일으켰고”로 다듬으세요.",
+        "translation_quote": "큰 파문이 일었고"
+      }
+    ],
+    "findings_complete": true,
+    "passed": false,
+    "score": 94
+  }
+}

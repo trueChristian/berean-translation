@@ -1,0 +1,52 @@
+{
+  "provenance": {
+    "model": "gpt-6-luna",
+    "request_id": "4cf40c44-5cdd-4c32-ac5b-17ed6fde6ef9",
+    "response_id": "chatcmpl-EtMUtEhVwRZsVz2byNR2aOqmT3OCv",
+    "usage": {
+      "completion_tokens": 1079,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 774,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 5501,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 4398,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 6580
+    }
+  },
+  "received_at": "2026-12-10T00:56:16+00:00",
+  "result": {
+    "findings": [
+      {
+        "location": "Opening editorial paragraph about the family’s financial needs",
+        "severity": "major",
+        "source_quote": "“God always came through, and glorified Himself.”",
+        "suggested_fix": "Replace «ο Θεός πάντοτε επενέβαινε και δοξαζόταν» with «ο Θεός πάντοτε ανταποκρινόταν και δόξαζε τον εαυτό Του» to preserve that God Himself glorified Himself.",
+        "translation_quote": "«ο Θεός πάντοτε επενέβαινε και δοξαζόταν»"
+      },
+      {
+        "location": "Title",
+        "severity": "minor",
+        "source_quote": "“Sharpened Words for Little Ones”",
+        "suggested_fix": "Use «Ακονισμένα λόγια για τα μικρά παιδιά» to retain the sense of sharpened words intended for children.",
+        "translation_quote": "«Λόγια που ακονίζουν τα μικρά παιδιά»"
+      },
+      {
+        "location": "Family Unity paragraph",
+        "severity": "minor",
+        "source_quote": "“Paul’s illustration of the human body”",
+        "suggested_fix": "Replace «Η παραβολή του Παύλου» with «Η εικόνα του Παύλου» or «Το παράδειγμα του Παύλου».",
+        "translation_quote": "«Η παραβολή του Παύλου για το ανθρώπινο σώμα»"
+      }
+    ],
+    "findings_complete": true,
+    "passed": false,
+    "score": 92
+  }
+}

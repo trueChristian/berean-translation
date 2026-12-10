@@ -1,0 +1,32 @@
+{
+  "received_at": "2026-12-10T00:56:45+00:00",
+  "response": {
+    "content": "{\"findings\":[{\"location\":\"Paragraph beginning “The church has gone into captivity”\",\"severity\":\"major\",\"source_quote\":\"“The unconverted have found a comfortable home within her.”\",\"suggested_fix\":\"Replace «غیر مبدل لوگوں» with «غیر ایماندار لوگوں» or «غیر توبہ شدہ لوگوں» to convey that people who have not converted have found a comfortable home in the church.\",\"translation_quote\":\"«غیر مبدل لوگوں نے اُس کے اندر آرام دہ ٹھکانا ڈھونڈ لیا ہے۔»\"}],\"findings_complete\":true,\"passed\":false,\"score\":93}",
+    "content_bytes": 604,
+    "content_evidence_truncated": false,
+    "content_sha256": "683d461f0b20cf818728f72670c79e52e03c762344f999697ec56cf4ab286e59",
+    "finish_reason": "stop",
+    "model": "gpt-6-luna",
+    "outcome": "structured_response",
+    "provider_failure": null,
+    "usage": {
+      "completion_tokens": 950,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 800,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 8092,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 6989,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 9042
+    }
+  },
+  "review_attempts": 1,
+  "stage": "review1",
+  "translation_attempts": 1
+}

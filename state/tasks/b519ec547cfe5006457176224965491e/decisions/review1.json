@@ -1,0 +1,14 @@
+{
+  "findings": [
+    {
+      "location": "Congress statement paragraph",
+      "severity": "major",
+      "source_quote": "“No one religion can irradiate another,” it said",
+      "suggested_fix": "“কোনো ধর্মই অন্য ধর্মকে আলোকিত করতে পারে না,” এতে বলা হয়",
+      "translation_quote": "“কোনো ধর্মই অন্য ধর্মকে মুছে ফেলতে পারে না,” এতে বলা হয়"
+    }
+  ],
+  "outcome": "quality_rejection",
+  "reason": null,
+  "stage": "review1"
+}

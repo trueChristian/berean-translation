@@ -1,0 +1,14 @@
+{
+  "findings": [
+    {
+      "location": "Paragraf pembuka",
+      "severity": "minor",
+      "source_quote": "“this dear old lady”",
+      "suggested_fix": "Ganti “ibu tua yang baik hati ini” dengan “perempuan tua yang terkasih ini” agar tidak menambahkan sifat baik hati yang tidak dinyatakan dalam sumber.",
+      "translation_quote": "“ibu tua yang baik hati ini”"
+    }
+  ],
+  "outcome": "quality_pass",
+  "reason": null,
+  "stage": "review1"
+}

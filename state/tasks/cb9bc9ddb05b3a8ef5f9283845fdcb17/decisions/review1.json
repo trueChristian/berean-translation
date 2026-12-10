@@ -1,0 +1,21 @@
+{
+  "findings": [
+    {
+      "location": "First paragraph",
+      "severity": "major",
+      "source_quote": "“That is the question we asked, no doubt, in s spirit of complaint.”",
+      "suggested_fix": "Vervang ‘in een geest van verzet’ door ‘in een geest van klagen’ (of ‘in een klagende geest’).",
+      "translation_quote": "‘Dat is de vraag die we ongetwijfeld stelden in een geest van verzet.’"
+    },
+    {
+      "location": "Second paragraph",
+      "severity": "minor",
+      "source_quote": "“and has been enabled to say”",
+      "suggested_fix": "Vervang ‘En in staat is gesteld te zeggen’ door ‘en in staat is gesteld te zeggen’, zodat de zin aansluit op de voorafgaande zin.",
+      "translation_quote": "‘En in staat is gesteld te zeggen’"
+    }
+  ],
+  "outcome": "quality_rejection",
+  "reason": null,
+  "stage": "review1"
+}

@@ -1,0 +1,21 @@
+{
+  "findings": [
+    {
+      "location": "অনুচ্ছেদ ৬, শেষ বাক্য",
+      "severity": "major",
+      "source_quote": "“the soul-life actuated or taken charge of by that which was not the Spirit of God”",
+      "suggested_fix": "“প্রাণসত্তা, যা ঈশ্বরের আত্মা নন এমন কিছুর দ্বারা চালিত বা নিয়ন্ত্রিত”",
+      "translation_quote": "“আত্মিক জীবন নয় এমন প্রাণশক্তি, যা ঈশ্বরের আত্মা নন এমন কিছুর দ্বারা চালিত বা নিয়ন্ত্রিত”"
+    },
+    {
+      "location": "অনুচ্ছেদ ৮, প্রথম বাক্য",
+      "severity": "major",
+      "source_quote": "“the soul, which is the natural side of man’s being”",
+      "suggested_fix": "“মানুষের সত্তার স্বাভাবিক দিক—প্রাণসত্তা—যদি তার কোনো বা সব দিকেই”",
+      "translation_quote": "“মানুষের সত্তার স্বাভাবিক দিক—আত্মা—যদি তার কোনো বা সব দিকেই”"
+    }
+  ],
+  "outcome": "quality_rejection",
+  "reason": null,
+  "stage": "review1"
+}

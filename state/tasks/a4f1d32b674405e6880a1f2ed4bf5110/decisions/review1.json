@@ -1,0 +1,35 @@
+{
+  "findings": [
+    {
+      "location": "HTML, paragraph 4",
+      "severity": "major",
+      "source_quote": "Just as this question was arising in my heart, J’s mother shared with me that J had been molested by her boyfriend.",
+      "suggested_fix": "وفيما كان هذا السؤال يخطر ببالي، أخبرتني أم ج. أن صديقها (صديق أم ج.) كان قد اعتدى على ج. جنسيًا.",
+      "translation_quote": "وفي اللحظة التي خطر فيها هذا السؤال ببالي، أخبرتني أم ج. أن صديقها كان قد اعتدى على ج. جنسيًا."
+    },
+    {
+      "location": "HTML, paragraph 9",
+      "severity": "major",
+      "source_quote": "For some of our girls this seemed a trial of discomfort, something new they didn’t think they wanted to adjust to, but getting excited about them myself and wearing them has helped.",
+      "suggested_fix": "بدا ذلك لبعض فتياتنا اختبارًا مزعجًا؛ أمرًا جديدًا لم يظنن أنهن يردن التعود عليه، لكن إظهاري حماسي له وارتدائي هذه الملابس ساعدهن.",
+      "translation_quote": "بدا ذلك لبعض فتياتنا اختبارًا مزعجًا؛ أمرًا جديدًا لم يظنن أنهن يردن التعود عليه، لكن حماسي له وارتدائي إياه ساعدهما."
+    },
+    {
+      "location": "HTML, paragraph 10",
+      "severity": "major",
+      "source_quote": "Then we have learned to have en eagle’s eye over the books we let our children see and read.",
+      "suggested_fix": "ثم تعلمنا أن نراقب الكتب التي نسمح لأطفالنا برؤيتها وقراءتها بعين الصقر.",
+      "translation_quote": "ثم تعلمنا أن نراقب الكتب التي نسمح لأطفالنا برؤيتها وقراءتها بعين الصقر."
+    },
+    {
+      "location": "HTML, paragraph 13",
+      "severity": "major",
+      "source_quote": "Inform them that they should never let anyone touch them or see them.",
+      "suggested_fix": "أخبروهم أنه ينبغي ألا يدعوا أحدًا يلمس أجزاء أجسادهم الخاصة أو يراها.",
+      "translation_quote": "أخبروهم أنه ينبغي ألا يدعوا أحدًا يلمسهم أو يراهم."
+    }
+  ],
+  "outcome": "quality_rejection",
+  "reason": null,
+  "stage": "review1"
+}

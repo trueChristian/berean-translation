@@ -1,0 +1,45 @@
+{
+  "provenance": {
+    "model": "gpt-6-luna",
+    "request_id": "6ffde4eb-9571-4b16-9fe2-57409865eeb3",
+    "response_id": "chatcmpl-EtMUh5M5u7Tu6Uyiwn9vtdm2wbAFX",
+    "usage": {
+      "completion_tokens": 806,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 595,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 8980,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 7877,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 9786
+    }
+  },
+  "received_at": "2026-12-10T00:56:36+00:00",
+  "result": {
+    "findings": [
+      {
+        "location": "Schluss, Absatz über Edward Payson",
+        "severity": "major",
+        "source_quote": "“so that he literally did wear grooves in the wooden floor by his bed from his much praying.”",
+        "suggested_fix": "Ersetze die fehlerhafte Wendung durch: „sodass durch sein häufiges Beten tatsächlich Furchen im Holzboden neben seinem Bett entstanden.“",
+        "translation_quote": "„sodass er durch sein häufiges Beten tatsächlich Furchen in den Holzboden neben seinem Bett kniete.“"
+      },
+      {
+        "location": "Gedicht, letzte Zeile",
+        "severity": "minor",
+        "source_quote": "“In faith that I’ll be used.”",
+        "suggested_fix": "Übersetze den Glaubensbezug, etwa: „Im Glauben, dass ich gebraucht werd.“",
+        "translation_quote": "„und Gott wird mich gebrauchen.“"
+      }
+    ],
+    "findings_complete": true,
+    "passed": false,
+    "score": 92
+  }
+}

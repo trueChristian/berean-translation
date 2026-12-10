@@ -5,7 +5,6 @@
   "autonomous_recovery": false,
   "base_html_sha256": null,
   "base_metadata_sha256": null,
-  "batch": "b94d426d744e49f5b4aac62ce859ad90",
   "campaign": "auto-6d2c6dce4c5f91c1c06dcdf49200bf3063f29e1ff859831c1107407ad24eac27",
   "created_at": "2026-12-04T11:20:38+00:00",
   "events": [
@@ -28,10 +27,46 @@
         },
         "total_tokens": 2077
       }
+    },
+    {
+      "model": "gpt-6-luna",
+      "stage": "review1",
+      "usage": {
+        "completion_tokens": 775,
+        "completion_tokens_details": {
+          "accepted_prediction_tokens": 0,
+          "audio_tokens": 0,
+          "reasoning_tokens": 614,
+          "rejected_prediction_tokens": 0
+        },
+        "prompt_tokens": 2431,
+        "prompt_tokens_details": {
+          "audio_tokens": 0,
+          "cache_write_tokens": 1328,
+          "cached_tokens": 1100
+        },
+        "total_tokens": 3206
+      }
     }
   ],
   "failure_kind": "structured_response",
-  "findings": [],
+  "findings": [
+    {
+      "location": "Puisi, bait 3, baris 5",
+      "severity": "minor",
+      "source_quote": "They believed the love of Christ above,",
+      "suggested_fix": "Mereka percaya pada kasih Kristus yang di atas,",
+      "translation_quote": "Mereka percaya pada kasih Kristus yang di atas segalanya,"
+    },
+    {
+      "location": "Puisi, bait 3, baris 7",
+      "severity": "minor",
+      "source_quote": "The gates of Hell did not prevail—",
+      "suggested_fix": "Gerbang neraka tidak mengalahkan mereka—",
+      "translation_quote": "Gerbang neraka tidak akan menang—"
+    }
+  ],
+  "finished_at": "2026-12-10T00:56:08+00:00",
   "id": "97839cd86e8ce094e692c1cc95de5f54",
   "issue_id": "52c67fc6-2d91-51a3-ae55-c8134ad2ed53",
   "language": "ind",
@@ -120,9 +155,11 @@
     }
   },
   "protected": false,
+  "quality_score": 97,
   "rejection_reason": "Audit the full candidate against the authoritative English and substantiate each finding",
   "review_attempts": 1,
   "review_model": "gpt-6-luna",
+  "review_model_actual": "gpt-6-luna",
   "source_snapshot": "state/sources/60674860534487f62826e9ccd2fd77600eaba340392b9ef7304b0d6dae85fd15.json",
   "stage": "review1",
   "stage_budget": {
@@ -138,7 +175,7 @@
     "total_reserved_usd": 0.086209,
     "version": 1
   },
-  "status": "in_batch",
+  "status": "complete",
   "translation_attempts": 1,
   "translation_key": "c036b6a103f0b1ac6118582b909d6d2203e3426f33dd99b7fe9038a83bc57e0e",
   "translation_model_actual": "gpt-6-luna"

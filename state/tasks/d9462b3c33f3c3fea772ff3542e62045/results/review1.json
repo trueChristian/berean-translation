@@ -1,0 +1,38 @@
+{
+  "provenance": {
+    "model": "gpt-6-luna",
+    "request_id": "c8e62068-6a30-4acf-b5e3-9ddea52d0ea2",
+    "response_id": "chatcmpl-EtMV1ichq4Ch9zLiA76QXVhOTEvxE",
+    "usage": {
+      "completion_tokens": 1104,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 892,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 12549,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 11446,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 13653
+    }
+  },
+  "received_at": "2026-12-10T00:56:31+00:00",
+  "result": {
+    "findings": [
+      {
+        "location": "Paragraf “John Mumford…”; subjudul “Perkumpulan Remaja Pengendalian Diri”; paragraf “Gerakan pengendalian diri…”",
+        "severity": "minor",
+        "source_quote": "“a strong temperance man, standing against drink in every way”; “Juvenile Temperance Society”; “The temperance movement was in full swing”",
+        "suggested_fix": "Untuk menegaskan bahwa temperance merujuk pada gerakan menentang minuman keras, gunakan padanan seperti “gerakan pantang minuman keras” pada penyebutan-penyebutan ini.",
+        "translation_quote": "“pendukung kuat gerakan pengendalian diri, menentang minuman keras dalam segala bentuk”; “Perkumpulan Remaja Pengendalian Diri”; “Gerakan pengendalian diri sedang berkembang pesat”"
+      }
+    ],
+    "findings_complete": true,
+    "passed": true,
+    "score": 97
+  }
+}

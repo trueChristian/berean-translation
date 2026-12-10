@@ -1,0 +1,45 @@
+{
+  "provenance": {
+    "model": "gpt-6-luna",
+    "request_id": "e7cbf42f-1584-4d0b-8831-5c4c2e92ccff",
+    "response_id": "chatcmpl-EtMUtaMKifQtT8l1gg7pPFvbQlsa4",
+    "usage": {
+      "completion_tokens": 676,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 532,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 2978,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 1875,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 3654
+    }
+  },
+  "received_at": "2026-12-10T00:56:13+00:00",
+  "result": {
+    "findings": [
+      {
+        "location": "Avsnitt 2",
+        "severity": "minor",
+        "source_quote": "“through patient continuance in well-doing”",
+        "suggested_fix": "«ved å holde stand i gode gjerninger»",
+        "translation_quote": "«gjennom utholdende godhet»"
+      },
+      {
+        "location": "Avsnitt 3",
+        "severity": "minor",
+        "source_quote": "“your worldly affections”",
+        "suggested_fix": "«deres verdslige bindinger»",
+        "translation_quote": "«deres verdslige hengivenhet»"
+      }
+    ],
+    "findings_complete": true,
+    "passed": true,
+    "score": 98
+  }
+}

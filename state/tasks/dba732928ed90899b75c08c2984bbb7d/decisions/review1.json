@@ -1,0 +1,14 @@
+{
+  "findings": [
+    {
+      "location": "HTML, first section, paragraph beginning „Der Herr war uns gnädig“",
+      "severity": "major",
+      "source_quote": "“many hearts were changed and spirits were provoked by the Holy Spirit into personal revival, something for which I have been crying to the Lord for, for quite some time now.”",
+      "suggested_fix": "Der Herr war uns gnädig, und viele Herzen wurden verändert; der Heilige Geist entfachte in vielen Menschen eine persönliche Erweckung – etwas, worum ich den Herrn schon seit geraumer Zeit angefleht habe.",
+      "translation_quote": "“Der Herr war uns gnädig, und viele Herzen wurden verändert; der Heilige Geist entfachte in vielen Menschen eine persönliche Erweckung. Darum flehe ich den Herrn schon seit geraumer Zeit an.”"
+    }
+  ],
+  "outcome": "quality_rejection",
+  "reason": null,
+  "stage": "review1"
+}

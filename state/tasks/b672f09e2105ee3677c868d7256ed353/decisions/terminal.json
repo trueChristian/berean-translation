@@ -1,0 +1,14 @@
+{
+  "findings": [
+    {
+      "location": "HTML, first poem stanza, final two lines",
+      "severity": "minor",
+      "source_quote": "They smoothed the paths we travel now, / Leading us above.",
+      "suggested_fix": "ومهّدوا الدروب التي نسلكها الآن، / وقادونا إلى العلاء.",
+      "translation_quote": "ومهّدوا الدروب التي نسلكها الآن، / وقادتنا إلى العلاء."
+    }
+  ],
+  "outcome": "complete",
+  "reason": null,
+  "stage": "terminal"
+}

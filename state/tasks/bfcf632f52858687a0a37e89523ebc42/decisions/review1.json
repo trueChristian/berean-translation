@@ -1,0 +1,28 @@
+{
+  "findings": [
+    {
+      "location": "告别信前的叙述段",
+      "severity": "major",
+      "source_quote": "“as unnecessarily offensive as possible”",
+      "suggested_fix": "按原文意思译为“尽可能显得不必要地冒犯人”或其他忠实表达；不要改成“尽可能不冒犯人”。",
+      "translation_quote": "“同时又尽可能不冒犯人”"
+    },
+    {
+      "location": "审判判决段",
+      "severity": "major",
+      "source_quote": "“then throw him upon a wagon, and there tear his body twice with red hot tongs”",
+      "suggested_fix": "将“用烧红的火钳在他身上烙两次”改为表达用烧红的火钳撕扯其身体两次的译法，例如“再用烧红的火钳撕扯他的身体两次”。",
+      "translation_quote": "“然后把他扔到一辆车上，用烧红的火钳在他身上烙两次”"
+    },
+    {
+      "location": "玛格丽特与伯爵夫人的对话（两处）",
+      "severity": "minor",
+      "source_quote": "“if only she could be persuaded to abandon this foolishness”; “I can see that you will not recant.”",
+      "suggested_fix": "将这里的“悔改”改为“放弃这种主张”或“撤回自己的信仰立场”，以表达放弃或撤回信仰主张，而非一般意义上的悔改。",
+      "translation_quote": "“只要能说服她放弃这种愚行”；“我看得出你不会悔改。”"
+    }
+  ],
+  "outcome": "quality_rejection",
+  "reason": null,
+  "stage": "review1"
+}

@@ -1,0 +1,38 @@
+{
+  "provenance": {
+    "model": "gpt-6-luna",
+    "request_id": "d73a43ce-adc8-4547-aedb-2839ee25f69f",
+    "response_id": "chatcmpl-EtMUvgMOr1e3keRiXxEB7ixq4PLcd",
+    "usage": {
+      "completion_tokens": 570,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 451,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 2332,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 1229,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 2902
+    }
+  },
+  "received_at": "2026-12-10T00:56:17+00:00",
+  "result": {
+    "findings": [
+      {
+        "location": "Paragraf pertama",
+        "severity": "minor",
+        "source_quote": "“in solemn triumph and at leisure”",
+        "suggested_fix": "Ganti “dengan leluasa” dengan “tanpa tergesa-gesa” atau “dengan santai” agar makna “at leisure” sebagai tidak terburu-buru lebih jelas.",
+        "translation_quote": "“dalam kemenangan yang agung dan dengan leluasa”"
+      }
+    ],
+    "findings_complete": true,
+    "passed": true,
+    "score": 99
+  }
+}

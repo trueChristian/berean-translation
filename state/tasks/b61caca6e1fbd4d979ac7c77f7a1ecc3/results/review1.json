@@ -1,0 +1,38 @@
+{
+  "provenance": {
+    "model": "gpt-6-luna",
+    "request_id": "ab272a5e-09cf-44df-8cd8-6ddc901b76df",
+    "response_id": "chatcmpl-EtMUlf6LgYJQtGHwpKTSM582wfwGz",
+    "usage": {
+      "completion_tokens": 903,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 785,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 13091,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 11988,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 13994
+    }
+  },
+  "received_at": "2026-12-10T00:56:19+00:00",
+  "result": {
+    "findings": [
+      {
+        "location": "Tragedies, Powerful Influences; paragraph beginning “The third major situation”",
+        "severity": "minor",
+        "source_quote": "“Kate was struck with a severe spinal disease.”",
+        "suggested_fix": "“Kate is deur ’n ernstige siekte van die ruggraat getref.”",
+        "translation_quote": "“Kate deur ’n ernstige rugmurgsiekte getref.”"
+      }
+    ],
+    "findings_complete": true,
+    "passed": true,
+    "score": 98
+  }
+}

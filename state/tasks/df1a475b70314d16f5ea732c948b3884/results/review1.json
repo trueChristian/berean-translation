@@ -1,0 +1,52 @@
+{
+  "provenance": {
+    "model": "gpt-6-luna",
+    "request_id": "0deea975-1f9e-437e-bf95-ca99da4319d9",
+    "response_id": "chatcmpl-EtMUpSVYilrtPbUyuDk6PBz9w0ozj",
+    "usage": {
+      "completion_tokens": 974,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 576,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 4701,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 3598,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 5675
+    }
+  },
+  "received_at": "2026-12-10T00:56:33+00:00",
+  "result": {
+    "findings": [
+      {
+        "location": "Paragraph beginning «حين كنا أمامه»",
+        "severity": "major",
+        "source_quote": "“His precious Spirit has convicted us of sin”",
+        "suggested_fix": "Replace «وبخنا روحه القدوس الثمين على الخطية» with «وبخنا روحه القدوس الثمين على الخطية»? No: use «أداننا روحه القدوس الثمين على الخطية» or, more naturally, «كشف لنا روحه القدوس الثمين خطايانا وبكتنا عليها» to make the Spirit the one convicting them.",
+        "translation_quote": "«وبخنا روحه القدوس الثمين على الخطية»"
+      },
+      {
+        "location": "Paragraph beginning «يقيم الله جسدًا من المؤمنين»",
+        "severity": "major",
+        "source_quote": "“We are now praying for restitution in all of our marriages”",
+        "suggested_fix": "Replace «نصلي الآن من أجل رد الاعتبار إلى جميع زيجاتنا» with «نصلي الآن من أجل إصلاح جميع زيجاتنا» or «استعادة العلاقات الزوجية في جميع زيجاتنا».",
+        "translation_quote": "«نصلي الآن من أجل رد الاعتبار إلى جميع زيجاتنا»"
+      },
+      {
+        "location": "Paragraph beginning «لقد شغلتم قلبي كثيرًا»",
+        "severity": "minor",
+        "source_quote": "“ministries that are leavened by worldly ways, songs, and doctrines”",
+        "suggested_fix": "Replace «خدمات كثيرة تختمر بطرق وأغانٍ وتعاليم دنيوية» with «خدمات كثيرة تتأثر بالأساليب والأغاني والتعاليم الدنيوية» to convey the corrupting influence of worldly things in idiomatic Arabic.",
+        "translation_quote": "«خدمات كثيرة تختمر بطرق وأغانٍ وتعاليم دنيوية»"
+      }
+    ],
+    "findings_complete": true,
+    "passed": false,
+    "score": 91
+  }
+}

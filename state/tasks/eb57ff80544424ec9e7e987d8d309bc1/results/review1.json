@@ -1,0 +1,45 @@
+{
+  "provenance": {
+    "model": "gpt-6-luna",
+    "request_id": "9d33d531-e534-483c-aa33-c22a7af474bb",
+    "response_id": "chatcmpl-EtMUrjB2c0xvf0YCJ3Mw5a6F9OjdV",
+    "usage": {
+      "completion_tokens": 647,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 492,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 3084,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 1981,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 3731
+    }
+  },
+  "received_at": "2026-12-10T00:56:38+00:00",
+  "result": {
+    "findings": [
+      {
+        "location": "HTML, paragraph 3",
+        "severity": "minor",
+        "source_quote": "A rough manner obliterates the obligation conferred",
+        "suggested_fix": "I modi bruschi cancellano il senso di riconoscenza dovuto per il beneficio ricevuto",
+        "translation_quote": "I modi bruschi cancellano il valore del beneficio ricevuto"
+      },
+      {
+        "location": "HTML, paragraph 9",
+        "severity": "minor",
+        "source_quote": "telling disloyalists to sit down quickly",
+        "suggested_fix": "dicendo agli sleali di sedersi in fretta",
+        "translation_quote": "dicendo ai sleali di sedersi in fretta"
+      }
+    ],
+    "findings_complete": true,
+    "passed": true,
+    "score": 96
+  }
+}

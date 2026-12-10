@@ -1,0 +1,38 @@
+{
+  "provenance": {
+    "model": "gpt-6-luna",
+    "request_id": "7a28696c-3da7-4d80-85ee-c28f61633367",
+    "response_id": "chatcmpl-EtMUgNXhGcJqwehuaF6k75RlF0jjA",
+    "usage": {
+      "completion_tokens": 844,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 697,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 11851,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 10748,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 12695
+    }
+  },
+  "received_at": "2026-12-10T00:56:34+00:00",
+  "result": {
+    "findings": [
+      {
+        "location": "Paragraph under “DET PURITANSKA ARVET”",
+        "severity": "minor",
+        "source_quote": "“This is hard for us modern Americans to imagine, but it is because we have a low vision.”",
+        "suggested_fix": "“Det är svårt för oss moderna amerikaner att föreställa oss, men det beror på att vår blick är begränsad.”",
+        "translation_quote": "“Det är svårt för oss moderna amerikaner att föreställa oss, men det beror på att vi har en låg syn.”"
+      }
+    ],
+    "findings_complete": true,
+    "passed": true,
+    "score": 98
+  }
+}

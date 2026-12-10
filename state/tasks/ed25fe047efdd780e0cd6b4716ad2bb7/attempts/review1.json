@@ -1,0 +1,32 @@
+{
+  "received_at": "2026-12-10T00:56:39+00:00",
+  "response": {
+    "content": "{\"findings\":[{\"location\":\"Absatz über Gewohnheiten, Satz über Pünktlichkeit\",\"severity\":\"major\",\"source_quote\":\"It is something to have punctuality in the observance of two hours each day, enforced from the very dawn of life.\",\"suggested_fix\":\"Es ist etwas, wenn die Pünktlichkeit bei der Einhaltung von zwei Stunden täglich schon von frühester Kindheit an eingefordert wird.\",\"translation_quote\":\"Es ist nicht belanglos, wenn die Pünktlichkeit bei der Einhaltung zweier täglicher Gebetszeiten schon von frühester Kindheit an eingefordert wird.\"},{\"location\":\"Absatz über das Vorlesen der Bibel, Satz über die Familie\",\"severity\":\"minor\",\"source_quote\":\"A family thus trained cannot be ignorant of the Word.\",\"suggested_fix\":\"Eine so erzogene Familie kann das Wort Gottes nicht verkennen.\",\"translation_quote\":\"Eine so erzogene Familie kann das Wort nicht nicht kennen.\"}],\"findings_complete\":true,\"passed\":false,\"score\":93}",
+    "content_bytes": 935,
+    "content_evidence_truncated": false,
+    "content_sha256": "637e782cedf8092808fb9db1721a35980742c2b5fb322a0d96d76edd7355f5f8",
+    "finish_reason": "stop",
+    "model": "gpt-6-luna",
+    "outcome": "structured_response",
+    "provider_failure": null,
+    "usage": {
+      "completion_tokens": 849,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 623,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 8127,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 7024,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 8976
+    }
+  },
+  "review_attempts": 1,
+  "stage": "review1",
+  "translation_attempts": 1
+}

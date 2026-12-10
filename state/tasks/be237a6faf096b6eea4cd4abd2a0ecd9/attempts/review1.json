@@ -1,0 +1,32 @@
+{
+  "received_at": "2026-12-10T00:56:22+00:00",
+  "response": {
+    "content": "{\"findings\":[{\"location\":\"가족의 연합 단락\",\"severity\":\"minor\",\"source_quote\":\"Paul’s illustration of the human body is so very simple, yet profound.\",\"suggested_fix\":\"바울이 인간의 몸을 예로 든 것은 매우 단순하면서도 심오합니다.\",\"translation_quote\":\"바울이 인간의 몸을 든 예는 매우 단순하면서도 심오합니다.\"}],\"findings_complete\":true,\"passed\":true,\"score\":99}",
+    "content_bytes": 421,
+    "content_evidence_truncated": false,
+    "content_sha256": "1f29a41535ca39fe3307be8cebc39c38361e37c131111e0558fba8e175a3c365",
+    "finish_reason": "stop",
+    "model": "gpt-6-luna",
+    "outcome": "structured_response",
+    "provider_failure": null,
+    "usage": {
+      "completion_tokens": 612,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 498,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 4875,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 3772,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 5487
+    }
+  },
+  "review_attempts": 1,
+  "stage": "review1",
+  "translation_attempts": 1
+}

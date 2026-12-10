@@ -1,0 +1,45 @@
+{
+  "provenance": {
+    "model": "gpt-6-luna",
+    "request_id": "eef290b0-3065-4f5a-9fbc-81b75fd0894a",
+    "response_id": "chatcmpl-EtMUekYf9KpcNMogcNLbVrKzRXlUu",
+    "usage": {
+      "completion_tokens": 933,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 681,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 4921,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 3818,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 5854
+    }
+  },
+  "received_at": "2026-12-10T00:56:05+00:00",
+  "result": {
+    "findings": [
+      {
+        "location": "অনুচ্ছেদ ৬, শেষ বাক্য",
+        "severity": "major",
+        "source_quote": "“the soul-life actuated or taken charge of by that which was not the Spirit of God”",
+        "suggested_fix": "“প্রাণসত্তা, যা ঈশ্বরের আত্মা নন এমন কিছুর দ্বারা চালিত বা নিয়ন্ত্রিত”",
+        "translation_quote": "“আত্মিক জীবন নয় এমন প্রাণশক্তি, যা ঈশ্বরের আত্মা নন এমন কিছুর দ্বারা চালিত বা নিয়ন্ত্রিত”"
+      },
+      {
+        "location": "অনুচ্ছেদ ৮, প্রথম বাক্য",
+        "severity": "major",
+        "source_quote": "“the soul, which is the natural side of man’s being”",
+        "suggested_fix": "“মানুষের সত্তার স্বাভাবিক দিক—প্রাণসত্তা—যদি তার কোনো বা সব দিকেই”",
+        "translation_quote": "“মানুষের সত্তার স্বাভাবিক দিক—আত্মা—যদি তার কোনো বা সব দিকেই”"
+      }
+    ],
+    "findings_complete": true,
+    "passed": false,
+    "score": 88
+  }
+}

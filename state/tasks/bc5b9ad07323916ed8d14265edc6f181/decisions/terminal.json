@@ -1,0 +1,14 @@
+{
+  "findings": [
+    {
+      "location": "Article paragraph beginning “Utmaningen att se till att vi håller vår inställning”",
+      "severity": "minor",
+      "source_quote": "“another equally interesting but still not life-changing information”",
+      "suggested_fix": "Ändra till: “utan i stället en lista över våra senaste program, seminarier eller annan lika intressant men ändå inte livsförvandlande information.”",
+      "translation_quote": "“utan i stället en lista över våra senaste program, seminarier eller annan lika intressant men ändå livsförvandlande? Nej, annan lika intressant men ändå inte livsförvandlande information.”"
+    }
+  ],
+  "outcome": "complete",
+  "reason": null,
+  "stage": "terminal"
+}

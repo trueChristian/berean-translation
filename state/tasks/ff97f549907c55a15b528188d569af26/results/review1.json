@@ -1,0 +1,45 @@
+{
+  "provenance": {
+    "model": "gpt-6-luna",
+    "request_id": "72a23aa5-2baf-4fde-a966-6cd3cffa4bfc",
+    "response_id": "chatcmpl-EtMUsWX57wLD17d7d15SI6QaNRHtS",
+    "usage": {
+      "completion_tokens": 853,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 603,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 6078,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 4975,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 6931
+    }
+  },
+  "received_at": "2026-12-10T00:56:47+00:00",
+  "result": {
+    "findings": [
+      {
+        "location": "الفقرة الرابعة، اقتباس إبراهيم عن الذبيحة",
+        "severity": "major",
+        "source_quote": "“My son, God will provide Himself a lamb for a burnt offering.”",
+        "suggested_fix": "استبدل «يا ابني، الله يرى له الخروف للمحرقة» بـ«يا ابني، الله يدبّر له خروفًا للمحرقة».",
+        "translation_quote": "«يا ابني، الله يرى له الخروف للمحرقة»"
+      },
+      {
+        "location": "الفقرة الثامنة، حديث الوالدين عن مشيئة الله",
+        "severity": "major",
+        "source_quote": "“However, they would never challenge the will of God for our lives.”",
+        "suggested_fix": "استبدل «ومع ذلك، لم يطعنا قط في مشيئة الله لحياتنا» بـ«ومع ذلك، لم يعترضا قط على مشيئة الله لحياتنا».",
+        "translation_quote": "«ومع ذلك، لم يطعنا قط في مشيئة الله لحياتنا»"
+      }
+    ],
+    "findings_complete": true,
+    "passed": false,
+    "score": 91
+  }
+}

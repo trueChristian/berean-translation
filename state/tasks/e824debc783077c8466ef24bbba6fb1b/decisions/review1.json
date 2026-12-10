@@ -1,0 +1,42 @@
+{
+  "findings": [
+    {
+      "location": "첫 번째 방문 장면, 세 번째 문단",
+      "severity": "major",
+      "source_quote": "They had a small fire and it appeared that they were cooking some food.",
+      "suggested_fix": "그들은 작은 불을 피워 놓고 음식을 요리하는 듯했습니다.",
+      "translation_quote": "작은 불을 피워 놓은 것으로 보아 음식을 요리하는 듯했습니다."
+    },
+    {
+      "location": "첫 번째 희생에 관한 묘사, 네 번째 문단",
+      "severity": "major",
+      "source_quote": "The top of it was covered with the blood of the animals along with the dead baby chicken.",
+      "suggested_fix": "꼭대기는 동물들의 피와 죽은 병아리로 뒤덮여 있었습니다.",
+      "translation_quote": "꼭대기에는 동물들의 피와 죽은 병아리가 놓여 있었습니다."
+    },
+    {
+      "location": "첫 번째 희생에 관한 묘사, 네 번째 문단",
+      "severity": "major",
+      "source_quote": "When we asked how the god told them the chief picked up three small stones and dropped them and said that in the way the stones fall their god tells them things.",
+      "suggested_fix": "그 신이 어떻게 알려 주었는지 묻자, 추장은 작은 돌 세 개를 집어 들었다가 떨어뜨리고는 돌들이 떨어지는 방식으로 그들의 신이 여러 가지를 알려 준다고 말했습니다.",
+      "translation_quote": "그 신이 어떻게 알려 주었는지 묻자, 추장은 작은 돌 세 개를 집어 들었다가 떨어뜨리며 돌이 떨어지는 모양으로 그들의 신이 그들에게 여러 가지를 알려 준다고 말했습니다."
+    },
+    {
+      "location": "두 번째 희생, 집회 준비 문단",
+      "severity": "major",
+      "source_quote": "After some singing and testimonies, blind Abdulai preached a very good message.",
+      "suggested_fix": "함께 노래하고 간증을 나눈 뒤, 시각장애인 압둘라이가 아주 훌륭한 메시지를 전했습니다.",
+      "translation_quote": "함께 노래하고 간증을 나눈 뒤, 시각장애인 압둘라이가 아주 훌륭한 메시지를 전했습니다."
+    },
+    {
+      "location": "두 번째 희생, 집회 준비 문단",
+      "severity": "major",
+      "source_quote": "He used twenty-nine of the Creation to Christ slides and preached from those.",
+      "suggested_fix": "그는 「창조에서 그리스도까지」 슬라이드 스물아홉 장을 사용해 설교했습니다.",
+      "translation_quote": "그는 「창조에서 그리스도까지」 슬라이드 중 스물아홉 장을 골라 그것을 바탕으로 설교했습니다."
+    }
+  ],
+  "outcome": "quality_rejection",
+  "reason": null,
+  "stage": "review1"
+}

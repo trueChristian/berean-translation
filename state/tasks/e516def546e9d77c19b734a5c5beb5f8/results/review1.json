@@ -1,0 +1,45 @@
+{
+  "provenance": {
+    "model": "gpt-6-luna",
+    "request_id": "d36653ff-e014-452d-95a7-99f371a80524",
+    "response_id": "chatcmpl-EtMUcnheYZHYGebJhAVNShW0fxhj7",
+    "usage": {
+      "completion_tokens": 740,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 443,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 4348,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 3245,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 5088
+    }
+  },
+  "received_at": "2026-12-10T00:56:35+00:00",
+  "result": {
+    "findings": [
+      {
+        "location": "शीर्षक तथा पूरे लेख में, विशेषकर अनुच्छेद 1–6",
+        "severity": "major",
+        "source_quote": "“The Revival We Need”; “a tremendous spiritual revival”; “A revival of holiness is what we need.”",
+        "suggested_fix": "शीर्षक और लेख में “पुनरुत्थान” के स्थान पर प्रसंगानुसार “जागृति” या “आत्मिक जागृति” करें। उदाहरण: शीर्षक “जिस जागृति की हमें आवश्यकता है”; “एक प्रचंड आत्मिक जागृति से कम कुछ नहीं।” यह बदलाव लेख में इस शब्द के सभी प्रयोगों में समान रूप से करें।",
+        "translation_quote": "“जिस पुनरुत्थान की हमें आवश्यकता है”; “एक प्रचंड आत्मिक पुनरुत्थान से कम कुछ नहीं”; “हमें पवित्रता का पुनरुत्थान चाहिए”"
+      },
+      {
+        "location": "अनुच्छेद 3, जॉन वेस्ली के उद्धरण में",
+        "severity": "major",
+        "source_quote": "“a church whose conversation is in heaven”",
+        "suggested_fix": "“ऐसी कलीसिया जिसके सदस्यों का चालचलन स्वर्गीय है”",
+        "translation_quote": "“ऐसी कलीसिया ... जिसकी बातचीत स्वर्ग में है”"
+      }
+    ],
+    "findings_complete": true,
+    "passed": false,
+    "score": 82
+  }
+}

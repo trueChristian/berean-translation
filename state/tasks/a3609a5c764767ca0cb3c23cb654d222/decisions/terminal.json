@@ -1,0 +1,21 @@
+{
+  "findings": [
+    {
+      "location": "HTML, paragraph 6",
+      "severity": "minor",
+      "source_quote": "“trying to get a few words in between his many.”",
+      "suggested_fix": "Replace “mellan hans många invändningar” with “mellan allt han sade” to convey that they were trying to speak between his many words.",
+      "translation_quote": "“försökte fortfarande få in några ord mellan hans många invändningar”"
+    },
+    {
+      "location": "HTML, paragraph 11",
+      "severity": "minor",
+      "source_quote": "“We don’t usually have an altar call the night of the crusade”",
+      "suggested_fix": "Use a more idiomatic Swedish term for an altar call, such as “Vi brukar inte ha någon inbjudan att komma fram under väckelsemötets kvällsmöte”.",
+      "translation_quote": "“Vi brukar inte ha någon altarutlysning på kvällen under väckelsemötet”"
+    }
+  ],
+  "outcome": "complete",
+  "reason": null,
+  "stage": "terminal"
+}

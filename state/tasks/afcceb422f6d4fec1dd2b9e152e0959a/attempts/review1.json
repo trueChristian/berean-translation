@@ -1,0 +1,32 @@
+{
+  "received_at": "2026-12-10T00:56:16+00:00",
+  "response": {
+    "content": "{\"findings\":[{\"location\":\"Paragraph 3, John Wesley quotation\",\"severity\":\"major\",\"source_quote\":\"“I am with a church whose conversation is in heaven”\",\"suggested_fix\":\"Replace ״אני נמצא בכנסייה ששיחתה בשמים״ with ״אני נמצא בכנסייה שאורח חייה מכוון לשמים״ to convey the source’s meaning of conduct or way of life, not spoken conversation.\",\"translation_quote\":\"״אני נמצא בכנסייה ששיחתה בשמים״\"}],\"findings_complete\":true,\"passed\":false,\"score\":93}",
+    "content_bytes": 541,
+    "content_evidence_truncated": false,
+    "content_sha256": "0fcaddc4e3b95551abdfd5165e08d8c88c9205287255e40dab7a12a24cce4a59",
+    "finish_reason": "stop",
+    "model": "gpt-6-luna",
+    "outcome": "structured_response",
+    "provider_failure": null,
+    "usage": {
+      "completion_tokens": 897,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 759,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 4209,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 3106,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 5106
+    }
+  },
+  "review_attempts": 1,
+  "stage": "review1",
+  "translation_attempts": 1
+}

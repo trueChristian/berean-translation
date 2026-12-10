@@ -1,0 +1,21 @@
+{
+  "findings": [
+    {
+      "location": "Opening paragraph",
+      "severity": "minor",
+      "source_quote": "“Please forgive the long period of silence from our pen (or computer), and come with us as we share some of the thoughts that God has laid on our hearts recently.”",
+      "suggested_fix": "“오랫동안 펜(혹은 컴퓨터)을 놓고 소식을 전하지 못한 점을 용서해 주시고, 하나님께서 최근 저희 마음에 두신 몇 가지 생각을 함께 나누어 보십시오.”",
+      "translation_quote": "“오랫동안 펜(혹은 컴퓨터)을 놓고 소식을 전하지 못한 점을 용서해 주시고, 하나님께서 최근 저희 마음에 두신 몇 가지 생각을 함께 나누어 주십시오.”"
+    },
+    {
+      "location": "Closing paragraph",
+      "severity": "minor",
+      "source_quote": "“to reveal to us the needs of the world in a way that effects us for eternity.”",
+      "suggested_fix": "“세상의 필요를 깨닫게 하시고, 그 깨달음이 우리에게 영원토록 영향을 미치도록 해 주시기를”",
+      "translation_quote": "“세상의 필요를 영원에 영향을 미칠 방식으로 보여 주시기를”"
+    }
+  ],
+  "outcome": "complete",
+  "reason": null,
+  "stage": "terminal"
+}

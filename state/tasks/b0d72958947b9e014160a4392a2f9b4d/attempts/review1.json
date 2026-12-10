@@ -1,0 +1,32 @@
+{
+  "received_at": "2026-12-10T00:56:16+00:00",
+  "response": {
+    "content": "{\"findings\":[{\"location\":\"HTML, final reader quotation\",\"severity\":\"minor\",\"source_quote\":\"“our: clothing, lifestyle, and conduct/behavior all needs to be controlled by our Savior”\",\"suggested_fix\":\"Replace «devono essere tutti guidati dal nostro Salvatore» with «devono essere tutti sotto il controllo del nostro Salvatore» to preserve the source’s sense of being controlled.\",\"translation_quote\":\"«il nostro abbigliamento, il nostro stile di vita e la nostra condotta devono essere tutti guidati dal nostro Salvatore»\"},{\"location\":\"HTML, greeting after the opening paragraph\",\"severity\":\"minor\",\"source_quote\":\"Dear Friends,\",\"suggested_fix\":\"Capitalize the greeting: «Cari amici,»\",\"translation_quote\":\"cari amici,\"}],\"findings_complete\":true,\"passed\":true,\"score\":96}",
+    "content_bytes": 786,
+    "content_evidence_truncated": false,
+    "content_sha256": "d91fd3f990514a87c92e60c8cb2641a0fe1ed2afb6921781f964bd6e63a363c9",
+    "finish_reason": "stop",
+    "model": "gpt-6-luna",
+    "outcome": "structured_response",
+    "provider_failure": null,
+    "usage": {
+      "completion_tokens": 569,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 384,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 2831,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 1728,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 3400
+    }
+  },
+  "review_attempts": 1,
+  "stage": "review1",
+  "translation_attempts": 1
+}

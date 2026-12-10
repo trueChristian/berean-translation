@@ -1,0 +1,14 @@
+{
+  "findings": [
+    {
+      "location": "HTML, final stanza, third line",
+      "severity": "major",
+      "source_quote": "“So now I choose to waste my life for Christ to gain, this world deny.”",
+      "suggested_fix": "Revise the phrase to keep Christ as the one who gains, for example: “Kwa hiyo sasa nachagua kuyapoteza maisha yangu ili Kristo apate faida, na kuikana dunia hii.”",
+      "translation_quote": "“Kwa hiyo sasa nachagua kuyapoteza maisha yangu kwa ajili ya kumpata Kristo, na kuikana dunia hii.”"
+    }
+  ],
+  "outcome": "quality_rejection",
+  "reason": null,
+  "stage": "review1"
+}

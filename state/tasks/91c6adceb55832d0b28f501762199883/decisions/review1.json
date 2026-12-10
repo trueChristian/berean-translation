@@ -1,0 +1,21 @@
+{
+  "findings": [
+    {
+      "location": "Sam —, paragraph beginning «Από εκείνη τη στιγμή όλα ήταν διαφορετικά»",
+      "severity": "major",
+      "source_quote": "“If any household be in Christ, it is a new house.”",
+      "suggested_fix": "«Αν ένα σπιτικό είναι εν Χριστώ, είναι ένα νέο σπιτικό.»",
+      "translation_quote": "«Αν κάποιος ανήκει στον Χριστό, είναι νέο δημιούργημα.»"
+    },
+    {
+      "location": "Susanna —, paragraph beginning «Στις δύο εβδομάδες που ακολούθησαν»",
+      "severity": "major",
+      "source_quote": "“I am free in Christ Jesus, not free in men.”",
+      "suggested_fix": "«Είμαι ελεύθερη εν Χριστώ Ιησού, όχι μέσω ανθρώπων.»",
+      "translation_quote": "«Είμαι ελεύθερη εν Χριστώ Ιησού, όχι ελεύθερη από τους ανθρώπους.»"
+    }
+  ],
+  "outcome": "quality_rejection",
+  "reason": null,
+  "stage": "review1"
+}

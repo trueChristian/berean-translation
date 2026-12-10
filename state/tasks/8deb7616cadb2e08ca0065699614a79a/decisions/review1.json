@@ -1,0 +1,21 @@
+{
+  "findings": [
+    {
+      "location": "Atti 16:31 quotation",
+      "severity": "major",
+      "source_quote": "“Believe on the Lord Jesus Christ, and thou shalt be saved, and thy house.”",
+      "suggested_fix": "«Credi nel Signore Gesù Cristo, e sarai salvato tu e la tua famiglia.» Atti 16:31",
+      "translation_quote": "«Credi nel Signore Gesù, e sarai salvato tu e la tua famiglia.» Atti 16:31"
+    },
+    {
+      "location": "Sam’s paragraph beginning “From that moment everything has been different”",
+      "severity": "major",
+      "source_quote": "“If any household be in Christ, it is a new house.”",
+      "suggested_fix": "«Se una famiglia è in Cristo, è una casa nuova. Le cose vecchie sono passate; ecco, tutte le cose sono diventate nuove.»",
+      "translation_quote": "«Se qualcuno è in Cristo, è una nuova creatura. Le cose vecchie sono passate; ecco, tutte le cose sono diventate nuove.»"
+    }
+  ],
+  "outcome": "quality_rejection",
+  "reason": null,
+  "stage": "review1"
+}

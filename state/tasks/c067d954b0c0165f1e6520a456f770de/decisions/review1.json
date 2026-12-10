@@ -1,0 +1,21 @@
+{
+  "findings": [
+    {
+      "location": "Artikelns åttonde stycke, citatet om mannen som slog Jesus",
+      "severity": "major",
+      "source_quote": "“Find out that man who took the reed from my hand and smote my head”",
+      "suggested_fix": "”Ta reda på vem det var som tog käppen ur min hand och slog mig i huvudet”",
+      "translation_quote": "”Ta reda på vem det var som tog röret ur min hand och slog mig i huvudet”"
+    },
+    {
+      "location": "Artikelns inledande stycke",
+      "severity": "minor",
+      "source_quote": "“The nineteenth century witnessed the greatest advance the Christian church had ever known.”",
+      "suggested_fix": "”1800-talet bevittnade den största utveckling som den kristna kyrkan någonsin hade upplevt.”",
+      "translation_quote": "”1800-talet bevittnade den största framgång den kristna kyrkan någonsin hade upplevt.”"
+    }
+  ],
+  "outcome": "quality_rejection",
+  "reason": null,
+  "stage": "review1"
+}

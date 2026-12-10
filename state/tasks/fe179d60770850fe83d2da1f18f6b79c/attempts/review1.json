@@ -1,0 +1,32 @@
+{
+  "received_at": "2026-12-10T00:56:47+00:00",
+  "response": {
+    "content": "{\"findings\":[{\"location\":\"HTML, абзац о заказе кассет\",\"severity\":\"major\",\"source_quote\":\"5,000 sets of Godly Home tapes ordered in April\",\"suggested_fix\":\"Заменить «кассет „Благочестивая семья“» на «кассет „Благочестивый дом“», сохранив остальной текст.\",\"translation_quote\":\"5 000 комплектов кассет «Благочестивая семья», заказанных в апреле\"},{\"location\":\"HTML, таблица статистики, строка «First Time Orders»\",\"severity\":\"minor\",\"source_quote\":\"First Time Orders\",\"suggested_fix\":\"Заменить на «Заказы, сделанные впервые» или «Первые заказы», чтобы обозначить заказы, а не новых клиентов.\",\"translation_quote\":\"Заказы от новых клиентов\"}],\"findings_complete\":true,\"passed\":false,\"score\":93}",
+    "content_bytes": 987,
+    "content_evidence_truncated": false,
+    "content_sha256": "cc2dd576ee123a6ce925c45bf47be04dc492d025be3856c17218bbf419f5b8ae",
+    "finish_reason": "stop",
+    "model": "gpt-6-luna",
+    "outcome": "structured_response",
+    "provider_failure": null,
+    "usage": {
+      "completion_tokens": 697,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 497,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 5093,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 3990,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 5790
+    }
+  },
+  "review_attempts": 1,
+  "stage": "review1",
+  "translation_attempts": 1
+}

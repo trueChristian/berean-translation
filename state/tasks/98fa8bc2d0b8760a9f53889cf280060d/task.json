@@ -5,7 +5,6 @@
   "autonomous_recovery": false,
   "base_html_sha256": null,
   "base_metadata_sha256": null,
-  "batch": "b94d426d744e49f5b4aac62ce859ad90",
   "campaign": "auto-6d2c6dce4c5f91c1c06dcdf49200bf3063f29e1ff859831c1107407ad24eac27",
   "created_at": "2026-12-04T11:20:38+00:00",
   "events": [
@@ -28,10 +27,59 @@
         },
         "total_tokens": 20424
       }
+    },
+    {
+      "model": "gpt-6-luna",
+      "stage": "review1",
+      "usage": {
+        "completion_tokens": 1299,
+        "completion_tokens_details": {
+          "accepted_prediction_tokens": 0,
+          "audio_tokens": 0,
+          "reasoning_tokens": 866,
+          "rejected_prediction_tokens": 0
+        },
+        "prompt_tokens": 20750,
+        "prompt_tokens_details": {
+          "audio_tokens": 0,
+          "cache_write_tokens": 19647,
+          "cached_tokens": 1100
+        },
+        "total_tokens": 22049
+      }
     }
   ],
   "failure_kind": "structured_response",
-  "findings": [],
+  "findings": [
+    {
+      "location": "subtitle",
+      "severity": "major",
+      "source_quote": "“from Catholicism, to Evangelicalism, to a follower of Jesus”",
+      "suggested_fix": "История пути Майкла Саттлера от католицизма через евангелическое христианство к следованию за Иисусом",
+      "translation_quote": "«от католицизма через евангелизм к следованию за Иисусом»"
+    },
+    {
+      "location": "Paragraph beginning “His view was totally at odds…”",
+      "severity": "major",
+      "source_quote": "“They rejected Michael’s position by constant recourse to 1 Timothy 1:5: ‘love is the end of the law.’”",
+      "suggested_fix": "Заменить «любовь есть исполнение закона» на «любовь есть цель закона», сохранив ссылку 1 Тимофею 1:5.",
+      "translation_quote": "«любовь есть исполнение закона».<sup>2</sup>"
+    },
+    {
+      "location": "Farewell letter, opening paragraph",
+      "severity": "major",
+      "source_quote": "“Paul writes in 1 Timothy 1 that love is the end of the commandment”",
+      "suggested_fix": "Заменить «любовь есть исполнение заповеди» на «любовь есть цель заповеди», сохранив ссылку на 1 Тимофею 1.",
+      "translation_quote": "«Павел пишет в 1 Тимофею 1, что любовь есть исполнение заповеди»"
+    },
+    {
+      "location": "Trial transcript, Michael’s third answer about baptism",
+      "severity": "minor",
+      "source_quote": "“the answer of a good conscience toward God”",
+      "suggested_fix": "Передать смысл как «ответ доброй совести перед Богом» (например, «обращение к Богу доброй совести»), а не как обещание Богу.",
+      "translation_quote": "«обещание Богу доброй совести»"
+    }
+  ],
   "id": "98fa8bc2d0b8760a9f53889cf280060d",
   "issue_id": "52c67fc6-2d91-51a3-ae55-c8134ad2ed53",
   "language": "rus",
@@ -120,11 +168,13 @@
     }
   },
   "protected": false,
+  "quality_score": 91,
   "rejection_reason": "Audit the full candidate against the authoritative English and substantiate each finding",
   "review_attempts": 1,
   "review_model": "gpt-6-luna",
+  "review_model_actual": "gpt-6-luna",
   "source_snapshot": "state/sources/9ae1d07f2c4b44fee107684b774b510897d65e96d040f5d3fc1f5a67b1bcf3ee.json",
-  "stage": "review1",
+  "stage": "correct",
   "stage_budget": {
     "initial_stage": "translate",
     "max_candidate_bytes": 120000,
@@ -138,7 +188,7 @@
     "total_reserved_usd": 0.134729,
     "version": 1
   },
-  "status": "in_batch",
+  "status": "queued",
   "translation_attempts": 1,
   "translation_key": "c81571b8407de495dc2d6d1aafeb37f3c4d16918830be5c912401ea5d01be232",
   "translation_model_actual": "gpt-6-luna"

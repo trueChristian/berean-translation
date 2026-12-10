@@ -1,0 +1,14 @@
+{
+  "findings": [
+    {
+      "location": "Paragraph 3, John Wesley quotation",
+      "severity": "major",
+      "source_quote": "“I am with a church whose conversation is in heaven”",
+      "suggested_fix": "Replace ״אני נמצא בכנסייה ששיחתה בשמים״ with ״אני נמצא בכנסייה שאורח חייה מכוון לשמים״ to convey the source’s meaning of conduct or way of life, not spoken conversation.",
+      "translation_quote": "״אני נמצא בכנסייה ששיחתה בשמים״"
+    }
+  ],
+  "outcome": "quality_rejection",
+  "reason": null,
+  "stage": "review1"
+}

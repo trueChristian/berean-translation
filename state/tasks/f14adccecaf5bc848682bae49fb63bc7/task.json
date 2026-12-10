@@ -5,7 +5,6 @@
   "autonomous_recovery": false,
   "base_html_sha256": null,
   "base_metadata_sha256": null,
-  "batch": "b94d426d744e49f5b4aac62ce859ad90",
   "campaign": "auto-6d2c6dce4c5f91c1c06dcdf49200bf3063f29e1ff859831c1107407ad24eac27",
   "created_at": "2026-12-04T11:20:39+00:00",
   "events": [
@@ -28,10 +27,46 @@
         },
         "total_tokens": 11221
       }
+    },
+    {
+      "model": "gpt-6-luna",
+      "stage": "review1",
+      "usage": {
+        "completion_tokens": 1201,
+        "completion_tokens_details": {
+          "accepted_prediction_tokens": 0,
+          "audio_tokens": 0,
+          "reasoning_tokens": 914,
+          "rejected_prediction_tokens": 0
+        },
+        "prompt_tokens": 11575,
+        "prompt_tokens_details": {
+          "audio_tokens": 0,
+          "cache_write_tokens": 10472,
+          "cached_tokens": 1100
+        },
+        "total_tokens": 12776
+      }
     }
   ],
   "failure_kind": "structured_response",
-  "findings": [],
+  "findings": [
+    {
+      "location": "Opening paragraph",
+      "severity": "minor",
+      "source_quote": "“Please forgive the long period of silence from our pen (or computer), and come with us as we share some of the thoughts that God has laid on our hearts recently.”",
+      "suggested_fix": "“오랫동안 펜(혹은 컴퓨터)을 놓고 소식을 전하지 못한 점을 용서해 주시고, 하나님께서 최근 저희 마음에 두신 몇 가지 생각을 함께 나누어 보십시오.”",
+      "translation_quote": "“오랫동안 펜(혹은 컴퓨터)을 놓고 소식을 전하지 못한 점을 용서해 주시고, 하나님께서 최근 저희 마음에 두신 몇 가지 생각을 함께 나누어 주십시오.”"
+    },
+    {
+      "location": "Closing paragraph",
+      "severity": "minor",
+      "source_quote": "“to reveal to us the needs of the world in a way that effects us for eternity.”",
+      "suggested_fix": "“세상의 필요를 깨닫게 하시고, 그 깨달음이 우리에게 영원토록 영향을 미치도록 해 주시기를”",
+      "translation_quote": "“세상의 필요를 영원에 영향을 미칠 방식으로 보여 주시기를”"
+    }
+  ],
+  "finished_at": "2026-12-10T00:56:41+00:00",
   "id": "f14adccecaf5bc848682bae49fb63bc7",
   "issue_id": "535e096a-7dbd-4c94-9d0b-76b121c8bed1",
   "language": "kor",
@@ -120,9 +155,11 @@
     }
   },
   "protected": false,
+  "quality_score": 96,
   "rejection_reason": "Audit the full candidate against the authoritative English and substantiate each finding",
   "review_attempts": 1,
   "review_model": "gpt-6-luna",
+  "review_model_actual": "gpt-6-luna",
   "source_snapshot": "state/sources/94093dac376b9a3e9b18287c2951d3ba454e48e2ccc021cf74ef06df9a772d14.json",
   "stage": "review1",
   "stage_budget": {
@@ -138,7 +175,7 @@
     "total_reserved_usd": 0.09214,
     "version": 1
   },
-  "status": "in_batch",
+  "status": "complete",
   "translation_attempts": 1,
   "translation_key": "0e69d748b49211cbf22edf93e2cd7b29e381a4cdddc9f324e0a9934d2e036c8a",
   "translation_model_actual": "gpt-6-luna"

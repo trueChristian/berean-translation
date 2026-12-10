@@ -5,7 +5,6 @@
   "autonomous_recovery": false,
   "base_html_sha256": null,
   "base_metadata_sha256": null,
-  "batch": "b94d426d744e49f5b4aac62ce859ad90",
   "campaign": "auto-6d2c6dce4c5f91c1c06dcdf49200bf3063f29e1ff859831c1107407ad24eac27",
   "created_at": "2026-12-04T11:20:41+00:00",
   "events": [
@@ -28,10 +27,46 @@
         },
         "total_tokens": 6493
       }
+    },
+    {
+      "model": "gpt-6-luna",
+      "stage": "review1",
+      "usage": {
+        "completion_tokens": 890,
+        "completion_tokens_details": {
+          "accepted_prediction_tokens": 0,
+          "audio_tokens": 0,
+          "reasoning_tokens": 668,
+          "rejected_prediction_tokens": 0
+        },
+        "prompt_tokens": 6760,
+        "prompt_tokens_details": {
+          "audio_tokens": 0,
+          "cache_write_tokens": 5657,
+          "cached_tokens": 1100
+        },
+        "total_tokens": 7650
+      }
     }
   ],
   "failure_kind": "structured_response",
-  "findings": [],
+  "findings": [
+    {
+      "location": "Article body, paragraph beginning “Etter hvert som tiden gikk”",
+      "severity": "minor",
+      "source_quote": "“this soul-stirring publication”",
+      "suggested_fix": "Change “dette publikasjonen som rører sjelen” to “denne publikasjonen som rører sjelen” (or another idiomatic equivalent), correcting the grammatical gender.",
+      "translation_quote": "“dette publikasjonen som rører sjelen”"
+    },
+    {
+      "location": "Image alt text; paragraphs beginning “Den kvelden, mens jeg gjorde i stand te” and “Til slutt bestemte jeg meg for å være modig”",
+      "severity": "minor",
+      "source_quote": "“over a basin”; “the old basin”",
+      "suggested_fix": "Use “balje” or another clear Norwegian word for a washbasin instead of “fat” in these locations.",
+      "translation_quote": "“over et fat”; “det gamle fatet”"
+    }
+  ],
+  "finished_at": "2026-12-10T00:56:23+00:00",
   "id": "c1369188ded1de8b54b86c5a940ec2a2",
   "issue_id": "58e5607a-c1e0-472f-9c84-1527f23cc887",
   "language": "nob",
@@ -120,9 +155,11 @@
     }
   },
   "protected": false,
+  "quality_score": 97,
   "rejection_reason": "Audit the full candidate against the authoritative English and substantiate each finding",
   "review_attempts": 1,
   "review_model": "gpt-6-luna",
+  "review_model_actual": "gpt-6-luna",
   "source_snapshot": "state/sources/0b291c764e7f3b1709467e68c47870b964c2adcf4fc918c53f5fe535a5de9e12.json",
   "stage": "review1",
   "stage_budget": {
@@ -138,7 +175,7 @@
     "total_reserved_usd": 0.089019,
     "version": 1
   },
-  "status": "in_batch",
+  "status": "complete",
   "translation_attempts": 1,
   "translation_key": "4392914863dd238715ec22024f7973283dbdc3c99f1791cbaaf8ba4ed9c15408",
   "translation_model_actual": "gpt-6-luna"

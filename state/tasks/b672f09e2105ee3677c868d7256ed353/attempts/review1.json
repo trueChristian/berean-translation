@@ -1,0 +1,32 @@
+{
+  "received_at": "2026-12-10T00:56:19+00:00",
+  "response": {
+    "content": "{\"findings\":[{\"location\":\"HTML, first poem stanza, final two lines\",\"severity\":\"minor\",\"source_quote\":\"They smoothed the paths we travel now, / Leading us above.\",\"suggested_fix\":\"ومهّدوا الدروب التي نسلكها الآن، / وقادونا إلى العلاء.\",\"translation_quote\":\"ومهّدوا الدروب التي نسلكها الآن، / وقادتنا إلى العلاء.\"}],\"findings_complete\":true,\"passed\":true,\"score\":98}",
+    "content_bytes": 453,
+    "content_evidence_truncated": false,
+    "content_sha256": "5967e6b85ea48019036e64aaf33505ef2fdc6535d71b36614d33d9fb7ecd40b4",
+    "finish_reason": "stop",
+    "model": "gpt-6-luna",
+    "outcome": "structured_response",
+    "provider_failure": null,
+    "usage": {
+      "completion_tokens": 732,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 612,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 2465,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 1362,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 3197
+    }
+  },
+  "review_attempts": 1,
+  "stage": "review1",
+  "translation_attempts": 1
+}

@@ -5,7 +5,6 @@
   "autonomous_recovery": false,
   "base_html_sha256": null,
   "base_metadata_sha256": null,
-  "batch": "b94d426d744e49f5b4aac62ce859ad90",
   "campaign": "auto-6d2c6dce4c5f91c1c06dcdf49200bf3063f29e1ff859831c1107407ad24eac27",
   "created_at": "2026-12-04T11:20:39+00:00",
   "events": [
@@ -28,10 +27,53 @@
         },
         "total_tokens": 1946
       }
+    },
+    {
+      "model": "gpt-6-luna",
+      "stage": "review1",
+      "usage": {
+        "completion_tokens": 936,
+        "completion_tokens_details": {
+          "accepted_prediction_tokens": 0,
+          "audio_tokens": 0,
+          "reasoning_tokens": 643,
+          "rejected_prediction_tokens": 0
+        },
+        "prompt_tokens": 2300,
+        "prompt_tokens_details": {
+          "audio_tokens": 0,
+          "cache_write_tokens": 1197,
+          "cached_tokens": 1100
+        },
+        "total_tokens": 3236
+      }
     }
   ],
   "failure_kind": "structured_response",
-  "findings": [],
+  "findings": [
+    {
+      "location": "First paragraph",
+      "severity": "minor",
+      "source_quote": "“to be loved thoroughly and exclusively”",
+      "suggested_fix": "Ändra till exempelvis ”och bli älskade helt och hållet och exklusivt” för att återge att kärleken är exklusiv.",
+      "translation_quote": "“och bli älskade helt och hållet och utan förbehåll”"
+    },
+    {
+      "location": "Fourth paragraph",
+      "severity": "minor",
+      "source_quote": "“the love that exemplifies your relationship with me”",
+      "suggested_fix": "Överväg ”den kärlek som gestaltar er relation med mig” för att återge exemplifies snarare än återspeglar.",
+      "translation_quote": "“den kärlek som återspeglar er relation med mig”"
+    },
+    {
+      "location": "Fourth paragraph",
+      "severity": "minor",
+      "source_quote": "“I want you to see in the flesh a picture of your relationship with me.”",
+      "suggested_fix": "Överväg ”Jag vill att du ska få se en levande bild av din relation med mig” för att bevara innebörden av en bild som blir synlig och förkroppsligad.",
+      "translation_quote": "“Jag vill att du ska se en synlig bild av din relation med mig.”"
+    }
+  ],
+  "finished_at": "2026-12-10T00:56:42+00:00",
   "id": "f541d034b8ffb72edb9d7b3fe22d23ad",
   "issue_id": "53fc67f3-b7cd-4f33-a6d7-1e506a2154b0",
   "language": "swe",
@@ -120,9 +162,11 @@
     }
   },
   "protected": false,
+  "quality_score": 97,
   "rejection_reason": "Audit the full candidate against the authoritative English and substantiate each finding",
   "review_attempts": 1,
   "review_model": "gpt-6-luna",
+  "review_model_actual": "gpt-6-luna",
   "source_snapshot": "state/sources/795e087eda129d0346ec9d7b3e0fb89f6e820efaf428ea8c80f0644692574e63.json",
   "stage": "review1",
   "stage_budget": {
@@ -138,7 +182,7 @@
     "total_reserved_usd": 0.086223,
     "version": 1
   },
-  "status": "in_batch",
+  "status": "complete",
   "translation_attempts": 1,
   "translation_key": "a19193c5adb9a74a3d7936276f61c0f35aa671731d68a6be4f4432fb3dd940b4",
   "translation_model_actual": "gpt-6-luna"

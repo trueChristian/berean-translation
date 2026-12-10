@@ -5,7 +5,6 @@
   "autonomous_recovery": false,
   "base_html_sha256": null,
   "base_metadata_sha256": null,
-  "batch": "b94d426d744e49f5b4aac62ce859ad90",
   "campaign": "auto-6d2c6dce4c5f91c1c06dcdf49200bf3063f29e1ff859831c1107407ad24eac27",
   "created_at": "2026-12-04T11:20:40+00:00",
   "events": [
@@ -28,10 +27,39 @@
         },
         "total_tokens": 3894
       }
+    },
+    {
+      "model": "gpt-6-luna",
+      "stage": "review1",
+      "usage": {
+        "completion_tokens": 610,
+        "completion_tokens_details": {
+          "accepted_prediction_tokens": 0,
+          "audio_tokens": 0,
+          "reasoning_tokens": 504,
+          "rejected_prediction_tokens": 0
+        },
+        "prompt_tokens": 4103,
+        "prompt_tokens_details": {
+          "audio_tokens": 0,
+          "cache_write_tokens": 3000,
+          "cached_tokens": 1100
+        },
+        "total_tokens": 4713
+      }
     }
   ],
   "failure_kind": "structured_response",
-  "findings": [],
+  "findings": [
+    {
+      "location": "blockquote, third paragraph",
+      "severity": "minor",
+      "source_quote": "“I also hope we will be encouraged by the answered promise that…”",
+      "suggested_fix": "“我也希望这已经应验的应许能鼓励我们：……”",
+      "translation_quote": "“我也希望那应许已经应验的事能鼓励我们：……”"
+    }
+  ],
+  "finished_at": "2026-12-10T00:56:14+00:00",
   "id": "aa3f4e432fdd549972bd6df36e78f31d",
   "issue_id": "5506718d-515a-46be-9107-b916f8f90710",
   "language": "cmn",
@@ -120,9 +148,11 @@
     }
   },
   "protected": false,
+  "quality_score": 99,
   "rejection_reason": "Audit the full candidate against the authoritative English and substantiate each finding",
   "review_attempts": 1,
   "review_model": "gpt-6-luna",
+  "review_model_actual": "gpt-6-luna",
   "source_snapshot": "state/sources/3c2ea420d2f238d57f482d74d88ee771a74489de806554b462bb7faf18b9d08d.json",
   "stage": "review1",
   "stage_budget": {
@@ -138,7 +168,7 @@
     "total_reserved_usd": 0.087298,
     "version": 1
   },
-  "status": "in_batch",
+  "status": "complete",
   "translation_attempts": 1,
   "translation_key": "1a916451349f4ede066f434d90b08616195aa708576253930b5965fb6a1f5162",
   "translation_model_actual": "gpt-6-luna"

@@ -1,0 +1,14 @@
+{
+  "findings": [
+    {
+      "location": "HTML, first paragraph",
+      "severity": "major",
+      "source_quote": "“If you loved us, Lord, then rescue us.”",
+      "suggested_fix": "“As U ons liefgehad het, Here, red ons dan.”",
+      "translation_quote": "“As U ons liefgehad het, Here, sou U ons gered het.”"
+    }
+  ],
+  "outcome": "quality_rejection",
+  "reason": null,
+  "stage": "review1"
+}

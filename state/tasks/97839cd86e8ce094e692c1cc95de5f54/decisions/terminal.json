@@ -1,0 +1,21 @@
+{
+  "findings": [
+    {
+      "location": "Puisi, bait 3, baris 5",
+      "severity": "minor",
+      "source_quote": "They believed the love of Christ above,",
+      "suggested_fix": "Mereka percaya pada kasih Kristus yang di atas,",
+      "translation_quote": "Mereka percaya pada kasih Kristus yang di atas segalanya,"
+    },
+    {
+      "location": "Puisi, bait 3, baris 7",
+      "severity": "minor",
+      "source_quote": "The gates of Hell did not prevail—",
+      "suggested_fix": "Gerbang neraka tidak mengalahkan mereka—",
+      "translation_quote": "Gerbang neraka tidak akan menang—"
+    }
+  ],
+  "outcome": "complete",
+  "reason": null,
+  "stage": "terminal"
+}

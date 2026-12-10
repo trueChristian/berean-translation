@@ -1,0 +1,38 @@
+{
+  "provenance": {
+    "model": "gpt-6-luna",
+    "request_id": "605c5994-d254-4c68-865f-d61208079015",
+    "response_id": "chatcmpl-EtMVISfvJNObL4Lu6cNy48yoKlXpk",
+    "usage": {
+      "completion_tokens": 873,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 751,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 2490,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 1387,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 3363
+    }
+  },
+  "received_at": "2026-12-10T00:56:16+00:00",
+  "result": {
+    "findings": [
+      {
+        "location": "Second image alt text",
+        "severity": "minor",
+        "source_quote": "Illustration of a robed figure in a rocky tomb",
+        "suggested_fix": "Απεικόνιση μιας μορφής με μακρύ ένδυμα σε έναν βραχώδη τάφο",
+        "translation_quote": "Απεικόνιση μιας μορφής με ρόμπα σε έναν βραχώδη τάφο"
+      }
+    ],
+    "findings_complete": true,
+    "passed": true,
+    "score": 98
+  }
+}

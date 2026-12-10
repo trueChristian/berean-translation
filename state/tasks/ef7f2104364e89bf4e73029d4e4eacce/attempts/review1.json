@@ -1,0 +1,32 @@
+{
+  "received_at": "2026-12-10T00:56:40+00:00",
+  "response": {
+    "content": "{\"findings\":[{\"location\":\"Poem, first stanza, third line\",\"severity\":\"minor\",\"source_quote\":\"For many others fought and wept,\",\"suggested_fix\":\"অনেকেই লড়েছে, অশ্রু ঝরিয়েছে,\",\"translation_quote\":\"কতজন লড়েছে, অশ্রু ঝরিয়েছে,\"}],\"findings_complete\":true,\"passed\":true,\"score\":98}",
+    "content_bytes": 375,
+    "content_evidence_truncated": false,
+    "content_sha256": "916b7b4f88f40ef2d6767b98aadfd0388aeef2f86200eec0acdf446292e637a9",
+    "finish_reason": "stop",
+    "model": "gpt-6-luna",
+    "outcome": "structured_response",
+    "provider_failure": null,
+    "usage": {
+      "completion_tokens": 717,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 610,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 2556,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 1453,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 3273
+    }
+  },
+  "review_attempts": 1,
+  "stage": "review1",
+  "translation_attempts": 1
+}

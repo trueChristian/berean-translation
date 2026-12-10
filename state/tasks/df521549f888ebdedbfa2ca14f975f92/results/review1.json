@@ -1,0 +1,38 @@
+{
+  "provenance": {
+    "model": "gpt-6-luna",
+    "request_id": "4e89b6e9-2476-4083-b072-e65f034e78df",
+    "response_id": "chatcmpl-EtMWGjmc8yi8wGQlGn1DfiDTfTCO0",
+    "usage": {
+      "completion_tokens": 1148,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 941,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 4882,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 3779,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 6030
+    }
+  },
+  "received_at": "2026-12-10T00:56:33+00:00",
+  "result": {
+    "findings": [
+      {
+        "location": "Prisoner’s letter, paragraph beginning “God is establishing…”",
+        "severity": "major",
+        "source_quote": "“men in prison can not be fathers and husbands”",
+        "suggested_fix": "Replace “vaders en eggenote” with “vaders en eggenote” is not suitable; use “vaders en eggenote” only if referring to wives. To convey “fathers and husbands,” write: “mans in die tronk nie vaders en eggenote kan wees nie” → “mans in die tronk nie vaders en eggenote kan wees nie” is still incorrect; use “mans in die tronk nie vaders en eggenote (mans) kan wees nie.”",
+        "translation_quote": "“mans in die tronk nie vaders en eggenote kan wees nie”"
+      }
+    ],
+    "findings_complete": true,
+    "passed": false,
+    "score": 92
+  }
+}

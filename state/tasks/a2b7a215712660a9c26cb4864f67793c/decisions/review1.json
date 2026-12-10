@@ -1,0 +1,21 @@
+{
+  "findings": [
+    {
+      "location": "HTML, paragraph 5",
+      "severity": "major",
+      "source_quote": "J had been molested by her boyfriend.",
+      "suggested_fix": "Replace with «J var blitt seksuelt misbrukt av kjæresten sin.» or «J var blitt seksuelt misbrukt av kjæresten til J.»",
+      "translation_quote": "moren til J meg at kjæresten hennes hadde misbrukt J seksuelt."
+    },
+    {
+      "location": "HTML, paragraph 9",
+      "severity": "minor",
+      "source_quote": "Surely the bloomers of years gone by were the answer.",
+      "suggested_fix": "Use a Norwegian description such as «vide underbukser» for this garment, and use the same term consistently in this paragraph.",
+      "translation_quote": "Gamle dagers bloomers var sikkert løsningen."
+    }
+  ],
+  "outcome": "quality_rejection",
+  "reason": null,
+  "stage": "review1"
+}

@@ -1,0 +1,32 @@
+{
+  "received_at": "2026-12-10T00:56:13+00:00",
+  "response": {
+    "content": "{\"findings\":[{\"location\":\"कविता, “हर माँ को यह पुकार…” की अंतिम पंक्ति\",\"severity\":\"minor\",\"source_quote\":\"“By weaving all Himself into each soul.”\",\"suggested_fix\":\"“हर आत्मा में स्वयं को पूरी तरह बुनकर।”\",\"translation_quote\":\"“हर आत्मा में स्वयं अपने स्वरूप को बुनकर।”\"}],\"findings_complete\":true,\"passed\":true,\"score\":97}",
+    "content_bytes": 532,
+    "content_evidence_truncated": false,
+    "content_sha256": "1fca7fe00da6553b19c0af2f85ff38470151c955bf556c0657548dbb0754b2c8",
+    "finish_reason": "stop",
+    "model": "gpt-6-luna",
+    "outcome": "structured_response",
+    "provider_failure": null,
+    "usage": {
+      "completion_tokens": 905,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 793,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 6987,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 5884,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 7892
+    }
+  },
+  "review_attempts": 1,
+  "stage": "review1",
+  "translation_attempts": 1
+}

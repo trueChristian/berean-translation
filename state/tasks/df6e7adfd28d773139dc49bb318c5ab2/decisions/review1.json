@@ -1,0 +1,14 @@
+{
+  "findings": [
+    {
+      "location": "正文第4段，引文“如果你达到自己的最佳状态”",
+      "severity": "major",
+      "source_quote": "If you attain your best, you have not commenced Christ.",
+      "suggested_fix": "将“也还没有开始认识基督”改为“也还没有开始进入基督的生命”。",
+      "translation_quote": "即使你达到自己的最佳状态，也还没有开始认识基督。"
+    }
+  ],
+  "outcome": "quality_rejection",
+  "reason": null,
+  "stage": "review1"
+}

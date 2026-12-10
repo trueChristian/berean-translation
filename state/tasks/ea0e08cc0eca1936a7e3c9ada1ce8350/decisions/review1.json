@@ -1,0 +1,14 @@
+{
+  "findings": [
+    {
+      "location": "Sam — paragraph beginning “From that moment everything has been different”",
+      "severity": "major",
+      "source_quote": "“If any household be in Christ, it is a new house.”",
+      "suggested_fix": "将对应句改为“若一个家庭在基督里，就是一个新的家庭。”，以保留原文所说的“家庭”，而不是改成“有人”。",
+      "translation_quote": "“若有人在基督里，他就是一个新造的人”"
+    }
+  ],
+  "outcome": "quality_rejection",
+  "reason": null,
+  "stage": "review1"
+}

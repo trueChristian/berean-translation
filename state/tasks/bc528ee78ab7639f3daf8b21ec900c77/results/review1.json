@@ -1,0 +1,38 @@
+{
+  "provenance": {
+    "model": "gpt-6-luna",
+    "request_id": "5de0e882-f80e-4b0e-a1ba-ee851e3aadf2",
+    "response_id": "chatcmpl-EtMVCggcKDG4XRsQhnp1MkaCmtawn",
+    "usage": {
+      "completion_tokens": 617,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 512,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 12193,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 11090,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 12810
+    }
+  },
+  "received_at": "2026-12-10T00:56:21+00:00",
+  "result": {
+    "findings": [
+      {
+        "location": "PRACTICAL RIGHTEOUSNESS, third list item",
+        "severity": "major",
+        "source_quote": "“In everything give thanks,” was the rule of the house.",
+        "suggested_fix": "Change the quotation to “Dank in alles,” was die huisreël.",
+        "translation_quote": "“Wees in alles dankbaar” was die huisreël."
+      }
+    ],
+    "findings_complete": true,
+    "passed": true,
+    "score": 97
+  }
+}

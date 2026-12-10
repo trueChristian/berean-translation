@@ -1,0 +1,32 @@
+{
+  "received_at": "2026-12-10T00:56:36+00:00",
+  "response": {
+    "content": "{\"findings\":[{\"location\":\"Paragraph 4, the sentence describing the terms of peace\",\"severity\":\"major\",\"source_quote\":\"“...the requisite satisfaction for the world’s offences – 1 John 2:2”\",\"suggested_fix\":\"Add the omitted reference after “জগতের অপরাধের জন্য”: “(১ যোহন ২:২)”\",\"translation_quote\":\"“...জগতের অপরাধের জন্য ঐশ্বরিক ন্যায়বিচারের প্রয়োজনীয় সন্তুষ্টি বিধান করা হয়েছিল—”\"}],\"findings_complete\":true,\"passed\":false,\"score\":96}",
+    "content_bytes": 648,
+    "content_evidence_truncated": false,
+    "content_sha256": "081b9d44c4f209b71051252f43c9c36110a4f407904b986f8eb35fd96ec0b241",
+    "finish_reason": "stop",
+    "model": "gpt-6-luna",
+    "outcome": "structured_response",
+    "provider_failure": null,
+    "usage": {
+      "completion_tokens": 652,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 512,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 5568,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 4465,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 6220
+    }
+  },
+  "review_attempts": 1,
+  "stage": "review1",
+  "translation_attempts": 1
+}

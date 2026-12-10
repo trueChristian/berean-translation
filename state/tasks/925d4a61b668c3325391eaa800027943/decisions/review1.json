@@ -1,0 +1,14 @@
+{
+  "findings": [
+    {
+      "location": "Poema, prima strofa, terzo verso",
+      "severity": "major",
+      "source_quote": "I hear thee sung as mighty in the land,",
+      "suggested_fix": "Sento cantare di te come potente sulla terra,",
+      "translation_quote": "Ti sento cantare come potente sulla terra,‌"
+    }
+  ],
+  "outcome": "quality_rejection",
+  "reason": null,
+  "stage": "review1"
+}

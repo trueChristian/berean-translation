@@ -1,0 +1,32 @@
+{
+  "received_at": "2026-12-10T00:56:36+00:00",
+  "response": {
+    "content": "{\"findings\":[{\"location\":\"HTML, paragraph 5; Matthew 5:44 quotation\",\"severity\":\"major\",\"source_quote\":\"“pray for them which despitefully use you and persecute you”\",\"suggested_fix\":\"Replace «ويطردونكم» with «ويضطهدونكم» to convey “persecute you.”\",\"translation_quote\":\"«وصلّوا لأجل الذين يسيئون إليكم ويطردونكم»\"}],\"findings_complete\":true,\"passed\":false,\"score\":94}",
+    "content_bytes": 435,
+    "content_evidence_truncated": false,
+    "content_sha256": "b1e319a125b2c66b36ae87b126039a986ce9cbd06bd7cfbf2e2efe87d808546b",
+    "finish_reason": "stop",
+    "model": "gpt-6-luna",
+    "outcome": "structured_response",
+    "provider_failure": null,
+    "usage": {
+      "completion_tokens": 633,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 512,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 3945,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 2842,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 4578
+    }
+  },
+  "review_attempts": 1,
+  "stage": "review1",
+  "translation_attempts": 1
+}

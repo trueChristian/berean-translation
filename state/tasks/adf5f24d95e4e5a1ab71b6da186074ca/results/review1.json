@@ -1,0 +1,38 @@
+{
+  "provenance": {
+    "model": "gpt-6-luna",
+    "request_id": "84f0b3a6-e072-4359-b993-f1ad3cb8d00d",
+    "response_id": "chatcmpl-EtMVaqhHoeQragfWDQjtvaCyeZyHS",
+    "usage": {
+      "completion_tokens": 645,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 512,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 5589,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 4486,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 6234
+    }
+  },
+  "received_at": "2026-12-10T00:56:15+00:00",
+  "result": {
+    "findings": [
+      {
+        "location": "Первый абзац, цитата Ис. 51:3",
+        "severity": "major",
+        "source_quote": "“and he will make her wilderness like Eden, and her desert like the garden of the Lord”",
+        "suggested_fix": "«и сделает пустыню ее подобной Эдему, а степь ее — саду Господа»",
+        "translation_quote": "«и сделает пустыни его, как сад, и степь его, как сад Господа»"
+      }
+    ],
+    "findings_complete": true,
+    "passed": false,
+    "score": 94
+  }
+}

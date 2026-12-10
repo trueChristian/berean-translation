@@ -1,0 +1,14 @@
+{
+  "findings": [
+    {
+      "location": "HTML, penúltimo poema, terceiro verso",
+      "severity": "major",
+      "source_quote": "So now I choose to waste my life for Christ to gain, this world deny.",
+      "suggested_fix": "Por isso, agora escolho desperdiçar a minha vida para que Cristo ganhe, e negar este mundo.",
+      "translation_quote": "Por isso, agora escolho desperdiçar a minha vida para ganhar Cristo e negar este mundo."
+    }
+  ],
+  "outcome": "quality_rejection",
+  "reason": null,
+  "stage": "review1"
+}

@@ -1,0 +1,45 @@
+{
+  "provenance": {
+    "model": "gpt-6-luna",
+    "request_id": "42408d1b-8d71-4613-ba1d-cd5a9227693d",
+    "response_id": "chatcmpl-EtMUS9LkQLJa5DhdiYfiT69X4Ym1v",
+    "usage": {
+      "completion_tokens": 726,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 462,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 5434,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 4331,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 6160
+    }
+  },
+  "received_at": "2026-12-10T00:56:16+00:00",
+  "result": {
+    "findings": [
+      {
+        "location": "पैराग्राफ 3",
+        "severity": "major",
+        "source_quote": "“...the man feels as definitely and instinctively attached to that supra-earthly country as he formerly did to the land of his first birth...”",
+        "suggested_fix": "“...तो मनुष्य उस स्वर्गीय/पृथ्वी से परे देश से उतना ही निश्चित और सहज लगाव महसूस करता है जितना वह पहले अपने जन्म-स्थान से करता था...”",
+        "translation_quote": "“...तो मनुष्य उस पार्थिव जगत से उतना ही निश्चित और सहज लगाव महसूस करता है जितना वह पहले अपने जन्म-स्थान से करता था...”"
+      },
+      {
+        "location": "अंतिम पैराग्राफ",
+        "severity": "major",
+        "source_quote": "“Now an ambassador is never a citizen of any state save that which sends him.”",
+        "suggested_fix": "“अब, राजदूत उस राज्य के सिवा किसी अन्य राज्य का नागरिक कभी नहीं होता जिसने उसे भेजा है।”",
+        "translation_quote": "“अब, राजदूत कभी भी उस राज्य का नागरिक नहीं होता जिसने उसे भेजा है, उसके सिवा किसी अन्य राज्य का।”"
+      }
+    ],
+    "findings_complete": true,
+    "passed": false,
+    "score": 92
+  }
+}

@@ -1,0 +1,28 @@
+{
+  "findings": [
+    {
+      "location": "HTML, first reader letter, paragraph beginning “Our prayer life”",
+      "severity": "minor",
+      "source_quote": "“a couple nights after we came home”",
+      "suggested_fix": "Replace “집에 돌아온 지 며칠 지나지 않아” with “집에 돌아온 지 이틀쯤 지난 어느 밤에” to preserve the approximate two-night timing.",
+      "translation_quote": "“우리가 집에 돌아온 지 며칠 지나지 않아”"
+    },
+    {
+      "location": "HTML, prisoner's letter, paragraph beginning “God is establishing”",
+      "severity": "minor",
+      "source_quote": "“in our dayroom”",
+      "suggested_fix": "Use “우리 휴게실에서” or another term for the prison common room, rather than “우리 수용동에서,” which refers to a housing unit.",
+      "translation_quote": "“우리 수용동에”"
+    },
+    {
+      "location": "HTML, final reader letter, first paragraph",
+      "severity": "minor",
+      "source_quote": "“a vision that is parallel with His will”",
+      "suggested_fix": "Change “그분의 뜻과 나란히 놓인 비전” to “그분의 뜻과 일치하는 비전” to convey that the vision accords with God's will.",
+      "translation_quote": "“그분의 뜻과 나란히 놓인 비전”"
+    }
+  ],
+  "outcome": "complete",
+  "reason": null,
+  "stage": "terminal"
+}

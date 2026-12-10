@@ -1,0 +1,21 @@
+{
+  "findings": [
+    {
+      "location": "Paragraph 3, description of the nightly fellowship meetings",
+      "severity": "major",
+      "source_quote": "“for a couple of years”",
+      "suggested_fix": "Baada ya kufanya mikutano yao ya ushirika ya kila usiku kwa miaka miwili,",
+      "translation_quote": "“kwa miaka kadhaa”"
+    },
+    {
+      "location": "Paragraph 3, quotation from John Wesley",
+      "severity": "major",
+      "source_quote": "“a church whose conversation is in heaven”",
+      "suggested_fix": "“Niko pamoja na kanisa ambalo mwenendo wake uko mbinguni, ambalo lina nia ile iliyokuwa ndani ya Kristo, na ambalo hutembea kama alivyotembea.”",
+      "translation_quote": "“Niko pamoja na kanisa ambalo mazungumzo yake yako mbinguni, ambalo lina nia ile iliyokuwa ndani ya Kristo, na ambalo hutembea kama alivyotembea.”"
+    }
+  ],
+  "outcome": "quality_rejection",
+  "reason": null,
+  "stage": "review1"
+}

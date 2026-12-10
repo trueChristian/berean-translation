@@ -5,7 +5,6 @@
   "autonomous_recovery": false,
   "base_html_sha256": null,
   "base_metadata_sha256": null,
-  "batch": "b94d426d744e49f5b4aac62ce859ad90",
   "campaign": "auto-6d2c6dce4c5f91c1c06dcdf49200bf3063f29e1ff859831c1107407ad24eac27",
   "created_at": "2026-12-04T11:20:39+00:00",
   "events": [
@@ -28,10 +27,52 @@
         },
         "total_tokens": 4765
       }
+    },
+    {
+      "model": "gpt-6-luna",
+      "stage": "review1",
+      "usage": {
+        "completion_tokens": 718,
+        "completion_tokens_details": {
+          "accepted_prediction_tokens": 0,
+          "audio_tokens": 0,
+          "reasoning_tokens": 494,
+          "rejected_prediction_tokens": 0
+        },
+        "prompt_tokens": 5119,
+        "prompt_tokens_details": {
+          "audio_tokens": 0,
+          "cache_write_tokens": 4016,
+          "cached_tokens": 1100
+        },
+        "total_tokens": 5837
+      }
     }
   ],
   "failure_kind": "structured_response",
-  "findings": [],
+  "findings": [
+    {
+      "location": "Financial table, “Church Offerings and Local Support” row",
+      "severity": "major",
+      "source_quote": "Church Offerings and Local Support",
+      "suggested_fix": "תרומות כנסיות ותמיכה מקומית",
+      "translation_quote": "תרומות קהילתיות ותמיכה מקומית"
+    },
+    {
+      "location": "Financial table, “Mailing & Office Supplies” row",
+      "severity": "major",
+      "source_quote": "Mailing & Office Supplies",
+      "suggested_fix": "ציוד למשלוח ולמשרד",
+      "translation_quote": "ציוד למשלוח ולמשרד"
+    },
+    {
+      "location": "Paragraph beginning “Please remember us”",
+      "severity": "minor",
+      "source_quote": "Please remember us in this crucial time at the beginning of the new year.",
+      "suggested_fix": "אנא זכרו אותנו בתקופה מכרעת זו, בתחילת השנה החדשה.",
+      "translation_quote": "אנא זכרו אותנו בתפילותיכם בתקופה מכרעת זו, בתחילת השנה החדשה."
+    }
+  ],
   "id": "d04554f59a58494a47f7f44d45e23f96",
   "issue_id": "535e096a-7dbd-4c94-9d0b-76b121c8bed1",
   "language": "heb",
@@ -120,11 +161,13 @@
     }
   },
   "protected": false,
+  "quality_score": 92,
   "rejection_reason": "Audit the full candidate against the authoritative English and substantiate each finding",
   "review_attempts": 1,
   "review_model": "gpt-6-luna",
+  "review_model_actual": "gpt-6-luna",
   "source_snapshot": "state/sources/36a5782e91f161734e42194ebce0d76b6214207894abcc292042d2526a269e06.json",
-  "stage": "review1",
+  "stage": "correct",
   "stage_budget": {
     "initial_stage": "translate",
     "max_candidate_bytes": 120000,
@@ -138,7 +181,7 @@
     "total_reserved_usd": 0.087375,
     "version": 1
   },
-  "status": "in_batch",
+  "status": "queued",
   "translation_attempts": 1,
   "translation_key": "9de452cef2dd48a4d8224d59bf72955f8a15fcc687d66959efa0037f318f4149",
   "translation_model_actual": "gpt-6-luna"

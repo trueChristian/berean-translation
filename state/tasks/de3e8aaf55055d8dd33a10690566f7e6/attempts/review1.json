@@ -1,0 +1,32 @@
+{
+  "received_at": "2026-12-10T00:56:33+00:00",
+  "response": {
+    "content": "{\"findings\":[{\"location\":\"HTML, paragrafo sulle sorelle e i giochi in soffitta\",\"severity\":\"minor\",\"source_quote\":\"“molested by a sibling”\",\"suggested_fix\":\"Use “da un fratello o una sorella” to avoid specifying the sibling’s gender, which the source does not identify.\",\"translation_quote\":\"“molestata da un fratello”\"},{\"location\":\"HTML, paragrafo sulle conversazioni con le bambine\",\"severity\":\"minor\",\"source_quote\":\"“We want them to share their thoughts and feelings with us”\",\"suggested_fix\":\"Correct the idiom to “Vogliamo che condividano con noi i loro pensieri e sentimenti”.\",\"translation_quote\":\"“Vogliamo che ci condividano i loro pensieri e sentimenti”\"},{\"location\":\"HTML, paragrafo sulle differenze tra maschi e femmine\",\"severity\":\"minor\",\"source_quote\":\"“where babies come from”\",\"suggested_fix\":\"Use “da dove vengono i bambini” to preserve the source’s broader question about their origin.\",\"translation_quote\":\"“di come nascono i bambini”\"}],\"findings_complete\":true,\"passed\":true,\"score\":97}",
+    "content_bytes": 1051,
+    "content_evidence_truncated": false,
+    "content_sha256": "5f62a9f1dc9670acc17f6d09966e639add9ef1662e21c23caf7b18c076d03aa8",
+    "finish_reason": "stop",
+    "model": "gpt-6-luna",
+    "outcome": "structured_response",
+    "provider_failure": null,
+    "usage": {
+      "completion_tokens": 837,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 572,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 6379,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 5276,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 7216
+    }
+  },
+  "review_attempts": 1,
+  "stage": "review1",
+  "translation_attempts": 1
+}

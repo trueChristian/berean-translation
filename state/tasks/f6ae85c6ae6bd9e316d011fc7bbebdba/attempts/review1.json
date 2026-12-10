@@ -1,0 +1,32 @@
+{
+  "received_at": "2026-12-10T00:56:43+00:00",
+  "response": {
+    "content": "{\"findings\":[{\"location\":\"Paragraphe 1\",\"severity\":\"minor\",\"source_quote\":\"All of us mothers have those times\",\"suggested_fix\":\"Nous, les mères, avons toutes ces moments\",\"translation_quote\":\"Nous, les mères, avons toutes ces moments\"},{\"location\":\"Paragraphe 14\",\"severity\":\"minor\",\"source_quote\":\"We have learned that this means listening to things rehearsed in great detail that we have already heard or don’t feel are greatly important.\",\"suggested_fix\":\"Nous avons appris que cela signifie écouter attentivement des choses racontées dans les moindres détails, même si nous les avons déjà entendues ou ne les jugeons pas très importantes.\",\"translation_quote\":\"Nous avons appris que cela signifie écouter, racontés dans les moindres détails, des faits que nous avons déjà entendus ou qui ne nous semblent pas très importants.\"}],\"findings_complete\":true,\"passed\":true,\"score\":96}",
+    "content_bytes": 900,
+    "content_evidence_truncated": false,
+    "content_sha256": "51e779225af89af8b9c4f26cc21fbb910c2152854a323336e13132469838aa34",
+    "finish_reason": "stop",
+    "model": "gpt-6-luna",
+    "outcome": "structured_response",
+    "provider_failure": null,
+    "usage": {
+      "completion_tokens": 782,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 568,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 6230,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 5127,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 7012
+    }
+  },
+  "review_attempts": 1,
+  "stage": "review1",
+  "translation_attempts": 1
+}

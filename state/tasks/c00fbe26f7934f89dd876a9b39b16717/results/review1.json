@@ -1,0 +1,45 @@
+{
+  "provenance": {
+    "model": "gpt-6-luna",
+    "request_id": "2a7cf718-b549-4b2b-a06c-fd56940d3ef0",
+    "response_id": "chatcmpl-EtMUTaf09WzNtDkr7nD2ueSDVBpmq",
+    "usage": {
+      "completion_tokens": 611,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 470,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 2522,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 1419,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 3133
+    }
+  },
+  "received_at": "2026-12-10T00:56:22+00:00",
+  "result": {
+    "findings": [
+      {
+        "location": "तीसरे पद का दूसरा चरण",
+        "severity": "minor",
+        "source_quote": "A remnant small and weak,",
+        "suggested_fix": "बचा हुआ एक छोटा और निर्बल समूह,",
+        "translation_quote": "एक छोटा और निर्बल अवशेष,"
+      },
+      {
+        "location": "चौथे पद का चौथा चरण",
+        "severity": "minor",
+        "source_quote": "The wrong against the right,",
+        "suggested_fix": "जब अधर्म, धर्म के विरुद्ध था,",
+        "translation_quote": "सही और गलत के बीच,"
+      }
+    ],
+    "findings_complete": true,
+    "passed": true,
+    "score": 97
+  }
+}

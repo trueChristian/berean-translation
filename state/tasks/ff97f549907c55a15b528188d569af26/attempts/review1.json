@@ -1,0 +1,32 @@
+{
+  "received_at": "2026-12-10T00:56:47+00:00",
+  "response": {
+    "content": "{\"findings\":[{\"location\":\"الفقرة الرابعة، اقتباس إبراهيم عن الذبيحة\",\"severity\":\"major\",\"source_quote\":\"“My son, God will provide Himself a lamb for a burnt offering.”\",\"suggested_fix\":\"استبدل «يا ابني، الله يرى له الخروف للمحرقة» بـ«يا ابني، الله يدبّر له خروفًا للمحرقة».\" ,\"translation_quote\":\"«يا ابني، الله يرى له الخروف للمحرقة»\"},{\"location\":\"الفقرة الثامنة، حديث الوالدين عن مشيئة الله\",\"severity\":\"major\",\"source_quote\":\"“However, they would never challenge the will of God for our lives.”\",\"suggested_fix\":\"استبدل «ومع ذلك، لم يطعنا قط في مشيئة الله لحياتنا» بـ«ومع ذلك، لم يعترضا قط على مشيئة الله لحياتنا».\" ,\"translation_quote\":\"«ومع ذلك، لم يطعنا قط في مشيئة الله لحياتنا»\"}],\"findings_complete\":true,\"passed\":false,\"score\":91}",
+    "content_bytes": 1043,
+    "content_evidence_truncated": false,
+    "content_sha256": "07d18d30a6480712394dab38ee5b63df94a76d585febe95c7982aacc3db1b6c3",
+    "finish_reason": "stop",
+    "model": "gpt-6-luna",
+    "outcome": "structured_response",
+    "provider_failure": null,
+    "usage": {
+      "completion_tokens": 853,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 603,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 6078,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 4975,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 6931
+    }
+  },
+  "review_attempts": 1,
+  "stage": "review1",
+  "translation_attempts": 1
+}

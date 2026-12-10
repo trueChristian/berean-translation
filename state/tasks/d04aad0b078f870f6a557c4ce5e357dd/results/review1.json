@@ -1,0 +1,38 @@
+{
+  "provenance": {
+    "model": "gpt-6-luna",
+    "request_id": "3a0c1035-3351-4ad8-9790-ec798b8299ed",
+    "response_id": "chatcmpl-EtMWZOM7aQCv5b5SAUE7iQ6pKimlq",
+    "usage": {
+      "completion_tokens": 501,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 389,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 1926,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 823,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 2427
+    }
+  },
+  "received_at": "2026-12-10T00:56:28+00:00",
+  "result": {
+    "findings": [
+      {
+        "location": "HTML, poema, linha 3",
+        "severity": "major",
+        "source_quote": "How thou didst drive out the heathen with thy hand, and plantedst them;",
+        "suggested_fix": "Como expulsaste as nações com a tua mão e plantaste os nossos antepassados;",
+        "translation_quote": "Como expulsaste as nações com a tua mão e as plantaste;"
+      }
+    ],
+    "findings_complete": true,
+    "passed": false,
+    "score": 92
+  }
+}

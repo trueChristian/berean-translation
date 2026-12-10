@@ -1,0 +1,38 @@
+{
+  "provenance": {
+    "model": "gpt-6-luna",
+    "request_id": "9b081d70-d219-41c3-8a9d-937d33fbf0d0",
+    "response_id": "chatcmpl-EtMVPMK5zewH86E6RxmOnK5LGvys2",
+    "usage": {
+      "completion_tokens": 958,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 778,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 6637,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 5534,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 7595
+    }
+  },
+  "received_at": "2026-12-10T00:56:13+00:00",
+  "result": {
+    "findings": [
+      {
+        "location": "第四部分，编者关于圣经译本的答复",
+        "severity": "major",
+        "source_quote": "Occasionally a verse may slip by that is not, because we draw from a lot of different authors, but we try to find them and change them.",
+        "suggested_fix": "偶尔也可能混入并非出自《钦定版圣经》的经文，因为我们引用了许多不同作者的作品；不过我们会尽力找出这些经文并加以改正。",
+        "translation_quote": "偶尔可能会有一节经文漏改，因为我们引用许多不同作者的作品；不过我们会尽力找出并改正。"
+      }
+    ],
+    "findings_complete": true,
+    "passed": false,
+    "score": 94
+  }
+}

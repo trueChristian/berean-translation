@@ -1,0 +1,28 @@
+{
+  "findings": [
+    {
+      "location": "HTML, first paragraph",
+      "severity": "major",
+      "source_quote": "“The waves are beating upon the ship of my life and it is full”",
+      "suggested_fix": "«Bølgene slår mot livets skip, og det er fullt av vann»",
+      "translation_quote": "«Bølgene slår mot livets skip, og det er i ferd med å fylles med vann»"
+    },
+    {
+      "location": "HTML, second paragraph",
+      "severity": "major",
+      "source_quote": "“God does not permit the overwhelming of the storm to touch one of His children except He has a purpose in it.”",
+      "suggested_fix": "«Gud lar ikke stormens overveldende kraft ramme et av sine barn uten at han har en hensikt med det.»",
+      "translation_quote": "«Gud ikke lar stormen ramme et av sine barn så det går under, uten at han har en hensikt med det.»"
+    },
+    {
+      "location": "HTML, fourth paragraph",
+      "severity": "minor",
+      "source_quote": "“Most gladly therefore I will rather glory in my infirmities”",
+      "suggested_fix": "«Derfor vil jeg med glede heller rose meg av mine svakheter»",
+      "translation_quote": "«Derfor vil jeg helst rose meg av mine svakheter»"
+    }
+  ],
+  "outcome": "quality_rejection",
+  "reason": null,
+  "stage": "review1"
+}

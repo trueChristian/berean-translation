@@ -1,0 +1,21 @@
+{
+  "findings": [
+    {
+      "location": "Article, paragraph 3",
+      "severity": "minor",
+      "source_quote": "your unsuitable and unchristian life",
+      "suggested_fix": "Vervang “onwaardige en onchristelijke leven” door “ongepaste en onchristelijke leven”.",
+      "translation_quote": "jullie onwaardige en onchristelijke leven"
+    },
+    {
+      "location": "Scripture references, paragraphs 1 and 3",
+      "severity": "minor",
+      "source_quote": "1 Pe. 4:18; Mt. 7:23; Ga. 6:7",
+      "suggested_fix": "Gebruik Nederlandse boekafkortingen, bijvoorbeeld “1 Petr. 4:18”, “Mat. 7:23” en “Gal. 6:7”, met behoud van de hoofdstuk- en versnummers.",
+      "translation_quote": "1 Pe. 4:18; Mt. 7:23; Ga. 6:7"
+    }
+  ],
+  "outcome": "complete",
+  "reason": null,
+  "stage": "terminal"
+}

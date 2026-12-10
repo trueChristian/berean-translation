@@ -1,0 +1,52 @@
+{
+  "provenance": {
+    "model": "gpt-6-luna",
+    "request_id": "a4fcd5cf-893a-4162-8b94-e41768affe78",
+    "response_id": "chatcmpl-EtMVCYaiJKOxEsN1PhDEWmd2IWt8m",
+    "usage": {
+      "completion_tokens": 1152,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 821,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 7525,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 6422,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 8677
+    }
+  },
+  "received_at": "2026-12-10T00:56:27+00:00",
+  "result": {
+    "findings": [
+      {
+        "location": "Paragraph beginning “Nehemiah was the initiator…”",
+        "severity": "minor",
+        "source_quote": "“Nehemiah received brethren from Jerusalem and asked the normal kind of questions as they visited.”",
+        "suggested_fix": "Replace “כשהתארחו אצלו” with “כשביקרו אצלו” to avoid implying they stayed at his home.",
+        "translation_quote": "“נחמיה קיבל אחים מירושלים ושאל את השאלות הרגילות כשהתארחו אצלו.”"
+      },
+      {
+        "location": "Paragraph beginning “These issues caused Nehemiah…”",
+        "severity": "minor",
+        "source_quote": "“These issues caused Nehemiah to grieve, mourn and fast…”",
+        "suggested_fix": "Use distinct verbs for “grieve” and “mourn,” for example, “להצטער, להתאבל ולצום.”",
+        "translation_quote": "“הדברים האלה גרמו לנחמיה להתאבל, להתאבל ולצום…”"
+      },
+      {
+        "location": "List item beginning “What is separation from the world?”",
+        "severity": "minor",
+        "source_quote": "“Many of us have picked up the trowel and started to make changes…”",
+        "suggested_fix": "Replace “הכף” with a masonry tool such as “כף בנאים” to preserve the wall-building image.",
+        "translation_quote": "“רבים מאיתנו הרימו את הכף והחלו לחולל שינויים…”"
+      }
+    ],
+    "findings_complete": true,
+    "passed": true,
+    "score": 97
+  }
+}

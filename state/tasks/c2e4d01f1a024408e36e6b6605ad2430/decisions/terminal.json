@@ -1,0 +1,14 @@
+{
+  "findings": [
+    {
+      "location": "HTML 본문, 논란 이후 두 사람이 모임을 그만두는 대목",
+      "severity": "minor",
+      "source_quote": "“decided they could no longer meet on Friday mornings for their special prayer meetings”",
+      "suggested_fix": "“더 이상 금요일 아침 특별 기도 모임을 계속할 수 없다고 결정했습니다.”",
+      "translation_quote": "“더 이상 금요일 아침 특별 기도 모임에 참석할 수 없다고 판단했습니다.”"
+    }
+  ],
+  "outcome": "complete",
+  "reason": null,
+  "stage": "terminal"
+}

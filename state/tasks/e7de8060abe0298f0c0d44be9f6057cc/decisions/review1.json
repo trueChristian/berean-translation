@@ -1,0 +1,14 @@
+{
+  "findings": [
+    {
+      "location": "Paragraphe 4",
+      "severity": "major",
+      "source_quote": "“a ‘stranger’ and ‘alien’ as to God’s Kingdom”",
+      "suggested_fix": "Remplacer « un “étranger” et un “exclu” du royaume de Dieu » par « un “étranger” et un “non-ressortissant” du royaume de Dieu » pour préserver l’idée de statut étranger, sans ajouter celle d’exclusion.",
+      "translation_quote": "« un “étranger” et un “exclu” du royaume de Dieu »"
+    }
+  ],
+  "outcome": "quality_rejection",
+  "reason": null,
+  "stage": "review1"
+}

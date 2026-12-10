@@ -1,0 +1,52 @@
+{
+  "provenance": {
+    "model": "gpt-6-luna",
+    "request_id": "74324012-1fc6-4ddf-b181-e1315000d25a",
+    "response_id": "chatcmpl-EtMVuVMrjEv4Nm2PlQs2whhcYCc1G",
+    "usage": {
+      "completion_tokens": 771,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 512,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 4527,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 3424,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 5298
+    }
+  },
+  "received_at": "2026-12-10T00:56:37+00:00",
+  "result": {
+    "findings": [
+      {
+        "location": "Título",
+        "severity": "minor",
+        "source_quote": "“Sharpened Words for Little Ones”",
+        "suggested_fix": "Considere “Palavras afiadas para os pequeninos” para preservar a metáfora de “sharpened”.",
+        "translation_quote": "“Palavras aprimoradas para os pequeninos”"
+      },
+      {
+        "location": "Autocontrole, lista de exemplos",
+        "severity": "minor",
+        "source_quote": "“Appetites that are out of control”",
+        "suggested_fix": "Use “apetites descontrolados” ou “desejos físicos descontrolados”, conforme o sentido pretendido; “desejos descontrolados” é mais amplo.",
+        "translation_quote": "“Desejos descontrolados”"
+      },
+      {
+        "location": "União familiar, parágrafo introdutório",
+        "severity": "minor",
+        "source_quote": "“their faith had been tested and stretched”",
+        "suggested_fix": "Acrescente a ideia de que a fé foi ampliada, por exemplo: “a fé deles havia sido provada e ampliada”.",
+        "translation_quote": "“a fé deles havia sido provada e fortalecida”"
+      }
+    ],
+    "findings_complete": true,
+    "passed": true,
+    "score": 97
+  }
+}

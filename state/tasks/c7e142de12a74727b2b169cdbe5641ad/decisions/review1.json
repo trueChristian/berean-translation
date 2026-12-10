@@ -1,0 +1,21 @@
+{
+  "findings": [
+    {
+      "location": "Первый абзац, первая цитата",
+      "severity": "major",
+      "source_quote": "“If you loved us, Lord, then rescue us.”",
+      "suggested_fix": "«Если Ты любишь нас, Господи, спаси нас».",
+      "translation_quote": "«Если бы Ты любил нас, Господи, Ты бы спас нас»"
+    },
+    {
+      "location": "Первый абзац",
+      "severity": "minor",
+      "source_quote": "in s spirit of complaint",
+      "suggested_fix": "«в духе ропота»",
+      "translation_quote": "с духом ропота"
+    }
+  ],
+  "outcome": "quality_rejection",
+  "reason": null,
+  "stage": "review1"
+}

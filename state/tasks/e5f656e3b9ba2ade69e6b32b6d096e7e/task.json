@@ -5,7 +5,6 @@
   "autonomous_recovery": false,
   "base_html_sha256": null,
   "base_metadata_sha256": null,
-  "batch": "b94d426d744e49f5b4aac62ce859ad90",
   "campaign": "auto-6d2c6dce4c5f91c1c06dcdf49200bf3063f29e1ff859831c1107407ad24eac27",
   "created_at": "2026-12-04T11:20:40+00:00",
   "events": [
@@ -28,10 +27,45 @@
         },
         "total_tokens": 7066
       }
+    },
+    {
+      "model": "gpt-6-luna",
+      "stage": "review1",
+      "usage": {
+        "completion_tokens": 1003,
+        "completion_tokens_details": {
+          "accepted_prediction_tokens": 0,
+          "audio_tokens": 0,
+          "reasoning_tokens": 723,
+          "rejected_prediction_tokens": 0
+        },
+        "prompt_tokens": 7420,
+        "prompt_tokens_details": {
+          "audio_tokens": 0,
+          "cache_write_tokens": 6317,
+          "cached_tokens": 1100
+        },
+        "total_tokens": 8423
+      }
     }
   ],
   "failure_kind": "structured_response",
-  "findings": [],
+  "findings": [
+    {
+      "location": "Первый блок цитаты, Неемия 4:2",
+      "severity": "major",
+      "source_quote": "“Will they fortify themselves? ... Will they revive the stones out of the heaps of the rubbish?”",
+      "suggested_fix": "Заменить «Ужели позволят им это?» на «Неужели они укрепятся?» и удалить добавленное «и притом сожжённые», например: «Неужели оживят они камни из груд праха?»",
+      "translation_quote": "«Ужели позволят им это? ... Ужели оживят они камни из груд праха, и притом сожжённые?»"
+    },
+    {
+      "location": "Список, последний пункт; предложение о совести",
+      "severity": "minor",
+      "source_quote": "“Where are the people who will live with a clear conscience under an open heaven?”",
+      "suggested_fix": "Передать идиому как духовное состояние, например: «Где люди, которые будут жить с чистой совестью под открытым небом Божьим?»",
+      "translation_quote": "«Где люди, которые будут жить с чистой совестью под открытым небом?»"
+    }
+  ],
   "id": "e5f656e3b9ba2ade69e6b32b6d096e7e",
   "issue_id": "58e5607a-c1e0-472f-9c84-1527f23cc887",
   "language": "rus",
@@ -120,11 +154,13 @@
     }
   },
   "protected": false,
+  "quality_score": 92,
   "rejection_reason": "Audit the full candidate against the authoritative English and substantiate each finding",
   "review_attempts": 1,
   "review_model": "gpt-6-luna",
+  "review_model_actual": "gpt-6-luna",
   "source_snapshot": "state/sources/020c4b480b9957b36e548a63ba741f059f0d4e0513587fe848f057f782cb7554.json",
-  "stage": "review1",
+  "stage": "correct",
   "stage_budget": {
     "initial_stage": "translate",
     "max_candidate_bytes": 120000,
@@ -138,7 +174,7 @@
     "total_reserved_usd": 0.08939,
     "version": 1
   },
-  "status": "in_batch",
+  "status": "queued",
   "translation_attempts": 1,
   "translation_key": "1a695f0020f1a3f467581b26d85afd86caaaa8dc56821353ebc160f424fa6aa0",
   "translation_model_actual": "gpt-6-luna"

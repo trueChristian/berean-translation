@@ -1,0 +1,21 @@
+{
+  "findings": [
+    {
+      "location": "Innledende sitat, andre avsnitt",
+      "severity": "minor",
+      "source_quote": "They come from many various backgrounds—from Mennonite, to \"right off the streets.\"",
+      "suggested_fix": "De kommer fra mange ulike bakgrunner – fra mennonitter til folk rett fra gata.",
+      "translation_quote": "De kommer fra mange ulike bakgrunner – fra mennonitter til folk som «nettopp har kommet rett fra gata»."
+    },
+    {
+      "location": "Avsluttende avsnitt, omtalen av Mark Brubaker",
+      "severity": "minor",
+      "source_quote": "Mark Brubaker from Pa. is presiding as bishop.",
+      "suggested_fix": "Mark Brubaker fra Pennsylvania fungerer som biskop.",
+      "translation_quote": "Mark Brubaker fra Pennsylvania er biskop og leder."
+    }
+  ],
+  "outcome": "complete",
+  "reason": null,
+  "stage": "terminal"
+}

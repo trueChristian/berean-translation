@@ -1,0 +1,32 @@
+{
+  "received_at": "2026-12-10T00:56:20+00:00",
+  "response": {
+    "content": "{\"findings\":[{\"location\":\"विदाई-पत्र से पहले का अनुच्छेद\",\"severity\":\"major\",\"source_quote\":\"“Michael wanted his farewell letter to the Reformers to be clear and yet as unnecessarily offensive as possible.”\",\"suggested_fix\":\"“माइकल चाहता था कि सुधारकों को लिखे उसके विदाई-पत्र की बात स्पष्ट हो और वह जितना संभव हो उतना अनावश्यक रूप से आहत करने वाला भी हो।”\",\"translation_quote\":\"“माइकल चाहता था कि सुधारकों को लिखे उसके विदाई-पत्र की बात स्पष्ट हो, लेकिन वह अनावश्यक रूप से जितना संभव हो उतना कम आहत करने वाला भी हो।”\"},{\"location\":\"टिप्पणी 2\",\"severity\":\"major\",\"source_quote\":\"“It seems to have been a sort of imbalance towards ecumenicalism, where disobedience to Christ is hidden under the phrase of ‘just love everybody.’”\",\"suggested_fix\":\"“लगता है कि यह विश्व-मसीही एकता की ओर एक तरह का असंतुलन था, जिसमें मसीह की अवज्ञा को ‘बस सब से प्रेम करो’ जैसे वाक्यांश के पीछे छिपाया जाता है।”\",\"translation_quote\":\"“लगता है कि यह सार्विकतावाद की ओर एक तरह का असंतुलन था, जिसमें मसीह की अवज्ञा को ‘बस सब से प्रेम करो’ जैसे वाक्यांश के पीछे छिपाया जाता है।”\"}],\"findings_complete\":true,\"passed\":false,\"score\":91}",
+    "content_bytes": 2058,
+    "content_evidence_truncated": false,
+    "content_sha256": "ce45e5cc7351d6672d2abdd58e63906bab5cc53d654b85270bad491345dfdd8c",
+    "finish_reason": "stop",
+    "model": "gpt-6-luna",
+    "outcome": "structured_response",
+    "provider_failure": null,
+    "usage": {
+      "completion_tokens": 1127,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 789,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 22134,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 21031,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 23261
+    }
+  },
+  "review_attempts": 1,
+  "stage": "review1",
+  "translation_attempts": 1
+}

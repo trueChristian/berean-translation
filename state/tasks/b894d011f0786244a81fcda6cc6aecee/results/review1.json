@@ -1,0 +1,45 @@
+{
+  "provenance": {
+    "model": "gpt-6-luna",
+    "request_id": "f836fc02-0a35-4947-8394-7df273e582d6",
+    "response_id": "chatcmpl-EtMUjM4Joecejw02nRsni8qBSMKBi",
+    "usage": {
+      "completion_tokens": 733,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 479,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 8470,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 7367,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 9203
+    }
+  },
+  "received_at": "2026-12-10T00:56:20+00:00",
+  "result": {
+    "findings": [
+      {
+        "location": "Paragraph beginning “If we desire to keep a close intimacy…”",
+        "severity": "major",
+        "source_quote": "“He does, very readily and usually with great feeling because I have recognized his hurt.”",
+        "suggested_fix": "Replace “Huniwieka tayari kabisa” with “Hunisamehe kwa urahisi sana, na kwa kawaida kwa hisia nyingi, kwa sababu nimetambua jinsi nilivyomuumiza.”",
+        "translation_quote": "“Huniwieka tayari kabisa, na kwa kawaida kwa hisia nyingi, kwa sababu nimetambua jinsi nilivyomuumiza.”"
+      },
+      {
+        "location": "Final paragraph",
+        "severity": "major",
+        "source_quote": "“If your boys or girls are in their teens…”",
+        "suggested_fix": "Remove the unsupported age range; for example, replace “ni vijana wa umri wa kati ya miaka kumi na kumi na tisa” with “ni matineja” or “ni vijana.”",
+        "translation_quote": "“Ikiwa wavulana au wasichana wako ni vijana wa umri wa kati ya miaka kumi na kumi na tisa…”"
+      }
+    ],
+    "findings_complete": true,
+    "passed": false,
+    "score": 89
+  }
+}

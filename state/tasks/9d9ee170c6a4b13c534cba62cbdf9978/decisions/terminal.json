@@ -1,0 +1,14 @@
+{
+  "findings": [
+    {
+      "location": "Article body, paragraph beginning «Εκείνο το βράδυ, καθώς ετοίμαζα τσάι»",
+      "severity": "minor",
+      "source_quote": "“a vibrating foot washing machine”",
+      "suggested_fix": "Replace «μια συσκευή για μασάζ και πλύσιμο ποδιών» with «μια δονούμενη συσκευή για το πλύσιμο των ποδιών».",
+      "translation_quote": "«μια συσκευή για μασάζ και πλύσιμο ποδιών»"
+    }
+  ],
+  "outcome": "complete",
+  "reason": null,
+  "stage": "terminal"
+}

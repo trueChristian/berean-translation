@@ -1,0 +1,32 @@
+{
+  "received_at": "2026-12-10T00:56:09+00:00",
+  "response": {
+    "content": "{\"findings\":[{\"location\":\"पैराग्राफ 4\",\"severity\":\"minor\",\"source_quote\":\"I want you to see in the flesh a picture of your relationship with me.\",\"suggested_fix\":\"मैं चाहता हूँ कि तुम साकार रूप में मेरे साथ अपने संबंध की एक तस्वीर देखो।\",\"translation_quote\":\"मैं चाहता हूँ कि तुम इस संसार में अपने मेरे साथ संबंध की एक तस्वीर देखो।\"}],\"findings_complete\":true,\"passed\":true,\"score\":96}",
+    "content_bytes": 633,
+    "content_evidence_truncated": false,
+    "content_sha256": "3c7d2609c03089f9a4f42b33caaa85ec2ceeb30370c16683d584df7a0bcbb410",
+    "finish_reason": "stop",
+    "model": "gpt-6-luna",
+    "outcome": "structured_response",
+    "provider_failure": null,
+    "usage": {
+      "completion_tokens": 604,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 492,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 2385,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 1282,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 2989
+    }
+  },
+  "review_attempts": 1,
+  "stage": "review1",
+  "translation_attempts": 1
+}

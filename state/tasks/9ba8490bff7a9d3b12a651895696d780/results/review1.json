@@ -1,0 +1,45 @@
+{
+  "provenance": {
+    "model": "gpt-6-luna",
+    "request_id": "4918a6a6-5fc7-4ba2-9fb2-c966f3da5e61",
+    "response_id": "chatcmpl-EtMVKAS9kRXpxJemGp5hE6f5lpRNG",
+    "usage": {
+      "completion_tokens": 918,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 728,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 1757,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 654,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 2675
+    }
+  },
+  "received_at": "2026-12-10T00:56:09+00:00",
+  "result": {
+    "findings": [
+      {
+        "location": "Poem, stanza 1, line 4",
+        "severity": "minor",
+        "source_quote": "I hear them hail thy bright ascendant star:",
+        "suggested_fix": "Ich höre, wie man deinen hellen aufsteigenden Stern begrüßt:",
+        "translation_quote": "ich höre, wie man deinen hell erstrahlenden Stern begrüßt:"
+      },
+      {
+        "location": "Poem, stanza 3, lines 4–5",
+        "severity": "minor",
+        "source_quote": "Can he have followed far / Who has no wound?",
+        "suggested_fix": "Kann der, der keine Wunde hat, weit gefolgt sein? Keine Narbe?",
+        "translation_quote": "Kann weit gefolgt sein, / wer keine Wunde hat? Keine Narbe?"
+      }
+    ],
+    "findings_complete": true,
+    "passed": true,
+    "score": 97
+  }
+}

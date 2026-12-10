@@ -1,0 +1,32 @@
+{
+  "received_at": "2026-12-10T00:56:14+00:00",
+  "response": {
+    "content": "{\"findings\":[{\"location\":\"Puisi, bait ketiga, baris keempat\",\"severity\":\"minor\",\"source_quote\":\"Can he have followed far\",\"suggested_fix\":\"Mungkinkah ia telah mengikuti-Ku sejauh itu\",\"translation_quote\":\"Mungkinkah ia telah mengikuti jauh\"}],\"findings_complete\":true,\"passed\":true,\"score\":98}",
+    "content_bytes": 293,
+    "content_evidence_truncated": false,
+    "content_sha256": "a628eddcf3f6ee8cd3c445ee36a15d92997e2e21c04e4e328b477a3c7ae81c24",
+    "finish_reason": "stop",
+    "model": "gpt-6-luna",
+    "outcome": "structured_response",
+    "provider_failure": null,
+    "usage": {
+      "completion_tokens": 663,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 568,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 1776,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 673,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 2439
+    }
+  },
+  "review_attempts": 1,
+  "stage": "review1",
+  "translation_attempts": 1
+}

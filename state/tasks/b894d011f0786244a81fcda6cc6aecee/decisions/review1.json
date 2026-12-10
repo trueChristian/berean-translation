@@ -1,0 +1,21 @@
+{
+  "findings": [
+    {
+      "location": "Paragraph beginning “If we desire to keep a close intimacy…”",
+      "severity": "major",
+      "source_quote": "“He does, very readily and usually with great feeling because I have recognized his hurt.”",
+      "suggested_fix": "Replace “Huniwieka tayari kabisa” with “Hunisamehe kwa urahisi sana, na kwa kawaida kwa hisia nyingi, kwa sababu nimetambua jinsi nilivyomuumiza.”",
+      "translation_quote": "“Huniwieka tayari kabisa, na kwa kawaida kwa hisia nyingi, kwa sababu nimetambua jinsi nilivyomuumiza.”"
+    },
+    {
+      "location": "Final paragraph",
+      "severity": "major",
+      "source_quote": "“If your boys or girls are in their teens…”",
+      "suggested_fix": "Remove the unsupported age range; for example, replace “ni vijana wa umri wa kati ya miaka kumi na kumi na tisa” with “ni matineja” or “ni vijana.”",
+      "translation_quote": "“Ikiwa wavulana au wasichana wako ni vijana wa umri wa kati ya miaka kumi na kumi na tisa…”"
+    }
+  ],
+  "outcome": "quality_rejection",
+  "reason": null,
+  "stage": "review1"
+}

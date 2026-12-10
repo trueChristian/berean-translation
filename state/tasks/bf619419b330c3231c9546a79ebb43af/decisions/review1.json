@@ -1,0 +1,21 @@
+{
+  "findings": [
+    {
+      "location": "Opening paragraph",
+      "severity": "minor",
+      "source_quote": "“crooked and perverse generation”",
+      "suggested_fix": "Replace the repetitive phrase with “kizazi kilichopotoka na kilichoasi” to distinguish the two descriptors more clearly.",
+      "translation_quote": "“kizazi kilicho potovu na kilichopotoka”"
+    },
+    {
+      "location": "Opening paragraph",
+      "severity": "minor",
+      "source_quote": "“raise pure children”",
+      "suggested_fix": "Use “kuwalea watoto wenye usafi wa moyo” for a more idiomatic expression of moral purity.",
+      "translation_quote": "“kuwalea watoto safi”"
+    }
+  ],
+  "outcome": "quality_pass",
+  "reason": null,
+  "stage": "review1"
+}

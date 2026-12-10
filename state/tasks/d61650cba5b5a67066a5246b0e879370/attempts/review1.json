@@ -1,0 +1,32 @@
+{
+  "received_at": "2026-12-10T00:56:30+00:00",
+  "response": {
+    "content": "{\"findings\":[{\"location\":\"First paragraph\",\"severity\":\"minor\",\"source_quote\":\"This “thrice” is not limited to only three times, it may be many times.\",\"suggested_fix\":\"Remplacer « troisième fois » par « trois fois » : « Cette expression “trois fois” ne se limite pas à trois prières ; il peut y en avoir beaucoup. »\",\"translation_quote\":\"Cette « troisième fois » ne se limite pas à trois prières ; il peut y en avoir beaucoup.\"}],\"findings_complete\":true,\"passed\":true,\"score\":97}",
+    "content_bytes": 502,
+    "content_evidence_truncated": false,
+    "content_sha256": "1642ea15e43453176483b96218e3cfb1af40a1593fd1e28c4cb169b716be730c",
+    "finish_reason": "stop",
+    "model": "gpt-6-luna",
+    "outcome": "structured_response",
+    "provider_failure": null,
+    "usage": {
+      "completion_tokens": 585,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 454,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 4861,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 3758,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 5446
+    }
+  },
+  "review_attempts": 1,
+  "stage": "review1",
+  "translation_attempts": 1
+}

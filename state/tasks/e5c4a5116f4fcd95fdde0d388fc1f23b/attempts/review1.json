@@ -1,0 +1,32 @@
+{
+  "received_at": "2026-12-10T00:56:36+00:00",
+  "response": {
+    "content": "{\"findings\":[{\"location\":\"Article, paragraph 3\",\"severity\":\"minor\",\"source_quote\":\"your unsuitable and unchristian life\",\"suggested_fix\":\"Vervang “onwaardige en onchristelijke leven” door “ongepaste en onchristelijke leven”.\",\"translation_quote\":\"jullie onwaardige en onchristelijke leven\"},{\"location\":\"Scripture references, paragraphs 1 and 3\",\"severity\":\"minor\",\"source_quote\":\"1 Pe. 4:18; Mt. 7:23; Ga. 6:7\",\"suggested_fix\":\"Gebruik Nederlandse boekafkortingen, bijvoorbeeld “1 Petr. 4:18”, “Mat. 7:23” en “Gal. 6:7”, met behoud van de hoofdstuk- en versnummers.\",\"translation_quote\":\"1 Pe. 4:18; Mt. 7:23; Ga. 6:7\"}],\"findings_complete\":true,\"passed\":true,\"score\":97}",
+    "content_bytes": 692,
+    "content_evidence_truncated": false,
+    "content_sha256": "0102a5ac3729c300b712313b03177ef08704855995f4278553a8ff7f71016e2d",
+    "finish_reason": "stop",
+    "model": "gpt-6-luna",
+    "outcome": "structured_response",
+    "provider_failure": null,
+    "usage": {
+      "completion_tokens": 1078,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 860,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 2952,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 1849,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 4030
+    }
+  },
+  "review_attempts": 1,
+  "stage": "review1",
+  "translation_attempts": 1
+}

@@ -5,7 +5,6 @@
   "autonomous_recovery": false,
   "base_html_sha256": null,
   "base_metadata_sha256": null,
-  "batch": "b94d426d744e49f5b4aac62ce859ad90",
   "campaign": "auto-6d2c6dce4c5f91c1c06dcdf49200bf3063f29e1ff859831c1107407ad24eac27",
   "created_at": "2026-12-04T11:20:39+00:00",
   "events": [
@@ -28,10 +27,52 @@
         },
         "total_tokens": 3429
       }
+    },
+    {
+      "model": "gpt-6-luna",
+      "stage": "review1",
+      "usage": {
+        "completion_tokens": 991,
+        "completion_tokens_details": {
+          "accepted_prediction_tokens": 0,
+          "audio_tokens": 0,
+          "reasoning_tokens": 662,
+          "rejected_prediction_tokens": 0
+        },
+        "prompt_tokens": 3783,
+        "prompt_tokens_details": {
+          "audio_tokens": 0,
+          "cache_write_tokens": 2680,
+          "cached_tokens": 1100
+        },
+        "total_tokens": 4774
+      }
     }
   ],
   "failure_kind": "structured_response",
-  "findings": [],
+  "findings": [
+    {
+      "location": "Lead quotation and paragraph 2 quotation",
+      "severity": "major",
+      "source_quote": "“He that winneth souls is wise.”",
+      "suggested_fix": "Translate the saying to convey winning or bringing people to faith, for example: ״הַמַּשְׁכִּיל לְקָרֵב נְפָשׁוֹת — חָכָם״.",
+      "translation_quote": "״הַמַּשְׂכִּיל לְנֶפֶשׁ — חָכָם״"
+    },
+    {
+      "location": "Paragraph 2, Scripture reference",
+      "severity": "major",
+      "source_quote": "Proverbs 11:30b",
+      "suggested_fix": "Represent verse 30 and its second part without making it read as verse 32; for example: משלי י״א:ל׳, חלקו השני.",
+      "translation_quote": "משלי י״א:ל׳ב"
+    },
+    {
+      "location": "Paragraph 4, Scripture reference",
+      "severity": "minor",
+      "source_quote": "1 Cor. 9:16b",
+      "suggested_fix": "Mark the second part of verse 16 clearly rather than appending ב in a way that may read as part of the verse number; for example: הראשונה אל הקורינתים ט׳:ט״ז, חלקו השני.",
+      "translation_quote": "הראשונה אל הקורינתים ט׳:ט״זב"
+    }
+  ],
   "id": "d41a2d0d5f89eb0a102f142a0503d8df",
   "issue_id": "53fc67f3-b7cd-4f33-a6d7-1e506a2154b0",
   "language": "heb",
@@ -120,11 +161,13 @@
     }
   },
   "protected": false,
+  "quality_score": 89,
   "rejection_reason": "Audit the full candidate against the authoritative English and substantiate each finding",
   "review_attempts": 1,
   "review_model": "gpt-6-luna",
+  "review_model_actual": "gpt-6-luna",
   "source_snapshot": "state/sources/2ef9ca7901b6ee9d118a9c8dfa8438915454d5c09dbd7490a841960f35024e82.json",
-  "stage": "review1",
+  "stage": "correct",
   "stage_budget": {
     "initial_stage": "translate",
     "max_candidate_bytes": 120000,
@@ -138,7 +181,7 @@
     "total_reserved_usd": 0.08711,
     "version": 1
   },
-  "status": "in_batch",
+  "status": "queued",
   "translation_attempts": 1,
   "translation_key": "117c72876ab6e7213b2f685c791f32a4234e569c7e537296a6ebe30297351de4",
   "translation_model_actual": "gpt-6-luna"

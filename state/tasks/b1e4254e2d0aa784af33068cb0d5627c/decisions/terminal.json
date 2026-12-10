@@ -1,0 +1,14 @@
+{
+  "findings": [
+    {
+      "location": "Paragraf pembuka, kalimat kedua",
+      "severity": "minor",
+      "source_quote": "“a student of teaching”",
+      "suggested_fix": "Ubah “pelajar pengajaran” menjadi “terus belajar tentang cara mengajar” agar lebih idiomatis.",
+      "translation_quote": "“pelajar pengajaran”"
+    }
+  ],
+  "outcome": "complete",
+  "reason": null,
+  "stage": "terminal"
+}

@@ -1,0 +1,38 @@
+{
+  "provenance": {
+    "model": "gpt-6-luna",
+    "request_id": "a50333eb-5670-432d-851d-5f5e0f6284d0",
+    "response_id": "chatcmpl-EtMUUC6PiKdazZ91sgEel7L1IpXrn",
+    "usage": {
+      "completion_tokens": 665,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 512,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 8337,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 7234,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 9002
+    }
+  },
+  "received_at": "2026-12-10T00:56:39+00:00",
+  "result": {
+    "findings": [
+      {
+        "location": "Absatz zur Dürre, Aussage eines Ältesten",
+        "severity": "major",
+        "source_quote": "“It tells us that Elisha was a man of like-passion”",
+        "suggested_fix": "„Dort steht, dass Elisa ein Mensch mit gleichen Empfindungen war; er betete, und es regnete nicht, und er betete, und es regnete.“",
+        "translation_quote": "„Dort steht, dass Elia ein Mensch mit gleichen Empfindungen war; er betete, und es regnete nicht, und er betete, und es regnete.“"
+      }
+    ],
+    "findings_complete": true,
+    "passed": false,
+    "score": 94
+  }
+}

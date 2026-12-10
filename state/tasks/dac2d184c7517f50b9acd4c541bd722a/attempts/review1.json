@@ -1,0 +1,32 @@
+{
+  "received_at": "2026-12-10T00:56:32+00:00",
+  "response": {
+    "content": "{\"findings\":[{\"location\":\"Paragraph beginning “I fratelli devono imparare…”\",\"severity\":\"major\",\"source_quote\":\"“While still other matters probably have to be prayed three or five times before the various burdens for them are discharged.”\",\"suggested_fix\":\"Replace “Altre ancora probabilmente richiedono cinque preghiere prima che i vari pesi relativi siano deposti” with “Altre ancora probabilmente richiedono tre o cinque preghiere prima che i vari pesi relativi siano deposti.”\",\"translation_quote\":\"“Altre ancora probabilmente richiedono cinque preghiere prima che i vari pesi relativi siano deposti.”\"}],\"findings_complete\":true,\"passed\":false,\"score\":93}",
+    "content_bytes": 682,
+    "content_evidence_truncated": false,
+    "content_sha256": "51fbf5698b3cb843895465bfa34dcdf83e8b7e584ef124c5a92aeb7b75f7f183",
+    "finish_reason": "stop",
+    "model": "gpt-6-luna",
+    "outcome": "structured_response",
+    "provider_failure": null,
+    "usage": {
+      "completion_tokens": 498,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 333,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 4974,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 3871,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 5472
+    }
+  },
+  "review_attempts": 1,
+  "stage": "review1",
+  "translation_attempts": 1
+}

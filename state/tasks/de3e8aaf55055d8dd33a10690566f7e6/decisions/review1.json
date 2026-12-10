@@ -1,0 +1,28 @@
+{
+  "findings": [
+    {
+      "location": "HTML, paragrafo sulle sorelle e i giochi in soffitta",
+      "severity": "minor",
+      "source_quote": "“molested by a sibling”",
+      "suggested_fix": "Use “da un fratello o una sorella” to avoid specifying the sibling’s gender, which the source does not identify.",
+      "translation_quote": "“molestata da un fratello”"
+    },
+    {
+      "location": "HTML, paragrafo sulle conversazioni con le bambine",
+      "severity": "minor",
+      "source_quote": "“We want them to share their thoughts and feelings with us”",
+      "suggested_fix": "Correct the idiom to “Vogliamo che condividano con noi i loro pensieri e sentimenti”.",
+      "translation_quote": "“Vogliamo che ci condividano i loro pensieri e sentimenti”"
+    },
+    {
+      "location": "HTML, paragrafo sulle differenze tra maschi e femmine",
+      "severity": "minor",
+      "source_quote": "“where babies come from”",
+      "suggested_fix": "Use “da dove vengono i bambini” to preserve the source’s broader question about their origin.",
+      "translation_quote": "“di come nascono i bambini”"
+    }
+  ],
+  "outcome": "quality_pass",
+  "reason": null,
+  "stage": "review1"
+}

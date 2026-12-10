@@ -1,0 +1,38 @@
+{
+  "provenance": {
+    "model": "gpt-6-luna",
+    "request_id": "46f66ea4-9314-4b59-9a68-3cc0bfb6a2ef",
+    "response_id": "chatcmpl-EtMVpga5tz6EZGYEjrcpME8aiQgr8",
+    "usage": {
+      "completion_tokens": 832,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 631,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 6432,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 5329,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 7264
+    }
+  },
+  "received_at": "2026-12-10T00:56:14+00:00",
+  "result": {
+    "findings": [
+      {
+        "location": "Paragraph beginning “We were challenged by some tapes”; also the later sentence in the same paragraph beginning “I had received the call”",
+        "severity": "major",
+        "source_quote": "“We were challenged by some tapes to shelter our children.” / “I had received the call to shelter my children”",
+        "suggested_fix": "Replace “af te sonder” in both places with “te beskerm” or “te beskut”; for example, “Ons is deur ’n paar bande uitgedaag om ons kinders te beskerm” and “Ek het die roeping ontvang om my kinders te beskerm.”",
+        "translation_quote": "“Ons is deur ’n paar bande uitgedaag om ons kinders af te sonder.” / “Ek het die roeping ontvang om my kinders af te sonder”"
+      }
+    ],
+    "findings_complete": true,
+    "passed": false,
+    "score": 92
+  }
+}

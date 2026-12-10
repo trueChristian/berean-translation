@@ -1,0 +1,21 @@
+{
+  "findings": [
+    {
+      "location": "Paragraph beginning “Nou voeg ons ’n bietjie rum by die vergelyking.”",
+      "severity": "major",
+      "source_quote": "add some African slaves",
+      "suggested_fix": "En om die hele stelsel te laat werk, voeg ons ’n paar slawe uit Afrika by.",
+      "translation_quote": "voeg ons ’n paar Afrikaanse slawe by."
+    },
+    {
+      "location": "Opening paragraph",
+      "severity": "minor",
+      "source_quote": "Or, perhaps, even lynched.",
+      "suggested_fix": "Of dalk selfs deur ’n skare opgehang.",
+      "translation_quote": "Of dalk selfs opgehang te word."
+    }
+  ],
+  "outcome": "quality_rejection",
+  "reason": null,
+  "stage": "review1"
+}

@@ -5,7 +5,6 @@
   "autonomous_recovery": false,
   "base_html_sha256": null,
   "base_metadata_sha256": null,
-  "batch": "b94d426d744e49f5b4aac62ce859ad90",
   "campaign": "auto-6d2c6dce4c5f91c1c06dcdf49200bf3063f29e1ff859831c1107407ad24eac27",
   "created_at": "2026-12-04T11:20:40+00:00",
   "events": [
@@ -28,10 +27,46 @@
         },
         "total_tokens": 7768
       }
+    },
+    {
+      "model": "gpt-6-luna",
+      "stage": "review1",
+      "usage": {
+        "completion_tokens": 1194,
+        "completion_tokens_details": {
+          "accepted_prediction_tokens": 0,
+          "audio_tokens": 0,
+          "reasoning_tokens": 937,
+          "rejected_prediction_tokens": 0
+        },
+        "prompt_tokens": 8052,
+        "prompt_tokens_details": {
+          "audio_tokens": 0,
+          "cache_write_tokens": 6949,
+          "cached_tokens": 1100
+        },
+        "total_tokens": 9246
+      }
     }
   ],
   "failure_kind": "structured_response",
-  "findings": [],
+  "findings": [
+    {
+      "location": "Section 2, paragraph 3",
+      "severity": "minor",
+      "source_quote": "“as He answered our cry in such an overwhelming manner”",
+      "suggested_fix": "«καθώς Εκείνος απάντησε στην έκκλησή μας με τόσο εντυπωσιακό τρόπο»",
+      "translation_quote": "«καθώς Εκείνος απάντησε στην έκκλησή μας με τόσο συντριπτικό τρόπο»"
+    },
+    {
+      "location": "Section 3, paragraph 2",
+      "severity": "minor",
+      "source_quote": "“I have developed a Charity mindset—‘What would Charity say about this or that.’”",
+      "suggested_fix": "«έχω αναπτύξει μια νοοτροπία προσανατολισμένη στην Charity —“Τι θα έλεγε η Charity γι’ αυτό ή για εκείνο;”»",
+      "translation_quote": "«έχω αναπτύξει μια νοοτροπία εξάρτησης από την Charity —“Τι θα έλεγε η Charity γι’ αυτό ή για εκείνο;”»"
+    }
+  ],
+  "finished_at": "2026-12-10T00:56:15+00:00",
   "id": "ae6948893978f15b8ba2609b251851c0",
   "issue_id": "53fc67f3-b7cd-4f33-a6d7-1e506a2154b0",
   "language": "ell",
@@ -120,9 +155,11 @@
     }
   },
   "protected": false,
+  "quality_score": 97,
   "rejection_reason": "Audit the full candidate against the authoritative English and substantiate each finding",
   "review_attempts": 1,
   "review_model": "gpt-6-luna",
+  "review_model_actual": "gpt-6-luna",
   "source_snapshot": "state/sources/1ec0108ec6de507d385a969e6103bf8f59be486d37cb7aa9e387e8a91ff7dde6.json",
   "stage": "review1",
   "stage_budget": {
@@ -138,7 +175,7 @@
     "total_reserved_usd": 0.088936,
     "version": 1
   },
-  "status": "in_batch",
+  "status": "complete",
   "translation_attempts": 1,
   "translation_key": "bcf89a34c30dceda1339e69f77c5a05bcb2568204e530eeae21d6fbdd4657d0a",
   "translation_model_actual": "gpt-6-luna"

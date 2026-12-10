@@ -1,0 +1,32 @@
+{
+  "received_at": "2026-12-10T00:56:11+00:00",
+  "response": {
+    "content": "{\"findings\":[{\"location\":\"HTML paragraph 10\",\"severity\":\"minor\",\"source_quote\":\"we don’t usually have an altar call the night of the crusade\",\"suggested_fix\":\"将“altar call”译为中文，例如：“布道会当晚我们通常不举行决志呼召”。\",\"translation_quote\":\"布道会当晚我们通常不举行 altar call\"}],\"findings_complete\":true,\"passed\":true,\"score\":98}",
+    "content_bytes": 385,
+    "content_evidence_truncated": false,
+    "content_sha256": "9f1a79bfbfc6aaf525d8433367d3c8ebe0bb3d81a6cccc3797b6c2544c6d8723",
+    "finish_reason": "stop",
+    "model": "gpt-6-luna",
+    "outcome": "structured_response",
+    "provider_failure": null,
+    "usage": {
+      "completion_tokens": 618,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 512,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 5067,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 3964,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 5685
+    }
+  },
+  "review_attempts": 1,
+  "stage": "review1",
+  "translation_attempts": 1
+}

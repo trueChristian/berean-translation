@@ -1,0 +1,32 @@
+{
+  "received_at": "2026-12-10T00:56:38+00:00",
+  "response": {
+    "content": "{\"findings\":[{\"location\":\"Paragraph beginning \\\"אבל גם כאן, באורח החיים...\\\"\",\"severity\":\"major\",\"source_quote\":\"It is not only the initial work of salvation that flows out of seeing Jesus, for even for us as more mature believers the need to continually keep the image of Jesus before us remains important.\",\"suggested_fix\":\"לא רק פעולת הישועה הראשונית נובעת מהתבוננות בישוע; גם לנו, כמאמינים בוגרים יותר, חשוב להוסיף ולהציב לנגד עינינו את דמותו.\",\"translation_quote\":\"ישוע אינו מביא לישועה בלבד; גם לנו, כמאמינים בוגרים יותר, חשוב להוסיף ולהציב לנגד עינינו את דמותו.\"}],\"findings_complete\":true,\"passed\":false,\"score\":93}",
+    "content_bytes": 817,
+    "content_evidence_truncated": false,
+    "content_sha256": "8cd21dd677e30f7f2d6f97659fe296680107869cb922c4158429a89ea0153e92",
+    "finish_reason": "stop",
+    "model": "gpt-6-luna",
+    "outcome": "structured_response",
+    "provider_failure": null,
+    "usage": {
+      "completion_tokens": 791,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 597,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 11357,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 10254,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 12148
+    }
+  },
+  "review_attempts": 1,
+  "stage": "review1",
+  "translation_attempts": 1
+}

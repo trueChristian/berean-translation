@@ -1,0 +1,14 @@
+{
+  "findings": [
+    {
+      "location": "HTML, paragraph 2",
+      "severity": "minor",
+      "source_quote": "“the gentle virtues of love, meekness, and tender courtesy”",
+      "suggested_fix": "Remplacer « l’humilité » par « la mansuétude » pour préserver la distinction entre meekness et gentleness dans l’énumération : « les vertus douces de l’amour, de la mansuétude et d’une délicate courtoisie ».",
+      "translation_quote": "« les vertus douces de l’amour, de l’humilité et d’une délicate courtoisie »"
+    }
+  ],
+  "outcome": "complete",
+  "reason": null,
+  "stage": "terminal"
+}

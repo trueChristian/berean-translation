@@ -1,0 +1,45 @@
+{
+  "provenance": {
+    "model": "gpt-6-luna",
+    "request_id": "b4639ca1-8e02-4ef3-96d5-68869328d5dc",
+    "response_id": "chatcmpl-EtMURXkzGTs25Dw53rAnXV7QsLQ9t",
+    "usage": {
+      "completion_tokens": 1021,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 776,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 3829,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 2726,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 4850
+    }
+  },
+  "received_at": "2026-12-10T00:56:11+00:00",
+  "result": {
+    "findings": [
+      {
+        "location": "HTML, paragraph 4, quoted passage",
+        "severity": "major",
+        "source_quote": "“in whom I am well pleased”",
+        "suggested_fix": "Replace ״בו חפצתי״ with a rendering that conveys being well pleased, such as ״בו אני שבע רצון״.",
+        "translation_quote": "״בו חפצתי״"
+      },
+      {
+        "location": "HTML, paragraph 6, quoted passage",
+        "severity": "major",
+        "source_quote": "“It is all a matter of the Person, the Lord Jesus” / “He will always bring us to the Person”",
+        "suggested_fix": "Replace ״באישיות, באדון ישוע״ with ״באדם עצמו, באדון ישוע״ and replace ״אל האישיות״ with ״אל האדם עצמו״, so that Person refers to Christ himself rather than to personality.",
+        "translation_quote": "״הכול תלוי באישיות, באדון ישוע״ / ״הוא תמיד יוביל אותנו אל האישיות״"
+      }
+    ],
+    "findings_complete": true,
+    "passed": false,
+    "score": 91
+  }
+}

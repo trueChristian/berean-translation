@@ -1,0 +1,38 @@
+{
+  "provenance": {
+    "model": "gpt-6-luna",
+    "request_id": "ce5b4386-61f6-4385-a712-e50c67e28b21",
+    "response_id": "chatcmpl-EtMW4yh6mJFJa9prdaxtEAcNX5tTs",
+    "usage": {
+      "completion_tokens": 897,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 787,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 1778,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 675,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 2675
+    }
+  },
+  "received_at": "2026-12-10T00:56:32+00:00",
+  "result": {
+    "findings": [
+      {
+        "location": "Stanza 3, line 4",
+        "severity": "major",
+        "source_quote": "Can he have followed far",
+        "suggested_fix": "Replace “מרחוק” with “דרך ארוכה” to convey following far along the way, rather than following from a distance.",
+        "translation_quote": "האם ייתכן שהלך בעקבותיי מרחוק"
+      }
+    ],
+    "findings_complete": true,
+    "passed": false,
+    "score": 93
+  }
+}

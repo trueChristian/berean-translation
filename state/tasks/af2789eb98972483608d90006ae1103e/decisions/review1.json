@@ -1,0 +1,14 @@
+{
+  "findings": [
+    {
+      "location": "HTML, poem beginning „Für diese Hoffnung gebe ich mein Leben hin“",
+      "severity": "major",
+      "source_quote": "“So now I choose to waste my life for Christ to gain, this world deny.”",
+      "suggested_fix": "Ändere den Schluss der Zeile zu „… mein Leben für Christus zu verschwenden, Christus zu gewinnen und dieser Welt abzusagen.“",
+      "translation_quote": "„Darum entscheide ich mich jetzt, mein Leben für Christus zu verschwenden, um zu gewinnen und dieser Welt abzusagen.“"
+    }
+  ],
+  "outcome": "quality_rejection",
+  "reason": null,
+  "stage": "review1"
+}

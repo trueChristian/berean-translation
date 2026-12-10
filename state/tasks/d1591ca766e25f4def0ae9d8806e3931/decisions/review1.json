@@ -1,0 +1,14 @@
+{
+  "findings": [
+    {
+      "location": "Acróstico, linhas 4–6",
+      "severity": "minor",
+      "source_quote": "“To (1 Timothy)” and “Teach (Titus)”",
+      "suggested_fix": "Ajuste as palavras em português para que o acróstico e as referências correspondam entre si; por exemplo, use “A (1 Timóteo)” e “Ensina (Tito)” sem destacar letras que não correspondem às palavras ou referências.",
+      "translation_quote": "“A (A Timóteo)” and “Ensina (Tito)”"
+    }
+  ],
+  "outcome": "quality_pass",
+  "reason": null,
+  "stage": "review1"
+}

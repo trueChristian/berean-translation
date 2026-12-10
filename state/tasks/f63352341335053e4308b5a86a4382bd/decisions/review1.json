@@ -1,0 +1,21 @@
+{
+  "findings": [
+    {
+      "location": "Article paragraph beginning “Never before had I considered…”",
+      "severity": "major",
+      "source_quote": "“Dorothy and I walked through Roman’s road together”",
+      "suggested_fix": "“Ek en Dorothy het saam die Romeinepad deurgegaan”",
+      "translation_quote": "“Ek en Dorothy het saam deur die Romeinse pad geloop”"
+    },
+    {
+      "location": "Article paragraph beginning “At the start Dorothy was displeased…”",
+      "severity": "minor",
+      "source_quote": "“Surely all teenagers were self-centered”",
+      "suggested_fix": "“Alle tieners was tog selfgesentreerd”",
+      "translation_quote": "“Al tieners was tog selfgesentreerd”"
+    }
+  ],
+  "outcome": "quality_rejection",
+  "reason": null,
+  "stage": "review1"
+}

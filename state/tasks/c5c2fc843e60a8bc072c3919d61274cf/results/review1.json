@@ -1,0 +1,38 @@
+{
+  "provenance": {
+    "model": "gpt-6-luna",
+    "request_id": "eb435c1f-ed82-4c33-8ab8-81e0eec781b1",
+    "response_id": "chatcmpl-EtMVZHb7NX9NQk2y8JJviTpkptn23",
+    "usage": {
+      "completion_tokens": 757,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 646,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 4947,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 3844,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 5704
+    }
+  },
+  "received_at": "2026-12-10T00:56:25+00:00",
+  "result": {
+    "findings": [
+      {
+        "location": "Paragrafo sulla dichiarazione ufficiale del Congresso",
+        "severity": "major",
+        "source_quote": "“No one religion can irradiate another,” it said",
+        "suggested_fix": "«Nessuna religione può illuminare un’altra», affermava",
+        "translation_quote": "«Nessuna religione può annientarne un’altra», affermava"
+      }
+    ],
+    "findings_complete": true,
+    "passed": false,
+    "score": 93
+  }
+}

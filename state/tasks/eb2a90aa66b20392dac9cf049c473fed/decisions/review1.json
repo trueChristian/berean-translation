@@ -1,0 +1,21 @@
+{
+  "findings": [
+    {
+      "location": "প্রথম চিঠি, অনুচ্ছেদ ২",
+      "severity": "major",
+      "source_quote": "“intercession for the unreached multitudes of the world”",
+      "suggested_fix": "“বিশ্বের অগণিত মানুষের জন্য, যাদের কাছে সুসমাচার এখনো পৌঁছায়নি, মধ্যস্থতা”",
+      "translation_quote": "“বিশ্বের অগণিত অপ্রাপ্ত মানুষের জন্য মধ্যস্থতা”"
+    },
+    {
+      "location": "শেষ চিঠি, শেষ অনুচ্ছেদ",
+      "severity": "major",
+      "source_quote": "“strongly desiring the Lord to raise up the remnant for His glory in this nation”",
+      "suggested_fix": "“এই জাতিতে তাঁর মহিমার জন্য প্রভু যেন অবশিষ্ট বিশ্বাসীদের গড়ে তোলেন—এটাই প্রবলভাবে আকাঙ্ক্ষা করেন”",
+      "translation_quote": "“এই জাতিতে তাঁর মহিমার জন্য অবশিষ্ট লোকদের জাগিয়ে তুলতে প্রভুকে প্রবলভাবে আকাঙ্ক্ষা করেন”"
+    }
+  ],
+  "outcome": "quality_rejection",
+  "reason": null,
+  "stage": "review1"
+}

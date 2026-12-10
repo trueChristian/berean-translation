@@ -1,0 +1,38 @@
+{
+  "provenance": {
+    "model": "gpt-6-luna",
+    "request_id": "93c0cc92-d025-41f1-b6be-62fac247bdbf",
+    "response_id": "chatcmpl-EtMVT95sPoTI1iX08uU3RDeBgIaC0",
+    "usage": {
+      "completion_tokens": 951,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 822,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 8249,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 7146,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 9200
+    }
+  },
+  "received_at": "2026-12-10T00:56:45+00:00",
+  "result": {
+    "findings": [
+      {
+        "location": "Repair the Breaches, bullet 3",
+        "severity": "minor",
+        "source_quote": "Many of us have picked up the trowel and started to make changes",
+        "suggested_fix": "Many of us have picked up the masonry trowel and started to make changes",
+        "translation_quote": "আমাদের অনেকেই গাঁইতি হাতে তুলে নিয়ে আশপাশের লোকদের কাছে স্পষ্ট বার্তা দেয়—এমন পরিবর্তন শুরু করেছি।"
+      }
+    ],
+    "findings_complete": true,
+    "passed": true,
+    "score": 99
+  }
+}

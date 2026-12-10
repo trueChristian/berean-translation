@@ -1,0 +1,21 @@
+{
+  "findings": [
+    {
+      "location": "blockquote, 2 Cor. 12:8",
+      "severity": "minor",
+      "source_quote": "“Concerning this thing I besought the Lord thrice”",
+      "suggested_fix": "«Об этом я трижды молил Господа, чтобы Он удалил это от меня».",
+      "translation_quote": "«По этой причине я трижды молил Господа, чтобы удалил его от меня»"
+    },
+    {
+      "location": "Second image alt text",
+      "severity": "minor",
+      "source_quote": "alt=\"A man praying with other kneeling people behind him\"",
+      "suggested_fix": "alt=\"Мужчина молится, а позади него другие люди тоже молятся на коленях\"",
+      "translation_quote": "alt=\"Мужчина молится, а позади него на коленях стоят другие люди\""
+    }
+  ],
+  "outcome": "quality_pass",
+  "reason": null,
+  "stage": "review1"
+}

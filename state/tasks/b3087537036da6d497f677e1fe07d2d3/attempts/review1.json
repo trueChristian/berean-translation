@@ -1,0 +1,32 @@
+{
+  "received_at": "2026-12-10T00:56:17+00:00",
+  "response": {
+    "content": "{\"findings\":[{\"location\":\"HTML, opening paragraph: name of the feature\",\"severity\":\"minor\",\"source_quote\":\"“The Blessing Corner”\",\"suggested_fix\":\"“Die Seëningehoekie”\",\"translation_quote\":\"“Die Seëningshoekie”\"}],\"findings_complete\":true,\"passed\":true,\"score\":98}",
+    "content_bytes": 278,
+    "content_evidence_truncated": false,
+    "content_sha256": "2a8f13ccb8a5844afbab95022e6191813e3472e145f6a0541bb5814aca325699",
+    "finish_reason": "stop",
+    "model": "gpt-6-luna",
+    "outcome": "structured_response",
+    "provider_failure": null,
+    "usage": {
+      "completion_tokens": 646,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 554,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 2830,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 1727,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 3476
+    }
+  },
+  "review_attempts": 1,
+  "stage": "review1",
+  "translation_attempts": 1
+}

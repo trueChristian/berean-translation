@@ -1,0 +1,14 @@
+{
+  "findings": [
+    {
+      "location": "First paragraph",
+      "severity": "minor",
+      "source_quote": "This “thrice” is not limited to only three times, it may be many times.",
+      "suggested_fix": "Remplacer « troisième fois » par « trois fois » : « Cette expression “trois fois” ne se limite pas à trois prières ; il peut y en avoir beaucoup. »",
+      "translation_quote": "Cette « troisième fois » ne se limite pas à trois prières ; il peut y en avoir beaucoup."
+    }
+  ],
+  "outcome": "complete",
+  "reason": null,
+  "stage": "terminal"
+}

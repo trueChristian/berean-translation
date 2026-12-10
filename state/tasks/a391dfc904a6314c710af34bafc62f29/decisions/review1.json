@@ -1,0 +1,14 @@
+{
+  "findings": [
+    {
+      "location": "Poem, line 6",
+      "severity": "major",
+      "source_quote": "“neither did their own arm save them: but thy right hand, and thine arm”",
+      "suggested_fix": "Replace the line with: “og heller ikke deres egen arm frelste dem, men din høyre hånd og din arm”",
+      "translation_quote": "“dir heller var det deres egen arm som frelste dem, men din høyre hånd og din arm”"
+    }
+  ],
+  "outcome": "quality_rejection",
+  "reason": null,
+  "stage": "review1"
+}

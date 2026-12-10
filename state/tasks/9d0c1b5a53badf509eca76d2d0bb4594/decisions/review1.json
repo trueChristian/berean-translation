@@ -1,0 +1,21 @@
+{
+  "findings": [
+    {
+      "location": "HTML, Absatz 3",
+      "severity": "minor",
+      "source_quote": "One who fishes for men",
+      "suggested_fix": "Wer Menschen für Gott gewinnt",
+      "translation_quote": "Wer Menschen fischt"
+    },
+    {
+      "location": "HTML, Absatz 5",
+      "severity": "minor",
+      "source_quote": "what God intended His people to be or experience",
+      "suggested_fix": "was Gott für sein Volk vorgesehen hat und was es erleben sollte",
+      "translation_quote": "was Gott für sein Volk vorgesehen hat, dass es sei und erlebe"
+    }
+  ],
+  "outcome": "quality_pass",
+  "reason": null,
+  "stage": "review1"
+}

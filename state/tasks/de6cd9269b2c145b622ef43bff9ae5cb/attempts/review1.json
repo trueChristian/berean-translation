@@ -1,0 +1,32 @@
+{
+  "received_at": "2026-12-10T00:56:33+00:00",
+  "response": {
+    "content": "{\"findings\":[{\"location\":\"Paragraph beginning “An official statement put out by the Congress”\",\"severity\":\"major\",\"source_quote\":\"“No one religion can irradiate another,” it said\",\"suggested_fix\":\"“Geen godsdiens kan 'n ander bestraal nie,” lui dit\",\"translation_quote\":\"“Geen godsdiens kan 'n ander uitwis nie,” lui dit\"}],\"findings_complete\":true,\"passed\":false,\"score\":94}",
+    "content_bytes": 391,
+    "content_evidence_truncated": false,
+    "content_sha256": "c9faf625de0726b19ff1dfc59c20d3e6d4cf149449efb889c1cd39a84775ee8f",
+    "finish_reason": "stop",
+    "model": "gpt-6-luna",
+    "outcome": "structured_response",
+    "provider_failure": null,
+    "usage": {
+      "completion_tokens": 954,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 842,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 5131,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 4028,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 6085
+    }
+  },
+  "review_attempts": 1,
+  "stage": "review1",
+  "translation_attempts": 1
+}

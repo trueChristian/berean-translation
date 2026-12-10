@@ -1,0 +1,45 @@
+{
+  "provenance": {
+    "model": "gpt-6-luna",
+    "request_id": "d64e37b4-8100-4639-9a72-fa4d1088b9a7",
+    "response_id": "chatcmpl-EtMVC9i4uSHOJ2B3By1iimgiAPicW",
+    "usage": {
+      "completion_tokens": 963,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 757,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 8836,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 7733,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 9799
+    }
+  },
+  "received_at": "2026-12-10T00:56:08+00:00",
+  "result": {
+    "findings": [
+      {
+        "location": "HTML paragraph beginning “اگر ہم ان کے ساتھ گہری قربت برقرار رکھنا چاہتے ہیں”",
+        "severity": "minor",
+        "source_quote": "“making sure that you do not cause the child to withdraw his confidence”",
+        "suggested_fix": "“اور خیال رکھیں کہ آپ کے رویّے سے بچے کا اعتماد نہ اٹھے۔”",
+        "translation_quote": "“اور یقینی بنائیں کہ آپ بچے کو اپنا اعتماد واپس لینے پر مجبور نہ کریں۔”"
+      },
+      {
+        "location": "HTML final paragraph, quoted passage",
+        "severity": "minor",
+        "source_quote": "“I would sacrifice almost everything else, for a time”",
+        "suggested_fix": "“میں کچھ وقت کے لیے تقریباً باقی ہر چیز قربان کر دوں گا”",
+        "translation_quote": "“کچھ وقت کے لیے تقریباً ہر دوسری چیز قربان کر کے”"
+      }
+    ],
+    "findings_complete": true,
+    "passed": true,
+    "score": 97
+  }
+}

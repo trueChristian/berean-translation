@@ -1,0 +1,52 @@
+{
+  "provenance": {
+    "model": "gpt-6-luna",
+    "request_id": "52b05f5f-2c39-4356-82e1-3a03b53aa254",
+    "response_id": "chatcmpl-EtMUUsRm3oMXpuP0xvg4SWW2jS6o1",
+    "usage": {
+      "completion_tokens": 785,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 503,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 7323,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 6220,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 8108
+    }
+  },
+  "received_at": "2026-12-10T00:56:33+00:00",
+  "result": {
+    "findings": [
+      {
+        "location": "الاقتباس الافتتاحي، نحميا ٤:٢",
+        "severity": "major",
+        "source_quote": "“Will they sacrifice?”",
+        "suggested_fix": "استبدل «هل يذبحون؟» بـ«هل يقدّمون ذبائح؟»",
+        "translation_quote": "هل يذبحون؟"
+      },
+      {
+        "location": "اقتباس إشعياء ٢٦:١-٣",
+        "severity": "major",
+        "source_quote": "“Thou wilt keep him in perfect peace, whose mind is stayed on thee”",
+        "suggested_fix": "استبدل «ذو الرأي الممكّن تحفظه سالمًا سالمًا» بـ«تحفظ ذي الفكر الثابت عليك في سلام كامل»",
+        "translation_quote": "ذو الرأي الممكّن تحفظه سالمًا سالمًا"
+      },
+      {
+        "location": "قائمة «رمّموا الثغرات»، النقطة الثالثة",
+        "severity": "major",
+        "source_quote": "“Many of us have picked up the trowel and started to make changes”",
+        "suggested_fix": "استبدل «وقد تناول كثيرون منا المالجأ» بـ«وقد تناول كثيرون منا المسطرين»",
+        "translation_quote": "وقد تناول كثيرون منا المالجأ"
+      }
+    ],
+    "findings_complete": true,
+    "passed": false,
+    "score": 90
+  }
+}

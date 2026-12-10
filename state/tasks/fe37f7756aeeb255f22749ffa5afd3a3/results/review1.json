@@ -1,0 +1,38 @@
+{
+  "provenance": {
+    "model": "gpt-6-luna",
+    "request_id": "b2436f79-48ea-4480-87be-ad1c2d27352b",
+    "response_id": "chatcmpl-EtMUlC5wHYzRhfQwSzXjea2Xpcm35",
+    "usage": {
+      "completion_tokens": 980,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 830,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 2912,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 1809,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 3892
+    }
+  },
+  "received_at": "2026-12-10T00:56:47+00:00",
+  "result": {
+    "findings": [
+      {
+        "location": "HTML, final stanza, third line",
+        "severity": "major",
+        "source_quote": "“So now I choose to waste my life for Christ to gain, this world deny.”",
+        "suggested_fix": "Revise the phrase to keep Christ as the one who gains, for example: “Kwa hiyo sasa nachagua kuyapoteza maisha yangu ili Kristo apate faida, na kuikana dunia hii.”",
+        "translation_quote": "“Kwa hiyo sasa nachagua kuyapoteza maisha yangu kwa ajili ya kumpata Kristo, na kuikana dunia hii.”"
+      }
+    ],
+    "findings_complete": true,
+    "passed": false,
+    "score": 92
+  }
+}

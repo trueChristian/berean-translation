@@ -1,0 +1,32 @@
+{
+  "received_at": "2026-12-10T00:56:22+00:00",
+  "response": {
+    "content": "{\"findings\":[{\"location\":\"Article, paragraph beginning «Ночи были долгими»\",\"severity\":\"minor\",\"source_quote\":\"“One morning after serving breakfast, I sat reading my Bible”\",\"suggested_fix\":\"Заменить «Однажды утром, позавтракав, я сидела и читала Библию» на «Однажды утром, после того как подала завтрак, я сидела и читала Библию» — так сохраняется, что рассказчица подавала завтрак.\",\"translation_quote\":\"«Однажды утром, позавтракав, я сидела и читала Библию»\"},{\"location\":\"Article, paragraph beginning «Ночи были долгими»\",\"severity\":\"minor\",\"source_quote\":\"“She was irritated with me”\",\"suggested_fix\":\"Заменить «Я раздражала её» на «Она была недовольна мной» или «Она раздражалась на меня», чтобы не утверждать, что рассказчица её раздражала.\",\"translation_quote\":\"«Я раздражала её»\"}],\"findings_complete\":true,\"passed\":true,\"score\":98}",
+    "content_bytes": 1219,
+    "content_evidence_truncated": false,
+    "content_sha256": "c494f485aabf191e34b3fe3d900ecef0b8abf1671799f235d6eac928ec837e27",
+    "finish_reason": "stop",
+    "model": "gpt-6-luna",
+    "outcome": "structured_response",
+    "provider_failure": null,
+    "usage": {
+      "completion_tokens": 918,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 668,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 6793,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 5690,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 7711
+    }
+  },
+  "review_attempts": 1,
+  "stage": "review1",
+  "translation_attempts": 1
+}

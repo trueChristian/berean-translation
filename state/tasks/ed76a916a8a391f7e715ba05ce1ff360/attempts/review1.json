@@ -1,0 +1,32 @@
+{
+  "received_at": "2026-12-10T00:56:39+00:00",
+  "response": {
+    "content": "{\"findings\":[{\"location\":\"HTML, paragraph beginning « Trois hommes commencèrent… »\",\"severity\":\"minor\",\"source_quote\":\"“to see his hand stir the lives of those around them”\",\"suggested_fix\":\"Remplacer « bouleverser la vie » par « agir dans la vie » pour éviter l’idée de bouleversement ou de perturbation.\",\"translation_quote\":\"« voir sa main bouleverser la vie de ceux qui les entouraient »\"},{\"location\":\"HTML, paragraphe beginning « Bientôt, le groupe compta quatre hommes… »\",\"severity\":\"minor\",\"source_quote\":\"“each one desperate to see God move”\",\"suggested_fix\":\"Remplacer « chacun désespérant de voir Dieu agir » par « chacun brûlant de voir Dieu agir » ou « chacun aspirant ardemment à voir Dieu agir ».\",\"translation_quote\":\"« chacun désespérant de voir Dieu agir »\"}],\"findings_complete\":true,\"passed\":true,\"score\":97}",
+    "content_bytes": 871,
+    "content_evidence_truncated": false,
+    "content_sha256": "b768cfbd428550b62b01a1558cad682b7a5041ededc514a4b9d7821514683023",
+    "finish_reason": "stop",
+    "model": "gpt-6-luna",
+    "outcome": "structured_response",
+    "provider_failure": null,
+    "usage": {
+      "completion_tokens": 726,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 512,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 4140,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 3037,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 4866
+    }
+  },
+  "review_attempts": 1,
+  "stage": "review1",
+  "translation_attempts": 1
+}

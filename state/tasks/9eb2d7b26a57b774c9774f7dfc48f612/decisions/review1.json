@@ -1,0 +1,14 @@
+{
+  "findings": [
+    {
+      "location": "HTML, poem, line 3",
+      "severity": "major",
+      "source_quote": "How thou didst drive out the heathen with thy hand, and plantedst them;",
+      "suggested_fix": "Come scacciasti le nazioni con la tua mano e vi piantasti i nostri padri;",
+      "translation_quote": "Come scacciasti le nazioni con la tua mano e le piantasti;"
+    }
+  ],
+  "outcome": "quality_rejection",
+  "reason": null,
+  "stage": "review1"
+}

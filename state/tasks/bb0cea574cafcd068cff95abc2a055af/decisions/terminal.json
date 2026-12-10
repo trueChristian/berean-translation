@@ -1,0 +1,14 @@
+{
+  "findings": [
+    {
+      "location": "시편 인용문, 7행",
+      "severity": "minor",
+      "source_quote": "“and the light of thy countenance, because thou hadst a favour unto them.”",
+      "suggested_fix": "“주의 얼굴빛으로 그들을 기뻐하셨기 때문입니다.”처럼 주께서 그들을 호의로 대하셨다는 뜻을 살려 주세요.",
+      "translation_quote": "“주의 얼굴빛이 그들을 도우셨기 때문입니다.”"
+    }
+  ],
+  "outcome": "complete",
+  "reason": null,
+  "stage": "terminal"
+}

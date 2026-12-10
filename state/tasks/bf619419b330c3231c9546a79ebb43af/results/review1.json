@@ -1,0 +1,45 @@
+{
+  "provenance": {
+    "model": "gpt-6-luna",
+    "request_id": "d7f97e17-7c21-4bc3-bdb5-b1b2cea01733",
+    "response_id": "chatcmpl-EtMVBhxPcKLojwOdaHqiOdveHCLy2",
+    "usage": {
+      "completion_tokens": 884,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 720,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 6522,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 5419,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 7406
+    }
+  },
+  "received_at": "2026-12-10T00:56:22+00:00",
+  "result": {
+    "findings": [
+      {
+        "location": "Opening paragraph",
+        "severity": "minor",
+        "source_quote": "“crooked and perverse generation”",
+        "suggested_fix": "Replace the repetitive phrase with “kizazi kilichopotoka na kilichoasi” to distinguish the two descriptors more clearly.",
+        "translation_quote": "“kizazi kilicho potovu na kilichopotoka”"
+      },
+      {
+        "location": "Opening paragraph",
+        "severity": "minor",
+        "source_quote": "“raise pure children”",
+        "suggested_fix": "Use “kuwalea watoto wenye usafi wa moyo” for a more idiomatic expression of moral purity.",
+        "translation_quote": "“kuwalea watoto safi”"
+      }
+    ],
+    "findings_complete": true,
+    "passed": true,
+    "score": 97
+  }
+}

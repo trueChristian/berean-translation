@@ -1,0 +1,32 @@
+{
+  "received_at": "2026-12-10T00:56:23+00:00",
+  "response": {
+    "content": "{\"findings\":[{\"location\":\"Artikelns åttonde stycke, citatet om mannen som slog Jesus\",\"severity\":\"major\",\"source_quote\":\"“Find out that man who took the reed from my hand and smote my head”\",\"suggested_fix\":\"”Ta reda på vem det var som tog käppen ur min hand och slog mig i huvudet”\",\"translation_quote\":\"”Ta reda på vem det var som tog röret ur min hand och slog mig i huvudet”\"},{\"location\":\"Artikelns inledande stycke\",\"severity\":\"minor\",\"source_quote\":\"“The nineteenth century witnessed the greatest advance the Christian church had ever known.”\",\"suggested_fix\":\"”1800-talet bevittnade den största utveckling som den kristna kyrkan någonsin hade upplevt.”\",\"translation_quote\":\"”1800-talet bevittnade den största framgång den kristna kyrkan någonsin hade upplevt.”\"}],\"findings_complete\":true,\"passed\":false,\"score\":91}",
+    "content_bytes": 858,
+    "content_evidence_truncated": false,
+    "content_sha256": "fcb0194d3d94bf3c242b971f9cc57eab988a9a81a79955dec3df81a859e315e6",
+    "finish_reason": "stop",
+    "model": "gpt-6-luna",
+    "outcome": "structured_response",
+    "provider_failure": null,
+    "usage": {
+      "completion_tokens": 733,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 512,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 3962,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 2859,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 4695
+    }
+  },
+  "review_attempts": 1,
+  "stage": "review1",
+  "translation_attempts": 1
+}

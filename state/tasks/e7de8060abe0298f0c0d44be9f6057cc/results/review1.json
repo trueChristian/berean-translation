@@ -1,0 +1,38 @@
+{
+  "provenance": {
+    "model": "gpt-6-luna",
+    "request_id": "b944fc3c-7ce4-42bb-b06e-7037b6c222af",
+    "response_id": "chatcmpl-EtMUUOG77WEVfXucBc71wuiwBQPLC",
+    "usage": {
+      "completion_tokens": 748,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 593,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 5125,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 4022,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 5873
+    }
+  },
+  "received_at": "2026-12-10T00:56:36+00:00",
+  "result": {
+    "findings": [
+      {
+        "location": "Paragraphe 4",
+        "severity": "major",
+        "source_quote": "“a ‘stranger’ and ‘alien’ as to God’s Kingdom”",
+        "suggested_fix": "Remplacer « un “étranger” et un “exclu” du royaume de Dieu » par « un “étranger” et un “non-ressortissant” du royaume de Dieu » pour préserver l’idée de statut étranger, sans ajouter celle d’exclusion.",
+        "translation_quote": "« un “étranger” et un “exclu” du royaume de Dieu »"
+      }
+    ],
+    "findings_complete": true,
+    "passed": false,
+    "score": 94
+  }
+}

@@ -1,0 +1,21 @@
+{
+  "findings": [
+    {
+      "location": "Article body, paragraph beginning “Etter hvert som tiden gikk”",
+      "severity": "minor",
+      "source_quote": "“this soul-stirring publication”",
+      "suggested_fix": "Change “dette publikasjonen som rører sjelen” to “denne publikasjonen som rører sjelen” (or another idiomatic equivalent), correcting the grammatical gender.",
+      "translation_quote": "“dette publikasjonen som rører sjelen”"
+    },
+    {
+      "location": "Image alt text; paragraphs beginning “Den kvelden, mens jeg gjorde i stand te” and “Til slutt bestemte jeg meg for å være modig”",
+      "severity": "minor",
+      "source_quote": "“over a basin”; “the old basin”",
+      "suggested_fix": "Use “balje” or another clear Norwegian word for a washbasin instead of “fat” in these locations.",
+      "translation_quote": "“over et fat”; “det gamle fatet”"
+    }
+  ],
+  "outcome": "quality_pass",
+  "reason": null,
+  "stage": "review1"
+}

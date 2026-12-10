@@ -1,0 +1,32 @@
+{
+  "received_at": "2026-12-10T00:56:05+00:00",
+  "response": {
+    "content": "{\"findings\":[{\"location\":\"Alinea 3, citaat van de achterflap\",\"severity\":\"minor\",\"source_quote\":\"“True Christianity, says the Apostle John, has certain hallmarks”\",\"suggested_fix\":\"‘Het ware christendom vertoont, zegt de apostel Johannes, bepaalde kenmerken’\",\"translation_quote\":\"‘Ware christenen, zegt de apostel Johannes, vertonen bepaalde kenmerken’\"},{\"location\":\"Alinea 11\",\"severity\":\"minor\",\"source_quote\":\"“how many ‘would-be’ Christians have died in miscarriages at the very moment of their conversions”\",\"suggested_fix\":\"“hoeveel ‘aspirant-christenen’ op het moment van hun bekering zijn gestorven aan een mislukte bekering”\",\"translation_quote\":\"“hoeveel ‘aspirant-christenen’ zijn gestorven aan miskramen op het moment van hun bekering”\"}],\"findings_complete\":true,\"passed\":true,\"score\":98}",
+    "content_bytes": 839,
+    "content_evidence_truncated": false,
+    "content_sha256": "8f619bba480914266bd59f2a7862111a1e0121602394b07e1990ca609fa9aa50",
+    "finish_reason": "stop",
+    "model": "gpt-6-luna",
+    "outcome": "structured_response",
+    "provider_failure": null,
+    "usage": {
+      "completion_tokens": 850,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 629,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 5307,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 4204,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 6157
+    }
+  },
+  "review_attempts": 1,
+  "stage": "review1",
+  "translation_attempts": 1
+}

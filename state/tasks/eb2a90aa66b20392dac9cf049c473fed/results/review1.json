@@ -1,0 +1,45 @@
+{
+  "provenance": {
+    "model": "gpt-6-luna",
+    "request_id": "9e3a4655-f783-49ed-a723-a784324bef25",
+    "response_id": "chatcmpl-EtMVWswaWBMg6eb0fl8gMINqtgEkm",
+    "usage": {
+      "completion_tokens": 711,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 468,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 5178,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 4075,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 5889
+    }
+  },
+  "received_at": "2026-12-10T00:56:38+00:00",
+  "result": {
+    "findings": [
+      {
+        "location": "প্রথম চিঠি, অনুচ্ছেদ ২",
+        "severity": "major",
+        "source_quote": "“intercession for the unreached multitudes of the world”",
+        "suggested_fix": "“বিশ্বের অগণিত মানুষের জন্য, যাদের কাছে সুসমাচার এখনো পৌঁছায়নি, মধ্যস্থতা”",
+        "translation_quote": "“বিশ্বের অগণিত অপ্রাপ্ত মানুষের জন্য মধ্যস্থতা”"
+      },
+      {
+        "location": "শেষ চিঠি, শেষ অনুচ্ছেদ",
+        "severity": "major",
+        "source_quote": "“strongly desiring the Lord to raise up the remnant for His glory in this nation”",
+        "suggested_fix": "“এই জাতিতে তাঁর মহিমার জন্য প্রভু যেন অবশিষ্ট বিশ্বাসীদের গড়ে তোলেন—এটাই প্রবলভাবে আকাঙ্ক্ষা করেন”",
+        "translation_quote": "“এই জাতিতে তাঁর মহিমার জন্য অবশিষ্ট লোকদের জাগিয়ে তুলতে প্রভুকে প্রবলভাবে আকাঙ্ক্ষা করেন”"
+      }
+    ],
+    "findings_complete": true,
+    "passed": false,
+    "score": 92
+  }
+}

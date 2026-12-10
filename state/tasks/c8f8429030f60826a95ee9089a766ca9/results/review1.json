@@ -1,0 +1,52 @@
+{
+  "provenance": {
+    "model": "gpt-6-luna",
+    "request_id": "87ef1c6a-de0a-40e0-96e8-37779b83a6ec",
+    "response_id": "chatcmpl-EtMVmaPGDbBk0956jN7CxRWveV7Sw",
+    "usage": {
+      "completion_tokens": 882,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 649,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 11761,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 10658,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 12643
+    }
+  },
+  "received_at": "2026-12-10T00:56:26+00:00",
+  "result": {
+    "findings": [
+      {
+        "location": "Practical Righteousness, third list item",
+        "severity": "major",
+        "source_quote": "“The wolf was continually at the door”",
+        "suggested_fix": "«Faren truet stadig» → «Fattigdommen truet stadig»",
+        "translation_quote": "«Faren truet stadig»"
+      },
+      {
+        "location": "Practical Righteousness, sixth list item",
+        "severity": "minor",
+        "source_quote": "“She taught them the sanctity of a promise.”",
+        "suggested_fix": "«Hun lærte dem hvor helløftet er» → «Hun lærte dem at løfter er hellige.»",
+        "translation_quote": "«Hun lærte dem hvor helløftet er.»"
+      },
+      {
+        "location": "Heading: FAMILY DEVOTIONS",
+        "severity": "minor",
+        "source_quote": "“FAMILY DEVOTIONS”",
+        "suggested_fix": "«FAMILIEANDakter» → «FAMILIEANDAKTER»",
+        "translation_quote": "«FAMILIEANDakter»"
+      }
+    ],
+    "findings_complete": true,
+    "passed": false,
+    "score": 94
+  }
+}

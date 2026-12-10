@@ -1,0 +1,21 @@
+{
+  "findings": [
+    {
+      "location": "Poem, stanza 1, line 4",
+      "severity": "minor",
+      "source_quote": "I hear them hail thy bright ascendant star:",
+      "suggested_fix": "Ich höre, wie man deinen hellen aufsteigenden Stern begrüßt:",
+      "translation_quote": "ich höre, wie man deinen hell erstrahlenden Stern begrüßt:"
+    },
+    {
+      "location": "Poem, stanza 3, lines 4–5",
+      "severity": "minor",
+      "source_quote": "Can he have followed far / Who has no wound?",
+      "suggested_fix": "Kann der, der keine Wunde hat, weit gefolgt sein? Keine Narbe?",
+      "translation_quote": "Kann weit gefolgt sein, / wer keine Wunde hat? Keine Narbe?"
+    }
+  ],
+  "outcome": "complete",
+  "reason": null,
+  "stage": "terminal"
+}

@@ -1,0 +1,38 @@
+{
+  "provenance": {
+    "model": "gpt-6-luna",
+    "request_id": "e2315934-22ee-4c16-8eec-a08240ee9c70",
+    "response_id": "chatcmpl-EtMVFqCPEI0pTihFg8WdZI2TsQyDE",
+    "usage": {
+      "completion_tokens": 800,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 684,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 2886,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 1783,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 3686
+    }
+  },
+  "received_at": "2026-12-10T00:56:15+00:00",
+  "result": {
+    "findings": [
+      {
+        "location": "HTML, poem paragraph beginning « Ce sont des enfants »",
+        "severity": "minor",
+        "source_quote": "leading families in heaven-filled homes",
+        "suggested_fix": "Des pères pieux, des mères pieuses, qui guideront leurs familles dans des foyers empreints du ciel,",
+        "translation_quote": "qui guideront leurs familles dans des foyers remplis du ciel,"
+      }
+    ],
+    "findings_complete": true,
+    "passed": true,
+    "score": 98
+  }
+}

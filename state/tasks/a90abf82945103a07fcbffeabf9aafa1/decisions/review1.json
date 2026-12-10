@@ -1,0 +1,14 @@
+{
+  "findings": [
+    {
+      "location": "آخری حصے کا آخری پیراگراف",
+      "severity": "major",
+      "source_quote": "The King James Bible was translated from the Received Text",
+      "suggested_fix": "کنگ جیمز بائبل کا ترجمہ رِسیوڈ ٹیکسٹ (موصولہ متن) سے کیا گیا تھا",
+      "translation_quote": "کنگ جیمز بائبل کا ترجمہ مستند متن سے کیا گیا تھا"
+    }
+  ],
+  "outcome": "quality_rejection",
+  "reason": null,
+  "stage": "review1"
+}

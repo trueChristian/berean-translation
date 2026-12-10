@@ -1,0 +1,38 @@
+{
+  "provenance": {
+    "model": "gpt-6-luna",
+    "request_id": "9b656ceb-4b51-4ee7-8755-5a5dfdbaca31",
+    "response_id": "chatcmpl-EtMUmKiQP0ujYzw3cpKctpW3CreS9",
+    "usage": {
+      "completion_tokens": 780,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 654,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 4602,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 3499,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 5382
+    }
+  },
+  "received_at": "2026-12-10T00:56:16+00:00",
+  "result": {
+    "findings": [
+      {
+        "location": "Image 1 alt text",
+        "severity": "minor",
+        "source_quote": "Collage showing scientific experiments and experimenters",
+        "suggested_fix": "Replace ״עורכיהם״ with ״העוסקים בהם״ or ״מבצעי הניסויים״ so the alt text refers to the people conducting the experiments.",
+        "translation_quote": "קולאז׳ המציג ניסויים מדעיים ואת עורכיהם"
+      }
+    ],
+    "findings_complete": true,
+    "passed": true,
+    "score": 99
+  }
+}

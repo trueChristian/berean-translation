@@ -1,0 +1,38 @@
+{
+  "provenance": {
+    "model": "gpt-6-luna",
+    "request_id": "e2700dc0-fe1a-43d4-81af-7c2c05b33b08",
+    "response_id": "chatcmpl-EtMVDyUF84SmuKGfgXp5GUMiiuozF",
+    "usage": {
+      "completion_tokens": 967,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 801,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 8972,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 7869,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 9939
+    }
+  },
+  "received_at": "2026-12-10T00:56:31+00:00",
+  "result": {
+    "findings": [
+      {
+        "location": "Biblical quotation, II Samuel 21:15, sentence about Ishbibenob",
+        "severity": "major",
+        "source_quote": "“the weight of whose spear weighed three hundred shekels of brass in weight”",
+        "suggested_fix": "Change “met ’n spies waarvan die koperpunt driehonderd sikkels geweeg het” to “met ’n spies wat driehonderd sikkels koper geweeg het” so the weight is attributed to the spear, not specifically its point.",
+        "translation_quote": "“met ’n spies waarvan die koperpunt driehonderd sikkels geweeg het”"
+      }
+    ],
+    "findings_complete": true,
+    "passed": false,
+    "score": 94
+  }
+}

@@ -1,0 +1,38 @@
+{
+  "provenance": {
+    "model": "gpt-6-luna",
+    "request_id": "6b69446e-c677-491d-b0d6-e5cee907ccab",
+    "response_id": "chatcmpl-EtMUYzQMGpDsbZA0xDWOzxRQPTUqd",
+    "usage": {
+      "completion_tokens": 993,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 892,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 6823,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 5720,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 7816
+    }
+  },
+  "received_at": "2026-12-10T00:56:12+00:00",
+  "result": {
+    "findings": [
+      {
+        "location": "Poem “Kama Tawi Chipukizi,” opening line",
+        "severity": "minor",
+        "source_quote": "We, the youth who shock you so,",
+        "suggested_fix": "Sisi vijana tunaowashangaza sana,",
+        "translation_quote": "Sisi vijana mnaotushangaa sana,"
+      }
+    ],
+    "findings_complete": true,
+    "passed": true,
+    "score": 97
+  }
+}

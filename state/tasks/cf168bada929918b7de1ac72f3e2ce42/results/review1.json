@@ -1,0 +1,38 @@
+{
+  "provenance": {
+    "model": "gpt-6-luna",
+    "request_id": "7fb0dfbf-63ff-44ad-832e-93b250c5f6d4",
+    "response_id": "chatcmpl-EtMUUleV6rIxrCJB0Fki1UXEzZqcz",
+    "usage": {
+      "completion_tokens": 894,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 770,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 7498,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 6395,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 8392
+    }
+  },
+  "received_at": "2026-12-10T00:56:28+00:00",
+  "result": {
+    "findings": [
+      {
+        "location": "Article, paragraph beginning “নব্বইয়ের কাছাকাছি বয়সী বিধবা ডরোথি”",
+        "severity": "minor",
+        "source_quote": "“was terminally ill with cancer”",
+        "suggested_fix": "“ক্যানসারে আক্রান্ত হয়ে তাঁর জীবনাবসান আসন্ন ছিল”",
+        "translation_quote": "“ক্যানসারে চূড়ান্তভাবে অসুস্থ ছিলেন”"
+      }
+    ],
+    "findings_complete": true,
+    "passed": true,
+    "score": 98
+  }
+}

@@ -1,0 +1,32 @@
+{
+  "received_at": "2026-12-10T00:56:21+00:00",
+  "response": {
+    "content": "{\"findings\":[{\"location\":\"PRACTICAL RIGHTEOUSNESS, third list item\",\"severity\":\"major\",\"source_quote\":\"“In everything give thanks,” was the rule of the house.\",\"suggested_fix\":\"Change the quotation to “Dank in alles,” was die huisreël.\",\"translation_quote\":\"“Wees in alles dankbaar” was die huisreël.\"}],\"findings_complete\":true,\"passed\":true,\"score\":97}",
+    "content_bytes": 368,
+    "content_evidence_truncated": false,
+    "content_sha256": "82bb0ed6d2f43e7d774dea24287a7eebc51ab22a4fbc317e88c2ed5a6e101cbb",
+    "finish_reason": "stop",
+    "model": "gpt-6-luna",
+    "outcome": "structured_response",
+    "provider_failure": null,
+    "usage": {
+      "completion_tokens": 617,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 512,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 12193,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 11090,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 12810
+    }
+  },
+  "review_attempts": 1,
+  "stage": "review1",
+  "translation_attempts": 1
+}

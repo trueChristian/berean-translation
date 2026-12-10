@@ -1,0 +1,32 @@
+{
+  "received_at": "2026-12-10T00:56:19+00:00",
+  "response": {
+    "content": "{\"findings\":[{\"location\":\"HTML, paragraph 3\",\"severity\":\"minor\",\"source_quote\":\"“And what prayers are more likely to be answered, than those which are more offered thus?”\",\"suggested_fix\":\"Vervang “eerder verhoord” door een formulering die waarschijnlijkheid uitdrukt, bijvoorbeeld: “En welke gebeden hebben meer kans om verhoord te worden dan juist de gebeden die zo worden uitgesproken?”\",\"translation_quote\":\"“En welke gebeden worden eerder verhoord dan de gebeden die zo worden uitgesproken?”\"},{\"location\":\"HTML, paragraph 10\",\"severity\":\"minor\",\"source_quote\":\"“It is something to have punctuality in the observance of two hours each day”\",\"suggested_fix\":\"Behoud de verwijzing naar twee dagelijkse gebedsuren of perioden, bijvoorbeeld: “Het betekent iets om vanaf het allereerste begin van het leven stiptheid in het naleven van twee vaste gebedsuren per dag af te dwingen.”\",\"translation_quote\":\"“Het betekent iets wanneer de stipte naleving van twee vaste momenten per dag vanaf het allereerste begin van het leven wordt afgedwongen.”\"}],\"findings_complete\":true,\"passed\":true,\"score\":97}",
+    "content_bytes": 1125,
+    "content_evidence_truncated": false,
+    "content_sha256": "7e78cde8c76a6000088296ce08e365c11a2d8cd482bfb8d31d11611d5bf10f6b",
+    "finish_reason": "stop",
+    "model": "gpt-6-luna",
+    "outcome": "structured_response",
+    "provider_failure": null,
+    "usage": {
+      "completion_tokens": 1119,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 845,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 8057,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 6954,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 9176
+    }
+  },
+  "review_attempts": 1,
+  "stage": "review1",
+  "translation_attempts": 1
+}

@@ -1,0 +1,52 @@
+{
+  "provenance": {
+    "model": "gpt-6-luna",
+    "request_id": "c3f28d4a-afd1-4923-b61f-411ebff3ff4b",
+    "response_id": "chatcmpl-EtMVTmDU7rKJjGab42duk2iMAMEF1",
+    "usage": {
+      "completion_tokens": 936,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 643,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 2300,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 1197,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 3236
+    }
+  },
+  "received_at": "2026-12-10T00:56:42+00:00",
+  "result": {
+    "findings": [
+      {
+        "location": "First paragraph",
+        "severity": "minor",
+        "source_quote": "“to be loved thoroughly and exclusively”",
+        "suggested_fix": "Ändra till exempelvis ”och bli älskade helt och hållet och exklusivt” för att återge att kärleken är exklusiv.",
+        "translation_quote": "“och bli älskade helt och hållet och utan förbehåll”"
+      },
+      {
+        "location": "Fourth paragraph",
+        "severity": "minor",
+        "source_quote": "“the love that exemplifies your relationship with me”",
+        "suggested_fix": "Överväg ”den kärlek som gestaltar er relation med mig” för att återge exemplifies snarare än återspeglar.",
+        "translation_quote": "“den kärlek som återspeglar er relation med mig”"
+      },
+      {
+        "location": "Fourth paragraph",
+        "severity": "minor",
+        "source_quote": "“I want you to see in the flesh a picture of your relationship with me.”",
+        "suggested_fix": "Överväg ”Jag vill att du ska få se en levande bild av din relation med mig” för att bevara innebörden av en bild som blir synlig och förkroppsligad.",
+        "translation_quote": "“Jag vill att du ska se en synlig bild av din relation med mig.”"
+      }
+    ],
+    "findings_complete": true,
+    "passed": true,
+    "score": 97
+  }
+}

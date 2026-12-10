@@ -1,0 +1,21 @@
+{
+  "findings": [
+    {
+      "location": "Paragraph 3, John Wesley quotation",
+      "severity": "major",
+      "source_quote": "“I am with a church whose conversation is in heaven”",
+      "suggested_fix": "Translate “conversation” here as conduct or heavenly citizenship, for example: “Ek is by ’n kerk wie se burgerskap in die hemel is”.",
+      "translation_quote": "“Ek is by ’n kerk waarvan die gesprek in die hemel is”"
+    },
+    {
+      "location": "Paragraph 4",
+      "severity": "minor",
+      "source_quote": "“the great evangelistic revival in England”",
+      "suggested_fix": "Use “evangelisasie-herlewing” (or another standard Afrikaans equivalent for evangelistic) rather than “evangeliese herlewing”.",
+      "translation_quote": "“die groot evangeliese herlewing in Engeland”"
+    }
+  ],
+  "outcome": "quality_rejection",
+  "reason": null,
+  "stage": "review1"
+}

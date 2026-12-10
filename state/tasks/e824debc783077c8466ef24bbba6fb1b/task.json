@@ -5,7 +5,6 @@
   "autonomous_recovery": false,
   "base_html_sha256": null,
   "base_metadata_sha256": null,
-  "batch": "b94d426d744e49f5b4aac62ce859ad90",
   "campaign": "auto-6d2c6dce4c5f91c1c06dcdf49200bf3063f29e1ff859831c1107407ad24eac27",
   "created_at": "2026-12-04T11:20:40+00:00",
   "events": [
@@ -28,10 +27,66 @@
         },
         "total_tokens": 5134
       }
+    },
+    {
+      "model": "gpt-6-luna",
+      "stage": "review1",
+      "usage": {
+        "completion_tokens": 574,
+        "completion_tokens_details": {
+          "accepted_prediction_tokens": 0,
+          "audio_tokens": 0,
+          "reasoning_tokens": 0,
+          "rejected_prediction_tokens": 0
+        },
+        "prompt_tokens": 5488,
+        "prompt_tokens_details": {
+          "audio_tokens": 0,
+          "cache_write_tokens": 4385,
+          "cached_tokens": 1100
+        },
+        "total_tokens": 6062
+      }
     }
   ],
   "failure_kind": "structured_response",
-  "findings": [],
+  "findings": [
+    {
+      "location": "첫 번째 방문 장면, 세 번째 문단",
+      "severity": "major",
+      "source_quote": "They had a small fire and it appeared that they were cooking some food.",
+      "suggested_fix": "그들은 작은 불을 피워 놓고 음식을 요리하는 듯했습니다.",
+      "translation_quote": "작은 불을 피워 놓은 것으로 보아 음식을 요리하는 듯했습니다."
+    },
+    {
+      "location": "첫 번째 희생에 관한 묘사, 네 번째 문단",
+      "severity": "major",
+      "source_quote": "The top of it was covered with the blood of the animals along with the dead baby chicken.",
+      "suggested_fix": "꼭대기는 동물들의 피와 죽은 병아리로 뒤덮여 있었습니다.",
+      "translation_quote": "꼭대기에는 동물들의 피와 죽은 병아리가 놓여 있었습니다."
+    },
+    {
+      "location": "첫 번째 희생에 관한 묘사, 네 번째 문단",
+      "severity": "major",
+      "source_quote": "When we asked how the god told them the chief picked up three small stones and dropped them and said that in the way the stones fall their god tells them things.",
+      "suggested_fix": "그 신이 어떻게 알려 주었는지 묻자, 추장은 작은 돌 세 개를 집어 들었다가 떨어뜨리고는 돌들이 떨어지는 방식으로 그들의 신이 여러 가지를 알려 준다고 말했습니다.",
+      "translation_quote": "그 신이 어떻게 알려 주었는지 묻자, 추장은 작은 돌 세 개를 집어 들었다가 떨어뜨리며 돌이 떨어지는 모양으로 그들의 신이 그들에게 여러 가지를 알려 준다고 말했습니다."
+    },
+    {
+      "location": "두 번째 희생, 집회 준비 문단",
+      "severity": "major",
+      "source_quote": "After some singing and testimonies, blind Abdulai preached a very good message.",
+      "suggested_fix": "함께 노래하고 간증을 나눈 뒤, 시각장애인 압둘라이가 아주 훌륭한 메시지를 전했습니다.",
+      "translation_quote": "함께 노래하고 간증을 나눈 뒤, 시각장애인 압둘라이가 아주 훌륭한 메시지를 전했습니다."
+    },
+    {
+      "location": "두 번째 희생, 집회 준비 문단",
+      "severity": "major",
+      "source_quote": "He used twenty-nine of the Creation to Christ slides and preached from those.",
+      "suggested_fix": "그는 「창조에서 그리스도까지」 슬라이드 스물아홉 장을 사용해 설교했습니다.",
+      "translation_quote": "그는 「창조에서 그리스도까지」 슬라이드 중 스물아홉 장을 골라 그것을 바탕으로 설교했습니다."
+    }
+  ],
   "id": "e824debc783077c8466ef24bbba6fb1b",
   "issue_id": "53fc67f3-b7cd-4f33-a6d7-1e506a2154b0",
   "language": "kor",
@@ -120,11 +175,13 @@
     }
   },
   "protected": false,
+  "quality_score": 88,
   "rejection_reason": "Audit the full candidate against the authoritative English and substantiate each finding",
   "review_attempts": 1,
   "review_model": "gpt-6-luna",
+  "review_model_actual": "gpt-6-luna",
   "source_snapshot": "state/sources/e7e4fc36ba530154d976a361af563182c8eb2c592cfa34b346b92048245d6e49.json",
-  "stage": "review1",
+  "stage": "correct",
   "stage_budget": {
     "initial_stage": "translate",
     "max_candidate_bytes": 120000,
@@ -138,7 +195,7 @@
     "total_reserved_usd": 0.088074,
     "version": 1
   },
-  "status": "in_batch",
+  "status": "queued",
   "translation_attempts": 1,
   "translation_key": "91f5fc5e29e46cc8f164fa4049cce4f2494caa5c1f6906d9c7ff173b80f2feb3",
   "translation_model_actual": "gpt-6-luna"

@@ -1,0 +1,38 @@
+{
+  "provenance": {
+    "model": "gpt-6-luna",
+    "request_id": "a32694fd-d121-48e6-b732-58972bb93fd7",
+    "response_id": "chatcmpl-EtMUudxCExOK8E9A1tDLmcck8Scsf",
+    "usage": {
+      "completion_tokens": 636,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 484,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 3056,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 1953,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 3692
+    }
+  },
+  "received_at": "2026-12-10T00:56:37+00:00",
+  "result": {
+    "findings": [
+      {
+        "location": "HTML, paragraph 2",
+        "severity": "minor",
+        "source_quote": "“the gentle virtues of love, meekness, and tender courtesy”",
+        "suggested_fix": "Remplacer « l’humilité » par « la mansuétude » pour préserver la distinction entre meekness et gentleness dans l’énumération : « les vertus douces de l’amour, de la mansuétude et d’une délicate courtoisie ».",
+        "translation_quote": "« les vertus douces de l’amour, de l’humilité et d’une délicate courtoisie »"
+      }
+    ],
+    "findings_complete": true,
+    "passed": true,
+    "score": 97
+  }
+}

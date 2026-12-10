@@ -5,7 +5,6 @@
   "autonomous_recovery": false,
   "base_html_sha256": null,
   "base_metadata_sha256": null,
-  "batch": "b94d426d744e49f5b4aac62ce859ad90",
   "campaign": "auto-6d2c6dce4c5f91c1c06dcdf49200bf3063f29e1ff859831c1107407ad24eac27",
   "created_at": "2026-12-04T11:20:39+00:00",
   "events": [
@@ -28,10 +27,46 @@
         },
         "total_tokens": 3718
       }
+    },
+    {
+      "model": "gpt-6-luna",
+      "stage": "review1",
+      "usage": {
+        "completion_tokens": 598,
+        "completion_tokens_details": {
+          "accepted_prediction_tokens": 0,
+          "audio_tokens": 0,
+          "reasoning_tokens": 423,
+          "rejected_prediction_tokens": 0
+        },
+        "prompt_tokens": 3974,
+        "prompt_tokens_details": {
+          "audio_tokens": 0,
+          "cache_write_tokens": 2871,
+          "cached_tokens": 1100
+        },
+        "total_tokens": 4572
+      }
     }
   ],
   "failure_kind": "structured_response",
-  "findings": [],
+  "findings": [
+    {
+      "location": "Paragraph 4",
+      "severity": "minor",
+      "source_quote": "“...change a wretched sinner into a saint of God.”",
+      "suggested_fix": "اس حصے کو یوں کریں: «ایک بدبخت گنہگار کو خدا کے ایک مقدس شخص میں بدلنے»",
+      "translation_quote": "ایک بدبخت گنہگار کو خدا کا مقدس بنانے"
+    },
+    {
+      "location": "Paragraph 4",
+      "severity": "minor",
+      "source_quote": "“...like a desert barren and fruitless.”",
+      "suggested_fix": "«ایک ایسے ویران اور بے ثمر صحرا کی مانند» لکھیں۔",
+      "translation_quote": "ایک ایسی ویران اور بے ثمر صحرا کی مانند"
+    }
+  ],
+  "finished_at": "2026-12-10T00:56:09+00:00",
   "id": "9b9c71edc5efaeea086ef7b9d6edd459",
   "issue_id": "53fc67f3-b7cd-4f33-a6d7-1e506a2154b0",
   "language": "urd",
@@ -120,9 +155,11 @@
     }
   },
   "protected": false,
+  "quality_score": 97,
   "rejection_reason": "Audit the full candidate against the authoritative English and substantiate each finding",
   "review_attempts": 1,
   "review_model": "gpt-6-luna",
+  "review_model_actual": "gpt-6-luna",
   "source_snapshot": "state/sources/2ef9ca7901b6ee9d118a9c8dfa8438915454d5c09dbd7490a841960f35024e82.json",
   "stage": "review1",
   "stage_budget": {
@@ -138,7 +175,7 @@
     "total_reserved_usd": 0.087105,
     "version": 1
   },
-  "status": "in_batch",
+  "status": "complete",
   "translation_attempts": 1,
   "translation_key": "117c72876ab6e7213b2f685c791f32a4234e569c7e537296a6ebe30297351de4",
   "translation_model_actual": "gpt-6-luna"

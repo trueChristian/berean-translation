@@ -1,0 +1,38 @@
+{
+  "provenance": {
+    "model": "gpt-6-luna",
+    "request_id": "1aba579c-5bc6-44cd-8009-8700d350ee9f",
+    "response_id": "chatcmpl-EtMUt16vN1wOxjRwb8kFfdmzegQps",
+    "usage": {
+      "completion_tokens": 857,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 715,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 5695,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 4592,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 6552
+    }
+  },
+  "received_at": "2026-12-10T00:56:13+00:00",
+  "result": {
+    "findings": [
+      {
+        "location": "Final letter, second paragraph",
+        "severity": "major",
+        "source_quote": "the Lord to raise up the remnant for His glory in this nation.",
+        "suggested_fix": "...και επιθυμεί έντονα ο Κύριος να αναδείξει το πιστό υπόλοιπο για τη δόξα Του σε αυτό το έθνος.",
+        "translation_quote": "ο Κύριος να αναστήσει το υπόλοιπο για τη δόξα Του σε αυτό το έθνος"
+      }
+    ],
+    "findings_complete": true,
+    "passed": false,
+    "score": 93
+  }
+}

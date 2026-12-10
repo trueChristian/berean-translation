@@ -1,0 +1,32 @@
+{
+  "received_at": "2026-12-10T00:56:04+00:00",
+  "response": {
+    "content": "{\"findings\":[{\"location\":\"이미지 대체 텍스트\",\"severity\":\"minor\",\"source_quote\":\"An angel restrains Abraham above Isaac on an altar.\",\"suggested_fix\":\"제단 위의 이삭 위쪽에서 아브라함을 제지하는 천사.\",\"translation_quote\":\"제단 위의 이삭 곁에서 아브라함을 제지하는 천사.\"},{\"location\":\"2문단\",\"severity\":\"minor\",\"source_quote\":\"after his immunization shots at the doctor\",\"suggested_fix\":\"의원에서 예방접종을 맞은 뒤\",\"translation_quote\":\"병원에서 예방접종을 맞은 뒤\"},{\"location\":\"3문단\",\"severity\":\"minor\",\"source_quote\":\"being a blessing to the mission staff and children\",\"suggested_fix\":\"선교 단체 직원들과 아이들에게 축복이 되기를\",\"translation_quote\":\"선교사들과 아이들에게 축복이 되기를\"}],\"findings_complete\":true,\"passed\":true,\"score\":97}",
+    "content_bytes": 860,
+    "content_evidence_truncated": false,
+    "content_sha256": "71036a89206d33f60fa3d0d7e58ec0cd7449d300e956cf7d2dd5df8f19219e8f",
+    "finish_reason": "stop",
+    "model": "gpt-6-luna",
+    "outcome": "structured_response",
+    "provider_failure": null,
+    "usage": {
+      "completion_tokens": 1025,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 804,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 6531,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 5428,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 7556
+    }
+  },
+  "review_attempts": 1,
+  "stage": "review1",
+  "translation_attempts": 1
+}

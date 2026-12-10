@@ -1,0 +1,14 @@
+{
+  "findings": [
+    {
+      "location": "Первый абзац",
+      "severity": "major",
+      "source_quote": "“A wonderful story is told by a Moravian missionary”",
+      "suggested_fix": "Однажды моравский миссионер рассказал удивительную историю о защите ангелов.",
+      "translation_quote": "«Одна моравская миссионерка рассказывает удивительную историю о защите ангелов»"
+    }
+  ],
+  "outcome": "quality_rejection",
+  "reason": null,
+  "stage": "review1"
+}

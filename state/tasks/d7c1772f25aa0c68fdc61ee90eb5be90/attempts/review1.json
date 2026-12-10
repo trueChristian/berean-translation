@@ -1,0 +1,32 @@
+{
+  "received_at": "2026-12-10T00:56:31+00:00",
+  "response": {
+    "content": "{\"findings\":[{\"location\":\"Image alt text\",\"severity\":\"minor\",\"source_quote\":\"Uniformed officer facing four men\",\"suggested_fix\":\"’n Uniformdraende offisier wat na vier mans kyk\",\"translation_quote\":\"’n Uniformdraende offisier wat na vier mans kyk\"}],\"findings_complete\":true,\"passed\":true,\"score\":97}",
+    "content_bytes": 304,
+    "content_evidence_truncated": false,
+    "content_sha256": "8c2aaf4bc8906361398020c7108d23873dd491586d27623a273430b50260f969",
+    "finish_reason": "stop",
+    "model": "gpt-6-luna",
+    "outcome": "structured_response",
+    "provider_failure": null,
+    "usage": {
+      "completion_tokens": 669,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 575,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 3996,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 2893,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 4665
+    }
+  },
+  "review_attempts": 1,
+  "stage": "review1",
+  "translation_attempts": 1
+}

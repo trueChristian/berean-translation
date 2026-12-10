@@ -1,0 +1,14 @@
+{
+  "findings": [
+    {
+      "location": "HTML, first paragraph, quoted plea",
+      "severity": "major",
+      "source_quote": "“If you loved us, Lord, then rescue us.”",
+      "suggested_fix": "“Se nos amas, Senhor, então salva-nos.”",
+      "translation_quote": "“Se nos amasses, Senhor, então nos salvarias.”"
+    }
+  ],
+  "outcome": "quality_rejection",
+  "reason": null,
+  "stage": "review1"
+}

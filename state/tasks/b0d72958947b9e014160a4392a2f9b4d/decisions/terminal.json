@@ -1,0 +1,21 @@
+{
+  "findings": [
+    {
+      "location": "HTML, final reader quotation",
+      "severity": "minor",
+      "source_quote": "“our: clothing, lifestyle, and conduct/behavior all needs to be controlled by our Savior”",
+      "suggested_fix": "Replace «devono essere tutti guidati dal nostro Salvatore» with «devono essere tutti sotto il controllo del nostro Salvatore» to preserve the source’s sense of being controlled.",
+      "translation_quote": "«il nostro abbigliamento, il nostro stile di vita e la nostra condotta devono essere tutti guidati dal nostro Salvatore»"
+    },
+    {
+      "location": "HTML, greeting after the opening paragraph",
+      "severity": "minor",
+      "source_quote": "Dear Friends,",
+      "suggested_fix": "Capitalize the greeting: «Cari amici,»",
+      "translation_quote": "cari amici,"
+    }
+  ],
+  "outcome": "complete",
+  "reason": null,
+  "stage": "terminal"
+}

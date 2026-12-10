@@ -1,0 +1,14 @@
+{
+  "findings": [
+    {
+      "location": "Gedicht, regel 2",
+      "severity": "minor",
+      "source_quote": "But on my knees I’ll stay.",
+      "suggested_fix": "maar op mijn knieën blijf ik.",
+      "translation_quote": "maar op mijn knieën blijf ik staan."
+    }
+  ],
+  "outcome": "quality_pass",
+  "reason": null,
+  "stage": "review1"
+}

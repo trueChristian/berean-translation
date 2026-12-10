@@ -1,0 +1,42 @@
+{
+  "findings": [
+    {
+      "location": "Paragrafo 1",
+      "severity": "major",
+      "source_quote": "“the insurmountable arsenal of one willing soul in the hand of Almighty God”",
+      "suggested_fix": "«la forza inarrestabile di un’anima disposta nelle mani di Dio Onnipotente»",
+      "translation_quote": "“l’arsenale insuperabile di un’anima disposta a mettersi nelle mani di Dio Onnipotente”"
+    },
+    {
+      "location": "Paragrafo 8",
+      "severity": "major",
+      "source_quote": "“Goliath had been the champion of the Philistines, proven in battle. He was from a large Ammonite city named Gath”",
+      "suggested_fix": "«Golia era stato il campione dei Filistei, temprato dalla battaglia. Veniva da Gat, una grande città ammonita…»",
+      "translation_quote": "“Golia era stato il campione dei Filistei, temprato dalla battaglia. Veniva da Gat, una grande città ammonita…”"
+    },
+    {
+      "location": "Paragrafo 11",
+      "severity": "major",
+      "source_quote": "“first rescued David and then quickly defeated the giants”",
+      "suggested_fix": "«prima soccorsero Davide e poi sconfissero rapidamente i giganti»",
+      "translation_quote": "“prima salvarono Davide e poi sconfissero rapidamente i giganti”"
+    },
+    {
+      "location": "Paragrafo 12, citazione di E.M. Bounds",
+      "severity": "major",
+      "source_quote": "“not more machinery or better, not new organizations or more and novel methods”",
+      "suggested_fix": "«non più macchinari o macchinari migliori, non nuove organizzazioni o metodi più numerosi e innovativi»",
+      "translation_quote": "“non è più organizzazione o un’organizzazione migliore, né nuove istituzioni o metodi più numerosi e innovativi”"
+    },
+    {
+      "location": "Paragrafo 20",
+      "severity": "major",
+      "source_quote": "“They must be taken beyond mere imitation to actualization.”",
+      "suggested_fix": "«Devono essere condotti oltre la mera imitazione, fino a tradurre quei principi in pratica.»",
+      "translation_quote": "“Deve andare oltre la mera imitazione, fino a farli propri e metterli in pratica.”"
+    }
+  ],
+  "outcome": "quality_rejection",
+  "reason": null,
+  "stage": "review1"
+}

@@ -1,0 +1,14 @@
+{
+  "findings": [
+    {
+      "location": "HTML, second paragraph",
+      "severity": "minor",
+      "source_quote": "“the gentle virtues of love, meekness, and tender courtesy”",
+      "suggested_fix": "Заменить «смирения» на «кротости», чтобы точнее передать meekness: «кротких добродетелей любви, кротости и нежной учтивости» (или избежать повтора, перестроив фразу).",
+      "translation_quote": "«кроткие добродетели любви, смирения и нежной учтивости»"
+    }
+  ],
+  "outcome": "quality_pass",
+  "reason": null,
+  "stage": "review1"
+}

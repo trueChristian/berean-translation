@@ -1,0 +1,32 @@
+{
+  "received_at": "2026-12-10T00:56:36+00:00",
+  "response": {
+    "content": "{\"findings\":[{\"location\":\"Первый блок цитаты, Неемия 4:2\",\"severity\":\"major\",\"source_quote\":\"“Will they fortify themselves? ... Will they revive the stones out of the heaps of the rubbish?”\",\"suggested_fix\":\"Заменить «Ужели позволят им это?» на «Неужели они укрепятся?» и удалить добавленное «и притом сожжённые», например: «Неужели оживят они камни из груд праха?»\",\"translation_quote\":\"«Ужели позволят им это? ... Ужели оживят они камни из груд праха, и притом сожжённые?»\"},{\"location\":\"Список, последний пункт; предложение о совести\",\"severity\":\"minor\",\"source_quote\":\"“Where are the people who will live with a clear conscience under an open heaven?”\",\"suggested_fix\":\"Передать идиому как духовное состояние, например: «Где люди, которые будут жить с чистой совестью под открытым небом Божьим?»\",\"translation_quote\":\"«Где люди, которые будут жить с чистой совестью под открытым небом?»\"}],\"findings_complete\":true,\"passed\":false,\"score\":92}",
+    "content_bytes": 1370,
+    "content_evidence_truncated": false,
+    "content_sha256": "ea77bf8a3b1ed3ccd50b038d4f88acd0a290010a700bb4ed58ae98edb883c056",
+    "finish_reason": "stop",
+    "model": "gpt-6-luna",
+    "outcome": "structured_response",
+    "provider_failure": null,
+    "usage": {
+      "completion_tokens": 1003,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 723,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 7420,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 6317,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 8423
+    }
+  },
+  "review_attempts": 1,
+  "stage": "review1",
+  "translation_attempts": 1
+}

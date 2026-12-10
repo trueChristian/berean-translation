@@ -1,0 +1,38 @@
+{
+  "provenance": {
+    "model": "gpt-6-luna",
+    "request_id": "3232ce23-ed2d-47fd-acbd-36ef2d300439",
+    "response_id": "chatcmpl-EtMUUnzcnrKjHw27i6ULwZwybz30b",
+    "usage": {
+      "completion_tokens": 887,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 751,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 5595,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 4492,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 6482
+    }
+  },
+  "received_at": "2026-12-10T00:56:31+00:00",
+  "result": {
+    "findings": [
+      {
+        "location": "Quoted passage from Psalm 27:1, in the paragraph beginning “Katika kitabu hiki”",
+        "severity": "major",
+        "source_quote": "“The LORD is the strength of my life”",
+        "suggested_fix": "Replace “Bwana ni ngome ya uzima wangu” with “BWANA ndiye nguvu ya maisha yangu” to preserve the printed image of God as the strength of the speaker’s life.",
+        "translation_quote": "“Bwana ni ngome ya uzima wangu”"
+      }
+    ],
+    "findings_complete": true,
+    "passed": false,
+    "score": 94
+  }
+}

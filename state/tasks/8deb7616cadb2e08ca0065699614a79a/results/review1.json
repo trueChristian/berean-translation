@@ -1,0 +1,45 @@
+{
+  "provenance": {
+    "model": "gpt-6-luna",
+    "request_id": "f7989418-285a-4ad8-a226-58b9096b6cb3",
+    "response_id": "chatcmpl-EtMVXfrdslq4QdofT3ncxiY5OWYA7",
+    "usage": {
+      "completion_tokens": 754,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 512,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 6308,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 5205,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 7062
+    }
+  },
+  "received_at": "2026-12-10T00:56:04+00:00",
+  "result": {
+    "findings": [
+      {
+        "location": "Atti 16:31 quotation",
+        "severity": "major",
+        "source_quote": "“Believe on the Lord Jesus Christ, and thou shalt be saved, and thy house.”",
+        "suggested_fix": "«Credi nel Signore Gesù Cristo, e sarai salvato tu e la tua famiglia.» Atti 16:31",
+        "translation_quote": "«Credi nel Signore Gesù, e sarai salvato tu e la tua famiglia.» Atti 16:31"
+      },
+      {
+        "location": "Sam’s paragraph beginning “From that moment everything has been different”",
+        "severity": "major",
+        "source_quote": "“If any household be in Christ, it is a new house.”",
+        "suggested_fix": "«Se una famiglia è in Cristo, è una casa nuova. Le cose vecchie sono passate; ecco, tutte le cose sono diventate nuove.»",
+        "translation_quote": "«Se qualcuno è in Cristo, è una nuova creatura. Le cose vecchie sono passate; ecco, tutte le cose sono diventate nuove.»"
+      }
+    ],
+    "findings_complete": true,
+    "passed": false,
+    "score": 92
+  }
+}

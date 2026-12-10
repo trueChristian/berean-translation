@@ -1,0 +1,35 @@
+{
+  "findings": [
+    {
+      "location": "subtitle",
+      "severity": "major",
+      "source_quote": "“from Catholicism, to Evangelicalism, to a follower of Jesus”",
+      "suggested_fix": "История пути Майкла Саттлера от католицизма через евангелическое христианство к следованию за Иисусом",
+      "translation_quote": "«от католицизма через евангелизм к следованию за Иисусом»"
+    },
+    {
+      "location": "Paragraph beginning “His view was totally at odds…”",
+      "severity": "major",
+      "source_quote": "“They rejected Michael’s position by constant recourse to 1 Timothy 1:5: ‘love is the end of the law.’”",
+      "suggested_fix": "Заменить «любовь есть исполнение закона» на «любовь есть цель закона», сохранив ссылку 1 Тимофею 1:5.",
+      "translation_quote": "«любовь есть исполнение закона».<sup>2</sup>"
+    },
+    {
+      "location": "Farewell letter, opening paragraph",
+      "severity": "major",
+      "source_quote": "“Paul writes in 1 Timothy 1 that love is the end of the commandment”",
+      "suggested_fix": "Заменить «любовь есть исполнение заповеди» на «любовь есть цель заповеди», сохранив ссылку на 1 Тимофею 1.",
+      "translation_quote": "«Павел пишет в 1 Тимофею 1, что любовь есть исполнение заповеди»"
+    },
+    {
+      "location": "Trial transcript, Michael’s third answer about baptism",
+      "severity": "minor",
+      "source_quote": "“the answer of a good conscience toward God”",
+      "suggested_fix": "Передать смысл как «ответ доброй совести перед Богом» (например, «обращение к Богу доброй совести»), а не как обещание Богу.",
+      "translation_quote": "«обещание Богу доброй совести»"
+    }
+  ],
+  "outcome": "quality_rejection",
+  "reason": null,
+  "stage": "review1"
+}

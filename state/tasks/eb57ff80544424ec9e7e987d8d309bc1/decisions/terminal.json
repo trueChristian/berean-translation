@@ -1,0 +1,21 @@
+{
+  "findings": [
+    {
+      "location": "HTML, paragraph 3",
+      "severity": "minor",
+      "source_quote": "A rough manner obliterates the obligation conferred",
+      "suggested_fix": "I modi bruschi cancellano il senso di riconoscenza dovuto per il beneficio ricevuto",
+      "translation_quote": "I modi bruschi cancellano il valore del beneficio ricevuto"
+    },
+    {
+      "location": "HTML, paragraph 9",
+      "severity": "minor",
+      "source_quote": "telling disloyalists to sit down quickly",
+      "suggested_fix": "dicendo agli sleali di sedersi in fretta",
+      "translation_quote": "dicendo ai sleali di sedersi in fretta"
+    }
+  ],
+  "outcome": "complete",
+  "reason": null,
+  "stage": "terminal"
+}

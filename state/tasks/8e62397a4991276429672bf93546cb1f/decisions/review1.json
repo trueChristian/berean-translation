@@ -1,0 +1,14 @@
+{
+  "findings": [
+    {
+      "location": "마지막 문단, 고린도후서 12:9 인용",
+      "severity": "major",
+      "source_quote": "“Most gladly therefore I will rather glory in my infirmities, that the power of Christ may rest upon me”",
+      "suggested_fix": "그러므로 나는 오히려 나의 약한 것들을 더욱 기쁘게 자랑하겠습니다. 이는 그리스도의 능력이 내게 머물게 하려는 것입니다”(고린도후서 12:9).",
+      "translation_quote": "“그러므로 나는 오히려 나의 약한 것들을 더욱 기쁘게 자랑하여 그리스도의 능력이 내게 머물게 하겠습니다”(고린도후서 12:9)."
+    }
+  ],
+  "outcome": "quality_rejection",
+  "reason": null,
+  "stage": "review1"
+}

@@ -1,0 +1,38 @@
+{
+  "provenance": {
+    "model": "gpt-6-luna",
+    "request_id": "99b738db-744e-421c-825e-f620e1f40874",
+    "response_id": "chatcmpl-EtMUn02Hvx1mTWNMl9hOxViYvCkOG",
+    "usage": {
+      "completion_tokens": 501,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 401,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 4784,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 3681,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 5285
+    }
+  },
+  "received_at": "2026-12-10T00:56:09+00:00",
+  "result": {
+    "findings": [
+      {
+        "location": "HTML figure 2, image alt text",
+        "severity": "minor",
+        "source_quote": "A man praying with other kneeling people behind him",
+        "suggested_fix": "En man ber med andra knäböjande människor bakom sig",
+        "translation_quote": "En man ber medan andra knäböjande människor står bakom honom"
+      }
+    ],
+    "findings_complete": true,
+    "passed": true,
+    "score": 99
+  }
+}

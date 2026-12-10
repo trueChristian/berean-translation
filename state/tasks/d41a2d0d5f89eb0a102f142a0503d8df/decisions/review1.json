@@ -1,0 +1,28 @@
+{
+  "findings": [
+    {
+      "location": "Lead quotation and paragraph 2 quotation",
+      "severity": "major",
+      "source_quote": "“He that winneth souls is wise.”",
+      "suggested_fix": "Translate the saying to convey winning or bringing people to faith, for example: ״הַמַּשְׁכִּיל לְקָרֵב נְפָשׁוֹת — חָכָם״.",
+      "translation_quote": "״הַמַּשְׂכִּיל לְנֶפֶשׁ — חָכָם״"
+    },
+    {
+      "location": "Paragraph 2, Scripture reference",
+      "severity": "major",
+      "source_quote": "Proverbs 11:30b",
+      "suggested_fix": "Represent verse 30 and its second part without making it read as verse 32; for example: משלי י״א:ל׳, חלקו השני.",
+      "translation_quote": "משלי י״א:ל׳ב"
+    },
+    {
+      "location": "Paragraph 4, Scripture reference",
+      "severity": "minor",
+      "source_quote": "1 Cor. 9:16b",
+      "suggested_fix": "Mark the second part of verse 16 clearly rather than appending ב in a way that may read as part of the verse number; for example: הראשונה אל הקורינתים ט׳:ט״ז, חלקו השני.",
+      "translation_quote": "הראשונה אל הקורינתים ט׳:ט״זב"
+    }
+  ],
+  "outcome": "quality_rejection",
+  "reason": null,
+  "stage": "review1"
+}

@@ -1,0 +1,28 @@
+{
+  "findings": [
+    {
+      "location": "이미지 대체 텍스트",
+      "severity": "minor",
+      "source_quote": "An angel restrains Abraham above Isaac on an altar.",
+      "suggested_fix": "제단 위의 이삭 위쪽에서 아브라함을 제지하는 천사.",
+      "translation_quote": "제단 위의 이삭 곁에서 아브라함을 제지하는 천사."
+    },
+    {
+      "location": "2문단",
+      "severity": "minor",
+      "source_quote": "after his immunization shots at the doctor",
+      "suggested_fix": "의원에서 예방접종을 맞은 뒤",
+      "translation_quote": "병원에서 예방접종을 맞은 뒤"
+    },
+    {
+      "location": "3문단",
+      "severity": "minor",
+      "source_quote": "being a blessing to the mission staff and children",
+      "suggested_fix": "선교 단체 직원들과 아이들에게 축복이 되기를",
+      "translation_quote": "선교사들과 아이들에게 축복이 되기를"
+    }
+  ],
+  "outcome": "complete",
+  "reason": null,
+  "stage": "terminal"
+}

@@ -1,0 +1,21 @@
+{
+  "findings": [
+    {
+      "location": "الفقرة الرابعة، اقتباس إبراهيم عن الذبيحة",
+      "severity": "major",
+      "source_quote": "“My son, God will provide Himself a lamb for a burnt offering.”",
+      "suggested_fix": "استبدل «يا ابني، الله يرى له الخروف للمحرقة» بـ«يا ابني، الله يدبّر له خروفًا للمحرقة».",
+      "translation_quote": "«يا ابني، الله يرى له الخروف للمحرقة»"
+    },
+    {
+      "location": "الفقرة الثامنة، حديث الوالدين عن مشيئة الله",
+      "severity": "major",
+      "source_quote": "“However, they would never challenge the will of God for our lives.”",
+      "suggested_fix": "استبدل «ومع ذلك، لم يطعنا قط في مشيئة الله لحياتنا» بـ«ومع ذلك، لم يعترضا قط على مشيئة الله لحياتنا».",
+      "translation_quote": "«ومع ذلك، لم يطعنا قط في مشيئة الله لحياتنا»"
+    }
+  ],
+  "outcome": "quality_rejection",
+  "reason": null,
+  "stage": "review1"
+}

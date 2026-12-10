@@ -1,0 +1,32 @@
+{
+  "received_at": "2026-12-10T00:56:37+00:00",
+  "response": {
+    "content": "{\"findings\":[{\"location\":\"Sam — paragraph beginning “From that moment everything has been different”\",\"severity\":\"major\",\"source_quote\":\"“If any household be in Christ, it is a new house.”\",\"suggested_fix\":\"将对应句改为“若一个家庭在基督里，就是一个新的家庭。”，以保留原文所说的“家庭”，而不是改成“有人”。\",\"translation_quote\":\"“若有人在基督里，他就是一个新造的人”\"}],\"findings_complete\":true,\"passed\":false,\"score\":96}",
+    "content_bytes": 505,
+    "content_evidence_truncated": false,
+    "content_sha256": "0725b31d0e1573de86351566a49bf8c7856de80b0d804c02c9c2b8de659412d5",
+    "finish_reason": "stop",
+    "model": "gpt-6-luna",
+    "outcome": "structured_response",
+    "provider_failure": null,
+    "usage": {
+      "completion_tokens": 754,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 617,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 6249,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 5146,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 7003
+    }
+  },
+  "review_attempts": 1,
+  "stage": "review1",
+  "translation_attempts": 1
+}

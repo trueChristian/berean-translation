@@ -1,0 +1,32 @@
+{
+  "received_at": "2026-12-10T00:56:10+00:00",
+  "response": {
+    "content": "{\"findings\":[{\"location\":\"HTML, Absatz 3\",\"severity\":\"minor\",\"source_quote\":\"One who fishes for men\",\"suggested_fix\":\"Wer Menschen für Gott gewinnt\",\"translation_quote\":\"Wer Menschen fischt\"},{\"location\":\"HTML, Absatz 5\",\"severity\":\"minor\",\"source_quote\":\"what God intended His people to be or experience\",\"suggested_fix\":\"was Gott für sein Volk vorgesehen hat und was es erleben sollte\",\"translation_quote\":\"was Gott für sein Volk vorgesehen hat, dass es sei und erlebe\"}],\"findings_complete\":true,\"passed\":true,\"score\":98}",
+    "content_bytes": 527,
+    "content_evidence_truncated": false,
+    "content_sha256": "50bf316777b3c6d6660cadda9279c8d0414f5f7ef7c9295aeadf9b4794384cd6",
+    "finish_reason": "stop",
+    "model": "gpt-6-luna",
+    "outcome": "structured_response",
+    "provider_failure": null,
+    "usage": {
+      "completion_tokens": 621,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 488,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 3677,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 2574,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 4298
+    }
+  },
+  "review_attempts": 1,
+  "stage": "review1",
+  "translation_attempts": 1
+}

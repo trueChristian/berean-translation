@@ -1,0 +1,14 @@
+{
+  "findings": [
+    {
+      "location": "第四部分，编者关于圣经译本的答复",
+      "severity": "major",
+      "source_quote": "Occasionally a verse may slip by that is not, because we draw from a lot of different authors, but we try to find them and change them.",
+      "suggested_fix": "偶尔也可能混入并非出自《钦定版圣经》的经文，因为我们引用了许多不同作者的作品；不过我们会尽力找出这些经文并加以改正。",
+      "translation_quote": "偶尔可能会有一节经文漏改，因为我们引用许多不同作者的作品；不过我们会尽力找出并改正。"
+    }
+  ],
+  "outcome": "quality_rejection",
+  "reason": null,
+  "stage": "review1"
+}

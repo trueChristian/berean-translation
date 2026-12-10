@@ -1,0 +1,32 @@
+{
+  "received_at": "2026-12-10T00:56:20+00:00",
+  "response": {
+    "content": "{\"findings\":[{\"location\":\"Opening Scripture quotation\",\"severity\":\"major\",\"source_quote\":\"“Believe on the Lord Jesus Christ, and thou shalt be saved, and thy house.” Acts 16:31\",\"suggested_fix\":\"“Glo in die Here Jesus Christus, en jy sal gered word, jy en jou huisgesin.” Handelinge 16:31\",\"translation_quote\":\"“Glo in die Here Jesus, en jy sal gered word, jy en jou huisgesin.” Handelinge 16:31\"},{\"location\":\"Sam’s paragraph beginning “From that moment everything has been different”\",\"severity\":\"major\",\"source_quote\":\"“If any household be in Christ, it is a new house.”\",\"suggested_fix\":\"“As enige huisgesin in Christus is, is dit ’n nuwe huis.”\",\"translation_quote\":\"“As iemand in Christus is, is hy ’n nuwe skepping.”\"}],\"findings_complete\":true,\"passed\":false,\"score\":92}",
+    "content_bytes": 812,
+    "content_evidence_truncated": false,
+    "content_sha256": "531ab96652572967a9706c24b7c42bcb5d46b849173aa408336f48c89af4f5b3",
+    "finish_reason": "stop",
+    "model": "gpt-6-luna",
+    "outcome": "structured_response",
+    "provider_failure": null,
+    "usage": {
+      "completion_tokens": 694,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 477,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 6416,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 5313,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 7110
+    }
+  },
+  "review_attempts": 1,
+  "stage": "review1",
+  "translation_attempts": 1
+}

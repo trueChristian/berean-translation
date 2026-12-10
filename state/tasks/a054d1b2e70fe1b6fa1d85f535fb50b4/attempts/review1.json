@@ -1,0 +1,32 @@
+{
+  "received_at": "2026-12-10T00:56:11+00:00",
+  "response": {
+    "content": "{\"findings\":[{\"location\":\"Paragraphe de citation biblique, 2 Samuel 21:15\",\"severity\":\"minor\",\"source_quote\":\"“the weight of whose spear weighed three hundred shekels of brass in weight”\",\"suggested_fix\":\"« le poids de sa lance était de trois cents sicles de bronze »\",\"translation_quote\":\"« avait une lance dont le fer pesait trois cents sicles de bronze »\"}],\"findings_complete\":true,\"passed\":true,\"score\":98}",
+    "content_bytes": 420,
+    "content_evidence_truncated": false,
+    "content_sha256": "e65406abe2949bb25f9eec706f04716069dc11d5a27c15048ee16a0506fda18b",
+    "finish_reason": "stop",
+    "model": "gpt-6-luna",
+    "outcome": "structured_response",
+    "provider_failure": null,
+    "usage": {
+      "completion_tokens": 629,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 512,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 8645,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 7542,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 9274
+    }
+  },
+  "review_attempts": 1,
+  "stage": "review1",
+  "translation_attempts": 1
+}

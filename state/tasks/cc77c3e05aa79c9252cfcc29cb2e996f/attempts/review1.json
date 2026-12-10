@@ -1,0 +1,32 @@
+{
+  "received_at": "2026-12-10T00:56:27+00:00",
+  "response": {
+    "content": "{\"findings\":[{\"location\":\"Paragraf pembuka\",\"severity\":\"minor\",\"source_quote\":\"“this dear old lady”\",\"suggested_fix\":\"Ganti “ibu tua yang baik hati ini” dengan “perempuan tua yang terkasih ini” agar tidak menambahkan sifat baik hati yang tidak dinyatakan dalam sumber.\",\"translation_quote\":\"“ibu tua yang baik hati ini”\"}],\"findings_complete\":true,\"passed\":true,\"score\":98}",
+    "content_bytes": 389,
+    "content_evidence_truncated": false,
+    "content_sha256": "41c85f0dc93edcc18d4bf06901512e01f0c27362833b2ff1a8dcc81a98c30fce",
+    "finish_reason": "stop",
+    "model": "gpt-6-luna",
+    "outcome": "structured_response",
+    "provider_failure": null,
+    "usage": {
+      "completion_tokens": 747,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 635,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 6682,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 5579,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 7429
+    }
+  },
+  "review_attempts": 1,
+  "stage": "review1",
+  "translation_attempts": 1
+}

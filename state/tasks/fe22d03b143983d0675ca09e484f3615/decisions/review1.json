@@ -1,0 +1,14 @@
+{
+  "findings": [
+    {
+      "location": "Poem, line 3",
+      "severity": "major",
+      "source_quote": "How thou didst drive out the heathen with thy hand, and plantedst them;",
+      "suggested_fix": "कैसे तूने अपने हाथ से जातियों को निकाल दिया और हमारे पूर्वजों को वहाँ बसाया;",
+      "translation_quote": "कैसे तूने अपने हाथ से जातियों को निकालकर उन्हें वहाँ बसाया;"
+    }
+  ],
+  "outcome": "quality_rejection",
+  "reason": null,
+  "stage": "review1"
+}

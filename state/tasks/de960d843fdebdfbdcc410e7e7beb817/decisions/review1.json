@@ -1,0 +1,28 @@
+{
+  "findings": [
+    {
+      "location": "الاقتباس الافتتاحي، نحميا ٤:٢",
+      "severity": "major",
+      "source_quote": "“Will they sacrifice?”",
+      "suggested_fix": "استبدل «هل يذبحون؟» بـ«هل يقدّمون ذبائح؟»",
+      "translation_quote": "هل يذبحون؟"
+    },
+    {
+      "location": "اقتباس إشعياء ٢٦:١-٣",
+      "severity": "major",
+      "source_quote": "“Thou wilt keep him in perfect peace, whose mind is stayed on thee”",
+      "suggested_fix": "استبدل «ذو الرأي الممكّن تحفظه سالمًا سالمًا» بـ«تحفظ ذي الفكر الثابت عليك في سلام كامل»",
+      "translation_quote": "ذو الرأي الممكّن تحفظه سالمًا سالمًا"
+    },
+    {
+      "location": "قائمة «رمّموا الثغرات»، النقطة الثالثة",
+      "severity": "major",
+      "source_quote": "“Many of us have picked up the trowel and started to make changes”",
+      "suggested_fix": "استبدل «وقد تناول كثيرون منا المالجأ» بـ«وقد تناول كثيرون منا المسطرين»",
+      "translation_quote": "وقد تناول كثيرون منا المالجأ"
+    }
+  ],
+  "outcome": "quality_rejection",
+  "reason": null,
+  "stage": "review1"
+}

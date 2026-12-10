@@ -1,0 +1,28 @@
+{
+  "findings": [
+    {
+      "location": "Paragraphs 8, 10–11, 14, 18–19 (references to the witch doctor)",
+      "severity": "major",
+      "source_quote": "“the witch doctor got after him”; “the witch doctor was not excited”; “that witch doctor went up and down railing at the people”; “With the witch doctor at the head”; “The witch doctor said”; “tell him (the witch doctor) to go away.”",
+      "suggested_fix": "Use masculine wording and retain the role «trollmannen» throughout these passages, including «trollmannen vendte seg mot ham», «han var svært sint», «trollmannen gikk … og skjelte ut folk», «med trollmannen i spissen», «trollmannen sa» and «si til ham [trollmannen] at han skal gå».",
+      "translation_quote": "“medisinkvinnen vendte seg mot ham”; “hun var svært sint”; “medisinkvinnen fram og tilbake”; “Med medisinkvinnen i spissen”; “Medisinkvinnen sa”; “si til henne [medisinkvinnen] at hun skal gå.”"
+    },
+    {
+      "location": "Paragraph about the drought and prayer for rain",
+      "severity": "major",
+      "source_quote": "“Elisha was a man of like-passion and he prayed and it didn’t rain and he prayed and it rained.”",
+      "suggested_fix": "Replace «Elia» with «Elisja» in the quotation: «Den sier at Elisja var et menneske med samme natur som oss. Han ba, og det regnet ikke; han ba igjen, og det regnet.»",
+      "translation_quote": "“Den sier at Elia var et menneske med samme natur som oss. Han ba, og det regnet ikke; han ba igjen, og det regnet.”"
+    },
+    {
+      "location": "Paragraph beginning “He got his outfit and his passage”",
+      "severity": "major",
+      "source_quote": "“He got his outfit and his passage (he carried his whole outfit in one little suitcase)”",
+      "suggested_fix": "Render “his passage” as his travel passage/ticket, not travel documents; for example: «Han fikk med seg utstyret sitt og billetten (alt utstyret hadde han i én liten koffert)».",
+      "translation_quote": "“Han fikk med seg utstyret sitt og reisepapirene (alt utstyret hadde han i én liten koffert)”"
+    }
+  ],
+  "outcome": "quality_rejection",
+  "reason": null,
+  "stage": "review1"
+}

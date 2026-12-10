@@ -1,0 +1,38 @@
+{
+  "provenance": {
+    "model": "gpt-6-luna",
+    "request_id": "9676ee58-8f8a-411d-b564-965ea3320607",
+    "response_id": "chatcmpl-EtMVIfRG8XELzGGBKBwpsGAEkDhPB",
+    "usage": {
+      "completion_tokens": 755,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 556,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 1796,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 693,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 2551
+    }
+  },
+  "received_at": "2026-12-10T00:56:13+00:00",
+  "result": {
+    "findings": [
+      {
+        "location": "कविता, पहली और तीसरी पद्य-पंक्तियाँ (scar के सभी प्रयोग)",
+        "severity": "major",
+        "source_quote": "“Hast thou no scar?”; “No hidden scar on foot, or side, or hand?”; “No wound? No scar?”",
+        "suggested_fix": "scar के लिए पूरे कविता में “निशान” का प्रयोग करें, ताकि वह wound/चोट से अलग रहे। उदाहरण: “क्या तेरे कोई निशान नहीं?” और “कोई चोट नहीं? कोई निशान नहीं?”",
+        "translation_quote": "“क्या तेरे कोई घाव नहीं?”; “पाँव, पार्श्व या हाथ पर कोई छिपा हुआ घाव नहीं?”; “कोई चोट नहीं? कोई घाव नहीं?”"
+      }
+    ],
+    "findings_complete": true,
+    "passed": false,
+    "score": 92
+  }
+}

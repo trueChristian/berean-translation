@@ -1,0 +1,38 @@
+{
+  "provenance": {
+    "model": "gpt-6-luna",
+    "request_id": "504cd0fa-44f8-4abc-ba4a-bc5d965666e6",
+    "response_id": "chatcmpl-EtMV5S8eOZSsmh4mlvUxZi6TyEOow",
+    "usage": {
+      "completion_tokens": 627,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 483,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 3905,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 2802,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 4532
+    }
+  },
+  "received_at": "2026-12-10T00:56:05+00:00",
+  "result": {
+    "findings": [
+      {
+        "location": "HTML, paragraph beginning “Ukweli wa msingi…”; quoted passage",
+        "severity": "major",
+        "source_quote": "“If you attain your best, you have not commenced Christ.”",
+        "suggested_fix": "Replace “bado hujaanza kumjua Kristo” with wording that conveys not having begun Christ, for example “bado hujaanza maisha ya Kristo” (or another natural rendering preserving that meaning).",
+        "translation_quote": "“Hata ukifikia kiwango chako cha juu kabisa, bado hujaanza kumjua Kristo.”"
+      }
+    ],
+    "findings_complete": true,
+    "passed": false,
+    "score": 94
+  }
+}

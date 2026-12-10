@@ -1,0 +1,52 @@
+{
+  "provenance": {
+    "model": "gpt-6-luna",
+    "request_id": "2b228f18-e967-4258-a511-f2410d0a0357",
+    "response_id": "chatcmpl-EtMUcqDLKXUnCpfAE2RqIQHJr7LFg",
+    "usage": {
+      "completion_tokens": 898,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 597,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 5046,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 3943,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 5944
+    }
+  },
+  "received_at": "2026-12-10T00:56:43+00:00",
+  "result": {
+    "findings": [
+      {
+        "location": "HTML, first reader letter, paragraph beginning “Our prayer life”",
+        "severity": "minor",
+        "source_quote": "“a couple nights after we came home”",
+        "suggested_fix": "Replace “집에 돌아온 지 며칠 지나지 않아” with “집에 돌아온 지 이틀쯤 지난 어느 밤에” to preserve the approximate two-night timing.",
+        "translation_quote": "“우리가 집에 돌아온 지 며칠 지나지 않아”"
+      },
+      {
+        "location": "HTML, prisoner's letter, paragraph beginning “God is establishing”",
+        "severity": "minor",
+        "source_quote": "“in our dayroom”",
+        "suggested_fix": "Use “우리 휴게실에서” or another term for the prison common room, rather than “우리 수용동에서,” which refers to a housing unit.",
+        "translation_quote": "“우리 수용동에”"
+      },
+      {
+        "location": "HTML, final reader letter, first paragraph",
+        "severity": "minor",
+        "source_quote": "“a vision that is parallel with His will”",
+        "suggested_fix": "Change “그분의 뜻과 나란히 놓인 비전” to “그분의 뜻과 일치하는 비전” to convey that the vision accords with God's will.",
+        "translation_quote": "“그분의 뜻과 나란히 놓인 비전”"
+      }
+    ],
+    "findings_complete": true,
+    "passed": true,
+    "score": 96
+  }
+}

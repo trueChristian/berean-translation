@@ -5,7 +5,6 @@
   "autonomous_recovery": false,
   "base_html_sha256": null,
   "base_metadata_sha256": null,
-  "batch": "b94d426d744e49f5b4aac62ce859ad90",
   "campaign": "auto-6d2c6dce4c5f91c1c06dcdf49200bf3063f29e1ff859831c1107407ad24eac27",
   "created_at": "2026-12-04T11:20:39+00:00",
   "events": [
@@ -28,10 +27,38 @@
         },
         "total_tokens": 8619
       }
+    },
+    {
+      "model": "gpt-6-luna",
+      "stage": "review1",
+      "usage": {
+        "completion_tokens": 967,
+        "completion_tokens_details": {
+          "accepted_prediction_tokens": 0,
+          "audio_tokens": 0,
+          "reasoning_tokens": 801,
+          "rejected_prediction_tokens": 0
+        },
+        "prompt_tokens": 8972,
+        "prompt_tokens_details": {
+          "audio_tokens": 0,
+          "cache_write_tokens": 7869,
+          "cached_tokens": 1100
+        },
+        "total_tokens": 9939
+      }
     }
   ],
   "failure_kind": "structured_response",
-  "findings": [],
+  "findings": [
+    {
+      "location": "Biblical quotation, II Samuel 21:15, sentence about Ishbibenob",
+      "severity": "major",
+      "source_quote": "“the weight of whose spear weighed three hundred shekels of brass in weight”",
+      "suggested_fix": "Change “met ’n spies waarvan die koperpunt driehonderd sikkels geweeg het” to “met ’n spies wat driehonderd sikkels koper geweeg het” so the weight is attributed to the spear, not specifically its point.",
+      "translation_quote": "“met ’n spies waarvan die koperpunt driehonderd sikkels geweeg het”"
+    }
+  ],
   "id": "d70d4df77908e8d15ae4a53075b92ac3",
   "issue_id": "535e096a-7dbd-4c94-9d0b-76b121c8bed1",
   "language": "afr",
@@ -120,11 +147,13 @@
     }
   },
   "protected": false,
+  "quality_score": 94,
   "rejection_reason": "Audit the full candidate against the authoritative English and substantiate each finding",
   "review_attempts": 1,
   "review_model": "gpt-6-luna",
+  "review_model_actual": "gpt-6-luna",
   "source_snapshot": "state/sources/04bda0aa005a363a450f407cf0ec6a79bfa282da8a79669855cb25a68f724471.json",
-  "stage": "review1",
+  "stage": "correct",
   "stage_budget": {
     "initial_stage": "translate",
     "max_candidate_bytes": 120000,
@@ -138,7 +167,7 @@
     "total_reserved_usd": 0.09018,
     "version": 1
   },
-  "status": "in_batch",
+  "status": "queued",
   "translation_attempts": 1,
   "translation_key": "8477e0ba0f9cc5c70e93b760448e10115fcc2a74f054ef0bca1a578b3e716f53",
   "translation_model_actual": "gpt-6-luna"

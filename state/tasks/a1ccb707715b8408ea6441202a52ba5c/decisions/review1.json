@@ -1,0 +1,14 @@
+{
+  "findings": [
+    {
+      "location": "HTML paragraph 10",
+      "severity": "minor",
+      "source_quote": "we don’t usually have an altar call the night of the crusade",
+      "suggested_fix": "将“altar call”译为中文，例如：“布道会当晚我们通常不举行决志呼召”。",
+      "translation_quote": "布道会当晚我们通常不举行 altar call"
+    }
+  ],
+  "outcome": "quality_pass",
+  "reason": null,
+  "stage": "review1"
+}

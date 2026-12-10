@@ -5,7 +5,6 @@
   "autonomous_recovery": false,
   "base_html_sha256": null,
   "base_metadata_sha256": null,
-  "batch": "b94d426d744e49f5b4aac62ce859ad90",
   "campaign": "auto-6d2c6dce4c5f91c1c06dcdf49200bf3063f29e1ff859831c1107407ad24eac27",
   "created_at": "2026-12-04T11:20:39+00:00",
   "events": [
@@ -28,10 +27,53 @@
         },
         "total_tokens": 6025
       }
+    },
+    {
+      "model": "gpt-6-luna",
+      "stage": "review1",
+      "usage": {
+        "completion_tokens": 837,
+        "completion_tokens_details": {
+          "accepted_prediction_tokens": 0,
+          "audio_tokens": 0,
+          "reasoning_tokens": 572,
+          "rejected_prediction_tokens": 0
+        },
+        "prompt_tokens": 6379,
+        "prompt_tokens_details": {
+          "audio_tokens": 0,
+          "cache_write_tokens": 5276,
+          "cached_tokens": 1100
+        },
+        "total_tokens": 7216
+      }
     }
   ],
   "failure_kind": "structured_response",
-  "findings": [],
+  "findings": [
+    {
+      "location": "HTML, paragrafo sulle sorelle e i giochi in soffitta",
+      "severity": "minor",
+      "source_quote": "“molested by a sibling”",
+      "suggested_fix": "Use “da un fratello o una sorella” to avoid specifying the sibling’s gender, which the source does not identify.",
+      "translation_quote": "“molestata da un fratello”"
+    },
+    {
+      "location": "HTML, paragrafo sulle conversazioni con le bambine",
+      "severity": "minor",
+      "source_quote": "“We want them to share their thoughts and feelings with us”",
+      "suggested_fix": "Correct the idiom to “Vogliamo che condividano con noi i loro pensieri e sentimenti”.",
+      "translation_quote": "“Vogliamo che ci condividano i loro pensieri e sentimenti”"
+    },
+    {
+      "location": "HTML, paragrafo sulle differenze tra maschi e femmine",
+      "severity": "minor",
+      "source_quote": "“where babies come from”",
+      "suggested_fix": "Use “da dove vengono i bambini” to preserve the source’s broader question about their origin.",
+      "translation_quote": "“di come nascono i bambini”"
+    }
+  ],
+  "finished_at": "2026-12-10T00:56:33+00:00",
   "id": "de3e8aaf55055d8dd33a10690566f7e6",
   "issue_id": "53fc67f3-b7cd-4f33-a6d7-1e506a2154b0",
   "language": "ita",
@@ -120,9 +162,11 @@
     }
   },
   "protected": false,
+  "quality_score": 97,
   "rejection_reason": "Audit the full candidate against the authoritative English and substantiate each finding",
   "review_attempts": 1,
   "review_model": "gpt-6-luna",
+  "review_model_actual": "gpt-6-luna",
   "source_snapshot": "state/sources/8f0b566803262776b4ae2c20745eb651672ccf7938055915a1e7f76ae9cefe42.json",
   "stage": "review1",
   "stage_budget": {
@@ -138,7 +182,7 @@
     "total_reserved_usd": 0.088793,
     "version": 1
   },
-  "status": "in_batch",
+  "status": "complete",
   "translation_attempts": 1,
   "translation_key": "6a89dbe75562ac7392d5e13c43ddee9cf6e1686269248b9afbb040594f5e8bb8",
   "translation_model_actual": "gpt-6-luna"

@@ -1,0 +1,45 @@
+{
+  "provenance": {
+    "model": "gpt-6-luna",
+    "request_id": "922a8f11-e357-4878-a0ea-23965957b2ae",
+    "response_id": "chatcmpl-EtMV2E32B7UbLCWsGzdweYEkU5b6w",
+    "usage": {
+      "completion_tokens": 952,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 671,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 9888,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 8785,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 10840
+    }
+  },
+  "received_at": "2026-12-10T00:56:27+00:00",
+  "result": {
+    "findings": [
+      {
+        "location": "Παράγραφος που αρχίζει «Η καθημερινή, τακτική και επίσημη ανάγνωση...»",
+        "severity": "minor",
+        "source_quote": "“The daily regular and solemn reading of God’s holy Word”",
+        "suggested_fix": "Αντικαταστήστε το «επίσημη» με «σεμνή» ή «κατανυκτική», ώστε να αποδίδεται η έννοια του solemn και όχι του official.",
+        "translation_quote": "«Η καθημερινή, τακτική και επίσημη ανάγνωση του άγιου Λόγου του Θεού»"
+      },
+      {
+        "location": "Παράγραφος που αρχίζει «Η καθημερινή, τακτική και επίσημη ανάγνωση...»",
+        "severity": "minor",
+        "source_quote": "“A chastened awe is thrown about the familiar form”",
+        "suggested_fix": "Διορθώστε τη συμφωνία γένους: «Ένα συγκρατημένο δέος περιβάλλει τη γνώριμη μορφή».",
+        "translation_quote": "«Μια συγκρατημένη δέος περιβάλλει τη γνώριμη μορφή»"
+      }
+    ],
+    "findings_complete": true,
+    "passed": true,
+    "score": 98
+  }
+}

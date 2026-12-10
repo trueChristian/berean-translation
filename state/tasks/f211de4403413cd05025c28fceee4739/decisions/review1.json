@@ -1,0 +1,14 @@
+{
+  "findings": [
+    {
+      "location": "الفقرة الأولى، وصف الكتاب ومقدمة المؤلف",
+      "severity": "major",
+      "source_quote": "“a transcript of a series of his messages”; “The messages were given in conference”",
+      "suggested_fix": "Replace «رسائله» and «الرسائل» with wording that clearly means spoken messages, such as «كلماته» and «أُلقيت هذه الكلمات في مؤتمر».",
+      "translation_quote": "«تفريغ لسلسلة من رسائله»؛ «أُلقيت الرسائل في مؤتمر»"
+    }
+  ],
+  "outcome": "quality_rejection",
+  "reason": null,
+  "stage": "review1"
+}

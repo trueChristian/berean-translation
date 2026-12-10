@@ -1,0 +1,45 @@
+{
+  "provenance": {
+    "model": "gpt-6-luna",
+    "request_id": "643e289d-6d66-49bf-bb17-a3ae35cfd0a5",
+    "response_id": "chatcmpl-EtMUznhqpGJNXVP44cj1r5WtXFOE0",
+    "usage": {
+      "completion_tokens": 231,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 0,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 5583,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 4480,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 5814
+    }
+  },
+  "received_at": "2026-12-10T00:56:19+00:00",
+  "result": {
+    "findings": [
+      {
+        "location": "پہلا پیراگراف، جملہ 1",
+        "severity": "minor",
+        "source_quote": "I would like to share with you about two different sacrifices",
+        "suggested_fix": "میں آپ کے ساتھ حال ہی میں گھانا میں دیکھی گئی دو مختلف قربانیوں کا ذکر کرنا چاہتا ہوں۔",
+        "translation_quote": "میں آپ کے ساتھ گھانا میں حال ہی میں دیکھی گئی دو مختلف قربانیوں کے بارے میں بات کرنا چاہتا ہوں۔"
+      },
+      {
+        "location": "آخری پیراگراف، آخری جملہ",
+        "severity": "major",
+        "source_quote": "It will be worth it all when we stand with them around the throne for all eternity.",
+        "suggested_fix": "جب ہم ابدیت بھر کے لیے تخت کے گرد ان کے ساتھ کھڑے ہوں گے تو یہ سب کچھ اس کے لائق ہوگا۔",
+        "translation_quote": "جب ہم ابدیت بھر کے لیے تخت کے گرد ان کے ساتھ کھڑے ہوں گے تو یہ سب کچھ اس کے لائق ہوگا۔"
+      }
+    ],
+    "findings_complete": true,
+    "passed": false,
+    "score": 94
+  }
+}

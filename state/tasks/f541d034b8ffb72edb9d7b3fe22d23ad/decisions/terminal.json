@@ -1,0 +1,28 @@
+{
+  "findings": [
+    {
+      "location": "First paragraph",
+      "severity": "minor",
+      "source_quote": "“to be loved thoroughly and exclusively”",
+      "suggested_fix": "Ändra till exempelvis ”och bli älskade helt och hållet och exklusivt” för att återge att kärleken är exklusiv.",
+      "translation_quote": "“och bli älskade helt och hållet och utan förbehåll”"
+    },
+    {
+      "location": "Fourth paragraph",
+      "severity": "minor",
+      "source_quote": "“the love that exemplifies your relationship with me”",
+      "suggested_fix": "Överväg ”den kärlek som gestaltar er relation med mig” för att återge exemplifies snarare än återspeglar.",
+      "translation_quote": "“den kärlek som återspeglar er relation med mig”"
+    },
+    {
+      "location": "Fourth paragraph",
+      "severity": "minor",
+      "source_quote": "“I want you to see in the flesh a picture of your relationship with me.”",
+      "suggested_fix": "Överväg ”Jag vill att du ska få se en levande bild av din relation med mig” för att bevara innebörden av en bild som blir synlig och förkroppsligad.",
+      "translation_quote": "“Jag vill att du ska se en synlig bild av din relation med mig.”"
+    }
+  ],
+  "outcome": "complete",
+  "reason": null,
+  "stage": "terminal"
+}

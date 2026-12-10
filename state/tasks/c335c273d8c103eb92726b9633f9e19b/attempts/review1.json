@@ -1,0 +1,32 @@
+{
+  "received_at": "2026-12-10T00:56:24+00:00",
+  "response": {
+    "content": "{\"findings\":[{\"location\":\"Β΄ Σαμουήλ 21:15, παράθεμα\",\"severity\":\"major\",\"source_quote\":\"“the staff of whose spear was like a weaver’s beam”\",\"suggested_fix\":\"«του οποίου το κοντάρι του δόρατος ήταν σαν δοκός αργαλειού»\",\"translation_quote\":\"«του οποίου το κοντάρι του δόρατος ήταν σαν το αντί του υφαντή»\"}],\"findings_complete\":true,\"passed\":false,\"score\":93}",
+    "content_bytes": 486,
+    "content_evidence_truncated": false,
+    "content_sha256": "c0a4fc2702989baed5efa78d758c0ef48ed783b8c4a84f875b6aafd1a445f213",
+    "finish_reason": "stop",
+    "model": "gpt-6-luna",
+    "outcome": "structured_response",
+    "provider_failure": null,
+    "usage": {
+      "completion_tokens": 941,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 807,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 10721,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 9618,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 11662
+    }
+  },
+  "review_attempts": 1,
+  "stage": "review1",
+  "translation_attempts": 1
+}

@@ -1,0 +1,14 @@
+{
+  "findings": [
+    {
+      "location": "blockquote, second paragraph",
+      "severity": "minor",
+      "source_quote": "“right off the streets”",
+      "suggested_fix": "Replace «appena uscite dalla strada» with «che vengono direttamente dalla strada» to convey the source’s reference to people from the streets more naturally.",
+      "translation_quote": "«appena uscite dalla strada»"
+    }
+  ],
+  "outcome": "quality_pass",
+  "reason": null,
+  "stage": "review1"
+}

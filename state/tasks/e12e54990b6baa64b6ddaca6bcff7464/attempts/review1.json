@@ -1,0 +1,32 @@
+{
+  "received_at": "2026-12-10T00:56:34+00:00",
+  "response": {
+    "content": "{\"findings\":[{\"location\":\"HTML, paragraph 2\",\"severity\":\"major\",\"source_quote\":\"“Not because one brother has already prayed for that sister do I not need to add my prayer.”\",\"suggested_fix\":\"Vervang die sin deur: “Dit is nie so dat ek nie my gebed hoef by te voeg omdat een broer reeds vir daardie suster gebid het nie.”\",\"translation_quote\":\"“Ek hoef nie my gebed by te voeg bloot omdat een broer reeds vir daardie suster gebid het nie.”\"},{\"location\":\"HTML, paragraph 2; paragraph 3; paragraph 4\",\"severity\":\"minor\",\"source_quote\":\"“until the burden is discharged”; “the prayer burden ... has been discharged”; “the burden must be discharged”\",\"suggested_fix\":\"Gebruik ’n idiomatiese vorm soos “die las is afgehandel” of “die las is opgehef” waar “afgeleg” tans voorkom. Byvoorbeeld: “totdat die las afgehandel is.”\",\"translation_quote\":\"“totdat die las afgeleg is”; “die gebedslas afgeleg is”; “moet die las afgeleg wees”\"}],\"findings_complete\":true,\"passed\":false,\"score\":92}",
+    "content_bytes": 1033,
+    "content_evidence_truncated": false,
+    "content_sha256": "6e8cc0d196cdf91d88b20993e40270cbb0c6b3f6075fa01ac5a4dedc355f50b6",
+    "finish_reason": "stop",
+    "model": "gpt-6-luna",
+    "outcome": "structured_response",
+    "provider_failure": null,
+    "usage": {
+      "completion_tokens": 753,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 482,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 4914,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 3811,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 5667
+    }
+  },
+  "review_attempts": 1,
+  "stage": "review1",
+  "translation_attempts": 1
+}

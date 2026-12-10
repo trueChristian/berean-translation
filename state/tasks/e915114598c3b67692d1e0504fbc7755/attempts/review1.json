@@ -1,0 +1,32 @@
+{
+  "received_at": "2026-12-10T00:56:37+00:00",
+  "response": {
+    "content": "{\"findings\":[{\"location\":\"Acróstico, líneas 4–6\",\"severity\":\"major\",\"source_quote\":\"“Christ (1 Corinthians) / Expects (Ephesians) / Christians (Colossians) / To (1 Timothy) / Teach (Titus) / Purity (1 Peter)”\",\"suggested_fix\":\"Ajusta las palabras destacadas para que sus iniciales correspondan a las de los libros citados (C, E, C, T, T, P), o reformula el pasaje para explicar claramente el acróstico en español.\",\"translation_quote\":\"“Cristo (1 Corintios) / Espera (Efesios) / Cristianos (Colosenses) / Para (1 Timoteo) / Enseñar (Tito) / Pureza (1 Pedro)”\"},{\"location\":\"Sección 4, cita de 1 Corintios 11:10\",\"severity\":\"major\",\"source_quote\":\"“For this cause ought the woman to have power on her head because of the angels.”\",\"suggested_fix\":\"Traduce la frase como «Por esta razón, la mujer debe tener una señal de autoridad sobre la cabeza, por causa de los ángeles» o con una formulación equivalente que no diga que ella tiene autoridad sobre su cabeza.\",\"translation_quote\":\"“Por eso la mujer debe tener autoridad sobre su cabeza, por causa de los ángeles.”\"},{\"location\":\"Sección 12, encabezado y párrafos sobre las cuatro virtudes\",\"severity\":\"major\",\"source_quote\":\"“Faith, Charity, Holiness and Sobriety”; “Sobriety is having the regular exercise of cool reason.”\",\"suggested_fix\":\"Sustituye «modestia» por «sensatez» o «dominio propio» en el encabezado, la lista y las explicaciones de esta sección, para conservar la virtud distinta de la modestia tratada en la sección 9.\",\"translation_quote\":\"“Fe, amor, santidad y modestia”; “La modestia consiste en ejercer habitualmente un juicio sereno.”\"},{\"location\":\"Sección 18, cita de 1 Pedro 3:5-6\",\"severity\":\"major\",\"source_quote\":\"“and are not afraid with any amazement.”\",\"suggested_fix\":\"Incluye en la cita la idea de no dejarse intimidar por ningún temor ni sobresalto, de forma coherente con la explicación que sigue.\",\"translation_quote\":\"“si hacéis el bien y no os dejáis intimidar por ningún temor.”\"}],\"findings_complete\":true,\"passed\":false,\"score\":86}",
+    "content_bytes": 2093,
+    "content_evidence_truncated": false,
+    "content_sha256": "8daf809c32a2bff3353ce4d78e84dafe0d31aff487fdd2e476cd007f33059975",
+    "finish_reason": "stop",
+    "model": "gpt-6-luna",
+    "outcome": "structured_response",
+    "provider_failure": null,
+    "usage": {
+      "completion_tokens": 1246,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 696,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 18467,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 17364,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 19713
+    }
+  },
+  "review_attempts": 1,
+  "stage": "review1",
+  "translation_attempts": 1
+}

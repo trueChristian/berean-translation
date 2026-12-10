@@ -1,0 +1,21 @@
+{
+  "findings": [
+    {
+      "location": "Letter from Michigan, paragraph beginning “חיי התפילה שלנו”",
+      "severity": "major",
+      "source_quote": "“what it is to travail in prayer”",
+      "suggested_fix": "Replace “להיאנח בתפילה” with “להיאבק בתפילה” or “להתייסר בתפילה” to convey the intense, laborious struggle described in the source.",
+      "translation_quote": "“מה פירוש הדבר להיאנח בתפילה”"
+    },
+    {
+      "location": "Letter from Texas, paragraph beginning “אלוהים מכונן”",
+      "severity": "minor",
+      "source_quote": "“in our dayroom”",
+      "suggested_fix": "Replace “בחדר היום שלנו” with “בחדר המשותף שלנו” to refer idiomatically to the shared room in a prison.",
+      "translation_quote": "“בחדר היום שלנו”"
+    }
+  ],
+  "outcome": "quality_rejection",
+  "reason": null,
+  "stage": "review1"
+}

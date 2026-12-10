@@ -1,0 +1,38 @@
+{
+  "provenance": {
+    "model": "gpt-6-luna",
+    "request_id": "efef6706-5df4-448f-addd-18f33c2198b8",
+    "response_id": "chatcmpl-EtMW3uKV1M4ax0NqgVzfpRT6a7BSM",
+    "usage": {
+      "completion_tokens": 708,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 577,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 5152,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 4049,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 5860
+    }
+  },
+  "received_at": "2026-12-10T00:56:28+00:00",
+  "result": {
+    "findings": [
+      {
+        "location": "HTML, Absatz 2",
+        "severity": "minor",
+        "source_quote": "“...and really emancipated with the freedom which belongs to the citizens of the kingdom of God…”",
+        "suggested_fix": "„… und wirklich in die Freiheit geführt, die den Bürgern des Reiches Gottes zukommt …“",
+        "translation_quote": "„… und wirklich mit der Freiheit emanzipiert, die den Bürgern des Reiches Gottes zukommt …“"
+      }
+    ],
+    "findings_complete": true,
+    "passed": true,
+    "score": 98
+  }
+}

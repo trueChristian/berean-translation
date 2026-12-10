@@ -5,7 +5,6 @@
   "autonomous_recovery": false,
   "base_html_sha256": null,
   "base_metadata_sha256": null,
-  "batch": "b94d426d744e49f5b4aac62ce859ad90",
   "campaign": "auto-6d2c6dce4c5f91c1c06dcdf49200bf3063f29e1ff859831c1107407ad24eac27",
   "created_at": "2026-12-04T11:20:39+00:00",
   "events": [
@@ -28,10 +27,46 @@
         },
         "total_tokens": 2570
       }
+    },
+    {
+      "model": "gpt-6-luna",
+      "stage": "review1",
+      "usage": {
+        "completion_tokens": 690,
+        "completion_tokens_details": {
+          "accepted_prediction_tokens": 0,
+          "audio_tokens": 0,
+          "reasoning_tokens": 478,
+          "rejected_prediction_tokens": 0
+        },
+        "prompt_tokens": 2880,
+        "prompt_tokens_details": {
+          "audio_tokens": 0,
+          "cache_write_tokens": 1777,
+          "cached_tokens": 1100
+        },
+        "total_tokens": 3570
+      }
     }
   ],
   "failure_kind": "structured_response",
-  "findings": [],
+  "findings": [
+    {
+      "location": "Poem, line beginning “This one a pastor”",
+      "severity": "minor",
+      "source_quote": "This one a pastor, that one an evangelist, another a missionary.",
+      "suggested_fix": "Én blir pastor, en annen evangelist, en tredje misjonær.",
+      "translation_quote": "Denne en pastor, den andre en evangelist, en tredje en misjonær."
+    },
+    {
+      "location": "Poem, line beginning “Godly fathers”",
+      "severity": "minor",
+      "source_quote": "Godly fathers, Godly mothers leading families in heaven-filled homes",
+      "suggested_fix": "Gudfryktige fedre, gudfryktige mødre som leder familier i hjem fylt av himmelsk nærvær",
+      "translation_quote": "Gudfryktige fedre, gudfryktige mødre som leder familier i hjem fylt av himmelsk glede"
+    }
+  ],
+  "finished_at": "2026-12-10T00:56:45+00:00",
   "id": "f97ee5cff49dcc653d6036bad336a91c",
   "issue_id": "535e096a-7dbd-4c94-9d0b-76b121c8bed1",
   "language": "nob",
@@ -120,9 +155,11 @@
     }
   },
   "protected": false,
+  "quality_score": 97,
   "rejection_reason": "Audit the full candidate against the authoritative English and substantiate each finding",
   "review_attempts": 1,
   "review_model": "gpt-6-luna",
+  "review_model_actual": "gpt-6-luna",
   "source_snapshot": "state/sources/090ff570e3168cba79c4dda55a9a99abfb7ae6620893a2185a9ab1a80af53c4c.json",
   "stage": "review1",
   "stage_budget": {
@@ -138,7 +175,7 @@
     "total_reserved_usd": 0.086443,
     "version": 1
   },
-  "status": "in_batch",
+  "status": "complete",
   "translation_attempts": 1,
   "translation_key": "5fac0fb1162e633817aea3532048c62fd1be47d9d267171451d66275e4953584",
   "translation_model_actual": "gpt-6-luna"

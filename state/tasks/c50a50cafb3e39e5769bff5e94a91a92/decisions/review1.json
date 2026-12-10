@@ -1,0 +1,14 @@
+{
+  "findings": [
+    {
+      "location": "Paragraph beginning “L’apostolo Paolo…”",
+      "severity": "major",
+      "source_quote": "“Ye are God’s husbandry.” … “a more proper rendering would be, ‘Ye are God’s field.’ … the Greek term from which husbandry is translated in our common version signifies a cultivated field.”",
+      "suggested_fix": "Preserve the contrast between the wording of the common version and the proposed rendering. For example: «Voi siete il podere di Dio» … «una resa più appropriata sarebbe: “Voi siete il campo di Dio”» … «il termine greco reso con “podere” nella nostra versione comune indica un campo coltivato»; use the same term consistently for “husbandry.”",
+      "translation_quote": "«Voi siete il campo di Dio». … «Voi siete il campo di Dio». … «il termine greco tradotto con “campo coltivato” nella nostra versione comune significa un campo coltivato.»"
+    }
+  ],
+  "outcome": "quality_rejection",
+  "reason": null,
+  "stage": "review1"
+}

@@ -1,0 +1,38 @@
+{
+  "provenance": {
+    "model": "gpt-6-luna",
+    "request_id": "e5633c96-158b-47d0-9435-1ee64e612f57",
+    "response_id": "chatcmpl-EtMUhgWfBr1EJVB6G0lP1y8n4jOJC",
+    "usage": {
+      "completion_tokens": 843,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 698,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 8109,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 7006,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 8952
+    }
+  },
+  "received_at": "2026-12-10T00:56:10+00:00",
+  "result": {
+    "findings": [
+      {
+        "location": "Article body, paragraph beginning «Εκείνο το βράδυ, καθώς ετοίμαζα τσάι»",
+        "severity": "minor",
+        "source_quote": "“a vibrating foot washing machine”",
+        "suggested_fix": "Replace «μια συσκευή για μασάζ και πλύσιμο ποδιών» with «μια δονούμενη συσκευή για το πλύσιμο των ποδιών».",
+        "translation_quote": "«μια συσκευή για μασάζ και πλύσιμο ποδιών»"
+      }
+    ],
+    "findings_complete": true,
+    "passed": true,
+    "score": 98
+  }
+}

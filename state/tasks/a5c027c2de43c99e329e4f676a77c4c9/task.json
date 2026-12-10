@@ -5,7 +5,6 @@
   "autonomous_recovery": false,
   "base_html_sha256": null,
   "base_metadata_sha256": null,
-  "batch": "b94d426d744e49f5b4aac62ce859ad90",
   "campaign": "auto-6d2c6dce4c5f91c1c06dcdf49200bf3063f29e1ff859831c1107407ad24eac27",
   "created_at": "2026-12-04T11:20:38+00:00",
   "events": [
@@ -28,10 +27,52 @@
         },
         "total_tokens": 5139
       }
+    },
+    {
+      "model": "gpt-6-luna",
+      "stage": "review1",
+      "usage": {
+        "completion_tokens": 928,
+        "completion_tokens_details": {
+          "accepted_prediction_tokens": 0,
+          "audio_tokens": 0,
+          "reasoning_tokens": 594,
+          "rejected_prediction_tokens": 0
+        },
+        "prompt_tokens": 5440,
+        "prompt_tokens_details": {
+          "audio_tokens": 0,
+          "cache_write_tokens": 4337,
+          "cached_tokens": 1100
+        },
+        "total_tokens": 6368
+      }
     }
   ],
   "failure_kind": "structured_response",
-  "findings": [],
+  "findings": [
+    {
+      "location": "HTML paragraph beginning “However, there are no less temptations today”",
+      "severity": "major",
+      "source_quote": "“the world we live among gyrates ever faster and faster around self-gratification and the lusts of the flesh”",
+      "suggested_fix": "Replace “självförverkligande” with “självtillfredsställelse” to convey self-gratification rather than self-actualization.",
+      "translation_quote": "“världen vi lever mitt ibland snurrar allt snabbare kring självförverkligande och köttets begär”"
+    },
+    {
+      "location": "Footnote 2",
+      "severity": "minor",
+      "source_quote": "“Not concerned with religion or religious matters.”",
+      "suggested_fix": "Change “inte bekymrad över religion eller religiösa angelägenheter” to “inte intresserad av religion eller religiösa frågor” to convey the cited definition more accurately.",
+      "translation_quote": "“inte bekymrad över religion eller religiösa angelägenheter”"
+    },
+    {
+      "location": "HTML paragraph beginning “However, there are no less temptations today”",
+      "severity": "minor",
+      "source_quote": "“with the flip of a switch or the touch of a button”",
+      "suggested_fix": "Distinguish the two actions, for example: “med en knapptryckning eller genom att slå om en strömbrytare”.",
+      "translation_quote": "“med ett knapptryck eller en knapptryckning”"
+    }
+  ],
   "id": "a5c027c2de43c99e329e4f676a77c4c9",
   "issue_id": "52c67fc6-2d91-51a3-ae55-c8134ad2ed53",
   "language": "swe",
@@ -120,11 +161,13 @@
     }
   },
   "protected": false,
+  "quality_score": 93,
   "rejection_reason": "Audit the full candidate against the authoritative English and substantiate each finding",
   "review_attempts": 1,
   "review_model": "gpt-6-luna",
+  "review_model_actual": "gpt-6-luna",
   "source_snapshot": "state/sources/f41dc01dd3c479606ad94cb3451c7e71ff2536624d530665e6f7715b8b50041a.json",
-  "stage": "review1",
+  "stage": "correct",
   "stage_budget": {
     "initial_stage": "translate",
     "max_candidate_bytes": 120000,
@@ -138,7 +181,7 @@
     "total_reserved_usd": 0.088101,
     "version": 1
   },
-  "status": "in_batch",
+  "status": "queued",
   "translation_attempts": 1,
   "translation_key": "d2574fa09aedd9bfb02df89404816426219fa45285ab71dbf6d2399fecc3d3a0",
   "translation_model_actual": "gpt-6-luna"

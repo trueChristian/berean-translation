@@ -1,0 +1,32 @@
+{
+  "received_at": "2026-12-10T00:56:17+00:00",
+  "response": {
+    "content": "{\"findings\":[{\"location\":\"HTML, paragraph 4, the narrator’s prayer\",\"severity\":\"major\",\"source_quote\":\"“God, give me the faith like Abraham had. I do not give only this child, but all the children You bless us with, for Your service to use any way You desire.”\",\"suggested_fix\":\"“Mungu, nipe imani kama aliyokuwa nayo Abrahamu. Simkabidhi tu mtoto huyu, bali watoto wote Utakaotubariki nao, kwa ajili ya utumishi Wako, ili uwatumie kwa njia yoyote unayotaka.”\",\"translation_quote\":\"“Mungu, nipe imani kama aliyokuwa nayo Abrahamu. Simtoi mtoto huyu tu, bali watoto wote Utakaotubariki nao, kwa ajili ya utumishi Wako, ili uwatumie kwa njia yoyote unayotaka.”\"}],\"findings_complete\":true,\"passed\":false,\"score\":92}",
+    "content_bytes": 727,
+    "content_evidence_truncated": false,
+    "content_sha256": "ccf90cb9ff206dc2a3d882f3e0c06ec297b700777ba4bd64a290382ab6fd9879",
+    "finish_reason": "stop",
+    "model": "gpt-6-luna",
+    "outcome": "structured_response",
+    "provider_failure": null,
+    "usage": {
+      "completion_tokens": 662,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 456,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 6321,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 5218,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 6983
+    }
+  },
+  "review_attempts": 1,
+  "stage": "review1",
+  "translation_attempts": 1
+}

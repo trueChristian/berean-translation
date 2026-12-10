@@ -1,0 +1,21 @@
+{
+  "findings": [
+    {
+      "location": "Article body, Sam’s paragraph beginning “From that moment everything has been different”",
+      "severity": "major",
+      "source_quote": "“If any household be in Christ, it is a new house.”",
+      "suggested_fix": "“Jika suatu rumah tangga ada di dalam Kristus, rumah tangga itu menjadi rumah tangga yang baru.”",
+      "translation_quote": "“Jika seseorang ada di dalam Kristus, ia adalah ciptaan baru.”"
+    },
+    {
+      "location": "Article body, Susanna’s paragraph beginning “In the next two weeks that followed”",
+      "severity": "major",
+      "source_quote": "“He saved me, even though I am not worthy and in spite of all the evil that I had done.”",
+      "suggested_fix": "“Dia menyelamatkan saya, meskipun saya tidak layak dan meskipun saya telah melakukan begitu banyak kejahatan.”",
+      "translation_quote": "“Dia menyelamatkan saya, meskipun saya tidak layak dan terlepas dari segala kejahatan yang telah saya lakukan.”"
+    }
+  ],
+  "outcome": "quality_rejection",
+  "reason": null,
+  "stage": "review1"
+}

@@ -1,0 +1,14 @@
+{
+  "findings": [
+    {
+      "location": "Paragraph beginning “We were challenged by some tapes”; also the later sentence in the same paragraph beginning “I had received the call”",
+      "severity": "major",
+      "source_quote": "“We were challenged by some tapes to shelter our children.” / “I had received the call to shelter my children”",
+      "suggested_fix": "Replace “af te sonder” in both places with “te beskerm” or “te beskut”; for example, “Ons is deur ’n paar bande uitgedaag om ons kinders te beskerm” and “Ek het die roeping ontvang om my kinders te beskerm.”",
+      "translation_quote": "“Ons is deur ’n paar bande uitgedaag om ons kinders af te sonder.” / “Ek het die roeping ontvang om my kinders af te sonder”"
+    }
+  ],
+  "outcome": "quality_rejection",
+  "reason": null,
+  "stage": "review1"
+}

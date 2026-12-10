@@ -1,0 +1,14 @@
+{
+  "findings": [
+    {
+      "location": "Poem, line 3",
+      "severity": "major",
+      "source_quote": "How thou didst drive out the heathen with thy hand, and plantedst them;",
+      "suggested_fix": "Πώς έδιωξες τα έθνη με το χέρι σου και εγκατέστησες τους πατέρες μας·",
+      "translation_quote": "Πώς έδιωξες τα έθνη με το χέρι σου και τους εγκατέστησες·"
+    }
+  ],
+  "outcome": "quality_rejection",
+  "reason": null,
+  "stage": "review1"
+}

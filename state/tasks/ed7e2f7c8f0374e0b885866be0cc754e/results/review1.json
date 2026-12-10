@@ -1,0 +1,38 @@
+{
+  "provenance": {
+    "model": "gpt-6-luna",
+    "request_id": "9baf4699-00b0-409d-bff0-913e9f275463",
+    "response_id": "chatcmpl-EtMUYXif3L9faVPgc9FfpE0ZtK2D5",
+    "usage": {
+      "completion_tokens": 890,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 714,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 6727,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 5624,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 7617
+    }
+  },
+  "received_at": "2026-12-10T00:56:39+00:00",
+  "result": {
+    "findings": [
+      {
+        "location": "अंतिम अनुच्छेद से पहले का अनुच्छेद",
+        "severity": "major",
+        "source_quote": "“Thanks to our Wonderful Counselor, the mighty God, the everlasting Father, the Prince of Peace. Isa.9:6”",
+        "suggested_fix": "“हमारे अद्भुत सलाहकार, सामर्थी परमेश्वर, अनंतकाल के पिता और शांति के राजकुमार का धन्यवाद। यशायाह 9:6”",
+        "translation_quote": "“हमारे अद्भुत मंत्री, सामर्थी परमेश्वर, अनंतकाल के पिता और शांति के राजकुमार का धन्यवाद। यशायाह 9:6”"
+      }
+    ],
+    "findings_complete": true,
+    "passed": false,
+    "score": 94
+  }
+}

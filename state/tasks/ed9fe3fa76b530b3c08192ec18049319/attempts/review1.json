@@ -1,0 +1,32 @@
+{
+  "received_at": "2026-12-10T00:56:39+00:00",
+  "response": {
+    "content": "{\"findings\":[{\"location\":\"HTML, opening paragraph\",\"severity\":\"major\",\"source_quote\":\"Pure, chaste, virgin daughters of Zion\",\"suggested_fix\":\"Replace «caste» with «caste»: «Pure, caste, vergini» should read «Pure, caste, vergini»?\",\"translation_quote\":\"Pure, caste, vergini figlie di Sion: questo è l’obiettivo...\"}],\"findings_complete\":true,\"passed\":false,\"score\":91}",
+    "content_bytes": 380,
+    "content_evidence_truncated": false,
+    "content_sha256": "5c54dd096ed2b8fe68d9cb184699847a0d7aa9d67d861fb4125435c20540865a",
+    "finish_reason": "stop",
+    "model": "gpt-6-luna",
+    "outcome": "structured_response",
+    "provider_failure": null,
+    "usage": {
+      "completion_tokens": 597,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 484,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 12781,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 11678,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 13378
+    }
+  },
+  "review_attempts": 1,
+  "stage": "review1",
+  "translation_attempts": 1
+}

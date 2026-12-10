@@ -1,0 +1,21 @@
+{
+  "findings": [
+    {
+      "location": "Poème, première strophe, troisième vers",
+      "severity": "minor",
+      "source_quote": "I hear thee sung as mighty in the land,",
+      "suggested_fix": "Je t’entends célébrer comme puissant dans le pays,",
+      "translation_quote": "Je t’entends célébrer comme puissant dans le pays,"
+    },
+    {
+      "location": "Poème, troisième strophe, quatrième vers",
+      "severity": "minor",
+      "source_quote": "Can he have followed far",
+      "suggested_fix": "A-t-il pu aller bien loin",
+      "translation_quote": "A-t-il pu suivre longtemps,"
+    }
+  ],
+  "outcome": "quality_pass",
+  "reason": null,
+  "stage": "review1"
+}

@@ -1,0 +1,45 @@
+{
+  "provenance": {
+    "model": "gpt-6-luna",
+    "request_id": "123fe197-3aa9-4052-93ba-800179c8c120",
+    "response_id": "chatcmpl-EtMVAJ2h7TyUMKrYhhvIkFMRAQbju",
+    "usage": {
+      "completion_tokens": 890,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 676,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 13879,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 12776,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 14769
+    }
+  },
+  "received_at": "2026-12-10T00:56:29+00:00",
+  "result": {
+    "findings": [
+      {
+        "location": "Holy Childhood Activities > Juvenile Temperance Society",
+        "severity": "major",
+        "source_quote": "“She was the secretary of this little group of children at age twelve.”",
+        "suggested_fix": "বারো বছর বয়সে তিনি শিশুদের এই ছোট্ট দলের সচিব ছিলেন।",
+        "translation_quote": "“বারো বছর বয়সে তিনি শিশুদের এই ছোট্ট দলের সম্পাদক ছিলেন।”"
+      },
+      {
+        "location": "Conclusion",
+        "severity": "major",
+        "source_quote": "“He did not fight against this determined mother, but simply lived his own carnal life.”",
+        "suggested_fix": "এই দৃঢ়প্রতিজ্ঞ মায়ের বিরোধিতা তিনি করেননি, বরং নিজের পাপপূর্ণ জাগতিক জীবন যাপন করেছেন।",
+        "translation_quote": "“এই দৃঢ়প্রতিজ্ঞ মায়ের বিরোধিতা তিনি করেননি, বরং নিজের কামুক জীবন যাপন করেছেন।”"
+      }
+    ],
+    "findings_complete": true,
+    "passed": false,
+    "score": 92
+  }
+}

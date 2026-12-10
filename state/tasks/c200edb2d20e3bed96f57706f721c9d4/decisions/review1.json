@@ -1,0 +1,14 @@
+{
+  "findings": [
+    {
+      "location": "HTML, bait puisi, baris 3",
+      "severity": "major",
+      "source_quote": "How thou didst drive out the heathen with thy hand, and plantedst them;",
+      "suggested_fix": "Betapa Engkau menghalau bangsa-bangsa dengan tangan-Mu dan menanamkan nenek moyang kami;",
+      "translation_quote": "Betapa Engkau menghalau bangsa-bangsa dengan tangan-Mu dan menanamkan mereka;"
+    }
+  ],
+  "outcome": "quality_rejection",
+  "reason": null,
+  "stage": "review1"
+}

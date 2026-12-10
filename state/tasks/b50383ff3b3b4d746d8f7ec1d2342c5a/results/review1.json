@@ -1,0 +1,38 @@
+{
+  "provenance": {
+    "model": "gpt-6-luna",
+    "request_id": "cc625b8a-4c3b-4bc5-8b86-c2e18ea3b1aa",
+    "response_id": "chatcmpl-EtMV6yZwkcXLzCreMSNixTvA1EP6j",
+    "usage": {
+      "completion_tokens": 733,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 619,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 4769,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 3666,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 5502
+    }
+  },
+  "received_at": "2026-12-10T00:56:18+00:00",
+  "result": {
+    "findings": [
+      {
+        "location": "HTML, paragraph beginning “Estas palavras das Escrituras”",
+        "severity": "minor",
+        "source_quote": "The one world religious whore of Revelations is emerging quickly.",
+        "suggested_fix": "A grande prostituta religiosa mundial do Apocalipse está surgindo rapidamente.",
+        "translation_quote": "A prostituta religiosa de um só mundo do Apocalipse está surgindo rapidamente."
+      }
+    ],
+    "findings_complete": true,
+    "passed": true,
+    "score": 99
+  }
+}

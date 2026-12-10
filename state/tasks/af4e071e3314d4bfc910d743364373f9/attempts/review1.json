@@ -1,0 +1,32 @@
+{
+  "received_at": "2026-12-10T00:56:15+00:00",
+  "response": {
+    "content": "{\"findings\":[{\"location\":\"Second image alt text\",\"severity\":\"minor\",\"source_quote\":\"Illustration of a robed figure in a rocky tomb\",\"suggested_fix\":\"Απεικόνιση μιας μορφής με μακρύ ένδυμα σε έναν βραχώδη τάφο\",\"translation_quote\":\"Απεικόνιση μιας μορφής με ρόμπα σε έναν βραχώδη τάφο\"}],\"findings_complete\":true,\"passed\":true,\"score\":98}",
+    "content_bytes": 431,
+    "content_evidence_truncated": false,
+    "content_sha256": "edb10366770ea50ddf99b3a0ed0ce9862da159c321a116ee426225d1fbc3f4ce",
+    "finish_reason": "stop",
+    "model": "gpt-6-luna",
+    "outcome": "structured_response",
+    "provider_failure": null,
+    "usage": {
+      "completion_tokens": 873,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 751,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 2490,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 1387,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 3363
+    }
+  },
+  "review_attempts": 1,
+  "stage": "review1",
+  "translation_attempts": 1
+}

@@ -1,0 +1,38 @@
+{
+  "provenance": {
+    "model": "gpt-6-luna",
+    "request_id": "eb116adf-5b5c-46b7-b5f5-a123db59e082",
+    "response_id": "chatcmpl-EtMVIJxGSZDahVUzCKy2YHWBwOCva",
+    "usage": {
+      "completion_tokens": 886,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 778,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 4793,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 3690,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 5679
+    }
+  },
+  "received_at": "2026-12-10T00:56:30+00:00",
+  "result": {
+    "findings": [
+      {
+        "location": "正文，大会官方声明引文",
+        "severity": "major",
+        "source_quote": "“No one religion can irradiate another,” it said",
+        "suggested_fix": "“任何一种宗教都不能照亮另一种宗教，”声明说",
+        "translation_quote": "声明说：“任何一种宗教都不能消除另一种宗教"
+      }
+    ],
+    "findings_complete": true,
+    "passed": false,
+    "score": 93
+  }
+}

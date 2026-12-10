@@ -1,0 +1,32 @@
+{
+  "received_at": "2026-12-10T00:56:21+00:00",
+  "response": {
+    "content": "{\"findings\":[{\"location\":\"시편 인용문, 7행\",\"severity\":\"minor\",\"source_quote\":\"“and the light of thy countenance, because thou hadst a favour unto them.”\",\"suggested_fix\":\"“주의 얼굴빛으로 그들을 기뻐하셨기 때문입니다.”처럼 주께서 그들을 호의로 대하셨다는 뜻을 살려 주세요.\",\"translation_quote\":\"“주의 얼굴빛이 그들을 도우셨기 때문입니다.”\"}],\"findings_complete\":true,\"passed\":true,\"score\":98}",
+    "content_bytes": 472,
+    "content_evidence_truncated": false,
+    "content_sha256": "4bfd4971439e75aed8820aed0b27204fcef0820d6954bbd8b269a4fa00ba56d6",
+    "finish_reason": "stop",
+    "model": "gpt-6-luna",
+    "outcome": "structured_response",
+    "provider_failure": null,
+    "usage": {
+      "completion_tokens": 617,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 488,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 2009,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 906,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 2626
+    }
+  },
+  "review_attempts": 1,
+  "stage": "review1",
+  "translation_attempts": 1
+}

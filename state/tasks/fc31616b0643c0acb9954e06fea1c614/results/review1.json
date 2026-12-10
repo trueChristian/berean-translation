@@ -1,0 +1,38 @@
+{
+  "provenance": {
+    "model": "gpt-6-luna",
+    "request_id": "f1a8d52c-ca4f-4a48-8cd9-3f3a053bbfb4",
+    "response_id": "chatcmpl-EtMUVlBgPghhuNy3RiZcsJBht4OfH",
+    "usage": {
+      "completion_tokens": 791,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 697,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 5776,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 4673,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 6567
+    }
+  },
+  "received_at": "2026-12-10T00:56:46+00:00",
+  "result": {
+    "findings": [
+      {
+        "location": "Caption under the second image",
+        "severity": "minor",
+        "source_quote": "Ye are God’s cultivated field!",
+        "suggested_fix": "אתם השדה המעובד של אלוהים!",
+        "translation_quote": "אתם שדהו המעובד של אלוהים!"
+      }
+    ],
+    "findings_complete": true,
+    "passed": true,
+    "score": 99
+  }
+}

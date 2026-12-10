@@ -1,0 +1,21 @@
+{
+  "findings": [
+    {
+      "location": "HTML, paragraph 3",
+      "severity": "minor",
+      "source_quote": "“And what prayers are more likely to be answered, than those which are more offered thus?”",
+      "suggested_fix": "Vervang “eerder verhoord” door een formulering die waarschijnlijkheid uitdrukt, bijvoorbeeld: “En welke gebeden hebben meer kans om verhoord te worden dan juist de gebeden die zo worden uitgesproken?”",
+      "translation_quote": "“En welke gebeden worden eerder verhoord dan de gebeden die zo worden uitgesproken?”"
+    },
+    {
+      "location": "HTML, paragraph 10",
+      "severity": "minor",
+      "source_quote": "“It is something to have punctuality in the observance of two hours each day”",
+      "suggested_fix": "Behoud de verwijzing naar twee dagelijkse gebedsuren of perioden, bijvoorbeeld: “Het betekent iets om vanaf het allereerste begin van het leven stiptheid in het naleven van twee vaste gebedsuren per dag af te dwingen.”",
+      "translation_quote": "“Het betekent iets wanneer de stipte naleving van twee vaste momenten per dag vanaf het allereerste begin van het leven wordt afgedwongen.”"
+    }
+  ],
+  "outcome": "complete",
+  "reason": null,
+  "stage": "terminal"
+}

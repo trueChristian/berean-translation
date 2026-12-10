@@ -1,0 +1,38 @@
+{
+  "provenance": {
+    "model": "gpt-6-luna",
+    "request_id": "8a9e150a-9732-4a51-a39f-a091fd3bd610",
+    "response_id": "chatcmpl-EtMVSaoui7ALJCJuDiD8pTAoZfR2p",
+    "usage": {
+      "completion_tokens": 738,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 615,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 2825,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 1722,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 3563
+    }
+  },
+  "received_at": "2026-12-10T00:56:08+00:00",
+  "result": {
+    "findings": [
+      {
+        "location": "HTML, final reader letter",
+        "severity": "major",
+        "source_quote": "“For behold, He tries the reins to give every man according to His Deeds.”",
+        "suggested_fix": "«For se, han prøver nyrene for å gi hver enkelt etter hans gjerninger.»",
+        "translation_quote": "«for se, han prøver nyrene for å lønne hver mann etter hans gjerninger.»"
+      }
+    ],
+    "findings_complete": true,
+    "passed": false,
+    "score": 96
+  }
+}

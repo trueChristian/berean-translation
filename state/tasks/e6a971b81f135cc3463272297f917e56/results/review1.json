@@ -1,0 +1,38 @@
+{
+  "provenance": {
+    "model": "gpt-6-luna",
+    "request_id": "17553653-116b-4cdd-b6df-84e9d4375dfa",
+    "response_id": "chatcmpl-EtMVCoc7x5athTwVbhyMnN7QXrpoe",
+    "usage": {
+      "completion_tokens": 722,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 609,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 5379,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 4276,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 6101
+    }
+  },
+  "received_at": "2026-12-10T00:56:36+00:00",
+  "result": {
+    "findings": [
+      {
+        "location": "Paragraf 6, kutipan Reidhead",
+        "severity": "minor",
+        "source_quote": "“has been awakened and convicted by the Holy Spirit”",
+        "suggested_fix": "“telah disadarkan dan diyakinkan akan dosanya oleh Roh Kudus”",
+        "translation_quote": "“telah dibangunkan dan diyakinkan oleh Roh Kudus”"
+      }
+    ],
+    "findings_complete": true,
+    "passed": true,
+    "score": 98
+  }
+}

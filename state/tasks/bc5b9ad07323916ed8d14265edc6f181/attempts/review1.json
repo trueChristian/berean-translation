@@ -1,0 +1,32 @@
+{
+  "received_at": "2026-12-10T00:56:21+00:00",
+  "response": {
+    "content": "{\"findings\":[{\"location\":\"Article paragraph beginning “Utmaningen att se till att vi håller vår inställning”\",\"severity\":\"minor\",\"source_quote\":\"“another equally interesting but still not life-changing information”\",\"suggested_fix\":\"Ändra till: “utan i stället en lista över våra senaste program, seminarier eller annan lika intressant men ändå inte livsförvandlande information.”\",\"translation_quote\":\"“utan i stället en lista över våra senaste program, seminarier eller annan lika intressant men ändå livsförvandlande? Nej, annan lika intressant men ändå inte livsförvandlande information.”\"}],\"findings_complete\":true,\"passed\":true,\"score\":98}",
+    "content_bytes": 681,
+    "content_evidence_truncated": false,
+    "content_sha256": "820e3f73b9fc71db21fff02eb997786ed5f8cc85f3ce0f70012ef8dcd8811c02",
+    "finish_reason": "stop",
+    "model": "gpt-6-luna",
+    "outcome": "structured_response",
+    "provider_failure": null,
+    "usage": {
+      "completion_tokens": 586,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 427,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 11267,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 10164,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 11853
+    }
+  },
+  "review_attempts": 1,
+  "stage": "review1",
+  "translation_attempts": 1
+}

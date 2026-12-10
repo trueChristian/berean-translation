@@ -1,0 +1,32 @@
+{
+  "received_at": "2026-12-10T00:56:45+00:00",
+  "response": {
+    "content": "{\"findings\":[{\"location\":\"HTML, абзац 3, цитата Джона Уэсли\",\"severity\":\"minor\",\"source_quote\":\"in whom is the mind that was in Christ\",\"suggested_fix\":\"в которой тот же образ мыслей, что и у Христа\",\"translation_quote\":\"в которой пребывает тот же дух, что и во Христе\"},{\"location\":\"HTML, абзац 6, первое предложение\",\"severity\":\"minor\",\"source_quote\":\"It will cost much prayer.\",\"suggested_fix\":\"Это потребует усердной молитвы.\",\"translation_quote\":\"Оно потребует многих молитв.\"}],\"findings_complete\":true,\"passed\":true,\"score\":97}",
+    "content_bytes": 700,
+    "content_evidence_truncated": false,
+    "content_sha256": "a930ae228be2b21d17f0ce6827c5c6dad9a7cdc5988779525e5abbfdb3d9aef5",
+    "finish_reason": "stop",
+    "model": "gpt-6-luna",
+    "outcome": "structured_response",
+    "provider_failure": null,
+    "usage": {
+      "completion_tokens": 767,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 605,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 4112,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 3009,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 4879
+    }
+  },
+  "review_attempts": 1,
+  "stage": "review1",
+  "translation_attempts": 1
+}

@@ -1,0 +1,32 @@
+{
+  "received_at": "2026-12-10T00:56:17+00:00",
+  "response": {
+    "content": "{\"findings\":[{\"location\":\"HTML, parágrafo sobre doutrinas, modismos e experiências; citação iniciada por “Lemos…”\",\"severity\":\"major\",\"source_quote\":\"“’Its’ do not work! It is all a matter of the Person, the Lord Jesus, and the Holy Spirit will never save us by an ‘it’.”\",\"suggested_fix\":\"“As ‘coisas’ não funcionam! Tudo depende da Pessoa, o Senhor Jesus, e o Espírito Santo nunca nos salvará por meio de uma ‘coisa’.”\",\"translation_quote\":\"“Os ‘it’ não funcionam! Tudo depende da Pessoa, o Senhor Jesus, e o Espírito Santo nunca nos salvará por meio de um ‘it’.”\"},{\"location\":\"HTML, parágrafo sobre a diferença entre Cristo e o eu natural; citação iniciada por “Uma verdade fundamental…”\",\"severity\":\"major\",\"source_quote\":\"“If you attain your best, you have not commenced Christ.”\",\"suggested_fix\":\"“Mesmo que você alcance o seu melhor, ainda não terá começado com Cristo.”\",\"translation_quote\":\"“Se você alcançar o seu melhor, ainda não terá começado a conhecer Cristo.”\"}],\"findings_complete\":true,\"passed\":false,\"score\":91}",
+    "content_bytes": 1114,
+    "content_evidence_truncated": false,
+    "content_sha256": "242ca53a94f1926d9264c1fd9f998d796299e4dcd168215db0d4a177fdad390c",
+    "finish_reason": "stop",
+    "model": "gpt-6-luna",
+    "outcome": "structured_response",
+    "provider_failure": null,
+    "usage": {
+      "completion_tokens": 731,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 459,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 3644,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 2541,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 4375
+    }
+  },
+  "review_attempts": 1,
+  "stage": "review1",
+  "translation_attempts": 1
+}

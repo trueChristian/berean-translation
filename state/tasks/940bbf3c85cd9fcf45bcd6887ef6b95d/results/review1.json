@@ -1,0 +1,38 @@
+{
+  "provenance": {
+    "model": "gpt-6-luna",
+    "request_id": "546c3e74-143e-9d1e-82cf-1a471fcbd009",
+    "response_id": "chatcmpl-EtMUR6yikL4ISviOdfVDibNwHuZeu",
+    "usage": {
+      "completion_tokens": 945,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 840,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 1756,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 653,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 2701
+    }
+  },
+  "received_at": "2026-12-10T00:56:06+00:00",
+  "result": {
+    "findings": [
+      {
+        "location": "Stanza 1, line 3",
+        "severity": "minor",
+        "source_quote": "I hear thee sung as mighty in the land,",
+        "suggested_fix": "Jeg hører deg besunget som mektig i landet,",
+        "translation_quote": "Jeg hører deg lovprises som mektig i landet,"
+      }
+    ],
+    "findings_complete": true,
+    "passed": true,
+    "score": 98
+  }
+}

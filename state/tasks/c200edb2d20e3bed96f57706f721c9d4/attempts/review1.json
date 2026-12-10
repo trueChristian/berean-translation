@@ -1,0 +1,32 @@
+{
+  "received_at": "2026-12-10T00:56:23+00:00",
+  "response": {
+    "content": "{\"findings\":[{\"location\":\"HTML, bait puisi, baris 3\",\"severity\":\"major\",\"source_quote\":\"How thou didst drive out the heathen with thy hand, and plantedst them;\",\"suggested_fix\":\"Betapa Engkau menghalau bangsa-bangsa dengan tangan-Mu dan menanamkan nenek moyang kami;\",\"translation_quote\":\"Betapa Engkau menghalau bangsa-bangsa dengan tangan-Mu dan menanamkan mereka;\"}],\"findings_complete\":true,\"passed\":false,\"score\":93}",
+    "content_bytes": 421,
+    "content_evidence_truncated": false,
+    "content_sha256": "573a2a46b655f86c76759657a4856579b7c0185f099a8d4277de1f03dc9c01f3",
+    "finish_reason": "stop",
+    "model": "gpt-6-luna",
+    "outcome": "structured_response",
+    "provider_failure": null,
+    "usage": {
+      "completion_tokens": 560,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 433,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 1982,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 879,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 2542
+    }
+  },
+  "review_attempts": 1,
+  "stage": "review1",
+  "translation_attempts": 1
+}

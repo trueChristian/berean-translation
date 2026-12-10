@@ -1,0 +1,38 @@
+{
+  "provenance": {
+    "model": "gpt-6-luna",
+    "request_id": "c1ac281b-fa03-406e-bb27-4479e5926329",
+    "response_id": "chatcmpl-EtMUULJwZc7VJ86gzFOcPV9usxnPo",
+    "usage": {
+      "completion_tokens": 669,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 575,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 3996,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 2893,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 4665
+    }
+  },
+  "received_at": "2026-12-10T00:56:31+00:00",
+  "result": {
+    "findings": [
+      {
+        "location": "Image alt text",
+        "severity": "minor",
+        "source_quote": "Uniformed officer facing four men",
+        "suggested_fix": "’n Uniformdraende offisier wat na vier mans kyk",
+        "translation_quote": "’n Uniformdraende offisier wat na vier mans kyk"
+      }
+    ],
+    "findings_complete": true,
+    "passed": true,
+    "score": 97
+  }
+}

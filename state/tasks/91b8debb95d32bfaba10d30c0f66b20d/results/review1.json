@@ -1,0 +1,38 @@
+{
+  "provenance": {
+    "model": "gpt-6-luna",
+    "request_id": "836f743f-acf3-4a54-aa85-02c7fce4fb67",
+    "response_id": "chatcmpl-EtMUZ6lIRHRCPCec2ZGnXeN8CSKWk",
+    "usage": {
+      "completion_tokens": 498,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 416,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 8898,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 7795,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 9396
+    }
+  },
+  "received_at": "2026-12-10T00:56:05+00:00",
+  "result": {
+    "findings": [
+      {
+        "location": "Gedicht, regel 2",
+        "severity": "minor",
+        "source_quote": "But on my knees I’ll stay.",
+        "suggested_fix": "maar op mijn knieën blijf ik.",
+        "translation_quote": "maar op mijn knieën blijf ik staan."
+      }
+    ],
+    "findings_complete": true,
+    "passed": true,
+    "score": 98
+  }
+}

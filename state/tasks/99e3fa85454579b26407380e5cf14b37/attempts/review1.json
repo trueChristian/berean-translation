@@ -1,0 +1,32 @@
+{
+  "received_at": "2026-12-10T00:56:09+00:00",
+  "response": {
+    "content": "{\"findings\":[{\"location\":\"HTML figure 2, image alt text\",\"severity\":\"minor\",\"source_quote\":\"A man praying with other kneeling people behind him\",\"suggested_fix\":\"En man ber med andra knäböjande människor bakom sig\",\"translation_quote\":\"En man ber medan andra knäböjande människor står bakom honom\"}],\"findings_complete\":true,\"passed\":true,\"score\":99}",
+    "content_bytes": 357,
+    "content_evidence_truncated": false,
+    "content_sha256": "359bb6ab5e69f3f98c8348f2da0e438494fb316179ac0267a82fd501ffcacf8b",
+    "finish_reason": "stop",
+    "model": "gpt-6-luna",
+    "outcome": "structured_response",
+    "provider_failure": null,
+    "usage": {
+      "completion_tokens": 501,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 401,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 4784,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 3681,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 5285
+    }
+  },
+  "review_attempts": 1,
+  "stage": "review1",
+  "translation_attempts": 1
+}

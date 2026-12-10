@@ -1,0 +1,38 @@
+{
+  "provenance": {
+    "model": "gpt-6-luna",
+    "request_id": "d2c1b665-2de9-4619-b5a5-716d33aad374",
+    "response_id": "chatcmpl-EtMUcGKpbGTt1e7B5VUujuKXsw1Ov",
+    "usage": {
+      "completion_tokens": 433,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 353,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 5229,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 4126,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 5662
+    }
+  },
+  "received_at": "2026-12-10T00:56:07+00:00",
+  "result": {
+    "findings": [
+      {
+        "location": "subtitle",
+        "severity": "minor",
+        "source_quote": "2003 Year End Financial Report",
+        "suggested_fix": "2003 کے سال کے اختتام کی مالی رپورٹ",
+        "translation_quote": "2003 کی سال کے اختتام کی مالی رپورٹ"
+      }
+    ],
+    "findings_complete": true,
+    "passed": true,
+    "score": 98
+  }
+}

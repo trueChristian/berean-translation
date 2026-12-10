@@ -1,0 +1,21 @@
+{
+  "findings": [
+    {
+      "location": "Poem, line beginning “This one a pastor”",
+      "severity": "minor",
+      "source_quote": "This one a pastor, that one an evangelist, another a missionary.",
+      "suggested_fix": "Én blir pastor, en annen evangelist, en tredje misjonær.",
+      "translation_quote": "Denne en pastor, den andre en evangelist, en tredje en misjonær."
+    },
+    {
+      "location": "Poem, line beginning “Godly fathers”",
+      "severity": "minor",
+      "source_quote": "Godly fathers, Godly mothers leading families in heaven-filled homes",
+      "suggested_fix": "Gudfryktige fedre, gudfryktige mødre som leder familier i hjem fylt av himmelsk nærvær",
+      "translation_quote": "Gudfryktige fedre, gudfryktige mødre som leder familier i hjem fylt av himmelsk glede"
+    }
+  ],
+  "outcome": "complete",
+  "reason": null,
+  "stage": "terminal"
+}

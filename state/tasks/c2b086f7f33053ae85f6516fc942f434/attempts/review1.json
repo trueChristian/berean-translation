@@ -1,0 +1,32 @@
+{
+  "received_at": "2026-12-10T00:56:24+00:00",
+  "response": {
+    "content": "{\"findings\":[{\"location\":\"HTML, second image alt text\",\"severity\":\"minor\",\"source_quote\":\"“Drawing of a folded embroidered cloth”\",\"suggested_fix\":\"“कढ़ाईदार कपड़े की तह का चित्र”\",\"translation_quote\":\"“कढ़ाईदार कपड़े की तह की हुई आकृति का चित्र”\"},{\"location\":\"HTML, final paragraph\",\"severity\":\"minor\",\"source_quote\":\"“the smallest acts of kindness we do for Him and to Him”\",\"suggested_fix\":\"“हम उनके लिए और उनके प्रति जो छोटे-से-छोटे दयालुता के काम करते हैं”\",\"translation_quote\":\"“हमारे उनके लिए और उनके प्रति किए गए छोटे-से-छोटे दयालुता के कामों”\"}],\"findings_complete\":true,\"passed\":true,\"score\":97}",
+    "content_bytes": 952,
+    "content_evidence_truncated": false,
+    "content_sha256": "508ee4510587bd40874e45325ecedd8c28d874ac473ab039b0e8edf5040d802a",
+    "finish_reason": "stop",
+    "model": "gpt-6-luna",
+    "outcome": "structured_response",
+    "provider_failure": null,
+    "usage": {
+      "completion_tokens": 843,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 653,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 2377,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 1274,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 3220
+    }
+  },
+  "review_attempts": 1,
+  "stage": "review1",
+  "translation_attempts": 1
+}

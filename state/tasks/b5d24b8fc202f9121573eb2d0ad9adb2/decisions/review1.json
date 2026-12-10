@@ -1,0 +1,21 @@
+{
+  "findings": [
+    {
+      "location": "پہلا پیراگراف، جملہ 1",
+      "severity": "minor",
+      "source_quote": "I would like to share with you about two different sacrifices",
+      "suggested_fix": "میں آپ کے ساتھ حال ہی میں گھانا میں دیکھی گئی دو مختلف قربانیوں کا ذکر کرنا چاہتا ہوں۔",
+      "translation_quote": "میں آپ کے ساتھ گھانا میں حال ہی میں دیکھی گئی دو مختلف قربانیوں کے بارے میں بات کرنا چاہتا ہوں۔"
+    },
+    {
+      "location": "آخری پیراگراف، آخری جملہ",
+      "severity": "major",
+      "source_quote": "It will be worth it all when we stand with them around the throne for all eternity.",
+      "suggested_fix": "جب ہم ابدیت بھر کے لیے تخت کے گرد ان کے ساتھ کھڑے ہوں گے تو یہ سب کچھ اس کے لائق ہوگا۔",
+      "translation_quote": "جب ہم ابدیت بھر کے لیے تخت کے گرد ان کے ساتھ کھڑے ہوں گے تو یہ سب کچھ اس کے لائق ہوگا۔"
+    }
+  ],
+  "outcome": "quality_rejection",
+  "reason": null,
+  "stage": "review1"
+}

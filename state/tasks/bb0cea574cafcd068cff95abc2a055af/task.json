@@ -5,7 +5,6 @@
   "autonomous_recovery": false,
   "base_html_sha256": null,
   "base_metadata_sha256": null,
-  "batch": "b94d426d744e49f5b4aac62ce859ad90",
   "campaign": "auto-6d2c6dce4c5f91c1c06dcdf49200bf3063f29e1ff859831c1107407ad24eac27",
   "created_at": "2026-12-04T11:20:40+00:00",
   "events": [
@@ -28,10 +27,39 @@
         },
         "total_tokens": 1655
       }
+    },
+    {
+      "model": "gpt-6-luna",
+      "stage": "review1",
+      "usage": {
+        "completion_tokens": 617,
+        "completion_tokens_details": {
+          "accepted_prediction_tokens": 0,
+          "audio_tokens": 0,
+          "reasoning_tokens": 488,
+          "rejected_prediction_tokens": 0
+        },
+        "prompt_tokens": 2009,
+        "prompt_tokens_details": {
+          "audio_tokens": 0,
+          "cache_write_tokens": 906,
+          "cached_tokens": 1100
+        },
+        "total_tokens": 2626
+      }
     }
   ],
   "failure_kind": "structured_response",
-  "findings": [],
+  "findings": [
+    {
+      "location": "시편 인용문, 7행",
+      "severity": "minor",
+      "source_quote": "“and the light of thy countenance, because thou hadst a favour unto them.”",
+      "suggested_fix": "“주의 얼굴빛으로 그들을 기뻐하셨기 때문입니다.”처럼 주께서 그들을 호의로 대하셨다는 뜻을 살려 주세요.",
+      "translation_quote": "“주의 얼굴빛이 그들을 도우셨기 때문입니다.”"
+    }
+  ],
+  "finished_at": "2026-12-10T00:56:21+00:00",
   "id": "bb0cea574cafcd068cff95abc2a055af",
   "issue_id": "5506718d-515a-46be-9107-b916f8f90710",
   "language": "kor",
@@ -120,9 +148,11 @@
     }
   },
   "protected": false,
+  "quality_score": 98,
   "rejection_reason": "Audit the full candidate against the authoritative English and substantiate each finding",
   "review_attempts": 1,
   "review_model": "gpt-6-luna",
+  "review_model_actual": "gpt-6-luna",
   "source_snapshot": "state/sources/3e8cda670ecf22381bb71c75b3ca8f86da545d80c19e0bb59b7f7f0717c9f191.json",
   "stage": "review1",
   "stage_budget": {
@@ -138,7 +168,7 @@
     "total_reserved_usd": 0.085964,
     "version": 1
   },
-  "status": "in_batch",
+  "status": "complete",
   "translation_attempts": 1,
   "translation_key": "9ae910102836e30b1a2f54180c5c18b53c90d7b222325800a46a8a7ddc27cded",
   "translation_model_actual": "gpt-6-luna"

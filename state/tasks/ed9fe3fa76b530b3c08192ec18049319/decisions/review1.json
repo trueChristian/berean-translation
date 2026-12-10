@@ -1,0 +1,14 @@
+{
+  "findings": [
+    {
+      "location": "HTML, opening paragraph",
+      "severity": "major",
+      "source_quote": "Pure, chaste, virgin daughters of Zion",
+      "suggested_fix": "Replace «caste» with «caste»: «Pure, caste, vergini» should read «Pure, caste, vergini»?",
+      "translation_quote": "Pure, caste, vergini figlie di Sion: questo è l’obiettivo..."
+    }
+  ],
+  "outcome": "quality_rejection",
+  "reason": null,
+  "stage": "review1"
+}

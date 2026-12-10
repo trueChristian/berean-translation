@@ -1,0 +1,45 @@
+{
+  "provenance": {
+    "model": "gpt-6-luna",
+    "request_id": "0762cb27-6d37-461c-ba8b-e7e02318872f",
+    "response_id": "chatcmpl-EtMUqAhd4iL8CVGNU44SdSsYPqc18",
+    "usage": {
+      "completion_tokens": 598,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 423,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 3974,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 2871,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 4572
+    }
+  },
+  "received_at": "2026-12-10T00:56:09+00:00",
+  "result": {
+    "findings": [
+      {
+        "location": "Paragraph 4",
+        "severity": "minor",
+        "source_quote": "“...change a wretched sinner into a saint of God.”",
+        "suggested_fix": "اس حصے کو یوں کریں: «ایک بدبخت گنہگار کو خدا کے ایک مقدس شخص میں بدلنے»",
+        "translation_quote": "ایک بدبخت گنہگار کو خدا کا مقدس بنانے"
+      },
+      {
+        "location": "Paragraph 4",
+        "severity": "minor",
+        "source_quote": "“...like a desert barren and fruitless.”",
+        "suggested_fix": "«ایک ایسے ویران اور بے ثمر صحرا کی مانند» لکھیں۔",
+        "translation_quote": "ایک ایسی ویران اور بے ثمر صحرا کی مانند"
+      }
+    ],
+    "findings_complete": true,
+    "passed": true,
+    "score": 97
+  }
+}

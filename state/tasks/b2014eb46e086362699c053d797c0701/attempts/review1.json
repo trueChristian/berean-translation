@@ -1,0 +1,32 @@
+{
+  "received_at": "2026-12-10T00:56:17+00:00",
+  "response": {
+    "content": "{\"findings\":[{\"location\":\"अंतिम अनुच्छेद\",\"severity\":\"major\",\"source_quote\":\"“would-be” Christians have died in miscarriages at the very moment of their conversions\",\"suggested_fix\":\"इसे इस तरह करें: “मैं सोचता हूँ कि झूठे आश्वासन, खोखली प्रतिबद्धता और क्रूस-विहीन मसीह के कारण कितने ‘होने वाले’ मसीहियों का नया जन्म ठीक उसी क्षण विफल हो गया होगा।”\",\"translation_quote\":\"कितने “होने वाले” मसीही झूठे आश्वासन, खोखली प्रतिबद्धता और क्रूस-विहीन मसीह की बीमारियों के कारण अपने मन-परिवर्तन के ठीक क्षण में गर्भपातों में मर गए होंगे\"}],\"findings_complete\":true,\"passed\":false,\"score\":93}",
+    "content_bytes": 1129,
+    "content_evidence_truncated": false,
+    "content_sha256": "e1e7e1458fdd607b4cb1cf88cad309dad61837d0062121fab66263af90a65b30",
+    "finish_reason": "stop",
+    "model": "gpt-6-luna",
+    "outcome": "structured_response",
+    "provider_failure": null,
+    "usage": {
+      "completion_tokens": 757,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 555,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 5743,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 4640,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 6500
+    }
+  },
+  "review_attempts": 1,
+  "stage": "review1",
+  "translation_attempts": 1
+}

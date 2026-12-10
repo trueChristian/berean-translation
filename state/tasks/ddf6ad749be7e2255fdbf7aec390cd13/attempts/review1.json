@@ -1,0 +1,32 @@
+{
+  "received_at": "2026-12-10T00:56:33+00:00",
+  "response": {
+    "content": "{\"findings\":[{\"location\":\"Paragraph before the farewell-letter quotation\",\"severity\":\"major\",\"source_quote\":\"Michael wanted his farewell letter to the Reformers to be clear and yet as unnecessarily offensive as possible.\",\"suggested_fix\":\"Michael wou hê dat sy afskeidsbrief aan die Hervormers duidelik en tog so onnodig aanstootlik as moontlik moes wees.\",\"translation_quote\":\"Michael wou hê dat sy afskeidsbrief aan die Hervormers duidelik en tog so min aanstootlik as moontlik moes wees.\"}],\"findings_complete\":true,\"passed\":false,\"score\":94}",
+    "content_bytes": 547,
+    "content_evidence_truncated": false,
+    "content_sha256": "cb73f9057e1ec7acd253b09d303a5a36e933f8769a6a23c5f5001b1cbae70c74",
+    "finish_reason": "stop",
+    "model": "gpt-6-luna",
+    "outcome": "structured_response",
+    "provider_failure": null,
+    "usage": {
+      "completion_tokens": 875,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 726,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 20924,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 19821,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 21799
+    }
+  },
+  "review_attempts": 1,
+  "stage": "review1",
+  "translation_attempts": 1
+}

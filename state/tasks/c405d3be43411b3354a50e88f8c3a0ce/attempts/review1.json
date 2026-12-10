@@ -1,0 +1,32 @@
+{
+  "received_at": "2026-12-10T00:56:24+00:00",
+  "response": {
+    "content": "{\"findings\":[{\"location\":\"Paragraph beginning „Eine offizielle Erklärung des Kongresses …“\",\"severity\":\"major\",\"source_quote\":\"“No one religion can irradiate another,” it said\",\"suggested_fix\":\"„Keine Religion kann eine andere erleuchten“, hieß es\",\"translation_quote\":\"„Keine Religion kann eine andere auslöschen“, hieß es\"}],\"findings_complete\":true,\"passed\":false,\"score\":93}",
+    "content_bytes": 400,
+    "content_evidence_truncated": false,
+    "content_sha256": "a10f4b7581f2acb19237506b97977c663852587f2394e3ab82cd8a64c0445825",
+    "finish_reason": "stop",
+    "model": "gpt-6-luna",
+    "outcome": "structured_response",
+    "provider_failure": null,
+    "usage": {
+      "completion_tokens": 614,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 512,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 4889,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 3786,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 5503
+    }
+  },
+  "review_attempts": 1,
+  "stage": "review1",
+  "translation_attempts": 1
+}

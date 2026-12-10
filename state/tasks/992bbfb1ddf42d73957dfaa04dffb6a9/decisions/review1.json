@@ -1,0 +1,21 @@
+{
+  "findings": [
+    {
+      "location": "Paragraph beginning “We must recognize…”",
+      "severity": "major",
+      "source_quote": "“The most conservative Plain churches in America, with the most stringent simple living ideals”",
+      "suggested_fix": "Replace « Églises traditionalistes » with « Églises de tradition simple » to retain the source’s identification of these Plain churches rather than recasting them simply as traditionalist.",
+      "translation_quote": "« Les Églises traditionalistes les plus conservatrices d’Amérique, avec leurs idéaux de vie simple les plus stricts »"
+    },
+    {
+      "location": "Paragraph beginning “How did it happen…”",
+      "severity": "major",
+      "source_quote": "“many Plain groups of the past”",
+      "suggested_fix": "Replace « groupes traditionalistes » with « groupes de tradition simple » to preserve the source’s reference to Plain groups.",
+      "translation_quote": "« de nombreux groupes traditionalistes du passé »"
+    }
+  ],
+  "outcome": "quality_rejection",
+  "reason": null,
+  "stage": "review1"
+}

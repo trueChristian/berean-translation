@@ -5,7 +5,6 @@
   "autonomous_recovery": false,
   "base_html_sha256": null,
   "base_metadata_sha256": null,
-  "batch": "b94d426d744e49f5b4aac62ce859ad90",
   "campaign": "auto-6d2c6dce4c5f91c1c06dcdf49200bf3063f29e1ff859831c1107407ad24eac27",
   "created_at": "2026-12-04T11:20:40+00:00",
   "events": [
@@ -28,10 +27,53 @@
         },
         "total_tokens": 7171
       }
+    },
+    {
+      "model": "gpt-6-luna",
+      "stage": "review1",
+      "usage": {
+        "completion_tokens": 1152,
+        "completion_tokens_details": {
+          "accepted_prediction_tokens": 0,
+          "audio_tokens": 0,
+          "reasoning_tokens": 821,
+          "rejected_prediction_tokens": 0
+        },
+        "prompt_tokens": 7525,
+        "prompt_tokens_details": {
+          "audio_tokens": 0,
+          "cache_write_tokens": 6422,
+          "cached_tokens": 1100
+        },
+        "total_tokens": 8677
+      }
     }
   ],
   "failure_kind": "structured_response",
-  "findings": [],
+  "findings": [
+    {
+      "location": "Paragraph beginning “Nehemiah was the initiator…”",
+      "severity": "minor",
+      "source_quote": "“Nehemiah received brethren from Jerusalem and asked the normal kind of questions as they visited.”",
+      "suggested_fix": "Replace “כשהתארחו אצלו” with “כשביקרו אצלו” to avoid implying they stayed at his home.",
+      "translation_quote": "“נחמיה קיבל אחים מירושלים ושאל את השאלות הרגילות כשהתארחו אצלו.”"
+    },
+    {
+      "location": "Paragraph beginning “These issues caused Nehemiah…”",
+      "severity": "minor",
+      "source_quote": "“These issues caused Nehemiah to grieve, mourn and fast…”",
+      "suggested_fix": "Use distinct verbs for “grieve” and “mourn,” for example, “להצטער, להתאבל ולצום.”",
+      "translation_quote": "“הדברים האלה גרמו לנחמיה להתאבל, להתאבל ולצום…”"
+    },
+    {
+      "location": "List item beginning “What is separation from the world?”",
+      "severity": "minor",
+      "source_quote": "“Many of us have picked up the trowel and started to make changes…”",
+      "suggested_fix": "Replace “הכף” with a masonry tool such as “כף בנאים” to preserve the wall-building image.",
+      "translation_quote": "“רבים מאיתנו הרימו את הכף והחלו לחולל שינויים…”"
+    }
+  ],
+  "finished_at": "2026-12-10T00:56:27+00:00",
   "id": "cb434255d6d909329bb38dc3bba3a179",
   "issue_id": "58e5607a-c1e0-472f-9c84-1527f23cc887",
   "language": "heb",
@@ -120,9 +162,11 @@
     }
   },
   "protected": false,
+  "quality_score": 97,
   "rejection_reason": "Audit the full candidate against the authoritative English and substantiate each finding",
   "review_attempts": 1,
   "review_model": "gpt-6-luna",
+  "review_model_actual": "gpt-6-luna",
   "source_snapshot": "state/sources/020c4b480b9957b36e548a63ba741f059f0d4e0513587fe848f057f782cb7554.json",
   "stage": "review1",
   "stage_budget": {
@@ -138,7 +182,7 @@
     "total_reserved_usd": 0.0894,
     "version": 1
   },
-  "status": "in_batch",
+  "status": "complete",
   "translation_attempts": 1,
   "translation_key": "1a695f0020f1a3f467581b26d85afd86caaaa8dc56821353ebc160f424fa6aa0",
   "translation_model_actual": "gpt-6-luna"

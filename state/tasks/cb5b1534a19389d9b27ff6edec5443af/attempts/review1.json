@@ -1,0 +1,32 @@
+{
+  "received_at": "2026-12-10T00:56:27+00:00",
+  "response": {
+    "content": "{\"findings\":[{\"location\":\"Παράγραφος που αρχίζει «Η καθημερινή, τακτική και επίσημη ανάγνωση...»\",\"severity\":\"minor\",\"source_quote\":\"“The daily regular and solemn reading of God’s holy Word”\",\"suggested_fix\":\"Αντικαταστήστε το «επίσημη» με «σεμνή» ή «κατανυκτική», ώστε να αποδίδεται η έννοια του solemn και όχι του official.\",\"translation_quote\":\"«Η καθημερινή, τακτική και επίσημη ανάγνωση του άγιου Λόγου του Θεού»\"},{\"location\":\"Παράγραφος που αρχίζει «Η καθημερινή, τακτική και επίσημη ανάγνωση...»\",\"severity\":\"minor\",\"source_quote\":\"“A chastened awe is thrown about the familiar form”\",\"suggested_fix\":\"Διορθώστε τη συμφωνία γένους: «Ένα συγκρατημένο δέος περιβάλλει τη γνώριμη μορφή».\",\"translation_quote\":\"«Μια συγκρατημένη δέος περιβάλλει τη γνώριμη μορφή»\"}],\"findings_complete\":true,\"passed\":true,\"score\":98}",
+    "content_bytes": 1202,
+    "content_evidence_truncated": false,
+    "content_sha256": "d2d9e9c9f85aedd3fd0b6fb9d3fd660409845f760f8a342b10cdbe23dbd85af0",
+    "finish_reason": "stop",
+    "model": "gpt-6-luna",
+    "outcome": "structured_response",
+    "provider_failure": null,
+    "usage": {
+      "completion_tokens": 952,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 671,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 9888,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 8785,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 10840
+    }
+  },
+  "review_attempts": 1,
+  "stage": "review1",
+  "translation_attempts": 1
+}

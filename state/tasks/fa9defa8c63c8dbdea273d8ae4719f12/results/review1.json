@@ -1,0 +1,45 @@
+{
+  "provenance": {
+    "model": "gpt-6-luna",
+    "request_id": "43f7ff06-e010-4246-aa9d-b01d24b5dbbe",
+    "response_id": "chatcmpl-EtMVepA4ZetXbTXEjqLM0BIpSBXnZ",
+    "usage": {
+      "completion_tokens": 745,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 595,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 1766,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 663,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 2511
+    }
+  },
+  "received_at": "2026-12-10T00:56:45+00:00",
+  "result": {
+    "findings": [
+      {
+        "location": "Poème, première strophe, troisième vers",
+        "severity": "minor",
+        "source_quote": "I hear thee sung as mighty in the land,",
+        "suggested_fix": "Je t’entends célébrer comme puissant dans le pays,",
+        "translation_quote": "Je t’entends célébrer comme puissant dans le pays,"
+      },
+      {
+        "location": "Poème, troisième strophe, quatrième vers",
+        "severity": "minor",
+        "source_quote": "Can he have followed far",
+        "suggested_fix": "A-t-il pu aller bien loin",
+        "translation_quote": "A-t-il pu suivre longtemps,"
+      }
+    ],
+    "findings_complete": true,
+    "passed": true,
+    "score": 97
+  }
+}

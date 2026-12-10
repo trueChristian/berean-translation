@@ -1,0 +1,14 @@
+{
+  "findings": [
+    {
+      "location": "Sam’s paragraph beginning « À partir de ce moment… »",
+      "severity": "major",
+      "source_quote": "“If any household be in Christ, it is a new house.”",
+      "suggested_fix": "« Si une famille est en Christ, elle est une maison nouvelle. »",
+      "translation_quote": "« Si quelqu’un est en Christ, il est une nouvelle créature. »"
+    }
+  ],
+  "outcome": "quality_rejection",
+  "reason": null,
+  "stage": "review1"
+}

@@ -1,0 +1,14 @@
+{
+  "findings": [
+    {
+      "location": "Paragraphs 3 and 8",
+      "severity": "minor",
+      "source_quote": "“the natives”; “we did [kill] the missionaries”",
+      "suggested_fix": "Vervang “inboorlinge” in albei plekke met “plaaslike inwoners” om hedendaagse, neutrale Afrikaans te gebruik.",
+      "translation_quote": "“deur die inboorlinge doodgemaak”; “soos ons twintig jaar gelede met die sendelinge gedoen het”"
+    }
+  ],
+  "outcome": "quality_pass",
+  "reason": null,
+  "stage": "review1"
+}

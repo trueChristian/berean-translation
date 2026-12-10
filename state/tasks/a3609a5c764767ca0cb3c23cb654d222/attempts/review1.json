@@ -1,0 +1,32 @@
+{
+  "received_at": "2026-12-10T00:56:12+00:00",
+  "response": {
+    "content": "{\"findings\":[{\"location\":\"HTML, paragraph 6\",\"severity\":\"minor\",\"source_quote\":\"“trying to get a few words in between his many.”\",\"suggested_fix\":\"Replace “mellan hans många invändningar” with “mellan allt han sade” to convey that they were trying to speak between his many words.\",\"translation_quote\":\"“försökte fortfarande få in några ord mellan hans många invändningar”\"},{\"location\":\"HTML, paragraph 11\",\"severity\":\"minor\",\"source_quote\":\"“We don’t usually have an altar call the night of the crusade”\",\"suggested_fix\":\"Use a more idiomatic Swedish term for an altar call, such as “Vi brukar inte ha någon inbjudan att komma fram under väckelsemötets kvällsmöte”.\",\"translation_quote\":\"“Vi brukar inte ha någon altarutlysning på kvällen under väckelsemötet”\"}],\"findings_complete\":true,\"passed\":true,\"score\":97}",
+    "content_bytes": 863,
+    "content_evidence_truncated": false,
+    "content_sha256": "67ca3d39e2b65eb1197a586056c81a8ec8828b7568f7c522103aa0ce9041b4d5",
+    "finish_reason": "stop",
+    "model": "gpt-6-luna",
+    "outcome": "structured_response",
+    "provider_failure": null,
+    "usage": {
+      "completion_tokens": 864,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 641,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 5284,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 4181,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 6148
+    }
+  },
+  "review_attempts": 1,
+  "stage": "review1",
+  "translation_attempts": 1
+}

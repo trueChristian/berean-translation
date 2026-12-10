@@ -1,0 +1,14 @@
+{
+  "findings": [
+    {
+      "location": "Παράγραφος 8",
+      "severity": "minor",
+      "source_quote": "“the Greek term from which husbandry is translated in our common version signifies a cultivated field”",
+      "suggested_fix": "Αντικαταστήστε το «ο ελληνικός όρος που μεταφράζεται «γεωργία» στην κοινή μας μετάφραση» με «ο ελληνικός όρος που στην κοινή μας μετάφραση αποδίδεται ως “γεωργική καλλιέργεια”» ώστε να αποδίδεται η συγκεκριμένη λέξη της μετάφρασης και όχι ο όρος «γεωργία».",
+      "translation_quote": "«ο ελληνικός όρος που μεταφράζεται «γεωργία» στην κοινή μας μετάφραση σημαίνει καλλιεργημένο χωράφι»"
+    }
+  ],
+  "outcome": "quality_pass",
+  "reason": null,
+  "stage": "review1"
+}

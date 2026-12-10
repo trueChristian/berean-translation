@@ -1,0 +1,32 @@
+{
+  "received_at": "2026-12-10T00:56:40+00:00",
+  "response": {
+    "content": "{\"findings\":[{\"location\":\"Первый абзац\",\"severity\":\"major\",\"source_quote\":\"“A wonderful story is told by a Moravian missionary”\",\"suggested_fix\":\"Однажды моравский миссионер рассказал удивительную историю о защите ангелов.\",\"translation_quote\":\"«Одна моравская миссионерка рассказывает удивительную историю о защите ангелов»\"}],\"findings_complete\":true,\"passed\":false,\"score\":93}",
+    "content_bytes": 532,
+    "content_evidence_truncated": false,
+    "content_sha256": "7f73ec8723686c4e559276bba9e9ec07e351493e26afe5cdb053d9bdda7b6e5b",
+    "finish_reason": "stop",
+    "model": "gpt-6-luna",
+    "outcome": "structured_response",
+    "provider_failure": null,
+    "usage": {
+      "completion_tokens": 621,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 512,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 2504,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 1401,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 3125
+    }
+  },
+  "review_attempts": 1,
+  "stage": "review1",
+  "translation_attempts": 1
+}

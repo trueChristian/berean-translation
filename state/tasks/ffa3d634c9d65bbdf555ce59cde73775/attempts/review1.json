@@ -1,0 +1,32 @@
+{
+  "received_at": "2026-12-10T00:56:48+00:00",
+  "response": {
+    "content": "{\"findings\":[{\"location\":\"Self Control, Proverbs 25:28 quotation\",\"severity\":\"major\",\"source_quote\":\"“He that hath no rule over his own spirit is like a city that is broken down, and without walls.”\",\"suggested_fix\":\"“जो अपने मन पर काबू नहीं रखता, वह उस नगर के समान है जिसकी शहरपनाह ढा दी गई हो और जिसकी शहरपनाह न हो।”\",\"translation_quote\":\"“जो अपने मन पर काबू नहीं रखता, वह उस नगर के समान है जिसकी शहरपनाह ढा दी गई हो और जिसके फाटक न हों।”\"},{\"location\":\"Attribution paragraph, final paragraph before “God bless you as you teach!”\",\"severity\":\"major\",\"source_quote\":\"--The Editors\",\"suggested_fix\":\"--संपादकगण\",\"translation_quote\":\"--संपादक\"}],\"findings_complete\":true,\"passed\":false,\"score\":91}",
+    "content_bytes": 1036,
+    "content_evidence_truncated": false,
+    "content_sha256": "91db71fc611a219dfe1842733020ee53745e817412b96f1fe339e8fe764c7f2e",
+    "finish_reason": "stop",
+    "model": "gpt-6-luna",
+    "outcome": "structured_response",
+    "provider_failure": null,
+    "usage": {
+      "completion_tokens": 484,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 280,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 4908,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 3805,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 5392
+    }
+  },
+  "review_attempts": 1,
+  "stage": "review1",
+  "translation_attempts": 1
+}

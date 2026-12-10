@@ -1,0 +1,45 @@
+{
+  "provenance": {
+    "model": "gpt-6-luna",
+    "request_id": "5d4f72dc-c711-40af-ab8a-0f761379471e",
+    "response_id": "chatcmpl-EtMUmPRQw5ReXxRTI9bzjlxGcc16D",
+    "usage": {
+      "completion_tokens": 1000,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 787,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 9785,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 8682,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 10785
+    }
+  },
+  "received_at": "2026-12-10T00:56:08+00:00",
+  "result": {
+    "findings": [
+      {
+        "location": "Paragraph beginning “We must recognize…”",
+        "severity": "major",
+        "source_quote": "“The most conservative Plain churches in America, with the most stringent simple living ideals”",
+        "suggested_fix": "Replace « Églises traditionalistes » with « Églises de tradition simple » to retain the source’s identification of these Plain churches rather than recasting them simply as traditionalist.",
+        "translation_quote": "« Les Églises traditionalistes les plus conservatrices d’Amérique, avec leurs idéaux de vie simple les plus stricts »"
+      },
+      {
+        "location": "Paragraph beginning “How did it happen…”",
+        "severity": "major",
+        "source_quote": "“many Plain groups of the past”",
+        "suggested_fix": "Replace « groupes traditionalistes » with « groupes de tradition simple » to preserve the source’s reference to Plain groups.",
+        "translation_quote": "« de nombreux groupes traditionalistes du passé »"
+      }
+    ],
+    "findings_complete": true,
+    "passed": false,
+    "score": 93
+  }
+}

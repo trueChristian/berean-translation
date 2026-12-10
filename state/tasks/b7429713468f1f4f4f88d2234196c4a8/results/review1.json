@@ -1,0 +1,38 @@
+{
+  "provenance": {
+    "model": "gpt-6-luna",
+    "request_id": "cf72fbf6-3fd0-4464-9e9f-e79daec18553",
+    "response_id": "chatcmpl-EtMUtUEY2KStt8JZYArbxyxIoTnL8",
+    "usage": {
+      "completion_tokens": 758,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 643,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 4103,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 3000,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 4861
+    }
+  },
+  "received_at": "2026-12-10T00:56:19+00:00",
+  "result": {
+    "findings": [
+      {
+        "location": "Paragraf 3, kutipan John Wesley",
+        "severity": "major",
+        "source_quote": "“I am with a church whose conversation is in heaven”",
+        "suggested_fix": "“Aku berada bersama sebuah gereja yang kehidupannya tertuju ke surga”",
+        "translation_quote": "“Aku berada bersama sebuah gereja yang percakapannya tertuju ke surga”"
+      }
+    ],
+    "findings_complete": true,
+    "passed": false,
+    "score": 96
+  }
+}

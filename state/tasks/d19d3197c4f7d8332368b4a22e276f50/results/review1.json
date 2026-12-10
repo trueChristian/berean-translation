@@ -1,0 +1,38 @@
+{
+  "provenance": {
+    "model": "gpt-6-luna",
+    "request_id": "3023bc80-e708-461a-bb26-1dae71eebc67",
+    "response_id": "chatcmpl-EtMUasBQLS9ZCvn3HZK4gvIcThau3",
+    "usage": {
+      "completion_tokens": 596,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 476,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 2819,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 1716,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 3415
+    }
+  },
+  "received_at": "2026-12-10T00:56:29+00:00",
+  "result": {
+    "findings": [
+      {
+        "location": "HTML, penúltimo poema, terceiro verso",
+        "severity": "major",
+        "source_quote": "So now I choose to waste my life for Christ to gain, this world deny.",
+        "suggested_fix": "Por isso, agora escolho desperdiçar a minha vida para que Cristo ganhe, e negar este mundo.",
+        "translation_quote": "Por isso, agora escolho desperdiçar a minha vida para ganhar Cristo e negar este mundo."
+      }
+    ],
+    "findings_complete": true,
+    "passed": false,
+    "score": 93
+  }
+}

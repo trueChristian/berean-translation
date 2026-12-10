@@ -1,0 +1,32 @@
+{
+  "received_at": "2026-12-10T00:56:45+00:00",
+  "response": {
+    "content": "{\"findings\":[{\"location\":\"第3段，关于金岑多夫恢复团体合一的句子\",\"severity\":\"major\",\"source_quote\":\"In the power of God’s Spirit he succeeded in restoring order and in binding them together in the power and devotion of Jesus Christ and of love to each other.\",\"suggested_fix\":\"靠着上帝圣灵的能力，他成功恢复秩序，使他们在耶稣基督的能力中，并以对基督的委身和彼此相爱的心，重新团结起来。\",\"translation_quote\":\"靠着上帝圣灵的能力，他成功恢复秩序，使他们在耶稣基督的能力与爱中团结起来。爱基督，也彼此相爱。\"}],\"findings_complete\":true,\"passed\":false,\"score\":93}",
+    "content_bytes": 678,
+    "content_evidence_truncated": false,
+    "content_sha256": "d415559f1c6f64bbee522aa8e83aaad85c153a727e3d8d1fc21e3ebe7c48be8e",
+    "finish_reason": "stop",
+    "model": "gpt-6-luna",
+    "outcome": "structured_response",
+    "provider_failure": null,
+    "usage": {
+      "completion_tokens": 690,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 501,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 4037,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 0,
+        "cached_tokens": 0
+      },
+      "total_tokens": 4727
+    }
+  },
+  "review_attempts": 1,
+  "stage": "review1",
+  "translation_attempts": 1
+}

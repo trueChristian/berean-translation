@@ -1,0 +1,21 @@
+{
+  "findings": [
+    {
+      "location": "Paragraph 3",
+      "severity": "minor",
+      "source_quote": "A rough manner obliterates the obligation conferred",
+      "suggested_fix": "En røff væremåte visker ut den takknemligheten som en slik tjeneste skaper.",
+      "translation_quote": "En røff væremåte visker ut den takknemligheten som gjerningen burde vekke"
+    },
+    {
+      "location": "Subtitle",
+      "severity": "minor",
+      "source_quote": "Be ye kind one to another.",
+      "suggested_fix": "Vær vennlige mot hverandre.",
+      "translation_quote": "Vær gode mot hverandre."
+    }
+  ],
+  "outcome": "quality_pass",
+  "reason": null,
+  "stage": "review1"
+}

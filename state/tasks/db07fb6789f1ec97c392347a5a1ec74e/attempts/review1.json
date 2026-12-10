@@ -1,0 +1,32 @@
+{
+  "received_at": "2026-12-10T00:56:32+00:00",
+  "response": {
+    "content": "{\"findings\":[{\"location\":\"Letter from Michigan, paragraph beginning “חיי התפילה שלנו”\",\"severity\":\"major\",\"source_quote\":\"“what it is to travail in prayer”\",\"suggested_fix\":\"Replace “להיאנח בתפילה” with “להיאבק בתפילה” or “להתייסר בתפילה” to convey the intense, laborious struggle described in the source.\",\"translation_quote\":\"“מה פירוש הדבר להיאנח בתפילה”\"},{\"location\":\"Letter from Texas, paragraph beginning “אלוהים מכונן”\",\"severity\":\"minor\",\"source_quote\":\"“in our dayroom”\",\"suggested_fix\":\"Replace “בחדר היום שלנו” with “בחדר המשותף שלנו” to refer idiomatically to the shared room in a prison.\",\"translation_quote\":\"“בחדר היום שלנו”\"}],\"findings_complete\":true,\"passed\":false,\"score\":91}",
+    "content_bytes": 861,
+    "content_evidence_truncated": false,
+    "content_sha256": "4ade2360c02bdffa74db71124448b844ee649d986ce82ca46f602b7fd812f9da",
+    "finish_reason": "stop",
+    "model": "gpt-6-luna",
+    "outcome": "structured_response",
+    "provider_failure": null,
+    "usage": {
+      "completion_tokens": 799,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 590,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 4853,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 3750,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 5652
+    }
+  },
+  "review_attempts": 1,
+  "stage": "review1",
+  "translation_attempts": 1
+}

@@ -5,7 +5,6 @@
   "autonomous_recovery": false,
   "base_html_sha256": null,
   "base_metadata_sha256": null,
-  "batch": "b94d426d744e49f5b4aac62ce859ad90",
   "campaign": "auto-6d2c6dce4c5f91c1c06dcdf49200bf3063f29e1ff859831c1107407ad24eac27",
   "created_at": "2026-12-04T11:20:39+00:00",
   "events": [
@@ -28,10 +27,46 @@
         },
         "total_tokens": 4953
       }
+    },
+    {
+      "model": "gpt-6-luna",
+      "stage": "review1",
+      "usage": {
+        "completion_tokens": 850,
+        "completion_tokens_details": {
+          "accepted_prediction_tokens": 0,
+          "audio_tokens": 0,
+          "reasoning_tokens": 629,
+          "rejected_prediction_tokens": 0
+        },
+        "prompt_tokens": 5307,
+        "prompt_tokens_details": {
+          "audio_tokens": 0,
+          "cache_write_tokens": 4204,
+          "cached_tokens": 1100
+        },
+        "total_tokens": 6157
+      }
     }
   ],
   "failure_kind": "structured_response",
-  "findings": [],
+  "findings": [
+    {
+      "location": "Alinea 3, citaat van de achterflap",
+      "severity": "minor",
+      "source_quote": "“True Christianity, says the Apostle John, has certain hallmarks”",
+      "suggested_fix": "‘Het ware christendom vertoont, zegt de apostel Johannes, bepaalde kenmerken’",
+      "translation_quote": "‘Ware christenen, zegt de apostel Johannes, vertonen bepaalde kenmerken’"
+    },
+    {
+      "location": "Alinea 11",
+      "severity": "minor",
+      "source_quote": "“how many ‘would-be’ Christians have died in miscarriages at the very moment of their conversions”",
+      "suggested_fix": "“hoeveel ‘aspirant-christenen’ op het moment van hun bekering zijn gestorven aan een mislukte bekering”",
+      "translation_quote": "“hoeveel ‘aspirant-christenen’ zijn gestorven aan miskramen op het moment van hun bekering”"
+    }
+  ],
+  "finished_at": "2026-12-10T00:56:05+00:00",
   "id": "9159516f200c6acc486c27971080d223",
   "issue_id": "535e096a-7dbd-4c94-9d0b-76b121c8bed1",
   "language": "nld",
@@ -120,9 +155,11 @@
     }
   },
   "protected": false,
+  "quality_score": 98,
   "rejection_reason": "Audit the full candidate against the authoritative English and substantiate each finding",
   "review_attempts": 1,
   "review_model": "gpt-6-luna",
+  "review_model_actual": "gpt-6-luna",
   "source_snapshot": "state/sources/e1aa48114178127893989d4aaa3ee616a859937b962200617304ce8cdb5e02d3.json",
   "stage": "review1",
   "stage_budget": {
@@ -138,7 +175,7 @@
     "total_reserved_usd": 0.088154,
     "version": 1
   },
-  "status": "in_batch",
+  "status": "complete",
   "translation_attempts": 1,
   "translation_key": "b19f6d80c8df7cc8dd97088809f5cbd43d1f806af11311db9446d06dd1a6c31a",
   "translation_model_actual": "gpt-6-luna"

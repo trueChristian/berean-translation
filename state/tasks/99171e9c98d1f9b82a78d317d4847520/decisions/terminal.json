@@ -1,0 +1,21 @@
+{
+  "findings": [
+    {
+      "location": "HTML paragraph beginning “اگر ہم ان کے ساتھ گہری قربت برقرار رکھنا چاہتے ہیں”",
+      "severity": "minor",
+      "source_quote": "“making sure that you do not cause the child to withdraw his confidence”",
+      "suggested_fix": "“اور خیال رکھیں کہ آپ کے رویّے سے بچے کا اعتماد نہ اٹھے۔”",
+      "translation_quote": "“اور یقینی بنائیں کہ آپ بچے کو اپنا اعتماد واپس لینے پر مجبور نہ کریں۔”"
+    },
+    {
+      "location": "HTML final paragraph, quoted passage",
+      "severity": "minor",
+      "source_quote": "“I would sacrifice almost everything else, for a time”",
+      "suggested_fix": "“میں کچھ وقت کے لیے تقریباً باقی ہر چیز قربان کر دوں گا”",
+      "translation_quote": "“کچھ وقت کے لیے تقریباً ہر دوسری چیز قربان کر کے”"
+    }
+  ],
+  "outcome": "complete",
+  "reason": null,
+  "stage": "terminal"
+}

@@ -1,0 +1,38 @@
+{
+  "provenance": {
+    "model": "gpt-6-luna",
+    "request_id": "3860c73f-525a-4cab-90df-8f9aa3d2a885",
+    "response_id": "chatcmpl-EtMUT0mftHxZjmJ1jwCWtdr6zSvYh",
+    "usage": {
+      "completion_tokens": 631,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 501,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 4350,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 3247,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 4981
+    }
+  },
+  "received_at": "2026-12-10T00:56:24+00:00",
+  "result": {
+    "findings": [
+      {
+        "location": "HTML 본문, 논란 이후 두 사람이 모임을 그만두는 대목",
+        "severity": "minor",
+        "source_quote": "“decided they could no longer meet on Friday mornings for their special prayer meetings”",
+        "suggested_fix": "“더 이상 금요일 아침 특별 기도 모임을 계속할 수 없다고 결정했습니다.”",
+        "translation_quote": "“더 이상 금요일 아침 특별 기도 모임에 참석할 수 없다고 판단했습니다.”"
+      }
+    ],
+    "findings_complete": true,
+    "passed": true,
+    "score": 98
+  }
+}

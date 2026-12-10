@@ -1,0 +1,32 @@
+{
+  "received_at": "2026-12-10T00:56:13+00:00",
+  "response": {
+    "content": "{\"findings\":[{\"location\":\"第四部分，编者关于圣经译本的答复\",\"severity\":\"major\",\"source_quote\":\"Occasionally a verse may slip by that is not, because we draw from a lot of different authors, but we try to find them and change them.\",\"suggested_fix\":\"偶尔也可能混入并非出自《钦定版圣经》的经文，因为我们引用了许多不同作者的作品；不过我们会尽力找出这些经文并加以改正。\",\"translation_quote\":\"偶尔可能会有一节经文漏改，因为我们引用许多不同作者的作品；不过我们会尽力找出并改正。\"}],\"findings_complete\":true,\"passed\":false,\"score\":94}",
+    "content_bytes": 643,
+    "content_evidence_truncated": false,
+    "content_sha256": "a4259ffa114d2a8b55df44cab7cb7fb9341b8da5d75f7c6cf8ac5dffa44969b9",
+    "finish_reason": "stop",
+    "model": "gpt-6-luna",
+    "outcome": "structured_response",
+    "provider_failure": null,
+    "usage": {
+      "completion_tokens": 958,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 778,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 6637,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 5534,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 7595
+    }
+  },
+  "review_attempts": 1,
+  "stage": "review1",
+  "translation_attempts": 1
+}

@@ -1,0 +1,21 @@
+{
+  "findings": [
+    {
+      "location": "Paragraphs 5–6",
+      "severity": "major",
+      "source_quote": "“Go to the barn, father” / “Going to the barn”",
+      "suggested_fix": "Replace “اصطبل” with “گودام” in both places to preserve the source’s location.",
+      "translation_quote": "“ابو، اصطبل میں جائیں” / “اصطبل میں جا کر”"
+    },
+    {
+      "location": "Paragraph 3",
+      "severity": "minor",
+      "source_quote": "“at two o’clock”",
+      "suggested_fix": "Remove “رات” so the translation preserves the source’s unqualified time: “دو بجے”.",
+      "translation_quote": "“رات دو بجے”"
+    }
+  ],
+  "outcome": "quality_rejection",
+  "reason": null,
+  "stage": "review1"
+}

@@ -1,0 +1,66 @@
+{
+  "provenance": {
+    "model": "gpt-6-luna",
+    "request_id": "1db5fe31-c393-4818-afbf-7eec41248c07",
+    "response_id": "chatcmpl-EtMUYSMcPNm32vLIDvCtR5T2mTDgO",
+    "usage": {
+      "completion_tokens": 742,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 0,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 4818,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 3715,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 5560
+    }
+  },
+  "received_at": "2026-12-10T00:56:43+00:00",
+  "result": {
+    "findings": [
+      {
+        "location": "Første brev, avsnitt 2",
+        "severity": "major",
+        "source_quote": "“The Lord did exceeding abundantly above all that we could ask or think, & has given us the privilege to begin interceding together.”",
+        "suggested_fix": "Erstatt «Herren gjorde langt mer enn alt det vi kunne be om eller tenke oss» med «Herren gjorde uendelig mye mer enn alt vi kunne be om eller forstå», eller tilsvarende som ivaretar betydningen av «exceeding abundantly».",
+        "translation_quote": "«Herren gjorde langt mer enn alt det vi kunne be om eller tenke oss»"
+      },
+      {
+        "location": "Første brev, avsnitt 2",
+        "severity": "major",
+        "source_quote": "“The first week we were home not a night went by but that all of us youth were gathered before the throne pouring our hearts out to the Lord in prayer (and other times too during the day). Prayer for those in authority over us, prayer for laborers for the harvest fields of God, & intercession for the unreached multitudes of the world.”",
+        "suggested_fix": "Legg inn bønneleddet som mangler før setningen om dem som har myndighet: «Vi ba for dem som har myndighet over oss …»; sørg også for at «unreached multitudes» gjengis som de mange menneskene i verden som ennå ikke er nådd med evangeliet, ikke bare «verdens store folkemengder som ennå ikke er nådd».",
+        "translation_quote": "«Vi ba for dem som har myndighet over oss, for arbeidere til Guds høstmarker og gikk i forbønn for verdens store folkemengder som ennå ikke er nådd.»"
+      },
+      {
+        "location": "Første brev, avsnitt 3",
+        "severity": "major",
+        "source_quote": "“As we have been before Him our own undoneness has become so evident.”",
+        "suggested_fix": "Erstatt «Når vi har stått for ham, har det blitt så tydelig hvor utilstrekkelige vi selv er» med «Når vi har vært for ham, har det blitt så tydelig hvor sønderbrutte vi selv er» eller en tilsvarende formulering som bevarer betydningen av «undoneness» i sammenhengen.",
+        "translation_quote": "«Når vi har stått for ham, har det blitt så tydelig hvor utilstrekkelige vi selv er.»"
+      },
+      {
+        "location": "Tredje brev, avsnitt 2",
+        "severity": "major",
+        "source_quote": "“God is establishing a body of believers in our dayroom”",
+        "suggested_fix": "Oversett «dayroom» som et oppholdsrom/fellesrom, ikke et «dagrom»: «Gud grunnlegger et fellesskap av troende i fellesrommet vårt …»",
+        "translation_quote": "«Gud grunnlegger en gruppe troende i dagrommet vårt»"
+      },
+      {
+        "location": "Fjerde brev, avsnitt 2",
+        "severity": "major",
+        "source_quote": "“I also covet your prayers.”",
+        "suggested_fix": "Erstatt «Jeg ber dere også inderlig om å be for meg» med «Jeg ber også om forbønn fra dere»; kilden uttrykker et ønske om deres bønner, ikke en bønn om at de skal be for ham.",
+        "translation_quote": "«Jeg ber dere også inderlig om å be for meg.»"
+      }
+    ],
+    "findings_complete": true,
+    "passed": false,
+    "score": 87
+  }
+}

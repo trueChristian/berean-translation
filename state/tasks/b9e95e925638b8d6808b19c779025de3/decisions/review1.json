@@ -1,0 +1,21 @@
+{
+  "findings": [
+    {
+      "location": "Opening Scripture quotation",
+      "severity": "major",
+      "source_quote": "“Believe on the Lord Jesus Christ, and thou shalt be saved, and thy house.” Acts 16:31",
+      "suggested_fix": "“Glo in die Here Jesus Christus, en jy sal gered word, jy en jou huisgesin.” Handelinge 16:31",
+      "translation_quote": "“Glo in die Here Jesus, en jy sal gered word, jy en jou huisgesin.” Handelinge 16:31"
+    },
+    {
+      "location": "Sam’s paragraph beginning “From that moment everything has been different”",
+      "severity": "major",
+      "source_quote": "“If any household be in Christ, it is a new house.”",
+      "suggested_fix": "“As enige huisgesin in Christus is, is dit ’n nuwe huis.”",
+      "translation_quote": "“As iemand in Christus is, is hy ’n nuwe skepping.”"
+    }
+  ],
+  "outcome": "quality_rejection",
+  "reason": null,
+  "stage": "review1"
+}

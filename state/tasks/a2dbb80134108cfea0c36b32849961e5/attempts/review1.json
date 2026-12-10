@@ -1,0 +1,32 @@
+{
+  "received_at": "2026-12-10T00:56:12+00:00",
+  "response": {
+    "content": "{\"findings\":[{\"location\":\"Poem “Kama Tawi Chipukizi,” opening line\",\"severity\":\"minor\",\"source_quote\":\"We, the youth who shock you so,\",\"suggested_fix\":\"Sisi vijana tunaowashangaza sana,\",\"translation_quote\":\"Sisi vijana mnaotushangaa sana,\"}],\"findings_complete\":true,\"passed\":true,\"score\":97}",
+    "content_bytes": 298,
+    "content_evidence_truncated": false,
+    "content_sha256": "6426fd08b48cff86862271ff1dacba7e7993a226e833bce1ba601af28c883344",
+    "finish_reason": "stop",
+    "model": "gpt-6-luna",
+    "outcome": "structured_response",
+    "provider_failure": null,
+    "usage": {
+      "completion_tokens": 993,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 892,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 6823,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 5720,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 7816
+    }
+  },
+  "review_attempts": 1,
+  "stage": "review1",
+  "translation_attempts": 1
+}

@@ -5,7 +5,6 @@
   "autonomous_recovery": false,
   "base_html_sha256": null,
   "base_metadata_sha256": null,
-  "batch": "b94d426d744e49f5b4aac62ce859ad90",
   "campaign": "auto-6d2c6dce4c5f91c1c06dcdf49200bf3063f29e1ff859831c1107407ad24eac27",
   "created_at": "2026-12-04T11:20:40+00:00",
   "events": [
@@ -28,10 +27,46 @@
         },
         "total_tokens": 3831
       }
+    },
+    {
+      "model": "gpt-6-luna",
+      "stage": "review1",
+      "usage": {
+        "completion_tokens": 726,
+        "completion_tokens_details": {
+          "accepted_prediction_tokens": 0,
+          "audio_tokens": 0,
+          "reasoning_tokens": 512,
+          "rejected_prediction_tokens": 0
+        },
+        "prompt_tokens": 4140,
+        "prompt_tokens_details": {
+          "audio_tokens": 0,
+          "cache_write_tokens": 3037,
+          "cached_tokens": 1100
+        },
+        "total_tokens": 4866
+      }
     }
   ],
   "failure_kind": "structured_response",
-  "findings": [],
+  "findings": [
+    {
+      "location": "HTML, paragraph beginning « Trois hommes commencèrent… »",
+      "severity": "minor",
+      "source_quote": "“to see his hand stir the lives of those around them”",
+      "suggested_fix": "Remplacer « bouleverser la vie » par « agir dans la vie » pour éviter l’idée de bouleversement ou de perturbation.",
+      "translation_quote": "« voir sa main bouleverser la vie de ceux qui les entouraient »"
+    },
+    {
+      "location": "HTML, paragraphe beginning « Bientôt, le groupe compta quatre hommes… »",
+      "severity": "minor",
+      "source_quote": "“each one desperate to see God move”",
+      "suggested_fix": "Remplacer « chacun désespérant de voir Dieu agir » par « chacun brûlant de voir Dieu agir » ou « chacun aspirant ardemment à voir Dieu agir ».",
+      "translation_quote": "« chacun désespérant de voir Dieu agir »"
+    }
+  ],
+  "finished_at": "2026-12-10T00:56:39+00:00",
   "id": "ed76a916a8a391f7e715ba05ce1ff360",
   "issue_id": "5506718d-515a-46be-9107-b916f8f90710",
   "language": "fra",
@@ -120,9 +155,11 @@
     }
   },
   "protected": false,
+  "quality_score": 97,
   "rejection_reason": "Audit the full candidate against the authoritative English and substantiate each finding",
   "review_attempts": 1,
   "review_model": "gpt-6-luna",
+  "review_model_actual": "gpt-6-luna",
   "source_snapshot": "state/sources/3c2ea420d2f238d57f482d74d88ee771a74489de806554b462bb7faf18b9d08d.json",
   "stage": "review1",
   "stage_budget": {
@@ -138,7 +175,7 @@
     "total_reserved_usd": 0.087289,
     "version": 1
   },
-  "status": "in_batch",
+  "status": "complete",
   "translation_attempts": 1,
   "translation_key": "1a916451349f4ede066f434d90b08616195aa708576253930b5965fb6a1f5162",
   "translation_model_actual": "gpt-6-luna"

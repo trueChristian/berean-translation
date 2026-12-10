@@ -1,0 +1,38 @@
+{
+  "provenance": {
+    "model": "gpt-6-luna",
+    "request_id": "c6d331b6-3651-4e50-acf3-584be2c8d8af",
+    "response_id": "chatcmpl-EtMVMyATAh786xKuxh6e798G05kGG",
+    "usage": {
+      "completion_tokens": 924,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 780,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 5207,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 4104,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 6131
+    }
+  },
+  "received_at": "2026-12-10T00:56:18+00:00",
+  "result": {
+    "findings": [
+      {
+        "location": "Artikelns fjärde stycke, citatet ur Efesierbrevet 2:11–22",
+        "severity": "major",
+        "source_quote": "they that ‘once were far off’ from God, ‘had been made nigh’",
+        "suggested_fix": "Ändra till exempelvis: ”de som ’en gång var långt borta’ från Gud ’hade förts nära’”.",
+        "translation_quote": "de som ’en gång var långt borta’ från Gud ’kommit nära’"
+      }
+    ],
+    "findings_complete": true,
+    "passed": false,
+    "score": 94
+  }
+}

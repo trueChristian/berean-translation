@@ -1,0 +1,52 @@
+{
+  "provenance": {
+    "model": "gpt-6-luna",
+    "request_id": "bb3ba1e7-38ab-4406-a903-b7b10dd9d9bb",
+    "response_id": "chatcmpl-EtMUX19UsYDzt8oNt07t1scH2DL7Q",
+    "usage": {
+      "completion_tokens": 807,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 512,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 12423,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 11320,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 13230
+    }
+  },
+  "received_at": "2026-12-10T00:56:26+00:00",
+  "result": {
+    "findings": [
+      {
+        "location": "본문, 가정 예배 단락",
+        "severity": "major",
+        "source_quote": "“He was training a servant who would not touch the glory.”",
+        "suggested_fix": "“하나님께서는 영광을 취하지 않을 종을 훈련하고 계셨습니다.”",
+        "translation_quote": "“하나님께 영광을 돌리지 않을 종을 훈련하고 계셨습니다.”"
+      },
+      {
+        "location": "본문, 실천하는 의로움 목록 5항",
+        "severity": "major",
+        "source_quote": "“The neighbors did not owe them anything because God was in control.”",
+        "suggested_fix": "“하나님께서 주관하시므로 이웃이 그들에게 무엇을 빚진 것은 아니었습니다.”",
+        "translation_quote": "“하나님께서 주관하시므로 이웃에게 빚진 것은 없었습니다.”"
+      },
+      {
+        "location": "본문, 가난의 훈련 목록 2항",
+        "severity": "minor",
+        "source_quote": "“They did without most of the time during the early years after Father died.”",
+        "suggested_fix": "“아버지가 세상을 떠난 뒤 초기에는 대부분의 시간을 필요한 것 없이 지냈습니다.”",
+        "translation_quote": "“아버지가 세상을 떠난 뒤 초기에는 대부분의 경우 없이 지냈습니다.”"
+      }
+    ],
+    "findings_complete": true,
+    "passed": false,
+    "score": 91
+  }
+}

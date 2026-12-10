@@ -1,0 +1,38 @@
+{
+  "provenance": {
+    "model": "gpt-6-luna",
+    "request_id": "9790ad01-6a1f-40b0-8286-d6c63fc24ead",
+    "response_id": "chatcmpl-EtMVRrOvjtoEljJ17xNRZ9KQyPDeD",
+    "usage": {
+      "completion_tokens": 884,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 671,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 3132,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 2029,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 4016
+    }
+  },
+  "received_at": "2026-12-10T00:56:41+00:00",
+  "result": {
+    "findings": [
+      {
+        "location": "HTML, opening bold paragraph",
+        "severity": "minor",
+        "source_quote": "“a free flow of edification, inspiration and burden from us to you, and you to us”",
+        "suggested_fix": "Replace «προβληματισμών» with wording conveying shared spiritual burdens, such as «πνευματικών βαρών»: «μια ελεύθερη ροή πνευματικής οικοδομής, έμπνευσης και πνευματικών βαρών, από εμάς προς εσάς και από εσάς προς εμάς»",
+        "translation_quote": "«μια ελεύθερη ροή πνευματικής οικοδομής, έμπνευσης και προβληματισμών, από εμάς προς εσάς και από εσάς προς εμάς»"
+      }
+    ],
+    "findings_complete": true,
+    "passed": true,
+    "score": 98
+  }
+}

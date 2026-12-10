@@ -1,0 +1,38 @@
+{
+  "provenance": {
+    "model": "gpt-6-luna",
+    "request_id": "cd7c591c-b344-4d5e-b068-a1057879fad4",
+    "response_id": "chatcmpl-EtMUhkmlRmaAEQBx0NzKEuzPldYo8",
+    "usage": {
+      "completion_tokens": 636,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 512,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 20202,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 19099,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 20838
+    }
+  },
+  "received_at": "2026-12-10T00:56:19+00:00",
+  "result": {
+    "findings": [
+      {
+        "location": "Absatz vor dem Abschiedsbrief",
+        "severity": "major",
+        "source_quote": "Michael wanted his farewell letter to the Reformers to be clear and yet as unnecessarily offensive as possible.",
+        "suggested_fix": "Michael wollte seinen Abschiedsbrief an die Reformatoren klar und zugleich so unnötig verletzend wie möglich formulieren.",
+        "translation_quote": "Michael wollte seinen Abschiedsbrief an die Reformatoren klar und zugleich so wenig verletzend wie möglich formulieren."
+      }
+    ],
+    "findings_complete": true,
+    "passed": false,
+    "score": 94
+  }
+}

@@ -5,7 +5,6 @@
   "autonomous_recovery": false,
   "base_html_sha256": null,
   "base_metadata_sha256": null,
-  "batch": "b94d426d744e49f5b4aac62ce859ad90",
   "campaign": "auto-6d2c6dce4c5f91c1c06dcdf49200bf3063f29e1ff859831c1107407ad24eac27",
   "created_at": "2026-12-04T11:20:39+00:00",
   "events": [
@@ -28,10 +27,45 @@
         },
         "total_tokens": 4388
       }
+    },
+    {
+      "model": "gpt-6-luna",
+      "stage": "review1",
+      "usage": {
+        "completion_tokens": 824,
+        "completion_tokens_details": {
+          "accepted_prediction_tokens": 0,
+          "audio_tokens": 0,
+          "reasoning_tokens": 602,
+          "rejected_prediction_tokens": 0
+        },
+        "prompt_tokens": 4742,
+        "prompt_tokens_details": {
+          "audio_tokens": 0,
+          "cache_write_tokens": 3639,
+          "cached_tokens": 1100
+        },
+        "total_tokens": 5566
+      }
     }
   ],
   "failure_kind": "structured_response",
-  "findings": [],
+  "findings": [
+    {
+      "location": "Paragraph beginning “Gott gründet in unserer Wohneinheit …”",
+      "severity": "major",
+      "source_quote": "“God is establishing a body of believers in our dayroom”",
+      "suggested_fix": "Replace „in unserer Wohneinheit“ with „in unserem Gemeinschaftsraum“ to preserve the specific location.",
+      "translation_quote": "“Gott gründet in unserer Wohneinheit eine Gemeinschaft von Gläubigen”"
+    },
+    {
+      "location": "Paragraph beginning “Als wir vor ihm gewesen sind …”",
+      "severity": "major",
+      "source_quote": "“our own undoneness has become so evident”",
+      "suggested_fix": "Replace „unser eigenes völliges Versagen“ with „unsere eigene Zerbrochenheit“ to convey the sense of becoming deeply aware of their undone state before God, rather than total failure.",
+      "translation_quote": "“ist uns unser eigenes völliges Versagen immer deutlicher geworden”"
+    }
+  ],
   "id": "da36105065179fab949bf5d98f5d0149",
   "issue_id": "535e096a-7dbd-4c94-9d0b-76b121c8bed1",
   "language": "deu",
@@ -120,11 +154,13 @@
     }
   },
   "protected": false,
+  "quality_score": 93,
   "rejection_reason": "Audit the full candidate against the authoritative English and substantiate each finding",
   "review_attempts": 1,
   "review_model": "gpt-6-luna",
+  "review_model_actual": "gpt-6-luna",
   "source_snapshot": "state/sources/885e2a88177a8fd11f602aaaf7c64b5b874f60077e07b8fed3fd953410824bad.json",
-  "stage": "review1",
+  "stage": "correct",
   "stage_budget": {
     "initial_stage": "translate",
     "max_candidate_bytes": 120000,
@@ -138,7 +174,7 @@
     "total_reserved_usd": 0.087661,
     "version": 1
   },
-  "status": "in_batch",
+  "status": "queued",
   "translation_attempts": 1,
   "translation_key": "3d387c69dcc8afbb21ccab49ccee09dcf963f53ed2bd5ae63bfbcc6187e59021",
   "translation_model_actual": "gpt-6-luna"

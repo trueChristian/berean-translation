@@ -1,0 +1,14 @@
+{
+  "findings": [
+    {
+      "location": "Первый абзац, цитата Ис. 51:3",
+      "severity": "major",
+      "source_quote": "“and he will make her wilderness like Eden, and her desert like the garden of the Lord”",
+      "suggested_fix": "«и сделает пустыню ее подобной Эдему, а степь ее — саду Господа»",
+      "translation_quote": "«и сделает пустыни его, как сад, и степь его, как сад Господа»"
+    }
+  ],
+  "outcome": "quality_rejection",
+  "reason": null,
+  "stage": "review1"
+}

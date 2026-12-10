@@ -5,7 +5,6 @@
   "autonomous_recovery": false,
   "base_html_sha256": null,
   "base_metadata_sha256": null,
-  "batch": "b94d426d744e49f5b4aac62ce859ad90",
   "campaign": "auto-6d2c6dce4c5f91c1c06dcdf49200bf3063f29e1ff859831c1107407ad24eac27",
   "created_at": "2026-12-04T11:20:38+00:00",
   "events": [
@@ -28,10 +27,45 @@
         },
         "total_tokens": 9431
       }
+    },
+    {
+      "model": "gpt-6-luna",
+      "stage": "review1",
+      "usage": {
+        "completion_tokens": 1000,
+        "completion_tokens_details": {
+          "accepted_prediction_tokens": 0,
+          "audio_tokens": 0,
+          "reasoning_tokens": 787,
+          "rejected_prediction_tokens": 0
+        },
+        "prompt_tokens": 9785,
+        "prompt_tokens_details": {
+          "audio_tokens": 0,
+          "cache_write_tokens": 8682,
+          "cached_tokens": 1100
+        },
+        "total_tokens": 10785
+      }
     }
   ],
   "failure_kind": "structured_response",
-  "findings": [],
+  "findings": [
+    {
+      "location": "Paragraph beginning “We must recognize…”",
+      "severity": "major",
+      "source_quote": "“The most conservative Plain churches in America, with the most stringent simple living ideals”",
+      "suggested_fix": "Replace « Églises traditionalistes » with « Églises de tradition simple » to retain the source’s identification of these Plain churches rather than recasting them simply as traditionalist.",
+      "translation_quote": "« Les Églises traditionalistes les plus conservatrices d’Amérique, avec leurs idéaux de vie simple les plus stricts »"
+    },
+    {
+      "location": "Paragraph beginning “How did it happen…”",
+      "severity": "major",
+      "source_quote": "“many Plain groups of the past”",
+      "suggested_fix": "Replace « groupes traditionalistes » with « groupes de tradition simple » to preserve the source’s reference to Plain groups.",
+      "translation_quote": "« de nombreux groupes traditionalistes du passé »"
+    }
+  ],
   "id": "992bbfb1ddf42d73957dfaa04dffb6a9",
   "issue_id": "52c67fc6-2d91-51a3-ae55-c8134ad2ed53",
   "language": "fra",
@@ -120,11 +154,13 @@
     }
   },
   "protected": false,
+  "quality_score": 93,
   "rejection_reason": "Audit the full candidate against the authoritative English and substantiate each finding",
   "review_attempts": 1,
   "review_model": "gpt-6-luna",
+  "review_model_actual": "gpt-6-luna",
   "source_snapshot": "state/sources/8d9ccdda612a1f897405cebc192967fc90f9598e97d20632d9e6a2d4701f67b4.json",
-  "stage": "review1",
+  "stage": "correct",
   "stage_budget": {
     "initial_stage": "translate",
     "max_candidate_bytes": 120000,
@@ -138,7 +174,7 @@
     "total_reserved_usd": 0.090588,
     "version": 1
   },
-  "status": "in_batch",
+  "status": "queued",
   "translation_attempts": 1,
   "translation_key": "1e734ed4d4f000526c641ad932d3926ec9251189d5ce6def829f9b6bb6a85122",
   "translation_model_actual": "gpt-6-luna"

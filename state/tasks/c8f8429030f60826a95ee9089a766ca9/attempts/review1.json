@@ -1,0 +1,32 @@
+{
+  "received_at": "2026-12-10T00:56:26+00:00",
+  "response": {
+    "content": "{\"findings\":[{\"location\":\"Practical Righteousness, third list item\",\"severity\":\"major\",\"source_quote\":\"“The wolf was continually at the door”\",\"suggested_fix\":\"«Faren truet stadig» → «Fattigdommen truet stadig»\",\"translation_quote\":\"«Faren truet stadig»\"},{\"location\":\"Practical Righteousness, sixth list item\",\"severity\":\"minor\",\"source_quote\":\"“She taught them the sanctity of a promise.”\",\"suggested_fix\":\"«Hun lærte dem hvor helløftet er» → «Hun lærte dem at løfter er hellige.»\",\"translation_quote\":\"«Hun lærte dem hvor helløftet er.»\"},{\"location\":\"Heading: FAMILY DEVOTIONS\",\"severity\":\"minor\",\"source_quote\":\"“FAMILY DEVOTIONS”\",\"suggested_fix\":\"«FAMILIEANDakter» → «FAMILIEANDAKTER»\",\"translation_quote\":\"«FAMILIEANDakter»\"}],\"findings_complete\":true,\"passed\":false,\"score\":94}",
+    "content_bytes": 828,
+    "content_evidence_truncated": false,
+    "content_sha256": "8b00c8ce227aba807ae24d54b698c8c77d7fdfc6eff31bc3c037cc5a46064eba",
+    "finish_reason": "stop",
+    "model": "gpt-6-luna",
+    "outcome": "structured_response",
+    "provider_failure": null,
+    "usage": {
+      "completion_tokens": 882,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 649,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 11761,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 10658,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 12643
+    }
+  },
+  "review_attempts": 1,
+  "stage": "review1",
+  "translation_attempts": 1
+}

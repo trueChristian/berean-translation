@@ -1,0 +1,38 @@
+{
+  "provenance": {
+    "model": "gpt-6-luna",
+    "request_id": "1fda4ba0-cebb-48e1-b941-26e2dcebab88",
+    "response_id": "chatcmpl-EtMUevg1zsIRroczSJRiZ6TT8snSP",
+    "usage": {
+      "completion_tokens": 544,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 444,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 3144,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 2041,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 3688
+    }
+  },
+  "received_at": "2026-12-10T00:56:06+00:00",
+  "result": {
+    "findings": [
+      {
+        "location": "HTML, paragraph 3",
+        "severity": "major",
+        "source_quote": "A rough manner obliterates the obligation conferred",
+        "suggested_fix": "Tabia ya ukali hufuta faida ya tendo jema lililotendwa",
+        "translation_quote": "Tabia ya ukali hufuta wajibu uliotimizwa"
+      }
+    ],
+    "findings_complete": true,
+    "passed": false,
+    "score": 92
+  }
+}

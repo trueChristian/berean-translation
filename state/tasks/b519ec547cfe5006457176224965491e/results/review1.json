@@ -1,0 +1,38 @@
+{
+  "provenance": {
+    "model": "gpt-6-luna",
+    "request_id": "8fb17a48-b786-4018-9f05-5a5b984f1ad6",
+    "response_id": "chatcmpl-EtMV8oW0rmbDqSwMlWN2l0GIL6lsA",
+    "usage": {
+      "completion_tokens": 1070,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 958,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 5316,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 4213,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 6386
+    }
+  },
+  "received_at": "2026-12-10T00:56:18+00:00",
+  "result": {
+    "findings": [
+      {
+        "location": "Congress statement paragraph",
+        "severity": "major",
+        "source_quote": "“No one religion can irradiate another,” it said",
+        "suggested_fix": "“কোনো ধর্মই অন্য ধর্মকে আলোকিত করতে পারে না,” এতে বলা হয়",
+        "translation_quote": "“কোনো ধর্মই অন্য ধর্মকে মুছে ফেলতে পারে না,” এতে বলা হয়"
+      }
+    ],
+    "findings_complete": true,
+    "passed": false,
+    "score": 92
+  }
+}

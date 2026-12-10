@@ -1,0 +1,32 @@
+{
+  "received_at": "2026-12-10T00:56:13+00:00",
+  "response": {
+    "content": "{\"findings\":[{\"location\":\"HTML paragraph beginning “However, there are no less temptations today”\",\"severity\":\"major\",\"source_quote\":\"“the world we live among gyrates ever faster and faster around self-gratification and the lusts of the flesh”\",\"suggested_fix\":\"Replace “självförverkligande” with “självtillfredsställelse” to convey self-gratification rather than self-actualization.\",\"translation_quote\":\"“världen vi lever mitt ibland snurrar allt snabbare kring självförverkligande och köttets begär”\"},{\"location\":\"Footnote 2\",\"severity\":\"minor\",\"source_quote\":\"“Not concerned with religion or religious matters.”\",\"suggested_fix\":\"Change “inte bekymrad över religion eller religiösa angelägenheter” to “inte intresserad av religion eller religiösa frågor” to convey the cited definition more accurately.\",\"translation_quote\":\"“inte bekymrad över religion eller religiösa angelägenheter”\"},{\"location\":\"HTML paragraph beginning “However, there are no less temptations today”\",\"severity\":\"minor\",\"source_quote\":\"“with the flip of a switch or the touch of a button”\",\"suggested_fix\":\"Distinguish the two actions, for example: “med en knapptryckning eller genom att slå om en strömbrytare”.\",\"translation_quote\":\"“med ett knapptryck eller en knapptryckning”\"}],\"findings_complete\":true,\"passed\":false,\"score\":93}",
+    "content_bytes": 1383,
+    "content_evidence_truncated": false,
+    "content_sha256": "75a7797d1b2b8fe1bea346d2c1e9a0e16494890e77d0394e3327525a89c37050",
+    "finish_reason": "stop",
+    "model": "gpt-6-luna",
+    "outcome": "structured_response",
+    "provider_failure": null,
+    "usage": {
+      "completion_tokens": 928,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 594,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 5440,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 4337,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 6368
+    }
+  },
+  "review_attempts": 1,
+  "stage": "review1",
+  "translation_attempts": 1
+}

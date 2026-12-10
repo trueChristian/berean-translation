@@ -1,0 +1,21 @@
+{
+  "findings": [
+    {
+      "location": "First paragraph",
+      "severity": "minor",
+      "source_quote": "“May God grant us all discerning hearts”",
+      "suggested_fix": "«Må Gud gi oss alle evne til å skjelne»",
+      "translation_quote": "«Må Gud gi oss alle et skjelneevnefullt hjerte»"
+    },
+    {
+      "location": "Paragraph beginning “Helligdommens rektor”",
+      "severity": "minor",
+      "source_quote": "“a universalistic place of vocation”",
+      "suggested_fix": "«et universelt sted for kall»",
+      "translation_quote": "«et universelt kallsted»"
+    }
+  ],
+  "outcome": "complete",
+  "reason": null,
+  "stage": "terminal"
+}

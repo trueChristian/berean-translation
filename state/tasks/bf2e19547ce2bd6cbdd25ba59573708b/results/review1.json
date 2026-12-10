@@ -1,0 +1,45 @@
+{
+  "provenance": {
+    "model": "gpt-6-luna",
+    "request_id": "20e26d07-a816-4c15-a87c-de9689e6f269",
+    "response_id": "chatcmpl-EtMUnCN6AxOaz9AIP2Vwi5aIEvRQH",
+    "usage": {
+      "completion_tokens": 597,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 443,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 8075,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 6972,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 8672
+    }
+  },
+  "received_at": "2026-12-10T00:56:22+00:00",
+  "result": {
+    "findings": [
+      {
+        "location": "Paragraph beginning “Nou voeg ons ’n bietjie rum by die vergelyking.”",
+        "severity": "major",
+        "source_quote": "add some African slaves",
+        "suggested_fix": "En om die hele stelsel te laat werk, voeg ons ’n paar slawe uit Afrika by.",
+        "translation_quote": "voeg ons ’n paar Afrikaanse slawe by."
+      },
+      {
+        "location": "Opening paragraph",
+        "severity": "minor",
+        "source_quote": "Or, perhaps, even lynched.",
+        "suggested_fix": "Of dalk selfs deur ’n skare opgehang.",
+        "translation_quote": "Of dalk selfs opgehang te word."
+      }
+    ],
+    "findings_complete": true,
+    "passed": false,
+    "score": 94
+  }
+}

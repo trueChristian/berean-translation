@@ -1,0 +1,45 @@
+{
+  "provenance": {
+    "model": "gpt-6-luna",
+    "request_id": "0ee9d035-f5c2-4c8d-88cb-bf639e7f4e11",
+    "response_id": "chatcmpl-EtMV5yJ9yANyQBc1W9hcSinzRugUQ",
+    "usage": {
+      "completion_tokens": 869,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 697,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 6929,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 5826,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 7798
+    }
+  },
+  "received_at": "2026-12-10T00:56:43+00:00",
+  "result": {
+    "findings": [
+      {
+        "location": "Article paragraph beginning “Never before had I considered…”",
+        "severity": "major",
+        "source_quote": "“Dorothy and I walked through Roman’s road together”",
+        "suggested_fix": "“Ek en Dorothy het saam die Romeinepad deurgegaan”",
+        "translation_quote": "“Ek en Dorothy het saam deur die Romeinse pad geloop”"
+      },
+      {
+        "location": "Article paragraph beginning “At the start Dorothy was displeased…”",
+        "severity": "minor",
+        "source_quote": "“Surely all teenagers were self-centered”",
+        "suggested_fix": "“Alle tieners was tog selfgesentreerd”",
+        "translation_quote": "“Al tieners was tog selfgesentreerd”"
+      }
+    ],
+    "findings_complete": true,
+    "passed": false,
+    "score": 93
+  }
+}

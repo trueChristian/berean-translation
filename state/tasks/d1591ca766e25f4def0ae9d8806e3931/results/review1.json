@@ -1,0 +1,38 @@
+{
+  "provenance": {
+    "model": "gpt-6-luna",
+    "request_id": "d2228e05-e5c6-4d7c-a926-061e17591a3c",
+    "response_id": "chatcmpl-EtMUUgUeqrNTYygef1NacDrDcIudE",
+    "usage": {
+      "completion_tokens": 1058,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 908,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 18313,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 17210,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 19371
+    }
+  },
+  "received_at": "2026-12-10T00:56:29+00:00",
+  "result": {
+    "findings": [
+      {
+        "location": "Acróstico, linhas 4–6",
+        "severity": "minor",
+        "source_quote": "“To (1 Timothy)” and “Teach (Titus)”",
+        "suggested_fix": "Ajuste as palavras em português para que o acróstico e as referências correspondam entre si; por exemplo, use “A (1 Timóteo)” e “Ensina (Tito)” sem destacar letras que não correspondem às palavras ou referências.",
+        "translation_quote": "“A (A Timóteo)” and “Ensina (Tito)”"
+      }
+    ],
+    "findings_complete": true,
+    "passed": true,
+    "score": 97
+  }
+}

@@ -1,0 +1,38 @@
+{
+  "provenance": {
+    "model": "gpt-6-luna",
+    "request_id": "f09ad263-b353-4c7e-ab29-3c6d4db3f4d9",
+    "response_id": "chatcmpl-EtMWeJgInTj876mFEtEkt9Kwdwsa9",
+    "usage": {
+      "completion_tokens": 461,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 362,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 3687,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 2584,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 4148
+    }
+  },
+  "received_at": "2026-12-10T00:56:28+00:00",
+  "result": {
+    "findings": [
+      {
+        "location": "Lead and paragraph 2, Proverbs 11:30 quotation",
+        "severity": "minor",
+        "source_quote": "“He that winneth souls is wise.”",
+        "suggested_fix": "“Orang yang memenangkan jiwa adalah orang bijaksana.”",
+        "translation_quote": "“Siapa memenangkan jiwa adalah bijaksana.”"
+      }
+    ],
+    "findings_complete": true,
+    "passed": true,
+    "score": 98
+  }
+}

@@ -1,0 +1,45 @@
+{
+  "provenance": {
+    "model": "gpt-6-luna",
+    "request_id": "1399d278-1804-4c69-9475-437346c26205",
+    "response_id": "chatcmpl-EtMUYqzPv0ScuVtBVatTGWnC4lnNG",
+    "usage": {
+      "completion_tokens": 824,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 602,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 4742,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 3639,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 5566
+    }
+  },
+  "received_at": "2026-12-10T00:56:32+00:00",
+  "result": {
+    "findings": [
+      {
+        "location": "Paragraph beginning “Gott gründet in unserer Wohneinheit …”",
+        "severity": "major",
+        "source_quote": "“God is establishing a body of believers in our dayroom”",
+        "suggested_fix": "Replace „in unserer Wohneinheit“ with „in unserem Gemeinschaftsraum“ to preserve the specific location.",
+        "translation_quote": "“Gott gründet in unserer Wohneinheit eine Gemeinschaft von Gläubigen”"
+      },
+      {
+        "location": "Paragraph beginning “Als wir vor ihm gewesen sind …”",
+        "severity": "major",
+        "source_quote": "“our own undoneness has become so evident”",
+        "suggested_fix": "Replace „unser eigenes völliges Versagen“ with „unsere eigene Zerbrochenheit“ to convey the sense of becoming deeply aware of their undone state before God, rather than total failure.",
+        "translation_quote": "“ist uns unser eigenes völliges Versagen immer deutlicher geworden”"
+      }
+    ],
+    "findings_complete": true,
+    "passed": false,
+    "score": 93
+  }
+}

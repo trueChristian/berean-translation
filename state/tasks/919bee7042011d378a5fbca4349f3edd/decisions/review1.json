@@ -1,0 +1,14 @@
+{
+  "findings": [
+    {
+      "location": "HTML, paragraph beginning “Ukweli wa msingi…”; quoted passage",
+      "severity": "major",
+      "source_quote": "“If you attain your best, you have not commenced Christ.”",
+      "suggested_fix": "Replace “bado hujaanza kumjua Kristo” with wording that conveys not having begun Christ, for example “bado hujaanza maisha ya Kristo” (or another natural rendering preserving that meaning).",
+      "translation_quote": "“Hata ukifikia kiwango chako cha juu kabisa, bado hujaanza kumjua Kristo.”"
+    }
+  ],
+  "outcome": "quality_rejection",
+  "reason": null,
+  "stage": "review1"
+}

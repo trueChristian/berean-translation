@@ -1,0 +1,45 @@
+{
+  "provenance": {
+    "model": "gpt-6-luna",
+    "request_id": "d26a6933-7d87-4112-bd5e-43615afd5a39",
+    "response_id": "chatcmpl-EtMUhykAEHgXEx2vsXJXhWEPa8WUa",
+    "usage": {
+      "completion_tokens": 892,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 648,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 6332,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 5229,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 7224
+    }
+  },
+  "received_at": "2026-12-10T00:56:40+00:00",
+  "result": {
+    "findings": [
+      {
+        "location": "Article body, Sam’s paragraph beginning “From that moment everything has been different”",
+        "severity": "major",
+        "source_quote": "“If any household be in Christ, it is a new house.”",
+        "suggested_fix": "“Jika suatu rumah tangga ada di dalam Kristus, rumah tangga itu menjadi rumah tangga yang baru.”",
+        "translation_quote": "“Jika seseorang ada di dalam Kristus, ia adalah ciptaan baru.”"
+      },
+      {
+        "location": "Article body, Susanna’s paragraph beginning “In the next two weeks that followed”",
+        "severity": "major",
+        "source_quote": "“He saved me, even though I am not worthy and in spite of all the evil that I had done.”",
+        "suggested_fix": "“Dia menyelamatkan saya, meskipun saya tidak layak dan meskipun saya telah melakukan begitu banyak kejahatan.”",
+        "translation_quote": "“Dia menyelamatkan saya, meskipun saya tidak layak dan terlepas dari segala kejahatan yang telah saya lakukan.”"
+      }
+    ],
+    "findings_complete": true,
+    "passed": false,
+    "score": 91
+  }
+}

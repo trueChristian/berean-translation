@@ -1,0 +1,32 @@
+{
+  "received_at": "2026-12-10T00:56:11+00:00",
+  "response": {
+    "content": "{\"findings\":[{\"location\":\"HTML, paragraph 4, quoted passage\",\"severity\":\"major\",\"source_quote\":\"“in whom I am well pleased”\",\"suggested_fix\":\"Replace ״בו חפצתי״ with a rendering that conveys being well pleased, such as ״בו אני שבע רצון״.\",\"translation_quote\":\"״בו חפצתי״\"},{\"location\":\"HTML, paragraph 6, quoted passage\",\"severity\":\"major\",\"source_quote\":\"“It is all a matter of the Person, the Lord Jesus” / “He will always bring us to the Person”\",\"suggested_fix\":\"Replace ״באישיות, באדון ישוע״ with ״באדם עצמו, באדון ישוע״ and replace ״אל האישיות״ with ״אל האדם עצמו״, so that Person refers to Christ himself rather than to personality.\",\"translation_quote\":\"״הכול תלוי באישיות, באדון ישוע״ / ״הוא תמיד יוביל אותנו אל האישיות״\"}],\"findings_complete\":true,\"passed\":false,\"score\":91}",
+    "content_bytes": 942,
+    "content_evidence_truncated": false,
+    "content_sha256": "b86d0a9ec5e7e4601c49ac1845ae0d990b41748b59828f30a3cde74be1b701b4",
+    "finish_reason": "stop",
+    "model": "gpt-6-luna",
+    "outcome": "structured_response",
+    "provider_failure": null,
+    "usage": {
+      "completion_tokens": 1021,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 776,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 3829,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 2726,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 4850
+    }
+  },
+  "review_attempts": 1,
+  "stage": "review1",
+  "translation_attempts": 1
+}

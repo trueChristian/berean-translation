@@ -1,0 +1,14 @@
+{
+  "findings": [
+    {
+      "location": "Stanza 3, line 4",
+      "severity": "major",
+      "source_quote": "Can he have followed far",
+      "suggested_fix": "Replace “מרחוק” with “דרך ארוכה” to convey following far along the way, rather than following from a distance.",
+      "translation_quote": "האם ייתכן שהלך בעקבותיי מרחוק"
+    }
+  ],
+  "outcome": "quality_rejection",
+  "reason": null,
+  "stage": "review1"
+}

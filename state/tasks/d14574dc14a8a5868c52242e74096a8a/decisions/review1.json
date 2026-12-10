@@ -1,0 +1,21 @@
+{
+  "findings": [
+    {
+      "location": "Holy Childhood Activities > Juvenile Temperance Society",
+      "severity": "major",
+      "source_quote": "“She was the secretary of this little group of children at age twelve.”",
+      "suggested_fix": "বারো বছর বয়সে তিনি শিশুদের এই ছোট্ট দলের সচিব ছিলেন।",
+      "translation_quote": "“বারো বছর বয়সে তিনি শিশুদের এই ছোট্ট দলের সম্পাদক ছিলেন।”"
+    },
+    {
+      "location": "Conclusion",
+      "severity": "major",
+      "source_quote": "“He did not fight against this determined mother, but simply lived his own carnal life.”",
+      "suggested_fix": "এই দৃঢ়প্রতিজ্ঞ মায়ের বিরোধিতা তিনি করেননি, বরং নিজের পাপপূর্ণ জাগতিক জীবন যাপন করেছেন।",
+      "translation_quote": "“এই দৃঢ়প্রতিজ্ঞ মায়ের বিরোধিতা তিনি করেননি, বরং নিজের কামুক জীবন যাপন করেছেন।”"
+    }
+  ],
+  "outcome": "quality_rejection",
+  "reason": null,
+  "stage": "review1"
+}

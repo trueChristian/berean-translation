@@ -1,0 +1,14 @@
+{
+  "findings": [
+    {
+      "location": "Subtitle and all seven paragraphs (the repeated closing phrase)",
+      "severity": "major",
+      "source_quote": "“Dying to Self”; repeated: “that is dying to self.”",
+      "suggested_fix": "Use a clear Bengali rendering of the spiritual idea, such as “নিজেকে অস্বীকার করা” in the subtitle and “তখনই তা নিজেকে অস্বীকার করা” for the repeated closing phrase.",
+      "translation_quote": "Subtitle: “নিজের কাছে মৃত্যুবরণ”; repeated: “তখনই তা নিজের কাছে মৃত্যুবরণ করা।”"
+    }
+  ],
+  "outcome": "quality_rejection",
+  "reason": null,
+  "stage": "review1"
+}

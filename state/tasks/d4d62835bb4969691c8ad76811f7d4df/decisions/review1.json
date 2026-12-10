@@ -1,0 +1,14 @@
+{
+  "findings": [
+    {
+      "location": "Paragraph beginning “Riconosciamo, io e voi…”",
+      "severity": "major",
+      "source_quote": "“working by His Spirit alone to bring them to the knowledge of Himself and their need of Him”",
+      "suggested_fix": "Replace “alla conoscenza di sé” with “alla conoscenza di lui”, so the sentence reads: “operando soltanto attraverso il suo Spirito per condurli alla conoscenza di lui e del loro bisogno di lui”.",
+      "translation_quote": "“operando soltanto attraverso il suo Spirito per condurli alla conoscenza di sé e del loro bisogno di lui”"
+    }
+  ],
+  "outcome": "quality_rejection",
+  "reason": null,
+  "stage": "review1"
+}

@@ -1,0 +1,21 @@
+{
+  "findings": [
+    {
+      "location": "HTML, second image alt text",
+      "severity": "minor",
+      "source_quote": "“Drawing of a folded embroidered cloth”",
+      "suggested_fix": "“कढ़ाईदार कपड़े की तह का चित्र”",
+      "translation_quote": "“कढ़ाईदार कपड़े की तह की हुई आकृति का चित्र”"
+    },
+    {
+      "location": "HTML, final paragraph",
+      "severity": "minor",
+      "source_quote": "“the smallest acts of kindness we do for Him and to Him”",
+      "suggested_fix": "“हम उनके लिए और उनके प्रति जो छोटे-से-छोटे दयालुता के काम करते हैं”",
+      "translation_quote": "“हमारे उनके लिए और उनके प्रति किए गए छोटे-से-छोटे दयालुता के कामों”"
+    }
+  ],
+  "outcome": "complete",
+  "reason": null,
+  "stage": "terminal"
+}

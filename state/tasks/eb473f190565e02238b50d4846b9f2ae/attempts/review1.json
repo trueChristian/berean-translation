@@ -1,0 +1,32 @@
+{
+  "received_at": "2026-12-10T00:56:38+00:00",
+  "response": {
+    "content": "{\"findings\":[{\"location\":\"Stanza 2, line 5\",\"severity\":\"minor\",\"source_quote\":\"They rallied ‘round the cross of Christ,\",\"suggested_fix\":\"Walikusanyika kuuzunguka msalaba wa Kristo,\",\"translation_quote\":\"Walikusanyika kuizunguka misalaba ya Kristo,\"}],\"findings_complete\":true,\"passed\":true,\"score\":98}",
+    "content_bytes": 304,
+    "content_evidence_truncated": false,
+    "content_sha256": "e760a6eea2f7d60254725a2fd30a215ef170ad8907ccf8aa90b074688917ff39",
+    "finish_reason": "stop",
+    "model": "gpt-6-luna",
+    "outcome": "structured_response",
+    "provider_failure": null,
+    "usage": {
+      "completion_tokens": 607,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 513,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 2470,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 1367,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 3077
+    }
+  },
+  "review_attempts": 1,
+  "stage": "review1",
+  "translation_attempts": 1
+}

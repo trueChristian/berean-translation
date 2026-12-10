@@ -1,0 +1,28 @@
+{
+  "findings": [
+    {
+      "location": "Practical Righteousness, third list item",
+      "severity": "major",
+      "source_quote": "“The wolf was continually at the door”",
+      "suggested_fix": "«Faren truet stadig» → «Fattigdommen truet stadig»",
+      "translation_quote": "«Faren truet stadig»"
+    },
+    {
+      "location": "Practical Righteousness, sixth list item",
+      "severity": "minor",
+      "source_quote": "“She taught them the sanctity of a promise.”",
+      "suggested_fix": "«Hun lærte dem hvor helløftet er» → «Hun lærte dem at løfter er hellige.»",
+      "translation_quote": "«Hun lærte dem hvor helløftet er.»"
+    },
+    {
+      "location": "Heading: FAMILY DEVOTIONS",
+      "severity": "minor",
+      "source_quote": "“FAMILY DEVOTIONS”",
+      "suggested_fix": "«FAMILIEANDakter» → «FAMILIEANDAKTER»",
+      "translation_quote": "«FAMILIEANDakter»"
+    }
+  ],
+  "outcome": "quality_rejection",
+  "reason": null,
+  "stage": "review1"
+}

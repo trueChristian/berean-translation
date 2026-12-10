@@ -1,0 +1,32 @@
+{
+  "received_at": "2026-12-10T00:56:41+00:00",
+  "response": {
+    "content": "{\"findings\":[{\"location\":\"Absatz 2\",\"severity\":\"major\",\"source_quote\":\"“the Lord’s Supper, and the communion”\",\"suggested_fix\":\"„das Abendmahl und die Kommunion“\",\"translation_quote\":\"„das Abendmahl und die Gemeinschaft“\"},{\"location\":\"Absatz mit Energieverbrauch, Zahlenliste\",\"severity\":\"major\",\"source_quote\":\"“United States        11,485”\",\"suggested_fix\":\"„Vereinigte Staaten        11.485“\",\"translation_quote\":\"„Vereinigte Staaten        11,485“\"},{\"location\":\"Zitat zu James Bennett: „Toward the end of the 18th century“\",\"severity\":\"minor\",\"source_quote\":\"“the 18th century”\",\"suggested_fix\":\"„im 18. Jahrhundert“\",\"translation_quote\":\"„des 18ten Jahrhunderts“\"}],\"findings_complete\":true,\"passed\":false,\"score\":89}",
+    "content_bytes": 766,
+    "content_evidence_truncated": false,
+    "content_sha256": "d34250a525c3a36b894cd480d0a9aec6f6d71a7f680ac13a5c1cfa8f89deb264",
+    "finish_reason": "stop",
+    "model": "gpt-6-luna",
+    "outcome": "structured_response",
+    "provider_failure": null,
+    "usage": {
+      "completion_tokens": 646,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 440,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 9669,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 8566,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 10315
+    }
+  },
+  "review_attempts": 1,
+  "stage": "review1",
+  "translation_attempts": 1
+}

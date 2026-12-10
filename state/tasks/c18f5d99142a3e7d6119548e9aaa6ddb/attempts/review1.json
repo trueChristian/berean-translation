@@ -1,0 +1,32 @@
+{
+  "received_at": "2026-12-10T00:56:23+00:00",
+  "response": {
+    "content": "{\"findings\":[{\"location\":\"HTML, first paragraph\",\"severity\":\"major\",\"source_quote\":\"“The waves are beating upon the ship of my life and it is full”\",\"suggested_fix\":\"«Bølgene slår mot livets skip, og det er fullt av vann»\",\"translation_quote\":\"«Bølgene slår mot livets skip, og det er i ferd med å fylles med vann»\"},{\"location\":\"HTML, second paragraph\",\"severity\":\"major\",\"source_quote\":\"“God does not permit the overwhelming of the storm to touch one of His children except He has a purpose in it.”\",\"suggested_fix\":\"«Gud lar ikke stormens overveldende kraft ramme et av sine barn uten at han har en hensikt med det.»\",\"translation_quote\":\"«Gud ikke lar stormen ramme et av sine barn så det går under, uten at han har en hensikt med det.»\"},{\"location\":\"HTML, fourth paragraph\",\"severity\":\"minor\",\"source_quote\":\"“Most gladly therefore I will rather glory in my infirmities”\",\"suggested_fix\":\"«Derfor vil jeg med glede heller rose meg av mine svakheter»\",\"translation_quote\":\"«Derfor vil jeg helst rose meg av mine svakheter»\"}],\"findings_complete\":true,\"passed\":false,\"score\":92}",
+    "content_bytes": 1113,
+    "content_evidence_truncated": false,
+    "content_sha256": "b5226575097e22a7be3de966cd6a1a20a43e5761ce2bc30522e1df3c24cef872",
+    "finish_reason": "stop",
+    "model": "gpt-6-luna",
+    "outcome": "structured_response",
+    "provider_failure": null,
+    "usage": {
+      "completion_tokens": 977,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 688,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 2374,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 1271,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 3351
+    }
+  },
+  "review_attempts": 1,
+  "stage": "review1",
+  "translation_attempts": 1
+}

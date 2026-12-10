@@ -1,0 +1,32 @@
+{
+  "received_at": "2026-12-10T00:56:16+00:00",
+  "response": {
+    "content": "{\"findings\":[{\"location\":\"Image 1 alt text\",\"severity\":\"minor\",\"source_quote\":\"Collage showing scientific experiments and experimenters\",\"suggested_fix\":\"Replace ״עורכיהם״ with ״העוסקים בהם״ or ״מבצעי הניסויים״ so the alt text refers to the people conducting the experiments.\",\"translation_quote\":\"קולאז׳ המציג ניסויים מדעיים ואת עורכיהם\"}],\"findings_complete\":true,\"passed\":true,\"score\":99}",
+    "content_bytes": 461,
+    "content_evidence_truncated": false,
+    "content_sha256": "1a6ed8f137a18143ea819b92cc476ed42a63905ce4e57987487ad14e60e71bd2",
+    "finish_reason": "stop",
+    "model": "gpt-6-luna",
+    "outcome": "structured_response",
+    "provider_failure": null,
+    "usage": {
+      "completion_tokens": 780,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 654,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 4602,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 3499,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 5382
+    }
+  },
+  "review_attempts": 1,
+  "stage": "review1",
+  "translation_attempts": 1
+}

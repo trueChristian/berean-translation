@@ -1,0 +1,45 @@
+{
+  "provenance": {
+    "model": "gpt-6-luna",
+    "request_id": "c9136765-cf6b-4981-8d5c-ac58fbb774cd",
+    "response_id": "chatcmpl-EtMUxj8tQTY60jwoP1qliHh4VDHkJ",
+    "usage": {
+      "completion_tokens": 569,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 384,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 2831,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 1728,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 3400
+    }
+  },
+  "received_at": "2026-12-10T00:56:16+00:00",
+  "result": {
+    "findings": [
+      {
+        "location": "HTML, final reader quotation",
+        "severity": "minor",
+        "source_quote": "“our: clothing, lifestyle, and conduct/behavior all needs to be controlled by our Savior”",
+        "suggested_fix": "Replace «devono essere tutti guidati dal nostro Salvatore» with «devono essere tutti sotto il controllo del nostro Salvatore» to preserve the source’s sense of being controlled.",
+        "translation_quote": "«il nostro abbigliamento, il nostro stile di vita e la nostra condotta devono essere tutti guidati dal nostro Salvatore»"
+      },
+      {
+        "location": "HTML, greeting after the opening paragraph",
+        "severity": "minor",
+        "source_quote": "Dear Friends,",
+        "suggested_fix": "Capitalize the greeting: «Cari amici,»",
+        "translation_quote": "cari amici,"
+      }
+    ],
+    "findings_complete": true,
+    "passed": true,
+    "score": 96
+  }
+}

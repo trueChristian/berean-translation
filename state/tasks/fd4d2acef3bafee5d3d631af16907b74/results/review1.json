@@ -1,0 +1,38 @@
+{
+  "provenance": {
+    "model": "gpt-6-luna",
+    "request_id": "9ae7661b-5fe0-4991-8958-f6f16e267493",
+    "response_id": "chatcmpl-EtMVT30xJnWZzCdHSywCr8EFN9BvQ",
+    "usage": {
+      "completion_tokens": 710,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 604,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 3172,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 2069,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 3882
+    }
+  },
+  "received_at": "2026-12-10T00:56:46+00:00",
+  "result": {
+    "findings": [
+      {
+        "location": "پہلا پیراگراف، آخری جملے سے پہلے",
+        "severity": "minor",
+        "source_quote": "which is the wages of the deeds you have done",
+        "suggested_fix": "جو تمہارے کیے ہوئے کاموں کی سزا ہے",
+        "translation_quote": "جو تمہارے کیے ہوئے کاموں کا اجر ہے"
+      }
+    ],
+    "findings_complete": true,
+    "passed": true,
+    "score": 98
+  }
+}

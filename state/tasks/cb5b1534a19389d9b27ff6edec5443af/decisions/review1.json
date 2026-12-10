@@ -1,0 +1,21 @@
+{
+  "findings": [
+    {
+      "location": "Παράγραφος που αρχίζει «Η καθημερινή, τακτική και επίσημη ανάγνωση...»",
+      "severity": "minor",
+      "source_quote": "“The daily regular and solemn reading of God’s holy Word”",
+      "suggested_fix": "Αντικαταστήστε το «επίσημη» με «σεμνή» ή «κατανυκτική», ώστε να αποδίδεται η έννοια του solemn και όχι του official.",
+      "translation_quote": "«Η καθημερινή, τακτική και επίσημη ανάγνωση του άγιου Λόγου του Θεού»"
+    },
+    {
+      "location": "Παράγραφος που αρχίζει «Η καθημερινή, τακτική και επίσημη ανάγνωση...»",
+      "severity": "minor",
+      "source_quote": "“A chastened awe is thrown about the familiar form”",
+      "suggested_fix": "Διορθώστε τη συμφωνία γένους: «Ένα συγκρατημένο δέος περιβάλλει τη γνώριμη μορφή».",
+      "translation_quote": "«Μια συγκρατημένη δέος περιβάλλει τη γνώριμη μορφή»"
+    }
+  ],
+  "outcome": "quality_pass",
+  "reason": null,
+  "stage": "review1"
+}

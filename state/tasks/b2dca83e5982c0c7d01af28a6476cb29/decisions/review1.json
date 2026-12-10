@@ -1,0 +1,14 @@
+{
+  "findings": [
+    {
+      "location": "HTML, paragraph 4, the narrator’s prayer",
+      "severity": "major",
+      "source_quote": "“God, give me the faith like Abraham had. I do not give only this child, but all the children You bless us with, for Your service to use any way You desire.”",
+      "suggested_fix": "“Mungu, nipe imani kama aliyokuwa nayo Abrahamu. Simkabidhi tu mtoto huyu, bali watoto wote Utakaotubariki nao, kwa ajili ya utumishi Wako, ili uwatumie kwa njia yoyote unayotaka.”",
+      "translation_quote": "“Mungu, nipe imani kama aliyokuwa nayo Abrahamu. Simtoi mtoto huyu tu, bali watoto wote Utakaotubariki nao, kwa ajili ya utumishi Wako, ili uwatumie kwa njia yoyote unayotaka.”"
+    }
+  ],
+  "outcome": "quality_rejection",
+  "reason": null,
+  "stage": "review1"
+}

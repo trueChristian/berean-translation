@@ -1,0 +1,45 @@
+{
+  "provenance": {
+    "model": "gpt-6-luna",
+    "request_id": "0338e8a3-bd70-4749-becc-20a2bc736c9c",
+    "response_id": "chatcmpl-EtMUXEDaIqwt3Y0mEKqMWzP1QuLou",
+    "usage": {
+      "completion_tokens": 864,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 641,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 5284,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 4181,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 6148
+    }
+  },
+  "received_at": "2026-12-10T00:56:12+00:00",
+  "result": {
+    "findings": [
+      {
+        "location": "HTML, paragraph 6",
+        "severity": "minor",
+        "source_quote": "“trying to get a few words in between his many.”",
+        "suggested_fix": "Replace “mellan hans många invändningar” with “mellan allt han sade” to convey that they were trying to speak between his many words.",
+        "translation_quote": "“försökte fortfarande få in några ord mellan hans många invändningar”"
+      },
+      {
+        "location": "HTML, paragraph 11",
+        "severity": "minor",
+        "source_quote": "“We don’t usually have an altar call the night of the crusade”",
+        "suggested_fix": "Use a more idiomatic Swedish term for an altar call, such as “Vi brukar inte ha någon inbjudan att komma fram under väckelsemötets kvällsmöte”.",
+        "translation_quote": "“Vi brukar inte ha någon altarutlysning på kvällen under väckelsemötet”"
+      }
+    ],
+    "findings_complete": true,
+    "passed": true,
+    "score": 97
+  }
+}

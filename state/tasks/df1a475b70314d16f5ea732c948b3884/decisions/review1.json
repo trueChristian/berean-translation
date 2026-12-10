@@ -1,0 +1,28 @@
+{
+  "findings": [
+    {
+      "location": "Paragraph beginning «حين كنا أمامه»",
+      "severity": "major",
+      "source_quote": "“His precious Spirit has convicted us of sin”",
+      "suggested_fix": "Replace «وبخنا روحه القدوس الثمين على الخطية» with «وبخنا روحه القدوس الثمين على الخطية»? No: use «أداننا روحه القدوس الثمين على الخطية» or, more naturally, «كشف لنا روحه القدوس الثمين خطايانا وبكتنا عليها» to make the Spirit the one convicting them.",
+      "translation_quote": "«وبخنا روحه القدوس الثمين على الخطية»"
+    },
+    {
+      "location": "Paragraph beginning «يقيم الله جسدًا من المؤمنين»",
+      "severity": "major",
+      "source_quote": "“We are now praying for restitution in all of our marriages”",
+      "suggested_fix": "Replace «نصلي الآن من أجل رد الاعتبار إلى جميع زيجاتنا» with «نصلي الآن من أجل إصلاح جميع زيجاتنا» or «استعادة العلاقات الزوجية في جميع زيجاتنا».",
+      "translation_quote": "«نصلي الآن من أجل رد الاعتبار إلى جميع زيجاتنا»"
+    },
+    {
+      "location": "Paragraph beginning «لقد شغلتم قلبي كثيرًا»",
+      "severity": "minor",
+      "source_quote": "“ministries that are leavened by worldly ways, songs, and doctrines”",
+      "suggested_fix": "Replace «خدمات كثيرة تختمر بطرق وأغانٍ وتعاليم دنيوية» with «خدمات كثيرة تتأثر بالأساليب والأغاني والتعاليم الدنيوية» to convey the corrupting influence of worldly things in idiomatic Arabic.",
+      "translation_quote": "«خدمات كثيرة تختمر بطرق وأغانٍ وتعاليم دنيوية»"
+    }
+  ],
+  "outcome": "quality_rejection",
+  "reason": null,
+  "stage": "review1"
+}

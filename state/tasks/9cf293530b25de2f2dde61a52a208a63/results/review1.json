@@ -1,0 +1,45 @@
+{
+  "provenance": {
+    "model": "gpt-6-luna",
+    "request_id": "6a7225bc-fde1-44bb-a6dc-aa5c2c4f2ea6",
+    "response_id": "chatcmpl-EtMV81YToCrWZfLDqeVU91XFa11N8",
+    "usage": {
+      "completion_tokens": 840,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 666,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 8712,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 7609,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 9552
+    }
+  },
+  "received_at": "2026-12-10T00:56:10+00:00",
+  "result": {
+    "findings": [
+      {
+        "location": "پہلا پیراگراف؛ جملہ 2",
+        "severity": "minor",
+        "source_quote": "“an ever-gracious Providence”",
+        "suggested_fix": "“ہمیشہ مہربان خدا کی تدبیر”",
+        "translation_quote": "“ہمیشہ مہربانی کرنے والی تقدیر”"
+      },
+      {
+        "location": "تصویر 3، alt متن",
+        "severity": "minor",
+        "source_quote": "“Adults and children gathered around a table with hands clasped”",
+        "suggested_fix": "“بالغ افراد اور بچے میز کے گرد ہاتھ جوڑے جمع ہیں”",
+        "translation_quote": "“بالغ افراد اور بچے میز کے گرد ہاتھ باندھے جمع ہیں”"
+      }
+    ],
+    "findings_complete": true,
+    "passed": true,
+    "score": 98
+  }
+}

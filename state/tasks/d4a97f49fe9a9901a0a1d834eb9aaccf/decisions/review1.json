@@ -1,0 +1,14 @@
+{
+  "findings": [
+    {
+      "location": "正文，大会官方声明引文",
+      "severity": "major",
+      "source_quote": "“No one religion can irradiate another,” it said",
+      "suggested_fix": "“任何一种宗教都不能照亮另一种宗教，”声明说",
+      "translation_quote": "声明说：“任何一种宗教都不能消除另一种宗教"
+    }
+  ],
+  "outcome": "quality_rejection",
+  "reason": null,
+  "stage": "review1"
+}

@@ -1,0 +1,38 @@
+{
+  "provenance": {
+    "model": "gpt-6-luna",
+    "request_id": "718c9a0b-ae83-4d13-95af-83c41b6c8699",
+    "response_id": "chatcmpl-EtMUtWxxaaCaQlylEBuBRlYYFl7wS",
+    "usage": {
+      "completion_tokens": 523,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 426,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 4625,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 3522,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 5148
+    }
+  },
+  "received_at": "2026-12-10T00:56:17+00:00",
+  "result": {
+    "findings": [
+      {
+        "location": "Paragraf pembuka, kalimat kedua",
+        "severity": "minor",
+        "source_quote": "“a student of teaching”",
+        "suggested_fix": "Ubah “pelajar pengajaran” menjadi “terus belajar tentang cara mengajar” agar lebih idiomatis.",
+        "translation_quote": "“pelajar pengajaran”"
+      }
+    ],
+    "findings_complete": true,
+    "passed": true,
+    "score": 97
+  }
+}

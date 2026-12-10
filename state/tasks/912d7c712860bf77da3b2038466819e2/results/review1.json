@@ -1,0 +1,38 @@
+{
+  "provenance": {
+    "model": "gpt-6-luna",
+    "request_id": "34f627db-5ecd-4e06-9236-1188c9da78c6",
+    "response_id": "chatcmpl-EtMUX02EDv2ppEXov2IwkIIXc5FeM",
+    "usage": {
+      "completion_tokens": 605,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 512,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 8293,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 7190,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 8898
+    }
+  },
+  "received_at": "2026-12-10T00:56:05+00:00",
+  "result": {
+    "findings": [
+      {
+        "location": "Sista stycket",
+        "severity": "minor",
+        "source_quote": "I would cultivate their society, go out with them",
+        "suggested_fix": "Jag skulle söka deras sällskap, gå ut med dem",
+        "translation_quote": "Jag skulle odla deras sällskap, gå ut med dem"
+      }
+    ],
+    "findings_complete": true,
+    "passed": true,
+    "score": 98
+  }
+}

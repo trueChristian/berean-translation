@@ -1,0 +1,14 @@
+{
+  "findings": [
+    {
+      "location": "Biblical quotation, II Samuel 21:15, sentence about Ishbibenob",
+      "severity": "major",
+      "source_quote": "“the weight of whose spear weighed three hundred shekels of brass in weight”",
+      "suggested_fix": "Change “met ’n spies waarvan die koperpunt driehonderd sikkels geweeg het” to “met ’n spies wat driehonderd sikkels koper geweeg het” so the weight is attributed to the spear, not specifically its point.",
+      "translation_quote": "“met ’n spies waarvan die koperpunt driehonderd sikkels geweeg het”"
+    }
+  ],
+  "outcome": "quality_rejection",
+  "reason": null,
+  "stage": "review1"
+}

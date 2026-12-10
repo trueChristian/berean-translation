@@ -1,0 +1,14 @@
+{
+  "findings": [
+    {
+      "location": "Diktens tredje rad",
+      "severity": "major",
+      "source_quote": "How thou didst drive out the heathen with thy hand, and plantedst them;",
+      "suggested_fix": "Ändra till: ”Hur du med din hand drev ut hednafolken och planterade våra fäder,” så att det framgår att det är fäderna som planteras.",
+      "translation_quote": "Hur du med din hand drev ut hednafolken och planterade dem,"
+    }
+  ],
+  "outcome": "quality_rejection",
+  "reason": null,
+  "stage": "review1"
+}

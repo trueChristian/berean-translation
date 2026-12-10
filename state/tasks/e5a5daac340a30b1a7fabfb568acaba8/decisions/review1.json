@@ -1,0 +1,14 @@
+{
+  "findings": [
+    {
+      "location": "Paragraph 4, the sentence describing the terms of peace",
+      "severity": "major",
+      "source_quote": "“...the requisite satisfaction for the world’s offences – 1 John 2:2”",
+      "suggested_fix": "Add the omitted reference after “জগতের অপরাধের জন্য”: “(১ যোহন ২:২)”",
+      "translation_quote": "“...জগতের অপরাধের জন্য ঐশ্বরিক ন্যায়বিচারের প্রয়োজনীয় সন্তুষ্টি বিধান করা হয়েছিল—”"
+    }
+  ],
+  "outcome": "quality_rejection",
+  "reason": null,
+  "stage": "review1"
+}

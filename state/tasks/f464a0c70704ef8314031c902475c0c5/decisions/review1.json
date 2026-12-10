@@ -1,0 +1,14 @@
+{
+  "findings": [
+    {
+      "location": "HTML paragraph 1",
+      "severity": "major",
+      "source_quote": "“Gentleness is enumerated, by the apostle, among the ‘fruit of the Spirit’”",
+      "suggested_fix": "Replace “Goedhartigheid” with “Sagmoedigheid” here to preserve the distinction between gentleness and kindness in the source.",
+      "translation_quote": "“Goedhartigheid word deur die apostel onder die ‘vrug van die Gees’ gereken”"
+    }
+  ],
+  "outcome": "quality_rejection",
+  "reason": null,
+  "stage": "review1"
+}

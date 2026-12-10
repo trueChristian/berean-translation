@@ -1,0 +1,28 @@
+{
+  "findings": [
+    {
+      "location": "Paragraph beginning “Nehemiah was the initiator…”",
+      "severity": "minor",
+      "source_quote": "“Nehemiah received brethren from Jerusalem and asked the normal kind of questions as they visited.”",
+      "suggested_fix": "Replace “כשהתארחו אצלו” with “כשביקרו אצלו” to avoid implying they stayed at his home.",
+      "translation_quote": "“נחמיה קיבל אחים מירושלים ושאל את השאלות הרגילות כשהתארחו אצלו.”"
+    },
+    {
+      "location": "Paragraph beginning “These issues caused Nehemiah…”",
+      "severity": "minor",
+      "source_quote": "“These issues caused Nehemiah to grieve, mourn and fast…”",
+      "suggested_fix": "Use distinct verbs for “grieve” and “mourn,” for example, “להצטער, להתאבל ולצום.”",
+      "translation_quote": "“הדברים האלה גרמו לנחמיה להתאבל, להתאבל ולצום…”"
+    },
+    {
+      "location": "List item beginning “What is separation from the world?”",
+      "severity": "minor",
+      "source_quote": "“Many of us have picked up the trowel and started to make changes…”",
+      "suggested_fix": "Replace “הכף” with a masonry tool such as “כף בנאים” to preserve the wall-building image.",
+      "translation_quote": "“רבים מאיתנו הרימו את הכף והחלו לחולל שינויים…”"
+    }
+  ],
+  "outcome": "complete",
+  "reason": null,
+  "stage": "terminal"
+}

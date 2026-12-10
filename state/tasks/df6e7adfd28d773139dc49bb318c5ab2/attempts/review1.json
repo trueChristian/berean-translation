@@ -1,0 +1,32 @@
+{
+  "received_at": "2026-12-10T00:56:34+00:00",
+  "response": {
+    "content": "{\"findings\":[{\"location\":\"正文第4段，引文“如果你达到自己的最佳状态”\",\"severity\":\"major\",\"source_quote\":\"If you attain your best, you have not commenced Christ.\",\"suggested_fix\":\"将“也还没有开始认识基督”改为“也还没有开始进入基督的生命”。\",\"translation_quote\":\"即使你达到自己的最佳状态，也还没有开始认识基督。\"}],\"findings_complete\":true,\"passed\":false,\"score\":94}",
+    "content_bytes": 444,
+    "content_evidence_truncated": false,
+    "content_sha256": "f3c6857dc559a1e07ccbcd99d79db539725cf6387b7cfc2617eeb40a9d44a4bf",
+    "finish_reason": "stop",
+    "model": "gpt-6-luna",
+    "outcome": "structured_response",
+    "provider_failure": null,
+    "usage": {
+      "completion_tokens": 589,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 473,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 3723,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 2620,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 4312
+    }
+  },
+  "review_attempts": 1,
+  "stage": "review1",
+  "translation_attempts": 1
+}

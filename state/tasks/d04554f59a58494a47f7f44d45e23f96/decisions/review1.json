@@ -1,0 +1,28 @@
+{
+  "findings": [
+    {
+      "location": "Financial table, “Church Offerings and Local Support” row",
+      "severity": "major",
+      "source_quote": "Church Offerings and Local Support",
+      "suggested_fix": "תרומות כנסיות ותמיכה מקומית",
+      "translation_quote": "תרומות קהילתיות ותמיכה מקומית"
+    },
+    {
+      "location": "Financial table, “Mailing & Office Supplies” row",
+      "severity": "major",
+      "source_quote": "Mailing & Office Supplies",
+      "suggested_fix": "ציוד למשלוח ולמשרד",
+      "translation_quote": "ציוד למשלוח ולמשרד"
+    },
+    {
+      "location": "Paragraph beginning “Please remember us”",
+      "severity": "minor",
+      "source_quote": "Please remember us in this crucial time at the beginning of the new year.",
+      "suggested_fix": "אנא זכרו אותנו בתקופה מכרעת זו, בתחילת השנה החדשה.",
+      "translation_quote": "אנא זכרו אותנו בתפילותיכם בתקופה מכרעת זו, בתחילת השנה החדשה."
+    }
+  ],
+  "outcome": "quality_rejection",
+  "reason": null,
+  "stage": "review1"
+}

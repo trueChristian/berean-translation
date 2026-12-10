@@ -1,0 +1,38 @@
+{
+  "provenance": {
+    "model": "gpt-6-luna",
+    "request_id": "d9a41b05-ab31-4572-b18f-1a5b8b985f10",
+    "response_id": "chatcmpl-EtMUYraEfk7ehKKpzgEWwbod8Diwp",
+    "usage": {
+      "completion_tokens": 875,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 727,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 2859,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 1756,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 3734
+    }
+  },
+  "received_at": "2026-12-10T00:56:15+00:00",
+  "result": {
+    "findings": [
+      {
+        "location": "HTML, poem beginning „Für diese Hoffnung gebe ich mein Leben hin“",
+        "severity": "major",
+        "source_quote": "“So now I choose to waste my life for Christ to gain, this world deny.”",
+        "suggested_fix": "Ändere den Schluss der Zeile zu „… mein Leben für Christus zu verschwenden, Christus zu gewinnen und dieser Welt abzusagen.“",
+        "translation_quote": "„Darum entscheide ich mich jetzt, mein Leben für Christus zu verschwenden, um zu gewinnen und dieser Welt abzusagen.“"
+      }
+    ],
+    "findings_complete": true,
+    "passed": false,
+    "score": 94
+  }
+}

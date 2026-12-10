@@ -1,0 +1,32 @@
+{
+  "received_at": "2026-12-10T00:56:25+00:00",
+  "response": {
+    "content": "{\"findings\":[{\"location\":\"Paragraph beginning “L’apostolo Paolo…”\",\"severity\":\"major\",\"source_quote\":\"“Ye are God’s husbandry.” … “a more proper rendering would be, ‘Ye are God’s field.’ … the Greek term from which husbandry is translated in our common version signifies a cultivated field.”\",\"suggested_fix\":\"Preserve the contrast between the wording of the common version and the proposed rendering. For example: «Voi siete il podere di Dio» … «una resa più appropriata sarebbe: “Voi siete il campo di Dio”» … «il termine greco reso con “podere” nella nostra versione comune indica un campo coltivato»; use the same term consistently for “husbandry.”\",\"translation_quote\":\"«Voi siete il campo di Dio». … «Voi siete il campo di Dio». … «il termine greco tradotto con “campo coltivato” nella nostra versione comune significa un campo coltivato.»\"}],\"findings_complete\":true,\"passed\":false,\"score\":91}",
+    "content_bytes": 965,
+    "content_evidence_truncated": false,
+    "content_sha256": "13e711baf9998cbe4993335c6256f43076541f12d0936188b7776b5ea8e0eee2",
+    "finish_reason": "stop",
+    "model": "gpt-6-luna",
+    "outcome": "structured_response",
+    "provider_failure": null,
+    "usage": {
+      "completion_tokens": 929,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 689,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 5656,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 4553,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 6585
+    }
+  },
+  "review_attempts": 1,
+  "stage": "review1",
+  "translation_attempts": 1
+}

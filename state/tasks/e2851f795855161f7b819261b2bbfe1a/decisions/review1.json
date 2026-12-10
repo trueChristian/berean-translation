@@ -1,0 +1,21 @@
+{
+  "findings": [
+    {
+      "location": "《撒母耳记下》21:15引文",
+      "severity": "major",
+      "source_quote": "“the weight of whose spear weighed three hundred shekels of brass in weight”",
+      "suggested_fix": "将引文中的“枪头重三百舍客勒铜”改为“他的枪重三百舍客勒铜”，以保留原文所说的是枪的重量，而非枪头的重量。",
+      "translation_quote": "“枪头重三百舍客勒铜”"
+    },
+    {
+      "location": "第二幅图片的 alt 文本",
+      "severity": "minor",
+      "source_quote": "“David raising a sword over the fallen Goliath.”",
+      "suggested_fix": "将“举剑站在倒下的歌利亚上方”改为“在倒下的歌利亚上方举起剑”，以明确保留大卫举剑的动作。",
+      "translation_quote": "“大卫举剑站在倒下的歌利亚上方。”"
+    }
+  ],
+  "outcome": "quality_rejection",
+  "reason": null,
+  "stage": "review1"
+}

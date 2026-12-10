@@ -1,0 +1,14 @@
+{
+  "findings": [
+    {
+      "location": "Paragraph beginning „Eine offizielle Erklärung des Kongresses …“",
+      "severity": "major",
+      "source_quote": "“No one religion can irradiate another,” it said",
+      "suggested_fix": "„Keine Religion kann eine andere erleuchten“, hieß es",
+      "translation_quote": "„Keine Religion kann eine andere auslöschen“, hieß es"
+    }
+  ],
+  "outcome": "quality_rejection",
+  "reason": null,
+  "stage": "review1"
+}

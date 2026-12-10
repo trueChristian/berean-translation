@@ -1,0 +1,38 @@
+{
+  "provenance": {
+    "model": "gpt-6-luna",
+    "request_id": "c740b9d8-cc7f-4455-860a-55fe5e6b8206",
+    "response_id": "chatcmpl-EtMViFlWu4a1WGbqWkMwrfD3GSz9k",
+    "usage": {
+      "completion_tokens": 622,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 512,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 6277,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 5174,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 6899
+    }
+  },
+  "received_at": "2026-12-10T00:56:21+00:00",
+  "result": {
+    "findings": [
+      {
+        "location": "Sam’s paragraph beginning « À partir de ce moment… »",
+        "severity": "major",
+        "source_quote": "“If any household be in Christ, it is a new house.”",
+        "suggested_fix": "« Si une famille est en Christ, elle est une maison nouvelle. »",
+        "translation_quote": "« Si quelqu’un est en Christ, il est une nouvelle créature. »"
+      }
+    ],
+    "findings_complete": true,
+    "passed": false,
+    "score": 93
+  }
+}

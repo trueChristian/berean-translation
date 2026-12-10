@@ -1,0 +1,32 @@
+{
+  "received_at": "2026-12-10T00:56:28+00:00",
+  "response": {
+    "content": "{\"findings\":[{\"location\":\"末段引文，关于士兵的段落\",\"severity\":\"minor\",\"source_quote\":\"“my banner over him shall be love.”\",\"suggested_fix\":\"“我的旌旗要以爱为旗号。”\",\"translation_quote\":\"“我的旌旗要在他之上，旌旗的标志就是爱。”\"}],\"findings_complete\":true,\"passed\":true,\"score\":99}",
+    "content_bytes": 336,
+    "content_evidence_truncated": false,
+    "content_sha256": "5e0fabd1a513ab5150a78c7c6758dc2884e5755d576877338787829e2a0c6d87",
+    "finish_reason": "stop",
+    "model": "gpt-6-luna",
+    "outcome": "structured_response",
+    "provider_failure": null,
+    "usage": {
+      "completion_tokens": 679,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 568,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 3948,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 2845,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 4627
+    }
+  },
+  "review_attempts": 1,
+  "stage": "review1",
+  "translation_attempts": 1
+}

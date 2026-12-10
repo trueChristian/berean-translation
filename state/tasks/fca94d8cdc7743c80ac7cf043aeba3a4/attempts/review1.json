@@ -1,0 +1,32 @@
+{
+  "received_at": "2026-12-10T00:56:46+00:00",
+  "response": {
+    "content": "{\"findings\":[{\"location\":\"First paragraph\",\"severity\":\"minor\",\"source_quote\":\"“Of its angelic rulers, officers, subjects, and soldiers, and their doings, Scripture speaks positively and largely”\",\"suggested_fix\":\"«Skriften taler uttrykkelig og utførlig om dets englelige herskere, embetsmenn, undersåtter og soldater og om deres gjerninger»\",\"translation_quote\":\"«Skriften taler uttrykkelig og utførlig om dets engler som herskere, embetsmenn, undersåtter og soldater, og om deres gjerninger»\"}],\"findings_complete\":true,\"passed\":true,\"score\":98}",
+    "content_bytes": 558,
+    "content_evidence_truncated": false,
+    "content_sha256": "0337ff3d1345caed17da7b9ea0505bd92ba01d670dd9fb91a075d48c64175c7a",
+    "finish_reason": "stop",
+    "model": "gpt-6-luna",
+    "outcome": "structured_response",
+    "provider_failure": null,
+    "usage": {
+      "completion_tokens": 671,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 512,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 5181,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 4078,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 5852
+    }
+  },
+  "review_attempts": 1,
+  "stage": "review1",
+  "translation_attempts": 1
+}

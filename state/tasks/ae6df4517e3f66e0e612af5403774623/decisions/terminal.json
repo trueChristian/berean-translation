@@ -1,0 +1,14 @@
+{
+  "findings": [
+    {
+      "location": "HTML, poem paragraph beginning « Ce sont des enfants »",
+      "severity": "minor",
+      "source_quote": "leading families in heaven-filled homes",
+      "suggested_fix": "Des pères pieux, des mères pieuses, qui guideront leurs familles dans des foyers empreints du ciel,",
+      "translation_quote": "qui guideront leurs familles dans des foyers remplis du ciel,"
+    }
+  ],
+  "outcome": "complete",
+  "reason": null,
+  "stage": "terminal"
+}

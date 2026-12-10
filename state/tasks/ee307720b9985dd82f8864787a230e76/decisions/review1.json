@@ -1,0 +1,14 @@
+{
+  "findings": [
+    {
+      "location": "HTML, Absatz 1",
+      "severity": "major",
+      "source_quote": "“but your heart is happy, being counted worthy to suffer for Christ”",
+      "suggested_fix": "“sondern dein Herz glücklich ist, weil du für würdig erachtet wirst, um Christi willen zu leiden”",
+      "translation_quote": "“sondern das Herz glücklich ist, weil man es für würdig erachtet, um Christi willen zu leiden”"
+    }
+  ],
+  "outcome": "quality_rejection",
+  "reason": null,
+  "stage": "review1"
+}

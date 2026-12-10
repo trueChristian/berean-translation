@@ -1,0 +1,52 @@
+{
+  "provenance": {
+    "model": "gpt-6-luna",
+    "request_id": "6f9a94b3-5934-4ebb-ab8d-8c69495560af",
+    "response_id": "chatcmpl-EtMUUAwZbE4QcV121bLcL1wG4JGQm",
+    "usage": {
+      "completion_tokens": 718,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 494,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 5119,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 4016,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 5837
+    }
+  },
+  "received_at": "2026-12-10T00:56:28+00:00",
+  "result": {
+    "findings": [
+      {
+        "location": "Financial table, “Church Offerings and Local Support” row",
+        "severity": "major",
+        "source_quote": "Church Offerings and Local Support",
+        "suggested_fix": "תרומות כנסיות ותמיכה מקומית",
+        "translation_quote": "תרומות קהילתיות ותמיכה מקומית"
+      },
+      {
+        "location": "Financial table, “Mailing & Office Supplies” row",
+        "severity": "major",
+        "source_quote": "Mailing & Office Supplies",
+        "suggested_fix": "ציוד למשלוח ולמשרד",
+        "translation_quote": "ציוד למשלוח ולמשרד"
+      },
+      {
+        "location": "Paragraph beginning “Please remember us”",
+        "severity": "minor",
+        "source_quote": "Please remember us in this crucial time at the beginning of the new year.",
+        "suggested_fix": "אנא זכרו אותנו בתקופה מכרעת זו, בתחילת השנה החדשה.",
+        "translation_quote": "אנא זכרו אותנו בתפילותיכם בתקופה מכרעת זו, בתחילת השנה החדשה."
+      }
+    ],
+    "findings_complete": true,
+    "passed": false,
+    "score": 92
+  }
+}

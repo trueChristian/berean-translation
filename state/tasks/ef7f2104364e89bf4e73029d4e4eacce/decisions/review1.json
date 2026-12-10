@@ -1,0 +1,14 @@
+{
+  "findings": [
+    {
+      "location": "Poem, first stanza, third line",
+      "severity": "minor",
+      "source_quote": "For many others fought and wept,",
+      "suggested_fix": "অনেকেই লড়েছে, অশ্রু ঝরিয়েছে,",
+      "translation_quote": "কতজন লড়েছে, অশ্রু ঝরিয়েছে,"
+    }
+  ],
+  "outcome": "quality_pass",
+  "reason": null,
+  "stage": "review1"
+}

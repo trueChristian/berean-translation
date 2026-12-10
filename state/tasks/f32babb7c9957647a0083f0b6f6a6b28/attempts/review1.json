@@ -1,0 +1,32 @@
+{
+  "received_at": "2026-12-10T00:56:42+00:00",
+  "response": {
+    "content": "{\"findings\":[{\"location\":\"Paragraf surat Chico, TX\",\"severity\":\"minor\",\"source_quote\":\"“10,000 acre ranch”\",\"suggested_fix\":\"Gunakan pemisah ribuan yang lazim dalam bahasa Indonesia: “10.000 acre”.\",\"translation_quote\":\"“peternakan seluas 10,000 acre”\"}],\"findings_complete\":true,\"passed\":true,\"score\":99}",
+    "content_bytes": 317,
+    "content_evidence_truncated": false,
+    "content_sha256": "c05b5889d12e8f8615af8ebc490ece96dbbd3be4f015425faeee5ab852eace11",
+    "finish_reason": "stop",
+    "model": "gpt-6-luna",
+    "outcome": "structured_response",
+    "provider_failure": null,
+    "usage": {
+      "completion_tokens": 554,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 455,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 2806,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 1703,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 3360
+    }
+  },
+  "review_attempts": 1,
+  "stage": "review1",
+  "translation_attempts": 1
+}

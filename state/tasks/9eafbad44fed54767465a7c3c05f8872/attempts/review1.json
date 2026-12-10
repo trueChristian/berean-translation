@@ -1,0 +1,32 @@
+{
+  "received_at": "2026-12-10T00:56:11+00:00",
+  "response": {
+    "content": "{\"findings\":[{\"location\":\"Paragraph beginning “Vaders, God is bij jullie”\",\"severity\":\"major\",\"source_quote\":\"“their faith had been tested and stretched, but God always came through, and glorified Himself.”\",\"suggested_fix\":\"“hun geloof op de proef was gesteld en was gegroeid, maar God telkens in hun behoeften voorzag en Zichzelf verheerlijkte.”\",\"translation_quote\":\"“hun geloof op de proef was gesteld en opgerekt, maar God kwam er steeds doorheen en verheerlijkte Zichzelf.”\"}],\"findings_complete\":true,\"passed\":false,\"score\":93}",
+    "content_bytes": 550,
+    "content_evidence_truncated": false,
+    "content_sha256": "db3828482378e6abc56a019a4be09ce458c710103b2f98d57e153f095a990b3a",
+    "finish_reason": "stop",
+    "model": "gpt-6-luna",
+    "outcome": "structured_response",
+    "provider_failure": null,
+    "usage": {
+      "completion_tokens": 981,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 831,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 4588,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 3485,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 5569
+    }
+  },
+  "review_attempts": 1,
+  "stage": "review1",
+  "translation_attempts": 1
+}

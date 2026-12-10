@@ -1,0 +1,38 @@
+{
+  "provenance": {
+    "model": "gpt-6-luna",
+    "request_id": "8db22400-66b5-4afb-8f78-7e5a5090cfe2",
+    "response_id": "chatcmpl-EtMV0wkTLkToUK0g2uJ0wtpYXdG9n",
+    "usage": {
+      "completion_tokens": 652,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 512,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 5568,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 4465,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 6220
+    }
+  },
+  "received_at": "2026-12-10T00:56:36+00:00",
+  "result": {
+    "findings": [
+      {
+        "location": "Paragraph 4, the sentence describing the terms of peace",
+        "severity": "major",
+        "source_quote": "“...the requisite satisfaction for the world’s offences – 1 John 2:2”",
+        "suggested_fix": "Add the omitted reference after “জগতের অপরাধের জন্য”: “(১ যোহন ২:২)”",
+        "translation_quote": "“...জগতের অপরাধের জন্য ঐশ্বরিক ন্যায়বিচারের প্রয়োজনীয় সন্তুষ্টি বিধান করা হয়েছিল—”"
+      }
+    ],
+    "findings_complete": true,
+    "passed": false,
+    "score": 96
+  }
+}

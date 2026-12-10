@@ -1,0 +1,38 @@
+{
+  "provenance": {
+    "model": "gpt-6-luna",
+    "request_id": "7bd9280f-e774-4fb5-b807-5f09e373c2e9",
+    "response_id": "chatcmpl-EtMUtCeS0Vlr1Ftboft7mlIiqvmZP",
+    "usage": {
+      "completion_tokens": 927,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 775,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 2419,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 1316,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 3346
+    }
+  },
+  "received_at": "2026-12-10T00:56:06+00:00",
+  "result": {
+    "findings": [
+      {
+        "location": "Subtitle and all seven paragraphs (the repeated closing phrase)",
+        "severity": "major",
+        "source_quote": "“Dying to Self”; repeated: “that is dying to self.”",
+        "suggested_fix": "Use a clear Bengali rendering of the spiritual idea, such as “নিজেকে অস্বীকার করা” in the subtitle and “তখনই তা নিজেকে অস্বীকার করা” for the repeated closing phrase.",
+        "translation_quote": "Subtitle: “নিজের কাছে মৃত্যুবরণ”; repeated: “তখনই তা নিজের কাছে মৃত্যুবরণ করা।”"
+      }
+    ],
+    "findings_complete": true,
+    "passed": false,
+    "score": 93
+  }
+}

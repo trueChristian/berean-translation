@@ -1,0 +1,21 @@
+{
+  "findings": [
+    {
+      "location": "Schluss, Absatz über Edward Payson",
+      "severity": "major",
+      "source_quote": "“so that he literally did wear grooves in the wooden floor by his bed from his much praying.”",
+      "suggested_fix": "Ersetze die fehlerhafte Wendung durch: „sodass durch sein häufiges Beten tatsächlich Furchen im Holzboden neben seinem Bett entstanden.“",
+      "translation_quote": "„sodass er durch sein häufiges Beten tatsächlich Furchen in den Holzboden neben seinem Bett kniete.“"
+    },
+    {
+      "location": "Gedicht, letzte Zeile",
+      "severity": "minor",
+      "source_quote": "“In faith that I’ll be used.”",
+      "suggested_fix": "Übersetze den Glaubensbezug, etwa: „Im Glauben, dass ich gebraucht werd.“",
+      "translation_quote": "„und Gott wird mich gebrauchen.“"
+    }
+  ],
+  "outcome": "quality_rejection",
+  "reason": null,
+  "stage": "review1"
+}

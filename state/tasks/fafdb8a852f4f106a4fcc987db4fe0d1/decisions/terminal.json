@@ -1,0 +1,21 @@
+{
+  "findings": [
+    {
+      "location": "HTML, абзац 3, цитата Джона Уэсли",
+      "severity": "minor",
+      "source_quote": "in whom is the mind that was in Christ",
+      "suggested_fix": "в которой тот же образ мыслей, что и у Христа",
+      "translation_quote": "в которой пребывает тот же дух, что и во Христе"
+    },
+    {
+      "location": "HTML, абзац 6, первое предложение",
+      "severity": "minor",
+      "source_quote": "It will cost much prayer.",
+      "suggested_fix": "Это потребует усердной молитвы.",
+      "translation_quote": "Оно потребует многих молитв."
+    }
+  ],
+  "outcome": "complete",
+  "reason": null,
+  "stage": "terminal"
+}

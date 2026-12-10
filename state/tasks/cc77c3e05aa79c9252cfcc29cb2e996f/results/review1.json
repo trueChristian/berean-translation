@@ -1,0 +1,38 @@
+{
+  "provenance": {
+    "model": "gpt-6-luna",
+    "request_id": "ae768b95-ad46-4a7e-bd6e-d7648a8d579b",
+    "response_id": "chatcmpl-EtMUYubDPRsSBbcqytwnQQwZq3T1X",
+    "usage": {
+      "completion_tokens": 747,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 635,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 6682,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 5579,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 7429
+    }
+  },
+  "received_at": "2026-12-10T00:56:27+00:00",
+  "result": {
+    "findings": [
+      {
+        "location": "Paragraf pembuka",
+        "severity": "minor",
+        "source_quote": "“this dear old lady”",
+        "suggested_fix": "Ganti “ibu tua yang baik hati ini” dengan “perempuan tua yang terkasih ini” agar tidak menambahkan sifat baik hati yang tidak dinyatakan dalam sumber.",
+        "translation_quote": "“ibu tua yang baik hati ini”"
+      }
+    ],
+    "findings_complete": true,
+    "passed": true,
+    "score": 98
+  }
+}
