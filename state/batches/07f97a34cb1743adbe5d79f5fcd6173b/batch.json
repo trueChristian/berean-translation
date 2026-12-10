@@ -80,6 +80,7 @@
     "f6482580f19be091d0ba00e32ef393a8:correct",
     "f902732d980c46dffbf3f65819ad9fac:correct"
   ],
+  "error_type": "InternalServerError",
   "id": "07f97a34cb1743adbe5d79f5fcd6173b",
   "input_file_id": null,
   "model": "gpt-6.1-sol",
@@ -166,5 +167,6 @@
     "f5c8fd33df0dab85a567c6f6016587f0",
     "f6482580f19be091d0ba00e32ef393a8",
     "f902732d980c46dffbf3f65819ad9fac"
-  ]
+  ],
+  "upload_failures": 1
 }
