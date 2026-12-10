@@ -1,0 +1,163 @@
+{
+  "article_id": "ea67134e-49cc-41db-b48f-3fe777d18bda",
+  "automatic_previous_task": "6e98746348d0a817ccc1b5aeb9ae8b7e",
+  "autonomous": true,
+  "autonomous_recovery": true,
+  "base_html_sha256": null,
+  "base_metadata_sha256": null,
+  "campaign": "auto-1f2b3c85da0d25a415801244652a0b202944ecadf0e46d9ab6903c79aa63eecc",
+  "created_at": "2026-12-10T02:00:17+00:00",
+  "events": [],
+  "findings": [
+    {
+      "location": "تیسرا پیراگراف",
+      "severity": "major",
+      "source_quote": "We want to thank you for the most excellent article for young ladies by May Jo Cassidy",
+      "suggested_fix": "ہم مے جو کیسڈی کا نوجوان خواتین کے لیے بہترین مضمون شائع کرنے پر آپ کا شکریہ ادا کرنا چاہتے ہیں۔",
+      "translation_quote": "ہم اس حالیہ شمارے میں مے جو کیسڈی کے نوجوان خواتین کے لیے بہترین مضمون پر آپ کا شکریہ ادا کرنا چاہتے ہیں۔"
+    },
+    {
+      "location": "چوتھا پیراگراف",
+      "severity": "major",
+      "source_quote": "We have three girls, two young ladies in this category",
+      "suggested_fix": "ہماری تین بیٹیاں ہیں، جن میں سے دو اس زمرے کی نوجوان خواتین ہیں",
+      "translation_quote": "ہماری تین بیٹیاں ہیں، جن میں سے دو اس زمرے کی نوجوان خواتین ہیں"
+    },
+    {
+      "location": "پانچواں پیراگراف",
+      "severity": "major",
+      "source_quote": "I want to thank Mary Jo for placing herself in a position of obedience before the Lord to where she could be so wonderfully used by Him.",
+      "suggested_fix": "میں میری جو کا شکریہ ادا کرنا چاہتی ہوں کہ انہوں نے خود کو خداوند کے حضور فرمانبرداری کی حالت میں رکھا، تاکہ وہ انہیں اتنے عمدہ طریقے سے استعمال کر سکے۔",
+      "translation_quote": "میں میری جو کا شکریہ ادا کرنا چاہتی ہوں کہ انہوں نے خداوند کے حضور فرمانبرداری کی ایسی حالت اختیار کی کہ وہ اُن کے ذریعے اتنے عمدہ طریقے سے کام کر سکا۔"
+    },
+    {
+      "location": "Cowboy Spirit کے مخالفانہ خط میں سوال: لباس کی حیا",
+      "severity": "major",
+      "source_quote": "Is everyone to dress like plains people? Who decides if it is modest? If a person is humble and meek?",
+      "suggested_fix": "کیا سب کو میدانی علاقوں کے لوگوں جیسا لباس پہننا چاہیے؟ یہ کون طے کرتا ہے کہ لباس باحیا ہے؟ کیا یہ اس بات پر منحصر ہے کہ شخص فروتن اور حلیم ہے؟",
+      "translation_quote": "کیا سب کو میدانی علاقوں کے لوگوں جیسا لباس پہننا چاہیے؟ یہ کون طے کرتا ہے کہ لباس باحیا ہے؟ اگر کوئی شخص فروتن اور حلیم ہو؟"
+    },
+    {
+      "location": "آخری خط",
+      "severity": "major",
+      "source_quote": "For behold, He tries the reins to give every man according to His Deeds.",
+      "suggested_fix": "کیونکہ دیکھو، وہ باطن کو آزماتا ہے تاکہ ہر شخص کو اس کے اعمال کے مطابق بدلہ دے۔",
+      "translation_quote": "کیونکہ دیکھو، وہ ہر شخص کو اُس کے اعمال کے مطابق بدلہ دینے کے لیے اُس کے باطن کو آزماتا ہے۔"
+    },
+    {
+      "location": "عنوان",
+      "severity": "minor",
+      "source_quote": "Precious Letters from Our Readers",
+      "suggested_fix": "ہمارے قارئین کے قیمتی خطوط",
+      "translation_quote": "ہمارے قارئین کے قیمتی خطوط"
+    }
+  ],
+  "id": "1e289ac2cd9ed8f0edca1ae954142051",
+  "issue_id": "5506718d-515a-46be-9107-b916f8f90710",
+  "language": "urd",
+  "model": "gpt-6.1-sol",
+  "models": {
+    "gpt-4.1": {
+      "api_model": "gpt-4.1-2025-04-14",
+      "context_tokens": 1047576,
+      "input_batch_usd_per_million": 1.0,
+      "max_output_tokens": 32768,
+      "output_batch_usd_per_million": 4.0,
+      "quality_note": "Higher-cost translation or reviewer option.",
+      "reasoning_effort": null
+    },
+    "gpt-4.1-mini": {
+      "api_model": "gpt-4.1-mini-2025-04-14",
+      "context_tokens": 1047576,
+      "input_batch_usd_per_million": 0.2,
+      "max_output_tokens": 32768,
+      "output_batch_usd_per_million": 0.8,
+      "quality_note": "Default cost-conscious candidate; not certified for theological accuracy in every language.",
+      "reasoning_effort": null
+    },
+    "gpt-4.1-nano": {
+      "api_model": "gpt-4.1-nano-2025-04-14",
+      "context_tokens": 1047576,
+      "input_batch_usd_per_million": 0.05,
+      "max_output_tokens": 32768,
+      "output_batch_usd_per_million": 0.2,
+      "quality_note": "Lowest-cost option in this registry; benchmark before bulk publication.",
+      "reasoning_effort": null
+    },
+    "gpt-5-mini": {
+      "api_model": "gpt-5-mini-2025-08-07",
+      "context_tokens": 400000,
+      "input_batch_usd_per_million": 0.125,
+      "max_output_tokens": 128000,
+      "output_batch_usd_per_million": 1.0,
+      "quality_note": "Reasoning tokens consume output budget; benchmark total cost and quality.",
+      "reasoning_effort": "low"
+    },
+    "gpt-6-astra": {
+      "api_model": "gpt-6-astra",
+      "cache_write_batch_usd_per_million": 6.25,
+      "cached_input_batch_usd_per_million": 0.5,
+      "context_tokens": 1050000,
+      "input_batch_usd_per_million": 5.0,
+      "long_context_input_multiplier": 2.0,
+      "long_context_output_multiplier": 1.5,
+      "long_context_threshold_tokens": 272000,
+      "max_output_tokens": 128000,
+      "output_batch_usd_per_million": 25.0,
+      "pricing_verified_on": "2026-10-02",
+      "quality_note": "Higher-cost manual recovery option. Documented API alias; no dated snapshot is published. Reasoning shares the output cap. Quality gates remain required.",
+      "reasoning_effort": "low"
+    },
+    "gpt-6-luna": {
+      "api_model": "gpt-6-luna",
+      "cache_write_batch_usd_per_million": 0.0625,
+      "cached_input_batch_usd_per_million": 0.005,
+      "context_tokens": 1050000,
+      "input_batch_usd_per_million": 0.05,
+      "long_context_input_multiplier": 2.0,
+      "long_context_output_multiplier": 1.5,
+      "long_context_threshold_tokens": 272000,
+      "max_output_tokens": 128000,
+      "output_batch_usd_per_million": 0.25,
+      "pricing_verified_on": "2026-10-02",
+      "quality_note": "Affordable default for new manual translation and review campaigns. Documented API alias; no dated snapshot is published. Reasoning shares the output cap. Benchmark theological accuracy; quality gates remain required.",
+      "reasoning_effort": "low"
+    },
+    "gpt-6.1-sol": {
+      "api_model": "gpt-6.1-sol",
+      "cache_write_batch_usd_per_million": 1.25,
+      "cached_input_batch_usd_per_million": 0.05,
+      "context_tokens": 1050000,
+      "input_batch_usd_per_million": 1.0,
+      "long_context_input_multiplier": 2.0,
+      "long_context_output_multiplier": 1.5,
+      "long_context_threshold_tokens": 272000,
+      "max_output_tokens": 128000,
+      "output_batch_usd_per_million": 5.0,
+      "pricing_verified_on": "2026-10-02",
+      "quality_note": "Stronger downstream recovery option. Documented API alias; no dated snapshot is published. Reasoning shares the output cap. Quality gates remain required.",
+      "reasoning_effort": "low"
+    }
+  },
+  "protected": false,
+  "rejection_reason": "Audit the full candidate against the authoritative English and substantiate each finding",
+  "review_attempts": 0,
+  "review_model": "gpt-6.1-sol",
+  "source_snapshot": "state/sources/ff1f8743fb7aa6146979a32e4fb0b334ae5c05570cfaeef231284a336b4f4125.json",
+  "stage": "correct",
+  "stage_budget": {
+    "initial_stage": "correct",
+    "max_candidate_bytes": 120000,
+    "max_findings_bytes": 32768,
+    "stages_usd": {
+      "correct": 0.191523,
+      "review2": 0.35816
+    },
+    "total_reserved_usd": 0.549683,
+    "version": 1
+  },
+  "status": "queued",
+  "translation_attempts": 0,
+  "translation_key": "f5186079b0ccf0637fb2713172db8797dcad6a870a535becdc6ac900cccd18da",
+  "translation_model_actual": "gpt-6-luna"
+}
