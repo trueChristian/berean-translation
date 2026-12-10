@@ -1,0 +1,32 @@
+{
+  "received_at": "2026-12-10T07:11:43+00:00",
+  "response": {
+    "content": "{\"html\":\"<article data-article-id=\\\"bfff16aa-7646-43a4-b51a-e96de425fc88\\\">\\n<p class=\\\"drop-cap\\\">Det onda från gårdagen är borta, och det som är bestämt för morgondagen har ännu inte kommit. Vore det inte gott om vi kunde leva med Herren en dag i taget? Detta påminner mig om en fabel. En far bad ett litet barn att bära en stor vedhög. Barnet försökte, men det översteg dess krafter; det kunde inte lyfta den. Då tog fadern bort banden och sade: ”Bär en pinne i taget.” Det gjorde barnet utan svårighet, tills hela högen var bortforslad.</p>\\n<figure>\\n  <img src=\\\"/images/articles/bfff16aa-7646-43a4-b51a-e96de425fc88-1.jpg\\\" alt=\\\"En äldre man bredvid en yngre man som bär en vedbunt\\\">\\n</figure>\\n<p>På samma sätt portionerar vår vise och nådige Herre ut månadens eller årets bekymmer, som skulle vara alltför tunga för oss om de kom på en gång, i dagliga delar. Vi har så att säga en pinne att bära varje dag. Men ofta, när vi har burit pinnen hela dagen, <em>kan vi inte</em> eller <em>vill vi inte</em> lägga ner den på kvällen. Och vi plockar upp pinnarna som är avsedda för kommande dagar eller veckor långt före den utsatta tiden. Det är inte konstigt att vi säger: ”Åh, vilken tung börda!” ”Åh, vad trött jag är.” Dagen kommer då vi hoppas kunna lägga ner varje börda och för alltid ta farväl av synd, sorg och bekymmer.</p>\\n</article>\\n\",\"section\":null,\"subtitle\":null,\"title\":\"En pinne i taget\"}",
+    "content_bytes": 1477,
+    "content_evidence_truncated": false,
+    "content_sha256": "5badecd5a20b474a2f39c6a39212cb05c8ae9a758efbb51fff923153b4d043b2",
+    "finish_reason": "stop",
+    "model": "gpt-6-luna",
+    "outcome": "structured_response",
+    "provider_failure": null,
+    "usage": {
+      "completion_tokens": 577,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 134,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 1768,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 1765,
+        "cached_tokens": 0
+      },
+      "total_tokens": 2345
+    }
+  },
+  "review_attempts": 0,
+  "stage": "correct",
+  "translation_attempts": 2
+}
