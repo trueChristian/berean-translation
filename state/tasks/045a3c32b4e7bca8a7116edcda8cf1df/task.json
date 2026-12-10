@@ -5,7 +5,6 @@
   "autonomous_recovery": true,
   "base_html_sha256": null,
   "base_metadata_sha256": null,
-  "batch": "0914fd67645843b28718003a27037d52",
   "campaign": "auto-73065fa984de58fb86da41a9c621016ce5b8e36263293ff1c9134294b47c3a57",
   "created_at": "2026-12-07T09:12:25+00:00",
   "events": [
@@ -48,18 +47,31 @@
         },
         "total_tokens": 11900
       }
+    },
+    {
+      "model": "gpt-6.1-sol",
+      "stage": "review2",
+      "usage": {
+        "completion_tokens": 85,
+        "completion_tokens_details": {
+          "accepted_prediction_tokens": 0,
+          "audio_tokens": 0,
+          "reasoning_tokens": 53,
+          "rejected_prediction_tokens": 0
+        },
+        "prompt_tokens": 8090,
+        "prompt_tokens_details": {
+          "audio_tokens": 0,
+          "cache_write_tokens": 6987,
+          "cached_tokens": 1100
+        },
+        "total_tokens": 8175
+      }
     }
   ],
   "failure_kind": "structured_response",
-  "findings": [
-    {
-      "location": "translation.html, último párrafo, cita de Isaías 61:1-3",
-      "severity": "major",
-      "source_quote": "To appoint unto them that mourn in Zion, to give unto them beauty for ashes",
-      "suggested_fix": "Sustituir «A ordenar a Sión a los enlutados, para darles belleza en lugar de ceniza» por «A conceder a los que están de luto en Sión belleza en lugar de ceniza».",
-      "translation_quote": "A ordenar a Sión a los enlutados, para darles belleza en lugar de ceniza"
-    }
-  ],
+  "findings": [],
+  "finished_at": "2026-12-10T09:17:11+00:00",
   "id": "045a3c32b4e7bca8a7116edcda8cf1df",
   "issue_id": "1933c1f0-be1f-561a-b470-79a5ced64c04",
   "language": "spa",
@@ -148,7 +160,7 @@
     }
   },
   "protected": false,
-  "quality_score": 96,
+  "quality_score": 99,
   "rejection_reason": "Audit the full candidate against the authoritative English and substantiate each finding",
   "review_attempts": 2,
   "review_model": "gpt-6.1-sol",
@@ -167,7 +179,7 @@
     "total_reserved_usd": 0.758304,
     "version": 1
   },
-  "status": "in_batch",
+  "status": "complete",
   "translation_attempts": 1,
   "translation_key": "94f14fd3a9ce5a4b7f98c3ed867384ea53fbe977fb36e96d26fbd857975376fd",
   "translation_model_actual": "gpt-6.1-sol"
