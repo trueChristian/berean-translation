@@ -1,34 +1,38 @@
 {
   "campaign": "auto-6f17a4fbce3274855c9dbad70df67644ad716082e24551e0ad132bef627d4a54",
+  "collected_at": "2026-12-10T04:21:12+00:00",
+  "completed_at": "2026-12-10T04:21:12+00:00",
   "created_at": "2026-12-10T04:03:05+00:00",
   "custom_ids": [
     "402dd8ba67c8cb6a38ccb87d50fc56ac:review1"
   ],
   "id": "46438a3be12a4aceb6020df5b730167d",
   "input_file_id": "file-X16eruL1AjParGCJPJhY9E",
+  "last_collector_visit_at": "2026-12-10T04:21:12+00:00",
+  "last_polled_at": "2026-12-10T04:21:12+00:00",
   "model": "gpt-6.1-sol",
   "payload_sha256": "2c7dc6ac2b2199ac2b808e5daf24556ddf849aff0706e3fb5835560bcf7c4fe4",
   "remote_cancelled_at": null,
   "remote_cancelling_at": null,
-  "remote_completed_at": null,
+  "remote_completed_at": 1796875461,
   "remote_created_at": 1796875424,
   "remote_errors": [],
   "remote_expired_at": null,
   "remote_expires_at": 1796961824,
   "remote_failed_at": null,
-  "remote_finalizing_at": null,
+  "remote_finalizing_at": 1796875459,
   "remote_id": "batch_6b1a24a051d8819099aadea51fdc7c53",
-  "remote_in_progress_at": null,
-  "remote_observed_at": "2026-12-10T04:03:44+00:00",
+  "remote_in_progress_at": 1796875425,
+  "remote_observed_at": "2026-12-10T04:21:12+00:00",
   "remote_request_counts": {
-    "completed": 0,
+    "completed": 1,
     "failed": 0,
-    "total": 0
+    "total": 1
   },
-  "remote_status": "validating",
+  "remote_status": "completed",
   "reserved_usd": 0.101125,
   "stage": "review1",
-  "status": "submitted",
+  "status": "collected",
   "submission_started_at": "2026-12-10T04:03:38+00:00",
   "tasks": [
     "402dd8ba67c8cb6a38ccb87d50fc56ac"
