@@ -5,10 +5,11 @@
   "autonomous_recovery": true,
   "base_html_sha256": null,
   "base_metadata_sha256": null,
-  "batch": "701ab6c0383e4f55b1a641860a2a2340",
   "campaign": "auto-33d6f75d8877721e2605e99ebcf99bdcae4ecb7a6fe2fb07cee0f66191b96bd5",
   "created_at": "2026-12-09T17:16:11+00:00",
   "events": [],
+  "failure": "Batch request failed: provider_error (HTTP 503). Inspect this batch in the provider dashboard and its persisted input; no automatic replacement will be submitted.",
+  "failure_kind": "provider_error",
   "findings": [
     {
       "location": "HTML/metadata contract",
@@ -18,6 +19,7 @@
       "translation_quote": ""
     }
   ],
+  "finished_at": "2026-12-10T04:21:06+00:00",
   "id": "c4316473f46be747090e861bf4e6de71",
   "issue_id": "c2131dad-e542-435d-b25f-41b6106cc717",
   "language": "cmn",
@@ -106,6 +108,11 @@
     }
   },
   "protected": false,
+  "provider_failure": {
+    "action": "Inspect this batch in the provider dashboard and its persisted input; no automatic replacement will be submitted.",
+    "code": "provider_error",
+    "http_status": 503
+  },
   "rejection_reason": "Audit the full candidate against the authoritative English and substantiate each finding",
   "review_attempts": 0,
   "review_model": "gpt-6.1-sol",
@@ -122,7 +129,7 @@
     "total_reserved_usd": 0.570362,
     "version": 1
   },
-  "status": "in_batch",
+  "status": "not_ready",
   "translation_attempts": 1,
   "translation_key": "c5b18dc4f12ee15a1ba2065a07abe7861ba7d8de48268e6781b23aee843db2fe",
   "translation_model_actual": "gpt-6-luna"

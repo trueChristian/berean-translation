@@ -1,0 +1,32 @@
+{
+  "received_at": "2026-12-10T04:21:05+00:00",
+  "response": {
+    "content": "{\"html\":\"<article data-article-id=\\\"dfc80edf-efff-4f43-a0b6-f0328948b30b\\\">\\n  <figure>\\n    <img src=\\\"/images/articles/dfc80edf-efff-4f43-a0b6-f0328948b30b-1.png\\\" alt=\\\"낡은 코트를 입고 모자를 쓴 맨발의 여성 삽화\\\" loading=\\\"lazy\\\">\\n  </figure>\\n\\n  <div class=\\\"poem\\\">\\n    <p>가끔 나는 그녀를 보았다 …<br>\\n    어쩌면 쇼핑몰에서<br>\\n    그런 카트 하나를 밀고 있었다<br>\\n    늘 엉뚱한 쪽으로 기울어,<br>\\n    비뚤비뚤 나아가는,<br>\\n    휘어진 채로 —<br>\\n    그녀 자신의 삶처럼.<br>\\n    그녀의 얼굴은 핏기가 없고,<br>\\n    창백하고 수척했다,<br>\\n    굶주렸지만, 음식이 고픈 것은 아니었다,<br>\\n    감당하기엔 너무 큰 짐을 지고 있었다.<br>\\n    그러면 나는 그녀를 바라보며<br>\\n    왜 저 모습이 내가 아닌지 생각한다.</p>\\n\\n    <p>거리에서도 그녀를 보았다,<br>\\n    아주 여러 모습으로 —<br>\\n    그녀는 늘 같은 모습은 아니지만<br>\\n    언제나,<br>\\n    언제나 길을 잃고 있다.<br>\\n    수천 명의 사람들 틈에 있는<br>\\n    어린아이처럼<br>\\n    그들도 똑같이 길을 잃었거나,<br>\\n    아니면 너무 바빠 길을 알려 주지 못한다<br>\\n    더는<br>\\n    헤매지 않도록.<br>\\n    나는 늘 그녀를 눈여겨 찾기에 그녀를 안다.<br>\\n    하지만 그녀는 누구인가?<br>\\n    그녀는 바로<br>\\n    나일 수도 있는 소녀다.</p>\\n\\n    <p>가끔은 어디를 바라보든<br>\\n    그녀가 보이는 듯하다,<br>\\n    괴로워하고 상처 입은 채, 죄의 비참함 속에서,<br>\\n    마음이 참혹할 만큼 가난하고,<br>\\n    마음의 슬픔에 빠져 허우적대는 —<br>\\n    어쩌면 자신이 저지른 일 때문에<br>\\n    아니면 어쩌면<br>\\n    다른 사람들이 그녀에게 한 일 때문에.</p>\\n\\n    <p>가끔은 …<br>\\n    그녀를 바라볼 때면<br>\\n    나는 교만한 마음으로 눈을 돌린다<br>\\n    보지 않아도 되도록<br>\\n    그녀의 고통과<br>\\n    더러움을.</p>\\n\\n    <p>하나님께서 마침내<br>\\n    그분의 양날 선 칼로<br>\\n    내 마음을 가르실 때까지<br>\\n    그러면 나는 벌거벗은 채 서서,<br>\\n    떤다.<br>\\n    기억하면서<br>\\n    하나님의 은혜가 아니었다면<br>\\n    나도 저 자리에 있으리라는 것을.</p>\\n  </div>\\n\\n  <p class=\\\"byline\\\"><em>~L.H.</em></p>\\n</article>\\n\",\"section\":null,\"subtitle\":null,\"title\":\"나일 수도 있는 소녀\"}",
+    "content_bytes": 2577,
+    "content_evidence_truncated": false,
+    "content_sha256": "50cc0de44821064075f2812dc627689d80166fb3197fe1d8e7a0c12a6c21c63d",
+    "finish_reason": "stop",
+    "model": "gpt-6.1-sol",
+    "outcome": "structured_response",
+    "provider_failure": null,
+    "usage": {
+      "completion_tokens": 847,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 39,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 2668,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 1633,
+        "cached_tokens": 1032
+      },
+      "total_tokens": 3515
+    }
+  },
+  "review_attempts": 0,
+  "stage": "correct",
+  "translation_attempts": 1
+}

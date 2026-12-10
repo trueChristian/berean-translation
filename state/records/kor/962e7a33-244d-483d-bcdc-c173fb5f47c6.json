@@ -20,6 +20,12 @@
       "event": "automatic_requested",
       "previous_task": "7f2813d68fcf212f3fa273a231292dd6",
       "task": "1fa52ee16a413989a06f43dd33555e7a"
+    },
+    {
+      "at": "2026-12-10T04:21:04+00:00",
+      "event": "not_ready",
+      "reason": "Batch request failed: provider_error (HTTP 503). Inspect this batch in the provider dashboard and its persisted input; no automatic replacement will be submitted.",
+      "task": "1fa52ee16a413989a06f43dd33555e7a"
     }
   ],
   "language": "kor",
