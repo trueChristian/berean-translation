@@ -5,11 +5,145 @@
   "autonomous_recovery": true,
   "base_html_sha256": null,
   "base_metadata_sha256": null,
-  "batch": "c12f00328ce943b0be1597660c82acf2",
   "campaign": "auto-6f0372b6a809536943a206c6cac89687675f47c13b9c4e4270e96d40b3052ab2",
   "created_at": "2026-12-07T09:12:44+00:00",
-  "events": [],
-  "findings": [],
+  "events": [
+    {
+      "model": "gpt-6.1-sol",
+      "stage": "review1",
+      "usage": {
+        "completion_tokens": 1912,
+        "completion_tokens_details": {
+          "accepted_prediction_tokens": 0,
+          "audio_tokens": 0,
+          "reasoning_tokens": 101,
+          "rejected_prediction_tokens": 0
+        },
+        "prompt_tokens": 6076,
+        "prompt_tokens_details": {
+          "audio_tokens": 0,
+          "cache_write_tokens": 6073,
+          "cached_tokens": 0
+        },
+        "total_tokens": 7988
+      }
+    }
+  ],
+  "failure_kind": "structured_response",
+  "findings": [
+    {
+      "location": "html, paragraph 3, Sunday-school teachers",
+      "severity": "major",
+      "source_quote": "seventy or eighty teachers",
+      "suggested_fix": "Vervang “sewe- of tagtig onderwysers” met “sewentig of tagtig onderwysers”.",
+      "translation_quote": "sewe- of tagtig onderwysers"
+    },
+    {
+      "location": "html, paragraph 5, friends’ objection",
+      "severity": "major",
+      "source_quote": "Against the protest of his amazed friends",
+      "suggested_fix": "Vervang met “Ondanks die beswaar van sy verbaasde vriende”.",
+      "translation_quote": "Teen die beleid van sy verbaasde vriende"
+    },
+    {
+      "location": "html, poem stanza 3, final line",
+      "severity": "major",
+      "source_quote": "Come, not to sojourn, but abide, with me.",
+      "suggested_fix": "Vervang die reël met “Kom, nie om net tydelik te vertoef nie, maar om by my te bly.”",
+      "translation_quote": "Kom, nie om net te bly nie, maar bly by my."
+    },
+    {
+      "location": "html, poem stanza 5, first line",
+      "severity": "major",
+      "source_quote": "Thou on my head in early youth didst smile;",
+      "suggested_fix": "Vervang die reël met “U het in my vroeë jeug op my neergeglimlag;”.",
+      "translation_quote": "Gij het oor my geboë in my vroeë jeug;"
+    },
+    {
+      "location": "html, poem stanza 8, third line",
+      "severity": "major",
+      "source_quote": "Heaven’s morning breaks, and earth’s vain shadows flee:",
+      "suggested_fix": "Vervang die reël met “Die hemelse oggend breek aan, en die aarde se ydele skaduwees vlug:”.",
+      "translation_quote": "Hemelse môre breek, en die aardse skynsels vlug:"
+    },
+    {
+      "location": "html, Emmaus paragraph and following paragraph",
+      "severity": "major",
+      "source_quote": "the resurrected Christ Jesus; the risen Lord",
+      "suggested_fix": "Vervang “die verrewekte Christus Jesus” met “die opgestane Christus Jesus” en “die verrewe Heer” met “die opgestane Here”.",
+      "translation_quote": "die verrewekte Christus Jesus; die verrewe Heer"
+    },
+    {
+      "location": "html, Emmaus paragraph, Scripture quotation",
+      "severity": "major",
+      "source_quote": "But they constrained him, saying, Abide with us: for it is toward evening, and the day is far spent.",
+      "suggested_fix": "Vervang hierdie sin binne die bestaande em-element met “Maar hulle het by Hom aangedring en gesê: ‘Bly by ons, want dit word aand en die dag is al ver gevorder.’”.",
+      "translation_quote": "Toe het hulle Hom aangespreek en gesê: ‘Bly by ons; want dit is al na die aand en die dag is al verby.’"
+    },
+    {
+      "location": "html, paragraph following the Emmaus quotation",
+      "severity": "major",
+      "source_quote": "so was the meaning of this song written in the “shadows of death” to the hymn writer",
+      "suggested_fix": "Vervang die gedeelte vanaf “so is” met “so het hierdie lied, wat in die ‘skaduwees van die dood’ geskryf is, dieselfde betekenis vir die gesangskrywer gehad.”",
+      "translation_quote": "so is die betekenis van hierdie lied in die “skaduwees van die dood” vir die liedjieskrywer geskryf"
+    },
+    {
+      "location": "html, concluding paragraph",
+      "severity": "major",
+      "source_quote": "to touch and minister the Gospel to those poor people among whom he lived",
+      "suggested_fix": "Vervang met “om daardie arm mense onder wie hy gewoon het, aan te raak en die Evangelie aan hulle te bedien”.",
+      "translation_quote": "om die Evangelie te raak en te bedien aan daardie arme mense onder wie hy gewoon het"
+    },
+    {
+      "location": "html, paragraphs 1–3 and 5",
+      "severity": "minor",
+      "source_quote": "this servant of God; comparative poverty; providence of God; at the bedside; greatly weakened",
+      "suggested_fix": "Gebruik onderskeidelik “hierdie dienaar van God”, “betreklike armoede”, “voorsienigheid van God”, “by die bed” en “baie verswak”.",
+      "translation_quote": "hierdie diensbaar van God; vergelykende armoede; voorzienigheid van God; aan die sybed; sterk verflenter"
+    },
+    {
+      "location": "html, poem stanzas 2, 3, 5 and 7",
+      "severity": "minor",
+      "source_quote": "O Thou; Thou dwell’st; Thou ... thou hast; Thou abide",
+      "suggested_fix": "Vervang elke voorkoms van “Gij” in hierdie strofes met die standaard-Afrikaanse “U”.",
+      "translation_quote": "O Gij; Gij met U dissipels; Gij het ... Gij my nie; Gij by my bly"
+    },
+    {
+      "location": "html, poem stanzas 1, 2 and 7",
+      "severity": "minor",
+      "source_quote": "other helpers fail; Earth’s joys grow dim; Where is death’s sting?",
+      "suggested_fix": "Gebruik onderskeidelik “ander helpers faal”, “Aardse vreugdes verdof” en “Waar is die dood se angel?”.",
+      "translation_quote": "ander helper faal; Aardse vreugdes dof; Waar is die stekel van die dood?"
+    },
+    {
+      "location": "html, image alt attribute",
+      "severity": "minor",
+      "source_quote": "Sheet music for",
+      "suggested_fix": "Vervang “Bladspeelmusiek van” met “Bladmusiek vir”, en behou die res van die alt-teks en alle ander beeldattribute.",
+      "translation_quote": "Bladspeelmusiek van"
+    },
+    {
+      "location": "html, Emmaus paragraph and following paragraph",
+      "severity": "minor",
+      "source_quote": "The scene behind this hymn; somewhat sad and discouraged disciples; between that scene",
+      "suggested_fix": "Gebruik “Die toneel agter hierdie gesang”, “ietwat bedroefde en moedelose dissipels” en “tussen daardie toneel”.",
+      "translation_quote": "Die skildery agter hierdie gesang; ietwat bedroefde en moedeloos gelaat dissipels; tussen daardie skildery"
+    },
+    {
+      "location": "html, two paragraphs about the hymn’s melody",
+      "severity": "minor",
+      "source_quote": "composed a tune; composed 50 tunes",
+      "suggested_fix": "Vervang albei voorkomste van “gecomponeer” met “gekomponeer”.",
+      "translation_quote": "’n melodie ... gecomponeer; 50 melodieë ... gecomponeer"
+    },
+    {
+      "location": "html, final reference paragraph",
+      "severity": "minor",
+      "source_quote": "References:; Author-; Composer-; Tune Name",
+      "suggested_fix": "Vertaal die etikette as “Bronne:”, “Skrywer-”, “Komponis-” en “Melodienaam”; behou die bestaande tags, titels, name en datums.",
+      "translation_quote": "References:; Author-; Composer-; Tune Name"
+    }
+  ],
   "id": "6248fadc5ee87bb37e600e20b7f040ed",
   "issue_id": "1a7070c9-fd4f-546b-a220-f267ddb8cf5f",
   "language": "afr",
@@ -98,11 +232,13 @@
     }
   },
   "protected": false,
+  "quality_score": 77,
   "rejection_reason": "Audit the full candidate against the authoritative English and substantiate each finding",
   "review_attempts": 1,
   "review_model": "gpt-6.1-sol",
+  "review_model_actual": "gpt-6.1-sol",
   "source_snapshot": "state/sources/4edc62ec40603cbb629a5274f380a8df79d2ef113be92eb5013535a57f3d95a9.json",
-  "stage": "review1",
+  "stage": "correct",
   "stage_budget": {
     "initial_stage": "review1",
     "max_candidate_bytes": 120000,
@@ -115,7 +251,7 @@
     "total_reserved_usd": 0.724106,
     "version": 1
   },
-  "status": "in_batch",
+  "status": "queued",
   "translation_attempts": 0,
   "translation_key": "79b5e55e7fb97aab3761e2459a9fb23bb81c9f448b930a8dba60f876efb6606b",
   "translation_model_actual": "gpt-5-mini-2025-08-07"
