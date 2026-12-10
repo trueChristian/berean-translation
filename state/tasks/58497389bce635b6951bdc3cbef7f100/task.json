@@ -5,7 +5,6 @@
   "autonomous_recovery": false,
   "base_html_sha256": null,
   "base_metadata_sha256": null,
-  "batch": "a2d39265745a4b47ad0a304a814dd310",
   "campaign": "auto-6e736f541e9d200dd8e73c54e961f24c96b0d01c8476a2a2f145e6ea5909dfdd",
   "created_at": "2026-12-07T10:58:34+00:00",
   "events": [
@@ -28,10 +27,39 @@
         },
         "total_tokens": 2026
       }
+    },
+    {
+      "model": "gpt-6-luna",
+      "stage": "review1",
+      "usage": {
+        "completion_tokens": 471,
+        "completion_tokens_details": {
+          "accepted_prediction_tokens": 0,
+          "audio_tokens": 0,
+          "reasoning_tokens": 372,
+          "rejected_prediction_tokens": 0
+        },
+        "prompt_tokens": 2259,
+        "prompt_tokens_details": {
+          "audio_tokens": 0,
+          "cache_write_tokens": 2256,
+          "cached_tokens": 0
+        },
+        "total_tokens": 2730
+      }
     }
   ],
   "failure_kind": "structured_response",
-  "findings": [],
+  "findings": [
+    {
+      "location": "Poem, stanza 2, line 2",
+      "severity": "minor",
+      "source_quote": "Is it not possible? Can we not tell?",
+      "suggested_fix": "أليس ذلك ممكنًا؟ أما نستطيع أن نعرف؟",
+      "translation_quote": "أليس ذلك ممكنًا؟ أما نستطيع أن نرى؟"
+    }
+  ],
+  "finished_at": "2026-12-10T03:19:22+00:00",
   "id": "58497389bce635b6951bdc3cbef7f100",
   "issue_id": "04a01f9c-a7aa-5c96-91a0-e3fdca6d3612",
   "language": "ara",
@@ -120,9 +148,11 @@
     }
   },
   "protected": false,
+  "quality_score": 98,
   "rejection_reason": "Audit the full candidate against the authoritative English and substantiate each finding",
   "review_attempts": 1,
   "review_model": "gpt-6-luna",
+  "review_model_actual": "gpt-6-luna",
   "source_snapshot": "state/sources/2e8d59493ca92d2d12c0d57186a69ba0de75294b2d65666a0e6cbce3c49fa5a2.json",
   "stage": "review1",
   "stage_budget": {
@@ -138,7 +168,7 @@
     "total_reserved_usd": 0.086138,
     "version": 1
   },
-  "status": "in_batch",
+  "status": "complete",
   "translation_attempts": 1,
   "translation_key": "b569013110b89a4cf66b2e394088fe6233293b95647b960723dcc41f376a5624",
   "translation_model_actual": "gpt-6-luna"
