@@ -5,11 +5,89 @@
   "autonomous_recovery": true,
   "base_html_sha256": null,
   "base_metadata_sha256": null,
-  "batch": "7de3d58cec124d12b2ce9f0abb8e22a3",
   "campaign": "auto-6e58579a818e7c3171d2bbb79c86924eb1c95e81793a4f3abfa93e3bfdf6a5f0",
   "created_at": "2026-12-04T12:59:01+00:00",
-  "events": [],
-  "findings": [],
+  "events": [
+    {
+      "model": "gpt-6.1-sol",
+      "stage": "review1",
+      "usage": {
+        "completion_tokens": 1095,
+        "completion_tokens_details": {
+          "accepted_prediction_tokens": 0,
+          "audio_tokens": 0,
+          "reasoning_tokens": 146,
+          "rejected_prediction_tokens": 0
+        },
+        "prompt_tokens": 10010,
+        "prompt_tokens_details": {
+          "audio_tokens": 0,
+          "cache_write_tokens": 10007,
+          "cached_tokens": 0
+        },
+        "total_tokens": 11105
+      }
+    }
+  ],
+  "failure_kind": "structured_response",
+  "findings": [
+    {
+      "location": "translation.html, erste Schriftstellenliste, 1. Timotheus 2,11-14",
+      "severity": "major",
+      "source_quote": "the woman being deceived was in the transgression",
+      "suggested_fix": "Ersetze „die Frau aber ist verführt worden und hat Übertreten erlitten“ durch „die Frau aber wurde verführt und geriet in Übertretung“.",
+      "translation_quote": "die Frau aber ist verführt worden und hat Übertreten erlitten"
+    },
+    {
+      "location": "translation.html, Absatz mit 1. Mose 2,18",
+      "severity": "major",
+      "source_quote": "an help [helper, aid, supporter] meet [suitable, appropriate, complementary] for him",
+      "suggested_fix": "Ersetze „eine Hilfe machen, die vor ihm sei“ durch „eine Hilfe [Helferin, Beistand, Unterstützerin] machen, die zu ihm passt [geeignet, angemessen, ergänzend]“.",
+      "translation_quote": "eine Hilfe machen, die vor ihm sei"
+    },
+    {
+      "location": "translation.html, aside, Römer 5,12-14",
+      "severity": "major",
+      "source_quote": "by one man [not one woman] ... even over them [Adam’s descendants—all of the human race]",
+      "suggested_fix": "Ergänze die ausgelassenen Erläuterungen: „durch einen Menschen [nicht durch eine Frau]“ und „auch über die [Adams Nachkommen – das gesamte Menschengeschlecht], die nicht gesündigt hatten“.",
+      "translation_quote": "durch einen Menschen ... auch über die, die nicht gesündigt hatten"
+    },
+    {
+      "location": "translation.html, Absatz über die heranwachsenden Kinder",
+      "severity": "minor",
+      "source_quote": "our plain churches",
+      "suggested_fix": "Ersetze „unseren einfachen Kirchen“ durch „unseren auf schlichte Lebensführung bedachten Gemeinden“; gemeint ist die religiöse Gemeinschaft, nicht die Einfachheit von Kirchengebäuden.",
+      "translation_quote": "unseren einfachen Kirchen"
+    },
+    {
+      "location": "translation.html, erster Absatz",
+      "severity": "minor",
+      "source_quote": "I don’t want to look back in a wrong way",
+      "suggested_fix": "Ersetze „Ich möchte nicht im Unrecht zurückblicken“ durch „Ich möchte nicht auf falsche Weise zurückblicken“.",
+      "translation_quote": "Ich möchte nicht im Unrecht zurückblicken"
+    },
+    {
+      "location": "translation.html, Absatz über Gottes Ordnung",
+      "severity": "minor",
+      "source_quote": "it’s no different in the husband-and-wife relationship",
+      "suggested_fix": "Ersetze „es ist nicht anders in der Ehelehre“ durch „in der Beziehung zwischen Mann und Frau ist es nicht anders“.",
+      "translation_quote": "es ist nicht anders in der Ehelehre"
+    },
+    {
+      "location": "translation.html, Schöpfungsabsatz; Absatz über Vergebung; Bericht über das erste Kind; Absatz über die eigene Kindheit",
+      "severity": "minor",
+      "source_quote": "glorify Him; press on to be one together; One of the first times; Neither of my parents",
+      "suggested_fix": "Korrigiere die entsprechenden Stellen zu „ihn verherrlichten“, „weiter danach streben, miteinander eins zu sein“, „Eines der ersten Male“ und „Keiner meiner beiden Elternteile“.",
+      "translation_quote": "ihm verherrlichten; gemeinsam eins weiterzugehen; Einer der ersten Male; Keiner meiner Eltern"
+    },
+    {
+      "location": "translation.html, aside, Überschrift",
+      "severity": "minor",
+      "source_quote": "Editor’s Note:",
+      "suggested_fix": "Verwende die geschlechtsneutrale Form „Anmerkung der Redaktion:“; das Geschlecht der redaktionellen Person ist im Ausgangstext nicht angegeben.",
+      "translation_quote": "Hinweis der Redakteurin:"
+    }
+  ],
   "id": "c022fb5edcecb91d1b765c82d4c74a4b",
   "issue_id": "1a7070c9-fd4f-546b-a220-f267ddb8cf5f",
   "language": "deu",
@@ -98,11 +176,13 @@
     }
   },
   "protected": false,
+  "quality_score": 89,
   "rejection_reason": "Audit the full candidate against the authoritative English and substantiate each finding",
   "review_attempts": 1,
   "review_model": "gpt-6.1-sol",
+  "review_model_actual": "gpt-6.1-sol",
   "source_snapshot": "state/sources/1454fe6f465ec8ce9c2352c00a7a3b7b44c43055b67862782f9e04898d1cd850.json",
-  "stage": "review1",
+  "stage": "correct",
   "stage_budget": {
     "initial_stage": "review1",
     "max_candidate_bytes": 120000,
@@ -115,7 +195,7 @@
     "total_reserved_usd": 0.783322,
     "version": 1
   },
-  "status": "in_batch",
+  "status": "queued",
   "translation_attempts": 0,
   "translation_key": "ad61f4b9009ceb692738e67bfe8cebef4cb378ea1ea96cae5a9794b4be22a0d2",
   "translation_model_actual": "gpt-5-mini-2025-08-07"
