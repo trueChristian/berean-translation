@@ -13,9 +13,16 @@
       "event": "not_ready",
       "reason": "Forbidden HTML element: pbespisningen",
       "task": "c03b51a21532c5ab86d93fec8ca56a6b"
+    },
+    {
+      "at": "2026-12-10T07:27:02+00:00",
+      "campaign": "auto-6264f3dcd135e87f6ad50a98bcb7a4c84e5d45a11af26061b0b02dc4a8d03888",
+      "event": "automatic_requested",
+      "previous_task": "c03b51a21532c5ab86d93fec8ca56a6b",
+      "task": "b502c4933377d33d5853a19b429b9300"
     }
   ],
   "language": "nob",
-  "latest_task": "c03b51a21532c5ab86d93fec8ca56a6b",
+  "latest_task": "b502c4933377d33d5853a19b429b9300",
   "published": null
 }

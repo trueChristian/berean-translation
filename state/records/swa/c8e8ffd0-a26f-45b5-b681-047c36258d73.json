@@ -13,9 +13,16 @@
       "event": "not_ready",
       "reason": "Malformed HTML closing tag: em",
       "task": "5d84a15b3cdec1394fb2b6460ac29ad3"
+    },
+    {
+      "at": "2026-12-10T07:27:03+00:00",
+      "campaign": "auto-6264f3dcd135e87f6ad50a98bcb7a4c84e5d45a11af26061b0b02dc4a8d03888",
+      "event": "automatic_requested",
+      "previous_task": "5d84a15b3cdec1394fb2b6460ac29ad3",
+      "task": "ca2c40172a63126c42a0e264fe1ac517"
     }
   ],
   "language": "swa",
-  "latest_task": "5d84a15b3cdec1394fb2b6460ac29ad3",
+  "latest_task": "ca2c40172a63126c42a0e264fe1ac517",
   "published": null
 }
