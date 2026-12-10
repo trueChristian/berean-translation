@@ -1,0 +1,38 @@
+{
+  "provenance": {
+    "model": "gpt-6-luna",
+    "request_id": "c0f1721d-be3d-4e3c-99ce-4963544f509d",
+    "response_id": "chatcmpl-EtMCVX4NuiRbe1Twg9v9SX3ikys0i",
+    "usage": {
+      "completion_tokens": 532,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 429,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 2866,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 1763,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 3398
+    }
+  },
+  "received_at": "2026-12-10T00:31:22+00:00",
+  "result": {
+    "findings": [
+      {
+        "location": "Första strofen, tredje raden",
+        "severity": "minor",
+        "source_quote": "your dreams, your fulfillment, your own interests",
+        "suggested_fix": "dina drömmar, din självförverkligande, dina egna intressen",
+        "translation_quote": "dina drömmar, din utveckling, dina egna intressen"
+      }
+    ],
+    "findings_complete": true,
+    "passed": true,
+    "score": 98
+  }
+}

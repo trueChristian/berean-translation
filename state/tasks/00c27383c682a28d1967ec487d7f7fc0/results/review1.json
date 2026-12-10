@@ -1,0 +1,38 @@
+{
+  "provenance": {
+    "model": "gpt-6-luna",
+    "request_id": "5fd4cdac-9154-4e3f-88fe-86351dac3f8b",
+    "response_id": "chatcmpl-EtMER4expvHYnwvRclmZ7qkbrFrnD",
+    "usage": {
+      "completion_tokens": 775,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 653,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 8576,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 7473,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 9351
+    }
+  },
+  "received_at": "2026-12-10T00:31:07+00:00",
+  "result": {
+    "findings": [
+      {
+        "location": "Paragrafo sulla siccità, citazione dell’anziano",
+        "severity": "major",
+        "source_quote": "“It tells us that Elisha was a man of like-passion”",
+        "suggested_fix": "«Ci dice che Eliseo era un uomo con passioni simili alle nostre»",
+        "translation_quote": "«Ci dice che Elia era un uomo con passioni simili alle nostre»"
+      }
+    ],
+    "findings_complete": true,
+    "passed": false,
+    "score": 94
+  }
+}

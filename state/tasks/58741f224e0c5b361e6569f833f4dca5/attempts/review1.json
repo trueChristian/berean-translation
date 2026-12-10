@@ -1,0 +1,32 @@
+{
+  "received_at": "2026-12-10T00:31:39+00:00",
+  "response": {
+    "content": "{\"findings\":[{\"location\":\"Second section, paragraph 3\",\"severity\":\"major\",\"source_quote\":\"the only plain church people in Australia\",\"suggested_fix\":\"die enigste mense uit ’n Plain Church-gemeenskap in Australië\",\"translation_quote\":\"die enigste gewone kerkmense in Australië\"}],\"findings_complete\":true,\"passed\":false,\"score\":93}",
+    "content_bytes": 334,
+    "content_evidence_truncated": false,
+    "content_sha256": "8384bb76cc09794b26186347d3ac9c96d69482f194ac89c2506c5489b98cedbc",
+    "finish_reason": "stop",
+    "model": "gpt-6-luna",
+    "outcome": "structured_response",
+    "provider_failure": null,
+    "usage": {
+      "completion_tokens": 954,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 857,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 6897,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 5794,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 7851
+    }
+  },
+  "review_attempts": 1,
+  "stage": "review1",
+  "translation_attempts": 1
+}

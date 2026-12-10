@@ -1,0 +1,21 @@
+{
+  "findings": [
+    {
+      "location": "HTML, paragraph 4",
+      "severity": "minor",
+      "source_quote": "any interruption by the will of God",
+      "suggested_fix": "... کسی بھی تنہائی، اور خدا کی مرضی سے آنے والی کسی بھی رکاوٹ پر قناعت کریں",
+      "translation_quote": "کسی بھی صحبت، کسی بھی تنہائی، کسی بھی خلل پر قناعت کریں"
+    },
+    {
+      "location": "HTML, paragraph 4",
+      "severity": "minor",
+      "source_quote": "any offering",
+      "suggested_fix": "کسی بھی نذر",
+      "translation_quote": "کسی بھی پیشکش"
+    }
+  ],
+  "outcome": "complete",
+  "reason": null,
+  "stage": "terminal"
+}

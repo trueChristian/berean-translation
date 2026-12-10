@@ -1,0 +1,45 @@
+{
+  "provenance": {
+    "model": "gpt-6-luna",
+    "request_id": "d5c43677-b39b-4ef1-bf15-175bf47d59bb",
+    "response_id": "chatcmpl-EtMCp8eV2aYasDy7XHibvcvitoe5I",
+    "usage": {
+      "completion_tokens": 960,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 721,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 11227,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 10124,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 12187
+    }
+  },
+  "received_at": "2026-12-10T00:31:30+00:00",
+  "result": {
+    "findings": [
+      {
+        "location": "HTML, paragraph beginning «La oss nå gå videre»",
+        "severity": "minor",
+        "source_quote": "“from the consciousness of God< and the demands that that awareness brings on its life.”",
+        "suggested_fix": "Fjern det overflødige «<», slik at setningen lyder «…fra bevisstheten om Gud og kravene denne bevisstheten stiller til livet.»",
+        "translation_quote": "«…fra bevisstheten om Gud< og de kravene denne bevisstheten stiller til livet.»"
+      },
+      {
+        "location": "HTML, paragraph beginning «Må Gud tilgi vår likegyldige passivitet»",
+        "severity": "minor",
+        "source_quote": "“the pleading heart of God”",
+        "suggested_fix": "Bytt «Guds bedende hjerte» med «Guds bønnfallende hjerte» eller «Guds lengtende hjerte».",
+        "translation_quote": "«Guds bedende hjerte»"
+      }
+    ],
+    "findings_complete": true,
+    "passed": true,
+    "score": 98
+  }
+}

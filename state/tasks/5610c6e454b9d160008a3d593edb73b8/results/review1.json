@@ -1,0 +1,45 @@
+{
+  "provenance": {
+    "model": "gpt-6-luna",
+    "request_id": "7a783f68-44c3-4646-9d6b-6ce18d5f676e",
+    "response_id": "chatcmpl-EtMD7ID4FJU0QYK9zCz5y09vjpwNB",
+    "usage": {
+      "completion_tokens": 662,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 496,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 2246,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 1143,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 2908
+    }
+  },
+  "received_at": "2026-12-10T00:31:38+00:00",
+  "result": {
+    "findings": [
+      {
+        "location": "HTML paragraph 3",
+        "severity": "major",
+        "source_quote": "“Keep experiencing the satisfaction that I am.”",
+        "suggested_fix": "Replace «الاكتفاء الذي أجده أنا» with «الاكتفاء الذي أكونه أنا» to preserve that God himself is the satisfaction.",
+        "translation_quote": "«واصل اختبار الاكتفاء الذي أجده أنا.»"
+      },
+      {
+        "location": "HTML paragraph 3",
+        "severity": "major",
+        "source_quote": "“Don’t be anxious. Don’t worry.”",
+        "suggested_fix": "Translate the two distinct instructions as «لا تكن قلقًا. لا تقلق.»",
+        "translation_quote": "«لا تقلق. لا تحزن.»"
+      }
+    ],
+    "findings_complete": true,
+    "passed": false,
+    "score": 91
+  }
+}

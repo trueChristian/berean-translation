@@ -5,7 +5,6 @@
   "autonomous_recovery": false,
   "base_html_sha256": null,
   "base_metadata_sha256": null,
-  "batch": "e1282aa3143f4e5b8da86260bcce5624",
   "campaign": "auto-6d2c6dce4c5f91c1c06dcdf49200bf3063f29e1ff859831c1107407ad24eac27",
   "created_at": "2026-12-04T11:20:39+00:00",
   "events": [
@@ -28,10 +27,45 @@
         },
         "total_tokens": 11255
       }
+    },
+    {
+      "model": "gpt-6-luna",
+      "stage": "review1",
+      "usage": {
+        "completion_tokens": 974,
+        "completion_tokens_details": {
+          "accepted_prediction_tokens": 0,
+          "audio_tokens": 0,
+          "reasoning_tokens": 743,
+          "rejected_prediction_tokens": 0
+        },
+        "prompt_tokens": 11610,
+        "prompt_tokens_details": {
+          "audio_tokens": 0,
+          "cache_write_tokens": 10507,
+          "cached_tokens": 1100
+        },
+        "total_tokens": 12584
+      }
     }
   ],
   "failure_kind": "structured_response",
-  "findings": [],
+  "findings": [
+    {
+      "location": "Paragraph beginning “Mungu atusamehe…”",
+      "severity": "major",
+      "source_quote": "“the single most important thing he left us here to accomplish”",
+      "suggested_fix": "Replace “alilotukia hapa ili tulitekeleze” with “alilotuachia hapa ili tulitekeleze” to convey that this is the task God left us here to accomplish.",
+      "translation_quote": "“jambo moja muhimu kuliko yote alilotukia hapa ili tulitekeleze”"
+    },
+    {
+      "location": "Closing paragraph",
+      "severity": "major",
+      "source_quote": "“the active hunger for Christ felt by many”",
+      "suggested_fix": "Replace “njaa hai ya Kristo iliyo ndani ya wengi” with “njaa hai ya kumtafuta Kristo iliyo ndani ya wengi” so the hunger is clearly people’s desire for Christ, not Christ’s hunger.",
+      "translation_quote": "“kutambua njaa hai ya Kristo iliyo ndani ya wengi”"
+    }
+  ],
   "id": "86b6f913daa6f036cb4efd1843d53aee",
   "issue_id": "535e096a-7dbd-4c94-9d0b-76b121c8bed1",
   "language": "swa",
@@ -120,11 +154,13 @@
     }
   },
   "protected": false,
+  "quality_score": 92,
   "rejection_reason": "Audit the full candidate against the authoritative English and substantiate each finding",
   "review_attempts": 1,
   "review_model": "gpt-6-luna",
+  "review_model_actual": "gpt-6-luna",
   "source_snapshot": "state/sources/94093dac376b9a3e9b18287c2951d3ba454e48e2ccc021cf74ef06df9a772d14.json",
-  "stage": "review1",
+  "stage": "correct",
   "stage_budget": {
     "initial_stage": "translate",
     "max_candidate_bytes": 120000,
@@ -138,7 +174,7 @@
     "total_reserved_usd": 0.092129,
     "version": 1
   },
-  "status": "in_batch",
+  "status": "queued",
   "translation_attempts": 1,
   "translation_key": "0e69d748b49211cbf22edf93e2cd7b29e381a4cdddc9f324e0a9934d2e036c8a",
   "translation_model_actual": "gpt-6-luna"

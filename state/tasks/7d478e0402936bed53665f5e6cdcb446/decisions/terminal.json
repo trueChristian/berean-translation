@@ -1,0 +1,21 @@
+{
+  "findings": [
+    {
+      "location": "Opening paragraph",
+      "severity": "minor",
+      "source_quote": "“a free flow of edification, inspiration and burden from us to you, and you to us”",
+      "suggested_fix": "Replace «искренние переживания» with wording that conveys the shared spiritual burden, for example: «назидание, вдохновение и духовное бремя»; retain the reciprocal flow between the editors and readers.",
+      "translation_quote": "«между нами и вами, а также между вами и нами свободно циркулировали назидание, вдохновение и искренние переживания»"
+    },
+    {
+      "location": "Bullet list, first item",
+      "severity": "minor",
+      "source_quote": "“A meaningful lesson in family devotions”",
+      "suggested_fix": "Use a broader expression for family devotions, such as «содержательный урок из семейного благочестивого общения»; «чтение Библии» alone narrows the source meaning.",
+      "translation_quote": "«Содержательный урок из семейного чтения Библии»"
+    }
+  ],
+  "outcome": "complete",
+  "reason": null,
+  "stage": "terminal"
+}

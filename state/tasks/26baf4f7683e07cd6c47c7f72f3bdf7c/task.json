@@ -5,7 +5,6 @@
   "autonomous_recovery": false,
   "base_html_sha256": null,
   "base_metadata_sha256": null,
-  "batch": "e1282aa3143f4e5b8da86260bcce5624",
   "campaign": "auto-6d2c6dce4c5f91c1c06dcdf49200bf3063f29e1ff859831c1107407ad24eac27",
   "created_at": "2026-12-04T11:20:39+00:00",
   "events": [
@@ -28,10 +27,39 @@
         },
         "total_tokens": 2589
       }
+    },
+    {
+      "model": "gpt-6-luna",
+      "stage": "review1",
+      "usage": {
+        "completion_tokens": 532,
+        "completion_tokens_details": {
+          "accepted_prediction_tokens": 0,
+          "audio_tokens": 0,
+          "reasoning_tokens": 429,
+          "rejected_prediction_tokens": 0
+        },
+        "prompt_tokens": 2866,
+        "prompt_tokens_details": {
+          "audio_tokens": 0,
+          "cache_write_tokens": 1763,
+          "cached_tokens": 1100
+        },
+        "total_tokens": 3398
+      }
     }
   ],
   "failure_kind": "structured_response",
-  "findings": [],
+  "findings": [
+    {
+      "location": "Första strofen, tredje raden",
+      "severity": "minor",
+      "source_quote": "your dreams, your fulfillment, your own interests",
+      "suggested_fix": "dina drömmar, din självförverkligande, dina egna intressen",
+      "translation_quote": "dina drömmar, din utveckling, dina egna intressen"
+    }
+  ],
+  "finished_at": "2026-12-10T00:31:22+00:00",
   "id": "26baf4f7683e07cd6c47c7f72f3bdf7c",
   "issue_id": "535e096a-7dbd-4c94-9d0b-76b121c8bed1",
   "language": "swe",
@@ -120,9 +148,11 @@
     }
   },
   "protected": false,
+  "quality_score": 98,
   "rejection_reason": "Audit the full candidate against the authoritative English and substantiate each finding",
   "review_attempts": 1,
   "review_model": "gpt-6-luna",
+  "review_model_actual": "gpt-6-luna",
   "source_snapshot": "state/sources/090ff570e3168cba79c4dda55a9a99abfb7ae6620893a2185a9ab1a80af53c4c.json",
   "stage": "review1",
   "stage_budget": {
@@ -138,7 +168,7 @@
     "total_reserved_usd": 0.086435,
     "version": 1
   },
-  "status": "in_batch",
+  "status": "complete",
   "translation_attempts": 1,
   "translation_key": "5fac0fb1162e633817aea3532048c62fd1be47d9d267171451d66275e4953584",
   "translation_model_actual": "gpt-6-luna"

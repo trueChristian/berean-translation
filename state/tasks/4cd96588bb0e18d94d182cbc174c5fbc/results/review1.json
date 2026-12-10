@@ -1,0 +1,38 @@
+{
+  "provenance": {
+    "model": "gpt-6-luna",
+    "request_id": "e6c02c64-591e-4ba2-aa8a-b178777ebf8f",
+    "response_id": "chatcmpl-EtMCGCg3U2DfL27oORHl8LIVUwixL",
+    "usage": {
+      "completion_tokens": 859,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 724,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 7878,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 6775,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 8737
+    }
+  },
+  "received_at": "2026-12-10T00:31:35+00:00",
+  "result": {
+    "findings": [
+      {
+        "location": "Paragraph beginning “Bercot treats that situation…”",
+        "severity": "minor",
+        "source_quote": "“Included in the chapter is a blood-curdling quote from US President Theodore Roosevelt.”",
+        "suggested_fix": "Replace «et blodtørstig sitat» with «et rystende sitat» or «et hårreisende sitat».",
+        "translation_quote": "«Kapitlet inneholder et blodtørstig sitat fra USAs president Theodore Roosevelt.»"
+      }
+    ],
+    "findings_complete": true,
+    "passed": true,
+    "score": 98
+  }
+}

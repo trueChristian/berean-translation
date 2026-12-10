@@ -1,0 +1,32 @@
+{
+  "received_at": "2026-12-10T00:31:34+00:00",
+  "response": {
+    "content": "{\"findings\":[{\"location\":\"HTML, troisième strophe, quatrième vers\",\"severity\":\"minor\",\"source_quote\":\"Who sat at Jesus’ feet;\",\"suggested_fix\":\"Qui étaient assis aux pieds de Jésus ;\",\"translation_quote\":\"Qui se tenaient aux pieds de Jésus ;\"}],\"findings_complete\":true,\"passed\":true,\"score\":99}",
+    "content_bytes": 302,
+    "content_evidence_truncated": false,
+    "content_sha256": "e805ebb27598d516b54555199960b7f70615a79428303a4f6db45b335c350b84",
+    "finish_reason": "stop",
+    "model": "gpt-6-luna",
+    "outcome": "structured_response",
+    "provider_failure": null,
+    "usage": {
+      "completion_tokens": 555,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 469,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 2488,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 1385,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 3043
+    }
+  },
+  "review_attempts": 1,
+  "stage": "review1",
+  "translation_attempts": 1
+}

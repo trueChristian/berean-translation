@@ -5,7 +5,6 @@
   "autonomous_recovery": false,
   "base_html_sha256": null,
   "base_metadata_sha256": null,
-  "batch": "e1282aa3143f4e5b8da86260bcce5624",
   "campaign": "auto-6d2c6dce4c5f91c1c06dcdf49200bf3063f29e1ff859831c1107407ad24eac27",
   "created_at": "2026-12-04T11:20:40+00:00",
   "events": [
@@ -28,10 +27,52 @@
         },
         "total_tokens": 7713
       }
+    },
+    {
+      "model": "gpt-6-luna",
+      "stage": "review1",
+      "usage": {
+        "completion_tokens": 1250,
+        "completion_tokens_details": {
+          "accepted_prediction_tokens": 0,
+          "audio_tokens": 0,
+          "reasoning_tokens": 990,
+          "rejected_prediction_tokens": 0
+        },
+        "prompt_tokens": 8030,
+        "prompt_tokens_details": {
+          "audio_tokens": 0,
+          "cache_write_tokens": 6927,
+          "cached_tokens": 1100
+        },
+        "total_tokens": 9280
+      }
     }
   ],
   "failure_kind": "structured_response",
-  "findings": [],
+  "findings": [
+    {
+      "location": "Paragraph 4",
+      "severity": "major",
+      "source_quote": "“prompted to appropriate the petition”",
+      "suggested_fix": "Replace «الطلبة» with «الطلب»: «ولا تحمله الصلاة على أن يتبنى الطلب»",
+      "translation_quote": "«ولا تحمله الصلاة على أن يتبنى الطلبة»"
+    },
+    {
+      "location": "Paragraph 8",
+      "severity": "minor",
+      "source_quote": "“To make a child love his home, is to secure him against a thousand temptations.”",
+      "suggested_fix": "Use «إغراء» or «فتنة» to convey temptations, for example: «إن جعل الطفل يحب بيته يقيه من ألف إغراء»",
+      "translation_quote": "«إن جعل الطفل يحب بيته يقيه ألف تجربة»"
+    },
+    {
+      "location": "Paragraph 7",
+      "severity": "minor",
+      "source_quote": "“the choir of a goodly household”",
+      "suggested_fix": "Replace «فاضلة» with a word conveying a fine or flourishing household, such as «حسنة»",
+      "translation_quote": "«جوقة أسرة فاضلة»"
+    }
+  ],
   "id": "7cc05852f51dd841b9fce33c33ac83d1",
   "issue_id": "5506718d-515a-46be-9107-b916f8f90710",
   "language": "ara",
@@ -120,11 +161,13 @@
     }
   },
   "protected": false,
+  "quality_score": 94,
   "rejection_reason": "Audit the full candidate against the authoritative English and substantiate each finding",
   "review_attempts": 1,
   "review_model": "gpt-6-luna",
+  "review_model_actual": "gpt-6-luna",
   "source_snapshot": "state/sources/bd64b154acef55728576e88621898a90661799eb323f825f018d737dd90e2cda.json",
-  "stage": "review1",
+  "stage": "correct",
   "stage_budget": {
     "initial_stage": "translate",
     "max_candidate_bytes": 120000,
@@ -138,7 +181,7 @@
     "total_reserved_usd": 0.090135,
     "version": 1
   },
-  "status": "in_batch",
+  "status": "queued",
   "translation_attempts": 1,
   "translation_key": "2c2509c7f87bec2cad03025a0e497ebf62b0e2afed7b8bc6d1168048527cb418",
   "translation_model_actual": "gpt-6-luna"

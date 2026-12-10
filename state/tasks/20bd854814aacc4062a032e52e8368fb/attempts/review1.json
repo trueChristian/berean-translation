@@ -1,0 +1,32 @@
+{
+  "received_at": "2026-12-10T00:31:20+00:00",
+  "response": {
+    "content": "{\"findings\":[{\"location\":\"마지막 부분, “So now I choose…”가 시작되는 시구\",\"severity\":\"major\",\"source_quote\":\"“So now I choose to waste my life for Christ to gain, this world deny.”\",\"suggested_fix\":\"“그러니 이제 그리스도께서 얻으시도록 내 삶을 낭비하고, 이 세상을 부인하기로 선택합니다.”처럼 ‘내 삶을 낭비한다’는 표현을 살리고, 그리스도를 얻는 주체가 화자가 되지 않도록 고쳐 주세요.\",\"translation_quote\":\"“그러니 이제 그리스도를 얻기 위해, 세상을 부인하고 내 삶을 바치기로 택합니다.”\"}],\"findings_complete\":true,\"passed\":false,\"score\":93}",
+    "content_bytes": 681,
+    "content_evidence_truncated": false,
+    "content_sha256": "70387cc008d0325c02afefb638d868ce7452130c8510877b1db6519d27b1018e",
+    "finish_reason": "stop",
+    "model": "gpt-6-luna",
+    "outcome": "structured_response",
+    "provider_failure": null,
+    "usage": {
+      "completion_tokens": 973,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 791,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 2951,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 1848,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 3924
+    }
+  },
+  "review_attempts": 1,
+  "stage": "review1",
+  "translation_attempts": 1
+}

@@ -1,0 +1,32 @@
+{
+  "received_at": "2026-12-10T00:31:17+00:00",
+  "response": {
+    "content": "{\"findings\":[{\"location\":\"Paragraph beginning “And when one considers the future”\",\"severity\":\"major\",\"source_quote\":\"“the latter waiting is accompanied by the drama of not knowing or of misunderstanding Christ Jesus.”\",\"suggested_fix\":\"“और इस बाद वाली प्रतीक्षा के साथ मसीह यीशु को न जानने या गलत समझने की पीड़ादायक स्थिति जुड़ी है।”\",\"translation_quote\":\"“और इस बाद वाली प्रतीक्षा के साथ मसीह यीशु को न जानने या गलत समझने का नाटक जुड़ा है।”\"},{\"location\":\"Paragraph beginning “An official statement put out by the Congress”\",\"severity\":\"major\",\"source_quote\":\"“No one religion can irradiate another,” it said\",\"suggested_fix\":\"“कोई धर्म दूसरे को प्रकाशमान नहीं कर सकता,” उसमें कहा गया\",\"translation_quote\":\"“कोई भी धर्म दूसरे को मिटा नहीं सकता,”\"}],\"findings_complete\":true,\"passed\":false,\"score\":92}",
+    "content_bytes": 1260,
+    "content_evidence_truncated": false,
+    "content_sha256": "8a93d31f8ca05af50d4b742db7931af485a773cfffcf808ed62d8f943aa7789f",
+    "finish_reason": "stop",
+    "model": "gpt-6-luna",
+    "outcome": "structured_response",
+    "provider_failure": null,
+    "usage": {
+      "completion_tokens": 908,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 688,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 5236,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 4133,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 6144
+    }
+  },
+  "review_attempts": 1,
+  "stage": "review1",
+  "translation_attempts": 1
+}

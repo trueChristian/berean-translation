@@ -1,0 +1,32 @@
+{
+  "received_at": "2026-12-10T00:31:22+00:00",
+  "response": {
+    "content": "{\"findings\":[{\"location\":\"Första strofen, tredje raden\",\"severity\":\"minor\",\"source_quote\":\"your dreams, your fulfillment, your own interests\",\"suggested_fix\":\"dina drömmar, din självförverkligande, dina egna intressen\",\"translation_quote\":\"dina drömmar, din utveckling, dina egna intressen\"}],\"findings_complete\":true,\"passed\":true,\"score\":98}",
+    "content_bytes": 348,
+    "content_evidence_truncated": false,
+    "content_sha256": "2dcb6198e8f367819f5938891ca7f6b5af1011e5505c43b89fef23459d21a010",
+    "finish_reason": "stop",
+    "model": "gpt-6-luna",
+    "outcome": "structured_response",
+    "provider_failure": null,
+    "usage": {
+      "completion_tokens": 532,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 429,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 2866,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 1763,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 3398
+    }
+  },
+  "review_attempts": 1,
+  "stage": "review1",
+  "translation_attempts": 1
+}

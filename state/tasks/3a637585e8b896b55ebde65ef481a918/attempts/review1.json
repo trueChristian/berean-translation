@@ -1,0 +1,32 @@
+{
+  "received_at": "2026-12-10T00:31:27+00:00",
+  "response": {
+    "content": "{\"findings\":[{\"location\":\"Opening paragraph\",\"severity\":\"minor\",\"source_quote\":\"“to make and mold a young life into a servant of the living God”\",\"suggested_fix\":\"“per formare e plasmare una giovane vita, mettendola al servizio del Dio vivente”\",\"translation_quote\":\"“per formare e plasmare una giovane vita, affinché diventi serva del Dio vivente”\"},{\"location\":\"Third introductory paragraph\",\"severity\":\"minor\",\"source_quote\":\"“their faith had been tested and stretched”\",\"suggested_fix\":\"“la loro fede era stata messa alla prova e messa a dura prova”\",\"translation_quote\":\"“la loro fede era stata messa alla prova e rafforzata”\"},{\"location\":\"Third introductory paragraph\",\"severity\":\"minor\",\"source_quote\":\"“Pick up the tools with your hands and open it”\",\"suggested_fix\":\"“Prendete in mano la Parola e apritela”\",\"translation_quote\":\"“Prendete in mano gli attrezzi e apritelo”\"}],\"findings_complete\":true,\"passed\":true,\"score\":96}",
+    "content_bytes": 972,
+    "content_evidence_truncated": false,
+    "content_sha256": "b9924fd52b2d5aba6eb8c96c20ed5d42abdf0bb8307d9903921abd93499d069c",
+    "finish_reason": "stop",
+    "model": "gpt-6-luna",
+    "outcome": "structured_response",
+    "provider_failure": null,
+    "usage": {
+      "completion_tokens": 934,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 688,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 4716,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 3613,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 5650
+    }
+  },
+  "review_attempts": 1,
+  "stage": "review1",
+  "translation_attempts": 1
+}

@@ -1,0 +1,28 @@
+{
+  "findings": [
+    {
+      "location": "첫 문단",
+      "severity": "major",
+      "source_quote": "“as the new mother takes into her arms for the first time”",
+      "suggested_fix": "“갓 어머니가 된 여성이 처음으로 품에 안을 때”",
+      "translation_quote": "“새 어머니가 생명의 작은 보따리를 처음 품에 안을 때”"
+    },
+    {
+      "location": "‘영혼 가꾸기’ 시, 마지막 연",
+      "severity": "major",
+      "source_quote": "“when your soul shall blossom, / And–God help me should I blight its bud.”",
+      "suggested_fix": "“그러니 하느님, 네 영혼이 꽃피울 때 저를 도와주소서. / 그리고 하느님, 제가 그 봉오리를 시들게 한다면 부디 도와주소서.”",
+      "translation_quote": "“그러니 하느님, 내 영혼이 꽃피울 때 저를 도와주소서. / 그리고 하느님, 제가 그 봉오리를 시들게 한다면 부디 도와주소서.”"
+    },
+    {
+      "location": "발췌 표기",
+      "severity": "minor",
+      "source_quote": "“taken from the book”",
+      "suggested_fix": "“이 책에서 발췌”",
+      "translation_quote": "“다음 책에서 발췌”"
+    }
+  ],
+  "outcome": "quality_rejection",
+  "reason": null,
+  "stage": "review1"
+}

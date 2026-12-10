@@ -1,0 +1,38 @@
+{
+  "provenance": {
+    "model": "gpt-6-luna",
+    "request_id": "18095988-47ee-4704-83a2-597a18bb4ad9",
+    "response_id": "chatcmpl-EtMCVQwhbSWxtFNfd4k8Jj4lJ3CwJ",
+    "usage": {
+      "completion_tokens": 493,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 405,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 2566,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 1463,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 3059
+    }
+  },
+  "received_at": "2026-12-10T00:31:46+00:00",
+  "result": {
+    "findings": [
+      {
+        "location": "دوسرا بند، تیسری سطر",
+        "severity": "major",
+        "source_quote": "Of endless love for everyone,",
+        "suggested_fix": "سب کے لیے بے پایاں محبت کی خبر،",
+        "translation_quote": "سب کے لیے بے پایاں محبت کی،"
+      }
+    ],
+    "findings_complete": true,
+    "passed": false,
+    "score": 93
+  }
+}

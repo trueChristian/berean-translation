@@ -1,0 +1,32 @@
+{
+  "received_at": "2026-12-10T00:31:43+00:00",
+  "response": {
+    "content": "{\"findings\":[{\"location\":\"Opening paragraph\",\"severity\":\"major\",\"source_quote\":\"to be loved thoroughly and exclusively\",\"suggested_fix\":\"fullt og helt og eksklusivt elsket\",\"translation_quote\":\"bli elsket fullt og helt og uten forbehold\"},{\"location\":\"Fourth paragraph\",\"severity\":\"minor\",\"source_quote\":\"I want you to see in the flesh a picture of your relationship with me.\",\"suggested_fix\":\"Jeg vil at du skal se forholdet ditt til meg levendegjort i et menneske av kjøtt og blod.\",\"translation_quote\":\"Jeg vil at du skal se et bilde av forholdet ditt til meg i kjøtt og blod.\"}],\"findings_complete\":true,\"passed\":false,\"score\":93}",
+    "content_bytes": 636,
+    "content_evidence_truncated": false,
+    "content_sha256": "da36417e3b202efcad6bec5a65fbe5dec1d499f06ddac84a62d0479b37af8d9c",
+    "finish_reason": "stop",
+    "model": "gpt-6-luna",
+    "outcome": "structured_response",
+    "provider_failure": null,
+    "usage": {
+      "completion_tokens": 939,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 767,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 2302,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 1199,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 3241
+    }
+  },
+  "review_attempts": 1,
+  "stage": "review1",
+  "translation_attempts": 1
+}

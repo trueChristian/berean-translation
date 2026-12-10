@@ -1,0 +1,32 @@
+{
+  "received_at": "2026-12-10T00:31:34+00:00",
+  "response": {
+    "content": "{\"findings\":[{\"location\":\"Final blockquote\",\"severity\":\"minor\",\"source_quote\":\"“No mother needs long to go out of the household, as if that were an obscure place.”\",\"suggested_fix\":\"“Geen moeder hoeft ver buiten het gezin te gaan, alsof dat een onbeduidende plek zou zijn.”\",\"translation_quote\":\"“Geen moeder hoeft lang haar huis te verlaten alsof dat een onbeduidende plek zou zijn.”\"}],\"findings_complete\":true,\"passed\":true,\"score\":97}",
+    "content_bytes": 450,
+    "content_evidence_truncated": false,
+    "content_sha256": "da408070eba974eab82653c421346ceb0cbd67010494a91a816ad1cec60315f4",
+    "finish_reason": "stop",
+    "model": "gpt-6-luna",
+    "outcome": "structured_response",
+    "provider_failure": null,
+    "usage": {
+      "completion_tokens": 773,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 648,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 6519,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 5416,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 7292
+    }
+  },
+  "review_attempts": 1,
+  "stage": "review1",
+  "translation_attempts": 1
+}

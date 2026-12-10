@@ -1,0 +1,32 @@
+{
+  "received_at": "2026-12-10T00:31:35+00:00",
+  "response": {
+    "content": "{\"findings\":[{\"location\":\"Paragraph 2\",\"severity\":\"major\",\"source_quote\":\"The dwelling is marked as a house of prayer.\",\"suggested_fix\":\"Bostaden är märkt som ett bönehus.\",\"translation_quote\":\"Bostaden är utmärkt som ett bönehus.\"},{\"location\":\"Paragraph 6\",\"severity\":\"major\",\"source_quote\":\"The filial affections are moulded by Family-Worship.\",\"suggested_fix\":\"Barnens kärlek till föräldrarna formas av familjeandakten.\",\"translation_quote\":\"Barnens vördnadsfulla tillgivenhet formas av familjeandakten.\"}],\"findings_complete\":true,\"passed\":false,\"score\":91}",
+    "content_bytes": 572,
+    "content_evidence_truncated": false,
+    "content_sha256": "327619324be043465939141cb0f5f3b1f71315d0e812ddb2527b6b3f83cb007c",
+    "finish_reason": "stop",
+    "model": "gpt-6-luna",
+    "outcome": "structured_response",
+    "provider_failure": null,
+    "usage": {
+      "completion_tokens": 955,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 794,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 8386,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 7283,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 9341
+    }
+  },
+  "review_attempts": 1,
+  "stage": "review1",
+  "translation_attempts": 1
+}

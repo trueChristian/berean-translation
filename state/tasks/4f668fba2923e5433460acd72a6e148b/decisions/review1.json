@@ -1,0 +1,14 @@
+{
+  "findings": [
+    {
+      "location": "HTML, paragraphe d’ouverture",
+      "severity": "minor",
+      "source_quote": "“a free flow of edification, inspiration and burden from us to you, and you to us”",
+      "suggested_fix": "Rendre plus explicitement l’idée de partager les fardeaux, par exemple : « un libre échange d’édification, d’inspiration et de fardeaux, de nous à vous et de vous à nous ».",
+      "translation_quote": "“un libre échange d’édification, d’inspiration et de sujets de préoccupation entre vous et nous”"
+    }
+  ],
+  "outcome": "quality_pass",
+  "reason": null,
+  "stage": "review1"
+}

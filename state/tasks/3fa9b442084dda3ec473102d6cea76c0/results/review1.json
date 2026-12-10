@@ -1,0 +1,38 @@
+{
+  "provenance": {
+    "model": "gpt-6-luna",
+    "request_id": "d7b2d165-7e46-4c72-b54d-3ee6435899dc",
+    "response_id": "chatcmpl-EtMBylyAE6xbPSChLA1OZJ9i2HIaj",
+    "usage": {
+      "completion_tokens": 560,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 477,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 2425,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 1322,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 2985
+    }
+  },
+  "received_at": "2026-12-10T00:31:29+00:00",
+  "result": {
+    "findings": [
+      {
+        "location": "Poem, stanza 4, line 4",
+        "severity": "minor",
+        "source_quote": "The wrong against the right,",
+        "suggested_fix": "lo injusto contra lo justo,",
+        "translation_quote": "entre el mal y el bien,"
+      }
+    ],
+    "findings_complete": true,
+    "passed": true,
+    "score": 98
+  }
+}

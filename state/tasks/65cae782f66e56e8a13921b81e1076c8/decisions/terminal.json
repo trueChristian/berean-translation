@@ -1,0 +1,28 @@
+{
+  "findings": [
+    {
+      "location": "Poem, stanza 1, line 4",
+      "severity": "minor",
+      "source_quote": "I hear them hail thy bright ascendant star:",
+      "suggested_fix": "Jag hör dem hylla din strålande stjärna i uppgång:",
+      "translation_quote": "Jag hör dem hylla din strålande uppgående stjärna:"
+    },
+    {
+      "location": "Poem, stanza 2, lines 3–4",
+      "severity": "minor",
+      "source_quote": "Leaned me against the tree to die, and rent / By ravening beasts that compassed me, I swooned:",
+      "suggested_fix": "De lutade mig mot trädet för att dö, och jag slets sönder av glupska djur som omringade mig; jag svimmade:",
+      "translation_quote": "De lutade mig mot trädet för att dö, och sönderslets / av glupska djur som omringade mig; jag svimmade:"
+    },
+    {
+      "location": "Poem, stanza 3, lines 4–5",
+      "severity": "minor",
+      "source_quote": "Can he have followed far / Who has no wound? No scar?",
+      "suggested_fix": "Kan den som inte har något sår ha följt mig långt? Inget ärr?",
+      "translation_quote": "Kan han ha följt långt / som inte har något sår? Inget ärr?"
+    }
+  ],
+  "outcome": "complete",
+  "reason": null,
+  "stage": "terminal"
+}

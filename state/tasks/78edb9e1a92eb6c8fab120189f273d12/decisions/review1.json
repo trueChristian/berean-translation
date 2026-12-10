@@ -1,0 +1,28 @@
+{
+  "findings": [
+    {
+      "location": "HTML, paragraph beginning “Wakitamani kuwa katika mapenzi ya Mungu”",
+      "severity": "major",
+      "source_quote": "They no longer fit in the mainstream church",
+      "suggested_fix": "Hawakuweza tena kujipatanisha na kanisa la kawaida",
+      "translation_quote": "Hawakufaa tena katika kanisa kuu la kawaida"
+    },
+    {
+      "location": "HTML, paragraph beginning “Hilo lilitutimizia”",
+      "severity": "major",
+      "source_quote": "That was enough for us.",
+      "suggested_fix": "Hilo lilitutosha.",
+      "translation_quote": "Hilo lilitutimizia."
+    },
+    {
+      "location": "HTML, final paragraph before the last image",
+      "severity": "minor",
+      "source_quote": "many folk have come and quite a few have left",
+      "suggested_fix": "watu wengi wamekuja na wengi kiasi wameondoka",
+      "translation_quote": "watu wengi wamekuja na wengi kadhaa wameondoka"
+    }
+  ],
+  "outcome": "quality_rejection",
+  "reason": null,
+  "stage": "review1"
+}

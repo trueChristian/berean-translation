@@ -1,0 +1,45 @@
+{
+  "provenance": {
+    "model": "gpt-6-luna",
+    "request_id": "d3c552f4-0cdc-4d2a-a52f-ee19507e5a20",
+    "response_id": "chatcmpl-EtMD9oFLh8PJBKrsgBfsvqRNFbc8m",
+    "usage": {
+      "completion_tokens": 797,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 592,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 6288,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 5185,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 7085
+    }
+  },
+  "received_at": "2026-12-10T00:31:47+00:00",
+  "result": {
+    "findings": [
+      {
+        "location": "Footnote 1",
+        "severity": "major",
+        "source_quote": "“pottage” as “a thick vegetable soup.”",
+        "suggested_fix": "Η Thompson Chain Reference Study Bible ορίζει τη λέξη «pottage» ως «πηχτή σούπα λαχανικών».",
+        "translation_quote": "ορίζει τη λέξη «πιάτο» ως «πηχτή σούπα λαχανικών»"
+      },
+      {
+        "location": "Paragraph 8",
+        "severity": "minor",
+        "source_quote": "“whirring, purring, sputtering machines”",
+        "suggested_fix": "Replace «sputterάρουν» with a natural Greek rendering, such as «κάνουν διακεκομμένους θορύβους».",
+        "translation_quote": "«βουίζουν, γουργουρίζουν και sputterάρουν»"
+      }
+    ],
+    "findings_complete": true,
+    "passed": false,
+    "score": 93
+  }
+}

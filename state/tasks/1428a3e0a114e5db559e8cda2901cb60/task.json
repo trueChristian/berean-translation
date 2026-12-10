@@ -5,7 +5,6 @@
   "autonomous_recovery": false,
   "base_html_sha256": null,
   "base_metadata_sha256": null,
-  "batch": "e1282aa3143f4e5b8da86260bcce5624",
   "campaign": "auto-6d2c6dce4c5f91c1c06dcdf49200bf3063f29e1ff859831c1107407ad24eac27",
   "created_at": "2026-12-04T11:20:38+00:00",
   "events": [
@@ -28,10 +27,38 @@
         },
         "total_tokens": 3204
       }
+    },
+    {
+      "model": "gpt-6-luna",
+      "stage": "review1",
+      "usage": {
+        "completion_tokens": 634,
+        "completion_tokens_details": {
+          "accepted_prediction_tokens": 0,
+          "audio_tokens": 0,
+          "reasoning_tokens": 512,
+          "rejected_prediction_tokens": 0
+        },
+        "prompt_tokens": 3353,
+        "prompt_tokens_details": {
+          "audio_tokens": 0,
+          "cache_write_tokens": 2250,
+          "cached_tokens": 1100
+        },
+        "total_tokens": 3987
+      }
     }
   ],
   "failure_kind": "structured_response",
-  "findings": [],
+  "findings": [
+    {
+      "location": "Final paragraph",
+      "severity": "major",
+      "source_quote": "“your vain conversations”",
+      "suggested_fix": "Replace «τις μάταιες συζητήσεις σας» with «τη μάταιη διαγωγή σας» (or «τη μάταιη συμπεριφορά σας»), conveying the older sense of “conversations” as conduct or way of life.",
+      "translation_quote": "«τις μάταιες συζητήσεις σας»"
+    }
+  ],
   "id": "1428a3e0a114e5db559e8cda2901cb60",
   "issue_id": "52c67fc6-2d91-51a3-ae55-c8134ad2ed53",
   "language": "ell",
@@ -120,11 +147,13 @@
     }
   },
   "protected": false,
+  "quality_score": 94,
   "rejection_reason": "Audit the full candidate against the authoritative English and substantiate each finding",
   "review_attempts": 1,
   "review_model": "gpt-6-luna",
+  "review_model_actual": "gpt-6-luna",
   "source_snapshot": "state/sources/13610a82e5b1e049b15d1c83b906cb99f89d54032a333c64c4f26f061ca1a25c.json",
-  "stage": "review1",
+  "stage": "correct",
   "stage_budget": {
     "initial_stage": "translate",
     "max_candidate_bytes": 120000,
@@ -138,7 +167,7 @@
     "total_reserved_usd": 0.086614,
     "version": 1
   },
-  "status": "in_batch",
+  "status": "queued",
   "translation_attempts": 1,
   "translation_key": "60c5b2abb4642a254b1901d331b035c66d038cf3b5debb78dbe91a6221812496",
   "translation_model_actual": "gpt-6-luna"

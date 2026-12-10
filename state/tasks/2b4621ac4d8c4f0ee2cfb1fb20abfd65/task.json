@@ -5,7 +5,6 @@
   "autonomous_recovery": false,
   "base_html_sha256": null,
   "base_metadata_sha256": null,
-  "batch": "e1282aa3143f4e5b8da86260bcce5624",
   "campaign": "auto-6d2c6dce4c5f91c1c06dcdf49200bf3063f29e1ff859831c1107407ad24eac27",
   "created_at": "2026-12-04T11:20:39+00:00",
   "events": [
@@ -28,10 +27,45 @@
         },
         "total_tokens": 2162
       }
+    },
+    {
+      "model": "gpt-6-luna",
+      "stage": "review1",
+      "usage": {
+        "completion_tokens": 833,
+        "completion_tokens_details": {
+          "accepted_prediction_tokens": 0,
+          "audio_tokens": 0,
+          "reasoning_tokens": 557,
+          "rejected_prediction_tokens": 0
+        },
+        "prompt_tokens": 2376,
+        "prompt_tokens_details": {
+          "audio_tokens": 0,
+          "cache_write_tokens": 1273,
+          "cached_tokens": 1100
+        },
+        "total_tokens": 3209
+      }
     }
   ],
   "failure_kind": "structured_response",
-  "findings": [],
+  "findings": [
+    {
+      "location": "본문 2문단",
+      "severity": "major",
+      "source_quote": "“allow me to give you the most thrilling plan for your life”",
+      "suggested_fix": "“내가 네 삶을 위한 가장 가슴 벅찬 계획을 네게 주도록 허락하기를 바란다”처럼, 하나님께서 계획을 주시도록 허락한다는 뜻으로 고쳐 주세요.",
+      "translation_quote": "“네가 계획 세우기를 멈추고 바라기를 그치며 나를 받아들이기를 바란다.”"
+    },
+    {
+      "location": "본문 4문단",
+      "severity": "minor",
+      "source_quote": "“I want you to enjoy materially and concretely the everlasting union”",
+      "suggested_fix": "“아름다움과 완전함과 사랑이 이루는 영원한 연합을 육체적으로도 구체적으로 누리기를 바란다”처럼 ‘materially’의 육체적·물질적 실현의 뜻을 살려 주세요.",
+      "translation_quote": "“아름다움과 완전함과 사랑이 이루는 영원한 연합을 실제적이고 구체적으로 누리기를 바란다.”"
+    }
+  ],
   "id": "2b4621ac4d8c4f0ee2cfb1fb20abfd65",
   "issue_id": "53fc67f3-b7cd-4f33-a6d7-1e506a2154b0",
   "language": "kor",
@@ -120,11 +154,13 @@
     }
   },
   "protected": false,
+  "quality_score": 93,
   "rejection_reason": "Audit the full candidate against the authoritative English and substantiate each finding",
   "review_attempts": 1,
   "review_model": "gpt-6-luna",
+  "review_model_actual": "gpt-6-luna",
   "source_snapshot": "state/sources/795e087eda129d0346ec9d7b3e0fb89f6e820efaf428ea8c80f0644692574e63.json",
-  "stage": "review1",
+  "stage": "correct",
   "stage_budget": {
     "initial_stage": "translate",
     "max_candidate_bytes": 120000,
@@ -138,7 +174,7 @@
     "total_reserved_usd": 0.08623,
     "version": 1
   },
-  "status": "in_batch",
+  "status": "queued",
   "translation_attempts": 1,
   "translation_key": "a19193c5adb9a74a3d7936276f61c0f35aa671731d68a6be4f4432fb3dd940b4",
   "translation_model_actual": "gpt-6-luna"

@@ -1,0 +1,32 @@
+{
+  "received_at": "2026-12-10T00:31:17+00:00",
+  "response": {
+    "content": "{\"findings\":[{\"location\":\"HTML, paragraph 1\",\"severity\":\"minor\",\"source_quote\":\"with God’s message of truth\",\"suggested_fix\":\"حاملين رسالة الله بالحق\",\"translation_quote\":\"حاملين رسالة الله للحق\"}],\"findings_complete\":true,\"passed\":true,\"score\":98}",
+    "content_bytes": 289,
+    "content_evidence_truncated": false,
+    "content_sha256": "7bf7efaf472ae5115a666ab60f9755391aa2b26c8510246477d9fa87d55b413f",
+    "finish_reason": "stop",
+    "model": "gpt-6-luna",
+    "outcome": "structured_response",
+    "provider_failure": null,
+    "usage": {
+      "completion_tokens": 636,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 552,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 3616,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 2513,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 4252
+    }
+  },
+  "review_attempts": 1,
+  "stage": "review1",
+  "translation_attempts": 1
+}

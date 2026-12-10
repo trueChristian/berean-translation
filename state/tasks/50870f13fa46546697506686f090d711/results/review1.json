@@ -1,0 +1,38 @@
+{
+  "provenance": {
+    "model": "gpt-6-luna",
+    "request_id": "281685bf-37fb-4317-b159-175d52a26a86",
+    "response_id": "chatcmpl-EtMCOeWvSzuKtYqt7YJK4OrIo1TQ0",
+    "usage": {
+      "completion_tokens": 776,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 675,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 9118,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 8015,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 9894
+    }
+  },
+  "received_at": "2026-12-10T00:31:36+00:00",
+  "result": {
+    "findings": [
+      {
+        "location": "Стихотворение, 3-я строка",
+        "severity": "minor",
+        "source_quote": "I want to be a pleasing child,",
+        "suggested_fix": "Хочу я быть Тебе отрадным чадом,",
+        "translation_quote": "Хочу я быть послушным чадом,"
+      }
+    ],
+    "findings_complete": true,
+    "passed": true,
+    "score": 99
+  }
+}

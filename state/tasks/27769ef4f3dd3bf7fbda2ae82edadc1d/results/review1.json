@@ -1,0 +1,38 @@
+{
+  "provenance": {
+    "model": "gpt-6-luna",
+    "request_id": "03e64f7a-d618-421b-833c-a41d71177afb",
+    "response_id": "chatcmpl-EtMCcyuPep2IIVy4HTDvgs2YkisYg",
+    "usage": {
+      "completion_tokens": 601,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 484,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 4006,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 2903,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 4607
+    }
+  },
+  "received_at": "2026-12-10T00:31:22+00:00",
+  "result": {
+    "findings": [
+      {
+        "location": "Paragraph 3, John Wesley quotation",
+        "severity": "major",
+        "source_quote": "I am with a church whose conversation is in heaven",
+        "suggested_fix": "Replace «أنا مع كنيسة حديثها في السماء» with «أنا مع كنيسة سلوكها في السماء» to convey the sense of the church’s conduct or way of life.",
+        "translation_quote": "أنا مع كنيسة حديثها في السماء"
+      }
+    ],
+    "findings_complete": true,
+    "passed": false,
+    "score": 94
+  }
+}

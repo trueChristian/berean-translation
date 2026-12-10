@@ -1,0 +1,32 @@
+{
+  "received_at": "2026-12-10T00:31:14+00:00",
+  "response": {
+    "content": "{\"findings\":[{\"location\":\"الفقرة الثانية\",\"severity\":\"minor\",\"source_quote\":\"until we are clear on God’s will\",\"suggested_fix\":\"حتى تتضح لنا مشيئة الله\",\"translation_quote\":\"حتى يتضح لنا مشيئة الله\"}],\"findings_complete\":true,\"passed\":true,\"score\":98}",
+    "content_bytes": 304,
+    "content_evidence_truncated": false,
+    "content_sha256": "1306f4fe229c826311cbb6174556934034b91a98c88475893edacf13cbfb9573",
+    "finish_reason": "stop",
+    "model": "gpt-6-luna",
+    "outcome": "structured_response",
+    "provider_failure": null,
+    "usage": {
+      "completion_tokens": 713,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 626,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 4738,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 3635,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 5451
+    }
+  },
+  "review_attempts": 1,
+  "stage": "review1",
+  "translation_attempts": 1
+}

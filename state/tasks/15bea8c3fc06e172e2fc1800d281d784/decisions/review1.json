@@ -1,0 +1,14 @@
+{
+  "findings": [
+    {
+      "location": "الفقرة الشعرية قبل الأخيرة، الجملة الثالثة",
+      "severity": "major",
+      "source_quote": "So now I choose to waste my life for Christ to gain, this world deny.",
+      "suggested_fix": "لذلك أختار الآن أن أعدّ حياتي هدرًا من أجل ربح المسيح، وأن أنكر هذا العالم.",
+      "translation_quote": "لذلك أختار الآن أن أبذل حياتي للمسيح، وأن أربح، وأن أنكر هذا العالم."
+    }
+  ],
+  "outcome": "quality_rejection",
+  "reason": null,
+  "stage": "review1"
+}

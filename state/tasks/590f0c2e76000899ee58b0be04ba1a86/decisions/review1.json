@@ -1,0 +1,21 @@
+{
+  "findings": [
+    {
+      "location": "Michigan letter, opening paragraph and prayer paragraph",
+      "severity": "major",
+      "source_quote": "“praying for revival”; “that God would start His reviving work in our own hearts & lives”",
+      "suggested_fix": "दोनों जगह “पुनरुत्थान” के स्थान पर “आत्मिक जागृति” या संदर्भानुसार “आत्मिक नवीनीकरण” करें; उदाहरण: “हमें आत्मिक जागृति के लिए प्रार्थना करते हुए घर वापस लाए” और “अपना आत्मिक जागृति का कार्य आरंभ करें।”",
+      "translation_quote": "“वे हमें पुनरुत्थान के लिए प्रार्थना करते हुए घर वापस लाए”; “अपना पुनरुत्थानकारी कार्य आरंभ करें”"
+    },
+    {
+      "location": "Michigan letter, final paragraph",
+      "severity": "major",
+      "source_quote": "“We bless His Name for breaking us & molding & transforming us into His likeness.”",
+      "suggested_fix": "“हम उसके नाम की स्तुति करते हैं कि उसने हमें तोड़कर, अपने स्वरूप में ढाला और रूपांतरित किया।”",
+      "translation_quote": "“हम अपने नाम की स्तुति करते हैं कि उन्होंने हमें तोड़कर अपने स्वरूप में ढाला और रूपांतरित किया।”"
+    }
+  ],
+  "outcome": "quality_rejection",
+  "reason": null,
+  "stage": "review1"
+}

@@ -1,0 +1,32 @@
+{
+  "received_at": "2026-12-10T00:31:45+00:00",
+  "response": {
+    "content": "{\"findings\":[{\"location\":\"HTML, paragraph under “STRIKTE DISZIPLIN”\",\"severity\":\"minor\",\"source_quote\":\"“Moody had two very different types of schoolteachers that made an impression on him.”\",\"suggested_fix\":\"„Moody hatte zwei ganz unterschiedliche Lehrer, die ihn prägten.“\",\"translation_quote\":\"„Moody hatte zwei ganz unterschiedliche Schultypen erlebt, die ihn prägten.“\"}],\"findings_complete\":true,\"passed\":true,\"score\":98}",
+    "content_bytes": 445,
+    "content_evidence_truncated": false,
+    "content_sha256": "d29adf29f3f1883c0b6f068faf16a8d04de00a55ef55e3fbaed5789c16caaf5c",
+    "finish_reason": "stop",
+    "model": "gpt-6-luna",
+    "outcome": "structured_response",
+    "provider_failure": null,
+    "usage": {
+      "completion_tokens": 925,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 802,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 11570,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 10467,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 12495
+    }
+  },
+  "review_attempts": 1,
+  "stage": "review1",
+  "translation_attempts": 1
+}

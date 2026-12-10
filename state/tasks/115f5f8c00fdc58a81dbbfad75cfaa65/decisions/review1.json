@@ -1,0 +1,21 @@
+{
+  "findings": [
+    {
+      "location": "HTML, paragraph beginning «La oss igjen være svært varsomme»",
+      "severity": "major",
+      "source_quote": "“‘Lovers of pleasure’ is an endtime characteristic”",
+      "suggested_fix": "Change «Elskere av lyst» to «De som elsker nytelse» or «nytelsessyke» to convey pleasure-seeking rather than sexual lust.",
+      "translation_quote": "«Elskere av lyst» er et kjennetegn på endetiden"
+    },
+    {
+      "location": "HTML, paragraph beginning «Da David satte arken»",
+      "severity": "major",
+      "source_quote": "“When God made the breach upon Uzzah that he dies before the Lord”",
+      "suggested_fix": "Replace «slo en åpning gjennom Ussa» with wording that says God struck Ussa, causing him to die, for example: «Da Gud slo Ussa, slik at han døde for Herrens åsyn».",
+      "translation_quote": "Da Gud slo en åpning gjennom Ussa, slik at han døde for Herrens åsyn"
+    }
+  ],
+  "outcome": "quality_rejection",
+  "reason": null,
+  "stage": "review1"
+}

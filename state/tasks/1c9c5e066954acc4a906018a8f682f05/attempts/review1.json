@@ -1,0 +1,32 @@
+{
+  "received_at": "2026-12-10T00:31:18+00:00",
+  "response": {
+    "content": "{\"findings\":[{\"location\":\"الفقرة التي تبدأ بـ«ومع تزايد الحماسة»\",\"severity\":\"minor\",\"source_quote\":\"“so did the rumors and so did the disapproval of the like such.”\",\"suggested_fix\":\"استبدل «استنكار أمثال هؤلاء» بـ«استنكار هذه الاجتماعات» لتوضيح أن الاستنكار موجَّه إلى الاجتماعات المذكورة.\",\"translation_quote\":\"«ازدادت الشائعات، وكذلك استنكار أمثال هؤلاء»\"}],\"findings_complete\":true,\"passed\":true,\"score\":97}",
+    "content_bytes": 581,
+    "content_evidence_truncated": false,
+    "content_sha256": "9f2cf46a216334e4a581c85c7f54f66ae88ccb4aafcd935ee5954c31871b713a",
+    "finish_reason": "stop",
+    "model": "gpt-6-luna",
+    "outcome": "structured_response",
+    "provider_failure": null,
+    "usage": {
+      "completion_tokens": 646,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 512,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 4096,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 2993,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 4742
+    }
+  },
+  "review_attempts": 1,
+  "stage": "review1",
+  "translation_attempts": 1
+}

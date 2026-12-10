@@ -1,0 +1,38 @@
+{
+  "provenance": {
+    "model": "gpt-6-luna",
+    "request_id": "3ac93492-a525-4e01-926a-5f97076abeaa",
+    "response_id": "chatcmpl-EtMC7KBfFVt8Td2Hc5a7vZwmY2q1I",
+    "usage": {
+      "completion_tokens": 708,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 588,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 3164,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 2061,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 3872
+    }
+  },
+  "received_at": "2026-12-10T00:31:40+00:00",
+  "result": {
+    "findings": [
+      {
+        "location": "본문 3문단",
+        "severity": "minor",
+        "source_quote": "A rough manner obliterates the obligation conferred",
+        "suggested_fix": "거친 태도는 베푼 호의로 인해 생기는 고마움의 마음을 지워 버리고",
+        "translation_quote": "거친 태도는 베푼 호의에 담긴 은혜를 지워 버리고"
+      }
+    ],
+    "findings_complete": true,
+    "passed": true,
+    "score": 99
+  }
+}

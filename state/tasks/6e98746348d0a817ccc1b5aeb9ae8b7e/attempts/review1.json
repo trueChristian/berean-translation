@@ -1,0 +1,32 @@
+{
+  "received_at": "2026-12-10T00:31:50+00:00",
+  "response": {
+    "content": "{\"findings\":[{\"location\":\"HTML, reader letter about “The Cowboy Spirit,” ranch references (two instances)\",\"severity\":\"major\",\"source_quote\":\"“I live and work on a 10,000 acre ranch” / “people who live and work on ranches”\",\"suggested_fix\":\"Replace “کھیت” in both places with “مویشی فارم” (or another Urdu term that clearly means a livestock ranch), preserving the two references to ranches.\",\"translation_quote\":\"“میں دس ہزار ایکڑ کے کھیت پر رہتا اور کام کرتا ہوں” / “جو کھیتوں پر رہتے اور کام کرتے ہیں”\"},{\"location\":\"HTML, final reader letter, sentence beginning “Christ can tell the difference too”\",\"severity\":\"major\",\"source_quote\":\"“For behold, He tries the reins to give every man according to His Deeds.”\",\"suggested_fix\":\"Translate “the reins” as the inward self or heart being tested, for example: “کیونکہ دیکھو، وہ ہر شخص کو اُس کے اعمال کے مطابق بدلہ دینے کے لیے اُس کے باطن کو آزماتا ہے۔”\",\"translation_quote\":\"“کیونکہ دیکھو، وہ ہر شخص کو اُس کے اعمال کے مطابق بدلہ دینے کے لیے باگیں آزماتا ہے۔”\"}],\"findings_complete\":true,\"passed\":false,\"score\":91}",
+    "content_bytes": 1326,
+    "content_evidence_truncated": false,
+    "content_sha256": "001ed32a80eccb1a557f6aca0b95e0e4c2c06204fe2ad0a243e494c7ae449f06",
+    "finish_reason": "stop",
+    "model": "gpt-6-luna",
+    "outcome": "structured_response",
+    "provider_failure": null,
+    "usage": {
+      "completion_tokens": 890,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 596,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 2982,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 1879,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 3872
+    }
+  },
+  "review_attempts": 1,
+  "stage": "review1",
+  "translation_attempts": 1
+}

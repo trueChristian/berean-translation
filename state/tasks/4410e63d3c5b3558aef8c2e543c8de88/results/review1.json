@@ -1,0 +1,38 @@
+{
+  "provenance": {
+    "model": "gpt-6-luna",
+    "request_id": "646610e2-21f8-46c7-a1da-a3f7c072eb2c",
+    "response_id": "chatcmpl-EtMBySxIfwO9Oc9TQWXtMvf0s3bI5",
+    "usage": {
+      "completion_tokens": 751,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 615,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 2590,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 1487,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 3341
+    }
+  },
+  "received_at": "2026-12-10T00:31:31+00:00",
+  "result": {
+    "findings": [
+      {
+        "location": "Poem, stanza 5, final two lines",
+        "severity": "minor",
+        "source_quote": "Where did it come from—truly, friend— / If not behind the mask?",
+        "suggested_fix": "Waar het dit werklik vandaan gekom, my vriend— / as dit nie van agter die masker gekom het nie?",
+        "translation_quote": "Waar het dit werklik vandaan gekom, my vriend— / as dit nie agter die masker was nie?"
+      }
+    ],
+    "findings_complete": true,
+    "passed": true,
+    "score": 98
+  }
+}

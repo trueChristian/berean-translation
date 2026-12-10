@@ -5,7 +5,6 @@
   "autonomous_recovery": false,
   "base_html_sha256": null,
   "base_metadata_sha256": null,
-  "batch": "e1282aa3143f4e5b8da86260bcce5624",
   "campaign": "auto-6d2c6dce4c5f91c1c06dcdf49200bf3063f29e1ff859831c1107407ad24eac27",
   "created_at": "2026-12-04T11:20:40+00:00",
   "events": [
@@ -28,10 +27,52 @@
         },
         "total_tokens": 6893
       }
+    },
+    {
+      "model": "gpt-6-luna",
+      "stage": "review1",
+      "usage": {
+        "completion_tokens": 954,
+        "completion_tokens_details": {
+          "accepted_prediction_tokens": 0,
+          "audio_tokens": 0,
+          "reasoning_tokens": 653,
+          "rejected_prediction_tokens": 0
+        },
+        "prompt_tokens": 7247,
+        "prompt_tokens_details": {
+          "audio_tokens": 0,
+          "cache_write_tokens": 6144,
+          "cached_tokens": 1100
+        },
+        "total_tokens": 8201
+      }
     }
   ],
   "failure_kind": "structured_response",
-  "findings": [],
+  "findings": [
+    {
+      "location": "Introductory testimony",
+      "severity": "major",
+      "source_quote": "“Fifteen minutes before this dear old lady passes on into eternity”",
+      "suggested_fix": "“इस प्यारी वृद्ध महिला के अनंतकाल में चले जाने से केवल पंद्रह मिनट पहले”",
+      "translation_quote": "“इस प्यारी वृद्ध महिला के अनंत जीवन में प्रवेश करने से केवल पंद्रह मिनट पहले”"
+    },
+    {
+      "location": "Paragraph beginning “Nights were long”",
+      "severity": "major",
+      "source_quote": "“I was allowed to read scripture at her bedside.”",
+      "suggested_fix": "“मुझे उसके बिस्तर के पास बाइबल पढ़ने की अनुमति मिली।”",
+      "translation_quote": "“मुझे उसके बिस्तर के पास धर्मशास्त्र पढ़ने की अनुमति मिली।”"
+    },
+    {
+      "location": "Paragraph beginning “Never before had I considered”",
+      "severity": "major",
+      "source_quote": "“Dorothy and I walked through Roman’s road together, yet no decision was made.”",
+      "suggested_fix": "“डोरोथी और मैंने साथ-साथ रोमियों की पुस्तक में बताए उद्धार के मार्ग को समझा, फिर भी उसने कोई निर्णय नहीं लिया।”",
+      "translation_quote": "“डोरोथी और मैंने साथ-साथ रोमियों की सड़क पर यात्रा की, फिर भी उसने कोई निर्णय नहीं लिया।”"
+    }
+  ],
   "id": "55457197db59feab20be79edf0732c04",
   "issue_id": "58e5607a-c1e0-472f-9c84-1527f23cc887",
   "language": "hin",
@@ -120,11 +161,13 @@
     }
   },
   "protected": false,
+  "quality_score": 91,
   "rejection_reason": "Audit the full candidate against the authoritative English and substantiate each finding",
   "review_attempts": 1,
   "review_model": "gpt-6-luna",
+  "review_model_actual": "gpt-6-luna",
   "source_snapshot": "state/sources/0b291c764e7f3b1709467e68c47870b964c2adcf4fc918c53f5fe535a5de9e12.json",
-  "stage": "review1",
+  "stage": "correct",
   "stage_budget": {
     "initial_stage": "translate",
     "max_candidate_bytes": 120000,
@@ -138,7 +181,7 @@
     "total_reserved_usd": 0.089014,
     "version": 1
   },
-  "status": "in_batch",
+  "status": "queued",
   "translation_attempts": 1,
   "translation_key": "4392914863dd238715ec22024f7973283dbdc3c99f1791cbaaf8ba4ed9c15408",
   "translation_model_actual": "gpt-6-luna"

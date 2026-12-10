@@ -1,0 +1,21 @@
+{
+  "findings": [
+    {
+      "location": "HTML, paragraph 4",
+      "severity": "major",
+      "source_quote": "“More amazing, his biographer-son records, were the public demonstrations against slavery in which he had joined.”",
+      "suggested_fix": "Заменить «публичные выступления против рабства» на «публичные демонстрации (протесты) против рабства», чтобы сохранить смысл участия в общественных протестах.",
+      "translation_quote": "«Ещё удивительнее, пишет сын-биограф, были публичные выступления против рабства, в которых Муди принимал участие»."
+    },
+    {
+      "location": "HTML, последний абзац",
+      "severity": "minor",
+      "source_quote": "“like Dwight L. Moody.”",
+      "suggested_fix": "Исправить опечатку в имени: «Дуайту Л. Муди».",
+      "translation_quote": "«подобных Дуйту Л. Муди»."
+    }
+  ],
+  "outcome": "quality_rejection",
+  "reason": null,
+  "stage": "review1"
+}

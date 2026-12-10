@@ -1,0 +1,32 @@
+{
+  "received_at": "2026-12-10T00:31:18+00:00",
+  "response": {
+    "content": "{\"findings\":[{\"location\":\"पहली मुलाक़ात का वर्णन, परिच्छेद 3\",\"severity\":\"minor\",\"source_quote\":\"“we would wave or greet them as we passed by”\",\"suggested_fix\":\"“उनके पास से गुजरते समय हम हाथ हिलाते या उनका अभिवादन करते थे।”\",\"translation_quote\":\"“उनके पास से गुजरते समय हम हाथ हिलाकर या अभिवादन करके उनका स्वागत करते थे।”\"},{\"location\":\"बलिदान के समय अजनबियों के आने की भविष्यवाणी, परिच्छेद 4\",\"severity\":\"minor\",\"source_quote\":\"“the diviners said that there would be strangers visiting them”\",\"suggested_fix\":\"“भविष्य बताने वालों ने कहा था कि बलिदान के समय अजनबी उनसे मिलने आएँगे।”\",\"translation_quote\":\"“भविष्यवक्ताओं ने कहा था कि बलिदान के समय अजनबी उनसे मिलने आएँगे।”\"}],\"findings_complete\":true,\"passed\":true,\"score\":98}",
+    "content_bytes": 1326,
+    "content_evidence_truncated": false,
+    "content_sha256": "41954005882e779b3d1291468bce1f0b0ac6d57e008b9ca6ae39ffcd78a68d5a",
+    "finish_reason": "stop",
+    "model": "gpt-6-luna",
+    "outcome": "structured_response",
+    "provider_failure": null,
+    "usage": {
+      "completion_tokens": 833,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 599,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 5495,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 4392,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 6328
+    }
+  },
+  "review_attempts": 1,
+  "stage": "review1",
+  "translation_attempts": 1
+}

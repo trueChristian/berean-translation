@@ -1,0 +1,32 @@
+{
+  "received_at": "2026-12-10T00:31:19+00:00",
+  "response": {
+    "content": "{\"findings\":[{\"location\":\"פסקה 1\",\"severity\":\"minor\",\"source_quote\":\"your heart is happy, being counted worthy to suffer for Christ\",\"suggested_fix\":\"כששוכחים אותך או מזניחים אותך או מתעלמים ממך בכוונה, ואתה לא נפגע ולא כואב לך מהעלבון או מההתעלמות, אלא לבך שמח על שנמצאת ראוי לסבול למען המשיח — זהו מוות לעצמי.\",\"translation_quote\":\"לבך שמח על שנמצאת ראוי לסבול למען המשיח\"}],\"findings_complete\":true,\"passed\":true,\"score\":98}",
+    "content_bytes": 592,
+    "content_evidence_truncated": false,
+    "content_sha256": "76752b96337ef56ac4406bb421e0d4ea3d7ed572532890bdc36590588220a58f",
+    "finish_reason": "stop",
+    "model": "gpt-6-luna",
+    "outcome": "structured_response",
+    "provider_failure": null,
+    "usage": {
+      "completion_tokens": 498,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 346,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 2276,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 1173,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 2774
+    }
+  },
+  "review_attempts": 1,
+  "stage": "review1",
+  "translation_attempts": 1
+}

@@ -1,0 +1,38 @@
+{
+  "provenance": {
+    "model": "gpt-6-luna",
+    "request_id": "7bf23ec1-d48c-4689-84b0-de1e84dc0baf",
+    "response_id": "chatcmpl-EtMCf5JYDAQnkP39xAKsnkUh36Bvx",
+    "usage": {
+      "completion_tokens": 577,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 467,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 1953,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 850,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 2530
+    }
+  },
+  "received_at": "2026-12-10T00:31:32+00:00",
+  "result": {
+    "findings": [
+      {
+        "location": "Poème, troisième ligne",
+        "severity": "major",
+        "source_quote": "How thou didst drive out the heathen with thy hand, and plantedst them;",
+        "suggested_fix": "Comment tu as chassé les nations par ta main et établi nos pères ;",
+        "translation_quote": "Comment tu as chassé les nations de ta main et les as établies ;"
+      }
+    ],
+    "findings_complete": true,
+    "passed": false,
+    "score": 91
+  }
+}

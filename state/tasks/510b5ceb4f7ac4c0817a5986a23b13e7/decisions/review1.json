@@ -1,0 +1,14 @@
+{
+  "findings": [
+    {
+      "location": "Poem, stanza 4, line 1",
+      "severity": "major",
+      "source_quote": "“That angry word when caught off guard—”",
+      "suggested_fix": "Replace “Ule usemi wa hasira ulionukia ghafla—” with “Neno lile la hasira ulilolitamka bila kutarajia—”",
+      "translation_quote": "“Ule usemi wa hasira ulionukia ghafla—”"
+    }
+  ],
+  "outcome": "quality_rejection",
+  "reason": null,
+  "stage": "review1"
+}

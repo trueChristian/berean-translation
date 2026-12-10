@@ -1,0 +1,38 @@
+{
+  "provenance": {
+    "model": "gpt-6-luna",
+    "request_id": "b8a14487-7b0e-4372-92e4-6512bee58331",
+    "response_id": "chatcmpl-EtMCDeB47HETuJnWzFWIytMk2HPNU",
+    "usage": {
+      "completion_tokens": 780,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 655,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 6406,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 5303,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 7186
+    }
+  },
+  "received_at": "2026-12-10T00:31:08+00:00",
+  "result": {
+    "findings": [
+      {
+        "location": "Final blockquote",
+        "severity": "minor",
+        "source_quote": "“No mother needs long to go out of the household, as if that were an obscure place.”",
+        "suggested_fix": "«Ninguna madre necesita alejarse mucho del hogar, como si este fuera un lugar insignificante.»",
+        "translation_quote": "«Ninguna madre necesita alejarse mucho del hogar, como si este fuera un lugar oscuro.»"
+      }
+    ],
+    "findings_complete": true,
+    "passed": true,
+    "score": 99
+  }
+}

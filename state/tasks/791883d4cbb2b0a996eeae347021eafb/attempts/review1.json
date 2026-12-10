@@ -1,0 +1,32 @@
+{
+  "received_at": "2026-12-10T00:31:54+00:00",
+  "response": {
+    "content": "{\"findings\":[{\"location\":\"Parágrafo que começa “Prossigamos agora…”, frase “De algum modo, na essência desses gregos…”\",\"severity\":\"major\",\"source_quote\":\"“there was an inherent consciousness that when allowed to observe or hear just a little of the One, instinctively knows that this is the One.”\",\"suggested_fix\":\"Reformule para preservar a ideia de que, ao observar ou ouvir um pouco do Único, a pessoa reconhece instintivamente que Ele é o Único. Por exemplo: “De algum modo, havia na essência desses gregos, assim como na de todo ser humano, uma consciência inerente de que, ao observar ou ouvir um pouco do Único, a pessoa reconhece instintivamente que Ele é o Único.”\",\"translation_quote\":\"“havia uma consciência inerente de que, quando lhe é permitido observar ou ouvir um pouco daquele que, instintivamente, sabe ser o Único, isso basta.”\"}],\"findings_complete\":true,\"passed\":false,\"score\":93}",
+    "content_bytes": 940,
+    "content_evidence_truncated": false,
+    "content_sha256": "670a98577c4a97710b1aae520f6476f61181c2cf5dfbdb9395e14777680d5dae",
+    "finish_reason": "stop",
+    "model": "gpt-6-luna",
+    "outcome": "structured_response",
+    "provider_failure": null,
+    "usage": {
+      "completion_tokens": 855,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 620,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 10522,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 9419,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 11377
+    }
+  },
+  "review_attempts": 1,
+  "stage": "review1",
+  "translation_attempts": 1
+}

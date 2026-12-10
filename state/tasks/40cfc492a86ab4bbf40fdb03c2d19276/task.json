@@ -5,7 +5,6 @@
   "autonomous_recovery": false,
   "base_html_sha256": null,
   "base_metadata_sha256": null,
-  "batch": "e1282aa3143f4e5b8da86260bcce5624",
   "campaign": "auto-6d2c6dce4c5f91c1c06dcdf49200bf3063f29e1ff859831c1107407ad24eac27",
   "created_at": "2026-12-04T11:20:38+00:00",
   "events": [
@@ -28,10 +27,46 @@
         },
         "total_tokens": 9175
       }
+    },
+    {
+      "model": "gpt-6-luna",
+      "stage": "review1",
+      "usage": {
+        "completion_tokens": 858,
+        "completion_tokens_details": {
+          "accepted_prediction_tokens": 0,
+          "audio_tokens": 0,
+          "reasoning_tokens": 632,
+          "rejected_prediction_tokens": 0
+        },
+        "prompt_tokens": 9529,
+        "prompt_tokens_details": {
+          "audio_tokens": 0,
+          "cache_write_tokens": 8426,
+          "cached_tokens": 1100
+        },
+        "total_tokens": 10387
+      }
     }
   ],
   "failure_kind": "structured_response",
-  "findings": [],
+  "findings": [
+    {
+      "location": "HTML, heading “Does having two legs make you human?”, paragraph beginning “I suppose those are good reminders”",
+      "severity": "minor",
+      "source_quote": "“I suppose those are good reminders”",
+      "suggested_fix": "Vervang “goede herinneringen” door “goede waarschuwingen” of “goede aansporingen”, zodat “reminders” hier als aansporingen wordt weergegeven.",
+      "translation_quote": "“Ik neem aan dat dit goede herinneringen zijn”"
+    },
+    {
+      "location": "HTML, heading “Does having two legs make you human?”, paragraph beginning “I have a hunch that churches”",
+      "severity": "minor",
+      "source_quote": "“churches who insist on devaluing the simple life”",
+      "suggested_fix": "Overweeg “kerken die het eenvoudige leven steeds weer bagatelliseren” als idiomatischer formulering.",
+      "translation_quote": "“kerken die het eenvoudige leven steeds weer relativeren”"
+    }
+  ],
+  "finished_at": "2026-12-10T00:31:30+00:00",
   "id": "40cfc492a86ab4bbf40fdb03c2d19276",
   "issue_id": "52c67fc6-2d91-51a3-ae55-c8134ad2ed53",
   "language": "nld",
@@ -120,9 +155,11 @@
     }
   },
   "protected": false,
+  "quality_score": 98,
   "rejection_reason": "Audit the full candidate against the authoritative English and substantiate each finding",
   "review_attempts": 1,
   "review_model": "gpt-6-luna",
+  "review_model_actual": "gpt-6-luna",
   "source_snapshot": "state/sources/8d9ccdda612a1f897405cebc192967fc90f9598e97d20632d9e6a2d4701f67b4.json",
   "stage": "review1",
   "stage_budget": {
@@ -138,7 +175,7 @@
     "total_reserved_usd": 0.090581,
     "version": 1
   },
-  "status": "in_batch",
+  "status": "complete",
   "translation_attempts": 1,
   "translation_key": "1e734ed4d4f000526c641ad932d3926ec9251189d5ce6def829f9b6bb6a85122",
   "translation_model_actual": "gpt-6-luna"

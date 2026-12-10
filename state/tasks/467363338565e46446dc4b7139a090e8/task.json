@@ -5,7 +5,6 @@
   "autonomous_recovery": false,
   "base_html_sha256": null,
   "base_metadata_sha256": null,
-  "batch": "e1282aa3143f4e5b8da86260bcce5624",
   "campaign": "auto-6d2c6dce4c5f91c1c06dcdf49200bf3063f29e1ff859831c1107407ad24eac27",
   "created_at": "2026-12-04T11:20:40+00:00",
   "events": [
@@ -28,10 +27,52 @@
         },
         "total_tokens": 1811
       }
+    },
+    {
+      "model": "gpt-6-luna",
+      "stage": "review1",
+      "usage": {
+        "completion_tokens": 967,
+        "completion_tokens_details": {
+          "accepted_prediction_tokens": 0,
+          "audio_tokens": 0,
+          "reasoning_tokens": 720,
+          "rejected_prediction_tokens": 0
+        },
+        "prompt_tokens": 2030,
+        "prompt_tokens_details": {
+          "audio_tokens": 0,
+          "cache_write_tokens": 927,
+          "cached_tokens": 1100
+        },
+        "total_tokens": 2997
+      }
     }
   ],
   "failure_kind": "structured_response",
-  "findings": [],
+  "findings": [
+    {
+      "location": "Poem, line 3",
+      "severity": "major",
+      "source_quote": "How thou didst drive out the heathen with thy hand, and plantedst them;",
+      "suggested_fix": "তুমি কীভাবে নিজের হাতে জাতিদের তাড়িয়ে দিয়ে আমাদের পূর্বপুরুষদের সেখানে বসতি স্থাপন করেছিলে;",
+      "translation_quote": "তুমি কীভাবে নিজের হাতে জাতিদের তাড়িয়ে দিয়ে তাঁদের প্রতিষ্ঠিত করেছিলে;"
+    },
+    {
+      "location": "Poem, line 8",
+      "severity": "minor",
+      "source_quote": "command deliverances for Jacob.",
+      "suggested_fix": "যাকোবের জন্য মুক্তি আদেশ করো।",
+      "translation_quote": "যাকোবের জন্য বিজয় আদেশ করো।"
+    },
+    {
+      "location": "Poem, line 15",
+      "severity": "minor",
+      "source_quote": "In God we boast all the day long,",
+      "suggested_fix": "ঈশ্বরকে নিয়ে আমরা সারাদিন গর্ব করি,",
+      "translation_quote": "সারাদিন আমরা ঈশ্বরের গৌরব করি,"
+    }
+  ],
   "id": "467363338565e46446dc4b7139a090e8",
   "issue_id": "5506718d-515a-46be-9107-b916f8f90710",
   "language": "ben",
@@ -120,11 +161,13 @@
     }
   },
   "protected": false,
+  "quality_score": 92,
   "rejection_reason": "Audit the full candidate against the authoritative English and substantiate each finding",
   "review_attempts": 1,
   "review_model": "gpt-6-luna",
+  "review_model_actual": "gpt-6-luna",
   "source_snapshot": "state/sources/3e8cda670ecf22381bb71c75b3ca8f86da545d80c19e0bb59b7f7f0717c9f191.json",
-  "stage": "review1",
+  "stage": "correct",
   "stage_budget": {
     "initial_stage": "translate",
     "max_candidate_bytes": 120000,
@@ -138,7 +181,7 @@
     "total_reserved_usd": 0.08596,
     "version": 1
   },
-  "status": "in_batch",
+  "status": "queued",
   "translation_attempts": 1,
   "translation_key": "9ae910102836e30b1a2f54180c5c18b53c90d7b222325800a46a8a7ddc27cded",
   "translation_model_actual": "gpt-6-luna"

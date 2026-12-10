@@ -1,0 +1,32 @@
+{
+  "received_at": "2026-12-10T00:31:14+00:00",
+  "response": {
+    "content": "{\"findings\":[{\"location\":\"첫 문단\",\"severity\":\"major\",\"source_quote\":\"“as the new mother takes into her arms for the first time”\",\"suggested_fix\":\"“갓 어머니가 된 여성이 처음으로 품에 안을 때”\",\"translation_quote\":\"“새 어머니가 생명의 작은 보따리를 처음 품에 안을 때”\"},{\"location\":\"‘영혼 가꾸기’ 시, 마지막 연\",\"severity\":\"major\",\"source_quote\":\"“when your soul shall blossom, / And–God help me should I blight its bud.”\",\"suggested_fix\":\"“그러니 하느님, 네 영혼이 꽃피울 때 저를 도와주소서. / 그리고 하느님, 제가 그 봉오리를 시들게 한다면 부디 도와주소서.”\",\"translation_quote\":\"“그러니 하느님, 내 영혼이 꽃피울 때 저를 도와주소서. / 그리고 하느님, 제가 그 봉오리를 시들게 한다면 부디 도와주소서.”\"},{\"location\":\"발췌 표기\",\"severity\":\"minor\",\"source_quote\":\"“taken from the book”\",\"suggested_fix\":\"“이 책에서 발췌”\",\"translation_quote\":\"“다음 책에서 발췌”\"}],\"findings_complete\":true,\"passed\":false,\"score\":91}",
+    "content_bytes": 1118,
+    "content_evidence_truncated": false,
+    "content_sha256": "510db60885ee5fc7182266a949e7aac6f597193ead7b7f1af9a74af41570fdda",
+    "finish_reason": "stop",
+    "model": "gpt-6-luna",
+    "outcome": "structured_response",
+    "provider_failure": null,
+    "usage": {
+      "completion_tokens": 967,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 664,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 6995,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 5892,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 7962
+    }
+  },
+  "review_attempts": 1,
+  "stage": "review1",
+  "translation_attempts": 1
+}

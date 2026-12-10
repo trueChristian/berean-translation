@@ -1,0 +1,21 @@
+{
+  "findings": [
+    {
+      "location": "Paragraph beginning “Det är inspirerande att se att David…”",
+      "severity": "minor",
+      "source_quote": "“some of history’s more recent giant-killers”",
+      "suggested_fix": "Byt ”närliggande jättedödare” mot ”mer sentida jättedödare” för att återge att det handlar om personer från en senare tid.",
+      "translation_quote": "“några av historiens mer närliggande jättedödare”"
+    },
+    {
+      "location": "Bibelscitatet i blockcitatet, meningen som börjar “Då svor Davids män…”",
+      "severity": "minor",
+      "source_quote": "“Then the men of David swear unto him, saying, Thou shalt go no more out with us to battle”",
+      "suggested_fix": "Ändra till ”Då gav Davids män honom sin ed och sade: ’Du får inte längre dra ut i strid med oss’” så att löftet återges naturligt och tydligt på svenska.",
+      "translation_quote": "“Då svor Davids män honom och sade: ’Du får inte längre dra ut i strid med oss”"
+    }
+  ],
+  "outcome": "complete",
+  "reason": null,
+  "stage": "terminal"
+}

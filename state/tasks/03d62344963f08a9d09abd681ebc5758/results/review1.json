@@ -1,0 +1,38 @@
+{
+  "provenance": {
+    "model": "gpt-6-luna",
+    "request_id": "27117ac8-7764-4e0c-b44c-709af9b9c81b",
+    "response_id": "chatcmpl-EtMCRl911nU3AIFHDQ0i0emaLTv2l",
+    "usage": {
+      "completion_tokens": 831,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 699,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 4338,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 3235,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 5169
+    }
+  },
+  "received_at": "2026-12-10T00:31:08+00:00",
+  "result": {
+    "findings": [
+      {
+        "location": "3항, 존 웨슬리의 인용문",
+        "severity": "major",
+        "source_quote": "“I am with a church whose conversation is in heaven”",
+        "suggested_fix": "“나는 그 삶의 방식이 하늘에 속한 교회와 함께 있다”처럼 ‘conversation’을 대화가 아니라 삶의 방식이나 행실을 뜻하도록 고쳐 주세요.",
+        "translation_quote": "“나는 대화가 하늘에 속하고”"
+      }
+    ],
+    "findings_complete": true,
+    "passed": false,
+    "score": 93
+  }
+}

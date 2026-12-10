@@ -1,0 +1,45 @@
+{
+  "provenance": {
+    "model": "gpt-6-luna",
+    "request_id": "a65df514-949b-40f6-a0fa-4e9ffe5a6e11",
+    "response_id": "chatcmpl-EtMBy2GqNnC0YfGKKsoLmla4Wns7d",
+    "usage": {
+      "completion_tokens": 885,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 512,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 11883,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 10780,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 12768
+    }
+  },
+  "received_at": "2026-12-10T00:31:22+00:00",
+  "result": {
+    "findings": [
+      {
+        "location": "Sitatet under «1. Bud» (Ef 5:25)",
+        "severity": "major",
+        "source_quote": "“Husbands, love your wives, even as Christ also loved the church, and gave himself for it.”",
+        "suggested_fix": "Endre «Menn» til «Ektemenn» slik at tiltalen til ektemenn bevares: «Ektemenn, elsk konene deres, slik også Kristus elsket menigheten og ga seg selv for den.»",
+        "translation_quote": "«Menn, elsk konene deres, slik også Kristus elsket menigheten og ga seg selv for den.»"
+      },
+      {
+        "location": "Sitatet i avsnittet som begynner «Det greske ordet philema» (1. Pet 1:22)",
+        "severity": "major",
+        "source_quote": "“Seeing ye have purified your souls in obeying the truth through the Spirit unto unfeigned love of the brethren, see that ye love one another with a pure heart fervently”",
+        "suggested_fix": "Ta med at renselsen skjer «gjennom Ånden», og bevar oppfordringen «se til at»: «Dere har renset sjelene deres ved å lyde sannheten gjennom Ånden, så dere får oppriktig kjærlighet til brødrene. Se til at dere elsker hverandre inderlig av et rent hjerte.»",
+        "translation_quote": "«Dere har renset sjelene deres ved å lyde sannheten, så dere får oppriktig kjærlighet til brødrene. Elsk derfor hverandre inderlig av et rent hjerte»"
+      }
+    ],
+    "findings_complete": true,
+    "passed": false,
+    "score": 93
+  }
+}

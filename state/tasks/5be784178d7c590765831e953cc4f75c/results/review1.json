@@ -1,0 +1,45 @@
+{
+  "provenance": {
+    "model": "gpt-6-luna",
+    "request_id": "10d73d76-dc13-48b7-82db-935c59432c5c",
+    "response_id": "chatcmpl-EtMCmiploKXOEld7HPVSL5SECfVAt",
+    "usage": {
+      "completion_tokens": 736,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 512,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 4894,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 3791,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 5630
+    }
+  },
+  "received_at": "2026-12-10T00:31:41+00:00",
+  "result": {
+    "findings": [
+      {
+        "location": "Paragraph 3, John Wesley quotation",
+        "severity": "major",
+        "source_quote": "“I am with a church whose conversation is in heaven”",
+        "suggested_fix": "«Βρίσκομαι με μια εκκλησία της οποίας η ζωή και η πολιτεία είναι προσανατολισμένες στον ουρανό»",
+        "translation_quote": "«Βρίσκομαι με μια εκκλησία της οποίας η συναναστροφή είναι στους ουρανούς»"
+      },
+      {
+        "location": "Paragraph 3",
+        "severity": "minor",
+        "source_quote": "“After they had for a couple of years been having their nightly fellowship meetings”",
+        "suggested_fix": "«Αφού επί δύο περίπου χρόνια πραγματοποιούσαν τις βραδινές συναθροίσεις κοινωνίας τους»",
+        "translation_quote": "«Αφού επί μερικά χρόνια πραγματοποιούσαν τις βραδινές συναθροίσεις κοινωνίας τους»"
+      }
+    ],
+    "findings_complete": true,
+    "passed": false,
+    "score": 93
+  }
+}

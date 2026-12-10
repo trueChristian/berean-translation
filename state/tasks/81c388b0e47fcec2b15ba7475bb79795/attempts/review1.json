@@ -1,0 +1,32 @@
+{
+  "received_at": "2026-12-10T00:31:57+00:00",
+  "response": {
+    "content": "{\"findings\":[{\"location\":\"HTML paragraph beginning “Sedan undrade vi hur en flicka…”; the error occurs twice in this paragraph\",\"severity\":\"major\",\"source_quote\":\"“Surely the bloomers of years gone by were the answer.” / “the girls we started in bloomers before they can remember anything different”\",\"suggested_fix\":\"Replace both instances of “byxblöjor” with a Swedish term for bloomers—short, loose undergarments worn beneath a dress, such as “underbyxor” or “pantalonger.”\",\"translation_quote\":\"“Visst var de gamla tidernas byxblöjor svaret.” / “de flickor som vi började klä i byxblöjor innan de kunde minnas något annat”\"}],\"findings_complete\":true,\"passed\":false,\"score\":93}",
+    "content_bytes": 723,
+    "content_evidence_truncated": false,
+    "content_sha256": "e8647fee9c3bf644b80ed532f1dadebf13c3d75a93541c9b5eaca1a963ddada7",
+    "finish_reason": "stop",
+    "model": "gpt-6-luna",
+    "outcome": "structured_response",
+    "provider_failure": null,
+    "usage": {
+      "completion_tokens": 763,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 568,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 6336,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 5233,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 7099
+    }
+  },
+  "review_attempts": 1,
+  "stage": "review1",
+  "translation_attempts": 1
+}

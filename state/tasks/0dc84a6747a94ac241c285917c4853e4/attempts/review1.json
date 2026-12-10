@@ -1,0 +1,32 @@
+{
+  "received_at": "2026-12-10T00:31:12+00:00",
+  "response": {
+    "content": "{\"findings\":[{\"location\":\"본문 5문단\",\"severity\":\"minor\",\"source_quote\":\"When you never refer to your self in conversation\",\"suggested_fix\":\"대화 중에 자신에 대해 전혀 언급하지 않고\",\"translation_quote\":\"대화 중에 자신을 내세우거나\"}],\"findings_complete\":true,\"passed\":true,\"score\":98}",
+    "content_bytes": 318,
+    "content_evidence_truncated": false,
+    "content_sha256": "1f1246b1cd6df504f226d50396497b5dd4ca4704ba89fdb330ce8bc22fd4895c",
+    "finish_reason": "stop",
+    "model": "gpt-6-luna",
+    "outcome": "structured_response",
+    "provider_failure": null,
+    "usage": {
+      "completion_tokens": 474,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 384,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 2334,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 1231,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 2808
+    }
+  },
+  "review_attempts": 1,
+  "stage": "review1",
+  "translation_attempts": 1
+}

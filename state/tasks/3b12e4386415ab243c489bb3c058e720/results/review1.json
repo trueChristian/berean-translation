@@ -1,0 +1,38 @@
+{
+  "provenance": {
+    "model": "gpt-6-luna",
+    "request_id": "c0d9b992-96f4-4771-9334-790f283cd998",
+    "response_id": "chatcmpl-EtMCMqWNeQU8mVE48F4hrylOadoUl",
+    "usage": {
+      "completion_tokens": 1031,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 849,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 13577,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 12474,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 14608
+    }
+  },
+  "received_at": "2026-12-10T00:31:27+00:00",
+  "result": {
+    "findings": [
+      {
+        "location": "مس ملورڈ کے ایمان لانے اور صحت یاب ہونے والا پیراگراف",
+        "severity": "minor",
+        "source_quote": "As the Father healed her broken soul, her body was also healed, almost instantly.",
+        "suggested_fix": "باپ نے جب ان کی شکستہ روح کو شفا دی تو ان کا جسم بھی تقریباً فوراً شفا یاب ہو گیا۔ → خدا باپ نے جب ان کی شکستہ روح کو شفا دی تو ان کا جسم بھی تقریباً فوراً شفا یاب ہو گیا۔",
+        "translation_quote": "باپ نے جب ان کی شکستہ روح کو شفا دی تو ان کا جسم بھی تقریباً فوراً شفا یاب ہو گیا۔"
+      }
+    ],
+    "findings_complete": true,
+    "passed": true,
+    "score": 98
+  }
+}

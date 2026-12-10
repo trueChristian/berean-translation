@@ -1,0 +1,32 @@
+{
+  "received_at": "2026-12-10T00:31:49+00:00",
+  "response": {
+    "content": "{\"findings\":[{\"location\":\"Paragraph 4\",\"severity\":\"minor\",\"source_quote\":\"I want you to see in the flesh a picture of your relationship with me.\",\"suggested_fix\":\"Θέλω να δεις μια χειροπιαστή, ανθρώπινη εικόνα της σχέσης σου μαζί μου.\",\"translation_quote\":\"Θέλω να δεις στην πράξη μια εικόνα της σχέσης σου μαζί μου.\"}],\"findings_complete\":true,\"passed\":true,\"score\":98}",
+    "content_bytes": 475,
+    "content_evidence_truncated": false,
+    "content_sha256": "463319ecacd9474df41277bf8c39586de4bf2e76dfbaaad7c90741859ffde44a",
+    "finish_reason": "stop",
+    "model": "gpt-6-luna",
+    "outcome": "structured_response",
+    "provider_failure": null,
+    "usage": {
+      "completion_tokens": 977,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 857,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 2491,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 1388,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 3468
+    }
+  },
+  "review_attempts": 1,
+  "stage": "review1",
+  "translation_attempts": 1
+}

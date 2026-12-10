@@ -1,0 +1,52 @@
+{
+  "provenance": {
+    "model": "gpt-6-luna",
+    "request_id": "1e0db815-a7b7-46a3-84e3-1b13328da9e7",
+    "response_id": "chatcmpl-EtMCVuRyeK03vhjUOy1dc9gzxy1F8",
+    "usage": {
+      "completion_tokens": 947,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 683,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 6439,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 5336,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 7386
+    }
+  },
+  "received_at": "2026-12-10T00:31:10+00:00",
+  "result": {
+    "findings": [
+      {
+        "location": "Sam —, paragraph beginning “Tangu wakati huo”",
+        "severity": "major",
+        "source_quote": "“If any household be in Christ, it is a new house.”",
+        "suggested_fix": "Mtu yeyote wa nyumbani akiwa ndani ya Kristo, yeye ni mtu wa nyumbani mpya.",
+        "translation_quote": "“Mtu akiwa ndani ya Kristo, yeye ni kiumbe kipya.”"
+      },
+      {
+        "location": "Opening Scripture quotation",
+        "severity": "minor",
+        "source_quote": "“Believe on the Lord Jesus Christ”",
+        "suggested_fix": "“Mwamini Bwana Yesu Kristo, nawe utaokoka, pamoja na nyumba yako.”",
+        "translation_quote": "“Mwamini Bwana Yesu, nawe utaokoka, pamoja na nyumba yako.”"
+      },
+      {
+        "location": "Susanna —, paragraph beginning “Nimekuwa chini ya shinikizo”",
+        "severity": "minor",
+        "source_quote": "“the Prince of Peace. Isa.9:6”",
+        "suggested_fix": "“Mkuu wa Amani. Isaya 9:6”",
+        "translation_quote": "“Mfalme wa Amani. Isaya 9:6”"
+      }
+    ],
+    "findings_complete": true,
+    "passed": false,
+    "score": 92
+  }
+}

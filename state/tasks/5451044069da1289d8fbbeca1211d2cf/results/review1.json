@@ -1,0 +1,52 @@
+{
+  "provenance": {
+    "model": "gpt-6-luna",
+    "request_id": "f35ded26-376c-4b5d-a19d-0451333236a6",
+    "response_id": "chatcmpl-EtMCLDO0zBSfY8RUvltDWzE7RxmIT",
+    "usage": {
+      "completion_tokens": 1192,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 842,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 19533,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 18430,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 20725
+    }
+  },
+  "received_at": "2026-12-10T00:31:37+00:00",
+  "result": {
+    "findings": [
+      {
+        "location": "Section 9, paragraph beginning “Later on you see…”",
+        "severity": "major",
+        "source_quote": "“God put some of the same instructions in the Bible written by two different people.”",
+        "suggested_fix": "Replace “בתנ״ך שנכתב בידי שני אנשים שונים” with “בכתבי הקודש שנכתבו בידי שני אנשים שונים” to refer to the Bible, not specifically the Old Testament.",
+        "translation_quote": "“אלוהים כלל חלק מאותן הוראות בתנ״ך שנכתב בידי שני אנשים שונים.”"
+      },
+      {
+        "location": "Section 16, paragraph beginning “Your husband can be won over…”",
+        "severity": "major",
+        "source_quote": "“We soon realized they were professing Christians”",
+        "suggested_fix": "Change “מתיימרות להיות נוצריות” to “הצהירו שהן נוצריות” or “היו נוצריות מוצהרות” to preserve that they professed Christianity, without implying they were pretending.",
+        "translation_quote": "“עד מהרה הבנו שהן מתיימרות להיות נוצריות”"
+      },
+      {
+        "location": "Section 16, paragraph beginning “Your husband can be won over…”",
+        "severity": "major",
+        "source_quote": "“a group of women—all shorn”",
+        "suggested_fix": "Replace “כולן מגולחות ראש” with “כולן קצוצות שיער” or another rendering that conveys their hair was shorn, not that their heads were shaved.",
+        "translation_quote": "“קבוצת נשים—כולן מגולחות ראש”"
+      }
+    ],
+    "findings_complete": true,
+    "passed": false,
+    "score": 92
+  }
+}

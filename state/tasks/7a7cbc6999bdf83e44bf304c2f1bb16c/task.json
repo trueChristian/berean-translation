@@ -5,7 +5,6 @@
   "autonomous_recovery": false,
   "base_html_sha256": null,
   "base_metadata_sha256": null,
-  "batch": "e1282aa3143f4e5b8da86260bcce5624",
   "campaign": "auto-6d2c6dce4c5f91c1c06dcdf49200bf3063f29e1ff859831c1107407ad24eac27",
   "created_at": "2026-12-04T11:20:38+00:00",
   "events": [
@@ -28,10 +27,39 @@
         },
         "total_tokens": 2932
       }
+    },
+    {
+      "model": "gpt-6-luna",
+      "stage": "review1",
+      "usage": {
+        "completion_tokens": 635,
+        "completion_tokens_details": {
+          "accepted_prediction_tokens": 0,
+          "audio_tokens": 0,
+          "reasoning_tokens": 512,
+          "rejected_prediction_tokens": 0
+        },
+        "prompt_tokens": 3217,
+        "prompt_tokens_details": {
+          "audio_tokens": 0,
+          "cache_write_tokens": 2114,
+          "cached_tokens": 1100
+        },
+        "total_tokens": 3852
+      }
     }
   ],
   "failure_kind": "structured_response",
-  "findings": [],
+  "findings": [
+    {
+      "location": "HTML, paragraph 9",
+      "severity": "minor",
+      "source_quote": "telling disloyalists to sit down quickly and write four score",
+      "suggested_fix": "অবাধ্যদের বদলে “বিশ্বাসে অবিশ্বস্তদের” ব্যবহার করুন, যাতে disloyalists-এর অর্থটি বজায় থাকে।",
+      "translation_quote": "অবাধ্যদের বলেন, তাড়াতাড়ি বসে আশি লিখে ফেলো"
+    }
+  ],
+  "finished_at": "2026-12-10T00:31:54+00:00",
   "id": "7a7cbc6999bdf83e44bf304c2f1bb16c",
   "issue_id": "52c67fc6-2d91-51a3-ae55-c8134ad2ed53",
   "language": "ben",
@@ -120,9 +148,11 @@
     }
   },
   "protected": false,
+  "quality_score": 98,
   "rejection_reason": "Audit the full candidate against the authoritative English and substantiate each finding",
   "review_attempts": 1,
   "review_model": "gpt-6-luna",
+  "review_model_actual": "gpt-6-luna",
   "source_snapshot": "state/sources/b6093fcb279db32783a0f88352e8874cd95d052c547862075982cc6c96b90956.json",
   "stage": "review1",
   "stage_budget": {
@@ -138,7 +168,7 @@
     "total_reserved_usd": 0.086715,
     "version": 1
   },
-  "status": "in_batch",
+  "status": "complete",
   "translation_attempts": 1,
   "translation_key": "7d1c48ec1df50d04469e2880072006147e26f1181314449517c21270d318fbf2",
   "translation_model_actual": "gpt-6-luna"

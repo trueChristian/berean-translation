@@ -1,0 +1,32 @@
+{
+  "received_at": "2026-12-10T00:31:42+00:00",
+  "response": {
+    "content": "{\"findings\":[{\"location\":\"Paragraph 7\",\"severity\":\"major\",\"source_quote\":\"“a sister from church shared with us how she had been molested by a sibling in their barn”\",\"suggested_fix\":\"Change “אח שלה” to “אח או אחות שלה” or “אחד מאחיה” to preserve the source’s unspecified sibling gender.\",\"translation_quote\":\"“אחות מהכנסייה סיפרה לנו שאח שלה התעלל בה מינית באסם שלהם”\"},{\"location\":\"Paragraph 10; paragraph 11\",\"severity\":\"major\",\"source_quote\":\"“the bloomers of years gone by”; “the girls we started in bloomers”\",\"suggested_fix\":\"Replace “תחתונים ארוכים” in both places with “מכנסוני בנות” or another clear term for bloomers (loose shorts worn under a dress).\",\"translation_quote\":\"“התחתונים הארוכים של פעם”; “לבנות שהרגילו ללבוש תחתונים ארוכים”\"},{\"location\":\"Paragraph 10\",\"severity\":\"minor\",\"source_quote\":\"“We live in the inner city”\",\"suggested_fix\":\"Use a natural Hebrew phrase for an urban inner-city area, such as “אנחנו גרים באזור מרכזי בעיר”.\",\"translation_quote\":\"“אנחנו גרים בעיר הפנימית”\"},{\"location\":\"Paragraph 11\",\"severity\":\"minor\",\"source_quote\":\"“Then we have learned to have an eagle’s eye over the books”\",\"suggested_fix\":\"For natural Hebrew, replace “לפקוח עין נשר על הספרים” with “להשגיח היטב על הספרים”.\",\"translation_quote\":\"“לפקוח עין נשר על הספרים”\"}],\"findings_complete\":true,\"passed\":false,\"score\":92}",
+    "content_bytes": 1651,
+    "content_evidence_truncated": false,
+    "content_sha256": "ef6a6e292d241b2ed9db6e11db69794a26f31138b846ac07f1b0b33dea2a51d1",
+    "finish_reason": "stop",
+    "model": "gpt-6-luna",
+    "outcome": "structured_response",
+    "provider_failure": null,
+    "usage": {
+      "completion_tokens": 1047,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 661,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 6411,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 5308,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 7458
+    }
+  },
+  "review_attempts": 1,
+  "stage": "review1",
+  "translation_attempts": 1
+}

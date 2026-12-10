@@ -1,0 +1,21 @@
+{
+  "findings": [
+    {
+      "location": "Paragraph 2",
+      "severity": "major",
+      "source_quote": "“We were told that the Dagombas there were much more primitive”",
+      "suggested_fix": "«Μας είπαν ότι οι Νταγκόμπα εκεί ήταν πολύ πιο πρωτόγονοι»",
+      "translation_quote": "«Μας είπαν ότι οι Νταγκόμπα εκεί ήταν πολύ πιο απομονωμένοι»"
+    },
+    {
+      "location": "Second image alt text",
+      "severity": "minor",
+      "source_quote": "“Charity African Missions logo.”",
+      "suggested_fix": "«Λογότυπο της Charity African Missions.»",
+      "translation_quote": "«Λογότυπο των Ιεραποστολών Charity Africa.»"
+    }
+  ],
+  "outcome": "quality_rejection",
+  "reason": null,
+  "stage": "review1"
+}

@@ -1,0 +1,14 @@
+{
+  "findings": [
+    {
+      "location": "본문 5문단",
+      "severity": "minor",
+      "source_quote": "When you never refer to your self in conversation",
+      "suggested_fix": "대화 중에 자신에 대해 전혀 언급하지 않고",
+      "translation_quote": "대화 중에 자신을 내세우거나"
+    }
+  ],
+  "outcome": "quality_pass",
+  "reason": null,
+  "stage": "review1"
+}

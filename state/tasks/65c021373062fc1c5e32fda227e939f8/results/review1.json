@@ -1,0 +1,45 @@
+{
+  "provenance": {
+    "model": "gpt-6-luna",
+    "request_id": "3363a6f0-16eb-4634-881f-8cc8a94c82ef",
+    "response_id": "chatcmpl-EtMD1rdV0z38iAVLN8GYBVYrUu8r9",
+    "usage": {
+      "completion_tokens": 990,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 746,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 6734,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 5631,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 7724
+    }
+  },
+  "received_at": "2026-12-10T00:31:46+00:00",
+  "result": {
+    "findings": [
+      {
+        "location": "HTML, paragraph beginning “My first thoughts about the topic of purity…”",
+        "severity": "minor",
+        "source_quote": "“They should be neat and clean and glorifying to God.”",
+        "suggested_fix": "Change to “कपड़े साफ़-सुथरे और व्यवस्थित होने चाहिए तथा परमेश्वर की महिमा करने वाले होने चाहिए।”",
+        "translation_quote": "“उन्हें साफ-सुथरा और व्यवस्थित होना चाहिए तथा परमेश्वर की महिमा करनी चाहिए।”"
+      },
+      {
+        "location": "HTML, paragraph beginning “To know their thought life…”",
+        "severity": "minor",
+        "source_quote": "“And, of course, we must learn to listen attentively to our little girls now.”",
+        "suggested_fix": "Change to “और निश्चय ही, हमें अभी अपनी नन्ही लड़कियों की बातें ध्यानपूर्वक सुनना सीखना होगा।”",
+        "translation_quote": "“और निश्चय ही, हमें अभी अपनी नन्ही लड़कियों की ध्यानपूर्वक सुनना सीखना होगा।”"
+      }
+    ],
+    "findings_complete": true,
+    "passed": true,
+    "score": 97
+  }
+}

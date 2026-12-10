@@ -1,0 +1,21 @@
+{
+  "findings": [
+    {
+      "location": "Final poem, first line",
+      "severity": "minor",
+      "source_quote": "To gain the world, but lose one’s soul, will be eternal waste.",
+      "suggested_fix": "להשיג את העולם אך לאבד את הנפש — זה יהיה בזבוז נצחי.",
+      "translation_quote": "לזכות בעולם אך לאבד את נפשו — זה יהיה בזבוז נצחי."
+    },
+    {
+      "location": "Poem beginning “Children they are”",
+      "severity": "minor",
+      "source_quote": "Godly fathers, Godly mothers leading families in heaven-filled homes",
+      "suggested_fix": "אבות יראי אלוהים ואימהות יראות אלוהים, המנהיגים משפחות בבתים מלאי אווירה שמימית",
+      "translation_quote": "אבות יראי אלוהים, אימהות יראות אלוהים, המנהיגים משפחות בבתים שמלאים בשמיים"
+    }
+  ],
+  "outcome": "quality_pass",
+  "reason": null,
+  "stage": "review1"
+}

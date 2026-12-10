@@ -1,0 +1,45 @@
+{
+  "provenance": {
+    "model": "gpt-6-luna",
+    "request_id": "2bda72f0-93f0-44fb-b7e1-017ec06c0a20",
+    "response_id": "chatcmpl-EtMCduPBVMYkuNl0pmmJ8tyDRWEj0",
+    "usage": {
+      "completion_tokens": 1062,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 849,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 11731,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 10628,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 12793
+    }
+  },
+  "received_at": "2026-12-10T00:31:51+00:00",
+  "result": {
+    "findings": [
+      {
+        "location": "HTML, list item 7 under «ПОЧЕМУ БОГ ИСПОЛЬЗОВАЛ Д. Л. МУДИ»",
+        "severity": "minor",
+        "source_quote": "“D. L. Moody was filled with the Holy Ghost.”",
+        "suggested_fix": "«Д. Л. Муди исполнился Святым Духом»",
+        "translation_quote": "«Д. Л. Муди исполнился Святого Духа»"
+      },
+      {
+        "location": "HTML, paragraph under «СТРОГАЯ ДИСЦИПЛИНА»",
+        "severity": "minor",
+        "source_quote": "“That was the last time that it didn’t hurt.”",
+        "suggested_fix": "«Это был последний раз, когда мне не было больно»",
+        "translation_quote": "«В тот раз мне было не больно в последний раз»"
+      }
+    ],
+    "findings_complete": true,
+    "passed": true,
+    "score": 98
+  }
+}

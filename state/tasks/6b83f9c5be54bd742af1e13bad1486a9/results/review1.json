@@ -1,0 +1,38 @@
+{
+  "provenance": {
+    "model": "gpt-6-luna",
+    "request_id": "37458b64-4583-4899-b35a-7c19eb6cf7ab",
+    "response_id": "chatcmpl-EtMBznODbk4y8hk03Kv74LQlfpuHi",
+    "usage": {
+      "completion_tokens": 785,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 684,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 2293,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 1190,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 3078
+    }
+  },
+  "received_at": "2026-12-10T00:31:48+00:00",
+  "result": {
+    "findings": [
+      {
+        "location": "Абзац 2, ссылка на Иоанна 11:44",
+        "severity": "minor",
+        "source_quote": "as John 11:44",
+        "suggested_fix": "как описано в Ин. 11:44",
+        "translation_quote": "как в Иоанна 11:44"
+      }
+    ],
+    "findings_complete": true,
+    "passed": true,
+    "score": 98
+  }
+}

@@ -1,0 +1,14 @@
+{
+  "findings": [
+    {
+      "location": "HTML, paragraph 3",
+      "severity": "minor",
+      "source_quote": "“waste, folly, extravagance”",
+      "suggested_fix": "Replace “чрезмерной щедростью” with “излишествами” to preserve the sense of extravagance.",
+      "translation_quote": "“расточительством, глупостью, чрезмерной щедростью”"
+    }
+  ],
+  "outcome": "quality_pass",
+  "reason": null,
+  "stage": "review1"
+}

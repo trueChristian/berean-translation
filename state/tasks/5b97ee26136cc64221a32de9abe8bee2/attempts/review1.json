@@ -1,0 +1,32 @@
+{
+  "received_at": "2026-12-10T00:31:41+00:00",
+  "response": {
+    "content": "{\"findings\":[{\"location\":\"Paragraph 2, quoted passage\",\"severity\":\"minor\",\"source_quote\":\"I know what you are suffering\",\"suggested_fix\":\"« Je sais ce que tu endures »\",\"translation_quote\":\"Je sais ce que tu souffres\"}],\"findings_complete\":true,\"passed\":true,\"score\":99}",
+    "content_bytes": 272,
+    "content_evidence_truncated": false,
+    "content_sha256": "23a5c6f2fd522cff267e8c894d26550cbd74bf24cdddc972dd86c038c821fa7d",
+    "finish_reason": "stop",
+    "model": "gpt-6-luna",
+    "outcome": "structured_response",
+    "provider_failure": null,
+    "usage": {
+      "completion_tokens": 689,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 602,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 8146,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 7043,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 8835
+    }
+  },
+  "review_attempts": 1,
+  "stage": "review1",
+  "translation_attempts": 1
+}

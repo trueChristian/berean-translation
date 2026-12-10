@@ -1,0 +1,21 @@
+{
+  "findings": [
+    {
+      "location": "Paragraph 2",
+      "severity": "major",
+      "source_quote": "The dwelling is marked as a house of prayer.",
+      "suggested_fix": "Bostaden är märkt som ett bönehus.",
+      "translation_quote": "Bostaden är utmärkt som ett bönehus."
+    },
+    {
+      "location": "Paragraph 6",
+      "severity": "major",
+      "source_quote": "The filial affections are moulded by Family-Worship.",
+      "suggested_fix": "Barnens kärlek till föräldrarna formas av familjeandakten.",
+      "translation_quote": "Barnens vördnadsfulla tillgivenhet formas av familjeandakten."
+    }
+  ],
+  "outcome": "quality_rejection",
+  "reason": null,
+  "stage": "review1"
+}

@@ -1,0 +1,32 @@
+{
+  "received_at": "2026-12-10T00:31:23+00:00",
+  "response": {
+    "content": "{\"findings\":[{\"location\":\"Segundo párrafo\",\"severity\":\"major\",\"source_quote\":\"“the gentle virtues of love, meekness, and tender courtesy”\",\"suggested_fix\":\"Sustituir «la humildad» por «la mansedumbre»: «las virtudes apacibles del amor, la mansedumbre y la tierna cortesía»\",\"translation_quote\":\"«las virtudes apacibles del amor, la humildad y la tierna cortesía»\"}],\"findings_complete\":true,\"passed\":false,\"score\":94}",
+    "content_bytes": 432,
+    "content_evidence_truncated": false,
+    "content_sha256": "a9e825b97d4b467e055940d6e1757e4004ca994d731952d7be67ef8cd3ec4828",
+    "finish_reason": "stop",
+    "model": "gpt-6-luna",
+    "outcome": "structured_response",
+    "provider_failure": null,
+    "usage": {
+      "completion_tokens": 587,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 460,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 2995,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 1892,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 3582
+    }
+  },
+  "review_attempts": 1,
+  "stage": "review1",
+  "translation_attempts": 1
+}

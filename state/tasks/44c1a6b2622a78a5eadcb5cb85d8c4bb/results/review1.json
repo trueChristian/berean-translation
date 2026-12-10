@@ -1,0 +1,38 @@
+{
+  "provenance": {
+    "model": "gpt-6-luna",
+    "request_id": "bfd189ca-ef83-483c-b017-a27b09f0cacc",
+    "response_id": "chatcmpl-EtMByPIv5Ihc1WcaLRDuuLWa4YOHQ",
+    "usage": {
+      "completion_tokens": 795,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 671,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 2284,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 1181,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 3079
+    }
+  },
+  "received_at": "2026-12-10T00:31:31+00:00",
+  "result": {
+    "findings": [
+      {
+        "location": "Article, paragraph 3, opening sentence",
+        "severity": "minor",
+        "source_quote": "You just keep watching me, expecting the greatest things.",
+        "suggested_fix": "Contente-toi de garder les yeux fixés sur moi, en t’attendant aux choses les plus merveilleuses.",
+        "translation_quote": "Contente-toi de garder les yeux fixés sur moi, en t’attendant aux choses les plus merveilleuses."
+      }
+    ],
+    "findings_complete": true,
+    "passed": true,
+    "score": 99
+  }
+}

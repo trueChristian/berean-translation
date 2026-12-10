@@ -1,0 +1,14 @@
+{
+  "findings": [
+    {
+      "location": "Article, paragraph beginning « Qu’est-ce donc qui est agréable à Dieu… » (Genèse 33:4)",
+      "severity": "minor",
+      "source_quote": "“And Esau ran to meet him, and embraced him, and fell on his neck, and kissed him”",
+      "suggested_fix": "« Ésaü courut à sa rencontre, l’étreignit, se jeta à son cou et l’embrassa »",
+      "translation_quote": "« Ésaü courut à sa rencontre, l’embrassa, se jeta à son cou et l’embrassa »"
+    }
+  ],
+  "outcome": "quality_pass",
+  "reason": null,
+  "stage": "review1"
+}

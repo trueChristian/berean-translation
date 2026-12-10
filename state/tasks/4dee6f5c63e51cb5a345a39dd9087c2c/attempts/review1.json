@@ -1,0 +1,32 @@
+{
+  "received_at": "2026-12-10T00:31:35+00:00",
+  "response": {
+    "content": "{\"findings\":[{\"location\":\"HTML, paragraph 3\",\"severity\":\"minor\",\"source_quote\":\"passed their mother’s door at two o’clock\",\"suggested_fix\":\"তারা মায়ের ঘরের পাশ দিয়ে যাওয়ার সময় দুইটায় এক ঝলক দেখল—তিনি তখনও তাঁর বিছানার পাশে হাঁটু গেড়ে আছেন।\",\"translation_quote\":\"ফেরার পথে রাত দুইটায় মায়ের ঘরের পাশ দিয়ে যাওয়ার সময় তারা এক ঝলক দেখল—তিনি তখনও তাঁর বিছানার পাশে হাঁটু গেড়ে আছেন।\"}],\"findings_complete\":true,\"passed\":true,\"score\":98}",
+    "content_bytes": 819,
+    "content_evidence_truncated": false,
+    "content_sha256": "037d890cbf71b7db1c6392808daefa789653e774b13b2b30a07f7ca6ee75aada",
+    "finish_reason": "stop",
+    "model": "gpt-6-luna",
+    "outcome": "structured_response",
+    "provider_failure": null,
+    "usage": {
+      "completion_tokens": 557,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 408,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 2765,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 1662,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 3322
+    }
+  },
+  "review_attempts": 1,
+  "stage": "review1",
+  "translation_attempts": 1
+}

@@ -1,0 +1,32 @@
+{
+  "received_at": "2026-12-10T00:31:35+00:00",
+  "response": {
+    "content": "{\"findings\":[{\"location\":\"اقتباس صموئيل الثاني 21:15، جملة ألحانان\",\"severity\":\"minor\",\"source_quote\":\"“the staff of whose spear was like a weaver’s beam”\",\"suggested_fix\":\"استبدل «وكانت قصبة رمحه كالنول» بـ«وكانت قصبة رمحه كعارضة النول».\" ,\"translation_quote\":\"«وكان قصبة رمحه كالنول.»\"}],\"findings_complete\":true,\"passed\":true,\"score\":97}",
+    "content_bytes": 451,
+    "content_evidence_truncated": false,
+    "content_sha256": "a43b94a0dd4b8612d365c44b518172988a9efd10d5506c1133f609272aad035a",
+    "finish_reason": "stop",
+    "model": "gpt-6-luna",
+    "outcome": "structured_response",
+    "provider_failure": null,
+    "usage": {
+      "completion_tokens": 1153,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 1022,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 8460,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 7357,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 9613
+    }
+  },
+  "review_attempts": 1,
+  "stage": "review1",
+  "translation_attempts": 1
+}

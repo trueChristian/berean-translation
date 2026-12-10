@@ -1,0 +1,32 @@
+{
+  "received_at": "2026-12-10T00:31:50+00:00",
+  "response": {
+    "content": "{\"findings\":[{\"location\":\"Paragraph beginning “Vrydagmiddag 22 Junie”\",\"severity\":\"major\",\"source_quote\":\"Our Land Rover Discovery normally seats seven American style or about twenty African style.\",\"suggested_fix\":\"Ons Land Rover Discovery het gewoonlik sitplek vir sewe mense volgens die Amerikaanse manier, of sowat twintig volgens die Afrika-manier.\",\"translation_quote\":\"Ons Land Rover Discovery het gewoonlik sitplek vir sewe mense volgens die Amerikaanse manier, of sowat twintig volgens die Afrikaanse manier.\"}],\"findings_complete\":true,\"passed\":false,\"score\":94}",
+    "content_bytes": 576,
+    "content_evidence_truncated": false,
+    "content_sha256": "e32051b3f38b8121321550db2f7d37d0bc128f52c7545b9fd9bcfd44d235cbe8",
+    "finish_reason": "stop",
+    "model": "gpt-6-luna",
+    "outcome": "structured_response",
+    "provider_failure": null,
+    "usage": {
+      "completion_tokens": 560,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 426,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 5412,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 4309,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 5972
+    }
+  },
+  "review_attempts": 1,
+  "stage": "review1",
+  "translation_attempts": 1
+}

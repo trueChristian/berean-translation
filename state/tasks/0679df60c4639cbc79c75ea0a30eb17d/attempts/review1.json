@@ -1,0 +1,32 @@
+{
+  "received_at": "2026-12-10T00:31:10+00:00",
+  "response": {
+    "content": "{\"findings\":[{\"location\":\"Разделы 9, 12 и 13; цитаты 1 Тим. 2:9–15 и Тит. 2:3–5\",\"severity\":\"major\",\"source_quote\":\"1 Тим. 2:9: “shamefacedness and sobriety”; 2:15: “faith and charity and holiness with sobriety”; Тит. 2:4: “teach the young women to be sober”\",\"suggested_fix\":\"Различайте «целомудрие» (chastity) и «целомудрие/трезвенность» в значении sober-mindedness: например, в 1 Тим. 2:9 передайте “sobriety” как «благоразумие», в 2:15 — «благоразумие», а в Тит. 2:4 — «быть благоразумными». В заголовке раздела 12 замените «целомудрие» на «благоразумие»; в объяснении этого качества также используйте «благоразумие»/«рассудительность», а не «целомудрие».\",\"translation_quote\":\"Раздел 9: «со стыдливостью и целомудрием»; раздел 12: «Вера, любовь, святость и целомудрие» и «Целомудрие — это постоянное упражнение в спокойном рассудке»; раздел 13: «чтобы вразумляли молодых… быть целомудренными»; в цитате Тит. 2:3–5: «чтобы… вразумляли молодых… быть целомудренными».\"},{\"location\":\"Раздел 18, цитата 1 Пет. 3:5–6 и последующее объяснение\",\"severity\":\"minor\",\"source_quote\":\"“are not afraid with any amazement”; “Amazement is a bit different. It says, ‘What is he DOING? I don’t believe it!’”\",\"suggested_fix\":\"Для “amazement” используйте слово со значением изумления или потрясения, например «изумление», а не «смущение», чтобы сохранить противопоставление страху.\",\"translation_quote\":\"«не смущаетесь ни от какого страха»; «Смущение немного отличается. Оно говорит: “Что он ДЕЛАЕТ? Не могу поверить!”»\"}],\"findings_complete\":true,\"passed\":false,\"score\":91}",
+    "content_bytes": 2395,
+    "content_evidence_truncated": false,
+    "content_sha256": "7313b819383a58f59577a5c6c9fd5dbf1cdb38de6c0d15524575820ab38e62b5",
+    "finish_reason": "stop",
+    "model": "gpt-6-luna",
+    "outcome": "structured_response",
+    "provider_failure": null,
+    "usage": {
+      "completion_tokens": 1458,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 905,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 19135,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 18032,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 20593
+    }
+  },
+  "review_attempts": 1,
+  "stage": "review1",
+  "translation_attempts": 1
+}

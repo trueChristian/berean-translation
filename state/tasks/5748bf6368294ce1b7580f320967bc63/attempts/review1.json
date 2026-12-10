@@ -1,0 +1,32 @@
+{
+  "received_at": "2026-12-10T00:31:39+00:00",
+  "response": {
+    "content": "{\"findings\":[{\"location\":\"Poem, final stanza, last two lines\",\"severity\":\"major\",\"source_quote\":\"For issues that pertain to life / Will flow from out of it!\",\"suggested_fix\":\"Pois dele brotam / As fontes da vida!\",\"translation_quote\":\"Pois dele fluirão / As questões da vida!\"}],\"findings_complete\":true,\"passed\":false,\"score\":94}",
+    "content_bytes": 332,
+    "content_evidence_truncated": false,
+    "content_sha256": "ce8ed37f54a6ab7335edc5425fc5f0678d6e9e998d9e7715ab2611a79394b3e1",
+    "finish_reason": "stop",
+    "model": "gpt-6-luna",
+    "outcome": "structured_response",
+    "provider_failure": null,
+    "usage": {
+      "completion_tokens": 752,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 648,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 2527,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 1424,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 3279
+    }
+  },
+  "review_attempts": 1,
+  "stage": "review1",
+  "translation_attempts": 1
+}

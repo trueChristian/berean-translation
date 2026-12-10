@@ -1,0 +1,32 @@
+{
+  "received_at": "2026-12-10T00:31:10+00:00",
+  "response": {
+    "content": "{\"findings\":[{\"location\":\"KARAKTER, GODVRUCHTIG KARAKTER; alinea 2\",\"severity\":\"minor\",\"source_quote\":\"“was often found helping other girls get better grades than she”\",\"suggested_fix\":\"“werd vaak aangetroffen terwijl ze andere meisjes hielp betere cijfers te halen dan zij”\",\"translation_quote\":\"“werd vaak geholpen aangetroffen terwijl ze andere meisjes aan betere cijfers hielp”\"},{\"location\":\"VROEGE VORMINGSJAREN; alinea 4\",\"severity\":\"minor\",\"source_quote\":\"“a mother had higher goals for her children”\",\"suggested_fix\":\"“als een moeder hogere doelen voor haar kinderen had”\",\"translation_quote\":\"“als een moeder hogere doelen voor haar kinderen had”\"},{\"location\":\"CONCLUSIE; laatste alinea\",\"severity\":\"minor\",\"source_quote\":\"“the spirit of betterness instead of bitterness”\",\"suggested_fix\":\"“de geest van verbetering in plaats van bitterheid”\",\"translation_quote\":\"“een geest van beter zijn in plaats van bitterheid”\"}],\"findings_complete\":true,\"passed\":true,\"score\":97}",
+    "content_bytes": 1016,
+    "content_evidence_truncated": false,
+    "content_sha256": "7afbcf5ada49f5a88701306004cee8c26315d16cb6dbf8bf8f0d84723c5fb787",
+    "finish_reason": "stop",
+    "model": "gpt-6-luna",
+    "outcome": "structured_response",
+    "provider_failure": null,
+    "usage": {
+      "completion_tokens": 852,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 598,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 12225,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 11122,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 13077
+    }
+  },
+  "review_attempts": 1,
+  "stage": "review1",
+  "translation_attempts": 1
+}

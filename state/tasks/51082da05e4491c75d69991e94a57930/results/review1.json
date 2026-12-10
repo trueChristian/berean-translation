@@ -1,0 +1,38 @@
+{
+  "provenance": {
+    "model": "gpt-6-luna",
+    "request_id": "882ceb05-2177-4168-9ac2-814372f70728",
+    "response_id": "chatcmpl-EtMC9K97u5IAbMwmVlUg69So8Isni",
+    "usage": {
+      "completion_tokens": 642,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 513,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 7580,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 6477,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 8222
+    }
+  },
+  "received_at": "2026-12-10T00:31:36+00:00",
+  "result": {
+    "findings": [
+      {
+        "location": "Paragraf di bawah “Allah Senantiasa Bekerja untuk Pemulihan”",
+        "severity": "major",
+        "source_quote": "He broods over peoples searching for those who will walk uprightly before Him.",
+        "suggested_fix": "Dia mengawasi bangsa-bangsa sambil mencari mereka yang akan hidup lurus di hadapan-Nya.",
+        "translation_quote": "Dia berkabung atas bangsa-bangsa, mencari mereka yang akan hidup lurus di hadapan-Nya."
+      }
+    ],
+    "findings_complete": true,
+    "passed": false,
+    "score": 94
+  }
+}

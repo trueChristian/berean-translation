@@ -1,0 +1,14 @@
+{
+  "findings": [
+    {
+      "location": "HTML, paragraph 10",
+      "severity": "minor",
+      "source_quote": "meet with them every Wednesday afternoon",
+      "suggested_fix": "Заменить «каждый средовый день после полудня» на «каждую среду после полудня».",
+      "translation_quote": "встречаться с ними каждый средовый день после полудня"
+    }
+  ],
+  "outcome": "complete",
+  "reason": null,
+  "stage": "terminal"
+}

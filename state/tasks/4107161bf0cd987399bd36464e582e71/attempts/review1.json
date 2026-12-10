@@ -1,0 +1,32 @@
+{
+  "received_at": "2026-12-10T00:31:30+00:00",
+  "response": {
+    "content": "{\"findings\":[{\"location\":\"HTML, sermon quotation, first and repeated reference to preaching to every creature\",\"severity\":\"major\",\"source_quote\":\"“Go ye into all the world and preach the gospel to every creature.” / “Lord, do you really mean that we shall preach the gospel to every creature?”\",\"suggested_fix\":\"Bytt «alt som Gud har skapt» begge steder med «hver skapning» (eller en tilsvarende formulering som bevarer «every creature»).\",\"translation_quote\":\"«Gå ut i hele verden og forkynn evangeliet for alt som Gud har skapt.» / «Herre, mener du virkelig at vi skal forkynne evangeliet for alt som Gud har skapt?»\"},{\"location\":\"HTML, sermon quotation, passage about the soldier who pierced Jesus’ side\",\"severity\":\"major\",\"source_quote\":\"“there is a nearer way to my heart than that.”\",\"suggested_fix\":\"Endre «en snarere vei til hjertet mitt» til «en vei som er nærmere hjertet mitt» eller tilsvarende.\",\"translation_quote\":\"«det finnes en snarere vei til hjertet mitt enn den.»\"},{\"location\":\"HTML, sermon quotation, passage about the reed and the scepter\",\"severity\":\"minor\",\"source_quote\":\"“he shall have sway over the nations of the earth.”\",\"suggested_fix\":\"Endre «han skal herske over jordens folk» til «han skal herske over jordens nasjoner» eller tilsvarende.\",\"translation_quote\":\"«han skal herske over jordens folk.»\"},{\"location\":\"HTML, Matthew 5:44 quotation\",\"severity\":\"minor\",\"source_quote\":\"“do good to them that hate you, and pray for them which despitefully use you and persecute you”\",\"suggested_fix\":\"Bevar betydningen av «despitefully use» ved å legge til mishandling/overgrep, for eksempel «be for dem som mishandler og forfølger dere».\",\"translation_quote\":\"«gjøre godt mot dem som hater dere, og be for dem som håner og forfølger dere»\"}],\"findings_complete\":true,\"passed\":false,\"score\":91}",
+    "content_bytes": 1877,
+    "content_evidence_truncated": false,
+    "content_sha256": "48d1b33fb075d163ebec02686d5a73d97251a8dfc80b43fc496b9f1502011b57",
+    "finish_reason": "stop",
+    "model": "gpt-6-luna",
+    "outcome": "structured_response",
+    "provider_failure": null,
+    "usage": {
+      "completion_tokens": 1041,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 574,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 3947,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 2844,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 4988
+    }
+  },
+  "review_attempts": 1,
+  "stage": "review1",
+  "translation_attempts": 1
+}

@@ -5,7 +5,6 @@
   "autonomous_recovery": false,
   "base_html_sha256": null,
   "base_metadata_sha256": null,
-  "batch": "e1282aa3143f4e5b8da86260bcce5624",
   "campaign": "auto-6d2c6dce4c5f91c1c06dcdf49200bf3063f29e1ff859831c1107407ad24eac27",
   "created_at": "2026-12-04T11:20:39+00:00",
   "events": [
@@ -28,10 +27,38 @@
         },
         "total_tokens": 7920
       }
+    },
+    {
+      "model": "gpt-6-luna",
+      "stage": "review1",
+      "usage": {
+        "completion_tokens": 576,
+        "completion_tokens_details": {
+          "accepted_prediction_tokens": 0,
+          "audio_tokens": 0,
+          "reasoning_tokens": 457,
+          "rejected_prediction_tokens": 0
+        },
+        "prompt_tokens": 8274,
+        "prompt_tokens_details": {
+          "audio_tokens": 0,
+          "cache_write_tokens": 7171,
+          "cached_tokens": 1100
+        },
+        "total_tokens": 8850
+      }
     }
   ],
   "failure_kind": "structured_response",
-  "findings": [],
+  "findings": [
+    {
+      "location": "HTML, paragrafo che inizia «Forse non abbiamo bisogno…»",
+      "severity": "major",
+      "source_quote": "we, like men in times past, will see our children taken from us.",
+      "suggested_fix": "Replace with «potremmo vedere portarci via i nostri figli», preserving that the children are taken away from the parents.",
+      "translation_quote": "potremmo vedere i nostri figli portarci via."
+    }
+  ],
   "id": "3dadbc917891626507124e38c347e080",
   "issue_id": "535e096a-7dbd-4c94-9d0b-76b121c8bed1",
   "language": "ita",
@@ -120,11 +147,13 @@
     }
   },
   "protected": false,
+  "quality_score": 92,
   "rejection_reason": "Audit the full candidate against the authoritative English and substantiate each finding",
   "review_attempts": 1,
   "review_model": "gpt-6-luna",
+  "review_model_actual": "gpt-6-luna",
   "source_snapshot": "state/sources/3266d10ccb446341ca2c3a60cf2c948e14ff441cfb7012f57cac9ba9409f67c2.json",
-  "stage": "review1",
+  "stage": "correct",
   "stage_budget": {
     "initial_stage": "translate",
     "max_candidate_bytes": 120000,
@@ -138,7 +167,7 @@
     "total_reserved_usd": 0.090054,
     "version": 1
   },
-  "status": "in_batch",
+  "status": "queued",
   "translation_attempts": 1,
   "translation_key": "85d1dc5d6eb583be3dcfdebc1bf06382a7ffa42ce73ca1215e199f5e5a61ba81",
   "translation_model_actual": "gpt-6-luna"

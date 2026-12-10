@@ -1,0 +1,28 @@
+{
+  "findings": [
+    {
+      "location": "Poem, line 3",
+      "severity": "major",
+      "source_quote": "How thou didst drive out the heathen with thy hand, and plantedst them;",
+      "suggested_fix": "তুমি কীভাবে নিজের হাতে জাতিদের তাড়িয়ে দিয়ে আমাদের পূর্বপুরুষদের সেখানে বসতি স্থাপন করেছিলে;",
+      "translation_quote": "তুমি কীভাবে নিজের হাতে জাতিদের তাড়িয়ে দিয়ে তাঁদের প্রতিষ্ঠিত করেছিলে;"
+    },
+    {
+      "location": "Poem, line 8",
+      "severity": "minor",
+      "source_quote": "command deliverances for Jacob.",
+      "suggested_fix": "যাকোবের জন্য মুক্তি আদেশ করো।",
+      "translation_quote": "যাকোবের জন্য বিজয় আদেশ করো।"
+    },
+    {
+      "location": "Poem, line 15",
+      "severity": "minor",
+      "source_quote": "In God we boast all the day long,",
+      "suggested_fix": "ঈশ্বরকে নিয়ে আমরা সারাদিন গর্ব করি,",
+      "translation_quote": "সারাদিন আমরা ঈশ্বরের গৌরব করি,"
+    }
+  ],
+  "outcome": "quality_rejection",
+  "reason": null,
+  "stage": "review1"
+}

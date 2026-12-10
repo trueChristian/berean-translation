@@ -1,0 +1,32 @@
+{
+  "received_at": "2026-12-10T00:31:12+00:00",
+  "response": {
+    "content": "{\"findings\":[{\"location\":\"آخری سے پہلے پیراگراف، کانگریس کے سرکاری بیان کا اقتباس\",\"severity\":\"major\",\"source_quote\":\"“No one religion can irradiate another”\",\"suggested_fix\":\"”کوئی مذہب دوسرے پر روشنی نہیں ڈال سکتا،“\",\"translation_quote\":\"”کوئی مذہب دوسرے کو مٹا نہیں سکتا،“\"},{\"location\":\"آخری پیراگراف، فاطمہ کی تعمیرِ نو\",\"severity\":\"major\",\"source_quote\":\"“a new stadium-like basilica being erected close by the existing one built in 1921”\",\"suggested_fix\":\"”ایک نیا اسٹیڈیم نما باسیلیکا تعمیر کیا جا رہا ہے، جو ۱۹۲۱ میں بنائے گئے موجودہ باسیلیکا کے قریب ہوگا۔“\",\"translation_quote\":\"”موجودہ زیارت گاہ کے قریب ایک نیا اسٹیڈیم نما باسیلیکا تعمیر کیا جا رہا ہے، جو ۱۹۲۱ میں بنایا گیا تھا۔“\"}],\"findings_complete\":true,\"passed\":false,\"score\":90}",
+    "content_bytes": 1067,
+    "content_evidence_truncated": false,
+    "content_sha256": "9658060606cb109f4cb356079a9d62c13ccd56ecab9bc6db299d2faabf6a843f",
+    "finish_reason": "stop",
+    "model": "gpt-6-luna",
+    "outcome": "structured_response",
+    "provider_failure": null,
+    "usage": {
+      "completion_tokens": 938,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 689,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 5214,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 4111,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 6152
+    }
+  },
+  "review_attempts": 1,
+  "stage": "review1",
+  "translation_attempts": 1
+}

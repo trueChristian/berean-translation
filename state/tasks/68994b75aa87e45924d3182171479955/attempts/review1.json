@@ -1,0 +1,32 @@
+{
+  "received_at": "2026-12-10T00:31:47+00:00",
+  "response": {
+    "content": "{\"findings\":[{\"location\":\"Paragraph beginning “Kwa sehemu kubwa...”\",\"severity\":\"minor\",\"source_quote\":\"“the first orthopedic case of polydactyly”\",\"suggested_fix\":\"Replace “kisa cha kwanza cha mifupa ya ziada ya vidole” with “kisa cha kwanza cha kuwa na vidole vya ziada” to express polydactyly (extra digits), rather than extra finger bones.\",\"translation_quote\":\"“kisa cha kwanza cha mifupa ya ziada ya vidole”\"}],\"findings_complete\":true,\"passed\":true,\"score\":99}",
+    "content_bytes": 487,
+    "content_evidence_truncated": false,
+    "content_sha256": "6320345d0d0e3951231d8143efcab9cb21124976501167de5e83fef8d2b4261e",
+    "finish_reason": "stop",
+    "model": "gpt-6-luna",
+    "outcome": "structured_response",
+    "provider_failure": null,
+    "usage": {
+      "completion_tokens": 1041,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 903,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 9026,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 7923,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 10067
+    }
+  },
+  "review_attempts": 1,
+  "stage": "review1",
+  "translation_attempts": 1
+}

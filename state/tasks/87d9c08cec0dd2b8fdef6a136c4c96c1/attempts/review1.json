@@ -1,0 +1,32 @@
+{
+  "received_at": "2026-12-10T00:31:59+00:00",
+  "response": {
+    "content": "{\"findings\":[{\"location\":\"פסקה 1\",\"severity\":\"major\",\"source_quote\":\"“the insurmountable arsenal of one willing soul in the hand of Almighty God”\",\"suggested_fix\":\"החליפו את ״נפש אחת נכונה״ ב״נפש אחת נכונה ומוכנה״ או ״נפש אחת נענית״, כך שיובהר שמדובר בנפש המוכנה לפעול ביד האל.\",\"translation_quote\":\"״את כוחו הבלתי ניתן לעצירה של נפש אחת נכונה, בידיו של האל הכול יכול״\"},{\"location\":\"פסקה תחת הכותרת ״מוכנים לשרת״, ציטוט E.M. Bounds\",\"severity\":\"major\",\"source_quote\":\"“He does not anoint plans, but men—men of prayer.”\",\"suggested_fix\":\"החליפו את ״היא אינה מושחת תוכניות, אלא אנשים״ בניסוח כגון ״היא אינה מעניקה משיחה לתוכניות, אלא לאנשים — אנשי תפילה״.\",\"translation_quote\":\"״היא אינה מושחת תוכניות, אלא אנשים — אנשי תפילה.״\"},{\"location\":\"פסקה תחת הכותרת ״מוכנים לשרת״, תחילת הפסקה על כלים נכונים\",\"severity\":\"major\",\"source_quote\":\"“God uses willing vessels.”\",\"suggested_fix\":\"החליפו את ״אלוהים משתמש בכלים נכונים ונכונים להתנדב״ ב״אלוהים משתמש בכלים המוכנים להיענות לו״.\",\"translation_quote\":\"״אלוהים משתמש בכלים נכונים ונכונים להתנדב.״\"}],\"findings_complete\":true,\"passed\":false,\"score\":90}",
+    "content_bytes": 1589,
+    "content_evidence_truncated": false,
+    "content_sha256": "587257c5b52bd667174eac6753a33af50b5f2c80a4286aec10fdbcc1e64b19b9",
+    "finish_reason": "stop",
+    "model": "gpt-6-luna",
+    "outcome": "structured_response",
+    "provider_failure": null,
+    "usage": {
+      "completion_tokens": 1404,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 1024,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 8667,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 7564,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 10071
+    }
+  },
+  "review_attempts": 1,
+  "stage": "review1",
+  "translation_attempts": 1
+}

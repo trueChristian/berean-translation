@@ -1,0 +1,14 @@
+{
+  "findings": [
+    {
+      "location": "HTML, poem stanza 4, first line",
+      "severity": "minor",
+      "source_quote": "That angry word when caught off guard—",
+      "suggested_fix": "Quella parola rabbiosa, pronunciata quando ti colgono alla sprovvista—",
+      "translation_quote": "Quella parola rabbiosa, quando ti coglie alla sprovvista—"
+    }
+  ],
+  "outcome": "complete",
+  "reason": null,
+  "stage": "terminal"
+}

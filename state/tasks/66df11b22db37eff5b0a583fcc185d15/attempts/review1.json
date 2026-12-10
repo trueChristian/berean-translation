@@ -1,0 +1,32 @@
+{
+  "received_at": "2026-12-10T00:31:46+00:00",
+  "response": {
+    "content": "{\"findings\":[{\"location\":\"종교개혁자들에게 보내는 작별 편지를 소개하는 문단\",\"severity\":\"major\",\"source_quote\":\"“clear and yet as unnecessarily offensive as possible”\",\"suggested_fix\":\"“분명하면서도 가능한 한 불필요하게 모욕적이기를 바랐다”로 고쳐 원문의 ‘불필요하게 모욕적이기를 바랐다’는 뜻을 보존하세요.\",\"translation_quote\":\"“분명하면서도 가능한 한 불필요하게 모욕적이지 않기를 바랐다”\"}],\"findings_complete\":true,\"passed\":false,\"score\":92}",
+    "content_bytes": 560,
+    "content_evidence_truncated": false,
+    "content_sha256": "e9a6bbfd111f475e51cf7b726b5e6e9b38fc48a4a4c3cb7f258b27f4b74156f4",
+    "finish_reason": "stop",
+    "model": "gpt-6-luna",
+    "outcome": "structured_response",
+    "provider_failure": null,
+    "usage": {
+      "completion_tokens": 1006,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 855,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 21560,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 20457,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 22566
+    }
+  },
+  "review_attempts": 1,
+  "stage": "review1",
+  "translation_attempts": 1
+}

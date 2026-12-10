@@ -5,7 +5,6 @@
   "autonomous_recovery": false,
   "base_html_sha256": null,
   "base_metadata_sha256": null,
-  "batch": "e1282aa3143f4e5b8da86260bcce5624",
   "campaign": "auto-6d2c6dce4c5f91c1c06dcdf49200bf3063f29e1ff859831c1107407ad24eac27",
   "created_at": "2026-12-04T11:20:39+00:00",
   "events": [
@@ -28,10 +27,39 @@
         },
         "total_tokens": 2128
       }
+    },
+    {
+      "model": "gpt-6-luna",
+      "stage": "review1",
+      "usage": {
+        "completion_tokens": 601,
+        "completion_tokens_details": {
+          "accepted_prediction_tokens": 0,
+          "audio_tokens": 0,
+          "reasoning_tokens": 509,
+          "rejected_prediction_tokens": 0
+        },
+        "prompt_tokens": 2293,
+        "prompt_tokens_details": {
+          "audio_tokens": 0,
+          "cache_write_tokens": 1190,
+          "cached_tokens": 1100
+        },
+        "total_tokens": 2894
+      }
     }
   ],
   "failure_kind": "structured_response",
-  "findings": [],
+  "findings": [
+    {
+      "location": "Paragraph 3",
+      "severity": "minor",
+      "source_quote": "Keep experiencing the satisfaction that I am.",
+      "suggested_fix": "Hou aan om die bevrediging wat Ek self is, te ervaar.",
+      "translation_quote": "Hou aan om die tevredenheid wat Ek is, te ervaar."
+    }
+  ],
+  "finished_at": "2026-12-10T00:31:44+00:00",
   "id": "622cb1d7cd3ca5daaed6dd9d71e38bdf",
   "issue_id": "53fc67f3-b7cd-4f33-a6d7-1e506a2154b0",
   "language": "afr",
@@ -120,9 +148,11 @@
     }
   },
   "protected": false,
+  "quality_score": 98,
   "rejection_reason": "Audit the full candidate against the authoritative English and substantiate each finding",
   "review_attempts": 1,
   "review_model": "gpt-6-luna",
+  "review_model_actual": "gpt-6-luna",
   "source_snapshot": "state/sources/795e087eda129d0346ec9d7b3e0fb89f6e820efaf428ea8c80f0644692574e63.json",
   "stage": "review1",
   "stage_budget": {
@@ -138,7 +168,7 @@
     "total_reserved_usd": 0.086224,
     "version": 1
   },
-  "status": "in_batch",
+  "status": "complete",
   "translation_attempts": 1,
   "translation_key": "a19193c5adb9a74a3d7936276f61c0f35aa671731d68a6be4f4432fb3dd940b4",
   "translation_model_actual": "gpt-6-luna"

@@ -1,0 +1,45 @@
+{
+  "provenance": {
+    "model": "gpt-6-luna",
+    "request_id": "e68bb0dc-6795-4d05-a2a2-7ff874820e6c",
+    "response_id": "chatcmpl-EtMEYe8O4x8viN23OGo44TiDtyAtz",
+    "usage": {
+      "completion_tokens": 701,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 503,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 3190,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 2087,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 3891
+    }
+  },
+  "received_at": "2026-12-10T00:32:01+00:00",
+  "result": {
+    "findings": [
+      {
+        "location": "Paragraph 1",
+        "severity": "major",
+        "source_quote": "“adds grace to his profession of religion”",
+        "suggested_fix": "Replace “دینی پیشے” with “دینی اقرار” so the phrase conveys his profession or confession of faith rather than a religious occupation.",
+        "translation_quote": "“اس کے دینی پیشے کو کتنی دلکشی بخشتی ہے”"
+      },
+      {
+        "location": "Quoted paragraph",
+        "severity": "major",
+        "source_quote": "“there were only three or four that could be properly designated as happy families”",
+        "suggested_fix": "Replace “خوش حال خاندان” with “خوش و خرم خاندان” to preserve the sense of happy families, not prosperous families.",
+        "translation_quote": "“اُن میں سے صرف تین یا چار کو بجا طور پر خوش حال خاندان کہا جا سکتا تھا”"
+      }
+    ],
+    "findings_complete": true,
+    "passed": false,
+    "score": 92
+  }
+}

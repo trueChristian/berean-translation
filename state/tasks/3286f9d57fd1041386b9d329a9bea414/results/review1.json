@@ -1,0 +1,38 @@
+{
+  "provenance": {
+    "model": "gpt-6-luna",
+    "request_id": "6a0a0f11-1b86-4d7b-822b-ac8130a5abd5",
+    "response_id": "chatcmpl-EtMC970rtSCvg2iOxDVlTjbElbwr2",
+    "usage": {
+      "completion_tokens": 793,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 676,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 6932,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 5829,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 7725
+    }
+  },
+  "received_at": "2026-12-10T00:31:25+00:00",
+  "result": {
+    "findings": [
+      {
+        "location": "Second section, paragraph 3",
+        "severity": "minor",
+        "source_quote": "they thought they were the only plain church people in Australia.",
+        "suggested_fix": "...walidhani kwamba wao ndio watu pekee wa jumuiya za makanisa ya kihafidhina nchini Australia.",
+        "translation_quote": "walidhani kwamba wao ndio watu pekee wa kanisa la kawaida nchini Australia."
+      }
+    ],
+    "findings_complete": true,
+    "passed": true,
+    "score": 98
+  }
+}

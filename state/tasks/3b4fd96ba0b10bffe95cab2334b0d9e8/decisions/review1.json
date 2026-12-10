@@ -1,0 +1,21 @@
+{
+  "findings": [
+    {
+      "location": "Абзац 4",
+      "severity": "major",
+      "source_quote": "J had been molested by her boyfriend.",
+      "suggested_fix": "мама Джей рассказала мне, что бойфренд подвергал Джей сексуальному насилию.",
+      "translation_quote": "мама Джей рассказала мне, что ее бойфренд приставал к Джей."
+    },
+    {
+      "location": "Абзац 11",
+      "severity": "minor",
+      "source_quote": "unlawful sexual activity in books",
+      "suggested_fix": "«недозволенная сексуальная активность в книгах»",
+      "translation_quote": "незаконная сексуальная активность в книгах"
+    }
+  ],
+  "outcome": "quality_rejection",
+  "reason": null,
+  "stage": "review1"
+}

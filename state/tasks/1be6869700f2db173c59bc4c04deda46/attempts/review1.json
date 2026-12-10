@@ -1,0 +1,32 @@
+{
+  "received_at": "2026-12-10T00:31:18+00:00",
+  "response": {
+    "content": "{\"findings\":[{\"location\":\"চতুর্থ অনুচ্ছেদ\",\"severity\":\"major\",\"source_quote\":\"J’s mother shared with me that J had been molested by her boyfriend.\",\"suggested_fix\":\"জে-র মা আমাকে জানালেন যে জে তার প্রেমিকের দ্বারা যৌন নির্যাতনের শিকার হয়েছে।\",\"translation_quote\":\"জে-র মা আমাকে জানালেন যে জে তার মায়ের প্রেমিকের দ্বারা যৌন নির্যাতনের শিকার হয়েছে।\"}],\"findings_complete\":true,\"passed\":false,\"score\":92}",
+    "content_bytes": 702,
+    "content_evidence_truncated": false,
+    "content_sha256": "e9bb077541c1d0e17863e032f9b03c79f79c98e22bebfec760494eb4b152a577",
+    "finish_reason": "stop",
+    "model": "gpt-6-luna",
+    "outcome": "structured_response",
+    "provider_failure": null,
+    "usage": {
+      "completion_tokens": 820,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 683,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 6873,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 5770,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 7693
+    }
+  },
+  "review_attempts": 1,
+  "stage": "review1",
+  "translation_attempts": 1
+}

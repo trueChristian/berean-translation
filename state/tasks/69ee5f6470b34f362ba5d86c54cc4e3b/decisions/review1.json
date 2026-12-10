@@ -1,0 +1,14 @@
+{
+  "findings": [
+    {
+      "location": "Цитата из 1 Тимофею 4:1–2",
+      "severity": "major",
+      "source_quote": "“...speaking lies in hypocrisy; having their conscience seared with a hot iron...”",
+      "suggested_fix": "Передайте так, чтобы было ясно: лжецы говорят лицемерно, а раскалённым железом заклеймена их совесть. Например: «лицемерно говорящих ложь и чья совесть заклеймена, словно раскалённым железом»",
+      "translation_quote": "«...через лицемерие лжесловесников, сожжённых в совести своей...»"
+    }
+  ],
+  "outcome": "quality_rejection",
+  "reason": null,
+  "stage": "review1"
+}

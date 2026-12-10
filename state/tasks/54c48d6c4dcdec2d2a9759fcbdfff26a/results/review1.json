@@ -1,0 +1,38 @@
+{
+  "provenance": {
+    "model": "gpt-6-luna",
+    "request_id": "474a9cbc-449b-4d66-a99a-f47bf593973e",
+    "response_id": "chatcmpl-EtMCDoUkkJEvZow4dkXcyf1lvNrxO",
+    "usage": {
+      "completion_tokens": 863,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 757,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 5933,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 4830,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 6796
+    }
+  },
+  "received_at": "2026-12-10T00:31:38+00:00",
+  "result": {
+    "findings": [
+      {
+        "location": "Párrafo final, cita de Proverbios 3:1-6",
+        "severity": "minor",
+        "source_quote": "“let thine heart keep my commandments”",
+        "suggested_fix": "«y que tu corazón guarde mis mandamientos»",
+        "translation_quote": "«y guarde tu corazón mis mandamientos»"
+      }
+    ],
+    "findings_complete": true,
+    "passed": true,
+    "score": 98
+  }
+}

@@ -1,0 +1,45 @@
+{
+  "provenance": {
+    "model": "gpt-6-luna",
+    "request_id": "1d6c6d2b-9b6a-41f7-991e-9f03627a4bad",
+    "response_id": "chatcmpl-EtMCO19NknWuDRQo1b8g81GJoVYhW",
+    "usage": {
+      "completion_tokens": 936,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 754,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 11789,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 10686,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 12725
+    }
+  },
+  "received_at": "2026-12-10T00:31:34+00:00",
+  "result": {
+    "findings": [
+      {
+        "location": "Heading «PRACTICAL RIGHTEOUSNESS»",
+        "severity": "minor",
+        "source_quote": "PRACTICAL RIGHTEOUSNESS",
+        "suggested_fix": "Replace the heading with «RETTITUDINE PRATICA» to convey upright living rather than potentially suggesting justice as a separate concept.",
+        "translation_quote": "GIUSTIZIA PRATICA"
+      },
+      {
+        "location": "Practical Righteousness section, fifth bullet",
+        "severity": "minor",
+        "source_quote": "because God was in control",
+        "suggested_fix": "Replace «perché Dio era al controllo» with the idiomatic «perché Dio aveva il controllo» or «perché Dio governava ogni cosa».",
+        "translation_quote": "perché Dio era al controllo"
+      }
+    ],
+    "findings_complete": true,
+    "passed": true,
+    "score": 98
+  }
+}

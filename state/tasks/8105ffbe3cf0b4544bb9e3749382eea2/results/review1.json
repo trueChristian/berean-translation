@@ -1,0 +1,38 @@
+{
+  "provenance": {
+    "model": "gpt-6-luna",
+    "request_id": "e16b107e-e921-4027-a8e6-5ee588b2ecd5",
+    "response_id": "chatcmpl-EtMC0NXeOLUp7AKiO2lERYbkt1vun",
+    "usage": {
+      "completion_tokens": 774,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 640,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 6002,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 4899,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 6776
+    }
+  },
+  "received_at": "2026-12-10T00:31:57+00:00",
+  "result": {
+    "findings": [
+      {
+        "location": "Párrafo 7",
+        "severity": "major",
+        "source_quote": "A sister from church shared with us how she had been molested by a sibling in their barn",
+        "suggested_fix": "Una hermana de la iglesia nos contó que uno de sus hermanos o una de sus hermanas había abusado sexualmente de ella en el granero",
+        "translation_quote": "Una hermana de la iglesia nos contó que un hermano suyo había abusado sexualmente de ella en el granero"
+      }
+    ],
+    "findings_complete": true,
+    "passed": false,
+    "score": 94
+  }
+}

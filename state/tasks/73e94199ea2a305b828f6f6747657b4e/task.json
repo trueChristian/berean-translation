@@ -5,7 +5,6 @@
   "autonomous_recovery": false,
   "base_html_sha256": null,
   "base_metadata_sha256": null,
-  "batch": "e1282aa3143f4e5b8da86260bcce5624",
   "campaign": "auto-6d2c6dce4c5f91c1c06dcdf49200bf3063f29e1ff859831c1107407ad24eac27",
   "created_at": "2026-12-04T11:20:39+00:00",
   "events": [
@@ -28,10 +27,39 @@
         },
         "total_tokens": 2476
       }
+    },
+    {
+      "model": "gpt-6-luna",
+      "stage": "review1",
+      "usage": {
+        "completion_tokens": 573,
+        "completion_tokens_details": {
+          "accepted_prediction_tokens": 0,
+          "audio_tokens": 0,
+          "reasoning_tokens": 420,
+          "rejected_prediction_tokens": 0
+        },
+        "prompt_tokens": 2830,
+        "prompt_tokens_details": {
+          "audio_tokens": 0,
+          "cache_write_tokens": 1727,
+          "cached_tokens": 1100
+        },
+        "total_tokens": 3403
+      }
     }
   ],
   "failure_kind": "structured_response",
-  "findings": [],
+  "findings": [
+    {
+      "location": "Poem, first stanza and opening of second stanza",
+      "severity": "minor",
+      "source_quote": "“You’re tired, you’re sick, you’re worn out.” / “O my friend”",
+      "suggested_fix": "Use a gender-neutral form of address where possible, such as “Estás con cansancio, estás enfermo/a, estás agotado/a” and “Oh, amigo/a mío/a,” or otherwise avoid assigning the addressee a gender.",
+      "translation_quote": "“Estás cansada, estás enferma, estás agotada.” / “Oh, amiga mía”"
+    }
+  ],
+  "finished_at": "2026-12-10T00:31:52+00:00",
   "id": "73e94199ea2a305b828f6f6747657b4e",
   "issue_id": "535e096a-7dbd-4c94-9d0b-76b121c8bed1",
   "language": "spa",
@@ -120,9 +148,11 @@
     }
   },
   "protected": false,
+  "quality_score": 98,
   "rejection_reason": "Audit the full candidate against the authoritative English and substantiate each finding",
   "review_attempts": 1,
   "review_model": "gpt-6-luna",
+  "review_model_actual": "gpt-6-luna",
   "source_snapshot": "state/sources/090ff570e3168cba79c4dda55a9a99abfb7ae6620893a2185a9ab1a80af53c4c.json",
   "stage": "review1",
   "stage_budget": {
@@ -138,7 +168,7 @@
     "total_reserved_usd": 0.086446,
     "version": 1
   },
-  "status": "in_batch",
+  "status": "complete",
   "translation_attempts": 1,
   "translation_key": "5fac0fb1162e633817aea3532048c62fd1be47d9d267171451d66275e4953584",
   "translation_model_actual": "gpt-6-luna"

@@ -1,0 +1,32 @@
+{
+  "received_at": "2026-12-10T00:31:21+00:00",
+  "response": {
+    "content": "{\"findings\":[{\"location\":\"Paragraph 2\",\"severity\":\"major\",\"source_quote\":\"You will never be united with that special other until you are united with me, exclusive of any other desires or longing.\",\"suggested_fix\":\"You will never be united with that special other until you are united with me, excluding every other desire or longing.\",\"translation_quote\":\"לעולם לא תתאחד עם האדם המיוחד ההוא עד שתתאחד איתי, בלי שום רצון או כמיהה לאחר.\"},{\"location\":\"Paragraph 3\",\"severity\":\"major\",\"source_quote\":\"Keep experiencing the satisfaction that I am.\",\"suggested_fix\":\"המשך לחוות את הסיפוק שאני עצמי.\",\"translation_quote\":\"המשך לחוות את הסיפוק שאני מעניק.\"},{\"location\":\"Title\",\"severity\":\"minor\",\"source_quote\":\"Satisfied in God\",\"suggested_fix\":\"למצוא סיפוק באלוהים\",\"translation_quote\":\"מסופק באלוהים\"}],\"findings_complete\":true,\"passed\":false,\"score\":91}",
+    "content_bytes": 992,
+    "content_evidence_truncated": false,
+    "content_sha256": "06e28fa42ac5e434b8c4a6734a5c35f83af643024377c04e88e002aee4e4d7ea",
+    "finish_reason": "stop",
+    "model": "gpt-6-luna",
+    "outcome": "structured_response",
+    "provider_failure": null,
+    "usage": {
+      "completion_tokens": 734,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 512,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 2281,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 1178,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 3015
+    }
+  },
+  "review_attempts": 1,
+  "stage": "review1",
+  "translation_attempts": 1
+}

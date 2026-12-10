@@ -1,0 +1,32 @@
+{
+  "received_at": "2026-12-10T00:31:55+00:00",
+  "response": {
+    "content": "{\"findings\":[{\"location\":\"第2段\",\"severity\":\"minor\",\"source_quote\":\"Oh! enter you into the joy of your Lord\",\"suggested_fix\":\"哦，你们进入你们主的喜乐吧\",\"translation_quote\":\"哦，你们进来享受主人的喜乐\"},{\"location\":\"第3段\",\"severity\":\"minor\",\"source_quote\":\"vain conversations\",\"suggested_fix\":\"虚妄的行为举止\",\"translation_quote\":\"虚妄的言行\"}],\"findings_complete\":true,\"passed\":true,\"score\":98}",
+    "content_bytes": 439,
+    "content_evidence_truncated": false,
+    "content_sha256": "73ca2c1097900c451155e907f86c42d8ea84fead7beeb9e56594deb393763047",
+    "finish_reason": "stop",
+    "model": "gpt-6-luna",
+    "outcome": "structured_response",
+    "provider_failure": null,
+    "usage": {
+      "completion_tokens": 600,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 474,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 2996,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 1893,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 3596
+    }
+  },
+  "review_attempts": 1,
+  "stage": "review1",
+  "translation_attempts": 1
+}

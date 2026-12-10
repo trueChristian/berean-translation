@@ -1,0 +1,32 @@
+{
+  "received_at": "2026-12-10T00:31:25+00:00",
+  "response": {
+    "content": "{\"findings\":[{\"location\":\"Second section, paragraph 3\",\"severity\":\"minor\",\"source_quote\":\"they thought they were the only plain church people in Australia.\",\"suggested_fix\":\"...walidhani kwamba wao ndio watu pekee wa jumuiya za makanisa ya kihafidhina nchini Australia.\",\"translation_quote\":\"walidhani kwamba wao ndio watu pekee wa kanisa la kawaida nchini Australia.\"}],\"findings_complete\":true,\"passed\":true,\"score\":98}",
+    "content_bytes": 421,
+    "content_evidence_truncated": false,
+    "content_sha256": "0b53eb5442928e00903aa8cde9da4b5b688e273c277950ef0c523867e3ac9741",
+    "finish_reason": "stop",
+    "model": "gpt-6-luna",
+    "outcome": "structured_response",
+    "provider_failure": null,
+    "usage": {
+      "completion_tokens": 793,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 676,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 6932,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 5829,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 7725
+    }
+  },
+  "review_attempts": 1,
+  "stage": "review1",
+  "translation_attempts": 1
+}

@@ -5,7 +5,6 @@
   "autonomous_recovery": false,
   "base_html_sha256": null,
   "base_metadata_sha256": null,
-  "batch": "e1282aa3143f4e5b8da86260bcce5624",
   "campaign": "auto-6d2c6dce4c5f91c1c06dcdf49200bf3063f29e1ff859831c1107407ad24eac27",
   "created_at": "2026-12-04T11:20:40+00:00",
   "events": [
@@ -28,10 +27,45 @@
         },
         "total_tokens": 3651
       }
+    },
+    {
+      "model": "gpt-6-luna",
+      "stage": "review1",
+      "usage": {
+        "completion_tokens": 676,
+        "completion_tokens_details": {
+          "accepted_prediction_tokens": 0,
+          "audio_tokens": 0,
+          "reasoning_tokens": 460,
+          "rejected_prediction_tokens": 0
+        },
+        "prompt_tokens": 4005,
+        "prompt_tokens_details": {
+          "audio_tokens": 0,
+          "cache_write_tokens": 2902,
+          "cached_tokens": 1100
+        },
+        "total_tokens": 4681
+      }
     }
   ],
   "failure_kind": "structured_response",
-  "findings": [],
+  "findings": [
+    {
+      "location": "HTML, paragraph 4",
+      "severity": "major",
+      "source_quote": "“More amazing, his biographer-son records, were the public demonstrations against slavery in which he had joined.”",
+      "suggested_fix": "Заменить «публичные выступления против рабства» на «публичные демонстрации (протесты) против рабства», чтобы сохранить смысл участия в общественных протестах.",
+      "translation_quote": "«Ещё удивительнее, пишет сын-биограф, были публичные выступления против рабства, в которых Муди принимал участие»."
+    },
+    {
+      "location": "HTML, последний абзац",
+      "severity": "minor",
+      "source_quote": "“like Dwight L. Moody.”",
+      "suggested_fix": "Исправить опечатку в имени: «Дуайту Л. Муди».",
+      "translation_quote": "«подобных Дуйту Л. Муди»."
+    }
+  ],
   "id": "693d077ede2747d2153dd749b0b7eea9",
   "issue_id": "5506718d-515a-46be-9107-b916f8f90710",
   "language": "rus",
@@ -120,11 +154,13 @@
     }
   },
   "protected": false,
+  "quality_score": 93,
   "rejection_reason": "Audit the full candidate against the authoritative English and substantiate each finding",
   "review_attempts": 1,
   "review_model": "gpt-6-luna",
+  "review_model_actual": "gpt-6-luna",
   "source_snapshot": "state/sources/9d3742d034e7d45dc173239d5a5c10a082c1d91c1d77d88581e92a6f6b782599.json",
-  "stage": "review1",
+  "stage": "correct",
   "stage_budget": {
     "initial_stage": "translate",
     "max_candidate_bytes": 120000,
@@ -138,7 +174,7 @@
     "total_reserved_usd": 0.087205,
     "version": 1
   },
-  "status": "in_batch",
+  "status": "queued",
   "translation_attempts": 1,
   "translation_key": "0782d6ead53600a8e47c1c45dcddd0dfc9c5fc4cfb2da563c12467abcbcfa81f",
   "translation_model_actual": "gpt-6-luna"

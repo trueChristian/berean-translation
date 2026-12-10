@@ -1,0 +1,38 @@
+{
+  "provenance": {
+    "model": "gpt-6-luna",
+    "request_id": "9ed5cc80-68b9-4925-9764-86f20eb353b7",
+    "response_id": "chatcmpl-EtMCjhggBcryAVgkAtXwRa4NzCMeL",
+    "usage": {
+      "completion_tokens": 601,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 505,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 1934,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 831,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 2535
+    }
+  },
+  "received_at": "2026-12-10T00:31:31+00:00",
+  "result": {
+    "findings": [
+      {
+        "location": "Poem, line 4",
+        "severity": "minor",
+        "source_quote": "how thou didst afflict the people, and cast them out.",
+        "suggested_fix": "وكيف آذيتَ الشعوب وطردتهم.",
+        "translation_quote": "وكيف أذللتَ الشعوب وطردتهم."
+      }
+    ],
+    "findings_complete": true,
+    "passed": true,
+    "score": 98
+  }
+}

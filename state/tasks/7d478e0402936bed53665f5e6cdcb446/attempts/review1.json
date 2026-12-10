@@ -1,0 +1,32 @@
+{
+  "received_at": "2026-12-10T00:31:56+00:00",
+  "response": {
+    "content": "{\"findings\":[{\"location\":\"Opening paragraph\",\"severity\":\"minor\",\"source_quote\":\"“a free flow of edification, inspiration and burden from us to you, and you to us”\",\"suggested_fix\":\"Replace «искренние переживания» with wording that conveys the shared spiritual burden, for example: «назидание, вдохновение и духовное бремя»; retain the reciprocal flow between the editors and readers.\",\"translation_quote\":\"«между нами и вами, а также между вами и нами свободно циркулировали назидание, вдохновение и искренние переживания»\"},{\"location\":\"Bullet list, first item\",\"severity\":\"minor\",\"source_quote\":\"“A meaningful lesson in family devotions”\",\"suggested_fix\":\"Use a broader expression for family devotions, such as «содержательный урок из семейного благочестивого общения»; «чтение Библии» alone narrows the source meaning.\",\"translation_quote\":\"«Содержательный урок из семейного чтения Библии»\"}],\"findings_complete\":true,\"passed\":true,\"score\":97}",
+    "content_bytes": 1219,
+    "content_evidence_truncated": false,
+    "content_sha256": "1de5d62062c1368574087300bb230f30505c63edbf6bff8c336011c509d7f025",
+    "finish_reason": "stop",
+    "model": "gpt-6-luna",
+    "outcome": "structured_response",
+    "provider_failure": null,
+    "usage": {
+      "completion_tokens": 557,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 317,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 4820,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 3717,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 5377
+    }
+  },
+  "review_attempts": 1,
+  "stage": "review1",
+  "translation_attempts": 1
+}

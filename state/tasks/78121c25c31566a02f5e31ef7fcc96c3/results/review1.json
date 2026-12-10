@@ -1,0 +1,45 @@
+{
+  "provenance": {
+    "model": "gpt-6-luna",
+    "request_id": "1ef1402e-5154-412e-a0d4-33c2624b149b",
+    "response_id": "chatcmpl-EtMC9QcGGdngYQfXMuZiGdkB1l2Bi",
+    "usage": {
+      "completion_tokens": 627,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 459,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 5063,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 3960,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 5690
+    }
+  },
+  "received_at": "2026-12-10T00:31:53+00:00",
+  "result": {
+    "findings": [
+      {
+        "location": "Paragraf tentang pemesanan set kaset Godly Home",
+        "severity": "minor",
+        "source_quote": "This is a very large expense and almost buried us the last time we ordered them.",
+        "suggested_fix": "Ini adalah pengeluaran yang sangat besar dan terakhir kali kami memesannya, pengeluaran itu hampir membuat kami kewalahan.",
+        "translation_quote": "Ini adalah pengeluaran yang sangat besar dan hampir membuat kami bangkrut saat terakhir kali memesannya."
+      },
+      {
+        "location": "Tabel statistik, baris “800 Calls”",
+        "severity": "minor",
+        "source_quote": "800 Calls",
+        "suggested_fix": "Panggilan ke nomor 800",
+        "translation_quote": "Panggilan ke 800"
+      }
+    ],
+    "findings_complete": true,
+    "passed": true,
+    "score": 98
+  }
+}

@@ -1,0 +1,38 @@
+{
+  "provenance": {
+    "model": "gpt-6-luna",
+    "request_id": "84bb0e93-dd19-4907-b35b-683cb9805ea9",
+    "response_id": "chatcmpl-EtMCFhtVNN3WJNopxzoIXVjhwlnEd",
+    "usage": {
+      "completion_tokens": 809,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 670,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 7576,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 6473,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 8385
+    }
+  },
+  "received_at": "2026-12-10T00:31:17+00:00",
+  "result": {
+    "findings": [
+      {
+        "location": "HTML, paragraph 5",
+        "severity": "major",
+        "source_quote": "“J’s mother shared with me that J had been molested by her boyfriend.”",
+        "suggested_fix": "Change «ο φίλος της» to «ο φίλος της Τζ.» so the sentence clearly identifies J’s boyfriend as the abuser.",
+        "translation_quote": "«η μητέρα της Τζ. μού είπε ότι ο φίλος της είχε κακοποιήσει σεξουαλικά την Τζ.»"
+      }
+    ],
+    "findings_complete": true,
+    "passed": false,
+    "score": 94
+  }
+}

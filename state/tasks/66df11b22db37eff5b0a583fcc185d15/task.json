@@ -5,7 +5,6 @@
   "autonomous_recovery": false,
   "base_html_sha256": null,
   "base_metadata_sha256": null,
-  "batch": "e1282aa3143f4e5b8da86260bcce5624",
   "campaign": "auto-6d2c6dce4c5f91c1c06dcdf49200bf3063f29e1ff859831c1107407ad24eac27",
   "created_at": "2026-12-04T11:20:38+00:00",
   "events": [
@@ -28,10 +27,38 @@
         },
         "total_tokens": 21240
       }
+    },
+    {
+      "model": "gpt-6-luna",
+      "stage": "review1",
+      "usage": {
+        "completion_tokens": 1006,
+        "completion_tokens_details": {
+          "accepted_prediction_tokens": 0,
+          "audio_tokens": 0,
+          "reasoning_tokens": 855,
+          "rejected_prediction_tokens": 0
+        },
+        "prompt_tokens": 21560,
+        "prompt_tokens_details": {
+          "audio_tokens": 0,
+          "cache_write_tokens": 20457,
+          "cached_tokens": 1100
+        },
+        "total_tokens": 22566
+      }
     }
   ],
   "failure_kind": "structured_response",
-  "findings": [],
+  "findings": [
+    {
+      "location": "종교개혁자들에게 보내는 작별 편지를 소개하는 문단",
+      "severity": "major",
+      "source_quote": "“clear and yet as unnecessarily offensive as possible”",
+      "suggested_fix": "“분명하면서도 가능한 한 불필요하게 모욕적이기를 바랐다”로 고쳐 원문의 ‘불필요하게 모욕적이기를 바랐다’는 뜻을 보존하세요.",
+      "translation_quote": "“분명하면서도 가능한 한 불필요하게 모욕적이지 않기를 바랐다”"
+    }
+  ],
   "id": "66df11b22db37eff5b0a583fcc185d15",
   "issue_id": "52c67fc6-2d91-51a3-ae55-c8134ad2ed53",
   "language": "kor",
@@ -120,11 +147,13 @@
     }
   },
   "protected": false,
+  "quality_score": 92,
   "rejection_reason": "Audit the full candidate against the authoritative English and substantiate each finding",
   "review_attempts": 1,
   "review_model": "gpt-6-luna",
+  "review_model_actual": "gpt-6-luna",
   "source_snapshot": "state/sources/9ae1d07f2c4b44fee107684b774b510897d65e96d040f5d3fc1f5a67b1bcf3ee.json",
-  "stage": "review1",
+  "stage": "correct",
   "stage_budget": {
     "initial_stage": "translate",
     "max_candidate_bytes": 120000,
@@ -138,7 +167,7 @@
     "total_reserved_usd": 0.13474,
     "version": 1
   },
-  "status": "in_batch",
+  "status": "queued",
   "translation_attempts": 1,
   "translation_key": "c81571b8407de495dc2d6d1aafeb37f3c4d16918830be5c912401ea5d01be232",
   "translation_model_actual": "gpt-6-luna"

@@ -1,0 +1,32 @@
+{
+  "received_at": "2026-12-10T00:31:46+00:00",
+  "response": {
+    "content": "{\"findings\":[{\"location\":\"Footnote 1\",\"severity\":\"major\",\"source_quote\":\"“pottage” as “a thick vegetable soup.”\",\"suggested_fix\":\"Η Thompson Chain Reference Study Bible ορίζει τη λέξη «pottage» ως «πηχτή σούπα λαχανικών».\",\"translation_quote\":\"ορίζει τη λέξη «πιάτο» ως «πηχτή σούπα λαχανικών»\"},{\"location\":\"Paragraph 8\",\"severity\":\"minor\",\"source_quote\":\"“whirring, purring, sputtering machines”\",\"suggested_fix\":\"Replace «sputterάρουν» with a natural Greek rendering, such as «κάνουν διακεκομμένους θορύβους».\",\"translation_quote\":\"«βουίζουν, γουργουρίζουν και sputterάρουν»\"}],\"findings_complete\":true,\"passed\":false,\"score\":93}",
+    "content_bytes": 792,
+    "content_evidence_truncated": false,
+    "content_sha256": "3f6d5962c0dc014260529dd7c29cdefe19873296e2348d11646ff42c74ff50df",
+    "finish_reason": "stop",
+    "model": "gpt-6-luna",
+    "outcome": "structured_response",
+    "provider_failure": null,
+    "usage": {
+      "completion_tokens": 797,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 592,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 6288,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 5185,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 7085
+    }
+  },
+  "review_attempts": 1,
+  "stage": "review1",
+  "translation_attempts": 1
+}

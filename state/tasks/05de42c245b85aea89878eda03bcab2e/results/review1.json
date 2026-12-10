@@ -1,0 +1,38 @@
+{
+  "provenance": {
+    "model": "gpt-6-luna",
+    "request_id": "a90d1299-035f-4464-8d67-bff57d147121",
+    "response_id": "chatcmpl-EtMC7pwfNoBI6cXu56xWmrJ0Ml8qx",
+    "usage": {
+      "completion_tokens": 1212,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 935,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 12356,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 11253,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 13568
+    }
+  },
+  "received_at": "2026-12-10T00:31:09+00:00",
+  "result": {
+    "findings": [
+      {
+        "location": "“दरिद्रता की पाठशाला” के पहले बुलेट; “चर्च का सुदृढ़ जीवन”; “व्यावहारिक धार्मिकता” के पहले और चौथे बुलेट",
+        "severity": "major",
+        "source_quote": "“the needs of the fatherless and widow”; “The widow and the fatherless are to be under the care of the church”; “God, who is the Father of the fatherless”; “The widow and the fatherless are the responsibility of the Christian community”",
+        "suggested_fix": "इन सभी जगहों पर “अनाथ” के बजाय “पिता-विहीन बच्चे” या “पिता-विहीन” लिखें। उदाहरण: “अनाथों और विधवाओं की ज़रूरतें” को “पिता-विहीन बच्चों और विधवाओं की ज़रूरतें” करें।",
+        "translation_quote": "“अनाथों और विधवाओं की ज़रूरतें”; “विधवा और अनाथ चर्च की देखभाल में होने चाहिए”; “अनाथों के पिता परमेश्वर”; “विधवा और अनाथ मसीही समुदाय की जिम्मेदारी हैं”"
+      }
+    ],
+    "findings_complete": true,
+    "passed": false,
+    "score": 94
+  }
+}

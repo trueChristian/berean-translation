@@ -1,0 +1,21 @@
+{
+  "findings": [
+    {
+      "location": "Paragraph beginning “Mungu atusamehe…”",
+      "severity": "major",
+      "source_quote": "“the single most important thing he left us here to accomplish”",
+      "suggested_fix": "Replace “alilotukia hapa ili tulitekeleze” with “alilotuachia hapa ili tulitekeleze” to convey that this is the task God left us here to accomplish.",
+      "translation_quote": "“jambo moja muhimu kuliko yote alilotukia hapa ili tulitekeleze”"
+    },
+    {
+      "location": "Closing paragraph",
+      "severity": "major",
+      "source_quote": "“the active hunger for Christ felt by many”",
+      "suggested_fix": "Replace “njaa hai ya Kristo iliyo ndani ya wengi” with “njaa hai ya kumtafuta Kristo iliyo ndani ya wengi” so the hunger is clearly people’s desire for Christ, not Christ’s hunger.",
+      "translation_quote": "“kutambua njaa hai ya Kristo iliyo ndani ya wengi”"
+    }
+  ],
+  "outcome": "quality_rejection",
+  "reason": null,
+  "stage": "review1"
+}

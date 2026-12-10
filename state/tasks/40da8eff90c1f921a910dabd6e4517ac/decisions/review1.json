@@ -1,0 +1,21 @@
+{
+  "findings": [
+    {
+      "location": "दाऊद और सन्दूक वाला अनुच्छेद; अगले अनुच्छेद में सन्दूक की वापसी का उल्लेख",
+      "severity": "major",
+      "source_quote": "“the Philistine diviners”; “Those diviners had once put the Ark upon a new cart”",
+      "suggested_fix": "दोनों जगह “पलिश्ती भविष्य बताने वालों” करें।",
+      "translation_quote": "“पलिश्ती भविष्यवक्ताओं ने की थी”; “उन भविष्यवक्ताओं ने एक बार सन्दूक को नई गाड़ी पर रखकर”"
+    },
+    {
+      "location": "“No amount of zeal…” वाला अनुच्छेद और “If the soul…” वाला अनुच्छेद",
+      "severity": "major",
+      "source_quote": "“the soul-life actuated or taken charge of by that which was not the Spirit of God”; “the soul, which is the natural side of man’s being”; “through his renewed spirit, not firstly his soul”",
+      "suggested_fix": "इन जगहों पर soul के लिए “प्राण” और spirit के लिए “आत्मा” का भेद स्पष्ट करें—जैसे “प्राण-जीवन”, “प्राण—जो मनुष्य के अस्तित्व का प्राकृतिक पक्ष है” और “अपने नवीकृत आत्मा के द्वारा…न कि पहले अपने प्राण के द्वारा।”",
+      "translation_quote": "“आत्मा का जीवन”; “आत्मा—जो मनुष्य के अस्तित्व का प्राकृतिक पक्ष है”; “अपने नवीकृत आत्मा के द्वारा…न कि पहले अपनी आत्मा के अधीन”"
+    }
+  ],
+  "outcome": "quality_rejection",
+  "reason": null,
+  "stage": "review1"
+}

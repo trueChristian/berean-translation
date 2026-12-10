@@ -1,0 +1,28 @@
+{
+  "findings": [
+    {
+      "location": "HTML, paragraph beginning “Mercies in rich abundance”",
+      "severity": "major",
+      "source_quote": "“covering with a cloak of charity the austerity and coldness of those who have not yet learned…”",
+      "suggested_fix": "Replace “ובהתכסות בגלימת הצדקה כלפי הקשיחות והקרירות של מי שטרם למדו” with “ונכסה בגלימת חסד את הקשיחות והקרירות של מי שטרם למדו” so the people’s coldness, rather than the speaker, is covered.",
+      "translation_quote": "“ובהתכסות בגלימת הצדקה כלפי הקשיחות והקרירות של מי שטרם למדו”"
+    },
+    {
+      "location": "HTML, first paragraph",
+      "severity": "minor",
+      "source_quote": "“adds grace to his profession of religion”",
+      "suggested_fix": "Replace “מוסיפה חן למקצוע אמונתו” with “מוסיפה חן להצהרת אמונתו” to convey religious profession rather than an occupation.",
+      "translation_quote": "“מוסיפה חן למקצוע אמונתו”"
+    },
+    {
+      "location": "HTML, second paragraph",
+      "severity": "minor",
+      "source_quote": "“through the self-denial he manifests”",
+      "suggested_fix": "Replace “בזכות ההכחשה העצמית שהוא מפגין” with “בזכות הוויתור העצמי שהוא מפגין” for the sense of self-denial.",
+      "translation_quote": "“בזכות ההכחשה העצמית שהוא מפגין”"
+    }
+  ],
+  "outcome": "quality_rejection",
+  "reason": null,
+  "stage": "review1"
+}

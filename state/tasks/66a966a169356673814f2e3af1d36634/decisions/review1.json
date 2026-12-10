@@ -1,0 +1,21 @@
+{
+  "findings": [
+    {
+      "location": "Paragraph 7, Reidhead quotation",
+      "severity": "major",
+      "source_quote": "“How can a person who has had so much requirement be expected to overcome the world?”",
+      "suggested_fix": "“Hoe kan daar van iemand aan wie soveel vereis is, verwag word om die wêreld te oorwin?”",
+      "translation_quote": "“Hoe kan daar verwag word dat iemand wat soveel vereis het, die wêreld sal oorwin?”"
+    },
+    {
+      "location": "Paragraph 5, Psalm 27:1 quotation",
+      "severity": "major",
+      "source_quote": "“The LORD is the strength of my life”",
+      "suggested_fix": "“Die Here is die sterkte van my lewe”",
+      "translation_quote": "“Die Here is die toevlug van my lewe”"
+    }
+  ],
+  "outcome": "quality_rejection",
+  "reason": null,
+  "stage": "review1"
+}

@@ -1,0 +1,38 @@
+{
+  "provenance": {
+    "model": "gpt-6-luna",
+    "request_id": "a989d83c-467f-49ff-8ff1-34b12c193a16",
+    "response_id": "chatcmpl-EtMD0Hbg1twM3qyJzYPe6GGQ55ezZ",
+    "usage": {
+      "completion_tokens": 584,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 416,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 9175,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 8072,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 9759
+    }
+  },
+  "received_at": "2026-12-10T00:31:33+00:00",
+  "result": {
+    "findings": [
+      {
+        "location": "Avslutning, sista stycket",
+        "severity": "major",
+        "source_quote": "“start pulling down the strongholds of unbelief, walking by feelings, discouragement, and distractions in your prayer life?”",
+        "suggested_fix": "Ändra till exempelvis: ”börja riva ner otrons fästen och övervinna ett böneliv präglat av känslostyrning, modlöshet och distraktioner?”",
+        "translation_quote": "“börja riva ner otrohetens fästen, ett liv i känslostyrd tro, modlöshet och distraktioner i ditt böneliv?”"
+      }
+    ],
+    "findings_complete": true,
+    "passed": false,
+    "score": 94
+  }
+}

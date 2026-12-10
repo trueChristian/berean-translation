@@ -1,0 +1,14 @@
+{
+  "findings": [
+    {
+      "location": "Second letter, paragraph 3",
+      "severity": "major",
+      "source_quote": "“the only plain church people in Australia”",
+      "suggested_fix": "“호주에서 자신들처럼 ‘plain church’ 전통을 따르는 사람은 자기들뿐이라고 생각했던”처럼 plain church의 특정한 종교 공동체적 의미를 살려 옮기세요.",
+      "translation_quote": "“호주에서 자신들만이 평범한 교회 사람이라고 생각했던”"
+    }
+  ],
+  "outcome": "quality_rejection",
+  "reason": null,
+  "stage": "review1"
+}

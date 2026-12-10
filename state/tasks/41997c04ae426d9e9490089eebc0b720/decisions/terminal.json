@@ -1,0 +1,21 @@
+{
+  "findings": [
+    {
+      "location": "HTML, paragraph beginning «La oss nå gå videre»",
+      "severity": "minor",
+      "source_quote": "“from the consciousness of God< and the demands that that awareness brings on its life.”",
+      "suggested_fix": "Fjern det overflødige «<», slik at setningen lyder «…fra bevisstheten om Gud og kravene denne bevisstheten stiller til livet.»",
+      "translation_quote": "«…fra bevisstheten om Gud< og de kravene denne bevisstheten stiller til livet.»"
+    },
+    {
+      "location": "HTML, paragraph beginning «Må Gud tilgi vår likegyldige passivitet»",
+      "severity": "minor",
+      "source_quote": "“the pleading heart of God”",
+      "suggested_fix": "Bytt «Guds bedende hjerte» med «Guds bønnfallende hjerte» eller «Guds lengtende hjerte».",
+      "translation_quote": "«Guds bedende hjerte»"
+    }
+  ],
+  "outcome": "complete",
+  "reason": null,
+  "stage": "terminal"
+}

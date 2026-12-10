@@ -1,0 +1,45 @@
+{
+  "provenance": {
+    "model": "gpt-6-luna",
+    "request_id": "7d425a7c-934b-4ca7-bce7-a5de346b9937",
+    "response_id": "chatcmpl-EtMC6jiXRWJeVAfC762WzhUB7HwlI",
+    "usage": {
+      "completion_tokens": 735,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 512,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 12689,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 11586,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 13424
+    }
+  },
+  "received_at": "2026-12-10T00:31:30+00:00",
+  "result": {
+    "findings": [
+      {
+        "location": "Paragrafen som börjar ”Genom denna känslomässiga och fysiska tragedi”",
+        "severity": "major",
+        "source_quote": "“The once blind and moral person now saw herself as poor and wretched.”",
+        "suggested_fix": "Ändra till exempelvis: ”Den som en gång varit blind men moralisk såg nu sig själv som fattig och eländig.”",
+        "translation_quote": "”Den som en gång varit blind men moralisk såg nu sig själv som eländig och eländig.”"
+      },
+      {
+        "location": "Paragrafen som börjar ”Den tredje stora händelsen”; titeln på det citerade verket",
+        "severity": "major",
+        "source_quote": "“and from Pilgrim’s Progress.”",
+        "suggested_fix": "Ändra ”Främlingens resa” till den etablerade svenska titeln ”Kristens resa”.",
+        "translation_quote": "”och i Främlingens resa.”"
+      }
+    ],
+    "findings_complete": true,
+    "passed": false,
+    "score": 92
+  }
+}

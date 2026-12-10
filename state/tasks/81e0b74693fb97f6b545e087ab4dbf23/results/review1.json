@@ -1,0 +1,45 @@
+{
+  "provenance": {
+    "model": "gpt-6-luna",
+    "request_id": "47dc3e94-1dc3-42b9-8841-f0ee2015a9c3",
+    "response_id": "chatcmpl-EtMCBIDHCG8HPo6zL1fpg0brZbjQA",
+    "usage": {
+      "completion_tokens": 604,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 445,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 2667,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 1564,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 3271
+    }
+  },
+  "received_at": "2026-12-10T00:31:57+00:00",
+  "result": {
+    "findings": [
+      {
+        "location": "Poem, stanza 4, line 1",
+        "severity": "minor",
+        "source_quote": "That angry word when caught off guard—",
+        "suggested_fix": "अचानक असमंजस में पड़ने पर क्रोध में कहे गए वे शब्द—",
+        "translation_quote": "अचानक चौंकाए जाने पर क्रोध में कहे गए वे शब्द—"
+      },
+      {
+        "location": "Title",
+        "severity": "minor",
+        "source_quote": "Keep Thy Heart With All Diligence",
+        "suggested_fix": "पूरी सावधानी से अपने हृदय की रक्षा करो",
+        "translation_quote": "अपने हृदय की पूरी लगन से रक्षा करो"
+      }
+    ],
+    "findings_complete": true,
+    "passed": true,
+    "score": 98
+  }
+}

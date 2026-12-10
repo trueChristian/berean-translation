@@ -1,0 +1,45 @@
+{
+  "provenance": {
+    "model": "gpt-6-luna",
+    "request_id": "16f30573-2deb-4d5a-8c0e-317d643392a3",
+    "response_id": "chatcmpl-EtMCVhaPYB9UieUs5epRdf2f7SxHh",
+    "usage": {
+      "completion_tokens": 961,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 749,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 22746,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 21643,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 23707
+    }
+  },
+  "received_at": "2026-12-10T00:31:33+00:00",
+  "result": {
+    "findings": [
+      {
+        "location": "বিদায়পত্রের আগে বর্ণনা",
+        "severity": "major",
+        "source_quote": "“clear and yet as unnecessarily offensive as possible”",
+        "suggested_fix": "“স্পষ্ট, অথচ যতটা সম্ভব অপ্রয়োজনীয়ভাবে আঘাতকারী”",
+        "translation_quote": "“স্পষ্ট হোক, তবে যেন যতটা সম্ভব অপ্রয়োজনীয়ভাবে আঘাত না করে”"
+      },
+      {
+        "location": "পাদটীকা ২",
+        "severity": "major",
+        "source_quote": "“a sort of imbalance towards ecumenicalism”",
+        "suggested_fix": "“বিশ্বমণ্ডলীর ঐক্যবাদ (ইকিউমেনিজম)-এর দিকে একধরনের ভারসাম্যহীনতা”",
+        "translation_quote": "“বিশ্বজনীনতাবাদের দিকে একধরনের ভারসাম্যহীনতা”"
+      }
+    ],
+    "findings_complete": true,
+    "passed": false,
+    "score": 90
+  }
+}

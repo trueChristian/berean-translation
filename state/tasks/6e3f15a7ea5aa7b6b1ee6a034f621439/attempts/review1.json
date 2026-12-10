@@ -1,0 +1,32 @@
+{
+  "received_at": "2026-12-10T00:31:50+00:00",
+  "response": {
+    "content": "{\"findings\":[{\"location\":\"HTML, alinea 1 en alinea 2\",\"severity\":\"minor\",\"source_quote\":\"“a Christ-like response to the child” / “It is a Christ-like attitude”\",\"suggested_fix\":\"Vertaal beide formuleringen als ‘een reactie zoals die van Christus’ en ‘een houding zoals die van Christus’, zodat de verwijzing naar Christus’ voorbeeld behouden blijft.\",\"translation_quote\":\"“een christelijk gezinde reactie op het kind” / “een christelijke houding”\"},{\"location\":\"subtitle\",\"severity\":\"minor\",\"source_quote\":\"A SACRED TRUST\",\"suggested_fix\":\"Gebruik bijvoorbeeld ‘EEN HEILIGE VERANTWOORDELIJKHEID’ om de betekenis van ‘trust’ als toevertrouwde verantwoordelijkheid weer te geven.\",\"translation_quote\":\"EEN HEILIGE VERTROUWENSBAND\"}],\"findings_complete\":true,\"passed\":true,\"score\":97}",
+    "content_bytes": 815,
+    "content_evidence_truncated": false,
+    "content_sha256": "9409fc4b59dc64c497e3c8edaed15b25dbe3db2bbed551e221103b3e50d79448",
+    "finish_reason": "stop",
+    "model": "gpt-6-luna",
+    "outcome": "structured_response",
+    "provider_failure": null,
+    "usage": {
+      "completion_tokens": 883,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 673,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 7992,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 6889,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 8875
+    }
+  },
+  "review_attempts": 1,
+  "stage": "review1",
+  "translation_attempts": 1
+}

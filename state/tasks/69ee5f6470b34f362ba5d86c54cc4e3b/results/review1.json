@@ -1,0 +1,38 @@
+{
+  "provenance": {
+    "model": "gpt-6-luna",
+    "request_id": "da411b2b-5e04-4c34-9ccb-0439e41c1b12",
+    "response_id": "chatcmpl-EtMCe4SLD539kSQEpSizvkZShzJ8g",
+    "usage": {
+      "completion_tokens": 937,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 761,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 4998,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 3895,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 5935
+    }
+  },
+  "received_at": "2026-12-10T00:31:48+00:00",
+  "result": {
+    "findings": [
+      {
+        "location": "Цитата из 1 Тимофею 4:1–2",
+        "severity": "major",
+        "source_quote": "“...speaking lies in hypocrisy; having their conscience seared with a hot iron...”",
+        "suggested_fix": "Передайте так, чтобы было ясно: лжецы говорят лицемерно, а раскалённым железом заклеймена их совесть. Например: «лицемерно говорящих ложь и чья совесть заклеймена, словно раскалённым железом»",
+        "translation_quote": "«...через лицемерие лжесловесников, сожжённых в совести своей...»"
+      }
+    ],
+    "findings_complete": true,
+    "passed": false,
+    "score": 92
+  }
+}

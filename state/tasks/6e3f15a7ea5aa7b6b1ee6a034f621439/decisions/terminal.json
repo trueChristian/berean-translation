@@ -1,0 +1,21 @@
+{
+  "findings": [
+    {
+      "location": "HTML, alinea 1 en alinea 2",
+      "severity": "minor",
+      "source_quote": "“a Christ-like response to the child” / “It is a Christ-like attitude”",
+      "suggested_fix": "Vertaal beide formuleringen als ‘een reactie zoals die van Christus’ en ‘een houding zoals die van Christus’, zodat de verwijzing naar Christus’ voorbeeld behouden blijft.",
+      "translation_quote": "“een christelijk gezinde reactie op het kind” / “een christelijke houding”"
+    },
+    {
+      "location": "subtitle",
+      "severity": "minor",
+      "source_quote": "A SACRED TRUST",
+      "suggested_fix": "Gebruik bijvoorbeeld ‘EEN HEILIGE VERANTWOORDELIJKHEID’ om de betekenis van ‘trust’ als toevertrouwde verantwoordelijkheid weer te geven.",
+      "translation_quote": "EEN HEILIGE VERTROUWENSBAND"
+    }
+  ],
+  "outcome": "complete",
+  "reason": null,
+  "stage": "terminal"
+}

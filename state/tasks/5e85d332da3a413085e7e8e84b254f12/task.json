@@ -5,7 +5,6 @@
   "autonomous_recovery": false,
   "base_html_sha256": null,
   "base_metadata_sha256": null,
-  "batch": "e1282aa3143f4e5b8da86260bcce5624",
   "campaign": "auto-6d2c6dce4c5f91c1c06dcdf49200bf3063f29e1ff859831c1107407ad24eac27",
   "created_at": "2026-12-04T11:20:38+00:00",
   "events": [
@@ -28,10 +27,45 @@
         },
         "total_tokens": 5407
       }
+    },
+    {
+      "model": "gpt-6-luna",
+      "stage": "review1",
+      "usage": {
+        "completion_tokens": 817,
+        "completion_tokens_details": {
+          "accepted_prediction_tokens": 0,
+          "audio_tokens": 0,
+          "reasoning_tokens": 512,
+          "rejected_prediction_tokens": 0
+        },
+        "prompt_tokens": 5761,
+        "prompt_tokens_details": {
+          "audio_tokens": 0,
+          "cache_write_tokens": 4658,
+          "cached_tokens": 1100
+        },
+        "total_tokens": 6578
+      }
     }
   ],
   "failure_kind": "structured_response",
-  "findings": [],
+  "findings": [
+    {
+      "location": "Paragraph 8, sentence beginning “Wasomi wa Kigiriki…”",
+      "severity": "major",
+      "source_quote": "“the Greek term from which husbandry is translated in our common version signifies a cultivated field.”",
+      "suggested_fix": "Replace “neno la Kigiriki lililotafsiriwa kuwa shamba katika tafsiri yetu ya kawaida” with “neno la Kigiriki ambalo katika tafsiri yetu ya kawaida limetafsiriwa kuwa ‘kilimo’ [au ‘utunzaji wa shamba’]” so the sentence preserves the source’s distinction between the common rendering and the proposed rendering “shamba.”",
+      "translation_quote": "“neno la Kigiriki lililotafsiriwa kuwa shamba katika tafsiri yetu ya kawaida linamaanisha shamba lililolimwa.”"
+    },
+    {
+      "location": "Paragraph 4, sentence beginning “Kama vile upepo mwanana…”",
+      "severity": "minor",
+      "source_quote": "“so the Spirit of God fans the heavenly graces implanted in the heart”",
+      "suggested_fix": "Replace “avishabikishavyo” with “hupeperusha juu ya” to convey the image of the Spirit wafting over the graces.",
+      "translation_quote": "“ndivyo Roho wa Mungu avishabikishavyo neema za mbinguni zilizopandwa moyoni”"
+    }
+  ],
   "id": "5e85d332da3a413085e7e8e84b254f12",
   "issue_id": "52c67fc6-2d91-51a3-ae55-c8134ad2ed53",
   "language": "swa",
@@ -120,11 +154,13 @@
     }
   },
   "protected": false,
+  "quality_score": 92,
   "rejection_reason": "Audit the full candidate against the authoritative English and substantiate each finding",
   "review_attempts": 1,
   "review_model": "gpt-6-luna",
+  "review_model_actual": "gpt-6-luna",
   "source_snapshot": "state/sources/89f801406dfb5a97e4a766ea2cddfc87949dbb8e48617c47d73895a9b652d1db.json",
-  "stage": "review1",
+  "stage": "correct",
   "stage_budget": {
     "initial_stage": "translate",
     "max_candidate_bytes": 120000,
@@ -138,7 +174,7 @@
     "total_reserved_usd": 0.088298,
     "version": 1
   },
-  "status": "in_batch",
+  "status": "queued",
   "translation_attempts": 1,
   "translation_key": "49470c63658385b17c426bcf895145789de38b728349677f08ade1c5bf5b0dd6",
   "translation_model_actual": "gpt-6-luna"

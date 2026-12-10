@@ -1,0 +1,38 @@
+{
+  "provenance": {
+    "model": "gpt-6-luna",
+    "request_id": "1a8e21b5-1dbf-4a90-883a-f3bfbc5f6c87",
+    "response_id": "chatcmpl-EtMCbeOAWYfFPel2QbRM6qt4LnUUH",
+    "usage": {
+      "completion_tokens": 1193,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 995,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 11624,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 10521,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 12817
+    }
+  },
+  "received_at": "2026-12-10T00:31:07+00:00",
+  "result": {
+    "findings": [
+      {
+        "location": "Subtitle; paragraphs under “A GODLY, DETERMINED MOTHER” and “CONCLUSION”",
+        "severity": "major",
+        "source_quote": "“THE LABORS OF A SINGLE MOM”; “every single mom who longs to raise children for God without a father”; “every single mother who longs for godliness in her children”",
+        "suggested_fix": "Use “أم تعول أطفالها وحدها” or “أم وحيدة” in these locations so the text describes a mother raising children without a father, without implying she is unmarried.",
+        "translation_quote": "“جهود أم عزباء”; “كل أم عزباء تتوق إلى تربية أطفالها لله من دون أب”; “كل أم عزباء تتوق إلى أن يكون أطفالها أتقياء”"
+      }
+    ],
+    "findings_complete": true,
+    "passed": false,
+    "score": 93
+  }
+}

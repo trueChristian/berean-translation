@@ -1,0 +1,38 @@
+{
+  "provenance": {
+    "model": "gpt-6-luna",
+    "request_id": "c0eb0220-e568-421b-874b-7415a372c0f2",
+    "response_id": "chatcmpl-EtMCqFGRgT92XdBm4c6T27GxFoMQ8",
+    "usage": {
+      "completion_tokens": 707,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 597,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 4768,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 3665,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 5475
+    }
+  },
+  "received_at": "2026-12-10T00:31:31+00:00",
+  "result": {
+    "findings": [
+      {
+        "location": "Primer párrafo del artículo",
+        "severity": "minor",
+        "source_quote": "The one world religious whore of Revelations is emerging quickly.",
+        "suggested_fix": "«La ramera religiosa mundial de Apocalipsis está surgiendo rápidamente.»",
+        "translation_quote": "La ramera religiosa de un solo mundo de Apocalipsis está surgiendo rápidamente."
+      }
+    ],
+    "findings_complete": true,
+    "passed": true,
+    "score": 98
+  }
+}

@@ -1,0 +1,14 @@
+{
+  "findings": [
+    {
+      "location": "HTML, paragraph beginning “Den regelmessige og høytidelige daglige lesningen”",
+      "severity": "major",
+      "source_quote": "“The filial affections are moulded by Family-Worship.”",
+      "suggested_fix": "Erstatt «Familieandakten former de barnlige følelsene.» med «Familieandakten former barnas kjærlighet til foreldrene.»",
+      "translation_quote": "“Familieandakten former de barnlige følelsene.”"
+    }
+  ],
+  "outcome": "quality_rejection",
+  "reason": null,
+  "stage": "review1"
+}

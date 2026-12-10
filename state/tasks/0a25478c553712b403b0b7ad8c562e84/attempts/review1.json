@@ -1,0 +1,32 @@
+{
+  "received_at": "2026-12-10T00:31:11+00:00",
+  "response": {
+    "content": "{\"findings\":[{\"location\":\"Sam — paragraph beginning “My family and I come from…”\",\"severity\":\"major\",\"source_quote\":\"“My people have lived in community down through these years, sharing all we had with each other, and living together on a colony.”\",\"suggested_fix\":\"এই বছরগুলোতে আমার লোকেরা একটি হাটারাইট বসতিতে একসঙ্গে সম্প্রদায় হিসেবে বাস করেছে, আমাদের যা ছিল তা পরস্পরের সঙ্গে ভাগ করে নিয়েছে।\",\"translation_quote\":\"“এই বছরগুলোতে আমার লোকেরা এক উপনিবেশে একসঙ্গে বসবাস করেছে, আমাদের যা ছিল তা পরস্পরের সঙ্গে ভাগ করে নিয়েছে।”\"},{\"location\":\"Sam — paragraph beginning “From that moment everything has been different.”\",\"severity\":\"major\",\"source_quote\":\"“If any household be in Christ, it is a new house.”\",\"suggested_fix\":\"“কোনো পরিবার যদি খ্রিষ্টে থাকে, তবে তা এক নতুন পরিবার।”\",\"translation_quote\":\"“কেউ যদি খ্রিষ্টে থাকে, সে নতুন সৃষ্টি।”\"},{\"location\":\"Susanna — paragraph beginning “I have had much pressure from relatives…”\",\"severity\":\"major\",\"source_quote\":\"“A love like nothing we have ever experienced in twelve years before.”\",\"suggested_fix\":\"“বিয়ের বারো বছরে আমরা আগে কখনো এমন ভালোবাসা অনুভব করিনি।”\",\"translation_quote\":\"“বিয়ের আগের বারো বছরে আমরা কখনো যে ভালোবাসা অনুভব করিনি, এটি তেমনই।”\"}],\"findings_complete\":true,\"passed\":false,\"score\":91}",
+    "content_bytes": 2065,
+    "content_evidence_truncated": false,
+    "content_sha256": "9c50e5ac0c0eb5e626774b96ed279d209473c5b09f802852a7b36bd88daf38b3",
+    "finish_reason": "stop",
+    "model": "gpt-6-luna",
+    "outcome": "structured_response",
+    "provider_failure": null,
+    "usage": {
+      "completion_tokens": 1021,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 676,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 6792,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 5689,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 7813
+    }
+  },
+  "review_attempts": 1,
+  "stage": "review1",
+  "translation_attempts": 1
+}

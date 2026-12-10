@@ -1,0 +1,38 @@
+{
+  "provenance": {
+    "model": "gpt-6-luna",
+    "request_id": "2adb2869-48d8-4b13-8396-88e7d41e72c2",
+    "response_id": "chatcmpl-EtMC1ZqtpinJINGx8qVlhhgp66ayb",
+    "usage": {
+      "completion_tokens": 783,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 634,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 2532,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 1429,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 3315
+    }
+  },
+  "received_at": "2026-12-10T00:31:28+00:00",
+  "result": {
+    "findings": [
+      {
+        "location": "HTML, paragraph 6",
+        "severity": "major",
+        "source_quote": "“see your brother or sister have his or her needs met”",
+        "suggested_fix": "Replace “να καλύπτει τις ανάγκες του” with “να καλύπτονται οι ανάγκες του ή της” so the sibling’s needs are being met, rather than the sibling being described as meeting them.",
+        "translation_quote": "“να βλέπεις τον αδελφό ή την αδελφή σου να καλύπτει τις ανάγκες του”"
+      }
+    ],
+    "findings_complete": true,
+    "passed": false,
+    "score": 94
+  }
+}

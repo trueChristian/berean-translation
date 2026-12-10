@@ -1,0 +1,38 @@
+{
+  "provenance": {
+    "model": "gpt-6-luna",
+    "request_id": "1b31157d-a690-4b46-8f94-60a21a7c5834",
+    "response_id": "chatcmpl-EtME1cdGrlN2JFKq29ZEqd0rTkvLa",
+    "usage": {
+      "completion_tokens": 855,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 620,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 10522,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 9419,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 11377
+    }
+  },
+  "received_at": "2026-12-10T00:31:54+00:00",
+  "result": {
+    "findings": [
+      {
+        "location": "Parágrafo que começa “Prossigamos agora…”, frase “De algum modo, na essência desses gregos…”",
+        "severity": "major",
+        "source_quote": "“there was an inherent consciousness that when allowed to observe or hear just a little of the One, instinctively knows that this is the One.”",
+        "suggested_fix": "Reformule para preservar a ideia de que, ao observar ou ouvir um pouco do Único, a pessoa reconhece instintivamente que Ele é o Único. Por exemplo: “De algum modo, havia na essência desses gregos, assim como na de todo ser humano, uma consciência inerente de que, ao observar ou ouvir um pouco do Único, a pessoa reconhece instintivamente que Ele é o Único.”",
+        "translation_quote": "“havia uma consciência inerente de que, quando lhe é permitido observar ou ouvir um pouco daquele que, instintivamente, sabe ser o Único, isso basta.”"
+      }
+    ],
+    "findings_complete": true,
+    "passed": false,
+    "score": 93
+  }
+}

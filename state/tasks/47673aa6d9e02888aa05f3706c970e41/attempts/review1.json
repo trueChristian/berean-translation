@@ -1,0 +1,32 @@
+{
+  "received_at": "2026-12-10T00:31:33+00:00",
+  "response": {
+    "content": "{\"findings\":[{\"location\":\"বিদায়পত্রের আগে বর্ণনা\",\"severity\":\"major\",\"source_quote\":\"“clear and yet as unnecessarily offensive as possible”\",\"suggested_fix\":\"“স্পষ্ট, অথচ যতটা সম্ভব অপ্রয়োজনীয়ভাবে আঘাতকারী”\",\"translation_quote\":\"“স্পষ্ট হোক, তবে যেন যতটা সম্ভব অপ্রয়োজনীয়ভাবে আঘাত না করে”\"},{\"location\":\"পাদটীকা ২\",\"severity\":\"major\",\"source_quote\":\"“a sort of imbalance towards ecumenicalism”\",\"suggested_fix\":\"“বিশ্বমণ্ডলীর ঐক্যবাদ (ইকিউমেনিজম)-এর দিকে একধরনের ভারসাম্যহীনতা”\",\"translation_quote\":\"“বিশ্বজনীনতাবাদের দিকে একধরনের ভারসাম্যহীনতা”\"}],\"findings_complete\":true,\"passed\":false,\"score\":90}",
+    "content_bytes": 1059,
+    "content_evidence_truncated": false,
+    "content_sha256": "de211521988fd1f8ea916a2d970f4f9761014c090451f10d8badfac488244909",
+    "finish_reason": "stop",
+    "model": "gpt-6-luna",
+    "outcome": "structured_response",
+    "provider_failure": null,
+    "usage": {
+      "completion_tokens": 961,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 749,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 22746,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 21643,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 23707
+    }
+  },
+  "review_attempts": 1,
+  "stage": "review1",
+  "translation_attempts": 1
+}

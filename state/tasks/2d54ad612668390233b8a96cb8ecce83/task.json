@@ -5,7 +5,6 @@
   "autonomous_recovery": false,
   "base_html_sha256": null,
   "base_metadata_sha256": null,
-  "batch": "e1282aa3143f4e5b8da86260bcce5624",
   "campaign": "auto-6d2c6dce4c5f91c1c06dcdf49200bf3063f29e1ff859831c1107407ad24eac27",
   "created_at": "2026-12-04T11:20:40+00:00",
   "events": [
@@ -28,10 +27,38 @@
         },
         "total_tokens": 9699
       }
+    },
+    {
+      "model": "gpt-6-luna",
+      "stage": "review1",
+      "usage": {
+        "completion_tokens": 842,
+        "completion_tokens_details": {
+          "accepted_prediction_tokens": 0,
+          "audio_tokens": 0,
+          "reasoning_tokens": 688,
+          "rejected_prediction_tokens": 0
+        },
+        "prompt_tokens": 10053,
+        "prompt_tokens_details": {
+          "audio_tokens": 0,
+          "cache_write_tokens": 8950,
+          "cached_tokens": 1100
+        },
+        "total_tokens": 10895
+      }
     }
   ],
   "failure_kind": "structured_response",
-  "findings": [],
+  "findings": [
+    {
+      "location": "Paragraph beginning «Υπήρχε ξηρασία σ’ εκείνη την περιοχή»",
+      "severity": "major",
+      "source_quote": "“It tells us that Elisha was a man of like-passion”",
+      "suggested_fix": "Αντικαταστήστε «ο Ηλίας» με «ο Ελισσαιέ», ώστε να αποδοθεί το όνομα όπως είναι τυπωμένο στην πηγή.",
+      "translation_quote": "«Μας λέει ότι ο Ηλίας ήταν άνθρωπος με τα ίδια πάθη με εμάς»"
+    }
+  ],
   "id": "2d54ad612668390233b8a96cb8ecce83",
   "issue_id": "53fc67f3-b7cd-4f33-a6d7-1e506a2154b0",
   "language": "ell",
@@ -120,11 +147,13 @@
     }
   },
   "protected": false,
+  "quality_score": 94,
   "rejection_reason": "Audit the full candidate against the authoritative English and substantiate each finding",
   "review_attempts": 1,
   "review_model": "gpt-6-luna",
+  "review_model_actual": "gpt-6-luna",
   "source_snapshot": "state/sources/954605e41f35e649abf9e11c06c734d508f5ba3ad1d9da82c12ae86d893cd288.json",
-  "stage": "review1",
+  "stage": "correct",
   "stage_budget": {
     "initial_stage": "translate",
     "max_candidate_bytes": 120000,
@@ -138,7 +167,7 @@
     "total_reserved_usd": 0.089945,
     "version": 1
   },
-  "status": "in_batch",
+  "status": "queued",
   "translation_attempts": 1,
   "translation_key": "7904812e56b98dc77304ac18a1f32593eccaa42e0816ae8a21f8dddab2af7533",
   "translation_model_actual": "gpt-6-luna"

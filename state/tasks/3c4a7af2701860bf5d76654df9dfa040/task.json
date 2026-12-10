@@ -5,7 +5,6 @@
   "autonomous_recovery": false,
   "base_html_sha256": null,
   "base_metadata_sha256": null,
-  "batch": "e1282aa3143f4e5b8da86260bcce5624",
   "campaign": "auto-6d2c6dce4c5f91c1c06dcdf49200bf3063f29e1ff859831c1107407ad24eac27",
   "created_at": "2026-12-04T11:20:41+00:00",
   "events": [
@@ -28,10 +27,38 @@
         },
         "total_tokens": 2178
       }
+    },
+    {
+      "model": "gpt-6-luna",
+      "stage": "review1",
+      "usage": {
+        "completion_tokens": 783,
+        "completion_tokens_details": {
+          "accepted_prediction_tokens": 0,
+          "audio_tokens": 0,
+          "reasoning_tokens": 634,
+          "rejected_prediction_tokens": 0
+        },
+        "prompt_tokens": 2532,
+        "prompt_tokens_details": {
+          "audio_tokens": 0,
+          "cache_write_tokens": 1429,
+          "cached_tokens": 1100
+        },
+        "total_tokens": 3315
+      }
     }
   ],
   "failure_kind": "structured_response",
-  "findings": [],
+  "findings": [
+    {
+      "location": "HTML, paragraph 6",
+      "severity": "major",
+      "source_quote": "“see your brother or sister have his or her needs met”",
+      "suggested_fix": "Replace “να καλύπτει τις ανάγκες του” with “να καλύπτονται οι ανάγκες του ή της” so the sibling’s needs are being met, rather than the sibling being described as meeting them.",
+      "translation_quote": "“να βλέπεις τον αδελφό ή την αδελφή σου να καλύπτει τις ανάγκες του”"
+    }
+  ],
   "id": "3c4a7af2701860bf5d76654df9dfa040",
   "issue_id": "58e5607a-c1e0-472f-9c84-1527f23cc887",
   "language": "ell",
@@ -120,11 +147,13 @@
     }
   },
   "protected": false,
+  "quality_score": 94,
   "rejection_reason": "Audit the full candidate against the authoritative English and substantiate each finding",
   "review_attempts": 1,
   "review_model": "gpt-6-luna",
+  "review_model_actual": "gpt-6-luna",
   "source_snapshot": "state/sources/0eacb2e4f2f4a1440ea5d7550ce7eedebb4c6360bf4d4368d136fd6f10f59ae4.json",
-  "stage": "review1",
+  "stage": "correct",
   "stage_budget": {
     "initial_stage": "translate",
     "max_candidate_bytes": 120000,
@@ -138,7 +167,7 @@
     "total_reserved_usd": 0.086185,
     "version": 1
   },
-  "status": "in_batch",
+  "status": "queued",
   "translation_attempts": 1,
   "translation_key": "aa2f635652f256f3bd024e9e89558a95309e9e96ca07eec1fa89d113d11ea7f1",
   "translation_model_actual": "gpt-6-luna"

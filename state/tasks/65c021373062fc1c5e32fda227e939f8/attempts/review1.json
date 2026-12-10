@@ -1,0 +1,32 @@
+{
+  "received_at": "2026-12-10T00:31:46+00:00",
+  "response": {
+    "content": "{\"findings\":[{\"location\":\"HTML, paragraph beginning “My first thoughts about the topic of purity…”\",\"severity\":\"minor\",\"source_quote\":\"“They should be neat and clean and glorifying to God.”\",\"suggested_fix\":\"Change to “कपड़े साफ़-सुथरे और व्यवस्थित होने चाहिए तथा परमेश्वर की महिमा करने वाले होने चाहिए।”\",\"translation_quote\":\"“उन्हें साफ-सुथरा और व्यवस्थित होना चाहिए तथा परमेश्वर की महिमा करनी चाहिए।”\"},{\"location\":\"HTML, paragraph beginning “To know their thought life…”\",\"severity\":\"minor\",\"source_quote\":\"“And, of course, we must learn to listen attentively to our little girls now.”\",\"suggested_fix\":\"Change to “और निश्चय ही, हमें अभी अपनी नन्ही लड़कियों की बातें ध्यानपूर्वक सुनना सीखना होगा।”\",\"translation_quote\":\"“और निश्चय ही, हमें अभी अपनी नन्ही लड़कियों की ध्यानपूर्वक सुनना सीखना होगा।”\"}],\"findings_complete\":true,\"passed\":true,\"score\":97}",
+    "content_bytes": 1413,
+    "content_evidence_truncated": false,
+    "content_sha256": "2b1b78a28bc2fd14210ec0949295573d34fe97c7c28594a9b8d58d5fe6fcf411",
+    "finish_reason": "stop",
+    "model": "gpt-6-luna",
+    "outcome": "structured_response",
+    "provider_failure": null,
+    "usage": {
+      "completion_tokens": 990,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 746,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 6734,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 5631,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 7724
+    }
+  },
+  "review_attempts": 1,
+  "stage": "review1",
+  "translation_attempts": 1
+}

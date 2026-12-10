@@ -1,0 +1,38 @@
+{
+  "provenance": {
+    "model": "gpt-6-luna",
+    "request_id": "800f6a86-5d9d-4836-b225-32d1a40414e0",
+    "response_id": "chatcmpl-EtMEHpfNHzfXKiXW7fkOS0sMFNDOt",
+    "usage": {
+      "completion_tokens": 515,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 421,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 3732,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 2629,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 4247
+    }
+  },
+  "received_at": "2026-12-10T00:31:54+00:00",
+  "result": {
+    "findings": [
+      {
+        "location": "Paragraph 5",
+        "severity": "major",
+        "source_quote": "“When they promised not to evangelize the peasants”",
+        "suggested_fix": "«Da de lovet å ikke evangelisere bøndene»",
+        "translation_quote": "«Da de lovet ikke å evangelisere bøndene»"
+      }
+    ],
+    "findings_complete": true,
+    "passed": false,
+    "score": 94
+  }
+}

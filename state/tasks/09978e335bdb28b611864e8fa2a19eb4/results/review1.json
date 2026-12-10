@@ -1,0 +1,38 @@
+{
+  "provenance": {
+    "model": "gpt-6-luna",
+    "request_id": "ef3ed6a2-ac94-4c35-9b34-b6c744aaa357",
+    "response_id": "chatcmpl-EtMCcOhzwvEDLdH3m0Jg1MGQiIl2t",
+    "usage": {
+      "completion_tokens": 673,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 512,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 3850,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 2747,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 4523
+    }
+  },
+  "received_at": "2026-12-10T00:31:11+00:00",
+  "result": {
+    "findings": [
+      {
+        "location": "Paragraph 5, quoted passage",
+        "severity": "minor",
+        "source_quote": "“where we are perfectly open and ready for the biggest consequence of the Holy Spirit putting His finger upon anything in our lives needing to be dealt with.”",
+        "suggested_fix": "«когда мы полностью открыты и готовы к самым серьезным последствиям того, что Святой Дух укажет на что-либо в нашей жизни, требующее исправления»",
+        "translation_quote": "«когда мы полностью открыты и готовы к самым серьезным последствиям того, что Святой Дух указывает на все в нашей жизни, с чем необходимо разобраться»"
+      }
+    ],
+    "findings_complete": true,
+    "passed": true,
+    "score": 98
+  }
+}

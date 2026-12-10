@@ -1,0 +1,32 @@
+{
+  "received_at": "2026-12-10T00:31:28+00:00",
+  "response": {
+    "content": "{\"findings\":[{\"location\":\"Último párrafo\",\"severity\":\"major\",\"source_quote\":\"to see and hear a blind man who knew not God, preach a powerful sermon of salvation makes my heart sing.\",\"suggested_fix\":\"«ver y oír a un hombre ciego que no conocía a Dios predicar un poderoso sermón de salvación hace que mi corazón cante»\",\"translation_quote\":\"ver y oír predicar un poderoso sermón de salvación a un hombre ciego que no conocía a Dios hace que mi corazón cante.\"}],\"findings_complete\":true,\"passed\":false,\"score\":92}",
+    "content_bytes": 527,
+    "content_evidence_truncated": false,
+    "content_sha256": "9273796723ff961dcc0736697552a96b2269a034db9ac32ec491487af05df0e4",
+    "finish_reason": "stop",
+    "model": "gpt-6-luna",
+    "outcome": "structured_response",
+    "provider_failure": null,
+    "usage": {
+      "completion_tokens": 654,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 512,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 5093,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 3990,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 5747
+    }
+  },
+  "review_attempts": 1,
+  "stage": "review1",
+  "translation_attempts": 1
+}

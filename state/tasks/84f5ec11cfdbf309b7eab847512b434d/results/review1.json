@@ -1,0 +1,38 @@
+{
+  "provenance": {
+    "model": "gpt-6-luna",
+    "request_id": "10aaad09-6514-413c-bd74-edd659f2523d",
+    "response_id": "chatcmpl-EtMCoTZaYgVWHzjSydFdOAbwWobJQ",
+    "usage": {
+      "completion_tokens": 918,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 792,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 5210,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 4107,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 6128
+    }
+  },
+  "received_at": "2026-12-10T00:31:58+00:00",
+  "result": {
+    "findings": [
+      {
+        "location": "פסקה 2",
+        "severity": "minor",
+        "source_quote": "“It is a fundamental principle of citizenship that allegiance is to the person of the king.”",
+        "suggested_fix": "„עיקרון יסודי באזרחות הוא שהנאמנות נתונה למלך עצמו.“",
+        "translation_quote": "„עיקרון יסודי באזרחות הוא שהנאמנות נתונה לאישיותו של המלך.“"
+      }
+    ],
+    "findings_complete": true,
+    "passed": true,
+    "score": 98
+  }
+}

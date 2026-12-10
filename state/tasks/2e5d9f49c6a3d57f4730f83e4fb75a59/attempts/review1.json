@@ -1,0 +1,32 @@
+{
+  "received_at": "2026-12-10T00:31:24+00:00",
+  "response": {
+    "content": "{\"findings\":[{\"location\":\"HTML, paragraph beginning “Mercies in rich abundance”\",\"severity\":\"major\",\"source_quote\":\"“covering with a cloak of charity the austerity and coldness of those who have not yet learned…”\",\"suggested_fix\":\"Replace “ובהתכסות בגלימת הצדקה כלפי הקשיחות והקרירות של מי שטרם למדו” with “ונכסה בגלימת חסד את הקשיחות והקרירות של מי שטרם למדו” so the people’s coldness, rather than the speaker, is covered.\",\"translation_quote\":\"“ובהתכסות בגלימת הצדקה כלפי הקשיחות והקרירות של מי שטרם למדו”\"},{\"location\":\"HTML, first paragraph\",\"severity\":\"minor\",\"source_quote\":\"“adds grace to his profession of religion”\",\"suggested_fix\":\"Replace “מוסיפה חן למקצוע אמונתו” with “מוסיפה חן להצהרת אמונתו” to convey religious profession rather than an occupation.\",\"translation_quote\":\"“מוסיפה חן למקצוע אמונתו”\"},{\"location\":\"HTML, second paragraph\",\"severity\":\"minor\",\"source_quote\":\"“through the self-denial he manifests”\",\"suggested_fix\":\"Replace “בזכות ההכחשה העצמית שהוא מפגין” with “בזכות הוויתור העצמי שהוא מפגין” for the sense of self-denial.\",\"translation_quote\":\"“בזכות ההכחשה העצמית שהוא מפגין”\"}],\"findings_complete\":true,\"passed\":false,\"score\":93}",
+    "content_bytes": 1499,
+    "content_evidence_truncated": false,
+    "content_sha256": "601e4d22340996e0a0d3e2e72b872a6604e13a9262a739778b7bb4b315145499",
+    "finish_reason": "stop",
+    "model": "gpt-6-luna",
+    "outcome": "structured_response",
+    "provider_failure": null,
+    "usage": {
+      "completion_tokens": 1057,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 707,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 3098,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 1995,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 4155
+    }
+  },
+  "review_attempts": 1,
+  "stage": "review1",
+  "translation_attempts": 1
+}

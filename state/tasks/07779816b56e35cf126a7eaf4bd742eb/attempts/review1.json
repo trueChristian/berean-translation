@@ -1,0 +1,32 @@
+{
+  "received_at": "2026-12-10T00:31:10+00:00",
+  "response": {
+    "content": "{\"findings\":[{\"location\":\"Absatz unter „Und wie ist es heute?“\",\"severity\":\"major\",\"source_quote\":\"God established His church and His individual people as His testimony upon the earth.\",\"suggested_fix\":\"Gott hat seine Gemeinde und die einzelnen Gläubigen als sein Zeugnis auf der Erde eingesetzt.\",\"translation_quote\":\"Gott hat seine Gemeinde und sein einzelnes Volk als sein Zeugnis auf der Erde eingesetzt.\"},{\"location\":\"Aufzählungspunkt „Das Zeugnis einer glücklichen, geeinten christlichen Ehe ist schwer zu finden.“\",\"severity\":\"minor\",\"source_quote\":\"This boils down to nothing less than “sanctified wife swapping.”\",\"suggested_fix\":\"Das läuft auf nichts Geringeres als einen „fromm verbrämten Frauentausch“ hinaus.\",\"translation_quote\":\"Das läuft auf nichts Geringeres als „heiliggetauschte Ehefrauen“ hinaus.\"}],\"findings_complete\":true,\"passed\":false,\"score\":94}",
+    "content_bytes": 898,
+    "content_evidence_truncated": false,
+    "content_sha256": "3e01cc1db06bb628f0577e4d3eda09a7b38c0652434ef845fac6194d3d395ecc",
+    "finish_reason": "stop",
+    "model": "gpt-6-luna",
+    "outcome": "structured_response",
+    "provider_failure": null,
+    "usage": {
+      "completion_tokens": 1035,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 818,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 7412,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 6309,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 8447
+    }
+  },
+  "review_attempts": 1,
+  "stage": "review1",
+  "translation_attempts": 1
+}

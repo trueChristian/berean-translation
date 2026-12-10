@@ -1,0 +1,38 @@
+{
+  "provenance": {
+    "model": "gpt-6-luna",
+    "request_id": "52c14d40-76a6-4d55-bef8-b48f0bd360a7",
+    "response_id": "chatcmpl-EtMCiIf3zg3tJjnwHmj37yfEjDcvO",
+    "usage": {
+      "completion_tokens": 801,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 668,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 3013,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 1910,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 3814
+    }
+  },
+  "received_at": "2026-12-10T00:31:19+00:00",
+  "result": {
+    "findings": [
+      {
+        "location": "HTML paragraph beginning «إن واهب كل عطية صالحة»",
+        "severity": "minor",
+        "source_quote": "Mercies in rich abundance are showered down upon us by the Giver of all good gifts.",
+        "suggested_fix": "إن مراحمَ غزيرةً تفيض علينا من واهب كل عطية صالحة.",
+        "translation_quote": "إن واهب كل عطية صالحة يفيض علينا بالخيرات بوفرة."
+      }
+    ],
+    "findings_complete": true,
+    "passed": true,
+    "score": 98
+  }
+}

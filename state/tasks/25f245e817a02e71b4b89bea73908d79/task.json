@@ -5,7 +5,6 @@
   "autonomous_recovery": false,
   "base_html_sha256": null,
   "base_metadata_sha256": null,
-  "batch": "e1282aa3143f4e5b8da86260bcce5624",
   "campaign": "auto-6d2c6dce4c5f91c1c06dcdf49200bf3063f29e1ff859831c1107407ad24eac27",
   "created_at": "2026-12-04T11:20:40+00:00",
   "events": [
@@ -28,10 +27,45 @@
         },
         "total_tokens": 1991
       }
+    },
+    {
+      "model": "gpt-6-luna",
+      "stage": "review1",
+      "usage": {
+        "completion_tokens": 847,
+        "completion_tokens_details": {
+          "accepted_prediction_tokens": 0,
+          "audio_tokens": 0,
+          "reasoning_tokens": 643,
+          "rejected_prediction_tokens": 0
+        },
+        "prompt_tokens": 2345,
+        "prompt_tokens_details": {
+          "audio_tokens": 0,
+          "cache_write_tokens": 1242,
+          "cached_tokens": 1100
+        },
+        "total_tokens": 3192
+      }
     }
   ],
   "failure_kind": "structured_response",
-  "findings": [],
+  "findings": [
+    {
+      "location": "subtitle; paragraph 1, opening quoted question",
+      "severity": "major",
+      "source_quote": "Subtitle: “Does Jesus Care?” Paragraph: “Does God care?”",
+      "suggested_fix": "Use a German question about caring, such as “Kümmert sich Jesus darum?” in the subtitle and “Kümmert sich Gott darum?” in the paragraph.",
+      "translation_quote": "Subtitle: “Ist Jesus das nicht wichtig?” Paragraph: “Ist Gott das nicht wichtig?”"
+    },
+    {
+      "location": "Paragraph 3",
+      "severity": "minor",
+      "source_quote": "“you do not put rubbish into that kind of furnace”",
+      "suggested_fix": "Make the contrast with rubbish explicit, for example: “Abfall wirft man nicht in einen solchen Ofen.”",
+      "translation_quote": "“solchen Stoff wirft man nicht in einen solchen Ofen”"
+    }
+  ],
   "id": "25f245e817a02e71b4b89bea73908d79",
   "issue_id": "5506718d-515a-46be-9107-b916f8f90710",
   "language": "deu",
@@ -120,11 +154,13 @@
     }
   },
   "protected": false,
+  "quality_score": 92,
   "rejection_reason": "Audit the full candidate against the authoritative English and substantiate each finding",
   "review_attempts": 1,
   "review_model": "gpt-6-luna",
+  "review_model_actual": "gpt-6-luna",
   "source_snapshot": "state/sources/ccd3af11ef29b196810eb50dc6d362c0e20dc5eed2a5c612232ffbbb88cf7dda.json",
-  "stage": "review1",
+  "stage": "correct",
   "stage_budget": {
     "initial_stage": "translate",
     "max_candidate_bytes": 120000,
@@ -138,7 +174,7 @@
     "total_reserved_usd": 0.086249,
     "version": 1
   },
-  "status": "in_batch",
+  "status": "queued",
   "translation_attempts": 1,
   "translation_key": "1544a6661a38bcb7d3c825dcd9d701f333849ec86f6106a810177d0b0c5ad9ef",
   "translation_model_actual": "gpt-6-luna"

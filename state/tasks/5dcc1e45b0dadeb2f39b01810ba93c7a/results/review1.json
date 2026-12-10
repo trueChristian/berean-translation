@@ -1,0 +1,38 @@
+{
+  "provenance": {
+    "model": "gpt-6-luna",
+    "request_id": "8bfd69e3-18df-42af-b75d-001b31685509",
+    "response_id": "chatcmpl-EtMCsLtwbZZX9gPPYHNO7KNfp3EBD",
+    "usage": {
+      "completion_tokens": 649,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 512,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 2514,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 1411,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 3163
+    }
+  },
+  "received_at": "2026-12-10T00:31:42+00:00",
+  "result": {
+    "findings": [
+      {
+        "location": "শেষ অনুচ্ছেদ, উদ্ধৃত শাস্ত্রবাক্য",
+        "severity": "minor",
+        "source_quote": "“Most gladly therefore I will rather glory in my infirmities”",
+        "suggested_fix": "“অতএব, আমি বরং সবচেয়ে আনন্দের সঙ্গে আমার দুর্বলতাগুলোতেই গৌরব করব”",
+        "translation_quote": "“অতএব, আমি বরং আমার দুর্বলতাগুলোর জন্য সবচেয়ে আনন্দের সঙ্গে গৌরব করব”"
+      }
+    ],
+    "findings_complete": true,
+    "passed": true,
+    "score": 98
+  }
+}

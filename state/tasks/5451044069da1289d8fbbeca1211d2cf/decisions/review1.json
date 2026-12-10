@@ -1,0 +1,28 @@
+{
+  "findings": [
+    {
+      "location": "Section 9, paragraph beginning “Later on you see…”",
+      "severity": "major",
+      "source_quote": "“God put some of the same instructions in the Bible written by two different people.”",
+      "suggested_fix": "Replace “בתנ״ך שנכתב בידי שני אנשים שונים” with “בכתבי הקודש שנכתבו בידי שני אנשים שונים” to refer to the Bible, not specifically the Old Testament.",
+      "translation_quote": "“אלוהים כלל חלק מאותן הוראות בתנ״ך שנכתב בידי שני אנשים שונים.”"
+    },
+    {
+      "location": "Section 16, paragraph beginning “Your husband can be won over…”",
+      "severity": "major",
+      "source_quote": "“We soon realized they were professing Christians”",
+      "suggested_fix": "Change “מתיימרות להיות נוצריות” to “הצהירו שהן נוצריות” or “היו נוצריות מוצהרות” to preserve that they professed Christianity, without implying they were pretending.",
+      "translation_quote": "“עד מהרה הבנו שהן מתיימרות להיות נוצריות”"
+    },
+    {
+      "location": "Section 16, paragraph beginning “Your husband can be won over…”",
+      "severity": "major",
+      "source_quote": "“a group of women—all shorn”",
+      "suggested_fix": "Replace “כולן מגולחות ראש” with “כולן קצוצות שיער” or another rendering that conveys their hair was shorn, not that their heads were shaved.",
+      "translation_quote": "“קבוצת נשים—כולן מגולחות ראש”"
+    }
+  ],
+  "outcome": "quality_rejection",
+  "reason": null,
+  "stage": "review1"
+}

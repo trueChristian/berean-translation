@@ -1,0 +1,38 @@
+{
+  "provenance": {
+    "model": "gpt-6-luna",
+    "request_id": "409c9b33-c730-45e1-8245-5ca19387de36",
+    "response_id": "chatcmpl-EtMCLQYgQ7KreT1ZdckeLiywpHMzZ",
+    "usage": {
+      "completion_tokens": 1138,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 1002,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 7191,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 6088,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 8329
+    }
+  },
+  "received_at": "2026-12-10T00:31:39+00:00",
+  "result": {
+    "findings": [
+      {
+        "location": "Second letter, paragraph 3",
+        "severity": "major",
+        "source_quote": "“the only plain church people in Australia”",
+        "suggested_fix": "“호주에서 자신들처럼 ‘plain church’ 전통을 따르는 사람은 자기들뿐이라고 생각했던”처럼 plain church의 특정한 종교 공동체적 의미를 살려 옮기세요.",
+        "translation_quote": "“호주에서 자신들만이 평범한 교회 사람이라고 생각했던”"
+      }
+    ],
+    "findings_complete": true,
+    "passed": false,
+    "score": 93
+  }
+}

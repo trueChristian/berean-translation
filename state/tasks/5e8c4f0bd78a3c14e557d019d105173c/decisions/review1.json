@@ -1,0 +1,21 @@
+{
+  "findings": [
+    {
+      "location": "Final paragraph, closing quotation",
+      "severity": "major",
+      "source_quote": "“We will not hide them from their children, showing to the generations to come the praises of the Lord...”",
+      "suggested_fix": "Replace ״לא נכחד מבניהם, נספר לדור אחרון תהילות יהוה ועוזו, ונפלאותיו אשר עשה״ with ״לא נסתיר זאת מבניהם; נספר לדור הבא על תהילות יהוה, על עוזו ועל נפלאותיו אשר עשה״.",
+      "translation_quote": "״לא נכחד מבניהם, נספר לדור אחרון תהילות יהוה ועוזו, ונפלאותיו אשר עשה״"
+    },
+    {
+      "location": "Paragraph beginning ״בחינוך הצעירים״, sentence on punctuality",
+      "severity": "minor",
+      "source_quote": "“It is something to have punctuality in the observance of two hours each day, enforced from the very dawn of life.”",
+      "suggested_fix": "Replace ״יש ערך גם להקפדה על זמנים קבועים לשעתיים מדי יום, הנלמדת משחר החיים״ with ״יש ערך גם להקפדה על שתי שעות קבועות בכל יום, הנלמדת משחר החיים״.",
+      "translation_quote": "״יש ערך גם להקפדה על זמנים קבועים לשעתיים מדי יום, הנלמדת משחר החיים״"
+    }
+  ],
+  "outcome": "quality_rejection",
+  "reason": null,
+  "stage": "review1"
+}

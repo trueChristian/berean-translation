@@ -1,0 +1,45 @@
+{
+  "provenance": {
+    "model": "gpt-6-luna",
+    "request_id": "8763fe8b-af5f-4ea3-9567-9dd4cac471e4",
+    "response_id": "chatcmpl-EtMCXRZWDkfC3Yov6fAzZie34Ul97",
+    "usage": {
+      "completion_tokens": 953,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 642,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 7999,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 6896,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 8952
+    }
+  },
+  "received_at": "2026-12-10T00:31:48+00:00",
+  "result": {
+    "findings": [
+      {
+        "location": "Avsnittet ”Vi förtröstar på tobak och vapen”, stycket om tobak och vapen",
+        "severity": "major",
+        "source_quote": "They made fortunes with tobacco, and used the guns to quell any problems the Indians might have because they took more of their land to raise more tobacco.",
+        "suggested_fix": "Kolonisatörerna tjänade förmögenheter på tobak och använde vapnen för att kuva eventuella protester från indianerna över att kolonisatörerna tog mer av deras mark för att odla mer tobak.",
+        "translation_quote": "Kolonisatörerna tjänade förmögenheter på tobak och använde vapnen för att kuva eventuella problem som indianerna kunde ställa till med när kolonisatörerna tog mer av deras mark för att odla mer tobak."
+      },
+      {
+        "location": "Avsnittet ”Vi förtröstar på tobak och vapen”, stycket om slavtransporterna",
+        "severity": "minor",
+        "source_quote": "giving them 39 inches of head room, and 13 inches of floor space per person",
+        "suggested_fix": "med 99 centimeter takhöjd och 33 centimeter golvutrymme per person",
+        "translation_quote": "med 99 centimeter takhöjd och 33 centimeter golvyta per person"
+      }
+    ],
+    "findings_complete": true,
+    "passed": false,
+    "score": 93
+  }
+}

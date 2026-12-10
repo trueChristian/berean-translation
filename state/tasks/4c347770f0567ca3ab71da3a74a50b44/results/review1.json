@@ -1,0 +1,45 @@
+{
+  "provenance": {
+    "model": "gpt-6-luna",
+    "request_id": "ebb1b1ce-304a-4535-9c39-39b9941ae8b0",
+    "response_id": "chatcmpl-EtMChSk5n1gbBZ2sGcXjRGP1NqMEi",
+    "usage": {
+      "completion_tokens": 955,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 794,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 8386,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 7283,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 9341
+    }
+  },
+  "received_at": "2026-12-10T00:31:35+00:00",
+  "result": {
+    "findings": [
+      {
+        "location": "Paragraph 2",
+        "severity": "major",
+        "source_quote": "The dwelling is marked as a house of prayer.",
+        "suggested_fix": "Bostaden är märkt som ett bönehus.",
+        "translation_quote": "Bostaden är utmärkt som ett bönehus."
+      },
+      {
+        "location": "Paragraph 6",
+        "severity": "major",
+        "source_quote": "The filial affections are moulded by Family-Worship.",
+        "suggested_fix": "Barnens kärlek till föräldrarna formas av familjeandakten.",
+        "translation_quote": "Barnens vördnadsfulla tillgivenhet formas av familjeandakten."
+      }
+    ],
+    "findings_complete": true,
+    "passed": false,
+    "score": 91
+  }
+}

@@ -1,0 +1,32 @@
+{
+  "received_at": "2026-12-10T00:31:17+00:00",
+  "response": {
+    "content": "{\"findings\":[{\"location\":\"पहला अनुच्छेद, यशायाह 51:3 का उद्धरण; पहले अनुच्छेद का अंतिम वाक्य\",\"severity\":\"minor\",\"source_quote\":\"“For the Lord shall comfort Zion: he will comfort all her waste places”\",\"suggested_fix\":\"उद्धरण में “यहोवा सिय्योन को शान्ति देगा; वह उसके सब उजाड़ स्थानों को शान्ति देगा” को “यहोवा सिय्योन को सांत्वना देगा; वह उसके सब उजाड़ स्थानों को सांत्वना देगा” करें; बाद के वाक्य में “प्रभु शान्ति देंगे” को “प्रभु सांत्वना देंगे” करें।\",\"translation_quote\":\"“क्योंकि यहोवा सिय्योन को शान्ति देगा; वह उसके सब उजाड़ स्थानों को शान्ति देगा” और “जिसे प्रभु शान्ति देंगे”\"}],\"findings_complete\":true,\"passed\":true,\"score\":97}",
+    "content_bytes": 1309,
+    "content_evidence_truncated": false,
+    "content_sha256": "12274de1daa691ebd817e7ae36868cee4c205701fdec0884a50c3130ea252de4",
+    "finish_reason": "stop",
+    "model": "gpt-6-luna",
+    "outcome": "structured_response",
+    "provider_failure": null,
+    "usage": {
+      "completion_tokens": 712,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 487,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 5960,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 4857,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 6672
+    }
+  },
+  "review_attempts": 1,
+  "stage": "review1",
+  "translation_attempts": 1
+}

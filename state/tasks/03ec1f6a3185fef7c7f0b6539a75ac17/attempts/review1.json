@@ -1,0 +1,32 @@
+{
+  "received_at": "2026-12-10T00:31:08+00:00",
+  "response": {
+    "content": "{\"findings\":[{\"location\":\"HTML, paragraph 4\",\"severity\":\"minor\",\"source_quote\":\"any interruption by the will of God\",\"suggested_fix\":\"... کسی بھی تنہائی، اور خدا کی مرضی سے آنے والی کسی بھی رکاوٹ پر قناعت کریں\",\"translation_quote\":\"کسی بھی صحبت، کسی بھی تنہائی، کسی بھی خلل پر قناعت کریں\"},{\"location\":\"HTML, paragraph 4\",\"severity\":\"minor\",\"source_quote\":\"any offering\",\"suggested_fix\":\"کسی بھی نذر\",\"translation_quote\":\"کسی بھی پیشکش\"}],\"findings_complete\":true,\"passed\":true,\"score\":97}",
+    "content_bytes": 609,
+    "content_evidence_truncated": false,
+    "content_sha256": "67d660a1f747dead4f0db802ed50caca478686c60422c4c01710e34f533971f3",
+    "finish_reason": "stop",
+    "model": "gpt-6-luna",
+    "outcome": "structured_response",
+    "provider_failure": null,
+    "usage": {
+      "completion_tokens": 562,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 417,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 2363,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 1260,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 2925
+    }
+  },
+  "review_attempts": 1,
+  "stage": "review1",
+  "translation_attempts": 1
+}

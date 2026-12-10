@@ -1,0 +1,14 @@
+{
+  "findings": [
+    {
+      "location": "Абзац 4",
+      "severity": "minor",
+      "source_quote": "the love that exemplifies your relationship with me",
+      "suggested_fix": "Заменить «ваши отношения» на «твои отношения», чтобы согласовать обращение с «ты» в остальном тексте.",
+      "translation_quote": "любовь, которая отражает ваши отношения со Мной"
+    }
+  ],
+  "outcome": "quality_pass",
+  "reason": null,
+  "stage": "review1"
+}

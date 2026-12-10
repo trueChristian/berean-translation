@@ -1,0 +1,32 @@
+{
+  "received_at": "2026-12-10T00:31:22+00:00",
+  "response": {
+    "content": "{\"findings\":[{\"location\":\"Sam —, paragraph beginning “From that moment everything has been different”\",\"severity\":\"major\",\"source_quote\":\"“If any household be in Christ, it is a new house. Old things are passed away; behold all things are become new.”\",\"suggested_fix\":\"«Если какой-либо дом во Христе, он — новый дом. Прежнее прошло; вот, всё стало новым»\",\"translation_quote\":\"«Если кто во Христе, тот новое творение; древнее прошло, теперь все новое.»\"},{\"location\":\"Sam —, paragraph beginning “My family and I come from the religious group”\",\"severity\":\"minor\",\"source_quote\":\"“stumbling around in my works religion”\",\"suggested_fix\":\"«слепым и спотыкающимся в своей религии, основанной на делах»\",\"translation_quote\":\"«слепым и спотыкающимся в своей религии дел»\"}],\"findings_complete\":true,\"passed\":false,\"score\":94}",
+    "content_bytes": 1058,
+    "content_evidence_truncated": false,
+    "content_sha256": "6de7d022a6dc17422ff21f54650fba1cfc4523795f0b00aaff3e15e67b4d04bc",
+    "finish_reason": "stop",
+    "model": "gpt-6-luna",
+    "outcome": "structured_response",
+    "provider_failure": null,
+    "usage": {
+      "completion_tokens": 848,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 616,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 6343,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 5240,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 7191
+    }
+  },
+  "review_attempts": 1,
+  "stage": "review1",
+  "translation_attempts": 1
+}

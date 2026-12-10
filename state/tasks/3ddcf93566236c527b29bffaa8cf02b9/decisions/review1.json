@@ -1,0 +1,21 @@
+{
+  "findings": [
+    {
+      "location": "Image caption: Mary Dyer monument",
+      "severity": "major",
+      "source_quote": "The Massachusetts Puritans hanged Quakers like Mary Dyer, until the British forced them to stop.",
+      "suggested_fix": "<figcaption>Wapuritani wa Massachusetts waliwanyonga Wakweki kama Mary Dyer, hadi Waingereza walipowalazimisha kuacha.</figcaption>",
+      "translation_quote": "Wapuritani wa Massachusetts waliwata ka Quaker kama Mary Dyer, hadi Waingereza walipowalazimisha kuacha."
+    },
+    {
+      "location": "Paragraph beginning “Waasi walipofanikiwa hatimaye kutwaa mamlaka”",
+      "severity": "major",
+      "source_quote": "Christopher Sauer, Jr., a Brethren minister, was arrested for refusing to swear an oath of allegiance to the State.",
+      "suggested_fix": "Christopher Sauer, Jr., mhudumu wa kanisa la Brethren, alikamatwa kwa kukataa kuapa kiapo cha utii kwa Serikali.",
+      "translation_quote": "Christopher Sauer, Jr., mhudumu wa kanisa la Brethren, alikamatwa kwa kukataa kula kiapo cha utii kwa Serikali."
+    }
+  ],
+  "outcome": "quality_rejection",
+  "reason": null,
+  "stage": "review1"
+}

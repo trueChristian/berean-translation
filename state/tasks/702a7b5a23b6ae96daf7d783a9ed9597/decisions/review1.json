@@ -1,0 +1,14 @@
+{
+  "findings": [
+    {
+      "location": "Paragraph beginning “Daar was ’n droogte in daardie gebied”",
+      "severity": "major",
+      "source_quote": "“It tells us that Elisha was a man of like-passion”",
+      "suggested_fix": "“Dit sê vir ons dat Elisa ’n mens met dieselfde geaardheid as ons was”",
+      "translation_quote": "“Dit sê vir ons dat Elia ’n mens met dieselfde geaardheid as ons was”"
+    }
+  ],
+  "outcome": "quality_rejection",
+  "reason": null,
+  "stage": "review1"
+}

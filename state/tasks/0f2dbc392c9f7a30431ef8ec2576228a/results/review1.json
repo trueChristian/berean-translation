@@ -1,0 +1,38 @@
+{
+  "provenance": {
+    "model": "gpt-6-luna",
+    "request_id": "f98c24b2-7a53-4dbe-a326-87c021526d90",
+    "response_id": "chatcmpl-EtMCKSESKWuWI6TBCdUr27fkhm5Ro",
+    "usage": {
+      "completion_tokens": 908,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 786,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 6620,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 5517,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 7528
+    }
+  },
+  "received_at": "2026-12-10T00:31:13+00:00",
+  "result": {
+    "findings": [
+      {
+        "location": "दूसरा अनुच्छेद",
+        "severity": "major",
+        "source_quote": "God started asking me questions about my dreams for his life.",
+        "suggested_fix": "परमेश्वर ने उसके जीवन के लिए मेरे सपनों के बारे में मुझसे सवाल करने शुरू किए।",
+        "translation_quote": "परमेश्वर ने मेरे जीवन के लिए मेरे सपनों के बारे में मुझसे सवाल करने शुरू किए।"
+      }
+    ],
+    "findings_complete": true,
+    "passed": false,
+    "score": 96
+  }
+}

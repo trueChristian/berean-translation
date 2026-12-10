@@ -1,0 +1,14 @@
+{
+  "findings": [
+    {
+      "location": "Poème, troisième ligne",
+      "severity": "major",
+      "source_quote": "How thou didst drive out the heathen with thy hand, and plantedst them;",
+      "suggested_fix": "Comment tu as chassé les nations par ta main et établi nos pères ;",
+      "translation_quote": "Comment tu as chassé les nations de ta main et les as établies ;"
+    }
+  ],
+  "outcome": "quality_rejection",
+  "reason": null,
+  "stage": "review1"
+}

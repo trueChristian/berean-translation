@@ -1,0 +1,28 @@
+{
+  "findings": [
+    {
+      "location": "Paragraph 2",
+      "severity": "major",
+      "source_quote": "“the gentle virtues of love, meekness, and tender courtesy”",
+      "suggested_fix": "Replace «της ταπεινοφροσύνης» with «της πραότητας» to render “meekness” without changing the virtue named.",
+      "translation_quote": "«τις ήπιες αρετές της αγάπης, της ταπεινοφροσύνης και της τρυφερής ευγένειας»"
+    },
+    {
+      "location": "Paragraph 9",
+      "severity": "major",
+      "source_quote": "“telling disloyalists to sit down quickly and write four score”",
+      "suggested_fix": "Replace «στους άπιστους» with «στους άπιστους προς την πίστη» or another contextually clear rendering of “disloyalists,” so the text does not read as referring to unbelievers.",
+      "translation_quote": "«λέγοντας στους άπιστους να καθίσουν γρήγορα και να γράψουν ογδόντα»"
+    },
+    {
+      "location": "Paragraph 6",
+      "severity": "minor",
+      "source_quote": "“What a world of misery is suggested by that last remark!”",
+      "suggested_fix": "For more idiomatic Greek, replace «Πόσος κόσμος δυστυχίας υπονοείται» with «Πόση δυστυχία υποδηλώνεται».",
+      "translation_quote": "«Πόσος κόσμος δυστυχίας υπονοείται σε αυτή την τελευταία παρατήρηση!»"
+    }
+  ],
+  "outcome": "quality_rejection",
+  "reason": null,
+  "stage": "review1"
+}

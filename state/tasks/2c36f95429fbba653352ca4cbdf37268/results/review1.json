@@ -1,0 +1,38 @@
+{
+  "provenance": {
+    "model": "gpt-6-luna",
+    "request_id": "74913fd3-0c15-498d-910b-bd5cdbc49c39",
+    "response_id": "chatcmpl-EtMCD6Q27Y17lghl8y1jWk63XoYEp",
+    "usage": {
+      "completion_tokens": 1028,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 851,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 7766,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 6663,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 8794
+    }
+  },
+  "received_at": "2026-12-10T00:31:24+00:00",
+  "result": {
+    "findings": [
+      {
+        "location": "Parágrafo sobre a influência da oração familiar nos afetos filiais",
+        "severity": "minor",
+        "source_quote": "A single burst of genuine fatherly anxiety in the midst of ardent intercession, may speak to the child a volume of long-hidden and travailing grief and love.",
+        "suggested_fix": "Uma única manifestação de genuína ansiedade paterna em meio a uma intercessão fervorosa pode transmitir à criança a profundidade de um longo sofrimento e de um amor ocultos.",
+        "translation_quote": "Uma única manifestação de genuína ansiedade paterna em meio a uma intercessão fervorosa pode revelar à criança, em poucas palavras, um longo sofrimento e amor ocultos."
+      }
+    ],
+    "findings_complete": true,
+    "passed": true,
+    "score": 99
+  }
+}

@@ -5,7 +5,6 @@
   "autonomous_recovery": false,
   "base_html_sha256": null,
   "base_metadata_sha256": null,
-  "batch": "e1282aa3143f4e5b8da86260bcce5624",
   "campaign": "auto-6d2c6dce4c5f91c1c06dcdf49200bf3063f29e1ff859831c1107407ad24eac27",
   "created_at": "2026-12-04T11:20:39+00:00",
   "events": [
@@ -28,10 +27,46 @@
         },
         "total_tokens": 8312
       }
+    },
+    {
+      "model": "gpt-6-luna",
+      "stage": "review1",
+      "usage": {
+        "completion_tokens": 1286,
+        "completion_tokens_details": {
+          "accepted_prediction_tokens": 0,
+          "audio_tokens": 0,
+          "reasoning_tokens": 1015,
+          "rejected_prediction_tokens": 0
+        },
+        "prompt_tokens": 8666,
+        "prompt_tokens_details": {
+          "audio_tokens": 0,
+          "cache_write_tokens": 7563,
+          "cached_tokens": 1100
+        },
+        "total_tokens": 9952
+      }
     }
   ],
   "failure_kind": "structured_response",
-  "findings": [],
+  "findings": [
+    {
+      "location": "Paragraph beginning “Det är inspirerande att se att David…”",
+      "severity": "minor",
+      "source_quote": "“some of history’s more recent giant-killers”",
+      "suggested_fix": "Byt ”närliggande jättedödare” mot ”mer sentida jättedödare” för att återge att det handlar om personer från en senare tid.",
+      "translation_quote": "“några av historiens mer närliggande jättedödare”"
+    },
+    {
+      "location": "Bibelscitatet i blockcitatet, meningen som börjar “Då svor Davids män…”",
+      "severity": "minor",
+      "source_quote": "“Then the men of David swear unto him, saying, Thou shalt go no more out with us to battle”",
+      "suggested_fix": "Ändra till ”Då gav Davids män honom sin ed och sade: ’Du får inte längre dra ut i strid med oss’” så att löftet återges naturligt och tydligt på svenska.",
+      "translation_quote": "“Då svor Davids män honom och sade: ’Du får inte längre dra ut i strid med oss”"
+    }
+  ],
+  "finished_at": "2026-12-10T00:31:13+00:00",
   "id": "0f9d6c4f77140fce7134d9302dd155ba",
   "issue_id": "535e096a-7dbd-4c94-9d0b-76b121c8bed1",
   "language": "swe",
@@ -120,9 +155,11 @@
     }
   },
   "protected": false,
+  "quality_score": 96,
   "rejection_reason": "Audit the full candidate against the authoritative English and substantiate each finding",
   "review_attempts": 1,
   "review_model": "gpt-6-luna",
+  "review_model_actual": "gpt-6-luna",
   "source_snapshot": "state/sources/04bda0aa005a363a450f407cf0ec6a79bfa282da8a79669855cb25a68f724471.json",
   "stage": "review1",
   "stage_budget": {
@@ -138,7 +175,7 @@
     "total_reserved_usd": 0.090179,
     "version": 1
   },
-  "status": "in_batch",
+  "status": "complete",
   "translation_attempts": 1,
   "translation_key": "8477e0ba0f9cc5c70e93b760448e10115fcc2a74f054ef0bca1a578b3e716f53",
   "translation_model_actual": "gpt-6-luna"

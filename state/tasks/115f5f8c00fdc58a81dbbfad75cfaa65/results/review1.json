@@ -1,0 +1,45 @@
+{
+  "provenance": {
+    "model": "gpt-6-luna",
+    "request_id": "85738423-8d29-48bd-b2c4-bbe425819671",
+    "response_id": "chatcmpl-EtMC3AuNZd1lIBHjdrNO54hJV3tZT",
+    "usage": {
+      "completion_tokens": 807,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 560,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 4603,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 3500,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 5410
+    }
+  },
+  "received_at": "2026-12-10T00:31:14+00:00",
+  "result": {
+    "findings": [
+      {
+        "location": "HTML, paragraph beginning «La oss igjen være svært varsomme»",
+        "severity": "major",
+        "source_quote": "“‘Lovers of pleasure’ is an endtime characteristic”",
+        "suggested_fix": "Change «Elskere av lyst» to «De som elsker nytelse» or «nytelsessyke» to convey pleasure-seeking rather than sexual lust.",
+        "translation_quote": "«Elskere av lyst» er et kjennetegn på endetiden"
+      },
+      {
+        "location": "HTML, paragraph beginning «Da David satte arken»",
+        "severity": "major",
+        "source_quote": "“When God made the breach upon Uzzah that he dies before the Lord”",
+        "suggested_fix": "Replace «slo en åpning gjennom Ussa» with wording that says God struck Ussa, causing him to die, for example: «Da Gud slo Ussa, slik at han døde for Herrens åsyn».",
+        "translation_quote": "Da Gud slo en åpning gjennom Ussa, slik at han døde for Herrens åsyn"
+      }
+    ],
+    "findings_complete": true,
+    "passed": false,
+    "score": 92
+  }
+}

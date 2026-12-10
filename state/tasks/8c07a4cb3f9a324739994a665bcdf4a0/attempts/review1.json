@@ -1,0 +1,32 @@
+{
+  "received_at": "2026-12-10T00:32:01+00:00",
+  "response": {
+    "content": "{\"findings\":[{\"location\":\"כותרת השיר The Planter\",\"severity\":\"minor\",\"source_quote\":\"The Planter\",\"suggested_fix\":\"הנוטע\",\"translation_quote\":\"הזורע\"}],\"findings_complete\":true,\"passed\":true,\"score\":99}",
+    "content_bytes": 221,
+    "content_evidence_truncated": false,
+    "content_sha256": "179ca1bace4945d05c6445ed29bc41893c80382980802252bd7a151d07ee85f1",
+    "finish_reason": "stop",
+    "model": "gpt-6-luna",
+    "outcome": "structured_response",
+    "provider_failure": null,
+    "usage": {
+      "completion_tokens": 734,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 658,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 6738,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 5635,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 7472
+    }
+  },
+  "review_attempts": 1,
+  "stage": "review1",
+  "translation_attempts": 1
+}

@@ -1,0 +1,38 @@
+{
+  "provenance": {
+    "model": "gpt-6-luna",
+    "request_id": "eb24d94d-9697-41a2-a592-8127df893767",
+    "response_id": "chatcmpl-EtMDYZfijI4YDPpBQyag6RKIYFep5",
+    "usage": {
+      "completion_tokens": 1055,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 894,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 8333,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 7230,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 9388
+    }
+  },
+  "received_at": "2026-12-10T00:31:59+00:00",
+  "result": {
+    "findings": [
+      {
+        "location": "פסקאות 1–2",
+        "severity": "minor",
+        "source_quote": "“a Christ-like response to the child”; “It is a Christ-like attitude”",
+        "suggested_fix": "החליפו בשני המקומות את „דמוית־משיח” בניסוח המבהיר שמדובר בדבר הדומה לישו, למשל „תגובה הדומה לזו של ישו” ו„גישה הדומה לזו של ישו”.",
+        "translation_quote": "„תגובה דמוית־משיח לילד”; „זו גישה דמוית־משיח”"
+      }
+    ],
+    "findings_complete": true,
+    "passed": true,
+    "score": 98
+  }
+}

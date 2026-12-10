@@ -1,0 +1,38 @@
+{
+  "provenance": {
+    "model": "gpt-6-luna",
+    "request_id": "bdaebe67-0914-455e-9fc8-84b122cb7e1e",
+    "response_id": "chatcmpl-EtMCZYosYWan4ZDJcaUxzfs2nFNSg",
+    "usage": {
+      "completion_tokens": 930,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 809,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 2994,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 1891,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 3924
+    }
+  },
+  "received_at": "2026-12-10T00:31:47+00:00",
+  "result": {
+    "findings": [
+      {
+        "location": "HTML paragraph 1",
+        "severity": "major",
+        "source_quote": "“and the very righteous must have a trial for it”",
+        "suggested_fix": "Change “die baie regverdiges” to “selfs die regverdiges” to convey that even the righteous must undergo trial.",
+        "translation_quote": "“en dat selfs die baie regverdiges ’n beproewing sal moet deurstaan”"
+      }
+    ],
+    "findings_complete": true,
+    "passed": false,
+    "score": 94
+  }
+}

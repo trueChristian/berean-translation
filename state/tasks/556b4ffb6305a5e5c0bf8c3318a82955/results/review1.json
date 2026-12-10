@@ -1,0 +1,38 @@
+{
+  "provenance": {
+    "model": "gpt-6-luna",
+    "request_id": "0f859055-d913-419a-b15c-7f4b04a84a21",
+    "response_id": "chatcmpl-EtMCOnTNSRJaBT3sJW7Z8f7DWPu4N",
+    "usage": {
+      "completion_tokens": 664,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 497,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 3065,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 1962,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 3729
+    }
+  },
+  "received_at": "2026-12-10T00:31:38+00:00",
+  "result": {
+    "findings": [
+      {
+        "location": "Paragraf 3, kalimat tentang hal-hal yang darinya Kristus menyelamatkan orang",
+        "severity": "major",
+        "source_quote": "“your sinful lusts, your worldly affections, and vain conversations”",
+        "suggested_fix": "Ganti “percakapanmu yang sia-sia” dengan “perilakumu yang sia-sia” atau “cara hidupmu yang sia-sia” agar “conversations” menyampaikan makna lama “conduct” (tingkah laku).",
+        "translation_quote": "“hawa nafsumu yang berdosa, kecintaanmu pada dunia, dan percakapanmu yang sia-sia”"
+      }
+    ],
+    "findings_complete": true,
+    "passed": false,
+    "score": 94
+  }
+}

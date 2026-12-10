@@ -1,0 +1,32 @@
+{
+  "received_at": "2026-12-10T00:31:46+00:00",
+  "response": {
+    "content": "{\"findings\":[{\"location\":\"دوسرا بند، تیسری سطر\",\"severity\":\"major\",\"source_quote\":\"Of endless love for everyone,\",\"suggested_fix\":\"سب کے لیے بے پایاں محبت کی خبر،\",\"translation_quote\":\"سب کے لیے بے پایاں محبت کی،\"}],\"findings_complete\":true,\"passed\":false,\"score\":93}",
+    "content_bytes": 329,
+    "content_evidence_truncated": false,
+    "content_sha256": "f42ff5db5d70baf3838e66abd9104fe900bdab818b904e35e9eaf01b0d305e2c",
+    "finish_reason": "stop",
+    "model": "gpt-6-luna",
+    "outcome": "structured_response",
+    "provider_failure": null,
+    "usage": {
+      "completion_tokens": 493,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 405,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 2566,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 1463,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 3059
+    }
+  },
+  "review_attempts": 1,
+  "stage": "review1",
+  "translation_attempts": 1
+}

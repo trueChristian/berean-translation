@@ -1,0 +1,14 @@
+{
+  "findings": [
+    {
+      "location": "Article, paragraph beginning « Une déclaration officielle publiée par le congrès »",
+      "severity": "major",
+      "source_quote": "“No one religion can irradiate another,” it said",
+      "suggested_fix": "Remplacer « Aucune religion ne peut en éliminer une autre » par « Aucune religion ne peut en éclairer une autre » afin de préserver le sens de « irradiate » dans cette citation.",
+      "translation_quote": "« Aucune religion ne peut en éliminer une autre »"
+    }
+  ],
+  "outcome": "quality_rejection",
+  "reason": null,
+  "stage": "review1"
+}

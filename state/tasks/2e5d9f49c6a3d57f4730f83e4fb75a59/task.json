@@ -5,7 +5,6 @@
   "autonomous_recovery": false,
   "base_html_sha256": null,
   "base_metadata_sha256": null,
-  "batch": "e1282aa3143f4e5b8da86260bcce5624",
   "campaign": "auto-6d2c6dce4c5f91c1c06dcdf49200bf3063f29e1ff859831c1107407ad24eac27",
   "created_at": "2026-12-04T11:20:38+00:00",
   "events": [
@@ -28,10 +27,52 @@
         },
         "total_tokens": 2874
       }
+    },
+    {
+      "model": "gpt-6-luna",
+      "stage": "review1",
+      "usage": {
+        "completion_tokens": 1057,
+        "completion_tokens_details": {
+          "accepted_prediction_tokens": 0,
+          "audio_tokens": 0,
+          "reasoning_tokens": 707,
+          "rejected_prediction_tokens": 0
+        },
+        "prompt_tokens": 3098,
+        "prompt_tokens_details": {
+          "audio_tokens": 0,
+          "cache_write_tokens": 1995,
+          "cached_tokens": 1100
+        },
+        "total_tokens": 4155
+      }
     }
   ],
   "failure_kind": "structured_response",
-  "findings": [],
+  "findings": [
+    {
+      "location": "HTML, paragraph beginning “Mercies in rich abundance”",
+      "severity": "major",
+      "source_quote": "“covering with a cloak of charity the austerity and coldness of those who have not yet learned…”",
+      "suggested_fix": "Replace “ובהתכסות בגלימת הצדקה כלפי הקשיחות והקרירות של מי שטרם למדו” with “ונכסה בגלימת חסד את הקשיחות והקרירות של מי שטרם למדו” so the people’s coldness, rather than the speaker, is covered.",
+      "translation_quote": "“ובהתכסות בגלימת הצדקה כלפי הקשיחות והקרירות של מי שטרם למדו”"
+    },
+    {
+      "location": "HTML, first paragraph",
+      "severity": "minor",
+      "source_quote": "“adds grace to his profession of religion”",
+      "suggested_fix": "Replace “מוסיפה חן למקצוע אמונתו” with “מוסיפה חן להצהרת אמונתו” to convey religious profession rather than an occupation.",
+      "translation_quote": "“מוסיפה חן למקצוע אמונתו”"
+    },
+    {
+      "location": "HTML, second paragraph",
+      "severity": "minor",
+      "source_quote": "“through the self-denial he manifests”",
+      "suggested_fix": "Replace “בזכות ההכחשה העצמית שהוא מפגין” with “בזכות הוויתור העצמי שהוא מפגין” for the sense of self-denial.",
+      "translation_quote": "“בזכות ההכחשה העצמית שהוא מפגין”"
+    }
+  ],
   "id": "2e5d9f49c6a3d57f4730f83e4fb75a59",
   "issue_id": "52c67fc6-2d91-51a3-ae55-c8134ad2ed53",
   "language": "heb",
@@ -120,11 +161,13 @@
     }
   },
   "protected": false,
+  "quality_score": 93,
   "rejection_reason": "Audit the full candidate against the authoritative English and substantiate each finding",
   "review_attempts": 1,
   "review_model": "gpt-6-luna",
+  "review_model_actual": "gpt-6-luna",
   "source_snapshot": "state/sources/b6093fcb279db32783a0f88352e8874cd95d052c547862075982cc6c96b90956.json",
-  "stage": "review1",
+  "stage": "correct",
   "stage_budget": {
     "initial_stage": "translate",
     "max_candidate_bytes": 120000,
@@ -138,7 +181,7 @@
     "total_reserved_usd": 0.08672,
     "version": 1
   },
-  "status": "in_batch",
+  "status": "queued",
   "translation_attempts": 1,
   "translation_key": "7d1c48ec1df50d04469e2880072006147e26f1181314449517c21270d318fbf2",
   "translation_model_actual": "gpt-6-luna"

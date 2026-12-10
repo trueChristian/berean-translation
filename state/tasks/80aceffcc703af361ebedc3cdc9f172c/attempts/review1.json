@@ -1,0 +1,32 @@
+{
+  "received_at": "2026-12-10T00:31:57+00:00",
+  "response": {
+    "content": "{\"findings\":[{\"location\":\"HTML, primer párrafo\",\"severity\":\"major\",\"source_quote\":\"The Lord Jesus asked God three times in the garden of Gethsemane until His prayer was heard-at which point He stopped.\",\"suggested_fix\":\"El Señor Jesús oró a Dios tres veces en el huerto de Getsemaní hasta que Dios escuchó su oración; entonces dejó de orar.\",\"translation_quote\":\"El Señor Jesús le pidió a Dios tres veces en el huerto de Getsemaní que escuchara su oración, y entonces dejó de orar.\"}],\"findings_complete\":true,\"passed\":false,\"score\":92}",
+    "content_bytes": 550,
+    "content_evidence_truncated": false,
+    "content_sha256": "fa7685c59381714ff7535e711f8ead8f1e165eb6f6753ac32fac27b0c9a38e7b",
+    "finish_reason": "stop",
+    "model": "gpt-6-luna",
+    "outcome": "structured_response",
+    "provider_failure": null,
+    "usage": {
+      "completion_tokens": 489,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 344,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 4662,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 3559,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 5151
+    }
+  },
+  "review_attempts": 1,
+  "stage": "review1",
+  "translation_attempts": 1
+}

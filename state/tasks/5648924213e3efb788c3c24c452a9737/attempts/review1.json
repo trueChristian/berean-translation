@@ -1,0 +1,32 @@
+{
+  "received_at": "2026-12-10T00:31:38+00:00",
+  "response": {
+    "content": "{\"findings\":[{\"location\":\"حوصلہ شکنی کی مشکل؛ اختتامیہ کا آخری پیراگراف\",\"severity\":\"major\",\"source_quote\":\"“Feelings, slothfulness, and unbelief greatly get in the way.” / “strongholds of unbelief, walking by feelings, discouragement, and distractions”\",\"suggested_fix\":\"دونوں مقامات پر «بے ایمانی» کی جگہ «عدمِ ایمان» یا «بے اعتقادی» استعمال کریں، تاکہ اصل کے «unbelief» کا مفہوم برقرار رہے۔\",\"translation_quote\":\"«جذبات، سستی اور بے ایمانی بہت بڑی رکاوٹ بنتے ہیں۔» / «بے ایمانی، احساسات کے مطابق چلنے، حوصلہ شکنی اور توجہ بٹانے والی چیزوں کے مضبوط قلعے»\"}],\"findings_complete\":true,\"passed\":false,\"score\":94}",
+    "content_bytes": 862,
+    "content_evidence_truncated": false,
+    "content_sha256": "4c73b1407fcd1706103db4cd064a23bb013524480352ffe2d677e60e3e6b3c70",
+    "finish_reason": "stop",
+    "model": "gpt-6-luna",
+    "outcome": "structured_response",
+    "provider_failure": null,
+    "usage": {
+      "completion_tokens": 864,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 653,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 9713,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 8610,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 10577
+    }
+  },
+  "review_attempts": 1,
+  "stage": "review1",
+  "translation_attempts": 1
+}

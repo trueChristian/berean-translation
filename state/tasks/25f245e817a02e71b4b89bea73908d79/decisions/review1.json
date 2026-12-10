@@ -1,0 +1,21 @@
+{
+  "findings": [
+    {
+      "location": "subtitle; paragraph 1, opening quoted question",
+      "severity": "major",
+      "source_quote": "Subtitle: “Does Jesus Care?” Paragraph: “Does God care?”",
+      "suggested_fix": "Use a German question about caring, such as “Kümmert sich Jesus darum?” in the subtitle and “Kümmert sich Gott darum?” in the paragraph.",
+      "translation_quote": "Subtitle: “Ist Jesus das nicht wichtig?” Paragraph: “Ist Gott das nicht wichtig?”"
+    },
+    {
+      "location": "Paragraph 3",
+      "severity": "minor",
+      "source_quote": "“you do not put rubbish into that kind of furnace”",
+      "suggested_fix": "Make the contrast with rubbish explicit, for example: “Abfall wirft man nicht in einen solchen Ofen.”",
+      "translation_quote": "“solchen Stoff wirft man nicht in einen solchen Ofen”"
+    }
+  ],
+  "outcome": "quality_rejection",
+  "reason": null,
+  "stage": "review1"
+}

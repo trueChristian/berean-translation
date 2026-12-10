@@ -1,0 +1,38 @@
+{
+  "provenance": {
+    "model": "gpt-6-luna",
+    "request_id": "0d312c79-5a2c-48bc-9e9d-b83403edfa8e",
+    "response_id": "chatcmpl-EtMD4TTk9O9cuoS98I6GYOaQqqvMs",
+    "usage": {
+      "completion_tokens": 783,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 658,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 5280,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 4177,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 6063
+    }
+  },
+  "received_at": "2026-12-10T00:31:43+00:00",
+  "result": {
+    "findings": [
+      {
+        "location": "HTML paragraph 4",
+        "severity": "minor",
+        "source_quote": "The top of it was covered with the blood of the animals along with the dead baby chicken.",
+        "suggested_fix": "החלק העליון שלו היה מכוסה בדם החיות ובאפרוח המת.",
+        "translation_quote": "חלקו העליון היה מכוסה בדם החיות, ולצדם הונח האפרוח המת."
+      }
+    ],
+    "findings_complete": true,
+    "passed": true,
+    "score": 99
+  }
+}

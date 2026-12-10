@@ -1,0 +1,14 @@
+{
+  "findings": [
+    {
+      "location": "চতুর্থ অনুচ্ছেদ",
+      "severity": "major",
+      "source_quote": "J’s mother shared with me that J had been molested by her boyfriend.",
+      "suggested_fix": "জে-র মা আমাকে জানালেন যে জে তার প্রেমিকের দ্বারা যৌন নির্যাতনের শিকার হয়েছে।",
+      "translation_quote": "জে-র মা আমাকে জানালেন যে জে তার মায়ের প্রেমিকের দ্বারা যৌন নির্যাতনের শিকার হয়েছে।"
+    }
+  ],
+  "outcome": "quality_rejection",
+  "reason": null,
+  "stage": "review1"
+}

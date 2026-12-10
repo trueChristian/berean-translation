@@ -1,0 +1,45 @@
+{
+  "provenance": {
+    "model": "gpt-6-luna",
+    "request_id": "449875f8-b66c-4472-9689-4c038889e0a6",
+    "response_id": "chatcmpl-EtMByei0JTO7A7XJczDYPPwVcuxxG",
+    "usage": {
+      "completion_tokens": 1188,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 913,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 8658,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 7555,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 9846
+    }
+  },
+  "received_at": "2026-12-10T00:31:31+00:00",
+  "result": {
+    "findings": [
+      {
+        "location": "Title; paragraph 2; paragraph beginning «Da disse nye kjempene dukket opp»",
+        "severity": "major",
+        "source_quote": "“GIANT KILLERS”; “David—The Giant Killer”; “their old giant-killer”",
+        "suggested_fix": "Use «KJEMPEBEKJEMPERE» in the title and «kjempebekjemperen» for the recurring epithet, e.g. «David—<em>kjempebekjemperen.</em>» and «sin gamle kjempebekjemper».",
+        "translation_quote": "«KJEMPEBANERE»; «David—<em>kjempebaneren.</em>»; «sin gamle kjempebaner»"
+      },
+      {
+        "location": "Biblical quotation, sentence beginning «Da sverget Davids menn»",
+        "severity": "minor",
+        "source_quote": "“Then the men of David swear unto him”",
+        "suggested_fix": "Replace «Da sverget Davids menn på ham» with «Da avla Davids menn en ed overfor ham».",
+        "translation_quote": "«Da sverget Davids menn på ham»"
+      }
+    ],
+    "findings_complete": true,
+    "passed": false,
+    "score": 93
+  }
+}

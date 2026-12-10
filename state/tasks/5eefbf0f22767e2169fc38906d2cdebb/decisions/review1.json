@@ -1,0 +1,21 @@
+{
+  "findings": [
+    {
+      "location": "§ Trust, or suffer?, paragraph 1",
+      "severity": "major",
+      "source_quote": "“A virtual tar and feathering may occur.”",
+      "suggested_fix": "“Pode ocorrer uma aplicação simbólica de piche e penas.”",
+      "translation_quote": "“Pode ocorrer um linchamento simbólico.”"
+    },
+    {
+      "location": "§ Trust, or suffer?, paragraph 1",
+      "severity": "major",
+      "source_quote": "“the kingdom of God is not to mix church and state.”",
+      "suggested_fix": "“o reino de Deus não deve se misturar com a Igreja e o Estado.”",
+      "translation_quote": "“não se deve misturar o reino de Deus com a Igreja e o Estado.”"
+    }
+  ],
+  "outcome": "quality_rejection",
+  "reason": null,
+  "stage": "review1"
+}

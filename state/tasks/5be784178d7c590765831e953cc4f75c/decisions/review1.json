@@ -1,0 +1,21 @@
+{
+  "findings": [
+    {
+      "location": "Paragraph 3, John Wesley quotation",
+      "severity": "major",
+      "source_quote": "“I am with a church whose conversation is in heaven”",
+      "suggested_fix": "«Βρίσκομαι με μια εκκλησία της οποίας η ζωή και η πολιτεία είναι προσανατολισμένες στον ουρανό»",
+      "translation_quote": "«Βρίσκομαι με μια εκκλησία της οποίας η συναναστροφή είναι στους ουρανούς»"
+    },
+    {
+      "location": "Paragraph 3",
+      "severity": "minor",
+      "source_quote": "“After they had for a couple of years been having their nightly fellowship meetings”",
+      "suggested_fix": "«Αφού επί δύο περίπου χρόνια πραγματοποιούσαν τις βραδινές συναθροίσεις κοινωνίας τους»",
+      "translation_quote": "«Αφού επί μερικά χρόνια πραγματοποιούσαν τις βραδινές συναθροίσεις κοινωνίας τους»"
+    }
+  ],
+  "outcome": "quality_rejection",
+  "reason": null,
+  "stage": "review1"
+}

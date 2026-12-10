@@ -1,0 +1,32 @@
+{
+  "received_at": "2026-12-10T00:31:51+00:00",
+  "response": {
+    "content": "{\"findings\":[{\"location\":\"Paragraph 7, final sentence\",\"severity\":\"major\",\"source_quote\":\"since “herein is God glorified, that you bear much fruit.”\",\"suggested_fix\":\"sebab “dalam hal inilah Allah dipermuliakan, yaitu jika kamu berbuah banyak.”\",\"translation_quote\":\"sebab “dalam hal inilah Bapa-Ku dipermuliakan, yaitu jika kamu berbuah banyak.”\"}],\"findings_complete\":true,\"passed\":false,\"score\":93}",
+    "content_bytes": 413,
+    "content_evidence_truncated": false,
+    "content_sha256": "f354f14e00374286642835de78ec644cbb8fe42587af44ada2cb1e346cb68d08",
+    "finish_reason": "stop",
+    "model": "gpt-6-luna",
+    "outcome": "structured_response",
+    "provider_failure": null,
+    "usage": {
+      "completion_tokens": 986,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 862,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 5609,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 4506,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 6595
+    }
+  },
+  "review_attempts": 1,
+  "stage": "review1",
+  "translation_attempts": 1
+}

@@ -1,0 +1,45 @@
+{
+  "provenance": {
+    "model": "gpt-6-luna",
+    "request_id": "10e327c4-fc27-4e15-9142-c7637266959d",
+    "response_id": "chatcmpl-EtMCmCwQsnWe5sUeP5g3YcGDa7Q5o",
+    "usage": {
+      "completion_tokens": 1028,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 776,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 9033,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 7930,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 10061
+    }
+  },
+  "received_at": "2026-12-10T00:31:23+00:00",
+  "result": {
+    "findings": [
+      {
+        "location": "Παράγραφος «Η εκκλησία έχει οδηγηθεί στην αιχμαλωσία»",
+        "severity": "minor",
+        "source_quote": "The people name the name of Christ and live like the world lives.",
+        "suggested_fix": "Οι άνθρωποι ομολογούν το όνομα του Χριστού και ζουν όπως ζει ο κόσμος.",
+        "translation_quote": "Οι άνθρωποι ονομάζονται με το όνομα του Χριστού και ζουν όπως ζει ο κόσμος."
+      },
+      {
+        "location": "Παράγραφος «Ο Θεός εργάζεται πάντα για την αποκατάσταση»",
+        "severity": "minor",
+        "source_quote": "He broods over peoples searching for those who will walk uprightly before Him.",
+        "suggested_fix": "Αγωνιά για τους λαούς, αναζητώντας εκείνους που θα περπατούν με ευθύτητα ενώπιόν Του.",
+        "translation_quote": "Στοχάζεται πάνω στους λαούς, αναζητώντας εκείνους που θα περπατούν ευθύτητα ενώπιόν Του."
+      }
+    ],
+    "findings_complete": true,
+    "passed": true,
+    "score": 97
+  }
+}

@@ -1,0 +1,21 @@
+{
+  "findings": [
+    {
+      "location": "List item “Juvenile Temperance Society”",
+      "severity": "major",
+      "source_quote": "They will find a way to be “doers and not hearers only.”",
+      "suggested_fix": "They will find a way to be «άνθρωποι που πράττουν και όχι μόνο ακούν».",
+      "translation_quote": "Θα βρουν τρόπο να γίνουν «εκτελεστές και όχι μόνο ακροατές»."
+    },
+    {
+      "location": "Heading and paragraph of “Letters to the Editor”",
+      "severity": "major",
+      "source_quote": "Letters to the Editor ... write to the editors ... a letter to the editor.",
+      "suggested_fix": "Change the heading to «Επιστολές προς τον συντάκτη» and replace both instances of «διευθυντή/διευθυντές» in the paragraph with «συντάκτη/συντάκτες».",
+      "translation_quote": "Επιστολές στον διευθυντή ... έγραφε στους διευθυντές ... σε μια επιστολή προς τον διευθυντή."
+    }
+  ],
+  "outcome": "quality_rejection",
+  "reason": null,
+  "stage": "review1"
+}

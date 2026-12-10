@@ -1,0 +1,32 @@
+{
+  "received_at": "2026-12-10T00:31:07+00:00",
+  "response": {
+    "content": "{\"findings\":[{\"location\":\"Second paragraph of J.H. Hunter quotation\",\"severity\":\"minor\",\"source_quote\":\"“Let us take heed to our blundering feet”\",\"suggested_fix\":\"«Badiamo ai nostri passi maldestri»\",\"translation_quote\":\"«Badimo ai nostri passi maldestri»\"},{\"location\":\"Poem “Come il ramoscello”\",\"severity\":\"minor\",\"source_quote\":\"“Their weapons dulled with bitter rust.”\",\"suggested_fix\":\"«le loro armi si sono smussate, corrose da una ruggine amara.»\",\"translation_quote\":\"«le loro armi si sono smussate, corrose da un amaro ruggine.»\"},{\"location\":\"First paragraph of J.H. Hunter quotation\",\"severity\":\"minor\",\"source_quote\":\"“I saw a barricade erected on the sidewalk around a newly-laid piece of cement”\",\"suggested_fix\":\"«ho visto una barriera eretta sul marciapiede attorno a un tratto di cemento appena posato»\",\"translation_quote\":\"«ho visto un recinto eretto sul marciapiede attorno a un tratto di cemento appena posato»\"}],\"findings_complete\":true,\"passed\":true,\"score\":98}",
+    "content_bytes": 1015,
+    "content_evidence_truncated": false,
+    "content_sha256": "3b7a13dc1de3b1910062fbeb0282a5bc6257eea10a946bf05e1dfa9807ac2d34",
+    "finish_reason": "stop",
+    "model": "gpt-6-luna",
+    "outcome": "structured_response",
+    "provider_failure": null,
+    "usage": {
+      "completion_tokens": 1169,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 892,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 6673,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 5570,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 7842
+    }
+  },
+  "review_attempts": 1,
+  "stage": "review1",
+  "translation_attempts": 1
+}

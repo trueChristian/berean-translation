@@ -1,0 +1,14 @@
+{
+  "findings": [
+    {
+      "location": "Bijbelcitaat, 2 Samuël 21:17",
+      "severity": "minor",
+      "source_quote": "“Then the men of David swear unto him, saying,”",
+      "suggested_fix": "“Toen zwoeren Davids mannen hem: ‘U mag niet meer met ons ten strijde trekken, opdat u de lamp van Israël niet dooft.’”",
+      "translation_quote": "“Toen zeiden Davids mannen tegen hem: ‘U mag niet meer met ons ten strijde trekken, opdat u de lamp van Israël niet dooft.’”"
+    }
+  ],
+  "outcome": "quality_pass",
+  "reason": null,
+  "stage": "review1"
+}

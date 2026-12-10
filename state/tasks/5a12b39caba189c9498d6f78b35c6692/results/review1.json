@@ -1,0 +1,38 @@
+{
+  "provenance": {
+    "model": "gpt-6-luna",
+    "request_id": "95d7bee5-18dc-4b82-a445-83a371897c8d",
+    "response_id": "chatcmpl-EtMCOyGhJh0EW3cJtiZsyMgNQRilO",
+    "usage": {
+      "completion_tokens": 653,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 571,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 2875,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 1772,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 3528
+    }
+  },
+  "received_at": "2026-12-10T00:31:40+00:00",
+  "result": {
+    "findings": [
+      {
+        "location": "title",
+        "severity": "minor",
+        "source_quote": "Waste or Wealth?",
+        "suggested_fix": "«Пустая трата или богатство?»",
+        "translation_quote": "Потеря или богатство?"
+      }
+    ],
+    "findings_complete": true,
+    "passed": true,
+    "score": 98
+  }
+}

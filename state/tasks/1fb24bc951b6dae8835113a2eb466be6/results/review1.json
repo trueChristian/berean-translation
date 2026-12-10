@@ -1,0 +1,38 @@
+{
+  "provenance": {
+    "model": "gpt-6-luna",
+    "request_id": "0f202670-a86e-4683-9b75-c368db798beb",
+    "response_id": "chatcmpl-EtMByr7ascCXK8oND6kkaZ0C9ECgm",
+    "usage": {
+      "completion_tokens": 803,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 666,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 11569,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 10466,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 12372
+    }
+  },
+  "received_at": "2026-12-10T00:31:19+00:00",
+  "result": {
+    "findings": [
+      {
+        "location": "Alinea die begint met “Amen.”",
+        "severity": "major",
+        "source_quote": "When we have visitors in our assembly, should we refrain out of deference to them? No.",
+        "suggested_fix": "Wanneer er bezoekers bij onze samenkomst zijn, moeten we ons dan uit respect voor hen ervan onthouden de heilige kus te geven? Nee.",
+        "translation_quote": "Moeten we ons bezoek onthouden wanneer er gasten in onze samenkomst zijn, uit respect voor hen? Nee."
+      }
+    ],
+    "findings_complete": true,
+    "passed": false,
+    "score": 93
+  }
+}

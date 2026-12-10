@@ -1,0 +1,32 @@
+{
+  "received_at": "2026-12-10T00:32:00+00:00",
+  "response": {
+    "content": "{\"findings\":[{\"location\":\"پہلا پیراگراف، تصویرِ جنگِ یونین کے مقصد کی وضاحت\",\"severity\":\"minor\",\"source_quote\":\"the cause of the Union appealed to the youthful Moody very strongly\",\"suggested_fix\":\"اتحاد کی فوج کے مقصد نے نوجوان موڈی کو بہت زیادہ متاثر کیا\",\"translation_quote\":\"اتحاد کا مقصد نوجوان موڈی کو بہت زیادہ اپیل کرتا تھا\"},{\"location\":\"واعظ کے اقتباس میں، تخت پر ساتھ بیٹھنے کا وعدہ\",\"severity\":\"minor\",\"source_quote\":\"Yes, I will give him to sit with me on my throne.\",\"suggested_fix\":\"ہاں، میں اُسے اپنے تخت پر اپنے ساتھ بٹھاؤں گا۔\",\"translation_quote\":\"ہاں، میں اُسے اپنے تخت پر میرے ساتھ بیٹھنے کا موقع دوں گا۔\"}],\"findings_complete\":true,\"passed\":true,\"score\":97}",
+    "content_bytes": 928,
+    "content_evidence_truncated": false,
+    "content_sha256": "bd306ef295c9c1a345f29bb7bc846d3f584e80d1245968101702608fe2f907af",
+    "finish_reason": "stop",
+    "model": "gpt-6-luna",
+    "outcome": "structured_response",
+    "provider_failure": null,
+    "usage": {
+      "completion_tokens": 822,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 619,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 4227,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 3124,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 5049
+    }
+  },
+  "review_attempts": 1,
+  "stage": "review1",
+  "translation_attempts": 1
+}

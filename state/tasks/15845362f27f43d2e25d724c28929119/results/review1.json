@@ -1,0 +1,45 @@
+{
+  "provenance": {
+    "model": "gpt-6-luna",
+    "request_id": "3758714f-3072-46d0-831c-5f11cb81ac4d",
+    "response_id": "chatcmpl-EtMBxSir6N29f8oVeJKoIeinG9mw6",
+    "usage": {
+      "completion_tokens": 889,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 710,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 5248,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 4145,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 6137
+    }
+  },
+  "received_at": "2026-12-10T00:31:15+00:00",
+  "result": {
+    "findings": [
+      {
+        "location": "Second image alt text",
+        "severity": "minor",
+        "source_quote": "Charity African Missions logo.",
+        "suggested_fix": "شعار Charity African Missions.",
+        "translation_quote": "شعار بعثات المحبة المسيحية الأفريقية."
+      },
+      {
+        "location": "Final paragraph",
+        "severity": "minor",
+        "source_quote": "to see and hear a blind man who knew not God, preach a powerful sermon of salvation",
+        "suggested_fix": "إن رؤية رجل أعمى لم يكن يعرف الله وسماعه يعظ بعظة قوية عن الخلاص يجعل قلبي يترنم.",
+        "translation_quote": "رؤية رجل أعمى لم يكن يعرف الله وسماع وعظه بعظة قوية عن الخلاص يجعل قلبي يترنم."
+      }
+    ],
+    "findings_complete": true,
+    "passed": true,
+    "score": 97
+  }
+}

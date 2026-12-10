@@ -1,0 +1,38 @@
+{
+  "provenance": {
+    "model": "gpt-6-luna",
+    "request_id": "15ef2cfa-9a55-47ac-bb98-d2104387a414",
+    "response_id": "chatcmpl-EtMCCnCGa4Cu2Y91uxXoPN7DoKd4M",
+    "usage": {
+      "completion_tokens": 832,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 682,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 4039,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 2936,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 4871
+    }
+  },
+  "received_at": "2026-12-10T00:31:44+00:00",
+  "result": {
+    "findings": [
+      {
+        "location": "source.html, paragraph beginning “As the excitement grew”; translation.html, corresponding paragraph",
+        "severity": "major",
+        "source_quote": "“so did the rumors and so did the disapproval of the like such.”",
+        "suggested_fix": "Replace “de afkeuring van gelijkgezinden” with “de afkeuring van zulke bijeenkomsten” to convey disapproval of what was happening, rather than implying that like-minded people were disapproving.",
+        "translation_quote": "“namen ook de geruchten en de afkeuring van gelijkgezinden toe.”"
+      }
+    ],
+    "findings_complete": true,
+    "passed": false,
+    "score": 93
+  }
+}

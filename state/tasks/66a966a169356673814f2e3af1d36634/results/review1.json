@@ -1,0 +1,45 @@
+{
+  "provenance": {
+    "model": "gpt-6-luna",
+    "request_id": "23d37a67-7a24-49a4-b57a-aa1353474dc9",
+    "response_id": "chatcmpl-EtMBzmugSpwtXJIVUjwph1dKc815S",
+    "usage": {
+      "completion_tokens": 685,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 499,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 5547,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 4444,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 6232
+    }
+  },
+  "received_at": "2026-12-10T00:31:46+00:00",
+  "result": {
+    "findings": [
+      {
+        "location": "Paragraph 7, Reidhead quotation",
+        "severity": "major",
+        "source_quote": "“How can a person who has had so much requirement be expected to overcome the world?”",
+        "suggested_fix": "“Hoe kan daar van iemand aan wie soveel vereis is, verwag word om die wêreld te oorwin?”",
+        "translation_quote": "“Hoe kan daar verwag word dat iemand wat soveel vereis het, die wêreld sal oorwin?”"
+      },
+      {
+        "location": "Paragraph 5, Psalm 27:1 quotation",
+        "severity": "major",
+        "source_quote": "“The LORD is the strength of my life”",
+        "suggested_fix": "“Die Here is die sterkte van my lewe”",
+        "translation_quote": "“Die Here is die toevlug van my lewe”"
+      }
+    ],
+    "findings_complete": true,
+    "passed": false,
+    "score": 92
+  }
+}

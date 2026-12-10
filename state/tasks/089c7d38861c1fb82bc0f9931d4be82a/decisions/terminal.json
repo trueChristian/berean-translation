@@ -1,0 +1,21 @@
+{
+  "findings": [
+    {
+      "location": "HTML, letter beginning “Dear Remnant,”; greeting",
+      "severity": "minor",
+      "source_quote": "Dear Remnant,",
+      "suggested_fix": "Cari redattori di The Remnant,",
+      "translation_quote": "Cari di The Remnant,"
+    },
+    {
+      "location": "HTML, Michigan letter, paragraph beginning “As we have been before Him”",
+      "severity": "minor",
+      "source_quote": "our own undoneness has become so evident.",
+      "suggested_fix": "è diventata evidente la nostra condizione di persone profondamente bisognose di Dio.",
+      "translation_quote": "è diventata evidente la nostra profonda fragilità."
+    }
+  ],
+  "outcome": "complete",
+  "reason": null,
+  "stage": "terminal"
+}

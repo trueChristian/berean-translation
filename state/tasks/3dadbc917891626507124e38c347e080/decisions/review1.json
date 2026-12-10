@@ -1,0 +1,14 @@
+{
+  "findings": [
+    {
+      "location": "HTML, paragrafo che inizia «Forse non abbiamo bisogno…»",
+      "severity": "major",
+      "source_quote": "we, like men in times past, will see our children taken from us.",
+      "suggested_fix": "Replace with «potremmo vedere portarci via i nostri figli», preserving that the children are taken away from the parents.",
+      "translation_quote": "potremmo vedere i nostri figli portarci via."
+    }
+  ],
+  "outcome": "quality_rejection",
+  "reason": null,
+  "stage": "review1"
+}

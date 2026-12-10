@@ -1,0 +1,45 @@
+{
+  "provenance": {
+    "model": "gpt-6-luna",
+    "request_id": "1f6a6923-87bf-47ff-bfac-4ae76c2a0032",
+    "response_id": "chatcmpl-EtMBykZTcdw9xVSgzP7R5bYzJLQBD",
+    "usage": {
+      "completion_tokens": 629,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 457,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 3936,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 2833,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 4565
+    }
+  },
+  "received_at": "2026-12-10T00:31:23+00:00",
+  "result": {
+    "findings": [
+      {
+        "location": "HTML, parágrafo 3, citação de John Wesley",
+        "severity": "major",
+        "source_quote": "“I am with a church whose conversation is in heaven”",
+        "suggested_fix": "“Estou com uma igreja cuja conduta está nos céus”",
+        "translation_quote": "“Estou com uma igreja cuja conversação está no céu”"
+      },
+      {
+        "location": "HTML, parágrafo 5",
+        "severity": "major",
+        "source_quote": "“Such preaching of the claim that Christ has on us”",
+        "suggested_fix": "“Uma pregação que proclame a reivindicação de Cristo sobre nós”",
+        "translation_quote": "“Uma pregação que reivindique aquilo que Cristo tem direito de esperar de nós”"
+      }
+    ],
+    "findings_complete": true,
+    "passed": false,
+    "score": 92
+  }
+}

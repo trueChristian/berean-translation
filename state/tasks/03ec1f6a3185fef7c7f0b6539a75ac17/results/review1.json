@@ -1,0 +1,45 @@
+{
+  "provenance": {
+    "model": "gpt-6-luna",
+    "request_id": "840307bc-10e8-43ba-a8d8-5f289a8165a4",
+    "response_id": "chatcmpl-EtMC3ITSoU6ve2legrJLFR1zx9LWM",
+    "usage": {
+      "completion_tokens": 562,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 417,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 2363,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 1260,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 2925
+    }
+  },
+  "received_at": "2026-12-10T00:31:08+00:00",
+  "result": {
+    "findings": [
+      {
+        "location": "HTML, paragraph 4",
+        "severity": "minor",
+        "source_quote": "any interruption by the will of God",
+        "suggested_fix": "... کسی بھی تنہائی، اور خدا کی مرضی سے آنے والی کسی بھی رکاوٹ پر قناعت کریں",
+        "translation_quote": "کسی بھی صحبت، کسی بھی تنہائی، کسی بھی خلل پر قناعت کریں"
+      },
+      {
+        "location": "HTML, paragraph 4",
+        "severity": "minor",
+        "source_quote": "any offering",
+        "suggested_fix": "کسی بھی نذر",
+        "translation_quote": "کسی بھی پیشکش"
+      }
+    ],
+    "findings_complete": true,
+    "passed": true,
+    "score": 97
+  }
+}

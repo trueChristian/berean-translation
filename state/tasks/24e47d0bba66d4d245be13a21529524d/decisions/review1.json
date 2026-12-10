@@ -1,0 +1,21 @@
+{
+  "findings": [
+    {
+      "location": "Paragraph beginning “Toen was er een bijeenkomst voor moeders”",
+      "severity": "minor",
+      "source_quote": "“We were challenged about letting children bathe together.”",
+      "suggested_fix": "“We werden uitgedaagd na te denken over het samen laten baden van kinderen.”",
+      "translation_quote": "“We werden gewaarschuwd dat we kinderen samen lieten baden.”"
+    },
+    {
+      "location": "Paragraph beginning “Samen met communicatie in het algemeen”",
+      "severity": "minor",
+      "source_quote": "“Inform them that they should never let anyone touch them or see them.”",
+      "suggested_fix": "“Vertel hun dat ze nooit mogen toestaan dat iemand hen aanraakt of naar hen kijkt.”",
+      "translation_quote": "“Vertel hun dat ze nooit iemand hen mogen laten aanraken of bekijken.”"
+    }
+  ],
+  "outcome": "quality_pass",
+  "reason": null,
+  "stage": "review1"
+}

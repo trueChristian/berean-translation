@@ -1,0 +1,32 @@
+{
+  "received_at": "2026-12-10T00:31:39+00:00",
+  "response": {
+    "content": "{\"findings\":[{\"location\":\"First paragraph\",\"severity\":\"minor\",\"source_quote\":\"“two different sacrifices that I have witnessed lately”\",\"suggested_fix\":\"Replace “duas ofertas diferentes” with “dois sacrifícios diferentes” to preserve the source’s explicit framing.\",\"translation_quote\":\"“duas ofertas diferentes que testemunhei recentemente”\"}],\"findings_complete\":true,\"passed\":true,\"score\":98}",
+    "content_bytes": 413,
+    "content_evidence_truncated": false,
+    "content_sha256": "3ac9651c76cc2443f44bc974e6bac2af820531388fcecfe2dbf046b98d273c49",
+    "finish_reason": "stop",
+    "model": "gpt-6-luna",
+    "outcome": "structured_response",
+    "provider_failure": null,
+    "usage": {
+      "completion_tokens": 670,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 566,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 5119,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 4016,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 5789
+    }
+  },
+  "review_attempts": 1,
+  "stage": "review1",
+  "translation_attempts": 1
+}

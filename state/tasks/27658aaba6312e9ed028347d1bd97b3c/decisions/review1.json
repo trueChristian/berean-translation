@@ -1,0 +1,21 @@
+{
+  "findings": [
+    {
+      "location": "Sam —, paragraph beginning “From that moment everything has been different”",
+      "severity": "major",
+      "source_quote": "“If any household be in Christ, it is a new house. Old things are passed away; behold all things are become new.”",
+      "suggested_fix": "«Если какой-либо дом во Христе, он — новый дом. Прежнее прошло; вот, всё стало новым»",
+      "translation_quote": "«Если кто во Христе, тот новое творение; древнее прошло, теперь все новое.»"
+    },
+    {
+      "location": "Sam —, paragraph beginning “My family and I come from the religious group”",
+      "severity": "minor",
+      "source_quote": "“stumbling around in my works religion”",
+      "suggested_fix": "«слепым и спотыкающимся в своей религии, основанной на делах»",
+      "translation_quote": "«слепым и спотыкающимся в своей религии дел»"
+    }
+  ],
+  "outcome": "quality_rejection",
+  "reason": null,
+  "stage": "review1"
+}

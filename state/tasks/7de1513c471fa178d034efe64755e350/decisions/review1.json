@@ -1,0 +1,14 @@
+{
+  "findings": [
+    {
+      "location": "Абзац 5, предложение о смерти Озы",
+      "severity": "major",
+      "source_quote": "“in the light of the zeal for the Lord”",
+      "suggested_fix": "Заменить «учитывая рвение Господа» на «учитывая рвение Давида к Господу» — так сохраняется смысл исходного контекста, где речь идёт о рвении Давида.",
+      "translation_quote": "«это могло бы показаться чрезмерно суровым и жестоким наказанием, учитывая рвение Господа»"
+    }
+  ],
+  "outcome": "quality_rejection",
+  "reason": null,
+  "stage": "review1"
+}

@@ -1,0 +1,14 @@
+{
+  "findings": [
+    {
+      "location": "HTML paragraph beginning « Plus tard dans la semaine, j’étais à la maison… »",
+      "severity": "minor",
+      "source_quote": "“those precious words of repentance and brokenness”",
+      "suggested_fix": "Remplacer « paroles de repentir et d’humilité » par « paroles de repentir et de contrition ».",
+      "translation_quote": "« ces précieuses paroles de repentir et d’humilité »"
+    }
+  ],
+  "outcome": "complete",
+  "reason": null,
+  "stage": "terminal"
+}

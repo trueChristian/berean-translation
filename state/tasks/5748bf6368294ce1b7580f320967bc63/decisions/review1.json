@@ -1,0 +1,14 @@
+{
+  "findings": [
+    {
+      "location": "Poem, final stanza, last two lines",
+      "severity": "major",
+      "source_quote": "For issues that pertain to life / Will flow from out of it!",
+      "suggested_fix": "Pois dele brotam / As fontes da vida!",
+      "translation_quote": "Pois dele fluirão / As questões da vida!"
+    }
+  ],
+  "outcome": "quality_rejection",
+  "reason": null,
+  "stage": "review1"
+}

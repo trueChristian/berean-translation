@@ -1,0 +1,38 @@
+{
+  "provenance": {
+    "model": "gpt-6-luna",
+    "request_id": "57f20ac5-217c-4608-ae05-e90c21c24729",
+    "response_id": "chatcmpl-EtMCVWHOtVAQGRSmbUtxipdgmAENo",
+    "usage": {
+      "completion_tokens": 691,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 586,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 9059,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 7956,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 9750
+    }
+  },
+  "received_at": "2026-12-10T00:31:26+00:00",
+  "result": {
+    "findings": [
+      {
+        "location": "Conclusion, journal entry dated 28 February 1806",
+        "severity": "minor",
+        "source_quote": "“Was astonishingly dead and wandering.”",
+        "suggested_fix": "“Aku merasa sangat mati secara rohani dan pikiranku mengembara.”",
+        "translation_quote": "“Aku luar biasa mati dan pikiranku mengembara.”"
+      }
+    ],
+    "findings_complete": true,
+    "passed": true,
+    "score": 98
+  }
+}

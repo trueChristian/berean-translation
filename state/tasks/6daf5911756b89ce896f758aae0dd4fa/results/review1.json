@@ -1,0 +1,38 @@
+{
+  "provenance": {
+    "model": "gpt-6-luna",
+    "request_id": "7a624c10-7527-40ee-87c7-0c4b3cb72cf7",
+    "response_id": "chatcmpl-EtMCuERK9biqdeZC4Udog8XooGZsC",
+    "usage": {
+      "completion_tokens": 977,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 857,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 2491,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 1388,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 3468
+    }
+  },
+  "received_at": "2026-12-10T00:31:49+00:00",
+  "result": {
+    "findings": [
+      {
+        "location": "Paragraph 4",
+        "severity": "minor",
+        "source_quote": "I want you to see in the flesh a picture of your relationship with me.",
+        "suggested_fix": "Θέλω να δεις μια χειροπιαστή, ανθρώπινη εικόνα της σχέσης σου μαζί μου.",
+        "translation_quote": "Θέλω να δεις στην πράξη μια εικόνα της σχέσης σου μαζί μου."
+      }
+    ],
+    "findings_complete": true,
+    "passed": true,
+    "score": 98
+  }
+}

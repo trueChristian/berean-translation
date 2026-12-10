@@ -1,0 +1,38 @@
+{
+  "provenance": {
+    "model": "gpt-6-luna",
+    "request_id": "44fc9e7e-c056-4da1-87b8-d463fbe86e65",
+    "response_id": "chatcmpl-EtMCLGG6IrhlAYeHZ2FtXEPYt4nT3",
+    "usage": {
+      "completion_tokens": 732,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 623,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 2704,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 1601,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 3436
+    }
+  },
+  "received_at": "2026-12-10T00:31:20+00:00",
+  "result": {
+    "findings": [
+      {
+        "location": "HTML, paragraph 10",
+        "severity": "minor",
+        "source_quote": "meet with them every Wednesday afternoon",
+        "suggested_fix": "Заменить «каждый средовый день после полудня» на «каждую среду после полудня».",
+        "translation_quote": "встречаться с ними каждый средовый день после полудня"
+      }
+    ],
+    "findings_complete": true,
+    "passed": true,
+    "score": 98
+  }
+}

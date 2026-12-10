@@ -1,0 +1,38 @@
+{
+  "provenance": {
+    "model": "gpt-6-luna",
+    "request_id": "dcc3d28a-36f2-489b-ae79-f4eb069a0dcf",
+    "response_id": "chatcmpl-EtMCMehEFEfu5KlK0ykujmuusCQiG",
+    "usage": {
+      "completion_tokens": 474,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 384,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 2334,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 1231,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 2808
+    }
+  },
+  "received_at": "2026-12-10T00:31:12+00:00",
+  "result": {
+    "findings": [
+      {
+        "location": "본문 5문단",
+        "severity": "minor",
+        "source_quote": "When you never refer to your self in conversation",
+        "suggested_fix": "대화 중에 자신에 대해 전혀 언급하지 않고",
+        "translation_quote": "대화 중에 자신을 내세우거나"
+      }
+    ],
+    "findings_complete": true,
+    "passed": true,
+    "score": 98
+  }
+}

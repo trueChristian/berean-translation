@@ -5,7 +5,6 @@
   "autonomous_recovery": false,
   "base_html_sha256": null,
   "base_metadata_sha256": null,
-  "batch": "e1282aa3143f4e5b8da86260bcce5624",
   "campaign": "auto-6d2c6dce4c5f91c1c06dcdf49200bf3063f29e1ff859831c1107407ad24eac27",
   "created_at": "2026-12-04T11:20:39+00:00",
   "events": [
@@ -28,10 +27,46 @@
         },
         "total_tokens": 3961
       }
+    },
+    {
+      "model": "gpt-6-luna",
+      "stage": "review1",
+      "usage": {
+        "completion_tokens": 952,
+        "completion_tokens_details": {
+          "accepted_prediction_tokens": 0,
+          "audio_tokens": 0,
+          "reasoning_tokens": 733,
+          "rejected_prediction_tokens": 0
+        },
+        "prompt_tokens": 4315,
+        "prompt_tokens_details": {
+          "audio_tokens": 0,
+          "cache_write_tokens": 3212,
+          "cached_tokens": 1100
+        },
+        "total_tokens": 5267
+      }
     }
   ],
   "failure_kind": "structured_response",
-  "findings": [],
+  "findings": [
+    {
+      "location": "First paragraph",
+      "severity": "minor",
+      "source_quote": "“printed treasure” / “this little gold mine of a book”",
+      "suggested_fix": "Use “έντυπους θησαυρούς” and recast the phrase as “αυτό το μικρό βιβλίο-θησαυρό” for natural Greek.",
+      "translation_quote": "“έντυνους θησαυρούς” / “αυτό το μικρό χρυσωρυχείο βιβλίο”"
+    },
+    {
+      "location": "Final main paragraph",
+      "severity": "minor",
+      "source_quote": "“the exceeding riches of his grace toward us”",
+      "suggested_fix": "Replace “υπερβολικό πλούτο” with “ασύλληπτο πλούτο” to convey the sense of immeasurable riches.",
+      "translation_quote": "“τον υπερβολικό πλούτο της χάρης του”"
+    }
+  ],
+  "finished_at": "2026-12-10T00:31:23+00:00",
   "id": "280706c91ba5bcb1bcf178172496ce5e",
   "issue_id": "53fc67f3-b7cd-4f33-a6d7-1e506a2154b0",
   "language": "ell",
@@ -120,9 +155,11 @@
     }
   },
   "protected": false,
+  "quality_score": 97,
   "rejection_reason": "Audit the full candidate against the authoritative English and substantiate each finding",
   "review_attempts": 1,
   "review_model": "gpt-6-luna",
+  "review_model_actual": "gpt-6-luna",
   "source_snapshot": "state/sources/20dba13c17b2e537b05880eb88d5fc1ec576266cfe2029eb54c6dbb0f7a7527e.json",
   "stage": "review1",
   "stage_budget": {
@@ -138,7 +175,7 @@
     "total_reserved_usd": 0.087145,
     "version": 1
   },
-  "status": "in_batch",
+  "status": "complete",
   "translation_attempts": 1,
   "translation_key": "f585602076a22c43dada44ec4e4a04c6667580fb59fceb8c7fc7b4c0f7086da0",
   "translation_model_actual": "gpt-6-luna"

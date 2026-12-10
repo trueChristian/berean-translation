@@ -1,0 +1,32 @@
+{
+  "received_at": "2026-12-10T00:31:53+00:00",
+  "response": {
+    "content": "{\"findings\":[{\"location\":\"Heading “The Difficulty of the Thought Life”\",\"severity\":\"minor\",\"source_quote\":\"The Difficulty of the Thought Life\",\"suggested_fix\":\"La difficoltà della vita interiore\",\"translation_quote\":\"La difficoltà della vita dei pensieri\"},{\"location\":\"Paragraph under “La difficoltà dei sentimenti”\",\"severity\":\"minor\",\"source_quote\":\"The promises of God and His divine, omnipotent, omniscient power do not at all depend on how you feel.\",\"suggested_fix\":\"Le promesse di Dio e la sua potenza divina, che è onnipotente e onnisciente, non dipendono affatto da come ti senti.\",\"translation_quote\":\"Le promesse di Dio e la sua potenza divina, onnipotente e onnisciente non dipendono affatto da come ti senti.\"}],\"findings_complete\":true,\"passed\":true,\"score\":98}",
+    "content_bytes": 788,
+    "content_evidence_truncated": false,
+    "content_sha256": "a353796450210fe2ba4a131490d7da813e7e16f248bbb82fce1ee3cc2b4f5e22",
+    "finish_reason": "stop",
+    "model": "gpt-6-luna",
+    "outcome": "structured_response",
+    "provider_failure": null,
+    "usage": {
+      "completion_tokens": 758,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 552,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 9207,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 8104,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 9965
+    }
+  },
+  "review_attempts": 1,
+  "stage": "review1",
+  "translation_attempts": 1
+}

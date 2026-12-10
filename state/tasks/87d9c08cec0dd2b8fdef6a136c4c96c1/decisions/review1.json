@@ -1,0 +1,28 @@
+{
+  "findings": [
+    {
+      "location": "פסקה 1",
+      "severity": "major",
+      "source_quote": "“the insurmountable arsenal of one willing soul in the hand of Almighty God”",
+      "suggested_fix": "החליפו את ״נפש אחת נכונה״ ב״נפש אחת נכונה ומוכנה״ או ״נפש אחת נענית״, כך שיובהר שמדובר בנפש המוכנה לפעול ביד האל.",
+      "translation_quote": "״את כוחו הבלתי ניתן לעצירה של נפש אחת נכונה, בידיו של האל הכול יכול״"
+    },
+    {
+      "location": "פסקה תחת הכותרת ״מוכנים לשרת״, ציטוט E.M. Bounds",
+      "severity": "major",
+      "source_quote": "“He does not anoint plans, but men—men of prayer.”",
+      "suggested_fix": "החליפו את ״היא אינה מושחת תוכניות, אלא אנשים״ בניסוח כגון ״היא אינה מעניקה משיחה לתוכניות, אלא לאנשים — אנשי תפילה״.",
+      "translation_quote": "״היא אינה מושחת תוכניות, אלא אנשים — אנשי תפילה.״"
+    },
+    {
+      "location": "פסקה תחת הכותרת ״מוכנים לשרת״, תחילת הפסקה על כלים נכונים",
+      "severity": "major",
+      "source_quote": "“God uses willing vessels.”",
+      "suggested_fix": "החליפו את ״אלוהים משתמש בכלים נכונים ונכונים להתנדב״ ב״אלוהים משתמש בכלים המוכנים להיענות לו״.",
+      "translation_quote": "״אלוהים משתמש בכלים נכונים ונכונים להתנדב.״"
+    }
+  ],
+  "outcome": "quality_rejection",
+  "reason": null,
+  "stage": "review1"
+}

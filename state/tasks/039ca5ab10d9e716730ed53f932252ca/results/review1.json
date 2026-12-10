@@ -1,0 +1,52 @@
+{
+  "provenance": {
+    "model": "gpt-6-luna",
+    "request_id": "753763bd-e35b-4338-b80e-549b541c7565",
+    "response_id": "chatcmpl-EtMC7IZ5O6cm2tmhx09KDW538Fh7Q",
+    "usage": {
+      "completion_tokens": 1169,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 892,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 6673,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 5570,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 7842
+    }
+  },
+  "received_at": "2026-12-10T00:31:07+00:00",
+  "result": {
+    "findings": [
+      {
+        "location": "Second paragraph of J.H. Hunter quotation",
+        "severity": "minor",
+        "source_quote": "“Let us take heed to our blundering feet”",
+        "suggested_fix": "«Badiamo ai nostri passi maldestri»",
+        "translation_quote": "«Badimo ai nostri passi maldestri»"
+      },
+      {
+        "location": "Poem “Come il ramoscello”",
+        "severity": "minor",
+        "source_quote": "“Their weapons dulled with bitter rust.”",
+        "suggested_fix": "«le loro armi si sono smussate, corrose da una ruggine amara.»",
+        "translation_quote": "«le loro armi si sono smussate, corrose da un amaro ruggine.»"
+      },
+      {
+        "location": "First paragraph of J.H. Hunter quotation",
+        "severity": "minor",
+        "source_quote": "“I saw a barricade erected on the sidewalk around a newly-laid piece of cement”",
+        "suggested_fix": "«ho visto una barriera eretta sul marciapiede attorno a un tratto di cemento appena posato»",
+        "translation_quote": "«ho visto un recinto eretto sul marciapiede attorno a un tratto di cemento appena posato»"
+      }
+    ],
+    "findings_complete": true,
+    "passed": true,
+    "score": 98
+  }
+}

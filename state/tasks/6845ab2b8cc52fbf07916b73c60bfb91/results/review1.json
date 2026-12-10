@@ -1,0 +1,38 @@
+{
+  "provenance": {
+    "model": "gpt-6-luna",
+    "request_id": "b4caa59b-bc08-4c61-80b1-a6d2660a65c3",
+    "response_id": "chatcmpl-EtMCbrGxBTABnBmfmGWNwHqESt1fX",
+    "usage": {
+      "completion_tokens": 819,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 678,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 12054,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 10951,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 12873
+    }
+  },
+  "received_at": "2026-12-10T00:31:47+00:00",
+  "result": {
+    "findings": [
+      {
+        "location": "अनुच्छेद 9, यूनानियों के फिलिप्पुस के पास आने का वर्णन",
+        "severity": "major",
+        "source_quote": "“The Greeks came looking for him, with a view of asking the all-important question.”",
+        "suggested_fix": "“यूनानी उसे खोजते हुए आए, ताकि वे उससे वह अत्यंत महत्वपूर्ण प्रश्न पूछ सकें।”",
+        "translation_quote": "“यूनानी उसे खोजते हुए आए, ताकि वह उनसे वह अत्यंत महत्वपूर्ण प्रश्न पूछें।”"
+      }
+    ],
+    "findings_complete": true,
+    "passed": false,
+    "score": 94
+  }
+}

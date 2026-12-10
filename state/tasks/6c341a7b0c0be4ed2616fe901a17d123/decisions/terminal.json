@@ -1,0 +1,28 @@
+{
+  "findings": [
+    {
+      "location": "HTML, Sam’s paragraph about the Leadership Seminar",
+      "severity": "minor",
+      "source_quote": "“the Leadership Seminar at Charity Christian Fellowship in Leola, Pa.”",
+      "suggested_fix": "“לסמינר המנהיגות של קהילת צ׳ריטי כריסטיאן פלושיפ בליאולה, פנסילבניה.”",
+      "translation_quote": "“לסמינר המנהיגות של קהילת כריסטיאן פלושיפ בצ'ריטי, בליאולה, פנסילבניה.”"
+    },
+    {
+      "location": "HTML, Susanna’s paragraph beginning “קרובי משפחה”",
+      "severity": "minor",
+      "source_quote": "“The last 15 months that we have been together have been beautiful.”",
+      "suggested_fix": "“חמישה עשר החודשים האחרונים שבהם היינו יחד היו נפלאים.”",
+      "translation_quote": "“חמשה עשר החודשים האחרונים שבהם היינו יחד היו נפלאים.”"
+    },
+    {
+      "location": "HTML, Sam’s paragraph beginning “לאחר חיפושים רבים”",
+      "severity": "minor",
+      "source_quote": "“After much searching I was gloriously converted, born again by the Spirit of God.”",
+      "suggested_fix": "“לאחר חיפושים רבים חוויתי המרה נפלאה ונולדתי מחדש מרוח אלוהים.”",
+      "translation_quote": "“לאחר חיפושים רבים עברתי המרה מפוארת ונולדתי מחדש מרוח אלוהים.”"
+    }
+  ],
+  "outcome": "complete",
+  "reason": null,
+  "stage": "terminal"
+}

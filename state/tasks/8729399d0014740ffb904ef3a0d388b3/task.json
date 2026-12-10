@@ -5,7 +5,6 @@
   "autonomous_recovery": false,
   "base_html_sha256": null,
   "base_metadata_sha256": null,
-  "batch": "e1282aa3143f4e5b8da86260bcce5624",
   "campaign": "auto-6d2c6dce4c5f91c1c06dcdf49200bf3063f29e1ff859831c1107407ad24eac27",
   "created_at": "2026-12-04T11:20:41+00:00",
   "events": [
@@ -28,10 +27,38 @@
         },
         "total_tokens": 4703
       }
+    },
+    {
+      "model": "gpt-6-luna",
+      "stage": "review1",
+      "usage": {
+        "completion_tokens": 789,
+        "completion_tokens_details": {
+          "accepted_prediction_tokens": 0,
+          "audio_tokens": 0,
+          "reasoning_tokens": 670,
+          "rejected_prediction_tokens": 0
+        },
+        "prompt_tokens": 5057,
+        "prompt_tokens_details": {
+          "audio_tokens": 0,
+          "cache_write_tokens": 3954,
+          "cached_tokens": 1100
+        },
+        "total_tokens": 5846
+      }
     }
   ],
   "failure_kind": "structured_response",
-  "findings": [],
+  "findings": [
+    {
+      "location": "Paragraph 4, quotation from Ephesians 2:11–22",
+      "severity": "major",
+      "source_quote": "“fellow citizens with the saints”",
+      "suggested_fix": "Replace «رعية مع القديسين» with «مواطنين مع القديسين» to preserve the source’s citizenship meaning.",
+      "translation_quote": "«رعية مع القديسين وأهل بيت الله»"
+    }
+  ],
   "id": "8729399d0014740ffb904ef3a0d388b3",
   "issue_id": "58e5607a-c1e0-472f-9c84-1527f23cc887",
   "language": "ara",
@@ -120,11 +147,13 @@
     }
   },
   "protected": false,
+  "quality_score": 93,
   "rejection_reason": "Audit the full candidate against the authoritative English and substantiate each finding",
   "review_attempts": 1,
   "review_model": "gpt-6-luna",
+  "review_model_actual": "gpt-6-luna",
   "source_snapshot": "state/sources/ec508b3a8bb161b3c1b3b17e0eb65cfaf10aec774df6b1067020f79fc245bd02.json",
-  "stage": "review1",
+  "stage": "correct",
   "stage_budget": {
     "initial_stage": "translate",
     "max_candidate_bytes": 120000,
@@ -138,7 +167,7 @@
     "total_reserved_usd": 0.088018,
     "version": 1
   },
-  "status": "in_batch",
+  "status": "queued",
   "translation_attempts": 1,
   "translation_key": "d0b412877942d5ff022e7c4f4ae33d95607544f4e45f631193ffe467be52776f",
   "translation_model_actual": "gpt-6-luna"

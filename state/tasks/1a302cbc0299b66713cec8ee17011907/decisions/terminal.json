@@ -1,0 +1,21 @@
+{
+  "findings": [
+    {
+      "location": "Poem, stanza 2, line 2",
+      "severity": "minor",
+      "source_quote": "The places that you go…",
+      "suggested_fix": "De plekken waar je naartoe gaat…",
+      "translation_quote": "de plekken waar je gaat…"
+    },
+    {
+      "location": "Poem, stanza 3, line 1",
+      "severity": "minor",
+      "source_quote": "Each choice you make is like a seed;",
+      "suggested_fix": "Elke keuze die je maakt, is als een zaadje;",
+      "translation_quote": "Elke keuze die je maakt, is als een zaad;"
+    }
+  ],
+  "outcome": "complete",
+  "reason": null,
+  "stage": "terminal"
+}

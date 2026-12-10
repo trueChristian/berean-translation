@@ -1,0 +1,38 @@
+{
+  "provenance": {
+    "model": "gpt-6-luna",
+    "request_id": "1284cba2-2178-4e35-88c6-b7d5a6c4bae4",
+    "response_id": "chatcmpl-EtMDaHy514OB57CrWf5SHJ6kkBJtq",
+    "usage": {
+      "completion_tokens": 899,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 770,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 9206,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 8103,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 10105
+    }
+  },
+  "received_at": "2026-12-10T00:31:50+00:00",
+  "result": {
+    "findings": [
+      {
+        "location": "본문 3번째 문단",
+        "severity": "major",
+        "source_quote": "First generation churches are often full of powerful stories of God’s deliverance.",
+        "suggested_fix": "“1세대 교회들은 하나님의 강력한 구원에 관한 이야기로 가득한 경우가 많다.”",
+        "translation_quote": "초대 교회들은 하나님의 강력한 구원에 관한 이야기로 가득한 경우가 많다."
+      }
+    ],
+    "findings_complete": true,
+    "passed": false,
+    "score": 92
+  }
+}

@@ -1,0 +1,32 @@
+{
+  "received_at": "2026-12-10T00:31:48+00:00",
+  "response": {
+    "content": "{\"findings\":[{\"location\":\"Paragraf 2\",\"severity\":\"minor\",\"source_quote\":\"The message it contains is too important to dilute through haste.\",\"suggested_fix\":\"Pesan yang terkandung di dalamnya terlalu penting untuk kehilangan kekuatannya karena dibaca dengan tergesa-gesa.\",\"translation_quote\":\"Pesan yang terkandung di dalamnya terlalu penting untuk diencerkan karena tergesa-gesa.\"},{\"location\":\"Paragraf 5\",\"severity\":\"minor\",\"source_quote\":\"where we are perfectly open and ready for the biggest consequence of the Holy Spirit putting His finger upon anything in our lives needing to be dealt with.\",\"suggested_fix\":\"di mana kita benar-benar terbuka dan siap menghadapi dampak sepenuhnya ketika Roh Kudus menyoroti apa pun dalam hidup kita yang perlu dibereskan.\",\"translation_quote\":\"di mana kita benar-benar terbuka dan siap menghadapi akibat terbesar ketika Roh Kudus menunjukkan apa pun dalam hidup kita yang perlu ditangani.\"}],\"findings_complete\":true,\"passed\":true,\"score\":97}",
+    "content_bytes": 984,
+    "content_evidence_truncated": false,
+    "content_sha256": "da6b1d7d8f05293705a49ca50a54da06a04d45afa10db22ad79214ef71aa1b93",
+    "finish_reason": "stop",
+    "model": "gpt-6-luna",
+    "outcome": "structured_response",
+    "provider_failure": null,
+    "usage": {
+      "completion_tokens": 835,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 600,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 3757,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 2654,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 4592
+    }
+  },
+  "review_attempts": 1,
+  "stage": "review1",
+  "translation_attempts": 1
+}

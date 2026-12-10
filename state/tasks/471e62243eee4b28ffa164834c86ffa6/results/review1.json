@@ -1,0 +1,38 @@
+{
+  "provenance": {
+    "model": "gpt-6-luna",
+    "request_id": "d525af0c-bb71-414a-b213-43fca8bde7f4",
+    "response_id": "chatcmpl-EtMCOPlEv0ZqYYxVUNT5QpSSO6iSt",
+    "usage": {
+      "completion_tokens": 732,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 599,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 8622,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 7519,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 9354
+    }
+  },
+  "received_at": "2026-12-10T00:31:33+00:00",
+  "result": {
+    "findings": [
+      {
+        "location": "La dificultad de las oraciones sin respuesta, última parte del párrafo",
+        "severity": "minor",
+        "source_quote": "There is a sure expectation that God has heard my petition and will reveal it all in His time.",
+        "suggested_fix": "Tiene la firme certeza de que Dios ha escuchado mi petición y revelará todo a su tiempo.",
+        "translation_quote": "Tiene la firme certeza de que Dios ha escuchado mi petición y la dará a conocer todo a su tiempo."
+      }
+    ],
+    "findings_complete": true,
+    "passed": true,
+    "score": 98
+  }
+}

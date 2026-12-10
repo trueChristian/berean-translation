@@ -5,7 +5,6 @@
   "autonomous_recovery": false,
   "base_html_sha256": null,
   "base_metadata_sha256": null,
-  "batch": "e1282aa3143f4e5b8da86260bcce5624",
   "campaign": "auto-6d2c6dce4c5f91c1c06dcdf49200bf3063f29e1ff859831c1107407ad24eac27",
   "created_at": "2026-12-04T11:20:38+00:00",
   "events": [
@@ -28,10 +27,46 @@
         },
         "total_tokens": 9198
       }
+    },
+    {
+      "model": "gpt-6-luna",
+      "stage": "review1",
+      "usage": {
+        "completion_tokens": 966,
+        "completion_tokens_details": {
+          "accepted_prediction_tokens": 0,
+          "audio_tokens": 0,
+          "reasoning_tokens": 765,
+          "rejected_prediction_tokens": 0
+        },
+        "prompt_tokens": 9552,
+        "prompt_tokens_details": {
+          "audio_tokens": 0,
+          "cache_write_tokens": 8449,
+          "cached_tokens": 1100
+        },
+        "total_tokens": 10518
+      }
     }
   ],
   "failure_kind": "structured_response",
-  "findings": [],
+  "findings": [
+    {
+      "location": "HTML heading «The Black Regiment»",
+      "severity": "minor",
+      "source_quote": "The Black Regiment",
+      "suggested_fix": "Consider «Το Μαύρο Σώμα» to avoid suggesting a military regiment; the heading refers to the black-robed preachers discussed in the following paragraph.",
+      "translation_quote": "Το Μαύρο Σύνταγμα"
+    },
+    {
+      "location": "Final recommendation paragraph",
+      "severity": "minor",
+      "source_quote": "it could even be used to supplement Christian schooling",
+      "suggested_fix": "Consider «θα μπορούσε ακόμη να χρησιμοποιηθεί συμπληρωματικά στη χριστιανική σχολική εκπαίδευση» to convey schooling conducted in a Christian context.",
+      "translation_quote": "θα μπορούσε ακόμη να χρησιμοποιηθεί συμπληρωματικά στην εκπαίδευση των χριστιανών"
+    }
+  ],
+  "finished_at": "2026-12-10T00:31:22+00:00",
   "id": "26e90e3758999a94911c6e6526074275",
   "issue_id": "52c67fc6-2d91-51a3-ae55-c8134ad2ed53",
   "language": "ell",
@@ -120,9 +155,11 @@
     }
   },
   "protected": false,
+  "quality_score": 97,
   "rejection_reason": "Audit the full candidate against the authoritative English and substantiate each finding",
   "review_attempts": 1,
   "review_model": "gpt-6-luna",
+  "review_model_actual": "gpt-6-luna",
   "source_snapshot": "state/sources/c8274a357edd8f9681ee063fbbfb7234e3c9b9704faa03668890756e06c2da56.json",
   "stage": "review1",
   "stage_budget": {
@@ -138,7 +175,7 @@
     "total_reserved_usd": 0.089514,
     "version": 1
   },
-  "status": "in_batch",
+  "status": "complete",
   "translation_attempts": 1,
   "translation_key": "9dbb33cdeb98fac4daf0996b84c9ac3c6a6e1c7e615a7d6a1c3b7210f938ed7d",
   "translation_model_actual": "gpt-6-luna"

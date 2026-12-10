@@ -1,0 +1,38 @@
+{
+  "provenance": {
+    "model": "gpt-6-luna",
+    "request_id": "54137107-f929-4b0f-97e7-5beb5104d02d",
+    "response_id": "chatcmpl-EtMCVIGh01mD4pzs0AwsRxIlsZc0I",
+    "usage": {
+      "completion_tokens": 603,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 446,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 3940,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 2837,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 4543
+    }
+  },
+  "received_at": "2026-12-10T00:31:21+00:00",
+  "result": {
+    "findings": [
+      {
+        "location": "Párrafo 3, cita de John Wesley (ambas apariciones de «conversation»).",
+        "severity": "major",
+        "source_quote": "“whose conversation is in heaven” ... “the conversation of this lovely people.”",
+        "suggested_fix": "Cambiar «cuya conversación está en el cielo» por «cuya conducta está en el cielo» y «La conversación de este pueblo admirable» por «La conducta de este pueblo admirable».",
+        "translation_quote": "«una iglesia cuya conversación está en el cielo» ... «La conversación de este pueblo admirable me reconfortó y fortaleció enormemente»."
+      }
+    ],
+    "findings_complete": true,
+    "passed": false,
+    "score": 93
+  }
+}

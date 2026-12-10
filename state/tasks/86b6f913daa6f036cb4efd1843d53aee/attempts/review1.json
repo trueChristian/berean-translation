@@ -1,0 +1,32 @@
+{
+  "received_at": "2026-12-10T00:31:59+00:00",
+  "response": {
+    "content": "{\"findings\":[{\"location\":\"Paragraph beginning “Mungu atusamehe…”\",\"severity\":\"major\",\"source_quote\":\"“the single most important thing he left us here to accomplish”\",\"suggested_fix\":\"Replace “alilotukia hapa ili tulitekeleze” with “alilotuachia hapa ili tulitekeleze” to convey that this is the task God left us here to accomplish.\",\"translation_quote\":\"“jambo moja muhimu kuliko yote alilotukia hapa ili tulitekeleze”\"},{\"location\":\"Closing paragraph\",\"severity\":\"major\",\"source_quote\":\"“the active hunger for Christ felt by many”\",\"suggested_fix\":\"Replace “njaa hai ya Kristo iliyo ndani ya wengi” with “njaa hai ya kumtafuta Kristo iliyo ndani ya wengi” so the hunger is clearly people’s desire for Christ, not Christ’s hunger.\",\"translation_quote\":\"“kutambua njaa hai ya Kristo iliyo ndani ya wengi”\"}],\"findings_complete\":true,\"passed\":false,\"score\":92}",
+    "content_bytes": 900,
+    "content_evidence_truncated": false,
+    "content_sha256": "672df48ef4aebde9c93e8aa674bc402a1e4234e41ce6b9d9605f4016659b6a58",
+    "finish_reason": "stop",
+    "model": "gpt-6-luna",
+    "outcome": "structured_response",
+    "provider_failure": null,
+    "usage": {
+      "completion_tokens": 974,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 743,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 11610,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 10507,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 12584
+    }
+  },
+  "review_attempts": 1,
+  "stage": "review1",
+  "translation_attempts": 1
+}

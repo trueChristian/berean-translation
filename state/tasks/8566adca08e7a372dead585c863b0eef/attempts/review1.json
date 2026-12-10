@@ -1,0 +1,32 @@
+{
+  "received_at": "2026-12-10T00:31:59+00:00",
+  "response": {
+    "content": "{\"findings\":[{\"location\":\"פסקאות 1–2\",\"severity\":\"minor\",\"source_quote\":\"“a Christ-like response to the child”; “It is a Christ-like attitude”\",\"suggested_fix\":\"החליפו בשני המקומות את „דמוית־משיח” בניסוח המבהיר שמדובר בדבר הדומה לישו, למשל „תגובה הדומה לזו של ישו” ו„גישה הדומה לזו של ישו”.\",\"translation_quote\":\"„תגובה דמוית־משיח לילד”; „זו גישה דמוית־משיח”\"}],\"findings_complete\":true,\"passed\":true,\"score\":98}",
+    "content_bytes": 583,
+    "content_evidence_truncated": false,
+    "content_sha256": "a402e0dbb6fb2732ce1daf8476b62635ce414032c05cfaceb214186ec2d19ccd",
+    "finish_reason": "stop",
+    "model": "gpt-6-luna",
+    "outcome": "structured_response",
+    "provider_failure": null,
+    "usage": {
+      "completion_tokens": 1055,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 894,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 8333,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 7230,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 9388
+    }
+  },
+  "review_attempts": 1,
+  "stage": "review1",
+  "translation_attempts": 1
+}

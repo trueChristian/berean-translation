@@ -1,0 +1,32 @@
+{
+  "received_at": "2026-12-10T00:31:10+00:00",
+  "response": {
+    "content": "{\"findings\":[{\"location\":\"HTML, paragraph 3\",\"severity\":\"major\",\"source_quote\":\"“His task will affect the eternal destiny of the souls of men.”\",\"suggested_fix\":\"Vervang “Zijn taak zal de eeuwige bestemming van mensen bepalen” door “Zijn taak zal van invloed zijn op de eeuwige bestemming van mensen”.\" ,\"translation_quote\":\"“Zijn taak zal de eeuwige bestemming van mensen bepalen.”\"},{\"location\":\"HTML, image alt text\",\"severity\":\"minor\",\"source_quote\":\"“A lifeboat amid rough waves.”\",\"suggested_fix\":\"Vertaal “rough waves” als “ruwe golven”, bijvoorbeeld: “Een reddingsboot tussen ruwe golven.”\",\"translation_quote\":\"“Een reddingsboot tussen hoge golven.”\"},{\"location\":\"HTML, paragraph 3\",\"severity\":\"minor\",\"source_quote\":\"“One who fishes for men”\",\"suggested_fix\":\"Gebruik voor een natuurlijkere Nederlandse formulering bijvoorbeeld “Wie op mensen vist” → “Wie mensen voor zich wint”.\" ,\"translation_quote\":\"“Wie op mensen vist”\"}],\"findings_complete\":true,\"passed\":false,\"score\":93}",
+    "content_bytes": 1043,
+    "content_evidence_truncated": false,
+    "content_sha256": "e9b08ab85a377650a4cea292a44a4d05d5155a23baa68adc0d8db0a151dcab91",
+    "finish_reason": "stop",
+    "model": "gpt-6-luna",
+    "outcome": "structured_response",
+    "provider_failure": null,
+    "usage": {
+      "completion_tokens": 825,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 571,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 3625,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 2522,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 4450
+    }
+  },
+  "review_attempts": 1,
+  "stage": "review1",
+  "translation_attempts": 1
+}

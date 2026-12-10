@@ -5,7 +5,6 @@
   "autonomous_recovery": false,
   "base_html_sha256": null,
   "base_metadata_sha256": null,
-  "batch": "e1282aa3143f4e5b8da86260bcce5624",
   "campaign": "auto-6d2c6dce4c5f91c1c06dcdf49200bf3063f29e1ff859831c1107407ad24eac27",
   "created_at": "2026-12-04T11:20:39+00:00",
   "events": [
@@ -28,10 +27,52 @@
         },
         "total_tokens": 5056
       }
+    },
+    {
+      "model": "gpt-6-luna",
+      "stage": "review1",
+      "usage": {
+        "completion_tokens": 1008,
+        "completion_tokens_details": {
+          "accepted_prediction_tokens": 0,
+          "audio_tokens": 0,
+          "reasoning_tokens": 715,
+          "rejected_prediction_tokens": 0
+        },
+        "prompt_tokens": 5360,
+        "prompt_tokens_details": {
+          "audio_tokens": 0,
+          "cache_write_tokens": 4257,
+          "cached_tokens": 1100
+        },
+        "total_tokens": 6368
+      }
     }
   ],
   "failure_kind": "structured_response",
-  "findings": [],
+  "findings": [
+    {
+      "location": "Paragraph 2",
+      "severity": "major",
+      "source_quote": "“heresies, cults”",
+      "suggested_fix": "Replace «العبادات المنحرفة» with «الطوائف المنحرفة» or another conventional Arabic term for cults, preserving the distinction from heresies.",
+      "translation_quote": "«الهرطقات، والعبادات المنحرفة»"
+    },
+    {
+      "location": "Paragraph 5, quotation citing Psalm 27:1",
+      "severity": "major",
+      "source_quote": "“The LORD is the strength of my life”",
+      "suggested_fix": "Change «الرب حصن حياتي» to «الرب قوة حياتي» to preserve the printed meaning of “strength.”",
+      "translation_quote": "«الرب حصن حياتي»"
+    },
+    {
+      "location": "Paragraph 8",
+      "severity": "minor",
+      "source_quote": "“His burden is that no one can tell another person that they are born again except the Holy Spirit.”",
+      "suggested_fix": "Replace «وهو يخشى ألا يستطيع أحد» with «وهو يؤكد أن أحدًا لا يستطيع» to convey Reidhead’s conviction rather than fear.",
+      "translation_quote": "«وهو يخشى ألا يستطيع أحد أن يخبر شخصًا آخر بأنه قد وُلد ثانية، إلا الروح القدس»"
+    }
+  ],
   "id": "054a41fb7fab0ff3d9bc6ca929449bbb",
   "issue_id": "535e096a-7dbd-4c94-9d0b-76b121c8bed1",
   "language": "ara",
@@ -120,11 +161,13 @@
     }
   },
   "protected": false,
+  "quality_score": 91,
   "rejection_reason": "Audit the full candidate against the authoritative English and substantiate each finding",
   "review_attempts": 1,
   "review_model": "gpt-6-luna",
+  "review_model_actual": "gpt-6-luna",
   "source_snapshot": "state/sources/e1aa48114178127893989d4aaa3ee616a859937b962200617304ce8cdb5e02d3.json",
-  "stage": "review1",
+  "stage": "correct",
   "stage_budget": {
     "initial_stage": "translate",
     "max_candidate_bytes": 120000,
@@ -138,7 +181,7 @@
     "total_reserved_usd": 0.088159,
     "version": 1
   },
-  "status": "in_batch",
+  "status": "queued",
   "translation_attempts": 1,
   "translation_key": "b19f6d80c8df7cc8dd97088809f5cbd43d1f806af11311db9446d06dd1a6c31a",
   "translation_model_actual": "gpt-6-luna"

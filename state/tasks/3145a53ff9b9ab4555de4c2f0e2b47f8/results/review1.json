@@ -1,0 +1,38 @@
+{
+  "provenance": {
+    "model": "gpt-6-luna",
+    "request_id": "bf7b5eca-78e9-488e-945d-f71400fc5e98",
+    "response_id": "chatcmpl-EtMCMoRRREIUWArghKOMdyW4HtFwu",
+    "usage": {
+      "completion_tokens": 775,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 650,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 8284,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 7181,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 9059
+    }
+  },
+  "received_at": "2026-12-10T00:31:25+00:00",
+  "result": {
+    "findings": [
+      {
+        "location": "Article, paragraph 3",
+        "severity": "minor",
+        "source_quote": "“if he is not turned away”",
+        "suggested_fix": "Ganti “jika ia tidak diusir” dengan “jika ia tidak diabaikan” atau “jika ia tidak ditolak” agar maknanya tetap bahwa anak tidak diacuhkan saat mencari perhatian.",
+        "translation_quote": "“jika ia tidak diusir”"
+      }
+    ],
+    "findings_complete": true,
+    "passed": true,
+    "score": 98
+  }
+}

@@ -1,0 +1,45 @@
+{
+  "provenance": {
+    "model": "gpt-6-luna",
+    "request_id": "22a21032-b6dd-41db-81b0-353f9aa411c1",
+    "response_id": "chatcmpl-EtMBwD8roXusB1awdD5S41Db7LlER",
+    "usage": {
+      "completion_tokens": 699,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 512,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 6013,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 4910,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 6712
+    }
+  },
+  "received_at": "2026-12-10T00:31:11+00:00",
+  "result": {
+    "findings": [
+      {
+        "location": "Aside, first paragraph",
+        "severity": "minor",
+        "source_quote": "“The book of Psalms says much about the crying prayer.”",
+        "suggested_fix": "Replace “la oración clamante” with the more idiomatic “la oración de clamor.”",
+        "translation_quote": "“El libro de los Salmos habla mucho de la oración clamante.”"
+      },
+      {
+        "location": "Sam’s first narrative paragraph after the image",
+        "severity": "minor",
+        "source_quote": "“She chased me out of the house with many words.”",
+        "suggested_fix": "Replace “Me echó de la casa a gritos” with “Me echó de la casa diciéndome muchas cosas” to avoid adding that she shouted.",
+        "translation_quote": "“Me echó de la casa a gritos.”"
+      }
+    ],
+    "findings_complete": true,
+    "passed": true,
+    "score": 98
+  }
+}

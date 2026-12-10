@@ -1,0 +1,38 @@
+{
+  "provenance": {
+    "model": "gpt-6-luna",
+    "request_id": "ae2d6756-5e71-433c-8f2f-6f52cac51ba9",
+    "response_id": "chatcmpl-EtMD2tORqQwFBM5QvjfON9WLi9wO0",
+    "usage": {
+      "completion_tokens": 645,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 466,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 5091,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 3988,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 5736
+    }
+  },
+  "received_at": "2026-12-10T00:31:38+00:00",
+  "result": {
+    "findings": [
+      {
+        "location": "अंतिम अनुच्छेद, मत्ती 18:19 का उद्धरण",
+        "severity": "major",
+        "source_quote": "“If two of you shall agree on earth as touching anything that they shall ask, it shall be done for them of my Father who is in heaven”",
+        "suggested_fix": "“यदि तुम में से दो पृथ्वी पर किसी भी बात के लिए, जिसे वे माँगें, एकमत हों, तो स्वर्ग में रहने वाला मेरा पिता उनके लिए वह करेगा”",
+        "translation_quote": "“यदि तुम में से दो पृथ्वी पर किसी बात के लिए जिसे वे माँगें, एकमत हों, तो वह उनके लिए हो जाएगी, जो स्वर्ग में हैं मेरे पिता की ओर से”"
+      }
+    ],
+    "findings_complete": true,
+    "passed": false,
+    "score": 94
+  }
+}

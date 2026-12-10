@@ -1,0 +1,38 @@
+{
+  "provenance": {
+    "model": "gpt-6-luna",
+    "request_id": "5434be8a-a237-4710-b2af-db65e3ac66bf",
+    "response_id": "chatcmpl-EtMCflzFU8S4cKh0FyWxakKtr8m3q",
+    "usage": {
+      "completion_tokens": 643,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 512,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 12430,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 11327,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 13073
+    }
+  },
+  "received_at": "2026-12-10T00:31:10+00:00",
+  "result": {
+    "findings": [
+      {
+        "location": "Absatz über Miss Milwards Heilung",
+        "severity": "major",
+        "source_quote": "“As the Father healed her broken soul, her body was also healed, almost instantly.”",
+        "suggested_fix": "„Während der himmlische Vater ihre gebrochene Seele heilte, wurde auch ihr Körper fast augenblicklich geheilt.“",
+        "translation_quote": "„Während der Vater ihre gebrochene Seele heilte, wurde auch ihr Körper geheilt, fast augenblicklich.“"
+      }
+    ],
+    "findings_complete": true,
+    "passed": false,
+    "score": 92
+  }
+}

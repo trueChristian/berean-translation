@@ -1,0 +1,45 @@
+{
+  "provenance": {
+    "model": "gpt-6-luna",
+    "request_id": "dc0a0ea2-6641-4332-bdca-7d00c0a1f982",
+    "response_id": "chatcmpl-EtMCoRm9lRsHBy4dIBqmaYt23nV59",
+    "usage": {
+      "completion_tokens": 800,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 638,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 4902,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 3799,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 5702
+    }
+  },
+  "received_at": "2026-12-10T00:31:10+00:00",
+  "result": {
+    "findings": [
+      {
+        "location": "HTML, letter beginning “Dear Remnant,”; greeting",
+        "severity": "minor",
+        "source_quote": "Dear Remnant,",
+        "suggested_fix": "Cari redattori di The Remnant,",
+        "translation_quote": "Cari di The Remnant,"
+      },
+      {
+        "location": "HTML, Michigan letter, paragraph beginning “As we have been before Him”",
+        "severity": "minor",
+        "source_quote": "our own undoneness has become so evident.",
+        "suggested_fix": "è diventata evidente la nostra condizione di persone profondamente bisognose di Dio.",
+        "translation_quote": "è diventata evidente la nostra profonda fragilità."
+      }
+    ],
+    "findings_complete": true,
+    "passed": true,
+    "score": 97
+  }
+}

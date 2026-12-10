@@ -1,0 +1,21 @@
+{
+  "findings": [
+    {
+      "location": "Final paragraph",
+      "severity": "minor",
+      "source_quote": "“...all that love His appearing.”",
+      "suggested_fix": "“...wote wanaopenda kuja kwake.”",
+      "translation_quote": "“...wote wanaopenda kufunuliwa kwake.”"
+    },
+    {
+      "location": "First paragraph; repeated in paragraph 5",
+      "severity": "minor",
+      "source_quote": "“...hide from the world.”",
+      "suggested_fix": "Replace “kujificha na ulimwengu” with “kujificha kutoka kwa ulimwengu” in both locations.",
+      "translation_quote": "“...kujificha na ulimwengu.”"
+    }
+  ],
+  "outcome": "complete",
+  "reason": null,
+  "stage": "terminal"
+}

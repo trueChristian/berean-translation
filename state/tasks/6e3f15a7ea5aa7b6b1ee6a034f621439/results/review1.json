@@ -1,0 +1,45 @@
+{
+  "provenance": {
+    "model": "gpt-6-luna",
+    "request_id": "511f00dc-b925-44be-a23f-1ad1128ca767",
+    "response_id": "chatcmpl-EtMCJLaoeYE1A6LPdIDuDLNUORGJr",
+    "usage": {
+      "completion_tokens": 883,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 673,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 7992,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 6889,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 8875
+    }
+  },
+  "received_at": "2026-12-10T00:31:50+00:00",
+  "result": {
+    "findings": [
+      {
+        "location": "HTML, alinea 1 en alinea 2",
+        "severity": "minor",
+        "source_quote": "“a Christ-like response to the child” / “It is a Christ-like attitude”",
+        "suggested_fix": "Vertaal beide formuleringen als ‘een reactie zoals die van Christus’ en ‘een houding zoals die van Christus’, zodat de verwijzing naar Christus’ voorbeeld behouden blijft.",
+        "translation_quote": "“een christelijk gezinde reactie op het kind” / “een christelijke houding”"
+      },
+      {
+        "location": "subtitle",
+        "severity": "minor",
+        "source_quote": "A SACRED TRUST",
+        "suggested_fix": "Gebruik bijvoorbeeld ‘EEN HEILIGE VERANTWOORDELIJKHEID’ om de betekenis van ‘trust’ als toevertrouwde verantwoordelijkheid weer te geven.",
+        "translation_quote": "EEN HEILIGE VERTROUWENSBAND"
+      }
+    ],
+    "findings_complete": true,
+    "passed": true,
+    "score": 97
+  }
+}

@@ -1,0 +1,14 @@
+{
+  "findings": [
+    {
+      "location": "Абзац с цитатой «Прекрасно родиться в христианской семье»",
+      "severity": "minor",
+      "source_quote": "no one has the right to think he is a child of God",
+      "suggested_fix": "«Но никто не вправе считать себя дитём Божьим...»",
+      "translation_quote": "Но никто не вправе считать себя дитя Божьим"
+    }
+  ],
+  "outcome": "complete",
+  "reason": null,
+  "stage": "terminal"
+}

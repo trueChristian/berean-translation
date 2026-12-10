@@ -1,0 +1,38 @@
+{
+  "provenance": {
+    "model": "gpt-6-luna",
+    "request_id": "33218d4e-1fa8-432d-a607-4f6844b4d9ae",
+    "response_id": "chatcmpl-EtMCJP41dkF0rKdNlmG0MC0GyFEMs",
+    "usage": {
+      "completion_tokens": 827,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 628,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 6902,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 5799,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 7729
+    }
+  },
+  "received_at": "2026-12-10T00:31:36+00:00",
+  "result": {
+    "findings": [
+      {
+        "location": "Paragraph beginning “As the days turned into weeks”",
+        "severity": "major",
+        "source_quote": "Soon, she was allowing Heidi to go through the “forbidden” attic to retrieve sewing supplies, materials and an unfinished rug made from wool coats.",
+        "suggested_fix": "עד מהרה הרשתה דורותי להיידי להיכנס לעליית הגג „האסורה” כדי להוציא משם אביזרי תפירה, בדים ושטיח לא גמור העשוי ממעילי צמר.",
+        "translation_quote": "עד מהרה הרשתה לה היידי להיכנס לעליית הגג „האסורה” כדי להוציא משם אביזרי תפירה, בדים ושטיח לא גמור העשוי ממעילי צמר."
+      }
+    ],
+    "findings_complete": true,
+    "passed": false,
+    "score": 93
+  }
+}

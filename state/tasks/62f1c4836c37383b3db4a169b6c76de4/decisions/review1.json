@@ -1,0 +1,14 @@
+{
+  "findings": [
+    {
+      "location": "source.html, paragraph beginning “As the excitement grew”; translation.html, corresponding paragraph",
+      "severity": "major",
+      "source_quote": "“so did the rumors and so did the disapproval of the like such.”",
+      "suggested_fix": "Replace “de afkeuring van gelijkgezinden” with “de afkeuring van zulke bijeenkomsten” to convey disapproval of what was happening, rather than implying that like-minded people were disapproving.",
+      "translation_quote": "“namen ook de geruchten en de afkeuring van gelijkgezinden toe.”"
+    }
+  ],
+  "outcome": "quality_rejection",
+  "reason": null,
+  "stage": "review1"
+}

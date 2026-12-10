@@ -1,0 +1,38 @@
+{
+  "provenance": {
+    "model": "gpt-6-luna",
+    "request_id": "9fbf2e4a-b7ab-4706-90ec-f5221d07f75b",
+    "response_id": "chatcmpl-EtMDtKbEQjIQ8YE4iHQtFrZNsYDnN",
+    "usage": {
+      "completion_tokens": 954,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 857,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 6897,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 5794,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 7851
+    }
+  },
+  "received_at": "2026-12-10T00:31:40+00:00",
+  "result": {
+    "findings": [
+      {
+        "location": "Second section, paragraph 3",
+        "severity": "major",
+        "source_quote": "the only plain church people in Australia",
+        "suggested_fix": "die enigste mense uit ’n Plain Church-gemeenskap in Australië",
+        "translation_quote": "die enigste gewone kerkmense in Australië"
+      }
+    ],
+    "findings_complete": true,
+    "passed": false,
+    "score": 93
+  }
+}

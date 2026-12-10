@@ -1,0 +1,32 @@
+{
+  "received_at": "2026-12-10T00:31:50+00:00",
+  "response": {
+    "content": "{\"findings\":[{\"location\":\"Deuxième section, paragraphe 3\",\"severity\":\"minor\",\"source_quote\":\"“the only plain church people in Australia”\",\"suggested_fix\":\"Reformuler pour désigner les membres d’une Église de tradition « plain », plutôt que les seuls chrétiens d’une Église dite simple ; par exemple : « les seuls membres d’une Église de tradition simple en Australie ».\",\"translation_quote\":\"« les seuls chrétiens d’une Église simple en Australie »\"},{\"location\":\"Quatrième section, réponse de la rédaction, paragraphe 3\",\"severity\":\"minor\",\"source_quote\":\"“full of the Bible, mixed with other words”\",\"suggested_fix\":\"Corriger l’accord et la tournure : « rempli de Bible, mêlée à d’autres mots ».\",\"translation_quote\":\"« rempli de la Bible, mêlée à d’autres mots »\"}],\"findings_complete\":true,\"passed\":true,\"score\":98}",
+    "content_bytes": 869,
+    "content_evidence_truncated": false,
+    "content_sha256": "bae9512acb90ff8322bdacce350aaae66d155c571b937c853b8b903db25a36d6",
+    "finish_reason": "stop",
+    "model": "gpt-6-luna",
+    "outcome": "structured_response",
+    "provider_failure": null,
+    "usage": {
+      "completion_tokens": 1060,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 842,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 6701,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 5598,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 7761
+    }
+  },
+  "review_attempts": 1,
+  "stage": "review1",
+  "translation_attempts": 1
+}

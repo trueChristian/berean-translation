@@ -1,0 +1,21 @@
+{
+  "findings": [
+    {
+      "location": "HTML paragraph 3",
+      "severity": "major",
+      "source_quote": "“Keep experiencing the satisfaction that I am.”",
+      "suggested_fix": "Replace «الاكتفاء الذي أجده أنا» with «الاكتفاء الذي أكونه أنا» to preserve that God himself is the satisfaction.",
+      "translation_quote": "«واصل اختبار الاكتفاء الذي أجده أنا.»"
+    },
+    {
+      "location": "HTML paragraph 3",
+      "severity": "major",
+      "source_quote": "“Don’t be anxious. Don’t worry.”",
+      "suggested_fix": "Translate the two distinct instructions as «لا تكن قلقًا. لا تقلق.»",
+      "translation_quote": "«لا تقلق. لا تحزن.»"
+    }
+  ],
+  "outcome": "quality_rejection",
+  "reason": null,
+  "stage": "review1"
+}

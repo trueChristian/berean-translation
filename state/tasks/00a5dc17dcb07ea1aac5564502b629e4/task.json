@@ -5,7 +5,6 @@
   "autonomous_recovery": false,
   "base_html_sha256": null,
   "base_metadata_sha256": null,
-  "batch": "e1282aa3143f4e5b8da86260bcce5624",
   "campaign": "auto-6d2c6dce4c5f91c1c06dcdf49200bf3063f29e1ff859831c1107407ad24eac27",
   "created_at": "2026-12-04T11:20:40+00:00",
   "events": [
@@ -28,10 +27,39 @@
         },
         "total_tokens": 11846
       }
+    },
+    {
+      "model": "gpt-6-luna",
+      "stage": "review1",
+      "usage": {
+        "completion_tokens": 989,
+        "completion_tokens_details": {
+          "accepted_prediction_tokens": 0,
+          "audio_tokens": 0,
+          "reasoning_tokens": 846,
+          "rejected_prediction_tokens": 0
+        },
+        "prompt_tokens": 12172,
+        "prompt_tokens_details": {
+          "audio_tokens": 0,
+          "cache_write_tokens": 11069,
+          "cached_tokens": 1100
+        },
+        "total_tokens": 13161
+      }
     }
   ],
   "failure_kind": "structured_response",
-  "findings": [],
+  "findings": [
+    {
+      "location": "Practical Righteousness, bullet on promises",
+      "severity": "minor",
+      "source_quote": "“When Dwight found himself in the midst of hundreds of requests, he was slow to say ‘yes’...”",
+      "suggested_fix": "“Dwight alipojikuta akipokea mamia ya maombi ya mambo mbalimbali, alisita kusema ‘ndiyo’...”",
+      "translation_quote": "“Dwight alipojikuta akipokea mamia ya maombi, alisita kusema ‘ndiyo’...”"
+    }
+  ],
+  "finished_at": "2026-12-10T00:31:07+00:00",
   "id": "00a5dc17dcb07ea1aac5564502b629e4",
   "issue_id": "58e5607a-c1e0-472f-9c84-1527f23cc887",
   "language": "swa",
@@ -120,9 +148,11 @@
     }
   },
   "protected": false,
+  "quality_score": 97,
   "rejection_reason": "Audit the full candidate against the authoritative English and substantiate each finding",
   "review_attempts": 1,
   "review_model": "gpt-6-luna",
+  "review_model_actual": "gpt-6-luna",
   "source_snapshot": "state/sources/c9e2f2e7bbdec2080708e79ed62dff365fd9babcfa09520d00053e4a3f34d64e.json",
   "stage": "review1",
   "stage_budget": {
@@ -138,7 +168,7 @@
     "total_reserved_usd": 0.092095,
     "version": 1
   },
-  "status": "in_batch",
+  "status": "complete",
   "translation_attempts": 1,
   "translation_key": "3650ba3406f02692a37169e63ee1eb8a3c8bb921eac33d33136c5d1f5a2dfe7c",
   "translation_model_actual": "gpt-6-luna"

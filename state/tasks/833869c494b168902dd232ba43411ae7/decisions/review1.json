@@ -1,0 +1,21 @@
+{
+  "findings": [
+    {
+      "location": "Stanza 2, line 3",
+      "severity": "major",
+      "source_quote": "Leaned me against the tree to die",
+      "suggested_fix": "Ik leunde tegen de boom om te sterven",
+      "translation_quote": "Men leunde mij tegen de boom om te sterven"
+    },
+    {
+      "location": "Stanza 3, lines 4–5",
+      "severity": "major",
+      "source_quote": "Can he have followed far / Who has no wound?",
+      "suggested_fix": "Kan hij ver zijn gekomen / die geen wond heeft?",
+      "translation_quote": "Kan hij ver zijn gevolgd / Die geen wond heeft?"
+    }
+  ],
+  "outcome": "quality_rejection",
+  "reason": null,
+  "stage": "review1"
+}

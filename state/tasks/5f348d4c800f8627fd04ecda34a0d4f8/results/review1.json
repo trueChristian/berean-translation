@@ -1,0 +1,45 @@
+{
+  "provenance": {
+    "model": "gpt-6-luna",
+    "request_id": "4a792d17-74cb-4011-b401-31a17e1410f1",
+    "response_id": "chatcmpl-EtMD1MvWykfbEksXytNJyKjfDg3Yg",
+    "usage": {
+      "completion_tokens": 692,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 437,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 3764,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 2661,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 4456
+    }
+  },
+  "received_at": "2026-12-10T00:31:42+00:00",
+  "result": {
+    "findings": [
+      {
+        "location": "Paragraphe 4, citation sur la nature humaine",
+        "severity": "major",
+        "source_quote": "“If you attain your best, you have not commenced Christ.”",
+        "suggested_fix": "Remplacer « Même si vous atteignez votre meilleur niveau, vous n’avez pas encore commencé à connaître le Christ » par une formulation qui conserve l’idée de ne pas avoir commencé à vivre ou à expérimenter Christ, par exemple : « Même si vous atteignez votre meilleur niveau, vous n’avez pas encore commencé à vivre Christ. »",
+        "translation_quote": "« Même si vous atteignez votre meilleur niveau, vous n’avez pas encore commencé à connaître le Christ. »"
+      },
+      {
+        "location": "Paragraphe 4, citation sur la nature humaine",
+        "severity": "major",
+        "source_quote": "“in whom I am well pleased”",
+        "suggested_fix": "Remplacer « en qui j’ai mis toute mon affection » par « en qui je trouve toute ma satisfaction » ou une formulation équivalente qui exprime que Dieu est pleinement satisfait de lui.",
+        "translation_quote": "« en qui j’ai mis toute mon affection »"
+      }
+    ],
+    "findings_complete": true,
+    "passed": false,
+    "score": 91
+  }
+}

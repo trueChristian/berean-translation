@@ -1,0 +1,38 @@
+{
+  "provenance": {
+    "model": "gpt-6-luna",
+    "request_id": "29426cb4-c817-4d50-915b-e34dfd13739f",
+    "response_id": "chatcmpl-EtMBykA6DHVKXnOuFD0grbXP5cLOc",
+    "usage": {
+      "completion_tokens": 742,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 622,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 4903,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 3800,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 5645
+    }
+  },
+  "received_at": "2026-12-10T00:31:26+00:00",
+  "result": {
+    "findings": [
+      {
+        "location": "blockquote, 2 Timotius 4:2",
+        "severity": "minor",
+        "source_quote": "“reprove, rebuke, exhort”",
+        "suggested_fix": "Ubah menjadi “tegurlah, hardiklah, dan nasihatilah” agar ketiga perintah dalam sumber tetap terwakili.",
+        "translation_quote": "“tegurlah, nasihatilah dan doronglah”"
+      }
+    ],
+    "findings_complete": true,
+    "passed": true,
+    "score": 98
+  }
+}

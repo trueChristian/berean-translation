@@ -1,0 +1,14 @@
+{
+  "findings": [
+    {
+      "location": "Τρίτη παράγραφος, πρόταση που αρχίζει «Ταυτόχρονα…»",
+      "severity": "minor",
+      "source_quote": "you should also sense the burdens of other brothers and sisters in the meeting.",
+      "suggested_fix": "Αντικαταστήστε το «τα φορτία των άλλων αδελφών και αδελφών στη συνάθροιση» με «τα φορτία των υπόλοιπων μελών της συνάθροισης».",
+      "translation_quote": "θα πρέπει επίσης να αισθάνεσαι τα φορτία των άλλων αδελφών και αδελφών στη συνάθροιση."
+    }
+  ],
+  "outcome": "quality_pass",
+  "reason": null,
+  "stage": "review1"
+}

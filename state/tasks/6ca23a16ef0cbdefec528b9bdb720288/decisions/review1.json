@@ -1,0 +1,21 @@
+{
+  "findings": [
+    {
+      "location": "Catatan kaki 3",
+      "severity": "minor",
+      "source_quote": "“The libertines, mystics, and militant social revolutionaries failed to crystallize into anything enduring.”",
+      "suggested_fix": "“Kaum libertarian, mistikus, dan revolusioner sosial militan gagal berkembang menjadi sesuatu yang bertahan lama.”",
+      "translation_quote": "“Kaum libertin, mistikus, dan revolusioner sosial militan gagal berkembang menjadi sesuatu yang bertahan lama.”"
+    },
+    {
+      "location": "Catatan kaki 1",
+      "severity": "minor",
+      "source_quote": "“from which he later recovered and repented from.”",
+      "suggested_fix": "“yang kemudian ia tinggalkan dan sesali.”",
+      "translation_quote": "“yang kemudian ia pulihkan dan sesali.”"
+    }
+  ],
+  "outcome": "quality_pass",
+  "reason": null,
+  "stage": "review1"
+}

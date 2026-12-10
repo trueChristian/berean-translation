@@ -1,0 +1,14 @@
+{
+  "findings": [
+    {
+      "location": "HTML, first paragraph",
+      "severity": "minor",
+      "source_quote": "“in solemn triumph and at leisure”",
+      "suggested_fix": "Replace “গম্ভীর বিজয়ে এবং অবকাশে” with a more natural phrase such as “গম্ভীর বিজয়ভাব নিয়ে, ধীরেসুস্থে” to convey a calm, unhurried triumph.",
+      "translation_quote": "“গম্ভীর বিজয়ে এবং অবকাশে”"
+    }
+  ],
+  "outcome": "complete",
+  "reason": null,
+  "stage": "terminal"
+}

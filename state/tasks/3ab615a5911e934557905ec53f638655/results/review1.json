@@ -1,0 +1,38 @@
+{
+  "provenance": {
+    "model": "gpt-6-luna",
+    "request_id": "f07c4568-8359-4b62-ab25-5b94db54b93d",
+    "response_id": "chatcmpl-EtMC438g7epKwUhIH3ktQb7fh1Nsc",
+    "usage": {
+      "completion_tokens": 725,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 512,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 5623,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 4520,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 6348
+    }
+  },
+  "received_at": "2026-12-10T00:31:27+00:00",
+  "result": {
+    "findings": [
+      {
+        "location": "Paragraph 8, quotation and explanation of 1 Corinthians 3:9",
+        "severity": "major",
+        "source_quote": "“Ye are God’s husbandry.” ... “a more proper rendering would be, ‘Ye are God’s field.’ ... the Greek term from which husbandry is translated in our common version signifies a cultivated field.",
+        "suggested_fix": "Preserve the source’s distinction between the common-version rendering and the proposed rendering: for example, quote «Dere er Guds åkerbruk» first, then «Dere er Guds åker», and say that the Greek term translated as «åkerbruk» signifies a cultivated field.",
+        "translation_quote": "«Dere er Guds åker.» ... «Dere er Guds åker.» ... det greske ordet som er oversatt med «åker» i vår vanlige oversettelse, betyr en dyrket mark."
+      }
+    ],
+    "findings_complete": true,
+    "passed": false,
+    "score": 92
+  }
+}

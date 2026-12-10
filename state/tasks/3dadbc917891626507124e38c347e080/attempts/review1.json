@@ -1,0 +1,32 @@
+{
+  "received_at": "2026-12-10T00:31:28+00:00",
+  "response": {
+    "content": "{\"findings\":[{\"location\":\"HTML, paragrafo che inizia «Forse non abbiamo bisogno…»\",\"severity\":\"major\",\"source_quote\":\"we, like men in times past, will see our children taken from us.\",\"suggested_fix\":\"Replace with «potremmo vedere portarci via i nostri figli», preserving that the children are taken away from the parents.\",\"translation_quote\":\"potremmo vedere i nostri figli portarci via.\"}],\"findings_complete\":true,\"passed\":false,\"score\":92}",
+    "content_bytes": 450,
+    "content_evidence_truncated": false,
+    "content_sha256": "3b78e0cc17f82ae8bcf904250c0626ebe736429e7ac63f7d780988174673609f",
+    "finish_reason": "stop",
+    "model": "gpt-6-luna",
+    "outcome": "structured_response",
+    "provider_failure": null,
+    "usage": {
+      "completion_tokens": 576,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 457,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 8274,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 7171,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 8850
+    }
+  },
+  "review_attempts": 1,
+  "stage": "review1",
+  "translation_attempts": 1
+}

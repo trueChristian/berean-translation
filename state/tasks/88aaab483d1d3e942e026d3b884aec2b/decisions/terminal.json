@@ -1,0 +1,14 @@
+{
+  "findings": [
+    {
+      "location": "First paragraph, quoted preface",
+      "severity": "minor",
+      "source_quote": "a precisely literary production",
+      "suggested_fix": "ett litterärt verk med hög stilistisk precision",
+      "translation_quote": "ett precisionslitterärt verk"
+    }
+  ],
+  "outcome": "complete",
+  "reason": null,
+  "stage": "terminal"
+}

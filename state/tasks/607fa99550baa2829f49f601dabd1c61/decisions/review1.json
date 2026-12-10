@@ -1,0 +1,14 @@
+{
+  "findings": [
+    {
+      "location": "Opening quotation; repeated in the missionary’s reading",
+      "severity": "major",
+      "source_quote": "“The angel of the LORD encampeth round about them that fear Him, and delivereth them.”",
+      "suggested_fix": "In both occurrences, replace “যারা তাঁকে ভয় করে” with “যারা সদাপ্রভুকে ভয় করে” so the pronoun clearly refers to the LORD, not the angel.",
+      "translation_quote": "“সদাপ্রভুর দূত তাদের চারদিকে শিবির স্থাপন করেন, যারা তাঁকে ভয় করে, আর তাদের উদ্ধার করেন।”"
+    }
+  ],
+  "outcome": "quality_rejection",
+  "reason": null,
+  "stage": "review1"
+}

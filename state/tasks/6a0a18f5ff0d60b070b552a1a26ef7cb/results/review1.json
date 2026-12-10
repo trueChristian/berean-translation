@@ -1,0 +1,52 @@
+{
+  "provenance": {
+    "model": "gpt-6-luna",
+    "request_id": "e81932a7-7baa-428b-8763-6900779fcf7f",
+    "response_id": "chatcmpl-EtMC4w3C8c7GwfkOpFVzs8wR1U7Od",
+    "usage": {
+      "completion_tokens": 1261,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 1002,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 7618,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 6515,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 8879
+    }
+  },
+  "received_at": "2026-12-10T00:31:48+00:00",
+  "result": {
+    "findings": [
+      {
+        "location": "Heading: “God is Jealous for His Testimony”",
+        "severity": "minor",
+        "source_quote": "God is Jealous for His Testimony",
+        "suggested_fix": "God ywer vir sy getuienis",
+        "translation_quote": "God is jaloers op sy getuienis"
+      },
+      {
+        "location": "Paragraph beginning “Daar word gesê dat dit twee-en-vyftig dae...”",
+        "severity": "minor",
+        "source_quote": "God’s will happens as men and women pray it into being.",
+        "suggested_fix": "Dit bewys weer aan ons dat God se wil tot stand kom wanneer mans en vroue daarvoor bid.",
+        "translation_quote": "Dit bewys weer aan ons dat God se wil geskied wanneer mans en vroue daarvoor bid."
+      },
+      {
+        "location": "Paragraph beginning “Toe het Nehemia iets gedoen...”",
+        "severity": "minor",
+        "source_quote": "No one dared to present himself in this manner.",
+        "suggested_fix": "Niemand het dit gewaag om op dié manier voor die koning te verskyn nie.",
+        "translation_quote": "Niemand het dit gewaag om hom op dié manier aan te bied nie."
+      }
+    ],
+    "findings_complete": true,
+    "passed": true,
+    "score": 97
+  }
+}

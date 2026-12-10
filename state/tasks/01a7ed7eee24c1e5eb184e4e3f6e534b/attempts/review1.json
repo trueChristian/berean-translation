@@ -1,0 +1,32 @@
+{
+  "received_at": "2026-12-10T00:31:07+00:00",
+  "response": {
+    "content": "{\"findings\":[{\"location\":\"Paragraph 2\",\"severity\":\"major\",\"source_quote\":\"“with giving yourself totally and unreservedly to me”\",\"suggested_fix\":\"Replace “kwa kujitoa kwangu kikamilifu na bila kujizuia” with “kwa kujitoa kikamilifu na bila kujizuia kwangu” to make clear that the person is giving themselves to God.\",\"translation_quote\":\"“kwa kujitoa kwangu kikamilifu na bila kujizuia”\"}],\"findings_complete\":true,\"passed\":false,\"score\":93}",
+    "content_bytes": 457,
+    "content_evidence_truncated": false,
+    "content_sha256": "cc44092b745a5dd3fccade14ae427011f381fc8641cba4a19b0a331aa16dbcac",
+    "finish_reason": "stop",
+    "model": "gpt-6-luna",
+    "outcome": "structured_response",
+    "provider_failure": null,
+    "usage": {
+      "completion_tokens": 432,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 306,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 2295,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 1192,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 2727
+    }
+  },
+  "review_attempts": 1,
+  "stage": "review1",
+  "translation_attempts": 1
+}

@@ -1,0 +1,38 @@
+{
+  "provenance": {
+    "model": "gpt-6-luna",
+    "request_id": "29ec2b4d-ee1f-4765-a653-4405b5f5beb9",
+    "response_id": "chatcmpl-EtMBwKjCKfpTXZm3Pb1SJ06BGxfLp",
+    "usage": {
+      "completion_tokens": 1060,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 787,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 6786,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 5683,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 7846
+    }
+  },
+  "received_at": "2026-12-10T00:31:11+00:00",
+  "result": {
+    "findings": [
+      {
+        "location": "First section, paragraph beginning “At this point”; third section, salutation and paragraph beginning “I would like to thank you”; editor’s reply in the final section",
+        "severity": "major",
+        "source_quote": "“Charity Christian Fellowship”; “Charity Gospel Tape Ministry”; “Dear Charity Ministry”; “I have developed a Charity mindset—‘What would Charity say about this or that.’”",
+        "suggested_fix": "Preserve “Charity” as the organization’s name rather than translating it as “love.” For example, use «جمعية تشاريتي المسيحية» and «خدمة أشرطة إنجيل تشاريتي» for the organization names; in the later letter, use «عقلية تشاريتي — ماذا ستقول تشاريتي عن هذا الأمر أو ذاك؟» and address «خدمة تشاريتي».",
+        "translation_quote": "“جمعية زمالة المحبة المسيحية” and “خدمة أشرطة إنجيل المحبة”; later, “إلى خدمة المحبة” and “عقلية «المحبة» — «ماذا ستقول المحبة عن هذا الأمر أو ذاك؟»”"
+      }
+    ],
+    "findings_complete": true,
+    "passed": false,
+    "score": 92
+  }
+}

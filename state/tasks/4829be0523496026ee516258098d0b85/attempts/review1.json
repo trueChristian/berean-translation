@@ -1,0 +1,32 @@
+{
+  "received_at": "2026-12-10T00:31:33+00:00",
+  "response": {
+    "content": "{\"findings\":[{\"location\":\"HTML, paragraph beginning “একজন লোক ছিলেন কাছের একটি গ্রামের প্রধান”\",\"severity\":\"major\",\"source_quote\":\"They also told us that the chief from Karaga comes and sacrifices a cow to this idol sometimes.\",\"suggested_fix\":\"তারা আরও বলেছিল, কারাগা শহরের প্রধান কখনো কখনো এসে এই প্রতিমার উদ্দেশে একটি গরু বলি দেন।\",\"translation_quote\":\"তারা আরও বলেছিল, কারাগার প্রধান কখনো কখনো এসে এই প্রতিমার উদ্দেশে একটি গরু বলি দেন।\"}],\"findings_complete\":true,\"passed\":false,\"score\":93}",
+    "content_bytes": 846,
+    "content_evidence_truncated": false,
+    "content_sha256": "2b79f5baedd2d148aa8e902ee24d32437863f75cd138b38ccd791b9a80f875f3",
+    "finish_reason": "stop",
+    "model": "gpt-6-luna",
+    "outcome": "structured_response",
+    "provider_failure": null,
+    "usage": {
+      "completion_tokens": 644,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 497,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 5688,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 4585,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 6332
+    }
+  },
+  "review_attempts": 1,
+  "stage": "review1",
+  "translation_attempts": 1
+}

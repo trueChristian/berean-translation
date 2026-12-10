@@ -5,7 +5,6 @@
   "autonomous_recovery": false,
   "base_html_sha256": null,
   "base_metadata_sha256": null,
-  "batch": "e1282aa3143f4e5b8da86260bcce5624",
   "campaign": "auto-6d2c6dce4c5f91c1c06dcdf49200bf3063f29e1ff859831c1107407ad24eac27",
   "created_at": "2026-12-04T11:20:39+00:00",
   "events": [
@@ -28,10 +27,39 @@
         },
         "total_tokens": 7930
       }
+    },
+    {
+      "model": "gpt-6-luna",
+      "stage": "review1",
+      "usage": {
+        "completion_tokens": 775,
+        "completion_tokens_details": {
+          "accepted_prediction_tokens": 0,
+          "audio_tokens": 0,
+          "reasoning_tokens": 650,
+          "rejected_prediction_tokens": 0
+        },
+        "prompt_tokens": 8284,
+        "prompt_tokens_details": {
+          "audio_tokens": 0,
+          "cache_write_tokens": 7181,
+          "cached_tokens": 1100
+        },
+        "total_tokens": 9059
+      }
     }
   ],
   "failure_kind": "structured_response",
-  "findings": [],
+  "findings": [
+    {
+      "location": "Article, paragraph 3",
+      "severity": "minor",
+      "source_quote": "“if he is not turned away”",
+      "suggested_fix": "Ganti “jika ia tidak diusir” dengan “jika ia tidak diabaikan” atau “jika ia tidak ditolak” agar maknanya tetap bahwa anak tidak diacuhkan saat mencari perhatian.",
+      "translation_quote": "“jika ia tidak diusir”"
+    }
+  ],
+  "finished_at": "2026-12-10T00:31:25+00:00",
   "id": "3145a53ff9b9ab4555de4c2f0e2b47f8",
   "issue_id": "535e096a-7dbd-4c94-9d0b-76b121c8bed1",
   "language": "ind",
@@ -120,9 +148,11 @@
     }
   },
   "protected": false,
+  "quality_score": 98,
   "rejection_reason": "Audit the full candidate against the authoritative English and substantiate each finding",
   "review_attempts": 1,
   "review_model": "gpt-6-luna",
+  "review_model_actual": "gpt-6-luna",
   "source_snapshot": "state/sources/3266d10ccb446341ca2c3a60cf2c948e14ff441cfb7012f57cac9ba9409f67c2.json",
   "stage": "review1",
   "stage_budget": {
@@ -138,7 +168,7 @@
     "total_reserved_usd": 0.090054,
     "version": 1
   },
-  "status": "in_batch",
+  "status": "complete",
   "translation_attempts": 1,
   "translation_key": "85d1dc5d6eb583be3dcfdebc1bf06382a7ffa42ce73ca1215e199f5e5a61ba81",
   "translation_model_actual": "gpt-6-luna"

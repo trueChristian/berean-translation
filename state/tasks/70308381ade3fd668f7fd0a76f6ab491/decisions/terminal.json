@@ -1,0 +1,21 @@
+{
+  "findings": [
+    {
+      "location": "Deuxième section, paragraphe 3",
+      "severity": "minor",
+      "source_quote": "“the only plain church people in Australia”",
+      "suggested_fix": "Reformuler pour désigner les membres d’une Église de tradition « plain », plutôt que les seuls chrétiens d’une Église dite simple ; par exemple : « les seuls membres d’une Église de tradition simple en Australie ».",
+      "translation_quote": "« les seuls chrétiens d’une Église simple en Australie »"
+    },
+    {
+      "location": "Quatrième section, réponse de la rédaction, paragraphe 3",
+      "severity": "minor",
+      "source_quote": "“full of the Bible, mixed with other words”",
+      "suggested_fix": "Corriger l’accord et la tournure : « rempli de Bible, mêlée à d’autres mots ».",
+      "translation_quote": "« rempli de la Bible, mêlée à d’autres mots »"
+    }
+  ],
+  "outcome": "complete",
+  "reason": null,
+  "stage": "terminal"
+}

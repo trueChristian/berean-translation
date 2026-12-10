@@ -1,0 +1,32 @@
+{
+  "received_at": "2026-12-10T00:31:27+00:00",
+  "response": {
+    "content": "{\"findings\":[{\"location\":\"Article, paragraph beginning « Une déclaration officielle publiée par le congrès »\",\"severity\":\"major\",\"source_quote\":\"“No one religion can irradiate another,” it said\",\"suggested_fix\":\"Remplacer « Aucune religion ne peut en éliminer une autre » par « Aucune religion ne peut en éclairer une autre » afin de préserver le sens de « irradiate » dans cette citation.\",\"translation_quote\":\"« Aucune religion ne peut en éliminer une autre »\"}],\"findings_complete\":true,\"passed\":false,\"score\":92}",
+    "content_bytes": 537,
+    "content_evidence_truncated": false,
+    "content_sha256": "d990009bcc8ca2156a242960a93a385a56f235307088a76e0cd3cf38da8ff1f7",
+    "finish_reason": "stop",
+    "model": "gpt-6-luna",
+    "outcome": "structured_response",
+    "provider_failure": null,
+    "usage": {
+      "completion_tokens": 766,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 630,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 4834,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 3731,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 5600
+    }
+  },
+  "review_attempts": 1,
+  "stage": "review1",
+  "translation_attempts": 1
+}

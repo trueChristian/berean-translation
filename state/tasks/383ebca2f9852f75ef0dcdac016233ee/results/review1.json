@@ -1,0 +1,38 @@
+{
+  "provenance": {
+    "model": "gpt-6-luna",
+    "request_id": "ef3658c9-9147-4074-ac4e-bf79e385d80e",
+    "response_id": "chatcmpl-EtMDCAAsuf6SkwOLp5VBCtQ87teus",
+    "usage": {
+      "completion_tokens": 423,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 321,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 2465,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 1362,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 2888
+    }
+  },
+  "received_at": "2026-12-10T00:31:27+00:00",
+  "result": {
+    "findings": [
+      {
+        "location": "HTML, dialogue: “I have no watchmen”",
+        "severity": "minor",
+        "source_quote": "“only a cook and a little herd boy”",
+        "suggested_fix": "“apenas um cozinheiro e um menino que cuidava do rebanho”",
+        "translation_quote": "“apenas um cozinheiro e um pequeno pastor”"
+      }
+    ],
+    "findings_complete": true,
+    "passed": true,
+    "score": 99
+  }
+}

@@ -1,0 +1,21 @@
+{
+  "findings": [
+    {
+      "location": "Footnote 1",
+      "severity": "major",
+      "source_quote": "“pottage” as “a thick vegetable soup.”",
+      "suggested_fix": "Η Thompson Chain Reference Study Bible ορίζει τη λέξη «pottage» ως «πηχτή σούπα λαχανικών».",
+      "translation_quote": "ορίζει τη λέξη «πιάτο» ως «πηχτή σούπα λαχανικών»"
+    },
+    {
+      "location": "Paragraph 8",
+      "severity": "minor",
+      "source_quote": "“whirring, purring, sputtering machines”",
+      "suggested_fix": "Replace «sputterάρουν» with a natural Greek rendering, such as «κάνουν διακεκομμένους θορύβους».",
+      "translation_quote": "«βουίζουν, γουργουρίζουν και sputterάρουν»"
+    }
+  ],
+  "outcome": "quality_rejection",
+  "reason": null,
+  "stage": "review1"
+}

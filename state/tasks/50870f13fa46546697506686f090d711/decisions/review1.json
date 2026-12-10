@@ -1,0 +1,14 @@
+{
+  "findings": [
+    {
+      "location": "Стихотворение, 3-я строка",
+      "severity": "minor",
+      "source_quote": "I want to be a pleasing child,",
+      "suggested_fix": "Хочу я быть Тебе отрадным чадом,",
+      "translation_quote": "Хочу я быть послушным чадом,"
+    }
+  ],
+  "outcome": "quality_pass",
+  "reason": null,
+  "stage": "review1"
+}

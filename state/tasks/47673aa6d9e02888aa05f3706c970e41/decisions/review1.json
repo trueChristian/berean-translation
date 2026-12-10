@@ -1,0 +1,21 @@
+{
+  "findings": [
+    {
+      "location": "বিদায়পত্রের আগে বর্ণনা",
+      "severity": "major",
+      "source_quote": "“clear and yet as unnecessarily offensive as possible”",
+      "suggested_fix": "“স্পষ্ট, অথচ যতটা সম্ভব অপ্রয়োজনীয়ভাবে আঘাতকারী”",
+      "translation_quote": "“স্পষ্ট হোক, তবে যেন যতটা সম্ভব অপ্রয়োজনীয়ভাবে আঘাত না করে”"
+    },
+    {
+      "location": "পাদটীকা ২",
+      "severity": "major",
+      "source_quote": "“a sort of imbalance towards ecumenicalism”",
+      "suggested_fix": "“বিশ্বমণ্ডলীর ঐক্যবাদ (ইকিউমেনিজম)-এর দিকে একধরনের ভারসাম্যহীনতা”",
+      "translation_quote": "“বিশ্বজনীনতাবাদের দিকে একধরনের ভারসাম্যহীনতা”"
+    }
+  ],
+  "outcome": "quality_rejection",
+  "reason": null,
+  "stage": "review1"
+}

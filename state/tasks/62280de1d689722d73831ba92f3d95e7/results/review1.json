@@ -1,0 +1,38 @@
+{
+  "provenance": {
+    "model": "gpt-6-luna",
+    "request_id": "556d0f81-27fb-46aa-b215-a563aa978edc",
+    "response_id": "chatcmpl-EtMD5XtiWa1G4gzt7WA79c0t59TTz",
+    "usage": {
+      "completion_tokens": 639,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 509,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 5122,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 4019,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 5761
+    }
+  },
+  "received_at": "2026-12-10T00:31:44+00:00",
+  "result": {
+    "findings": [
+      {
+        "location": "Абзац 4, цитата из Еф. 2:11–22",
+        "severity": "major",
+        "source_quote": "“fellow citizens with the saints, and of the household of God”",
+        "suggested_fix": "Заменить «согражданами святым и своими Богу» на «согражданами святым и членами Божьего дома».",
+        "translation_quote": "«согражданами святым и своими Богу»"
+      }
+    ],
+    "findings_complete": true,
+    "passed": false,
+    "score": 97
+  }
+}

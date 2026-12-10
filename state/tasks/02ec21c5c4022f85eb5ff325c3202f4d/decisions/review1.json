@@ -1,0 +1,14 @@
+{
+  "findings": [
+    {
+      "location": "Subtitle; paragraphs under “A GODLY, DETERMINED MOTHER” and “CONCLUSION”",
+      "severity": "major",
+      "source_quote": "“THE LABORS OF A SINGLE MOM”; “every single mom who longs to raise children for God without a father”; “every single mother who longs for godliness in her children”",
+      "suggested_fix": "Use “أم تعول أطفالها وحدها” or “أم وحيدة” in these locations so the text describes a mother raising children without a father, without implying she is unmarried.",
+      "translation_quote": "“جهود أم عزباء”; “كل أم عزباء تتوق إلى تربية أطفالها لله من دون أب”; “كل أم عزباء تتوق إلى أن يكون أطفالها أتقياء”"
+    }
+  ],
+  "outcome": "quality_rejection",
+  "reason": null,
+  "stage": "review1"
+}

@@ -1,0 +1,14 @@
+{
+  "findings": [
+    {
+      "location": "Последний абзац, цитата автора",
+      "severity": "major",
+      "source_quote": "“If your boys or girls are in their teens”",
+      "suggested_fix": "«Если ваши сыновья или дочери уже подростки, вы утратили их доверие…»",
+      "translation_quote": "«Если вашим сыновьям или дочерям уже от тринадцати до девятнадцати лет»"
+    }
+  ],
+  "outcome": "quality_rejection",
+  "reason": null,
+  "stage": "review1"
+}

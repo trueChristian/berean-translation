@@ -1,0 +1,45 @@
+{
+  "provenance": {
+    "model": "gpt-6-luna",
+    "request_id": "9f400c52-0ef9-47b9-bc97-dac6250e39d8",
+    "response_id": "chatcmpl-EtMBxhlRrH8gKKdr95NIhjlEpplUn",
+    "usage": {
+      "completion_tokens": 621,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 459,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 2371,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 1268,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 2992
+    }
+  },
+  "received_at": "2026-12-10T00:31:12+00:00",
+  "result": {
+    "findings": [
+      {
+        "location": "Paragraf 3",
+        "severity": "minor",
+        "source_quote": "Gold is poured into the furnace",
+        "suggested_fix": "Ganti “Emas dimasukkan ke dalam tungku” dengan “Emas dituangkan ke dalam tungku”.",
+        "translation_quote": "Emas dimasukkan ke dalam tungku"
+      },
+      {
+        "location": "Paragraf 3",
+        "severity": "minor",
+        "source_quote": "Corn is threshed because it is corn",
+        "suggested_fix": "Ganti “Gandum ditampi karena itu gandum” dengan “Gandum diirik karena itu gandum”.",
+        "translation_quote": "Gandum ditampi karena itu gandum"
+      }
+    ],
+    "findings_complete": true,
+    "passed": true,
+    "score": 97
+  }
+}

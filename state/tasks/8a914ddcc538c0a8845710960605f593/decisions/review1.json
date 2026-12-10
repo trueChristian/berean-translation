@@ -1,0 +1,28 @@
+{
+  "findings": [
+    {
+      "location": "Kate’s mother, paragraph beginning “Through this emotional and physical tragedy”",
+      "severity": "major",
+      "source_quote": "“As the Father healed her broken soul, her body was also healed, almost instantly.”",
+      "suggested_fix": "“जब परमपिता परमेश्वर ने उनकी टूटी हुई आत्मा को चंगा किया, तो उनका शरीर भी लगभग तुरंत चंगा हो गया।”",
+      "translation_quote": "“जब पिता ने उनकी टूटी हुई आत्मा को चंगा किया, तो उनका शरीर भी लगभग तुरंत चंगा हो गया।”"
+    },
+    {
+      "location": "Early years of training, paragraph beginning “It was the 1830’s in England”",
+      "severity": "major",
+      "source_quote": "“Do you suppose this had anything to do with the clear testimony of nonconformity that the Salvation Army had for many years?”",
+      "suggested_fix": "“क्या तुम्हें लगता है कि उद्धार सेना की कई वर्षों तक बनी रही संसार के अनुरूप न चलने की स्पष्ट गवाही का इससे कोई संबंध था?”",
+      "translation_quote": "“क्या तुम्हें लगता है कि उद्धार सेना की कई वर्षों तक बनी रही स्पष्ट असंगतता की गवाही का इससे कोई संबंध था?”"
+    },
+    {
+      "location": "Holy childhood activities — “Playing House”",
+      "severity": "minor",
+      "source_quote": "“They will need a spanking”",
+      "suggested_fix": "“उन्हें कभी-कभी पिटाई भी पड़ेगी”",
+      "translation_quote": "“उन्हें डाँट-डपट भी पड़ेगी”"
+    }
+  ],
+  "outcome": "quality_rejection",
+  "reason": null,
+  "stage": "review1"
+}

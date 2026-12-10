@@ -5,7 +5,6 @@
   "autonomous_recovery": false,
   "base_html_sha256": null,
   "base_metadata_sha256": null,
-  "batch": "e1282aa3143f4e5b8da86260bcce5624",
   "campaign": "auto-6d2c6dce4c5f91c1c06dcdf49200bf3063f29e1ff859831c1107407ad24eac27",
   "created_at": "2026-12-04T11:20:39+00:00",
   "events": [
@@ -28,10 +27,46 @@
         },
         "total_tokens": 10873
       }
+    },
+    {
+      "model": "gpt-6-luna",
+      "stage": "review1",
+      "usage": {
+        "completion_tokens": 960,
+        "completion_tokens_details": {
+          "accepted_prediction_tokens": 0,
+          "audio_tokens": 0,
+          "reasoning_tokens": 721,
+          "rejected_prediction_tokens": 0
+        },
+        "prompt_tokens": 11227,
+        "prompt_tokens_details": {
+          "audio_tokens": 0,
+          "cache_write_tokens": 10124,
+          "cached_tokens": 1100
+        },
+        "total_tokens": 12187
+      }
     }
   ],
   "failure_kind": "structured_response",
-  "findings": [],
+  "findings": [
+    {
+      "location": "HTML, paragraph beginning «La oss nå gå videre»",
+      "severity": "minor",
+      "source_quote": "“from the consciousness of God< and the demands that that awareness brings on its life.”",
+      "suggested_fix": "Fjern det overflødige «<», slik at setningen lyder «…fra bevisstheten om Gud og kravene denne bevisstheten stiller til livet.»",
+      "translation_quote": "«…fra bevisstheten om Gud< og de kravene denne bevisstheten stiller til livet.»"
+    },
+    {
+      "location": "HTML, paragraph beginning «Må Gud tilgi vår likegyldige passivitet»",
+      "severity": "minor",
+      "source_quote": "“the pleading heart of God”",
+      "suggested_fix": "Bytt «Guds bedende hjerte» med «Guds bønnfallende hjerte» eller «Guds lengtende hjerte».",
+      "translation_quote": "«Guds bedende hjerte»"
+    }
+  ],
+  "finished_at": "2026-12-10T00:31:30+00:00",
   "id": "41997c04ae426d9e9490089eebc0b720",
   "issue_id": "535e096a-7dbd-4c94-9d0b-76b121c8bed1",
   "language": "nob",
@@ -120,9 +155,11 @@
     }
   },
   "protected": false,
+  "quality_score": 98,
   "rejection_reason": "Audit the full candidate against the authoritative English and substantiate each finding",
   "review_attempts": 1,
   "review_model": "gpt-6-luna",
+  "review_model_actual": "gpt-6-luna",
   "source_snapshot": "state/sources/94093dac376b9a3e9b18287c2951d3ba454e48e2ccc021cf74ef06df9a772d14.json",
   "stage": "review1",
   "stage_budget": {
@@ -138,7 +175,7 @@
     "total_reserved_usd": 0.09214,
     "version": 1
   },
-  "status": "in_batch",
+  "status": "complete",
   "translation_attempts": 1,
   "translation_key": "0e69d748b49211cbf22edf93e2cd7b29e381a4cdddc9f324e0a9934d2e036c8a",
   "translation_model_actual": "gpt-6-luna"

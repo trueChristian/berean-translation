@@ -1,0 +1,38 @@
+{
+  "provenance": {
+    "model": "gpt-6-luna",
+    "request_id": "79b607b9-296a-4a36-ac28-c3725a4c19dd",
+    "response_id": "chatcmpl-EtMCPUy3IP1p6w9QvFxIvrYTmihpW",
+    "usage": {
+      "completion_tokens": 767,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 653,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 4707,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 3604,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 5474
+    }
+  },
+  "received_at": "2026-12-10T00:31:41+00:00",
+  "result": {
+    "findings": [
+      {
+        "location": "HTML paragraph beginning “If the soul…”",
+        "severity": "minor",
+        "source_quote": "through his renewed spirit, not firstly his soul",
+        "suggested_fix": "«اپنی تجدید شدہ روح کے وسیلے سے، نہ کہ پہلے اپنے نفس کے ذریعے»",
+        "translation_quote": "اپنے نئے کیے گئے روح کے وسیلے سے ... نہ کہ پہلے اپنے نفس کی"
+      }
+    ],
+    "findings_complete": true,
+    "passed": true,
+    "score": 96
+  }
+}

@@ -1,0 +1,38 @@
+{
+  "provenance": {
+    "model": "gpt-6-luna",
+    "request_id": "dbf2b726-8693-4ce9-b62e-1c6ab93487f3",
+    "response_id": "chatcmpl-EtMCaG6LoNx04khl3UriBMQgbpUos",
+    "usage": {
+      "completion_tokens": 899,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 743,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 6820,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 5717,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 7719
+    }
+  },
+  "received_at": "2026-12-10T00:31:56+00:00",
+  "result": {
+    "findings": [
+      {
+        "location": "Article body, paragraph beginning «في وقت لاحق من ذلك المساء»",
+        "severity": "major",
+        "source_quote": "“She was only seven when her father walked out of a church service with her”",
+        "suggested_fix": "استبدل «غادر والدها معها قداسًا في الكنيسة» بـ«خرج والدها معها من خدمة كنسية» لتجنب الإيحاء بقداس كاثوليكي غير محدد في الأصل.",
+        "translation_quote": "«لم تكن قد تجاوزت السابعة حين غادر والدها معها قداسًا في الكنيسة»"
+      }
+    ],
+    "findings_complete": true,
+    "passed": false,
+    "score": 93
+  }
+}

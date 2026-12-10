@@ -1,0 +1,32 @@
+{
+  "received_at": "2026-12-10T00:31:31+00:00",
+  "response": {
+    "content": "{\"findings\":[{\"location\":\"Poem, stanza 5, final two lines\",\"severity\":\"minor\",\"source_quote\":\"Where did it come from—truly, friend— / If not behind the mask?\",\"suggested_fix\":\"Waar het dit werklik vandaan gekom, my vriend— / as dit nie van agter die masker gekom het nie?\",\"translation_quote\":\"Waar het dit werklik vandaan gekom, my vriend— / as dit nie agter die masker was nie?\"}],\"findings_complete\":true,\"passed\":true,\"score\":98}",
+    "content_bytes": 441,
+    "content_evidence_truncated": false,
+    "content_sha256": "026de789b9a5fb291d98abcf562f2796afd3a4da30a105c34353a03b75d92952",
+    "finish_reason": "stop",
+    "model": "gpt-6-luna",
+    "outcome": "structured_response",
+    "provider_failure": null,
+    "usage": {
+      "completion_tokens": 751,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 615,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 2590,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 1487,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 3341
+    }
+  },
+  "review_attempts": 1,
+  "stage": "review1",
+  "translation_attempts": 1
+}

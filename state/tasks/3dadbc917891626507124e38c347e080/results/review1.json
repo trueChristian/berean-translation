@@ -1,0 +1,38 @@
+{
+  "provenance": {
+    "model": "gpt-6-luna",
+    "request_id": "104e4c46-a53c-406e-93ae-ddd0d14ee298",
+    "response_id": "chatcmpl-EtMCcLQsWvrGV7InVnhMr9fDzoEGs",
+    "usage": {
+      "completion_tokens": 576,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 457,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 8274,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 7171,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 8850
+    }
+  },
+  "received_at": "2026-12-10T00:31:28+00:00",
+  "result": {
+    "findings": [
+      {
+        "location": "HTML, paragrafo che inizia «Forse non abbiamo bisogno…»",
+        "severity": "major",
+        "source_quote": "we, like men in times past, will see our children taken from us.",
+        "suggested_fix": "Replace with «potremmo vedere portarci via i nostri figli», preserving that the children are taken away from the parents.",
+        "translation_quote": "potremmo vedere i nostri figli portarci via."
+      }
+    ],
+    "findings_complete": true,
+    "passed": false,
+    "score": 92
+  }
+}

@@ -1,0 +1,21 @@
+{
+  "findings": [
+    {
+      "location": "본문 2문단",
+      "severity": "major",
+      "source_quote": "“allow me to give you the most thrilling plan for your life”",
+      "suggested_fix": "“내가 네 삶을 위한 가장 가슴 벅찬 계획을 네게 주도록 허락하기를 바란다”처럼, 하나님께서 계획을 주시도록 허락한다는 뜻으로 고쳐 주세요.",
+      "translation_quote": "“네가 계획 세우기를 멈추고 바라기를 그치며 나를 받아들이기를 바란다.”"
+    },
+    {
+      "location": "본문 4문단",
+      "severity": "minor",
+      "source_quote": "“I want you to enjoy materially and concretely the everlasting union”",
+      "suggested_fix": "“아름다움과 완전함과 사랑이 이루는 영원한 연합을 육체적으로도 구체적으로 누리기를 바란다”처럼 ‘materially’의 육체적·물질적 실현의 뜻을 살려 주세요.",
+      "translation_quote": "“아름다움과 완전함과 사랑이 이루는 영원한 연합을 실제적이고 구체적으로 누리기를 바란다.”"
+    }
+  ],
+  "outcome": "quality_rejection",
+  "reason": null,
+  "stage": "review1"
+}

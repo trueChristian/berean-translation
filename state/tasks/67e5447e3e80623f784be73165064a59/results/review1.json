@@ -1,0 +1,38 @@
+{
+  "provenance": {
+    "model": "gpt-6-luna",
+    "request_id": "a2797706-35bc-4ad6-9636-5c0daedcabe2",
+    "response_id": "chatcmpl-EtMCHhfbkF9fgOmdGkEkkT8vinCEA",
+    "usage": {
+      "completion_tokens": 779,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 691,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 2326,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 1223,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 3105
+    }
+  },
+  "received_at": "2026-12-10T00:31:47+00:00",
+  "result": {
+    "findings": [
+      {
+        "location": "Article body, first paragraph",
+        "severity": "minor",
+        "source_quote": "no haste, no hurry",
+        "suggested_fix": "uten hastverk, uten å skynde seg",
+        "translation_quote": "uten hastverk, uten bråhast"
+      }
+    ],
+    "findings_complete": true,
+    "passed": true,
+    "score": 98
+  }
+}

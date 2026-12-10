@@ -1,0 +1,45 @@
+{
+  "provenance": {
+    "model": "gpt-6-luna",
+    "request_id": "b0611135-2d28-4668-b965-591f0a539a0c",
+    "response_id": "chatcmpl-EtMCpYEW0lZZvgmMabx11L6wsPVIc",
+    "usage": {
+      "completion_tokens": 920,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 660,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 11454,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 10351,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 12374
+    }
+  },
+  "received_at": "2026-12-10T00:31:20+00:00",
+  "result": {
+    "findings": [
+      {
+        "location": "First paragraph",
+        "severity": "minor",
+        "source_quote": "“our contact with you in this way can bless and challenge you: bless you by hearing...”",
+        "suggested_fix": "Change to “Ons bid dat ons kontak met julle op hierdie manier julle kan seën en uitdaag: julle kan seën wanneer julle hoor...”",
+        "translation_quote": "“Ons bid dat ons op hierdie manier kontak met julle julle kan seën en uitdaag: julle kan seën wanneer julle hoor...”"
+      },
+      {
+        "location": "Paragraph beginning “Dit was dus Grieke...”",
+        "severity": "minor",
+        "source_quote": "“long enough to break down some of the prejudice that we all feel towards those who are different from us”",
+        "suggested_fix": "Use the idiomatic “lank genoeg by die Verlosser was om van die vooroordeel wat ons almal teenoor mense voel wat van ons verskil, af te breek.”",
+        "translation_quote": "“lank genoeg by die Verlosser was om van die vooroordeel af te breek wat ons almal teenoor mense voel wat van ons verskil.”"
+      }
+    ],
+    "findings_complete": true,
+    "passed": true,
+    "score": 98
+  }
+}

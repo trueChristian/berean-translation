@@ -1,0 +1,14 @@
+{
+  "findings": [
+    {
+      "location": "Абзац 4, цитата из Еф. 2:11–22",
+      "severity": "major",
+      "source_quote": "“fellow citizens with the saints, and of the household of God”",
+      "suggested_fix": "Заменить «согражданами святым и своими Богу» на «согражданами святым и членами Божьего дома».",
+      "translation_quote": "«согражданами святым и своими Богу»"
+    }
+  ],
+  "outcome": "quality_rejection",
+  "reason": null,
+  "stage": "review1"
+}

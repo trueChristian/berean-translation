@@ -1,0 +1,14 @@
+{
+  "findings": [
+    {
+      "location": "Paragraph beginning “Aposteln Paulus sade om de kristna”",
+      "severity": "minor",
+      "source_quote": "“The Greek term from which husbandry is translated in our common version signifies a cultivated field.”",
+      "suggested_fix": "Gör tydligare att det är den engelska översättningens ordval som avses, till exempel: ”Det grekiska ord som i den vanliga engelska översättningen återges med ’husbandry’ betyder en odlad åker.”",
+      "translation_quote": "”det grekiska uttryck som i vår vanliga översättning återges med ’odling’ betyder en odlad åker”"
+    }
+  ],
+  "outcome": "complete",
+  "reason": null,
+  "stage": "terminal"
+}

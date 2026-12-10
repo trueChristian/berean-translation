@@ -1,0 +1,38 @@
+{
+  "provenance": {
+    "model": "gpt-6-luna",
+    "request_id": "d859bded-1ba0-444a-88c7-71afc9df39c5",
+    "response_id": "chatcmpl-EtMEW8qhSmWO9K5u6Nm3ckHqp82kB",
+    "usage": {
+      "completion_tokens": 587,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 498,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 2625,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 1522,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 3212
+    }
+  },
+  "received_at": "2026-12-10T00:32:00+00:00",
+  "result": {
+    "findings": [
+      {
+        "location": "HTML, párrafo 7",
+        "severity": "minor",
+        "source_quote": "the determined and definite praying of their mother",
+        "suggested_fix": "«la oración decidida y constante de su madre»",
+        "translation_quote": "las oraciones decididas y fervientes de su madre"
+      }
+    ],
+    "findings_complete": true,
+    "passed": true,
+    "score": 98
+  }
+}

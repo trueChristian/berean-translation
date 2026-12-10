@@ -1,0 +1,21 @@
+{
+  "findings": [
+    {
+      "location": "উপসংহার, পেইসনের প্রার্থনার বর্ণনা",
+      "severity": "minor",
+      "source_quote": "“he literally did wear grooves in the wooden floor by his bed from his much praying”",
+      "suggested_fix": "Change “তাঁর বিছানার পাশে কাঠের মেঝেতে হাঁটু গেড়ে প্রার্থনা করতে করতে আক্ষরিক অর্থেই খাঁজ পড়ে গিয়েছিল” to “তাঁর অনেক প্রার্থনার কারণে তাঁর বিছানার পাশে কাঠের মেঝেতে আক্ষরিক অর্থেই খাঁজ পড়ে গিয়েছিল” to avoid adding kneeling as an explicit detail.",
+      "translation_quote": "“তাঁর বিছানার পাশে কাঠের মেঝেতে হাঁটু গেড়ে প্রার্থনা করতে করতে আক্ষরিক অর্থেই খাঁজ পড়ে গিয়েছিল”"
+    },
+    {
+      "location": "উপসংহার, ১৭ জুন ১৮০৭-এর দিনলিপির উদ্ধৃতি",
+      "severity": "minor",
+      "source_quote": "“Seemed to myself more vile than any other creature existing.”",
+      "suggested_fix": "Replace “জীবিত অন্য সব প্রাণীর চেয়ে নিকৃষ্ট” with “জীবিত অন্য সব প্রাণীর চেয়ে বেশি নীচ” to convey the speaker’s sense of being vile rather than inferior.",
+      "translation_quote": "“নিজেকে মনে হয়েছে, জীবিত অন্য সব প্রাণীর চেয়ে নিকৃষ্ট।”"
+    }
+  ],
+  "outcome": "complete",
+  "reason": null,
+  "stage": "terminal"
+}

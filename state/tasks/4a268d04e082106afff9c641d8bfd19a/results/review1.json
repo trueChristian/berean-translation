@@ -1,0 +1,38 @@
+{
+  "provenance": {
+    "model": "gpt-6-luna",
+    "request_id": "56856790-e49d-4c8f-8b1e-a76c3720c595",
+    "response_id": "chatcmpl-EtMCTVaRMFeRJSOmW9rMgTIr00YXW",
+    "usage": {
+      "completion_tokens": 555,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 469,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 2488,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 1385,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 3043
+    }
+  },
+  "received_at": "2026-12-10T00:31:34+00:00",
+  "result": {
+    "findings": [
+      {
+        "location": "HTML, troisième strophe, quatrième vers",
+        "severity": "minor",
+        "source_quote": "Who sat at Jesus’ feet;",
+        "suggested_fix": "Qui étaient assis aux pieds de Jésus ;",
+        "translation_quote": "Qui se tenaient aux pieds de Jésus ;"
+      }
+    ],
+    "findings_complete": true,
+    "passed": true,
+    "score": 99
+  }
+}

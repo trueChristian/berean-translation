@@ -1,0 +1,32 @@
+{
+  "received_at": "2026-12-10T00:31:24+00:00",
+  "response": {
+    "content": "{\"findings\":[{\"location\":\"Stycke 5\",\"severity\":\"major\",\"source_quote\":\"When God made the breach upon Uzzah that he dies before the Lord\",\"suggested_fix\":\"När Gud lät straffet drabba Ussa, så att han dog inför Herren\",\"translation_quote\":\"När Gud gjorde en öppning mot Ussa, så att han dog inför Herren\"},{\"location\":\"Titel\",\"severity\":\"minor\",\"source_quote\":\"The INTRUSION of Natural Life in the Service of GOD\",\"suggested_fix\":\"Det naturliga livets INTRÅNG i GUDS TJÄNST\",\"translation_quote\":\"Den naturliga livets INTRÅNG i GUDS TJÄNST\"}],\"findings_complete\":true,\"passed\":false,\"score\":92}",
+    "content_bytes": 603,
+    "content_evidence_truncated": false,
+    "content_sha256": "6b8249843e69cbead5bb97763e5b4744eb4e0cbdab182c69f6afc9ed218f1a5f",
+    "finish_reason": "stop",
+    "model": "gpt-6-luna",
+    "outcome": "structured_response",
+    "provider_failure": null,
+    "usage": {
+      "completion_tokens": 754,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 576,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 4576,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 3473,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 5330
+    }
+  },
+  "review_attempts": 1,
+  "stage": "review1",
+  "translation_attempts": 1
+}

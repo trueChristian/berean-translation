@@ -1,0 +1,45 @@
+{
+  "provenance": {
+    "model": "gpt-6-luna",
+    "request_id": "948a902d-463c-415c-8866-3465707ba613",
+    "response_id": "chatcmpl-EtMDz9RzVyKNmnnmBsfwjWuuqDpi0",
+    "usage": {
+      "completion_tokens": 817,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 512,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 5761,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 4658,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 6578
+    }
+  },
+  "received_at": "2026-12-10T00:31:42+00:00",
+  "result": {
+    "findings": [
+      {
+        "location": "Paragraph 8, sentence beginning “Wasomi wa Kigiriki…”",
+        "severity": "major",
+        "source_quote": "“the Greek term from which husbandry is translated in our common version signifies a cultivated field.”",
+        "suggested_fix": "Replace “neno la Kigiriki lililotafsiriwa kuwa shamba katika tafsiri yetu ya kawaida” with “neno la Kigiriki ambalo katika tafsiri yetu ya kawaida limetafsiriwa kuwa ‘kilimo’ [au ‘utunzaji wa shamba’]” so the sentence preserves the source’s distinction between the common rendering and the proposed rendering “shamba.”",
+        "translation_quote": "“neno la Kigiriki lililotafsiriwa kuwa shamba katika tafsiri yetu ya kawaida linamaanisha shamba lililolimwa.”"
+      },
+      {
+        "location": "Paragraph 4, sentence beginning “Kama vile upepo mwanana…”",
+        "severity": "minor",
+        "source_quote": "“so the Spirit of God fans the heavenly graces implanted in the heart”",
+        "suggested_fix": "Replace “avishabikishavyo” with “hupeperusha juu ya” to convey the image of the Spirit wafting over the graces.",
+        "translation_quote": "“ndivyo Roho wa Mungu avishabikishavyo neema za mbinguni zilizopandwa moyoni”"
+      }
+    ],
+    "findings_complete": true,
+    "passed": false,
+    "score": 92
+  }
+}

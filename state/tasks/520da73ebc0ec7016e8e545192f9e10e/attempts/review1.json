@@ -1,0 +1,32 @@
+{
+  "received_at": "2026-12-10T00:31:37+00:00",
+  "response": {
+    "content": "{\"findings\":[{\"location\":\"Абзац, начинающийся «Теперь перейдем дальше…»\",\"severity\":\"minor\",\"source_quote\":\"“the consciousness of God< and the demands that that awareness brings on its life.”\",\"suggested_fix\":\"Удалить лишний знак «<»: «от сознания Бога и требований, которые это сознание предъявляет к ее жизни»\",\"translation_quote\":\"«от сознания Бога&lt; и требований, которые это сознание предъявляет к ее жизни»\"},{\"location\":\"Первый абзац\",\"severity\":\"minor\",\"source_quote\":\"“surrounded by a spiritually destitute, open-hearted tribe”\",\"suggested_fix\":\"Переформулировать так, чтобы яснее передать, что племя духовно нуждается и открыто сердцем, например: «мы окружены духовно обездоленным племенем, открытым сердцем»\",\"translation_quote\":\"«мы окружены духовно нищим племенем, открытым сердцем»\"}],\"findings_complete\":true,\"passed\":true,\"score\":98}",
+    "content_bytes": 1244,
+    "content_evidence_truncated": false,
+    "content_sha256": "675fe7f221319adfa0925dd3282141fbeafe0c15e29239bf3d6f0b36a2f4056a",
+    "finish_reason": "stop",
+    "model": "gpt-6-luna",
+    "outcome": "structured_response",
+    "provider_failure": null,
+    "usage": {
+      "completion_tokens": 946,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 705,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 11061,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 9958,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 12007
+    }
+  },
+  "review_attempts": 1,
+  "stage": "review1",
+  "translation_attempts": 1
+}

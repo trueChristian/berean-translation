@@ -1,0 +1,32 @@
+{
+  "received_at": "2026-12-10T00:31:47+00:00",
+  "response": {
+    "content": "{\"findings\":[{\"location\":\"Sam’s account, paragraph beginning “From that moment everything has been different”\",\"severity\":\"major\",\"source_quote\":\"“If any household be in Christ, it is a new house. Old things are passed away; behold all things are become new.”\",\"suggested_fix\":\"Preserve the source’s household/new-house image, for example: „Wenn ein Haushalt in Christus ist, ist er ein neues Haus. Das Alte ist vergangen; siehe, alles ist neu geworden.“\",\"translation_quote\":\"„Wenn jemand in Christus ist, ist er eine neue Kreatur. Das Alte ist vergangen; siehe, alles ist neu geworden.“\"}],\"findings_complete\":true,\"passed\":false,\"score\":94}",
+    "content_bytes": 663,
+    "content_evidence_truncated": false,
+    "content_sha256": "afefb63a62c61239dd88eb4258f1e433713c7f04d17898cc44865ae5d44efdd5",
+    "finish_reason": "stop",
+    "model": "gpt-6-luna",
+    "outcome": "structured_response",
+    "provider_failure": null,
+    "usage": {
+      "completion_tokens": 905,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 737,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 6183,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 5080,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 7088
+    }
+  },
+  "review_attempts": 1,
+  "stage": "review1",
+  "translation_attempts": 1
+}

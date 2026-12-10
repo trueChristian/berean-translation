@@ -1,0 +1,14 @@
+{
+  "findings": [
+    {
+      "location": "Paragraph beginning «Kjære lesere»",
+      "severity": "major",
+      "source_quote": "«look not at the things that are seen, but the things that cannot be seen»",
+      "suggested_fix": "«ikke ser på det som er synlig, men på det som ikke kan ses»",
+      "translation_quote": "«ser på det som ikke er synlig, men på det som ikke kan ses»"
+    }
+  ],
+  "outcome": "quality_rejection",
+  "reason": null,
+  "stage": "review1"
+}

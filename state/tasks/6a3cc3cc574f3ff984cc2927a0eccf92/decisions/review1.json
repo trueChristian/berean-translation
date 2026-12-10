@@ -1,0 +1,21 @@
+{
+  "findings": [
+    {
+      "location": "Avsnittet ”Vi förtröstar på tobak och vapen”, stycket om tobak och vapen",
+      "severity": "major",
+      "source_quote": "They made fortunes with tobacco, and used the guns to quell any problems the Indians might have because they took more of their land to raise more tobacco.",
+      "suggested_fix": "Kolonisatörerna tjänade förmögenheter på tobak och använde vapnen för att kuva eventuella protester från indianerna över att kolonisatörerna tog mer av deras mark för att odla mer tobak.",
+      "translation_quote": "Kolonisatörerna tjänade förmögenheter på tobak och använde vapnen för att kuva eventuella problem som indianerna kunde ställa till med när kolonisatörerna tog mer av deras mark för att odla mer tobak."
+    },
+    {
+      "location": "Avsnittet ”Vi förtröstar på tobak och vapen”, stycket om slavtransporterna",
+      "severity": "minor",
+      "source_quote": "giving them 39 inches of head room, and 13 inches of floor space per person",
+      "suggested_fix": "med 99 centimeter takhöjd och 33 centimeter golvutrymme per person",
+      "translation_quote": "med 99 centimeter takhöjd och 33 centimeter golvyta per person"
+    }
+  ],
+  "outcome": "quality_rejection",
+  "reason": null,
+  "stage": "review1"
+}

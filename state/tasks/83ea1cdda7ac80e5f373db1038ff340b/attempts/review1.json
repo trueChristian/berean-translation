@@ -1,0 +1,32 @@
+{
+  "received_at": "2026-12-10T00:31:58+00:00",
+  "response": {
+    "content": "{\"findings\":[{\"location\":\"Paragraph 6\",\"severity\":\"minor\",\"source_quote\":\"Many have no joyous reality in their own lives because they draw back in fear\",\"suggested_fix\":\"Molti non sperimentano una gioia autentica nella propria vita perché indietreggiano per paura\",\"translation_quote\":\"Molti non hanno una realtà gioiosa nella propria vita perché indietreggiano per paura\"},{\"location\":\"Paragraph 8\",\"severity\":\"minor\",\"source_quote\":\"When Christians open their hearts to God’s burden for souls and labor and pray together\",\"suggested_fix\":\"Quando i cristiani aprono il cuore alla sollecitudine di Dio per le anime e lavorano e pregano insieme\",\"translation_quote\":\"Quando i cristiani aprono il cuore al peso che Dio porta per le anime, lavorano e pregano insieme\"}],\"findings_complete\":true,\"passed\":true,\"score\":98}",
+    "content_bytes": 822,
+    "content_evidence_truncated": false,
+    "content_sha256": "fb1a79786d63499850fe1a1ce805df77171455ba485f2b308f1ab77568f68121",
+    "finish_reason": "stop",
+    "model": "gpt-6-luna",
+    "outcome": "structured_response",
+    "provider_failure": null,
+    "usage": {
+      "completion_tokens": 774,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 570,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 3715,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 2612,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 4489
+    }
+  },
+  "review_attempts": 1,
+  "stage": "review1",
+  "translation_attempts": 1
+}

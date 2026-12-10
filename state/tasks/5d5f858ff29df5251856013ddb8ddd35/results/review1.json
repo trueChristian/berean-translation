@@ -1,0 +1,38 @@
+{
+  "provenance": {
+    "model": "gpt-6-luna",
+    "request_id": "90b44f8c-6639-471a-a48c-9acaac6d0acc",
+    "response_id": "chatcmpl-EtMCy0oB1sG1SYDoohumfiOpFS54L",
+    "usage": {
+      "completion_tokens": 775,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 654,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 5429,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 4326,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 6204
+    }
+  },
+  "received_at": "2026-12-10T00:31:42+00:00",
+  "result": {
+    "findings": [
+      {
+        "location": "Paragraph beginning «Kjære lesere»",
+        "severity": "major",
+        "source_quote": "«look not at the things that are seen, but the things that cannot be seen»",
+        "suggested_fix": "«ikke ser på det som er synlig, men på det som ikke kan ses»",
+        "translation_quote": "«ser på det som ikke er synlig, men på det som ikke kan ses»"
+      }
+    ],
+    "findings_complete": true,
+    "passed": false,
+    "score": 94
+  }
+}

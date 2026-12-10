@@ -1,0 +1,38 @@
+{
+  "provenance": {
+    "model": "gpt-6-luna",
+    "request_id": "e6052662-819a-43b1-89bb-e6d1a9d118e7",
+    "response_id": "chatcmpl-EtMCsejZTiErLRuk1uSn6xtIonIEx",
+    "usage": {
+      "completion_tokens": 826,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 643,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 1762,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 659,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 2588
+    }
+  },
+  "received_at": "2026-12-10T00:31:21+00:00",
+  "result": {
+    "findings": [
+      {
+        "location": "Poem, stanza 2, lines 2–3",
+        "severity": "major",
+        "source_quote": "“I was wounded by the archers, spent. / Leaned me against the tree to die”",
+        "suggested_fix": "“En tog is ek deur die boogskutters verwond, uitgeput. / Ek het teen die boom geleun om te sterf, en, deur verskeurende diere wat my omsingel het verskeur, het ek my bewussyn verloor:”",
+        "translation_quote": "“En tog is ek deur die boogskutters verwond, uitgeput. / Hulle het my teen die boom laat leun om te sterf, en verskeur”"
+      }
+    ],
+    "findings_complete": true,
+    "passed": false,
+    "score": 94
+  }
+}

@@ -1,0 +1,38 @@
+{
+  "provenance": {
+    "model": "gpt-6-luna",
+    "request_id": "1a543672-b968-4203-ac07-3c1fb4765dd3",
+    "response_id": "chatcmpl-EtMCOH8kn8F6kp78l6iRXiKTNucp9",
+    "usage": {
+      "completion_tokens": 557,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 408,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 2765,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 1662,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 3322
+    }
+  },
+  "received_at": "2026-12-10T00:31:35+00:00",
+  "result": {
+    "findings": [
+      {
+        "location": "HTML, paragraph 3",
+        "severity": "minor",
+        "source_quote": "passed their mother’s door at two o’clock",
+        "suggested_fix": "তারা মায়ের ঘরের পাশ দিয়ে যাওয়ার সময় দুইটায় এক ঝলক দেখল—তিনি তখনও তাঁর বিছানার পাশে হাঁটু গেড়ে আছেন।",
+        "translation_quote": "ফেরার পথে রাত দুইটায় মায়ের ঘরের পাশ দিয়ে যাওয়ার সময় তারা এক ঝলক দেখল—তিনি তখনও তাঁর বিছানার পাশে হাঁটু গেড়ে আছেন।"
+      }
+    ],
+    "findings_complete": true,
+    "passed": true,
+    "score": 98
+  }
+}

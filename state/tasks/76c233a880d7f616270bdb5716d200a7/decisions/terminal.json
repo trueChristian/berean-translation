@@ -1,0 +1,21 @@
+{
+  "findings": [
+    {
+      "location": "अंतिम उद्धरण, सैनिक वाला अनुच्छेद",
+      "severity": "minor",
+      "source_quote": "“my banner over him shall be love.”",
+      "suggested_fix": "“और उसके ऊपर मेरा ध्वज प्रेम होगा।”",
+      "translation_quote": "“और उसका ध्वज मेरा प्रेम होगा।”"
+    },
+    {
+      "location": "उपदेश के नाम वाला अनुच्छेद",
+      "severity": "minor",
+      "source_quote": "One of his most famous sermons was called, “Good News”.",
+      "suggested_fix": "उनके सबसे प्रसिद्ध उपदेशों में से एक का नाम था, “शुभ समाचार”।",
+      "translation_quote": "उनके सबसे प्रसिद्ध उपदेशों में से एक का नाम था, “सुसमाचार का शुभ समाचार”।"
+    }
+  ],
+  "outcome": "complete",
+  "reason": null,
+  "stage": "terminal"
+}

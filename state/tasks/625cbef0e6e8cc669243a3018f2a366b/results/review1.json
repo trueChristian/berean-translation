@@ -1,0 +1,38 @@
+{
+  "provenance": {
+    "model": "gpt-6-luna",
+    "request_id": "263777ff-4c82-489e-b3b5-7265532a0097",
+    "response_id": "chatcmpl-EtMCF2wHMr9MsZvtYJfLMkLYfYZtP",
+    "usage": {
+      "completion_tokens": 765,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 664,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 1748,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 645,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 2513
+    }
+  },
+  "received_at": "2026-12-10T00:31:44+00:00",
+  "result": {
+    "findings": [
+      {
+        "location": "Poema, primera estrofa, tercer verso",
+        "severity": "minor",
+        "source_quote": "I hear thee sung as mighty in the land,",
+        "suggested_fix": "Oigo que te cantan como poderoso en la tierra,",
+        "translation_quote": "Te oigo celebrar como poderoso en la tierra,"
+      }
+    ],
+    "findings_complete": true,
+    "passed": true,
+    "score": 98
+  }
+}

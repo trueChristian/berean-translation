@@ -1,0 +1,21 @@
+{
+  "findings": [
+    {
+      "location": "Paragraph 8, sentence beginning “Wasomi wa Kigiriki…”",
+      "severity": "major",
+      "source_quote": "“the Greek term from which husbandry is translated in our common version signifies a cultivated field.”",
+      "suggested_fix": "Replace “neno la Kigiriki lililotafsiriwa kuwa shamba katika tafsiri yetu ya kawaida” with “neno la Kigiriki ambalo katika tafsiri yetu ya kawaida limetafsiriwa kuwa ‘kilimo’ [au ‘utunzaji wa shamba’]” so the sentence preserves the source’s distinction between the common rendering and the proposed rendering “shamba.”",
+      "translation_quote": "“neno la Kigiriki lililotafsiriwa kuwa shamba katika tafsiri yetu ya kawaida linamaanisha shamba lililolimwa.”"
+    },
+    {
+      "location": "Paragraph 4, sentence beginning “Kama vile upepo mwanana…”",
+      "severity": "minor",
+      "source_quote": "“so the Spirit of God fans the heavenly graces implanted in the heart”",
+      "suggested_fix": "Replace “avishabikishavyo” with “hupeperusha juu ya” to convey the image of the Spirit wafting over the graces.",
+      "translation_quote": "“ndivyo Roho wa Mungu avishabikishavyo neema za mbinguni zilizopandwa moyoni”"
+    }
+  ],
+  "outcome": "quality_rejection",
+  "reason": null,
+  "stage": "review1"
+}

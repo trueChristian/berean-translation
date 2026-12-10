@@ -1,0 +1,38 @@
+{
+  "provenance": {
+    "model": "gpt-6-luna",
+    "request_id": "e66ca0f9-9b96-4da3-8540-c0ee6ca82ee1",
+    "response_id": "chatcmpl-EtMByfsTUfoKFhaqcr95U3nqyDzBQ",
+    "usage": {
+      "completion_tokens": 775,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 657,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 2407,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 1304,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 3182
+    }
+  },
+  "received_at": "2026-12-10T00:31:31+00:00",
+  "result": {
+    "findings": [
+      {
+        "location": "HTML, final paragraph",
+        "severity": "minor",
+        "source_quote": "the smallest acts of kindness we do for Him and to Him",
+        "suggested_fix": "یوں وہ اُن چھوٹے سے چھوٹے مہربانی کے کاموں کی بھی قدر کرتے ہیں جو ہم اُن کے لیے اور اُن کی خاطر کرتے ہیں؛",
+        "translation_quote": "جو ہم اُن کے لیے اور اُن کے ساتھ کرتے ہیں"
+      }
+    ],
+    "findings_complete": true,
+    "passed": true,
+    "score": 97
+  }
+}

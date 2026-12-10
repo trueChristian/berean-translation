@@ -1,0 +1,14 @@
+{
+  "findings": [
+    {
+      "location": "HTML, paragraph 5",
+      "severity": "major",
+      "source_quote": "“J’s mother shared with me that J had been molested by her boyfriend.”",
+      "suggested_fix": "Change «ο φίλος της» to «ο φίλος της Τζ.» so the sentence clearly identifies J’s boyfriend as the abuser.",
+      "translation_quote": "«η μητέρα της Τζ. μού είπε ότι ο φίλος της είχε κακοποιήσει σεξουαλικά την Τζ.»"
+    }
+  ],
+  "outcome": "quality_rejection",
+  "reason": null,
+  "stage": "review1"
+}

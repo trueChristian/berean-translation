@@ -1,0 +1,38 @@
+{
+  "provenance": {
+    "model": "gpt-6-luna",
+    "request_id": "a7f66122-959e-48e9-b5a0-039fd155a846",
+    "response_id": "chatcmpl-EtMDvco0OaQ7ANVbhUiHRPVi18Rqw",
+    "usage": {
+      "completion_tokens": 773,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 675,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 10044,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 8941,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 10817
+    }
+  },
+  "received_at": "2026-12-10T00:31:53+00:00",
+  "result": {
+    "findings": [
+      {
+        "location": "Final paragraph",
+        "severity": "minor",
+        "source_quote": "Please do not rush out and sell your van",
+        "suggested_fix": "Moet asseblief nie haastig julle bussie verkoop nie",
+        "translation_quote": "Moet asseblief nie nou uittrek en julle bussie verkoop"
+      }
+    ],
+    "findings_complete": true,
+    "passed": true,
+    "score": 99
+  }
+}

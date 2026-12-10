@@ -1,0 +1,32 @@
+{
+  "received_at": "2026-12-10T00:31:52+00:00",
+  "response": {
+    "content": "{\"findings\":[{\"location\":\"প্রথম অনুচ্ছেদ\",\"severity\":\"major\",\"source_quote\":\"“your vain and evil lies have made you unfit for my holy kingdom.”\",\"suggested_fix\":\"“তোমাদের নিরর্থক ও মন্দ মিথ্যাগুলো তোমাদের আমার পবিত্র রাজ্যের অযোগ্য করেছে।”\",\"translation_quote\":\"“তোমাদের মিথ্যা ও মন্দ প্রবণতা তোমাদের আমার পবিত্র রাজ্যের অযোগ্য করেছে।”\"},{\"location\":\"দ্বিতীয় অনুচ্ছেদ\",\"severity\":\"major\",\"source_quote\":\"“looking to me, the author of your precious faith, for the recompense of reward that I have promised”\",\"suggested_fix\":\"“আমি—তোমাদের মূল্যবান বিশ্বাসের রচয়িতা—যে পুরস্কারের প্রতিদানের প্রতিশ্রুতি দিয়েছি, তার জন্য আমার দিকে তাকিয়ে থেকেছ”\",\"translation_quote\":\"“প্রতিদানের আশায় আমার দিকে তাকিয়ে থেকেছ—যে প্রতিদানের প্রতিশ্রুতি আমি দিয়েছি”\"}],\"findings_complete\":true,\"passed\":false,\"score\":92}",
+    "content_bytes": 1480,
+    "content_evidence_truncated": false,
+    "content_sha256": "c54fa3f0aace617fdb35f18d26df3c9d2f1f2651d44994ec515d8b267aabd96e",
+    "finish_reason": "stop",
+    "model": "gpt-6-luna",
+    "outcome": "structured_response",
+    "provider_failure": null,
+    "usage": {
+      "completion_tokens": 815,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 563,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 3186,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 2083,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 4001
+    }
+  },
+  "review_attempts": 1,
+  "stage": "review1",
+  "translation_attempts": 1
+}

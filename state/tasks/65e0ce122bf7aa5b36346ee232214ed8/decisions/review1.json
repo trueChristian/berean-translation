@@ -1,0 +1,14 @@
+{
+  "findings": [
+    {
+      "location": "Paragraph beginning „Ich erwähnte die einzigartige Perspektive …“",
+      "severity": "major",
+      "source_quote": "“Greeks, not the primary focus of Jesus’ time on earth, but definitely included as one of many focus groups that motivated his death on the cross as the sacrifice for all mankind.”",
+      "suggested_fix": "„Griechen, die zwar nicht den Hauptschwerpunkt von Jesu Zeit auf Erden bildeten, für die sein Tod am Kreuz als Opfer für die ganze Menschheit aber ganz gewiss ebenfalls geschah.“",
+      "translation_quote": "„Griechen, die nicht den Hauptschwerpunkt von Jesu Zeit auf Erden bildeten, aber ganz gewiss zu den vielen Gruppen gehörten, die seinen Tod am Kreuz als Opfer für die ganze Menschheit mitveranlassten.“"
+    }
+  ],
+  "outcome": "quality_rejection",
+  "reason": null,
+  "stage": "review1"
+}

@@ -1,0 +1,45 @@
+{
+  "provenance": {
+    "model": "gpt-6-luna",
+    "request_id": "e3158c31-fe86-45b7-a513-46272457049c",
+    "response_id": "chatcmpl-EtMCtFzwPbmQGUUXxId3Q0fx9qg4L",
+    "usage": {
+      "completion_tokens": 1076,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 816,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 7505,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 6402,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 8581
+    }
+  },
+  "received_at": "2026-12-10T00:31:39+00:00",
+  "result": {
+    "findings": [
+      {
+        "location": "HTML, list under “Repair the Breaches,” fifth item, bold heading",
+        "severity": "major",
+        "source_quote": "Joyful keepers at home speak to a generation of women who have cast off their first purpose for lesser things.",
+        "suggested_fix": "Kvinner som med glede tar seg av hjemmet, vitner overfor en generasjon kvinner som har forkastet sitt opprinnelige formål til fordel for mindreverdige ting.",
+        "translation_quote": "Glede kvinner som tar seg av hjemmet, vitner overfor en generasjon kvinner som har forkastet sitt opprinnelige formål til fordel for mindreverdige ting."
+      },
+      {
+        "location": "HTML, list under “God is Jealous for His Testimony,” fourth item, bold heading",
+        "severity": "major",
+        "source_quote": "The wall represents the God of the people who live inside the city.",
+        "suggested_fix": "Muren representerer folkets Gud, han som folket innenfor byen tilhører.",
+        "translation_quote": "Muren står for den Gud som tilhører folket som bor innenfor byen."
+      }
+    ],
+    "findings_complete": true,
+    "passed": false,
+    "score": 92
+  }
+}

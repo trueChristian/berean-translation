@@ -1,0 +1,38 @@
+{
+  "provenance": {
+    "model": "gpt-6-luna",
+    "request_id": "576d8036-d785-4339-967e-4d32ae16e9a7",
+    "response_id": "chatcmpl-EtMCHuIMaYxWLVk70HTQB8pkqaBDr",
+    "usage": {
+      "completion_tokens": 1031,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 916,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 1946,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 843,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 2977
+    }
+  },
+  "received_at": "2026-12-10T00:31:07+00:00",
+  "result": {
+    "findings": [
+      {
+        "location": "Poem, line 3",
+        "severity": "major",
+        "source_quote": "How thou didst drive out the heathen with thy hand, and plantedst them;",
+        "suggested_fix": "Hoe U die heidene met u hand verdryf en Israel geplant het;",
+        "translation_quote": "Hoe U die heidene met u hand verdryf en hulle geplant het;"
+      }
+    ],
+    "findings_complete": true,
+    "passed": false,
+    "score": 93
+  }
+}

@@ -1,0 +1,14 @@
+{
+  "findings": [
+    {
+      "location": "Paragraph beginning «Υπήρχε ξηρασία σ’ εκείνη την περιοχή»",
+      "severity": "major",
+      "source_quote": "“It tells us that Elisha was a man of like-passion”",
+      "suggested_fix": "Αντικαταστήστε «ο Ηλίας» με «ο Ελισσαιέ», ώστε να αποδοθεί το όνομα όπως είναι τυπωμένο στην πηγή.",
+      "translation_quote": "«Μας λέει ότι ο Ηλίας ήταν άνθρωπος με τα ίδια πάθη με εμάς»"
+    }
+  ],
+  "outcome": "quality_rejection",
+  "reason": null,
+  "stage": "review1"
+}

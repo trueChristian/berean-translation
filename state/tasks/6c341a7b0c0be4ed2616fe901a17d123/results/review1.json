@@ -1,0 +1,52 @@
+{
+  "provenance": {
+    "model": "gpt-6-luna",
+    "request_id": "f8ef5f31-1503-449a-b1c8-c8a7c52b63ea",
+    "response_id": "chatcmpl-EtMCC6m3E6EHvW7Ol4k5DQ1bddKiT",
+    "usage": {
+      "completion_tokens": 1287,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 947,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 6252,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 5149,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 7539
+    }
+  },
+  "received_at": "2026-12-10T00:31:48+00:00",
+  "result": {
+    "findings": [
+      {
+        "location": "HTML, Sam’s paragraph about the Leadership Seminar",
+        "severity": "minor",
+        "source_quote": "“the Leadership Seminar at Charity Christian Fellowship in Leola, Pa.”",
+        "suggested_fix": "“לסמינר המנהיגות של קהילת צ׳ריטי כריסטיאן פלושיפ בליאולה, פנסילבניה.”",
+        "translation_quote": "“לסמינר המנהיגות של קהילת כריסטיאן פלושיפ בצ'ריטי, בליאולה, פנסילבניה.”"
+      },
+      {
+        "location": "HTML, Susanna’s paragraph beginning “קרובי משפחה”",
+        "severity": "minor",
+        "source_quote": "“The last 15 months that we have been together have been beautiful.”",
+        "suggested_fix": "“חמישה עשר החודשים האחרונים שבהם היינו יחד היו נפלאים.”",
+        "translation_quote": "“חמשה עשר החודשים האחרונים שבהם היינו יחד היו נפלאים.”"
+      },
+      {
+        "location": "HTML, Sam’s paragraph beginning “לאחר חיפושים רבים”",
+        "severity": "minor",
+        "source_quote": "“After much searching I was gloriously converted, born again by the Spirit of God.”",
+        "suggested_fix": "“לאחר חיפושים רבים חוויתי המרה נפלאה ונולדתי מחדש מרוח אלוהים.”",
+        "translation_quote": "“לאחר חיפושים רבים עברתי המרה מפוארת ונולדתי מחדש מרוח אלוהים.”"
+      }
+    ],
+    "findings_complete": true,
+    "passed": true,
+    "score": 97
+  }
+}

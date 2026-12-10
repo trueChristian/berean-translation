@@ -1,0 +1,38 @@
+{
+  "provenance": {
+    "model": "gpt-6-luna",
+    "request_id": "f8fa70b5-452a-4e3b-badb-2db5c6f31ea8",
+    "response_id": "chatcmpl-EtMCPJlM0ikMj5jxGRlQJButB5Oq5",
+    "usage": {
+      "completion_tokens": 693,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 554,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 6780,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 5677,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 7473
+    }
+  },
+  "received_at": "2026-12-10T00:31:34+00:00",
+  "result": {
+    "findings": [
+      {
+        "location": "HTML paragraph beginning “پھر ماؤں کی ایک نشست ہوئی”",
+        "severity": "major",
+        "source_quote": "We were challenged about letting children bathe together.",
+        "suggested_fix": "پھر ماؤں کی ایک نشست ہوئی جس نے ہماری رہنمائی کی۔ ہمیں بچوں کو ایک ساتھ نہلانے دینے کے بارے میں چیلنج کیا گیا۔",
+        "translation_quote": "ہمیں اس بات پر غور کرنے کا چیلنج دیا گیا کہ بچوں کو ایک ساتھ نہلانے دیا جائے۔"
+      }
+    ],
+    "findings_complete": true,
+    "passed": false,
+    "score": 93
+  }
+}

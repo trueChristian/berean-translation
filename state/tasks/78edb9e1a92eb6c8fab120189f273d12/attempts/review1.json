@@ -1,0 +1,32 @@
+{
+  "received_at": "2026-12-10T00:31:54+00:00",
+  "response": {
+    "content": "{\"findings\":[{\"location\":\"HTML, paragraph beginning “Wakitamani kuwa katika mapenzi ya Mungu”\",\"severity\":\"major\",\"source_quote\":\"They no longer fit in the mainstream church\",\"suggested_fix\":\"Hawakuweza tena kujipatanisha na kanisa la kawaida\",\"translation_quote\":\"Hawakufaa tena katika kanisa kuu la kawaida\"},{\"location\":\"HTML, paragraph beginning “Hilo lilitutimizia”\",\"severity\":\"major\",\"source_quote\":\"That was enough for us.\",\"suggested_fix\":\"Hilo lilitutosha.\",\"translation_quote\":\"Hilo lilitutimizia.\"},{\"location\":\"HTML, final paragraph before the last image\",\"severity\":\"minor\",\"source_quote\":\"many folk have come and quite a few have left\",\"suggested_fix\":\"watu wengi wamekuja na wengi kiasi wameondoka\",\"translation_quote\":\"watu wengi wamekuja na wengi kadhaa wameondoka\"}],\"findings_complete\":true,\"passed\":false,\"score\":92}",
+    "content_bytes": 845,
+    "content_evidence_truncated": false,
+    "content_sha256": "7aae41ed8345ebe26373ae2b776fad72f5d0e3870bbf92d7fae76208b541736e",
+    "finish_reason": "stop",
+    "model": "gpt-6-luna",
+    "outcome": "structured_response",
+    "provider_failure": null,
+    "usage": {
+      "completion_tokens": 691,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 477,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 4252,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 3149,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 4943
+    }
+  },
+  "review_attempts": 1,
+  "stage": "review1",
+  "translation_attempts": 1
+}

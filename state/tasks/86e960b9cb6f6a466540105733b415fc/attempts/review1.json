@@ -1,0 +1,32 @@
+{
+  "received_at": "2026-12-10T00:31:59+00:00",
+  "response": {
+    "content": "{\"findings\":[{\"location\":\"HTML, paragraph beginning “Den regelmessige og høytidelige daglige lesningen”\",\"severity\":\"major\",\"source_quote\":\"“The filial affections are moulded by Family-Worship.”\",\"suggested_fix\":\"Erstatt «Familieandakten former de barnlige følelsene.» med «Familieandakten former barnas kjærlighet til foreldrene.»\",\"translation_quote\":\"“Familieandakten former de barnlige følelsene.”\"}],\"findings_complete\":true,\"passed\":false,\"score\":93}",
+    "content_bytes": 476,
+    "content_evidence_truncated": false,
+    "content_sha256": "48373b7f46b2737458a8401a8b58e7bd3cf8e26c798f5f8cc122a1d747bf2647",
+    "finish_reason": "stop",
+    "model": "gpt-6-luna",
+    "outcome": "structured_response",
+    "provider_failure": null,
+    "usage": {
+      "completion_tokens": 913,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 779,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 8321,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 7218,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 9234
+    }
+  },
+  "review_attempts": 1,
+  "stage": "review1",
+  "translation_attempts": 1
+}

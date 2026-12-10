@@ -1,0 +1,21 @@
+{
+  "findings": [
+    {
+      "location": "Poem, question beginning “But what of achievement…”",
+      "severity": "minor",
+      "source_quote": "“comfort and good jobs”",
+      "suggested_fix": "Replace “goeie werk” with “goeie werkgeleenthede” to convey jobs rather than work in general.",
+      "translation_quote": "“gemak en goeie werk”"
+    },
+    {
+      "location": "Poem, first “What shall they choose?” stanza",
+      "severity": "minor",
+      "source_quote": "“Or follow hard the beck and call to pleasure and security?”",
+      "suggested_fix": "Consider “Of die roepstem van plesier en sekuriteit vasberade volg?” to convey following the call eagerly, rather than stubbornly.",
+      "translation_quote": "“Of sal hulle die roepstem van plesier en sekuriteit hardnekkig volg?”"
+    }
+  ],
+  "outcome": "quality_pass",
+  "reason": null,
+  "stage": "review1"
+}

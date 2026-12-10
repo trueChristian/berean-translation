@@ -1,0 +1,14 @@
+{
+  "findings": [
+    {
+      "location": "Sam’s account, paragraph beginning «Fra det øyeblikket»",
+      "severity": "major",
+      "source_quote": "“If any household be in Christ, it is a new house.”",
+      "suggested_fix": "«Hvis et hushold er i Kristus, er det et nytt hushold.»",
+      "translation_quote": "«Hvis noen er i Kristus, er han en ny skapning.»"
+    }
+  ],
+  "outcome": "quality_rejection",
+  "reason": null,
+  "stage": "review1"
+}

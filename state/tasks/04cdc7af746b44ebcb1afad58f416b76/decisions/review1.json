@@ -1,0 +1,14 @@
+{
+  "findings": [
+    {
+      "location": "Final blockquote",
+      "severity": "minor",
+      "source_quote": "“No mother needs long to go out of the household, as if that were an obscure place.”",
+      "suggested_fix": "«Ninguna madre necesita alejarse mucho del hogar, como si este fuera un lugar insignificante.»",
+      "translation_quote": "«Ninguna madre necesita alejarse mucho del hogar, como si este fuera un lugar oscuro.»"
+    }
+  ],
+  "outcome": "quality_pass",
+  "reason": null,
+  "stage": "review1"
+}

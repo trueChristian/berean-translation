@@ -1,0 +1,21 @@
+{
+  "findings": [
+    {
+      "location": "آخری سے پہلے پیراگراف، کانگریس کے سرکاری بیان کا اقتباس",
+      "severity": "major",
+      "source_quote": "“No one religion can irradiate another”",
+      "suggested_fix": "”کوئی مذہب دوسرے پر روشنی نہیں ڈال سکتا،“",
+      "translation_quote": "”کوئی مذہب دوسرے کو مٹا نہیں سکتا،“"
+    },
+    {
+      "location": "آخری پیراگراف، فاطمہ کی تعمیرِ نو",
+      "severity": "major",
+      "source_quote": "“a new stadium-like basilica being erected close by the existing one built in 1921”",
+      "suggested_fix": "”ایک نیا اسٹیڈیم نما باسیلیکا تعمیر کیا جا رہا ہے، جو ۱۹۲۱ میں بنائے گئے موجودہ باسیلیکا کے قریب ہوگا۔“",
+      "translation_quote": "”موجودہ زیارت گاہ کے قریب ایک نیا اسٹیڈیم نما باسیلیکا تعمیر کیا جا رہا ہے، جو ۱۹۲۱ میں بنایا گیا تھا۔“"
+    }
+  ],
+  "outcome": "quality_rejection",
+  "reason": null,
+  "stage": "review1"
+}

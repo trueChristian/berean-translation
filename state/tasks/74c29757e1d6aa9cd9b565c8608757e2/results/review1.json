@@ -1,0 +1,45 @@
+{
+  "provenance": {
+    "model": "gpt-6-luna",
+    "request_id": "2334d77d-8243-4ab9-97c1-0c800f021f0a",
+    "response_id": "chatcmpl-EtMCEeatLzTnE88KyNFsRHQWyymOT",
+    "usage": {
+      "completion_tokens": 671,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 498,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 6249,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 5146,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 6920
+    }
+  },
+  "received_at": "2026-12-10T00:31:53+00:00",
+  "result": {
+    "findings": [
+      {
+        "location": "Paragraph 2",
+        "severity": "major",
+        "source_quote": "“We were told that the Dagombas there were much more primitive”",
+        "suggested_fix": "«Μας είπαν ότι οι Νταγκόμπα εκεί ήταν πολύ πιο πρωτόγονοι»",
+        "translation_quote": "«Μας είπαν ότι οι Νταγκόμπα εκεί ήταν πολύ πιο απομονωμένοι»"
+      },
+      {
+        "location": "Second image alt text",
+        "severity": "minor",
+        "source_quote": "“Charity African Missions logo.”",
+        "suggested_fix": "«Λογότυπο της Charity African Missions.»",
+        "translation_quote": "«Λογότυπο των Ιεραποστολών Charity Africa.»"
+      }
+    ],
+    "findings_complete": true,
+    "passed": false,
+    "score": 93
+  }
+}

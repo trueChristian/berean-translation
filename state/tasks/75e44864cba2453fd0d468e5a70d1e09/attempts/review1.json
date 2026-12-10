@@ -1,0 +1,32 @@
+{
+  "received_at": "2026-12-10T00:31:53+00:00",
+  "response": {
+    "content": "{\"findings\":[{\"location\":\"Poem, line 3\",\"severity\":\"major\",\"source_quote\":\"How thou didst drive out the heathen with thy hand, and plantedst them;\",\"suggested_fix\":\"Hoe U de heidenvolken met Uw hand verdreef en ons plantte;\",\"translation_quote\":\"Hoe U de heidenvolken met Uw hand verdreef en hen plantte;\"}],\"findings_complete\":true,\"passed\":false,\"score\":91}",
+    "content_bytes": 359,
+    "content_evidence_truncated": false,
+    "content_sha256": "6b9486e3da1aa2b20fea0b58805871f95f10d6ea4d365e306dfa9c482f15cd3e",
+    "finish_reason": "stop",
+    "model": "gpt-6-luna",
+    "outcome": "structured_response",
+    "provider_failure": null,
+    "usage": {
+      "completion_tokens": 492,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 381,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 1931,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 828,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 2423
+    }
+  },
+  "review_attempts": 1,
+  "stage": "review1",
+  "translation_attempts": 1
+}

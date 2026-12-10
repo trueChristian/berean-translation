@@ -1,0 +1,38 @@
+{
+  "provenance": {
+    "model": "gpt-6-luna",
+    "request_id": "58bbe8e2-e1e3-4cc6-b2a4-40584f10ec71",
+    "response_id": "chatcmpl-EtMBy0eKMaYpBWAByVFy4gveEmoyu",
+    "usage": {
+      "completion_tokens": 593,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 479,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 6329,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 5226,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 6922
+    }
+  },
+  "received_at": "2026-12-10T00:31:24+00:00",
+  "result": {
+    "findings": [
+      {
+        "location": "Sam’s account, paragraph beginning «Fra det øyeblikket»",
+        "severity": "major",
+        "source_quote": "“If any household be in Christ, it is a new house.”",
+        "suggested_fix": "«Hvis et hushold er i Kristus, er det et nytt hushold.»",
+        "translation_quote": "«Hvis noen er i Kristus, er han en ny skapning.»"
+      }
+    ],
+    "findings_complete": true,
+    "passed": false,
+    "score": 92
+  }
+}

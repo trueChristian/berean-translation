@@ -1,0 +1,28 @@
+{
+  "findings": [
+    {
+      "location": "Sam —, paragraph beginning “Tangu wakati huo”",
+      "severity": "major",
+      "source_quote": "“If any household be in Christ, it is a new house.”",
+      "suggested_fix": "Mtu yeyote wa nyumbani akiwa ndani ya Kristo, yeye ni mtu wa nyumbani mpya.",
+      "translation_quote": "“Mtu akiwa ndani ya Kristo, yeye ni kiumbe kipya.”"
+    },
+    {
+      "location": "Opening Scripture quotation",
+      "severity": "minor",
+      "source_quote": "“Believe on the Lord Jesus Christ”",
+      "suggested_fix": "“Mwamini Bwana Yesu Kristo, nawe utaokoka, pamoja na nyumba yako.”",
+      "translation_quote": "“Mwamini Bwana Yesu, nawe utaokoka, pamoja na nyumba yako.”"
+    },
+    {
+      "location": "Susanna —, paragraph beginning “Nimekuwa chini ya shinikizo”",
+      "severity": "minor",
+      "source_quote": "“the Prince of Peace. Isa.9:6”",
+      "suggested_fix": "“Mkuu wa Amani. Isaya 9:6”",
+      "translation_quote": "“Mfalme wa Amani. Isaya 9:6”"
+    }
+  ],
+  "outcome": "quality_rejection",
+  "reason": null,
+  "stage": "review1"
+}

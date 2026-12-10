@@ -1,0 +1,45 @@
+{
+  "provenance": {
+    "model": "gpt-6-luna",
+    "request_id": "b6536061-535b-4c4d-b1c7-2d92cbeb4b38",
+    "response_id": "chatcmpl-EtMCIZ8OAQhJLvEYvjLZHOde85Juz",
+    "usage": {
+      "completion_tokens": 833,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 599,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 5495,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 4392,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 6328
+    }
+  },
+  "received_at": "2026-12-10T00:31:18+00:00",
+  "result": {
+    "findings": [
+      {
+        "location": "पहली मुलाक़ात का वर्णन, परिच्छेद 3",
+        "severity": "minor",
+        "source_quote": "“we would wave or greet them as we passed by”",
+        "suggested_fix": "“उनके पास से गुजरते समय हम हाथ हिलाते या उनका अभिवादन करते थे।”",
+        "translation_quote": "“उनके पास से गुजरते समय हम हाथ हिलाकर या अभिवादन करके उनका स्वागत करते थे।”"
+      },
+      {
+        "location": "बलिदान के समय अजनबियों के आने की भविष्यवाणी, परिच्छेद 4",
+        "severity": "minor",
+        "source_quote": "“the diviners said that there would be strangers visiting them”",
+        "suggested_fix": "“भविष्य बताने वालों ने कहा था कि बलिदान के समय अजनबी उनसे मिलने आएँगे।”",
+        "translation_quote": "“भविष्यवक्ताओं ने कहा था कि बलिदान के समय अजनबी उनसे मिलने आएँगे।”"
+      }
+    ],
+    "findings_complete": true,
+    "passed": true,
+    "score": 98
+  }
+}

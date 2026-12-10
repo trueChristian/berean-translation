@@ -5,7 +5,6 @@
   "autonomous_recovery": false,
   "base_html_sha256": null,
   "base_metadata_sha256": null,
-  "batch": "e1282aa3143f4e5b8da86260bcce5624",
   "campaign": "auto-6d2c6dce4c5f91c1c06dcdf49200bf3063f29e1ff859831c1107407ad24eac27",
   "created_at": "2026-12-04T11:20:38+00:00",
   "events": [
@@ -28,10 +27,59 @@
         },
         "total_tokens": 20801
       }
+    },
+    {
+      "model": "gpt-6-luna",
+      "stage": "review1",
+      "usage": {
+        "completion_tokens": 1386,
+        "completion_tokens_details": {
+          "accepted_prediction_tokens": 0,
+          "audio_tokens": 0,
+          "reasoning_tokens": 844,
+          "rejected_prediction_tokens": 0
+        },
+        "prompt_tokens": 21123,
+        "prompt_tokens_details": {
+          "audio_tokens": 0,
+          "cache_write_tokens": 20020,
+          "cached_tokens": 1100
+        },
+        "total_tokens": 22509
+      }
     }
   ],
   "failure_kind": "structured_response",
-  "findings": [],
+  "findings": [
+    {
+      "location": "Article, paragraph beginning “Michael wanted his farewell letter”; corresponding translation paragraph",
+      "severity": "major",
+      "source_quote": "“clear and yet as unnecessarily offensive as possible”",
+      "suggested_fix": "Replace the contradictory phrase with a faithful rendering of the printed source, for example: “iwe wazi na, kadiri inavyowezekana, iwe yenye kuudhi bila sababu.”",
+      "translation_quote": "“iwe wazi lakini iwakwaze kwa kiwango kidogo iwezekanavyo”"
+    },
+    {
+      "location": "Article, paragraph beginning “Margaretha was a refined”; dialogue paragraph beginning “Margaretha’s gratitude”; following paragraph beginning “The Countess paused”",
+      "severity": "major",
+      "source_quote": "“The Count had received many letters”; “The Count takes no pleasure”; “I could persuade my husband” (referring to the Count)",
+      "suggested_fix": "Translate the title Count as “Gavana” or another suitable title for the nobleman, rather than “Hesabu”; for example, “Gavana alikuwa amepokea barua nyingi” and “Gavana hafurahii kukuona ukizamishwa majini.”",
+      "translation_quote": "“Hesabu alikuwa amepokea barua nyingi”; “Hesabu hafurahii kukuona ukizamishwa majini”"
+    },
+    {
+      "location": "Trial transcript, sentence describing the execution sentence",
+      "severity": "major",
+      "source_quote": "“there tear his body twice with red hot tongs”; “he shall be pinched five times in the same manner”",
+      "suggested_fix": "Render the actions as tearing the body with red-hot tongs and pinching him five times with the same tongs; for example, “kuuchana mwili wake mara mbili kwa koleo la moto” and “amfinye mara tano kwa namna iyo hiyo.”",
+      "translation_quote": "“kuuchoma mwili wake mara mbili kwa koleo la moto”; “amchome kwa koleo kwa namna iyo hiyo mara tano”"
+    },
+    {
+      "location": "Subtitle",
+      "severity": "major",
+      "source_quote": "“from Catholicism, to Evangelicalism, to a follower of Jesus”",
+      "suggested_fix": "Translate Evangelicalism as the religious movement or tradition, not evangelism; for example: “Hadithi ya safari ya Michael Sattler kutoka Ukatoliki, hadi Ukristo wa Kiinjili, na kuwa mfuasi wa Yesu.”",
+      "translation_quote": "“kutoka Ukatoliki, hadi Uinjilisti, na kuwa mfuasi wa Yesu”"
+    }
+  ],
   "id": "46802ca04137c51a7cd1e6d73ab31894",
   "issue_id": "52c67fc6-2d91-51a3-ae55-c8134ad2ed53",
   "language": "swa",
@@ -120,11 +168,13 @@
     }
   },
   "protected": false,
+  "quality_score": 88,
   "rejection_reason": "Audit the full candidate against the authoritative English and substantiate each finding",
   "review_attempts": 1,
   "review_model": "gpt-6-luna",
+  "review_model_actual": "gpt-6-luna",
   "source_snapshot": "state/sources/9ae1d07f2c4b44fee107684b774b510897d65e96d040f5d3fc1f5a67b1bcf3ee.json",
-  "stage": "review1",
+  "stage": "correct",
   "stage_budget": {
     "initial_stage": "translate",
     "max_candidate_bytes": 120000,
@@ -138,7 +188,7 @@
     "total_reserved_usd": 0.134722,
     "version": 1
   },
-  "status": "in_batch",
+  "status": "queued",
   "translation_attempts": 1,
   "translation_key": "c81571b8407de495dc2d6d1aafeb37f3c4d16918830be5c912401ea5d01be232",
   "translation_model_actual": "gpt-6-luna"

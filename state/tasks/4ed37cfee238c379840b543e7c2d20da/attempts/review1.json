@@ -1,0 +1,32 @@
+{
+  "received_at": "2026-12-10T00:31:35+00:00",
+  "response": {
+    "content": "{\"findings\":[{\"location\":\"HTML, third poem stanza, line 5\",\"severity\":\"minor\",\"source_quote\":\"They believed the love of Christ above,\",\"suggested_fix\":\"Acreditavam no amor de Cristo que vem do alto,\",\"translation_quote\":\"Acreditavam no amor supremo de Cristo\"}],\"findings_complete\":true,\"passed\":true,\"score\":97}",
+    "content_bytes": 312,
+    "content_evidence_truncated": false,
+    "content_sha256": "a5b4a4a96cff95b7a5d42093b4380871971619d76e08b71527d775cabf3103ef",
+    "finish_reason": "stop",
+    "model": "gpt-6-luna",
+    "outcome": "structured_response",
+    "provider_failure": null,
+    "usage": {
+      "completion_tokens": 783,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 685,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 2428,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 1325,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 3211
+    }
+  },
+  "review_attempts": 1,
+  "stage": "review1",
+  "translation_attempts": 1
+}

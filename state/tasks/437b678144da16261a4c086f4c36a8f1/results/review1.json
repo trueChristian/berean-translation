@@ -1,0 +1,38 @@
+{
+  "provenance": {
+    "model": "gpt-6-luna",
+    "request_id": "ade58936-a991-498b-9023-ec51c2024ee0",
+    "response_id": "chatcmpl-EtMByFXkBzufF0Thk4lwUFv9Uvxi7",
+    "usage": {
+      "completion_tokens": 485,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 410,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 2300,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 1197,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 2785
+    }
+  },
+  "received_at": "2026-12-10T00:31:31+00:00",
+  "result": {
+    "findings": [
+      {
+        "location": "title",
+        "severity": "minor",
+        "source_quote": "The Napkin About Christ’s Head",
+        "suggested_fix": "Das Schweißtuch um Christi Haupt",
+        "translation_quote": "Das Tuch um Christi Haupt"
+      }
+    ],
+    "findings_complete": true,
+    "passed": true,
+    "score": 99
+  }
+}

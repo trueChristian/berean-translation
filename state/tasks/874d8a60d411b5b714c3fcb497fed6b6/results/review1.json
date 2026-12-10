@@ -1,0 +1,38 @@
+{
+  "provenance": {
+    "model": "gpt-6-luna",
+    "request_id": "46988c42-b461-4fa9-849c-efd4089bf90e",
+    "response_id": "chatcmpl-EtMEbzvg4feUd1Va4NyvOcJJxSToe",
+    "usage": {
+      "completion_tokens": 568,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 456,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 5473,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 4370,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 6041
+    }
+  },
+  "received_at": "2026-12-10T00:31:59+00:00",
+  "result": {
+    "findings": [
+      {
+        "location": "Абзац с цитатой «Прекрасно родиться в христианской семье»",
+        "severity": "minor",
+        "source_quote": "no one has the right to think he is a child of God",
+        "suggested_fix": "«Но никто не вправе считать себя дитём Божьим...»",
+        "translation_quote": "Но никто не вправе считать себя дитя Божьим"
+      }
+    ],
+    "findings_complete": true,
+    "passed": true,
+    "score": 99
+  }
+}

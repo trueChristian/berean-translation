@@ -1,0 +1,14 @@
+{
+  "findings": [
+    {
+      "location": "Абзац 2, ссылка на Иоанна 11:44",
+      "severity": "minor",
+      "source_quote": "as John 11:44",
+      "suggested_fix": "как описано в Ин. 11:44",
+      "translation_quote": "как в Иоанна 11:44"
+    }
+  ],
+  "outcome": "quality_pass",
+  "reason": null,
+  "stage": "review1"
+}

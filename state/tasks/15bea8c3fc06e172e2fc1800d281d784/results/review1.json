@@ -1,0 +1,38 @@
+{
+  "provenance": {
+    "model": "gpt-6-luna",
+    "request_id": "8bb8f77a-ec3f-46fe-8daf-01bf1613159f",
+    "response_id": "chatcmpl-EtMCChTlQ9FThPPz7jCaU0earwDmX",
+    "usage": {
+      "completion_tokens": 858,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 719,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 2875,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 1772,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 3733
+    }
+  },
+  "received_at": "2026-12-10T00:31:16+00:00",
+  "result": {
+    "findings": [
+      {
+        "location": "الفقرة الشعرية قبل الأخيرة، الجملة الثالثة",
+        "severity": "major",
+        "source_quote": "So now I choose to waste my life for Christ to gain, this world deny.",
+        "suggested_fix": "لذلك أختار الآن أن أعدّ حياتي هدرًا من أجل ربح المسيح، وأن أنكر هذا العالم.",
+        "translation_quote": "لذلك أختار الآن أن أبذل حياتي للمسيح، وأن أربح، وأن أنكر هذا العالم."
+      }
+    ],
+    "findings_complete": true,
+    "passed": false,
+    "score": 92
+  }
+}

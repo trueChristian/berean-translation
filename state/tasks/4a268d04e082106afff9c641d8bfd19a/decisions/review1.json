@@ -1,0 +1,14 @@
+{
+  "findings": [
+    {
+      "location": "HTML, troisième strophe, quatrième vers",
+      "severity": "minor",
+      "source_quote": "Who sat at Jesus’ feet;",
+      "suggested_fix": "Qui étaient assis aux pieds de Jésus ;",
+      "translation_quote": "Qui se tenaient aux pieds de Jésus ;"
+    }
+  ],
+  "outcome": "quality_pass",
+  "reason": null,
+  "stage": "review1"
+}

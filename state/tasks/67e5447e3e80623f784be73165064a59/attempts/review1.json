@@ -1,0 +1,32 @@
+{
+  "received_at": "2026-12-10T00:31:47+00:00",
+  "response": {
+    "content": "{\"findings\":[{\"location\":\"Article body, first paragraph\",\"severity\":\"minor\",\"source_quote\":\"no haste, no hurry\",\"suggested_fix\":\"uten hastverk, uten å skynde seg\",\"translation_quote\":\"uten hastverk, uten bråhast\"}],\"findings_complete\":true,\"passed\":true,\"score\":98}",
+    "content_bytes": 267,
+    "content_evidence_truncated": false,
+    "content_sha256": "c703a8606fb85cb058c20a6941537b31f1b1abcc90411f89d526296def17fff7",
+    "finish_reason": "stop",
+    "model": "gpt-6-luna",
+    "outcome": "structured_response",
+    "provider_failure": null,
+    "usage": {
+      "completion_tokens": 779,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 691,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 2326,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 1223,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 3105
+    }
+  },
+  "review_attempts": 1,
+  "stage": "review1",
+  "translation_attempts": 1
+}

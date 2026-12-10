@@ -5,7 +5,6 @@
   "autonomous_recovery": false,
   "base_html_sha256": null,
   "base_metadata_sha256": null,
-  "batch": "e1282aa3143f4e5b8da86260bcce5624",
   "campaign": "auto-6d2c6dce4c5f91c1c06dcdf49200bf3063f29e1ff859831c1107407ad24eac27",
   "created_at": "2026-12-04T11:20:41+00:00",
   "events": [
@@ -28,10 +27,53 @@
         },
         "total_tokens": 6549
       }
+    },
+    {
+      "model": "gpt-6-luna",
+      "stage": "review1",
+      "usage": {
+        "completion_tokens": 1022,
+        "completion_tokens_details": {
+          "accepted_prediction_tokens": 0,
+          "audio_tokens": 0,
+          "reasoning_tokens": 744,
+          "rejected_prediction_tokens": 0
+        },
+        "prompt_tokens": 6846,
+        "prompt_tokens_details": {
+          "audio_tokens": 0,
+          "cache_write_tokens": 5743,
+          "cached_tokens": 1100
+        },
+        "total_tokens": 7868
+      }
     }
   ],
   "failure_kind": "structured_response",
-  "findings": [],
+  "findings": [
+    {
+      "location": "Paragrafo che inizia «Una sera, appena due settimane…»",
+      "severity": "minor",
+      "source_quote": "“my little prayer meeting with the Lord”",
+      "suggested_fix": "«il mio breve momento di preghiera con il Signore»",
+      "translation_quote": "«la mia piccola riunione di preghiera con il Signore»"
+    },
+    {
+      "location": "Paragrafo che inizia «Una sera, appena due settimane…»",
+      "severity": "minor",
+      "source_quote": "“the older girls were so helpful hanging laundry”",
+      "suggested_fix": "«le ragazze più grandi erano così d’aiuto nello stendere il bucato»",
+      "translation_quote": "«quanto le ragazze più grandi fossero d’aiuto nel stendere il bucato»"
+    },
+    {
+      "location": "Paragrafo che inizia «Non avevo mai pensato prima…»",
+      "severity": "minor",
+      "source_quote": "“Dorothy and I walked through Roman’s road together”",
+      "suggested_fix": "«Dorothy e io percorremmo insieme il percorso della cosiddetta “strada romana”»",
+      "translation_quote": "«Dorothy e io percorremmo insieme la strada romana»"
+    }
+  ],
+  "finished_at": "2026-12-10T00:31:33+00:00",
   "id": "47be3961d88942fe1a640d5df09acbbf",
   "issue_id": "58e5607a-c1e0-472f-9c84-1527f23cc887",
   "language": "ita",
@@ -120,9 +162,11 @@
     }
   },
   "protected": false,
+  "quality_score": 97,
   "rejection_reason": "Audit the full candidate against the authoritative English and substantiate each finding",
   "review_attempts": 1,
   "review_model": "gpt-6-luna",
+  "review_model_actual": "gpt-6-luna",
   "source_snapshot": "state/sources/0b291c764e7f3b1709467e68c47870b964c2adcf4fc918c53f5fe535a5de9e12.json",
   "stage": "review1",
   "stage_budget": {
@@ -138,7 +182,7 @@
     "total_reserved_usd": 0.08901,
     "version": 1
   },
-  "status": "in_batch",
+  "status": "complete",
   "translation_attempts": 1,
   "translation_key": "4392914863dd238715ec22024f7973283dbdc3c99f1791cbaaf8ba4ed9c15408",
   "translation_model_actual": "gpt-6-luna"

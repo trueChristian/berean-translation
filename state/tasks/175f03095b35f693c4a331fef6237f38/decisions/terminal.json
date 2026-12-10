@@ -1,0 +1,14 @@
+{
+  "findings": [
+    {
+      "location": "HTML, opening paragraph",
+      "severity": "minor",
+      "source_quote": "“challenge you through the unique perspective that we have”",
+      "suggested_fix": "Replace “আপনাদের চ্যালেঞ্জের মুখে পড়তে হয়” with “আমাদের অনন্য দৃষ্টিভঙ্গির মাধ্যমে আপনাদের চ্যালেঞ্জ জানায়” to convey that the perspective challenges readers.",
+      "translation_quote": "“আর এমন এক জনগোষ্ঠীর মধ্যে বাস ও পরিচর্যা করার অনন্য দৃষ্টিভঙ্গির মাধ্যমে আপনাদের চ্যালেঞ্জের মুখে পড়তে হয়”"
+    }
+  ],
+  "outcome": "complete",
+  "reason": null,
+  "stage": "terminal"
+}

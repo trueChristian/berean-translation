@@ -1,0 +1,14 @@
+{
+  "findings": [
+    {
+      "location": "본문 3번째 문단",
+      "severity": "major",
+      "source_quote": "First generation churches are often full of powerful stories of God’s deliverance.",
+      "suggested_fix": "“1세대 교회들은 하나님의 강력한 구원에 관한 이야기로 가득한 경우가 많다.”",
+      "translation_quote": "초대 교회들은 하나님의 강력한 구원에 관한 이야기로 가득한 경우가 많다."
+    }
+  ],
+  "outcome": "quality_rejection",
+  "reason": null,
+  "stage": "review1"
+}

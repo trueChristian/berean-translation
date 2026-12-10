@@ -1,0 +1,14 @@
+{
+  "findings": [
+    {
+      "location": "الفقرة التي تبدأ بـ«ومع تزايد الحماسة»",
+      "severity": "minor",
+      "source_quote": "“so did the rumors and so did the disapproval of the like such.”",
+      "suggested_fix": "استبدل «استنكار أمثال هؤلاء» بـ«استنكار هذه الاجتماعات» لتوضيح أن الاستنكار موجَّه إلى الاجتماعات المذكورة.",
+      "translation_quote": "«ازدادت الشائعات، وكذلك استنكار أمثال هؤلاء»"
+    }
+  ],
+  "outcome": "complete",
+  "reason": null,
+  "stage": "terminal"
+}

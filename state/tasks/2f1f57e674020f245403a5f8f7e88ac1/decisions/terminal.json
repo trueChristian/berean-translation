@@ -1,0 +1,14 @@
+{
+  "findings": [
+    {
+      "location": "末段引文，但以理书 12:3",
+      "severity": "minor",
+      "source_quote": "“they that be wise shall shine as the brightness of the firmament”",
+      "suggested_fix": "将“天上的光”改为“穹苍的光辉”或“天空的光辉”，以保留“firmament”的意象。",
+      "translation_quote": "“智慧人必发光如同天上的光”"
+    }
+  ],
+  "outcome": "complete",
+  "reason": null,
+  "stage": "terminal"
+}

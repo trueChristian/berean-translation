@@ -1,0 +1,21 @@
+{
+  "findings": [
+    {
+      "location": "Poem, stanza 4, line 1",
+      "severity": "minor",
+      "source_quote": "That angry word when caught off guard—",
+      "suggested_fix": "अचानक असमंजस में पड़ने पर क्रोध में कहे गए वे शब्द—",
+      "translation_quote": "अचानक चौंकाए जाने पर क्रोध में कहे गए वे शब्द—"
+    },
+    {
+      "location": "Title",
+      "severity": "minor",
+      "source_quote": "Keep Thy Heart With All Diligence",
+      "suggested_fix": "पूरी सावधानी से अपने हृदय की रक्षा करो",
+      "translation_quote": "अपने हृदय की पूरी लगन से रक्षा करो"
+    }
+  ],
+  "outcome": "complete",
+  "reason": null,
+  "stage": "terminal"
+}

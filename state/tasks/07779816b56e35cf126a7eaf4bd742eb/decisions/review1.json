@@ -1,0 +1,21 @@
+{
+  "findings": [
+    {
+      "location": "Absatz unter „Und wie ist es heute?“",
+      "severity": "major",
+      "source_quote": "God established His church and His individual people as His testimony upon the earth.",
+      "suggested_fix": "Gott hat seine Gemeinde und die einzelnen Gläubigen als sein Zeugnis auf der Erde eingesetzt.",
+      "translation_quote": "Gott hat seine Gemeinde und sein einzelnes Volk als sein Zeugnis auf der Erde eingesetzt."
+    },
+    {
+      "location": "Aufzählungspunkt „Das Zeugnis einer glücklichen, geeinten christlichen Ehe ist schwer zu finden.“",
+      "severity": "minor",
+      "source_quote": "This boils down to nothing less than “sanctified wife swapping.”",
+      "suggested_fix": "Das läuft auf nichts Geringeres als einen „fromm verbrämten Frauentausch“ hinaus.",
+      "translation_quote": "Das läuft auf nichts Geringeres als „heiliggetauschte Ehefrauen“ hinaus."
+    }
+  ],
+  "outcome": "quality_rejection",
+  "reason": null,
+  "stage": "review1"
+}

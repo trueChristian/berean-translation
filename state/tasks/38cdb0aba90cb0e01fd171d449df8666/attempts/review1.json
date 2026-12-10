@@ -1,0 +1,32 @@
+{
+  "received_at": "2026-12-10T00:31:27+00:00",
+  "response": {
+    "content": "{\"findings\":[{\"location\":\"HTML, third poem stanza, line 5\",\"severity\":\"minor\",\"source_quote\":\"They believed the love of Christ above,\",\"suggested_fix\":\"πίστευαν στην αγάπη του Χριστού εκεί ψηλά,\",\"translation_quote\":\"πίστευαν στην αγάπη του Χριστού, που είναι ανώτερη απ’ όλα,\"}],\"findings_complete\":true,\"passed\":true,\"score\":98}",
+    "content_bytes": 414,
+    "content_evidence_truncated": false,
+    "content_sha256": "512fa0d164cdc8196a3fde1b14d435a660bdddd5a22a6a484d51c3775aff28c5",
+    "finish_reason": "stop",
+    "model": "gpt-6-luna",
+    "outcome": "structured_response",
+    "provider_failure": null,
+    "usage": {
+      "completion_tokens": 875,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 760,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 2669,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 1566,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 3544
+    }
+  },
+  "review_attempts": 1,
+  "stage": "review1",
+  "translation_attempts": 1
+}

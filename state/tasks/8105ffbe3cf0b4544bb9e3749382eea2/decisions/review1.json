@@ -1,0 +1,14 @@
+{
+  "findings": [
+    {
+      "location": "Párrafo 7",
+      "severity": "major",
+      "source_quote": "A sister from church shared with us how she had been molested by a sibling in their barn",
+      "suggested_fix": "Una hermana de la iglesia nos contó que uno de sus hermanos o una de sus hermanas había abusado sexualmente de ella en el granero",
+      "translation_quote": "Una hermana de la iglesia nos contó que un hermano suyo había abusado sexualmente de ella en el granero"
+    }
+  ],
+  "outcome": "quality_rejection",
+  "reason": null,
+  "stage": "review1"
+}

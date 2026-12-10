@@ -1,0 +1,45 @@
+{
+  "provenance": {
+    "model": "gpt-6-luna",
+    "request_id": "1938748f-272e-407e-b94f-c2c9449d994f",
+    "response_id": "chatcmpl-EtMCSbSA0kxyEqYx6jSDmazIOSG7q",
+    "usage": {
+      "completion_tokens": 939,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 777,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 3774,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 2671,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 4713
+    }
+  },
+  "received_at": "2026-12-10T00:31:16+00:00",
+  "result": {
+    "findings": [
+      {
+        "location": "Final paragraph",
+        "severity": "minor",
+        "source_quote": "“...all that love His appearing.”",
+        "suggested_fix": "“...wote wanaopenda kuja kwake.”",
+        "translation_quote": "“...wote wanaopenda kufunuliwa kwake.”"
+      },
+      {
+        "location": "First paragraph; repeated in paragraph 5",
+        "severity": "minor",
+        "source_quote": "“...hide from the world.”",
+        "suggested_fix": "Replace “kujificha na ulimwengu” with “kujificha kutoka kwa ulimwengu” in both locations.",
+        "translation_quote": "“...kujificha na ulimwengu.”"
+      }
+    ],
+    "findings_complete": true,
+    "passed": true,
+    "score": 97
+  }
+}

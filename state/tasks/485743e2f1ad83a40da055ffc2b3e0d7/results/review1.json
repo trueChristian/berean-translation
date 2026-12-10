@@ -1,0 +1,38 @@
+{
+  "provenance": {
+    "model": "gpt-6-luna",
+    "request_id": "c4e7e831-fa95-40da-bad6-1d941a17d810",
+    "response_id": "chatcmpl-EtMD08QGdhLmnHjgoOfdFHH69xfS7",
+    "usage": {
+      "completion_tokens": 706,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 614,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 2468,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 1365,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 3174
+    }
+  },
+  "received_at": "2026-12-10T00:31:33+00:00",
+  "result": {
+    "findings": [
+      {
+        "location": "HTML, first stanza, fourth line",
+        "severity": "minor",
+        "source_quote": "While traveling this Way;",
+        "suggested_fix": "Следуя этим Путём; → Следуя этому Пути;",
+        "translation_quote": "Следуя этим Путём;"
+      }
+    ],
+    "findings_complete": true,
+    "passed": true,
+    "score": 98
+  }
+}

@@ -1,0 +1,38 @@
+{
+  "provenance": {
+    "model": "gpt-6-luna",
+    "request_id": "7405aa61-3cb7-41ca-a464-cbd9f7e84d66",
+    "response_id": "chatcmpl-EtMBxgI0PjELNREb5XJkHhzFGBf6w",
+    "usage": {
+      "completion_tokens": 637,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 489,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 5984,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 4881,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 6621
+    }
+  },
+  "received_at": "2026-12-10T00:31:13+00:00",
+  "result": {
+    "findings": [
+      {
+        "location": "HTML, Sam’s paragraph beginning “From that moment everything has been different”",
+        "severity": "major",
+        "source_quote": "“If any household be in Christ, it is a new house.”",
+        "suggested_fix": "Replace “Se alguém está em Cristo, é uma nova criatura.” with “Se algum lar está em Cristo, é um novo lar.” This preserves the source’s household/house wording rather than substituting the familiar wording of 2 Coríntios 5:17.",
+        "translation_quote": "“Se alguém está em Cristo, é uma nova criatura.”"
+      }
+    ],
+    "findings_complete": true,
+    "passed": false,
+    "score": 93
+  }
+}

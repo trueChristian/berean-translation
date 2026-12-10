@@ -1,0 +1,21 @@
+{
+  "findings": [
+    {
+      "location": "Paragraphe 4, citation sur la nature humaine",
+      "severity": "major",
+      "source_quote": "“If you attain your best, you have not commenced Christ.”",
+      "suggested_fix": "Remplacer « Même si vous atteignez votre meilleur niveau, vous n’avez pas encore commencé à connaître le Christ » par une formulation qui conserve l’idée de ne pas avoir commencé à vivre ou à expérimenter Christ, par exemple : « Même si vous atteignez votre meilleur niveau, vous n’avez pas encore commencé à vivre Christ. »",
+      "translation_quote": "« Même si vous atteignez votre meilleur niveau, vous n’avez pas encore commencé à connaître le Christ. »"
+    },
+    {
+      "location": "Paragraphe 4, citation sur la nature humaine",
+      "severity": "major",
+      "source_quote": "“in whom I am well pleased”",
+      "suggested_fix": "Remplacer « en qui j’ai mis toute mon affection » par « en qui je trouve toute ma satisfaction » ou une formulation équivalente qui exprime que Dieu est pleinement satisfait de lui.",
+      "translation_quote": "« en qui j’ai mis toute mon affection »"
+    }
+  ],
+  "outcome": "quality_rejection",
+  "reason": null,
+  "stage": "review1"
+}

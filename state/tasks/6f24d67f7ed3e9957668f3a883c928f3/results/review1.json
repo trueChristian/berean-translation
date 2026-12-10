@@ -1,0 +1,38 @@
+{
+  "provenance": {
+    "model": "gpt-6-luna",
+    "request_id": "f3982a7c-9852-4032-927a-62301eb90a07",
+    "response_id": "chatcmpl-EtMCkx6Rtetq86KpWbMX7B5hqNMoU",
+    "usage": {
+      "completion_tokens": 636,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 512,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 2982,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 1879,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 3618
+    }
+  },
+  "received_at": "2026-12-10T00:31:50+00:00",
+  "result": {
+    "findings": [
+      {
+        "location": "Paragraph 3",
+        "severity": "major",
+        "source_quote": "“your sinful lusts, your worldly affections, and vain conversations”",
+        "suggested_fix": "Replace “ert fåfängliga tal” with “ert fåfängliga leverne” or another Swedish rendering that conveys vain conduct or way of life.",
+        "translation_quote": "“era syndiga begär, era världsliga böjelser och ert fåfängliga tal”"
+      }
+    ],
+    "findings_complete": true,
+    "passed": false,
+    "score": 94
+  }
+}

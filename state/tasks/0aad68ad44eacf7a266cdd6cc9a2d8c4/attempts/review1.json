@@ -1,0 +1,32 @@
+{
+  "received_at": "2026-12-10T00:31:11+00:00",
+  "response": {
+    "content": "{\"findings\":[{\"location\":\"title\",\"severity\":\"minor\",\"source_quote\":\"Charity Gospel Tape Ministry\",\"suggested_fix\":\"« Charity Gospel Tape Ministry et le pouls de The Remnant » (ou une formulation qui conserve clairement « Charity » comme nom propre)\",\"translation_quote\":\"Ministère des cassettes évangéliques Charity\"}],\"findings_complete\":true,\"passed\":true,\"score\":98}",
+    "content_bytes": 376,
+    "content_evidence_truncated": false,
+    "content_sha256": "d7bb5bdad6bff1f7482493a77c546b465800e005c3c7bd9787bfc9ff47b0c18f",
+    "finish_reason": "stop",
+    "model": "gpt-6-luna",
+    "outcome": "structured_response",
+    "provider_failure": null,
+    "usage": {
+      "completion_tokens": 611,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 512,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 5033,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 3930,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 5644
+    }
+  },
+  "review_attempts": 1,
+  "stage": "review1",
+  "translation_attempts": 1
+}

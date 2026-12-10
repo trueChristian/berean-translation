@@ -1,0 +1,45 @@
+{
+  "provenance": {
+    "model": "gpt-6-luna",
+    "request_id": "d95ebab2-6872-4b56-ba81-61bdbdc55a59",
+    "response_id": "chatcmpl-EtMCDdVb4h5A7bFw196RVVoHvIbsn",
+    "usage": {
+      "completion_tokens": 958,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 680,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 8157,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 7054,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 9115
+    }
+  },
+  "received_at": "2026-12-10T00:31:29+00:00",
+  "result": {
+    "findings": [
+      {
+        "location": "Image caption: Mary Dyer monument",
+        "severity": "major",
+        "source_quote": "The Massachusetts Puritans hanged Quakers like Mary Dyer, until the British forced them to stop.",
+        "suggested_fix": "<figcaption>Wapuritani wa Massachusetts waliwanyonga Wakweki kama Mary Dyer, hadi Waingereza walipowalazimisha kuacha.</figcaption>",
+        "translation_quote": "Wapuritani wa Massachusetts waliwata ka Quaker kama Mary Dyer, hadi Waingereza walipowalazimisha kuacha."
+      },
+      {
+        "location": "Paragraph beginning “Waasi walipofanikiwa hatimaye kutwaa mamlaka”",
+        "severity": "major",
+        "source_quote": "Christopher Sauer, Jr., a Brethren minister, was arrested for refusing to swear an oath of allegiance to the State.",
+        "suggested_fix": "Christopher Sauer, Jr., mhudumu wa kanisa la Brethren, alikamatwa kwa kukataa kuapa kiapo cha utii kwa Serikali.",
+        "translation_quote": "Christopher Sauer, Jr., mhudumu wa kanisa la Brethren, alikamatwa kwa kukataa kula kiapo cha utii kwa Serikali."
+      }
+    ],
+    "findings_complete": true,
+    "passed": false,
+    "score": 92
+  }
+}

@@ -1,0 +1,38 @@
+{
+  "provenance": {
+    "model": "gpt-6-luna",
+    "request_id": "a8aec844-1d95-4f09-a41b-fe26e0ed2c19",
+    "response_id": "chatcmpl-EtMCzRkKulv1PrQJmOmuAWqdTvTHW",
+    "usage": {
+      "completion_tokens": 732,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 610,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 6699,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 5596,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 7431
+    }
+  },
+  "received_at": "2026-12-10T00:31:48+00:00",
+  "result": {
+    "findings": [
+      {
+        "location": "Sam’s account, paragraph beginning “From that moment everything has been different.”",
+        "severity": "major",
+        "source_quote": "“If any household be in Christ, it is a new house.”",
+        "suggested_fix": "“어떤 가정이든 그리스도 안에 있으면 새 가정입니다.”",
+        "translation_quote": "“누구든 그리스도 안에 있으면 새 사람이 됩니다.”"
+      }
+    ],
+    "findings_complete": true,
+    "passed": false,
+    "score": 93
+  }
+}

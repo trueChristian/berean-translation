@@ -1,0 +1,32 @@
+{
+  "received_at": "2026-12-10T00:31:13+00:00",
+  "response": {
+    "content": "{\"findings\":[{\"location\":\"दूसरा अनुच्छेद\",\"severity\":\"major\",\"source_quote\":\"God started asking me questions about my dreams for his life.\",\"suggested_fix\":\"परमेश्वर ने उसके जीवन के लिए मेरे सपनों के बारे में मुझसे सवाल करने शुरू किए।\",\"translation_quote\":\"परमेश्वर ने मेरे जीवन के लिए मेरे सपनों के बारे में मुझसे सवाल करने शुरू किए।\"}],\"findings_complete\":true,\"passed\":false,\"score\":96}",
+    "content_bytes": 663,
+    "content_evidence_truncated": false,
+    "content_sha256": "6d00c37ac9c98e42dbd0bd76bb8938a33b4c0c825da8f1feec42f584404bf90f",
+    "finish_reason": "stop",
+    "model": "gpt-6-luna",
+    "outcome": "structured_response",
+    "provider_failure": null,
+    "usage": {
+      "completion_tokens": 908,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 786,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 6620,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 5517,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 7528
+    }
+  },
+  "review_attempts": 1,
+  "stage": "review1",
+  "translation_attempts": 1
+}

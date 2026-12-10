@@ -1,0 +1,38 @@
+{
+  "provenance": {
+    "model": "gpt-6-luna",
+    "request_id": "9d11c7c6-83e6-43d3-9332-c3a7090a9b55",
+    "response_id": "chatcmpl-EtMChwW4jQznhU0Ao5WMz7gM6WPzn",
+    "usage": {
+      "completion_tokens": 560,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 426,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 5412,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 4309,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 5972
+    }
+  },
+  "received_at": "2026-12-10T00:31:50+00:00",
+  "result": {
+    "findings": [
+      {
+        "location": "Paragraph beginning “Vrydagmiddag 22 Junie”",
+        "severity": "major",
+        "source_quote": "Our Land Rover Discovery normally seats seven American style or about twenty African style.",
+        "suggested_fix": "Ons Land Rover Discovery het gewoonlik sitplek vir sewe mense volgens die Amerikaanse manier, of sowat twintig volgens die Afrika-manier.",
+        "translation_quote": "Ons Land Rover Discovery het gewoonlik sitplek vir sewe mense volgens die Amerikaanse manier, of sowat twintig volgens die Afrikaanse manier."
+      }
+    ],
+    "findings_complete": true,
+    "passed": false,
+    "score": 94
+  }
+}

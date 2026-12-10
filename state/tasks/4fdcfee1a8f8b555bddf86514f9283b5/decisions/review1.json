@@ -1,0 +1,14 @@
+{
+  "findings": [
+    {
+      "location": "HTML, poem, third line",
+      "severity": "major",
+      "source_quote": "“How thou didst drive out the heathen with thy hand, and plantedst them”",
+      "suggested_fix": "“Wie du mit deiner Hand die Völker vertrieben und unsere Väter dort eingepflanzt hast”",
+      "translation_quote": "“Wie du mit deiner Hand die Völker vertrieben und sie eingepflanzt hast”"
+    }
+  ],
+  "outcome": "quality_rejection",
+  "reason": null,
+  "stage": "review1"
+}

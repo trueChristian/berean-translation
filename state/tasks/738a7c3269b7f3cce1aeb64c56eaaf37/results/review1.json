@@ -1,0 +1,38 @@
+{
+  "provenance": {
+    "model": "gpt-6-luna",
+    "request_id": "f5c6ed98-8276-4d2f-9921-dab088e126f2",
+    "response_id": "chatcmpl-EtMCqdhbbdJHFmzfENp14CFAMWaXm",
+    "usage": {
+      "completion_tokens": 749,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 660,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 7196,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 6093,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 7945
+    }
+  },
+  "received_at": "2026-12-10T00:31:52+00:00",
+  "result": {
+    "findings": [
+      {
+        "location": "হেডিং: Soul-Gardening",
+        "severity": "minor",
+        "source_quote": "Soul-Gardening",
+        "suggested_fix": "আত্মার বাগানচর্চা",
+        "translation_quote": "আত্মার পরিচর্যা"
+      }
+    ],
+    "findings_complete": true,
+    "passed": true,
+    "score": 98
+  }
+}

@@ -1,0 +1,14 @@
+{
+  "findings": [
+    {
+      "location": "Segundo párrafo",
+      "severity": "major",
+      "source_quote": "“the gentle virtues of love, meekness, and tender courtesy”",
+      "suggested_fix": "Sustituir «la humildad» por «la mansedumbre»: «las virtudes apacibles del amor, la mansedumbre y la tierna cortesía»",
+      "translation_quote": "«las virtudes apacibles del amor, la humildad y la tierna cortesía»"
+    }
+  ],
+  "outcome": "quality_rejection",
+  "reason": null,
+  "stage": "review1"
+}

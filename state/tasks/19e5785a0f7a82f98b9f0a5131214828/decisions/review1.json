@@ -1,0 +1,21 @@
+{
+  "findings": [
+    {
+      "location": "Letter introduction",
+      "severity": "major",
+      "source_quote": "Michael wanted his farewell letter to the Reformers to be clear and yet as unnecessarily offensive as possible.",
+      "suggested_fix": "Michael ønsket at avskjedsbrevet til reformatorene skulle være tydelig og samtidig så unødvendig støtende som mulig.",
+      "translation_quote": "Michael ønsket at avskjedsbrevet til reformatorene skulle være tydelig og samtidig så lite støtende som mulig."
+    },
+    {
+      "location": "Caption below the image of St. Peter’s of the Black Forest",
+      "severity": "minor",
+      "source_quote": "As a prior in the monastery, Michael could have had an easy life of material abundance.",
+      "suggested_fix": "Som prior i klosteret kunne Michael ha levd et lett liv i materiell overflod.",
+      "translation_quote": "Som prior i klosteret kunne Michael ha levd et enkelt liv i materiell overflod."
+    }
+  ],
+  "outcome": "quality_rejection",
+  "reason": null,
+  "stage": "review1"
+}

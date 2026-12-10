@@ -1,0 +1,38 @@
+{
+  "provenance": {
+    "model": "gpt-6-luna",
+    "request_id": "a0e06003-76e7-42ff-87b1-113d726dcf15",
+    "response_id": "chatcmpl-EtMDn0EBAvPaV2SZh3W70Yj4iTtIj",
+    "usage": {
+      "completion_tokens": 562,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 441,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 6225,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 5122,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 6787
+    }
+  },
+  "received_at": "2026-12-10T00:31:57+00:00",
+  "result": {
+    "findings": [
+      {
+        "location": "Paragraph 11",
+        "severity": "minor",
+        "source_quote": "“they are guided to express the spirit of a harlot in every picture they pose for”",
+        "suggested_fix": "“mereka diarahkan untuk menampilkan sikap seorang pelacur dalam setiap foto yang mereka gunakan untuk berpose”",
+        "translation_quote": "“mereka diarahkan untuk menampilkan sikap seorang pelacur dalam setiap foto yang mereka ambil”"
+      }
+    ],
+    "findings_complete": true,
+    "passed": true,
+    "score": 99
+  }
+}

@@ -1,0 +1,38 @@
+{
+  "provenance": {
+    "model": "gpt-6-luna",
+    "request_id": "f1d8db7a-7bb0-4237-bccd-87c8ec2ec5cb",
+    "response_id": "chatcmpl-EtMCaqdnUbXu8fSKiYaxBfbu2gmAu",
+    "usage": {
+      "completion_tokens": 593,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 469,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 3780,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 2677,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 4373
+    }
+  },
+  "received_at": "2026-12-10T00:31:40+00:00",
+  "result": {
+    "findings": [
+      {
+        "location": "Paragraph 6",
+        "severity": "major",
+        "source_quote": "“We come to know our God and prove His sufficiency as we labor for Him.”",
+        "suggested_fix": "“Terwyl ons vir Hom arbei, leer ons ons God ken en bewys ons dat Hy genoegsaam is.”",
+        "translation_quote": "“Terwyl ons vir Hom arbei, leer ons ons God ken en bewys Hy sy genoegsaamheid.”"
+      }
+    ],
+    "findings_complete": true,
+    "passed": false,
+    "score": 94
+  }
+}

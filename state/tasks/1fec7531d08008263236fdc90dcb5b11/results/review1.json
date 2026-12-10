@@ -1,0 +1,38 @@
+{
+  "provenance": {
+    "model": "gpt-6-luna",
+    "request_id": "01247cc8-61b5-4893-b907-f123fced1025",
+    "response_id": "chatcmpl-EtMC3XWCU676DeofALLWI2GVIpJQG",
+    "usage": {
+      "completion_tokens": 698,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 564,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 4141,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 3038,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 4839
+    }
+  },
+  "received_at": "2026-12-10T00:31:19+00:00",
+  "result": {
+    "findings": [
+      {
+        "location": "HTML, paragraph 3",
+        "severity": "minor",
+        "source_quote": "“binding them together in the power and devotion of Jesus Christ and of love to each other”",
+        "suggested_fix": "«knytte dem sammen i kraften fra Jesus Kristus, i hengivenhet til ham og i kjærlighet til hverandre»",
+        "translation_quote": "«knytte dem sammen i Jesu Kristi kraft og hengivenhet og i kjærlighet til hverandre»"
+      }
+    ],
+    "findings_complete": true,
+    "passed": true,
+    "score": 98
+  }
+}

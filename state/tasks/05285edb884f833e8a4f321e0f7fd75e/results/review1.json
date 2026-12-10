@@ -1,0 +1,38 @@
+{
+  "provenance": {
+    "model": "gpt-6-luna",
+    "request_id": "2058f6a9-016e-4304-bd06-ea6d26d2fff8",
+    "response_id": "chatcmpl-EtMCUGaXbGoRONWoldAjv319nfBTc",
+    "usage": {
+      "completion_tokens": 685,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 583,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 6494,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 5391,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 7179
+    }
+  },
+  "received_at": "2026-12-10T00:31:09+00:00",
+  "result": {
+    "findings": [
+      {
+        "location": "Second section, paragraph 3",
+        "severity": "minor",
+        "source_quote": "“the only plain church people in Australia”",
+        "suggested_fix": "“o único grupo de cristãos de uma igreja simples na Austrália”",
+        "translation_quote": "“o único grupo de pessoas de igreja simples na Austrália”"
+      }
+    ],
+    "findings_complete": true,
+    "passed": true,
+    "score": 98
+  }
+}

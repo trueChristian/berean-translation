@@ -1,0 +1,38 @@
+{
+  "provenance": {
+    "model": "gpt-6-luna",
+    "request_id": "76f25983-92a8-4bfd-b75b-4a3c3ca0a5f8",
+    "response_id": "chatcmpl-EtMCLXbQWpzhl4fRgvNVXCwYQmLb6",
+    "usage": {
+      "completion_tokens": 1065,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 939,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 8668,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 7565,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 9733
+    }
+  },
+  "received_at": "2026-12-10T00:31:18+00:00",
+  "result": {
+    "findings": [
+      {
+        "location": "Kutipan II Samuel 21:15, deskripsi tombak Isybibenob",
+        "severity": "major",
+        "source_quote": "“the weight of whose spear weighed three hundred shekels of brass in weight”",
+        "suggested_fix": "“yang berat tombaknya tiga ratus syekel tembaga”",
+        "translation_quote": "“yang mata tombaknya berbobot tiga ratus syekel tembaga”"
+      }
+    ],
+    "findings_complete": true,
+    "passed": false,
+    "score": 94
+  }
+}

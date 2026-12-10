@@ -1,0 +1,38 @@
+{
+  "provenance": {
+    "model": "gpt-6-luna",
+    "request_id": "58aadae9-6c74-49b0-aff1-d735137ac15e",
+    "response_id": "chatcmpl-EtMEKnyQaHRtVksLB9iVzS5oWAX8O",
+    "usage": {
+      "completion_tokens": 572,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 452,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 8191,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 7088,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 8763
+    }
+  },
+  "received_at": "2026-12-10T00:31:56+00:00",
+  "result": {
+    "findings": [
+      {
+        "location": "Последний абзац, цитата автора",
+        "severity": "major",
+        "source_quote": "“If your boys or girls are in their teens”",
+        "suggested_fix": "«Если ваши сыновья или дочери уже подростки, вы утратили их доверие…»",
+        "translation_quote": "«Если вашим сыновьям или дочерям уже от тринадцати до девятнадцати лет»"
+      }
+    ],
+    "findings_complete": true,
+    "passed": false,
+    "score": 94
+  }
+}

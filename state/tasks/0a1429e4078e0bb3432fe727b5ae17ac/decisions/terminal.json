@@ -1,0 +1,21 @@
+{
+  "findings": [
+    {
+      "location": "Aside, first paragraph",
+      "severity": "minor",
+      "source_quote": "“The book of Psalms says much about the crying prayer.”",
+      "suggested_fix": "Replace “la oración clamante” with the more idiomatic “la oración de clamor.”",
+      "translation_quote": "“El libro de los Salmos habla mucho de la oración clamante.”"
+    },
+    {
+      "location": "Sam’s first narrative paragraph after the image",
+      "severity": "minor",
+      "source_quote": "“She chased me out of the house with many words.”",
+      "suggested_fix": "Replace “Me echó de la casa a gritos” with “Me echó de la casa diciéndome muchas cosas” to avoid adding that she shouted.",
+      "translation_quote": "“Me echó de la casa a gritos.”"
+    }
+  ],
+  "outcome": "complete",
+  "reason": null,
+  "stage": "terminal"
+}

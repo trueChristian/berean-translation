@@ -1,0 +1,14 @@
+{
+  "findings": [
+    {
+      "location": "First paragraph",
+      "severity": "major",
+      "source_quote": "“bless you by hearing the ways that God is answering your prayers for our tribe, and challenge you through the unique perspective that we have”",
+      "suggested_fix": "Replace both instances of “tot bemoediging” with “en uitdaging”: “tot zegen en uitdaging mag zijn: tot zegen doordat …, en tot uitdaging doordat …”",
+      "translation_quote": "“tot zegen en bemoediging mag zijn: tot zegen doordat …, en tot bemoediging doordat …”"
+    }
+  ],
+  "outcome": "quality_rejection",
+  "reason": null,
+  "stage": "review1"
+}

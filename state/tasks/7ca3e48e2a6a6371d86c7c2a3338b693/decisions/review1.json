@@ -1,0 +1,14 @@
+{
+  "findings": [
+    {
+      "location": "Absatz 8",
+      "severity": "major",
+      "source_quote": "When Samuel’s mother, Hannah, prayed her prayer for a son",
+      "suggested_fix": "Als Hanna, die Mutter Samuels, um einen Sohn betete",
+      "translation_quote": "Als Hannas Mutter für einen Sohn betete"
+    }
+  ],
+  "outcome": "quality_rejection",
+  "reason": null,
+  "stage": "review1"
+}

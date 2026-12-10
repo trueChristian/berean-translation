@@ -1,0 +1,21 @@
+{
+  "findings": [
+    {
+      "location": "고린도전서 7장에 관한 문단",
+      "severity": "major",
+      "source_quote": "“the believing parent sanctifies the children, or makes them holy.”",
+      "suggested_fix": "“믿는 부모는 자녀를 거룩하게 합니다. 다시 말해 자녀를 거룩하게 합니다.”처럼 원문의 설명을 빠뜨리지 않도록 보완해 주세요.",
+      "translation_quote": "“믿는 부모는 자녀를 거룩하게 합니다.”"
+    },
+    {
+      "location": "“어린 시절의 훈련” 절, 거리에서 노는 아이들을 언급하는 문단",
+      "severity": "major",
+      "source_quote": "“a companion of fools shall be destroyed.”",
+      "suggested_fix": "“미련한 자들과 어울리는 사람은 망하리라”처럼 ‘멸망할 것’이라는 원문의 의미를 살려 주세요.",
+      "translation_quote": "“미련한 자의 친구는 해를 입으리라”"
+    }
+  ],
+  "outcome": "quality_rejection",
+  "reason": null,
+  "stage": "review1"
+}

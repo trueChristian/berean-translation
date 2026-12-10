@@ -5,7 +5,6 @@
   "autonomous_recovery": false,
   "base_html_sha256": null,
   "base_metadata_sha256": null,
-  "batch": "e1282aa3143f4e5b8da86260bcce5624",
   "campaign": "auto-6d2c6dce4c5f91c1c06dcdf49200bf3063f29e1ff859831c1107407ad24eac27",
   "created_at": "2026-12-04T11:20:39+00:00",
   "events": [
@@ -28,10 +27,45 @@
         },
         "total_tokens": 12335
       }
+    },
+    {
+      "model": "gpt-6-luna",
+      "stage": "review1",
+      "usage": {
+        "completion_tokens": 735,
+        "completion_tokens_details": {
+          "accepted_prediction_tokens": 0,
+          "audio_tokens": 0,
+          "reasoning_tokens": 512,
+          "rejected_prediction_tokens": 0
+        },
+        "prompt_tokens": 12689,
+        "prompt_tokens_details": {
+          "audio_tokens": 0,
+          "cache_write_tokens": 11586,
+          "cached_tokens": 1100
+        },
+        "total_tokens": 13424
+      }
     }
   ],
   "failure_kind": "structured_response",
-  "findings": [],
+  "findings": [
+    {
+      "location": "Paragrafen som börjar ”Genom denna känslomässiga och fysiska tragedi”",
+      "severity": "major",
+      "source_quote": "“The once blind and moral person now saw herself as poor and wretched.”",
+      "suggested_fix": "Ändra till exempelvis: ”Den som en gång varit blind men moralisk såg nu sig själv som fattig och eländig.”",
+      "translation_quote": "”Den som en gång varit blind men moralisk såg nu sig själv som eländig och eländig.”"
+    },
+    {
+      "location": "Paragrafen som börjar ”Den tredje stora händelsen”; titeln på det citerade verket",
+      "severity": "major",
+      "source_quote": "“and from Pilgrim’s Progress.”",
+      "suggested_fix": "Ändra ”Främlingens resa” till den etablerade svenska titeln ”Kristens resa”.",
+      "translation_quote": "”och i Främlingens resa.”"
+    }
+  ],
   "id": "4183ffbc7722c0d2ab0a2d07ea6eace6",
   "issue_id": "53fc67f3-b7cd-4f33-a6d7-1e506a2154b0",
   "language": "swe",
@@ -120,11 +154,13 @@
     }
   },
   "protected": false,
+  "quality_score": 92,
   "rejection_reason": "Audit the full candidate against the authoritative English and substantiate each finding",
   "review_attempts": 1,
   "review_model": "gpt-6-luna",
+  "review_model_actual": "gpt-6-luna",
   "source_snapshot": "state/sources/e186d1a41b522ffb1a5a28d03af7515edb9773304dbc2517190878bdf06a9d45.json",
-  "stage": "review1",
+  "stage": "correct",
   "stage_budget": {
     "initial_stage": "translate",
     "max_candidate_bytes": 120000,
@@ -138,7 +174,7 @@
     "total_reserved_usd": 0.128975,
     "version": 1
   },
-  "status": "in_batch",
+  "status": "queued",
   "translation_attempts": 1,
   "translation_key": "37608222675fb0070ab3cf75d435aef281b0407e860763eeab7d13661daa2597",
   "translation_model_actual": "gpt-6-luna"

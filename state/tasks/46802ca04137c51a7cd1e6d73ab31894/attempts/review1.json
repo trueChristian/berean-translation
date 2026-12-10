@@ -1,0 +1,32 @@
+{
+  "received_at": "2026-12-10T00:31:32+00:00",
+  "response": {
+    "content": "{\"findings\":[{\"location\":\"Article, paragraph beginning “Michael wanted his farewell letter”; corresponding translation paragraph\",\"severity\":\"major\",\"source_quote\":\"“clear and yet as unnecessarily offensive as possible”\",\"suggested_fix\":\"Replace the contradictory phrase with a faithful rendering of the printed source, for example: “iwe wazi na, kadiri inavyowezekana, iwe yenye kuudhi bila sababu.”\",\"translation_quote\":\"“iwe wazi lakini iwakwaze kwa kiwango kidogo iwezekanavyo”\"},{\"location\":\"Article, paragraph beginning “Margaretha was a refined”; dialogue paragraph beginning “Margaretha’s gratitude”; following paragraph beginning “The Countess paused”\",\"severity\":\"major\",\"source_quote\":\"“The Count had received many letters”; “The Count takes no pleasure”; “I could persuade my husband” (referring to the Count)\",\"suggested_fix\":\"Translate the title Count as “Gavana” or another suitable title for the nobleman, rather than “Hesabu”; for example, “Gavana alikuwa amepokea barua nyingi” and “Gavana hafurahii kukuona ukizamishwa majini.”\",\"translation_quote\":\"“Hesabu alikuwa amepokea barua nyingi”; “Hesabu hafurahii kukuona ukizamishwa majini”\"},{\"location\":\"Trial transcript, sentence describing the execution sentence\",\"severity\":\"major\",\"source_quote\":\"“there tear his body twice with red hot tongs”; “he shall be pinched five times in the same manner”\",\"suggested_fix\":\"Render the actions as tearing the body with red-hot tongs and pinching him five times with the same tongs; for example, “kuuchana mwili wake mara mbili kwa koleo la moto” and “amfinye mara tano kwa namna iyo hiyo.”\",\"translation_quote\":\"“kuuchoma mwili wake mara mbili kwa koleo la moto”; “amchome kwa koleo kwa namna iyo hiyo mara tano”\"},{\"location\":\"Subtitle\",\"severity\":\"major\",\"source_quote\":\"“from Catholicism, to Evangelicalism, to a follower of Jesus”\",\"suggested_fix\":\"Translate Evangelicalism as the religious movement or tradition, not evangelism; for example: “Hadithi ya safari ya Michael Sattler kutoka Ukatoliki, hadi Ukristo wa Kiinjili, na kuwa mfuasi wa Yesu.”\",\"translation_quote\":\"“kutoka Ukatoliki, hadi Uinjilisti, na kuwa mfuasi wa Yesu”\"}],\"findings_complete\":true,\"passed\":false,\"score\":88}",
+    "content_bytes": 2302,
+    "content_evidence_truncated": false,
+    "content_sha256": "609873c3044f298119bdeaa5540a1a7d06b57ec7135a501939e5c057b355393e",
+    "finish_reason": "stop",
+    "model": "gpt-6-luna",
+    "outcome": "structured_response",
+    "provider_failure": null,
+    "usage": {
+      "completion_tokens": 1386,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 844,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 21123,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 20020,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 22509
+    }
+  },
+  "review_attempts": 1,
+  "stage": "review1",
+  "translation_attempts": 1
+}

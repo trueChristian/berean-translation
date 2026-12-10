@@ -1,0 +1,21 @@
+{
+  "findings": [
+    {
+      "location": "Абзац, начинающийся «Теперь перейдем дальше…»",
+      "severity": "minor",
+      "source_quote": "“the consciousness of God< and the demands that that awareness brings on its life.”",
+      "suggested_fix": "Удалить лишний знак «<»: «от сознания Бога и требований, которые это сознание предъявляет к ее жизни»",
+      "translation_quote": "«от сознания Бога&lt; и требований, которые это сознание предъявляет к ее жизни»"
+    },
+    {
+      "location": "Первый абзац",
+      "severity": "minor",
+      "source_quote": "“surrounded by a spiritually destitute, open-hearted tribe”",
+      "suggested_fix": "Переформулировать так, чтобы яснее передать, что племя духовно нуждается и открыто сердцем, например: «мы окружены духовно обездоленным племенем, открытым сердцем»",
+      "translation_quote": "«мы окружены духовно нищим племенем, открытым сердцем»"
+    }
+  ],
+  "outcome": "quality_pass",
+  "reason": null,
+  "stage": "review1"
+}

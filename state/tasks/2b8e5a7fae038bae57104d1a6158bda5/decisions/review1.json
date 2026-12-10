@@ -1,0 +1,21 @@
+{
+  "findings": [
+    {
+      "location": "Sam, paragraph beginning “Vanaf dat moment”",
+      "severity": "major",
+      "source_quote": "If any household be in Christ, it is a new house.",
+      "suggested_fix": "Als een huisgezin in Christus is, is het een nieuw huis.",
+      "translation_quote": "Als iemand in Christus is, is hij een nieuwe schepping."
+    },
+    {
+      "location": "Sam, paragraph beginning “Twee weken later”",
+      "severity": "minor",
+      "source_quote": "she came with me that very hour.",
+      "suggested_fix": "... en ze ging datzelfde uur met me mee.",
+      "translation_quote": "... en ze ging diezelfde middag met me mee."
+    }
+  ],
+  "outcome": "quality_rejection",
+  "reason": null,
+  "stage": "review1"
+}

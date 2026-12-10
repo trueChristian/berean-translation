@@ -1,0 +1,38 @@
+{
+  "provenance": {
+    "model": "gpt-6-luna",
+    "request_id": "0813a8a7-e716-48ac-8fcc-fe1cf9496f34",
+    "response_id": "chatcmpl-EtMCLqMjYs0EdfCRfTUYvUf70CmXU",
+    "usage": {
+      "completion_tokens": 606,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 481,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 3627,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 2524,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 4233
+    }
+  },
+  "received_at": "2026-12-10T00:31:25+00:00",
+  "result": {
+    "findings": [
+      {
+        "location": "末段引文，但以理书 12:3",
+        "severity": "minor",
+        "source_quote": "“they that be wise shall shine as the brightness of the firmament”",
+        "suggested_fix": "将“天上的光”改为“穹苍的光辉”或“天空的光辉”，以保留“firmament”的意象。",
+        "translation_quote": "“智慧人必发光如同天上的光”"
+      }
+    ],
+    "findings_complete": true,
+    "passed": true,
+    "score": 98
+  }
+}

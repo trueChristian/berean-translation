@@ -1,0 +1,38 @@
+{
+  "provenance": {
+    "model": "gpt-6-luna",
+    "request_id": "1d2cb544-3f28-432a-818d-abb66a7d9108",
+    "response_id": "chatcmpl-EtMDysso49a6Ns18bfZ9L3rc8dHI2",
+    "usage": {
+      "completion_tokens": 746,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 633,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 2674,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 1571,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 3420
+    }
+  },
+  "received_at": "2026-12-10T00:31:59+00:00",
+  "result": {
+    "findings": [
+      {
+        "location": "HTML paragraph 6",
+        "severity": "minor",
+        "source_quote": "David weeping his heart out from the mighty conviction that had seized him.",
+        "suggested_fix": "David menangis tersedu-sedu karena keinsafan mendalam yang telah menguasainya.",
+        "translation_quote": "David menangis tersedu-sedu karena keyakinan kuat yang telah menguasainya."
+      }
+    ],
+    "findings_complete": true,
+    "passed": true,
+    "score": 98
+  }
+}

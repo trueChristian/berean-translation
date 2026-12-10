@@ -1,0 +1,38 @@
+{
+  "provenance": {
+    "model": "gpt-6-luna",
+    "request_id": "15162881-5341-418b-9693-988c1fd13f5b",
+    "response_id": "chatcmpl-EtMByvAIZHt7p9a4s1SCNQPvbna9u",
+    "usage": {
+      "completion_tokens": 636,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 512,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 2227,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 1124,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 2863
+    }
+  },
+  "received_at": "2026-12-10T00:31:32+00:00",
+  "result": {
+    "findings": [
+      {
+        "location": "HTML, paragraph 1",
+        "severity": "minor",
+        "source_quote": "you don’t sting or hurt with the insult or the oversight",
+        "suggested_fix": "حين تُنسى أو تُهمَل أو تُهمَل عمدًا، ولا تجرحك الإهانة أو يؤلمك التجاهل، بل يكون قلبك سعيدًا...",
+        "translation_quote": "ولا يجرحك الإهانة أو التجاهل ولا يؤلمك"
+      }
+    ],
+    "findings_complete": true,
+    "passed": true,
+    "score": 98
+  }
+}

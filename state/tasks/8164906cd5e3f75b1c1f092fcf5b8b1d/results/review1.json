@@ -1,0 +1,38 @@
+{
+  "provenance": {
+    "model": "gpt-6-luna",
+    "request_id": "69ca9ca4-63b5-4bda-8a6b-a120ef75e085",
+    "response_id": "chatcmpl-EtMC07Pli0bPlrBX70fso9mVZy1Pb",
+    "usage": {
+      "completion_tokens": 599,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 496,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 2569,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 1466,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 3168
+    }
+  },
+  "received_at": "2026-12-10T00:31:57+00:00",
+  "result": {
+    "findings": [
+      {
+        "location": "HTML, poem stanza 4, first line",
+        "severity": "minor",
+        "source_quote": "That angry word when caught off guard—",
+        "suggested_fix": "Quella parola rabbiosa, pronunciata quando ti colgono alla sprovvista—",
+        "translation_quote": "Quella parola rabbiosa, quando ti coglie alla sprovvista—"
+      }
+    ],
+    "findings_complete": true,
+    "passed": true,
+    "score": 98
+  }
+}

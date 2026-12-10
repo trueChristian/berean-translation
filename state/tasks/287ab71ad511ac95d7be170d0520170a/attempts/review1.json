@@ -1,0 +1,32 @@
+{
+  "received_at": "2026-12-10T00:31:23+00:00",
+  "response": {
+    "content": "{\"findings\":[{\"location\":\"HTML, parágrafo 3, citação de John Wesley\",\"severity\":\"major\",\"source_quote\":\"“I am with a church whose conversation is in heaven”\",\"suggested_fix\":\"“Estou com uma igreja cuja conduta está nos céus”\",\"translation_quote\":\"“Estou com uma igreja cuja conversação está no céu”\"},{\"location\":\"HTML, parágrafo 5\",\"severity\":\"major\",\"source_quote\":\"“Such preaching of the claim that Christ has on us”\",\"suggested_fix\":\"“Uma pregação que proclame a reivindicação de Cristo sobre nós”\",\"translation_quote\":\"“Uma pregação que reivindique aquilo que Cristo tem direito de esperar de nós”\"}],\"findings_complete\":true,\"passed\":false,\"score\":92}",
+    "content_bytes": 699,
+    "content_evidence_truncated": false,
+    "content_sha256": "d9c479d292ecda0cfd445ea4939672020f0d2be929ffba7c4ad24612b874ac69",
+    "finish_reason": "stop",
+    "model": "gpt-6-luna",
+    "outcome": "structured_response",
+    "provider_failure": null,
+    "usage": {
+      "completion_tokens": 629,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 457,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 3936,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 2833,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 4565
+    }
+  },
+  "review_attempts": 1,
+  "stage": "review1",
+  "translation_attempts": 1
+}

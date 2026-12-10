@@ -1,0 +1,14 @@
+{
+  "findings": [
+    {
+      "location": "Poem, first stanza and opening of second stanza",
+      "severity": "minor",
+      "source_quote": "“You’re tired, you’re sick, you’re worn out.” / “O my friend”",
+      "suggested_fix": "Use a gender-neutral form of address where possible, such as “Estás con cansancio, estás enfermo/a, estás agotado/a” and “Oh, amigo/a mío/a,” or otherwise avoid assigning the addressee a gender.",
+      "translation_quote": "“Estás cansada, estás enferma, estás agotada.” / “Oh, amiga mía”"
+    }
+  ],
+  "outcome": "quality_pass",
+  "reason": null,
+  "stage": "review1"
+}

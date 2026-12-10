@@ -1,0 +1,21 @@
+{
+  "findings": [
+    {
+      "location": "Second image alt text",
+      "severity": "minor",
+      "source_quote": "Charity African Missions logo.",
+      "suggested_fix": "شعار Charity African Missions.",
+      "translation_quote": "شعار بعثات المحبة المسيحية الأفريقية."
+    },
+    {
+      "location": "Final paragraph",
+      "severity": "minor",
+      "source_quote": "to see and hear a blind man who knew not God, preach a powerful sermon of salvation",
+      "suggested_fix": "إن رؤية رجل أعمى لم يكن يعرف الله وسماعه يعظ بعظة قوية عن الخلاص يجعل قلبي يترنم.",
+      "translation_quote": "رؤية رجل أعمى لم يكن يعرف الله وسماع وعظه بعظة قوية عن الخلاص يجعل قلبي يترنم."
+    }
+  ],
+  "outcome": "quality_pass",
+  "reason": null,
+  "stage": "review1"
+}

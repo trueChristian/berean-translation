@@ -1,0 +1,38 @@
+{
+  "provenance": {
+    "model": "gpt-6-luna",
+    "request_id": "e1f30c0f-78e6-4a3d-9549-04d81f1f019a",
+    "response_id": "chatcmpl-EtMD0s4Ah9HMUnKqsxYwnavr6aDQ8",
+    "usage": {
+      "completion_tokens": 573,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 420,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 2830,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 1727,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 3403
+    }
+  },
+  "received_at": "2026-12-10T00:31:52+00:00",
+  "result": {
+    "findings": [
+      {
+        "location": "Poem, first stanza and opening of second stanza",
+        "severity": "minor",
+        "source_quote": "“You’re tired, you’re sick, you’re worn out.” / “O my friend”",
+        "suggested_fix": "Use a gender-neutral form of address where possible, such as “Estás con cansancio, estás enfermo/a, estás agotado/a” and “Oh, amigo/a mío/a,” or otherwise avoid assigning the addressee a gender.",
+        "translation_quote": "“Estás cansada, estás enferma, estás agotada.” / “Oh, amiga mía”"
+      }
+    ],
+    "findings_complete": true,
+    "passed": true,
+    "score": 98
+  }
+}

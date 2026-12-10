@@ -1,0 +1,32 @@
+{
+  "received_at": "2026-12-10T00:31:31+00:00",
+  "response": {
+    "content": "{\"findings\":[{\"location\":\"Article, paragraph 3, opening sentence\",\"severity\":\"minor\",\"source_quote\":\"You just keep watching me, expecting the greatest things.\",\"suggested_fix\":\"Contente-toi de garder les yeux fixés sur moi, en t’attendant aux choses les plus merveilleuses.\",\"translation_quote\":\"Contente-toi de garder les yeux fixés sur moi, en t’attendant aux choses les plus merveilleuses.\"}],\"findings_complete\":true,\"passed\":true,\"score\":99}",
+    "content_bytes": 452,
+    "content_evidence_truncated": false,
+    "content_sha256": "bc2e9cc5273f49aca6d1664c66077439fb7465a87946f0ccc923c1bee9ec19d4",
+    "finish_reason": "stop",
+    "model": "gpt-6-luna",
+    "outcome": "structured_response",
+    "provider_failure": null,
+    "usage": {
+      "completion_tokens": 795,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 671,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 2284,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 1181,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 3079
+    }
+  },
+  "review_attempts": 1,
+  "stage": "review1",
+  "translation_attempts": 1
+}

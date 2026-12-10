@@ -1,0 +1,32 @@
+{
+  "received_at": "2026-12-10T00:31:47+00:00",
+  "response": {
+    "content": "{\"findings\":[{\"location\":\"HTML, paragraph 4\",\"severity\":\"major\",\"source_quote\":\"“More amazing, his biographer-son records, were the public demonstrations against slavery in which he had joined.”\",\"suggested_fix\":\"Заменить «публичные выступления против рабства» на «публичные демонстрации (протесты) против рабства», чтобы сохранить смысл участия в общественных протестах.\",\"translation_quote\":\"«Ещё удивительнее, пишет сын-биограф, были публичные выступления против рабства, в которых Муди принимал участие».\"},{\"location\":\"HTML, последний абзац\",\"severity\":\"minor\",\"source_quote\":\"“like Dwight L. Moody.”\",\"suggested_fix\":\"Исправить опечатку в имени: «Дуайту Л. Муди».\",\"translation_quote\":\"«подобных Дуйту Л. Муди».\"}],\"findings_complete\":true,\"passed\":false,\"score\":93}",
+    "content_bytes": 1083,
+    "content_evidence_truncated": false,
+    "content_sha256": "b5de8a939a14533844101de004306bde419431abceaadc3aae6330d22db50142",
+    "finish_reason": "stop",
+    "model": "gpt-6-luna",
+    "outcome": "structured_response",
+    "provider_failure": null,
+    "usage": {
+      "completion_tokens": 676,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 460,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 4005,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 2902,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 4681
+    }
+  },
+  "review_attempts": 1,
+  "stage": "review1",
+  "translation_attempts": 1
+}

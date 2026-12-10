@@ -1,0 +1,45 @@
+{
+  "provenance": {
+    "model": "gpt-6-luna",
+    "request_id": "a3f1382b-83b7-418d-ab6e-1eac0cef1fcf",
+    "response_id": "chatcmpl-EtMBwBG82jRFdY6wnX5U3c9ePkv2v",
+    "usage": {
+      "completion_tokens": 739,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 598,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 6587,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 5484,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 7326
+    }
+  },
+  "received_at": "2026-12-10T00:31:08+00:00",
+  "result": {
+    "findings": [
+      {
+        "location": "Opening paragraph",
+        "severity": "minor",
+        "source_quote": "“a thing of beauty or baseness”",
+        "suggested_fix": "« une œuvre de beauté ou de bassesse »",
+        "translation_quote": "« une œuvre de beauté ou de laideur »"
+      },
+      {
+        "location": "Heading before the poem beginning “One man ploughed an open field”",
+        "severity": "minor",
+        "source_quote": "“The Planter”",
+        "suggested_fix": "« Le planteur »",
+        "translation_quote": "« Le semeur »"
+      }
+    ],
+    "findings_complete": true,
+    "passed": true,
+    "score": 98
+  }
+}

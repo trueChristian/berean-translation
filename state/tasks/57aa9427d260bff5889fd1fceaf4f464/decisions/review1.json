@@ -1,0 +1,35 @@
+{
+  "findings": [
+    {
+      "location": "blockquote, 2 Timotheo 4:2-4",
+      "severity": "major",
+      "source_quote": "“having itching ears”",
+      "suggested_fix": "Badilisha “masikio ya utafiti” kuwa “masikio yanayowasha” ili kuhifadhi taswira ya usemi wa chanzo.",
+      "translation_quote": "“kwa kuwa wana masikio ya utafiti”"
+    },
+    {
+      "location": "Kuhusu watu wa Kiyahudi, nukuu ya Katekisimu",
+      "severity": "major",
+      "source_quote": "“for the gifts and the call of God are irrevocable.”",
+      "suggested_fix": "Badilisha “havina majuto” kuwa “haviwezi kubatilishwa” ili kueleza kwamba karama na mwito wa Mungu haviondolewi.",
+      "translation_quote": "“kwa maana karama za Mungu na mwito wake havina majuto.”"
+    },
+    {
+      "location": "Aya inayoanza “Msimamizi wa Patakatifu hapo...”",
+      "severity": "major",
+      "source_quote": "“the Shrine of Fátima is not indifferent to this fact”",
+      "suggested_fix": "Badilisha “halijali tofauti hiyo” kuwa “halipuuzi jambo hili” au “linajali jambo hili” ili kuepuka kubadili maana ya kauli.",
+      "translation_quote": "“Patakatifu pa Fátima halijali tofauti hiyo”"
+    },
+    {
+      "location": "Aya inayoanza “Mwanatheolojia huyo aliyezaliwa Ubelgiji...”",
+      "severity": "major",
+      "source_quote": "“The universality of God’s kingdom permits this”",
+      "suggested_fix": "Badilisha “Ulimwengu wote wa ufalme wa Mungu” kuwa “Ulimwengu wa ufalme wa Mungu” au “Hali ya ufalme wa Mungu kuwa wa wote” ili kueleza dhana ya universality, si ulimwengu wote kama kitu kinachoruhusu jambo.",
+      "translation_quote": "“Ulimwengu wote wa ufalme wa Mungu unaruhusu hili”"
+    }
+  ],
+  "outcome": "quality_rejection",
+  "reason": null,
+  "stage": "review1"
+}

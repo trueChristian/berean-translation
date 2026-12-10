@@ -1,0 +1,45 @@
+{
+  "provenance": {
+    "model": "gpt-6-luna",
+    "request_id": "2444e4c8-ecd2-4285-a776-fb35ddac7439",
+    "response_id": "chatcmpl-EtMBynOTCL4tggFaJNQjx1Tz4cAIa",
+    "usage": {
+      "completion_tokens": 847,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 643,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 2345,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 1242,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 3192
+    }
+  },
+  "received_at": "2026-12-10T00:31:21+00:00",
+  "result": {
+    "findings": [
+      {
+        "location": "subtitle; paragraph 1, opening quoted question",
+        "severity": "major",
+        "source_quote": "Subtitle: “Does Jesus Care?” Paragraph: “Does God care?”",
+        "suggested_fix": "Use a German question about caring, such as “Kümmert sich Jesus darum?” in the subtitle and “Kümmert sich Gott darum?” in the paragraph.",
+        "translation_quote": "Subtitle: “Ist Jesus das nicht wichtig?” Paragraph: “Ist Gott das nicht wichtig?”"
+      },
+      {
+        "location": "Paragraph 3",
+        "severity": "minor",
+        "source_quote": "“you do not put rubbish into that kind of furnace”",
+        "suggested_fix": "Make the contrast with rubbish explicit, for example: “Abfall wirft man nicht in einen solchen Ofen.”",
+        "translation_quote": "“solchen Stoff wirft man nicht in einen solchen Ofen”"
+      }
+    ],
+    "findings_complete": true,
+    "passed": false,
+    "score": 92
+  }
+}

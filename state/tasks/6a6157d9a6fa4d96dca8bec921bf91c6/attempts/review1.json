@@ -1,0 +1,32 @@
+{
+  "received_at": "2026-12-10T00:31:48+00:00",
+  "response": {
+    "content": "{\"findings\":[{\"location\":\"پہلا پیراگراف\",\"severity\":\"minor\",\"source_quote\":\"He established three training institutions for ministers and other Christian workers.\",\"suggested_fix\":\"انہوں نے پادریوں اور دیگر مسیحی کارکنوں کی تربیت کے لیے تین ادارے قائم کیے۔\",\"translation_quote\":\"انہوں نے خادموں اور دیگر مسیحی کارکنوں کی تربیت کے لیے تین ادارے قائم کیے۔\"}],\"findings_complete\":true,\"passed\":true,\"score\":98}",
+    "content_bytes": 539,
+    "content_evidence_truncated": false,
+    "content_sha256": "826525d6dcf8cf6486583271b7d2af2f5e50057247bc305db1ebdbb2123587e9",
+    "finish_reason": "stop",
+    "model": "gpt-6-luna",
+    "outcome": "structured_response",
+    "provider_failure": null,
+    "usage": {
+      "completion_tokens": 1103,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 979,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 12602,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 11499,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 13705
+    }
+  },
+  "review_attempts": 1,
+  "stage": "review1",
+  "translation_attempts": 1
+}

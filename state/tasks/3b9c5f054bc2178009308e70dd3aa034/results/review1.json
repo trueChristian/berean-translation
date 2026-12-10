@@ -1,0 +1,45 @@
+{
+  "provenance": {
+    "model": "gpt-6-luna",
+    "request_id": "2f5d6aa8-d480-4fb0-8a59-b8a0978739a4",
+    "response_id": "chatcmpl-EtMCBjIcQP1FKIJvjxva2Lt0r8MIq",
+    "usage": {
+      "completion_tokens": 1139,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 837,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 20421,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 19318,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 21560
+    }
+  },
+  "received_at": "2026-12-10T00:31:28+00:00",
+  "result": {
+    "findings": [
+      {
+        "location": "الفقرة التي تبدأ «استند إلى الخلف...»؛ ويتكرر المصطلح في أنحاء المقال، بما في ذلك وصف الحركة واعتراف شلايتهايم والحواشي",
+        "severity": "major",
+        "source_quote": "“a rebaptizer, commonly known as an Anabaptist”",
+        "suggested_fix": "استخدم «قائل بإعادة المعمودية» و«حركة إعادة المعمودية» بدلًا من «قائلِي معمودية البالغين» في المواضع المقصودة؛ فالمصطلح يشير إلى إعادة المعمودية، لا إلى تعميد البالغين فحسب.",
+        "translation_quote": "«أي من أعادوا التعميد، وكانوا يُعرفون عمومًا باسم قائلِي معمودية البالغين»"
+      },
+      {
+        "location": "الفقرة التي تبدأ «أراد مايكل أن تكون رسالة وداعه...»",
+        "severity": "major",
+        "source_quote": "“clear and yet as unnecessarily offensive as possible”",
+        "suggested_fix": "ترجمها بما يحفظ معنى أن الرسالة واضحة، وأن تكون مسيئة قدر الإمكان من دون ضرورة؛ لا بأنها أقل إساءة ممكنة.",
+        "translation_quote": "«واضحة، وأن تكون في الوقت نفسه أقل إساءة ممكنة من غير داعٍ»"
+      }
+    ],
+    "findings_complete": true,
+    "passed": false,
+    "score": 89
+  }
+}

@@ -1,0 +1,14 @@
+{
+  "findings": [
+    {
+      "location": "Paragraph 8, quotation and explanation of 1 Corinthians 3:9",
+      "severity": "major",
+      "source_quote": "“Ye are God’s husbandry.” ... “a more proper rendering would be, ‘Ye are God’s field.’ ... the Greek term from which husbandry is translated in our common version signifies a cultivated field.",
+      "suggested_fix": "Preserve the source’s distinction between the common-version rendering and the proposed rendering: for example, quote «Dere er Guds åkerbruk» first, then «Dere er Guds åker», and say that the Greek term translated as «åkerbruk» signifies a cultivated field.",
+      "translation_quote": "«Dere er Guds åker.» ... «Dere er Guds åker.» ... det greske ordet som er oversatt med «åker» i vår vanlige oversettelse, betyr en dyrket mark."
+    }
+  ],
+  "outcome": "quality_rejection",
+  "reason": null,
+  "stage": "review1"
+}

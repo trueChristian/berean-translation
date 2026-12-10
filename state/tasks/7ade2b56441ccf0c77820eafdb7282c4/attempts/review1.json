@@ -1,0 +1,32 @@
+{
+  "received_at": "2026-12-10T00:31:55+00:00",
+  "response": {
+    "content": "{\"findings\":[{\"location\":\"प्रारंभिक उद्धरण और दूसरे अनुच्छेद का उद्धरण (नीतिवचन 11:30; 11:30ख)\",\"severity\":\"major\",\"source_quote\":\"“He that winneth souls is wise.”\",\"suggested_fix\":\"दोनों उद्धरणों में “प्राणियों” को “आत्माओं” से बदलें: “जो आत्माओं को जीतता है, वह बुद्धिमान है।”\",\"translation_quote\":\"“जो प्राणियों को जीतता है, वह बुद्धिमान है।”\"}],\"findings_complete\":true,\"passed\":false,\"score\":92}",
+    "content_bytes": 726,
+    "content_evidence_truncated": false,
+    "content_sha256": "02c987c4488649baa7f5d1ad8355048e2535fb379afbfa5558ad2e6db40c3319",
+    "finish_reason": "stop",
+    "model": "gpt-6-luna",
+    "outcome": "structured_response",
+    "provider_failure": null,
+    "usage": {
+      "completion_tokens": 423,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 277,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 3985,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 2882,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 4408
+    }
+  },
+  "review_attempts": 1,
+  "stage": "review1",
+  "translation_attempts": 1
+}

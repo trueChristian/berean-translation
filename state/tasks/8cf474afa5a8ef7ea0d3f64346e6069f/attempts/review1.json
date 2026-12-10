@@ -1,0 +1,32 @@
+{
+  "received_at": "2026-12-10T00:32:01+00:00",
+  "response": {
+    "content": "{\"findings\":[{\"location\":\"Paragraph 1\",\"severity\":\"major\",\"source_quote\":\"“adds grace to his profession of religion”\",\"suggested_fix\":\"Replace “دینی پیشے” with “دینی اقرار” so the phrase conveys his profession or confession of faith rather than a religious occupation.\",\"translation_quote\":\"“اس کے دینی پیشے کو کتنی دلکشی بخشتی ہے”\"},{\"location\":\"Quoted paragraph\",\"severity\":\"major\",\"source_quote\":\"“there were only three or four that could be properly designated as happy families”\",\"suggested_fix\":\"Replace “خوش حال خاندان” with “خوش و خرم خاندان” to preserve the sense of happy families, not prosperous families.\",\"translation_quote\":\"“اُن میں سے صرف تین یا چار کو بجا طور پر خوش حال خاندان کہا جا سکتا تھا”\"}],\"findings_complete\":true,\"passed\":false,\"score\":92}",
+    "content_bytes": 923,
+    "content_evidence_truncated": false,
+    "content_sha256": "77075952447972287fda45259d5347ab4146cfbe55f16711526b8f68342984a2",
+    "finish_reason": "stop",
+    "model": "gpt-6-luna",
+    "outcome": "structured_response",
+    "provider_failure": null,
+    "usage": {
+      "completion_tokens": 701,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 503,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 3190,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 2087,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 3891
+    }
+  },
+  "review_attempts": 1,
+  "stage": "review1",
+  "translation_attempts": 1
+}

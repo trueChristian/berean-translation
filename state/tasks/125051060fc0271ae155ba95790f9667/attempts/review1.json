@@ -1,0 +1,32 @@
+{
+  "received_at": "2026-12-10T00:31:14+00:00",
+  "response": {
+    "content": "{\"findings\":[{\"location\":\"HTML paragraph 3, final sentence\",\"severity\":\"minor\",\"source_quote\":\"because the owner desires more of its beauty\",\"suggested_fix\":\"क्योंकि उसका मालिक उसकी सुंदरता को और अधिक निखारना चाहता है\",\"translation_quote\":\"क्योंकि उसका मालिक उसकी सुंदरता का और अधिक आनंद लेना चाहता है\"}],\"findings_complete\":true,\"passed\":true,\"score\":98}",
+    "content_bytes": 553,
+    "content_evidence_truncated": false,
+    "content_sha256": "5428cde99c9f9562978132fe8f031ce4dd1c7ae3afd78f00119fd1e1beece696",
+    "finish_reason": "stop",
+    "model": "gpt-6-luna",
+    "outcome": "structured_response",
+    "provider_failure": null,
+    "usage": {
+      "completion_tokens": 612,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 512,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 2449,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 1346,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 3061
+    }
+  },
+  "review_attempts": 1,
+  "stage": "review1",
+  "translation_attempts": 1
+}

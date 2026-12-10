@@ -1,0 +1,28 @@
+{
+  "findings": [
+    {
+      "location": "Paragraph beginning «حدث جفاف في تلك المنطقة»",
+      "severity": "major",
+      "source_quote": "“It tells us that Elisha was a man of like-passion”",
+      "suggested_fix": "استبدل «إيليا» بـ«أليشع» في هذا الاقتباس، مع إبقاء بقية الصياغة كما هي.",
+      "translation_quote": "«يقول لنا إن إيليا كان إنسانًا مثلنا»"
+    },
+    {
+      "location": "الفقرة الأخيرة، وصف الطريق المعلّق عليه الجماجم",
+      "severity": "major",
+      "source_quote": "“the little man that had walked in under the skulls strung across the path”",
+      "suggested_fix": "صحّح «الجمام» إلى «الجماجم»، مثلًا: «هذا الرجل الصغير الذي دخل تحت الجماجم المعلّقة عبر الدرب».",
+      "translation_quote": "«هذا الرجل الصغير الذي دخل والجمام معلقة عبر الدرب»"
+    },
+    {
+      "location": "الفقرة التي تبدأ بـ«انتظروا حتى اليوم»",
+      "severity": "minor",
+      "source_quote": "“They waited till the 13th day”",
+      "suggested_fix": "ترجم اللاحقة الترتيبية إلى العربية، مثل: «انتظروا حتى اليوم الثالث عشر»، مع الحفاظ على وسوم HTML الموجودة عند تنسيق العدد.",
+      "translation_quote": "«انتظروا حتى اليوم 13<sup>th</sup>»"
+    }
+  ],
+  "outcome": "quality_rejection",
+  "reason": null,
+  "stage": "review1"
+}

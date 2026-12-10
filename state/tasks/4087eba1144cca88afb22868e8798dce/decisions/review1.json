@@ -1,0 +1,28 @@
+{
+  "findings": [
+    {
+      "location": "Title",
+      "severity": "minor",
+      "source_quote": "The Birth of a Fellowship",
+      "suggested_fix": "Die ontstaan van ’n geloofsgemeenskap",
+      "translation_quote": "Die ontstaan van ’n gemeenskap"
+    },
+    {
+      "location": "Paragraph beginning “These three men decided…”",
+      "severity": "minor",
+      "source_quote": "As they met they confessed faults one to another.",
+      "suggested_fix": "Wanneer hulle bymekaargekom het, het hulle hulle foute aan mekaar bely.",
+      "translation_quote": "Wanneer hulle bymekaargekom het, het hulle mekaar hulle foute bely."
+    },
+    {
+      "location": "Paragraph beginning “The church officially started…”",
+      "severity": "minor",
+      "source_quote": "There are currently twelve families in regular attendance.",
+      "suggested_fix": "Tans woon twaalf gesinne gereeld die byeenkomste by.",
+      "translation_quote": "Tans woon twaalf gesinne gereeld by."
+    }
+  ],
+  "outcome": "quality_pass",
+  "reason": null,
+  "stage": "review1"
+}

@@ -1,0 +1,32 @@
+{
+  "received_at": "2026-12-10T00:31:24+00:00",
+  "response": {
+    "content": "{\"findings\":[{\"location\":\"Absatz 1\",\"severity\":\"minor\",\"source_quote\":\"We need a different and mightier revival than those were.\",\"suggested_fix\":\"Wir brauchen eine andere und mächtigere Erweckung als jene Erweckungen.\",\"translation_quote\":\"Wir brauchen eine andere und mächtigere Erweckung, als sie es waren.\"}],\"findings_complete\":true,\"passed\":true,\"score\":99}",
+    "content_bytes": 365,
+    "content_evidence_truncated": false,
+    "content_sha256": "bec9495287b5897fd9ace94ca8fb2542b863aed876e9c49ac2986589b2848aaf",
+    "finish_reason": "stop",
+    "model": "gpt-6-luna",
+    "outcome": "structured_response",
+    "provider_failure": null,
+    "usage": {
+      "completion_tokens": 603,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 499,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 4098,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 2995,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 4701
+    }
+  },
+  "review_attempts": 1,
+  "stage": "review1",
+  "translation_attempts": 1
+}

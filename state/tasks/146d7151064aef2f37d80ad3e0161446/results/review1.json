@@ -1,0 +1,38 @@
+{
+  "provenance": {
+    "model": "gpt-6-luna",
+    "request_id": "a31323a8-e467-477c-94b1-a62a1c5cbe52",
+    "response_id": "chatcmpl-EtMBxKyEVeaAtpKp2QJlz74H6ATLA",
+    "usage": {
+      "completion_tokens": 699,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 595,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 5154,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 4051,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 5853
+    }
+  },
+  "received_at": "2026-12-10T00:31:15+00:00",
+  "result": {
+    "findings": [
+      {
+        "location": "Paragraph 8",
+        "severity": "minor",
+        "source_quote": "some of these Dagombas repent of their idolatry",
+        "suggested_fix": "some of these Dagombas berouw hebben over hun afgoderij",
+        "translation_quote": "sommige van deze Dagomba’s berouw krijgen van hun afgoderij"
+      }
+    ],
+    "findings_complete": true,
+    "passed": true,
+    "score": 99
+  }
+}

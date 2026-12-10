@@ -1,0 +1,21 @@
+{
+  "findings": [
+    {
+      "location": "Opening paragraph",
+      "severity": "minor",
+      "source_quote": "“Our desire is to foster a free flow of edification, inspiration and burden from us to you, and you to us.”",
+      "suggested_fix": "Replace “Tamaa yetu” with “Nia yetu” to express the intended sense of purpose or desire.",
+      "translation_quote": "“Tamaa yetu ni kuchochea mtiririko huru wa kujengana, kutiana moyo na kushirikishana mizigo kati yetu na ninyi, na kati yenu na sisi.”"
+    },
+    {
+      "location": "Final reader quotation",
+      "severity": "minor",
+      "source_quote": "“our: clothing, lifestyle, and conduct/behavior all needs to be controlled by our Savior”",
+      "suggested_fix": "Use plural agreement for the listed items: “mavazi yetu, mtindo wetu wa maisha, na mwenendo/tabia yetu vyote vinapaswa kudhibitiwa na Mwokozi wetu.”",
+      "translation_quote": "“mavazi yetu, mtindo wetu wa maisha, na mwenendo/tabia yetu yote inapaswa kudhibitiwa na Mwokozi wetu”"
+    }
+  ],
+  "outcome": "quality_pass",
+  "reason": null,
+  "stage": "review1"
+}

@@ -1,0 +1,38 @@
+{
+  "provenance": {
+    "model": "gpt-6-luna",
+    "request_id": "ee1b23fb-7105-445c-8118-5ba7f029ded7",
+    "response_id": "chatcmpl-EtMC8nUNKDBRNPGKtqbPI1BwRtk7d",
+    "usage": {
+      "completion_tokens": 639,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 512,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 4689,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 3586,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 5328
+    }
+  },
+  "received_at": "2026-12-10T00:31:15+00:00",
+  "result": {
+    "findings": [
+      {
+        "location": "2단락",
+        "severity": "minor",
+        "source_quote": "human honors, glories, titles, reputations, distinctions",
+        "suggested_fix": "인간의 명예와 영광, 직함, 명성, 영예가 부각되는 일들을 살펴봅시다.",
+        "translation_quote": "인간의 명예와 영광, 직함, 명성, 특권이 부각되는 일들을 살펴봅시다."
+      }
+    ],
+    "findings_complete": true,
+    "passed": true,
+    "score": 99
+  }
+}

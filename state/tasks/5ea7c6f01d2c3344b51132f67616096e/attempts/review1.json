@@ -1,0 +1,32 @@
+{
+  "received_at": "2026-12-10T00:31:42+00:00",
+  "response": {
+    "content": "{\"findings\":[{\"location\":\"Congress statement paragraph, sentence beginning “Geen enkele godsdienst…”\",\"severity\":\"major\",\"source_quote\":\"“No one religion can irradiate another,” it said\",\"suggested_fix\":\"“Geen enkele godsdienst kan een andere verlichten,” stond er\",\"translation_quote\":\"„Geen enkele godsdienst kan een andere uitwissen”, stond er\"}],\"findings_complete\":true,\"passed\":false,\"score\":92}",
+    "content_bytes": 419,
+    "content_evidence_truncated": false,
+    "content_sha256": "b37caf2296f864b981f67bface8412b12b02e28325f76bd02083a4a125db8a87",
+    "finish_reason": "stop",
+    "model": "gpt-6-luna",
+    "outcome": "structured_response",
+    "provider_failure": null,
+    "usage": {
+      "completion_tokens": 617,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 512,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 4887,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 3784,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 5504
+    }
+  },
+  "review_attempts": 1,
+  "stage": "review1",
+  "translation_attempts": 1
+}

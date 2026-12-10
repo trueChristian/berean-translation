@@ -1,0 +1,38 @@
+{
+  "provenance": {
+    "model": "gpt-6-luna",
+    "request_id": "5b02e736-77c3-44a7-b988-1816804e59fe",
+    "response_id": "chatcmpl-EtMCcCdGf9ZkxEj6PdesQFQQlZKd9",
+    "usage": {
+      "completion_tokens": 737,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 628,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 5399,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 4296,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 6136
+    }
+  },
+  "received_at": "2026-12-10T00:31:34+00:00",
+  "result": {
+    "findings": [
+      {
+        "location": "Paragraph beginning “Not only are your hearts…”",
+        "severity": "minor",
+        "source_quote": "The successful farmer carefully removes all the foreign growth out of his field",
+        "suggested_fix": "El agricultor exitoso quita cuidadosamente de su campo todo crecimiento extraño",
+        "translation_quote": "El agricultor laborioso quita cuidadosamente de su campo todo crecimiento extraño"
+      }
+    ],
+    "findings_complete": true,
+    "passed": true,
+    "score": 98
+  }
+}

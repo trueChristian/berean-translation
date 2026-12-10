@@ -1,0 +1,32 @@
+{
+  "received_at": "2026-12-10T00:31:11+00:00",
+  "response": {
+    "content": "{\"findings\":[{\"location\":\"Абзац 4\",\"severity\":\"minor\",\"source_quote\":\"the love that exemplifies your relationship with me\",\"suggested_fix\":\"Заменить «ваши отношения» на «твои отношения», чтобы согласовать обращение с «ты» в остальном тексте.\",\"translation_quote\":\"любовь, которая отражает ваши отношения со Мной\"}],\"findings_complete\":true,\"passed\":true,\"score\":98}",
+    "content_bytes": 496,
+    "content_evidence_truncated": false,
+    "content_sha256": "90eaa7f3154930d90abb2b4e2136735ea00623f5c2daee29a8b289f976a01af4",
+    "finish_reason": "stop",
+    "model": "gpt-6-luna",
+    "outcome": "structured_response",
+    "provider_failure": null,
+    "usage": {
+      "completion_tokens": 737,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 624,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 2298,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 1195,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 3035
+    }
+  },
+  "review_attempts": 1,
+  "stage": "review1",
+  "translation_attempts": 1
+}

@@ -1,0 +1,14 @@
+{
+  "findings": [
+    {
+      "location": "HTML, paragraph under “STRIKTE DISZIPLIN”",
+      "severity": "minor",
+      "source_quote": "“Moody had two very different types of schoolteachers that made an impression on him.”",
+      "suggested_fix": "„Moody hatte zwei ganz unterschiedliche Lehrer, die ihn prägten.“",
+      "translation_quote": "„Moody hatte zwei ganz unterschiedliche Schultypen erlebt, die ihn prägten.“"
+    }
+  ],
+  "outcome": "quality_pass",
+  "reason": null,
+  "stage": "review1"
+}

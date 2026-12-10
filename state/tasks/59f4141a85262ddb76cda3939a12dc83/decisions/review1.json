@@ -1,0 +1,21 @@
+{
+  "findings": [
+    {
+      "location": "২ শমূয়েল ২১:১৫-এর উদ্ধৃতি",
+      "severity": "minor",
+      "source_quote": "“the weight of whose spear weighed three hundred shekels of brass in weight”",
+      "suggested_fix": "“যার বর্শার ওজন ছিল তিনশ শেকেল পিতল”",
+      "translation_quote": "“যার বর্শার পিতলের ফলা তিনশ শেকেল ওজনের”"
+    },
+    {
+      "location": "২ শমূয়েল ২১:১৫-এর উদ্ধৃতি",
+      "severity": "minor",
+      "source_quote": "“the staff of whose spear was like a weaver’s beam”",
+      "suggested_fix": "“যার বর্শার দণ্ড ছিল তাঁতের বীমের মতো”",
+      "translation_quote": "“যার বর্শার দণ্ড ছিল তাঁতির মাকুর মতো”"
+    }
+  ],
+  "outcome": "quality_pass",
+  "reason": null,
+  "stage": "review1"
+}

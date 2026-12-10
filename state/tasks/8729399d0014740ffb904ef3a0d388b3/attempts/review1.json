@@ -1,0 +1,32 @@
+{
+  "received_at": "2026-12-10T00:31:59+00:00",
+  "response": {
+    "content": "{\"findings\":[{\"location\":\"Paragraph 4, quotation from Ephesians 2:11–22\",\"severity\":\"major\",\"source_quote\":\"“fellow citizens with the saints”\",\"suggested_fix\":\"Replace «رعية مع القديسين» with «مواطنين مع القديسين» to preserve the source’s citizenship meaning.\",\"translation_quote\":\"«رعية مع القديسين وأهل بيت الله»\"}],\"findings_complete\":true,\"passed\":false,\"score\":93}",
+    "content_bytes": 439,
+    "content_evidence_truncated": false,
+    "content_sha256": "79d080220b401c63237b9e78b225882b06338d0c7f4d06ce28f9d2ee30b2759b",
+    "finish_reason": "stop",
+    "model": "gpt-6-luna",
+    "outcome": "structured_response",
+    "provider_failure": null,
+    "usage": {
+      "completion_tokens": 789,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 670,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 5057,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 3954,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 5846
+    }
+  },
+  "review_attempts": 1,
+  "stage": "review1",
+  "translation_attempts": 1
+}

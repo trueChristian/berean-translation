@@ -1,0 +1,32 @@
+{
+  "received_at": "2026-12-10T00:31:58+00:00",
+  "response": {
+    "content": "{\"findings\":[{\"location\":\"HTML, sezione “Fidarsi o soffrire?”, paragrafo 1\",\"severity\":\"major\",\"source_quote\":\"A virtual tar and feathering may occur.\",\"suggested_fix\":\"Una sorta di gogna pubblica virtuale potrebbe verificarsi.\",\"translation_quote\":\"Potrebbe verificarsi una sorta di linciaggio virtuale.\"},{\"location\":\"HTML, didascalia dell’immagine sul Boston Tea Party\",\"severity\":\"minor\",\"source_quote\":\"taxes became higher overall in the newly formed States!\",\"suggested_fix\":\"... nel nuovo paese le tasse divennero complessivamente più alte!\",\"translation_quote\":\"... nel nuovo Stato le tasse divennero complessivamente più alte!\"}],\"findings_complete\":true,\"passed\":false,\"score\":93}",
+    "content_bytes": 698,
+    "content_evidence_truncated": false,
+    "content_sha256": "6383405931dfd47022826f5828c50131afeab0620a69f1be108a69db19ddccc5",
+    "finish_reason": "stop",
+    "model": "gpt-6-luna",
+    "outcome": "structured_response",
+    "provider_failure": null,
+    "usage": {
+      "completion_tokens": 745,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 561,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 8026,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 6923,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 8771
+    }
+  },
+  "review_attempts": 1,
+  "stage": "review1",
+  "translation_attempts": 1
+}

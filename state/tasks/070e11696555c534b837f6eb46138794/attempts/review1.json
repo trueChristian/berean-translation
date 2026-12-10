@@ -1,0 +1,32 @@
+{
+  "received_at": "2026-12-10T00:31:10+00:00",
+  "response": {
+    "content": "{\"findings\":[{\"location\":\"Párrafo 5\",\"severity\":\"minor\",\"source_quote\":\"“or to record your own good works”\",\"suggested_fix\":\"Consider «ni dejas constancia de tus propias buenas obras» to preserve the sense of recording them.\",\"translation_quote\":\"“ni mencionas tus propias buenas obras”\"},{\"location\":\"Párrafo 7\",\"severity\":\"minor\",\"source_quote\":\"“one of less stature than yourself”\",\"suggested_fix\":\"Use «de menor posición que tú» if the intended sense is lower standing or rank, rather than physical height.\",\"translation_quote\":\"“alguien de menor estatura que tú”\"}],\"findings_complete\":true,\"passed\":true,\"score\":97}",
+    "content_bytes": 646,
+    "content_evidence_truncated": false,
+    "content_sha256": "35ecaf2b8e378b673e7720eb5709a7dd571b2da90fbcf571582c0ca1d4e2c52a",
+    "finish_reason": "stop",
+    "model": "gpt-6-luna",
+    "outcome": "structured_response",
+    "provider_failure": null,
+    "usage": {
+      "completion_tokens": 606,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 444,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 2207,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 1104,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 2813
+    }
+  },
+  "review_attempts": 1,
+  "stage": "review1",
+  "translation_attempts": 1
+}

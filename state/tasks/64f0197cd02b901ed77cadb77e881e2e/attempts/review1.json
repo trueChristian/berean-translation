@@ -1,0 +1,32 @@
+{
+  "received_at": "2026-12-10T00:31:46+00:00",
+  "response": {
+    "content": "{\"findings\":[{\"location\":\"Τρίτη παράγραφος, πρόταση που αρχίζει «Ταυτόχρονα…»\",\"severity\":\"minor\",\"source_quote\":\"you should also sense the burdens of other brothers and sisters in the meeting.\",\"suggested_fix\":\"Αντικαταστήστε το «τα φορτία των άλλων αδελφών και αδελφών στη συνάθροιση» με «τα φορτία των υπόλοιπων μελών της συνάθροισης».\",\"translation_quote\":\"θα πρέπει επίσης να αισθάνεσαι τα φορτία των άλλων αδελφών και αδελφών στη συνάθροιση.\"}],\"findings_complete\":true,\"passed\":true,\"score\":98}",
+    "content_bytes": 726,
+    "content_evidence_truncated": false,
+    "content_sha256": "cdf409c293002a4e65c73232f4795fd61446284a0a800ebc0a9b5cd488fe25dd",
+    "finish_reason": "stop",
+    "model": "gpt-6-luna",
+    "outcome": "structured_response",
+    "provider_failure": null,
+    "usage": {
+      "completion_tokens": 981,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 802,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 5842,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 4739,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 6823
+    }
+  },
+  "review_attempts": 1,
+  "stage": "review1",
+  "translation_attempts": 1
+}

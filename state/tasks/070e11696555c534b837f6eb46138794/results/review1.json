@@ -1,0 +1,45 @@
+{
+  "provenance": {
+    "model": "gpt-6-luna",
+    "request_id": "f2321414-910a-45a3-a0eb-f8864c8f2192",
+    "response_id": "chatcmpl-EtMCiFhuoeAxUNMkgBUFuPeemjncv",
+    "usage": {
+      "completion_tokens": 606,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 444,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 2207,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 1104,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 2813
+    }
+  },
+  "received_at": "2026-12-10T00:31:10+00:00",
+  "result": {
+    "findings": [
+      {
+        "location": "Párrafo 5",
+        "severity": "minor",
+        "source_quote": "“or to record your own good works”",
+        "suggested_fix": "Consider «ni dejas constancia de tus propias buenas obras» to preserve the sense of recording them.",
+        "translation_quote": "“ni mencionas tus propias buenas obras”"
+      },
+      {
+        "location": "Párrafo 7",
+        "severity": "minor",
+        "source_quote": "“one of less stature than yourself”",
+        "suggested_fix": "Use «de menor posición que tú» if the intended sense is lower standing or rank, rather than physical height.",
+        "translation_quote": "“alguien de menor estatura que tú”"
+      }
+    ],
+    "findings_complete": true,
+    "passed": true,
+    "score": 97
+  }
+}

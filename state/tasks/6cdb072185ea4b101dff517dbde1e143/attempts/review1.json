@@ -1,0 +1,32 @@
+{
+  "received_at": "2026-12-10T00:31:49+00:00",
+  "response": {
+    "content": "{\"findings\":[{\"location\":\"অনুচ্ছেদ ২\",\"severity\":\"minor\",\"source_quote\":\"Then you will be capable of the perfect human relationship that I have planned for you.\",\"suggested_fix\":\"তারপরই আমি তোমার জন্য যে নিখুঁত মানবিক সম্পর্কের পরিকল্পনা করেছি, তা গড়ে তুলতে তুমি সক্ষম হবে।\",\"translation_quote\":\"তারপরই তুমি সেই নিখুঁত মানবিক সম্পর্কের যোগ্য হবে, যা আমি তোমার জন্য পরিকল্পনা করেছি।\"}],\"findings_complete\":true,\"passed\":true,\"score\":98}",
+    "content_bytes": 754,
+    "content_evidence_truncated": false,
+    "content_sha256": "2eebfb49ba25ad78cc97a15cb44438487d9ddece732cbaa27ff39afb7086f742",
+    "finish_reason": "stop",
+    "model": "gpt-6-luna",
+    "outcome": "structured_response",
+    "provider_failure": null,
+    "usage": {
+      "completion_tokens": 827,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 690,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 2450,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 1347,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 3277
+    }
+  },
+  "review_attempts": 1,
+  "stage": "review1",
+  "translation_attempts": 1
+}

@@ -5,7 +5,6 @@
   "autonomous_recovery": false,
   "base_html_sha256": null,
   "base_metadata_sha256": null,
-  "batch": "e1282aa3143f4e5b8da86260bcce5624",
   "campaign": "auto-6d2c6dce4c5f91c1c06dcdf49200bf3063f29e1ff859831c1107407ad24eac27",
   "created_at": "2026-12-04T11:20:39+00:00",
   "events": [
@@ -28,10 +27,45 @@
         },
         "total_tokens": 4897
       }
+    },
+    {
+      "model": "gpt-6-luna",
+      "stage": "review1",
+      "usage": {
+        "completion_tokens": 938,
+        "completion_tokens_details": {
+          "accepted_prediction_tokens": 0,
+          "audio_tokens": 0,
+          "reasoning_tokens": 689,
+          "rejected_prediction_tokens": 0
+        },
+        "prompt_tokens": 5214,
+        "prompt_tokens_details": {
+          "audio_tokens": 0,
+          "cache_write_tokens": 4111,
+          "cached_tokens": 1100
+        },
+        "total_tokens": 6152
+      }
     }
   ],
   "failure_kind": "structured_response",
-  "findings": [],
+  "findings": [
+    {
+      "location": "آخری سے پہلے پیراگراف، کانگریس کے سرکاری بیان کا اقتباس",
+      "severity": "major",
+      "source_quote": "“No one religion can irradiate another”",
+      "suggested_fix": "”کوئی مذہب دوسرے پر روشنی نہیں ڈال سکتا،“",
+      "translation_quote": "”کوئی مذہب دوسرے کو مٹا نہیں سکتا،“"
+    },
+    {
+      "location": "آخری پیراگراف، فاطمہ کی تعمیرِ نو",
+      "severity": "major",
+      "source_quote": "“a new stadium-like basilica being erected close by the existing one built in 1921”",
+      "suggested_fix": "”ایک نیا اسٹیڈیم نما باسیلیکا تعمیر کیا جا رہا ہے، جو ۱۹۲۱ میں بنائے گئے موجودہ باسیلیکا کے قریب ہوگا۔“",
+      "translation_quote": "”موجودہ زیارت گاہ کے قریب ایک نیا اسٹیڈیم نما باسیلیکا تعمیر کیا جا رہا ہے، جو ۱۹۲۱ میں بنایا گیا تھا۔“"
+    }
+  ],
   "id": "0b1da2db13c7b08ceac9b7fef95c0c29",
   "issue_id": "535e096a-7dbd-4c94-9d0b-76b121c8bed1",
   "language": "urd",
@@ -120,11 +154,13 @@
     }
   },
   "protected": false,
+  "quality_score": 90,
   "rejection_reason": "Audit the full candidate against the authoritative English and substantiate each finding",
   "review_attempts": 1,
   "review_model": "gpt-6-luna",
+  "review_model_actual": "gpt-6-luna",
   "source_snapshot": "state/sources/da812c15e1649a58e2bba2270a9c8ef94ccf920a1c0e536b62c655498278fca8.json",
-  "stage": "review1",
+  "stage": "correct",
   "stage_budget": {
     "initial_stage": "translate",
     "max_candidate_bytes": 120000,
@@ -138,7 +174,7 @@
     "total_reserved_usd": 0.08788,
     "version": 1
   },
-  "status": "in_batch",
+  "status": "queued",
   "translation_attempts": 1,
   "translation_key": "37b9c22f46057fe25e85e839f9119f9e080a8e42c2b510deeffd7bae7528afe2",
   "translation_model_actual": "gpt-6-luna"

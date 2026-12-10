@@ -1,0 +1,45 @@
+{
+  "provenance": {
+    "model": "gpt-6-luna",
+    "request_id": "b0a1c72d-2cbc-4131-a904-60616018fed0",
+    "response_id": "chatcmpl-EtMCOAubDUVlvyKYuiVebfr8ByAOc",
+    "usage": {
+      "completion_tokens": 565,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 427,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 2630,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 1527,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 3195
+    }
+  },
+  "received_at": "2026-12-10T00:31:54+00:00",
+  "result": {
+    "findings": [
+      {
+        "location": "HTML, Absatz 2",
+        "severity": "minor",
+        "source_quote": "Their mother, who was an invalid",
+        "suggested_fix": "Ihre Mutter, die gesundheitlich stark eingeschränkt war",
+        "translation_quote": "Ihre Mutter, die bettlägerig war"
+      },
+      {
+        "location": "HTML, Absatz 7",
+        "severity": "minor",
+        "source_quote": "the determined and definite praying of their mother",
+        "suggested_fix": "die entschlossenen und gezielten Gebete ihrer Mutter",
+        "translation_quote": "die entschlossenen und beharrlichen Gebete ihrer Mutter"
+      }
+    ],
+    "findings_complete": true,
+    "passed": true,
+    "score": 98
+  }
+}

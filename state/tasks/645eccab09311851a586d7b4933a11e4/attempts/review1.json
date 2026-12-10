@@ -1,0 +1,32 @@
+{
+  "received_at": "2026-12-10T00:31:45+00:00",
+  "response": {
+    "content": "{\"findings\":[{\"location\":\"Cita bíblica, 2 Samuel 21:19\",\"severity\":\"minor\",\"source_quote\":\"“the staff of whose spear was like a weaver’s beam”\",\"suggested_fix\":\"«cuya lanza tenía un asta semejante a una viga de telar»\",\"translation_quote\":\"«cuya lanza tenía un asta semejante a un rodillo de telar»\"}],\"findings_complete\":true,\"passed\":true,\"score\":98}",
+    "content_bytes": 365,
+    "content_evidence_truncated": false,
+    "content_sha256": "8387dc6130377535f77b4911515c79a4be7b426853420ceb4236179d19edc2a5",
+    "finish_reason": "stop",
+    "model": "gpt-6-luna",
+    "outcome": "structured_response",
+    "provider_failure": null,
+    "usage": {
+      "completion_tokens": 1055,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 934,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 8304,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 7201,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 9359
+    }
+  },
+  "review_attempts": 1,
+  "stage": "review1",
+  "translation_attempts": 1
+}

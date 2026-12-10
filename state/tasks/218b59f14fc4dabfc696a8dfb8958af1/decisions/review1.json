@@ -1,0 +1,21 @@
+{
+  "findings": [
+    {
+      "location": "Paragraph 6",
+      "severity": "major",
+      "source_quote": "The filial affections are moulded by Family-Worship.",
+      "suggested_fix": "Replace “সন্তানের পিতৃমাতৃস্নেহকে গড়ে তোলে” with “সন্তানের পিতামাতার প্রতি স্নেহকে গড়ে তোলে” so the direction of the affection is preserved.",
+      "translation_quote": "পারিবারিক উপাসনা সন্তানের পিতৃমাতৃস্নেহকে গড়ে তোলে।"
+    },
+    {
+      "location": "Paragraph 5",
+      "severity": "minor",
+      "source_quote": "convictions deepened",
+      "suggested_fix": "Replace “বিশ্বাস আরও গভীর হবে” with “ধর্মীয় প্রত্যয় আরও দৃঢ় হবে” to preserve the distinction between deepened convictions and faith itself.",
+      "translation_quote": "বিশ্বাস আরও গভীর হবে"
+    }
+  ],
+  "outcome": "quality_rejection",
+  "reason": null,
+  "stage": "review1"
+}

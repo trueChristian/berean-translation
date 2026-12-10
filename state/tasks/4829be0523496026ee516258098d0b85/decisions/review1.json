@@ -1,0 +1,14 @@
+{
+  "findings": [
+    {
+      "location": "HTML, paragraph beginning “একজন লোক ছিলেন কাছের একটি গ্রামের প্রধান”",
+      "severity": "major",
+      "source_quote": "They also told us that the chief from Karaga comes and sacrifices a cow to this idol sometimes.",
+      "suggested_fix": "তারা আরও বলেছিল, কারাগা শহরের প্রধান কখনো কখনো এসে এই প্রতিমার উদ্দেশে একটি গরু বলি দেন।",
+      "translation_quote": "তারা আরও বলেছিল, কারাগার প্রধান কখনো কখনো এসে এই প্রতিমার উদ্দেশে একটি গরু বলি দেন।"
+    }
+  ],
+  "outcome": "quality_rejection",
+  "reason": null,
+  "stage": "review1"
+}

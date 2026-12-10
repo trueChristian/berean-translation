@@ -1,0 +1,28 @@
+{
+  "findings": [
+    {
+      "location": "Second paragraph of J.H. Hunter quotation",
+      "severity": "minor",
+      "source_quote": "“Let us take heed to our blundering feet”",
+      "suggested_fix": "«Badiamo ai nostri passi maldestri»",
+      "translation_quote": "«Badimo ai nostri passi maldestri»"
+    },
+    {
+      "location": "Poem “Come il ramoscello”",
+      "severity": "minor",
+      "source_quote": "“Their weapons dulled with bitter rust.”",
+      "suggested_fix": "«le loro armi si sono smussate, corrose da una ruggine amara.»",
+      "translation_quote": "«le loro armi si sono smussate, corrose da un amaro ruggine.»"
+    },
+    {
+      "location": "First paragraph of J.H. Hunter quotation",
+      "severity": "minor",
+      "source_quote": "“I saw a barricade erected on the sidewalk around a newly-laid piece of cement”",
+      "suggested_fix": "«ho visto una barriera eretta sul marciapiede attorno a un tratto di cemento appena posato»",
+      "translation_quote": "«ho visto un recinto eretto sul marciapiede attorno a un tratto di cemento appena posato»"
+    }
+  ],
+  "outcome": "quality_pass",
+  "reason": null,
+  "stage": "review1"
+}

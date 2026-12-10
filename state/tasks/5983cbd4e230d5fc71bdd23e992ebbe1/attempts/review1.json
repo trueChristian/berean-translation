@@ -1,0 +1,32 @@
+{
+  "received_at": "2026-12-10T00:31:40+00:00",
+  "response": {
+    "content": "{\"findings\":[{\"location\":\"HTML, paragraph 4\",\"severity\":\"major\",\"source_quote\":\"If you attain your best, you have not commenced Christ.\",\"suggested_fix\":\"Anche se raggiungete il vostro meglio, non avete ancora cominciato a vivere Cristo.\",\"translation_quote\":\"Anche se raggiungete il vostro meglio, non avete ancora cominciato a conoscere Cristo.\"}],\"findings_complete\":true,\"passed\":false,\"score\":93}",
+    "content_bytes": 401,
+    "content_evidence_truncated": false,
+    "content_sha256": "3cf13f87f22055d240a296913a029f47139182df3512603ca7bb4249d981d38a",
+    "finish_reason": "stop",
+    "model": "gpt-6-luna",
+    "outcome": "structured_response",
+    "provider_failure": null,
+    "usage": {
+      "completion_tokens": 716,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 602,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 3773,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 2670,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 4489
+    }
+  },
+  "review_attempts": 1,
+  "stage": "review1",
+  "translation_attempts": 1
+}

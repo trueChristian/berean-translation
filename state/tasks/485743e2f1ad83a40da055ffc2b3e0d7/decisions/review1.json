@@ -1,0 +1,14 @@
+{
+  "findings": [
+    {
+      "location": "HTML, first stanza, fourth line",
+      "severity": "minor",
+      "source_quote": "While traveling this Way;",
+      "suggested_fix": "Следуя этим Путём; → Следуя этому Пути;",
+      "translation_quote": "Следуя этим Путём;"
+    }
+  ],
+  "outcome": "quality_pass",
+  "reason": null,
+  "stage": "review1"
+}

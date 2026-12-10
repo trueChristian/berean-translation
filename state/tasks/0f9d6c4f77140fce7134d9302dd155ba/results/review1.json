@@ -1,0 +1,45 @@
+{
+  "provenance": {
+    "model": "gpt-6-luna",
+    "request_id": "1b4e6db8-cfbb-4ffa-a73f-d5f2dbdf08e4",
+    "response_id": "chatcmpl-EtMCkRWLkjtRKtI2a2UYiowxqMUwz",
+    "usage": {
+      "completion_tokens": 1286,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 1015,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 8666,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 7563,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 9952
+    }
+  },
+  "received_at": "2026-12-10T00:31:13+00:00",
+  "result": {
+    "findings": [
+      {
+        "location": "Paragraph beginning “Det är inspirerande att se att David…”",
+        "severity": "minor",
+        "source_quote": "“some of history’s more recent giant-killers”",
+        "suggested_fix": "Byt ”närliggande jättedödare” mot ”mer sentida jättedödare” för att återge att det handlar om personer från en senare tid.",
+        "translation_quote": "“några av historiens mer närliggande jättedödare”"
+      },
+      {
+        "location": "Bibelscitatet i blockcitatet, meningen som börjar “Då svor Davids män…”",
+        "severity": "minor",
+        "source_quote": "“Then the men of David swear unto him, saying, Thou shalt go no more out with us to battle”",
+        "suggested_fix": "Ändra till ”Då gav Davids män honom sin ed och sade: ’Du får inte längre dra ut i strid med oss’” så att löftet återges naturligt och tydligt på svenska.",
+        "translation_quote": "“Då svor Davids män honom och sade: ’Du får inte längre dra ut i strid med oss”"
+      }
+    ],
+    "findings_complete": true,
+    "passed": true,
+    "score": 96
+  }
+}

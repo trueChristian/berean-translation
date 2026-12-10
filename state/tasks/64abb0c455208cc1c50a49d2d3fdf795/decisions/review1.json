@@ -1,0 +1,28 @@
+{
+  "findings": [
+    {
+      "location": "Paragraph beginning «آراء متباينة…», ranch-size reference",
+      "severity": "major",
+      "source_quote": "“I live and work on a 10,000 acre ranch”",
+      "suggested_fix": "استبدل «مزرعة مساحتها 10,000 فدان» بـ«مزرعة مساحتها 10,000 أكر» للحفاظ على وحدة المساحة المذكورة في الأصل.",
+      "translation_quote": "«أعيش وأعمل في مزرعة مساحتها 10,000 فدان»"
+    },
+    {
+      "location": "Opening paragraph, description of the desired exchange",
+      "severity": "minor",
+      "source_quote": "“a free flow of edification, inspiration and burden from us to you, and you to us”",
+      "suggested_fix": "استبدل «والاهتمام» بتعبير ينقل معنى burden هنا، مثل «والأعباء الروحية»؛ فالمقصود مشاركة الأعباء، لا مجرد الاهتمام.",
+      "translation_quote": "«للبنيان والإلهام والاهتمام من جانبنا إليكم، ومن جانبكم إلينا»"
+    },
+    {
+      "location": "Paragraph beginning «آراء متباينة…», question about humility",
+      "severity": "minor",
+      "source_quote": "“Who decides if it is modest? If a person is humble and meek?”",
+      "suggested_fix": "احذف معنى «هل يكفي» وأبقِ السؤال قريبًا من الأصل، مثل: «إذا كان الشخص متواضعًا ووديعًا؟»",
+      "translation_quote": "«ومن يقرر إن كان اللباس محتشمًا؟ هل يكفي أن يكون الشخص متواضعًا ووديعًا؟»"
+    }
+  ],
+  "outcome": "quality_rejection",
+  "reason": null,
+  "stage": "review1"
+}

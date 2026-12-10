@@ -1,0 +1,32 @@
+{
+  "received_at": "2026-12-10T00:31:52+00:00",
+  "response": {
+    "content": "{\"findings\":[{\"location\":\"Blockquote, 2 Corinthians 12:8\",\"severity\":\"major\",\"source_quote\":\"“Concerning this thing I besought the Lord thrice, that it might depart from me.”\",\"suggested_fix\":\"将“为这事，我三次求过主，叫这刺离开我。”改为“为这件事，我三次求过主，求主叫它离开我。”\",\"translation_quote\":\"“为这事，我三次求过主，叫这刺离开我。”\"},{\"location\":\"Final paragraph, Matthew 18:19 quotation\",\"severity\":\"major\",\"source_quote\":\"“If two of you shall agree on earth as touching anything that they shall ask, it shall be done for them of my Father who is in heaven”\",\"suggested_fix\":\"删除引文开头的“我又告诉你们：”，使译文从“若你们中间有两个人……”开始，对应来源中印出的引文。\",\"translation_quote\":\"“我又告诉你们：若你们中间有两个人在地上同心合意地求什么事，我在天上的父必为他们成全。”\"}],\"findings_complete\":true,\"passed\":false,\"score\":91}",
+    "content_bytes": 1019,
+    "content_evidence_truncated": false,
+    "content_sha256": "93f4767cb3e4af807c6191db6210648cdd1d59d1e037b96e2ccf18ced76d009f",
+    "finish_reason": "stop",
+    "model": "gpt-6-luna",
+    "outcome": "structured_response",
+    "provider_failure": null,
+    "usage": {
+      "completion_tokens": 726,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 449,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 4773,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 3670,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 5499
+    }
+  },
+  "review_attempts": 1,
+  "stage": "review1",
+  "translation_attempts": 1
+}

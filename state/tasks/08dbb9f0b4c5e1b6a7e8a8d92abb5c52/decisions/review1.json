@@ -1,0 +1,14 @@
+{
+  "findings": [
+    {
+      "location": "Absatz über Miss Milwards Heilung",
+      "severity": "major",
+      "source_quote": "“As the Father healed her broken soul, her body was also healed, almost instantly.”",
+      "suggested_fix": "„Während der himmlische Vater ihre gebrochene Seele heilte, wurde auch ihr Körper fast augenblicklich geheilt.“",
+      "translation_quote": "„Während der Vater ihre gebrochene Seele heilte, wurde auch ihr Körper geheilt, fast augenblicklich.“"
+    }
+  ],
+  "outcome": "quality_rejection",
+  "reason": null,
+  "stage": "review1"
+}

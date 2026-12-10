@@ -1,0 +1,52 @@
+{
+  "provenance": {
+    "model": "gpt-6-luna",
+    "request_id": "1198bdf3-34de-46b6-ab20-7a0bdba8b068",
+    "response_id": "chatcmpl-EtMCXlT8g3FagCQMfuX0Fdwlrl7h5",
+    "usage": {
+      "completion_tokens": 921,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 650,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 2513,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 1410,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 3434
+    }
+  },
+  "received_at": "2026-12-10T00:31:43+00:00",
+  "result": {
+    "findings": [
+      {
+        "location": "Opening quotation and paragraph 8, Psalm 34:7",
+        "severity": "minor",
+        "source_quote": "“The angel of the LORD encampeth round about them that fear Him”",
+        "suggested_fix": "Use a contemporary construction such as „Der Engel des HERRN lagert um diejenigen, die ihn fürchten“ in both occurrences.",
+        "translation_quote": "„Der Engel des HERRN lagert sich um die her, die ihn fürchten“"
+      },
+      {
+        "location": "Final blockquote, Deuteronomy 33:12",
+        "severity": "minor",
+        "source_quote": "“The beloved of the LORD shall dwell in safety by him.”",
+        "suggested_fix": "„Der Geliebte des HERRN wird sicher bei ihm wohnen.“",
+        "translation_quote": "„Der Liebling des HERRN wird sicher bei ihm wohnen.“"
+      },
+      {
+        "location": "Final blockquote, Jeremiah 36:26",
+        "severity": "minor",
+        "source_quote": "“The LORD hid them.”",
+        "suggested_fix": "Remove „aber“, which adds a contrast not present in the source: „Der HERR verbarg sie.“",
+        "translation_quote": "„Der HERR aber verbarg sie.“"
+      }
+    ],
+    "findings_complete": true,
+    "passed": true,
+    "score": 97
+  }
+}

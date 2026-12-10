@@ -1,0 +1,32 @@
+{
+  "received_at": "2026-12-10T00:31:46+00:00",
+  "response": {
+    "content": "{\"findings\":[{\"location\":\"Poem, stanza 1, line 4\",\"severity\":\"minor\",\"source_quote\":\"I hear them hail thy bright ascendant star:\",\"suggested_fix\":\"Jag hör dem hylla din strålande stjärna i uppgång:\",\"translation_quote\":\"Jag hör dem hylla din strålande uppgående stjärna:\"},{\"location\":\"Poem, stanza 2, lines 3–4\",\"severity\":\"minor\",\"source_quote\":\"Leaned me against the tree to die, and rent / By ravening beasts that compassed me, I swooned:\",\"suggested_fix\":\"De lutade mig mot trädet för att dö, och jag slets sönder av glupska djur som omringade mig; jag svimmade:\",\"translation_quote\":\"De lutade mig mot trädet för att dö, och sönderslets / av glupska djur som omringade mig; jag svimmade:\"},{\"location\":\"Poem, stanza 3, lines 4–5\",\"severity\":\"minor\",\"source_quote\":\"Can he have followed far / Who has no wound? No scar?\",\"suggested_fix\":\"Kan den som inte har något sår ha följt mig långt? Inget ärr?\",\"translation_quote\":\"Kan han ha följt långt / som inte har något sår? Inget ärr?\"}],\"findings_complete\":true,\"passed\":true,\"score\":97}",
+    "content_bytes": 1070,
+    "content_evidence_truncated": false,
+    "content_sha256": "4b9699de3c82fcbbd0dfcc0bc0525019691739801008dba952ca939677fb2488",
+    "finish_reason": "stop",
+    "model": "gpt-6-luna",
+    "outcome": "structured_response",
+    "provider_failure": null,
+    "usage": {
+      "completion_tokens": 1084,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 766,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 1751,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 648,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 2835
+    }
+  },
+  "review_attempts": 1,
+  "stage": "review1",
+  "translation_attempts": 1
+}

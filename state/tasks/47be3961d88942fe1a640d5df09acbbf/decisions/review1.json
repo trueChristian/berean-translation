@@ -1,0 +1,28 @@
+{
+  "findings": [
+    {
+      "location": "Paragrafo che inizia «Una sera, appena due settimane…»",
+      "severity": "minor",
+      "source_quote": "“my little prayer meeting with the Lord”",
+      "suggested_fix": "«il mio breve momento di preghiera con il Signore»",
+      "translation_quote": "«la mia piccola riunione di preghiera con il Signore»"
+    },
+    {
+      "location": "Paragrafo che inizia «Una sera, appena due settimane…»",
+      "severity": "minor",
+      "source_quote": "“the older girls were so helpful hanging laundry”",
+      "suggested_fix": "«le ragazze più grandi erano così d’aiuto nello stendere il bucato»",
+      "translation_quote": "«quanto le ragazze più grandi fossero d’aiuto nel stendere il bucato»"
+    },
+    {
+      "location": "Paragrafo che inizia «Non avevo mai pensato prima…»",
+      "severity": "minor",
+      "source_quote": "“Dorothy and I walked through Roman’s road together”",
+      "suggested_fix": "«Dorothy e io percorremmo insieme il percorso della cosiddetta “strada romana”»",
+      "translation_quote": "«Dorothy e io percorremmo insieme la strada romana»"
+    }
+  ],
+  "outcome": "quality_pass",
+  "reason": null,
+  "stage": "review1"
+}

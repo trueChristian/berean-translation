@@ -1,0 +1,14 @@
+{
+  "findings": [
+    {
+      "location": "Sam’s account, paragraph beginning “From that moment everything has been different.”",
+      "severity": "major",
+      "source_quote": "“If any household be in Christ, it is a new house.”",
+      "suggested_fix": "“어떤 가정이든 그리스도 안에 있으면 새 가정입니다.”",
+      "translation_quote": "“누구든 그리스도 안에 있으면 새 사람이 됩니다.”"
+    }
+  ],
+  "outcome": "quality_rejection",
+  "reason": null,
+  "stage": "review1"
+}

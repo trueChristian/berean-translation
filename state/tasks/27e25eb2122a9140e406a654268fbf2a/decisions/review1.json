@@ -1,0 +1,28 @@
+{
+  "findings": [
+    {
+      "location": "Poem, stanza 5",
+      "severity": "major",
+      "source_quote": "“Where did it come from—truly, friend— / If not behind the mask?”",
+      "suggested_fix": "Replace «Коль не из-за маски той?» with «Если не из-под маски?» to preserve the source’s image of something emerging from behind a mask, rather than being caused by it.",
+      "translation_quote": "«Откуда это вышло, друг, на самом деле, / Коль не из-за маски той?»"
+    },
+    {
+      "location": "Poem, stanza 2",
+      "severity": "minor",
+      "source_quote": "“The places that you go…”",
+      "suggested_fix": "Render this as «Места, куда ты ходишь…» rather than adding «дом», which is not in the source.",
+      "translation_quote": "«Покупки, путь и дом…»"
+    },
+    {
+      "location": "Poem, stanza 4",
+      "severity": "minor",
+      "source_quote": "“Laid out for all to know.”",
+      "suggested_fix": "Replace «Для всех явив её беспечно» with wording that conveys revealing the heart’s state for everyone to see, without implying carelessness; for example, «Открыв её всем напоказ».",
+      "translation_quote": "«Для всех явив её беспечно.»"
+    }
+  ],
+  "outcome": "quality_rejection",
+  "reason": null,
+  "stage": "review1"
+}

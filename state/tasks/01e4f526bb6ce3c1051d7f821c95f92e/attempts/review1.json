@@ -1,0 +1,32 @@
+{
+  "received_at": "2026-12-10T00:31:07+00:00",
+  "response": {
+    "content": "{\"findings\":[{\"location\":\"الفقرة عن جذور الهوتريين\",\"severity\":\"major\",\"source_quote\":\"“the early Anabaptist movement in Europe”\",\"suggested_fix\":\"استبدل «حركة قائلِي عماد البالغين الأولى» بـ«حركة إعادة المعمودية الأولى» أو بصيغة عربية معتمدة لاسم الحركة، مع الإبقاء على وصفها بأنها حركة أوروبية مبكرة.\",\"translation_quote\":\"«حركة قائلِي عماد البالغين الأولى في أوروبا»\"},{\"location\":\"فقرة سام التي تبدأ «ومنذ تلك اللحظة اختلف كل شيء»\",\"severity\":\"major\",\"source_quote\":\"“If any household be in Christ, it is a new house.”\",\"suggested_fix\":\"غيّر «إن كان أحد في المسيح، فهو خليقة جديدة» إلى صياغة تحفظ صورة البيت الواردة في الأصل، مثل «إن كان أي بيت في المسيح فهو بيت جديد».\",\"translation_quote\":\"«إن كان أحد في المسيح، فهو خليقة جديدة.»\"},{\"location\":\"فقرة سوزانا التي تنتهي بإحالة إشعياء 9:6\",\"severity\":\"major\",\"source_quote\":\"“the everlasting Father”\",\"suggested_fix\":\"استبدل «الأبدي» بـ«الأب الأبدي» ليبقى لقب «الأب» حاضرًا في الاقتباس.\",\"translation_quote\":\"«الأبدي»\"}],\"findings_complete\":true,\"passed\":false,\"score\":91}",
+    "content_bytes": 1502,
+    "content_evidence_truncated": false,
+    "content_sha256": "27db08965298f8f1405ec7cd0b09b1be38e5ad637d3d7b816deb0ac94341d092",
+    "finish_reason": "stop",
+    "model": "gpt-6-luna",
+    "outcome": "structured_response",
+    "provider_failure": null,
+    "usage": {
+      "completion_tokens": 907,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 581,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 6141,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 6138,
+        "cached_tokens": 0
+      },
+      "total_tokens": 7048
+    }
+  },
+  "review_attempts": 1,
+  "stage": "review1",
+  "translation_attempts": 1
+}

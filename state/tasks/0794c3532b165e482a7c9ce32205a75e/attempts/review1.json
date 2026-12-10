@@ -1,0 +1,32 @@
+{
+  "received_at": "2026-12-10T00:31:10+00:00",
+  "response": {
+    "content": "{\"findings\":[{\"location\":\"Sam —, paragraph beginning “Tangu wakati huo”\",\"severity\":\"major\",\"source_quote\":\"“If any household be in Christ, it is a new house.”\",\"suggested_fix\":\"Mtu yeyote wa nyumbani akiwa ndani ya Kristo, yeye ni mtu wa nyumbani mpya.\",\"translation_quote\":\"“Mtu akiwa ndani ya Kristo, yeye ni kiumbe kipya.”\"},{\"location\":\"Opening Scripture quotation\",\"severity\":\"minor\",\"source_quote\":\"“Believe on the Lord Jesus Christ”\",\"suggested_fix\":\"“Mwamini Bwana Yesu Kristo, nawe utaokoka, pamoja na nyumba yako.”\",\"translation_quote\":\"“Mwamini Bwana Yesu, nawe utaokoka, pamoja na nyumba yako.”\"},{\"location\":\"Susanna —, paragraph beginning “Nimekuwa chini ya shinikizo”\",\"severity\":\"minor\",\"source_quote\":\"“the Prince of Peace. Isa.9:6”\",\"suggested_fix\":\"“Mkuu wa Amani. Isaya 9:6”\",\"translation_quote\":\"“Mfalme wa Amani. Isaya 9:6”\"}],\"findings_complete\":true,\"passed\":false,\"score\":92}",
+    "content_bytes": 945,
+    "content_evidence_truncated": false,
+    "content_sha256": "945948e6b7a3a9eb2a43a6ba7bab0d6719207a06d3af829dc0b3e522fc289d1d",
+    "finish_reason": "stop",
+    "model": "gpt-6-luna",
+    "outcome": "structured_response",
+    "provider_failure": null,
+    "usage": {
+      "completion_tokens": 947,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 683,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 6439,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 5336,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 7386
+    }
+  },
+  "review_attempts": 1,
+  "stage": "review1",
+  "translation_attempts": 1
+}

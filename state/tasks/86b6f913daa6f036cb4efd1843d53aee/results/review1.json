@@ -1,0 +1,45 @@
+{
+  "provenance": {
+    "model": "gpt-6-luna",
+    "request_id": "9aedc72f-5f43-4c52-9e75-c39827d26865",
+    "response_id": "chatcmpl-EtME3yz9sM0KJdWtkJvQWrXj8JUCd",
+    "usage": {
+      "completion_tokens": 974,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 743,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 11610,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 10507,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 12584
+    }
+  },
+  "received_at": "2026-12-10T00:31:59+00:00",
+  "result": {
+    "findings": [
+      {
+        "location": "Paragraph beginning “Mungu atusamehe…”",
+        "severity": "major",
+        "source_quote": "“the single most important thing he left us here to accomplish”",
+        "suggested_fix": "Replace “alilotukia hapa ili tulitekeleze” with “alilotuachia hapa ili tulitekeleze” to convey that this is the task God left us here to accomplish.",
+        "translation_quote": "“jambo moja muhimu kuliko yote alilotukia hapa ili tulitekeleze”"
+      },
+      {
+        "location": "Closing paragraph",
+        "severity": "major",
+        "source_quote": "“the active hunger for Christ felt by many”",
+        "suggested_fix": "Replace “njaa hai ya Kristo iliyo ndani ya wengi” with “njaa hai ya kumtafuta Kristo iliyo ndani ya wengi” so the hunger is clearly people’s desire for Christ, not Christ’s hunger.",
+        "translation_quote": "“kutambua njaa hai ya Kristo iliyo ndani ya wengi”"
+      }
+    ],
+    "findings_complete": true,
+    "passed": false,
+    "score": 92
+  }
+}

@@ -1,0 +1,52 @@
+{
+  "provenance": {
+    "model": "gpt-6-luna",
+    "request_id": "1c40fafd-9768-46af-9e6c-3ec07ae8c190",
+    "response_id": "chatcmpl-EtMCJOOwYcpJx1sD02oCimlvb0d7c",
+    "usage": {
+      "completion_tokens": 755,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 414,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 4044,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 2941,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 4799
+    }
+  },
+  "received_at": "2026-12-10T00:31:09+00:00",
+  "result": {
+    "findings": [
+      {
+        "location": "Absatz über die Gerüchte und die Missbilligung",
+        "severity": "major",
+        "source_quote": "“so did the rumors and so did the disapproval of the like such.”",
+        "suggested_fix": "Ersetze „die Missbilligung durch Gleichgesinnte“ durch „die Missbilligung durch Leute, die solche Treffen ablehnten“; gemeint ist die Ablehnung solcher Gebetstreffen, nicht die Missbilligung durch Gleichgesinnte.",
+        "translation_quote": "„nahmen auch die Gerüchte und die Missbilligung durch Gleichgesinnte zu.“"
+      },
+      {
+        "location": "Letzter Absatz, Angaben zu Matthew Milioni",
+        "severity": "major",
+        "source_quote": "“Matthew Milioni is acting as our local pastor”",
+        "suggested_fix": "Formuliere etwa: „Matthew Milioni versieht derzeit kommissarisch das Amt unseres örtlichen Pastors.“ So bleibt erhalten, dass er als amtierender Pastor tätig ist.",
+        "translation_quote": "„Matthew Milioni ist unser örtlicher Pastor“"
+      },
+      {
+        "location": "Rat von Br. Denny",
+        "severity": "major",
+        "source_quote": "“if not, move. Find an established church and get under authority.”",
+        "suggested_fix": "Ersetze „geht weiter“ durch „zieht weiter“ oder „zieht weg“, damit die Aufforderung, den Ort zu verlassen und eine etablierte Gemeinde zu finden, klar wiedergegeben wird.",
+        "translation_quote": "„wenn nicht, geht weiter. Findet eine etablierte Gemeinde und unterstellt euch ihrer Autorität.“"
+      }
+    ],
+    "findings_complete": true,
+    "passed": false,
+    "score": 91
+  }
+}

@@ -5,7 +5,6 @@
   "autonomous_recovery": false,
   "base_html_sha256": null,
   "base_metadata_sha256": null,
-  "batch": "e1282aa3143f4e5b8da86260bcce5624",
   "campaign": "auto-6d2c6dce4c5f91c1c06dcdf49200bf3063f29e1ff859831c1107407ad24eac27",
   "created_at": "2026-12-04T11:20:38+00:00",
   "events": [
@@ -28,10 +27,39 @@
         },
         "total_tokens": 5606
       }
+    },
+    {
+      "model": "gpt-6-luna",
+      "stage": "review1",
+      "usage": {
+        "completion_tokens": 712,
+        "completion_tokens_details": {
+          "accepted_prediction_tokens": 0,
+          "audio_tokens": 0,
+          "reasoning_tokens": 487,
+          "rejected_prediction_tokens": 0
+        },
+        "prompt_tokens": 5960,
+        "prompt_tokens_details": {
+          "audio_tokens": 0,
+          "cache_write_tokens": 4857,
+          "cached_tokens": 1100
+        },
+        "total_tokens": 6672
+      }
     }
   ],
   "failure_kind": "structured_response",
-  "findings": [],
+  "findings": [
+    {
+      "location": "पहला अनुच्छेद, यशायाह 51:3 का उद्धरण; पहले अनुच्छेद का अंतिम वाक्य",
+      "severity": "minor",
+      "source_quote": "“For the Lord shall comfort Zion: he will comfort all her waste places”",
+      "suggested_fix": "उद्धरण में “यहोवा सिय्योन को शान्ति देगा; वह उसके सब उजाड़ स्थानों को शान्ति देगा” को “यहोवा सिय्योन को सांत्वना देगा; वह उसके सब उजाड़ स्थानों को सांत्वना देगा” करें; बाद के वाक्य में “प्रभु शान्ति देंगे” को “प्रभु सांत्वना देंगे” करें।",
+      "translation_quote": "“क्योंकि यहोवा सिय्योन को शान्ति देगा; वह उसके सब उजाड़ स्थानों को शान्ति देगा” और “जिसे प्रभु शान्ति देंगे”"
+    }
+  ],
+  "finished_at": "2026-12-10T00:31:17+00:00",
   "id": "197df9e2517ec16f1c4ddeebd64b34a1",
   "issue_id": "52c67fc6-2d91-51a3-ae55-c8134ad2ed53",
   "language": "hin",
@@ -120,9 +148,11 @@
     }
   },
   "protected": false,
+  "quality_score": 97,
   "rejection_reason": "Audit the full candidate against the authoritative English and substantiate each finding",
   "review_attempts": 1,
   "review_model": "gpt-6-luna",
+  "review_model_actual": "gpt-6-luna",
   "source_snapshot": "state/sources/89f801406dfb5a97e4a766ea2cddfc87949dbb8e48617c47d73895a9b652d1db.json",
   "stage": "review1",
   "stage_budget": {
@@ -138,7 +168,7 @@
     "total_reserved_usd": 0.088304,
     "version": 1
   },
-  "status": "in_batch",
+  "status": "complete",
   "translation_attempts": 1,
   "translation_key": "49470c63658385b17c426bcf895145789de38b728349677f08ade1c5bf5b0dd6",
   "translation_model_actual": "gpt-6-luna"

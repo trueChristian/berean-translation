@@ -1,0 +1,38 @@
+{
+  "provenance": {
+    "model": "gpt-6-luna",
+    "request_id": "fd3c275b-2122-4b82-a77d-cc9cc300656a",
+    "response_id": "chatcmpl-EtMByDheVvYeOQ4DORO4UomcNGfFa",
+    "usage": {
+      "completion_tokens": 859,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 725,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 5235,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 4132,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 6094
+    }
+  },
+  "received_at": "2026-12-10T00:31:18+00:00",
+  "result": {
+    "findings": [
+      {
+        "location": "HTML, párrafo 11",
+        "severity": "minor",
+        "source_quote": "“would-be” Christians have died in miscarriages at the very moment of their conversions",
+        "suggested_fix": "Me pregunto cuántos aspirantes a cristianos han sufrido un «aborto» espiritual justo en el momento de su conversión…",
+        "translation_quote": "cuántos aspirantes a cristianos han muerto en abortos espontáneos justo en el momento de su conversión"
+      }
+    ],
+    "findings_complete": true,
+    "passed": true,
+    "score": 98
+  }
+}

@@ -1,0 +1,32 @@
+{
+  "received_at": "2026-12-10T00:31:56+00:00",
+  "response": {
+    "content": "{\"findings\":[{\"location\":\"Paragraph 3, quotation from John Wesley\",\"severity\":\"major\",\"source_quote\":\"“I am with a church whose conversation is in heaven”\",\"suggested_fix\":\"«Mi trovo con una chiesa la cui cittadinanza è nei cieli»\",\"translation_quote\":\"«Mi trovo con una chiesa la cui conversazione è nei cieli»\"}],\"findings_complete\":true,\"passed\":false,\"score\":94}",
+    "content_bytes": 376,
+    "content_evidence_truncated": false,
+    "content_sha256": "15f0031ed8fa1f277d6542bd41fc74a503a787b97281df9899ecb200c8c7b77d",
+    "finish_reason": "stop",
+    "model": "gpt-6-luna",
+    "outcome": "structured_response",
+    "provider_failure": null,
+    "usage": {
+      "completion_tokens": 858,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 744,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 4158,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 3055,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 5016
+    }
+  },
+  "review_attempts": 1,
+  "stage": "review1",
+  "translation_attempts": 1
+}

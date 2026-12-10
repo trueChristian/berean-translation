@@ -1,0 +1,38 @@
+{
+  "provenance": {
+    "model": "gpt-6-luna",
+    "request_id": "9f4c5eb4-19cd-4a1f-a615-7d63cfabe254",
+    "response_id": "chatcmpl-EtMC6CtyNsJN5Pm7S6Jvd344WxazG",
+    "usage": {
+      "completion_tokens": 943,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 823,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 8196,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 7093,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 9139
+    }
+  },
+  "received_at": "2026-12-10T00:31:19+00:00",
+  "result": {
+    "findings": [
+      {
+        "location": "Parágrafo sobre a seca, fala de um dos anciãos",
+        "severity": "major",
+        "source_quote": "“It tells us that Elisha was a man of like-passion”",
+        "suggested_fix": "“Dizem que Eliseu era um homem sujeito às mesmas paixões que nós”",
+        "translation_quote": "“Dizem que Elias era um homem sujeito às mesmas paixões que nós”"
+      }
+    ],
+    "findings_complete": true,
+    "passed": false,
+    "score": 94
+  }
+}

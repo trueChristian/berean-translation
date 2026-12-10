@@ -1,0 +1,38 @@
+{
+  "provenance": {
+    "model": "gpt-6-luna",
+    "request_id": "00ec1c4d-8e03-4dc7-b353-52829738ea3b",
+    "response_id": "chatcmpl-EtMCRVR1knPhDN93GTGO6Q5HRi54n",
+    "usage": {
+      "completion_tokens": 852,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 655,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 3166,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 2063,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 4018
+    }
+  },
+  "received_at": "2026-12-10T00:31:28+00:00",
+  "result": {
+    "findings": [
+      {
+        "location": "पहला अनुच्छेद; दूसरा अनुच्छेद",
+        "severity": "minor",
+        "source_quote": "“Gentleness is enumerated ... among the ‘fruit of the Spirit’” / “the gentle virtues of love, meekness, and tender courtesy”",
+        "suggested_fix": "पहले अनुच्छेद में “gentleness” के लिए “कोमलता” या “सौम्यता” रखें; दूसरे अनुच्छेद में “meekness” के लिए “नम्रता” रखें, ताकि मूल के दोनों गुण अलग रहें।",
+        "translation_quote": "“प्रेरित ने नम्रता को ‘आत्मा के फल’ में गिनाया है” / “प्रेम, नम्रता और कोमल शिष्टाचार के गुणों”"
+      }
+    ],
+    "findings_complete": true,
+    "passed": true,
+    "score": 98
+  }
+}

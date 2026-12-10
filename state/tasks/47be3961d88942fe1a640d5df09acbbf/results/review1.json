@@ -1,0 +1,52 @@
+{
+  "provenance": {
+    "model": "gpt-6-luna",
+    "request_id": "4de5dd73-d1e8-9d82-ab72-1582c377cbff",
+    "response_id": "chatcmpl-EtMC748ORQVB21WhycXMxT5fkh24a",
+    "usage": {
+      "completion_tokens": 1022,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 744,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 6846,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 5743,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 7868
+    }
+  },
+  "received_at": "2026-12-10T00:31:33+00:00",
+  "result": {
+    "findings": [
+      {
+        "location": "Paragrafo che inizia «Una sera, appena due settimane…»",
+        "severity": "minor",
+        "source_quote": "“my little prayer meeting with the Lord”",
+        "suggested_fix": "«il mio breve momento di preghiera con il Signore»",
+        "translation_quote": "«la mia piccola riunione di preghiera con il Signore»"
+      },
+      {
+        "location": "Paragrafo che inizia «Una sera, appena due settimane…»",
+        "severity": "minor",
+        "source_quote": "“the older girls were so helpful hanging laundry”",
+        "suggested_fix": "«le ragazze più grandi erano così d’aiuto nello stendere il bucato»",
+        "translation_quote": "«quanto le ragazze più grandi fossero d’aiuto nel stendere il bucato»"
+      },
+      {
+        "location": "Paragrafo che inizia «Non avevo mai pensato prima…»",
+        "severity": "minor",
+        "source_quote": "“Dorothy and I walked through Roman’s road together”",
+        "suggested_fix": "«Dorothy e io percorremmo insieme il percorso della cosiddetta “strada romana”»",
+        "translation_quote": "«Dorothy e io percorremmo insieme la strada romana»"
+      }
+    ],
+    "findings_complete": true,
+    "passed": true,
+    "score": 97
+  }
+}

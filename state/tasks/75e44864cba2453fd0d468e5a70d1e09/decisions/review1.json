@@ -1,0 +1,14 @@
+{
+  "findings": [
+    {
+      "location": "Poem, line 3",
+      "severity": "major",
+      "source_quote": "How thou didst drive out the heathen with thy hand, and plantedst them;",
+      "suggested_fix": "Hoe U de heidenvolken met Uw hand verdreef en ons plantte;",
+      "translation_quote": "Hoe U de heidenvolken met Uw hand verdreef en hen plantte;"
+    }
+  ],
+  "outcome": "quality_rejection",
+  "reason": null,
+  "stage": "review1"
+}

@@ -1,0 +1,45 @@
+{
+  "provenance": {
+    "model": "gpt-6-luna",
+    "request_id": "f928698a-e140-4c0e-9444-1b15e73dc4e9",
+    "response_id": "chatcmpl-EtMCYI07TSv8kfydfJnopmKNx4fry",
+    "usage": {
+      "completion_tokens": 909,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 673,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 4180,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 3077,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 5089
+    }
+  },
+  "received_at": "2026-12-10T00:31:37+00:00",
+  "result": {
+    "findings": [
+      {
+        "location": "Основной текст, первый абзац",
+        "severity": "minor",
+        "source_quote": "“Three men began to feel a burden in their heart. A burden for God.”",
+        "suggested_fix": "Заменить «Бремя о Боге» на более ясное выражение, например «Бремя ради Бога» или «Забота о Божьем деле», чтобы передать идею их глубокой духовной заботы и стремления.",
+        "translation_quote": "«Трое мужчин почувствовали в сердце бремя. Бремя о Боге.»"
+      },
+      {
+        "location": "Основной текст, последний абзац",
+        "severity": "minor",
+        "source_quote": "“We are very grateful for the work they are doing in service to God.”",
+        "suggested_fix": "Исправить неестественную конструкцию, например: «Мы очень благодарны им за труд на служение Богу».",
+        "translation_quote": "«Мы очень благодарны за их труд на служение Богу.»"
+      }
+    ],
+    "findings_complete": true,
+    "passed": true,
+    "score": 97
+  }
+}

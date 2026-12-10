@@ -1,0 +1,38 @@
+{
+  "provenance": {
+    "model": "gpt-6-luna",
+    "request_id": "2b51a6ec-1f4a-4519-bbce-7349070b5d8f",
+    "response_id": "chatcmpl-EtMDFZ9HbWYt3y4pr6rlDxmJ5RJeN",
+    "usage": {
+      "completion_tokens": 581,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 470,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 5339,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 4236,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 5920
+    }
+  },
+  "received_at": "2026-12-10T00:31:51+00:00",
+  "result": {
+    "findings": [
+      {
+        "location": "Paragraph beginning “Please remember us…”",
+        "severity": "major",
+        "source_quote": "Please remember us in this crucial time at the beginning of the new year.",
+        "suggested_fix": "নতুন বছরের শুরুতে এই সংকটপূর্ণ সময়ে আমাদের কথা মনে রাখবেন।",
+        "translation_quote": "নতুন বছরের শুরুতে এই সংকটপূর্ণ সময়ে আমাদের কথা মনে রেখে প্রার্থনা করবেন।"
+      }
+    ],
+    "findings_complete": true,
+    "passed": false,
+    "score": 93
+  }
+}

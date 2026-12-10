@@ -1,0 +1,38 @@
+{
+  "provenance": {
+    "model": "gpt-6-luna",
+    "request_id": "159bf658-db60-4063-a9ac-f53729a6ae24",
+    "response_id": "chatcmpl-EtMCV5MXOJm9JIiNHwA39AkUOFlMw",
+    "usage": {
+      "completion_tokens": 1038,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 879,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 11192,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 10089,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 12230
+    }
+  },
+  "received_at": "2026-12-10T00:31:09+00:00",
+  "result": {
+    "findings": [
+      {
+        "location": "Τελευταία παράγραφος",
+        "severity": "minor",
+        "source_quote": "“the strongholds of unbelief, walking by feelings, discouragement, and distractions”",
+        "suggested_fix": "«τα οχυρά της απιστίας, της πορείας με βάση τα συναισθήματα, της αποθάρρυνσης και των περισπασμών»",
+        "translation_quote": "«τα οχυρά της απιστίας, του να περπατά με βάση τα συναισθήματα, της αποθάρρυνσης και των περισπασμών»"
+      }
+    ],
+    "findings_complete": true,
+    "passed": true,
+    "score": 98
+  }
+}

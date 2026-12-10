@@ -1,0 +1,14 @@
+{
+  "findings": [
+    {
+      "location": "अनुच्छेद 9, यूनानियों के फिलिप्पुस के पास आने का वर्णन",
+      "severity": "major",
+      "source_quote": "“The Greeks came looking for him, with a view of asking the all-important question.”",
+      "suggested_fix": "“यूनानी उसे खोजते हुए आए, ताकि वे उससे वह अत्यंत महत्वपूर्ण प्रश्न पूछ सकें।”",
+      "translation_quote": "“यूनानी उसे खोजते हुए आए, ताकि वह उनसे वह अत्यंत महत्वपूर्ण प्रश्न पूछें।”"
+    }
+  ],
+  "outcome": "quality_rejection",
+  "reason": null,
+  "stage": "review1"
+}

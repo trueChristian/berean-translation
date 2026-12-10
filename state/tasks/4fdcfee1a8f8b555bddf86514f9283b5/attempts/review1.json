@@ -1,0 +1,32 @@
+{
+  "received_at": "2026-12-10T00:31:36+00:00",
+  "response": {
+    "content": "{\"findings\":[{\"location\":\"HTML, poem, third line\",\"severity\":\"major\",\"source_quote\":\"“How thou didst drive out the heathen with thy hand, and plantedst them”\",\"suggested_fix\":\"“Wie du mit deiner Hand die Völker vertrieben und unsere Väter dort eingepflanzt hast”\",\"translation_quote\":\"“Wie du mit deiner Hand die Völker vertrieben und sie eingepflanzt hast”\"}],\"findings_complete\":true,\"passed\":false,\"score\":92}",
+    "content_bytes": 427,
+    "content_evidence_truncated": false,
+    "content_sha256": "cc36394ff9a19fc1af2177e8bb6b4728803a7540b3cb937aa253ccfca2ba0de6",
+    "finish_reason": "stop",
+    "model": "gpt-6-luna",
+    "outcome": "structured_response",
+    "provider_failure": null,
+    "usage": {
+      "completion_tokens": 906,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 779,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 1933,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 830,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 2839
+    }
+  },
+  "review_attempts": 1,
+  "stage": "review1",
+  "translation_attempts": 1
+}

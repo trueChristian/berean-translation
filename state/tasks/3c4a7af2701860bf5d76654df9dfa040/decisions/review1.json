@@ -1,0 +1,14 @@
+{
+  "findings": [
+    {
+      "location": "HTML, paragraph 6",
+      "severity": "major",
+      "source_quote": "“see your brother or sister have his or her needs met”",
+      "suggested_fix": "Replace “να καλύπτει τις ανάγκες του” with “να καλύπτονται οι ανάγκες του ή της” so the sibling’s needs are being met, rather than the sibling being described as meeting them.",
+      "translation_quote": "“να βλέπεις τον αδελφό ή την αδελφή σου να καλύπτει τις ανάγκες του”"
+    }
+  ],
+  "outcome": "quality_rejection",
+  "reason": null,
+  "stage": "review1"
+}

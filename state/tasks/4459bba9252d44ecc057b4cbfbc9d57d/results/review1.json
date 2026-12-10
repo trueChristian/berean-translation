@@ -1,0 +1,38 @@
+{
+  "provenance": {
+    "model": "gpt-6-luna",
+    "request_id": "7b283b6a-199f-40d6-a542-4307b0b4e247",
+    "response_id": "chatcmpl-EtMCmiAkhDUHneiTnHGQtlStIH1hG",
+    "usage": {
+      "completion_tokens": 799,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 559,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 4264,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 3161,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 5063
+    }
+  },
+  "received_at": "2026-12-10T00:31:31+00:00",
+  "result": {
+    "findings": [
+      {
+        "location": "Advice from Bro. Denny",
+        "severity": "major",
+        "source_quote": "“Meet together for three months, if God is there you will know it, if not, move. Find an established church and get under authority.”",
+        "suggested_fix": "החליפו את ״המשיכו הלאה״ ב״עברו למקום אחר״, כדי לשמר את הוראתו לעבור אם אלוהים אינו שם: ״היפגשו במשך שלושה חודשים. אם אלוהים נמצא שם, תדעו זאת; ואם לא, <strong>עברו למקום אחר</strong>. מצאו כנסייה מבוססת והיכנסו תחת סמכותה״.",
+        "translation_quote": "״היפגשו במשך שלושה חודשים. אם אלוהים נמצא שם, תדעו זאת; ואם לא, <strong>המשיכו הלאה</strong>. מצאו כנסייה מבוססת והיכנסו תחת סמכותה״."
+      }
+    ],
+    "findings_complete": true,
+    "passed": false,
+    "score": 93
+  }
+}

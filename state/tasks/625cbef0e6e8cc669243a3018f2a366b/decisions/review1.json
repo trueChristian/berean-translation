@@ -1,0 +1,14 @@
+{
+  "findings": [
+    {
+      "location": "Poema, primera estrofa, tercer verso",
+      "severity": "minor",
+      "source_quote": "I hear thee sung as mighty in the land,",
+      "suggested_fix": "Oigo que te cantan como poderoso en la tierra,",
+      "translation_quote": "Te oigo celebrar como poderoso en la tierra,"
+    }
+  ],
+  "outcome": "quality_pass",
+  "reason": null,
+  "stage": "review1"
+}

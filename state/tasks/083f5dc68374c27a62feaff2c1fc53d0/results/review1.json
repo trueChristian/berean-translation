@@ -1,0 +1,52 @@
+{
+  "provenance": {
+    "model": "gpt-6-luna",
+    "request_id": "8ff7ff88-6f1d-48a8-a098-67a1b81a8073",
+    "response_id": "chatcmpl-EtMCloCNzjQES1mhToNWl5KYXOOBR",
+    "usage": {
+      "completion_tokens": 825,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 571,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 3625,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 2522,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 4450
+    }
+  },
+  "received_at": "2026-12-10T00:31:10+00:00",
+  "result": {
+    "findings": [
+      {
+        "location": "HTML, paragraph 3",
+        "severity": "major",
+        "source_quote": "“His task will affect the eternal destiny of the souls of men.”",
+        "suggested_fix": "Vervang “Zijn taak zal de eeuwige bestemming van mensen bepalen” door “Zijn taak zal van invloed zijn op de eeuwige bestemming van mensen”.",
+        "translation_quote": "“Zijn taak zal de eeuwige bestemming van mensen bepalen.”"
+      },
+      {
+        "location": "HTML, image alt text",
+        "severity": "minor",
+        "source_quote": "“A lifeboat amid rough waves.”",
+        "suggested_fix": "Vertaal “rough waves” als “ruwe golven”, bijvoorbeeld: “Een reddingsboot tussen ruwe golven.”",
+        "translation_quote": "“Een reddingsboot tussen hoge golven.”"
+      },
+      {
+        "location": "HTML, paragraph 3",
+        "severity": "minor",
+        "source_quote": "“One who fishes for men”",
+        "suggested_fix": "Gebruik voor een natuurlijkere Nederlandse formulering bijvoorbeeld “Wie op mensen vist” → “Wie mensen voor zich wint”.",
+        "translation_quote": "“Wie op mensen vist”"
+      }
+    ],
+    "findings_complete": true,
+    "passed": false,
+    "score": 93
+  }
+}

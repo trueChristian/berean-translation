@@ -1,0 +1,21 @@
+{
+  "findings": [
+    {
+      "location": "First article paragraph, sentence beginning “Η θρησκευτική πόρνη…”",
+      "severity": "major",
+      "source_quote": "“The one world religious whore of Revelations is emerging quickly.”",
+      "suggested_fix": "«Η παγκόσμια θρησκευτική πόρνη της Αποκάλυψης αναδύεται γρήγορα.»",
+      "translation_quote": "“Η θρησκευτική πόρνη της μίας παγκόσμιας τάξης, όπως περιγράφεται στην Αποκάλυψη, αναδύεται γρήγορα.”"
+    },
+    {
+      "location": "Paragraph beginning “Επίσημη ανακοίνωση που εξέδωσε το συνέδριο…”",
+      "severity": "major",
+      "source_quote": "“No one religion can irradiate another,” it said",
+      "suggested_fix": "«Καμία θρησκεία δεν μπορεί να φωτίσει μια άλλη», ανέφερε",
+      "translation_quote": "«Καμία θρησκεία δεν μπορεί να εκμηδενίσει μια άλλη», ανέφερε"
+    }
+  ],
+  "outcome": "quality_rejection",
+  "reason": null,
+  "stage": "review1"
+}

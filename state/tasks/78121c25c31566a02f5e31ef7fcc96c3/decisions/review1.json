@@ -1,0 +1,21 @@
+{
+  "findings": [
+    {
+      "location": "Paragraf tentang pemesanan set kaset Godly Home",
+      "severity": "minor",
+      "source_quote": "This is a very large expense and almost buried us the last time we ordered them.",
+      "suggested_fix": "Ini adalah pengeluaran yang sangat besar dan terakhir kali kami memesannya, pengeluaran itu hampir membuat kami kewalahan.",
+      "translation_quote": "Ini adalah pengeluaran yang sangat besar dan hampir membuat kami bangkrut saat terakhir kali memesannya."
+    },
+    {
+      "location": "Tabel statistik, baris “800 Calls”",
+      "severity": "minor",
+      "source_quote": "800 Calls",
+      "suggested_fix": "Panggilan ke nomor 800",
+      "translation_quote": "Panggilan ke 800"
+    }
+  ],
+  "outcome": "quality_pass",
+  "reason": null,
+  "stage": "review1"
+}

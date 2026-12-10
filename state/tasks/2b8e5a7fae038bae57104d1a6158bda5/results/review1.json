@@ -1,0 +1,45 @@
+{
+  "provenance": {
+    "model": "gpt-6-luna",
+    "request_id": "1fa6a71a-f108-477d-8ffb-14a16cb86a07",
+    "response_id": "chatcmpl-EtMCoi0ABQRILpQZyPyINTkhyftya",
+    "usage": {
+      "completion_tokens": 740,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 575,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 6101,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 4998,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 6841
+    }
+  },
+  "received_at": "2026-12-10T00:31:24+00:00",
+  "result": {
+    "findings": [
+      {
+        "location": "Sam, paragraph beginning “Vanaf dat moment”",
+        "severity": "major",
+        "source_quote": "If any household be in Christ, it is a new house.",
+        "suggested_fix": "Als een huisgezin in Christus is, is het een nieuw huis.",
+        "translation_quote": "Als iemand in Christus is, is hij een nieuwe schepping."
+      },
+      {
+        "location": "Sam, paragraph beginning “Twee weken later”",
+        "severity": "minor",
+        "source_quote": "she came with me that very hour.",
+        "suggested_fix": "... en ze ging datzelfde uur met me mee.",
+        "translation_quote": "... en ze ging diezelfde middag met me mee."
+      }
+    ],
+    "findings_complete": true,
+    "passed": false,
+    "score": 93
+  }
+}

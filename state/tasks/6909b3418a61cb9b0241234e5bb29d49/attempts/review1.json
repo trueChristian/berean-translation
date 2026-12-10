@@ -1,0 +1,32 @@
+{
+  "received_at": "2026-12-10T00:31:47+00:00",
+  "response": {
+    "content": "{\"findings\":[{\"location\":\"HTML paragraph 1\",\"severity\":\"major\",\"source_quote\":\"“and the very righteous must have a trial for it”\",\"suggested_fix\":\"Change “die baie regverdiges” to “selfs die regverdiges” to convey that even the righteous must undergo trial.\",\"translation_quote\":\"“en dat selfs die baie regverdiges ’n beproewing sal moet deurstaan”\"}],\"findings_complete\":true,\"passed\":false,\"score\":94}",
+    "content_bytes": 421,
+    "content_evidence_truncated": false,
+    "content_sha256": "4d3ce6fead29403ab07ac2910012313f2ea35e5300be6de8b03d3a5de5889782",
+    "finish_reason": "stop",
+    "model": "gpt-6-luna",
+    "outcome": "structured_response",
+    "provider_failure": null,
+    "usage": {
+      "completion_tokens": 930,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 809,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 2994,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 1891,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 3924
+    }
+  },
+  "review_attempts": 1,
+  "stage": "review1",
+  "translation_attempts": 1
+}

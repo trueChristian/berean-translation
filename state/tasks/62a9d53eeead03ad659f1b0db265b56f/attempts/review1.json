@@ -1,0 +1,32 @@
+{
+  "received_at": "2026-12-10T00:31:44+00:00",
+  "response": {
+    "content": "{\"findings\":[{\"location\":\"HTML paragraph beginning « Plus tard dans la semaine, j’étais à la maison… »\",\"severity\":\"minor\",\"source_quote\":\"“those precious words of repentance and brokenness”\",\"suggested_fix\":\"Remplacer « paroles de repentir et d’humilité » par « paroles de repentir et de contrition ».\",\"translation_quote\":\"« ces précieuses paroles de repentir et d’humilité »\"}],\"findings_complete\":true,\"passed\":true,\"score\":99}",
+    "content_bytes": 456,
+    "content_evidence_truncated": false,
+    "content_sha256": "b303900e0882560ae79809facdb6e1438c5749c6bc903040f75ebd67790a32db",
+    "finish_reason": "stop",
+    "model": "gpt-6-luna",
+    "outcome": "structured_response",
+    "provider_failure": null,
+    "usage": {
+      "completion_tokens": 699,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 577,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 6729,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 5626,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 7428
+    }
+  },
+  "review_attempts": 1,
+  "stage": "review1",
+  "translation_attempts": 1
+}

@@ -1,0 +1,38 @@
+{
+  "provenance": {
+    "model": "gpt-6-luna",
+    "request_id": "3a2dbf73-e9a8-4098-bbbc-39a79a9eed90",
+    "response_id": "chatcmpl-EtMCSbrlihHSDtJ3qxEbviRLXxmr5",
+    "usage": {
+      "completion_tokens": 951,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 824,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 2669,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 1566,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 3620
+    }
+  },
+  "received_at": "2026-12-10T00:31:32+00:00",
+  "result": {
+    "findings": [
+      {
+        "location": "Paragraph 3",
+        "severity": "major",
+        "source_quote": "passed their mother’s door at two o’clock",
+        "suggested_fix": "Waliporudi walipita mbele ya mlango wa mama yao saa 2:00 kamili, wakamwona kwa muda mfupi akiwa bado amepiga magoti kando ya kitanda chake.",
+        "translation_quote": "walipita mbele ya mlango wa mama yao saa mbili kamili"
+      }
+    ],
+    "findings_complete": true,
+    "passed": false,
+    "score": 93
+  }
+}

@@ -1,0 +1,32 @@
+{
+  "received_at": "2026-12-10T00:31:29+00:00",
+  "response": {
+    "content": "{\"findings\":[{\"location\":\"Tabel met statistieken, rij ‘First Time Orders’\",\"severity\":\"minor\",\"source_quote\":\"First Time Orders\",\"suggested_fix\":\"Bestellingen van nieuwe klanten\",\"translation_quote\":\"Eerste bestellingen\"},{\"location\":\"Tabel met statistieken, rij ‘800 Calls’\",\"severity\":\"minor\",\"source_quote\":\"800 Calls\",\"suggested_fix\":\"Gesprekken naar het 800-nummer\",\"translation_quote\":\"800-gesprekken\"}],\"findings_complete\":true,\"passed\":true,\"score\":98}",
+    "content_bytes": 468,
+    "content_evidence_truncated": false,
+    "content_sha256": "6d4f0008b09039e3c4cea8bf958dcb4a14568b38dcc705f7eb959c7f9aac5a6e",
+    "finish_reason": "stop",
+    "model": "gpt-6-luna",
+    "outcome": "structured_response",
+    "provider_failure": null,
+    "usage": {
+      "completion_tokens": 470,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 348,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 5005,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 3902,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 5475
+    }
+  },
+  "review_attempts": 1,
+  "stage": "review1",
+  "translation_attempts": 1
+}

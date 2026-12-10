@@ -1,0 +1,14 @@
+{
+  "findings": [
+    {
+      "location": "Párrafo 3, cita de John Wesley (ambas apariciones de «conversation»).",
+      "severity": "major",
+      "source_quote": "“whose conversation is in heaven” ... “the conversation of this lovely people.”",
+      "suggested_fix": "Cambiar «cuya conversación está en el cielo» por «cuya conducta está en el cielo» y «La conversación de este pueblo admirable» por «La conducta de este pueblo admirable».",
+      "translation_quote": "«una iglesia cuya conversación está en el cielo» ... «La conversación de este pueblo admirable me reconfortó y fortaleció enormemente»."
+    }
+  ],
+  "outcome": "quality_rejection",
+  "reason": null,
+  "stage": "review1"
+}

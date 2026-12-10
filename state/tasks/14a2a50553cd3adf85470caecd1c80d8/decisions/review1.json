@@ -1,0 +1,14 @@
+{
+  "findings": [
+    {
+      "location": "Avant-dernier paragraphe, phrase « Je prie pour que… »",
+      "severity": "major",
+      "source_quote": "« a realization of the active hunger for Christ felt by many »",
+      "suggested_fix": "« la prise de conscience du désir ardent de Christ ressenti par beaucoup »",
+      "translation_quote": "« la prise de conscience de la faim active du Christ ressentie par beaucoup »"
+    }
+  ],
+  "outcome": "quality_rejection",
+  "reason": null,
+  "stage": "review1"
+}

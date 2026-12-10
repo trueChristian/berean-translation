@@ -1,0 +1,21 @@
+{
+  "findings": [
+    {
+      "location": "HTML, paragraph beginning “My first thoughts about the topic of purity…”",
+      "severity": "minor",
+      "source_quote": "“They should be neat and clean and glorifying to God.”",
+      "suggested_fix": "Change to “कपड़े साफ़-सुथरे और व्यवस्थित होने चाहिए तथा परमेश्वर की महिमा करने वाले होने चाहिए।”",
+      "translation_quote": "“उन्हें साफ-सुथरा और व्यवस्थित होना चाहिए तथा परमेश्वर की महिमा करनी चाहिए।”"
+    },
+    {
+      "location": "HTML, paragraph beginning “To know their thought life…”",
+      "severity": "minor",
+      "source_quote": "“And, of course, we must learn to listen attentively to our little girls now.”",
+      "suggested_fix": "Change to “और निश्चय ही, हमें अभी अपनी नन्ही लड़कियों की बातें ध्यानपूर्वक सुनना सीखना होगा।”",
+      "translation_quote": "“और निश्चय ही, हमें अभी अपनी नन्ही लड़कियों की ध्यानपूर्वक सुनना सीखना होगा।”"
+    }
+  ],
+  "outcome": "quality_pass",
+  "reason": null,
+  "stage": "review1"
+}

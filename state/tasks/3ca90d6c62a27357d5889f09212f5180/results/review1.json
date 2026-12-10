@@ -1,0 +1,73 @@
+{
+  "provenance": {
+    "model": "gpt-6-luna",
+    "request_id": "0e592bc6-1522-466d-b4c7-09e683c110fb",
+    "response_id": "chatcmpl-EtMCTIpGwtVUMdn8POxfLPJNuxWqP",
+    "usage": {
+      "completion_tokens": 919,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 512,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 3988,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 2885,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 4907
+    }
+  },
+  "received_at": "2026-12-10T00:31:28+00:00",
+  "result": {
+    "findings": [
+      {
+        "location": "פסקה 6, המשפט הראשון",
+        "severity": "major",
+        "source_quote": "This conviction was maintained in his personal life.",
+        "suggested_fix": "האמונה הזאת נשמרה בחייו האישיים.",
+        "translation_quote": "ה conviction הזה נשמר בחייו האישיים."
+      },
+      {
+        "location": "פסקה 7, המשפט הראשון",
+        "severity": "major",
+        "source_quote": "This conviction was also manifested in his preaching.",
+        "suggested_fix": "האמונה הזאת באה לידי ביטוי גם בהטפותיו.",
+        "translation_quote": "ה conviction הזה בא לידי ביטוי גם בהטפותיו."
+      },
+      {
+        "location": "פסקה 7, דברי ישוע לפטרוס",
+        "severity": "major",
+        "source_quote": "tarry until you have been endued with power from on high",
+        "suggested_fix": "המתן עד שתתמלא בכוח ממרום.",
+        "translation_quote": "המתן עד שתתמלא בגבורה ממרום."
+      },
+      {
+        "location": "פסקה 9, דברי ישוע",
+        "severity": "major",
+        "source_quote": "he shall have sway over the nations of the earth",
+        "suggested_fix": "והוא ימשול באומות הארץ.",
+        "translation_quote": "והוא ימשול בעמי העולם."
+      },
+      {
+        "location": "פסקה 11, דברי ישוע",
+        "severity": "major",
+        "source_quote": "my banner over him shall be love",
+        "suggested_fix": "ודגלי מעליו יהיה אהבה.",
+        "translation_quote": "והנס שלי מעליו יהיה אהבה"
+      },
+      {
+        "location": "פסקה 12, המשפט הראשון",
+        "severity": "major",
+        "source_quote": "His utter willingness to forgive seventy times seven",
+        "suggested_fix": "נכונותו המוחלטת לסלוח שבעים פעמים שבע",
+        "translation_quote": "נכונותו המוחלטת לסלוח שבעים ושבע פעמים"
+      }
+    ],
+    "findings_complete": true,
+    "passed": false,
+    "score": 83
+  }
+}

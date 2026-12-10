@@ -1,0 +1,32 @@
+{
+  "received_at": "2026-12-10T00:31:27+00:00",
+  "response": {
+    "content": "{\"findings\":[{\"location\":\"Second section, paragraph 3\",\"severity\":\"major\",\"source_quote\":\"“the only plain church people in Australia”\",\"suggested_fix\":\"«gli unici appartenenti a una comunità cristiana “plain” in Australia»\",\"translation_quote\":\"“l’unica famiglia cristiana di una chiesa semplice in Australia”\"}],\"findings_complete\":true,\"passed\":false,\"score\":93}",
+    "content_bytes": 381,
+    "content_evidence_truncated": false,
+    "content_sha256": "28535c4aef542a36ed19af8914d96798bd99652e8d3186d7fc8a9a7c61bebdbe",
+    "finish_reason": "stop",
+    "model": "gpt-6-luna",
+    "outcome": "structured_response",
+    "provider_failure": null,
+    "usage": {
+      "completion_tokens": 613,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 512,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 6853,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 5750,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 7466
+    }
+  },
+  "review_attempts": 1,
+  "stage": "review1",
+  "translation_attempts": 1
+}

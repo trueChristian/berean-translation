@@ -1,0 +1,38 @@
+{
+  "provenance": {
+    "model": "gpt-6-luna",
+    "request_id": "67e6215a-e69f-459d-98b2-364af332c8d4",
+    "response_id": "chatcmpl-EtMCeUxdb8ms2zx0tYhlR5CAyyAnL",
+    "usage": {
+      "completion_tokens": 888,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 729,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 20831,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 19728,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 21719
+    }
+  },
+  "received_at": "2026-12-10T00:31:32+00:00",
+  "result": {
+    "findings": [
+      {
+        "location": "Paragraph beginning “Michael wanted his farewell letter”",
+        "severity": "major",
+        "source_quote": "“Michael wanted his farewell letter to the Reformers to be clear and yet as unnecessarily offensive as possible.”",
+        "suggested_fix": "Preserve the printed source wording, for example: “מיכאל רצה שמכתב הפרידה שלו אל הרפורמטורים יהיה ברור, אך גם פוגעני שלא לצורך ככל האפשר.”",
+        "translation_quote": "“מיכאל רצה שמכתב הפרידה שלו אל הרפורמטורים יהיה ברור, אך גם בלתי פוגעני ככל האפשר.”"
+      }
+    ],
+    "findings_complete": true,
+    "passed": false,
+    "score": 94
+  }
+}

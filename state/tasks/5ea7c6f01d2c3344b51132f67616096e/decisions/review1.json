@@ -1,0 +1,14 @@
+{
+  "findings": [
+    {
+      "location": "Congress statement paragraph, sentence beginning “Geen enkele godsdienst…”",
+      "severity": "major",
+      "source_quote": "“No one religion can irradiate another,” it said",
+      "suggested_fix": "“Geen enkele godsdienst kan een andere verlichten,” stond er",
+      "translation_quote": "„Geen enkele godsdienst kan een andere uitwissen”, stond er"
+    }
+  ],
+  "outcome": "quality_rejection",
+  "reason": null,
+  "stage": "review1"
+}

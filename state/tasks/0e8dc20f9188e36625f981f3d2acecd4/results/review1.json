@@ -1,0 +1,52 @@
+{
+  "provenance": {
+    "model": "gpt-6-luna",
+    "request_id": "4d4b3813-7dd0-4e30-87fe-72949adabbcd",
+    "response_id": "chatcmpl-EtMCOLK3N7Z969AjXH7qegRNmMbCv",
+    "usage": {
+      "completion_tokens": 1536,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 1081,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 9313,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 8210,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 10849
+    }
+  },
+  "received_at": "2026-12-10T00:31:13+00:00",
+  "result": {
+    "findings": [
+      {
+        "location": "पहला अनुच्छेद; एलाह जलधारा का उल्लेख",
+        "severity": "major",
+        "source_quote": "“a seasonal waterway known as the Brook of Elah”",
+        "suggested_fix": "“एलाह की मौसमी जलधारा” या “एलाह का मौसमी नाला” करें; “घाटी” जलधारा का अर्थ नहीं देता।",
+        "translation_quote": "“मौसमी जलधारा बहती है जिसे एलाह की घाटी कहा जाता है।”"
+      },
+      {
+        "location": "पूरे लेख में “giant(s)” के अनुवाद; उदाहरण: पहला अनुच्छेद और उपशीर्षक",
+        "severity": "major",
+        "source_quote": "“Their odious champion Goliath was no ordinary warrior, but a giant”; “The Giant Killer.”",
+        "suggested_fix": "विशालकाय के लिए लगातार “विशालकाय”/“दैत्याकार” जैसे संदर्भानुकूल शब्द रखें, और शीर्षक को “विशालकायों के संहारक” जैसे बहुवचन अर्थ वाले रूप में करें। “दानव” यहाँ राक्षस/दुष्ट आत्मा का अर्थ दे सकता है और लेख के शारीरिक दानवाकार योद्धाओं वाले संदर्भ को बदलता है।",
+        "translation_quote": "“एक दानवाकार व्यक्ति”; “दानवों का वध करने वाला” तथा लेख में बार-बार “दानव”/“दानवाकार”"
+      },
+      {
+        "location": "शास्त्र उद्धरण, 2 शमूएल 21:15–22; गोब की लड़ाई",
+        "severity": "major",
+        "source_quote": "“Sibbechai the Hushathite slew Saph”",
+        "suggested_fix": "“हूशात्ती सिब्बकै ने साप को मार डाला” करें। “हूशाई” अलग नाम है और व्यक्ति की पहचान बदलता है।",
+        "translation_quote": "“हूशाई सिब्बकै ने ... साप को मार डाला।”"
+      }
+    ],
+    "findings_complete": true,
+    "passed": false,
+    "score": 88
+  }
+}

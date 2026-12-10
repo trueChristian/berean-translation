@@ -1,0 +1,38 @@
+{
+  "provenance": {
+    "model": "gpt-6-luna",
+    "request_id": "25da0a70-257c-4f4d-a6c2-c3bd488e093d",
+    "response_id": "chatcmpl-EtMCLxb6MB4LuSo37S0R81ecfuqnC",
+    "usage": {
+      "completion_tokens": 432,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 306,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 2295,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 1192,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 2727
+    }
+  },
+  "received_at": "2026-12-10T00:31:07+00:00",
+  "result": {
+    "findings": [
+      {
+        "location": "Paragraph 2",
+        "severity": "major",
+        "source_quote": "“with giving yourself totally and unreservedly to me”",
+        "suggested_fix": "Replace “kwa kujitoa kwangu kikamilifu na bila kujizuia” with “kwa kujitoa kikamilifu na bila kujizuia kwangu” to make clear that the person is giving themselves to God.",
+        "translation_quote": "“kwa kujitoa kwangu kikamilifu na bila kujizuia”"
+      }
+    ],
+    "findings_complete": true,
+    "passed": false,
+    "score": 93
+  }
+}

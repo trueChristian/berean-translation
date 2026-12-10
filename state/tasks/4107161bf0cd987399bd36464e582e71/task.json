@@ -5,7 +5,6 @@
   "autonomous_recovery": false,
   "base_html_sha256": null,
   "base_metadata_sha256": null,
-  "batch": "e1282aa3143f4e5b8da86260bcce5624",
   "campaign": "auto-6d2c6dce4c5f91c1c06dcdf49200bf3063f29e1ff859831c1107407ad24eac27",
   "created_at": "2026-12-04T11:20:40+00:00",
   "events": [
@@ -28,10 +27,59 @@
         },
         "total_tokens": 3708
       }
+    },
+    {
+      "model": "gpt-6-luna",
+      "stage": "review1",
+      "usage": {
+        "completion_tokens": 1041,
+        "completion_tokens_details": {
+          "accepted_prediction_tokens": 0,
+          "audio_tokens": 0,
+          "reasoning_tokens": 574,
+          "rejected_prediction_tokens": 0
+        },
+        "prompt_tokens": 3947,
+        "prompt_tokens_details": {
+          "audio_tokens": 0,
+          "cache_write_tokens": 2844,
+          "cached_tokens": 1100
+        },
+        "total_tokens": 4988
+      }
     }
   ],
   "failure_kind": "structured_response",
-  "findings": [],
+  "findings": [
+    {
+      "location": "HTML, sermon quotation, first and repeated reference to preaching to every creature",
+      "severity": "major",
+      "source_quote": "“Go ye into all the world and preach the gospel to every creature.” / “Lord, do you really mean that we shall preach the gospel to every creature?”",
+      "suggested_fix": "Bytt «alt som Gud har skapt» begge steder med «hver skapning» (eller en tilsvarende formulering som bevarer «every creature»).",
+      "translation_quote": "«Gå ut i hele verden og forkynn evangeliet for alt som Gud har skapt.» / «Herre, mener du virkelig at vi skal forkynne evangeliet for alt som Gud har skapt?»"
+    },
+    {
+      "location": "HTML, sermon quotation, passage about the soldier who pierced Jesus’ side",
+      "severity": "major",
+      "source_quote": "“there is a nearer way to my heart than that.”",
+      "suggested_fix": "Endre «en snarere vei til hjertet mitt» til «en vei som er nærmere hjertet mitt» eller tilsvarende.",
+      "translation_quote": "«det finnes en snarere vei til hjertet mitt enn den.»"
+    },
+    {
+      "location": "HTML, sermon quotation, passage about the reed and the scepter",
+      "severity": "minor",
+      "source_quote": "“he shall have sway over the nations of the earth.”",
+      "suggested_fix": "Endre «han skal herske over jordens folk» til «han skal herske over jordens nasjoner» eller tilsvarende.",
+      "translation_quote": "«han skal herske over jordens folk.»"
+    },
+    {
+      "location": "HTML, Matthew 5:44 quotation",
+      "severity": "minor",
+      "source_quote": "“do good to them that hate you, and pray for them which despitefully use you and persecute you”",
+      "suggested_fix": "Bevar betydningen av «despitefully use» ved å legge til mishandling/overgrep, for eksempel «be for dem som mishandler og forfølger dere».",
+      "translation_quote": "«gjøre godt mot dem som hater dere, og be for dem som håner og forfølger dere»"
+    }
+  ],
   "id": "4107161bf0cd987399bd36464e582e71",
   "issue_id": "5506718d-515a-46be-9107-b916f8f90710",
   "language": "nob",
@@ -120,11 +168,13 @@
     }
   },
   "protected": false,
+  "quality_score": 91,
   "rejection_reason": "Audit the full candidate against the authoritative English and substantiate each finding",
   "review_attempts": 1,
   "review_model": "gpt-6-luna",
+  "review_model_actual": "gpt-6-luna",
   "source_snapshot": "state/sources/9d3742d034e7d45dc173239d5a5c10a082c1d91c1d77d88581e92a6f6b782599.json",
-  "stage": "review1",
+  "stage": "correct",
   "stage_budget": {
     "initial_stage": "translate",
     "max_candidate_bytes": 120000,
@@ -138,7 +188,7 @@
     "total_reserved_usd": 0.087214,
     "version": 1
   },
-  "status": "in_batch",
+  "status": "queued",
   "translation_attempts": 1,
   "translation_key": "0782d6ead53600a8e47c1c45dcddd0dfc9c5fc4cfb2da563c12467abcbcfa81f",
   "translation_model_actual": "gpt-6-luna"

@@ -1,0 +1,38 @@
+{
+  "provenance": {
+    "model": "gpt-6-luna",
+    "request_id": "662b8887-015d-496e-91ed-9a8fb99054a8",
+    "response_id": "chatcmpl-EtMC6kkFjP1J9BYLsmIDzkE8ilfn7",
+    "usage": {
+      "completion_tokens": 926,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 801,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 2962,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 1859,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 3888
+    }
+  },
+  "received_at": "2026-12-10T00:31:39+00:00",
+  "result": {
+    "findings": [
+      {
+        "location": "अंतिम पद, दूसरी पंक्ति",
+        "severity": "major",
+        "source_quote": "To gain one’s soul, deny this world, will be eternal wealth.",
+        "suggested_fix": "“अपनी आत्मा को बचाना और इस संसार को त्याग देना, अनन्तकाल का धन होगा।”",
+        "translation_quote": "अपनी आत्मा पाकर इस संसार को त्याग देना, अनन्तकाल का धन होगा।"
+      }
+    ],
+    "findings_complete": true,
+    "passed": false,
+    "score": 93
+  }
+}

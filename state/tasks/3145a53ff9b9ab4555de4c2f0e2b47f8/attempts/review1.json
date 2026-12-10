@@ -1,0 +1,32 @@
+{
+  "received_at": "2026-12-10T00:31:25+00:00",
+  "response": {
+    "content": "{\"findings\":[{\"location\":\"Article, paragraph 3\",\"severity\":\"minor\",\"source_quote\":\"“if he is not turned away”\",\"suggested_fix\":\"Ganti “jika ia tidak diusir” dengan “jika ia tidak diabaikan” atau “jika ia tidak ditolak” agar maknanya tetap bahwa anak tidak diacuhkan saat mencari perhatian.\",\"translation_quote\":\"“jika ia tidak diusir”\"}],\"findings_complete\":true,\"passed\":true,\"score\":98}",
+    "content_bytes": 408,
+    "content_evidence_truncated": false,
+    "content_sha256": "898ef8977e5eb4ab2273e4f29056067ecd1bb65b682b8a455dd8aba8368cc830",
+    "finish_reason": "stop",
+    "model": "gpt-6-luna",
+    "outcome": "structured_response",
+    "provider_failure": null,
+    "usage": {
+      "completion_tokens": 775,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 650,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 8284,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 7181,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 9059
+    }
+  },
+  "review_attempts": 1,
+  "stage": "review1",
+  "translation_attempts": 1
+}

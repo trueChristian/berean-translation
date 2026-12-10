@@ -1,0 +1,14 @@
+{
+  "findings": [
+    {
+      "location": "Paragraph beginning “Michael wanted his farewell letter”",
+      "severity": "major",
+      "source_quote": "“Michael wanted his farewell letter to the Reformers to be clear and yet as unnecessarily offensive as possible.”",
+      "suggested_fix": "Preserve the printed source wording, for example: “מיכאל רצה שמכתב הפרידה שלו אל הרפורמטורים יהיה ברור, אך גם פוגעני שלא לצורך ככל האפשר.”",
+      "translation_quote": "“מיכאל רצה שמכתב הפרידה שלו אל הרפורמטורים יהיה ברור, אך גם בלתי פוגעני ככל האפשר.”"
+    }
+  ],
+  "outcome": "quality_rejection",
+  "reason": null,
+  "stage": "review1"
+}

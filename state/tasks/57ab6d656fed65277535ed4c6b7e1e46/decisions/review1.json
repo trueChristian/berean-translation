@@ -1,0 +1,14 @@
+{
+  "findings": [
+    {
+      "location": "본문, 가정의 규칙적인 습관에 관한 문단",
+      "severity": "major",
+      "source_quote": "“It is something to have punctuality in the observance of two hours each day”",
+      "suggested_fix": "“하루 두 차례 예배를 정해진 시간에 드리도록 하는 일도 중요합니다.”",
+      "translation_quote": "“아주 어릴 때부터 하루 두 시간의 예배를 시간을 지켜 드리도록 하는 일도 중요합니다.”"
+    }
+  ],
+  "outcome": "quality_rejection",
+  "reason": null,
+  "stage": "review1"
+}

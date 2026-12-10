@@ -1,0 +1,21 @@
+{
+  "findings": [
+    {
+      "location": "Paragraph beginning “And when one considers the future”",
+      "severity": "major",
+      "source_quote": "“the latter waiting is accompanied by the drama of not knowing or of misunderstanding Christ Jesus.”",
+      "suggested_fix": "“और इस बाद वाली प्रतीक्षा के साथ मसीह यीशु को न जानने या गलत समझने की पीड़ादायक स्थिति जुड़ी है।”",
+      "translation_quote": "“और इस बाद वाली प्रतीक्षा के साथ मसीह यीशु को न जानने या गलत समझने का नाटक जुड़ा है।”"
+    },
+    {
+      "location": "Paragraph beginning “An official statement put out by the Congress”",
+      "severity": "major",
+      "source_quote": "“No one religion can irradiate another,” it said",
+      "suggested_fix": "“कोई धर्म दूसरे को प्रकाशमान नहीं कर सकता,” उसमें कहा गया",
+      "translation_quote": "“कोई भी धर्म दूसरे को मिटा नहीं सकता,”"
+    }
+  ],
+  "outcome": "quality_rejection",
+  "reason": null,
+  "stage": "review1"
+}

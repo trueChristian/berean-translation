@@ -1,0 +1,21 @@
+{
+  "findings": [
+    {
+      "location": "Heading «PRACTICAL RIGHTEOUSNESS»",
+      "severity": "minor",
+      "source_quote": "PRACTICAL RIGHTEOUSNESS",
+      "suggested_fix": "Replace the heading with «RETTITUDINE PRATICA» to convey upright living rather than potentially suggesting justice as a separate concept.",
+      "translation_quote": "GIUSTIZIA PRATICA"
+    },
+    {
+      "location": "Practical Righteousness section, fifth bullet",
+      "severity": "minor",
+      "source_quote": "because God was in control",
+      "suggested_fix": "Replace «perché Dio era al controllo» with the idiomatic «perché Dio aveva il controllo» or «perché Dio governava ogni cosa».",
+      "translation_quote": "perché Dio era al controllo"
+    }
+  ],
+  "outcome": "complete",
+  "reason": null,
+  "stage": "terminal"
+}

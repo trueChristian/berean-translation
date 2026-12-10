@@ -1,0 +1,32 @@
+{
+  "received_at": "2026-12-10T00:31:33+00:00",
+  "response": {
+    "content": "{\"findings\":[{\"location\":\"Article, paragraph beginning “Den ene mannen var høvding …”\",\"severity\":\"minor\",\"source_quote\":\"“Their idol was on the lower side of the hill close to the body of water.”\",\"suggested_fix\":\"Use «avgudsbildet» or «avguden» for the physical object in this paragraph, for example: «Avgudsbildet deres sto på den nedre siden av åsen, nær vannet.»\",\"translation_quote\":\"«Avgudsguden deres sto på den nedre siden av åsen, nær vannet.»\"}],\"findings_complete\":true,\"passed\":true,\"score\":97}",
+    "content_bytes": 532,
+    "content_evidence_truncated": false,
+    "content_sha256": "b1c2e6dc47d3f39531e5e4395e414a6932394426ffbafb712f336e679cdc4c13",
+    "finish_reason": "stop",
+    "model": "gpt-6-luna",
+    "outcome": "structured_response",
+    "provider_failure": null,
+    "usage": {
+      "completion_tokens": 660,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 512,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 5265,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 4162,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 5925
+    }
+  },
+  "review_attempts": 1,
+  "stage": "review1",
+  "translation_attempts": 1
+}

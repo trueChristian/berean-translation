@@ -1,0 +1,38 @@
+{
+  "provenance": {
+    "model": "gpt-6-luna",
+    "request_id": "e689a09e-42e8-4c57-97c3-9c5d588f0232",
+    "response_id": "chatcmpl-EtMC3jmHHfIH9Z9lAYNrKZ3HcBKZ6",
+    "usage": {
+      "completion_tokens": 912,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 774,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 6740,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 5637,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 7652
+    }
+  },
+  "received_at": "2026-12-10T00:31:40+00:00",
+  "result": {
+    "findings": [
+      {
+        "location": "Final quotation, second sentence",
+        "severity": "minor",
+        "source_quote": "“No mother needs long to go out of the household, as if that were an obscure place.”",
+        "suggested_fix": "“Geen moeder hoef lank buite die huisgesin rond te gaan asof dit ’n onbenullige plek is nie.”",
+        "translation_quote": "“Geen moeder hoef lank buite die huisgesin rond te gaan asof dit ’n onbelangrike plek is nie.”"
+      }
+    ],
+    "findings_complete": true,
+    "passed": true,
+    "score": 99
+  }
+}

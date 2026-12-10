@@ -1,0 +1,32 @@
+{
+  "received_at": "2026-12-10T00:31:53+00:00",
+  "response": {
+    "content": "{\"findings\":[{\"location\":\"अंतिम उद्धरण, सैनिक वाला अनुच्छेद\",\"severity\":\"minor\",\"source_quote\":\"“my banner over him shall be love.”\",\"suggested_fix\":\"“और उसके ऊपर मेरा ध्वज प्रेम होगा।”\",\"translation_quote\":\"“और उसका ध्वज मेरा प्रेम होगा।”\"},{\"location\":\"उपदेश के नाम वाला अनुच्छेद\",\"severity\":\"minor\",\"source_quote\":\"One of his most famous sermons was called, “Good News”.\",\"suggested_fix\":\"उनके सबसे प्रसिद्ध उपदेशों में से एक का नाम था, “शुभ समाचार”।\",\"translation_quote\":\"उनके सबसे प्रसिद्ध उपदेशों में से एक का नाम था, “सुसमाचार का शुभ समाचार”।\"}],\"findings_complete\":true,\"passed\":true,\"score\":98}",
+    "content_bytes": 1037,
+    "content_evidence_truncated": false,
+    "content_sha256": "31856ec79b7d420f2f8ad6028869938ee0fe6ee80d6ffb1f86eda8c8782eb32c",
+    "finish_reason": "stop",
+    "model": "gpt-6-luna",
+    "outcome": "structured_response",
+    "provider_failure": null,
+    "usage": {
+      "completion_tokens": 935,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 749,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 4149,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 3046,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 5084
+    }
+  },
+  "review_attempts": 1,
+  "stage": "review1",
+  "translation_attempts": 1
+}

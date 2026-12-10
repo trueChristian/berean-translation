@@ -1,0 +1,21 @@
+{
+  "findings": [
+    {
+      "location": "Tabel met statistieken, rij ‘First Time Orders’",
+      "severity": "minor",
+      "source_quote": "First Time Orders",
+      "suggested_fix": "Bestellingen van nieuwe klanten",
+      "translation_quote": "Eerste bestellingen"
+    },
+    {
+      "location": "Tabel met statistieken, rij ‘800 Calls’",
+      "severity": "minor",
+      "source_quote": "800 Calls",
+      "suggested_fix": "Gesprekken naar het 800-nummer",
+      "translation_quote": "800-gesprekken"
+    }
+  ],
+  "outcome": "complete",
+  "reason": null,
+  "stage": "terminal"
+}

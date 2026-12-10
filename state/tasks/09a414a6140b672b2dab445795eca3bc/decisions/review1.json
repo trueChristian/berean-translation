@@ -1,0 +1,14 @@
+{
+  "findings": [
+    {
+      "location": "诗篇译文，第3行",
+      "severity": "major",
+      "source_quote": "How thou didst drive out the heathen with thy hand, and plantedst them;",
+      "suggested_fix": "你用手赶出异族，并栽植我们的祖先；",
+      "translation_quote": "你用手赶出异族，把他们栽植；"
+    }
+  ],
+  "outcome": "quality_rejection",
+  "reason": null,
+  "stage": "review1"
+}

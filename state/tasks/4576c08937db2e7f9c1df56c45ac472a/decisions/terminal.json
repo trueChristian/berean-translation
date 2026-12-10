@@ -1,0 +1,28 @@
+{
+  "findings": [
+    {
+      "location": "Paragraph 1",
+      "severity": "minor",
+      "source_quote": "“the greatest monuments to his Divine labors were thousands of human beings”",
+      "suggested_fix": "Replace “kumbukumbu kuu zaidi za kazi zake za kimungu” with “ushahidi mkuu zaidi wa kazi zake za kimungu” to preserve the metaphor of people as monuments/testimony to his work.",
+      "translation_quote": "“kumbukumbu kuu zaidi za kazi zake za kimungu zilikuwa maelfu ya watu”"
+    },
+    {
+      "location": "Paragraph 2",
+      "severity": "minor",
+      "source_quote": "“as a nonresistant Christian”",
+      "suggested_fix": "Use “kama Mkristo aliyekataa kutumia nguvu” to express the article’s nonresistance theme more directly.",
+      "translation_quote": "“kama Mkristo asiyejibu kwa nguvu”"
+    },
+    {
+      "location": "Paragraph 11",
+      "severity": "minor",
+      "source_quote": "“all true nonresistant testimony”",
+      "suggested_fix": "Replace “ushuhuda wote wa kweli wa kutolipiza kisasi” with “ushuhuda wote wa kweli wa kutotumia nguvu,” preserving the nonresistance theme rather than narrowing it to retaliation.",
+      "translation_quote": "“ushuhuda wote wa kweli wa kutolipiza kisasi”"
+    }
+  ],
+  "outcome": "complete",
+  "reason": null,
+  "stage": "terminal"
+}

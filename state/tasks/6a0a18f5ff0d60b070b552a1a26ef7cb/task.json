@@ -5,7 +5,6 @@
   "autonomous_recovery": false,
   "base_html_sha256": null,
   "base_metadata_sha256": null,
-  "batch": "e1282aa3143f4e5b8da86260bcce5624",
   "campaign": "auto-6d2c6dce4c5f91c1c06dcdf49200bf3063f29e1ff859831c1107407ad24eac27",
   "created_at": "2026-12-04T11:20:40+00:00",
   "events": [
@@ -28,10 +27,53 @@
         },
         "total_tokens": 7305
       }
+    },
+    {
+      "model": "gpt-6-luna",
+      "stage": "review1",
+      "usage": {
+        "completion_tokens": 1261,
+        "completion_tokens_details": {
+          "accepted_prediction_tokens": 0,
+          "audio_tokens": 0,
+          "reasoning_tokens": 1002,
+          "rejected_prediction_tokens": 0
+        },
+        "prompt_tokens": 7618,
+        "prompt_tokens_details": {
+          "audio_tokens": 0,
+          "cache_write_tokens": 6515,
+          "cached_tokens": 1100
+        },
+        "total_tokens": 8879
+      }
     }
   ],
   "failure_kind": "structured_response",
-  "findings": [],
+  "findings": [
+    {
+      "location": "Heading: “God is Jealous for His Testimony”",
+      "severity": "minor",
+      "source_quote": "God is Jealous for His Testimony",
+      "suggested_fix": "God ywer vir sy getuienis",
+      "translation_quote": "God is jaloers op sy getuienis"
+    },
+    {
+      "location": "Paragraph beginning “Daar word gesê dat dit twee-en-vyftig dae...”",
+      "severity": "minor",
+      "source_quote": "God’s will happens as men and women pray it into being.",
+      "suggested_fix": "Dit bewys weer aan ons dat God se wil tot stand kom wanneer mans en vroue daarvoor bid.",
+      "translation_quote": "Dit bewys weer aan ons dat God se wil geskied wanneer mans en vroue daarvoor bid."
+    },
+    {
+      "location": "Paragraph beginning “Toe het Nehemia iets gedoen...”",
+      "severity": "minor",
+      "source_quote": "No one dared to present himself in this manner.",
+      "suggested_fix": "Niemand het dit gewaag om op dié manier voor die koning te verskyn nie.",
+      "translation_quote": "Niemand het dit gewaag om hom op dié manier aan te bied nie."
+    }
+  ],
+  "finished_at": "2026-12-10T00:31:48+00:00",
   "id": "6a0a18f5ff0d60b070b552a1a26ef7cb",
   "issue_id": "58e5607a-c1e0-472f-9c84-1527f23cc887",
   "language": "afr",
@@ -120,9 +162,11 @@
     }
   },
   "protected": false,
+  "quality_score": 97,
   "rejection_reason": "Audit the full candidate against the authoritative English and substantiate each finding",
   "review_attempts": 1,
   "review_model": "gpt-6-luna",
+  "review_model_actual": "gpt-6-luna",
   "source_snapshot": "state/sources/020c4b480b9957b36e548a63ba741f059f0d4e0513587fe848f057f782cb7554.json",
   "stage": "review1",
   "stage_budget": {
@@ -138,7 +182,7 @@
     "total_reserved_usd": 0.089391,
     "version": 1
   },
-  "status": "in_batch",
+  "status": "complete",
   "translation_attempts": 1,
   "translation_key": "1a695f0020f1a3f467581b26d85afd86caaaa8dc56821353ebc160f424fa6aa0",
   "translation_model_actual": "gpt-6-luna"

@@ -1,0 +1,32 @@
+{
+  "received_at": "2026-12-10T00:31:30+00:00",
+  "response": {
+    "content": "{\"findings\":[{\"location\":\"HTML, Absatz 9\",\"severity\":\"major\",\"source_quote\":\"“write four score”\",\"suggested_fix\":\"Ändere „vierzig“ zu „achtzig“: „sie sollten sich schnell hinsetzen und achtzig schreiben“; „four score“ bedeutet achtzig.\",\"translation_quote\":\"„sie sollten sich schnell hinsetzen und vierzig schreiben“\"},{\"location\":\"HTML, Absatz 2\",\"severity\":\"minor\",\"source_quote\":\"“the gentle virtues of love, meekness, and tender courtesy”\",\"suggested_fix\":\"Ersetze „Demut“ durch „Sanftmut“, um „meekness“ wiederzugeben: „den sanften Tugenden der Liebe, Sanftmut und herzlichen Höflichkeit“.\",\"translation_quote\":\"„den sanften Tugenden der Liebe, Demut und herzlichen Höflichkeit“\"},{\"location\":\"HTML, Absatz 7\",\"severity\":\"minor\",\"source_quote\":\"“Mercies in rich abundance are showered down upon us”\",\"suggested_fix\":\"Gib „mercies“ hier etwa mit „Wohltaten“ oder „Erbarmungen“ wieder, statt mit „Gnaden“; zum Beispiel: „Der Geber aller guten Gaben überschüttet uns mit Wohltaten in reichem Maße.“\",\"translation_quote\":\"„Der Geber aller guten Gaben überschüttet uns mit Gnaden in reichem Maße.“\"}],\"findings_complete\":true,\"passed\":false,\"score\":92}",
+    "content_bytes": 1237,
+    "content_evidence_truncated": false,
+    "content_sha256": "3d47ae02f0c612a46276deccee94056c8919ee773ea6fadf39a2c7552a50f92d",
+    "finish_reason": "stop",
+    "model": "gpt-6-luna",
+    "outcome": "structured_response",
+    "provider_failure": null,
+    "usage": {
+      "completion_tokens": 764,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 443,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 3054,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 1951,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 3818
+    }
+  },
+  "review_attempts": 1,
+  "stage": "review1",
+  "translation_attempts": 1
+}

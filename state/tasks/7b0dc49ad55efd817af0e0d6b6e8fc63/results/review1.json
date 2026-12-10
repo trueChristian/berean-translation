@@ -1,0 +1,45 @@
+{
+  "provenance": {
+    "model": "gpt-6-luna",
+    "request_id": "83c6aa7f-f644-46b3-978b-7d622a902dd1",
+    "response_id": "chatcmpl-EtMECj7Lx5VFfrcBDF7lKQOYjDWPR",
+    "usage": {
+      "completion_tokens": 600,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 474,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 2996,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 1893,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 3596
+    }
+  },
+  "received_at": "2026-12-10T00:31:55+00:00",
+  "result": {
+    "findings": [
+      {
+        "location": "第2段",
+        "severity": "minor",
+        "source_quote": "Oh! enter you into the joy of your Lord",
+        "suggested_fix": "哦，你们进入你们主的喜乐吧",
+        "translation_quote": "哦，你们进来享受主人的喜乐"
+      },
+      {
+        "location": "第3段",
+        "severity": "minor",
+        "source_quote": "vain conversations",
+        "suggested_fix": "虚妄的行为举止",
+        "translation_quote": "虚妄的言行"
+      }
+    ],
+    "findings_complete": true,
+    "passed": true,
+    "score": 98
+  }
+}

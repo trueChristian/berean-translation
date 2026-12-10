@@ -1,0 +1,32 @@
+{
+  "received_at": "2026-12-10T00:31:54+00:00",
+  "response": {
+    "content": "{\"findings\":[{\"location\":\"Paragraf 3\",\"severity\":\"minor\",\"source_quote\":\"A rough manner obliterates the obligation conferred\",\"suggested_fix\":\"Sikap kasar menghapus rasa berutang budi yang timbul karena kebaikan yang diberikan\",\"translation_quote\":\"Sikap kasar menghapus kewajiban yang telah diberikan\"}],\"findings_complete\":true,\"passed\":true,\"score\":97}",
+    "content_bytes": 355,
+    "content_evidence_truncated": false,
+    "content_sha256": "8ddc64b83f83f75cd90c6aef87ab18487ef1eb69b691107cdb428bc7e1ab7b3b",
+    "finish_reason": "stop",
+    "model": "gpt-6-luna",
+    "outcome": "structured_response",
+    "provider_failure": null,
+    "usage": {
+      "completion_tokens": 612,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 512,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 3097,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 1994,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 3709
+    }
+  },
+  "review_attempts": 1,
+  "stage": "review1",
+  "translation_attempts": 1
+}

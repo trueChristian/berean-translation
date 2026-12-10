@@ -1,0 +1,14 @@
+{
+  "findings": [
+    {
+      "location": "Poem, stanza 4, line 4",
+      "severity": "minor",
+      "source_quote": "The wrong against the right,",
+      "suggested_fix": "lo injusto contra lo justo,",
+      "translation_quote": "entre el mal y el bien,"
+    }
+  ],
+  "outcome": "complete",
+  "reason": null,
+  "stage": "terminal"
+}

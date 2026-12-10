@@ -1,0 +1,28 @@
+{
+  "findings": [
+    {
+      "location": "본문, “The Future of God” 회의 소개 문단",
+      "severity": "major",
+      "source_quote": "“Vatican and United Nations (UN) inspired annual interfaith congress”",
+      "suggested_fix": "“바티칸과 유엔(UN)의 영향을 받은 연례 종교 간 회의”로 수정하세요.",
+      "translation_quote": "“바티칸과 유엔(UN)이 주도하는 연례 종교 간 회의”"
+    },
+    {
+      "location": "본문, 회의의 공식 성명 인용문",
+      "severity": "major",
+      "source_quote": "“No one religion can irradiate another”",
+      "suggested_fix": "‘다른 종교를 비출 수 없다’ 또는 문맥상 ‘다른 종교를 계몽할 수 없다’처럼, ‘없애다’라는 뜻이 아닌 표현으로 수정하세요.",
+      "translation_quote": "“어느 종교도 다른 종교를 없애거나”"
+    },
+    {
+      "location": "본문, 회의의 공식 성명 소개 및 인용문",
+      "severity": "major",
+      "source_quote": "“called for a non-proselytizing approach by all religions”",
+      "suggested_fix": "“모든 종교가 포교하지 않는 접근을 취할 것을 촉구했습니다”처럼, 개종을 강요하지 않는 데 그치지 않고 포교 활동 자체를 하지 않는다는 뜻으로 수정하세요.",
+      "translation_quote": "“모든 종교에 개종을 강요하지 않는 접근을 촉구했습니다.”"
+    }
+  ],
+  "outcome": "quality_rejection",
+  "reason": null,
+  "stage": "review1"
+}

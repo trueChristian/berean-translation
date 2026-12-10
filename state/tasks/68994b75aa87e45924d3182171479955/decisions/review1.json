@@ -1,0 +1,14 @@
+{
+  "findings": [
+    {
+      "location": "Paragraph beginning “Kwa sehemu kubwa...”",
+      "severity": "minor",
+      "source_quote": "“the first orthopedic case of polydactyly”",
+      "suggested_fix": "Replace “kisa cha kwanza cha mifupa ya ziada ya vidole” with “kisa cha kwanza cha kuwa na vidole vya ziada” to express polydactyly (extra digits), rather than extra finger bones.",
+      "translation_quote": "“kisa cha kwanza cha mifupa ya ziada ya vidole”"
+    }
+  ],
+  "outcome": "quality_pass",
+  "reason": null,
+  "stage": "review1"
+}

@@ -1,0 +1,32 @@
+{
+  "received_at": "2026-12-10T00:31:41+00:00",
+  "response": {
+    "content": "{\"findings\":[{\"location\":\"Paragraph 3, John Wesley quotation\",\"severity\":\"major\",\"source_quote\":\"“I am with a church whose conversation is in heaven”\",\"suggested_fix\":\"«Βρίσκομαι με μια εκκλησία της οποίας η ζωή και η πολιτεία είναι προσανατολισμένες στον ουρανό»\",\"translation_quote\":\"«Βρίσκομαι με μια εκκλησία της οποίας η συναναστροφή είναι στους ουρανούς»\"},{\"location\":\"Paragraph 3\",\"severity\":\"minor\",\"source_quote\":\"“After they had for a couple of years been having their nightly fellowship meetings”\",\"suggested_fix\":\"«Αφού επί δύο περίπου χρόνια πραγματοποιούσαν τις βραδινές συναθροίσεις κοινωνίας τους»\",\"translation_quote\":\"«Αφού επί μερικά χρόνια πραγματοποιούσαν τις βραδινές συναθροίσεις κοινωνίας τους»\"}],\"findings_complete\":true,\"passed\":false,\"score\":93}",
+    "content_bytes": 1077,
+    "content_evidence_truncated": false,
+    "content_sha256": "6ca27729cd5d701f27833a57d80734a4e0a295ccf4d1ece32dcb205feedd2eed",
+    "finish_reason": "stop",
+    "model": "gpt-6-luna",
+    "outcome": "structured_response",
+    "provider_failure": null,
+    "usage": {
+      "completion_tokens": 736,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 512,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 4894,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 3791,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 5630
+    }
+  },
+  "review_attempts": 1,
+  "stage": "review1",
+  "translation_attempts": 1
+}

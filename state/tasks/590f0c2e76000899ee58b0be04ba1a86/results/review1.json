@@ -1,0 +1,45 @@
+{
+  "provenance": {
+    "model": "gpt-6-luna",
+    "request_id": "11e8544c-93a5-488c-809f-b20519674a66",
+    "response_id": "chatcmpl-EtMCeSugQXUI80MFHAnJjd1GJUW3D",
+    "usage": {
+      "completion_tokens": 745,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 455,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 5094,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 3991,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 5839
+    }
+  },
+  "received_at": "2026-12-10T00:31:40+00:00",
+  "result": {
+    "findings": [
+      {
+        "location": "Michigan letter, opening paragraph and prayer paragraph",
+        "severity": "major",
+        "source_quote": "“praying for revival”; “that God would start His reviving work in our own hearts & lives”",
+        "suggested_fix": "दोनों जगह “पुनरुत्थान” के स्थान पर “आत्मिक जागृति” या संदर्भानुसार “आत्मिक नवीनीकरण” करें; उदाहरण: “हमें आत्मिक जागृति के लिए प्रार्थना करते हुए घर वापस लाए” और “अपना आत्मिक जागृति का कार्य आरंभ करें।”",
+        "translation_quote": "“वे हमें पुनरुत्थान के लिए प्रार्थना करते हुए घर वापस लाए”; “अपना पुनरुत्थानकारी कार्य आरंभ करें”"
+      },
+      {
+        "location": "Michigan letter, final paragraph",
+        "severity": "major",
+        "source_quote": "“We bless His Name for breaking us & molding & transforming us into His likeness.”",
+        "suggested_fix": "“हम उसके नाम की स्तुति करते हैं कि उसने हमें तोड़कर, अपने स्वरूप में ढाला और रूपांतरित किया।”",
+        "translation_quote": "“हम अपने नाम की स्तुति करते हैं कि उन्होंने हमें तोड़कर अपने स्वरूप में ढाला और रूपांतरित किया।”"
+      }
+    ],
+    "findings_complete": true,
+    "passed": false,
+    "score": 88
+  }
+}

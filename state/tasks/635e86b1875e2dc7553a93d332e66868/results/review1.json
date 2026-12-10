@@ -1,0 +1,38 @@
+{
+  "provenance": {
+    "model": "gpt-6-luna",
+    "request_id": "0286158a-3551-4fba-8a60-1e15cc7390fd",
+    "response_id": "chatcmpl-EtMEBG8GvMbddpUIwpAeaqRltf2jB",
+    "usage": {
+      "completion_tokens": 635,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 512,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 4709,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 3606,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 5344
+    }
+  },
+  "received_at": "2026-12-10T00:31:45+00:00",
+  "result": {
+    "findings": [
+      {
+        "location": "Opening paragraph",
+        "severity": "minor",
+        "source_quote": "“a student of the Word, a student of teaching, and a student of his children”",
+        "suggested_fix": "Ändra den sista delen till exempelvis: ”en som studerar Ordet, undervisning och sina barn.”",
+        "translation_quote": "“en studerande av Ordet, en studerande av undervisning och en studerande av sina barn”"
+      }
+    ],
+    "findings_complete": true,
+    "passed": true,
+    "score": 98
+  }
+}

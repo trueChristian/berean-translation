@@ -1,0 +1,32 @@
+{
+  "received_at": "2026-12-10T00:31:15+00:00",
+  "response": {
+    "content": "{\"findings\":[{\"location\":\"Final paragraph\",\"severity\":\"major\",\"source_quote\":\"“your vain conversations”\",\"suggested_fix\":\"Replace «τις μάταιες συζητήσεις σας» with «τη μάταιη διαγωγή σας» (or «τη μάταιη συμπεριφορά σας»), conveying the older sense of “conversations” as conduct or way of life.\",\"translation_quote\":\"«τις μάταιες συζητήσεις σας»\"}],\"findings_complete\":true,\"passed\":false,\"score\":94}",
+    "content_bytes": 501,
+    "content_evidence_truncated": false,
+    "content_sha256": "d6f2b56bc5bd7ed3cf0381c86cbe2d3606f1c67672ad30a6e24a79532339e386",
+    "finish_reason": "stop",
+    "model": "gpt-6-luna",
+    "outcome": "structured_response",
+    "provider_failure": null,
+    "usage": {
+      "completion_tokens": 634,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 512,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 3353,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 2250,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 3987
+    }
+  },
+  "review_attempts": 1,
+  "stage": "review1",
+  "translation_attempts": 1
+}

@@ -1,0 +1,32 @@
+{
+  "received_at": "2026-12-10T00:31:49+00:00",
+  "response": {
+    "content": "{\"findings\":[{\"location\":\"Opening paragraph, Isaiah 51:3 quotation\",\"severity\":\"minor\",\"source_quote\":\"“he will make her wilderness like Eden, and her desert like the garden of the Lord”\",\"suggested_fix\":\"“Hy sal haar wildernis soos Eden maak, en haar woestyn soos die tuin van die Here”\",\"translation_quote\":\"“haar woestyn maak soos Eden, en haar wildernis soos die tuin van die Here”\"}],\"findings_complete\":true,\"passed\":true,\"score\":97}",
+    "content_bytes": 451,
+    "content_evidence_truncated": false,
+    "content_sha256": "2e84eb2f0c1e4ebd268e20fc90a0862144587a0c2677f88bc65ebe6d6e3c7e92",
+    "finish_reason": "stop",
+    "model": "gpt-6-luna",
+    "outcome": "structured_response",
+    "provider_failure": null,
+    "usage": {
+      "completion_tokens": 789,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 658,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 5662,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 4559,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 6451
+    }
+  },
+  "review_attempts": 1,
+  "stage": "review1",
+  "translation_attempts": 1
+}

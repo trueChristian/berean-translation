@@ -1,0 +1,38 @@
+{
+  "provenance": {
+    "model": "gpt-6-luna",
+    "request_id": "81eb239c-957a-4c63-ad72-25982fd126ab",
+    "response_id": "chatcmpl-EtMC2B3XhBQoIK3g2b12NauR5YFKM",
+    "usage": {
+      "completion_tokens": 689,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 602,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 8146,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 7043,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 8835
+    }
+  },
+  "received_at": "2026-12-10T00:31:41+00:00",
+  "result": {
+    "findings": [
+      {
+        "location": "Paragraph 2, quoted passage",
+        "severity": "minor",
+        "source_quote": "I know what you are suffering",
+        "suggested_fix": "« Je sais ce que tu endures »",
+        "translation_quote": "Je sais ce que tu souffres"
+      }
+    ],
+    "findings_complete": true,
+    "passed": true,
+    "score": 99
+  }
+}

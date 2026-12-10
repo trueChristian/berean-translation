@@ -1,0 +1,32 @@
+{
+  "received_at": "2026-12-10T00:31:25+00:00",
+  "response": {
+    "content": "{\"findings\":[{\"location\":\"Paragraf 10\",\"severity\":\"minor\",\"source_quote\":\"“no time for quiet detachment, for unhurried waiting upon God”\",\"suggested_fix\":\"“tidak ada waktu untuk mengambil jarak dengan tenang dan menantikan Allah tanpa tergesa-gesa”\",\"translation_quote\":\"“tidak ada waktu untuk menenangkan diri dan menunggu Allah tanpa tergesa-gesa”\"}],\"findings_complete\":true,\"passed\":true,\"score\":99}",
+    "content_bytes": 415,
+    "content_evidence_truncated": false,
+    "content_sha256": "44380fe3f8b3595515f9889af033a3a2e5093e36183aba1d3b74598f7932f05c",
+    "finish_reason": "stop",
+    "model": "gpt-6-luna",
+    "outcome": "structured_response",
+    "provider_failure": null,
+    "usage": {
+      "completion_tokens": 622,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 504,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 4466,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 3363,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 5088
+    }
+  },
+  "review_attempts": 1,
+  "stage": "review1",
+  "translation_attempts": 1
+}

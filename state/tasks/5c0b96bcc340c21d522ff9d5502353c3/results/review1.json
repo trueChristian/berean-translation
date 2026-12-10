@@ -1,0 +1,45 @@
+{
+  "provenance": {
+    "model": "gpt-6-luna",
+    "request_id": "1e65c7b2-e265-4766-81e7-de65529946bc",
+    "response_id": "chatcmpl-EtMCg92aVV78DhW8BXIyuG4KjBnVv",
+    "usage": {
+      "completion_tokens": 1009,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 806,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 4775,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 3672,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 5784
+    }
+  },
+  "received_at": "2026-12-10T00:31:41+00:00",
+  "result": {
+    "findings": [
+      {
+        "location": "الفقرة التي تبدأ «وقد أصبحت رسالة التسامح…»",
+        "severity": "major",
+        "source_quote": "The one world religious whore of Revelations is emerging quickly.",
+        "suggested_fix": "إن عاهرة النظام الديني العالمي الواحد المذكورة في سفر الرؤيا آخذة في الظهور بسرعة.",
+        "translation_quote": "إن عاهرة الدين الواحد في العالم المذكورة في سفر الرؤيا آخذة في الظهور بسرعة."
+      },
+      {
+        "location": "الفقرة التي تبدأ «ودعا بيان رسمي…»",
+        "severity": "major",
+        "source_quote": "“No one religion can irradiate another,” it said",
+        "suggested_fix": "«لا يستطيع دين أن ينير دينًا آخر»، وجاء فيه",
+        "translation_quote": "«لا يستطيع دين أن يمحو دينًا آخر، وجاء فيه»"
+      }
+    ],
+    "findings_complete": true,
+    "passed": false,
+    "score": 92
+  }
+}

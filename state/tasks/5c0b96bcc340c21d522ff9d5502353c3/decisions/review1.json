@@ -1,0 +1,21 @@
+{
+  "findings": [
+    {
+      "location": "الفقرة التي تبدأ «وقد أصبحت رسالة التسامح…»",
+      "severity": "major",
+      "source_quote": "The one world religious whore of Revelations is emerging quickly.",
+      "suggested_fix": "إن عاهرة النظام الديني العالمي الواحد المذكورة في سفر الرؤيا آخذة في الظهور بسرعة.",
+      "translation_quote": "إن عاهرة الدين الواحد في العالم المذكورة في سفر الرؤيا آخذة في الظهور بسرعة."
+    },
+    {
+      "location": "الفقرة التي تبدأ «ودعا بيان رسمي…»",
+      "severity": "major",
+      "source_quote": "“No one religion can irradiate another,” it said",
+      "suggested_fix": "«لا يستطيع دين أن ينير دينًا آخر»، وجاء فيه",
+      "translation_quote": "«لا يستطيع دين أن يمحو دينًا آخر، وجاء فيه»"
+    }
+  ],
+  "outcome": "quality_rejection",
+  "reason": null,
+  "stage": "review1"
+}

@@ -1,0 +1,32 @@
+{
+  "received_at": "2026-12-10T00:31:32+00:00",
+  "response": {
+    "content": "{\"findings\":[{\"location\":\"Paragraph 2\",\"severity\":\"major\",\"source_quote\":\"“the gentle virtues of love, meekness, and tender courtesy”\",\"suggested_fix\":\"Replace «της ταπεινοφροσύνης» with «της πραότητας» to render “meekness” without changing the virtue named.\",\"translation_quote\":\"«τις ήπιες αρετές της αγάπης, της ταπεινοφροσύνης και της τρυφερής ευγένειας»\"},{\"location\":\"Paragraph 9\",\"severity\":\"major\",\"source_quote\":\"“telling disloyalists to sit down quickly and write four score”\",\"suggested_fix\":\"Replace «στους άπιστους» with «στους άπιστους προς την πίστη» or another contextually clear rendering of “disloyalists,” so the text does not read as referring to unbelievers.\",\"translation_quote\":\"«λέγοντας στους άπιστους να καθίσουν γρήγορα και να γράψουν ογδόντα»\"},{\"location\":\"Paragraph 6\",\"severity\":\"minor\",\"source_quote\":\"“What a world of misery is suggested by that last remark!”\",\"suggested_fix\":\"For more idiomatic Greek, replace «Πόσος κόσμος δυστυχίας υπονοείται» with «Πόση δυστυχία υποδηλώνεται».\",\"translation_quote\":\"«Πόσος κόσμος δυστυχίας υπονοείται σε αυτή την τελευταία παρατήρηση!»\"}],\"findings_complete\":true,\"passed\":false,\"score\":91}",
+    "content_bytes": 1501,
+    "content_evidence_truncated": false,
+    "content_sha256": "31243fd9a0d09bb1dda5d048e907c849bed62bb9de65a13de5790a6eab6dddc4",
+    "finish_reason": "stop",
+    "model": "gpt-6-luna",
+    "outcome": "structured_response",
+    "provider_failure": null,
+    "usage": {
+      "completion_tokens": 844,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 512,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 3424,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 2321,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 4268
+    }
+  },
+  "review_attempts": 1,
+  "stage": "review1",
+  "translation_attempts": 1
+}

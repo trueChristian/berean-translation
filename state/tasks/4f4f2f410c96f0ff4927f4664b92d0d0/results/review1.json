@@ -1,0 +1,45 @@
+{
+  "provenance": {
+    "model": "gpt-6-luna",
+    "request_id": "df54532c-9764-4cad-a8b2-1c82575d0138",
+    "response_id": "chatcmpl-EtMCp10g4BOXn6Qmhqyk2esgehNAU",
+    "usage": {
+      "completion_tokens": 614,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 417,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 2888,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 1785,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 3502
+    }
+  },
+  "received_at": "2026-12-10T00:31:36+00:00",
+  "result": {
+    "findings": [
+      {
+        "location": "Poem, question beginning “But what of achievement…”",
+        "severity": "minor",
+        "source_quote": "“comfort and good jobs”",
+        "suggested_fix": "Replace “goeie werk” with “goeie werkgeleenthede” to convey jobs rather than work in general.",
+        "translation_quote": "“gemak en goeie werk”"
+      },
+      {
+        "location": "Poem, first “What shall they choose?” stanza",
+        "severity": "minor",
+        "source_quote": "“Or follow hard the beck and call to pleasure and security?”",
+        "suggested_fix": "Consider “Of die roepstem van plesier en sekuriteit vasberade volg?” to convey following the call eagerly, rather than stubbornly.",
+        "translation_quote": "“Of sal hulle die roepstem van plesier en sekuriteit hardnekkig volg?”"
+      }
+    ],
+    "findings_complete": true,
+    "passed": true,
+    "score": 98
+  }
+}

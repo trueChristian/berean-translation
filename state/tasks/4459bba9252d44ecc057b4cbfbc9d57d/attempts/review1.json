@@ -1,0 +1,32 @@
+{
+  "received_at": "2026-12-10T00:31:31+00:00",
+  "response": {
+    "content": "{\"findings\":[{\"location\":\"Advice from Bro. Denny\",\"severity\":\"major\",\"source_quote\":\"“Meet together for three months, if God is there you will know it, if not, move. Find an established church and get under authority.”\",\"suggested_fix\":\"החליפו את ״המשיכו הלאה״ ב״עברו למקום אחר״, כדי לשמר את הוראתו לעבור אם אלוהים אינו שם: ״היפגשו במשך שלושה חודשים. אם אלוהים נמצא שם, תדעו זאת; ואם לא, <strong>עברו למקום אחר</strong>. מצאו כנסייה מבוססת והיכנסו תחת סמכותה״.\",\"translation_quote\":\"״היפגשו במשך שלושה חודשים. אם אלוהים נמצא שם, תדעו זאת; ואם לא, <strong>המשיכו הלאה</strong>. מצאו כנסייה מבוססת והיכנסו תחת סמכותה״.\"}],\"findings_complete\":true,\"passed\":false,\"score\":93}",
+    "content_bytes": 928,
+    "content_evidence_truncated": false,
+    "content_sha256": "f7d943babab68d37801433c662897d2fad8436b9caca20503fc8e836cee68722",
+    "finish_reason": "stop",
+    "model": "gpt-6-luna",
+    "outcome": "structured_response",
+    "provider_failure": null,
+    "usage": {
+      "completion_tokens": 799,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 559,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 4264,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 3161,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 5063
+    }
+  },
+  "review_attempts": 1,
+  "stage": "review1",
+  "translation_attempts": 1
+}

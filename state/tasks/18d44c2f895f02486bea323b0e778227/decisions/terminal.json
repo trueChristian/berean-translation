@@ -1,0 +1,21 @@
+{
+  "findings": [
+    {
+      "location": "subtitle",
+      "severity": "minor",
+      "source_quote": "In The conversion of preacher T. DeWitt Talmage.",
+      "suggested_fix": "Na conversão do pregador T. DeWitt Talmage.",
+      "translation_quote": "Em A conversão do pregador T. DeWitt Talmage."
+    },
+    {
+      "location": "HTML, penúltimo parágrafo",
+      "severity": "minor",
+      "source_quote": "until every child in the five homes was saved.",
+      "suggested_fix": "até que cada criança dos cinco lares fosse salva.",
+      "translation_quote": "até que cada criança das cinco famílias fosse salva."
+    }
+  ],
+  "outcome": "complete",
+  "reason": null,
+  "stage": "terminal"
+}

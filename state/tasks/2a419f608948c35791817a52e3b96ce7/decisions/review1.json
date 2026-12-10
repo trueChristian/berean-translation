@@ -1,0 +1,21 @@
+{
+  "findings": [
+    {
+      "location": "Paragraph beginning “Kuna mashimo mengi katika kuta za kanisa”",
+      "severity": "minor",
+      "source_quote": "“get our eyes off of the enemy and look unto Jesus”",
+      "suggested_fix": "Replace “tumwondolee adui macho yetu” with “tuyaondoe macho yetu kwa adui” to express turning our gaze away from the enemy.",
+      "translation_quote": "“tumwondolee adui macho yetu na kumtazama Yesu”"
+    },
+    {
+      "location": "List item beginning “Joyful keepers at home”",
+      "severity": "minor",
+      "source_quote": "“for lesser things”",
+      "suggested_fix": "Consider “mambo yasiyo na umuhimu mkubwa” for the idea of turning from her first purpose to less important pursuits.",
+      "translation_quote": "“mambo yasiyo na thamani kubwa”"
+    }
+  ],
+  "outcome": "quality_pass",
+  "reason": null,
+  "stage": "review1"
+}

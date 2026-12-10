@@ -1,0 +1,38 @@
+{
+  "provenance": {
+    "model": "gpt-6-luna",
+    "request_id": "49c7c315-267a-45eb-a101-426da4e104f8",
+    "response_id": "chatcmpl-EtMBxVGswgdOY1eKhtFbsJC543FG3",
+    "usage": {
+      "completion_tokens": 1099,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 986,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 11811,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 10708,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 12910
+    }
+  },
+  "received_at": "2026-12-10T00:31:12+00:00",
+  "result": {
+    "findings": [
+      {
+        "location": "Paragraph 1",
+        "severity": "major",
+        "source_quote": "He established three training institutions for ministers and other Christian workers.",
+        "suggested_fix": "הוא הקים שלושה מוסדות להכשרת כמרים ועובדים נוצריים אחרים.",
+        "translation_quote": "הוא הקים שלושה מוסדות להכשרת שרים ועובדים נוצריים אחרים."
+      }
+    ],
+    "findings_complete": true,
+    "passed": false,
+    "score": 94
+  }
+}

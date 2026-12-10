@@ -1,0 +1,38 @@
+{
+  "provenance": {
+    "model": "gpt-6-luna",
+    "request_id": "090e2dbd-f105-426c-bcc4-3e79b6b09671",
+    "response_id": "chatcmpl-EtMBycpYwYT8YMg6d23TmirJbeRaM",
+    "usage": {
+      "completion_tokens": 718,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 603,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 6824,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 5721,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 7542
+    }
+  },
+  "received_at": "2026-12-10T00:31:29+00:00",
+  "result": {
+    "findings": [
+      {
+        "location": "Article, paragraph beginning “Inom femton minuter”",
+        "severity": "minor",
+        "source_quote": "“She breathed her last effortless breath”",
+        "suggested_fix": "Replace “Hon drog sin sista, lätta andetag” with “Hon drog sitt sista, obehindrade andetag.”",
+        "translation_quote": "“Hon drog sin sista, lätta andetag”"
+      }
+    ],
+    "findings_complete": true,
+    "passed": true,
+    "score": 98
+  }
+}

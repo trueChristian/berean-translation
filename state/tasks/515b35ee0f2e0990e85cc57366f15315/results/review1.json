@@ -1,0 +1,38 @@
+{
+  "provenance": {
+    "model": "gpt-6-luna",
+    "request_id": "fedd7f51-05a8-4b39-8f40-4b386be71b4e",
+    "response_id": "chatcmpl-EtMByYnEDoAzFmMdpxLEisfTJTtgy",
+    "usage": {
+      "completion_tokens": 900,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 762,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 4007,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 2904,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 4907
+    }
+  },
+  "received_at": "2026-12-10T00:31:37+00:00",
+  "result": {
+    "findings": [
+      {
+        "location": "HTML, paragraph 4, quotation beginning “A foundational truth…”",
+        "severity": "major",
+        "source_quote": "If you attain your best, you have not commenced Christ.",
+        "suggested_fix": "यदि आप अपनी सर्वोत्तम अवस्था तक पहुँच जाएँ, तब भी आपने मसीह के मार्ग पर चलना शुरू ही नहीं किया है।",
+        "translation_quote": "यदि आप अपनी सर्वोत्तम अवस्था तक पहुँच जाएँ, तब भी आपने मसीह को जानना शुरू नहीं किया है।"
+      }
+    ],
+    "findings_complete": true,
+    "passed": false,
+    "score": 94
+  }
+}

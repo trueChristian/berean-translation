@@ -1,0 +1,14 @@
+{
+  "findings": [
+    {
+      "location": "Paragraph 3, John Wesley quotation",
+      "severity": "major",
+      "source_quote": "I am with a church whose conversation is in heaven",
+      "suggested_fix": "Replace «أنا مع كنيسة حديثها في السماء» with «أنا مع كنيسة سلوكها في السماء» to convey the sense of the church’s conduct or way of life.",
+      "translation_quote": "أنا مع كنيسة حديثها في السماء"
+    }
+  ],
+  "outcome": "quality_rejection",
+  "reason": null,
+  "stage": "review1"
+}

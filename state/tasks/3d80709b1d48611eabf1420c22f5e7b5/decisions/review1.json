@@ -1,0 +1,14 @@
+{
+  "findings": [
+    {
+      "location": "Último párrafo",
+      "severity": "major",
+      "source_quote": "to see and hear a blind man who knew not God, preach a powerful sermon of salvation makes my heart sing.",
+      "suggested_fix": "«ver y oír a un hombre ciego que no conocía a Dios predicar un poderoso sermón de salvación hace que mi corazón cante»",
+      "translation_quote": "ver y oír predicar un poderoso sermón de salvación a un hombre ciego que no conocía a Dios hace que mi corazón cante."
+    }
+  ],
+  "outcome": "quality_rejection",
+  "reason": null,
+  "stage": "review1"
+}

@@ -1,0 +1,38 @@
+{
+  "provenance": {
+    "model": "gpt-6-luna",
+    "request_id": "d000dc89-96cd-48b1-8fe5-73594b433df1",
+    "response_id": "chatcmpl-EtMC3tPN72zE9nfyMwrpZkMtcGygM",
+    "usage": {
+      "completion_tokens": 629,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 512,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 6544,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 5441,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 7173
+    }
+  },
+  "received_at": "2026-12-10T00:31:18+00:00",
+  "result": {
+    "findings": [
+      {
+        "location": "Section 2, paragraph 3",
+        "severity": "minor",
+        "source_quote": "“the only plain church people in Australia”",
+        "suggested_fix": "Overweeg ‘de enige mensen in Australië die tot de plain churches behoren’ of een passende Nederlandse omschrijving, zodat duidelijker is dat het om een kerkelijke stroming gaat.",
+        "translation_quote": "“de enige mensen van de plain churches in Australië”"
+      }
+    ],
+    "findings_complete": true,
+    "passed": true,
+    "score": 98
+  }
+}

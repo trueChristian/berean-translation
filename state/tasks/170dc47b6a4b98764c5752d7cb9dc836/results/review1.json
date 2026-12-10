@@ -1,0 +1,38 @@
+{
+  "provenance": {
+    "model": "gpt-6-luna",
+    "request_id": "3aa18ed7-f70c-4d80-b3f1-e854fa8c39fd",
+    "response_id": "chatcmpl-EtMBxO8Awzm9fbwdrx60FpQTe29Ab",
+    "usage": {
+      "completion_tokens": 835,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 712,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 7387,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 6284,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 8222
+    }
+  },
+  "received_at": "2026-12-10T00:31:16+00:00",
+  "result": {
+    "findings": [
+      {
+        "location": "দ্বিতীয় চিঠি, অস্ট্রেলিয়ার তরুণ দম্পতির উল্লেখ",
+        "severity": "major",
+        "source_quote": "“the only plain church people in Australia”",
+        "suggested_fix": "“অস্ট্রেলিয়ায় একমাত্র প্লেইন চার্চের মানুষ”",
+        "translation_quote": "“অস্ট্রেলিয়ায় তারাই একমাত্র সাধারণ গির্জার মানুষ”"
+      }
+    ],
+    "findings_complete": true,
+    "passed": false,
+    "score": 93
+  }
+}

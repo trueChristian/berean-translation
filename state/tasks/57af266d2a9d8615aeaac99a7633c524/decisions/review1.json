@@ -1,0 +1,21 @@
+{
+  "findings": [
+    {
+      "location": "HTML, list under “Repair the Breaches,” fifth item, bold heading",
+      "severity": "major",
+      "source_quote": "Joyful keepers at home speak to a generation of women who have cast off their first purpose for lesser things.",
+      "suggested_fix": "Kvinner som med glede tar seg av hjemmet, vitner overfor en generasjon kvinner som har forkastet sitt opprinnelige formål til fordel for mindreverdige ting.",
+      "translation_quote": "Glede kvinner som tar seg av hjemmet, vitner overfor en generasjon kvinner som har forkastet sitt opprinnelige formål til fordel for mindreverdige ting."
+    },
+    {
+      "location": "HTML, list under “God is Jealous for His Testimony,” fourth item, bold heading",
+      "severity": "major",
+      "source_quote": "The wall represents the God of the people who live inside the city.",
+      "suggested_fix": "Muren representerer folkets Gud, han som folket innenfor byen tilhører.",
+      "translation_quote": "Muren står for den Gud som tilhører folket som bor innenfor byen."
+    }
+  ],
+  "outcome": "quality_rejection",
+  "reason": null,
+  "stage": "review1"
+}

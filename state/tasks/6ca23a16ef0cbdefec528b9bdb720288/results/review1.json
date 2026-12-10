@@ -1,0 +1,45 @@
+{
+  "provenance": {
+    "model": "gpt-6-luna",
+    "request_id": "1475b5cd-391d-4853-9d7e-436d2dea3e5a",
+    "response_id": "chatcmpl-EtMCd7jmEO4OOzN2RXWeum2vrkQ7a",
+    "usage": {
+      "completion_tokens": 1012,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 821,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 20376,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 19273,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 21388
+    }
+  },
+  "received_at": "2026-12-10T00:31:49+00:00",
+  "result": {
+    "findings": [
+      {
+        "location": "Catatan kaki 3",
+        "severity": "minor",
+        "source_quote": "“The libertines, mystics, and militant social revolutionaries failed to crystallize into anything enduring.”",
+        "suggested_fix": "“Kaum libertarian, mistikus, dan revolusioner sosial militan gagal berkembang menjadi sesuatu yang bertahan lama.”",
+        "translation_quote": "“Kaum libertin, mistikus, dan revolusioner sosial militan gagal berkembang menjadi sesuatu yang bertahan lama.”"
+      },
+      {
+        "location": "Catatan kaki 1",
+        "severity": "minor",
+        "source_quote": "“from which he later recovered and repented from.”",
+        "suggested_fix": "“yang kemudian ia tinggalkan dan sesali.”",
+        "translation_quote": "“yang kemudian ia pulihkan dan sesali.”"
+      }
+    ],
+    "findings_complete": true,
+    "passed": true,
+    "score": 98
+  }
+}

@@ -1,0 +1,21 @@
+{
+  "findings": [
+    {
+      "location": "Paragraph 1",
+      "severity": "major",
+      "source_quote": "“adds grace to his profession of religion”",
+      "suggested_fix": "Replace “دینی پیشے” with “دینی اقرار” so the phrase conveys his profession or confession of faith rather than a religious occupation.",
+      "translation_quote": "“اس کے دینی پیشے کو کتنی دلکشی بخشتی ہے”"
+    },
+    {
+      "location": "Quoted paragraph",
+      "severity": "major",
+      "source_quote": "“there were only three or four that could be properly designated as happy families”",
+      "suggested_fix": "Replace “خوش حال خاندان” with “خوش و خرم خاندان” to preserve the sense of happy families, not prosperous families.",
+      "translation_quote": "“اُن میں سے صرف تین یا چار کو بجا طور پر خوش حال خاندان کہا جا سکتا تھا”"
+    }
+  ],
+  "outcome": "quality_rejection",
+  "reason": null,
+  "stage": "review1"
+}

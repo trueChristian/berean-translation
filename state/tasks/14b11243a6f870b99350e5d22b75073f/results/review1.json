@@ -1,0 +1,38 @@
+{
+  "provenance": {
+    "model": "gpt-6-luna",
+    "request_id": "e87e839f-ac75-4367-9f5f-94434c7cb921",
+    "response_id": "chatcmpl-EtMBxAPyiMR3uqGP8ytKFQm8ZeB7h",
+    "usage": {
+      "completion_tokens": 724,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 607,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 4950,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 3847,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 5674
+    }
+  },
+  "received_at": "2026-12-10T00:31:15+00:00",
+  "result": {
+    "findings": [
+      {
+        "location": "Paragraph 5",
+        "severity": "major",
+        "source_quote": "“...and its collapse and wreckage cannot for long be prevented.”",
+        "suggested_fix": "“...e por muito tempo já não será possível impedir seu colapso e sua ruína.”",
+        "translation_quote": "“...e por muito tempo já não será possível impedir sua ruína e seus destroços.”"
+      }
+    ],
+    "findings_complete": true,
+    "passed": false,
+    "score": 93
+  }
+}

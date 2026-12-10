@@ -1,0 +1,32 @@
+{
+  "received_at": "2026-12-10T00:31:51+00:00",
+  "response": {
+    "content": "{\"findings\":[{\"location\":\"Poem, stanza 4\",\"severity\":\"minor\",\"source_quote\":\"“That angry word when caught off guard— / An accident?”\",\"suggested_fix\":\"“اچانک غافل پا کر کہی گئی وہ غصے کی بات— / غلطی سے؟”\",\"translation_quote\":\"“جب اچانک غصے میں آ کر کوئی سخت بات کہہ بیٹھو— / حادثہ؟”\"}],\"findings_complete\":true,\"passed\":true,\"score\":98}",
+    "content_bytes": 430,
+    "content_evidence_truncated": false,
+    "content_sha256": "d4b2ea84fcc8bd97f3f53b4a1798754ced31e7a30505fa8bbc8e8646a7dc8487",
+    "finish_reason": "stop",
+    "model": "gpt-6-luna",
+    "outcome": "structured_response",
+    "provider_failure": null,
+    "usage": {
+      "completion_tokens": 540,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 418,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 2696,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 1593,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 3236
+    }
+  },
+  "review_attempts": 1,
+  "stage": "review1",
+  "translation_attempts": 1
+}

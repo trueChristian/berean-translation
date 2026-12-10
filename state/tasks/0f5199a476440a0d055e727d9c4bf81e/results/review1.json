@@ -1,0 +1,38 @@
+{
+  "provenance": {
+    "model": "gpt-6-luna",
+    "request_id": "fc506fee-7f8d-44af-9971-3b87586b5f98",
+    "response_id": "chatcmpl-EtMCKEzQa99TWMU4qv29j7bwYDrUu",
+    "usage": {
+      "completion_tokens": 647,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 512,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 2974,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 1871,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 3621
+    }
+  },
+  "received_at": "2026-12-10T00:31:13+00:00",
+  "result": {
+    "findings": [
+      {
+        "location": "Абзац 3",
+        "severity": "minor",
+        "source_quote": "“your sinful lusts, your worldly affections, and vain conversations”",
+        "suggested_fix": "Заменить «суетных речей» на «суетного образа жизни» или «пустого поведения», чтобы передать старое значение conversations — образ жизни, поведение.",
+        "translation_quote": "«от ваших греховных похотей, мирских привязанностей и суетных речей»"
+      }
+    ],
+    "findings_complete": true,
+    "passed": true,
+    "score": 98
+  }
+}

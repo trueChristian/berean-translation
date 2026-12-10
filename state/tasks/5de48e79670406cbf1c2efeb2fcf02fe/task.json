@@ -5,7 +5,6 @@
   "autonomous_recovery": false,
   "base_html_sha256": null,
   "base_metadata_sha256": null,
-  "batch": "e1282aa3143f4e5b8da86260bcce5624",
   "campaign": "auto-6d2c6dce4c5f91c1c06dcdf49200bf3063f29e1ff859831c1107407ad24eac27",
   "created_at": "2026-12-04T11:20:39+00:00",
   "events": [
@@ -28,10 +27,59 @@
         },
         "total_tokens": 6097
       }
+    },
+    {
+      "model": "gpt-6-luna",
+      "stage": "review1",
+      "usage": {
+        "completion_tokens": 1047,
+        "completion_tokens_details": {
+          "accepted_prediction_tokens": 0,
+          "audio_tokens": 0,
+          "reasoning_tokens": 661,
+          "rejected_prediction_tokens": 0
+        },
+        "prompt_tokens": 6411,
+        "prompt_tokens_details": {
+          "audio_tokens": 0,
+          "cache_write_tokens": 5308,
+          "cached_tokens": 1100
+        },
+        "total_tokens": 7458
+      }
     }
   ],
   "failure_kind": "structured_response",
-  "findings": [],
+  "findings": [
+    {
+      "location": "Paragraph 7",
+      "severity": "major",
+      "source_quote": "“a sister from church shared with us how she had been molested by a sibling in their barn”",
+      "suggested_fix": "Change “אח שלה” to “אח או אחות שלה” or “אחד מאחיה” to preserve the source’s unspecified sibling gender.",
+      "translation_quote": "“אחות מהכנסייה סיפרה לנו שאח שלה התעלל בה מינית באסם שלהם”"
+    },
+    {
+      "location": "Paragraph 10; paragraph 11",
+      "severity": "major",
+      "source_quote": "“the bloomers of years gone by”; “the girls we started in bloomers”",
+      "suggested_fix": "Replace “תחתונים ארוכים” in both places with “מכנסוני בנות” or another clear term for bloomers (loose shorts worn under a dress).",
+      "translation_quote": "“התחתונים הארוכים של פעם”; “לבנות שהרגילו ללבוש תחתונים ארוכים”"
+    },
+    {
+      "location": "Paragraph 10",
+      "severity": "minor",
+      "source_quote": "“We live in the inner city”",
+      "suggested_fix": "Use a natural Hebrew phrase for an urban inner-city area, such as “אנחנו גרים באזור מרכזי בעיר”.",
+      "translation_quote": "“אנחנו גרים בעיר הפנימית”"
+    },
+    {
+      "location": "Paragraph 11",
+      "severity": "minor",
+      "source_quote": "“Then we have learned to have an eagle’s eye over the books”",
+      "suggested_fix": "For natural Hebrew, replace “לפקוח עין נשר על הספרים” with “להשגיח היטב על הספרים”.",
+      "translation_quote": "“לפקוח עין נשר על הספרים”"
+    }
+  ],
   "id": "5de48e79670406cbf1c2efeb2fcf02fe",
   "issue_id": "53fc67f3-b7cd-4f33-a6d7-1e506a2154b0",
   "language": "heb",
@@ -120,11 +168,13 @@
     }
   },
   "protected": false,
+  "quality_score": 92,
   "rejection_reason": "Audit the full candidate against the authoritative English and substantiate each finding",
   "review_attempts": 1,
   "review_model": "gpt-6-luna",
+  "review_model_actual": "gpt-6-luna",
   "source_snapshot": "state/sources/8f0b566803262776b4ae2c20745eb651672ccf7938055915a1e7f76ae9cefe42.json",
-  "stage": "review1",
+  "stage": "correct",
   "stage_budget": {
     "initial_stage": "translate",
     "max_candidate_bytes": 120000,
@@ -138,7 +188,7 @@
     "total_reserved_usd": 0.088803,
     "version": 1
   },
-  "status": "in_batch",
+  "status": "queued",
   "translation_attempts": 1,
   "translation_key": "6a89dbe75562ac7392d5e13c43ddee9cf6e1686269248b9afbb040594f5e8bb8",
   "translation_model_actual": "gpt-6-luna"

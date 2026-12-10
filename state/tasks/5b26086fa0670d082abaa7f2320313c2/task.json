@@ -5,7 +5,6 @@
   "autonomous_recovery": false,
   "base_html_sha256": null,
   "base_metadata_sha256": null,
-  "batch": "e1282aa3143f4e5b8da86260bcce5624",
   "campaign": "auto-6d2c6dce4c5f91c1c06dcdf49200bf3063f29e1ff859831c1107407ad24eac27",
   "created_at": "2026-12-04T11:20:38+00:00",
   "events": [
@@ -28,10 +27,39 @@
         },
         "total_tokens": 5311
       }
+    },
+    {
+      "model": "gpt-6-luna",
+      "stage": "review1",
+      "usage": {
+        "completion_tokens": 1066,
+        "completion_tokens_details": {
+          "accepted_prediction_tokens": 0,
+          "audio_tokens": 0,
+          "reasoning_tokens": 891,
+          "rejected_prediction_tokens": 0
+        },
+        "prompt_tokens": 5665,
+        "prompt_tokens_details": {
+          "audio_tokens": 0,
+          "cache_write_tokens": 4562,
+          "cached_tokens": 1100
+        },
+        "total_tokens": 6731
+      }
     }
   ],
   "failure_kind": "structured_response",
-  "findings": [],
+  "findings": [
+    {
+      "location": "Paragraph beginning “Aposteln Paulus sade om de kristna”",
+      "severity": "minor",
+      "source_quote": "“The Greek term from which husbandry is translated in our common version signifies a cultivated field.”",
+      "suggested_fix": "Gör tydligare att det är den engelska översättningens ordval som avses, till exempel: ”Det grekiska ord som i den vanliga engelska översättningen återges med ’husbandry’ betyder en odlad åker.”",
+      "translation_quote": "”det grekiska uttryck som i vår vanliga översättning återges med ’odling’ betyder en odlad åker”"
+    }
+  ],
+  "finished_at": "2026-12-10T00:31:41+00:00",
   "id": "5b26086fa0670d082abaa7f2320313c2",
   "issue_id": "52c67fc6-2d91-51a3-ae55-c8134ad2ed53",
   "language": "swe",
@@ -120,9 +148,11 @@
     }
   },
   "protected": false,
+  "quality_score": 97,
   "rejection_reason": "Audit the full candidate against the authoritative English and substantiate each finding",
   "review_attempts": 1,
   "review_model": "gpt-6-luna",
+  "review_model_actual": "gpt-6-luna",
   "source_snapshot": "state/sources/89f801406dfb5a97e4a766ea2cddfc87949dbb8e48617c47d73895a9b652d1db.json",
   "stage": "review1",
   "stage_budget": {
@@ -138,7 +168,7 @@
     "total_reserved_usd": 0.0883,
     "version": 1
   },
-  "status": "in_batch",
+  "status": "complete",
   "translation_attempts": 1,
   "translation_key": "49470c63658385b17c426bcf895145789de38b728349677f08ade1c5bf5b0dd6",
   "translation_model_actual": "gpt-6-luna"

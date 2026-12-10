@@ -1,0 +1,14 @@
+{
+  "findings": [
+    {
+      "location": "마지막 부분, “So now I choose…”가 시작되는 시구",
+      "severity": "major",
+      "source_quote": "“So now I choose to waste my life for Christ to gain, this world deny.”",
+      "suggested_fix": "“그러니 이제 그리스도께서 얻으시도록 내 삶을 낭비하고, 이 세상을 부인하기로 선택합니다.”처럼 ‘내 삶을 낭비한다’는 표현을 살리고, 그리스도를 얻는 주체가 화자가 되지 않도록 고쳐 주세요.",
+      "translation_quote": "“그러니 이제 그리스도를 얻기 위해, 세상을 부인하고 내 삶을 바치기로 택합니다.”"
+    }
+  ],
+  "outcome": "quality_rejection",
+  "reason": null,
+  "stage": "review1"
+}

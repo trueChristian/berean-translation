@@ -5,7 +5,6 @@
   "autonomous_recovery": false,
   "base_html_sha256": null,
   "base_metadata_sha256": null,
-  "batch": "e1282aa3143f4e5b8da86260bcce5624",
   "campaign": "auto-6d2c6dce4c5f91c1c06dcdf49200bf3063f29e1ff859831c1107407ad24eac27",
   "created_at": "2026-12-04T11:20:39+00:00",
   "events": [
@@ -28,10 +27,39 @@
         },
         "total_tokens": 10872
       }
+    },
+    {
+      "model": "gpt-6-luna",
+      "stage": "review1",
+      "usage": {
+        "completion_tokens": 1038,
+        "completion_tokens_details": {
+          "accepted_prediction_tokens": 0,
+          "audio_tokens": 0,
+          "reasoning_tokens": 879,
+          "rejected_prediction_tokens": 0
+        },
+        "prompt_tokens": 11192,
+        "prompt_tokens_details": {
+          "audio_tokens": 0,
+          "cache_write_tokens": 10089,
+          "cached_tokens": 1100
+        },
+        "total_tokens": 12230
+      }
     }
   ],
   "failure_kind": "structured_response",
-  "findings": [],
+  "findings": [
+    {
+      "location": "Τελευταία παράγραφος",
+      "severity": "minor",
+      "source_quote": "“the strongholds of unbelief, walking by feelings, discouragement, and distractions”",
+      "suggested_fix": "«τα οχυρά της απιστίας, της πορείας με βάση τα συναισθήματα, της αποθάρρυνσης και των περισπασμών»",
+      "translation_quote": "«τα οχυρά της απιστίας, του να περπατά με βάση τα συναισθήματα, της αποθάρρυνσης και των περισπασμών»"
+    }
+  ],
+  "finished_at": "2026-12-10T00:31:09+00:00",
   "id": "05b52169d5b798dad33396e21e30a233",
   "issue_id": "53fc67f3-b7cd-4f33-a6d7-1e506a2154b0",
   "language": "ell",
@@ -120,9 +148,11 @@
     }
   },
   "protected": false,
+  "quality_score": 98,
   "rejection_reason": "Audit the full candidate against the authoritative English and substantiate each finding",
   "review_attempts": 1,
   "review_model": "gpt-6-luna",
+  "review_model_actual": "gpt-6-luna",
   "source_snapshot": "state/sources/71e5e82d5f0861c327154eeb28f75e3b2ce619cf7a979257063ef97341a8246b.json",
   "stage": "review1",
   "stage_budget": {
@@ -138,7 +168,7 @@
     "total_reserved_usd": 0.090474,
     "version": 1
   },
-  "status": "in_batch",
+  "status": "complete",
   "translation_attempts": 1,
   "translation_key": "de8820bb8e998b31a95b8ab4b724edd973e370d7912d2fd5d665d1d0aa6146d1",
   "translation_model_actual": "gpt-6-luna"

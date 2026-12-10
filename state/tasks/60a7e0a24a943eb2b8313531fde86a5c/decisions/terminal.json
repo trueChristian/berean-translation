@@ -1,0 +1,28 @@
+{
+  "findings": [
+    {
+      "location": "Opening quotation and paragraph 8, Psalm 34:7",
+      "severity": "minor",
+      "source_quote": "“The angel of the LORD encampeth round about them that fear Him”",
+      "suggested_fix": "Use a contemporary construction such as „Der Engel des HERRN lagert um diejenigen, die ihn fürchten“ in both occurrences.",
+      "translation_quote": "„Der Engel des HERRN lagert sich um die her, die ihn fürchten“"
+    },
+    {
+      "location": "Final blockquote, Deuteronomy 33:12",
+      "severity": "minor",
+      "source_quote": "“The beloved of the LORD shall dwell in safety by him.”",
+      "suggested_fix": "„Der Geliebte des HERRN wird sicher bei ihm wohnen.“",
+      "translation_quote": "„Der Liebling des HERRN wird sicher bei ihm wohnen.“"
+    },
+    {
+      "location": "Final blockquote, Jeremiah 36:26",
+      "severity": "minor",
+      "source_quote": "“The LORD hid them.”",
+      "suggested_fix": "Remove „aber“, which adds a contrast not present in the source: „Der HERR verbarg sie.“",
+      "translation_quote": "„Der HERR aber verbarg sie.“"
+    }
+  ],
+  "outcome": "complete",
+  "reason": null,
+  "stage": "terminal"
+}

@@ -1,0 +1,32 @@
+{
+  "received_at": "2026-12-10T00:31:09+00:00",
+  "response": {
+    "content": "{\"findings\":[{\"location\":\"Paragraph 2\",\"severity\":\"major\",\"source_quote\":\"“heresies, cults”\",\"suggested_fix\":\"Replace «العبادات المنحرفة» with «الطوائف المنحرفة» or another conventional Arabic term for cults, preserving the distinction from heresies.\",\"translation_quote\":\"«الهرطقات، والعبادات المنحرفة»\"},{\"location\":\"Paragraph 5, quotation citing Psalm 27:1\",\"severity\":\"major\",\"source_quote\":\"“The LORD is the strength of my life”\",\"suggested_fix\":\"Change «الرب حصن حياتي» to «الرب قوة حياتي» to preserve the printed meaning of “strength.”\",\"translation_quote\":\"«الرب حصن حياتي»\"},{\"location\":\"Paragraph 8\",\"severity\":\"minor\",\"source_quote\":\"“His burden is that no one can tell another person that they are born again except the Holy Spirit.”\",\"suggested_fix\":\"Replace «وهو يخشى ألا يستطيع أحد» with «وهو يؤكد أن أحدًا لا يستطيع» to convey Reidhead’s conviction rather than fear.\",\"translation_quote\":\"«وهو يخشى ألا يستطيع أحد أن يخبر شخصًا آخر بأنه قد وُلد ثانية، إلا الروح القدس»\"}],\"findings_complete\":true,\"passed\":false,\"score\":91}",
+    "content_bytes": 1271,
+    "content_evidence_truncated": false,
+    "content_sha256": "46335bfc82275ba54baad3fcabcb51082a6ffa9089ca23938d54eac9a1071dfd",
+    "finish_reason": "stop",
+    "model": "gpt-6-luna",
+    "outcome": "structured_response",
+    "provider_failure": null,
+    "usage": {
+      "completion_tokens": 1008,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 715,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 5360,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 4257,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 6368
+    }
+  },
+  "review_attempts": 1,
+  "stage": "review1",
+  "translation_attempts": 1
+}

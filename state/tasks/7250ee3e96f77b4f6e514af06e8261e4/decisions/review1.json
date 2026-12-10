@@ -1,0 +1,14 @@
+{
+  "findings": [
+    {
+      "location": "Paragraph beginning “Please remember us…”",
+      "severity": "major",
+      "source_quote": "Please remember us in this crucial time at the beginning of the new year.",
+      "suggested_fix": "নতুন বছরের শুরুতে এই সংকটপূর্ণ সময়ে আমাদের কথা মনে রাখবেন।",
+      "translation_quote": "নতুন বছরের শুরুতে এই সংকটপূর্ণ সময়ে আমাদের কথা মনে রেখে প্রার্থনা করবেন।"
+    }
+  ],
+  "outcome": "quality_rejection",
+  "reason": null,
+  "stage": "review1"
+}

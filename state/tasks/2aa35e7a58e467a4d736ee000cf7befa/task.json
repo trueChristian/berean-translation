@@ -5,7 +5,6 @@
   "autonomous_recovery": false,
   "base_html_sha256": null,
   "base_metadata_sha256": null,
-  "batch": "e1282aa3143f4e5b8da86260bcce5624",
   "campaign": "auto-6d2c6dce4c5f91c1c06dcdf49200bf3063f29e1ff859831c1107407ad24eac27",
   "created_at": "2026-12-04T11:20:40+00:00",
   "events": [
@@ -28,10 +27,45 @@
         },
         "total_tokens": 7749
       }
+    },
+    {
+      "model": "gpt-6-luna",
+      "stage": "review1",
+      "usage": {
+        "completion_tokens": 590,
+        "completion_tokens_details": {
+          "accepted_prediction_tokens": 0,
+          "audio_tokens": 0,
+          "reasoning_tokens": 397,
+          "rejected_prediction_tokens": 0
+        },
+        "prompt_tokens": 8103,
+        "prompt_tokens_details": {
+          "audio_tokens": 0,
+          "cache_write_tokens": 7000,
+          "cached_tokens": 1100
+        },
+        "total_tokens": 8693
+      }
     }
   ],
   "failure_kind": "structured_response",
-  "findings": [],
+  "findings": [
+    {
+      "location": "HTML paragraph beginning “कहते हैं कि दीवारें…”",
+      "severity": "major",
+      "source_quote": "“120 days of fervent prayer”",
+      "suggested_fix": "“120 दिन की प्रबल प्रार्थना”",
+      "translation_quote": "“120 दिन की fervent प्रार्थना”"
+    },
+    {
+      "location": "उसी अनुच्छेद, अगला वाक्य",
+      "severity": "major",
+      "source_quote": "“For every day of labor in the kingdom, let there be two days of fervent prayer.”",
+      "suggested_fix": "“राज्य में परिश्रम के हर दिन के लिए, दो दिन प्रबल प्रार्थना में लगाएँ।”",
+      "translation_quote": "“राज्य में परिश्रम के हर दिन के लिए, दो दिन fervent प्रार्थना में लगाएँ।”"
+    }
+  ],
   "id": "2aa35e7a58e467a4d736ee000cf7befa",
   "issue_id": "58e5607a-c1e0-472f-9c84-1527f23cc887",
   "language": "hin",
@@ -120,11 +154,13 @@
     }
   },
   "protected": false,
+  "quality_score": 93,
   "rejection_reason": "Audit the full candidate against the authoritative English and substantiate each finding",
   "review_attempts": 1,
   "review_model": "gpt-6-luna",
+  "review_model_actual": "gpt-6-luna",
   "source_snapshot": "state/sources/020c4b480b9957b36e548a63ba741f059f0d4e0513587fe848f057f782cb7554.json",
-  "stage": "review1",
+  "stage": "correct",
   "stage_budget": {
     "initial_stage": "translate",
     "max_candidate_bytes": 120000,
@@ -138,7 +174,7 @@
     "total_reserved_usd": 0.089394,
     "version": 1
   },
-  "status": "in_batch",
+  "status": "queued",
   "translation_attempts": 1,
   "translation_key": "1a695f0020f1a3f467581b26d85afd86caaaa8dc56821353ebc160f424fa6aa0",
   "translation_model_actual": "gpt-6-luna"

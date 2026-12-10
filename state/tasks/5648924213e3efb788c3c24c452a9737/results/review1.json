@@ -1,0 +1,38 @@
+{
+  "provenance": {
+    "model": "gpt-6-luna",
+    "request_id": "f64e11ed-689c-4670-a8a8-6da9bd6ba919",
+    "response_id": "chatcmpl-EtMC5cY9f0FoOCCY1oXF7yciryWQz",
+    "usage": {
+      "completion_tokens": 864,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 653,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 9713,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 8610,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 10577
+    }
+  },
+  "received_at": "2026-12-10T00:31:39+00:00",
+  "result": {
+    "findings": [
+      {
+        "location": "حوصلہ شکنی کی مشکل؛ اختتامیہ کا آخری پیراگراف",
+        "severity": "major",
+        "source_quote": "“Feelings, slothfulness, and unbelief greatly get in the way.” / “strongholds of unbelief, walking by feelings, discouragement, and distractions”",
+        "suggested_fix": "دونوں مقامات پر «بے ایمانی» کی جگہ «عدمِ ایمان» یا «بے اعتقادی» استعمال کریں، تاکہ اصل کے «unbelief» کا مفہوم برقرار رہے۔",
+        "translation_quote": "«جذبات، سستی اور بے ایمانی بہت بڑی رکاوٹ بنتے ہیں۔» / «بے ایمانی، احساسات کے مطابق چلنے، حوصلہ شکنی اور توجہ بٹانے والی چیزوں کے مضبوط قلعے»"
+      }
+    ],
+    "findings_complete": true,
+    "passed": false,
+    "score": 94
+  }
+}

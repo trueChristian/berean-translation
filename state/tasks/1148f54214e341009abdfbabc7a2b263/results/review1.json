@@ -1,0 +1,38 @@
+{
+  "provenance": {
+    "model": "gpt-6-luna",
+    "request_id": "bb515eb8-4d5c-474f-b1af-97ae402cd192",
+    "response_id": "chatcmpl-EtMCYo7QjVZDhkaQUwAOXn3l2w2CA",
+    "usage": {
+      "completion_tokens": 791,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 648,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 8293,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 7190,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 9084
+    }
+  },
+  "received_at": "2026-12-10T00:31:13+00:00",
+  "result": {
+    "findings": [
+      {
+        "location": "Paragraf 10, kalimat tentang ketepatan waktu",
+        "severity": "major",
+        "source_quote": "“It is something to have punctuality in the observance of two hours each day”",
+        "suggested_fix": "Ganti “dua waktu ibadah setiap hari” dengan “ibadah selama dua jam setiap hari” agar durasi yang disebutkan dalam sumber tetap terjaga.",
+        "translation_quote": "“Penting pula membiasakan ketepatan waktu dalam menjalankan dua waktu ibadah setiap hari”"
+      }
+    ],
+    "findings_complete": true,
+    "passed": false,
+    "score": 93
+  }
+}

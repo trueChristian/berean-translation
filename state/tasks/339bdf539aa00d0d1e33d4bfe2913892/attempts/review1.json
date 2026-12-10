@@ -1,0 +1,32 @@
+{
+  "received_at": "2026-12-10T00:31:25+00:00",
+  "response": {
+    "content": "{\"findings\":[{\"location\":\"고린도전서 7장에 관한 문단\",\"severity\":\"major\",\"source_quote\":\"“the believing parent sanctifies the children, or makes them holy.”\",\"suggested_fix\":\"“믿는 부모는 자녀를 거룩하게 합니다. 다시 말해 자녀를 거룩하게 합니다.”처럼 원문의 설명을 빠뜨리지 않도록 보완해 주세요.\",\"translation_quote\":\"“믿는 부모는 자녀를 거룩하게 합니다.”\"},{\"location\":\"“어린 시절의 훈련” 절, 거리에서 노는 아이들을 언급하는 문단\",\"severity\":\"major\",\"source_quote\":\"“a companion of fools shall be destroyed.”\",\"suggested_fix\":\"“미련한 자들과 어울리는 사람은 망하리라”처럼 ‘멸망할 것’이라는 원문의 의미를 살려 주세요.\",\"translation_quote\":\"“미련한 자의 친구는 해를 입으리라”\"}],\"findings_complete\":true,\"passed\":false,\"score\":92}",
+    "content_bytes": 912,
+    "content_evidence_truncated": false,
+    "content_sha256": "4986f749561f8c5fbdf4702ca2e1700ee3219f34ed30f019f8a89b1ec0cb424e",
+    "finish_reason": "stop",
+    "model": "gpt-6-luna",
+    "outcome": "structured_response",
+    "provider_failure": null,
+    "usage": {
+      "completion_tokens": 1147,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 906,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 13368,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 12265,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 14515
+    }
+  },
+  "review_attempts": 1,
+  "stage": "review1",
+  "translation_attempts": 1
+}

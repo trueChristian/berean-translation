@@ -1,0 +1,38 @@
+{
+  "provenance": {
+    "model": "gpt-6-luna",
+    "request_id": "5b8db2e9-71c1-47ea-888c-5b3867eef817",
+    "response_id": "chatcmpl-EtMCs8iPkXJH1c1UXahCHTQXwTNBG",
+    "usage": {
+      "completion_tokens": 842,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 688,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 10053,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 8950,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 10895
+    }
+  },
+  "received_at": "2026-12-10T00:31:24+00:00",
+  "result": {
+    "findings": [
+      {
+        "location": "Paragraph beginning «Υπήρχε ξηρασία σ’ εκείνη την περιοχή»",
+        "severity": "major",
+        "source_quote": "“It tells us that Elisha was a man of like-passion”",
+        "suggested_fix": "Αντικαταστήστε «ο Ηλίας» με «ο Ελισσαιέ», ώστε να αποδοθεί το όνομα όπως είναι τυπωμένο στην πηγή.",
+        "translation_quote": "«Μας λέει ότι ο Ηλίας ήταν άνθρωπος με τα ίδια πάθη με εμάς»"
+      }
+    ],
+    "findings_complete": true,
+    "passed": false,
+    "score": 94
+  }
+}

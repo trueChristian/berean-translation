@@ -1,0 +1,38 @@
+{
+  "provenance": {
+    "model": "gpt-6-luna",
+    "request_id": "63b938cd-a4bc-4e9e-8c4d-a9e793ac4552",
+    "response_id": "chatcmpl-EtMCtMMC5lfq52zSukSw7yLUlQ1kw",
+    "usage": {
+      "completion_tokens": 94,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 0,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 2277,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 1174,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 2371
+    }
+  },
+  "received_at": "2026-12-10T00:31:54+00:00",
+  "result": {
+    "findings": [
+      {
+        "location": "HTML, paragraf 6",
+        "severity": "major",
+        "source_quote": "your brother or sister have his or her needs met",
+        "suggested_fix": "Ketika Anda dapat melihat kebutuhan saudara laki-laki atau perempuan Anda terpenuhi",
+        "translation_quote": "melihat saudara laki-laki atau perempuan Anda memenuhi kebutuhannya"
+      }
+    ],
+    "findings_complete": true,
+    "passed": false,
+    "score": 92
+  }
+}

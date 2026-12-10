@@ -1,0 +1,32 @@
+{
+  "received_at": "2026-12-10T00:31:59+00:00",
+  "response": {
+    "content": "{\"findings\":[{\"location\":\"HTML, paragraph 2\",\"severity\":\"minor\",\"source_quote\":\"“on 25th September 1805”\",\"suggested_fix\":\"Change “25th September” to “25 September” to use standard Indonesian date formatting.\",\"translation_quote\":\"“pada 25th September 1805”\"},{\"location\":\"HTML, paragraph beginning “Tidak lama setelah ia menetap di Bristol”\",\"severity\":\"minor\",\"source_quote\":\"“for aiding in Day School, Sunday School, Mission and Bible work”\",\"suggested_fix\":\"Render “Bible work” as “pekerjaan Alkitab” or another natural Indonesian equivalent, rather than “Alkitab” alone.\",\"translation_quote\":\"“guna membantu pekerjaan sekolah harian, sekolah Minggu, misi, dan Alkitab”\"}],\"findings_complete\":true,\"passed\":true,\"score\":98}",
+    "content_bytes": 767,
+    "content_evidence_truncated": false,
+    "content_sha256": "131665e521abd186fd4430b2b8a61a46acaf1634deb1b91de962d386ee558f2b",
+    "finish_reason": "stop",
+    "model": "gpt-6-luna",
+    "outcome": "structured_response",
+    "provider_failure": null,
+    "usage": {
+      "completion_tokens": 1135,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 936,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 20469,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 19366,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 21604
+    }
+  },
+  "review_attempts": 1,
+  "stage": "review1",
+  "translation_attempts": 1
+}

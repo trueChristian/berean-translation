@@ -1,0 +1,38 @@
+{
+  "provenance": {
+    "model": "gpt-6-luna",
+    "request_id": "05fc360e-961c-4cc9-8884-6fcd04f93942",
+    "response_id": "chatcmpl-EtMCKnduwgjPppyGAYS7d41ReC1fM",
+    "usage": {
+      "completion_tokens": 515,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 389,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 3694,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 2591,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 4209
+    }
+  },
+  "received_at": "2026-12-10T00:31:38+00:00",
+  "result": {
+    "findings": [
+      {
+        "location": "Dernier paragraphe, citation de Daniel 12:3",
+        "severity": "major",
+        "source_quote": "“they that turn many to righteousness”",
+        "suggested_fix": "Remplacer « ceux qui auront enseigné la justice à la multitude » par « ceux qui auront amené beaucoup de gens à la justice » pour préserver l’idée de conduire de nombreuses personnes à la justice.",
+        "translation_quote": "« ceux qui auront enseigné la justice à la multitude »"
+      }
+    ],
+    "findings_complete": true,
+    "passed": false,
+    "score": 93
+  }
+}

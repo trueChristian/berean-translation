@@ -1,0 +1,45 @@
+{
+  "provenance": {
+    "model": "gpt-6-luna",
+    "request_id": "028b18a9-a339-45eb-9697-8e56526dae3d",
+    "response_id": "chatcmpl-EtMDI24aeFku6OOrAwfSdUyZDug3x",
+    "usage": {
+      "completion_tokens": 1066,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 731,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 8331,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 7228,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 9397
+    }
+  },
+  "received_at": "2026-12-10T00:31:42+00:00",
+  "result": {
+    "findings": [
+      {
+        "location": "Final paragraph, closing quotation",
+        "severity": "major",
+        "source_quote": "“We will not hide them from their children, showing to the generations to come the praises of the Lord...”",
+        "suggested_fix": "Replace ״לא נכחד מבניהם, נספר לדור אחרון תהילות יהוה ועוזו, ונפלאותיו אשר עשה״ with ״לא נסתיר זאת מבניהם; נספר לדור הבא על תהילות יהוה, על עוזו ועל נפלאותיו אשר עשה״.",
+        "translation_quote": "״לא נכחד מבניהם, נספר לדור אחרון תהילות יהוה ועוזו, ונפלאותיו אשר עשה״"
+      },
+      {
+        "location": "Paragraph beginning ״בחינוך הצעירים״, sentence on punctuality",
+        "severity": "minor",
+        "source_quote": "“It is something to have punctuality in the observance of two hours each day, enforced from the very dawn of life.”",
+        "suggested_fix": "Replace ״יש ערך גם להקפדה על זמנים קבועים לשעתיים מדי יום, הנלמדת משחר החיים״ with ״יש ערך גם להקפדה על שתי שעות קבועות בכל יום, הנלמדת משחר החיים״.",
+        "translation_quote": "״יש ערך גם להקפדה על זמנים קבועים לשעתיים מדי יום, הנלמדת משחר החיים״"
+      }
+    ],
+    "findings_complete": true,
+    "passed": false,
+    "score": 92
+  }
+}

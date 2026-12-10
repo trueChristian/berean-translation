@@ -1,0 +1,45 @@
+{
+  "provenance": {
+    "model": "gpt-6-luna",
+    "request_id": "2d2f348e-98b3-4af9-ba3e-fd6307b549fd",
+    "response_id": "chatcmpl-EtMBygAXZf1Ce9zM6KVSbOoNY9idx",
+    "usage": {
+      "completion_tokens": 590,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 397,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 8103,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 7000,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 8693
+    }
+  },
+  "received_at": "2026-12-10T00:31:23+00:00",
+  "result": {
+    "findings": [
+      {
+        "location": "HTML paragraph beginning “कहते हैं कि दीवारें…”",
+        "severity": "major",
+        "source_quote": "“120 days of fervent prayer”",
+        "suggested_fix": "“120 दिन की प्रबल प्रार्थना”",
+        "translation_quote": "“120 दिन की fervent प्रार्थना”"
+      },
+      {
+        "location": "उसी अनुच्छेद, अगला वाक्य",
+        "severity": "major",
+        "source_quote": "“For every day of labor in the kingdom, let there be two days of fervent prayer.”",
+        "suggested_fix": "“राज्य में परिश्रम के हर दिन के लिए, दो दिन प्रबल प्रार्थना में लगाएँ।”",
+        "translation_quote": "“राज्य में परिश्रम के हर दिन के लिए, दो दिन fervent प्रार्थना में लगाएँ।”"
+      }
+    ],
+    "findings_complete": true,
+    "passed": false,
+    "score": 93
+  }
+}

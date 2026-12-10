@@ -1,0 +1,32 @@
+{
+  "received_at": "2026-12-10T00:31:20+00:00",
+  "response": {
+    "content": "{\"findings\":[{\"location\":\"Paragraph 6\",\"severity\":\"major\",\"source_quote\":\"The filial affections are moulded by Family-Worship.\",\"suggested_fix\":\"Replace “সন্তানের পিতৃমাতৃস্নেহকে গড়ে তোলে” with “সন্তানের পিতামাতার প্রতি স্নেহকে গড়ে তোলে” so the direction of the affection is preserved.\",\"translation_quote\":\"পারিবারিক উপাসনা সন্তানের পিতৃমাতৃস্নেহকে গড়ে তোলে।\"},{\"location\":\"Paragraph 5\",\"severity\":\"minor\",\"source_quote\":\"convictions deepened\",\"suggested_fix\":\"Replace “বিশ্বাস আরও গভীর হবে” with “ধর্মীয় প্রত্যয় আরও দৃঢ় হবে” to preserve the distinction between deepened convictions and faith itself.\",\"translation_quote\":\"বিশ্বাস আরও গভীর হবে\"}],\"findings_complete\":true,\"passed\":false,\"score\":93}",
+    "content_bytes": 1069,
+    "content_evidence_truncated": false,
+    "content_sha256": "a1f1e83aa11ead72c30010cea55d9a958e8c9c490657328f64b30c4b4a25dd07",
+    "finish_reason": "stop",
+    "model": "gpt-6-luna",
+    "outcome": "structured_response",
+    "provider_failure": null,
+    "usage": {
+      "completion_tokens": 1050,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 838,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 9027,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 7924,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 10077
+    }
+  },
+  "review_attempts": 1,
+  "stage": "review1",
+  "translation_attempts": 1
+}

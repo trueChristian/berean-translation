@@ -1,0 +1,32 @@
+{
+  "received_at": "2026-12-10T00:31:16+00:00",
+  "response": {
+    "content": "{\"findings\":[{\"location\":\"HTML, opening paragraph\",\"severity\":\"minor\",\"source_quote\":\"“challenge you through the unique perspective that we have”\",\"suggested_fix\":\"Replace “আপনাদের চ্যালেঞ্জের মুখে পড়তে হয়” with “আমাদের অনন্য দৃষ্টিভঙ্গির মাধ্যমে আপনাদের চ্যালেঞ্জ জানায়” to convey that the perspective challenges readers.\",\"translation_quote\":\"“আর এমন এক জনগোষ্ঠীর মধ্যে বাস ও পরিচর্যা করার অনন্য দৃষ্টিভঙ্গির মাধ্যমে আপনাদের চ্যালেঞ্জের মুখে পড়তে হয়”\"}],\"findings_complete\":true,\"passed\":true,\"score\":98}",
+    "content_bytes": 873,
+    "content_evidence_truncated": false,
+    "content_sha256": "3f3c303b1ba784506c7ded66658ad38ecc1a9a89420dba89e1f7d6afe1fe0498",
+    "finish_reason": "stop",
+    "model": "gpt-6-luna",
+    "outcome": "structured_response",
+    "provider_failure": null,
+    "usage": {
+      "completion_tokens": 992,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 838,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 12151,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 11048,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 13143
+    }
+  },
+  "review_attempts": 1,
+  "stage": "review1",
+  "translation_attempts": 1
+}

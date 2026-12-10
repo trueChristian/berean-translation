@@ -1,0 +1,32 @@
+{
+  "received_at": "2026-12-10T00:31:43+00:00",
+  "response": {
+    "content": "{\"findings\":[{\"location\":\"Título da seção “The Planter”\",\"severity\":\"minor\",\"source_quote\":\"The Planter\",\"suggested_fix\":\"O Plantador\",\"translation_quote\":\"O semeador\"},{\"location\":\"Citação final, primeira frase\",\"severity\":\"minor\",\"source_quote\":\"no artist-worker\",\"suggested_fix\":\"nenhum artista-artesão\",\"translation_quote\":\"nenhum artista\"}],\"findings_complete\":true,\"passed\":true,\"score\":98}",
+    "content_bytes": 406,
+    "content_evidence_truncated": false,
+    "content_sha256": "aa1d44fb266956d3f94a75263948d69924ef7596a8f2f307d97cf4330efa4961",
+    "finish_reason": "stop",
+    "model": "gpt-6-luna",
+    "outcome": "structured_response",
+    "provider_failure": null,
+    "usage": {
+      "completion_tokens": 770,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 655,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 6389,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 5286,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 7159
+    }
+  },
+  "review_attempts": 1,
+  "stage": "review1",
+  "translation_attempts": 1
+}

@@ -1,0 +1,32 @@
+{
+  "received_at": "2026-12-10T00:31:37+00:00",
+  "response": {
+    "content": "{\"findings\":[{\"location\":\"Poem, stanza 4, line 1\",\"severity\":\"major\",\"source_quote\":\"“That angry word when caught off guard—”\",\"suggested_fix\":\"Replace “Ule usemi wa hasira ulionukia ghafla—” with “Neno lile la hasira ulilolitamka bila kutarajia—”\",\"translation_quote\":\"“Ule usemi wa hasira ulionukia ghafla—”\"}],\"findings_complete\":true,\"passed\":false,\"score\":93}",
+    "content_bytes": 388,
+    "content_evidence_truncated": false,
+    "content_sha256": "026d5db325a67d1b0e811efbe6485918c3450ecea89803bf3a175e8daf9d2336",
+    "finish_reason": "stop",
+    "model": "gpt-6-luna",
+    "outcome": "structured_response",
+    "provider_failure": null,
+    "usage": {
+      "completion_tokens": 604,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 478,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 2608,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 1505,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 3212
+    }
+  },
+  "review_attempts": 1,
+  "stage": "review1",
+  "translation_attempts": 1
+}

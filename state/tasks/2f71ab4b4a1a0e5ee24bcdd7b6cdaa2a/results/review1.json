@@ -1,0 +1,45 @@
+{
+  "provenance": {
+    "model": "gpt-6-luna",
+    "request_id": "4ad2bf22-cb25-4e0d-ba56-6a7c96aa77a9",
+    "response_id": "chatcmpl-EtMCKIGPj9W6HIz712PFx3Qw4IpPx",
+    "usage": {
+      "completion_tokens": 872,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 626,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 5833,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 4730,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 6705
+    }
+  },
+  "received_at": "2026-12-10T00:31:25+00:00",
+  "result": {
+    "findings": [
+      {
+        "location": "First article paragraph, sentence beginning “Η θρησκευτική πόρνη…”",
+        "severity": "major",
+        "source_quote": "“The one world religious whore of Revelations is emerging quickly.”",
+        "suggested_fix": "«Η παγκόσμια θρησκευτική πόρνη της Αποκάλυψης αναδύεται γρήγορα.»",
+        "translation_quote": "“Η θρησκευτική πόρνη της μίας παγκόσμιας τάξης, όπως περιγράφεται στην Αποκάλυψη, αναδύεται γρήγορα.”"
+      },
+      {
+        "location": "Paragraph beginning “Επίσημη ανακοίνωση που εξέδωσε το συνέδριο…”",
+        "severity": "major",
+        "source_quote": "“No one religion can irradiate another,” it said",
+        "suggested_fix": "«Καμία θρησκεία δεν μπορεί να φωτίσει μια άλλη», ανέφερε",
+        "translation_quote": "«Καμία θρησκεία δεν μπορεί να εκμηδενίσει μια άλλη», ανέφερε"
+      }
+    ],
+    "findings_complete": true,
+    "passed": false,
+    "score": 90
+  }
+}

@@ -1,0 +1,21 @@
+{
+  "findings": [
+    {
+      "location": "Paragraf 3",
+      "severity": "minor",
+      "source_quote": "Gold is poured into the furnace",
+      "suggested_fix": "Ganti “Emas dimasukkan ke dalam tungku” dengan “Emas dituangkan ke dalam tungku”.",
+      "translation_quote": "Emas dimasukkan ke dalam tungku"
+    },
+    {
+      "location": "Paragraf 3",
+      "severity": "minor",
+      "source_quote": "Corn is threshed because it is corn",
+      "suggested_fix": "Ganti “Gandum ditampi karena itu gandum” dengan “Gandum diirik karena itu gandum”.",
+      "translation_quote": "Gandum ditampi karena itu gandum"
+    }
+  ],
+  "outcome": "quality_pass",
+  "reason": null,
+  "stage": "review1"
+}

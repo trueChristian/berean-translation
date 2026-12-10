@@ -1,0 +1,52 @@
+{
+  "provenance": {
+    "model": "gpt-6-luna",
+    "request_id": "8fd76340-33a1-4f1b-bdb4-b953e59bc483",
+    "response_id": "chatcmpl-EtMDpsGGBks4iobUyrTTtC0BMk3lf",
+    "usage": {
+      "completion_tokens": 691,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 477,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 4252,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 3149,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 4943
+    }
+  },
+  "received_at": "2026-12-10T00:31:54+00:00",
+  "result": {
+    "findings": [
+      {
+        "location": "HTML, paragraph beginning “Wakitamani kuwa katika mapenzi ya Mungu”",
+        "severity": "major",
+        "source_quote": "They no longer fit in the mainstream church",
+        "suggested_fix": "Hawakuweza tena kujipatanisha na kanisa la kawaida",
+        "translation_quote": "Hawakufaa tena katika kanisa kuu la kawaida"
+      },
+      {
+        "location": "HTML, paragraph beginning “Hilo lilitutimizia”",
+        "severity": "major",
+        "source_quote": "That was enough for us.",
+        "suggested_fix": "Hilo lilitutosha.",
+        "translation_quote": "Hilo lilitutimizia."
+      },
+      {
+        "location": "HTML, final paragraph before the last image",
+        "severity": "minor",
+        "source_quote": "many folk have come and quite a few have left",
+        "suggested_fix": "watu wengi wamekuja na wengi kiasi wameondoka",
+        "translation_quote": "watu wengi wamekuja na wengi kadhaa wameondoka"
+      }
+    ],
+    "findings_complete": true,
+    "passed": false,
+    "score": 92
+  }
+}

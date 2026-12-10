@@ -1,0 +1,21 @@
+{
+  "findings": [
+    {
+      "location": "HTML, parágrafo 3, citação de John Wesley",
+      "severity": "major",
+      "source_quote": "“I am with a church whose conversation is in heaven”",
+      "suggested_fix": "“Estou com uma igreja cuja conduta está nos céus”",
+      "translation_quote": "“Estou com uma igreja cuja conversação está no céu”"
+    },
+    {
+      "location": "HTML, parágrafo 5",
+      "severity": "major",
+      "source_quote": "“Such preaching of the claim that Christ has on us”",
+      "suggested_fix": "“Uma pregação que proclame a reivindicação de Cristo sobre nós”",
+      "translation_quote": "“Uma pregação que reivindique aquilo que Cristo tem direito de esperar de nós”"
+    }
+  ],
+  "outcome": "quality_rejection",
+  "reason": null,
+  "stage": "review1"
+}

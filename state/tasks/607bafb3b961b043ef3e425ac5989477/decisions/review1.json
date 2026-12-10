@@ -1,0 +1,21 @@
+{
+  "findings": [
+    {
+      "location": "Título da seção “The Planter”",
+      "severity": "minor",
+      "source_quote": "The Planter",
+      "suggested_fix": "O Plantador",
+      "translation_quote": "O semeador"
+    },
+    {
+      "location": "Citação final, primeira frase",
+      "severity": "minor",
+      "source_quote": "no artist-worker",
+      "suggested_fix": "nenhum artista-artesão",
+      "translation_quote": "nenhum artista"
+    }
+  ],
+  "outcome": "quality_pass",
+  "reason": null,
+  "stage": "review1"
+}

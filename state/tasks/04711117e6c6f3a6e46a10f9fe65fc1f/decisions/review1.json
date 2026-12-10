@@ -1,0 +1,21 @@
+{
+  "findings": [
+    {
+      "location": "Opening paragraph",
+      "severity": "minor",
+      "source_quote": "“a thing of beauty or baseness”",
+      "suggested_fix": "« une œuvre de beauté ou de bassesse »",
+      "translation_quote": "« une œuvre de beauté ou de laideur »"
+    },
+    {
+      "location": "Heading before the poem beginning “One man ploughed an open field”",
+      "severity": "minor",
+      "source_quote": "“The Planter”",
+      "suggested_fix": "« Le planteur »",
+      "translation_quote": "« Le semeur »"
+    }
+  ],
+  "outcome": "quality_pass",
+  "reason": null,
+  "stage": "review1"
+}

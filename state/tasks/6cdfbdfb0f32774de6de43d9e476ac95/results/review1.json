@@ -1,0 +1,38 @@
+{
+  "provenance": {
+    "model": "gpt-6-luna",
+    "request_id": "dae07477-598c-4c01-8478-25978471dc23",
+    "response_id": "chatcmpl-EtMCN1xDbRGpKzEaJUmKNgXXU5HmT",
+    "usage": {
+      "completion_tokens": 644,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 512,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 4913,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 3810,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 5557
+    }
+  },
+  "received_at": "2026-12-10T00:31:49+00:00",
+  "result": {
+    "findings": [
+      {
+        "location": "Paragraph 1",
+        "severity": "minor",
+        "source_quote": "Paul too prayed to God three times, and ceased praying after he was given God’s word.",
+        "suggested_fix": "גם פאולוס התפלל לאלוהים שלוש פעמים, והפסיק להתפלל לאחר שקיבל את דבר אלוהים.",
+        "translation_quote": "גם פאולוס התפלל לאלוהים שלוש פעמים, והפסיק להתפלל לאחר שניתנה לו דברו של אלוהים."
+      }
+    ],
+    "findings_complete": true,
+    "passed": true,
+    "score": 97
+  }
+}

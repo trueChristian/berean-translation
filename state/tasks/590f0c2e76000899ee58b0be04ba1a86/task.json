@@ -5,7 +5,6 @@
   "autonomous_recovery": false,
   "base_html_sha256": null,
   "base_metadata_sha256": null,
-  "batch": "e1282aa3143f4e5b8da86260bcce5624",
   "campaign": "auto-6d2c6dce4c5f91c1c06dcdf49200bf3063f29e1ff859831c1107407ad24eac27",
   "created_at": "2026-12-04T11:20:39+00:00",
   "events": [
@@ -28,10 +27,45 @@
         },
         "total_tokens": 4740
       }
+    },
+    {
+      "model": "gpt-6-luna",
+      "stage": "review1",
+      "usage": {
+        "completion_tokens": 745,
+        "completion_tokens_details": {
+          "accepted_prediction_tokens": 0,
+          "audio_tokens": 0,
+          "reasoning_tokens": 455,
+          "rejected_prediction_tokens": 0
+        },
+        "prompt_tokens": 5094,
+        "prompt_tokens_details": {
+          "audio_tokens": 0,
+          "cache_write_tokens": 3991,
+          "cached_tokens": 1100
+        },
+        "total_tokens": 5839
+      }
     }
   ],
   "failure_kind": "structured_response",
-  "findings": [],
+  "findings": [
+    {
+      "location": "Michigan letter, opening paragraph and prayer paragraph",
+      "severity": "major",
+      "source_quote": "“praying for revival”; “that God would start His reviving work in our own hearts & lives”",
+      "suggested_fix": "दोनों जगह “पुनरुत्थान” के स्थान पर “आत्मिक जागृति” या संदर्भानुसार “आत्मिक नवीनीकरण” करें; उदाहरण: “हमें आत्मिक जागृति के लिए प्रार्थना करते हुए घर वापस लाए” और “अपना आत्मिक जागृति का कार्य आरंभ करें।”",
+      "translation_quote": "“वे हमें पुनरुत्थान के लिए प्रार्थना करते हुए घर वापस लाए”; “अपना पुनरुत्थानकारी कार्य आरंभ करें”"
+    },
+    {
+      "location": "Michigan letter, final paragraph",
+      "severity": "major",
+      "source_quote": "“We bless His Name for breaking us & molding & transforming us into His likeness.”",
+      "suggested_fix": "“हम उसके नाम की स्तुति करते हैं कि उसने हमें तोड़कर, अपने स्वरूप में ढाला और रूपांतरित किया।”",
+      "translation_quote": "“हम अपने नाम की स्तुति करते हैं कि उन्होंने हमें तोड़कर अपने स्वरूप में ढाला और रूपांतरित किया।”"
+    }
+  ],
   "id": "590f0c2e76000899ee58b0be04ba1a86",
   "issue_id": "535e096a-7dbd-4c94-9d0b-76b121c8bed1",
   "language": "hin",
@@ -120,11 +154,13 @@
     }
   },
   "protected": false,
+  "quality_score": 88,
   "rejection_reason": "Audit the full candidate against the authoritative English and substantiate each finding",
   "review_attempts": 1,
   "review_model": "gpt-6-luna",
+  "review_model_actual": "gpt-6-luna",
   "source_snapshot": "state/sources/885e2a88177a8fd11f602aaaf7c64b5b874f60077e07b8fed3fd953410824bad.json",
-  "stage": "review1",
+  "stage": "correct",
   "stage_budget": {
     "initial_stage": "translate",
     "max_candidate_bytes": 120000,
@@ -138,7 +174,7 @@
     "total_reserved_usd": 0.087665,
     "version": 1
   },
-  "status": "in_batch",
+  "status": "queued",
   "translation_attempts": 1,
   "translation_key": "3d387c69dcc8afbb21ccab49ccee09dcf963f53ed2bd5ae63bfbcc6187e59021",
   "translation_model_actual": "gpt-6-luna"

@@ -1,0 +1,32 @@
+{
+  "received_at": "2026-12-10T00:31:41+00:00",
+  "response": {
+    "content": "{\"findings\":[{\"location\":\"HTML, first paragraph\",\"severity\":\"minor\",\"source_quote\":\"“in solemn triumph and at leisure”\",\"suggested_fix\":\"Replace “গম্ভীর বিজয়ে এবং অবকাশে” with a more natural phrase such as “গম্ভীর বিজয়ভাব নিয়ে, ধীরেসুস্থে” to convey a calm, unhurried triumph.\",\"translation_quote\":\"“গম্ভীর বিজয়ে এবং অবকাশে”\"}],\"findings_complete\":true,\"passed\":true,\"score\":97}",
+    "content_bytes": 540,
+    "content_evidence_truncated": false,
+    "content_sha256": "85eb86d871439718a40d3fd5b4442f13f613862b1860e70f4a98d3a472313561",
+    "finish_reason": "stop",
+    "model": "gpt-6-luna",
+    "outcome": "structured_response",
+    "provider_failure": null,
+    "usage": {
+      "completion_tokens": 528,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 408,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 2402,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 1299,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 2930
+    }
+  },
+  "review_attempts": 1,
+  "stage": "review1",
+  "translation_attempts": 1
+}

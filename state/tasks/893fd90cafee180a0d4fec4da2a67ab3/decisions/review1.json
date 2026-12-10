@@ -1,0 +1,21 @@
+{
+  "findings": [
+    {
+      "location": "پہلا پیراگراف، تصویرِ جنگِ یونین کے مقصد کی وضاحت",
+      "severity": "minor",
+      "source_quote": "the cause of the Union appealed to the youthful Moody very strongly",
+      "suggested_fix": "اتحاد کی فوج کے مقصد نے نوجوان موڈی کو بہت زیادہ متاثر کیا",
+      "translation_quote": "اتحاد کا مقصد نوجوان موڈی کو بہت زیادہ اپیل کرتا تھا"
+    },
+    {
+      "location": "واعظ کے اقتباس میں، تخت پر ساتھ بیٹھنے کا وعدہ",
+      "severity": "minor",
+      "source_quote": "Yes, I will give him to sit with me on my throne.",
+      "suggested_fix": "ہاں، میں اُسے اپنے تخت پر اپنے ساتھ بٹھاؤں گا۔",
+      "translation_quote": "ہاں، میں اُسے اپنے تخت پر میرے ساتھ بیٹھنے کا موقع دوں گا۔"
+    }
+  ],
+  "outcome": "quality_pass",
+  "reason": null,
+  "stage": "review1"
+}

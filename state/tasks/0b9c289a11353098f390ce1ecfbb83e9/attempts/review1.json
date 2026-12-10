@@ -1,0 +1,32 @@
+{
+  "received_at": "2026-12-10T00:31:12+00:00",
+  "response": {
+    "content": "{\"findings\":[{\"location\":\"HTML, Conclusion, journal entry dated 4 August 1806\",\"severity\":\"major\",\"source_quote\":\"“I seem determined, if I must perish, to perish at His feet; but perhaps I was deceived.”\",\"suggested_fix\":\"Replace with « Je semble déterminé, s’il me faut périr, à périr à ses pieds ; mais peut-être ai-je été trompé. »\",\"translation_quote\":\"« Il me semble déterminé, si je dois périr, à périr à ses pieds ; mais peut-être ai-je été trompé. »\"},{\"location\":\"HTML, Conclusion, journal entry dated 4 August 1806\",\"severity\":\"major\",\"source_quote\":\"“plead earnestly for mercy, not for my own sake, but for His.”\",\"suggested_fix\":\"Replace « non pour moi-même, mais pour lui » with « non pour mon propre mérite, mais à cause de lui » (or another clear rendering of pleading for mercy for Jesus’ sake).\",\"translation_quote\":\"« implorer avec ferveur sa miséricorde, non pour moi-même, mais pour lui »\"}],\"findings_complete\":true,\"passed\":false,\"score\":92}",
+    "content_bytes": 1010,
+    "content_evidence_truncated": false,
+    "content_sha256": "dd51423879cbaebfe7a51e7444f27599a575c57f796b8911092a5ea5bfb725d8",
+    "finish_reason": "stop",
+    "model": "gpt-6-luna",
+    "outcome": "structured_response",
+    "provider_failure": null,
+    "usage": {
+      "completion_tokens": 927,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 659,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 9037,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 7934,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 9964
+    }
+  },
+  "review_attempts": 1,
+  "stage": "review1",
+  "translation_attempts": 1
+}

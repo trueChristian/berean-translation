@@ -1,0 +1,52 @@
+{
+  "provenance": {
+    "model": "gpt-6-luna",
+    "request_id": "9953f2db-a3f4-4b80-b648-6f286b3634fb",
+    "response_id": "chatcmpl-EtMCxYNqBagenxruAj828YUydarhl",
+    "usage": {
+      "completion_tokens": 954,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 653,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 7247,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 6144,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 8201
+    }
+  },
+  "received_at": "2026-12-10T00:31:38+00:00",
+  "result": {
+    "findings": [
+      {
+        "location": "Introductory testimony",
+        "severity": "major",
+        "source_quote": "“Fifteen minutes before this dear old lady passes on into eternity”",
+        "suggested_fix": "“इस प्यारी वृद्ध महिला के अनंतकाल में चले जाने से केवल पंद्रह मिनट पहले”",
+        "translation_quote": "“इस प्यारी वृद्ध महिला के अनंत जीवन में प्रवेश करने से केवल पंद्रह मिनट पहले”"
+      },
+      {
+        "location": "Paragraph beginning “Nights were long”",
+        "severity": "major",
+        "source_quote": "“I was allowed to read scripture at her bedside.”",
+        "suggested_fix": "“मुझे उसके बिस्तर के पास बाइबल पढ़ने की अनुमति मिली।”",
+        "translation_quote": "“मुझे उसके बिस्तर के पास धर्मशास्त्र पढ़ने की अनुमति मिली।”"
+      },
+      {
+        "location": "Paragraph beginning “Never before had I considered”",
+        "severity": "major",
+        "source_quote": "“Dorothy and I walked through Roman’s road together, yet no decision was made.”",
+        "suggested_fix": "“डोरोथी और मैंने साथ-साथ रोमियों की पुस्तक में बताए उद्धार के मार्ग को समझा, फिर भी उसने कोई निर्णय नहीं लिया।”",
+        "translation_quote": "“डोरोथी और मैंने साथ-साथ रोमियों की सड़क पर यात्रा की, फिर भी उसने कोई निर्णय नहीं लिया।”"
+      }
+    ],
+    "findings_complete": true,
+    "passed": false,
+    "score": 91
+  }
+}

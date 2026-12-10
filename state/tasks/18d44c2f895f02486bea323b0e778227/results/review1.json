@@ -1,0 +1,45 @@
+{
+  "provenance": {
+    "model": "gpt-6-luna",
+    "request_id": "2a06885c-e344-4a89-a3d8-6c0df39adc3d",
+    "response_id": "chatcmpl-EtMC2Pkt2tXsjBlxB8MIvGDW7XPNd",
+    "usage": {
+      "completion_tokens": 608,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 455,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 2600,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 1497,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 3208
+    }
+  },
+  "received_at": "2026-12-10T00:31:17+00:00",
+  "result": {
+    "findings": [
+      {
+        "location": "subtitle",
+        "severity": "minor",
+        "source_quote": "In The conversion of preacher T. DeWitt Talmage.",
+        "suggested_fix": "Na conversão do pregador T. DeWitt Talmage.",
+        "translation_quote": "Em A conversão do pregador T. DeWitt Talmage."
+      },
+      {
+        "location": "HTML, penúltimo parágrafo",
+        "severity": "minor",
+        "source_quote": "until every child in the five homes was saved.",
+        "suggested_fix": "até que cada criança dos cinco lares fosse salva.",
+        "translation_quote": "até que cada criança das cinco famílias fosse salva."
+      }
+    ],
+    "findings_complete": true,
+    "passed": true,
+    "score": 98
+  }
+}

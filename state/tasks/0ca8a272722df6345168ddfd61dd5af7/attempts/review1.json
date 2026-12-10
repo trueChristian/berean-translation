@@ -1,0 +1,32 @@
+{
+  "received_at": "2026-12-10T00:31:12+00:00",
+  "response": {
+    "content": "{\"findings\":[{\"location\":\"Paragraf 3\",\"severity\":\"minor\",\"source_quote\":\"Gold is poured into the furnace\",\"suggested_fix\":\"Ganti “Emas dimasukkan ke dalam tungku” dengan “Emas dituangkan ke dalam tungku”.\",\"translation_quote\":\"Emas dimasukkan ke dalam tungku\"},{\"location\":\"Paragraf 3\",\"severity\":\"minor\",\"source_quote\":\"Corn is threshed because it is corn\",\"suggested_fix\":\"Ganti “Gandum ditampi karena itu gandum” dengan “Gandum diirik karena itu gandum”.\",\"translation_quote\":\"Gandum ditampi karena itu gandum\"}],\"findings_complete\":true,\"passed\":true,\"score\":97}",
+    "content_bytes": 582,
+    "content_evidence_truncated": false,
+    "content_sha256": "8d8818570b99039b65ecbf8bebb4825d8fb11d9233a1222676a396261d7b5c35",
+    "finish_reason": "stop",
+    "model": "gpt-6-luna",
+    "outcome": "structured_response",
+    "provider_failure": null,
+    "usage": {
+      "completion_tokens": 621,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 459,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 2371,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 1268,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 2992
+    }
+  },
+  "review_attempts": 1,
+  "stage": "review1",
+  "translation_attempts": 1
+}

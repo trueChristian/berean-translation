@@ -1,0 +1,38 @@
+{
+  "provenance": {
+    "model": "gpt-6-luna",
+    "request_id": "70e23142-bf33-4ba1-9f49-9c432462de55",
+    "response_id": "chatcmpl-EtMCkfvj5dRlOtPCbM9pFKu1Lmp7w",
+    "usage": {
+      "completion_tokens": 634,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 512,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 3353,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 2250,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 3987
+    }
+  },
+  "received_at": "2026-12-10T00:31:15+00:00",
+  "result": {
+    "findings": [
+      {
+        "location": "Final paragraph",
+        "severity": "major",
+        "source_quote": "“your vain conversations”",
+        "suggested_fix": "Replace «τις μάταιες συζητήσεις σας» with «τη μάταιη διαγωγή σας» (or «τη μάταιη συμπεριφορά σας»), conveying the older sense of “conversations” as conduct or way of life.",
+        "translation_quote": "«τις μάταιες συζητήσεις σας»"
+      }
+    ],
+    "findings_complete": true,
+    "passed": false,
+    "score": 94
+  }
+}

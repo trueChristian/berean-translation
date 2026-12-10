@@ -1,0 +1,21 @@
+{
+  "findings": [
+    {
+      "location": "Основной текст, первый абзац",
+      "severity": "minor",
+      "source_quote": "“Three men began to feel a burden in their heart. A burden for God.”",
+      "suggested_fix": "Заменить «Бремя о Боге» на более ясное выражение, например «Бремя ради Бога» или «Забота о Божьем деле», чтобы передать идею их глубокой духовной заботы и стремления.",
+      "translation_quote": "«Трое мужчин почувствовали в сердце бремя. Бремя о Боге.»"
+    },
+    {
+      "location": "Основной текст, последний абзац",
+      "severity": "minor",
+      "source_quote": "“We are very grateful for the work they are doing in service to God.”",
+      "suggested_fix": "Исправить неестественную конструкцию, например: «Мы очень благодарны им за труд на служение Богу».",
+      "translation_quote": "«Мы очень благодарны за их труд на служение Богу.»"
+    }
+  ],
+  "outcome": "quality_pass",
+  "reason": null,
+  "stage": "review1"
+}

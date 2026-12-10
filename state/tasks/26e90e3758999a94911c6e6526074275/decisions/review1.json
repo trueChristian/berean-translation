@@ -1,0 +1,21 @@
+{
+  "findings": [
+    {
+      "location": "HTML heading «The Black Regiment»",
+      "severity": "minor",
+      "source_quote": "The Black Regiment",
+      "suggested_fix": "Consider «Το Μαύρο Σώμα» to avoid suggesting a military regiment; the heading refers to the black-robed preachers discussed in the following paragraph.",
+      "translation_quote": "Το Μαύρο Σύνταγμα"
+    },
+    {
+      "location": "Final recommendation paragraph",
+      "severity": "minor",
+      "source_quote": "it could even be used to supplement Christian schooling",
+      "suggested_fix": "Consider «θα μπορούσε ακόμη να χρησιμοποιηθεί συμπληρωματικά στη χριστιανική σχολική εκπαίδευση» to convey schooling conducted in a Christian context.",
+      "translation_quote": "θα μπορούσε ακόμη να χρησιμοποιηθεί συμπληρωματικά στην εκπαίδευση των χριστιανών"
+    }
+  ],
+  "outcome": "quality_pass",
+  "reason": null,
+  "stage": "review1"
+}

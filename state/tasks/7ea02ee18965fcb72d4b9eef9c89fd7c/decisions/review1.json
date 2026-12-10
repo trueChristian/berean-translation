@@ -1,0 +1,14 @@
+{
+  "findings": [
+    {
+      "location": "Article body, paragraph beginning «في وقت لاحق من ذلك المساء»",
+      "severity": "major",
+      "source_quote": "“She was only seven when her father walked out of a church service with her”",
+      "suggested_fix": "استبدل «غادر والدها معها قداسًا في الكنيسة» بـ«خرج والدها معها من خدمة كنسية» لتجنب الإيحاء بقداس كاثوليكي غير محدد في الأصل.",
+      "translation_quote": "«لم تكن قد تجاوزت السابعة حين غادر والدها معها قداسًا في الكنيسة»"
+    }
+  ],
+  "outcome": "quality_rejection",
+  "reason": null,
+  "stage": "review1"
+}

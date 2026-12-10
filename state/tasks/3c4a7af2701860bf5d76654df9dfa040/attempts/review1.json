@@ -1,0 +1,32 @@
+{
+  "received_at": "2026-12-10T00:31:28+00:00",
+  "response": {
+    "content": "{\"findings\":[{\"location\":\"HTML, paragraph 6\",\"severity\":\"major\",\"source_quote\":\"“see your brother or sister have his or her needs met”\",\"suggested_fix\":\"Replace “να καλύπτει τις ανάγκες του” with “να καλύπτονται οι ανάγκες του ή της” so the sibling’s needs are being met, rather than the sibling being described as meeting them.\",\"translation_quote\":\"“να βλέπεις τον αδελφό ή την αδελφή σου να καλύπτει τις ανάγκες του”\"}],\"findings_complete\":true,\"passed\":false,\"score\":94}",
+    "content_bytes": 598,
+    "content_evidence_truncated": false,
+    "content_sha256": "a9da76f61ad6d44742b46af51ea93b48cca77f15c14b779bb72fd83e4aa1fd94",
+    "finish_reason": "stop",
+    "model": "gpt-6-luna",
+    "outcome": "structured_response",
+    "provider_failure": null,
+    "usage": {
+      "completion_tokens": 783,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 634,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 2532,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 1429,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 3315
+    }
+  },
+  "review_attempts": 1,
+  "stage": "review1",
+  "translation_attempts": 1
+}

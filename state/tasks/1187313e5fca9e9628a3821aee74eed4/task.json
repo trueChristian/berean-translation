@@ -5,7 +5,6 @@
   "autonomous_recovery": false,
   "base_html_sha256": null,
   "base_metadata_sha256": null,
-  "batch": "e1282aa3143f4e5b8da86260bcce5624",
   "campaign": "auto-6d2c6dce4c5f91c1c06dcdf49200bf3063f29e1ff859831c1107407ad24eac27",
   "created_at": "2026-12-04T11:20:39+00:00",
   "events": [
@@ -28,10 +27,46 @@
         },
         "total_tokens": 9581
       }
+    },
+    {
+      "model": "gpt-6-luna",
+      "stage": "review1",
+      "usage": {
+        "completion_tokens": 1274,
+        "completion_tokens_details": {
+          "accepted_prediction_tokens": 0,
+          "audio_tokens": 0,
+          "reasoning_tokens": 942,
+          "rejected_prediction_tokens": 0
+        },
+        "prompt_tokens": 9935,
+        "prompt_tokens_details": {
+          "audio_tokens": 0,
+          "cache_write_tokens": 8832,
+          "cached_tokens": 1100
+        },
+        "total_tokens": 11209
+      }
     }
   ],
   "failure_kind": "structured_response",
-  "findings": [],
+  "findings": [
+    {
+      "location": "উপসংহার, পেইসনের প্রার্থনার বর্ণনা",
+      "severity": "minor",
+      "source_quote": "“he literally did wear grooves in the wooden floor by his bed from his much praying”",
+      "suggested_fix": "Change “তাঁর বিছানার পাশে কাঠের মেঝেতে হাঁটু গেড়ে প্রার্থনা করতে করতে আক্ষরিক অর্থেই খাঁজ পড়ে গিয়েছিল” to “তাঁর অনেক প্রার্থনার কারণে তাঁর বিছানার পাশে কাঠের মেঝেতে আক্ষরিক অর্থেই খাঁজ পড়ে গিয়েছিল” to avoid adding kneeling as an explicit detail.",
+      "translation_quote": "“তাঁর বিছানার পাশে কাঠের মেঝেতে হাঁটু গেড়ে প্রার্থনা করতে করতে আক্ষরিক অর্থেই খাঁজ পড়ে গিয়েছিল”"
+    },
+    {
+      "location": "উপসংহার, ১৭ জুন ১৮০৭-এর দিনলিপির উদ্ধৃতি",
+      "severity": "minor",
+      "source_quote": "“Seemed to myself more vile than any other creature existing.”",
+      "suggested_fix": "Replace “জীবিত অন্য সব প্রাণীর চেয়ে নিকৃষ্ট” with “জীবিত অন্য সব প্রাণীর চেয়ে বেশি নীচ” to convey the speaker’s sense of being vile rather than inferior.",
+      "translation_quote": "“নিজেকে মনে হয়েছে, জীবিত অন্য সব প্রাণীর চেয়ে নিকৃষ্ট।”"
+    }
+  ],
+  "finished_at": "2026-12-10T00:31:14+00:00",
   "id": "1187313e5fca9e9628a3821aee74eed4",
   "issue_id": "53fc67f3-b7cd-4f33-a6d7-1e506a2154b0",
   "language": "ben",
@@ -120,9 +155,11 @@
     }
   },
   "protected": false,
+  "quality_score": 97,
   "rejection_reason": "Audit the full candidate against the authoritative English and substantiate each finding",
   "review_attempts": 1,
   "review_model": "gpt-6-luna",
+  "review_model_actual": "gpt-6-luna",
   "source_snapshot": "state/sources/71e5e82d5f0861c327154eeb28f75e3b2ce619cf7a979257063ef97341a8246b.json",
   "stage": "review1",
   "stage_budget": {
@@ -138,7 +175,7 @@
     "total_reserved_usd": 0.090474,
     "version": 1
   },
-  "status": "in_batch",
+  "status": "complete",
   "translation_attempts": 1,
   "translation_key": "de8820bb8e998b31a95b8ab4b724edd973e370d7912d2fd5d665d1d0aa6146d1",
   "translation_model_actual": "gpt-6-luna"

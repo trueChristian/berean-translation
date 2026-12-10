@@ -1,0 +1,32 @@
+{
+  "received_at": "2026-12-10T00:31:16+00:00",
+  "response": {
+    "content": "{\"findings\":[{\"location\":\"subtitle\",\"severity\":\"minor\",\"source_quote\":\"In The conversion of preacher T. DeWitt Talmage.\",\"suggested_fix\":\"Na conversão do pregador T. DeWitt Talmage.\",\"translation_quote\":\"Em A conversão do pregador T. DeWitt Talmage.\"},{\"location\":\"HTML, penúltimo parágrafo\",\"severity\":\"minor\",\"source_quote\":\"until every child in the five homes was saved.\",\"suggested_fix\":\"até que cada criança dos cinco lares fosse salva.\",\"translation_quote\":\"até que cada criança das cinco famílias fosse salva.\"}],\"findings_complete\":true,\"passed\":true,\"score\":98}",
+    "content_bytes": 579,
+    "content_evidence_truncated": false,
+    "content_sha256": "8101d6dc280015ebbc6b1758f3b8c38e380242c6216b9e233d5640f250544408",
+    "finish_reason": "stop",
+    "model": "gpt-6-luna",
+    "outcome": "structured_response",
+    "provider_failure": null,
+    "usage": {
+      "completion_tokens": 608,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 455,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 2600,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 1497,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 3208
+    }
+  },
+  "review_attempts": 1,
+  "stage": "review1",
+  "translation_attempts": 1
+}

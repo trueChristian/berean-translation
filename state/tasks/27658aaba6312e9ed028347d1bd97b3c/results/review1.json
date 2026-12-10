@@ -1,0 +1,45 @@
+{
+  "provenance": {
+    "model": "gpt-6-luna",
+    "request_id": "e80f8b98-f4aa-44f9-82ff-3aed904dbdbe",
+    "response_id": "chatcmpl-EtMCYFfOhz7TGTSCZ6IGVQziKtx1B",
+    "usage": {
+      "completion_tokens": 848,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 616,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 6343,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 5240,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 7191
+    }
+  },
+  "received_at": "2026-12-10T00:31:22+00:00",
+  "result": {
+    "findings": [
+      {
+        "location": "Sam —, paragraph beginning “From that moment everything has been different”",
+        "severity": "major",
+        "source_quote": "“If any household be in Christ, it is a new house. Old things are passed away; behold all things are become new.”",
+        "suggested_fix": "«Если какой-либо дом во Христе, он — новый дом. Прежнее прошло; вот, всё стало новым»",
+        "translation_quote": "«Если кто во Христе, тот новое творение; древнее прошло, теперь все новое.»"
+      },
+      {
+        "location": "Sam —, paragraph beginning “My family and I come from the religious group”",
+        "severity": "minor",
+        "source_quote": "“stumbling around in my works religion”",
+        "suggested_fix": "«слепым и спотыкающимся в своей религии, основанной на делах»",
+        "translation_quote": "«слепым и спотыкающимся в своей религии дел»"
+      }
+    ],
+    "findings_complete": true,
+    "passed": false,
+    "score": 94
+  }
+}

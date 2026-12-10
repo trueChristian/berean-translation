@@ -1,0 +1,56 @@
+{
+  "findings": [
+    {
+      "location": "본문, ‘성경을 읽었습니다’ 문단",
+      "severity": "major",
+      "source_quote": "One morning after serving breakfast, I sat reading my Bible as Dorothy nervously changed the channels on the television.",
+      "suggested_fix": "“어느 날 아침, 아침 식사를 차려 드린 뒤 도러시가 초조하게 텔레비전 채널을 바꾸는 동안 저는 앉아서 제 성경을 읽었습니다.”처럼 ‘제 성경’이라는 소유 관계를 보존하세요.",
+      "translation_quote": "어느 날 아침 아침 식사를 내온 뒤, 도러시가 초조하게 텔레비전 채널을 바꾸는 동안 저는 앉아서 성경을 읽었습니다."
+    },
+    {
+      "location": "본문, 도러시의 과거를 설명하는 문단",
+      "severity": "major",
+      "source_quote": "She was only seven when her father walked out of a church service with her and promised to never again set foot in another church.",
+      "suggested_fix": "“도러시는 아버지가 자신을 데리고 교회 예배에서 나가며 다시는 교회에 발을 들이지 않겠다고 약속했을 때 겨우 일곱 살이었습니다.”로 고쳐, 아버지가 예배 도중 도러시를 데리고 나갔다는 내용을 살리세요.",
+      "translation_quote": "도러시는 아버지가 자신을 데리고 교회 예배를 나가며 다시는 교회에 발을 들이지 않겠다고 약속했을 때 겨우 일곱 살이었습니다."
+    },
+    {
+      "location": "본문, 발 씻김을 생각하는 문단",
+      "severity": "major",
+      "source_quote": "How I struggled that evening as repeatedly the Lord said “No” to the machine and “Yes” to the way demonstrated in John chapter thirteen.",
+      "suggested_fix": "“그날 저녁 저는 얼마나 갈등했는지 모릅니다. 주님께서는 족욕기를 사용하는 방식에는 거듭 ‘아니라’고 하시고, 요한복음 13장에서 보여 주신 방식에는 ‘그렇다’고 하셨습니다.”처럼 ‘기계’와 주님이 말씀하신 방식을 구분해 주세요.",
+      "translation_quote": "그날 저녁 저는 얼마나 갈등했는지 모릅니다. 주님께서는 족욕기를 사용하라는 생각에는 거듭 “아니라”고 하시고, 요한복음 13장에서 보여 주신 방식에는 “그렇다”고 하셨습니다."
+    },
+    {
+      "location": "본문, 발 씻김의 의미를 설명하는 문단",
+      "severity": "major",
+      "source_quote": "I had read it many times in the Bible, but my eyes were not opened to the principal of humility behind the act of foot washing.",
+      "suggested_fix": "“성경에서 여러 번 읽었지만, 발 씻김 행위에 담긴 겸손의 원리를 깨닫지 못했습니다.”로 고쳐 ‘원리’를 뜻하는 내용을 보존하세요.",
+      "translation_quote": "성경에서 여러 번 읽었지만, 발 씻김 행위에 담긴 겸손의 원리를 깨닫지 못했습니다."
+    },
+    {
+      "location": "본문, 하이디의 전화로 도러시에게 달려가는 문단",
+      "severity": "major",
+      "source_quote": "I rushed to Dorothy’s praying all the way “Lord, finish this work You’ve begun.”",
+      "suggested_fix": "“저는 도러시에게 달려가면서 내내 ‘주님, 시작하신 일을 끝내 주십시오’라고 기도했습니다.”로 고쳐 기도문의 요청을 보존하세요.",
+      "translation_quote": "저는 도러시에게 달려가면서 내내 “주님, 시작하신 일을 끝내 주십시오”라고 기도했습니다."
+    },
+    {
+      "location": "본문, 도러시의 마지막 순간 문단",
+      "severity": "major",
+      "source_quote": "Within fifteen minutes, Dorothy was gone.",
+      "suggested_fix": "“15분 안에 도러시는 세상을 떠났습니다.”로 고쳐, 15분이 지나기 전에 사망했다는 뜻으로 옮기세요.",
+      "translation_quote": "15분도 채 지나지 않아 도러시는 세상을 떠났습니다."
+    },
+    {
+      "location": "본문, 정기간행물에 대해 말하는 문단",
+      "severity": "major",
+      "source_quote": "I had to have this wholesome reading for myself, so I called for a subscription.",
+      "suggested_fix": "“저도 이 건전한 읽을거리를 꼭 갖고 싶어 구독을 신청했습니다.”처럼 간행물을 ‘유익한 글’로 바꾸지 말고 건전한 읽을거리라는 뜻을 살리세요.",
+      "translation_quote": "저도 이 유익한 글을 읽고 싶어 구독을 신청했습니다."
+    }
+  ],
+  "outcome": "quality_rejection",
+  "reason": null,
+  "stage": "review1"
+}

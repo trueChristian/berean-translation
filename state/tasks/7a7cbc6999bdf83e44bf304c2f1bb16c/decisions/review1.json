@@ -1,0 +1,14 @@
+{
+  "findings": [
+    {
+      "location": "HTML, paragraph 9",
+      "severity": "minor",
+      "source_quote": "telling disloyalists to sit down quickly and write four score",
+      "suggested_fix": "অবাধ্যদের বদলে “বিশ্বাসে অবিশ্বস্তদের” ব্যবহার করুন, যাতে disloyalists-এর অর্থটি বজায় থাকে।",
+      "translation_quote": "অবাধ্যদের বলেন, তাড়াতাড়ি বসে আশি লিখে ফেলো"
+    }
+  ],
+  "outcome": "quality_pass",
+  "reason": null,
+  "stage": "review1"
+}

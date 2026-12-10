@@ -1,0 +1,32 @@
+{
+  "received_at": "2026-12-10T00:31:43+00:00",
+  "response": {
+    "content": "{\"findings\":[{\"location\":\"Paragraph beginning «حدث جفاف في تلك المنطقة»\",\"severity\":\"major\",\"source_quote\":\"“It tells us that Elisha was a man of like-passion”\",\"suggested_fix\":\"استبدل «إيليا» بـ«أليشع» في هذا الاقتباس، مع إبقاء بقية الصياغة كما هي.\",\"translation_quote\":\"«يقول لنا إن إيليا كان إنسانًا مثلنا»\"},{\"location\":\"الفقرة الأخيرة، وصف الطريق المعلّق عليه الجماجم\",\"severity\":\"major\",\"source_quote\":\"“the little man that had walked in under the skulls strung across the path”\",\"suggested_fix\":\"صحّح «الجمام» إلى «الجماجم»، مثلًا: «هذا الرجل الصغير الذي دخل تحت الجماجم المعلّقة عبر الدرب».\",\"translation_quote\":\"«هذا الرجل الصغير الذي دخل والجمام معلقة عبر الدرب»\"},{\"location\":\"الفقرة التي تبدأ بـ«انتظروا حتى اليوم»\",\"severity\":\"minor\",\"source_quote\":\"“They waited till the 13th day”\",\"suggested_fix\":\"ترجم اللاحقة الترتيبية إلى العربية، مثل: «انتظروا حتى اليوم الثالث عشر»، مع الحفاظ على وسوم HTML الموجودة عند تنسيق العدد.\",\"translation_quote\":\"«انتظروا حتى اليوم 13<sup>th</sup>»\"}],\"findings_complete\":true,\"passed\":false,\"score\":91}",
+    "content_bytes": 1481,
+    "content_evidence_truncated": false,
+    "content_sha256": "041590f2d9f9d3d273ea4531cf2afa47d034a562226edcd78febe7c686d225cc",
+    "finish_reason": "stop",
+    "model": "gpt-6-luna",
+    "outcome": "structured_response",
+    "provider_failure": null,
+    "usage": {
+      "completion_tokens": 1093,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 768,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 8297,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 7194,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 9390
+    }
+  },
+  "review_attempts": 1,
+  "stage": "review1",
+  "translation_attempts": 1
+}

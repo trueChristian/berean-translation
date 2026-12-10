@@ -1,0 +1,32 @@
+{
+  "received_at": "2026-12-10T00:32:00+00:00",
+  "response": {
+    "content": "{\"findings\":[{\"location\":\"Första avsnittet, stycket som börjar ”Herren var barmhärtig mot oss”\",\"severity\":\"major\",\"source_quote\":\"many hearts were changed and spirits were provoked by the Holy Spirit into personal revival\",\"suggested_fix\":\"Herren var barmhärtig mot oss, och många hjärtan förändrades och andar manades av den helige Ande till personlig väckelse, något jag har ropat till Herren om under ganska lång tid.\",\"translation_quote\":\"många hjärtan förändrades och Anden manades av den helige Ande till personlig väckelse\"},{\"location\":\"Andra avsnittet, stycket som börjar ”Vi vill också tacka er”\",\"severity\":\"major\",\"source_quote\":\"We had to come before the Lord and repent of our complaint of feeling alone\",\"suggested_fix\":\"Vi fick komma inför Herren och omvända oss från vår klagan över att känna oss ensamma, eftersom han besvarade vår vädjan på ett så överväldigande sätt.\",\"translation_quote\":\"Vi måste komma inför Herren och ångra vår klagan över att känna oss ensamma\"}],\"findings_complete\":true,\"passed\":false,\"score\":91}",
+    "content_bytes": 1086,
+    "content_evidence_truncated": false,
+    "content_sha256": "eb8ce20ace55a417bb3203ed347afc53b8bf9e53ac7dbda45f5516f53a049a9d",
+    "finish_reason": "stop",
+    "model": "gpt-6-luna",
+    "outcome": "structured_response",
+    "provider_failure": null,
+    "usage": {
+      "completion_tokens": 759,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 487,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 6768,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 5665,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 7527
+    }
+  },
+  "review_attempts": 1,
+  "stage": "review1",
+  "translation_attempts": 1
+}

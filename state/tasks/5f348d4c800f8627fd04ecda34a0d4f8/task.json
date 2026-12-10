@@ -5,7 +5,6 @@
   "autonomous_recovery": false,
   "base_html_sha256": null,
   "base_metadata_sha256": null,
-  "batch": "e1282aa3143f4e5b8da86260bcce5624",
   "campaign": "auto-6d2c6dce4c5f91c1c06dcdf49200bf3063f29e1ff859831c1107407ad24eac27",
   "created_at": "2026-12-04T11:20:39+00:00",
   "events": [
@@ -28,10 +27,45 @@
         },
         "total_tokens": 3450
       }
+    },
+    {
+      "model": "gpt-6-luna",
+      "stage": "review1",
+      "usage": {
+        "completion_tokens": 692,
+        "completion_tokens_details": {
+          "accepted_prediction_tokens": 0,
+          "audio_tokens": 0,
+          "reasoning_tokens": 437,
+          "rejected_prediction_tokens": 0
+        },
+        "prompt_tokens": 3764,
+        "prompt_tokens_details": {
+          "audio_tokens": 0,
+          "cache_write_tokens": 2661,
+          "cached_tokens": 1100
+        },
+        "total_tokens": 4456
+      }
     }
   ],
   "failure_kind": "structured_response",
-  "findings": [],
+  "findings": [
+    {
+      "location": "Paragraphe 4, citation sur la nature humaine",
+      "severity": "major",
+      "source_quote": "“If you attain your best, you have not commenced Christ.”",
+      "suggested_fix": "Remplacer « Même si vous atteignez votre meilleur niveau, vous n’avez pas encore commencé à connaître le Christ » par une formulation qui conserve l’idée de ne pas avoir commencé à vivre ou à expérimenter Christ, par exemple : « Même si vous atteignez votre meilleur niveau, vous n’avez pas encore commencé à vivre Christ. »",
+      "translation_quote": "« Même si vous atteignez votre meilleur niveau, vous n’avez pas encore commencé à connaître le Christ. »"
+    },
+    {
+      "location": "Paragraphe 4, citation sur la nature humaine",
+      "severity": "major",
+      "source_quote": "“in whom I am well pleased”",
+      "suggested_fix": "Remplacer « en qui j’ai mis toute mon affection » par « en qui je trouve toute ma satisfaction » ou une formulation équivalente qui exprime que Dieu est pleinement satisfait de lui.",
+      "translation_quote": "« en qui j’ai mis toute mon affection »"
+    }
+  ],
   "id": "5f348d4c800f8627fd04ecda34a0d4f8",
   "issue_id": "53fc67f3-b7cd-4f33-a6d7-1e506a2154b0",
   "language": "fra",
@@ -120,11 +154,13 @@
     }
   },
   "protected": false,
+  "quality_score": 91,
   "rejection_reason": "Audit the full candidate against the authoritative English and substantiate each finding",
   "review_attempts": 1,
   "review_model": "gpt-6-luna",
+  "review_model_actual": "gpt-6-luna",
   "source_snapshot": "state/sources/20dba13c17b2e537b05880eb88d5fc1ec576266cfe2029eb54c6dbb0f7a7527e.json",
-  "stage": "review1",
+  "stage": "correct",
   "stage_budget": {
     "initial_stage": "translate",
     "max_candidate_bytes": 120000,
@@ -138,7 +174,7 @@
     "total_reserved_usd": 0.087144,
     "version": 1
   },
-  "status": "in_batch",
+  "status": "queued",
   "translation_attempts": 1,
   "translation_key": "f585602076a22c43dada44ec4e4a04c6667580fb59fceb8c7fc7b4c0f7086da0",
   "translation_model_actual": "gpt-6-luna"

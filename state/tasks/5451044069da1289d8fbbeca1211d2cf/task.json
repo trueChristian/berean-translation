@@ -5,7 +5,6 @@
   "autonomous_recovery": false,
   "base_html_sha256": null,
   "base_metadata_sha256": null,
-  "batch": "e1282aa3143f4e5b8da86260bcce5624",
   "campaign": "auto-6d2c6dce4c5f91c1c06dcdf49200bf3063f29e1ff859831c1107407ad24eac27",
   "created_at": "2026-12-04T11:20:40+00:00",
   "events": [
@@ -28,10 +27,52 @@
         },
         "total_tokens": 19179
       }
+    },
+    {
+      "model": "gpt-6-luna",
+      "stage": "review1",
+      "usage": {
+        "completion_tokens": 1192,
+        "completion_tokens_details": {
+          "accepted_prediction_tokens": 0,
+          "audio_tokens": 0,
+          "reasoning_tokens": 842,
+          "rejected_prediction_tokens": 0
+        },
+        "prompt_tokens": 19533,
+        "prompt_tokens_details": {
+          "audio_tokens": 0,
+          "cache_write_tokens": 18430,
+          "cached_tokens": 1100
+        },
+        "total_tokens": 20725
+      }
     }
   ],
   "failure_kind": "structured_response",
-  "findings": [],
+  "findings": [
+    {
+      "location": "Section 9, paragraph beginning “Later on you see…”",
+      "severity": "major",
+      "source_quote": "“God put some of the same instructions in the Bible written by two different people.”",
+      "suggested_fix": "Replace “בתנ״ך שנכתב בידי שני אנשים שונים” with “בכתבי הקודש שנכתבו בידי שני אנשים שונים” to refer to the Bible, not specifically the Old Testament.",
+      "translation_quote": "“אלוהים כלל חלק מאותן הוראות בתנ״ך שנכתב בידי שני אנשים שונים.”"
+    },
+    {
+      "location": "Section 16, paragraph beginning “Your husband can be won over…”",
+      "severity": "major",
+      "source_quote": "“We soon realized they were professing Christians”",
+      "suggested_fix": "Change “מתיימרות להיות נוצריות” to “הצהירו שהן נוצריות” or “היו נוצריות מוצהרות” to preserve that they professed Christianity, without implying they were pretending.",
+      "translation_quote": "“עד מהרה הבנו שהן מתיימרות להיות נוצריות”"
+    },
+    {
+      "location": "Section 16, paragraph beginning “Your husband can be won over…”",
+      "severity": "major",
+      "source_quote": "“a group of women—all shorn”",
+      "suggested_fix": "Replace “כולן מגולחות ראש” with “כולן קצוצות שיער” or another rendering that conveys their hair was shorn, not that their heads were shaved.",
+      "translation_quote": "“קבוצת נשים—כולן מגולחות ראש”"
+    }
+  ],
   "id": "5451044069da1289d8fbbeca1211d2cf",
   "issue_id": "5506718d-515a-46be-9107-b916f8f90710",
   "language": "heb",
@@ -120,11 +161,13 @@
     }
   },
   "protected": false,
+  "quality_score": 92,
   "rejection_reason": "Audit the full candidate against the authoritative English and substantiate each finding",
   "review_attempts": 1,
   "review_model": "gpt-6-luna",
+  "review_model_actual": "gpt-6-luna",
   "source_snapshot": "state/sources/b8833b2a9c9dbba2ace54ecd04583fb1b53fbcaef16b801be0ca100e52350e64.json",
-  "stage": "review1",
+  "stage": "correct",
   "stage_budget": {
     "initial_stage": "translate",
     "max_candidate_bytes": 120000,
@@ -138,7 +181,7 @@
     "total_reserved_usd": 0.133952,
     "version": 1
   },
-  "status": "in_batch",
+  "status": "queued",
   "translation_attempts": 1,
   "translation_key": "9d3bd09429fe199d5e480bdd27bc92c3f4f26fe96bcbf6b9438b17947b5d49ce",
   "translation_model_actual": "gpt-6-luna"

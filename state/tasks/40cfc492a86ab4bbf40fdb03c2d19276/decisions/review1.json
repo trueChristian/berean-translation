@@ -1,0 +1,21 @@
+{
+  "findings": [
+    {
+      "location": "HTML, heading “Does having two legs make you human?”, paragraph beginning “I suppose those are good reminders”",
+      "severity": "minor",
+      "source_quote": "“I suppose those are good reminders”",
+      "suggested_fix": "Vervang “goede herinneringen” door “goede waarschuwingen” of “goede aansporingen”, zodat “reminders” hier als aansporingen wordt weergegeven.",
+      "translation_quote": "“Ik neem aan dat dit goede herinneringen zijn”"
+    },
+    {
+      "location": "HTML, heading “Does having two legs make you human?”, paragraph beginning “I have a hunch that churches”",
+      "severity": "minor",
+      "source_quote": "“churches who insist on devaluing the simple life”",
+      "suggested_fix": "Overweeg “kerken die het eenvoudige leven steeds weer bagatelliseren” als idiomatischer formulering.",
+      "translation_quote": "“kerken die het eenvoudige leven steeds weer relativeren”"
+    }
+  ],
+  "outcome": "quality_pass",
+  "reason": null,
+  "stage": "review1"
+}

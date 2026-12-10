@@ -1,0 +1,38 @@
+{
+  "provenance": {
+    "model": "gpt-6-luna",
+    "request_id": "6e36daae-465c-446c-9157-1cd5a59b2410",
+    "response_id": "chatcmpl-EtMBxtCoaVCJVoVofgKjnFrRTM9pq",
+    "usage": {
+      "completion_tokens": 626,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 512,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 11027,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 9924,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 11653
+    }
+  },
+  "received_at": "2026-12-10T00:31:15+00:00",
+  "result": {
+    "findings": [
+      {
+        "location": "Avant-dernier paragraphe, phrase « Je prie pour que… »",
+        "severity": "major",
+        "source_quote": "« a realization of the active hunger for Christ felt by many »",
+        "suggested_fix": "« la prise de conscience du désir ardent de Christ ressenti par beaucoup »",
+        "translation_quote": "« la prise de conscience de la faim active du Christ ressentie par beaucoup »"
+      }
+    ],
+    "findings_complete": true,
+    "passed": false,
+    "score": 94
+  }
+}

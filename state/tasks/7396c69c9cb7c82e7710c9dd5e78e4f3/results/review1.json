@@ -1,0 +1,38 @@
+{
+  "provenance": {
+    "model": "gpt-6-luna",
+    "request_id": "4ef5db8a-93f7-4ace-a878-65fcb7070661",
+    "response_id": "chatcmpl-EtMD93hS2m81wxzcwAggOE7vlNPv2",
+    "usage": {
+      "completion_tokens": 656,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 512,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 20108,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 19005,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 20764
+    }
+  },
+  "received_at": "2026-12-10T00:31:52+00:00",
+  "result": {
+    "findings": [
+      {
+        "location": "Afscheidsbrief, inleidende alinea",
+        "severity": "major",
+        "source_quote": "Michael wanted his farewell letter to the Reformers to be clear and yet as unnecessarily offensive as possible.",
+        "suggested_fix": "Vertaal de zin overeenkomstig de bron, bijvoorbeeld: “Michael wilde dat zijn afscheidsbrief aan de reformatoren duidelijk was en tegelijk zo onnodig aanstootgevend mogelijk.”",
+        "translation_quote": "Michael wilde dat zijn afscheidsbrief aan de reformatoren duidelijk was en tegelijk zo weinig mogelijk aanstoot gaf."
+      }
+    ],
+    "findings_complete": true,
+    "passed": false,
+    "score": 92
+  }
+}

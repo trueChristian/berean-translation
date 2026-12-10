@@ -5,7 +5,6 @@
   "autonomous_recovery": false,
   "base_html_sha256": null,
   "base_metadata_sha256": null,
-  "batch": "e1282aa3143f4e5b8da86260bcce5624",
   "campaign": "auto-6d2c6dce4c5f91c1c06dcdf49200bf3063f29e1ff859831c1107407ad24eac27",
   "created_at": "2026-12-04T11:20:41+00:00",
   "events": [
@@ -28,10 +27,38 @@
         },
         "total_tokens": 6601
       }
+    },
+    {
+      "model": "gpt-6-luna",
+      "stage": "review1",
+      "usage": {
+        "completion_tokens": 827,
+        "completion_tokens_details": {
+          "accepted_prediction_tokens": 0,
+          "audio_tokens": 0,
+          "reasoning_tokens": 628,
+          "rejected_prediction_tokens": 0
+        },
+        "prompt_tokens": 6902,
+        "prompt_tokens_details": {
+          "audio_tokens": 0,
+          "cache_write_tokens": 5799,
+          "cached_tokens": 1100
+        },
+        "total_tokens": 7729
+      }
     }
   ],
   "failure_kind": "structured_response",
-  "findings": [],
+  "findings": [
+    {
+      "location": "Paragraph beginning “As the days turned into weeks”",
+      "severity": "major",
+      "source_quote": "Soon, she was allowing Heidi to go through the “forbidden” attic to retrieve sewing supplies, materials and an unfinished rug made from wool coats.",
+      "suggested_fix": "עד מהרה הרשתה דורותי להיידי להיכנס לעליית הגג „האסורה” כדי להוציא משם אביזרי תפירה, בדים ושטיח לא גמור העשוי ממעילי צמר.",
+      "translation_quote": "עד מהרה הרשתה לה היידי להיכנס לעליית הגג „האסורה” כדי להוציא משם אביזרי תפירה, בדים ושטיח לא גמור העשוי ממעילי צמר."
+    }
+  ],
   "id": "4fb0bc235f25753a5924e1bd19b70fc4",
   "issue_id": "58e5607a-c1e0-472f-9c84-1527f23cc887",
   "language": "heb",
@@ -120,11 +147,13 @@
     }
   },
   "protected": false,
+  "quality_score": 93,
   "rejection_reason": "Audit the full candidate against the authoritative English and substantiate each finding",
   "review_attempts": 1,
   "review_model": "gpt-6-luna",
+  "review_model_actual": "gpt-6-luna",
   "source_snapshot": "state/sources/0b291c764e7f3b1709467e68c47870b964c2adcf4fc918c53f5fe535a5de9e12.json",
-  "stage": "review1",
+  "stage": "correct",
   "stage_budget": {
     "initial_stage": "translate",
     "max_candidate_bytes": 120000,
@@ -138,7 +167,7 @@
     "total_reserved_usd": 0.08902,
     "version": 1
   },
-  "status": "in_batch",
+  "status": "queued",
   "translation_attempts": 1,
   "translation_key": "4392914863dd238715ec22024f7973283dbdc3c99f1791cbaaf8ba4ed9c15408",
   "translation_model_actual": "gpt-6-luna"

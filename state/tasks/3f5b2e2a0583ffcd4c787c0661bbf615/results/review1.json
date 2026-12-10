@@ -1,0 +1,45 @@
+{
+  "provenance": {
+    "model": "gpt-6-luna",
+    "request_id": "f52ccf03-cb5c-4baf-a612-ed2f9b208aab",
+    "response_id": "chatcmpl-EtMClknSJkMFlu5AM7Enfac1RYn7X",
+    "usage": {
+      "completion_tokens": 470,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 348,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 5005,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 3902,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 5475
+    }
+  },
+  "received_at": "2026-12-10T00:31:29+00:00",
+  "result": {
+    "findings": [
+      {
+        "location": "Tabel met statistieken, rij ‘First Time Orders’",
+        "severity": "minor",
+        "source_quote": "First Time Orders",
+        "suggested_fix": "Bestellingen van nieuwe klanten",
+        "translation_quote": "Eerste bestellingen"
+      },
+      {
+        "location": "Tabel met statistieken, rij ‘800 Calls’",
+        "severity": "minor",
+        "source_quote": "800 Calls",
+        "suggested_fix": "Gesprekken naar het 800-nummer",
+        "translation_quote": "800-gesprekken"
+      }
+    ],
+    "findings_complete": true,
+    "passed": true,
+    "score": 98
+  }
+}

@@ -1,0 +1,14 @@
+{
+  "findings": [
+    {
+      "location": "HTML paragraph 1",
+      "severity": "major",
+      "source_quote": "“and the very righteous must have a trial for it”",
+      "suggested_fix": "Change “die baie regverdiges” to “selfs die regverdiges” to convey that even the righteous must undergo trial.",
+      "translation_quote": "“en dat selfs die baie regverdiges ’n beproewing sal moet deurstaan”"
+    }
+  ],
+  "outcome": "quality_rejection",
+  "reason": null,
+  "stage": "review1"
+}

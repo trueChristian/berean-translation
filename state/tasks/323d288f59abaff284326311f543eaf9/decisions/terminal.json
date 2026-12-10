@@ -1,0 +1,21 @@
+{
+  "findings": [
+    {
+      "location": "HTML, poem, stanza 2, line 3",
+      "severity": "minor",
+      "source_quote": "You face decisions every day;",
+      "suggested_fix": "Chaque jour, tu es confronté à des décisions ;",
+      "translation_quote": "Chaque jour, tu dois prendre des décisions ;"
+    },
+    {
+      "location": "HTML, poem, stanza 8, line 1",
+      "severity": "minor",
+      "source_quote": "What you will do when no one sees",
+      "suggested_fix": "Ce que tu feras quand personne ne te verra,",
+      "translation_quote": "Ce que tu fais quand personne ne te voit,"
+    }
+  ],
+  "outcome": "complete",
+  "reason": null,
+  "stage": "terminal"
+}

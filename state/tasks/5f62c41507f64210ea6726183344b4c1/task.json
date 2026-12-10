@@ -5,7 +5,6 @@
   "autonomous_recovery": false,
   "base_html_sha256": null,
   "base_metadata_sha256": null,
-  "batch": "e1282aa3143f4e5b8da86260bcce5624",
   "campaign": "auto-6d2c6dce4c5f91c1c06dcdf49200bf3063f29e1ff859831c1107407ad24eac27",
   "created_at": "2026-12-04T11:20:40+00:00",
   "events": [
@@ -28,10 +27,46 @@
         },
         "total_tokens": 2720
       }
+    },
+    {
+      "model": "gpt-6-luna",
+      "stage": "review1",
+      "usage": {
+        "completion_tokens": 772,
+        "completion_tokens_details": {
+          "accepted_prediction_tokens": 0,
+          "audio_tokens": 0,
+          "reasoning_tokens": 512,
+          "rejected_prediction_tokens": 0
+        },
+        "prompt_tokens": 2924,
+        "prompt_tokens_details": {
+          "audio_tokens": 0,
+          "cache_write_tokens": 1821,
+          "cached_tokens": 1100
+        },
+        "total_tokens": 3696
+      }
     }
   ],
   "failure_kind": "structured_response",
-  "findings": [],
+  "findings": [
+    {
+      "location": "Opening paragraph",
+      "severity": "minor",
+      "source_quote": "“Our desire is to foster a free flow of edification, inspiration and burden from us to you, and you to us.”",
+      "suggested_fix": "Replace “Tamaa yetu” with “Nia yetu” to express the intended sense of purpose or desire.",
+      "translation_quote": "“Tamaa yetu ni kuchochea mtiririko huru wa kujengana, kutiana moyo na kushirikishana mizigo kati yetu na ninyi, na kati yenu na sisi.”"
+    },
+    {
+      "location": "Final reader quotation",
+      "severity": "minor",
+      "source_quote": "“our: clothing, lifestyle, and conduct/behavior all needs to be controlled by our Savior”",
+      "suggested_fix": "Use plural agreement for the listed items: “mavazi yetu, mtindo wetu wa maisha, na mwenendo/tabia yetu vyote vinapaswa kudhibitiwa na Mwokozi wetu.”",
+      "translation_quote": "“mavazi yetu, mtindo wetu wa maisha, na mwenendo/tabia yetu yote inapaswa kudhibitiwa na Mwokozi wetu”"
+    }
+  ],
+  "finished_at": "2026-12-10T00:31:43+00:00",
   "id": "5f62c41507f64210ea6726183344b4c1",
   "issue_id": "5506718d-515a-46be-9107-b916f8f90710",
   "language": "swa",
@@ -120,9 +155,11 @@
     }
   },
   "protected": false,
+  "quality_score": 98,
   "rejection_reason": "Audit the full candidate against the authoritative English and substantiate each finding",
   "review_attempts": 1,
   "review_model": "gpt-6-luna",
+  "review_model_actual": "gpt-6-luna",
   "source_snapshot": "state/sources/ff1f8743fb7aa6146979a32e4fb0b334ae5c05570cfaeef231284a336b4f4125.json",
   "stage": "review1",
   "stage_budget": {
@@ -138,7 +175,7 @@
     "total_reserved_usd": 0.086479,
     "version": 1
   },
-  "status": "in_batch",
+  "status": "complete",
   "translation_attempts": 1,
   "translation_key": "f5186079b0ccf0637fb2713172db8797dcad6a870a535becdc6ac900cccd18da",
   "translation_model_actual": "gpt-6-luna"

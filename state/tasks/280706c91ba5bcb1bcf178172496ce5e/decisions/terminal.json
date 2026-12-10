@@ -1,0 +1,21 @@
+{
+  "findings": [
+    {
+      "location": "First paragraph",
+      "severity": "minor",
+      "source_quote": "“printed treasure” / “this little gold mine of a book”",
+      "suggested_fix": "Use “έντυπους θησαυρούς” and recast the phrase as “αυτό το μικρό βιβλίο-θησαυρό” for natural Greek.",
+      "translation_quote": "“έντυνους θησαυρούς” / “αυτό το μικρό χρυσωρυχείο βιβλίο”"
+    },
+    {
+      "location": "Final main paragraph",
+      "severity": "minor",
+      "source_quote": "“the exceeding riches of his grace toward us”",
+      "suggested_fix": "Replace “υπερβολικό πλούτο” with “ασύλληπτο πλούτο” to convey the sense of immeasurable riches.",
+      "translation_quote": "“τον υπερβολικό πλούτο της χάρης του”"
+    }
+  ],
+  "outcome": "complete",
+  "reason": null,
+  "stage": "terminal"
+}

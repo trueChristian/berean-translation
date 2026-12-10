@@ -1,0 +1,32 @@
+{
+  "received_at": "2026-12-10T00:31:17+00:00",
+  "response": {
+    "content": "{\"findings\":[{\"location\":\"Letter introduction\",\"severity\":\"major\",\"source_quote\":\"Michael wanted his farewell letter to the Reformers to be clear and yet as unnecessarily offensive as possible.\",\"suggested_fix\":\"Michael ønsket at avskjedsbrevet til reformatorene skulle være tydelig og samtidig så unødvendig støtende som mulig.\",\"translation_quote\":\"Michael ønsket at avskjedsbrevet til reformatorene skulle være tydelig og samtidig så lite støtende som mulig.\"},{\"location\":\"Caption below the image of St. Peter’s of the Black Forest\",\"severity\":\"minor\",\"source_quote\":\"As a prior in the monastery, Michael could have had an easy life of material abundance.\",\"suggested_fix\":\"Som prior i klosteret kunne Michael ha levd et lett liv i materiell overflod.\",\"translation_quote\":\"Som prior i klosteret kunne Michael ha levd et enkelt liv i materiell overflod.\"}],\"findings_complete\":true,\"passed\":false,\"score\":93}",
+    "content_bytes": 923,
+    "content_evidence_truncated": false,
+    "content_sha256": "9b2bda05045b02218f460ef27e7ed1034d15bce98fb860f98dc08f05cdf199be",
+    "finish_reason": "stop",
+    "model": "gpt-6-luna",
+    "outcome": "structured_response",
+    "provider_failure": null,
+    "usage": {
+      "completion_tokens": 903,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 674,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 20513,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 19410,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 21416
+    }
+  },
+  "review_attempts": 1,
+  "stage": "review1",
+  "translation_attempts": 1
+}

@@ -1,0 +1,45 @@
+{
+  "provenance": {
+    "model": "gpt-6-luna",
+    "request_id": "53ee05c7-d8db-4331-8503-e03ec653c8de",
+    "response_id": "chatcmpl-EtMCZuMBWoHytQ4Lbo8cW21t5Cp6I",
+    "usage": {
+      "completion_tokens": 950,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 652,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 4725,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 3622,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 5675
+    }
+  },
+  "received_at": "2026-12-10T00:31:22+00:00",
+  "result": {
+    "findings": [
+      {
+        "location": "פסקת הפנייה לאבות",
+        "severity": "minor",
+        "source_quote": "“Pick up the tools with your hands and open it, and begin to speak.”",
+        "suggested_fix": "כדי להבהיר שהכוונה היא לפתוח את דבר אלוהים, נסחו: \"קחו בידיכם את כלי העבודה, פתחו את דבר אלוהים והתחילו לדבר.\"",
+        "translation_quote": "״קחו בידיכם את כלי העבודה ופתחו אותו, והתחילו לדבר.״"
+      },
+      {
+        "location": "שליטה עצמית, פסקה ראשונה",
+        "severity": "minor",
+        "source_quote": "“After you have clearly made this point in their minds, turn the corner and make some applications to some of the needs in their lives.”",
+        "suggested_fix": "החליפו את \"פנו לנושא אחר\" בניסוח שמבהיר שעוברים ליישום הנקודה בחיי הילדים, למשל: \"אחרי שהבהרתם להם היטב את הנקודה הזאת, עברו ליישם אותה בכמה מהצרכים בחייהם.\"",
+        "translation_quote": "״אחרי שהבהרתם להם היטב את הנקודה הזאת, פנו לנושא אחר והביאו דוגמאות לצרכים בחייהם.״"
+      }
+    ],
+    "findings_complete": true,
+    "passed": true,
+    "score": 97
+  }
+}

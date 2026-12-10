@@ -1,0 +1,38 @@
+{
+  "provenance": {
+    "model": "gpt-6-luna",
+    "request_id": "4c32f63a-6429-45a5-8edd-1c987c5fd070",
+    "response_id": "chatcmpl-EtMCKJHf8dhID4Oc6WY8ZBPScTP8I",
+    "usage": {
+      "completion_tokens": 573,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 449,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 2612,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 1509,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 3185
+    }
+  },
+  "received_at": "2026-12-10T00:31:30+00:00",
+  "result": {
+    "findings": [
+      {
+        "location": "subtitle",
+        "severity": "minor",
+        "source_quote": "In The conversion of preacher T. DeWitt Talmage.",
+        "suggested_fix": "Vertaal ‘In’ als ‘In’ om de relatie uit de brontekst te behouden, bijvoorbeeld: ‘In: De bekering van prediker T. DeWitt Talmage.’",
+        "translation_quote": "Uit: De bekering van prediker T. DeWitt Talmage."
+      }
+    ],
+    "findings_complete": true,
+    "passed": true,
+    "score": 98
+  }
+}

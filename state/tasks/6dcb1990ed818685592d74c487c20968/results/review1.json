@@ -1,0 +1,38 @@
+{
+  "provenance": {
+    "model": "gpt-6-luna",
+    "request_id": "71dd63b7-0dce-47b4-913b-69b3fd5725f2",
+    "response_id": "chatcmpl-EtMDIbaXU0OAL4zfAMIFQBD4MMX9f",
+    "usage": {
+      "completion_tokens": 557,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 447,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 2291,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 1188,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 2848
+    }
+  },
+  "received_at": "2026-12-10T00:31:50+00:00",
+  "result": {
+    "findings": [
+      {
+        "location": "HTML, paragraph 3",
+        "severity": "minor",
+        "source_quote": "“waste, folly, extravagance”",
+        "suggested_fix": "Replace “чрезмерной щедростью” with “излишествами” to preserve the sense of extravagance.",
+        "translation_quote": "“расточительством, глупостью, чрезмерной щедростью”"
+      }
+    ],
+    "findings_complete": true,
+    "passed": true,
+    "score": 97
+  }
+}

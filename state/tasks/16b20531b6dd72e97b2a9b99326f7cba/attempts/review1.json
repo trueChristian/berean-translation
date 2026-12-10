@@ -1,0 +1,32 @@
+{
+  "received_at": "2026-12-10T00:31:16+00:00",
+  "response": {
+    "content": "{\"findings\":[{\"location\":\"Paragraph 6\",\"severity\":\"minor\",\"source_quote\":\"your soul will hail with joy the convoy that has come to bear it to its home of eternal rest\",\"suggested_fix\":\"তোমার আত্মা আনন্দে সেই সহযাত্রীদলকে স্বাগত জানাবে, যা তাকে অনন্ত বিশ্রামের গৃহে নিয়ে যেতে এসেছে।\",\"translation_quote\":\"তোমার আত্মা আনন্দে সেই সঙ্গী বহরকে স্বাগত জানাবে, যা তাকে অনন্ত বিশ্রামের গৃহে নিয়ে যেতে এসেছে।\"}],\"findings_complete\":true,\"passed\":true,\"score\":98}",
+    "content_bytes": 779,
+    "content_evidence_truncated": false,
+    "content_sha256": "d0f43a2b02622e29a9d50f02fe71c9ff41359f07705422ef5cb9ef46b96a5305",
+    "finish_reason": "stop",
+    "model": "gpt-6-luna",
+    "outcome": "structured_response",
+    "provider_failure": null,
+    "usage": {
+      "completion_tokens": 794,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 646,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 5950,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 4847,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 6744
+    }
+  },
+  "review_attempts": 1,
+  "stage": "review1",
+  "translation_attempts": 1
+}

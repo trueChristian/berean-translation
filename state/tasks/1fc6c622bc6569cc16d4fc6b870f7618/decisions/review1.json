@@ -1,0 +1,21 @@
+{
+  "findings": [
+    {
+      "location": "Poem after “We may know…”; second stanza, final line",
+      "severity": "major",
+      "source_quote": "“By weaving all Himself into each soul.”",
+      "suggested_fix": "„indem Er ganz sich selbst in jede Seele einwebt.“",
+      "translation_quote": "„indem man in jede Seele alles von sich selbst einwebt.“"
+    },
+    {
+      "location": "Final blockquote",
+      "severity": "major",
+      "source_quote": "“No mother needs long to go out of the household, as if that were an obscure place.”",
+      "suggested_fix": "„Keine Mutter muss weit über den Haushalt hinausgehen, als wäre er ein unbedeutender Ort.“",
+      "translation_quote": "„Keine Mutter muss lange aus dem Haus gehen, als wäre es ein unbedeutender Ort.“"
+    }
+  ],
+  "outcome": "quality_rejection",
+  "reason": null,
+  "stage": "review1"
+}

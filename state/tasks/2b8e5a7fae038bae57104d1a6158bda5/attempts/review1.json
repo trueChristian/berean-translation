@@ -1,0 +1,32 @@
+{
+  "received_at": "2026-12-10T00:31:23+00:00",
+  "response": {
+    "content": "{\"findings\":[{\"location\":\"Sam, paragraph beginning “Vanaf dat moment”\",\"severity\":\"major\",\"source_quote\":\"If any household be in Christ, it is a new house.\",\"suggested_fix\":\"Als een huisgezin in Christus is, is het een nieuw huis.\",\"translation_quote\":\"Als iemand in Christus is, is hij een nieuwe schepping.\"},{\"location\":\"Sam, paragraph beginning “Twee weken later”\",\"severity\":\"minor\",\"source_quote\":\"she came with me that very hour.\",\"suggested_fix\":\"... en ze ging datzelfde uur met me mee.\",\"translation_quote\":\"... en ze ging diezelfde middag met me mee.\"}],\"findings_complete\":true,\"passed\":false,\"score\":93}",
+    "content_bytes": 624,
+    "content_evidence_truncated": false,
+    "content_sha256": "4b53caa478354027ec367ec02fdfd442b3f0a281857809ce4f1cbbcbf96c25a8",
+    "finish_reason": "stop",
+    "model": "gpt-6-luna",
+    "outcome": "structured_response",
+    "provider_failure": null,
+    "usage": {
+      "completion_tokens": 740,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 575,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 6101,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 4998,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 6841
+    }
+  },
+  "review_attempts": 1,
+  "stage": "review1",
+  "translation_attempts": 1
+}

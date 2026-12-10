@@ -1,0 +1,32 @@
+{
+  "received_at": "2026-12-10T00:31:15+00:00",
+  "response": {
+    "content": "{\"findings\":[{\"location\":\"Paragraph 8\",\"severity\":\"minor\",\"source_quote\":\"some of these Dagombas repent of their idolatry\",\"suggested_fix\":\"some of these Dagombas berouw hebben over hun afgoderij\",\"translation_quote\":\"sommige van deze Dagomba’s berouw krijgen van hun afgoderij\"}],\"findings_complete\":true,\"passed\":true,\"score\":99}",
+    "content_bytes": 333,
+    "content_evidence_truncated": false,
+    "content_sha256": "ec1393489ba1dc5530d81232369380078057f007a596eb80ecc7674b780dbb91",
+    "finish_reason": "stop",
+    "model": "gpt-6-luna",
+    "outcome": "structured_response",
+    "provider_failure": null,
+    "usage": {
+      "completion_tokens": 699,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 595,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 5154,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 4051,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 5853
+    }
+  },
+  "review_attempts": 1,
+  "stage": "review1",
+  "translation_attempts": 1
+}

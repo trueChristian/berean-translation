@@ -1,0 +1,32 @@
+{
+  "received_at": "2026-12-10T00:31:07+00:00",
+  "response": {
+    "content": "{\"findings\":[{\"location\":\"Practical Righteousness, bullet on promises\",\"severity\":\"minor\",\"source_quote\":\"“When Dwight found himself in the midst of hundreds of requests, he was slow to say ‘yes’...”\",\"suggested_fix\":\"“Dwight alipojikuta akipokea mamia ya maombi ya mambo mbalimbali, alisita kusema ‘ndiyo’...”\",\"translation_quote\":\"“Dwight alipojikuta akipokea mamia ya maombi, alisita kusema ‘ndiyo’...”\"}],\"findings_complete\":true,\"passed\":true,\"score\":97}",
+    "content_bytes": 483,
+    "content_evidence_truncated": false,
+    "content_sha256": "0ca85cad143f18c80c4b29711568443bf6d2e8c3b84c533805c132ae000fde4f",
+    "finish_reason": "stop",
+    "model": "gpt-6-luna",
+    "outcome": "structured_response",
+    "provider_failure": null,
+    "usage": {
+      "completion_tokens": 989,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 846,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 12172,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 11069,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 13161
+    }
+  },
+  "review_attempts": 1,
+  "stage": "review1",
+  "translation_attempts": 1
+}

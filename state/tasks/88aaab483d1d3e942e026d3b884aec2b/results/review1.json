@@ -1,0 +1,38 @@
+{
+  "provenance": {
+    "model": "gpt-6-luna",
+    "request_id": "5359c664-0c42-4b55-a3b8-fe8915edde19",
+    "response_id": "chatcmpl-EtMESWWAO5scMjxIxQFZ19QTAdiss",
+    "usage": {
+      "completion_tokens": 886,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 800,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 3821,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 2718,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 4707
+    }
+  },
+  "received_at": "2026-12-10T00:32:00+00:00",
+  "result": {
+    "findings": [
+      {
+        "location": "First paragraph, quoted preface",
+        "severity": "minor",
+        "source_quote": "a precisely literary production",
+        "suggested_fix": "ett litterärt verk med hög stilistisk precision",
+        "translation_quote": "ett precisionslitterärt verk"
+      }
+    ],
+    "findings_complete": true,
+    "passed": true,
+    "score": 97
+  }
+}

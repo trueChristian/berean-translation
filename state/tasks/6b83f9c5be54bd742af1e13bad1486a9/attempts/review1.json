@@ -1,0 +1,32 @@
+{
+  "received_at": "2026-12-10T00:31:48+00:00",
+  "response": {
+    "content": "{\"findings\":[{\"location\":\"Абзац 2, ссылка на Иоанна 11:44\",\"severity\":\"minor\",\"source_quote\":\"as John 11:44\",\"suggested_fix\":\"как описано в Ин. 11:44\",\"translation_quote\":\"как в Иоанна 11:44\"}],\"findings_complete\":true,\"passed\":true,\"score\":98}",
+    "content_bytes": 286,
+    "content_evidence_truncated": false,
+    "content_sha256": "8624f1460b8268fdc197b0292bff31fde129df88715b69ac6c64784b6e307262",
+    "finish_reason": "stop",
+    "model": "gpt-6-luna",
+    "outcome": "structured_response",
+    "provider_failure": null,
+    "usage": {
+      "completion_tokens": 785,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 684,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 2293,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 1190,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 3078
+    }
+  },
+  "review_attempts": 1,
+  "stage": "review1",
+  "translation_attempts": 1
+}
