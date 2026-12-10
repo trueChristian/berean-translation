@@ -1,0 +1,32 @@
+{
+  "received_at": "2026-12-10T04:29:54+00:00",
+  "response": {
+    "content": "{\"findings\":[{\"location\":\"html — paragraphe commençant par « Jacques nous dit »\",\"severity\":\"minor\",\"source_quote\":\"One thing I have endeavored to do is try to exercise the ability to be easily entreated.\",\"suggested_fix\":\"Remplacer « Une chose à laquelle je me suis efforcé » par « Une chose que je me suis efforcé de faire ».\",\"translation_quote\":\"Une chose à laquelle je me suis efforcé, c’est d’essayer de cultiver la capacité à me laisser facilement convaincre.\"}],\"findings_complete\":true,\"passed\":true,\"score\":98}",
+    "content_bytes": 540,
+    "content_evidence_truncated": false,
+    "content_sha256": "abcb4db287d7cc304860f6e6c1ff3008890a11d880f162cdba21d7e174ef0466",
+    "finish_reason": "stop",
+    "model": "gpt-6.1-sol",
+    "outcome": "structured_response",
+    "provider_failure": null,
+    "usage": {
+      "completion_tokens": 195,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 54,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 25175,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 24072,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 25370
+    }
+  },
+  "review_attempts": 1,
+  "stage": "review2",
+  "translation_attempts": 1
+}

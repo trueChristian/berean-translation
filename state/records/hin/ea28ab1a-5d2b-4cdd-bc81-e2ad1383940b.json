@@ -20,9 +20,32 @@
       "event": "automatic_requested",
       "previous_task": "5c981c0fc34b9efc0451cdcac91f1caa",
       "task": "1b78afc8a6b2db95c684eb0732639a15"
+    },
+    {
+      "at": "2026-12-10T04:29:51+00:00",
+      "event": "complete",
+      "reason": null,
+      "task": "1b78afc8a6b2db95c684eb0732639a15"
     }
   ],
   "language": "hin",
   "latest_task": "1b78afc8a6b2db95c684eb0732639a15",
-  "published": null
+  "published": {
+    "html_path": "content/hin/articles/ea28ab1a-5d2b-4cdd-bc81-e2ad1383940b.html",
+    "html_sha256": "68bef640a29c49342badadaef79facabf1769a8e87556bad52465ef8b3202a0d",
+    "human_review": null,
+    "human_reviewed": false,
+    "issue_id": "c2a74b77-fa78-5891-9aa5-a22f70c4515d",
+    "metadata_path": "content/hin/articles/ea28ab1a-5d2b-4cdd-bc81-e2ad1383940b.json",
+    "metadata_sha256": "dc584a9b32b757697b097dfec12853fc9654e8e4c8b4e7b57493bff8285da86a",
+    "model": "gpt-6.1-sol",
+    "notice_html": "<aside class=\"translation-notice\" data-translation-notice=\"ai\" lang=\"hi\" dir=\"ltr\" role=\"note\">\n  <p>इस लेख का अनुवाद OpenAI (मॉडल: gpt-6.1-sol) द्वारा कृत्रिम बुद्धिमत्ता से किया गया है और अभी इसकी मानवीय समीक्षा नहीं हुई है। अंग्रेज़ी मूल पाठ ही प्रामाणिक संस्करण है। अर्थ के बारे में संदेह होने पर कृपया अंग्रेज़ी मूल पाठ देखें। <a href=\"/en/articles/ea28ab1a-5d2b-4cdd-bc81-e2ad1383940b/\" data-source-article-id=\"ea28ab1a-5d2b-4cdd-bc81-e2ad1383940b\" hreflang=\"en\">अंग्रेज़ी मूल पाठ</a></p>\n</aside>",
+    "published_at": "2026-12-10T04:29:51+00:00",
+    "quality_score": 98,
+    "review_model": "gpt-6.1-sol",
+    "source_revision": "ccefc5a5c3d79409cc78319f94b5490718d30670",
+    "source_snapshot": "state/sources/a36af3acecefaef9ae67cde11e2f77ccb1178a489a4e2761ccd93594da59336c.json",
+    "task": "1b78afc8a6b2db95c684eb0732639a15",
+    "translation_key": "a1284222968999d10e65766fb5713f9327ddec3b2caf93b120ef646e8d8000a3"
+  }
 }

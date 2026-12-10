@@ -1,0 +1,14 @@
+{
+  "findings": [
+    {
+      "location": "translation.html — نظم کا بند جو «اور دور دراز» سے شروع ہوتا ہے",
+      "severity": "major",
+      "source_quote": "And afar to the heathen in foreign lands / Your thoughts need seldom roam.",
+      "suggested_fix": "«اور دور دراز کے غیر قوم پرستوں کے لیے، پردیس میں،» کو «اور پردیس میں دور بسنے والے بت پرستوں کے لیے،» سے بدلیں۔",
+      "translation_quote": "اور دور دراز کے غیر قوم پرستوں کے لیے، پردیس میں، / تمہیں شاذ ہی فکر کرنے کی ضرورت ہے۔"
+    }
+  ],
+  "outcome": "quality_rejection",
+  "reason": null,
+  "stage": "review2"
+}

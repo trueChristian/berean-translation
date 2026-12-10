@@ -1,0 +1,14 @@
+{
+  "findings": [
+    {
+      "location": "html: الفقرة التي تبدأ بـ«بعد ذلك، يقود الكاتب القارئ»",
+      "severity": "minor",
+      "source_quote": "his supposed access to little-known information from Jewish Rabbis",
+      "suggested_fix": "استبدل «وادعائه الاطلاع على معلومات لا يعرفها إلا القليل من حاخامات يهود» بـ«وادعائه الاطلاع على معلومات غير شائعة مستمدة من حاخامات يهود».",
+      "translation_quote": "وادعائه الاطلاع على معلومات لا يعرفها إلا القليل من حاخامات يهود"
+    }
+  ],
+  "outcome": "complete",
+  "reason": null,
+  "stage": "terminal"
+}

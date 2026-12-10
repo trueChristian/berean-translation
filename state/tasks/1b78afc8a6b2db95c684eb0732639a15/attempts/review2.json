@@ -1,0 +1,32 @@
+{
+  "received_at": "2026-12-10T04:29:51+00:00",
+  "response": {
+    "content": "{\"findings\":[{\"location\":\"html: पहला अनुच्छेद, दूसरा वाक्य\",\"severity\":\"minor\",\"source_quote\":\"Truly we have a Great God who is worthy of all our praise and even our whole lives.\",\"suggested_fix\":\"सचमुच हमारा परमेश्वर महान है, और वह हमारी सारी स्तुति, यहाँ तक कि हमारे पूरे जीवन के समर्पण के भी योग्य है।\",\"translation_quote\":\"सचमुच हमारा परमेश्वर महान है, और हमारी सारी स्तुति, यहाँ तक कि हमारा पूरा जीवन भी उसी के योग्य है।\"}],\"findings_complete\":true,\"passed\":true,\"score\":98}",
+    "content_bytes": 845,
+    "content_evidence_truncated": false,
+    "content_sha256": "ca3738e455611ea7eb5d4395e0c145bf372b20c621be9b78bc207b569ac80582",
+    "finish_reason": "stop",
+    "model": "gpt-6.1-sol",
+    "outcome": "structured_response",
+    "provider_failure": null,
+    "usage": {
+      "completion_tokens": 239,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 92,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 5569,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 4466,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 5808
+    }
+  },
+  "review_attempts": 1,
+  "stage": "review2",
+  "translation_attempts": 1
+}

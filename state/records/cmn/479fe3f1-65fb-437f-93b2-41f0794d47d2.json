@@ -20,9 +20,32 @@
       "event": "automatic_requested",
       "previous_task": "57f7de3285c39e2aaf36bd6ed6a1cd38",
       "task": "4899bc6976f3a665f6eadfe36598c997"
+    },
+    {
+      "at": "2026-12-10T04:29:52+00:00",
+      "event": "complete",
+      "reason": null,
+      "task": "4899bc6976f3a665f6eadfe36598c997"
     }
   ],
   "language": "cmn",
   "latest_task": "4899bc6976f3a665f6eadfe36598c997",
-  "published": null
+  "published": {
+    "html_path": "content/cmn/articles/479fe3f1-65fb-437f-93b2-41f0794d47d2.html",
+    "html_sha256": "002a83177e42a433b71ce8dfc0f96e047be2166a6aab0545bd9fcab55bdb6914",
+    "human_review": null,
+    "human_reviewed": false,
+    "issue_id": "c2131dad-e542-435d-b25f-41b6106cc717",
+    "metadata_path": "content/cmn/articles/479fe3f1-65fb-437f-93b2-41f0794d47d2.json",
+    "metadata_sha256": "0f1a4f6a7d62270a6a543ecdda28b4a60be647d2b02e92186c815b5faed00871",
+    "model": "gpt-6.1-sol",
+    "notice_html": "<aside class=\"translation-notice\" data-translation-notice=\"ai\" lang=\"zh-Hans\" dir=\"ltr\" role=\"note\">\n  <p>本文由 OpenAI（模型：gpt-6.1-sol）通过人工智能翻译，尚未经人工审核。英文原文为权威版本。如对含义有疑问，请参阅英文原文。 <a href=\"/en/articles/479fe3f1-65fb-437f-93b2-41f0794d47d2/\" data-source-article-id=\"479fe3f1-65fb-437f-93b2-41f0794d47d2\" hreflang=\"en\">英文原文</a></p>\n</aside>",
+    "published_at": "2026-12-10T04:29:52+00:00",
+    "quality_score": 98,
+    "review_model": "gpt-6.1-sol",
+    "source_revision": "ccefc5a5c3d79409cc78319f94b5490718d30670",
+    "source_snapshot": "state/sources/b3a7797d4ddc35aa6fc3aa90595f757143481437e286fc2e2831ad7c4f14c5a1.json",
+    "task": "4899bc6976f3a665f6eadfe36598c997",
+    "translation_key": "74bc8e1a33593dcef1c650ec3f06c2af8e48c8f2e2cc115cb316a57f6972855b"
+  }
 }

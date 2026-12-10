@@ -1,0 +1,14 @@
+{
+  "findings": [
+    {
+      "location": "translation.html: প্রথম figure-এর img alt",
+      "severity": "minor",
+      "source_quote": "A hand holding two forklift control levers",
+      "suggested_fix": "alt=\"একটি হাত ফর্কলিফটের দুটি নিয়ন্ত্রণ-লিভার ধরে আছে\"",
+      "translation_quote": "একটি হাত দুটি ফর্কলিফটের নিয়ন্ত্রণ-লিভার ধরে আছে"
+    }
+  ],
+  "outcome": "quality_pass",
+  "reason": null,
+  "stage": "review2"
+}

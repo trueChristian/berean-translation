@@ -1,0 +1,32 @@
+{
+  "received_at": "2026-12-10T04:29:51+00:00",
+  "response": {
+    "content": "{\"findings\":[{\"location\":\"html: الفقرة التي تبدأ بـ«بعد ذلك، يقود الكاتب القارئ»\",\"severity\":\"minor\",\"source_quote\":\"his supposed access to little-known information from Jewish Rabbis\",\"suggested_fix\":\"استبدل «وادعائه الاطلاع على معلومات لا يعرفها إلا القليل من حاخامات يهود» بـ«وادعائه الاطلاع على معلومات غير شائعة مستمدة من حاخامات يهود».\",\"translation_quote\":\"وادعائه الاطلاع على معلومات لا يعرفها إلا القليل من حاخامات يهود\"}],\"findings_complete\":true,\"passed\":true,\"score\":98}",
+    "content_bytes": 694,
+    "content_evidence_truncated": false,
+    "content_sha256": "ce62baf0066438ed70ed1a1b3e556c32a22bb9bba2ec6d72ff141528b33a8853",
+    "finish_reason": "stop",
+    "model": "gpt-6.1-sol",
+    "outcome": "structured_response",
+    "provider_failure": null,
+    "usage": {
+      "completion_tokens": 281,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 135,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 6767,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 5664,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 7048
+    }
+  },
+  "review_attempts": 1,
+  "stage": "review2",
+  "translation_attempts": 1
+}

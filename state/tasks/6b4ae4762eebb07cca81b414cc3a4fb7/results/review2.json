@@ -1,0 +1,38 @@
+{
+  "provenance": {
+    "model": "gpt-6.1-sol",
+    "request_id": "7ea4b45d-1409-4c88-801e-d092a22a6672",
+    "response_id": "chatcmpl-EtQ0jMZLgopLzt5mZSWWnGo60nckT",
+    "usage": {
+      "completion_tokens": 283,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 65,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 9633,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 8530,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 9916
+    }
+  },
+  "received_at": "2026-12-10T04:29:53+00:00",
+  "result": {
+    "findings": [
+      {
+        "location": "html: विवाह में एकता खंड का दूसरा अनुच्छेद, पहला वाक्य",
+        "severity": "minor",
+        "source_quote": "Another way my husband lays down his life for me is by getting involved in the regular activities of home living that I am not able to do myself.",
+        "suggested_fix": "मेरे पति मेरे लिए अपना जीवन समर्पित करने का एक और तरीका अपनाते हैं: वे घर के उन रोज़मर्रा के कामों में हाथ बँटाते हैं जिन्हें मैं स्वयं नहीं कर सकती।",
+        "translation_quote": "मेरे पति मेरे लिए अपनी जान न्योछावर करने का एक और तरीका यह है कि वे घर के रोज़मर्रा के कामों में हाथ बँटाते हैं, जिन्हें मैं स्वयं नहीं कर सकती।"
+      }
+    ],
+    "findings_complete": true,
+    "passed": true,
+    "score": 98
+  }
+}

@@ -5,7 +5,6 @@
   "autonomous_recovery": true,
   "base_html_sha256": null,
   "base_metadata_sha256": null,
-  "batch": "d59ee7d5ce5b45f2b9c6af0420f9bb81",
   "campaign": "auto-33d6f75d8877721e2605e99ebcf99bdcae4ecb7a6fe2fb07cee0f66191b96bd5",
   "created_at": "2026-12-09T17:16:08+00:00",
   "events": [
@@ -28,18 +27,40 @@
         },
         "total_tokens": 19678
       }
+    },
+    {
+      "model": "gpt-6.1-sol",
+      "stage": "review2",
+      "usage": {
+        "completion_tokens": 219,
+        "completion_tokens_details": {
+          "accepted_prediction_tokens": 0,
+          "audio_tokens": 0,
+          "reasoning_tokens": 64,
+          "rejected_prediction_tokens": 0
+        },
+        "prompt_tokens": 12840,
+        "prompt_tokens_details": {
+          "audio_tokens": 0,
+          "cache_write_tokens": 11737,
+          "cached_tokens": 1100
+        },
+        "total_tokens": 13059
+      }
     }
   ],
-  "failure_kind": "structured_response",
+  "failure": "Final review failed; a recovery continuation must pass admission",
+  "failure_kind": "quality_rejection",
   "findings": [
     {
-      "location": "HTML/metadata contract",
-      "severity": "critical",
-      "source_quote": "",
-      "suggested_fix": "HTML structure, IDs, links, or immutable attributes changed; first difference at signature[26]: source /article[1]/section[1]/p[4]/br[3] ('start', 'br', ()); translation /article[1]/section[1]/p[4] ('end', 'p')",
-      "translation_quote": ""
+      "location": "translation.html — نظم کا بند جو «اور دور دراز» سے شروع ہوتا ہے",
+      "severity": "major",
+      "source_quote": "And afar to the heathen in foreign lands / Your thoughts need seldom roam.",
+      "suggested_fix": "«اور دور دراز کے غیر قوم پرستوں کے لیے، پردیس میں،» کو «اور پردیس میں دور بسنے والے بت پرستوں کے لیے،» سے بدلیں۔",
+      "translation_quote": "اور دور دراز کے غیر قوم پرستوں کے لیے، پردیس میں، / تمہیں شاذ ہی فکر کرنے کی ضرورت ہے۔"
     }
   ],
+  "finished_at": "2026-12-10T04:29:55+00:00",
   "id": "e4e08cbbee4bfb3ac4cb6c1049c7c957",
   "issue_id": "c2131dad-e542-435d-b25f-41b6106cc717",
   "language": "urd",
@@ -128,9 +149,11 @@
     }
   },
   "protected": false,
+  "quality_score": 94,
   "rejection_reason": "Audit the full candidate against the authoritative English and substantiate each finding",
   "review_attempts": 1,
   "review_model": "gpt-6.1-sol",
+  "review_model_actual": "gpt-6.1-sol",
   "source_snapshot": "state/sources/b3a7797d4ddc35aa6fc3aa90595f757143481437e286fc2e2831ad7c4f14c5a1.json",
   "stage": "review2",
   "stage_budget": {
@@ -144,7 +167,7 @@
     "total_reserved_usd": 0.618653,
     "version": 1
   },
-  "status": "in_batch",
+  "status": "not_ready",
   "translation_attempts": 1,
   "translation_key": "74bc8e1a33593dcef1c650ec3f06c2af8e48c8f2e2cc115cb316a57f6972855b",
   "translation_model_actual": "gpt-6.1-sol"

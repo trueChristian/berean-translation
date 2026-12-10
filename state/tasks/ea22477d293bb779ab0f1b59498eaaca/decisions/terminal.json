@@ -1,0 +1,14 @@
+{
+  "findings": [
+    {
+      "location": "translation.html, paragraph under “Kama kuna jambo lo lote la kusifiwa...” quoting 1 Wakorintho 4:5",
+      "severity": "minor",
+      "source_quote": "bring to light the hidden things of darkness",
+      "suggested_fix": "Replace “ataziweka wazi yaliyofichwa gizani” with “atayaweka wazi yaliyofichwa gizani” to match the noun-class agreement of “yaliyofichwa.”",
+      "translation_quote": "ataziweka wazi yaliyofichwa gizani"
+    }
+  ],
+  "outcome": "complete",
+  "reason": null,
+  "stage": "terminal"
+}

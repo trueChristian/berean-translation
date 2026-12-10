@@ -5,7 +5,6 @@
   "autonomous_recovery": true,
   "base_html_sha256": null,
   "base_metadata_sha256": null,
-  "batch": "d59ee7d5ce5b45f2b9c6af0420f9bb81",
   "campaign": "auto-33d6f75d8877721e2605e99ebcf99bdcae4ecb7a6fe2fb07cee0f66191b96bd5",
   "created_at": "2026-12-09T17:16:10+00:00",
   "events": [
@@ -28,18 +27,39 @@
         },
         "total_tokens": 13533
       }
+    },
+    {
+      "model": "gpt-6.1-sol",
+      "stage": "review2",
+      "usage": {
+        "completion_tokens": 127,
+        "completion_tokens_details": {
+          "accepted_prediction_tokens": 0,
+          "audio_tokens": 0,
+          "reasoning_tokens": 33,
+          "rejected_prediction_tokens": 0
+        },
+        "prompt_tokens": 9156,
+        "prompt_tokens_details": {
+          "audio_tokens": 0,
+          "cache_write_tokens": 8053,
+          "cached_tokens": 1100
+        },
+        "total_tokens": 9283
+      }
     }
   ],
   "failure_kind": "structured_response",
   "findings": [
     {
-      "location": "HTML/metadata contract",
-      "severity": "critical",
-      "source_quote": "",
-      "suggested_fix": "HTML structure, IDs, links, or immutable attributes changed; first difference at signature[69]: source /article[1]/p[6]/em[1]/u[1] ('start', 'u', ()); translation /article[1]/p[6]/em[1] ('end', 'em')",
-      "translation_quote": ""
+      "location": "translation.html, blockquote, Luk 18:13-14",
+      "severity": "minor",
+      "source_quote": "And the publican, standing afar off",
+      "suggested_fix": "Endre «Tolderen» til «Tolleren».",
+      "translation_quote": "Tolderen sto langt borte"
     }
   ],
+  "finished_at": "2026-12-10T04:29:55+00:00",
   "id": "c590a0c1e547a684d8e4d4c824096b01",
   "issue_id": "c2131dad-e542-435d-b25f-41b6106cc717",
   "language": "nob",
@@ -128,9 +148,11 @@
     }
   },
   "protected": false,
+  "quality_score": 98,
   "rejection_reason": "Audit the full candidate against the authoritative English and substantiate each finding",
   "review_attempts": 1,
   "review_model": "gpt-6.1-sol",
+  "review_model_actual": "gpt-6.1-sol",
   "source_snapshot": "state/sources/6972cc1e09593e77d66e04026ad61880af3ab2a056192b4442a1865b54e10e9a.json",
   "stage": "review2",
   "stage_budget": {
@@ -144,7 +166,7 @@
     "total_reserved_usd": 0.584326,
     "version": 1
   },
-  "status": "in_batch",
+  "status": "complete",
   "translation_attempts": 1,
   "translation_key": "40afa75f2b588f4b5e6748a4192c36704642ad911e53530ee8bd1d8237b77f0e",
   "translation_model_actual": "gpt-6.1-sol"

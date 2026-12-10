@@ -1,0 +1,38 @@
+{
+  "provenance": {
+    "model": "gpt-6.1-sol",
+    "request_id": "a9ba0a87-3c86-4d67-91ec-06c307bbba76",
+    "response_id": "chatcmpl-EtQ1oykYcj1w4ylP4oIXfBvjEzg2N",
+    "usage": {
+      "completion_tokens": 281,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 135,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 6767,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 5664,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 7048
+    }
+  },
+  "received_at": "2026-12-10T04:29:51+00:00",
+  "result": {
+    "findings": [
+      {
+        "location": "html: الفقرة التي تبدأ بـ«بعد ذلك، يقود الكاتب القارئ»",
+        "severity": "minor",
+        "source_quote": "his supposed access to little-known information from Jewish Rabbis",
+        "suggested_fix": "استبدل «وادعائه الاطلاع على معلومات لا يعرفها إلا القليل من حاخامات يهود» بـ«وادعائه الاطلاع على معلومات غير شائعة مستمدة من حاخامات يهود».",
+        "translation_quote": "وادعائه الاطلاع على معلومات لا يعرفها إلا القليل من حاخامات يهود"
+      }
+    ],
+    "findings_complete": true,
+    "passed": true,
+    "score": 98
+  }
+}

@@ -5,7 +5,6 @@
   "autonomous_recovery": true,
   "base_html_sha256": null,
   "base_metadata_sha256": null,
-  "batch": "d59ee7d5ce5b45f2b9c6af0420f9bb81",
   "campaign": "auto-33d6f75d8877721e2605e99ebcf99bdcae4ecb7a6fe2fb07cee0f66191b96bd5",
   "created_at": "2026-12-09T17:16:13+00:00",
   "events": [
@@ -28,18 +27,39 @@
         },
         "total_tokens": 38312
       }
+    },
+    {
+      "model": "gpt-6.1-sol",
+      "stage": "review2",
+      "usage": {
+        "completion_tokens": 195,
+        "completion_tokens_details": {
+          "accepted_prediction_tokens": 0,
+          "audio_tokens": 0,
+          "reasoning_tokens": 54,
+          "rejected_prediction_tokens": 0
+        },
+        "prompt_tokens": 25175,
+        "prompt_tokens_details": {
+          "audio_tokens": 0,
+          "cache_write_tokens": 24072,
+          "cached_tokens": 1100
+        },
+        "total_tokens": 25370
+      }
     }
   ],
   "failure_kind": "structured_response",
   "findings": [
     {
-      "location": "HTML/metadata contract",
-      "severity": "critical",
-      "source_quote": "",
-      "suggested_fix": "HTML structure, IDs, links, or immutable attributes changed; first difference at signature[333]: source /article[1]/p[114] ('end', 'p'); translation /article[1]/p[114]/em[1] ('start', 'em', ())",
-      "translation_quote": ""
+      "location": "html — paragraphe commençant par « Jacques nous dit »",
+      "severity": "minor",
+      "source_quote": "One thing I have endeavored to do is try to exercise the ability to be easily entreated.",
+      "suggested_fix": "Remplacer « Une chose à laquelle je me suis efforcé » par « Une chose que je me suis efforcé de faire ».",
+      "translation_quote": "Une chose à laquelle je me suis efforcé, c’est d’essayer de cultiver la capacité à me laisser facilement convaincre."
     }
   ],
+  "finished_at": "2026-12-10T04:29:54+00:00",
   "id": "b4d466ed3a468bc5324632046940262a",
   "issue_id": "c2a74b77-fa78-5891-9aa5-a22f70c4515d",
   "language": "fra",
@@ -128,9 +148,11 @@
     }
   },
   "protected": false,
+  "quality_score": 98,
   "rejection_reason": "Audit the full candidate against the authoritative English and substantiate each finding",
   "review_attempts": 1,
   "review_model": "gpt-6.1-sol",
+  "review_model_actual": "gpt-6.1-sol",
   "source_snapshot": "state/sources/d24a7c58f06b66575870ec8fb9d4efad78f23ba2d4df94d049d6bc91c42c61de.json",
   "stage": "review2",
   "stage_budget": {
@@ -144,7 +166,7 @@
     "total_reserved_usd": 1.106354,
     "version": 1
   },
-  "status": "in_batch",
+  "status": "complete",
   "translation_attempts": 1,
   "translation_key": "638eda109142b0fcbe1da721235792498e00891ea0a40595267dcc457cbfafc1",
   "translation_model_actual": "gpt-6.1-sol"

@@ -1,0 +1,38 @@
+{
+  "provenance": {
+    "model": "gpt-6.1-sol",
+    "request_id": "f92f2f2c-ee34-41d3-bc16-cd8527fc67d5",
+    "response_id": "chatcmpl-EtPzRN9zfhZLLYkjUKQw9K7rNyVkH",
+    "usage": {
+      "completion_tokens": 247,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 139,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 9936,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 8833,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 10183
+    }
+  },
+  "received_at": "2026-12-10T04:29:55+00:00",
+  "result": {
+    "findings": [
+      {
+        "location": "translation.html: প্রথম figure-এর img alt",
+        "severity": "minor",
+        "source_quote": "A hand holding two forklift control levers",
+        "suggested_fix": "alt=\"একটি হাত ফর্কলিফটের দুটি নিয়ন্ত্রণ-লিভার ধরে আছে\"",
+        "translation_quote": "একটি হাত দুটি ফর্কলিফটের নিয়ন্ত্রণ-লিভার ধরে আছে"
+      }
+    ],
+    "findings_complete": true,
+    "passed": true,
+    "score": 99
+  }
+}

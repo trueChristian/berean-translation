@@ -1,0 +1,45 @@
+{
+  "provenance": {
+    "model": "gpt-6.1-sol",
+    "request_id": "bf2189e1-a7ef-4986-825d-cbb99696bca3",
+    "response_id": "chatcmpl-EtPz5d1XMPua7QvOx3sWMdPDm34jZ",
+    "usage": {
+      "completion_tokens": 362,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 151,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 25418,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 24315,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 25780
+    }
+  },
+  "received_at": "2026-12-10T04:29:51+00:00",
+  "result": {
+    "findings": [
+      {
+        "location": "html, paragraph beginning „אנו יכולים לצפות להטעיה”",
+        "severity": "minor",
+        "source_quote": "reprobate minds",
+        "suggested_fix": "החליפו את „לדעות פסולות” ב„להשחתת הדעת”.",
+        "translation_quote": "לדעות פסולות"
+      },
+      {
+        "location": "html, heading preceding the paragraph about the 14 CDs",
+        "severity": "minor",
+        "source_quote": "Blaming sin on pain",
+        "suggested_fix": "שנו את הכותרת ל„האשמת הכאב בגרימת החטא”.",
+        "translation_quote": "תליית האשמה בחטא בכאב"
+      }
+    ],
+    "findings_complete": true,
+    "passed": true,
+    "score": 97
+  }
+}

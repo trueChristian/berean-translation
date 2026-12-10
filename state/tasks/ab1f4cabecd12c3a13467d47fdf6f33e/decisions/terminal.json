@@ -1,0 +1,14 @@
+{
+  "findings": [
+    {
+      "location": "translation.html — πρώτη επιστολή, παράγραφος που αρχίζει «Το 1995»",
+      "severity": "major",
+      "source_quote": "It is my desire to please my Lord, but my child training was awful and my dear husband’s too.",
+      "suggested_fix": "Αντικαταστήστε το «όμως η ανατροφή που έλαβα ως παιδί ήταν απαίσια, όπως και εκείνη του αγαπημένου μου συζύγου» με «όμως ο τρόπος με τον οποίο ανέτρεφα τα παιδιά μου ήταν απαίσιος, όπως και εκείνος του αγαπημένου μου συζύγου». Στο πλαίσιο της μαρτυρίας για την αλλαγή της οικογενειακής ζωής, το «child training» αναφέρεται στην ανατροφή που παρείχαν ως γονείς, όχι σε εκείνη που έλαβαν ως παιδιά.",
+      "translation_quote": "Επιθυμώ να ευαρεστώ τον Κύριό μου, όμως η ανατροφή που έλαβα ως παιδί ήταν απαίσια, όπως και εκείνη του αγαπημένου μου συζύγου."
+    }
+  ],
+  "outcome": "not_ready",
+  "reason": "Final review failed; a recovery continuation must pass admission",
+  "stage": "terminal"
+}

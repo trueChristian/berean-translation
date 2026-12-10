@@ -1,0 +1,38 @@
+{
+  "provenance": {
+    "model": "gpt-6.1-sol",
+    "request_id": "78c14cce-20fe-4079-b2ab-db25eef9939e",
+    "response_id": "chatcmpl-EtQ07BqS0gS1ogOncqkfHU742dmXC",
+    "usage": {
+      "completion_tokens": 161,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 67,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 5399,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 4296,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 5560
+    }
+  },
+  "received_at": "2026-12-10T04:29:53+00:00",
+  "result": {
+    "findings": [
+      {
+        "location": "translation.html, segunda seção, carta de Minnesota",
+        "severity": "minor",
+        "source_quote": "teaching them godly values",
+        "suggested_fix": "Substituir “ensiná-los valores piedosos” por “ensinar-lhes valores piedosos”.",
+        "translation_quote": "ensiná-los valores piedosos"
+      }
+    ],
+    "findings_complete": true,
+    "passed": true,
+    "score": 99
+  }
+}

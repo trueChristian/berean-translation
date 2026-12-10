@@ -1,0 +1,38 @@
+{
+  "provenance": {
+    "model": "gpt-6.1-sol",
+    "request_id": "3c438ce2-17c1-4b80-bd7e-dcf4f56edf90",
+    "response_id": "chatcmpl-EtPzIeLeW5Bx5xrOBPgVnZbtJxH67",
+    "usage": {
+      "completion_tokens": 219,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 64,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 12840,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 11737,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 13059
+    }
+  },
+  "received_at": "2026-12-10T04:29:55+00:00",
+  "result": {
+    "findings": [
+      {
+        "location": "translation.html — نظم کا بند جو «اور دور دراز» سے شروع ہوتا ہے",
+        "severity": "major",
+        "source_quote": "And afar to the heathen in foreign lands / Your thoughts need seldom roam.",
+        "suggested_fix": "«اور دور دراز کے غیر قوم پرستوں کے لیے، پردیس میں،» کو «اور پردیس میں دور بسنے والے بت پرستوں کے لیے،» سے بدلیں۔",
+        "translation_quote": "اور دور دراز کے غیر قوم پرستوں کے لیے، پردیس میں، / تمہیں شاذ ہی فکر کرنے کی ضرورت ہے۔"
+      }
+    ],
+    "findings_complete": true,
+    "passed": false,
+    "score": 94
+  }
+}

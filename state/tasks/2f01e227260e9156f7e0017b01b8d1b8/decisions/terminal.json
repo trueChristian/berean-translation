@@ -1,0 +1,21 @@
+{
+  "findings": [
+    {
+      "location": "html, paragraph beginning „אנו יכולים לצפות להטעיה”",
+      "severity": "minor",
+      "source_quote": "reprobate minds",
+      "suggested_fix": "החליפו את „לדעות פסולות” ב„להשחתת הדעת”.",
+      "translation_quote": "לדעות פסולות"
+    },
+    {
+      "location": "html, heading preceding the paragraph about the 14 CDs",
+      "severity": "minor",
+      "source_quote": "Blaming sin on pain",
+      "suggested_fix": "שנו את הכותרת ל„האשמת הכאב בגרימת החטא”.",
+      "translation_quote": "תליית האשמה בחטא בכאב"
+    }
+  ],
+  "outcome": "complete",
+  "reason": null,
+  "stage": "terminal"
+}

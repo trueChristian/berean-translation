@@ -1,0 +1,14 @@
+{
+  "findings": [
+    {
+      "location": "translation.html, segunda seção, carta de Minnesota",
+      "severity": "minor",
+      "source_quote": "teaching them godly values",
+      "suggested_fix": "Substituir “ensiná-los valores piedosos” por “ensinar-lhes valores piedosos”.",
+      "translation_quote": "ensiná-los valores piedosos"
+    }
+  ],
+  "outcome": "quality_pass",
+  "reason": null,
+  "stage": "review2"
+}

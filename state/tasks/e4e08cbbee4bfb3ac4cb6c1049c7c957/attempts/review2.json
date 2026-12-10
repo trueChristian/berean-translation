@@ -1,0 +1,32 @@
+{
+  "received_at": "2026-12-10T04:29:55+00:00",
+  "response": {
+    "content": "{\"findings\":[{\"location\":\"translation.html — نظم کا بند جو «اور دور دراز» سے شروع ہوتا ہے\",\"severity\":\"major\",\"source_quote\":\"And afar to the heathen in foreign lands / Your thoughts need seldom roam.\",\"suggested_fix\":\"«اور دور دراز کے غیر قوم پرستوں کے لیے، پردیس میں،» کو «اور پردیس میں دور بسنے والے بت پرستوں کے لیے،» سے بدلیں۔\",\"translation_quote\":\"اور دور دراز کے غیر قوم پرستوں کے لیے، پردیس میں، / تمہیں شاذ ہی فکر کرنے کی ضرورت ہے۔\"}],\"findings_complete\":true,\"passed\":false,\"score\":94}",
+    "content_bytes": 686,
+    "content_evidence_truncated": false,
+    "content_sha256": "1ef19bd9e09b7444d0993ec084a10f6ab9b19e4e3221e4bfbeef07e25a54472e",
+    "finish_reason": "stop",
+    "model": "gpt-6.1-sol",
+    "outcome": "structured_response",
+    "provider_failure": null,
+    "usage": {
+      "completion_tokens": 219,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 64,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 12840,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 11737,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 13059
+    }
+  },
+  "review_attempts": 1,
+  "stage": "review2",
+  "translation_attempts": 1
+}

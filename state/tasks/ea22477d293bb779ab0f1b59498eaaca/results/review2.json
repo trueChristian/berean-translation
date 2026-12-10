@@ -1,0 +1,38 @@
+{
+  "provenance": {
+    "model": "gpt-6.1-sol",
+    "request_id": "40120d81-1524-455f-ab34-c99350fc422e",
+    "response_id": "chatcmpl-EtPzqxMWofExKAjBtpvt2YQEgEW5k",
+    "usage": {
+      "completion_tokens": 290,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 121,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 11833,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 10730,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 12123
+    }
+  },
+  "received_at": "2026-12-10T04:29:55+00:00",
+  "result": {
+    "findings": [
+      {
+        "location": "translation.html, paragraph under “Kama kuna jambo lo lote la kusifiwa...” quoting 1 Wakorintho 4:5",
+        "severity": "minor",
+        "source_quote": "bring to light the hidden things of darkness",
+        "suggested_fix": "Replace “ataziweka wazi yaliyofichwa gizani” with “atayaweka wazi yaliyofichwa gizani” to match the noun-class agreement of “yaliyofichwa.”",
+        "translation_quote": "ataziweka wazi yaliyofichwa gizani"
+      }
+    ],
+    "findings_complete": true,
+    "passed": true,
+    "score": 99
+  }
+}

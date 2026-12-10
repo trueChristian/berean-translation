@@ -1,0 +1,32 @@
+{
+  "received_at": "2026-12-10T04:29:51+00:00",
+  "response": {
+    "content": "{\n  \"findings\": [\n    {\n      \"location\": \"html, paragraph beginning „אנו יכולים לצפות להטעיה”\",\n      \"severity\": \"minor\",\n      \"source_quote\": \"reprobate minds\",\n      \"suggested_fix\": \"החליפו את „לדעות פסולות” ב„להשחתת הדעת”.\",\n      \"translation_quote\": \"לדעות פסולות\"\n    },\n    {\n      \"location\": \"html, heading preceding the paragraph about the 14 CDs\",\n      \"severity\": \"minor\",\n      \"source_quote\": \"Blaming sin on pain\",\n      \"suggested_fix\": \"שנו את הכותרת ל„האשמת הכאב בגרימת החטא”.\",\n      \"translation_quote\": \"תליית האשמה בחטא בכאב\"\n    }\n  ],\n  \"findings_complete\": true,\n  \"passed\": true,\n  \"score\": 97\n}",
+    "content_bytes": 752,
+    "content_evidence_truncated": false,
+    "content_sha256": "9928d0a7c9a54605a10fee9582df3edc2f111f8a2fdd4d82043292659fa40030",
+    "finish_reason": "stop",
+    "model": "gpt-6.1-sol",
+    "outcome": "structured_response",
+    "provider_failure": null,
+    "usage": {
+      "completion_tokens": 362,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 151,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 25418,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 24315,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 25780
+    }
+  },
+  "review_attempts": 1,
+  "stage": "review2",
+  "translation_attempts": 1
+}

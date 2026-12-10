@@ -1,0 +1,32 @@
+{
+  "received_at": "2026-12-10T04:29:55+00:00",
+  "response": {
+    "content": "{\n  \"findings\": [\n    {\n      \"location\": \"translation.html, paragraph under “Kama kuna jambo lo lote la kusifiwa...” quoting 1 Wakorintho 4:5\",\n      \"severity\": \"minor\",\n      \"source_quote\": \"bring to light the hidden things of darkness\",\n      \"suggested_fix\": \"Replace “ataziweka wazi yaliyofichwa gizani” with “atayaweka wazi yaliyofichwa gizani” to match the noun-class agreement of “yaliyofichwa.”\",\n      \"translation_quote\": \"ataziweka wazi yaliyofichwa gizani\"\n    }\n  ],\n  \"findings_complete\": true,\n  \"passed\": true,\n  \"score\": 99\n}",
+    "content_bytes": 561,
+    "content_evidence_truncated": false,
+    "content_sha256": "33086391ac4dcb421894f36f0d18d45018ccfe75bdf9c7f5a6106a6b948f906b",
+    "finish_reason": "stop",
+    "model": "gpt-6.1-sol",
+    "outcome": "structured_response",
+    "provider_failure": null,
+    "usage": {
+      "completion_tokens": 290,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 121,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 11833,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 10730,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 12123
+    }
+  },
+  "review_attempts": 1,
+  "stage": "review2",
+  "translation_attempts": 1
+}
