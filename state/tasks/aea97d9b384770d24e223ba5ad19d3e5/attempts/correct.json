@@ -1,0 +1,32 @@
+{
+  "received_at": "2026-12-10T07:22:34+00:00",
+  "response": {
+    "content": "{\"html\":\"<article data-article-id=\\\"6fb626a6-774a-43be-8268-918f4adcaffc\\\">\\n  <p class=\\\"poem\\\">Kau berkata bahwa kau bebas;<br>Namun kau terikat<br>Pada kesenangan,<br>Pada kebencian,<br>Pada pendapat teman-teman sebayamu.</p>\\n  <p class=\\\"poem\\\">Aku berkata bahwa aku terikat;<br>Namun aku bebas<br>Untuk melayani,<br>Untuk mengasihi,<br>Untuk tunduk pada kehendak Tuhanku.</p>\\n  <p class=\\\"poem\\\">Dan dalam kebebasanku yang terikat ini,<br>Aku jauh lebih bebas<br>Daripada dirimu<br>Dalam belenggumu yang kau anggap kebebasan.</p>\\n</article>\\n\",\"section\":null,\"subtitle\":null,\"title\":\"Benar-Benar Bebas\"}",
+    "content_bytes": 611,
+    "content_evidence_truncated": false,
+    "content_sha256": "b25ac982e37d63952e3c73fa4bde2d38aacff65ec0e072dc5aa12871c091ec72",
+    "finish_reason": "stop",
+    "model": "gpt-6-luna",
+    "outcome": "structured_response",
+    "provider_failure": null,
+    "usage": {
+      "completion_tokens": 500,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 284,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 1317,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 1314,
+        "cached_tokens": 0
+      },
+      "total_tokens": 1817
+    }
+  },
+  "review_attempts": 1,
+  "stage": "correct",
+  "translation_attempts": 2
+}

@@ -1,0 +1,30 @@
+{
+  "provenance": {
+    "model": "gpt-6-luna",
+    "request_id": "a4bb23ae-4889-4b94-aaf2-31abd20e626e",
+    "response_id": "chatcmpl-EtSYTMN6kZn6JfGWb1ZKAkwK6DWjV",
+    "usage": {
+      "completion_tokens": 500,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 284,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 1317,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 1314,
+        "cached_tokens": 0
+      },
+      "total_tokens": 1817
+    }
+  },
+  "received_at": "2026-12-10T07:22:34+00:00",
+  "result": {
+    "html": "<article data-article-id=\"6fb626a6-774a-43be-8268-918f4adcaffc\">\n  <p class=\"poem\">Kau berkata bahwa kau bebas;<br>Namun kau terikat<br>Pada kesenangan,<br>Pada kebencian,<br>Pada pendapat teman-teman sebayamu.</p>\n  <p class=\"poem\">Aku berkata bahwa aku terikat;<br>Namun aku bebas<br>Untuk melayani,<br>Untuk mengasihi,<br>Untuk tunduk pada kehendak Tuhanku.</p>\n  <p class=\"poem\">Dan dalam kebebasanku yang terikat ini,<br>Aku jauh lebih bebas<br>Daripada dirimu<br>Dalam belenggumu yang kau anggap kebebasan.</p>\n</article>\n",
+    "section": null,
+    "subtitle": null,
+    "title": "Benar-Benar Bebas"
+  }
+}
