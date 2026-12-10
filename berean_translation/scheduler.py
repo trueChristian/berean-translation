@@ -6,10 +6,11 @@ It never changes translation history or calls the model provider.
 from __future__ import annotations
 
 from datetime import datetime, timedelta, timezone
+from decimal import Decimal
 import re
 from urllib.error import HTTPError
 
-from . import autonomous, downstream, manual_admission, submission_pacing
+from . import autonomous, downstream, manual_admission, monthly_budget, submission_pacing
 from .common import ContractError, json_hash, read_json
 from .engine import Engine
 from .queue import github_request
@@ -48,6 +49,9 @@ def work_reason(engine, *, at=None):
             return 'submitted_batches'
     if not submission_pacing.ready(config, state, at=at, batches=batches):
         return None  # Scheduled fallback revisits a queue waiting only for pacing.
+    budget = monthly_budget.snapshot(config, state, at=at, batches=batches)
+    if budget['enabled'] and (budget['issues'] or Decimal(budget['available_usd']) <= 0):
+        return None  # Keep collection above; new purchases wait for released credit.
     # A received provider rejection temporarily prevents every new creation.
     # Keep collecting existing remote work above, but let the scheduled fallback
     # revisit a backoff-only queue instead of dispatching idle workers repeatedly.
@@ -61,17 +65,35 @@ def work_reason(engine, *, at=None):
             raise ContractError('Provider retry deadline is invalid; do not guess permission to continue') from exc
         if deadline > (at or datetime.now(timezone.utc)):
             return None
+    pending_prepared = False
     for batch in batches:
         campaign = campaigns.get(batch['campaign'], {})
         if batch['status'] == 'prepared' and _submittable(config, campaign):
             if any(not engine.human_protected(by_id[i]['language'], by_id[i]['article_id'])
                    for i in batch['tasks'] if i in by_id):
-                return 'prepared_batches'
-    for task in tasks:
+                pending_prepared = True
+                if not budget['enabled']:
+                    return 'prepared_batches'
+                costs = monthly_budget.request_costs(state, batch)
+                if costs[batch['custom_ids'][0]] <= Decimal(budget['available_usd']):
+                    return 'prepared_batches'
+    if pending_prepared:
+        return None  # Existing payloads retain priority over new cheap work.
+    ordered_tasks = sorted(tasks, key=lambda task: (task['campaign'], task['stage'],
+        task['review_model'] if task['stage'].startswith('review') else task['model'], task['id']))
+    for task in ordered_tasks:
         if (task['status'] == 'queued' and not task.get('batch')
                 and _submittable(config, campaigns[task['campaign']])
                 and manual_admission.admitted(state, task)
                 and not engine.human_protected(task['language'], task['article_id'])):
+            if budget['enabled']:
+                from .requests import build_request
+                try:
+                    _, cost, _ = build_request(config, state, task, campaign=campaigns[task['campaign']])
+                except ContractError:
+                    return 'queued_tasks'  # Let the writer record its ordinary diagnostic.
+                if Decimal(str(cost)) > Decimal(budget['available_usd']):
+                    return None
             return 'queued_tasks'
     for campaign in campaigns.values():
         if campaign.get('cancel_requested') or campaign.get('dry_run'):

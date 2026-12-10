@@ -114,8 +114,11 @@ def _validate_publication_history(state, tasks):
 
 def validate_repository(config, check_index=True):
     state = State(config.root)
-    from . import spending
+    from . import monthly_budget, spending
     spending.validate(state)
+    policy = state.read(monthly_budget.POLICY_PATH)
+    if policy is not None and policy != monthly_budget.POLICY:
+        raise ContractError('Monthly spending policy audit record changed')
     result = validate_publications(config, check_index=check_index)
     records = state.records()
     seen = set()
@@ -175,6 +178,42 @@ def validate_repository(config, check_index=True):
             raise ContractError('Duplicate batch request identities')
         if any(identity not in tasks for identity in batch['tasks']):
             raise ContractError('Batch references a missing task')
+        if 'monthly_budget_reservations' in batch:
+            monthly_budget._reservation(batch, monthly_budget.batch_cost(state, batch))
+        for intent in batch.get('uncreated_submission_intents', []):
+            if (not isinstance(intent, dict) or set(intent) != {
+                    'submission_started_at', 'closed_at', 'reason'}
+                    or intent.get('reason') not in ('monthly_budget_period_changed', 'monthly_budget_allowance_changed')):
+                raise ContractError('Uncreated monthly submission intent is invalid')
+            monthly_budget._stamp(intent['submission_started_at'])
+            monthly_budget._stamp(intent['closed_at'])
+        if 'budget_partition_children' in batch:
+            identities = batch['budget_partition_children']
+            if (not isinstance(identities, list) or len(identities) != 2
+                    or any(not isinstance(identity, str) for identity in identities)
+                    or len(set(identities)) != 2 or batch['id'] in identities
+                    or batch['status'] != 'cancelled_before_submission'
+                    or batch.get('remote_id') or batch.get('submission_started_at')):
+                raise ContractError('Monthly batch partition is not proven unsubmitted')
+            children = [batches.get(identity) for identity in identities]
+            if any(not child or child.get('budget_partition_parent') != batch['id']
+                   or any(child.get(key) != batch.get(key) for key in ('campaign', 'stage', 'model'))
+                   for child in children):
+                raise ContractError('Monthly batch partition lost its reciprocal ownership')
+            if ([identity for child in children for identity in child['custom_ids']] != batch['custom_ids']
+                    or [identity for child in children for identity in child['tasks']] != batch['tasks']):
+                raise ContractError('Monthly batch partition duplicated, omitted or reordered requests')
+            child_payloads = [state.path(f'state/batches/{child["id"]}/input.jsonl').read_bytes()
+                              for child in children]
+            if b''.join(child_payloads) != payload:
+                raise ContractError('Monthly batch partition changed the original payload bytes')
+            for child in children:
+                if money(child['reserved_usd']) != monthly_budget.batch_cost(state, child):
+                    raise ContractError('Monthly batch partition changed its exact request cost bounds')
+        if batch.get('budget_partition_parent'):
+            parent = batches.get(batch['budget_partition_parent'])
+            if not parent or parent.get('budget_partition_children', []).count(batch['id']) != 1:
+                raise ContractError('Monthly batch partition parent is missing or inconsistent')
         if batch.get('replacement_batch'):
             replacement = batches.get(batch['replacement_batch'])
             if not replacement or replacement.get('reservation_reused_from') != batch['id']:

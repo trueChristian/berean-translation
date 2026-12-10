@@ -167,6 +167,7 @@ def setup(root, *, review_contract_version=None):
     # Most lifecycle tests run stages immediately. Pacing tests opt in with a
     # controlled clock and exercise the production submission path explicitly.
     runtime['batch_submission_interval_seconds'] = 0
+    runtime['monthly_budget_usd'] = None
     runtime['automatic_new_translation'] = False
     runtime['autonomous_translation']['enabled'] = False
     runtime['automatic_downstream_recovery'].update(enabled=False, total_budget_usd=0)

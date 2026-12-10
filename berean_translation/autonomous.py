@@ -931,10 +931,14 @@ def frontier(config, state, tasks, *, work_summary=None):
     if authority is None:
         funding['allocated_usd'] = sum((money(item['allocation_usd']) for item in legacy_allocations(state)), money(0))
         funding['gross_allocated_usd'] = funding['allocated_usd']
+    from . import monthly_budget
+    monthly_limit = monthly_budget.limit(config)
     return {'format_version': '2', 'derived': True, 'automatic_policy_version': 3,
             'source_revision': state.read('state/source.json', {}).get('revision'),
             'automatic_enabled': enabled(config), 'approved_total_usd': None,
-            'budget_enforcement': 'none', 'spending_policy': spending.POLICY_ID,
+            'budget_enforcement': 'monthly_calendar_pacing' if monthly_limit is not None else 'none',
+            'spending_policy': monthly_budget.POLICY['authorization'] if monthly_limit is not None else spending.POLICY_ID,
+            **({'monthly_budget_usd': float(monthly_limit)} if monthly_limit is not None else {}),
             'historical_approved_total_usd': authority.get('approved_total_usd') if authority else None,
             'committed_usd': float(funding['allocated_usd']),
             'gross_allocated_usd': float(funding.get('gross_allocated_usd', 0)),
