@@ -1,0 +1,32 @@
+{
+  "received_at": "2026-12-10T05:07:13+00:00",
+  "response": {
+    "content": "{\"findings\":[{\"location\":\"translation.html: παράγραφοι που αρχίζουν «Βλέπω την πανδημία» και «Ας προσέχουμε»\",\"severity\":\"minor\",\"source_quote\":\"a ripple-effect or domino-effect [...] a negative ripple effect on us as believers\",\"suggested_fix\":\"Αντικαταστήστε το «ένα κυματιστό ή ντόμινο αποτέλεσμα» με «μια αλυσιδωτή αντίδραση ή ένα φαινόμενο ντόμινο» και το «θα έχουν τελικά αρνητικό κυματιστό αντίκτυπο σε εμάς ως πιστούς» με «θα έχουν τελικά αλυσιδωτές αρνητικές συνέπειες για εμάς ως πιστούς». Διατηρήστε την υπάρχουσα δομή HTML.\",\"translation_quote\":\"ένα κυματιστό ή ντόμινο αποτέλεσμα [...] αρνητικό κυματιστό αντίκτυπο σε εμάς ως πιστούς\"}],\"findings_complete\":true,\"passed\":true,\"score\":97}",
+    "content_bytes": 1068,
+    "content_evidence_truncated": false,
+    "content_sha256": "8064204134c5b14786616e1a02b1f5058edb2dcfe9bcb207b9e88066ce795d38",
+    "finish_reason": "stop",
+    "model": "gpt-6.1-sol",
+    "outcome": "structured_response",
+    "provider_failure": null,
+    "usage": {
+      "completion_tokens": 291,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 56,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 7040,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 7037,
+        "cached_tokens": 0
+      },
+      "total_tokens": 7331
+    }
+  },
+  "review_attempts": 1,
+  "stage": "review1",
+  "translation_attempts": 0
+}

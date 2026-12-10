@@ -5,11 +5,41 @@
   "autonomous_recovery": true,
   "base_html_sha256": null,
   "base_metadata_sha256": null,
-  "batch": "7ea9fa1b11e44dcab8038c322904f4e5",
   "campaign": "auto-70bc8f0fa2a686c5ed54f6de21f7e16cc4947700371c99f6d00920cf2630385a",
   "created_at": "2026-12-07T08:48:48+00:00",
-  "events": [],
-  "findings": [],
+  "events": [
+    {
+      "model": "gpt-6.1-sol",
+      "stage": "review1",
+      "usage": {
+        "completion_tokens": 291,
+        "completion_tokens_details": {
+          "accepted_prediction_tokens": 0,
+          "audio_tokens": 0,
+          "reasoning_tokens": 56,
+          "rejected_prediction_tokens": 0
+        },
+        "prompt_tokens": 7040,
+        "prompt_tokens_details": {
+          "audio_tokens": 0,
+          "cache_write_tokens": 7037,
+          "cached_tokens": 0
+        },
+        "total_tokens": 7331
+      }
+    }
+  ],
+  "failure_kind": "structured_response",
+  "findings": [
+    {
+      "location": "translation.html: παράγραφοι που αρχίζουν «Βλέπω την πανδημία» και «Ας προσέχουμε»",
+      "severity": "minor",
+      "source_quote": "a ripple-effect or domino-effect [...] a negative ripple effect on us as believers",
+      "suggested_fix": "Αντικαταστήστε το «ένα κυματιστό ή ντόμινο αποτέλεσμα» με «μια αλυσιδωτή αντίδραση ή ένα φαινόμενο ντόμινο» και το «θα έχουν τελικά αρνητικό κυματιστό αντίκτυπο σε εμάς ως πιστούς» με «θα έχουν τελικά αλυσιδωτές αρνητικές συνέπειες για εμάς ως πιστούς». Διατηρήστε την υπάρχουσα δομή HTML.",
+      "translation_quote": "ένα κυματιστό ή ντόμινο αποτέλεσμα [...] αρνητικό κυματιστό αντίκτυπο σε εμάς ως πιστούς"
+    }
+  ],
+  "finished_at": "2026-12-10T05:07:13+00:00",
   "id": "d9d8dd6a8696e76a93071fb3e57cb911",
   "issue_id": "1933c1f0-be1f-561a-b470-79a5ced64c04",
   "language": "ell",
@@ -98,9 +128,11 @@
     }
   },
   "protected": false,
+  "quality_score": 97,
   "rejection_reason": "Audit the full candidate against the authoritative English and substantiate each finding",
   "review_attempts": 1,
   "review_model": "gpt-6.1-sol",
+  "review_model_actual": "gpt-6.1-sol",
   "source_snapshot": "state/sources/08023a05d53dc6bd22a9177fbda131edfdc7c55d1f65f9b60a5d0b2ca28e7dfc.json",
   "stage": "review1",
   "stage_budget": {
@@ -115,7 +147,7 @@
     "total_reserved_usd": 0.751687,
     "version": 1
   },
-  "status": "in_batch",
+  "status": "complete",
   "translation_attempts": 0,
   "translation_key": "638ffc8e59099baf2aea4d3ff147935b68127324804d36e99f77026b29a9def3",
   "translation_model_actual": "gpt-6-luna"
