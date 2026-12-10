@@ -5,7 +5,6 @@
   "autonomous_recovery": true,
   "base_html_sha256": null,
   "base_metadata_sha256": null,
-  "batch": "0872ee0ddf034ad3bdec8c05e70f017f",
   "campaign": "auto-1f2b3c85da0d25a415801244652a0b202944ecadf0e46d9ab6903c79aa63eecc",
   "created_at": "2026-12-10T02:00:10+00:00",
   "events": [
@@ -28,32 +27,31 @@
         },
         "total_tokens": 30596
       }
+    },
+    {
+      "model": "gpt-6.1-sol",
+      "stage": "review2",
+      "usage": {
+        "completion_tokens": 87,
+        "completion_tokens_details": {
+          "accepted_prediction_tokens": 0,
+          "audio_tokens": 0,
+          "reasoning_tokens": 55,
+          "rejected_prediction_tokens": 0
+        },
+        "prompt_tokens": 20154,
+        "prompt_tokens_details": {
+          "audio_tokens": 0,
+          "cache_write_tokens": 19051,
+          "cached_tokens": 1100
+        },
+        "total_tokens": 20241
+      }
     }
   ],
   "failure_kind": "structured_response",
-  "findings": [
-    {
-      "location": "脚注3",
-      "severity": "major",
-      "source_quote": "“the term ‘Anabaptist’ generally refers to the non-resistant groups”",
-      "suggested_fix": "将“主张非暴力抵抗的群体”改为“主张不抵抗的群体”或“非抵抗主义群体”，以表达拒绝抵抗的意思。",
-      "translation_quote": "“再洗礼派”一词通常指源自重洗运动、主张非暴力抵抗的群体。"
-    },
-    {
-      "location": "正文：萨特勒意识到再洗礼派运动需要巩固一段",
-      "severity": "major",
-      "source_quote": "“The term ‘Anabaptists’ was being loosely applied to libertarians, mystics, and even militant social rebels.”",
-      "suggested_fix": "将“自由意志论者”改为“放纵派”或其他能表达此处历史语境中 libertarians（放纵派）含义的说法。",
-      "translation_quote": "“再洗礼派”这一称呼被宽泛地用于自由意志论者、神秘主义者，甚至激进的社会反叛者。"
-    },
-    {
-      "location": "脚注3",
-      "severity": "major",
-      "source_quote": "“The libertines, mystics, and militant social revolutionaries failed to crystallize into anything enduring.”",
-      "suggested_fix": "将“自由意志论者”改为“放纵派”或其他能表达 libertines 含义的说法。",
-      "translation_quote": "自由意志论者、神秘主义者和激进的社会革命者未能发展成任何持久的团体。"
-    }
-  ],
+  "findings": [],
+  "finished_at": "2026-12-10T03:38:02+00:00",
   "id": "c00d91726e40657ddf425d1afea60b65",
   "issue_id": "52c67fc6-2d91-51a3-ae55-c8134ad2ed53",
   "language": "cmn",
@@ -142,9 +140,11 @@
     }
   },
   "protected": false,
+  "quality_score": 98,
   "rejection_reason": "Audit the full candidate against the authoritative English and substantiate each finding",
   "review_attempts": 1,
   "review_model": "gpt-6.1-sol",
+  "review_model_actual": "gpt-6.1-sol",
   "source_snapshot": "state/sources/9ae1d07f2c4b44fee107684b774b510897d65e96d040f5d3fc1f5a67b1bcf3ee.json",
   "stage": "review2",
   "stage_budget": {
@@ -158,7 +158,7 @@
     "total_reserved_usd": 1.043315,
     "version": 1
   },
-  "status": "in_batch",
+  "status": "complete",
   "translation_attempts": 1,
   "translation_key": "c81571b8407de495dc2d6d1aafeb37f3c4d16918830be5c912401ea5d01be232",
   "translation_model_actual": "gpt-6.1-sol"

@@ -1,0 +1,32 @@
+{
+  "received_at": "2026-12-10T03:37:59+00:00",
+  "response": {
+    "content": "{\"findings\":[{\"location\":\"html, stycket som börjar ”Den Belgienfödde teologen hävdade”\",\"severity\":\"minor\",\"source_quote\":\"the Holy Spirit is operating and present\",\"suggested_fix\":\"Ändra ”den heliga Ande verkar och är närvarande” till ”den helige Ande verkar och är närvarande”.\",\"translation_quote\":\"den heliga Ande verkar och är närvarande\"}],\"findings_complete\":true,\"passed\":true,\"score\":98}",
+    "content_bytes": 418,
+    "content_evidence_truncated": false,
+    "content_sha256": "53d714a7944fa8d698fea42228d3f557d27f562daa63ac0137f77d2f763e215b",
+    "finish_reason": "stop",
+    "model": "gpt-6.1-sol",
+    "outcome": "structured_response",
+    "provider_failure": null,
+    "usage": {
+      "completion_tokens": 225,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 108,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 4962,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 3859,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 5187
+    }
+  },
+  "review_attempts": 1,
+  "stage": "review2",
+  "translation_attempts": 1
+}

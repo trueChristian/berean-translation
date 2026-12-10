@@ -1,0 +1,14 @@
+{
+  "findings": [
+    {
+      "location": "translation.html — tabella del consumo energetico, riga «Stati Uniti»",
+      "severity": "minor",
+      "source_quote": "United States&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;11,485",
+      "suggested_fix": "Sostituire «11,485» con «11.485», mantenendo invariati i tag e gli spazi HTML, per indicare senza ambiguità undicimilaquattrocentottantacinque secondo le convenzioni italiane.",
+      "translation_quote": "Stati Uniti&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;11,485"
+    }
+  ],
+  "outcome": "complete",
+  "reason": null,
+  "stage": "terminal"
+}

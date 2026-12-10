@@ -1,0 +1,32 @@
+{
+  "received_at": "2026-12-10T03:38:03+00:00",
+  "response": {
+    "content": "{\"findings\":[{\"location\":\"translation.html, Absatz beginnend mit „Durch diese seelische und körperliche Tragödie“\",\"severity\":\"minor\",\"source_quote\":\"she believed God for forgiveness through the blood of Jesus Christ\",\"suggested_fix\":\"Ersetze „vertraute sie Gott auf Vergebung durch das Blut Jesu Christi“ durch „vertraute sie auf Gottes Vergebung durch das Blut Jesu Christi“.\",\"translation_quote\":\"vertraute sie Gott auf Vergebung durch das Blut Jesu Christi\"}],\"findings_complete\":true,\"passed\":true,\"score\":98}",
+    "content_bytes": 528,
+    "content_evidence_truncated": false,
+    "content_sha256": "afa08797b8197898a277780e6aad155561157cb858b17e2295c3833c77a47ee8",
+    "finish_reason": "stop",
+    "model": "gpt-6.1-sol",
+    "outcome": "structured_response",
+    "provider_failure": null,
+    "usage": {
+      "completion_tokens": 225,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 93,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 12468,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 11365,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 12693
+    }
+  },
+  "review_attempts": 1,
+  "stage": "review2",
+  "translation_attempts": 1
+}

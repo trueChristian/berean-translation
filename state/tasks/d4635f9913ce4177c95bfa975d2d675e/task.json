@@ -5,7 +5,6 @@
   "autonomous_recovery": true,
   "base_html_sha256": null,
   "base_metadata_sha256": null,
-  "batch": "0872ee0ddf034ad3bdec8c05e70f017f",
   "campaign": "auto-1f2b3c85da0d25a415801244652a0b202944ecadf0e46d9ab6903c79aa63eecc",
   "created_at": "2026-12-10T02:00:14+00:00",
   "events": [
@@ -28,18 +27,39 @@
         },
         "total_tokens": 18740
       }
+    },
+    {
+      "model": "gpt-6.1-sol",
+      "stage": "review2",
+      "usage": {
+        "completion_tokens": 225,
+        "completion_tokens_details": {
+          "accepted_prediction_tokens": 0,
+          "audio_tokens": 0,
+          "reasoning_tokens": 93,
+          "rejected_prediction_tokens": 0
+        },
+        "prompt_tokens": 12468,
+        "prompt_tokens_details": {
+          "audio_tokens": 0,
+          "cache_write_tokens": 11365,
+          "cached_tokens": 1100
+        },
+        "total_tokens": 12693
+      }
     }
   ],
   "failure_kind": "structured_response",
   "findings": [
     {
-      "location": "KATES VATER, Absatz 1",
-      "severity": "major",
-      "source_quote": "eventually he gave up preaching altogether and then even his profession of religion.",
-      "suggested_fix": "„Schließlich gab er das Predigen ganz auf und legte dann sogar sein Bekenntnis zum Glauben ab.“ ändern zu „Schließlich gab er das Predigen ganz auf und gab dann sogar seinen Glauben auf.“",
-      "translation_quote": "„schließlich gab er das Predigen ganz auf und legte dann sogar sein Bekenntnis zum Glauben ab.“"
+      "location": "translation.html, Absatz beginnend mit „Durch diese seelische und körperliche Tragödie“",
+      "severity": "minor",
+      "source_quote": "she believed God for forgiveness through the blood of Jesus Christ",
+      "suggested_fix": "Ersetze „vertraute sie Gott auf Vergebung durch das Blut Jesu Christi“ durch „vertraute sie auf Gottes Vergebung durch das Blut Jesu Christi“.",
+      "translation_quote": "vertraute sie Gott auf Vergebung durch das Blut Jesu Christi"
     }
   ],
+  "finished_at": "2026-12-10T03:38:03+00:00",
   "id": "d4635f9913ce4177c95bfa975d2d675e",
   "issue_id": "53fc67f3-b7cd-4f33-a6d7-1e506a2154b0",
   "language": "deu",
@@ -128,9 +148,11 @@
     }
   },
   "protected": false,
+  "quality_score": 98,
   "rejection_reason": "Audit the full candidate against the authoritative English and substantiate each finding",
   "review_attempts": 1,
   "review_model": "gpt-6.1-sol",
+  "review_model_actual": "gpt-6.1-sol",
   "source_snapshot": "state/sources/e186d1a41b522ffb1a5a28d03af7515edb9773304dbc2517190878bdf06a9d45.json",
   "stage": "review2",
   "stage_budget": {
@@ -144,7 +166,7 @@
     "total_reserved_usd": 0.984027,
     "version": 1
   },
-  "status": "in_batch",
+  "status": "complete",
   "translation_attempts": 1,
   "translation_key": "37608222675fb0070ab3cf75d435aef281b0407e860763eeab7d13661daa2597",
   "translation_model_actual": "gpt-6.1-sol"

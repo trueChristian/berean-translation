@@ -5,7 +5,6 @@
   "autonomous_recovery": true,
   "base_html_sha256": null,
   "base_metadata_sha256": null,
-  "batch": "0872ee0ddf034ad3bdec8c05e70f017f",
   "campaign": "auto-1f2b3c85da0d25a415801244652a0b202944ecadf0e46d9ab6903c79aa63eecc",
   "created_at": "2026-12-10T02:00:16+00:00",
   "events": [
@@ -28,25 +27,31 @@
         },
         "total_tokens": 18015
       }
+    },
+    {
+      "model": "gpt-6.1-sol",
+      "stage": "review2",
+      "usage": {
+        "completion_tokens": 79,
+        "completion_tokens_details": {
+          "accepted_prediction_tokens": 0,
+          "audio_tokens": 0,
+          "reasoning_tokens": 47,
+          "rejected_prediction_tokens": 0
+        },
+        "prompt_tokens": 11860,
+        "prompt_tokens_details": {
+          "audio_tokens": 0,
+          "cache_write_tokens": 10757,
+          "cached_tokens": 1100
+        },
+        "total_tokens": 11939
+      }
     }
   ],
   "failure_kind": "structured_response",
-  "findings": [
-    {
-      "location": "الفقرة الأخيرة من قسم «ماذا سيظن الناس؟»؛ اقتباس أمثال 29:25",
-      "severity": "major",
-      "source_quote": "“The fear of man bringeth a snare: but whoso putteth his trust in the LORD shall be safe.”",
-      "suggested_fix": "استبدل «والمتكل على الرب يُرفع» بـ«أما المتكل على الرب فيكون آمنًا» أو صياغة عربية أمينة أخرى لمعنى «shall be safe».",
-      "translation_quote": "«خشية الناس تضع شركًا، والمتكل على الرب يُرفع»."
-    },
-    {
-      "location": "الفقرة التي تبدأ «تعلم معظم الأوساط الدينية اليوم…»",
-      "severity": "minor",
-      "source_quote": "“Men will explain away 1900 years of Biblical teaching based on ‘new light’ and new translations.”",
-      "suggested_fix": "أعد صياغة العبارة لتفيد أن الرجال يطرحون جانبًا تعاليم الكتاب المقدس المتراكمة على مدى 1900 سنة، مستندين إلى «نور جديد» وترجمات جديدة؛ مثل: «يتنصل الرجال من تعاليم الكتاب المقدس التي امتدت 1900 سنة، مستندين إلى…».",
-      "translation_quote": "«يفسر الرجال تعاليم الكتاب المقدس على مدى 1900 سنة بعيدًا، استنادًا إلى «نور جديد» وترجمات جديدة»."
-    }
-  ],
+  "findings": [],
+  "finished_at": "2026-12-10T03:37:59+00:00",
   "id": "24e73009890225cacab1aae205e5749c",
   "issue_id": "5506718d-515a-46be-9107-b916f8f90710",
   "language": "ara",
@@ -135,9 +140,11 @@
     }
   },
   "protected": false,
+  "quality_score": 99,
   "rejection_reason": "Audit the full candidate against the authoritative English and substantiate each finding",
   "review_attempts": 1,
   "review_model": "gpt-6.1-sol",
+  "review_model_actual": "gpt-6.1-sol",
   "source_snapshot": "state/sources/321f4ef73d90da5a70dcbcd390164566e7c59e517af1c634b746b202b6cd7299.json",
   "stage": "review2",
   "stage_budget": {
@@ -151,7 +158,7 @@
     "total_reserved_usd": 0.612417,
     "version": 1
   },
-  "status": "in_batch",
+  "status": "complete",
   "translation_attempts": 1,
   "translation_key": "bf3cf2efa85b8d13eb5c1476dc4759ac5c7b1610f4ec3320db856d0b74051272",
   "translation_model_actual": "gpt-6.1-sol"

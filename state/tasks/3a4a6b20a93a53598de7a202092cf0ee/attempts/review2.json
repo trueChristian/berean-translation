@@ -1,0 +1,32 @@
+{
+  "received_at": "2026-12-10T03:37:59+00:00",
+  "response": {
+    "content": "{\"findings\":[{\"location\":\"translation.html, paragraph beginning “Kupitia msiba huu wa kihisia na kimwili”\",\"severity\":\"minor\",\"source_quote\":\"As the Father healed her broken soul\",\"suggested_fix\":\"Badili “Baba alipouponya nafsi yake iliyovunjika” kuwa “Baba alipoiponya nafsi yake iliyovunjika”.\",\"translation_quote\":\"Baba alipouponya nafsi yake iliyovunjika\"}],\"findings_complete\":true,\"passed\":true,\"score\":98}",
+    "content_bytes": 424,
+    "content_evidence_truncated": false,
+    "content_sha256": "7403d6901f47784eda3f6c8b4bd1974d7f8111fc71119ea99fd62d951194ab19",
+    "finish_reason": "stop",
+    "model": "gpt-6.1-sol",
+    "outcome": "structured_response",
+    "provider_failure": null,
+    "usage": {
+      "completion_tokens": 216,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 94,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 13327,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 12224,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 13543
+    }
+  },
+  "review_attempts": 1,
+  "stage": "review2",
+  "translation_attempts": 1
+}

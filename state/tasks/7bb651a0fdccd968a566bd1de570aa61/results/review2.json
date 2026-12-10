@@ -1,0 +1,38 @@
+{
+  "provenance": {
+    "model": "gpt-6.1-sol",
+    "request_id": "d6594fe2-0b4e-4a83-895a-4147d2ee96c2",
+    "response_id": "chatcmpl-EtP3PmlJogshxQTq6kROls27nKFIN",
+    "usage": {
+      "completion_tokens": 260,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 62,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 4762,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 3659,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 5022
+    }
+  },
+  "received_at": "2026-12-10T03:38:00+00:00",
+  "result": {
+    "findings": [
+      {
+        "location": "html, liste introductive, troisième et quatrième éléments",
+        "severity": "minor",
+        "source_quote": "<li>A question that can be answered to the edification of all.</li>\n    <li>An area of spiritual growth, obtained by one of the exercises suggested in the magazine.</li>",
+        "suggested_fix": "Rétablir l’ordre des deux éléments : <li>Une question à laquelle on pourrait répondre pour l’édification de tous.</li> puis <li>Un progrès spirituel réalisé grâce à l’un des exercices proposés dans le magazine.</li>",
+        "translation_quote": "<li>Un progrès spirituel réalisé grâce à l’un des exercices proposés dans le magazine.</li>\n    <li>Une question à laquelle on pourrait répondre pour l’édification de tous.</li>"
+      }
+    ],
+    "findings_complete": true,
+    "passed": true,
+    "score": 98
+  }
+}

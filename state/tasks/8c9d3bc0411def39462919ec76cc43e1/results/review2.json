@@ -1,0 +1,38 @@
+{
+  "provenance": {
+    "model": "gpt-6.1-sol",
+    "request_id": "52c5f625-cc04-4945-9638-ac4579b2315a",
+    "response_id": "chatcmpl-EtP3YdzWRWA7KZ7YAShjfj15Jfaii",
+    "usage": {
+      "completion_tokens": 256,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 91,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 10010,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 8907,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 10266
+    }
+  },
+  "received_at": "2026-12-10T03:38:01+00:00",
+  "result": {
+    "findings": [
+      {
+        "location": "translation.html — tabella del consumo energetico, riga «Stati Uniti»",
+        "severity": "minor",
+        "source_quote": "United States&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;11,485",
+        "suggested_fix": "Sostituire «11,485» con «11.485», mantenendo invariati i tag e gli spazi HTML, per indicare senza ambiguità undicimilaquattrocentottantacinque secondo le convenzioni italiane.",
+        "translation_quote": "Stati Uniti&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;11,485"
+      }
+    ],
+    "findings_complete": true,
+    "passed": true,
+    "score": 98
+  }
+}

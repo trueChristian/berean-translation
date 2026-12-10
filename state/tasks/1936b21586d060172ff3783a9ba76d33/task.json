@@ -5,7 +5,6 @@
   "autonomous_recovery": true,
   "base_html_sha256": null,
   "base_metadata_sha256": null,
-  "batch": "0872ee0ddf034ad3bdec8c05e70f017f",
   "campaign": "auto-1f2b3c85da0d25a415801244652a0b202944ecadf0e46d9ab6903c79aa63eecc",
   "created_at": "2026-12-10T02:00:16+00:00",
   "events": [
@@ -28,18 +27,39 @@
         },
         "total_tokens": 18563
       }
+    },
+    {
+      "model": "gpt-6.1-sol",
+      "stage": "review2",
+      "usage": {
+        "completion_tokens": 179,
+        "completion_tokens_details": {
+          "accepted_prediction_tokens": 0,
+          "audio_tokens": 0,
+          "reasoning_tokens": 43,
+          "rejected_prediction_tokens": 0
+        },
+        "prompt_tokens": 12238,
+        "prompt_tokens_details": {
+          "audio_tokens": 0,
+          "cache_write_tokens": 11135,
+          "cached_tokens": 1100
+        },
+        "total_tokens": 12417
+      }
     }
   ],
   "failure_kind": "structured_response",
   "findings": [
     {
-      "location": "Paragraph beginning “Neno la Kigiriki philema”",
-      "severity": "major",
-      "source_quote": "“Seeing ye have purified your souls in obeying the truth through the Spirit unto unfeigned love of the brethren, see that ye love one another with a pure heart fervently”",
-      "suggested_fix": "Restore the omitted phrase “through the Spirit” in the Kiswahili quotation, for example: “kwa kuitii kweli kwa njia ya Roho,” while retaining the rest of the quotation’s meaning.",
-      "translation_quote": "“Kwa kuwa mmejitakasa roho zenu kwa kuitii kweli, hata kuufikilia upendo wa ndugu usio na unafiki, basi pendaneni kwa moyo safi sana”"
+      "location": "translation.html, paragraph beginning “Sehemu kubwa ya ulimwengu wa kidini”",
+      "severity": "minor",
+      "source_quote": "preach things that tickle the ears of their parishioners",
+      "suggested_fix": "Badili “mambo yanayozifurahisha sikio za waumini wao” kuwa “mambo yanayoyafurahisha masikio ya waumini wao”.",
+      "translation_quote": "mambo yanayozifurahisha sikio za waumini wao"
     }
   ],
+  "finished_at": "2026-12-10T03:37:59+00:00",
   "id": "1936b21586d060172ff3783a9ba76d33",
   "issue_id": "5506718d-515a-46be-9107-b916f8f90710",
   "language": "swa",
@@ -128,9 +148,11 @@
     }
   },
   "protected": false,
+  "quality_score": 98,
   "rejection_reason": "Audit the full candidate against the authoritative English and substantiate each finding",
   "review_attempts": 1,
   "review_model": "gpt-6.1-sol",
+  "review_model_actual": "gpt-6.1-sol",
   "source_snapshot": "state/sources/321f4ef73d90da5a70dcbcd390164566e7c59e517af1c634b746b202b6cd7299.json",
   "stage": "review2",
   "stage_budget": {
@@ -144,7 +166,7 @@
     "total_reserved_usd": 0.603111,
     "version": 1
   },
-  "status": "in_batch",
+  "status": "complete",
   "translation_attempts": 1,
   "translation_key": "bf3cf2efa85b8d13eb5c1476dc4759ac5c7b1610f4ec3320db856d0b74051272",
   "translation_model_actual": "gpt-6.1-sol"

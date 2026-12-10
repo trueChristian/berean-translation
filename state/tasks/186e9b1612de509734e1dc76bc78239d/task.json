@@ -5,7 +5,6 @@
   "autonomous_recovery": true,
   "base_html_sha256": null,
   "base_metadata_sha256": null,
-  "batch": "0872ee0ddf034ad3bdec8c05e70f017f",
   "campaign": "auto-1f2b3c85da0d25a415801244652a0b202944ecadf0e46d9ab6903c79aa63eecc",
   "created_at": "2026-12-10T02:00:17+00:00",
   "events": [
@@ -28,18 +27,40 @@
         },
         "total_tokens": 17515
       }
+    },
+    {
+      "model": "gpt-6.1-sol",
+      "stage": "review2",
+      "usage": {
+        "completion_tokens": 264,
+        "completion_tokens_details": {
+          "accepted_prediction_tokens": 0,
+          "audio_tokens": 0,
+          "reasoning_tokens": 112,
+          "rejected_prediction_tokens": 0
+        },
+        "prompt_tokens": 11647,
+        "prompt_tokens_details": {
+          "audio_tokens": 0,
+          "cache_write_tokens": 10544,
+          "cached_tokens": 1100
+        },
+        "total_tokens": 11911
+      }
     }
   ],
-  "failure_kind": "structured_response",
+  "failure": "Final review failed; a recovery continuation must pass admission",
+  "failure_kind": "quality_rejection",
   "findings": [
     {
-      "location": "HTML, الفقر، القائمة النقطية الثالثة",
+      "location": "translation.html — فقرة «العبادات العائلية»",
       "severity": "major",
-      "source_quote": "“she sent him back to keep his agreement”",
-      "suggested_fix": "استبدل «أرسلته إليها» بـ «أعادته إلى بيت الجار ليفيَ باتفاقه».",
-      "translation_quote": "«أرسلته إليها ليتمم الاتفاق الذي أبرمه»"
+      "source_quote": "God was training a humble, lowly minded servant",
+      "suggested_fix": "استبدال «خادمًا متواضعًا ووضيع النفس» بـ«خادمًا متواضعًا ومنخفض القلب».",
+      "translation_quote": "كان الله يدرّب خادمًا متواضعًا ووضيع النفس"
     }
   ],
+  "finished_at": "2026-12-10T03:37:58+00:00",
   "id": "186e9b1612de509734e1dc76bc78239d",
   "issue_id": "58e5607a-c1e0-472f-9c84-1527f23cc887",
   "language": "ara",
@@ -128,9 +149,11 @@
     }
   },
   "protected": false,
+  "quality_score": 96,
   "rejection_reason": "Audit the full candidate against the authoritative English and substantiate each finding",
   "review_attempts": 1,
   "review_model": "gpt-6.1-sol",
+  "review_model_actual": "gpt-6.1-sol",
   "source_snapshot": "state/sources/c9e2f2e7bbdec2080708e79ed62dff365fd9babcfa09520d00053e4a3f34d64e.json",
   "stage": "review2",
   "stage_budget": {
@@ -144,7 +167,7 @@
     "total_reserved_usd": 0.620927,
     "version": 1
   },
-  "status": "in_batch",
+  "status": "not_ready",
   "translation_attempts": 1,
   "translation_key": "3650ba3406f02692a37169e63ee1eb8a3c8bb921eac33d33136c5d1f5a2dfe7c",
   "translation_model_actual": "gpt-6.1-sol"

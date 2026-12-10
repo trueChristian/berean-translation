@@ -5,7 +5,6 @@
   "autonomous_recovery": true,
   "base_html_sha256": null,
   "base_metadata_sha256": null,
-  "batch": "0872ee0ddf034ad3bdec8c05e70f017f",
   "campaign": "auto-1f2b3c85da0d25a415801244652a0b202944ecadf0e46d9ab6903c79aa63eecc",
   "created_at": "2026-12-10T02:00:11+00:00",
   "events": [
@@ -28,18 +27,31 @@
         },
         "total_tokens": 40150
       }
+    },
+    {
+      "model": "gpt-6.1-sol",
+      "stage": "review2",
+      "usage": {
+        "completion_tokens": 99,
+        "completion_tokens_details": {
+          "accepted_prediction_tokens": 0,
+          "audio_tokens": 0,
+          "reasoning_tokens": 67,
+          "rejected_prediction_tokens": 0
+        },
+        "prompt_tokens": 25083,
+        "prompt_tokens_details": {
+          "audio_tokens": 0,
+          "cache_write_tokens": 23980,
+          "cached_tokens": 1100
+        },
+        "total_tokens": 25182
+      }
     }
   ],
   "failure_kind": "structured_response",
-  "findings": [
-    {
-      "location": "Trial transcript, Michael’s answer on baptism (1 Peter 3:21)",
-      "severity": "major",
-      "source_quote": "“the answer of a good conscience toward God”",
-      "suggested_fix": "Replace «ως υπόσχεση αγαθής συνείδησης προς τον Θεό» with «ως απάντηση αγαθής συνείδησης προς τον Θεό».",
-      "translation_quote": "«ως υπόσχεση αγαθής συνείδησης προς τον Θεό»"
-    }
-  ],
+  "findings": [],
+  "finished_at": "2026-12-10T03:38:01+00:00",
   "id": "95aa5d5c0327d694b669f47a40e65ce6",
   "issue_id": "52c67fc6-2d91-51a3-ae55-c8134ad2ed53",
   "language": "ell",
@@ -128,9 +140,11 @@
     }
   },
   "protected": false,
+  "quality_score": 98,
   "rejection_reason": "Audit the full candidate against the authoritative English and substantiate each finding",
   "review_attempts": 1,
   "review_model": "gpt-6.1-sol",
+  "review_model_actual": "gpt-6.1-sol",
   "source_snapshot": "state/sources/9ae1d07f2c4b44fee107684b774b510897d65e96d040f5d3fc1f5a67b1bcf3ee.json",
   "stage": "review2",
   "stage_budget": {
@@ -144,7 +158,7 @@
     "total_reserved_usd": 1.084382,
     "version": 1
   },
-  "status": "in_batch",
+  "status": "complete",
   "translation_attempts": 1,
   "translation_key": "c81571b8407de495dc2d6d1aafeb37f3c4d16918830be5c912401ea5d01be232",
   "translation_model_actual": "gpt-6.1-sol"

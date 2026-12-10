@@ -1,0 +1,38 @@
+{
+  "provenance": {
+    "model": "gpt-6.1-sol",
+    "request_id": "3aec7e41-10dd-4aef-b655-efbb75958121",
+    "response_id": "chatcmpl-EtP3f5kyJACFzWJDctJ1ynH9GNIdm",
+    "usage": {
+      "completion_tokens": 238,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 124,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 19731,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 18628,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 19969
+    }
+  },
+  "received_at": "2026-12-10T03:38:03+00:00",
+  "result": {
+    "findings": [
+      {
+        "location": "translation.subtitle",
+        "severity": "minor",
+        "source_quote": "from Catholicism, to Evangelicalism, to a follower of Jesus",
+        "suggested_fix": "A história da jornada de Michael Sattler do catolicismo ao evangelicalismo e, por fim, até se tornar seguidor de Jesus",
+        "translation_quote": "do catolicismo ao evangelicalismo e, por fim, a seguidor de Jesus"
+      }
+    ],
+    "findings_complete": true,
+    "passed": true,
+    "score": 98
+  }
+}

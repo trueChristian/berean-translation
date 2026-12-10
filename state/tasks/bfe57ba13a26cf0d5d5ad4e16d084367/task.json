@@ -5,7 +5,6 @@
   "autonomous_recovery": true,
   "base_html_sha256": null,
   "base_metadata_sha256": null,
-  "batch": "0872ee0ddf034ad3bdec8c05e70f017f",
   "campaign": "auto-1f2b3c85da0d25a415801244652a0b202944ecadf0e46d9ab6903c79aa63eecc",
   "created_at": "2026-12-10T02:00:15+00:00",
   "events": [
@@ -28,18 +27,31 @@
         },
         "total_tokens": 8918
       }
+    },
+    {
+      "model": "gpt-6.1-sol",
+      "stage": "review2",
+      "usage": {
+        "completion_tokens": 72,
+        "completion_tokens_details": {
+          "accepted_prediction_tokens": 0,
+          "audio_tokens": 0,
+          "reasoning_tokens": 40,
+          "rejected_prediction_tokens": 0
+        },
+        "prompt_tokens": 6151,
+        "prompt_tokens_details": {
+          "audio_tokens": 0,
+          "cache_write_tokens": 5048,
+          "cached_tokens": 1100
+        },
+        "total_tokens": 6223
+      }
     }
   ],
   "failure_kind": "structured_response",
-  "findings": [
-    {
-      "location": "Sam’s first paragraph",
-      "severity": "major",
-      "source_quote": "I humbled myself and prayed along with many other brothers in Christ",
-      "suggested_fix": "تواضعت وصليت مع إخوة كثيرين آخرين في المسيح",
-      "translation_quote": "وضعت نفسي وصليت مع إخوة كثيرين آخرين في المسيح"
-    }
-  ],
+  "findings": [],
+  "finished_at": "2026-12-10T03:38:02+00:00",
   "id": "bfe57ba13a26cf0d5d5ad4e16d084367",
   "issue_id": "53fc67f3-b7cd-4f33-a6d7-1e506a2154b0",
   "language": "ara",
@@ -128,9 +140,11 @@
     }
   },
   "protected": false,
+  "quality_score": 99,
   "rejection_reason": "Audit the full candidate against the authoritative English and substantiate each finding",
   "review_attempts": 1,
   "review_model": "gpt-6.1-sol",
+  "review_model_actual": "gpt-6.1-sol",
   "source_snapshot": "state/sources/26318bec5fa83941b70e01b2a48312bfdff3ae207e17751b51d4c4220c4a7e16.json",
   "stage": "review2",
   "stage_budget": {
@@ -144,7 +158,7 @@
     "total_reserved_usd": 0.572424,
     "version": 1
   },
-  "status": "in_batch",
+  "status": "complete",
   "translation_attempts": 1,
   "translation_key": "31932535e112a1c867b0d5ad2a14e41e1b0f8b51e9d3994f2c6636a08ec9e1fb",
   "translation_model_actual": "gpt-6.1-sol"

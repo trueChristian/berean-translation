@@ -1,0 +1,32 @@
+{
+  "received_at": "2026-12-10T03:38:01+00:00",
+  "response": {
+    "content": "{\"findings\":[{\"location\":\"translation.html — blockquote.trial-transcript, ответ «В-третьих», цитата перед Рим. 1:17; Марка 16:16; 1 Петр. 3:21\",\"severity\":\"minor\",\"source_quote\":\"The like figure whereunto even baptism doth also now save us\",\"suggested_fix\":\"Заменить «Подобный этому образу крещения и ныне спасает нас» на «Соответствующее этому образу крещение и ныне спасает нас», сохранив последующий текст и ссылки.\",\"translation_quote\":\"Подобный этому образу крещения и ныне спасает нас\"}],\"findings_complete\":true,\"passed\":true,\"score\":98}",
+    "content_bytes": 762,
+    "content_evidence_truncated": false,
+    "content_sha256": "6c876ea1f26a93b36747b3bef6a83b7be5d1fe35d3637cc2a98f0a07756dfb68",
+    "finish_reason": "stop",
+    "model": "gpt-6.1-sol",
+    "outcome": "structured_response",
+    "provider_failure": null,
+    "usage": {
+      "completion_tokens": 277,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 108,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 20815,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 19712,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 21092
+    }
+  },
+  "review_attempts": 1,
+  "stage": "review2",
+  "translation_attempts": 1
+}

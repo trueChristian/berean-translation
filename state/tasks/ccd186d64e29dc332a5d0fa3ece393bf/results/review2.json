@@ -1,0 +1,38 @@
+{
+  "provenance": {
+    "model": "gpt-6.1-sol",
+    "request_id": "7ca05bb5-f5d4-4f98-99cc-0d6680d5c737",
+    "response_id": "chatcmpl-EtP3Wfl8TcEWIjvVLqtZEIcAOgbDf",
+    "usage": {
+      "completion_tokens": 198,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 75,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 12210,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 11107,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 12408
+    }
+  },
+  "received_at": "2026-12-10T03:38:03+00:00",
+  "result": {
+    "findings": [
+      {
+        "location": "translation.html — HUISGODSDIENS, laaste sin",
+        "severity": "minor",
+        "source_quote": "He was training a servant who would not touch the glory.",
+        "suggested_fix": "Hy was besig om ’n dienskneg op te lei wat nie die eer vir homself sou neem nie.",
+        "translation_quote": "Hy was ’n dienskneg aan die oplei wat nie die eer vir homself sou neem nie."
+      }
+    ],
+    "findings_complete": true,
+    "passed": true,
+    "score": 98
+  }
+}

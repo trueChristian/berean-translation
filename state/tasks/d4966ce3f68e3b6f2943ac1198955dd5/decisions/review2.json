@@ -1,0 +1,14 @@
+{
+  "findings": [
+    {
+      "location": "translation.html، فقرة «خامسًا» ضمن «أجوبة مايكل»",
+      "severity": "minor",
+      "source_quote": "we who live and believe are the saints ... Hence we that believe are the saints",
+      "suggested_fix": "استبدل «إننا نحن الأحياء والمؤمنين هم القديسون» بـ«إننا نحن الذين نحيا ونؤمن القديسون»، واستبدل «لذلك نحن المؤمنين هم القديسون» بـ«لذلك نحن المؤمنون القديسون».",
+      "translation_quote": "إننا نحن الأحياء والمؤمنين هم القديسون ... لذلك نحن المؤمنين هم القديسون"
+    }
+  ],
+  "outcome": "quality_pass",
+  "reason": null,
+  "stage": "review2"
+}

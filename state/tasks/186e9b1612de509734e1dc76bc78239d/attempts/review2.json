@@ -1,0 +1,32 @@
+{
+  "received_at": "2026-12-10T03:37:58+00:00",
+  "response": {
+    "content": "{\n  \"findings\": [\n    {\n      \"location\": \"translation.html — فقرة «العبادات العائلية»\",\n      \"severity\": \"major\",\n      \"source_quote\": \"God was training a humble, lowly minded servant\",\n      \"suggested_fix\": \"استبدال «خادمًا متواضعًا ووضيع النفس» بـ«خادمًا متواضعًا ومنخفض القلب».\",\n      \"translation_quote\": \"كان الله يدرّب خادمًا متواضعًا ووضيع النفس\"\n    }\n  ],\n  \"findings_complete\": true,\n  \"passed\": false,\n  \"score\": 96\n}",
+    "content_bytes": 555,
+    "content_evidence_truncated": false,
+    "content_sha256": "bfd543b332f1f47ccb3b77b30e3d01aebb7a0495f51118d7533fc65061ea1cf7",
+    "finish_reason": "stop",
+    "model": "gpt-6.1-sol",
+    "outcome": "structured_response",
+    "provider_failure": null,
+    "usage": {
+      "completion_tokens": 264,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 112,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 11647,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 10544,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 11911
+    }
+  },
+  "review_attempts": 1,
+  "stage": "review2",
+  "translation_attempts": 1
+}

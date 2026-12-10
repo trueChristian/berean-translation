@@ -5,7 +5,6 @@
   "autonomous_recovery": true,
   "base_html_sha256": null,
   "base_metadata_sha256": null,
-  "batch": "0872ee0ddf034ad3bdec8c05e70f017f",
   "campaign": "auto-1f2b3c85da0d25a415801244652a0b202944ecadf0e46d9ab6903c79aa63eecc",
   "created_at": "2026-12-10T02:00:18+00:00",
   "events": [
@@ -28,18 +27,31 @@
         },
         "total_tokens": 3430
       }
+    },
+    {
+      "model": "gpt-6.1-sol",
+      "stage": "review2",
+      "usage": {
+        "completion_tokens": 55,
+        "completion_tokens_details": {
+          "accepted_prediction_tokens": 0,
+          "audio_tokens": 0,
+          "reasoning_tokens": 23,
+          "rejected_prediction_tokens": 0
+        },
+        "prompt_tokens": 2578,
+        "prompt_tokens_details": {
+          "audio_tokens": 0,
+          "cache_write_tokens": 1475,
+          "cached_tokens": 1100
+        },
+        "total_tokens": 2633
+      }
     }
   ],
   "failure_kind": "structured_response",
-  "findings": [
-    {
-      "location": "HTML, poem, stanza 2, line 1",
-      "severity": "major",
-      "source_quote": "The books you read, the things you buy,",
-      "suggested_fix": "Книги, что читаешь ты, и вещи, что покупаешь…",
-      "translation_quote": "Книги, что читаешь ты,"
-    }
-  ],
+  "findings": [],
+  "finished_at": "2026-12-10T03:38:04+00:00",
   "id": "f361abae9d798988034b004a71c13c75",
   "issue_id": "58e5607a-c1e0-472f-9c84-1527f23cc887",
   "language": "rus",
@@ -128,9 +140,11 @@
     }
   },
   "protected": false,
+  "quality_score": 99,
   "rejection_reason": "Audit the full candidate against the authoritative English and substantiate each finding",
   "review_attempts": 1,
   "review_model": "gpt-6.1-sol",
+  "review_model_actual": "gpt-6.1-sol",
   "source_snapshot": "state/sources/9db638c59516471e398a7fcd957fc1da8a6440abfbab05bb3f79198c4d1f1677.json",
   "stage": "review2",
   "stage_budget": {
@@ -144,7 +158,7 @@
     "total_reserved_usd": 0.541605,
     "version": 1
   },
-  "status": "in_batch",
+  "status": "complete",
   "translation_attempts": 1,
   "translation_key": "7cf97d062098549134311943a437b6728b98294ad0eae32cdd7cb2257e54f47d",
   "translation_model_actual": "gpt-6.1-sol"

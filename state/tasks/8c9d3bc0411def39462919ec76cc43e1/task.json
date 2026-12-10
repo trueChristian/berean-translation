@@ -5,7 +5,6 @@
   "autonomous_recovery": true,
   "base_html_sha256": null,
   "base_metadata_sha256": null,
-  "batch": "0872ee0ddf034ad3bdec8c05e70f017f",
   "campaign": "auto-1f2b3c85da0d25a415801244652a0b202944ecadf0e46d9ab6903c79aa63eecc",
   "created_at": "2026-12-10T02:00:11+00:00",
   "events": [
@@ -28,32 +27,39 @@
         },
         "total_tokens": 15234
       }
+    },
+    {
+      "model": "gpt-6.1-sol",
+      "stage": "review2",
+      "usage": {
+        "completion_tokens": 256,
+        "completion_tokens_details": {
+          "accepted_prediction_tokens": 0,
+          "audio_tokens": 0,
+          "reasoning_tokens": 91,
+          "rejected_prediction_tokens": 0
+        },
+        "prompt_tokens": 10010,
+        "prompt_tokens_details": {
+          "audio_tokens": 0,
+          "cache_write_tokens": 8907,
+          "cached_tokens": 1100
+        },
+        "total_tokens": 10266
+      }
     }
   ],
   "failure_kind": "structured_response",
   "findings": [
     {
-      "location": "P1",
-      "severity": "major",
-      "source_quote": "“the beef that would serve hundreds of hosts”",
-      "suggested_fix": "Sostituire «avrebbe sfamato centinaia di ospiti» con «sarebbe servito a centinaia di ospiti» per conservare il senso di “serve” senza affermare che il manzo li avrebbe sfamati.",
-      "translation_quote": "«il manzo che avrebbe sfamato centinaia di ospiti»"
-    },
-    {
-      "location": "P5",
-      "severity": "major",
-      "source_quote": "“Their gathering was a damnation.”",
-      "suggested_fix": "Sostituire «Il loro raduno era una condanna» con «Il loro raduno era una condanna [divina]» o un’espressione italiana che renda il senso di «dannazione».",
-      "translation_quote": "«Il loro raduno era una condanna.»"
-    },
-    {
-      "location": "P24",
-      "severity": "major",
-      "source_quote": "“If ours would also plummet, it might be an indication that it needed to.”",
-      "suggested_fix": "Correggere in «Se anche il nostro dovesse precipitare, potrebbe essere un segno che doveva precipitare», esplicitando che è lo stile di vita a dover crollare.",
-      "translation_quote": "«Se anche il nostro dovesse precipitare, potrebbe essere un segno che era necessario.»"
+      "location": "translation.html — tabella del consumo energetico, riga «Stati Uniti»",
+      "severity": "minor",
+      "source_quote": "United States&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;11,485",
+      "suggested_fix": "Sostituire «11,485» con «11.485», mantenendo invariati i tag e gli spazi HTML, per indicare senza ambiguità undicimilaquattrocentottantacinque secondo le convenzioni italiane.",
+      "translation_quote": "Stati Uniti&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;11,485"
     }
   ],
+  "finished_at": "2026-12-10T03:38:01+00:00",
   "id": "8c9d3bc0411def39462919ec76cc43e1",
   "issue_id": "52c67fc6-2d91-51a3-ae55-c8134ad2ed53",
   "language": "ita",
@@ -142,9 +148,11 @@
     }
   },
   "protected": false,
+  "quality_score": 98,
   "rejection_reason": "Audit the full candidate against the authoritative English and substantiate each finding",
   "review_attempts": 1,
   "review_model": "gpt-6.1-sol",
+  "review_model_actual": "gpt-6.1-sol",
   "source_snapshot": "state/sources/8d9ccdda612a1f897405cebc192967fc90f9598e97d20632d9e6a2d4701f67b4.json",
   "stage": "review2",
   "stage_budget": {
@@ -158,7 +166,7 @@
     "total_reserved_usd": 0.595267,
     "version": 1
   },
-  "status": "in_batch",
+  "status": "complete",
   "translation_attempts": 1,
   "translation_key": "1e734ed4d4f000526c641ad932d3926ec9251189d5ce6def829f9b6bb6a85122",
   "translation_model_actual": "gpt-6.1-sol"

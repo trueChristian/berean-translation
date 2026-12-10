@@ -1,0 +1,38 @@
+{
+  "provenance": {
+    "model": "gpt-6.1-sol",
+    "request_id": "ccaf851a-bcb4-4815-a327-c29fa00cae4f",
+    "response_id": "chatcmpl-EtP3YZLn5K645lJQJBVLgbGB10GJ0",
+    "usage": {
+      "completion_tokens": 225,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 108,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 4962,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 3859,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 5187
+    }
+  },
+  "received_at": "2026-12-10T03:37:59+00:00",
+  "result": {
+    "findings": [
+      {
+        "location": "html, stycket som börjar ”Den Belgienfödde teologen hävdade”",
+        "severity": "minor",
+        "source_quote": "the Holy Spirit is operating and present",
+        "suggested_fix": "Ändra ”den heliga Ande verkar och är närvarande” till ”den helige Ande verkar och är närvarande”.",
+        "translation_quote": "den heliga Ande verkar och är närvarande"
+      }
+    ],
+    "findings_complete": true,
+    "passed": true,
+    "score": 98
+  }
+}

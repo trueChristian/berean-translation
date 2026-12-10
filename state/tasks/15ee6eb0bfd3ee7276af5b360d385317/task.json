@@ -5,7 +5,6 @@
   "autonomous_recovery": true,
   "base_html_sha256": null,
   "base_metadata_sha256": null,
-  "batch": "0872ee0ddf034ad3bdec8c05e70f017f",
   "campaign": "auto-1f2b3c85da0d25a415801244652a0b202944ecadf0e46d9ab6903c79aa63eecc",
   "created_at": "2026-12-10T02:00:12+00:00",
   "events": [
@@ -28,25 +27,31 @@
         },
         "total_tokens": 4161
       }
+    },
+    {
+      "model": "gpt-6.1-sol",
+      "stage": "review2",
+      "usage": {
+        "completion_tokens": 71,
+        "completion_tokens_details": {
+          "accepted_prediction_tokens": 0,
+          "audio_tokens": 0,
+          "reasoning_tokens": 39,
+          "rejected_prediction_tokens": 0
+        },
+        "prompt_tokens": 2966,
+        "prompt_tokens_details": {
+          "audio_tokens": 0,
+          "cache_write_tokens": 1863,
+          "cached_tokens": 1100
+        },
+        "total_tokens": 3037
+      }
     }
   ],
   "failure_kind": "structured_response",
-  "findings": [
-    {
-      "location": "HTML, 마지막에서 두 번째 시 단락, 3행",
-      "severity": "major",
-      "source_quote": "So now I choose to waste my life for Christ to gain, this world deny.",
-      "suggested_fix": "그러니 이제 그리스도를 얻기 위해 내 삶을 낭비하고 이 세상을 부인하기로 택합니다.",
-      "translation_quote": "그러니 이제 그리스도께서 얻으시도록 내 삶을 낭비하고, 이 세상을 부인하기로 택합니다."
-    },
-    {
-      "location": "HTML, 첫 번째 이미지 alt 텍스트",
-      "severity": "minor",
-      "source_quote": "A line drawing of two children looking over an edge.",
-      "suggested_fix": "가장자리 너머를 바라보는 두 아이의 선화.",
-      "translation_quote": "가장자리에 걸터앉아 아래를 바라보는 두 아이의 선화."
-    }
-  ],
+  "findings": [],
+  "finished_at": "2026-12-10T03:37:58+00:00",
   "id": "15ee6eb0bfd3ee7276af5b360d385317",
   "issue_id": "535e096a-7dbd-4c94-9d0b-76b121c8bed1",
   "language": "kor",
@@ -135,9 +140,11 @@
     }
   },
   "protected": false,
+  "quality_score": 98,
   "rejection_reason": "Audit the full candidate against the authoritative English and substantiate each finding",
   "review_attempts": 1,
   "review_model": "gpt-6.1-sol",
+  "review_model_actual": "gpt-6.1-sol",
   "source_snapshot": "state/sources/090ff570e3168cba79c4dda55a9a99abfb7ae6620893a2185a9ab1a80af53c4c.json",
   "stage": "review2",
   "stage_budget": {
@@ -151,7 +158,7 @@
     "total_reserved_usd": 0.54383,
     "version": 1
   },
-  "status": "in_batch",
+  "status": "complete",
   "translation_attempts": 1,
   "translation_key": "5fac0fb1162e633817aea3532048c62fd1be47d9d267171451d66275e4953584",
   "translation_model_actual": "gpt-6.1-sol"

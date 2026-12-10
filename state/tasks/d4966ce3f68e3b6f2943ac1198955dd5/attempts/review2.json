@@ -1,0 +1,32 @@
+{
+  "received_at": "2026-12-10T03:38:03+00:00",
+  "response": {
+    "content": "{\"findings\":[{\"location\":\"translation.html، فقرة «خامسًا» ضمن «أجوبة مايكل»\",\"severity\":\"minor\",\"source_quote\":\"we who live and believe are the saints ... Hence we that believe are the saints\",\"suggested_fix\":\"استبدل «إننا نحن الأحياء والمؤمنين هم القديسون» بـ«إننا نحن الذين نحيا ونؤمن القديسون»، واستبدل «لذلك نحن المؤمنين هم القديسون» بـ«لذلك نحن المؤمنون القديسون».\",\"translation_quote\":\"إننا نحن الأحياء والمؤمنين هم القديسون ... لذلك نحن المؤمنين هم القديسون\"}],\"findings_complete\":true,\"passed\":true,\"score\":98}",
+    "content_bytes": 740,
+    "content_evidence_truncated": false,
+    "content_sha256": "045e2efa86589f13154f7dbacefa1e1937b376eb2cd5ed814062b314a51c0dc6",
+    "finish_reason": "stop",
+    "model": "gpt-6.1-sol",
+    "outcome": "structured_response",
+    "provider_failure": null,
+    "usage": {
+      "completion_tokens": 260,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 95,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 20417,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 19314,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 20677
+    }
+  },
+  "review_attempts": 1,
+  "stage": "review2",
+  "translation_attempts": 1
+}

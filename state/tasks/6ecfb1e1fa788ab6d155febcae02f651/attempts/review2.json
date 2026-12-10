@@ -1,0 +1,32 @@
+{
+  "received_at": "2026-12-10T03:38:00+00:00",
+  "response": {
+    "content": "{\"findings\":[{\"location\":\"html: הרשימה תחת ״צדקה מעשית״, הפריט השלישי\",\"severity\":\"minor\",\"source_quote\":\"The wolf was continually at the door\",\"suggested_fix\":\"סכנת המחסור ארבה להם ללא הרף\",\"translation_quote\":\"הזאב עמד ללא הרף על מפתן הדלת\"}],\"findings_complete\":true,\"passed\":true,\"score\":98}",
+    "content_bytes": 372,
+    "content_evidence_truncated": false,
+    "content_sha256": "3d0cd54e6e0b3f68bdf88b5e0fd212d1e5e00a6af0a00859ae6ac9177394868b",
+    "finish_reason": "stop",
+    "model": "gpt-6.1-sol",
+    "outcome": "structured_response",
+    "provider_failure": null,
+    "usage": {
+      "completion_tokens": 221,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 116,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 11865,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 10762,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 12086
+    }
+  },
+  "review_attempts": 1,
+  "stage": "review2",
+  "translation_attempts": 1
+}

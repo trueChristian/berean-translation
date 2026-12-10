@@ -5,7 +5,6 @@
   "autonomous_recovery": true,
   "base_html_sha256": null,
   "base_metadata_sha256": null,
-  "batch": "0872ee0ddf034ad3bdec8c05e70f017f",
   "campaign": "auto-1f2b3c85da0d25a415801244652a0b202944ecadf0e46d9ab6903c79aa63eecc",
   "created_at": "2026-12-10T02:00:11+00:00",
   "events": [
@@ -28,18 +27,39 @@
         },
         "total_tokens": 29530
       }
+    },
+    {
+      "model": "gpt-6.1-sol",
+      "stage": "review2",
+      "usage": {
+        "completion_tokens": 238,
+        "completion_tokens_details": {
+          "accepted_prediction_tokens": 0,
+          "audio_tokens": 0,
+          "reasoning_tokens": 124,
+          "rejected_prediction_tokens": 0
+        },
+        "prompt_tokens": 19731,
+        "prompt_tokens_details": {
+          "audio_tokens": 0,
+          "cache_write_tokens": 18628,
+          "cached_tokens": 1100
+        },
+        "total_tokens": 19969
+      }
     }
   ],
   "failure_kind": "structured_response",
   "findings": [
     {
-      "location": "Parágrafo que introduz a carta de despedida",
-      "severity": "major",
-      "source_quote": "Michael wanted his farewell letter to the Reformers to be clear and yet as unnecessarily offensive as possible.",
-      "suggested_fix": "Michael queria que sua carta de despedida aos reformadores fosse clara e, ainda assim, tão desnecessariamente ofensiva quanto possível.",
-      "translation_quote": "Michael queria que sua carta de despedida aos reformadores fosse clara e, ainda assim, o menos ofensiva possível, sem necessidade."
+      "location": "translation.subtitle",
+      "severity": "minor",
+      "source_quote": "from Catholicism, to Evangelicalism, to a follower of Jesus",
+      "suggested_fix": "A história da jornada de Michael Sattler do catolicismo ao evangelicalismo e, por fim, até se tornar seguidor de Jesus",
+      "translation_quote": "do catolicismo ao evangelicalismo e, por fim, a seguidor de Jesus"
     }
   ],
+  "finished_at": "2026-12-10T03:38:03+00:00",
   "id": "e31430a49eabf75a9515be5b802cfa5b",
   "issue_id": "52c67fc6-2d91-51a3-ae55-c8134ad2ed53",
   "language": "por",
@@ -128,9 +148,11 @@
     }
   },
   "protected": false,
+  "quality_score": 98,
   "rejection_reason": "Audit the full candidate against the authoritative English and substantiate each finding",
   "review_attempts": 1,
   "review_model": "gpt-6.1-sol",
+  "review_model_actual": "gpt-6.1-sol",
   "source_snapshot": "state/sources/9ae1d07f2c4b44fee107684b774b510897d65e96d040f5d3fc1f5a67b1bcf3ee.json",
   "stage": "review2",
   "stage_budget": {
@@ -144,7 +166,7 @@
     "total_reserved_usd": 1.047968,
     "version": 1
   },
-  "status": "in_batch",
+  "status": "complete",
   "translation_attempts": 1,
   "translation_key": "c81571b8407de495dc2d6d1aafeb37f3c4d16918830be5c912401ea5d01be232",
   "translation_model_actual": "gpt-6.1-sol"

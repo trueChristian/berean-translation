@@ -5,7 +5,6 @@
   "autonomous_recovery": true,
   "base_html_sha256": null,
   "base_metadata_sha256": null,
-  "batch": "0872ee0ddf034ad3bdec8c05e70f017f",
   "campaign": "auto-1f2b3c85da0d25a415801244652a0b202944ecadf0e46d9ab6903c79aa63eecc",
   "created_at": "2026-12-10T02:00:12+00:00",
   "events": [
@@ -28,18 +27,39 @@
         },
         "total_tokens": 7259
       }
+    },
+    {
+      "model": "gpt-6.1-sol",
+      "stage": "review2",
+      "usage": {
+        "completion_tokens": 225,
+        "completion_tokens_details": {
+          "accepted_prediction_tokens": 0,
+          "audio_tokens": 0,
+          "reasoning_tokens": 108,
+          "rejected_prediction_tokens": 0
+        },
+        "prompt_tokens": 4962,
+        "prompt_tokens_details": {
+          "audio_tokens": 0,
+          "cache_write_tokens": 3859,
+          "cached_tokens": 1100
+        },
+        "total_tokens": 5187
+      }
     }
   ],
   "failure_kind": "structured_response",
   "findings": [
     {
-      "location": "HTML blockquote, first Scripture quotation (Första Timotheosbrevet 4:1–2)",
-      "severity": "major",
-      "source_quote": "“speaking lies in hypocrisy; having their conscience seared with a hot iron”",
-      "suggested_fix": "Replace “förledda av hycklare som talar lögn och har fått sina samveten brännmärkta” with “som talar lögn i hyckleri och har fått sina samveten brännmärkta”.",
-      "translation_quote": "“förledda av hycklare som talar lögn och har fått sina samveten brännmärkta”"
+      "location": "html, stycket som börjar ”Den Belgienfödde teologen hävdade”",
+      "severity": "minor",
+      "source_quote": "the Holy Spirit is operating and present",
+      "suggested_fix": "Ändra ”den heliga Ande verkar och är närvarande” till ”den helige Ande verkar och är närvarande”.",
+      "translation_quote": "den heliga Ande verkar och är närvarande"
     }
   ],
+  "finished_at": "2026-12-10T03:37:59+00:00",
   "id": "3c82824a4e56b35f670d8e7004e500ad",
   "issue_id": "535e096a-7dbd-4c94-9d0b-76b121c8bed1",
   "language": "swe",
@@ -128,9 +148,11 @@
     }
   },
   "protected": false,
+  "quality_score": 98,
   "rejection_reason": "Audit the full candidate against the authoritative English and substantiate each finding",
   "review_attempts": 1,
   "review_model": "gpt-6.1-sol",
+  "review_model_actual": "gpt-6.1-sol",
   "source_snapshot": "state/sources/da812c15e1649a58e2bba2270a9c8ef94ccf920a1c0e536b62c655498278fca8.json",
   "stage": "review2",
   "stage_budget": {
@@ -144,7 +166,7 @@
     "total_reserved_usd": 0.560244,
     "version": 1
   },
-  "status": "in_batch",
+  "status": "complete",
   "translation_attempts": 1,
   "translation_key": "37b9c22f46057fe25e85e839f9119f9e080a8e42c2b510deeffd7bae7528afe2",
   "translation_model_actual": "gpt-6.1-sol"

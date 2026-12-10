@@ -1,0 +1,32 @@
+{
+  "received_at": "2026-12-10T03:38:00+00:00",
+  "response": {
+    "content": "{\"findings\":[{\"location\":\"html, סעיף 16, הציטוט מהאיגרת הראשונה לפטרוס 3:1\",\"severity\":\"major\",\"source_quote\":\"they also may without the word be won by the conversation of the wives\",\"suggested_fix\":\"החליפו את \\\"יזכו גם הם ללא הדבר, בהתנהגות הנשים\\\" ב־\\\"יוכלו גם הם להיוושע ללא הדבר, בזכות התנהגות הנשים\\\".\",\"translation_quote\":\"יזכו גם הם ללא הדבר, בהתנהגות הנשים\"},{\"location\":\"html, פסקת ראשי התיבות שלאחר פסקת הפתיחה\",\"severity\":\"minor\",\"source_quote\":\"I made up for myself this acrostic ... Christ (1 Corinthians) ... Expects (Ephesians) ... Christians (Colossians) ... To (1 Timothy) ... Teach (Titus) ... Purity (1 Peter)\",\"suggested_fix\":\"הוסיפו בתוך אותה פסקה הבהרה קצרה שהאמצעי לשינון מבוסס על האותיות הראשונות באנגלית, והציגו את ההתאמות C–C, E–E, C–C, T–T, T–T, P–P לצד התרגום העברי. שמרו על התגיות ועל שש השורות הקיימות.\",\"translation_quote\":\"בניתי לעצמי את ראשי התיבות האלה ... המשיח (האיגרת הראשונה לקורינתים) ... מצפה (אל האפסים) ... מנוצרים (אל הקולוסים) ... ל (האיגרת הראשונה לטימותיאוס) ... למד (אל טיטוס) ... טהרה (האיגרת הראשונה לפטרוס)\"}],\"findings_complete\":true,\"passed\":false,\"score\":94}",
+    "content_bytes": 1555,
+    "content_evidence_truncated": false,
+    "content_sha256": "bf8cb63d054cd976f0e97415ff98af5ce687bef7ed84cb15f2a484466a75df15",
+    "finish_reason": "stop",
+    "model": "gpt-6.1-sol",
+    "outcome": "structured_response",
+    "provider_failure": null,
+    "usage": {
+      "completion_tokens": 502,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 116,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 19608,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 18505,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 20110
+    }
+  },
+  "review_attempts": 1,
+  "stage": "review2",
+  "translation_attempts": 1
+}

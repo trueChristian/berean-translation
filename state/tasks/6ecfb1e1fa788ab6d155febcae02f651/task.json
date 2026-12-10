@@ -5,7 +5,6 @@
   "autonomous_recovery": true,
   "base_html_sha256": null,
   "base_metadata_sha256": null,
-  "batch": "0872ee0ddf034ad3bdec8c05e70f017f",
   "campaign": "auto-1f2b3c85da0d25a415801244652a0b202944ecadf0e46d9ab6903c79aa63eecc",
   "created_at": "2026-12-10T02:00:17+00:00",
   "events": [
@@ -28,18 +27,39 @@
         },
         "total_tokens": 17910
       }
+    },
+    {
+      "model": "gpt-6.1-sol",
+      "stage": "review2",
+      "usage": {
+        "completion_tokens": 221,
+        "completion_tokens_details": {
+          "accepted_prediction_tokens": 0,
+          "audio_tokens": 0,
+          "reasoning_tokens": 116,
+          "rejected_prediction_tokens": 0
+        },
+        "prompt_tokens": 11865,
+        "prompt_tokens_details": {
+          "audio_tokens": 0,
+          "cache_write_tokens": 10762,
+          "cached_tokens": 1100
+        },
+        "total_tokens": 12086
+      }
     }
   ],
   "failure_kind": "structured_response",
   "findings": [
     {
-      "location": "ציטוט הפתיחה",
-      "severity": "major",
-      "source_quote": "“...in meekness instructing those that oppose themselves;”",
-      "suggested_fix": "החליפו את ״המתנגדים לו״ ב״המתנגדים לעצמם״ כדי לשמר את מושא ההתנגדות שבנוסח המקור.",
-      "translation_quote": "״...ולהדריך בענווה את המתנגדים לו;״"
+      "location": "html: הרשימה תחת ״צדקה מעשית״, הפריט השלישי",
+      "severity": "minor",
+      "source_quote": "The wolf was continually at the door",
+      "suggested_fix": "סכנת המחסור ארבה להם ללא הרף",
+      "translation_quote": "הזאב עמד ללא הרף על מפתן הדלת"
     }
   ],
+  "finished_at": "2026-12-10T03:38:00+00:00",
   "id": "6ecfb1e1fa788ab6d155febcae02f651",
   "issue_id": "58e5607a-c1e0-472f-9c84-1527f23cc887",
   "language": "heb",
@@ -128,9 +148,11 @@
     }
   },
   "protected": false,
+  "quality_score": 98,
   "rejection_reason": "Audit the full candidate against the authoritative English and substantiate each finding",
   "review_attempts": 1,
   "review_model": "gpt-6.1-sol",
+  "review_model_actual": "gpt-6.1-sol",
   "source_snapshot": "state/sources/c9e2f2e7bbdec2080708e79ed62dff365fd9babcfa09520d00053e4a3f34d64e.json",
   "stage": "review2",
   "stage_budget": {
@@ -144,7 +166,7 @@
     "total_reserved_usd": 0.617942,
     "version": 1
   },
-  "status": "in_batch",
+  "status": "complete",
   "translation_attempts": 1,
   "translation_key": "3650ba3406f02692a37169e63ee1eb8a3c8bb921eac33d33136c5d1f5a2dfe7c",
   "translation_model_actual": "gpt-6.1-sol"

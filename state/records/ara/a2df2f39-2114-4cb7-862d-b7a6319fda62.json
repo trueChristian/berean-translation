@@ -20,9 +20,32 @@
       "event": "automatic_requested",
       "previous_task": "e67db2dce1fb9a214608fdcd28421e7e",
       "task": "24e73009890225cacab1aae205e5749c"
+    },
+    {
+      "at": "2026-12-10T03:37:59+00:00",
+      "event": "complete",
+      "reason": null,
+      "task": "24e73009890225cacab1aae205e5749c"
     }
   ],
   "language": "ara",
   "latest_task": "24e73009890225cacab1aae205e5749c",
-  "published": null
+  "published": {
+    "html_path": "content/ara/articles/a2df2f39-2114-4cb7-862d-b7a6319fda62.html",
+    "html_sha256": "4bef98d1fe11a376a10c58e0030077b0829d19952999752d2849cfc403d7f8ba",
+    "human_review": null,
+    "human_reviewed": false,
+    "issue_id": "5506718d-515a-46be-9107-b916f8f90710",
+    "metadata_path": "content/ara/articles/a2df2f39-2114-4cb7-862d-b7a6319fda62.json",
+    "metadata_sha256": "b8509fb83b036ff28a63eef5d987f9283b7a99deaf058df22a4fedbcb337369d",
+    "model": "gpt-6.1-sol",
+    "notice_html": "<aside class=\"translation-notice\" data-translation-notice=\"ai\" lang=\"ar\" dir=\"rtl\" role=\"note\">\n  <p>تُرجم هذا المقال باستخدام الذكاء الاصطناعي من OpenAI (النموذج: gpt-6.1-sol)، ولم يخضع بعد لمراجعة بشرية. النص الإنجليزي الأصلي هو النسخة المرجعية المعتمدة. عند الشك في المعنى، يُرجى الرجوع إلى الأصل الإنجليزي. <a href=\"/en/articles/a2df2f39-2114-4cb7-862d-b7a6319fda62/\" data-source-article-id=\"a2df2f39-2114-4cb7-862d-b7a6319fda62\" hreflang=\"en\">الأصل الإنجليزي</a></p>\n</aside>",
+    "published_at": "2026-12-10T03:37:59+00:00",
+    "quality_score": 99,
+    "review_model": "gpt-6.1-sol",
+    "source_revision": "ccefc5a5c3d79409cc78319f94b5490718d30670",
+    "source_snapshot": "state/sources/321f4ef73d90da5a70dcbcd390164566e7c59e517af1c634b746b202b6cd7299.json",
+    "task": "24e73009890225cacab1aae205e5749c",
+    "translation_key": "bf3cf2efa85b8d13eb5c1476dc4759ac5c7b1610f4ec3320db856d0b74051272"
+  }
 }

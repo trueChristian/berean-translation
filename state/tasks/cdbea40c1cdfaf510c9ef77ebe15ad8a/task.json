@@ -5,7 +5,6 @@
   "autonomous_recovery": true,
   "base_html_sha256": null,
   "base_metadata_sha256": null,
-  "batch": "0872ee0ddf034ad3bdec8c05e70f017f",
   "campaign": "auto-1f2b3c85da0d25a415801244652a0b202944ecadf0e46d9ab6903c79aa63eecc",
   "created_at": "2026-12-10T02:00:14+00:00",
   "events": [
@@ -28,18 +27,31 @@
         },
         "total_tokens": 7257
       }
+    },
+    {
+      "model": "gpt-6.1-sol",
+      "stage": "review2",
+      "usage": {
+        "completion_tokens": 68,
+        "completion_tokens_details": {
+          "accepted_prediction_tokens": 0,
+          "audio_tokens": 0,
+          "reasoning_tokens": 36,
+          "rejected_prediction_tokens": 0
+        },
+        "prompt_tokens": 4922,
+        "prompt_tokens_details": {
+          "audio_tokens": 0,
+          "cache_write_tokens": 3819,
+          "cached_tokens": 1100
+        },
+        "total_tokens": 4990
+      }
     }
   ],
   "failure_kind": "structured_response",
-  "findings": [
-    {
-      "location": "आत्म-संयम अनुच्छेद, नीतिवचन 25:28 उद्धरण",
-      "severity": "major",
-      "source_quote": "“He that hath no rule over his own spirit is like a city that is broken down, and without walls.”",
-      "suggested_fix": "“जो अपनी आत्मा पर काबू नहीं रखता, वह उस नगर के समान है जिसकी शहरपनाह ढा दी गई हो और जिसकी शहरपनाह न हो।”",
-      "translation_quote": "“जो अपने मन पर काबू नहीं रखता, वह उस नगर के समान है जिसकी शहरपनाह ढा दी गई हो और जिसकी शहरपनाह न हो।”"
-    }
-  ],
+  "findings": [],
+  "finished_at": "2026-12-10T03:38:03+00:00",
   "id": "cdbea40c1cdfaf510c9ef77ebe15ad8a",
   "issue_id": "53fc67f3-b7cd-4f33-a6d7-1e506a2154b0",
   "language": "hin",
@@ -128,9 +140,11 @@
     }
   },
   "protected": false,
+  "quality_score": 98,
   "rejection_reason": "Audit the full candidate against the authoritative English and substantiate each finding",
   "review_attempts": 1,
   "review_model": "gpt-6.1-sol",
+  "review_model_actual": "gpt-6.1-sol",
   "source_snapshot": "state/sources/ec1cfa7a7375867c6c8ad961aba488b35e37ab9987b35d814fed69650d91f0d9.json",
   "stage": "review2",
   "stage_budget": {
@@ -144,7 +158,7 @@
     "total_reserved_usd": 0.570397,
     "version": 1
   },
-  "status": "in_batch",
+  "status": "complete",
   "translation_attempts": 1,
   "translation_key": "858c0bd036ec9ec776aa49ad2675e99ccf88951870d16527d8ce6d7b6fb841b2",
   "translation_model_actual": "gpt-6.1-sol"

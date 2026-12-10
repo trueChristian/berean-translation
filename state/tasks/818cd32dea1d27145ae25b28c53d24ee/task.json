@@ -5,7 +5,6 @@
   "autonomous_recovery": true,
   "base_html_sha256": null,
   "base_metadata_sha256": null,
-  "batch": "0872ee0ddf034ad3bdec8c05e70f017f",
   "campaign": "auto-1f2b3c85da0d25a415801244652a0b202944ecadf0e46d9ab6903c79aa63eecc",
   "created_at": "2026-12-10T02:00:12+00:00",
   "events": [
@@ -28,32 +27,31 @@
         },
         "total_tokens": 6247
       }
+    },
+    {
+      "model": "gpt-6.1-sol",
+      "stage": "review2",
+      "usage": {
+        "completion_tokens": 63,
+        "completion_tokens_details": {
+          "accepted_prediction_tokens": 0,
+          "audio_tokens": 0,
+          "reasoning_tokens": 31,
+          "rejected_prediction_tokens": 0
+        },
+        "prompt_tokens": 4128,
+        "prompt_tokens_details": {
+          "audio_tokens": 0,
+          "cache_write_tokens": 3025,
+          "cached_tokens": 1100
+        },
+        "total_tokens": 4191
+      }
     }
   ],
   "failure_kind": "structured_response",
-  "findings": [
-    {
-      "location": "Paragraf 4",
-      "severity": "major",
-      "source_quote": "“With their whole heart they had sought deliverance from the guilt of sin, but also from the power of sin.”",
-      "suggested_fix": "Ganti “pembebasan dari kesalahan akibat dosa” dengan “pembebasan dari kesalahan dan hukuman dosa” agar makna guilt of sin tidak berubah menjadi kesalahan yang disebabkan oleh dosa.",
-      "translation_quote": "“Dengan segenap hati, mereka mencari pembebasan dari kesalahan akibat dosa, tetapi juga dari kuasa dosa.”"
-    },
-    {
-      "location": "Paragraf 6, kutipan doa McCheyne",
-      "severity": "major",
-      "source_quote": "“Lord make me as holy as a pardoned sinner can be”",
-      "suggested_fix": "Terjemahkan perbandingannya sebagai “Tuhan, jadikanlah aku sekudus mungkin, sebagaimana seorang berdosa yang telah diampuni dapat menjadi.”",
-      "translation_quote": "“Tuhan, jadikanlah aku sekudus mungkin bagi seorang berdosa yang telah diampuni”"
-    },
-    {
-      "location": "Paragraf 3",
-      "severity": "major",
-      "source_quote": "“After they had for a couple of years been having their nightly fellowship meetings”",
-      "suggested_fix": "Ganti “selama beberapa tahun” dengan “selama beberapa tahun” hanya jika yang dimaksud memang beberapa tahun; untuk mempertahankan angka sumber, gunakan “selama sekitar dua tahun mengadakan pertemuan persekutuan setiap malam.”",
-      "translation_quote": "“Setelah selama beberapa tahun mengadakan pertemuan persekutuan setiap malam”"
-    }
-  ],
+  "findings": [],
+  "finished_at": "2026-12-10T03:38:00+00:00",
   "id": "818cd32dea1d27145ae25b28c53d24ee",
   "issue_id": "535e096a-7dbd-4c94-9d0b-76b121c8bed1",
   "language": "ind",
@@ -142,9 +140,11 @@
     }
   },
   "protected": false,
+  "quality_score": 98,
   "rejection_reason": "Audit the full candidate against the authoritative English and substantiate each finding",
   "review_attempts": 1,
   "review_model": "gpt-6.1-sol",
+  "review_model_actual": "gpt-6.1-sol",
   "source_snapshot": "state/sources/754c4aff4dd479d90bada9d545667bdcead23a8348c7d6dfdf5c603f53844a1a.json",
   "stage": "review2",
   "stage_budget": {
@@ -158,7 +158,7 @@
     "total_reserved_usd": 0.557162,
     "version": 1
   },
-  "status": "in_batch",
+  "status": "complete",
   "translation_attempts": 1,
   "translation_key": "11ded1fcf056a7ec977c721e1c99c1a8cf38d29d9cbd73f852752e8fdc856e1e",
   "translation_model_actual": "gpt-6.1-sol"

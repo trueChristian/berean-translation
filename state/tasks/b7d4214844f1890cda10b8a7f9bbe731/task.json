@@ -5,7 +5,6 @@
   "autonomous_recovery": true,
   "base_html_sha256": null,
   "base_metadata_sha256": null,
-  "batch": "0872ee0ddf034ad3bdec8c05e70f017f",
   "campaign": "auto-1f2b3c85da0d25a415801244652a0b202944ecadf0e46d9ab6903c79aa63eecc",
   "created_at": "2026-12-10T02:00:13+00:00",
   "events": [
@@ -28,18 +27,31 @@
         },
         "total_tokens": 6987
       }
+    },
+    {
+      "model": "gpt-6.1-sol",
+      "stage": "review2",
+      "usage": {
+        "completion_tokens": 140,
+        "completion_tokens_details": {
+          "accepted_prediction_tokens": 0,
+          "audio_tokens": 0,
+          "reasoning_tokens": 108,
+          "rejected_prediction_tokens": 0
+        },
+        "prompt_tokens": 4875,
+        "prompt_tokens_details": {
+          "audio_tokens": 0,
+          "cache_write_tokens": 3772,
+          "cached_tokens": 1100
+        },
+        "total_tokens": 5015
+      }
     }
   ],
   "failure_kind": "structured_response",
-  "findings": [
-    {
-      "location": "Article body, Puerto Rico letter",
-      "severity": "major",
-      "source_quote": "Have you ever considered translating the Godly Home into Spanish?",
-      "suggested_fix": "האם שקלתם אי פעם לתרגם את „הבית ירא השמים” לספרדית?",
-      "translation_quote": "האם שקלתם אי פעם לתרגם את „הבית האלוהי” לספרדית?"
-    }
-  ],
+  "findings": [],
+  "finished_at": "2026-12-10T03:38:02+00:00",
   "id": "b7d4214844f1890cda10b8a7f9bbe731",
   "issue_id": "535e096a-7dbd-4c94-9d0b-76b121c8bed1",
   "language": "heb",
@@ -128,9 +140,11 @@
     }
   },
   "protected": false,
+  "quality_score": 97,
   "rejection_reason": "Audit the full candidate against the authoritative English and substantiate each finding",
   "review_attempts": 1,
   "review_model": "gpt-6.1-sol",
+  "review_model_actual": "gpt-6.1-sol",
   "source_snapshot": "state/sources/885e2a88177a8fd11f602aaaf7c64b5b874f60077e07b8fed3fd953410824bad.json",
   "stage": "review2",
   "stage_budget": {
@@ -144,7 +158,7 @@
     "total_reserved_usd": 0.56022,
     "version": 1
   },
-  "status": "in_batch",
+  "status": "complete",
   "translation_attempts": 1,
   "translation_key": "3d387c69dcc8afbb21ccab49ccee09dcf963f53ed2bd5ae63bfbcc6187e59021",
   "translation_model_actual": "gpt-6.1-sol"

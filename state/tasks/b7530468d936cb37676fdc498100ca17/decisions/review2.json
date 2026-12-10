@@ -1,0 +1,14 @@
+{
+  "findings": [
+    {
+      "location": "translation.html: paragraphs describing the death dance and its tune",
+      "severity": "minor",
+      "source_quote": "It was the death dance. / one of those death dance tunes",
+      "suggested_fix": "Vervang “dodans” met “dodedans” en “dodanswysies” met “dodedanswysies”.",
+      "translation_quote": "Dit was die dodans. / een van daardie dodanswysies"
+    }
+  ],
+  "outcome": "quality_pass",
+  "reason": null,
+  "stage": "review2"
+}

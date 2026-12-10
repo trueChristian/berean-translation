@@ -1,0 +1,14 @@
+{
+  "findings": [
+    {
+      "location": "translation.html — فقرة «العبادات العائلية»",
+      "severity": "major",
+      "source_quote": "God was training a humble, lowly minded servant",
+      "suggested_fix": "استبدال «خادمًا متواضعًا ووضيع النفس» بـ«خادمًا متواضعًا ومنخفض القلب».",
+      "translation_quote": "كان الله يدرّب خادمًا متواضعًا ووضيع النفس"
+    }
+  ],
+  "outcome": "quality_rejection",
+  "reason": null,
+  "stage": "review2"
+}

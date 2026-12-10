@@ -5,7 +5,6 @@
   "autonomous_recovery": true,
   "base_html_sha256": null,
   "base_metadata_sha256": null,
-  "batch": "0872ee0ddf034ad3bdec8c05e70f017f",
   "campaign": "auto-1f2b3c85da0d25a415801244652a0b202944ecadf0e46d9ab6903c79aa63eecc",
   "created_at": "2026-12-10T02:00:17+00:00",
   "events": [
@@ -28,25 +27,39 @@
         },
         "total_tokens": 18688
       }
+    },
+    {
+      "model": "gpt-6.1-sol",
+      "stage": "review2",
+      "usage": {
+        "completion_tokens": 198,
+        "completion_tokens_details": {
+          "accepted_prediction_tokens": 0,
+          "audio_tokens": 0,
+          "reasoning_tokens": 75,
+          "rejected_prediction_tokens": 0
+        },
+        "prompt_tokens": 12210,
+        "prompt_tokens_details": {
+          "audio_tokens": 0,
+          "cache_write_tokens": 11107,
+          "cached_tokens": 1100
+        },
+        "total_tokens": 12408
+      }
     }
   ],
   "failure_kind": "structured_response",
   "findings": [
     {
-      "location": "Second item in the numbered list",
-      "severity": "major",
-      "source_quote": "“God swept into the meeting, and all fell on their faces in repentance.”",
-      "suggested_fix": "“God het kragtig in die byeenkoms ingekom, en almal het op hulle gesigte geval in bekering.”",
-      "translation_quote": "“God het die byeenkoms oorweldig, en almal het op hulle gesigte geval in bekering.”"
-    },
-    {
-      "location": "Heading before the paragraph about morning reading and prayer",
+      "location": "translation.html — HUISGODSDIENS, laaste sin",
       "severity": "minor",
-      "source_quote": "FAMILY DEVOTIONS",
-      "suggested_fix": "GESINSGEBED",
-      "translation_quote": "GESINSVERERING"
+      "source_quote": "He was training a servant who would not touch the glory.",
+      "suggested_fix": "Hy was besig om ’n dienskneg op te lei wat nie die eer vir homself sou neem nie.",
+      "translation_quote": "Hy was ’n dienskneg aan die oplei wat nie die eer vir homself sou neem nie."
     }
   ],
+  "finished_at": "2026-12-10T03:38:03+00:00",
   "id": "ccd186d64e29dc332a5d0fa3ece393bf",
   "issue_id": "58e5607a-c1e0-472f-9c84-1527f23cc887",
   "language": "afr",
@@ -135,9 +148,11 @@
     }
   },
   "protected": false,
+  "quality_score": 98,
   "rejection_reason": "Audit the full candidate against the authoritative English and substantiate each finding",
   "review_attempts": 1,
   "review_model": "gpt-6.1-sol",
+  "review_model_actual": "gpt-6.1-sol",
   "source_snapshot": "state/sources/c9e2f2e7bbdec2080708e79ed62dff365fd9babcfa09520d00053e4a3f34d64e.json",
   "stage": "review2",
   "stage_budget": {
@@ -151,7 +166,7 @@
     "total_reserved_usd": 0.613266,
     "version": 1
   },
-  "status": "in_batch",
+  "status": "complete",
   "translation_attempts": 1,
   "translation_key": "3650ba3406f02692a37169e63ee1eb8a3c8bb921eac33d33136c5d1f5a2dfe7c",
   "translation_model_actual": "gpt-6.1-sol"

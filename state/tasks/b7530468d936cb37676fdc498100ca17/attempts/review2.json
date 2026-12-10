@@ -1,0 +1,32 @@
+{
+  "received_at": "2026-12-10T03:38:02+00:00",
+  "response": {
+    "content": "{\n  \"findings\": [\n    {\n      \"location\": \"translation.html: paragraphs describing the death dance and its tune\",\n      \"severity\": \"minor\",\n      \"source_quote\": \"It was the death dance. / one of those death dance tunes\",\n      \"suggested_fix\": \"Vervang “dodans” met “dodedans” en “dodanswysies” met “dodedanswysies”.\",\n      \"translation_quote\": \"Dit was die dodans. / een van daardie dodanswysies\"\n    }\n  ],\n  \"findings_complete\": true,\n  \"passed\": true,\n  \"score\": 98\n}",
+    "content_bytes": 490,
+    "content_evidence_truncated": false,
+    "content_sha256": "7fc17e91ec90a2b1d0c81ee43f2d4d49d17527c60ddb94d53e5c04508d444649",
+    "finish_reason": "stop",
+    "model": "gpt-6.1-sol",
+    "outcome": "structured_response",
+    "provider_failure": null,
+    "usage": {
+      "completion_tokens": 247,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 97,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 8758,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 7655,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 9005
+    }
+  },
+  "review_attempts": 1,
+  "stage": "review2",
+  "translation_attempts": 1
+}

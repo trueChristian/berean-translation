@@ -1,0 +1,14 @@
+{
+  "findings": [
+    {
+      "location": "translation.html, Absatz beginnend mit „Durch diese seelische und körperliche Tragödie“",
+      "severity": "minor",
+      "source_quote": "she believed God for forgiveness through the blood of Jesus Christ",
+      "suggested_fix": "Ersetze „vertraute sie Gott auf Vergebung durch das Blut Jesu Christi“ durch „vertraute sie auf Gottes Vergebung durch das Blut Jesu Christi“.",
+      "translation_quote": "vertraute sie Gott auf Vergebung durch das Blut Jesu Christi"
+    }
+  ],
+  "outcome": "quality_pass",
+  "reason": null,
+  "stage": "review2"
+}

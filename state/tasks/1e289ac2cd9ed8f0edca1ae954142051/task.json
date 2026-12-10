@@ -5,7 +5,6 @@
   "autonomous_recovery": true,
   "base_html_sha256": null,
   "base_metadata_sha256": null,
-  "batch": "0872ee0ddf034ad3bdec8c05e70f017f",
   "campaign": "auto-1f2b3c85da0d25a415801244652a0b202944ecadf0e46d9ab6903c79aa63eecc",
   "created_at": "2026-12-10T02:00:17+00:00",
   "events": [
@@ -28,53 +27,31 @@
         },
         "total_tokens": 4729
       }
+    },
+    {
+      "model": "gpt-6.1-sol",
+      "stage": "review2",
+      "usage": {
+        "completion_tokens": 59,
+        "completion_tokens_details": {
+          "accepted_prediction_tokens": 0,
+          "audio_tokens": 0,
+          "reasoning_tokens": 27,
+          "rejected_prediction_tokens": 0
+        },
+        "prompt_tokens": 3014,
+        "prompt_tokens_details": {
+          "audio_tokens": 0,
+          "cache_write_tokens": 1911,
+          "cached_tokens": 1100
+        },
+        "total_tokens": 3073
+      }
     }
   ],
   "failure_kind": "structured_response",
-  "findings": [
-    {
-      "location": "تیسرا پیراگراف",
-      "severity": "major",
-      "source_quote": "We want to thank you for the most excellent article for young ladies by May Jo Cassidy",
-      "suggested_fix": "ہم مے جو کیسڈی کا نوجوان خواتین کے لیے بہترین مضمون شائع کرنے پر آپ کا شکریہ ادا کرنا چاہتے ہیں۔",
-      "translation_quote": "ہم اس حالیہ شمارے میں مے جو کیسڈی کے نوجوان خواتین کے لیے بہترین مضمون پر آپ کا شکریہ ادا کرنا چاہتے ہیں۔"
-    },
-    {
-      "location": "چوتھا پیراگراف",
-      "severity": "major",
-      "source_quote": "We have three girls, two young ladies in this category",
-      "suggested_fix": "ہماری تین بیٹیاں ہیں، جن میں سے دو اس زمرے کی نوجوان خواتین ہیں",
-      "translation_quote": "ہماری تین بیٹیاں ہیں، جن میں سے دو اس زمرے کی نوجوان خواتین ہیں"
-    },
-    {
-      "location": "پانچواں پیراگراف",
-      "severity": "major",
-      "source_quote": "I want to thank Mary Jo for placing herself in a position of obedience before the Lord to where she could be so wonderfully used by Him.",
-      "suggested_fix": "میں میری جو کا شکریہ ادا کرنا چاہتی ہوں کہ انہوں نے خود کو خداوند کے حضور فرمانبرداری کی حالت میں رکھا، تاکہ وہ انہیں اتنے عمدہ طریقے سے استعمال کر سکے۔",
-      "translation_quote": "میں میری جو کا شکریہ ادا کرنا چاہتی ہوں کہ انہوں نے خداوند کے حضور فرمانبرداری کی ایسی حالت اختیار کی کہ وہ اُن کے ذریعے اتنے عمدہ طریقے سے کام کر سکا۔"
-    },
-    {
-      "location": "Cowboy Spirit کے مخالفانہ خط میں سوال: لباس کی حیا",
-      "severity": "major",
-      "source_quote": "Is everyone to dress like plains people? Who decides if it is modest? If a person is humble and meek?",
-      "suggested_fix": "کیا سب کو میدانی علاقوں کے لوگوں جیسا لباس پہننا چاہیے؟ یہ کون طے کرتا ہے کہ لباس باحیا ہے؟ کیا یہ اس بات پر منحصر ہے کہ شخص فروتن اور حلیم ہے؟",
-      "translation_quote": "کیا سب کو میدانی علاقوں کے لوگوں جیسا لباس پہننا چاہیے؟ یہ کون طے کرتا ہے کہ لباس باحیا ہے؟ اگر کوئی شخص فروتن اور حلیم ہو؟"
-    },
-    {
-      "location": "آخری خط",
-      "severity": "major",
-      "source_quote": "For behold, He tries the reins to give every man according to His Deeds.",
-      "suggested_fix": "کیونکہ دیکھو، وہ باطن کو آزماتا ہے تاکہ ہر شخص کو اس کے اعمال کے مطابق بدلہ دے۔",
-      "translation_quote": "کیونکہ دیکھو، وہ ہر شخص کو اُس کے اعمال کے مطابق بدلہ دینے کے لیے اُس کے باطن کو آزماتا ہے۔"
-    },
-    {
-      "location": "عنوان",
-      "severity": "minor",
-      "source_quote": "Precious Letters from Our Readers",
-      "suggested_fix": "ہمارے قارئین کے قیمتی خطوط",
-      "translation_quote": "ہمارے قارئین کے قیمتی خطوط"
-    }
-  ],
+  "findings": [],
+  "finished_at": "2026-12-10T03:37:59+00:00",
   "id": "1e289ac2cd9ed8f0edca1ae954142051",
   "issue_id": "5506718d-515a-46be-9107-b916f8f90710",
   "language": "urd",
@@ -163,9 +140,11 @@
     }
   },
   "protected": false,
+  "quality_score": 99,
   "rejection_reason": "Audit the full candidate against the authoritative English and substantiate each finding",
   "review_attempts": 1,
   "review_model": "gpt-6.1-sol",
+  "review_model_actual": "gpt-6.1-sol",
   "source_snapshot": "state/sources/ff1f8743fb7aa6146979a32e4fb0b334ae5c05570cfaeef231284a336b4f4125.json",
   "stage": "review2",
   "stage_budget": {
@@ -179,7 +158,7 @@
     "total_reserved_usd": 0.549683,
     "version": 1
   },
-  "status": "in_batch",
+  "status": "complete",
   "translation_attempts": 1,
   "translation_key": "f5186079b0ccf0637fb2713172db8797dcad6a870a535becdc6ac900cccd18da",
   "translation_model_actual": "gpt-6.1-sol"

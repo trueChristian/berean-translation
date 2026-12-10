@@ -5,7 +5,6 @@
   "autonomous_recovery": true,
   "base_html_sha256": null,
   "base_metadata_sha256": null,
-  "batch": "0872ee0ddf034ad3bdec8c05e70f017f",
   "campaign": "auto-1f2b3c85da0d25a415801244652a0b202944ecadf0e46d9ab6903c79aa63eecc",
   "created_at": "2026-12-10T02:00:10+00:00",
   "events": [
@@ -28,32 +27,39 @@
         },
         "total_tokens": 31101
       }
+    },
+    {
+      "model": "gpt-6.1-sol",
+      "stage": "review2",
+      "usage": {
+        "completion_tokens": 260,
+        "completion_tokens_details": {
+          "accepted_prediction_tokens": 0,
+          "audio_tokens": 0,
+          "reasoning_tokens": 95,
+          "rejected_prediction_tokens": 0
+        },
+        "prompt_tokens": 20417,
+        "prompt_tokens_details": {
+          "audio_tokens": 0,
+          "cache_write_tokens": 19314,
+          "cached_tokens": 1100
+        },
+        "total_tokens": 20677
+      }
     }
   ],
   "failure_kind": "structured_response",
   "findings": [
     {
-      "location": "الرسالة، البند 2",
-      "severity": "major",
-      "source_quote": "“he who believeth not will be damned.”",
-      "suggested_fix": "استبدل «ومن لا يؤمن يُدان» بـ«ومن لا يؤمن يُهلك» أو «ومن لا يؤمن يُحكم عليه بالهلاك» لتوضيح معنى الدينونة بالهلاك.",
-      "translation_quote": "«ومن لا يؤمن يُدان»"
-    },
-    {
-      "location": "أجوبة مايكل، ثالثًا، اقتباس 1 بطرس 3:21",
-      "severity": "major",
-      "source_quote": "“the answer of a good conscience toward God”",
-      "suggested_fix": "استبدل «سؤال ضمير صالح عن الله» بـ«جواب ضمير صالح أمام الله» أو صياغة عربية تنقل معنى الاستجابة الصادرة عن ضمير صالح تجاه الله.",
-      "translation_quote": "«بل سؤال ضمير صالح عن الله»"
-    },
-    {
-      "location": "المحاكمة، ختامًا",
-      "severity": "major",
-      "source_quote": "“you will find that neither I nor my brethren and sisters have offended in word or deed against any authority.”",
-      "suggested_fix": "أضف النفي إلى العبارة، مثل: «فستجدون أنني أنا ولا إخوتي وأخواتي لم نُسئ قولًا أو فعلًا إلى أي سلطة».",
-      "translation_quote": "«فستجدون أنني أنا ولا إخوتي وأخواتي قد أسأنا قولًا أو فعلًا إلى أي سلطة»"
+      "location": "translation.html، فقرة «خامسًا» ضمن «أجوبة مايكل»",
+      "severity": "minor",
+      "source_quote": "we who live and believe are the saints ... Hence we that believe are the saints",
+      "suggested_fix": "استبدل «إننا نحن الأحياء والمؤمنين هم القديسون» بـ«إننا نحن الذين نحيا ونؤمن القديسون»، واستبدل «لذلك نحن المؤمنين هم القديسون» بـ«لذلك نحن المؤمنون القديسون».",
+      "translation_quote": "إننا نحن الأحياء والمؤمنين هم القديسون ... لذلك نحن المؤمنين هم القديسون"
     }
   ],
+  "finished_at": "2026-12-10T03:38:03+00:00",
   "id": "d4966ce3f68e3b6f2943ac1198955dd5",
   "issue_id": "52c67fc6-2d91-51a3-ae55-c8134ad2ed53",
   "language": "ara",
@@ -142,9 +148,11 @@
     }
   },
   "protected": false,
+  "quality_score": 98,
   "rejection_reason": "Audit the full candidate against the authoritative English and substantiate each finding",
   "review_attempts": 1,
   "review_model": "gpt-6.1-sol",
+  "review_model_actual": "gpt-6.1-sol",
   "source_snapshot": "state/sources/9ae1d07f2c4b44fee107684b774b510897d65e96d040f5d3fc1f5a67b1bcf3ee.json",
   "stage": "review2",
   "stage_budget": {
@@ -158,7 +166,7 @@
     "total_reserved_usd": 1.061722,
     "version": 1
   },
-  "status": "in_batch",
+  "status": "complete",
   "translation_attempts": 1,
   "translation_key": "c81571b8407de495dc2d6d1aafeb37f3c4d16918830be5c912401ea5d01be232",
   "translation_model_actual": "gpt-6.1-sol"

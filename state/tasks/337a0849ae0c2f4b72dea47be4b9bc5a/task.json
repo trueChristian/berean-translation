@@ -5,7 +5,6 @@
   "autonomous_recovery": true,
   "base_html_sha256": null,
   "base_metadata_sha256": null,
-  "batch": "0872ee0ddf034ad3bdec8c05e70f017f",
   "campaign": "auto-1f2b3c85da0d25a415801244652a0b202944ecadf0e46d9ab6903c79aa63eecc",
   "created_at": "2026-12-10T02:00:10+00:00",
   "events": [
@@ -28,18 +27,31 @@
         },
         "total_tokens": 8163
       }
+    },
+    {
+      "model": "gpt-6.1-sol",
+      "stage": "review2",
+      "usage": {
+        "completion_tokens": 55,
+        "completion_tokens_details": {
+          "accepted_prediction_tokens": 0,
+          "audio_tokens": 0,
+          "reasoning_tokens": 23,
+          "rejected_prediction_tokens": 0
+        },
+        "prompt_tokens": 5611,
+        "prompt_tokens_details": {
+          "audio_tokens": 0,
+          "cache_write_tokens": 4508,
+          "cached_tokens": 1100
+        },
+        "total_tokens": 5666
+      }
     }
   ],
   "failure_kind": "structured_response",
-  "findings": [
-    {
-      "location": "Paragraf 8, 10, dan 11",
-      "severity": "major",
-      "source_quote": "“My Father is the husbandman.” / “The Husbandman has rooted up every plant” / “The successful farmer carefully removes...”",
-      "suggested_fix": "Gunakan istilah yang jelas merujuk kepada penggarap ladang, misalnya “Bapa-Ku adalah penggarapnya” dan “Sang Penggarap telah mencabut setiap tanaman…”. Pada paragraf 11, pertahankan “Petani yang berhasil” untuk “farmer”.",
-      "translation_quote": "“Bapa-Ku adalah pengusahanya.” / “Sang Pengusaha telah mencabut setiap tanaman…” / “Petani yang berhasil…”"
-    }
-  ],
+  "findings": [],
+  "finished_at": "2026-12-10T03:37:59+00:00",
   "id": "337a0849ae0c2f4b72dea47be4b9bc5a",
   "issue_id": "52c67fc6-2d91-51a3-ae55-c8134ad2ed53",
   "language": "ind",
@@ -128,9 +140,11 @@
     }
   },
   "protected": false,
+  "quality_score": 98,
   "rejection_reason": "Audit the full candidate against the authoritative English and substantiate each finding",
   "review_attempts": 1,
   "review_model": "gpt-6.1-sol",
+  "review_model_actual": "gpt-6.1-sol",
   "source_snapshot": "state/sources/89f801406dfb5a97e4a766ea2cddfc87949dbb8e48617c47d73895a9b652d1db.json",
   "stage": "review2",
   "stage_budget": {
@@ -144,7 +158,7 @@
     "total_reserved_usd": 0.566217,
     "version": 1
   },
-  "status": "in_batch",
+  "status": "complete",
   "translation_attempts": 1,
   "translation_key": "49470c63658385b17c426bcf895145789de38b728349677f08ade1c5bf5b0dd6",
   "translation_model_actual": "gpt-6.1-sol"

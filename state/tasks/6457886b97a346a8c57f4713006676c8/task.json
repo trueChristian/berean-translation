@@ -5,7 +5,6 @@
   "autonomous_recovery": true,
   "base_html_sha256": null,
   "base_metadata_sha256": null,
-  "batch": "0872ee0ddf034ad3bdec8c05e70f017f",
   "campaign": "auto-1f2b3c85da0d25a415801244652a0b202944ecadf0e46d9ab6903c79aa63eecc",
   "created_at": "2026-12-10T02:00:13+00:00",
   "events": [
@@ -28,18 +27,31 @@
         },
         "total_tokens": 16317
       }
+    },
+    {
+      "model": "gpt-6.1-sol",
+      "stage": "review2",
+      "usage": {
+        "completion_tokens": 59,
+        "completion_tokens_details": {
+          "accepted_prediction_tokens": 0,
+          "audio_tokens": 0,
+          "reasoning_tokens": 27,
+          "rejected_prediction_tokens": 0
+        },
+        "prompt_tokens": 10925,
+        "prompt_tokens_details": {
+          "audio_tokens": 0,
+          "cache_write_tokens": 9822,
+          "cached_tokens": 1100
+        },
+        "total_tokens": 10984
+      }
     }
   ],
   "failure_kind": "structured_response",
-  "findings": [
-    {
-      "location": "Absatz 2",
-      "severity": "major",
-      "source_quote": "Greeks, not allowed by law to enter the inside of the temple until generations after they became a proselyte",
-      "suggested_fix": "Griechen, denen es gesetzlich nicht gestattet war, den inneren Tempelbereich zu betreten, bis Generationen vergangen waren, nachdem sie Proselyten geworden waren",
-      "translation_quote": "Griechen, denen es gesetzlich nicht gestattet war, den inneren Tempelbereich zu betreten, ehe sie über Generationen hinweg Proselyten geworden waren"
-    }
-  ],
+  "findings": [],
+  "finished_at": "2026-12-10T03:38:00+00:00",
   "id": "6457886b97a346a8c57f4713006676c8",
   "issue_id": "535e096a-7dbd-4c94-9d0b-76b121c8bed1",
   "language": "deu",
@@ -128,9 +140,11 @@
     }
   },
   "protected": false,
+  "quality_score": 99,
   "rejection_reason": "Audit the full candidate against the authoritative English and substantiate each finding",
   "review_attempts": 1,
   "review_model": "gpt-6.1-sol",
+  "review_model_actual": "gpt-6.1-sol",
   "source_snapshot": "state/sources/94093dac376b9a3e9b18287c2951d3ba454e48e2ccc021cf74ef06df9a772d14.json",
   "stage": "review2",
   "stage_budget": {
@@ -144,7 +158,7 @@
     "total_reserved_usd": 0.614652,
     "version": 1
   },
-  "status": "in_batch",
+  "status": "complete",
   "translation_attempts": 1,
   "translation_key": "0e69d748b49211cbf22edf93e2cd7b29e381a4cdddc9f324e0a9934d2e036c8a",
   "translation_model_actual": "gpt-6.1-sol"

@@ -1,0 +1,32 @@
+{
+  "received_at": "2026-12-10T03:38:03+00:00",
+  "response": {
+    "content": "{\n  \"findings\": [\n    {\n      \"location\": \"translation.html, stycket som börjar ”Med medicinmannen i spetsen”\",\n      \"severity\": \"major\",\n      \"source_quote\": \"Tony waited till they were just in front of them where they could release the spears and they would reach for them and he put up his hands\",\n      \"suggested_fix\": \"Ändra till: ”Tony väntade tills de stod alldeles framför dem, inom spjuthåll, och krigarna sträckte sig efter spjuten. Då lyfte han händerna”.\",\n      \"translation_quote\": \"Tony väntade tills de stod alldeles framför dem, inom spjuthåll, och sträckte sig efter spjuten. Då lyfte han händerna\"\n    },\n    {\n      \"location\": \"translation.html, stycket om torkan\",\n      \"severity\": \"minor\",\n      \"source_quote\": \"Elisha was a man of like-passion\",\n      \"suggested_fix\": \"Byt ”Elisha” till det vedertagna svenska namnet ”Elisa”. Behåll källans personidentitet.\",\n      \"translation_quote\": \"Elisha var en människa med samma natur som vi\"\n    },\n    {\n      \"location\": \"translation.html, sista styckets sångcitat\",\n      \"severity\": \"minor\",\n      \"source_quote\": \"All hail the power of Jesus name\",\n      \"suggested_fix\": \"Ändra ”Hylla alla kraften i Jesu namn” till ”Hylla, alla, kraften i Jesu namn” så att ”alla” tydligt tilltalar dem som ska hylla.\",\n      \"translation_quote\": \"Hylla alla kraften i Jesu namn\"\n    }\n  ],\n  \"findings_complete\": true,\n  \"passed\": false,\n  \"score\": 94\n}",
+    "content_bytes": 1465,
+    "content_evidence_truncated": false,
+    "content_sha256": "b40b07c1bbf0bdbe7e27b7a61bdcd66f9844b7da679547ce202dedec74e8738b",
+    "finish_reason": "stop",
+    "model": "gpt-6.1-sol",
+    "outcome": "structured_response",
+    "provider_failure": null,
+    "usage": {
+      "completion_tokens": 485,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 81,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 8392,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 7289,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 8877
+    }
+  },
+  "review_attempts": 1,
+  "stage": "review2",
+  "translation_attempts": 1
+}

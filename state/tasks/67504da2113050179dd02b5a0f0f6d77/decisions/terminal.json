@@ -1,0 +1,21 @@
+{
+  "findings": [
+    {
+      "location": "html, סעיף 16, הציטוט מהאיגרת הראשונה לפטרוס 3:1",
+      "severity": "major",
+      "source_quote": "they also may without the word be won by the conversation of the wives",
+      "suggested_fix": "החליפו את \"יזכו גם הם ללא הדבר, בהתנהגות הנשים\" ב־\"יוכלו גם הם להיוושע ללא הדבר, בזכות התנהגות הנשים\".",
+      "translation_quote": "יזכו גם הם ללא הדבר, בהתנהגות הנשים"
+    },
+    {
+      "location": "html, פסקת ראשי התיבות שלאחר פסקת הפתיחה",
+      "severity": "minor",
+      "source_quote": "I made up for myself this acrostic ... Christ (1 Corinthians) ... Expects (Ephesians) ... Christians (Colossians) ... To (1 Timothy) ... Teach (Titus) ... Purity (1 Peter)",
+      "suggested_fix": "הוסיפו בתוך אותה פסקה הבהרה קצרה שהאמצעי לשינון מבוסס על האותיות הראשונות באנגלית, והציגו את ההתאמות C–C, E–E, C–C, T–T, T–T, P–P לצד התרגום העברי. שמרו על התגיות ועל שש השורות הקיימות.",
+      "translation_quote": "בניתי לעצמי את ראשי התיבות האלה ... המשיח (האיגרת הראשונה לקורינתים) ... מצפה (אל האפסים) ... מנוצרים (אל הקולוסים) ... ל (האיגרת הראשונה לטימותיאוס) ... למד (אל טיטוס) ... טהרה (האיגרת הראשונה לפטרוס)"
+    }
+  ],
+  "outcome": "not_ready",
+  "reason": "Final review failed; a recovery continuation must pass admission",
+  "stage": "terminal"
+}

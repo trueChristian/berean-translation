@@ -5,7 +5,6 @@
   "autonomous_recovery": true,
   "base_html_sha256": null,
   "base_metadata_sha256": null,
-  "batch": "0872ee0ddf034ad3bdec8c05e70f017f",
   "campaign": "auto-1f2b3c85da0d25a415801244652a0b202944ecadf0e46d9ab6903c79aa63eecc",
   "created_at": "2026-12-10T02:00:11+00:00",
   "events": [
@@ -28,18 +27,31 @@
         },
         "total_tokens": 12252
       }
+    },
+    {
+      "model": "gpt-6.1-sol",
+      "stage": "review2",
+      "usage": {
+        "completion_tokens": 68,
+        "completion_tokens_details": {
+          "accepted_prediction_tokens": 0,
+          "audio_tokens": 0,
+          "reasoning_tokens": 36,
+          "rejected_prediction_tokens": 0
+        },
+        "prompt_tokens": 8175,
+        "prompt_tokens_details": {
+          "audio_tokens": 0,
+          "cache_write_tokens": 7072,
+          "cached_tokens": 1100
+        },
+        "total_tokens": 8243
+      }
     }
   ],
   "failure_kind": "structured_response",
-  "findings": [
-    {
-      "location": "Paragraph under “Tunatumaini tumbaku na bunduki,” parenthetical at the end",
-      "severity": "major",
-      "source_quote": "“after you rebel against paying taxes on your profit”",
-      "suggested_fix": "Replace “baada ya kuasi kwa sababu ya kulipa kodi kwenye faida yako” with “baada ya kuasi dhidi ya kulipa kodi kwenye faida yako” to preserve that they rebelled against paying the tax.",
-      "translation_quote": "“baada ya kuasi kwa sababu ya kulipa kodi kwenye faida yako”"
-    }
-  ],
+  "findings": [],
+  "finished_at": "2026-12-10T03:38:00+00:00",
   "id": "7a2c5712a912a6b8c904497e8ed792c0",
   "issue_id": "52c67fc6-2d91-51a3-ae55-c8134ad2ed53",
   "language": "swa",
@@ -128,9 +140,11 @@
     }
   },
   "protected": false,
+  "quality_score": 98,
   "rejection_reason": "Audit the full candidate against the authoritative English and substantiate each finding",
   "review_attempts": 1,
   "review_model": "gpt-6.1-sol",
+  "review_model_actual": "gpt-6.1-sol",
   "source_snapshot": "state/sources/c8274a357edd8f9681ee063fbbfb7234e3c9b9704faa03668890756e06c2da56.json",
   "stage": "review2",
   "stage_budget": {
@@ -144,7 +158,7 @@
     "total_reserved_usd": 0.580247,
     "version": 1
   },
-  "status": "in_batch",
+  "status": "complete",
   "translation_attempts": 1,
   "translation_key": "9dbb33cdeb98fac4daf0996b84c9ac3c6a6e1c7e615a7d6a1c3b7210f938ed7d",
   "translation_model_actual": "gpt-6.1-sol"

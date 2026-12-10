@@ -1,0 +1,32 @@
+{
+  "received_at": "2026-12-10T03:37:58+00:00",
+  "response": {
+    "content": "{\"findings\":[{\"location\":\"translation.html, paragraph beginning “Sehemu kubwa ya ulimwengu wa kidini”\",\"severity\":\"minor\",\"source_quote\":\"preach things that tickle the ears of their parishioners\",\"suggested_fix\":\"Badili “mambo yanayozifurahisha sikio za waumini wao” kuwa “mambo yanayoyafurahisha masikio ya waumini wao”.\",\"translation_quote\":\"mambo yanayozifurahisha sikio za waumini wao\"}],\"findings_complete\":true,\"passed\":true,\"score\":98}",
+    "content_bytes": 454,
+    "content_evidence_truncated": false,
+    "content_sha256": "248b9091cb33cbae600b8c0760a03b04545e84b51efaa9a6b382f0f11335e7dc",
+    "finish_reason": "stop",
+    "model": "gpt-6.1-sol",
+    "outcome": "structured_response",
+    "provider_failure": null,
+    "usage": {
+      "completion_tokens": 179,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 43,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 12238,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 11135,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 12417
+    }
+  },
+  "review_attempts": 1,
+  "stage": "review2",
+  "translation_attempts": 1
+}
