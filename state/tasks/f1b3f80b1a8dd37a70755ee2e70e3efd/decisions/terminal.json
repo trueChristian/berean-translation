@@ -1,0 +1,28 @@
+{
+  "findings": [
+    {
+      "location": "Absatz 2",
+      "severity": "major",
+      "source_quote": "“the Lord’s Supper, and the communion”",
+      "suggested_fix": "„das Abendmahl und die Kommunion“",
+      "translation_quote": "„das Abendmahl und die Gemeinschaft“"
+    },
+    {
+      "location": "Absatz mit Energieverbrauch, Zahlenliste",
+      "severity": "major",
+      "source_quote": "“United States        11,485”",
+      "suggested_fix": "„Vereinigte Staaten        11.485“",
+      "translation_quote": "„Vereinigte Staaten        11,485“"
+    },
+    {
+      "location": "Zitat zu James Bennett: „Toward the end of the 18th century“",
+      "severity": "minor",
+      "source_quote": "“the 18th century”",
+      "suggested_fix": "„im 18. Jahrhundert“",
+      "translation_quote": "„des 18ten Jahrhunderts“"
+    }
+  ],
+  "outcome": "not_ready",
+  "reason": "HTML structure, IDs, links, or immutable attributes changed; first difference at signature[103]: source /article[1]/blockquote[4]/p[1]/sup[1] ('start', 'sup', ()); translation /article[1]/blockquote[4]/p[1] ('end', 'p')",
+  "stage": "terminal"
+}

@@ -1,0 +1,32 @@
+{
+  "received_at": "2026-12-10T01:13:37+00:00",
+  "response": {
+    "content": "{\"html\":\"<article data-article-id=\\\"663da224-39d7-4c13-8154-e155dc2aaffc\\\">\\n  <p class=\\\"poem\\\"><strong>Non hai cicatrici?<br>Nessuna cicatrice nascosta sul piede, sul fianco o sulla mano?<br>Sento cantare di te come di un potente sulla terra,<br>Li sento salutare la tua fulgida stella nascente:<br>Non hai cicatrici?</strong></p>\\n  <p class=\\\"poem\\\"><strong>Non hai ferite?<br>Eppure, fui ferito dagli arcieri, sfinito.<br>Mi appoggiarono all’albero per morire, e lacerato<br>Dalle bestie voraci che mi circondavano, svenni:<br>Non hai ferite?</strong></p>\\n  <p class=\\\"poem\\\"><strong>Nessuna ferita? Nessuna cicatrice?<br>Sì, il servo sarà come il padrone,<br>E trafitti sono i piedi di chi segue Me;<br>Ma i tuoi sono integri. Può aver seguito a lungo<br>Chi non ha ferite? Nessuna cicatrice?</strong></p>\\n  <p><strong>Amy Carmichael</strong></p>\\n</article>\",\"section\":null,\"subtitle\":null,\"title\":null}",
+    "content_bytes": 917,
+    "content_evidence_truncated": false,
+    "content_sha256": "d7d573134e75f74c044899e994ef91ed13cd91692106069f031c018a2b526da0",
+    "finish_reason": "stop",
+    "model": "gpt-6-luna",
+    "outcome": "structured_response",
+    "provider_failure": null,
+    "usage": {
+      "completion_tokens": 700,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 389,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 1498,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 1495,
+        "cached_tokens": 0
+      },
+      "total_tokens": 2198
+    }
+  },
+  "review_attempts": 1,
+  "stage": "correct",
+  "translation_attempts": 2
+}

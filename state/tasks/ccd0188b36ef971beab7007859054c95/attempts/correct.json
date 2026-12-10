@@ -1,0 +1,32 @@
+{
+  "received_at": "2026-12-10T01:13:43+00:00",
+  "response": {
+    "content": "{\"html\":\"<article data-article-id=\\\"388a13e3-6075-4bdd-8dda-1304b5ee92c4\\\">\\n  <p class=\\\"poem\\\"><strong>Με τα αυτιά μας ακούσαμε, Θεέ, οι πατέρες μας μάς διηγήθηκαν<br>\\nτι έργο έκανες στις ημέρες τους, στα παλιά χρόνια.<br>\\nΠώς έδιωξες τα έθνη με το χέρι σου και εγκατέστησες τους πατέρες μας·<br>\\nπώς ταλαιπώρησες τους λαούς και τους έδιωξες.<br>\\nΓιατί δεν πήραν τη γη στην κατοχή τους με το δικό τους σπαθί,<br>\\nούτε τους έσωσε το δικό τους χέρι· αλλά το δεξί σου χέρι και ο βραχίονάς σου,<br>\\nκαι το φως του προσώπου σου, επειδή τους ευνοούσες.<br>\\nΕσύ είσαι ο βασιλιάς μου, Θεέ· πρόσταξε να σωθεί ο Ιακώβ.<br>\\nΜε τη βοήθειά σου θα κατατροπώσουμε τους εχθρούς μας·<br>\\nμε το όνομά σου θα ποδοπατήσουμε όσους ξεσηκώνονται εναντίον μας.<br>\\nΓιατί δεν θα εμπιστευτώ το τόξο μου, ούτε θα με σώσει το σπαθί μου.<br>\\nΑλλά εσύ μας έσωσες από τους εχθρούς μας<br>\\nκαι ντρόπιασες όσους μας μισούσαν.<br>\\nΣτον Θεό καυχόμαστε όλη την ημέρα<br>\\nκαι δοξάζουμε το όνομά σου για πάντα.<br>\\nΣελά.</strong></p>\\n  <p><strong>Ψαλμοί 44:1-8.</strong></p>\\n  <figure><img src=\\\"/images/articles/388a13e3-6075-4bdd-8dda-1304b5ee92c4-1.jpg\\\" alt=\\\"Το φως του ηλιοβασιλέματος φωτίζει τα σύννεφα\\\"></figure>\\n</article>\\n\\n\",\"section\":null,\"subtitle\":null,\"title\":null}",
+    "content_bytes": 1963,
+    "content_evidence_truncated": false,
+    "content_sha256": "d2e756eadc22af424957a50564d8b70a77ad931b65a06f222d3b1d72f921cd91",
+    "finish_reason": "stop",
+    "model": "gpt-6-luna",
+    "outcome": "structured_response",
+    "provider_failure": null,
+    "usage": {
+      "completion_tokens": 979,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 442,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 1858,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 1855,
+        "cached_tokens": 0
+      },
+      "total_tokens": 2837
+    }
+  },
+  "review_attempts": 1,
+  "stage": "correct",
+  "translation_attempts": 2
+}
