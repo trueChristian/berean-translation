@@ -5,7 +5,6 @@
   "autonomous_recovery": false,
   "base_html_sha256": null,
   "base_metadata_sha256": null,
-  "batch": "1fec0a73850f40c4b92dcb915038e021",
   "campaign": "auto-718f4d4e11ba02cab9cc04561abbcfc39ded7db1ccec5a907a3ab9b49dfc8869",
   "created_at": "2026-12-07T10:21:32+00:00",
   "events": [
@@ -68,18 +67,31 @@
         },
         "total_tokens": 12304
       }
+    },
+    {
+      "model": "gpt-6-luna",
+      "stage": "review2",
+      "usage": {
+        "completion_tokens": 482,
+        "completion_tokens_details": {
+          "accepted_prediction_tokens": 0,
+          "audio_tokens": 0,
+          "reasoning_tokens": 450,
+          "rejected_prediction_tokens": 0
+        },
+        "prompt_tokens": 8460,
+        "prompt_tokens_details": {
+          "audio_tokens": 0,
+          "cache_write_tokens": 7357,
+          "cached_tokens": 1100
+        },
+        "total_tokens": 8942
+      }
     }
   ],
   "failure_kind": "structured_response",
-  "findings": [
-    {
-      "location": "Final paragraph quoting Psalm 139:23",
-      "severity": "major",
-      "source_quote": "“see if there be any wicked way in me”",
-      "suggested_fix": "„und sieh, ob ein böser Weg in mir ist“",
-      "translation_quote": "„und sieh, ob ein Weg der Mühsal bei mir ist“"
-    }
-  ],
+  "findings": [],
+  "finished_at": "2026-12-10T07:49:16+00:00",
   "id": "868ad6b5c04029c8752b570086305adb",
   "issue_id": "07955de4-6574-4a4b-9c1b-f216374c02ee",
   "language": "deu",
@@ -168,7 +180,7 @@
     }
   },
   "protected": false,
-  "quality_score": 94,
+  "quality_score": 99,
   "rejection_reason": "Audit the full candidate against the authoritative English and substantiate each finding",
   "review_attempts": 2,
   "review_model": "gpt-6-luna",
@@ -188,7 +200,7 @@
     "total_reserved_usd": 0.08995,
     "version": 1
   },
-  "status": "in_batch",
+  "status": "complete",
   "translation_attempts": 2,
   "translation_key": "e215e736c1acdb8dcfb1204d9f2318c83130759b6bf298e60a5f911c6667fd1f",
   "translation_model_actual": "gpt-6-luna"
