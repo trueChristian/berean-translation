@@ -5,7 +5,6 @@
   "autonomous_recovery": false,
   "base_html_sha256": null,
   "base_metadata_sha256": null,
-  "batch": "9d7061e0cfa24266b0d161824177b6a1",
   "campaign": "auto-6d2c6dce4c5f91c1c06dcdf49200bf3063f29e1ff859831c1107407ad24eac27",
   "created_at": "2026-12-04T11:20:39+00:00",
   "events": [
@@ -68,18 +67,39 @@
         },
         "total_tokens": 10067
       }
+    },
+    {
+      "model": "gpt-6-luna",
+      "stage": "review2",
+      "usage": {
+        "completion_tokens": 968,
+        "completion_tokens_details": {
+          "accepted_prediction_tokens": 0,
+          "audio_tokens": 0,
+          "reasoning_tokens": 845,
+          "rejected_prediction_tokens": 0
+        },
+        "prompt_tokens": 6775,
+        "prompt_tokens_details": {
+          "audio_tokens": 0,
+          "cache_write_tokens": 5672,
+          "cached_tokens": 1100
+        },
+        "total_tokens": 7743
+      }
     }
   ],
   "failure_kind": "structured_response",
   "findings": [
     {
-      "location": "HTML paragraph beginning “پھر ماؤں کی ایک نشست ہوئی”",
-      "severity": "major",
-      "source_quote": "We were challenged about letting children bathe together.",
-      "suggested_fix": "پھر ماؤں کی ایک نشست ہوئی جس نے ہماری رہنمائی کی۔ ہمیں بچوں کو ایک ساتھ نہلانے دینے کے بارے میں چیلنج کیا گیا۔",
-      "translation_quote": "ہمیں اس بات پر غور کرنے کا چیلنج دیا گیا کہ بچوں کو ایک ساتھ نہلانے دیا جائے۔"
+      "location": "HTML paragraph 7",
+      "severity": "minor",
+      "source_quote": "There was no reason we couldn’t find things for the children to do near me.",
+      "suggested_fix": "بچوں کے لیے میرے پاس کرنے کو کچھ ڈھونڈنا ہمارے لیے مشکل نہیں تھا۔",
+      "translation_quote": "ایسی کوئی وجہ نہیں تھی کہ ہم بچوں کے لیے میرے قریب کرنے کو کچھ نہ ڈھونڈ سکتے۔"
     }
   ],
+  "finished_at": "2026-12-10T01:55:56+00:00",
   "id": "49832a6a67f6d58a6324f8c11816bb01",
   "issue_id": "53fc67f3-b7cd-4f33-a6d7-1e506a2154b0",
   "language": "urd",
@@ -168,7 +188,7 @@
     }
   },
   "protected": false,
-  "quality_score": 93,
+  "quality_score": 97,
   "rejection_reason": "Audit the full candidate against the authoritative English and substantiate each finding",
   "review_attempts": 2,
   "review_model": "gpt-6-luna",
@@ -188,7 +208,7 @@
     "total_reserved_usd": 0.088799,
     "version": 1
   },
-  "status": "in_batch",
+  "status": "complete",
   "translation_attempts": 2,
   "translation_key": "6a89dbe75562ac7392d5e13c43ddee9cf6e1686269248b9afbb040594f5e8bb8",
   "translation_model_actual": "gpt-6-luna"

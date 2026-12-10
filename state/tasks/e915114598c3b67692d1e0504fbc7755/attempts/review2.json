@@ -1,0 +1,32 @@
+{
+  "received_at": "2026-12-10T01:56:25+00:00",
+  "response": {
+    "content": "{\"findings\":[{\"location\":\"Acróstico, línea de Tito\",\"severity\":\"major\",\"source_quote\":\"Teach (Titus)\",\"suggested_fix\":\"Enseñar (Tito)\",\"translation_quote\":\"Testimonio (Tito)\"}],\"findings_complete\":true,\"passed\":false,\"score\":94}",
+    "content_bytes": 231,
+    "content_evidence_truncated": false,
+    "content_sha256": "47bd30bd6b89fdb4782f133f39d7af801c7a064e20bac92469768543ae245354",
+    "finish_reason": "stop",
+    "model": "gpt-6-luna",
+    "outcome": "structured_response",
+    "provider_failure": null,
+    "usage": {
+      "completion_tokens": 1083,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 998,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 18482,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 17379,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 19565
+    }
+  },
+  "review_attempts": 2,
+  "stage": "review2",
+  "translation_attempts": 2
+}

@@ -1,0 +1,32 @@
+{
+  "received_at": "2026-12-10T01:56:09+00:00",
+  "response": {
+    "content": "{\"findings\":[{\"location\":\"HTML article, paragraph beginning «والآن، بعدما أصبحت دوروثي عاجزة عن الحركة»\",\"severity\":\"minor\",\"source_quote\":\"Seeing our younger children made her smile.\",\"suggested_fix\":\"وكانت رؤية أطفالنا الأصغر سنًا ترسم ابتسامة على وجهها.\",\"translation_quote\":\"وكان رؤية أطفالنا الأصغر سنًا ترسم ابتسامة على وجهها.\"}],\"findings_complete\":true,\"passed\":true,\"score\":99}",
+    "content_bytes": 512,
+    "content_evidence_truncated": false,
+    "content_sha256": "4ceed3271b54aee0d5f957fe350be8b497793f08ade5cb1d00a0b8afc24dafae",
+    "finish_reason": "stop",
+    "model": "gpt-6-luna",
+    "outcome": "structured_response",
+    "provider_failure": null,
+    "usage": {
+      "completion_tokens": 767,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 647,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 6816,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 5713,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 7583
+    }
+  },
+  "review_attempts": 2,
+  "stage": "review2",
+  "translation_attempts": 2
+}

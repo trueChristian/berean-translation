@@ -5,7 +5,6 @@
   "autonomous_recovery": false,
   "base_html_sha256": null,
   "base_metadata_sha256": null,
-  "batch": "9d7061e0cfa24266b0d161824177b6a1",
   "campaign": "auto-6d2c6dce4c5f91c1c06dcdf49200bf3063f29e1ff859831c1107407ad24eac27",
   "created_at": "2026-12-04T11:20:39+00:00",
   "events": [
@@ -68,25 +67,31 @@
         },
         "total_tokens": 9236
       }
+    },
+    {
+      "model": "gpt-6-luna",
+      "stage": "review2",
+      "usage": {
+        "completion_tokens": 479,
+        "completion_tokens_details": {
+          "accepted_prediction_tokens": 0,
+          "audio_tokens": 0,
+          "reasoning_tokens": 447,
+          "rejected_prediction_tokens": 0
+        },
+        "prompt_tokens": 6339,
+        "prompt_tokens_details": {
+          "audio_tokens": 0,
+          "cache_write_tokens": 5236,
+          "cached_tokens": 1100
+        },
+        "total_tokens": 6818
+      }
     }
   ],
   "failure_kind": "structured_response",
-  "findings": [
-    {
-      "location": "Article body, Sam’s paragraph beginning “From that moment everything has been different”",
-      "severity": "major",
-      "source_quote": "“If any household be in Christ, it is a new house.”",
-      "suggested_fix": "“Jika suatu rumah tangga ada di dalam Kristus, rumah tangga itu menjadi rumah tangga yang baru.”",
-      "translation_quote": "“Jika seseorang ada di dalam Kristus, ia adalah ciptaan baru.”"
-    },
-    {
-      "location": "Article body, Susanna’s paragraph beginning “In the next two weeks that followed”",
-      "severity": "major",
-      "source_quote": "“He saved me, even though I am not worthy and in spite of all the evil that I had done.”",
-      "suggested_fix": "“Dia menyelamatkan saya, meskipun saya tidak layak dan meskipun saya telah melakukan begitu banyak kejahatan.”",
-      "translation_quote": "“Dia menyelamatkan saya, meskipun saya tidak layak dan terlepas dari segala kejahatan yang telah saya lakukan.”"
-    }
-  ],
+  "findings": [],
+  "finished_at": "2026-12-10T01:56:27+00:00",
   "id": "f0a262526b17c10169709d0a285f1bc8",
   "issue_id": "53fc67f3-b7cd-4f33-a6d7-1e506a2154b0",
   "language": "ind",
@@ -175,7 +180,7 @@
     }
   },
   "protected": false,
-  "quality_score": 91,
+  "quality_score": 100,
   "rejection_reason": "Audit the full candidate against the authoritative English and substantiate each finding",
   "review_attempts": 2,
   "review_model": "gpt-6-luna",
@@ -195,7 +200,7 @@
     "total_reserved_usd": 0.088595,
     "version": 1
   },
-  "status": "in_batch",
+  "status": "complete",
   "translation_attempts": 2,
   "translation_key": "31932535e112a1c867b0d5ad2a14e41e1b0f8b51e9d3994f2c6636a08ec9e1fb",
   "translation_model_actual": "gpt-6-luna"

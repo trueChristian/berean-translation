@@ -1,0 +1,38 @@
+{
+  "provenance": {
+    "model": "gpt-6-luna",
+    "request_id": "93c60c25-00f7-4845-801f-20b1dcdc7255",
+    "response_id": "chatcmpl-EtNKCKgxTUB8UQDg3ySwjZttxb1u5",
+    "usage": {
+      "completion_tokens": 999,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 848,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 12574,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 11471,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 13573
+    }
+  },
+  "received_at": "2026-12-10T01:56:05+00:00",
+  "result": {
+    "findings": [
+      {
+        "location": "آخری پیراگراف، بیوی کے سر ڈھانپنے والی جماعت کا ذکر",
+        "severity": "minor",
+        "source_quote": "“a large denominational congregation that did not believe in the veiling”",
+        "suggested_fix": "“ایک بڑی فرقہ وارانہ جماعت میں ... حالانکہ وہ جماعت سر ڈھانپنے کے عقیدے کی قائل نہیں تھی”",
+        "translation_quote": "“ایک بڑی فرقہ وارانہ جماعت میں ... حالانکہ وہ جماعت نقاب کے عقیدے کی قائل نہیں تھی”"
+      }
+    ],
+    "findings_complete": true,
+    "passed": true,
+    "score": 98
+  }
+}

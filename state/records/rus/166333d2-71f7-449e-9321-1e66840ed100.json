@@ -7,9 +7,32 @@
       "event": "automatic_requested",
       "previous_task": null,
       "task": "693d077ede2747d2153dd749b0b7eea9"
+    },
+    {
+      "at": "2026-12-10T01:56:04+00:00",
+      "event": "complete",
+      "reason": null,
+      "task": "693d077ede2747d2153dd749b0b7eea9"
     }
   ],
   "language": "rus",
   "latest_task": "693d077ede2747d2153dd749b0b7eea9",
-  "published": null
+  "published": {
+    "html_path": "content/rus/articles/166333d2-71f7-449e-9321-1e66840ed100.html",
+    "html_sha256": "f53cff1fe972e8c30e60a382e66490da627a9ca3995454e0fad9e56653973745",
+    "human_review": null,
+    "human_reviewed": false,
+    "issue_id": "5506718d-515a-46be-9107-b916f8f90710",
+    "metadata_path": "content/rus/articles/166333d2-71f7-449e-9321-1e66840ed100.json",
+    "metadata_sha256": "8c9bae6c54e50b3be2f7d933209d4075196b9fe7d6f6713ad01d42566fa897cd",
+    "model": "gpt-6-luna",
+    "notice_html": "<aside class=\"translation-notice\" data-translation-notice=\"ai\" lang=\"ru\" dir=\"ltr\" role=\"note\">\n  <p>Эта статья переведена с помощью искусственного интеллекта OpenAI (модель: gpt-6-luna) и ещё не проверена человеком. Английский оригинал является авторитетной версией. При сомнениях в смысле обращайтесь к английскому оригиналу. <a href=\"/en/articles/166333d2-71f7-449e-9321-1e66840ed100/\" data-source-article-id=\"166333d2-71f7-449e-9321-1e66840ed100\" hreflang=\"en\">Английский оригинал</a></p>\n</aside>",
+    "published_at": "2026-12-10T01:56:04+00:00",
+    "quality_score": 98,
+    "review_model": "gpt-6-luna",
+    "source_revision": "ccefc5a5c3d79409cc78319f94b5490718d30670",
+    "source_snapshot": "state/sources/9d3742d034e7d45dc173239d5a5c10a082c1d91c1d77d88581e92a6f6b782599.json",
+    "task": "693d077ede2747d2153dd749b0b7eea9",
+    "translation_key": "0782d6ead53600a8e47c1c45dcddd0dfc9c5fc4cfb2da563c12467abcbcfa81f"
+  }
 }

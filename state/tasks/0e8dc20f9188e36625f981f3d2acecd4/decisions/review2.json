@@ -1,0 +1,14 @@
+{
+  "findings": [
+    {
+      "location": "सेवा करने के लिए तैयार अनुभाग, दूसरा अनुच्छेद",
+      "severity": "major",
+      "source_quote": "When Saul came against David at the wilderness of Ziph",
+      "suggested_fix": "जब शाऊल जीफ के जंगल में दाऊद के विरुद्ध आया",
+      "translation_quote": "जब शाऊल जीप के जंगल में दाऊद के विरुद्ध आया"
+    }
+  ],
+  "outcome": "quality_rejection",
+  "reason": null,
+  "stage": "review2"
+}

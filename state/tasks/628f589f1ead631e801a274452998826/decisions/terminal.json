@@ -1,0 +1,21 @@
+{
+  "findings": [
+    {
+      "location": "Actividades de una infancia piadosa, párrafo introductorio",
+      "severity": "minor",
+      "source_quote": "the apprenticeship method of learning is the quickest, most effective way of learning",
+      "suggested_fix": "«Todos sabemos que el aprendizaje mediante la práctica guiada es la manera más rápida y eficaz de aprender.»",
+      "translation_quote": "el aprendizaje por medio del aprendizaje práctico es la manera más rápida y eficaz de aprender"
+    },
+    {
+      "location": "Conclusión, última oración",
+      "severity": "minor",
+      "source_quote": "Let us fill our house with the spirit of betterness instead of bitterness.",
+      "suggested_fix": "«Llenemos nuestro hogar de un espíritu de superación, en vez de amargura.»",
+      "translation_quote": "Llenemos nuestro hogar del espíritu de mejorar, en vez de amargarnos."
+    }
+  ],
+  "outcome": "complete",
+  "reason": null,
+  "stage": "terminal"
+}

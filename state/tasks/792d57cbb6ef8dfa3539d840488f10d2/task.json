@@ -5,7 +5,6 @@
   "autonomous_recovery": false,
   "base_html_sha256": null,
   "base_metadata_sha256": null,
-  "batch": "9d7061e0cfa24266b0d161824177b6a1",
   "campaign": "auto-6d2c6dce4c5f91c1c06dcdf49200bf3063f29e1ff859831c1107407ad24eac27",
   "created_at": "2026-12-04T11:20:41+00:00",
   "events": [
@@ -68,18 +67,31 @@
         },
         "total_tokens": 2798
       }
+    },
+    {
+      "model": "gpt-6-luna",
+      "stage": "review2",
+      "usage": {
+        "completion_tokens": 271,
+        "completion_tokens_details": {
+          "accepted_prediction_tokens": 0,
+          "audio_tokens": 0,
+          "reasoning_tokens": 239,
+          "rejected_prediction_tokens": 0
+        },
+        "prompt_tokens": 2275,
+        "prompt_tokens_details": {
+          "audio_tokens": 0,
+          "cache_write_tokens": 1172,
+          "cached_tokens": 1100
+        },
+        "total_tokens": 2546
+      }
     }
   ],
   "failure_kind": "structured_response",
-  "findings": [
-    {
-      "location": "HTML, paragraf 6",
-      "severity": "major",
-      "source_quote": "your brother or sister have his or her needs met",
-      "suggested_fix": "Ketika Anda dapat melihat kebutuhan saudara laki-laki atau perempuan Anda terpenuhi",
-      "translation_quote": "melihat saudara laki-laki atau perempuan Anda memenuhi kebutuhannya"
-    }
-  ],
+  "findings": [],
+  "finished_at": "2026-12-10T01:56:07+00:00",
   "id": "792d57cbb6ef8dfa3539d840488f10d2",
   "issue_id": "58e5607a-c1e0-472f-9c84-1527f23cc887",
   "language": "ind",
@@ -168,7 +180,7 @@
     }
   },
   "protected": false,
-  "quality_score": 92,
+  "quality_score": 100,
   "rejection_reason": "Audit the full candidate against the authoritative English and substantiate each finding",
   "review_attempts": 2,
   "review_model": "gpt-6-luna",
@@ -188,7 +200,7 @@
     "total_reserved_usd": 0.086179,
     "version": 1
   },
-  "status": "in_batch",
+  "status": "complete",
   "translation_attempts": 2,
   "translation_key": "aa2f635652f256f3bd024e9e89558a95309e9e96ca07eec1fa89d113d11ea7f1",
   "translation_model_actual": "gpt-6-luna"

@@ -1,0 +1,32 @@
+{
+  "received_at": "2026-12-10T01:56:16+00:00",
+  "response": {
+    "content": "{\"findings\":[{\"location\":\"Paragraph beginning “আর ভবিষ্যতের কথা বিবেচনা করলে”\",\"severity\":\"minor\",\"source_quote\":\"whose features remain hidden till the end of time\",\"suggested_fix\":\"যাঁর বৈশিষ্ট্য শেষ সময় পর্যন্ত গোপন থাকে\",\"translation_quote\":\"যাঁর পরিচয়কাল শেষ না হওয়া পর্যন্ত গোপন থাকে\"}],\"findings_complete\":true,\"passed\":true,\"score\":98}",
+    "content_bytes": 545,
+    "content_evidence_truncated": false,
+    "content_sha256": "e2aacd2b74725a807bbaed718976e4dea480646fcbd9ae9e7c6a338beabb0c49",
+    "finish_reason": "stop",
+    "model": "gpt-6-luna",
+    "outcome": "structured_response",
+    "provider_failure": null,
+    "usage": {
+      "completion_tokens": 617,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 512,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 5315,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 4212,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 5932
+    }
+  },
+  "review_attempts": 2,
+  "stage": "review2",
+  "translation_attempts": 2
+}

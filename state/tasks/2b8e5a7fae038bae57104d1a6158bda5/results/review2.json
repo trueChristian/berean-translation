@@ -1,0 +1,52 @@
+{
+  "provenance": {
+    "model": "gpt-6-luna",
+    "request_id": "644d6823-5cf3-4bbd-bb2a-3bcb19aaf83b",
+    "response_id": "chatcmpl-EtNK0NDWlNJX4Yehs5aRmOYGao8Te",
+    "usage": {
+      "completion_tokens": 350,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 0,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 6103,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 5000,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 6453
+    }
+  },
+  "received_at": "2026-12-10T01:55:52+00:00",
+  "result": {
+    "findings": [
+      {
+        "location": "Inleidend kader, eerste alinea",
+        "severity": "major",
+        "source_quote": "“when prayer moves into the realm of desperation, it becomes a cry.”",
+        "suggested_fix": "Vervang “wanneer het terrein van de wanhoop betreedt” door “wanneer het in het domein van de wanhoop komt” of “wanneer het wanhopig wordt” zodat duidelijk is dat het gebed zelf die toestand bereikt.",
+        "translation_quote": "“gebed een roep wordt wanneer het terrein van de wanhoop betreedt.”"
+      },
+      {
+        "location": "Sam, alinea die begint met “Vanaf dat moment”",
+        "severity": "major",
+        "source_quote": "“If any household be in Christ, it is a new house.”",
+        "suggested_fix": "Vertaal dit als “Als een huisgezin in Christus is, is het een nieuw huisgezin.” De huidige formulering maakt van de voorwaardelijke uitspraak een onvolledige zin en verandert “household” bovendien in een letterlijk huis.",
+        "translation_quote": "“Als enig huisgezin in Christus is, is het een nieuw huis.”"
+      },
+      {
+        "location": "Susanna, laatste alinea",
+        "severity": "minor",
+        "source_quote": "“He blessed us with homeschooling our children”",
+        "suggested_fix": "Overweeg “Hij heeft ons gezegend met de mogelijkheid onze kinderen thuisonderwijs te geven”; “ons gezegend met thuisonderwijs” klinkt in het Nederlands alsof thuisonderwijs zelf de zegen is.",
+        "translation_quote": "“Hij heeft ons gezegend met thuisonderwijs voor onze kinderen”"
+      }
+    ],
+    "findings_complete": true,
+    "passed": false,
+    "score": 92
+  }
+}

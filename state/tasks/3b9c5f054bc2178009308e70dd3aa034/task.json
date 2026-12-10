@@ -5,7 +5,6 @@
   "autonomous_recovery": false,
   "base_html_sha256": null,
   "base_metadata_sha256": null,
-  "batch": "9d7061e0cfa24266b0d161824177b6a1",
   "campaign": "auto-6d2c6dce4c5f91c1c06dcdf49200bf3063f29e1ff859831c1107407ad24eac27",
   "created_at": "2026-12-04T11:20:38+00:00",
   "events": [
@@ -68,25 +67,54 @@
         },
         "total_tokens": 30972
       }
-    }
-  ],
-  "failure_kind": "structured_response",
-  "findings": [
-    {
-      "location": "الفقرة التي تبدأ «استند إلى الخلف...»؛ ويتكرر المصطلح في أنحاء المقال، بما في ذلك وصف الحركة واعتراف شلايتهايم والحواشي",
-      "severity": "major",
-      "source_quote": "“a rebaptizer, commonly known as an Anabaptist”",
-      "suggested_fix": "استخدم «قائل بإعادة المعمودية» و«حركة إعادة المعمودية» بدلًا من «قائلِي معمودية البالغين» في المواضع المقصودة؛ فالمصطلح يشير إلى إعادة المعمودية، لا إلى تعميد البالغين فحسب.",
-      "translation_quote": "«أي من أعادوا التعميد، وكانوا يُعرفون عمومًا باسم قائلِي معمودية البالغين»"
     },
     {
-      "location": "الفقرة التي تبدأ «أراد مايكل أن تكون رسالة وداعه...»",
-      "severity": "major",
-      "source_quote": "“clear and yet as unnecessarily offensive as possible”",
-      "suggested_fix": "ترجمها بما يحفظ معنى أن الرسالة واضحة، وأن تكون مسيئة قدر الإمكان من دون ضرورة؛ لا بأنها أقل إساءة ممكنة.",
-      "translation_quote": "«واضحة، وأن تكون في الوقت نفسه أقل إساءة ممكنة من غير داعٍ»"
+      "model": "gpt-6-luna",
+      "stage": "review2",
+      "usage": {
+        "completion_tokens": 835,
+        "completion_tokens_details": {
+          "accepted_prediction_tokens": 0,
+          "audio_tokens": 0,
+          "reasoning_tokens": 490,
+          "rejected_prediction_tokens": 0
+        },
+        "prompt_tokens": 20381,
+        "prompt_tokens_details": {
+          "audio_tokens": 0,
+          "cache_write_tokens": 19278,
+          "cached_tokens": 1100
+        },
+        "total_tokens": 21216
+      }
     }
   ],
+  "failure": "Final review failed; a recovery continuation must pass admission",
+  "failure_kind": "quality_rejection",
+  "findings": [
+    {
+      "location": "الرسالة، البند 2",
+      "severity": "major",
+      "source_quote": "“he who believeth not will be damned.”",
+      "suggested_fix": "استبدل «ومن لا يؤمن يُدان» بـ«ومن لا يؤمن يُهلك» أو «ومن لا يؤمن يُحكم عليه بالهلاك» لتوضيح معنى الدينونة بالهلاك.",
+      "translation_quote": "«ومن لا يؤمن يُدان»"
+    },
+    {
+      "location": "أجوبة مايكل، ثالثًا، اقتباس 1 بطرس 3:21",
+      "severity": "major",
+      "source_quote": "“the answer of a good conscience toward God”",
+      "suggested_fix": "استبدل «سؤال ضمير صالح عن الله» بـ«جواب ضمير صالح أمام الله» أو صياغة عربية تنقل معنى الاستجابة الصادرة عن ضمير صالح تجاه الله.",
+      "translation_quote": "«بل سؤال ضمير صالح عن الله»"
+    },
+    {
+      "location": "المحاكمة، ختامًا",
+      "severity": "major",
+      "source_quote": "“you will find that neither I nor my brethren and sisters have offended in word or deed against any authority.”",
+      "suggested_fix": "أضف النفي إلى العبارة، مثل: «فستجدون أنني أنا ولا إخوتي وأخواتي لم نُسئ قولًا أو فعلًا إلى أي سلطة».",
+      "translation_quote": "«فستجدون أنني أنا ولا إخوتي وأخواتي قد أسأنا قولًا أو فعلًا إلى أي سلطة»"
+    }
+  ],
+  "finished_at": "2026-12-10T01:55:54+00:00",
   "id": "3b9c5f054bc2178009308e70dd3aa034",
   "issue_id": "52c67fc6-2d91-51a3-ae55-c8134ad2ed53",
   "language": "ara",
@@ -175,7 +203,7 @@
     }
   },
   "protected": false,
-  "quality_score": 89,
+  "quality_score": 88,
   "rejection_reason": "Audit the full candidate against the authoritative English and substantiate each finding",
   "review_attempts": 2,
   "review_model": "gpt-6-luna",
@@ -195,7 +223,7 @@
     "total_reserved_usd": 0.134736,
     "version": 1
   },
-  "status": "in_batch",
+  "status": "not_ready",
   "translation_attempts": 2,
   "translation_key": "c81571b8407de495dc2d6d1aafeb37f3c4d16918830be5c912401ea5d01be232",
   "translation_model_actual": "gpt-6-luna"

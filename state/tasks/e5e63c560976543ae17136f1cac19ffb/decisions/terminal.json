@@ -1,0 +1,21 @@
+{
+  "findings": [
+    {
+      "location": "Primo paragrafo",
+      "severity": "minor",
+      "source_quote": "“empowered and anointed by God”",
+      "suggested_fix": "Sostituire “reso forte e consacrato da Dio” con “reso forte e unto da Dio” per conservare il riferimento all’unzione.",
+      "translation_quote": "“reso forte e consacrato da Dio”"
+    },
+    {
+      "location": "Paragrafo che inizia «Allo stesso modo, la generazione successiva…»",
+      "severity": "minor",
+      "source_quote": "“at the convenience stores”",
+      "suggested_fix": "Sostituire “nei negozi di convenienza” con “nei minimarket” o “nei negozi di alimentari”, secondo il contesto.",
+      "translation_quote": "“nei negozi di convenienza”"
+    }
+  ],
+  "outcome": "complete",
+  "reason": null,
+  "stage": "terminal"
+}

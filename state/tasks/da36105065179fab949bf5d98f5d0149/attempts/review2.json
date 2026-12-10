@@ -1,0 +1,32 @@
+{
+  "received_at": "2026-12-10T01:56:22+00:00",
+  "response": {
+    "content": "{\"findings\":[{\"location\":\"Final letter, second paragraph\",\"severity\":\"minor\",\"source_quote\":\"“that we might manifest His sweet will in front of the congregation we presently serve.”\",\"suggested_fix\":\"Replace „seinen lieblichen Willen vor der Gemeinde kundtun können“ with „seinen lieblichen Willen vor der Gemeinde sichtbar werden lassen können“ to convey demonstrating it through their lives rather than announcing it.\",\"translation_quote\":\"„damit wir seinen lieblichen Willen vor der Gemeinde kundtun können“\"}],\"findings_complete\":true,\"passed\":true,\"score\":98}",
+    "content_bytes": 583,
+    "content_evidence_truncated": false,
+    "content_sha256": "1c2dd7c91553f6079a01a337cab8e268e71f43d76ae8d228ed36ded1cc22665c",
+    "finish_reason": "stop",
+    "model": "gpt-6-luna",
+    "outcome": "structured_response",
+    "provider_failure": null,
+    "usage": {
+      "completion_tokens": 645,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 512,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 4741,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 3638,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 5386
+    }
+  },
+  "review_attempts": 2,
+  "stage": "review2",
+  "translation_attempts": 2
+}

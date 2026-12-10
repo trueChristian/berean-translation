@@ -1,0 +1,45 @@
+{
+  "provenance": {
+    "model": "gpt-6-luna",
+    "request_id": "07c30662-5e27-409f-9653-abc504a2ce13",
+    "response_id": "chatcmpl-EtNJzFwjaRKIDtycG5EhPdxiIfY9K",
+    "usage": {
+      "completion_tokens": 938,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 650,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 9104,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 8001,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 10042
+    }
+  },
+  "received_at": "2026-12-10T01:56:07+00:00",
+  "result": {
+    "findings": [
+      {
+        "location": "অনুচ্ছেদ ২৬, খরার সময় প্রার্থনার প্রসঙ্গ",
+        "severity": "major",
+        "source_quote": "“It tells us that Elisha was a man of like-passion”",
+        "suggested_fix": "“শাস্ত্রে আছে, ইলীশায় আমাদের মতোই অনুভূতিসম্পন্ন মানুষ ছিলেন”",
+        "translation_quote": "“শাস্ত্রে আছে, ইলিয়াস আমাদের মতোই অনুভূতিসম্পন্ন মানুষ ছিলেন”"
+      },
+      {
+        "location": "অনুচ্ছেদ ২৬, খরার সময় প্রার্থনার প্রসঙ্গ",
+        "severity": "major",
+        "source_quote": "“The Moslems had gone to their sacrifice, the Pagans had gone to their sacrifice”",
+        "suggested_fix": "“মুসলমানেরা তাদের বলি দিতে গিয়েছিল, পৌত্তলিকেরাও তাদের বলি দিতে গিয়েছিল” সংশোধন করে লিখুন: “মুসলমানেরা তাদের বলি উৎসর্গ করতে গিয়েছিল, পৌত্তলিকেরাও তাদের বলি উৎসর্গ করতে গিয়েছিল”",
+        "translation_quote": "“মুসলমানেরা তাদের বলি দিতে গিয়েছিল, পৌত্তলিকেরাও তাদের বলি দিতে গিয়েছিল”"
+      }
+    ],
+    "findings_complete": true,
+    "passed": false,
+    "score": 91
+  }
+}

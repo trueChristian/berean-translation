@@ -1,0 +1,45 @@
+{
+  "provenance": {
+    "model": "gpt-6-luna",
+    "request_id": "12c9f079-fa26-45f0-b961-f3b1760d0a4a",
+    "response_id": "chatcmpl-EtNJTB3TzqIngayeDRLy2rp6dMZV8",
+    "usage": {
+      "completion_tokens": 776,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 595,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 6309,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 5206,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 7085
+    }
+  },
+  "received_at": "2026-12-10T01:56:10+00:00",
+  "result": {
+    "findings": [
+      {
+        "location": "Article body, Sam paragraph beginning “Queste dolorose esperienze…”",
+        "severity": "minor",
+        "source_quote": "We prayed the prayer of faith and believed God for the results.",
+        "suggested_fix": "Pregammo con fede, confidando che Dio avrebbe dato risposta.",
+        "translation_quote": "Pregammo con fede e credemmo che Dio avrebbe dato il risultato."
+      },
+      {
+        "location": "Article body, Susanna paragraph beginning “Nelle due settimane successive…”",
+        "severity": "minor",
+        "source_quote": "I am free in Christ Jesus, not free in men.",
+        "suggested_fix": "Sono libera in Cristo Gesù, non per opera degli uomini.",
+        "translation_quote": "Sono libera in Cristo Gesù, non libera negli uomini."
+      }
+    ],
+    "findings_complete": true,
+    "passed": true,
+    "score": 98
+  }
+}

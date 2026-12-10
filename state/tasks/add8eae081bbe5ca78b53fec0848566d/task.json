@@ -5,7 +5,6 @@
   "autonomous_recovery": false,
   "base_html_sha256": null,
   "base_metadata_sha256": null,
-  "batch": "9d7061e0cfa24266b0d161824177b6a1",
   "campaign": "auto-6d2c6dce4c5f91c1c06dcdf49200bf3063f29e1ff859831c1107407ad24eac27",
   "created_at": "2026-12-04T11:20:40+00:00",
   "events": [
@@ -48,18 +47,39 @@
         },
         "total_tokens": 13071
       }
+    },
+    {
+      "model": "gpt-6-luna",
+      "stage": "review2",
+      "usage": {
+        "completion_tokens": 726,
+        "completion_tokens_details": {
+          "accepted_prediction_tokens": 0,
+          "audio_tokens": 0,
+          "reasoning_tokens": 599,
+          "rejected_prediction_tokens": 0
+        },
+        "prompt_tokens": 8791,
+        "prompt_tokens_details": {
+          "audio_tokens": 0,
+          "cache_write_tokens": 7688,
+          "cached_tokens": 1100
+        },
+        "total_tokens": 9517
+      }
     }
   ],
   "failure_kind": "structured_response",
   "findings": [
     {
-      "location": "HTML/metadata contract",
-      "severity": "critical",
-      "source_quote": "",
-      "suggested_fix": "HTML structure, IDs, links, or immutable attributes changed; first difference at signature[32]: source /article[1]/p[10]/em[1] ('start', 'em', ()); translation /article[1]/p[10] ('end', 'p')",
-      "translation_quote": ""
+      "location": "पाँचवाँ अनुच्छेद",
+      "severity": "minor",
+      "source_quote": "“incentives to piety will be reiterated, convictions deepened”",
+      "suggested_fix": "“भक्ति के प्रोत्साहन बार-बार दिए जाएँगे, धार्मिक दृढ़विश्वास गहरे होंगे”",
+      "translation_quote": "“भक्ति के प्रोत्साहन बार-बार दिए जाएँगे, convictions गहरे होंगे”"
     }
   ],
+  "finished_at": "2026-12-10T01:56:15+00:00",
   "id": "add8eae081bbe5ca78b53fec0848566d",
   "issue_id": "5506718d-515a-46be-9107-b916f8f90710",
   "language": "hin",
@@ -148,9 +168,11 @@
     }
   },
   "protected": false,
+  "quality_score": 97,
   "rejection_reason": "Audit the full candidate against the authoritative English and substantiate each finding",
   "review_attempts": 1,
   "review_model": "gpt-6-luna",
+  "review_model_actual": "gpt-6-luna",
   "source_snapshot": "state/sources/bd64b154acef55728576e88621898a90661799eb323f825f018d737dd90e2cda.json",
   "stage": "review2",
   "stage_budget": {
@@ -166,7 +188,7 @@
     "total_reserved_usd": 0.090134,
     "version": 1
   },
-  "status": "in_batch",
+  "status": "complete",
   "translation_attempts": 2,
   "translation_key": "2c2509c7f87bec2cad03025a0e497ebf62b0e2afed7b8bc6d1168048527cb418",
   "translation_model_actual": "gpt-6-luna"

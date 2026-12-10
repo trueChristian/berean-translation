@@ -1,0 +1,14 @@
+{
+  "findings": [
+    {
+      "location": "Paragraph beginning ״האתגר להקפיד שהגישה שלנו״",
+      "severity": "minor",
+      "source_quote": "“with all of our wonderful plans, outreaches, and church gatherings”",
+      "suggested_fix": "Replace ״פעולות הה outreach״ with a Hebrew equivalent such as ״פעילויות הבישור״, preserving the meaning of “outreaches.”",
+      "translation_quote": "״עם כל התוכניות הנפלאות שלנו, פעולות הה outreach וההתכנסויות בכנסיות״"
+    }
+  ],
+  "outcome": "complete",
+  "reason": null,
+  "stage": "terminal"
+}

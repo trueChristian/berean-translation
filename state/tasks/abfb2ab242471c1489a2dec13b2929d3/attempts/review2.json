@@ -1,0 +1,32 @@
+{
+  "received_at": "2026-12-10T01:56:14+00:00",
+  "response": {
+    "content": "{\"findings\":[{\"location\":\"Sam —, paragraph beginning “Två veckor senare verkade härlighetens trofaste Gud”\",\"severity\":\"minor\",\"source_quote\":\"“in a moment, in the twinkling of an eye”\",\"suggested_fix\":\"“på ett ögonblick, i ett ögonblick”\",\"translation_quote\":\"“på ett ögonblick, på ett ögonblicks tid”\"}],\"findings_complete\":true,\"passed\":true,\"score\":98}",
+    "content_bytes": 383,
+    "content_evidence_truncated": false,
+    "content_sha256": "a25f800f3df7a5ba50d52e21766152ba3670b4e1830a7ccd3296438509b455d4",
+    "finish_reason": "stop",
+    "model": "gpt-6-luna",
+    "outcome": "structured_response",
+    "provider_failure": null,
+    "usage": {
+      "completion_tokens": 771,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 649,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 6309,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 5206,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 7080
+    }
+  },
+  "review_attempts": 2,
+  "stage": "review2",
+  "translation_attempts": 2
+}

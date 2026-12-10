@@ -1,0 +1,32 @@
+{
+  "received_at": "2026-12-10T01:55:56+00:00",
+  "response": {
+    "content": "{\"findings\":[{\"location\":\"Opening scene, Michael and Margaretha’s conversation\",\"severity\":\"major\",\"source_quote\":\"“If God is for us, who can be against us?”\",\"suggested_fix\":\"“Mungu akiwa upande wetu, ni nani awezaye kuwa kinyume nasi?”\",\"translation_quote\":\"“Mungu akiwa upande wetu, ni nani atakayekuwa juu yetu?”\"},{\"location\":\"Opening paragraph, sentence 2\",\"severity\":\"minor\",\"source_quote\":\"Slowly he leaned back\",\"suggested_fix\":\"Polepole aliegemea nyuma\",\"translation_quote\":\"Taratiibu aliegemea nyuma\"}],\"findings_complete\":true,\"passed\":false,\"score\":94}",
+    "content_bytes": 579,
+    "content_evidence_truncated": false,
+    "content_sha256": "638783b8617783a9d9213a2ba14e0b4c5e2ddcf1c309d07897b6d2ab6359a27a",
+    "finish_reason": "stop",
+    "model": "gpt-6-luna",
+    "outcome": "structured_response",
+    "provider_failure": null,
+    "usage": {
+      "completion_tokens": 1072,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 911,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 21126,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 20023,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 22198
+    }
+  },
+  "review_attempts": 2,
+  "stage": "review2",
+  "translation_attempts": 2
+}

@@ -1,0 +1,21 @@
+{
+  "findings": [
+    {
+      "location": "Абзац 2, цитата о сочувствии",
+      "severity": "minor",
+      "source_quote": "“the tried and tempted one”",
+      "suggested_fix": "Заменить «испытуемым и искушаемым» на более естественное «тем, кто проходит через испытания и искушения».",
+      "translation_quote": "«Сочувствие спускается туда, где находится испытуемый и искушаемый»"
+    },
+    {
+      "location": "Абзац о просьбе ребёнка повторить действие",
+      "severity": "minor",
+      "source_quote": "“asking a child to repeat his performance because the first one was incorrect”",
+      "suggested_fix": "Заменить «повторить своё выступление» на «повторить то, что он сделал», чтобы не подразумевать сценическое выступление.",
+      "translation_quote": "«прошу ребёнка повторить своё выступление, если в первый раз он сделал всё неправильно»"
+    }
+  ],
+  "outcome": "complete",
+  "reason": null,
+  "stage": "terminal"
+}

@@ -1,0 +1,32 @@
+{
+  "received_at": "2026-12-10T01:56:27+00:00",
+  "response": {
+    "content": "{\"findings\":[{\"location\":\"subtitle\",\"severity\":\"minor\",\"source_quote\":\"In The conversion of preacher T. DeWitt Talmage.\",\"suggested_fix\":\"Nella conversione del predicatore T. DeWitt Talmage.\",\"translation_quote\":\"In La conversione del predicatore T. DeWitt Talmage.\"},{\"location\":\"HTML, paragraph 7\",\"severity\":\"minor\",\"source_quote\":\"the determined and definite praying of their mother\",\"suggested_fix\":\"le preghiere decise e precise della loro madre\",\"translation_quote\":\"le preghiere determinate e costanti della loro madre\"},{\"location\":\"HTML, paragraph 9\",\"severity\":\"minor\",\"source_quote\":\"The news reaching the church produced a tremendous sensation\",\"suggested_fix\":\"La notizia, giunta alla chiesa, suscitò grande impressione\",\"translation_quote\":\"La notizia, giunta alla chiesa, suscitò enorme scalpore\"}],\"findings_complete\":true,\"passed\":true,\"score\":97}",
+    "content_bytes": 867,
+    "content_evidence_truncated": false,
+    "content_sha256": "2088c2281ff11d221523c57d8e98e5197247176d320ff33f06d46b1ffbc2af83",
+    "finish_reason": "stop",
+    "model": "gpt-6-luna",
+    "outcome": "structured_response",
+    "provider_failure": null,
+    "usage": {
+      "completion_tokens": 694,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 472,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 2670,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 1567,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 3364
+    }
+  },
+  "review_attempts": 2,
+  "stage": "review2",
+  "translation_attempts": 2
+}

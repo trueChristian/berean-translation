@@ -1,0 +1,14 @@
+{
+  "findings": [
+    {
+      "location": "HTML paragraph 2",
+      "severity": "minor",
+      "source_quote": "Their mother, who was an invalid",
+      "suggested_fix": "وقبيل مغادرتهم، نادتهم أمهم، وكانت طريحة الفراش، إلى جوار سريرها وقالت:",
+      "translation_quote": "نادتهم أمهم، وكانت مقعدة، إلى جوار سريرها وقالت:"
+    }
+  ],
+  "outcome": "quality_pass",
+  "reason": null,
+  "stage": "review2"
+}

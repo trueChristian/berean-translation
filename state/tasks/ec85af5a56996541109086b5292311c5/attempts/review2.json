@@ -1,0 +1,32 @@
+{
+  "received_at": "2026-12-10T01:56:26+00:00",
+  "response": {
+    "content": "{\"findings\":[{\"location\":\"Paragraph beginning ״האתגר להקפיד שהגישה שלנו״\",\"severity\":\"minor\",\"source_quote\":\"“with all of our wonderful plans, outreaches, and church gatherings”\",\"suggested_fix\":\"Replace ״פעולות הה outreach״ with a Hebrew equivalent such as ״פעילויות הבישור״, preserving the meaning of “outreaches.”\",\"translation_quote\":\"״עם כל התוכניות הנפלאות שלנו, פעולות הה outreach וההתכנסויות בכנסיות״\"}],\"findings_complete\":true,\"passed\":true,\"score\":97}",
+    "content_bytes": 570,
+    "content_evidence_truncated": false,
+    "content_sha256": "d94587ebfb95a120b821f1f52d0124a8448939604ccdf52895af71bbc6e1ff96",
+    "finish_reason": "stop",
+    "model": "gpt-6-luna",
+    "outcome": "structured_response",
+    "provider_failure": null,
+    "usage": {
+      "completion_tokens": 891,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 745,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 11369,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 10266,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 12260
+    }
+  },
+  "review_attempts": 2,
+  "stage": "review2",
+  "translation_attempts": 2
+}

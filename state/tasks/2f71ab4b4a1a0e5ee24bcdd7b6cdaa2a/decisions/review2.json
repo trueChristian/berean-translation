@@ -1,0 +1,14 @@
+{
+  "findings": [
+    {
+      "location": "HTML, paragraph on the congress’s official statement",
+      "severity": "major",
+      "source_quote": "“No one religion can irradiate another,” it said",
+      "suggested_fix": "«Καμία θρησκεία δεν μπορεί να ακτινοβολήσει μια άλλη», ανέφερε",
+      "translation_quote": "«Καμία θρησκεία δεν μπορεί να φωτίσει μια άλλη», ανέφερε"
+    }
+  ],
+  "outcome": "quality_rejection",
+  "reason": null,
+  "stage": "review2"
+}

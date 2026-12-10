@@ -5,7 +5,6 @@
   "autonomous_recovery": false,
   "base_html_sha256": null,
   "base_metadata_sha256": null,
-  "batch": "9d7061e0cfa24266b0d161824177b6a1",
   "campaign": "auto-6d2c6dce4c5f91c1c06dcdf49200bf3063f29e1ff859831c1107407ad24eac27",
   "created_at": "2026-12-04T11:20:40+00:00",
   "events": [
@@ -68,18 +67,39 @@
         },
         "total_tokens": 2422
       }
+    },
+    {
+      "model": "gpt-6-luna",
+      "stage": "review2",
+      "usage": {
+        "completion_tokens": 511,
+        "completion_tokens_details": {
+          "accepted_prediction_tokens": 0,
+          "audio_tokens": 0,
+          "reasoning_tokens": 403,
+          "rejected_prediction_tokens": 0
+        },
+        "prompt_tokens": 2019,
+        "prompt_tokens_details": {
+          "audio_tokens": 0,
+          "cache_write_tokens": 916,
+          "cached_tokens": 1100
+        },
+        "total_tokens": 2530
+      }
     }
   ],
   "failure_kind": "structured_response",
   "findings": [
     {
-      "location": "Poem, line 3",
-      "severity": "major",
-      "source_quote": "How thou didst drive out the heathen with thy hand, and plantedst them;",
-      "suggested_fix": "कैसे तूने अपने हाथ से जातियों को निकाल दिया और हमारे पूर्वजों को वहाँ बसाया;",
-      "translation_quote": "कैसे तूने अपने हाथ से जातियों को निकालकर उन्हें वहाँ बसाया;"
+      "location": "Poem, line 5",
+      "severity": "minor",
+      "source_quote": "For they got not the land in possession by their own sword,",
+      "suggested_fix": "क्योंकि उन्होंने अपनी ही तलवार के बल से उस देश पर अधिकार नहीं पाया,",
+      "translation_quote": "क्योंकि उन्होंने अपने ही तलवार के बल से उस देश पर अधिकार नहीं पाया,"
     }
   ],
+  "finished_at": "2026-12-10T01:56:28+00:00",
   "id": "fe22d03b143983d0675ca09e484f3615",
   "issue_id": "5506718d-515a-46be-9107-b916f8f90710",
   "language": "hin",
@@ -168,7 +188,7 @@
     }
   },
   "protected": false,
-  "quality_score": 92,
+  "quality_score": 98,
   "rejection_reason": "Audit the full candidate against the authoritative English and substantiate each finding",
   "review_attempts": 2,
   "review_model": "gpt-6-luna",
@@ -188,7 +208,7 @@
     "total_reserved_usd": 0.085958,
     "version": 1
   },
-  "status": "in_batch",
+  "status": "complete",
   "translation_attempts": 2,
   "translation_key": "9ae910102836e30b1a2f54180c5c18b53c90d7b222325800a46a8a7ddc27cded",
   "translation_model_actual": "gpt-6-luna"

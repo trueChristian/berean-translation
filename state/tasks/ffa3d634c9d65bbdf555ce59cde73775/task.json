@@ -5,7 +5,6 @@
   "autonomous_recovery": false,
   "base_html_sha256": null,
   "base_metadata_sha256": null,
-  "batch": "9d7061e0cfa24266b0d161824177b6a1",
   "campaign": "auto-6d2c6dce4c5f91c1c06dcdf49200bf3063f29e1ff859831c1107407ad24eac27",
   "created_at": "2026-12-04T11:20:39+00:00",
   "events": [
@@ -68,25 +67,40 @@
         },
         "total_tokens": 7035
       }
-    }
-  ],
-  "failure_kind": "structured_response",
-  "findings": [
-    {
-      "location": "Self Control, Proverbs 25:28 quotation",
-      "severity": "major",
-      "source_quote": "“He that hath no rule over his own spirit is like a city that is broken down, and without walls.”",
-      "suggested_fix": "“जो अपने मन पर काबू नहीं रखता, वह उस नगर के समान है जिसकी शहरपनाह ढा दी गई हो और जिसकी शहरपनाह न हो।”",
-      "translation_quote": "“जो अपने मन पर काबू नहीं रखता, वह उस नगर के समान है जिसकी शहरपनाह ढा दी गई हो और जिसके फाटक न हों।”"
     },
     {
-      "location": "Attribution paragraph, final paragraph before “God bless you as you teach!”",
-      "severity": "major",
-      "source_quote": "--The Editors",
-      "suggested_fix": "--संपादकगण",
-      "translation_quote": "--संपादक"
+      "model": "gpt-6-luna",
+      "stage": "review2",
+      "usage": {
+        "completion_tokens": 887,
+        "completion_tokens_details": {
+          "accepted_prediction_tokens": 0,
+          "audio_tokens": 0,
+          "reasoning_tokens": 713,
+          "rejected_prediction_tokens": 0
+        },
+        "prompt_tokens": 4911,
+        "prompt_tokens_details": {
+          "audio_tokens": 0,
+          "cache_write_tokens": 3808,
+          "cached_tokens": 1100
+        },
+        "total_tokens": 5798
+      }
     }
   ],
+  "failure": "Final review failed; a recovery continuation must pass admission",
+  "failure_kind": "quality_rejection",
+  "findings": [
+    {
+      "location": "आत्म-संयम अनुच्छेद, नीतिवचन 25:28 उद्धरण",
+      "severity": "major",
+      "source_quote": "“He that hath no rule over his own spirit is like a city that is broken down, and without walls.”",
+      "suggested_fix": "“जो अपनी आत्मा पर काबू नहीं रखता, वह उस नगर के समान है जिसकी शहरपनाह ढा दी गई हो और जिसकी शहरपनाह न हो।”",
+      "translation_quote": "“जो अपने मन पर काबू नहीं रखता, वह उस नगर के समान है जिसकी शहरपनाह ढा दी गई हो और जिसकी शहरपनाह न हो।”"
+    }
+  ],
+  "finished_at": "2026-12-10T01:56:29+00:00",
   "id": "ffa3d634c9d65bbdf555ce59cde73775",
   "issue_id": "53fc67f3-b7cd-4f33-a6d7-1e506a2154b0",
   "language": "hin",
@@ -175,7 +189,7 @@
     }
   },
   "protected": false,
-  "quality_score": 91,
+  "quality_score": 93,
   "rejection_reason": "Audit the full candidate against the authoritative English and substantiate each finding",
   "review_attempts": 2,
   "review_model": "gpt-6-luna",
@@ -195,7 +209,7 @@
     "total_reserved_usd": 0.08775,
     "version": 1
   },
-  "status": "in_batch",
+  "status": "not_ready",
   "translation_attempts": 2,
   "translation_key": "858c0bd036ec9ec776aa49ad2675e99ccf88951870d16527d8ce6d7b6fb841b2",
   "translation_model_actual": "gpt-6-luna"

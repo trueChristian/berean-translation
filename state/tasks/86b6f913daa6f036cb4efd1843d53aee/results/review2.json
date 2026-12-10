@@ -1,0 +1,38 @@
+{
+  "provenance": {
+    "model": "gpt-6-luna",
+    "request_id": "af3d7465-101c-4374-bcc6-085500e2012c",
+    "response_id": "chatcmpl-EtNJbEUqiKTz4ygnVoznQf5oVZM6p",
+    "usage": {
+      "completion_tokens": 1120,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 951,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 11613,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 10510,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 12733
+    }
+  },
+  "received_at": "2026-12-10T01:56:10+00:00",
+  "result": {
+    "findings": [
+      {
+        "location": "Paragraph 2",
+        "severity": "minor",
+        "source_quote": "“Greeks, the outsiders, the outcasts, and the outlaws, for indeed they were outside of the Jewish system of law by birth”",
+        "suggested_fix": "Replace “waliotengwa na walioasi sheria” with wording that conveys being outside or excluded from the Jewish legal system, such as “waliokuwa nje ya mfumo wa sheria za Kiyahudi.”",
+        "translation_quote": "“Wayunani, watu wa nje, waliotengwa na walioasi sheria, kwa maana kwa kuzaliwa kwao walikuwa nje ya mfumo wa sheria za Kiyahudi”"
+      }
+    ],
+    "findings_complete": true,
+    "passed": true,
+    "score": 97
+  }
+}

@@ -1,0 +1,38 @@
+{
+  "provenance": {
+    "model": "gpt-6-luna",
+    "request_id": "2dd3262c-9c70-46e6-9bdb-d0d600a4c1d9",
+    "response_id": "chatcmpl-EtNJTtWCmMyF9PPXjzXtOkeGlKSL2",
+    "usage": {
+      "completion_tokens": 1043,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 880,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 20562,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 19459,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 21605
+    }
+  },
+  "received_at": "2026-12-10T01:56:08+00:00",
+  "result": {
+    "findings": [
+      {
+        "location": "Параграф о крещении, цитата «Не оставайтесь должными…»",
+        "severity": "major",
+        "source_quote": "“Owe no man any thing, but to love one another” (Rom. 12:8).",
+        "suggested_fix": "В этой цитате сохранить номер ссылки источника: «Не оставайтесь должными никому ничем, кроме взаимной любви» (Рим. 12:8).",
+        "translation_quote": "«Не оставайтесь должными никому ничем, кроме взаимной любви» (Рим. 13:8)."
+      }
+    ],
+    "findings_complete": true,
+    "passed": false,
+    "score": 98
+  }
+}

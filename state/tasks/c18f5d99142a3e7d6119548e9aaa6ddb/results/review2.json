@@ -1,0 +1,38 @@
+{
+  "provenance": {
+    "model": "gpt-6-luna",
+    "request_id": "45476b1b-a774-46c1-a3e9-2b7968193bda",
+    "response_id": "chatcmpl-EtNJT71cr9x4oXIuDjtRq9X5Tv0Pm",
+    "usage": {
+      "completion_tokens": 573,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 450,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 2374,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 1271,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 2947
+    }
+  },
+  "received_at": "2026-12-10T01:56:18+00:00",
+  "result": {
+    "findings": [
+      {
+        "location": "HTML, second paragraph",
+        "severity": "minor",
+        "source_quote": "God is permitting to continue to operate within the sphere of the human body the ordinary laws of destruction.",
+        "suggested_fix": "Gud lar de vanlige ødeleggelseslovene fortsette å virke i menneskekroppen.",
+        "translation_quote": "Gud lar de vanlige ødeleggelseskreftene fortsette å virke i menneskekroppen."
+      }
+    ],
+    "findings_complete": true,
+    "passed": true,
+    "score": 97
+  }
+}

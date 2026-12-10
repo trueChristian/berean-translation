@@ -5,7 +5,6 @@
   "autonomous_recovery": false,
   "base_html_sha256": null,
   "base_metadata_sha256": null,
-  "batch": "9d7061e0cfa24266b0d161824177b6a1",
   "campaign": "auto-6d2c6dce4c5f91c1c06dcdf49200bf3063f29e1ff859831c1107407ad24eac27",
   "created_at": "2026-12-04T11:20:39+00:00",
   "events": [
@@ -68,25 +67,46 @@
         },
         "total_tokens": 9060
       }
+    },
+    {
+      "model": "gpt-6-luna",
+      "stage": "review2",
+      "usage": {
+        "completion_tokens": 776,
+        "completion_tokens_details": {
+          "accepted_prediction_tokens": 0,
+          "audio_tokens": 0,
+          "reasoning_tokens": 595,
+          "rejected_prediction_tokens": 0
+        },
+        "prompt_tokens": 6309,
+        "prompt_tokens_details": {
+          "audio_tokens": 0,
+          "cache_write_tokens": 5206,
+          "cached_tokens": 1100
+        },
+        "total_tokens": 7085
+      }
     }
   ],
   "failure_kind": "structured_response",
   "findings": [
     {
-      "location": "Atti 16:31 quotation",
-      "severity": "major",
-      "source_quote": "“Believe on the Lord Jesus Christ, and thou shalt be saved, and thy house.”",
-      "suggested_fix": "«Credi nel Signore Gesù Cristo, e sarai salvato tu e la tua famiglia.» Atti 16:31",
-      "translation_quote": "«Credi nel Signore Gesù, e sarai salvato tu e la tua famiglia.» Atti 16:31"
+      "location": "Article body, Sam paragraph beginning “Queste dolorose esperienze…”",
+      "severity": "minor",
+      "source_quote": "We prayed the prayer of faith and believed God for the results.",
+      "suggested_fix": "Pregammo con fede, confidando che Dio avrebbe dato risposta.",
+      "translation_quote": "Pregammo con fede e credemmo che Dio avrebbe dato il risultato."
     },
     {
-      "location": "Sam’s paragraph beginning “From that moment everything has been different”",
-      "severity": "major",
-      "source_quote": "“If any household be in Christ, it is a new house.”",
-      "suggested_fix": "«Se una famiglia è in Cristo, è una casa nuova. Le cose vecchie sono passate; ecco, tutte le cose sono diventate nuove.»",
-      "translation_quote": "«Se qualcuno è in Cristo, è una nuova creatura. Le cose vecchie sono passate; ecco, tutte le cose sono diventate nuove.»"
+      "location": "Article body, Susanna paragraph beginning “Nelle due settimane successive…”",
+      "severity": "minor",
+      "source_quote": "I am free in Christ Jesus, not free in men.",
+      "suggested_fix": "Sono libera in Cristo Gesù, non per opera degli uomini.",
+      "translation_quote": "Sono libera in Cristo Gesù, non libera negli uomini."
     }
   ],
+  "finished_at": "2026-12-10T01:56:11+00:00",
   "id": "8deb7616cadb2e08ca0065699614a79a",
   "issue_id": "53fc67f3-b7cd-4f33-a6d7-1e506a2154b0",
   "language": "ita",
@@ -175,7 +195,7 @@
     }
   },
   "protected": false,
-  "quality_score": 92,
+  "quality_score": 98,
   "rejection_reason": "Audit the full candidate against the authoritative English and substantiate each finding",
   "review_attempts": 2,
   "review_model": "gpt-6-luna",
@@ -195,7 +215,7 @@
     "total_reserved_usd": 0.088595,
     "version": 1
   },
-  "status": "in_batch",
+  "status": "complete",
   "translation_attempts": 2,
   "translation_key": "31932535e112a1c867b0d5ad2a14e41e1b0f8b51e9d3994f2c6636a08ec9e1fb",
   "translation_model_actual": "gpt-6-luna"

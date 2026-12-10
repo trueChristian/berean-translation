@@ -1,0 +1,42 @@
+{
+  "findings": [
+    {
+      "location": "अनुच्छेद 8",
+      "severity": "major",
+      "source_quote": "“How can a person who has had so much requirement be expected to overcome the world?”",
+      "suggested_fix": "“जिस व्यक्ति से इतनी अपेक्षा की गई हो, उससे संसार पर जय पाने की आशा कैसे की जा सकती है?” को “जिस व्यक्ति को इतनी आवश्यकताओं/शर्तों का सामना करना पड़ा हो, उससे संसार पर जय पाने की आशा कैसे की जा सकती है?” करें।",
+      "translation_quote": "“जिस व्यक्ति से इतनी अपेक्षा की गई हो, उससे संसार पर जय पाने की आशा कैसे की जा सकती है?”"
+    },
+    {
+      "location": "अनुच्छेद 9",
+      "severity": "major",
+      "source_quote": "“no one can tell another person that they are born again except the Holy Spirit”",
+      "suggested_fix": "“पवित्र आत्मा के सिवाय कोई भी किसी दूसरे व्यक्ति से यह नहीं कह सकता कि उसका नया जन्म हुआ है” को “किसी व्यक्ति को यह नहीं बता सकता कि उसका नया जन्म हुआ है—यह बात केवल पवित्र आत्मा ही बता सकता है” करें, ताकि अर्थ यह रहे कि पवित्र आत्मा ही इस बात का आश्वासन दे सकता है।",
+      "translation_quote": "“पवित्र आत्मा के सिवाय कोई भी किसी दूसरे व्यक्ति से यह नहीं कह सकता कि उसका नया जन्म हुआ है।”"
+    },
+    {
+      "location": "अनुच्छेद 10",
+      "severity": "major",
+      "source_quote": "“walked an isle”",
+      "suggested_fix": "“गलियारे में आगे चले हैं” को “वेदी के आगे बुलावे पर आगे आए हैं” करें।",
+      "translation_quote": "“गलियारे में आगे चले हैं”"
+    },
+    {
+      "location": "अनुच्छेद 11",
+      "severity": "major",
+      "source_quote": "“until, after having reached the age of responsibility, that individual personally receives the Lord Jesus Christ in repentance and faith”",
+      "suggested_fix": "“ज़िम्मेदारी की उम्र तक पहुँचने के बाद, जब तक कोई व्यक्ति स्वयं पश्चात्ताप और विश्वास के साथ प्रभु यीशु मसीह को ग्रहण न करे” को “जब तक ज़िम्मेदारी की उम्र तक पहुँच चुका व्यक्ति स्वयं पश्चात्ताप और विश्वास के साथ प्रभु यीशु मसीह को ग्रहण न करे” करें।",
+      "translation_quote": "“लेकिन ज़िम्मेदारी की उम्र तक पहुँचने के बाद, जब तक कोई व्यक्ति स्वयं पश्चात्ताप और विश्वास के साथ प्रभु यीशु मसीह को ग्रहण न करे”"
+    },
+    {
+      "location": "अनुच्छेद 12",
+      "severity": "major",
+      "source_quote": "“how many ‘would-be’ Christians have died in miscarriages at the very moment of their conversions”",
+      "suggested_fix": "“अपने मन-परिवर्तन के ठीक उसी क्षण गर्भपात में मर गए होंगे” को “अपने कथित परिवर्तन के ठीक उसी क्षण गर्भपात के रूप में खो गए होंगे” करें; यहाँ गर्भपात का अर्थ वास्तविक भ्रूण-हानि नहीं, बल्कि झूठे आश्वासन के कारण धर्मपरिवर्तन का नष्ट होना है।",
+      "translation_quote": "“कितने ‘होने वाले’ मसीही अपने मन-परिवर्तन के ठीक उसी क्षण गर्भपात में मर गए होंगे”"
+    }
+  ],
+  "outcome": "not_ready",
+  "reason": "Final review failed; a recovery continuation must pass admission",
+  "stage": "terminal"
+}

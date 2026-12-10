@@ -1,0 +1,38 @@
+{
+  "provenance": {
+    "model": "gpt-6-luna",
+    "request_id": "470b3887-353d-4d91-a5ca-b70b6058f6fe",
+    "response_id": "chatcmpl-EtNK6GLnscGfesqCk85Q9UpXk6157",
+    "usage": {
+      "completion_tokens": 816,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 621,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 5549,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 4446,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 6365
+    }
+  },
+  "received_at": "2026-12-10T01:56:03+00:00",
+  "result": {
+    "findings": [
+      {
+        "location": "Paragraph 11",
+        "severity": "major",
+        "source_quote": "I wonder how many “would-be” Christians have died in miscarriages at the very moment of their conversions by the maladies of false assurance, empty commitment and a crossless Christ.",
+        "suggested_fix": "Ek wonder hoeveel mense wat voornemende Christene was se bekering in die kiem gesmoor is deur die kwale van valse sekerheid, leë toewyding en ’n kruislose Christus.",
+        "translation_quote": "Ek wonder hoeveel mense wat graag Christene sou wou wees, deur die kwale van valse sekerheid, leë toewyding en ’n kruislose Christus in ’n miskraam gesterf het, juis op die oomblik van hul bekering."
+      }
+    ],
+    "findings_complete": true,
+    "passed": false,
+    "score": 91
+  }
+}

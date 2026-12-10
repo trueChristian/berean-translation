@@ -1,0 +1,32 @@
+{
+  "received_at": "2026-12-10T01:56:04+00:00",
+  "response": {
+    "content": "{\"findings\":[{\"location\":\"Image alt text\",\"severity\":\"minor\",\"source_quote\":\"A bearded man stirring a bowl of soup\",\"suggested_fix\":\"Ένας γενειοφόρος άνδρας ανακατεύει ένα μπολ με σούπα\",\"translation_quote\":\"Ένας γενειοφόρος άνδρας ανακατεύει μια κατσαρόλα με σούπα\"},{\"location\":\"Footnote 2\",\"severity\":\"minor\",\"source_quote\":\"“Not concerned with religion or religious matters.”\",\"suggested_fix\":\"«που δεν ενδιαφέρεται για τη θρησκεία ή τα θρησκευτικά ζητήματα»\",\"translation_quote\":\"«μη σχετικός με τη θρησκεία ή τα θρησκευτικά ζητήματα»\"}],\"findings_complete\":true,\"passed\":true,\"score\":98}",
+    "content_bytes": 793,
+    "content_evidence_truncated": false,
+    "content_sha256": "a738bfcc734bbfab56ac095269c05b548b89eab702e18d6d9d61383761c2fe0b",
+    "finish_reason": "stop",
+    "model": "gpt-6-luna",
+    "outcome": "structured_response",
+    "provider_failure": null,
+    "usage": {
+      "completion_tokens": 773,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 583,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 6295,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 5192,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 7068
+    }
+  },
+  "review_attempts": 2,
+  "stage": "review2",
+  "translation_attempts": 2
+}

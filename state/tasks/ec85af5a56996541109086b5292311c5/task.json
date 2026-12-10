@@ -5,7 +5,6 @@
   "autonomous_recovery": false,
   "base_html_sha256": null,
   "base_metadata_sha256": null,
-  "batch": "9d7061e0cfa24266b0d161824177b6a1",
   "campaign": "auto-6d2c6dce4c5f91c1c06dcdf49200bf3063f29e1ff859831c1107407ad24eac27",
   "created_at": "2026-12-04T11:20:39+00:00",
   "events": [
@@ -68,18 +67,39 @@
         },
         "total_tokens": 16871
       }
+    },
+    {
+      "model": "gpt-6-luna",
+      "stage": "review2",
+      "usage": {
+        "completion_tokens": 891,
+        "completion_tokens_details": {
+          "accepted_prediction_tokens": 0,
+          "audio_tokens": 0,
+          "reasoning_tokens": 745,
+          "rejected_prediction_tokens": 0
+        },
+        "prompt_tokens": 11369,
+        "prompt_tokens_details": {
+          "audio_tokens": 0,
+          "cache_write_tokens": 10266,
+          "cached_tokens": 1100
+        },
+        "total_tokens": 12260
+      }
     }
   ],
   "failure_kind": "structured_response",
   "findings": [
     {
-      "location": "Paragraph beginning \"אבל גם כאן, באורח החיים...\"",
-      "severity": "major",
-      "source_quote": "It is not only the initial work of salvation that flows out of seeing Jesus, for even for us as more mature believers the need to continually keep the image of Jesus before us remains important.",
-      "suggested_fix": "לא רק פעולת הישועה הראשונית נובעת מהתבוננות בישוע; גם לנו, כמאמינים בוגרים יותר, חשוב להוסיף ולהציב לנגד עינינו את דמותו.",
-      "translation_quote": "ישוע אינו מביא לישועה בלבד; גם לנו, כמאמינים בוגרים יותר, חשוב להוסיף ולהציב לנגד עינינו את דמותו."
+      "location": "Paragraph beginning ״האתגר להקפיד שהגישה שלנו״",
+      "severity": "minor",
+      "source_quote": "“with all of our wonderful plans, outreaches, and church gatherings”",
+      "suggested_fix": "Replace ״פעולות הה outreach״ with a Hebrew equivalent such as ״פעילויות הבישור״, preserving the meaning of “outreaches.”",
+      "translation_quote": "״עם כל התוכניות הנפלאות שלנו, פעולות הה outreach וההתכנסויות בכנסיות״"
     }
   ],
+  "finished_at": "2026-12-10T01:56:26+00:00",
   "id": "ec85af5a56996541109086b5292311c5",
   "issue_id": "535e096a-7dbd-4c94-9d0b-76b121c8bed1",
   "language": "heb",
@@ -168,7 +188,7 @@
     }
   },
   "protected": false,
-  "quality_score": 93,
+  "quality_score": 97,
   "rejection_reason": "Audit the full candidate against the authoritative English and substantiate each finding",
   "review_attempts": 2,
   "review_model": "gpt-6-luna",
@@ -188,7 +208,7 @@
     "total_reserved_usd": 0.092143,
     "version": 1
   },
-  "status": "in_batch",
+  "status": "complete",
   "translation_attempts": 2,
   "translation_key": "0e69d748b49211cbf22edf93e2cd7b29e381a4cdddc9f324e0a9934d2e036c8a",
   "translation_model_actual": "gpt-6-luna"

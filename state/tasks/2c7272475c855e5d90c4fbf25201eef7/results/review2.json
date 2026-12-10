@@ -1,0 +1,38 @@
+{
+  "provenance": {
+    "model": "gpt-6-luna",
+    "request_id": "c0f71392-c7fa-4842-b262-ddb3060d4df8",
+    "response_id": "chatcmpl-EtNJgxSRncWRJBlvrjiwT9R3gSqFg",
+    "usage": {
+      "completion_tokens": 822,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 709,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 9993,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 8890,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 10815
+    }
+  },
+  "received_at": "2026-12-10T01:55:52+00:00",
+  "result": {
+    "findings": [
+      {
+        "location": "פסקה המתחילה „עלינו להכיר בכך”",
+        "severity": "minor",
+        "source_quote": "The most conservative Plain churches in America",
+        "suggested_fix": "הכנסיות השמרניות ביותר באמריקה המשתייכות לזרמים הפשוטים",
+        "translation_quote": "הכנסיות הפשוטות והשמרניות ביותר באמריקה"
+      }
+    ],
+    "findings_complete": true,
+    "passed": true,
+    "score": 98
+  }
+}

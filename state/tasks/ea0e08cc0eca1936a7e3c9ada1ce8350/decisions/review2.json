@@ -1,0 +1,14 @@
+{
+  "findings": [
+    {
+      "location": "Sam — opening paragraph; Susanna — paragraph beginning “亲戚们给了我很大的压力”",
+      "severity": "minor",
+      "source_quote": "“I know that I am nothing” / “we are nothing.”",
+      "suggested_fix": "将两处“一无所有”分别改为“算不得什么”，以表达自谦，而非一无所有。",
+      "translation_quote": "“我知道自己一无所有” / “我们一无所有。”"
+    }
+  ],
+  "outcome": "quality_pass",
+  "reason": null,
+  "stage": "review2"
+}

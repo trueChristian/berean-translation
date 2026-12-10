@@ -1,0 +1,38 @@
+{
+  "provenance": {
+    "model": "gpt-6-luna",
+    "request_id": "8abfe528-b142-4f57-b2d6-43653d1dde76",
+    "response_id": "chatcmpl-EtNK0Sxu0Yb4VfgFN4UoHXq25RxKV",
+    "usage": {
+      "completion_tokens": 607,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 477,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 3983,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 2880,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 4590
+    }
+  },
+  "received_at": "2026-12-10T01:56:08+00:00",
+  "result": {
+    "findings": [
+      {
+        "location": "अंतिम अनुच्छेद, दानिय्येल 12:3 का उद्धरण",
+        "severity": "major",
+        "source_quote": "“they that turn many to righteousness as the stars for ever and ever.”",
+        "suggested_fix": "“बहुतों को धार्मिकता की ओर ले जानेवाले सर्वदा तारों के समान चमकेंगे।”",
+        "translation_quote": "“बहुतों को धर्मी बनानेवाले सर्वदा तारों के समान चमकेंगे।”"
+      }
+    ],
+    "findings_complete": true,
+    "passed": false,
+    "score": 94
+  }
+}

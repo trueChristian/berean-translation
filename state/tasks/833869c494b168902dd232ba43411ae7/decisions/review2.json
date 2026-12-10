@@ -1,0 +1,14 @@
+{
+  "findings": [
+    {
+      "location": "HTML, tweede strofe, derde versregel",
+      "severity": "major",
+      "source_quote": "Leaned me against the tree to die",
+      "suggested_fix": "Ik leunde tegen de boom om te sterven, en verscheurd",
+      "translation_quote": "Men liet mij tegen de boom leunen om te sterven, en verscheurd"
+    }
+  ],
+  "outcome": "quality_rejection",
+  "reason": null,
+  "stage": "review2"
+}

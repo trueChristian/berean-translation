@@ -5,7 +5,6 @@
   "autonomous_recovery": false,
   "base_html_sha256": null,
   "base_metadata_sha256": null,
-  "batch": "9d7061e0cfa24266b0d161824177b6a1",
   "campaign": "auto-6d2c6dce4c5f91c1c06dcdf49200bf3063f29e1ff859831c1107407ad24eac27",
   "created_at": "2026-12-04T11:20:40+00:00",
   "events": [
@@ -68,18 +67,46 @@
         },
         "total_tokens": 15442
       }
+    },
+    {
+      "model": "gpt-6-luna",
+      "stage": "review2",
+      "usage": {
+        "completion_tokens": 1490,
+        "completion_tokens_details": {
+          "accepted_prediction_tokens": 0,
+          "audio_tokens": 0,
+          "reasoning_tokens": 1306,
+          "rejected_prediction_tokens": 0
+        },
+        "prompt_tokens": 10054,
+        "prompt_tokens_details": {
+          "audio_tokens": 0,
+          "cache_write_tokens": 8951,
+          "cached_tokens": 1100
+        },
+        "total_tokens": 11544
+      }
     }
   ],
   "failure_kind": "structured_response",
   "findings": [
     {
-      "location": "Paragraph beginning «Υπήρχε ξηρασία σ’ εκείνη την περιοχή»",
-      "severity": "major",
-      "source_quote": "“It tells us that Elisha was a man of like-passion”",
-      "suggested_fix": "Αντικαταστήστε «ο Ηλίας» με «ο Ελισσαιέ», ώστε να αποδοθεί το όνομα όπως είναι τυπωμένο στην πηγή.",
-      "translation_quote": "«Μας λέει ότι ο Ηλίας ήταν άνθρωπος με τα ίδια πάθη με εμάς»"
+      "location": "Final paragraph",
+      "severity": "minor",
+      "source_quote": "“he got up on it and they parted.”",
+      "suggested_fix": "«ανέβηκε πάνω του και τότε ο κόσμος παραμέρισε»",
+      "translation_quote": "«κι εκείνος ανέβηκε και αποχαιρέτησε τον κόσμο»"
+    },
+    {
+      "location": "Paragraph beginning “As time went on”",
+      "severity": "minor",
+      "source_quote": "“But his eyes are just as bright as could be.”",
+      "suggested_fix": "«Όμως τα μάτια του ήταν εξαιρετικά λαμπερά»",
+      "translation_quote": "«Όμως τα μάτια του ήταν πεντακάθαρα»"
     }
   ],
+  "finished_at": "2026-12-10T01:55:52+00:00",
   "id": "2d54ad612668390233b8a96cb8ecce83",
   "issue_id": "53fc67f3-b7cd-4f33-a6d7-1e506a2154b0",
   "language": "ell",
@@ -168,7 +195,7 @@
     }
   },
   "protected": false,
-  "quality_score": 94,
+  "quality_score": 98,
   "rejection_reason": "Audit the full candidate against the authoritative English and substantiate each finding",
   "review_attempts": 2,
   "review_model": "gpt-6-luna",
@@ -188,7 +215,7 @@
     "total_reserved_usd": 0.089945,
     "version": 1
   },
-  "status": "in_batch",
+  "status": "complete",
   "translation_attempts": 2,
   "translation_key": "7904812e56b98dc77304ac18a1f32593eccaa42e0816ae8a21f8dddab2af7533",
   "translation_model_actual": "gpt-6-luna"

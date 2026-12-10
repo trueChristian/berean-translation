@@ -1,0 +1,14 @@
+{
+  "findings": [
+    {
+      "location": "Récit du procès, après la lecture de la sentence",
+      "severity": "major",
+      "source_quote": "After this had been done in the manner prescribed, he was burned to ashes as a heretic.",
+      "suggested_fix": "Après que ces supplices eurent été exécutés comme prescrit, il fut réduit en cendres comme hérétique.",
+      "translation_quote": "Après avoir subi ces supplices comme prescrit, il fut brûlé vif comme hérétique."
+    }
+  ],
+  "outcome": "not_ready",
+  "reason": "Final review failed; a recovery continuation must pass admission",
+  "stage": "terminal"
+}

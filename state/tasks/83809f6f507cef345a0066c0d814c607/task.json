@@ -5,7 +5,6 @@
   "autonomous_recovery": false,
   "base_html_sha256": null,
   "base_metadata_sha256": null,
-  "batch": "9d7061e0cfa24266b0d161824177b6a1",
   "campaign": "auto-6d2c6dce4c5f91c1c06dcdf49200bf3063f29e1ff859831c1107407ad24eac27",
   "created_at": "2026-12-04T11:20:38+00:00",
   "events": [
@@ -68,25 +67,46 @@
         },
         "total_tokens": 11686
       }
+    },
+    {
+      "model": "gpt-6-luna",
+      "stage": "review2",
+      "usage": {
+        "completion_tokens": 1013,
+        "completion_tokens_details": {
+          "accepted_prediction_tokens": 0,
+          "audio_tokens": 0,
+          "reasoning_tokens": 831,
+          "rejected_prediction_tokens": 0
+        },
+        "prompt_tokens": 8028,
+        "prompt_tokens_details": {
+          "audio_tokens": 0,
+          "cache_write_tokens": 6925,
+          "cached_tokens": 1100
+        },
+        "total_tokens": 9041
+      }
     }
   ],
   "failure_kind": "structured_response",
   "findings": [
     {
-      "location": "HTML, sezione “Fidarsi o soffrire?”, paragrafo 1",
-      "severity": "major",
-      "source_quote": "A virtual tar and feathering may occur.",
-      "suggested_fix": "Una sorta di gogna pubblica virtuale potrebbe verificarsi.",
-      "translation_quote": "Potrebbe verificarsi una sorta di linciaggio virtuale."
+      "location": "HTML, paragraph beginning “Alcuni programmi scolastici”",
+      "severity": "minor",
+      "source_quote": "“paint the American Revolution as a godly event”",
+      "suggested_fix": "Replace “come un evento devoto a Dio” with “come un evento ispirato da Dio” to convey that the Revolution is portrayed as godly.",
+      "translation_quote": "“dipinge la Rivoluzione americana come un evento devoto a Dio”"
     },
     {
-      "location": "HTML, didascalia dell’immagine sul Boston Tea Party",
+      "location": "section metadata",
       "severity": "minor",
-      "source_quote": "taxes became higher overall in the newly formed States!",
-      "suggested_fix": "... nel nuovo paese le tasse divennero complessivamente più alte!",
-      "translation_quote": "... nel nuovo Stato le tasse divennero complessivamente più alte!"
+      "source_quote": "“The Book Shelf”",
+      "suggested_fix": "Use “Lo scaffale dei libri” rather than “La libreria,” which usually means a bookstore.",
+      "translation_quote": "“La libreria”"
     }
   ],
+  "finished_at": "2026-12-10T01:56:09+00:00",
   "id": "83809f6f507cef345a0066c0d814c607",
   "issue_id": "52c67fc6-2d91-51a3-ae55-c8134ad2ed53",
   "language": "ita",
@@ -175,7 +195,7 @@
     }
   },
   "protected": false,
-  "quality_score": 93,
+  "quality_score": 98,
   "rejection_reason": "Audit the full candidate against the authoritative English and substantiate each finding",
   "review_attempts": 2,
   "review_model": "gpt-6-luna",
@@ -195,7 +215,7 @@
     "total_reserved_usd": 0.089505,
     "version": 1
   },
-  "status": "in_batch",
+  "status": "complete",
   "translation_attempts": 2,
   "translation_key": "9dbb33cdeb98fac4daf0996b84c9ac3c6a6e1c7e615a7d6a1c3b7210f938ed7d",
   "translation_model_actual": "gpt-6-luna"

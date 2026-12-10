@@ -1,0 +1,38 @@
+{
+  "provenance": {
+    "model": "gpt-6-luna",
+    "request_id": "d74e2b87-7452-453a-b757-841cf75ec923",
+    "response_id": "chatcmpl-EtNJiufghH3xCjQGDoALqhAb44LUd",
+    "usage": {
+      "completion_tokens": 569,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 480,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 1942,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 839,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 2511
+    }
+  },
+  "received_at": "2026-12-10T01:55:45+00:00",
+  "result": {
+    "findings": [
+      {
+        "location": "诗篇 44:8",
+        "severity": "minor",
+        "source_quote": "In God we boast all the day long,",
+        "suggested_fix": "我们终日以上帝为夸耀，",
+        "translation_quote": "我们终日因上帝夸胜，"
+      }
+    ],
+    "findings_complete": true,
+    "passed": true,
+    "score": 97
+  }
+}

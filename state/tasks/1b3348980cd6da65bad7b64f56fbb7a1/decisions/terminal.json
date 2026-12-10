@@ -1,0 +1,14 @@
+{
+  "findings": [
+    {
+      "location": "HTML opening bold paragraph",
+      "severity": "minor",
+      "source_quote": "“a free flow of edification, inspiration and burden from us to you, and you to us”",
+      "suggested_fix": "Replace «назидание, вдохновение и забота о других» with «назидание, вдохновение и разделение наших забот друг с другом», preserving the mutual sense of sharing burdens.",
+      "translation_quote": "«свободно распространялись назидание, вдохновение и забота о других»"
+    }
+  ],
+  "outcome": "complete",
+  "reason": null,
+  "stage": "terminal"
+}

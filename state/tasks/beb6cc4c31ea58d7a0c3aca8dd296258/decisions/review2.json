@@ -1,0 +1,28 @@
+{
+  "findings": [
+    {
+      "location": "Paragraph 14",
+      "severity": "major",
+      "source_quote": "“there was going to be a great harvest in that village.”",
+      "suggested_fix": "„יהיה יבול גדול בכפר ההוא.”",
+      "translation_quote": "„שתהיה בכפר ההוא אספה גדולה של מאמינים.”"
+    },
+    {
+      "location": "Paragraph 27",
+      "severity": "major",
+      "source_quote": "“Elisha was a man of like-passion”",
+      "suggested_fix": "„אלישע היה אדם כמונו”",
+      "translation_quote": "„אליהו היה אדם כמונו”"
+    },
+    {
+      "location": "Final paragraph, quoted hymn",
+      "severity": "major",
+      "source_quote": "“All hail the power of Jesus name”",
+      "suggested_fix": "„הללו את עוצמת שמו של ישוע”",
+      "translation_quote": "„כל כוחו של שם ישוע”"
+    }
+  ],
+  "outcome": "quality_rejection",
+  "reason": null,
+  "stage": "review2"
+}

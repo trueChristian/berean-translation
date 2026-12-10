@@ -5,7 +5,6 @@
   "autonomous_recovery": false,
   "base_html_sha256": null,
   "base_metadata_sha256": null,
-  "batch": "9d7061e0cfa24266b0d161824177b6a1",
   "campaign": "auto-6d2c6dce4c5f91c1c06dcdf49200bf3063f29e1ff859831c1107407ad24eac27",
   "created_at": "2026-12-04T11:20:39+00:00",
   "events": [
@@ -68,18 +67,39 @@
         },
         "total_tokens": 3927
       }
+    },
+    {
+      "model": "gpt-6-luna",
+      "stage": "review2",
+      "usage": {
+        "completion_tokens": 595,
+        "completion_tokens_details": {
+          "accepted_prediction_tokens": 0,
+          "audio_tokens": 0,
+          "reasoning_tokens": 479,
+          "rejected_prediction_tokens": 0
+        },
+        "prompt_tokens": 2963,
+        "prompt_tokens_details": {
+          "audio_tokens": 0,
+          "cache_write_tokens": 1860,
+          "cached_tokens": 1100
+        },
+        "total_tokens": 3558
+      }
     }
   ],
   "failure_kind": "structured_response",
   "findings": [
     {
-      "location": "अंतिम पद, दूसरी पंक्ति",
-      "severity": "major",
-      "source_quote": "To gain one’s soul, deny this world, will be eternal wealth.",
-      "suggested_fix": "“अपनी आत्मा को बचाना और इस संसार को त्याग देना, अनन्तकाल का धन होगा।”",
-      "translation_quote": "अपनी आत्मा पाकर इस संसार को त्याग देना, अनन्तकाल का धन होगा।"
+      "location": "HTML poem, stanza beginning “वे बच्चे हैं”",
+      "severity": "minor",
+      "source_quote": "Filled with God’s Spirit, His word, His heart.",
+      "suggested_fix": "परमेश्वर की आत्मा, उसके वचन और उसके हृदय से भरे हुए।",
+      "translation_quote": "परमेश्वर के आत्मा, उसके वचन और उसके हृदय से भरे हुए।"
     }
   ],
+  "finished_at": "2026-12-10T01:56:00+00:00",
   "id": "583f051cdb4fd6c23ad8ecc46641ebef",
   "issue_id": "535e096a-7dbd-4c94-9d0b-76b121c8bed1",
   "language": "hin",
@@ -168,7 +188,7 @@
     }
   },
   "protected": false,
-  "quality_score": 93,
+  "quality_score": 99,
   "rejection_reason": "Audit the full candidate against the authoritative English and substantiate each finding",
   "review_attempts": 2,
   "review_model": "gpt-6-luna",
@@ -188,7 +208,7 @@
     "total_reserved_usd": 0.086438,
     "version": 1
   },
-  "status": "in_batch",
+  "status": "complete",
   "translation_attempts": 2,
   "translation_key": "5fac0fb1162e633817aea3532048c62fd1be47d9d267171451d66275e4953584",
   "translation_model_actual": "gpt-6-luna"

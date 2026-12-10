@@ -5,7 +5,6 @@
   "autonomous_recovery": false,
   "base_html_sha256": null,
   "base_metadata_sha256": null,
-  "batch": "9d7061e0cfa24266b0d161824177b6a1",
   "campaign": "auto-6d2c6dce4c5f91c1c06dcdf49200bf3063f29e1ff859831c1107407ad24eac27",
   "created_at": "2026-12-04T11:20:40+00:00",
   "events": [
@@ -68,32 +67,40 @@
         },
         "total_tokens": 22830
       }
+    },
+    {
+      "model": "gpt-6-luna",
+      "stage": "review2",
+      "usage": {
+        "completion_tokens": 652,
+        "completion_tokens_details": {
+          "accepted_prediction_tokens": 0,
+          "audio_tokens": 0,
+          "reasoning_tokens": 498,
+          "rejected_prediction_tokens": 0
+        },
+        "prompt_tokens": 14271,
+        "prompt_tokens_details": {
+          "audio_tokens": 0,
+          "cache_write_tokens": 13168,
+          "cached_tokens": 1100
+        },
+        "total_tokens": 14923
+      }
     }
   ],
-  "failure_kind": "structured_response",
+  "failure": "Final review failed; a recovery continuation must pass admission",
+  "failure_kind": "quality_rejection",
   "findings": [
     {
-      "location": "Article, opening paragraph",
-      "severity": "major",
-      "source_quote": "“He established three training institutions for ministers and other Christian workers.”",
-      "suggested_fix": "Change «ιερείς» to «ποιμένες» or «κηρυκτές», for example: «Ίδρυσε τρία εκπαιδευτικά ιδρύματα για ποιμένες και άλλους χριστιανούς εργάτες.»",
-      "translation_quote": "«Ίδρυσε τρία εκπαιδευτικά ιδρύματα για ιερείς και άλλους χριστιανούς εργάτες.»"
-    },
-    {
-      "location": "Article, “Why God Used D. L. Moody,” item 7",
+      "location": "HTML, section “WHY GOD USED D.L. MOODY,” item 7",
       "severity": "major",
       "source_quote": "“There was a time and a place when D. L. Moody was filled with the Holy Ghost.”",
-      "suggested_fix": "Replace «πληρώθηκε με το Άγιο Πνεύμα» with «πληρώθηκε από το Άγιο Πνεύμα» or «γέμισε με το Άγιο Πνεύμα».",
-      "translation_quote": "«Υπήρξε ένας χρόνος και ένας τόπος όπου ο D. L. Moody πληρώθηκε με το Άγιο Πνεύμα.»"
-    },
-    {
-      "location": "Article, “The School of Poverty,” food list item",
-      "severity": "minor",
-      "source_quote": "“Of necessity they ate the same thing many times in a month.”",
-      "suggested_fix": "Correct the gender agreement: «έτρωγαν πολλές φορές το ίδιο φαγητό μέσα στον μήνα.»",
-      "translation_quote": "«έτρωγαν πολλές φορές τον ίδιο φαγητό μέσα στον μήνα.»"
+      "suggested_fix": "«Υπήρξε ένας χρόνος και ένας τόπος όπου ο D. L. Moody πληρώθηκε με το Άγιο Πνεύμα.»",
+      "translation_quote": "«Υπήρξε ένας χρόνος και ένας τόπος όπου ο D. L. Moody πληρώθηκε από το Άγιο Πνεύμα.»"
     }
   ],
+  "finished_at": "2026-12-10T01:56:03+00:00",
   "id": "6467509e673243a800086697aff3ba78",
   "issue_id": "58e5607a-c1e0-472f-9c84-1527f23cc887",
   "language": "ell",
@@ -202,7 +209,7 @@
     "total_reserved_usd": 0.092105,
     "version": 1
   },
-  "status": "in_batch",
+  "status": "not_ready",
   "translation_attempts": 2,
   "translation_key": "3650ba3406f02692a37169e63ee1eb8a3c8bb921eac33d33136c5d1f5a2dfe7c",
   "translation_model_actual": "gpt-6-luna"

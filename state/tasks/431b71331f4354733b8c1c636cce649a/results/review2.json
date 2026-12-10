@@ -1,0 +1,38 @@
+{
+  "provenance": {
+    "model": "gpt-6-luna",
+    "request_id": "f255e874-d7d3-47ed-b1b0-1bfb5a3c501e",
+    "response_id": "chatcmpl-EtNJTo0lWbXNTeOHg5ih4joX8EcCG",
+    "usage": {
+      "completion_tokens": 952,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 741,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 11941,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 10838,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 12893
+    }
+  },
+  "received_at": "2026-12-10T01:55:55+00:00",
+  "result": {
+    "findings": [
+      {
+        "location": "HTML, paragraph beginning “Det grekiska ordet philema”, quotation from 1 Petr. 1:22",
+        "severity": "major",
+        "source_quote": "“Seeing ye have purified your souls in obeying the truth through the Spirit unto unfeigned love of the brethren”",
+        "suggested_fix": "<em>”När ni nu har renat era själar genom att lyda sanningen genom Anden, så att ni uppriktigt älskar era bröder, ska ni älska varandra innerligt av rent hjärta”</em>",
+        "translation_quote": "”När ni nu har renat era själar genom att lyda sanningen, så att ni uppriktigt älskar era bröder, ska ni älska varandra innerligt av rent hjärta”"
+      }
+    ],
+    "findings_complete": true,
+    "passed": false,
+    "score": 94
+  }
+}

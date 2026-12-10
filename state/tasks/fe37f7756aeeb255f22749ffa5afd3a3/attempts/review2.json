@@ -1,0 +1,32 @@
+{
+  "received_at": "2026-12-10T01:56:28+00:00",
+  "response": {
+    "content": "{\"findings\":[{\"location\":\"HTML, ubeti unaoanza “Kwa ajili ya tumaini hili”\",\"severity\":\"minor\",\"source_quote\":\"So now I choose to waste my life for Christ to gain, this world deny.\",\"suggested_fix\":\"Kwa hiyo sasa nachagua kuyatoa maisha yangu kwa ajili ya Kristo, nikiikana dunia hii.\",\"translation_quote\":\"Kwa hiyo sasa nachagua kuyapoteza maisha yangu ili Kristo apate faida, nikiikana dunia hii.\"}],\"findings_complete\":true,\"passed\":true,\"score\":98}",
+    "content_bytes": 456,
+    "content_evidence_truncated": false,
+    "content_sha256": "a2323ca244919e37bf30f5feaf713a0fb6c8b53f533b57e5e3f79d061c2c795b",
+    "finish_reason": "stop",
+    "model": "gpt-6-luna",
+    "outcome": "structured_response",
+    "provider_failure": null,
+    "usage": {
+      "completion_tokens": 600,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 472,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 2915,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 1812,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 3515
+    }
+  },
+  "review_attempts": 2,
+  "stage": "review2",
+  "translation_attempts": 2
+}

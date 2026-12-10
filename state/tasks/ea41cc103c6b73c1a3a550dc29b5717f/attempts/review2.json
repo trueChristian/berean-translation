@@ -1,0 +1,32 @@
+{
+  "received_at": "2026-12-10T01:56:26+00:00",
+  "response": {
+    "content": "{\"findings\":[{\"location\":\"Trial transcript, Michael’s answer on baptism (1 Peter 3:21)\",\"severity\":\"major\",\"source_quote\":\"“the answer of a good conscience toward God”\",\"suggested_fix\":\"Replace «ως υπόσχεση αγαθής συνείδησης προς τον Θεό» with «ως απάντηση αγαθής συνείδησης προς τον Θεό».\",\"translation_quote\":\"«ως υπόσχεση αγαθής συνείδησης προς τον Θεό»\"}],\"findings_complete\":true,\"passed\":false,\"score\":94}",
+    "content_bytes": 531,
+    "content_evidence_truncated": false,
+    "content_sha256": "94941a61f7b8e5b62a2cdb074f0912d4c00d2b503c5c00fa38818a9e9e4bd2b7",
+    "finish_reason": "stop",
+    "model": "gpt-6-luna",
+    "outcome": "structured_response",
+    "provider_failure": null,
+    "usage": {
+      "completion_tokens": 922,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 782,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 24974,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 23871,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 25896
+    }
+  },
+  "review_attempts": 1,
+  "stage": "review2",
+  "translation_attempts": 2
+}

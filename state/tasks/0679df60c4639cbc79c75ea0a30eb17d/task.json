@@ -5,7 +5,6 @@
   "autonomous_recovery": false,
   "base_html_sha256": null,
   "base_metadata_sha256": null,
-  "batch": "9d7061e0cfa24266b0d161824177b6a1",
   "campaign": "auto-6d2c6dce4c5f91c1c06dcdf49200bf3063f29e1ff859831c1107407ad24eac27",
   "created_at": "2026-12-04T11:20:40+00:00",
   "events": [
@@ -68,25 +67,61 @@
         },
         "total_tokens": 29235
       }
-    }
-  ],
-  "failure_kind": "structured_response",
-  "findings": [
-    {
-      "location": "Разделы 9, 12 и 13; цитаты 1 Тим. 2:9–15 и Тит. 2:3–5",
-      "severity": "major",
-      "source_quote": "1 Тим. 2:9: “shamefacedness and sobriety”; 2:15: “faith and charity and holiness with sobriety”; Тит. 2:4: “teach the young women to be sober”",
-      "suggested_fix": "Различайте «целомудрие» (chastity) и «целомудрие/трезвенность» в значении sober-mindedness: например, в 1 Тим. 2:9 передайте “sobriety” как «благоразумие», в 2:15 — «благоразумие», а в Тит. 2:4 — «быть благоразумными». В заголовке раздела 12 замените «целомудрие» на «благоразумие»; в объяснении этого качества также используйте «благоразумие»/«рассудительность», а не «целомудрие».",
-      "translation_quote": "Раздел 9: «со стыдливостью и целомудрием»; раздел 12: «Вера, любовь, святость и целомудрие» и «Целомудрие — это постоянное упражнение в спокойном рассудке»; раздел 13: «чтобы вразумляли молодых… быть целомудренными»; в цитате Тит. 2:3–5: «чтобы… вразумляли молодых… быть целомудренными»."
     },
     {
-      "location": "Раздел 18, цитата 1 Пет. 3:5–6 и последующее объяснение",
-      "severity": "minor",
-      "source_quote": "“are not afraid with any amazement”; “Amazement is a bit different. It says, ‘What is he DOING? I don’t believe it!’”",
-      "suggested_fix": "Для “amazement” используйте слово со значением изумления или потрясения, например «изумление», а не «смущение», чтобы сохранить противопоставление страху.",
-      "translation_quote": "«не смущаетесь ни от какого страха»; «Смущение немного отличается. Оно говорит: “Что он ДЕЛАЕТ? Не могу поверить!”»"
+      "model": "gpt-6-luna",
+      "stage": "review2",
+      "usage": {
+        "completion_tokens": 1282,
+        "completion_tokens_details": {
+          "accepted_prediction_tokens": 0,
+          "audio_tokens": 0,
+          "reasoning_tokens": 651,
+          "rejected_prediction_tokens": 0
+        },
+        "prompt_tokens": 19127,
+        "prompt_tokens_details": {
+          "audio_tokens": 0,
+          "cache_write_tokens": 18024,
+          "cached_tokens": 1100
+        },
+        "total_tokens": 20409
+      }
     }
   ],
+  "failure": "Final review failed; a recovery continuation must pass admission",
+  "failure_kind": "quality_rejection",
+  "findings": [
+    {
+      "location": "Акростих, абзац после вступления",
+      "severity": "major",
+      "source_quote": "“Christ Expects Christians To Teach Purity” (C-E-C-T-T-P)",
+      "suggested_fix": "Переработайте акростих так, чтобы русские начальные буквы образовывали осмысленную мнемоническую фразу, сохраняя значения всех шести пунктов и соответствующие ссылки на книги Библии.",
+      "translation_quote": "«Христос… Ожидает… Христиан… Учить… Учить… Чистоте» (Х-О-Х-У-У-Ч)"
+    },
+    {
+      "location": "Раздел 1, цитата и следующий абзац",
+      "severity": "major",
+      "source_quote": "“Defraud ye not one the other”; далее: “To defraud is to prevent someone from having something that’s already theirs.”",
+      "suggested_fix": "Передайте значение как «не лишайте друг друга причитающегося» и замените «обманывать» в объяснении на «лишать причитающегося» или «удерживать должное», сохранив связь между цитатой и последующим разбором.",
+      "translation_quote": "«Не уклоняйтесь друг от друга»; далее: «Обмануть — значит не дать человеку того, что уже принадлежит ему»."
+    },
+    {
+      "location": "Раздел 4, цитата из 1 Коринфянам 11:4–16, стих 15",
+      "severity": "major",
+      "source_quote": "“For her hair is given her for a covering.”",
+      "suggested_fix": "Замените «вместо покрывала» на формулировку со значением «как покрытие» или «в качестве покрывала», чтобы не утверждать, что волосы даны вместо отдельного покрытия.",
+      "translation_quote": "«волосы даны ей вместо покрывала»"
+    },
+    {
+      "location": "Раздел 16, абзац с объяснением слова «chaste»",
+      "severity": "major",
+      "source_quote": "“You must be chaste, or separate—do you know that chaste means ‘separate’? Chaste also means ‘pure, and free from obscenity.’”",
+      "suggested_fix": "Не утверждайте, что «целомудренная» означает «отделённая». Передайте мысль как отдельное пояснение автора: «Вам нужно быть целомудренной, то есть отделённой от мира»; затем сохраните отдельное объяснение значения «чистая и свободная от непристойности».",
+      "translation_quote": "«Вам нужно быть целомудренной, то есть отделённой, — знаете ли вы, что слово „целомудренная“ означает „отделённая“? Оно также означает „чистая и свободная от непристойности“»."
+    }
+  ],
+  "finished_at": "2026-12-10T01:55:45+00:00",
   "id": "0679df60c4639cbc79c75ea0a30eb17d",
   "issue_id": "5506718d-515a-46be-9107-b916f8f90710",
   "language": "rus",
@@ -175,7 +210,7 @@
     }
   },
   "protected": false,
-  "quality_score": 91,
+  "quality_score": 84,
   "rejection_reason": "Audit the full candidate against the authoritative English and substantiate each finding",
   "review_attempts": 2,
   "review_model": "gpt-6-luna",
@@ -195,7 +230,7 @@
     "total_reserved_usd": 0.133938,
     "version": 1
   },
-  "status": "in_batch",
+  "status": "not_ready",
   "translation_attempts": 2,
   "translation_key": "9d3bd09429fe199d5e480bdd27bc92c3f4f26fe96bcbf6b9438b17947b5d49ce",
   "translation_model_actual": "gpt-6-luna"

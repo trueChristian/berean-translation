@@ -1,0 +1,21 @@
+{
+  "findings": [
+    {
+      "location": "HTML, paragraph beginning “Alcuni programmi scolastici”",
+      "severity": "minor",
+      "source_quote": "“paint the American Revolution as a godly event”",
+      "suggested_fix": "Replace “come un evento devoto a Dio” with “come un evento ispirato da Dio” to convey that the Revolution is portrayed as godly.",
+      "translation_quote": "“dipinge la Rivoluzione americana come un evento devoto a Dio”"
+    },
+    {
+      "location": "section metadata",
+      "severity": "minor",
+      "source_quote": "“The Book Shelf”",
+      "suggested_fix": "Use “Lo scaffale dei libri” rather than “La libreria,” which usually means a bookstore.",
+      "translation_quote": "“La libreria”"
+    }
+  ],
+  "outcome": "complete",
+  "reason": null,
+  "stage": "terminal"
+}

@@ -1,0 +1,32 @@
+{
+  "received_at": "2026-12-10T01:56:02+00:00",
+  "response": {
+    "content": "{\"findings\":[{\"location\":\"HTML, fourth paragraph\",\"severity\":\"minor\",\"source_quote\":\"the one I have for you is ready\",\"suggested_fix\":\"før den jeg har for deg, er klar\",\"translation_quote\":\"den jeg har til deg, er klar\"}],\"findings_complete\":true,\"passed\":true,\"score\":98}",
+    "content_bytes": 273,
+    "content_evidence_truncated": false,
+    "content_sha256": "32c2ef6c3b6da146a086dd9b7dc2a8ba27ebe02ff3bd579237363101038ddbed",
+    "finish_reason": "stop",
+    "model": "gpt-6-luna",
+    "outcome": "structured_response",
+    "provider_failure": null,
+    "usage": {
+      "completion_tokens": 530,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 448,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 2305,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 1202,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 2835
+    }
+  },
+  "review_attempts": 2,
+  "stage": "review2",
+  "translation_attempts": 2
+}

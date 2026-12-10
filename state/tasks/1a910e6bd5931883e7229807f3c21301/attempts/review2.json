@@ -1,0 +1,32 @@
+{
+  "received_at": "2026-12-10T01:55:48+00:00",
+  "response": {
+    "content": "{\"findings\":[{\"location\":\"लेख का अनुच्छेद जो “मोन्सिन्योर गुएरा ने बताया कि फ़ातिमा नाम…” से शुरू होता है\",\"severity\":\"minor\",\"source_quote\":\"“the very fact that Fátima is the name of a Muslim and Mohammed’s daughter”\",\"suggested_fix\":\"“फ़ातिमा नाम की एक मुस्लिम महिला और मुहम्मद की बेटी का नाम भी है—यह तथ्य ही…”\",\"translation_quote\":\"“फ़ातिमा नाम मुस्लिम और मुहम्मद की बेटी का नाम भी है—यह तथ्य ही…”\"}],\"findings_complete\":true,\"passed\":true,\"score\":98}",
+    "content_bytes": 822,
+    "content_evidence_truncated": false,
+    "content_sha256": "d1a673f3419c4ed627994fabebf27edc20c8d40224aa13930d3d8e740503d90e",
+    "finish_reason": "stop",
+    "model": "gpt-6-luna",
+    "outcome": "structured_response",
+    "provider_failure": null,
+    "usage": {
+      "completion_tokens": 951,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 798,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 5237,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 4134,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 6188
+    }
+  },
+  "review_attempts": 2,
+  "stage": "review2",
+  "translation_attempts": 2
+}

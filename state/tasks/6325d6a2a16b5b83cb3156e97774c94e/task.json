@@ -5,7 +5,6 @@
   "autonomous_recovery": false,
   "base_html_sha256": null,
   "base_metadata_sha256": null,
-  "batch": "9d7061e0cfa24266b0d161824177b6a1",
   "campaign": "auto-6d2c6dce4c5f91c1c06dcdf49200bf3063f29e1ff859831c1107407ad24eac27",
   "created_at": "2026-12-04T11:20:39+00:00",
   "events": [
@@ -68,25 +67,31 @@
         },
         "total_tokens": 24580
       }
+    },
+    {
+      "model": "gpt-6-luna",
+      "stage": "review2",
+      "usage": {
+        "completion_tokens": 852,
+        "completion_tokens_details": {
+          "accepted_prediction_tokens": 0,
+          "audio_tokens": 0,
+          "reasoning_tokens": 814,
+          "rejected_prediction_tokens": 0
+        },
+        "prompt_tokens": 15425,
+        "prompt_tokens_details": {
+          "audio_tokens": 0,
+          "cache_write_tokens": 14322,
+          "cached_tokens": 1100
+        },
+        "total_tokens": 16277
+      }
     }
   ],
   "failure_kind": "structured_response",
-  "findings": [
-    {
-      "location": "List item “Juvenile Temperance Society”",
-      "severity": "major",
-      "source_quote": "They will find a way to be “doers and not hearers only.”",
-      "suggested_fix": "They will find a way to be «άνθρωποι που πράττουν και όχι μόνο ακούν».",
-      "translation_quote": "Θα βρουν τρόπο να γίνουν «εκτελεστές και όχι μόνο ακροατές»."
-    },
-    {
-      "location": "Heading and paragraph of “Letters to the Editor”",
-      "severity": "major",
-      "source_quote": "Letters to the Editor ... write to the editors ... a letter to the editor.",
-      "suggested_fix": "Change the heading to «Επιστολές προς τον συντάκτη» and replace both instances of «διευθυντή/διευθυντές» in the paragraph with «συντάκτη/συντάκτες».",
-      "translation_quote": "Επιστολές στον διευθυντή ... έγραφε στους διευθυντές ... σε μια επιστολή προς τον διευθυντή."
-    }
-  ],
+  "findings": [],
+  "finished_at": "2026-12-10T01:56:03+00:00",
   "id": "6325d6a2a16b5b83cb3156e97774c94e",
   "issue_id": "53fc67f3-b7cd-4f33-a6d7-1e506a2154b0",
   "language": "ell",
@@ -175,7 +180,7 @@
     }
   },
   "protected": false,
-  "quality_score": 92,
+  "quality_score": 99,
   "rejection_reason": "Audit the full candidate against the authoritative English and substantiate each finding",
   "review_attempts": 2,
   "review_model": "gpt-6-luna",
@@ -195,7 +200,7 @@
     "total_reserved_usd": 0.128986,
     "version": 1
   },
-  "status": "in_batch",
+  "status": "complete",
   "translation_attempts": 2,
   "translation_key": "37608222675fb0070ab3cf75d435aef281b0407e860763eeab7d13661daa2597",
   "translation_model_actual": "gpt-6-luna"

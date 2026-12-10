@@ -1,0 +1,38 @@
+{
+  "provenance": {
+    "model": "gpt-6-luna",
+    "request_id": "ffc77c1c-c431-46d4-b7c7-af7837836000",
+    "response_id": "chatcmpl-EtNK2sZ778E7YITSuYvdO8sHAm1EU",
+    "usage": {
+      "completion_tokens": 896,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 781,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 6413,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 5310,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 7309
+    }
+  },
+  "received_at": "2026-12-10T01:56:01+00:00",
+  "result": {
+    "findings": [
+      {
+        "location": "Paragraph 7",
+        "severity": "minor",
+        "source_quote": "“molested by a sibling”",
+        "suggested_fix": "Replace “מצד אחד מאחיה” with “מצד אחד מאחיה או מאחיותיה” to avoid specifying that the sibling was a brother.",
+        "translation_quote": "“עברה התעללות מינית מצד אחד מאחיה”"
+      }
+    ],
+    "findings_complete": true,
+    "passed": true,
+    "score": 99
+  }
+}

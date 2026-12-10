@@ -1,0 +1,32 @@
+{
+  "received_at": "2026-12-10T01:55:45+00:00",
+  "response": {
+    "content": "{\"findings\":[{\"location\":\"KATES VATER, Absatz 1\",\"severity\":\"major\",\"source_quote\":\"eventually he gave up preaching altogether and then even his profession of religion.\",\"suggested_fix\":\"„Schließlich gab er das Predigen ganz auf und legte dann sogar sein Bekenntnis zum Glauben ab.“ ändern zu „Schließlich gab er das Predigen ganz auf und gab dann sogar seinen Glauben auf.“\",\"translation_quote\":\"„schließlich gab er das Predigen ganz auf und legte dann sogar sein Bekenntnis zum Glauben ab.“\"}],\"findings_complete\":true,\"passed\":false,\"score\":92}",
+    "content_bytes": 563,
+    "content_evidence_truncated": false,
+    "content_sha256": "ee51da3e87aad6ab867a6b515c9afb0a15b5e6069141e16549e27fa53149f564",
+    "finish_reason": "stop",
+    "model": "gpt-6-luna",
+    "outcome": "structured_response",
+    "provider_failure": null,
+    "usage": {
+      "completion_tokens": 863,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 711,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 12429,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 11326,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 13292
+    }
+  },
+  "review_attempts": 2,
+  "stage": "review2",
+  "translation_attempts": 2
+}

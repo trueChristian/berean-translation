@@ -5,7 +5,6 @@
   "autonomous_recovery": false,
   "base_html_sha256": null,
   "base_metadata_sha256": null,
-  "batch": "9d7061e0cfa24266b0d161824177b6a1",
   "campaign": "auto-6d2c6dce4c5f91c1c06dcdf49200bf3063f29e1ff859831c1107407ad24eac27",
   "created_at": "2026-12-04T11:20:40+00:00",
   "events": [
@@ -68,25 +67,46 @@
         },
         "total_tokens": 6301
       }
+    },
+    {
+      "model": "gpt-6-luna",
+      "stage": "review2",
+      "usage": {
+        "completion_tokens": 898,
+        "completion_tokens_details": {
+          "accepted_prediction_tokens": 0,
+          "audio_tokens": 0,
+          "reasoning_tokens": 672,
+          "rejected_prediction_tokens": 0
+        },
+        "prompt_tokens": 4578,
+        "prompt_tokens_details": {
+          "audio_tokens": 0,
+          "cache_write_tokens": 3475,
+          "cached_tokens": 1100
+        },
+        "total_tokens": 5476
+      }
     }
   ],
   "failure_kind": "structured_response",
   "findings": [
     {
-      "location": "Stycke 5",
-      "severity": "major",
-      "source_quote": "When God made the breach upon Uzzah that he dies before the Lord",
-      "suggested_fix": "När Gud lät straffet drabba Ussa, så att han dog inför Herren",
-      "translation_quote": "När Gud gjorde en öppning mot Ussa, så att han dog inför Herren"
+      "location": "Paragraph 5",
+      "severity": "minor",
+      "source_quote": "“things went just so far and then came to an ignominious and tragic impasse”",
+      "suggested_fix": "Överväg: ”allt fortskred bara så långt innan det slutade i ett vanhedrande och tragiskt dödläge”",
+      "translation_quote": "“allt gick bra en bit innan det slutade i ett vanhedrande och tragiskt dödläge”"
     },
     {
-      "location": "Titel",
+      "location": "Paragraph 10",
       "severity": "minor",
-      "source_quote": "The INTRUSION of Natural Life in the Service of GOD",
-      "suggested_fix": "Det naturliga livets INTRÅNG i GUDS TJÄNST",
-      "translation_quote": "Den naturliga livets INTRÅNG i GUDS TJÄNST"
+      "source_quote": "“until all heat and hurry have been subjected to the judgment of the Holy Spirit”",
+      "suggested_fix": "Överväg ”underställts den helige Andes dom” eller ”bedömning” för att återge ”judgment” tydligare.",
+      "translation_quote": "“tills all hetta och brådska har underställts den helige Andes prövning”"
     }
   ],
+  "finished_at": "2026-12-10T01:55:53+00:00",
   "id": "2e7ad815bde0da5cfe0ee3ca55ed1ae3",
   "issue_id": "5506718d-515a-46be-9107-b916f8f90710",
   "language": "swe",
@@ -175,7 +195,7 @@
     }
   },
   "protected": false,
-  "quality_score": 92,
+  "quality_score": 98,
   "rejection_reason": "Audit the full candidate against the authoritative English and substantiate each finding",
   "review_attempts": 2,
   "review_model": "gpt-6-luna",
@@ -195,7 +215,7 @@
     "total_reserved_usd": 0.087668,
     "version": 1
   },
-  "status": "in_batch",
+  "status": "complete",
   "translation_attempts": 2,
   "translation_key": "16f1816984314b29b79a5e83096c88978ab1c42709cfa7d1dd1db70777d4157a",
   "translation_model_actual": "gpt-6-luna"

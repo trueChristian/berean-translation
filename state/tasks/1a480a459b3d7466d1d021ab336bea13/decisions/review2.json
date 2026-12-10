@@ -1,0 +1,21 @@
+{
+  "findings": [
+    {
+      "location": "Paragraph 4",
+      "severity": "minor",
+      "source_quote": "I had received the call to shelter my children",
+      "suggested_fix": "I had received the calling to shelter my children",
+      "translation_quote": "Είχα λάβει την κλήση να προστατεύσω τα παιδιά μου"
+    },
+    {
+      "location": "Paragraph 4",
+      "severity": "minor",
+      "source_quote": "We had begun our married life in a trailer court setting.",
+      "suggested_fix": "We had begun our married life in a trailer park setting.",
+      "translation_quote": "Είχαμε ξεκινήσει τον έγγαμο βίο μας σε έναν καταυλισμό με τροχόσπιτα."
+    }
+  ],
+  "outcome": "quality_pass",
+  "reason": null,
+  "stage": "review2"
+}

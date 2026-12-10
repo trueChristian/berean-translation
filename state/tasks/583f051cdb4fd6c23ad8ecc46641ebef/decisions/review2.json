@@ -1,0 +1,14 @@
+{
+  "findings": [
+    {
+      "location": "HTML poem, stanza beginning “वे बच्चे हैं”",
+      "severity": "minor",
+      "source_quote": "Filled with God’s Spirit, His word, His heart.",
+      "suggested_fix": "परमेश्वर की आत्मा, उसके वचन और उसके हृदय से भरे हुए।",
+      "translation_quote": "परमेश्वर के आत्मा, उसके वचन और उसके हृदय से भरे हुए।"
+    }
+  ],
+  "outcome": "quality_pass",
+  "reason": null,
+  "stage": "review2"
+}

@@ -5,7 +5,6 @@
   "autonomous_recovery": false,
   "base_html_sha256": null,
   "base_metadata_sha256": null,
-  "batch": "9d7061e0cfa24266b0d161824177b6a1",
   "campaign": "auto-6d2c6dce4c5f91c1c06dcdf49200bf3063f29e1ff859831c1107407ad24eac27",
   "created_at": "2026-12-04T11:20:39+00:00",
   "events": [
@@ -68,32 +67,40 @@
         },
         "total_tokens": 5163
       }
+    },
+    {
+      "model": "gpt-6-luna",
+      "stage": "review2",
+      "usage": {
+        "completion_tokens": 698,
+        "completion_tokens_details": {
+          "accepted_prediction_tokens": 0,
+          "audio_tokens": 0,
+          "reasoning_tokens": 589,
+          "rejected_prediction_tokens": 0
+        },
+        "prompt_tokens": 3630,
+        "prompt_tokens_details": {
+          "audio_tokens": 0,
+          "cache_write_tokens": 2527,
+          "cached_tokens": 1100
+        },
+        "total_tokens": 4328
+      }
     }
   ],
-  "failure_kind": "structured_response",
+  "failure": "Final review failed; a recovery continuation must pass admission",
+  "failure_kind": "quality_rejection",
   "findings": [
     {
-      "location": "HTML, paragraph 3",
+      "location": "HTML, final paragraph, Daniel 12:3 quotation",
       "severity": "major",
-      "source_quote": "“His task will affect the eternal destiny of the souls of men.”",
-      "suggested_fix": "Vervang “Zijn taak zal de eeuwige bestemming van mensen bepalen” door “Zijn taak zal van invloed zijn op de eeuwige bestemming van mensen”.",
-      "translation_quote": "“Zijn taak zal de eeuwige bestemming van mensen bepalen.”"
-    },
-    {
-      "location": "HTML, image alt text",
-      "severity": "minor",
-      "source_quote": "“A lifeboat amid rough waves.”",
-      "suggested_fix": "Vertaal “rough waves” als “ruwe golven”, bijvoorbeeld: “Een reddingsboot tussen ruwe golven.”",
-      "translation_quote": "“Een reddingsboot tussen hoge golven.”"
-    },
-    {
-      "location": "HTML, paragraph 3",
-      "severity": "minor",
-      "source_quote": "“One who fishes for men”",
-      "suggested_fix": "Gebruik voor een natuurlijkere Nederlandse formulering bijvoorbeeld “Wie op mensen vist” → “Wie mensen voor zich wint”.",
-      "translation_quote": "“Wie op mensen vist”"
+      "source_quote": "“they that turn many to righteousness”",
+      "suggested_fix": "Vervang ‘zij die velen rechtvaardig maken’ door ‘zij die velen tot gerechtigheid brengen’.",
+      "translation_quote": "‘zij die velen rechtvaardig maken’"
     }
   ],
+  "finished_at": "2026-12-10T01:55:45+00:00",
   "id": "083f5dc68374c27a62feaff2c1fc53d0",
   "issue_id": "53fc67f3-b7cd-4f33-a6d7-1e506a2154b0",
   "language": "nld",
@@ -202,7 +209,7 @@
     "total_reserved_usd": 0.0871,
     "version": 1
   },
-  "status": "in_batch",
+  "status": "not_ready",
   "translation_attempts": 2,
   "translation_key": "117c72876ab6e7213b2f685c791f32a4234e569c7e537296a6ebe30297351de4",
   "translation_model_actual": "gpt-6-luna"

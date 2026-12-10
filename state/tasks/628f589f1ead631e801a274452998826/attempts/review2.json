@@ -1,0 +1,32 @@
+{
+  "received_at": "2026-12-10T01:56:02+00:00",
+  "response": {
+    "content": "{\"findings\":[{\"location\":\"Actividades de una infancia piadosa, párrafo introductorio\",\"severity\":\"minor\",\"source_quote\":\"the apprenticeship method of learning is the quickest, most effective way of learning\",\"suggested_fix\":\"«Todos sabemos que el aprendizaje mediante la práctica guiada es la manera más rápida y eficaz de aprender.»\",\"translation_quote\":\"el aprendizaje por medio del aprendizaje práctico es la manera más rápida y eficaz de aprender\"},{\"location\":\"Conclusión, última oración\",\"severity\":\"minor\",\"source_quote\":\"Let us fill our house with the spirit of betterness instead of bitterness.\",\"suggested_fix\":\"«Llenemos nuestro hogar de un espíritu de superación, en vez de amargura.»\",\"translation_quote\":\"Llenemos nuestro hogar del espíritu de mejorar, en vez de amargarnos.\"}],\"findings_complete\":true,\"passed\":true,\"score\":98}",
+    "content_bytes": 859,
+    "content_evidence_truncated": false,
+    "content_sha256": "acf90a74808f76ca8ffe32f03af5383a5c4d0d794385f988cb68f554ec91e09a",
+    "finish_reason": "stop",
+    "model": "gpt-6-luna",
+    "outcome": "structured_response",
+    "provider_failure": null,
+    "usage": {
+      "completion_tokens": 705,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 512,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 12175,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 11072,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 12880
+    }
+  },
+  "review_attempts": 1,
+  "stage": "review2",
+  "translation_attempts": 2
+}

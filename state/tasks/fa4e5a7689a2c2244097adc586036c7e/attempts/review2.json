@@ -1,0 +1,32 @@
+{
+  "received_at": "2026-12-10T01:56:28+00:00",
+  "response": {
+    "content": "{\"findings\":[{\"location\":\"Repair the Breaches, bullet 3\",\"severity\":\"minor\",\"source_quote\":\"The church and the world walk hand in hand, laughing as they go, not knowing what destruction awaits them.\",\"suggested_fix\":\"کلیسیا اور دنیا ہاتھ میں ہاتھ ڈالے چلتے ہیں، ہنستے جاتے ہیں اور نہیں جانتے کہ اُن کی تباہی کس طرح اُن کے انتظار میں ہے۔\",\"translation_quote\":\"کلیسیا اور دنیا ہاتھ میں ہاتھ ڈالے چلتے ہیں، ہنستے جاتے ہیں اور نہیں جانتے کہ اُن کا کیا انجام ہونے والا ہے۔\"}],\"findings_complete\":true,\"passed\":true,\"score\":97}",
+    "content_bytes": 701,
+    "content_evidence_truncated": false,
+    "content_sha256": "f335afa91962cf3decda3125b7f57e77d92269af6d88750e4103ad16c044cfcc",
+    "finish_reason": "stop",
+    "model": "gpt-6-luna",
+    "outcome": "structured_response",
+    "provider_failure": null,
+    "usage": {
+      "completion_tokens": 1026,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 865,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 8094,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 6991,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 9120
+    }
+  },
+  "review_attempts": 2,
+  "stage": "review2",
+  "translation_attempts": 2
+}

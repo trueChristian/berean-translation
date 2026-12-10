@@ -1,0 +1,38 @@
+{
+  "provenance": {
+    "model": "gpt-6-luna",
+    "request_id": "f447e123-5d45-4e92-83cf-08803bf216b8",
+    "response_id": "chatcmpl-EtNK6a6gQWMFxIEZcVLUsL9LqPiml",
+    "usage": {
+      "completion_tokens": 1026,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 865,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 8094,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 6991,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 9120
+    }
+  },
+  "received_at": "2026-12-10T01:56:28+00:00",
+  "result": {
+    "findings": [
+      {
+        "location": "Repair the Breaches, bullet 3",
+        "severity": "minor",
+        "source_quote": "The church and the world walk hand in hand, laughing as they go, not knowing what destruction awaits them.",
+        "suggested_fix": "کلیسیا اور دنیا ہاتھ میں ہاتھ ڈالے چلتے ہیں، ہنستے جاتے ہیں اور نہیں جانتے کہ اُن کی تباہی کس طرح اُن کے انتظار میں ہے۔",
+        "translation_quote": "کلیسیا اور دنیا ہاتھ میں ہاتھ ڈالے چلتے ہیں، ہنستے جاتے ہیں اور نہیں جانتے کہ اُن کا کیا انجام ہونے والا ہے۔"
+      }
+    ],
+    "findings_complete": true,
+    "passed": true,
+    "score": 97
+  }
+}

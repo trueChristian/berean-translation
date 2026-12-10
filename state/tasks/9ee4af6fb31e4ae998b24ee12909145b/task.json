@@ -5,7 +5,6 @@
   "autonomous_recovery": false,
   "base_html_sha256": null,
   "base_metadata_sha256": null,
-  "batch": "9d7061e0cfa24266b0d161824177b6a1",
   "campaign": "auto-6d2c6dce4c5f91c1c06dcdf49200bf3063f29e1ff859831c1107407ad24eac27",
   "created_at": "2026-12-04T11:20:39+00:00",
   "events": [
@@ -48,18 +47,61 @@
         },
         "total_tokens": 6694
       }
+    },
+    {
+      "model": "gpt-6-luna",
+      "stage": "review2",
+      "usage": {
+        "completion_tokens": 674,
+        "completion_tokens_details": {
+          "accepted_prediction_tokens": 0,
+          "audio_tokens": 0,
+          "reasoning_tokens": 0,
+          "rejected_prediction_tokens": 0
+        },
+        "prompt_tokens": 4728,
+        "prompt_tokens_details": {
+          "audio_tokens": 0,
+          "cache_write_tokens": 3625,
+          "cached_tokens": 1100
+        },
+        "total_tokens": 5402
+      }
     }
   ],
-  "failure_kind": "structured_response",
+  "failure": "Final review failed; a recovery continuation must pass admission",
+  "failure_kind": "quality_rejection",
   "findings": [
     {
-      "location": "HTML/metadata contract",
-      "severity": "critical",
-      "source_quote": "",
-      "suggested_fix": "HTML structure, IDs, links, or immutable attributes changed; first difference at signature[42]: source /article[1]/p[9] ('end', 'p'); translation /article[1]/p[9]/em[1] ('start', 'em', ())",
-      "translation_quote": ""
+      "location": "Eerste getuigenis, alinea over het gebedsleven",
+      "severity": "major",
+      "source_quote": "“What a wonderful blessing to see my sister (16 yrs. old) go apart often as she can to pray. Even going away from visiting with friends to meet with her Lord.”",
+      "suggested_fix": "Vervang de zinnen door: “Wat een wonderlijke zegen om te zien hoe mijn zus (16 jaar) zo vaak als ze kan apart gaat om te bidden, zelfs als ze bij vrienden op bezoek is, om haar Heer te ontmoeten.”",
+      "translation_quote": "“Wat een wonderlijke zegen om te zien hoe mijn zus (16 jaar) zo vaak als ze kan apart gaat om te bidden. Zelfs als ze bij vrienden op bezoek is, gaat ze weg om haar Heer te ontmoeten.”"
+    },
+    {
+      "location": "Eerste getuigenis, alinea over het gebedsleven",
+      "severity": "major",
+      "source_quote": "“The first week we were home not a night went by but that all of us youth were gathered before the throne pouring our hearts out to the Lord in prayer (and other times too during the day). Prayer for those in authority over us, prayer for laborers for the harvest fields of God, & intercession for the unreached multitudes of the world.”",
+      "suggested_fix": "Behoud de vermelding dat er geen avond voorbijging zonder dat alle jongeren bijeen waren en maak van de daaropvolgende opsomming gebeden: “We baden voor degenen die gezag over ons hebben, baden om arbeiders voor Gods oogstvelden en deden voorbede voor de onbereikte menigten van de wereld.”",
+      "translation_quote": "“De eerste week dat we thuis waren, ging er geen avond voorbij of wij jongeren waren allemaal voor de troon bijeen, terwijl we in gebed ons hart voor de Heer uitstortten (en dat deden we ook op andere momenten overdag). We baden voor degenen die gezag over ons hebben, voor arbeiders op Gods oogstvelden en voorbede voor de onbereikte menigten van de wereld.”"
+    },
+    {
+      "location": "Brief uit Texas, alinea over de gevangenisgemeenschap",
+      "severity": "major",
+      "source_quote": "“God is establishing a body of believers in our dayroom”",
+      "suggested_fix": "Vertaal “dayroom” als “dagverblijf” of “gemeenschappelijke ruimte” van de gevangenis: “God vestigt in onze gemeenschappelijke ruimte een gemeenschap van gelovigen.”",
+      "translation_quote": "“God vestigt in onze dagzaal een gemeenschap van gelovigen”"
+    },
+    {
+      "location": "Brief uit Oklahoma, tweede alinea",
+      "severity": "major",
+      "source_quote": "“the Lord to raise up the remnant for His glory in this nation”",
+      "suggested_fix": "Vertaal “raise up” als “doen opstaan” of “doen opkomen”, niet als bijeenbrengen: “... die er sterk naar verlangt dat de Heer in dit land het overblijfsel tot Zijn eer doet opkomen.”",
+      "translation_quote": "“... die er sterk naar verlangt dat de Heer het overblijfsel in dit land tot Zijn eer bijeenbrengt.”"
     }
   ],
+  "finished_at": "2026-12-10T01:56:12+00:00",
   "id": "9ee4af6fb31e4ae998b24ee12909145b",
   "issue_id": "535e096a-7dbd-4c94-9d0b-76b121c8bed1",
   "language": "nld",
@@ -148,9 +190,11 @@
     }
   },
   "protected": false,
+  "quality_score": 90,
   "rejection_reason": "Audit the full candidate against the authoritative English and substantiate each finding",
   "review_attempts": 1,
   "review_model": "gpt-6-luna",
+  "review_model_actual": "gpt-6-luna",
   "source_snapshot": "state/sources/885e2a88177a8fd11f602aaaf7c64b5b874f60077e07b8fed3fd953410824bad.json",
   "stage": "review2",
   "stage_budget": {
@@ -166,7 +210,7 @@
     "total_reserved_usd": 0.08766,
     "version": 1
   },
-  "status": "in_batch",
+  "status": "not_ready",
   "translation_attempts": 2,
   "translation_key": "3d387c69dcc8afbb21ccab49ccee09dcf963f53ed2bd5ae63bfbcc6187e59021",
   "translation_model_actual": "gpt-6-luna"

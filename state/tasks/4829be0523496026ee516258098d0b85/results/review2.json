@@ -1,0 +1,38 @@
+{
+  "provenance": {
+    "model": "gpt-6-luna",
+    "request_id": "8bdb5f38-7e79-41c3-9d11-1480a9c79826",
+    "response_id": "chatcmpl-EtNJjODxFg8YPTVzoVVEYIyxOpCA6",
+    "usage": {
+      "completion_tokens": 846,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 757,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 5690,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 4587,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 6536
+    }
+  },
+  "received_at": "2026-12-10T01:55:56+00:00",
+  "result": {
+    "findings": [
+      {
+        "location": "শেষ অনুচ্ছেদ",
+        "severity": "minor",
+        "source_quote": "makes my heart sing",
+        "suggested_fix": "আমার হৃদয় আনন্দে গান গেয়ে ওঠে",
+        "translation_quote": "আমার হৃদয়কে গান গাওয়ায়"
+      }
+    ],
+    "findings_complete": true,
+    "passed": true,
+    "score": 98
+  }
+}

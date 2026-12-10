@@ -1,0 +1,38 @@
+{
+  "provenance": {
+    "model": "gpt-6-luna",
+    "request_id": "725213d5-f465-401d-ac56-0d35893b6a2c",
+    "response_id": "chatcmpl-EtNJt5gS0irveiufNuGjSH6jYynVY",
+    "usage": {
+      "completion_tokens": 610,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 471,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 4887,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 3784,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 5497
+    }
+  },
+  "received_at": "2026-12-10T01:56:01+00:00",
+  "result": {
+    "findings": [
+      {
+        "location": "blockquote, 2 Timothy 4:2",
+        "severity": "minor",
+        "source_quote": "“reprove, rebuke, exhort with all longsuffering and doctrine”",
+        "suggested_fix": "Vervang „bemoedig” door „vermaan” om de betekenis van “exhort” weer te geven: „weerleg, bestraf en vermaan, met alle geduld en onderricht.”",
+        "translation_quote": "“weerleg, bestraf en bemoedig, met alle geduld en onderricht”"
+      }
+    ],
+    "findings_complete": true,
+    "passed": true,
+    "score": 99
+  }
+}

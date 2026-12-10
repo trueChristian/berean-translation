@@ -1,0 +1,14 @@
+{
+  "findings": [
+    {
+      "location": "Первый стих; повторная цитата в предпоследнем абзаце",
+      "severity": "minor",
+      "source_quote": "“The angel of the LORD encampeth round about them that fear Him, and delivereth them.”",
+      "suggested_fix": "Для более естественного современного русского замените «располагается станом вокруг боящихся Его» на «ополчается вокруг боящихся Его» в обеих цитатах.",
+      "translation_quote": "«Ангел Господень располагается станом вокруг боящихся Его и избавляет их»"
+    }
+  ],
+  "outcome": "complete",
+  "reason": null,
+  "stage": "terminal"
+}

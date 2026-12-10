@@ -5,7 +5,6 @@
   "autonomous_recovery": false,
   "base_html_sha256": null,
   "base_metadata_sha256": null,
-  "batch": "9d7061e0cfa24266b0d161824177b6a1",
   "campaign": "auto-6d2c6dce4c5f91c1c06dcdf49200bf3063f29e1ff859831c1107407ad24eac27",
   "created_at": "2026-12-04T11:20:39+00:00",
   "events": [
@@ -68,18 +67,39 @@
         },
         "total_tokens": 2360
       }
+    },
+    {
+      "model": "gpt-6-luna",
+      "stage": "review2",
+      "usage": {
+        "completion_tokens": 1012,
+        "completion_tokens_details": {
+          "accepted_prediction_tokens": 0,
+          "audio_tokens": 0,
+          "reasoning_tokens": 905,
+          "rejected_prediction_tokens": 0
+        },
+        "prompt_tokens": 1758,
+        "prompt_tokens_details": {
+          "audio_tokens": 0,
+          "cache_write_tokens": 655,
+          "cached_tokens": 1100
+        },
+        "total_tokens": 2770
+      }
     }
   ],
   "failure_kind": "structured_response",
   "findings": [
     {
-      "location": "Poem, stanza 2, lines 2–3",
-      "severity": "major",
-      "source_quote": "“I was wounded by the archers, spent. / Leaned me against the tree to die”",
-      "suggested_fix": "“En tog is ek deur die boogskutters verwond, uitgeput. / Ek het teen die boom geleun om te sterf, en, deur verskeurende diere wat my omsingel het verskeur, het ek my bewussyn verloor:”",
-      "translation_quote": "“En tog is ek deur die boogskutters verwond, uitgeput. / Hulle het my teen die boom laat leun om te sterf, en verskeur”"
+      "location": "Poem, stanza 3, line 2",
+      "severity": "minor",
+      "source_quote": "Yes, as the master shall the servant be,",
+      "suggested_fix": "Ja, soos die Meester, so sal die dienskneg wees,",
+      "translation_quote": "Ja, soos die Meester sal die dienskneg wees,"
     }
   ],
+  "finished_at": "2026-12-10T01:55:51+00:00",
   "id": "26469086b7ee9c1088fbaae265458eeb",
   "issue_id": "535e096a-7dbd-4c94-9d0b-76b121c8bed1",
   "language": "afr",
@@ -168,7 +188,7 @@
     }
   },
   "protected": false,
-  "quality_score": 94,
+  "quality_score": 98,
   "rejection_reason": "Audit the full candidate against the authoritative English and substantiate each finding",
   "review_attempts": 2,
   "review_model": "gpt-6-luna",
@@ -188,7 +208,7 @@
     "total_reserved_usd": 0.085853,
     "version": 1
   },
-  "status": "in_batch",
+  "status": "complete",
   "translation_attempts": 2,
   "translation_key": "990677cb46b222df5c2f02e0e9199049ddb8fc6bbcb6411f82d1b6ad0fc317e1",
   "translation_model_actual": "gpt-6-luna"

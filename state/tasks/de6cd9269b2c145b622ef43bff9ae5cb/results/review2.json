@@ -1,0 +1,38 @@
+{
+  "provenance": {
+    "model": "gpt-6-luna",
+    "request_id": "74a1b86e-b326-44ec-be66-73927ae643f4",
+    "response_id": "chatcmpl-EtNK5H4gHRClCYzT0TBLb3wtb57iM",
+    "usage": {
+      "completion_tokens": 834,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 723,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 5132,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 4029,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 5966
+    }
+  },
+  "received_at": "2026-12-10T01:56:23+00:00",
+  "result": {
+    "findings": [
+      {
+        "location": "Paragraph beginning “'n Amptelike verklaring”",
+        "severity": "minor",
+        "source_quote": "“No one religion can irradiate another,” it said",
+        "suggested_fix": "“Geen godsdiens kan 'n ander verlig nie,” lui dit",
+        "translation_quote": "“Geen godsdiens kan 'n ander bestraal nie,” lui dit"
+      }
+    ],
+    "findings_complete": true,
+    "passed": true,
+    "score": 98
+  }
+}

@@ -1,0 +1,38 @@
+{
+  "provenance": {
+    "model": "gpt-6-luna",
+    "request_id": "58a7a2b5-71fb-4b4e-a3a4-681c25f18faa",
+    "response_id": "chatcmpl-EtNK3cplW0xaQnsVUZNyNF2iiF1MJ",
+    "usage": {
+      "completion_tokens": 701,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 615,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 5093,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 3990,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 5794
+    }
+  },
+  "received_at": "2026-12-10T01:55:54+00:00",
+  "result": {
+    "findings": [
+      {
+        "location": "HTML, paragraph 3",
+        "severity": "minor",
+        "source_quote": "about a hundred yards off the road",
+        "suggested_fix": "a unos noventa metros de la carretera",
+        "translation_quote": "a unos cien metros de la carretera"
+      }
+    ],
+    "findings_complete": true,
+    "passed": true,
+    "score": 98
+  }
+}

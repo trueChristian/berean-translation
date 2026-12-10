@@ -1,0 +1,32 @@
+{
+  "received_at": "2026-12-10T01:55:56+00:00",
+  "response": {
+    "content": "{\"findings\":[{\"location\":\"HTML paragraph 7\",\"severity\":\"minor\",\"source_quote\":\"There was no reason we couldn’t find things for the children to do near me.\",\"suggested_fix\":\"بچوں کے لیے میرے پاس کرنے کو کچھ ڈھونڈنا ہمارے لیے مشکل نہیں تھا۔\",\"translation_quote\":\"ایسی کوئی وجہ نہیں تھی کہ ہم بچوں کے لیے میرے قریب کرنے کو کچھ نہ ڈھونڈ سکتے۔\"}],\"findings_complete\":true,\"passed\":true,\"score\":97}",
+    "content_bytes": 506,
+    "content_evidence_truncated": false,
+    "content_sha256": "612f663882f7095ecb49c032f1172b107f20f3ebb29d51fc890ed67ca4e9fc97",
+    "finish_reason": "stop",
+    "model": "gpt-6-luna",
+    "outcome": "structured_response",
+    "provider_failure": null,
+    "usage": {
+      "completion_tokens": 968,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 845,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 6775,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 5672,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 7743
+    }
+  },
+  "review_attempts": 2,
+  "stage": "review2",
+  "translation_attempts": 2
+}

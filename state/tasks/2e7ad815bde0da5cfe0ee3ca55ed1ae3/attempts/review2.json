@@ -1,0 +1,32 @@
+{
+  "received_at": "2026-12-10T01:55:53+00:00",
+  "response": {
+    "content": "{\"findings\":[{\"location\":\"Paragraph 5\",\"severity\":\"minor\",\"source_quote\":\"“things went just so far and then came to an ignominious and tragic impasse”\",\"suggested_fix\":\"Överväg: ”allt fortskred bara så långt innan det slutade i ett vanhedrande och tragiskt dödläge”\",\"translation_quote\":\"“allt gick bra en bit innan det slutade i ett vanhedrande och tragiskt dödläge”\"},{\"location\":\"Paragraph 10\",\"severity\":\"minor\",\"source_quote\":\"“until all heat and hurry have been subjected to the judgment of the Holy Spirit”\",\"suggested_fix\":\"Överväg ”underställts den helige Andes dom” eller ”bedömning” för att återge ”judgment” tydligare.\",\"translation_quote\":\"“tills all hetta och brådska har underställts den helige Andes prövning”\"}],\"findings_complete\":true,\"passed\":true,\"score\":98}",
+    "content_bytes": 828,
+    "content_evidence_truncated": false,
+    "content_sha256": "e820a3d4d1a15b6ea442ba07e50ba43e030ffcca9647fa247ec63baedf3b9c2c",
+    "finish_reason": "stop",
+    "model": "gpt-6-luna",
+    "outcome": "structured_response",
+    "provider_failure": null,
+    "usage": {
+      "completion_tokens": 898,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 672,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 4578,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 3475,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 5476
+    }
+  },
+  "review_attempts": 2,
+  "stage": "review2",
+  "translation_attempts": 2
+}

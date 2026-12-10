@@ -5,7 +5,6 @@
   "autonomous_recovery": false,
   "base_html_sha256": null,
   "base_metadata_sha256": null,
-  "batch": "9d7061e0cfa24266b0d161824177b6a1",
   "campaign": "auto-6d2c6dce4c5f91c1c06dcdf49200bf3063f29e1ff859831c1107407ad24eac27",
   "created_at": "2026-12-04T11:20:41+00:00",
   "events": [
@@ -68,32 +67,40 @@
         },
         "total_tokens": 3519
       }
+    },
+    {
+      "model": "gpt-6-luna",
+      "stage": "review2",
+      "usage": {
+        "completion_tokens": 695,
+        "completion_tokens_details": {
+          "accepted_prediction_tokens": 0,
+          "audio_tokens": 0,
+          "reasoning_tokens": 589,
+          "rejected_prediction_tokens": 0
+        },
+        "prompt_tokens": 2550,
+        "prompt_tokens_details": {
+          "audio_tokens": 0,
+          "cache_write_tokens": 1447,
+          "cached_tokens": 1100
+        },
+        "total_tokens": 3245
+      }
     }
   ],
-  "failure_kind": "structured_response",
+  "failure": "Final review failed; a recovery continuation must pass admission",
+  "failure_kind": "quality_rejection",
   "findings": [
     {
-      "location": "Poem, stanza 5",
+      "location": "HTML, poem, stanza 2, line 1",
       "severity": "major",
-      "source_quote": "“Where did it come from—truly, friend— / If not behind the mask?”",
-      "suggested_fix": "Replace «Коль не из-за маски той?» with «Если не из-под маски?» to preserve the source’s image of something emerging from behind a mask, rather than being caused by it.",
-      "translation_quote": "«Откуда это вышло, друг, на самом деле, / Коль не из-за маски той?»"
-    },
-    {
-      "location": "Poem, stanza 2",
-      "severity": "minor",
-      "source_quote": "“The places that you go…”",
-      "suggested_fix": "Render this as «Места, куда ты ходишь…» rather than adding «дом», which is not in the source.",
-      "translation_quote": "«Покупки, путь и дом…»"
-    },
-    {
-      "location": "Poem, stanza 4",
-      "severity": "minor",
-      "source_quote": "“Laid out for all to know.”",
-      "suggested_fix": "Replace «Для всех явив её беспечно» with wording that conveys revealing the heart’s state for everyone to see, without implying carelessness; for example, «Открыв её всем напоказ».",
-      "translation_quote": "«Для всех явив её беспечно.»"
+      "source_quote": "The books you read, the things you buy,",
+      "suggested_fix": "Книги, что читаешь ты, и вещи, что покупаешь…",
+      "translation_quote": "Книги, что читаешь ты,"
     }
   ],
+  "finished_at": "2026-12-10T01:55:51+00:00",
   "id": "27e25eb2122a9140e406a654268fbf2a",
   "issue_id": "58e5607a-c1e0-472f-9c84-1527f23cc887",
   "language": "rus",
@@ -182,7 +189,7 @@
     }
   },
   "protected": false,
-  "quality_score": 93,
+  "quality_score": 94,
   "rejection_reason": "Audit the full candidate against the authoritative English and substantiate each finding",
   "review_attempts": 2,
   "review_model": "gpt-6-luna",
@@ -202,7 +209,7 @@
     "total_reserved_usd": 0.086284,
     "version": 1
   },
-  "status": "in_batch",
+  "status": "not_ready",
   "translation_attempts": 2,
   "translation_key": "7cf97d062098549134311943a437b6728b98294ad0eae32cdd7cb2257e54f47d",
   "translation_model_actual": "gpt-6-luna"

@@ -1,0 +1,32 @@
+{
+  "received_at": "2026-12-10T01:56:09+00:00",
+  "response": {
+    "content": "{\"findings\":[{\"location\":\"HTML, tweede strofe, derde versregel\",\"severity\":\"major\",\"source_quote\":\"Leaned me against the tree to die\",\"suggested_fix\":\"Ik leunde tegen de boom om te sterven, en verscheurd\",\"translation_quote\":\"Men liet mij tegen de boom leunen om te sterven, en verscheurd\"}],\"findings_complete\":true,\"passed\":false,\"score\":93}",
+    "content_bytes": 343,
+    "content_evidence_truncated": false,
+    "content_sha256": "730d5ecb1ec5b1c417ceaadbea3c38b8b06d95d59ed10bcd9b40ac3a32529aaa",
+    "finish_reason": "stop",
+    "model": "gpt-6-luna",
+    "outcome": "structured_response",
+    "provider_failure": null,
+    "usage": {
+      "completion_tokens": 580,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 480,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 1742,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 639,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 2322
+    }
+  },
+  "review_attempts": 2,
+  "stage": "review2",
+  "translation_attempts": 2
+}

@@ -1,0 +1,45 @@
+{
+  "provenance": {
+    "model": "gpt-6-luna",
+    "request_id": "28d64c15-37af-4964-9dc7-16a9f55ec692",
+    "response_id": "chatcmpl-EtNJTfjue4DW6zzXm6lMAgXZyjt2R",
+    "usage": {
+      "completion_tokens": 1162,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 933,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 20834,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 19731,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 21996
+    }
+  },
+  "received_at": "2026-12-10T01:55:55+00:00",
+  "result": {
+    "findings": [
+      {
+        "location": "הפסקה על נעוריו ומינויו של סאטלר",
+        "severity": "major",
+        "source_quote": "He advanced rapidly in the ranks of monastic leadership and became a Benedictine Prior at St. Peters.",
+        "suggested_fix": "הוא התקדם במהירות בסולם התפקידים במנהיגות הנזירית ונעשה לפריור בנדיקטיני בסנט פיטרס.",
+        "translation_quote": "הוא התקדם במהירות בסולם התפקידים במנהיגות הנזירית ונעשה אב מנזר בנדיקטיני בסנט פיטרס."
+      },
+      {
+        "location": "הפסקה על עזיבת שטרסבורג",
+        "severity": "minor",
+        "source_quote": "as Margaretha tied her bonnet",
+        "suggested_fix": "בזמן שמרגרטה קשרה את מצנפתה",
+        "translation_quote": "בזמן שמרגרטה קשרו את מצנפתה"
+      }
+    ],
+    "findings_complete": true,
+    "passed": false,
+    "score": 93
+  }
+}

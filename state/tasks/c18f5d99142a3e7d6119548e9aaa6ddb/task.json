@@ -5,7 +5,6 @@
   "autonomous_recovery": false,
   "base_html_sha256": null,
   "base_metadata_sha256": null,
-  "batch": "9d7061e0cfa24266b0d161824177b6a1",
   "campaign": "auto-6d2c6dce4c5f91c1c06dcdf49200bf3063f29e1ff859831c1107407ad24eac27",
   "created_at": "2026-12-04T11:20:40+00:00",
   "events": [
@@ -68,32 +67,39 @@
         },
         "total_tokens": 3164
       }
+    },
+    {
+      "model": "gpt-6-luna",
+      "stage": "review2",
+      "usage": {
+        "completion_tokens": 573,
+        "completion_tokens_details": {
+          "accepted_prediction_tokens": 0,
+          "audio_tokens": 0,
+          "reasoning_tokens": 450,
+          "rejected_prediction_tokens": 0
+        },
+        "prompt_tokens": 2374,
+        "prompt_tokens_details": {
+          "audio_tokens": 0,
+          "cache_write_tokens": 1271,
+          "cached_tokens": 1100
+        },
+        "total_tokens": 2947
+      }
     }
   ],
   "failure_kind": "structured_response",
   "findings": [
     {
-      "location": "HTML, first paragraph",
-      "severity": "major",
-      "source_quote": "“The waves are beating upon the ship of my life and it is full”",
-      "suggested_fix": "«Bølgene slår mot livets skip, og det er fullt av vann»",
-      "translation_quote": "«Bølgene slår mot livets skip, og det er i ferd med å fylles med vann»"
-    },
-    {
       "location": "HTML, second paragraph",
-      "severity": "major",
-      "source_quote": "“God does not permit the overwhelming of the storm to touch one of His children except He has a purpose in it.”",
-      "suggested_fix": "«Gud lar ikke stormens overveldende kraft ramme et av sine barn uten at han har en hensikt med det.»",
-      "translation_quote": "«Gud ikke lar stormen ramme et av sine barn så det går under, uten at han har en hensikt med det.»"
-    },
-    {
-      "location": "HTML, fourth paragraph",
       "severity": "minor",
-      "source_quote": "“Most gladly therefore I will rather glory in my infirmities”",
-      "suggested_fix": "«Derfor vil jeg med glede heller rose meg av mine svakheter»",
-      "translation_quote": "«Derfor vil jeg helst rose meg av mine svakheter»"
+      "source_quote": "God is permitting to continue to operate within the sphere of the human body the ordinary laws of destruction.",
+      "suggested_fix": "Gud lar de vanlige ødeleggelseslovene fortsette å virke i menneskekroppen.",
+      "translation_quote": "Gud lar de vanlige ødeleggelseskreftene fortsette å virke i menneskekroppen."
     }
   ],
+  "finished_at": "2026-12-10T01:56:18+00:00",
   "id": "c18f5d99142a3e7d6119548e9aaa6ddb",
   "issue_id": "5506718d-515a-46be-9107-b916f8f90710",
   "language": "nob",
@@ -182,7 +188,7 @@
     }
   },
   "protected": false,
-  "quality_score": 92,
+  "quality_score": 97,
   "rejection_reason": "Audit the full candidate against the authoritative English and substantiate each finding",
   "review_attempts": 2,
   "review_model": "gpt-6-luna",
@@ -202,7 +208,7 @@
     "total_reserved_usd": 0.086255,
     "version": 1
   },
-  "status": "in_batch",
+  "status": "complete",
   "translation_attempts": 2,
   "translation_key": "1544a6661a38bcb7d3c825dcd9d701f333849ec86f6106a810177d0b0c5ad9ef",
   "translation_model_actual": "gpt-6-luna"

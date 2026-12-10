@@ -1,0 +1,38 @@
+{
+  "provenance": {
+    "model": "gpt-6-luna",
+    "request_id": "356940f6-bc4f-4c37-bec6-db0e53fb21d6",
+    "response_id": "chatcmpl-EtNKMYDA0MK8Cujmxf7PWie7Nz9OP",
+    "usage": {
+      "completion_tokens": 772,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 675,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 6613,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 5510,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 7385
+    }
+  },
+  "received_at": "2026-12-10T01:56:22+00:00",
+  "result": {
+    "findings": [
+      {
+        "location": "Abschnitt 3, Absatz 2",
+        "severity": "minor",
+        "source_quote": "“What would Charity say about this or that.”",
+        "suggested_fix": "„Was würde Charity dazu oder zu jenem sagen?“",
+        "translation_quote": "„Was würde Charity dazu oder dazu sagen?“"
+      }
+    ],
+    "findings_complete": true,
+    "passed": true,
+    "score": 99
+  }
+}

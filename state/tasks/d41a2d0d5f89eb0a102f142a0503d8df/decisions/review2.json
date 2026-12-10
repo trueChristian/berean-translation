@@ -1,0 +1,14 @@
+{
+  "findings": [
+    {
+      "location": "Paragraph 4",
+      "severity": "minor",
+      "source_quote": "This word fully meets the inner needs of man",
+      "suggested_fix": "Replace \"דבר זה עונה במלואן על צורכיו הפנימיים של האדם\" with \"דבר זה עונה באופן מלא על צורכיו הפנימיים של האדם\".",
+      "translation_quote": "דבר זה עונה במלואן על צורכיו הפנימיים של האדם"
+    }
+  ],
+  "outcome": "quality_pass",
+  "reason": null,
+  "stage": "review2"
+}

@@ -1,0 +1,32 @@
+{
+  "received_at": "2026-12-10T01:55:57+00:00",
+  "response": {
+    "content": "{\"findings\":[{\"location\":\"Ugumu wa Hukumu ya Hatia, mwisho wa aya\",\"severity\":\"minor\",\"source_quote\":\"God is specific and offers hope—He shines light.\",\"suggested_fix\":\"Mungu hutaja dhambi husika waziwazi na hutoa tumaini—huangaza nuru.\",\"translation_quote\":\"Mungu huwa wazi na hutoa tumaini—huangaza nuru.\"},{\"location\":\"Hitimisho, aya ya mwisho\",\"severity\":\"minor\",\"source_quote\":\"God did favor him at times with seasons of refreshment to his soul.\",\"suggested_fix\":\"Wakati mwingine Mungu alimfadhili kwa vipindi vya kuhuishwa kwa nafsi yake.\",\"translation_quote\":\"Wakati mwingine Mungu alimfadhili kwa vipindi vya burudisho kwa nafsi yake.\"}],\"findings_complete\":true,\"passed\":true,\"score\":98}",
+    "content_bytes": 702,
+    "content_evidence_truncated": false,
+    "content_sha256": "f9dd788eee20bc9d5e01e1dc00e9e20713f49ec4a17c7fece1921bc42919ed07",
+    "finish_reason": "stop",
+    "model": "gpt-6-luna",
+    "outcome": "structured_response",
+    "provider_failure": null,
+    "usage": {
+      "completion_tokens": 850,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 658,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 9434,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 8331,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 10284
+    }
+  },
+  "review_attempts": 2,
+  "stage": "review2",
+  "translation_attempts": 2
+}

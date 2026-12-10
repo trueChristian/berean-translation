@@ -1,0 +1,38 @@
+{
+  "provenance": {
+    "model": "gpt-6-luna",
+    "request_id": "a6c1eeed-5bec-4472-b55b-7ae20234b2ee",
+    "response_id": "chatcmpl-EtNJTXPUaYtm4Ghy1DpbVP5eDXwvV",
+    "usage": {
+      "completion_tokens": 772,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 661,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 6902,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 5799,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 7674
+    }
+  },
+  "received_at": "2026-12-10T01:56:00+00:00",
+  "result": {
+    "findings": [
+      {
+        "location": "Section 3, editor’s note",
+        "severity": "minor",
+        "source_quote": "God forbid that any of us should replace Christ in any way.",
+        "suggested_fix": "God verhoede dat enigeen van ons Christus op enige manier vervang.",
+        "translation_quote": "Dit is ondenkbaar dat enigeen van ons Christus op enige manier sou vervang."
+      }
+    ],
+    "findings_complete": true,
+    "passed": true,
+    "score": 99
+  }
+}

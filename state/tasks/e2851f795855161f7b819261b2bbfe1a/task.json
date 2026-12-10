@@ -5,7 +5,6 @@
   "autonomous_recovery": false,
   "base_html_sha256": null,
   "base_metadata_sha256": null,
-  "batch": "9d7061e0cfa24266b0d161824177b6a1",
   "campaign": "auto-6d2c6dce4c5f91c1c06dcdf49200bf3063f29e1ff859831c1107407ad24eac27",
   "created_at": "2026-12-04T11:20:39+00:00",
   "events": [
@@ -68,25 +67,31 @@
         },
         "total_tokens": 12266
       }
+    },
+    {
+      "model": "gpt-6-luna",
+      "stage": "review2",
+      "usage": {
+        "completion_tokens": 900,
+        "completion_tokens_details": {
+          "accepted_prediction_tokens": 0,
+          "audio_tokens": 0,
+          "reasoning_tokens": 862,
+          "rejected_prediction_tokens": 0
+        },
+        "prompt_tokens": 8455,
+        "prompt_tokens_details": {
+          "audio_tokens": 0,
+          "cache_write_tokens": 7352,
+          "cached_tokens": 1100
+        },
+        "total_tokens": 9355
+      }
     }
   ],
   "failure_kind": "structured_response",
-  "findings": [
-    {
-      "location": "《撒母耳记下》21:15引文",
-      "severity": "major",
-      "source_quote": "“the weight of whose spear weighed three hundred shekels of brass in weight”",
-      "suggested_fix": "将引文中的“枪头重三百舍客勒铜”改为“他的枪重三百舍客勒铜”，以保留原文所说的是枪的重量，而非枪头的重量。",
-      "translation_quote": "“枪头重三百舍客勒铜”"
-    },
-    {
-      "location": "第二幅图片的 alt 文本",
-      "severity": "minor",
-      "source_quote": "“David raising a sword over the fallen Goliath.”",
-      "suggested_fix": "将“举剑站在倒下的歌利亚上方”改为“在倒下的歌利亚上方举起剑”，以明确保留大卫举剑的动作。",
-      "translation_quote": "“大卫举剑站在倒下的歌利亚上方。”"
-    }
-  ],
+  "findings": [],
+  "finished_at": "2026-12-10T01:56:24+00:00",
   "id": "e2851f795855161f7b819261b2bbfe1a",
   "issue_id": "535e096a-7dbd-4c94-9d0b-76b121c8bed1",
   "language": "cmn",
@@ -175,7 +180,7 @@
     }
   },
   "protected": false,
-  "quality_score": 93,
+  "quality_score": 98,
   "rejection_reason": "Audit the full candidate against the authoritative English and substantiate each finding",
   "review_attempts": 2,
   "review_model": "gpt-6-luna",
@@ -195,7 +200,7 @@
     "total_reserved_usd": 0.090194,
     "version": 1
   },
-  "status": "in_batch",
+  "status": "complete",
   "translation_attempts": 2,
   "translation_key": "8477e0ba0f9cc5c70e93b760448e10115fcc2a74f054ef0bca1a578b3e716f53",
   "translation_model_actual": "gpt-6-luna"

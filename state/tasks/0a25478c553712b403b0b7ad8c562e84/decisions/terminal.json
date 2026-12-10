@@ -1,0 +1,21 @@
+{
+  "findings": [
+    {
+      "location": "প্রথম aside, প্রথম অনুচ্ছেদ",
+      "severity": "minor",
+      "source_quote": "“Many times when we find the wait of prayer, God is waiting for us to fall on our face in utter dependence on Him.”",
+      "suggested_fix": "প্রার্থনার উত্তরের জন্য অপেক্ষার সময় বহুবার ঈশ্বর আমাদের জন্য অপেক্ষা করেন—যেন আমরা তাঁর ওপর সম্পূর্ণ নির্ভর করে তাঁর সামনে নত হই।",
+      "translation_quote": "“প্রার্থনার উত্তরের জন্য অপেক্ষা করতে গিয়ে বহুবার আমরা যখন ক্লান্ত হয়ে পড়ি, তখন ঈশ্বর আমাদের অপেক্ষায় থাকেন—যেন আমরা তাঁর ওপর সম্পূর্ণ নির্ভর করে মুখ থুবড়ে পড়ি।”"
+    },
+    {
+      "location": "স্যামের প্রথম জীবনের বর্ণনা, হাটারাইট বসতির অনুচ্ছেদ",
+      "severity": "minor",
+      "source_quote": "“My wife still lived on the colony”",
+      "suggested_fix": "“আমার স্ত্রী তখনও বসতিতে বাস করতেন”",
+      "translation_quote": "“আমার স্ত্রী তখনও উপনিবেশে বাস করতেন”"
+    }
+  ],
+  "outcome": "complete",
+  "reason": null,
+  "stage": "terminal"
+}

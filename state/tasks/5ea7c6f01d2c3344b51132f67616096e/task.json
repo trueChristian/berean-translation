@@ -5,7 +5,6 @@
   "autonomous_recovery": false,
   "base_html_sha256": null,
   "base_metadata_sha256": null,
-  "batch": "9d7061e0cfa24266b0d161824177b6a1",
   "campaign": "auto-6d2c6dce4c5f91c1c06dcdf49200bf3063f29e1ff859831c1107407ad24eac27",
   "created_at": "2026-12-04T11:20:39+00:00",
   "events": [
@@ -68,18 +67,39 @@
         },
         "total_tokens": 6804
       }
+    },
+    {
+      "model": "gpt-6-luna",
+      "stage": "review2",
+      "usage": {
+        "completion_tokens": 610,
+        "completion_tokens_details": {
+          "accepted_prediction_tokens": 0,
+          "audio_tokens": 0,
+          "reasoning_tokens": 471,
+          "rejected_prediction_tokens": 0
+        },
+        "prompt_tokens": 4887,
+        "prompt_tokens_details": {
+          "audio_tokens": 0,
+          "cache_write_tokens": 3784,
+          "cached_tokens": 1100
+        },
+        "total_tokens": 5497
+      }
     }
   ],
   "failure_kind": "structured_response",
   "findings": [
     {
-      "location": "Congress statement paragraph, sentence beginning “Geen enkele godsdienst…”",
-      "severity": "major",
-      "source_quote": "“No one religion can irradiate another,” it said",
-      "suggested_fix": "“Geen enkele godsdienst kan een andere verlichten,” stond er",
-      "translation_quote": "„Geen enkele godsdienst kan een andere uitwissen”, stond er"
+      "location": "blockquote, 2 Timothy 4:2",
+      "severity": "minor",
+      "source_quote": "“reprove, rebuke, exhort with all longsuffering and doctrine”",
+      "suggested_fix": "Vervang „bemoedig” door „vermaan” om de betekenis van “exhort” weer te geven: „weerleg, bestraf en vermaan, met alle geduld en onderricht.”",
+      "translation_quote": "“weerleg, bestraf en bemoedig, met alle geduld en onderricht”"
     }
   ],
+  "finished_at": "2026-12-10T01:56:02+00:00",
   "id": "5ea7c6f01d2c3344b51132f67616096e",
   "issue_id": "535e096a-7dbd-4c94-9d0b-76b121c8bed1",
   "language": "nld",
@@ -168,7 +188,7 @@
     }
   },
   "protected": false,
-  "quality_score": 92,
+  "quality_score": 99,
   "rejection_reason": "Audit the full candidate against the authoritative English and substantiate each finding",
   "review_attempts": 2,
   "review_model": "gpt-6-luna",
@@ -188,7 +208,7 @@
     "total_reserved_usd": 0.087874,
     "version": 1
   },
-  "status": "in_batch",
+  "status": "complete",
   "translation_attempts": 2,
   "translation_key": "37b9c22f46057fe25e85e839f9119f9e080a8e42c2b510deeffd7bae7528afe2",
   "translation_model_actual": "gpt-6-luna"

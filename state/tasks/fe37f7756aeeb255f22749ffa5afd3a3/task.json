@@ -5,7 +5,6 @@
   "autonomous_recovery": false,
   "base_html_sha256": null,
   "base_metadata_sha256": null,
-  "batch": "9d7061e0cfa24266b0d161824177b6a1",
   "campaign": "auto-6d2c6dce4c5f91c1c06dcdf49200bf3063f29e1ff859831c1107407ad24eac27",
   "created_at": "2026-12-04T11:20:39+00:00",
   "events": [
@@ -68,18 +67,39 @@
         },
         "total_tokens": 3823
       }
+    },
+    {
+      "model": "gpt-6-luna",
+      "stage": "review2",
+      "usage": {
+        "completion_tokens": 600,
+        "completion_tokens_details": {
+          "accepted_prediction_tokens": 0,
+          "audio_tokens": 0,
+          "reasoning_tokens": 472,
+          "rejected_prediction_tokens": 0
+        },
+        "prompt_tokens": 2915,
+        "prompt_tokens_details": {
+          "audio_tokens": 0,
+          "cache_write_tokens": 1812,
+          "cached_tokens": 1100
+        },
+        "total_tokens": 3515
+      }
     }
   ],
   "failure_kind": "structured_response",
   "findings": [
     {
-      "location": "HTML, final stanza, third line",
-      "severity": "major",
-      "source_quote": "“So now I choose to waste my life for Christ to gain, this world deny.”",
-      "suggested_fix": "Revise the phrase to keep Christ as the one who gains, for example: “Kwa hiyo sasa nachagua kuyapoteza maisha yangu ili Kristo apate faida, na kuikana dunia hii.”",
-      "translation_quote": "“Kwa hiyo sasa nachagua kuyapoteza maisha yangu kwa ajili ya kumpata Kristo, na kuikana dunia hii.”"
+      "location": "HTML, ubeti unaoanza “Kwa ajili ya tumaini hili”",
+      "severity": "minor",
+      "source_quote": "So now I choose to waste my life for Christ to gain, this world deny.",
+      "suggested_fix": "Kwa hiyo sasa nachagua kuyatoa maisha yangu kwa ajili ya Kristo, nikiikana dunia hii.",
+      "translation_quote": "Kwa hiyo sasa nachagua kuyapoteza maisha yangu ili Kristo apate faida, nikiikana dunia hii."
     }
   ],
+  "finished_at": "2026-12-10T01:56:29+00:00",
   "id": "fe37f7756aeeb255f22749ffa5afd3a3",
   "issue_id": "535e096a-7dbd-4c94-9d0b-76b121c8bed1",
   "language": "swa",
@@ -168,7 +188,7 @@
     }
   },
   "protected": false,
-  "quality_score": 92,
+  "quality_score": 98,
   "rejection_reason": "Audit the full candidate against the authoritative English and substantiate each finding",
   "review_attempts": 2,
   "review_model": "gpt-6-luna",
@@ -188,7 +208,7 @@
     "total_reserved_usd": 0.08643,
     "version": 1
   },
-  "status": "in_batch",
+  "status": "complete",
   "translation_attempts": 2,
   "translation_key": "5fac0fb1162e633817aea3532048c62fd1be47d9d267171451d66275e4953584",
   "translation_model_actual": "gpt-6-luna"

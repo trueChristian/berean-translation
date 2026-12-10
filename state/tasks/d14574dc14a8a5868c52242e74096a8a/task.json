@@ -5,7 +5,6 @@
   "autonomous_recovery": false,
   "base_html_sha256": null,
   "base_metadata_sha256": null,
-  "batch": "9d7061e0cfa24266b0d161824177b6a1",
   "campaign": "auto-6d2c6dce4c5f91c1c06dcdf49200bf3063f29e1ff859831c1107407ad24eac27",
   "created_at": "2026-12-04T11:20:39+00:00",
   "events": [
@@ -68,25 +67,39 @@
         },
         "total_tokens": 21428
       }
+    },
+    {
+      "model": "gpt-6-luna",
+      "stage": "review2",
+      "usage": {
+        "completion_tokens": 1055,
+        "completion_tokens_details": {
+          "accepted_prediction_tokens": 0,
+          "audio_tokens": 0,
+          "reasoning_tokens": 896,
+          "rejected_prediction_tokens": 0
+        },
+        "prompt_tokens": 13883,
+        "prompt_tokens_details": {
+          "audio_tokens": 0,
+          "cache_write_tokens": 12780,
+          "cached_tokens": 1100
+        },
+        "total_tokens": 14938
+      }
     }
   ],
   "failure_kind": "structured_response",
   "findings": [
     {
-      "location": "Holy Childhood Activities > Juvenile Temperance Society",
-      "severity": "major",
-      "source_quote": "“She was the secretary of this little group of children at age twelve.”",
-      "suggested_fix": "বারো বছর বয়সে তিনি শিশুদের এই ছোট্ট দলের সচিব ছিলেন।",
-      "translation_quote": "“বারো বছর বয়সে তিনি শিশুদের এই ছোট্ট দলের সম্পাদক ছিলেন।”"
-    },
-    {
-      "location": "Conclusion",
-      "severity": "major",
-      "source_quote": "“He did not fight against this determined mother, but simply lived his own carnal life.”",
-      "suggested_fix": "এই দৃঢ়প্রতিজ্ঞ মায়ের বিরোধিতা তিনি করেননি, বরং নিজের পাপপূর্ণ জাগতিক জীবন যাপন করেছেন।",
-      "translation_quote": "“এই দৃঢ়প্রতিজ্ঞ মায়ের বিরোধিতা তিনি করেননি, বরং নিজের কামুক জীবন যাপন করেছেন।”"
+      "location": "কেটের মা, মিস মিলওয়ার্ডের অসুস্থতার পরের অনুচ্ছেদ",
+      "severity": "minor",
+      "source_quote": "Through this emotional and physical tragedy, she came under deep conviction of sin.",
+      "suggested_fix": "এই মানসিক ও শারীরিক বিপর্যয়ের মধ্য দিয়ে তিনি পাপ সম্পর্কে গভীরভাবে দোষী সাব্যস্ত বোধ করলেন।",
+      "translation_quote": "এই মানসিক ও শারীরিক বিপর্যয়ের মধ্য দিয়ে তিনি পাপ সম্পর্কে গভীর অনুশোচনায় আক্রান্ত হলেন।"
     }
   ],
+  "finished_at": "2026-12-10T01:56:21+00:00",
   "id": "d14574dc14a8a5868c52242e74096a8a",
   "issue_id": "53fc67f3-b7cd-4f33-a6d7-1e506a2154b0",
   "language": "ben",
@@ -175,7 +188,7 @@
     }
   },
   "protected": false,
-  "quality_score": 92,
+  "quality_score": 97,
   "rejection_reason": "Audit the full candidate against the authoritative English and substantiate each finding",
   "review_attempts": 2,
   "review_model": "gpt-6-luna",
@@ -195,7 +208,7 @@
     "total_reserved_usd": 0.128985,
     "version": 1
   },
-  "status": "in_batch",
+  "status": "complete",
   "translation_attempts": 2,
   "translation_key": "37608222675fb0070ab3cf75d435aef281b0407e860763eeab7d13661daa2597",
   "translation_model_actual": "gpt-6-luna"

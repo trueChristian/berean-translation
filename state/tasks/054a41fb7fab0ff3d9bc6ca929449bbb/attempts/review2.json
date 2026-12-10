@@ -1,0 +1,32 @@
+{
+  "received_at": "2026-12-10T01:55:44+00:00",
+  "response": {
+    "content": "{\"findings\":[{\"location\":\"HTML, paragraph 7, quoted explanation of the “hell insurance scheme”\",\"severity\":\"major\",\"source_quote\":\"How can a person who has had so much requirement be expected to overcome the world?\",\"suggested_fix\":\"كيف يُتوقع ممن وُضعت عليه متطلبات كثيرة كهذه أن يغلب العالم؟\",\"translation_quote\":\"كيف يُتوقع ممن فُرضت عليه متطلبات كثيرة كهذه أن يغلب العالم؟\"},{\"location\":\"HTML, paragraph 9, opening sentence\",\"severity\":\"major\",\"source_quote\":\"He stresses that the sad reality in both the liberal and the conservative camps is that they are full of professing Christians\",\"suggested_fix\":\"ويشدد على أن الحقيقة المؤسفة في المعسكرين الليبرالي والمحافظ على السواء هي امتلاؤهما بأناس يزعمون أنهم مسيحيون\",\"translation_quote\":\"ويؤكد أن الحقيقة المؤسفة في المعسكرين الليبرالي والمحافظ على السواء هي امتلاؤهما بأناس يعلنون أنهم مسيحيون\"},{\"location\":\"HTML, paragraph 10, quoted passage about the age of responsibility\",\"severity\":\"major\",\"source_quote\":\"until, after having reached the age of responsibility, that individual personally receives the Lord Jesus Christ in repentance and faith.\",\"suggested_fix\":\"حتى يبلغ ذلك الشخص سنّ المسؤولية، ثم يقبل الرب يسوع المسيح شخصيًا بالتوبة والإيمان.\",\"translation_quote\":\"حتى يقبل ذلك الشخص الرب يسوع المسيح شخصيًا بالتوبة والإيمان، بعد بلوغه سن المسؤولية.\"},{\"location\":\"HTML, paragraph 11\",\"severity\":\"major\",\"source_quote\":\"have died in miscarriages at the very moment of their conversions\",\"suggested_fix\":\"ماتوا في حالات إجهاض روحي في اللحظة نفسها التي اهتدوا فيها\",\"translation_quote\":\"ماتوا في حالات إجهاض روحية في اللحظة نفسها التي اهتدوا فيها\"},{\"location\":\"HTML, final blockquote, ministry name in the mailing address\",\"severity\":\"major\",\"source_quote\":\"Charity Gospel Tape Ministry\",\"suggested_fix\":\"خدمة أشرطة إنجيل المحبة\",\"translation_quote\":\"خدمة أشرطة إنجيل المحبة\"}],\"findings_complete\":true,\"passed\":false,\"score\":88}",
+    "content_bytes": 2457,
+    "content_evidence_truncated": false,
+    "content_sha256": "362efb4128f647530b745a9acb0b29d9b087b9b29ecce9d5fa25f06be2fbfc23",
+    "finish_reason": "stop",
+    "model": "gpt-6-luna",
+    "outcome": "structured_response",
+    "provider_failure": null,
+    "usage": {
+      "completion_tokens": 474,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 0,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 5363,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 4260,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 5837
+    }
+  },
+  "review_attempts": 2,
+  "stage": "review2",
+  "translation_attempts": 2
+}

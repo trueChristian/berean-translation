@@ -1,0 +1,21 @@
+{
+  "findings": [
+    {
+      "location": "הפסקה על נעוריו ומינויו של סאטלר",
+      "severity": "major",
+      "source_quote": "He advanced rapidly in the ranks of monastic leadership and became a Benedictine Prior at St. Peters.",
+      "suggested_fix": "הוא התקדם במהירות בסולם התפקידים במנהיגות הנזירית ונעשה לפריור בנדיקטיני בסנט פיטרס.",
+      "translation_quote": "הוא התקדם במהירות בסולם התפקידים במנהיגות הנזירית ונעשה אב מנזר בנדיקטיני בסנט פיטרס."
+    },
+    {
+      "location": "הפסקה על עזיבת שטרסבורג",
+      "severity": "minor",
+      "source_quote": "as Margaretha tied her bonnet",
+      "suggested_fix": "בזמן שמרגרטה קשרה את מצנפתה",
+      "translation_quote": "בזמן שמרגרטה קשרו את מצנפתה"
+    }
+  ],
+  "outcome": "not_ready",
+  "reason": "Final review failed; a recovery continuation must pass admission",
+  "stage": "terminal"
+}

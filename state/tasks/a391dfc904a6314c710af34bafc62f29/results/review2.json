@@ -1,0 +1,38 @@
+{
+  "provenance": {
+    "model": "gpt-6-luna",
+    "request_id": "75ea34f7-3674-4966-b602-6b87893cee2e",
+    "response_id": "chatcmpl-EtNJXIRulUBGEYoaxLdF6g85fO25Y",
+    "usage": {
+      "completion_tokens": 481,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 366,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 1949,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 846,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 2430
+    }
+  },
+  "received_at": "2026-12-10T01:56:13+00:00",
+  "result": {
+    "findings": [
+      {
+        "location": "HTML, poem, third line",
+        "severity": "major",
+        "source_quote": "How thou didst drive out the heathen with thy hand, and plantedst them;",
+        "suggested_fix": "Hvordan du med din hånd drev hedningefolkene bort og plantet våre fedre,",
+        "translation_quote": "Hvordan du med din hånd drev hedningefolkene bort og plantet dem,"
+      }
+    ],
+    "findings_complete": true,
+    "passed": false,
+    "score": 92
+  }
+}

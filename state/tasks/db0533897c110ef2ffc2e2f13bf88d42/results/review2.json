@@ -1,0 +1,38 @@
+{
+  "provenance": {
+    "model": "gpt-6-luna",
+    "request_id": "c0b49e7a-bad6-4d24-be13-5072972620a5",
+    "response_id": "chatcmpl-EtNJhy14HE0lo0zXcqNrXKgsJQhtg",
+    "usage": {
+      "completion_tokens": 938,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 841,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 1779,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 676,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 2717
+    }
+  },
+  "received_at": "2026-12-10T01:56:22+00:00",
+  "result": {
+    "findings": [
+      {
+        "location": "Poem, stanza 2, line 3",
+        "severity": "minor",
+        "source_quote": "Leaned me against the tree to die",
+        "suggested_fix": "השעינו אותי אל העץ כדי למות",
+        "translation_quote": "השענו אותי אל העץ כדי למות"
+      }
+    ],
+    "findings_complete": true,
+    "passed": true,
+    "score": 97
+  }
+}

@@ -1,0 +1,14 @@
+{
+  "findings": [
+    {
+      "location": "HTML, paragraph beginning “MonSignore Guerra…”",
+      "severity": "minor",
+      "source_quote": "Monsignor Guerra pointed out",
+      "suggested_fix": "Replace “MonSignore Guerra” with “Monsignor Guerra”.",
+      "translation_quote": "MonSignore Guerra ha sottolineato"
+    }
+  ],
+  "outcome": "quality_pass",
+  "reason": null,
+  "stage": "review2"
+}

@@ -1,0 +1,14 @@
+{
+  "findings": [
+    {
+      "location": "HTML, paragraph beginning “Det grekiska ordet philema”, quotation from 1 Petr. 1:22",
+      "severity": "major",
+      "source_quote": "“Seeing ye have purified your souls in obeying the truth through the Spirit unto unfeigned love of the brethren”",
+      "suggested_fix": "<em>”När ni nu har renat era själar genom att lyda sanningen genom Anden, så att ni uppriktigt älskar era bröder, ska ni älska varandra innerligt av rent hjärta”</em>",
+      "translation_quote": "”När ni nu har renat era själar genom att lyda sanningen, så att ni uppriktigt älskar era bröder, ska ni älska varandra innerligt av rent hjärta”"
+    }
+  ],
+  "outcome": "quality_rejection",
+  "reason": null,
+  "stage": "review2"
+}

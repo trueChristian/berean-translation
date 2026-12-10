@@ -1,0 +1,14 @@
+{
+  "findings": [
+    {
+      "location": "HTML, الفقر، القائمة النقطية الثالثة",
+      "severity": "major",
+      "source_quote": "“she sent him back to keep his agreement”",
+      "suggested_fix": "استبدل «أرسلته إليها» بـ «أعادته إلى بيت الجار ليفيَ باتفاقه».",
+      "translation_quote": "«أرسلته إليها ليتمم الاتفاق الذي أبرمه»"
+    }
+  ],
+  "outcome": "not_ready",
+  "reason": "Final review failed; a recovery continuation must pass admission",
+  "stage": "terminal"
+}

@@ -1,0 +1,38 @@
+{
+  "provenance": {
+    "model": "gpt-6-luna",
+    "request_id": "4964ccaa-f895-4fc9-8ce8-8d48ee97d13f",
+    "response_id": "chatcmpl-EtNK4j3eQA2nga2hssKlz0TRMF94D",
+    "usage": {
+      "completion_tokens": 1337,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 1200,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 11812,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 10709,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 13149
+    }
+  },
+  "received_at": "2026-12-10T01:55:46+00:00",
+  "result": {
+    "findings": [
+      {
+        "location": "ציטוט הפתיחה",
+        "severity": "major",
+        "source_quote": "“...in meekness instructing those that oppose themselves;”",
+        "suggested_fix": "החליפו את ״המתנגדים לו״ ב״המתנגדים לעצמם״ כדי לשמר את מושא ההתנגדות שבנוסח המקור.",
+        "translation_quote": "״...ולהדריך בענווה את המתנגדים לו;״"
+      }
+    ],
+    "findings_complete": true,
+    "passed": false,
+    "score": 94
+  }
+}

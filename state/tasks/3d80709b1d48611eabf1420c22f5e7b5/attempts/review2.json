@@ -1,0 +1,32 @@
+{
+  "received_at": "2026-12-10T01:55:54+00:00",
+  "response": {
+    "content": "{\"findings\":[{\"location\":\"HTML, paragraph 3\",\"severity\":\"minor\",\"source_quote\":\"about a hundred yards off the road\",\"suggested_fix\":\"a unos noventa metros de la carretera\",\"translation_quote\":\"a unos cien metros de la carretera\"}],\"findings_complete\":true,\"passed\":true,\"score\":98}",
+    "content_bytes": 281,
+    "content_evidence_truncated": false,
+    "content_sha256": "25126c10ef419497f5e8e6d39e4a9ff39f470a1d4e369c8df34072807624335a",
+    "finish_reason": "stop",
+    "model": "gpt-6-luna",
+    "outcome": "structured_response",
+    "provider_failure": null,
+    "usage": {
+      "completion_tokens": 701,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 615,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 5093,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 3990,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 5794
+    }
+  },
+  "review_attempts": 2,
+  "stage": "review2",
+  "translation_attempts": 2
+}

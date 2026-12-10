@@ -5,7 +5,6 @@
   "autonomous_recovery": false,
   "base_html_sha256": null,
   "base_metadata_sha256": null,
-  "batch": "9d7061e0cfa24266b0d161824177b6a1",
   "campaign": "auto-6d2c6dce4c5f91c1c06dcdf49200bf3063f29e1ff859831c1107407ad24eac27",
   "created_at": "2026-12-04T11:20:40+00:00",
   "events": [
@@ -68,25 +67,75 @@
         },
         "total_tokens": 4209
       }
-    }
-  ],
-  "failure_kind": "structured_response",
-  "findings": [
-    {
-      "location": "HTML, reader letter about “The Cowboy Spirit,” ranch references (two instances)",
-      "severity": "major",
-      "source_quote": "“I live and work on a 10,000 acre ranch” / “people who live and work on ranches”",
-      "suggested_fix": "Replace “کھیت” in both places with “مویشی فارم” (or another Urdu term that clearly means a livestock ranch), preserving the two references to ranches.",
-      "translation_quote": "“میں دس ہزار ایکڑ کے کھیت پر رہتا اور کام کرتا ہوں” / “جو کھیتوں پر رہتے اور کام کرتے ہیں”"
     },
     {
-      "location": "HTML, final reader letter, sentence beginning “Christ can tell the difference too”",
-      "severity": "major",
-      "source_quote": "“For behold, He tries the reins to give every man according to His Deeds.”",
-      "suggested_fix": "Translate “the reins” as the inward self or heart being tested, for example: “کیونکہ دیکھو، وہ ہر شخص کو اُس کے اعمال کے مطابق بدلہ دینے کے لیے اُس کے باطن کو آزماتا ہے۔”",
-      "translation_quote": "“کیونکہ دیکھو، وہ ہر شخص کو اُس کے اعمال کے مطابق بدلہ دینے کے لیے باگیں آزماتا ہے۔”"
+      "model": "gpt-6-luna",
+      "stage": "review2",
+      "usage": {
+        "completion_tokens": 635,
+        "completion_tokens_details": {
+          "accepted_prediction_tokens": 0,
+          "audio_tokens": 0,
+          "reasoning_tokens": 0,
+          "rejected_prediction_tokens": 0
+        },
+        "prompt_tokens": 2987,
+        "prompt_tokens_details": {
+          "audio_tokens": 0,
+          "cache_write_tokens": 1884,
+          "cached_tokens": 1100
+        },
+        "total_tokens": 3622
+      }
     }
   ],
+  "failure": "Final review failed; a recovery continuation must pass admission",
+  "failure_kind": "quality_rejection",
+  "findings": [
+    {
+      "location": "تیسرا پیراگراف",
+      "severity": "major",
+      "source_quote": "We want to thank you for the most excellent article for young ladies by May Jo Cassidy",
+      "suggested_fix": "ہم مے جو کیسڈی کا نوجوان خواتین کے لیے بہترین مضمون شائع کرنے پر آپ کا شکریہ ادا کرنا چاہتے ہیں۔",
+      "translation_quote": "ہم اس حالیہ شمارے میں مے جو کیسڈی کے نوجوان خواتین کے لیے بہترین مضمون پر آپ کا شکریہ ادا کرنا چاہتے ہیں۔"
+    },
+    {
+      "location": "چوتھا پیراگراف",
+      "severity": "major",
+      "source_quote": "We have three girls, two young ladies in this category",
+      "suggested_fix": "ہماری تین بیٹیاں ہیں، جن میں سے دو اس زمرے کی نوجوان خواتین ہیں",
+      "translation_quote": "ہماری تین بیٹیاں ہیں، جن میں سے دو اس زمرے کی نوجوان خواتین ہیں"
+    },
+    {
+      "location": "پانچواں پیراگراف",
+      "severity": "major",
+      "source_quote": "I want to thank Mary Jo for placing herself in a position of obedience before the Lord to where she could be so wonderfully used by Him.",
+      "suggested_fix": "میں میری جو کا شکریہ ادا کرنا چاہتی ہوں کہ انہوں نے خود کو خداوند کے حضور فرمانبرداری کی حالت میں رکھا، تاکہ وہ انہیں اتنے عمدہ طریقے سے استعمال کر سکے۔",
+      "translation_quote": "میں میری جو کا شکریہ ادا کرنا چاہتی ہوں کہ انہوں نے خداوند کے حضور فرمانبرداری کی ایسی حالت اختیار کی کہ وہ اُن کے ذریعے اتنے عمدہ طریقے سے کام کر سکا۔"
+    },
+    {
+      "location": "Cowboy Spirit کے مخالفانہ خط میں سوال: لباس کی حیا",
+      "severity": "major",
+      "source_quote": "Is everyone to dress like plains people? Who decides if it is modest? If a person is humble and meek?",
+      "suggested_fix": "کیا سب کو میدانی علاقوں کے لوگوں جیسا لباس پہننا چاہیے؟ یہ کون طے کرتا ہے کہ لباس باحیا ہے؟ کیا یہ اس بات پر منحصر ہے کہ شخص فروتن اور حلیم ہے؟",
+      "translation_quote": "کیا سب کو میدانی علاقوں کے لوگوں جیسا لباس پہننا چاہیے؟ یہ کون طے کرتا ہے کہ لباس باحیا ہے؟ اگر کوئی شخص فروتن اور حلیم ہو؟"
+    },
+    {
+      "location": "آخری خط",
+      "severity": "major",
+      "source_quote": "For behold, He tries the reins to give every man according to His Deeds.",
+      "suggested_fix": "کیونکہ دیکھو، وہ باطن کو آزماتا ہے تاکہ ہر شخص کو اس کے اعمال کے مطابق بدلہ دے۔",
+      "translation_quote": "کیونکہ دیکھو، وہ ہر شخص کو اُس کے اعمال کے مطابق بدلہ دینے کے لیے اُس کے باطن کو آزماتا ہے۔"
+    },
+    {
+      "location": "عنوان",
+      "severity": "minor",
+      "source_quote": "Precious Letters from Our Readers",
+      "suggested_fix": "ہمارے قارئین کے قیمتی خطوط",
+      "translation_quote": "ہمارے قارئین کے قیمتی خطوط"
+    }
+  ],
+  "finished_at": "2026-12-10T01:56:05+00:00",
   "id": "6e98746348d0a817ccc1b5aeb9ae8b7e",
   "issue_id": "5506718d-515a-46be-9107-b916f8f90710",
   "language": "urd",
@@ -175,7 +224,7 @@
     }
   },
   "protected": false,
-  "quality_score": 91,
+  "quality_score": 88,
   "rejection_reason": "Audit the full candidate against the authoritative English and substantiate each finding",
   "review_attempts": 2,
   "review_model": "gpt-6-luna",
@@ -195,7 +244,7 @@
     "total_reserved_usd": 0.086485,
     "version": 1
   },
-  "status": "in_batch",
+  "status": "not_ready",
   "translation_attempts": 2,
   "translation_key": "f5186079b0ccf0637fb2713172db8797dcad6a870a535becdc6ac900cccd18da",
   "translation_model_actual": "gpt-6-luna"

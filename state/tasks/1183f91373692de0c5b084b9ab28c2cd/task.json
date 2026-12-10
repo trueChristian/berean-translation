@@ -5,7 +5,6 @@
   "autonomous_recovery": false,
   "base_html_sha256": null,
   "base_metadata_sha256": null,
-  "batch": "9d7061e0cfa24266b0d161824177b6a1",
   "campaign": "auto-6d2c6dce4c5f91c1c06dcdf49200bf3063f29e1ff859831c1107407ad24eac27",
   "created_at": "2026-12-04T11:20:40+00:00",
   "events": [
@@ -68,32 +67,31 @@
         },
         "total_tokens": 10429
       }
+    },
+    {
+      "model": "gpt-6-luna",
+      "stage": "review2",
+      "usage": {
+        "completion_tokens": 779,
+        "completion_tokens_details": {
+          "accepted_prediction_tokens": 0,
+          "audio_tokens": 0,
+          "reasoning_tokens": 741,
+          "rejected_prediction_tokens": 0
+        },
+        "prompt_tokens": 6997,
+        "prompt_tokens_details": {
+          "audio_tokens": 0,
+          "cache_write_tokens": 5894,
+          "cached_tokens": 1100
+        },
+        "total_tokens": 7776
+      }
     }
   ],
   "failure_kind": "structured_response",
-  "findings": [
-    {
-      "location": "첫 문단",
-      "severity": "major",
-      "source_quote": "“as the new mother takes into her arms for the first time”",
-      "suggested_fix": "“갓 어머니가 된 여성이 처음으로 품에 안을 때”",
-      "translation_quote": "“새 어머니가 생명의 작은 보따리를 처음 품에 안을 때”"
-    },
-    {
-      "location": "‘영혼 가꾸기’ 시, 마지막 연",
-      "severity": "major",
-      "source_quote": "“when your soul shall blossom, / And–God help me should I blight its bud.”",
-      "suggested_fix": "“그러니 하느님, 네 영혼이 꽃피울 때 저를 도와주소서. / 그리고 하느님, 제가 그 봉오리를 시들게 한다면 부디 도와주소서.”",
-      "translation_quote": "“그러니 하느님, 내 영혼이 꽃피울 때 저를 도와주소서. / 그리고 하느님, 제가 그 봉오리를 시들게 한다면 부디 도와주소서.”"
-    },
-    {
-      "location": "발췌 표기",
-      "severity": "minor",
-      "source_quote": "“taken from the book”",
-      "suggested_fix": "“이 책에서 발췌”",
-      "translation_quote": "“다음 책에서 발췌”"
-    }
-  ],
+  "findings": [],
+  "finished_at": "2026-12-10T01:55:47+00:00",
   "id": "1183f91373692de0c5b084b9ab28c2cd",
   "issue_id": "58e5607a-c1e0-472f-9c84-1527f23cc887",
   "language": "kor",
@@ -182,7 +180,7 @@
     }
   },
   "protected": false,
-  "quality_score": 91,
+  "quality_score": 99,
   "rejection_reason": "Audit the full candidate against the authoritative English and substantiate each finding",
   "review_attempts": 2,
   "review_model": "gpt-6-luna",
@@ -202,7 +200,7 @@
     "total_reserved_usd": 0.088564,
     "version": 1
   },
-  "status": "in_batch",
+  "status": "complete",
   "translation_attempts": 2,
   "translation_key": "584f6d527420faa202b97a3006163d51d76c2e589a848bf23bf21bc350e1dde1",
   "translation_model_actual": "gpt-6-luna"

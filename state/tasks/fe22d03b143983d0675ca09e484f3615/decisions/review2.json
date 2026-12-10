@@ -1,0 +1,14 @@
+{
+  "findings": [
+    {
+      "location": "Poem, line 5",
+      "severity": "minor",
+      "source_quote": "For they got not the land in possession by their own sword,",
+      "suggested_fix": "क्योंकि उन्होंने अपनी ही तलवार के बल से उस देश पर अधिकार नहीं पाया,",
+      "translation_quote": "क्योंकि उन्होंने अपने ही तलवार के बल से उस देश पर अधिकार नहीं पाया,"
+    }
+  ],
+  "outcome": "quality_pass",
+  "reason": null,
+  "stage": "review2"
+}

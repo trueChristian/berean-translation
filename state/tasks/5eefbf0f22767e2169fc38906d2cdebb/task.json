@@ -5,7 +5,6 @@
   "autonomous_recovery": false,
   "base_html_sha256": null,
   "base_metadata_sha256": null,
-  "batch": "9d7061e0cfa24266b0d161824177b6a1",
   "campaign": "auto-6d2c6dce4c5f91c1c06dcdf49200bf3063f29e1ff859831c1107407ad24eac27",
   "created_at": "2026-12-04T11:20:38+00:00",
   "events": [
@@ -68,25 +67,31 @@
         },
         "total_tokens": 11122
       }
+    },
+    {
+      "model": "gpt-6-luna",
+      "stage": "review2",
+      "usage": {
+        "completion_tokens": 745,
+        "completion_tokens_details": {
+          "accepted_prediction_tokens": 0,
+          "audio_tokens": 0,
+          "reasoning_tokens": 707,
+          "rejected_prediction_tokens": 0
+        },
+        "prompt_tokens": 7669,
+        "prompt_tokens_details": {
+          "audio_tokens": 0,
+          "cache_write_tokens": 6566,
+          "cached_tokens": 1100
+        },
+        "total_tokens": 8414
+      }
     }
   ],
   "failure_kind": "structured_response",
-  "findings": [
-    {
-      "location": "§ Trust, or suffer?, paragraph 1",
-      "severity": "major",
-      "source_quote": "“A virtual tar and feathering may occur.”",
-      "suggested_fix": "“Pode ocorrer uma aplicação simbólica de piche e penas.”",
-      "translation_quote": "“Pode ocorrer um linchamento simbólico.”"
-    },
-    {
-      "location": "§ Trust, or suffer?, paragraph 1",
-      "severity": "major",
-      "source_quote": "“the kingdom of God is not to mix church and state.”",
-      "suggested_fix": "“o reino de Deus não deve se misturar com a Igreja e o Estado.”",
-      "translation_quote": "“não se deve misturar o reino de Deus com a Igreja e o Estado.”"
-    }
-  ],
+  "findings": [],
+  "finished_at": "2026-12-10T01:56:02+00:00",
   "id": "5eefbf0f22767e2169fc38906d2cdebb",
   "issue_id": "52c67fc6-2d91-51a3-ae55-c8134ad2ed53",
   "language": "por",
@@ -175,7 +180,7 @@
     }
   },
   "protected": false,
-  "quality_score": 92,
+  "quality_score": 99,
   "rejection_reason": "Audit the full candidate against the authoritative English and substantiate each finding",
   "review_attempts": 2,
   "review_model": "gpt-6-luna",
@@ -195,7 +200,7 @@
     "total_reserved_usd": 0.089525,
     "version": 1
   },
-  "status": "in_batch",
+  "status": "complete",
   "translation_attempts": 2,
   "translation_key": "9dbb33cdeb98fac4daf0996b84c9ac3c6a6e1c7e615a7d6a1c3b7210f938ed7d",
   "translation_model_actual": "gpt-6-luna"

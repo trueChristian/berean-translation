@@ -1,0 +1,32 @@
+{
+  "received_at": "2026-12-10T01:55:56+00:00",
+  "response": {
+    "content": "{\"findings\":[{\"location\":\"Poem, line 8\",\"severity\":\"minor\",\"source_quote\":\"command deliverances for Jacob.\",\"suggested_fix\":\"হে ঈশ্বর, তুমিই আমার রাজা; যাকোবের জন্য উদ্ধার দান করো।\",\"translation_quote\":\"হে ঈশ্বর, তুমিই আমার রাজা; যাকোবের জন্য বিজয় আদেশ করো।\"}],\"findings_complete\":true,\"passed\":true,\"score\":97}",
+    "content_bytes": 488,
+    "content_evidence_truncated": false,
+    "content_sha256": "47434c4f856c6af4fdf4c1771c0b85fd08215e89254a903f0965df86f198056d",
+    "finish_reason": "stop",
+    "model": "gpt-6-luna",
+    "outcome": "structured_response",
+    "provider_failure": null,
+    "usage": {
+      "completion_tokens": 604,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 491,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 2036,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 933,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 2640
+    }
+  },
+  "review_attempts": 2,
+  "stage": "review2",
+  "translation_attempts": 2
+}

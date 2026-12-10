@@ -5,7 +5,6 @@
   "autonomous_recovery": false,
   "base_html_sha256": null,
   "base_metadata_sha256": null,
-  "batch": "9d7061e0cfa24266b0d161824177b6a1",
   "campaign": "auto-6d2c6dce4c5f91c1c06dcdf49200bf3063f29e1ff859831c1107407ad24eac27",
   "created_at": "2026-12-04T11:20:39+00:00",
   "events": [
@@ -68,25 +67,40 @@
         },
         "total_tokens": 7879
       }
-    }
-  ],
-  "failure_kind": "structured_response",
-  "findings": [
-    {
-      "location": "Paragraph 7, Reidhead quotation",
-      "severity": "major",
-      "source_quote": "“How can a person who has had so much requirement be expected to overcome the world?”",
-      "suggested_fix": "“Hoe kan daar van iemand aan wie soveel vereis is, verwag word om die wêreld te oorwin?”",
-      "translation_quote": "“Hoe kan daar verwag word dat iemand wat soveel vereis het, die wêreld sal oorwin?”"
     },
     {
-      "location": "Paragraph 5, Psalm 27:1 quotation",
-      "severity": "major",
-      "source_quote": "“The LORD is the strength of my life”",
-      "suggested_fix": "“Die Here is die sterkte van my lewe”",
-      "translation_quote": "“Die Here is die toevlug van my lewe”"
+      "model": "gpt-6-luna",
+      "stage": "review2",
+      "usage": {
+        "completion_tokens": 816,
+        "completion_tokens_details": {
+          "accepted_prediction_tokens": 0,
+          "audio_tokens": 0,
+          "reasoning_tokens": 621,
+          "rejected_prediction_tokens": 0
+        },
+        "prompt_tokens": 5549,
+        "prompt_tokens_details": {
+          "audio_tokens": 0,
+          "cache_write_tokens": 4446,
+          "cached_tokens": 1100
+        },
+        "total_tokens": 6365
+      }
     }
   ],
+  "failure": "Final review failed; a recovery continuation must pass admission",
+  "failure_kind": "quality_rejection",
+  "findings": [
+    {
+      "location": "Paragraph 11",
+      "severity": "major",
+      "source_quote": "I wonder how many “would-be” Christians have died in miscarriages at the very moment of their conversions by the maladies of false assurance, empty commitment and a crossless Christ.",
+      "suggested_fix": "Ek wonder hoeveel mense wat voornemende Christene was se bekering in die kiem gesmoor is deur die kwale van valse sekerheid, leë toewyding en ’n kruislose Christus.",
+      "translation_quote": "Ek wonder hoeveel mense wat graag Christene sou wou wees, deur die kwale van valse sekerheid, leë toewyding en ’n kruislose Christus in ’n miskraam gesterf het, juis op die oomblik van hul bekering."
+    }
+  ],
+  "finished_at": "2026-12-10T01:56:03+00:00",
   "id": "66a966a169356673814f2e3af1d36634",
   "issue_id": "535e096a-7dbd-4c94-9d0b-76b121c8bed1",
   "language": "afr",
@@ -175,7 +189,7 @@
     }
   },
   "protected": false,
-  "quality_score": 92,
+  "quality_score": 91,
   "rejection_reason": "Audit the full candidate against the authoritative English and substantiate each finding",
   "review_attempts": 2,
   "review_model": "gpt-6-luna",
@@ -195,7 +209,7 @@
     "total_reserved_usd": 0.088155,
     "version": 1
   },
-  "status": "in_batch",
+  "status": "not_ready",
   "translation_attempts": 2,
   "translation_key": "b19f6d80c8df7cc8dd97088809f5cbd43d1f806af11311db9446d06dd1a6c31a",
   "translation_model_actual": "gpt-6-luna"

@@ -1,0 +1,14 @@
+{
+  "findings": [
+    {
+      "location": "Premier témoignage, paragraphe commençant par « Salutations au saint nom du Seigneur ! »",
+      "severity": "major",
+      "source_quote": "He brought us back home praying for revival.",
+      "suggested_fix": "Il nous a ramenés chez nous, et nous priions pour un réveil.",
+      "translation_quote": "Il nous a ramenés chez nous en priant pour un réveil."
+    }
+  ],
+  "outcome": "not_ready",
+  "reason": "Final review failed; a recovery continuation must pass admission",
+  "stage": "terminal"
+}

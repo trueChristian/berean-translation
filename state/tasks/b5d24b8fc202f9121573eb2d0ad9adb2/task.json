@@ -5,7 +5,6 @@
   "autonomous_recovery": false,
   "base_html_sha256": null,
   "base_metadata_sha256": null,
-  "batch": "9d7061e0cfa24266b0d161824177b6a1",
   "campaign": "auto-6d2c6dce4c5f91c1c06dcdf49200bf3063f29e1ff859831c1107407ad24eac27",
   "created_at": "2026-12-04T11:20:40+00:00",
   "events": [
@@ -68,25 +67,39 @@
         },
         "total_tokens": 8148
       }
+    },
+    {
+      "model": "gpt-6-luna",
+      "stage": "review2",
+      "usage": {
+        "completion_tokens": 657,
+        "completion_tokens_details": {
+          "accepted_prediction_tokens": 0,
+          "audio_tokens": 0,
+          "reasoning_tokens": 512,
+          "rejected_prediction_tokens": 0
+        },
+        "prompt_tokens": 5581,
+        "prompt_tokens_details": {
+          "audio_tokens": 0,
+          "cache_write_tokens": 4478,
+          "cached_tokens": 1100
+        },
+        "total_tokens": 6238
+      }
     }
   ],
   "failure_kind": "structured_response",
   "findings": [
     {
-      "location": "پہلا پیراگراف، جملہ 1",
+      "location": "HTML paragraph beginning “جمعہ کی سہ پہر”",
       "severity": "minor",
-      "source_quote": "I would like to share with you about two different sacrifices",
-      "suggested_fix": "میں آپ کے ساتھ حال ہی میں گھانا میں دیکھی گئی دو مختلف قربانیوں کا ذکر کرنا چاہتا ہوں۔",
-      "translation_quote": "میں آپ کے ساتھ گھانا میں حال ہی میں دیکھی گئی دو مختلف قربانیوں کے بارے میں بات کرنا چاہتا ہوں۔"
-    },
-    {
-      "location": "آخری پیراگراف، آخری جملہ",
-      "severity": "major",
-      "source_quote": "It will be worth it all when we stand with them around the throne for all eternity.",
-      "suggested_fix": "جب ہم ابدیت بھر کے لیے تخت کے گرد ان کے ساتھ کھڑے ہوں گے تو یہ سب کچھ اس کے لائق ہوگا۔",
-      "translation_quote": "جب ہم ابدیت بھر کے لیے تخت کے گرد ان کے ساتھ کھڑے ہوں گے تو یہ سب کچھ اس کے لائق ہوگا۔"
+      "source_quote": "“all the crusade equipment”",
+      "suggested_fix": "سیاق کے مطابق “تبلیغی مہم کا تمام سامان” لکھیں؛ اسی پیراگراف کے آخر میں “crusade” کے لیے “صلیبی مہم” کے بجائے “تبلیغی مہم” استعمال کریں۔",
+      "translation_quote": "“صلیبی مہم کا تمام سامان” and “صلیبی مہم کی رات”"
     }
   ],
+  "finished_at": "2026-12-10T01:56:17+00:00",
   "id": "b5d24b8fc202f9121573eb2d0ad9adb2",
   "issue_id": "53fc67f3-b7cd-4f33-a6d7-1e506a2154b0",
   "language": "urd",
@@ -175,7 +188,7 @@
     }
   },
   "protected": false,
-  "quality_score": 94,
+  "quality_score": 98,
   "rejection_reason": "Audit the full candidate against the authoritative English and substantiate each finding",
   "review_attempts": 2,
   "review_model": "gpt-6-luna",
@@ -195,7 +208,7 @@
     "total_reserved_usd": 0.08807,
     "version": 1
   },
-  "status": "in_batch",
+  "status": "complete",
   "translation_attempts": 2,
   "translation_key": "91f5fc5e29e46cc8f164fa4049cce4f2494caa5c1f6906d9c7ff173b80f2feb3",
   "translation_model_actual": "gpt-6-luna"

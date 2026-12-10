@@ -5,7 +5,6 @@
   "autonomous_recovery": false,
   "base_html_sha256": null,
   "base_metadata_sha256": null,
-  "batch": "9d7061e0cfa24266b0d161824177b6a1",
   "campaign": "auto-6d2c6dce4c5f91c1c06dcdf49200bf3063f29e1ff859831c1107407ad24eac27",
   "created_at": "2026-12-04T11:20:39+00:00",
   "events": [
@@ -48,18 +47,46 @@
         },
         "total_tokens": 6888
       }
+    },
+    {
+      "model": "gpt-6-luna",
+      "stage": "review2",
+      "usage": {
+        "completion_tokens": 617,
+        "completion_tokens_details": {
+          "accepted_prediction_tokens": 0,
+          "audio_tokens": 0,
+          "reasoning_tokens": 465,
+          "rejected_prediction_tokens": 0
+        },
+        "prompt_tokens": 4858,
+        "prompt_tokens_details": {
+          "audio_tokens": 0,
+          "cache_write_tokens": 3755,
+          "cached_tokens": 1100
+        },
+        "total_tokens": 5475
+      }
     }
   ],
   "failure_kind": "structured_response",
   "findings": [
     {
-      "location": "HTML/metadata contract",
-      "severity": "critical",
-      "source_quote": "",
-      "suggested_fix": "HTML structure, IDs, links, or immutable attributes changed; first difference at signature[42]: source /article[1]/p[9] ('end', 'p'); translation /article[1]/p[9]/em[1] ('start', 'em', ())",
-      "translation_quote": ""
+      "location": "title",
+      "severity": "minor",
+      "source_quote": "Precious Letters from Our Readers",
+      "suggested_fix": "Värdefulla brev från våra läsare",
+      "translation_quote": "Kära brev från våra läsare"
+    },
+    {
+      "location": "Third reader letter, paragraph 2",
+      "severity": "minor",
+      "source_quote": "God is establishing a body of believers in our dayroom",
+      "suggested_fix": "Gud håller på att upprätta en gemenskap av troende i vårt dagrum",
+      "translation_quote": "Gud håller på att upprätta en gemenskap av troende i vår dagavdelning"
     }
   ],
+  "finished_at": "2026-12-10T01:55:49+00:00",
   "id": "1b1830ce33c19dab1ef1cf328261fda9",
   "issue_id": "535e096a-7dbd-4c94-9d0b-76b121c8bed1",
   "language": "swe",
@@ -148,9 +175,11 @@
     }
   },
   "protected": false,
+  "quality_score": 97,
   "rejection_reason": "Audit the full candidate against the authoritative English and substantiate each finding",
   "review_attempts": 1,
   "review_model": "gpt-6-luna",
+  "review_model_actual": "gpt-6-luna",
   "source_snapshot": "state/sources/885e2a88177a8fd11f602aaaf7c64b5b874f60077e07b8fed3fd953410824bad.json",
   "stage": "review2",
   "stage_budget": {
@@ -166,7 +195,7 @@
     "total_reserved_usd": 0.087663,
     "version": 1
   },
-  "status": "in_batch",
+  "status": "complete",
   "translation_attempts": 2,
   "translation_key": "3d387c69dcc8afbb21ccab49ccee09dcf963f53ed2bd5ae63bfbcc6187e59021",
   "translation_model_actual": "gpt-6-luna"

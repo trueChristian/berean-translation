@@ -5,7 +5,6 @@
   "autonomous_recovery": false,
   "base_html_sha256": null,
   "base_metadata_sha256": null,
-  "batch": "9d7061e0cfa24266b0d161824177b6a1",
   "campaign": "auto-6d2c6dce4c5f91c1c06dcdf49200bf3063f29e1ff859831c1107407ad24eac27",
   "created_at": "2026-12-04T11:20:40+00:00",
   "events": [
@@ -68,25 +67,31 @@
         },
         "total_tokens": 5657
       }
+    },
+    {
+      "model": "gpt-6-luna",
+      "stage": "review2",
+      "usage": {
+        "completion_tokens": 626,
+        "completion_tokens_details": {
+          "accepted_prediction_tokens": 0,
+          "audio_tokens": 0,
+          "reasoning_tokens": 588,
+          "rejected_prediction_tokens": 0
+        },
+        "prompt_tokens": 3960,
+        "prompt_tokens_details": {
+          "audio_tokens": 0,
+          "cache_write_tokens": 2857,
+          "cached_tokens": 1100
+        },
+        "total_tokens": 4586
+      }
     }
   ],
   "failure_kind": "structured_response",
-  "findings": [
-    {
-      "location": "Artikelns åttonde stycke, citatet om mannen som slog Jesus",
-      "severity": "major",
-      "source_quote": "“Find out that man who took the reed from my hand and smote my head”",
-      "suggested_fix": "”Ta reda på vem det var som tog käppen ur min hand och slog mig i huvudet”",
-      "translation_quote": "”Ta reda på vem det var som tog röret ur min hand och slog mig i huvudet”"
-    },
-    {
-      "location": "Artikelns inledande stycke",
-      "severity": "minor",
-      "source_quote": "“The nineteenth century witnessed the greatest advance the Christian church had ever known.”",
-      "suggested_fix": "”1800-talet bevittnade den största utveckling som den kristna kyrkan någonsin hade upplevt.”",
-      "translation_quote": "”1800-talet bevittnade den största framgång den kristna kyrkan någonsin hade upplevt.”"
-    }
-  ],
+  "findings": [],
+  "finished_at": "2026-12-10T01:56:18+00:00",
   "id": "c067d954b0c0165f1e6520a456f770de",
   "issue_id": "5506718d-515a-46be-9107-b916f8f90710",
   "language": "swe",
@@ -175,7 +180,7 @@
     }
   },
   "protected": false,
-  "quality_score": 91,
+  "quality_score": 99,
   "rejection_reason": "Audit the full candidate against the authoritative English and substantiate each finding",
   "review_attempts": 2,
   "review_model": "gpt-6-luna",
@@ -195,7 +200,7 @@
     "total_reserved_usd": 0.087205,
     "version": 1
   },
-  "status": "in_batch",
+  "status": "complete",
   "translation_attempts": 2,
   "translation_key": "0782d6ead53600a8e47c1c45dcddd0dfc9c5fc4cfb2da563c12467abcbcfa81f",
   "translation_model_actual": "gpt-6-luna"

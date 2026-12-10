@@ -1,0 +1,38 @@
+{
+  "provenance": {
+    "model": "gpt-6-luna",
+    "request_id": "406a2327-a3e3-4aa7-9724-5f82aa3c18f3",
+    "response_id": "chatcmpl-EtNKXW2ZErV3Up6w6hPxB0nOyCvzL",
+    "usage": {
+      "completion_tokens": 708,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 590,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 4758,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 3655,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 5466
+    }
+  },
+  "received_at": "2026-12-10T01:56:24+00:00",
+  "result": {
+    "findings": [
+      {
+        "location": "Premier témoignage, paragraphe commençant par « Salutations au saint nom du Seigneur ! »",
+        "severity": "major",
+        "source_quote": "He brought us back home praying for revival.",
+        "suggested_fix": "Il nous a ramenés chez nous, et nous priions pour un réveil.",
+        "translation_quote": "Il nous a ramenés chez nous en priant pour un réveil."
+      }
+    ],
+    "findings_complete": true,
+    "passed": false,
+    "score": 92
+  }
+}

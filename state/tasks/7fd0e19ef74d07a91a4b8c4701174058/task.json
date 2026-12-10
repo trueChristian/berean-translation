@@ -5,7 +5,6 @@
   "autonomous_recovery": false,
   "base_html_sha256": null,
   "base_metadata_sha256": null,
-  "batch": "9d7061e0cfa24266b0d161824177b6a1",
   "campaign": "auto-6d2c6dce4c5f91c1c06dcdf49200bf3063f29e1ff859831c1107407ad24eac27",
   "created_at": "2026-12-04T11:20:39+00:00",
   "events": [
@@ -68,18 +67,46 @@
         },
         "total_tokens": 11985
       }
+    },
+    {
+      "model": "gpt-6-luna",
+      "stage": "review2",
+      "usage": {
+        "completion_tokens": 843,
+        "completion_tokens_details": {
+          "accepted_prediction_tokens": 0,
+          "audio_tokens": 0,
+          "reasoning_tokens": 613,
+          "rejected_prediction_tokens": 0
+        },
+        "prompt_tokens": 8180,
+        "prompt_tokens_details": {
+          "audio_tokens": 0,
+          "cache_write_tokens": 7077,
+          "cached_tokens": 1100
+        },
+        "total_tokens": 9023
+      }
     }
   ],
   "failure_kind": "structured_response",
   "findings": [
     {
-      "location": "Последний абзац, цитата автора",
-      "severity": "major",
-      "source_quote": "“If your boys or girls are in their teens”",
-      "suggested_fix": "«Если ваши сыновья или дочери уже подростки, вы утратили их доверие…»",
-      "translation_quote": "«Если вашим сыновьям или дочерям уже от тринадцати до девятнадцати лет»"
+      "location": "Абзац 2, цитата о сочувствии",
+      "severity": "minor",
+      "source_quote": "“the tried and tempted one”",
+      "suggested_fix": "Заменить «испытуемым и искушаемым» на более естественное «тем, кто проходит через испытания и искушения».",
+      "translation_quote": "«Сочувствие спускается туда, где находится испытуемый и искушаемый»"
+    },
+    {
+      "location": "Абзац о просьбе ребёнка повторить действие",
+      "severity": "minor",
+      "source_quote": "“asking a child to repeat his performance because the first one was incorrect”",
+      "suggested_fix": "Заменить «повторить своё выступление» на «повторить то, что он сделал», чтобы не подразумевать сценическое выступление.",
+      "translation_quote": "«прошу ребёнка повторить своё выступление, если в первый раз он сделал всё неправильно»"
     }
   ],
+  "finished_at": "2026-12-10T01:56:09+00:00",
   "id": "7fd0e19ef74d07a91a4b8c4701174058",
   "issue_id": "535e096a-7dbd-4c94-9d0b-76b121c8bed1",
   "language": "rus",
@@ -168,7 +195,7 @@
     }
   },
   "protected": false,
-  "quality_score": 94,
+  "quality_score": 98,
   "rejection_reason": "Audit the full candidate against the authoritative English and substantiate each finding",
   "review_attempts": 2,
   "review_model": "gpt-6-luna",
@@ -188,7 +215,7 @@
     "total_reserved_usd": 0.090054,
     "version": 1
   },
-  "status": "in_batch",
+  "status": "complete",
   "translation_attempts": 2,
   "translation_key": "85d1dc5d6eb583be3dcfdebc1bf06382a7ffa42ce73ca1215e199f5e5a61ba81",
   "translation_model_actual": "gpt-6-luna"

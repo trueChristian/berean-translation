@@ -1,0 +1,14 @@
+{
+  "findings": [
+    {
+      "location": "Sam’s account, paragraph beginning “These painful experiences continued”",
+      "severity": "major",
+      "source_quote": "I was a lonely man yet not alone, because Jesus was my closest friend.",
+      "suggested_fix": "J’étais un homme seul et pourtant pas seul, car Jésus était mon plus proche ami.",
+      "translation_quote": "J’étais un homme seul, mais pas solitaire, car Jésus était mon plus proche ami."
+    }
+  ],
+  "outcome": "not_ready",
+  "reason": "Final review failed; a recovery continuation must pass admission",
+  "stage": "terminal"
+}

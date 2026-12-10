@@ -1,0 +1,14 @@
+{
+  "findings": [
+    {
+      "location": "Article body, Puerto Rico letter",
+      "severity": "major",
+      "source_quote": "Have you ever considered translating the Godly Home into Spanish?",
+      "suggested_fix": "האם שקלתם אי פעם לתרגם את „הבית ירא השמים” לספרדית?",
+      "translation_quote": "האם שקלתם אי פעם לתרגם את „הבית האלוהי” לספרדית?"
+    }
+  ],
+  "outcome": "not_ready",
+  "reason": "Final review failed; a recovery continuation must pass admission",
+  "stage": "terminal"
+}

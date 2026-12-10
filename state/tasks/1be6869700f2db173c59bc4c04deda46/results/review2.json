@@ -1,0 +1,52 @@
+{
+  "provenance": {
+    "model": "gpt-6-luna",
+    "request_id": "9a6d8d65-11e9-42ea-a070-20d93b8d287d",
+    "response_id": "chatcmpl-EtNKSgxniGgjGcl6BM9wSj0PypV1B",
+    "usage": {
+      "completion_tokens": 1273,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 908,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 6870,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 5767,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 8143
+    }
+  },
+  "received_at": "2026-12-10T01:55:49+00:00",
+  "result": {
+    "findings": [
+      {
+        "location": "HTML paragraph 4",
+        "severity": "minor",
+        "source_quote": "We were challenged by some tapes to shelter our children. ... I had received the call to shelter my children",
+        "suggested_fix": "Use a Bengali expression meaning “protect/keep our children safe,” rather than “hide them away”; for example, replace “আড়ালে-আবডালে আগলে রাখার” and “সন্তানদের আড়ালে-আবডালে রাখার” with “সন্তানদের সুরক্ষিত রাখার”.",
+        "translation_quote": "আমাদের সন্তানদের আড়ালে-আবডালে আগলে রাখার পরামর্শ দেওয়া হয়েছিল। ... সন্তানদের আড়ালে-আবডালে রাখার আহ্বান পেয়ে"
+      },
+      {
+        "location": "HTML paragraph 8",
+        "severity": "minor",
+        "source_quote": "the leggings or heavy tights in winter would keep their legs warm and covered",
+        "suggested_fix": "Replace “মোটা আঁটসাঁট পায়জামা” with “মোটা আঁটসাঁট স্টকিংস” or another Bengali term for heavy tights.",
+        "translation_quote": "শীতকালে লেগিংস বা মোটা আঁটসাঁট পায়জামা তাদের পা গরম ও ঢাকা রাখবে।"
+      },
+      {
+        "location": "HTML paragraph 7",
+        "severity": "minor",
+        "source_quote": "it could arouse thoughts and temptations",
+        "suggested_fix": "Correct “প্রলোভনা” to “প্রলোভন”.",
+        "translation_quote": "এতে চিন্তা ও প্রলোভনা জেগে উঠতে পারে"
+      }
+    ],
+    "findings_complete": true,
+    "passed": true,
+    "score": 96
+  }
+}

@@ -1,0 +1,32 @@
+{
+  "received_at": "2026-12-10T01:55:50+00:00",
+  "response": {
+    "content": "{\"findings\":[{\"location\":\"Poem, stanza 3, line 2\",\"severity\":\"minor\",\"source_quote\":\"Yes, as the master shall the servant be,\",\"suggested_fix\":\"Ja, soos die Meester, so sal die dienskneg wees,\",\"translation_quote\":\"Ja, soos die Meester sal die dienskneg wees,\"}],\"findings_complete\":true,\"passed\":true,\"score\":98}",
+    "content_bytes": 313,
+    "content_evidence_truncated": false,
+    "content_sha256": "ea7b4e54ee8052c124da89080b2452b561b2f821b22a1cdec1e6a1a9fbbafbb6",
+    "finish_reason": "stop",
+    "model": "gpt-6-luna",
+    "outcome": "structured_response",
+    "provider_failure": null,
+    "usage": {
+      "completion_tokens": 1012,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 905,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 1758,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 655,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 2770
+    }
+  },
+  "review_attempts": 2,
+  "stage": "review2",
+  "translation_attempts": 2
+}

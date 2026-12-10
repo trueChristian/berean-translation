@@ -5,7 +5,6 @@
   "autonomous_recovery": false,
   "base_html_sha256": null,
   "base_metadata_sha256": null,
-  "batch": "9d7061e0cfa24266b0d161824177b6a1",
   "campaign": "auto-6d2c6dce4c5f91c1c06dcdf49200bf3063f29e1ff859831c1107407ad24eac27",
   "created_at": "2026-12-04T11:20:40+00:00",
   "events": [
@@ -68,32 +67,39 @@
         },
         "total_tokens": 12261
       }
+    },
+    {
+      "model": "gpt-6-luna",
+      "stage": "review2",
+      "usage": {
+        "completion_tokens": 1426,
+        "completion_tokens_details": {
+          "accepted_prediction_tokens": 0,
+          "audio_tokens": 0,
+          "reasoning_tokens": 1308,
+          "rejected_prediction_tokens": 0
+        },
+        "prompt_tokens": 8298,
+        "prompt_tokens_details": {
+          "audio_tokens": 0,
+          "cache_write_tokens": 7195,
+          "cached_tokens": 1100
+        },
+        "total_tokens": 9724
+      }
     }
   ],
   "failure_kind": "structured_response",
   "findings": [
     {
-      "location": "Paragraph beginning «حدث جفاف في تلك المنطقة»",
-      "severity": "major",
-      "source_quote": "“It tells us that Elisha was a man of like-passion”",
-      "suggested_fix": "استبدل «إيليا» بـ«أليشع» في هذا الاقتباس، مع إبقاء بقية الصياغة كما هي.",
-      "translation_quote": "«يقول لنا إن إيليا كان إنسانًا مثلنا»"
-    },
-    {
-      "location": "الفقرة الأخيرة، وصف الطريق المعلّق عليه الجماجم",
-      "severity": "major",
-      "source_quote": "“the little man that had walked in under the skulls strung across the path”",
-      "suggested_fix": "صحّح «الجمام» إلى «الجماجم»، مثلًا: «هذا الرجل الصغير الذي دخل تحت الجماجم المعلّقة عبر الدرب».",
-      "translation_quote": "«هذا الرجل الصغير الذي دخل والجمام معلقة عبر الدرب»"
-    },
-    {
-      "location": "الفقرة التي تبدأ بـ«انتظروا حتى اليوم»",
+      "location": "الفقرة الأولى",
       "severity": "minor",
-      "source_quote": "“They waited till the 13th day”",
-      "suggested_fix": "ترجم اللاحقة الترتيبية إلى العربية، مثل: «انتظروا حتى اليوم الثالث عشر»، مع الحفاظ على وسوم HTML الموجودة عند تنسيق العدد.",
-      "translation_quote": "«انتظروا حتى اليوم 13<sup>th</sup>»"
+      "source_quote": "“down on the hillside off of the Hudson River at Nyack”",
+      "suggested_fix": "«على سفح التل قرب نهر هدسون في نياك»",
+      "translation_quote": "«على سفح التل، بعيدًا عن نهر هدسون في نياك»"
     }
   ],
+  "finished_at": "2026-12-10T01:56:02+00:00",
   "id": "6089fd3e5059c1ca7b241aa3ad101574",
   "issue_id": "53fc67f3-b7cd-4f33-a6d7-1e506a2154b0",
   "language": "ara",
@@ -182,7 +188,7 @@
     }
   },
   "protected": false,
-  "quality_score": 91,
+  "quality_score": 98,
   "rejection_reason": "Audit the full candidate against the authoritative English and substantiate each finding",
   "review_attempts": 2,
   "review_model": "gpt-6-luna",
@@ -202,7 +208,7 @@
     "total_reserved_usd": 0.089944,
     "version": 1
   },
-  "status": "in_batch",
+  "status": "complete",
   "translation_attempts": 2,
   "translation_key": "7904812e56b98dc77304ac18a1f32593eccaa42e0816ae8a21f8dddab2af7533",
   "translation_model_actual": "gpt-6-luna"

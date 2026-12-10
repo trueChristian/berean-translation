@@ -1,0 +1,14 @@
+{
+  "findings": [
+    {
+      "location": "Absatz 2",
+      "severity": "major",
+      "source_quote": "Greeks, not allowed by law to enter the inside of the temple until generations after they became a proselyte",
+      "suggested_fix": "Griechen, denen es gesetzlich nicht gestattet war, den inneren Tempelbereich zu betreten, bis Generationen vergangen waren, nachdem sie Proselyten geworden waren",
+      "translation_quote": "Griechen, denen es gesetzlich nicht gestattet war, den inneren Tempelbereich zu betreten, ehe sie über Generationen hinweg Proselyten geworden waren"
+    }
+  ],
+  "outcome": "quality_rejection",
+  "reason": null,
+  "stage": "review2"
+}

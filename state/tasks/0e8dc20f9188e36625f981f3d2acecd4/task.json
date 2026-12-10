@@ -5,7 +5,6 @@
   "autonomous_recovery": false,
   "base_html_sha256": null,
   "base_metadata_sha256": null,
-  "batch": "9d7061e0cfa24266b0d161824177b6a1",
   "campaign": "auto-6d2c6dce4c5f91c1c06dcdf49200bf3063f29e1ff859831c1107407ad24eac27",
   "created_at": "2026-12-04T11:20:39+00:00",
   "events": [
@@ -68,32 +67,40 @@
         },
         "total_tokens": 14375
       }
+    },
+    {
+      "model": "gpt-6-luna",
+      "stage": "review2",
+      "usage": {
+        "completion_tokens": 828,
+        "completion_tokens_details": {
+          "accepted_prediction_tokens": 0,
+          "audio_tokens": 0,
+          "reasoning_tokens": 713,
+          "rejected_prediction_tokens": 0
+        },
+        "prompt_tokens": 9299,
+        "prompt_tokens_details": {
+          "audio_tokens": 0,
+          "cache_write_tokens": 8196,
+          "cached_tokens": 1100
+        },
+        "total_tokens": 10127
+      }
     }
   ],
-  "failure_kind": "structured_response",
+  "failure": "Final review failed; a recovery continuation must pass admission",
+  "failure_kind": "quality_rejection",
   "findings": [
     {
-      "location": "पहला अनुच्छेद; एलाह जलधारा का उल्लेख",
+      "location": "सेवा करने के लिए तैयार अनुभाग, दूसरा अनुच्छेद",
       "severity": "major",
-      "source_quote": "“a seasonal waterway known as the Brook of Elah”",
-      "suggested_fix": "“एलाह की मौसमी जलधारा” या “एलाह का मौसमी नाला” करें; “घाटी” जलधारा का अर्थ नहीं देता।",
-      "translation_quote": "“मौसमी जलधारा बहती है जिसे एलाह की घाटी कहा जाता है।”"
-    },
-    {
-      "location": "पूरे लेख में “giant(s)” के अनुवाद; उदाहरण: पहला अनुच्छेद और उपशीर्षक",
-      "severity": "major",
-      "source_quote": "“Their odious champion Goliath was no ordinary warrior, but a giant”; “The Giant Killer.”",
-      "suggested_fix": "विशालकाय के लिए लगातार “विशालकाय”/“दैत्याकार” जैसे संदर्भानुकूल शब्द रखें, और शीर्षक को “विशालकायों के संहारक” जैसे बहुवचन अर्थ वाले रूप में करें। “दानव” यहाँ राक्षस/दुष्ट आत्मा का अर्थ दे सकता है और लेख के शारीरिक दानवाकार योद्धाओं वाले संदर्भ को बदलता है।",
-      "translation_quote": "“एक दानवाकार व्यक्ति”; “दानवों का वध करने वाला” तथा लेख में बार-बार “दानव”/“दानवाकार”"
-    },
-    {
-      "location": "शास्त्र उद्धरण, 2 शमूएल 21:15–22; गोब की लड़ाई",
-      "severity": "major",
-      "source_quote": "“Sibbechai the Hushathite slew Saph”",
-      "suggested_fix": "“हूशात्ती सिब्बकै ने साप को मार डाला” करें। “हूशाई” अलग नाम है और व्यक्ति की पहचान बदलता है।",
-      "translation_quote": "“हूशाई सिब्बकै ने ... साप को मार डाला।”"
+      "source_quote": "When Saul came against David at the wilderness of Ziph",
+      "suggested_fix": "जब शाऊल जीफ के जंगल में दाऊद के विरुद्ध आया",
+      "translation_quote": "जब शाऊल जीप के जंगल में दाऊद के विरुद्ध आया"
     }
   ],
+  "finished_at": "2026-12-10T01:55:46+00:00",
   "id": "0e8dc20f9188e36625f981f3d2acecd4",
   "issue_id": "535e096a-7dbd-4c94-9d0b-76b121c8bed1",
   "language": "hin",
@@ -182,7 +189,7 @@
     }
   },
   "protected": false,
-  "quality_score": 88,
+  "quality_score": 94,
   "rejection_reason": "Audit the full candidate against the authoritative English and substantiate each finding",
   "review_attempts": 2,
   "review_model": "gpt-6-luna",
@@ -202,7 +209,7 @@
     "total_reserved_usd": 0.090183,
     "version": 1
   },
-  "status": "in_batch",
+  "status": "not_ready",
   "translation_attempts": 2,
   "translation_key": "8477e0ba0f9cc5c70e93b760448e10115fcc2a74f054ef0bca1a578b3e716f53",
   "translation_model_actual": "gpt-6-luna"

@@ -1,0 +1,38 @@
+{
+  "provenance": {
+    "model": "gpt-6-luna",
+    "request_id": "186b6c28-d024-4feb-9b43-d91731150e45",
+    "response_id": "chatcmpl-EtNK84O3Ty9nGDNulbvjz7wCcT1iA",
+    "usage": {
+      "completion_tokens": 594,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 512,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 2549,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 1446,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 3143
+    }
+  },
+  "received_at": "2026-12-10T01:55:53+00:00",
+  "result": {
+    "findings": [
+      {
+        "location": "第五节，倒数第二行",
+        "severity": "minor",
+        "source_quote": "Many others died for treasures",
+        "suggested_fix": "许多其他人为珍宝而死，",
+        "translation_quote": "许多人为珍宝而死，"
+      }
+    ],
+    "findings_complete": true,
+    "passed": true,
+    "score": 98
+  }
+}

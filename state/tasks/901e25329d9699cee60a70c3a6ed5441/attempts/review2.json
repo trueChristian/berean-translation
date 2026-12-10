@@ -1,0 +1,32 @@
+{
+  "received_at": "2026-12-10T01:56:11+00:00",
+  "response": {
+    "content": "{\"findings\":[{\"location\":\"Paragraph beginning «Они бросились в деревню…»\",\"severity\":\"minor\",\"source_quote\":\"“They were singing the same tune, but with Holy Ghost words.”\",\"suggested_fix\":\"Заменить «на слова о Святом Духе» на «на слова, вдохновлённые Святым Духом», чтобы передать смысл слов, исполненных под вдохновением Святого Духа, а не просто слов о Нём.\",\"translation_quote\":\"«Те пели ту же мелодию, но на слова о Святом Духе».\"}],\"findings_complete\":true,\"passed\":true,\"score\":98}",
+    "content_bytes": 693,
+    "content_evidence_truncated": false,
+    "content_sha256": "fed7da6f529b37ad6db9082a0ee36205beae7b6cf6d145aa29c00576daf09c6c",
+    "finish_reason": "stop",
+    "model": "gpt-6-luna",
+    "outcome": "structured_response",
+    "provider_failure": null,
+    "usage": {
+      "completion_tokens": 1040,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 879,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 8508,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 7405,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 9548
+    }
+  },
+  "review_attempts": 1,
+  "stage": "review2",
+  "translation_attempts": 2
+}

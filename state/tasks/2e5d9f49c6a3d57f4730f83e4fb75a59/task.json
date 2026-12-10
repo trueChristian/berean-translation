@@ -5,7 +5,6 @@
   "autonomous_recovery": false,
   "base_html_sha256": null,
   "base_metadata_sha256": null,
-  "batch": "9d7061e0cfa24266b0d161824177b6a1",
   "campaign": "auto-6d2c6dce4c5f91c1c06dcdf49200bf3063f29e1ff859831c1107407ad24eac27",
   "created_at": "2026-12-04T11:20:38+00:00",
   "events": [
@@ -68,32 +67,39 @@
         },
         "total_tokens": 4513
       }
+    },
+    {
+      "model": "gpt-6-luna",
+      "stage": "review2",
+      "usage": {
+        "completion_tokens": 649,
+        "completion_tokens_details": {
+          "accepted_prediction_tokens": 0,
+          "audio_tokens": 0,
+          "reasoning_tokens": 512,
+          "rejected_prediction_tokens": 0
+        },
+        "prompt_tokens": 3101,
+        "prompt_tokens_details": {
+          "audio_tokens": 0,
+          "cache_write_tokens": 1998,
+          "cached_tokens": 1100
+        },
+        "total_tokens": 3750
+      }
     }
   ],
   "failure_kind": "structured_response",
   "findings": [
     {
-      "location": "HTML, paragraph beginning “Mercies in rich abundance”",
-      "severity": "major",
-      "source_quote": "“covering with a cloak of charity the austerity and coldness of those who have not yet learned…”",
-      "suggested_fix": "Replace “ובהתכסות בגלימת הצדקה כלפי הקשיחות והקרירות של מי שטרם למדו” with “ונכסה בגלימת חסד את הקשיחות והקרירות של מי שטרם למדו” so the people’s coldness, rather than the speaker, is covered.",
-      "translation_quote": "“ובהתכסות בגלימת הצדקה כלפי הקשיחות והקרירות של מי שטרם למדו”"
-    },
-    {
-      "location": "HTML, first paragraph",
+      "location": "פסקה 1",
       "severity": "minor",
       "source_quote": "“adds grace to his profession of religion”",
-      "suggested_fix": "Replace “מוסיפה חן למקצוע אמונתו” with “מוסיפה חן להצהרת אמונתו” to convey religious profession rather than an occupation.",
-      "translation_quote": "“מוסיפה חן למקצוע אמונתו”"
-    },
-    {
-      "location": "HTML, second paragraph",
-      "severity": "minor",
-      "source_quote": "“through the self-denial he manifests”",
-      "suggested_fix": "Replace “בזכות ההכחשה העצמית שהוא מפגין” with “בזכות הוויתור העצמי שהוא מפגין” for the sense of self-denial.",
-      "translation_quote": "“בזכות ההכחשה העצמית שהוא מפגין”"
+      "suggested_fix": "החליפו את „הצהרת אמונתו הדתית” בניסוח שמשמר את המשמעות של הצהרת אמונה או עיסוק בדת, למשל „לאופן שבו הוא מצהיר על אמונתו הדתית”",
+      "translation_quote": "„ומוסיפה חן להצהרת אמונתו הדתית”"
     }
   ],
+  "finished_at": "2026-12-10T01:55:53+00:00",
   "id": "2e5d9f49c6a3d57f4730f83e4fb75a59",
   "issue_id": "52c67fc6-2d91-51a3-ae55-c8134ad2ed53",
   "language": "heb",
@@ -182,7 +188,7 @@
     }
   },
   "protected": false,
-  "quality_score": 93,
+  "quality_score": 98,
   "rejection_reason": "Audit the full candidate against the authoritative English and substantiate each finding",
   "review_attempts": 2,
   "review_model": "gpt-6-luna",
@@ -202,7 +208,7 @@
     "total_reserved_usd": 0.08672,
     "version": 1
   },
-  "status": "in_batch",
+  "status": "complete",
   "translation_attempts": 2,
   "translation_key": "7d1c48ec1df50d04469e2880072006147e26f1181314449517c21270d318fbf2",
   "translation_model_actual": "gpt-6-luna"

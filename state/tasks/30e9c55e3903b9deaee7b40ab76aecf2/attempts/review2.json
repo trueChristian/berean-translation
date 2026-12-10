@@ -1,0 +1,32 @@
+{
+  "received_at": "2026-12-10T01:55:53+00:00",
+  "response": {
+    "content": "{\"findings\":[{\"location\":\"Récit du procès, après la lecture de la sentence\",\"severity\":\"major\",\"source_quote\":\"After this had been done in the manner prescribed, he was burned to ashes as a heretic.\",\"suggested_fix\":\"Après que ces supplices eurent été exécutés comme prescrit, il fut réduit en cendres comme hérétique.\",\"translation_quote\":\"Après avoir subi ces supplices comme prescrit, il fut brûlé vif comme hérétique.\"}],\"findings_complete\":true,\"passed\":false,\"score\":94}",
+    "content_bytes": 492,
+    "content_evidence_truncated": false,
+    "content_sha256": "eb2640c7666742f9023554412242b6c22fb53e9a9859d070033381ea98123748",
+    "finish_reason": "stop",
+    "model": "gpt-6-luna",
+    "outcome": "structured_response",
+    "provider_failure": null,
+    "usage": {
+      "completion_tokens": 912,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 780,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 20340,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 19237,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 21252
+    }
+  },
+  "review_attempts": 1,
+  "stage": "review2",
+  "translation_attempts": 2
+}

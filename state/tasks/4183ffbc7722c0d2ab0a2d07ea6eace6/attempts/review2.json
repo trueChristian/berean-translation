@@ -1,0 +1,32 @@
+{
+  "received_at": "2026-12-10T01:55:55+00:00",
+  "response": {
+    "content": "{\"findings\":[{\"location\":\"Kates mors omvändelse, stycket som börjar ”Genom denna känslomässiga och fysiska tragedi”\",\"severity\":\"major\",\"source_quote\":\"“she believed God for forgiveness through the blood of Jesus Christ”\",\"suggested_fix\":\"Ändra till exempelvis: ”förlitade hon sig på att Gud skulle förlåta henne genom Jesu Kristi blod.”\",\"translation_quote\":\"“trodde hon att Gud skulle förlåta henne genom Jesu Kristi blod”\"}],\"findings_complete\":true,\"passed\":false,\"score\":94}",
+    "content_bytes": 506,
+    "content_evidence_truncated": false,
+    "content_sha256": "fcade7e327342b825ae92ac66ef1a223ac9bbb407b2a454c487f1b92b9c28b12",
+    "finish_reason": "stop",
+    "model": "gpt-6-luna",
+    "outcome": "structured_response",
+    "provider_failure": null,
+    "usage": {
+      "completion_tokens": 566,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 428,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 12686,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 11583,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 13252
+    }
+  },
+  "review_attempts": 2,
+  "stage": "review2",
+  "translation_attempts": 2
+}

@@ -1,0 +1,32 @@
+{
+  "received_at": "2026-12-10T01:56:04+00:00",
+  "response": {
+    "content": "{\"findings\":[{\"location\":\"HTML, paragraph beginning «Это убеждение проявлялось и в его проповедях», final quotation\",\"severity\":\"minor\",\"source_quote\":\"“tell him there is a nearer way to my heart than that.”\",\"suggested_fix\":\"«скажи ему, что есть путь к моему сердцу куда ближе этого»\",\"translation_quote\":\"«скажи ему, что есть путь к моему сердцу ближе этого»\"}],\"findings_complete\":true,\"passed\":true,\"score\":98}",
+    "content_bytes": 548,
+    "content_evidence_truncated": false,
+    "content_sha256": "3fddc10e099da22a2fcd6c08d99feac17fc96f42c9d16faf41dc8ea5aa697f46",
+    "finish_reason": "stop",
+    "model": "gpt-6-luna",
+    "outcome": "structured_response",
+    "provider_failure": null,
+    "usage": {
+      "completion_tokens": 634,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 512,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 4006,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 2903,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 4640
+    }
+  },
+  "review_attempts": 2,
+  "stage": "review2",
+  "translation_attempts": 2
+}

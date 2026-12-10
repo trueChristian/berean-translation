@@ -5,7 +5,6 @@
   "autonomous_recovery": false,
   "base_html_sha256": null,
   "base_metadata_sha256": null,
-  "batch": "9d7061e0cfa24266b0d161824177b6a1",
   "campaign": "auto-6d2c6dce4c5f91c1c06dcdf49200bf3063f29e1ff859831c1107407ad24eac27",
   "created_at": "2026-12-04T11:20:40+00:00",
   "events": [
@@ -68,32 +67,46 @@
         },
         "total_tokens": 9730
       }
+    },
+    {
+      "model": "gpt-6-luna",
+      "stage": "review2",
+      "usage": {
+        "completion_tokens": 1054,
+        "completion_tokens_details": {
+          "accepted_prediction_tokens": 0,
+          "audio_tokens": 0,
+          "reasoning_tokens": 873,
+          "rejected_prediction_tokens": 0
+        },
+        "prompt_tokens": 6657,
+        "prompt_tokens_details": {
+          "audio_tokens": 0,
+          "cache_write_tokens": 5554,
+          "cached_tokens": 1100
+        },
+        "total_tokens": 7711
+      }
     }
   ],
   "failure_kind": "structured_response",
   "findings": [
     {
-      "location": "Paragraph beginning “While walking around a garden one day”",
-      "severity": "major",
-      "source_quote": "“While walking around a garden one day, a child was asked why he thought a certain tree grew crooked.”",
-      "suggested_fix": "En dag när ett barn gick runt i en trädgård frågade någon barnet varför det trodde att ett visst träd växte snett.",
-      "translation_quote": "“En dag när en man gick runt i en trädgård frågade ett barn varför han trodde att ett visst träd växte snett.”"
+      "location": "Dikten ”Som kvisten”",
+      "severity": "minor",
+      "source_quote": "“We watched you tempt the hand of fate.”",
+      "suggested_fix": "Ändra till exempelvis ”Vi såg er utmana ödet.”",
+      "translation_quote": "”Vi såg er fresta ödets hand.”"
     },
     {
-      "location": "J.H. Hunter quotation, second paragraph",
+      "location": "Rubriken över dikten ”The Planter”",
       "severity": "minor",
-      "source_quote": "“Just some slighting remark”",
-      "suggested_fix": "“Bara någon nedlåtande kommentar”",
-      "translation_quote": "“Bara en förbigående kommentar”"
-    },
-    {
-      "location": "Final quotation",
-      "severity": "minor",
-      "source_quote": "“the soul of her little child”",
-      "suggested_fix": "“i sitt lilla barns själ”",
-      "translation_quote": "“i sin lilla barns själ”"
+      "source_quote": "<h2>The Planter</h2>",
+      "suggested_fix": "Översätt med en rubrik som betecknar personen, till exempel ”Såningsmannen” (eller ”Såningspersonen”).",
+      "translation_quote": "<h2>Sådden</h2>"
     }
   ],
+  "finished_at": "2026-12-10T01:56:28+00:00",
   "id": "f899ad4bec29ead3f6b3411d70f72d65",
   "issue_id": "58e5607a-c1e0-472f-9c84-1527f23cc887",
   "language": "swe",
@@ -182,7 +195,7 @@
     }
   },
   "protected": false,
-  "quality_score": 94,
+  "quality_score": 97,
   "rejection_reason": "Audit the full candidate against the authoritative English and substantiate each finding",
   "review_attempts": 2,
   "review_model": "gpt-6-luna",
@@ -202,7 +215,7 @@
     "total_reserved_usd": 0.088555,
     "version": 1
   },
-  "status": "in_batch",
+  "status": "complete",
   "translation_attempts": 2,
   "translation_key": "584f6d527420faa202b97a3006163d51d76c2e589a848bf23bf21bc350e1dde1",
   "translation_model_actual": "gpt-6-luna"

@@ -1,0 +1,32 @@
+{
+  "received_at": "2026-12-10T01:56:02+00:00",
+  "response": {
+    "content": "{\"findings\":[{\"location\":\"الفقرة الأولى\",\"severity\":\"minor\",\"source_quote\":\"“down on the hillside off of the Hudson River at Nyack”\",\"suggested_fix\":\"«على سفح التل قرب نهر هدسون في نياك»\",\"translation_quote\":\"«على سفح التل، بعيدًا عن نهر هدسون في نياك»\"}],\"findings_complete\":true,\"passed\":true,\"score\":98}",
+    "content_bytes": 386,
+    "content_evidence_truncated": false,
+    "content_sha256": "d27731572097e62295b902113001edf1be1a17278deabfd1c4cb6df727b790d4",
+    "finish_reason": "stop",
+    "model": "gpt-6-luna",
+    "outcome": "structured_response",
+    "provider_failure": null,
+    "usage": {
+      "completion_tokens": 1426,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 1308,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 8298,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 7195,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 9724
+    }
+  },
+  "review_attempts": 2,
+  "stage": "review2",
+  "translation_attempts": 2
+}

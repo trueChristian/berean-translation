@@ -5,7 +5,6 @@
   "autonomous_recovery": false,
   "base_html_sha256": null,
   "base_metadata_sha256": null,
-  "batch": "9d7061e0cfa24266b0d161824177b6a1",
   "campaign": "auto-6d2c6dce4c5f91c1c06dcdf49200bf3063f29e1ff859831c1107407ad24eac27",
   "created_at": "2026-12-04T11:20:40+00:00",
   "events": [
@@ -68,32 +67,31 @@
         },
         "total_tokens": 3918
       }
+    },
+    {
+      "model": "gpt-6-luna",
+      "stage": "review2",
+      "usage": {
+        "completion_tokens": 352,
+        "completion_tokens_details": {
+          "accepted_prediction_tokens": 0,
+          "audio_tokens": 0,
+          "reasoning_tokens": 320,
+          "rejected_prediction_tokens": 0
+        },
+        "prompt_tokens": 2860,
+        "prompt_tokens_details": {
+          "audio_tokens": 0,
+          "cache_write_tokens": 1757,
+          "cached_tokens": 1100
+        },
+        "total_tokens": 3212
+      }
     }
   ],
   "failure_kind": "structured_response",
-  "findings": [
-    {
-      "location": "Paragraph beginning «آراء متباينة…», ranch-size reference",
-      "severity": "major",
-      "source_quote": "“I live and work on a 10,000 acre ranch”",
-      "suggested_fix": "استبدل «مزرعة مساحتها 10,000 فدان» بـ«مزرعة مساحتها 10,000 أكر» للحفاظ على وحدة المساحة المذكورة في الأصل.",
-      "translation_quote": "«أعيش وأعمل في مزرعة مساحتها 10,000 فدان»"
-    },
-    {
-      "location": "Opening paragraph, description of the desired exchange",
-      "severity": "minor",
-      "source_quote": "“a free flow of edification, inspiration and burden from us to you, and you to us”",
-      "suggested_fix": "استبدل «والاهتمام» بتعبير ينقل معنى burden هنا، مثل «والأعباء الروحية»؛ فالمقصود مشاركة الأعباء، لا مجرد الاهتمام.",
-      "translation_quote": "«للبنيان والإلهام والاهتمام من جانبنا إليكم، ومن جانبكم إلينا»"
-    },
-    {
-      "location": "Paragraph beginning «آراء متباينة…», question about humility",
-      "severity": "minor",
-      "source_quote": "“Who decides if it is modest? If a person is humble and meek?”",
-      "suggested_fix": "احذف معنى «هل يكفي» وأبقِ السؤال قريبًا من الأصل، مثل: «إذا كان الشخص متواضعًا ووديعًا؟»",
-      "translation_quote": "«ومن يقرر إن كان اللباس محتشمًا؟ هل يكفي أن يكون الشخص متواضعًا ووديعًا؟»"
-    }
-  ],
+  "findings": [],
+  "finished_at": "2026-12-10T01:56:03+00:00",
   "id": "64abb0c455208cc1c50a49d2d3fdf795",
   "issue_id": "5506718d-515a-46be-9107-b916f8f90710",
   "language": "ara",
@@ -182,7 +180,7 @@
     }
   },
   "protected": false,
-  "quality_score": 91,
+  "quality_score": 98,
   "rejection_reason": "Audit the full candidate against the authoritative English and substantiate each finding",
   "review_attempts": 2,
   "review_model": "gpt-6-luna",
@@ -202,7 +200,7 @@
     "total_reserved_usd": 0.086485,
     "version": 1
   },
-  "status": "in_batch",
+  "status": "complete",
   "translation_attempts": 2,
   "translation_key": "f5186079b0ccf0637fb2713172db8797dcad6a870a535becdc6ac900cccd18da",
   "translation_model_actual": "gpt-6-luna"

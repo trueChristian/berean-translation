@@ -1,0 +1,32 @@
+{
+  "received_at": "2026-12-10T01:55:51+00:00",
+  "response": {
+    "content": "{\"findings\":[{\"location\":\"HTML, list under «Jeg mener Skriften gir tilstrekkelige grunner …» — Rom 13:14\",\"severity\":\"minor\",\"source_quote\":\"“make not provision for the flesh, to fulfil the lusts thereof.”\",\"suggested_fix\":\"«gi ikke kjødet rom, så dere følger dets lyster»\",\"translation_quote\":\"«sørg ikke for kjødet, så lystene ikke vekkes.»\"}],\"findings_complete\":true,\"passed\":true,\"score\":97}",
+    "content_bytes": 416,
+    "content_evidence_truncated": false,
+    "content_sha256": "8fa3ecae51bd392fe04e162c52bc1a7b09434f0837e578c0279470d3bfaa327a",
+    "finish_reason": "stop",
+    "model": "gpt-6-luna",
+    "outcome": "structured_response",
+    "provider_failure": null,
+    "usage": {
+      "completion_tokens": 837,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 708,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 11889,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 10786,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 12726
+    }
+  },
+  "review_attempts": 2,
+  "stage": "review2",
+  "translation_attempts": 2
+}

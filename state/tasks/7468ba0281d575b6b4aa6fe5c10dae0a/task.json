@@ -5,7 +5,6 @@
   "autonomous_recovery": false,
   "base_html_sha256": null,
   "base_metadata_sha256": null,
-  "batch": "9d7061e0cfa24266b0d161824177b6a1",
   "campaign": "auto-6d2c6dce4c5f91c1c06dcdf49200bf3063f29e1ff859831c1107407ad24eac27",
   "created_at": "2026-12-04T11:20:38+00:00",
   "events": [
@@ -68,25 +67,31 @@
         },
         "total_tokens": 4684
       }
+    },
+    {
+      "model": "gpt-6-luna",
+      "stage": "review2",
+      "usage": {
+        "completion_tokens": 477,
+        "completion_tokens_details": {
+          "accepted_prediction_tokens": 0,
+          "audio_tokens": 0,
+          "reasoning_tokens": 445,
+          "rejected_prediction_tokens": 0
+        },
+        "prompt_tokens": 3203,
+        "prompt_tokens_details": {
+          "audio_tokens": 0,
+          "cache_write_tokens": 2100,
+          "cached_tokens": 1100
+        },
+        "total_tokens": 3680
+      }
     }
   ],
   "failure_kind": "structured_response",
-  "findings": [
-    {
-      "location": "প্রথম অনুচ্ছেদ",
-      "severity": "major",
-      "source_quote": "“your vain and evil lies have made you unfit for my holy kingdom.”",
-      "suggested_fix": "“তোমাদের নিরর্থক ও মন্দ মিথ্যাগুলো তোমাদের আমার পবিত্র রাজ্যের অযোগ্য করেছে।”",
-      "translation_quote": "“তোমাদের মিথ্যা ও মন্দ প্রবণতা তোমাদের আমার পবিত্র রাজ্যের অযোগ্য করেছে।”"
-    },
-    {
-      "location": "দ্বিতীয় অনুচ্ছেদ",
-      "severity": "major",
-      "source_quote": "“looking to me, the author of your precious faith, for the recompense of reward that I have promised”",
-      "suggested_fix": "“আমি—তোমাদের মূল্যবান বিশ্বাসের রচয়িতা—যে পুরস্কারের প্রতিদানের প্রতিশ্রুতি দিয়েছি, তার জন্য আমার দিকে তাকিয়ে থেকেছ”",
-      "translation_quote": "“প্রতিদানের আশায় আমার দিকে তাকিয়ে থেকেছ—যে প্রতিদানের প্রতিশ্রুতি আমি দিয়েছি”"
-    }
-  ],
+  "findings": [],
+  "finished_at": "2026-12-10T01:56:06+00:00",
   "id": "7468ba0281d575b6b4aa6fe5c10dae0a",
   "issue_id": "52c67fc6-2d91-51a3-ae55-c8134ad2ed53",
   "language": "ben",
@@ -175,7 +180,7 @@
     }
   },
   "protected": false,
-  "quality_score": 92,
+  "quality_score": 99,
   "rejection_reason": "Audit the full candidate against the authoritative English and substantiate each finding",
   "review_attempts": 2,
   "review_model": "gpt-6-luna",
@@ -195,7 +200,7 @@
     "total_reserved_usd": 0.086613,
     "version": 1
   },
-  "status": "in_batch",
+  "status": "complete",
   "translation_attempts": 2,
   "translation_key": "60c5b2abb4642a254b1901d331b035c66d038cf3b5debb78dbe91a6221812496",
   "translation_model_actual": "gpt-6-luna"

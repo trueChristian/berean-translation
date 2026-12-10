@@ -1,0 +1,38 @@
+{
+  "provenance": {
+    "model": "gpt-6-luna",
+    "request_id": "be19a29a-9d11-4232-9a52-33b8bdc47c41",
+    "response_id": "chatcmpl-EtNK5gZ38MSmm1lKXXy17N5zRHtcr",
+    "usage": {
+      "completion_tokens": 959,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 862,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 4007,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 2904,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 4966
+    }
+  },
+  "received_at": "2026-12-10T01:55:51+00:00",
+  "result": {
+    "findings": [
+      {
+        "location": "الفقرة الرابعة",
+        "severity": "minor",
+        "source_quote": "Looking at the material on which he had to work",
+        "suggested_fix": "وإذا نظرنا إلى الأشخاص الذين كان عليه أن يعمل بينهم",
+        "translation_quote": "وإذا نظرنا إلى المادة التي كان عليه أن يعمل بها"
+      }
+    ],
+    "findings_complete": true,
+    "passed": true,
+    "score": 98
+  }
+}

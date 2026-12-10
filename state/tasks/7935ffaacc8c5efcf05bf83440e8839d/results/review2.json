@@ -1,0 +1,38 @@
+{
+  "provenance": {
+    "model": "gpt-6-luna",
+    "request_id": "cd68db0b-bfed-4d77-bc2e-23092baea981",
+    "response_id": "chatcmpl-EtNK40NLvg6ueahsqiqOdiyvFpmYy",
+    "usage": {
+      "completion_tokens": 930,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 817,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 20444,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 19341,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 21374
+    }
+  },
+  "received_at": "2026-12-10T01:56:08+00:00",
+  "result": {
+    "findings": [
+      {
+        "location": "Article, paragraph beginning “Efter att ha misslyckats med att övertyga…”",
+        "severity": "minor",
+        "source_quote": "These villages were located approximately seventy miles east of Strasbourg",
+        "suggested_fix": "Dessa byar låg omkring 110 kilometer öster om Strasbourg.",
+        "translation_quote": "Dessa byar låg omkring sjuttio miles öster om Strasbourg"
+      }
+    ],
+    "findings_complete": true,
+    "passed": true,
+    "score": 99
+  }
+}

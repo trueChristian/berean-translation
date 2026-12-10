@@ -1,0 +1,45 @@
+{
+  "provenance": {
+    "model": "gpt-6-luna",
+    "request_id": "593ecbf5-e156-4f93-a9c6-e6f702b66eec",
+    "response_id": "chatcmpl-EtNJTOpQMez2zTDX0cNU6GMPydSks",
+    "usage": {
+      "completion_tokens": 759,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 512,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 5093,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 3990,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 5852
+    }
+  },
+  "received_at": "2026-12-10T01:56:00+00:00",
+  "result": {
+    "findings": [
+      {
+        "location": "Opening paragraph",
+        "severity": "minor",
+        "source_quote": "“a free flow of edification, inspiration and burden from us to you, and you to us”",
+        "suggested_fix": "“आत्मिक उन्नति, प्रेरणा और मन के बोझ का मुक्त आदान-प्रदान हमसे आप तक और आपसे हम तक हो”",
+        "translation_quote": "“आत्मिक उन्नति, प्रेरणा और मन की बातों का मुक्त आदान-प्रदान हमसे आप तक और आपसे हम तक हो”"
+      },
+      {
+        "location": "Paragraph beginning “परमेश्वर हमारे दिन-कक्ष…”",
+        "severity": "minor",
+        "source_quote": "“the flesh that hinders the Bible studies we have started”",
+        "suggested_fix": "“हमने जो बाइबल-अध्ययन शुरू किए हैं उनमें बाधा डालने वाले पापी स्वभाव के विरुद्ध संघर्ष कर रहे हैं”",
+        "translation_quote": "“हमने जो बाइबल-अध्ययन शुरू किए हैं उनमें बाधा डालने वाले शरीर के विरुद्ध संघर्ष कर रहे हैं”"
+      }
+    ],
+    "findings_complete": true,
+    "passed": true,
+    "score": 98
+  }
+}

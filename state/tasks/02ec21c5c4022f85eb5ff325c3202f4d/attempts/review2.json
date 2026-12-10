@@ -1,0 +1,32 @@
+{
+  "received_at": "2026-12-10T01:55:44+00:00",
+  "response": {
+    "content": "{\"findings\":[{\"location\":\"HTML, الفقر، القائمة النقطية الثالثة\",\"severity\":\"major\",\"source_quote\":\"“she sent him back to keep his agreement”\",\"suggested_fix\":\"استبدل «أرسلته إليها» بـ «أعادته إلى بيت الجار ليفيَ باتفاقه».\",\"translation_quote\":\"«أرسلته إليها ليتمم الاتفاق الذي أبرمه»\"}],\"findings_complete\":true,\"passed\":false,\"score\":96}",
+    "content_bytes": 455,
+    "content_evidence_truncated": false,
+    "content_sha256": "99438cafbacf022ab241e2477ad4d920bfb0605bd44e7f90d8e0d659e9d54c13",
+    "finish_reason": "stop",
+    "model": "gpt-6-luna",
+    "outcome": "structured_response",
+    "provider_failure": null,
+    "usage": {
+      "completion_tokens": 880,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 761,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 11627,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 10524,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 12507
+    }
+  },
+  "review_attempts": 2,
+  "stage": "review2",
+  "translation_attempts": 2
+}

@@ -1,0 +1,32 @@
+{
+  "received_at": "2026-12-10T01:56:17+00:00",
+  "response": {
+    "content": "{\"findings\":[{\"location\":\"Second item in the numbered list\",\"severity\":\"major\",\"source_quote\":\"“God swept into the meeting, and all fell on their faces in repentance.”\",\"suggested_fix\":\"“God het kragtig in die byeenkoms ingekom, en almal het op hulle gesigte geval in bekering.”\",\"translation_quote\":\"“God het die byeenkoms oorweldig, en almal het op hulle gesigte geval in bekering.”\"},{\"location\":\"Heading before the paragraph about morning reading and prayer\",\"severity\":\"minor\",\"source_quote\":\"FAMILY DEVOTIONS\",\"suggested_fix\":\"GESINSGEBED\",\"translation_quote\":\"GESINSVERERING\"}],\"findings_complete\":true,\"passed\":false,\"score\":93}",
+    "content_bytes": 648,
+    "content_evidence_truncated": false,
+    "content_sha256": "7974e6f20ca92777e3ecaf62185c7be8c34b2b527833c48c077e7515082419e8",
+    "finish_reason": "stop",
+    "model": "gpt-6-luna",
+    "outcome": "structured_response",
+    "provider_failure": null,
+    "usage": {
+      "completion_tokens": 909,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 734,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 12193,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 11090,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 13102
+    }
+  },
+  "review_attempts": 2,
+  "stage": "review2",
+  "translation_attempts": 2
+}

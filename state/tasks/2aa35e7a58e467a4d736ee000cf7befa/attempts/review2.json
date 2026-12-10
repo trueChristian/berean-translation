@@ -1,0 +1,32 @@
+{
+  "received_at": "2026-12-10T01:55:52+00:00",
+  "response": {
+    "content": "{\"findings\":[{\"location\":\"HTML, सूची में यरूशलेम की दीवारों के प्रतिनिधित्व वाला चौथा बिंदु\",\"severity\":\"minor\",\"source_quote\":\"They spoke of His majesty to heathen nations for centuries before the captivity.\",\"suggested_fix\":\"“अन्यजाति जातियों” को “अन्यजातियों” करें।\",\"translation_quote\":\"बंधुआई से पहले सदियों तक उन्होंने अन्यजाति जातियों के सामने उसकी महिमा का बखान किया।\"},{\"location\":\"HTML, “उसे हमेशा कुछ लोग मिल ही जाते हैं” वाला अनुच्छेद\",\"severity\":\"minor\",\"source_quote\":\"There has never been a time when He had no one anywhere to be jealous for His cause.\",\"suggested_fix\":\"“उसकी बात के लिए जलन रखने वाला” को “उसके कार्य के लिए उत्साह रखने वाला” करें।\",\"translation_quote\":\"ऐसा कभी नहीं हुआ कि कहीं भी कोई उसकी बात के लिए जलन रखने वाला न हो।\"}],\"findings_complete\":true,\"passed\":true,\"score\":97}",
+    "content_bytes": 1427,
+    "content_evidence_truncated": false,
+    "content_sha256": "b80d11ceba7d2bd36e65ec96cf1d0dd9499d34f783111d93b57d6a331ee71fd9",
+    "finish_reason": "stop",
+    "model": "gpt-6-luna",
+    "outcome": "structured_response",
+    "provider_failure": null,
+    "usage": {
+      "completion_tokens": 915,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 676,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 8103,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 7000,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 9018
+    }
+  },
+  "review_attempts": 2,
+  "stage": "review2",
+  "translation_attempts": 2
+}

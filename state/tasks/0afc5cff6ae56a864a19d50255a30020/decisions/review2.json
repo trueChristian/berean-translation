@@ -1,0 +1,14 @@
+{
+  "findings": [
+    {
+      "location": "ציטוט הפתיחה",
+      "severity": "major",
+      "source_quote": "“...in meekness instructing those that oppose themselves;”",
+      "suggested_fix": "החליפו את ״המתנגדים לו״ ב״המתנגדים לעצמם״ כדי לשמר את מושא ההתנגדות שבנוסח המקור.",
+      "translation_quote": "״...ולהדריך בענווה את המתנגדים לו;״"
+    }
+  ],
+  "outcome": "quality_rejection",
+  "reason": null,
+  "stage": "review2"
+}

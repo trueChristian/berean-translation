@@ -1,0 +1,45 @@
+{
+  "provenance": {
+    "model": "gpt-6-luna",
+    "request_id": "7ceed239-8b55-479b-a040-b995b963312e",
+    "response_id": "chatcmpl-EtNJqfuJZbgt23vsk7F8JX3C4ZJk0",
+    "usage": {
+      "completion_tokens": 1255,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 918,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 21556,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 20453,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 22811
+    }
+  },
+  "received_at": "2026-12-10T01:56:03+00:00",
+  "result": {
+    "findings": [
+      {
+        "location": "초반부, 마이클이 수도원을 떠난 뒤의 기쁨을 회상하는 문단",
+        "severity": "major",
+        "source_quote": "His position had been rich, safe, and powerful, but was void of the joy that now filled his very being.",
+        "suggested_fix": "그의 지위는 부유하고 안전하며 권세가 있었지만, 이제 그의 온 존재를 채우는 기쁨은 그 지위에는 없었다.",
+        "translation_quote": "그의 지위는 부유하고 안전하며 권세가 있었지만, 이제 그의 온 존재를 채우는 기쁨은 없었다."
+      },
+      {
+        "location": "재판 기록, 첫 문단",
+        "severity": "major",
+        "source_quote": "After a long trial on the day of his departure from this world, the articles being many, Michael Sattler requested that they would be read to him again and that he should have another hearing.",
+        "suggested_fix": "세상을 떠나는 날 긴 재판이 진행되었고 혐의가 많았다. 마이클 새틀러는 혐의를 다시 읽어 주고 자신에게 한 차례 더 발언 기회를 달라고 요청했다.",
+        "translation_quote": "세상을 떠나기 전날 긴 재판이 진행되었고 혐의가 많았다. 마이클 새틀러는 혐의를 다시 읽어 주고 자신에게 한 차례 더 발언 기회를 달라고 요청했다."
+      }
+    ],
+    "findings_complete": true,
+    "passed": false,
+    "score": 92
+  }
+}

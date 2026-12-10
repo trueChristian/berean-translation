@@ -1,0 +1,21 @@
+{
+  "findings": [
+    {
+      "location": "Final paragraph",
+      "severity": "minor",
+      "source_quote": "“he got up on it and they parted.”",
+      "suggested_fix": "«ανέβηκε πάνω του και τότε ο κόσμος παραμέρισε»",
+      "translation_quote": "«κι εκείνος ανέβηκε και αποχαιρέτησε τον κόσμο»"
+    },
+    {
+      "location": "Paragraph beginning “As time went on”",
+      "severity": "minor",
+      "source_quote": "“But his eyes are just as bright as could be.”",
+      "suggested_fix": "«Όμως τα μάτια του ήταν εξαιρετικά λαμπερά»",
+      "translation_quote": "«Όμως τα μάτια του ήταν πεντακάθαρα»"
+    }
+  ],
+  "outcome": "quality_pass",
+  "reason": null,
+  "stage": "review2"
+}

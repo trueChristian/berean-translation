@@ -1,0 +1,45 @@
+{
+  "provenance": {
+    "model": "gpt-6-luna",
+    "request_id": "0b18d223-116b-4cf9-8a4e-80ced3c3d8f3",
+    "response_id": "chatcmpl-EtNKVlFeFWmdlDn1r5QP4AQ5U8PLQ",
+    "usage": {
+      "completion_tokens": 805,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 608,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 20204,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 19101,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 21009
+    }
+  },
+  "received_at": "2026-12-10T01:56:16+00:00",
+  "result": {
+    "findings": [
+      {
+        "location": "Brief, nummerierter Punkt 14",
+        "severity": "major",
+        "source_quote": "“Those who are spiritual are Christ’s; those who are carnal belong to death and to the wrath of God.”",
+        "suggested_fix": "„Die Geistlichgesinnten gehören Christus; die Fleischlichen gehören dem Tod und dem Zorn Gottes.“",
+        "translation_quote": "„Die Geistlichen gehören Christus; die Fleischlichen gehören dem Tod und dem Zorn Gottes.“"
+      },
+      {
+        "location": "Prozessantworten, dritte Antwort zur Taufe",
+        "severity": "major",
+        "source_quote": "“the answer of a good conscience toward God”",
+        "suggested_fix": "„sondern als Antwort eines guten Gewissens an Gott“",
+        "translation_quote": "„sondern als Bitte an Gott um ein gutes Gewissen“"
+      }
+    ],
+    "findings_complete": true,
+    "passed": false,
+    "score": 92
+  }
+}

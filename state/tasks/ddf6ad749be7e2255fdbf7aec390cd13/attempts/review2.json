@@ -1,0 +1,32 @@
+{
+  "received_at": "2026-12-10T01:56:22+00:00",
+  "response": {
+    "content": "{\"findings\":[{\"location\":\"HTML paragraph beginning “Interrupting her prayer”\",\"severity\":\"minor\",\"source_quote\":\"“Her escorts, two soldiers, stood at attention at the door.”\",\"suggested_fix\":\"“Haar begeleiers, twee soldate, het by die deur op aandag gestaan.”\",\"translation_quote\":\"“Haar begeleiers, twee soldate, het aandag gegee by die deur.”\"},{\"location\":\"Subtitle\",\"severity\":\"minor\",\"source_quote\":\"“from Catholicism, to Evangelicalism, to a follower of Jesus”\",\"suggested_fix\":\"“Die verhaal van Michael Sattler se reis van die Katolisisme, deur die evangelikalisme, tot ’n volgeling van Jesus”\",\"translation_quote\":\"“Die verhaal van Michael Sattler se reis van die Katolisisme, deur die Evangelicalisme, tot ’n volgeling van Jesus”\"}],\"findings_complete\":true,\"passed\":true,\"score\":98}",
+    "content_bytes": 824,
+    "content_evidence_truncated": false,
+    "content_sha256": "fae64f55a6f5d3dd28336b3b11e015e2de2f5f1655726477b95b246398599019",
+    "finish_reason": "stop",
+    "model": "gpt-6-luna",
+    "outcome": "structured_response",
+    "provider_failure": null,
+    "usage": {
+      "completion_tokens": 1329,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 1100,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 20926,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 19823,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 22255
+    }
+  },
+  "review_attempts": 2,
+  "stage": "review2",
+  "translation_attempts": 2
+}

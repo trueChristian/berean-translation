@@ -1,0 +1,32 @@
+{
+  "received_at": "2026-12-10T01:56:00+00:00",
+  "response": {
+    "content": "{\"findings\":[{\"location\":\"첫 번째 섹션, 테이프 앨범 제목\",\"severity\":\"minor\",\"source_quote\":\"“The Fulfilled Christian Life”\",\"suggested_fix\":\"《충만한 그리스도인의 삶》\",\"translation_quote\":\"《성숙한 그리스도인의 삶》\"},{\"location\":\"두 번째 섹션, 젊은 부부에 관한 문장\",\"severity\":\"minor\",\"source_quote\":\"“the only plain church people in Australia”\",\"suggested_fix\":\"“호주에서 자신들만이 소박한 교회 공동체에 속한 사람이라고 생각했던”\",\"translation_quote\":\"“호주에서 자신들만이 평이한 교회 전통을 따르는 사람이라고 생각했던”\"}],\"findings_complete\":true,\"passed\":true,\"score\":97}",
+    "content_bytes": 702,
+    "content_evidence_truncated": false,
+    "content_sha256": "4a0d6c38ac1109908b89c84c144fa629ce2721152811302693b74a4953f2350f",
+    "finish_reason": "stop",
+    "model": "gpt-6-luna",
+    "outcome": "structured_response",
+    "provider_failure": null,
+    "usage": {
+      "completion_tokens": 810,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 621,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 7196,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 6093,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 8006
+    }
+  },
+  "review_attempts": 2,
+  "stage": "review2",
+  "translation_attempts": 2
+}

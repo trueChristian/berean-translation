@@ -1,0 +1,32 @@
+{
+  "received_at": "2026-12-10T01:56:26+00:00",
+  "response": {
+    "content": "{\"findings\":[{\"location\":\"Absatz 21\",\"severity\":\"major\",\"source_quote\":\"“Tony was working in the dispensary”\",\"suggested_fix\":\"„Tony arbeitete in der Krankenstation“\",\"translation_quote\":\"„Tony arbeitete in der Ausgabestelle“\"}],\"findings_complete\":true,\"passed\":false,\"score\":94}",
+    "content_bytes": 292,
+    "content_evidence_truncated": false,
+    "content_sha256": "713571a5610e401bbcf339991534e5571068fecfa5577971f6f48df13c036633",
+    "finish_reason": "stop",
+    "model": "gpt-6-luna",
+    "outcome": "structured_response",
+    "provider_failure": null,
+    "usage": {
+      "completion_tokens": 889,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 797,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 8336,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 7233,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 9225
+    }
+  },
+  "review_attempts": 2,
+  "stage": "review2",
+  "translation_attempts": 2
+}

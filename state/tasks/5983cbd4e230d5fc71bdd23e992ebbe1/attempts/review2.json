@@ -1,0 +1,32 @@
+{
+  "received_at": "2026-12-10T01:56:00+00:00",
+  "response": {
+    "content": "{\"findings\":[{\"location\":\"Primo paragrafo, citazione della prefazione\",\"severity\":\"major\",\"source_quote\":\"“weariness can only overtake if too much is read without quiet meditation”\",\"suggested_fix\":\"Sostituire «la stanchezza può sopraggiungere solo se si legge troppo senza una meditazione tranquilla» con «la stanchezza può sopraggiungere se si legge troppo senza una meditazione tranquilla» oppure «la stanchezza sopraggiunge soltanto quando si legge troppo senza una meditazione tranquilla».\",\"translation_quote\":\"«la stanchezza può sopraggiungere solo se si legge troppo senza una meditazione tranquilla»\"}],\"findings_complete\":true,\"passed\":true,\"score\":96}",
+    "content_bytes": 677,
+    "content_evidence_truncated": false,
+    "content_sha256": "82804eef36c623b374917e1442f65ab6ed7565ef67c4845b4237d435b611fbd7",
+    "finish_reason": "stop",
+    "model": "gpt-6-luna",
+    "outcome": "structured_response",
+    "provider_failure": null,
+    "usage": {
+      "completion_tokens": 167,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 0,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 3773,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 2670,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 3940
+    }
+  },
+  "review_attempts": 2,
+  "stage": "review2",
+  "translation_attempts": 2
+}

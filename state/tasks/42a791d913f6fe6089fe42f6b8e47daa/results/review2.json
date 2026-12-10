@@ -1,0 +1,38 @@
+{
+  "provenance": {
+    "model": "gpt-6-luna",
+    "request_id": "b8e686a7-aa8d-4588-8f50-babda717eede",
+    "response_id": "chatcmpl-EtNKLVZOEJEMcBYuYtF25opOzzoSy",
+    "usage": {
+      "completion_tokens": 545,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 422,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 3050,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 1947,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 3595
+    }
+  },
+  "received_at": "2026-12-10T01:55:55+00:00",
+  "result": {
+    "findings": [
+      {
+        "location": "HTML, paragraph 9",
+        "severity": "minor",
+        "source_quote": "“by telling disloyalists to sit down quickly and write four score”",
+        "suggested_fix": "Replace „Abtrünnigen“ with „Untreuen“ to avoid implying apostasy where the source says disloyalists.",
+        "translation_quote": "„indem sie Abtrünnigen sagen, sie sollten sich schnell hinsetzen und achtzig schreiben“"
+      }
+    ],
+    "findings_complete": true,
+    "passed": true,
+    "score": 98
+  }
+}

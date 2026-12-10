@@ -1,0 +1,38 @@
+{
+  "provenance": {
+    "model": "gpt-6-luna",
+    "request_id": "bac86723-01ae-4abc-9f8b-3ecb150fca8c",
+    "response_id": "chatcmpl-EtNJTxJqyFHAQhZM4T728A0UoU0y2",
+    "usage": {
+      "completion_tokens": 887,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 713,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 4911,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 3808,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 5798
+    }
+  },
+  "received_at": "2026-12-10T01:56:29+00:00",
+  "result": {
+    "findings": [
+      {
+        "location": "आत्म-संयम अनुच्छेद, नीतिवचन 25:28 उद्धरण",
+        "severity": "major",
+        "source_quote": "“He that hath no rule over his own spirit is like a city that is broken down, and without walls.”",
+        "suggested_fix": "“जो अपनी आत्मा पर काबू नहीं रखता, वह उस नगर के समान है जिसकी शहरपनाह ढा दी गई हो और जिसकी शहरपनाह न हो।”",
+        "translation_quote": "“जो अपने मन पर काबू नहीं रखता, वह उस नगर के समान है जिसकी शहरपनाह ढा दी गई हो और जिसकी शहरपनाह न हो।”"
+      }
+    ],
+    "findings_complete": true,
+    "passed": false,
+    "score": 93
+  }
+}

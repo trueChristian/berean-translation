@@ -5,7 +5,6 @@
   "autonomous_recovery": false,
   "base_html_sha256": null,
   "base_metadata_sha256": null,
-  "batch": "9d7061e0cfa24266b0d161824177b6a1",
   "campaign": "auto-6d2c6dce4c5f91c1c06dcdf49200bf3063f29e1ff859831c1107407ad24eac27",
   "created_at": "2026-12-04T11:20:39+00:00",
   "events": [
@@ -48,18 +47,39 @@
         },
         "total_tokens": 8505
       }
+    },
+    {
+      "model": "gpt-6-luna",
+      "stage": "review2",
+      "usage": {
+        "completion_tokens": 728,
+        "completion_tokens_details": {
+          "accepted_prediction_tokens": 0,
+          "audio_tokens": 0,
+          "reasoning_tokens": 623,
+          "rejected_prediction_tokens": 0
+        },
+        "prompt_tokens": 5807,
+        "prompt_tokens_details": {
+          "audio_tokens": 0,
+          "cache_write_tokens": 4704,
+          "cached_tokens": 1100
+        },
+        "total_tokens": 6535
+      }
     }
   ],
   "failure_kind": "structured_response",
   "findings": [
     {
-      "location": "HTML/metadata contract",
-      "severity": "critical",
-      "source_quote": "",
-      "suggested_fix": "HTML structure, IDs, links, or immutable attributes changed; first difference at signature[27]: source /article[1]/p[8]/em[1] ('start', 'em', ()); translation /article[1]/p[8] ('end', 'p')",
-      "translation_quote": ""
+      "location": "پانچواں پیراگراف، زبور 27:1 کا اقتباس",
+      "severity": "minor",
+      "source_quote": "The LORD is the strength of my life",
+      "suggested_fix": "خداوند میری زندگی کی قوت ہے",
+      "translation_quote": "خداوند میری زندگی کا قلعہ ہے"
     }
   ],
+  "finished_at": "2026-12-10T01:56:24+00:00",
   "id": "e602f28cda2260f5ebc9af5adcb86c3c",
   "issue_id": "535e096a-7dbd-4c94-9d0b-76b121c8bed1",
   "language": "urd",
@@ -148,9 +168,11 @@
     }
   },
   "protected": false,
+  "quality_score": 98,
   "rejection_reason": "Audit the full candidate against the authoritative English and substantiate each finding",
   "review_attempts": 1,
   "review_model": "gpt-6-luna",
+  "review_model_actual": "gpt-6-luna",
   "source_snapshot": "state/sources/e1aa48114178127893989d4aaa3ee616a859937b962200617304ce8cdb5e02d3.json",
   "stage": "review2",
   "stage_budget": {
@@ -166,7 +188,7 @@
     "total_reserved_usd": 0.08816,
     "version": 1
   },
-  "status": "in_batch",
+  "status": "complete",
   "translation_attempts": 2,
   "translation_key": "b19f6d80c8df7cc8dd97088809f5cbd43d1f806af11311db9446d06dd1a6c31a",
   "translation_model_actual": "gpt-6-luna"

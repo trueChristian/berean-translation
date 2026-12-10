@@ -1,0 +1,32 @@
+{
+  "received_at": "2026-12-10T01:56:10+00:00",
+  "response": {
+    "content": "{\"findings\":[{\"location\":\"HTML paragraph 3\",\"severity\":\"minor\",\"source_quote\":\"A rough manner obliterates the obligation conferred\",\"suggested_fix\":\"کھردرا برتاؤ اس احسان کا احساس مٹا دیتا ہے\",\"translation_quote\":\"کھردرا برتاؤ کی گئی مہربانی کی قدر مٹا دیتا ہے\"},{\"location\":\"HTML paragraph 6\",\"severity\":\"minor\",\"source_quote\":\"What a world of misery is suggested by that last remark!\",\"suggested_fix\":\"اس آخری بات سے مصیبتوں کے ایک پورے جہان کا کیا نقشہ ابھرتا ہے!\",\"translation_quote\":\"اس آخری بات سے کتنی دنیا بھر کی تکلیف کا تصور ابھرتا ہے!\"}],\"findings_complete\":true,\"passed\":true,\"score\":96}",
+    "content_bytes": 761,
+    "content_evidence_truncated": false,
+    "content_sha256": "5cc0791f751c7bb73f58c11b229d5bbd93315005539e942f5444648783e9733a",
+    "finish_reason": "stop",
+    "model": "gpt-6-luna",
+    "outcome": "structured_response",
+    "provider_failure": null,
+    "usage": {
+      "completion_tokens": 893,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 707,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 3190,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 2087,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 4083
+    }
+  },
+  "review_attempts": 2,
+  "stage": "review2",
+  "translation_attempts": 2
+}

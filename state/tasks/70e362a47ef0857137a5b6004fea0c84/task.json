@@ -5,7 +5,6 @@
   "autonomous_recovery": false,
   "base_html_sha256": null,
   "base_metadata_sha256": null,
-  "batch": "9d7061e0cfa24266b0d161824177b6a1",
   "campaign": "auto-6d2c6dce4c5f91c1c06dcdf49200bf3063f29e1ff859831c1107407ad24eac27",
   "created_at": "2026-12-04T11:20:38+00:00",
   "events": [
@@ -68,18 +67,40 @@
         },
         "total_tokens": 7884
       }
+    },
+    {
+      "model": "gpt-6-luna",
+      "stage": "review2",
+      "usage": {
+        "completion_tokens": 892,
+        "completion_tokens_details": {
+          "accepted_prediction_tokens": 0,
+          "audio_tokens": 0,
+          "reasoning_tokens": 702,
+          "rejected_prediction_tokens": 0
+        },
+        "prompt_tokens": 5606,
+        "prompt_tokens_details": {
+          "audio_tokens": 0,
+          "cache_write_tokens": 4503,
+          "cached_tokens": 1100
+        },
+        "total_tokens": 6498
+      }
     }
   ],
-  "failure_kind": "structured_response",
+  "failure": "Final review failed; a recovery continuation must pass admission",
+  "failure_kind": "quality_rejection",
   "findings": [
     {
-      "location": "Paragraph 7, final sentence",
+      "location": "Paragraf 8, 10, dan 11",
       "severity": "major",
-      "source_quote": "since “herein is God glorified, that you bear much fruit.”",
-      "suggested_fix": "sebab “dalam hal inilah Allah dipermuliakan, yaitu jika kamu berbuah banyak.”",
-      "translation_quote": "sebab “dalam hal inilah Bapa-Ku dipermuliakan, yaitu jika kamu berbuah banyak.”"
+      "source_quote": "“My Father is the husbandman.” / “The Husbandman has rooted up every plant” / “The successful farmer carefully removes...”",
+      "suggested_fix": "Gunakan istilah yang jelas merujuk kepada penggarap ladang, misalnya “Bapa-Ku adalah penggarapnya” dan “Sang Penggarap telah mencabut setiap tanaman…”. Pada paragraf 11, pertahankan “Petani yang berhasil” untuk “farmer”.",
+      "translation_quote": "“Bapa-Ku adalah pengusahanya.” / “Sang Pengusaha telah mencabut setiap tanaman…” / “Petani yang berhasil…”"
     }
   ],
+  "finished_at": "2026-12-10T01:56:06+00:00",
   "id": "70e362a47ef0857137a5b6004fea0c84",
   "issue_id": "52c67fc6-2d91-51a3-ae55-c8134ad2ed53",
   "language": "ind",
@@ -168,7 +189,7 @@
     }
   },
   "protected": false,
-  "quality_score": 93,
+  "quality_score": 92,
   "rejection_reason": "Audit the full candidate against the authoritative English and substantiate each finding",
   "review_attempts": 2,
   "review_model": "gpt-6-luna",
@@ -188,7 +209,7 @@
     "total_reserved_usd": 0.0883,
     "version": 1
   },
-  "status": "in_batch",
+  "status": "not_ready",
   "translation_attempts": 2,
   "translation_key": "49470c63658385b17c426bcf895145789de38b728349677f08ade1c5bf5b0dd6",
   "translation_model_actual": "gpt-6-luna"

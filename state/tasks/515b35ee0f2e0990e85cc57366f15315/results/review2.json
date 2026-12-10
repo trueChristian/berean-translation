@@ -1,0 +1,38 @@
+{
+  "provenance": {
+    "model": "gpt-6-luna",
+    "request_id": "173c1ecf-fa30-44ed-b082-eabecd3a4b4a",
+    "response_id": "chatcmpl-EtNJi1LBVcvVDL5U2vd7a2gsD5N9a",
+    "usage": {
+      "completion_tokens": 696,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 564,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 4009,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 2906,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 4705
+    }
+  },
+  "received_at": "2026-12-10T01:55:57+00:00",
+  "result": {
+    "findings": [
+      {
+        "location": "तीसरा अनुच्छेद, उद्धृत अंश",
+        "severity": "minor",
+        "source_quote": "We could take up everything there is about Christ as doctrine, as teaching",
+        "suggested_fix": "हम मसीह के बारे में जो कुछ भी है, उसे सिद्धांत और शिक्षा के रूप में ग्रहण कर सकते हैं",
+        "translation_quote": "हम मसीह के बारे में जो कुछ भी है, उसे सिद्धांत और शिक्षा के रूप में अपना सकते हैं"
+      }
+    ],
+    "findings_complete": true,
+    "passed": true,
+    "score": 97
+  }
+}

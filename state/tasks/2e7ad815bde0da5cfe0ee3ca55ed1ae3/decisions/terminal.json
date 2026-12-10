@@ -1,0 +1,21 @@
+{
+  "findings": [
+    {
+      "location": "Paragraph 5",
+      "severity": "minor",
+      "source_quote": "“things went just so far and then came to an ignominious and tragic impasse”",
+      "suggested_fix": "Överväg: ”allt fortskred bara så långt innan det slutade i ett vanhedrande och tragiskt dödläge”",
+      "translation_quote": "“allt gick bra en bit innan det slutade i ett vanhedrande och tragiskt dödläge”"
+    },
+    {
+      "location": "Paragraph 10",
+      "severity": "minor",
+      "source_quote": "“until all heat and hurry have been subjected to the judgment of the Holy Spirit”",
+      "suggested_fix": "Överväg ”underställts den helige Andes dom” eller ”bedömning” för att återge ”judgment” tydligare.",
+      "translation_quote": "“tills all hetta och brådska har underställts den helige Andes prövning”"
+    }
+  ],
+  "outcome": "complete",
+  "reason": null,
+  "stage": "terminal"
+}

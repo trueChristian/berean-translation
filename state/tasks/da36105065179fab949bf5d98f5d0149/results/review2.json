@@ -1,0 +1,38 @@
+{
+  "provenance": {
+    "model": "gpt-6-luna",
+    "request_id": "a4dc811a-a196-4adb-a45d-147c58e327d9",
+    "response_id": "chatcmpl-EtNJpV8o404rtqtSd65KndtWJwL89",
+    "usage": {
+      "completion_tokens": 645,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 512,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 4741,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 3638,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 5386
+    }
+  },
+  "received_at": "2026-12-10T01:56:22+00:00",
+  "result": {
+    "findings": [
+      {
+        "location": "Final letter, second paragraph",
+        "severity": "minor",
+        "source_quote": "“that we might manifest His sweet will in front of the congregation we presently serve.”",
+        "suggested_fix": "Replace „seinen lieblichen Willen vor der Gemeinde kundtun können“ with „seinen lieblichen Willen vor der Gemeinde sichtbar werden lassen können“ to convey demonstrating it through their lives rather than announcing it.",
+        "translation_quote": "„damit wir seinen lieblichen Willen vor der Gemeinde kundtun können“"
+      }
+    ],
+    "findings_complete": true,
+    "passed": true,
+    "score": 98
+  }
+}

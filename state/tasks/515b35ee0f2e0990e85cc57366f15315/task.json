@@ -5,7 +5,6 @@
   "autonomous_recovery": false,
   "base_html_sha256": null,
   "base_metadata_sha256": null,
-  "batch": "9d7061e0cfa24266b0d161824177b6a1",
   "campaign": "auto-6d2c6dce4c5f91c1c06dcdf49200bf3063f29e1ff859831c1107407ad24eac27",
   "created_at": "2026-12-04T11:20:39+00:00",
   "events": [
@@ -68,18 +67,39 @@
         },
         "total_tokens": 5469
       }
+    },
+    {
+      "model": "gpt-6-luna",
+      "stage": "review2",
+      "usage": {
+        "completion_tokens": 696,
+        "completion_tokens_details": {
+          "accepted_prediction_tokens": 0,
+          "audio_tokens": 0,
+          "reasoning_tokens": 564,
+          "rejected_prediction_tokens": 0
+        },
+        "prompt_tokens": 4009,
+        "prompt_tokens_details": {
+          "audio_tokens": 0,
+          "cache_write_tokens": 2906,
+          "cached_tokens": 1100
+        },
+        "total_tokens": 4705
+      }
     }
   ],
   "failure_kind": "structured_response",
   "findings": [
     {
-      "location": "HTML, paragraph 4, quotation beginning “A foundational truth…”",
-      "severity": "major",
-      "source_quote": "If you attain your best, you have not commenced Christ.",
-      "suggested_fix": "यदि आप अपनी सर्वोत्तम अवस्था तक पहुँच जाएँ, तब भी आपने मसीह के मार्ग पर चलना शुरू ही नहीं किया है।",
-      "translation_quote": "यदि आप अपनी सर्वोत्तम अवस्था तक पहुँच जाएँ, तब भी आपने मसीह को जानना शुरू नहीं किया है।"
+      "location": "तीसरा अनुच्छेद, उद्धृत अंश",
+      "severity": "minor",
+      "source_quote": "We could take up everything there is about Christ as doctrine, as teaching",
+      "suggested_fix": "हम मसीह के बारे में जो कुछ भी है, उसे सिद्धांत और शिक्षा के रूप में ग्रहण कर सकते हैं",
+      "translation_quote": "हम मसीह के बारे में जो कुछ भी है, उसे सिद्धांत और शिक्षा के रूप में अपना सकते हैं"
     }
   ],
+  "finished_at": "2026-12-10T01:55:57+00:00",
   "id": "515b35ee0f2e0990e85cc57366f15315",
   "issue_id": "53fc67f3-b7cd-4f33-a6d7-1e506a2154b0",
   "language": "hin",
@@ -168,7 +188,7 @@
     }
   },
   "protected": false,
-  "quality_score": 94,
+  "quality_score": 97,
   "rejection_reason": "Audit the full candidate against the authoritative English and substantiate each finding",
   "review_attempts": 2,
   "review_model": "gpt-6-luna",
@@ -188,7 +208,7 @@
     "total_reserved_usd": 0.087143,
     "version": 1
   },
-  "status": "in_batch",
+  "status": "complete",
   "translation_attempts": 2,
   "translation_key": "f585602076a22c43dada44ec4e4a04c6667580fb59fceb8c7fc7b4c0f7086da0",
   "translation_model_actual": "gpt-6-luna"

@@ -1,0 +1,45 @@
+{
+  "provenance": {
+    "model": "gpt-6-luna",
+    "request_id": "6b90bafb-9a6f-409e-a0c7-dd997bbcce29",
+    "response_id": "chatcmpl-EtNJTDYTAOPxxKsbzXAyHN0sVWLPo",
+    "usage": {
+      "completion_tokens": 684,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 512,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 8080,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 6977,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 8764
+    }
+  },
+  "received_at": "2026-12-10T01:56:18+00:00",
+  "result": {
+    "findings": [
+      {
+        "location": "Opening paragraph",
+        "severity": "minor",
+        "source_quote": "“Or, perhaps, even lynched.”",
+        "suggested_fix": "“Of dalk selfs deur ’n skare gelynch.”",
+        "translation_quote": "“Of dalk selfs deur ’n skare opgehang te word.”"
+      },
+      {
+        "location": "“Die Swart Regiment” section, first paragraph",
+        "severity": "minor",
+        "source_quote": "“picking up their long rifles and shooting a British soldier.”",
+        "suggested_fix": "“hulle lang gewere opneem en op ’n Britse soldaat skiet.”",
+        "translation_quote": "“hulle lang gewere opneem en ’n Britse soldaat doodskiet.”"
+      }
+    ],
+    "findings_complete": true,
+    "passed": true,
+    "score": 98
+  }
+}

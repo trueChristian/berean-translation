@@ -1,0 +1,14 @@
+{
+  "findings": [
+    {
+      "location": "Final paragraph, after Tony climbs onto the truck",
+      "severity": "major",
+      "source_quote": "“he got up on it and they parted.”",
+      "suggested_fix": "“Hy het daarop geklim, en die skare het plek gemaak.”",
+      "translation_quote": "“Hy het daarop geklim, en hulle het uitmekaargegaan.”"
+    }
+  ],
+  "outcome": "quality_rejection",
+  "reason": null,
+  "stage": "review2"
+}

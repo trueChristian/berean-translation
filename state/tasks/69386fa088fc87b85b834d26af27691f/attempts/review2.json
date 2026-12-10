@@ -1,0 +1,32 @@
+{
+  "received_at": "2026-12-10T01:56:04+00:00",
+  "response": {
+    "content": "{\"findings\":[{\"location\":\"Alinea 7, zin over het besef van God\",\"severity\":\"minor\",\"source_quote\":\"“the consciousness of God and the demands that that awareness brings on its life”\",\"suggested_fix\":\"Vervang ‘het besef van God&lt; en de eisen’ door ‘het besef van God en de eisen’.\",\"translation_quote\":\"“het besef van God&lt; en de eisen die dat besef aan haar leven stelt”\"}],\"findings_complete\":true,\"passed\":true,\"score\":99}",
+    "content_bytes": 443,
+    "content_evidence_truncated": false,
+    "content_sha256": "9a9145a73a66b0f2a366bebc9a99698013c002af94eda17362fdde78b5541cc2",
+    "finish_reason": "stop",
+    "model": "gpt-6-luna",
+    "outcome": "structured_response",
+    "provider_failure": null,
+    "usage": {
+      "completion_tokens": 726,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 592,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 10803,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 9700,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 11529
+    }
+  },
+  "review_attempts": 2,
+  "stage": "review2",
+  "translation_attempts": 2
+}

@@ -5,7 +5,6 @@
   "autonomous_recovery": false,
   "base_html_sha256": null,
   "base_metadata_sha256": null,
-  "batch": "9d7061e0cfa24266b0d161824177b6a1",
   "campaign": "auto-6d2c6dce4c5f91c1c06dcdf49200bf3063f29e1ff859831c1107407ad24eac27",
   "created_at": "2026-12-04T11:20:39+00:00",
   "events": [
@@ -68,25 +67,40 @@
         },
         "total_tokens": 6984
       }
-    }
-  ],
-  "failure_kind": "structured_response",
-  "findings": [
-    {
-      "location": "Letter from Michigan, paragraph beginning “חיי התפילה שלנו”",
-      "severity": "major",
-      "source_quote": "“what it is to travail in prayer”",
-      "suggested_fix": "Replace “להיאנח בתפילה” with “להיאבק בתפילה” or “להתייסר בתפילה” to convey the intense, laborious struggle described in the source.",
-      "translation_quote": "“מה פירוש הדבר להיאנח בתפילה”"
     },
     {
-      "location": "Letter from Texas, paragraph beginning “אלוהים מכונן”",
-      "severity": "minor",
-      "source_quote": "“in our dayroom”",
-      "suggested_fix": "Replace “בחדר היום שלנו” with “בחדר המשותף שלנו” to refer idiomatically to the shared room in a prison.",
-      "translation_quote": "“בחדר היום שלנו”"
+      "model": "gpt-6-luna",
+      "stage": "review2",
+      "usage": {
+        "completion_tokens": 902,
+        "completion_tokens_details": {
+          "accepted_prediction_tokens": 0,
+          "audio_tokens": 0,
+          "reasoning_tokens": 780,
+          "rejected_prediction_tokens": 0
+        },
+        "prompt_tokens": 4853,
+        "prompt_tokens_details": {
+          "audio_tokens": 0,
+          "cache_write_tokens": 3750,
+          "cached_tokens": 1100
+        },
+        "total_tokens": 5755
+      }
     }
   ],
+  "failure": "Final review failed; a recovery continuation must pass admission",
+  "failure_kind": "quality_rejection",
+  "findings": [
+    {
+      "location": "Article body, Puerto Rico letter",
+      "severity": "major",
+      "source_quote": "Have you ever considered translating the Godly Home into Spanish?",
+      "suggested_fix": "האם שקלתם אי פעם לתרגם את „הבית ירא השמים” לספרדית?",
+      "translation_quote": "האם שקלתם אי פעם לתרגם את „הבית האלוהי” לספרדית?"
+    }
+  ],
+  "finished_at": "2026-12-10T01:56:22+00:00",
   "id": "db07fb6789f1ec97c392347a5a1ec74e",
   "issue_id": "535e096a-7dbd-4c94-9d0b-76b121c8bed1",
   "language": "heb",
@@ -175,7 +189,7 @@
     }
   },
   "protected": false,
-  "quality_score": 91,
+  "quality_score": 94,
   "rejection_reason": "Audit the full candidate against the authoritative English and substantiate each finding",
   "review_attempts": 2,
   "review_model": "gpt-6-luna",
@@ -195,7 +209,7 @@
     "total_reserved_usd": 0.087673,
     "version": 1
   },
-  "status": "in_batch",
+  "status": "not_ready",
   "translation_attempts": 2,
   "translation_key": "3d387c69dcc8afbb21ccab49ccee09dcf963f53ed2bd5ae63bfbcc6187e59021",
   "translation_model_actual": "gpt-6-luna"

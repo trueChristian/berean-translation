@@ -5,7 +5,6 @@
   "autonomous_recovery": false,
   "base_html_sha256": null,
   "base_metadata_sha256": null,
-  "batch": "9d7061e0cfa24266b0d161824177b6a1",
   "campaign": "auto-6d2c6dce4c5f91c1c06dcdf49200bf3063f29e1ff859831c1107407ad24eac27",
   "created_at": "2026-12-04T11:20:39+00:00",
   "events": [
@@ -68,25 +67,31 @@
         },
         "total_tokens": 9032
       }
+    },
+    {
+      "model": "gpt-6-luna",
+      "stage": "review2",
+      "usage": {
+        "completion_tokens": 452,
+        "completion_tokens_details": {
+          "accepted_prediction_tokens": 0,
+          "audio_tokens": 0,
+          "reasoning_tokens": 420,
+          "rejected_prediction_tokens": 0
+        },
+        "prompt_tokens": 6307,
+        "prompt_tokens_details": {
+          "audio_tokens": 0,
+          "cache_write_tokens": 5204,
+          "cached_tokens": 1100
+        },
+        "total_tokens": 6759
+      }
     }
   ],
   "failure_kind": "structured_response",
-  "findings": [
-    {
-      "location": "HTML, paragraph 5",
-      "severity": "major",
-      "source_quote": "J had been molested by her boyfriend.",
-      "suggested_fix": "Replace with «J var blitt seksuelt misbrukt av kjæresten sin.» or «J var blitt seksuelt misbrukt av kjæresten til J.»",
-      "translation_quote": "moren til J meg at kjæresten hennes hadde misbrukt J seksuelt."
-    },
-    {
-      "location": "HTML, paragraph 9",
-      "severity": "minor",
-      "source_quote": "Surely the bloomers of years gone by were the answer.",
-      "suggested_fix": "Use a Norwegian description such as «vide underbukser» for this garment, and use the same term consistently in this paragraph.",
-      "translation_quote": "Gamle dagers bloomers var sikkert løsningen."
-    }
-  ],
+  "findings": [],
+  "finished_at": "2026-12-10T01:56:13+00:00",
   "id": "a2b7a215712660a9c26cb4864f67793c",
   "issue_id": "53fc67f3-b7cd-4f33-a6d7-1e506a2154b0",
   "language": "nob",
@@ -175,7 +180,7 @@
     }
   },
   "protected": false,
-  "quality_score": 92,
+  "quality_score": 99,
   "rejection_reason": "Audit the full candidate against the authoritative English and substantiate each finding",
   "review_attempts": 2,
   "review_model": "gpt-6-luna",
@@ -195,7 +200,7 @@
     "total_reserved_usd": 0.0888,
     "version": 1
   },
-  "status": "in_batch",
+  "status": "complete",
   "translation_attempts": 2,
   "translation_key": "6a89dbe75562ac7392d5e13c43ddee9cf6e1686269248b9afbb040594f5e8bb8",
   "translation_model_actual": "gpt-6-luna"

@@ -1,0 +1,32 @@
+{
+  "received_at": "2026-12-10T01:56:24+00:00",
+  "response": {
+    "content": "{\"findings\":[{\"location\":\"Opening paragraph\",\"severity\":\"minor\",\"source_quote\":\"No heart but that of a parent can know the strange conflict of emotions\",\"suggested_fix\":\"Bare en forelders hjerte kan kjenne den merkelige blandingen av følelser\",\"translation_quote\":\"Intet hjerte uten en forelders kan kjenne den merkelige blandingen av følelser\"},{\"location\":\"Opening paragraph\",\"severity\":\"minor\",\"source_quote\":\"upon that piece of living marble\",\"suggested_fix\":\"på dette levende marmorstykkeT\",\"translation_quote\":\"på dette levende marmorstykke\"},{\"location\":\"Poem following “We may know that He…”\",\"severity\":\"minor\",\"source_quote\":\"To mould a plastic to a great design\",\"suggested_fix\":\"å forme et formbart menneske etter et stort mål\",\"translation_quote\":\"å forme et formbart sinn etter et stort mål\"},{\"location\":\"Heading before Wilma Burton poem\",\"severity\":\"minor\",\"source_quote\":\"The Planter\",\"suggested_fix\":\"Planteren\",\"translation_quote\":\"Såmannen\"}],\"findings_complete\":true,\"passed\":true,\"score\":97}",
+    "content_bytes": 1028,
+    "content_evidence_truncated": false,
+    "content_sha256": "6b8eec673579eb06b3eacad5b2c970058816b109583bb545253fc69efb45c4f8",
+    "finish_reason": "stop",
+    "model": "gpt-6-luna",
+    "outcome": "structured_response",
+    "provider_failure": null,
+    "usage": {
+      "completion_tokens": 1100,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 849,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 6618,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 5515,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 7718
+    }
+  },
+  "review_attempts": 2,
+  "stage": "review2",
+  "translation_attempts": 2
+}

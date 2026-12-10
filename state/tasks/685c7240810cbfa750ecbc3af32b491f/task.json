@@ -5,7 +5,6 @@
   "autonomous_recovery": false,
   "base_html_sha256": null,
   "base_metadata_sha256": null,
-  "batch": "9d7061e0cfa24266b0d161824177b6a1",
   "campaign": "auto-6d2c6dce4c5f91c1c06dcdf49200bf3063f29e1ff859831c1107407ad24eac27",
   "created_at": "2026-12-04T11:20:38+00:00",
   "events": [
@@ -48,18 +47,54 @@
         },
         "total_tokens": 14842
       }
+    },
+    {
+      "model": "gpt-6-luna",
+      "stage": "review2",
+      "usage": {
+        "completion_tokens": 313,
+        "completion_tokens_details": {
+          "accepted_prediction_tokens": 0,
+          "audio_tokens": 0,
+          "reasoning_tokens": 0,
+          "rejected_prediction_tokens": 0
+        },
+        "prompt_tokens": 9991,
+        "prompt_tokens_details": {
+          "audio_tokens": 0,
+          "cache_write_tokens": 8888,
+          "cached_tokens": 1100
+        },
+        "total_tokens": 10304
+      }
     }
   ],
-  "failure_kind": "structured_response",
+  "failure": "Final review failed; a recovery continuation must pass admission",
+  "failure_kind": "quality_rejection",
   "findings": [
     {
-      "location": "HTML/metadata contract",
-      "severity": "critical",
-      "source_quote": "",
-      "suggested_fix": "HTML structure, IDs, links, or immutable attributes changed; first difference at signature[103]: source /article[1]/blockquote[4]/p[1]/sup[1] ('start', 'sup', ()); translation /article[1]/blockquote[4]/p[1] ('end', 'p')",
-      "translation_quote": ""
+      "location": "P1",
+      "severity": "major",
+      "source_quote": "“the beef that would serve hundreds of hosts”",
+      "suggested_fix": "Sostituire «avrebbe sfamato centinaia di ospiti» con «sarebbe servito a centinaia di ospiti» per conservare il senso di “serve” senza affermare che il manzo li avrebbe sfamati.",
+      "translation_quote": "«il manzo che avrebbe sfamato centinaia di ospiti»"
+    },
+    {
+      "location": "P5",
+      "severity": "major",
+      "source_quote": "“Their gathering was a damnation.”",
+      "suggested_fix": "Sostituire «Il loro raduno era una condanna» con «Il loro raduno era una condanna [divina]» o un’espressione italiana che renda il senso di «dannazione».",
+      "translation_quote": "«Il loro raduno era una condanna.»"
+    },
+    {
+      "location": "P24",
+      "severity": "major",
+      "source_quote": "“If ours would also plummet, it might be an indication that it needed to.”",
+      "suggested_fix": "Correggere in «Se anche il nostro dovesse precipitare, potrebbe essere un segno che doveva precipitare», esplicitando che è lo stile di vita a dover crollare.",
+      "translation_quote": "«Se anche il nostro dovesse precipitare, potrebbe essere un segno che era necessario.»"
     }
   ],
+  "finished_at": "2026-12-10T01:56:04+00:00",
   "id": "685c7240810cbfa750ecbc3af32b491f",
   "issue_id": "52c67fc6-2d91-51a3-ae55-c8134ad2ed53",
   "language": "ita",
@@ -148,9 +183,11 @@
     }
   },
   "protected": false,
+  "quality_score": 92,
   "rejection_reason": "Audit the full candidate against the authoritative English and substantiate each finding",
   "review_attempts": 1,
   "review_model": "gpt-6-luna",
+  "review_model_actual": "gpt-6-luna",
   "source_snapshot": "state/sources/8d9ccdda612a1f897405cebc192967fc90f9598e97d20632d9e6a2d4701f67b4.json",
   "stage": "review2",
   "stage_budget": {
@@ -166,7 +203,7 @@
     "total_reserved_usd": 0.090584,
     "version": 1
   },
-  "status": "in_batch",
+  "status": "not_ready",
   "translation_attempts": 2,
   "translation_key": "1e734ed4d4f000526c641ad932d3926ec9251189d5ce6def829f9b6bb6a85122",
   "translation_model_actual": "gpt-6-luna"

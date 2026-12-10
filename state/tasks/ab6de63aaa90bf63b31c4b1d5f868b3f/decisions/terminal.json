@@ -1,0 +1,14 @@
+{
+  "findings": [
+    {
+      "location": "Paragraph beginning “Neno la Kigiriki philema”",
+      "severity": "major",
+      "source_quote": "“Seeing ye have purified your souls in obeying the truth through the Spirit unto unfeigned love of the brethren, see that ye love one another with a pure heart fervently”",
+      "suggested_fix": "Restore the omitted phrase “through the Spirit” in the Kiswahili quotation, for example: “kwa kuitii kweli kwa njia ya Roho,” while retaining the rest of the quotation’s meaning.",
+      "translation_quote": "“Kwa kuwa mmejitakasa roho zenu kwa kuitii kweli, hata kuufikilia upendo wa ndugu usio na unafiki, basi pendaneni kwa moyo safi sana”"
+    }
+  ],
+  "outcome": "not_ready",
+  "reason": "Final review failed; a recovery continuation must pass admission",
+  "stage": "terminal"
+}

@@ -1,0 +1,32 @@
+{
+  "received_at": "2026-12-10T01:55:52+00:00",
+  "response": {
+    "content": "{\"findings\":[{\"location\":\"HTML paragraph 3, sentence 2\",\"severity\":\"major\",\"source_quote\":\"Keep experiencing the satisfaction that I am.\",\"suggested_fix\":\"내가 곧 네 만족이라는 사실을 계속 누려라.\",\"translation_quote\":\"내가 주는 만족을 계속 누려라.\"}],\"findings_complete\":true,\"passed\":false,\"score\":93}",
+    "content_bytes": 332,
+    "content_evidence_truncated": false,
+    "content_sha256": "ebda51c7439af12b9774e1b41b53229424789e6621988f3159c5a431cd4a5b90",
+    "finish_reason": "stop",
+    "model": "gpt-6-luna",
+    "outcome": "structured_response",
+    "provider_failure": null,
+    "usage": {
+      "completion_tokens": 579,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 487,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 2376,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 1273,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 2955
+    }
+  },
+  "review_attempts": 2,
+  "stage": "review2",
+  "translation_attempts": 2
+}

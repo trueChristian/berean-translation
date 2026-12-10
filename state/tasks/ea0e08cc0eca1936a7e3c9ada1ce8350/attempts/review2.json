@@ -1,0 +1,32 @@
+{
+  "received_at": "2026-12-10T01:56:25+00:00",
+  "response": {
+    "content": "{\"findings\":[{\"location\":\"Sam — opening paragraph; Susanna — paragraph beginning “亲戚们给了我很大的压力”\",\"severity\":\"minor\",\"source_quote\":\"“I know that I am nothing” / “we are nothing.”\",\"suggested_fix\":\"将两处“一无所有”分别改为“算不得什么”，以表达自谦，而非一无所有。\",\"translation_quote\":\"“我知道自己一无所有” / “我们一无所有。”\"}],\"findings_complete\":true,\"passed\":true,\"score\":98}",
+    "content_bytes": 476,
+    "content_evidence_truncated": false,
+    "content_sha256": "88a3f47891c52fa4cf1b8cc6eb9e790de0e274818259efd71aa285905eed7a86",
+    "finish_reason": "stop",
+    "model": "gpt-6-luna",
+    "outcome": "structured_response",
+    "provider_failure": null,
+    "usage": {
+      "completion_tokens": 721,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 585,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 6252,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 5149,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 6973
+    }
+  },
+  "review_attempts": 2,
+  "stage": "review2",
+  "translation_attempts": 2
+}

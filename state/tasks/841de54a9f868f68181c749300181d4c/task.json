@@ -5,7 +5,6 @@
   "autonomous_recovery": false,
   "base_html_sha256": null,
   "base_metadata_sha256": null,
-  "batch": "9d7061e0cfa24266b0d161824177b6a1",
   "campaign": "auto-6d2c6dce4c5f91c1c06dcdf49200bf3063f29e1ff859831c1107407ad24eac27",
   "created_at": "2026-12-04T11:20:39+00:00",
   "events": [
@@ -68,32 +67,31 @@
         },
         "total_tokens": 7544
       }
+    },
+    {
+      "model": "gpt-6-luna",
+      "stage": "review2",
+      "usage": {
+        "completion_tokens": 613,
+        "completion_tokens_details": {
+          "accepted_prediction_tokens": 0,
+          "audio_tokens": 0,
+          "reasoning_tokens": 575,
+          "rejected_prediction_tokens": 0
+        },
+        "prompt_tokens": 5066,
+        "prompt_tokens_details": {
+          "audio_tokens": 0,
+          "cache_write_tokens": 3963,
+          "cached_tokens": 1100
+        },
+        "total_tokens": 5679
+      }
     }
   ],
   "failure_kind": "structured_response",
-  "findings": [
-    {
-      "location": "본문, “The Future of God” 회의 소개 문단",
-      "severity": "major",
-      "source_quote": "“Vatican and United Nations (UN) inspired annual interfaith congress”",
-      "suggested_fix": "“바티칸과 유엔(UN)의 영향을 받은 연례 종교 간 회의”로 수정하세요.",
-      "translation_quote": "“바티칸과 유엔(UN)이 주도하는 연례 종교 간 회의”"
-    },
-    {
-      "location": "본문, 회의의 공식 성명 인용문",
-      "severity": "major",
-      "source_quote": "“No one religion can irradiate another”",
-      "suggested_fix": "‘다른 종교를 비출 수 없다’ 또는 문맥상 ‘다른 종교를 계몽할 수 없다’처럼, ‘없애다’라는 뜻이 아닌 표현으로 수정하세요.",
-      "translation_quote": "“어느 종교도 다른 종교를 없애거나”"
-    },
-    {
-      "location": "본문, 회의의 공식 성명 소개 및 인용문",
-      "severity": "major",
-      "source_quote": "“called for a non-proselytizing approach by all religions”",
-      "suggested_fix": "“모든 종교가 포교하지 않는 접근을 취할 것을 촉구했습니다”처럼, 개종을 강요하지 않는 데 그치지 않고 포교 활동 자체를 하지 않는다는 뜻으로 수정하세요.",
-      "translation_quote": "“모든 종교에 개종을 강요하지 않는 접근을 촉구했습니다.”"
-    }
-  ],
+  "findings": [],
+  "finished_at": "2026-12-10T01:56:10+00:00",
   "id": "841de54a9f868f68181c749300181d4c",
   "issue_id": "535e096a-7dbd-4c94-9d0b-76b121c8bed1",
   "language": "kor",
@@ -182,7 +180,7 @@
     }
   },
   "protected": false,
-  "quality_score": 91,
+  "quality_score": 98,
   "rejection_reason": "Audit the full candidate against the authoritative English and substantiate each finding",
   "review_attempts": 2,
   "review_model": "gpt-6-luna",
@@ -202,7 +200,7 @@
     "total_reserved_usd": 0.087885,
     "version": 1
   },
-  "status": "in_batch",
+  "status": "complete",
   "translation_attempts": 2,
   "translation_key": "37b9c22f46057fe25e85e839f9119f9e080a8e42c2b510deeffd7bae7528afe2",
   "translation_model_actual": "gpt-6-luna"

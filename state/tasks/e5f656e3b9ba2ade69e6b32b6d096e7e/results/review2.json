@@ -1,0 +1,45 @@
+{
+  "provenance": {
+    "model": "gpt-6-luna",
+    "request_id": "08d2be9d-98fd-47f9-be90-9d409e9563ce",
+    "response_id": "chatcmpl-EtNJtCm8flkj3VCSMNPuEDtzPSjYl",
+    "usage": {
+      "completion_tokens": 760,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 492,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 7413,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 6310,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 8173
+    }
+  },
+  "received_at": "2026-12-10T01:56:24+00:00",
+  "result": {
+    "findings": [
+      {
+        "location": "Цитата из Исаии 26:1–3",
+        "severity": "major",
+        "source_quote": "“salvation will God appoint for walls and bulwarks”",
+        "suggested_fix": "Заменить «спасение Он поставил вместо стен и вала» на «спасение Он поставил стенами и валами» или другой вариант, передающий, что спасение назначено стенами и укреплениями, а не вместо них.",
+        "translation_quote": "«спасение Он поставил вместо стен и вала»"
+      },
+      {
+        "location": "Абзац, начинающийся «Очень важно помнить об этом»",
+        "severity": "major",
+        "source_quote": "“He broods over peoples searching for those who will walk uprightly before Him.”",
+        "suggested_fix": "Заменить «Он скорбит о народах и ищет тех» на формулировку, передающую, что Бог заботливо наблюдает за народами и ищет тех, кто будет ходить пред Ним праведно.",
+        "translation_quote": "«Он скорбит о народах и ищет тех, кто будет ходить пред Ним в правде»"
+      }
+    ],
+    "findings_complete": true,
+    "passed": false,
+    "score": 91
+  }
+}

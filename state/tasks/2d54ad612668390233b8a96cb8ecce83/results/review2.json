@@ -1,0 +1,45 @@
+{
+  "provenance": {
+    "model": "gpt-6-luna",
+    "request_id": "94f63a96-0ce7-4775-a3e0-fb8c1a439814",
+    "response_id": "chatcmpl-EtNJStSeryGHZ1bp5eqw9e8WtMeVn",
+    "usage": {
+      "completion_tokens": 1490,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 1306,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 10054,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 8951,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 11544
+    }
+  },
+  "received_at": "2026-12-10T01:55:52+00:00",
+  "result": {
+    "findings": [
+      {
+        "location": "Final paragraph",
+        "severity": "minor",
+        "source_quote": "“he got up on it and they parted.”",
+        "suggested_fix": "«ανέβηκε πάνω του και τότε ο κόσμος παραμέρισε»",
+        "translation_quote": "«κι εκείνος ανέβηκε και αποχαιρέτησε τον κόσμο»"
+      },
+      {
+        "location": "Paragraph beginning “As time went on”",
+        "severity": "minor",
+        "source_quote": "“But his eyes are just as bright as could be.”",
+        "suggested_fix": "«Όμως τα μάτια του ήταν εξαιρετικά λαμπερά»",
+        "translation_quote": "«Όμως τα μάτια του ήταν πεντακάθαρα»"
+      }
+    ],
+    "findings_complete": true,
+    "passed": true,
+    "score": 98
+  }
+}

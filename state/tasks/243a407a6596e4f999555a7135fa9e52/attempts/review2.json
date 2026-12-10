@@ -1,0 +1,32 @@
+{
+  "received_at": "2026-12-10T01:55:50+00:00",
+  "response": {
+    "content": "{\"findings\":[{\"location\":\"Paragraf pembuka\",\"severity\":\"minor\",\"source_quote\":\"Our desire is to foster a free flow of edification, inspiration and burden from us to you, and you to us.\",\"suggested_fix\":\"Kerinduan kami adalah membina pertukaran yang leluasa dalam hal penguatan, inspirasi, dan beban rohani, dari kami kepada Anda dan dari Anda kepada kami.\",\"translation_quote\":\"Kerinduan kami adalah membina aliran penguatan, inspirasi, dan beban hati yang bebas dari kami kepada Anda, dan dari Anda kepada kami.\"}],\"findings_complete\":true,\"passed\":true,\"score\":98}",
+    "content_bytes": 566,
+    "content_evidence_truncated": false,
+    "content_sha256": "754c2a5ed1f15b0e684dd7c01c0281f93c581b7b417e1e117e760b60eae4cfd3",
+    "finish_reason": "stop",
+    "model": "gpt-6-luna",
+    "outcome": "structured_response",
+    "provider_failure": null,
+    "usage": {
+      "completion_tokens": 816,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 659,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 4804,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 3701,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 5620
+    }
+  },
+  "review_attempts": 1,
+  "stage": "review2",
+  "translation_attempts": 2
+}

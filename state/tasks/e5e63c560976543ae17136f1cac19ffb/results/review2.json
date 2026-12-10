@@ -1,0 +1,45 @@
+{
+  "provenance": {
+    "model": "gpt-6-luna",
+    "request_id": "7b419602-f5af-4cf8-8bfe-3b381e49be67",
+    "response_id": "chatcmpl-EtNJTdmcdZqQbZQF2dw1GzTAEUUbW",
+    "usage": {
+      "completion_tokens": 1097,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 899,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 8725,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 7622,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 9822
+    }
+  },
+  "received_at": "2026-12-10T01:56:24+00:00",
+  "result": {
+    "findings": [
+      {
+        "location": "Primo paragrafo",
+        "severity": "minor",
+        "source_quote": "“empowered and anointed by God”",
+        "suggested_fix": "Sostituire “reso forte e consacrato da Dio” con “reso forte e unto da Dio” per conservare il riferimento all’unzione.",
+        "translation_quote": "“reso forte e consacrato da Dio”"
+      },
+      {
+        "location": "Paragrafo che inizia «Allo stesso modo, la generazione successiva…»",
+        "severity": "minor",
+        "source_quote": "“at the convenience stores”",
+        "suggested_fix": "Sostituire “nei negozi di convenienza” con “nei minimarket” o “nei negozi di alimentari”, secondo il contesto.",
+        "translation_quote": "“nei negozi di convenienza”"
+      }
+    ],
+    "findings_complete": true,
+    "passed": true,
+    "score": 98
+  }
+}

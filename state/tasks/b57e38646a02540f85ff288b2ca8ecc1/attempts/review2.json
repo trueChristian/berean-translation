@@ -1,0 +1,32 @@
+{
+  "received_at": "2026-12-10T01:56:16+00:00",
+  "response": {
+    "content": "{\"findings\":[{\"location\":\"Brief, nummerierter Punkt 14\",\"severity\":\"major\",\"source_quote\":\"“Those who are spiritual are Christ’s; those who are carnal belong to death and to the wrath of God.”\",\"suggested_fix\":\"„Die Geistlichgesinnten gehören Christus; die Fleischlichen gehören dem Tod und dem Zorn Gottes.“\",\"translation_quote\":\"„Die Geistlichen gehören Christus; die Fleischlichen gehören dem Tod und dem Zorn Gottes.“\"},{\"location\":\"Prozessantworten, dritte Antwort zur Taufe\",\"severity\":\"major\",\"source_quote\":\"“the answer of a good conscience toward God”\",\"suggested_fix\":\"„sondern als Antwort eines guten Gewissens an Gott“\",\"translation_quote\":\"„sondern als Bitte an Gott um ein gutes Gewissen“\"}],\"findings_complete\":true,\"passed\":false,\"score\":92}",
+    "content_bytes": 787,
+    "content_evidence_truncated": false,
+    "content_sha256": "39dd012d10ecb2956f565bf66484164425df9f4ed5a9e2301165f50733c31df7",
+    "finish_reason": "stop",
+    "model": "gpt-6-luna",
+    "outcome": "structured_response",
+    "provider_failure": null,
+    "usage": {
+      "completion_tokens": 805,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 608,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 20204,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 19101,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 21009
+    }
+  },
+  "review_attempts": 2,
+  "stage": "review2",
+  "translation_attempts": 2
+}

@@ -1,0 +1,21 @@
+{
+  "findings": [
+    {
+      "location": "HTML, paragraph beginning «Nehemja var initiativtakeren»",
+      "severity": "minor",
+      "source_quote": "During this time, God infused a vision in Nehemiah to rebuild the walls and repair the gates",
+      "suggested_fix": "I denne tiden inngjøt Gud Nehemja en visjon om å gjenoppbygge murene og sette portene i stand",
+      "translation_quote": "I denne tiden inngyt Gud en visjon i Nehemja om å gjenoppbygge murene og sette portene i stand"
+    },
+    {
+      "location": "HTML, same paragraph",
+      "severity": "minor",
+      "source_quote": "Imagine this exercise before the Lord.",
+      "suggested_fix": "Tenk deg denne øvelsen framfor Herren.",
+      "translation_quote": "Tenk deg denne øvelsen for Herren."
+    }
+  ],
+  "outcome": "quality_pass",
+  "reason": null,
+  "stage": "review2"
+}

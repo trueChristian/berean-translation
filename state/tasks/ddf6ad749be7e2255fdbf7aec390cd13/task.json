@@ -5,7 +5,6 @@
   "autonomous_recovery": false,
   "base_html_sha256": null,
   "base_metadata_sha256": null,
-  "batch": "9d7061e0cfa24266b0d161824177b6a1",
   "campaign": "auto-6d2c6dce4c5f91c1c06dcdf49200bf3063f29e1ff859831c1107407ad24eac27",
   "created_at": "2026-12-04T11:20:38+00:00",
   "events": [
@@ -68,18 +67,46 @@
         },
         "total_tokens": 31629
       }
+    },
+    {
+      "model": "gpt-6-luna",
+      "stage": "review2",
+      "usage": {
+        "completion_tokens": 1329,
+        "completion_tokens_details": {
+          "accepted_prediction_tokens": 0,
+          "audio_tokens": 0,
+          "reasoning_tokens": 1100,
+          "rejected_prediction_tokens": 0
+        },
+        "prompt_tokens": 20926,
+        "prompt_tokens_details": {
+          "audio_tokens": 0,
+          "cache_write_tokens": 19823,
+          "cached_tokens": 1100
+        },
+        "total_tokens": 22255
+      }
     }
   ],
   "failure_kind": "structured_response",
   "findings": [
     {
-      "location": "Paragraph before the farewell-letter quotation",
-      "severity": "major",
-      "source_quote": "Michael wanted his farewell letter to the Reformers to be clear and yet as unnecessarily offensive as possible.",
-      "suggested_fix": "Michael wou hê dat sy afskeidsbrief aan die Hervormers duidelik en tog so onnodig aanstootlik as moontlik moes wees.",
-      "translation_quote": "Michael wou hê dat sy afskeidsbrief aan die Hervormers duidelik en tog so min aanstootlik as moontlik moes wees."
+      "location": "HTML paragraph beginning “Interrupting her prayer”",
+      "severity": "minor",
+      "source_quote": "“Her escorts, two soldiers, stood at attention at the door.”",
+      "suggested_fix": "“Haar begeleiers, twee soldate, het by die deur op aandag gestaan.”",
+      "translation_quote": "“Haar begeleiers, twee soldate, het aandag gegee by die deur.”"
+    },
+    {
+      "location": "Subtitle",
+      "severity": "minor",
+      "source_quote": "“from Catholicism, to Evangelicalism, to a follower of Jesus”",
+      "suggested_fix": "“Die verhaal van Michael Sattler se reis van die Katolisisme, deur die evangelikalisme, tot ’n volgeling van Jesus”",
+      "translation_quote": "“Die verhaal van Michael Sattler se reis van die Katolisisme, deur die Evangelicalisme, tot ’n volgeling van Jesus”"
     }
   ],
+  "finished_at": "2026-12-10T01:56:23+00:00",
   "id": "ddf6ad749be7e2255fdbf7aec390cd13",
   "issue_id": "52c67fc6-2d91-51a3-ae55-c8134ad2ed53",
   "language": "afr",
@@ -168,7 +195,7 @@
     }
   },
   "protected": false,
-  "quality_score": 94,
+  "quality_score": 98,
   "rejection_reason": "Audit the full candidate against the authoritative English and substantiate each finding",
   "review_attempts": 2,
   "review_model": "gpt-6-luna",
@@ -188,7 +215,7 @@
     "total_reserved_usd": 0.134729,
     "version": 1
   },
-  "status": "in_batch",
+  "status": "complete",
   "translation_attempts": 2,
   "translation_key": "c81571b8407de495dc2d6d1aafeb37f3c4d16918830be5c912401ea5d01be232",
   "translation_model_actual": "gpt-6-luna"

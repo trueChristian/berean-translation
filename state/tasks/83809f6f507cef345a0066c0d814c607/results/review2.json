@@ -1,0 +1,45 @@
+{
+  "provenance": {
+    "model": "gpt-6-luna",
+    "request_id": "176bb541-f2e9-42a3-b796-1d55ef5a173e",
+    "response_id": "chatcmpl-EtNJbyBtoYXzPpQkDVqf4Hi0FgJvN",
+    "usage": {
+      "completion_tokens": 1013,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 831,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 8028,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 6925,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 9041
+    }
+  },
+  "received_at": "2026-12-10T01:56:09+00:00",
+  "result": {
+    "findings": [
+      {
+        "location": "HTML, paragraph beginning “Alcuni programmi scolastici”",
+        "severity": "minor",
+        "source_quote": "“paint the American Revolution as a godly event”",
+        "suggested_fix": "Replace “come un evento devoto a Dio” with “come un evento ispirato da Dio” to convey that the Revolution is portrayed as godly.",
+        "translation_quote": "“dipinge la Rivoluzione americana come un evento devoto a Dio”"
+      },
+      {
+        "location": "section metadata",
+        "severity": "minor",
+        "source_quote": "“The Book Shelf”",
+        "suggested_fix": "Use “Lo scaffale dei libri” rather than “La libreria,” which usually means a bookstore.",
+        "translation_quote": "“La libreria”"
+      }
+    ],
+    "findings_complete": true,
+    "passed": true,
+    "score": 98
+  }
+}

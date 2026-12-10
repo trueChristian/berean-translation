@@ -5,7 +5,6 @@
   "autonomous_recovery": false,
   "base_html_sha256": null,
   "base_metadata_sha256": null,
-  "batch": "9d7061e0cfa24266b0d161824177b6a1",
   "campaign": "auto-6d2c6dce4c5f91c1c06dcdf49200bf3063f29e1ff859831c1107407ad24eac27",
   "created_at": "2026-12-04T11:20:40+00:00",
   "events": [
@@ -68,25 +67,39 @@
         },
         "total_tokens": 5642
       }
+    },
+    {
+      "model": "gpt-6-luna",
+      "stage": "review2",
+      "usage": {
+        "completion_tokens": 634,
+        "completion_tokens_details": {
+          "accepted_prediction_tokens": 0,
+          "audio_tokens": 0,
+          "reasoning_tokens": 512,
+          "rejected_prediction_tokens": 0
+        },
+        "prompt_tokens": 4006,
+        "prompt_tokens_details": {
+          "audio_tokens": 0,
+          "cache_write_tokens": 2903,
+          "cached_tokens": 1100
+        },
+        "total_tokens": 4640
+      }
     }
   ],
   "failure_kind": "structured_response",
   "findings": [
     {
-      "location": "HTML, paragraph 4",
-      "severity": "major",
-      "source_quote": "“More amazing, his biographer-son records, were the public demonstrations against slavery in which he had joined.”",
-      "suggested_fix": "Заменить «публичные выступления против рабства» на «публичные демонстрации (протесты) против рабства», чтобы сохранить смысл участия в общественных протестах.",
-      "translation_quote": "«Ещё удивительнее, пишет сын-биограф, были публичные выступления против рабства, в которых Муди принимал участие»."
-    },
-    {
-      "location": "HTML, последний абзац",
+      "location": "HTML, paragraph beginning «Это убеждение проявлялось и в его проповедях», final quotation",
       "severity": "minor",
-      "source_quote": "“like Dwight L. Moody.”",
-      "suggested_fix": "Исправить опечатку в имени: «Дуайту Л. Муди».",
-      "translation_quote": "«подобных Дуйту Л. Муди»."
+      "source_quote": "“tell him there is a nearer way to my heart than that.”",
+      "suggested_fix": "«скажи ему, что есть путь к моему сердцу куда ближе этого»",
+      "translation_quote": "«скажи ему, что есть путь к моему сердцу ближе этого»"
     }
   ],
+  "finished_at": "2026-12-10T01:56:04+00:00",
   "id": "693d077ede2747d2153dd749b0b7eea9",
   "issue_id": "5506718d-515a-46be-9107-b916f8f90710",
   "language": "rus",
@@ -175,7 +188,7 @@
     }
   },
   "protected": false,
-  "quality_score": 93,
+  "quality_score": 98,
   "rejection_reason": "Audit the full candidate against the authoritative English and substantiate each finding",
   "review_attempts": 2,
   "review_model": "gpt-6-luna",
@@ -195,7 +208,7 @@
     "total_reserved_usd": 0.087205,
     "version": 1
   },
-  "status": "in_batch",
+  "status": "complete",
   "translation_attempts": 2,
   "translation_key": "0782d6ead53600a8e47c1c45dcddd0dfc9c5fc4cfb2da563c12467abcbcfa81f",
   "translation_model_actual": "gpt-6-luna"

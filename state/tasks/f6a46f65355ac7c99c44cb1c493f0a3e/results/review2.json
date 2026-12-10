@@ -1,0 +1,38 @@
+{
+  "provenance": {
+    "model": "gpt-6-luna",
+    "request_id": "7e058e0b-b864-4f05-a302-6176226f8632",
+    "response_id": "chatcmpl-EtNK30ixzzXJDIygoTpIxcuYspCpw",
+    "usage": {
+      "completion_tokens": 848,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 733,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 4823,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 3720,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 5671
+    }
+  },
+  "received_at": "2026-12-10T01:56:28+00:00",
+  "result": {
+    "findings": [
+      {
+        "location": "Final letter, second paragraph",
+        "severity": "major",
+        "source_quote": "“the Lord to raise up the remnant for His glory in this nation”",
+        "suggested_fix": "«Herren skal reise opp levningen for sin ære i denne nasjonen»",
+        "translation_quote": "«Herren skal reise opp resten til sin ære i denne nasjonen»"
+      }
+    ],
+    "findings_complete": true,
+    "passed": false,
+    "score": 93
+  }
+}

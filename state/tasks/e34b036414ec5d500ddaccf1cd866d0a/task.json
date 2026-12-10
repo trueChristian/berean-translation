@@ -5,7 +5,6 @@
   "autonomous_recovery": false,
   "base_html_sha256": null,
   "base_metadata_sha256": null,
-  "batch": "9d7061e0cfa24266b0d161824177b6a1",
   "campaign": "auto-6d2c6dce4c5f91c1c06dcdf49200bf3063f29e1ff859831c1107407ad24eac27",
   "created_at": "2026-12-04T11:20:40+00:00",
   "events": [
@@ -68,18 +67,60 @@
         },
         "total_tokens": 9365
       }
+    },
+    {
+      "model": "gpt-6-luna",
+      "stage": "review2",
+      "usage": {
+        "completion_tokens": 1100,
+        "completion_tokens_details": {
+          "accepted_prediction_tokens": 0,
+          "audio_tokens": 0,
+          "reasoning_tokens": 849,
+          "rejected_prediction_tokens": 0
+        },
+        "prompt_tokens": 6618,
+        "prompt_tokens_details": {
+          "audio_tokens": 0,
+          "cache_write_tokens": 5515,
+          "cached_tokens": 1100
+        },
+        "total_tokens": 7718
+      }
     }
   ],
   "failure_kind": "structured_response",
   "findings": [
     {
-      "location": "J.H. Hunter quotation, paragraph 2",
-      "severity": "major",
-      "source_quote": "“some expression of a youthful idea or ideal”",
-      "suggested_fix": "Endre «en avvisning av en ungdommelig idé eller et ideal» til «et uttrykk for en ungdommelig idé eller et ideal»",
-      "translation_quote": "«en avvisning av en ungdommelig idé eller et ideal»"
+      "location": "Opening paragraph",
+      "severity": "minor",
+      "source_quote": "No heart but that of a parent can know the strange conflict of emotions",
+      "suggested_fix": "Bare en forelders hjerte kan kjenne den merkelige blandingen av følelser",
+      "translation_quote": "Intet hjerte uten en forelders kan kjenne den merkelige blandingen av følelser"
+    },
+    {
+      "location": "Opening paragraph",
+      "severity": "minor",
+      "source_quote": "upon that piece of living marble",
+      "suggested_fix": "på dette levende marmorstykkeT",
+      "translation_quote": "på dette levende marmorstykke"
+    },
+    {
+      "location": "Poem following “We may know that He…”",
+      "severity": "minor",
+      "source_quote": "To mould a plastic to a great design",
+      "suggested_fix": "å forme et formbart menneske etter et stort mål",
+      "translation_quote": "å forme et formbart sinn etter et stort mål"
+    },
+    {
+      "location": "Heading before Wilma Burton poem",
+      "severity": "minor",
+      "source_quote": "The Planter",
+      "suggested_fix": "Planteren",
+      "translation_quote": "Såmannen"
     }
   ],
+  "finished_at": "2026-12-10T01:56:24+00:00",
   "id": "e34b036414ec5d500ddaccf1cd866d0a",
   "issue_id": "58e5607a-c1e0-472f-9c84-1527f23cc887",
   "language": "nob",
@@ -168,7 +209,7 @@
     }
   },
   "protected": false,
-  "quality_score": 93,
+  "quality_score": 97,
   "rejection_reason": "Audit the full candidate against the authoritative English and substantiate each finding",
   "review_attempts": 2,
   "review_model": "gpt-6-luna",
@@ -188,7 +229,7 @@
     "total_reserved_usd": 0.088564,
     "version": 1
   },
-  "status": "in_batch",
+  "status": "complete",
   "translation_attempts": 2,
   "translation_key": "584f6d527420faa202b97a3006163d51d76c2e589a848bf23bf21bc350e1dde1",
   "translation_model_actual": "gpt-6-luna"

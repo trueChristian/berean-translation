@@ -1,0 +1,28 @@
+{
+  "findings": [
+    {
+      "location": "P1",
+      "severity": "major",
+      "source_quote": "“the beef that would serve hundreds of hosts”",
+      "suggested_fix": "Sostituire «avrebbe sfamato centinaia di ospiti» con «sarebbe servito a centinaia di ospiti» per conservare il senso di “serve” senza affermare che il manzo li avrebbe sfamati.",
+      "translation_quote": "«il manzo che avrebbe sfamato centinaia di ospiti»"
+    },
+    {
+      "location": "P5",
+      "severity": "major",
+      "source_quote": "“Their gathering was a damnation.”",
+      "suggested_fix": "Sostituire «Il loro raduno era una condanna» con «Il loro raduno era una condanna [divina]» o un’espressione italiana che renda il senso di «dannazione».",
+      "translation_quote": "«Il loro raduno era una condanna.»"
+    },
+    {
+      "location": "P24",
+      "severity": "major",
+      "source_quote": "“If ours would also plummet, it might be an indication that it needed to.”",
+      "suggested_fix": "Correggere in «Se anche il nostro dovesse precipitare, potrebbe essere un segno che doveva precipitare», esplicitando che è lo stile di vita a dover crollare.",
+      "translation_quote": "«Se anche il nostro dovesse precipitare, potrebbe essere un segno che era necessario.»"
+    }
+  ],
+  "outcome": "not_ready",
+  "reason": "Final review failed; a recovery continuation must pass admission",
+  "stage": "terminal"
+}

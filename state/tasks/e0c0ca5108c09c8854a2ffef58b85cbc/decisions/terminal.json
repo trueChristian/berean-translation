@@ -1,0 +1,14 @@
+{
+  "findings": [
+    {
+      "location": "본문 2문단",
+      "severity": "minor",
+      "source_quote": "called them to her bedside",
+      "suggested_fix": "그들을 침대 곁으로 불러",
+      "translation_quote": "침대로 불러"
+    }
+  ],
+  "outcome": "complete",
+  "reason": null,
+  "stage": "terminal"
+}

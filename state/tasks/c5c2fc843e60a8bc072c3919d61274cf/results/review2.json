@@ -1,0 +1,38 @@
+{
+  "provenance": {
+    "model": "gpt-6-luna",
+    "request_id": "11865721-efa7-4835-998a-59f1588c10a3",
+    "response_id": "chatcmpl-EtNJr1BiiZpUInlAhQ89KF5jvFaxF",
+    "usage": {
+      "completion_tokens": 601,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 512,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 4947,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 3844,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 5548
+    }
+  },
+  "received_at": "2026-12-10T01:56:19+00:00",
+  "result": {
+    "findings": [
+      {
+        "location": "HTML, paragraph beginning “MonSignore Guerra…”",
+        "severity": "minor",
+        "source_quote": "Monsignor Guerra pointed out",
+        "suggested_fix": "Replace “MonSignore Guerra” with “Monsignor Guerra”.",
+        "translation_quote": "MonSignore Guerra ha sottolineato"
+      }
+    ],
+    "findings_complete": true,
+    "passed": true,
+    "score": 99
+  }
+}

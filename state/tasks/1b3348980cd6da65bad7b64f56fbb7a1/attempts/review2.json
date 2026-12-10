@@ -1,0 +1,32 @@
+{
+  "received_at": "2026-12-10T01:55:49+00:00",
+  "response": {
+    "content": "{\"findings\":[{\"location\":\"HTML opening bold paragraph\",\"severity\":\"minor\",\"source_quote\":\"“a free flow of edification, inspiration and burden from us to you, and you to us”\",\"suggested_fix\":\"Replace «назидание, вдохновение и забота о других» with «назидание, вдохновение и разделение наших забот друг с другом», preserving the mutual sense of sharing burdens.\",\"translation_quote\":\"«свободно распространялись назидание, вдохновение и забота о других»\"}],\"findings_complete\":true,\"passed\":true,\"score\":98}",
+    "content_bytes": 658,
+    "content_evidence_truncated": false,
+    "content_sha256": "4bf5fb536902c31383311d8425b733e6227abdf75933db405746b2d411ed1911",
+    "finish_reason": "stop",
+    "model": "gpt-6-luna",
+    "outcome": "structured_response",
+    "provider_failure": null,
+    "usage": {
+      "completion_tokens": 647,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 512,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 2790,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 1687,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 3437
+    }
+  },
+  "review_attempts": 1,
+  "stage": "review2",
+  "translation_attempts": 2
+}

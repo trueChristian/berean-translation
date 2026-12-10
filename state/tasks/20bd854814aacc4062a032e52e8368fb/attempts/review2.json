@@ -1,0 +1,32 @@
+{
+  "received_at": "2026-12-10T01:55:49+00:00",
+  "response": {
+    "content": "{\"findings\":[{\"location\":\"HTML, 마지막에서 두 번째 시 단락, 3행\",\"severity\":\"major\",\"source_quote\":\"So now I choose to waste my life for Christ to gain, this world deny.\",\"suggested_fix\":\"그러니 이제 그리스도를 얻기 위해 내 삶을 낭비하고 이 세상을 부인하기로 택합니다.\",\"translation_quote\":\"그러니 이제 그리스도께서 얻으시도록 내 삶을 낭비하고, 이 세상을 부인하기로 택합니다.\"},{\"location\":\"HTML, 첫 번째 이미지 alt 텍스트\",\"severity\":\"minor\",\"source_quote\":\"A line drawing of two children looking over an edge.\",\"suggested_fix\":\"가장자리 너머를 바라보는 두 아이의 선화.\",\"translation_quote\":\"가장자리에 걸터앉아 아래를 바라보는 두 아이의 선화.\"}],\"findings_complete\":true,\"passed\":false,\"score\":92}",
+    "content_bytes": 829,
+    "content_evidence_truncated": false,
+    "content_sha256": "abdc5299a655900836d2f7d8ee60fa64b61a00feb1de25fae4adc6c1ba8ccd6a",
+    "finish_reason": "stop",
+    "model": "gpt-6-luna",
+    "outcome": "structured_response",
+    "provider_failure": null,
+    "usage": {
+      "completion_tokens": 834,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 616,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 2957,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 1854,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 3791
+    }
+  },
+  "review_attempts": 2,
+  "stage": "review2",
+  "translation_attempts": 2
+}

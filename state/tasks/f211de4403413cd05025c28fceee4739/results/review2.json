@@ -1,0 +1,38 @@
+{
+  "provenance": {
+    "model": "gpt-6-luna",
+    "request_id": "ac2a4f0b-0920-46f5-b2c0-31ecf390ede0",
+    "response_id": "chatcmpl-EtNKIuPKDOBJiJzY9U8zZ8JEsguzq",
+    "usage": {
+      "completion_tokens": 510,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 383,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 3792,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 2689,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 4302
+    }
+  },
+  "received_at": "2026-12-10T01:56:27+00:00",
+  "result": {
+    "findings": [
+      {
+        "location": "الفقرة الأولى، اقتباس المقدمة، الجملة الأخيرة",
+        "severity": "major",
+        "source_quote": "weariness can only overtake if too much is read without quiet meditation.",
+        "suggested_fix": "فلا يصيب القارئَ الإعياءُ إلا إذا قرأ كثيرًا من دون تأمل هادئ.",
+        "translation_quote": "ولا يحل الإعياء إلا إذا قرأ المرء كثيرًا من دون تأمل هادئ"
+      }
+    ],
+    "findings_complete": true,
+    "passed": false,
+    "score": 92
+  }
+}

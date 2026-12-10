@@ -1,0 +1,14 @@
+{
+  "findings": [
+    {
+      "location": "Paragraph 4, quoted passage",
+      "severity": "major",
+      "source_quote": "“in whom I am well pleased”",
+      "suggested_fix": "Tafsiri kauli hiyo kama “ninayependezwa naye” au “ambaye ninapendezwa naye,” ukihifadhi maana kwamba Mungu anapendezwa na huyo Mmoja.",
+      "translation_quote": "“ambaye ninapendezwa naye”"
+    }
+  ],
+  "outcome": "not_ready",
+  "reason": "Final review failed; a recovery continuation must pass admission",
+  "stage": "terminal"
+}

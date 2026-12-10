@@ -5,7 +5,6 @@
   "autonomous_recovery": false,
   "base_html_sha256": null,
   "base_metadata_sha256": null,
-  "batch": "9d7061e0cfa24266b0d161824177b6a1",
   "campaign": "auto-6d2c6dce4c5f91c1c06dcdf49200bf3063f29e1ff859831c1107407ad24eac27",
   "created_at": "2026-12-04T11:20:38+00:00",
   "events": [
@@ -68,25 +67,40 @@
         },
         "total_tokens": 8306
       }
-    }
-  ],
-  "failure_kind": "structured_response",
-  "findings": [
-    {
-      "location": "Paragraph 8, sentence beginning “Wasomi wa Kigiriki…”",
-      "severity": "major",
-      "source_quote": "“the Greek term from which husbandry is translated in our common version signifies a cultivated field.”",
-      "suggested_fix": "Replace “neno la Kigiriki lililotafsiriwa kuwa shamba katika tafsiri yetu ya kawaida” with “neno la Kigiriki ambalo katika tafsiri yetu ya kawaida limetafsiriwa kuwa ‘kilimo’ [au ‘utunzaji wa shamba’]” so the sentence preserves the source’s distinction between the common rendering and the proposed rendering “shamba.”",
-      "translation_quote": "“neno la Kigiriki lililotafsiriwa kuwa shamba katika tafsiri yetu ya kawaida linamaanisha shamba lililolimwa.”"
     },
     {
-      "location": "Paragraph 4, sentence beginning “Kama vile upepo mwanana…”",
-      "severity": "minor",
-      "source_quote": "“so the Spirit of God fans the heavenly graces implanted in the heart”",
-      "suggested_fix": "Replace “avishabikishavyo” with “hupeperusha juu ya” to convey the image of the Spirit wafting over the graces.",
-      "translation_quote": "“ndivyo Roho wa Mungu avishabikishavyo neema za mbinguni zilizopandwa moyoni”"
+      "model": "gpt-6-luna",
+      "stage": "review2",
+      "usage": {
+        "completion_tokens": 1071,
+        "completion_tokens_details": {
+          "accepted_prediction_tokens": 0,
+          "audio_tokens": 0,
+          "reasoning_tokens": 889,
+          "rejected_prediction_tokens": 0
+        },
+        "prompt_tokens": 5764,
+        "prompt_tokens_details": {
+          "audio_tokens": 0,
+          "cache_write_tokens": 4661,
+          "cached_tokens": 1100
+        },
+        "total_tokens": 6835
+      }
     }
   ],
+  "failure": "Final review failed; a recovery continuation must pass admission",
+  "failure_kind": "quality_rejection",
+  "findings": [
+    {
+      "location": "Paragraph beginning “Mtume Paulo…”",
+      "severity": "major",
+      "source_quote": "“the Greek term from which husbandry is translated in our common version”",
+      "suggested_fix": "Replace “kilimo” with “shamba” so the sentence reads: “neno la Kigiriki ambalo limetafsiriwa kuwa ‘shamba’ katika tafsiri yetu ya kawaida linamaanisha shamba lililolimwa.” This preserves the source’s point about the rendering being discussed and avoids contradicting the preceding quotation.",
+      "translation_quote": "“neno la Kigiriki ambalo limetafsiriwa kuwa ‘kilimo’ katika tafsiri yetu ya kawaida linamaanisha shamba lililolimwa.”"
+    }
+  ],
+  "finished_at": "2026-12-10T01:56:01+00:00",
   "id": "5e85d332da3a413085e7e8e84b254f12",
   "issue_id": "52c67fc6-2d91-51a3-ae55-c8134ad2ed53",
   "language": "swa",
@@ -175,7 +189,7 @@
     }
   },
   "protected": false,
-  "quality_score": 92,
+  "quality_score": 94,
   "rejection_reason": "Audit the full candidate against the authoritative English and substantiate each finding",
   "review_attempts": 2,
   "review_model": "gpt-6-luna",
@@ -195,7 +209,7 @@
     "total_reserved_usd": 0.088298,
     "version": 1
   },
-  "status": "in_batch",
+  "status": "not_ready",
   "translation_attempts": 2,
   "translation_key": "49470c63658385b17c426bcf895145789de38b728349677f08ade1c5bf5b0dd6",
   "translation_model_actual": "gpt-6-luna"

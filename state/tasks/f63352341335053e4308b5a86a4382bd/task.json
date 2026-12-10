@@ -5,7 +5,6 @@
   "autonomous_recovery": false,
   "base_html_sha256": null,
   "base_metadata_sha256": null,
-  "batch": "9d7061e0cfa24266b0d161824177b6a1",
   "campaign": "auto-6d2c6dce4c5f91c1c06dcdf49200bf3063f29e1ff859831c1107407ad24eac27",
   "created_at": "2026-12-04T11:20:41+00:00",
   "events": [
@@ -68,25 +67,31 @@
         },
         "total_tokens": 10218
       }
+    },
+    {
+      "model": "gpt-6-luna",
+      "stage": "review2",
+      "usage": {
+        "completion_tokens": 583,
+        "completion_tokens_details": {
+          "accepted_prediction_tokens": 0,
+          "audio_tokens": 0,
+          "reasoning_tokens": 545,
+          "rejected_prediction_tokens": 0
+        },
+        "prompt_tokens": 6927,
+        "prompt_tokens_details": {
+          "audio_tokens": 0,
+          "cache_write_tokens": 5824,
+          "cached_tokens": 1100
+        },
+        "total_tokens": 7510
+      }
     }
   ],
   "failure_kind": "structured_response",
-  "findings": [
-    {
-      "location": "Article paragraph beginning “Never before had I considered…”",
-      "severity": "major",
-      "source_quote": "“Dorothy and I walked through Roman’s road together”",
-      "suggested_fix": "“Ek en Dorothy het saam die Romeinepad deurgegaan”",
-      "translation_quote": "“Ek en Dorothy het saam deur die Romeinse pad geloop”"
-    },
-    {
-      "location": "Article paragraph beginning “At the start Dorothy was displeased…”",
-      "severity": "minor",
-      "source_quote": "“Surely all teenagers were self-centered”",
-      "suggested_fix": "“Alle tieners was tog selfgesentreerd”",
-      "translation_quote": "“Al tieners was tog selfgesentreerd”"
-    }
-  ],
+  "findings": [],
+  "finished_at": "2026-12-10T01:56:28+00:00",
   "id": "f63352341335053e4308b5a86a4382bd",
   "issue_id": "58e5607a-c1e0-472f-9c84-1527f23cc887",
   "language": "afr",
@@ -175,7 +180,7 @@
     }
   },
   "protected": false,
-  "quality_score": 93,
+  "quality_score": 99,
   "rejection_reason": "Audit the full candidate against the authoritative English and substantiate each finding",
   "review_attempts": 2,
   "review_model": "gpt-6-luna",
@@ -195,7 +200,7 @@
     "total_reserved_usd": 0.08901,
     "version": 1
   },
-  "status": "in_batch",
+  "status": "complete",
   "translation_attempts": 2,
   "translation_key": "4392914863dd238715ec22024f7973283dbdc3c99f1791cbaaf8ba4ed9c15408",
   "translation_model_actual": "gpt-6-luna"

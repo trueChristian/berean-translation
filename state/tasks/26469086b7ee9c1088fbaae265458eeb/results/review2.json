@@ -1,0 +1,38 @@
+{
+  "provenance": {
+    "model": "gpt-6-luna",
+    "request_id": "f48685f4-f354-44ea-a089-ece4921e1405",
+    "response_id": "chatcmpl-EtNJXwCbV6lkcvIPhkebWspyt0rwP",
+    "usage": {
+      "completion_tokens": 1012,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 905,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 1758,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 655,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 2770
+    }
+  },
+  "received_at": "2026-12-10T01:55:51+00:00",
+  "result": {
+    "findings": [
+      {
+        "location": "Poem, stanza 3, line 2",
+        "severity": "minor",
+        "source_quote": "Yes, as the master shall the servant be,",
+        "suggested_fix": "Ja, soos die Meester, so sal die dienskneg wees,",
+        "translation_quote": "Ja, soos die Meester sal die dienskneg wees,"
+      }
+    ],
+    "findings_complete": true,
+    "passed": true,
+    "score": 98
+  }
+}

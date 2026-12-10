@@ -1,0 +1,32 @@
+{
+  "received_at": "2026-12-10T01:56:18+00:00",
+  "response": {
+    "content": "{\"findings\":[{\"location\":\"Opening paragraph\",\"severity\":\"minor\",\"source_quote\":\"“Or, perhaps, even lynched.”\",\"suggested_fix\":\"“Of dalk selfs deur ’n skare gelynch.”\",\"translation_quote\":\"“Of dalk selfs deur ’n skare opgehang te word.”\"},{\"location\":\"“Die Swart Regiment” section, first paragraph\",\"severity\":\"minor\",\"source_quote\":\"“picking up their long rifles and shooting a British soldier.”\",\"suggested_fix\":\"“hulle lang gewere opneem en op ’n Britse soldaat skiet.”\",\"translation_quote\":\"“hulle lang gewere opneem en ’n Britse soldaat doodskiet.”\"}],\"findings_complete\":true,\"passed\":true,\"score\":98}",
+    "content_bytes": 642,
+    "content_evidence_truncated": false,
+    "content_sha256": "1c46816c2a5d6c7d2f646c403db4617f40b1d07c7d06035cf14222cbba8c70ba",
+    "finish_reason": "stop",
+    "model": "gpt-6-luna",
+    "outcome": "structured_response",
+    "provider_failure": null,
+    "usage": {
+      "completion_tokens": 684,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 512,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 8080,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 6977,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 8764
+    }
+  },
+  "review_attempts": 2,
+  "stage": "review2",
+  "translation_attempts": 2
+}

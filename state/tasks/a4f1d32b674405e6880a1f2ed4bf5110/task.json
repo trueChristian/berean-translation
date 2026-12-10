@@ -5,7 +5,6 @@
   "autonomous_recovery": false,
   "base_html_sha256": null,
   "base_metadata_sha256": null,
-  "batch": "9d7061e0cfa24266b0d161824177b6a1",
   "campaign": "auto-6d2c6dce4c5f91c1c06dcdf49200bf3063f29e1ff859831c1107407ad24eac27",
   "created_at": "2026-12-04T11:20:39+00:00",
   "events": [
@@ -68,39 +67,40 @@
         },
         "total_tokens": 9519
       }
+    },
+    {
+      "model": "gpt-6-luna",
+      "stage": "review2",
+      "usage": {
+        "completion_tokens": 802,
+        "completion_tokens_details": {
+          "accepted_prediction_tokens": 0,
+          "audio_tokens": 0,
+          "reasoning_tokens": 665,
+          "rejected_prediction_tokens": 0
+        },
+        "prompt_tokens": 6343,
+        "prompt_tokens_details": {
+          "audio_tokens": 0,
+          "cache_write_tokens": 5240,
+          "cached_tokens": 1100
+        },
+        "total_tokens": 7145
+      }
     }
   ],
-  "failure_kind": "structured_response",
+  "failure": "Final review failed; a recovery continuation must pass admission",
+  "failure_kind": "quality_rejection",
   "findings": [
     {
-      "location": "HTML, paragraph 4",
+      "location": "HTML paragraph 4",
       "severity": "major",
-      "source_quote": "Just as this question was arising in my heart, J’s mother shared with me that J had been molested by her boyfriend.",
-      "suggested_fix": "وفيما كان هذا السؤال يخطر ببالي، أخبرتني أم ج. أن صديقها (صديق أم ج.) كان قد اعتدى على ج. جنسيًا.",
-      "translation_quote": "وفي اللحظة التي خطر فيها هذا السؤال ببالي، أخبرتني أم ج. أن صديقها كان قد اعتدى على ج. جنسيًا."
-    },
-    {
-      "location": "HTML, paragraph 9",
-      "severity": "major",
-      "source_quote": "For some of our girls this seemed a trial of discomfort, something new they didn’t think they wanted to adjust to, but getting excited about them myself and wearing them has helped.",
-      "suggested_fix": "بدا ذلك لبعض فتياتنا اختبارًا مزعجًا؛ أمرًا جديدًا لم يظنن أنهن يردن التعود عليه، لكن إظهاري حماسي له وارتدائي هذه الملابس ساعدهن.",
-      "translation_quote": "بدا ذلك لبعض فتياتنا اختبارًا مزعجًا؛ أمرًا جديدًا لم يظنن أنهن يردن التعود عليه، لكن حماسي له وارتدائي إياه ساعدهما."
-    },
-    {
-      "location": "HTML, paragraph 10",
-      "severity": "major",
-      "source_quote": "Then we have learned to have en eagle’s eye over the books we let our children see and read.",
-      "suggested_fix": "ثم تعلمنا أن نراقب الكتب التي نسمح لأطفالنا برؤيتها وقراءتها بعين الصقر.",
-      "translation_quote": "ثم تعلمنا أن نراقب الكتب التي نسمح لأطفالنا برؤيتها وقراءتها بعين الصقر."
-    },
-    {
-      "location": "HTML, paragraph 13",
-      "severity": "major",
-      "source_quote": "Inform them that they should never let anyone touch them or see them.",
-      "suggested_fix": "أخبروهم أنه ينبغي ألا يدعوا أحدًا يلمس أجزاء أجسادهم الخاصة أو يراها.",
-      "translation_quote": "أخبروهم أنه ينبغي ألا يدعوا أحدًا يلمسهم أو يراهم."
+      "source_quote": "J had been molested by her boyfriend.",
+      "suggested_fix": "استبدل «صديق أم ج.» بـ«صديق ج.» ليصبح المعنى: «أخبرتني أم ج. أن صديق ج. كان قد اعتدى عليها جنسيًا».",
+      "translation_quote": "أخبرتني أم ج. أن صديق أم ج. كان قد اعتدى على ج. جنسيًا."
     }
   ],
+  "finished_at": "2026-12-10T01:56:13+00:00",
   "id": "a4f1d32b674405e6880a1f2ed4bf5110",
   "issue_id": "53fc67f3-b7cd-4f33-a6d7-1e506a2154b0",
   "language": "ara",
@@ -189,7 +189,7 @@
     }
   },
   "protected": false,
-  "quality_score": 91,
+  "quality_score": 92,
   "rejection_reason": "Audit the full candidate against the authoritative English and substantiate each finding",
   "review_attempts": 2,
   "review_model": "gpt-6-luna",
@@ -209,7 +209,7 @@
     "total_reserved_usd": 0.088798,
     "version": 1
   },
-  "status": "in_batch",
+  "status": "not_ready",
   "translation_attempts": 2,
   "translation_key": "6a89dbe75562ac7392d5e13c43ddee9cf6e1686269248b9afbb040594f5e8bb8",
   "translation_model_actual": "gpt-6-luna"

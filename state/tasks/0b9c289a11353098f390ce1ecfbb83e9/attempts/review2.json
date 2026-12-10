@@ -1,0 +1,32 @@
+{
+  "received_at": "2026-12-10T01:55:46+00:00",
+  "response": {
+    "content": "{\"findings\":[{\"location\":\"Conclusion, journal entry dated 4 août 1806\",\"severity\":\"major\",\"source_quote\":\"“not for my own sake, but for His.”\",\"suggested_fix\":\"« non pas pour mon propre intérêt, mais pour le sien. »\",\"translation_quote\":\"« non pas pour mon propre mérite, mais pour l’amour de Jésus. »\"}],\"findings_complete\":true,\"passed\":false,\"score\":94}",
+    "content_bytes": 371,
+    "content_evidence_truncated": false,
+    "content_sha256": "5995f95ddfb297a5dcf3e9c27870c3a2545db3fe3038351b04717949cabf875a",
+    "finish_reason": "stop",
+    "model": "gpt-6-luna",
+    "outcome": "structured_response",
+    "provider_failure": null,
+    "usage": {
+      "completion_tokens": 579,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 474,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 9042,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 7939,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 9621
+    }
+  },
+  "review_attempts": 2,
+  "stage": "review2",
+  "translation_attempts": 2
+}

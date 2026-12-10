@@ -1,0 +1,32 @@
+{
+  "received_at": "2026-12-10T01:56:17+00:00",
+  "response": {
+    "content": "{\"findings\":[{\"location\":\"HTML, paragraph beginning “Det rådde torka i området”\",\"severity\":\"major\",\"source_quote\":\"“Elisha was a man of like-passion and he prayed and it didn’t rain and he prayed and it rained.”\",\"suggested_fix\":\"Replace “Elia” with “Elisha” to preserve the biblical figure named in the source.\",\"translation_quote\":\"“Där står att Elia var en människa med samma natur som vi. Han bad, och det regnade inte; han bad igen, och det regnade.”\"}],\"findings_complete\":true,\"passed\":false,\"score\":92}",
+    "content_bytes": 538,
+    "content_evidence_truncated": false,
+    "content_sha256": "21a8bb9b9927d67a1672fd653efaa4c1298b39175dd151752dc019045dd61bc9",
+    "finish_reason": "stop",
+    "model": "gpt-6-luna",
+    "outcome": "structured_response",
+    "provider_failure": null,
+    "usage": {
+      "completion_tokens": 810,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 657,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 8371,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 7268,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 9181
+    }
+  },
+  "review_attempts": 1,
+  "stage": "review2",
+  "translation_attempts": 2
+}

@@ -5,7 +5,6 @@
   "autonomous_recovery": false,
   "base_html_sha256": null,
   "base_metadata_sha256": null,
-  "batch": "9d7061e0cfa24266b0d161824177b6a1",
   "campaign": "auto-6d2c6dce4c5f91c1c06dcdf49200bf3063f29e1ff859831c1107407ad24eac27",
   "created_at": "2026-12-04T11:20:39+00:00",
   "events": [
@@ -68,18 +67,31 @@
         },
         "total_tokens": 9228
       }
+    },
+    {
+      "model": "gpt-6-luna",
+      "stage": "review2",
+      "usage": {
+        "completion_tokens": 986,
+        "completion_tokens_details": {
+          "accepted_prediction_tokens": 0,
+          "audio_tokens": 0,
+          "reasoning_tokens": 947,
+          "rejected_prediction_tokens": 0
+        },
+        "prompt_tokens": 6322,
+        "prompt_tokens_details": {
+          "audio_tokens": 0,
+          "cache_write_tokens": 5219,
+          "cached_tokens": 1100
+        },
+        "total_tokens": 7308
+      }
     }
   ],
   "failure_kind": "structured_response",
-  "findings": [
-    {
-      "location": "HTML, paragraph 4, the narrator’s prayer",
-      "severity": "major",
-      "source_quote": "“God, give me the faith like Abraham had. I do not give only this child, but all the children You bless us with, for Your service to use any way You desire.”",
-      "suggested_fix": "“Mungu, nipe imani kama aliyokuwa nayo Abrahamu. Simkabidhi tu mtoto huyu, bali watoto wote Utakaotubariki nao, kwa ajili ya utumishi Wako, ili uwatumie kwa njia yoyote unayotaka.”",
-      "translation_quote": "“Mungu, nipe imani kama aliyokuwa nayo Abrahamu. Simtoi mtoto huyu tu, bali watoto wote Utakaotubariki nao, kwa ajili ya utumishi Wako, ili uwatumie kwa njia yoyote unayotaka.”"
-    }
-  ],
+  "findings": [],
+  "finished_at": "2026-12-10T01:56:16+00:00",
   "id": "b2dca83e5982c0c7d01af28a6476cb29",
   "issue_id": "53fc67f3-b7cd-4f33-a6d7-1e506a2154b0",
   "language": "swa",
@@ -168,7 +180,7 @@
     }
   },
   "protected": false,
-  "quality_score": 92,
+  "quality_score": 97,
   "rejection_reason": "Audit the full candidate against the authoritative English and substantiate each finding",
   "review_attempts": 2,
   "review_model": "gpt-6-luna",
@@ -188,7 +200,7 @@
     "total_reserved_usd": 0.088564,
     "version": 1
   },
-  "status": "in_batch",
+  "status": "complete",
   "translation_attempts": 2,
   "translation_key": "5008a10e4330ab0fe9a2d0f97d82350f272cc9da1e75367bdad121f9b99feb0f",
   "translation_model_actual": "gpt-6-luna"

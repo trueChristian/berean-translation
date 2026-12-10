@@ -5,7 +5,6 @@
   "autonomous_recovery": false,
   "base_html_sha256": null,
   "base_metadata_sha256": null,
-  "batch": "9d7061e0cfa24266b0d161824177b6a1",
   "campaign": "auto-6d2c6dce4c5f91c1c06dcdf49200bf3063f29e1ff859831c1107407ad24eac27",
   "created_at": "2026-12-04T11:20:40+00:00",
   "events": [
@@ -48,18 +47,39 @@
         },
         "total_tokens": 3309
       }
+    },
+    {
+      "model": "gpt-6-luna",
+      "stage": "review2",
+      "usage": {
+        "completion_tokens": 758,
+        "completion_tokens_details": {
+          "accepted_prediction_tokens": 0,
+          "audio_tokens": 0,
+          "reasoning_tokens": 639,
+          "rejected_prediction_tokens": 0
+        },
+        "prompt_tokens": 2639,
+        "prompt_tokens_details": {
+          "audio_tokens": 0,
+          "cache_write_tokens": 1536,
+          "cached_tokens": 1100
+        },
+        "total_tokens": 3397
+      }
     }
   ],
   "failure_kind": "structured_response",
   "findings": [
     {
-      "location": "HTML/metadata contract",
-      "severity": "critical",
-      "source_quote": "",
-      "suggested_fix": "Article UUID mismatch",
-      "translation_quote": ""
+      "location": "HTML paragraph 2",
+      "severity": "minor",
+      "source_quote": "Their mother, who was an invalid",
+      "suggested_fix": "وقبيل مغادرتهم، نادتهم أمهم، وكانت طريحة الفراش، إلى جوار سريرها وقالت:",
+      "translation_quote": "نادتهم أمهم، وكانت مقعدة، إلى جوار سريرها وقالت:"
     }
   ],
+  "finished_at": "2026-12-10T01:56:17+00:00",
   "id": "b5e5e51df18cfaadd78f607a578f2245",
   "issue_id": "5506718d-515a-46be-9107-b916f8f90710",
   "language": "ara",
@@ -148,9 +168,11 @@
     }
   },
   "protected": false,
+  "quality_score": 98,
   "rejection_reason": "Audit the full candidate against the authoritative English and substantiate each finding",
   "review_attempts": 1,
   "review_model": "gpt-6-luna",
+  "review_model_actual": "gpt-6-luna",
   "source_snapshot": "state/sources/ccff7d369ed945c29bdd4df0499011acbf0506f232165670062a6ca77af57057.json",
   "stage": "review2",
   "stage_budget": {
@@ -166,7 +188,7 @@
     "total_reserved_usd": 0.086401,
     "version": 1
   },
-  "status": "in_batch",
+  "status": "complete",
   "translation_attempts": 2,
   "translation_key": "9dca07382e2069004b2885da8481085ad1efdf694f3158663b06fcb2eff8b6d1",
   "translation_model_actual": "gpt-6-luna"

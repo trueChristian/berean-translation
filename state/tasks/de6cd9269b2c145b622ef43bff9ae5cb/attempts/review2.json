@@ -1,0 +1,32 @@
+{
+  "received_at": "2026-12-10T01:56:23+00:00",
+  "response": {
+    "content": "{\"findings\":[{\"location\":\"Paragraph beginning “'n Amptelike verklaring”\",\"severity\":\"minor\",\"source_quote\":\"“No one religion can irradiate another,” it said\",\"suggested_fix\":\"“Geen godsdiens kan 'n ander verlig nie,” lui dit\",\"translation_quote\":\"“Geen godsdiens kan 'n ander bestraal nie,” lui dit\"}],\"findings_complete\":true,\"passed\":true,\"score\":98}",
+    "content_bytes": 368,
+    "content_evidence_truncated": false,
+    "content_sha256": "be0b219246024681e39bb5cb2816437494ab0ce721782bec3aea0598f23b3604",
+    "finish_reason": "stop",
+    "model": "gpt-6-luna",
+    "outcome": "structured_response",
+    "provider_failure": null,
+    "usage": {
+      "completion_tokens": 834,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 723,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 5132,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 4029,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 5966
+    }
+  },
+  "review_attempts": 2,
+  "stage": "review2",
+  "translation_attempts": 2
+}

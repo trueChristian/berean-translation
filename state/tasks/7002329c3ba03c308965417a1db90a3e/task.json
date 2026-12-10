@@ -5,7 +5,6 @@
   "autonomous_recovery": false,
   "base_html_sha256": null,
   "base_metadata_sha256": null,
-  "batch": "9d7061e0cfa24266b0d161824177b6a1",
   "campaign": "auto-6d2c6dce4c5f91c1c06dcdf49200bf3063f29e1ff859831c1107407ad24eac27",
   "created_at": "2026-12-04T11:20:40+00:00",
   "events": [
@@ -68,18 +67,31 @@
         },
         "total_tokens": 7617
       }
+    },
+    {
+      "model": "gpt-6-luna",
+      "stage": "review2",
+      "usage": {
+        "completion_tokens": 488,
+        "completion_tokens_details": {
+          "accepted_prediction_tokens": 0,
+          "audio_tokens": 0,
+          "reasoning_tokens": 456,
+          "rejected_prediction_tokens": 0
+        },
+        "prompt_tokens": 5411,
+        "prompt_tokens_details": {
+          "audio_tokens": 0,
+          "cache_write_tokens": 4308,
+          "cached_tokens": 1100
+        },
+        "total_tokens": 5899
+      }
     }
   ],
   "failure_kind": "structured_response",
-  "findings": [
-    {
-      "location": "Paragraph beginning “Vrydagmiddag 22 Junie”",
-      "severity": "major",
-      "source_quote": "Our Land Rover Discovery normally seats seven American style or about twenty African style.",
-      "suggested_fix": "Ons Land Rover Discovery het gewoonlik sitplek vir sewe mense volgens die Amerikaanse manier, of sowat twintig volgens die Afrika-manier.",
-      "translation_quote": "Ons Land Rover Discovery het gewoonlik sitplek vir sewe mense volgens die Amerikaanse manier, of sowat twintig volgens die Afrikaanse manier."
-    }
-  ],
+  "findings": [],
+  "finished_at": "2026-12-10T01:56:06+00:00",
   "id": "7002329c3ba03c308965417a1db90a3e",
   "issue_id": "53fc67f3-b7cd-4f33-a6d7-1e506a2154b0",
   "language": "afr",
@@ -168,7 +180,7 @@
     }
   },
   "protected": false,
-  "quality_score": 94,
+  "quality_score": 100,
   "rejection_reason": "Audit the full candidate against the authoritative English and substantiate each finding",
   "review_attempts": 2,
   "review_model": "gpt-6-luna",
@@ -188,7 +200,7 @@
     "total_reserved_usd": 0.088065,
     "version": 1
   },
-  "status": "in_batch",
+  "status": "complete",
   "translation_attempts": 2,
   "translation_key": "91f5fc5e29e46cc8f164fa4049cce4f2494caa5c1f6906d9c7ff173b80f2feb3",
   "translation_model_actual": "gpt-6-luna"

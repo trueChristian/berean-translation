@@ -1,0 +1,32 @@
+{
+  "received_at": "2026-12-10T01:55:45+00:00",
+  "response": {
+    "content": "{\"findings\":[{\"location\":\"ציטוט הפתיחה\",\"severity\":\"major\",\"source_quote\":\"“...in meekness instructing those that oppose themselves;”\",\"suggested_fix\":\"החליפו את ״המתנגדים לו״ ב״המתנגדים לעצמם״ כדי לשמר את מושא ההתנגדות שבנוסח המקור.\",\"translation_quote\":\"״...ולהדריך בענווה את המתנגדים לו;״\"}],\"findings_complete\":true,\"passed\":false,\"score\":94}",
+    "content_bytes": 456,
+    "content_evidence_truncated": false,
+    "content_sha256": "5b579d672980f8f907e82687a2732f6d69ef4f172f2bdcc61b7b6a7a95db0310",
+    "finish_reason": "stop",
+    "model": "gpt-6-luna",
+    "outcome": "structured_response",
+    "provider_failure": null,
+    "usage": {
+      "completion_tokens": 1337,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 1200,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 11812,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 10709,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 13149
+    }
+  },
+  "review_attempts": 2,
+  "stage": "review2",
+  "translation_attempts": 2
+}

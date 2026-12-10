@@ -1,0 +1,32 @@
+{
+  "received_at": "2026-12-10T01:56:06+00:00",
+  "response": {
+    "content": "{\"findings\":[{\"location\":\"Opening paragraph\",\"severity\":\"minor\",\"source_quote\":\"“Michael was one of ‘the radicals,’ a rebaptizer, commonly known as an Anabaptist.”\",\"suggested_fix\":\"Vervang ‘een herdoopte’ door ‘een herdoper’.\",\"translation_quote\":\"“Michael was een van ‘de radicalen’, een herdoopte, algemeen bekend als anabaptist.”\"},{\"location\":\"Schleitheim Confession, article 2\",\"severity\":\"major\",\"source_quote\":\"“Church discipline is applied by withholding fellowship.”\",\"suggested_fix\":\"Vervang ‘door de gemeenschap te onthouden’ door ‘door iemand de gemeenschap te ontzeggen’.\",\"translation_quote\":\"“Kerkelijke tucht wordt toegepast door de gemeenschap te onthouden.”\"}],\"findings_complete\":true,\"passed\":false,\"score\":94}",
+    "content_bytes": 771,
+    "content_evidence_truncated": false,
+    "content_sha256": "d2fb0b5f4c2a1ea8868a1bd17fa16d7a6c3a98c236b8332a1778024aeec1013c",
+    "finish_reason": "stop",
+    "model": "gpt-6-luna",
+    "outcome": "structured_response",
+    "provider_failure": null,
+    "usage": {
+      "completion_tokens": 1052,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 851,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 20111,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 19008,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 21163
+    }
+  },
+  "review_attempts": 2,
+  "stage": "review2",
+  "translation_attempts": 2
+}

@@ -1,0 +1,38 @@
+{
+  "provenance": {
+    "model": "gpt-6-luna",
+    "request_id": "cd890ff1-43e6-4a22-be1b-12ff01f8cb4f",
+    "response_id": "chatcmpl-EtNJcMxj88Rz78qjokv83jifSwfbk",
+    "usage": {
+      "completion_tokens": 982,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 784,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 18737,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 17634,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 19719
+    }
+  },
+  "received_at": "2026-12-10T01:56:03+00:00",
+  "result": {
+    "findings": [
+      {
+        "location": "Letterwoord, direct na de inleidende alinea",
+        "severity": "minor",
+        "source_quote": "“Christ (1 Corinthians) / Expects (Ephesians) / Christians (Colossians) / To (1 Timothy) / Teach (Titus) / Purity (1 Peter)”",
+        "suggested_fix": "Maak hiervan een consequent Nederlands geheugensteuntje en laat de gemarkeerde beginletters overeenkomen met de Nederlandse boektitels; zorg dat de woorden samen een herkenbaar letterwoord vormen.",
+        "translation_quote": "“Christus (1 Korintiërs) / Verwacht (Efeziërs) / Christenen (Kolossenzen) / Te (1 Timotheüs) / Leren (Titus) / Zuiverheid (1 Petrus)”"
+      }
+    ],
+    "findings_complete": true,
+    "passed": true,
+    "score": 97
+  }
+}

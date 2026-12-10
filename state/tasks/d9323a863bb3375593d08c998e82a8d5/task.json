@@ -5,7 +5,6 @@
   "autonomous_recovery": false,
   "base_html_sha256": null,
   "base_metadata_sha256": null,
-  "batch": "9d7061e0cfa24266b0d161824177b6a1",
   "campaign": "auto-6d2c6dce4c5f91c1c06dcdf49200bf3063f29e1ff859831c1107407ad24eac27",
   "created_at": "2026-12-04T11:20:40+00:00",
   "events": [
@@ -68,32 +67,31 @@
         },
         "total_tokens": 12457
       }
+    },
+    {
+      "model": "gpt-6-luna",
+      "stage": "review2",
+      "usage": {
+        "completion_tokens": 894,
+        "completion_tokens_details": {
+          "accepted_prediction_tokens": 0,
+          "audio_tokens": 0,
+          "reasoning_tokens": 856,
+          "rejected_prediction_tokens": 0
+        },
+        "prompt_tokens": 8365,
+        "prompt_tokens_details": {
+          "audio_tokens": 0,
+          "cache_write_tokens": 7262,
+          "cached_tokens": 1100
+        },
+        "total_tokens": 9259
+      }
     }
   ],
   "failure_kind": "structured_response",
-  "findings": [
-    {
-      "location": "Paragraphs 8, 10–11, 14, 18–19 (references to the witch doctor)",
-      "severity": "major",
-      "source_quote": "“the witch doctor got after him”; “the witch doctor was not excited”; “that witch doctor went up and down railing at the people”; “With the witch doctor at the head”; “The witch doctor said”; “tell him (the witch doctor) to go away.”",
-      "suggested_fix": "Use masculine wording and retain the role «trollmannen» throughout these passages, including «trollmannen vendte seg mot ham», «han var svært sint», «trollmannen gikk … og skjelte ut folk», «med trollmannen i spissen», «trollmannen sa» and «si til ham [trollmannen] at han skal gå».",
-      "translation_quote": "“medisinkvinnen vendte seg mot ham”; “hun var svært sint”; “medisinkvinnen fram og tilbake”; “Med medisinkvinnen i spissen”; “Medisinkvinnen sa”; “si til henne [medisinkvinnen] at hun skal gå.”"
-    },
-    {
-      "location": "Paragraph about the drought and prayer for rain",
-      "severity": "major",
-      "source_quote": "“Elisha was a man of like-passion and he prayed and it didn’t rain and he prayed and it rained.”",
-      "suggested_fix": "Replace «Elia» with «Elisja» in the quotation: «Den sier at Elisja var et menneske med samme natur som oss. Han ba, og det regnet ikke; han ba igjen, og det regnet.»",
-      "translation_quote": "“Den sier at Elia var et menneske med samme natur som oss. Han ba, og det regnet ikke; han ba igjen, og det regnet.”"
-    },
-    {
-      "location": "Paragraph beginning “He got his outfit and his passage”",
-      "severity": "major",
-      "source_quote": "“He got his outfit and his passage (he carried his whole outfit in one little suitcase)”",
-      "suggested_fix": "Render “his passage” as his travel passage/ticket, not travel documents; for example: «Han fikk med seg utstyret sitt og billetten (alt utstyret hadde han i én liten koffert)».",
-      "translation_quote": "“Han fikk med seg utstyret sitt og reisepapirene (alt utstyret hadde han i én liten koffert)”"
-    }
-  ],
+  "findings": [],
+  "finished_at": "2026-12-10T01:56:22+00:00",
   "id": "d9323a863bb3375593d08c998e82a8d5",
   "issue_id": "53fc67f3-b7cd-4f33-a6d7-1e506a2154b0",
   "language": "nob",
@@ -182,7 +180,7 @@
     }
   },
   "protected": false,
-  "quality_score": 89,
+  "quality_score": 98,
   "rejection_reason": "Audit the full candidate against the authoritative English and substantiate each finding",
   "review_attempts": 2,
   "review_model": "gpt-6-luna",
@@ -202,7 +200,7 @@
     "total_reserved_usd": 0.089945,
     "version": 1
   },
-  "status": "in_batch",
+  "status": "complete",
   "translation_attempts": 2,
   "translation_key": "7904812e56b98dc77304ac18a1f32593eccaa42e0816ae8a21f8dddab2af7533",
   "translation_model_actual": "gpt-6-luna"

@@ -5,7 +5,6 @@
   "autonomous_recovery": false,
   "base_html_sha256": null,
   "base_metadata_sha256": null,
-  "batch": "9d7061e0cfa24266b0d161824177b6a1",
   "campaign": "auto-6d2c6dce4c5f91c1c06dcdf49200bf3063f29e1ff859831c1107407ad24eac27",
   "created_at": "2026-12-04T11:20:40+00:00",
   "events": [
@@ -48,18 +47,39 @@
         },
         "total_tokens": 12223
       }
+    },
+    {
+      "model": "gpt-6-luna",
+      "stage": "review2",
+      "usage": {
+        "completion_tokens": 1067,
+        "completion_tokens_details": {
+          "accepted_prediction_tokens": 0,
+          "audio_tokens": 0,
+          "reasoning_tokens": 942,
+          "rejected_prediction_tokens": 0
+        },
+        "prompt_tokens": 8344,
+        "prompt_tokens_details": {
+          "audio_tokens": 0,
+          "cache_write_tokens": 7241,
+          "cached_tokens": 1100
+        },
+        "total_tokens": 9411
+      }
     }
   ],
   "failure_kind": "structured_response",
   "findings": [
     {
-      "location": "HTML/metadata contract",
-      "severity": "critical",
-      "source_quote": "",
-      "suggested_fix": "HTML structure, IDs, links, or immutable attributes changed; first difference at signature[33]: source /article[1]/p[15]/sup[1] ('start', 'sup', ()); translation /article[1]/p[15] ('end', 'p')",
-      "translation_quote": ""
+      "location": "Paragraf tentang beduk dan hujan",
+      "severity": "minor",
+      "source_quote": "“You go and as you are going, lo, I am with you always.”",
+      "suggested_fix": "“Pergilah, dan sementara kamu pergi, ketahuilah bahwa Aku menyertai kamu senantiasa.”",
+      "translation_quote": "“Pergilah, dan lihatlah, Aku menyertai kamu senantiasa.”"
     }
   ],
+  "finished_at": "2026-12-10T01:56:15+00:00",
   "id": "ac1d95b176a329480f68dababe29f7e8",
   "issue_id": "53fc67f3-b7cd-4f33-a6d7-1e506a2154b0",
   "language": "ind",
@@ -148,9 +168,11 @@
     }
   },
   "protected": false,
+  "quality_score": 96,
   "rejection_reason": "Audit the full candidate against the authoritative English and substantiate each finding",
   "review_attempts": 1,
   "review_model": "gpt-6-luna",
+  "review_model_actual": "gpt-6-luna",
   "source_snapshot": "state/sources/954605e41f35e649abf9e11c06c734d508f5ba3ad1d9da82c12ae86d893cd288.json",
   "stage": "review2",
   "stage_budget": {
@@ -166,7 +188,7 @@
     "total_reserved_usd": 0.089939,
     "version": 1
   },
-  "status": "in_batch",
+  "status": "complete",
   "translation_attempts": 2,
   "translation_key": "7904812e56b98dc77304ac18a1f32593eccaa42e0816ae8a21f8dddab2af7533",
   "translation_model_actual": "gpt-6-luna"

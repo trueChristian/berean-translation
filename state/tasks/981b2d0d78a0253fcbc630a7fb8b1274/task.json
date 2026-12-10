@@ -5,7 +5,6 @@
   "autonomous_recovery": false,
   "base_html_sha256": null,
   "base_metadata_sha256": null,
-  "batch": "9d7061e0cfa24266b0d161824177b6a1",
   "campaign": "auto-6d2c6dce4c5f91c1c06dcdf49200bf3063f29e1ff859831c1107407ad24eac27",
   "created_at": "2026-12-04T11:20:40+00:00",
   "events": [
@@ -68,18 +67,31 @@
         },
         "total_tokens": 3784
       }
+    },
+    {
+      "model": "gpt-6-luna",
+      "stage": "review2",
+      "usage": {
+        "completion_tokens": 486,
+        "completion_tokens_details": {
+          "accepted_prediction_tokens": 0,
+          "audio_tokens": 0,
+          "reasoning_tokens": 454,
+          "rejected_prediction_tokens": 0
+        },
+        "prompt_tokens": 2824,
+        "prompt_tokens_details": {
+          "audio_tokens": 0,
+          "cache_write_tokens": 1721,
+          "cached_tokens": 1100
+        },
+        "total_tokens": 3310
+      }
     }
   ],
   "failure_kind": "structured_response",
-  "findings": [
-    {
-      "location": "HTML, final reader letter",
-      "severity": "major",
-      "source_quote": "“For behold, He tries the reins to give every man according to His Deeds.”",
-      "suggested_fix": "«For se, han prøver nyrene for å gi hver enkelt etter hans gjerninger.»",
-      "translation_quote": "«for se, han prøver nyrene for å lønne hver mann etter hans gjerninger.»"
-    }
-  ],
+  "findings": [],
+  "finished_at": "2026-12-10T01:56:12+00:00",
   "id": "981b2d0d78a0253fcbc630a7fb8b1274",
   "issue_id": "5506718d-515a-46be-9107-b916f8f90710",
   "language": "nob",
@@ -168,7 +180,7 @@
     }
   },
   "protected": false,
-  "quality_score": 96,
+  "quality_score": 99,
   "rejection_reason": "Audit the full candidate against the authoritative English and substantiate each finding",
   "review_attempts": 2,
   "review_model": "gpt-6-luna",
@@ -188,7 +200,7 @@
     "total_reserved_usd": 0.08649,
     "version": 1
   },
-  "status": "in_batch",
+  "status": "complete",
   "translation_attempts": 2,
   "translation_key": "f5186079b0ccf0637fb2713172db8797dcad6a870a535becdc6ac900cccd18da",
   "translation_model_actual": "gpt-6-luna"

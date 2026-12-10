@@ -1,0 +1,38 @@
+{
+  "provenance": {
+    "model": "gpt-6-luna",
+    "request_id": "c7823232-6506-4071-9b08-dfcb64c3559f",
+    "response_id": "chatcmpl-EtNJs7A74rEJvvIRhvXdpmWL80B4g",
+    "usage": {
+      "completion_tokens": 726,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 592,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 10803,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 9700,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 11529
+    }
+  },
+  "received_at": "2026-12-10T01:56:04+00:00",
+  "result": {
+    "findings": [
+      {
+        "location": "Alinea 7, zin over het besef van God",
+        "severity": "minor",
+        "source_quote": "“the consciousness of God and the demands that that awareness brings on its life”",
+        "suggested_fix": "Vervang ‘het besef van God&lt; en de eisen’ door ‘het besef van God en de eisen’.",
+        "translation_quote": "“het besef van God&lt; en de eisen die dat besef aan haar leven stelt”"
+      }
+    ],
+    "findings_complete": true,
+    "passed": true,
+    "score": 99
+  }
+}

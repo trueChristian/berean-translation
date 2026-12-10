@@ -1,0 +1,21 @@
+{
+  "findings": [
+    {
+      "location": "Image alt text",
+      "severity": "minor",
+      "source_quote": "A bearded man stirring a bowl of soup",
+      "suggested_fix": "Ένας γενειοφόρος άνδρας ανακατεύει ένα μπολ με σούπα",
+      "translation_quote": "Ένας γενειοφόρος άνδρας ανακατεύει μια κατσαρόλα με σούπα"
+    },
+    {
+      "location": "Footnote 2",
+      "severity": "minor",
+      "source_quote": "“Not concerned with religion or religious matters.”",
+      "suggested_fix": "«που δεν ενδιαφέρεται για τη θρησκεία ή τα θρησκευτικά ζητήματα»",
+      "translation_quote": "«μη σχετικός με τη θρησκεία ή τα θρησκευτικά ζητήματα»"
+    }
+  ],
+  "outcome": "complete",
+  "reason": null,
+  "stage": "terminal"
+}

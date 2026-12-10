@@ -1,0 +1,21 @@
+{
+  "findings": [
+    {
+      "location": "Article body, Sam paragraph beginning “Queste dolorose esperienze…”",
+      "severity": "minor",
+      "source_quote": "We prayed the prayer of faith and believed God for the results.",
+      "suggested_fix": "Pregammo con fede, confidando che Dio avrebbe dato risposta.",
+      "translation_quote": "Pregammo con fede e credemmo che Dio avrebbe dato il risultato."
+    },
+    {
+      "location": "Article body, Susanna paragraph beginning “Nelle due settimane successive…”",
+      "severity": "minor",
+      "source_quote": "I am free in Christ Jesus, not free in men.",
+      "suggested_fix": "Sono libera in Cristo Gesù, non per opera degli uomini.",
+      "translation_quote": "Sono libera in Cristo Gesù, non libera negli uomini."
+    }
+  ],
+  "outcome": "complete",
+  "reason": null,
+  "stage": "terminal"
+}

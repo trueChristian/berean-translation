@@ -1,0 +1,45 @@
+{
+  "provenance": {
+    "model": "gpt-6-luna",
+    "request_id": "242de004-09a2-48fc-b796-b8a97c2f9901",
+    "response_id": "chatcmpl-EtNJTep704xoLTMxglp4wxlKyZEEd",
+    "usage": {
+      "completion_tokens": 909,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 734,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 12193,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 11090,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 13102
+    }
+  },
+  "received_at": "2026-12-10T01:56:17+00:00",
+  "result": {
+    "findings": [
+      {
+        "location": "Second item in the numbered list",
+        "severity": "major",
+        "source_quote": "“God swept into the meeting, and all fell on their faces in repentance.”",
+        "suggested_fix": "“God het kragtig in die byeenkoms ingekom, en almal het op hulle gesigte geval in bekering.”",
+        "translation_quote": "“God het die byeenkoms oorweldig, en almal het op hulle gesigte geval in bekering.”"
+      },
+      {
+        "location": "Heading before the paragraph about morning reading and prayer",
+        "severity": "minor",
+        "source_quote": "FAMILY DEVOTIONS",
+        "suggested_fix": "GESINSGEBED",
+        "translation_quote": "GESINSVERERING"
+      }
+    ],
+    "findings_complete": true,
+    "passed": false,
+    "score": 93
+  }
+}

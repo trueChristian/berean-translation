@@ -1,0 +1,49 @@
+{
+  "findings": [
+    {
+      "location": "تیسرا پیراگراف",
+      "severity": "major",
+      "source_quote": "We want to thank you for the most excellent article for young ladies by May Jo Cassidy",
+      "suggested_fix": "ہم مے جو کیسڈی کا نوجوان خواتین کے لیے بہترین مضمون شائع کرنے پر آپ کا شکریہ ادا کرنا چاہتے ہیں۔",
+      "translation_quote": "ہم اس حالیہ شمارے میں مے جو کیسڈی کے نوجوان خواتین کے لیے بہترین مضمون پر آپ کا شکریہ ادا کرنا چاہتے ہیں۔"
+    },
+    {
+      "location": "چوتھا پیراگراف",
+      "severity": "major",
+      "source_quote": "We have three girls, two young ladies in this category",
+      "suggested_fix": "ہماری تین بیٹیاں ہیں، جن میں سے دو اس زمرے کی نوجوان خواتین ہیں",
+      "translation_quote": "ہماری تین بیٹیاں ہیں، جن میں سے دو اس زمرے کی نوجوان خواتین ہیں"
+    },
+    {
+      "location": "پانچواں پیراگراف",
+      "severity": "major",
+      "source_quote": "I want to thank Mary Jo for placing herself in a position of obedience before the Lord to where she could be so wonderfully used by Him.",
+      "suggested_fix": "میں میری جو کا شکریہ ادا کرنا چاہتی ہوں کہ انہوں نے خود کو خداوند کے حضور فرمانبرداری کی حالت میں رکھا، تاکہ وہ انہیں اتنے عمدہ طریقے سے استعمال کر سکے۔",
+      "translation_quote": "میں میری جو کا شکریہ ادا کرنا چاہتی ہوں کہ انہوں نے خداوند کے حضور فرمانبرداری کی ایسی حالت اختیار کی کہ وہ اُن کے ذریعے اتنے عمدہ طریقے سے کام کر سکا۔"
+    },
+    {
+      "location": "Cowboy Spirit کے مخالفانہ خط میں سوال: لباس کی حیا",
+      "severity": "major",
+      "source_quote": "Is everyone to dress like plains people? Who decides if it is modest? If a person is humble and meek?",
+      "suggested_fix": "کیا سب کو میدانی علاقوں کے لوگوں جیسا لباس پہننا چاہیے؟ یہ کون طے کرتا ہے کہ لباس باحیا ہے؟ کیا یہ اس بات پر منحصر ہے کہ شخص فروتن اور حلیم ہے؟",
+      "translation_quote": "کیا سب کو میدانی علاقوں کے لوگوں جیسا لباس پہننا چاہیے؟ یہ کون طے کرتا ہے کہ لباس باحیا ہے؟ اگر کوئی شخص فروتن اور حلیم ہو؟"
+    },
+    {
+      "location": "آخری خط",
+      "severity": "major",
+      "source_quote": "For behold, He tries the reins to give every man according to His Deeds.",
+      "suggested_fix": "کیونکہ دیکھو، وہ باطن کو آزماتا ہے تاکہ ہر شخص کو اس کے اعمال کے مطابق بدلہ دے۔",
+      "translation_quote": "کیونکہ دیکھو، وہ ہر شخص کو اُس کے اعمال کے مطابق بدلہ دینے کے لیے اُس کے باطن کو آزماتا ہے۔"
+    },
+    {
+      "location": "عنوان",
+      "severity": "minor",
+      "source_quote": "Precious Letters from Our Readers",
+      "suggested_fix": "ہمارے قارئین کے قیمتی خطوط",
+      "translation_quote": "ہمارے قارئین کے قیمتی خطوط"
+    }
+  ],
+  "outcome": "not_ready",
+  "reason": "Final review failed; a recovery continuation must pass admission",
+  "stage": "terminal"
+}

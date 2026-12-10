@@ -1,0 +1,32 @@
+{
+  "received_at": "2026-12-10T01:56:07+00:00",
+  "response": {
+    "content": "{\"findings\":[{\"location\":\"Article, paragraph beginning “Efter att ha misslyckats med att övertyga…”\",\"severity\":\"minor\",\"source_quote\":\"These villages were located approximately seventy miles east of Strasbourg\",\"suggested_fix\":\"Dessa byar låg omkring 110 kilometer öster om Strasbourg.\",\"translation_quote\":\"Dessa byar låg omkring sjuttio miles öster om Strasbourg\"}],\"findings_complete\":true,\"passed\":true,\"score\":99}",
+    "content_bytes": 430,
+    "content_evidence_truncated": false,
+    "content_sha256": "9e93a970baec4f0152fb7e712d35d48e86581bba64f572203d85958221a111b5",
+    "finish_reason": "stop",
+    "model": "gpt-6-luna",
+    "outcome": "structured_response",
+    "provider_failure": null,
+    "usage": {
+      "completion_tokens": 930,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 817,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 20444,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 19341,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 21374
+    }
+  },
+  "review_attempts": 1,
+  "stage": "review2",
+  "translation_attempts": 2
+}

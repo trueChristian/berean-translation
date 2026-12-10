@@ -5,7 +5,6 @@
   "autonomous_recovery": false,
   "base_html_sha256": null,
   "base_metadata_sha256": null,
-  "batch": "9d7061e0cfa24266b0d161824177b6a1",
   "campaign": "auto-6d2c6dce4c5f91c1c06dcdf49200bf3063f29e1ff859831c1107407ad24eac27",
   "created_at": "2026-12-04T11:20:39+00:00",
   "events": [
@@ -48,18 +47,47 @@
         },
         "total_tokens": 7699
       }
+    },
+    {
+      "model": "gpt-6-luna",
+      "stage": "review2",
+      "usage": {
+        "completion_tokens": 690,
+        "completion_tokens_details": {
+          "accepted_prediction_tokens": 0,
+          "audio_tokens": 0,
+          "reasoning_tokens": 430,
+          "rejected_prediction_tokens": 0
+        },
+        "prompt_tokens": 5398,
+        "prompt_tokens_details": {
+          "audio_tokens": 0,
+          "cache_write_tokens": 4295,
+          "cached_tokens": 1100
+        },
+        "total_tokens": 6088
+      }
     }
   ],
-  "failure_kind": "structured_response",
+  "failure": "Final review failed; a recovery continuation must pass admission",
+  "failure_kind": "quality_rejection",
   "findings": [
     {
-      "location": "HTML/metadata contract",
-      "severity": "critical",
-      "source_quote": "",
-      "suggested_fix": "HTML structure, IDs, links, or immutable attributes changed; first difference at signature[27]: source /article[1]/p[8]/em[1] ('start', 'em', ()); translation /article[1]/p[8] ('end', 'p')",
-      "translation_quote": ""
+      "location": "Paragraph 11",
+      "severity": "major",
+      "source_quote": "“how many ‘would-be’ Christians have died in miscarriages at the very moment of their conversions by the maladies of false assurance, empty commitment and a crossless Christ.”",
+      "suggested_fix": "«Jeg undres på hvor mange som ønsker å være kristne, men som har gått til grunne i mislykkede omvendelser, rammet av falsk frelsesvisshet, tom overgivelse og en korsløs Kristus.»",
+      "translation_quote": "«hvor mange ‘potensielle’ kristne som har dødd i spontanaborter i selve konversjonens øyeblikk, rammet av falsk frelsesvisshet, tom overgivelse og en korsløs Kristus.»"
+    },
+    {
+      "location": "Paragraph 6, Psalm 27:1 quotation",
+      "severity": "minor",
+      "source_quote": "“The LORD is the strength of my life”",
+      "suggested_fix": "«Herren er styrken i mitt liv»",
+      "translation_quote": "«Herren er mitt livs vern»"
     }
   ],
+  "finished_at": "2026-12-10T01:56:14+00:00",
   "id": "aaa2e8c36505b5fb5a6b03fa806f6485",
   "issue_id": "535e096a-7dbd-4c94-9d0b-76b121c8bed1",
   "language": "nob",
@@ -148,9 +176,11 @@
     }
   },
   "protected": false,
+  "quality_score": 92,
   "rejection_reason": "Audit the full candidate against the authoritative English and substantiate each finding",
   "review_attempts": 1,
   "review_model": "gpt-6-luna",
+  "review_model_actual": "gpt-6-luna",
   "source_snapshot": "state/sources/e1aa48114178127893989d4aaa3ee616a859937b962200617304ce8cdb5e02d3.json",
   "stage": "review2",
   "stage_budget": {
@@ -166,7 +196,7 @@
     "total_reserved_usd": 0.088163,
     "version": 1
   },
-  "status": "in_batch",
+  "status": "not_ready",
   "translation_attempts": 2,
   "translation_key": "b19f6d80c8df7cc8dd97088809f5cbd43d1f806af11311db9446d06dd1a6c31a",
   "translation_model_actual": "gpt-6-luna"

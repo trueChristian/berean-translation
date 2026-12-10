@@ -1,0 +1,32 @@
+{
+  "received_at": "2026-12-10T01:56:11+00:00",
+  "response": {
+    "content": "{\"findings\":[{\"location\":\"HTML, পঞ্চম অনুচ্ছেদ\",\"severity\":\"major\",\"source_quote\":\"When God made the breach upon Uzzah that he dies before the Lord\",\"suggested_fix\":\"«যখন ঈশ্বর উজ্জাকে আঘাত করলেন, ফলে সে প্রভুর সামনে মারা গেল»\",\"translation_quote\":\"যখন ঈশ্বর উজ্জাকে আঘাত করলেন এবং সে প্রভুর সামনে মারা গেল\"}],\"findings_complete\":true,\"passed\":false,\"score\":92}",
+    "content_bytes": 577,
+    "content_evidence_truncated": false,
+    "content_sha256": "f32756f84b0c1376459314e2e14a968601b011cebb6c9a013c01dd10014a4a40",
+    "finish_reason": "stop",
+    "model": "gpt-6-luna",
+    "outcome": "structured_response",
+    "provider_failure": null,
+    "usage": {
+      "completion_tokens": 116,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 0,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 4917,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 3814,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 5033
+    }
+  },
+  "review_attempts": 2,
+  "stage": "review2",
+  "translation_attempts": 2
+}

@@ -1,0 +1,45 @@
+{
+  "provenance": {
+    "model": "gpt-6-luna",
+    "request_id": "8b267499-a92f-410d-bb04-686243770900",
+    "response_id": "chatcmpl-EtNK6uXh7y5jqPFNPXjtTG1y2DESk",
+    "usage": {
+      "completion_tokens": 1116,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 885,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 11478,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 10375,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 12594
+    }
+  },
+  "received_at": "2026-12-10T01:56:00+00:00",
+  "result": {
+    "findings": [
+      {
+        "location": "Parágrafo inicial",
+        "severity": "minor",
+        "source_quote": "We wanted to see if we were “like-minded” in key areas of worship.",
+        "suggested_fix": "Substituir “unânimes” por “de pensamento semelhante” ou “alinhados” para expressar concordância de ideias, sem implicar unanimidade.",
+        "translation_quote": "Queríamos ver se éramos “unânimes” em áreas importantes da adoração."
+      },
+      {
+        "location": "Seção “2. Uns aos outros (irmãos)”",
+        "severity": "minor",
+        "source_quote": "This is an overflow of the love in our hearts for one another!",
+        "suggested_fix": "Substituir “uns pelos outros” por “uns pelos outros” apenas se a construção for reformulada; por exemplo: “É uma manifestação abundante do amor que temos uns pelos outros!”",
+        "translation_quote": "É uma expressão abundante do amor que há em nosso coração por uns pelos outros!"
+      }
+    ],
+    "findings_complete": true,
+    "passed": true,
+    "score": 98
+  }
+}

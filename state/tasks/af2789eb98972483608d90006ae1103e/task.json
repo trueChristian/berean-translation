@@ -5,7 +5,6 @@
   "autonomous_recovery": false,
   "base_html_sha256": null,
   "base_metadata_sha256": null,
-  "batch": "9d7061e0cfa24266b0d161824177b6a1",
   "campaign": "auto-6d2c6dce4c5f91c1c06dcdf49200bf3063f29e1ff859831c1107407ad24eac27",
   "created_at": "2026-12-04T11:20:39+00:00",
   "events": [
@@ -68,18 +67,46 @@
         },
         "total_tokens": 3716
       }
+    },
+    {
+      "model": "gpt-6-luna",
+      "stage": "review2",
+      "usage": {
+        "completion_tokens": 799,
+        "completion_tokens_details": {
+          "accepted_prediction_tokens": 0,
+          "audio_tokens": 0,
+          "reasoning_tokens": 595,
+          "rejected_prediction_tokens": 0
+        },
+        "prompt_tokens": 2859,
+        "prompt_tokens_details": {
+          "audio_tokens": 0,
+          "cache_write_tokens": 1756,
+          "cached_tokens": 1100
+        },
+        "total_tokens": 3658
+      }
     }
   ],
   "failure_kind": "structured_response",
   "findings": [
     {
-      "location": "HTML, poem beginning „Für diese Hoffnung gebe ich mein Leben hin“",
-      "severity": "major",
-      "source_quote": "“So now I choose to waste my life for Christ to gain, this world deny.”",
-      "suggested_fix": "Ändere den Schluss der Zeile zu „… mein Leben für Christus zu verschwenden, Christus zu gewinnen und dieser Welt abzusagen.“",
-      "translation_quote": "„Darum entscheide ich mich jetzt, mein Leben für Christus zu verschwenden, um zu gewinnen und dieser Welt abzusagen.“"
+      "location": "HTML, poem stanza beginning „Kinder sind sie“",
+      "severity": "minor",
+      "source_quote": "This one a pastor, that one an evangelist, another a missionary.",
+      "suggested_fix": "Einer Pastor, der andere Evangelist, ein weiterer Missionar.",
+      "translation_quote": "Dieser ein Pastor, jener ein Evangelist, ein anderer ein Missionar."
+    },
+    {
+      "location": "HTML, same stanza",
+      "severity": "minor",
+      "source_quote": "Godly fathers, Godly mothers leading families in heaven-filled homes",
+      "suggested_fix": "Gottesfürchtige Väter, gottesfürchtige Mütter, die Familien in vom Himmel erfüllten Häusern führen,",
+      "translation_quote": "Gottesfürchtige Väter, gottesfürchtige Mütter, die Familien in von Himmel erfüllten Häusern führen,"
     }
   ],
+  "finished_at": "2026-12-10T01:56:15+00:00",
   "id": "af2789eb98972483608d90006ae1103e",
   "issue_id": "535e096a-7dbd-4c94-9d0b-76b121c8bed1",
   "language": "deu",
@@ -168,7 +195,7 @@
     }
   },
   "protected": false,
-  "quality_score": 94,
+  "quality_score": 97,
   "rejection_reason": "Audit the full candidate against the authoritative English and substantiate each finding",
   "review_attempts": 2,
   "review_model": "gpt-6-luna",
@@ -188,7 +215,7 @@
     "total_reserved_usd": 0.086434,
     "version": 1
   },
-  "status": "in_batch",
+  "status": "complete",
   "translation_attempts": 2,
   "translation_key": "5fac0fb1162e633817aea3532048c62fd1be47d9d267171451d66275e4953584",
   "translation_model_actual": "gpt-6-luna"

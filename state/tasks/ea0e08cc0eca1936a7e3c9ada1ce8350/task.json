@@ -5,7 +5,6 @@
   "autonomous_recovery": false,
   "base_html_sha256": null,
   "base_metadata_sha256": null,
-  "batch": "9d7061e0cfa24266b0d161824177b6a1",
   "campaign": "auto-6d2c6dce4c5f91c1c06dcdf49200bf3063f29e1ff859831c1107407ad24eac27",
   "created_at": "2026-12-04T11:20:39+00:00",
   "events": [
@@ -68,18 +67,39 @@
         },
         "total_tokens": 8943
       }
+    },
+    {
+      "model": "gpt-6-luna",
+      "stage": "review2",
+      "usage": {
+        "completion_tokens": 721,
+        "completion_tokens_details": {
+          "accepted_prediction_tokens": 0,
+          "audio_tokens": 0,
+          "reasoning_tokens": 585,
+          "rejected_prediction_tokens": 0
+        },
+        "prompt_tokens": 6252,
+        "prompt_tokens_details": {
+          "audio_tokens": 0,
+          "cache_write_tokens": 5149,
+          "cached_tokens": 1100
+        },
+        "total_tokens": 6973
+      }
     }
   ],
   "failure_kind": "structured_response",
   "findings": [
     {
-      "location": "Sam — paragraph beginning “From that moment everything has been different”",
-      "severity": "major",
-      "source_quote": "“If any household be in Christ, it is a new house.”",
-      "suggested_fix": "将对应句改为“若一个家庭在基督里，就是一个新的家庭。”，以保留原文所说的“家庭”，而不是改成“有人”。",
-      "translation_quote": "“若有人在基督里，他就是一个新造的人”"
+      "location": "Sam — opening paragraph; Susanna — paragraph beginning “亲戚们给了我很大的压力”",
+      "severity": "minor",
+      "source_quote": "“I know that I am nothing” / “we are nothing.”",
+      "suggested_fix": "将两处“一无所有”分别改为“算不得什么”，以表达自谦，而非一无所有。",
+      "translation_quote": "“我知道自己一无所有” / “我们一无所有。”"
     }
   ],
+  "finished_at": "2026-12-10T01:56:26+00:00",
   "id": "ea0e08cc0eca1936a7e3c9ada1ce8350",
   "issue_id": "53fc67f3-b7cd-4f33-a6d7-1e506a2154b0",
   "language": "cmn",
@@ -168,7 +188,7 @@
     }
   },
   "protected": false,
-  "quality_score": 96,
+  "quality_score": 98,
   "rejection_reason": "Audit the full candidate against the authoritative English and substantiate each finding",
   "review_attempts": 2,
   "review_model": "gpt-6-luna",
@@ -188,7 +208,7 @@
     "total_reserved_usd": 0.088609,
     "version": 1
   },
-  "status": "in_batch",
+  "status": "complete",
   "translation_attempts": 2,
   "translation_key": "31932535e112a1c867b0d5ad2a14e41e1b0f8b51e9d3994f2c6636a08ec9e1fb",
   "translation_model_actual": "gpt-6-luna"

@@ -1,0 +1,14 @@
+{
+  "findings": [
+    {
+      "location": "ציטוט שמואל ב׳ 21:15, הקטע על ישבי בנוב",
+      "severity": "major",
+      "source_quote": "“thought to have slain David”",
+      "suggested_fix": "החליפו את ״ויאמר להכות את דוד״ ב״חשב להכות את דוד״, כדי לשמר את משמעות הכוונה המיוחסת לו במקור.",
+      "translation_quote": "״והוא חגור חרב חדשה, ויאמר להכות את דוד״"
+    }
+  ],
+  "outcome": "not_ready",
+  "reason": "Final review failed; a recovery continuation must pass admission",
+  "stage": "terminal"
+}

@@ -1,0 +1,28 @@
+{
+  "findings": [
+    {
+      "location": "Параграф перед письмом реформаторам",
+      "severity": "major",
+      "source_quote": "“Michael wanted his farewell letter to the Reformers to be clear and yet as unnecessarily offensive as possible.”",
+      "suggested_fix": "«Майкл хотел, чтобы его прощальное письмо реформаторам было ясным и при этом как можно более неоправданно оскорбительным».",
+      "translation_quote": "«Майкл хотел, чтобы его прощальное письмо реформаторам было ясным и при этом как можно менее оскорбительным»."
+    },
+    {
+      "location": "Подпись к изображению реки Неккар",
+      "severity": "major",
+      "source_quote": "“Margaretha Sattler chose to be drowned in the peaceful Neckar River rather than compromise.”",
+      "suggested_fix": "«Маргарета Саттлер предпочла принять смерть в водах спокойной реки Неккар, а не идти на компромисс».",
+      "translation_quote": "«Маргарета Саттлер предпочла утопиться в спокойных водах реки Неккар, а не идти на компромисс»."
+    },
+    {
+      "location": "Сноска 3",
+      "severity": "minor",
+      "source_quote": "“the term ‘Anabaptist’ generally refers to the non-resistant groups”",
+      "suggested_fix": "«термин „анабаптисты“ обычно относится к группам, придерживающимся непротивления».",
+      "translation_quote": "«термин „анабаптисты“ обычно относится к ненасильственным группам»."
+    }
+  ],
+  "outcome": "not_ready",
+  "reason": "Final review failed; a recovery continuation must pass admission",
+  "stage": "terminal"
+}

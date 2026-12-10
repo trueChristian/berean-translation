@@ -1,0 +1,45 @@
+{
+  "provenance": {
+    "model": "gpt-6-luna",
+    "request_id": "01220afe-5429-47d3-b3a8-51f18e10c0b7",
+    "response_id": "chatcmpl-EtNJTmDuVz6vMKdNkC40zL2RPotYP",
+    "usage": {
+      "completion_tokens": 717,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 496,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 19741,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 18638,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 20458
+    }
+  },
+  "received_at": "2026-12-10T01:56:20+00:00",
+  "result": {
+    "findings": [
+      {
+        "location": "Article body, paragraph introducing the farewell letter",
+        "severity": "major",
+        "source_quote": "“clear and yet as unnecessarily offensive as possible”",
+        "suggested_fix": "Change «lo menos ofensiva posible» to «lo más innecesariamente ofensiva posible» to preserve the printed meaning.",
+        "translation_quote": "«clara y, sin embargo, lo menos ofensiva posible»"
+      },
+      {
+        "location": "Trial transcript, paragraph beginning «Cuando los jueces regresaron a la sala»",
+        "severity": "major",
+        "source_quote": "“after he has been brought outside the gate, he shall be pinched five times in the same manner.”",
+        "suggested_fix": "Replace «lo torturará del mismo modo cinco veces» with «lo pinzará cinco veces del mismo modo» so the specified punishment with tongs is retained.",
+        "translation_quote": "«después de llevarlo fuera de la puerta, lo torturará del mismo modo cinco veces»"
+      }
+    ],
+    "findings_complete": true,
+    "passed": false,
+    "score": 91
+  }
+}

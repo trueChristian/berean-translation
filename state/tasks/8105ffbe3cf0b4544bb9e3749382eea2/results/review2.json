@@ -1,0 +1,38 @@
+{
+  "provenance": {
+    "model": "gpt-6-luna",
+    "request_id": "da1e59da-95db-4662-bfb0-b48883aa0da5",
+    "response_id": "chatcmpl-EtNJa0deuqd4yBRB8f8HJNrmHTuA9",
+    "usage": {
+      "completion_tokens": 804,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 689,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 6006,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 4903,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 6810
+    }
+  },
+  "received_at": "2026-12-10T01:56:09+00:00",
+  "result": {
+    "findings": [
+      {
+        "location": "Párrafo 6",
+        "severity": "minor",
+        "source_quote": "We were sleeping out under the stars in an open field in the country.",
+        "suggested_fix": "Dormíamos al aire libre, bajo las estrellas, en un campo abierto en una zona rural.",
+        "translation_quote": "Dormíamos al aire libre, bajo las estrellas, en un campo abierto en el campo."
+      }
+    ],
+    "findings_complete": true,
+    "passed": true,
+    "score": 98
+  }
+}

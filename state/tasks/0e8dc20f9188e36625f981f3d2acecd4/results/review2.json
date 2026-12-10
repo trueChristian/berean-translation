@@ -1,0 +1,38 @@
+{
+  "provenance": {
+    "model": "gpt-6-luna",
+    "request_id": "e0069a25-1295-4ae9-9e38-fb98d39d686c",
+    "response_id": "chatcmpl-EtNJXZYLlppmG5OMGOSWsuSsSrpqA",
+    "usage": {
+      "completion_tokens": 828,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 713,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 9299,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 8196,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 10127
+    }
+  },
+  "received_at": "2026-12-10T01:55:46+00:00",
+  "result": {
+    "findings": [
+      {
+        "location": "सेवा करने के लिए तैयार अनुभाग, दूसरा अनुच्छेद",
+        "severity": "major",
+        "source_quote": "When Saul came against David at the wilderness of Ziph",
+        "suggested_fix": "जब शाऊल जीफ के जंगल में दाऊद के विरुद्ध आया",
+        "translation_quote": "जब शाऊल जीप के जंगल में दाऊद के विरुद्ध आया"
+      }
+    ],
+    "findings_complete": true,
+    "passed": false,
+    "score": 94
+  }
+}

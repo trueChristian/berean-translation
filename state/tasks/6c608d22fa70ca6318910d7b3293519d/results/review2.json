@@ -1,0 +1,38 @@
+{
+  "provenance": {
+    "model": "gpt-6-luna",
+    "request_id": "8dca53e2-6f39-4b13-9829-6156aede8db6",
+    "response_id": "chatcmpl-EtNJrnYVbRNGd2CKgpziHFQnB6X85",
+    "usage": {
+      "completion_tokens": 732,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 615,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 10649,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 9546,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 11381
+    }
+  },
+  "received_at": "2026-12-10T01:56:05+00:00",
+  "result": {
+    "findings": [
+      {
+        "location": "যাকোব ৫:৫ উদ্ধৃতি",
+        "severity": "minor",
+        "source_quote": "you have fattened your hearts as in a day of slaughter.",
+        "suggested_fix": "“জবাইয়ের দিনের মতো তোমরা নিজেদের হৃদয়কে মোটাতাজা করেছ।”",
+        "translation_quote": "হত্যার দিনের মতো নিজেদের হৃদয়কে মোটাতাজা করেছ।"
+      }
+    ],
+    "findings_complete": true,
+    "passed": true,
+    "score": 98
+  }
+}

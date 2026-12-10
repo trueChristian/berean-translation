@@ -1,0 +1,35 @@
+{
+  "findings": [
+    {
+      "location": "Opening paragraph",
+      "severity": "minor",
+      "source_quote": "No heart but that of a parent can know the strange conflict of emotions",
+      "suggested_fix": "Bare en forelders hjerte kan kjenne den merkelige blandingen av følelser",
+      "translation_quote": "Intet hjerte uten en forelders kan kjenne den merkelige blandingen av følelser"
+    },
+    {
+      "location": "Opening paragraph",
+      "severity": "minor",
+      "source_quote": "upon that piece of living marble",
+      "suggested_fix": "på dette levende marmorstykkeT",
+      "translation_quote": "på dette levende marmorstykke"
+    },
+    {
+      "location": "Poem following “We may know that He…”",
+      "severity": "minor",
+      "source_quote": "To mould a plastic to a great design",
+      "suggested_fix": "å forme et formbart menneske etter et stort mål",
+      "translation_quote": "å forme et formbart sinn etter et stort mål"
+    },
+    {
+      "location": "Heading before Wilma Burton poem",
+      "severity": "minor",
+      "source_quote": "The Planter",
+      "suggested_fix": "Planteren",
+      "translation_quote": "Såmannen"
+    }
+  ],
+  "outcome": "complete",
+  "reason": null,
+  "stage": "terminal"
+}

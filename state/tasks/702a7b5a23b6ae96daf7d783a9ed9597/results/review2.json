@@ -1,0 +1,38 @@
+{
+  "provenance": {
+    "model": "gpt-6-luna",
+    "request_id": "76138f78-603f-4d6c-8223-fdebc609825b",
+    "response_id": "chatcmpl-EtNJTO09QDfya050ancYvhfuxesDt",
+    "usage": {
+      "completion_tokens": 935,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 825,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 8758,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 7655,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 9693
+    }
+  },
+  "received_at": "2026-12-10T01:56:06+00:00",
+  "result": {
+    "findings": [
+      {
+        "location": "Final paragraph, after Tony climbs onto the truck",
+        "severity": "major",
+        "source_quote": "“he got up on it and they parted.”",
+        "suggested_fix": "“Hy het daarop geklim, en die skare het plek gemaak.”",
+        "translation_quote": "“Hy het daarop geklim, en hulle het uitmekaargegaan.”"
+      }
+    ],
+    "findings_complete": true,
+    "passed": false,
+    "score": 93
+  }
+}

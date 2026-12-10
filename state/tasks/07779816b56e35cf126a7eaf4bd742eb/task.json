@@ -5,7 +5,6 @@
   "autonomous_recovery": false,
   "base_html_sha256": null,
   "base_metadata_sha256": null,
-  "batch": "9d7061e0cfa24266b0d161824177b6a1",
   "campaign": "auto-6d2c6dce4c5f91c1c06dcdf49200bf3063f29e1ff859831c1107407ad24eac27",
   "created_at": "2026-12-04T11:20:40+00:00",
   "events": [
@@ -68,25 +67,39 @@
         },
         "total_tokens": 10731
       }
+    },
+    {
+      "model": "gpt-6-luna",
+      "stage": "review2",
+      "usage": {
+        "completion_tokens": 917,
+        "completion_tokens_details": {
+          "accepted_prediction_tokens": 0,
+          "audio_tokens": 0,
+          "reasoning_tokens": 789,
+          "rejected_prediction_tokens": 0
+        },
+        "prompt_tokens": 7414,
+        "prompt_tokens_details": {
+          "audio_tokens": 0,
+          "cache_write_tokens": 6311,
+          "cached_tokens": 1100
+        },
+        "total_tokens": 8331
+      }
     }
   ],
   "failure_kind": "structured_response",
   "findings": [
     {
-      "location": "Absatz unter „Und wie ist es heute?“",
-      "severity": "major",
-      "source_quote": "God established His church and His individual people as His testimony upon the earth.",
-      "suggested_fix": "Gott hat seine Gemeinde und die einzelnen Gläubigen als sein Zeugnis auf der Erde eingesetzt.",
-      "translation_quote": "Gott hat seine Gemeinde und sein einzelnes Volk als sein Zeugnis auf der Erde eingesetzt."
-    },
-    {
-      "location": "Aufzählungspunkt „Das Zeugnis einer glücklichen, geeinten christlichen Ehe ist schwer zu finden.“",
+      "location": "Paragraph beginning „Das ist sehr wichtig, daran zu denken.“",
       "severity": "minor",
-      "source_quote": "This boils down to nothing less than “sanctified wife swapping.”",
-      "suggested_fix": "Das läuft auf nichts Geringeres als einen „fromm verbrämten Frauentausch“ hinaus.",
-      "translation_quote": "Das läuft auf nichts Geringeres als „heiliggetauschte Ehefrauen“ hinaus."
+      "source_quote": "He broods over peoples searching for those who will walk uprightly before Him.",
+      "suggested_fix": "Er sorgt sich um die Völker und sucht nach denen, die aufrecht vor ihm wandeln.",
+      "translation_quote": "Er brütet über den Völkern und sucht nach denen, die aufrecht vor ihm wandeln."
     }
   ],
+  "finished_at": "2026-12-10T01:55:45+00:00",
   "id": "07779816b56e35cf126a7eaf4bd742eb",
   "issue_id": "58e5607a-c1e0-472f-9c84-1527f23cc887",
   "language": "deu",
@@ -175,7 +188,7 @@
     }
   },
   "protected": false,
-  "quality_score": 94,
+  "quality_score": 98,
   "rejection_reason": "Audit the full candidate against the authoritative English and substantiate each finding",
   "review_attempts": 2,
   "review_model": "gpt-6-luna",
@@ -195,7 +208,7 @@
     "total_reserved_usd": 0.08939,
     "version": 1
   },
-  "status": "in_batch",
+  "status": "complete",
   "translation_attempts": 2,
   "translation_key": "1a695f0020f1a3f467581b26d85afd86caaaa8dc56821353ebc160f424fa6aa0",
   "translation_model_actual": "gpt-6-luna"

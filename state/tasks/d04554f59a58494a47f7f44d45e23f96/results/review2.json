@@ -1,0 +1,38 @@
+{
+  "provenance": {
+    "model": "gpt-6-luna",
+    "request_id": "11ebb6fc-6c75-4b10-b4eb-60439112de04",
+    "response_id": "chatcmpl-EtNKBacikZKyrWpmQLCOvtl1WvGKq",
+    "usage": {
+      "completion_tokens": 607,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 512,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 5115,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 4012,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 5722
+    }
+  },
+  "received_at": "2026-12-10T01:56:20+00:00",
+  "result": {
+    "findings": [
+      {
+        "location": "Financial report table, disbursements row “Mailing & Office Supplies”",
+        "severity": "major",
+        "source_quote": "Mailing & Office Supplies",
+        "suggested_fix": "<td>אספקה למשלוח ולמשרד</td>",
+        "translation_quote": "ציוד למשלוח ולמשרד"
+      }
+    ],
+    "findings_complete": true,
+    "passed": false,
+    "score": 94
+  }
+}

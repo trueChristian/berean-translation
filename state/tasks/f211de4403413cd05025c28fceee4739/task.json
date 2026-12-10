@@ -5,7 +5,6 @@
   "autonomous_recovery": false,
   "base_html_sha256": null,
   "base_metadata_sha256": null,
-  "batch": "9d7061e0cfa24266b0d161824177b6a1",
   "campaign": "auto-6d2c6dce4c5f91c1c06dcdf49200bf3063f29e1ff859831c1107407ad24eac27",
   "created_at": "2026-12-04T11:20:39+00:00",
   "events": [
@@ -68,18 +67,40 @@
         },
         "total_tokens": 5306
       }
+    },
+    {
+      "model": "gpt-6-luna",
+      "stage": "review2",
+      "usage": {
+        "completion_tokens": 510,
+        "completion_tokens_details": {
+          "accepted_prediction_tokens": 0,
+          "audio_tokens": 0,
+          "reasoning_tokens": 383,
+          "rejected_prediction_tokens": 0
+        },
+        "prompt_tokens": 3792,
+        "prompt_tokens_details": {
+          "audio_tokens": 0,
+          "cache_write_tokens": 2689,
+          "cached_tokens": 1100
+        },
+        "total_tokens": 4302
+      }
     }
   ],
-  "failure_kind": "structured_response",
+  "failure": "Final review failed; a recovery continuation must pass admission",
+  "failure_kind": "quality_rejection",
   "findings": [
     {
-      "location": "الفقرة الأولى، وصف الكتاب ومقدمة المؤلف",
+      "location": "الفقرة الأولى، اقتباس المقدمة، الجملة الأخيرة",
       "severity": "major",
-      "source_quote": "“a transcript of a series of his messages”; “The messages were given in conference”",
-      "suggested_fix": "Replace «رسائله» and «الرسائل» with wording that clearly means spoken messages, such as «كلماته» and «أُلقيت هذه الكلمات في مؤتمر».",
-      "translation_quote": "«تفريغ لسلسلة من رسائله»؛ «أُلقيت الرسائل في مؤتمر»"
+      "source_quote": "weariness can only overtake if too much is read without quiet meditation.",
+      "suggested_fix": "فلا يصيب القارئَ الإعياءُ إلا إذا قرأ كثيرًا من دون تأمل هادئ.",
+      "translation_quote": "ولا يحل الإعياء إلا إذا قرأ المرء كثيرًا من دون تأمل هادئ"
     }
   ],
+  "finished_at": "2026-12-10T01:56:27+00:00",
   "id": "f211de4403413cd05025c28fceee4739",
   "issue_id": "53fc67f3-b7cd-4f33-a6d7-1e506a2154b0",
   "language": "ara",
@@ -168,7 +189,7 @@
     }
   },
   "protected": false,
-  "quality_score": 93,
+  "quality_score": 92,
   "rejection_reason": "Audit the full candidate against the authoritative English and substantiate each finding",
   "review_attempts": 2,
   "review_model": "gpt-6-luna",
@@ -188,7 +209,7 @@
     "total_reserved_usd": 0.087145,
     "version": 1
   },
-  "status": "in_batch",
+  "status": "not_ready",
   "translation_attempts": 2,
   "translation_key": "f585602076a22c43dada44ec4e4a04c6667580fb59fceb8c7fc7b4c0f7086da0",
   "translation_model_actual": "gpt-6-luna"

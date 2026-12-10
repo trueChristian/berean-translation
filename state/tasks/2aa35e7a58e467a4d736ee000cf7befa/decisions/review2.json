@@ -1,0 +1,21 @@
+{
+  "findings": [
+    {
+      "location": "HTML, सूची में यरूशलेम की दीवारों के प्रतिनिधित्व वाला चौथा बिंदु",
+      "severity": "minor",
+      "source_quote": "They spoke of His majesty to heathen nations for centuries before the captivity.",
+      "suggested_fix": "“अन्यजाति जातियों” को “अन्यजातियों” करें।",
+      "translation_quote": "बंधुआई से पहले सदियों तक उन्होंने अन्यजाति जातियों के सामने उसकी महिमा का बखान किया।"
+    },
+    {
+      "location": "HTML, “उसे हमेशा कुछ लोग मिल ही जाते हैं” वाला अनुच्छेद",
+      "severity": "minor",
+      "source_quote": "There has never been a time when He had no one anywhere to be jealous for His cause.",
+      "suggested_fix": "“उसकी बात के लिए जलन रखने वाला” को “उसके कार्य के लिए उत्साह रखने वाला” करें।",
+      "translation_quote": "ऐसा कभी नहीं हुआ कि कहीं भी कोई उसकी बात के लिए जलन रखने वाला न हो।"
+    }
+  ],
+  "outcome": "quality_pass",
+  "reason": null,
+  "stage": "review2"
+}

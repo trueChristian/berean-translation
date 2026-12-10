@@ -5,7 +5,6 @@
   "autonomous_recovery": false,
   "base_html_sha256": null,
   "base_metadata_sha256": null,
-  "batch": "9d7061e0cfa24266b0d161824177b6a1",
   "campaign": "auto-6d2c6dce4c5f91c1c06dcdf49200bf3063f29e1ff859831c1107407ad24eac27",
   "created_at": "2026-12-04T11:20:40+00:00",
   "events": [
@@ -68,18 +67,39 @@
         },
         "total_tokens": 3528
       }
+    },
+    {
+      "model": "gpt-6-luna",
+      "stage": "review2",
+      "usage": {
+        "completion_tokens": 834,
+        "completion_tokens_details": {
+          "accepted_prediction_tokens": 0,
+          "audio_tokens": 0,
+          "reasoning_tokens": 662,
+          "rejected_prediction_tokens": 0
+        },
+        "prompt_tokens": 2656,
+        "prompt_tokens_details": {
+          "audio_tokens": 0,
+          "cache_write_tokens": 1553,
+          "cached_tokens": 1100
+        },
+        "total_tokens": 3490
+      }
     }
   ],
   "failure_kind": "structured_response",
   "findings": [
     {
-      "location": "Opening quotation; repeated in the missionary’s reading",
-      "severity": "major",
-      "source_quote": "“The angel of the LORD encampeth round about them that fear Him, and delivereth them.”",
-      "suggested_fix": "In both occurrences, replace “যারা তাঁকে ভয় করে” with “যারা সদাপ্রভুকে ভয় করে” so the pronoun clearly refers to the LORD, not the angel.",
-      "translation_quote": "“সদাপ্রভুর দূত তাদের চারদিকে শিবির স্থাপন করেন, যারা তাঁকে ভয় করে, আর তাদের উদ্ধার করেন।”"
+      "location": "HTML paragraph 3",
+      "severity": "minor",
+      "source_quote": "“it seemed as if often they were surrounded not only by the hostile natives, but by the very powers of darkness.”",
+      "suggested_fix": "তাঁদের মনে হতো, প্রায়ই তাঁরা শুধু শত্রুভাবাপন্ন স্থানীয় অধিবাসীদের দ্বারাই নয়, অন্ধকারের শক্তিগুলোর দ্বারাও ঘেরাও হয়ে আছেন।",
+      "translation_quote": "“প্রায়ই তাঁরা শুধু শত্রুভাবাপন্ন স্থানীয় অধিবাসীদেরই নয়, অন্ধকারের শক্তিগুলোকেও ঘিরে থাকতে দেখতেন।”"
     }
   ],
+  "finished_at": "2026-12-10T01:56:02+00:00",
   "id": "607fa99550baa2829f49f601dabd1c61",
   "issue_id": "5506718d-515a-46be-9107-b916f8f90710",
   "language": "ben",
@@ -168,7 +188,7 @@
     }
   },
   "protected": false,
-  "quality_score": 93,
+  "quality_score": 98,
   "rejection_reason": "Audit the full candidate against the authoritative English and substantiate each finding",
   "review_attempts": 2,
   "review_model": "gpt-6-luna",
@@ -188,7 +208,7 @@
     "total_reserved_usd": 0.086315,
     "version": 1
   },
-  "status": "in_batch",
+  "status": "complete",
   "translation_attempts": 2,
   "translation_key": "e630ee6abbea75f750ced41ac4aef437ed87fb9d3656995a0bcf9f454d9727be",
   "translation_model_actual": "gpt-6-luna"

@@ -5,7 +5,6 @@
   "autonomous_recovery": false,
   "base_html_sha256": null,
   "base_metadata_sha256": null,
-  "batch": "9d7061e0cfa24266b0d161824177b6a1",
   "campaign": "auto-6d2c6dce4c5f91c1c06dcdf49200bf3063f29e1ff859831c1107407ad24eac27",
   "created_at": "2026-12-04T11:20:40+00:00",
   "events": [
@@ -68,25 +67,31 @@
         },
         "total_tokens": 11736
       }
+    },
+    {
+      "model": "gpt-6-luna",
+      "stage": "review2",
+      "usage": {
+        "completion_tokens": 534,
+        "completion_tokens_details": {
+          "accepted_prediction_tokens": 0,
+          "audio_tokens": 0,
+          "reasoning_tokens": 502,
+          "rejected_prediction_tokens": 0
+        },
+        "prompt_tokens": 8123,
+        "prompt_tokens_details": {
+          "audio_tokens": 0,
+          "cache_write_tokens": 7020,
+          "cached_tokens": 1100
+        },
+        "total_tokens": 8657
+      }
     }
   ],
   "failure_kind": "structured_response",
-  "findings": [
-    {
-      "location": "Absatz über Gewohnheiten, Satz über Pünktlichkeit",
-      "severity": "major",
-      "source_quote": "It is something to have punctuality in the observance of two hours each day, enforced from the very dawn of life.",
-      "suggested_fix": "Es ist etwas, wenn die Pünktlichkeit bei der Einhaltung von zwei Stunden täglich schon von frühester Kindheit an eingefordert wird.",
-      "translation_quote": "Es ist nicht belanglos, wenn die Pünktlichkeit bei der Einhaltung zweier täglicher Gebetszeiten schon von frühester Kindheit an eingefordert wird."
-    },
-    {
-      "location": "Absatz über das Vorlesen der Bibel, Satz über die Familie",
-      "severity": "minor",
-      "source_quote": "A family thus trained cannot be ignorant of the Word.",
-      "suggested_fix": "Eine so erzogene Familie kann das Wort Gottes nicht verkennen.",
-      "translation_quote": "Eine so erzogene Familie kann das Wort nicht nicht kennen."
-    }
-  ],
+  "findings": [],
+  "finished_at": "2026-12-10T01:56:26+00:00",
   "id": "ed25fe047efdd780e0cd6b4716ad2bb7",
   "issue_id": "5506718d-515a-46be-9107-b916f8f90710",
   "language": "deu",
@@ -175,7 +180,7 @@
     }
   },
   "protected": false,
-  "quality_score": 93,
+  "quality_score": 99,
   "rejection_reason": "Audit the full candidate against the authoritative English and substantiate each finding",
   "review_attempts": 2,
   "review_model": "gpt-6-luna",
@@ -195,7 +200,7 @@
     "total_reserved_usd": 0.090129,
     "version": 1
   },
-  "status": "in_batch",
+  "status": "complete",
   "translation_attempts": 2,
   "translation_key": "2c2509c7f87bec2cad03025a0e497ebf62b0e2afed7b8bc6d1168048527cb418",
   "translation_model_actual": "gpt-6-luna"

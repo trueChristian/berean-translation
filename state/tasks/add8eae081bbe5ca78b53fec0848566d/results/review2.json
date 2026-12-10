@@ -1,0 +1,38 @@
+{
+  "provenance": {
+    "model": "gpt-6-luna",
+    "request_id": "e04951b7-441d-46d2-baf9-37ccbe366d15",
+    "response_id": "chatcmpl-EtNKOf3d3evCnroMGxRLZHnC5HCyR",
+    "usage": {
+      "completion_tokens": 726,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 599,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 8791,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 7688,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 9517
+    }
+  },
+  "received_at": "2026-12-10T01:56:15+00:00",
+  "result": {
+    "findings": [
+      {
+        "location": "पाँचवाँ अनुच्छेद",
+        "severity": "minor",
+        "source_quote": "“incentives to piety will be reiterated, convictions deepened”",
+        "suggested_fix": "“भक्ति के प्रोत्साहन बार-बार दिए जाएँगे, धार्मिक दृढ़विश्वास गहरे होंगे”",
+        "translation_quote": "“भक्ति के प्रोत्साहन बार-बार दिए जाएँगे, convictions गहरे होंगे”"
+      }
+    ],
+    "findings_complete": true,
+    "passed": true,
+    "score": 97
+  }
+}

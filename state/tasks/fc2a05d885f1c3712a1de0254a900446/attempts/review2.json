@@ -1,0 +1,32 @@
+{
+  "received_at": "2026-12-10T01:56:28+00:00",
+  "response": {
+    "content": "{\"findings\":[{\"location\":\"正文第1段\",\"severity\":\"minor\",\"source_quote\":\"their former life of clouded fellowship\",\"suggested_fix\":\"他们也逐渐回到从前那种与主相交关系模糊、缺乏为基督作见证能力的生活中。\",\"translation_quote\":\"从前那种与主相交蒙蔽、缺乏为基督作见证能力的生活中\"},{\"location\":\"正文第2段\",\"severity\":\"minor\",\"source_quote\":\"the consecration of the whole being is to the service of Christ, and that for the whole life shall be counted possible\",\"suggested_fix\":\"全人奉献于服侍基督，并认为一生如此是可能的。\",\"translation_quote\":\"全人奉献于服侍基督，并且相信一生如此是可能的复兴。\"}],\"findings_complete\":true,\"passed\":true,\"score\":97}",
+    "content_bytes": 758,
+    "content_evidence_truncated": false,
+    "content_sha256": "a2f5d3c80a6c3f95d0ff16c0ea3c94a5e5fefd5a4ecdd5c58aa19232059a1c7f",
+    "finish_reason": "stop",
+    "model": "gpt-6-luna",
+    "outcome": "structured_response",
+    "provider_failure": null,
+    "usage": {
+      "completion_tokens": 590,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 378,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 4047,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 2944,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 4637
+    }
+  },
+  "review_attempts": 2,
+  "stage": "review2",
+  "translation_attempts": 2
+}

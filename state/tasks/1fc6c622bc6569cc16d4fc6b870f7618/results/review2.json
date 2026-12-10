@@ -1,0 +1,38 @@
+{
+  "provenance": {
+    "model": "gpt-6-luna",
+    "request_id": "2692c33a-528c-46be-ad91-0977a8b07d4b",
+    "response_id": "chatcmpl-EtNJbHjEMvgJE4oXmINDKhzBAigbF",
+    "usage": {
+      "completion_tokens": 791,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 684,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 6632,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 5529,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 7423
+    }
+  },
+  "received_at": "2026-12-10T01:55:49+00:00",
+  "result": {
+    "findings": [
+      {
+        "location": "Zitat von Dr. Payson",
+        "severity": "minor",
+        "source_quote": "He has placed before you the immortal minds of your children",
+        "suggested_fix": "Er hat dir den unsterblichen Geist deiner Kinder anvertraut",
+        "translation_quote": "Er hat dir die unsterblichen Seelen deiner Kinder anvertraut"
+      }
+    ],
+    "findings_complete": true,
+    "passed": true,
+    "score": 98
+  }
+}

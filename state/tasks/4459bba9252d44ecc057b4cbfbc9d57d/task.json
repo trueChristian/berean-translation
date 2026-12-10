@@ -5,7 +5,6 @@
   "autonomous_recovery": false,
   "base_html_sha256": null,
   "base_metadata_sha256": null,
-  "batch": "9d7061e0cfa24266b0d161824177b6a1",
   "campaign": "auto-6d2c6dce4c5f91c1c06dcdf49200bf3063f29e1ff859831c1107407ad24eac27",
   "created_at": "2026-12-04T11:20:40+00:00",
   "events": [
@@ -68,18 +67,31 @@
         },
         "total_tokens": 5997
       }
+    },
+    {
+      "model": "gpt-6-luna",
+      "stage": "review2",
+      "usage": {
+        "completion_tokens": 731,
+        "completion_tokens_details": {
+          "accepted_prediction_tokens": 0,
+          "audio_tokens": 0,
+          "reasoning_tokens": 693,
+          "rejected_prediction_tokens": 0
+        },
+        "prompt_tokens": 4263,
+        "prompt_tokens_details": {
+          "audio_tokens": 0,
+          "cache_write_tokens": 3160,
+          "cached_tokens": 1100
+        },
+        "total_tokens": 4994
+      }
     }
   ],
   "failure_kind": "structured_response",
-  "findings": [
-    {
-      "location": "Advice from Bro. Denny",
-      "severity": "major",
-      "source_quote": "“Meet together for three months, if God is there you will know it, if not, move. Find an established church and get under authority.”",
-      "suggested_fix": "החליפו את ״המשיכו הלאה״ ב״עברו למקום אחר״, כדי לשמר את הוראתו לעבור אם אלוהים אינו שם: ״היפגשו במשך שלושה חודשים. אם אלוהים נמצא שם, תדעו זאת; ואם לא, <strong>עברו למקום אחר</strong>. מצאו כנסייה מבוססת והיכנסו תחת סמכותה״.",
-      "translation_quote": "״היפגשו במשך שלושה חודשים. אם אלוהים נמצא שם, תדעו זאת; ואם לא, <strong>המשיכו הלאה</strong>. מצאו כנסייה מבוססת והיכנסו תחת סמכותה״."
-    }
-  ],
+  "findings": [],
+  "finished_at": "2026-12-10T01:55:55+00:00",
   "id": "4459bba9252d44ecc057b4cbfbc9d57d",
   "issue_id": "5506718d-515a-46be-9107-b916f8f90710",
   "language": "heb",
@@ -168,7 +180,7 @@
     }
   },
   "protected": false,
-  "quality_score": 93,
+  "quality_score": 98,
   "rejection_reason": "Audit the full candidate against the authoritative English and substantiate each finding",
   "review_attempts": 2,
   "review_model": "gpt-6-luna",
@@ -188,7 +200,7 @@
     "total_reserved_usd": 0.087294,
     "version": 1
   },
-  "status": "in_batch",
+  "status": "complete",
   "translation_attempts": 2,
   "translation_key": "1a916451349f4ede066f434d90b08616195aa708576253930b5965fb6a1f5162",
   "translation_model_actual": "gpt-6-luna"

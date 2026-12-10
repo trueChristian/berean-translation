@@ -1,0 +1,32 @@
+{
+  "received_at": "2026-12-10T01:56:12+00:00",
+  "response": {
+    "content": "{\"findings\":[{\"location\":\"Параграф перед письмом реформаторам\",\"severity\":\"major\",\"source_quote\":\"“Michael wanted his farewell letter to the Reformers to be clear and yet as unnecessarily offensive as possible.”\",\"suggested_fix\":\"«Майкл хотел, чтобы его прощальное письмо реформаторам было ясным и при этом как можно более неоправданно оскорбительным».\" ,\"translation_quote\":\"«Майкл хотел, чтобы его прощальное письмо реформаторам было ясным и при этом как можно менее оскорбительным».\"},{\"location\":\"Подпись к изображению реки Неккар\",\"severity\":\"major\",\"source_quote\":\"“Margaretha Sattler chose to be drowned in the peaceful Neckar River rather than compromise.”\",\"suggested_fix\":\"«Маргарета Саттлер предпочла принять смерть в водах спокойной реки Неккар, а не идти на компромисс».\" ,\"translation_quote\":\"«Маргарета Саттлер предпочла утопиться в спокойных водах реки Неккар, а не идти на компромисс».\"},{\"location\":\"Сноска 3\",\"severity\":\"minor\",\"source_quote\":\"“the term ‘Anabaptist’ generally refers to the non-resistant groups”\",\"suggested_fix\":\"«термин „анабаптисты“ обычно относится к группам, придерживающимся непротивления».\" ,\"translation_quote\":\"«термин „анабаптисты“ обычно относится к ненасильственным группам».\"}],\"findings_complete\":true,\"passed\":false,\"score\":92}",
+    "content_bytes": 1858,
+    "content_evidence_truncated": false,
+    "content_sha256": "540f4dd8b5b4db61664e86f2b9e707f97dae15a5e5802ba8588c858a359bb1f0",
+    "finish_reason": "stop",
+    "model": "gpt-6-luna",
+    "outcome": "structured_response",
+    "provider_failure": null,
+    "usage": {
+      "completion_tokens": 1204,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 848,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 20752,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 19649,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 21956
+    }
+  },
+  "review_attempts": 2,
+  "stage": "review2",
+  "translation_attempts": 2
+}

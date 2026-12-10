@@ -5,7 +5,6 @@
   "autonomous_recovery": false,
   "base_html_sha256": null,
   "base_metadata_sha256": null,
-  "batch": "9d7061e0cfa24266b0d161824177b6a1",
   "campaign": "auto-6d2c6dce4c5f91c1c06dcdf49200bf3063f29e1ff859831c1107407ad24eac27",
   "created_at": "2026-12-04T11:20:40+00:00",
   "events": [
@@ -68,18 +67,31 @@
         },
         "total_tokens": 7311
       }
+    },
+    {
+      "model": "gpt-6-luna",
+      "stage": "review2",
+      "usage": {
+        "completion_tokens": 402,
+        "completion_tokens_details": {
+          "accepted_prediction_tokens": 0,
+          "audio_tokens": 0,
+          "reasoning_tokens": 370,
+          "rejected_prediction_tokens": 0
+        },
+        "prompt_tokens": 5089,
+        "prompt_tokens_details": {
+          "audio_tokens": 0,
+          "cache_write_tokens": 3986,
+          "cached_tokens": 1100
+        },
+        "total_tokens": 5491
+      }
     }
   ],
   "failure_kind": "structured_response",
-  "findings": [
-    {
-      "location": "अंतिम अनुच्छेद, मत्ती 18:19 का उद्धरण",
-      "severity": "major",
-      "source_quote": "“If two of you shall agree on earth as touching anything that they shall ask, it shall be done for them of my Father who is in heaven”",
-      "suggested_fix": "“यदि तुम में से दो पृथ्वी पर किसी भी बात के लिए, जिसे वे माँगें, एकमत हों, तो स्वर्ग में रहने वाला मेरा पिता उनके लिए वह करेगा”",
-      "translation_quote": "“यदि तुम में से दो पृथ्वी पर किसी बात के लिए जिसे वे माँगें, एकमत हों, तो वह उनके लिए हो जाएगी, जो स्वर्ग में हैं मेरे पिता की ओर से”"
-    }
-  ],
+  "findings": [],
+  "finished_at": "2026-12-10T01:55:58+00:00",
   "id": "54c69fcd32212720b0a8b903c864c207",
   "issue_id": "5506718d-515a-46be-9107-b916f8f90710",
   "language": "hin",
@@ -168,7 +180,7 @@
     }
   },
   "protected": false,
-  "quality_score": 94,
+  "quality_score": 99,
   "rejection_reason": "Audit the full candidate against the authoritative English and substantiate each finding",
   "review_attempts": 2,
   "review_model": "gpt-6-luna",
@@ -188,7 +200,7 @@
     "total_reserved_usd": 0.087975,
     "version": 1
   },
-  "status": "in_batch",
+  "status": "complete",
   "translation_attempts": 2,
   "translation_key": "13e651da317d0b7f69c1e82faf6eccd4a97f6f0d1a72127fa14fe2ef3a3e82d7",
   "translation_model_actual": "gpt-6-luna"

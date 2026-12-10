@@ -1,0 +1,32 @@
+{
+  "received_at": "2026-12-10T01:56:05+00:00",
+  "response": {
+    "content": "{\"findings\":[{\"location\":\"HTML, paragraph 4\",\"severity\":\"minor\",\"source_quote\":\"do we consider the heart cry that must have been in Abraham’s heart?\",\"suggested_fix\":\"...dink ons aan die innerlike noodkreet wat in Abraham se hart moes wees?\",\"translation_quote\":\"dink ons aan die hartseer wat Abraham moes ervaar het?\"}],\"findings_complete\":true,\"passed\":true,\"score\":98}",
+    "content_bytes": 373,
+    "content_evidence_truncated": false,
+    "content_sha256": "b39f710cfeda2c9e66da41353fd98cc806a94c0bbb4aefb99de99b091de91c88",
+    "finish_reason": "stop",
+    "model": "gpt-6-luna",
+    "outcome": "structured_response",
+    "provider_failure": null,
+    "usage": {
+      "completion_tokens": 596,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 488,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 6237,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 5134,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 6833
+    }
+  },
+  "review_attempts": 1,
+  "stage": "review2",
+  "translation_attempts": 2
+}

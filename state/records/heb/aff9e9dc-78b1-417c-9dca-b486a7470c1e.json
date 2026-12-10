@@ -7,6 +7,12 @@
       "event": "automatic_requested",
       "previous_task": null,
       "task": "87d9c08cec0dd2b8fdef6a136c4c96c1"
+    },
+    {
+      "at": "2026-12-10T01:56:10+00:00",
+      "event": "not_ready",
+      "reason": "Final review failed; a recovery continuation must pass admission",
+      "task": "87d9c08cec0dd2b8fdef6a136c4c96c1"
     }
   ],
   "language": "heb",

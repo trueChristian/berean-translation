@@ -5,7 +5,6 @@
   "autonomous_recovery": false,
   "base_html_sha256": null,
   "base_metadata_sha256": null,
-  "batch": "9d7061e0cfa24266b0d161824177b6a1",
   "campaign": "auto-6d2c6dce4c5f91c1c06dcdf49200bf3063f29e1ff859831c1107407ad24eac27",
   "created_at": "2026-12-04T11:20:39+00:00",
   "events": [
@@ -68,18 +67,40 @@
         },
         "total_tokens": 9003
       }
+    },
+    {
+      "model": "gpt-6-luna",
+      "stage": "review2",
+      "usage": {
+        "completion_tokens": 824,
+        "completion_tokens_details": {
+          "accepted_prediction_tokens": 0,
+          "audio_tokens": 0,
+          "reasoning_tokens": 704,
+          "rejected_prediction_tokens": 0
+        },
+        "prompt_tokens": 6276,
+        "prompt_tokens_details": {
+          "audio_tokens": 0,
+          "cache_write_tokens": 5173,
+          "cached_tokens": 1100
+        },
+        "total_tokens": 7100
+      }
     }
   ],
-  "failure_kind": "structured_response",
+  "failure": "Final review failed; a recovery continuation must pass admission",
+  "failure_kind": "quality_rejection",
   "findings": [
     {
-      "location": "Sam’s paragraph beginning « À partir de ce moment… »",
+      "location": "Sam’s account, paragraph beginning “These painful experiences continued”",
       "severity": "major",
-      "source_quote": "“If any household be in Christ, it is a new house.”",
-      "suggested_fix": "« Si une famille est en Christ, elle est une maison nouvelle. »",
-      "translation_quote": "« Si quelqu’un est en Christ, il est une nouvelle créature. »"
+      "source_quote": "I was a lonely man yet not alone, because Jesus was my closest friend.",
+      "suggested_fix": "J’étais un homme seul et pourtant pas seul, car Jésus était mon plus proche ami.",
+      "translation_quote": "J’étais un homme seul, mais pas solitaire, car Jésus était mon plus proche ami."
     }
   ],
+  "finished_at": "2026-12-10T01:56:17+00:00",
   "id": "bc4605826520c3bbc7fd2ff5edf67276",
   "issue_id": "53fc67f3-b7cd-4f33-a6d7-1e506a2154b0",
   "language": "fra",
@@ -168,7 +189,7 @@
     }
   },
   "protected": false,
-  "quality_score": 93,
+  "quality_score": 94,
   "rejection_reason": "Audit the full candidate against the authoritative English and substantiate each finding",
   "review_attempts": 2,
   "review_model": "gpt-6-luna",
@@ -188,7 +209,7 @@
     "total_reserved_usd": 0.0886,
     "version": 1
   },
-  "status": "in_batch",
+  "status": "not_ready",
   "translation_attempts": 2,
   "translation_key": "31932535e112a1c867b0d5ad2a14e41e1b0f8b51e9d3994f2c6636a08ec9e1fb",
   "translation_model_actual": "gpt-6-luna"

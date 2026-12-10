@@ -1,0 +1,14 @@
+{
+  "findings": [
+    {
+      "location": "Primo paragrafo, citazione della prefazione",
+      "severity": "major",
+      "source_quote": "“weariness can only overtake if too much is read without quiet meditation”",
+      "suggested_fix": "Sostituire «la stanchezza può sopraggiungere solo se si legge troppo senza una meditazione tranquilla» con «la stanchezza può sopraggiungere se si legge troppo senza una meditazione tranquilla» oppure «la stanchezza sopraggiunge soltanto quando si legge troppo senza una meditazione tranquilla».",
+      "translation_quote": "«la stanchezza può sopraggiungere solo se si legge troppo senza una meditazione tranquilla»"
+    }
+  ],
+  "outcome": "not_ready",
+  "reason": "Final review failed; a recovery continuation must pass admission",
+  "stage": "terminal"
+}

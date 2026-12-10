@@ -1,0 +1,32 @@
+{
+  "received_at": "2026-12-10T01:55:53+00:00",
+  "response": {
+    "content": "{\"findings\":[{\"location\":\"HTML, paragraph on the congress’s official statement\",\"severity\":\"major\",\"source_quote\":\"“No one religion can irradiate another,” it said\",\"suggested_fix\":\"«Καμία θρησκεία δεν μπορεί να ακτινοβολήσει μια άλλη», ανέφερε\",\"translation_quote\":\"«Καμία θρησκεία δεν μπορεί να φωτίσει μια άλλη», ανέφερε\"}],\"findings_complete\":true,\"passed\":false,\"score\":93}",
+    "content_bytes": 484,
+    "content_evidence_truncated": false,
+    "content_sha256": "63ddc129c5418e4688074b414f1af3d2efde65b34a84cd25327dedccae421b19",
+    "finish_reason": "stop",
+    "model": "gpt-6-luna",
+    "outcome": "structured_response",
+    "provider_failure": null,
+    "usage": {
+      "completion_tokens": 105,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 0,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 5818,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 4715,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 5923
+    }
+  },
+  "review_attempts": 2,
+  "stage": "review2",
+  "translation_attempts": 2
+}

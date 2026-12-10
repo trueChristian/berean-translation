@@ -1,0 +1,14 @@
+{
+  "findings": [
+    {
+      "location": "Parágrafo que introduz a carta de despedida",
+      "severity": "major",
+      "source_quote": "Michael wanted his farewell letter to the Reformers to be clear and yet as unnecessarily offensive as possible.",
+      "suggested_fix": "Michael queria que sua carta de despedida aos reformadores fosse clara e, ainda assim, tão desnecessariamente ofensiva quanto possível.",
+      "translation_quote": "Michael queria que sua carta de despedida aos reformadores fosse clara e, ainda assim, o menos ofensiva possível, sem necessidade."
+    }
+  ],
+  "outcome": "quality_rejection",
+  "reason": null,
+  "stage": "review2"
+}

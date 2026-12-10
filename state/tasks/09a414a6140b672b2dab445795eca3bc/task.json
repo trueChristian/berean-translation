@@ -5,7 +5,6 @@
   "autonomous_recovery": false,
   "base_html_sha256": null,
   "base_metadata_sha256": null,
-  "batch": "9d7061e0cfa24266b0d161824177b6a1",
   "campaign": "auto-6d2c6dce4c5f91c1c06dcdf49200bf3063f29e1ff859831c1107407ad24eac27",
   "created_at": "2026-12-04T11:20:40+00:00",
   "events": [
@@ -68,18 +67,39 @@
         },
         "total_tokens": 2263
       }
+    },
+    {
+      "model": "gpt-6-luna",
+      "stage": "review2",
+      "usage": {
+        "completion_tokens": 569,
+        "completion_tokens_details": {
+          "accepted_prediction_tokens": 0,
+          "audio_tokens": 0,
+          "reasoning_tokens": 480,
+          "rejected_prediction_tokens": 0
+        },
+        "prompt_tokens": 1942,
+        "prompt_tokens_details": {
+          "audio_tokens": 0,
+          "cache_write_tokens": 839,
+          "cached_tokens": 1100
+        },
+        "total_tokens": 2511
+      }
     }
   ],
   "failure_kind": "structured_response",
   "findings": [
     {
-      "location": "诗篇译文，第3行",
-      "severity": "major",
-      "source_quote": "How thou didst drive out the heathen with thy hand, and plantedst them;",
-      "suggested_fix": "你用手赶出异族，并栽植我们的祖先；",
-      "translation_quote": "你用手赶出异族，把他们栽植；"
+      "location": "诗篇 44:8",
+      "severity": "minor",
+      "source_quote": "In God we boast all the day long,",
+      "suggested_fix": "我们终日以上帝为夸耀，",
+      "translation_quote": "我们终日因上帝夸胜，"
     }
   ],
+  "finished_at": "2026-12-10T01:55:45+00:00",
   "id": "09a414a6140b672b2dab445795eca3bc",
   "issue_id": "5506718d-515a-46be-9107-b916f8f90710",
   "language": "cmn",
@@ -168,7 +188,7 @@
     }
   },
   "protected": false,
-  "quality_score": 94,
+  "quality_score": 97,
   "rejection_reason": "Audit the full candidate against the authoritative English and substantiate each finding",
   "review_attempts": 2,
   "review_model": "gpt-6-luna",
@@ -188,7 +208,7 @@
     "total_reserved_usd": 0.085969,
     "version": 1
   },
-  "status": "in_batch",
+  "status": "complete",
   "translation_attempts": 2,
   "translation_key": "9ae910102836e30b1a2f54180c5c18b53c90d7b222325800a46a8a7ddc27cded",
   "translation_model_actual": "gpt-6-luna"

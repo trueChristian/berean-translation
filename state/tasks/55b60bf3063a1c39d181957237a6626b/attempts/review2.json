@@ -1,0 +1,32 @@
+{
+  "received_at": "2026-12-10T01:55:59+00:00",
+  "response": {
+    "content": "{\"findings\":[{\"location\":\"Section 16, paragraph beginning “Your husband can be won over”\",\"severity\":\"minor\",\"source_quote\":\"“You must be chaste, or separate—do you know that chaste means ‘separate’?”\",\"suggested_fix\":\"“Anda harus hidup suci, atau terpisah—tahukah Anda bahwa kata ‘chaste’ berarti ‘terpisah’?”\",\"translation_quote\":\"“Anda harus hidup murni atau terpisah—tahukah Anda bahwa murni berarti ‘terpisah’?”\"}],\"findings_complete\":true,\"passed\":true,\"score\":96}",
+    "content_bytes": 508,
+    "content_evidence_truncated": false,
+    "content_sha256": "df2e458a00fcdab830c65ea6f930c68274d2dfbae577bf675b9131226c368e32",
+    "finish_reason": "stop",
+    "model": "gpt-6-luna",
+    "outcome": "structured_response",
+    "provider_failure": null,
+    "usage": {
+      "completion_tokens": 1139,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 986,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 19517,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 18414,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 20656
+    }
+  },
+  "review_attempts": 1,
+  "stage": "review2",
+  "translation_attempts": 2
+}

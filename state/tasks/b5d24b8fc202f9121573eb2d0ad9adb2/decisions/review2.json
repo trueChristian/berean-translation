@@ -1,0 +1,14 @@
+{
+  "findings": [
+    {
+      "location": "HTML paragraph beginning “جمعہ کی سہ پہر”",
+      "severity": "minor",
+      "source_quote": "“all the crusade equipment”",
+      "suggested_fix": "سیاق کے مطابق “تبلیغی مہم کا تمام سامان” لکھیں؛ اسی پیراگراف کے آخر میں “crusade” کے لیے “صلیبی مہم” کے بجائے “تبلیغی مہم” استعمال کریں۔",
+      "translation_quote": "“صلیبی مہم کا تمام سامان” and “صلیبی مہم کی رات”"
+    }
+  ],
+  "outcome": "quality_pass",
+  "reason": null,
+  "stage": "review2"
+}

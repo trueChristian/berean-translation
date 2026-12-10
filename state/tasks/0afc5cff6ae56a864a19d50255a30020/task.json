@@ -5,7 +5,6 @@
   "autonomous_recovery": false,
   "base_html_sha256": null,
   "base_metadata_sha256": null,
-  "batch": "9d7061e0cfa24266b0d161824177b6a1",
   "campaign": "auto-6d2c6dce4c5f91c1c06dcdf49200bf3063f29e1ff859831c1107407ad24eac27",
   "created_at": "2026-12-04T11:20:40+00:00",
   "events": [
@@ -68,18 +67,40 @@
         },
         "total_tokens": 17505
       }
+    },
+    {
+      "model": "gpt-6-luna",
+      "stage": "review2",
+      "usage": {
+        "completion_tokens": 1337,
+        "completion_tokens_details": {
+          "accepted_prediction_tokens": 0,
+          "audio_tokens": 0,
+          "reasoning_tokens": 1200,
+          "rejected_prediction_tokens": 0
+        },
+        "prompt_tokens": 11812,
+        "prompt_tokens_details": {
+          "audio_tokens": 0,
+          "cache_write_tokens": 10709,
+          "cached_tokens": 1100
+        },
+        "total_tokens": 13149
+      }
     }
   ],
-  "failure_kind": "structured_response",
+  "failure": "Final review failed; a recovery continuation must pass admission",
+  "failure_kind": "quality_rejection",
   "findings": [
     {
-      "location": "Paragraph 1",
+      "location": "ציטוט הפתיחה",
       "severity": "major",
-      "source_quote": "He established three training institutions for ministers and other Christian workers.",
-      "suggested_fix": "הוא הקים שלושה מוסדות להכשרת כמרים ועובדים נוצריים אחרים.",
-      "translation_quote": "הוא הקים שלושה מוסדות להכשרת שרים ועובדים נוצריים אחרים."
+      "source_quote": "“...in meekness instructing those that oppose themselves;”",
+      "suggested_fix": "החליפו את ״המתנגדים לו״ ב״המתנגדים לעצמם״ כדי לשמר את מושא ההתנגדות שבנוסח המקור.",
+      "translation_quote": "״...ולהדריך בענווה את המתנגדים לו;״"
     }
   ],
+  "finished_at": "2026-12-10T01:55:46+00:00",
   "id": "0afc5cff6ae56a864a19d50255a30020",
   "issue_id": "58e5607a-c1e0-472f-9c84-1527f23cc887",
   "language": "heb",
@@ -188,7 +209,7 @@
     "total_reserved_usd": 0.092109,
     "version": 1
   },
-  "status": "in_batch",
+  "status": "not_ready",
   "translation_attempts": 2,
   "translation_key": "3650ba3406f02692a37169e63ee1eb8a3c8bb921eac33d33136c5d1f5a2dfe7c",
   "translation_model_actual": "gpt-6-luna"

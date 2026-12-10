@@ -1,0 +1,32 @@
+{
+  "received_at": "2026-12-10T01:55:56+00:00",
+  "response": {
+    "content": "{\"findings\":[{\"location\":\"Opening scene, paragraph 7\",\"severity\":\"minor\",\"source_quote\":\"“His position had been rich, safe, and powerful”\",\"suggested_fix\":\"“তাঁর পদটি ছিল লাভজনক, নিরাপদ ও ক্ষমতাবান”\",\"translation_quote\":\"“তাঁর পদ ছিল সম্মানজনক, নিরাপদ ও ক্ষমতাবান”\"}],\"findings_complete\":true,\"passed\":true,\"score\":97}",
+    "content_bytes": 464,
+    "content_evidence_truncated": false,
+    "content_sha256": "7d150789d8782814b0bf20b0c48ea2c86ac29785ae76126bca889e4b84e769b1",
+    "finish_reason": "stop",
+    "model": "gpt-6-luna",
+    "outcome": "structured_response",
+    "provider_failure": null,
+    "usage": {
+      "completion_tokens": 764,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 649,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 22758,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 21655,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 23522
+    }
+  },
+  "review_attempts": 2,
+  "stage": "review2",
+  "translation_attempts": 2
+}

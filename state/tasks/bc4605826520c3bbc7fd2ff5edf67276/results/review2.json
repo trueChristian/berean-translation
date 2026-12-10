@@ -1,0 +1,38 @@
+{
+  "provenance": {
+    "model": "gpt-6-luna",
+    "request_id": "646623d3-a348-4a13-a54b-71eef57199b6",
+    "response_id": "chatcmpl-EtNJT9aV0rBc1TyDMVST5Mp1geB0T",
+    "usage": {
+      "completion_tokens": 824,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 704,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 6276,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 5173,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 7100
+    }
+  },
+  "received_at": "2026-12-10T01:56:17+00:00",
+  "result": {
+    "findings": [
+      {
+        "location": "Sam’s account, paragraph beginning “These painful experiences continued”",
+        "severity": "major",
+        "source_quote": "I was a lonely man yet not alone, because Jesus was my closest friend.",
+        "suggested_fix": "J’étais un homme seul et pourtant pas seul, car Jésus était mon plus proche ami.",
+        "translation_quote": "J’étais un homme seul, mais pas solitaire, car Jésus était mon plus proche ami."
+      }
+    ],
+    "findings_complete": true,
+    "passed": false,
+    "score": 94
+  }
+}

@@ -1,0 +1,21 @@
+{
+  "findings": [
+    {
+      "location": "Paragraph beginning “Vaders, God is bij jullie…”",
+      "severity": "minor",
+      "source_quote": "“Pick up the tools with your hands and open it”",
+      "suggested_fix": "“Neem het Woord ter hand, sla het open en begin te spreken.”",
+      "translation_quote": "“Pak het gereedschap met jullie handen, sla het open en begin te spreken.”"
+    },
+    {
+      "location": "Paragraph beginning “Vaders, God is bij jullie…”",
+      "severity": "minor",
+      "source_quote": "“their faith had been tested and stretched”",
+      "suggested_fix": "“hun geloof op de proef was gesteld en was opgerekt”",
+      "translation_quote": "“hun geloof op de proef was gesteld en op de proef was gesteld”"
+    }
+  ],
+  "outcome": "quality_pass",
+  "reason": null,
+  "stage": "review2"
+}

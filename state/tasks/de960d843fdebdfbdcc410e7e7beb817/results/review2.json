@@ -1,0 +1,38 @@
+{
+  "provenance": {
+    "model": "gpt-6-luna",
+    "request_id": "db103e5e-9273-4dde-88f7-230e90590c79",
+    "response_id": "chatcmpl-EtNJTPbmjEY4o7T7AkdJ1f87TDEaa",
+    "usage": {
+      "completion_tokens": 957,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 849,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 7322,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 6219,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 8279
+    }
+  },
+  "received_at": "2026-12-10T01:56:23+00:00",
+  "result": {
+    "findings": [
+      {
+        "location": "اقتباس إشعياء ٢٦: ١-٣",
+        "severity": "minor",
+        "source_quote": "Thou wilt keep him in perfect peace, whose mind is stayed on thee",
+        "suggested_fix": "تحفظ صاحب الفكر الثابت عليك في سلام كامل",
+        "translation_quote": "تحفظ ذا الفكر الثابت عليك في سلام كامل"
+      }
+    ],
+    "findings_complete": true,
+    "passed": true,
+    "score": 98
+  }
+}

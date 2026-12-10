@@ -1,0 +1,45 @@
+{
+  "provenance": {
+    "model": "gpt-6-luna",
+    "request_id": "8f3e763f-f474-4931-8066-8b9a49fcd887",
+    "response_id": "chatcmpl-EtNJTlLyWogMATZly3i8yV1MprAEe",
+    "usage": {
+      "completion_tokens": 799,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 595,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 2859,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 1756,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 3658
+    }
+  },
+  "received_at": "2026-12-10T01:56:15+00:00",
+  "result": {
+    "findings": [
+      {
+        "location": "HTML, poem stanza beginning „Kinder sind sie“",
+        "severity": "minor",
+        "source_quote": "This one a pastor, that one an evangelist, another a missionary.",
+        "suggested_fix": "Einer Pastor, der andere Evangelist, ein weiterer Missionar.",
+        "translation_quote": "Dieser ein Pastor, jener ein Evangelist, ein anderer ein Missionar."
+      },
+      {
+        "location": "HTML, same stanza",
+        "severity": "minor",
+        "source_quote": "Godly fathers, Godly mothers leading families in heaven-filled homes",
+        "suggested_fix": "Gottesfürchtige Väter, gottesfürchtige Mütter, die Familien in vom Himmel erfüllten Häusern führen,",
+        "translation_quote": "Gottesfürchtige Väter, gottesfürchtige Mütter, die Familien in von Himmel erfüllten Häusern führen,"
+      }
+    ],
+    "findings_complete": true,
+    "passed": true,
+    "score": 97
+  }
+}

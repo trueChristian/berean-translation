@@ -5,7 +5,6 @@
   "autonomous_recovery": false,
   "base_html_sha256": null,
   "base_metadata_sha256": null,
-  "batch": "9d7061e0cfa24266b0d161824177b6a1",
   "campaign": "auto-6d2c6dce4c5f91c1c06dcdf49200bf3063f29e1ff859831c1107407ad24eac27",
   "created_at": "2026-12-04T11:20:39+00:00",
   "events": [
@@ -68,46 +67,46 @@
         },
         "total_tokens": 13251
       }
+    },
+    {
+      "model": "gpt-6-luna",
+      "stage": "review2",
+      "usage": {
+        "completion_tokens": 1097,
+        "completion_tokens_details": {
+          "accepted_prediction_tokens": 0,
+          "audio_tokens": 0,
+          "reasoning_tokens": 899,
+          "rejected_prediction_tokens": 0
+        },
+        "prompt_tokens": 8725,
+        "prompt_tokens_details": {
+          "audio_tokens": 0,
+          "cache_write_tokens": 7622,
+          "cached_tokens": 1100
+        },
+        "total_tokens": 9822
+      }
     }
   ],
   "failure_kind": "structured_response",
   "findings": [
     {
-      "location": "Paragrafo 1",
-      "severity": "major",
-      "source_quote": "“the insurmountable arsenal of one willing soul in the hand of Almighty God”",
-      "suggested_fix": "«la forza inarrestabile di un’anima disposta nelle mani di Dio Onnipotente»",
-      "translation_quote": "“l’arsenale insuperabile di un’anima disposta a mettersi nelle mani di Dio Onnipotente”"
+      "location": "Primo paragrafo",
+      "severity": "minor",
+      "source_quote": "“empowered and anointed by God”",
+      "suggested_fix": "Sostituire “reso forte e consacrato da Dio” con “reso forte e unto da Dio” per conservare il riferimento all’unzione.",
+      "translation_quote": "“reso forte e consacrato da Dio”"
     },
     {
-      "location": "Paragrafo 8",
-      "severity": "major",
-      "source_quote": "“Goliath had been the champion of the Philistines, proven in battle. He was from a large Ammonite city named Gath”",
-      "suggested_fix": "«Golia era stato il campione dei Filistei, temprato dalla battaglia. Veniva da Gat, una grande città ammonita…»",
-      "translation_quote": "“Golia era stato il campione dei Filistei, temprato dalla battaglia. Veniva da Gat, una grande città ammonita…”"
-    },
-    {
-      "location": "Paragrafo 11",
-      "severity": "major",
-      "source_quote": "“first rescued David and then quickly defeated the giants”",
-      "suggested_fix": "«prima soccorsero Davide e poi sconfissero rapidamente i giganti»",
-      "translation_quote": "“prima salvarono Davide e poi sconfissero rapidamente i giganti”"
-    },
-    {
-      "location": "Paragrafo 12, citazione di E.M. Bounds",
-      "severity": "major",
-      "source_quote": "“not more machinery or better, not new organizations or more and novel methods”",
-      "suggested_fix": "«non più macchinari o macchinari migliori, non nuove organizzazioni o metodi più numerosi e innovativi»",
-      "translation_quote": "“non è più organizzazione o un’organizzazione migliore, né nuove istituzioni o metodi più numerosi e innovativi”"
-    },
-    {
-      "location": "Paragrafo 20",
-      "severity": "major",
-      "source_quote": "“They must be taken beyond mere imitation to actualization.”",
-      "suggested_fix": "«Devono essere condotti oltre la mera imitazione, fino a tradurre quei principi in pratica.»",
-      "translation_quote": "“Deve andare oltre la mera imitazione, fino a farli propri e metterli in pratica.”"
+      "location": "Paragrafo che inizia «Allo stesso modo, la generazione successiva…»",
+      "severity": "minor",
+      "source_quote": "“at the convenience stores”",
+      "suggested_fix": "Sostituire “nei negozi di convenienza” con “nei minimarket” o “nei negozi di alimentari”, secondo il contesto.",
+      "translation_quote": "“nei negozi di convenienza”"
     }
   ],
+  "finished_at": "2026-12-10T01:56:24+00:00",
   "id": "e5e63c560976543ae17136f1cac19ffb",
   "issue_id": "535e096a-7dbd-4c94-9d0b-76b121c8bed1",
   "language": "ita",
@@ -196,7 +195,7 @@
     }
   },
   "protected": false,
-  "quality_score": 89,
+  "quality_score": 98,
   "rejection_reason": "Audit the full candidate against the authoritative English and substantiate each finding",
   "review_attempts": 2,
   "review_model": "gpt-6-luna",
@@ -216,7 +215,7 @@
     "total_reserved_usd": 0.090179,
     "version": 1
   },
-  "status": "in_batch",
+  "status": "complete",
   "translation_attempts": 2,
   "translation_key": "8477e0ba0f9cc5c70e93b760448e10115fcc2a74f054ef0bca1a578b3e716f53",
   "translation_model_actual": "gpt-6-luna"

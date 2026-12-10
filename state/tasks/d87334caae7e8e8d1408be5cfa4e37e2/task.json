@@ -5,7 +5,6 @@
   "autonomous_recovery": false,
   "base_html_sha256": null,
   "base_metadata_sha256": null,
-  "batch": "9d7061e0cfa24266b0d161824177b6a1",
   "campaign": "auto-6d2c6dce4c5f91c1c06dcdf49200bf3063f29e1ff859831c1107407ad24eac27",
   "created_at": "2026-12-04T11:20:39+00:00",
   "events": [
@@ -68,18 +67,54 @@
         },
         "total_tokens": 8011
       }
+    },
+    {
+      "model": "gpt-6-luna",
+      "stage": "review2",
+      "usage": {
+        "completion_tokens": 843,
+        "completion_tokens_details": {
+          "accepted_prediction_tokens": 0,
+          "audio_tokens": 0,
+          "reasoning_tokens": 560,
+          "rejected_prediction_tokens": 0
+        },
+        "prompt_tokens": 5593,
+        "prompt_tokens_details": {
+          "audio_tokens": 0,
+          "cache_write_tokens": 4490,
+          "cached_tokens": 1100
+        },
+        "total_tokens": 6436
+      }
     }
   ],
-  "failure_kind": "structured_response",
+  "failure": "Final review failed; a recovery continuation must pass admission",
+  "failure_kind": "quality_rejection",
   "findings": [
     {
-      "location": "Quoted passage from Psalm 27:1, in the paragraph beginning “Katika kitabu hiki”",
+      "location": "Paragraph 7, quoted passage beginning “How tragic when Christ…”",
       "severity": "major",
-      "source_quote": "“The LORD is the strength of my life”",
-      "suggested_fix": "Replace “Bwana ni ngome ya uzima wangu” with “BWANA ndiye nguvu ya maisha yangu” to preserve the printed image of God as the strength of the speaker’s life.",
-      "translation_quote": "“Bwana ni ngome ya uzima wangu”"
+      "source_quote": "“How can a person who has had so much requirement be expected to overcome the world?”",
+      "suggested_fix": "“Mtu ambaye amekabiliwa na matakwa mengi hivyo anawezaje kutarajiwa kuushinda ulimwengu?”",
+      "translation_quote": "“Mtu ambaye amekuwa na mahitaji mengi hivyo anawezaje kutarajiwa kuushinda ulimwengu?”"
+    },
+    {
+      "location": "Paragraph 11",
+      "severity": "major",
+      "source_quote": "“have died in miscarriages at the very moment of their conversions”",
+      "suggested_fix": "“wamekufa kwa sababu ya kuharibika kwa mimba ya kiroho wakati uleule wa kuongoka kwao”",
+      "translation_quote": "“wamekufa katika mimba zilizoharibika wakati uleule wa kuongoka kwao”"
+    },
+    {
+      "location": "Final blockquote, first paragraph",
+      "severity": "major",
+      "source_quote": "“Getting Evangelicals Saved”",
+      "suggested_fix": "“Kuwaokoa Wakristo wa Kiinjili”",
+      "translation_quote": "“Kuwaokoa Wainjilisti”"
     }
   ],
+  "finished_at": "2026-12-10T01:56:22+00:00",
   "id": "d87334caae7e8e8d1408be5cfa4e37e2",
   "issue_id": "535e096a-7dbd-4c94-9d0b-76b121c8bed1",
   "language": "swa",
@@ -168,7 +203,7 @@
     }
   },
   "protected": false,
-  "quality_score": 94,
+  "quality_score": 88,
   "rejection_reason": "Audit the full candidate against the authoritative English and substantiate each finding",
   "review_attempts": 2,
   "review_model": "gpt-6-luna",
@@ -188,7 +223,7 @@
     "total_reserved_usd": 0.08815,
     "version": 1
   },
-  "status": "in_batch",
+  "status": "not_ready",
   "translation_attempts": 2,
   "translation_key": "b19f6d80c8df7cc8dd97088809f5cbd43d1f806af11311db9446d06dd1a6c31a",
   "translation_model_actual": "gpt-6-luna"

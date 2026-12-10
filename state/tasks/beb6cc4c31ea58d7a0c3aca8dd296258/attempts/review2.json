@@ -1,0 +1,32 @@
+{
+  "received_at": "2026-12-10T01:56:18+00:00",
+  "response": {
+    "content": "{\"findings\":[{\"location\":\"Paragraph 14\",\"severity\":\"major\",\"source_quote\":\"“there was going to be a great harvest in that village.”\",\"suggested_fix\":\"„יהיה יבול גדול בכפר ההוא.”\",\"translation_quote\":\"„שתהיה בכפר ההוא אספה גדולה של מאמינים.”\"},{\"location\":\"Paragraph 27\",\"severity\":\"major\",\"source_quote\":\"“Elisha was a man of like-passion”\",\"suggested_fix\":\"„אלישע היה אדם כמונו”\",\"translation_quote\":\"„אליהו היה אדם כמונו”\"},{\"location\":\"Final paragraph, quoted hymn\",\"severity\":\"major\",\"source_quote\":\"“All hail the power of Jesus name”\",\"suggested_fix\":\"„הללו את עוצמת שמו של ישוע”\",\"translation_quote\":\"„כל כוחו של שם ישוע”\"}],\"findings_complete\":true,\"passed\":false,\"score\":88}",
+    "content_bytes": 835,
+    "content_evidence_truncated": false,
+    "content_sha256": "1f92de7f5b6f16f2edcb8cf5dc87989cf4496af806a76451bf4877d9a6c3cb52",
+    "finish_reason": "stop",
+    "model": "gpt-6-luna",
+    "outcome": "structured_response",
+    "provider_failure": null,
+    "usage": {
+      "completion_tokens": 715,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 512,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 8521,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 7418,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 9236
+    }
+  },
+  "review_attempts": 1,
+  "stage": "review2",
+  "translation_attempts": 2
+}

@@ -1,0 +1,32 @@
+{
+  "received_at": "2026-12-10T01:56:04+00:00",
+  "response": {
+    "content": "{\"findings\":[{\"location\":\"पैराग्राफ 4\",\"severity\":\"minor\",\"source_quote\":\"Have I been with the Savior long enough\",\"suggested_fix\":\"क्या मैंने उद्धारकर्ता के साथ इतना समय बिताया है और उसे इतनी निकटता से जाना है कि उसके हृदय की धड़कन का थोड़ा-सा अंश भी मेरे हृदय में हो?\",\"translation_quote\":\"क्या मैं उद्धारकर्ता के साथ इतना समय बिताया हूँ और उसे इतनी निकटता से जाना है\"},{\"location\":\"पैराग्राफ 4, 6 और 7\",\"severity\":\"minor\",\"source_quote\":\"Has the Spirit of God broken through in my life\",\"suggested_fix\":\"संबंधित स्थानों पर “परमेश्वर के आत्मा” / “अपने आत्मा” के बजाय व्याकरणसम्मत रूप “परमेश्वर की आत्मा” / “अपनी आत्मा” करें।\",\"translation_quote\":\"क्या परमेश्वर के आत्मा ने मेरे जीवन में; परमेश्वर के आत्मा को; अकेले अपने आत्मा के द्वारा\"}],\"findings_complete\":true,\"passed\":true,\"score\":97}",
+    "content_bytes": 1508,
+    "content_evidence_truncated": false,
+    "content_sha256": "39e87912c544eb1865e1813df9280b00894d56cb0ae223e65448b2c3700acaae",
+    "finish_reason": "stop",
+    "model": "gpt-6-luna",
+    "outcome": "structured_response",
+    "provider_failure": null,
+    "usage": {
+      "completion_tokens": 987,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 730,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 12055,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 10952,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 13042
+    }
+  },
+  "review_attempts": 2,
+  "stage": "review2",
+  "translation_attempts": 2
+}

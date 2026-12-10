@@ -1,0 +1,32 @@
+{
+  "received_at": "2026-12-10T01:56:10+00:00",
+  "response": {
+    "content": "{\"findings\":[{\"location\":\"ציטוט שמואל ב׳ 21:15, הקטע על ישבי בנוב\",\"severity\":\"major\",\"source_quote\":\"“thought to have slain David”\",\"suggested_fix\":\"החליפו את ״ויאמר להכות את דוד״ ב״חשב להכות את דוד״, כדי לשמר את משמעות הכוונה המיוחסת לו במקור.\",\"translation_quote\":\"״והוא חגור חרב חדשה, ויאמר להכות את דוד״\"}],\"findings_complete\":true,\"passed\":false,\"score\":94}",
+    "content_bytes": 501,
+    "content_evidence_truncated": false,
+    "content_sha256": "7b3a0423255d022c3503c0a3ac5e5e483b0345b5aa9ff30fdfd52fe4f41b1a72",
+    "finish_reason": "stop",
+    "model": "gpt-6-luna",
+    "outcome": "structured_response",
+    "provider_failure": null,
+    "usage": {
+      "completion_tokens": 994,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 853,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 8671,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 7568,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 9665
+    }
+  },
+  "review_attempts": 2,
+  "stage": "review2",
+  "translation_attempts": 2
+}

@@ -5,7 +5,6 @@
   "autonomous_recovery": false,
   "base_html_sha256": null,
   "base_metadata_sha256": null,
-  "batch": "9d7061e0cfa24266b0d161824177b6a1",
   "campaign": "auto-6d2c6dce4c5f91c1c06dcdf49200bf3063f29e1ff859831c1107407ad24eac27",
   "created_at": "2026-12-04T11:20:40+00:00",
   "events": [
@@ -68,18 +67,31 @@
         },
         "total_tokens": 2365
       }
+    },
+    {
+      "model": "gpt-6-luna",
+      "stage": "review2",
+      "usage": {
+        "completion_tokens": 283,
+        "completion_tokens_details": {
+          "accepted_prediction_tokens": 0,
+          "audio_tokens": 0,
+          "reasoning_tokens": 251,
+          "rejected_prediction_tokens": 0
+        },
+        "prompt_tokens": 1986,
+        "prompt_tokens_details": {
+          "audio_tokens": 0,
+          "cache_write_tokens": 883,
+          "cached_tokens": 1100
+        },
+        "total_tokens": 2269
+      }
     }
   ],
   "failure_kind": "structured_response",
-  "findings": [
-    {
-      "location": "HTML, bait puisi, baris 3",
-      "severity": "major",
-      "source_quote": "How thou didst drive out the heathen with thy hand, and plantedst them;",
-      "suggested_fix": "Betapa Engkau menghalau bangsa-bangsa dengan tangan-Mu dan menanamkan nenek moyang kami;",
-      "translation_quote": "Betapa Engkau menghalau bangsa-bangsa dengan tangan-Mu dan menanamkan mereka;"
-    }
-  ],
+  "findings": [],
+  "finished_at": "2026-12-10T01:56:18+00:00",
   "id": "c200edb2d20e3bed96f57706f721c9d4",
   "issue_id": "5506718d-515a-46be-9107-b916f8f90710",
   "language": "ind",
@@ -168,7 +180,7 @@
     }
   },
   "protected": false,
-  "quality_score": 93,
+  "quality_score": 99,
   "rejection_reason": "Audit the full candidate against the authoritative English and substantiate each finding",
   "review_attempts": 2,
   "review_model": "gpt-6-luna",
@@ -188,7 +200,7 @@
     "total_reserved_usd": 0.085954,
     "version": 1
   },
-  "status": "in_batch",
+  "status": "complete",
   "translation_attempts": 2,
   "translation_key": "9ae910102836e30b1a2f54180c5c18b53c90d7b222325800a46a8a7ddc27cded",
   "translation_model_actual": "gpt-6-luna"

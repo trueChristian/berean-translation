@@ -1,0 +1,32 @@
+{
+  "received_at": "2026-12-10T01:55:53+00:00",
+  "response": {
+    "content": "{\"findings\":[{\"location\":\"Paragraph 6\",\"severity\":\"minor\",\"source_quote\":\"“the beauty of your young Christian life to give way to more beauteous ripened age”\",\"suggested_fix\":\"«la skjønnheten i ditt unge kristenliv vike for en enda vakrere, mer moden alder»\",\"translation_quote\":\"«la skjønnheten i ditt unge kristenliv vike for en enda vakrere, modnet alderdom»\"}],\"findings_complete\":true,\"passed\":true,\"score\":98}",
+    "content_bytes": 425,
+    "content_evidence_truncated": false,
+    "content_sha256": "8fc5a502c034796c838b36e0ba099cedeee9bea33a9174105bf6a22c185adcb8",
+    "finish_reason": "stop",
+    "model": "gpt-6-luna",
+    "outcome": "structured_response",
+    "provider_failure": null,
+    "usage": {
+      "completion_tokens": 886,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 754,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 5625,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 4522,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 6511
+    }
+  },
+  "review_attempts": 2,
+  "stage": "review2",
+  "translation_attempts": 2
+}

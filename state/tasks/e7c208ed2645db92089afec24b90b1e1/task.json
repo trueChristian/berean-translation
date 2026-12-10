@@ -5,7 +5,6 @@
   "autonomous_recovery": false,
   "base_html_sha256": null,
   "base_metadata_sha256": null,
-  "batch": "9d7061e0cfa24266b0d161824177b6a1",
   "campaign": "auto-6d2c6dce4c5f91c1c06dcdf49200bf3063f29e1ff859831c1107407ad24eac27",
   "created_at": "2026-12-04T11:20:39+00:00",
   "events": [
@@ -68,25 +67,40 @@
         },
         "total_tokens": 13267
       }
-    }
-  ],
-  "failure_kind": "structured_response",
-  "findings": [
-    {
-      "location": "Schluss, Absatz über Edward Payson",
-      "severity": "major",
-      "source_quote": "“so that he literally did wear grooves in the wooden floor by his bed from his much praying.”",
-      "suggested_fix": "Ersetze die fehlerhafte Wendung durch: „sodass durch sein häufiges Beten tatsächlich Furchen im Holzboden neben seinem Bett entstanden.“",
-      "translation_quote": "„sodass er durch sein häufiges Beten tatsächlich Furchen in den Holzboden neben seinem Bett kniete.“"
     },
     {
-      "location": "Gedicht, letzte Zeile",
-      "severity": "minor",
-      "source_quote": "“In faith that I’ll be used.”",
-      "suggested_fix": "Übersetze den Glaubensbezug, etwa: „Im Glauben, dass ich gebraucht werd.“",
-      "translation_quote": "„und Gott wird mich gebrauchen.“"
+      "model": "gpt-6-luna",
+      "stage": "review2",
+      "usage": {
+        "completion_tokens": 718,
+        "completion_tokens_details": {
+          "accepted_prediction_tokens": 0,
+          "audio_tokens": 0,
+          "reasoning_tokens": 512,
+          "rejected_prediction_tokens": 0
+        },
+        "prompt_tokens": 8979,
+        "prompt_tokens_details": {
+          "audio_tokens": 0,
+          "cache_write_tokens": 7876,
+          "cached_tokens": 1100
+        },
+        "total_tokens": 9697
+      }
     }
   ],
+  "failure": "Final review failed; a recovery continuation must pass admission",
+  "failure_kind": "quality_rejection",
+  "findings": [
+    {
+      "location": "Überschrift „Die Schwierigkeit der Verdammnis“ und Absatz „Die Schwierigkeit der Verdammnis“",
+      "severity": "major",
+      "source_quote": "“The Difficulty of Condemnation”; “under increasing oppression and condemnation”; “Satanic condemnation is always vague”",
+      "suggested_fix": "Die Überschrift und die entsprechenden Stellen im Absatz sollten „Anklage“ bzw. „Anklage Satans“ verwenden, etwa: „Die Schwierigkeit der Anklage“ und „Satans Anklage ist immer vage“. „Verdammnis“ bezeichnet im Deutschen eher damnation/ewige Verdammnis und verändert hier den Sinn.",
+      "translation_quote": "„Die Schwierigkeit der Verdammnis“; „unter wachsender Bedrückung und Verdammnis“; „Satans Verdammnis ist immer vage“"
+    }
+  ],
+  "finished_at": "2026-12-10T01:56:25+00:00",
   "id": "e7c208ed2645db92089afec24b90b1e1",
   "issue_id": "53fc67f3-b7cd-4f33-a6d7-1e506a2154b0",
   "language": "deu",
@@ -195,7 +209,7 @@
     "total_reserved_usd": 0.090465,
     "version": 1
   },
-  "status": "in_batch",
+  "status": "not_ready",
   "translation_attempts": 2,
   "translation_key": "de8820bb8e998b31a95b8ab4b724edd973e370d7912d2fd5d665d1d0aa6146d1",
   "translation_model_actual": "gpt-6-luna"

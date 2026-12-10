@@ -5,7 +5,6 @@
   "autonomous_recovery": false,
   "base_html_sha256": null,
   "base_metadata_sha256": null,
-  "batch": "9d7061e0cfa24266b0d161824177b6a1",
   "campaign": "auto-6d2c6dce4c5f91c1c06dcdf49200bf3063f29e1ff859831c1107407ad24eac27",
   "created_at": "2026-12-04T11:20:39+00:00",
   "events": [
@@ -68,18 +67,39 @@
         },
         "total_tokens": 15723
       }
+    },
+    {
+      "model": "gpt-6-luna",
+      "stage": "review2",
+      "usage": {
+        "completion_tokens": 726,
+        "completion_tokens_details": {
+          "accepted_prediction_tokens": 0,
+          "audio_tokens": 0,
+          "reasoning_tokens": 592,
+          "rejected_prediction_tokens": 0
+        },
+        "prompt_tokens": 10803,
+        "prompt_tokens_details": {
+          "audio_tokens": 0,
+          "cache_write_tokens": 9700,
+          "cached_tokens": 1100
+        },
+        "total_tokens": 11529
+      }
     }
   ],
   "failure_kind": "structured_response",
   "findings": [
     {
-      "location": "First paragraph",
-      "severity": "major",
-      "source_quote": "“bless you by hearing the ways that God is answering your prayers for our tribe, and challenge you through the unique perspective that we have”",
-      "suggested_fix": "Replace both instances of “tot bemoediging” with “en uitdaging”: “tot zegen en uitdaging mag zijn: tot zegen doordat …, en tot uitdaging doordat …”",
-      "translation_quote": "“tot zegen en bemoediging mag zijn: tot zegen doordat …, en tot bemoediging doordat …”"
+      "location": "Alinea 7, zin over het besef van God",
+      "severity": "minor",
+      "source_quote": "“the consciousness of God and the demands that that awareness brings on its life”",
+      "suggested_fix": "Vervang ‘het besef van God&lt; en de eisen’ door ‘het besef van God en de eisen’.",
+      "translation_quote": "“het besef van God&lt; en de eisen die dat besef aan haar leven stelt”"
     }
   ],
+  "finished_at": "2026-12-10T01:56:04+00:00",
   "id": "69386fa088fc87b85b834d26af27691f",
   "issue_id": "535e096a-7dbd-4c94-9d0b-76b121c8bed1",
   "language": "nld",
@@ -168,7 +188,7 @@
     }
   },
   "protected": false,
-  "quality_score": 96,
+  "quality_score": 99,
   "rejection_reason": "Audit the full candidate against the authoritative English and substantiate each finding",
   "review_attempts": 2,
   "review_model": "gpt-6-luna",
@@ -188,7 +208,7 @@
     "total_reserved_usd": 0.09213,
     "version": 1
   },
-  "status": "in_batch",
+  "status": "complete",
   "translation_attempts": 2,
   "translation_key": "0e69d748b49211cbf22edf93e2cd7b29e381a4cdddc9f324e0a9934d2e036c8a",
   "translation_model_actual": "gpt-6-luna"

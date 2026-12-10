@@ -1,0 +1,14 @@
+{
+  "findings": [
+    {
+      "location": "First poem, fourth line",
+      "severity": "minor",
+      "source_quote": "What a waste! Children this, children that, all you do is children!",
+      "suggested_fix": "Que desperdício! Crianças para cá, crianças para lá; a tua vida gira apenas em torno das crianças!",
+      "translation_quote": "Que desperdício! Crianças para cá, crianças para lá; tudo o que fazes são crianças!"
+    }
+  ],
+  "outcome": "quality_pass",
+  "reason": null,
+  "stage": "review2"
+}

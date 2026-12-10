@@ -1,0 +1,21 @@
+{
+  "findings": [
+    {
+      "location": "Sam, paragraph beginning “Depois de muito buscar”",
+      "severity": "minor",
+      "source_quote": "She chased me out of the house with many words.",
+      "suggested_fix": "Expulsou-me de casa, dizendo muitas coisas.",
+      "translation_quote": "Expulsou-me de casa com muitas palavras."
+    },
+    {
+      "location": "Susanna, paragraph beginning “Nas duas semanas seguintes”",
+      "severity": "minor",
+      "source_quote": "I am free in Christ Jesus, not free in men.",
+      "suggested_fix": "Sou livre em Cristo Jesus, não pela ação dos homens.",
+      "translation_quote": "Sou livre em Cristo Jesus, não livre nos homens."
+    }
+  ],
+  "outcome": "quality_pass",
+  "reason": null,
+  "stage": "review2"
+}

@@ -1,0 +1,38 @@
+{
+  "provenance": {
+    "model": "gpt-6-luna",
+    "request_id": "156d1e4e-cd1e-4a85-973f-3db771cd3988",
+    "response_id": "chatcmpl-EtNJxBmfrsIfDgWAELQeSgvmBoGrJ",
+    "usage": {
+      "completion_tokens": 657,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 512,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 5581,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 4478,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 6238
+    }
+  },
+  "received_at": "2026-12-10T01:56:16+00:00",
+  "result": {
+    "findings": [
+      {
+        "location": "HTML paragraph beginning “جمعہ کی سہ پہر”",
+        "severity": "minor",
+        "source_quote": "“all the crusade equipment”",
+        "suggested_fix": "سیاق کے مطابق “تبلیغی مہم کا تمام سامان” لکھیں؛ اسی پیراگراف کے آخر میں “crusade” کے لیے “صلیبی مہم” کے بجائے “تبلیغی مہم” استعمال کریں۔",
+        "translation_quote": "“صلیبی مہم کا تمام سامان” and “صلیبی مہم کی رات”"
+      }
+    ],
+    "findings_complete": true,
+    "passed": true,
+    "score": 98
+  }
+}

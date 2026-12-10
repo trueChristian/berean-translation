@@ -1,0 +1,38 @@
+{
+  "provenance": {
+    "model": "gpt-6-luna",
+    "request_id": "6cf4a7af-8609-40cc-8a6d-471b44de450a",
+    "response_id": "chatcmpl-EtNJjjBjzG6tPNGnnp2y3yle5cSlj",
+    "usage": {
+      "completion_tokens": 546,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 470,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 2750,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 1647,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 3296
+    }
+  },
+  "received_at": "2026-12-10T01:56:23+00:00",
+  "result": {
+    "findings": [
+      {
+        "location": "본문 2문단",
+        "severity": "minor",
+        "source_quote": "called them to her bedside",
+        "suggested_fix": "그들을 침대 곁으로 불러",
+        "translation_quote": "침대로 불러"
+      }
+    ],
+    "findings_complete": true,
+    "passed": true,
+    "score": 99
+  }
+}

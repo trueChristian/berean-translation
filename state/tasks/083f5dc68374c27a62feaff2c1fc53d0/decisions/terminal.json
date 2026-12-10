@@ -1,0 +1,14 @@
+{
+  "findings": [
+    {
+      "location": "HTML, final paragraph, Daniel 12:3 quotation",
+      "severity": "major",
+      "source_quote": "“they that turn many to righteousness”",
+      "suggested_fix": "Vervang ‘zij die velen rechtvaardig maken’ door ‘zij die velen tot gerechtigheid brengen’.",
+      "translation_quote": "‘zij die velen rechtvaardig maken’"
+    }
+  ],
+  "outcome": "not_ready",
+  "reason": "Final review failed; a recovery continuation must pass admission",
+  "stage": "terminal"
+}

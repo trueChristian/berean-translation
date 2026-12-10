@@ -1,0 +1,38 @@
+{
+  "provenance": {
+    "model": "gpt-6-luna",
+    "request_id": "17498bf3-f7ec-4d13-a4ec-82cd681edf1e",
+    "response_id": "chatcmpl-EtNJiuoNnKc9rBnYmPw3aqebtgTKa",
+    "usage": {
+      "completion_tokens": 739,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 615,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 2820,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 1717,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 3559
+    }
+  },
+  "received_at": "2026-12-10T01:56:21+00:00",
+  "result": {
+    "findings": [
+      {
+        "location": "First poem, fourth line",
+        "severity": "minor",
+        "source_quote": "What a waste! Children this, children that, all you do is children!",
+        "suggested_fix": "Que desperdício! Crianças para cá, crianças para lá; a tua vida gira apenas em torno das crianças!",
+        "translation_quote": "Que desperdício! Crianças para cá, crianças para lá; tudo o que fazes são crianças!"
+      }
+    ],
+    "findings_complete": true,
+    "passed": true,
+    "score": 98
+  }
+}

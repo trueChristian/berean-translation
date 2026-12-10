@@ -1,0 +1,32 @@
+{
+  "received_at": "2026-12-10T01:55:50+00:00",
+  "response": {
+    "content": "{\"findings\":[{\"location\":\"HTML第1段，来信内容邀请\",\"severity\":\"minor\",\"source_quote\":\"“or an area of spiritual growth”\",\"suggested_fix\":\"将“一方面属灵成长的经历”改为“一个属灵成长方面”，避免把原文的属灵成长领域改成具体经历。\",\"translation_quote\":\"“一方面属灵成长的经历”\"}],\"findings_complete\":true,\"passed\":true,\"score\":98}",
+    "content_bytes": 398,
+    "content_evidence_truncated": false,
+    "content_sha256": "c25318d9913af61d787e5dc0ca29dc1b3df6779bb4db176d5c8ff6f9e550ba00",
+    "finish_reason": "stop",
+    "model": "gpt-6-luna",
+    "outcome": "structured_response",
+    "provider_failure": null,
+    "usage": {
+      "completion_tokens": 731,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 614,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 2803,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 1700,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 3534
+    }
+  },
+  "review_attempts": 1,
+  "stage": "review2",
+  "translation_attempts": 2
+}

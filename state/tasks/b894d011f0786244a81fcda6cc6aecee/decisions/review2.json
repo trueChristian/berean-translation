@@ -1,0 +1,21 @@
+{
+  "findings": [
+    {
+      "location": "Paragraph beginning “Tukitaka kudumisha ukaribu wa karibu nao”",
+      "severity": "major",
+      "source_quote": "“How can you hope to win them if you do not give them the same respect as you do others?”",
+      "suggested_fix": "Replace “Unawezaje kutumaini kuwashinda ikiwa huwapi heshima ileile unayowapa wengine?” with “Unawezaje kutumaini kuwavutia na kuwafanya wakuamini ikiwa huwapi heshima ileile unayowapa wengine?”",
+      "translation_quote": "“Unawezaje kutumaini kuwashinda ikiwa huwapi heshima ileile unayowapa wengine?”"
+    },
+    {
+      "location": "Paragraph beginning “Mambo haya na mengine mengi kama hayo”",
+      "severity": "minor",
+      "source_quote": "“Then go and acknowledge to your child where you have been failing him”",
+      "suggested_fix": "Replace “Kisha nenda ukamkubalie mtoto wako mahali ulipokuwa ukimwangusha” with “Kisha nenda ukamweleze mtoto wako na kukiri kwake jinsi ambavyo umekuwa ukimwangusha.”",
+      "translation_quote": "“Kisha nenda ukamkubalie mtoto wako mahali ulipokuwa ukimwangusha”"
+    }
+  ],
+  "outcome": "quality_rejection",
+  "reason": null,
+  "stage": "review2"
+}

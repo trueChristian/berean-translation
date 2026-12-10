@@ -5,7 +5,6 @@
   "autonomous_recovery": false,
   "base_html_sha256": null,
   "base_metadata_sha256": null,
-  "batch": "9d7061e0cfa24266b0d161824177b6a1",
   "campaign": "auto-6d2c6dce4c5f91c1c06dcdf49200bf3063f29e1ff859831c1107407ad24eac27",
   "created_at": "2026-12-04T11:20:40+00:00",
   "events": [
@@ -68,25 +67,31 @@
         },
         "total_tokens": 6705
       }
+    },
+    {
+      "model": "gpt-6-luna",
+      "stage": "review2",
+      "usage": {
+        "completion_tokens": 26,
+        "completion_tokens_details": {
+          "accepted_prediction_tokens": 0,
+          "audio_tokens": 0,
+          "reasoning_tokens": 0,
+          "rejected_prediction_tokens": 0
+        },
+        "prompt_tokens": 4775,
+        "prompt_tokens_details": {
+          "audio_tokens": 0,
+          "cache_write_tokens": 3672,
+          "cached_tokens": 1100
+        },
+        "total_tokens": 4801
+      }
     }
   ],
   "failure_kind": "structured_response",
-  "findings": [
-    {
-      "location": "Blockquote, 2 Corinthians 12:8",
-      "severity": "major",
-      "source_quote": "“Concerning this thing I besought the Lord thrice, that it might depart from me.”",
-      "suggested_fix": "将“为这事，我三次求过主，叫这刺离开我。”改为“为这件事，我三次求过主，求主叫它离开我。”",
-      "translation_quote": "“为这事，我三次求过主，叫这刺离开我。”"
-    },
-    {
-      "location": "Final paragraph, Matthew 18:19 quotation",
-      "severity": "major",
-      "source_quote": "“If two of you shall agree on earth as touching anything that they shall ask, it shall be done for them of my Father who is in heaven”",
-      "suggested_fix": "删除引文开头的“我又告诉你们：”，使译文从“若你们中间有两个人……”开始，对应来源中印出的引文。",
-      "translation_quote": "“我又告诉你们：若你们中间有两个人在地上同心合意地求什么事，我在天上的父必为他们成全。”"
-    }
-  ],
+  "findings": [],
+  "finished_at": "2026-12-10T01:56:06+00:00",
   "id": "735ff4227df5a3a374295e4321f1cfe6",
   "issue_id": "5506718d-515a-46be-9107-b916f8f90710",
   "language": "cmn",
@@ -175,7 +180,7 @@
     }
   },
   "protected": false,
-  "quality_score": 91,
+  "quality_score": 98,
   "rejection_reason": "Audit the full candidate against the authoritative English and substantiate each finding",
   "review_attempts": 2,
   "review_model": "gpt-6-luna",
@@ -195,7 +200,7 @@
     "total_reserved_usd": 0.087985,
     "version": 1
   },
-  "status": "in_batch",
+  "status": "complete",
   "translation_attempts": 2,
   "translation_key": "13e651da317d0b7f69c1e82faf6eccd4a97f6f0d1a72127fa14fe2ef3a3e82d7",
   "translation_model_actual": "gpt-6-luna"

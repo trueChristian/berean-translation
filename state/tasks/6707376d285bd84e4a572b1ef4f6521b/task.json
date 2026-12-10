@@ -5,7 +5,6 @@
   "autonomous_recovery": false,
   "base_html_sha256": null,
   "base_metadata_sha256": null,
-  "batch": "9d7061e0cfa24266b0d161824177b6a1",
   "campaign": "auto-6d2c6dce4c5f91c1c06dcdf49200bf3063f29e1ff859831c1107407ad24eac27",
   "created_at": "2026-12-04T11:20:40+00:00",
   "events": [
@@ -48,18 +47,39 @@
         },
         "total_tokens": 28013
       }
+    },
+    {
+      "model": "gpt-6-luna",
+      "stage": "review2",
+      "usage": {
+        "completion_tokens": 982,
+        "completion_tokens_details": {
+          "accepted_prediction_tokens": 0,
+          "audio_tokens": 0,
+          "reasoning_tokens": 784,
+          "rejected_prediction_tokens": 0
+        },
+        "prompt_tokens": 18737,
+        "prompt_tokens_details": {
+          "audio_tokens": 0,
+          "cache_write_tokens": 17634,
+          "cached_tokens": 1100
+        },
+        "total_tokens": 19719
+      }
     }
   ],
   "failure_kind": "structured_response",
   "findings": [
     {
-      "location": "HTML/metadata contract",
-      "severity": "critical",
-      "source_quote": "",
-      "suggested_fix": "HTML structure, IDs, links, or immutable attributes changed; first difference at signature[314]: source /article[1]/p[38] ('end', 'p'); translation /article[1]/p[38]/strong[3] ('start', 'strong', ())",
-      "translation_quote": ""
+      "location": "Letterwoord, direct na de inleidende alinea",
+      "severity": "minor",
+      "source_quote": "“Christ (1 Corinthians) / Expects (Ephesians) / Christians (Colossians) / To (1 Timothy) / Teach (Titus) / Purity (1 Peter)”",
+      "suggested_fix": "Maak hiervan een consequent Nederlands geheugensteuntje en laat de gemarkeerde beginletters overeenkomen met de Nederlandse boektitels; zorg dat de woorden samen een herkenbaar letterwoord vormen.",
+      "translation_quote": "“Christus (1 Korintiërs) / Verwacht (Efeziërs) / Christenen (Kolossenzen) / Te (1 Timotheüs) / Leren (Titus) / Zuiverheid (1 Petrus)”"
     }
   ],
+  "finished_at": "2026-12-10T01:56:04+00:00",
   "id": "6707376d285bd84e4a572b1ef4f6521b",
   "issue_id": "5506718d-515a-46be-9107-b916f8f90710",
   "language": "nld",
@@ -148,9 +168,11 @@
     }
   },
   "protected": false,
+  "quality_score": 97,
   "rejection_reason": "Audit the full candidate against the authoritative English and substantiate each finding",
   "review_attempts": 1,
   "review_model": "gpt-6-luna",
+  "review_model_actual": "gpt-6-luna",
   "source_snapshot": "state/sources/b8833b2a9c9dbba2ace54ecd04583fb1b53fbcaef16b801be0ca100e52350e64.json",
   "stage": "review2",
   "stage_budget": {
@@ -166,7 +188,7 @@
     "total_reserved_usd": 0.133938,
     "version": 1
   },
-  "status": "in_batch",
+  "status": "complete",
   "translation_attempts": 2,
   "translation_key": "9d3bd09429fe199d5e480bdd27bc92c3f4f26fe96bcbf6b9438b17947b5d49ce",
   "translation_model_actual": "gpt-6-luna"

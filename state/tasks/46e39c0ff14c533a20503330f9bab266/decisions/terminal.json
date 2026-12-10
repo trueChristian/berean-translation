@@ -1,0 +1,28 @@
+{
+  "findings": [
+    {
+      "location": "Paragraph 6",
+      "severity": "major",
+      "source_quote": "David weeping his heart out from the mighty conviction that had seized him.",
+      "suggested_fix": "Alimkuta David akilia kwa uchungu mkubwa kutokana na usadikisho mkuu wa dhambi uliokuwa umemshika.",
+      "translation_quote": "David akilia kwa uchungu mkubwa kwa sababu ya hatia kuu iliyokuwa imemshika."
+    },
+    {
+      "location": "Paragraph 9",
+      "severity": "minor",
+      "source_quote": "she, too, was added to the host of the redeemed.",
+      "suggested_fix": "Katika maombi waliyosali pamoja hapo, yeye pia aliongezwa katika kundi la waliokombolewa.",
+      "translation_quote": "Katika maombi waliyosali pamoja hapo, yeye pia alijiunga na kundi la waliokombolewa."
+    },
+    {
+      "location": "Title",
+      "severity": "minor",
+      "source_quote": "The Gift of a Praying Mother",
+      "suggested_fix": "Zawadi ya Mama Anayeomba",
+      "translation_quote": "Zawadi ya Mama Anayeomba"
+    }
+  ],
+  "outcome": "not_ready",
+  "reason": "Final review failed; a recovery continuation must pass admission",
+  "stage": "terminal"
+}

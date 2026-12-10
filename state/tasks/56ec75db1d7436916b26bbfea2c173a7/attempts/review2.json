@@ -1,0 +1,32 @@
+{
+  "received_at": "2026-12-10T01:55:59+00:00",
+  "response": {
+    "content": "{\"findings\":[{\"location\":\"Michigan letter, paragraph 2\",\"severity\":\"minor\",\"source_quote\":\"The Lord did exceeding abundantly above all that we could ask or think, & has given us the privilege to begin interceding together.\",\"suggested_fix\":\"The Lord did exceeding abundantly above all that we could ask or think, & has given us the privilege to begin interceding together.\",\"translation_quote\":\"Bwana alifanya zaidi ya yote tuwezayo kuomba au kufikiri, na ametupa fursa ya kuanza kuombeana pamoja.\"}],\"findings_complete\":true,\"passed\":true,\"score\":98}",
+    "content_bytes": 551,
+    "content_evidence_truncated": false,
+    "content_sha256": "f3ca0bb2027afd6d3acd251eccaf9999be200ed9789b02df2cbfcf88fbfdce5d",
+    "finish_reason": "stop",
+    "model": "gpt-6-luna",
+    "outcome": "structured_response",
+    "provider_failure": null,
+    "usage": {
+      "completion_tokens": 852,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 703,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 4892,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 3789,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 5744
+    }
+  },
+  "review_attempts": 1,
+  "stage": "review2",
+  "translation_attempts": 2
+}

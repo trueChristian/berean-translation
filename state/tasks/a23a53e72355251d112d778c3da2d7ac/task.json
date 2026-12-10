@@ -5,7 +5,6 @@
   "autonomous_recovery": false,
   "base_html_sha256": null,
   "base_metadata_sha256": null,
-  "batch": "9d7061e0cfa24266b0d161824177b6a1",
   "campaign": "auto-6d2c6dce4c5f91c1c06dcdf49200bf3063f29e1ff859831c1107407ad24eac27",
   "created_at": "2026-12-04T11:20:39+00:00",
   "events": [
@@ -68,25 +67,39 @@
         },
         "total_tokens": 5433
       }
+    },
+    {
+      "model": "gpt-6-luna",
+      "stage": "review2",
+      "usage": {
+        "completion_tokens": 749,
+        "completion_tokens_details": {
+          "accepted_prediction_tokens": 0,
+          "audio_tokens": 0,
+          "reasoning_tokens": 607,
+          "rejected_prediction_tokens": 0
+        },
+        "prompt_tokens": 3828,
+        "prompt_tokens_details": {
+          "audio_tokens": 0,
+          "cache_write_tokens": 2725,
+          "cached_tokens": 1100
+        },
+        "total_tokens": 4577
+      }
     }
   ],
   "failure_kind": "structured_response",
   "findings": [
     {
-      "location": "HTML, paragraph 4, quoted passage",
-      "severity": "major",
-      "source_quote": "“in whom I am well pleased”",
-      "suggested_fix": "Replace ״בו חפצתי״ with a rendering that conveys being well pleased, such as ״בו אני שבע רצון״.",
-      "translation_quote": "״בו חפצתי״"
-    },
-    {
-      "location": "HTML, paragraph 6, quoted passage",
-      "severity": "major",
-      "source_quote": "“It is all a matter of the Person, the Lord Jesus” / “He will always bring us to the Person”",
-      "suggested_fix": "Replace ״באישיות, באדון ישוע״ with ״באדם עצמו, באדון ישוע״ and replace ״אל האישיות״ with ״אל האדם עצמו״, so that Person refers to Christ himself rather than to personality.",
-      "translation_quote": "״הכול תלוי באישיות, באדון ישוע״ / ״הוא תמיד יוביל אותנו אל האישיות״"
+      "location": "HTML, paragraph beginning “בתארו את השינוי…”",
+      "severity": "minor",
+      "source_quote": "the Holy Spirit putting His finger upon anything in our lives",
+      "suggested_fix": "שבו אנו פתוחים לחלוטין ומוכנים לתוצאה מרחיקת הלכת ביותר של הנחת אצבעה של רוח הקודש על כל דבר בחיינו שיש לטפל בו.",
+      "translation_quote": "הנחת אצבעו של רוח הקודש על כל דבר בחיינו שיש לטפל בו"
     }
   ],
+  "finished_at": "2026-12-10T01:56:13+00:00",
   "id": "a23a53e72355251d112d778c3da2d7ac",
   "issue_id": "53fc67f3-b7cd-4f33-a6d7-1e506a2154b0",
   "language": "heb",
@@ -175,7 +188,7 @@
     }
   },
   "protected": false,
-  "quality_score": 91,
+  "quality_score": 99,
   "rejection_reason": "Audit the full candidate against the authoritative English and substantiate each finding",
   "review_attempts": 2,
   "review_model": "gpt-6-luna",
@@ -195,7 +208,7 @@
     "total_reserved_usd": 0.087149,
     "version": 1
   },
-  "status": "in_batch",
+  "status": "complete",
   "translation_attempts": 2,
   "translation_key": "f585602076a22c43dada44ec4e4a04c6667580fb59fceb8c7fc7b4c0f7086da0",
   "translation_model_actual": "gpt-6-luna"

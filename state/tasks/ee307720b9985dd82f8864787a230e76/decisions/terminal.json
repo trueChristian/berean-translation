@@ -1,0 +1,14 @@
+{
+  "findings": [
+    {
+      "location": "Subtitle and all seven paragraphs (repeated refrain)",
+      "severity": "major",
+      "source_quote": "Subtitle: “Dying to Self”; repeated refrain: “that is dying to self.”",
+      "suggested_fix": "Use “Dem eigenen Ich sterben” for the subtitle and replace each refrain “das ist Selbstverleugnung” with “das ist ein Sterben des eigenen Ichs.”",
+      "translation_quote": "Subtitle: “Selbstverleugnung”; repeated refrain: “das ist Selbstverleugnung.”"
+    }
+  ],
+  "outcome": "not_ready",
+  "reason": "Final review failed; a recovery continuation must pass admission",
+  "stage": "terminal"
+}

@@ -1,0 +1,14 @@
+{
+  "findings": [
+    {
+      "location": "HTML第1段，来信内容邀请",
+      "severity": "minor",
+      "source_quote": "“or an area of spiritual growth”",
+      "suggested_fix": "将“一方面属灵成长的经历”改为“一个属灵成长方面”，避免把原文的属灵成长领域改成具体经历。",
+      "translation_quote": "“一方面属灵成长的经历”"
+    }
+  ],
+  "outcome": "complete",
+  "reason": null,
+  "stage": "terminal"
+}

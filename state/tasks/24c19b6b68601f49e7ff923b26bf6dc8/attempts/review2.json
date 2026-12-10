@@ -1,0 +1,32 @@
+{
+  "received_at": "2026-12-10T01:55:50+00:00",
+  "response": {
+    "content": "{\"findings\":[{\"location\":\"Párrafo 13, apertura del relato de Bertie\",\"severity\":\"minor\",\"source_quote\":\"On Sunday evening before the child was to start to school\",\"suggested_fix\":\"El domingo por la noche, antes de que el niño empezara la escuela\",\"translation_quote\":\"El domingo por la tarde, antes de que el niño empezara la escuela\"}],\"findings_complete\":true,\"passed\":true,\"score\":98}",
+    "content_bytes": 390,
+    "content_evidence_truncated": false,
+    "content_sha256": "4c8165a89260d2f9f06ef65f375c553b88cca3c334423e53abbc2217d4490b0b",
+    "finish_reason": "stop",
+    "model": "gpt-6-luna",
+    "outcome": "structured_response",
+    "provider_failure": null,
+    "usage": {
+      "completion_tokens": 618,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 511,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 7879,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 6776,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 8497
+    }
+  },
+  "review_attempts": 1,
+  "stage": "review2",
+  "translation_attempts": 2
+}

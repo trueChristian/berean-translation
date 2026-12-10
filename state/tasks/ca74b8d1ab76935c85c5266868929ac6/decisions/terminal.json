@@ -1,0 +1,14 @@
+{
+  "findings": [
+    {
+      "location": "Introductory acrostic",
+      "severity": "minor",
+      "source_quote": "“Christ (1 Corinthians) / Expects (Ephesians) / Christians (Colossians) / To (1 Timothy) / Teach (Titus) / Purity (1 Peter)”",
+      "suggested_fix": "If possible, adapt the key words and book names so their initials correspond in Greek, or clarify that the original English acrostic is being shown; the current Greek initials do not form a corresponding mnemonic.",
+      "translation_quote": "“Ο Χριστός (1 Κορινθίους) / Προσδοκά (Εφεσίους) / Χριστιανές (Κολοσσαείς) / Να (Τιμόθεο Α΄) / Διδάσκουν (Τίτο) / Αγνότητα (1 Πέτρου)”"
+    }
+  ],
+  "outcome": "complete",
+  "reason": null,
+  "stage": "terminal"
+}

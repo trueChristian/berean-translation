@@ -5,7 +5,6 @@
   "autonomous_recovery": false,
   "base_html_sha256": null,
   "base_metadata_sha256": null,
-  "batch": "9d7061e0cfa24266b0d161824177b6a1",
   "campaign": "auto-6d2c6dce4c5f91c1c06dcdf49200bf3063f29e1ff859831c1107407ad24eac27",
   "created_at": "2026-12-04T11:20:40+00:00",
   "events": [
@@ -48,18 +47,39 @@
         },
         "total_tokens": 30183
       }
+    },
+    {
+      "model": "gpt-6-luna",
+      "stage": "review2",
+      "usage": {
+        "completion_tokens": 1139,
+        "completion_tokens_details": {
+          "accepted_prediction_tokens": 0,
+          "audio_tokens": 0,
+          "reasoning_tokens": 986,
+          "rejected_prediction_tokens": 0
+        },
+        "prompt_tokens": 19517,
+        "prompt_tokens_details": {
+          "audio_tokens": 0,
+          "cache_write_tokens": 18414,
+          "cached_tokens": 1100
+        },
+        "total_tokens": 20656
+      }
     }
   ],
   "failure_kind": "structured_response",
   "findings": [
     {
-      "location": "HTML/metadata contract",
-      "severity": "critical",
-      "source_quote": "",
-      "suggested_fix": "HTML structure, IDs, links, or immutable attributes changed; first difference at signature[286]: source /article[1]/p[35]/strong[2] ('start', 'strong', ()); translation /article[1]/p[35] ('end', 'p')",
-      "translation_quote": ""
+      "location": "Section 16, paragraph beginning “Your husband can be won over”",
+      "severity": "minor",
+      "source_quote": "“You must be chaste, or separate—do you know that chaste means ‘separate’?”",
+      "suggested_fix": "“Anda harus hidup suci, atau terpisah—tahukah Anda bahwa kata ‘chaste’ berarti ‘terpisah’?”",
+      "translation_quote": "“Anda harus hidup murni atau terpisah—tahukah Anda bahwa murni berarti ‘terpisah’?”"
     }
   ],
+  "finished_at": "2026-12-10T01:55:59+00:00",
   "id": "55b60bf3063a1c39d181957237a6626b",
   "issue_id": "5506718d-515a-46be-9107-b916f8f90710",
   "language": "ind",
@@ -148,9 +168,11 @@
     }
   },
   "protected": false,
+  "quality_score": 96,
   "rejection_reason": "Audit the full candidate against the authoritative English and substantiate each finding",
   "review_attempts": 1,
   "review_model": "gpt-6-luna",
+  "review_model_actual": "gpt-6-luna",
   "source_snapshot": "state/sources/b8833b2a9c9dbba2ace54ecd04583fb1b53fbcaef16b801be0ca100e52350e64.json",
   "stage": "review2",
   "stage_budget": {
@@ -166,7 +188,7 @@
     "total_reserved_usd": 0.133938,
     "version": 1
   },
-  "status": "in_batch",
+  "status": "complete",
   "translation_attempts": 2,
   "translation_key": "9d3bd09429fe199d5e480bdd27bc92c3f4f26fe96bcbf6b9438b17947b5d49ce",
   "translation_model_actual": "gpt-6-luna"

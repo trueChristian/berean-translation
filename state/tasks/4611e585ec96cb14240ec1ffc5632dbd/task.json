@@ -5,7 +5,6 @@
   "autonomous_recovery": false,
   "base_html_sha256": null,
   "base_metadata_sha256": null,
-  "batch": "9d7061e0cfa24266b0d161824177b6a1",
   "campaign": "auto-6d2c6dce4c5f91c1c06dcdf49200bf3063f29e1ff859831c1107407ad24eac27",
   "created_at": "2026-12-04T11:20:38+00:00",
   "events": [
@@ -68,32 +67,40 @@
         },
         "total_tokens": 5057
       }
+    },
+    {
+      "model": "gpt-6-luna",
+      "stage": "review2",
+      "usage": {
+        "completion_tokens": 634,
+        "completion_tokens_details": {
+          "accepted_prediction_tokens": 0,
+          "audio_tokens": 0,
+          "reasoning_tokens": 512,
+          "rejected_prediction_tokens": 0
+        },
+        "prompt_tokens": 3425,
+        "prompt_tokens_details": {
+          "audio_tokens": 0,
+          "cache_write_tokens": 2322,
+          "cached_tokens": 1100
+        },
+        "total_tokens": 4059
+      }
     }
   ],
-  "failure_kind": "structured_response",
+  "failure": "Final review failed; a recovery continuation must pass admission",
+  "failure_kind": "quality_rejection",
   "findings": [
     {
-      "location": "Paragraph 2",
+      "location": "Final paragraph",
       "severity": "major",
-      "source_quote": "“the gentle virtues of love, meekness, and tender courtesy”",
-      "suggested_fix": "Replace «της ταπεινοφροσύνης» with «της πραότητας» to render “meekness” without changing the virtue named.",
-      "translation_quote": "«τις ήπιες αρετές της αγάπης, της ταπεινοφροσύνης και της τρυφερής ευγένειας»"
-    },
-    {
-      "location": "Paragraph 9",
-      "severity": "major",
-      "source_quote": "“telling disloyalists to sit down quickly and write four score”",
-      "suggested_fix": "Replace «στους άπιστους» with «στους άπιστους προς την πίστη» or another contextually clear rendering of “disloyalists,” so the text does not read as referring to unbelievers.",
-      "translation_quote": "«λέγοντας στους άπιστους να καθίσουν γρήγορα και να γράψουν ογδόντα»"
-    },
-    {
-      "location": "Paragraph 6",
-      "severity": "minor",
-      "source_quote": "“What a world of misery is suggested by that last remark!”",
-      "suggested_fix": "For more idiomatic Greek, replace «Πόσος κόσμος δυστυχίας υπονοείται» with «Πόση δυστυχία υποδηλώνεται».",
-      "translation_quote": "«Πόσος κόσμος δυστυχίας υπονοείται σε αυτή την τελευταία παρατήρηση!»"
+      "source_quote": "“gathers numbers by tenderness with disloyalties”",
+      "suggested_fix": "Replace «απειθαρχίες» with «απιστίες» to preserve the source’s reference to disloyalty rather than indiscipline.",
+      "translation_quote": "«κερδίζει οπαδούς με τρυφερότητα απέναντι στις απειθαρχίες»"
     }
   ],
+  "finished_at": "2026-12-10T01:55:56+00:00",
   "id": "4611e585ec96cb14240ec1ffc5632dbd",
   "issue_id": "52c67fc6-2d91-51a3-ae55-c8134ad2ed53",
   "language": "ell",
@@ -182,7 +189,7 @@
     }
   },
   "protected": false,
-  "quality_score": 91,
+  "quality_score": 94,
   "rejection_reason": "Audit the full candidate against the authoritative English and substantiate each finding",
   "review_attempts": 2,
   "review_model": "gpt-6-luna",
@@ -202,7 +209,7 @@
     "total_reserved_usd": 0.086716,
     "version": 1
   },
-  "status": "in_batch",
+  "status": "not_ready",
   "translation_attempts": 2,
   "translation_key": "7d1c48ec1df50d04469e2880072006147e26f1181314449517c21270d318fbf2",
   "translation_model_actual": "gpt-6-luna"

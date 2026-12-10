@@ -1,0 +1,14 @@
+{
+  "findings": [
+    {
+      "location": "Article, paragraph beginning “Het merendeel van de religieuze wereld…”",
+      "severity": "major",
+      "source_quote": "“So, things that were written for us in the Spirit-inspired Scriptures will give way to the ways of men.”",
+      "suggested_fix": "Vervang de omgekeerde formulering door: “Zo zullen de dingen die voor ons in de door de Geest geïnspireerde Schriften zijn geschreven, wijken voor de manieren van mensen.”",
+      "translation_quote": "“Zo maken de manieren van mensen plaats voor wat ons in de door de Geest geïnspireerde Schriften is geschreven.”"
+    }
+  ],
+  "outcome": "quality_rejection",
+  "reason": null,
+  "stage": "review2"
+}

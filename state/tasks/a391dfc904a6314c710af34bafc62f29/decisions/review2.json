@@ -1,0 +1,14 @@
+{
+  "findings": [
+    {
+      "location": "HTML, poem, third line",
+      "severity": "major",
+      "source_quote": "How thou didst drive out the heathen with thy hand, and plantedst them;",
+      "suggested_fix": "Hvordan du med din hånd drev hedningefolkene bort og plantet våre fedre,",
+      "translation_quote": "Hvordan du med din hånd drev hedningefolkene bort og plantet dem,"
+    }
+  ],
+  "outcome": "quality_rejection",
+  "reason": null,
+  "stage": "review2"
+}

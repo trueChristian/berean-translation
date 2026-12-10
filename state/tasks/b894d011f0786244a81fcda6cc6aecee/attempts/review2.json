@@ -1,0 +1,32 @@
+{
+  "received_at": "2026-12-10T01:56:17+00:00",
+  "response": {
+    "content": "{\"findings\":[{\"location\":\"Paragraph beginning “Tukitaka kudumisha ukaribu wa karibu nao”\",\"severity\":\"major\",\"source_quote\":\"“How can you hope to win them if you do not give them the same respect as you do others?”\",\"suggested_fix\":\"Replace “Unawezaje kutumaini kuwashinda ikiwa huwapi heshima ileile unayowapa wengine?” with “Unawezaje kutumaini kuwavutia na kuwafanya wakuamini ikiwa huwapi heshima ileile unayowapa wengine?”\",\"translation_quote\":\"“Unawezaje kutumaini kuwashinda ikiwa huwapi heshima ileile unayowapa wengine?”\"},{\"location\":\"Paragraph beginning “Mambo haya na mengine mengi kama hayo”\",\"severity\":\"minor\",\"source_quote\":\"“Then go and acknowledge to your child where you have been failing him”\",\"suggested_fix\":\"Replace “Kisha nenda ukamkubalie mtoto wako mahali ulipokuwa ukimwangusha” with “Kisha nenda ukamweleze mtoto wako na kukiri kwake jinsi ambavyo umekuwa ukimwangusha.”\",\"translation_quote\":\"“Kisha nenda ukamkubalie mtoto wako mahali ulipokuwa ukimwangusha”\"}],\"findings_complete\":true,\"passed\":false,\"score\":93}",
+    "content_bytes": 1082,
+    "content_evidence_truncated": false,
+    "content_sha256": "86154e71147f8dfee96017a93706ffe4c4a0874e5c1e75f0cb0c021e52c28831",
+    "finish_reason": "stop",
+    "model": "gpt-6-luna",
+    "outcome": "structured_response",
+    "provider_failure": null,
+    "usage": {
+      "completion_tokens": 1271,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 977,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 8460,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 7357,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 9731
+    }
+  },
+  "review_attempts": 2,
+  "stage": "review2",
+  "translation_attempts": 2
+}

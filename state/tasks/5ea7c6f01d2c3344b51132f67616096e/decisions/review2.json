@@ -1,0 +1,14 @@
+{
+  "findings": [
+    {
+      "location": "blockquote, 2 Timothy 4:2",
+      "severity": "minor",
+      "source_quote": "“reprove, rebuke, exhort with all longsuffering and doctrine”",
+      "suggested_fix": "Vervang „bemoedig” door „vermaan” om de betekenis van “exhort” weer te geven: „weerleg, bestraf en vermaan, met alle geduld en onderricht.”",
+      "translation_quote": "“weerleg, bestraf en bemoedig, met alle geduld en onderricht”"
+    }
+  ],
+  "outcome": "quality_pass",
+  "reason": null,
+  "stage": "review2"
+}

@@ -5,7 +5,6 @@
   "autonomous_recovery": false,
   "base_html_sha256": null,
   "base_metadata_sha256": null,
-  "batch": "9d7061e0cfa24266b0d161824177b6a1",
   "campaign": "auto-6d2c6dce4c5f91c1c06dcdf49200bf3063f29e1ff859831c1107407ad24eac27",
   "created_at": "2026-12-04T11:20:40+00:00",
   "events": [
@@ -68,25 +67,39 @@
         },
         "total_tokens": 2996
       }
+    },
+    {
+      "model": "gpt-6-luna",
+      "stage": "review2",
+      "usage": {
+        "completion_tokens": 583,
+        "completion_tokens_details": {
+          "accepted_prediction_tokens": 0,
+          "audio_tokens": 0,
+          "reasoning_tokens": 512,
+          "rejected_prediction_tokens": 0
+        },
+        "prompt_tokens": 2347,
+        "prompt_tokens_details": {
+          "audio_tokens": 0,
+          "cache_write_tokens": 1244,
+          "cached_tokens": 1100
+        },
+        "total_tokens": 2930
+      }
     }
   ],
   "failure_kind": "structured_response",
   "findings": [
     {
-      "location": "First paragraph",
-      "severity": "major",
-      "source_quote": "“That is the question we asked, no doubt, in s spirit of complaint.”",
-      "suggested_fix": "Vervang ‘in een geest van verzet’ door ‘in een geest van klagen’ (of ‘in een klagende geest’).",
-      "translation_quote": "‘Dat is de vraag die we ongetwijfeld stelden in een geest van verzet.’"
-    },
-    {
-      "location": "Second paragraph",
+      "location": "subtitle",
       "severity": "minor",
-      "source_quote": "“and has been enabled to say”",
-      "suggested_fix": "Vervang ‘En in staat is gesteld te zeggen’ door ‘en in staat is gesteld te zeggen’, zodat de zin aansluit op de voorafgaande zin.",
-      "translation_quote": "‘En in staat is gesteld te zeggen’"
+      "source_quote": "Does Jesus Care?",
+      "suggested_fix": "Kan het Jezus iets schelen?",
+      "translation_quote": "Geeft Jezus erom?"
     }
   ],
+  "finished_at": "2026-12-10T01:56:20+00:00",
   "id": "cb9bc9ddb05b3a8ef5f9283845fdcb17",
   "issue_id": "5506718d-515a-46be-9107-b916f8f90710",
   "language": "nld",
@@ -175,7 +188,7 @@
     }
   },
   "protected": false,
-  "quality_score": 92,
+  "quality_score": 98,
   "rejection_reason": "Audit the full candidate against the authoritative English and substantiate each finding",
   "review_attempts": 2,
   "review_model": "gpt-6-luna",
@@ -195,7 +208,7 @@
     "total_reserved_usd": 0.086248,
     "version": 1
   },
-  "status": "in_batch",
+  "status": "complete",
   "translation_attempts": 2,
   "translation_key": "1544a6661a38bcb7d3c825dcd9d701f333849ec86f6106a810177d0b0c5ad9ef",
   "translation_model_actual": "gpt-6-luna"

@@ -1,0 +1,21 @@
+{
+  "findings": [
+    {
+      "location": "HTML paragraph beginning “Interrupting her prayer”",
+      "severity": "minor",
+      "source_quote": "“Her escorts, two soldiers, stood at attention at the door.”",
+      "suggested_fix": "“Haar begeleiers, twee soldate, het by die deur op aandag gestaan.”",
+      "translation_quote": "“Haar begeleiers, twee soldate, het aandag gegee by die deur.”"
+    },
+    {
+      "location": "Subtitle",
+      "severity": "minor",
+      "source_quote": "“from Catholicism, to Evangelicalism, to a follower of Jesus”",
+      "suggested_fix": "“Die verhaal van Michael Sattler se reis van die Katolisisme, deur die evangelikalisme, tot ’n volgeling van Jesus”",
+      "translation_quote": "“Die verhaal van Michael Sattler se reis van die Katolisisme, deur die Evangelicalisme, tot ’n volgeling van Jesus”"
+    }
+  ],
+  "outcome": "complete",
+  "reason": null,
+  "stage": "terminal"
+}

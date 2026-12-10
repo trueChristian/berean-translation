@@ -1,0 +1,38 @@
+{
+  "provenance": {
+    "model": "gpt-6-luna",
+    "request_id": "39987a9e-4616-42c7-ad14-12321cc3d68a",
+    "response_id": "chatcmpl-EtNJp2Au07NcaVLpU5VhoMoLnJk9M",
+    "usage": {
+      "completion_tokens": 652,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 498,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 14271,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 13168,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 14923
+    }
+  },
+  "received_at": "2026-12-10T01:56:03+00:00",
+  "result": {
+    "findings": [
+      {
+        "location": "HTML, section “WHY GOD USED D.L. MOODY,” item 7",
+        "severity": "major",
+        "source_quote": "“There was a time and a place when D. L. Moody was filled with the Holy Ghost.”",
+        "suggested_fix": "«Υπήρξε ένας χρόνος και ένας τόπος όπου ο D. L. Moody πληρώθηκε με το Άγιο Πνεύμα.»",
+        "translation_quote": "«Υπήρξε ένας χρόνος και ένας τόπος όπου ο D. L. Moody πληρώθηκε από το Άγιο Πνεύμα.»"
+      }
+    ],
+    "findings_complete": true,
+    "passed": false,
+    "score": 92
+  }
+}

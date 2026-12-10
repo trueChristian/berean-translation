@@ -1,0 +1,45 @@
+{
+  "provenance": {
+    "model": "gpt-6-luna",
+    "request_id": "e2f5be91-4645-425d-8301-dde544e915b6",
+    "response_id": "chatcmpl-EtNJTZ6VVX0UMP25QwteBSJm4ZRRg",
+    "usage": {
+      "completion_tokens": 843,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 613,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 8180,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 7077,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 9023
+    }
+  },
+  "received_at": "2026-12-10T01:56:09+00:00",
+  "result": {
+    "findings": [
+      {
+        "location": "Абзац 2, цитата о сочувствии",
+        "severity": "minor",
+        "source_quote": "“the tried and tempted one”",
+        "suggested_fix": "Заменить «испытуемым и искушаемым» на более естественное «тем, кто проходит через испытания и искушения».",
+        "translation_quote": "«Сочувствие спускается туда, где находится испытуемый и искушаемый»"
+      },
+      {
+        "location": "Абзац о просьбе ребёнка повторить действие",
+        "severity": "minor",
+        "source_quote": "“asking a child to repeat his performance because the first one was incorrect”",
+        "suggested_fix": "Заменить «повторить своё выступление» на «повторить то, что он сделал», чтобы не подразумевать сценическое выступление.",
+        "translation_quote": "«прошу ребёнка повторить своё выступление, если в первый раз он сделал всё неправильно»"
+      }
+    ],
+    "findings_complete": true,
+    "passed": true,
+    "score": 98
+  }
+}

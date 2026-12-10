@@ -1,0 +1,21 @@
+{
+  "findings": [
+    {
+      "location": "Paragraph 1",
+      "severity": "minor",
+      "source_quote": "“crooked and perverse generation”",
+      "suggested_fix": "Use the more idiomatic and faithful phrase “ett vrångt och förvänt släkte” instead of “ett vrångt och förvänt folk”.",
+      "translation_quote": "”vrångt och förvänt folk”"
+    },
+    {
+      "location": "Paragraph 2",
+      "severity": "minor",
+      "source_quote": "“Moment by moment—how secure it makes me feel.”",
+      "suggested_fix": "Change to “Ögonblick för ögonblick – så trygg känner jag mig.”",
+      "translation_quote": "”Ögonblick för ögonblick – så trygg jag känner mig.”"
+    }
+  ],
+  "outcome": "quality_pass",
+  "reason": null,
+  "stage": "review2"
+}

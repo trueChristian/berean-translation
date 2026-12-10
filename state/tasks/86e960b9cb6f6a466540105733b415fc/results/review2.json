@@ -1,0 +1,45 @@
+{
+  "provenance": {
+    "model": "gpt-6-luna",
+    "request_id": "03f442f8-6293-4fb5-8649-a94fd7b9cc64",
+    "response_id": "chatcmpl-EtNJTcxZTy3EdooJSmvuNtHe2gC6j",
+    "usage": {
+      "completion_tokens": 1166,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 978,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 8320,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 7217,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 9486
+    }
+  },
+  "received_at": "2026-12-10T01:56:10+00:00",
+  "result": {
+    "findings": [
+      {
+        "location": "Paragraph beginning “Felles daglig andakt”",
+        "severity": "minor",
+        "source_quote": "“encourages children to acts of devotion”",
+        "suggested_fix": "«oppmuntrer barna til andaktsøvelser»",
+        "translation_quote": "«oppmuntrer barna til å utøve hengivenhet»"
+      },
+      {
+        "location": "Paragraph beginning “Hvor kjær den lille stavelsen HJEM”",
+        "severity": "minor",
+        "source_quote": "“The ancient lares, or gods of the house, were cherished”",
+        "suggested_fix": "«De gamle lares, eller husgudene, ble holdt kjære»",
+        "translation_quote": "«De gamle lares, eller husgudene, ble dyrket»"
+      }
+    ],
+    "findings_complete": true,
+    "passed": true,
+    "score": 97
+  }
+}

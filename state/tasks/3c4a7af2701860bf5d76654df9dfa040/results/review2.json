@@ -1,0 +1,38 @@
+{
+  "provenance": {
+    "model": "gpt-6-luna",
+    "request_id": "f5e54f8c-acb2-45ca-b976-c87b06b58a5a",
+    "response_id": "chatcmpl-EtNK8S2TQDM2e64Qo1UqmYhfWlUok",
+    "usage": {
+      "completion_tokens": 708,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 623,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 2534,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 1431,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 3242
+    }
+  },
+  "received_at": "2026-12-10T01:55:54+00:00",
+  "result": {
+    "findings": [
+      {
+        "location": "HTML, paragraph 3",
+        "severity": "minor",
+        "source_quote": "any impunctuality",
+        "suggested_fix": "κάθε καθυστέρηση",
+        "translation_quote": "κάθε ασυνέπεια στην ώρα"
+      }
+    ],
+    "findings_complete": true,
+    "passed": true,
+    "score": 98
+  }
+}

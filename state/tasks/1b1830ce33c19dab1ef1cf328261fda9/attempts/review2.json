@@ -1,0 +1,32 @@
+{
+  "received_at": "2026-12-10T01:55:49+00:00",
+  "response": {
+    "content": "{\"findings\":[{\"location\":\"title\",\"severity\":\"minor\",\"source_quote\":\"Precious Letters from Our Readers\",\"suggested_fix\":\"Värdefulla brev från våra läsare\",\"translation_quote\":\"Kära brev från våra läsare\"},{\"location\":\"Third reader letter, paragraph 2\",\"severity\":\"minor\",\"source_quote\":\"God is establishing a body of believers in our dayroom\",\"suggested_fix\":\"Gud håller på att upprätta en gemenskap av troende i vårt dagrum\",\"translation_quote\":\"Gud håller på att upprätta en gemenskap av troende i vår dagavdelning\"}],\"findings_complete\":true,\"passed\":true,\"score\":97}",
+    "content_bytes": 585,
+    "content_evidence_truncated": false,
+    "content_sha256": "9870ef30db10987d8a0c4499069be3a6c80546568f757f78aaa2694625c5844c",
+    "finish_reason": "stop",
+    "model": "gpt-6-luna",
+    "outcome": "structured_response",
+    "provider_failure": null,
+    "usage": {
+      "completion_tokens": 617,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 465,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 4858,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 3755,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 5475
+    }
+  },
+  "review_attempts": 1,
+  "stage": "review2",
+  "translation_attempts": 2
+}

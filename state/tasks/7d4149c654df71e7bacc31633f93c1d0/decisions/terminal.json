@@ -1,0 +1,14 @@
+{
+  "findings": [
+    {
+      "location": "Параграф о крещении, цитата «Не оставайтесь должными…»",
+      "severity": "major",
+      "source_quote": "“Owe no man any thing, but to love one another” (Rom. 12:8).",
+      "suggested_fix": "В этой цитате сохранить номер ссылки источника: «Не оставайтесь должными никому ничем, кроме взаимной любви» (Рим. 12:8).",
+      "translation_quote": "«Не оставайтесь должными никому ничем, кроме взаимной любви» (Рим. 13:8)."
+    }
+  ],
+  "outcome": "not_ready",
+  "reason": "Final review failed; a recovery continuation must pass admission",
+  "stage": "terminal"
+}

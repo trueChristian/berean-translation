@@ -1,0 +1,21 @@
+{
+  "findings": [
+    {
+      "location": "Opening paragraph",
+      "severity": "minor",
+      "source_quote": "“Michael was one of ‘the radicals,’ a rebaptizer, commonly known as an Anabaptist.”",
+      "suggested_fix": "Vervang ‘een herdoopte’ door ‘een herdoper’.",
+      "translation_quote": "“Michael was een van ‘de radicalen’, een herdoopte, algemeen bekend als anabaptist.”"
+    },
+    {
+      "location": "Schleitheim Confession, article 2",
+      "severity": "major",
+      "source_quote": "“Church discipline is applied by withholding fellowship.”",
+      "suggested_fix": "Vervang ‘door de gemeenschap te onthouden’ door ‘door iemand de gemeenschap te ontzeggen’.",
+      "translation_quote": "“Kerkelijke tucht wordt toegepast door de gemeenschap te onthouden.”"
+    }
+  ],
+  "outcome": "not_ready",
+  "reason": "Final review failed; a recovery continuation must pass admission",
+  "stage": "terminal"
+}

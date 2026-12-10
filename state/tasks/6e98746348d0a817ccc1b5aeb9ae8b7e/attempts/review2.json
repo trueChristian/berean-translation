@@ -1,0 +1,32 @@
+{
+  "received_at": "2026-12-10T01:56:05+00:00",
+  "response": {
+    "content": "{\"findings\":[{\"location\":\"تیسرا پیراگراف\",\"severity\":\"major\",\"source_quote\":\"We want to thank you for the most excellent article for young ladies by May Jo Cassidy\",\"suggested_fix\":\"ہم مے جو کیسڈی کا نوجوان خواتین کے لیے بہترین مضمون شائع کرنے پر آپ کا شکریہ ادا کرنا چاہتے ہیں۔\",\"translation_quote\":\"ہم اس حالیہ شمارے میں مے جو کیسڈی کے نوجوان خواتین کے لیے بہترین مضمون پر آپ کا شکریہ ادا کرنا چاہتے ہیں۔\"},{\"location\":\"چوتھا پیراگراف\",\"severity\":\"major\",\"source_quote\":\"We have three girls, two young ladies in this category\",\"suggested_fix\":\"ہماری تین بیٹیاں ہیں، جن میں سے دو اس زمرے کی نوجوان خواتین ہیں\",\"translation_quote\":\"ہماری تین بیٹیاں ہیں، جن میں سے دو اس زمرے کی نوجوان خواتین ہیں\"},{\"location\":\"پانچواں پیراگراف\",\"severity\":\"major\",\"source_quote\":\"I want to thank Mary Jo for placing herself in a position of obedience before the Lord to where she could be so wonderfully used by Him.\",\"suggested_fix\":\"میں میری جو کا شکریہ ادا کرنا چاہتی ہوں کہ انہوں نے خود کو خداوند کے حضور فرمانبرداری کی حالت میں رکھا، تاکہ وہ انہیں اتنے عمدہ طریقے سے استعمال کر سکے۔\",\"translation_quote\":\"میں میری جو کا شکریہ ادا کرنا چاہتی ہوں کہ انہوں نے خداوند کے حضور فرمانبرداری کی ایسی حالت اختیار کی کہ وہ اُن کے ذریعے اتنے عمدہ طریقے سے کام کر سکا۔\"},{\"location\":\"Cowboy Spirit کے مخالفانہ خط میں سوال: لباس کی حیا\",\"severity\":\"major\",\"source_quote\":\"Is everyone to dress like plains people? Who decides if it is modest? If a person is humble and meek?\",\"suggested_fix\":\"کیا سب کو میدانی علاقوں کے لوگوں جیسا لباس پہننا چاہیے؟ یہ کون طے کرتا ہے کہ لباس باحیا ہے؟ کیا یہ اس بات پر منحصر ہے کہ شخص فروتن اور حلیم ہے؟\",\"translation_quote\":\"کیا سب کو میدانی علاقوں کے لوگوں جیسا لباس پہننا چاہیے؟ یہ کون طے کرتا ہے کہ لباس باحیا ہے؟ اگر کوئی شخص فروتن اور حلیم ہو؟\"},{\"location\":\"آخری خط\",\"severity\":\"major\",\"source_quote\":\"For behold, He tries the reins to give every man according to His Deeds.\",\"suggested_fix\":\"کیونکہ دیکھو، وہ باطن کو آزماتا ہے تاکہ ہر شخص کو اس کے اعمال کے مطابق بدلہ دے۔\",\"translation_quote\":\"کیونکہ دیکھو، وہ ہر شخص کو اُس کے اعمال کے مطابق بدلہ دینے کے لیے اُس کے باطن کو آزماتا ہے۔\"},{\"location\":\"عنوان\",\"severity\":\"minor\",\"source_quote\":\"Precious Letters from Our Readers\",\"suggested_fix\":\"ہمارے قارئین کے قیمتی خطوط\",\"translation_quote\":\"ہمارے قارئین کے قیمتی خطوط\"}],\"findings_complete\":true,\"passed\":false,\"score\":88}",
+    "content_bytes": 3305,
+    "content_evidence_truncated": false,
+    "content_sha256": "e32bc88a5d22e8dd10f033bf8d551bf6ccec918ff46b73b75cceef491d3d7326",
+    "finish_reason": "stop",
+    "model": "gpt-6-luna",
+    "outcome": "structured_response",
+    "provider_failure": null,
+    "usage": {
+      "completion_tokens": 635,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 0,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 2987,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 1884,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 3622
+    }
+  },
+  "review_attempts": 2,
+  "stage": "review2",
+  "translation_attempts": 2
+}

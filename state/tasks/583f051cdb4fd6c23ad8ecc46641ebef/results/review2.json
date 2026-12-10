@@ -1,0 +1,38 @@
+{
+  "provenance": {
+    "model": "gpt-6-luna",
+    "request_id": "87243e93-f296-46cb-abae-f7ec3c751be1",
+    "response_id": "chatcmpl-EtNJnXlcrQuePQxKPDXPhnEquM21a",
+    "usage": {
+      "completion_tokens": 595,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 479,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 2963,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 1860,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 3558
+    }
+  },
+  "received_at": "2026-12-10T01:56:00+00:00",
+  "result": {
+    "findings": [
+      {
+        "location": "HTML poem, stanza beginning “वे बच्चे हैं”",
+        "severity": "minor",
+        "source_quote": "Filled with God’s Spirit, His word, His heart.",
+        "suggested_fix": "परमेश्वर की आत्मा, उसके वचन और उसके हृदय से भरे हुए।",
+        "translation_quote": "परमेश्वर के आत्मा, उसके वचन और उसके हृदय से भरे हुए।"
+      }
+    ],
+    "findings_complete": true,
+    "passed": true,
+    "score": 99
+  }
+}

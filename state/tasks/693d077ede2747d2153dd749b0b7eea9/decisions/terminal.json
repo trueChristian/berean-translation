@@ -1,0 +1,14 @@
+{
+  "findings": [
+    {
+      "location": "HTML, paragraph beginning «Это убеждение проявлялось и в его проповедях», final quotation",
+      "severity": "minor",
+      "source_quote": "“tell him there is a nearer way to my heart than that.”",
+      "suggested_fix": "«скажи ему, что есть путь к моему сердцу куда ближе этого»",
+      "translation_quote": "«скажи ему, что есть путь к моему сердцу ближе этого»"
+    }
+  ],
+  "outcome": "complete",
+  "reason": null,
+  "stage": "terminal"
+}

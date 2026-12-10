@@ -1,0 +1,32 @@
+{
+  "received_at": "2026-12-10T01:56:10+00:00",
+  "response": {
+    "content": "{\"findings\":[{\"location\":\"Paragraph beginning “Felles daglig andakt”\",\"severity\":\"minor\",\"source_quote\":\"“encourages children to acts of devotion”\",\"suggested_fix\":\"«oppmuntrer barna til andaktsøvelser»\",\"translation_quote\":\"«oppmuntrer barna til å utøve hengivenhet»\"},{\"location\":\"Paragraph beginning “Hvor kjær den lille stavelsen HJEM”\",\"severity\":\"minor\",\"source_quote\":\"“The ancient lares, or gods of the house, were cherished”\",\"suggested_fix\":\"«De gamle lares, eller husgudene, ble holdt kjære»\",\"translation_quote\":\"«De gamle lares, eller husgudene, ble dyrket»\"}],\"findings_complete\":true,\"passed\":true,\"score\":97}",
+    "content_bytes": 653,
+    "content_evidence_truncated": false,
+    "content_sha256": "57bcaa489645b5c7cdad72ab6ef78c7f9c655e2d56c7757d68bce0dc1d9400c3",
+    "finish_reason": "stop",
+    "model": "gpt-6-luna",
+    "outcome": "structured_response",
+    "provider_failure": null,
+    "usage": {
+      "completion_tokens": 1166,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 978,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 8320,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 7217,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 9486
+    }
+  },
+  "review_attempts": 2,
+  "stage": "review2",
+  "translation_attempts": 2
+}

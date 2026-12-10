@@ -1,0 +1,32 @@
+{
+  "received_at": "2026-12-10T01:56:01+00:00",
+  "response": {
+    "content": "{\"findings\":[{\"location\":\"Paragraph 5, Hebrews 12:16 quotation\",\"severity\":\"minor\",\"source_quote\":\"Hebrews 12:16 calls him a “profane person.”\",\"suggested_fix\":\"Hebreerne 12:16 kaller ham en «vanhellig person».\",\"translation_quote\":\"Hebreerne 12:16 kaller ham et «ugudelig menneske».\"}],\"findings_complete\":true,\"passed\":true,\"score\":98}",
+    "content_bytes": 345,
+    "content_evidence_truncated": false,
+    "content_sha256": "42189f9c8a2571ab55ef67b6afa6107be081865f54c7b538365ac71a84a00609",
+    "finish_reason": "stop",
+    "model": "gpt-6-luna",
+    "outcome": "structured_response",
+    "provider_failure": null,
+    "usage": {
+      "completion_tokens": 897,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 778,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 5427,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 4324,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 6324
+    }
+  },
+  "review_attempts": 2,
+  "stage": "review2",
+  "translation_attempts": 2
+}

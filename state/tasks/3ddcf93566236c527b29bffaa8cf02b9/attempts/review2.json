@@ -1,0 +1,32 @@
+{
+  "received_at": "2026-12-10T01:55:54+00:00",
+  "response": {
+    "content": "{\"findings\":[{\"location\":\"Paragraph under “Tunatumaini tumbaku na bunduki,” parenthetical at the end\",\"severity\":\"major\",\"source_quote\":\"“after you rebel against paying taxes on your profit”\",\"suggested_fix\":\"Replace “baada ya kuasi kwa sababu ya kulipa kodi kwenye faida yako” with “baada ya kuasi dhidi ya kulipa kodi kwenye faida yako” to preserve that they rebelled against paying the tax.\",\"translation_quote\":\"“baada ya kuasi kwa sababu ya kulipa kodi kwenye faida yako”\"}],\"findings_complete\":true,\"passed\":false,\"score\":94}",
+    "content_bytes": 551,
+    "content_evidence_truncated": false,
+    "content_sha256": "42a59a83f6171c3ecd573a3415bca5c7e13ef5b967c18089c7e2aa6104a94fa2",
+    "finish_reason": "stop",
+    "model": "gpt-6-luna",
+    "outcome": "structured_response",
+    "provider_failure": null,
+    "usage": {
+      "completion_tokens": 655,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 512,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 8161,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 7058,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 8816
+    }
+  },
+  "review_attempts": 2,
+  "stage": "review2",
+  "translation_attempts": 2
+}

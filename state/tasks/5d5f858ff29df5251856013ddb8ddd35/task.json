@@ -5,7 +5,6 @@
   "autonomous_recovery": false,
   "base_html_sha256": null,
   "base_metadata_sha256": null,
-  "batch": "9d7061e0cfa24266b0d161824177b6a1",
   "campaign": "auto-6d2c6dce4c5f91c1c06dcdf49200bf3063f29e1ff859831c1107407ad24eac27",
   "created_at": "2026-12-04T11:20:38+00:00",
   "events": [
@@ -68,18 +67,39 @@
         },
         "total_tokens": 7814
       }
+    },
+    {
+      "model": "gpt-6-luna",
+      "stage": "review2",
+      "usage": {
+        "completion_tokens": 897,
+        "completion_tokens_details": {
+          "accepted_prediction_tokens": 0,
+          "audio_tokens": 0,
+          "reasoning_tokens": 778,
+          "rejected_prediction_tokens": 0
+        },
+        "prompt_tokens": 5427,
+        "prompt_tokens_details": {
+          "audio_tokens": 0,
+          "cache_write_tokens": 4324,
+          "cached_tokens": 1100
+        },
+        "total_tokens": 6324
+      }
     }
   ],
   "failure_kind": "structured_response",
   "findings": [
     {
-      "location": "Paragraph beginning «Kjære lesere»",
-      "severity": "major",
-      "source_quote": "«look not at the things that are seen, but the things that cannot be seen»",
-      "suggested_fix": "«ikke ser på det som er synlig, men på det som ikke kan ses»",
-      "translation_quote": "«ser på det som ikke er synlig, men på det som ikke kan ses»"
+      "location": "Paragraph 5, Hebrews 12:16 quotation",
+      "severity": "minor",
+      "source_quote": "Hebrews 12:16 calls him a “profane person.”",
+      "suggested_fix": "Hebreerne 12:16 kaller ham en «vanhellig person».",
+      "translation_quote": "Hebreerne 12:16 kaller ham et «ugudelig menneske»."
     }
   ],
+  "finished_at": "2026-12-10T01:56:01+00:00",
   "id": "5d5f858ff29df5251856013ddb8ddd35",
   "issue_id": "52c67fc6-2d91-51a3-ae55-c8134ad2ed53",
   "language": "nob",
@@ -168,7 +188,7 @@
     }
   },
   "protected": false,
-  "quality_score": 94,
+  "quality_score": 98,
   "rejection_reason": "Audit the full candidate against the authoritative English and substantiate each finding",
   "review_attempts": 2,
   "review_model": "gpt-6-luna",
@@ -188,7 +208,7 @@
     "total_reserved_usd": 0.08811,
     "version": 1
   },
-  "status": "in_batch",
+  "status": "complete",
   "translation_attempts": 2,
   "translation_key": "d2574fa09aedd9bfb02df89404816426219fa45285ab71dbf6d2399fecc3d3a0",
   "translation_model_actual": "gpt-6-luna"

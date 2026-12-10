@@ -1,0 +1,32 @@
+{
+  "received_at": "2026-12-10T01:56:24+00:00",
+  "response": {
+    "content": "{\"findings\":[{\"location\":\"Primo paragrafo\",\"severity\":\"minor\",\"source_quote\":\"“empowered and anointed by God”\",\"suggested_fix\":\"Sostituire “reso forte e consacrato da Dio” con “reso forte e unto da Dio” per conservare il riferimento all’unzione.\",\"translation_quote\":\"“reso forte e consacrato da Dio”\"},{\"location\":\"Paragrafo che inizia «Allo stesso modo, la generazione successiva…»\",\"severity\":\"minor\",\"source_quote\":\"“at the convenience stores”\",\"suggested_fix\":\"Sostituire “nei negozi di convenienza” con “nei minimarket” o “nei negozi di alimentari”, secondo il contesto.\",\"translation_quote\":\"“nei negozi di convenienza”\"}],\"findings_complete\":true,\"passed\":true,\"score\":98}",
+    "content_bytes": 722,
+    "content_evidence_truncated": false,
+    "content_sha256": "e12f046df1e905a883f46a7b2e08f242cd83e0e8d0f4c15a91b10649a8e15541",
+    "finish_reason": "stop",
+    "model": "gpt-6-luna",
+    "outcome": "structured_response",
+    "provider_failure": null,
+    "usage": {
+      "completion_tokens": 1097,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 899,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 8725,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 7622,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 9822
+    }
+  },
+  "review_attempts": 2,
+  "stage": "review2",
+  "translation_attempts": 2
+}

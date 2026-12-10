@@ -1,0 +1,14 @@
+{
+  "findings": [
+    {
+      "location": "Financial report table, disbursements row “Mailing & Office Supplies”",
+      "severity": "major",
+      "source_quote": "Mailing & Office Supplies",
+      "suggested_fix": "<td>אספקה למשלוח ולמשרד</td>",
+      "translation_quote": "ציוד למשלוח ולמשרד"
+    }
+  ],
+  "outcome": "quality_rejection",
+  "reason": null,
+  "stage": "review2"
+}

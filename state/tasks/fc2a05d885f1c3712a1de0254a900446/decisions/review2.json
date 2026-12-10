@@ -1,0 +1,21 @@
+{
+  "findings": [
+    {
+      "location": "正文第1段",
+      "severity": "minor",
+      "source_quote": "their former life of clouded fellowship",
+      "suggested_fix": "他们也逐渐回到从前那种与主相交关系模糊、缺乏为基督作见证能力的生活中。",
+      "translation_quote": "从前那种与主相交蒙蔽、缺乏为基督作见证能力的生活中"
+    },
+    {
+      "location": "正文第2段",
+      "severity": "minor",
+      "source_quote": "the consecration of the whole being is to the service of Christ, and that for the whole life shall be counted possible",
+      "suggested_fix": "全人奉献于服侍基督，并认为一生如此是可能的。",
+      "translation_quote": "全人奉献于服侍基督，并且相信一生如此是可能的复兴。"
+    }
+  ],
+  "outcome": "quality_pass",
+  "reason": null,
+  "stage": "review2"
+}

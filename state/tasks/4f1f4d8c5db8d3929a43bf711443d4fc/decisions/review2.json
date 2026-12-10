@@ -1,0 +1,14 @@
+{
+  "findings": [
+    {
+      "location": "HTML, paragraph beginning “Este belo fruto...”",
+      "severity": "minor",
+      "source_quote": "“rejoice over victories”",
+      "suggested_fix": "Replace “alegraremos juntos pelas vitórias” with “alegrar-nos-emos juntos com as vitórias” for idiomatic Portuguese.",
+      "translation_quote": "“alegraremos juntos pelas vitórias”"
+    }
+  ],
+  "outcome": "quality_pass",
+  "reason": null,
+  "stage": "review2"
+}

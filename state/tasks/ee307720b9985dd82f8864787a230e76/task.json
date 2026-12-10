@@ -5,7 +5,6 @@
   "autonomous_recovery": false,
   "base_html_sha256": null,
   "base_metadata_sha256": null,
-  "batch": "9d7061e0cfa24266b0d161824177b6a1",
   "campaign": "auto-6d2c6dce4c5f91c1c06dcdf49200bf3063f29e1ff859831c1107407ad24eac27",
   "created_at": "2026-12-04T11:20:41+00:00",
   "events": [
@@ -68,18 +67,40 @@
         },
         "total_tokens": 2934
       }
+    },
+    {
+      "model": "gpt-6-luna",
+      "stage": "review2",
+      "usage": {
+        "completion_tokens": 812,
+        "completion_tokens_details": {
+          "accepted_prediction_tokens": 0,
+          "audio_tokens": 0,
+          "reasoning_tokens": 667,
+          "rejected_prediction_tokens": 0
+        },
+        "prompt_tokens": 2265,
+        "prompt_tokens_details": {
+          "audio_tokens": 0,
+          "cache_write_tokens": 1162,
+          "cached_tokens": 1100
+        },
+        "total_tokens": 3077
+      }
     }
   ],
-  "failure_kind": "structured_response",
+  "failure": "Final review failed; a recovery continuation must pass admission",
+  "failure_kind": "quality_rejection",
   "findings": [
     {
-      "location": "HTML, Absatz 1",
+      "location": "Subtitle and all seven paragraphs (repeated refrain)",
       "severity": "major",
-      "source_quote": "“but your heart is happy, being counted worthy to suffer for Christ”",
-      "suggested_fix": "“sondern dein Herz glücklich ist, weil du für würdig erachtet wirst, um Christi willen zu leiden”",
-      "translation_quote": "“sondern das Herz glücklich ist, weil man es für würdig erachtet, um Christi willen zu leiden”"
+      "source_quote": "Subtitle: “Dying to Self”; repeated refrain: “that is dying to self.”",
+      "suggested_fix": "Use “Dem eigenen Ich sterben” for the subtitle and replace each refrain “das ist Selbstverleugnung” with “das ist ein Sterben des eigenen Ichs.”",
+      "translation_quote": "Subtitle: “Selbstverleugnung”; repeated refrain: “das ist Selbstverleugnung.”"
     }
   ],
+  "finished_at": "2026-12-10T01:56:27+00:00",
   "id": "ee307720b9985dd82f8864787a230e76",
   "issue_id": "58e5607a-c1e0-472f-9c84-1527f23cc887",
   "language": "deu",
@@ -168,7 +189,7 @@
     }
   },
   "protected": false,
-  "quality_score": 93,
+  "quality_score": 92,
   "rejection_reason": "Audit the full candidate against the authoritative English and substantiate each finding",
   "review_attempts": 2,
   "review_model": "gpt-6-luna",
@@ -188,7 +209,7 @@
     "total_reserved_usd": 0.086178,
     "version": 1
   },
-  "status": "in_batch",
+  "status": "not_ready",
   "translation_attempts": 2,
   "translation_key": "aa2f635652f256f3bd024e9e89558a95309e9e96ca07eec1fa89d113d11ea7f1",
   "translation_model_actual": "gpt-6-luna"

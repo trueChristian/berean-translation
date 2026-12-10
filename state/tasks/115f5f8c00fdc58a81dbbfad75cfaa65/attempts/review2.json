@@ -1,0 +1,32 @@
+{
+  "received_at": "2026-12-10T01:55:47+00:00",
+  "response": {
+    "content": "{\"findings\":[{\"location\":\"title\",\"severity\":\"major\",\"source_quote\":\"The INTRUSION of Natural Life in the Service of GOD\",\"suggested_fix\":\"DEN NATURLIGE LIVSFØRSELENS INNTRENGEN i GUDS TJENESTE\",\"translation_quote\":\"DEN NATURLIGE LIVSKRAFTENS INNTRENGEN i GUDS TJENESTE\"}],\"findings_complete\":true,\"passed\":false,\"score\":93}",
+    "content_bytes": 324,
+    "content_evidence_truncated": false,
+    "content_sha256": "dacb983f9f1e290e73dc13ca0c464460cb8d6a2a7201d2771cbaa7d9a998b654",
+    "finish_reason": "stop",
+    "model": "gpt-6-luna",
+    "outcome": "structured_response",
+    "provider_failure": null,
+    "usage": {
+      "completion_tokens": 817,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 702,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 4598,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 3495,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 5415
+    }
+  },
+  "review_attempts": 2,
+  "stage": "review2",
+  "translation_attempts": 2
+}

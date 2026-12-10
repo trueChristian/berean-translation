@@ -5,7 +5,6 @@
   "autonomous_recovery": false,
   "base_html_sha256": null,
   "base_metadata_sha256": null,
-  "batch": "9d7061e0cfa24266b0d161824177b6a1",
   "campaign": "auto-6d2c6dce4c5f91c1c06dcdf49200bf3063f29e1ff859831c1107407ad24eac27",
   "created_at": "2026-12-04T11:20:40+00:00",
   "events": [
@@ -68,25 +67,40 @@
         },
         "total_tokens": 6406
       }
-    }
-  ],
-  "failure_kind": "structured_response",
-  "findings": [
-    {
-      "location": "HTML, paragraph beginning «La oss igjen være svært varsomme»",
-      "severity": "major",
-      "source_quote": "“‘Lovers of pleasure’ is an endtime characteristic”",
-      "suggested_fix": "Change «Elskere av lyst» to «De som elsker nytelse» or «nytelsessyke» to convey pleasure-seeking rather than sexual lust.",
-      "translation_quote": "«Elskere av lyst» er et kjennetegn på endetiden"
     },
     {
-      "location": "HTML, paragraph beginning «Da David satte arken»",
-      "severity": "major",
-      "source_quote": "“When God made the breach upon Uzzah that he dies before the Lord”",
-      "suggested_fix": "Replace «slo en åpning gjennom Ussa» with wording that says God struck Ussa, causing him to die, for example: «Da Gud slo Ussa, slik at han døde for Herrens åsyn».",
-      "translation_quote": "Da Gud slo en åpning gjennom Ussa, slik at han døde for Herrens åsyn"
+      "model": "gpt-6-luna",
+      "stage": "review2",
+      "usage": {
+        "completion_tokens": 817,
+        "completion_tokens_details": {
+          "accepted_prediction_tokens": 0,
+          "audio_tokens": 0,
+          "reasoning_tokens": 702,
+          "rejected_prediction_tokens": 0
+        },
+        "prompt_tokens": 4598,
+        "prompt_tokens_details": {
+          "audio_tokens": 0,
+          "cache_write_tokens": 3495,
+          "cached_tokens": 1100
+        },
+        "total_tokens": 5415
+      }
     }
   ],
+  "failure": "Final review failed; a recovery continuation must pass admission",
+  "failure_kind": "quality_rejection",
+  "findings": [
+    {
+      "location": "title",
+      "severity": "major",
+      "source_quote": "The INTRUSION of Natural Life in the Service of GOD",
+      "suggested_fix": "DEN NATURLIGE LIVSFØRSELENS INNTRENGEN i GUDS TJENESTE",
+      "translation_quote": "DEN NATURLIGE LIVSKRAFTENS INNTRENGEN i GUDS TJENESTE"
+    }
+  ],
+  "finished_at": "2026-12-10T01:55:47+00:00",
   "id": "115f5f8c00fdc58a81dbbfad75cfaa65",
   "issue_id": "5506718d-515a-46be-9107-b916f8f90710",
   "language": "nob",
@@ -175,7 +189,7 @@
     }
   },
   "protected": false,
-  "quality_score": 92,
+  "quality_score": 93,
   "rejection_reason": "Audit the full candidate against the authoritative English and substantiate each finding",
   "review_attempts": 2,
   "review_model": "gpt-6-luna",
@@ -195,7 +209,7 @@
     "total_reserved_usd": 0.087675,
     "version": 1
   },
-  "status": "in_batch",
+  "status": "not_ready",
   "translation_attempts": 2,
   "translation_key": "16f1816984314b29b79a5e83096c88978ab1c42709cfa7d1dd1db70777d4157a",
   "translation_model_actual": "gpt-6-luna"

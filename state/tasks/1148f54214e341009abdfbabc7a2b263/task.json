@@ -5,7 +5,6 @@
   "autonomous_recovery": false,
   "base_html_sha256": null,
   "base_metadata_sha256": null,
-  "batch": "9d7061e0cfa24266b0d161824177b6a1",
   "campaign": "auto-6d2c6dce4c5f91c1c06dcdf49200bf3063f29e1ff859831c1107407ad24eac27",
   "created_at": "2026-12-04T11:20:40+00:00",
   "events": [
@@ -68,18 +67,31 @@
         },
         "total_tokens": 12107
       }
+    },
+    {
+      "model": "gpt-6-luna",
+      "stage": "review2",
+      "usage": {
+        "completion_tokens": 861,
+        "completion_tokens_details": {
+          "accepted_prediction_tokens": 0,
+          "audio_tokens": 0,
+          "reasoning_tokens": 823,
+          "rejected_prediction_tokens": 0
+        },
+        "prompt_tokens": 8294,
+        "prompt_tokens_details": {
+          "audio_tokens": 0,
+          "cache_write_tokens": 7191,
+          "cached_tokens": 1100
+        },
+        "total_tokens": 9155
+      }
     }
   ],
   "failure_kind": "structured_response",
-  "findings": [
-    {
-      "location": "Paragraf 10, kalimat tentang ketepatan waktu",
-      "severity": "major",
-      "source_quote": "“It is something to have punctuality in the observance of two hours each day”",
-      "suggested_fix": "Ganti “dua waktu ibadah setiap hari” dengan “ibadah selama dua jam setiap hari” agar durasi yang disebutkan dalam sumber tetap terjaga.",
-      "translation_quote": "“Penting pula membiasakan ketepatan waktu dalam menjalankan dua waktu ibadah setiap hari”"
-    }
-  ],
+  "findings": [],
+  "finished_at": "2026-12-10T01:55:47+00:00",
   "id": "1148f54214e341009abdfbabc7a2b263",
   "issue_id": "5506718d-515a-46be-9107-b916f8f90710",
   "language": "ind",
@@ -168,7 +180,7 @@
     }
   },
   "protected": false,
-  "quality_score": 93,
+  "quality_score": 98,
   "rejection_reason": "Audit the full candidate against the authoritative English and substantiate each finding",
   "review_attempts": 2,
   "review_model": "gpt-6-luna",
@@ -188,7 +200,7 @@
     "total_reserved_usd": 0.09013,
     "version": 1
   },
-  "status": "in_batch",
+  "status": "complete",
   "translation_attempts": 2,
   "translation_key": "2c2509c7f87bec2cad03025a0e497ebf62b0e2afed7b8bc6d1168048527cb418",
   "translation_model_actual": "gpt-6-luna"

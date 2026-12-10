@@ -1,0 +1,32 @@
+{
+  "received_at": "2026-12-10T01:55:57+00:00",
+  "response": {
+    "content": "{\"findings\":[{\"location\":\"तीसरा अनुच्छेद, उद्धृत अंश\",\"severity\":\"minor\",\"source_quote\":\"We could take up everything there is about Christ as doctrine, as teaching\",\"suggested_fix\":\"हम मसीह के बारे में जो कुछ भी है, उसे सिद्धांत और शिक्षा के रूप में ग्रहण कर सकते हैं\",\"translation_quote\":\"हम मसीह के बारे में जो कुछ भी है, उसे सिद्धांत और शिक्षा के रूप में अपना सकते हैं\"}],\"findings_complete\":true,\"passed\":true,\"score\":97}",
+    "content_bytes": 723,
+    "content_evidence_truncated": false,
+    "content_sha256": "a5ea2bfc86fa831db2c2de03445621d4d5b8b02d7c0394aa4f00ebdf7456c8bf",
+    "finish_reason": "stop",
+    "model": "gpt-6-luna",
+    "outcome": "structured_response",
+    "provider_failure": null,
+    "usage": {
+      "completion_tokens": 696,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 564,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 4009,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 2906,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 4705
+    }
+  },
+  "review_attempts": 2,
+  "stage": "review2",
+  "translation_attempts": 2
+}

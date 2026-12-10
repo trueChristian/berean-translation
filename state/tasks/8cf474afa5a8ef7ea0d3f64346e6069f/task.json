@@ -5,7 +5,6 @@
   "autonomous_recovery": false,
   "base_html_sha256": null,
   "base_metadata_sha256": null,
-  "batch": "9d7061e0cfa24266b0d161824177b6a1",
   "campaign": "auto-6d2c6dce4c5f91c1c06dcdf49200bf3063f29e1ff859831c1107407ad24eac27",
   "created_at": "2026-12-04T11:20:38+00:00",
   "events": [
@@ -68,25 +67,46 @@
         },
         "total_tokens": 4416
       }
+    },
+    {
+      "model": "gpt-6-luna",
+      "stage": "review2",
+      "usage": {
+        "completion_tokens": 893,
+        "completion_tokens_details": {
+          "accepted_prediction_tokens": 0,
+          "audio_tokens": 0,
+          "reasoning_tokens": 707,
+          "rejected_prediction_tokens": 0
+        },
+        "prompt_tokens": 3190,
+        "prompt_tokens_details": {
+          "audio_tokens": 0,
+          "cache_write_tokens": 2087,
+          "cached_tokens": 1100
+        },
+        "total_tokens": 4083
+      }
     }
   ],
   "failure_kind": "structured_response",
   "findings": [
     {
-      "location": "Paragraph 1",
-      "severity": "major",
-      "source_quote": "“adds grace to his profession of religion”",
-      "suggested_fix": "Replace “دینی پیشے” with “دینی اقرار” so the phrase conveys his profession or confession of faith rather than a religious occupation.",
-      "translation_quote": "“اس کے دینی پیشے کو کتنی دلکشی بخشتی ہے”"
+      "location": "HTML paragraph 3",
+      "severity": "minor",
+      "source_quote": "A rough manner obliterates the obligation conferred",
+      "suggested_fix": "کھردرا برتاؤ اس احسان کا احساس مٹا دیتا ہے",
+      "translation_quote": "کھردرا برتاؤ کی گئی مہربانی کی قدر مٹا دیتا ہے"
     },
     {
-      "location": "Quoted paragraph",
-      "severity": "major",
-      "source_quote": "“there were only three or four that could be properly designated as happy families”",
-      "suggested_fix": "Replace “خوش حال خاندان” with “خوش و خرم خاندان” to preserve the sense of happy families, not prosperous families.",
-      "translation_quote": "“اُن میں سے صرف تین یا چار کو بجا طور پر خوش حال خاندان کہا جا سکتا تھا”"
+      "location": "HTML paragraph 6",
+      "severity": "minor",
+      "source_quote": "What a world of misery is suggested by that last remark!",
+      "suggested_fix": "اس آخری بات سے مصیبتوں کے ایک پورے جہان کا کیا نقشہ ابھرتا ہے!",
+      "translation_quote": "اس آخری بات سے کتنی دنیا بھر کی تکلیف کا تصور ابھرتا ہے!"
     }
   ],
+  "finished_at": "2026-12-10T01:56:10+00:00",
   "id": "8cf474afa5a8ef7ea0d3f64346e6069f",
   "issue_id": "52c67fc6-2d91-51a3-ae55-c8134ad2ed53",
   "language": "urd",
@@ -175,7 +195,7 @@
     }
   },
   "protected": false,
-  "quality_score": 92,
+  "quality_score": 96,
   "rejection_reason": "Audit the full candidate against the authoritative English and substantiate each finding",
   "review_attempts": 2,
   "review_model": "gpt-6-luna",
@@ -195,7 +215,7 @@
     "total_reserved_usd": 0.086715,
     "version": 1
   },
-  "status": "in_batch",
+  "status": "complete",
   "translation_attempts": 2,
   "translation_key": "7d1c48ec1df50d04469e2880072006147e26f1181314449517c21270d318fbf2",
   "translation_model_actual": "gpt-6-luna"

@@ -1,0 +1,38 @@
+{
+  "provenance": {
+    "model": "gpt-6-luna",
+    "request_id": "13c7bab4-c717-4f74-ae93-c1a6e60909c2",
+    "response_id": "chatcmpl-EtNJfU5exXRSesJ0TIxQdBUjBC5cU",
+    "usage": {
+      "completion_tokens": 749,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 607,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 3828,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 2725,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 4577
+    }
+  },
+  "received_at": "2026-12-10T01:56:13+00:00",
+  "result": {
+    "findings": [
+      {
+        "location": "HTML, paragraph beginning “בתארו את השינוי…”",
+        "severity": "minor",
+        "source_quote": "the Holy Spirit putting His finger upon anything in our lives",
+        "suggested_fix": "שבו אנו פתוחים לחלוטין ומוכנים לתוצאה מרחיקת הלכת ביותר של הנחת אצבעה של רוח הקודש על כל דבר בחיינו שיש לטפל בו.",
+        "translation_quote": "הנחת אצבעו של רוח הקודש על כל דבר בחיינו שיש לטפל בו"
+      }
+    ],
+    "findings_complete": true,
+    "passed": true,
+    "score": 99
+  }
+}

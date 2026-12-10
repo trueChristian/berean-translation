@@ -1,0 +1,32 @@
+{
+  "received_at": "2026-12-10T01:56:22+00:00",
+  "response": {
+    "content": "{\"findings\":[{\"location\":\"Abschnitt 3, Absatz 2\",\"severity\":\"minor\",\"source_quote\":\"“What would Charity say about this or that.”\",\"suggested_fix\":\"„Was würde Charity dazu oder zu jenem sagen?“\",\"translation_quote\":\"„Was würde Charity dazu oder dazu sagen?“\"}],\"findings_complete\":true,\"passed\":true,\"score\":99}",
+    "content_bytes": 324,
+    "content_evidence_truncated": false,
+    "content_sha256": "42d4649839c0fd3882c10d54dd9f416ff1182c138b9f9d592d598f771f59a0bd",
+    "finish_reason": "stop",
+    "model": "gpt-6-luna",
+    "outcome": "structured_response",
+    "provider_failure": null,
+    "usage": {
+      "completion_tokens": 772,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 675,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 6613,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 5510,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 7385
+    }
+  },
+  "review_attempts": 2,
+  "stage": "review2",
+  "translation_attempts": 2
+}

@@ -1,0 +1,45 @@
+{
+  "provenance": {
+    "model": "gpt-6-luna",
+    "request_id": "e54b4d26-7ac3-4942-b37a-ac4be0cde5d3",
+    "response_id": "chatcmpl-EtNKQcxLsswBXoRdAN41iXAiNocmq",
+    "usage": {
+      "completion_tokens": 575,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 396,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 4589,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 3486,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 5164
+    }
+  },
+  "received_at": "2026-12-10T01:56:12+00:00",
+  "result": {
+    "findings": [
+      {
+        "location": "Paragraph beginning “Vaders, God is bij jullie…”",
+        "severity": "minor",
+        "source_quote": "“Pick up the tools with your hands and open it”",
+        "suggested_fix": "“Neem het Woord ter hand, sla het open en begin te spreken.”",
+        "translation_quote": "“Pak het gereedschap met jullie handen, sla het open en begin te spreken.”"
+      },
+      {
+        "location": "Paragraph beginning “Vaders, God is bij jullie…”",
+        "severity": "minor",
+        "source_quote": "“their faith had been tested and stretched”",
+        "suggested_fix": "“hun geloof op de proef was gesteld en was opgerekt”",
+        "translation_quote": "“hun geloof op de proef was gesteld en op de proef was gesteld”"
+      }
+    ],
+    "findings_complete": true,
+    "passed": true,
+    "score": 96
+  }
+}

@@ -5,7 +5,6 @@
   "autonomous_recovery": false,
   "base_html_sha256": null,
   "base_metadata_sha256": null,
-  "batch": "9d7061e0cfa24266b0d161824177b6a1",
   "campaign": "auto-6d2c6dce4c5f91c1c06dcdf49200bf3063f29e1ff859831c1107407ad24eac27",
   "created_at": "2026-12-04T11:20:38+00:00",
   "events": [
@@ -68,25 +67,31 @@
         },
         "total_tokens": 11926
       }
+    },
+    {
+      "model": "gpt-6-luna",
+      "stage": "review2",
+      "usage": {
+        "completion_tokens": 544,
+        "completion_tokens_details": {
+          "accepted_prediction_tokens": 0,
+          "audio_tokens": 0,
+          "reasoning_tokens": 512,
+          "rejected_prediction_tokens": 0
+        },
+        "prompt_tokens": 7997,
+        "prompt_tokens_details": {
+          "audio_tokens": 0,
+          "cache_write_tokens": 6894,
+          "cached_tokens": 1100
+        },
+        "total_tokens": 8541
+      }
     }
   ],
   "failure_kind": "structured_response",
-  "findings": [
-    {
-      "location": "Avsnittet ”Vi förtröstar på tobak och vapen”, stycket om tobak och vapen",
-      "severity": "major",
-      "source_quote": "They made fortunes with tobacco, and used the guns to quell any problems the Indians might have because they took more of their land to raise more tobacco.",
-      "suggested_fix": "Kolonisatörerna tjänade förmögenheter på tobak och använde vapnen för att kuva eventuella protester från indianerna över att kolonisatörerna tog mer av deras mark för att odla mer tobak.",
-      "translation_quote": "Kolonisatörerna tjänade förmögenheter på tobak och använde vapnen för att kuva eventuella problem som indianerna kunde ställa till med när kolonisatörerna tog mer av deras mark för att odla mer tobak."
-    },
-    {
-      "location": "Avsnittet ”Vi förtröstar på tobak och vapen”, stycket om slavtransporterna",
-      "severity": "minor",
-      "source_quote": "giving them 39 inches of head room, and 13 inches of floor space per person",
-      "suggested_fix": "med 99 centimeter takhöjd och 33 centimeter golvutrymme per person",
-      "translation_quote": "med 99 centimeter takhöjd och 33 centimeter golvyta per person"
-    }
-  ],
+  "findings": [],
+  "finished_at": "2026-12-10T01:56:05+00:00",
   "id": "6a3cc3cc574f3ff984cc2927a0eccf92",
   "issue_id": "52c67fc6-2d91-51a3-ae55-c8134ad2ed53",
   "language": "swe",
@@ -175,7 +180,7 @@
     }
   },
   "protected": false,
-  "quality_score": 93,
+  "quality_score": 99,
   "rejection_reason": "Audit the full candidate against the authoritative English and substantiate each finding",
   "review_attempts": 2,
   "review_model": "gpt-6-luna",
@@ -195,7 +200,7 @@
     "total_reserved_usd": 0.089505,
     "version": 1
   },
-  "status": "in_batch",
+  "status": "complete",
   "translation_attempts": 2,
   "translation_key": "9dbb33cdeb98fac4daf0996b84c9ac3c6a6e1c7e615a7d6a1c3b7210f938ed7d",
   "translation_model_actual": "gpt-6-luna"

@@ -5,7 +5,6 @@
   "autonomous_recovery": false,
   "base_html_sha256": null,
   "base_metadata_sha256": null,
-  "batch": "9d7061e0cfa24266b0d161824177b6a1",
   "campaign": "auto-6d2c6dce4c5f91c1c06dcdf49200bf3063f29e1ff859831c1107407ad24eac27",
   "created_at": "2026-12-04T11:20:38+00:00",
   "events": [
@@ -68,18 +67,39 @@
         },
         "total_tokens": 4037
       }
+    },
+    {
+      "model": "gpt-6-luna",
+      "stage": "review2",
+      "usage": {
+        "completion_tokens": 675,
+        "completion_tokens_details": {
+          "accepted_prediction_tokens": 0,
+          "audio_tokens": 0,
+          "reasoning_tokens": 570,
+          "rejected_prediction_tokens": 0
+        },
+        "prompt_tokens": 3033,
+        "prompt_tokens_details": {
+          "audio_tokens": 0,
+          "cache_write_tokens": 1930,
+          "cached_tokens": 1100
+        },
+        "total_tokens": 3708
+      }
     }
   ],
   "failure_kind": "structured_response",
   "findings": [
     {
-      "location": "Paragraph 3",
-      "severity": "major",
-      "source_quote": "“your sinful lusts, your worldly affections, and vain conversations”",
-      "suggested_fix": "Replace “mazungumzo yenu ya bure” with “mwenendo wenu wa ubatili” to convey the archaic sense of “vain conversations” as vain conduct.",
-      "translation_quote": "“tamaa zenu za dhambi, mapenzi yenu ya kidunia na mazungumzo yenu ya bure”"
+      "location": "Paragraph 1",
+      "severity": "minor",
+      "source_quote": "“set forth their profession”",
+      "suggested_fix": "Replace with “watadai kuwa wafuasi wake” to convey that they state their profession of faith.",
+      "translation_quote": "“wataeleza jinsi wanavyojulikana kuwa wafuasi wake”"
     }
   ],
+  "finished_at": "2026-12-10T01:56:16+00:00",
   "id": "b3aff564f40f34589656b7ca0e84f65d",
   "issue_id": "52c67fc6-2d91-51a3-ae55-c8134ad2ed53",
   "language": "swa",
@@ -168,7 +188,7 @@
     }
   },
   "protected": false,
-  "quality_score": 93,
+  "quality_score": 98,
   "rejection_reason": "Audit the full candidate against the authoritative English and substantiate each finding",
   "review_attempts": 2,
   "review_model": "gpt-6-luna",
@@ -188,7 +208,7 @@
     "total_reserved_usd": 0.086604,
     "version": 1
   },
-  "status": "in_batch",
+  "status": "complete",
   "translation_attempts": 2,
   "translation_key": "60c5b2abb4642a254b1901d331b035c66d038cf3b5debb78dbe91a6221812496",
   "translation_model_actual": "gpt-6-luna"

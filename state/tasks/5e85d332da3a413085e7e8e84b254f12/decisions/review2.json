@@ -1,0 +1,14 @@
+{
+  "findings": [
+    {
+      "location": "Paragraph beginning “Mtume Paulo…”",
+      "severity": "major",
+      "source_quote": "“the Greek term from which husbandry is translated in our common version”",
+      "suggested_fix": "Replace “kilimo” with “shamba” so the sentence reads: “neno la Kigiriki ambalo limetafsiriwa kuwa ‘shamba’ katika tafsiri yetu ya kawaida linamaanisha shamba lililolimwa.” This preserves the source’s point about the rendering being discussed and avoids contradicting the preceding quotation.",
+      "translation_quote": "“neno la Kigiriki ambalo limetafsiriwa kuwa ‘kilimo’ katika tafsiri yetu ya kawaida linamaanisha shamba lililolimwa.”"
+    }
+  ],
+  "outcome": "quality_rejection",
+  "reason": null,
+  "stage": "review2"
+}

@@ -5,7 +5,6 @@
   "autonomous_recovery": false,
   "base_html_sha256": null,
   "base_metadata_sha256": null,
-  "batch": "9d7061e0cfa24266b0d161824177b6a1",
   "campaign": "auto-6d2c6dce4c5f91c1c06dcdf49200bf3063f29e1ff859831c1107407ad24eac27",
   "created_at": "2026-12-04T11:20:40+00:00",
   "events": [
@@ -68,25 +67,46 @@
         },
         "total_tokens": 10984
       }
+    },
+    {
+      "model": "gpt-6-luna",
+      "stage": "review2",
+      "usage": {
+        "completion_tokens": 1036,
+        "completion_tokens_details": {
+          "accepted_prediction_tokens": 0,
+          "audio_tokens": 0,
+          "reasoning_tokens": 837,
+          "rejected_prediction_tokens": 0
+        },
+        "prompt_tokens": 7507,
+        "prompt_tokens_details": {
+          "audio_tokens": 0,
+          "cache_write_tokens": 6404,
+          "cached_tokens": 1100
+        },
+        "total_tokens": 8543
+      }
     }
   ],
   "failure_kind": "structured_response",
   "findings": [
     {
-      "location": "HTML, list under “Repair the Breaches,” fifth item, bold heading",
-      "severity": "major",
-      "source_quote": "Joyful keepers at home speak to a generation of women who have cast off their first purpose for lesser things.",
-      "suggested_fix": "Kvinner som med glede tar seg av hjemmet, vitner overfor en generasjon kvinner som har forkastet sitt opprinnelige formål til fordel for mindreverdige ting.",
-      "translation_quote": "Glede kvinner som tar seg av hjemmet, vitner overfor en generasjon kvinner som har forkastet sitt opprinnelige formål til fordel for mindreverdige ting."
+      "location": "HTML, paragraph beginning «Nehemja var initiativtakeren»",
+      "severity": "minor",
+      "source_quote": "During this time, God infused a vision in Nehemiah to rebuild the walls and repair the gates",
+      "suggested_fix": "I denne tiden inngjøt Gud Nehemja en visjon om å gjenoppbygge murene og sette portene i stand",
+      "translation_quote": "I denne tiden inngyt Gud en visjon i Nehemja om å gjenoppbygge murene og sette portene i stand"
     },
     {
-      "location": "HTML, list under “God is Jealous for His Testimony,” fourth item, bold heading",
-      "severity": "major",
-      "source_quote": "The wall represents the God of the people who live inside the city.",
-      "suggested_fix": "Muren representerer folkets Gud, han som folket innenfor byen tilhører.",
-      "translation_quote": "Muren står for den Gud som tilhører folket som bor innenfor byen."
+      "location": "HTML, same paragraph",
+      "severity": "minor",
+      "source_quote": "Imagine this exercise before the Lord.",
+      "suggested_fix": "Tenk deg denne øvelsen framfor Herren.",
+      "translation_quote": "Tenk deg denne øvelsen for Herren."
     }
   ],
+  "finished_at": "2026-12-10T01:56:00+00:00",
   "id": "57af266d2a9d8615aeaac99a7633c524",
   "issue_id": "58e5607a-c1e0-472f-9c84-1527f23cc887",
   "language": "nob",
@@ -175,7 +195,7 @@
     }
   },
   "protected": false,
-  "quality_score": 92,
+  "quality_score": 98,
   "rejection_reason": "Audit the full candidate against the authoritative English and substantiate each finding",
   "review_attempts": 2,
   "review_model": "gpt-6-luna",
@@ -195,7 +215,7 @@
     "total_reserved_usd": 0.089399,
     "version": 1
   },
-  "status": "in_batch",
+  "status": "complete",
   "translation_attempts": 2,
   "translation_key": "1a695f0020f1a3f467581b26d85afd86caaaa8dc56821353ebc160f424fa6aa0",
   "translation_model_actual": "gpt-6-luna"

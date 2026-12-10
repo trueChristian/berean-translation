@@ -1,0 +1,52 @@
+{
+  "provenance": {
+    "model": "gpt-6-luna",
+    "request_id": "881f6333-2edd-43fb-9e02-c660d4e9830b",
+    "response_id": "chatcmpl-EtNJXsbvCHlmVMwIKYzHH8HlR5QHW",
+    "usage": {
+      "completion_tokens": 978,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 731,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 2672,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 1569,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 3650
+    }
+  },
+  "received_at": "2026-12-10T01:55:56+00:00",
+  "result": {
+    "findings": [
+      {
+        "location": "Paragraph 6",
+        "severity": "major",
+        "source_quote": "David weeping his heart out from the mighty conviction that had seized him.",
+        "suggested_fix": "Alimkuta David akilia kwa uchungu mkubwa kutokana na usadikisho mkuu wa dhambi uliokuwa umemshika.",
+        "translation_quote": "David akilia kwa uchungu mkubwa kwa sababu ya hatia kuu iliyokuwa imemshika."
+      },
+      {
+        "location": "Paragraph 9",
+        "severity": "minor",
+        "source_quote": "she, too, was added to the host of the redeemed.",
+        "suggested_fix": "Katika maombi waliyosali pamoja hapo, yeye pia aliongezwa katika kundi la waliokombolewa.",
+        "translation_quote": "Katika maombi waliyosali pamoja hapo, yeye pia alijiunga na kundi la waliokombolewa."
+      },
+      {
+        "location": "Title",
+        "severity": "minor",
+        "source_quote": "The Gift of a Praying Mother",
+        "suggested_fix": "Zawadi ya Mama Anayeomba",
+        "translation_quote": "Zawadi ya Mama Anayeomba"
+      }
+    ],
+    "findings_complete": true,
+    "passed": false,
+    "score": 93
+  }
+}

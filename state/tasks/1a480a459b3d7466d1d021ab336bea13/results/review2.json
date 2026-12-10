@@ -1,0 +1,45 @@
+{
+  "provenance": {
+    "model": "gpt-6-luna",
+    "request_id": "ed71d8a0-f78b-4353-aecb-a02197b9792a",
+    "response_id": "chatcmpl-EtNJhech3LzKF6l8OzoDYt1Y5xTZG",
+    "usage": {
+      "completion_tokens": 963,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 792,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 7576,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 6473,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 8539
+    }
+  },
+  "received_at": "2026-12-10T01:55:48+00:00",
+  "result": {
+    "findings": [
+      {
+        "location": "Paragraph 4",
+        "severity": "minor",
+        "source_quote": "I had received the call to shelter my children",
+        "suggested_fix": "I had received the calling to shelter my children",
+        "translation_quote": "Είχα λάβει την κλήση να προστατεύσω τα παιδιά μου"
+      },
+      {
+        "location": "Paragraph 4",
+        "severity": "minor",
+        "source_quote": "We had begun our married life in a trailer court setting.",
+        "suggested_fix": "We had begun our married life in a trailer park setting.",
+        "translation_quote": "Είχαμε ξεκινήσει τον έγγαμο βίο μας σε έναν καταυλισμό με τροχόσπιτα."
+      }
+    ],
+    "findings_complete": true,
+    "passed": true,
+    "score": 98
+  }
+}

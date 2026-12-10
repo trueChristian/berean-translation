@@ -1,0 +1,21 @@
+{
+  "findings": [
+    {
+      "location": "Dikten ”Som kvisten”",
+      "severity": "minor",
+      "source_quote": "“We watched you tempt the hand of fate.”",
+      "suggested_fix": "Ändra till exempelvis ”Vi såg er utmana ödet.”",
+      "translation_quote": "”Vi såg er fresta ödets hand.”"
+    },
+    {
+      "location": "Rubriken över dikten ”The Planter”",
+      "severity": "minor",
+      "source_quote": "<h2>The Planter</h2>",
+      "suggested_fix": "Översätt med en rubrik som betecknar personen, till exempel ”Såningsmannen” (eller ”Såningspersonen”).",
+      "translation_quote": "<h2>Sådden</h2>"
+    }
+  ],
+  "outcome": "quality_pass",
+  "reason": null,
+  "stage": "review2"
+}

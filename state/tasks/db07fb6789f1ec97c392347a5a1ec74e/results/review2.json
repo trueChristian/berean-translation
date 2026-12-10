@@ -1,0 +1,38 @@
+{
+  "provenance": {
+    "model": "gpt-6-luna",
+    "request_id": "aabaaf0e-adc6-4a34-adb5-6f9f5a9f7e50",
+    "response_id": "chatcmpl-EtNK3Y3TT336HeHKPs7iaHFbT37Uh",
+    "usage": {
+      "completion_tokens": 902,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 780,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 4853,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 3750,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 5755
+    }
+  },
+  "received_at": "2026-12-10T01:56:22+00:00",
+  "result": {
+    "findings": [
+      {
+        "location": "Article body, Puerto Rico letter",
+        "severity": "major",
+        "source_quote": "Have you ever considered translating the Godly Home into Spanish?",
+        "suggested_fix": "האם שקלתם אי פעם לתרגם את „הבית ירא השמים” לספרדית?",
+        "translation_quote": "האם שקלתם אי פעם לתרגם את „הבית האלוהי” לספרדית?"
+      }
+    ],
+    "findings_complete": true,
+    "passed": false,
+    "score": 94
+  }
+}

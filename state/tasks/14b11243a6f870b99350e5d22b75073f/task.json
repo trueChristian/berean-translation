@@ -5,7 +5,6 @@
   "autonomous_recovery": false,
   "base_html_sha256": null,
   "base_metadata_sha256": null,
-  "batch": "9d7061e0cfa24266b0d161824177b6a1",
   "campaign": "auto-6d2c6dce4c5f91c1c06dcdf49200bf3063f29e1ff859831c1107407ad24eac27",
   "created_at": "2026-12-04T11:20:41+00:00",
   "events": [
@@ -68,18 +67,31 @@
         },
         "total_tokens": 6678
       }
+    },
+    {
+      "model": "gpt-6-luna",
+      "stage": "review2",
+      "usage": {
+        "completion_tokens": 800,
+        "completion_tokens_details": {
+          "accepted_prediction_tokens": 0,
+          "audio_tokens": 0,
+          "reasoning_tokens": 762,
+          "rejected_prediction_tokens": 0
+        },
+        "prompt_tokens": 4951,
+        "prompt_tokens_details": {
+          "audio_tokens": 0,
+          "cache_write_tokens": 3848,
+          "cached_tokens": 1100
+        },
+        "total_tokens": 5751
+      }
     }
   ],
   "failure_kind": "structured_response",
-  "findings": [
-    {
-      "location": "Paragraph 5",
-      "severity": "major",
-      "source_quote": "“...and its collapse and wreckage cannot for long be prevented.”",
-      "suggested_fix": "“...e por muito tempo já não será possível impedir seu colapso e sua ruína.”",
-      "translation_quote": "“...e por muito tempo já não será possível impedir sua ruína e seus destroços.”"
-    }
-  ],
+  "findings": [],
+  "finished_at": "2026-12-10T01:55:47+00:00",
   "id": "14b11243a6f870b99350e5d22b75073f",
   "issue_id": "58e5607a-c1e0-472f-9c84-1527f23cc887",
   "language": "por",
@@ -168,7 +180,7 @@
     }
   },
   "protected": false,
-  "quality_score": 93,
+  "quality_score": 98,
   "rejection_reason": "Audit the full candidate against the authoritative English and substantiate each finding",
   "review_attempts": 2,
   "review_model": "gpt-6-luna",
@@ -188,7 +200,7 @@
     "total_reserved_usd": 0.08803,
     "version": 1
   },
-  "status": "in_batch",
+  "status": "complete",
   "translation_attempts": 2,
   "translation_key": "d0b412877942d5ff022e7c4f4ae33d95607544f4e45f631193ffe467be52776f",
   "translation_model_actual": "gpt-6-luna"

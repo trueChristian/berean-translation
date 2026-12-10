@@ -1,0 +1,21 @@
+{
+  "findings": [
+    {
+      "location": "অনুচ্ছেদ ২৬, খরার সময় প্রার্থনার প্রসঙ্গ",
+      "severity": "major",
+      "source_quote": "“It tells us that Elisha was a man of like-passion”",
+      "suggested_fix": "“শাস্ত্রে আছে, ইলীশায় আমাদের মতোই অনুভূতিসম্পন্ন মানুষ ছিলেন”",
+      "translation_quote": "“শাস্ত্রে আছে, ইলিয়াস আমাদের মতোই অনুভূতিসম্পন্ন মানুষ ছিলেন”"
+    },
+    {
+      "location": "অনুচ্ছেদ ২৬, খরার সময় প্রার্থনার প্রসঙ্গ",
+      "severity": "major",
+      "source_quote": "“The Moslems had gone to their sacrifice, the Pagans had gone to their sacrifice”",
+      "suggested_fix": "“মুসলমানেরা তাদের বলি দিতে গিয়েছিল, পৌত্তলিকেরাও তাদের বলি দিতে গিয়েছিল” সংশোধন করে লিখুন: “মুসলমানেরা তাদের বলি উৎসর্গ করতে গিয়েছিল, পৌত্তলিকেরাও তাদের বলি উৎসর্গ করতে গিয়েছিল”",
+      "translation_quote": "“মুসলমানেরা তাদের বলি দিতে গিয়েছিল, পৌত্তলিকেরাও তাদের বলি দিতে গিয়েছিল”"
+    }
+  ],
+  "outcome": "quality_rejection",
+  "reason": null,
+  "stage": "review2"
+}

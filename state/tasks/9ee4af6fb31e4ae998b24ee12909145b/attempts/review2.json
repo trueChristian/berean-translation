@@ -1,0 +1,32 @@
+{
+  "received_at": "2026-12-10T01:56:12+00:00",
+  "response": {
+    "content": "{\"findings\":[{\"location\":\"Eerste getuigenis, alinea over het gebedsleven\",\"severity\":\"major\",\"source_quote\":\"“What a wonderful blessing to see my sister (16 yrs. old) go apart often as she can to pray. Even going away from visiting with friends to meet with her Lord.”\",\"suggested_fix\":\"Vervang de zinnen door: “Wat een wonderlijke zegen om te zien hoe mijn zus (16 jaar) zo vaak als ze kan apart gaat om te bidden, zelfs als ze bij vrienden op bezoek is, om haar Heer te ontmoeten.”\",\"translation_quote\":\"“Wat een wonderlijke zegen om te zien hoe mijn zus (16 jaar) zo vaak als ze kan apart gaat om te bidden. Zelfs als ze bij vrienden op bezoek is, gaat ze weg om haar Heer te ontmoeten.”\"},{\"location\":\"Eerste getuigenis, alinea over het gebedsleven\",\"severity\":\"major\",\"source_quote\":\"“The first week we were home not a night went by but that all of us youth were gathered before the throne pouring our hearts out to the Lord in prayer (and other times too during the day). Prayer for those in authority over us, prayer for laborers for the harvest fields of God, & intercession for the unreached multitudes of the world.”\",\"suggested_fix\":\"Behoud de vermelding dat er geen avond voorbijging zonder dat alle jongeren bijeen waren en maak van de daaropvolgende opsomming gebeden: “We baden voor degenen die gezag over ons hebben, baden om arbeiders voor Gods oogstvelden en deden voorbede voor de onbereikte menigten van de wereld.”\",\"translation_quote\":\"“De eerste week dat we thuis waren, ging er geen avond voorbij of wij jongeren waren allemaal voor de troon bijeen, terwijl we in gebed ons hart voor de Heer uitstortten (en dat deden we ook op andere momenten overdag). We baden voor degenen die gezag over ons hebben, voor arbeiders op Gods oogstvelden en voorbede voor de onbereikte menigten van de wereld.”\"},{\"location\":\"Brief uit Texas, alinea over de gevangenisgemeenschap\",\"severity\":\"major\",\"source_quote\":\"“God is establishing a body of believers in our dayroom”\",\"suggested_fix\":\"Vertaal “dayroom” als “dagverblijf” of “gemeenschappelijke ruimte” van de gevangenis: “God vestigt in onze gemeenschappelijke ruimte een gemeenschap van gelovigen.”\",\"translation_quote\":\"“God vestigt in onze dagzaal een gemeenschap van gelovigen”\"},{\"location\":\"Brief uit Oklahoma, tweede alinea\",\"severity\":\"major\",\"source_quote\":\"“the Lord to raise up the remnant for His glory in this nation”\",\"suggested_fix\":\"Vertaal “raise up” als “doen opstaan” of “doen opkomen”, niet als bijeenbrengen: “... die er sterk naar verlangt dat de Heer in dit land het overblijfsel tot Zijn eer doet opkomen.”\",\"translation_quote\":\"“... die er sterk naar verlangt dat de Heer het overblijfsel in dit land tot Zijn eer bijeenbrengt.”\"}],\"findings_complete\":true,\"passed\":false,\"score\":90}",
+    "content_bytes": 2843,
+    "content_evidence_truncated": false,
+    "content_sha256": "ab18f442d002e7b735d05198be8281c0ba15fb827d533f832b5263c4da29732e",
+    "finish_reason": "stop",
+    "model": "gpt-6-luna",
+    "outcome": "structured_response",
+    "provider_failure": null,
+    "usage": {
+      "completion_tokens": 674,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 0,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 4728,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 3625,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 5402
+    }
+  },
+  "review_attempts": 1,
+  "stage": "review2",
+  "translation_attempts": 2
+}

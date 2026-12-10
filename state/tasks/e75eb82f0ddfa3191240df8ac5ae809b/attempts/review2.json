@@ -1,0 +1,32 @@
+{
+  "received_at": "2026-12-10T01:56:25+00:00",
+  "response": {
+    "content": "{\"findings\":[{\"location\":\"Bønn og Guds herlighet, første avsnitt\",\"severity\":\"major\",\"source_quote\":\"The thing may be in full accordance with His will, but the asking, the spirit of the supplicant, not; then we are not heard.\",\"suggested_fix\":\"Saken kan være helt i samsvar med hans vilje, men bønnen eller den bedendes innstilling kan være det; da blir vi ikke hørt.\",\"translation_quote\":\"Saken kan være helt i samsvar med hans vilje, men det kan gjelde verken bønnen eller den bedendes innstilling; da blir vi ikke hørt.\"}],\"findings_complete\":true,\"passed\":false,\"score\":94}",
+    "content_bytes": 586,
+    "content_evidence_truncated": false,
+    "content_sha256": "63828c16ca2247111abab95393dbfc55264a516129d89cc42f29a87247c1d0f5",
+    "finish_reason": "stop",
+    "model": "gpt-6-luna",
+    "outcome": "structured_response",
+    "provider_failure": null,
+    "usage": {
+      "completion_tokens": 1195,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 1026,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 20640,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 19537,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 21835
+    }
+  },
+  "review_attempts": 1,
+  "stage": "review2",
+  "translation_attempts": 2
+}

@@ -1,0 +1,32 @@
+{
+  "received_at": "2026-12-10T01:55:52+00:00",
+  "response": {
+    "content": "{\"findings\":[{\"location\":\"Final paragraph\",\"severity\":\"minor\",\"source_quote\":\"“he got up on it and they parted.”\",\"suggested_fix\":\"«ανέβηκε πάνω του και τότε ο κόσμος παραμέρισε»\",\"translation_quote\":\"«κι εκείνος ανέβηκε και αποχαιρέτησε τον κόσμο»\"},{\"location\":\"Paragraph beginning “As time went on”\",\"severity\":\"minor\",\"source_quote\":\"“But his eyes are just as bright as could be.”\",\"suggested_fix\":\"«Όμως τα μάτια του ήταν εξαιρετικά λαμπερά»\",\"translation_quote\":\"«Όμως τα μάτια του ήταν πεντακάθαρα»\"}],\"findings_complete\":true,\"passed\":true,\"score\":98}",
+    "content_bytes": 720,
+    "content_evidence_truncated": false,
+    "content_sha256": "9e2d98c3fae9608fa88d06568df7ad7387518bb60d028b8aae701e413f44be55",
+    "finish_reason": "stop",
+    "model": "gpt-6-luna",
+    "outcome": "structured_response",
+    "provider_failure": null,
+    "usage": {
+      "completion_tokens": 1490,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 1306,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 10054,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 8951,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 11544
+    }
+  },
+  "review_attempts": 2,
+  "stage": "review2",
+  "translation_attempts": 2
+}

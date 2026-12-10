@@ -1,0 +1,32 @@
+{
+  "received_at": "2026-12-10T01:55:46+00:00",
+  "response": {
+    "content": "{\"findings\":[{\"location\":\"Sam, paragraph beginning “Depois de muito buscar”\",\"severity\":\"minor\",\"source_quote\":\"She chased me out of the house with many words.\",\"suggested_fix\":\"Expulsou-me de casa, dizendo muitas coisas.\" ,\"translation_quote\":\"Expulsou-me de casa com muitas palavras.\"},{\"location\":\"Susanna, paragraph beginning “Nas duas semanas seguintes”\",\"severity\":\"minor\",\"source_quote\":\"I am free in Christ Jesus, not free in men.\",\"suggested_fix\":\"Sou livre em Cristo Jesus, não pela ação dos homens.\",\"translation_quote\":\"Sou livre em Cristo Jesus, não livre nos homens.\"}],\"findings_complete\":true,\"passed\":true,\"score\":97}",
+    "content_bytes": 646,
+    "content_evidence_truncated": false,
+    "content_sha256": "d7c27038cd51b4d5419d9598df9331f7f343275864d2038359d4db08fd3e72d2",
+    "finish_reason": "stop",
+    "model": "gpt-6-luna",
+    "outcome": "structured_response",
+    "provider_failure": null,
+    "usage": {
+      "completion_tokens": 976,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 812,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 5985,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 4882,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 6961
+    }
+  },
+  "review_attempts": 2,
+  "stage": "review2",
+  "translation_attempts": 2
+}

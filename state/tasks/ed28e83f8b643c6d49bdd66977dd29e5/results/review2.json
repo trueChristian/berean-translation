@@ -1,0 +1,38 @@
+{
+  "provenance": {
+    "model": "gpt-6-luna",
+    "request_id": "cb5a45ad-5526-4543-8327-37a9b34cbc98",
+    "response_id": "chatcmpl-EtNJwl6l4GnNzUhYnvF6ZO8ILzf47",
+    "usage": {
+      "completion_tokens": 1110,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 914,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 19316,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 18213,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 20426
+    }
+  },
+  "received_at": "2026-12-10T01:56:26+00:00",
+  "result": {
+    "findings": [
+      {
+        "location": "Akrostikon, list of six lines",
+        "severity": "minor",
+        "source_quote": "“Christ … Expects … Christians … To … Teach … Purity”",
+        "suggested_fix": "Gör den svenska minnesramsan konsekvent: varje understruken bokstav bör motsvara både det svenska ordets begynnelsebokstav och den angivna bibelbokens begynnelsebokstav, eller förklara att bokstäverna bygger på de engelska orden.",
+        "translation_quote": "“Kristus (1 Korintherbrevet) … Förväntar sig (Efesierbrevet) … Att (1 Timotheosbrevet) … Undervisa (Titusbrevet) … Renhet (1 Petrusbrevet)”"
+      }
+    ],
+    "findings_complete": true,
+    "passed": true,
+    "score": 98
+  }
+}

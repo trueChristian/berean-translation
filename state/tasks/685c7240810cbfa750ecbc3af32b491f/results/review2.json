@@ -1,0 +1,52 @@
+{
+  "provenance": {
+    "model": "gpt-6-luna",
+    "request_id": "c9e7d969-26b6-4bb7-90d0-89f2f39143f8",
+    "response_id": "chatcmpl-EtNK5JLfpBejVg3jFZP6s2NiwHNtg",
+    "usage": {
+      "completion_tokens": 313,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 0,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 9991,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 8888,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 10304
+    }
+  },
+  "received_at": "2026-12-10T01:56:04+00:00",
+  "result": {
+    "findings": [
+      {
+        "location": "P1",
+        "severity": "major",
+        "source_quote": "“the beef that would serve hundreds of hosts”",
+        "suggested_fix": "Sostituire «avrebbe sfamato centinaia di ospiti» con «sarebbe servito a centinaia di ospiti» per conservare il senso di “serve” senza affermare che il manzo li avrebbe sfamati.",
+        "translation_quote": "«il manzo che avrebbe sfamato centinaia di ospiti»"
+      },
+      {
+        "location": "P5",
+        "severity": "major",
+        "source_quote": "“Their gathering was a damnation.”",
+        "suggested_fix": "Sostituire «Il loro raduno era una condanna» con «Il loro raduno era una condanna [divina]» o un’espressione italiana che renda il senso di «dannazione».",
+        "translation_quote": "«Il loro raduno era una condanna.»"
+      },
+      {
+        "location": "P24",
+        "severity": "major",
+        "source_quote": "“If ours would also plummet, it might be an indication that it needed to.”",
+        "suggested_fix": "Correggere in «Se anche il nostro dovesse precipitare, potrebbe essere un segno che doveva precipitare», esplicitando che è lo stile di vita a dover crollare.",
+        "translation_quote": "«Se anche il nostro dovesse precipitare, potrebbe essere un segno che era necessario.»"
+      }
+    ],
+    "findings_complete": true,
+    "passed": false,
+    "score": 92
+  }
+}

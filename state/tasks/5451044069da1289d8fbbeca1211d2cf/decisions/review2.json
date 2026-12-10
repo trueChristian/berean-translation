@@ -1,0 +1,21 @@
+{
+  "findings": [
+    {
+      "location": "Note following section 4, paragraph beginning “Note: Hair is a type of covering”",
+      "severity": "major",
+      "source_quote": "“the English makes no distinction between the two.”",
+      "suggested_fix": "Replace “אף שבעברית אין הבחנה ביניהן” with “אף שבאנגלית אין הבחנה ביניהן”.",
+      "translation_quote": "“אף שבעברית אין הבחנה ביניהן”"
+    },
+    {
+      "location": "Section 18, heading and quoted passage from 1 Peter 3:5–6",
+      "severity": "major",
+      "source_quote": "“Without Fear Or Amazement”; “are not afraid with any amazement.”",
+      "suggested_fix": "Render “amazement” as “תדהמה” or “השתאות” in the heading and quotation—for example, “בלי פחד או תדהמה” and “אינכן מפחדות או נדהמות משום דבר”.",
+      "translation_quote": "“בלי פחד או בהלה”; “אינכן מפחדות משום דבר מבהיל”"
+    }
+  ],
+  "outcome": "quality_rejection",
+  "reason": null,
+  "stage": "review2"
+}

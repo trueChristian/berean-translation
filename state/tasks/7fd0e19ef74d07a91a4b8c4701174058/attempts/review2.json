@@ -1,0 +1,32 @@
+{
+  "received_at": "2026-12-10T01:56:09+00:00",
+  "response": {
+    "content": "{\"findings\":[{\"location\":\"Абзац 2, цитата о сочувствии\",\"severity\":\"minor\",\"source_quote\":\"“the tried and tempted one”\",\"suggested_fix\":\"Заменить «испытуемым и искушаемым» на более естественное «тем, кто проходит через испытания и искушения».\",\"translation_quote\":\"«Сочувствие спускается туда, где находится испытуемый и искушаемый»\"},{\"location\":\"Абзац о просьбе ребёнка повторить действие\",\"severity\":\"minor\",\"source_quote\":\"“asking a child to repeat his performance because the first one was incorrect”\",\"suggested_fix\":\"Заменить «повторить своё выступление» на «повторить то, что он сделал», чтобы не подразумевать сценическое выступление.\",\"translation_quote\":\"«прошу ребёнка повторить своё выступление, если в первый раз он сделал всё неправильно»\"}],\"findings_complete\":true,\"passed\":true,\"score\":98}",
+    "content_bytes": 1199,
+    "content_evidence_truncated": false,
+    "content_sha256": "2754a21d126dfdf9ad6281fb4fe15f3b22ba45b3ec337f8d3a4a371a419ddd1b",
+    "finish_reason": "stop",
+    "model": "gpt-6-luna",
+    "outcome": "structured_response",
+    "provider_failure": null,
+    "usage": {
+      "completion_tokens": 843,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 613,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 8180,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 7077,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 9023
+    }
+  },
+  "review_attempts": 2,
+  "stage": "review2",
+  "translation_attempts": 2
+}

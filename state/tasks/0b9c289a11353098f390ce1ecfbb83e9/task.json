@@ -5,7 +5,6 @@
   "autonomous_recovery": false,
   "base_html_sha256": null,
   "base_metadata_sha256": null,
-  "batch": "9d7061e0cfa24266b0d161824177b6a1",
   "campaign": "auto-6d2c6dce4c5f91c1c06dcdf49200bf3063f29e1ff859831c1107407ad24eac27",
   "created_at": "2026-12-04T11:20:39+00:00",
   "events": [
@@ -68,25 +67,40 @@
         },
         "total_tokens": 13281
       }
-    }
-  ],
-  "failure_kind": "structured_response",
-  "findings": [
-    {
-      "location": "HTML, Conclusion, journal entry dated 4 August 1806",
-      "severity": "major",
-      "source_quote": "“I seem determined, if I must perish, to perish at His feet; but perhaps I was deceived.”",
-      "suggested_fix": "Replace with « Je semble déterminé, s’il me faut périr, à périr à ses pieds ; mais peut-être ai-je été trompé. »",
-      "translation_quote": "« Il me semble déterminé, si je dois périr, à périr à ses pieds ; mais peut-être ai-je été trompé. »"
     },
     {
-      "location": "HTML, Conclusion, journal entry dated 4 August 1806",
-      "severity": "major",
-      "source_quote": "“plead earnestly for mercy, not for my own sake, but for His.”",
-      "suggested_fix": "Replace « non pour moi-même, mais pour lui » with « non pour mon propre mérite, mais à cause de lui » (or another clear rendering of pleading for mercy for Jesus’ sake).",
-      "translation_quote": "« implorer avec ferveur sa miséricorde, non pour moi-même, mais pour lui »"
+      "model": "gpt-6-luna",
+      "stage": "review2",
+      "usage": {
+        "completion_tokens": 579,
+        "completion_tokens_details": {
+          "accepted_prediction_tokens": 0,
+          "audio_tokens": 0,
+          "reasoning_tokens": 474,
+          "rejected_prediction_tokens": 0
+        },
+        "prompt_tokens": 9042,
+        "prompt_tokens_details": {
+          "audio_tokens": 0,
+          "cache_write_tokens": 7939,
+          "cached_tokens": 1100
+        },
+        "total_tokens": 9621
+      }
     }
   ],
+  "failure": "Final review failed; a recovery continuation must pass admission",
+  "failure_kind": "quality_rejection",
+  "findings": [
+    {
+      "location": "Conclusion, journal entry dated 4 août 1806",
+      "severity": "major",
+      "source_quote": "“not for my own sake, but for His.”",
+      "suggested_fix": "« non pas pour mon propre intérêt, mais pour le sien. »",
+      "translation_quote": "« non pas pour mon propre mérite, mais pour l’amour de Jésus. »"
+    }
+  ],
+  "finished_at": "2026-12-10T01:55:46+00:00",
   "id": "0b9c289a11353098f390ce1ecfbb83e9",
   "issue_id": "53fc67f3-b7cd-4f33-a6d7-1e506a2154b0",
   "language": "fra",
@@ -175,7 +189,7 @@
     }
   },
   "protected": false,
-  "quality_score": 92,
+  "quality_score": 94,
   "rejection_reason": "Audit the full candidate against the authoritative English and substantiate each finding",
   "review_attempts": 2,
   "review_model": "gpt-6-luna",
@@ -195,7 +209,7 @@
     "total_reserved_usd": 0.09047,
     "version": 1
   },
-  "status": "in_batch",
+  "status": "not_ready",
   "translation_attempts": 2,
   "translation_key": "de8820bb8e998b31a95b8ab4b724edd973e370d7912d2fd5d665d1d0aa6146d1",
   "translation_model_actual": "gpt-6-luna"

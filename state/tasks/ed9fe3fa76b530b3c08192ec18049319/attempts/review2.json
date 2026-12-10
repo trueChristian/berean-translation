@@ -1,0 +1,32 @@
+{
+  "received_at": "2026-12-10T01:56:26+00:00",
+  "response": {
+    "content": "{\"findings\":[{\"location\":\"Paragrafo «UNA SCUOLA IN CASA PER KATE»\",\"severity\":\"major\",\"source_quote\":\"“simply because many French writers were infidels”\",\"suggested_fix\":\"Sostituire «molti scrittori francesi erano infedeli» con «molti scrittori francesi erano miscredenti».\" ,\"translation_quote\":\"“molti scrittori francesi erano infedeli”\"},{\"location\":\"Paragrafo sulla conversione della madre di Kate\",\"severity\":\"major\",\"source_quote\":\"“she believed God for forgiveness through the blood of Jesus Christ”\",\"suggested_fix\":\"Sostituire «lei credette che Dio le avrebbe concesso il perdono attraverso il sangue di Gesù Cristo» con «confidò in Dio per ricevere il perdono attraverso il sangue di Gesù Cristo».\" ,\"translation_quote\":\"“lei credette che Dio le avrebbe concesso il perdono attraverso il sangue di Gesù Cristo”\"}],\"findings_complete\":true,\"passed\":false,\"score\":92}",
+    "content_bytes": 905,
+    "content_evidence_truncated": false,
+    "content_sha256": "01504581dc6417cf868c7a32ffa3225d029d380416d89502415d9b07be8aa0c1",
+    "finish_reason": "stop",
+    "model": "gpt-6-luna",
+    "outcome": "structured_response",
+    "provider_failure": null,
+    "usage": {
+      "completion_tokens": 899,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 658,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 12781,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 11678,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 13680
+    }
+  },
+  "review_attempts": 2,
+  "stage": "review2",
+  "translation_attempts": 2
+}

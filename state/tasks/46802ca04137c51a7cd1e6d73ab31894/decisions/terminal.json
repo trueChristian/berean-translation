@@ -1,0 +1,21 @@
+{
+  "findings": [
+    {
+      "location": "Opening scene, Michael and Margaretha’s conversation",
+      "severity": "major",
+      "source_quote": "“If God is for us, who can be against us?”",
+      "suggested_fix": "“Mungu akiwa upande wetu, ni nani awezaye kuwa kinyume nasi?”",
+      "translation_quote": "“Mungu akiwa upande wetu, ni nani atakayekuwa juu yetu?”"
+    },
+    {
+      "location": "Opening paragraph, sentence 2",
+      "severity": "minor",
+      "source_quote": "Slowly he leaned back",
+      "suggested_fix": "Polepole aliegemea nyuma",
+      "translation_quote": "Taratiibu aliegemea nyuma"
+    }
+  ],
+  "outcome": "not_ready",
+  "reason": "Final review failed; a recovery continuation must pass admission",
+  "stage": "terminal"
+}

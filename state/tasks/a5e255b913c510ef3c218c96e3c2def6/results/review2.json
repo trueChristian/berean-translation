@@ -1,0 +1,38 @@
+{
+  "provenance": {
+    "model": "gpt-6-luna",
+    "request_id": "23438653-edbe-44be-b4d6-a269a4a1aa2c",
+    "response_id": "chatcmpl-EtNKLsNzZASidtKxEYfYByK2YGWRy",
+    "usage": {
+      "completion_tokens": 856,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 679,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 4956,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 3853,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 5812
+    }
+  },
+  "received_at": "2026-12-10T01:56:13+00:00",
+  "result": {
+    "findings": [
+      {
+        "location": "HTML blockquote, first Scripture quotation (Första Timotheosbrevet 4:1–2)",
+        "severity": "major",
+        "source_quote": "“speaking lies in hypocrisy; having their conscience seared with a hot iron”",
+        "suggested_fix": "Replace “förledda av hycklare som talar lögn och har fått sina samveten brännmärkta” with “som talar lögn i hyckleri och har fått sina samveten brännmärkta”.",
+        "translation_quote": "“förledda av hycklare som talar lögn och har fått sina samveten brännmärkta”"
+      }
+    ],
+    "findings_complete": true,
+    "passed": false,
+    "score": 93
+  }
+}

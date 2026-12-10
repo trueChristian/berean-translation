@@ -5,7 +5,6 @@
   "autonomous_recovery": false,
   "base_html_sha256": null,
   "base_metadata_sha256": null,
-  "batch": "9d7061e0cfa24266b0d161824177b6a1",
   "campaign": "auto-6d2c6dce4c5f91c1c06dcdf49200bf3063f29e1ff859831c1107407ad24eac27",
   "created_at": "2026-12-04T11:20:39+00:00",
   "events": [
@@ -68,18 +67,31 @@
         },
         "total_tokens": 7244
       }
+    },
+    {
+      "model": "gpt-6-luna",
+      "stage": "review2",
+      "usage": {
+        "completion_tokens": 544,
+        "completion_tokens_details": {
+          "accepted_prediction_tokens": 0,
+          "audio_tokens": 0,
+          "reasoning_tokens": 513,
+          "rejected_prediction_tokens": 0
+        },
+        "prompt_tokens": 4883,
+        "prompt_tokens_details": {
+          "audio_tokens": 0,
+          "cache_write_tokens": 3780,
+          "cached_tokens": 1100
+        },
+        "total_tokens": 5427
+      }
     }
   ],
   "failure_kind": "structured_response",
-  "findings": [
-    {
-      "location": "Prisoner’s letter, paragraph beginning “God is establishing…”",
-      "severity": "major",
-      "source_quote": "“men in prison can not be fathers and husbands”",
-      "suggested_fix": "Replace “vaders en eggenote” with “vaders en eggenote” is not suitable; use “vaders en eggenote” only if referring to wives. To convey “fathers and husbands,” write: “mans in die tronk nie vaders en eggenote kan wees nie” → “mans in die tronk nie vaders en eggenote kan wees nie” is still incorrect; use “mans in die tronk nie vaders en eggenote (mans) kan wees nie.”",
-      "translation_quote": "“mans in die tronk nie vaders en eggenote kan wees nie”"
-    }
-  ],
+  "findings": [],
+  "finished_at": "2026-12-10T01:56:23+00:00",
   "id": "df521549f888ebdedbfa2ca14f975f92",
   "issue_id": "535e096a-7dbd-4c94-9d0b-76b121c8bed1",
   "language": "afr",
@@ -168,7 +180,7 @@
     }
   },
   "protected": false,
-  "quality_score": 92,
+  "quality_score": 99,
   "rejection_reason": "Audit the full candidate against the authoritative English and substantiate each finding",
   "review_attempts": 2,
   "review_model": "gpt-6-luna",
@@ -188,7 +200,7 @@
     "total_reserved_usd": 0.087664,
     "version": 1
   },
-  "status": "in_batch",
+  "status": "complete",
   "translation_attempts": 2,
   "translation_key": "3d387c69dcc8afbb21ccab49ccee09dcf963f53ed2bd5ae63bfbcc6187e59021",
   "translation_model_actual": "gpt-6-luna"

@@ -1,0 +1,14 @@
+{
+  "findings": [
+    {
+      "location": "HTML, পঞ্চম অনুচ্ছেদ",
+      "severity": "major",
+      "source_quote": "When God made the breach upon Uzzah that he dies before the Lord",
+      "suggested_fix": "«যখন ঈশ্বর উজ্জাকে আঘাত করলেন, ফলে সে প্রভুর সামনে মারা গেল»",
+      "translation_quote": "যখন ঈশ্বর উজ্জাকে আঘাত করলেন এবং সে প্রভুর সামনে মারা গেল"
+    }
+  ],
+  "outcome": "not_ready",
+  "reason": "Final review failed; a recovery continuation must pass admission",
+  "stage": "terminal"
+}

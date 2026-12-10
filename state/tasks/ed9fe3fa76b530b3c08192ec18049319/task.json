@@ -5,7 +5,6 @@
   "autonomous_recovery": false,
   "base_html_sha256": null,
   "base_metadata_sha256": null,
-  "batch": "9d7061e0cfa24266b0d161824177b6a1",
   "campaign": "auto-6d2c6dce4c5f91c1c06dcdf49200bf3063f29e1ff859831c1107407ad24eac27",
   "created_at": "2026-12-04T11:20:39+00:00",
   "events": [
@@ -68,18 +67,47 @@
         },
         "total_tokens": 19025
       }
+    },
+    {
+      "model": "gpt-6-luna",
+      "stage": "review2",
+      "usage": {
+        "completion_tokens": 899,
+        "completion_tokens_details": {
+          "accepted_prediction_tokens": 0,
+          "audio_tokens": 0,
+          "reasoning_tokens": 658,
+          "rejected_prediction_tokens": 0
+        },
+        "prompt_tokens": 12781,
+        "prompt_tokens_details": {
+          "audio_tokens": 0,
+          "cache_write_tokens": 11678,
+          "cached_tokens": 1100
+        },
+        "total_tokens": 13680
+      }
     }
   ],
-  "failure_kind": "structured_response",
+  "failure": "Final review failed; a recovery continuation must pass admission",
+  "failure_kind": "quality_rejection",
   "findings": [
     {
-      "location": "HTML, opening paragraph",
+      "location": "Paragrafo «UNA SCUOLA IN CASA PER KATE»",
       "severity": "major",
-      "source_quote": "Pure, chaste, virgin daughters of Zion",
-      "suggested_fix": "Replace «caste» with «caste»: «Pure, caste, vergini» should read «Pure, caste, vergini»?",
-      "translation_quote": "Pure, caste, vergini figlie di Sion: questo è l’obiettivo..."
+      "source_quote": "“simply because many French writers were infidels”",
+      "suggested_fix": "Sostituire «molti scrittori francesi erano infedeli» con «molti scrittori francesi erano miscredenti».",
+      "translation_quote": "“molti scrittori francesi erano infedeli”"
+    },
+    {
+      "location": "Paragrafo sulla conversione della madre di Kate",
+      "severity": "major",
+      "source_quote": "“she believed God for forgiveness through the blood of Jesus Christ”",
+      "suggested_fix": "Sostituire «lei credette che Dio le avrebbe concesso il perdono attraverso il sangue di Gesù Cristo» con «confidò in Dio per ricevere il perdono attraverso il sangue di Gesù Cristo».",
+      "translation_quote": "“lei credette che Dio le avrebbe concesso il perdono attraverso il sangue di Gesù Cristo”"
     }
   ],
+  "finished_at": "2026-12-10T01:56:27+00:00",
   "id": "ed9fe3fa76b530b3c08192ec18049319",
   "issue_id": "53fc67f3-b7cd-4f33-a6d7-1e506a2154b0",
   "language": "ita",
@@ -168,7 +196,7 @@
     }
   },
   "protected": false,
-  "quality_score": 91,
+  "quality_score": 92,
   "rejection_reason": "Audit the full candidate against the authoritative English and substantiate each finding",
   "review_attempts": 2,
   "review_model": "gpt-6-luna",
@@ -188,7 +216,7 @@
     "total_reserved_usd": 0.128975,
     "version": 1
   },
-  "status": "in_batch",
+  "status": "not_ready",
   "translation_attempts": 2,
   "translation_key": "37608222675fb0070ab3cf75d435aef281b0407e860763eeab7d13661daa2597",
   "translation_model_actual": "gpt-6-luna"

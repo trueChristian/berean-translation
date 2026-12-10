@@ -1,0 +1,21 @@
+{
+  "findings": [
+    {
+      "location": "Paragrafo «UNA SCUOLA IN CASA PER KATE»",
+      "severity": "major",
+      "source_quote": "“simply because many French writers were infidels”",
+      "suggested_fix": "Sostituire «molti scrittori francesi erano infedeli» con «molti scrittori francesi erano miscredenti».",
+      "translation_quote": "“molti scrittori francesi erano infedeli”"
+    },
+    {
+      "location": "Paragrafo sulla conversione della madre di Kate",
+      "severity": "major",
+      "source_quote": "“she believed God for forgiveness through the blood of Jesus Christ”",
+      "suggested_fix": "Sostituire «lei credette che Dio le avrebbe concesso il perdono attraverso il sangue di Gesù Cristo» con «confidò in Dio per ricevere il perdono attraverso il sangue di Gesù Cristo».",
+      "translation_quote": "“lei credette che Dio le avrebbe concesso il perdono attraverso il sangue di Gesù Cristo”"
+    }
+  ],
+  "outcome": "quality_rejection",
+  "reason": null,
+  "stage": "review2"
+}

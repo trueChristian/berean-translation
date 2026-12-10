@@ -5,7 +5,6 @@
   "autonomous_recovery": false,
   "base_html_sha256": null,
   "base_metadata_sha256": null,
-  "batch": "9d7061e0cfa24266b0d161824177b6a1",
   "campaign": "auto-6d2c6dce4c5f91c1c06dcdf49200bf3063f29e1ff859831c1107407ad24eac27",
   "created_at": "2026-12-04T11:20:39+00:00",
   "events": [
@@ -68,18 +67,39 @@
         },
         "total_tokens": 7332
       }
+    },
+    {
+      "model": "gpt-6-luna",
+      "stage": "review2",
+      "usage": {
+        "completion_tokens": 834,
+        "completion_tokens_details": {
+          "accepted_prediction_tokens": 0,
+          "audio_tokens": 0,
+          "reasoning_tokens": 723,
+          "rejected_prediction_tokens": 0
+        },
+        "prompt_tokens": 5132,
+        "prompt_tokens_details": {
+          "audio_tokens": 0,
+          "cache_write_tokens": 4029,
+          "cached_tokens": 1100
+        },
+        "total_tokens": 5966
+      }
     }
   ],
   "failure_kind": "structured_response",
   "findings": [
     {
-      "location": "Paragraph beginning “An official statement put out by the Congress”",
-      "severity": "major",
+      "location": "Paragraph beginning “'n Amptelike verklaring”",
+      "severity": "minor",
       "source_quote": "“No one religion can irradiate another,” it said",
-      "suggested_fix": "“Geen godsdiens kan 'n ander bestraal nie,” lui dit",
-      "translation_quote": "“Geen godsdiens kan 'n ander uitwis nie,” lui dit"
+      "suggested_fix": "“Geen godsdiens kan 'n ander verlig nie,” lui dit",
+      "translation_quote": "“Geen godsdiens kan 'n ander bestraal nie,” lui dit"
     }
   ],
+  "finished_at": "2026-12-10T01:56:23+00:00",
   "id": "de6cd9269b2c145b622ef43bff9ae5cb",
   "issue_id": "535e096a-7dbd-4c94-9d0b-76b121c8bed1",
   "language": "afr",
@@ -168,7 +188,7 @@
     }
   },
   "protected": false,
-  "quality_score": 94,
+  "quality_score": 98,
   "rejection_reason": "Audit the full candidate against the authoritative English and substantiate each finding",
   "review_attempts": 2,
   "review_model": "gpt-6-luna",
@@ -188,7 +208,7 @@
     "total_reserved_usd": 0.087875,
     "version": 1
   },
-  "status": "in_batch",
+  "status": "complete",
   "translation_attempts": 2,
   "translation_key": "37b9c22f46057fe25e85e839f9119f9e080a8e42c2b510deeffd7bae7528afe2",
   "translation_model_actual": "gpt-6-luna"

@@ -1,0 +1,14 @@
+{
+  "findings": [
+    {
+      "location": "Paragraphe sur la sécheresse et la prière pour la pluie",
+      "severity": "major",
+      "source_quote": "« Elisha was a man of like-passion »",
+      "suggested_fix": "Remplacer « Élie » par « Élisée » pour préserver l’identité du personnage nommé dans le texte source : « Elle nous dit qu’Élisée était un homme de la même nature que nous… »",
+      "translation_quote": "« Elle nous dit qu’Élie était un homme de la même nature que nous »"
+    }
+  ],
+  "outcome": "not_ready",
+  "reason": "Final review failed; a recovery continuation must pass admission",
+  "stage": "terminal"
+}

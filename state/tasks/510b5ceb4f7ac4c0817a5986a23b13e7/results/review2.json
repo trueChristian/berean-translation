@@ -1,0 +1,38 @@
+{
+  "provenance": {
+    "model": "gpt-6-luna",
+    "request_id": "e327d2b0-fb89-4d40-a7f2-1d276267fc65",
+    "response_id": "chatcmpl-EtNKKWeYPrBv0igp835hoPU1Ae8L9",
+    "usage": {
+      "completion_tokens": 593,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 497,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 2607,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 1504,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 3200
+    }
+  },
+  "received_at": "2026-12-10T01:55:57+00:00",
+  "result": {
+    "findings": [
+      {
+        "location": "Poem, stanza 9",
+        "severity": "minor",
+        "source_quote": "“When you are making plans.”",
+        "suggested_fix": "Replace “Unapopanga mipango” with “Unapopanga” to avoid the redundant phrasing.",
+        "translation_quote": "“Unapopanga mipango.”"
+      }
+    ],
+    "findings_complete": true,
+    "passed": true,
+    "score": 98
+  }
+}

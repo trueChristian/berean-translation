@@ -1,0 +1,14 @@
+{
+  "findings": [
+    {
+      "location": "Poem, second stanza, third line",
+      "severity": "major",
+      "source_quote": "Leaned me against the tree to die",
+      "suggested_fix": "Encostei-me à árvore para morrer, e, dilacerado",
+      "translation_quote": "Encostaram-me à árvore para morrer, e, dilacerado"
+    }
+  ],
+  "outcome": "not_ready",
+  "reason": "Final review failed; a recovery continuation must pass admission",
+  "stage": "terminal"
+}

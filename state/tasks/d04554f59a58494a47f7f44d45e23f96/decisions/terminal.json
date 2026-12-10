@@ -1,0 +1,14 @@
+{
+  "findings": [
+    {
+      "location": "Financial report table, disbursements row “Mailing & Office Supplies”",
+      "severity": "major",
+      "source_quote": "Mailing & Office Supplies",
+      "suggested_fix": "<td>אספקה למשלוח ולמשרד</td>",
+      "translation_quote": "ציוד למשלוח ולמשרד"
+    }
+  ],
+  "outcome": "not_ready",
+  "reason": "Final review failed; a recovery continuation must pass admission",
+  "stage": "terminal"
+}

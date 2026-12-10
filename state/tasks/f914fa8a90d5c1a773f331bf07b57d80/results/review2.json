@@ -1,0 +1,38 @@
+{
+  "provenance": {
+    "model": "gpt-6-luna",
+    "request_id": "7d5b6bb7-f2c3-4ec3-ad79-81de3cbe47e9",
+    "response_id": "chatcmpl-EtNJogkLVkw8OKsNhDlBtPDBWX4WB",
+    "usage": {
+      "completion_tokens": 609,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 512,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 1742,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 639,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 2351
+    }
+  },
+  "received_at": "2026-12-10T01:56:28+00:00",
+  "result": {
+    "findings": [
+      {
+        "location": "Poem, second stanza, third line",
+        "severity": "major",
+        "source_quote": "Leaned me against the tree to die",
+        "suggested_fix": "Encostei-me à árvore para morrer, e, dilacerado",
+        "translation_quote": "Encostaram-me à árvore para morrer, e, dilacerado"
+      }
+    ],
+    "findings_complete": true,
+    "passed": false,
+    "score": 92
+  }
+}

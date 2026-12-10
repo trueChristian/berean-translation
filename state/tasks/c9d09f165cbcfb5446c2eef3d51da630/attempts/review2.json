@@ -1,0 +1,32 @@
+{
+  "received_at": "2026-12-10T01:56:20+00:00",
+  "response": {
+    "content": "{\"findings\":[{\"location\":\"Article body, paragraph introducing the farewell letter\",\"severity\":\"major\",\"source_quote\":\"“clear and yet as unnecessarily offensive as possible”\",\"suggested_fix\":\"Change «lo menos ofensiva posible» to «lo más innecesariamente ofensiva posible» to preserve the printed meaning.\",\"translation_quote\":\"«clara y, sin embargo, lo menos ofensiva posible»\"},{\"location\":\"Trial transcript, paragraph beginning «Cuando los jueces regresaron a la sala»\",\"severity\":\"major\",\"source_quote\":\"“after he has been brought outside the gate, he shall be pinched five times in the same manner.”\",\"suggested_fix\":\"Replace «lo torturará del mismo modo cinco veces» with «lo pinzará cinco veces del mismo modo» so the specified punishment with tongs is retained.\",\"translation_quote\":\"«después de llevarlo fuera de la puerta, lo torturará del mismo modo cinco veces»\"}],\"findings_complete\":true,\"passed\":false,\"score\":91}",
+    "content_bytes": 954,
+    "content_evidence_truncated": false,
+    "content_sha256": "36fc06ebcbbf70714e9fccce22f8c7922cb7beba49044bd0d5721c6d51c140ba",
+    "finish_reason": "stop",
+    "model": "gpt-6-luna",
+    "outcome": "structured_response",
+    "provider_failure": null,
+    "usage": {
+      "completion_tokens": 717,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 496,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 19741,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 18638,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 20458
+    }
+  },
+  "review_attempts": 1,
+  "stage": "review2",
+  "translation_attempts": 2
+}

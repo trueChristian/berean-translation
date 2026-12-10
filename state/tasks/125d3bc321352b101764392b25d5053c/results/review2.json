@@ -1,0 +1,38 @@
+{
+  "provenance": {
+    "model": "gpt-6-luna",
+    "request_id": "7ed94bdc-488a-4822-9201-c2374fdf51c3",
+    "response_id": "chatcmpl-EtNKCwBZ8C59dBTF591Zjmzdg9KzE",
+    "usage": {
+      "completion_tokens": 577,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 500,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 3699,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 2596,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 4276
+    }
+  },
+  "received_at": "2026-12-10T01:55:47+00:00",
+  "result": {
+    "findings": [
+      {
+        "location": "First paragraph",
+        "severity": "minor",
+        "source_quote": "His own preface best describes",
+        "suggested_fix": "Zijn eigen voorwoord beschrijft het best",
+        "translation_quote": "Zijn eigen voorwoord beschrijft"
+      }
+    ],
+    "findings_complete": true,
+    "passed": true,
+    "score": 99
+  }
+}

@@ -1,0 +1,14 @@
+{
+  "findings": [
+    {
+      "location": "Final prayer paragraph",
+      "severity": "major",
+      "source_quote": "“a realization of the active hunger for Christ felt by many”",
+      "suggested_fix": "Remplacer « la faim ardente du Christ ressentie par beaucoup » par « la faim ardente de Christ ressentie par beaucoup » (ou « le désir ardent de Christ que ressentent beaucoup de gens »).",
+      "translation_quote": "« la prise de conscience de la faim ardente du Christ ressentie par beaucoup »"
+    }
+  ],
+  "outcome": "quality_rejection",
+  "reason": null,
+  "stage": "review2"
+}

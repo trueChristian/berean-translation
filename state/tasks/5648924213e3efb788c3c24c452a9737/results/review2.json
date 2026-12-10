@@ -1,0 +1,38 @@
+{
+  "provenance": {
+    "model": "gpt-6-luna",
+    "request_id": "9f259413-6002-921d-9c9d-a33625808c53",
+    "response_id": "chatcmpl-EtNK8mQiWYKm7Pk1qOf3rc7AksI1v",
+    "usage": {
+      "completion_tokens": 757,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 656,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 9715,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 8612,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 10472
+    }
+  },
+  "received_at": "2026-12-10T01:55:59+00:00",
+  "result": {
+    "findings": [
+      {
+        "location": "Poem, line 3",
+        "severity": "minor",
+        "source_quote": "I want to be a pleasing child,",
+        "suggested_fix": "میں ایسا بچہ بننا چاہتا ہوں جو خدا کو پسند آئے،",
+        "translation_quote": "میں ایک فرمانبردار بچہ بننا چاہتا ہوں،"
+      }
+    ],
+    "findings_complete": true,
+    "passed": true,
+    "score": 98
+  }
+}

@@ -5,7 +5,6 @@
   "autonomous_recovery": false,
   "base_html_sha256": null,
   "base_metadata_sha256": null,
-  "batch": "9d7061e0cfa24266b0d161824177b6a1",
   "campaign": "auto-6d2c6dce4c5f91c1c06dcdf49200bf3063f29e1ff859831c1107407ad24eac27",
   "created_at": "2026-12-04T11:20:39+00:00",
   "events": [
@@ -68,18 +67,46 @@
         },
         "total_tokens": 18402
       }
+    },
+    {
+      "model": "gpt-6-luna",
+      "stage": "review2",
+      "usage": {
+        "completion_tokens": 987,
+        "completion_tokens_details": {
+          "accepted_prediction_tokens": 0,
+          "audio_tokens": 0,
+          "reasoning_tokens": 730,
+          "rejected_prediction_tokens": 0
+        },
+        "prompt_tokens": 12055,
+        "prompt_tokens_details": {
+          "audio_tokens": 0,
+          "cache_write_tokens": 10952,
+          "cached_tokens": 1100
+        },
+        "total_tokens": 13042
+      }
     }
   ],
   "failure_kind": "structured_response",
   "findings": [
     {
-      "location": "अनुच्छेद 9, यूनानियों के फिलिप्पुस के पास आने का वर्णन",
-      "severity": "major",
-      "source_quote": "“The Greeks came looking for him, with a view of asking the all-important question.”",
-      "suggested_fix": "“यूनानी उसे खोजते हुए आए, ताकि वे उससे वह अत्यंत महत्वपूर्ण प्रश्न पूछ सकें।”",
-      "translation_quote": "“यूनानी उसे खोजते हुए आए, ताकि वह उनसे वह अत्यंत महत्वपूर्ण प्रश्न पूछें।”"
+      "location": "पैराग्राफ 4",
+      "severity": "minor",
+      "source_quote": "Have I been with the Savior long enough",
+      "suggested_fix": "क्या मैंने उद्धारकर्ता के साथ इतना समय बिताया है और उसे इतनी निकटता से जाना है कि उसके हृदय की धड़कन का थोड़ा-सा अंश भी मेरे हृदय में हो?",
+      "translation_quote": "क्या मैं उद्धारकर्ता के साथ इतना समय बिताया हूँ और उसे इतनी निकटता से जाना है"
+    },
+    {
+      "location": "पैराग्राफ 4, 6 और 7",
+      "severity": "minor",
+      "source_quote": "Has the Spirit of God broken through in my life",
+      "suggested_fix": "संबंधित स्थानों पर “परमेश्वर के आत्मा” / “अपने आत्मा” के बजाय व्याकरणसम्मत रूप “परमेश्वर की आत्मा” / “अपनी आत्मा” करें।",
+      "translation_quote": "क्या परमेश्वर के आत्मा ने मेरे जीवन में; परमेश्वर के आत्मा को; अकेले अपने आत्मा के द्वारा"
     }
   ],
+  "finished_at": "2026-12-10T01:56:04+00:00",
   "id": "6845ab2b8cc52fbf07916b73c60bfb91",
   "issue_id": "535e096a-7dbd-4c94-9d0b-76b121c8bed1",
   "language": "hin",
@@ -168,7 +195,7 @@
     }
   },
   "protected": false,
-  "quality_score": 94,
+  "quality_score": 97,
   "rejection_reason": "Audit the full candidate against the authoritative English and substantiate each finding",
   "review_attempts": 2,
   "review_model": "gpt-6-luna",
@@ -188,7 +215,7 @@
     "total_reserved_usd": 0.092135,
     "version": 1
   },
-  "status": "in_batch",
+  "status": "complete",
   "translation_attempts": 2,
   "translation_key": "0e69d748b49211cbf22edf93e2cd7b29e381a4cdddc9f324e0a9934d2e036c8a",
   "translation_model_actual": "gpt-6-luna"

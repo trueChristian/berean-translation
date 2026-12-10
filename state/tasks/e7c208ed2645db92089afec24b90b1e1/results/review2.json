@@ -1,0 +1,38 @@
+{
+  "provenance": {
+    "model": "gpt-6-luna",
+    "request_id": "17ee7676-0200-4a38-b2af-fdd31e66f785",
+    "response_id": "chatcmpl-EtNKGv8vXgZbjzNhpAvAm9fGSa37n",
+    "usage": {
+      "completion_tokens": 718,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 512,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 8979,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 7876,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 9697
+    }
+  },
+  "received_at": "2026-12-10T01:56:25+00:00",
+  "result": {
+    "findings": [
+      {
+        "location": "Überschrift „Die Schwierigkeit der Verdammnis“ und Absatz „Die Schwierigkeit der Verdammnis“",
+        "severity": "major",
+        "source_quote": "“The Difficulty of Condemnation”; “under increasing oppression and condemnation”; “Satanic condemnation is always vague”",
+        "suggested_fix": "Die Überschrift und die entsprechenden Stellen im Absatz sollten „Anklage“ bzw. „Anklage Satans“ verwenden, etwa: „Die Schwierigkeit der Anklage“ und „Satans Anklage ist immer vage“. „Verdammnis“ bezeichnet im Deutschen eher damnation/ewige Verdammnis und verändert hier den Sinn.",
+        "translation_quote": "„Die Schwierigkeit der Verdammnis“; „unter wachsender Bedrückung und Verdammnis“; „Satans Verdammnis ist immer vage“"
+      }
+    ],
+    "findings_complete": true,
+    "passed": false,
+    "score": 92
+  }
+}

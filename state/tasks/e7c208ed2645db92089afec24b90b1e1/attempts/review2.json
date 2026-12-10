@@ -1,0 +1,32 @@
+{
+  "received_at": "2026-12-10T01:56:25+00:00",
+  "response": {
+    "content": "{\"findings\":[{\"location\":\"Überschrift „Die Schwierigkeit der Verdammnis“ und Absatz „Die Schwierigkeit der Verdammnis“\",\"severity\":\"major\",\"source_quote\":\"“The Difficulty of Condemnation”; “under increasing oppression and condemnation”; “Satanic condemnation is always vague”\",\"suggested_fix\":\"Die Überschrift und die entsprechenden Stellen im Absatz sollten „Anklage“ bzw. „Anklage Satans“ verwenden, etwa: „Die Schwierigkeit der Anklage“ und „Satans Anklage ist immer vage“. „Verdammnis“ bezeichnet im Deutschen eher damnation/ewige Verdammnis und verändert hier den Sinn.\",\"translation_quote\":\"„Die Schwierigkeit der Verdammnis“; „unter wachsender Bedrückung und Verdammnis“; „Satans Verdammnis ist immer vage“\"}],\"findings_complete\":true,\"passed\":false,\"score\":92}",
+    "content_bytes": 824,
+    "content_evidence_truncated": false,
+    "content_sha256": "02d144c0e56867bda2a864f55dbe8c655d5b38f8c1e904aea2a7a6773fc01977",
+    "finish_reason": "stop",
+    "model": "gpt-6-luna",
+    "outcome": "structured_response",
+    "provider_failure": null,
+    "usage": {
+      "completion_tokens": 718,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 512,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 8979,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 7876,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 9697
+    }
+  },
+  "review_attempts": 2,
+  "stage": "review2",
+  "translation_attempts": 2
+}

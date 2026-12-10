@@ -1,0 +1,32 @@
+{
+  "received_at": "2026-12-10T01:56:21+00:00",
+  "response": {
+    "content": "{\"findings\":[{\"location\":\"কেটের মা, মিস মিলওয়ার্ডের অসুস্থতার পরের অনুচ্ছেদ\",\"severity\":\"minor\",\"source_quote\":\"Through this emotional and physical tragedy, she came under deep conviction of sin.\",\"suggested_fix\":\"এই মানসিক ও শারীরিক বিপর্যয়ের মধ্য দিয়ে তিনি পাপ সম্পর্কে গভীরভাবে দোষী সাব্যস্ত বোধ করলেন।\",\"translation_quote\":\"এই মানসিক ও শারীরিক বিপর্যয়ের মধ্য দিয়ে তিনি পাপ সম্পর্কে গভীর অনুশোচনায় আক্রান্ত হলেন।\"}],\"findings_complete\":true,\"passed\":true,\"score\":97}",
+    "content_bytes": 873,
+    "content_evidence_truncated": false,
+    "content_sha256": "25223ab3f556ddb3a8ede9a699c128a65b387f5e29b557a08fb16e44b3798ca9",
+    "finish_reason": "stop",
+    "model": "gpt-6-luna",
+    "outcome": "structured_response",
+    "provider_failure": null,
+    "usage": {
+      "completion_tokens": 1055,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 896,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 13883,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 12780,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 14938
+    }
+  },
+  "review_attempts": 2,
+  "stage": "review2",
+  "translation_attempts": 2
+}

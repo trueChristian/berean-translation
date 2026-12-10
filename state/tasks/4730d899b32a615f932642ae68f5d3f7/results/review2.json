@@ -1,0 +1,45 @@
+{
+  "provenance": {
+    "model": "gpt-6-luna",
+    "request_id": "e3d1deaf-45d4-48a7-9ff3-fca1c455a1b1",
+    "response_id": "chatcmpl-EtNJhWIjSpI3zifGuBO5vAVfs5lQn",
+    "usage": {
+      "completion_tokens": 972,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 774,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 9173,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 8070,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 10145
+    }
+  },
+  "received_at": "2026-12-10T01:55:56+00:00",
+  "result": {
+    "findings": [
+      {
+        "location": "Heading: The Difficulty of Condemnation",
+        "severity": "minor",
+        "source_quote": "The Difficulty of Condemnation",
+        "suggested_fix": "<h2>Svårigheten med fördömelse</h2>",
+        "translation_quote": "<h2>Förkastelsens svårighet</h2>"
+      },
+      {
+        "location": "The Difficulty of Feelings, quoted sentence",
+        "severity": "minor",
+        "source_quote": "“Ask, and if your feelings are right, it shall be given unto you.”",
+        "suggested_fix": "Ändra inledningen till: ”Be om det, så ska det ges åt dig, om dina känslor är de rätta.”",
+        "translation_quote": "”Be, och om dina känslor är de rätta ska det ges åt dig.”"
+      }
+    ],
+    "findings_complete": true,
+    "passed": true,
+    "score": 98
+  }
+}

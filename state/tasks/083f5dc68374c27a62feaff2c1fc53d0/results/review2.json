@@ -1,0 +1,38 @@
+{
+  "provenance": {
+    "model": "gpt-6-luna",
+    "request_id": "47225306-72d9-4673-b20a-550e57abdf53",
+    "response_id": "chatcmpl-EtNJu0N28ETKM6ypHEvD84xm5nevB",
+    "usage": {
+      "completion_tokens": 698,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 589,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 3630,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 2527,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 4328
+    }
+  },
+  "received_at": "2026-12-10T01:55:45+00:00",
+  "result": {
+    "findings": [
+      {
+        "location": "HTML, final paragraph, Daniel 12:3 quotation",
+        "severity": "major",
+        "source_quote": "“they that turn many to righteousness”",
+        "suggested_fix": "Vervang ‘zij die velen rechtvaardig maken’ door ‘zij die velen tot gerechtigheid brengen’.",
+        "translation_quote": "‘zij die velen rechtvaardig maken’"
+      }
+    ],
+    "findings_complete": true,
+    "passed": false,
+    "score": 93
+  }
+}

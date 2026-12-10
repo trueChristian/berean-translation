@@ -1,0 +1,28 @@
+{
+  "findings": [
+    {
+      "location": "HTML paragraph 4",
+      "severity": "minor",
+      "source_quote": "We were challenged by some tapes to shelter our children. ... I had received the call to shelter my children",
+      "suggested_fix": "Use a Bengali expression meaning “protect/keep our children safe,” rather than “hide them away”; for example, replace “আড়ালে-আবডালে আগলে রাখার” and “সন্তানদের আড়ালে-আবডালে রাখার” with “সন্তানদের সুরক্ষিত রাখার”.",
+      "translation_quote": "আমাদের সন্তানদের আড়ালে-আবডালে আগলে রাখার পরামর্শ দেওয়া হয়েছিল। ... সন্তানদের আড়ালে-আবডালে রাখার আহ্বান পেয়ে"
+    },
+    {
+      "location": "HTML paragraph 8",
+      "severity": "minor",
+      "source_quote": "the leggings or heavy tights in winter would keep their legs warm and covered",
+      "suggested_fix": "Replace “মোটা আঁটসাঁট পায়জামা” with “মোটা আঁটসাঁট স্টকিংস” or another Bengali term for heavy tights.",
+      "translation_quote": "শীতকালে লেগিংস বা মোটা আঁটসাঁট পায়জামা তাদের পা গরম ও ঢাকা রাখবে।"
+    },
+    {
+      "location": "HTML paragraph 7",
+      "severity": "minor",
+      "source_quote": "it could arouse thoughts and temptations",
+      "suggested_fix": "Correct “প্রলোভনা” to “প্রলোভন”.",
+      "translation_quote": "এতে চিন্তা ও প্রলোভনা জেগে উঠতে পারে"
+    }
+  ],
+  "outcome": "quality_pass",
+  "reason": null,
+  "stage": "review2"
+}

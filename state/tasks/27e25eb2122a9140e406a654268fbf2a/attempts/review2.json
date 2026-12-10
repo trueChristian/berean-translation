@@ -1,0 +1,32 @@
+{
+  "received_at": "2026-12-10T01:55:51+00:00",
+  "response": {
+    "content": "{\"findings\":[{\"location\":\"HTML, poem, stanza 2, line 1\",\"severity\":\"major\",\"source_quote\":\"The books you read, the things you buy,\",\"suggested_fix\":\"Книги, что читаешь ты, и вещи, что покупаешь…\",\"translation_quote\":\"Книги, что читаешь ты,\"}],\"findings_complete\":true,\"passed\":false,\"score\":94}",
+    "content_bytes": 347,
+    "content_evidence_truncated": false,
+    "content_sha256": "2639996dba95146969b6b281de7f5a45c8c7aa98ca9ddf472cc01c104480d5a2",
+    "finish_reason": "stop",
+    "model": "gpt-6-luna",
+    "outcome": "structured_response",
+    "provider_failure": null,
+    "usage": {
+      "completion_tokens": 695,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 589,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 2550,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 1447,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 3245
+    }
+  },
+  "review_attempts": 2,
+  "stage": "review2",
+  "translation_attempts": 2
+}

@@ -1,0 +1,21 @@
+{
+  "findings": [
+    {
+      "location": "BABA YA KATE, paragraph 1",
+      "severity": "major",
+      "source_quote": "“eventually he gave up preaching altogether and then even his profession of religion.”",
+      "suggested_fix": "“hatimaye aliacha kabisa kuhubiri, kisha akaacha hata kujidai kuwa mtu wa dini.”",
+      "translation_quote": "“hatimaye aliacha kabisa kuhubiri, kisha hata akauacha utambulisho wake wa kidini.”"
+    },
+    {
+      "location": "MAMA YA KATE, paragraph 3",
+      "severity": "minor",
+      "source_quote": "“Through this emotional and physical tragedy, she came under deep conviction of sin.”",
+      "suggested_fix": "“Kupitia msiba huu wa kihisia na kimwili, aliguswa sana na hatia ya dhambi.”",
+      "translation_quote": "“Kupitia msiba huu wa kihisia na kimwili, alishawishiwa sana kuhusu dhambi.”"
+    }
+  ],
+  "outcome": "not_ready",
+  "reason": "Final review failed; a recovery continuation must pass admission",
+  "stage": "terminal"
+}

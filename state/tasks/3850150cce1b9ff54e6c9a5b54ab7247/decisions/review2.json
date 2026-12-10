@@ -1,0 +1,14 @@
+{
+  "findings": [
+    {
+      "location": "Paragraphe commençant par « Monseigneur Guerra a fait remarquer… »",
+      "severity": "major",
+      "source_quote": "“Therefore we must assume that it was the will of the Blessed Virgin Mary that this comes about this way.”",
+      "suggested_fix": "« Nous devons donc supposer que telle était la volonté de la Bienheureuse Vierge Marie que les choses se passent ainsi. »",
+      "translation_quote": "« Nous devons donc supposer que telle était la volonté de la Bienheureuse Vierge Marie. »"
+    }
+  ],
+  "outcome": "quality_rejection",
+  "reason": null,
+  "stage": "review2"
+}

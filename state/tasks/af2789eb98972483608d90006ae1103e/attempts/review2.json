@@ -1,0 +1,32 @@
+{
+  "received_at": "2026-12-10T01:56:15+00:00",
+  "response": {
+    "content": "{\"findings\":[{\"location\":\"HTML, poem stanza beginning „Kinder sind sie“\",\"severity\":\"minor\",\"source_quote\":\"This one a pastor, that one an evangelist, another a missionary.\",\"suggested_fix\":\"Einer Pastor, der andere Evangelist, ein weiterer Missionar.\",\"translation_quote\":\"Dieser ein Pastor, jener ein Evangelist, ein anderer ein Missionar.\"},{\"location\":\"HTML, same stanza\",\"severity\":\"minor\",\"source_quote\":\"Godly fathers, Godly mothers leading families in heaven-filled homes\",\"suggested_fix\":\"Gottesfürchtige Väter, gottesfürchtige Mütter, die Familien in vom Himmel erfüllten Häusern führen,\",\"translation_quote\":\"Gottesfürchtige Väter, gottesfürchtige Mütter, die Familien in von Himmel erfüllten Häusern führen,\"}],\"findings_complete\":true,\"passed\":true,\"score\":97}",
+    "content_bytes": 791,
+    "content_evidence_truncated": false,
+    "content_sha256": "f8e4bba25f9a5a67450ac5529026eb5e0e6909658966c896f87bf88f7dbb6fe4",
+    "finish_reason": "stop",
+    "model": "gpt-6-luna",
+    "outcome": "structured_response",
+    "provider_failure": null,
+    "usage": {
+      "completion_tokens": 799,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 595,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 2859,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 1756,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 3658
+    }
+  },
+  "review_attempts": 2,
+  "stage": "review2",
+  "translation_attempts": 2
+}

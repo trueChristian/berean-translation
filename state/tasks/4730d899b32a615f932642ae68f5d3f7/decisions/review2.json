@@ -1,0 +1,21 @@
+{
+  "findings": [
+    {
+      "location": "Heading: The Difficulty of Condemnation",
+      "severity": "minor",
+      "source_quote": "The Difficulty of Condemnation",
+      "suggested_fix": "<h2>Svårigheten med fördömelse</h2>",
+      "translation_quote": "<h2>Förkastelsens svårighet</h2>"
+    },
+    {
+      "location": "The Difficulty of Feelings, quoted sentence",
+      "severity": "minor",
+      "source_quote": "“Ask, and if your feelings are right, it shall be given unto you.”",
+      "suggested_fix": "Ändra inledningen till: ”Be om det, så ska det ges åt dig, om dina känslor är de rätta.”",
+      "translation_quote": "”Be, och om dina känslor är de rätta ska det ges åt dig.”"
+    }
+  ],
+  "outcome": "quality_pass",
+  "reason": null,
+  "stage": "review2"
+}

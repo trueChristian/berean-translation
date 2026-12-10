@@ -1,0 +1,21 @@
+{
+  "findings": [
+    {
+      "location": "Section “Αυτοκυριαρχία” and section “Κατανοώντας τον πατέρα”",
+      "severity": "minor",
+      "source_quote": "“Proverbs 25:28 says” and “Proverbs 25:3 says”",
+      "suggested_fix": "Use the conventional Greek book name with correct article in both places: «Οι Παροιμίες 25:28 λένε» and «Οι Παροιμίες 25:3 λένε».",
+      "translation_quote": "«Το Παροιμίες 25:28 λέει» and «Το Παροιμίες 25:3 λέει»"
+    },
+    {
+      "location": "Section “Κατανοώντας τον πατέρα”",
+      "severity": "minor",
+      "source_quote": "“He is seeing a bigger picture than the child”",
+      "suggested_fix": "«Βλέπει μια ευρύτερη εικόνα από το παιδί»",
+      "translation_quote": "«Βλέπει τη συνολική εικόνα καλύτερα από το παιδί»"
+    }
+  ],
+  "outcome": "quality_pass",
+  "reason": null,
+  "stage": "review2"
+}

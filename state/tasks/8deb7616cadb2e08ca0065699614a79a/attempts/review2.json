@@ -1,0 +1,32 @@
+{
+  "received_at": "2026-12-10T01:56:10+00:00",
+  "response": {
+    "content": "{\"findings\":[{\"location\":\"Article body, Sam paragraph beginning “Queste dolorose esperienze…”\",\"severity\":\"minor\",\"source_quote\":\"We prayed the prayer of faith and believed God for the results.\",\"suggested_fix\":\"Pregammo con fede, confidando che Dio avrebbe dato risposta.\",\"translation_quote\":\"Pregammo con fede e credemmo che Dio avrebbe dato il risultato.\"},{\"location\":\"Article body, Susanna paragraph beginning “Nelle due settimane successive…”\",\"severity\":\"minor\",\"source_quote\":\"I am free in Christ Jesus, not free in men.\",\"suggested_fix\":\"Sono libera in Cristo Gesù, non per opera degli uomini.\",\"translation_quote\":\"Sono libera in Cristo Gesù, non libera negli uomini.\"}],\"findings_complete\":true,\"passed\":true,\"score\":98}",
+    "content_bytes": 746,
+    "content_evidence_truncated": false,
+    "content_sha256": "49c3e7916d7f6943f7a1c2a004a404868a8ac3abd805261d7e80745ba49f3183",
+    "finish_reason": "stop",
+    "model": "gpt-6-luna",
+    "outcome": "structured_response",
+    "provider_failure": null,
+    "usage": {
+      "completion_tokens": 776,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 595,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 6309,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 5206,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 7085
+    }
+  },
+  "review_attempts": 2,
+  "stage": "review2",
+  "translation_attempts": 2
+}

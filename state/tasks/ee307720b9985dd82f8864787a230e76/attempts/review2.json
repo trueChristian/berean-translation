@@ -1,0 +1,32 @@
+{
+  "received_at": "2026-12-10T01:56:27+00:00",
+  "response": {
+    "content": "{\"findings\":[{\"location\":\"Subtitle and all seven paragraphs (repeated refrain)\",\"severity\":\"major\",\"source_quote\":\"Subtitle: “Dying to Self”; repeated refrain: “that is dying to self.”\",\"suggested_fix\":\"Use “Dem eigenen Ich sterben” for the subtitle and replace each refrain “das ist Selbstverleugnung” with “das ist ein Sterben des eigenen Ichs.”\",\"translation_quote\":\"Subtitle: “Selbstverleugnung”; repeated refrain: “das ist Selbstverleugnung.”\"}],\"findings_complete\":true,\"passed\":false,\"score\":92}",
+    "content_bytes": 530,
+    "content_evidence_truncated": false,
+    "content_sha256": "18de1525edd8cda1a6bbdcf521743f05223fa32e691801423e4a3c449860d14c",
+    "finish_reason": "stop",
+    "model": "gpt-6-luna",
+    "outcome": "structured_response",
+    "provider_failure": null,
+    "usage": {
+      "completion_tokens": 812,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 667,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 2265,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 1162,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 3077
+    }
+  },
+  "review_attempts": 2,
+  "stage": "review2",
+  "translation_attempts": 2
+}

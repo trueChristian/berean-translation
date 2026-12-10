@@ -5,7 +5,6 @@
   "autonomous_recovery": false,
   "base_html_sha256": null,
   "base_metadata_sha256": null,
-  "batch": "9d7061e0cfa24266b0d161824177b6a1",
   "campaign": "auto-6d2c6dce4c5f91c1c06dcdf49200bf3063f29e1ff859831c1107407ad24eac27",
   "created_at": "2026-12-04T11:20:38+00:00",
   "events": [
@@ -68,18 +67,39 @@
         },
         "total_tokens": 4071
       }
+    },
+    {
+      "model": "gpt-6-luna",
+      "stage": "review2",
+      "usage": {
+        "completion_tokens": 659,
+        "completion_tokens_details": {
+          "accepted_prediction_tokens": 0,
+          "audio_tokens": 0,
+          "reasoning_tokens": 512,
+          "rejected_prediction_tokens": 0
+        },
+        "prompt_tokens": 2992,
+        "prompt_tokens_details": {
+          "audio_tokens": 0,
+          "cache_write_tokens": 1889,
+          "cached_tokens": 1100
+        },
+        "total_tokens": 3651
+      }
     }
   ],
   "failure_kind": "structured_response",
   "findings": [
     {
-      "location": "HTML paragraph 1",
-      "severity": "major",
-      "source_quote": "“and the very righteous must have a trial for it”",
-      "suggested_fix": "Change “die baie regverdiges” to “selfs die regverdiges” to convey that even the righteous must undergo trial.",
-      "translation_quote": "“en dat selfs die baie regverdiges ’n beproewing sal moet deurstaan”"
+      "location": "Final paragraph, last sentence",
+      "severity": "minor",
+      "source_quote": "“...and none are saved by Him that live in those evils by which they are lost from God...”",
+      "suggested_fix": "Clarify that these evils separate people from God, for example: “...en niemand word deur Hom gered wat in daardie euwels leef waardeur hulle van God vervreem is...”",
+      "translation_quote": "“...en niemand word deur Hom gered as hulle in daardie euwels leef waardeur hulle van God verlore is...”"
     }
   ],
+  "finished_at": "2026-12-10T01:56:04+00:00",
   "id": "6909b3418a61cb9b0241234e5bb29d49",
   "issue_id": "52c67fc6-2d91-51a3-ae55-c8134ad2ed53",
   "language": "afr",
@@ -168,7 +188,7 @@
     }
   },
   "protected": false,
-  "quality_score": 94,
+  "quality_score": 98,
   "rejection_reason": "Audit the full candidate against the authoritative English and substantiate each finding",
   "review_attempts": 2,
   "review_model": "gpt-6-luna",
@@ -188,7 +208,7 @@
     "total_reserved_usd": 0.086609,
     "version": 1
   },
-  "status": "in_batch",
+  "status": "complete",
   "translation_attempts": 2,
   "translation_key": "60c5b2abb4642a254b1901d331b035c66d038cf3b5debb78dbe91a6221812496",
   "translation_model_actual": "gpt-6-luna"

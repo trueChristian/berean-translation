@@ -1,0 +1,32 @@
+{
+  "received_at": "2026-12-10T01:56:03+00:00",
+  "response": {
+    "content": "{\"findings\":[{\"location\":\"Absatz 2\",\"severity\":\"major\",\"source_quote\":\"Greeks, not allowed by law to enter the inside of the temple until generations after they became a proselyte\",\"suggested_fix\":\"Griechen, denen es gesetzlich nicht gestattet war, den inneren Tempelbereich zu betreten, bis Generationen vergangen waren, nachdem sie Proselyten geworden waren\",\"translation_quote\":\"Griechen, denen es gesetzlich nicht gestattet war, den inneren Tempelbereich zu betreten, ehe sie über Generationen hinweg Proselyten geworden waren\"}],\"findings_complete\":true,\"passed\":false,\"score\":94}",
+    "content_bytes": 586,
+    "content_evidence_truncated": false,
+    "content_sha256": "66bd0de4a7c9ef8a21539d39d6cd91b1f7a1bc318909a93407920704c3a1ac8b",
+    "finish_reason": "stop",
+    "model": "gpt-6-luna",
+    "outcome": "structured_response",
+    "provider_failure": null,
+    "usage": {
+      "completion_tokens": 902,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 745,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 10888,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 9785,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 11790
+    }
+  },
+  "review_attempts": 2,
+  "stage": "review2",
+  "translation_attempts": 2
+}

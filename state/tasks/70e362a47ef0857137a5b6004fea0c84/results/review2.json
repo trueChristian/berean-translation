@@ -1,0 +1,38 @@
+{
+  "provenance": {
+    "model": "gpt-6-luna",
+    "request_id": "fe0f2696-5e84-4980-ba16-871b64a607fa",
+    "response_id": "chatcmpl-EtNJT0aYpQbnfKjDT3KEIkhcijyIE",
+    "usage": {
+      "completion_tokens": 892,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 702,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 5606,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 4503,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 6498
+    }
+  },
+  "received_at": "2026-12-10T01:56:06+00:00",
+  "result": {
+    "findings": [
+      {
+        "location": "Paragraf 8, 10, dan 11",
+        "severity": "major",
+        "source_quote": "“My Father is the husbandman.” / “The Husbandman has rooted up every plant” / “The successful farmer carefully removes...”",
+        "suggested_fix": "Gunakan istilah yang jelas merujuk kepada penggarap ladang, misalnya “Bapa-Ku adalah penggarapnya” dan “Sang Penggarap telah mencabut setiap tanaman…”. Pada paragraf 11, pertahankan “Petani yang berhasil” untuk “farmer”.",
+        "translation_quote": "“Bapa-Ku adalah pengusahanya.” / “Sang Pengusaha telah mencabut setiap tanaman…” / “Petani yang berhasil…”"
+      }
+    ],
+    "findings_complete": true,
+    "passed": false,
+    "score": 92
+  }
+}

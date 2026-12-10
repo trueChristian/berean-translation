@@ -1,0 +1,21 @@
+{
+  "findings": [
+    {
+      "location": "Paragraph 11",
+      "severity": "major",
+      "source_quote": "“how many ‘would-be’ Christians have died in miscarriages at the very moment of their conversions by the maladies of false assurance, empty commitment and a crossless Christ.”",
+      "suggested_fix": "«Jeg undres på hvor mange som ønsker å være kristne, men som har gått til grunne i mislykkede omvendelser, rammet av falsk frelsesvisshet, tom overgivelse og en korsløs Kristus.»",
+      "translation_quote": "«hvor mange ‘potensielle’ kristne som har dødd i spontanaborter i selve konversjonens øyeblikk, rammet av falsk frelsesvisshet, tom overgivelse og en korsløs Kristus.»"
+    },
+    {
+      "location": "Paragraph 6, Psalm 27:1 quotation",
+      "severity": "minor",
+      "source_quote": "“The LORD is the strength of my life”",
+      "suggested_fix": "«Herren er styrken i mitt liv»",
+      "translation_quote": "«Herren er mitt livs vern»"
+    }
+  ],
+  "outcome": "not_ready",
+  "reason": "Final review failed; a recovery continuation must pass admission",
+  "stage": "terminal"
+}

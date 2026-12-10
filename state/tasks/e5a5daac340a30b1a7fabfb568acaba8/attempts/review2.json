@@ -1,0 +1,32 @@
+{
+  "received_at": "2026-12-10T01:56:24+00:00",
+  "response": {
+    "content": "{\"findings\":[{\"location\":\"Paragraph 5\",\"severity\":\"minor\",\"source_quote\":\"In relation to this present world system we cheerfully adopt the former status.\",\"suggested_fix\":\"এই বর্তমান জগতের ব্যবস্থার সঙ্গে আমাদের সম্পর্কের ক্ষেত্রে আমরা আনন্দের সঙ্গে তীর্থযাত্রীর অবস্থানটিই গ্রহণ করি।\",\"translation_quote\":\"এই বর্তমান জগতের ব্যবস্থার সঙ্গে আমাদের সম্পর্কের ক্ষেত্রে আমরা আনন্দের সঙ্গে প্রথম পরিচয়টিই গ্রহণ করি।\"}],\"findings_complete\":true,\"passed\":true,\"score\":98}",
+    "content_bytes": 841,
+    "content_evidence_truncated": false,
+    "content_sha256": "76d00eeb0094c696840058bbc684f0f2669b9ba19174b8c1bf5b9cb905eabc6a",
+    "finish_reason": "stop",
+    "model": "gpt-6-luna",
+    "outcome": "structured_response",
+    "provider_failure": null,
+    "usage": {
+      "completion_tokens": 858,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 725,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 5577,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 4474,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 6435
+    }
+  },
+  "review_attempts": 2,
+  "stage": "review2",
+  "translation_attempts": 2
+}

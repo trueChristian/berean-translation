@@ -1,0 +1,32 @@
+{
+  "received_at": "2026-12-10T01:56:22+00:00",
+  "response": {
+    "content": "{\"findings\":[{\"location\":\"Opening letter, paragraph beginning “Fathers, God is there with you”\",\"severity\":\"minor\",\"source_quote\":\"“Pick up the tools with your hands and open it, and begin to speak.”\",\"suggested_fix\":\"“اپنے ہاتھوں سے اوزار اٹھاؤ، خدا کا کلام کھولو اور بولنا شروع کرو۔”\",\"translation_quote\":\"“اپنے ہاتھوں سے اوزار اٹھاؤ، اسے کھولو اور بولنا شروع کرو۔”\"}],\"findings_complete\":true,\"passed\":true,\"score\":97}",
+    "content_bytes": 537,
+    "content_evidence_truncated": false,
+    "content_sha256": "123c6b2bc88ea974709cd0215667dd73fb3bd904f9ff5ae10539ac203665a1d6",
+    "finish_reason": "stop",
+    "model": "gpt-6-luna",
+    "outcome": "structured_response",
+    "provider_failure": null,
+    "usage": {
+      "completion_tokens": 632,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 502,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 4947,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 3844,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 5579
+    }
+  },
+  "review_attempts": 2,
+  "stage": "review2",
+  "translation_attempts": 2
+}

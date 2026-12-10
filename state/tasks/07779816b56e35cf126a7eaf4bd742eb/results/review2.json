@@ -1,0 +1,38 @@
+{
+  "provenance": {
+    "model": "gpt-6-luna",
+    "request_id": "04156a2d-145f-4d8a-9acf-27d21d9d781f",
+    "response_id": "chatcmpl-EtNJcc4MdCeTYjBHfjHFkonGBoeHW",
+    "usage": {
+      "completion_tokens": 917,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 789,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 7414,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 6311,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 8331
+    }
+  },
+  "received_at": "2026-12-10T01:55:45+00:00",
+  "result": {
+    "findings": [
+      {
+        "location": "Paragraph beginning „Das ist sehr wichtig, daran zu denken.“",
+        "severity": "minor",
+        "source_quote": "He broods over peoples searching for those who will walk uprightly before Him.",
+        "suggested_fix": "Er sorgt sich um die Völker und sucht nach denen, die aufrecht vor ihm wandeln.",
+        "translation_quote": "Er brütet über den Völkern und sucht nach denen, die aufrecht vor ihm wandeln."
+      }
+    ],
+    "findings_complete": true,
+    "passed": true,
+    "score": 98
+  }
+}

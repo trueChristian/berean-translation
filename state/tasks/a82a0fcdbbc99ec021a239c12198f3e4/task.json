@@ -5,7 +5,6 @@
   "autonomous_recovery": false,
   "base_html_sha256": null,
   "base_metadata_sha256": null,
-  "batch": "9d7061e0cfa24266b0d161824177b6a1",
   "campaign": "auto-6d2c6dce4c5f91c1c06dcdf49200bf3063f29e1ff859831c1107407ad24eac27",
   "created_at": "2026-12-04T11:20:39+00:00",
   "events": [
@@ -68,18 +67,31 @@
         },
         "total_tokens": 2091
       }
+    },
+    {
+      "model": "gpt-6-luna",
+      "stage": "review2",
+      "usage": {
+        "completion_tokens": 374,
+        "completion_tokens_details": {
+          "accepted_prediction_tokens": 0,
+          "audio_tokens": 0,
+          "reasoning_tokens": 342,
+          "rejected_prediction_tokens": 0
+        },
+        "prompt_tokens": 1796,
+        "prompt_tokens_details": {
+          "audio_tokens": 0,
+          "cache_write_tokens": 693,
+          "cached_tokens": 1100
+        },
+        "total_tokens": 2170
+      }
     }
   ],
   "failure_kind": "structured_response",
-  "findings": [
-    {
-      "location": "कविता, पहली और तीसरी पद्य-पंक्तियाँ (scar के सभी प्रयोग)",
-      "severity": "major",
-      "source_quote": "“Hast thou no scar?”; “No hidden scar on foot, or side, or hand?”; “No wound? No scar?”",
-      "suggested_fix": "scar के लिए पूरे कविता में “निशान” का प्रयोग करें, ताकि वह wound/चोट से अलग रहे। उदाहरण: “क्या तेरे कोई निशान नहीं?” और “कोई चोट नहीं? कोई निशान नहीं?”",
-      "translation_quote": "“क्या तेरे कोई घाव नहीं?”; “पाँव, पार्श्व या हाथ पर कोई छिपा हुआ घाव नहीं?”; “कोई चोट नहीं? कोई घाव नहीं?”"
-    }
-  ],
+  "findings": [],
+  "finished_at": "2026-12-10T01:56:14+00:00",
   "id": "a82a0fcdbbc99ec021a239c12198f3e4",
   "issue_id": "535e096a-7dbd-4c94-9d0b-76b121c8bed1",
   "language": "hin",
@@ -168,7 +180,7 @@
     }
   },
   "protected": false,
-  "quality_score": 92,
+  "quality_score": 98,
   "rejection_reason": "Audit the full candidate against the authoritative English and substantiate each finding",
   "review_attempts": 2,
   "review_model": "gpt-6-luna",
@@ -188,7 +200,7 @@
     "total_reserved_usd": 0.085854,
     "version": 1
   },
-  "status": "in_batch",
+  "status": "complete",
   "translation_attempts": 2,
   "translation_key": "990677cb46b222df5c2f02e0e9199049ddb8fc6bbcb6411f82d1b6ad0fc317e1",
   "translation_model_actual": "gpt-6-luna"

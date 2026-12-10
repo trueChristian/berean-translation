@@ -5,7 +5,6 @@
   "autonomous_recovery": false,
   "base_html_sha256": null,
   "base_metadata_sha256": null,
-  "batch": "9d7061e0cfa24266b0d161824177b6a1",
   "campaign": "auto-6d2c6dce4c5f91c1c06dcdf49200bf3063f29e1ff859831c1107407ad24eac27",
   "created_at": "2026-12-04T11:20:39+00:00",
   "events": [
@@ -68,25 +67,31 @@
         },
         "total_tokens": 5079
       }
+    },
+    {
+      "model": "gpt-6-luna",
+      "stage": "review2",
+      "usage": {
+        "completion_tokens": 26,
+        "completion_tokens_details": {
+          "accepted_prediction_tokens": 0,
+          "audio_tokens": 0,
+          "reasoning_tokens": 0,
+          "rejected_prediction_tokens": 0
+        },
+        "prompt_tokens": 3645,
+        "prompt_tokens_details": {
+          "audio_tokens": 0,
+          "cache_write_tokens": 2542,
+          "cached_tokens": 1100
+        },
+        "total_tokens": 3671
+      }
     }
   ],
   "failure_kind": "structured_response",
-  "findings": [
-    {
-      "location": "HTML, parágrafo sobre doutrinas, modismos e experiências; citação iniciada por “Lemos…”",
-      "severity": "major",
-      "source_quote": "“’Its’ do not work! It is all a matter of the Person, the Lord Jesus, and the Holy Spirit will never save us by an ‘it’.”",
-      "suggested_fix": "“As ‘coisas’ não funcionam! Tudo depende da Pessoa, o Senhor Jesus, e o Espírito Santo nunca nos salvará por meio de uma ‘coisa’.”",
-      "translation_quote": "“Os ‘it’ não funcionam! Tudo depende da Pessoa, o Senhor Jesus, e o Espírito Santo nunca nos salvará por meio de um ‘it’.”"
-    },
-    {
-      "location": "HTML, parágrafo sobre a diferença entre Cristo e o eu natural; citação iniciada por “Uma verdade fundamental…”",
-      "severity": "major",
-      "source_quote": "“If you attain your best, you have not commenced Christ.”",
-      "suggested_fix": "“Mesmo que você alcance o seu melhor, ainda não terá começado com Cristo.”",
-      "translation_quote": "“Se você alcançar o seu melhor, ainda não terá começado a conhecer Cristo.”"
-    }
-  ],
+  "findings": [],
+  "finished_at": "2026-12-10T01:56:16+00:00",
   "id": "b31f07823a40f3029f42dc910c019908",
   "issue_id": "53fc67f3-b7cd-4f33-a6d7-1e506a2154b0",
   "language": "por",
@@ -175,7 +180,7 @@
     }
   },
   "protected": false,
-  "quality_score": 91,
+  "quality_score": 98,
   "rejection_reason": "Audit the full candidate against the authoritative English and substantiate each finding",
   "review_attempts": 2,
   "review_model": "gpt-6-luna",
@@ -195,7 +200,7 @@
     "total_reserved_usd": 0.087158,
     "version": 1
   },
-  "status": "in_batch",
+  "status": "complete",
   "translation_attempts": 2,
   "translation_key": "f585602076a22c43dada44ec4e4a04c6667580fb59fceb8c7fc7b4c0f7086da0",
   "translation_model_actual": "gpt-6-luna"

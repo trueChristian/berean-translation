@@ -1,0 +1,14 @@
+{
+  "findings": [
+    {
+      "location": "Kates mors omvändelse, stycket som börjar ”Genom denna känslomässiga och fysiska tragedi”",
+      "severity": "major",
+      "source_quote": "“she believed God for forgiveness through the blood of Jesus Christ”",
+      "suggested_fix": "Ändra till exempelvis: ”förlitade hon sig på att Gud skulle förlåta henne genom Jesu Kristi blod.”",
+      "translation_quote": "“trodde hon att Gud skulle förlåta henne genom Jesu Kristi blod”"
+    }
+  ],
+  "outcome": "not_ready",
+  "reason": "Final review failed; a recovery continuation must pass admission",
+  "stage": "terminal"
+}

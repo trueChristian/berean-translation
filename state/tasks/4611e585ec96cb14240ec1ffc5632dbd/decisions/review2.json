@@ -1,0 +1,14 @@
+{
+  "findings": [
+    {
+      "location": "Final paragraph",
+      "severity": "major",
+      "source_quote": "“gathers numbers by tenderness with disloyalties”",
+      "suggested_fix": "Replace «απειθαρχίες» with «απιστίες» to preserve the source’s reference to disloyalty rather than indiscipline.",
+      "translation_quote": "«κερδίζει οπαδούς με τρυφερότητα απέναντι στις απειθαρχίες»"
+    }
+  ],
+  "outcome": "quality_rejection",
+  "reason": null,
+  "stage": "review2"
+}

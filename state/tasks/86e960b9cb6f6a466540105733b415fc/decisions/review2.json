@@ -1,0 +1,21 @@
+{
+  "findings": [
+    {
+      "location": "Paragraph beginning “Felles daglig andakt”",
+      "severity": "minor",
+      "source_quote": "“encourages children to acts of devotion”",
+      "suggested_fix": "«oppmuntrer barna til andaktsøvelser»",
+      "translation_quote": "«oppmuntrer barna til å utøve hengivenhet»"
+    },
+    {
+      "location": "Paragraph beginning “Hvor kjær den lille stavelsen HJEM”",
+      "severity": "minor",
+      "source_quote": "“The ancient lares, or gods of the house, were cherished”",
+      "suggested_fix": "«De gamle lares, eller husgudene, ble holdt kjære»",
+      "translation_quote": "«De gamle lares, eller husgudene, ble dyrket»"
+    }
+  ],
+  "outcome": "quality_pass",
+  "reason": null,
+  "stage": "review2"
+}

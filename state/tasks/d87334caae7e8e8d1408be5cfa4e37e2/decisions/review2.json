@@ -1,0 +1,28 @@
+{
+  "findings": [
+    {
+      "location": "Paragraph 7, quoted passage beginning “How tragic when Christ…”",
+      "severity": "major",
+      "source_quote": "“How can a person who has had so much requirement be expected to overcome the world?”",
+      "suggested_fix": "“Mtu ambaye amekabiliwa na matakwa mengi hivyo anawezaje kutarajiwa kuushinda ulimwengu?”",
+      "translation_quote": "“Mtu ambaye amekuwa na mahitaji mengi hivyo anawezaje kutarajiwa kuushinda ulimwengu?”"
+    },
+    {
+      "location": "Paragraph 11",
+      "severity": "major",
+      "source_quote": "“have died in miscarriages at the very moment of their conversions”",
+      "suggested_fix": "“wamekufa kwa sababu ya kuharibika kwa mimba ya kiroho wakati uleule wa kuongoka kwao”",
+      "translation_quote": "“wamekufa katika mimba zilizoharibika wakati uleule wa kuongoka kwao”"
+    },
+    {
+      "location": "Final blockquote, first paragraph",
+      "severity": "major",
+      "source_quote": "“Getting Evangelicals Saved”",
+      "suggested_fix": "“Kuwaokoa Wakristo wa Kiinjili”",
+      "translation_quote": "“Kuwaokoa Wainjilisti”"
+    }
+  ],
+  "outcome": "quality_rejection",
+  "reason": null,
+  "stage": "review2"
+}

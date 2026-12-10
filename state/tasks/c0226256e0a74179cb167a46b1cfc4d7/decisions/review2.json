@@ -1,0 +1,21 @@
+{
+  "findings": [
+    {
+      "location": "Párrafo sobre la sequía y la oración por lluvia",
+      "severity": "major",
+      "source_quote": "“Elisha was a man of like-passion”",
+      "suggested_fix": "«Eliseo era un hombre de pasiones semejantes a las nuestras»",
+      "translation_quote": "«Elías era un hombre de pasiones semejantes a las nuestras»"
+    },
+    {
+      "location": "Párrafo sobre los tambores y la reunión para orar por lluvia",
+      "severity": "major",
+      "source_quote": "“You go and as you are going, lo, I am with you always.”",
+      "suggested_fix": "«Vayan, y mientras van, he aquí que yo estoy con ustedes siempre»",
+      "translation_quote": "«Vayan, y mientras van, sepan que yo estoy con ustedes siempre»"
+    }
+  ],
+  "outcome": "quality_rejection",
+  "reason": null,
+  "stage": "review2"
+}

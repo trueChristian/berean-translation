@@ -5,7 +5,6 @@
   "autonomous_recovery": false,
   "base_html_sha256": null,
   "base_metadata_sha256": null,
-  "batch": "9d7061e0cfa24266b0d161824177b6a1",
   "campaign": "auto-6d2c6dce4c5f91c1c06dcdf49200bf3063f29e1ff859831c1107407ad24eac27",
   "created_at": "2026-12-04T11:20:39+00:00",
   "events": [
@@ -48,18 +47,47 @@
         },
         "total_tokens": 20162
       }
+    },
+    {
+      "model": "gpt-6-luna",
+      "stage": "review2",
+      "usage": {
+        "completion_tokens": 938,
+        "completion_tokens_details": {
+          "accepted_prediction_tokens": 0,
+          "audio_tokens": 0,
+          "reasoning_tokens": 714,
+          "rejected_prediction_tokens": 0
+        },
+        "prompt_tokens": 13284,
+        "prompt_tokens_details": {
+          "audio_tokens": 0,
+          "cache_write_tokens": 12181,
+          "cached_tokens": 1100
+        },
+        "total_tokens": 14222
+      }
     }
   ],
-  "failure_kind": "structured_response",
+  "failure": "Final review failed; a recovery continuation must pass admission",
+  "failure_kind": "quality_rejection",
   "findings": [
     {
-      "location": "HTML/metadata contract",
-      "severity": "critical",
-      "source_quote": "",
-      "suggested_fix": "Forbidden or valueless HTML attribute: barua",
-      "translation_quote": ""
+      "location": "BABA YA KATE, paragraph 1",
+      "severity": "major",
+      "source_quote": "“eventually he gave up preaching altogether and then even his profession of religion.”",
+      "suggested_fix": "“hatimaye aliacha kabisa kuhubiri, kisha akaacha hata kujidai kuwa mtu wa dini.”",
+      "translation_quote": "“hatimaye aliacha kabisa kuhubiri, kisha hata akauacha utambulisho wake wa kidini.”"
+    },
+    {
+      "location": "MAMA YA KATE, paragraph 3",
+      "severity": "minor",
+      "source_quote": "“Through this emotional and physical tragedy, she came under deep conviction of sin.”",
+      "suggested_fix": "“Kupitia msiba huu wa kihisia na kimwili, aliguswa sana na hatia ya dhambi.”",
+      "translation_quote": "“Kupitia msiba huu wa kihisia na kimwili, alishawishiwa sana kuhusu dhambi.”"
     }
   ],
+  "finished_at": "2026-12-10T01:56:05+00:00",
   "id": "6aa60c41f331dd2a4914951b9bfedeb1",
   "issue_id": "53fc67f3-b7cd-4f33-a6d7-1e506a2154b0",
   "language": "swa",
@@ -148,9 +176,11 @@
     }
   },
   "protected": false,
+  "quality_score": 93,
   "rejection_reason": "Audit the full candidate against the authoritative English and substantiate each finding",
   "review_attempts": 1,
   "review_model": "gpt-6-luna",
+  "review_model_actual": "gpt-6-luna",
   "source_snapshot": "state/sources/e186d1a41b522ffb1a5a28d03af7515edb9773304dbc2517190878bdf06a9d45.json",
   "stage": "review2",
   "stage_budget": {
@@ -166,7 +196,7 @@
     "total_reserved_usd": 0.128972,
     "version": 1
   },
-  "status": "in_batch",
+  "status": "not_ready",
   "translation_attempts": 2,
   "translation_key": "37608222675fb0070ab3cf75d435aef281b0407e860763eeab7d13661daa2597",
   "translation_model_actual": "gpt-6-luna"

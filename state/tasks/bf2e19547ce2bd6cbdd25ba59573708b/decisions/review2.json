@@ -1,0 +1,21 @@
+{
+  "findings": [
+    {
+      "location": "Opening paragraph",
+      "severity": "minor",
+      "source_quote": "“Or, perhaps, even lynched.”",
+      "suggested_fix": "“Of dalk selfs deur ’n skare gelynch.”",
+      "translation_quote": "“Of dalk selfs deur ’n skare opgehang te word.”"
+    },
+    {
+      "location": "“Die Swart Regiment” section, first paragraph",
+      "severity": "minor",
+      "source_quote": "“picking up their long rifles and shooting a British soldier.”",
+      "suggested_fix": "“hulle lang gewere opneem en op ’n Britse soldaat skiet.”",
+      "translation_quote": "“hulle lang gewere opneem en ’n Britse soldaat doodskiet.”"
+    }
+  ],
+  "outcome": "quality_pass",
+  "reason": null,
+  "stage": "review2"
+}

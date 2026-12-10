@@ -1,0 +1,32 @@
+{
+  "received_at": "2026-12-10T01:56:17+00:00",
+  "response": {
+    "content": "{\"findings\":[{\"location\":\"Paragraf 4\",\"severity\":\"major\",\"source_quote\":\"“With their whole heart they had sought deliverance from the guilt of sin, but also from the power of sin.”\",\"suggested_fix\":\"Ganti “pembebasan dari kesalahan akibat dosa” dengan “pembebasan dari kesalahan dan hukuman dosa” agar makna guilt of sin tidak berubah menjadi kesalahan yang disebabkan oleh dosa.\",\"translation_quote\":\"“Dengan segenap hati, mereka mencari pembebasan dari kesalahan akibat dosa, tetapi juga dari kuasa dosa.”\"},{\"location\":\"Paragraf 6, kutipan doa McCheyne\",\"severity\":\"major\",\"source_quote\":\"“Lord make me as holy as a pardoned sinner can be”\",\"suggested_fix\":\"Terjemahkan perbandingannya sebagai “Tuhan, jadikanlah aku sekudus mungkin, sebagaimana seorang berdosa yang telah diampuni dapat menjadi.”\",\"translation_quote\":\"“Tuhan, jadikanlah aku sekudus mungkin bagi seorang berdosa yang telah diampuni”\"},{\"location\":\"Paragraf 3\",\"severity\":\"major\",\"source_quote\":\"“After they had for a couple of years been having their nightly fellowship meetings”\",\"suggested_fix\":\"Ganti “selama beberapa tahun” dengan “selama beberapa tahun” hanya jika yang dimaksud memang beberapa tahun; untuk mempertahankan angka sumber, gunakan “selama sekitar dua tahun mengadakan pertemuan persekutuan setiap malam.”\",\"translation_quote\":\"“Setelah selama beberapa tahun mengadakan pertemuan persekutuan setiap malam”\"}],\"findings_complete\":true,\"passed\":false,\"score\":90}",
+    "content_bytes": 1497,
+    "content_evidence_truncated": false,
+    "content_sha256": "7d26613270a8f189d84a59fbac8c0be8f8c5f5b332d08a4728f988661de2e7b7",
+    "finish_reason": "stop",
+    "model": "gpt-6-luna",
+    "outcome": "structured_response",
+    "provider_failure": null,
+    "usage": {
+      "completion_tokens": 1019,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 652,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 4105,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 3002,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 5124
+    }
+  },
+  "review_attempts": 2,
+  "stage": "review2",
+  "translation_attempts": 2
+}

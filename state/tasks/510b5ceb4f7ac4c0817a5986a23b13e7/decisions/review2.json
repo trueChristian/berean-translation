@@ -1,0 +1,14 @@
+{
+  "findings": [
+    {
+      "location": "Poem, stanza 9",
+      "severity": "minor",
+      "source_quote": "“When you are making plans.”",
+      "suggested_fix": "Replace “Unapopanga mipango” with “Unapopanga” to avoid the redundant phrasing.",
+      "translation_quote": "“Unapopanga mipango.”"
+    }
+  ],
+  "outcome": "quality_pass",
+  "reason": null,
+  "stage": "review2"
+}

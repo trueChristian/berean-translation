@@ -5,7 +5,6 @@
   "autonomous_recovery": false,
   "base_html_sha256": null,
   "base_metadata_sha256": null,
-  "batch": "9d7061e0cfa24266b0d161824177b6a1",
   "campaign": "auto-6d2c6dce4c5f91c1c06dcdf49200bf3063f29e1ff859831c1107407ad24eac27",
   "created_at": "2026-12-04T11:20:40+00:00",
   "events": [
@@ -48,18 +47,47 @@
         },
         "total_tokens": 17751
       }
+    },
+    {
+      "model": "gpt-6-luna",
+      "stage": "review2",
+      "usage": {
+        "completion_tokens": 837,
+        "completion_tokens_details": {
+          "accepted_prediction_tokens": 0,
+          "audio_tokens": 0,
+          "reasoning_tokens": 512,
+          "rejected_prediction_tokens": 0
+        },
+        "prompt_tokens": 11821,
+        "prompt_tokens_details": {
+          "audio_tokens": 0,
+          "cache_write_tokens": 10718,
+          "cached_tokens": 1100
+        },
+        "total_tokens": 12658
+      }
     }
   ],
-  "failure_kind": "structured_response",
+  "failure": "Final review failed; a recovery continuation must pass admission",
+  "failure_kind": "quality_rejection",
   "findings": [
     {
-      "location": "HTML/metadata contract",
-      "severity": "critical",
-      "source_quote": "",
-      "suggested_fix": "HTML structure, IDs, links, or immutable attributes changed; first difference at signature[25]: source /article[1]/p[3]/sup[1] ('start', 'sup', ()); translation /article[1]/p[3]/em[4] ('start', 'em', ())",
-      "translation_quote": ""
+      "location": "الفقرة الأخيرة من قسم «ماذا سيظن الناس؟»؛ اقتباس أمثال 29:25",
+      "severity": "major",
+      "source_quote": "“The fear of man bringeth a snare: but whoso putteth his trust in the LORD shall be safe.”",
+      "suggested_fix": "استبدل «والمتكل على الرب يُرفع» بـ«أما المتكل على الرب فيكون آمنًا» أو صياغة عربية أمينة أخرى لمعنى «shall be safe».",
+      "translation_quote": "«خشية الناس تضع شركًا، والمتكل على الرب يُرفع»."
+    },
+    {
+      "location": "الفقرة التي تبدأ «تعلم معظم الأوساط الدينية اليوم…»",
+      "severity": "minor",
+      "source_quote": "“Men will explain away 1900 years of Biblical teaching based on ‘new light’ and new translations.”",
+      "suggested_fix": "أعد صياغة العبارة لتفيد أن الرجال يطرحون جانبًا تعاليم الكتاب المقدس المتراكمة على مدى 1900 سنة، مستندين إلى «نور جديد» وترجمات جديدة؛ مثل: «يتنصل الرجال من تعاليم الكتاب المقدس التي امتدت 1900 سنة، مستندين إلى…».",
+      "translation_quote": "«يفسر الرجال تعاليم الكتاب المقدس على مدى 1900 سنة بعيدًا، استنادًا إلى «نور جديد» وترجمات جديدة»."
     }
   ],
+  "finished_at": "2026-12-10T01:56:25+00:00",
   "id": "e67db2dce1fb9a214608fdcd28421e7e",
   "issue_id": "5506718d-515a-46be-9107-b916f8f90710",
   "language": "ara",
@@ -148,9 +176,11 @@
     }
   },
   "protected": false,
+  "quality_score": 93,
   "rejection_reason": "Audit the full candidate against the authoritative English and substantiate each finding",
   "review_attempts": 1,
   "review_model": "gpt-6-luna",
+  "review_model_actual": "gpt-6-luna",
   "source_snapshot": "state/sources/321f4ef73d90da5a70dcbcd390164566e7c59e517af1c634b746b202b6cd7299.json",
   "stage": "review2",
   "stage_budget": {
@@ -166,7 +196,7 @@
     "total_reserved_usd": 0.09148,
     "version": 1
   },
-  "status": "in_batch",
+  "status": "not_ready",
   "translation_attempts": 2,
   "translation_key": "bf3cf2efa85b8d13eb5c1476dc4759ac5c7b1610f4ec3320db856d0b74051272",
   "translation_model_actual": "gpt-6-luna"

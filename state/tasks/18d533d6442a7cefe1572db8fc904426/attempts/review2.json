@@ -1,0 +1,32 @@
+{
+  "received_at": "2026-12-10T01:55:48+00:00",
+  "response": {
+    "content": "{\"findings\":[{\"location\":\"Title\",\"severity\":\"minor\",\"source_quote\":\"Sharpened Words for Little Ones\",\"suggested_fix\":\"Ord som skjerper de små\",\"translation_quote\":\"Ord som skjerper små barn\"}],\"findings_complete\":true,\"passed\":true,\"score\":98}",
+    "content_bytes": 245,
+    "content_evidence_truncated": false,
+    "content_sha256": "fe37400cc39cb72984dcc7503d892e683e2a5052e368cf6883abcc0bfe977873",
+    "finish_reason": "stop",
+    "model": "gpt-6-luna",
+    "outcome": "structured_response",
+    "provider_failure": null,
+    "usage": {
+      "completion_tokens": 553,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 480,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 4720,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 3617,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 5273
+    }
+  },
+  "review_attempts": 2,
+  "stage": "review2",
+  "translation_attempts": 2
+}

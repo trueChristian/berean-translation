@@ -5,7 +5,6 @@
   "autonomous_recovery": false,
   "base_html_sha256": null,
   "base_metadata_sha256": null,
-  "batch": "9d7061e0cfa24266b0d161824177b6a1",
   "campaign": "auto-6d2c6dce4c5f91c1c06dcdf49200bf3063f29e1ff859831c1107407ad24eac27",
   "created_at": "2026-12-04T11:20:40+00:00",
   "events": [
@@ -68,18 +67,53 @@
         },
         "total_tokens": 3469
       }
+    },
+    {
+      "model": "gpt-6-luna",
+      "stage": "review2",
+      "usage": {
+        "completion_tokens": 694,
+        "completion_tokens_details": {
+          "accepted_prediction_tokens": 0,
+          "audio_tokens": 0,
+          "reasoning_tokens": 472,
+          "rejected_prediction_tokens": 0
+        },
+        "prompt_tokens": 2670,
+        "prompt_tokens_details": {
+          "audio_tokens": 0,
+          "cache_write_tokens": 1567,
+          "cached_tokens": 1100
+        },
+        "total_tokens": 3364
+      }
     }
   ],
   "failure_kind": "structured_response",
   "findings": [
     {
-      "location": "HTML, paragraph 6",
-      "severity": "major",
-      "source_quote": "However, when Mr. Talmage had prayed a short time with him, David said, Go to Jacob, he needs you more than I do now, I presume.",
-      "suggested_fix": "Tuttavia, dopo aver pregato con lui per un po’, David disse: «Vai da Jacob; ora, suppongo, ha più bisogno di te di quanto ne abbia io. È nella rimessa dei carri».",
-      "translation_quote": "Tuttavia, dopo aver pregato con lui per un po’, il signor Talmage disse: «Vai da Jacob; ora, suppongo, ha più bisogno di te di quanto ne abbia io. È nella rimessa dei carri»."
+      "location": "subtitle",
+      "severity": "minor",
+      "source_quote": "In The conversion of preacher T. DeWitt Talmage.",
+      "suggested_fix": "Nella conversione del predicatore T. DeWitt Talmage.",
+      "translation_quote": "In La conversione del predicatore T. DeWitt Talmage."
+    },
+    {
+      "location": "HTML, paragraph 7",
+      "severity": "minor",
+      "source_quote": "the determined and definite praying of their mother",
+      "suggested_fix": "le preghiere decise e precise della loro madre",
+      "translation_quote": "le preghiere determinate e costanti della loro madre"
+    },
+    {
+      "location": "HTML, paragraph 9",
+      "severity": "minor",
+      "source_quote": "The news reaching the church produced a tremendous sensation",
+      "suggested_fix": "La notizia, giunta alla chiesa, suscitò grande impressione",
+      "translation_quote": "La notizia, giunta alla chiesa, suscitò enorme scalpore"
     }
   ],
+  "finished_at": "2026-12-10T01:56:27+00:00",
   "id": "f0e91ed75ee311d47e5f6e180a4b0ce2",
   "issue_id": "5506718d-515a-46be-9107-b916f8f90710",
   "language": "ita",
@@ -168,7 +202,7 @@
     }
   },
   "protected": false,
-  "quality_score": 92,
+  "quality_score": 97,
   "rejection_reason": "Audit the full candidate against the authoritative English and substantiate each finding",
   "review_attempts": 2,
   "review_model": "gpt-6-luna",
@@ -188,7 +222,7 @@
     "total_reserved_usd": 0.086396,
     "version": 1
   },
-  "status": "in_batch",
+  "status": "complete",
   "translation_attempts": 2,
   "translation_key": "9dca07382e2069004b2885da8481085ad1efdf694f3158663b06fcb2eff8b6d1",
   "translation_model_actual": "gpt-6-luna"

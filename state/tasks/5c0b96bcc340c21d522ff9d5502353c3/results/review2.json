@@ -1,0 +1,38 @@
+{
+  "provenance": {
+    "model": "gpt-6-luna",
+    "request_id": "cc7d1a5f-d6cb-4bf9-a578-b7c25f3f0ab2",
+    "response_id": "chatcmpl-EtNK7kxRxwW9cQWdUIJfObazLzfvk",
+    "usage": {
+      "completion_tokens": 805,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 702,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 4774,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 3671,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 5579
+    }
+  },
+  "received_at": "2026-12-10T01:56:01+00:00",
+  "result": {
+    "findings": [
+      {
+        "location": "الاقتباس الكتابي، ٢ تيموثاوس ٤: ٣",
+        "severity": "minor",
+        "source_quote": "having itching ears",
+        "suggested_fix": "لهم آذان صاغية لما يوافق أهواءهم",
+        "translation_quote": "لهم آذان حكة"
+      }
+    ],
+    "findings_complete": true,
+    "passed": true,
+    "score": 98
+  }
+}

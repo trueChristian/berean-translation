@@ -1,0 +1,32 @@
+{
+  "received_at": "2026-12-10T01:56:09+00:00",
+  "response": {
+    "content": "{\"findings\":[{\"location\":\"Paragraph 1\",\"severity\":\"minor\",\"source_quote\":\"“crooked and perverse generation”\",\"suggested_fix\":\"Use the more idiomatic and faithful phrase “ett vrångt och förvänt släkte” instead of “ett vrångt och förvänt folk”.\" ,\"translation_quote\":\"”vrångt och förvänt folk”\"},{\"location\":\"Paragraph 2\",\"severity\":\"minor\",\"source_quote\":\"“Moment by moment—how secure it makes me feel.”\",\"suggested_fix\":\"Change to “Ögonblick för ögonblick – så trygg känner jag mig.”\",\"translation_quote\":\"”Ögonblick för ögonblick – så trygg jag känner mig.”\"}],\"findings_complete\":true,\"passed\":true,\"score\":97}",
+    "content_bytes": 666,
+    "content_evidence_truncated": false,
+    "content_sha256": "b57d5dc788df96810267fed5fc828ab772c8d09c29925b194083de933630ba13",
+    "finish_reason": "stop",
+    "model": "gpt-6-luna",
+    "outcome": "structured_response",
+    "provider_failure": null,
+    "usage": {
+      "completion_tokens": 767,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 586,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 6328,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 5225,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 7095
+    }
+  },
+  "review_attempts": 2,
+  "stage": "review2",
+  "translation_attempts": 2
+}

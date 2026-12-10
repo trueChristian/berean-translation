@@ -5,7 +5,6 @@
   "autonomous_recovery": false,
   "base_html_sha256": null,
   "base_metadata_sha256": null,
-  "batch": "9d7061e0cfa24266b0d161824177b6a1",
   "campaign": "auto-6d2c6dce4c5f91c1c06dcdf49200bf3063f29e1ff859831c1107407ad24eac27",
   "created_at": "2026-12-04T11:20:40+00:00",
   "events": [
@@ -68,25 +67,31 @@
         },
         "total_tokens": 12591
       }
+    },
+    {
+      "model": "gpt-6-luna",
+      "stage": "review2",
+      "usage": {
+        "completion_tokens": 1217,
+        "completion_tokens_details": {
+          "accepted_prediction_tokens": 0,
+          "audio_tokens": 0,
+          "reasoning_tokens": 1173,
+          "rejected_prediction_tokens": 0
+        },
+        "prompt_tokens": 8331,
+        "prompt_tokens_details": {
+          "audio_tokens": 0,
+          "cache_write_tokens": 7228,
+          "cached_tokens": 1100
+        },
+        "total_tokens": 9548
+      }
     }
   ],
   "failure_kind": "structured_response",
-  "findings": [
-    {
-      "location": "Final paragraph, closing quotation",
-      "severity": "major",
-      "source_quote": "“We will not hide them from their children, showing to the generations to come the praises of the Lord...”",
-      "suggested_fix": "Replace ״לא נכחד מבניהם, נספר לדור אחרון תהילות יהוה ועוזו, ונפלאותיו אשר עשה״ with ״לא נסתיר זאת מבניהם; נספר לדור הבא על תהילות יהוה, על עוזו ועל נפלאותיו אשר עשה״.",
-      "translation_quote": "״לא נכחד מבניהם, נספר לדור אחרון תהילות יהוה ועוזו, ונפלאותיו אשר עשה״"
-    },
-    {
-      "location": "Paragraph beginning ״בחינוך הצעירים״, sentence on punctuality",
-      "severity": "minor",
-      "source_quote": "“It is something to have punctuality in the observance of two hours each day, enforced from the very dawn of life.”",
-      "suggested_fix": "Replace ״יש ערך גם להקפדה על זמנים קבועים לשעתיים מדי יום, הנלמדת משחר החיים״ with ״יש ערך גם להקפדה על שתי שעות קבועות בכל יום, הנלמדת משחר החיים״.",
-      "translation_quote": "״יש ערך גם להקפדה על זמנים קבועים לשעתיים מדי יום, הנלמדת משחר החיים״"
-    }
-  ],
+  "findings": [],
+  "finished_at": "2026-12-10T01:56:01+00:00",
   "id": "5e8c4f0bd78a3c14e557d019d105173c",
   "issue_id": "5506718d-515a-46be-9107-b916f8f90710",
   "language": "heb",
@@ -175,7 +180,7 @@
     }
   },
   "protected": false,
-  "quality_score": 92,
+  "quality_score": 98,
   "rejection_reason": "Audit the full candidate against the authoritative English and substantiate each finding",
   "review_attempts": 2,
   "review_model": "gpt-6-luna",
@@ -195,7 +200,7 @@
     "total_reserved_usd": 0.09014,
     "version": 1
   },
-  "status": "in_batch",
+  "status": "complete",
   "translation_attempts": 2,
   "translation_key": "2c2509c7f87bec2cad03025a0e497ebf62b0e2afed7b8bc6d1168048527cb418",
   "translation_model_actual": "gpt-6-luna"

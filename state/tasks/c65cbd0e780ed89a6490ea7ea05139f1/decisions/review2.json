@@ -1,0 +1,21 @@
+{
+  "findings": [
+    {
+      "location": "Paragraph 1",
+      "severity": "minor",
+      "source_quote": "“and incidentally, the quickening of believers”",
+      "suggested_fix": "Replace “kwa bahati” with “na pia” to convey that the revival also refreshed believers, rather than suggesting this happened by chance.",
+      "translation_quote": "“na, kwa bahati, kuwahuisha waumini”"
+    },
+    {
+      "location": "Paragraph 3",
+      "severity": "major",
+      "source_quote": "“they were lead to the consecration of the whole body to the service of Christ’s kingdom”",
+      "suggested_fix": "Replace “kujitoa kwa mwili wote” with “kujitolea kwa jumuiya nzima” so the phrase refers to the whole community, not a physical body.",
+      "translation_quote": "“waliongozwa kujitoa kwa mwili wote kwa huduma ya ufalme wa Kristo”"
+    }
+  ],
+  "outcome": "quality_rejection",
+  "reason": null,
+  "stage": "review2"
+}

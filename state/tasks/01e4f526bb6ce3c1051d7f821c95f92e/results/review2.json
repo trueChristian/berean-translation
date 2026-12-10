@@ -1,0 +1,38 @@
+{
+  "provenance": {
+    "model": "gpt-6-luna",
+    "request_id": "eb620dde-2a31-4972-b53d-71dfa28ed3d0",
+    "response_id": "chatcmpl-EtNJkbH5jLxg39PFhyxndkap7ycln",
+    "usage": {
+      "completion_tokens": 728,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 621,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 6140,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 5037,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 6868
+    }
+  },
+  "received_at": "2026-12-10T01:55:44+00:00",
+  "result": {
+    "findings": [
+      {
+        "location": "Sam’s first paragraph",
+        "severity": "major",
+        "source_quote": "I humbled myself and prayed along with many other brothers in Christ",
+        "suggested_fix": "تواضعت وصليت مع إخوة كثيرين آخرين في المسيح",
+        "translation_quote": "وضعت نفسي وصليت مع إخوة كثيرين آخرين في المسيح"
+      }
+    ],
+    "findings_complete": true,
+    "passed": false,
+    "score": 96
+  }
+}

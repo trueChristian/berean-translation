@@ -5,7 +5,6 @@
   "autonomous_recovery": false,
   "base_html_sha256": null,
   "base_metadata_sha256": null,
-  "batch": "9d7061e0cfa24266b0d161824177b6a1",
   "campaign": "auto-6d2c6dce4c5f91c1c06dcdf49200bf3063f29e1ff859831c1107407ad24eac27",
   "created_at": "2026-12-04T11:20:40+00:00",
   "events": [
@@ -68,18 +67,40 @@
         },
         "total_tokens": 12036
       }
+    },
+    {
+      "model": "gpt-6-luna",
+      "stage": "review2",
+      "usage": {
+        "completion_tokens": 889,
+        "completion_tokens_details": {
+          "accepted_prediction_tokens": 0,
+          "audio_tokens": 0,
+          "reasoning_tokens": 797,
+          "rejected_prediction_tokens": 0
+        },
+        "prompt_tokens": 8336,
+        "prompt_tokens_details": {
+          "audio_tokens": 0,
+          "cache_write_tokens": 7233,
+          "cached_tokens": 1100
+        },
+        "total_tokens": 9225
+      }
     }
   ],
-  "failure_kind": "structured_response",
+  "failure": "Final review failed; a recovery continuation must pass admission",
+  "failure_kind": "quality_rejection",
   "findings": [
     {
-      "location": "Absatz zur Dürre, Aussage eines Ältesten",
+      "location": "Absatz 21",
       "severity": "major",
-      "source_quote": "“It tells us that Elisha was a man of like-passion”",
-      "suggested_fix": "„Dort steht, dass Elisa ein Mensch mit gleichen Empfindungen war; er betete, und es regnete nicht, und er betete, und es regnete.“",
-      "translation_quote": "„Dort steht, dass Elia ein Mensch mit gleichen Empfindungen war; er betete, und es regnete nicht, und er betete, und es regnete.“"
+      "source_quote": "“Tony was working in the dispensary”",
+      "suggested_fix": "„Tony arbeitete in der Krankenstation“",
+      "translation_quote": "„Tony arbeitete in der Ausgabestelle“"
     }
   ],
+  "finished_at": "2026-12-10T01:56:26+00:00",
   "id": "ecdcca264301f5c51c71aefe88f79ea2",
   "issue_id": "53fc67f3-b7cd-4f33-a6d7-1e506a2154b0",
   "language": "deu",
@@ -188,7 +209,7 @@
     "total_reserved_usd": 0.089938,
     "version": 1
   },
-  "status": "in_batch",
+  "status": "not_ready",
   "translation_attempts": 2,
   "translation_key": "7904812e56b98dc77304ac18a1f32593eccaa42e0816ae8a21f8dddab2af7533",
   "translation_model_actual": "gpt-6-luna"

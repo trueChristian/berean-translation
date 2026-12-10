@@ -1,0 +1,52 @@
+{
+  "provenance": {
+    "model": "gpt-6-luna",
+    "request_id": "80dc86b8-c943-4169-a384-3593d6652dc9",
+    "response_id": "chatcmpl-EtNJYbF7rwy9vK5a6syVmlVLewNqp",
+    "usage": {
+      "completion_tokens": 1324,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 938,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 20118,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 19015,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 21442
+    }
+  },
+  "received_at": "2026-12-10T01:56:18+00:00",
+  "result": {
+    "findings": [
+      {
+        "location": "脚注3",
+        "severity": "major",
+        "source_quote": "“the term ‘Anabaptist’ generally refers to the non-resistant groups”",
+        "suggested_fix": "将“主张非暴力抵抗的群体”改为“主张不抵抗的群体”或“非抵抗主义群体”，以表达拒绝抵抗的意思。",
+        "translation_quote": "“再洗礼派”一词通常指源自重洗运动、主张非暴力抵抗的群体。"
+      },
+      {
+        "location": "正文：萨特勒意识到再洗礼派运动需要巩固一段",
+        "severity": "major",
+        "source_quote": "“The term ‘Anabaptists’ was being loosely applied to libertarians, mystics, and even militant social rebels.”",
+        "suggested_fix": "将“自由意志论者”改为“放纵派”或其他能表达此处历史语境中 libertarians（放纵派）含义的说法。",
+        "translation_quote": "“再洗礼派”这一称呼被宽泛地用于自由意志论者、神秘主义者，甚至激进的社会反叛者。"
+      },
+      {
+        "location": "脚注3",
+        "severity": "major",
+        "source_quote": "“The libertines, mystics, and militant social revolutionaries failed to crystallize into anything enduring.”",
+        "suggested_fix": "将“自由意志论者”改为“放纵派”或其他能表达 libertines 含义的说法。",
+        "translation_quote": "自由意志论者、神秘主义者和激进的社会革命者未能发展成任何持久的团体。"
+      }
+    ],
+    "findings_complete": true,
+    "passed": false,
+    "score": 91
+  }
+}

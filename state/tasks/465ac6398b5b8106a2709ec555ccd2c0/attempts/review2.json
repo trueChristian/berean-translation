@@ -1,0 +1,32 @@
+{
+  "received_at": "2026-12-10T01:55:56+00:00",
+  "response": {
+    "content": "{\"findings\":[{\"location\":\"Poem, line 12\",\"severity\":\"minor\",\"source_quote\":\"For I will not trust in my bow, neither shall my sword save me.\",\"suggested_fix\":\"Car je ne me confierai pas en mon arc, et mon épée ne me sauvera pas.\",\"translation_quote\":\"Car je ne me confie pas en mon arc, et mon épée ne me sauvera pas.\"}],\"findings_complete\":true,\"passed\":true,\"score\":98}",
+    "content_bytes": 374,
+    "content_evidence_truncated": false,
+    "content_sha256": "00577309dcf4f4c8ca14ba9cbd1fae1c65e65a5f485498edca8a8c889f8179a7",
+    "finish_reason": "stop",
+    "model": "gpt-6-luna",
+    "outcome": "structured_response",
+    "provider_failure": null,
+    "usage": {
+      "completion_tokens": 458,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 342,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 1953,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 850,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 2411
+    }
+  },
+  "review_attempts": 2,
+  "stage": "review2",
+  "translation_attempts": 2
+}

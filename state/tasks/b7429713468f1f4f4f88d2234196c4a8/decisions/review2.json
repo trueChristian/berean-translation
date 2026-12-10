@@ -1,0 +1,28 @@
+{
+  "findings": [
+    {
+      "location": "Paragraf 4",
+      "severity": "major",
+      "source_quote": "“With their whole heart they had sought deliverance from the guilt of sin, but also from the power of sin.”",
+      "suggested_fix": "Ganti “pembebasan dari kesalahan akibat dosa” dengan “pembebasan dari kesalahan dan hukuman dosa” agar makna guilt of sin tidak berubah menjadi kesalahan yang disebabkan oleh dosa.",
+      "translation_quote": "“Dengan segenap hati, mereka mencari pembebasan dari kesalahan akibat dosa, tetapi juga dari kuasa dosa.”"
+    },
+    {
+      "location": "Paragraf 6, kutipan doa McCheyne",
+      "severity": "major",
+      "source_quote": "“Lord make me as holy as a pardoned sinner can be”",
+      "suggested_fix": "Terjemahkan perbandingannya sebagai “Tuhan, jadikanlah aku sekudus mungkin, sebagaimana seorang berdosa yang telah diampuni dapat menjadi.”",
+      "translation_quote": "“Tuhan, jadikanlah aku sekudus mungkin bagi seorang berdosa yang telah diampuni”"
+    },
+    {
+      "location": "Paragraf 3",
+      "severity": "major",
+      "source_quote": "“After they had for a couple of years been having their nightly fellowship meetings”",
+      "suggested_fix": "Ganti “selama beberapa tahun” dengan “selama beberapa tahun” hanya jika yang dimaksud memang beberapa tahun; untuk mempertahankan angka sumber, gunakan “selama sekitar dua tahun mengadakan pertemuan persekutuan setiap malam.”",
+      "translation_quote": "“Setelah selama beberapa tahun mengadakan pertemuan persekutuan setiap malam”"
+    }
+  ],
+  "outcome": "quality_rejection",
+  "reason": null,
+  "stage": "review2"
+}

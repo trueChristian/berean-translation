@@ -1,0 +1,38 @@
+{
+  "provenance": {
+    "model": "gpt-6-luna",
+    "request_id": "e0673178-e12e-4e96-b4a0-4c3166ce6069",
+    "response_id": "chatcmpl-EtNKBejIsKj11YHMB7mdDYciN4Ddr",
+    "usage": {
+      "completion_tokens": 764,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 649,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 22758,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 21655,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 23522
+    }
+  },
+  "received_at": "2026-12-10T01:55:56+00:00",
+  "result": {
+    "findings": [
+      {
+        "location": "Opening scene, paragraph 7",
+        "severity": "minor",
+        "source_quote": "“His position had been rich, safe, and powerful”",
+        "suggested_fix": "“তাঁর পদটি ছিল লাভজনক, নিরাপদ ও ক্ষমতাবান”",
+        "translation_quote": "“তাঁর পদ ছিল সম্মানজনক, নিরাপদ ও ক্ষমতাবান”"
+      }
+    ],
+    "findings_complete": true,
+    "passed": true,
+    "score": 97
+  }
+}

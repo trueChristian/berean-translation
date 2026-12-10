@@ -1,0 +1,14 @@
+{
+  "findings": [
+    {
+      "location": "Sam’s first paragraph",
+      "severity": "major",
+      "source_quote": "I humbled myself and prayed along with many other brothers in Christ",
+      "suggested_fix": "تواضعت وصليت مع إخوة كثيرين آخرين في المسيح",
+      "translation_quote": "وضعت نفسي وصليت مع إخوة كثيرين آخرين في المسيح"
+    }
+  ],
+  "outcome": "quality_rejection",
+  "reason": null,
+  "stage": "review2"
+}

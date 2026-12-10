@@ -1,0 +1,32 @@
+{
+  "received_at": "2026-12-10T01:55:59+00:00",
+  "response": {
+    "content": "{\"findings\":[{\"location\":\"HTML, paragraph beginning «Nehemja var initiativtakeren»\",\"severity\":\"minor\",\"source_quote\":\"During this time, God infused a vision in Nehemiah to rebuild the walls and repair the gates\",\"suggested_fix\":\"I denne tiden inngjøt Gud Nehemja en visjon om å gjenoppbygge murene og sette portene i stand\",\"translation_quote\":\"I denne tiden inngyt Gud en visjon i Nehemja om å gjenoppbygge murene og sette portene i stand\"},{\"location\":\"HTML, same paragraph\",\"severity\":\"minor\",\"source_quote\":\"Imagine this exercise before the Lord.\",\"suggested_fix\":\"Tenk deg denne øvelsen framfor Herren.\",\"translation_quote\":\"Tenk deg denne øvelsen for Herren.\"}],\"findings_complete\":true,\"passed\":true,\"score\":98}",
+    "content_bytes": 726,
+    "content_evidence_truncated": false,
+    "content_sha256": "b18f6138af1c28a8ece001d37b4267752ee1379c0bafa8d576f988c8bfadc7b7",
+    "finish_reason": "stop",
+    "model": "gpt-6-luna",
+    "outcome": "structured_response",
+    "provider_failure": null,
+    "usage": {
+      "completion_tokens": 1036,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 837,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 7507,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 6404,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 8543
+    }
+  },
+  "review_attempts": 2,
+  "stage": "review2",
+  "translation_attempts": 2
+}

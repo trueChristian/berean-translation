@@ -5,7 +5,6 @@
   "autonomous_recovery": false,
   "base_html_sha256": null,
   "base_metadata_sha256": null,
-  "batch": "9d7061e0cfa24266b0d161824177b6a1",
   "campaign": "auto-6d2c6dce4c5f91c1c06dcdf49200bf3063f29e1ff859831c1107407ad24eac27",
   "created_at": "2026-12-04T11:20:39+00:00",
   "events": [
@@ -68,18 +67,39 @@
         },
         "total_tokens": 6919
       }
+    },
+    {
+      "model": "gpt-6-luna",
+      "stage": "review2",
+      "usage": {
+        "completion_tokens": 632,
+        "completion_tokens_details": {
+          "accepted_prediction_tokens": 0,
+          "audio_tokens": 0,
+          "reasoning_tokens": 502,
+          "rejected_prediction_tokens": 0
+        },
+        "prompt_tokens": 4947,
+        "prompt_tokens_details": {
+          "audio_tokens": 0,
+          "cache_write_tokens": 3844,
+          "cached_tokens": 1100
+        },
+        "total_tokens": 5579
+      }
     }
   ],
   "failure_kind": "structured_response",
   "findings": [
     {
-      "location": "Self Control, Proverbs 25:28 quotation",
-      "severity": "major",
-      "source_quote": "“He that hath no rule over his own spirit is like a city that is broken down, and without walls.”",
-      "suggested_fix": "”جو اپنی روح پر قابو نہیں رکھتا، وہ اُس شہر کی مانند ہے جس کی فصیل ڈھا دی گئی ہو اور جس کی دیواریں نہ ہوں۔“",
-      "translation_quote": "”جو اپنے غصے پر قابو نہیں رکھتا، وہ اس شہر کی مانند ہے جس کی فصیل ڈھا دی گئی ہو اور جس کی دیواریں نہ ہوں۔“"
+      "location": "Opening letter, paragraph beginning “Fathers, God is there with you”",
+      "severity": "minor",
+      "source_quote": "“Pick up the tools with your hands and open it, and begin to speak.”",
+      "suggested_fix": "“اپنے ہاتھوں سے اوزار اٹھاؤ، خدا کا کلام کھولو اور بولنا شروع کرو۔”",
+      "translation_quote": "“اپنے ہاتھوں سے اوزار اٹھاؤ، اسے کھولو اور بولنا شروع کرو۔”"
     }
   ],
+  "finished_at": "2026-12-10T01:56:22+00:00",
   "id": "d8aea052ba87a18f364707db54adf914",
   "issue_id": "53fc67f3-b7cd-4f33-a6d7-1e506a2154b0",
   "language": "urd",
@@ -168,7 +188,7 @@
     }
   },
   "protected": false,
-  "quality_score": 93,
+  "quality_score": 97,
   "rejection_reason": "Audit the full candidate against the authoritative English and substantiate each finding",
   "review_attempts": 2,
   "review_model": "gpt-6-luna",
@@ -188,7 +208,7 @@
     "total_reserved_usd": 0.087751,
     "version": 1
   },
-  "status": "in_batch",
+  "status": "complete",
   "translation_attempts": 2,
   "translation_key": "858c0bd036ec9ec776aa49ad2675e99ccf88951870d16527d8ce6d7b6fb841b2",
   "translation_model_actual": "gpt-6-luna"

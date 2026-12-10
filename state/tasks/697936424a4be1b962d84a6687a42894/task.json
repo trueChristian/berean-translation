@@ -5,7 +5,6 @@
   "autonomous_recovery": false,
   "base_html_sha256": null,
   "base_metadata_sha256": null,
-  "batch": "9d7061e0cfa24266b0d161824177b6a1",
   "campaign": "auto-6d2c6dce4c5f91c1c06dcdf49200bf3063f29e1ff859831c1107407ad24eac27",
   "created_at": "2026-12-04T11:20:39+00:00",
   "events": [
@@ -68,18 +67,31 @@
         },
         "total_tokens": 8826
       }
+    },
+    {
+      "model": "gpt-6-luna",
+      "stage": "review2",
+      "usage": {
+        "completion_tokens": 684,
+        "completion_tokens_details": {
+          "accepted_prediction_tokens": 0,
+          "audio_tokens": 0,
+          "reasoning_tokens": 646,
+          "rejected_prediction_tokens": 0
+        },
+        "prompt_tokens": 6183,
+        "prompt_tokens_details": {
+          "audio_tokens": 0,
+          "cache_write_tokens": 5080,
+          "cached_tokens": 1100
+        },
+        "total_tokens": 6867
+      }
     }
   ],
   "failure_kind": "structured_response",
-  "findings": [
-    {
-      "location": "Sam’s account, paragraph beginning “From that moment everything has been different”",
-      "severity": "major",
-      "source_quote": "“If any household be in Christ, it is a new house. Old things are passed away; behold all things are become new.”",
-      "suggested_fix": "Preserve the source’s household/new-house image, for example: „Wenn ein Haushalt in Christus ist, ist er ein neues Haus. Das Alte ist vergangen; siehe, alles ist neu geworden.“",
-      "translation_quote": "„Wenn jemand in Christus ist, ist er eine neue Kreatur. Das Alte ist vergangen; siehe, alles ist neu geworden.“"
-    }
-  ],
+  "findings": [],
+  "finished_at": "2026-12-10T01:56:04+00:00",
   "id": "697936424a4be1b962d84a6687a42894",
   "issue_id": "53fc67f3-b7cd-4f33-a6d7-1e506a2154b0",
   "language": "deu",
@@ -168,7 +180,7 @@
     }
   },
   "protected": false,
-  "quality_score": 94,
+  "quality_score": 100,
   "rejection_reason": "Audit the full candidate against the authoritative English and substantiate each finding",
   "review_attempts": 2,
   "review_model": "gpt-6-luna",
@@ -188,7 +200,7 @@
     "total_reserved_usd": 0.088595,
     "version": 1
   },
-  "status": "in_batch",
+  "status": "complete",
   "translation_attempts": 2,
   "translation_key": "31932535e112a1c867b0d5ad2a14e41e1b0f8b51e9d3994f2c6636a08ec9e1fb",
   "translation_model_actual": "gpt-6-luna"

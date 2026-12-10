@@ -1,0 +1,32 @@
+{
+  "received_at": "2026-12-10T01:55:47+00:00",
+  "response": {
+    "content": "{\"findings\":[{\"location\":\"Final prayer paragraph\",\"severity\":\"major\",\"source_quote\":\"“a realization of the active hunger for Christ felt by many”\",\"suggested_fix\":\"Remplacer « la faim ardente du Christ ressentie par beaucoup » par « la faim ardente de Christ ressentie par beaucoup » (ou « le désir ardent de Christ que ressentent beaucoup de gens »).\",\"translation_quote\":\"« la prise de conscience de la faim ardente du Christ ressentie par beaucoup »\"}],\"findings_complete\":true,\"passed\":false,\"score\":93}",
+    "content_bytes": 520,
+    "content_evidence_truncated": false,
+    "content_sha256": "93d5fa34cb9229020ceced7e61c725b2c79ec74301f7bcb51446a6e621f8db53",
+    "finish_reason": "stop",
+    "model": "gpt-6-luna",
+    "outcome": "structured_response",
+    "provider_failure": null,
+    "usage": {
+      "completion_tokens": 688,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 552,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 11028,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 9925,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 11716
+    }
+  },
+  "review_attempts": 2,
+  "stage": "review2",
+  "translation_attempts": 2
+}

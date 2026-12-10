@@ -1,0 +1,32 @@
+{
+  "received_at": "2026-12-10T01:56:11+00:00",
+  "response": {
+    "content": "{\"findings\":[{\"location\":\"Opening editorial paragraph\",\"severity\":\"minor\",\"source_quote\":\"“Many times when we find the wait of prayer”\",\"suggested_fix\":\"«Πολλές φορές, όταν βιώνουμε την αναμονή στην προσευχή»\",\"translation_quote\":\"«Πολλές φορές, όταν βρίσκουμε την αναμονή της προσευχής»\"}],\"findings_complete\":true,\"passed\":true,\"score\":98}",
+    "content_bytes": 440,
+    "content_evidence_truncated": false,
+    "content_sha256": "6275f3eff9bead568deb37d25a3251bfcade6bc80d3b99209f7aeb665209604b",
+    "finish_reason": "stop",
+    "model": "gpt-6-luna",
+    "outcome": "structured_response",
+    "provider_failure": null,
+    "usage": {
+      "completion_tokens": 818,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 703,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 7498,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 6395,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 8316
+    }
+  },
+  "review_attempts": 2,
+  "stage": "review2",
+  "translation_attempts": 2
+}

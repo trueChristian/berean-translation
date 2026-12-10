@@ -1,0 +1,14 @@
+{
+  "findings": [
+    {
+      "location": "HTML paragraph 3, sentence 2",
+      "severity": "major",
+      "source_quote": "Keep experiencing the satisfaction that I am.",
+      "suggested_fix": "내가 곧 네 만족이라는 사실을 계속 누려라.",
+      "translation_quote": "내가 주는 만족을 계속 누려라."
+    }
+  ],
+  "outcome": "quality_rejection",
+  "reason": null,
+  "stage": "review2"
+}

@@ -1,0 +1,32 @@
+{
+  "received_at": "2026-12-10T01:56:26+00:00",
+  "response": {
+    "content": "{\"findings\":[{\"location\":\"Akrostikon, list of six lines\",\"severity\":\"minor\",\"source_quote\":\"“Christ … Expects … Christians … To … Teach … Purity”\",\"suggested_fix\":\"Gör den svenska minnesramsan konsekvent: varje understruken bokstav bör motsvara både det svenska ordets begynnelsebokstav och den angivna bibelbokens begynnelsebokstav, eller förklara att bokstäverna bygger på de engelska orden.\",\"translation_quote\":\"“Kristus (1 Korintherbrevet) … Förväntar sig (Efesierbrevet) … Att (1 Timotheosbrevet) … Undervisa (Titusbrevet) … Renhet (1 Petrusbrevet)”\"}],\"findings_complete\":true,\"passed\":true,\"score\":98}",
+    "content_bytes": 643,
+    "content_evidence_truncated": false,
+    "content_sha256": "c5a412f6a3ccdaea4197e47a336efa2f385b92d4037e0154ffd2801ac308150c",
+    "finish_reason": "stop",
+    "model": "gpt-6-luna",
+    "outcome": "structured_response",
+    "provider_failure": null,
+    "usage": {
+      "completion_tokens": 1110,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 914,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 19316,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 18213,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 20426
+    }
+  },
+  "review_attempts": 1,
+  "stage": "review2",
+  "translation_attempts": 2
+}

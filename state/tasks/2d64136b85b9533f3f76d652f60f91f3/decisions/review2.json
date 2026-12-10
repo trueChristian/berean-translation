@@ -1,0 +1,14 @@
+{
+  "findings": [
+    {
+      "location": "Scripture quotation, Acts 16:31",
+      "severity": "major",
+      "source_quote": "“Believe on the Lord Jesus Christ, and thou shalt be saved, and thy house.”",
+      "suggested_fix": "«Tro på Herren Jesus Kristus, så skal du bli frelst, du og ditt hus.» Apostlenes gjerninger 16:31",
+      "translation_quote": "«Tro på Herren Jesus, så skal du bli frelst, du og ditt hus.»"
+    }
+  ],
+  "outcome": "quality_rejection",
+  "reason": null,
+  "stage": "review2"
+}

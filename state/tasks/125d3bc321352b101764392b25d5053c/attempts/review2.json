@@ -1,0 +1,32 @@
+{
+  "received_at": "2026-12-10T01:55:47+00:00",
+  "response": {
+    "content": "{\"findings\":[{\"location\":\"First paragraph\",\"severity\":\"minor\",\"source_quote\":\"His own preface best describes\",\"suggested_fix\":\"Zijn eigen voorwoord beschrijft het best\",\"translation_quote\":\"Zijn eigen voorwoord beschrijft\"}],\"findings_complete\":true,\"passed\":true,\"score\":99}",
+    "content_bytes": 275,
+    "content_evidence_truncated": false,
+    "content_sha256": "0fffe5cfeb01eb0851478aacde44f9a3ca7399b6d2772fd249a57aaf5c180f63",
+    "finish_reason": "stop",
+    "model": "gpt-6-luna",
+    "outcome": "structured_response",
+    "provider_failure": null,
+    "usage": {
+      "completion_tokens": 577,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 500,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 3699,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 2596,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 4276
+    }
+  },
+  "review_attempts": 1,
+  "stage": "review2",
+  "translation_attempts": 2
+}

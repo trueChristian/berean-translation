@@ -1,0 +1,14 @@
+{
+  "findings": [
+    {
+      "location": "HTML, poem, stanza 2, line 1",
+      "severity": "major",
+      "source_quote": "The books you read, the things you buy,",
+      "suggested_fix": "Книги, что читаешь ты, и вещи, что покупаешь…",
+      "translation_quote": "Книги, что читаешь ты,"
+    }
+  ],
+  "outcome": "not_ready",
+  "reason": "Final review failed; a recovery continuation must pass admission",
+  "stage": "terminal"
+}

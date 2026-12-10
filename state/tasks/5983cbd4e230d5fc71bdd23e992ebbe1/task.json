@@ -5,7 +5,6 @@
   "autonomous_recovery": false,
   "base_html_sha256": null,
   "base_metadata_sha256": null,
-  "batch": "9d7061e0cfa24266b0d161824177b6a1",
   "campaign": "auto-6d2c6dce4c5f91c1c06dcdf49200bf3063f29e1ff859831c1107407ad24eac27",
   "created_at": "2026-12-04T11:20:39+00:00",
   "events": [
@@ -68,18 +67,40 @@
         },
         "total_tokens": 5140
       }
+    },
+    {
+      "model": "gpt-6-luna",
+      "stage": "review2",
+      "usage": {
+        "completion_tokens": 167,
+        "completion_tokens_details": {
+          "accepted_prediction_tokens": 0,
+          "audio_tokens": 0,
+          "reasoning_tokens": 0,
+          "rejected_prediction_tokens": 0
+        },
+        "prompt_tokens": 3773,
+        "prompt_tokens_details": {
+          "audio_tokens": 0,
+          "cache_write_tokens": 2670,
+          "cached_tokens": 1100
+        },
+        "total_tokens": 3940
+      }
     }
   ],
-  "failure_kind": "structured_response",
+  "failure": "Final review failed; a recovery continuation must pass admission",
+  "failure_kind": "quality_rejection",
   "findings": [
     {
-      "location": "HTML, paragraph 4",
+      "location": "Primo paragrafo, citazione della prefazione",
       "severity": "major",
-      "source_quote": "If you attain your best, you have not commenced Christ.",
-      "suggested_fix": "Anche se raggiungete il vostro meglio, non avete ancora cominciato a vivere Cristo.",
-      "translation_quote": "Anche se raggiungete il vostro meglio, non avete ancora cominciato a conoscere Cristo."
+      "source_quote": "“weariness can only overtake if too much is read without quiet meditation”",
+      "suggested_fix": "Sostituire «la stanchezza può sopraggiungere solo se si legge troppo senza una meditazione tranquilla» con «la stanchezza può sopraggiungere se si legge troppo senza una meditazione tranquilla» oppure «la stanchezza sopraggiunge soltanto quando si legge troppo senza una meditazione tranquilla».",
+      "translation_quote": "«la stanchezza può sopraggiungere solo se si legge troppo senza una meditazione tranquilla»"
     }
   ],
+  "finished_at": "2026-12-10T01:56:00+00:00",
   "id": "5983cbd4e230d5fc71bdd23e992ebbe1",
   "issue_id": "53fc67f3-b7cd-4f33-a6d7-1e506a2154b0",
   "language": "ita",
@@ -168,7 +189,7 @@
     }
   },
   "protected": false,
-  "quality_score": 93,
+  "quality_score": 96,
   "rejection_reason": "Audit the full candidate against the authoritative English and substantiate each finding",
   "review_attempts": 2,
   "review_model": "gpt-6-luna",
@@ -188,7 +209,7 @@
     "total_reserved_usd": 0.08714,
     "version": 1
   },
-  "status": "in_batch",
+  "status": "not_ready",
   "translation_attempts": 2,
   "translation_key": "f585602076a22c43dada44ec4e4a04c6667580fb59fceb8c7fc7b4c0f7086da0",
   "translation_model_actual": "gpt-6-luna"

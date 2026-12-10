@@ -1,0 +1,14 @@
+{
+  "findings": [
+    {
+      "location": "Absatz 21",
+      "severity": "major",
+      "source_quote": "“Tony was working in the dispensary”",
+      "suggested_fix": "„Tony arbeitete in der Krankenstation“",
+      "translation_quote": "„Tony arbeitete in der Ausgabestelle“"
+    }
+  ],
+  "outcome": "quality_rejection",
+  "reason": null,
+  "stage": "review2"
+}

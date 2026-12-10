@@ -1,0 +1,32 @@
+{
+  "received_at": "2026-12-10T01:56:19+00:00",
+  "response": {
+    "content": "{\"findings\":[{\"location\":\"First body paragraph\",\"severity\":\"major\",\"source_quote\":\"The one world religious whore of Revelations is emerging quickly.\",\"suggested_fix\":\"Die Hure der Ein-Welt-Religion aus der Offenbarung tritt rasch hervor.\",\"translation_quote\":\"Die weltweite religiöse Hure aus der Offenbarung tritt rasch hervor.\"}],\"findings_complete\":true,\"passed\":false,\"score\":93}",
+    "content_bytes": 384,
+    "content_evidence_truncated": false,
+    "content_sha256": "842d6d48fd853273b155a7daf6baa990f0a6db4fe783f03ba9065880c3db7b71",
+    "finish_reason": "stop",
+    "model": "gpt-6-luna",
+    "outcome": "structured_response",
+    "provider_failure": null,
+    "usage": {
+      "completion_tokens": 1004,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 897,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 4889,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 3786,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 5893
+    }
+  },
+  "review_attempts": 2,
+  "stage": "review2",
+  "translation_attempts": 2
+}

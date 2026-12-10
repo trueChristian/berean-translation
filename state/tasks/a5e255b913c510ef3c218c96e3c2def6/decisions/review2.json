@@ -1,0 +1,14 @@
+{
+  "findings": [
+    {
+      "location": "HTML blockquote, first Scripture quotation (Första Timotheosbrevet 4:1–2)",
+      "severity": "major",
+      "source_quote": "“speaking lies in hypocrisy; having their conscience seared with a hot iron”",
+      "suggested_fix": "Replace “förledda av hycklare som talar lögn och har fått sina samveten brännmärkta” with “som talar lögn i hyckleri och har fått sina samveten brännmärkta”.",
+      "translation_quote": "“förledda av hycklare som talar lögn och har fått sina samveten brännmärkta”"
+    }
+  ],
+  "outcome": "quality_rejection",
+  "reason": null,
+  "stage": "review2"
+}

@@ -5,7 +5,6 @@
   "autonomous_recovery": false,
   "base_html_sha256": null,
   "base_metadata_sha256": null,
-  "batch": "9d7061e0cfa24266b0d161824177b6a1",
   "campaign": "auto-6d2c6dce4c5f91c1c06dcdf49200bf3063f29e1ff859831c1107407ad24eac27",
   "created_at": "2026-12-04T11:20:39+00:00",
   "events": [
@@ -68,18 +67,53 @@
         },
         "total_tokens": 10116
       }
+    },
+    {
+      "model": "gpt-6-luna",
+      "stage": "review2",
+      "usage": {
+        "completion_tokens": 1273,
+        "completion_tokens_details": {
+          "accepted_prediction_tokens": 0,
+          "audio_tokens": 0,
+          "reasoning_tokens": 908,
+          "rejected_prediction_tokens": 0
+        },
+        "prompt_tokens": 6870,
+        "prompt_tokens_details": {
+          "audio_tokens": 0,
+          "cache_write_tokens": 5767,
+          "cached_tokens": 1100
+        },
+        "total_tokens": 8143
+      }
     }
   ],
   "failure_kind": "structured_response",
   "findings": [
     {
-      "location": "চতুর্থ অনুচ্ছেদ",
-      "severity": "major",
-      "source_quote": "J’s mother shared with me that J had been molested by her boyfriend.",
-      "suggested_fix": "জে-র মা আমাকে জানালেন যে জে তার প্রেমিকের দ্বারা যৌন নির্যাতনের শিকার হয়েছে।",
-      "translation_quote": "জে-র মা আমাকে জানালেন যে জে তার মায়ের প্রেমিকের দ্বারা যৌন নির্যাতনের শিকার হয়েছে।"
+      "location": "HTML paragraph 4",
+      "severity": "minor",
+      "source_quote": "We were challenged by some tapes to shelter our children. ... I had received the call to shelter my children",
+      "suggested_fix": "Use a Bengali expression meaning “protect/keep our children safe,” rather than “hide them away”; for example, replace “আড়ালে-আবডালে আগলে রাখার” and “সন্তানদের আড়ালে-আবডালে রাখার” with “সন্তানদের সুরক্ষিত রাখার”.",
+      "translation_quote": "আমাদের সন্তানদের আড়ালে-আবডালে আগলে রাখার পরামর্শ দেওয়া হয়েছিল। ... সন্তানদের আড়ালে-আবডালে রাখার আহ্বান পেয়ে"
+    },
+    {
+      "location": "HTML paragraph 8",
+      "severity": "minor",
+      "source_quote": "the leggings or heavy tights in winter would keep their legs warm and covered",
+      "suggested_fix": "Replace “মোটা আঁটসাঁট পায়জামা” with “মোটা আঁটসাঁট স্টকিংস” or another Bengali term for heavy tights.",
+      "translation_quote": "শীতকালে লেগিংস বা মোটা আঁটসাঁট পায়জামা তাদের পা গরম ও ঢাকা রাখবে।"
+    },
+    {
+      "location": "HTML paragraph 7",
+      "severity": "minor",
+      "source_quote": "it could arouse thoughts and temptations",
+      "suggested_fix": "Correct “প্রলোভনা” to “প্রলোভন”.",
+      "translation_quote": "এতে চিন্তা ও প্রলোভনা জেগে উঠতে পারে"
     }
   ],
+  "finished_at": "2026-12-10T01:55:49+00:00",
   "id": "1be6869700f2db173c59bc4c04deda46",
   "issue_id": "53fc67f3-b7cd-4f33-a6d7-1e506a2154b0",
   "language": "ben",
@@ -168,7 +202,7 @@
     }
   },
   "protected": false,
-  "quality_score": 92,
+  "quality_score": 96,
   "rejection_reason": "Audit the full candidate against the authoritative English and substantiate each finding",
   "review_attempts": 2,
   "review_model": "gpt-6-luna",
@@ -188,7 +222,7 @@
     "total_reserved_usd": 0.088799,
     "version": 1
   },
-  "status": "in_batch",
+  "status": "complete",
   "translation_attempts": 2,
   "translation_key": "6a89dbe75562ac7392d5e13c43ddee9cf6e1686269248b9afbb040594f5e8bb8",
   "translation_model_actual": "gpt-6-luna"

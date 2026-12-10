@@ -1,0 +1,32 @@
+{
+  "received_at": "2026-12-10T01:56:17+00:00",
+  "response": {
+    "content": "{\"findings\":[{\"location\":\"HTML paragraph 2\",\"severity\":\"minor\",\"source_quote\":\"Their mother, who was an invalid\",\"suggested_fix\":\"وقبيل مغادرتهم، نادتهم أمهم، وكانت طريحة الفراش، إلى جوار سريرها وقالت:\",\"translation_quote\":\"نادتهم أمهم، وكانت مقعدة، إلى جوار سريرها وقالت:\"}],\"findings_complete\":true,\"passed\":true,\"score\":98}",
+    "content_bytes": 426,
+    "content_evidence_truncated": false,
+    "content_sha256": "e621fcd21fe2df1e419456fe0bc9b238e1ea9ab9e7d7801be3889513bce1b71e",
+    "finish_reason": "stop",
+    "model": "gpt-6-luna",
+    "outcome": "structured_response",
+    "provider_failure": null,
+    "usage": {
+      "completion_tokens": 758,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 639,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 2639,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 1536,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 3397
+    }
+  },
+  "review_attempts": 1,
+  "stage": "review2",
+  "translation_attempts": 2
+}

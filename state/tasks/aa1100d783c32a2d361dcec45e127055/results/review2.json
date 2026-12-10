@@ -1,0 +1,38 @@
+{
+  "provenance": {
+    "model": "gpt-6-luna",
+    "request_id": "c92ea474-6c2a-43c0-9501-05318f3d43d8",
+    "response_id": "chatcmpl-EtNJmEoXAn6pyirokuUcUCra6ck18",
+    "usage": {
+      "completion_tokens": 790,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 661,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 6432,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 5329,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 7222
+    }
+  },
+  "received_at": "2026-12-10T01:56:14+00:00",
+  "result": {
+    "findings": [
+      {
+        "location": "Paragraph beginning “Toe het ons gewonder hoe ’n meisie…”",
+        "severity": "minor",
+        "source_quote": "“the leggings or heavy tights in winter would keep their legs warm and covered”",
+        "suggested_fix": "“En leggings of dik sykouse sou hulle bene in die winter warm en bedek hou.”",
+        "translation_quote": "“die langbroeke of dik sykouse in die winter sou hulle bene warm en bedek hou”"
+      }
+    ],
+    "findings_complete": true,
+    "passed": true,
+    "score": 98
+  }
+}

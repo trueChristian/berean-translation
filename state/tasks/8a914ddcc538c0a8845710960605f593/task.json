@@ -5,7 +5,6 @@
   "autonomous_recovery": false,
   "base_html_sha256": null,
   "base_metadata_sha256": null,
-  "batch": "9d7061e0cfa24266b0d161824177b6a1",
   "campaign": "auto-6d2c6dce4c5f91c1c06dcdf49200bf3063f29e1ff859831c1107407ad24eac27",
   "created_at": "2026-12-04T11:20:39+00:00",
   "events": [
@@ -68,32 +67,39 @@
         },
         "total_tokens": 20462
       }
+    },
+    {
+      "model": "gpt-6-luna",
+      "stage": "review2",
+      "usage": {
+        "completion_tokens": 795,
+        "completion_tokens_details": {
+          "accepted_prediction_tokens": 0,
+          "audio_tokens": 0,
+          "reasoning_tokens": 690,
+          "rejected_prediction_tokens": 0
+        },
+        "prompt_tokens": 13397,
+        "prompt_tokens_details": {
+          "audio_tokens": 0,
+          "cache_write_tokens": 12294,
+          "cached_tokens": 1100
+        },
+        "total_tokens": 14192
+      }
     }
   ],
   "failure_kind": "structured_response",
   "findings": [
     {
-      "location": "Kate’s mother, paragraph beginning “Through this emotional and physical tragedy”",
-      "severity": "major",
-      "source_quote": "“As the Father healed her broken soul, her body was also healed, almost instantly.”",
-      "suggested_fix": "“जब परमपिता परमेश्वर ने उनकी टूटी हुई आत्मा को चंगा किया, तो उनका शरीर भी लगभग तुरंत चंगा हो गया।”",
-      "translation_quote": "“जब पिता ने उनकी टूटी हुई आत्मा को चंगा किया, तो उनका शरीर भी लगभग तुरंत चंगा हो गया।”"
-    },
-    {
-      "location": "Early years of training, paragraph beginning “It was the 1830’s in England”",
-      "severity": "major",
-      "source_quote": "“Do you suppose this had anything to do with the clear testimony of nonconformity that the Salvation Army had for many years?”",
-      "suggested_fix": "“क्या तुम्हें लगता है कि उद्धार सेना की कई वर्षों तक बनी रही संसार के अनुरूप न चलने की स्पष्ट गवाही का इससे कोई संबंध था?”",
-      "translation_quote": "“क्या तुम्हें लगता है कि उद्धार सेना की कई वर्षों तक बनी रही स्पष्ट असंगतता की गवाही का इससे कोई संबंध था?”"
-    },
-    {
-      "location": "Holy childhood activities — “Playing House”",
+      "location": "HOLY CHILDHOOD ACTIVITIES, list item heading “Playing House”",
       "severity": "minor",
-      "source_quote": "“They will need a spanking”",
-      "suggested_fix": "“उन्हें कभी-कभी पिटाई भी पड़ेगी”",
-      "translation_quote": "“उन्हें डाँट-डपट भी पड़ेगी”"
+      "source_quote": "Playing House",
+      "suggested_fix": "<h3>घर-गृहस्थी का खेल</h3>",
+      "translation_quote": "<h3>घर-घर खेलना</h3>"
     }
   ],
+  "finished_at": "2026-12-10T01:56:10+00:00",
   "id": "8a914ddcc538c0a8845710960605f593",
   "issue_id": "53fc67f3-b7cd-4f33-a6d7-1e506a2154b0",
   "language": "hin",
@@ -182,7 +188,7 @@
     }
   },
   "protected": false,
-  "quality_score": 92,
+  "quality_score": 98,
   "rejection_reason": "Audit the full candidate against the authoritative English and substantiate each finding",
   "review_attempts": 2,
   "review_model": "gpt-6-luna",
@@ -202,7 +208,7 @@
     "total_reserved_usd": 0.128982,
     "version": 1
   },
-  "status": "in_batch",
+  "status": "complete",
   "translation_attempts": 2,
   "translation_key": "37608222675fb0070ab3cf75d435aef281b0407e860763eeab7d13661daa2597",
   "translation_model_actual": "gpt-6-luna"

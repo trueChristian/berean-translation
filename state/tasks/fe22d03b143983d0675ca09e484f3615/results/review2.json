@@ -1,0 +1,38 @@
+{
+  "provenance": {
+    "model": "gpt-6-luna",
+    "request_id": "d31476b5-daf3-4ad2-a245-86bb4abdb43b",
+    "response_id": "chatcmpl-EtNJagqY7AYXGabUY5llwtj19I3BB",
+    "usage": {
+      "completion_tokens": 511,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 403,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 2019,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 916,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 2530
+    }
+  },
+  "received_at": "2026-12-10T01:56:28+00:00",
+  "result": {
+    "findings": [
+      {
+        "location": "Poem, line 5",
+        "severity": "minor",
+        "source_quote": "For they got not the land in possession by their own sword,",
+        "suggested_fix": "क्योंकि उन्होंने अपनी ही तलवार के बल से उस देश पर अधिकार नहीं पाया,",
+        "translation_quote": "क्योंकि उन्होंने अपने ही तलवार के बल से उस देश पर अधिकार नहीं पाया,"
+      }
+    ],
+    "findings_complete": true,
+    "passed": true,
+    "score": 98
+  }
+}

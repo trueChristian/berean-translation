@@ -5,7 +5,6 @@
   "autonomous_recovery": false,
   "base_html_sha256": null,
   "base_metadata_sha256": null,
-  "batch": "9d7061e0cfa24266b0d161824177b6a1",
   "campaign": "auto-6d2c6dce4c5f91c1c06dcdf49200bf3063f29e1ff859831c1107407ad24eac27",
   "created_at": "2026-12-04T11:20:38+00:00",
   "events": [
@@ -68,32 +67,54 @@
         },
         "total_tokens": 30223
       }
+    },
+    {
+      "model": "gpt-6-luna",
+      "stage": "review2",
+      "usage": {
+        "completion_tokens": 1324,
+        "completion_tokens_details": {
+          "accepted_prediction_tokens": 0,
+          "audio_tokens": 0,
+          "reasoning_tokens": 938,
+          "rejected_prediction_tokens": 0
+        },
+        "prompt_tokens": 20118,
+        "prompt_tokens_details": {
+          "audio_tokens": 0,
+          "cache_write_tokens": 19015,
+          "cached_tokens": 1100
+        },
+        "total_tokens": 21442
+      }
     }
   ],
-  "failure_kind": "structured_response",
+  "failure": "Final review failed; a recovery continuation must pass admission",
+  "failure_kind": "quality_rejection",
   "findings": [
     {
-      "location": "告别信前的叙述段",
+      "location": "脚注3",
       "severity": "major",
-      "source_quote": "“as unnecessarily offensive as possible”",
-      "suggested_fix": "按原文意思译为“尽可能显得不必要地冒犯人”或其他忠实表达；不要改成“尽可能不冒犯人”。",
-      "translation_quote": "“同时又尽可能不冒犯人”"
+      "source_quote": "“the term ‘Anabaptist’ generally refers to the non-resistant groups”",
+      "suggested_fix": "将“主张非暴力抵抗的群体”改为“主张不抵抗的群体”或“非抵抗主义群体”，以表达拒绝抵抗的意思。",
+      "translation_quote": "“再洗礼派”一词通常指源自重洗运动、主张非暴力抵抗的群体。"
     },
     {
-      "location": "审判判决段",
+      "location": "正文：萨特勒意识到再洗礼派运动需要巩固一段",
       "severity": "major",
-      "source_quote": "“then throw him upon a wagon, and there tear his body twice with red hot tongs”",
-      "suggested_fix": "将“用烧红的火钳在他身上烙两次”改为表达用烧红的火钳撕扯其身体两次的译法，例如“再用烧红的火钳撕扯他的身体两次”。",
-      "translation_quote": "“然后把他扔到一辆车上，用烧红的火钳在他身上烙两次”"
+      "source_quote": "“The term ‘Anabaptists’ was being loosely applied to libertarians, mystics, and even militant social rebels.”",
+      "suggested_fix": "将“自由意志论者”改为“放纵派”或其他能表达此处历史语境中 libertarians（放纵派）含义的说法。",
+      "translation_quote": "“再洗礼派”这一称呼被宽泛地用于自由意志论者、神秘主义者，甚至激进的社会反叛者。"
     },
     {
-      "location": "玛格丽特与伯爵夫人的对话（两处）",
-      "severity": "minor",
-      "source_quote": "“if only she could be persuaded to abandon this foolishness”; “I can see that you will not recant.”",
-      "suggested_fix": "将这里的“悔改”改为“放弃这种主张”或“撤回自己的信仰立场”，以表达放弃或撤回信仰主张，而非一般意义上的悔改。",
-      "translation_quote": "“只要能说服她放弃这种愚行”；“我看得出你不会悔改。”"
+      "location": "脚注3",
+      "severity": "major",
+      "source_quote": "“The libertines, mystics, and militant social revolutionaries failed to crystallize into anything enduring.”",
+      "suggested_fix": "将“自由意志论者”改为“放纵派”或其他能表达 libertines 含义的说法。",
+      "translation_quote": "自由意志论者、神秘主义者和激进的社会革命者未能发展成任何持久的团体。"
     }
   ],
+  "finished_at": "2026-12-10T01:56:18+00:00",
   "id": "bfcf632f52858687a0a37e89523ebc42",
   "issue_id": "52c67fc6-2d91-51a3-ae55-c8134ad2ed53",
   "language": "cmn",
@@ -182,7 +203,7 @@
     }
   },
   "protected": false,
-  "quality_score": 92,
+  "quality_score": 91,
   "rejection_reason": "Audit the full candidate against the authoritative English and substantiate each finding",
   "review_attempts": 2,
   "review_model": "gpt-6-luna",
@@ -202,7 +223,7 @@
     "total_reserved_usd": 0.134747,
     "version": 1
   },
-  "status": "in_batch",
+  "status": "not_ready",
   "translation_attempts": 2,
   "translation_key": "c81571b8407de495dc2d6d1aafeb37f3c4d16918830be5c912401ea5d01be232",
   "translation_model_actual": "gpt-6-luna"

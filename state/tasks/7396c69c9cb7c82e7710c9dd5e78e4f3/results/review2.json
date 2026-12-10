@@ -1,0 +1,45 @@
+{
+  "provenance": {
+    "model": "gpt-6-luna",
+    "request_id": "e07d2189-8300-4325-8c24-026f4c2ba677",
+    "response_id": "chatcmpl-EtNKVoKyETHloTcksT7rZKPGtJngp",
+    "usage": {
+      "completion_tokens": 1052,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 851,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 20111,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 19008,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 21163
+    }
+  },
+  "received_at": "2026-12-10T01:56:06+00:00",
+  "result": {
+    "findings": [
+      {
+        "location": "Opening paragraph",
+        "severity": "minor",
+        "source_quote": "“Michael was one of ‘the radicals,’ a rebaptizer, commonly known as an Anabaptist.”",
+        "suggested_fix": "Vervang ‘een herdoopte’ door ‘een herdoper’.",
+        "translation_quote": "“Michael was een van ‘de radicalen’, een herdoopte, algemeen bekend als anabaptist.”"
+      },
+      {
+        "location": "Schleitheim Confession, article 2",
+        "severity": "major",
+        "source_quote": "“Church discipline is applied by withholding fellowship.”",
+        "suggested_fix": "Vervang ‘door de gemeenschap te onthouden’ door ‘door iemand de gemeenschap te ontzeggen’.",
+        "translation_quote": "“Kerkelijke tucht wordt toegepast door de gemeenschap te onthouden.”"
+      }
+    ],
+    "findings_complete": true,
+    "passed": false,
+    "score": 94
+  }
+}

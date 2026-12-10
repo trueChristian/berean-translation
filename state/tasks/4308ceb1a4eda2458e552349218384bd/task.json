@@ -5,7 +5,6 @@
   "autonomous_recovery": false,
   "base_html_sha256": null,
   "base_metadata_sha256": null,
-  "batch": "9d7061e0cfa24266b0d161824177b6a1",
   "campaign": "auto-6d2c6dce4c5f91c1c06dcdf49200bf3063f29e1ff859831c1107407ad24eac27",
   "created_at": "2026-12-04T11:20:39+00:00",
   "events": [
@@ -68,25 +67,31 @@
         },
         "total_tokens": 12857
       }
+    },
+    {
+      "model": "gpt-6-luna",
+      "stage": "review2",
+      "usage": {
+        "completion_tokens": 829,
+        "completion_tokens_details": {
+          "accepted_prediction_tokens": 0,
+          "audio_tokens": 0,
+          "reasoning_tokens": 791,
+          "rejected_prediction_tokens": 0
+        },
+        "prompt_tokens": 8668,
+        "prompt_tokens_details": {
+          "audio_tokens": 0,
+          "cache_write_tokens": 7565,
+          "cached_tokens": 1100
+        },
+        "total_tokens": 9497
+      }
     }
   ],
   "failure_kind": "structured_response",
-  "findings": [
-    {
-      "location": "Title; paragraph 2; paragraph beginning «Da disse nye kjempene dukket opp»",
-      "severity": "major",
-      "source_quote": "“GIANT KILLERS”; “David—The Giant Killer”; “their old giant-killer”",
-      "suggested_fix": "Use «KJEMPEBEKJEMPERE» in the title and «kjempebekjemperen» for the recurring epithet, e.g. «David—<em>kjempebekjemperen.</em>» and «sin gamle kjempebekjemper».",
-      "translation_quote": "«KJEMPEBANERE»; «David—<em>kjempebaneren.</em>»; «sin gamle kjempebaner»"
-    },
-    {
-      "location": "Biblical quotation, sentence beginning «Da sverget Davids menn»",
-      "severity": "minor",
-      "source_quote": "“Then the men of David swear unto him”",
-      "suggested_fix": "Replace «Da sverget Davids menn på ham» with «Da avla Davids menn en ed overfor ham».",
-      "translation_quote": "«Da sverget Davids menn på ham»"
-    }
-  ],
+  "findings": [],
+  "finished_at": "2026-12-10T01:55:55+00:00",
   "id": "4308ceb1a4eda2458e552349218384bd",
   "issue_id": "535e096a-7dbd-4c94-9d0b-76b121c8bed1",
   "language": "nob",
@@ -175,7 +180,7 @@
     }
   },
   "protected": false,
-  "quality_score": 93,
+  "quality_score": 98,
   "rejection_reason": "Audit the full candidate against the authoritative English and substantiate each finding",
   "review_attempts": 2,
   "review_model": "gpt-6-luna",
@@ -195,7 +200,7 @@
     "total_reserved_usd": 0.090188,
     "version": 1
   },
-  "status": "in_batch",
+  "status": "complete",
   "translation_attempts": 2,
   "translation_key": "8477e0ba0f9cc5c70e93b760448e10115fcc2a74f054ef0bca1a578b3e716f53",
   "translation_model_actual": "gpt-6-luna"

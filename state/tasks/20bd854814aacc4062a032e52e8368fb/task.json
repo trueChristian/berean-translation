@@ -5,7 +5,6 @@
   "autonomous_recovery": false,
   "base_html_sha256": null,
   "base_metadata_sha256": null,
-  "batch": "9d7061e0cfa24266b0d161824177b6a1",
   "campaign": "auto-6d2c6dce4c5f91c1c06dcdf49200bf3063f29e1ff859831c1107407ad24eac27",
   "created_at": "2026-12-04T11:20:39+00:00",
   "events": [
@@ -68,18 +67,47 @@
         },
         "total_tokens": 4001
       }
+    },
+    {
+      "model": "gpt-6-luna",
+      "stage": "review2",
+      "usage": {
+        "completion_tokens": 834,
+        "completion_tokens_details": {
+          "accepted_prediction_tokens": 0,
+          "audio_tokens": 0,
+          "reasoning_tokens": 616,
+          "rejected_prediction_tokens": 0
+        },
+        "prompt_tokens": 2957,
+        "prompt_tokens_details": {
+          "audio_tokens": 0,
+          "cache_write_tokens": 1854,
+          "cached_tokens": 1100
+        },
+        "total_tokens": 3791
+      }
     }
   ],
-  "failure_kind": "structured_response",
+  "failure": "Final review failed; a recovery continuation must pass admission",
+  "failure_kind": "quality_rejection",
   "findings": [
     {
-      "location": "마지막 부분, “So now I choose…”가 시작되는 시구",
+      "location": "HTML, 마지막에서 두 번째 시 단락, 3행",
       "severity": "major",
-      "source_quote": "“So now I choose to waste my life for Christ to gain, this world deny.”",
-      "suggested_fix": "“그러니 이제 그리스도께서 얻으시도록 내 삶을 낭비하고, 이 세상을 부인하기로 선택합니다.”처럼 ‘내 삶을 낭비한다’는 표현을 살리고, 그리스도를 얻는 주체가 화자가 되지 않도록 고쳐 주세요.",
-      "translation_quote": "“그러니 이제 그리스도를 얻기 위해, 세상을 부인하고 내 삶을 바치기로 택합니다.”"
+      "source_quote": "So now I choose to waste my life for Christ to gain, this world deny.",
+      "suggested_fix": "그러니 이제 그리스도를 얻기 위해 내 삶을 낭비하고 이 세상을 부인하기로 택합니다.",
+      "translation_quote": "그러니 이제 그리스도께서 얻으시도록 내 삶을 낭비하고, 이 세상을 부인하기로 택합니다."
+    },
+    {
+      "location": "HTML, 첫 번째 이미지 alt 텍스트",
+      "severity": "minor",
+      "source_quote": "A line drawing of two children looking over an edge.",
+      "suggested_fix": "가장자리 너머를 바라보는 두 아이의 선화.",
+      "translation_quote": "가장자리에 걸터앉아 아래를 바라보는 두 아이의 선화."
     }
   ],
+  "finished_at": "2026-12-10T01:55:49+00:00",
   "id": "20bd854814aacc4062a032e52e8368fb",
   "issue_id": "535e096a-7dbd-4c94-9d0b-76b121c8bed1",
   "language": "kor",
@@ -168,7 +196,7 @@
     }
   },
   "protected": false,
-  "quality_score": 93,
+  "quality_score": 92,
   "rejection_reason": "Audit the full candidate against the authoritative English and substantiate each finding",
   "review_attempts": 2,
   "review_model": "gpt-6-luna",
@@ -188,7 +216,7 @@
     "total_reserved_usd": 0.086444,
     "version": 1
   },
-  "status": "in_batch",
+  "status": "not_ready",
   "translation_attempts": 2,
   "translation_key": "5fac0fb1162e633817aea3532048c62fd1be47d9d267171451d66275e4953584",
   "translation_model_actual": "gpt-6-luna"

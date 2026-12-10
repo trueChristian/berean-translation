@@ -1,0 +1,32 @@
+{
+  "received_at": "2026-12-10T01:56:15+00:00",
+  "response": {
+    "content": "{\"findings\":[{\"location\":\"पाँचवाँ अनुच्छेद\",\"severity\":\"minor\",\"source_quote\":\"“incentives to piety will be reiterated, convictions deepened”\",\"suggested_fix\":\"“भक्ति के प्रोत्साहन बार-बार दिए जाएँगे, धार्मिक दृढ़विश्वास गहरे होंगे”\",\"translation_quote\":\"“भक्ति के प्रोत्साहन बार-बार दिए जाएँगे, convictions गहरे होंगे”\"}],\"findings_complete\":true,\"passed\":true,\"score\":97}",
+    "content_bytes": 615,
+    "content_evidence_truncated": false,
+    "content_sha256": "84941c01ff7bae5eca005352fdeb595ba9790b4fe29f6b9711de8a021543fa30",
+    "finish_reason": "stop",
+    "model": "gpt-6-luna",
+    "outcome": "structured_response",
+    "provider_failure": null,
+    "usage": {
+      "completion_tokens": 726,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 599,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 8791,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 7688,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 9517
+    }
+  },
+  "review_attempts": 1,
+  "stage": "review2",
+  "translation_attempts": 2
+}

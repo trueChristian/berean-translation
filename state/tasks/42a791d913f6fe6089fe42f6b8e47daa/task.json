@@ -5,7 +5,6 @@
   "autonomous_recovery": false,
   "base_html_sha256": null,
   "base_metadata_sha256": null,
-  "batch": "9d7061e0cfa24266b0d161824177b6a1",
   "campaign": "auto-6d2c6dce4c5f91c1c06dcdf49200bf3063f29e1ff859831c1107407ad24eac27",
   "created_at": "2026-12-04T11:20:38+00:00",
   "events": [
@@ -68,32 +67,39 @@
         },
         "total_tokens": 4390
       }
+    },
+    {
+      "model": "gpt-6-luna",
+      "stage": "review2",
+      "usage": {
+        "completion_tokens": 545,
+        "completion_tokens_details": {
+          "accepted_prediction_tokens": 0,
+          "audio_tokens": 0,
+          "reasoning_tokens": 422,
+          "rejected_prediction_tokens": 0
+        },
+        "prompt_tokens": 3050,
+        "prompt_tokens_details": {
+          "audio_tokens": 0,
+          "cache_write_tokens": 1947,
+          "cached_tokens": 1100
+        },
+        "total_tokens": 3595
+      }
     }
   ],
   "failure_kind": "structured_response",
   "findings": [
     {
-      "location": "HTML, Absatz 9",
-      "severity": "major",
-      "source_quote": "“write four score”",
-      "suggested_fix": "Ändere „vierzig“ zu „achtzig“: „sie sollten sich schnell hinsetzen und achtzig schreiben“; „four score“ bedeutet achtzig.",
-      "translation_quote": "„sie sollten sich schnell hinsetzen und vierzig schreiben“"
-    },
-    {
-      "location": "HTML, Absatz 2",
+      "location": "HTML, paragraph 9",
       "severity": "minor",
-      "source_quote": "“the gentle virtues of love, meekness, and tender courtesy”",
-      "suggested_fix": "Ersetze „Demut“ durch „Sanftmut“, um „meekness“ wiederzugeben: „den sanften Tugenden der Liebe, Sanftmut und herzlichen Höflichkeit“.",
-      "translation_quote": "„den sanften Tugenden der Liebe, Demut und herzlichen Höflichkeit“"
-    },
-    {
-      "location": "HTML, Absatz 7",
-      "severity": "minor",
-      "source_quote": "“Mercies in rich abundance are showered down upon us”",
-      "suggested_fix": "Gib „mercies“ hier etwa mit „Wohltaten“ oder „Erbarmungen“ wieder, statt mit „Gnaden“; zum Beispiel: „Der Geber aller guten Gaben überschüttet uns mit Wohltaten in reichem Maße.“",
-      "translation_quote": "„Der Geber aller guten Gaben überschüttet uns mit Gnaden in reichem Maße.“"
+      "source_quote": "“by telling disloyalists to sit down quickly and write four score”",
+      "suggested_fix": "Replace „Abtrünnigen“ with „Untreuen“ to avoid implying apostasy where the source says disloyalists.",
+      "translation_quote": "„indem sie Abtrünnigen sagen, sie sollten sich schnell hinsetzen und achtzig schreiben“"
     }
   ],
+  "finished_at": "2026-12-10T01:55:55+00:00",
   "id": "42a791d913f6fe6089fe42f6b8e47daa",
   "issue_id": "52c67fc6-2d91-51a3-ae55-c8134ad2ed53",
   "language": "deu",
@@ -182,7 +188,7 @@
     }
   },
   "protected": false,
-  "quality_score": 92,
+  "quality_score": 98,
   "rejection_reason": "Audit the full candidate against the authoritative English and substantiate each finding",
   "review_attempts": 2,
   "review_model": "gpt-6-luna",
@@ -202,7 +208,7 @@
     "total_reserved_usd": 0.08671,
     "version": 1
   },
-  "status": "in_batch",
+  "status": "complete",
   "translation_attempts": 2,
   "translation_key": "7d1c48ec1df50d04469e2880072006147e26f1181314449517c21270d318fbf2",
   "translation_model_actual": "gpt-6-luna"

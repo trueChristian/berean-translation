@@ -1,0 +1,38 @@
+{
+  "provenance": {
+    "model": "gpt-6-luna",
+    "request_id": "30c8c301-fd73-471d-94ec-b118abd6113b",
+    "response_id": "chatcmpl-EtNJRxc2loyQvGvmh3GgTAfXzsUGI",
+    "usage": {
+      "completion_tokens": 864,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 701,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 11574,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 10471,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 12438
+    }
+  },
+  "received_at": "2026-12-10T01:55:49+00:00",
+  "result": {
+    "findings": [
+      {
+        "location": "Article, paragraph beginning “Het merendeel van de religieuze wereld…”",
+        "severity": "major",
+        "source_quote": "“So, things that were written for us in the Spirit-inspired Scriptures will give way to the ways of men.”",
+        "suggested_fix": "Vervang de omgekeerde formulering door: “Zo zullen de dingen die voor ons in de door de Geest geïnspireerde Schriften zijn geschreven, wijken voor de manieren van mensen.”",
+        "translation_quote": "“Zo maken de manieren van mensen plaats voor wat ons in de door de Geest geïnspireerde Schriften is geschreven.”"
+      }
+    ],
+    "findings_complete": true,
+    "passed": false,
+    "score": 92
+  }
+}

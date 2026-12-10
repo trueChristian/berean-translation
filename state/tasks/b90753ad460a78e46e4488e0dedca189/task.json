@@ -5,7 +5,6 @@
   "autonomous_recovery": false,
   "base_html_sha256": null,
   "base_metadata_sha256": null,
-  "batch": "9d7061e0cfa24266b0d161824177b6a1",
   "campaign": "auto-6d2c6dce4c5f91c1c06dcdf49200bf3063f29e1ff859831c1107407ad24eac27",
   "created_at": "2026-12-04T11:20:38+00:00",
   "events": [
@@ -68,25 +67,31 @@
         },
         "total_tokens": 34378
       }
+    },
+    {
+      "model": "gpt-6-luna",
+      "stage": "review2",
+      "usage": {
+        "completion_tokens": 811,
+        "completion_tokens_details": {
+          "accepted_prediction_tokens": 0,
+          "audio_tokens": 0,
+          "reasoning_tokens": 773,
+          "rejected_prediction_tokens": 0
+        },
+        "prompt_tokens": 22135,
+        "prompt_tokens_details": {
+          "audio_tokens": 0,
+          "cache_write_tokens": 21032,
+          "cached_tokens": 1100
+        },
+        "total_tokens": 22946
+      }
     }
   ],
   "failure_kind": "structured_response",
-  "findings": [
-    {
-      "location": "विदाई-पत्र से पहले का अनुच्छेद",
-      "severity": "major",
-      "source_quote": "“Michael wanted his farewell letter to the Reformers to be clear and yet as unnecessarily offensive as possible.”",
-      "suggested_fix": "“माइकल चाहता था कि सुधारकों को लिखे उसके विदाई-पत्र की बात स्पष्ट हो और वह जितना संभव हो उतना अनावश्यक रूप से आहत करने वाला भी हो।”",
-      "translation_quote": "“माइकल चाहता था कि सुधारकों को लिखे उसके विदाई-पत्र की बात स्पष्ट हो, लेकिन वह अनावश्यक रूप से जितना संभव हो उतना कम आहत करने वाला भी हो।”"
-    },
-    {
-      "location": "टिप्पणी 2",
-      "severity": "major",
-      "source_quote": "“It seems to have been a sort of imbalance towards ecumenicalism, where disobedience to Christ is hidden under the phrase of ‘just love everybody.’”",
-      "suggested_fix": "“लगता है कि यह विश्व-मसीही एकता की ओर एक तरह का असंतुलन था, जिसमें मसीह की अवज्ञा को ‘बस सब से प्रेम करो’ जैसे वाक्यांश के पीछे छिपाया जाता है।”",
-      "translation_quote": "“लगता है कि यह सार्विकतावाद की ओर एक तरह का असंतुलन था, जिसमें मसीह की अवज्ञा को ‘बस सब से प्रेम करो’ जैसे वाक्यांश के पीछे छिपाया जाता है।”"
-    }
-  ],
+  "findings": [],
+  "finished_at": "2026-12-10T01:56:17+00:00",
   "id": "b90753ad460a78e46e4488e0dedca189",
   "issue_id": "52c67fc6-2d91-51a3-ae55-c8134ad2ed53",
   "language": "hin",
@@ -175,7 +180,7 @@
     }
   },
   "protected": false,
-  "quality_score": 91,
+  "quality_score": 98,
   "rejection_reason": "Audit the full candidate against the authoritative English and substantiate each finding",
   "review_attempts": 2,
   "review_model": "gpt-6-luna",
@@ -195,7 +200,7 @@
     "total_reserved_usd": 0.134733,
     "version": 1
   },
-  "status": "in_batch",
+  "status": "complete",
   "translation_attempts": 2,
   "translation_key": "c81571b8407de495dc2d6d1aafeb37f3c4d16918830be5c912401ea5d01be232",
   "translation_model_actual": "gpt-6-luna"

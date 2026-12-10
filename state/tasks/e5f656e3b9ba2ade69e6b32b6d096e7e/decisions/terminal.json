@@ -1,0 +1,21 @@
+{
+  "findings": [
+    {
+      "location": "Цитата из Исаии 26:1–3",
+      "severity": "major",
+      "source_quote": "“salvation will God appoint for walls and bulwarks”",
+      "suggested_fix": "Заменить «спасение Он поставил вместо стен и вала» на «спасение Он поставил стенами и валами» или другой вариант, передающий, что спасение назначено стенами и укреплениями, а не вместо них.",
+      "translation_quote": "«спасение Он поставил вместо стен и вала»"
+    },
+    {
+      "location": "Абзац, начинающийся «Очень важно помнить об этом»",
+      "severity": "major",
+      "source_quote": "“He broods over peoples searching for those who will walk uprightly before Him.”",
+      "suggested_fix": "Заменить «Он скорбит о народах и ищет тех» на формулировку, передающую, что Бог заботливо наблюдает за народами и ищет тех, кто будет ходить пред Ним праведно.",
+      "translation_quote": "«Он скорбит о народах и ищет тех, кто будет ходить пред Ним в правде»"
+    }
+  ],
+  "outcome": "not_ready",
+  "reason": "Final review failed; a recovery continuation must pass admission",
+  "stage": "terminal"
+}

@@ -1,0 +1,45 @@
+{
+  "provenance": {
+    "model": "gpt-6-luna",
+    "request_id": "aa059e9e-1275-4066-8b6b-81201e24b2db",
+    "response_id": "chatcmpl-EtNK139MBUGemfW9VXAXNH1AY2BP3",
+    "usage": {
+      "completion_tokens": 1128,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 876,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 19539,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 18436,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 20667
+    }
+  },
+  "received_at": "2026-12-10T01:55:58+00:00",
+  "result": {
+    "findings": [
+      {
+        "location": "Note following section 4, paragraph beginning “Note: Hair is a type of covering”",
+        "severity": "major",
+        "source_quote": "“the English makes no distinction between the two.”",
+        "suggested_fix": "Replace “אף שבעברית אין הבחנה ביניהן” with “אף שבאנגלית אין הבחנה ביניהן”.",
+        "translation_quote": "“אף שבעברית אין הבחנה ביניהן”"
+      },
+      {
+        "location": "Section 18, heading and quoted passage from 1 Peter 3:5–6",
+        "severity": "major",
+        "source_quote": "“Without Fear Or Amazement”; “are not afraid with any amazement.”",
+        "suggested_fix": "Render “amazement” as “תדהמה” or “השתאות” in the heading and quotation—for example, “בלי פחד או תדהמה” and “אינכן מפחדות או נדהמות משום דבר”.",
+        "translation_quote": "“בלי פחד או בהלה”; “אינכן מפחדות משום דבר מבהיל”"
+      }
+    ],
+    "findings_complete": true,
+    "passed": false,
+    "score": 92
+  }
+}

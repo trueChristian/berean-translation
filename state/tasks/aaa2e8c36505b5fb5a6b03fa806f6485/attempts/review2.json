@@ -1,0 +1,32 @@
+{
+  "received_at": "2026-12-10T01:56:14+00:00",
+  "response": {
+    "content": "{\"findings\":[{\"location\":\"Paragraph 11\",\"severity\":\"major\",\"source_quote\":\"“how many ‘would-be’ Christians have died in miscarriages at the very moment of their conversions by the maladies of false assurance, empty commitment and a crossless Christ.”\",\"suggested_fix\":\"«Jeg undres på hvor mange som ønsker å være kristne, men som har gått til grunne i mislykkede omvendelser, rammet av falsk frelsesvisshet, tom overgivelse og en korsløs Kristus.»\",\"translation_quote\":\"«hvor mange ‘potensielle’ kristne som har dødd i spontanaborter i selve konversjonens øyeblikk, rammet av falsk frelsesvisshet, tom overgivelse og en korsløs Kristus.»\"},{\"location\":\"Paragraph 6, Psalm 27:1 quotation\",\"severity\":\"minor\",\"source_quote\":\"“The LORD is the strength of my life”\",\"suggested_fix\":\"«Herren er styrken i mitt liv»\",\"translation_quote\":\"«Herren er mitt livs vern»\"}],\"findings_complete\":true,\"passed\":false,\"score\":92}",
+    "content_bytes": 946,
+    "content_evidence_truncated": false,
+    "content_sha256": "42d4a66320a6f226223c16a37adc085f3b2603455f28913c7e1b32223fb0f7fe",
+    "finish_reason": "stop",
+    "model": "gpt-6-luna",
+    "outcome": "structured_response",
+    "provider_failure": null,
+    "usage": {
+      "completion_tokens": 690,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 430,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 5398,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 4295,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 6088
+    }
+  },
+  "review_attempts": 1,
+  "stage": "review2",
+  "translation_attempts": 2
+}

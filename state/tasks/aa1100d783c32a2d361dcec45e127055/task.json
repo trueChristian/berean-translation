@@ -5,7 +5,6 @@
   "autonomous_recovery": false,
   "base_html_sha256": null,
   "base_metadata_sha256": null,
-  "batch": "9d7061e0cfa24266b0d161824177b6a1",
   "campaign": "auto-6d2c6dce4c5f91c1c06dcdf49200bf3063f29e1ff859831c1107407ad24eac27",
   "created_at": "2026-12-04T11:20:39+00:00",
   "events": [
@@ -68,18 +67,39 @@
         },
         "total_tokens": 9425
       }
+    },
+    {
+      "model": "gpt-6-luna",
+      "stage": "review2",
+      "usage": {
+        "completion_tokens": 790,
+        "completion_tokens_details": {
+          "accepted_prediction_tokens": 0,
+          "audio_tokens": 0,
+          "reasoning_tokens": 661,
+          "rejected_prediction_tokens": 0
+        },
+        "prompt_tokens": 6432,
+        "prompt_tokens_details": {
+          "audio_tokens": 0,
+          "cache_write_tokens": 5329,
+          "cached_tokens": 1100
+        },
+        "total_tokens": 7222
+      }
     }
   ],
   "failure_kind": "structured_response",
   "findings": [
     {
-      "location": "Paragraph beginning “We were challenged by some tapes”; also the later sentence in the same paragraph beginning “I had received the call”",
-      "severity": "major",
-      "source_quote": "“We were challenged by some tapes to shelter our children.” / “I had received the call to shelter my children”",
-      "suggested_fix": "Replace “af te sonder” in both places with “te beskerm” or “te beskut”; for example, “Ons is deur ’n paar bande uitgedaag om ons kinders te beskerm” and “Ek het die roeping ontvang om my kinders te beskerm.”",
-      "translation_quote": "“Ons is deur ’n paar bande uitgedaag om ons kinders af te sonder.” / “Ek het die roeping ontvang om my kinders af te sonder”"
+      "location": "Paragraph beginning “Toe het ons gewonder hoe ’n meisie…”",
+      "severity": "minor",
+      "source_quote": "“the leggings or heavy tights in winter would keep their legs warm and covered”",
+      "suggested_fix": "“En leggings of dik sykouse sou hulle bene in die winter warm en bedek hou.”",
+      "translation_quote": "“die langbroeke of dik sykouse in die winter sou hulle bene warm en bedek hou”"
     }
   ],
+  "finished_at": "2026-12-10T01:56:14+00:00",
   "id": "aa1100d783c32a2d361dcec45e127055",
   "issue_id": "53fc67f3-b7cd-4f33-a6d7-1e506a2154b0",
   "language": "afr",
@@ -168,7 +188,7 @@
     }
   },
   "protected": false,
-  "quality_score": 92,
+  "quality_score": 98,
   "rejection_reason": "Audit the full candidate against the authoritative English and substantiate each finding",
   "review_attempts": 2,
   "review_model": "gpt-6-luna",
@@ -188,7 +208,7 @@
     "total_reserved_usd": 0.088794,
     "version": 1
   },
-  "status": "in_batch",
+  "status": "complete",
   "translation_attempts": 2,
   "translation_key": "6a89dbe75562ac7392d5e13c43ddee9cf6e1686269248b9afbb040594f5e8bb8",
   "translation_model_actual": "gpt-6-luna"

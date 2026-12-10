@@ -1,0 +1,32 @@
+{
+  "received_at": "2026-12-10T01:55:48+00:00",
+  "response": {
+    "content": "{\"findings\":[{\"location\":\"Paragraph 4\",\"severity\":\"minor\",\"source_quote\":\"I had received the call to shelter my children\",\"suggested_fix\":\"I had received the calling to shelter my children\",\"translation_quote\":\"Είχα λάβει την κλήση να προστατεύσω τα παιδιά μου\"},{\"location\":\"Paragraph 4\",\"severity\":\"minor\",\"source_quote\":\"We had begun our married life in a trailer court setting.\",\"suggested_fix\":\"We had begun our married life in a trailer park setting.\",\"translation_quote\":\"Είχαμε ξεκινήσει τον έγγαμο βίο μας σε έναν καταυλισμό με τροχόσπιτα.\"}],\"findings_complete\":true,\"passed\":true,\"score\":98}",
+    "content_bytes": 701,
+    "content_evidence_truncated": false,
+    "content_sha256": "3e047804fd1660d47ef8c45771c209bc8602c98be293f683576a61d700b3c1a5",
+    "finish_reason": "stop",
+    "model": "gpt-6-luna",
+    "outcome": "structured_response",
+    "provider_failure": null,
+    "usage": {
+      "completion_tokens": 963,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 792,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 7576,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 6473,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 8539
+    }
+  },
+  "review_attempts": 2,
+  "stage": "review2",
+  "translation_attempts": 2
+}

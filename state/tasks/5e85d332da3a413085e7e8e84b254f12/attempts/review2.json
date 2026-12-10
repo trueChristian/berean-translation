@@ -1,0 +1,32 @@
+{
+  "received_at": "2026-12-10T01:56:01+00:00",
+  "response": {
+    "content": "{\"findings\":[{\"location\":\"Paragraph beginning “Mtume Paulo…”\",\"severity\":\"major\",\"source_quote\":\"“the Greek term from which husbandry is translated in our common version”\",\"suggested_fix\":\"Replace “kilimo” with “shamba” so the sentence reads: “neno la Kigiriki ambalo limetafsiriwa kuwa ‘shamba’ katika tafsiri yetu ya kawaida linamaanisha shamba lililolimwa.” This preserves the source’s point about the rendering being discussed and avoids contradicting the preceding quotation.\",\"translation_quote\":\"“neno la Kigiriki ambalo limetafsiriwa kuwa ‘kilimo’ katika tafsiri yetu ya kawaida linamaanisha shamba lililolimwa.”\"}],\"findings_complete\":true,\"passed\":false,\"score\":94}",
+    "content_bytes": 711,
+    "content_evidence_truncated": false,
+    "content_sha256": "f39ebb3e758e6b539c3076af54c942b6f625068aad5e550075bddca86f347887",
+    "finish_reason": "stop",
+    "model": "gpt-6-luna",
+    "outcome": "structured_response",
+    "provider_failure": null,
+    "usage": {
+      "completion_tokens": 1071,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 889,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 5764,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 4661,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 6835
+    }
+  },
+  "review_attempts": 2,
+  "stage": "review2",
+  "translation_attempts": 2
+}

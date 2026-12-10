@@ -1,0 +1,45 @@
+{
+  "provenance": {
+    "model": "gpt-6-luna",
+    "request_id": "5c0e113d-b3f5-47e7-96bd-4f6b1732b354",
+    "response_id": "chatcmpl-EtNKL0niNIgJRCIV78xZ9QpV4cV2m",
+    "usage": {
+      "completion_tokens": 1148,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 949,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 8244,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 7141,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 9392
+    }
+  },
+  "received_at": "2026-12-10T01:56:18+00:00",
+  "result": {
+    "findings": [
+      {
+        "location": "Párrafo sobre la sequía y la oración por lluvia",
+        "severity": "major",
+        "source_quote": "“Elisha was a man of like-passion”",
+        "suggested_fix": "«Eliseo era un hombre de pasiones semejantes a las nuestras»",
+        "translation_quote": "«Elías era un hombre de pasiones semejantes a las nuestras»"
+      },
+      {
+        "location": "Párrafo sobre los tambores y la reunión para orar por lluvia",
+        "severity": "major",
+        "source_quote": "“You go and as you are going, lo, I am with you always.”",
+        "suggested_fix": "«Vayan, y mientras van, he aquí que yo estoy con ustedes siempre»",
+        "translation_quote": "«Vayan, y mientras van, sepan que yo estoy con ustedes siempre»"
+      }
+    ],
+    "findings_complete": true,
+    "passed": false,
+    "score": 91
+  }
+}

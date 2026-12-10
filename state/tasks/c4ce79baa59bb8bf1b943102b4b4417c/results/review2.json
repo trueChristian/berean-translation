@@ -1,0 +1,38 @@
+{
+  "provenance": {
+    "model": "gpt-6-luna",
+    "request_id": "42f67b4f-18fb-4d6c-91ba-00cf1cd2aede",
+    "response_id": "chatcmpl-EtNK2WjdJvVqxiUvsmpRnXF2LhYWe",
+    "usage": {
+      "completion_tokens": 575,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 460,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 4220,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 3117,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 4795
+    }
+  },
+  "received_at": "2026-12-10T01:56:19+00:00",
+  "result": {
+    "findings": [
+      {
+        "location": "Paragraph 3, John Wesley quotation",
+        "severity": "minor",
+        "source_quote": "“I was extremely comforted and strengthened by the conversation of this lovely people.”",
+        "suggested_fix": "“Die omgang met hierdie lieflike mense het my besonder vertroos en versterk.”",
+        "translation_quote": "“Die gesprekke met hierdie lieflike mense het my besonder vertroos en versterk.”"
+      }
+    ],
+    "findings_complete": true,
+    "passed": true,
+    "score": 99
+  }
+}

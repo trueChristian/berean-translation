@@ -1,0 +1,32 @@
+{
+  "received_at": "2026-12-10T01:56:16+00:00",
+  "response": {
+    "content": "{\"findings\":[{\"location\":\"HTML, paragraph beginning “Petrus …”, sentence quoting Ef. 2:11–22\",\"severity\":\"minor\",\"source_quote\":\"“had been made nigh”\",\"suggested_fix\":\"Ändra till ”hade förts nära” så att hjälpverbet inte upprepas.\",\"translation_quote\":\"’hade … ’hade förts nära’\"}],\"findings_complete\":true,\"passed\":true,\"score\":98}",
+    "content_bytes": 363,
+    "content_evidence_truncated": false,
+    "content_sha256": "a8c563d3a2596c923ee8cc069e37b83bad780035d0594d8cad553ba6dbfc2a61",
+    "finish_reason": "stop",
+    "model": "gpt-6-luna",
+    "outcome": "structured_response",
+    "provider_failure": null,
+    "usage": {
+      "completion_tokens": 621,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 510,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 5209,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 4106,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 5830
+    }
+  },
+  "review_attempts": 2,
+  "stage": "review2",
+  "translation_attempts": 2
+}

@@ -1,0 +1,45 @@
+{
+  "provenance": {
+    "model": "gpt-6-luna",
+    "request_id": "59b3caa8-48c9-413a-abd4-32a60d0b1756",
+    "response_id": "chatcmpl-EtNKNqVi4Hd3xZkezh60T9JiacxTm",
+    "usage": {
+      "completion_tokens": 992,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 699,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 6785,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 5682,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 7777
+    }
+  },
+  "received_at": "2026-12-10T01:55:45+00:00",
+  "result": {
+    "findings": [
+      {
+        "location": "القسم الأول، الفقرة التي تبدأ بـ«اليوم، 29 مارس»",
+        "severity": "minor",
+        "source_quote": "kindred spirits, who truly understand “the heart of a servant”",
+        "suggested_fix": "ما أروع أن يضع روح الرب في طريق المرء أناسًا يشبهونه في الروح، ممن يفهمون حقًا «قلب الخادم».",
+        "translation_quote": "ما أروع أن يجعل روح الرب أرواحًا شبيهة بأرواحنا تعترض طريقنا، ممن يفهمون حقًا «قلب الخادم»."
+      },
+      {
+        "location": "القسم الأول، الفقرة التي تبدأ بـ«ليمنح ربنا يسوع المسيح»",
+        "severity": "minor",
+        "source_quote": "strengthen your mind, heart and spirit by His precious presence",
+        "suggested_fix": "ليُقوِّ ربنا يسوع المسيح عقولكم وقلوبكم وأرواحكم بحضوره الثمين في كل حين!",
+        "translation_quote": "ليمنح ربنا يسوع المسيح، الذي اختارنا قبل تأسيس العالم لنعرفه ونحبه ونخدمه، عقولكم وقلوبكم وأرواحكم القوة بحضوره الثمين في كل حين!"
+      }
+    ],
+    "findings_complete": true,
+    "passed": true,
+    "score": 98
+  }
+}

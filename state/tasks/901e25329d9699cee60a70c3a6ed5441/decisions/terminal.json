@@ -1,0 +1,14 @@
+{
+  "findings": [
+    {
+      "location": "Paragraph beginning «Они бросились в деревню…»",
+      "severity": "minor",
+      "source_quote": "“They were singing the same tune, but with Holy Ghost words.”",
+      "suggested_fix": "Заменить «на слова о Святом Духе» на «на слова, вдохновлённые Святым Духом», чтобы передать смысл слов, исполненных под вдохновением Святого Духа, а не просто слов о Нём.",
+      "translation_quote": "«Те пели ту же мелодию, но на слова о Святом Духе»."
+    }
+  ],
+  "outcome": "complete",
+  "reason": null,
+  "stage": "terminal"
+}

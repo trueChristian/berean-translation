@@ -1,0 +1,32 @@
+{
+  "received_at": "2026-12-10T01:56:29+00:00",
+  "response": {
+    "content": "{\"findings\":[{\"location\":\"Paragraph 4, Genesis 22:2 quotation\",\"severity\":\"major\",\"source_quote\":\"“...and offer him there for a burnt offering upon one of the mountains...”\",\"suggested_fix\":\"«...وقدّمه هناك محرقة على أحد الجبال...»\",\"translation_quote\":\"«...وأصعده هناك محرقة على أحد الجبال...»\"}],\"findings_complete\":true,\"passed\":false,\"score\":94}",
+    "content_bytes": 411,
+    "content_evidence_truncated": false,
+    "content_sha256": "b52f4d815b6429c066301af2aa74466b2d84c05cd1f9217ca042d322e1201346",
+    "finish_reason": "stop",
+    "model": "gpt-6-luna",
+    "outcome": "structured_response",
+    "provider_failure": null,
+    "usage": {
+      "completion_tokens": 822,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 710,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 6081,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 4978,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 6903
+    }
+  },
+  "review_attempts": 2,
+  "stage": "review2",
+  "translation_attempts": 2
+}

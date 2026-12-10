@@ -1,0 +1,14 @@
+{
+  "findings": [
+    {
+      "location": "Paragraph 4, Genesis 22:2 quotation",
+      "severity": "major",
+      "source_quote": "“...and offer him there for a burnt offering upon one of the mountains...”",
+      "suggested_fix": "«...وقدّمه هناك محرقة على أحد الجبال...»",
+      "translation_quote": "«...وأصعده هناك محرقة على أحد الجبال...»"
+    }
+  ],
+  "outcome": "quality_rejection",
+  "reason": null,
+  "stage": "review2"
+}

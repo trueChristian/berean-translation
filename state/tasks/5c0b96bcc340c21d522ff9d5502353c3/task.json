@@ -5,7 +5,6 @@
   "autonomous_recovery": false,
   "base_html_sha256": null,
   "base_metadata_sha256": null,
-  "batch": "9d7061e0cfa24266b0d161824177b6a1",
   "campaign": "auto-6d2c6dce4c5f91c1c06dcdf49200bf3063f29e1ff859831c1107407ad24eac27",
   "created_at": "2026-12-04T11:20:39+00:00",
   "events": [
@@ -68,25 +67,39 @@
         },
         "total_tokens": 6679
       }
+    },
+    {
+      "model": "gpt-6-luna",
+      "stage": "review2",
+      "usage": {
+        "completion_tokens": 805,
+        "completion_tokens_details": {
+          "accepted_prediction_tokens": 0,
+          "audio_tokens": 0,
+          "reasoning_tokens": 702,
+          "rejected_prediction_tokens": 0
+        },
+        "prompt_tokens": 4774,
+        "prompt_tokens_details": {
+          "audio_tokens": 0,
+          "cache_write_tokens": 3671,
+          "cached_tokens": 1100
+        },
+        "total_tokens": 5579
+      }
     }
   ],
   "failure_kind": "structured_response",
   "findings": [
     {
-      "location": "الفقرة التي تبدأ «وقد أصبحت رسالة التسامح…»",
-      "severity": "major",
-      "source_quote": "The one world religious whore of Revelations is emerging quickly.",
-      "suggested_fix": "إن عاهرة النظام الديني العالمي الواحد المذكورة في سفر الرؤيا آخذة في الظهور بسرعة.",
-      "translation_quote": "إن عاهرة الدين الواحد في العالم المذكورة في سفر الرؤيا آخذة في الظهور بسرعة."
-    },
-    {
-      "location": "الفقرة التي تبدأ «ودعا بيان رسمي…»",
-      "severity": "major",
-      "source_quote": "“No one religion can irradiate another,” it said",
-      "suggested_fix": "«لا يستطيع دين أن ينير دينًا آخر»، وجاء فيه",
-      "translation_quote": "«لا يستطيع دين أن يمحو دينًا آخر، وجاء فيه»"
+      "location": "الاقتباس الكتابي، ٢ تيموثاوس ٤: ٣",
+      "severity": "minor",
+      "source_quote": "having itching ears",
+      "suggested_fix": "لهم آذان صاغية لما يوافق أهواءهم",
+      "translation_quote": "لهم آذان حكة"
     }
   ],
+  "finished_at": "2026-12-10T01:56:01+00:00",
   "id": "5c0b96bcc340c21d522ff9d5502353c3",
   "issue_id": "535e096a-7dbd-4c94-9d0b-76b121c8bed1",
   "language": "ara",
@@ -175,7 +188,7 @@
     }
   },
   "protected": false,
-  "quality_score": 92,
+  "quality_score": 98,
   "rejection_reason": "Audit the full candidate against the authoritative English and substantiate each finding",
   "review_attempts": 2,
   "review_model": "gpt-6-luna",
@@ -195,7 +208,7 @@
     "total_reserved_usd": 0.08788,
     "version": 1
   },
-  "status": "in_batch",
+  "status": "complete",
   "translation_attempts": 2,
   "translation_key": "37b9c22f46057fe25e85e839f9119f9e080a8e42c2b510deeffd7bae7528afe2",
   "translation_model_actual": "gpt-6-luna"

@@ -1,0 +1,14 @@
+{
+  "findings": [
+    {
+      "location": "HTML, paragraph beginning “Petrus …”, sentence quoting Ef. 2:11–22",
+      "severity": "minor",
+      "source_quote": "“had been made nigh”",
+      "suggested_fix": "Ändra till ”hade förts nära” så att hjälpverbet inte upprepas.",
+      "translation_quote": "’hade … ’hade förts nära’"
+    }
+  ],
+  "outcome": "quality_pass",
+  "reason": null,
+  "stage": "review2"
+}

@@ -5,7 +5,6 @@
   "autonomous_recovery": false,
   "base_html_sha256": null,
   "base_metadata_sha256": null,
-  "batch": "9d7061e0cfa24266b0d161824177b6a1",
   "campaign": "auto-6d2c6dce4c5f91c1c06dcdf49200bf3063f29e1ff859831c1107407ad24eac27",
   "created_at": "2026-12-04T11:20:38+00:00",
   "events": [
@@ -68,39 +67,54 @@
         },
         "total_tokens": 31814
       }
+    },
+    {
+      "model": "gpt-6-luna",
+      "stage": "review2",
+      "usage": {
+        "completion_tokens": 1204,
+        "completion_tokens_details": {
+          "accepted_prediction_tokens": 0,
+          "audio_tokens": 0,
+          "reasoning_tokens": 848,
+          "rejected_prediction_tokens": 0
+        },
+        "prompt_tokens": 20752,
+        "prompt_tokens_details": {
+          "audio_tokens": 0,
+          "cache_write_tokens": 19649,
+          "cached_tokens": 1100
+        },
+        "total_tokens": 21956
+      }
     }
   ],
-  "failure_kind": "structured_response",
+  "failure": "Final review failed; a recovery continuation must pass admission",
+  "failure_kind": "quality_rejection",
   "findings": [
     {
-      "location": "subtitle",
+      "location": "Параграф перед письмом реформаторам",
       "severity": "major",
-      "source_quote": "“from Catholicism, to Evangelicalism, to a follower of Jesus”",
-      "suggested_fix": "История пути Майкла Саттлера от католицизма через евангелическое христианство к следованию за Иисусом",
-      "translation_quote": "«от католицизма через евангелизм к следованию за Иисусом»"
+      "source_quote": "“Michael wanted his farewell letter to the Reformers to be clear and yet as unnecessarily offensive as possible.”",
+      "suggested_fix": "«Майкл хотел, чтобы его прощальное письмо реформаторам было ясным и при этом как можно более неоправданно оскорбительным».",
+      "translation_quote": "«Майкл хотел, чтобы его прощальное письмо реформаторам было ясным и при этом как можно менее оскорбительным»."
     },
     {
-      "location": "Paragraph beginning “His view was totally at odds…”",
+      "location": "Подпись к изображению реки Неккар",
       "severity": "major",
-      "source_quote": "“They rejected Michael’s position by constant recourse to 1 Timothy 1:5: ‘love is the end of the law.’”",
-      "suggested_fix": "Заменить «любовь есть исполнение закона» на «любовь есть цель закона», сохранив ссылку 1 Тимофею 1:5.",
-      "translation_quote": "«любовь есть исполнение закона».<sup>2</sup>"
+      "source_quote": "“Margaretha Sattler chose to be drowned in the peaceful Neckar River rather than compromise.”",
+      "suggested_fix": "«Маргарета Саттлер предпочла принять смерть в водах спокойной реки Неккар, а не идти на компромисс».",
+      "translation_quote": "«Маргарета Саттлер предпочла утопиться в спокойных водах реки Неккар, а не идти на компромисс»."
     },
     {
-      "location": "Farewell letter, opening paragraph",
-      "severity": "major",
-      "source_quote": "“Paul writes in 1 Timothy 1 that love is the end of the commandment”",
-      "suggested_fix": "Заменить «любовь есть исполнение заповеди» на «любовь есть цель заповеди», сохранив ссылку на 1 Тимофею 1.",
-      "translation_quote": "«Павел пишет в 1 Тимофею 1, что любовь есть исполнение заповеди»"
-    },
-    {
-      "location": "Trial transcript, Michael’s third answer about baptism",
+      "location": "Сноска 3",
       "severity": "minor",
-      "source_quote": "“the answer of a good conscience toward God”",
-      "suggested_fix": "Передать смысл как «ответ доброй совести перед Богом» (например, «обращение к Богу доброй совести»), а не как обещание Богу.",
-      "translation_quote": "«обещание Богу доброй совести»"
+      "source_quote": "“the term ‘Anabaptist’ generally refers to the non-resistant groups”",
+      "suggested_fix": "«термин „анабаптисты“ обычно относится к группам, придерживающимся непротивления».",
+      "translation_quote": "«термин „анабаптисты“ обычно относится к ненасильственным группам»."
     }
   ],
+  "finished_at": "2026-12-10T01:56:12+00:00",
   "id": "98fa8bc2d0b8760a9f53889cf280060d",
   "issue_id": "52c67fc6-2d91-51a3-ae55-c8134ad2ed53",
   "language": "rus",
@@ -189,7 +203,7 @@
     }
   },
   "protected": false,
-  "quality_score": 91,
+  "quality_score": 92,
   "rejection_reason": "Audit the full candidate against the authoritative English and substantiate each finding",
   "review_attempts": 2,
   "review_model": "gpt-6-luna",
@@ -209,7 +223,7 @@
     "total_reserved_usd": 0.134729,
     "version": 1
   },
-  "status": "in_batch",
+  "status": "not_ready",
   "translation_attempts": 2,
   "translation_key": "c81571b8407de495dc2d6d1aafeb37f3c4d16918830be5c912401ea5d01be232",
   "translation_model_actual": "gpt-6-luna"

@@ -1,0 +1,32 @@
+{
+  "received_at": "2026-12-10T01:56:15+00:00",
+  "response": {
+    "content": "{\"findings\":[{\"location\":\"Siste avsnitt, sitat\",\"severity\":\"minor\",\"source_quote\":\"God will be showing us the exceeding riches of his grace toward us in Christ Jesus.\",\"suggested_fix\":\"Gud vil vise oss sin nådes overveldende rikdom overfor oss i Kristus Jesus.\",\"translation_quote\":\"Gud vise oss sin nådes overveldende rikdom mot oss i Kristus Jesus.\"}],\"findings_complete\":true,\"passed\":true,\"score\":99}",
+    "content_bytes": 406,
+    "content_evidence_truncated": false,
+    "content_sha256": "1a409b81adb228f3cf66d8d1b0ddf59ccc29050d04576a14b81c43465210d1a5",
+    "finish_reason": "stop",
+    "model": "gpt-6-luna",
+    "outcome": "structured_response",
+    "provider_failure": null,
+    "usage": {
+      "completion_tokens": 737,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 617,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 3798,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 2695,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 4535
+    }
+  },
+  "review_attempts": 1,
+  "stage": "review2",
+  "translation_attempts": 2
+}

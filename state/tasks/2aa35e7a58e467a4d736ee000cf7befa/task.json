@@ -5,7 +5,6 @@
   "autonomous_recovery": false,
   "base_html_sha256": null,
   "base_metadata_sha256": null,
-  "batch": "9d7061e0cfa24266b0d161824177b6a1",
   "campaign": "auto-6d2c6dce4c5f91c1c06dcdf49200bf3063f29e1ff859831c1107407ad24eac27",
   "created_at": "2026-12-04T11:20:40+00:00",
   "events": [
@@ -68,25 +67,46 @@
         },
         "total_tokens": 12090
       }
+    },
+    {
+      "model": "gpt-6-luna",
+      "stage": "review2",
+      "usage": {
+        "completion_tokens": 915,
+        "completion_tokens_details": {
+          "accepted_prediction_tokens": 0,
+          "audio_tokens": 0,
+          "reasoning_tokens": 676,
+          "rejected_prediction_tokens": 0
+        },
+        "prompt_tokens": 8103,
+        "prompt_tokens_details": {
+          "audio_tokens": 0,
+          "cache_write_tokens": 7000,
+          "cached_tokens": 1100
+        },
+        "total_tokens": 9018
+      }
     }
   ],
   "failure_kind": "structured_response",
   "findings": [
     {
-      "location": "HTML paragraph beginning “कहते हैं कि दीवारें…”",
-      "severity": "major",
-      "source_quote": "“120 days of fervent prayer”",
-      "suggested_fix": "“120 दिन की प्रबल प्रार्थना”",
-      "translation_quote": "“120 दिन की fervent प्रार्थना”"
+      "location": "HTML, सूची में यरूशलेम की दीवारों के प्रतिनिधित्व वाला चौथा बिंदु",
+      "severity": "minor",
+      "source_quote": "They spoke of His majesty to heathen nations for centuries before the captivity.",
+      "suggested_fix": "“अन्यजाति जातियों” को “अन्यजातियों” करें।",
+      "translation_quote": "बंधुआई से पहले सदियों तक उन्होंने अन्यजाति जातियों के सामने उसकी महिमा का बखान किया।"
     },
     {
-      "location": "उसी अनुच्छेद, अगला वाक्य",
-      "severity": "major",
-      "source_quote": "“For every day of labor in the kingdom, let there be two days of fervent prayer.”",
-      "suggested_fix": "“राज्य में परिश्रम के हर दिन के लिए, दो दिन प्रबल प्रार्थना में लगाएँ।”",
-      "translation_quote": "“राज्य में परिश्रम के हर दिन के लिए, दो दिन fervent प्रार्थना में लगाएँ।”"
+      "location": "HTML, “उसे हमेशा कुछ लोग मिल ही जाते हैं” वाला अनुच्छेद",
+      "severity": "minor",
+      "source_quote": "There has never been a time when He had no one anywhere to be jealous for His cause.",
+      "suggested_fix": "“उसकी बात के लिए जलन रखने वाला” को “उसके कार्य के लिए उत्साह रखने वाला” करें।",
+      "translation_quote": "ऐसा कभी नहीं हुआ कि कहीं भी कोई उसकी बात के लिए जलन रखने वाला न हो।"
     }
   ],
+  "finished_at": "2026-12-10T01:55:52+00:00",
   "id": "2aa35e7a58e467a4d736ee000cf7befa",
   "issue_id": "58e5607a-c1e0-472f-9c84-1527f23cc887",
   "language": "hin",
@@ -175,7 +195,7 @@
     }
   },
   "protected": false,
-  "quality_score": 93,
+  "quality_score": 97,
   "rejection_reason": "Audit the full candidate against the authoritative English and substantiate each finding",
   "review_attempts": 2,
   "review_model": "gpt-6-luna",
@@ -195,7 +215,7 @@
     "total_reserved_usd": 0.089394,
     "version": 1
   },
-  "status": "in_batch",
+  "status": "complete",
   "translation_attempts": 2,
   "translation_key": "1a695f0020f1a3f467581b26d85afd86caaaa8dc56821353ebc160f424fa6aa0",
   "translation_model_actual": "gpt-6-luna"

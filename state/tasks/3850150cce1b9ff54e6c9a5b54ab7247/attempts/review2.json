@@ -1,0 +1,32 @@
+{
+  "received_at": "2026-12-10T01:55:53+00:00",
+  "response": {
+    "content": "{\"findings\":[{\"location\":\"Paragraphe commençant par « Monseigneur Guerra a fait remarquer… »\",\"severity\":\"major\",\"source_quote\":\"“Therefore we must assume that it was the will of the Blessed Virgin Mary that this comes about this way.”\",\"suggested_fix\":\"« Nous devons donc supposer que telle était la volonté de la Bienheureuse Vierge Marie que les choses se passent ainsi. »\",\"translation_quote\":\"« Nous devons donc supposer que telle était la volonté de la Bienheureuse Vierge Marie. »\"}],\"findings_complete\":true,\"passed\":false,\"score\":93}",
+    "content_bytes": 559,
+    "content_evidence_truncated": false,
+    "content_sha256": "28acbd4e69772f1cb99482d1f76c0b91f6ceeba732c0d57b1984cbb655f8ffe6",
+    "finish_reason": "stop",
+    "model": "gpt-6-luna",
+    "outcome": "structured_response",
+    "provider_failure": null,
+    "usage": {
+      "completion_tokens": 650,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 508,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 4834,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 3731,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 5484
+    }
+  },
+  "review_attempts": 2,
+  "stage": "review2",
+  "translation_attempts": 2
+}

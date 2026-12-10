@@ -1,0 +1,38 @@
+{
+  "provenance": {
+    "model": "gpt-6-luna",
+    "request_id": "8334416a-83da-4ec2-8774-64e6c4fc06ea",
+    "response_id": "chatcmpl-EtNJsgRwDDiLYWfEirZWGy3m68pC2",
+    "usage": {
+      "completion_tokens": 822,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 710,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 6081,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 4978,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 6903
+    }
+  },
+  "received_at": "2026-12-10T01:56:29+00:00",
+  "result": {
+    "findings": [
+      {
+        "location": "Paragraph 4, Genesis 22:2 quotation",
+        "severity": "major",
+        "source_quote": "“...and offer him there for a burnt offering upon one of the mountains...”",
+        "suggested_fix": "«...وقدّمه هناك محرقة على أحد الجبال...»",
+        "translation_quote": "«...وأصعده هناك محرقة على أحد الجبال...»"
+      }
+    ],
+    "findings_complete": true,
+    "passed": false,
+    "score": 94
+  }
+}
