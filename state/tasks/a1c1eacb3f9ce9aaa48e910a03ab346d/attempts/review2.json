@@ -1,0 +1,32 @@
+{
+  "received_at": "2026-12-27T19:06:01+00:00",
+  "response": {
+    "content": "{\"findings\":[{\"location\":\"translation.html — paragraf setelah judul “Dapatkah Kita Mendengar?”\",\"severity\":\"minor\",\"source_quote\":\"There is such a need for churches today that still have a <em>lampstand.</em>\",\"suggested_fix\":\"Pindahkan titik ke akhir kalimat: “Gereja-gereja dewasa ini yang masih memiliki <em>kaki dian</em> sangat dibutuhkan.”\",\"translation_quote\":\"Gereja-gereja dewasa ini yang masih memiliki <em>kaki dian.</em> sangat dibutuhkan.\"}],\"findings_complete\":true,\"passed\":true,\"score\":99}",
+    "content_bytes": 515,
+    "content_evidence_truncated": false,
+    "content_sha256": "46c061f4d8146f0de1436a97144868e49197af81b8659fce708611dba2ff5898",
+    "finish_reason": "stop",
+    "model": "gpt-6.1-sol",
+    "outcome": "structured_response",
+    "provider_failure": null,
+    "usage": {
+      "completion_tokens": 209,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 60,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 17774,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 16671,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 17983
+    }
+  },
+  "review_attempts": 1,
+  "stage": "review2",
+  "translation_attempts": 1
+}

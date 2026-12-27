@@ -1,0 +1,14 @@
+{
+  "findings": [
+    {
+      "location": "translation.html — paragraf setelah judul “Dapatkah Kita Mendengar?”",
+      "severity": "minor",
+      "source_quote": "There is such a need for churches today that still have a <em>lampstand.</em>",
+      "suggested_fix": "Pindahkan titik ke akhir kalimat: “Gereja-gereja dewasa ini yang masih memiliki <em>kaki dian</em> sangat dibutuhkan.”",
+      "translation_quote": "Gereja-gereja dewasa ini yang masih memiliki <em>kaki dian.</em> sangat dibutuhkan."
+    }
+  ],
+  "outcome": "complete",
+  "reason": null,
+  "stage": "terminal"
+}
