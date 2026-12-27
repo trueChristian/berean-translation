@@ -1,0 +1,21 @@
+{
+  "findings": [
+    {
+      "location": "translation.html — “দিকনির্দেশনা নিয়ে এক অস্বাস্থ্যকর ভয়” অংশের দ্বিতীয় অনুচ্ছেদ",
+      "severity": "major",
+      "source_quote": "if we are unmoved by the styles and fashions of the day",
+      "suggested_fix": "“বর্তমানের রীতি ও ফ্যাশনে অবিচল থাকি কি না” বদলে লিখুন “বর্তমানের রীতি ও ফ্যাশন দ্বারা প্রভাবিত না হই কি না”।",
+      "translation_quote": "বর্তমানের রীতি ও ফ্যাশনে অবিচল থাকি কি না"
+    },
+    {
+      "location": "translation.html — “আজ কি আমরা এভাবে ঈশ্বরের কথা শুনতে পারি?” অংশের প্রথম অনুচ্ছেদ",
+      "severity": "minor",
+      "source_quote": "In Revelation Chapter 2 Jesus is mentioned, walking amidst the churches—",
+      "suggested_fix": "উদ্ধৃতির আগের অসম্পূর্ণ বাক্যাংশটি লিখুন: “প্রকাশিত বাক্য ২ অধ্যায়ে যিশুকে মণ্ডলীগুলোর মাঝখানে চলাফেরা করতে দেখা যায়—”। পরবর্তী HTML ও উদ্ধৃতি অপরিবর্তিত রাখুন।",
+      "translation_quote": "প্রকাশিত বাক্য ২ অধ্যায়ে যিশুকে মণ্ডলীগুলোর মাঝখানে—"
+    }
+  ],
+  "outcome": "not_ready",
+  "reason": "Final review failed; a recovery continuation must pass admission",
+  "stage": "terminal"
+}

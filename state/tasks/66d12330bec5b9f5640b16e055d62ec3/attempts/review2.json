@@ -1,0 +1,32 @@
+{
+  "received_at": "2026-12-27T16:55:21+00:00",
+  "response": {
+    "content": "{\n  \"findings\": [\n    {\n      \"location\": \"translation.html — “দিকনির্দেশনা নিয়ে এক অস্বাস্থ্যকর ভয়” অংশের দ্বিতীয় অনুচ্ছেদ\",\n      \"severity\": \"major\",\n      \"source_quote\": \"if we are unmoved by the styles and fashions of the day\",\n      \"suggested_fix\": \"“বর্তমানের রীতি ও ফ্যাশনে অবিচল থাকি কি না” বদলে লিখুন “বর্তমানের রীতি ও ফ্যাশন দ্বারা প্রভাবিত না হই কি না”।\",\n      \"translation_quote\": \"বর্তমানের রীতি ও ফ্যাশনে অবিচল থাকি কি না\"\n    },\n    {\n      \"location\": \"translation.html — “আজ কি আমরা এভাবে ঈশ্বরের কথা শুনতে পারি?” অংশের প্রথম অনুচ্ছেদ\",\n      \"severity\": \"minor\",\n      \"source_quote\": \"In Revelation Chapter 2 Jesus is mentioned, walking amidst the churches—\",\n      \"suggested_fix\": \"উদ্ধৃতির আগের অসম্পূর্ণ বাক্যাংশটি লিখুন: “প্রকাশিত বাক্য ২ অধ্যায়ে যিশুকে মণ্ডলীগুলোর মাঝখানে চলাফেরা করতে দেখা যায়—”। পরবর্তী HTML ও উদ্ধৃতি অপরিবর্তিত রাখুন।\",\n      \"translation_quote\": \"প্রকাশিত বাক্য ২ অধ্যায়ে যিশুকে মণ্ডলীগুলোর মাঝখানে—\"\n    }\n  ],\n  \"findings_complete\": true,\n  \"passed\": false,\n  \"score\": 94\n}",
+    "content_bytes": 1870,
+    "content_evidence_truncated": false,
+    "content_sha256": "0109df1183b706b0e4dd237825aa11c874daa385782675108f994df74a8d7317",
+    "finish_reason": "stop",
+    "model": "gpt-6.1-sol",
+    "outcome": "structured_response",
+    "provider_failure": null,
+    "usage": {
+      "completion_tokens": 427,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 81,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 19379,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 18276,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 19806
+    }
+  },
+  "review_attempts": 1,
+  "stage": "review2",
+  "translation_attempts": 1
+}

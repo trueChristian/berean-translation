@@ -5,7 +5,6 @@
   "autonomous_recovery": true,
   "base_html_sha256": null,
   "base_metadata_sha256": null,
-  "batch": "37e52af2461345da9af3a51cfa0df39f",
   "campaign": "auto-6264f3dcd135e87f6ad50a98bcb7a4c84e5d45a11af26061b0b02dc4a8d03888",
   "created_at": "2026-12-10T07:27:05+00:00",
   "events": [
@@ -28,18 +27,47 @@
         },
         "total_tokens": 30143
       }
+    },
+    {
+      "model": "gpt-6.1-sol",
+      "stage": "review2",
+      "usage": {
+        "completion_tokens": 427,
+        "completion_tokens_details": {
+          "accepted_prediction_tokens": 0,
+          "audio_tokens": 0,
+          "reasoning_tokens": 81,
+          "rejected_prediction_tokens": 0
+        },
+        "prompt_tokens": 19379,
+        "prompt_tokens_details": {
+          "audio_tokens": 0,
+          "cache_write_tokens": 18276,
+          "cached_tokens": 1100
+        },
+        "total_tokens": 19806
+      }
     }
   ],
-  "failure_kind": "structured_response",
+  "failure": "Final review failed; a recovery continuation must pass admission",
+  "failure_kind": "quality_rejection",
   "findings": [
     {
-      "location": "HTML/metadata contract",
-      "severity": "critical",
-      "source_quote": "",
-      "suggested_fix": "HTML structure, IDs, links, or immutable attributes changed; first difference at signature[101]: source /article[1]/p[11]/em[2]/strong[2] ('start', 'strong', ()); translation /article[1]/p[11]/em[2] ('end', 'em')",
-      "translation_quote": ""
+      "location": "translation.html — “দিকনির্দেশনা নিয়ে এক অস্বাস্থ্যকর ভয়” অংশের দ্বিতীয় অনুচ্ছেদ",
+      "severity": "major",
+      "source_quote": "if we are unmoved by the styles and fashions of the day",
+      "suggested_fix": "“বর্তমানের রীতি ও ফ্যাশনে অবিচল থাকি কি না” বদলে লিখুন “বর্তমানের রীতি ও ফ্যাশন দ্বারা প্রভাবিত না হই কি না”।",
+      "translation_quote": "বর্তমানের রীতি ও ফ্যাশনে অবিচল থাকি কি না"
+    },
+    {
+      "location": "translation.html — “আজ কি আমরা এভাবে ঈশ্বরের কথা শুনতে পারি?” অংশের প্রথম অনুচ্ছেদ",
+      "severity": "minor",
+      "source_quote": "In Revelation Chapter 2 Jesus is mentioned, walking amidst the churches—",
+      "suggested_fix": "উদ্ধৃতির আগের অসম্পূর্ণ বাক্যাংশটি লিখুন: “প্রকাশিত বাক্য ২ অধ্যায়ে যিশুকে মণ্ডলীগুলোর মাঝখানে চলাফেরা করতে দেখা যায়—”। পরবর্তী HTML ও উদ্ধৃতি অপরিবর্তিত রাখুন।",
+      "translation_quote": "প্রকাশিত বাক্য ২ অধ্যায়ে যিশুকে মণ্ডলীগুলোর মাঝখানে—"
     }
   ],
+  "finished_at": "2026-12-27T16:55:21+00:00",
   "id": "66d12330bec5b9f5640b16e055d62ec3",
   "issue_id": "e782e138-2ae7-4159-adcb-8df536c52447",
   "language": "ben",
@@ -128,9 +156,11 @@
     }
   },
   "protected": false,
+  "quality_score": 94,
   "rejection_reason": "Audit the full candidate against the authoritative English and substantiate each finding",
   "review_attempts": 1,
   "review_model": "gpt-6.1-sol",
+  "review_model_actual": "gpt-6.1-sol",
   "source_snapshot": "state/sources/8670d575116d647a92b98e3c57f271bec9eb34dde4165c96327d0e1f992303d6.json",
   "stage": "review2",
   "stage_budget": {
@@ -144,7 +174,7 @@
     "total_reserved_usd": 1.072548,
     "version": 1
   },
-  "status": "in_batch",
+  "status": "not_ready",
   "translation_attempts": 1,
   "translation_key": "950a82379a0c968fcf6be5a6e0c6458b8c9a29886787e8187346d97e886df9ed",
   "translation_model_actual": "gpt-6.1-sol"
