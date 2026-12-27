@@ -1,0 +1,14 @@
+{
+  "findings": [
+    {
+      "location": "translation.html — הפסקה הראשונה תחת הכותרת ״עדויות רעות״",
+      "severity": "minor",
+      "source_quote": "From ridged legalism to licensed licentiousness",
+      "suggested_fix": "החליפו את ״מחוקיות נוקשה״ ב״מחוקנות נוקשה״, כדי לציין דבקות נוקשה בחוקים דתיים ולא חוקיות במובן של עמידה בחוק.",
+      "translation_quote": "מחוקיות נוקשה ועד הפקרות שקיבלה היתר"
+    }
+  ],
+  "outcome": "complete",
+  "reason": null,
+  "stage": "terminal"
+}

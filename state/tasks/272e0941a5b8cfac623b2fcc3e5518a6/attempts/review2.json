@@ -1,0 +1,32 @@
+{
+  "received_at": "2026-12-27T15:50:02+00:00",
+  "response": {
+    "content": "{\"findings\":[{\"location\":\"translation.html — הפסקה הראשונה תחת הכותרת ״עדויות רעות״\",\"severity\":\"minor\",\"source_quote\":\"From ridged legalism to licensed licentiousness\",\"suggested_fix\":\"החליפו את ״מחוקיות נוקשה״ ב״מחוקנות נוקשה״, כדי לציין דבקות נוקשה בחוקים דתיים ולא חוקיות במובן של עמידה בחוק.\",\"translation_quote\":\"מחוקיות נוקשה ועד הפקרות שקיבלה היתר\"}],\"findings_complete\":true,\"passed\":true,\"score\":98}",
+    "content_bytes": 566,
+    "content_evidence_truncated": false,
+    "content_sha256": "b186981343432c26df942a1e51e8933b7e38409df8d96fce0e0778afbe3df6f6",
+    "finish_reason": "stop",
+    "model": "gpt-6.1-sol",
+    "outcome": "structured_response",
+    "provider_failure": null,
+    "usage": {
+      "completion_tokens": 315,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 171,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 17903,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 16800,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 18218
+    }
+  },
+  "review_attempts": 1,
+  "stage": "review2",
+  "translation_attempts": 1
+}

@@ -1,0 +1,38 @@
+{
+  "provenance": {
+    "model": "gpt-6.1-sol",
+    "request_id": "3f2cce49-e19f-4488-9387-3366f79f948c",
+    "response_id": "chatcmpl-EzklY73K1i193qwJB6O6ZXLrmmMZL",
+    "usage": {
+      "completion_tokens": 315,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 171,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 17903,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 16800,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 18218
+    }
+  },
+  "received_at": "2026-12-27T15:50:02+00:00",
+  "result": {
+    "findings": [
+      {
+        "location": "translation.html — הפסקה הראשונה תחת הכותרת ״עדויות רעות״",
+        "severity": "minor",
+        "source_quote": "From ridged legalism to licensed licentiousness",
+        "suggested_fix": "החליפו את ״מחוקיות נוקשה״ ב״מחוקנות נוקשה״, כדי לציין דבקות נוקשה בחוקים דתיים ולא חוקיות במובן של עמידה בחוק.",
+        "translation_quote": "מחוקיות נוקשה ועד הפקרות שקיבלה היתר"
+      }
+    ],
+    "findings_complete": true,
+    "passed": true,
+    "score": 98
+  }
+}
