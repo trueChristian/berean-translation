@@ -3,16 +3,15 @@
   "automatic_enabled": true,
   "automatic_policy_version": 3,
   "budget_enforcement": "monthly_calendar_pacing",
-  "committed_usd": 2864.245189,
+  "committed_usd": 2874.640334,
   "counts": {
-    "active": 11553,
+    "active": 11551,
     "already_translated": 106,
-    "eligible_automatic": 1,
     "human_reviewed_or_edited_protected": 2
   },
   "derived": true,
   "format_version": "2",
-  "gross_allocated_usd": 5718.687109,
+  "gross_allocated_usd": 5729.082254,
   "historical_approved_total_usd": 30.0,
   "items": [
     {
@@ -9616,12 +9615,12 @@
       "reason": "active"
     },
     {
-      "accepted_cycles": 1,
+      "accepted_cycles": 2,
       "article_id": "1bae0eee-b104-4df8-b428-cf4822ed67a9",
       "language": "ben",
-      "latest_task": "66d12330bec5b9f5640b16e055d62ec3",
-      "processing_status": "not_ready",
-      "reason": "eligible_automatic"
+      "latest_task": "540e88163d27f46efd20276a1380591d",
+      "processing_status": "queued",
+      "reason": "active"
     },
     {
       "accepted_cycles": 0,
@@ -14860,7 +14859,7 @@
       "article_id": "2e922d22-8801-4686-9c9f-2a123a258f7d",
       "language": "cmn",
       "latest_task": "75f73d58115f6bdcc8355ceda2f009d6",
-      "processing_status": "queued",
+      "processing_status": "in_batch",
       "reason": "active"
     },
     {
@@ -19300,7 +19299,7 @@
       "article_id": "1bae0eee-b104-4df8-b428-cf4822ed67a9",
       "language": "deu",
       "latest_task": "76b383800b584c2defc4aff51c39422c",
-      "processing_status": "queued",
+      "processing_status": "in_batch",
       "reason": "active"
     },
     {
@@ -30840,14 +30839,6 @@
       "reason": "active"
     },
     {
-      "accepted_cycles": 1,
-      "article_id": "958da9ad-3de2-4e1f-a3dc-c777af6d11ab",
-      "language": "fra",
-      "latest_task": "729cc3e4d2e16bd3aa3dc35eb7fe0f4e",
-      "processing_status": "in_batch",
-      "reason": "active"
-    },
-    {
       "accepted_cycles": 0,
       "article_id": "95aac01a-bc7b-4c4b-a8c0-0c193488e249",
       "language": "fra",
@@ -41969,14 +41960,6 @@
     },
     {
       "accepted_cycles": 1,
-      "article_id": "f7fad5cf-0f28-4c60-9a03-c352c34aa848",
-      "language": "hin",
-      "latest_task": "72820fd9c79f7afd063484d7b3d69d7d",
-      "processing_status": "in_batch",
-      "reason": "active"
-    },
-    {
-      "accepted_cycles": 1,
       "article_id": "f82c479a-345a-4ffa-98d9-f10ddef90777",
       "language": "hin",
       "latest_task": "96e4cfaa8126e348ed8f04ae90de95d0",
@@ -50360,11 +50343,11 @@
       "reason": "active"
     },
     {
-      "accepted_cycles": 1,
+      "accepted_cycles": 2,
       "article_id": "c830db53-56e5-4b70-8021-8471740a3aa3",
       "language": "ita",
-      "latest_task": "6905157043d915cbdde528e854ec3f09",
-      "processing_status": "in_batch",
+      "latest_task": "50249111449477de7a61c258cf69773b",
+      "processing_status": "queued",
       "reason": "active"
     },
     {
@@ -77148,7 +77131,7 @@
       "article_id": "958da9ad-3de2-4e1f-a3dc-c777af6d11ab",
       "language": "spa",
       "latest_task": "77ceeccd0bc2b644b4af62a13d9044ce",
-      "processing_status": "queued",
+      "processing_status": "in_batch",
       "reason": "active"
     },
     {
@@ -79413,14 +79396,6 @@
       "language": "swa",
       "latest_task": "9939d6eec317d2d2c64aa01d22379e42",
       "processing_status": "queued",
-      "reason": "active"
-    },
-    {
-      "accepted_cycles": 1,
-      "article_id": "1bae0eee-b104-4df8-b428-cf4822ed67a9",
-      "language": "swa",
-      "latest_task": "708e3ed1b287d7f39354a28822285fb9",
-      "processing_status": "in_batch",
       "reason": "active"
     },
     {
