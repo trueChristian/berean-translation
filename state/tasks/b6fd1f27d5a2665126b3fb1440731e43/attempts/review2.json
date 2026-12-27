@@ -1,0 +1,32 @@
+{
+  "received_at": "2026-12-27T19:59:53+00:00",
+  "response": {
+    "content": "{\"findings\":[{\"location\":\"translation.html — paragraphe sous « Pouvons-nous entendre ? »\",\"severity\":\"minor\",\"source_quote\":\"There is such a need for churches today that still have a <em>lampstand.</em>\",\"suggested_fix\":\"Remplacer « un <em>chandelier.</em> sont » par « un <em>chandelier</em> sont ».\",\"translation_quote\":\"Les Églises qui ont encore un <em>chandelier.</em> sont tellement nécessaires aujourd’hui.\"}],\"findings_complete\":true,\"passed\":true,\"score\":99}",
+    "content_bytes": 479,
+    "content_evidence_truncated": false,
+    "content_sha256": "5c6e7fe1a3081b89fe087a8ba12a41cf82d9c9a6579b8fa0c9cda50f8d1dd859",
+    "finish_reason": "stop",
+    "model": "gpt-6.1-sol",
+    "outcome": "structured_response",
+    "provider_failure": null,
+    "usage": {
+      "completion_tokens": 238,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 101,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 17614,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 16511,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 17852
+    }
+  },
+  "review_attempts": 1,
+  "stage": "review2",
+  "translation_attempts": 1
+}

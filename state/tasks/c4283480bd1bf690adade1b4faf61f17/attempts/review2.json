@@ -1,0 +1,32 @@
+{
+  "received_at": "2026-12-27T19:59:53+00:00",
+  "response": {
+    "content": "{\n  \"findings\": [\n    {\n      \"location\": \"source.html / translation.html — الاقتباس من 2 كورنثوس 6:11-13\",\n      \"severity\": \"minor\",\n      \"source_quote\": \"(I speak as unto my children,)\",\n      \"suggested_fix\": \"استبدال «وأتكلم كأولادي» بـ«وأتكلم إليكم كما إلى أولادي»، مع إبقاء الوسوم وبقية الاقتباس دون تغيير.\",\n      \"translation_quote\": \"وأتكلم كأولادي\"\n    }\n  ],\n  \"findings_complete\": true,\n  \"passed\": true,\n  \"score\": 97\n}",
+    "content_bytes": 550,
+    "content_evidence_truncated": false,
+    "content_sha256": "3ad5d45d694de81d4d87782962f85d8aff7fc9cf8c8b6c1c3ddf43163e4eaa99",
+    "finish_reason": "stop",
+    "model": "gpt-6.1-sol",
+    "outcome": "structured_response",
+    "provider_failure": null,
+    "usage": {
+      "completion_tokens": 323,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 168,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 15637,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 14534,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 15960
+    }
+  },
+  "review_attempts": 1,
+  "stage": "review2",
+  "translation_attempts": 1
+}

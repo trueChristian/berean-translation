@@ -1,0 +1,14 @@
+{
+  "findings": [
+    {
+      "location": "source.html / translation.html — الاقتباس من 2 كورنثوس 6:11-13",
+      "severity": "minor",
+      "source_quote": "(I speak as unto my children,)",
+      "suggested_fix": "استبدال «وأتكلم كأولادي» بـ«وأتكلم إليكم كما إلى أولادي»، مع إبقاء الوسوم وبقية الاقتباس دون تغيير.",
+      "translation_quote": "وأتكلم كأولادي"
+    }
+  ],
+  "outcome": "complete",
+  "reason": null,
+  "stage": "terminal"
+}

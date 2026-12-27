@@ -1,0 +1,14 @@
+{
+  "findings": [
+    {
+      "location": "translation.html — paragraphe sous « Pouvons-nous entendre ? »",
+      "severity": "minor",
+      "source_quote": "There is such a need for churches today that still have a <em>lampstand.</em>",
+      "suggested_fix": "Remplacer « un <em>chandelier.</em> sont » par « un <em>chandelier</em> sont ».",
+      "translation_quote": "Les Églises qui ont encore un <em>chandelier.</em> sont tellement nécessaires aujourd’hui."
+    }
+  ],
+  "outcome": "quality_pass",
+  "reason": null,
+  "stage": "review2"
+}

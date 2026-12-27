@@ -1,0 +1,38 @@
+{
+  "provenance": {
+    "model": "gpt-6.1-sol",
+    "request_id": "93411c51-0ab8-46ca-ab3e-740a4abe3ef6",
+    "response_id": "chatcmpl-EzoetVILchagtvVZ2XlLEXbJ3Zhbm",
+    "usage": {
+      "completion_tokens": 238,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 101,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 17614,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 16511,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 17852
+    }
+  },
+  "received_at": "2026-12-27T19:59:53+00:00",
+  "result": {
+    "findings": [
+      {
+        "location": "translation.html — paragraphe sous « Pouvons-nous entendre ? »",
+        "severity": "minor",
+        "source_quote": "There is such a need for churches today that still have a <em>lampstand.</em>",
+        "suggested_fix": "Remplacer « un <em>chandelier.</em> sont » par « un <em>chandelier</em> sont ».",
+        "translation_quote": "Les Églises qui ont encore un <em>chandelier.</em> sont tellement nécessaires aujourd’hui."
+      }
+    ],
+    "findings_complete": true,
+    "passed": true,
+    "score": 99
+  }
+}
