@@ -1,0 +1,45 @@
+{
+  "provenance": {
+    "model": "gpt-6.1-sol",
+    "request_id": "f2b68937-3823-4515-8cea-ff162ea84012",
+    "response_id": "chatcmpl-EzlN58p2sx527exLg97yZjMqIu7Dp",
+    "usage": {
+      "completion_tokens": 488,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 107,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 18750,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 17647,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 19238
+    }
+  },
+  "received_at": "2026-12-27T16:28:37+00:00",
+  "result": {
+    "findings": [
+      {
+        "location": "translation.html: پیراگراف جو ”ہماری قوم کی محترم خواہش“ سے شروع ہوتا ہے",
+        "severity": "major",
+        "source_quote": "more money expended per year on anti-depressant medications than probably half of the world’s average yearly income",
+        "suggested_fix": "متعلقہ حصے کو یوں درست کریں: ”ہر سال افسردگی دور کرنے والی ادویات پر غالباً دنیا کی نصف آبادی کی اوسط سالانہ آمدنی سے بھی زیادہ پیسہ خرچ ہوتا ہے۔“ موجودہ <em> ٹیگ برقرار رکھیں۔",
+        "translation_quote": "ہر سال افسردگی دور کرنے والی ادویات پر اتنا پیسہ خرچ ہوتا ہے جتنا غالباً دنیا کی نصف آبادی کی اوسط سالانہ آمدنی ہے۔"
+      },
+      {
+        "location": "translation.html: ”ایک خاکہ“ کے تحت مجلس کے نتیجے والا پیراگراف",
+        "severity": "major",
+        "source_quote": "the four sojourner/holiness laws form Lev. 17 and 18",
+        "suggested_fix": "”احبار 17 اور 18 کے چار مسافرت/پاکیزگی سے متعلق قوانین“ کو ”احبار 17 اور 18 کے پردیسی باشندوں/پاکیزگی سے متعلق چار قوانین“ سے بدلیں۔ باقی پیراگراف اور HTML برقرار رکھیں۔",
+        "translation_quote": "احبار 17 اور 18 کے چار مسافرت/پاکیزگی سے متعلق قوانین"
+      }
+    ],
+    "findings_complete": true,
+    "passed": false,
+    "score": 94
+  }
+}

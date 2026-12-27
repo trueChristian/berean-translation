@@ -1,0 +1,38 @@
+{
+  "provenance": {
+    "model": "gpt-6.1-sol",
+    "request_id": "2c83aaa4-eccf-4610-9adc-8c821b223a5e",
+    "response_id": "chatcmpl-EzlMuMUdxuH6cVK3Ww2PWyut91w7R",
+    "usage": {
+      "completion_tokens": 224,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 78,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 8263,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 7160,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 8487
+    }
+  },
+  "received_at": "2026-12-27T16:28:37+00:00",
+  "result": {
+    "findings": [
+      {
+        "location": "html：帕特里克·瓦尔德纳讲论视觉娱乐的段落",
+        "severity": "minor",
+        "source_quote": "“Amuse” means “not to think.”",
+        "suggested_fix": "将该句改为：<em>“Amuse”（消遣）的意思就是“不去思考”。</em> 以明确讲员解释的是英语词语，而非汉语“消遣”的字义。",
+        "translation_quote": "<em>“消遣”的意思就是“不去思考”。</em>"
+      }
+    ],
+    "findings_complete": true,
+    "passed": true,
+    "score": 98
+  }
+}

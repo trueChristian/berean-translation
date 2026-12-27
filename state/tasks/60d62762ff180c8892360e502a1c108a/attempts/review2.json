@@ -1,0 +1,32 @@
+{
+  "received_at": "2026-12-27T16:28:37+00:00",
+  "response": {
+    "content": "{\n  \"findings\": [\n    {\n      \"location\": \"translation.html: پیراگراف جو ”ہماری قوم کی محترم خواہش“ سے شروع ہوتا ہے\",\n      \"severity\": \"major\",\n      \"source_quote\": \"more money expended per year on anti-depressant medications than probably half of the world’s average yearly income\",\n      \"suggested_fix\": \"متعلقہ حصے کو یوں درست کریں: ”ہر سال افسردگی دور کرنے والی ادویات پر غالباً دنیا کی نصف آبادی کی اوسط سالانہ آمدنی سے بھی زیادہ پیسہ خرچ ہوتا ہے۔“ موجودہ <em> ٹیگ برقرار رکھیں۔\",\n      \"translation_quote\": \"ہر سال افسردگی دور کرنے والی ادویات پر اتنا پیسہ خرچ ہوتا ہے جتنا غالباً دنیا کی نصف آبادی کی اوسط سالانہ آمدنی ہے۔\"\n    },\n    {\n      \"location\": \"translation.html: ”ایک خاکہ“ کے تحت مجلس کے نتیجے والا پیراگراف\",\n      \"severity\": \"major\",\n      \"source_quote\": \"the four sojourner/holiness laws form Lev. 17 and 18\",\n      \"suggested_fix\": \"”احبار 17 اور 18 کے چار مسافرت/پاکیزگی سے متعلق قوانین“ کو ”احبار 17 اور 18 کے پردیسی باشندوں/پاکیزگی سے متعلق چار قوانین“ سے بدلیں۔ باقی پیراگراف اور HTML برقرار رکھیں۔\",\n      \"translation_quote\": \"احبار 17 اور 18 کے چار مسافرت/پاکیزگی سے متعلق قوانین\"\n    }\n  ],\n  \"findings_complete\": true,\n  \"passed\": false,\n  \"score\": 94\n}",
+    "content_bytes": 1677,
+    "content_evidence_truncated": false,
+    "content_sha256": "8ceef0d649c0321eb91dc31f224672a80defdd66ca3b840a6073bc8af376c96d",
+    "finish_reason": "stop",
+    "model": "gpt-6.1-sol",
+    "outcome": "structured_response",
+    "provider_failure": null,
+    "usage": {
+      "completion_tokens": 488,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 107,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 18750,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 17647,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 19238
+    }
+  },
+  "review_attempts": 1,
+  "stage": "review2",
+  "translation_attempts": 1
+}
