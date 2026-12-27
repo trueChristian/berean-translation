@@ -1,0 +1,32 @@
+{
+  "received_at": "2026-12-27T17:57:01+00:00",
+  "response": {
+    "content": "{\"findings\":[{\"location\":\"translation.html, Absatz unter „Können wir hören?“\",\"severity\":\"minor\",\"source_quote\":\"There is such a need for churches today that still have a lampstand.\",\"suggested_fix\":\"Den Satz zu „Gemeinden, die noch einen <em>Leuchter haben,</em> werden heute so dringend gebraucht.“ korrigieren.\",\"translation_quote\":\"Gemeinden, die noch einen <em>Leuchter haben.</em> werden heute so dringend gebraucht.\"}],\"findings_complete\":true,\"passed\":true,\"score\":98}",
+    "content_bytes": 486,
+    "content_evidence_truncated": false,
+    "content_sha256": "b695edbef4cda6690926c09329e15105d53830009df6a41a799d42d41f5f68bd",
+    "finish_reason": "stop",
+    "model": "gpt-6.1-sol",
+    "outcome": "structured_response",
+    "provider_failure": null,
+    "usage": {
+      "completion_tokens": 196,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 65,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 17289,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 16186,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 17485
+    }
+  },
+  "review_attempts": 1,
+  "stage": "review2",
+  "translation_attempts": 1
+}

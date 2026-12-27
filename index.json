@@ -56688,6 +56688,29 @@
     {
       "ai_notice_required": true,
       "direction": "ltr",
+      "html": "content/cmn/articles/2e922d22-8801-4686-9c9f-2a123a258f7d.html",
+      "html_sha256": "98ee4e9a626e165c2d38753136fdfe10bac975870bdd48cc96a5bcc7bdacf41a",
+      "human_reviewed": false,
+      "id": "2e922d22-8801-4686-9c9f-2a123a258f7d",
+      "images": [],
+      "issue_id": "e0397047-e2ff-4ec0-bacc-8c286b979f15",
+      "language": "cmn",
+      "language_tag": "zh-Hans",
+      "metadata": "content/cmn/articles/2e922d22-8801-4686-9c9f-2a123a258f7d.json",
+      "metadata_sha256": "c7bf5f5d477fa7cb557ba5387cc004659e269be64aef36c7c051ca490cc8241c",
+      "provider": "OpenAI",
+      "review_model": "gpt-6.1-sol",
+      "section": null,
+      "source_revision": "ccefc5a5c3d79409cc78319f94b5490718d30670",
+      "source_translation_key": "ad0fa07f54f002dd6cd5e98925cda5b90cdf7634ce3284a13c2559eb8e702758",
+      "status": "ready",
+      "subtitle": null,
+      "title": "恩典的三个故事",
+      "translation_model": "gpt-6.1-sol"
+    },
+    {
+      "ai_notice_required": true,
+      "direction": "ltr",
       "html": "content/cmn/articles/2f529a90-827a-4d07-9c2d-1a4aa8fc0eb7.html",
       "html_sha256": "7e55ba3f0bdd6c9c2bf71675dfd7a064893d2522f6bfd30d54a505e085c4ab68",
       "human_reviewed": false,
@@ -72492,6 +72515,74 @@
       "subtitle": null,
       "title": "Sich von den Moden der Welt absondern",
       "translation_model": "gpt-6-luna"
+    },
+    {
+      "ai_notice_required": true,
+      "direction": "ltr",
+      "html": "content/deu/articles/1bae0eee-b104-4df8-b428-cf4822ed67a9.html",
+      "html_sha256": "861fe18642579fd20e6e8df96ed9cd826b296c96e1b34f997cf788e215aa1b5d",
+      "human_reviewed": false,
+      "id": "1bae0eee-b104-4df8-b428-cf4822ed67a9",
+      "images": [
+        {
+          "alt": "Ein Mann gießt Wasser auf den Boden",
+          "public_path": "/images/articles/1bae0eee-b104-4df8-b428-cf4822ed67a9-1.jpg"
+        },
+        {
+          "alt": "Männer, die sich um Essenskörbe versammelt haben",
+          "public_path": "/images/articles/1bae0eee-b104-4df8-b428-cf4822ed67a9-2.png"
+        },
+        {
+          "alt": "Ein Mann steht in einem Raum zwischen sitzenden Männern",
+          "public_path": "/images/articles/1bae0eee-b104-4df8-b428-cf4822ed67a9-3.jpg"
+        },
+        {
+          "alt": "Ein Soldat trägt einen verwundeten Mann",
+          "public_path": "/images/articles/1bae0eee-b104-4df8-b428-cf4822ed67a9-4.png"
+        },
+        {
+          "alt": "Männer in Roben stehen neben einem Tisch",
+          "public_path": "/images/articles/1bae0eee-b104-4df8-b428-cf4822ed67a9-5.jpg"
+        },
+        {
+          "alt": "Eine Windrose",
+          "public_path": "/images/articles/1bae0eee-b104-4df8-b428-cf4822ed67a9-6.png"
+        },
+        {
+          "alt": "Zwei Männer blicken durch ein Fenster; daneben eine Einblendung mit einem Mann, der Karten hält",
+          "public_path": "/images/articles/1bae0eee-b104-4df8-b428-cf4822ed67a9-7.jpg"
+        },
+        {
+          "alt": "Eine Versammlung in einem dunklen Raum mit einem Mann in der Mitte",
+          "public_path": "/images/articles/1bae0eee-b104-4df8-b428-cf4822ed67a9-8.jpg"
+        },
+        {
+          "alt": "Ein Mann hält einen Stab und klopft an eine Tür",
+          "public_path": "/images/articles/1bae0eee-b104-4df8-b428-cf4822ed67a9-9.jpg"
+        },
+        {
+          "alt": "Ein junger Mann steht draußen zwischen Männern und Tieren",
+          "public_path": "/images/articles/1bae0eee-b104-4df8-b428-cf4822ed67a9-10.jpg"
+        },
+        {
+          "alt": "Ein sitzender Mann spielt bei einer Versammlung ein Tasteninstrument",
+          "public_path": "/images/articles/1bae0eee-b104-4df8-b428-cf4822ed67a9-11.jpg"
+        }
+      ],
+      "issue_id": "e782e138-2ae7-4159-adcb-8df536c52447",
+      "language": "deu",
+      "language_tag": "de",
+      "metadata": "content/deu/articles/1bae0eee-b104-4df8-b428-cf4822ed67a9.json",
+      "metadata_sha256": "1bf9aa4aa6d7001adca434ae93124fc067c882b8406caf94290e2c240a295cff",
+      "provider": "OpenAI",
+      "review_model": "gpt-6.1-sol",
+      "section": null,
+      "source_revision": "ccefc5a5c3d79409cc78319f94b5490718d30670",
+      "source_translation_key": "950a82379a0c968fcf6be5a6e0c6458b8c9a29886787e8187346d97e886df9ed",
+      "status": "ready",
+      "subtitle": "Nicht gezwungen",
+      "title": "Geweiht",
+      "translation_model": "gpt-6.1-sol"
     },
     {
       "ai_notice_required": true,
@@ -297943,6 +298034,58 @@
       "subtitle": null,
       "title": "El puerto de reposo",
       "translation_model": "gpt-5-mini-2025-08-07"
+    },
+    {
+      "ai_notice_required": true,
+      "direction": "ltr",
+      "html": "content/spa/articles/958da9ad-3de2-4e1f-a3dc-c777af6d11ab.html",
+      "html_sha256": "88af327c655c1dd0e8ff478b63cf9286fd06ac5f321e9848a2b7e40209a98260",
+      "human_reviewed": false,
+      "id": "958da9ad-3de2-4e1f-a3dc-c777af6d11ab",
+      "images": [
+        {
+          "alt": "Ilustración de un signo de interrogación",
+          "public_path": "/images/articles/958da9ad-3de2-4e1f-a3dc-c777af6d11ab-1.jpg"
+        },
+        {
+          "alt": "Ilustración de una Biblia abierta",
+          "public_path": "/images/articles/958da9ad-3de2-4e1f-a3dc-c777af6d11ab-2.jpg"
+        },
+        {
+          "alt": "Dibujo de la cabeza de una serpiente",
+          "public_path": "/images/articles/958da9ad-3de2-4e1f-a3dc-c777af6d11ab-3.jpg"
+        },
+        {
+          "alt": "Dibujo de un hombre que sostiene un corazón",
+          "public_path": "/images/articles/958da9ad-3de2-4e1f-a3dc-c777af6d11ab-4.jpg"
+        },
+        {
+          "alt": "Pueblo medieval y escena de batalla",
+          "public_path": "/images/articles/958da9ad-3de2-4e1f-a3dc-c777af6d11ab-5.jpg"
+        },
+        {
+          "alt": "Dibujo de rifles apuntando hacia unas personas",
+          "public_path": "/images/articles/958da9ad-3de2-4e1f-a3dc-c777af6d11ab-6.png"
+        },
+        {
+          "alt": "Figura pequeña en la entrada de un foso oscuro",
+          "public_path": "/images/articles/958da9ad-3de2-4e1f-a3dc-c777af6d11ab-7.png"
+        }
+      ],
+      "issue_id": "e0397047-e2ff-4ec0-bacc-8c286b979f15",
+      "language": "spa",
+      "language_tag": "es",
+      "metadata": "content/spa/articles/958da9ad-3de2-4e1f-a3dc-c777af6d11ab.json",
+      "metadata_sha256": "ab1122237d1f81e10e36f959729d398129e5695445152a4a00208faa0e863ce2",
+      "provider": "OpenAI",
+      "review_model": "gpt-6.1-sol",
+      "section": null,
+      "source_revision": "ccefc5a5c3d79409cc78319f94b5490718d30670",
+      "source_translation_key": "cfa317479a3174d1f89fcaa3912b0afaf1faff4de61f2e77ec373d84b4d0090a",
+      "status": "ready",
+      "subtitle": null,
+      "title": "¿Qué es el evangelio?",
+      "translation_model": "gpt-6.1-sol"
     },
     {
       "ai_notice_required": true,

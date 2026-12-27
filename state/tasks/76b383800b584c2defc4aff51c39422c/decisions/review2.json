@@ -1,0 +1,14 @@
+{
+  "findings": [
+    {
+      "location": "translation.html, Absatz unter „Können wir hören?“",
+      "severity": "minor",
+      "source_quote": "There is such a need for churches today that still have a lampstand.",
+      "suggested_fix": "Den Satz zu „Gemeinden, die noch einen <em>Leuchter haben,</em> werden heute so dringend gebraucht.“ korrigieren.",
+      "translation_quote": "Gemeinden, die noch einen <em>Leuchter haben.</em> werden heute so dringend gebraucht."
+    }
+  ],
+  "outcome": "quality_pass",
+  "reason": null,
+  "stage": "review2"
+}
