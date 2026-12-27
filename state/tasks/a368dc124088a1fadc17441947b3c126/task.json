@@ -5,7 +5,6 @@
   "autonomous_recovery": true,
   "base_html_sha256": null,
   "base_metadata_sha256": null,
-  "batch": "290d5b0a21184d1eb8aa51be0bc88978",
   "campaign": "auto-6264f3dcd135e87f6ad50a98bcb7a4c84e5d45a11af26061b0b02dc4a8d03888",
   "created_at": "2026-12-10T07:27:04+00:00",
   "events": [
@@ -28,18 +27,40 @@
         },
         "total_tokens": 29279
       }
+    },
+    {
+      "model": "gpt-6.1-sol",
+      "stage": "review2",
+      "usage": {
+        "completion_tokens": 469,
+        "completion_tokens_details": {
+          "accepted_prediction_tokens": 0,
+          "audio_tokens": 0,
+          "reasoning_tokens": 265,
+          "rejected_prediction_tokens": 0
+        },
+        "prompt_tokens": 18978,
+        "prompt_tokens_details": {
+          "audio_tokens": 0,
+          "cache_write_tokens": 0,
+          "cached_tokens": 18975
+        },
+        "total_tokens": 19447
+      }
     }
   ],
-  "failure_kind": "structured_response",
+  "failure": "Final review failed; a recovery continuation must pass admission",
+  "failure_kind": "quality_rejection",
   "findings": [
     {
-      "location": "HTML/metadata contract",
-      "severity": "critical",
-      "source_quote": "",
-      "suggested_fix": "HTML structure, IDs, links, or immutable attributes changed; first difference at signature[101]: source /article[1]/p[11]/em[2]/strong[2] ('start', 'strong', ()); translation /article[1]/p[11]/em[2] ('end', 'em')",
-      "translation_quote": ""
+      "location": "translation.html: heading “स्वयं के लिए मरना” and emphasized sentence under “अगर मैं सहमत न होऊँ तो?”",
+      "severity": "major",
+      "source_quote": "“Death to Self”; “Brothers, death to self is the key to a successful doctrine of Brotherhood!”",
+      "suggested_fix": "शीर्षक को “अपने अहं को मरने देना” करें। बाद के वाक्य को “भाइयो, सफल भाईचारे के सिद्धांत की कुंजी अपने अहं को मरने देना है!” करें। यहाँ अपने लिए मरने के बजाय अपनी स्वार्थ-केंद्रित इच्छाओं का त्याग करने का अर्थ स्पष्ट होना चाहिए।",
+      "translation_quote": "“स्वयं के लिए मरना”; “भाइयो, सफल भाईचारे के सिद्धांत की कुंजी स्वयं के लिए मरना है!”"
     }
   ],
+  "finished_at": "2026-12-27T19:54:16+00:00",
   "id": "a368dc124088a1fadc17441947b3c126",
   "issue_id": "e782e138-2ae7-4159-adcb-8df536c52447",
   "language": "hin",
@@ -128,9 +149,11 @@
     }
   },
   "protected": false,
+  "quality_score": 94,
   "rejection_reason": "Audit the full candidate against the authoritative English and substantiate each finding",
   "review_attempts": 1,
   "review_model": "gpt-6.1-sol",
+  "review_model_actual": "gpt-6.1-sol",
   "source_snapshot": "state/sources/8670d575116d647a92b98e3c57f271bec9eb34dde4165c96327d0e1f992303d6.json",
   "stage": "review2",
   "stage_budget": {
@@ -144,7 +167,7 @@
     "total_reserved_usd": 1.072733,
     "version": 1
   },
-  "status": "in_batch",
+  "status": "not_ready",
   "translation_attempts": 1,
   "translation_key": "950a82379a0c968fcf6be5a6e0c6458b8c9a29886787e8187346d97e886df9ed",
   "translation_model_actual": "gpt-6.1-sol"

@@ -1,0 +1,14 @@
+{
+  "findings": [
+    {
+      "location": "translation.html, paragraph beginning “Ons eerste ontmoeting”",
+      "severity": "minor",
+      "source_quote": "preached by the apostles in the letters to the churches",
+      "suggested_fix": "Vervang “in hulle briewe aan die kerke verk verkondig het” met “in hulle briewe aan die kerke verkondig het”.",
+      "translation_quote": "soos die apostels dit in hulle briewe aan die kerke verk verkondig het"
+    }
+  ],
+  "outcome": "quality_pass",
+  "reason": null,
+  "stage": "review2"
+}

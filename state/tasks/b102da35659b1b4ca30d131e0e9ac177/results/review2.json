@@ -1,0 +1,38 @@
+{
+  "provenance": {
+    "model": "gpt-6.1-sol",
+    "request_id": "5313bc4b-3ea1-46e5-9976-578c4f8325e6",
+    "response_id": "chatcmpl-EznuNKlmW5ih1SzxLhjFJSXVsdx1R",
+    "usage": {
+      "completion_tokens": 149,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 22,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 6993,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 5890,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 7142
+    }
+  },
+  "received_at": "2026-12-27T19:54:16+00:00",
+  "result": {
+    "findings": [
+      {
+        "location": "translation.html, paragraph beginning “Ons eerste ontmoeting”",
+        "severity": "minor",
+        "source_quote": "preached by the apostles in the letters to the churches",
+        "suggested_fix": "Vervang “in hulle briewe aan die kerke verk verkondig het” met “in hulle briewe aan die kerke verkondig het”.",
+        "translation_quote": "soos die apostels dit in hulle briewe aan die kerke verk verkondig het"
+      }
+    ],
+    "findings_complete": true,
+    "passed": true,
+    "score": 99
+  }
+}

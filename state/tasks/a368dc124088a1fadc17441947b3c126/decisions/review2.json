@@ -1,0 +1,14 @@
+{
+  "findings": [
+    {
+      "location": "translation.html: heading “स्वयं के लिए मरना” and emphasized sentence under “अगर मैं सहमत न होऊँ तो?”",
+      "severity": "major",
+      "source_quote": "“Death to Self”; “Brothers, death to self is the key to a successful doctrine of Brotherhood!”",
+      "suggested_fix": "शीर्षक को “अपने अहं को मरने देना” करें। बाद के वाक्य को “भाइयो, सफल भाईचारे के सिद्धांत की कुंजी अपने अहं को मरने देना है!” करें। यहाँ अपने लिए मरने के बजाय अपनी स्वार्थ-केंद्रित इच्छाओं का त्याग करने का अर्थ स्पष्ट होना चाहिए।",
+      "translation_quote": "“स्वयं के लिए मरना”; “भाइयो, सफल भाईचारे के सिद्धांत की कुंजी स्वयं के लिए मरना है!”"
+    }
+  ],
+  "outcome": "quality_rejection",
+  "reason": null,
+  "stage": "review2"
+}
