@@ -5,7 +5,6 @@
   "autonomous_recovery": true,
   "base_html_sha256": null,
   "base_metadata_sha256": null,
-  "batch": "7b4a07242b2743a9ae579205ec69c146",
   "campaign": "auto-6264f3dcd135e87f6ad50a98bcb7a4c84e5d45a11af26061b0b02dc4a8d03888",
   "created_at": "2026-12-10T07:27:02+00:00",
   "events": [
@@ -28,18 +27,31 @@
         },
         "total_tokens": 13170
       }
+    },
+    {
+      "model": "gpt-6.1-sol",
+      "stage": "review2",
+      "usage": {
+        "completion_tokens": 76,
+        "completion_tokens_details": {
+          "accepted_prediction_tokens": 0,
+          "audio_tokens": 0,
+          "reasoning_tokens": 44,
+          "rejected_prediction_tokens": 0
+        },
+        "prompt_tokens": 8954,
+        "prompt_tokens_details": {
+          "audio_tokens": 0,
+          "cache_write_tokens": 8951,
+          "cached_tokens": 0
+        },
+        "total_tokens": 9030
+      }
     }
   ],
   "failure_kind": "structured_response",
-  "findings": [
-    {
-      "location": "HTML/metadata contract",
-      "severity": "critical",
-      "source_quote": "",
-      "suggested_fix": "Forbidden HTML element: pbespisningen",
-      "translation_quote": ""
-    }
-  ],
+  "findings": [],
+  "finished_at": "2026-12-27T19:32:16+00:00",
   "id": "b502c4933377d33d5853a19b429b9300",
   "issue_id": "e0ce36a8-9040-4c54-94ea-6db6d0dcd0b7",
   "language": "nob",
@@ -128,9 +140,11 @@
     }
   },
   "protected": false,
+  "quality_score": 98,
   "rejection_reason": "Audit the full candidate against the authoritative English and substantiate each finding",
   "review_attempts": 1,
   "review_model": "gpt-6.1-sol",
+  "review_model_actual": "gpt-6.1-sol",
   "source_snapshot": "state/sources/72bb12e681266a634250b298607f6f8f87d0aa50639ddd57a132f3ad80e30b48.json",
   "stage": "review2",
   "stage_budget": {
@@ -144,7 +158,7 @@
     "total_reserved_usd": 0.587957,
     "version": 1
   },
-  "status": "in_batch",
+  "status": "complete",
   "translation_attempts": 1,
   "translation_key": "940a583c816b57e1e0d911ca21736a7905fee27a37b223058ed55f5245834e41",
   "translation_model_actual": "gpt-6.1-sol"
