@@ -1,0 +1,32 @@
+{
+  "received_at": "2026-12-27T16:20:48+00:00",
+  "response": {
+    "content": "{\"findings\":[{\"location\":\"translation.html, párrafo sobre el entretenimiento visual\",\"severity\":\"minor\",\"source_quote\":\"“Amuse” means “not to think.”\",\"suggested_fix\":\"Sustituir únicamente esa cita por: <em>“El término inglés ‘amuse’ (‘divertir’) significa ‘no pensar’”.</em> Así se conserva la afirmación del orador sobre el término inglés sin atribuirla al verbo español.\",\"translation_quote\":\"“‘Divertir’ significa ‘no pensar’”.\"}],\"findings_complete\":true,\"passed\":true,\"score\":98}",
+    "content_bytes": 530,
+    "content_evidence_truncated": false,
+    "content_sha256": "8912b3b4dcbddfd21c1ac618718512353ebefb29f796677fc5154b952a5f6d56",
+    "finish_reason": "stop",
+    "model": "gpt-6.1-sol",
+    "outcome": "structured_response",
+    "provider_failure": null,
+    "usage": {
+      "completion_tokens": 206,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 67,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 8033,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 6930,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 8239
+    }
+  },
+  "review_attempts": 1,
+  "stage": "review2",
+  "translation_attempts": 1
+}

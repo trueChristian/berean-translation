@@ -261121,6 +261121,58 @@
     {
       "ai_notice_required": true,
       "direction": "ltr",
+      "html": "content/por/articles/958da9ad-3de2-4e1f-a3dc-c777af6d11ab.html",
+      "html_sha256": "e2851ca5b43f56d7c7974194de6fb6df2a9c9dd1672ae8909aab02bc67bcc6f3",
+      "human_reviewed": false,
+      "id": "958da9ad-3de2-4e1f-a3dc-c777af6d11ab",
+      "images": [
+        {
+          "alt": "Ilustração de um ponto de interrogação",
+          "public_path": "/images/articles/958da9ad-3de2-4e1f-a3dc-c777af6d11ab-1.jpg"
+        },
+        {
+          "alt": "Ilustração de uma Bíblia aberta",
+          "public_path": "/images/articles/958da9ad-3de2-4e1f-a3dc-c777af6d11ab-2.jpg"
+        },
+        {
+          "alt": "Desenho da cabeça de uma serpente",
+          "public_path": "/images/articles/958da9ad-3de2-4e1f-a3dc-c777af6d11ab-3.jpg"
+        },
+        {
+          "alt": "Desenho de um homem segurando um coração",
+          "public_path": "/images/articles/958da9ad-3de2-4e1f-a3dc-c777af6d11ab-4.jpg"
+        },
+        {
+          "alt": "Cidade medieval e cena de batalha",
+          "public_path": "/images/articles/958da9ad-3de2-4e1f-a3dc-c777af6d11ab-5.jpg"
+        },
+        {
+          "alt": "Desenho de fuzis apontados para pessoas",
+          "public_path": "/images/articles/958da9ad-3de2-4e1f-a3dc-c777af6d11ab-6.png"
+        },
+        {
+          "alt": "Pequena figura à entrada de um poço escuro",
+          "public_path": "/images/articles/958da9ad-3de2-4e1f-a3dc-c777af6d11ab-7.png"
+        }
+      ],
+      "issue_id": "e0397047-e2ff-4ec0-bacc-8c286b979f15",
+      "language": "por",
+      "language_tag": "pt",
+      "metadata": "content/por/articles/958da9ad-3de2-4e1f-a3dc-c777af6d11ab.json",
+      "metadata_sha256": "7ac55c9bba2f2e6ccdd19c70a60e01a8bab28a3cf30fa67f205e06c7560187c4",
+      "provider": "OpenAI",
+      "review_model": "gpt-6.1-sol",
+      "section": null,
+      "source_revision": "ccefc5a5c3d79409cc78319f94b5490718d30670",
+      "source_translation_key": "cfa317479a3174d1f89fcaa3912b0afaf1faff4de61f2e77ec373d84b4d0090a",
+      "status": "ready",
+      "subtitle": null,
+      "title": "O que é o Evangelho?",
+      "translation_model": "gpt-6.1-sol"
+    },
+    {
+      "ai_notice_required": true,
+      "direction": "ltr",
       "html": "content/por/articles/95aac01a-bc7b-4c4b-a8c0-0c193488e249.html",
       "html_sha256": "8ef3101f5b19bc47ab13e5ae84324d28514c87ffb8dbc75afb89dd57a19c2e84",
       "human_reviewed": false,
@@ -267385,6 +267437,46 @@
       "subtitle": null,
       "title": "Cartas preciosas de nossos leitores",
       "translation_model": "gpt-6-luna"
+    },
+    {
+      "ai_notice_required": true,
+      "direction": "ltr",
+      "html": "content/por/articles/eccdcd73-d0b6-41d3-b1b9-846efb218233.html",
+      "html_sha256": "bafb893ac56732093677c9f14523e0fc27354a6524b20092dc2921adc9f6bbe8",
+      "human_reviewed": false,
+      "id": "eccdcd73-d0b6-41d3-b1b9-846efb218233",
+      "images": [
+        {
+          "alt": "Maçã com manchas",
+          "public_path": "/images/articles/eccdcd73-d0b6-41d3-b1b9-846efb218233-1.jpg"
+        },
+        {
+          "alt": "Maçã fresca e lisa",
+          "public_path": "/images/articles/eccdcd73-d0b6-41d3-b1b9-846efb218233-2.jpg"
+        },
+        {
+          "alt": "Bíblia aberta fotografada de um ângulo baixo",
+          "public_path": "/images/articles/eccdcd73-d0b6-41d3-b1b9-846efb218233-3.jpg"
+        },
+        {
+          "alt": "Ananás, peras e citrinos",
+          "public_path": "/images/articles/eccdcd73-d0b6-41d3-b1b9-846efb218233-4.jpg"
+        }
+      ],
+      "issue_id": "e0397047-e2ff-4ec0-bacc-8c286b979f15",
+      "language": "por",
+      "language_tag": "pt",
+      "metadata": "content/por/articles/eccdcd73-d0b6-41d3-b1b9-846efb218233.json",
+      "metadata_sha256": "b7c209cee05276bd5df10a29b077163cdc2e6c6341930af33f4bfcf0f53991df",
+      "provider": "OpenAI",
+      "review_model": "gpt-6.1-sol",
+      "section": "O Cantinho das Irmãs",
+      "source_revision": "ccefc5a5c3d79409cc78319f94b5490718d30670",
+      "source_translation_key": "d11b4848c1dffeaf8f6c02cf3139d337d3be47bf3a7bf27a06f69a5038aacbdd",
+      "status": "ready",
+      "subtitle": null,
+      "title": "Rejeitadas ou primícias?",
+      "translation_model": "gpt-6.1-sol"
     },
     {
       "ai_notice_required": true,
@@ -284903,6 +284995,34 @@
       "subtitle": null,
       "title": "Драгоценные письма наших читателей",
       "translation_model": "gpt-6-luna"
+    },
+    {
+      "ai_notice_required": true,
+      "direction": "ltr",
+      "html": "content/rus/articles/eab36978-f9e2-481d-a3cd-d6721f07a41e.html",
+      "html_sha256": "8d6b7b52e40c896fa7d3f0efc324189a54b72fce59a2a75aeac6ed81fb5c6011",
+      "human_reviewed": false,
+      "id": "eab36978-f9e2-481d-a3cd-d6721f07a41e",
+      "images": [
+        {
+          "alt": "Круглая буханка хлеба на деревянной доске рядом с зеленью.",
+          "public_path": "/images/articles/eab36978-f9e2-481d-a3cd-d6721f07a41e-1.jpg"
+        }
+      ],
+      "issue_id": "e0ce36a8-9040-4c54-94ea-6db6d0dcd0b7",
+      "language": "rus",
+      "language_tag": "ru",
+      "metadata": "content/rus/articles/eab36978-f9e2-481d-a3cd-d6721f07a41e.json",
+      "metadata_sha256": "58b983b114067d8013584fff6427d47b34f699eb67818251d028ef9d819bced6",
+      "provider": "OpenAI",
+      "review_model": "gpt-6.1-sol",
+      "section": null,
+      "source_revision": "ccefc5a5c3d79409cc78319f94b5490718d30670",
+      "source_translation_key": "940a583c816b57e1e0d911ca21736a7905fee27a37b223058ed55f5245834e41",
+      "status": "ready",
+      "subtitle": null,
+      "title": "Христос — хлеб",
+      "translation_model": "gpt-6.1-sol"
     },
     {
       "ai_notice_required": true,
@@ -304630,6 +304750,46 @@
       "subtitle": null,
       "title": "El martillo",
       "translation_model": "gpt-6-luna"
+    },
+    {
+      "ai_notice_required": true,
+      "direction": "ltr",
+      "html": "content/spa/articles/fda998bc-fda9-4449-ac28-27e932f956ee.html",
+      "html_sha256": "84bd30162830c3020829a31ba87554873db74c99a21d9c099de3a86aeffe3d6a",
+      "human_reviewed": false,
+      "id": "fda998bc-fda9-4449-ac28-27e932f956ee",
+      "images": [
+        {
+          "alt": "Un orador sostiene una pelota sobre un cubo junto a un atril",
+          "public_path": "/images/articles/fda998bc-fda9-4449-ac28-27e932f956ee-1.jpg"
+        },
+        {
+          "alt": "Un hombre dirige un coro sentado",
+          "public_path": "/images/articles/fda998bc-fda9-4449-ac28-27e932f956ee-2.jpg"
+        },
+        {
+          "alt": "Filas de personas sentadas en una amplia sala de reuniones",
+          "public_path": "/images/articles/fda998bc-fda9-4449-ac28-27e932f956ee-3.jpg"
+        },
+        {
+          "alt": "Un gran coro actúa frente a un público sentado",
+          "public_path": "/images/articles/fda998bc-fda9-4449-ac28-27e932f956ee-4.jpg"
+        }
+      ],
+      "issue_id": "e782e138-2ae7-4159-adcb-8df536c52447",
+      "language": "spa",
+      "language_tag": "es",
+      "metadata": "content/spa/articles/fda998bc-fda9-4449-ac28-27e932f956ee.json",
+      "metadata_sha256": "dcecb097efb37d16aea7bc005c3571556a34a176f0e7edb540fc492b35bda02b",
+      "provider": "OpenAI",
+      "review_model": "gpt-6.1-sol",
+      "section": null,
+      "source_revision": "ccefc5a5c3d79409cc78319f94b5490718d30670",
+      "source_translation_key": "e22db095bb2ac3f790fe96b6354d8ce4fe9daf4998bdc7ca6f82521927cdab4d",
+      "status": "ready",
+      "subtitle": null,
+      "title": "Informe de la Escuela Bíblica Juvenil de Charity de 2006",
+      "translation_model": "gpt-6.1-sol"
     },
     {
       "ai_notice_required": true,
@@ -353776,6 +353936,42 @@
       "subtitle": null,
       "title": "زندہ پانی",
       "translation_model": "gpt-6-luna"
+    },
+    {
+      "ai_notice_required": true,
+      "direction": "rtl",
+      "html": "content/urd/articles/c830db53-56e5-4b70-8021-8471740a3aa3.html",
+      "html_sha256": "600aa5ff6456783c353171f43b2f9d192e111d2a23f956c1cb8c8f382030e981",
+      "human_reviewed": false,
+      "id": "c830db53-56e5-4b70-8021-8471740a3aa3",
+      "images": [
+        {
+          "alt": "دو جوڑوں کا کارٹون: عام لباس پہنے ایک مرد کہتا ہے، ’کیا یہ بری بات نہیں کہ مسلمان اپنی عورتوں کو قدامت پسندانہ لباس پہناتے ہیں جبکہ مرد باقی سب لوگوں جیسے دکھائی دیتے ہیں؟‘ ایک عورت جواب دیتی ہے، ’ہمم ...‘",
+          "public_path": "/images/articles/c830db53-56e5-4b70-8021-8471740a3aa3-1.jpg"
+        },
+        {
+          "alt": "ہل چلے ہوئے کھیت میں کھڑے باربردار گھوڑوں کا دستہ",
+          "public_path": "/images/articles/c830db53-56e5-4b70-8021-8471740a3aa3-2.jpg"
+        },
+        {
+          "alt": "دو الگ قطاروں میں کھڑے لوگوں کے درمیان تنہا کھڑی ایک شخصیت کی تصویر",
+          "public_path": "/images/articles/c830db53-56e5-4b70-8021-8471740a3aa3-3.jpg"
+        }
+      ],
+      "issue_id": "e0397047-e2ff-4ec0-bacc-8c286b979f15",
+      "language": "urd",
+      "language_tag": "ur",
+      "metadata": "content/urd/articles/c830db53-56e5-4b70-8021-8471740a3aa3.json",
+      "metadata_sha256": "f56ac2392b1978f603b69d908957a02dcab2fc4ecf383aa102cdd68d8aa43d37",
+      "provider": "OpenAI",
+      "review_model": "gpt-6.1-sol",
+      "section": null,
+      "source_revision": "ccefc5a5c3d79409cc78319f94b5490718d30670",
+      "source_translation_key": "48766baf36d5138ccae34130476e9a75f95c903e80d02ee2c372acd4838841d1",
+      "status": "ready",
+      "subtitle": null,
+      "title": "مردوں کے لیے حیا",
+      "translation_model": "gpt-6.1-sol"
     },
     {
       "ai_notice_required": true,
