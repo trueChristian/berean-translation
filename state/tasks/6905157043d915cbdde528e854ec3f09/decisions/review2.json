@@ -1,0 +1,14 @@
+{
+  "findings": [
+    {
+      "location": "source.html: paragrafo «Coming from a culture...» e ultimo paragrafo prima della citazione conclusiva di Spurgeon",
+      "severity": "major",
+      "source_quote": "the mere thought of having my wife wear dresses really stretched me [...] with dresses and head coverings",
+      "suggested_fix": "Sostituire «indossasse vestiti da donna» con «indossasse abiti interi» e «con vestiti da donna e copricapi» con «con abiti interi e copricapi». Il riferimento è a uno specifico tipo di indumento, non genericamente all’abbigliamento femminile.",
+      "translation_quote": "la sola idea che mia moglie indossasse vestiti da donna mi metteva a dura prova [...] con vestiti da donna e copricapi"
+    }
+  ],
+  "outcome": "quality_rejection",
+  "reason": null,
+  "stage": "review2"
+}

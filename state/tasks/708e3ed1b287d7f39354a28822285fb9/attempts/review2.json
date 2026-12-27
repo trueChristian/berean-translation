@@ -1,0 +1,32 @@
+{
+  "received_at": "2026-12-27T17:13:07+00:00",
+  "response": {
+    "content": "{\"findings\":[{\"location\":\"translation.html — aya ya kwanza chini ya kichwa “Maono”\",\"severity\":\"minor\",\"source_quote\":\"the opposite extreme of Christian independence has reduced the vast majority of the Church today\",\"suggested_fix\":\"Badilisha “umeligeuza sehemu kubwa sana” kuwa “umeigeuza sehemu kubwa sana” ili upatanisho wa kisarufi ulingane na nomino “sehemu”.\",\"translation_quote\":\"upande uliokithiri wa kujitegemea kwa Wakristo umeligeuza sehemu kubwa sana ya Kanisa la leo\"}],\"findings_complete\":true,\"passed\":true,\"score\":98}",
+    "content_bytes": 552,
+    "content_evidence_truncated": false,
+    "content_sha256": "ca7c90556dbf295e1bce89dc3d525d9b6ea72cf58b86a43f3a4b0972c19c5943",
+    "finish_reason": "stop",
+    "model": "gpt-6.1-sol",
+    "outcome": "structured_response",
+    "provider_failure": null,
+    "usage": {
+      "completion_tokens": 278,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 133,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 18764,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 18761,
+        "cached_tokens": 0
+      },
+      "total_tokens": 19042
+    }
+  },
+  "review_attempts": 1,
+  "stage": "review2",
+  "translation_attempts": 1
+}

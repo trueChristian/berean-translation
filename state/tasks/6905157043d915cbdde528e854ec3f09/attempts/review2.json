@@ -1,0 +1,32 @@
+{
+  "received_at": "2026-12-27T17:13:07+00:00",
+  "response": {
+    "content": "{\n  \"findings\": [\n    {\n      \"location\": \"source.html: paragrafo «Coming from a culture...» e ultimo paragrafo prima della citazione conclusiva di Spurgeon\",\n      \"severity\": \"major\",\n      \"source_quote\": \"the mere thought of having my wife wear dresses really stretched me [...] with dresses and head coverings\",\n      \"suggested_fix\": \"Sostituire «indossasse vestiti da donna» con «indossasse abiti interi» e «con vestiti da donna e copricapi» con «con abiti interi e copricapi». Il riferimento è a uno specifico tipo di indumento, non genericamente all’abbigliamento femminile.\",\n      \"translation_quote\": \"la sola idea che mia moglie indossasse vestiti da donna mi metteva a dura prova [...] con vestiti da donna e copricapi\"\n    }\n  ],\n  \"findings_complete\": true,\n  \"passed\": false,\n  \"score\": 96\n}",
+    "content_bytes": 821,
+    "content_evidence_truncated": false,
+    "content_sha256": "357aba3b80b4a6aed66e0e185ead4be300aa4508631a36c92746b3978e5602e5",
+    "finish_reason": "stop",
+    "model": "gpt-6.1-sol",
+    "outcome": "structured_response",
+    "provider_failure": null,
+    "usage": {
+      "completion_tokens": 351,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 124,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 15692,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 14589,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 16043
+    }
+  },
+  "review_attempts": 1,
+  "stage": "review2",
+  "translation_attempts": 1
+}

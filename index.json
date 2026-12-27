@@ -117560,6 +117560,58 @@
     {
       "ai_notice_required": true,
       "direction": "ltr",
+      "html": "content/fra/articles/958da9ad-3de2-4e1f-a3dc-c777af6d11ab.html",
+      "html_sha256": "8310a7d4307da93d8fb11877b659f9783b54246eccdaeb37295f4cfde4fe0fbe",
+      "human_reviewed": false,
+      "id": "958da9ad-3de2-4e1f-a3dc-c777af6d11ab",
+      "images": [
+        {
+          "alt": "Illustration d’un point d’interrogation",
+          "public_path": "/images/articles/958da9ad-3de2-4e1f-a3dc-c777af6d11ab-1.jpg"
+        },
+        {
+          "alt": "Illustration d’une Bible ouverte",
+          "public_path": "/images/articles/958da9ad-3de2-4e1f-a3dc-c777af6d11ab-2.jpg"
+        },
+        {
+          "alt": "Dessin d’une tête de serpent",
+          "public_path": "/images/articles/958da9ad-3de2-4e1f-a3dc-c777af6d11ab-3.jpg"
+        },
+        {
+          "alt": "Dessin d’un homme tenant un cœur",
+          "public_path": "/images/articles/958da9ad-3de2-4e1f-a3dc-c777af6d11ab-4.jpg"
+        },
+        {
+          "alt": "Ville médiévale et scène de bataille",
+          "public_path": "/images/articles/958da9ad-3de2-4e1f-a3dc-c777af6d11ab-5.jpg"
+        },
+        {
+          "alt": "Dessin de fusils pointés vers des personnes",
+          "public_path": "/images/articles/958da9ad-3de2-4e1f-a3dc-c777af6d11ab-6.png"
+        },
+        {
+          "alt": "Petite silhouette à l’entrée d’un gouffre obscur",
+          "public_path": "/images/articles/958da9ad-3de2-4e1f-a3dc-c777af6d11ab-7.png"
+        }
+      ],
+      "issue_id": "e0397047-e2ff-4ec0-bacc-8c286b979f15",
+      "language": "fra",
+      "language_tag": "fr",
+      "metadata": "content/fra/articles/958da9ad-3de2-4e1f-a3dc-c777af6d11ab.json",
+      "metadata_sha256": "438c40e6f87a9bc0830ddf03ee4e9f241cff30f382042de5801df15db7ff14aa",
+      "provider": "OpenAI",
+      "review_model": "gpt-6.1-sol",
+      "section": null,
+      "source_revision": "ccefc5a5c3d79409cc78319f94b5490718d30670",
+      "source_translation_key": "cfa317479a3174d1f89fcaa3912b0afaf1faff4de61f2e77ec373d84b4d0090a",
+      "status": "ready",
+      "subtitle": null,
+      "title": "Qu’est-ce que l’Évangile ?",
+      "translation_model": "gpt-6.1-sol"
+    },
+    {
+      "ai_notice_required": true,
+      "direction": "ltr",
       "html": "content/fra/articles/95aac01a-bc7b-4c4b-a8c0-0c193488e249.html",
       "html_sha256": "f2795f2edfcc5a31b490546fb884968546dbbed22404a869a0b2e36d71e43460",
       "human_reviewed": false,
@@ -159477,6 +159529,42 @@
       "status": "ready",
       "subtitle": null,
       "title": "नन्हों के लिए तराशे हुए वचन",
+      "translation_model": "gpt-6.1-sol"
+    },
+    {
+      "ai_notice_required": true,
+      "direction": "ltr",
+      "html": "content/hin/articles/f7fad5cf-0f28-4c60-9a03-c352c34aa848.html",
+      "html_sha256": "adc47d1df131c5f75c6632b37422a773e94ed1337f7160e159a92be305d30565",
+      "human_reviewed": false,
+      "id": "f7fad5cf-0f28-4c60-9a03-c352c34aa848",
+      "images": [
+        {
+          "alt": "झील के किनारे वयस्कों और बच्चों का एक बड़ा समूह",
+          "public_path": "/images/articles/f7fad5cf-0f28-4c60-9a03-c352c34aa848-1.jpg"
+        },
+        {
+          "alt": "खुली किताबों के साथ गोल घेरे में बैठे पुरुष",
+          "public_path": "/images/articles/f7fad5cf-0f28-4c60-9a03-c352c34aa848-2.jpg"
+        },
+        {
+          "alt": "खुले में आग के चारों ओर इकट्ठा हुआ एक समूह",
+          "public_path": "/images/articles/f7fad5cf-0f28-4c60-9a03-c352c34aa848-3.jpg"
+        }
+      ],
+      "issue_id": "e782e138-2ae7-4159-adcb-8df536c52447",
+      "language": "hin",
+      "language_tag": "hi",
+      "metadata": "content/hin/articles/f7fad5cf-0f28-4c60-9a03-c352c34aa848.json",
+      "metadata_sha256": "91f65381952eb9645da19f4183c9b21a079b8c7728948b320213b2aab581bf44",
+      "provider": "OpenAI",
+      "review_model": "gpt-6.1-sol",
+      "section": "आशीष का कोना",
+      "source_revision": "ccefc5a5c3d79409cc78319f94b5490718d30670",
+      "source_translation_key": "359486b5a8541e018b2b081bfadedf58103f3cb9fdf7d811bce9f234a49a076f",
+      "status": "ready",
+      "subtitle": "एक परिवार की गवाही",
+      "title": "खेतों में काम करना",
       "translation_model": "gpt-6.1-sol"
     },
     {
@@ -307065,6 +307153,74 @@
       "subtitle": null,
       "title": "Nita",
       "translation_model": "gpt-6-luna"
+    },
+    {
+      "ai_notice_required": true,
+      "direction": "ltr",
+      "html": "content/swa/articles/1bae0eee-b104-4df8-b428-cf4822ed67a9.html",
+      "html_sha256": "38d67103beba4a47343a6b967d9751f3223d9f0d9ff0f16ed54c4b1ab663fe45",
+      "human_reviewed": false,
+      "id": "1bae0eee-b104-4df8-b428-cf4822ed67a9",
+      "images": [
+        {
+          "alt": "Mwanamume akimimina maji ardhini",
+          "public_path": "/images/articles/1bae0eee-b104-4df8-b428-cf4822ed67a9-1.jpg"
+        },
+        {
+          "alt": "Wanaume wamekusanyika kuzunguka vikapu vya chakula",
+          "public_path": "/images/articles/1bae0eee-b104-4df8-b428-cf4822ed67a9-2.png"
+        },
+        {
+          "alt": "Mwanamume amesimama katikati ya wanaume walioketi chumbani",
+          "public_path": "/images/articles/1bae0eee-b104-4df8-b428-cf4822ed67a9-3.jpg"
+        },
+        {
+          "alt": "Askari amembeba mwanamume aliyejeruhiwa",
+          "public_path": "/images/articles/1bae0eee-b104-4df8-b428-cf4822ed67a9-4.png"
+        },
+        {
+          "alt": "Wanaume waliovalia kanzu wamesimama kando ya meza",
+          "public_path": "/images/articles/1bae0eee-b104-4df8-b428-cf4822ed67a9-5.jpg"
+        },
+        {
+          "alt": "Alama ya mwelekeo wa dira",
+          "public_path": "/images/articles/1bae0eee-b104-4df8-b428-cf4822ed67a9-6.png"
+        },
+        {
+          "alt": "Wanaume wawili wakichungulia kupitia dirisha, pamoja na picha ndogo ya mwanamume anayeshika karata",
+          "public_path": "/images/articles/1bae0eee-b104-4df8-b428-cf4822ed67a9-7.jpg"
+        },
+        {
+          "alt": "Mkusanyiko katika chumba chenye giza, mwanamume akiwa amesimama katikati",
+          "public_path": "/images/articles/1bae0eee-b104-4df8-b428-cf4822ed67a9-8.jpg"
+        },
+        {
+          "alt": "Mwanamume ameshika fimbo na kubisha mlangoni",
+          "public_path": "/images/articles/1bae0eee-b104-4df8-b428-cf4822ed67a9-9.jpg"
+        },
+        {
+          "alt": "Kijana amesimama miongoni mwa wanaume na wanyama nje",
+          "public_path": "/images/articles/1bae0eee-b104-4df8-b428-cf4822ed67a9-10.jpg"
+        },
+        {
+          "alt": "Mwanamume aliyeketi akipiga ala ya kibodi mbele ya mkusanyiko",
+          "public_path": "/images/articles/1bae0eee-b104-4df8-b428-cf4822ed67a9-11.jpg"
+        }
+      ],
+      "issue_id": "e782e138-2ae7-4159-adcb-8df536c52447",
+      "language": "swa",
+      "language_tag": "sw",
+      "metadata": "content/swa/articles/1bae0eee-b104-4df8-b428-cf4822ed67a9.json",
+      "metadata_sha256": "cc0660830c5598304a419de1a046ea30511860eec4aba9799c57aba76fb682d0",
+      "provider": "OpenAI",
+      "review_model": "gpt-6.1-sol",
+      "section": null,
+      "source_revision": "ccefc5a5c3d79409cc78319f94b5490718d30670",
+      "source_translation_key": "950a82379a0c968fcf6be5a6e0c6458b8c9a29886787e8187346d97e886df9ed",
+      "status": "ready",
+      "subtitle": "Si Kulazimishwa",
+      "title": "Kuwekwa Wakfu",
+      "translation_model": "gpt-6.1-sol"
     },
     {
       "ai_notice_required": true,
