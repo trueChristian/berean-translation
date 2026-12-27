@@ -1,0 +1,14 @@
+{
+  "findings": [
+    {
+      "location": "html: παράγραφος κάτω από τον τίτλο «Το ευαγγέλιο κατά Λουκάν»",
+      "severity": "minor",
+      "source_quote": "we are told in Luke 1:26-27",
+      "suggested_fix": "Αντικαταστήστε το «διαβάζουμε στο Λουκάς 1:26-27» με «διαβάζουμε στο κατά Λουκάν 1:26-27».",
+      "translation_quote": "διαβάζουμε στο Λουκάς 1:26-27"
+    }
+  ],
+  "outcome": "quality_pass",
+  "reason": null,
+  "stage": "review2"
+}

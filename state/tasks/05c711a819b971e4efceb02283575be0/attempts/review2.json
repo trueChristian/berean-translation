@@ -1,0 +1,32 @@
+{
+  "received_at": "2026-12-27T14:58:14+00:00",
+  "response": {
+    "content": "{\"findings\":[{\"location\":\"html: παράγραφος κάτω από τον τίτλο «Το ευαγγέλιο κατά Λουκάν»\",\"severity\":\"minor\",\"source_quote\":\"we are told in Luke 1:26-27\",\"suggested_fix\":\"Αντικαταστήστε το «διαβάζουμε στο Λουκάς 1:26-27» με «διαβάζουμε στο κατά Λουκάν 1:26-27».\",\"translation_quote\":\"διαβάζουμε στο Λουκάς 1:26-27\"}],\"findings_complete\":true,\"passed\":true,\"score\":98}",
+    "content_bytes": 498,
+    "content_evidence_truncated": false,
+    "content_sha256": "f426e7e4726c12aca1a386c12d2ebe9b8b01a74be9704292c2cf966b80928f35",
+    "finish_reason": "stop",
+    "model": "gpt-6.1-sol",
+    "outcome": "structured_response",
+    "provider_failure": null,
+    "usage": {
+      "completion_tokens": 228,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 81,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 20879,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 19776,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 21107
+    }
+  },
+  "review_attempts": 1,
+  "stage": "review2",
+  "translation_attempts": 1
+}
