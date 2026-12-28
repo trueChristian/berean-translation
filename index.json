@@ -239702,6 +239702,46 @@
     {
       "ai_notice_required": true,
       "direction": "ltr",
+      "html": "content/nob/articles/42605c52-4ee9-4342-bf2b-9dc35b62c5ac.html",
+      "html_sha256": "c383f02105d8fa377762d81935ec1e9676ce36e70aadf35fda01ba3ecadab129",
+      "human_reviewed": false,
+      "id": "42605c52-4ee9-4342-bf2b-9dc35b62c5ac",
+      "images": [
+        {
+          "alt": "En værbitt steinmur i et grønt jordbrukslandskap",
+          "public_path": "/images/articles/42605c52-4ee9-4342-bf2b-9dc35b62c5ac-1.jpg"
+        },
+        {
+          "alt": "Tabell 1: Gjennomsnittlige årlige vaksinekomplikasjoner, VAERS-tilfeller rapportert 2008–2017",
+          "public_path": "/images/articles/42605c52-4ee9-4342-bf2b-9dc35b62c5ac-2.jpg"
+        },
+        {
+          "alt": "Tabell 2: Beregnet antall sykdomstilfeller, sykehusinnleggelser og dødsfall som er forebygget gjennom rutinemessig barnevaksinering",
+          "public_path": "/images/articles/42605c52-4ee9-4342-bf2b-9dc35b62c5ac-3.jpg"
+        },
+        {
+          "alt": "",
+          "public_path": "/images/articles/42605c52-4ee9-4342-bf2b-9dc35b62c5ac-4.png"
+        }
+      ],
+      "issue_id": "788c32b7-cf6d-5b87-a325-a8acfd2f6fc5",
+      "language": "nob",
+      "language_tag": "nb",
+      "metadata": "content/nob/articles/42605c52-4ee9-4342-bf2b-9dc35b62c5ac.json",
+      "metadata_sha256": "516faaf7858094498be0a1ce198c3fb90eea1a9be6e9c77e3225256aaa7eb12b",
+      "provider": "OpenAI",
+      "review_model": "gpt-6.1-sol",
+      "section": "ET ORD FRA LEGEN",
+      "source_revision": "ccefc5a5c3d79409cc78319f94b5490718d30670",
+      "source_translation_key": "3c8bde06709b5ab9c12b466c479c6eb4eb1b760aba987245117e1e4dde1e5536",
+      "status": "ready",
+      "subtitle": "Sikkerhetens pris",
+      "title": "Vaksiner –",
+      "translation_model": "gpt-6.1-sol"
+    },
+    {
+      "ai_notice_required": true,
+      "direction": "ltr",
       "html": "content/nob/articles/43153834-8298-4c82-b7f2-b003c96499da.html",
       "html_sha256": "d220b48da67655d52af21bebc476741bd50d5f492e2ff83edb4257d9a768e2c1",
       "human_reviewed": false,
@@ -330132,6 +330172,46 @@
       "subtitle": null,
       "title": "Att installera ett filter för Guds rike",
       "translation_model": "gpt-6-luna"
+    },
+    {
+      "ai_notice_required": true,
+      "direction": "ltr",
+      "html": "content/swe/articles/42605c52-4ee9-4342-bf2b-9dc35b62c5ac.html",
+      "html_sha256": "5bb6202be3171bb9d47a1599a834dcead97c052660f4931aea1c712fa90cbf3a",
+      "human_reviewed": false,
+      "id": "42605c52-4ee9-4342-bf2b-9dc35b62c5ac",
+      "images": [
+        {
+          "alt": "En väderbiten stenmur i ett grönt lantligt landskap",
+          "public_path": "/images/articles/42605c52-4ee9-4342-bf2b-9dc35b62c5ac-1.jpg"
+        },
+        {
+          "alt": "Tabell 1: Genomsnittliga årliga vaccinkomplikationer, VAERS-rapporterade fall 2008–2017",
+          "public_path": "/images/articles/42605c52-4ee9-4342-bf2b-9dc35b62c5ac-2.jpg"
+        },
+        {
+          "alt": "Tabell 2: Uppskattade sjukdomsfall, sjukhusinläggningar och dödsfall som förebyggts genom rutinmässig barnvaccination",
+          "public_path": "/images/articles/42605c52-4ee9-4342-bf2b-9dc35b62c5ac-3.jpg"
+        },
+        {
+          "alt": "",
+          "public_path": "/images/articles/42605c52-4ee9-4342-bf2b-9dc35b62c5ac-4.png"
+        }
+      ],
+      "issue_id": "788c32b7-cf6d-5b87-a325-a8acfd2f6fc5",
+      "language": "swe",
+      "language_tag": "sv",
+      "metadata": "content/swe/articles/42605c52-4ee9-4342-bf2b-9dc35b62c5ac.json",
+      "metadata_sha256": "6e29182241c9ee2f57d6c18db125b7bbd906a5be81623ad8ab6773d1be210d04",
+      "provider": "OpenAI",
+      "review_model": "gpt-6.1-sol",
+      "section": "ETT ORD FRÅN LÄKAREN",
+      "source_revision": "ccefc5a5c3d79409cc78319f94b5490718d30670",
+      "source_translation_key": "3c8bde06709b5ab9c12b466c479c6eb4eb1b760aba987245117e1e4dde1e5536",
+      "status": "ready",
+      "subtitle": "Trygghetens pris",
+      "title": "Vacciner –",
+      "translation_model": "gpt-6.1-sol"
     },
     {
       "ai_notice_required": true,

@@ -5,7 +5,6 @@
   "autonomous_recovery": true,
   "base_html_sha256": null,
   "base_metadata_sha256": null,
-  "batch": "944891c1fa1f45ab9c192280af6b84b7",
   "campaign": "auto-076da95afbf95b778b3fe2a1a2af43d652f30f0595e1fa9e5c37d2ea51a4abcc",
   "created_at": "2026-12-28T22:41:14+00:00",
   "events": [
@@ -28,46 +27,31 @@
         },
         "total_tokens": 31791
       }
+    },
+    {
+      "model": "gpt-6.1-sol",
+      "stage": "review2",
+      "usage": {
+        "completion_tokens": 85,
+        "completion_tokens_details": {
+          "accepted_prediction_tokens": 0,
+          "audio_tokens": 0,
+          "reasoning_tokens": 53,
+          "rejected_prediction_tokens": 0
+        },
+        "prompt_tokens": 20667,
+        "prompt_tokens_details": {
+          "audio_tokens": 0,
+          "cache_write_tokens": 20664,
+          "cached_tokens": 0
+        },
+        "total_tokens": 20752
+      }
     }
   ],
   "failure_kind": "structured_response",
-  "findings": [
-    {
-      "location": "Paragraph beginning “Här är ett sista begrepp…”",
-      "severity": "major",
-      "source_quote": "“Many modern epidemics have started in plain communities”",
-      "suggested_fix": "Ändra till exempelvis ”Många moderna epidemier har börjat i enkla, traditionella samhällen” för att bevara den bredare beteckningen i källan.",
-      "translation_quote": "“Många moderna epidemier har börjat i amish- och mennonitmiljöer”"
-    },
-    {
-      "location": "Paragraph beginning “Det största mässlingsutbrottet…”",
-      "severity": "major",
-      "source_quote": "“a missionary from a plain church”",
-      "suggested_fix": "Ändra till exempelvis ”en missionär från en traditionell kyrka/gemenskap” i stället för att precisera till amish eller mennonit.",
-      "translation_quote": "“en missionär från en amish- eller mennonitkyrka”"
-    },
-    {
-      "location": "Paragraph beginning “Det största mässlingsutbrottet…”",
-      "severity": "major",
-      "source_quote": "“a community of less than one million plain people”",
-      "suggested_fix": "Ändra till exempelvis ”en gemenskap med färre än en miljon människor från dessa traditionella grupper” utan att begränsa gruppen till amish och mennoniter.",
-      "translation_quote": "“en relativt liten gemenskap med färre än en miljon amish- och mennoniter”"
-    },
-    {
-      "location": "Paragraph beginning “Faktum är att man för många…”",
-      "severity": "major",
-      "source_quote": "“numerous plain people look at the medical community with some suspicion”",
-      "suggested_fix": "Ändra till exempelvis ”många människor i traditionella, enkla gemenskaper betraktar läkarkåren med viss misstänksamhet” så att källans bredare gruppbeteckning inte byts ut.",
-      "translation_quote": "“många amish- och mennoniter betraktar läkarkåren med viss misstänksamhet”"
-    },
-    {
-      "location": "Paragraph beginning “Det var många siffror.”",
-      "severity": "major",
-      "source_quote": "“There seems like there is a greater acceptance among plain people regarding stem cells”",
-      "suggested_fix": "Ändra till exempelvis ”Det verkar finnas en större acceptans för stamceller bland människor i dessa traditionella gemenskaper” i stället för att tillskriva detta specifikt amish och mennoniter.",
-      "translation_quote": "“Det verkar finnas en större acceptans för stamceller bland amish- och mennoniter”"
-    }
-  ],
+  "findings": [],
+  "finished_at": "2026-12-28T23:31:16+00:00",
   "id": "9224b0d1213991e8e61b4dd94146c3ca",
   "issue_id": "788c32b7-cf6d-5b87-a325-a8acfd2f6fc5",
   "language": "swe",
@@ -156,9 +140,11 @@
     }
   },
   "protected": false,
+  "quality_score": 98,
   "rejection_reason": "Audit the full candidate against the authoritative English and substantiate each finding",
   "review_attempts": 1,
   "review_model": "gpt-6.1-sol",
+  "review_model_actual": "gpt-6.1-sol",
   "source_snapshot": "state/sources/dd24f93f8b111dc70f7745e1987561abeea67228cd6e2b8b95ab7f871ac2f5cf.json",
   "stage": "review2",
   "stage_budget": {
@@ -172,7 +158,7 @@
     "total_reserved_usd": 1.059617,
     "version": 1
   },
-  "status": "in_batch",
+  "status": "complete",
   "translation_attempts": 1,
   "translation_key": "3c8bde06709b5ab9c12b466c479c6eb4eb1b760aba987245117e1e4dde1e5536",
   "translation_model_actual": "gpt-6.1-sol"
