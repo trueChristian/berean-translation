@@ -5,7 +5,6 @@
   "autonomous_recovery": true,
   "base_html_sha256": null,
   "base_metadata_sha256": null,
-  "batch": "cdfe5622b419457c801ad3d4cd6ea118",
   "campaign": "auto-7507880f35a1c4206ed57b550cf5e0f586c050dc98f3e8447a385608e29fd79b",
   "created_at": "2026-12-07T08:44:02+00:00",
   "events": [
@@ -48,130 +47,39 @@
         },
         "total_tokens": 14636
       }
+    },
+    {
+      "model": "gpt-6.1-sol",
+      "stage": "review2",
+      "usage": {
+        "completion_tokens": 196,
+        "completion_tokens_details": {
+          "accepted_prediction_tokens": 0,
+          "audio_tokens": 0,
+          "reasoning_tokens": 87,
+          "rejected_prediction_tokens": 0
+        },
+        "prompt_tokens": 8419,
+        "prompt_tokens_details": {
+          "audio_tokens": 0,
+          "cache_write_tokens": 8416,
+          "cached_tokens": 0
+        },
+        "total_tokens": 8615
+      }
     }
   ],
   "failure_kind": "structured_response",
   "findings": [
     {
-      "location": "html: پہلا بائبلی اقتباس، حوالہ",
-      "severity": "major",
-      "source_quote": "–Matthew 4:18-22.",
-      "suggested_fix": "حوالہ «—متی 4:18-22۔» کریں۔",
-      "translation_quote": "—متحوّل 4:18-22۔"
-    },
-    {
-      "location": "html: ماہی گیروں کے روزمرہ معاش کا پیراگراف",
-      "severity": "major",
-      "source_quote": "keep the creditors at bay for another week",
-      "suggested_fix": "اس فقرے کو «مزید ایک ہفتے تک قرض خواہوں کے تقاضوں سے بچے رہ سکیں گے» کریں۔",
-      "translation_quote": "ایک اور ہفتے کے لئے خریداروں کو بھگانے کے قابل ہو جائیں"
-    },
-    {
-      "location": "html: کنارے پر یسوع اور پطرس کی گفتگو",
-      "severity": "major",
-      "source_quote": "Peter, do you love Me more than these?",
-      "suggested_fix": "تقابل بحال کریں: «پطرس، کیا تُو اِن سے زیادہ مجھ سے محبت کرتا ہے؟»",
-      "translation_quote": "پطرس، کیا تُو مجھ سے زیادہ محبت کرتا ہے؟"
-    },
-    {
-      "location": "html: پطرس کا پہلا جواب اور یسوع کا حکم",
-      "severity": "major",
-      "source_quote": "Feed my lambs.",
-      "suggested_fix": "«میرے برّوں کو چرا۔» کریں تاکہ برّوں اور بعد میں مذکور بھیڑوں کا فرق برقرار رہے۔",
-      "translation_quote": "میری بھیڑ بکریوں کو چرانا۔"
-    },
-    {
-      "location": "html: کیافاس کے گھر کی یاد",
-      "severity": "major",
-      "source_quote": "Three times he had denied knowing Jesus",
-      "suggested_fix": "«تین بار اُس نے یسوع کو جاننے سے انکار کیا تھا» کریں۔ موجودہ عبارت نہ جاننے کی تردید کرتی ہے، جو معنی الٹ دیتی ہے۔",
-      "translation_quote": "تین بار اُس نے یسوع کو نہ جاننے کی تردید کی"
-    },
-    {
-      "location": "html: یومِ پنطیکاست والا پیراگراف",
-      "severity": "major",
-      "source_quote": "Then God used him mightily to establish the church.",
-      "suggested_fix": "«پھر خدا نے کلیسیا قائم کرنے کے لیے اُسے بڑی قدرت کے ساتھ استعمال کیا۔» کریں۔",
-      "translation_quote": "پھر خدا نے اسے بڑی قوت کے ساتھ عبادت خانہ قائم کرنے میں استعمال کیا۔"
-    },
-    {
-      "location": "html: محبت کو شاگردی کی بنیاد بتانے والا پیراگراف",
-      "severity": "major",
-      "source_quote": "Discipleship is a love response to Jesus.",
-      "suggested_fix": "«شاگردی یسوع کے لیے ہمارا محبت بھرا جواب ہے۔» کریں تاکہ جواب دینے والا شاگرد رہے، یسوع نہیں۔",
-      "translation_quote": "شاگردی یسوع کا محبت بھرا جواب ہے۔"
-    },
-    {
-      "location": "html: شاگردی اور نجات والا پیراگراف، آخری جملہ",
-      "severity": "major",
-      "source_quote": "It is the love response of one who has discovered the source of life.",
-      "suggested_fix": "«یہ اُس شخص کا محبت بھرا جواب ہے جس نے زندگی کا سرچشمہ پا لیا ہے۔» کریں۔",
-      "translation_quote": "یہ اس محبت کا جواب ہے جو اُس نے دریافت کیا ہو جس نے حیات کا ماخذ جانا۔"
-    },
-    {
-      "location": "html: رومیوں 7:18 کا اقتباس",
-      "severity": "major",
-      "source_quote": "but how to perform that which is good I find not",
-      "suggested_fix": "«مگر نیکی کو عمل میں لانے کی راہ مجھے نہیں سوجھتی –رومیوں 7:18۔» کریں؛ موجودہ عبارت نیکی کرنے کے طریقے کے بجائے خود نیکی نہ ملنے کا مفہوم دیتی ہے۔",
-      "translation_quote": "مگر جو نیکی میں کر سکوں وہ میں نہيں پاتا –رومیوں 7:18."
-    },
-    {
-      "location": "html: پہلا بائبلی اقتباس؛ زبدی کی منظوری؛ آٹھ دوسرے شاگردوں کی شمولیت؛ لوقا کے اقتباس کے بعد کا پیراگراف",
+      "location": "translation.html، دوسرا پیراگراف",
       "severity": "minor",
-      "source_quote": "John his brother; James looks at John; Peter, Andrew, James, and John; James and John went with him",
-      "suggested_fix": "ان چاروں مقامات پر رسول John کے لیے روایتی اردو مسیحی نام «یوحنا» استعمال کریں، جیسا کہ اسی مضمون میں انجیل یوحنا کے حوالے میں کیا گیا ہے۔",
-      "translation_quote": "اُس کا بھائی یحییٰ؛ یعقوب یحییٰ کی طرف دیکھتا ہے؛ پطرس، انڈریو، یعقوب، اور یحییٰ؛ یعقوب اور یحییٰ اس کے ساتھ گئے"
-    },
-    {
-      "location": "html: چھوٹی کشتی چھوڑنے والا پیراگراف",
-      "severity": "minor",
-      "source_quote": "They left their little boat full of nets, perhaps tethered to a stump by the shore.",
-      "suggested_fix": "«انہوں نے جالوں سے بھری اپنی چھوٹی کشتی چھوڑ دی، جو شاید کنارے پر درخت کے ایک ٹھونٹھ سے بندھی ہوئی تھی۔» کریں؛ جالوں کی تفصیل بحال کریں اور ستون کو ٹھونٹھ سے بدلیں۔",
-      "translation_quote": "انہوں نے اپنے چھوٹے کشتی کو، جو شاید کنارے کے ستون سے باندھی ہوئی تھی، چھوڑ دیا۔"
-    },
-    {
-      "location": "html: کشتی میں خود کو تصور کرنے والا پیراگراف",
-      "severity": "minor",
-      "source_quote": "as you are in your cottage",
-      "suggested_fix": "«جتنا اپنے چھوٹے سے گھر میں» کریں۔",
-      "translation_quote": "جتنا اپنے گھونسلے میں"
-    },
-    {
-      "location": "html: کنارے پر تیار کیے گئے کھانے کا پیراگراف",
-      "severity": "minor",
-      "source_quote": "a charbroiled fish",
-      "suggested_fix": "«انگاروں پر بھنی ہوئی مچھلی» کریں؛ اصل میں تلخ ذائقے کا ذکر نہیں ہے۔",
-      "translation_quote": "ایک تلخ بھنی ہوئی مچھلی"
-    },
-    {
-      "location": "html: یسوع سے ملنے والی پکار اور تیاری کا پیراگراف",
-      "severity": "minor",
-      "source_quote": "He doesn’t equip us until He determines that we are ready.",
-      "suggested_fix": "«اور وہ ہمیں اُس وقت تک لیس نہیں کرتا جب تک وہ یہ طے نہ کر لے کہ ہم تیار ہیں۔» کریں تاکہ لیس کرنے اور تیار ہونے کا فرق برقرار رہے۔",
-      "translation_quote": "وہ ہمیں تیار نہیں کرتا جب تک وہ فیصلہ نہ کریں کہ ہم تیار ہیں۔"
-    },
-    {
-      "location": "html: متعدد پیراگراف، واضح نحوی اور محاوراتی خرابیاں",
-      "severity": "minor",
-      "source_quote": "the valley of decision; a life of total surrender to Christ; He made several appearances to His disciples; Do you love Me?; Forgive the one that has offended you; in the context of human relationships; Purpose to allow the life of Christ to become your life",
-      "suggested_fix": "بالترتیب «فیصلے کی وادی»، «مسیح کے سامنے مکمل سپردگی کی زندگی»، «وہ اپنے شاگردوں پر کئی بار ظاہر ہوا»، دونوں سوالوں میں «کیا تُو مجھ سے محبت کرتا ہے؟»، «جس نے تجھے مجروح کیا ہے اُسے معاف کر»، «انسانی تعلقات کے تناظر میں»، اور «ارادہ کریں کہ آپ مسیح کی زندگی کو اپنی زندگی بننے دیں» کریں۔",
-      "translation_quote": "فیصلہ کے وادی؛ مکمل سرنڈر برائے مسیح کی زندگی؛ اس نے اپنے شاگردوں کے سامنے کئی بار ظاہر ہوا؛ کیا تو مجھے محبت کرتا ہے؟ [دو مرتبہ]؛ جو نے تجھے مجروح کیا ہے اسے معاف کر؛ انسانی تعلقات کے متن میں؛ ارادہ کریں کہ مسیح کی زندگی آپ کی زندگی بننے دے"
-    },
-    {
-      "location": "html: رومیوں کے اقتباس والا پیراگراف اور لوقا کے اقتباس والا پیراگراف، em ساخت",
-      "severity": "minor",
-      "source_quote": "To become truly like Jesus is to realize with Paul <em>…that in me ...</em>; Jesus said: <em>…No man ... –Luke 9:62.</em>",
-      "suggested_fix": "رومیوں والے پیراگراف میں پہلا <em> صرف «…کہ مجھ میں» سے شروع کریں، تعارفی نثر سے نہیں۔ لوقا والے پیراگراف میں «…کوئی آدمی» سے «لوقا 9:62۔» تک اصل کے مطابق <em> اور </em> بحال کریں۔",
-      "translation_quote": "<em>واقعی یسوع جیسا بننا یہ تسلیم کرنا ہے جیسا کہ پولوس نے کہا: …کہ مجھ میں؛ یسوع نے فرمایا: …کوئی آدمی جو ہل پر ہاتھ رکھ کر پیچھے دیکھتا ہے، خدا کے بادشاہی کے لائق نہیں ہے—لوقا 9:62۔"
-    },
-    {
-      "location": "html: figure > img، alt",
-      "severity": "minor",
-      "source_quote": "Weathered wooden fishing boat floating on calm water",
-      "suggested_fix": "alt کو «موسم کی مار کھائی ہوئی لکڑی کی ماہی گیری کی کشتی جو پُرسکون پانی پر تیر رہی ہے» کریں؛ باقی صفات اور src برقرار رکھیں۔",
-      "translation_quote": "پُراثر لکڑی کی ماہی گیری کشتی جو پرسکون پانی میں تیر رہی ہے"
+      "source_quote": "as your journey of faith takes you to heights of love",
+      "suggested_fix": "«آپ کا ایمان کا سفر» کی جگہ «آپ کے ایمان کا سفر» لکھیں۔",
+      "translation_quote": "آپ کا ایمان کا سفر آپ کو محبت کی ایسی بلندیوں تک لے جاتا ہے"
     }
   ],
+  "finished_at": "2026-12-28T20:32:12+00:00",
   "id": "e4bf47ed36642cafa85a38057b4d56e2",
   "issue_id": "0fc3e612-5622-5b7c-987c-9dca3404fcb5",
   "language": "urd",
@@ -260,7 +168,7 @@
     }
   },
   "protected": false,
-  "quality_score": 72,
+  "quality_score": 99,
   "rejection_reason": "Audit the full candidate against the authoritative English and substantiate each finding",
   "review_attempts": 2,
   "review_model": "gpt-6.1-sol",
@@ -279,7 +187,7 @@
     "total_reserved_usd": 0.766904,
     "version": 1
   },
-  "status": "in_batch",
+  "status": "complete",
   "translation_attempts": 1,
   "translation_key": "1a9a048cb09f8defedfe227e6b286e8b931f833f4da6a1d1e6b5d1175b0c84c0",
   "translation_model_actual": "gpt-6.1-sol"

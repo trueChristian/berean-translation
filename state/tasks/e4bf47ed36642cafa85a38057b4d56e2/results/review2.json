@@ -1,0 +1,38 @@
+{
+  "provenance": {
+    "model": "gpt-6.1-sol",
+    "request_id": "911833a2-ed76-4f2c-8b52-3c01d24edf3f",
+    "response_id": "chatcmpl-F0Be7i3sWZHvd33fq5cGAAWdM4iPp",
+    "usage": {
+      "completion_tokens": 196,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 87,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 8419,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 8416,
+        "cached_tokens": 0
+      },
+      "total_tokens": 8615
+    }
+  },
+  "received_at": "2026-12-28T20:32:12+00:00",
+  "result": {
+    "findings": [
+      {
+        "location": "translation.html، دوسرا پیراگراف",
+        "severity": "minor",
+        "source_quote": "as your journey of faith takes you to heights of love",
+        "suggested_fix": "«آپ کا ایمان کا سفر» کی جگہ «آپ کے ایمان کا سفر» لکھیں۔",
+        "translation_quote": "آپ کا ایمان کا سفر آپ کو محبت کی ایسی بلندیوں تک لے جاتا ہے"
+      }
+    ],
+    "findings_complete": true,
+    "passed": true,
+    "score": 99
+  }
+}
