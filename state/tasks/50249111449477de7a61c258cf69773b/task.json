@@ -5,7 +5,6 @@
   "autonomous_recovery": true,
   "base_html_sha256": null,
   "base_metadata_sha256": null,
-  "batch": "c3f5b06dc5184ac8a8058d925d7879c4",
   "campaign": "auto-702365e97533caf64ccd20650575404d8aab21f2c78bd6cdc6b701fccbff093f",
   "created_at": "2026-12-27T17:16:25+00:00",
   "events": [
@@ -28,18 +27,31 @@
         },
         "total_tokens": 23802
       }
+    },
+    {
+      "model": "gpt-6-astra",
+      "stage": "review2",
+      "usage": {
+        "completion_tokens": 109,
+        "completion_tokens_details": {
+          "accepted_prediction_tokens": 0,
+          "audio_tokens": 0,
+          "reasoning_tokens": 77,
+          "rejected_prediction_tokens": 0
+        },
+        "prompt_tokens": 15682,
+        "prompt_tokens_details": {
+          "audio_tokens": 0,
+          "cache_write_tokens": 15679,
+          "cached_tokens": 0
+        },
+        "total_tokens": 15791
+      }
     }
   ],
   "failure_kind": "structured_response",
-  "findings": [
-    {
-      "location": "source.html: paragrafo «Coming from a culture...» e ultimo paragrafo prima della citazione conclusiva di Spurgeon",
-      "severity": "major",
-      "source_quote": "the mere thought of having my wife wear dresses really stretched me [...] with dresses and head coverings",
-      "suggested_fix": "Sostituire «indossasse vestiti da donna» con «indossasse abiti interi» e «con vestiti da donna e copricapi» con «con abiti interi e copricapi». Il riferimento è a uno specifico tipo di indumento, non genericamente all’abbigliamento femminile.",
-      "translation_quote": "la sola idea che mia moglie indossasse vestiti da donna mi metteva a dura prova [...] con vestiti da donna e copricapi"
-    }
-  ],
+  "findings": [],
+  "finished_at": "2026-12-28T16:34:09+00:00",
   "id": "50249111449477de7a61c258cf69773b",
   "issue_id": "e0397047-e2ff-4ec0-bacc-8c286b979f15",
   "language": "ita",
@@ -128,9 +140,11 @@
     }
   },
   "protected": false,
+  "quality_score": 98,
   "rejection_reason": "Audit the full candidate against the authoritative English and substantiate each finding",
   "review_attempts": 1,
   "review_model": "gpt-6-astra",
+  "review_model_actual": "gpt-6-astra",
   "source_snapshot": "state/sources/8b360f68cc849bed58b6dd8f038ae2284fe6385e146c8eaf75d5bc2e9c84b115.json",
   "stage": "review2",
   "stage_budget": {
@@ -144,7 +158,7 @@
     "total_reserved_usd": 5.0181,
     "version": 1
   },
-  "status": "in_batch",
+  "status": "complete",
   "translation_attempts": 1,
   "translation_key": "48766baf36d5138ccae34130476e9a75f95c903e80d02ee2c372acd4838841d1",
   "translation_model_actual": "gpt-6-astra"
