@@ -1,0 +1,14 @@
+{
+  "findings": [
+    {
+      "location": "HTML: paragrawe onder “Jy is nie swaar nie—jy is my broer”, “Kan ons hoor?” en “Wat as ek nie saamstem nie?”",
+      "severity": "minor",
+      "source_quote": "“the satisfaction of the <em>individual.</em>”; “churches today that still have a <em>lampstand.</em>”; “transform the most common act into a <em>Holy oblation.</em>”",
+      "suggested_fix": "Skuif die punte na die einde van die Afrikaanse sinne: “op die bevrediging van die <em>individu</em> te wees.”; “wat steeds ’n <em>kandelaar</em> het.”; “in ’n <em>heilige offer</em> verander.” Behou die bestaande HTML-struktuur.",
+      "translation_quote": "“op die bevrediging van die <em>individu.</em> te wees.”; “wat steeds ’n <em>kandelaar.</em> het.”; “in ’n <em>heilige offer.</em> verander.”"
+    }
+  ],
+  "outcome": "complete",
+  "reason": null,
+  "stage": "terminal"
+}

@@ -20,9 +20,32 @@
       "event": "automatic_requested",
       "previous_task": "384b3671395561ed24327c5904fd422a",
       "task": "ecdfc7ad65547d3cfbf24099a9a38797"
+    },
+    {
+      "at": "2026-12-28T04:18:45+00:00",
+      "event": "complete",
+      "reason": null,
+      "task": "ecdfc7ad65547d3cfbf24099a9a38797"
     }
   ],
   "language": "ita",
   "latest_task": "ecdfc7ad65547d3cfbf24099a9a38797",
-  "published": null
+  "published": {
+    "html_path": "content/ita/articles/f7fad5cf-0f28-4c60-9a03-c352c34aa848.html",
+    "html_sha256": "c168071c1bc9d49bfb331f55589311871980970af1fcba7f417c59c07ade78d5",
+    "human_review": null,
+    "human_reviewed": false,
+    "issue_id": "e782e138-2ae7-4159-adcb-8df536c52447",
+    "metadata_path": "content/ita/articles/f7fad5cf-0f28-4c60-9a03-c352c34aa848.json",
+    "metadata_sha256": "c09db2c9924ace35a4d6f87200d7f175a4ed0e44004da46835d7a84f05f48410",
+    "model": "gpt-6.1-sol",
+    "notice_html": "<aside class=\"translation-notice\" data-translation-notice=\"ai\" lang=\"it\" dir=\"ltr\" role=\"note\">\n  <p>Questo articolo è stato tradotto con l’intelligenza artificiale di OpenAI (modello: gpt-6.1-sol) e non è ancora stato revisionato da una persona. L’originale inglese è la versione autorevole. In caso di dubbi sul significato, consultare l’originale inglese. <a href=\"/en/articles/f7fad5cf-0f28-4c60-9a03-c352c34aa848/\" data-source-article-id=\"f7fad5cf-0f28-4c60-9a03-c352c34aa848\" hreflang=\"en\">Originale inglese</a></p>\n</aside>",
+    "published_at": "2026-12-28T04:18:45+00:00",
+    "quality_score": 99,
+    "review_model": "gpt-6.1-sol",
+    "source_revision": "ccefc5a5c3d79409cc78319f94b5490718d30670",
+    "source_snapshot": "state/sources/b4248981bb2adfb174683f6061f834a696320f637a82fb62482cb7e8cc61cfe2.json",
+    "task": "ecdfc7ad65547d3cfbf24099a9a38797",
+    "translation_key": "359486b5a8541e018b2b081bfadedf58103f3cb9fdf7d811bce9f234a49a076f"
+  }
 }

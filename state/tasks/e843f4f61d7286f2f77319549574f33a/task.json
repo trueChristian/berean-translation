@@ -5,7 +5,6 @@
   "autonomous_recovery": true,
   "base_html_sha256": null,
   "base_metadata_sha256": null,
-  "batch": "5b8fd015f8e64b86837fac9255503180",
   "campaign": "auto-6264f3dcd135e87f6ad50a98bcb7a4c84e5d45a11af26061b0b02dc4a8d03888",
   "created_at": "2026-12-10T07:27:03+00:00",
   "events": [
@@ -28,18 +27,39 @@
         },
         "total_tokens": 33081
       }
+    },
+    {
+      "model": "gpt-6.1-sol",
+      "stage": "review2",
+      "usage": {
+        "completion_tokens": 236,
+        "completion_tokens_details": {
+          "accepted_prediction_tokens": 0,
+          "audio_tokens": 0,
+          "reasoning_tokens": 91,
+          "rejected_prediction_tokens": 0
+        },
+        "prompt_tokens": 21347,
+        "prompt_tokens_details": {
+          "audio_tokens": 0,
+          "cache_write_tokens": 20244,
+          "cached_tokens": 1100
+        },
+        "total_tokens": 21583
+      }
     }
   ],
   "failure_kind": "structured_response",
   "findings": [
     {
-      "location": "HTML/metadata contract",
-      "severity": "critical",
-      "source_quote": "",
-      "suggested_fix": "HTML structure, IDs, links, or immutable attributes changed; first difference at signature[290]: source /article[1]/blockquote[13]/p[1]/br[11] ('start', 'br', ()); translation /article[1]/blockquote[13]/p[1] ('end', 'p')",
-      "translation_quote": ""
+      "location": "translation.html: “लेकिन बाइबल के अय्यूब के विपरीत…” से शुरू होने वाला अनुच्छेद",
+      "severity": "minor",
+      "source_quote": "succumbing to the firewater that the white man had introduced to the red man",
+      "suggested_fix": "“उस आग-पानी के आगे झुक जाते थे” को “उस तेज़ शराब के आगे झुक जाते थे” से बदलें।",
+      "translation_quote": "उस आग-पानी के आगे झुक जाते थे जिसे गोरे आदमी ने लाल आदमी के बीच फैलाया था"
     }
   ],
+  "finished_at": "2026-12-28T04:18:45+00:00",
   "id": "e843f4f61d7286f2f77319549574f33a",
   "issue_id": "e4a7fc78-9aac-5bb1-9566-12c2a6c03eff",
   "language": "hin",
@@ -128,9 +148,11 @@
     }
   },
   "protected": false,
+  "quality_score": 98,
   "rejection_reason": "Audit the full candidate against the authoritative English and substantiate each finding",
   "review_attempts": 1,
   "review_model": "gpt-6.1-sol",
+  "review_model_actual": "gpt-6.1-sol",
   "source_snapshot": "state/sources/7fa74643a185b38a2d7a64c79a1a7965adb50df20f5312cec9bb3d36b378408f.json",
   "stage": "review2",
   "stage_budget": {
@@ -144,7 +166,7 @@
     "total_reserved_usd": 1.101367,
     "version": 1
   },
-  "status": "in_batch",
+  "status": "complete",
   "translation_attempts": 1,
   "translation_key": "eed3603d0fed5f5f897b2f9bf17691baed8dde0a87efb5d5343ffabb01551cbe",
   "translation_model_actual": "gpt-6.1-sol"

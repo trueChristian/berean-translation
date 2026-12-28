@@ -1,0 +1,32 @@
+{
+  "received_at": "2026-12-28T04:18:45+00:00",
+  "response": {
+    "content": "{\"findings\":[{\"location\":\"Rubriken ”Döden från jaget” och stycket under ”Tänk om jag inte håller med?”\",\"severity\":\"minor\",\"source_quote\":\"Death to Self; Brothers, death to self is the key to a successful doctrine of Brotherhood!\",\"suggested_fix\":\"Ändra rubriken till ”Att dö bort från jaget” och formuleringen i stycket till ”Bröder, att dö bort från jaget är nyckeln till en framgångsrik lära om brödragemenskap!” Behåll befintliga HTML-taggar.\",\"translation_quote\":\"Döden från jaget; Bröder, döden från jaget är nyckeln till en framgångsrik lära om brödragemenskap!\"}],\"findings_complete\":true,\"passed\":true,\"score\":98}",
+    "content_bytes": 662,
+    "content_evidence_truncated": false,
+    "content_sha256": "570b534aada42a5d79022972b1cb50364764687c6052ce4041b75eab907e32ad",
+    "finish_reason": "stop",
+    "model": "gpt-6.1-sol",
+    "outcome": "structured_response",
+    "provider_failure": null,
+    "usage": {
+      "completion_tokens": 279,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 88,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 17884,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 16781,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 18163
+    }
+  },
+  "review_attempts": 1,
+  "stage": "review2",
+  "translation_attempts": 1
+}

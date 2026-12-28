@@ -5,7 +5,6 @@
   "autonomous_recovery": true,
   "base_html_sha256": null,
   "base_metadata_sha256": null,
-  "batch": "5b8fd015f8e64b86837fac9255503180",
   "campaign": "auto-6264f3dcd135e87f6ad50a98bcb7a4c84e5d45a11af26061b0b02dc4a8d03888",
   "created_at": "2026-12-10T07:27:05+00:00",
   "events": [
@@ -28,18 +27,39 @@
         },
         "total_tokens": 27771
       }
+    },
+    {
+      "model": "gpt-6.1-sol",
+      "stage": "review2",
+      "usage": {
+        "completion_tokens": 318,
+        "completion_tokens_details": {
+          "accepted_prediction_tokens": 0,
+          "audio_tokens": 0,
+          "reasoning_tokens": 57,
+          "rejected_prediction_tokens": 0
+        },
+        "prompt_tokens": 18170,
+        "prompt_tokens_details": {
+          "audio_tokens": 0,
+          "cache_write_tokens": 18167,
+          "cached_tokens": 0
+        },
+        "total_tokens": 18488
+      }
     }
   ],
   "failure_kind": "structured_response",
   "findings": [
     {
-      "location": "HTML/metadata contract",
-      "severity": "critical",
-      "source_quote": "",
-      "suggested_fix": "HTML structure, IDs, links, or immutable attributes changed; first difference at signature[99]: source /article[1]/p[11]/em[2]/strong[1] ('start', 'strong', ()); translation /article[1]/p[11]/em[2] ('end', 'em')",
-      "translation_quote": ""
+      "location": "HTML: paragrawe onder “Jy is nie swaar nie—jy is my broer”, “Kan ons hoor?” en “Wat as ek nie saamstem nie?”",
+      "severity": "minor",
+      "source_quote": "“the satisfaction of the <em>individual.</em>”; “churches today that still have a <em>lampstand.</em>”; “transform the most common act into a <em>Holy oblation.</em>”",
+      "suggested_fix": "Skuif die punte na die einde van die Afrikaanse sinne: “op die bevrediging van die <em>individu</em> te wees.”; “wat steeds ’n <em>kandelaar</em> het.”; “in ’n <em>heilige offer</em> verander.” Behou die bestaande HTML-struktuur.",
+      "translation_quote": "“op die bevrediging van die <em>individu.</em> te wees.”; “wat steeds ’n <em>kandelaar.</em> het.”; “in ’n <em>heilige offer.</em> verander.”"
     }
   ],
+  "finished_at": "2026-12-28T04:18:44+00:00",
   "id": "e3507bc702872033433383d81dce7a56",
   "issue_id": "e782e138-2ae7-4159-adcb-8df536c52447",
   "language": "afr",
@@ -128,9 +148,11 @@
     }
   },
   "protected": false,
+  "quality_score": 98,
   "rejection_reason": "Audit the full candidate against the authoritative English and substantiate each finding",
   "review_attempts": 1,
   "review_model": "gpt-6.1-sol",
+  "review_model_actual": "gpt-6.1-sol",
   "source_snapshot": "state/sources/8670d575116d647a92b98e3c57f271bec9eb34dde4165c96327d0e1f992303d6.json",
   "stage": "review2",
   "stage_budget": {
@@ -144,7 +166,7 @@
     "total_reserved_usd": 1.025402,
     "version": 1
   },
-  "status": "in_batch",
+  "status": "complete",
   "translation_attempts": 1,
   "translation_key": "950a82379a0c968fcf6be5a6e0c6458b8c9a29886787e8187346d97e886df9ed",
   "translation_model_actual": "gpt-6.1-sol"

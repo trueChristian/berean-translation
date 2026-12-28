@@ -1,0 +1,38 @@
+{
+  "provenance": {
+    "model": "gpt-6.1-sol",
+    "request_id": "5aebeb5d-6885-4b98-8125-2b217fdeb2ac",
+    "response_id": "chatcmpl-EzwT0dNx5NKz7gDUbnjx2nOEQZGfR",
+    "usage": {
+      "completion_tokens": 236,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 91,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 21347,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 20244,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 21583
+    }
+  },
+  "received_at": "2026-12-28T04:18:45+00:00",
+  "result": {
+    "findings": [
+      {
+        "location": "translation.html: “लेकिन बाइबल के अय्यूब के विपरीत…” से शुरू होने वाला अनुच्छेद",
+        "severity": "minor",
+        "source_quote": "succumbing to the firewater that the white man had introduced to the red man",
+        "suggested_fix": "“उस आग-पानी के आगे झुक जाते थे” को “उस तेज़ शराब के आगे झुक जाते थे” से बदलें।",
+        "translation_quote": "उस आग-पानी के आगे झुक जाते थे जिसे गोरे आदमी ने लाल आदमी के बीच फैलाया था"
+      }
+    ],
+    "findings_complete": true,
+    "passed": true,
+    "score": 98
+  }
+}

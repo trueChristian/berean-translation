@@ -1,0 +1,32 @@
+{
+  "received_at": "2026-12-28T04:18:44+00:00",
+  "response": {
+    "content": "{\"findings\":[{\"location\":\"HTML: paragrawe onder “Jy is nie swaar nie—jy is my broer”, “Kan ons hoor?” en “Wat as ek nie saamstem nie?”\",\"severity\":\"minor\",\"source_quote\":\"“the satisfaction of the <em>individual.</em>”; “churches today that still have a <em>lampstand.</em>”; “transform the most common act into a <em>Holy oblation.</em>”\",\"suggested_fix\":\"Skuif die punte na die einde van die Afrikaanse sinne: “op die bevrediging van die <em>individu</em> te wees.”; “wat steeds ’n <em>kandelaar</em> het.”; “in ’n <em>heilige offer</em> verander.” Behou die bestaande HTML-struktuur.\",\"translation_quote\":\"“op die bevrediging van die <em>individu.</em> te wees.”; “wat steeds ’n <em>kandelaar.</em> het.”; “in ’n <em>heilige offer.</em> verander.”\"}],\"findings_complete\":true,\"passed\":true,\"score\":98}",
+    "content_bytes": 861,
+    "content_evidence_truncated": false,
+    "content_sha256": "e412a981ddcbf09470158cd4ae250153ee4e0189245c22884da6d3791fdd91bd",
+    "finish_reason": "stop",
+    "model": "gpt-6.1-sol",
+    "outcome": "structured_response",
+    "provider_failure": null,
+    "usage": {
+      "completion_tokens": 318,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 57,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 18170,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 18167,
+        "cached_tokens": 0
+      },
+      "total_tokens": 18488
+    }
+  },
+  "review_attempts": 1,
+  "stage": "review2",
+  "translation_attempts": 1
+}
