@@ -1,0 +1,32 @@
+{
+  "received_at": "2026-12-28T19:27:18+00:00",
+  "response": {
+    "content": "{\"findings\":[{\"location\":\"1 Corinthians 11:31–32 and Hebrews 12:5 discussion\",\"severity\":\"major\",\"source_quote\":\"“producing in us the image of His sons”\",\"suggested_fix\":\"Change “het beeld van Zijn Zoon” to “het beeld van Zijn kinderen” to preserve the source’s plural reference.\",\"translation_quote\":\"“het beeld van Zijn Zoon in ons voortbrengt”\"},{\"location\":\"James 3:13–18 quotation\",\"severity\":\"major\",\"source_quote\":\"“easy to be intreated”\",\"suggested_fix\":\"Replace “gezeggelijk” with “voor rede vatbaar” or “inschikkelijk” to convey openness to being reasoned with.\",\"translation_quote\":\"“vriendelijk, gezeggelijk, vol barmhartigheid”\"},{\"location\":\"Helpers and servants; Hebrews 12:12–13\",\"severity\":\"major\",\"source_quote\":\"“so that the lame would be healed rather than turned away”\",\"suggested_fix\":\"Replace “en niet van de weg afraakt” with “in plaats van afgewezen te worden” to preserve the contrast with being turned away.\",\"translation_quote\":\"“zodat de kreupele genezen wordt en niet van de weg afraakt”\"}],\"findings_complete\":true,\"passed\":false,\"score\":91}",
+    "content_bytes": 1132,
+    "content_evidence_truncated": false,
+    "content_sha256": "2ddf8a632c16282da9df5703985be4674f2360973866c1d507b271259b929ffe",
+    "finish_reason": "stop",
+    "model": "gpt-6-luna",
+    "outcome": "structured_response",
+    "provider_failure": null,
+    "usage": {
+      "completion_tokens": 976,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 685,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 8600,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 8597,
+        "cached_tokens": 0
+      },
+      "total_tokens": 9576
+    }
+  },
+  "review_attempts": 1,
+  "stage": "review2",
+  "translation_attempts": 2
+}

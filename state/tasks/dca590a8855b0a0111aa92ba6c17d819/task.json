@@ -5,7 +5,6 @@
   "autonomous_recovery": false,
   "base_html_sha256": null,
   "base_metadata_sha256": null,
-  "batch": "dc3d31f1d1ce4f06b52aaa42a22698ea",
   "campaign": "auto-73b32ec03a64648dcad294217022db79d7d8aa46bcca03cac74dae4c87ce0416",
   "created_at": "2026-12-07T09:24:48+00:00",
   "events": [
@@ -48,18 +47,54 @@
         },
         "total_tokens": 12383
       }
+    },
+    {
+      "model": "gpt-6-luna",
+      "stage": "review2",
+      "usage": {
+        "completion_tokens": 976,
+        "completion_tokens_details": {
+          "accepted_prediction_tokens": 0,
+          "audio_tokens": 0,
+          "reasoning_tokens": 685,
+          "rejected_prediction_tokens": 0
+        },
+        "prompt_tokens": 8600,
+        "prompt_tokens_details": {
+          "audio_tokens": 0,
+          "cache_write_tokens": 8597,
+          "cached_tokens": 0
+        },
+        "total_tokens": 9576
+      }
     }
   ],
-  "failure_kind": "structured_response",
+  "failure": "Final review failed; a recovery continuation must pass admission",
+  "failure_kind": "quality_rejection",
   "findings": [
     {
-      "location": "HTML/metadata contract",
-      "severity": "critical",
-      "source_quote": "",
-      "suggested_fix": "HTML structure, IDs, links, or immutable attributes changed; first difference at signature[88]: source /article[1]/blockquote[10]/p[1]/strong[1] ('start', 'strong', ()); translation /article[1]/blockquote[10]/p[1] ('end', 'p')",
-      "translation_quote": ""
+      "location": "1 Corinthians 11:31–32 and Hebrews 12:5 discussion",
+      "severity": "major",
+      "source_quote": "“producing in us the image of His sons”",
+      "suggested_fix": "Change “het beeld van Zijn Zoon” to “het beeld van Zijn kinderen” to preserve the source’s plural reference.",
+      "translation_quote": "“het beeld van Zijn Zoon in ons voortbrengt”"
+    },
+    {
+      "location": "James 3:13–18 quotation",
+      "severity": "major",
+      "source_quote": "“easy to be intreated”",
+      "suggested_fix": "Replace “gezeggelijk” with “voor rede vatbaar” or “inschikkelijk” to convey openness to being reasoned with.",
+      "translation_quote": "“vriendelijk, gezeggelijk, vol barmhartigheid”"
+    },
+    {
+      "location": "Helpers and servants; Hebrews 12:12–13",
+      "severity": "major",
+      "source_quote": "“so that the lame would be healed rather than turned away”",
+      "suggested_fix": "Replace “en niet van de weg afraakt” with “in plaats van afgewezen te worden” to preserve the contrast with being turned away.",
+      "translation_quote": "“zodat de kreupele genezen wordt en niet van de weg afraakt”"
     }
   ],
+  "finished_at": "2026-12-28T19:27:18+00:00",
   "id": "dca590a8855b0a0111aa92ba6c17d819",
   "issue_id": "05538f8e-6560-5f96-b313-890e87c05daf",
   "language": "nld",
@@ -148,9 +183,11 @@
     }
   },
   "protected": false,
+  "quality_score": 91,
   "rejection_reason": "Audit the full candidate against the authoritative English and substantiate each finding",
   "review_attempts": 1,
   "review_model": "gpt-6-luna",
+  "review_model_actual": "gpt-6-luna",
   "source_snapshot": "state/sources/32709e9e1ee997edaa9434162a212908742319d7ee3ae5bc20e75ad2766e917f.json",
   "stage": "review2",
   "stage_budget": {
@@ -166,7 +203,7 @@
     "total_reserved_usd": 0.089924,
     "version": 1
   },
-  "status": "in_batch",
+  "status": "not_ready",
   "translation_attempts": 2,
   "translation_key": "ebe7ecab4743984d98acf839285c9c41a9c35b253dfb10d6a7c258ac09968d3c",
   "translation_model_actual": "gpt-6-luna"
