@@ -1,0 +1,32 @@
+{
+  "received_at": "2026-12-28T21:11:51+00:00",
+  "response": {
+    "content": "{\"findings\":[{\"location\":\"Article body: paragraph beginning “Many modern epidemics”; also paragraph beginning “The fact is that for many”; editor’s note, paragraph beginning “We encourage each one”\",\"severity\":\"minor\",\"source_quote\":\"“plain communities”; “plain people”\",\"suggested_fix\":\"Replace “सादगीपूर्ण समुदाय/लोग” in these locations with a contextually clear term such as “पारंपरिक अमीश और मेनोनाइट समुदाय/लोग” where supported by the surrounding reference to those groups.\",\"translation_quote\":\"“सादगीपूर्ण समुदायों”; “सादगीपूर्ण लोग”\"}],\"findings_complete\":true,\"passed\":true,\"score\":96}",
+    "content_bytes": 794,
+    "content_evidence_truncated": false,
+    "content_sha256": "9405ef9661ba4e5ec3240b54a5d05ffa7a6505be100ee9edf517a3a4ab156de2",
+    "finish_reason": "stop",
+    "model": "gpt-6-luna",
+    "outcome": "structured_response",
+    "provider_failure": null,
+    "usage": {
+      "completion_tokens": 939,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 774,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 21161,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 20058,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 22100
+    }
+  },
+  "review_attempts": 1,
+  "stage": "review1",
+  "translation_attempts": 1
+}

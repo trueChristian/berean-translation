@@ -1,0 +1,45 @@
+{
+  "provenance": {
+    "model": "gpt-6-luna",
+    "request_id": "9aa7d6db-6819-4097-9202-3e1e13577608",
+    "response_id": "chatcmpl-F0C4zE4Ca3gp5jW5LbKtQNwwO3SUH",
+    "usage": {
+      "completion_tokens": 1003,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 736,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 24891,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 23788,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 25894
+    }
+  },
+  "received_at": "2026-12-28T21:11:51+00:00",
+  "result": {
+    "findings": [
+      {
+        "location": "Article body, paragraph beginning «Ωστόσο, συμβαίνουν θάνατοι»",
+        "severity": "minor",
+        "source_quote": "“life-threatening conditions and permanent disabilities do come about because of vaccines”",
+        "suggested_fix": "Replace with: «Ωστόσο, συμβαίνουν θάνατοι, και τα εμβόλια πράγματι μπορούν να προκαλέσουν απειλητικές για τη ζωή καταστάσεις και μόνιμες αναπηρίες.»",
+        "translation_quote": "«Ωστόσο, συμβαίνουν θάνατοι, και πράγματι προκαλούνται από τα εμβόλια απειλητικές για τη ζωή καταστάσεις και μόνιμες αναπηρίες.»"
+      },
+      {
+        "location": "Editor’s Note, paragraph beginning «Αυτές είναι οι καταλήξεις»",
+        "severity": "minor",
+        "source_quote": "“These statements are the conclusions of the various health agencies”",
+        "suggested_fix": "Replace «καταλήξεις» with «συμπεράσματα».",
+        "translation_quote": "«Αυτές είναι οι καταλήξεις διαφόρων υπηρεσιών υγείας»"
+      }
+    ],
+    "findings_complete": true,
+    "passed": true,
+    "score": 97
+  }
+}

@@ -1,0 +1,32 @@
+{
+  "received_at": "2026-12-28T21:11:51+00:00",
+  "response": {
+    "content": "{\"findings\":[{\"location\":\"Article body, paragraph beginning «Ωστόσο, συμβαίνουν θάνατοι»\",\"severity\":\"minor\",\"source_quote\":\"“life-threatening conditions and permanent disabilities do come about because of vaccines”\",\"suggested_fix\":\"Replace with: «Ωστόσο, συμβαίνουν θάνατοι, και τα εμβόλια πράγματι μπορούν να προκαλέσουν απειλητικές για τη ζωή καταστάσεις και μόνιμες αναπηρίες.»\",\"translation_quote\":\"«Ωστόσο, συμβαίνουν θάνατοι, και πράγματι προκαλούνται από τα εμβόλια απειλητικές για τη ζωή καταστάσεις και μόνιμες αναπηρίες.»\"},{\"location\":\"Editor’s Note, paragraph beginning «Αυτές είναι οι καταλήξεις»\",\"severity\":\"minor\",\"source_quote\":\"“These statements are the conclusions of the various health agencies”\",\"suggested_fix\":\"Replace «καταλήξεις» with «συμπεράσματα».\",\"translation_quote\":\"«Αυτές είναι οι καταλήξεις διαφόρων υπηρεσιών υγείας»\"}],\"findings_complete\":true,\"passed\":true,\"score\":97}",
+    "content_bytes": 1262,
+    "content_evidence_truncated": false,
+    "content_sha256": "5a2552e128f5b74441a09a67720b3d08b1eec56a8cf089a4bee2db030c1f040a",
+    "finish_reason": "stop",
+    "model": "gpt-6-luna",
+    "outcome": "structured_response",
+    "provider_failure": null,
+    "usage": {
+      "completion_tokens": 1003,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 736,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 24891,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 23788,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 25894
+    }
+  },
+  "review_attempts": 1,
+  "stage": "review1",
+  "translation_attempts": 1
+}

@@ -1,0 +1,38 @@
+{
+  "provenance": {
+    "model": "gpt-6-luna",
+    "request_id": "9158c306-8f51-40ae-9d90-86c5f0513cb9",
+    "response_id": "chatcmpl-F0C4tPguvVMR1OnNQ2aIOsQdyD3eJ",
+    "usage": {
+      "completion_tokens": 982,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 867,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 11935,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 10832,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 12917
+    }
+  },
+  "received_at": "2026-12-28T21:11:51+00:00",
+  "result": {
+    "findings": [
+      {
+        "location": "Callout quote, final third",
+        "severity": "minor",
+        "source_quote": "“like a withered tree fit for the fire”",
+        "suggested_fix": "Replace “mti uliopooza” with “mti uliokauka” to convey a withered tree.",
+        "translation_quote": "“kama mti uliopooza unaofaa kwa moto”"
+      }
+    ],
+    "findings_complete": true,
+    "passed": true,
+    "score": 98
+  }
+}

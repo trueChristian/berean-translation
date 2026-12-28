@@ -1,0 +1,45 @@
+{
+  "provenance": {
+    "model": "gpt-6-luna",
+    "request_id": "b6aab422-07e7-49fd-bce2-085bd4d85d00",
+    "response_id": "chatcmpl-F0C4t8sMvaD00rMyXm8jyDAzpwXI8",
+    "usage": {
+      "completion_tokens": 1493,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 1129,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 21510,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 20407,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 23003
+    }
+  },
+  "received_at": "2026-12-28T21:11:52+00:00",
+  "result": {
+    "findings": [
+      {
+        "location": "Article body: discussion of measles complications; comparison list; Table 1 discussion",
+        "severity": "major",
+        "source_quote": "“encephalitis (a brain infection due to measles)” and “cases of ONE Complication (encephalitis)”",
+        "suggested_fix": "Use a term that conveys brain inflammation/infection, such as “ugonjwa wa kuvimba kwa ubongo (encephalitis)” or “maambukizi yanayosababisha uvimbe wa ubongo,” consistently in the discussion and comparison list.",
+        "translation_quote": "“uvimbe wa ubongo (maambukizi ya ubongo kutokana na surua)” and “tatizo MOJA (uvimbe wa ubongo)”"
+      },
+      {
+        "location": "Article body: paragraphs beginning “Here is one last concept…” and “The largest outbreak…”; references to “plain people” in the outbreak, medical-community, and stem-cell paragraphs",
+        "severity": "major",
+        "source_quote": "“plain communities”; “a plain church”; “plain people”",
+        "suggested_fix": "Replace the wording meaning “people who live ordinary lives” with wording identifying the intended traditional Anabaptist/plain communities, such as “jamii za Waamishi na Wamenoniti” where that specific meaning fits, or “jamii za Anabaptisti wa jadi (plain)” where it is broader. Apply consistently to the affected references.",
+        "translation_quote": "“jamii za watu wanaoishi maisha ya kawaida”; “kanisa la watu wanaoishi maisha ya kawaida”; “watu wengi wanaoishi maisha ya kawaida”"
+      }
+    ],
+    "findings_complete": true,
+    "passed": false,
+    "score": 93
+  }
+}

@@ -1,0 +1,38 @@
+{
+  "provenance": {
+    "model": "gpt-6-luna",
+    "request_id": "f43a90e6-0306-4f53-9d82-3ef196942be6",
+    "response_id": "chatcmpl-F0C4wZshx5rZ7qnamKVYV6ItIpIpP",
+    "usage": {
+      "completion_tokens": 995,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 799,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 20881,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 19778,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 21876
+    }
+  },
+  "received_at": "2026-12-28T21:11:51+00:00",
+  "result": {
+    "findings": [
+      {
+        "location": "Paragrafi sulle epidemie nelle comunità plain e sui vaccini; nota del redattore, paragrafo sull’epidemia europea",
+        "severity": "major",
+        "source_quote": "“plain communities”; “a missionary from a plain church”; “plain people”",
+        "suggested_fix": "Rendere questi riferimenti con un’espressione che identifichi il gruppo religioso, ad esempio «comunità anabattiste tradizionali» / «chiesa anabattista tradizionale», invece di «comunità semplici», «chiesa semplice» e «persone semplici».",
+        "translation_quote": "«comunità semplici»; «un missionario di una chiesa semplice»; «persone semplici»"
+      }
+    ],
+    "findings_complete": true,
+    "passed": false,
+    "score": 92
+  }
+}

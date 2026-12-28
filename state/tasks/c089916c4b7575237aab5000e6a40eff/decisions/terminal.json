@@ -1,0 +1,21 @@
+{
+  "findings": [
+    {
+      "location": "Paragraph under “Une missiologie fondée sur le Royaume”",
+      "severity": "minor",
+      "source_quote": "“when they built these missions they understood that disciplining them in all of the teaching of Christ was what was expected of them.”",
+      "suggested_fix": "Replace « qu’ils enseignent tout ce que le Christ avait enseigné » with « qu’ils fassent d’eux des disciples en leur enseignant tout ce que le Christ avait enseigné » to preserve the discipling meaning.",
+      "translation_quote": "« en fondant ces missions, ils comprenaient qu’on attendait d’eux qu’ils enseignent tout ce que le Christ avait enseigné »"
+    },
+    {
+      "location": "Metadata: section",
+      "severity": "minor",
+      "source_quote": "“The Book Shelf”",
+      "suggested_fix": "Use « Le rayon des livres » or another French equivalent for a book shelf, rather than « La bibliothèque », which means a library.",
+      "translation_quote": "« La bibliothèque »"
+    }
+  ],
+  "outcome": "complete",
+  "reason": null,
+  "stage": "terminal"
+}

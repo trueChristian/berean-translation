@@ -1,0 +1,14 @@
+{
+  "findings": [
+    {
+      "location": "Paragraf tentang epidemi modern; paragraf tentang wabah campak, polio, dan rubela; paragraf tentang kecurigaan terhadap komunitas medis; paragraf tentang penerimaan sel punca",
+      "severity": "major",
+      "source_quote": "“Many modern epidemics have started in plain communities”; “a plain church”; “a community of less than one million plain people”; “many plain people”; “acceptance among plain people”",
+      "suggested_fix": "Ganti “komunitas-komunitas konservatif”, “gereja konservatif”, dan “orang-orang konservatif” pada lokasi-lokasi tersebut dengan sebutan yang merujuk pada komunitas plain dalam konteks ini, misalnya “komunitas Anabaptis tradisional (seperti Amish dan Mennonite)”, “gereja Anabaptis tradisional”, dan “orang-orang dari komunitas Anabaptis tradisional”.",
+      "translation_quote": "“komunitas-komunitas konservatif”; “gereja konservatif”; “kurang dari satu juta orang konservatif”; “orang-orang konservatif”"
+    }
+  ],
+  "outcome": "quality_rejection",
+  "reason": null,
+  "stage": "review1"
+}

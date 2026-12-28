@@ -1,0 +1,38 @@
+{
+  "provenance": {
+    "model": "gpt-6-luna",
+    "request_id": "eadbf9f6-7dbf-43ac-866d-e58b708c05e8",
+    "response_id": "chatcmpl-F0C522IfQG2lIvkUfyrbSduGtg8SY",
+    "usage": {
+      "completion_tokens": 923,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 750,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 11710,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 10607,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 12633
+    }
+  },
+  "received_at": "2026-12-28T21:11:52+00:00",
+  "result": {
+    "findings": [
+      {
+        "location": "Абзац под заголовком «Миссиология, основанная на Царстве»",
+        "severity": "minor",
+        "source_quote": "when they built these missions they understood that disciplining them in all of the teaching of Christ was what was expected of them",
+        "suggested_fix": "Заменить «отправляясь на миссию, они понимали» на «создавая эти миссии, они понимали»; остальное предложение можно оставить без изменений.",
+        "translation_quote": "Более того, отправляясь на миссию, они понимали, что от них ожидают наставления обращённых во всём учении Христа."
+      }
+    ],
+    "findings_complete": true,
+    "passed": true,
+    "score": 98
+  }
+}

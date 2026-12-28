@@ -1,0 +1,32 @@
+{
+  "received_at": "2026-12-28T21:11:51+00:00",
+  "response": {
+    "content": "{\"findings\":[{\"location\":\"Article paragraphs beginning “Here is one last concept…” and “The largest outbreak…”; also subsequent references to “plain people” and “plain communities”\",\"severity\":\"major\",\"source_quote\":\"“Many modern epidemics have started in plain communities” and “a missionary from a plain church”; later, “less than one million plain people.”\",\"suggested_fix\":\"Use wording that identifies the specific plain Anabaptist communities rather than describing them generically as conservative—for example, “קהילות אמיש ומנוניטיות מסורתיות” where the context identifies those groups, and “אנשי הקהילות המסורתיות האלה” where the reference is broader. Apply consistently to the other occurrences of “plain communities/people.”\",\"translation_quote\":\"“מגפות מודרניות רבות החלו בקהילות השמרניות”; “מיסיונר מכנסייה שמרנית”; later, “פחות ממיליון אנשים מהקהילות השמרניות”\"}],\"findings_complete\":true,\"passed\":false,\"score\":93}",
+    "content_bytes": 1126,
+    "content_evidence_truncated": false,
+    "content_sha256": "83cb14cad686673a6cfadb2f643d732af12e9ce6db5230804246b34ccc9c5ba6",
+    "finish_reason": "stop",
+    "model": "gpt-6-luna",
+    "outcome": "structured_response",
+    "provider_failure": null,
+    "usage": {
+      "completion_tokens": 1019,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 779,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 20927,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 19824,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 21946
+    }
+  },
+  "review_attempts": 1,
+  "stage": "review1",
+  "translation_attempts": 1
+}

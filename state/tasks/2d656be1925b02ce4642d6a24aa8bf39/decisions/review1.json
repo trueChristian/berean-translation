@@ -1,0 +1,14 @@
+{
+  "findings": [
+    {
+      "location": "Paragraph beginning “Notice that some vaccines are ‘better’”",
+      "severity": "minor",
+      "source_quote": "Varicella (Chicken Pox)",
+      "suggested_fix": "Replace “چیچک” with “چکن پاکس” (or the conventional Urdu name “لاکڑا کاکڑا”), retaining “ویریسیلا”.",
+      "translation_quote": "ویریسیلا (چیچک)"
+    }
+  ],
+  "outcome": "quality_pass",
+  "reason": null,
+  "stage": "review1"
+}

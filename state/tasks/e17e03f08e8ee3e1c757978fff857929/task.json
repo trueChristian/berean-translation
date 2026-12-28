@@ -5,7 +5,6 @@
   "autonomous_recovery": false,
   "base_html_sha256": null,
   "base_metadata_sha256": null,
-  "batch": "ccef3362ed0e466ca4efc4a9b3e72e17",
   "campaign": "auto-7543b3af4336c8716c67eb684552e639087da78e71f38251ce74d50a05745209",
   "created_at": "2026-12-04T12:20:47+00:00",
   "events": [
@@ -28,10 +27,38 @@
         },
         "total_tokens": 21569
       }
+    },
+    {
+      "model": "gpt-6-luna",
+      "stage": "review1",
+      "usage": {
+        "completion_tokens": 983,
+        "completion_tokens_details": {
+          "accepted_prediction_tokens": 0,
+          "audio_tokens": 0,
+          "reasoning_tokens": 746,
+          "rejected_prediction_tokens": 0
+        },
+        "prompt_tokens": 21890,
+        "prompt_tokens_details": {
+          "audio_tokens": 0,
+          "cache_write_tokens": 20787,
+          "cached_tokens": 1100
+        },
+        "total_tokens": 22873
+      }
     }
   ],
   "failure_kind": "structured_response",
-  "findings": [],
+  "findings": [
+    {
+      "location": "মূল নিবন্ধ, “Here is one last concept…”; “The largest outbreak of measles…”; চিকিৎসা-সমাজ নিয়ে সন্দেহের অনুচ্ছেদ; স্টেম সেল নিয়ে অনুচ্ছেদ",
+      "severity": "major",
+      "source_quote": "“plain communities”; “a plain church”; “plain people”",
+      "suggested_fix": "এই উল্লেখগুলোতে নির্দিষ্ট ধর্মীয়-সাংস্কৃতিক গোষ্ঠী বোঝাতে “প্লেইন সম্প্রদায়গুলো”, “প্লেইন সম্প্রদায়ের একটি গির্জা” এবং “প্লেইন সম্প্রদায়ের মানুষ” ব্যবহার করুন; প্রয়োজনে প্রথম উল্লেখে “অ্যামিশ ও মেনোনাইটের মতো” দিয়ে অর্থটি স্পষ্ট করুন।",
+      "translation_quote": "“সাধারণ সম্প্রদায়গুলো”; “একটি সাধারণ গির্জার এক ধর্মপ্রচারক”; “সাধারণ জনগোষ্ঠীর মানুষ”"
+    }
+  ],
   "id": "e17e03f08e8ee3e1c757978fff857929",
   "issue_id": "788c32b7-cf6d-5b87-a325-a8acfd2f6fc5",
   "language": "ben",
@@ -120,11 +147,13 @@
     }
   },
   "protected": false,
+  "quality_score": 91,
   "rejection_reason": "Audit the full candidate against the authoritative English and substantiate each finding",
   "review_attempts": 1,
   "review_model": "gpt-6-luna",
+  "review_model_actual": "gpt-6-luna",
   "source_snapshot": "state/sources/dd24f93f8b111dc70f7745e1987561abeea67228cd6e2b8b95ab7f871ac2f5cf.json",
-  "stage": "review1",
+  "stage": "correct",
   "stage_budget": {
     "initial_stage": "translate",
     "max_candidate_bytes": 120000,
@@ -138,7 +167,7 @@
     "total_reserved_usd": 0.135667,
     "version": 1
   },
-  "status": "in_batch",
+  "status": "queued",
   "translation_attempts": 1,
   "translation_key": "3c8bde06709b5ab9c12b466c479c6eb4eb1b760aba987245117e1e4dde1e5536",
   "translation_model_actual": "gpt-6-luna"

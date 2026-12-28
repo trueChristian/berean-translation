@@ -1,0 +1,45 @@
+{
+  "provenance": {
+    "model": "gpt-6-luna",
+    "request_id": "d34fd45c-f9c4-4e9e-ac0d-86baf85bc9da",
+    "response_id": "chatcmpl-F0C4shDJ5aSfnLE9r3FCUr03zfPG3",
+    "usage": {
+      "completion_tokens": 890,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 729,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 11614,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 10511,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 12504
+    }
+  },
+  "received_at": "2026-12-28T21:11:51+00:00",
+  "result": {
+    "findings": [
+      {
+        "location": "Opening paragraph",
+        "severity": "minor",
+        "source_quote": "“he and his works remained virtually unknown”",
+        "suggested_fix": "“forble han og verkene hans nesten ukjente”",
+        "translation_quote": "“forble han og verkene hans nesten ukjent”"
+      },
+      {
+        "location": "“Real Spirit-led ministries,” second quotation",
+        "severity": "minor",
+        "source_quote": "“the command of their Lord, who has sent them”",
+        "suggested_fix": "“befalingen fra Herren, som har sendt dem”",
+        "translation_quote": "“befalingen fra Herren sin, han som har sendt dem”"
+      }
+    ],
+    "findings_complete": true,
+    "passed": true,
+    "score": 97
+  }
+}

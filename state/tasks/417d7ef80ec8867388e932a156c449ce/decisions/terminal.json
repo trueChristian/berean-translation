@@ -1,0 +1,21 @@
+{
+  "findings": [
+    {
+      "location": "Opening paragraph",
+      "severity": "minor",
+      "source_quote": "“he and his works remained virtually unknown”",
+      "suggested_fix": "“forble han og verkene hans nesten ukjente”",
+      "translation_quote": "“forble han og verkene hans nesten ukjent”"
+    },
+    {
+      "location": "“Real Spirit-led ministries,” second quotation",
+      "severity": "minor",
+      "source_quote": "“the command of their Lord, who has sent them”",
+      "suggested_fix": "“befalingen fra Herren, som har sendt dem”",
+      "translation_quote": "“befalingen fra Herren sin, han som har sendt dem”"
+    }
+  ],
+  "outcome": "complete",
+  "reason": null,
+  "stage": "terminal"
+}

@@ -1,0 +1,21 @@
+{
+  "findings": [
+    {
+      "location": "Paragraaf over statistieken en medische medewerkers",
+      "severity": "major",
+      "source_quote": "“if the speaker thinks the audience isn’t smart enough to figure it out, he will use inflated numbers”",
+      "suggested_fix": "Vervang door: “of wanneer de spreker denkt dat het publiek niet slim genoeg is om het te doorzien”",
+      "translation_quote": "“wanneer de spreker denkt dat het publiek slim genoeg is om het niet te doorzien”"
+    },
+    {
+      "location": "Noot van de redactie, citaat over de mazelenuitbraak in Europa",
+      "severity": "major",
+      "source_quote": "“cases have hit a record high, with more than Europe’s annual total during the past five years”",
+      "suggested_fix": "Vervang het deel vanaf “met” door: “met meer gevallen dan het jaarlijkse Europese totaal van de afgelopen vijf jaar”",
+      "translation_quote": "“de gevallen een recordhoogte bereikt: er zijn in de afgelopen vijf jaar meer gevallen geweest dan het jaarlijkse totaal van Europa”"
+    }
+  ],
+  "outcome": "quality_rejection",
+  "reason": null,
+  "stage": "review1"
+}

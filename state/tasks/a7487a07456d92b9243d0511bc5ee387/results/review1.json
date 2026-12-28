@@ -1,0 +1,38 @@
+{
+  "provenance": {
+    "model": "gpt-6-luna",
+    "request_id": "ca001a67-22ef-4e5b-9b43-1a1d8b1a1be7",
+    "response_id": "chatcmpl-F0C4yEsHhxCqWEuITN5HEfe9M7y7U",
+    "usage": {
+      "completion_tokens": 999,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 876,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 20172,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 19069,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 21171
+    }
+  },
+  "received_at": "2026-12-28T21:11:51+00:00",
+  "result": {
+    "findings": [
+      {
+        "location": "Anmerkung der Redaktion, Absatz über den Masernausbruch in Europa",
+        "severity": "minor",
+        "source_quote": "This is not one or two sources trying to create fear-mongering.",
+        "suggested_fix": "Das stammt nicht nur aus ein oder zwei Quellen, die versuchen, Panik zu schüren.",
+        "translation_quote": "Das ist keine einzelne oder zwei Quellen, die versuchen, Panik zu schüren."
+      }
+    ],
+    "findings_complete": true,
+    "passed": true,
+    "score": 98
+  }
+}

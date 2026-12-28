@@ -1,0 +1,38 @@
+{
+  "provenance": {
+    "model": "gpt-6-luna",
+    "request_id": "0c49f631-f8bd-43a0-b780-5538ed93cff4",
+    "response_id": "chatcmpl-F0C4yv0kygLmeO44Z0pyFuxYPrmpE",
+    "usage": {
+      "completion_tokens": 1061,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 860,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 20481,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 19378,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 21542
+    }
+  },
+  "received_at": "2026-12-28T21:11:51+00:00",
+  "result": {
+    "findings": [
+      {
+        "location": "HTML, paragraph beginning « Voici un dernier concept… »; also paragraphs beginning « La plus grande flambée… », « En réalité, pour de nombreux vaccins infantiles… » and « Voilà beaucoup de chiffres… »",
+        "severity": "major",
+        "source_quote": "“plain communities”; “a missionary from a plain church”; “plain people”",
+        "suggested_fix": "Remplacer les formulations qui identifient ces groupes comme anabaptistes par une traduction plus proche du texte, par exemple « communautés traditionalistes » et « Église traditionaliste », sans ajouter d’appartenance confessionnelle que la source ne précise pas.",
+        "translation_quote": "« communautés anabaptistes traditionnelles » ; « une Église anabaptiste traditionnelle » ; « personnes des communautés anabaptistes traditionnelles »"
+      }
+    ],
+    "findings_complete": true,
+    "passed": false,
+    "score": 93
+  }
+}

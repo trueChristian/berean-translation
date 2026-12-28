@@ -1,0 +1,21 @@
+{
+  "findings": [
+    {
+      "location": "Article body: quotation of Nehemiah 4:17",
+      "severity": "minor",
+      "source_quote": "“they that bare burdens, with those that laded”",
+      "suggested_fix": "Distinga quem transportava as cargas de quem as carregava: por exemplo, “os que transportavam as cargas e os que as carregavam”.",
+      "translation_quote": "“os que carregavam os fardos, bem como os que os carregavam”"
+    },
+    {
+      "location": "Article body: paragraph beginning “O maior surto de sarampo”; paragraph beginning “O fato é que, para muitas vacinas infantis”; paragraph beginning “Parece haver maior aceitação”; editor’s note, paragraphs 1 and 4",
+      "severity": "major",
+      "source_quote": "“plain church”; “plain people”; “plain communities”",
+      "suggested_fix": "Use uma expressão que identifique especificamente as comunidades religiosas de vestimenta simples mencionadas no original, em vez de “comunidades tradicionais” (por exemplo, “comunidades amish e menonitas de vestimenta simples”, conforme o contexto).",
+      "translation_quote": "“igreja tradicional”; “pessoas de comunidades tradicionais”; “comunidades tradicionais”"
+    }
+  ],
+  "outcome": "quality_rejection",
+  "reason": null,
+  "stage": "review1"
+}

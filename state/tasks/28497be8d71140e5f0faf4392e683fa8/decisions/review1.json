@@ -1,0 +1,14 @@
+{
+  "findings": [
+    {
+      "location": "Article paragraphs beginning “Here is one last concept…” and “The largest outbreak…”; also subsequent references to “plain people” and “plain communities”",
+      "severity": "major",
+      "source_quote": "“Many modern epidemics have started in plain communities” and “a missionary from a plain church”; later, “less than one million plain people.”",
+      "suggested_fix": "Use wording that identifies the specific plain Anabaptist communities rather than describing them generically as conservative—for example, “קהילות אמיש ומנוניטיות מסורתיות” where the context identifies those groups, and “אנשי הקהילות המסורתיות האלה” where the reference is broader. Apply consistently to the other occurrences of “plain communities/people.”",
+      "translation_quote": "“מגפות מודרניות רבות החלו בקהילות השמרניות”; “מיסיונר מכנסייה שמרנית”; later, “פחות ממיליון אנשים מהקהילות השמרניות”"
+    }
+  ],
+  "outcome": "quality_rejection",
+  "reason": null,
+  "stage": "review1"
+}

@@ -1,0 +1,32 @@
+{
+  "received_at": "2026-12-28T21:11:51+00:00",
+  "response": {
+    "content": "{\"findings\":[{\"location\":\"HTML: paragraphs beginning “Many modern epidemics…” and “The fact is that for many…”; editor’s note, paragraphs beginning “Dit lyk of ’n paar…” and “Ons moedig elkeen…”; paragraph beginning “Dit lyk of daar onder eenvoudige mense…”\",\"severity\":\"major\",\"source_quote\":\"“plain communities”; “plain people”; “a plain church” — in context, referring to culturally identifiable Anabaptist communities, not communities or people described as simple.\",\"suggested_fix\":\"Replace the recurring renderings “eenvoudige gemeenskappe/mense/kerk” with context-appropriate wording such as “tradisionele Anabaptistiese gemeenskappe/mense/kerk”; for the church reference, “’n tradisionele Anabaptistiese kerk”.\",\"translation_quote\":\"“eenvoudige gemeenskappe”; “eenvoudige mense”; “’n eenvoudige kerk”\"}],\"findings_complete\":true,\"passed\":false,\"score\":93}",
+    "content_bytes": 939,
+    "content_evidence_truncated": false,
+    "content_sha256": "4c1f2c6f876e98deb485560129e89c5d8a9b9c7c06e4665e31f018bc80ca7450",
+    "finish_reason": "stop",
+    "model": "gpt-6-luna",
+    "outcome": "structured_response",
+    "provider_failure": null,
+    "usage": {
+      "completion_tokens": 988,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 762,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 21314,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 20211,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 22302
+    }
+  },
+  "review_attempts": 1,
+  "stage": "review1",
+  "translation_attempts": 1
+}

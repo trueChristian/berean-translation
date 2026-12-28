@@ -1,0 +1,32 @@
+{
+  "received_at": "2026-12-28T21:11:51+00:00",
+  "response": {
+    "content": "{\"findings\":[{\"location\":\"Paragraf tentang epidemi modern; paragraf tentang wabah campak, polio, dan rubela; paragraf tentang kecurigaan terhadap komunitas medis; paragraf tentang penerimaan sel punca\",\"severity\":\"major\",\"source_quote\":\"“Many modern epidemics have started in plain communities”; “a plain church”; “a community of less than one million plain people”; “many plain people”; “acceptance among plain people”\",\"suggested_fix\":\"Ganti “komunitas-komunitas konservatif”, “gereja konservatif”, dan “orang-orang konservatif” pada lokasi-lokasi tersebut dengan sebutan yang merujuk pada komunitas plain dalam konteks ini, misalnya “komunitas Anabaptis tradisional (seperti Amish dan Mennonite)”, “gereja Anabaptis tradisional”, dan “orang-orang dari komunitas Anabaptis tradisional”.\",\"translation_quote\":\"“komunitas-komunitas konservatif”; “gereja konservatif”; “kurang dari satu juta orang konservatif”; “orang-orang konservatif”\"}],\"findings_complete\":true,\"passed\":false,\"score\":92}",
+    "content_bytes": 1051,
+    "content_evidence_truncated": false,
+    "content_sha256": "1f4e2a9e79d012a6252e03a73d42e40139ec1ee2de4855499dbfdee31b53ec51",
+    "finish_reason": "stop",
+    "model": "gpt-6-luna",
+    "outcome": "structured_response",
+    "provider_failure": null,
+    "usage": {
+      "completion_tokens": 1011,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 747,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 19946,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 18843,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 20957
+    }
+  },
+  "review_attempts": 1,
+  "stage": "review1",
+  "translation_attempts": 1
+}

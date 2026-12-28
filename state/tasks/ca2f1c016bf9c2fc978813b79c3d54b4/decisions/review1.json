@@ -1,0 +1,21 @@
+{
+  "findings": [
+    {
+      "location": "Article body, paragraph beginning «Ωστόσο, συμβαίνουν θάνατοι»",
+      "severity": "minor",
+      "source_quote": "“life-threatening conditions and permanent disabilities do come about because of vaccines”",
+      "suggested_fix": "Replace with: «Ωστόσο, συμβαίνουν θάνατοι, και τα εμβόλια πράγματι μπορούν να προκαλέσουν απειλητικές για τη ζωή καταστάσεις και μόνιμες αναπηρίες.»",
+      "translation_quote": "«Ωστόσο, συμβαίνουν θάνατοι, και πράγματι προκαλούνται από τα εμβόλια απειλητικές για τη ζωή καταστάσεις και μόνιμες αναπηρίες.»"
+    },
+    {
+      "location": "Editor’s Note, paragraph beginning «Αυτές είναι οι καταλήξεις»",
+      "severity": "minor",
+      "source_quote": "“These statements are the conclusions of the various health agencies”",
+      "suggested_fix": "Replace «καταλήξεις» with «συμπεράσματα».",
+      "translation_quote": "«Αυτές είναι οι καταλήξεις διαφόρων υπηρεσιών υγείας»"
+    }
+  ],
+  "outcome": "quality_pass",
+  "reason": null,
+  "stage": "review1"
+}

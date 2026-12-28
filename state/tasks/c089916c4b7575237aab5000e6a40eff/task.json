@@ -5,7 +5,6 @@
   "autonomous_recovery": false,
   "base_html_sha256": null,
   "base_metadata_sha256": null,
-  "batch": "ccef3362ed0e466ca4efc4a9b3e72e17",
   "campaign": "auto-7543b3af4336c8716c67eb684552e639087da78e71f38251ce74d50a05745209",
   "created_at": "2026-12-04T12:20:47+00:00",
   "events": [
@@ -28,10 +27,46 @@
         },
         "total_tokens": 11160
       }
+    },
+    {
+      "model": "gpt-6-luna",
+      "stage": "review1",
+      "usage": {
+        "completion_tokens": 961,
+        "completion_tokens_details": {
+          "accepted_prediction_tokens": 0,
+          "audio_tokens": 0,
+          "reasoning_tokens": 728,
+          "rejected_prediction_tokens": 0
+        },
+        "prompt_tokens": 11514,
+        "prompt_tokens_details": {
+          "audio_tokens": 0,
+          "cache_write_tokens": 10411,
+          "cached_tokens": 1100
+        },
+        "total_tokens": 12475
+      }
     }
   ],
   "failure_kind": "structured_response",
-  "findings": [],
+  "findings": [
+    {
+      "location": "Paragraph under “Une missiologie fondée sur le Royaume”",
+      "severity": "minor",
+      "source_quote": "“when they built these missions they understood that disciplining them in all of the teaching of Christ was what was expected of them.”",
+      "suggested_fix": "Replace « qu’ils enseignent tout ce que le Christ avait enseigné » with « qu’ils fassent d’eux des disciples en leur enseignant tout ce que le Christ avait enseigné » to preserve the discipling meaning.",
+      "translation_quote": "« en fondant ces missions, ils comprenaient qu’on attendait d’eux qu’ils enseignent tout ce que le Christ avait enseigné »"
+    },
+    {
+      "location": "Metadata: section",
+      "severity": "minor",
+      "source_quote": "“The Book Shelf”",
+      "suggested_fix": "Use « Le rayon des livres » or another French equivalent for a book shelf, rather than « La bibliothèque », which means a library.",
+      "translation_quote": "« La bibliothèque »"
+    }
+  ],
+  "finished_at": "2026-12-28T21:11:51+00:00",
   "id": "c089916c4b7575237aab5000e6a40eff",
   "issue_id": "741bac3b-c01c-483d-8837-db76602fbe4f",
   "language": "fra",
@@ -120,9 +155,11 @@
     }
   },
   "protected": false,
+  "quality_score": 97,
   "rejection_reason": "Audit the full candidate against the authoritative English and substantiate each finding",
   "review_attempts": 1,
   "review_model": "gpt-6-luna",
+  "review_model_actual": "gpt-6-luna",
   "source_snapshot": "state/sources/975e09af289dece3466530d8964574c9986c27bf84d61005ff947982bf831859.json",
   "stage": "review1",
   "stage_budget": {
@@ -138,7 +175,7 @@
     "total_reserved_usd": 0.091679,
     "version": 1
   },
-  "status": "in_batch",
+  "status": "complete",
   "translation_attempts": 1,
   "translation_key": "9fd869050c67fffd73acd87679e62c8312ac616d29be250ba873eabf300f05bc",
   "translation_model_actual": "gpt-6-luna"

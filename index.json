@@ -2867,6 +2867,38 @@
     {
       "ai_notice_required": true,
       "direction": "ltr",
+      "html": "content/afr/articles/27d98489-2986-4710-bc1e-590b9ad02133.html",
+      "html_sha256": "a3b9a13a330ebf0561da3bf55b8b7148233b11076e3a190b7084b975f71892a8",
+      "human_reviewed": false,
+      "id": "27d98489-2986-4710-bc1e-590b9ad02133",
+      "images": [
+        {
+          "alt": "Voorblad van Liefde is soos vuur: Die belydenis van ’n anabaptistiese gevangene deur Peter Riedemann",
+          "public_path": "/images/articles/27d98489-2986-4710-bc1e-590b9ad02133-1.png"
+        },
+        {
+          "alt": "Voorblad van Geloofsbelydenis deur Peter Riedemann",
+          "public_path": "/images/articles/27d98489-2986-4710-bc1e-590b9ad02133-2.png"
+        }
+      ],
+      "issue_id": "741bac3b-c01c-483d-8837-db76602fbe4f",
+      "language": "afr",
+      "language_tag": "af",
+      "metadata": "content/afr/articles/27d98489-2986-4710-bc1e-590b9ad02133.json",
+      "metadata_sha256": "1874a8ba41c3ddaf790c9b4092f531af8919d5a0aa54b1890d52c67024223739",
+      "provider": "OpenAI",
+      "review_model": "gpt-6-luna",
+      "section": "Die boekrak",
+      "source_revision": "ccefc5a5c3d79409cc78319f94b5490718d30670",
+      "source_translation_key": "9fd869050c67fffd73acd87679e62c8312ac616d29be250ba873eabf300f05bc",
+      "status": "ready",
+      "subtitle": null,
+      "title": "Peter Riedemann se geloofsbelydenisse",
+      "translation_model": "gpt-6-luna"
+    },
+    {
+      "ai_notice_required": true,
+      "direction": "ltr",
       "html": "content/afr/articles/28cd0392-f481-4e7c-9674-fbeb3c49fdf1.html",
       "html_sha256": "dc065752552d19ae9f0128af605cf18432633aeb66029ba94e6b0a5f70d59d21",
       "human_reviewed": false,
@@ -23502,6 +23534,46 @@
       "subtitle": null,
       "title": "تركيب مُرشِّح للملكوت",
       "translation_model": "gpt-6.1-sol"
+    },
+    {
+      "ai_notice_required": true,
+      "direction": "rtl",
+      "html": "content/ara/articles/42605c52-4ee9-4342-bf2b-9dc35b62c5ac.html",
+      "html_sha256": "8b49836068d57f8acc1ab1dc00f2a254d268aefdc8eb852378473109a83fa2df",
+      "human_reviewed": false,
+      "id": "42605c52-4ee9-4342-bf2b-9dc35b62c5ac",
+      "images": [
+        {
+          "alt": "جدار حجري عتيق في مشهد ريفي أخضر",
+          "public_path": "/images/articles/42605c52-4ee9-4342-bf2b-9dc35b62c5ac-1.jpg"
+        },
+        {
+          "alt": "الجدول 1: متوسط المضاعفات السنوية للقاحات، حالات VAERS المُبلّغ عنها بين 2008 و2017",
+          "public_path": "/images/articles/42605c52-4ee9-4342-bf2b-9dc35b62c5ac-2.jpg"
+        },
+        {
+          "alt": "الجدول 2: الأمراض وحالات الاستشفاء والوفيات المقدّر تجنبها بفضل التحصين الروتيني للأطفال",
+          "public_path": "/images/articles/42605c52-4ee9-4342-bf2b-9dc35b62c5ac-3.jpg"
+        },
+        {
+          "alt": "",
+          "public_path": "/images/articles/42605c52-4ee9-4342-bf2b-9dc35b62c5ac-4.png"
+        }
+      ],
+      "issue_id": "788c32b7-cf6d-5b87-a325-a8acfd2f6fc5",
+      "language": "ara",
+      "language_tag": "ar",
+      "metadata": "content/ara/articles/42605c52-4ee9-4342-bf2b-9dc35b62c5ac.json",
+      "metadata_sha256": "4eb10ead817c472fa6c9f16f937061ccbc44d352960a233a7d6b05161bf60785",
+      "provider": "OpenAI",
+      "review_model": "gpt-6-luna",
+      "section": "كلمة من الطبيب",
+      "source_revision": "ccefc5a5c3d79409cc78319f94b5490718d30670",
+      "source_translation_key": "3c8bde06709b5ab9c12b466c479c6eb4eb1b760aba987245117e1e4dde1e5536",
+      "status": "ready",
+      "subtitle": "ثمن الأمان",
+      "title": "اللقاحات—",
+      "translation_model": "gpt-6-luna"
     },
     {
       "ai_notice_required": true,
@@ -58474,6 +58546,46 @@
     {
       "ai_notice_required": true,
       "direction": "ltr",
+      "html": "content/cmn/articles/42605c52-4ee9-4342-bf2b-9dc35b62c5ac.html",
+      "html_sha256": "083fc6cad50f867606182759e910be5d713d3c3c2acb728aada0531a8c3edbb1",
+      "human_reviewed": false,
+      "id": "42605c52-4ee9-4342-bf2b-9dc35b62c5ac",
+      "images": [
+        {
+          "alt": "绿色乡村景色中的风化石墙",
+          "public_path": "/images/articles/42605c52-4ee9-4342-bf2b-9dc35b62c5ac-1.jpg"
+        },
+        {
+          "alt": "表1：疫苗并发症年均数，2008—2017年VAERS报告病例",
+          "public_path": "/images/articles/42605c52-4ee9-4342-bf2b-9dc35b62c5ac-2.jpg"
+        },
+        {
+          "alt": "表2：常规儿童免疫接种所预防的疾病、住院和死亡估算数",
+          "public_path": "/images/articles/42605c52-4ee9-4342-bf2b-9dc35b62c5ac-3.jpg"
+        },
+        {
+          "alt": "",
+          "public_path": "/images/articles/42605c52-4ee9-4342-bf2b-9dc35b62c5ac-4.png"
+        }
+      ],
+      "issue_id": "788c32b7-cf6d-5b87-a325-a8acfd2f6fc5",
+      "language": "cmn",
+      "language_tag": "zh-Hans",
+      "metadata": "content/cmn/articles/42605c52-4ee9-4342-bf2b-9dc35b62c5ac.json",
+      "metadata_sha256": "b6fad50fde2f41cac6e87444fc9c6efdad0702763d3b90cc3cc33435c81d7363",
+      "provider": "OpenAI",
+      "review_model": "gpt-6-luna",
+      "section": "医生的话",
+      "source_revision": "ccefc5a5c3d79409cc78319f94b5490718d30670",
+      "source_translation_key": "3c8bde06709b5ab9c12b466c479c6eb4eb1b760aba987245117e1e4dde1e5536",
+      "status": "ready",
+      "subtitle": "安全的代价",
+      "title": "疫苗——",
+      "translation_model": "gpt-6-luna"
+    },
+    {
+      "ai_notice_required": true,
+      "direction": "ltr",
       "html": "content/cmn/articles/43153834-8298-4c82-b7f2-b003c96499da.html",
       "html_sha256": "4d37751ae19a5c3c85d43d0d5932bb16f1784b9a6f88cf6b68328ef56ad6aa51",
       "human_reviewed": false,
@@ -73860,6 +73972,38 @@
     {
       "ai_notice_required": true,
       "direction": "ltr",
+      "html": "content/deu/articles/27d98489-2986-4710-bc1e-590b9ad02133.html",
+      "html_sha256": "1b1d270a8e9394b5617a8ced3c07d53023173a0e2924742e9773f401d9911492",
+      "human_reviewed": false,
+      "id": "27d98489-2986-4710-bc1e-590b9ad02133",
+      "images": [
+        {
+          "alt": "Titelbild von Die Liebe ist wie Feuer: Das Bekenntnis eines täuferischen Gefangenen von Peter Riedemann",
+          "public_path": "/images/articles/27d98489-2986-4710-bc1e-590b9ad02133-1.png"
+        },
+        {
+          "alt": "Titelbild von Glaubensbekenntnis von Peter Riedemann",
+          "public_path": "/images/articles/27d98489-2986-4710-bc1e-590b9ad02133-2.png"
+        }
+      ],
+      "issue_id": "741bac3b-c01c-483d-8837-db76602fbe4f",
+      "language": "deu",
+      "language_tag": "de",
+      "metadata": "content/deu/articles/27d98489-2986-4710-bc1e-590b9ad02133.json",
+      "metadata_sha256": "b503a93aa84e656d1ed3a222b4f63ec0078449fe6b8154585391c4acece8ddf3",
+      "provider": "OpenAI",
+      "review_model": "gpt-6-luna",
+      "section": "Bücherregal",
+      "source_revision": "ccefc5a5c3d79409cc78319f94b5490718d30670",
+      "source_translation_key": "9fd869050c67fffd73acd87679e62c8312ac616d29be250ba873eabf300f05bc",
+      "status": "ready",
+      "subtitle": null,
+      "title": "Peter Riedemanns Glaubensbekenntnisse",
+      "translation_model": "gpt-6-luna"
+    },
+    {
+      "ai_notice_required": true,
+      "direction": "ltr",
       "html": "content/deu/articles/28cd0392-f481-4e7c-9674-fbeb3c49fdf1.html",
       "html_sha256": "784ebf479135bda584553be97e262e86d857b3b3052993e24e1ab9ef8d306c71",
       "human_reviewed": false,
@@ -75848,6 +75992,46 @@
       "status": "ready",
       "subtitle": null,
       "title": "Einen Filter für das Reich Gottes installieren",
+      "translation_model": "gpt-6-luna"
+    },
+    {
+      "ai_notice_required": true,
+      "direction": "ltr",
+      "html": "content/deu/articles/42605c52-4ee9-4342-bf2b-9dc35b62c5ac.html",
+      "html_sha256": "db137751090955e4b11964fd84a126d498455f32d069b91425c8efbfc36b0295",
+      "human_reviewed": false,
+      "id": "42605c52-4ee9-4342-bf2b-9dc35b62c5ac",
+      "images": [
+        {
+          "alt": "Eine verwitterte Steinmauer in einer grünen ländlichen Landschaft",
+          "public_path": "/images/articles/42605c52-4ee9-4342-bf2b-9dc35b62c5ac-1.jpg"
+        },
+        {
+          "alt": "Tabelle 1: Durchschnittliche jährliche Impfkomplikationen, gemeldete VAERS-Fälle 2008–2017",
+          "public_path": "/images/articles/42605c52-4ee9-4342-bf2b-9dc35b62c5ac-2.jpg"
+        },
+        {
+          "alt": "Tabelle 2: Geschätzte Zahl der durch routinemäßige Impfungen im Kindesalter verhinderten Erkrankungen, Krankenhausaufenthalte und Todesfälle",
+          "public_path": "/images/articles/42605c52-4ee9-4342-bf2b-9dc35b62c5ac-3.jpg"
+        },
+        {
+          "alt": "",
+          "public_path": "/images/articles/42605c52-4ee9-4342-bf2b-9dc35b62c5ac-4.png"
+        }
+      ],
+      "issue_id": "788c32b7-cf6d-5b87-a325-a8acfd2f6fc5",
+      "language": "deu",
+      "language_tag": "de",
+      "metadata": "content/deu/articles/42605c52-4ee9-4342-bf2b-9dc35b62c5ac.json",
+      "metadata_sha256": "b1d6f5277a3867da6366ab86a388f510d9b179272ffbef36215cc15f58859946",
+      "provider": "OpenAI",
+      "review_model": "gpt-6-luna",
+      "section": "EIN WORT VOM ARZT",
+      "source_revision": "ccefc5a5c3d79409cc78319f94b5490718d30670",
+      "source_translation_key": "3c8bde06709b5ab9c12b466c479c6eb4eb1b760aba987245117e1e4dde1e5536",
+      "status": "ready",
+      "subtitle": "Der Preis der Sicherheit",
+      "title": "Impfstoffe –",
       "translation_model": "gpt-6-luna"
     },
     {
@@ -91995,6 +92179,38 @@
     {
       "ai_notice_required": true,
       "direction": "ltr",
+      "html": "content/ell/articles/27d98489-2986-4710-bc1e-590b9ad02133.html",
+      "html_sha256": "8497493b6ec25d7e34858d5f6c8b11b2651ca98c4c4458b006b1ff91e1189b58",
+      "human_reviewed": false,
+      "id": "27d98489-2986-4710-bc1e-590b9ad02133",
+      "images": [
+        {
+          "alt": "Εξώφυλλο του βιβλίου Η αγάπη είναι σαν φωτιά: Η ομολογία ενός αναβαπτιστή φυλακισμένου, του Πέτερ Ρίντεμαν",
+          "public_path": "/images/articles/27d98489-2986-4710-bc1e-590b9ad02133-1.png"
+        },
+        {
+          "alt": "Εξώφυλλο της Ομολογίας πίστεως του Πέτερ Ρίντεμαν",
+          "public_path": "/images/articles/27d98489-2986-4710-bc1e-590b9ad02133-2.png"
+        }
+      ],
+      "issue_id": "741bac3b-c01c-483d-8837-db76602fbe4f",
+      "language": "ell",
+      "language_tag": "el",
+      "metadata": "content/ell/articles/27d98489-2986-4710-bc1e-590b9ad02133.json",
+      "metadata_sha256": "79156e3ed6f090a37c8eeb53798e20c39907288e006f04811a3af1d4094c9492",
+      "provider": "OpenAI",
+      "review_model": "gpt-6-luna",
+      "section": "Το ράφι των βιβλίων",
+      "source_revision": "ccefc5a5c3d79409cc78319f94b5490718d30670",
+      "source_translation_key": "9fd869050c67fffd73acd87679e62c8312ac616d29be250ba873eabf300f05bc",
+      "status": "ready",
+      "subtitle": null,
+      "title": "Οι Ομολογίες του Πέτερ Ρίντεμαν",
+      "translation_model": "gpt-6-luna"
+    },
+    {
+      "ai_notice_required": true,
+      "direction": "ltr",
       "html": "content/ell/articles/28cd0392-f481-4e7c-9674-fbeb3c49fdf1.html",
       "html_sha256": "6df50ae975760ffc5eb48815538e0e348bd5def544dd8a9423e53ea58e4d68b1",
       "human_reviewed": false,
@@ -94001,6 +94217,46 @@
       "subtitle": null,
       "title": "Εγκαθιστώντας ένα φίλτρο της Βασιλείας",
       "translation_model": "gpt-6.1-sol"
+    },
+    {
+      "ai_notice_required": true,
+      "direction": "ltr",
+      "html": "content/ell/articles/42605c52-4ee9-4342-bf2b-9dc35b62c5ac.html",
+      "html_sha256": "2ba0eec9666646117c803b7b080945b321ea845ba3ccd8a37b8951300ab8abc9",
+      "human_reviewed": false,
+      "id": "42605c52-4ee9-4342-bf2b-9dc35b62c5ac",
+      "images": [
+        {
+          "alt": "Ένα φθαρμένο πέτρινο τείχος σε ένα καταπράσινο αγροτικό τοπίο",
+          "public_path": "/images/articles/42605c52-4ee9-4342-bf2b-9dc35b62c5ac-1.jpg"
+        },
+        {
+          "alt": "Πίνακας 1: Μέσος ετήσιος αριθμός επιπλοκών από εμβόλια, αναφερθέντα περιστατικά στο VAERS, 2008–2017",
+          "public_path": "/images/articles/42605c52-4ee9-4342-bf2b-9dc35b62c5ac-2.jpg"
+        },
+        {
+          "alt": "Πίνακας 2: Εκτιμώμενες ασθένειες, νοσηλείες και θάνατοι που αποτράπηκαν χάρη στον τακτικό εμβολιασμό των παιδιών",
+          "public_path": "/images/articles/42605c52-4ee9-4342-bf2b-9dc35b62c5ac-3.jpg"
+        },
+        {
+          "alt": "",
+          "public_path": "/images/articles/42605c52-4ee9-4342-bf2b-9dc35b62c5ac-4.png"
+        }
+      ],
+      "issue_id": "788c32b7-cf6d-5b87-a325-a8acfd2f6fc5",
+      "language": "ell",
+      "language_tag": "el",
+      "metadata": "content/ell/articles/42605c52-4ee9-4342-bf2b-9dc35b62c5ac.json",
+      "metadata_sha256": "a82163cc806335138b4081733d39b3cea61e842c804198e2d05cfad4f86e0376",
+      "provider": "OpenAI",
+      "review_model": "gpt-6-luna",
+      "section": "ΛΟΓΟΣ ΑΠΟ ΤΟΝ ΓΙΑΤΡΟ",
+      "source_revision": "ccefc5a5c3d79409cc78319f94b5490718d30670",
+      "source_translation_key": "3c8bde06709b5ab9c12b466c479c6eb4eb1b760aba987245117e1e4dde1e5536",
+      "status": "ready",
+      "subtitle": "Το τίμημα της ασφάλειας",
+      "title": "Εμβόλια—",
+      "translation_model": "gpt-6-luna"
     },
     {
       "ai_notice_required": true,
@@ -110498,6 +110754,38 @@
       "subtitle": null,
       "title": "Le conseil chrétien — est-il biblique ?",
       "translation_model": "gpt-6.1-sol"
+    },
+    {
+      "ai_notice_required": true,
+      "direction": "ltr",
+      "html": "content/fra/articles/27d98489-2986-4710-bc1e-590b9ad02133.html",
+      "html_sha256": "57af259cc868e8e509e34e2b1fb63979cfb8d944c217135f8d0ce4652b96c5cc",
+      "human_reviewed": false,
+      "id": "27d98489-2986-4710-bc1e-590b9ad02133",
+      "images": [
+        {
+          "alt": "Couverture de L’amour est comme le feu : La confession d’un prisonnier anabaptiste, de Peter Riedemann",
+          "public_path": "/images/articles/27d98489-2986-4710-bc1e-590b9ad02133-1.png"
+        },
+        {
+          "alt": "Couverture de Confession de foi, de Peter Riedemann",
+          "public_path": "/images/articles/27d98489-2986-4710-bc1e-590b9ad02133-2.png"
+        }
+      ],
+      "issue_id": "741bac3b-c01c-483d-8837-db76602fbe4f",
+      "language": "fra",
+      "language_tag": "fr",
+      "metadata": "content/fra/articles/27d98489-2986-4710-bc1e-590b9ad02133.json",
+      "metadata_sha256": "81b6d3120f10a094b19fc8158a8175aa93306a801ad6da324f7563836160aa6c",
+      "provider": "OpenAI",
+      "review_model": "gpt-6-luna",
+      "section": "La bibliothèque",
+      "source_revision": "ccefc5a5c3d79409cc78319f94b5490718d30670",
+      "source_translation_key": "9fd869050c67fffd73acd87679e62c8312ac616d29be250ba873eabf300f05bc",
+      "status": "ready",
+      "subtitle": null,
+      "title": "Les confessions de Peter Riedemann",
+      "translation_model": "gpt-6-luna"
     },
     {
       "ai_notice_required": true,
@@ -148297,6 +148585,46 @@
     {
       "ai_notice_required": true,
       "direction": "ltr",
+      "html": "content/hin/articles/42605c52-4ee9-4342-bf2b-9dc35b62c5ac.html",
+      "html_sha256": "b8bfd65ae4c79945e14549fdd8bb37e5c664426f24b6f95db4921cfe682f7162",
+      "human_reviewed": false,
+      "id": "42605c52-4ee9-4342-bf2b-9dc35b62c5ac",
+      "images": [
+        {
+          "alt": "हरे-भरे ग्रामीण परिदृश्य में पुरानी पत्थर की दीवार",
+          "public_path": "/images/articles/42605c52-4ee9-4342-bf2b-9dc35b62c5ac-1.jpg"
+        },
+        {
+          "alt": "तालिका 1: टीकों से होने वाली जटिलताओं का वार्षिक औसत, 2008–2017 में VAERS में दर्ज मामले",
+          "public_path": "/images/articles/42605c52-4ee9-4342-bf2b-9dc35b62c5ac-2.jpg"
+        },
+        {
+          "alt": "तालिका 2: नियमित बचपन के टीकाकरण से रोकी गई अनुमानित बीमारियाँ, अस्पताल में भर्ती और मौतें",
+          "public_path": "/images/articles/42605c52-4ee9-4342-bf2b-9dc35b62c5ac-3.jpg"
+        },
+        {
+          "alt": "",
+          "public_path": "/images/articles/42605c52-4ee9-4342-bf2b-9dc35b62c5ac-4.png"
+        }
+      ],
+      "issue_id": "788c32b7-cf6d-5b87-a325-a8acfd2f6fc5",
+      "language": "hin",
+      "language_tag": "hi",
+      "metadata": "content/hin/articles/42605c52-4ee9-4342-bf2b-9dc35b62c5ac.json",
+      "metadata_sha256": "5e8e7c10f886929547a0fbc42b2c79c9224a94b4accea351c0a605860261effe",
+      "provider": "OpenAI",
+      "review_model": "gpt-6-luna",
+      "section": "डॉक्टर की ओर से एक बात",
+      "source_revision": "ccefc5a5c3d79409cc78319f94b5490718d30670",
+      "source_translation_key": "3c8bde06709b5ab9c12b466c479c6eb4eb1b760aba987245117e1e4dde1e5536",
+      "status": "ready",
+      "subtitle": "सुरक्षा की कीमत",
+      "title": "टीके—",
+      "translation_model": "gpt-6-luna"
+    },
+    {
+      "ai_notice_required": true,
+      "direction": "ltr",
       "html": "content/hin/articles/43153834-8298-4c82-b7f2-b003c96499da.html",
       "html_sha256": "3fdce73f52b938ce17171d2f4b0b6131fe9a0906e311195587a5baea613ad229",
       "human_reviewed": false,
@@ -163989,6 +164317,38 @@
       "subtitle": "Seri Pemuridan",
       "title": "Pemuridan — Jalan Penyembuhan",
       "translation_model": "gpt-6.1-sol"
+    },
+    {
+      "ai_notice_required": true,
+      "direction": "ltr",
+      "html": "content/ind/articles/27d98489-2986-4710-bc1e-590b9ad02133.html",
+      "html_sha256": "1c625b967e5a99f91c93dfecd66b3fafb38a9eb3f07cfc3a0f632d769dbb9bb2",
+      "human_reviewed": false,
+      "id": "27d98489-2986-4710-bc1e-590b9ad02133",
+      "images": [
+        {
+          "alt": "Sampul Cinta Itu Seperti Api: Pengakuan Seorang Tahanan Anabaptis karya Peter Riedemann",
+          "public_path": "/images/articles/27d98489-2986-4710-bc1e-590b9ad02133-1.png"
+        },
+        {
+          "alt": "Sampul Pengakuan Iman karya Peter Riedemann",
+          "public_path": "/images/articles/27d98489-2986-4710-bc1e-590b9ad02133-2.png"
+        }
+      ],
+      "issue_id": "741bac3b-c01c-483d-8837-db76602fbe4f",
+      "language": "ind",
+      "language_tag": "id",
+      "metadata": "content/ind/articles/27d98489-2986-4710-bc1e-590b9ad02133.json",
+      "metadata_sha256": "ede077f7c58f0015c193555df252ccee59aefe223faf5eac0cd26a8aa126b251",
+      "provider": "OpenAI",
+      "review_model": "gpt-6-luna",
+      "section": "Rak Buku",
+      "source_revision": "ccefc5a5c3d79409cc78319f94b5490718d30670",
+      "source_translation_key": "9fd869050c67fffd73acd87679e62c8312ac616d29be250ba873eabf300f05bc",
+      "status": "ready",
+      "subtitle": null,
+      "title": "Pengakuan-Pengakuan Peter Riedemann",
+      "translation_model": "gpt-6-luna"
     },
     {
       "ai_notice_required": true,
@@ -218377,6 +218737,38 @@
     {
       "ai_notice_required": true,
       "direction": "ltr",
+      "html": "content/nld/articles/27d98489-2986-4710-bc1e-590b9ad02133.html",
+      "html_sha256": "3355efa140cbd22ecb975bacf107152a010a226032dd46569133c34ab2923994",
+      "human_reviewed": false,
+      "id": "27d98489-2986-4710-bc1e-590b9ad02133",
+      "images": [
+        {
+          "alt": "Omslag van Liefde is als vuur: De geloofsbelijdenis van een anabaptistische gevangene door Peter Riedemann",
+          "public_path": "/images/articles/27d98489-2986-4710-bc1e-590b9ad02133-1.png"
+        },
+        {
+          "alt": "Omslag van Geloofsbelijdenis door Peter Riedemann",
+          "public_path": "/images/articles/27d98489-2986-4710-bc1e-590b9ad02133-2.png"
+        }
+      ],
+      "issue_id": "741bac3b-c01c-483d-8837-db76602fbe4f",
+      "language": "nld",
+      "language_tag": "nl",
+      "metadata": "content/nld/articles/27d98489-2986-4710-bc1e-590b9ad02133.json",
+      "metadata_sha256": "e161cc2c4c9e7da868de54b0c6ffe98bca6a66d73ec8a85b0d41b9cd97939b53",
+      "provider": "OpenAI",
+      "review_model": "gpt-6-luna",
+      "section": "De boekenplank",
+      "source_revision": "ccefc5a5c3d79409cc78319f94b5490718d30670",
+      "source_translation_key": "9fd869050c67fffd73acd87679e62c8312ac616d29be250ba873eabf300f05bc",
+      "status": "ready",
+      "subtitle": null,
+      "title": "De geloofsbelijdenissen van Peter Riedemann",
+      "translation_model": "gpt-6-luna"
+    },
+    {
+      "ai_notice_required": true,
+      "direction": "ltr",
       "html": "content/nld/articles/28cd0392-f481-4e7c-9674-fbeb3c49fdf1.html",
       "html_sha256": "a4fa586f25f058fe33944e5664cbd16c58bedaf3f4457caee12dbc32e4919cae",
       "human_reviewed": false,
@@ -236879,6 +237271,38 @@
     {
       "ai_notice_required": true,
       "direction": "ltr",
+      "html": "content/nob/articles/27d98489-2986-4710-bc1e-590b9ad02133.html",
+      "html_sha256": "c1c57ab9690c71b5b066cf5c346f26787b928cd901fa22e017ee7a2337a39313",
+      "human_reviewed": false,
+      "id": "27d98489-2986-4710-bc1e-590b9ad02133",
+      "images": [
+        {
+          "alt": "Omslaget til Kjærligheten er som ild: En anabaptistisk fanges trosbekjennelse av Peter Riedemann",
+          "public_path": "/images/articles/27d98489-2986-4710-bc1e-590b9ad02133-1.png"
+        },
+        {
+          "alt": "Omslaget til Trosbekjennelse av Peter Riedemann",
+          "public_path": "/images/articles/27d98489-2986-4710-bc1e-590b9ad02133-2.png"
+        }
+      ],
+      "issue_id": "741bac3b-c01c-483d-8837-db76602fbe4f",
+      "language": "nob",
+      "language_tag": "nb",
+      "metadata": "content/nob/articles/27d98489-2986-4710-bc1e-590b9ad02133.json",
+      "metadata_sha256": "95246f5b7fc6f7a8f9c989eff039a0a4ebaf45cde4a115f751664911f147a587",
+      "provider": "OpenAI",
+      "review_model": "gpt-6-luna",
+      "section": "Bokhyllen",
+      "source_revision": "ccefc5a5c3d79409cc78319f94b5490718d30670",
+      "source_translation_key": "9fd869050c67fffd73acd87679e62c8312ac616d29be250ba873eabf300f05bc",
+      "status": "ready",
+      "subtitle": null,
+      "title": "Peter Riedemanns trosbekjennelser",
+      "translation_model": "gpt-6-luna"
+    },
+    {
+      "ai_notice_required": true,
+      "direction": "ltr",
       "html": "content/nob/articles/28cd0392-f481-4e7c-9674-fbeb3c49fdf1.html",
       "html_sha256": "fab58f6ce8c00d76188b36843c736dbd674c1752788fd5530ca47751326aea3e",
       "human_reviewed": false,
@@ -255053,6 +255477,38 @@
       "subtitle": null,
       "title": "Aconselhamento cristão — é bíblico?",
       "translation_model": "gpt-6.1-sol"
+    },
+    {
+      "ai_notice_required": true,
+      "direction": "ltr",
+      "html": "content/por/articles/27d98489-2986-4710-bc1e-590b9ad02133.html",
+      "html_sha256": "6b01754b1d9fb0c7f73f00edc8a908c093f9e518c61a0ff62b8dedc3bbc50343",
+      "human_reviewed": false,
+      "id": "27d98489-2986-4710-bc1e-590b9ad02133",
+      "images": [
+        {
+          "alt": "Capa de O amor é como fogo: a confissão de um prisioneiro anabatista, de Peter Riedemann",
+          "public_path": "/images/articles/27d98489-2986-4710-bc1e-590b9ad02133-1.png"
+        },
+        {
+          "alt": "Capa de Confissão de fé, de Peter Riedemann",
+          "public_path": "/images/articles/27d98489-2986-4710-bc1e-590b9ad02133-2.png"
+        }
+      ],
+      "issue_id": "741bac3b-c01c-483d-8837-db76602fbe4f",
+      "language": "por",
+      "language_tag": "pt",
+      "metadata": "content/por/articles/27d98489-2986-4710-bc1e-590b9ad02133.json",
+      "metadata_sha256": "f1faffa784b4bcab7a13e55d207187c3c80b8395a4d8fc625edb48ba732d83cd",
+      "provider": "OpenAI",
+      "review_model": "gpt-6-luna",
+      "section": "A estante de livros",
+      "source_revision": "ccefc5a5c3d79409cc78319f94b5490718d30670",
+      "source_translation_key": "9fd869050c67fffd73acd87679e62c8312ac616d29be250ba873eabf300f05bc",
+      "status": "ready",
+      "subtitle": null,
+      "title": "As Confissões de Peter Riedemann",
+      "translation_model": "gpt-6-luna"
     },
     {
       "ai_notice_required": true,
@@ -273519,6 +273975,38 @@
     {
       "ai_notice_required": true,
       "direction": "ltr",
+      "html": "content/rus/articles/27d98489-2986-4710-bc1e-590b9ad02133.html",
+      "html_sha256": "b7f038004b722d6939c071c38867c820de9c1057d4ffcba9e9f536a2fe396e77",
+      "human_reviewed": false,
+      "id": "27d98489-2986-4710-bc1e-590b9ad02133",
+      "images": [
+        {
+          "alt": "Обложка книги «Любовь подобна огню: исповедание анабаптиста-заключённого» Петра Ридемана",
+          "public_path": "/images/articles/27d98489-2986-4710-bc1e-590b9ad02133-1.png"
+        },
+        {
+          "alt": "Обложка книги «Исповедание веры» Петра Ридемана",
+          "public_path": "/images/articles/27d98489-2986-4710-bc1e-590b9ad02133-2.png"
+        }
+      ],
+      "issue_id": "741bac3b-c01c-483d-8837-db76602fbe4f",
+      "language": "rus",
+      "language_tag": "ru",
+      "metadata": "content/rus/articles/27d98489-2986-4710-bc1e-590b9ad02133.json",
+      "metadata_sha256": "f68c2a987eb1acf145161b1a1af56116250c06a8b4d53005d62967d83a605ce0",
+      "provider": "OpenAI",
+      "review_model": "gpt-6-luna",
+      "section": "Книжная полка",
+      "source_revision": "ccefc5a5c3d79409cc78319f94b5490718d30670",
+      "source_translation_key": "9fd869050c67fffd73acd87679e62c8312ac616d29be250ba873eabf300f05bc",
+      "status": "ready",
+      "subtitle": null,
+      "title": "Исповедания Петра Ридемана",
+      "translation_model": "gpt-6-luna"
+    },
+    {
+      "ai_notice_required": true,
+      "direction": "ltr",
       "html": "content/rus/articles/28cd0392-f481-4e7c-9674-fbeb3c49fdf1.html",
       "html_sha256": "8c75c72ab7d6e3dae0afef458a22996ad74772d07cbc0d4038b2d1c4e3ae423d",
       "human_reviewed": false,
@@ -275389,6 +275877,46 @@
       "subtitle": null,
       "title": "Плачьте о себе",
       "translation_model": "gpt-6.1-sol"
+    },
+    {
+      "ai_notice_required": true,
+      "direction": "ltr",
+      "html": "content/rus/articles/42605c52-4ee9-4342-bf2b-9dc35b62c5ac.html",
+      "html_sha256": "2b732c578d8a012c3cf14a73826033b38b92295a3bd61db542f14088416a8c8e",
+      "human_reviewed": false,
+      "id": "42605c52-4ee9-4342-bf2b-9dc35b62c5ac",
+      "images": [
+        {
+          "alt": "Обветшалая каменная стена среди зелёных сельских пейзажей",
+          "public_path": "/images/articles/42605c52-4ee9-4342-bf2b-9dc35b62c5ac-1.jpg"
+        },
+        {
+          "alt": "Таблица 1. Среднее число осложнений после вакцинации за год; зарегистрированные в VAERS случаи за 2008–2017 годы",
+          "public_path": "/images/articles/42605c52-4ee9-4342-bf2b-9dc35b62c5ac-2.jpg"
+        },
+        {
+          "alt": "Таблица 2. Оценка числа заболеваний, госпитализаций и смертей, предотвращённых плановой иммунизацией детей",
+          "public_path": "/images/articles/42605c52-4ee9-4342-bf2b-9dc35b62c5ac-3.jpg"
+        },
+        {
+          "alt": "",
+          "public_path": "/images/articles/42605c52-4ee9-4342-bf2b-9dc35b62c5ac-4.png"
+        }
+      ],
+      "issue_id": "788c32b7-cf6d-5b87-a325-a8acfd2f6fc5",
+      "language": "rus",
+      "language_tag": "ru",
+      "metadata": "content/rus/articles/42605c52-4ee9-4342-bf2b-9dc35b62c5ac.json",
+      "metadata_sha256": "f92b7dc2ad972450140df6d538526f0830aa21d86d92d783406211686e5c8c48",
+      "provider": "OpenAI",
+      "review_model": "gpt-6-luna",
+      "section": "СЛОВО ВРАЧА",
+      "source_revision": "ccefc5a5c3d79409cc78319f94b5490718d30670",
+      "source_translation_key": "3c8bde06709b5ab9c12b466c479c6eb4eb1b760aba987245117e1e4dde1e5536",
+      "status": "ready",
+      "subtitle": "Цена безопасности",
+      "title": "Вакцины —",
+      "translation_model": "gpt-6-luna"
     },
     {
       "ai_notice_required": true,
@@ -291357,6 +291885,38 @@
     {
       "ai_notice_required": true,
       "direction": "ltr",
+      "html": "content/spa/articles/27d98489-2986-4710-bc1e-590b9ad02133.html",
+      "html_sha256": "0eaae27aabbabc4d111726bd41c381d767174f5ca43d153bcd7613ad12739ff8",
+      "human_reviewed": false,
+      "id": "27d98489-2986-4710-bc1e-590b9ad02133",
+      "images": [
+        {
+          "alt": "Portada de El amor es como el fuego: La confesión de un prisionero anabaptista, de Peter Riedemann",
+          "public_path": "/images/articles/27d98489-2986-4710-bc1e-590b9ad02133-1.png"
+        },
+        {
+          "alt": "Portada de Confesión de fe, de Peter Riedemann",
+          "public_path": "/images/articles/27d98489-2986-4710-bc1e-590b9ad02133-2.png"
+        }
+      ],
+      "issue_id": "741bac3b-c01c-483d-8837-db76602fbe4f",
+      "language": "spa",
+      "language_tag": "es",
+      "metadata": "content/spa/articles/27d98489-2986-4710-bc1e-590b9ad02133.json",
+      "metadata_sha256": "9bfb446f37ad6d59ab7311362ea54c4ff9868d02f1ac838d3135631446dba4ab",
+      "provider": "OpenAI",
+      "review_model": "gpt-6-luna",
+      "section": "La estantería de libros",
+      "source_revision": "ccefc5a5c3d79409cc78319f94b5490718d30670",
+      "source_translation_key": "9fd869050c67fffd73acd87679e62c8312ac616d29be250ba873eabf300f05bc",
+      "status": "ready",
+      "subtitle": null,
+      "title": "Las confesiones de Peter Riedemann",
+      "translation_model": "gpt-6-luna"
+    },
+    {
+      "ai_notice_required": true,
+      "direction": "ltr",
       "html": "content/spa/articles/28cd0392-f481-4e7c-9674-fbeb3c49fdf1.html",
       "html_sha256": "78139cfdb879dc6323f5ebf439d6089256a0f0fd6b4141b8bd2c6d9aaf69444f",
       "human_reviewed": false,
@@ -293391,6 +293951,46 @@
       "subtitle": null,
       "title": "Instalar un filtro del reino",
       "translation_model": "gpt-6.1-sol"
+    },
+    {
+      "ai_notice_required": true,
+      "direction": "ltr",
+      "html": "content/spa/articles/42605c52-4ee9-4342-bf2b-9dc35b62c5ac.html",
+      "html_sha256": "87c0d5652320b54b86c1217e8ef689e8a3c9f6ab50c5bd5cb8936f7d9af11a49",
+      "human_reviewed": false,
+      "id": "42605c52-4ee9-4342-bf2b-9dc35b62c5ac",
+      "images": [
+        {
+          "alt": "Un muro de piedra desgastado en un paisaje rural verde",
+          "public_path": "/images/articles/42605c52-4ee9-4342-bf2b-9dc35b62c5ac-1.jpg"
+        },
+        {
+          "alt": "Tabla 1: Complicaciones anuales promedio de las vacunas; casos notificados al VAERS entre 2008 y 2017",
+          "public_path": "/images/articles/42605c52-4ee9-4342-bf2b-9dc35b62c5ac-2.jpg"
+        },
+        {
+          "alt": "Tabla 2: Enfermedades, hospitalizaciones y muertes estimadas que se evitaron mediante la inmunización infantil de rutina",
+          "public_path": "/images/articles/42605c52-4ee9-4342-bf2b-9dc35b62c5ac-3.jpg"
+        },
+        {
+          "alt": "",
+          "public_path": "/images/articles/42605c52-4ee9-4342-bf2b-9dc35b62c5ac-4.png"
+        }
+      ],
+      "issue_id": "788c32b7-cf6d-5b87-a325-a8acfd2f6fc5",
+      "language": "spa",
+      "language_tag": "es",
+      "metadata": "content/spa/articles/42605c52-4ee9-4342-bf2b-9dc35b62c5ac.json",
+      "metadata_sha256": "000e291b90f43d9080715ff2c65c7b18ab9fd5915d3a94f0fa7134ec64fccea9",
+      "provider": "OpenAI",
+      "review_model": "gpt-6-luna",
+      "section": "UNA PALABRA DEL MÉDICO",
+      "source_revision": "ccefc5a5c3d79409cc78319f94b5490718d30670",
+      "source_translation_key": "3c8bde06709b5ab9c12b466c479c6eb4eb1b760aba987245117e1e4dde1e5536",
+      "status": "ready",
+      "subtitle": "El costo de la seguridad",
+      "title": "Vacunas—",
+      "translation_model": "gpt-6-luna"
     },
     {
       "ai_notice_required": true,
@@ -309974,6 +310574,38 @@
       "status": "ready",
       "subtitle": null,
       "title": "Mungu Anahitaji Akina Mama Wanaoomba",
+      "translation_model": "gpt-6-luna"
+    },
+    {
+      "ai_notice_required": true,
+      "direction": "ltr",
+      "html": "content/swa/articles/27d98489-2986-4710-bc1e-590b9ad02133.html",
+      "html_sha256": "7fa8aea039c623e0560211a0a7ba291e2e9c3e0e5d81e15d388993b0806df8a9",
+      "human_reviewed": false,
+      "id": "27d98489-2986-4710-bc1e-590b9ad02133",
+      "images": [
+        {
+          "alt": "Jalada la Upendo ni Kama Moto: Ungamo la Mfungwa Anabaptisti la Peter Riedemann",
+          "public_path": "/images/articles/27d98489-2986-4710-bc1e-590b9ad02133-1.png"
+        },
+        {
+          "alt": "Jalada la Ungamo la Imani la Peter Riedemann",
+          "public_path": "/images/articles/27d98489-2986-4710-bc1e-590b9ad02133-2.png"
+        }
+      ],
+      "issue_id": "741bac3b-c01c-483d-8837-db76602fbe4f",
+      "language": "swa",
+      "language_tag": "sw",
+      "metadata": "content/swa/articles/27d98489-2986-4710-bc1e-590b9ad02133.json",
+      "metadata_sha256": "052769a7514f4db425340a07fe155c7ecbc9be78dcfe1084cdef773d9c8765de",
+      "provider": "OpenAI",
+      "review_model": "gpt-6-luna",
+      "section": "Rafu ya Vitabu",
+      "source_revision": "ccefc5a5c3d79409cc78319f94b5490718d30670",
+      "source_translation_key": "9fd869050c67fffd73acd87679e62c8312ac616d29be250ba873eabf300f05bc",
+      "status": "ready",
+      "subtitle": null,
+      "title": "Maungamo ya Peter Riedemann",
       "translation_model": "gpt-6-luna"
     },
     {
@@ -326918,6 +327550,38 @@
       "subtitle": "Serien om lärjungaskap",
       "title": "Lärjungaskap – helandets väg",
       "translation_model": "gpt-6.1-sol"
+    },
+    {
+      "ai_notice_required": true,
+      "direction": "ltr",
+      "html": "content/swe/articles/27d98489-2986-4710-bc1e-590b9ad02133.html",
+      "html_sha256": "3adc212a987a1bf4a8d018f1b220e34102bb66c10fd5a4386cecc40b0c630cbf",
+      "human_reviewed": false,
+      "id": "27d98489-2986-4710-bc1e-590b9ad02133",
+      "images": [
+        {
+          "alt": "Omslag till Kärleken är som eld: En anabaptistisk fånges bekännelse av Peter Riedemann",
+          "public_path": "/images/articles/27d98489-2986-4710-bc1e-590b9ad02133-1.png"
+        },
+        {
+          "alt": "Omslag till Bekännelse av tron av Peter Riedemann",
+          "public_path": "/images/articles/27d98489-2986-4710-bc1e-590b9ad02133-2.png"
+        }
+      ],
+      "issue_id": "741bac3b-c01c-483d-8837-db76602fbe4f",
+      "language": "swe",
+      "language_tag": "sv",
+      "metadata": "content/swe/articles/27d98489-2986-4710-bc1e-590b9ad02133.json",
+      "metadata_sha256": "4342c3e248678225b3d932e3b97378f013e9b829e837b79642ddae83431d32a1",
+      "provider": "OpenAI",
+      "review_model": "gpt-6-luna",
+      "section": "Bokhyllan",
+      "source_revision": "ccefc5a5c3d79409cc78319f94b5490718d30670",
+      "source_translation_key": "9fd869050c67fffd73acd87679e62c8312ac616d29be250ba873eabf300f05bc",
+      "status": "ready",
+      "subtitle": null,
+      "title": "Peter Riedemanns trosbekännelser",
+      "translation_model": "gpt-6-luna"
     },
     {
       "ai_notice_required": true,
@@ -345345,6 +346009,38 @@
     {
       "ai_notice_required": true,
       "direction": "rtl",
+      "html": "content/urd/articles/27d98489-2986-4710-bc1e-590b9ad02133.html",
+      "html_sha256": "10c0c3992080c2d7273b006347fbe6c60a3f563bdec10c7d5db2a4e14d49b17a",
+      "human_reviewed": false,
+      "id": "27d98489-2986-4710-bc1e-590b9ad02133",
+      "images": [
+        {
+          "alt": "محبت آگ کی مانند ہے: انابپٹسٹ قیدی کا اعترافِ ایمان، پیٹر ریڈمان کی کتاب کا سرورق",
+          "public_path": "/images/articles/27d98489-2986-4710-bc1e-590b9ad02133-1.png"
+        },
+        {
+          "alt": "پیٹر ریڈمان کی کتاب اعترافِ ایمان کا سرورق",
+          "public_path": "/images/articles/27d98489-2986-4710-bc1e-590b9ad02133-2.png"
+        }
+      ],
+      "issue_id": "741bac3b-c01c-483d-8837-db76602fbe4f",
+      "language": "urd",
+      "language_tag": "ur",
+      "metadata": "content/urd/articles/27d98489-2986-4710-bc1e-590b9ad02133.json",
+      "metadata_sha256": "971553823a0a35e34cae17b5d9df51dd370d28e755f1b90703e6c00c954ce408",
+      "provider": "OpenAI",
+      "review_model": "gpt-6-luna",
+      "section": "کتابوں کا گوشہ",
+      "source_revision": "ccefc5a5c3d79409cc78319f94b5490718d30670",
+      "source_translation_key": "9fd869050c67fffd73acd87679e62c8312ac616d29be250ba873eabf300f05bc",
+      "status": "ready",
+      "subtitle": null,
+      "title": "پیٹر ریڈمان کے اعترافات",
+      "translation_model": "gpt-6-luna"
+    },
+    {
+      "ai_notice_required": true,
+      "direction": "rtl",
       "html": "content/urd/articles/28cd0392-f481-4e7c-9674-fbeb3c49fdf1.html",
       "html_sha256": "8c52d0c599e5d2188ee8668a0e8b344b7ff5e8779691d20e3a3b66fdbe32b4c1",
       "human_reviewed": false,
@@ -347182,6 +347878,46 @@
       "status": "ready",
       "subtitle": null,
       "title": "بادشاہی کا فلٹر نصب کرنا",
+      "translation_model": "gpt-6-luna"
+    },
+    {
+      "ai_notice_required": true,
+      "direction": "rtl",
+      "html": "content/urd/articles/42605c52-4ee9-4342-bf2b-9dc35b62c5ac.html",
+      "html_sha256": "60079ad85137547dc167f673ea1292088591ac58e52f4ca6dd1c1425617525d2",
+      "human_reviewed": false,
+      "id": "42605c52-4ee9-4342-bf2b-9dc35b62c5ac",
+      "images": [
+        {
+          "alt": "سرسبز دیہی منظر میں موسم سے گھسی ہوئی پتھر کی دیوار",
+          "public_path": "/images/articles/42605c52-4ee9-4342-bf2b-9dc35b62c5ac-1.jpg"
+        },
+        {
+          "alt": "جدول 1: ویکسین کی پیچیدگیوں کی سالانہ اوسط، 2008–2017 کے VAERS میں رپورٹ شدہ کیس",
+          "public_path": "/images/articles/42605c52-4ee9-4342-bf2b-9dc35b62c5ac-2.jpg"
+        },
+        {
+          "alt": "جدول 2: معمول کے بچپن کے حفاظتی ٹیکوں سے روکی گئی متوقع بیماریاں، ہسپتال میں داخلے اور اموات",
+          "public_path": "/images/articles/42605c52-4ee9-4342-bf2b-9dc35b62c5ac-3.jpg"
+        },
+        {
+          "alt": "",
+          "public_path": "/images/articles/42605c52-4ee9-4342-bf2b-9dc35b62c5ac-4.png"
+        }
+      ],
+      "issue_id": "788c32b7-cf6d-5b87-a325-a8acfd2f6fc5",
+      "language": "urd",
+      "language_tag": "ur",
+      "metadata": "content/urd/articles/42605c52-4ee9-4342-bf2b-9dc35b62c5ac.json",
+      "metadata_sha256": "d833d4eabc60158397b3fc33e6f7d7fb42a2065564307d32d0367af65c3f948c",
+      "provider": "OpenAI",
+      "review_model": "gpt-6-luna",
+      "section": "ڈاکٹر کی بات",
+      "source_revision": "ccefc5a5c3d79409cc78319f94b5490718d30670",
+      "source_translation_key": "3c8bde06709b5ab9c12b466c479c6eb4eb1b760aba987245117e1e4dde1e5536",
+      "status": "ready",
+      "subtitle": "تحفظ کی قیمت",
+      "title": "ویکسینیں—",
       "translation_model": "gpt-6-luna"
     },
     {

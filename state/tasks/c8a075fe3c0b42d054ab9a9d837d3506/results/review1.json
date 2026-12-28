@@ -1,0 +1,38 @@
+{
+  "provenance": {
+    "model": "gpt-6-luna",
+    "request_id": "f202aed2-74c1-445f-852f-ba2d3e65be07",
+    "response_id": "chatcmpl-F0C4rZrkJhT5e9zahG3NMhrLYaqJb",
+    "usage": {
+      "completion_tokens": 922,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 653,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 20617,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 19514,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 21539
+    }
+  },
+  "received_at": "2026-12-28T21:11:51+00:00",
+  "result": {
+    "findings": [
+      {
+        "location": "Article body: paragraphs beginning “Many modern epidemics…” and “The largest outbreak…”; also paragraphs beginning “The fact is that…” and “That’s a lot of numbers”; editor’s note, paragraph beginning “Finally, lest…”",
+        "severity": "major",
+        "source_quote": "“Many modern epidemics have started in plain communities”; “a missionary from a plain church”; “many plain people”; “numerous plain people”; “a community of less than one million plain people”",
+        "suggested_fix": "Use a consistent Swedish rendering that preserves the specific cultural meaning of “plain” in context, rather than generalizing it to conservative religious communities—for example, “amish- och mennonitmiljöer” where those communities are meant, or a concise explanatory rendering such as “traditionella amish- och mennonitmiljöer.” Apply this to each listed occurrence.",
+        "translation_quote": "“konservativa religiösa samhällen”; “en konservativ kyrka”; “konservativa religiösa människor”; “konservativa religiösa människor”; “konservativa religiösa invånare”"
+      }
+    ],
+    "findings_complete": true,
+    "passed": false,
+    "score": 92
+  }
+}

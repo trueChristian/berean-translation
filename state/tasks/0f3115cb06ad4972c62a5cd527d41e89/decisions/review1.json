@@ -1,0 +1,14 @@
+{
+  "findings": [
+    {
+      "location": "본문: ‘현대의 많은 전염병’ 문단, ‘미국에서 수십 년 만에 가장 큰 홍역 발생’ 문단, ‘의료계를’ 문단, 줄기세포 문단; 편집자 주: 첫 문단",
+      "severity": "major",
+      "source_quote": "“Many modern epidemics have started in plain communities”; “a missionary from a plain church”; “many plain people look at the medical community”; “acceptance among plain people”; “less than one million plain people”",
+      "suggested_fix": "‘일반 공동체/일반 교회’ 또는 ‘일반 공동체 사람들’로 옮긴 곳은 문맥상 아미시·메노나이트 등 보수적 재세례파의 ‘평민파 공동체/교회/사람들’을 가리키도록 고쳐, 해당 공동체의 정체성을 살려 주세요.",
+      "translation_quote": "“현대의 많은 전염병은 집단 면역이 약한 일반 공동체에서 시작되었습니다”; “일반 교회의 선교사”; “일반 공동체의 많은 사람이 의료계를”; “일반 공동체 사람들 사이에서는”; “백만 명이 안 되는 비교적 작은 규모의 일반 공동체”"
+    }
+  ],
+  "outcome": "quality_rejection",
+  "reason": null,
+  "stage": "review1"
+}

@@ -1,0 +1,32 @@
+{
+  "received_at": "2026-12-28T21:11:51+00:00",
+  "response": {
+    "content": "{\"findings\":[{\"location\":\"HTML, section “La salvación, explicada con claridad,” second quotation\",\"severity\":\"minor\",\"source_quote\":\"Therefore, when God starts to speak in us, something must begin to die.\",\"suggested_fix\":\"Therefore, cuando Dios empieza a hablar en nosotros, algo debe comenzar a morir.\",\"translation_quote\":\"Por tanto, cuando Dios empieza a hablarnos, algo debe comenzar a morir.\"}],\"findings_complete\":true,\"passed\":true,\"score\":98}",
+    "content_bytes": 456,
+    "content_evidence_truncated": false,
+    "content_sha256": "1862590bbc771b937d2eed949d330f8e9abbd73b3de4f0a7a077b57b29acc8a6",
+    "finish_reason": "stop",
+    "model": "gpt-6-luna",
+    "outcome": "structured_response",
+    "provider_failure": null,
+    "usage": {
+      "completion_tokens": 947,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 828,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 11150,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 10047,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 12097
+    }
+  },
+  "review_attempts": 1,
+  "stage": "review1",
+  "translation_attempts": 1
+}

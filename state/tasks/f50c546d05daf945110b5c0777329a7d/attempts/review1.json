@@ -1,0 +1,32 @@
+{
+  "received_at": "2026-12-28T21:11:52+00:00",
+  "response": {
+    "content": "{\"findings\":[{\"location\":\"Paragraph beginning «بدأ أكبر تفشٍ للحصبة»\",\"severity\":\"minor\",\"source_quote\":\"a missionary from a plain church\",\"suggested_fix\":\"استبدل «من كنيسة أميش تقليدية» بـ«من كنيسة من جماعة تقليدية» أو «من كنيسة من طائفة تقليدية»، من دون تخصيصها بالأميش.\",\"translation_quote\":\"مبشر من كنيسة أميش تقليدية\"}],\"findings_complete\":true,\"passed\":true,\"score\":97}",
+    "content_bytes": 512,
+    "content_evidence_truncated": false,
+    "content_sha256": "e08f4062ccb329e2617fdd49114f41c7fac130b77743f62ae435a80476eb0ca9",
+    "finish_reason": "stop",
+    "model": "gpt-6-luna",
+    "outcome": "structured_response",
+    "provider_failure": null,
+    "usage": {
+      "completion_tokens": 1074,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 937,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 20009,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 18906,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 21083
+    }
+  },
+  "review_attempts": 1,
+  "stage": "review1",
+  "translation_attempts": 1
+}

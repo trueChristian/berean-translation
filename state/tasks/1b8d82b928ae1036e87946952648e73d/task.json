@@ -5,7 +5,6 @@
   "autonomous_recovery": false,
   "base_html_sha256": null,
   "base_metadata_sha256": null,
-  "batch": "ccef3362ed0e466ca4efc4a9b3e72e17",
   "campaign": "auto-7543b3af4336c8716c67eb684552e639087da78e71f38251ce74d50a05745209",
   "created_at": "2026-12-04T12:20:47+00:00",
   "events": [
@@ -28,10 +27,45 @@
         },
         "total_tokens": 19385
       }
+    },
+    {
+      "model": "gpt-6-luna",
+      "stage": "review1",
+      "usage": {
+        "completion_tokens": 1130,
+        "completion_tokens_details": {
+          "accepted_prediction_tokens": 0,
+          "audio_tokens": 0,
+          "reasoning_tokens": 884,
+          "rejected_prediction_tokens": 0
+        },
+        "prompt_tokens": 19739,
+        "prompt_tokens_details": {
+          "audio_tokens": 0,
+          "cache_write_tokens": 18636,
+          "cached_tokens": 1100
+        },
+        "total_tokens": 20869
+      }
     }
   ],
   "failure_kind": "structured_response",
-  "findings": [],
+  "findings": [
+    {
+      "location": "Paragraaf over statistieken en medische medewerkers",
+      "severity": "major",
+      "source_quote": "“if the speaker thinks the audience isn’t smart enough to figure it out, he will use inflated numbers”",
+      "suggested_fix": "Vervang door: “of wanneer de spreker denkt dat het publiek niet slim genoeg is om het te doorzien”",
+      "translation_quote": "“wanneer de spreker denkt dat het publiek slim genoeg is om het niet te doorzien”"
+    },
+    {
+      "location": "Noot van de redactie, citaat over de mazelenuitbraak in Europa",
+      "severity": "major",
+      "source_quote": "“cases have hit a record high, with more than Europe’s annual total during the past five years”",
+      "suggested_fix": "Vervang het deel vanaf “met” door: “met meer gevallen dan het jaarlijkse Europese totaal van de afgelopen vijf jaar”",
+      "translation_quote": "“de gevallen een recordhoogte bereikt: er zijn in de afgelopen vijf jaar meer gevallen geweest dan het jaarlijkse totaal van Europa”"
+    }
+  ],
   "id": "1b8d82b928ae1036e87946952648e73d",
   "issue_id": "788c32b7-cf6d-5b87-a325-a8acfd2f6fc5",
   "language": "nld",
@@ -120,11 +154,13 @@
     }
   },
   "protected": false,
+  "quality_score": 91,
   "rejection_reason": "Audit the full candidate against the authoritative English and substantiate each finding",
   "review_attempts": 1,
   "review_model": "gpt-6-luna",
+  "review_model_actual": "gpt-6-luna",
   "source_snapshot": "state/sources/dd24f93f8b111dc70f7745e1987561abeea67228cd6e2b8b95ab7f871ac2f5cf.json",
-  "stage": "review1",
+  "stage": "correct",
   "stage_budget": {
     "initial_stage": "translate",
     "max_candidate_bytes": 120000,
@@ -138,7 +174,7 @@
     "total_reserved_usd": 0.135658,
     "version": 1
   },
-  "status": "in_batch",
+  "status": "queued",
   "translation_attempts": 1,
   "translation_key": "3c8bde06709b5ab9c12b466c479c6eb4eb1b760aba987245117e1e4dde1e5536",
   "translation_model_actual": "gpt-6-luna"

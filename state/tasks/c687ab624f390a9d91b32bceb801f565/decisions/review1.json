@@ -1,0 +1,14 @@
+{
+  "findings": [
+    {
+      "location": "HTML: paragraphs beginning “Many modern epidemics…” and “The fact is that for many…”; editor’s note, paragraphs beginning “Dit lyk of ’n paar…” and “Ons moedig elkeen…”; paragraph beginning “Dit lyk of daar onder eenvoudige mense…”",
+      "severity": "major",
+      "source_quote": "“plain communities”; “plain people”; “a plain church” — in context, referring to culturally identifiable Anabaptist communities, not communities or people described as simple.",
+      "suggested_fix": "Replace the recurring renderings “eenvoudige gemeenskappe/mense/kerk” with context-appropriate wording such as “tradisionele Anabaptistiese gemeenskappe/mense/kerk”; for the church reference, “’n tradisionele Anabaptistiese kerk”.",
+      "translation_quote": "“eenvoudige gemeenskappe”; “eenvoudige mense”; “’n eenvoudige kerk”"
+    }
+  ],
+  "outcome": "quality_rejection",
+  "reason": null,
+  "stage": "review1"
+}

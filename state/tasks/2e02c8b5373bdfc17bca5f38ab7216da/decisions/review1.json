@@ -1,0 +1,14 @@
+{
+  "findings": [
+    {
+      "location": "HTML paragraphs beginning «Her er ett siste begrep …», «Det største meslingutbruddet …», «Faktum er at …», «Dette bringer meg …», and «En dag bør forskere …»",
+      "severity": "major",
+      "source_quote": "The source refers to “plain communities,” a “missionary from a plain church,” “plain people,” and a community of “less than one million plain people.”",
+      "suggested_fix": "Use a consistent, broader Norwegian rendering such as «konservative, tradisjonelle kristne miljøer» / «folk i slike miljøer» rather than identifying these groups specifically as Mennonite and Amish.",
+      "translation_quote": "The translation identifies these as «mennonittiske og amish-samfunn», a «mennonittisk kirke», «mennonitter og amish-folk», and «mennonitter og amish-folk»."
+    }
+  ],
+  "outcome": "quality_rejection",
+  "reason": null,
+  "stage": "review1"
+}

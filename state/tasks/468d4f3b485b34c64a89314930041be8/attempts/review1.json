@@ -1,0 +1,32 @@
+{
+  "received_at": "2026-12-28T21:11:51+00:00",
+  "response": {
+    "content": "{\"findings\":[{\"location\":\"Article body: quotation of Nehemiah 4:17\",\"severity\":\"minor\",\"source_quote\":\"“they that bare burdens, with those that laded”\",\"suggested_fix\":\"Distinga quem transportava as cargas de quem as carregava: por exemplo, “os que transportavam as cargas e os que as carregavam”.\",\"translation_quote\":\"“os que carregavam os fardos, bem como os que os carregavam”\"},{\"location\":\"Article body: paragraph beginning “O maior surto de sarampo”; paragraph beginning “O fato é que, para muitas vacinas infantis”; paragraph beginning “Parece haver maior aceitação”; editor’s note, paragraphs 1 and 4\",\"severity\":\"major\",\"source_quote\":\"“plain church”; “plain people”; “plain communities”\",\"suggested_fix\":\"Use uma expressão que identifique especificamente as comunidades religiosas de vestimenta simples mencionadas no original, em vez de “comunidades tradicionais” (por exemplo, “comunidades amish e menonitas de vestimenta simples”, conforme o contexto).\",\"translation_quote\":\"“igreja tradicional”; “pessoas de comunidades tradicionais”; “comunidades tradicionais”\"}],\"findings_complete\":true,\"passed\":false,\"score\":92}",
+    "content_bytes": 1193,
+    "content_evidence_truncated": false,
+    "content_sha256": "c8878575357aa779223f9a1e5c1dc50f066b06f7410f59e42ebf0f7371a3cab1",
+    "finish_reason": "stop",
+    "model": "gpt-6-luna",
+    "outcome": "structured_response",
+    "provider_failure": null,
+    "usage": {
+      "completion_tokens": 1237,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 956,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 19601,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 18498,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 20838
+    }
+  },
+  "review_attempts": 1,
+  "stage": "review1",
+  "translation_attempts": 1
+}

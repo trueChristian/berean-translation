@@ -1,0 +1,14 @@
+{
+  "findings": [
+    {
+      "location": "Article body: paragraph beginning “Many modern epidemics”; also paragraph beginning “The fact is that for many”; editor’s note, paragraph beginning “We encourage each one”",
+      "severity": "minor",
+      "source_quote": "“plain communities”; “plain people”",
+      "suggested_fix": "Replace “सादगीपूर्ण समुदाय/लोग” in these locations with a contextually clear term such as “पारंपरिक अमीश और मेनोनाइट समुदाय/लोग” where supported by the surrounding reference to those groups.",
+      "translation_quote": "“सादगीपूर्ण समुदायों”; “सादगीपूर्ण लोग”"
+    }
+  ],
+  "outcome": "quality_pass",
+  "reason": null,
+  "stage": "review1"
+}

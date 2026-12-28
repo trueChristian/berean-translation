@@ -1,0 +1,14 @@
+{
+  "findings": [
+    {
+      "location": "Paragraph beginning «بدأ أكبر تفشٍ للحصبة»",
+      "severity": "minor",
+      "source_quote": "a missionary from a plain church",
+      "suggested_fix": "استبدل «من كنيسة أميش تقليدية» بـ«من كنيسة من جماعة تقليدية» أو «من كنيسة من طائفة تقليدية»، من دون تخصيصها بالأميش.",
+      "translation_quote": "مبشر من كنيسة أميش تقليدية"
+    }
+  ],
+  "outcome": "quality_pass",
+  "reason": null,
+  "stage": "review1"
+}

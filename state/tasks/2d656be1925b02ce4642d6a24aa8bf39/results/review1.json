@@ -1,0 +1,38 @@
+{
+  "provenance": {
+    "model": "gpt-6-luna",
+    "request_id": "9479c3ea-9e23-46df-b12d-de2fdadb483e",
+    "response_id": "chatcmpl-F0C4w62RPwVIctYy0ACbzipWMeBRT",
+    "usage": {
+      "completion_tokens": 1060,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 939,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 21661,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 20558,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 22721
+    }
+  },
+  "received_at": "2026-12-28T21:11:51+00:00",
+  "result": {
+    "findings": [
+      {
+        "location": "Paragraph beginning “Notice that some vaccines are ‘better’”",
+        "severity": "minor",
+        "source_quote": "Varicella (Chicken Pox)",
+        "suggested_fix": "Replace “چیچک” with “چکن پاکس” (or the conventional Urdu name “لاکڑا کاکڑا”), retaining “ویریسیلا”.",
+        "translation_quote": "ویریسیلا (چیچک)"
+      }
+    ],
+    "findings_complete": true,
+    "passed": true,
+    "score": 99
+  }
+}

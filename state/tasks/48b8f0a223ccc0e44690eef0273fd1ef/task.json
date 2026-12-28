@@ -5,7 +5,6 @@
   "autonomous_recovery": false,
   "base_html_sha256": null,
   "base_metadata_sha256": null,
-  "batch": "ccef3362ed0e466ca4efc4a9b3e72e17",
   "campaign": "auto-7543b3af4336c8716c67eb684552e639087da78e71f38251ce74d50a05745209",
   "created_at": "2026-12-04T12:20:47+00:00",
   "events": [
@@ -28,10 +27,38 @@
         },
         "total_tokens": 20127
       }
+    },
+    {
+      "model": "gpt-6-luna",
+      "stage": "review1",
+      "usage": {
+        "completion_tokens": 1061,
+        "completion_tokens_details": {
+          "accepted_prediction_tokens": 0,
+          "audio_tokens": 0,
+          "reasoning_tokens": 860,
+          "rejected_prediction_tokens": 0
+        },
+        "prompt_tokens": 20481,
+        "prompt_tokens_details": {
+          "audio_tokens": 0,
+          "cache_write_tokens": 19378,
+          "cached_tokens": 1100
+        },
+        "total_tokens": 21542
+      }
     }
   ],
   "failure_kind": "structured_response",
-  "findings": [],
+  "findings": [
+    {
+      "location": "HTML, paragraph beginning « Voici un dernier concept… »; also paragraphs beginning « La plus grande flambée… », « En réalité, pour de nombreux vaccins infantiles… » and « Voilà beaucoup de chiffres… »",
+      "severity": "major",
+      "source_quote": "“plain communities”; “a missionary from a plain church”; “plain people”",
+      "suggested_fix": "Remplacer les formulations qui identifient ces groupes comme anabaptistes par une traduction plus proche du texte, par exemple « communautés traditionalistes » et « Église traditionaliste », sans ajouter d’appartenance confessionnelle que la source ne précise pas.",
+      "translation_quote": "« communautés anabaptistes traditionnelles » ; « une Église anabaptiste traditionnelle » ; « personnes des communautés anabaptistes traditionnelles »"
+    }
+  ],
   "id": "48b8f0a223ccc0e44690eef0273fd1ef",
   "issue_id": "788c32b7-cf6d-5b87-a325-a8acfd2f6fc5",
   "language": "fra",
@@ -120,11 +147,13 @@
     }
   },
   "protected": false,
+  "quality_score": 93,
   "rejection_reason": "Audit the full candidate against the authoritative English and substantiate each finding",
   "review_attempts": 1,
   "review_model": "gpt-6-luna",
+  "review_model_actual": "gpt-6-luna",
   "source_snapshot": "state/sources/dd24f93f8b111dc70f7745e1987561abeea67228cd6e2b8b95ab7f871ac2f5cf.json",
-  "stage": "review1",
+  "stage": "correct",
   "stage_budget": {
     "initial_stage": "translate",
     "max_candidate_bytes": 120000,
@@ -138,7 +167,7 @@
     "total_reserved_usd": 0.135667,
     "version": 1
   },
-  "status": "in_batch",
+  "status": "queued",
   "translation_attempts": 1,
   "translation_key": "3c8bde06709b5ab9c12b466c479c6eb4eb1b760aba987245117e1e4dde1e5536",
   "translation_model_actual": "gpt-6-luna"

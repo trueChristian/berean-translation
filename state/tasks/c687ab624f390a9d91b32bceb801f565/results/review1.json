@@ -1,0 +1,38 @@
+{
+  "provenance": {
+    "model": "gpt-6-luna",
+    "request_id": "6f8bc336-288f-419f-aad8-83833f825f80",
+    "response_id": "chatcmpl-F0C51zw1c1knD6F7BGzaLGtIFFVZt",
+    "usage": {
+      "completion_tokens": 988,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 762,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 21314,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 20211,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 22302
+    }
+  },
+  "received_at": "2026-12-28T21:11:51+00:00",
+  "result": {
+    "findings": [
+      {
+        "location": "HTML: paragraphs beginning “Many modern epidemics…” and “The fact is that for many…”; editor’s note, paragraphs beginning “Dit lyk of ’n paar…” and “Ons moedig elkeen…”; paragraph beginning “Dit lyk of daar onder eenvoudige mense…”",
+        "severity": "major",
+        "source_quote": "“plain communities”; “plain people”; “a plain church” — in context, referring to culturally identifiable Anabaptist communities, not communities or people described as simple.",
+        "suggested_fix": "Replace the recurring renderings “eenvoudige gemeenskappe/mense/kerk” with context-appropriate wording such as “tradisionele Anabaptistiese gemeenskappe/mense/kerk”; for the church reference, “’n tradisionele Anabaptistiese kerk”.",
+        "translation_quote": "“eenvoudige gemeenskappe”; “eenvoudige mense”; “’n eenvoudige kerk”"
+      }
+    ],
+    "findings_complete": true,
+    "passed": false,
+    "score": 93
+  }
+}
