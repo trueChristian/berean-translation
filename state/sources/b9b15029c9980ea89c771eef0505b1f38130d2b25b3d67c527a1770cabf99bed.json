@@ -1,0 +1,199 @@
+{
+  "article": {
+    "byline": {
+      "authors": [
+        {
+          "location": "Hillsboro, Wisconsin",
+          "name": "Clint Wolf"
+        }
+      ],
+      "raw": "Clint Wolf\nHillsboro, Wisconsin"
+    },
+    "categories": {
+      "additional": [],
+      "primary": "85b345ae-ce23-56a2-9249-2cfa79293657"
+    },
+    "id": "99fec5f4-ea85-41bf-88b3-505e8e15525a",
+    "images": [
+      {
+        "alt": "Two hands clasped against a softly blurred background.",
+        "caption": null,
+        "credit": "© Brimming Focus Photography",
+        "public_path": "/images/articles/99fec5f4-ea85-41bf-88b3-505e8e15525a-1.jpg",
+        "repository_path": "public/images/articles/99fec5f4-ea85-41bf-88b3-505e8e15525a-1.jpg",
+        "rights_note": "The masthead credits the photograph by page. No separate licence is stated. PDF page 10 has one flattened sRGB scan (object 48) and invisible text, with no recoverable separate artwork or overlay. The crop between the youth section label and the title retains the clasped hands and excludes both lines of type. Its soft background is retained.",
+        "role": "opening photograph",
+        "sequence": 1,
+        "source_page": 10,
+        "transformation": {
+          "color_encoding": "sRGB",
+          "crop_pixels": [
+            16,
+            176,
+            2692,
+            923
+          ],
+          "flip": null,
+          "jpeg_encoding": "Baseline RGB JPEG with the original sRGB ICC profile (object 11) and 300 dpi JFIF density.",
+          "method": "Crop at native scan coordinates, then apply vertical Lanczos resampling to match the PDF placement. Width and orientation are unchanged.",
+          "output_dimensions": [
+            2676,
+            732
+          ],
+          "placed_page_dimensions_points": [
+            612,
+            792
+          ],
+          "rotation_degrees": 0,
+          "source_dimensions": [
+            2700,
+            3565
+          ],
+          "source_object": 48,
+          "vertical_scale_to_pdf_placement": 0.9801171520501609
+        },
+        "verification": {
+          "browser_compatible_renderer": "Skia Canvas (@napi-rs/canvas)",
+          "color_space": "sRGB",
+          "complete_decode": "passed_without_warnings",
+          "complete_decoders": [
+            "Pillow",
+            "FFmpeg"
+          ],
+          "container": "baseline JPEG with nonzero density and EOI at EOF",
+          "overlay_audit": "verified_by_ai",
+          "visual_against_pdf": "verified_by_ai"
+        }
+      },
+      {
+        "alt": "A man and woman seen from behind, looking across a field.",
+        "caption": null,
+        "credit": "© Moment to Memory",
+        "public_path": "/images/articles/99fec5f4-ea85-41bf-88b3-505e8e15525a-2.jpg",
+        "repository_path": "public/images/articles/99fec5f4-ea85-41bf-88b3-505e8e15525a-2.jpg",
+        "rights_note": "The masthead credits the photograph by page. No separate licence is stated. PDF page 12 has one flattened sRGB scan (object 56) and invisible text, with no recoverable separate artwork or overlay. The crop avoids the adjacent columns and footer. The pale transition at the right is baked into the photograph.",
+        "role": "article photograph",
+        "sequence": 2,
+        "source_page": 12,
+        "transformation": {
+          "color_encoding": "sRGB",
+          "crop_pixels": [
+            16,
+            1584,
+            1184,
+            2980
+          ],
+          "flip": null,
+          "jpeg_encoding": "Baseline RGB JPEG with the original sRGB ICC profile (object 11) and 300 dpi JFIF density.",
+          "method": "Crop at native scan coordinates, then apply vertical Lanczos resampling to match the PDF placement. Width and orientation are unchanged.",
+          "output_dimensions": [
+            1168,
+            1359
+          ],
+          "placed_page_dimensions_points": [
+            612,
+            792
+          ],
+          "rotation_degrees": 0,
+          "source_dimensions": [
+            2416,
+            3212
+          ],
+          "source_object": 56,
+          "vertical_scale_to_pdf_placement": 0.9734085414987913
+        },
+        "verification": {
+          "browser_compatible_renderer": "Skia Canvas (@napi-rs/canvas)",
+          "color_space": "sRGB",
+          "complete_decode": "passed_without_warnings",
+          "complete_decoders": [
+            "Pillow",
+            "FFmpeg"
+          ],
+          "container": "baseline JPEG with nonzero density and EOI at EOF",
+          "overlay_audit": "verified_by_ai",
+          "visual_against_pdf": "verified_by_ai"
+        }
+      },
+      {
+        "alt": "A white flower with pink veins beside a drooping bud.",
+        "caption": null,
+        "credit": "© Nathan Leinbach",
+        "public_path": "/images/articles/99fec5f4-ea85-41bf-88b3-505e8e15525a-3.jpg",
+        "repository_path": "public/images/articles/99fec5f4-ea85-41bf-88b3-505e8e15525a-3.jpg",
+        "rights_note": "The masthead credits the photograph by page. No separate licence is stated. PDF page 13 has one flattened sRGB scan (object 60) and invisible text, with no recoverable separate artwork or overlay. The crop below the closing text preserves the bloom and bud. The light upper transition is part of the only raster.",
+        "role": "closing photograph",
+        "sequence": 3,
+        "source_page": 13,
+        "transformation": {
+          "color_encoding": "sRGB",
+          "crop_pixels": [
+            128,
+            1216,
+            2564,
+            3354
+          ],
+          "flip": null,
+          "jpeg_encoding": "Baseline RGB JPEG with the original sRGB ICC profile (object 11) and 300 dpi JFIF density.",
+          "method": "Crop at native scan coordinates, then apply vertical Lanczos resampling to match the PDF placement. Width and orientation are unchanged.",
+          "output_dimensions": [
+            2436,
+            2108
+          ],
+          "placed_page_dimensions_points": [
+            612,
+            792
+          ],
+          "rotation_degrees": 0,
+          "source_dimensions": [
+            2564,
+            3365
+          ],
+          "source_object": 60,
+          "vertical_scale_to_pdf_placement": 0.9860676514290709
+        },
+        "verification": {
+          "browser_compatible_renderer": "Skia Canvas (@napi-rs/canvas)",
+          "color_space": "sRGB",
+          "complete_decode": "passed_without_warnings",
+          "complete_decoders": [
+            "Pillow",
+            "FFmpeg"
+          ],
+          "container": "baseline JPEG with nonzero density and EOI at EOF",
+          "overlay_audit": "verified_by_ai",
+          "visual_against_pdf": "verified_by_ai"
+        }
+      }
+    ],
+    "issue_id": "e9f346ca-e231-4991-904f-77f028c7dd70",
+    "rights": {
+      "article_specific_permission_notice_detected": false,
+      "status": "eligible"
+    },
+    "section": "INSPIRATIONS FOR YOUTH",
+    "sequence": 4,
+    "series": null,
+    "source_pages": {
+      "end": 13,
+      "start": 10
+    },
+    "subtitle": "A Biblical and Physiological Rationale for Hands-Off Courtship",
+    "title": "God’s Design for Touch",
+    "topics": [
+      "efe9fa60-497a-580c-9aa2-c1aac7027cdf",
+      "f9835ab9-889a-5558-8ebe-d601e3b4cbcc"
+    ]
+  },
+  "fingerprints": {
+    "html_sha256": "cf574e4f076f96346f550f93af75ccd4c50d146706d95f940044d38bc2c0f175",
+    "metadata_sha256": "59fbddd7caa12bb19d73639044f5b1a1417e1e88d522f17eec8b95e369b907cd",
+    "structure_sha256": "abf5d2d1fffea04f0d177a8b350992304339d224a70058b9c8a418f61c2fa8da",
+    "text_sha256": "aa4d1de7162cdda07c68e2d9e7a19dcef7447eac83d52b690531e1e5d06ee899",
+    "translation_metadata_sha256": "77bf3a582b48b68cb06051705d5e770645d6a0eb45cd036963adfb891f1d1733"
+  },
+  "html": "<article data-article-id=\"99fec5f4-ea85-41bf-88b3-505e8e15525a\">\n  <figure><img src=\"/images/articles/99fec5f4-ea85-41bf-88b3-505e8e15525a-1.jpg\" alt=\"Two hands clasped against a softly blurred background.\"></figure>\n  <p><em>Originally delivered as a sermon. The following article is a transcript of a sermon preached by Clint Wolf</em></p>\n  <p class=\"drop-cap\">The title of this message is God’s Design for Touch: A Biblical and Physiological Rationale for Hands-Off Courtship. I want to take time this morning to carefully teach on this subject, because it is both deeply biblical and profoundly practical.</p>\n  <p>When we talk about physiology, we are talking about the body. God created us as whole beings. We are not only spiritual beings, emotional beings, or intellectual beings—we are also physical beings. Scripture recognizes this reality, and so must we. Rationale simply means there is logic, reason, and defense behind a teaching. What I want to present today is the rationale—biblical and physiological—for hands-off courtship.</p>\n  <p>Many of you are young and did not grow up during the height of the homeschool and purity movements of the late 1980’s through the 1990’s and early 2000’s. During that era, home school seminars and others promoted hands off courtships. Men like Denny Kenaston and Mose Stoltzfus preached to congregations and clearly taught these principles. When teaching continues, practices are preserved. When teaching stops, those same practices slowly erode.</p>\n  <p>It is always easier to teach truth before it slips away than to try to restore it after it has already deteriorated. In some churches today, this teaching is already being lost. That is why it is important to address it now, clearly and carefully.</p>\n  <h2>The Importance of Objectivity</h2>\n  <p>There is a key word I want you to hear repeatedly this morning: objectivity. Objectivity means being connected to facts and truth rather than emotions. It means thinking clearly, logically, and honestly about reality as it truly is.</p>\n  <p>The central thesis of this sermon is this: hands-on interaction destroys objectivity. In courtship, objectivity is essential. A courtship is a season of discernment. You are asking serious questions: Is this the person I should marry? Can I walk through life with this person faithfully and joyfully?</p>\n  <p>Recently, I spent time with a man seeking help for his marriage. As I listened to his story, it became clear that there was very little compatibility between him and his wife. While it is often said that the person you marry is the right one for you, the reality is that some people should never have married in the first place.</p>\n  <p>As I listened, I was honestly shocked at how incompatible they were. I finally asked him what their courtship had been like. They grew up in a plain church, and although there was no outright fornication, there was a great deal of emotional bonding and physical closeness very early on. That early bonding created an environment in which they could not think objectively.</p>\n  <p>The emotional and physical bonding took place early on, even before they were courting. Sometimes we see “flirtships” in congregations. Not courtships, but they’re “flirtships.” These are emotionally charged, physically suggestive relationships that are not true courtships. They destroy objectivity.</p>\n  <p>The essential question of hands-off courtship is this: Can I truly enjoy this person’s company, character, and conversation even if we never touch?</p>\n  <h2>Touch: Good, Powerful, and God-Given</h2>\n  <p>Touch is not a bad thing. Touch itself is not sinful. There is biblical, healthy, and appropriate touch. When I reach out and take your hand, that is touch. Touch is good, but touch is powerful. Not bad, but powerful. That’s why we are careful about it during a courtship.</p>\n  <p>Jesus Himself demonstrated appropriate touch. He laid hands on people. He healed through touch. One of the most striking examples is when the leper came to Him and said, <em>“If thou wilt, thou canst make me clean.”</em> Jesus could have spoken a word, as He did many times, but instead He reached out and touched him, saying, <em>“I will; be thou clean.”</em> The man was healed. That leper had likely not been touched for years. Jesus’ touch was both healing and deeply human.</p>\n  <p>The Bible also instructs believers five different times to greet one another with a holy kiss. God desires the church to be bound together in love. Yet no church teaches the holy kiss between men and women. Why? Because touch is powerful. It creates connection, bonding, and emotional response.</p>\n  <h2>The Power of Touch Illustrated</h2>\n  <p>I once witnessed the power of touch firsthand in a hospital. An elderly woman was in severe pain—restless, panicked, and overwhelmed. There was nothing I could do medically. Then a middle-aged matronly nurse entered. She took the woman’s hand, gently stroked her shoulder, looked into her eyes, and spoke calmly. I was astonished at how quickly the woman calmed down. The pain may not have disappeared, but she became calm. Touch created connection and peace.</p>\n  <p>The power of touch is incredible. Do not underestimate the importance of touch. Babies who are not touched can fail to thrive and may even die. This has been proven back in Frederick the Great’s time in Prussia, where experiments showed that babies who are not touched can die. Touch is essential to human development.</p>\n  <p>I know this personally. I was born prematurely and spent much of my early life in a hospital, often in an incubator or oxygen tent. I can speak from that experience. As I grew older, I noticed that something was wrong with how I thought, responded, and my social skills, and many things felt missing in my life. I now understand that those struggles were predictable consequences of early deprivation of touch.</p>\n  <p>This is why I urge mothers to hold their babies, look into their eyes, hug and rock them, and put the phone away. Touch matters deeply for emotional well-being. Please put the phone away. It is such a terrible thing. I see mothers holding their babies and looking at the phone.</p>\n  <p>Touch is powerful. Waitresses, salesmen, and politicians know this. If you can touch the shoulder, look into the eyes, and shake the hand, they will get the tip, make the sale, and win the election.</p>\n  <h2>The Chemistry of Touch</h2>\n  <p>God designed our bodies with powerful chemical responses to touch. Three chemicals in particular are released.</p>\n  <h3>Oxytocin: The Bonding Hormone</h3>\n  <p>Oxytocin is often called the bonding or trust hormone. It is released through touch, eye contact, and closeness. It promotes trust, generosity, and emotional connection. Oxytocin serves an important purpose in the way God created us.</p>\n  <ol>\n    <li>It helps couples overcome the fear of marriage. Most young people don’t realize it, but getting married can be scary, and there are obstacles to overcome. Oxytocin is one of the things God uses to overcome the inhibition to getting married.</li>\n    <li>It also enables parents to care for infants who are demanding, messy, and exhausting. God built this into us. Even heathens who do not know Him will still care for their children.</li>\n  </ol>\n  <p>Touch is built into us so that we will get married, raise children, and take care of our babies.</p>\n  <p>When we are in a courtship and trying to decide whether to marry this person, we need to maintain objectivity. Oxytocin turns off skepticism, caution, and objectivity. It can create trust even when the person is not trustworthy. Touch can make you feel close to the wrong person faster than truth can reveal who they really are.</p>\n  <h3>Dopamine: The Reward Chemical</h3>\n  <p>Dopamine reinforces behavior by making it pleasurable. It makes physical contact feel rewarding and even addictive. Within marriage, this is a positive and good thing. Outside of marriage, it accelerates attachment before discernment has been completed.</p>\n  <h3>Norepinephrine: Excitement and Risk</h3>\n  <p>This chemical heightens excitement and risk-taking. Courtship can be exciting, but excitement is not a foundation for marriage. Together, these chemicals form a powerful cocktail that bonds people regardless of compatibility. Your body can make promises your mind is not prepared to keep.</p>\n  <h2>When Objectivity Is Lost</h2>\n  <p>When these hormones are active, the prefrontal cortex—the brain’s decision-making center- literally shuts down when the hormones are running strong enough. People stop thinking objectively. Feelings take control, and logic is bent to justify those feelings.</p>\n  <p>Keeping your hands off keeps your eyes and ears open. Skin-to-skin contact is often mistaken for heart-to-heart connection. It creates an illusion of intimacy.</p>\n  <p>These chemicals are like glue—God’s glue. Glue is useful when applied correctly, but disastrous when misused. Wise young people and caring parents understand that bonding must happen at the right time and with the right person.</p>\n  <h2>Biblical Foundation for Hands-Off Courtship</h2>\n  <p>Scripture speaks clearly to these issues:</p>\n  <p><em>“For this is the will of God, even your sanctification, that ye should abstain from fornication: That every one of you should know how to possess his vessel in sanctification and honour; Not in the lust of concupiscence, even as the Gentiles which know not God: That no man go beyond and defraud his brother in any matter: because that the Lord is the avenger of all such, as we also have forewarned you and testified.” (1 Thessalonians 4:3-6).</em> You may ask, “What is the will of God in my life?” This verse is the will of God. Let’s look at some of these words:</p>\n  <ul>\n    <li>Abstain from fornication. Everyone should know what this means. This is taught, I hope, in your homes and in your churches.</li>\n    <li>Sanctification. Set apart, holy, and cleaned up.</li>\n    <li>Honour. Honor is to value. One issue in today’s hookup culture is that people are feeling devalued. They feel objectified and are being used as an apparatus or machine for another person’s satisfaction. But God wants us to value ourselves and others.</li>\n    <li>That no man defraud his brother. I would like to look at the word “defraud.” I have five definitions for this word:\n      <ol>\n        <li>Giving and receiving our hearts to one another before the time.</li>\n        <li>To take what is not yours by deception or in the wrong order.</li>\n        <li>To overreach beyond what God has given.</li>\n        <li>To create an expectation that you cannot righteously fulfill.</li>\n        <li>To take something that is not lawfully yours.</li>\n      </ol>\n    </li>\n  </ul>\n  <figure><img src=\"/images/articles/99fec5f4-ea85-41bf-88b3-505e8e15525a-2.jpg\" alt=\"A man and woman seen from behind, looking across a field.\"></figure>\n  <p><em>“Mortify therefore your members which are upon the earth; fornication, uncleanness, inordinate affection, evil concupiscence, and covetousness, which is idolatry:” (Colossians 3:5).</em> I’d like you to notice the words <em>“inordinate affections.”</em> Inordinate affections are loves or desires that are out of order. They’re not in place yet. You’re not in the right place yet for those affections.</p>\n  <p><em>“Let us therefore follow after the things which make for peace, and things wherewith one may edify another” (Romans 14:19).</em> Strive to edify, that is, to build up one another. Avoid doing anything <em>“whereby thy brother stumbleth or is offended or is made weak.”</em> We are challenged by the Bible not to do anything that would destroy our objectivity or theirs. As Christians, we are careful not to destroy the other person’s objectivity and ability to think clearly.</p>\n  <p>Paul exhorts us to treat the younger women <em>“as sisters with all purity” (1 Timothy 5:2).</em> You are not husband and wife until you are married. That young lady is a sister in Christ.</p>\n  <p><em>“I charge you, O ye daughters of Jerusalem, by the roes, and by the hinds of the field, that ye stir not up, nor awake my love, till he please” (Song of Solomon 2:7).</em> Most of the new translations would say, “until it’s proper.” Do not stir up love before you are in the right place, and it is right and good.</p>\n  <p>We have all seen a fire in a fireplace. Would you like to see a fire on your living room floor? What happens to a house with a fire on the living room floor? It burns the house down. There is a right place for this fire to burn, but it’s not in a courtship.</p>\n  <p>In Galatians 5, it says temperance is a fruit of the Spirit. Temperance is training our bodies. Bringing our bodies under the control of our soul, mind, and spirit, which are in the control of God. The ones who control their hands before marriage can be trusted with their hands in marriage.</p>\n  <p>In 1 Corinthians 13, we read that love is patient, love is kind, and it does not seek its own. Lust wants it now, lust takes, and lust wants to consume.</p>\n  <h2>Practical Guidance for a Hands-off Courtship</h2>\n  <p>Where should our understanding of courtship come from? The answer must be clear: from the Bible, not from the world around us. Will the world help us find truth? No! The world tells us if it feels good, do it. It tells us to test if we are physically compatible. But God says marriage is sacred. Courtship, which leads toward marriage, is sacred as well. What is sacred deserves protection. When we treat courtship casually, we risk damaging something God designed to be beautiful, purposeful, and life-giving.</p>\n  <p>Physical closeness before marriage does not deepen love. In fact, it often does the opposite. It creates an illusion of love. Touch itself is not sinful. God designed it, and within marriage, it is a good and powerful gift. However, when used outside its proper place, it can prematurely bond two people. This premature bonding can lead couples to overlook warning signs and remain in unhealthy or unwise relationships. When those relationships end, the pain is often deeper, more confusing, and harder to heal.</p>\n  <p>Infatuation thrives where boundaries are weak. When someone cannot clearly explain why they are drawn to another person beyond “I just feel it,” discernment has already been compromised. God’s design for relationships calls us to something stronger and more enduring than feelings alone.</p>\n  <p>Some of you might ask, “How far can we go? What are the rules?” A better question is, “What is God’s best?” Courtship is not about making rules and seeing how close we can get without crossing them. It is about seeking a path that will actually bless your life in the future.</p>\n  <p>Talk to your parents and pastors. Understand the standards and brotherhood agreements of your church. Romans 13:14 tells us to <em>“make no provision for the flesh,”</em> encouraging us to set boundaries early. Proverbs 15:22 says that we should invite mentors and accountability in our lives, that also includes our courtship.</p>\n  <p>The goal of courtship is marriage—not emotional experiences, physical closeness, or fleeting moments. Courtship is a discovery process, a season to learn who a person truly is. It is a time to evaluate faith, character, communication, and shared purpose. Physical involvement makes honest evaluation harder, not easier.</p>\n  <p>Pre-established boundaries, supported by parents, protect the fragile beauty of a godly courtship. These boundaries are put in place for your good. Those who embrace a hands-off, principled courtship rarely wish they had gone further. Instead, they express gratitude for the clarity, peace, and freedom they experienced.</p>\n  <p>If you want God’s blessing on your courtship, keep it within God’s boundaries, keep it objective. I think you will eventually thank your parents, your pastors, and your church for the foundation laid in your life.</p>\n  <figure><img src=\"/images/articles/99fec5f4-ea85-41bf-88b3-505e8e15525a-3.jpg\" alt=\"A white flower with pink veins beside a drooping bud.\"></figure>\n</article>\n",
+  "repository": "trueChristian/berean-voice",
+  "revision": "d9c815975966c7850cf4b10ad7245f8526f2a5a1",
+  "translation_key": "c86efb626f34717996f8b4f52a464c795dfb0552b9695da07b36e2c89204c0ba"
+}

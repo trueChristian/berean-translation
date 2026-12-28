@@ -1,0 +1,152 @@
+{
+  "article": {
+    "byline": {
+      "authors": [
+        {
+          "location": "Myerstown, Pennsylvania",
+          "name": "Esther Good"
+        }
+      ],
+      "raw": "Esther Good\nMyerstown, Pennsylvania"
+    },
+    "categories": {
+      "additional": [
+        "2929e2be-19ce-58e2-97aa-0ab40108e60a",
+        "ef4f5581-8e5a-5cf6-933e-ac68e8b55839"
+      ],
+      "primary": "917c7782-d876-59a2-9959-e33a50d14cca"
+    },
+    "id": "c918db28-4fcf-48a9-8c46-6cf9854dc197",
+    "images": [
+      {
+        "alt": "Two adults hold a small child’s hands as they walk along a path.",
+        "caption": null,
+        "credit": "© Brimming Focus Photography",
+        "public_path": "/images/articles/c918db28-4fcf-48a9-8c46-6cf9854dc197-1.jpg",
+        "repository_path": "public/images/articles/c918db28-4fcf-48a9-8c46-6cf9854dc197-1.jpg",
+        "rights_note": "The masthead credits the photograph by page. No separate licence is stated. PDF page 20 has one flattened sRGB scan (object 89) and invisible text, with no recoverable separate artwork or overlay. The unobstructed photograph is cropped below the introduction. The printed edge shading and soft upper transition cannot be separated.",
+        "role": "opening photograph",
+        "sequence": 1,
+        "source_page": 20,
+        "transformation": {
+          "color_encoding": "sRGB",
+          "crop_pixels": [
+            16,
+            1088,
+            2536,
+            3374
+          ],
+          "flip": null,
+          "jpeg_encoding": "Baseline RGB JPEG with the original sRGB ICC profile (object 11) and 300 dpi JFIF density.",
+          "method": "Crop at native scan coordinates, then apply vertical Lanczos resampling to match the PDF placement. Width and orientation are unchanged.",
+          "output_dimensions": [
+            2520,
+            2222
+          ],
+          "placed_page_dimensions_points": [
+            612,
+            792
+          ],
+          "rotation_degrees": 0,
+          "source_dimensions": [
+            2544,
+            3387
+          ],
+          "source_object": 89,
+          "vertical_scale_to_pdf_placement": 0.9720210493409055
+        },
+        "verification": {
+          "browser_compatible_renderer": "Skia Canvas (@napi-rs/canvas)",
+          "color_space": "sRGB",
+          "complete_decode": "passed_without_warnings",
+          "complete_decoders": [
+            "Pillow",
+            "FFmpeg"
+          ],
+          "container": "baseline JPEG with nonzero density and EOI at EOF",
+          "overlay_audit": "verified_by_ai",
+          "visual_against_pdf": "verified_by_ai"
+        }
+      },
+      {
+        "alt": "A child in a pink dress reaches for blossoms on a low branch.",
+        "caption": null,
+        "credit": "© Brimming Focus Photography",
+        "public_path": "/images/articles/c918db28-4fcf-48a9-8c46-6cf9854dc197-2.jpg",
+        "repository_path": "public/images/articles/c918db28-4fcf-48a9-8c46-6cf9854dc197-2.jpg",
+        "rights_note": "The masthead credits the photograph by page. No separate licence is stated. PDF page 22 has one flattened sRGB scan (object 97) and invisible text, with no recoverable separate artwork or overlay. The crop isolates the photograph from the surrounding article columns and page furniture. The original shading is retained.",
+        "role": "article photograph",
+        "sequence": 2,
+        "source_page": 22,
+        "transformation": {
+          "color_encoding": "sRGB",
+          "crop_pixels": [
+            240,
+            1776,
+            1212,
+            2940
+          ],
+          "flip": null,
+          "jpeg_encoding": "Baseline RGB JPEG with the original sRGB ICC profile (object 11) and 300 dpi JFIF density.",
+          "method": "Crop at native scan coordinates, then apply vertical Lanczos resampling to match the PDF placement. Width and orientation are unchanged.",
+          "output_dimensions": [
+            972,
+            1151
+          ],
+          "placed_page_dimensions_points": [
+            612,
+            792
+          ],
+          "rotation_degrees": 0,
+          "source_dimensions": [
+            2468,
+            3230
+          ],
+          "source_object": 97,
+          "vertical_scale_to_pdf_placement": 0.9888180659260608
+        },
+        "verification": {
+          "browser_compatible_renderer": "Skia Canvas (@napi-rs/canvas)",
+          "color_space": "sRGB",
+          "complete_decode": "passed_without_warnings",
+          "complete_decoders": [
+            "Pillow",
+            "FFmpeg"
+          ],
+          "container": "baseline JPEG with nonzero density and EOI at EOF",
+          "overlay_audit": "verified_by_ai",
+          "visual_against_pdf": "verified_by_ai"
+        }
+      }
+    ],
+    "issue_id": "e9f346ca-e231-4991-904f-77f028c7dd70",
+    "rights": {
+      "article_specific_permission_notice_detected": false,
+      "status": "eligible"
+    },
+    "section": "SISTER TO SISTER",
+    "sequence": 7,
+    "series": null,
+    "source_pages": {
+      "end": 22,
+      "start": 20
+    },
+    "subtitle": null,
+    "title": "A Shoulder to Lean On",
+    "topics": [
+      "4f9300ad-a83d-56c6-8aeb-2907c08f2c04",
+      "9aeecc23-2b8e-5b54-9b5f-6d6b71f294ba"
+    ]
+  },
+  "fingerprints": {
+    "html_sha256": "d0464c5c7bc2f6f3211849e74d6cadf1d2cf5d7f2e3b7265fdcd2ec8b0f62d62",
+    "metadata_sha256": "9569dc5d32dd5dfe8495eb224a33ea930e069e9f454babbe6b1718dba4b203d3",
+    "structure_sha256": "0b45f465c5cdd6e4e97f09b0d090ee3ab70a3e0653205bf7ab6a8eb7bc6647b7",
+    "text_sha256": "3872e6a3b13fb4b6ec908ed109aeb32124a77611278712f90a13dfc14b31614d",
+    "translation_metadata_sha256": "0293de593cfc1148d1a614067ae39736e6eec5b0e4d3a544742555ee72511a67"
+  },
+  "html": "<article data-article-id=\"c918db28-4fcf-48a9-8c46-6cf9854dc197\">\n  <p><em>In the previous issue, the author wrote about having a shoulder for her husband to lean on as a bride and wife. In this article, she writes about having a shoulder for her children to lean on.</em></p>\n  <figure><img src=\"/images/articles/c918db28-4fcf-48a9-8c46-6cf9854dc197-1.jpg\" alt=\"Two adults hold a small child’s hands as they walk along a path.\"></figure>\n  <p>What does it take to have a “shoulder to lean on”?</p>\n  <p>We’re going to think of our shoulders as a foundation for a house. It needs to be solid with LOTS of strength to carry the weight of the frame and roof. Whatever pleases the owner/builder to call it “his house” uniquely mine like NO other. A house he is well pleased with, to proudly show off to others. Did you ever have a family member or friend build a new house? When you go to visit, what is one of the first things you do? They WANT to show you through the house, right? Likewise, our shoulders need to be strong, with LOTS of strength to carry the weight of the house God places on our shoulders, and He will look down and say, “Uniquely mine, well-built with precious wood and stones of brokenness, humility, love. God is VERY pleased when a tender, needy, broken soul comes along. He says, “Come to this house; here is a pair of shoulders I know you can safely lean on, and be shown a clear example of peace, joy, and happiness.”</p>\n  <p>As I pondered the strength a shoulder needs to be for others to lean on, my mind “flipped” through the many “files” of shoulders I leaned heavily on as I went through being a child, a bride, a wife, and now a mother and also a grandmother. It helped me take on the responsibility and study this topic. Also, studying Proverbs 31 and many other Bible verses, that teach us that God will be there to help us have a shoulder for others to lean on.</p>\n  <h2>Motherhood</h2>\n  <p><em>(1 Timothy 5:14) “… bear children, guide the house…”</em> Our Godly calling when we choose marriage. Our primary focus is encouragement for mothers, so most of our time will be centered right here.</p>\n  <p>Our highest calling is motherhood . . . Are we providing a shoulder for our children to lean on?</p>\n  <p>Whose shoulder did you first lay your head on? Mom, as a newborn, right? There you worked your bubbles out, there you found warmth, there you found rest, from there you saw others and the world, from there you found security, love, stability, a place to cry on . . . at the time we couldn’t even put it into words, we JUST liked it there.</p>\n  <ul>\n    <li>Motherhood is the highest calling, the noblest work and the greatest opportunity.</li>\n    <li>Motherhood is one of dignity, duty and delight.</li>\n    <li>Motherhood is the experience of pure creation—a working together with God in the miracle of birth and life.</li>\n    <li>Motherhood is a privilege of molding a life and shaping a character whose influence will extend into eternity.</li>\n  </ul>\n  <p>Our happiness continues to increase as we love and care for, and watch the development of our children, whether it be the first or the last. The God-given privilege of bearing children carries with it equal responsibilities. Until they return to Him, He asks us to provide a shoulder for them to lean on. As we grasp this, it causes us to become more thoughtful and prayerful.</p>\n  <p>Christian motherhood and simply bearing children are not necessarily synonymous. Do we realize enough that what we do for our child physically also affects him emotionally? A baby can soon sense if he is loved by the way he is picked up, talked to, and handled. Our attitudes, joys, tensions, fears, hates and loves, leave an impression. This should cause each one of us Moms to search our hearts to see if it is noble and pure enough for the LARGE task of providing a shoulder for the unstained soul of a child. What a job for us to make sure our inward feelings and our outward emotions correspond with a Christ-like life.</p>\n  <p>Motherhood —some thrive, growing towards more emotional and spiritual maturity, while others feel resentful and frustrated. They feel motherhood has thrown them into a whirlwind of terrible, difficult tasks they were not emotionally prepared for. They feel shredded, pulled apart by the demands of a dozen or more conflicting jobs. They feel chained to the house and look at motherhood as a prison instead of a privilege. Others may swing between devotion and despair. They love their children and would not exchange their role for any other, but they simmer and boil with resentment at all the hard work, self-sacrifice, the endless demands of child-care, and the loss of freedom.</p>\n  <p>It is true, that a mother with several small children can easily find oneself in the middle of such a predicament. Just having a baby doesn’t make a saint out of us. It doesn’t take long till our head is full of problems, our hands are full and running over with work, our budget aches, and we are plain down tired. One time when we had four preschoolers and I was finding myself fitting all the above, my husband called a sister who is a spiritual mother to me. He asked her if she could come over to our house and spend some time with me that day. The house was a wreck. Plain chaos. Dirty clothes piling up, dishes everywhere, dirty pampers lying around, and I was tired. She came in that day with a loving, understanding heart and provided a shoulder to lean on, giving me time to share how I was feeling. She then gave me true love, not pity, telling me it will be okay, God will give me strength, for I am doing His work, children are His prized possession.</p>\n  <p>So, we must choose to accept our role of providing a shoulder for each child we are blessed with, every minute of the day, every day of the week, every week of the year, every year of the child’s life . . . even when this child is naughty or unlovable. Especially then they need our shoulder. Motherhood provides 24 hour service, so, we are NEVER off duty.</p>\n  <p>I’m natured to get up early, but when evening comes, it’s bedtime. What is my attitude when my husband and I are rocking two little ones to sleep, and several teenagers gather on the floor around you, keeping the two little ones awake, plus keeping Dad and Mom up, just talking? It’s 10:30 and we wearily crash into bed, knowing the morning demands begin at five. One looks at the other and says, “Oh, for the good-ole days when we went to bed around eight. We really didn’t need that long of a night; now we need it, but . . . !”</p>\n  <p>What about when we go to bed too exhausted to sleep, and a sick toddler has you up often. ALL our physical and mental powers are stretched “further than the limit”. Shoes and socks are to be found, hair to be cut or combed, faces to wash, food to be made, lessons to be heard, the phone rings with another hot line message to pass on to two other people, cuts to be bandaged, bumps to kiss and for the 100th time we hear the question, “Why?”. Wondering tots to be found, tears to be dried, teenagers to pick up, countless other things, and then the teacher may call and say little Sonny was naughty. How does your shoulder feel right now? Do you shrug your shoulders and say, “Just forget that I’m a mom today. IF I feel like it, I’ll pick up my role tomorrow!”</p>\n  <p>Remember, Christian mother, our role does not change, and our responsibilities remain. There is NO running away or pulling our shoulder back. Some do try to run away by keeping their children spaced just right or have very few. Some use baby-sitters frequently, persue a career from home, go shopping a lot or have parties. You know in your heart what you are tempted to do to get away from it all when the going gets tough.</p>\n  <figure><img src=\"/images/articles/c918db28-4fcf-48a9-8c46-6cf9854dc197-2.jpg\" alt=\"A child in a pink dress reaches for blossoms on a low branch.\"></figure>\n  <p>Who wouldn’t give it ALL for the touch of little hands that come directly from heaven and deserve to be raised to go back? Motherhood—who could find a more challenging career, one that requires more self discipline, more preparation, more alertness? No doubt about it, there are dark and difficult days.</p>\n  <p>Motherhood involves much knowledge and many skills. It involves being a teacher, a nurse, a leader, a cook, a chauffeur, and a maid. Its demands and sacrifices are not always pleasant. Yet, motherhood is one of the most rewarding experiences in this world. But we need to view it as such, then our work will change from chore to challenge. I read once of a little girl who asked her daddy what a slave is? After he explained it the best he could, she looked up after a minute and said, “Is that what my mommy is?”</p>\n  <p>A positive, wholesome outlook on providing a shoulder for our children is very important; It’s not our position, but attitude, that makes the difference between being satisfied or frustrated. A positive attitude will help us be efficient; we won’t get tired as easily. Our attitude as a mother, not only affects our own well being, but the whole family. Childhood impressions of Mom’s outlook on life will form patterns that shape their entire life, teaching them to have a shoulder to lean on. It will turn around, dear mother, and they will have a shoulder for us to lean on. Once, I was struggling with whether we should reach out and provide a shoulder for someone. One of our teenagers said, “Mom, we say we are missionaries, but do we have to go to the field to do it? Don’t we have to start right here first?”</p>\n  <p>Even when you’re feeling “blue”, our children still need support and a caring heart. Time and energy are priceless during the years of raising our children, so we do need to use them to our best advantage. Use short cuts that save time and energy, learn to live simply but don’t cheat your children. We need to lean heavily on the Lord; His blueprint DOES NOT fail. <em>“Even the youths shall faint and be weary, and the young men shall utterly fall: But they that wait upon the LORD shall renew their strength; they shall mount up with wings as eagles; they shall run, and not be weary; and they shall walk, and not faint” (Is. 40:30 &amp; 31).</em></p>\n  <p>Motherhood should be one of the happiest of all Earth’s tasks. Christ was once a child Himself—born of a human mother, as we are. He is the one never failing source of help for the perplexing, discouraging, wearied parts of motherhood. There are so many “helps” out there for motherhood. Remember Moms, God, our builder, provides the blueprint to help us have a strong shoulder for our children to lean on. <em>“Except the Lord build the house, they labor in vain that build it” (Psalms 127:1).</em></p>\n  <p>Our home is our mission. Our home is the first school and the first “church” for our children. Basic principles are established right here on our shoulders. We have the most influence on our children. A quote: “I like to think of a mother like a blessed candle; burning thru life’s long night, quietly, and useful, simple, gentle, tender, and ALWAYS giving light.” L.S.</p>\n</article>\n",
+  "repository": "trueChristian/berean-voice",
+  "revision": "d9c815975966c7850cf4b10ad7245f8526f2a5a1",
+  "translation_key": "1aa10889211a6dfb1e1f02a8f32f47963783b9af682ff01a264eaad63b1c39e1"
+}

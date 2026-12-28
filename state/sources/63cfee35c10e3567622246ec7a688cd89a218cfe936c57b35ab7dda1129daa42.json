@@ -1,0 +1,250 @@
+{
+  "article": {
+    "byline": {
+      "authors": [
+        {
+          "location": "Coshocton, Ohio",
+          "name": "Joel A. Hostetler"
+        }
+      ],
+      "raw": "Joel A. Hostetler\nCoshocton, Ohio"
+    },
+    "categories": {
+      "additional": [],
+      "primary": "88107a5a-274e-53cd-a586-ff44f4ed67cc"
+    },
+    "id": "5be8968d-0d5e-4b2f-a533-6f4d3d566c09",
+    "images": [
+      {
+        "alt": "Portrait of Isaac Watts.",
+        "caption": "Isaac Watts 1674-1748",
+        "credit": null,
+        "public_path": "/images/articles/5be8968d-0d5e-4b2f-a533-6f4d3d566c09-1.jpg",
+        "repository_path": "public/images/articles/5be8968d-0d5e-4b2f-a533-6f4d3d566c09-1.jpg",
+        "rights_note": "No individual creator credit is printed. No separate licence is stated. PDF page 33 has one flattened sRGB scan (object 143) and invisible text, with no recoverable separate artwork or overlay. The name within the portrait is intrinsic to the only raster. The separate caption below is recorded as text.",
+        "role": "portrait",
+        "sequence": 1,
+        "source_page": 33,
+        "transformation": {
+          "color_encoding": "sRGB",
+          "crop_pixels": [
+            224,
+            1600,
+            1024,
+            2496
+          ],
+          "flip": null,
+          "jpeg_encoding": "Baseline RGB JPEG with the original sRGB ICC profile (object 11) and 300 dpi JFIF density.",
+          "method": "Crop at native scan coordinates, then apply vertical Lanczos resampling to match the PDF placement. Width and orientation are unchanged.",
+          "output_dimensions": [
+            800,
+            867
+          ],
+          "placed_page_dimensions_points": [
+            612,
+            792
+          ],
+          "rotation_degrees": 0,
+          "source_dimensions": [
+            2748,
+            3676
+          ],
+          "source_object": 143,
+          "vertical_scale_to_pdf_placement": 0.9674198297382065
+        },
+        "verification": {
+          "browser_compatible_renderer": "Skia Canvas (@napi-rs/canvas)",
+          "color_space": "sRGB",
+          "complete_decode": "passed_without_warnings",
+          "complete_decoders": [
+            "Pillow",
+            "FFmpeg"
+          ],
+          "container": "baseline JPEG with nonzero density and EOI at EOF",
+          "overlay_audit": "verified_by_ai",
+          "visual_against_pdf": "verified_by_ai"
+        }
+      },
+      {
+        "alt": "Portrait of Robert Lowry.",
+        "caption": "Robert Lowry 1826- 1899",
+        "credit": null,
+        "public_path": "/images/articles/5be8968d-0d5e-4b2f-a533-6f4d3d566c09-2.jpg",
+        "repository_path": "public/images/articles/5be8968d-0d5e-4b2f-a533-6f4d3d566c09-2.jpg",
+        "rights_note": "No individual creator credit is printed. No separate licence is stated. PDF page 34 has one flattened sRGB scan (object 147) and invisible text, with no recoverable separate artwork or overlay. The separate caption and adjacent biography are omitted from the crop. The page-level photography credit does not identify the portrait creator.",
+        "role": "portrait",
+        "sequence": 2,
+        "source_page": 34,
+        "transformation": {
+          "color_encoding": "sRGB",
+          "crop_pixels": [
+            1808,
+            128,
+            2448,
+            1100
+          ],
+          "flip": null,
+          "jpeg_encoding": "Baseline RGB JPEG with the original sRGB ICC profile (object 11) and 300 dpi JFIF density.",
+          "method": "Crop at native scan coordinates, then apply vertical Lanczos resampling to match the PDF placement. Width and orientation are unchanged.",
+          "output_dimensions": [
+            640,
+            953
+          ],
+          "placed_page_dimensions_points": [
+            612,
+            792
+          ],
+          "rotation_degrees": 0,
+          "source_dimensions": [
+            2728,
+            3600
+          ],
+          "source_object": 147,
+          "vertical_scale_to_pdf_placement": 0.9806535947712418
+        },
+        "verification": {
+          "browser_compatible_renderer": "Skia Canvas (@napi-rs/canvas)",
+          "color_space": "sRGB",
+          "complete_decode": "passed_without_warnings",
+          "complete_decoders": [
+            "Pillow",
+            "FFmpeg"
+          ],
+          "container": "baseline JPEG with nonzero density and EOI at EOF",
+          "overlay_audit": "verified_by_ai",
+          "visual_against_pdf": "verified_by_ai"
+        }
+      },
+      {
+        "alt": "A long-legged bird standing over eggs in a nest among reeds.",
+        "caption": null,
+        "credit": "© Brimming Focus Photography",
+        "public_path": "/images/articles/5be8968d-0d5e-4b2f-a533-6f4d3d566c09-3.jpg",
+        "repository_path": "public/images/articles/5be8968d-0d5e-4b2f-a533-6f4d3d566c09-3.jpg",
+        "rights_note": "The masthead credits the photograph by page. No separate licence is stated. PDF page 34 has one flattened sRGB scan (object 147) and invisible text, with no recoverable separate artwork or overlay. The crop below the biography excludes the article text and margins. Page 34 also has a portrait. The masthead lists the page without specifying which image it credits.",
+        "role": "closing photograph",
+        "sequence": 3,
+        "source_page": 34,
+        "transformation": {
+          "color_encoding": "sRGB",
+          "crop_pixels": [
+            48,
+            2464,
+            2712,
+            3550
+          ],
+          "flip": null,
+          "jpeg_encoding": "Baseline RGB JPEG with the original sRGB ICC profile (object 11) and 300 dpi JFIF density.",
+          "method": "Crop at native scan coordinates, then apply vertical Lanczos resampling to match the PDF placement. Width and orientation are unchanged.",
+          "output_dimensions": [
+            2664,
+            1065
+          ],
+          "placed_page_dimensions_points": [
+            612,
+            792
+          ],
+          "rotation_degrees": 0,
+          "source_dimensions": [
+            2728,
+            3600
+          ],
+          "source_object": 147,
+          "vertical_scale_to_pdf_placement": 0.9806535947712418
+        },
+        "verification": {
+          "browser_compatible_renderer": "Skia Canvas (@napi-rs/canvas)",
+          "color_space": "sRGB",
+          "complete_decode": "passed_without_warnings",
+          "complete_decoders": [
+            "Pillow",
+            "FFmpeg"
+          ],
+          "container": "baseline JPEG with nonzero density and EOI at EOF",
+          "overlay_audit": "verified_by_ai",
+          "visual_against_pdf": "verified_by_ai"
+        }
+      },
+      {
+        "alt": "Sheet music for “Come, We That Love the Lord” with four verses and a refrain.",
+        "caption": null,
+        "credit": "Isaac Watts, 1707\nRobert Lowry, 1867",
+        "public_path": "/images/articles/5be8968d-0d5e-4b2f-a533-6f4d3d566c09-4.jpg",
+        "repository_path": "public/images/articles/5be8968d-0d5e-4b2f-a533-6f4d3d566c09-4.jpg",
+        "rights_note": "The score names the writer and composer. No separate licence is stated. PDF page 35 has one flattened sRGB scan (object 151) and invisible text, with no recoverable separate artwork or overlay. The complete printed music block retains its CALL TO WORSHIP heading, Scripture, title, tune, credits, words and five staff systems. Only surrounding margins are removed. The credits are those printed with the music.",
+        "role": "hymn score",
+        "sequence": 4,
+        "source_page": 35,
+        "transformation": {
+          "color_encoding": "sRGB",
+          "crop_pixels": [
+            208,
+            48,
+            2432,
+            3520
+          ],
+          "flip": null,
+          "jpeg_encoding": "Baseline RGB JPEG with the original sRGB ICC profile (object 11) and 300 dpi JFIF density.",
+          "method": "Crop at native scan coordinates, then apply vertical Lanczos resampling to match the PDF placement. Width and orientation are unchanged.",
+          "output_dimensions": [
+            2224,
+            3342
+          ],
+          "placed_page_dimensions_points": [
+            612,
+            792
+          ],
+          "rotation_degrees": 0,
+          "source_dimensions": [
+            2708,
+            3641
+          ],
+          "source_object": 151,
+          "vertical_scale_to_pdf_placement": 0.9625022214323796
+        },
+        "verification": {
+          "browser_compatible_renderer": "Skia Canvas (@napi-rs/canvas)",
+          "color_space": "sRGB",
+          "complete_decode": "passed_without_warnings",
+          "complete_decoders": [
+            "Pillow",
+            "FFmpeg"
+          ],
+          "container": "baseline JPEG with nonzero density and EOI at EOF",
+          "overlay_audit": "verified_by_ai",
+          "visual_against_pdf": "verified_by_ai"
+        }
+      }
+    ],
+    "issue_id": "e9f346ca-e231-4991-904f-77f028c7dd70",
+    "rights": {
+      "article_specific_permission_notice_detected": false,
+      "status": "eligible"
+    },
+    "section": "HYMN HISTORY",
+    "sequence": 11,
+    "series": null,
+    "source_pages": {
+      "end": 35,
+      "start": 32
+    },
+    "subtitle": null,
+    "title": "Come We That Love The Lord",
+    "topics": [
+      "a90cf148-a3d8-5e37-82fc-f56d05f17fbc",
+      "a10c92ad-c7aa-5bb3-b3ad-9d419ad43fff",
+      "85cb5d71-76ce-501c-ac9b-6e8263d78ccf"
+    ]
+  },
+  "fingerprints": {
+    "html_sha256": "b8cf330994495bfd30466bb3920df70df665b83eaa9fb02c815408de868a00e7",
+    "metadata_sha256": "6726aa8019f867c63d6816a4451b99aacab5509578eb95d8a126df087185deed",
+    "structure_sha256": "8773e296fec1de7ac30c17092457081ac9761735fa5f4eba55fd8f5ee119a24f",
+    "text_sha256": "77d960ee5578fc3d38adfdef376ac5dd5e236b676efdd96c8102debe3d48b8d5",
+    "translation_metadata_sha256": "78291bae680e611b60ce410726a99c64a1e181b0de6136b398afa59bc1b091c6"
+  },
+  "html": "<article data-article-id=\"5be8968d-0d5e-4b2f-a533-6f4d3d566c09\">\n  <p class=\"drop-cap\">The hymn we’ll look at today was written by one of the greatest figures in the history of hymnology. He was the son of a minister who suffered persecution for his faith. Exceptionally brilliant of mind, poetic in speech, but weak and frail in body. His hymns still stand today as pillars of truth, monuments of antiquity in our day of apostasy. As we sing them in our churches, they continue to proclaim the exalted Christ Jesus, our Lord, and His atoning work for us. They express the joy and pleasure in serving Him, our duty to live for Jesus and our fellow man, and our hope of eternity in Heaven!</p>\n  <p>Isaac Watts, widely known as the unrivaled “Father of English Hymnody,” was born in Southampton, England, in 1674. His father was a strong preacher and part of the nonconformist movement, also known as the dissenters. They were a group of earnest, God-fearing brethren who believed the state Church should not dictate what they were allowed to preach or how to practice the truths in God’s word. This led to much persecution for Young Isaac’s father, who spent two seasons in prison for his beliefs. It is even known that the infant Isaac Watts was suckled by his mother, Sarah, on the steps of the prison where his father was incarcerated. She spent time there outside the prison to support and encourage her husband.</p>\n  <p>As young Isaac grew, he had an extraordinarily brilliant mind. He learned Latin at age four, Greek at nine, French at eleven, and Hebrew at thirteen. At a very young age, he had a passionate love for Jesus and a sense of his own unworthiness. Isaac Watts was a natural poet. As a young child, his odd habit of conversing entirely in rhyme sometimes annoyed his parents. Rhyming had become so natural for him that when faced with a whipping for his incessant verse, he said without thinking: “O Father, do some pity take, And I will no more verses make.”</p>\n  <p>Young Watts was barred from attending Oxford or Cambridge because of his Nonconformist background, so he studied at the Dissenting Academy at Stoke Newington. After leaving the academy, he served as assistant pastor of the Mark Lane Independent Chapel in London. Isaac Watts preached his first sermon on his 24th birthday, July 17, 1698, in that church. The congregation immediately recognized his talent and devotion and hired him as a teacher. Four years later, in 1702, they named him their pastor, a position he held for the rest of his life. As a preacher, his gift for language was as evident in the pulpit as in his poetry.</p>\n  <p>In those days, the singing was of the Psalms, chanted in a somewhat monotone fashion, similar to modern Psalmody and the Gregorian chant tradition still practiced today. Young Isaac was so bothered by the stark difference between the “fire in the Bible and the ice in the sanctuary” that he complained to his father, the preacher, about the uninspiring, emotionless singing. He declared, “The singing of God’s praise is the part of worship most closely related to heaven, but its performance among us is the worst on earth.” Not that anything was wrong with singing the Psalms, but it left out a vital part of the New Testament gospel, and the method of chanting didn’t match the joy Isaac felt we should have while we sing. He told his father that the way we were singing in church was “as if Jesus had never come!” His father turned to him and told young Isaac, then about fourteen years old (some sources say 16-20 years), to produce something better. His first hymn, written that very afternoon for the evening service, was “Behold the Glories of the Lamb!” The message of this new song and its melody made such an impression on the congregation that they sang it nine times that first evening! He continued to write a new hymn every week to be sung in his father’s church for the next two years. His hymns are some of the most wonderful Christ-centered hymns in the English language.</p>\n  <p>As we might imagine, not everyone in his church was happy about these “new songs.” It ended up that about half of the church accepted the new Watts hymns, while the other half was very skeptical. “Come We That Love The Lord,” the hymn we are looking at in this story, is one of those cutting-edge hymns that paved the way for many thousands more in the following centuries. Imagine the scene in those early years of hymnody, as the wholehearted people sang “Let those refuse to sing who never knew our God” and the skeptical ones walked out the back door, disturbed by this new kind of singing. “But children of the heavenly King may speak their joys abroad!”</p>\n  <p>Watts wrote most of his 750 songs before age thirty, when his health was at its best. Isaac never married; however, he had a failed courtship with the well-known poet Elizabeth Singer in 1706 at the age of 32. Here is a short account of their friendship. “Isaac had butterflies in his stomach as he paced nervously around the room. Today was the day he would meet Elizabeth Singer for the first time. Several months ago, Elizabeth, a noted poet in her own right, wrote to tell Isaac how moved she was by his work. Isaac replied, and through the next several months of correspondence, the two fell in love. There was even talk of marriage.”</p>\n  <p>Ironically, though Isaac had a great love for beauty, his personal appearance was anything but lovely. He was only about five feet tall, with yellowish skin. His head was disproportionately large for his frail body, and it bore a large, hooked nose and small gray eyes. Indeed, when he met Elizabeth Singer in person, she could not get past his looks. When he offered marriage, she turned him down. “If only,” she lamented, “I could say that I admire the casket as much as I admire the jewel it contains.” Disappointed, Watts contented himself with being her friend and remained unmarried for the rest of his life. He accepted that the Divine Hand of providence worked even in this rejection.</p>\n  <figure><img src=\"/images/articles/5be8968d-0d5e-4b2f-a533-6f4d3d566c09-1.jpg\" alt=\"Portrait of Isaac Watts.\"><figcaption>Isaac Watts 1674-1748</figcaption></figure>\n  <p>Come, We That Love the Lord, first appeared in Hymns and Spiritual Songs (1707), Book II, ‘Composed on Divine Subjects, Conformable to the Word of God,’ with ten 4-line stanzas and the title ‘Heavenly Joy on Earth.’ Watts himself made changes for the Second Edition of 1709, which have been retained in most subsequent hymnbooks. The original stanza 8 was: The Men of Grace have found Young glory here below, Young Glory here on earthly Ground From Faith and Hope may grow. And the hymn ended, We’re marching thro’ Immanuel’s Ground To a more joyful Sky.</p>\n  <p>This hymn is usually sung with the refrain ‘we’re marching to Zion’; here, it is presented in its original form – as it appears in Watts’ ‘Psalms and Hymns’.</p>\n  <section>\n    <h2>Hymn</h2>\n    <h3>Come, We That Love the Lord</h3>\n    <ol class=\"lyrics\">\n      <li>Come, we that love the Lord,<br>And let our joys be known;<br>Join in a song of sweet accord,<br>And thus surround the throne.</li>\n      <li>[The sorrows of the mind<br>Be banished from the place;<br>Religion never was design’d<br>To make our pleasures less]</li>\n      <li>Let those refuse to sing<br>That never knew our God;<br>But fav’rites of the heavenly King<br>May speak their joys abroad.</li>\n      <li>[The God that rules on high,<br>And thunders when He please,<br>That rides upon the stormy sky,<br>And manges the seas;]</li>\n      <li>This awful God is ours,<br>Our Father and our Love;<br>He shall send down His heav’nly powers<br>To carry us above.</li>\n      <li>There we shall see His face,<br>And never, never sin;<br>There, from the rivers of His grace,<br>Drink endless pleasures in.</li>\n      <li>Yes, and before we rise<br>To that immortal state,<br>The thoughts of such amazing bliss<br>Should constant joys create.</li>\n      <li>[The men of grace have found<br>Glory begun below;<br>Celestial fruits on earthly ground<br>From faith and hope may grow.]</li>\n      <li>The hill of Sion yields<br>A thousand sacred sweets,<br>Before we reach the heav’nly fields,<br>Or walk the golden streets.</li>\n      <li>Then let our songs abound,<br>And every tear be dry;<br>We’re marching thro’ Immanuel’s ground<br>To fairer worlds on high.</li>\n    </ol>\n    <h3>Chorus By Lowry:</h3>\n    <p class=\"lyrics\">We’re marching to Zion, beautiful, beautiful Zion;<br>we’re marching upward to Zion, the beautiful city of God.</p>\n  </section>\n  <p>Watts wrote many new paraphrases of the Psalms, including, O God Our Help in Ages Past (Psalm 90), Jesus Shall Reign Where Ere the Sun (Psalm 72), and Joy to the World (Psalm 98). Other Watts hymns still widely sung today include, I Sing the Mighty Power of God, Come Holy Spirit Heavenly Dove, Am I a Soldier of the Cross, Alas and Did my Savior Bleed, and many others.</p>\n  <p>In 1712, at age 38 and seriously ill, he accepted an invitation from Sir Thomas Abney to live at his estate in Hertfordshire. He intended to stay only a short time to recover, but he remained there for the next 36 years until the end of his life. He did recover somewhat, but his health remained frail, often suffering from insomnia and psychiatric depression. He continued to live with the Abneys, tutoring their children and writing sermons, hymns, and many books. In turn, they cared for him and were like his family. His Divine and Moral Songs for Children, published in 1715, continues to be popular today. Watts wrote educational books on geography, astronomy, grammar, and philosophy, which were widely used throughout the 18th century. He is now best known, however, for his hymns. Though short of stature, this well-loved giant of a man was honored after his death at age 74 with a statue in the Poets’ Corner of Westminster Abbey.</p>\n  <p>The original tune for this hymn, first titled “Heavenly Joy on Earth,” was published in the New Universal Psalmodist (1731) as “St. Thomas,” the same as O Bless the Lord, My Soul, I Love Thy Kingdom, Lord, in the Hymns of the Church songbook.</p>\n  <p>The tune we are now most familiar with was paired with the words 136 years later by Robert Lowry, the composer of our tune “Marching to Zion.” Lowry adapted the new tune for “Come, We that Love the Lord” and added a refrain that gave the tune its name.</p>\n  <figure><img src=\"/images/articles/5be8968d-0d5e-4b2f-a533-6f4d3d566c09-2.jpg\" alt=\"Portrait of Robert Lowry.\"><figcaption>Robert Lowry 1826- 1899</figcaption></figure>\n  <p>Robert Lowry was born in Philadelphia, PA, in 1826, the son of Presbyterian parents. He attended the University of Lewisburg, now Bucknell University, where he excelled in literature and theology and graduated as valedictorian of the class of 1854. He was ordained a Baptist minister that same year, marking the start of a long and successful career as a pastor, preacher, author, editor, professor of literature, composer, and hymn writer. Hanson Place Baptist Church in Brooklyn, New York, named him pastor in 1861, and he served in that capacity for eight years. During this pastorate, he wrote the words and music for perhaps his most famous hymn, “Shall We Gather at the River.”</p>\n  <p>Lowry is also the author of several other hymns, including “Nothing but the Blood of Jesus,” “Only one Name,” and “Low in the Grave He Lay.” He also composed an even larger number of hymn tunes. These include “All the Way My Savior Leads Me,” “Something for Jesus,” and “I Need Thee Every Hour.”</p>\n  <p>Robert Lowry continued as a Baptist minister until his death in 1899. In addition to his pastoral duties and accomplishments as a hymn writer and composer, he served as a professor at Bucknell and as music editor for Bigelow and Main, which published many Sunday school song collections.</p>\n  <p>As we close our story, we trust you are inspired by the Watts hymns. Maybe you’ll be more aware of who wrote the songs you sing in your hymnals. The grace of God that led each of these men of old through life is just the same today, to take us on till the end of our journey. Amen!</p>\n  <figure><img src=\"/images/articles/5be8968d-0d5e-4b2f-a533-6f4d3d566c09-3.jpg\" alt=\"A long-legged bird standing over eggs in a nest among reeds.\"></figure>\n  <figure><img src=\"/images/articles/5be8968d-0d5e-4b2f-a533-6f4d3d566c09-4.jpg\" alt=\"Sheet music for “Come, We That Love the Lord” with four verses and a refrain.\"></figure>\n</article>\n",
+  "repository": "trueChristian/berean-voice",
+  "revision": "d9c815975966c7850cf4b10ad7245f8526f2a5a1",
+  "translation_key": "1c355e31dfa0645747062a55c435614c51846abafe0830160ff19fd0659cd4e0"
+}

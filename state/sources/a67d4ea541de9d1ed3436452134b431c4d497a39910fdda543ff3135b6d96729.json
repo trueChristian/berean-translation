@@ -1,0 +1,98 @@
+{
+  "article": {
+    "byline": {
+      "authors": [
+        {
+          "name": "Author Unknown"
+        }
+      ],
+      "raw": "Author Unknown"
+    },
+    "categories": {
+      "additional": [],
+      "primary": "14ce3df8-6bae-5930-b2c4-2ab582ee1ea1"
+    },
+    "id": "b5daab9b-c131-4b0c-9fe4-3f77bba81e8f",
+    "images": [
+      {
+        "alt": "A seated figure silhouetted beside sunlit water.",
+        "caption": null,
+        "credit": "© Brimming Focus Photography",
+        "public_path": "/images/articles/b5daab9b-c131-4b0c-9fe4-3f77bba81e8f-1.jpg",
+        "repository_path": "public/images/articles/b5daab9b-c131-4b0c-9fe4-3f77bba81e8f-1.jpg",
+        "rights_note": "The masthead credits the photograph by page. No separate licence is stated. PDF page 27 has one flattened sRGB scan (object 118) with no text layer or separable overlays. One photograph spans pages 26–27. The poem and corner rules are baked into the spread. The unobstructed page 27 crop retains the seated figure and reflected light, omitting the text-bearing left page and outer rules. The binding light remains.",
+        "role": "poem photograph",
+        "sequence": 1,
+        "source_page": 27,
+        "transformation": {
+          "color_encoding": "sRGB",
+          "crop_pixels": [
+            16,
+            64,
+            2320,
+            3450
+          ],
+          "flip": null,
+          "jpeg_encoding": "Baseline RGB JPEG with the original sRGB ICC profile (object 11) and 300 dpi JFIF density.",
+          "method": "Crop at native scan coordinates, then apply vertical Lanczos resampling to match the PDF placement. Width and orientation are unchanged.",
+          "output_dimensions": [
+            2304,
+            3352
+          ],
+          "placed_page_dimensions_points": [
+            612,
+            792
+          ],
+          "rotation_degrees": 0,
+          "source_dimensions": [
+            2680,
+            3503
+          ],
+          "source_object": 118,
+          "vertical_scale_to_pdf_placement": 0.9900757334049806
+        },
+        "verification": {
+          "browser_compatible_renderer": "Skia Canvas (@napi-rs/canvas)",
+          "color_space": "sRGB",
+          "complete_decode": "passed_without_warnings",
+          "complete_decoders": [
+            "Pillow",
+            "FFmpeg"
+          ],
+          "container": "baseline JPEG with nonzero density and EOI at EOF",
+          "overlay_audit": "verified_by_ai",
+          "visual_against_pdf": "verified_by_ai"
+        }
+      }
+    ],
+    "issue_id": "e9f346ca-e231-4991-904f-77f028c7dd70",
+    "rights": {
+      "article_specific_permission_notice_detected": false,
+      "status": "eligible"
+    },
+    "section": "POEM",
+    "sequence": 9,
+    "series": null,
+    "source_pages": {
+      "end": 27,
+      "start": 26
+    },
+    "subtitle": null,
+    "title": "The Ministry of Silence",
+    "topics": [
+      "3ed30fe2-3333-52d7-895c-5f10e3467caf",
+      "98831891-d3af-59bf-9c95-821ac504dd26"
+    ]
+  },
+  "fingerprints": {
+    "html_sha256": "b365e9766a5403bab5ceefe2ba98f33140bd0c6f158c9841119d4a6f86a1d5d2",
+    "metadata_sha256": "7c49a63eb8c7553bd6e473dfd92499efbbb68dd9a6c2b484f14dc07f34a40bca",
+    "structure_sha256": "69bafb44ee37a911c743ffa05689998740c3b6d5848473043a235557e2508af2",
+    "text_sha256": "bf0847dd11a3d0d9a11fdb8e619fc0f8a10977b4ae34583c5bff5bcab4083b97",
+    "translation_metadata_sha256": "250214ad077ac11cb126b6e5391858ae7e713703f9245f31d1aeac412bdfbc28"
+  },
+  "html": "<article data-article-id=\"b5daab9b-c131-4b0c-9fe4-3f77bba81e8f\">\n  <blockquote><p><strong><em>“Be still, and know that I am God.” Psalms 46:10</em></strong></p></blockquote>\n  <figure><img src=\"/images/articles/b5daab9b-c131-4b0c-9fe4-3f77bba81e8f-1.jpg\" alt=\"A seated figure silhouetted beside sunlit water.\"></figure>\n  <p class=\"poem\">Within the depths of silence rings<br>\n    A voice with message clear.<br>\n    For in the calm, a hallowed psalm<br>\n    Delivers weary souls the balm:<br>\n    Be still for Christ is near.</p>\n  <p class=\"poem\">Be still, the voice of God<br>\n    Is heard but in the silent hour.<br>\n    Revealing grace to Adam’s race,<br>\n    Redeeming souls from sin’s disgrace,<br>\n    The voice of truth and power.</p>\n  <p class=\"poem\">The power of silent suffering<br>\n    Peals through the midnight air.<br>\n    In blood and tears, while wrestling fears<br>\n    Our sin is borne by grief He wears<br>\n    While angels grace the prayer.</p>\n  <p class=\"poem\">In quietness He bore<br>\n    The cross their fury to release.<br>\n    Amidst the blows from wrathful foes<br>\n    The silent lamb in triumph rose<br>\n    With confidence and peace.</p>\n  <p class=\"poem\">Amassed, the countless hurried throng<br>\n    Moves on in dismal gloom.<br>\n    The clanging beat, the rampant street,<br>\n    The raging pulse and hurried feet,<br>\n    At last will meet its doom.</p>\n  <p class=\"poem\">With quietness and confidence<br>\n    From thrashing din resign.<br>\n    Arise fair things that stillness brings,<br>\n    The melody that silence sings,<br>\n    Oh joy, that He is mine.</p>\n</article>\n",
+  "repository": "trueChristian/berean-voice",
+  "revision": "d9c815975966c7850cf4b10ad7245f8526f2a5a1",
+  "translation_key": "23d35abcc7e1a5f2389e2e7d070bc50b1a802b39006765808c410e2f1ddf9bdd"
+}

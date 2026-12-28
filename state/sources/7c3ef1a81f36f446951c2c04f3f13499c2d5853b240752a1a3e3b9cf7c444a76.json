@@ -1,0 +1,259 @@
+{
+  "article": {
+    "byline": {
+      "authors": [
+        {
+          "name": "David Miller",
+          "role": "for the Editorial Team"
+        }
+      ],
+      "raw": "David Miller\nfor the Editorial Team"
+    },
+    "categories": {
+      "additional": [],
+      "primary": "9e94ac9c-a808-540e-9c71-be0d8731d5a1"
+    },
+    "id": "0d9615c5-58f3-4d75-b5d2-9cc2b51aa099",
+    "images": [
+      {
+        "alt": "",
+        "caption": null,
+        "credit": null,
+        "public_path": "/images/articles/0d9615c5-58f3-4d75-b5d2-9cc2b51aa099-1.png",
+        "repository_path": "public/images/articles/0d9615c5-58f3-4d75-b5d2-9cc2b51aa099-1.png",
+        "rights_note": "No individual creator credit is printed. No separate licence is stated. PDF page 3 has one flattened sRGB scan (object 19) and invisible text, with no recoverable separate artwork or overlay. The quill and inkwell are isolated from the heading and scanned paper using the printed ink density. The page credit refers to the photograph.",
+        "role": "decorative section illustration",
+        "sequence": 1,
+        "source_page": 3,
+        "transformation": {
+          "alpha_extraction": "Exclude adjacent type using the source crop polygon. Invert the grayscale levels from 23% to 75% to form a continuous opacity mask. Limit edge intensity to 23% to remove the light paper fringe before vertical resampling.",
+          "clip_polygon_pixels": [
+            [
+              0,
+              0
+            ],
+            [
+              360,
+              0
+            ],
+            [
+              360,
+              200
+            ],
+            [
+              246,
+              474
+            ],
+            [
+              246,
+              744
+            ],
+            [
+              0,
+              744
+            ]
+          ],
+          "color_encoding": "sRGB",
+          "crop_pixels": [
+            16,
+            24,
+            377,
+            769
+          ],
+          "flip": null,
+          "method": "Crop at native scan coordinates, then apply vertical Lanczos resampling to match the PDF placement. Width and orientation are unchanged.",
+          "output_dimensions": [
+            361,
+            755
+          ],
+          "placed_page_dimensions_points": [
+            612,
+            792
+          ],
+          "png_encoding": "RGBA PNG using the original sRGB profile (PDF object 11). Paper is transparent, including inside the ink outlines.",
+          "rotation_degrees": 0,
+          "source_dimensions": [
+            2584,
+            3299
+          ],
+          "source_object": 19,
+          "vertical_scale_to_pdf_placement": 1.0136404971203394
+        },
+        "verification": {
+          "browser_compatible_renderer": "Skia Canvas (@napi-rs/canvas)",
+          "color_space": "sRGB",
+          "complete_decode": "passed_without_warnings",
+          "complete_decoders": [
+            "Pillow",
+            "FFmpeg"
+          ],
+          "container": "RGBA PNG",
+          "overlay_audit": "verified_by_ai",
+          "transparency": "Checked on white, light grey and dark grey, including the openings in the printed strokes.",
+          "visual_against_pdf": "verified_by_ai"
+        }
+      },
+      {
+        "alt": "David Miller’s signature.",
+        "caption": null,
+        "credit": null,
+        "public_path": "/images/articles/0d9615c5-58f3-4d75-b5d2-9cc2b51aa099-2.png",
+        "repository_path": "public/images/articles/0d9615c5-58f3-4d75-b5d2-9cc2b51aa099-2.png",
+        "rights_note": "No individual creator credit is printed. No separate licence is stated. PDF page 3 has one flattened sRGB scan (object 19) and invisible text, with no recoverable separate artwork or overlay. The handwritten signature is isolated from the scanned paper and the typed sign-off. The descending stroke ends where it meets the printed name. The page credit refers to the photograph.",
+        "role": "author signature",
+        "sequence": 2,
+        "source_page": 3,
+        "transformation": {
+          "alpha_extraction": "Exclude adjacent type using the source crop polygon. Invert the grayscale levels from 10% to 73% to form a continuous opacity mask. Limit edge intensity to 10% to remove the light paper fringe before vertical resampling.",
+          "clip_polygon_pixels": [
+            [
+              0,
+              0
+            ],
+            [
+              503,
+              0
+            ],
+            [
+              503,
+              190
+            ],
+            [
+              281,
+              190
+            ],
+            [
+              281,
+              179
+            ],
+            [
+              279,
+              174
+            ],
+            [
+              0,
+              174
+            ]
+          ],
+          "color_encoding": "sRGB",
+          "crop_pixels": [
+            1232,
+            2174,
+            1736,
+            2365
+          ],
+          "flip": null,
+          "method": "Crop at native scan coordinates, then apply vertical Lanczos resampling to match the PDF placement. Width and orientation are unchanged.",
+          "output_dimensions": [
+            504,
+            194
+          ],
+          "placed_page_dimensions_points": [
+            612,
+            792
+          ],
+          "png_encoding": "RGBA PNG using the original sRGB profile (PDF object 11). Paper is transparent, including inside the ink outlines.",
+          "rotation_degrees": 0,
+          "source_dimensions": [
+            2584,
+            3299
+          ],
+          "source_object": 19,
+          "vertical_scale_to_pdf_placement": 1.0136404971203394
+        },
+        "verification": {
+          "browser_compatible_renderer": "Skia Canvas (@napi-rs/canvas)",
+          "color_space": "sRGB",
+          "complete_decode": "passed_without_warnings",
+          "complete_decoders": [
+            "Pillow",
+            "FFmpeg"
+          ],
+          "container": "RGBA PNG",
+          "overlay_audit": "verified_by_ai",
+          "transparency": "Checked on white, light grey and dark grey, including the openings in the printed strokes.",
+          "visual_against_pdf": "verified_by_ai"
+        }
+      },
+      {
+        "alt": "Robin perched on a sloping branch.",
+        "caption": null,
+        "credit": "© Adobe Stock Images",
+        "public_path": "/images/articles/0d9615c5-58f3-4d75-b5d2-9cc2b51aa099-3.jpg",
+        "repository_path": "public/images/articles/0d9615c5-58f3-4d75-b5d2-9cc2b51aa099-3.jpg",
+        "rights_note": "The masthead credits the photograph by page. No separate licence is stated. PDF page 3 has one flattened sRGB scan (object 19) and invisible text, with no recoverable separate artwork or overlay. The bird and branch are cropped below the signature and text. The pale transition at the left is part of the scan.",
+        "role": "closing photograph",
+        "sequence": 3,
+        "source_page": 3,
+        "transformation": {
+          "color_encoding": "sRGB",
+          "crop_pixels": [
+            1216,
+            2448,
+            2584,
+            3294
+          ],
+          "flip": null,
+          "jpeg_encoding": "Baseline RGB JPEG with the original sRGB ICC profile (object 11) and 300 dpi JFIF density.",
+          "method": "Crop at native scan coordinates, then apply vertical Lanczos resampling to match the PDF placement. Width and orientation are unchanged.",
+          "output_dimensions": [
+            1368,
+            858
+          ],
+          "placed_page_dimensions_points": [
+            612,
+            792
+          ],
+          "rotation_degrees": 0,
+          "source_dimensions": [
+            2584,
+            3299
+          ],
+          "source_object": 19,
+          "vertical_scale_to_pdf_placement": 1.0136404971203394
+        },
+        "verification": {
+          "browser_compatible_renderer": "Skia Canvas (@napi-rs/canvas)",
+          "color_space": "sRGB",
+          "complete_decode": "passed_without_warnings",
+          "complete_decoders": [
+            "Pillow",
+            "FFmpeg"
+          ],
+          "container": "baseline JPEG with nonzero density and EOI at EOF",
+          "overlay_audit": "verified_by_ai",
+          "visual_against_pdf": "verified_by_ai"
+        }
+      }
+    ],
+    "issue_id": "e9f346ca-e231-4991-904f-77f028c7dd70",
+    "rights": {
+      "article_specific_permission_notice_detected": false,
+      "status": "eligible"
+    },
+    "section": "From the Editor",
+    "sequence": 1,
+    "series": null,
+    "source_pages": {
+      "end": 3,
+      "start": 3
+    },
+    "subtitle": null,
+    "title": "From the Editor",
+    "topics": [
+      "6a3e7d22-888c-5e67-b5bc-d631d5871987",
+      "565f773d-5aae-54fd-ad75-4a0f1c196a01"
+    ]
+  },
+  "fingerprints": {
+    "html_sha256": "19cf296e01f475b43f3a62023eca559e15a29d31459226dff7f1d2a150350e7e",
+    "metadata_sha256": "f09b9a4b003d9ca89fdd56a2c459aa20f71e1d035dea1c597de3ece0854b3c2d",
+    "structure_sha256": "aac31d759c70e002894eeaed4387b72cbe8c075349b18645394ff5dfab5ef319",
+    "text_sha256": "91ecb040a6ec66507181e74f3469a2b2f55a2506a77606684363730531cf1ce1",
+    "translation_metadata_sha256": "0a91f3630ff2baaf14705cb1c2a45da71c5f68a33b3c3d44d46fe50fcf881062"
+  },
+  "html": "<article data-article-id=\"0d9615c5-58f3-4d75-b5d2-9cc2b51aa099\">\n  <figure><img src=\"/images/articles/0d9615c5-58f3-4d75-b5d2-9cc2b51aa099-1.png\" alt=\"\"></figure>\n  <p class=\"drop-cap\">Greetings in the name of Jesus Christ our Lord and Saviour. I pray that you are well and prospering in His ways.</p>\n  <blockquote><p><em>“Elect according to the foreknowledge of God the Father, through sanctification of the Spirit, unto obedience and sprinkling of the blood of Jesus Christ: Grace unto you, and peace, be multiplied. Blessed be the God and Father of our Lord Jesus Christ, which according to his abundant mercy hath begotten us again unto a lively hope by the resurrection of Jesus Christ from the dead, To an inheritance incorruptible, and undefiled, and that fadeth not away, reserved in heaven for you, Who are kept by the power of God through faith unto salvation ready to be revealed in the last time. Wherein ye greatly rejoice . . . with joy unspeakable and full of glory:” 1 Pe 1:2-8</em></p></blockquote>\n  <p>This is my heart and hope for each of you. That the lively hope of an incorruptible inheritance, undefiled, and that doesn’t fade away, but is reserved in heaven for all that are kept by the power of God, would cause your soul to rejoice with joy unspeakable and full of glory.</p>\n  <p>Why would we not be rejoicing with the promise of such an inheritance? If there were a promise that at a certain date or event, an inheritance would be released to you in that value of $5,000,000 would you be anticipating that day at all? Would it relieve you of financial stress and allow you to help that person you have so long been wanting to? Or it might be a promise of health if you were promised a 95% chance of being able to walk again or be pain free after surgery. Wouldn’t you look forward to that and after the fact would there not be a great rejoicing?</p>\n  <p>It seems my biggest challenges to stay joyful come when I forget who I was and who I am now. Or when I fail to remember that I am who I am because of God’s foreknowledge and Jesus’ obedience in shedding His blood and being resurrected from the dead.</p>\n  <p>But life is filled with changes, some are difficult and challenging, others are wonderful and a blessing. So no matter where you are, what you are going through, or how bleak the future looks, there is hope. There is a LIVELY HOPE in Jesus Christ. If you know and have experienced this hope but are not now, just take some time and remember. If you aren’t sure what we are talking about, seek Jesus. His promise is that if you seek, you WILL find Him. And when you find him, you will experience that peace, that rest, that lively hope, and there will be a great rejoicing with JOY unspeakable and full of glory.</p>\n  <p>Once again, there have been changes at The Heartbeat of the Remnant. The editorial responsibilities have been shifted and spread out between a team instead of one individual. This change has affected me in that I was asked to join the team and thus the reason I am writing this editorial note. I am grateful to serve our Lord in this way. Our goal remains the same, to keep providing you with uplifting content in quarterly issues. You will notice we have combined the Spring and Summer issues this time. This is not a permanent change, but only for this issue as we work towards getting back onto our printing schedule.</p>\n  <p>Many years ago, I was young in the faith, seeking fellowship and trying to find my way. I would anxiously wait for the next issue of the Remnant. The articles on doctrines, church history, and practical Christian living had a profound impact on my life. I pray that all of you reading this are also finding the publication helpful and encouraging.</p>\n  <p>A big Thank You to all the authors who have contributed articles over the years. We greatly appreciate your contributions. If you have submitted an article but it hasn’t been published, please don’t take that as an indication that you shouldn’t submit another one. We try to balance the topics and fulfill requests for certain subjects so it can sometimes be a while before your article might be used.</p>\n  <p>Additionally, I would like to encourage new authors to contribute. Writing is a powerful way to share and preserve a lesson that we experienced or that God taught us. It is also a very effective way to share these experiences with others who may be seeking God for answers. When the spirit prompts you, don’t quench it. You never know who may be praying for an answer and God asked you to write it.</p>\n  <p>Submit your articles to editor@bereanvoice.org and if you don’t have access to email you may mail to P.O. Box 309 Nashville, Ohio 44661.</p>\n  <p>We are interested to hear your feedback, questions or concerns.</p>\n  <p>Until next time, may you rejoice with JOY UNSPEAKABLE AND FULL OF GLORY.</p>\n  <figure><img src=\"/images/articles/0d9615c5-58f3-4d75-b5d2-9cc2b51aa099-2.png\" alt=\"David Miller’s signature.\"></figure>\n  <p>David Miller<br><em>for the Editorial Team</em></p>\n  <figure><img src=\"/images/articles/0d9615c5-58f3-4d75-b5d2-9cc2b51aa099-3.jpg\" alt=\"Robin perched on a sloping branch.\"></figure>\n</article>\n",
+  "repository": "trueChristian/berean-voice",
+  "revision": "d9c815975966c7850cf4b10ad7245f8526f2a5a1",
+  "translation_key": "95cf6cacb857c026c88dca35b9e180e06906beb077b7cb0b70cdb894f87a04cc"
+}
