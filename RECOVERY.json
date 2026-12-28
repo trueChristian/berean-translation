@@ -3,9 +3,9 @@
   "automatic_enabled": true,
   "automatic_policy_version": 3,
   "budget_enforcement": "monthly_calendar_pacing",
-  "committed_usd": 2825.458963,
+  "committed_usd": 2825.373272,
   "counts": {
-    "active": 11664,
+    "active": 11663,
     "already_translated": 106,
     "human_reviewed_or_edited_protected": 2
   },
@@ -15436,14 +15436,6 @@
       "language": "cmn",
       "latest_task": "7c6a977506a50d325b6bf7a73b8c252b",
       "processing_status": "queued",
-      "reason": "active"
-    },
-    {
-      "accepted_cycles": 0,
-      "article_id": "47c2bd87-06a9-4c31-854b-84c64975d399",
-      "language": "cmn",
-      "latest_task": "7e2a341981513b4860aa83697844c72b",
-      "processing_status": "in_batch",
       "reason": "active"
     },
     {
@@ -94192,7 +94184,7 @@
     }
   ],
   "monthly_budget_usd": 120.0,
-  "settled_unused_usd": 2952.479692,
+  "settled_unused_usd": 2952.565383,
   "source_revision": "d9c815975966c7850cf4b10ad7245f8526f2a5a1",
   "spending_policy": "owner-2026-12-10-monthly-paced-spending",
   "usage_description": "Provider-reported usage priced at frozen rates; not invoice reconciliation"
