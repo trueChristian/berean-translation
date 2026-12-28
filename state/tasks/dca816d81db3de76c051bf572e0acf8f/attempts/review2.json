@@ -1,0 +1,32 @@
+{
+  "received_at": "2026-12-28T04:00:29+00:00",
+  "response": {
+    "content": "{\"findings\":[{\"location\":\"html: تاریخی پس منظر والا پیراگراف، جو «ہالینڈ، شمالی جرمنی اور پروشیا» سے شروع ہوتا ہے\",\"severity\":\"major\",\"source_quote\":\"“during the early years of the Anabaptist revivals of the 1500s”; “by the 1700s”; “By the late 1700s”\",\"suggested_fix\":\"اسی پیراگراف میں «1500ء کی دہائی میں» کو «سولہویں صدی میں»، «تاہم 1700ء کی دہائی تک» کو «تاہم اٹھارہویں صدی تک»، اور «1700ء کی دہائی کے اواخر تک» کو «اٹھارہویں صدی کے اواخر تک» سے بدلیں۔ باقی متن اور HTML برقرار رکھیں۔\",\"translation_quote\":\"«1500ء کی دہائی میں انابپتسمہ دینے والوں کی احیا کی تحریکوں کے ابتدائی برسوں میں»؛ «تاہم 1700ء کی دہائی تک»؛ «1700ء کی دہائی کے اواخر تک»\"}],\"findings_complete\":true,\"passed\":false,\"score\":94}",
+    "content_bytes": 1043,
+    "content_evidence_truncated": false,
+    "content_sha256": "89114d0e9d937493c9d954396b455d04ecff81b194f30fe0108f858a46e8a4e7",
+    "finish_reason": "stop",
+    "model": "gpt-6.1-sol",
+    "outcome": "structured_response",
+    "provider_failure": null,
+    "usage": {
+      "completion_tokens": 423,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 156,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 17369,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 16266,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 17792
+    }
+  },
+  "review_attempts": 1,
+  "stage": "review2",
+  "translation_attempts": 1
+}

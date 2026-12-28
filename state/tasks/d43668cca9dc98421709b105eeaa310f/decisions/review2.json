@@ -1,0 +1,14 @@
+{
+  "findings": [
+    {
+      "location": "translation.html，首段（p.lead.drop-cap）",
+      "severity": "major",
+      "source_quote": "a South Seas island",
+      "suggested_fix": "将“南海的一座岛上”改为“南太平洋的一座岛上”。",
+      "translation_quote": "南海的一座岛上"
+    }
+  ],
+  "outcome": "quality_rejection",
+  "reason": null,
+  "stage": "review2"
+}

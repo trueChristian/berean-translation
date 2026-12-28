@@ -5,7 +5,6 @@
   "autonomous_recovery": true,
   "base_html_sha256": null,
   "base_metadata_sha256": null,
-  "batch": "6438dcd0898c4e5ea1723703c666c745",
   "campaign": "auto-6264f3dcd135e87f6ad50a98bcb7a4c84e5d45a11af26061b0b02dc4a8d03888",
   "created_at": "2026-12-10T07:27:04+00:00",
   "events": [
@@ -28,18 +27,40 @@
         },
         "total_tokens": 37678
       }
+    },
+    {
+      "model": "gpt-6.1-sol",
+      "stage": "review2",
+      "usage": {
+        "completion_tokens": 254,
+        "completion_tokens_details": {
+          "accepted_prediction_tokens": 0,
+          "audio_tokens": 0,
+          "reasoning_tokens": 128,
+          "rejected_prediction_tokens": 0
+        },
+        "prompt_tokens": 25066,
+        "prompt_tokens_details": {
+          "audio_tokens": 0,
+          "cache_write_tokens": 23963,
+          "cached_tokens": 1100
+        },
+        "total_tokens": 25320
+      }
     }
   ],
-  "failure_kind": "structured_response",
+  "failure": "Final review failed; a recovery continuation must pass admission",
+  "failure_kind": "quality_rejection",
   "findings": [
     {
-      "location": "HTML/metadata contract",
-      "severity": "critical",
-      "source_quote": "",
-      "suggested_fix": "HTML structure, IDs, links, or immutable attributes changed; first difference at signature[394]: source /article[1]/section[1]/p[1]/em[1] ('start', 'em', ()); translation /article[1]/section[1]/p[1] ('end', 'p')",
-      "translation_quote": ""
+      "location": "translation.html，首段（p.lead.drop-cap）",
+      "severity": "major",
+      "source_quote": "a South Seas island",
+      "suggested_fix": "将“南海的一座岛上”改为“南太平洋的一座岛上”。",
+      "translation_quote": "南海的一座岛上"
     }
   ],
+  "finished_at": "2026-12-28T04:00:28+00:00",
   "id": "d43668cca9dc98421709b105eeaa310f",
   "issue_id": "e4a7fc78-9aac-5bb1-9566-12c2a6c03eff",
   "language": "cmn",
@@ -128,9 +149,11 @@
     }
   },
   "protected": false,
+  "quality_score": 97,
   "rejection_reason": "Audit the full candidate against the authoritative English and substantiate each finding",
   "review_attempts": 1,
   "review_model": "gpt-6.1-sol",
+  "review_model_actual": "gpt-6.1-sol",
   "source_snapshot": "state/sources/16e9ec026a3f8ee93067448d8dae005a3c2da253ca1e93ba1a8e3f97d617f7fc.json",
   "stage": "review2",
   "stage_budget": {
@@ -144,7 +167,7 @@
     "total_reserved_usd": 1.090643,
     "version": 1
   },
-  "status": "in_batch",
+  "status": "not_ready",
   "translation_attempts": 1,
   "translation_key": "04b8d0bd0c661c7c1e08511390c13857b08a26a0c950e7f8a20a1402f175f118",
   "translation_model_actual": "gpt-6.1-sol"

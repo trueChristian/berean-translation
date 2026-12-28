@@ -1,0 +1,32 @@
+{
+  "received_at": "2026-12-28T04:00:28+00:00",
+  "response": {
+    "content": "{\n  \"findings\": [\n    {\n      \"location\": \"translation.html，首段（p.lead.drop-cap）\",\n      \"severity\": \"major\",\n      \"source_quote\": \"a South Seas island\",\n      \"suggested_fix\": \"将“南海的一座岛上”改为“南太平洋的一座岛上”。\",\n      \"translation_quote\": \"南海的一座岛上\"\n    }\n  ],\n  \"findings_complete\": true,\n  \"passed\": false,\n  \"score\": 97\n}",
+    "content_bytes": 388,
+    "content_evidence_truncated": false,
+    "content_sha256": "76c066589a67f1c1c03623921649ccd082969147e04a98584b5478eb0ddfd599",
+    "finish_reason": "stop",
+    "model": "gpt-6.1-sol",
+    "outcome": "structured_response",
+    "provider_failure": null,
+    "usage": {
+      "completion_tokens": 254,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 128,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 25066,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 23963,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 25320
+    }
+  },
+  "review_attempts": 1,
+  "stage": "review2",
+  "translation_attempts": 1
+}

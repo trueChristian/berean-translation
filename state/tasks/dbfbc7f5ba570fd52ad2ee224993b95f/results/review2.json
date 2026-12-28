@@ -1,0 +1,38 @@
+{
+  "provenance": {
+    "model": "gpt-6.1-sol",
+    "request_id": "cf624482-77b2-40df-9f4c-eff7bcac520a",
+    "response_id": "chatcmpl-EzwABVjLACXsKU2HMQDxdkNnHUb5L",
+    "usage": {
+      "completion_tokens": 176,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 64,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 16305,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 15202,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 16481
+    }
+  },
+  "received_at": "2026-12-28T04:00:29+00:00",
+  "result": {
+    "findings": [
+      {
+        "location": "translation.html, orodha ya matumizi rahisi, kipengele cha sita",
+        "severity": "minor",
+        "source_quote": "If it is hanging down—pull it up.",
+        "suggested_fix": "<li>Kama kinaning’inia chini—kivute juu.</li>",
+        "translation_quote": "<li>Kama kinening’inia chini—kivute juu.</li>"
+      }
+    ],
+    "findings_complete": true,
+    "passed": true,
+    "score": 98
+  }
+}

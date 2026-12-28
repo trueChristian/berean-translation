@@ -1,0 +1,38 @@
+{
+  "provenance": {
+    "model": "gpt-6.1-sol",
+    "request_id": "d46c2f46-2e1f-4fb7-966e-38041da71448",
+    "response_id": "chatcmpl-EzwAGZMTzVablAPTMk5OJJZDLGYEG",
+    "usage": {
+      "completion_tokens": 181,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 69,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 8823,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 7720,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 9004
+    }
+  },
+  "received_at": "2026-12-28T04:00:29+00:00",
+  "result": {
+    "findings": [
+      {
+        "location": "translation.html: aya inayoanza “Tunapodhani kwamba tuko karibu zaidi”",
+        "severity": "minor",
+        "source_quote": "the goal God has for us now",
+        "suggested_fix": "Badilisha “lengo ambalo Mungu analotutakia sasa” kuwa “lengo ambalo Mungu anatutakia sasa”.",
+        "translation_quote": "lengo ambalo Mungu analotutakia sasa"
+      }
+    ],
+    "findings_complete": true,
+    "passed": true,
+    "score": 98
+  }
+}
