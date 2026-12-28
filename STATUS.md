@@ -2,15 +2,15 @@
 
 Generated from the pinned source catalogue and durable work records. No API call is made by this report.
 
-Generated: 2026-12-28T12:41:19+00:00.
+Generated: 2026-12-28T16:19:15+00:00.
 Published means an accepted translation is exportable here; live deployment is verified separately.
 Target categories are disjoint. Accepted publications remain published during replacement work. Source-stale versions and replacement outcomes are reported separately.
 Ready means source-compatible and exportable here; live deployment is verified separately.
 Finished means processing has stopped, not that every requested translation passed. Held items still need action.
 
-Observed English revision: `ccefc5a5c3d79409cc78319f94b5490718d30670`
+Observed English revision: `d9c815975966c7850cf4b10ad7245f8526f2a5a1`
 
-Total target: 23360 article/language pairs. published: 12014 | unstarted: 0 | queued: 11344 | active: 2 | held without publication: 0.
+Total target: 23560 article/language pairs. published: 12014 | unstarted: 0 | queued: 11544 | active: 2 | held without publication: 0.
 
 Last collection: 2026-12-28T12:29:44+00:00; newly published: 1; stop reason: wait_budget_exhausted; submitted batches remaining: 0.
 
@@ -19,10 +19,10 @@ New API batch submissions are spaced by 180 seconds. The next interval opens at 
 ## Monthly spending pace
 
 UTC month: 2026-12. Monthly limit: $120.000000. Allowance is released continuously across the actual calendar month.
-Released so far: $106.564538. Recorded usage at frozen prices: $103.557014. Unresolved request reservations: $1.131691.
-Available for a new request: $1.875833. Remaining monthly headroom: $15.311295.
+Released so far: $107.150007. Recorded usage at frozen prices: $103.557014. Unresolved request reservations: $1.131691.
+Available for a new request: $2.461302. Remaining monthly headroom: $15.311295.
 Reservations are conservative potential charges, not a provider invoice. Collection, reconciliation and publication continue while new purchases wait.
-Calculated at 2026-12-28T12:42:00.495061+00:00. [Detailed allowance and accounting diagnostics](state/monthly-budget-status.json).
+Calculated at 2026-12-28T16:19:48.157799+00:00. [Detailed allowance and accounting diagnostics](state/monthly-budget-status.json).
 
 | Issue selector | Articles | Published / target | Unstarted | Queued / admission | Active | Held without publication | Source stale | Failed replacements |
 | --- | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: |
@@ -126,31 +126,32 @@ Calculated at 2026-12-28T12:42:00.495061+00:00. [Detailed allowance and accounti
 | `heartbeat-remnant-2000-11` | 16 | 0 / 320 | 0 | 320 | 0 | 0 | 0 | 0 |
 | `heartbeat-remnant-2000-09` | 13 | 0 / 260 | 0 | 260 | 0 | 0 | 0 | 0 |
 | `heartbeat-remnant-2002-11` | 12 | 165 / 240 | 0 | 75 | 0 | 0 | 0 | 0 |
+| `heartbeat-remnant-2026-spring-summer` | 10 | 0 / 200 | 0 | 200 | 0 | 0 | 0 | 0 |
 
 ## Language readiness
 
 | Language | Published / source articles | Unstarted | Queued / admission | Active | Held without publication | Source stale | Failed replacements | Human reviewed | Corrected candidates |
 | --- | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: |
-| `cmn` (zh-Hans) | 575 / 1168 | 0 | 593 | 0 | 0 | 8 | 5 | 0 | 165 |
-| `hin` (hi) | 586 / 1168 | 0 | 582 | 0 | 0 | 7 | 7 | 0 | 186 |
-| `spa` (es) | 624 / 1168 | 0 | 544 | 0 | 0 | 10 | 5 | 0 | 159 |
-| `ara` (ar) | 596 / 1168 | 0 | 572 | 0 | 0 | 7 | 9 | 0 | 201 |
-| `fra` (fr) | 616 / 1168 | 0 | 552 | 0 | 0 | 9 | 9 | 0 | 167 |
-| `ben` (bn) | 585 / 1168 | 0 | 583 | 0 | 0 | 9 | 7 | 0 | 166 |
-| `por` (pt) | 620 / 1168 | 0 | 547 | 1 | 0 | 9 | 6 | 0 | 146 |
-| `ind` (id) | 615 / 1168 | 0 | 553 | 0 | 0 | 15 | 6 | 0 | 162 |
-| `urd` (ur) | 583 / 1168 | 0 | 585 | 0 | 0 | 10 | 5 | 0 | 180 |
-| `rus` (ru) | 592 / 1168 | 0 | 576 | 0 | 0 | 9 | 6 | 0 | 193 |
-| `deu` (de) | 599 / 1168 | 0 | 569 | 0 | 0 | 4 | 4 | 0 | 154 |
-| `nld` (nl) | 615 / 1168 | 0 | 553 | 0 | 0 | 9 | 9 | 0 | 178 |
-| `afr` (af) | 624 / 1168 | 0 | 544 | 0 | 0 | 10 | 9 | 24 | 195 |
-| `swa` (sw) | 566 / 1168 | 0 | 602 | 0 | 0 | 7 | 7 | 0 | 182 |
-| `kor` (ko) | 590 / 1168 | 0 | 578 | 0 | 0 | 9 | 5 | 0 | 166 |
-| `ita` (it) | 614 / 1168 | 0 | 554 | 0 | 0 | 10 | 7 | 0 | 165 |
-| `heb` (he) | 589 / 1168 | 0 | 579 | 0 | 0 | 6 | 5 | 0 | 177 |
-| `ell` (el) | 612 / 1168 | 0 | 556 | 0 | 0 | 8 | 9 | 0 | 185 |
-| `swe` (sv) | 611 / 1168 | 0 | 557 | 0 | 0 | 7 | 7 | 0 | 179 |
-| `nob` (nb) | 602 / 1168 | 0 | 565 | 1 | 0 | 5 | 8 | 0 | 175 |
+| `cmn` (zh-Hans) | 575 / 1178 | 0 | 603 | 0 | 0 | 8 | 5 | 0 | 165 |
+| `hin` (hi) | 586 / 1178 | 0 | 592 | 0 | 0 | 7 | 7 | 0 | 186 |
+| `spa` (es) | 624 / 1178 | 0 | 554 | 0 | 0 | 10 | 5 | 0 | 159 |
+| `ara` (ar) | 596 / 1178 | 0 | 582 | 0 | 0 | 7 | 9 | 0 | 201 |
+| `fra` (fr) | 616 / 1178 | 0 | 562 | 0 | 0 | 9 | 9 | 0 | 167 |
+| `ben` (bn) | 585 / 1178 | 0 | 593 | 0 | 0 | 9 | 7 | 0 | 166 |
+| `por` (pt) | 620 / 1178 | 0 | 557 | 1 | 0 | 9 | 6 | 0 | 146 |
+| `ind` (id) | 615 / 1178 | 0 | 563 | 0 | 0 | 15 | 6 | 0 | 162 |
+| `urd` (ur) | 583 / 1178 | 0 | 595 | 0 | 0 | 10 | 5 | 0 | 180 |
+| `rus` (ru) | 592 / 1178 | 0 | 586 | 0 | 0 | 9 | 6 | 0 | 193 |
+| `deu` (de) | 599 / 1178 | 0 | 579 | 0 | 0 | 4 | 4 | 0 | 154 |
+| `nld` (nl) | 615 / 1178 | 0 | 563 | 0 | 0 | 9 | 9 | 0 | 178 |
+| `afr` (af) | 624 / 1178 | 0 | 554 | 0 | 0 | 10 | 9 | 24 | 195 |
+| `swa` (sw) | 566 / 1178 | 0 | 612 | 0 | 0 | 7 | 7 | 0 | 182 |
+| `kor` (ko) | 590 / 1178 | 0 | 588 | 0 | 0 | 9 | 5 | 0 | 166 |
+| `ita` (it) | 614 / 1178 | 0 | 564 | 0 | 0 | 10 | 7 | 0 | 165 |
+| `heb` (he) | 589 / 1178 | 0 | 589 | 0 | 0 | 6 | 5 | 0 | 177 |
+| `ell` (el) | 612 / 1178 | 0 | 566 | 0 | 0 | 8 | 9 | 0 | 185 |
+| `swe` (sv) | 611 / 1178 | 0 | 567 | 0 | 0 | 7 | 7 | 0 | 179 |
+| `nob` (nb) | 602 / 1178 | 0 | 575 | 1 | 0 | 5 | 8 | 0 | 175 |
 
 ## Issue / language work
 
@@ -2158,6 +2159,26 @@ Every source issue and configured language appears, including unstarted work. Re
 | `heartbeat-remnant-2002-11` | `ell` | 8 / 12 | 0 | 4 | 0 | 0 | 0 |
 | `heartbeat-remnant-2002-11` | `swe` | 9 / 12 | 0 | 3 | 0 | 0 | 0 |
 | `heartbeat-remnant-2002-11` | `nob` | 7 / 12 | 0 | 5 | 0 | 0 | 0 |
+| `heartbeat-remnant-2026-spring-summer` | `cmn` | 0 / 10 | 0 | 10 | 0 | 0 | 0 |
+| `heartbeat-remnant-2026-spring-summer` | `hin` | 0 / 10 | 0 | 10 | 0 | 0 | 0 |
+| `heartbeat-remnant-2026-spring-summer` | `spa` | 0 / 10 | 0 | 10 | 0 | 0 | 0 |
+| `heartbeat-remnant-2026-spring-summer` | `ara` | 0 / 10 | 0 | 10 | 0 | 0 | 0 |
+| `heartbeat-remnant-2026-spring-summer` | `fra` | 0 / 10 | 0 | 10 | 0 | 0 | 0 |
+| `heartbeat-remnant-2026-spring-summer` | `ben` | 0 / 10 | 0 | 10 | 0 | 0 | 0 |
+| `heartbeat-remnant-2026-spring-summer` | `por` | 0 / 10 | 0 | 10 | 0 | 0 | 0 |
+| `heartbeat-remnant-2026-spring-summer` | `ind` | 0 / 10 | 0 | 10 | 0 | 0 | 0 |
+| `heartbeat-remnant-2026-spring-summer` | `urd` | 0 / 10 | 0 | 10 | 0 | 0 | 0 |
+| `heartbeat-remnant-2026-spring-summer` | `rus` | 0 / 10 | 0 | 10 | 0 | 0 | 0 |
+| `heartbeat-remnant-2026-spring-summer` | `deu` | 0 / 10 | 0 | 10 | 0 | 0 | 0 |
+| `heartbeat-remnant-2026-spring-summer` | `nld` | 0 / 10 | 0 | 10 | 0 | 0 | 0 |
+| `heartbeat-remnant-2026-spring-summer` | `afr` | 0 / 10 | 0 | 10 | 0 | 0 | 0 |
+| `heartbeat-remnant-2026-spring-summer` | `swa` | 0 / 10 | 0 | 10 | 0 | 0 | 0 |
+| `heartbeat-remnant-2026-spring-summer` | `kor` | 0 / 10 | 0 | 10 | 0 | 0 | 0 |
+| `heartbeat-remnant-2026-spring-summer` | `ita` | 0 / 10 | 0 | 10 | 0 | 0 | 0 |
+| `heartbeat-remnant-2026-spring-summer` | `heb` | 0 / 10 | 0 | 10 | 0 | 0 | 0 |
+| `heartbeat-remnant-2026-spring-summer` | `ell` | 0 / 10 | 0 | 10 | 0 | 0 | 0 |
+| `heartbeat-remnant-2026-spring-summer` | `swe` | 0 / 10 | 0 | 10 | 0 | 0 | 0 |
+| `heartbeat-remnant-2026-spring-summer` | `nob` | 0 / 10 | 0 | 10 | 0 | 0 | 0 |
 
 ## Automatic archive work
 
@@ -2173,7 +2194,7 @@ Progressing repairs can continue beyond three historical cycles. Repeated or unc
 Accepted shared allocations: $6.000000 across 6 runs. Allocations are not recycled after failure or cancellation.
 Separately authorized manual workflow allocations: $160.000000 across 10 accepted runs. Historical per-campaign allocations remain audit data. Current global spending controls apply to new purchases.
 [Recovery frontier](RECOVERY.json) lists missing work, admission holds, latest task outcomes and explicit blocking reasons. It is a derived report, not spending authority.
-active: 11508 | already_translated: 106 | human_reviewed_or_edited_protected: 2
+active: 11508 | already_translated: 106 | human_reviewed_or_edited_protected: 2 | pending_automatic_admission: 200
 A finished original campaign remains historical; current publication readiness is shown in the issue/language rows.
 
 ## Preserved overlong negative reviews
