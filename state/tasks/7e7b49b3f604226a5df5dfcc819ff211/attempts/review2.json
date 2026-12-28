@@ -1,0 +1,32 @@
+{
+  "received_at": "2026-12-28T20:54:45+00:00",
+  "response": {
+    "content": "{\"findings\":[{\"location\":\"Poem, line beginning “Where storms will show…”\",\"severity\":\"major\",\"source_quote\":\"Where storms will show your mastery;\",\"suggested_fix\":\"Where storms will show your power/control: “ambako dhoruba zitaonyesha uwezo wako”;\",\"translation_quote\":\"ambako dhoruba zitaonyesha ukuu wako;\"},{\"location\":\"Second stanza, first line\",\"severity\":\"minor\",\"source_quote\":\"We ask You to push back / The horizons of our hopes;\",\"suggested_fix\":\"Use a more idiomatic phrase conveying that our hopes’ horizons are widened, for example: “Tunakuomba upanue upeo wa matumaini yetu;”\",\"translation_quote\":\"Tunakuomba urudishe nyuma / Mipaka ya upeo wa matumaini yetu;\"}],\"findings_complete\":true,\"passed\":false,\"score\":93}",
+    "content_bytes": 743,
+    "content_evidence_truncated": false,
+    "content_sha256": "f17e669e57fe1176514398814b8289736cdaf0a22a10e18c6ba0a4900b85e132",
+    "finish_reason": "stop",
+    "model": "gpt-6-luna",
+    "outcome": "structured_response",
+    "provider_failure": null,
+    "usage": {
+      "completion_tokens": 811,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 611,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 1983,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 1980,
+        "cached_tokens": 0
+      },
+      "total_tokens": 2794
+    }
+  },
+  "review_attempts": 2,
+  "stage": "review2",
+  "translation_attempts": 2
+}

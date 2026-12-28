@@ -5,7 +5,6 @@
   "autonomous_recovery": false,
   "base_html_sha256": null,
   "base_metadata_sha256": null,
-  "batch": "df49f25738eb4ce7832c8b095c235b1a",
   "campaign": "auto-7478650ed5f8b23661af21c276f303c5e9e8743603a5d13a416183aaf01cf4a0",
   "created_at": "2026-12-07T09:07:23+00:00",
   "events": [
@@ -68,18 +67,47 @@
         },
         "total_tokens": 2454
       }
+    },
+    {
+      "model": "gpt-6-luna",
+      "stage": "review2",
+      "usage": {
+        "completion_tokens": 811,
+        "completion_tokens_details": {
+          "accepted_prediction_tokens": 0,
+          "audio_tokens": 0,
+          "reasoning_tokens": 611,
+          "rejected_prediction_tokens": 0
+        },
+        "prompt_tokens": 1983,
+        "prompt_tokens_details": {
+          "audio_tokens": 0,
+          "cache_write_tokens": 1980,
+          "cached_tokens": 0
+        },
+        "total_tokens": 2794
+      }
     }
   ],
-  "failure_kind": "structured_response",
+  "failure": "Final review failed; a recovery continuation must pass admission",
+  "failure_kind": "quality_rejection",
   "findings": [
     {
-      "location": "Title and poem refrain: opening line, stanza beginning “With the abundance…”, and stanza beginning “Disturb us, Lord, to dare…”",
+      "location": "Poem, line beginning “Where storms will show…”",
       "severity": "major",
-      "source_quote": "“Disturb us, Lord,” (title: “Disturb us, Lord”; refrain repeated in the poem)",
-      "suggested_fix": "Use “Utusumbue, Bwana” for the title and each refrain. “Tutusumbue” makes “we” the subject rather than addressing the Lord to disturb us.",
-      "translation_quote": "Title: “Tutusumbue, Bwana”; poem: “Tutusumbue, Bwana, wakati” (twice) and “Tutusumbue, Bwana, ili tuthubutu kwa ujasiri zaidi”"
+      "source_quote": "Where storms will show your mastery;",
+      "suggested_fix": "Where storms will show your power/control: “ambako dhoruba zitaonyesha uwezo wako”;",
+      "translation_quote": "ambako dhoruba zitaonyesha ukuu wako;"
+    },
+    {
+      "location": "Second stanza, first line",
+      "severity": "minor",
+      "source_quote": "We ask You to push back / The horizons of our hopes;",
+      "suggested_fix": "Use a more idiomatic phrase conveying that our hopes’ horizons are widened, for example: “Tunakuomba upanue upeo wa matumaini yetu;”",
+      "translation_quote": "Tunakuomba urudishe nyuma / Mipaka ya upeo wa matumaini yetu;"
     }
   ],
+  "finished_at": "2026-12-28T20:54:45+00:00",
   "id": "7e7b49b3f604226a5df5dfcc819ff211",
   "issue_id": "05538f8e-6560-5f96-b313-890e87c05daf",
   "language": "swa",
@@ -168,7 +196,7 @@
     }
   },
   "protected": false,
-  "quality_score": 91,
+  "quality_score": 93,
   "rejection_reason": "Audit the full candidate against the authoritative English and substantiate each finding",
   "review_attempts": 2,
   "review_model": "gpt-6-luna",
@@ -188,7 +216,7 @@
     "total_reserved_usd": 0.085974,
     "version": 1
   },
-  "status": "in_batch",
+  "status": "not_ready",
   "translation_attempts": 2,
   "translation_key": "f09293496cf7064cac9d811c142aa21cf794debdc06f581afb437004e3c54f52",
   "translation_model_actual": "gpt-6-luna"

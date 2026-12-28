@@ -1,0 +1,45 @@
+{
+  "provenance": {
+    "model": "gpt-6-luna",
+    "request_id": "27631391-5a88-4935-9c90-1ef230bf5118",
+    "response_id": "chatcmpl-F0BmH2JjReIgrUBqqQqi25kAQtHuC",
+    "usage": {
+      "completion_tokens": 811,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 611,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 1983,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 1980,
+        "cached_tokens": 0
+      },
+      "total_tokens": 2794
+    }
+  },
+  "received_at": "2026-12-28T20:54:45+00:00",
+  "result": {
+    "findings": [
+      {
+        "location": "Poem, line beginning “Where storms will show…”",
+        "severity": "major",
+        "source_quote": "Where storms will show your mastery;",
+        "suggested_fix": "Where storms will show your power/control: “ambako dhoruba zitaonyesha uwezo wako”;",
+        "translation_quote": "ambako dhoruba zitaonyesha ukuu wako;"
+      },
+      {
+        "location": "Second stanza, first line",
+        "severity": "minor",
+        "source_quote": "We ask You to push back / The horizons of our hopes;",
+        "suggested_fix": "Use a more idiomatic phrase conveying that our hopes’ horizons are widened, for example: “Tunakuomba upanue upeo wa matumaini yetu;”",
+        "translation_quote": "Tunakuomba urudishe nyuma / Mipaka ya upeo wa matumaini yetu;"
+      }
+    ],
+    "findings_complete": true,
+    "passed": false,
+    "score": 93
+  }
+}

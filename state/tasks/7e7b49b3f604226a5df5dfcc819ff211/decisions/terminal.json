@@ -1,0 +1,21 @@
+{
+  "findings": [
+    {
+      "location": "Poem, line beginning “Where storms will show…”",
+      "severity": "major",
+      "source_quote": "Where storms will show your mastery;",
+      "suggested_fix": "Where storms will show your power/control: “ambako dhoruba zitaonyesha uwezo wako”;",
+      "translation_quote": "ambako dhoruba zitaonyesha ukuu wako;"
+    },
+    {
+      "location": "Second stanza, first line",
+      "severity": "minor",
+      "source_quote": "We ask You to push back / The horizons of our hopes;",
+      "suggested_fix": "Use a more idiomatic phrase conveying that our hopes’ horizons are widened, for example: “Tunakuomba upanue upeo wa matumaini yetu;”",
+      "translation_quote": "Tunakuomba urudishe nyuma / Mipaka ya upeo wa matumaini yetu;"
+    }
+  ],
+  "outcome": "not_ready",
+  "reason": "Final review failed; a recovery continuation must pass admission",
+  "stage": "terminal"
+}
