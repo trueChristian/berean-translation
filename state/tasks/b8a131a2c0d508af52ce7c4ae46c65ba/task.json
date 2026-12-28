@@ -5,10 +5,31 @@
   "autonomous_recovery": true,
   "base_html_sha256": null,
   "base_metadata_sha256": null,
-  "batch": "392cbc6cbc964502960918c40e72e629",
   "campaign": "auto-365afcf4ba593f86db4b0f8720aaf414af73e895a507a0552fa2e21be1341789",
   "created_at": "2026-12-27T19:58:02+00:00",
-  "events": [],
+  "events": [
+    {
+      "model": "gpt-6-astra",
+      "stage": "correct",
+      "usage": {
+        "completion_tokens": 10382,
+        "completion_tokens_details": {
+          "accepted_prediction_tokens": 0,
+          "audio_tokens": 0,
+          "reasoning_tokens": 78,
+          "rejected_prediction_tokens": 0
+        },
+        "prompt_tokens": 19106,
+        "prompt_tokens_details": {
+          "audio_tokens": 0,
+          "cache_write_tokens": 19103,
+          "cached_tokens": 0
+        },
+        "total_tokens": 29488
+      }
+    }
+  ],
+  "failure_kind": "structured_response",
   "findings": [
     {
       "location": "translation.html: heading “स्वयं के लिए मरना” and emphasized sentence under “अगर मैं सहमत न होऊँ तो?”",
@@ -110,7 +131,7 @@
   "review_attempts": 0,
   "review_model": "gpt-6-astra",
   "source_snapshot": "state/sources/8670d575116d647a92b98e3c57f271bec9eb34dde4165c96327d0e1f992303d6.json",
-  "stage": "correct",
+  "stage": "review2",
   "stage_budget": {
     "initial_stage": "correct",
     "max_candidate_bytes": 120000,
@@ -122,8 +143,8 @@
     "total_reserved_usd": 5.372907,
     "version": 1
   },
-  "status": "in_batch",
+  "status": "queued",
   "translation_attempts": 1,
   "translation_key": "950a82379a0c968fcf6be5a6e0c6458b8c9a29886787e8187346d97e886df9ed",
-  "translation_model_actual": "gpt-6.1-sol"
+  "translation_model_actual": "gpt-6-astra"
 }
