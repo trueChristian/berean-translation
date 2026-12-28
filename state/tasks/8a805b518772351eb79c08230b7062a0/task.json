@@ -5,10 +5,31 @@
   "autonomous_recovery": true,
   "base_html_sha256": null,
   "base_metadata_sha256": null,
-  "batch": "1363cabf0a0d4e2d9388fc8084cce7fd",
   "campaign": "auto-1875a8dd722a775a8b4dd216856b95abfa43d5411a24b0b084d4aa30765674c9",
   "created_at": "2026-12-28T06:16:33+00:00",
-  "events": [],
+  "events": [
+    {
+      "model": "gpt-6-astra",
+      "stage": "translate",
+      "usage": {
+        "completion_tokens": 3962,
+        "completion_tokens_details": {
+          "accepted_prediction_tokens": 0,
+          "audio_tokens": 0,
+          "reasoning_tokens": 0,
+          "rejected_prediction_tokens": 0
+        },
+        "prompt_tokens": 4234,
+        "prompt_tokens_details": {
+          "audio_tokens": 0,
+          "cache_write_tokens": 4231,
+          "cached_tokens": 0
+        },
+        "total_tokens": 8196
+      }
+    }
+  ],
+  "failure_kind": "structured_response",
   "findings": [],
   "id": "8a805b518772351eb79c08230b7062a0",
   "issue_id": "1a7070c9-fd4f-546b-a220-f267ddb8cf5f",
@@ -102,7 +123,7 @@
   "review_attempts": 0,
   "review_model": "gpt-6-astra",
   "source_snapshot": "state/sources/c359f5eb7511bee303f2540e716a2b918a181459a9c7bd95ec949a6df55470c5.json",
-  "stage": "translate",
+  "stage": "review1",
   "stage_budget": {
     "initial_stage": "translate",
     "max_candidate_bytes": 120000,
@@ -116,8 +137,8 @@
     "total_reserved_usd": 11.297088,
     "version": 1
   },
-  "status": "in_batch",
+  "status": "queued",
   "translation_attempts": 1,
   "translation_key": "48e3cf7ce54a82130b52527f677657d3f940e34281e04d33a0d21d610cf9910a",
-  "translation_model_actual": null
+  "translation_model_actual": "gpt-6-astra"
 }
