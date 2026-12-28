@@ -1,0 +1,14 @@
+{
+  "findings": [
+    {
+      "location": "본문 첫 문단",
+      "severity": "minor",
+      "source_quote": "A young converted shoemaker turned Anabaptist missionary and pastor",
+      "suggested_fix": "아나뱁티스트 선교사이자 목회자로 변한 젊은 구두장이를 “기독교로 개종한 뒤 아나뱁티스트 선교사이자 목회자가 된 젊은 구두장이”로 고쳐 개종했다는 정보를 살려 주세요.",
+      "translation_quote": "아나뱁티스트 선교사이자 목회자로 변한 젊은 구두장이"
+    }
+  ],
+  "outcome": "quality_pass",
+  "reason": null,
+  "stage": "review2"
+}

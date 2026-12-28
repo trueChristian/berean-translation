@@ -1,0 +1,38 @@
+{
+  "provenance": {
+    "model": "gpt-6-luna",
+    "request_id": "d210712e-4e6b-4fe9-b326-ea87f827c9ad",
+    "response_id": "chatcmpl-F0CIBswASMpIYcUXe7dABsj3SHIQy",
+    "usage": {
+      "completion_tokens": 849,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 706,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 11479,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 10376,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 12328
+    }
+  },
+  "received_at": "2026-12-28T21:17:06+00:00",
+  "result": {
+    "findings": [
+      {
+        "location": "HTML: quotation beginning “لقد وهبنا ولادة جديدة”",
+        "severity": "minor",
+        "source_quote": "“so that what is good, true, and holy ... may take root and bear fruit.”",
+        "suggested_fix": "Change «ويثمروا» to «وتثمر» so the verb agrees with «الخير والحق والقداسة».",
+        "translation_quote": "«لكي يتأصل الخير والحق والقداسة، التي يأتي بها ويغرسها فينا، ويثمروا.»"
+      }
+    ],
+    "findings_complete": true,
+    "passed": true,
+    "score": 99
+  }
+}

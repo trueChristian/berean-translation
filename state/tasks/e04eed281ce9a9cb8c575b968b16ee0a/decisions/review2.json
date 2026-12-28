@@ -1,0 +1,14 @@
+{
+  "findings": [
+    {
+      "location": "HTML: quotation beginning “لقد وهبنا ولادة جديدة”",
+      "severity": "minor",
+      "source_quote": "“so that what is good, true, and holy ... may take root and bear fruit.”",
+      "suggested_fix": "Change «ويثمروا» to «وتثمر» so the verb agrees with «الخير والحق والقداسة».",
+      "translation_quote": "«لكي يتأصل الخير والحق والقداسة، التي يأتي بها ويغرسها فينا، ويثمروا.»"
+    }
+  ],
+  "outcome": "quality_pass",
+  "reason": null,
+  "stage": "review2"
+}

@@ -1,0 +1,38 @@
+{
+  "provenance": {
+    "model": "gpt-6-luna",
+    "request_id": "bebd0a97-0cef-9e08-80ca-5d8e337bf345",
+    "response_id": "chatcmpl-F0CIBb3l4CA2uYDntzpD3f8OVWEuz",
+    "usage": {
+      "completion_tokens": 903,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 736,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 12084,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 10981,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 12987
+    }
+  },
+  "received_at": "2026-12-28T21:17:05+00:00",
+  "result": {
+    "findings": [
+      {
+        "location": "본문 첫 문단",
+        "severity": "minor",
+        "source_quote": "A young converted shoemaker turned Anabaptist missionary and pastor",
+        "suggested_fix": "아나뱁티스트 선교사이자 목회자로 변한 젊은 구두장이를 “기독교로 개종한 뒤 아나뱁티스트 선교사이자 목회자가 된 젊은 구두장이”로 고쳐 개종했다는 정보를 살려 주세요.",
+        "translation_quote": "아나뱁티스트 선교사이자 목회자로 변한 젊은 구두장이"
+      }
+    ],
+    "findings_complete": true,
+    "passed": true,
+    "score": 98
+  }
+}
