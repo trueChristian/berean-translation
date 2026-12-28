@@ -5,7 +5,6 @@
   "autonomous_recovery": true,
   "base_html_sha256": null,
   "base_metadata_sha256": null,
-  "batch": "e3fee4a2ffdc438390a8f063361a67dc",
   "campaign": "auto-7427fbac5c172c55a0a3ec869fd2e2abdfd38b0cb0b025d6ebe697a36e0729b9",
   "created_at": "2026-12-09T21:55:16+00:00",
   "events": [
@@ -48,207 +47,31 @@
         },
         "total_tokens": 18349
       }
+    },
+    {
+      "model": "gpt-6-astra",
+      "stage": "review2",
+      "usage": {
+        "completion_tokens": 82,
+        "completion_tokens_details": {
+          "accepted_prediction_tokens": 0,
+          "audio_tokens": 0,
+          "reasoning_tokens": 50,
+          "rejected_prediction_tokens": 0
+        },
+        "prompt_tokens": 10309,
+        "prompt_tokens_details": {
+          "audio_tokens": 0,
+          "cache_write_tokens": 10306,
+          "cached_tokens": 0
+        },
+        "total_tokens": 10391
+      }
     }
   ],
   "failure_kind": "structured_response",
-  "findings": [
-    {
-      "location": "html، فقرة اقتباس تيطس 2:3-5",
-      "severity": "critical",
-      "source_quote": "to love their husbands",
-      "suggested_fix": "استبدال «وألاّ يَحِبّْنَ أزواجهن،» داخل وسم strong بعبارة «وأن يحببن أزواجهن،».",
-      "translation_quote": "وألاّ يَحِبّْنَ أزواجهن،"
-    },
-    {
-      "location": "html، القائمة الكتابية الأولى، البند الثالث؛ واقتباس بطرس الأولى 3:1-2 & 3:6-7",
-      "severity": "major",
-      "source_quote": "calling him lord: whose daughters ye are",
-      "suggested_fix": "في الموضعين، استبدال «مدعيةً أنه سيدها» بعبارة «داعيةً إياه سيدها»، واستبدال «اللواتي أنتن بناتُه» بعبارة «التي أنتن بناتها»، مع إبقاء الوسوم القائمة.",
-      "translation_quote": "مدعيةً أنه سيدها: ... اللواتي أنتن بناتُه"
-    },
-    {
-      "location": "html، القائمة الكتابية الأولى، البند السادس",
-      "severity": "major",
-      "source_quote": "And Adam was not deceived, but the woman being deceived was in the transgression",
-      "suggested_fix": "استبدال الجملة بعبارة «ولم يُخدَع آدم، بل المرأة إذ خُدعت وقعت في المعصية».",
-      "translation_quote": "ولم يُغشَ آدم، بل المرأة إذ أغشت وقعت في المعصية"
-    },
-    {
-      "location": "html، فقرة «عندما نفكر في الخضوع»",
-      "severity": "major",
-      "source_quote": "through the wife walking according to the clear teaching",
-      "suggested_fix": "استبدال «فبمشيئة الزوجة التي تمشي بحسب التعليم الواضح» بعبارة «فمن خلال سلوك الزوجة بحسب التعليم الواضح».",
-      "translation_quote": "فبمشيئة الزوجة التي تمشي بحسب التعليم الواضح"
-    },
-    {
-      "location": "html، فقرة «صمم الله أزواجنا»",
-      "severity": "major",
-      "source_quote": "that makes it more challenging to submit to our husbands",
-      "suggested_fix": "استبدال «وهذا يجعل من الخضوع للزوجات أكثر تحديًا» بعبارة «وهذا يجعل خضوعنا لأزواجنا أكثر صعوبة».",
-      "translation_quote": "وهذا يجعل من الخضوع للزوجات أكثر تحديًا"
-    },
-    {
-      "location": "html، فقرة «صمم الله أزواجنا»",
-      "severity": "major",
-      "source_quote": "His love in us enables us to submit to our husbands",
-      "suggested_fix": "استبدال العبارة بعبارة «فإن محبته فينا تمكّننا من الخضوع لأزواجنا».",
-      "translation_quote": "تُيَمِّن المحبة فيهنا على أن نخضع لأزواجنا"
-    },
-    {
-      "location": "html، اقتباس تيطس 2:3-5",
-      "severity": "major",
-      "source_quote": "that the word of God be not blasphemed",
-      "suggested_fix": "استبدال «لئلا يُسبَّ اسم الله» بعبارة «لئلا يُجدَّف على كلمة الله».",
-      "translation_quote": "لئلا يُسبَّ اسم الله"
-    },
-    {
-      "location": "html، اقتباس تكوين 2:18",
-      "severity": "major",
-      "source_quote": "an help [helper, aid, supporter] meet [suitable, appropriate, complementary] for him",
-      "suggested_fix": "استبدال العبارة داخل الاقتباس بعبارة «معينًا [مساعدًا، عونًا، مساندًا] مناسبًا [ملائمًا، موافقًا، مكمّلًا] له»، لاستعادة مجموعتي الشروح.",
-      "translation_quote": "معينًا ناسبًا له [مُعين، مَعِين، مؤيِّد]"
-    },
-    {
-      "location": "html، بداية فقرة تيطس 2:4 وشرح معنى المحبة",
-      "severity": "major",
-      "source_quote": "That they may teach the young women to be sober, to love their husbands, to love their children –Titus 2:4. The word “love,” in to love their husbands means “to be affectionately fond of their man” ... “to have a maternal fondness for one’s children”.",
-      "suggested_fix": "ترجمة النص المتروك بالإنجليزية وتصحيح الشرح، مع إبقاء وسوم em: «<em>لكي يعلّمن الشابات أن يكنّ متعقّلات، وأن يحببن أزواجهن، وأن يحببن أولادهن —تيطس 2:4.</em> كلمة «المحبة» في <em>أن يحببن أزواجهن</em> تعني «أن يكنّ محبات لأزواجهن بمودة»، مقارنةً بكلمة «المحبة» في <em>أن يحببن أولادهن</em> التي تعني «أن يكنّ محبات لأولادهن بعاطفة أمومية».»",
-      "translation_quote": "<em>That they may teach the young women to be sober, to love their husbands, to love their children —Titus 2:4.</em> كلمة “love” في <em>to love their husbands</em> ... <em>to love their children</em> ... “أن تكنَّ مَولات للأبناء”"
-    },
-    {
-      "location": "html، اقتباس تيطس 2:3-5",
-      "severity": "major",
-      "source_quote": "teach the young women to be sober",
-      "suggested_fix": "استبدال «أن يكنَّ محتشمات» بعبارة «أن يكنَّ متعقّلات»؛ فالمقصود هنا الاتزان وضبط النفس، لا الاحتشام.",
-      "translation_quote": "يعلمن النساء الشابات أن يكنَّ محتشمات"
-    },
-    {
-      "location": "html، فقرة الحديث عن أخطاء الأزواج",
-      "severity": "major",
-      "source_quote": "Let us not rail on or nag our husbands",
-      "suggested_fix": "استبدال «أو نُكثر من الهمهمة على أزواجنا» بعبارة «أو نلحّ على أزواجنا بالتذمّر».",
-      "translation_quote": "لا نتلفظ بالسبّ أو نُكثر من الهمهمة على أزواجنا"
-    },
-    {
-      "location": "html، نهاية اقتباس بطرس الأولى؛ ونهاية فقرة مرض الطفل",
-      "severity": "major",
-      "source_quote": "that your prayers be not hindered; that our prayers be not hindered",
-      "suggested_fix": "استبدال «لكي لا تُعيق صلواتكم» بعبارة «لكي لا تُعاق صلواتكم»، و«لكي لا تُعيق صلواتنا» بعبارة «لكي لا تُعاق صلواتنا»، مع إبقاء وسم strong.",
-      "translation_quote": "لكي لا تُعيق صلواتكم؛ لكي لا تُعيق صلواتنا"
-    },
-    {
-      "location": "html، فقرة مرض الطفل",
-      "severity": "major",
-      "source_quote": "We were quite a ways from home",
-      "suggested_fix": "استبدال «كنا بعيدين قليلاً عن البيت» بعبارة «كنا بعيدين جدًا عن البيت».",
-      "translation_quote": "كنا بعيدين قليلاً عن البيت"
-    },
-    {
-      "location": "html، فقرة مرض الطفل",
-      "severity": "major",
-      "source_quote": "I know not every situation turns out like this one did",
-      "suggested_fix": "استبدال «لا أعلم أن كل الحالات تنتهي مثل هذه الحالة» بعبارة «أعلم أن الحالات لا تنتهي كلها كما انتهت هذه الحالة».",
-      "translation_quote": "لا أعلم أن كل الحالات تنتهي مثل هذه الحالة"
-    },
-    {
-      "location": "html، فقرة نمو الأطفال",
-      "severity": "major",
-      "source_quote": "there is gender confusion",
-      "suggested_fix": "استبدال «هناك ارتباك جنسي» بعبارة «هناك ارتباك بشأن الهوية الجندرية».",
-      "translation_quote": "هناك ارتباك جنسي"
-    },
-    {
-      "location": "html، ملاحظة المحرر، فقرة «ثانيًا»",
-      "severity": "major",
-      "source_quote": "the ordained leaders in the church",
-      "suggested_fix": "استبدال «القادة المختارون في الكنيسة» بعبارة «القادة المرسومون للخدمة في الكنيسة».",
-      "translation_quote": "القادة المختارون في الكنيسة"
-    },
-    {
-      "location": "html، ملاحظة المحرر، اقتباس رومية 5:12-14",
-      "severity": "major",
-      "source_quote": "by one man [not one woman] sin entered into the world ... even over them [Adam’s descendants—all of the human race]",
-      "suggested_fix": "استبدال «لذلك كما بخطيئة إنسان واحد دخلت الخطيئة إلى العالم» بعبارة «لذلك كما برجل واحد [لا بامرأة واحدة] دخلت الخطيئة إلى العالم»، وإضافة «[نسل آدم—الجنس البشري كله]» بعد «حتى على الذين»، دون تغيير الوسوم أو المرجع.",
-      "translation_quote": "لذلك كما بخطيئة إنسان واحد دخلت الخطيئة إلى العالم ... حتى على الذين لم يخطئوا"
-    },
-    {
-      "location": "html، ملاحظة المحرر، فقرة شرح صعوبة الخضوع",
-      "severity": "major",
-      "source_quote": "or sin against their conscience",
-      "suggested_fix": "استبدال «أو أن يُخطئ ضميره» بعبارة «أو أن يرتكب خطيئة تخالف ضميره».",
-      "translation_quote": "أو أن يُخطئ ضميره"
-    },
-    {
-      "location": "html، القائمة الكتابية الأولى، البنود الأول والثاني والخامس",
-      "severity": "minor",
-      "source_quote": "Nevertheless let … the wife see that she <strong>reverence her husband</strong>; <strong>be in subjection to your own husbands…</strong>; <strong>the head of the woman is the man;</strong>",
-      "suggested_fix": "إعادة مواضع strong لتبرز «تُجِلّ زوجها»، و«اخضعن لأزواجكن أنفسهم…»، و«رأس المرأة هو الرجل؛» بدل إبراز المراجع أو تكرار المفعول. استعادة علامة الحذف بعد «ومع ذلك» في البند الأول.",
-      "translation_quote": "تُجِلَ زوجها <strong>—أفسس 5:33.</strong>؛ كونَّ خاضعات لرجالكن <strong>لرجالكن أنفسهم…</strong>؛ ورأس المرأة هو الرجل ... <strong>كورنثوس الأولى 11:3.</strong>"
-    },
-    {
-      "location": "html، الفقرة الافتتاحية",
-      "severity": "minor",
-      "source_quote": "something that God has been working on in my heart is the area of submission ... I see where I have failed my husband",
-      "suggested_fix": "تصحيح التركيب إلى «من الأمور التي كان الله يعمل عليها في قلبي مجال الخضوع»، واستبدال «أرى حيث فشلت في حق زوجي» بعبارة «أرى مواضع تقصيري في حق زوجي»، و«واحدةٌ تليق به» بعبارة «معينةً مناسبةً له».",
-      "translation_quote": "شيءٌ كان الله يعمل في قلبي هو مجال الخضوع ... أرى حيث فشلت في حق زوجي ... واحدةٌ تليق به"
-    },
-    {
-      "location": "html، فقرة «أُحمل همّ هذا»",
-      "severity": "minor",
-      "source_quote": "I have a burden about this ... all who read this article will be encouraged in their marriages to honor, respect, and love their husbands",
-      "suggested_fix": "تصحيح «أُحمل» إلى «أَحمل»، وصياغة نهاية الفقرة «وأصلي أن تتشجع كل من تقرأ هذا المقال في زواجها على إكرام زوجها واحترامه ومحبته».",
-      "translation_quote": "أُحمل همّ هذا ... أن يُشجع كل من يقرأ هذا المقال في زواجه ليكرم ويحترم ويحب أزواجهن"
-    },
-    {
-      "location": "html، مواضع المطابقة والصيغ النحوية في القائمة الأولى والفقرات اللاحقة",
-      "severity": "minor",
-      "source_quote": "ye wives; as also saith the law; we will be taken advantage of; Titus gives us sisters; their own husbands; dwell with them; this much bitterness; what will our family say; what effect kindness can have; decisions made by that group; was not giving direction",
-      "suggested_fix": "تصحيح «أيها النسوة» إلى «أيتها النساء» في الاقتباسين؛ «تقول الناموس» إلى «يقول الناموس»؛ «فسيُستغلنا» إلى «فسنتعرض للاستغلال»؛ «يُعطينا أخوات» إلى «يعطينا نحن الأخوات»؛ «لأزواجهن أنفسهن» إلى «لأزواجهن أنفسهم»؛ «عيشوا معهم» إلى «عيشوا معهن»؛ «لهذا المرارة» إلى «لهذه المرارة»؛ «ماذا سيقول عائلتنا» إلى «ماذا ستقول عائلتنا»؛ «تفعله اللطف» إلى «يفعله اللطف»؛ «يتخذها تلك المجموعة» إلى «تتخذها تلك المجموعة»؛ «لم يعطي» إلى «لم يعطِ».",
-      "translation_quote": "أيها النسوة؛ كما تقول الناموس؛ فسيُستغلنا؛ تيطس يُعطينا أخوات؛ لأزواجهن أنفسهن؛ عيشوا معهم؛ لهذا المرارة؛ ماذا سيقول عائلتنا؛ تفعله اللطف؛ يتخذها تلك المجموعة؛ لم يعطي"
-    },
-    {
-      "location": "html، فقرة مقارنة الأزواج",
-      "severity": "minor",
-      "source_quote": "this other man wouldn’t do such and such the way you do",
-      "suggested_fix": "استبدال «إن هذا الرجل الآخر لما يفعل كذا» بعبارة «إن هذا الرجل الآخر لن يفعل كذا وكذا بالطريقة التي تفعله بها أنت».",
-      "translation_quote": "إن هذا الرجل الآخر لما يفعل كذا"
-    },
-    {
-      "location": "html، اقتباس بطرس الأولى المطوّل",
-      "severity": "minor",
-      "source_quote": "are not afraid with any amazement [terror]",
-      "suggested_fix": "استبدال «ولا تخفن من رُعب [هيبة]» بعبارة «ولا يستولي عليكن أي فزع [رعب]».",
-      "translation_quote": "ولا تخفن من رُعب [هيبة]"
-    },
-    {
-      "location": "html، فقرة الصديقة التي آمنت قبل زوجها",
-      "severity": "minor",
-      "source_quote": "She fasted and prayed for many years for her husband",
-      "suggested_fix": "استبدال «صامتت وصامتت وصَلت» بعبارة «صامت وصلّت».",
-      "translation_quote": "صامتت وصامتت وصَلت من أجل زوجها لسنوات عديدة"
-    },
-    {
-      "location": "html، فقرة مرض الطفل",
-      "severity": "minor",
-      "source_quote": "One of the first times ... Immediately after we prayed",
-      "suggested_fix": "تصحيح «أحد المرات» إلى «إحدى المرات»، و«فور صلاةنا» إلى «فور صلاتنا».",
-      "translation_quote": "أحد المرات الأولى ... فور صلاةنا"
-    },
-    {
-      "location": "html، فقرة «صمم الله أزواجنا»",
-      "severity": "minor",
-      "source_quote": "Many times, we get confused about this",
-      "suggested_fix": "استبدال «كثيرًا ما نختلط في هذا» بعبارة «كثيرًا ما يختلط علينا هذا الأمر».",
-      "translation_quote": "كثيرًا ما نختلط في هذا"
-    },
-    {
-      "location": "html، فقرة السقوط في التجربة",
-      "severity": "minor",
-      "source_quote": "how often are we as women tempted to think that we know better",
-      "suggested_fix": "استبدال «كم مرة نحن كنساء مُغرَيات لنعتقد أننا نعلم أفضل» بعبارة «كم مرة نُغرى نحن النساء بالاعتقاد بأننا أعلم».",
-      "translation_quote": "كم مرة نحن كنساء مُغرَيات لنعتقد أننا نعلم أفضل"
-    }
-  ],
+  "findings": [],
+  "finished_at": "2026-12-28T17:35:05+00:00",
   "id": "062417e17fadd26062545e4dd987fbf7",
   "issue_id": "1a7070c9-fd4f-546b-a220-f267ddb8cf5f",
   "language": "ara",
@@ -337,7 +160,7 @@
     }
   },
   "protected": false,
-  "quality_score": 61,
+  "quality_score": 99,
   "rejection_reason": "Audit the full candidate against the authoritative English and substantiate each finding",
   "review_attempts": 2,
   "review_model": "gpt-6-astra",
@@ -356,7 +179,7 @@
     "total_reserved_usd": 3.961732,
     "version": 1
   },
-  "status": "in_batch",
+  "status": "complete",
   "translation_attempts": 1,
   "translation_key": "ad61f4b9009ceb692738e67bfe8cebef4cb378ea1ea96cae5a9794b4be22a0d2",
   "translation_model_actual": "gpt-6-astra"
