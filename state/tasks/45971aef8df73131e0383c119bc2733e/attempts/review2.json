@@ -1,0 +1,32 @@
+{
+  "received_at": "2026-12-28T22:35:38+00:00",
+  "response": {
+    "content": "{\"findings\":[{\"location\":\"Citazione di Neemia 4:17\",\"severity\":\"minor\",\"source_quote\":\"“They which builded on the wall, and they that bare burdens, with those that laded, every one with one of his hands wrought in the work, and with the other hand held a weapon.”\",\"suggested_fix\":\"Rendere esplicito anche il gruppo di coloro che caricavano i pesi, ad esempio: «Quelli che costruivano sul muro e quelli che portavano i carichi, insieme a quelli che li caricavano, lavoravano ciascuno con una mano e con l’altra tenevano un’arma»\",\"translation_quote\":\"«Quelli che costruivano il muro e quelli che portavano i carichi lavoravano, ciascuno con una mano, e con l’altra tenevano un’arma.»\"}],\"findings_complete\":true,\"passed\":true,\"score\":99}",
+    "content_bytes": 753,
+    "content_evidence_truncated": false,
+    "content_sha256": "bb63877c96bfca17ab520d6515de59e5dcf9fb3c775c58dbbf278c98f351f667",
+    "finish_reason": "stop",
+    "model": "gpt-6-luna",
+    "outcome": "structured_response",
+    "provider_failure": null,
+    "usage": {
+      "completion_tokens": 1112,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 900,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 20914,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 19811,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 22026
+    }
+  },
+  "review_attempts": 2,
+  "stage": "review2",
+  "translation_attempts": 2
+}

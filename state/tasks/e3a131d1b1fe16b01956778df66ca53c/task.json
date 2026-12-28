@@ -5,7 +5,6 @@
   "autonomous_recovery": false,
   "base_html_sha256": null,
   "base_metadata_sha256": null,
-  "batch": "b70ad6e10350402499e3140c517b1cb2",
   "campaign": "auto-7543b3af4336c8716c67eb684552e639087da78e71f38251ce74d50a05745209",
   "created_at": "2026-12-04T12:20:47+00:00",
   "events": [
@@ -68,25 +67,39 @@
         },
         "total_tokens": 33201
       }
+    },
+    {
+      "model": "gpt-6-luna",
+      "stage": "review2",
+      "usage": {
+        "completion_tokens": 1046,
+        "completion_tokens_details": {
+          "accepted_prediction_tokens": 0,
+          "audio_tokens": 0,
+          "reasoning_tokens": 912,
+          "rejected_prediction_tokens": 0
+        },
+        "prompt_tokens": 21538,
+        "prompt_tokens_details": {
+          "audio_tokens": 0,
+          "cache_write_tokens": 20435,
+          "cached_tokens": 1100
+        },
+        "total_tokens": 22584
+      }
     }
   ],
   "failure_kind": "structured_response",
   "findings": [
     {
-      "location": "Article body: discussion of measles complications; comparison list; Table 1 discussion",
-      "severity": "major",
-      "source_quote": "“encephalitis (a brain infection due to measles)” and “cases of ONE Complication (encephalitis)”",
-      "suggested_fix": "Use a term that conveys brain inflammation/infection, such as “ugonjwa wa kuvimba kwa ubongo (encephalitis)” or “maambukizi yanayosababisha uvimbe wa ubongo,” consistently in the discussion and comparison list.",
-      "translation_quote": "“uvimbe wa ubongo (maambukizi ya ubongo kutokana na surua)” and “tatizo MOJA (uvimbe wa ubongo)”"
-    },
-    {
-      "location": "Article body: paragraphs beginning “Here is one last concept…” and “The largest outbreak…”; references to “plain people” in the outbreak, medical-community, and stem-cell paragraphs",
-      "severity": "major",
-      "source_quote": "“plain communities”; “a plain church”; “plain people”",
-      "suggested_fix": "Replace the wording meaning “people who live ordinary lives” with wording identifying the intended traditional Anabaptist/plain communities, such as “jamii za Waamishi na Wamenoniti” where that specific meaning fits, or “jamii za Anabaptisti wa jadi (plain)” where it is broader. Apply consistently to the affected references.",
-      "translation_quote": "“jamii za watu wanaoishi maisha ya kawaida”; “kanisa la watu wanaoishi maisha ya kawaida”; “watu wengi wanaoishi maisha ya kawaida”"
+      "location": "Opening quotation, Nehemiah 4:15",
+      "severity": "minor",
+      "source_quote": "“when our enemies heard that it was known unto us”",
+      "suggested_fix": "Replace “tumepata habari zao” with wording such as “adui zetu waliposikia kwamba tunajua” to preserve that the enemies learned the matter was known to the people.",
+      "translation_quote": "“adui zetu waliposikia kwamba tumepata habari zao”"
     }
   ],
+  "finished_at": "2026-12-28T22:35:38+00:00",
   "id": "e3a131d1b1fe16b01956778df66ca53c",
   "issue_id": "788c32b7-cf6d-5b87-a325-a8acfd2f6fc5",
   "language": "swa",
@@ -175,7 +188,7 @@
     }
   },
   "protected": false,
-  "quality_score": 93,
+  "quality_score": 98,
   "rejection_reason": "Audit the full candidate against the authoritative English and substantiate each finding",
   "review_attempts": 2,
   "review_model": "gpt-6-luna",
@@ -195,7 +208,7 @@
     "total_reserved_usd": 0.135656,
     "version": 1
   },
-  "status": "in_batch",
+  "status": "complete",
   "translation_attempts": 2,
   "translation_key": "3c8bde06709b5ab9c12b466c479c6eb4eb1b760aba987245117e1e4dde1e5536",
   "translation_model_actual": "gpt-6-luna"

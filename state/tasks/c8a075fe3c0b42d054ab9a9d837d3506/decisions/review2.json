@@ -1,0 +1,42 @@
+{
+  "findings": [
+    {
+      "location": "Paragraph beginning “Här är ett sista begrepp…”",
+      "severity": "major",
+      "source_quote": "“Many modern epidemics have started in plain communities”",
+      "suggested_fix": "Ändra till exempelvis ”Många moderna epidemier har börjat i enkla, traditionella samhällen” för att bevara den bredare beteckningen i källan.",
+      "translation_quote": "“Många moderna epidemier har börjat i amish- och mennonitmiljöer”"
+    },
+    {
+      "location": "Paragraph beginning “Det största mässlingsutbrottet…”",
+      "severity": "major",
+      "source_quote": "“a missionary from a plain church”",
+      "suggested_fix": "Ändra till exempelvis ”en missionär från en traditionell kyrka/gemenskap” i stället för att precisera till amish eller mennonit.",
+      "translation_quote": "“en missionär från en amish- eller mennonitkyrka”"
+    },
+    {
+      "location": "Paragraph beginning “Det största mässlingsutbrottet…”",
+      "severity": "major",
+      "source_quote": "“a community of less than one million plain people”",
+      "suggested_fix": "Ändra till exempelvis ”en gemenskap med färre än en miljon människor från dessa traditionella grupper” utan att begränsa gruppen till amish och mennoniter.",
+      "translation_quote": "“en relativt liten gemenskap med färre än en miljon amish- och mennoniter”"
+    },
+    {
+      "location": "Paragraph beginning “Faktum är att man för många…”",
+      "severity": "major",
+      "source_quote": "“numerous plain people look at the medical community with some suspicion”",
+      "suggested_fix": "Ändra till exempelvis ”många människor i traditionella, enkla gemenskaper betraktar läkarkåren med viss misstänksamhet” så att källans bredare gruppbeteckning inte byts ut.",
+      "translation_quote": "“många amish- och mennoniter betraktar läkarkåren med viss misstänksamhet”"
+    },
+    {
+      "location": "Paragraph beginning “Det var många siffror.”",
+      "severity": "major",
+      "source_quote": "“There seems like there is a greater acceptance among plain people regarding stem cells”",
+      "suggested_fix": "Ändra till exempelvis ”Det verkar finnas en större acceptans för stamceller bland människor i dessa traditionella gemenskaper” i stället för att tillskriva detta specifikt amish och mennoniter.",
+      "translation_quote": "“Det verkar finnas en större acceptans för stamceller bland amish- och mennoniter”"
+    }
+  ],
+  "outcome": "quality_rejection",
+  "reason": null,
+  "stage": "review2"
+}

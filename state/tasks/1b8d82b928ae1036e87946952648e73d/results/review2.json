@@ -1,0 +1,38 @@
+{
+  "provenance": {
+    "model": "gpt-6-luna",
+    "request_id": "e579ab64-09ce-48c5-8fc0-4af9f793c4cf",
+    "response_id": "chatcmpl-F0DWeYoD1ecDeYndd6XAvS63kRsMm",
+    "usage": {
+      "completion_tokens": 982,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 822,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 19743,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 18640,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 20725
+    }
+  },
+  "received_at": "2026-12-28T22:35:37+00:00",
+  "result": {
+    "findings": [
+      {
+        "location": "HTML paragraphs beginning “Veel moderne epidemieën…” and “De grootste mazelenuitbraak…”; also later references to plain people/communities",
+        "severity": "minor",
+        "source_quote": "“plain communities”; “a plain church”; “plain people”",
+        "suggested_fix": "Vervang deze Engelse benamingen door een duidelijke Nederlandse omschrijving, bijvoorbeeld “conservatieve anabaptistische gemeenschappen” en “conservatieve anabaptisten”, waar de context dat bedoelt.",
+        "translation_quote": "“gemeenschappen van de plain people”; “een plain church”; “plain people”"
+      }
+    ],
+    "findings_complete": true,
+    "passed": true,
+    "score": 98
+  }
+}

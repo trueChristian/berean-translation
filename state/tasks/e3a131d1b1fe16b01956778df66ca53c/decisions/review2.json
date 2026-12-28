@@ -1,0 +1,14 @@
+{
+  "findings": [
+    {
+      "location": "Opening quotation, Nehemiah 4:15",
+      "severity": "minor",
+      "source_quote": "“when our enemies heard that it was known unto us”",
+      "suggested_fix": "Replace “tumepata habari zao” with wording such as “adui zetu waliposikia kwamba tunajua” to preserve that the enemies learned the matter was known to the people.",
+      "translation_quote": "“adui zetu waliposikia kwamba tumepata habari zao”"
+    }
+  ],
+  "outcome": "quality_pass",
+  "reason": null,
+  "stage": "review2"
+}

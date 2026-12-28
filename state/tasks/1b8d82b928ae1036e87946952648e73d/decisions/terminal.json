@@ -1,0 +1,14 @@
+{
+  "findings": [
+    {
+      "location": "HTML paragraphs beginning “Veel moderne epidemieën…” and “De grootste mazelenuitbraak…”; also later references to plain people/communities",
+      "severity": "minor",
+      "source_quote": "“plain communities”; “a plain church”; “plain people”",
+      "suggested_fix": "Vervang deze Engelse benamingen door een duidelijke Nederlandse omschrijving, bijvoorbeeld “conservatieve anabaptistische gemeenschappen” en “conservatieve anabaptisten”, waar de context dat bedoelt.",
+      "translation_quote": "“gemeenschappen van de plain people”; “een plain church”; “plain people”"
+    }
+  ],
+  "outcome": "complete",
+  "reason": null,
+  "stage": "terminal"
+}

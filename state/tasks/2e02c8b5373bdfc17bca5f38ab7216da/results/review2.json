@@ -1,0 +1,38 @@
+{
+  "provenance": {
+    "model": "gpt-6-luna",
+    "request_id": "d0fb84c6-5950-48b1-9ff3-1f4702f2b6bd",
+    "response_id": "chatcmpl-F0DWezPN0o9MOS05G9GIzIc1Apf1Z",
+    "usage": {
+      "completion_tokens": 954,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 578,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 20547,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 19444,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 21501
+    }
+  },
+  "received_at": "2026-12-28T22:35:38+00:00",
+  "result": {
+    "findings": [
+      {
+        "location": "HTML, paragraph beginning “Many modern epidemics”; paragraph beginning “The largest outbreak”; paragraph beginning “The last case of a wild strain”; paragraph beginning “Of those, 89 Amish and Mennonite women”; paragraph beginning “I mention these cases”; and Editor’s Note, paragraph beginning “Originally our burden”",
+        "severity": "major",
+        "source_quote": "“Many modern epidemics have started in plain communities”; “a missionary from a plain church”; “in an Amish community”; “89 Amish and Mennonite women”; “less than one million plain people”; “many vaccines are grown on tissue from aborted fetuses.”",
+        "suggested_fix": "Restore the source’s specific community references instead of recasting them as generic conservative Christian or free-church communities. For example, translate “plain communities/people” as “amiske og mennonittiske miljøer” where that fits the context, and “a plain church” as “en amisk/mennonittisk menighet”; retain “Amish” and “Mennonite” in the 89-women sentence. In the editor’s note, use “vev fra aborterte fostre,” not “vev fra aborterte fostre” is already present? The candidate’s wording there is accurate; no correction is needed to that clause.",
+        "translation_quote": "“Mange moderne epidemier har startet i tradisjonelle, konservative kristne miljøer”; “en misjonær fra en konservativ frikirke”; “i et tradisjonelt, konservativt kristent miljø”; “89 kvinner fra slike miljøer”; “færre enn én million mennesker fra slike miljøer”"
+      }
+    ],
+    "findings_complete": true,
+    "passed": false,
+    "score": 91
+  }
+}

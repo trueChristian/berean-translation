@@ -5,7 +5,6 @@
   "autonomous_recovery": false,
   "base_html_sha256": null,
   "base_metadata_sha256": null,
-  "batch": "b70ad6e10350402499e3140c517b1cb2",
   "campaign": "auto-7543b3af4336c8716c67eb684552e639087da78e71f38251ce74d50a05745209",
   "created_at": "2026-12-04T12:20:47+00:00",
   "events": [
@@ -68,18 +67,39 @@
         },
         "total_tokens": 29779
       }
+    },
+    {
+      "model": "gpt-6-luna",
+      "stage": "review2",
+      "usage": {
+        "completion_tokens": 1041,
+        "completion_tokens_details": {
+          "accepted_prediction_tokens": 0,
+          "audio_tokens": 0,
+          "reasoning_tokens": 870,
+          "rejected_prediction_tokens": 0
+        },
+        "prompt_tokens": 19948,
+        "prompt_tokens_details": {
+          "audio_tokens": 0,
+          "cache_write_tokens": 18845,
+          "cached_tokens": 1100
+        },
+        "total_tokens": 20989
+      }
     }
   ],
   "failure_kind": "structured_response",
   "findings": [
     {
-      "location": "Paragraf tentang epidemi modern; paragraf tentang wabah campak, polio, dan rubela; paragraf tentang kecurigaan terhadap komunitas medis; paragraf tentang penerimaan sel punca",
-      "severity": "major",
-      "source_quote": "“Many modern epidemics have started in plain communities”; “a plain church”; “a community of less than one million plain people”; “many plain people”; “acceptance among plain people”",
-      "suggested_fix": "Ganti “komunitas-komunitas konservatif”, “gereja konservatif”, dan “orang-orang konservatif” pada lokasi-lokasi tersebut dengan sebutan yang merujuk pada komunitas plain dalam konteks ini, misalnya “komunitas Anabaptis tradisional (seperti Amish dan Mennonite)”, “gereja Anabaptis tradisional”, dan “orang-orang dari komunitas Anabaptis tradisional”.",
-      "translation_quote": "“komunitas-komunitas konservatif”; “gereja konservatif”; “kurang dari satu juta orang konservatif”; “orang-orang konservatif”"
+      "location": "Paragraf tentang epidemi modern; juga paragraf tentang wabah campak 2014 dan penerimaan sel punca",
+      "severity": "minor",
+      "source_quote": "“plain communities”; “a plain church”; “plain people”",
+      "suggested_fix": "Gunakan istilah yang menjelaskan kelompok yang dimaksud, misalnya “komunitas Anabaptis konservatif” atau “komunitas Amish dan Mennonite konservatif”, sesuai konteks; hindari mempertahankan kata bahasa Inggris “plain” tanpa penjelasan.",
+      "translation_quote": "“komunitas-komunitas plain”; “gereja plain”; “orang-orang plain”"
     }
   ],
+  "finished_at": "2026-12-28T22:35:38+00:00",
   "id": "3aa4a4006d307cec7d13fde8d3cc7182",
   "issue_id": "788c32b7-cf6d-5b87-a325-a8acfd2f6fc5",
   "language": "ind",
@@ -168,7 +188,7 @@
     }
   },
   "protected": false,
-  "quality_score": 92,
+  "quality_score": 98,
   "rejection_reason": "Audit the full candidate against the authoritative English and substantiate each finding",
   "review_attempts": 2,
   "review_model": "gpt-6-luna",
@@ -188,7 +208,7 @@
     "total_reserved_usd": 0.13566,
     "version": 1
   },
-  "status": "in_batch",
+  "status": "complete",
   "translation_attempts": 2,
   "translation_key": "3c8bde06709b5ab9c12b466c479c6eb4eb1b760aba987245117e1e4dde1e5536",
   "translation_model_actual": "gpt-6-luna"

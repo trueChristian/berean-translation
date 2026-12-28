@@ -1,0 +1,32 @@
+{
+  "received_at": "2026-12-28T22:35:38+00:00",
+  "response": {
+    "content": "{\"findings\":[{\"location\":\"פסקה על דיפתריה, בסוגריים על ספר הילדים\",\"severity\":\"minor\",\"source_quote\":\"Balto, the sled dog\",\"suggested_fix\":\"החליפו את שם הכלב ל״בלטו״, באותיות עבריות בלבד.\",\"translation_quote\":\"בלتו, כלב המזחלות\"}],\"findings_complete\":true,\"passed\":true,\"score\":99}",
+    "content_bytes": 365,
+    "content_evidence_truncated": false,
+    "content_sha256": "fa041098637216ad2d79aed68cb3bc09b0cfb993e65e913607a8031cda3db9c6",
+    "finish_reason": "stop",
+    "model": "gpt-6-luna",
+    "outcome": "structured_response",
+    "provider_failure": null,
+    "usage": {
+      "completion_tokens": 837,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 727,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 20974,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 19871,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 21811
+    }
+  },
+  "review_attempts": 2,
+  "stage": "review2",
+  "translation_attempts": 2
+}

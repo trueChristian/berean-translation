@@ -5,7 +5,6 @@
   "autonomous_recovery": false,
   "base_html_sha256": null,
   "base_metadata_sha256": null,
-  "batch": "b70ad6e10350402499e3140c517b1cb2",
   "campaign": "auto-7543b3af4336c8716c67eb684552e639087da78e71f38251ce74d50a05745209",
   "created_at": "2026-12-04T12:20:47+00:00",
   "events": [
@@ -68,25 +67,39 @@
         },
         "total_tokens": 29351
       }
+    },
+    {
+      "model": "gpt-6-luna",
+      "stage": "review2",
+      "usage": {
+        "completion_tokens": 982,
+        "completion_tokens_details": {
+          "accepted_prediction_tokens": 0,
+          "audio_tokens": 0,
+          "reasoning_tokens": 822,
+          "rejected_prediction_tokens": 0
+        },
+        "prompt_tokens": 19743,
+        "prompt_tokens_details": {
+          "audio_tokens": 0,
+          "cache_write_tokens": 18640,
+          "cached_tokens": 1100
+        },
+        "total_tokens": 20725
+      }
     }
   ],
   "failure_kind": "structured_response",
   "findings": [
     {
-      "location": "Paragraaf over statistieken en medische medewerkers",
-      "severity": "major",
-      "source_quote": "“if the speaker thinks the audience isn’t smart enough to figure it out, he will use inflated numbers”",
-      "suggested_fix": "Vervang door: “of wanneer de spreker denkt dat het publiek niet slim genoeg is om het te doorzien”",
-      "translation_quote": "“wanneer de spreker denkt dat het publiek slim genoeg is om het niet te doorzien”"
-    },
-    {
-      "location": "Noot van de redactie, citaat over de mazelenuitbraak in Europa",
-      "severity": "major",
-      "source_quote": "“cases have hit a record high, with more than Europe’s annual total during the past five years”",
-      "suggested_fix": "Vervang het deel vanaf “met” door: “met meer gevallen dan het jaarlijkse Europese totaal van de afgelopen vijf jaar”",
-      "translation_quote": "“de gevallen een recordhoogte bereikt: er zijn in de afgelopen vijf jaar meer gevallen geweest dan het jaarlijkse totaal van Europa”"
+      "location": "HTML paragraphs beginning “Veel moderne epidemieën…” and “De grootste mazelenuitbraak…”; also later references to plain people/communities",
+      "severity": "minor",
+      "source_quote": "“plain communities”; “a plain church”; “plain people”",
+      "suggested_fix": "Vervang deze Engelse benamingen door een duidelijke Nederlandse omschrijving, bijvoorbeeld “conservatieve anabaptistische gemeenschappen” en “conservatieve anabaptisten”, waar de context dat bedoelt.",
+      "translation_quote": "“gemeenschappen van de plain people”; “een plain church”; “plain people”"
     }
   ],
+  "finished_at": "2026-12-28T22:35:38+00:00",
   "id": "1b8d82b928ae1036e87946952648e73d",
   "issue_id": "788c32b7-cf6d-5b87-a325-a8acfd2f6fc5",
   "language": "nld",
@@ -175,7 +188,7 @@
     }
   },
   "protected": false,
-  "quality_score": 91,
+  "quality_score": 98,
   "rejection_reason": "Audit the full candidate against the authoritative English and substantiate each finding",
   "review_attempts": 2,
   "review_model": "gpt-6-luna",
@@ -195,7 +208,7 @@
     "total_reserved_usd": 0.135658,
     "version": 1
   },
-  "status": "in_batch",
+  "status": "complete",
   "translation_attempts": 2,
   "translation_key": "3c8bde06709b5ab9c12b466c479c6eb4eb1b760aba987245117e1e4dde1e5536",
   "translation_model_actual": "gpt-6-luna"

@@ -5,7 +5,6 @@
   "autonomous_recovery": false,
   "base_html_sha256": null,
   "base_metadata_sha256": null,
-  "batch": "b70ad6e10350402499e3140c517b1cb2",
   "campaign": "auto-7543b3af4336c8716c67eb684552e639087da78e71f38251ce74d50a05745209",
   "created_at": "2026-12-04T12:20:47+00:00",
   "events": [
@@ -68,18 +67,31 @@
         },
         "total_tokens": 31253
       }
+    },
+    {
+      "model": "gpt-6-luna",
+      "stage": "review2",
+      "usage": {
+        "completion_tokens": 863,
+        "completion_tokens_details": {
+          "accepted_prediction_tokens": 0,
+          "audio_tokens": 0,
+          "reasoning_tokens": 825,
+          "rejected_prediction_tokens": 0
+        },
+        "prompt_tokens": 20671,
+        "prompt_tokens_details": {
+          "audio_tokens": 0,
+          "cache_write_tokens": 19568,
+          "cached_tokens": 1100
+        },
+        "total_tokens": 21534
+      }
     }
   ],
   "failure_kind": "structured_response",
-  "findings": [
-    {
-      "location": "본문: ‘현대의 많은 전염병’ 문단, ‘미국에서 수십 년 만에 가장 큰 홍역 발생’ 문단, ‘의료계를’ 문단, 줄기세포 문단; 편집자 주: 첫 문단",
-      "severity": "major",
-      "source_quote": "“Many modern epidemics have started in plain communities”; “a missionary from a plain church”; “many plain people look at the medical community”; “acceptance among plain people”; “less than one million plain people”",
-      "suggested_fix": "‘일반 공동체/일반 교회’ 또는 ‘일반 공동체 사람들’로 옮긴 곳은 문맥상 아미시·메노나이트 등 보수적 재세례파의 ‘평민파 공동체/교회/사람들’을 가리키도록 고쳐, 해당 공동체의 정체성을 살려 주세요.",
-      "translation_quote": "“현대의 많은 전염병은 집단 면역이 약한 일반 공동체에서 시작되었습니다”; “일반 교회의 선교사”; “일반 공동체의 많은 사람이 의료계를”; “일반 공동체 사람들 사이에서는”; “백만 명이 안 되는 비교적 작은 규모의 일반 공동체”"
-    }
-  ],
+  "findings": [],
+  "finished_at": "2026-12-28T22:35:37+00:00",
   "id": "0f3115cb06ad4972c62a5cd527d41e89",
   "issue_id": "788c32b7-cf6d-5b87-a325-a8acfd2f6fc5",
   "language": "kor",
@@ -168,7 +180,7 @@
     }
   },
   "protected": false,
-  "quality_score": 92,
+  "quality_score": 97,
   "rejection_reason": "Audit the full candidate against the authoritative English and substantiate each finding",
   "review_attempts": 2,
   "review_model": "gpt-6-luna",
@@ -188,7 +200,7 @@
     "total_reserved_usd": 0.135674,
     "version": 1
   },
-  "status": "in_batch",
+  "status": "complete",
   "translation_attempts": 2,
   "translation_key": "3c8bde06709b5ab9c12b466c479c6eb4eb1b760aba987245117e1e4dde1e5536",
   "translation_model_actual": "gpt-6-luna"

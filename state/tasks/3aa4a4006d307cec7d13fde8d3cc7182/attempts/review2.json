@@ -1,0 +1,32 @@
+{
+  "received_at": "2026-12-28T22:35:38+00:00",
+  "response": {
+    "content": "{\"findings\":[{\"location\":\"Paragraf tentang epidemi modern; juga paragraf tentang wabah campak 2014 dan penerimaan sel punca\",\"severity\":\"minor\",\"source_quote\":\"“plain communities”; “a plain church”; “plain people”\",\"suggested_fix\":\"Gunakan istilah yang menjelaskan kelompok yang dimaksud, misalnya “komunitas Anabaptis konservatif” atau “komunitas Amish dan Mennonite konservatif”, sesuai konteks; hindari mempertahankan kata bahasa Inggris “plain” tanpa penjelasan.\",\"translation_quote\":\"“komunitas-komunitas plain”; “gereja plain”; “orang-orang plain”\"}],\"findings_complete\":true,\"passed\":true,\"score\":98}",
+    "content_bytes": 643,
+    "content_evidence_truncated": false,
+    "content_sha256": "c43ca9f5cb0a42994d8beedfb70859a27b869b346998bdddaa1b8d703d6a4997",
+    "finish_reason": "stop",
+    "model": "gpt-6-luna",
+    "outcome": "structured_response",
+    "provider_failure": null,
+    "usage": {
+      "completion_tokens": 1041,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 870,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 19948,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 18845,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 20989
+    }
+  },
+  "review_attempts": 2,
+  "stage": "review2",
+  "translation_attempts": 2
+}

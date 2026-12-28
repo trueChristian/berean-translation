@@ -5,7 +5,6 @@
   "autonomous_recovery": false,
   "base_html_sha256": null,
   "base_metadata_sha256": null,
-  "batch": "b70ad6e10350402499e3140c517b1cb2",
   "campaign": "auto-7543b3af4336c8716c67eb684552e639087da78e71f38251ce74d50a05745209",
   "created_at": "2026-12-04T12:20:47+00:00",
   "events": [
@@ -68,18 +67,39 @@
         },
         "total_tokens": 31769
       }
+    },
+    {
+      "model": "gpt-6-luna",
+      "stage": "review2",
+      "usage": {
+        "completion_tokens": 1112,
+        "completion_tokens_details": {
+          "accepted_prediction_tokens": 0,
+          "audio_tokens": 0,
+          "reasoning_tokens": 900,
+          "rejected_prediction_tokens": 0
+        },
+        "prompt_tokens": 20914,
+        "prompt_tokens_details": {
+          "audio_tokens": 0,
+          "cache_write_tokens": 19811,
+          "cached_tokens": 1100
+        },
+        "total_tokens": 22026
+      }
     }
   ],
   "failure_kind": "structured_response",
   "findings": [
     {
-      "location": "Paragrafi sulle epidemie nelle comunità plain e sui vaccini; nota del redattore, paragrafo sull’epidemia europea",
-      "severity": "major",
-      "source_quote": "“plain communities”; “a missionary from a plain church”; “plain people”",
-      "suggested_fix": "Rendere questi riferimenti con un’espressione che identifichi il gruppo religioso, ad esempio «comunità anabattiste tradizionali» / «chiesa anabattista tradizionale», invece di «comunità semplici», «chiesa semplice» e «persone semplici».",
-      "translation_quote": "«comunità semplici»; «un missionario di una chiesa semplice»; «persone semplici»"
+      "location": "Citazione di Neemia 4:17",
+      "severity": "minor",
+      "source_quote": "“They which builded on the wall, and they that bare burdens, with those that laded, every one with one of his hands wrought in the work, and with the other hand held a weapon.”",
+      "suggested_fix": "Rendere esplicito anche il gruppo di coloro che caricavano i pesi, ad esempio: «Quelli che costruivano sul muro e quelli che portavano i carichi, insieme a quelli che li caricavano, lavoravano ciascuno con una mano e con l’altra tenevano un’arma»",
+      "translation_quote": "«Quelli che costruivano il muro e quelli che portavano i carichi lavoravano, ciascuno con una mano, e con l’altra tenevano un’arma.»"
     }
   ],
+  "finished_at": "2026-12-28T22:35:38+00:00",
   "id": "45971aef8df73131e0383c119bc2733e",
   "issue_id": "788c32b7-cf6d-5b87-a325-a8acfd2f6fc5",
   "language": "ita",
@@ -168,7 +188,7 @@
     }
   },
   "protected": false,
-  "quality_score": 92,
+  "quality_score": 99,
   "rejection_reason": "Audit the full candidate against the authoritative English and substantiate each finding",
   "review_attempts": 2,
   "review_model": "gpt-6-luna",
@@ -188,7 +208,7 @@
     "total_reserved_usd": 0.13566,
     "version": 1
   },
-  "status": "in_batch",
+  "status": "complete",
   "translation_attempts": 2,
   "translation_key": "3c8bde06709b5ab9c12b466c479c6eb4eb1b760aba987245117e1e4dde1e5536",
   "translation_model_actual": "gpt-6-luna"
