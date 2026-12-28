@@ -1,0 +1,14 @@
+{
+  "findings": [
+    {
+      "location": "Title and poem refrain: opening line, stanza beginning “With the abundance…”, and stanza beginning “Disturb us, Lord, to dare…”",
+      "severity": "major",
+      "source_quote": "“Disturb us, Lord,” (title: “Disturb us, Lord”; refrain repeated in the poem)",
+      "suggested_fix": "Use “Utusumbue, Bwana” for the title and each refrain. “Tutusumbue” makes “we” the subject rather than addressing the Lord to disturb us.",
+      "translation_quote": "Title: “Tutusumbue, Bwana”; poem: “Tutusumbue, Bwana, wakati” (twice) and “Tutusumbue, Bwana, ili tuthubutu kwa ujasiri zaidi”"
+    }
+  ],
+  "outcome": "quality_rejection",
+  "reason": null,
+  "stage": "review1"
+}
