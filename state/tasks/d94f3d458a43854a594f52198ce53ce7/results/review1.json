@@ -1,0 +1,52 @@
+{
+  "provenance": {
+    "model": "gpt-6-astra",
+    "request_id": "ae6c87cb-3666-4411-b0d9-c685b55b9214",
+    "response_id": "chatcmpl-Ezwk65Rp5WpE4AOSqSPCoN07a1zoF",
+    "usage": {
+      "completion_tokens": 603,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 133,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 8390,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 8387,
+        "cached_tokens": 0
+      },
+      "total_tokens": 8993
+    }
+  },
+  "received_at": "2026-12-28T04:37:50+00:00",
+  "result": {
+    "findings": [
+      {
+        "location": "translation.html, Absatz über Apoptose",
+        "severity": "minor",
+        "source_quote": "It also prevents one type of cell from getting “out of line”",
+        "suggested_fix": "Ersetzen Sie „dass sich ein Zelltyp ‚vergeht‘“ durch „dass ein Zelltyp ‚aus der Reihe tanzt‘“.",
+        "translation_quote": "Er verhindert auch, dass sich ein Zelltyp „vergeht“"
+      },
+      {
+        "location": "translation.html, Absatz über die Lebensdauer vor der Sintflut",
+        "severity": "minor",
+        "source_quote": "in the 21<sup>st</sup> century (AD)",
+        "suggested_fix": "Ändern Sie „21.<sup>ten</sup> Jahrhundert“ zu „21<sup>.</sup> Jahrhundert“. Die deutsche Ordnungszahl benötigt keine zusätzliche Endung.",
+        "translation_quote": "im 21.<sup>ten</sup> Jahrhundert (n. Chr.)"
+      },
+      {
+        "location": "translation.html, beide Schriftzitate unter „Abschließende Gedanken“",
+        "severity": "minor",
+        "source_quote": "<em>Fear thou not; for I am with thee: ... –Isaiah 41:10.</em>; <em>Therefore take no thought, saying, ... –Matthew 6:31-34.</em>",
+        "suggested_fix": "Stellen Sie bei beiden Zitaten die ursprünglichen <em>-Tags wieder her: vom Beginn des jeweiligen deutschen Schriftzitats bis einschließlich der zugehörigen Bibelstellenangabe. Der vorausgehende Satz „Wir müssen nicht in Furcht leben oder Entscheidungen aus Angst treffen.“ bleibt außerhalb der Hervorhebung.",
+        "translation_quote": "\"Fürchte dich nicht, denn ich bin bei dir; ...\" – Jesaja 41,10.; „Sorgt euch nun nicht und sagt nicht: ...“ – Matthäus 6,31–34."
+      }
+    ],
+    "findings_complete": true,
+    "passed": true,
+    "score": 96
+  }
+}

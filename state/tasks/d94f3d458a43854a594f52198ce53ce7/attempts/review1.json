@@ -1,0 +1,32 @@
+{
+  "received_at": "2026-12-28T04:37:50+00:00",
+  "response": {
+    "content": "{\n  \"findings\": [\n    {\n      \"location\": \"translation.html, Absatz über Apoptose\",\n      \"severity\": \"minor\",\n      \"source_quote\": \"It also prevents one type of cell from getting “out of line”\",\n      \"suggested_fix\": \"Ersetzen Sie „dass sich ein Zelltyp ‚vergeht‘“ durch „dass ein Zelltyp ‚aus der Reihe tanzt‘“.\",\n      \"translation_quote\": \"Er verhindert auch, dass sich ein Zelltyp „vergeht“\"\n    },\n    {\n      \"location\": \"translation.html, Absatz über die Lebensdauer vor der Sintflut\",\n      \"severity\": \"minor\",\n      \"source_quote\": \"in the 21<sup>st</sup> century (AD)\",\n      \"suggested_fix\": \"Ändern Sie „21.<sup>ten</sup> Jahrhundert“ zu „21<sup>.</sup> Jahrhundert“. Die deutsche Ordnungszahl benötigt keine zusätzliche Endung.\",\n      \"translation_quote\": \"im 21.<sup>ten</sup> Jahrhundert (n. Chr.)\"\n    },\n    {\n      \"location\": \"translation.html, beide Schriftzitate unter „Abschließende Gedanken“\",\n      \"severity\": \"minor\",\n      \"source_quote\": \"<em>Fear thou not; for I am with thee: ... –Isaiah 41:10.</em>; <em>Therefore take no thought, saying, ... –Matthew 6:31-34.</em>\",\n      \"suggested_fix\": \"Stellen Sie bei beiden Zitaten die ursprünglichen <em>-Tags wieder her: vom Beginn des jeweiligen deutschen Schriftzitats bis einschließlich der zugehörigen Bibelstellenangabe. Der vorausgehende Satz „Wir müssen nicht in Furcht leben oder Entscheidungen aus Angst treffen.“ bleibt außerhalb der Hervorhebung.\",\n      \"translation_quote\": \"\\\"Fürchte dich nicht, denn ich bin bei dir; ...\\\" – Jesaja 41,10.; „Sorgt euch nun nicht und sagt nicht: ...“ – Matthäus 6,31–34.\"\n    }\n  ],\n  \"findings_complete\": true,\n  \"passed\": true,\n  \"score\": 96\n}",
+    "content_bytes": 1738,
+    "content_evidence_truncated": false,
+    "content_sha256": "56ccd28eba1e0cef73592f71855b7ed2aa5ee7fce417f345cb828385ffd8e20e",
+    "finish_reason": "stop",
+    "model": "gpt-6-astra",
+    "outcome": "structured_response",
+    "provider_failure": null,
+    "usage": {
+      "completion_tokens": 603,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 133,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 8390,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 8387,
+        "cached_tokens": 0
+      },
+      "total_tokens": 8993
+    }
+  },
+  "review_attempts": 1,
+  "stage": "review1",
+  "translation_attempts": 0
+}

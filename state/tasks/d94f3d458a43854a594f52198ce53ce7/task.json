@@ -5,26 +5,56 @@
   "autonomous_recovery": true,
   "base_html_sha256": null,
   "base_metadata_sha256": null,
-  "batch": "cad248ea8f204ce2aeeed02f71e46fb2",
   "campaign": "auto-6299c47336d93551c5637f555d573f61d75ca05412f198b91cf692361aeaaed4",
   "created_at": "2026-12-10T10:12:56+00:00",
-  "events": [],
+  "events": [
+    {
+      "model": "gpt-6-astra",
+      "stage": "review1",
+      "usage": {
+        "completion_tokens": 603,
+        "completion_tokens_details": {
+          "accepted_prediction_tokens": 0,
+          "audio_tokens": 0,
+          "reasoning_tokens": 133,
+          "rejected_prediction_tokens": 0
+        },
+        "prompt_tokens": 8390,
+        "prompt_tokens_details": {
+          "audio_tokens": 0,
+          "cache_write_tokens": 8387,
+          "cached_tokens": 0
+        },
+        "total_tokens": 8993
+      }
+    }
+  ],
+  "failure": "HTML structure, IDs, links, or immutable attributes changed; first difference at signature[132]: source /article[1]/p[50]/em[1] ('start', 'em', ()); translation /article[1]/p[50] ('end', 'p')",
+  "failure_kind": "invalid_result",
   "findings": [
     {
-      "location": "translation.html, Absatz zum Lebensalter vor der Sintflut",
+      "location": "translation.html, Absatz über Apoptose",
+      "severity": "minor",
+      "source_quote": "It also prevents one type of cell from getting “out of line”",
+      "suggested_fix": "Ersetzen Sie „dass sich ein Zelltyp ‚vergeht‘“ durch „dass ein Zelltyp ‚aus der Reihe tanzt‘“.",
+      "translation_quote": "Er verhindert auch, dass sich ein Zelltyp „vergeht“"
+    },
+    {
+      "location": "translation.html, Absatz über die Lebensdauer vor der Sintflut",
       "severity": "minor",
       "source_quote": "in the 21<sup>st</sup> century (AD)",
-      "suggested_fix": "Die Zeitangabe durch „im 21. Jahrhundert (n. Chr.)“ ersetzen; die im Deutschen überflüssige hochgestellte Endung entfernen.",
+      "suggested_fix": "Ändern Sie „21.<sup>ten</sup> Jahrhundert“ zu „21<sup>.</sup> Jahrhundert“. Die deutsche Ordnungszahl benötigt keine zusätzliche Endung.",
       "translation_quote": "im 21.<sup>ten</sup> Jahrhundert (n. Chr.)"
     },
     {
-      "location": "translation.html, Schriftzitate unter „Abschließende Gedanken“",
+      "location": "translation.html, beide Schriftzitate unter „Abschließende Gedanken“",
       "severity": "minor",
-      "source_quote": "<em>Fear thou not; for I am with thee: … –Isaiah 41:10.</em> / <em>Therefore take no thought, saying, … –Matthew 6:31-34.</em>",
-      "suggested_fix": "Bei beiden Schriftzitaten die ursprünglichen <em>-Tags wiederherstellen und jeweils das gesamte Zitat einschließlich der Bibelstellenangabe damit umschließen. Den deutschen Wortlaut beibehalten.",
-      "translation_quote": "\"Fürchte dich nicht, denn ich bin bei dir; …\" – Jesaja 41,10. / „Sorgt euch nun nicht und sagt nicht: …“ – Matthäus 6,31–34."
+      "source_quote": "<em>Fear thou not; for I am with thee: ... –Isaiah 41:10.</em>; <em>Therefore take no thought, saying, ... –Matthew 6:31-34.</em>",
+      "suggested_fix": "Stellen Sie bei beiden Zitaten die ursprünglichen <em>-Tags wieder her: vom Beginn des jeweiligen deutschen Schriftzitats bis einschließlich der zugehörigen Bibelstellenangabe. Der vorausgehende Satz „Wir müssen nicht in Furcht leben oder Entscheidungen aus Angst treffen.“ bleibt außerhalb der Hervorhebung.",
+      "translation_quote": "\"Fürchte dich nicht, denn ich bin bei dir; ...\" – Jesaja 41,10.; „Sorgt euch nun nicht und sagt nicht: ...“ – Matthäus 6,31–34."
     }
   ],
+  "finished_at": "2026-12-28T04:37:50+00:00",
   "id": "d94f3d458a43854a594f52198ce53ce7",
   "issue_id": "1a7070c9-fd4f-546b-a220-f267ddb8cf5f",
   "language": "deu",
@@ -113,9 +143,11 @@
     }
   },
   "protected": false,
+  "quality_score": 96,
   "rejection_reason": "Audit the full candidate against the authoritative English and substantiate each finding",
   "review_attempts": 1,
   "review_model": "gpt-6-astra",
+  "review_model_actual": "gpt-6-astra",
   "source_snapshot": "state/sources/c359f5eb7511bee303f2540e716a2b918a181459a9c7bd95ec949a6df55470c5.json",
   "stage": "review1",
   "stage_budget": {
@@ -130,7 +162,7 @@
     "total_reserved_usd": 4.228664,
     "version": 1
   },
-  "status": "in_batch",
+  "status": "not_ready",
   "translation_attempts": 0,
   "translation_key": "48e3cf7ce54a82130b52527f677657d3f940e34281e04d33a0d21d610cf9910a",
   "translation_model_actual": "gpt-5-mini-2025-08-07"
