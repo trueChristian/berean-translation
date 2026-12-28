@@ -1,0 +1,32 @@
+{
+  "received_at": "2026-12-28T03:53:17+00:00",
+  "response": {
+    "content": "{\"findings\":[{\"location\":\"translation.html — अंतिम blockquote, भजन संहिता 133\",\"severity\":\"minor\",\"source_quote\":\"that went down to the skirts of his garments\",\"suggested_fix\":\"“उसके वस्त्रों की छोर तक” को “उसके वस्त्रों के छोर तक” करें।\",\"translation_quote\":\"उसके वस्त्रों की छोर तक पहुँच गया\"}],\"findings_complete\":true,\"passed\":true,\"score\":99}",
+    "content_bytes": 529,
+    "content_evidence_truncated": false,
+    "content_sha256": "6e46a8152ba67694998155fb37e8bdef2ba34d57368c5b318e854352c259ba58",
+    "finish_reason": "stop",
+    "model": "gpt-6-astra",
+    "outcome": "structured_response",
+    "provider_failure": null,
+    "usage": {
+      "completion_tokens": 240,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 128,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 18979,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 18976,
+        "cached_tokens": 0
+      },
+      "total_tokens": 19219
+    }
+  },
+  "review_attempts": 1,
+  "stage": "review2",
+  "translation_attempts": 1
+}

@@ -1,0 +1,38 @@
+{
+  "provenance": {
+    "model": "gpt-6-astra",
+    "request_id": "7b0e9774-39e0-46e9-bb2e-50c508f7b1c0",
+    "response_id": "chatcmpl-EzvpL98SyD0OSEWgkqDXLEEJdepSj",
+    "usage": {
+      "completion_tokens": 240,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 128,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 18979,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 18976,
+        "cached_tokens": 0
+      },
+      "total_tokens": 19219
+    }
+  },
+  "received_at": "2026-12-28T03:53:17+00:00",
+  "result": {
+    "findings": [
+      {
+        "location": "translation.html — अंतिम blockquote, भजन संहिता 133",
+        "severity": "minor",
+        "source_quote": "that went down to the skirts of his garments",
+        "suggested_fix": "“उसके वस्त्रों की छोर तक” को “उसके वस्त्रों के छोर तक” करें।",
+        "translation_quote": "उसके वस्त्रों की छोर तक पहुँच गया"
+      }
+    ],
+    "findings_complete": true,
+    "passed": true,
+    "score": 99
+  }
+}

@@ -1,0 +1,14 @@
+{
+  "findings": [
+    {
+      "location": "translation.html — अंतिम blockquote, भजन संहिता 133",
+      "severity": "minor",
+      "source_quote": "that went down to the skirts of his garments",
+      "suggested_fix": "“उसके वस्त्रों की छोर तक” को “उसके वस्त्रों के छोर तक” करें।",
+      "translation_quote": "उसके वस्त्रों की छोर तक पहुँच गया"
+    }
+  ],
+  "outcome": "complete",
+  "reason": null,
+  "stage": "terminal"
+}
