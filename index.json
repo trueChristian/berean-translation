@@ -168725,6 +168725,50 @@
     {
       "ai_notice_required": true,
       "direction": "ltr",
+      "html": "content/ind/articles/68ea86dd-7e55-416b-9bdc-07fce6e1aa44.html",
+      "html_sha256": "5643e6decf9382da8af27d5ef11441a3823a78f38774bdc2ca351c91a6b8b988",
+      "human_reviewed": false,
+      "id": "68ea86dd-7e55-416b-9bdc-07fce6e1aa44",
+      "images": [
+        {
+          "alt": "Lukisan Tschoop mencium kaki Yesus sementara orang-orang yang bertobat dari beberapa bangsa berkumpul di sekeliling",
+          "public_path": "/images/articles/68ea86dd-7e55-416b-9bdc-07fce6e1aa44-1.jpg"
+        },
+        {
+          "alt": "Peta yang menunjukkan lokasi misi Moravia bagi orang Indian, termasuk Shekomeko dan Bethlehem",
+          "public_path": "/images/articles/68ea86dd-7e55-416b-9bdc-07fce6e1aa44-2.png"
+        },
+        {
+          "alt": "Potret August Spangenberg yang dibuat dengan teknik gravir",
+          "public_path": "/images/articles/68ea86dd-7e55-416b-9bdc-07fce6e1aa44-3.jpg"
+        },
+        {
+          "alt": "Ilustrasi hitam putih para pedagang rum yang membawa tong-tong",
+          "public_path": "/images/articles/68ea86dd-7e55-416b-9bdc-07fce6e1aa44-4.jpg"
+        },
+        {
+          "alt": "Monumen batu tinggi di Shekomeko",
+          "public_path": "/images/articles/68ea86dd-7e55-416b-9bdc-07fce6e1aa44-5.jpg"
+        }
+      ],
+      "issue_id": "e4a7fc78-9aac-5bb1-9566-12c2a6c03eff",
+      "language": "ind",
+      "language_tag": "id",
+      "metadata": "content/ind/articles/68ea86dd-7e55-416b-9bdc-07fce6e1aa44.json",
+      "metadata_sha256": "5770e3794e9dd5e343eea8341392781e8d73122ba19b6b02f7033409feea14d4",
+      "provider": "OpenAI",
+      "review_model": "gpt-6.1-sol",
+      "section": null,
+      "source_revision": "ccefc5a5c3d79409cc78319f94b5490718d30670",
+      "source_translation_key": "eed3603d0fed5f5f897b2f9bf17691baed8dde0a87efb5d5343ffabb01551cbe",
+      "status": "ready",
+      "subtitle": "Buah sulung misi Moravia bagi orang Indian di Amerika",
+      "title": "Tschoop",
+      "translation_model": "gpt-6.1-sol"
+    },
+    {
+      "ai_notice_required": true,
+      "direction": "ltr",
       "html": "content/ind/articles/692419c1-b3f7-429e-ab4c-f87f23ef3cb4.html",
       "html_sha256": "fe6313537a27e824dbf74bad79caa302ff00c21691b3d96b952f73085202e3ec",
       "human_reviewed": false,
@@ -349689,6 +349733,50 @@
       "subtitle": null,
       "title": "ابدیت کے لیے مصوری",
       "translation_model": "gpt-6-luna"
+    },
+    {
+      "ai_notice_required": true,
+      "direction": "rtl",
+      "html": "content/urd/articles/68ea86dd-7e55-416b-9bdc-07fce6e1aa44.html",
+      "html_sha256": "68e65679835735017640c05ad21bd19acfb312bc9fffd691a21f724275ed72c8",
+      "human_reviewed": false,
+      "id": "68ea86dd-7e55-416b-9bdc-07fce6e1aa44",
+      "images": [
+        {
+          "alt": "تشوپ کی تصویر، جس میں وہ یسوع کے قدم چوم رہا ہے اور کئی قوموں کے نومرید اس کے گرد جمع ہیں",
+          "public_path": "/images/articles/68ea86dd-7e55-416b-9bdc-07fce6e1aa44-1.jpg"
+        },
+        {
+          "alt": "نقشہ جس میں سرخ فام لوگوں کے لیے موراوین مشنوں کے مقامات، بشمول شیکومیکو اور بیت لحم، دکھائے گئے ہیں",
+          "public_path": "/images/articles/68ea86dd-7e55-416b-9bdc-07fce6e1aa44-2.png"
+        },
+        {
+          "alt": "آگسٹ سپینجنبرگ کی کندہ شدہ تصویر",
+          "public_path": "/images/articles/68ea86dd-7e55-416b-9bdc-07fce6e1aa44-3.jpg"
+        },
+        {
+          "alt": "رم کے تاجروں کی پیپے اٹھائے ہوئے سیاہ و سفید تصویر",
+          "public_path": "/images/articles/68ea86dd-7e55-416b-9bdc-07fce6e1aa44-4.jpg"
+        },
+        {
+          "alt": "شیکومیکو میں پتھر کی بلند یادگار",
+          "public_path": "/images/articles/68ea86dd-7e55-416b-9bdc-07fce6e1aa44-5.jpg"
+        }
+      ],
+      "issue_id": "e4a7fc78-9aac-5bb1-9566-12c2a6c03eff",
+      "language": "urd",
+      "language_tag": "ur",
+      "metadata": "content/urd/articles/68ea86dd-7e55-416b-9bdc-07fce6e1aa44.json",
+      "metadata_sha256": "de04a7a7c36ea1ff6e7ab738c7a62ec33d7cd4ec9dbc7253af62494147e27636",
+      "provider": "OpenAI",
+      "review_model": "gpt-6.1-sol",
+      "section": null,
+      "source_revision": "ccefc5a5c3d79409cc78319f94b5490718d30670",
+      "source_translation_key": "eed3603d0fed5f5f897b2f9bf17691baed8dde0a87efb5d5343ffabb01551cbe",
+      "status": "ready",
+      "subtitle": "امریکہ میں سرخ فام لوگوں کے لیے موراوین مشن کا پہلا پھل",
+      "title": "تشوپ",
+      "translation_model": "gpt-6.1-sol"
     },
     {
       "ai_notice_required": true,
