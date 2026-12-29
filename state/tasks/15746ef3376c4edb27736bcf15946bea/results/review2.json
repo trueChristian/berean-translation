@@ -1,0 +1,45 @@
+{
+  "provenance": {
+    "model": "gpt-6.1-sol",
+    "request_id": "6b20ac89-a327-4730-9ea9-b7b4172cff83",
+    "response_id": "chatcmpl-F0KA15hnLyIGCtSFWkCE3vom0txw0",
+    "usage": {
+      "completion_tokens": 290,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 79,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 10227,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 9124,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 10517
+    }
+  },
+  "received_at": "2026-12-29T05:37:13+00:00",
+  "result": {
+    "findings": [
+      {
+        "location": "translation.html, paragraf yang dimulai dengan “Saya beruntung karena…”",
+        "severity": "minor",
+        "source_quote": "as long as I can remember",
+        "suggested_fix": "Ganti “sejak yang dapat saya ingat” dengan “sejak masa paling awal yang dapat saya ingat”.",
+        "translation_quote": "sejak yang dapat saya ingat"
+      },
+      {
+        "location": "translation.html, paragraf yang dimulai dengan “Saya beruntung karena…”",
+        "severity": "minor",
+        "source_quote": "I discovered that not nearly every family was a singing family.",
+        "suggested_fix": "Ganti “saya menyadari bahwa ternyata jauh dari semua keluarga adalah keluarga yang suka bernyanyi” dengan “saya menyadari bahwa ternyata banyak keluarga tidak terbiasa bernyanyi”.",
+        "translation_quote": "saya menyadari bahwa ternyata jauh dari semua keluarga adalah keluarga yang suka bernyanyi"
+      }
+    ],
+    "findings_complete": true,
+    "passed": true,
+    "score": 98
+  }
+}

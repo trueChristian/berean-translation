@@ -5,7 +5,6 @@
   "autonomous_recovery": true,
   "base_html_sha256": null,
   "base_metadata_sha256": null,
-  "batch": "58fbae1387fb425b9378f64584b94c06",
   "campaign": "auto-77be33ca9ed254b3dca277d714f0ef66aaf84061ff7e0a05c48792e051318cbb",
   "created_at": "2026-12-09T22:33:31+00:00",
   "events": [
@@ -28,46 +27,31 @@
         },
         "total_tokens": 21863
       }
+    },
+    {
+      "model": "gpt-6.1-sol",
+      "stage": "review2",
+      "usage": {
+        "completion_tokens": 91,
+        "completion_tokens_details": {
+          "accepted_prediction_tokens": 0,
+          "audio_tokens": 0,
+          "reasoning_tokens": 59,
+          "rejected_prediction_tokens": 0
+        },
+        "prompt_tokens": 14028,
+        "prompt_tokens_details": {
+          "audio_tokens": 0,
+          "cache_write_tokens": 12925,
+          "cached_tokens": 1100
+        },
+        "total_tokens": 14119
+      }
     }
   ],
   "failure_kind": "structured_response",
-  "findings": [
-    {
-      "location": "प्रार्थना अनुभाग, 1 तीमुथियुस 2:1–4 का उद्धरण",
-      "severity": "major",
-      "source_quote": "“For kings, and for all that are in authority; that we may lead a quiet and peaceable life in all godliness and honesty.”",
-      "suggested_fix": "“राजाओं और सब अधिकार में रहनेवालों के लिए भी, ताकि हम पूरी भक्ति और गंभीरता के साथ शांतिपूर्ण और चैन का जीवन बिताएँ।”",
-      "translation_quote": "“राजाओं और सब ऊँचे पदवालों के लिए भी, ताकि हम पूरी भक्ति और गंभीरता के साथ शांतिपूर्ण और चैन का जीवन बिताएँ।”"
-    },
-    {
-      "location": "प्रार्थना अनुभाग, विशेष प्रार्थना के बाद की सलाह",
-      "severity": "major",
-      "source_quote": "“Take one or two of these areas, and seek God for grace to overcome them.”",
-      "suggested_fix": "“इनमें से एक या दो क्षेत्रों को चुनें और उन पर जय पाने के लिए परमेश्वर से अनुग्रह माँगें।”",
-      "translation_quote": "“इनमें से एक या दो क्षेत्र चुनें और उन पर जय पाने के अनुग्रह के लिए परमेश्वर से विनती करें।”"
-    },
-    {
-      "location": "अपने जीवन के क्षेत्रों के लिए मरें, अनुच्छेद",
-      "severity": "major",
-      "source_quote": "“You need to die to your flesh so you can have that germination come forth into newness of life.”",
-      "suggested_fix": "“आपको अपनी शारीरिक/पापी प्रकृति के लिए मरना होगा, ताकि वह अंकुरण नए जीवन के रूप में फूट सके।”",
-      "translation_quote": "“आपको अपनी देह के लिए मरना होगा, ताकि वह अंकुरण नए जीवन के रूप में फूट सके।”"
-    },
-    {
-      "location": "सारांश, लूका 3:21–23 का उद्धरण",
-      "severity": "major",
-      "source_quote": "“And Jesus himself began to be about thirty years of age . . . ”",
-      "suggested_fix": "“और यीशु स्वयं लगभग तीस वर्ष के थे…”",
-      "translation_quote": "“और जब यीशु ने उपदेश देना आरम्भ किया, तब वह लगभग तीस वर्ष के थे…”"
-    },
-    {
-      "location": "सारांश, लूका 3:21–23 का उद्धरण",
-      "severity": "major",
-      "source_quote": "“Thou art my beloved Son; in thee I am well pleased.”",
-      "suggested_fix": "“तू मेरा प्रिय पुत्र है; तुझसे मैं प्रसन्न हूँ।”",
-      "translation_quote": "“तू मेरा प्रिय पुत्र है; मैं तुझसे प्रसन्न हूँ।”"
-    }
-  ],
+  "findings": [],
+  "finished_at": "2026-12-29T05:37:13+00:00",
   "id": "0f2b5554beaa8cff7e0d4bc7b41a2137",
   "issue_id": "81196f7a-e1f3-5653-ba8e-1ca6a2824470",
   "language": "hin",
@@ -156,9 +140,11 @@
     }
   },
   "protected": false,
+  "quality_score": 98,
   "rejection_reason": "Audit the full candidate against the authoritative English and substantiate each finding",
   "review_attempts": 1,
   "review_model": "gpt-6.1-sol",
+  "review_model_actual": "gpt-6.1-sol",
   "source_snapshot": "state/sources/6d8ebb1fc28905890c456493d0be2452d8dbd53cf000298b982d45f9fe0ed10a.json",
   "stage": "review2",
   "stage_budget": {
@@ -172,7 +158,7 @@
     "total_reserved_usd": 1.017025,
     "version": 1
   },
-  "status": "in_batch",
+  "status": "complete",
   "translation_attempts": 1,
   "translation_key": "f3231b8d7f73f04ebeee0754e5499e7fea923d4fccd0f66e174ecd721bab068a",
   "translation_model_actual": "gpt-6.1-sol"

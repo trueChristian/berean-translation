@@ -1,0 +1,38 @@
+{
+  "provenance": {
+    "model": "gpt-6.1-sol",
+    "request_id": "f7fab09e-6bfa-4e0f-8333-c592d0b55c70",
+    "response_id": "chatcmpl-F0K9z57XyZpQuh4swcUolZUYFH7Ga",
+    "usage": {
+      "completion_tokens": 199,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 50,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 6405,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 5302,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 6604
+    }
+  },
+  "received_at": "2026-12-29T05:37:13+00:00",
+  "result": {
+    "findings": [
+      {
+        "location": "translation.html — section.lyrics, בית 9",
+        "severity": "minor",
+        "source_quote": "Ten thousand thousand precious gifts ... Nor is the last a cheerful heart",
+        "suggested_fix": "להחליף את ״עשרה מיליון מתנות יקרות״ ב״עשר מיליון מתנות יקרות״ ואת ״ולא פחות חשובה מהן היא לב שמח״ ב״ולא פחות חשוב מהן הוא לב שמח״.",
+        "translation_quote": "עשרה מיליון מתנות יקרות ... ולא פחות חשובה מהן היא לב שמח"
+      }
+    ],
+    "findings_complete": true,
+    "passed": true,
+    "score": 98
+  }
+}

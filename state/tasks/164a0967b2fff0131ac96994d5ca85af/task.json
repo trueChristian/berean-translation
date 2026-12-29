@@ -5,7 +5,6 @@
   "autonomous_recovery": true,
   "base_html_sha256": "0450296fc47fa3b9e80df48146cc42797ca076656ee7b1f4a15269ebdbc7cc32",
   "base_metadata_sha256": "586bbabddac5889771b267d59751060ed0e1f27aaea3911195fd2858d7f6fd66",
-  "batch": "58fbae1387fb425b9378f64584b94c06",
   "campaign": "auto-77be33ca9ed254b3dca277d714f0ef66aaf84061ff7e0a05c48792e051318cbb",
   "created_at": "2026-12-09T22:33:32+00:00",
   "events": [
@@ -28,32 +27,31 @@
         },
         "total_tokens": 15703
       }
+    },
+    {
+      "model": "gpt-6.1-sol",
+      "stage": "review2",
+      "usage": {
+        "completion_tokens": 81,
+        "completion_tokens_details": {
+          "accepted_prediction_tokens": 0,
+          "audio_tokens": 0,
+          "reasoning_tokens": 49,
+          "rejected_prediction_tokens": 0
+        },
+        "prompt_tokens": 10398,
+        "prompt_tokens_details": {
+          "audio_tokens": 0,
+          "cache_write_tokens": 9295,
+          "cached_tokens": 1100
+        },
+        "total_tokens": 10479
+      }
     }
   ],
   "failure_kind": "structured_response",
-  "findings": [
-    {
-      "location": "Artikel, bagian “Perubahan Gaya Hidup untuk Mencegah Kanker”, paragraf tembakau",
-      "severity": "major",
-      "source_quote": "It also increases the risk of head cancer, neck cancers, esophageal cancer, stomach cancer, and cancers of the liver and bladder.",
-      "suggested_fix": "Tembakau juga meningkatkan risiko kanker kepala, kanker leher, kanker kerongkongan, kanker lambung, serta kanker hati dan kandung kemih.",
-      "translation_quote": "Tembakau juga meningkatkan risiko kanker kepala dan kanker leher, kanker kerongkongan, kanker lambung, serta kanker hati dan kandung kemih."
-    },
-    {
-      "location": "Artikel, bagian “Kemoterapi”, paragraf efek samping",
-      "severity": "major",
-      "source_quote": "Nausea, vomiting, and blood count alterations (low white cell counts) are other common side effects.",
-      "suggested_fix": "Mual, muntah, dan perubahan hitung darah (jumlah sel darah putih yang rendah) adalah efek samping umum lainnya.",
-      "translation_quote": "Mual, muntah, dan perubahan hitung darah (jumlah sel darah putih yang rendah) adalah efek samping umum lainnya."
-    },
-    {
-      "location": "Artikel, bagian “Memilih dengan Bijaksana”, paragraf doa dan pengasuh medis",
-      "severity": "major",
-      "source_quote": "Prayers can be for healing. It can also be for caring, Christian, medical caregivers, and for wisdom in choosing the best treatments.",
-      "suggested_fix": "Kita dapat berdoa untuk kesembuhan. Kita juga dapat berdoa bagi para tenaga medis yang penuh kepedulian dan beragama Kristen, serta memohon hikmat dalam memilih pengobatan terbaik.",
-      "translation_quote": "Kita dapat berdoa untuk kesembuhan. Kita juga dapat berdoa agar para tenaga medis yang merawat pasien bersikap penuh kepedulian dan beriman Kristen, serta memohon hikmat dalam memilih pengobatan terbaik."
-    }
-  ],
+  "findings": [],
+  "finished_at": "2026-12-29T05:37:13+00:00",
   "id": "164a0967b2fff0131ac96994d5ca85af",
   "issue_id": "82d196b3-f114-552a-93ea-c19fe8493a1c",
   "language": "ind",
@@ -142,9 +140,11 @@
     }
   },
   "protected": false,
+  "quality_score": 99,
   "rejection_reason": "Audit the full candidate against the authoritative English and substantiate each finding",
   "review_attempts": 1,
   "review_model": "gpt-6.1-sol",
+  "review_model_actual": "gpt-6.1-sol",
   "source_snapshot": "state/sources/99945c50594a39f7ca6f42aac7364e430a1e85f9be234f8b1f1c29570535043c.json",
   "stage": "review2",
   "stage_budget": {
@@ -158,7 +158,7 @@
     "total_reserved_usd": 0.605427,
     "version": 1
   },
-  "status": "in_batch",
+  "status": "complete",
   "translation_attempts": 1,
   "translation_key": "1cb3112fc6d1b492550fdf4a40c76572ed826e73d75209f1eacd0cc15b1cbc0b",
   "translation_model_actual": "gpt-6.1-sol"

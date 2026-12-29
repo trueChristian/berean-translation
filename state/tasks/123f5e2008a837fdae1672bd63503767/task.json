@@ -5,7 +5,6 @@
   "autonomous_recovery": true,
   "base_html_sha256": null,
   "base_metadata_sha256": null,
-  "batch": "58fbae1387fb425b9378f64584b94c06",
   "campaign": "auto-77be33ca9ed254b3dca277d714f0ef66aaf84061ff7e0a05c48792e051318cbb",
   "created_at": "2026-12-09T22:33:36+00:00",
   "events": [
@@ -28,18 +27,39 @@
         },
         "total_tokens": 9371
       }
+    },
+    {
+      "model": "gpt-6.1-sol",
+      "stage": "review2",
+      "usage": {
+        "completion_tokens": 199,
+        "completion_tokens_details": {
+          "accepted_prediction_tokens": 0,
+          "audio_tokens": 0,
+          "reasoning_tokens": 50,
+          "rejected_prediction_tokens": 0
+        },
+        "prompt_tokens": 6405,
+        "prompt_tokens_details": {
+          "audio_tokens": 0,
+          "cache_write_tokens": 5302,
+          "cached_tokens": 1100
+        },
+        "total_tokens": 6604
+      }
     }
   ],
   "failure_kind": "structured_response",
   "findings": [
     {
-      "location": "Lyrics, stanza 9",
-      "severity": "major",
-      "source_quote": "“Ten thousand thousand precious gifts”",
-      "suggested_fix": "עשרה מיליון מתנות יקרות",
-      "translation_quote": "“עשרת אלפים כפול עשרת אלפים מתנות יקרות”"
+      "location": "translation.html — section.lyrics, בית 9",
+      "severity": "minor",
+      "source_quote": "Ten thousand thousand precious gifts ... Nor is the last a cheerful heart",
+      "suggested_fix": "להחליף את ״עשרה מיליון מתנות יקרות״ ב״עשר מיליון מתנות יקרות״ ואת ״ולא פחות חשובה מהן היא לב שמח״ ב״ולא פחות חשוב מהן הוא לב שמח״.",
+      "translation_quote": "עשרה מיליון מתנות יקרות ... ולא פחות חשובה מהן היא לב שמח"
     }
   ],
+  "finished_at": "2026-12-29T05:37:13+00:00",
   "id": "123f5e2008a837fdae1672bd63503767",
   "issue_id": "88b65b14-fda8-5b6b-bfa2-9830cabf064d",
   "language": "heb",
@@ -128,9 +148,11 @@
     }
   },
   "protected": false,
+  "quality_score": 98,
   "rejection_reason": "Audit the full candidate against the authoritative English and substantiate each finding",
   "review_attempts": 1,
   "review_model": "gpt-6.1-sol",
+  "review_model_actual": "gpt-6.1-sol",
   "source_snapshot": "state/sources/ffdffdf63fe0a733158b626487634eba307f12d7306d203177baa183769cdddb.json",
   "stage": "review2",
   "stage_budget": {
@@ -144,7 +166,7 @@
     "total_reserved_usd": 0.568936,
     "version": 1
   },
-  "status": "in_batch",
+  "status": "complete",
   "translation_attempts": 1,
   "translation_key": "409a1d827a2ddcbc2f07b2b19e42624b65874dcaec028ff3f8062dd7545b58a6",
   "translation_model_actual": "gpt-6.1-sol"

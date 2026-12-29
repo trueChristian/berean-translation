@@ -1,0 +1,21 @@
+{
+  "findings": [
+    {
+      "location": "translation.html, paragraf yang dimulai dengan “Saya beruntung karena…”",
+      "severity": "minor",
+      "source_quote": "as long as I can remember",
+      "suggested_fix": "Ganti “sejak yang dapat saya ingat” dengan “sejak masa paling awal yang dapat saya ingat”.",
+      "translation_quote": "sejak yang dapat saya ingat"
+    },
+    {
+      "location": "translation.html, paragraf yang dimulai dengan “Saya beruntung karena…”",
+      "severity": "minor",
+      "source_quote": "I discovered that not nearly every family was a singing family.",
+      "suggested_fix": "Ganti “saya menyadari bahwa ternyata jauh dari semua keluarga adalah keluarga yang suka bernyanyi” dengan “saya menyadari bahwa ternyata banyak keluarga tidak terbiasa bernyanyi”.",
+      "translation_quote": "saya menyadari bahwa ternyata jauh dari semua keluarga adalah keluarga yang suka bernyanyi"
+    }
+  ],
+  "outcome": "quality_pass",
+  "reason": null,
+  "stage": "review2"
+}
