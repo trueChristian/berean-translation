@@ -1,0 +1,32 @@
+{
+  "received_at": "2026-12-29T15:23:11+00:00",
+  "response": {
+    "content": "{\"findings\":[{\"location\":\"html: “সময়ের ত্যাগ” শিরোনামের পরের অনুচ্ছেদে জন মটের উদ্ধৃতি\",\"severity\":\"major\",\"source_quote\":\"It takes time for God to draw near and for us to know that He is there.\",\"suggested_fix\":\"ঈশ্বরের আমাদের কাছে এগিয়ে আসতে এবং তিনি সেখানে আছেন তা আমাদের জানতে সময় লাগে।\",\"translation_quote\":\"ঈশ্বরের কাছে এগিয়ে আসতে এবং তিনি সেখানে আছেন তা আমাদের জানতে সময় লাগে।\"}],\"findings_complete\":true,\"passed\":false,\"score\":96}",
+    "content_bytes": 791,
+    "content_evidence_truncated": false,
+    "content_sha256": "e121b0ba88766ec89fbc311f2963e778485d2d20a77728b8fec1f34e9f1e025d",
+    "finish_reason": "stop",
+    "model": "gpt-6.1-sol",
+    "outcome": "structured_response",
+    "provider_failure": null,
+    "usage": {
+      "completion_tokens": 244,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 105,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 7901,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 6798,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 8145
+    }
+  },
+  "review_attempts": 1,
+  "stage": "review2",
+  "translation_attempts": 1
+}

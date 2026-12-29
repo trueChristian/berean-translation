@@ -5,7 +5,6 @@
   "autonomous_recovery": true,
   "base_html_sha256": null,
   "base_metadata_sha256": null,
-  "batch": "b56afac48b4b4e53a6cc7a149ac72b66",
   "campaign": "auto-77be33ca9ed254b3dca277d714f0ef66aaf84061ff7e0a05c48792e051318cbb",
   "created_at": "2026-12-09T22:33:36+00:00",
   "events": [
@@ -28,25 +27,31 @@
         },
         "total_tokens": 16143
       }
+    },
+    {
+      "model": "gpt-6.1-sol",
+      "stage": "review2",
+      "usage": {
+        "completion_tokens": 92,
+        "completion_tokens_details": {
+          "accepted_prediction_tokens": 0,
+          "audio_tokens": 0,
+          "reasoning_tokens": 60,
+          "rejected_prediction_tokens": 0
+        },
+        "prompt_tokens": 10516,
+        "prompt_tokens_details": {
+          "audio_tokens": 0,
+          "cache_write_tokens": 9413,
+          "cached_tokens": 1100
+        },
+        "total_tokens": 10608
+      }
     }
   ],
   "failure_kind": "structured_response",
-  "findings": [
-    {
-      "location": "Aside, third and fourth Scripture quotations",
-      "severity": "major",
-      "source_quote": "“A bishop then must be blameless, the husband of one wife, vigilant, sober, of good behaviour, given to hospitality...” Titus 3:2; “...But a lover of hospitality, a lover of good men....” Titus 1:8",
-      "suggested_fix": "Keep the quotations in their current order, but change the first reference to “Tito 3:2” and the second to “Tito 1:8”.",
-      "translation_quote": "“Basi imempasa askofu awe mtu asiyelaumika, mume wa mke mmoja, mwenye kiasi, mwenye busara, mwenye tabia njema, mkaribishaji...” Tito 1:8; “...Bali awe mpenda ukarimu, mpenda watu wema....” Tito 3:2"
-    },
-    {
-      "location": "Paragraph beginning “Agano Jipya lina ujumbe...”",
-      "severity": "major",
-      "source_quote": "Luke 4:18 “...he hath sent me to heal the brokenhearted, to preach deliverance to the captives...”",
-      "suggested_fix": "Restore the omitted healing clause in the quotation, for example: “amenituma kuwaponya waliovunjika moyo, kuwatangazia wafungwa kufunguliwa kwao...”",
-      "translation_quote": "Luka 4:18 “...amenituma kuwatangazia wafungwa kufunguliwa kwao...”"
-    }
-  ],
+  "findings": [],
+  "finished_at": "2026-12-29T15:23:11+00:00",
   "id": "c5de3f30b20ed92fdfd4fbc4d8437d07",
   "issue_id": "8a34209c-181e-45e2-be87-cf0643e863b8",
   "language": "swa",
@@ -135,9 +140,11 @@
     }
   },
   "protected": false,
+  "quality_score": 99,
   "rejection_reason": "Audit the full candidate against the authoritative English and substantiate each finding",
   "review_attempts": 1,
   "review_model": "gpt-6.1-sol",
+  "review_model_actual": "gpt-6.1-sol",
   "source_snapshot": "state/sources/ee8c645c82a258104d91ef426d06afb4be8837d44fffff774e23ed1f9e8f3742.json",
   "stage": "review2",
   "stage_budget": {
@@ -151,7 +158,7 @@
     "total_reserved_usd": 0.599161,
     "version": 1
   },
-  "status": "in_batch",
+  "status": "complete",
   "translation_attempts": 1,
   "translation_key": "7197d5660f51e785062e98bd34ae43d588521127c8617f6aee9e741fda3fdb84",
   "translation_model_actual": "gpt-6.1-sol"
