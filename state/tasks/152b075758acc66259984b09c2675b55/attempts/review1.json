@@ -1,0 +1,32 @@
+{
+  "received_at": "2026-12-29T18:39:33+00:00",
+  "response": {
+    "content": "{\"findings\":[{\"location\":\"Quoted letter, sentence about listening to teaching\",\"severity\":\"minor\",\"source_quote\":\"“the sound teaching on the home”\",\"suggested_fix\":\"Consider “de degelijke onderwijzing over het gezin” to avoid adding an explicit reference to the Bible that is not stated in the source.\",\"translation_quote\":\"“de degelijke Bijbelse onderwijzing over het gezin”\"}],\"findings_complete\":true,\"passed\":true,\"score\":99}",
+    "content_bytes": 441,
+    "content_evidence_truncated": false,
+    "content_sha256": "92285089e61a559c25aa74fb85ef4e2e7b53b49686724a2ce6c9bd659e6458df",
+    "finish_reason": "stop",
+    "model": "gpt-6-luna",
+    "outcome": "structured_response",
+    "provider_failure": null,
+    "usage": {
+      "completion_tokens": 886,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 770,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 4793,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 3690,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 5679
+    }
+  },
+  "review_attempts": 1,
+  "stage": "review1",
+  "translation_attempts": 1
+}

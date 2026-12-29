@@ -1,0 +1,32 @@
+{
+  "received_at": "2026-12-29T18:39:41+00:00",
+  "response": {
+    "content": "{\"findings\":[{\"location\":\"Alinea die begint met ‘O, hoe goed, vriendelijk…’\",\"severity\":\"major\",\"source_quote\":\"“Oh, how good, kind, gracious and condescending is the One with whom we have to do!”\",\"suggested_fix\":\"Vervang ‘neerbuigend’ door een positief geformuleerde weergave, bijvoorbeeld: ‘O, hoe goed, vriendelijk, genadig en welwillend is Degene met wie wij te doen hebben!’\",\"translation_quote\":\"‘O, hoe goed, vriendelijk, genadig en neerbuigend is Degene met wie wij te doen hebben!’\"}],\"findings_complete\":true,\"passed\":false,\"score\":94}",
+    "content_bytes": 568,
+    "content_evidence_truncated": false,
+    "content_sha256": "4698573b98a27ed48c5a3e8ddba6a7ccdce48c01643504271b015b89e78991fa",
+    "finish_reason": "stop",
+    "model": "gpt-6-luna",
+    "outcome": "structured_response",
+    "provider_failure": null,
+    "usage": {
+      "completion_tokens": 935,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 766,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 9874,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 8771,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 10809
+    }
+  },
+  "review_attempts": 1,
+  "stage": "review1",
+  "translation_attempts": 1
+}

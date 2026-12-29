@@ -1,0 +1,21 @@
+{
+  "findings": [
+    {
+      "location": "HTML, list item 21 (Revelation 22:1–3), quoted passage",
+      "severity": "major",
+      "source_quote": "“the tree of life, which bare twelve manner of fruits”",
+      "suggested_fix": "Change “ada pohon-pohon kehidupan yang berbuah dua belas kali” to “ada pohon kehidupan yang menghasilkan dua belas macam buah” to preserve the singular tree and the twelve kinds of fruit.",
+      "translation_quote": "“ada pohon-pohon kehidupan yang berbuah dua belas kali”"
+    },
+    {
+      "location": "HTML, list item 21 (Revelation 22:1–3), quoted passage",
+      "severity": "major",
+      "source_quote": "“proceeding out of the throne of God and of the Lamb”; “the throne of God and of the Lamb shall be in it”",
+      "suggested_fix": "In both places, use wording that refers to one throne shared by God and the Lamb, such as “takhta Allah dan Anak Domba,” rather than repeating “takhta” before “Anak Domba.”",
+      "translation_quote": "“mengalir dari takhta Allah dan takhta Anak Domba itu”; “Takhta Allah dan takhta Anak Domba akan ada di dalamnya”"
+    }
+  ],
+  "outcome": "quality_rejection",
+  "reason": null,
+  "stage": "review1"
+}

@@ -1,0 +1,38 @@
+{
+  "provenance": {
+    "model": "gpt-6-luna",
+    "request_id": "7808c56c-88d1-4c81-beab-6e76196e55f2",
+    "response_id": "chatcmpl-F0WK7QTyrGouID5aKzTmF81MpJotm",
+    "usage": {
+      "completion_tokens": 881,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 740,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 6061,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 4958,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 6942
+    }
+  },
+  "received_at": "2026-12-29T18:39:23+00:00",
+  "result": {
+    "findings": [
+      {
+        "location": "HTML, prefatory quotation",
+        "severity": "minor",
+        "source_quote": "the church has seemed to fall into almost hopeless darkness and lifelessness",
+        "suggested_fix": "Replace «in una condizione di inerzia» with «in una condizione di grande aridità» to convey the lack of vitality in «lifelessness».",
+        "translation_quote": "la chiesa è sembrata sprofondare in un’oscurità quasi senza speranza e in una condizione di inerzia"
+      }
+    ],
+    "findings_complete": true,
+    "passed": true,
+    "score": 98
+  }
+}

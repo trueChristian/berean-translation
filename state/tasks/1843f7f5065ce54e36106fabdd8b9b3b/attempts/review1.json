@@ -1,0 +1,32 @@
+{
+  "received_at": "2026-12-29T18:39:35+00:00",
+  "response": {
+    "content": "{\"findings\":[{\"location\":\"HTML, list item beginning «som elsker barna sine»\",\"severity\":\"minor\",\"source_quote\":\"who love their children and deny their own selves daily\",\"suggested_fix\":\"som elsker barna sine og daglig fornekter seg selv\",\"translation_quote\":\"som elsker barna sine og daglig fornektet seg selv\"}],\"findings_complete\":true,\"passed\":true,\"score\":98}",
+    "content_bytes": 365,
+    "content_evidence_truncated": false,
+    "content_sha256": "36a44dfeb2d00befa7338f39e5877bad2d42f8398e0c30b01387147ee6dd202b",
+    "finish_reason": "stop",
+    "model": "gpt-6-luna",
+    "outcome": "structured_response",
+    "provider_failure": null,
+    "usage": {
+      "completion_tokens": 608,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 510,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 6364,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 5261,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 6972
+    }
+  },
+  "review_attempts": 1,
+  "stage": "review1",
+  "translation_attempts": 1
+}

@@ -1,0 +1,21 @@
+{
+  "findings": [
+    {
+      "location": "HTML body, paragraph beginning “Allereerst moet er…”",
+      "severity": "minor",
+      "source_quote": "“it is the natural overflow of the man who is revived”",
+      "suggested_fix": "Vervang “de natuurlijke overvloed die voortvloeit uit de man die is opgewekt” door “de natuurlijke overvloeiing vanuit de geestelijk opgewekte man” om de beeldspraak en de geestelijke betekenis helder weer te geven.",
+      "translation_quote": "“de natuurlijke overvloed die voortvloeit uit de man die is opgewekt”"
+    },
+    {
+      "location": "HTML body, second item in the list under “DE KRACHT VAN GODVRUCHTIGE OEFENINGEN”",
+      "severity": "minor",
+      "source_quote": "“Was this just happenstance? I think not.”",
+      "suggested_fix": "Vervang “Ik dacht het niet” door “Ik denk het niet” om de tegenwoordige tijd van de bron te behouden.",
+      "translation_quote": "“Was dit zomaar toeval? Ik dacht het niet.”"
+    }
+  ],
+  "outcome": "complete",
+  "reason": null,
+  "stage": "terminal"
+}

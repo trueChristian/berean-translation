@@ -1,0 +1,38 @@
+{
+  "provenance": {
+    "model": "gpt-6-luna",
+    "request_id": "0112d8f2-b217-49f4-96f7-bbea635559e5",
+    "response_id": "chatcmpl-F0WK4Tc0PehWHw8ddMwq4iRJuYcA4",
+    "usage": {
+      "completion_tokens": 1228,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 986,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 7328,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 6225,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 8556
+    }
+  },
+  "received_at": "2026-12-29T18:39:36+00:00",
+  "result": {
+    "findings": [
+      {
+        "location": "Revelation quotation, Revelation 5:9–10",
+        "severity": "major",
+        "source_quote": "“hast redeemed us to God by thy blood out of every kindred, and tongue, and people, and nation; And hast made us unto our God kings and priests”",
+        "suggested_fix": "Change «εξαγόρασες για τον Θεό ανθρώπους από κάθε φυλή, γλώσσα, λαό και έθνος, και τους έκανες» to «μας εξαγόρασες για τον Θεό με το αίμα σου, από κάθε φυλή, γλώσσα, λαό και έθνος, και μας έκανες».",
+        "translation_quote": "«με το αίμα σου εξαγόρασες για τον Θεό ανθρώπους από κάθε φυλή, γλώσσα, λαό και έθνος, και τους έκανες βασιλιάδες και ιερείς για τον Θεό μας»"
+      }
+    ],
+    "findings_complete": true,
+    "passed": false,
+    "score": 94
+  }
+}

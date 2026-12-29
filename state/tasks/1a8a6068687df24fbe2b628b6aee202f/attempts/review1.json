@@ -1,0 +1,32 @@
+{
+  "received_at": "2026-12-29T18:39:36+00:00",
+  "response": {
+    "content": "{\"findings\":[{\"location\":\"Paragraph beginning “Familia ya William…”\",\"severity\":\"major\",\"source_quote\":\"“Amy’s father was a miller—grinding grain into flour”\",\"suggested_fix\":\"Replace “msagaji” with “msaga nafaka” or “mwenye kinu cha kusagia” so the occupation is not confused with a lesbian.\",\"translation_quote\":\"“Baba yake Amy alikuwa msagaji—akisaga nafaka kuwa unga”\"},{\"location\":\"List item beginning “Amy alikuwa mtoto mkubwa…”\",\"severity\":\"major\",\"source_quote\":\"“they often called for her when sick”\",\"suggested_fix\":\"Change “walimwita alipokuwa mgonjwa” to “walimwita walipokuwa wagonjwa” to show that the sick children called for her.\",\"translation_quote\":\"“mara nyingi walimwita alipokuwa mgonjwa”\"},{\"location\":\"Final paragraph, sentence listing Amy’s fruitfulness\",\"severity\":\"major\",\"source_quote\":\"“An orphanage for the temple children”\",\"suggested_fix\":\"Replace “Yatima kwa watoto wa hekalu” with “Kituo cha watoto yatima kwa ajili ya watoto wa hekaluni” or another clear rendering of an orphanage serving temple children.\",\"translation_quote\":\"“Yatima kwa watoto wa hekalu”\"},{\"location\":\"Isaiah quotation, second line\",\"severity\":\"major\",\"source_quote\":\"“And floods upon the dry ground”\",\"suggested_fix\":\"Replace “vijito” with a Kiswahili term for floods or abundant floodwaters, preserving the contrast and scale in the printed quotation.\",\"translation_quote\":\"“Na vijito juu ya nchi kavu:”\"}],\"findings_complete\":true,\"passed\":false,\"score\":88}",
+    "content_bytes": 1549,
+    "content_evidence_truncated": false,
+    "content_sha256": "cb8dc56b8d9aeec3ce3fab17930b513998f5351dbee9b80e86fd31bf43b88a87",
+    "finish_reason": "stop",
+    "model": "gpt-6-luna",
+    "outcome": "structured_response",
+    "provider_failure": null,
+    "usage": {
+      "completion_tokens": 1108,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 732,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 8685,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 7582,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 9793
+    }
+  },
+  "review_attempts": 1,
+  "stage": "review1",
+  "translation_attempts": 1
+}

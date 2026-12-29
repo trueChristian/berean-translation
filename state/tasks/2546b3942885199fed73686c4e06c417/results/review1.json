@@ -1,0 +1,52 @@
+{
+  "provenance": {
+    "model": "gpt-6-luna",
+    "request_id": "d3fec9d3-570f-4a72-8975-3be72657c0b4",
+    "response_id": "chatcmpl-F0WKP8rjnkjb7GpIMb7Pjy051rUBa",
+    "usage": {
+      "completion_tokens": 918,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 665,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 4154,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 3051,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 5072
+    }
+  },
+  "received_at": "2026-12-29T18:39:41+00:00",
+  "result": {
+    "findings": [
+      {
+        "location": "Zimbabwe letter, greeting",
+        "severity": "major",
+        "source_quote": "“our soon coming Lord and Savior of this world”",
+        "suggested_fix": "… i vår Herre og frelsers navn, som snart kommer, verdens frelser!",
+        "translation_quote": "“han som snart kommer for å frelse denne verden”"
+      },
+      {
+        "location": "Title",
+        "severity": "minor",
+        "source_quote": "“Precious Letters from Our Readers”",
+        "suggested_fix": "“Dyrebare brev fra leserne våre”",
+        "translation_quote": "“Kjære brev fra leserne våre”"
+      },
+      {
+        "location": "Bullet list, fifth item",
+        "severity": "minor",
+        "source_quote": "“A word of encouragement or counsel about The Remnant, or any section of it.”",
+        "suggested_fix": "“Et oppmuntrende ord eller et råd om <em>Resten</em> eller en hvilken som helst del av det.”",
+        "translation_quote": "“Noen oppmuntrende eller råd om <em>Resten</em>, eller en hvilken som helst del av det.”"
+      }
+    ],
+    "findings_complete": true,
+    "passed": false,
+    "score": 93
+  }
+}

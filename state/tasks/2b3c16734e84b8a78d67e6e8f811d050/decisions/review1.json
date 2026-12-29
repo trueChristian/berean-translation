@@ -1,0 +1,21 @@
+{
+  "findings": [
+    {
+      "location": "Párrafo sobre la ayuda económica",
+      "severity": "minor",
+      "source_quote": "“I am very suspicious that God himself contributed.”",
+      "suggested_fix": "“Sospecho mucho que Dios mismo contribuyó.”",
+      "translation_quote": "“Sospechamos mucho que Dios mismo contribuyó.”"
+    },
+    {
+      "location": "Párrafo con el testimonio de la mujer que oraba",
+      "severity": "minor",
+      "source_quote": "“If you can’t sleep, why should I?”",
+      "suggested_fix": "“Si tú no puedes dormir, ¿por qué habría de dormir yo?”",
+      "translation_quote": "“Si ustedes no pueden dormir, ¿por qué habría de dormir yo?”"
+    }
+  ],
+  "outcome": "quality_pass",
+  "reason": null,
+  "stage": "review1"
+}

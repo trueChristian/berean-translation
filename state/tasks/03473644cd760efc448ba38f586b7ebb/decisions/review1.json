@@ -1,0 +1,28 @@
+{
+  "findings": [
+    {
+      "location": "HTML, opening quotation (Matthew 16:25) and final quotation (Mark 8:35)",
+      "severity": "major",
+      "source_quote": "“shall lose it”",
+      "suggested_fix": "In both quotations, replace the corrupted word with “atapoteza”: “mtu atakaye kuiokoa nafsi yake, atapoteza;”",
+      "translation_quote": "Opening: “mtu atakaye kuiokoa nafsi yake, atაიpoteza”; final: “mtu atakaye kuiokoa nafsi yake, atაიpoteza”"
+    },
+    {
+      "location": "HTML, Philippians 2:5–8 quotation",
+      "severity": "major",
+      "source_quote": "“was made in the likeness of men”",
+      "suggested_fix": "Replace “akawaana na wanadamu” with “akawa mfano wa wanadamu” to convey that he became like human beings.",
+      "translation_quote": "“akatwaa namna ya mtumwa, akawaana na wanadamu”"
+    },
+    {
+      "location": "HTML, paragraph beginning “Basi Yesu alimaanisha nini”",
+      "severity": "minor",
+      "source_quote": "“by taking up our cross”",
+      "suggested_fix": "Change “kututaka tujitie msalaba wetu” to “kututaka tuj itwike msalaba wetu” (without the space: “tujitwike”) for the established meaning of taking up a cross.",
+      "translation_quote": "“Basi Yesu alimaanisha nini kwa kututaka tujitie msalaba wetu?”"
+    }
+  ],
+  "outcome": "quality_rejection",
+  "reason": null,
+  "stage": "review1"
+}

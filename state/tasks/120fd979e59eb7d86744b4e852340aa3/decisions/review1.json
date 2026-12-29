@@ -1,0 +1,14 @@
+{
+  "findings": [
+    {
+      "location": "Paragraph beginning «وعندما لم نتمكن من العثور»",
+      "severity": "minor",
+      "source_quote": "She was legally too close to the due date to fly",
+      "suggested_fix": "كان موعد الولادة قريبًا جدًا بحيث لم يعد مسموحًا لها قانونيًا بالسفر جوًا",
+      "translation_quote": "كان الوقت قد تأخر قانونيًا إلى حد لا يسمح لها بالسفر جوًا بأمان"
+    }
+  ],
+  "outcome": "quality_pass",
+  "reason": null,
+  "stage": "review1"
+}

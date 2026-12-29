@@ -1,0 +1,32 @@
+{
+  "received_at": "2026-12-29T18:39:37+00:00",
+  "response": {
+    "content": "{\"findings\":[{\"location\":\"Paragraph beginning «Το επόμενο βράδυ ήταν Πέμπτη»\",\"severity\":\"major\",\"source_quote\":\"“You will never see a Hutterite at an altar.” … “one Hutterite stood, went to the altar”\",\"suggested_fix\":\"Αντικαταστήστε και τις δύο αποδόσεις «στο βήμα» με «στο θυσιαστήριο», π.χ. «Δεν θα δείτε ποτέ Χουτερίτη να πηγαίνει στο θυσιαστήριο» και «σηκώθηκε ένας Χουτερίτης, πήγε στο θυσιαστήριο και άρχισε να κλαίει».\",\"translation_quote\":\"«Δεν θα δείτε ποτέ Χουτερίτη να πηγαίνει στο βήμα» … «σηκώθηκε ένας Χουτερίτης, πήγε στο βήμα και άρχισε να κλαίει».\"},{\"location\":\"Paragraph beginning «Αρκετοί άνθρωποι ζήτησαν να βαφτιστούν»\",\"severity\":\"minor\",\"source_quote\":\"“For some, it meant immediate excommunication from their churches, homes, and many of their earthly possessions.”\",\"suggested_fix\":\"Αποδώστε χωριστά τον αφορισμό από τις εκκλησίες και την απώλεια σπιτιού και υπαρχόντων, π.χ. «Για κάποιους, αυτό σήμαινε άμεσο αφορισμό από τις εκκλησίες τους και απώλεια των σπιτιών τους και πολλών από τα επίγεια υπάρχοντά τους».\",\"translation_quote\":\"«Για κάποιους, αυτό σήμαινε άμεσο αφορισμό από τις εκκλησίες και τα σπίτια τους, καθώς και απώλεια πολλών από τα επίγεια υπάρχοντά τους».\"}],\"findings_complete\":true,\"passed\":false,\"score\":93}",
+    "content_bytes": 1903,
+    "content_evidence_truncated": false,
+    "content_sha256": "4dc5f195a965558b0fe2a35ea7500aed6d2e1fb48cdaf0b9050f5dae95b608f4",
+    "finish_reason": "stop",
+    "model": "gpt-6-luna",
+    "outcome": "structured_response",
+    "provider_failure": null,
+    "usage": {
+      "completion_tokens": 1224,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 787,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 7307,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 6204,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 8531
+    }
+  },
+  "review_attempts": 1,
+  "stage": "review1",
+  "translation_attempts": 1
+}

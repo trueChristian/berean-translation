@@ -1,0 +1,14 @@
+{
+  "findings": [
+    {
+      "location": "Paragraph 10",
+      "severity": "major",
+      "source_quote": "acknowledge yourself unworthy of every good thing and worthy of all the evils that may or can befall you",
+      "suggested_fix": "Replace «которое может или должно постигнуть вас» with «которое может или способно постигнуть вас», preserving the source’s meaning of possible evils rather than evils that ought to happen.",
+      "translation_quote": "признать себя недостойным всякого блага и достойным всякого зла, которое может или должно постигнуть вас"
+    }
+  ],
+  "outcome": "quality_rejection",
+  "reason": null,
+  "stage": "review1"
+}

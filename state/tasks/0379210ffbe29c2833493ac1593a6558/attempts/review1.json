@@ -1,0 +1,32 @@
+{
+  "received_at": "2026-12-29T18:39:21+00:00",
+  "response": {
+    "content": "{\"findings\":[{\"location\":\"Article, paragraph 5\",\"severity\":\"minor\",\"source_quote\":\"He was upstairs, in the dark, all alone.\",\"suggested_fix\":\"Change «Det lå oppe i andre etasje, i mørket, helt alene» to «Det lå oppe, i mørket, helt alene» to avoid specifying a floor not stated in the source.\",\"translation_quote\":\"Det lå oppe i andre etasje, i mørket, helt alene.\"}],\"findings_complete\":true,\"passed\":true,\"score\":98}",
+    "content_bytes": 428,
+    "content_evidence_truncated": false,
+    "content_sha256": "f59f66bb9fe95d9f31dc30e5b7f993b8c4f9436432598d2244980ceee1ae0193",
+    "finish_reason": "stop",
+    "model": "gpt-6-luna",
+    "outcome": "structured_response",
+    "provider_failure": null,
+    "usage": {
+      "completion_tokens": 510,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 384,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 4228,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 3125,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 4738
+    }
+  },
+  "review_attempts": 1,
+  "stage": "review1",
+  "translation_attempts": 1
+}

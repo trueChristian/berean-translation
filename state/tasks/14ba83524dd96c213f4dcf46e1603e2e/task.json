@@ -5,7 +5,6 @@
   "autonomous_recovery": false,
   "base_html_sha256": null,
   "base_metadata_sha256": null,
-  "batch": "504ffc3f21a4472e8e88d1c1df88385d",
   "campaign": "auto-7b6003d0ed86329482c50ebb2647951fb6a770eaa0f8e522466c5afc2e0a1b2e",
   "created_at": "2026-12-04T12:24:35+00:00",
   "events": [
@@ -28,10 +27,39 @@
         },
         "total_tokens": 14562
       }
+    },
+    {
+      "model": "gpt-6-luna",
+      "stage": "review1",
+      "usage": {
+        "completion_tokens": 1116,
+        "completion_tokens_details": {
+          "accepted_prediction_tokens": 0,
+          "audio_tokens": 0,
+          "reasoning_tokens": 968,
+          "rejected_prediction_tokens": 0
+        },
+        "prompt_tokens": 14916,
+        "prompt_tokens_details": {
+          "audio_tokens": 0,
+          "cache_write_tokens": 13813,
+          "cached_tokens": 1100
+        },
+        "total_tokens": 16032
+      }
     }
   ],
   "failure_kind": "structured_response",
-  "findings": [],
+  "findings": [
+    {
+      "location": "Paragraph beginning “Zaidi ya hayo, nilikuwa nikifanikiwa katika biashara yangu”",
+      "severity": "minor",
+      "source_quote": "“had advised me to look into joining a Country Club”",
+      "suggested_fix": "Replace “klabu ya nchi” with “klabu ya kijamii ya wanachama” (or another natural Kiswahili rendering of a country club), to avoid suggesting a club associated with a country.",
+      "translation_quote": "“alikuwa amenishauri nifikirie kujiunga na klabu ya nchi”"
+    }
+  ],
+  "finished_at": "2026-12-29T18:39:33+00:00",
   "id": "14ba83524dd96c213f4dcf46e1603e2e",
   "issue_id": "5a267233-b126-4092-a82b-2cd2ed4884af",
   "language": "swa",
@@ -120,9 +148,11 @@
     }
   },
   "protected": false,
+  "quality_score": 98,
   "rejection_reason": "Audit the full candidate against the authoritative English and substantiate each finding",
   "review_attempts": 1,
   "review_model": "gpt-6-luna",
+  "review_model_actual": "gpt-6-luna",
   "source_snapshot": "state/sources/05a332e1d646657b6a89de718d7c4dc4a94ae19684f67813a1b0612229abb92e.json",
   "stage": "review1",
   "stage_budget": {
@@ -138,7 +168,7 @@
     "total_reserved_usd": 0.130169,
     "version": 1
   },
-  "status": "in_batch",
+  "status": "complete",
   "translation_attempts": 1,
   "translation_key": "ad3950c8fb523e905505b248df154799fec7f04b76ec95bde6f5b9ccc9e6c5cb",
   "translation_model_actual": "gpt-6-luna"

@@ -1,0 +1,32 @@
+{
+  "received_at": "2026-12-29T18:39:46+00:00",
+  "response": {
+    "content": "{\"findings\":[{\"location\":\"Paragraph beginning “It is our ‘reasonable service’”; Romans 12:1 quotation\",\"severity\":\"major\",\"source_quote\":\"“which is your reasonable service”\",\"suggested_fix\":\"Translate the quoted phrase as «questo è il vostro ragionevole servizio» (or equivalent), preserving the source’s meaning rather than substituting “culto spirituale.”\",\"translation_quote\":\"“questo è il vostro culto spirituale”\"},{\"location\":\"Paragraph beginning “The cross that Jesus asks us to bear is not punishment for our sin”\",\"severity\":\"minor\",\"source_quote\":\"“God does not require us to suffer as a recompense for our sin.”\",\"suggested_fix\":\"Use «come punizione in riparazione dei nostri peccati» or another rendering that conveys recompense, rather than expiation.\",\"translation_quote\":\"“Dio non ci richiede di soffrire come espiazione per il nostro peccato.”\"}],\"findings_complete\":true,\"passed\":false,\"score\":94}",
+    "content_bytes": 954,
+    "content_evidence_truncated": false,
+    "content_sha256": "7805d4c1bcbc5a062868508f7430932984d9aadfedbf80224910cdcfcd702e71",
+    "finish_reason": "stop",
+    "model": "gpt-6-luna",
+    "outcome": "structured_response",
+    "provider_failure": null,
+    "usage": {
+      "completion_tokens": 1057,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 828,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 8866,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 7763,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 9923
+    }
+  },
+  "review_attempts": 1,
+  "stage": "review1",
+  "translation_attempts": 1
+}

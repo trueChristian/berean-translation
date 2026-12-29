@@ -1,0 +1,32 @@
+{
+  "received_at": "2026-12-29T18:39:44+00:00",
+  "response": {
+    "content": "{\"findings\":[{\"location\":\"The Blessing of Faithfulness\",\"severity\":\"minor\",\"source_quote\":\"“some special event planned for the family”\",\"suggested_fix\":\"Replace “något särskilt som familjen har planerat” with “något särskilt som planeras för familjen”.\",\"translation_quote\":\"“något särskilt som familjen har planerat”\"}],\"findings_complete\":true,\"passed\":true,\"score\":98}",
+    "content_bytes": 394,
+    "content_evidence_truncated": false,
+    "content_sha256": "89cffda2096fcb64321648fcc1fafd32076ec6329f83d2afcce088567753676c",
+    "finish_reason": "stop",
+    "model": "gpt-6-luna",
+    "outcome": "structured_response",
+    "provider_failure": null,
+    "usage": {
+      "completion_tokens": 791,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 679,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 4514,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 3411,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 5305
+    }
+  },
+  "review_attempts": 1,
+  "stage": "review1",
+  "translation_attempts": 1
+}

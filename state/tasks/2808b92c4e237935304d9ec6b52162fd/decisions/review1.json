@@ -1,0 +1,21 @@
+{
+  "findings": [
+    {
+      "location": "HTML, paragraph 4",
+      "severity": "major",
+      "source_quote": "“he should lay down his own loves, his pleasure”",
+      "suggested_fix": "Replace „seine eigenen Lieben“ with „seine eigenen Neigungen“ (or „seine eigenen Liebhabereien“), preserving the distinction from „seine Vergnügungen“.",
+      "translation_quote": "„soll er seine eigenen Lieben, seine Vergnügungen“"
+    },
+    {
+      "location": "HTML, paragraph 6",
+      "severity": "minor",
+      "source_quote": "“easy to be entreated”",
+      "suggested_fix": "Replace „leicht zu bewegen“ with „zugänglich“ or „leicht zu bitten“ to express being receptive to entreaties.",
+      "translation_quote": "„leicht zu bewegen“"
+    }
+  ],
+  "outcome": "quality_rejection",
+  "reason": null,
+  "stage": "review1"
+}

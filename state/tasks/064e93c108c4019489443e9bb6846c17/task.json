@@ -5,7 +5,6 @@
   "autonomous_recovery": false,
   "base_html_sha256": null,
   "base_metadata_sha256": null,
-  "batch": "504ffc3f21a4472e8e88d1c1df88385d",
   "campaign": "auto-7b6003d0ed86329482c50ebb2647951fb6a770eaa0f8e522466c5afc2e0a1b2e",
   "created_at": "2026-12-04T12:24:37+00:00",
   "events": [
@@ -28,10 +27,59 @@
         },
         "total_tokens": 5690
       }
+    },
+    {
+      "model": "gpt-6-luna",
+      "stage": "review1",
+      "usage": {
+        "completion_tokens": 834,
+        "completion_tokens_details": {
+          "accepted_prediction_tokens": 0,
+          "audio_tokens": 0,
+          "reasoning_tokens": 486,
+          "rejected_prediction_tokens": 0
+        },
+        "prompt_tokens": 6044,
+        "prompt_tokens_details": {
+          "audio_tokens": 0,
+          "cache_write_tokens": 4941,
+          "cached_tokens": 1100
+        },
+        "total_tokens": 6878
+      }
     }
   ],
   "failure_kind": "structured_response",
-  "findings": [],
+  "findings": [
+    {
+      "location": "Paragraph 5",
+      "severity": "major",
+      "source_quote": "“carrying the gospel to the Indians and backwoods people of Canada”",
+      "suggested_fix": "“akiwapelekea Injili Watu wa Asili wa Kanada na watu wa maeneo ya mbali ya Kanada”",
+      "translation_quote": "“kuwapelekea Injili Wahindi na watu wa maeneo ya mbali ya Kanada”"
+    },
+    {
+      "location": "Quote beginning “But have we the Enduement of Power?”",
+      "severity": "major",
+      "source_quote": "“But have we the Enduement of Power?”",
+      "suggested_fix": "“Je, tumejaliwa nguvu?”",
+      "translation_quote": "“Je, tunao Utimilifu wa Nguvu?”"
+    },
+    {
+      "location": "Quote beginning “But have we the Enduement of Power?”",
+      "severity": "major",
+      "source_quote": "“Men will break down in our meetings and sob out their sins to God.”",
+      "suggested_fix": "“Watu wataguswa sana katika mikutano yetu na kulia huku wakiziungama dhambi zao kwa Mungu.”",
+      "translation_quote": "“Watu watavunjika moyo katika mikutano yetu na kulia, wakiziungama dhambi zao kwa Mungu.”"
+    },
+    {
+      "location": "Quote beginning “But have we the Enduement of Power?”",
+      "severity": "major",
+      "source_quote": "“souls will break down under my preaching”",
+      "suggested_fix": "“watu wataguswa sana chini ya mahubiri yangu”",
+      "translation_quote": "“watu watavunjika moyo chini ya mahubiri yangu”"
+    }
+  ],
   "id": "064e93c108c4019489443e9bb6846c17",
   "issue_id": "5f14401b-358f-4995-8dfe-a5c590c7cf33",
   "language": "swa",
@@ -120,11 +168,13 @@
     }
   },
   "protected": false,
+  "quality_score": 88,
   "rejection_reason": "Audit the full candidate against the authoritative English and substantiate each finding",
   "review_attempts": 1,
   "review_model": "gpt-6-luna",
+  "review_model_actual": "gpt-6-luna",
   "source_snapshot": "state/sources/20e31427c44e14bc014bde3baa531e56fb07b946c5eba32e3c74e79248356aa9.json",
-  "stage": "review1",
+  "stage": "correct",
   "stage_budget": {
     "initial_stage": "translate",
     "max_candidate_bytes": 120000,
@@ -138,7 +188,7 @@
     "total_reserved_usd": 0.088244,
     "version": 1
   },
-  "status": "in_batch",
+  "status": "queued",
   "translation_attempts": 1,
   "translation_key": "9981dca71c709543d391aa42619fe81b5423c0d4f64b6855e7f6600a48822c9f",
   "translation_model_actual": "gpt-6-luna"

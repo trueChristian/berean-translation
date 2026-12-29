@@ -1,0 +1,38 @@
+{
+  "provenance": {
+    "model": "gpt-6-luna",
+    "request_id": "c26e41bb-079e-4d5c-9f6f-571e9268053a",
+    "response_id": "chatcmpl-F0WKGSpCUSNPHMDmNf7mqAtRk9AjZ",
+    "usage": {
+      "completion_tokens": 564,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 466,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 1920,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 817,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 2484
+    }
+  },
+  "received_at": "2026-12-29T18:39:47+00:00",
+  "result": {
+    "findings": [
+      {
+        "location": "בית 4, שורה 3",
+        "severity": "major",
+        "source_quote": "Thou hast beset – these rocks are Thee!",
+        "suggested_fix": "הקפת אותי — הסלעים האלה הם אתה!",
+        "translation_quote": "אתה הצבת אותם — הסלעים האלה הם אתה!"
+      }
+    ],
+    "findings_complete": true,
+    "passed": false,
+    "score": 94
+  }
+}

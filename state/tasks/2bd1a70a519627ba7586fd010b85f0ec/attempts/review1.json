@@ -1,0 +1,32 @@
+{
+  "received_at": "2026-12-29T18:39:46+00:00",
+  "response": {
+    "content": "{\"findings\":[{\"location\":\"ঈশ্বরভীরু অনুশীলনের শক্তি, প্রথম তালিকাভুক্ত অনুচ্ছেদ\",\"severity\":\"major\",\"source_quote\":\"God was molding Amy through a Mother’s hands without her knowing it.\",\"suggested_fix\":\"মা নিজে তা না জেনেই ঈশ্বর মায়ের হাতের মাধ্যমে অ্যামিকে গড়ে তুলছিলেন।\",\"translation_quote\":\"মা নিজে তা না জেনেই ঈশ্বরের হাতের মাধ্যমে অ্যামিকে গড়ে তুলছিলেন।\"},{\"location\":\"যিশুর মতো এক জীবন, গীতসংহিতা ১-সংক্রান্ত বাক্য\",\"severity\":\"major\",\"source_quote\":\"Its leaves did not wither either\",\"suggested_fix\":\"তার পাতাও শুকিয়ে যেত না\",\"translation_quote\":\"তার পাতাও ঝরে পড়ত না\"}],\"findings_complete\":true,\"passed\":false,\"score\":94}",
+    "content_bytes": 1108,
+    "content_evidence_truncated": false,
+    "content_sha256": "2e17fce25eb2a59999a0942cc03ab7d878c93e26ed1c9b40298ddb90ac9b309f",
+    "finish_reason": "stop",
+    "model": "gpt-6-luna",
+    "outcome": "structured_response",
+    "provider_failure": null,
+    "usage": {
+      "completion_tokens": 1013,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 802,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 9137,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 8034,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 10150
+    }
+  },
+  "review_attempts": 1,
+  "stage": "review1",
+  "translation_attempts": 1
+}

@@ -1,0 +1,32 @@
+{
+  "received_at": "2026-12-29T18:39:48+00:00",
+  "response": {
+    "content": "{\"findings\":[{\"location\":\"Opening quotation\",\"severity\":\"minor\",\"source_quote\":\"the care you take in personal appearance\",\"suggested_fix\":\"ব্যক্তিগত পরিচ্ছন্নতার প্রতি যে যত্ন নেন → ব্যক্তিগত সাজসজ্জা ও বাহ্যিক চেহারার প্রতি যে যত্ন নেন\",\"translation_quote\":\"ব্যক্তিগত পরিচ্ছন্নতার প্রতি যে যত্ন নেন\"}],\"findings_complete\":true,\"passed\":true,\"score\":99}",
+    "content_bytes": 587,
+    "content_evidence_truncated": false,
+    "content_sha256": "079dad7b927af50c9ac8b4f4cb6c8f8a8f1ef1b94cdda4426f755999adacbb42",
+    "finish_reason": "stop",
+    "model": "gpt-6-luna",
+    "outcome": "structured_response",
+    "provider_failure": null,
+    "usage": {
+      "completion_tokens": 621,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 512,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 7656,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 6553,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 8277
+    }
+  },
+  "review_attempts": 1,
+  "stage": "review1",
+  "translation_attempts": 1
+}

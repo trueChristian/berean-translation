@@ -5,7 +5,6 @@
   "autonomous_recovery": false,
   "base_html_sha256": null,
   "base_metadata_sha256": null,
-  "batch": "504ffc3f21a4472e8e88d1c1df88385d",
   "campaign": "auto-7b6003d0ed86329482c50ebb2647951fb6a770eaa0f8e522466c5afc2e0a1b2e",
   "created_at": "2026-12-04T12:24:35+00:00",
   "events": [
@@ -28,10 +27,53 @@
         },
         "total_tokens": 3754
       }
+    },
+    {
+      "model": "gpt-6-luna",
+      "stage": "review1",
+      "usage": {
+        "completion_tokens": 717,
+        "completion_tokens_details": {
+          "accepted_prediction_tokens": 0,
+          "audio_tokens": 0,
+          "reasoning_tokens": 434,
+          "rejected_prediction_tokens": 0
+        },
+        "prompt_tokens": 4108,
+        "prompt_tokens_details": {
+          "audio_tokens": 0,
+          "cache_write_tokens": 3005,
+          "cached_tokens": 1100
+        },
+        "total_tokens": 4825
+      }
     }
   ],
   "failure_kind": "structured_response",
-  "findings": [],
+  "findings": [
+    {
+      "location": "HTML, paragraph beginning « Lorsque vous êtes en contact… »",
+      "severity": "minor",
+      "source_quote": "“When a brother is discouraged and feels like a failure”",
+      "suggested_fix": "Remplacer « se sent incapable » par « a l’impression d’être un échec » ou « se croit en échec » pour conserver l’idée de se sentir comme un raté.",
+      "translation_quote": "« Lorsqu’un frère est découragé et se sent incapable »"
+    },
+    {
+      "location": "HTML, paragraphe citant Ésaïe 50:4",
+      "severity": "minor",
+      "source_quote": "“him that is weary”",
+      "suggested_fix": "Remplacer « celui qui est abattu » par « celui qui est las » ou « celui qui est fatigué » pour restituer l’idée de lassitude.",
+      "translation_quote": "« celui qui est abattu »"
+    },
+    {
+      "location": "HTML, paragraphe commençant par « Cet exercice simple pourrait… »",
+      "severity": "minor",
+      "source_quote": "“a thankful, appreciative spirit”",
+      "suggested_fix": "Remplacer « un esprit reconnaissant et appréciatif » par « un esprit reconnaissant et plein de gratitude ».",
+      "translation_quote": "« un esprit reconnaissant et appréciatif »"
+    }
+  ],
+  "finished_at": "2026-12-29T18:39:33+00:00",
   "id": "1522a1562fc73c5460cd76d173ce9fa2",
   "issue_id": "5a267233-b126-4092-a82b-2cd2ed4884af",
   "language": "fra",
@@ -120,9 +162,11 @@
     }
   },
   "protected": false,
+  "quality_score": 97,
   "rejection_reason": "Audit the full candidate against the authoritative English and substantiate each finding",
   "review_attempts": 1,
   "review_model": "gpt-6-luna",
+  "review_model_actual": "gpt-6-luna",
   "source_snapshot": "state/sources/b973a5c981f4e557f14c743972314438bbd6134f442a4cc8aafa8c56abb681a3.json",
   "stage": "review1",
   "stage_budget": {
@@ -138,7 +182,7 @@
     "total_reserved_usd": 0.087435,
     "version": 1
   },
-  "status": "in_batch",
+  "status": "complete",
   "translation_attempts": 1,
   "translation_key": "b27d720ebaf8138bce799f9773ea199f0fcfecb3344a54cc354a57d4508fdeec",
   "translation_model_actual": "gpt-6-luna"

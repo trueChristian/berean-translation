@@ -1,0 +1,21 @@
+{
+  "findings": [
+    {
+      "location": "Paragraph 9",
+      "severity": "major",
+      "source_quote": "“And it didn’t work! So I decided it must not be from God.”",
+      "suggested_fix": "«Og det virket ikke! Så jeg bestemte meg for at det ikke kunne være fra Gud.»",
+      "translation_quote": "«Og det virket ikke! Så jeg bestemte meg for at det måtte være fra Gud.»"
+    },
+    {
+      "location": "Paragraph 13",
+      "severity": "major",
+      "source_quote": "“Little did we realize that our involvement in these forms of witchcraft was only adding to our health complications.”",
+      "suggested_fix": "«Vi ante ikke at vår deltakelse i disse formene for hekseri bare bidro til helseproblemene våre.»",
+      "translation_quote": "«Vi skjønte ikke hvor lite vi visste at vår deltakelse i disse formene for hekseri bare bidro til helseproblemene våre.»"
+    }
+  ],
+  "outcome": "quality_rejection",
+  "reason": null,
+  "stage": "review1"
+}

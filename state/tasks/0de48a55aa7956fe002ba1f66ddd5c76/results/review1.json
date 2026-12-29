@@ -1,0 +1,45 @@
+{
+  "provenance": {
+    "model": "gpt-6-luna",
+    "request_id": "1c4ea5e3-81db-475d-afd9-1f3ad03a41a3",
+    "response_id": "chatcmpl-F0WKL242JXifRG6HaX9uwTVFh9bBa",
+    "usage": {
+      "completion_tokens": 967,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 802,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 4926,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 3823,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 5893
+    }
+  },
+  "received_at": "2026-12-29T18:39:29+00:00",
+  "result": {
+    "findings": [
+      {
+        "location": "Image alt text",
+        "severity": "major",
+        "source_quote": "alt=\"A copy of the Hymns of the Church hymnal\"",
+        "suggested_fix": "alt=\"ہائمنز آف دی چرچ کے گیت نامے کی ایک نقل\"",
+        "translation_quote": "alt=\"چرچ ہائمنل کے گیت نامے کی ایک نقل\""
+      },
+      {
+        "location": "Overview heading",
+        "severity": "minor",
+        "source_quote": "<h2>Overview</h2>",
+        "suggested_fix": "<h2>جائزہ</h2>",
+        "translation_quote": "<h2>تعارف</h2>"
+      }
+    ],
+    "findings_complete": true,
+    "passed": false,
+    "score": 94
+  }
+}

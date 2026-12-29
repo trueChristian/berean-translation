@@ -1,0 +1,59 @@
+{
+  "provenance": {
+    "model": "gpt-6-luna",
+    "request_id": "0013599b-7e85-45db-88fa-ed416087fdd5",
+    "response_id": "chatcmpl-F0WK4ehwgoWDRu6BmzW1fGA6qdtbE",
+    "usage": {
+      "completion_tokens": 937,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 580,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 4247,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 3144,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 5184
+    }
+  },
+  "received_at": "2026-12-29T18:39:23+00:00",
+  "result": {
+    "findings": [
+      {
+        "location": "Paragraph 4, Ravenhill quotation",
+        "severity": "major",
+        "source_quote": "“who have a love life with the Lord Jesus”",
+        "suggested_fix": "Replace «μια ερωτική σχέση με τον Κύριο Ιησού» with «μια σχέση αγάπης με τον Κύριο Ιησού» to preserve the intended spiritual meaning.",
+        "translation_quote": "«...που να έχουν μια ερωτική σχέση με τον Κύριο Ιησού...»"
+      },
+      {
+        "location": "Paragraph 5",
+        "severity": "minor",
+        "source_quote": "“the Captain of our souls”",
+        "suggested_fix": "Use «τον Αρχηγό των ψυχών μας» or another Greek rendering that preserves the captain/leader metaphor.",
+        "translation_quote": "«τον Κυβερνήτη των ψυχών μας»"
+      },
+      {
+        "location": "Metadata: section and title",
+        "severity": "minor",
+        "source_quote": "“From the Editor”",
+        "suggested_fix": "Use «Από τον συντάκτη» to distinguish the editor from a publisher.",
+        "translation_quote": "«Από τον εκδότη»"
+      },
+      {
+        "location": "Paragraph 2",
+        "severity": "minor",
+        "source_quote": "“at the White Horse, PA tent meeting”",
+        "suggested_fix": "Render “tent meeting” as «υπαίθρια συνάθροιση σε σκηνή» or another idiomatic equivalent, rather than «σκηνική συνάθροιση».",
+        "translation_quote": "«στη σκηνική συνάθροιση στο White Horse της Πενσιλβάνια»"
+      }
+    ],
+    "findings_complete": true,
+    "passed": false,
+    "score": 92
+  }
+}

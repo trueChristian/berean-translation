@@ -1,0 +1,21 @@
+{
+  "findings": [
+    {
+      "location": "Paragraph beginning “मेरा पालन-पोषण…”",
+      "severity": "minor",
+      "source_quote": "By the time my six sisters and I got married and started homes of our own",
+      "suggested_fix": "जब तक मेरी छहों बहनों और मेरी शादी हुई और हमने अपने-अपने घर बसाए",
+      "translation_quote": "जब तक मेरी छहों बहनों और मेरी शादी हुई और हमने अपने घर बसाए"
+    },
+    {
+      "location": "Advice list, item 7",
+      "severity": "minor",
+      "source_quote": "straighten couch pillows and throws",
+      "suggested_fix": "सोफ़े के तकियों और ऊपर ओढ़ने-बिछाने वाले कंबलों को ठीक कर दें",
+      "translation_quote": "सोफ़े के तकियों और चादरों को ठीक कर दें"
+    }
+  ],
+  "outcome": "quality_pass",
+  "reason": null,
+  "stage": "review1"
+}

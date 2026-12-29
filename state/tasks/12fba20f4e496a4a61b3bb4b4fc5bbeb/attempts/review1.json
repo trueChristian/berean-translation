@@ -1,0 +1,32 @@
+{
+  "received_at": "2026-12-29T18:39:32+00:00",
+  "response": {
+    "content": "{\"findings\":[{\"location\":\"Third introductory paragraph\",\"severity\":\"major\",\"source_quote\":\"“working among the poor people of North Chicago”\",\"suggested_fix\":\"Replace “im Norden Chicagos” with “in North Chicago” to preserve the place name.\",\"translation_quote\":\"“bei der Arbeit unter den armen Menschen im Norden Chicagos”\"},{\"location\":\"“The Blessing of Faithfulness” paragraph\",\"severity\":\"minor\",\"source_quote\":\"“When they get their turn, have him tell them of some special event planned for the family.”\",\"suggested_fix\":\"Clarify that the friend tells each family member the news, for example: “Wenn jedes Familienmitglied an der Reihe ist, soll er ihm von einem besonderen Ereignis erzählen, das für die Familie geplant ist.”\",\"translation_quote\":\"“Wenn jeder an der Reihe ist, soll er ihm von einem besonderen Ereignis erzählen, das für die Familie geplant ist.”\"},{\"location\":\"“The Poor Wise Man” paragraph\",\"severity\":\"minor\",\"source_quote\":\"“the entire ship full of men”\",\"suggested_fix\":\"Use wording that includes everyone aboard, such as “alle Männer an Bord des ganzen Schiffes,” rather than narrowing this to the crew.\",\"translation_quote\":\"“die gesamte Schiffsmannschaft”\"}],\"findings_complete\":true,\"passed\":false,\"score\":92}",
+    "content_bytes": 1292,
+    "content_evidence_truncated": false,
+    "content_sha256": "a03099c5f8c57531226534e46c7a634986b8540f7bdf55cf3b9a7a41f31e046c",
+    "finish_reason": "stop",
+    "model": "gpt-6-luna",
+    "outcome": "structured_response",
+    "provider_failure": null,
+    "usage": {
+      "completion_tokens": 938,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 650,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 4444,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 3341,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 5382
+    }
+  },
+  "review_attempts": 1,
+  "stage": "review1",
+  "translation_attempts": 1
+}

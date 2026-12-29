@@ -1,0 +1,14 @@
+{
+  "findings": [
+    {
+      "location": "HTML, closing paragraph beginning « Eh bien, chers amis »",
+      "severity": "major",
+      "source_quote": "“The living proof that these and many others are to God’s transforming power in Konkomba lives has been a real source of motivation and energy…”",
+      "suggested_fix": "Remplacer « La preuve vivante que ces hommes, et beaucoup d’autres, sont soumis à la puissance transformatrice de Dieu dans la vie des Konkombas » par « Le témoignage vivant que ces hommes, ainsi que beaucoup d’autres, rendent de la puissance transformatrice de Dieu dans la vie des Konkombas » pour restituer l’idée qu’ils attestent cette puissance.",
+      "translation_quote": "« La preuve vivante que ces hommes, et beaucoup d’autres, sont soumis à la puissance transformatrice de Dieu dans la vie des Konkombas nous a réellement motivés et redonné de l’énergie… »"
+    }
+  ],
+  "outcome": "quality_rejection",
+  "reason": null,
+  "stage": "review1"
+}

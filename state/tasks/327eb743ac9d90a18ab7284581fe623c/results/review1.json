@@ -1,0 +1,38 @@
+{
+  "provenance": {
+    "model": "gpt-6-luna",
+    "request_id": "4c2f43d1-046f-4d10-89f9-59b55ef3892b",
+    "response_id": "chatcmpl-F0WK5MZUyEkwAEOwYk42r75htotnW",
+    "usage": {
+      "completion_tokens": 635,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 512,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 4451,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 3348,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 5086
+    }
+  },
+  "received_at": "2026-12-29T18:39:49+00:00",
+  "result": {
+    "findings": [
+      {
+        "location": "The Poor Wise Man, final sentence",
+        "severity": "major",
+        "source_quote": "“how he delivered the entire ship full of men by his wisdom”",
+        "suggested_fix": "Replace « tout l’équipage du navire » with « tous les hommes à bord du navire » to preserve the source’s reference to everyone aboard.",
+        "translation_quote": "« montrer comment sa sagesse permit de sauver tout l’équipage du navire »"
+      }
+    ],
+    "findings_complete": true,
+    "passed": false,
+    "score": 94
+  }
+}

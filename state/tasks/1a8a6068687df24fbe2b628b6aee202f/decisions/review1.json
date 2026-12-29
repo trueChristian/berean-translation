@@ -1,0 +1,35 @@
+{
+  "findings": [
+    {
+      "location": "Paragraph beginning “Familia ya William…”",
+      "severity": "major",
+      "source_quote": "“Amy’s father was a miller—grinding grain into flour”",
+      "suggested_fix": "Replace “msagaji” with “msaga nafaka” or “mwenye kinu cha kusagia” so the occupation is not confused with a lesbian.",
+      "translation_quote": "“Baba yake Amy alikuwa msagaji—akisaga nafaka kuwa unga”"
+    },
+    {
+      "location": "List item beginning “Amy alikuwa mtoto mkubwa…”",
+      "severity": "major",
+      "source_quote": "“they often called for her when sick”",
+      "suggested_fix": "Change “walimwita alipokuwa mgonjwa” to “walimwita walipokuwa wagonjwa” to show that the sick children called for her.",
+      "translation_quote": "“mara nyingi walimwita alipokuwa mgonjwa”"
+    },
+    {
+      "location": "Final paragraph, sentence listing Amy’s fruitfulness",
+      "severity": "major",
+      "source_quote": "“An orphanage for the temple children”",
+      "suggested_fix": "Replace “Yatima kwa watoto wa hekalu” with “Kituo cha watoto yatima kwa ajili ya watoto wa hekaluni” or another clear rendering of an orphanage serving temple children.",
+      "translation_quote": "“Yatima kwa watoto wa hekalu”"
+    },
+    {
+      "location": "Isaiah quotation, second line",
+      "severity": "major",
+      "source_quote": "“And floods upon the dry ground”",
+      "suggested_fix": "Replace “vijito” with a Kiswahili term for floods or abundant floodwaters, preserving the contrast and scale in the printed quotation.",
+      "translation_quote": "“Na vijito juu ya nchi kavu:”"
+    }
+  ],
+  "outcome": "quality_rejection",
+  "reason": null,
+  "stage": "review1"
+}

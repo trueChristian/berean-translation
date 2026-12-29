@@ -1,0 +1,45 @@
+{
+  "provenance": {
+    "model": "gpt-6-luna",
+    "request_id": "9b680d8f-27e4-4e43-af49-966bc5c3cad0",
+    "response_id": "chatcmpl-F0WKpytFk7iBOaVr4xbCJWdhEKwI1",
+    "usage": {
+      "completion_tokens": 1052,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 883,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 2274,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 1171,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 3326
+    }
+  },
+  "received_at": "2026-12-29T18:39:29+00:00",
+  "result": {
+    "findings": [
+      {
+        "location": "Lyrics, stanza 4, line 1",
+        "severity": "major",
+        "source_quote": "Shall we, then, by sin be humbled?",
+        "suggested_fix": "האם נושפל, אם כן, בידי החטא?",
+        "translation_quote": "האם ניכנע, אם כן, לחטא?"
+      },
+      {
+        "location": "Lyrics, stanza 5, line 3",
+        "severity": "major",
+        "source_quote": "Raised from sin to royal honor,",
+        "suggested_fix": "שאועלה מן החטא לכבוד מלכותי,",
+        "translation_quote": "ארומם מן החטא לכבוד מלכותי,"
+      }
+    ],
+    "findings_complete": true,
+    "passed": false,
+    "score": 91
+  }
+}

@@ -1,0 +1,14 @@
+{
+  "findings": [
+    {
+      "location": "본문 3문단",
+      "severity": "major",
+      "source_quote": "My brother just younger than I went along also",
+      "suggested_fix": "저보다 조금 어린 남동생도 몸이 좋지 않아 함께 갔습니다.",
+      "translation_quote": "저보다 한 살 어린 남동생도 몸이 좋지 않아 함께 갔습니다."
+    }
+  ],
+  "outcome": "quality_rejection",
+  "reason": null,
+  "stage": "review1"
+}

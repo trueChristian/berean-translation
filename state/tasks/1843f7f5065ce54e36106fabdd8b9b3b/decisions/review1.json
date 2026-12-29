@@ -1,0 +1,14 @@
+{
+  "findings": [
+    {
+      "location": "HTML, list item beginning «som elsker barna sine»",
+      "severity": "minor",
+      "source_quote": "who love their children and deny their own selves daily",
+      "suggested_fix": "som elsker barna sine og daglig fornekter seg selv",
+      "translation_quote": "som elsker barna sine og daglig fornektet seg selv"
+    }
+  ],
+  "outcome": "quality_pass",
+  "reason": null,
+  "stage": "review1"
+}

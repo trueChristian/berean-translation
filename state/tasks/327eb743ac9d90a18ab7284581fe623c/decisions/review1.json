@@ -1,0 +1,14 @@
+{
+  "findings": [
+    {
+      "location": "The Poor Wise Man, final sentence",
+      "severity": "major",
+      "source_quote": "“how he delivered the entire ship full of men by his wisdom”",
+      "suggested_fix": "Replace « tout l’équipage du navire » with « tous les hommes à bord du navire » to preserve the source’s reference to everyone aboard.",
+      "translation_quote": "« montrer comment sa sagesse permit de sauver tout l’équipage du navire »"
+    }
+  ],
+  "outcome": "quality_rejection",
+  "reason": null,
+  "stage": "review1"
+}

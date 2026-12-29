@@ -5,7 +5,6 @@
   "autonomous_recovery": false,
   "base_html_sha256": null,
   "base_metadata_sha256": null,
-  "batch": "504ffc3f21a4472e8e88d1c1df88385d",
   "campaign": "auto-7b6003d0ed86329482c50ebb2647951fb6a770eaa0f8e522466c5afc2e0a1b2e",
   "created_at": "2026-12-04T12:24:35+00:00",
   "events": [
@@ -28,10 +27,52 @@
         },
         "total_tokens": 14336
       }
+    },
+    {
+      "model": "gpt-6-luna",
+      "stage": "review1",
+      "usage": {
+        "completion_tokens": 974,
+        "completion_tokens_details": {
+          "accepted_prediction_tokens": 0,
+          "audio_tokens": 0,
+          "reasoning_tokens": 691,
+          "rejected_prediction_tokens": 0
+        },
+        "prompt_tokens": 14624,
+        "prompt_tokens_details": {
+          "audio_tokens": 0,
+          "cache_write_tokens": 13521,
+          "cached_tokens": 1100
+        },
+        "total_tokens": 15598
+      }
     }
   ],
   "failure_kind": "structured_response",
-  "findings": [],
+  "findings": [
+    {
+      "location": "Spreuke 31:10, aangehaalde vers",
+      "severity": "major",
+      "source_quote": "“for her price is far above rubies.”",
+      "suggested_fix": "Vervang “korale” met “robyne” om die genoemde edelsteen te behou.",
+      "translation_quote": "“Want haar waarde is baie hoër as dié van korale.”"
+    },
+    {
+      "location": "Spreuke 31:22, aangehaalde vers",
+      "severity": "major",
+      "source_quote": "“her clothing is silk and purple.”",
+      "suggested_fix": "Vervang “fyn linne” met “sy” sodat die materiaal ooreenstem met die bron.",
+      "translation_quote": "“haar klere is van fyn linne en purper.”"
+    },
+    {
+      "location": "Spreuke 31:30, aangehaalde vers",
+      "severity": "major",
+      "source_quote": "“but a woman that feareth the Lord, she shall be praised.”",
+      "suggested_fix": "Vervang “moet geprys word” met “sal geprys word” om die toekomstige stelling te behou.",
+      "translation_quote": "“’n vrou wat die Here vrees, moet geprys word.”"
+    }
+  ],
   "id": "2e15d53765681db6c150d6748af30e5e",
   "issue_id": "5a267233-b126-4092-a82b-2cd2ed4884af",
   "language": "afr",
@@ -120,11 +161,13 @@
     }
   },
   "protected": false,
+  "quality_score": 91,
   "rejection_reason": "Audit the full candidate against the authoritative English and substantiate each finding",
   "review_attempts": 1,
   "review_model": "gpt-6-luna",
+  "review_model_actual": "gpt-6-luna",
   "source_snapshot": "state/sources/4fefa5472e0d07b148d49a7b032772fb36eba19d28aac699cd787b53a738d123.json",
-  "stage": "review1",
+  "stage": "correct",
   "stage_budget": {
     "initial_stage": "translate",
     "max_candidate_bytes": 120000,
@@ -138,7 +181,7 @@
     "total_reserved_usd": 0.129297,
     "version": 1
   },
-  "status": "in_batch",
+  "status": "queued",
   "translation_attempts": 1,
   "translation_key": "021154e68bad210f90b82af6c2e683c06ab443860b61f717ad491da3fbfe2e55",
   "translation_model_actual": "gpt-6-luna"

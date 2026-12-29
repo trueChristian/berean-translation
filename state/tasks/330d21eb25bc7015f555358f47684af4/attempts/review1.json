@@ -1,0 +1,32 @@
+{
+  "received_at": "2026-12-29T18:39:50+00:00",
+  "response": {
+    "content": "{\"findings\":[{\"location\":\"Paragraph 4, birthplace\",\"severity\":\"major\",\"source_quote\":\"“in southeast Putnam County, New York City”\",\"suggested_fix\":\"Ripristinare il luogo riportato nella fonte: «nella parte sudorientale della contea di Putnam, a New York City»; non sostituire «New York City» con «nello Stato di New York».\",\"translation_quote\":\"“nella parte sudorientale della contea di Putnam, nello Stato di New York”\"},{\"location\":\"Poem, final two lines\",\"severity\":\"major\",\"source_quote\":\"“So weep or sigh because I'm blind, / I cannot, nor I won't.”\",\"suggested_fix\":\"Rendere la frase come un invito rivolto agli altri a non piangere né sospirare per la sua cecità, mantenendo la sua affermazione che non può e non vuole farlo; per esempio: «Perciò non piangete né sospirate perché sono cieca: / non posso, e non voglio».\",\"translation_quote\":\"“Perciò non piango né sospiro perché sono cieca: / non posso, e non voglio.”\"},{\"location\":\"Didascalia dell’immagine, crediti\",\"severity\":\"major\",\"source_quote\":\"“Words: Fanny J. Crosby, 1873 / Lyrics: Phoebe P. Knapp, 1873”\",\"suggested_fix\":\"Conservare le etichette di credito stampate nella fonte traducendole senza reinterpretarle: per esempio, «Parole: Fanny J. Crosby, 1873 / Testo: Phoebe P. Knapp, 1873».\",\"translation_quote\":\"“Testo: Fanny J. Crosby, 1873 / Musica: Phoebe P. Knapp, 1873”\"}],\"findings_complete\":true,\"passed\":false,\"score\":89}",
+    "content_bytes": 1445,
+    "content_evidence_truncated": false,
+    "content_sha256": "6d9bfc3dbb0a4b5ac82790cb87d9e75507e6dc3a48a3a869e8500e30d9479f56",
+    "finish_reason": "stop",
+    "model": "gpt-6-luna",
+    "outcome": "structured_response",
+    "provider_failure": null,
+    "usage": {
+      "completion_tokens": 925,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 512,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 4739,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 3636,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 5664
+    }
+  },
+  "review_attempts": 1,
+  "stage": "review1",
+  "translation_attempts": 1
+}

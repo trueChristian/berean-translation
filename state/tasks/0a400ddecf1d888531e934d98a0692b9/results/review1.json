@@ -1,0 +1,38 @@
+{
+  "provenance": {
+    "model": "gpt-6-luna",
+    "request_id": "b4d442dd-85e9-4360-b980-4e327d3a15ff",
+    "response_id": "chatcmpl-F0WKg9Ot7V0GVxSy7RqwaZ8vUstQy",
+    "usage": {
+      "completion_tokens": 897,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 799,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 8854,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 7751,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 9751
+    }
+  },
+  "received_at": "2026-12-29T18:39:27+00:00",
+  "result": {
+    "findings": [
+      {
+        "location": "Opening prayer quotation",
+        "severity": "minor",
+        "source_quote": "–the Hail Mary",
+        "suggested_fix": "Replace “Salaam Maria” with the conventional Kiswahili prayer name “Salamu Maria” in both the quotation and its closing label.",
+        "translation_quote": "–Salaam Maria"
+      }
+    ],
+    "findings_complete": true,
+    "passed": true,
+    "score": 99
+  }
+}

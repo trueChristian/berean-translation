@@ -1,0 +1,38 @@
+{
+  "provenance": {
+    "model": "gpt-6-luna",
+    "request_id": "9bc4b450-1009-4e21-a256-a13b5f5c9abb",
+    "response_id": "chatcmpl-F0WK4Rs8LiRSDbQ0ZSWeyBdrxvHPk",
+    "usage": {
+      "completion_tokens": 1054,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 897,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 6450,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 5347,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 7504
+    }
+  },
+  "received_at": "2026-12-29T18:39:31+00:00",
+  "result": {
+    "findings": [
+      {
+        "location": "Paragraph 10",
+        "severity": "major",
+        "source_quote": "acknowledge yourself unworthy of every good thing and worthy of all the evils that may or can befall you",
+        "suggested_fix": "Replace «которое может или должно постигнуть вас» with «которое может или способно постигнуть вас», preserving the source’s meaning of possible evils rather than evils that ought to happen.",
+        "translation_quote": "признать себя недостойным всякого блага и достойным всякого зла, которое может или должно постигнуть вас"
+      }
+    ],
+    "findings_complete": true,
+    "passed": false,
+    "score": 93
+  }
+}

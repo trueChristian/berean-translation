@@ -1,0 +1,38 @@
+{
+  "provenance": {
+    "model": "gpt-6-luna",
+    "request_id": "a27f9f92-582b-4082-9364-437f1ee26b0d",
+    "response_id": "chatcmpl-F0WKC77u2g7jALhQJCdROe9g1nicR",
+    "usage": {
+      "completion_tokens": 700,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 578,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 4366,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 3263,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 5066
+    }
+  },
+  "received_at": "2026-12-29T18:39:40+00:00",
+  "result": {
+    "findings": [
+      {
+        "location": "Article paragraph beginning “He was here to work”",
+        "severity": "minor",
+        "source_quote": "“go to the barn, clean staffs”",
+        "suggested_fix": "“skuur toe gaan en die stalle skoonmaak” (if “staffs” is a typo for “stalls” in the source).",
+        "translation_quote": "“skuur toe gaan, gereedskap skoonmaak”"
+      }
+    ],
+    "findings_complete": true,
+    "passed": true,
+    "score": 98
+  }
+}

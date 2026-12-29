@@ -1,0 +1,38 @@
+{
+  "provenance": {
+    "model": "gpt-6-luna",
+    "request_id": "9e118a1f-1535-4c2f-a9da-6e5f8845fbfe",
+    "response_id": "chatcmpl-F0WKHnZ9SX2hH1ITCJxuRXe4kOAJJ",
+    "usage": {
+      "completion_tokens": 547,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 456,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 3246,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 2143,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 3793
+    }
+  },
+  "received_at": "2026-12-29T18:39:31+00:00",
+  "result": {
+    "findings": [
+      {
+        "location": "Primeiro parágrafo",
+        "severity": "minor",
+        "source_quote": "“the first robin”",
+        "suggested_fix": "Para deixar explícita a espécie mencionada no contexto norte-americano, use “o primeiro tordo-americano”.",
+        "translation_quote": "“o primeiro tordo”"
+      }
+    ],
+    "findings_complete": true,
+    "passed": true,
+    "score": 99
+  }
+}

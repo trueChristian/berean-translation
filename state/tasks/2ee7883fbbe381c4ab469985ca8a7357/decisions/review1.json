@@ -1,0 +1,35 @@
+{
+  "findings": [
+    {
+      "location": "Sehemu ya kwanza, aya inayoanza “Nawashukuru sana...”",
+      "severity": "major",
+      "source_quote": "I have grown from reading your publications and hearing your various tape sets.",
+      "suggested_fix": "Nimekua kwa kusoma machapisho yenu na kusikiliza rekodi zenu mbalimbali.",
+      "translation_quote": "Nimekua kwa kusoma machapisho yenu na kusikiliza mikusanyo yenu mbalimbali ya kanda za sauti."
+    },
+    {
+      "location": "Sehemu ya pili, aya inayoanza “Ninataka kutumia fursa hii...”",
+      "severity": "major",
+      "source_quote": "The pages of faith, brokeness, commitment and evangelism have also been such a blessing here.",
+      "suggested_fix": "Kurasa kuhusu imani, kuvunjika moyo, kujitoa na uinjilisti pia zimekuwa baraka kubwa hapa.",
+      "translation_quote": "Kurasa zinazohusu imani, kuvunjika, kujitoa na uinjilisti pia zimekuwa baraka kubwa hapa."
+    },
+    {
+      "location": "Sehemu ya mwisho, aya ya salamu",
+      "severity": "major",
+      "source_quote": "Greetings sent to you from Zimbabwe, Africa and in the name of our soon coming Lord and Savior of this world!",
+      "suggested_fix": "Nawatuma salamu kutoka Zimbabwe, Afrika, katika jina la Bwana na Mwokozi wa ulimwengu huu anayekuja hivi karibuni!",
+      "translation_quote": "Salamu kutoka Zimbabwe, Afrika, katika jina la Bwana na Mwokozi wa ulimwengu wetu, ambaye anakuja hivi karibuni!"
+    },
+    {
+      "location": "Sehemu ya mwisho, aya inayoanza “Kwanza...”",
+      "severity": "major",
+      "source_quote": "May it continue to be a real blessing!",
+      "suggested_fix": "Linaendelea kuwa baraka ya kweli!",
+      "translation_quote": "Lieneelee kuwa baraka ya kweli!"
+    }
+  ],
+  "outcome": "quality_rejection",
+  "reason": null,
+  "stage": "review1"
+}

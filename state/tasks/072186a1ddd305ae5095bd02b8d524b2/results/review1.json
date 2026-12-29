@@ -1,0 +1,38 @@
+{
+  "provenance": {
+    "model": "gpt-6-luna",
+    "request_id": "81184d83-49cb-4be5-8aae-1fae2a034be8",
+    "response_id": "chatcmpl-F0WK6H837hlMzhMReDKBC7FgZLKXL",
+    "usage": {
+      "completion_tokens": 824,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 718,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 5248,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 4145,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 6072
+    }
+  },
+  "received_at": "2026-12-29T18:39:24+00:00",
+  "result": {
+    "findings": [
+      {
+        "location": "Article paragraph 3, parenthetical family count",
+        "severity": "minor",
+        "source_quote": "There are a growing number of families ( into the thousands by now)",
+        "suggested_fix": "এখন হয়তো কয়েক হাজার",
+        "translation_quote": "ক্রমবর্ধমান সংখ্যক পরিবার (এখন হয়তো হাজারেরও বেশি)"
+      }
+    ],
+    "findings_complete": true,
+    "passed": true,
+    "score": 98
+  }
+}

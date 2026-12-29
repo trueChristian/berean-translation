@@ -1,0 +1,14 @@
+{
+  "findings": [
+    {
+      "location": "Alinea die begint met ‘O, hoe goed, vriendelijk…’",
+      "severity": "major",
+      "source_quote": "“Oh, how good, kind, gracious and condescending is the One with whom we have to do!”",
+      "suggested_fix": "Vervang ‘neerbuigend’ door een positief geformuleerde weergave, bijvoorbeeld: ‘O, hoe goed, vriendelijk, genadig en welwillend is Degene met wie wij te doen hebben!’",
+      "translation_quote": "‘O, hoe goed, vriendelijk, genadig en neerbuigend is Degene met wie wij te doen hebben!’"
+    }
+  ],
+  "outcome": "quality_rejection",
+  "reason": null,
+  "stage": "review1"
+}

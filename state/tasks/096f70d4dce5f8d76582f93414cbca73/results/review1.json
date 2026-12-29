@@ -1,0 +1,38 @@
+{
+  "provenance": {
+    "model": "gpt-6-luna",
+    "request_id": "9abe4e81-8c03-432a-b3f9-3124996c27c2",
+    "response_id": "chatcmpl-F0WKBhwQeBYdbNt1eiVP5YRh1iqm1",
+    "usage": {
+      "completion_tokens": 643,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 550,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 4654,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 3551,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 5297
+    }
+  },
+  "received_at": "2026-12-29T18:39:26+00:00",
+  "result": {
+    "findings": [
+      {
+        "location": "Paragraph 6",
+        "severity": "minor",
+        "source_quote": "When Jerry went to the shelf to get his book",
+        "suggested_fix": "জেরি যখন তাক থেকে তার বইটি নিতে গেল",
+        "translation_quote": "জেরি যখন বইটি নিতে তাকে কাছে গেল"
+      }
+    ],
+    "findings_complete": true,
+    "passed": true,
+    "score": 98
+  }
+}

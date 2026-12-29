@@ -1,0 +1,32 @@
+{
+  "received_at": "2026-12-29T18:39:23+00:00",
+  "response": {
+    "content": "{\"findings\":[{\"location\":\"HTML, prefatory quotation\",\"severity\":\"minor\",\"source_quote\":\"the church has seemed to fall into almost hopeless darkness and lifelessness\",\"suggested_fix\":\"Replace «in una condizione di inerzia» with «in una condizione di grande aridità» to convey the lack of vitality in «lifelessness».\",\"translation_quote\":\"la chiesa è sembrata sprofondare in un’oscurità quasi senza speranza e in una condizione di inerzia\"}],\"findings_complete\":true,\"passed\":true,\"score\":98}",
+    "content_bytes": 501,
+    "content_evidence_truncated": false,
+    "content_sha256": "a54c42517c9e06a74f884f7c393b4131fcec29ac49d390cde5a78e6b17b62a1f",
+    "finish_reason": "stop",
+    "model": "gpt-6-luna",
+    "outcome": "structured_response",
+    "provider_failure": null,
+    "usage": {
+      "completion_tokens": 881,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 740,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 6061,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 4958,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 6942
+    }
+  },
+  "review_attempts": 1,
+  "stage": "review1",
+  "translation_attempts": 1
+}

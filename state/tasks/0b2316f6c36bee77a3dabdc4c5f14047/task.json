@@ -5,7 +5,6 @@
   "autonomous_recovery": false,
   "base_html_sha256": null,
   "base_metadata_sha256": null,
-  "batch": "504ffc3f21a4472e8e88d1c1df88385d",
   "campaign": "auto-7b6003d0ed86329482c50ebb2647951fb6a770eaa0f8e522466c5afc2e0a1b2e",
   "created_at": "2026-12-04T12:24:36+00:00",
   "events": [
@@ -28,10 +27,45 @@
         },
         "total_tokens": 4911
       }
+    },
+    {
+      "model": "gpt-6-luna",
+      "stage": "review1",
+      "usage": {
+        "completion_tokens": 827,
+        "completion_tokens_details": {
+          "accepted_prediction_tokens": 0,
+          "audio_tokens": 0,
+          "reasoning_tokens": 605,
+          "rejected_prediction_tokens": 0
+        },
+        "prompt_tokens": 5265,
+        "prompt_tokens_details": {
+          "audio_tokens": 0,
+          "cache_write_tokens": 4162,
+          "cached_tokens": 1100
+        },
+        "total_tokens": 6092
+      }
     }
   ],
   "failure_kind": "structured_response",
-  "findings": [],
+  "findings": [
+    {
+      "location": "Paragraph 3",
+      "severity": "major",
+      "source_quote": "My brother just younger than I went along also",
+      "suggested_fix": "Replace “مجھ سے ایک سال چھوٹا میرا بھائی” with “مجھ سے چھوٹا میرا بھائی” to avoid adding an age difference not stated in the source.",
+      "translation_quote": "مجھ سے ایک سال چھوٹا میرا بھائی بھی ساتھ گیا"
+    },
+    {
+      "location": "Paragraph 13",
+      "severity": "major",
+      "source_quote": "my uncle came to our house to dowse for water",
+      "suggested_fix": "Replace “پانی کی تلاش کے لیے غوطہ لگانے” with “پانی کا سراغ لگانے” or “پانی ڈھونڈنے کے لیے ڈوزنگ کرنے” to convey dowsing rather than diving.",
+      "translation_quote": "میرے چچا ہمارے گھر پانی کی تلاش کے لیے غوطہ لگانے آئے تھے"
+    }
+  ],
   "id": "0b2316f6c36bee77a3dabdc4c5f14047",
   "issue_id": "5ba8507d-53a4-5863-9900-c3f62898ad44",
   "language": "urd",
@@ -120,11 +154,13 @@
     }
   },
   "protected": false,
+  "quality_score": 89,
   "rejection_reason": "Audit the full candidate against the authoritative English and substantiate each finding",
   "review_attempts": 1,
   "review_model": "gpt-6-luna",
+  "review_model_actual": "gpt-6-luna",
   "source_snapshot": "state/sources/3b81d39985dc7526a2c9d0fb15aa2ccd0590598c7357d5fa75c163e9770284b9.json",
-  "stage": "review1",
+  "stage": "correct",
   "stage_budget": {
     "initial_stage": "translate",
     "max_candidate_bytes": 120000,
@@ -138,7 +174,7 @@
     "total_reserved_usd": 0.087813,
     "version": 1
   },
-  "status": "in_batch",
+  "status": "queued",
   "translation_attempts": 1,
   "translation_key": "9a89ea98e614b841765ecbfca661a072f3817bd12cae9097cb6405991bcab6fb",
   "translation_model_actual": "gpt-6-luna"

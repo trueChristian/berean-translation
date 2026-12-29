@@ -1,0 +1,32 @@
+{
+  "received_at": "2026-12-29T18:39:46+00:00",
+  "response": {
+    "content": "{\"findings\":[{\"location\":\"List item about modesty and sensuality\",\"severity\":\"minor\",\"source_quote\":\"They have taken a fresh look at what the Bible says about modesty and sensuality.\",\"suggested_fix\":\"Wameangalia upya kile ambacho Biblia inasema kuhusu staha na uasherati.\",\"translation_quote\":\"Wameangalia upya kile ambacho Biblia inasema kuhusu kiasi na uasherati.\"}],\"findings_complete\":true,\"passed\":true,\"score\":98}",
+    "content_bytes": 420,
+    "content_evidence_truncated": false,
+    "content_sha256": "a7ff1fad41bbb69f495b963646cfe6114ead81ceda840e6ebf6261d2af9bbfd3",
+    "finish_reason": "stop",
+    "model": "gpt-6-luna",
+    "outcome": "structured_response",
+    "provider_failure": null,
+    "usage": {
+      "completion_tokens": 1019,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 897,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 5025,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 3922,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 6044
+    }
+  },
+  "review_attempts": 1,
+  "stage": "review1",
+  "translation_attempts": 1
+}

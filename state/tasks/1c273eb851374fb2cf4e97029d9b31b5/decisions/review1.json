@@ -1,0 +1,21 @@
+{
+  "findings": [
+    {
+      "location": "Paragraph beginning «Το επόμενο βράδυ ήταν Πέμπτη»",
+      "severity": "major",
+      "source_quote": "“You will never see a Hutterite at an altar.” … “one Hutterite stood, went to the altar”",
+      "suggested_fix": "Αντικαταστήστε και τις δύο αποδόσεις «στο βήμα» με «στο θυσιαστήριο», π.χ. «Δεν θα δείτε ποτέ Χουτερίτη να πηγαίνει στο θυσιαστήριο» και «σηκώθηκε ένας Χουτερίτης, πήγε στο θυσιαστήριο και άρχισε να κλαίει».",
+      "translation_quote": "«Δεν θα δείτε ποτέ Χουτερίτη να πηγαίνει στο βήμα» … «σηκώθηκε ένας Χουτερίτης, πήγε στο βήμα και άρχισε να κλαίει»."
+    },
+    {
+      "location": "Paragraph beginning «Αρκετοί άνθρωποι ζήτησαν να βαφτιστούν»",
+      "severity": "minor",
+      "source_quote": "“For some, it meant immediate excommunication from their churches, homes, and many of their earthly possessions.”",
+      "suggested_fix": "Αποδώστε χωριστά τον αφορισμό από τις εκκλησίες και την απώλεια σπιτιού και υπαρχόντων, π.χ. «Για κάποιους, αυτό σήμαινε άμεσο αφορισμό από τις εκκλησίες τους και απώλεια των σπιτιών τους και πολλών από τα επίγεια υπάρχοντά τους».",
+      "translation_quote": "«Για κάποιους, αυτό σήμαινε άμεσο αφορισμό από τις εκκλησίες και τα σπίτια τους, καθώς και απώλεια πολλών από τα επίγεια υπάρχοντά τους»."
+    }
+  ],
+  "outcome": "quality_rejection",
+  "reason": null,
+  "stage": "review1"
+}

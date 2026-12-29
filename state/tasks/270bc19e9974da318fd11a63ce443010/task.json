@@ -5,7 +5,6 @@
   "autonomous_recovery": false,
   "base_html_sha256": null,
   "base_metadata_sha256": null,
-  "batch": "504ffc3f21a4472e8e88d1c1df88385d",
   "campaign": "auto-7b6003d0ed86329482c50ebb2647951fb6a770eaa0f8e522466c5afc2e0a1b2e",
   "created_at": "2026-12-04T12:24:35+00:00",
   "events": [
@@ -28,10 +27,45 @@
         },
         "total_tokens": 3453
       }
+    },
+    {
+      "model": "gpt-6-luna",
+      "stage": "review1",
+      "usage": {
+        "completion_tokens": 832,
+        "completion_tokens_details": {
+          "accepted_prediction_tokens": 0,
+          "audio_tokens": 0,
+          "reasoning_tokens": 610,
+          "rejected_prediction_tokens": 0
+        },
+        "prompt_tokens": 3688,
+        "prompt_tokens_details": {
+          "audio_tokens": 0,
+          "cache_write_tokens": 2585,
+          "cached_tokens": 1100
+        },
+        "total_tokens": 4520
+      }
     }
   ],
   "failure_kind": "structured_response",
-  "findings": [],
+  "findings": [
+    {
+      "location": "Paragraph 6",
+      "severity": "major",
+      "source_quote": "because his confidence is in his flesh rather than in God and the wisdom of His Word",
+      "suggested_fix": "چونکہ اس کا اعتماد خدا اور اُس کے کلام کی حکمت کے بجائے اپنی نفسانی فطرت پر ہوتا ہے",
+      "translation_quote": "کیونکہ اس کا اعتماد خدا اور اُس کے کلام کی حکمت کے بجائے اپنی جسمانی قوت پر ہوتا ہے"
+    },
+    {
+      "location": "Paragraph 9",
+      "severity": "minor",
+      "source_quote": "a body for God to dwell in and manifest His will to a fallen humanity",
+      "suggested_fix": "ایک بدن بناتے ہیں جس میں خدا سکونت کرتا اور گناہ میں گرے ہوئے انسانوں پر اپنی مرضی ظاہر کرتا ہے",
+      "translation_quote": "ایک بدن بناتے ہیں جس میں خدا سکونت کرتا اور گمراہ انسانیت پر اپنی مرضی ظاہر کرتا ہے"
+    }
+  ],
   "id": "270bc19e9974da318fd11a63ce443010",
   "issue_id": "58e5607a-c1e0-472f-9c84-1527f23cc887",
   "language": "urd",
@@ -120,11 +154,13 @@
     }
   },
   "protected": false,
+  "quality_score": 92,
   "rejection_reason": "Audit the full candidate against the authoritative English and substantiate each finding",
   "review_attempts": 1,
   "review_model": "gpt-6-luna",
+  "review_model_actual": "gpt-6-luna",
   "source_snapshot": "state/sources/7903de85b035dddaa5c4e525d071cda19ff80b8c3ef34dddc5664d14d88561bb.json",
-  "stage": "review1",
+  "stage": "correct",
   "stage_budget": {
     "initial_stage": "translate",
     "max_candidate_bytes": 120000,
@@ -138,7 +174,7 @@
     "total_reserved_usd": 0.086994,
     "version": 1
   },
-  "status": "in_batch",
+  "status": "queued",
   "translation_attempts": 1,
   "translation_key": "b49918e163cfc8e598404acd59ab00ae228678e99b2eb24c2d57351985cd1f11",
   "translation_model_actual": "gpt-6-luna"

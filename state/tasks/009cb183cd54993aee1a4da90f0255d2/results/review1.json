@@ -1,0 +1,38 @@
+{
+  "provenance": {
+    "model": "gpt-6-luna",
+    "request_id": "982bf2bb-dd48-445d-a4ec-84e9a39c75ba",
+    "response_id": "chatcmpl-F0WK34LoiUIOoc4qO9vFfvXltdz5P",
+    "usage": {
+      "completion_tokens": 872,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 772,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 5390,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 5387,
+        "cached_tokens": 0
+      },
+      "total_tokens": 6262
+    }
+  },
+  "received_at": "2026-12-29T18:39:20+00:00",
+  "result": {
+    "findings": [
+      {
+        "location": "시 5연, 첫 행",
+        "severity": "major",
+        "source_quote": "Propriety was there unknown,",
+        "suggested_fix": "사유재산이라는 개념은 그들 가운데 없었네,",
+        "translation_quote": "체면 따위는 그들 가운데 없었고,"
+      }
+    ],
+    "findings_complete": true,
+    "passed": false,
+    "score": 93
+  }
+}

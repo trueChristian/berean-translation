@@ -1,0 +1,32 @@
+{
+  "received_at": "2026-12-29T18:39:23+00:00",
+  "response": {
+    "content": "{\"findings\":[{\"location\":\"Paragraph 5\",\"severity\":\"major\",\"source_quote\":\"“carrying the gospel to the Indians and backwoods people of Canada”\",\"suggested_fix\":\"“akiwapelekea Injili Watu wa Asili wa Kanada na watu wa maeneo ya mbali ya Kanada”\",\"translation_quote\":\"“kuwapelekea Injili Wahindi na watu wa maeneo ya mbali ya Kanada”\"},{\"location\":\"Quote beginning “But have we the Enduement of Power?”\",\"severity\":\"major\",\"source_quote\":\"“But have we the Enduement of Power?”\",\"suggested_fix\":\"“Je, tumejaliwa nguvu?”\",\"translation_quote\":\"“Je, tunao Utimilifu wa Nguvu?”\"},{\"location\":\"Quote beginning “But have we the Enduement of Power?”\",\"severity\":\"major\",\"source_quote\":\"“Men will break down in our meetings and sob out their sins to God.”\",\"suggested_fix\":\"“Watu wataguswa sana katika mikutano yetu na kulia huku wakiziungama dhambi zao kwa Mungu.”\",\"translation_quote\":\"“Watu watavunjika moyo katika mikutano yetu na kulia, wakiziungama dhambi zao kwa Mungu.”\"},{\"location\":\"Quote beginning “But have we the Enduement of Power?”\",\"severity\":\"major\",\"source_quote\":\"“souls will break down under my preaching”\",\"suggested_fix\":\"“watu wataguswa sana chini ya mahubiri yangu”\",\"translation_quote\":\"“watu watavunjika moyo chini ya mahubiri yangu”\"}],\"findings_complete\":true,\"passed\":false,\"score\":88}",
+    "content_bytes": 1362,
+    "content_evidence_truncated": false,
+    "content_sha256": "eef30237fc3d1b1818af95ef2b098b9cc99096978e58679a0a1658fefb591655",
+    "finish_reason": "stop",
+    "model": "gpt-6-luna",
+    "outcome": "structured_response",
+    "provider_failure": null,
+    "usage": {
+      "completion_tokens": 834,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 486,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 6044,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 4941,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 6878
+    }
+  },
+  "review_attempts": 1,
+  "stage": "review1",
+  "translation_attempts": 1
+}

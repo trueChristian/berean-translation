@@ -1,0 +1,52 @@
+{
+  "provenance": {
+    "model": "gpt-6-luna",
+    "request_id": "7db0bbb1-ad5f-4e67-bedc-5af247d088b3",
+    "response_id": "chatcmpl-F0WK594QouMFjq8pLXyO6bXtXWcdY",
+    "usage": {
+      "completion_tokens": 1013,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 760,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 2803,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 1700,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 3816
+    }
+  },
+  "received_at": "2026-12-29T18:39:47+00:00",
+  "result": {
+    "findings": [
+      {
+        "location": "Poem, line 14",
+        "severity": "minor",
+        "source_quote": "“Swings for the children, a glider for me,”",
+        "suggested_fix": "«Husker til barna, en gyngesofa til meg,»",
+        "translation_quote": "«Husker til barna, en gyngestol til meg,»"
+      },
+      {
+        "location": "Poem, line 32",
+        "severity": "minor",
+        "source_quote": "“The swing is a vine from a nearby tree,”",
+        "suggested_fix": "«Husken er en lian fra et nærliggende tre,»",
+        "translation_quote": "«Husken er en slyngplante fra et tre i nærheten,»"
+      },
+      {
+        "location": "Poem, line 38",
+        "severity": "minor",
+        "source_quote": "“Of the blessed news a Savior for them lives.”",
+        "suggested_fix": "«Om det velsignede budskapet om at en frelser lever for dem.»",
+        "translation_quote": "«Om det velsignede budskapet om at en frelser lever for dem.»"
+      }
+    ],
+    "findings_complete": true,
+    "passed": true,
+    "score": 96
+  }
+}

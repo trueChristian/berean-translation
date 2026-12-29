@@ -1,0 +1,32 @@
+{
+  "received_at": "2026-12-29T18:39:25+00:00",
+  "response": {
+    "content": "{\"findings\":[{\"location\":\"Article paragraph beginning « Le désir de Dieu pour l’assemblée de la Nouvelle Alliance… »\",\"severity\":\"major\",\"source_quote\":\"“would be convicted and convinced”\",\"suggested_fix\":\"Remplacer « soient convaincus et confondus » par « soient convaincus et amenés à reconnaître leur faute » (ou une formulation équivalente qui rend le sens de « convicted » sans le confondre avec « confounded »).\",\"translation_quote\":\"« soient convaincus et confondus »\"}],\"findings_complete\":true,\"passed\":false,\"score\":93}",
+    "content_bytes": 555,
+    "content_evidence_truncated": false,
+    "content_sha256": "f60d9222e608caaa63d4535a1ac215c75b7b7b3d8bb352155fd05df42cd84fcb",
+    "finish_reason": "stop",
+    "model": "gpt-6-luna",
+    "outcome": "structured_response",
+    "provider_failure": null,
+    "usage": {
+      "completion_tokens": 624,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 486,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 8070,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 6967,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 8694
+    }
+  },
+  "review_attempts": 1,
+  "stage": "review1",
+  "translation_attempts": 1
+}

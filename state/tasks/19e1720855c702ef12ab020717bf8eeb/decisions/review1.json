@@ -1,0 +1,14 @@
+{
+  "findings": [
+    {
+      "location": "Texas letter, paragraph 1 (two occurrences)",
+      "severity": "major",
+      "source_quote": "“God is here on Death Row in Texas”; “I have been on Death Row for five years now.”",
+      "suggested_fix": "Replace both instances of “মৃত্যুদণ্ডের অপেক্ষাকক্ষে” with wording that identifies the prison unit for condemned inmates, such as “মৃত্যুদণ্ডপ্রাপ্ত বন্দিদের সেলে”.",
+      "translation_quote": "“টেক্সাসের মৃত্যুদণ্ডের অপেক্ষাকক্ষে ঈশ্বর আমার সঙ্গে আছেন”; “পাঁচ বছর ধরে আমি মৃত্যুদণ্ডের অপেক্ষাকক্ষে আছি।”"
+    }
+  ],
+  "outcome": "quality_rejection",
+  "reason": null,
+  "stage": "review1"
+}

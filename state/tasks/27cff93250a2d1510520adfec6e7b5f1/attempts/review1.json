@@ -1,0 +1,32 @@
+{
+  "received_at": "2026-12-29T18:39:43+00:00",
+  "response": {
+    "content": "{\"findings\":[{\"location\":\"全文：第4段；“Should Doctors be trusted without question?”标题及首段；“Can Herbs be evil?”第11、12、15、16、18项\",\"severity\":\"major\",\"source_quote\":\"“conventional medicine”; “conventional doctor”; “conventional drugs”\",\"suggested_fix\":\"将这些语境中的“传统医学／传统医生／传统药物”改为“常规医学／常规医生／常规药物”（或依句意用“现代常规医疗”），以区别于草药疗法和传统疗法。\",\"translation_quote\":\"“传统医学”“传统医生”“传统药物”\"}],\"findings_complete\":true,\"passed\":false,\"score\":89}",
+    "content_bytes": 645,
+    "content_evidence_truncated": false,
+    "content_sha256": "951df6904c79f263c731069e3c207719464b77eb637dbbdedd819fa9588fd257",
+    "finish_reason": "stop",
+    "model": "gpt-6-luna",
+    "outcome": "structured_response",
+    "provider_failure": null,
+    "usage": {
+      "completion_tokens": 982,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 805,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 12074,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 10971,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 13056
+    }
+  },
+  "review_attempts": 1,
+  "stage": "review1",
+  "translation_attempts": 1
+}

@@ -1,0 +1,32 @@
+{
+  "received_at": "2026-12-29T18:39:34+00:00",
+  "response": {
+    "content": "{\"findings\":[{\"location\":\"Lista, primeiro item\",\"severity\":\"minor\",\"source_quote\":\"They have a deep burden for their children.\",\"suggested_fix\":\"Elas têm uma profunda preocupação com seus filhos.\",\"translation_quote\":\"Elas têm um profundo zelo por seus filhos.\"}],\"findings_complete\":true,\"passed\":true,\"score\":99}",
+    "content_bytes": 318,
+    "content_evidence_truncated": false,
+    "content_sha256": "2ed2579f89ed9b32662fe17cccfa0aeb5e68679d1148ba4cd802d1c268f3d477",
+    "finish_reason": "stop",
+    "model": "gpt-6-luna",
+    "outcome": "structured_response",
+    "provider_failure": null,
+    "usage": {
+      "completion_tokens": 554,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 470,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 4687,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 3584,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 5241
+    }
+  },
+  "review_attempts": 1,
+  "stage": "review1",
+  "translation_attempts": 1
+}

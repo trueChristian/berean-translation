@@ -1,0 +1,21 @@
+{
+  "findings": [
+    {
+      "location": "Kutipan Yakobus 4:6",
+      "severity": "major",
+      "source_quote": "“God resisteth the proud, but giveth grace unto the humble.”",
+      "suggested_fix": "Ganti “mengasihani orang yang rendah hati” menjadi “memberikan kasih karunia kepada orang yang rendah hati” agar istilah grace dalam kutipan tetap tersampaikan.",
+      "translation_quote": "“Allah menentang orang yang congkak, tetapi mengasihani orang yang rendah hati.”"
+    },
+    {
+      "location": "Kutipan 2 Timotius 2:19",
+      "severity": "minor",
+      "source_quote": "“every one that nameth the name of Christ”",
+      "suggested_fix": "Ganti “nama Tuhan” menjadi “nama Kristus” agar identitas yang disebut dalam sumber tetap jelas.",
+      "translation_quote": "“Setiap orang yang menyebut nama Tuhan”"
+    }
+  ],
+  "outcome": "quality_rejection",
+  "reason": null,
+  "stage": "review1"
+}

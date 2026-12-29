@@ -1,0 +1,38 @@
+{
+  "provenance": {
+    "model": "gpt-6-luna",
+    "request_id": "37eedf6a-d761-4c44-b6e9-24205b5a8e4e",
+    "response_id": "chatcmpl-F0WK5mxw3iv4LMS75VBCtNWG9pilE",
+    "usage": {
+      "completion_tokens": 550,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 467,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 4841,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 3738,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 5391
+    }
+  },
+  "received_at": "2026-12-29T18:39:39+00:00",
+  "result": {
+    "findings": [
+      {
+        "location": "Absatz 5",
+        "severity": "minor",
+        "source_quote": "We had renounced quite a few practices",
+        "suggested_fix": "Wir hatten etlichen Praktiken abgeschworen",
+        "translation_quote": "Wir hatten etliche Praktiken abgeschworen"
+      }
+    ],
+    "findings_complete": true,
+    "passed": true,
+    "score": 98
+  }
+}

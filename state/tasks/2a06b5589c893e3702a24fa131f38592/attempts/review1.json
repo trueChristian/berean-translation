@@ -1,0 +1,32 @@
+{
+  "received_at": "2026-12-29T18:39:44+00:00",
+  "response": {
+    "content": "{\"findings\":[{\"location\":\"HTML, paragraph beginning «Слово покаяние означает…»\",\"severity\":\"major\",\"source_quote\":\"The word repentance means a full turning from sin.\",\"suggested_fix\":\"Заменить «полное отвращение от греха» на «полное отвращение от греха и обращение от него» или «полный поворот от греха» — передать именно отказ от греха и отход от него.\",\"translation_quote\":\"Слово покаяние означает полное отвращение от греха.\"},{\"location\":\"HTML, цитата 2 Тимофею 2:19\",\"severity\":\"major\",\"source_quote\":\"And, Let every one that nameth the name of Christ depart from iniquity.\",\"suggested_fix\":\"Заменить «исповедующего имя Господа» на «исповедующего имя Христа», сохранив остальной текст цитаты.\",\"translation_quote\":\"и: «да отступит от неправды всякий, исповедующий имя Господа».\"}],\"findings_complete\":true,\"passed\":false,\"score\":92}",
+    "content_bytes": 1198,
+    "content_evidence_truncated": false,
+    "content_sha256": "bb6a072d230cfe62089509110032541d9bdca1ee2906b4c1f5b1c70dd0262421",
+    "finish_reason": "stop",
+    "model": "gpt-6-luna",
+    "outcome": "structured_response",
+    "provider_failure": null,
+    "usage": {
+      "completion_tokens": 1280,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 1024,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 11034,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 9931,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 12314
+    }
+  },
+  "review_attempts": 1,
+  "stage": "review1",
+  "translation_attempts": 1
+}

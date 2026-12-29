@@ -1,0 +1,14 @@
+{
+  "findings": [
+    {
+      "location": "Paragraph 4, sentences 4–6; paragraph 5, sentence 4",
+      "severity": "minor",
+      "source_quote": "“And soon, there is a place to wallow. The words go together: self-pity and wallow. You wallow in self-pity…”; “When we wallow, it is in selfishness.”",
+      "suggested_fix": "Use “chafurdar” to convey wallowing in self-pity: “E logo há um lugar para chafurdar. As palavras combinam: autopiedade e chafurdar. Você chafurda na autopiedade…” and “Quando chafurdamos, é no egoísmo.”",
+      "translation_quote": "“E logo há um lugar para se revolver. As palavras combinam: autopiedade e revolver-se. Você se revolve na autopiedade…”; “Quando nos revolvemos, é no egoísmo.”"
+    }
+  ],
+  "outcome": "quality_pass",
+  "reason": null,
+  "stage": "review1"
+}

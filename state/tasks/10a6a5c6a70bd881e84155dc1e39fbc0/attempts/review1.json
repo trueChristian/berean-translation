@@ -1,0 +1,32 @@
+{
+  "received_at": "2026-12-29T18:39:31+00:00",
+  "response": {
+    "content": "{\"findings\":[{\"location\":\"Section about the Jan/Feb ’03 issue, paragraph 1\",\"severity\":\"major\",\"source_quote\":\"The article on the Chinese house churches was extremely convicting.\",\"suggested_fix\":\"O artigo sobre as igrejas domésticas chinesas foi extremamente tocante à consciência.\",\"translation_quote\":\"O artigo sobre as igrejas domésticas chinesas foi extremamente convincente.\"},{\"location\":\"First letter, paragraph 1\",\"severity\":\"minor\",\"source_quote\":\"an enclosed contribution for your godly magazine\",\"suggested_fix\":\"uma contribuição para sua revista de conteúdo cristão\",\"translation_quote\":\"uma contribuição para sua revista piedosa\"}],\"findings_complete\":true,\"passed\":false,\"score\":93}",
+    "content_bytes": 709,
+    "content_evidence_truncated": false,
+    "content_sha256": "4ecbf6adfac1fc0c6a2bcbaabd795e7941c7a25b128557157a1e801c83610911",
+    "finish_reason": "stop",
+    "model": "gpt-6-luna",
+    "outcome": "structured_response",
+    "provider_failure": null,
+    "usage": {
+      "completion_tokens": 648,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 490,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 4172,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 3069,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 4820
+    }
+  },
+  "review_attempts": 1,
+  "stage": "review1",
+  "translation_attempts": 1
+}

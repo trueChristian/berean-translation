@@ -1,0 +1,38 @@
+{
+  "provenance": {
+    "model": "gpt-6-luna",
+    "request_id": "c1cde465-7e24-4e11-b3a5-fca3a2c6d74c",
+    "response_id": "chatcmpl-F0WKMVCWVEQWLWHLwwKFUzXd6a5fs",
+    "usage": {
+      "completion_tokens": 935,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 766,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 9874,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 8771,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 10809
+    }
+  },
+  "received_at": "2026-12-29T18:39:41+00:00",
+  "result": {
+    "findings": [
+      {
+        "location": "Alinea die begint met ‘O, hoe goed, vriendelijk…’",
+        "severity": "major",
+        "source_quote": "“Oh, how good, kind, gracious and condescending is the One with whom we have to do!”",
+        "suggested_fix": "Vervang ‘neerbuigend’ door een positief geformuleerde weergave, bijvoorbeeld: ‘O, hoe goed, vriendelijk, genadig en welwillend is Degene met wie wij te doen hebben!’",
+        "translation_quote": "‘O, hoe goed, vriendelijk, genadig en neerbuigend is Degene met wie wij te doen hebben!’"
+      }
+    ],
+    "findings_complete": true,
+    "passed": false,
+    "score": 94
+  }
+}

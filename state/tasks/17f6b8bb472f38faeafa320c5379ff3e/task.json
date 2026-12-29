@@ -5,7 +5,6 @@
   "autonomous_recovery": false,
   "base_html_sha256": null,
   "base_metadata_sha256": null,
-  "batch": "504ffc3f21a4472e8e88d1c1df88385d",
   "campaign": "auto-7b6003d0ed86329482c50ebb2647951fb6a770eaa0f8e522466c5afc2e0a1b2e",
   "created_at": "2026-12-04T12:24:36+00:00",
   "events": [
@@ -28,10 +27,38 @@
         },
         "total_tokens": 7890
       }
+    },
+    {
+      "model": "gpt-6-luna",
+      "stage": "review1",
+      "usage": {
+        "completion_tokens": 951,
+        "completion_tokens_details": {
+          "accepted_prediction_tokens": 0,
+          "audio_tokens": 0,
+          "reasoning_tokens": 734,
+          "rejected_prediction_tokens": 0
+        },
+        "prompt_tokens": 8186,
+        "prompt_tokens_details": {
+          "audio_tokens": 0,
+          "cache_write_tokens": 7083,
+          "cached_tokens": 1100
+        },
+        "total_tokens": 9137
+      }
     }
   ],
   "failure_kind": "structured_response",
-  "findings": [],
+  "findings": [
+    {
+      "location": "प्रारंभिक परिचय, दूसरा अनुच्छेद",
+      "severity": "major",
+      "source_quote": "“Inside of the Army structure, he was their revivalist / evangelist.”; “to fan the flames of revival among Salvationists.”",
+      "suggested_fix": "“आर्मी की संरचना में वे उसके आध्यात्मिक जागृति के प्रचारक/सुसमाचार प्रचारक थे। साल्वेशन आर्मी के लोगों के बीच आध्यात्मिक जागृति की आग भड़काने के लिए दुनिया भर में उनका व्यापक रूप से उपयोग किया गया।”",
+      "translation_quote": "“आर्मी की संरचना में वे उसके पुनरुत्थानवादी/सुसमाचार प्रचारक थे।”; “साल्वेशन आर्मी के लोगों के बीच पुनरुत्थान की आग भड़काने के लिए दुनिया भर में उनका व्यापक रूप से उपयोग किया गया।”"
+    }
+  ],
   "id": "17f6b8bb472f38faeafa320c5379ff3e",
   "issue_id": "5f14401b-358f-4995-8dfe-a5c590c7cf33",
   "language": "hin",
@@ -120,11 +147,13 @@
     }
   },
   "protected": false,
+  "quality_score": 93,
   "rejection_reason": "Audit the full candidate against the authoritative English and substantiate each finding",
   "review_attempts": 1,
   "review_model": "gpt-6-luna",
+  "review_model_actual": "gpt-6-luna",
   "source_snapshot": "state/sources/66865a64cf4d9c6fe3c77d41d9a88f979e992ba99b7af6e22a279b8112ecfb88.json",
-  "stage": "review1",
+  "stage": "correct",
   "stage_budget": {
     "initial_stage": "translate",
     "max_candidate_bytes": 120000,
@@ -138,7 +167,7 @@
     "total_reserved_usd": 0.089569,
     "version": 1
   },
-  "status": "in_batch",
+  "status": "queued",
   "translation_attempts": 1,
   "translation_key": "9f85c813e8631d480d043f6a51a33c08557885370df963640cdcb02485da9c3f",
   "translation_model_actual": "gpt-6-luna"

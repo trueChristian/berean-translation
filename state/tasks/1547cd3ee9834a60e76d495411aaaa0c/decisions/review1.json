@@ -1,0 +1,14 @@
+{
+  "findings": [
+    {
+      "location": "Paragraph 3 (historical background); paragraph 4 (comparison with other Anabaptists)",
+      "severity": "minor",
+      "source_quote": "“Along with their Anabaptist contemporaries” / “many other Anabaptists”",
+      "suggested_fix": "Replace «قائلِي معمودية المؤمنين» in both places with «قائلِي إعادة المعمودية» to identify the Anabaptist movement more specifically.",
+      "translation_quote": "«شأنهم شأن معاصريهم من قائلِي معمودية المؤمنين» / «وكثير من جماعات قائلِي معمودية المؤمنين الأخرى»"
+    }
+  ],
+  "outcome": "quality_pass",
+  "reason": null,
+  "stage": "review1"
+}

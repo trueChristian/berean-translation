@@ -1,0 +1,38 @@
+{
+  "provenance": {
+    "model": "gpt-6-luna",
+    "request_id": "d0d96dba-c1aa-4a99-b4d7-e1d611bd56d6",
+    "response_id": "chatcmpl-F0WKBa3qSa0OlvqyJi3T6ScIRLjA1",
+    "usage": {
+      "completion_tokens": 757,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 650,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 7367,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 6264,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 8124
+    }
+  },
+  "received_at": "2026-12-29T18:39:24+00:00",
+  "result": {
+    "findings": [
+      {
+        "location": "Paragraph beginning “जब हमें प्रसव में मदद करने वाला कोई नहीं मिला”",
+        "severity": "major",
+        "source_quote": "In short, she was full of cancer",
+        "suggested_fix": "संक्षेप में, उन्हें बहुत अधिक कैंसर था",
+        "translation_quote": "संक्षेप में, उनके पूरे शरीर में कैंसर फैल चुका था"
+      }
+    ],
+    "findings_complete": true,
+    "passed": false,
+    "score": 94
+  }
+}

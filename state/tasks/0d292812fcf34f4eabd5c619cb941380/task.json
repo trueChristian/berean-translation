@@ -5,7 +5,6 @@
   "autonomous_recovery": false,
   "base_html_sha256": null,
   "base_metadata_sha256": null,
-  "batch": "504ffc3f21a4472e8e88d1c1df88385d",
   "campaign": "auto-7b6003d0ed86329482c50ebb2647951fb6a770eaa0f8e522466c5afc2e0a1b2e",
   "created_at": "2026-12-04T12:24:36+00:00",
   "events": [
@@ -28,10 +27,45 @@
         },
         "total_tokens": 4602
       }
+    },
+    {
+      "model": "gpt-6-luna",
+      "stage": "review1",
+      "usage": {
+        "completion_tokens": 570,
+        "completion_tokens_details": {
+          "accepted_prediction_tokens": 0,
+          "audio_tokens": 0,
+          "reasoning_tokens": 355,
+          "rejected_prediction_tokens": 0
+        },
+        "prompt_tokens": 4956,
+        "prompt_tokens_details": {
+          "audio_tokens": 0,
+          "cache_write_tokens": 3853,
+          "cached_tokens": 1100
+        },
+        "total_tokens": 5526
+      }
     }
   ],
   "failure_kind": "structured_response",
-  "findings": [],
+  "findings": [
+    {
+      "location": "Paragraph 9",
+      "severity": "major",
+      "source_quote": "“And it didn’t work! So I decided it must not be from God.”",
+      "suggested_fix": "«Og det virket ikke! Så jeg bestemte meg for at det ikke kunne være fra Gud.»",
+      "translation_quote": "«Og det virket ikke! Så jeg bestemte meg for at det måtte være fra Gud.»"
+    },
+    {
+      "location": "Paragraph 13",
+      "severity": "major",
+      "source_quote": "“Little did we realize that our involvement in these forms of witchcraft was only adding to our health complications.”",
+      "suggested_fix": "«Vi ante ikke at vår deltakelse i disse formene for hekseri bare bidro til helseproblemene våre.»",
+      "translation_quote": "«Vi skjønte ikke hvor lite vi visste at vår deltakelse i disse formene for hekseri bare bidro til helseproblemene våre.»"
+    }
+  ],
   "id": "0d292812fcf34f4eabd5c619cb941380",
   "issue_id": "5ba8507d-53a4-5863-9900-c3f62898ad44",
   "language": "nob",
@@ -120,11 +154,13 @@
     }
   },
   "protected": false,
+  "quality_score": 88,
   "rejection_reason": "Audit the full candidate against the authoritative English and substantiate each finding",
   "review_attempts": 1,
   "review_model": "gpt-6-luna",
+  "review_model_actual": "gpt-6-luna",
   "source_snapshot": "state/sources/3b81d39985dc7526a2c9d0fb15aa2ccd0590598c7357d5fa75c163e9770284b9.json",
-  "stage": "review1",
+  "stage": "correct",
   "stage_budget": {
     "initial_stage": "translate",
     "max_candidate_bytes": 120000,
@@ -138,7 +174,7 @@
     "total_reserved_usd": 0.087815,
     "version": 1
   },
-  "status": "in_batch",
+  "status": "queued",
   "translation_attempts": 1,
   "translation_key": "9a89ea98e614b841765ecbfca661a072f3817bd12cae9097cb6405991bcab6fb",
   "translation_model_actual": "gpt-6-luna"

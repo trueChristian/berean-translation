@@ -1,0 +1,32 @@
+{
+  "received_at": "2026-12-29T18:39:43+00:00",
+  "response": {
+    "content": "{\"findings\":[{\"location\":\"List item beginning «Avvis»\",\"severity\":\"major\",\"source_quote\":\"Get rid of all magazines, books, immodest clothing\",\"suggested_fix\":\"Bytt «sømmeløse klær» med «uanstendige klær» eller «utfordrende klær».\",\"translation_quote\":\"Kvitt deg med alle blader, bøker, sømmeløse klær\"}],\"findings_complete\":true,\"passed\":false,\"score\":93}",
+    "content_bytes": 372,
+    "content_evidence_truncated": false,
+    "content_sha256": "b6adb68d4993076fed2fde3ffc9b17b5111a9f40b774e80749a278316e07f724",
+    "finish_reason": "stop",
+    "model": "gpt-6-luna",
+    "outcome": "structured_response",
+    "provider_failure": null,
+    "usage": {
+      "completion_tokens": 563,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 452,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 3654,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 2551,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 4217
+    }
+  },
+  "review_attempts": 1,
+  "stage": "review1",
+  "translation_attempts": 1
+}

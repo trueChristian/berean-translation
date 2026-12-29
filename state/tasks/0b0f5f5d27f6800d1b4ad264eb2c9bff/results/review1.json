@@ -1,0 +1,52 @@
+{
+  "provenance": {
+    "model": "gpt-6-luna",
+    "request_id": "fec85624-b203-4eb0-a17d-8693d8fdd695",
+    "response_id": "chatcmpl-F0WKMOnE4fwrKNBqSP2Le2wfpwwd3",
+    "usage": {
+      "completion_tokens": 834,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 512,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 3495,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 2392,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 4329
+    }
+  },
+  "received_at": "2026-12-29T18:39:27+00:00",
+  "result": {
+    "findings": [
+      {
+        "location": "Psalm 1 quotation, first sentence",
+        "severity": "major",
+        "source_quote": "“Blessed is the man that walketh not in the counsel of the ungodly, nor standeth in the way of sinners, nor sitteth in the seat of the scornful.”",
+        "suggested_fix": "Replace «в собрании развратителей» with «в собрании насмешников» (or another conventional rendering of “the scornful”).",
+        "translation_quote": "«Блажен муж, который не ходит на совет нечестивых, не стоит на пути грешных и не сидит в собрании развратителей»"
+      },
+      {
+        "location": "Psalm 1 quotation, second sentence",
+        "severity": "major",
+        "source_quote": "“But his delight is in the law of the LORD”",
+        "suggested_fix": "Replace «в законе Господа воля его» with «в законе Господа — радость его» or another faithful rendering of “his delight.”",
+        "translation_quote": "«но в законе Господа воля его»"
+      },
+      {
+        "location": "Psalm 1 quotation, final sentence",
+        "severity": "major",
+        "source_quote": "“He is like the chaff which the wind driveth away.”",
+        "suggested_fix": "Replace «прах» with «мякина» to preserve the source image of chaff being blown away.",
+        "translation_quote": "«как прах, возметаемый ветром»"
+      }
+    ],
+    "findings_complete": true,
+    "passed": false,
+    "score": 91
+  }
+}

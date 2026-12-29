@@ -1,0 +1,32 @@
+{
+  "received_at": "2026-12-29T18:39:24+00:00",
+  "response": {
+    "content": "{\"findings\":[{\"location\":\"Article paragraph 3, parenthetical family count\",\"severity\":\"minor\",\"source_quote\":\"There are a growing number of families ( into the thousands by now)\",\"suggested_fix\":\"এখন হয়তো কয়েক হাজার\",\"translation_quote\":\"ক্রমবর্ধমান সংখ্যক পরিবার (এখন হয়তো হাজারেরও বেশি)\"}],\"findings_complete\":true,\"passed\":true,\"score\":98}",
+    "content_bytes": 467,
+    "content_evidence_truncated": false,
+    "content_sha256": "c493e5487c4d2a5378cd3463bbb9ff65e3565c2c6953bcdd4dd429b17a0d0d79",
+    "finish_reason": "stop",
+    "model": "gpt-6-luna",
+    "outcome": "structured_response",
+    "provider_failure": null,
+    "usage": {
+      "completion_tokens": 824,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 718,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 5248,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 4145,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 6072
+    }
+  },
+  "review_attempts": 1,
+  "stage": "review1",
+  "translation_attempts": 1
+}

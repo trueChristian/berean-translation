@@ -1,0 +1,32 @@
+{
+  "received_at": "2026-12-29T18:39:41+00:00",
+  "response": {
+    "content": "{\"findings\":[{\"location\":\"Final long paragraph, sentence beginning “The living proof”\",\"severity\":\"major\",\"source_quote\":\"“The living proof that these and many others are to God’s transforming power in Konkomba lives”\",\"suggested_fix\":\"Rephrase to convey that the people’s lives testify to God’s transforming power, for example: “Η ζωντανή απόδειξη ότι αυτοί και πολλοί άλλοι μαρτυρούν τη μεταμορφωτική δύναμη του Θεού στις ζωές των Κονκόμπα…”\",\"translation_quote\":\"“Η ζωντανή απόδειξη ότι αυτοί και πολλοί άλλοι έχουν παραδοθεί στη μεταμορφωτική δύναμη του Θεού στη ζωή των Κονκόμπα…”\"},{\"location\":\"Paragraph introducing the second testimony\",\"severity\":\"minor\",\"source_quote\":\"“Rather than using his education to pursue wealth or politics as one of the few highly educated Konkombas in this area”\",\"suggested_fix\":\"Make clear that he is one of the few highly educated Konkombas in the area, rather than implying that few highly educated Konkombas pursue wealth or politics: “Αντί να χρησιμοποιήσει την εκπαίδευσή του για να επιδιώξει τον πλούτο ή την πολιτική, ως ένας από τους λίγους ιδιαίτερα μορφωμένους Κονκόμπα σε αυτή την περιοχή…”\",\"translation_quote\":\"“Αντί να χρησιμοποιήσει την εκπαίδευσή του για να επιδιώξει τον πλούτο ή την πολιτική, όπως κάνουν λίγοι ιδιαίτερα μορφωμένοι Κονκόμπα σε αυτή την περιοχή…”\"}],\"findings_complete\":true,\"passed\":false,\"score\":93}",
+    "content_bytes": 1871,
+    "content_evidence_truncated": false,
+    "content_sha256": "fc7f2897ed3a62857ee92c7d3e45ada9a81e39507e312c1562555a70ce2525d2",
+    "finish_reason": "stop",
+    "model": "gpt-6-luna",
+    "outcome": "structured_response",
+    "provider_failure": null,
+    "usage": {
+      "completion_tokens": 1220,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 840,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 12173,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 11070,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 13393
+    }
+  },
+  "review_attempts": 1,
+  "stage": "review1",
+  "translation_attempts": 1
+}

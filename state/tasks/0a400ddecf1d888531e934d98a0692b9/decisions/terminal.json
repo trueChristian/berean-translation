@@ -1,0 +1,14 @@
+{
+  "findings": [
+    {
+      "location": "Opening prayer quotation",
+      "severity": "minor",
+      "source_quote": "–the Hail Mary",
+      "suggested_fix": "Replace “Salaam Maria” with the conventional Kiswahili prayer name “Salamu Maria” in both the quotation and its closing label.",
+      "translation_quote": "–Salaam Maria"
+    }
+  ],
+  "outcome": "complete",
+  "reason": null,
+  "stage": "terminal"
+}

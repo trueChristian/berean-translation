@@ -1,0 +1,28 @@
+{
+  "findings": [
+    {
+      "location": "Article, paragraph 2",
+      "severity": "minor",
+      "source_quote": "Self-pity is seldom deserved",
+      "suggested_fix": "Selfbejammering is selde geregverdig",
+      "translation_quote": "Selfbejammering is selde verdienstelik"
+    },
+    {
+      "location": "Article, paragraph 4",
+      "severity": "minor",
+      "source_quote": "It makes little compost heaps of indulgence.",
+      "suggested_fix": "Dit maak klein komposhoopjies van selftoegewing.",
+      "translation_quote": "Dit maak klein komposhopies van selfbevrediging."
+    },
+    {
+      "location": "Article, paragraph 8, Gardner quotation",
+      "severity": "minor",
+      "source_quote": "Storybook happiness involves every form of pleasant thumb-twiddling",
+      "suggested_fix": "Sprokiesgeluk behels elke vorm van aangename ledigheid",
+      "translation_quote": "Sprokiesgeluk behels elke vorm van aangename duim-tol"
+    }
+  ],
+  "outcome": "quality_pass",
+  "reason": null,
+  "stage": "review1"
+}

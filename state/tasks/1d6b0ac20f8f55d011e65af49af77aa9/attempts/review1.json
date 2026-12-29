@@ -1,0 +1,32 @@
+{
+  "received_at": "2026-12-29T18:39:38+00:00",
+  "response": {
+    "content": "{\"findings\":[{\"location\":\"Paragraf tentang interaksi Maria dan Kristus saat penyaliban\",\"severity\":\"minor\",\"source_quote\":\"“Woman, behold thy son!”\",\"suggested_fix\":\"Ganti “Ibu, inilah anakmu!” dengan “Perempuan, inilah anakmu!” agar sapaan dalam kutipan tetap sesuai dengan teks sumber.\",\"translation_quote\":\"“Ibu, inilah anakmu!”\"}],\"findings_complete\":true,\"passed\":true,\"score\":98}",
+    "content_bytes": 401,
+    "content_evidence_truncated": false,
+    "content_sha256": "5c593e00c38113323741f7d30b0d14cb080d58c5552643ce8bfaca635c8fd464",
+    "finish_reason": "stop",
+    "model": "gpt-6-luna",
+    "outcome": "structured_response",
+    "provider_failure": null,
+    "usage": {
+      "completion_tokens": 830,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 709,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 8486,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 7383,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 9316
+    }
+  },
+  "review_attempts": 1,
+  "stage": "review1",
+  "translation_attempts": 1
+}

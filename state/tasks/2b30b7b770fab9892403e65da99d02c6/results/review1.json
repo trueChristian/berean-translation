@@ -1,0 +1,45 @@
+{
+  "provenance": {
+    "model": "gpt-6-luna",
+    "request_id": "22665007-9507-422c-8099-16a11ab95744",
+    "response_id": "chatcmpl-F0WK5LjTE12FZzQNo2eSj9VsbRpbi",
+    "usage": {
+      "completion_tokens": 971,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 777,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 7114,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 6011,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 8085
+    }
+  },
+  "received_at": "2026-12-29T18:39:45+00:00",
+  "result": {
+    "findings": [
+      {
+        "location": "Article, paragraph 4",
+        "severity": "minor",
+        "source_quote": "“Did Warren drift off the road?”",
+        "suggested_fix": "“ওয়ারেন কি রাস্তা থেকে সরে যাচ্ছিল?”",
+        "translation_quote": "“ওয়ারেন কি রাস্তা থেকে গাড়ি সরিয়ে নিয়েছে?”"
+      },
+      {
+        "location": "Article, paragraph 6",
+        "severity": "minor",
+        "source_quote": "“The girl at fault, who is not a Christian, was hysterical.”",
+        "suggested_fix": "“দোষী তরুণীটি খ্রিষ্টান ছিল না; সে আতঙ্কে বিচলিত হয়ে পড়েছিল।”",
+        "translation_quote": "“দোষী তরুণীটি খ্রিষ্টান ছিল না; সে হিস্টিরিয়ায় ভুগছিল।”"
+      }
+    ],
+    "findings_complete": true,
+    "passed": true,
+    "score": 98
+  }
+}

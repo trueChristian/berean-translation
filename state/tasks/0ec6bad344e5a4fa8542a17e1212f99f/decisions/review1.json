@@ -1,0 +1,21 @@
+{
+  "findings": [
+    {
+      "location": "Lyrics, stanza 4, line 1",
+      "severity": "major",
+      "source_quote": "Shall we, then, by sin be humbled?",
+      "suggested_fix": "האם נושפל, אם כן, בידי החטא?",
+      "translation_quote": "האם ניכנע, אם כן, לחטא?"
+    },
+    {
+      "location": "Lyrics, stanza 5, line 3",
+      "severity": "major",
+      "source_quote": "Raised from sin to royal honor,",
+      "suggested_fix": "שאועלה מן החטא לכבוד מלכותי,",
+      "translation_quote": "ארומם מן החטא לכבוד מלכותי,"
+    }
+  ],
+  "outcome": "quality_rejection",
+  "reason": null,
+  "stage": "review1"
+}

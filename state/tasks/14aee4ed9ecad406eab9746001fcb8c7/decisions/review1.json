@@ -1,0 +1,14 @@
+{
+  "findings": [
+    {
+      "location": "Paragraph beginning “I listen in horror...”",
+      "severity": "major",
+      "source_quote": "“young people are encouraged, yea even aided, in their rebellion—by those who claim to be followers of Jesus.”",
+      "suggested_fix": "Replace the clause with: \"ואז אני כורעת על ברכיי בייאוש מוחלט כשצעירים מעודדים, ואף מסייעים להם, למרוד — בידי מי שטוענים שהם חסידיו של ישוע.\"",
+      "translation_quote": "“כשצעירים מעודדים, ואף מסייעים להם, למרוד — בידי מי שטוענים שהם חסידיו של ישוע.”"
+    }
+  ],
+  "outcome": "quality_rejection",
+  "reason": null,
+  "stage": "review1"
+}

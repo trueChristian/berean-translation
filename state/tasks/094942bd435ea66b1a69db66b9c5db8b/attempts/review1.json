@@ -1,0 +1,32 @@
+{
+  "received_at": "2026-12-29T18:39:25+00:00",
+  "response": {
+    "content": "{\"findings\":[{\"location\":\"HTML, second paragraph\",\"severity\":\"minor\",\"source_quote\":\"Our faith is being strengthened as we watch the many different ways that the financial needs are being meet.\",\"suggested_fix\":\"Unser Glaube wird gestärkt, wenn wir sehen, auf welche vielfältige Weise für den finanziellen Bedarf gesorgt wird.\",\"translation_quote\":\"Unser Glaube wird gestärkt, wenn wir sehen, auf vielfältige Weise für den finanziellen Bedarf gesorgt wird.\"}],\"findings_complete\":true,\"passed\":true,\"score\":97}",
+    "content_bytes": 516,
+    "content_evidence_truncated": false,
+    "content_sha256": "cc3251e175113b14c061e90868017a85febc25f6079e8c54ad96ac8110c480fb",
+    "finish_reason": "stop",
+    "model": "gpt-6-luna",
+    "outcome": "structured_response",
+    "provider_failure": null,
+    "usage": {
+      "completion_tokens": 545,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 419,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 3386,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 2283,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 3931
+    }
+  },
+  "review_attempts": 1,
+  "stage": "review1",
+  "translation_attempts": 1
+}

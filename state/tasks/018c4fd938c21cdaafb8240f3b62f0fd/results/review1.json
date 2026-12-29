@@ -1,0 +1,45 @@
+{
+  "provenance": {
+    "model": "gpt-6-luna",
+    "request_id": "ad332f0c-735c-4494-a85b-9c763e470063",
+    "response_id": "chatcmpl-F0WK6Bkrl96gspMwmModAQ8kOrx3F",
+    "usage": {
+      "completion_tokens": 914,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 749,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 9563,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 8460,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 10477
+    }
+  },
+  "received_at": "2026-12-29T18:39:20+00:00",
+  "result": {
+    "findings": [
+      {
+        "location": "First testimony introduction",
+        "severity": "minor",
+        "source_quote": "“He regularly stands alone to obey God’s word”",
+        "suggested_fix": "«Con regularidad se mantiene firme, aunque esté solo, en obedecer la palabra de Dios»",
+        "translation_quote": "«Con regularidad se mantiene solo en obedecer la palabra de Dios»"
+      },
+      {
+        "location": "First testimony, paragraph about burning the idols",
+        "severity": "minor",
+        "source_quote": "“when I went home from Daniel’s house”",
+        "suggested_fix": "«al volver a casa de Daniel»",
+        "translation_quote": "«al volver a casa de la casa de Daniel»"
+      }
+    ],
+    "findings_complete": true,
+    "passed": true,
+    "score": 98
+  }
+}

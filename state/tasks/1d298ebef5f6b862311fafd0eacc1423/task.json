@@ -5,7 +5,6 @@
   "autonomous_recovery": false,
   "base_html_sha256": null,
   "base_metadata_sha256": null,
-  "batch": "504ffc3f21a4472e8e88d1c1df88385d",
   "campaign": "auto-7b6003d0ed86329482c50ebb2647951fb6a770eaa0f8e522466c5afc2e0a1b2e",
   "created_at": "2026-12-04T12:24:36+00:00",
   "events": [
@@ -28,10 +27,39 @@
         },
         "total_tokens": 7638
       }
+    },
+    {
+      "model": "gpt-6-luna",
+      "stage": "review1",
+      "usage": {
+        "completion_tokens": 796,
+        "completion_tokens_details": {
+          "accepted_prediction_tokens": 0,
+          "audio_tokens": 0,
+          "reasoning_tokens": 653,
+          "rejected_prediction_tokens": 0
+        },
+        "prompt_tokens": 7947,
+        "prompt_tokens_details": {
+          "audio_tokens": 0,
+          "cache_write_tokens": 6844,
+          "cached_tokens": 1100
+        },
+        "total_tokens": 8743
+      }
     }
   ],
   "failure_kind": "structured_response",
-  "findings": [],
+  "findings": [
+    {
+      "location": "“Creating things as already aged” paragraph and “煤与《圣经》”段落",
+      "severity": "minor",
+      "source_quote": "“in the 21<sup>st</sup> century”",
+      "suggested_fix": "两处均将“21<sup>st</sup> century”译为“21世纪”，删除英文序数词后缀及其上标标记。",
+      "translation_quote": "“身处21<sup>st</sup>世纪的我们”"
+    }
+  ],
+  "finished_at": "2026-12-29T18:39:38+00:00",
   "id": "1d298ebef5f6b862311fafd0eacc1423",
   "issue_id": "5ba8507d-53a4-5863-9900-c3f62898ad44",
   "language": "cmn",
@@ -120,9 +148,11 @@
     }
   },
   "protected": false,
+  "quality_score": 98,
   "rejection_reason": "Audit the full candidate against the authoritative English and substantiate each finding",
   "review_attempts": 1,
   "review_model": "gpt-6-luna",
+  "review_model_actual": "gpt-6-luna",
   "source_snapshot": "state/sources/7a29dc08d1acc6ceb87056db62e87d522aa46dea061fe18eab51356cfe6a0da7.json",
   "stage": "review1",
   "stage_budget": {
@@ -138,7 +168,7 @@
     "total_reserved_usd": 0.089675,
     "version": 1
   },
-  "status": "in_batch",
+  "status": "complete",
   "translation_attempts": 1,
   "translation_key": "e4fd99180c04ba94cb951b173998aafe175b2b135115de819b95899773992d8b",
   "translation_model_actual": "gpt-6-luna"

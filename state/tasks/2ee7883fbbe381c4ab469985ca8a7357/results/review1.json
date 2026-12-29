@@ -1,0 +1,59 @@
+{
+  "provenance": {
+    "model": "gpt-6-luna",
+    "request_id": "8d571374-90ed-4e6d-afe0-d617c3d8dd52",
+    "response_id": "chatcmpl-F0WK5siMiKAzj5f63Nt4ZIjaLW16d",
+    "usage": {
+      "completion_tokens": 408,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 0,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 4223,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 3120,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 4631
+    }
+  },
+  "received_at": "2026-12-29T18:39:47+00:00",
+  "result": {
+    "findings": [
+      {
+        "location": "Sehemu ya kwanza, aya inayoanza “Nawashukuru sana...”",
+        "severity": "major",
+        "source_quote": "I have grown from reading your publications and hearing your various tape sets.",
+        "suggested_fix": "Nimekua kwa kusoma machapisho yenu na kusikiliza rekodi zenu mbalimbali.",
+        "translation_quote": "Nimekua kwa kusoma machapisho yenu na kusikiliza mikusanyo yenu mbalimbali ya kanda za sauti."
+      },
+      {
+        "location": "Sehemu ya pili, aya inayoanza “Ninataka kutumia fursa hii...”",
+        "severity": "major",
+        "source_quote": "The pages of faith, brokeness, commitment and evangelism have also been such a blessing here.",
+        "suggested_fix": "Kurasa kuhusu imani, kuvunjika moyo, kujitoa na uinjilisti pia zimekuwa baraka kubwa hapa.",
+        "translation_quote": "Kurasa zinazohusu imani, kuvunjika, kujitoa na uinjilisti pia zimekuwa baraka kubwa hapa."
+      },
+      {
+        "location": "Sehemu ya mwisho, aya ya salamu",
+        "severity": "major",
+        "source_quote": "Greetings sent to you from Zimbabwe, Africa and in the name of our soon coming Lord and Savior of this world!",
+        "suggested_fix": "Nawatuma salamu kutoka Zimbabwe, Afrika, katika jina la Bwana na Mwokozi wa ulimwengu huu anayekuja hivi karibuni!",
+        "translation_quote": "Salamu kutoka Zimbabwe, Afrika, katika jina la Bwana na Mwokozi wa ulimwengu wetu, ambaye anakuja hivi karibuni!"
+      },
+      {
+        "location": "Sehemu ya mwisho, aya inayoanza “Kwanza...”",
+        "severity": "major",
+        "source_quote": "May it continue to be a real blessing!",
+        "suggested_fix": "Linaendelea kuwa baraka ya kweli!",
+        "translation_quote": "Lieneelee kuwa baraka ya kweli!"
+      }
+    ],
+    "findings_complete": true,
+    "passed": false,
+    "score": 87
+  }
+}

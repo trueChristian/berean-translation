@@ -1,0 +1,32 @@
+{
+  "received_at": "2026-12-29T18:39:41+00:00",
+  "response": {
+    "content": "{\"findings\":[{\"location\":\"Paragraph 3, quotation from Luke 4:22\",\"severity\":\"major\",\"source_quote\":\"“And all bare him witness, and wondered at the gracious words which proceeded out of his mouth.”\",\"suggested_fix\":\"Vervang het citaat door: “Allen getuigden van Hem en verwonderden zich over de genadige woorden die uit Zijn mond kwamen.”\",\"translation_quote\":\"“Allen betuigden Hem hun instemming en verwonderden zich over de genadige woorden die uit Zijn mond kwamen.”\"},{\"location\":\"Paragraph 7, quotation from Isaiah 50:4\",\"severity\":\"major\",\"source_quote\":\"“The Lord GOD hath given me the tongue of the learned, that I should know how to speak a word in season to him that is weary.”\",\"suggested_fix\":\"Vervang “een tong van discipelen” door “de tong van een leerling” (of “de tong van een onderwezene”), zodat de tekst weergeeft dat de spreker een onderwezen tong heeft gekregen.\",\"translation_quote\":\"“De Heere HEERE heeft Mij een tong van discipelen gegeven, zodat Ik met het vermoeide een woord op de juiste tijd kan spreken.”\"}],\"findings_complete\":true,\"passed\":false,\"score\":91}",
+    "content_bytes": 1119,
+    "content_evidence_truncated": false,
+    "content_sha256": "614ebb2a2e8f0a33568b3d8f01096a43aa554c6eac4134a22a86bad05fae6a99",
+    "finish_reason": "stop",
+    "model": "gpt-6-luna",
+    "outcome": "structured_response",
+    "provider_failure": null,
+    "usage": {
+      "completion_tokens": 851,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 565,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 4083,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 2980,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 4934
+    }
+  },
+  "review_attempts": 1,
+  "stage": "review1",
+  "translation_attempts": 1
+}

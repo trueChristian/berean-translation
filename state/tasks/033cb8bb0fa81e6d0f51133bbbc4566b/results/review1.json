@@ -1,0 +1,52 @@
+{
+  "provenance": {
+    "model": "gpt-6-luna",
+    "request_id": "da24c14b-2018-4dc0-b6e0-3f010a367399",
+    "response_id": "chatcmpl-F0WKMonad9YuqmNLNm5Eoxkf3hzxF",
+    "usage": {
+      "completion_tokens": 578,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 418,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 3535,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 2432,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 4113
+    }
+  },
+  "received_at": "2026-12-29T18:39:21+00:00",
+  "result": {
+    "findings": [
+      {
+        "location": "פסקה 9",
+        "severity": "minor",
+        "source_quote": "After church was over",
+        "suggested_fix": "אחרי שהסתיימה התפילה",
+        "translation_quote": "אחרי שהכנסייה הסתיימה"
+      },
+      {
+        "location": "פסקה 19",
+        "severity": "minor",
+        "source_quote": "a girl who looked just her age",
+        "suggested_fix": "ילדה שנראתה בערך בגילה",
+        "translation_quote": "ילדה שנראתה בדיוק בגילה"
+      },
+      {
+        "location": "title",
+        "severity": "minor",
+        "source_quote": "Being A Friend",
+        "suggested_fix": "להיות חברה",
+        "translation_quote": "להיות חברה טובה"
+      }
+    ],
+    "findings_complete": true,
+    "passed": true,
+    "score": 97
+  }
+}

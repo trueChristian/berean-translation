@@ -1,0 +1,14 @@
+{
+  "findings": [
+    {
+      "location": "8번째 문단",
+      "severity": "major",
+      "source_quote": "He wants to bring us to the end of ourselves.",
+      "suggested_fix": "그분은 우리가 더는 자신의 힘에 의지하지 않게 하시기를 원하십니다.",
+      "translation_quote": "그분은 우리가 자기 자신에게서 완전히 벗어나기를 원하십니다."
+    }
+  ],
+  "outcome": "quality_rejection",
+  "reason": null,
+  "stage": "review1"
+}

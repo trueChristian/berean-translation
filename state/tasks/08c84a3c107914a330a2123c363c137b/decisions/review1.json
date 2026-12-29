@@ -1,0 +1,14 @@
+{
+  "findings": [
+    {
+      "location": "Article paragraph beginning « Le désir de Dieu pour l’assemblée de la Nouvelle Alliance… »",
+      "severity": "major",
+      "source_quote": "“would be convicted and convinced”",
+      "suggested_fix": "Remplacer « soient convaincus et confondus » par « soient convaincus et amenés à reconnaître leur faute » (ou une formulation équivalente qui rend le sens de « convicted » sans le confondre avec « confounded »).",
+      "translation_quote": "« soient convaincus et confondus »"
+    }
+  ],
+  "outcome": "quality_rejection",
+  "reason": null,
+  "stage": "review1"
+}

@@ -1,0 +1,32 @@
+{
+  "received_at": "2026-12-29T18:39:33+00:00",
+  "response": {
+    "content": "{\"findings\":[{\"location\":\"Paragraph beginning “I listen in horror...”\",\"severity\":\"major\",\"source_quote\":\"“young people are encouraged, yea even aided, in their rebellion—by those who claim to be followers of Jesus.”\",\"suggested_fix\":\"Replace the clause with: \\\"ואז אני כורעת על ברכיי בייאוש מוחלט כשצעירים מעודדים, ואף מסייעים להם, למרוד — בידי מי שטוענים שהם חסידיו של ישוע.\\\"\",\"translation_quote\":\"“כשצעירים מעודדים, ואף מסייעים להם, למרוד — בידי מי שטוענים שהם חסידיו של ישוע.”\"}],\"findings_complete\":true,\"passed\":false,\"score\":93}",
+    "content_bytes": 705,
+    "content_evidence_truncated": false,
+    "content_sha256": "af017fa48cad8c5d853eeeb5c7e7795bd8d5e3fa073b94618c2c79439f611aa9",
+    "finish_reason": "stop",
+    "model": "gpt-6-luna",
+    "outcome": "structured_response",
+    "provider_failure": null,
+    "usage": {
+      "completion_tokens": 1137,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 961,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 6459,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 5356,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 7596
+    }
+  },
+  "review_attempts": 1,
+  "stage": "review1",
+  "translation_attempts": 1
+}

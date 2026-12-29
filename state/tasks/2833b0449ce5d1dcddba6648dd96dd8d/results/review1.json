@@ -1,0 +1,45 @@
+{
+  "provenance": {
+    "model": "gpt-6-luna",
+    "request_id": "39e6cd3a-d181-4df1-8c33-400e5e8866af",
+    "response_id": "chatcmpl-F0WLDtZ1y4PlvZFbG6uLn11xpPagq",
+    "usage": {
+      "completion_tokens": 909,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 766,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 2247,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 1144,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 3156
+    }
+  },
+  "received_at": "2026-12-29T18:39:44+00:00",
+  "result": {
+    "findings": [
+      {
+        "location": "HTML, song stanza 3",
+        "severity": "minor",
+        "source_quote": "And bequeathing us His glory,",
+        "suggested_fix": "en liet ons Zijn heerlijkheid na,",
+        "translation_quote": "en omdat Hij ons Zijn heerlijkheid naliet,"
+      },
+      {
+        "location": "HTML, song stanza 6",
+        "severity": "minor",
+        "source_quote": "Round our throne of love complete.",
+        "suggested_fix": "rond onze troon van volkomen liefde.",
+        "translation_quote": "rond onze troon, volkomen in liefde."
+      }
+    ],
+    "findings_complete": true,
+    "passed": true,
+    "score": 97
+  }
+}

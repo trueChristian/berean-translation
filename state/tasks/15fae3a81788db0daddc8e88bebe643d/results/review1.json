@@ -1,0 +1,38 @@
+{
+  "provenance": {
+    "model": "gpt-6-luna",
+    "request_id": "9ceb8fc8-724e-42aa-9e64-f4e3957f7bef",
+    "response_id": "chatcmpl-F0WK790hM8yJzU1hc80xn2eQq9rGf",
+    "usage": {
+      "completion_tokens": 653,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 550,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 3465,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 2362,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 4118
+    }
+  },
+  "received_at": "2026-12-29T18:39:34+00:00",
+  "result": {
+    "findings": [
+      {
+        "location": "Paragraph 11",
+        "severity": "minor",
+        "source_quote": "Angela picked up her Bible and followed Mom out to the van.",
+        "suggested_fix": "Angela het haar Bybel opgetel en Ma na die bussie gevolg.",
+        "translation_quote": "Angela tel haar Bybel op en volg Ma na die bussie."
+      }
+    ],
+    "findings_complete": true,
+    "passed": true,
+    "score": 98
+  }
+}

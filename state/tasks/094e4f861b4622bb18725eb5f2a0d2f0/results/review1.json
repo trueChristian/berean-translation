@@ -1,0 +1,38 @@
+{
+  "provenance": {
+    "model": "gpt-6-luna",
+    "request_id": "005afd76-dbaa-4c8f-84fd-b7ee4f713240",
+    "response_id": "chatcmpl-F0WKSCwL1WXxmnQMtSQgIX00XMmsk",
+    "usage": {
+      "completion_tokens": 922,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 798,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 15035,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 13932,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 15957
+    }
+  },
+  "received_at": "2026-12-29T18:39:26+00:00",
+  "result": {
+    "findings": [
+      {
+        "location": "टेलीविज़न अनुभाग",
+        "severity": "minor",
+        "source_quote": "“well-recommended videos (G or PG rating only)”",
+        "suggested_fix": "“अच्छी सिफ़ारिश वाले वीडियो (केवल G या PG रेटिंग वाले)”",
+        "translation_quote": "“अच्छी सिफ़ारिश वाली फ़िल्मों (केवल G या PG रेटिंग)”"
+      }
+    ],
+    "findings_complete": true,
+    "passed": true,
+    "score": 98
+  }
+}

@@ -1,0 +1,21 @@
+{
+  "findings": [
+    {
+      "location": "Introductory paragraph, publication name",
+      "severity": "major",
+      "source_quote": "“This little section of The Remnant”",
+      "suggested_fix": "Replace «Resten» with «The Remnant» to preserve the publication’s name.",
+      "translation_quote": "“Denne lille spalten i Resten”"
+    },
+    {
+      "location": "The Poor Wise Man, final sentence",
+      "severity": "major",
+      "source_quote": "“when he was lost at sea for fourteen days”",
+      "suggested_fix": "Change «da han var på havet i fjorten dager» to «da han var fortapt på havet i fjorten dager».",
+      "translation_quote": "“da han var på havet i fjorten dager”"
+    }
+  ],
+  "outcome": "quality_rejection",
+  "reason": null,
+  "stage": "review1"
+}

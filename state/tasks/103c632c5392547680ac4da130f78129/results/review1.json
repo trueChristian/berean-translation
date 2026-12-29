@@ -1,0 +1,38 @@
+{
+  "provenance": {
+    "model": "gpt-6-luna",
+    "request_id": "e197d847-a6f2-4b65-a73c-2792b16e986f",
+    "response_id": "chatcmpl-F0WMBnUTozFjAepVuLdv1mOffSvzE",
+    "usage": {
+      "completion_tokens": 531,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 436,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 2268,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 1165,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 2799
+    }
+  },
+  "received_at": "2026-12-29T18:39:31+00:00",
+  "result": {
+    "findings": [
+      {
+        "location": "HTML, lyric stanza beginning “All this life is blissful sunshine”",
+        "severity": "minor",
+        "source_quote": "All this life is blissful sunshine,",
+        "suggested_fix": "Tutta questa vita è un sole radioso,",
+        "translation_quote": "Tutta questa vita è un sole beato,"
+      }
+    ],
+    "findings_complete": true,
+    "passed": true,
+    "score": 98
+  }
+}

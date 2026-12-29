@@ -1,0 +1,21 @@
+{
+  "findings": [
+    {
+      "location": "Proverbs 31:19, verse quotation",
+      "severity": "major",
+      "source_quote": "She layeth her hands to the spindle, and her hands hold the distaff.",
+      "suggested_fix": "Vertaal de voorwerpen overeenkomstig de bron: “Zij legt haar handen aan het spinnewiel en haar handen houden de spinrok vast.”",
+      "translation_quote": "Zij steekt haar handen uit naar het spinnewiel en haar handen houden de spil vast."
+    },
+    {
+      "location": "Proverbs 31:22, verse quotation",
+      "severity": "major",
+      "source_quote": "her clothing is silk and purple.",
+      "suggested_fix": "Vervang “fijn linnen” door “zijde”, bijvoorbeeld: “haar kleding is van zijde en purper.”",
+      "translation_quote": "haar kleding is van fijn linnen en purper."
+    }
+  ],
+  "outcome": "quality_rejection",
+  "reason": null,
+  "stage": "review1"
+}

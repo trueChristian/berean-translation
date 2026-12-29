@@ -1,0 +1,32 @@
+{
+  "received_at": "2026-12-29T18:39:38+00:00",
+  "response": {
+    "content": "{\"findings\":[{\"location\":\"“Creating things as already aged” paragraph and “煤与《圣经》”段落\",\"severity\":\"minor\",\"source_quote\":\"“in the 21<sup>st</sup> century”\",\"suggested_fix\":\"两处均将“21<sup>st</sup> century”译为“21世纪”，删除英文序数词后缀及其上标标记。\",\"translation_quote\":\"“身处21<sup>st</sup>世纪的我们”\"}],\"findings_complete\":true,\"passed\":true,\"score\":98}",
+    "content_bytes": 431,
+    "content_evidence_truncated": false,
+    "content_sha256": "8b79d83a5ef8b4b39d57ea5da3a4fcb09a03ab1d861e9191c71481a58d494577",
+    "finish_reason": "stop",
+    "model": "gpt-6-luna",
+    "outcome": "structured_response",
+    "provider_failure": null,
+    "usage": {
+      "completion_tokens": 796,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 653,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 7947,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 6844,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 8743
+    }
+  },
+  "review_attempts": 1,
+  "stage": "review1",
+  "translation_attempts": 1
+}

@@ -1,0 +1,14 @@
+{
+  "findings": [
+    {
+      "location": "HTML, elenco puntato, paragrafo che inizia «Chiedi l'aiuto»",
+      "severity": "minor",
+      "source_quote": "“it provides daily accountability to help you maintain consistent victory”",
+      "suggested_fix": "Sostituisci «offre una rendicontazione quotidiana» con «offre un sostegno quotidiano nel rendere conto delle tue scelte»",
+      "translation_quote": "«offre una rendicontazione quotidiana che ti aiuta a mantenere una vittoria costante»"
+    }
+  ],
+  "outcome": "quality_pass",
+  "reason": null,
+  "stage": "review1"
+}

@@ -1,0 +1,32 @@
+{
+  "received_at": "2026-12-29T18:39:36+00:00",
+  "response": {
+    "content": "{\"findings\":[{\"location\":\"Texas letter, paragraph 1 (two occurrences)\",\"severity\":\"major\",\"source_quote\":\"“God is here on Death Row in Texas”; “I have been on Death Row for five years now.”\",\"suggested_fix\":\"Replace both instances of “মৃত্যুদণ্ডের অপেক্ষাকক্ষে” with wording that identifies the prison unit for condemned inmates, such as “মৃত্যুদণ্ডপ্রাপ্ত বন্দিদের সেলে”.\",\"translation_quote\":\"“টেক্সাসের মৃত্যুদণ্ডের অপেক্ষাকক্ষে ঈশ্বর আমার সঙ্গে আছেন”; “পাঁচ বছর ধরে আমি মৃত্যুদণ্ডের অপেক্ষাকক্ষে আছি।”\"}],\"findings_complete\":true,\"passed\":false,\"score\":93}",
+    "content_bytes": 874,
+    "content_evidence_truncated": false,
+    "content_sha256": "bdb9a707be7303f3a797383ce3fda7a127db54ea391d7377166b6b10869f80f3",
+    "finish_reason": "stop",
+    "model": "gpt-6-luna",
+    "outcome": "structured_response",
+    "provider_failure": null,
+    "usage": {
+      "completion_tokens": 792,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 624,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 4680,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 3577,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 5472
+    }
+  },
+  "review_attempts": 1,
+  "stage": "review1",
+  "translation_attempts": 1
+}

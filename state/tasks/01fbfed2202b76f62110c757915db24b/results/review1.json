@@ -1,0 +1,38 @@
+{
+  "provenance": {
+    "model": "gpt-6-luna",
+    "request_id": "0929bcef-1240-404f-ba7b-0e907da34fe0",
+    "response_id": "chatcmpl-F0WK41UaBAgavrxtrfrnLlL89KM5g",
+    "usage": {
+      "completion_tokens": 537,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 440,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 3397,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 2294,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 3934
+    }
+  },
+  "received_at": "2026-12-29T18:39:20+00:00",
+  "result": {
+    "findings": [
+      {
+        "location": "Parágrafo 3",
+        "severity": "minor",
+        "source_quote": "He is God’s perfect example of a Spirit-filled life.",
+        "suggested_fix": "Ele é o exemplo perfeito de uma vida cheia do Espírito, dado por Deus.",
+        "translation_quote": "Ele é o exemplo perfeito de Deus de uma vida cheia do Espírito."
+      }
+    ],
+    "findings_complete": true,
+    "passed": true,
+    "score": 98
+  }
+}

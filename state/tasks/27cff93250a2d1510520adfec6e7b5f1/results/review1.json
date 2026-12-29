@@ -1,0 +1,38 @@
+{
+  "provenance": {
+    "model": "gpt-6-luna",
+    "request_id": "c6a8f47b-bb38-4e6f-a403-a55fa70e81ef",
+    "response_id": "chatcmpl-F0WKd1QeXH22ui5lWxS87iMuklAG5",
+    "usage": {
+      "completion_tokens": 982,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 805,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 12074,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 10971,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 13056
+    }
+  },
+  "received_at": "2026-12-29T18:39:43+00:00",
+  "result": {
+    "findings": [
+      {
+        "location": "全文：第4段；“Should Doctors be trusted without question?”标题及首段；“Can Herbs be evil?”第11、12、15、16、18项",
+        "severity": "major",
+        "source_quote": "“conventional medicine”; “conventional doctor”; “conventional drugs”",
+        "suggested_fix": "将这些语境中的“传统医学／传统医生／传统药物”改为“常规医学／常规医生／常规药物”（或依句意用“现代常规医疗”），以区别于草药疗法和传统疗法。",
+        "translation_quote": "“传统医学”“传统医生”“传统药物”"
+      }
+    ],
+    "findings_complete": true,
+    "passed": false,
+    "score": 89
+  }
+}

@@ -1,0 +1,21 @@
+{
+  "findings": [
+    {
+      "location": "HTML, paragraph beginning «Recuérdate»",
+      "severity": "minor",
+      "source_quote": "Remind yourself when tempted of the true consequences of your sin",
+      "suggested_fix": "Change «Recuérdate, cuando sientas la tentación, las verdaderas consecuencias...» to «Recuerda, cuando sientas la tentación, las verdaderas consecuencias...»",
+      "translation_quote": "Recuérdate, cuando sientas la tentación, las verdaderas consecuencias de tu pecado"
+    },
+    {
+      "location": "HTML, same paragraph",
+      "severity": "minor",
+      "source_quote": "what it really does to you, your children, your family, and your testimony",
+      "suggested_fix": "Replace «lo que realmente les hace a ti, a tus hijos, a tu familia y a tu testimonio» with «el efecto que realmente tiene en ti, en tus hijos, en tu familia y en tu testimonio»",
+      "translation_quote": "lo que realmente les hace a ti, a tus hijos, a tu familia y a tu testimonio"
+    }
+  ],
+  "outcome": "quality_pass",
+  "reason": null,
+  "stage": "review1"
+}

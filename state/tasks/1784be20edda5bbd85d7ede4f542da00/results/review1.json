@@ -1,0 +1,38 @@
+{
+  "provenance": {
+    "model": "gpt-6-luna",
+    "request_id": "0ab6c8a9-192b-47fe-9c66-71bde5d37e22",
+    "response_id": "chatcmpl-F0WKPz3VPVQpLvmF4xKkcPWvV30kv",
+    "usage": {
+      "completion_tokens": 1050,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 828,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 9982,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 8879,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 11032
+    }
+  },
+  "received_at": "2026-12-29T18:39:35+00:00",
+  "result": {
+    "findings": [
+      {
+        "location": "HTML, closing paragraph beginning « Eh bien, chers amis »",
+        "severity": "major",
+        "source_quote": "“The living proof that these and many others are to God’s transforming power in Konkomba lives has been a real source of motivation and energy…”",
+        "suggested_fix": "Remplacer « La preuve vivante que ces hommes, et beaucoup d’autres, sont soumis à la puissance transformatrice de Dieu dans la vie des Konkombas » par « Le témoignage vivant que ces hommes, ainsi que beaucoup d’autres, rendent de la puissance transformatrice de Dieu dans la vie des Konkombas » pour restituer l’idée qu’ils attestent cette puissance.",
+        "translation_quote": "« La preuve vivante que ces hommes, et beaucoup d’autres, sont soumis à la puissance transformatrice de Dieu dans la vie des Konkombas nous a réellement motivés et redonné de l’énergie… »"
+      }
+    ],
+    "findings_complete": true,
+    "passed": false,
+    "score": 94
+  }
+}

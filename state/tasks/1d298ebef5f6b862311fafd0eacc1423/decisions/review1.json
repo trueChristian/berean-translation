@@ -1,0 +1,14 @@
+{
+  "findings": [
+    {
+      "location": "“Creating things as already aged” paragraph and “煤与《圣经》”段落",
+      "severity": "minor",
+      "source_quote": "“in the 21<sup>st</sup> century”",
+      "suggested_fix": "两处均将“21<sup>st</sup> century”译为“21世纪”，删除英文序数词后缀及其上标标记。",
+      "translation_quote": "“身处21<sup>st</sup>世纪的我们”"
+    }
+  ],
+  "outcome": "quality_pass",
+  "reason": null,
+  "stage": "review1"
+}

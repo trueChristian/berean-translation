@@ -5,7 +5,6 @@
   "autonomous_recovery": false,
   "base_html_sha256": null,
   "base_metadata_sha256": null,
-  "batch": "504ffc3f21a4472e8e88d1c1df88385d",
   "campaign": "auto-7b6003d0ed86329482c50ebb2647951fb6a770eaa0f8e522466c5afc2e0a1b2e",
   "created_at": "2026-12-04T12:24:36+00:00",
   "events": [
@@ -28,10 +27,38 @@
         },
         "total_tokens": 5942
       }
+    },
+    {
+      "model": "gpt-6-luna",
+      "stage": "review1",
+      "usage": {
+        "completion_tokens": 696,
+        "completion_tokens_details": {
+          "accepted_prediction_tokens": 0,
+          "audio_tokens": 0,
+          "reasoning_tokens": 512,
+          "rejected_prediction_tokens": 0
+        },
+        "prompt_tokens": 6296,
+        "prompt_tokens_details": {
+          "audio_tokens": 0,
+          "cache_write_tokens": 5193,
+          "cached_tokens": 1100
+        },
+        "total_tokens": 6992
+      }
     }
   ],
   "failure_kind": "structured_response",
-  "findings": [],
+  "findings": [
+    {
+      "location": "Kutipan Wahyu 5:9–10",
+      "severity": "major",
+      "source_quote": "“hast redeemed us to God by thy blood” and “And hast made us unto our God kings and priests”",
+      "suggested_fix": "Ubah “membeli mereka bagi Allah” menjadi “membeli kami bagi Allah” dan “menjadikan mereka raja-raja dan imam-imam” menjadi “menjadikan kami raja-raja dan imam-imam” agar kata ganti orang pertama dalam kutipan tetap terjaga.",
+      "translation_quote": "“dengan darah-Mu Engkau telah membeli mereka bagi Allah” dan “Engkau telah menjadikan mereka raja-raja dan imam-imam bagi Allah kita”"
+    }
+  ],
   "id": "1ccbb42c36047059bb3e6820c70a47a3",
   "issue_id": "5ba8507d-53a4-5863-9900-c3f62898ad44",
   "language": "ind",
@@ -120,11 +147,13 @@
     }
   },
   "protected": false,
+  "quality_score": 93,
   "rejection_reason": "Audit the full candidate against the authoritative English and substantiate each finding",
   "review_attempts": 1,
   "review_model": "gpt-6-luna",
+  "review_model_actual": "gpt-6-luna",
   "source_snapshot": "state/sources/791619ecee0ec9cf389322f5989ab5ac0958f4177d1b25579e547e9f67eecdb4.json",
-  "stage": "review1",
+  "stage": "correct",
   "stage_budget": {
     "initial_stage": "translate",
     "max_candidate_bytes": 120000,
@@ -138,7 +167,7 @@
     "total_reserved_usd": 0.08851,
     "version": 1
   },
-  "status": "in_batch",
+  "status": "queued",
   "translation_attempts": 1,
   "translation_key": "c7b545fcc54609c400a937134e5ebd205abf6280713ab5c95eee2b13f6ba07d4",
   "translation_model_actual": "gpt-6-luna"

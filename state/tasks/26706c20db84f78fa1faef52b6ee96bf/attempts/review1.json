@@ -1,0 +1,32 @@
+{
+  "received_at": "2026-12-29T18:39:42+00:00",
+  "response": {
+    "content": "{\"findings\":[{\"location\":\"HTML, first list item\",\"severity\":\"minor\",\"source_quote\":\"A meaningful lesson in family devotions that you can pass on to other fathers.\",\"suggested_fix\":\"לקח משמעותי ממפגש של תפילה ולימוד משפחתי שתוכלו להעביר לאבות אחרים.\",\"translation_quote\":\"לקח משמעותי מהתמסרות משפחתית שתוכלו להעביר לאבות אחרים.\"}],\"findings_complete\":true,\"passed\":true,\"score\":98}",
+    "content_bytes": 483,
+    "content_evidence_truncated": false,
+    "content_sha256": "107b7bd2e75340a30c74487a03941d5e61474c4d81303758c18b020b0b473503",
+    "finish_reason": "stop",
+    "model": "gpt-6-luna",
+    "outcome": "structured_response",
+    "provider_failure": null,
+    "usage": {
+      "completion_tokens": 881,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 758,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 4404,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 3301,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 5285
+    }
+  },
+  "review_attempts": 1,
+  "stage": "review1",
+  "translation_attempts": 1
+}

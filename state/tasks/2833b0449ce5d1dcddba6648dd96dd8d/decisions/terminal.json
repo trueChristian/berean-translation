@@ -1,0 +1,21 @@
+{
+  "findings": [
+    {
+      "location": "HTML, song stanza 3",
+      "severity": "minor",
+      "source_quote": "And bequeathing us His glory,",
+      "suggested_fix": "en liet ons Zijn heerlijkheid na,",
+      "translation_quote": "en omdat Hij ons Zijn heerlijkheid naliet,"
+    },
+    {
+      "location": "HTML, song stanza 6",
+      "severity": "minor",
+      "source_quote": "Round our throne of love complete.",
+      "suggested_fix": "rond onze troon van volkomen liefde.",
+      "translation_quote": "rond onze troon, volkomen in liefde."
+    }
+  ],
+  "outcome": "complete",
+  "reason": null,
+  "stage": "terminal"
+}

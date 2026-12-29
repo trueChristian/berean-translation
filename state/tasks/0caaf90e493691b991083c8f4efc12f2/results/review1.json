@@ -1,0 +1,38 @@
+{
+  "provenance": {
+    "model": "gpt-6-luna",
+    "request_id": "8bb07598-0d20-4e21-b797-e5591b1450d9",
+    "response_id": "chatcmpl-F0WKmPFyMtEDSJS874nQOtkP6DVmZ",
+    "usage": {
+      "completion_tokens": 1047,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 804,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 8172,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 7069,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 9219
+    }
+  },
+  "received_at": "2026-12-29T18:39:28+00:00",
+  "result": {
+    "findings": [
+      {
+        "location": "Article Scripture references (throughout; e.g. paragraphs 2, 4–6, 8–9, 14, and the final blockquote)",
+        "severity": "minor",
+        "source_quote": "Examples: “Ge. 1:26-27,” “Ro. 8:31,” “Co. 1:18,” and “Lu. 11:9-10,13.”",
+        "suggested_fix": "Use conventional Italian Bible-book abbreviations consistently: for example, “Gn. 1:26-27,” “Rm. 8:31,” “Col. 1:18,” and “Lc. 11:9-10,13.” Apply the appropriate Italian forms to the other references as well, preserving all chapter and verse numbers.",
+        "translation_quote": "Examples: “Ge. 1:26-27,” “Ro. 8:31,” “Co. 1:18,” and “Lu. 11:9-10,13.”"
+      }
+    ],
+    "findings_complete": true,
+    "passed": true,
+    "score": 98
+  }
+}

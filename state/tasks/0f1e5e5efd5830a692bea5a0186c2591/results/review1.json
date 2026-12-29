@@ -1,0 +1,38 @@
+{
+  "provenance": {
+    "model": "gpt-6-luna",
+    "request_id": "cdbf553c-5149-4dd0-976f-cbae2edd7438",
+    "response_id": "chatcmpl-F0WK4rpIR7irayPwP9gm6CBRCT3Eg",
+    "usage": {
+      "completion_tokens": 621,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 512,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 2743,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 1640,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 3364
+    }
+  },
+  "received_at": "2026-12-29T18:39:30+00:00",
+  "result": {
+    "findings": [
+      {
+        "location": "Poema, linha “Swings for the children, a glider for me”",
+        "severity": "minor",
+        "source_quote": "“a glider for me”",
+        "suggested_fix": "Considere «um banco de balanço para mim» para distinguir o glider de uma cadeira de balanço comum.",
+        "translation_quote": "“uma cadeira de balanço para mim”"
+      }
+    ],
+    "findings_complete": true,
+    "passed": true,
+    "score": 98
+  }
+}

@@ -1,0 +1,14 @@
+{
+  "findings": [
+    {
+      "location": "Footnote 2",
+      "severity": "major",
+      "source_quote": "“Electromagnetic radiation are pulses of ‘magnetic waves’ that travel through the air.”",
+      "suggested_fix": "Retain the source’s reference to frequencies rather than changing it to wavelengths: “... die in feite zeer korte frequenties van elektromagnetische golven zijn.”",
+      "translation_quote": "“... die zijn in feite zeer korte golflengten van elektromagnetische golven.”"
+    }
+  ],
+  "outcome": "quality_rejection",
+  "reason": null,
+  "stage": "review1"
+}

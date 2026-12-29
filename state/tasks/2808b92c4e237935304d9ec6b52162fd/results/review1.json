@@ -1,0 +1,45 @@
+{
+  "provenance": {
+    "model": "gpt-6-luna",
+    "request_id": "2bef159a-d65a-46e6-be71-b1466fb5d1aa",
+    "response_id": "chatcmpl-F0WKxHQ4dRAudAIQas0hHprHvCPko",
+    "usage": {
+      "completion_tokens": 936,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 743,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 6413,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 5310,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 7349
+    }
+  },
+  "received_at": "2026-12-29T18:39:44+00:00",
+  "result": {
+    "findings": [
+      {
+        "location": "HTML, paragraph 4",
+        "severity": "major",
+        "source_quote": "“he should lay down his own loves, his pleasure”",
+        "suggested_fix": "Replace „seine eigenen Lieben“ with „seine eigenen Neigungen“ (or „seine eigenen Liebhabereien“), preserving the distinction from „seine Vergnügungen“.",
+        "translation_quote": "„soll er seine eigenen Lieben, seine Vergnügungen“"
+      },
+      {
+        "location": "HTML, paragraph 6",
+        "severity": "minor",
+        "source_quote": "“easy to be entreated”",
+        "suggested_fix": "Replace „leicht zu bewegen“ with „zugänglich“ or „leicht zu bitten“ to express being receptive to entreaties.",
+        "translation_quote": "„leicht zu bewegen“"
+      }
+    ],
+    "findings_complete": true,
+    "passed": false,
+    "score": 94
+  }
+}

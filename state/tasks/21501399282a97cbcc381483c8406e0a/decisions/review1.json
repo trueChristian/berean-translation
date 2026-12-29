@@ -1,0 +1,28 @@
+{
+  "findings": [
+    {
+      "location": "Citatet från 2 Timotheosbrevet 2:19",
+      "severity": "major",
+      "source_quote": "“Let every one that nameth the name of Christ depart from iniquity.”",
+      "suggested_fix": "Ändra till: ”Var och en som nämner Kristi namn skall hålla sig borta från orättfärdighet.”",
+      "translation_quote": "”Var och en som nämner Herrens namn skall hålla sig borta från orättfärdighet.”"
+    },
+    {
+      "location": "Avsnittet ”Att mäta NPK och spårmineraler i kyrkan”, första stycket",
+      "severity": "minor",
+      "source_quote": "“the organic church has FHC (faith, hope, and love)”",
+      "suggested_fix": "Använd en svensk förkortning som stämmer med orden i parentesen, till exempel ”THK (tro, hopp och kärlek)”, och använd den konsekvent där FHC återkommer.",
+      "translation_quote": "”den ekologiska kyrkan FHO (tro, hopp och kärlek)”"
+    },
+    {
+      "location": "Avsnittet ”Den levande jorden som kallas nåd”, stycket om Jesu fråga",
+      "severity": "minor",
+      "source_quote": "“What thank have ye?”",
+      "suggested_fix": "Ändra till idiomatisk svenska, exempelvis: ”Vad har ni för tack?”",
+      "translation_quote": "”Vilken tack har ni?”"
+    }
+  ],
+  "outcome": "quality_rejection",
+  "reason": null,
+  "stage": "review1"
+}

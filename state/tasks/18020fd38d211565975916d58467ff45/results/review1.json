@@ -1,0 +1,38 @@
+{
+  "provenance": {
+    "model": "gpt-6-luna",
+    "request_id": "76f0603a-66ec-4a87-804f-53376bac9219",
+    "response_id": "chatcmpl-F0WLWJIJjCdgWFk4FUJM5xWU6UNAD",
+    "usage": {
+      "completion_tokens": 550,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 424,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 6216,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 5113,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 6766
+    }
+  },
+  "received_at": "2026-12-29T18:39:35+00:00",
+  "result": {
+    "findings": [
+      {
+        "location": "HTML, paragraph 3, quotation of Isaiah 41:10",
+        "severity": "major",
+        "source_quote": "“I will uphold thee with the right hand of my righteousness”",
+        "suggested_fix": "Replace “com a minha destra fiel” with “com a destra da minha justiça” to preserve the source’s meaning.",
+        "translation_quote": "“eu te fortaleço, e te ajudo, e te sustento com a minha destra fiel”"
+      }
+    ],
+    "findings_complete": true,
+    "passed": false,
+    "score": 94
+  }
+}

@@ -1,0 +1,14 @@
+{
+  "findings": [
+    {
+      "location": "Revelation quotation, Revelation 5:9–10",
+      "severity": "major",
+      "source_quote": "“hast redeemed us to God by thy blood out of every kindred, and tongue, and people, and nation; And hast made us unto our God kings and priests”",
+      "suggested_fix": "Change «εξαγόρασες για τον Θεό ανθρώπους από κάθε φυλή, γλώσσα, λαό και έθνος, και τους έκανες» to «μας εξαγόρασες για τον Θεό με το αίμα σου, από κάθε φυλή, γλώσσα, λαό και έθνος, και μας έκανες».",
+      "translation_quote": "«με το αίμα σου εξαγόρασες για τον Θεό ανθρώπους από κάθε φυλή, γλώσσα, λαό και έθνος, και τους έκανες βασιλιάδες και ιερείς για τον Θεό μας»"
+    }
+  ],
+  "outcome": "quality_rejection",
+  "reason": null,
+  "stage": "review1"
+}

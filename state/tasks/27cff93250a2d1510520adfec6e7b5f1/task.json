@@ -5,7 +5,6 @@
   "autonomous_recovery": false,
   "base_html_sha256": null,
   "base_metadata_sha256": null,
-  "batch": "504ffc3f21a4472e8e88d1c1df88385d",
   "campaign": "auto-7b6003d0ed86329482c50ebb2647951fb6a770eaa0f8e522466c5afc2e0a1b2e",
   "created_at": "2026-12-04T12:24:36+00:00",
   "events": [
@@ -28,10 +27,38 @@
         },
         "total_tokens": 11721
       }
+    },
+    {
+      "model": "gpt-6-luna",
+      "stage": "review1",
+      "usage": {
+        "completion_tokens": 982,
+        "completion_tokens_details": {
+          "accepted_prediction_tokens": 0,
+          "audio_tokens": 0,
+          "reasoning_tokens": 805,
+          "rejected_prediction_tokens": 0
+        },
+        "prompt_tokens": 12074,
+        "prompt_tokens_details": {
+          "audio_tokens": 0,
+          "cache_write_tokens": 10971,
+          "cached_tokens": 1100
+        },
+        "total_tokens": 13056
+      }
     }
   ],
   "failure_kind": "structured_response",
-  "findings": [],
+  "findings": [
+    {
+      "location": "全文：第4段；“Should Doctors be trusted without question?”标题及首段；“Can Herbs be evil?”第11、12、15、16、18项",
+      "severity": "major",
+      "source_quote": "“conventional medicine”; “conventional doctor”; “conventional drugs”",
+      "suggested_fix": "将这些语境中的“传统医学／传统医生／传统药物”改为“常规医学／常规医生／常规药物”（或依句意用“现代常规医疗”），以区别于草药疗法和传统疗法。",
+      "translation_quote": "“传统医学”“传统医生”“传统药物”"
+    }
+  ],
   "id": "27cff93250a2d1510520adfec6e7b5f1",
   "issue_id": "5b37aca8-4c81-5079-80f9-33af1c139beb",
   "language": "cmn",
@@ -120,11 +147,13 @@
     }
   },
   "protected": false,
+  "quality_score": 89,
   "rejection_reason": "Audit the full candidate against the authoritative English and substantiate each finding",
   "review_attempts": 1,
   "review_model": "gpt-6-luna",
+  "review_model_actual": "gpt-6-luna",
   "source_snapshot": "state/sources/b54d3f628425a698fbfa0b812484a38c8a37f481679c27d3c38a3c9279f9b63e.json",
-  "stage": "review1",
+  "stage": "correct",
   "stage_budget": {
     "initial_stage": "translate",
     "max_candidate_bytes": 120000,
@@ -138,7 +167,7 @@
     "total_reserved_usd": 0.129087,
     "version": 1
   },
-  "status": "in_batch",
+  "status": "queued",
   "translation_attempts": 1,
   "translation_key": "f9ce01e9481ef7fd15de40f092892d57626f0060453fa06f0ddfa2a9c90bc75b",
   "translation_model_actual": "gpt-6-luna"

@@ -1,0 +1,14 @@
+{
+  "findings": [
+    {
+      "location": "Grace section, paragraph beginning “When Jesus was preaching the Sermon on the Mount”",
+      "severity": "major",
+      "source_quote": "“What thank have ye?” ... “what grace have ye?” ... the Greek word charis, translated “thank” in the above verses.",
+      "suggested_fix": "Replace the first quoted question with wording that conveys “what thanks/credit do you get?” rather than “what reward do you get?” so the following explanation linking “thank” to grace remains coherent; for example: ”تمہیں کیا شکر/اعتبار ملتا ہے؟“",
+      "translation_quote": "”تمہیں کیا اجر ملتا ہے؟“ ... ”تمہیں کیا فضل ملتا ہے؟“ ... جس کا ترجمہ اوپر کی آیات میں ”شکر“ کیا گیا ہے۔"
+    }
+  ],
+  "outcome": "quality_rejection",
+  "reason": null,
+  "stage": "review1"
+}

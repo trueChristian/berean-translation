@@ -1,0 +1,14 @@
+{
+  "findings": [
+    {
+      "location": "Article paragraph beginning “He was here to work”",
+      "severity": "minor",
+      "source_quote": "“go to the barn, clean staffs”",
+      "suggested_fix": "“skuur toe gaan en die stalle skoonmaak” (if “staffs” is a typo for “stalls” in the source).",
+      "translation_quote": "“skuur toe gaan, gereedskap skoonmaak”"
+    }
+  ],
+  "outcome": "quality_pass",
+  "reason": null,
+  "stage": "review1"
+}

@@ -1,0 +1,32 @@
+{
+  "received_at": "2026-12-29T18:39:43+00:00",
+  "response": {
+    "content": "{\"findings\":[{\"location\":\"Paragraph 6\",\"severity\":\"major\",\"source_quote\":\"because his confidence is in his flesh rather than in God and the wisdom of His Word\",\"suggested_fix\":\"چونکہ اس کا اعتماد خدا اور اُس کے کلام کی حکمت کے بجائے اپنی نفسانی فطرت پر ہوتا ہے\",\"translation_quote\":\"کیونکہ اس کا اعتماد خدا اور اُس کے کلام کی حکمت کے بجائے اپنی جسمانی قوت پر ہوتا ہے\"},{\"location\":\"Paragraph 9\",\"severity\":\"minor\",\"source_quote\":\"a body for God to dwell in and manifest His will to a fallen humanity\",\"suggested_fix\":\"ایک بدن بناتے ہیں جس میں خدا سکونت کرتا اور گناہ میں گرے ہوئے انسانوں پر اپنی مرضی ظاہر کرتا ہے\",\"translation_quote\":\"ایک بدن بناتے ہیں جس میں خدا سکونت کرتا اور گمراہ انسانیت پر اپنی مرضی ظاہر کرتا ہے\"}],\"findings_complete\":true,\"passed\":false,\"score\":92}",
+    "content_bytes": 1045,
+    "content_evidence_truncated": false,
+    "content_sha256": "f4e36b9c27c8066d6bc6935a2c6508fe757b4d1f348ba47d689f37070bb3c223",
+    "finish_reason": "stop",
+    "model": "gpt-6-luna",
+    "outcome": "structured_response",
+    "provider_failure": null,
+    "usage": {
+      "completion_tokens": 832,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 610,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 3688,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 2585,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 4520
+    }
+  },
+  "review_attempts": 1,
+  "stage": "review1",
+  "translation_attempts": 1
+}

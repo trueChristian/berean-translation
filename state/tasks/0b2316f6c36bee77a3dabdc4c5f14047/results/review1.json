@@ -1,0 +1,45 @@
+{
+  "provenance": {
+    "model": "gpt-6-luna",
+    "request_id": "8b4ee333-49b4-4307-922a-719efd101469",
+    "response_id": "chatcmpl-F0WKFpp5iiqFW8mwKuVygS8vbTC6e",
+    "usage": {
+      "completion_tokens": 827,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 605,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 5265,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 4162,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 6092
+    }
+  },
+  "received_at": "2026-12-29T18:39:27+00:00",
+  "result": {
+    "findings": [
+      {
+        "location": "Paragraph 3",
+        "severity": "major",
+        "source_quote": "My brother just younger than I went along also",
+        "suggested_fix": "Replace “مجھ سے ایک سال چھوٹا میرا بھائی” with “مجھ سے چھوٹا میرا بھائی” to avoid adding an age difference not stated in the source.",
+        "translation_quote": "مجھ سے ایک سال چھوٹا میرا بھائی بھی ساتھ گیا"
+      },
+      {
+        "location": "Paragraph 13",
+        "severity": "major",
+        "source_quote": "my uncle came to our house to dowse for water",
+        "suggested_fix": "Replace “پانی کی تلاش کے لیے غوطہ لگانے” with “پانی کا سراغ لگانے” or “پانی ڈھونڈنے کے لیے ڈوزنگ کرنے” to convey dowsing rather than diving.",
+        "translation_quote": "میرے چچا ہمارے گھر پانی کی تلاش کے لیے غوطہ لگانے آئے تھے"
+      }
+    ],
+    "findings_complete": true,
+    "passed": false,
+    "score": 89
+  }
+}

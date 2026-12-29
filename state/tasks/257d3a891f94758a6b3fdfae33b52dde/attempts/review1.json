@@ -1,0 +1,32 @@
+{
+  "received_at": "2026-12-29T18:39:42+00:00",
+  "response": {
+    "content": "{\"findings\":[{\"location\":\"HTML blockquote, sentence 2\",\"severity\":\"major\",\"source_quote\":\"The beauty of God’s peace shines out of an ordered life.\",\"suggested_fix\":\"Красота Божьего покоя сияет в упорядоченной жизни.\",\"translation_quote\":\"Красота Божьего мира сияет в упорядоченной жизни.\"},{\"location\":\"Paragraph beginning «Я выросла в семье…», sentence 8\",\"severity\":\"minor\",\"source_quote\":\"By the time my six sisters and I got married and started homes of our own\",\"suggested_fix\":\"К тому времени, когда мы с шестью моими сёстрами вышли замуж и устроили собственные дома\",\"translation_quote\":\"К тому времени, когда мы с шестью моими сёстрами вышли замуж и обзавелись собственными домами\"}],\"findings_complete\":true,\"passed\":false,\"score\":93}",
+    "content_bytes": 999,
+    "content_evidence_truncated": false,
+    "content_sha256": "54b5e33ead696f9000eaafc35992f4cc1c9f542de34444022e2014b0309a7393",
+    "finish_reason": "stop",
+    "model": "gpt-6-luna",
+    "outcome": "structured_response",
+    "provider_failure": null,
+    "usage": {
+      "completion_tokens": 1064,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 854,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 6957,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 5854,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 8021
+    }
+  },
+  "review_attempts": 1,
+  "stage": "review1",
+  "translation_attempts": 1
+}

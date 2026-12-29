@@ -1,0 +1,28 @@
+{
+  "findings": [
+    {
+      "location": "Paragraph 4, birthplace",
+      "severity": "major",
+      "source_quote": "“in southeast Putnam County, New York City”",
+      "suggested_fix": "Ripristinare il luogo riportato nella fonte: «nella parte sudorientale della contea di Putnam, a New York City»; non sostituire «New York City» con «nello Stato di New York».",
+      "translation_quote": "“nella parte sudorientale della contea di Putnam, nello Stato di New York”"
+    },
+    {
+      "location": "Poem, final two lines",
+      "severity": "major",
+      "source_quote": "“So weep or sigh because I'm blind, / I cannot, nor I won't.”",
+      "suggested_fix": "Rendere la frase come un invito rivolto agli altri a non piangere né sospirare per la sua cecità, mantenendo la sua affermazione che non può e non vuole farlo; per esempio: «Perciò non piangete né sospirate perché sono cieca: / non posso, e non voglio».",
+      "translation_quote": "“Perciò non piango né sospiro perché sono cieca: / non posso, e non voglio.”"
+    },
+    {
+      "location": "Didascalia dell’immagine, crediti",
+      "severity": "major",
+      "source_quote": "“Words: Fanny J. Crosby, 1873 / Lyrics: Phoebe P. Knapp, 1873”",
+      "suggested_fix": "Conservare le etichette di credito stampate nella fonte traducendole senza reinterpretarle: per esempio, «Parole: Fanny J. Crosby, 1873 / Testo: Phoebe P. Knapp, 1873».",
+      "translation_quote": "“Testo: Fanny J. Crosby, 1873 / Musica: Phoebe P. Knapp, 1873”"
+    }
+  ],
+  "outcome": "quality_rejection",
+  "reason": null,
+  "stage": "review1"
+}

@@ -1,0 +1,32 @@
+{
+  "received_at": "2026-12-29T18:39:39+00:00",
+  "response": {
+    "content": "{\"findings\":[{\"location\":\"Citatet från 2 Timotheosbrevet 2:19\",\"severity\":\"major\",\"source_quote\":\"“Let every one that nameth the name of Christ depart from iniquity.”\",\"suggested_fix\":\"Ändra till: ”Var och en som nämner Kristi namn skall hålla sig borta från orättfärdighet.”\",\"translation_quote\":\"”Var och en som nämner Herrens namn skall hålla sig borta från orättfärdighet.”\"},{\"location\":\"Avsnittet ”Att mäta NPK och spårmineraler i kyrkan”, första stycket\",\"severity\":\"minor\",\"source_quote\":\"“the organic church has FHC (faith, hope, and love)”\",\"suggested_fix\":\"Använd en svensk förkortning som stämmer med orden i parentesen, till exempel ”THK (tro, hopp och kärlek)”, och använd den konsekvent där FHC återkommer.\",\"translation_quote\":\"”den ekologiska kyrkan FHO (tro, hopp och kärlek)”\"},{\"location\":\"Avsnittet ”Den levande jorden som kallas nåd”, stycket om Jesu fråga\",\"severity\":\"minor\",\"source_quote\":\"“What thank have ye?”\",\"suggested_fix\":\"Ändra till idiomatisk svenska, exempelvis: ”Vad har ni för tack?”\",\"translation_quote\":\"”Vilken tack har ni?”\"}],\"findings_complete\":true,\"passed\":false,\"score\":93}",
+    "content_bytes": 1190,
+    "content_evidence_truncated": false,
+    "content_sha256": "9a4ceae83d3ec18a271da69bd5ac0b49db606d98b77634aae6a3df1d9ee01806",
+    "finish_reason": "stop",
+    "model": "gpt-6-luna",
+    "outcome": "structured_response",
+    "provider_failure": null,
+    "usage": {
+      "completion_tokens": 1169,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 838,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 11199,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 10096,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 12368
+    }
+  },
+  "review_attempts": 1,
+  "stage": "review1",
+  "translation_attempts": 1
+}

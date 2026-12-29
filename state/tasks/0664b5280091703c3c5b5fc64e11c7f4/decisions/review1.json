@@ -1,0 +1,14 @@
+{
+  "findings": [
+    {
+      "location": "Paragraph beginning «Det tredje og mest kjetterske punktet»",
+      "severity": "major",
+      "source_quote": "“Appeals to Mary, used rarely and with much hesitation in the 3rd century”",
+      "suggested_fix": "Endre «på 300-tallet» til «på 200-tallet» for å bevare henvisningen til det tredje århundret.",
+      "translation_quote": "«Bønner til Maria, som på 300-tallet ble brukt sjelden og med stor nøling»"
+    }
+  ],
+  "outcome": "quality_rejection",
+  "reason": null,
+  "stage": "review1"
+}

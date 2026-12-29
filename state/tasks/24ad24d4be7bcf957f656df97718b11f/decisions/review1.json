@@ -1,0 +1,21 @@
+{
+  "findings": [
+    {
+      "location": "Chant, troisième strophe, quatrième vers",
+      "severity": "minor",
+      "source_quote": "We are kings anointed too.",
+      "suggested_fix": "Nous aussi, nous sommes des rois oints.",
+      "translation_quote": "Nous aussi, nous sommes des rois consacrés."
+    },
+    {
+      "location": "Refrain, premier vers",
+      "severity": "minor",
+      "source_quote": "I am reigning, sweetly reigning,",
+      "suggested_fix": "Je règne, je règne avec bonheur,",
+      "translation_quote": "Je règne, je règne en douceur,"
+    }
+  ],
+  "outcome": "quality_pass",
+  "reason": null,
+  "stage": "review1"
+}

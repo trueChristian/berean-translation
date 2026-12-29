@@ -1,0 +1,52 @@
+{
+  "provenance": {
+    "model": "gpt-6-luna",
+    "request_id": "51e64506-dfd4-4b14-a6b2-8176f9b62903",
+    "response_id": "chatcmpl-F0WK56qxGnwLIQ6Lv9zBk2ILoLjRs",
+    "usage": {
+      "completion_tokens": 974,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 691,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 14624,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 13521,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 15598
+    }
+  },
+  "received_at": "2026-12-29T18:39:47+00:00",
+  "result": {
+    "findings": [
+      {
+        "location": "Spreuke 31:10, aangehaalde vers",
+        "severity": "major",
+        "source_quote": "“for her price is far above rubies.”",
+        "suggested_fix": "Vervang “korale” met “robyne” om die genoemde edelsteen te behou.",
+        "translation_quote": "“Want haar waarde is baie hoër as dié van korale.”"
+      },
+      {
+        "location": "Spreuke 31:22, aangehaalde vers",
+        "severity": "major",
+        "source_quote": "“her clothing is silk and purple.”",
+        "suggested_fix": "Vervang “fyn linne” met “sy” sodat die materiaal ooreenstem met die bron.",
+        "translation_quote": "“haar klere is van fyn linne en purper.”"
+      },
+      {
+        "location": "Spreuke 31:30, aangehaalde vers",
+        "severity": "major",
+        "source_quote": "“but a woman that feareth the Lord, she shall be praised.”",
+        "suggested_fix": "Vervang “moet geprys word” met “sal geprys word” om die toekomstige stelling te behou.",
+        "translation_quote": "“’n vrou wat die Here vrees, moet geprys word.”"
+      }
+    ],
+    "findings_complete": true,
+    "passed": false,
+    "score": 91
+  }
+}

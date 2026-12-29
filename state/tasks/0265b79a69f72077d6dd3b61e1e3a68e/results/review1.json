@@ -1,0 +1,38 @@
+{
+  "provenance": {
+    "model": "gpt-6-luna",
+    "request_id": "fa59738c-b0e4-46bd-80fc-ee4ceebd555d",
+    "response_id": "chatcmpl-F0WK3W9VkH6j3qv2048gUt6phmO0h",
+    "usage": {
+      "completion_tokens": 582,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 498,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 8424,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 7321,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 9006
+    }
+  },
+  "received_at": "2026-12-29T18:39:21+00:00",
+  "result": {
+    "findings": [
+      {
+        "location": "Poem, final line",
+        "severity": "major",
+        "source_quote": "Victory is promised through grace.",
+        "suggested_fix": "η νίκη είναι υποσχεμένη μέσω της χάρης.",
+        "translation_quote": "η νίκη υπόσχεται χάρη."
+      }
+    ],
+    "findings_complete": true,
+    "passed": false,
+    "score": 94
+  }
+}

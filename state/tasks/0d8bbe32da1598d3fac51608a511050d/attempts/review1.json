@@ -1,0 +1,32 @@
+{
+  "received_at": "2026-12-29T18:39:29+00:00",
+  "response": {
+    "content": "{\"findings\":[{\"location\":\"title\",\"severity\":\"minor\",\"source_quote\":\"Sitting on Your Very Own Pity Potty\",\"suggested_fix\":\"På din alldeles egna självömkanstoalett\",\"translation_quote\":\"På din alldeles egna självömkanstron\"},{\"location\":\"HTML, stycket som börjar ”När jag mitt i en självömkanfest”\",\"severity\":\"minor\",\"source_quote\":\"“Nobody likes me, everybody hates me, guess I’ll eat some worms.”\",\"suggested_fix\":\"”Ingen tycker om mig, alla hatar mig, jag tror jag ska äta lite maskar.”\",\"translation_quote\":\"”Ingen tycker om mig, alla hatar mig, jag tror jag äter några maskar.”\"},{\"location\":\"HTML, stycket som börjar ”När jag mitt i en självömkanfest”\",\"severity\":\"minor\",\"source_quote\":\"“It makes little compost heaps of indulgence.”\",\"suggested_fix\":\"Den skapar små komposthögar av självömkande njutning.\",\"translation_quote\":\"Den skapar små komposthögar av självförhävelse.\"}],\"findings_complete\":true,\"passed\":true,\"score\":96}",
+    "content_bytes": 987,
+    "content_evidence_truncated": false,
+    "content_sha256": "2e38ea9edab6ddda1e54b94175162c954c120defc1a9195a4241553025eda765",
+    "finish_reason": "stop",
+    "model": "gpt-6-luna",
+    "outcome": "structured_response",
+    "provider_failure": null,
+    "usage": {
+      "completion_tokens": 615,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 359,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 3865,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 2762,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 4480
+    }
+  },
+  "review_attempts": 1,
+  "stage": "review1",
+  "translation_attempts": 1
+}

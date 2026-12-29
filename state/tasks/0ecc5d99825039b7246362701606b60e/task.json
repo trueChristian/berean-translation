@@ -5,7 +5,6 @@
   "autonomous_recovery": false,
   "base_html_sha256": null,
   "base_metadata_sha256": null,
-  "batch": "504ffc3f21a4472e8e88d1c1df88385d",
   "campaign": "auto-7b6003d0ed86329482c50ebb2647951fb6a770eaa0f8e522466c5afc2e0a1b2e",
   "created_at": "2026-12-04T12:24:35+00:00",
   "events": [
@@ -28,10 +27,46 @@
         },
         "total_tokens": 7158
       }
+    },
+    {
+      "model": "gpt-6-luna",
+      "stage": "review1",
+      "usage": {
+        "completion_tokens": 864,
+        "completion_tokens_details": {
+          "accepted_prediction_tokens": 0,
+          "audio_tokens": 0,
+          "reasoning_tokens": 675,
+          "rejected_prediction_tokens": 0
+        },
+        "prompt_tokens": 7512,
+        "prompt_tokens_details": {
+          "audio_tokens": 0,
+          "cache_write_tokens": 6409,
+          "cached_tokens": 1100
+        },
+        "total_tokens": 8376
+      }
     }
   ],
   "failure_kind": "structured_response",
-  "findings": [],
+  "findings": [
+    {
+      "location": "Paragraph beginning “मेरा पालन-पोषण…”",
+      "severity": "minor",
+      "source_quote": "By the time my six sisters and I got married and started homes of our own",
+      "suggested_fix": "जब तक मेरी छहों बहनों और मेरी शादी हुई और हमने अपने-अपने घर बसाए",
+      "translation_quote": "जब तक मेरी छहों बहनों और मेरी शादी हुई और हमने अपने घर बसाए"
+    },
+    {
+      "location": "Advice list, item 7",
+      "severity": "minor",
+      "source_quote": "straighten couch pillows and throws",
+      "suggested_fix": "सोफ़े के तकियों और ऊपर ओढ़ने-बिछाने वाले कंबलों को ठीक कर दें",
+      "translation_quote": "सोफ़े के तकियों और चादरों को ठीक कर दें"
+    }
+  ],
+  "finished_at": "2026-12-29T18:39:30+00:00",
   "id": "0ecc5d99825039b7246362701606b60e",
   "issue_id": "5b37aca8-4c81-5079-80f9-33af1c139beb",
   "language": "hin",
@@ -120,9 +155,11 @@
     }
   },
   "protected": false,
+  "quality_score": 96,
   "rejection_reason": "Audit the full candidate against the authoritative English and substantiate each finding",
   "review_attempts": 1,
   "review_model": "gpt-6-luna",
+  "review_model_actual": "gpt-6-luna",
   "source_snapshot": "state/sources/32ecea45e55a51a95a003c3a483373ffd0b66551a50ce856fe078ea4f1b36d1d.json",
   "stage": "review1",
   "stage_budget": {
@@ -138,7 +175,7 @@
     "total_reserved_usd": 0.089129,
     "version": 1
   },
-  "status": "in_batch",
+  "status": "complete",
   "translation_attempts": 1,
   "translation_key": "b024478c02ec0f34da483ec0a77a8444aa5fd1bad1616134934d1743e6eaaec7",
   "translation_model_actual": "gpt-6-luna"

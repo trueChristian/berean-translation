@@ -1,0 +1,38 @@
+{
+  "provenance": {
+    "model": "gpt-6-luna",
+    "request_id": "b0a92fd7-3022-40e5-9867-bff75e232587",
+    "response_id": "chatcmpl-F0WKZLLUVlEOM40N7gHH0PaySCj58",
+    "usage": {
+      "completion_tokens": 886,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 770,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 4793,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 3690,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 5679
+    }
+  },
+  "received_at": "2026-12-29T18:39:33+00:00",
+  "result": {
+    "findings": [
+      {
+        "location": "Quoted letter, sentence about listening to teaching",
+        "severity": "minor",
+        "source_quote": "“the sound teaching on the home”",
+        "suggested_fix": "Consider “de degelijke onderwijzing over het gezin” to avoid adding an explicit reference to the Bible that is not stated in the source.",
+        "translation_quote": "“de degelijke Bijbelse onderwijzing over het gezin”"
+      }
+    ],
+    "findings_complete": true,
+    "passed": true,
+    "score": 99
+  }
+}

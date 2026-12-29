@@ -1,0 +1,38 @@
+{
+  "provenance": {
+    "model": "gpt-6-luna",
+    "request_id": "a1f11589-ec95-46d7-9a31-c1fa32e8f737",
+    "response_id": "chatcmpl-F0WLcf6eV0Kekh9s98D3BwL7bmqXq",
+    "usage": {
+      "completion_tokens": 844,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 703,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 7542,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 6439,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 8386
+    }
+  },
+  "received_at": "2026-12-29T18:39:29+00:00",
+  "result": {
+    "findings": [
+      {
+        "location": "Article body, tips list, item 4",
+        "severity": "minor",
+        "source_quote": "If you’re tempted to buy excess at yard sales, stay home.",
+        "suggested_fix": "اگر آپ کو گھر کے باہر لگنے والی فروخت سے ضرورت سے زیادہ چیزیں خریدنے کا لالچ ہو تو گھر پر رہیں۔",
+        "translation_quote": "اگر آپ کو صحن میں لگنے والی فروخت سے ضرورت سے زیادہ چیزیں خریدنے کا لالچ ہو تو گھر پر رہیں۔"
+      }
+    ],
+    "findings_complete": true,
+    "passed": true,
+    "score": 98
+  }
+}

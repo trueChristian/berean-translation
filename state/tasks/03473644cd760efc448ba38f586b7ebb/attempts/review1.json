@@ -1,0 +1,32 @@
+{
+  "received_at": "2026-12-29T18:39:21+00:00",
+  "response": {
+    "content": "{\"findings\":[{\"location\":\"HTML, opening quotation (Matthew 16:25) and final quotation (Mark 8:35)\",\"severity\":\"major\",\"source_quote\":\"“shall lose it”\",\"suggested_fix\":\"In both quotations, replace the corrupted word with “atapoteza”: “mtu atakaye kuiokoa nafsi yake, atapoteza;”\",\"translation_quote\":\"Opening: “mtu atakaye kuiokoa nafsi yake, atაიpoteza”; final: “mtu atakaye kuiokoa nafsi yake, atაიpoteza”\"},{\"location\":\"HTML, Philippians 2:5–8 quotation\",\"severity\":\"major\",\"source_quote\":\"“was made in the likeness of men”\",\"suggested_fix\":\"Replace “akawaana na wanadamu” with “akawa mfano wa wanadamu” to convey that he became like human beings.\",\"translation_quote\":\"“akatwaa namna ya mtumwa, akawaana na wanadamu”\"},{\"location\":\"HTML, paragraph beginning “Basi Yesu alimaanisha nini”\",\"severity\":\"minor\",\"source_quote\":\"“by taking up our cross”\",\"suggested_fix\":\"Change “kututaka tujitie msalaba wetu” to “kututaka tuj itwike msalaba wetu” (without the space: “tujitwike”) for the established meaning of taking up a cross.\",\"translation_quote\":\"“Basi Yesu alimaanisha nini kwa kututaka tujitie msalaba wetu?”\"}],\"findings_complete\":true,\"passed\":false,\"score\":91}",
+    "content_bytes": 1239,
+    "content_evidence_truncated": false,
+    "content_sha256": "36b1d711e022f9a466fe09773788a3579a685f55ffc107b088c1033086d80a0e",
+    "finish_reason": "stop",
+    "model": "gpt-6-luna",
+    "outcome": "structured_response",
+    "provider_failure": null,
+    "usage": {
+      "completion_tokens": 1002,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 658,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 8997,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 7894,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 9999
+    }
+  },
+  "review_attempts": 1,
+  "stage": "review1",
+  "translation_attempts": 1
+}

@@ -1,0 +1,38 @@
+{
+  "provenance": {
+    "model": "gpt-6-luna",
+    "request_id": "9046d8a0-5729-426a-90f9-8920c0e5cc3b",
+    "response_id": "chatcmpl-F0WMUx2PtKpyHFlquCM4kHecSBKMr",
+    "usage": {
+      "completion_tokens": 744,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 617,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 10580,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 9477,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 11324
+    }
+  },
+  "received_at": "2026-12-29T18:39:38+00:00",
+  "result": {
+    "findings": [
+      {
+        "location": "Psalm 127:1–2 quotation",
+        "severity": "major",
+        "source_quote": "“for so he giveth his beloved sleep”",
+        "suggested_fix": "Replace “Hy gee dit immers aan sy geliefdes terwyl hulle slaap” with “Hy gee immers slaap aan sy geliefdes” to preserve the meaning that God gives his beloved sleep.",
+        "translation_quote": "“Hy gee dit immers aan sy geliefdes terwyl hulle slaap”"
+      }
+    ],
+    "findings_complete": true,
+    "passed": false,
+    "score": 94
+  }
+}

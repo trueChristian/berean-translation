@@ -1,0 +1,38 @@
+{
+  "provenance": {
+    "model": "gpt-6-luna",
+    "request_id": "1c6599c1-d823-430f-8538-4cffdc99f57a",
+    "response_id": "chatcmpl-F0WK4V3HzwIYJGzk6wB2iAWepPeLz",
+    "usage": {
+      "completion_tokens": 672,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 564,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 3938,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 2835,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 4610
+    }
+  },
+  "received_at": "2026-12-29T18:39:22+00:00",
+  "result": {
+    "findings": [
+      {
+        "location": "HTML, paragraphe 5",
+        "severity": "minor",
+        "source_quote": "Endeared you towards friends and family?",
+        "suggested_fix": "Vous a-t-il fait gagner l’affection de vos amis et de votre famille ?",
+        "translation_quote": "Vous a-t-il rendus plus chers à vos amis et à votre famille ?"
+      }
+    ],
+    "findings_complete": true,
+    "passed": true,
+    "score": 98
+  }
+}

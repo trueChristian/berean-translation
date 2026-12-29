@@ -5,7 +5,6 @@
   "autonomous_recovery": false,
   "base_html_sha256": null,
   "base_metadata_sha256": null,
-  "batch": "504ffc3f21a4472e8e88d1c1df88385d",
   "campaign": "auto-7b6003d0ed86329482c50ebb2647951fb6a770eaa0f8e522466c5afc2e0a1b2e",
   "created_at": "2026-12-04T12:24:36+00:00",
   "events": [
@@ -28,10 +27,45 @@
         },
         "total_tokens": 6603
       }
+    },
+    {
+      "model": "gpt-6-luna",
+      "stage": "review1",
+      "usage": {
+        "completion_tokens": 1064,
+        "completion_tokens_details": {
+          "accepted_prediction_tokens": 0,
+          "audio_tokens": 0,
+          "reasoning_tokens": 854,
+          "rejected_prediction_tokens": 0
+        },
+        "prompt_tokens": 6957,
+        "prompt_tokens_details": {
+          "audio_tokens": 0,
+          "cache_write_tokens": 5854,
+          "cached_tokens": 1100
+        },
+        "total_tokens": 8021
+      }
     }
   ],
   "failure_kind": "structured_response",
-  "findings": [],
+  "findings": [
+    {
+      "location": "HTML blockquote, sentence 2",
+      "severity": "major",
+      "source_quote": "The beauty of God’s peace shines out of an ordered life.",
+      "suggested_fix": "Красота Божьего покоя сияет в упорядоченной жизни.",
+      "translation_quote": "Красота Божьего мира сияет в упорядоченной жизни."
+    },
+    {
+      "location": "Paragraph beginning «Я выросла в семье…», sentence 8",
+      "severity": "minor",
+      "source_quote": "By the time my six sisters and I got married and started homes of our own",
+      "suggested_fix": "К тому времени, когда мы с шестью моими сёстрами вышли замуж и устроили собственные дома",
+      "translation_quote": "К тому времени, когда мы с шестью моими сёстрами вышли замуж и обзавелись собственными домами"
+    }
+  ],
   "id": "257d3a891f94758a6b3fdfae33b52dde",
   "issue_id": "5b37aca8-4c81-5079-80f9-33af1c139beb",
   "language": "rus",
@@ -120,11 +154,13 @@
     }
   },
   "protected": false,
+  "quality_score": 93,
   "rejection_reason": "Audit the full candidate against the authoritative English and substantiate each finding",
   "review_attempts": 1,
   "review_model": "gpt-6-luna",
+  "review_model_actual": "gpt-6-luna",
   "source_snapshot": "state/sources/32ecea45e55a51a95a003c3a483373ffd0b66551a50ce856fe078ea4f1b36d1d.json",
-  "stage": "review1",
+  "stage": "correct",
   "stage_budget": {
     "initial_stage": "translate",
     "max_candidate_bytes": 120000,
@@ -138,7 +174,7 @@
     "total_reserved_usd": 0.089125,
     "version": 1
   },
-  "status": "in_batch",
+  "status": "queued",
   "translation_attempts": 1,
   "translation_key": "b024478c02ec0f34da483ec0a77a8444aa5fd1bad1616134934d1743e6eaaec7",
   "translation_model_actual": "gpt-6-luna"

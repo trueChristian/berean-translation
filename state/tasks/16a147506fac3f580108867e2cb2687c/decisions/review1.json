@@ -1,0 +1,21 @@
+{
+  "findings": [
+    {
+      "location": "Opening paragraph",
+      "severity": "major",
+      "source_quote": "“a free flow of edification, inspiration, and burden”",
+      "suggested_fix": "Replace “mededeelsaamheid” with “die deel van laste” to retain the idea of sharing burdens.",
+      "translation_quote": "“’n vrye vloei van opbouing, inspirasie en mededeelsaamheid”"
+    },
+    {
+      "location": "Third letter, second paragraph",
+      "severity": "minor",
+      "source_quote": "“Mr. Booth and I firmly agree.”",
+      "suggested_fix": "Change “Mnr. Booth en ek stem dit ten volle saam” to “Mnr. Booth en ek stem volkome saam.”",
+      "translation_quote": "“Mnr. Booth en ek stem dit ten volle saam.”"
+    }
+  ],
+  "outcome": "quality_rejection",
+  "reason": null,
+  "stage": "review1"
+}

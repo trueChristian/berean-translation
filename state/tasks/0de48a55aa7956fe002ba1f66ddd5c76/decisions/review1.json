@@ -1,0 +1,21 @@
+{
+  "findings": [
+    {
+      "location": "Image alt text",
+      "severity": "major",
+      "source_quote": "alt=\"A copy of the Hymns of the Church hymnal\"",
+      "suggested_fix": "alt=\"ہائمنز آف دی چرچ کے گیت نامے کی ایک نقل\"",
+      "translation_quote": "alt=\"چرچ ہائمنل کے گیت نامے کی ایک نقل\""
+    },
+    {
+      "location": "Overview heading",
+      "severity": "minor",
+      "source_quote": "<h2>Overview</h2>",
+      "suggested_fix": "<h2>جائزہ</h2>",
+      "translation_quote": "<h2>تعارف</h2>"
+    }
+  ],
+  "outcome": "quality_rejection",
+  "reason": null,
+  "stage": "review1"
+}

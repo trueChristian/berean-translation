@@ -1,0 +1,14 @@
+{
+  "findings": [
+    {
+      "location": "Article, paragraph beginning “Namwomba Mungu awaepushe...”",
+      "severity": "major",
+      "source_quote": "“And I pray that these dear little ones will desire God”",
+      "suggested_fix": "Replace “hawa wadogo wapendwe na Mungu” with “hawa wadogo wamtamani Mungu” to preserve the prayer that the children themselves will desire God.",
+      "translation_quote": "“Nami naomba kwamba hawa wadogo wapendwe na Mungu”"
+    }
+  ],
+  "outcome": "quality_rejection",
+  "reason": null,
+  "stage": "review1"
+}

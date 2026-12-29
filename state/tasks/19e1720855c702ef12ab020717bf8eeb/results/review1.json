@@ -1,0 +1,38 @@
+{
+  "provenance": {
+    "model": "gpt-6-luna",
+    "request_id": "dbfcf80d-aacd-4955-afa7-d9c7fa5df2a3",
+    "response_id": "chatcmpl-F0WKL1bbyQZjsO1ZtSdlbwMMSBiGz",
+    "usage": {
+      "completion_tokens": 792,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 624,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 4680,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 3577,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 5472
+    }
+  },
+  "received_at": "2026-12-29T18:39:36+00:00",
+  "result": {
+    "findings": [
+      {
+        "location": "Texas letter, paragraph 1 (two occurrences)",
+        "severity": "major",
+        "source_quote": "“God is here on Death Row in Texas”; “I have been on Death Row for five years now.”",
+        "suggested_fix": "Replace both instances of “মৃত্যুদণ্ডের অপেক্ষাকক্ষে” with wording that identifies the prison unit for condemned inmates, such as “মৃত্যুদণ্ডপ্রাপ্ত বন্দিদের সেলে”.",
+        "translation_quote": "“টেক্সাসের মৃত্যুদণ্ডের অপেক্ষাকক্ষে ঈশ্বর আমার সঙ্গে আছেন”; “পাঁচ বছর ধরে আমি মৃত্যুদণ্ডের অপেক্ষাকক্ষে আছি।”"
+      }
+    ],
+    "findings_complete": true,
+    "passed": false,
+    "score": 93
+  }
+}

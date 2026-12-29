@@ -1,0 +1,52 @@
+{
+  "provenance": {
+    "model": "gpt-6-luna",
+    "request_id": "18d32f6a-5153-4545-b0f0-1153c4b963cc",
+    "response_id": "chatcmpl-F0WKKKMryIU7jIorWCE3zySQwpOMf",
+    "usage": {
+      "completion_tokens": 615,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 359,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 3865,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 2762,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 4480
+    }
+  },
+  "received_at": "2026-12-29T18:39:29+00:00",
+  "result": {
+    "findings": [
+      {
+        "location": "title",
+        "severity": "minor",
+        "source_quote": "Sitting on Your Very Own Pity Potty",
+        "suggested_fix": "På din alldeles egna självömkanstoalett",
+        "translation_quote": "På din alldeles egna självömkanstron"
+      },
+      {
+        "location": "HTML, stycket som börjar ”När jag mitt i en självömkanfest”",
+        "severity": "minor",
+        "source_quote": "“Nobody likes me, everybody hates me, guess I’ll eat some worms.”",
+        "suggested_fix": "”Ingen tycker om mig, alla hatar mig, jag tror jag ska äta lite maskar.”",
+        "translation_quote": "”Ingen tycker om mig, alla hatar mig, jag tror jag äter några maskar.”"
+      },
+      {
+        "location": "HTML, stycket som börjar ”När jag mitt i en självömkanfest”",
+        "severity": "minor",
+        "source_quote": "“It makes little compost heaps of indulgence.”",
+        "suggested_fix": "Den skapar små komposthögar av självömkande njutning.",
+        "translation_quote": "Den skapar små komposthögar av självförhävelse."
+      }
+    ],
+    "findings_complete": true,
+    "passed": true,
+    "score": 96
+  }
+}

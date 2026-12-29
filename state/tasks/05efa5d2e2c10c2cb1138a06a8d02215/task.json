@@ -5,7 +5,6 @@
   "autonomous_recovery": false,
   "base_html_sha256": null,
   "base_metadata_sha256": null,
-  "batch": "504ffc3f21a4472e8e88d1c1df88385d",
   "campaign": "auto-7b6003d0ed86329482c50ebb2647951fb6a770eaa0f8e522466c5afc2e0a1b2e",
   "created_at": "2026-12-04T12:24:35+00:00",
   "events": [
@@ -28,10 +27,39 @@
         },
         "total_tokens": 4097
       }
+    },
+    {
+      "model": "gpt-6-luna",
+      "stage": "review1",
+      "usage": {
+        "completion_tokens": 835,
+        "completion_tokens_details": {
+          "accepted_prediction_tokens": 0,
+          "audio_tokens": 0,
+          "reasoning_tokens": 655,
+          "rejected_prediction_tokens": 0
+        },
+        "prompt_tokens": 4451,
+        "prompt_tokens_details": {
+          "audio_tokens": 0,
+          "cache_write_tokens": 3348,
+          "cached_tokens": 1100
+        },
+        "total_tokens": 5286
+      }
     }
   ],
   "failure_kind": "structured_response",
-  "findings": [],
+  "findings": [
+    {
+      "location": "First letter, paragraph beginning “Thank you for being a solid rock”",
+      "severity": "minor",
+      "source_quote": "The hurting world so needs your ministry. How the hurting need fed; how they need the Lord!",
+      "suggested_fix": "এই দুঃখকষ্টে জর্জরিত পৃথিবীর আপনাদের পরিচর্যার খুবই প্রয়োজন। দুঃখকষ্টে থাকা মানুষদের কত যে আত্মিক আহার দরকার; প্রভুকে তাদের কতই না প্রয়োজন!",
+      "translation_quote": "এই আহত পৃথিবীর আপনাদের পরিচর্যার খুবই প্রয়োজন। আহত মানুষদের কত যে আহার দরকার; প্রভুকে তাদের কতই না প্রয়োজন!"
+    }
+  ],
+  "finished_at": "2026-12-29T18:39:23+00:00",
   "id": "05efa5d2e2c10c2cb1138a06a8d02215",
   "issue_id": "58e5607a-c1e0-472f-9c84-1527f23cc887",
   "language": "ben",
@@ -120,9 +148,11 @@
     }
   },
   "protected": false,
+  "quality_score": 98,
   "rejection_reason": "Audit the full candidate against the authoritative English and substantiate each finding",
   "review_attempts": 1,
   "review_model": "gpt-6-luna",
+  "review_model_actual": "gpt-6-luna",
   "source_snapshot": "state/sources/c1e0454446440858515e344215fbf8a8052da3e82a4c6cfa5178d1655ee597ce.json",
   "stage": "review1",
   "stage_budget": {
@@ -138,7 +168,7 @@
     "total_reserved_usd": 0.08722,
     "version": 1
   },
-  "status": "in_batch",
+  "status": "complete",
   "translation_attempts": 1,
   "translation_key": "d1f6d4165e357ac97348d1ebcb57a958f9a585dbbb022820712e8b705821ee03",
   "translation_model_actual": "gpt-6-luna"

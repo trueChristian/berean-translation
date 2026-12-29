@@ -1,0 +1,32 @@
+{
+  "received_at": "2026-12-29T18:39:29+00:00",
+  "response": {
+    "content": "{\"findings\":[{\"location\":\"Paragraph 9\",\"severity\":\"major\",\"source_quote\":\"“And it didn’t work! So I decided it must not be from God.”\",\"suggested_fix\":\"«Og det virket ikke! Så jeg bestemte meg for at det ikke kunne være fra Gud.»\",\"translation_quote\":\"«Og det virket ikke! Så jeg bestemte meg for at det måtte være fra Gud.»\"},{\"location\":\"Paragraph 13\",\"severity\":\"major\",\"source_quote\":\"“Little did we realize that our involvement in these forms of witchcraft was only adding to our health complications.”\",\"suggested_fix\":\"«Vi ante ikke at vår deltakelse i disse formene for hekseri bare bidro til helseproblemene våre.»\",\"translation_quote\":\"«Vi skjønte ikke hvor lite vi visste at vår deltakelse i disse formene for hekseri bare bidro til helseproblemene våre.»\"}],\"findings_complete\":true,\"passed\":false,\"score\":88}",
+    "content_bytes": 849,
+    "content_evidence_truncated": false,
+    "content_sha256": "80e3a3f48841033d0ebd193f41693bcad0a3f949c546cd1caa2a7c3df16047af",
+    "finish_reason": "stop",
+    "model": "gpt-6-luna",
+    "outcome": "structured_response",
+    "provider_failure": null,
+    "usage": {
+      "completion_tokens": 570,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 355,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 4956,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 3853,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 5526
+    }
+  },
+  "review_attempts": 1,
+  "stage": "review1",
+  "translation_attempts": 1
+}

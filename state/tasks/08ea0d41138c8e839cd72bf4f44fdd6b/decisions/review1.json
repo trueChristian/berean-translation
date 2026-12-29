@@ -1,0 +1,21 @@
+{
+  "findings": [
+    {
+      "location": "Slippery Rock Retreat, paragraph beginning “Denny preached on true revival”",
+      "severity": "major",
+      "source_quote": "“Not only did I not have that kind of home, I couldn’t remember if I’d ever even seen one!”",
+      "suggested_fix": "“Jag hade inte ett sådant hem; jag kunde inte ens minnas om jag någonsin hade sett ett!”",
+      "translation_quote": "“Jag hade inte bara ett sådant hem; jag kunde inte ens minnas om jag någonsin hade sett ett!”"
+    },
+    {
+      "location": "Heading “The Romans 7:7 Predicament”",
+      "severity": "minor",
+      "source_quote": "“The Romans 7:7 Predicament”",
+      "suggested_fix": "“Romarbrevet 7:7-dilemmat”",
+      "translation_quote": "“Romans 7:7-dilemmat”"
+    }
+  ],
+  "outcome": "quality_rejection",
+  "reason": null,
+  "stage": "review1"
+}

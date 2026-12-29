@@ -1,0 +1,32 @@
+{
+  "received_at": "2026-12-29T18:39:21+00:00",
+  "response": {
+    "content": "{\"findings\":[{\"location\":\"Parágrafo sobre os princípios de George Mueller, frase sobre ostentação\",\"severity\":\"minor\",\"source_quote\":\"“not to be ostentatious in style, appointment, dress, or manner of living”\",\"suggested_fix\":\"“não serem ostensivos no estilo, na decoração, no vestuário ou no modo de vida”\",\"translation_quote\":\"“serem ostensivos no estilo, nas instalações, no vestuário ou no modo de vida”\"}],\"findings_complete\":true,\"passed\":true,\"score\":98}",
+    "content_bytes": 484,
+    "content_evidence_truncated": false,
+    "content_sha256": "de3377e143cbea2ea35ffb615ac1adef8c1219b01798bf45dd35c3cf4fa8b9b6",
+    "finish_reason": "stop",
+    "model": "gpt-6-luna",
+    "outcome": "structured_response",
+    "provider_failure": null,
+    "usage": {
+      "completion_tokens": 818,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 683,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 9767,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 8664,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 10585
+    }
+  },
+  "review_attempts": 1,
+  "stage": "review1",
+  "translation_attempts": 1
+}

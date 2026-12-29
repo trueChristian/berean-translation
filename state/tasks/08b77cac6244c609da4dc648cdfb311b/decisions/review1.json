@@ -1,0 +1,21 @@
+{
+  "findings": [
+    {
+      "location": "الاقتباس في فصل «صعوبات تتعلق بالإخفاقات»، الفقرة الثانية",
+      "severity": "minor",
+      "source_quote": "The highway of holiness is not a place, but a way.",
+      "suggested_fix": "استبدل «فطريق القداسة السريع» بـ«فطريق القداسة الرئيسي» أو «فطريق القداسة الممهّد»؛ فكلمة «السريع» توحي بالسرعة لا بالطريق العام المقصود.",
+      "translation_quote": "فطريق القداسة السريع ليس مكانًا، بل طريقًا."
+    },
+    {
+      "location": "الجملة الختامية في مربع التوفر",
+      "severity": "minor",
+      "source_quote": "is available through your local bookstore.",
+      "suggested_fix": "لتوضيح أن المقصود متجر كتب لا مكتبة عامة، استبدل «متاح في مكتبتك المحلية» بـ«متاح عبر متجر الكتب المحلي».",
+      "translation_quote": "متاح في مكتبتك المحلية."
+    }
+  ],
+  "outcome": "quality_pass",
+  "reason": null,
+  "stage": "review1"
+}

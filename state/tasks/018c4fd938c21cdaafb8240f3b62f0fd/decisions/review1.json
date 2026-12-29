@@ -1,0 +1,21 @@
+{
+  "findings": [
+    {
+      "location": "First testimony introduction",
+      "severity": "minor",
+      "source_quote": "“He regularly stands alone to obey God’s word”",
+      "suggested_fix": "«Con regularidad se mantiene firme, aunque esté solo, en obedecer la palabra de Dios»",
+      "translation_quote": "«Con regularidad se mantiene solo en obedecer la palabra de Dios»"
+    },
+    {
+      "location": "First testimony, paragraph about burning the idols",
+      "severity": "minor",
+      "source_quote": "“when I went home from Daniel’s house”",
+      "suggested_fix": "«al volver a casa de Daniel»",
+      "translation_quote": "«al volver a casa de la casa de Daniel»"
+    }
+  ],
+  "outcome": "quality_pass",
+  "reason": null,
+  "stage": "review1"
+}

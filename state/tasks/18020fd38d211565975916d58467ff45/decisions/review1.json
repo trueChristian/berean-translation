@@ -1,0 +1,14 @@
+{
+  "findings": [
+    {
+      "location": "HTML, paragraph 3, quotation of Isaiah 41:10",
+      "severity": "major",
+      "source_quote": "“I will uphold thee with the right hand of my righteousness”",
+      "suggested_fix": "Replace “com a minha destra fiel” with “com a destra da minha justiça” to preserve the source’s meaning.",
+      "translation_quote": "“eu te fortaleço, e te ajudo, e te sustento com a minha destra fiel”"
+    }
+  ],
+  "outcome": "quality_rejection",
+  "reason": null,
+  "stage": "review1"
+}

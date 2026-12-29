@@ -1,0 +1,21 @@
+{
+  "findings": [
+    {
+      "location": "마지막 시 형식 문단, 제출자 표시",
+      "severity": "major",
+      "source_quote": "“~submitted by one who has in times past been a hypocrite, a lifeless ‘Christian’ ... but who has been forever changed by the merciful gift of salvation through Jesus Christ.”",
+      "suggested_fix": "“~과거에는 위선자였고<br>생명 없는 ‘그리스도인’이었으나 ...<br>예수 그리스도를 통한<br>자비로운 구원의 선물로<br>영원히 변화된 이가<br>투고함<br>아멘”처럼 ‘보냄’을 투고자 표시로 바로잡아 주세요.",
+      "translation_quote": "“한때 위선자였고<br>생명 없는 ‘그리스도인’이었으나 ...<br>그러나<br>예수 그리스도를 통한<br>자비로운 구원의 선물로<br>영원히 변화된 사람이<br>보냄<br>아멘”"
+    },
+    {
+      "location": "구원 간증 문단, ‘our Ransom’",
+      "severity": "minor",
+      "source_quote": "“Jesus Christ, our Ransom”",
+      "suggested_fix": "“우리의 대속물이신 예수 그리스도”처럼 ‘Ransom’의 대속 의미를 살려 주세요.",
+      "translation_quote": "“우리 구속자 예수 그리스도”"
+    }
+  ],
+  "outcome": "quality_rejection",
+  "reason": null,
+  "stage": "review1"
+}

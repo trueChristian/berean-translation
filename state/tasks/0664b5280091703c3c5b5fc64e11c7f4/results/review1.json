@@ -1,0 +1,38 @@
+{
+  "provenance": {
+    "model": "gpt-6-luna",
+    "request_id": "b1dbba4c-1029-4e01-b562-4ac53db34cef",
+    "response_id": "chatcmpl-F0WK4Mkh16CWd6BFlNUCCDYdQ7DiZ",
+    "usage": {
+      "completion_tokens": 1023,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 878,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 8519,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 7416,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 9542
+    }
+  },
+  "received_at": "2026-12-29T18:39:23+00:00",
+  "result": {
+    "findings": [
+      {
+        "location": "Paragraph beginning «Det tredje og mest kjetterske punktet»",
+        "severity": "major",
+        "source_quote": "“Appeals to Mary, used rarely and with much hesitation in the 3rd century”",
+        "suggested_fix": "Endre «på 300-tallet» til «på 200-tallet» for å bevare henvisningen til det tredje århundret.",
+        "translation_quote": "«Bønner til Maria, som på 300-tallet ble brukt sjelden og med stor nøling»"
+      }
+    ],
+    "findings_complete": true,
+    "passed": false,
+    "score": 93
+  }
+}

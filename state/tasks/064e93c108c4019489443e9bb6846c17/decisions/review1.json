@@ -1,0 +1,35 @@
+{
+  "findings": [
+    {
+      "location": "Paragraph 5",
+      "severity": "major",
+      "source_quote": "“carrying the gospel to the Indians and backwoods people of Canada”",
+      "suggested_fix": "“akiwapelekea Injili Watu wa Asili wa Kanada na watu wa maeneo ya mbali ya Kanada”",
+      "translation_quote": "“kuwapelekea Injili Wahindi na watu wa maeneo ya mbali ya Kanada”"
+    },
+    {
+      "location": "Quote beginning “But have we the Enduement of Power?”",
+      "severity": "major",
+      "source_quote": "“But have we the Enduement of Power?”",
+      "suggested_fix": "“Je, tumejaliwa nguvu?”",
+      "translation_quote": "“Je, tunao Utimilifu wa Nguvu?”"
+    },
+    {
+      "location": "Quote beginning “But have we the Enduement of Power?”",
+      "severity": "major",
+      "source_quote": "“Men will break down in our meetings and sob out their sins to God.”",
+      "suggested_fix": "“Watu wataguswa sana katika mikutano yetu na kulia huku wakiziungama dhambi zao kwa Mungu.”",
+      "translation_quote": "“Watu watavunjika moyo katika mikutano yetu na kulia, wakiziungama dhambi zao kwa Mungu.”"
+    },
+    {
+      "location": "Quote beginning “But have we the Enduement of Power?”",
+      "severity": "major",
+      "source_quote": "“souls will break down under my preaching”",
+      "suggested_fix": "“watu wataguswa sana chini ya mahubiri yangu”",
+      "translation_quote": "“watu watavunjika moyo chini ya mahubiri yangu”"
+    }
+  ],
+  "outcome": "quality_rejection",
+  "reason": null,
+  "stage": "review1"
+}

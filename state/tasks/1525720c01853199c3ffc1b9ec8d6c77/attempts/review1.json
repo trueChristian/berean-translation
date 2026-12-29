@@ -1,0 +1,32 @@
+{
+  "received_at": "2026-12-29T18:39:33+00:00",
+  "response": {
+    "content": "{\"findings\":[{\"location\":\"가사, 후렴 2행\",\"severity\":\"minor\",\"source_quote\":\"Far above this world of strife;\",\"suggested_fix\":\"다툼 많은 이 세상 훨씬 위에서;\",\"translation_quote\":\"다툼 많은 이 세상 저 너머에서;\"}],\"findings_complete\":true,\"passed\":true,\"score\":97}",
+    "content_bytes": 293,
+    "content_evidence_truncated": false,
+    "content_sha256": "e2ae3005bf89a170c48bcaf46fda37b756dc8d71fa755ddc89ee58fa5f48fa74",
+    "finish_reason": "stop",
+    "model": "gpt-6-luna",
+    "outcome": "structured_response",
+    "provider_failure": null,
+    "usage": {
+      "completion_tokens": 640,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 540,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 2354,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 1251,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 2994
+    }
+  },
+  "review_attempts": 1,
+  "stage": "review1",
+  "translation_attempts": 1
+}

@@ -1,0 +1,52 @@
+{
+  "provenance": {
+    "model": "gpt-6-luna",
+    "request_id": "dab64f7e-dc00-4f86-82b4-abbdaae2d017",
+    "response_id": "chatcmpl-F0WKOVOpBP1JDc1XDETvalOO72EFS",
+    "usage": {
+      "completion_tokens": 717,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 434,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 4108,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 3005,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 4825
+    }
+  },
+  "received_at": "2026-12-29T18:39:33+00:00",
+  "result": {
+    "findings": [
+      {
+        "location": "HTML, paragraph beginning « Lorsque vous êtes en contact… »",
+        "severity": "minor",
+        "source_quote": "“When a brother is discouraged and feels like a failure”",
+        "suggested_fix": "Remplacer « se sent incapable » par « a l’impression d’être un échec » ou « se croit en échec » pour conserver l’idée de se sentir comme un raté.",
+        "translation_quote": "« Lorsqu’un frère est découragé et se sent incapable »"
+      },
+      {
+        "location": "HTML, paragraphe citant Ésaïe 50:4",
+        "severity": "minor",
+        "source_quote": "“him that is weary”",
+        "suggested_fix": "Remplacer « celui qui est abattu » par « celui qui est las » ou « celui qui est fatigué » pour restituer l’idée de lassitude.",
+        "translation_quote": "« celui qui est abattu »"
+      },
+      {
+        "location": "HTML, paragraphe commençant par « Cet exercice simple pourrait… »",
+        "severity": "minor",
+        "source_quote": "“a thankful, appreciative spirit”",
+        "suggested_fix": "Remplacer « un esprit reconnaissant et appréciatif » par « un esprit reconnaissant et plein de gratitude ».",
+        "translation_quote": "« un esprit reconnaissant et appréciatif »"
+      }
+    ],
+    "findings_complete": true,
+    "passed": true,
+    "score": 97
+  }
+}

@@ -1,0 +1,32 @@
+{
+  "received_at": "2026-12-29T18:39:19+00:00",
+  "response": {
+    "content": "{\"findings\":[{\"location\":\"시 5연, 첫 행\",\"severity\":\"major\",\"source_quote\":\"Propriety was there unknown,\",\"suggested_fix\":\"사유재산이라는 개념은 그들 가운데 없었네,\",\"translation_quote\":\"체면 따위는 그들 가운데 없었고,\"}],\"findings_complete\":true,\"passed\":false,\"score\":93}",
+    "content_bytes": 308,
+    "content_evidence_truncated": false,
+    "content_sha256": "5943b12b83699537399a6f268ce716fa4ba59f552701ed683f04b649bf78ed37",
+    "finish_reason": "stop",
+    "model": "gpt-6-luna",
+    "outcome": "structured_response",
+    "provider_failure": null,
+    "usage": {
+      "completion_tokens": 872,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 772,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 5390,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 5387,
+        "cached_tokens": 0
+      },
+      "total_tokens": 6262
+    }
+  },
+  "review_attempts": 1,
+  "stage": "review1",
+  "translation_attempts": 1
+}

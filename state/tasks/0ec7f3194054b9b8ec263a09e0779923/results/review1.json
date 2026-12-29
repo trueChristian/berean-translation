@@ -1,0 +1,38 @@
+{
+  "provenance": {
+    "model": "gpt-6-luna",
+    "request_id": "ff782a82-37a7-4ca7-bbdc-6b9a87e6addc",
+    "response_id": "chatcmpl-F0WK7sGUB2FG4o289CAeUEjtlwdJk",
+    "usage": {
+      "completion_tokens": 571,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 479,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 3625,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 2522,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 4196
+    }
+  },
+  "received_at": "2026-12-29T18:39:30+00:00",
+  "result": {
+    "findings": [
+      {
+        "location": "Absatz 8, Verweis auf das Jahrhundert",
+        "severity": "minor",
+        "source_quote": "in the 21<sup>st</sup> century",
+        "suggested_fix": "in the 21. Jahrhundert",
+        "translation_quote": "im 21<sup>st</sup> Jahrhundert"
+      }
+    ],
+    "findings_complete": true,
+    "passed": true,
+    "score": 98
+  }
+}

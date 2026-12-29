@@ -1,0 +1,32 @@
+{
+  "received_at": "2026-12-29T18:39:30+00:00",
+  "response": {
+    "content": "{\"findings\":[{\"location\":\"HTML, final letter from Zimbabwe, greeting paragraph\",\"severity\":\"major\",\"source_quote\":\"“our soon coming Lord and Savior of this world”\",\"suggested_fix\":\"“onze spoedig komende Heer en Redder van deze wereld”\",\"translation_quote\":\"“onze Heer en Redder, die spoedig zal komen om deze wereld te redden”\"},{\"location\":\"HTML, opening paragraph\",\"severity\":\"minor\",\"source_quote\":\"“a free flow of edification, inspiration and burden from us to you, and you to us”\",\"suggested_fix\":\"Vertaal “burden” als het delen of dragen van lasten, bijvoorbeeld: “een vrije stroom van opbouw, inspiratie en het delen van lasten, van ons naar jullie en van jullie naar ons.”\",\"translation_quote\":\"“een vrije stroom van opbouw, inspiratie en betrokkenheid op gang brengen, van ons naar jullie en van jullie naar ons”\"}],\"findings_complete\":true,\"passed\":false,\"score\":92}",
+    "content_bytes": 904,
+    "content_evidence_truncated": false,
+    "content_sha256": "05e25d4ed58af82aecf365cda786289c99ad4f73ede5931ff68e0962f918bffa",
+    "finish_reason": "stop",
+    "model": "gpt-6-luna",
+    "outcome": "structured_response",
+    "provider_failure": null,
+    "usage": {
+      "completion_tokens": 682,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 463,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 4041,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 2938,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 4723
+    }
+  },
+  "review_attempts": 1,
+  "stage": "review1",
+  "translation_attempts": 1
+}

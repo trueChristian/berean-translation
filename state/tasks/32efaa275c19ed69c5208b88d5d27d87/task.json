@@ -5,7 +5,6 @@
   "autonomous_recovery": false,
   "base_html_sha256": null,
   "base_metadata_sha256": null,
-  "batch": "504ffc3f21a4472e8e88d1c1df88385d",
   "campaign": "auto-7b6003d0ed86329482c50ebb2647951fb6a770eaa0f8e522466c5afc2e0a1b2e",
   "created_at": "2026-12-04T12:24:35+00:00",
   "events": [
@@ -28,10 +27,45 @@
         },
         "total_tokens": 13683
       }
+    },
+    {
+      "model": "gpt-6-luna",
+      "stage": "review1",
+      "usage": {
+        "completion_tokens": 692,
+        "completion_tokens_details": {
+          "accepted_prediction_tokens": 0,
+          "audio_tokens": 0,
+          "reasoning_tokens": 493,
+          "rejected_prediction_tokens": 0
+        },
+        "prompt_tokens": 13984,
+        "prompt_tokens_details": {
+          "audio_tokens": 0,
+          "cache_write_tokens": 12881,
+          "cached_tokens": 1100
+        },
+        "total_tokens": 14676
+      }
     }
   ],
   "failure_kind": "structured_response",
-  "findings": [],
+  "findings": [
+    {
+      "location": "Proverbs 31:19, verse quotation",
+      "severity": "major",
+      "source_quote": "She layeth her hands to the spindle, and her hands hold the distaff.",
+      "suggested_fix": "Vertaal de voorwerpen overeenkomstig de bron: “Zij legt haar handen aan het spinnewiel en haar handen houden de spinrok vast.”",
+      "translation_quote": "Zij steekt haar handen uit naar het spinnewiel en haar handen houden de spil vast."
+    },
+    {
+      "location": "Proverbs 31:22, verse quotation",
+      "severity": "major",
+      "source_quote": "her clothing is silk and purple.",
+      "suggested_fix": "Vervang “fijn linnen” door “zijde”, bijvoorbeeld: “haar kleding is van zijde en purper.”",
+      "translation_quote": "haar kleding is van fijn linnen en purper."
+    }
+  ],
   "id": "32efaa275c19ed69c5208b88d5d27d87",
   "issue_id": "5a267233-b126-4092-a82b-2cd2ed4884af",
   "language": "nld",
@@ -120,11 +154,13 @@
     }
   },
   "protected": false,
+  "quality_score": 91,
   "rejection_reason": "Audit the full candidate against the authoritative English and substantiate each finding",
   "review_attempts": 1,
   "review_model": "gpt-6-luna",
+  "review_model_actual": "gpt-6-luna",
   "source_snapshot": "state/sources/4fefa5472e0d07b148d49a7b032772fb36eba19d28aac699cd787b53a738d123.json",
-  "stage": "review1",
+  "stage": "correct",
   "stage_budget": {
     "initial_stage": "translate",
     "max_candidate_bytes": 120000,
@@ -138,7 +174,7 @@
     "total_reserved_usd": 0.129294,
     "version": 1
   },
-  "status": "in_batch",
+  "status": "queued",
   "translation_attempts": 1,
   "translation_key": "021154e68bad210f90b82af6c2e683c06ab443860b61f717ad491da3fbfe2e55",
   "translation_model_actual": "gpt-6-luna"

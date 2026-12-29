@@ -1,0 +1,14 @@
+{
+  "findings": [
+    {
+      "location": "Paragraph beginning “Zaidi ya hayo, nilikuwa nikifanikiwa katika biashara yangu”",
+      "severity": "minor",
+      "source_quote": "“had advised me to look into joining a Country Club”",
+      "suggested_fix": "Replace “klabu ya nchi” with “klabu ya kijamii ya wanachama” (or another natural Kiswahili rendering of a country club), to avoid suggesting a club associated with a country.",
+      "translation_quote": "“alikuwa amenishauri nifikirie kujiunga na klabu ya nchi”"
+    }
+  ],
+  "outcome": "quality_pass",
+  "reason": null,
+  "stage": "review1"
+}

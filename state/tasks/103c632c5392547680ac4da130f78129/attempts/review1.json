@@ -1,0 +1,32 @@
+{
+  "received_at": "2026-12-29T18:39:30+00:00",
+  "response": {
+    "content": "{\"findings\":[{\"location\":\"HTML, lyric stanza beginning “All this life is blissful sunshine”\",\"severity\":\"minor\",\"source_quote\":\"All this life is blissful sunshine,\",\"suggested_fix\":\"Tutta questa vita è un sole radioso,\",\"translation_quote\":\"Tutta questa vita è un sole beato,\"}],\"findings_complete\":true,\"passed\":true,\"score\":98}",
+    "content_bytes": 335,
+    "content_evidence_truncated": false,
+    "content_sha256": "7cf097f8342c4afefa31dd7b05e1eb0752d93081008ab95b4d48c834c99acc80",
+    "finish_reason": "stop",
+    "model": "gpt-6-luna",
+    "outcome": "structured_response",
+    "provider_failure": null,
+    "usage": {
+      "completion_tokens": 531,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 436,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 2268,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 1165,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 2799
+    }
+  },
+  "review_attempts": 1,
+  "stage": "review1",
+  "translation_attempts": 1
+}

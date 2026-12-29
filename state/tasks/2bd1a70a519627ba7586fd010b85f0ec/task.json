@@ -5,7 +5,6 @@
   "autonomous_recovery": false,
   "base_html_sha256": null,
   "base_metadata_sha256": null,
-  "batch": "504ffc3f21a4472e8e88d1c1df88385d",
   "campaign": "auto-7b6003d0ed86329482c50ebb2647951fb6a770eaa0f8e522466c5afc2e0a1b2e",
   "created_at": "2026-12-04T12:24:35+00:00",
   "events": [
@@ -28,10 +27,45 @@
         },
         "total_tokens": 8803
       }
+    },
+    {
+      "model": "gpt-6-luna",
+      "stage": "review1",
+      "usage": {
+        "completion_tokens": 1013,
+        "completion_tokens_details": {
+          "accepted_prediction_tokens": 0,
+          "audio_tokens": 0,
+          "reasoning_tokens": 802,
+          "rejected_prediction_tokens": 0
+        },
+        "prompt_tokens": 9137,
+        "prompt_tokens_details": {
+          "audio_tokens": 0,
+          "cache_write_tokens": 8034,
+          "cached_tokens": 1100
+        },
+        "total_tokens": 10150
+      }
     }
   ],
   "failure_kind": "structured_response",
-  "findings": [],
+  "findings": [
+    {
+      "location": "ঈশ্বরভীরু অনুশীলনের শক্তি, প্রথম তালিকাভুক্ত অনুচ্ছেদ",
+      "severity": "major",
+      "source_quote": "God was molding Amy through a Mother’s hands without her knowing it.",
+      "suggested_fix": "মা নিজে তা না জেনেই ঈশ্বর মায়ের হাতের মাধ্যমে অ্যামিকে গড়ে তুলছিলেন।",
+      "translation_quote": "মা নিজে তা না জেনেই ঈশ্বরের হাতের মাধ্যমে অ্যামিকে গড়ে তুলছিলেন।"
+    },
+    {
+      "location": "যিশুর মতো এক জীবন, গীতসংহিতা ১-সংক্রান্ত বাক্য",
+      "severity": "major",
+      "source_quote": "Its leaves did not wither either",
+      "suggested_fix": "তার পাতাও শুকিয়ে যেত না",
+      "translation_quote": "তার পাতাও ঝরে পড়ত না"
+    }
+  ],
   "id": "2bd1a70a519627ba7586fd010b85f0ec",
   "issue_id": "5a267233-b126-4092-a82b-2cd2ed4884af",
   "language": "ben",
@@ -120,11 +154,13 @@
     }
   },
   "protected": false,
+  "quality_score": 94,
   "rejection_reason": "Audit the full candidate against the authoritative English and substantiate each finding",
   "review_attempts": 1,
   "review_model": "gpt-6-luna",
+  "review_model_actual": "gpt-6-luna",
   "source_snapshot": "state/sources/4ef2893db57fce729b32cdf027505d043129fc747c8cd33bb6b8434fd899a3d6.json",
-  "stage": "review1",
+  "stage": "correct",
   "stage_budget": {
     "initial_stage": "translate",
     "max_candidate_bytes": 120000,
@@ -138,7 +174,7 @@
     "total_reserved_usd": 0.09,
     "version": 1
   },
-  "status": "in_batch",
+  "status": "queued",
   "translation_attempts": 1,
   "translation_key": "6f3bcc1cfeed301f756d83da49eb73b0e242aaebb8ebcae6e84879a63c442724",
   "translation_model_actual": "gpt-6-luna"

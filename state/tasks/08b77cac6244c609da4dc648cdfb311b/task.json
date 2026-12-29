@@ -5,7 +5,6 @@
   "autonomous_recovery": false,
   "base_html_sha256": null,
   "base_metadata_sha256": null,
-  "batch": "504ffc3f21a4472e8e88d1c1df88385d",
   "campaign": "auto-7b6003d0ed86329482c50ebb2647951fb6a770eaa0f8e522466c5afc2e0a1b2e",
   "created_at": "2026-12-04T12:24:35+00:00",
   "events": [
@@ -28,10 +27,46 @@
         },
         "total_tokens": 5726
       }
+    },
+    {
+      "model": "gpt-6-luna",
+      "stage": "review1",
+      "usage": {
+        "completion_tokens": 1009,
+        "completion_tokens_details": {
+          "accepted_prediction_tokens": 0,
+          "audio_tokens": 0,
+          "reasoning_tokens": 774,
+          "rejected_prediction_tokens": 0
+        },
+        "prompt_tokens": 6044,
+        "prompt_tokens_details": {
+          "audio_tokens": 0,
+          "cache_write_tokens": 4941,
+          "cached_tokens": 1100
+        },
+        "total_tokens": 7053
+      }
     }
   ],
   "failure_kind": "structured_response",
-  "findings": [],
+  "findings": [
+    {
+      "location": "الاقتباس في فصل «صعوبات تتعلق بالإخفاقات»، الفقرة الثانية",
+      "severity": "minor",
+      "source_quote": "The highway of holiness is not a place, but a way.",
+      "suggested_fix": "استبدل «فطريق القداسة السريع» بـ«فطريق القداسة الرئيسي» أو «فطريق القداسة الممهّد»؛ فكلمة «السريع» توحي بالسرعة لا بالطريق العام المقصود.",
+      "translation_quote": "فطريق القداسة السريع ليس مكانًا، بل طريقًا."
+    },
+    {
+      "location": "الجملة الختامية في مربع التوفر",
+      "severity": "minor",
+      "source_quote": "is available through your local bookstore.",
+      "suggested_fix": "لتوضيح أن المقصود متجر كتب لا مكتبة عامة، استبدل «متاح في مكتبتك المحلية» بـ«متاح عبر متجر الكتب المحلي».",
+      "translation_quote": "متاح في مكتبتك المحلية."
+    }
+  ],
+  "finished_at": "2026-12-29T18:39:25+00:00",
   "id": "08b77cac6244c609da4dc648cdfb311b",
   "issue_id": "58e5607a-c1e0-472f-9c84-1527f23cc887",
   "language": "ara",
@@ -120,9 +155,11 @@
     }
   },
   "protected": false,
+  "quality_score": 97,
   "rejection_reason": "Audit the full candidate against the authoritative English and substantiate each finding",
   "review_attempts": 1,
   "review_model": "gpt-6-luna",
+  "review_model_actual": "gpt-6-luna",
   "source_snapshot": "state/sources/f5ca834c83718db49cbe7c10e55727b03a2e583f1b998d9f576ba2ebe854dede.json",
   "stage": "review1",
   "stage_budget": {
@@ -138,7 +175,7 @@
     "total_reserved_usd": 0.088585,
     "version": 1
   },
-  "status": "in_batch",
+  "status": "complete",
   "translation_attempts": 1,
   "translation_key": "42d82edf27ac3c0fcefba4f7008aaecf5f8928dc8babc1edd8deada52a3ce0f3",
   "translation_model_actual": "gpt-6-luna"

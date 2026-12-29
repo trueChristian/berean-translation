@@ -1,0 +1,14 @@
+{
+  "findings": [
+    {
+      "location": "Article paragraphs beginning “You see, Jesus wants His church to burn” and “First, the water”",
+      "severity": "major",
+      "source_quote": "“the coal of total consecration”; “chunks of high-grade consecration”",
+      "suggested_fix": "Replace نذر و نیاز in both places with a rendering of consecration, such as مکمل سپردگی: “مکمل سپردگی کا کوئلہ” and “اعلیٰ درجے کی مکمل سپردگی کے کچھ ٹکڑے”.",
+      "translation_quote": "“مکمل نذر و نیاز کا کوئلہ”; “اعلیٰ درجے کی نذر و نیاز کے کچھ ٹکڑے”"
+    }
+  ],
+  "outcome": "quality_rejection",
+  "reason": null,
+  "stage": "review1"
+}

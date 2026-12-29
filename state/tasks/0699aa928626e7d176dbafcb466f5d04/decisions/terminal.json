@@ -1,0 +1,14 @@
+{
+  "findings": [
+    {
+      "location": "Article, paragraph beginning “Und so verhält es sich auch mit Kohle”; 21st-century phrase",
+      "severity": "minor",
+      "source_quote": "“in the 21<sup>st</sup> century”",
+      "suggested_fix": "“im 21.<sup>.</sup> Jahrhundert”",
+      "translation_quote": "“im 21.<sup>sten</sup> Jahrhundert”"
+    }
+  ],
+  "outcome": "complete",
+  "reason": null,
+  "stage": "terminal"
+}

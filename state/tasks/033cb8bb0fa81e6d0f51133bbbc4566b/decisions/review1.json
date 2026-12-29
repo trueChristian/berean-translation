@@ -1,0 +1,28 @@
+{
+  "findings": [
+    {
+      "location": "פסקה 9",
+      "severity": "minor",
+      "source_quote": "After church was over",
+      "suggested_fix": "אחרי שהסתיימה התפילה",
+      "translation_quote": "אחרי שהכנסייה הסתיימה"
+    },
+    {
+      "location": "פסקה 19",
+      "severity": "minor",
+      "source_quote": "a girl who looked just her age",
+      "suggested_fix": "ילדה שנראתה בערך בגילה",
+      "translation_quote": "ילדה שנראתה בדיוק בגילה"
+    },
+    {
+      "location": "title",
+      "severity": "minor",
+      "source_quote": "Being A Friend",
+      "suggested_fix": "להיות חברה",
+      "translation_quote": "להיות חברה טובה"
+    }
+  ],
+  "outcome": "quality_pass",
+  "reason": null,
+  "stage": "review1"
+}

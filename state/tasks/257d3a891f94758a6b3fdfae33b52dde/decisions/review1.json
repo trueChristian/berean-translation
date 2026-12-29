@@ -1,0 +1,21 @@
+{
+  "findings": [
+    {
+      "location": "HTML blockquote, sentence 2",
+      "severity": "major",
+      "source_quote": "The beauty of God’s peace shines out of an ordered life.",
+      "suggested_fix": "Красота Божьего покоя сияет в упорядоченной жизни.",
+      "translation_quote": "Красота Божьего мира сияет в упорядоченной жизни."
+    },
+    {
+      "location": "Paragraph beginning «Я выросла в семье…», sentence 8",
+      "severity": "minor",
+      "source_quote": "By the time my six sisters and I got married and started homes of our own",
+      "suggested_fix": "К тому времени, когда мы с шестью моими сёстрами вышли замуж и устроили собственные дома",
+      "translation_quote": "К тому времени, когда мы с шестью моими сёстрами вышли замуж и обзавелись собственными домами"
+    }
+  ],
+  "outcome": "quality_rejection",
+  "reason": null,
+  "stage": "review1"
+}

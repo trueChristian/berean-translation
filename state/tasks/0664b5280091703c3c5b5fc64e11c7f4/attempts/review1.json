@@ -1,0 +1,32 @@
+{
+  "received_at": "2026-12-29T18:39:23+00:00",
+  "response": {
+    "content": "{\"findings\":[{\"location\":\"Paragraph beginning «Det tredje og mest kjetterske punktet»\",\"severity\":\"major\",\"source_quote\":\"“Appeals to Mary, used rarely and with much hesitation in the 3rd century”\",\"suggested_fix\":\"Endre «på 300-tallet» til «på 200-tallet» for å bevare henvisningen til det tredje århundret.\",\"translation_quote\":\"«Bønner til Maria, som på 300-tallet ble brukt sjelden og med stor nøling»\"}],\"findings_complete\":true,\"passed\":false,\"score\":93}",
+    "content_bytes": 479,
+    "content_evidence_truncated": false,
+    "content_sha256": "9ea1dfcb2c1ab2db5d7ba602b27a45d46377764452bcd913f05c3d6047f53a53",
+    "finish_reason": "stop",
+    "model": "gpt-6-luna",
+    "outcome": "structured_response",
+    "provider_failure": null,
+    "usage": {
+      "completion_tokens": 1023,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 878,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 8519,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 7416,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 9542
+    }
+  },
+  "review_attempts": 1,
+  "stage": "review1",
+  "translation_attempts": 1
+}

@@ -1,0 +1,28 @@
+{
+  "findings": [
+    {
+      "location": "सूची, मद 18, पहला वाक्य",
+      "severity": "major",
+      "source_quote": "“Some try to use the average life expectancy of the population in developing countries to prove the superiority of conventional medicines.”",
+      "suggested_fix": "“कुछ लोग विकासशील देशों की आबादी की औसत जीवन-प्रत्याशा का उपयोग यह साबित करने के लिए करते हैं कि आधुनिक प्रचलित चिकित्सा-पद्धतियाँ श्रेष्ठ हैं।”",
+      "translation_quote": "“कुछ लोग विकासशील देशों की आबादी की औसत जीवन-प्रत्याशा का उपयोग यह साबित करने के लिए करते हैं कि पारंपरिक औषधियाँ श्रेष्ठ हैं।”"
+    },
+    {
+      "location": "सूची, मद 18; साथ ही लेख में ‘conventional medicine/doctors’ वाले अन्य संदर्भ",
+      "severity": "major",
+      "source_quote": "“conventional medicines”; “conventional doctor”; “conventional medicine”",
+      "suggested_fix": "इन संदर्भों में “conventional” के लिए “प्रचलित” या “आधुनिक प्रचलित” का प्रयोग करें, “पारंपरिक” का नहीं। उदाहरण: “पारंपरिक चिकित्सा नई है” को “आधुनिक प्रचलित चिकित्सा नई है” करें।",
+      "translation_quote": "“पारंपरिक औषधियाँ”; “पारंपरिक डॉक्टर”; “पारंपरिक चिकित्सा”"
+    },
+    {
+      "location": "सूची, मद 6, उत्पत्ति 1:29 का उद्धरण",
+      "severity": "major",
+      "source_quote": "“I have given you every herb bearing seed, which is upon the face of all the earth”",
+      "suggested_fix": "“मैंने तुम्हें सारी पृथ्वी पर की हर बीज देने वाली वनस्पति दी है”",
+      "translation_quote": "“जितने बीज वाले छोटे-छोटे पेड़ सारी पृथ्वी के ऊपर हैं”"
+    }
+  ],
+  "outcome": "quality_rejection",
+  "reason": null,
+  "stage": "review1"
+}

@@ -1,0 +1,38 @@
+{
+  "provenance": {
+    "model": "gpt-6-luna",
+    "request_id": "4e7bd29a-3042-427e-a46c-6f4179f149b3",
+    "response_id": "chatcmpl-F0WLbChId63JIkYYExiLobcmYSFBz",
+    "usage": {
+      "completion_tokens": 696,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 512,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 6296,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 5193,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 6992
+    }
+  },
+  "received_at": "2026-12-29T18:39:38+00:00",
+  "result": {
+    "findings": [
+      {
+        "location": "Kutipan Wahyu 5:9–10",
+        "severity": "major",
+        "source_quote": "“hast redeemed us to God by thy blood” and “And hast made us unto our God kings and priests”",
+        "suggested_fix": "Ubah “membeli mereka bagi Allah” menjadi “membeli kami bagi Allah” dan “menjadikan mereka raja-raja dan imam-imam” menjadi “menjadikan kami raja-raja dan imam-imam” agar kata ganti orang pertama dalam kutipan tetap terjaga.",
+        "translation_quote": "“dengan darah-Mu Engkau telah membeli mereka bagi Allah” dan “Engkau telah menjadikan mereka raja-raja dan imam-imam bagi Allah kita”"
+      }
+    ],
+    "findings_complete": true,
+    "passed": false,
+    "score": 93
+  }
+}

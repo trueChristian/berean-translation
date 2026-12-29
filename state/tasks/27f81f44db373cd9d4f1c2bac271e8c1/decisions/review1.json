@@ -1,0 +1,21 @@
+{
+  "findings": [
+    {
+      "location": "Paragraph beginning «ولكن حين شرع يسوع في السنوات الأخيرة الحاسمة»",
+      "severity": "major",
+      "source_quote": "“and true to her faith, Jesus does have the solution.”",
+      "suggested_fix": "استبدل «وصدقًا لإيمانه، كان لدى يسوع الحل بالفعل» بـ«ووفاءً لإيمانها، كان لدى يسوع الحل بالفعل» لتبقى الإشارة إلى إيمان مريم كما في المصدر.",
+      "translation_quote": "«وصدقًا لإيمانه، كان لدى يسوع الحل بالفعل»"
+    },
+    {
+      "location": "Paragraph beginning «ومهما بدت هذه التعقيدات العقائدية سخيفة»",
+      "severity": "major",
+      "source_quote": "“The miracle of His holiness lies not in the fact that Christ was divine—it lies in the fact that not only was He human, but He was also blameless, sinless, and perfect.”",
+      "suggested_fix": "استبدل «بل تكمن في أنه لم يكن إنسانًا فحسب، بل كان أيضًا بلا لوم، بلا خطيئة وكاملًا» بـ«بل تكمن في أنه كان إنسانًا، وكان أيضًا بلا لوم، بلا خطيئة وكاملًا»؛ فالصياغة الحالية تنفي أنه كان إنسانًا فحسب، بينما المصدر يؤكد إنسانيته.",
+      "translation_quote": "«بل تكمن في أنه لم يكن إنسانًا فحسب، بل كان أيضًا بلا لوم، بلا خطيئة وكاملًا»"
+    }
+  ],
+  "outcome": "quality_rejection",
+  "reason": null,
+  "stage": "review1"
+}

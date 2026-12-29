@@ -1,0 +1,14 @@
+{
+  "findings": [
+    {
+      "location": "Paragraph beginning “De ogen zien de vrouw…”; quotation of Spreuken 23:31",
+      "severity": "minor",
+      "source_quote": "when it is red",
+      "suggested_fix": "Vervang ‘wanneer hij rood ziet’ door ‘wanneer hij rood is’.",
+      "translation_quote": "wanneer hij rood ziet"
+    }
+  ],
+  "outcome": "complete",
+  "reason": null,
+  "stage": "terminal"
+}

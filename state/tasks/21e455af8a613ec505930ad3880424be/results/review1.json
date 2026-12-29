@@ -1,0 +1,59 @@
+{
+  "provenance": {
+    "model": "gpt-6-luna",
+    "request_id": "0e7cd401-bea7-4f4a-9d7a-a29f16e20a19",
+    "response_id": "chatcmpl-F0WK5lkDifvqUvK1V7eWIVuPsonbg",
+    "usage": {
+      "completion_tokens": 890,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 512,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 4169,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 3066,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 5059
+    }
+  },
+  "received_at": "2026-12-29T18:39:40+00:00",
+  "result": {
+    "findings": [
+      {
+        "location": "HTML, paragraph 2 (Luke 4:22 quotation)",
+        "severity": "major",
+        "source_quote": "“And all bare him witness, and wondered at the gracious words which proceeded out of his mouth.”",
+        "suggested_fix": "«Alle vitnet om ham og undret seg over de nådefulle ordene som kom fra hans munn.»",
+        "translation_quote": "«Alle ga ham sin tilslutning og undret seg over de nådefulle ordene som kom fra hans munn.»"
+      },
+      {
+        "location": "HTML, paragraph 2 (Psalm reference)",
+        "severity": "major",
+        "source_quote": "Psalm 45:2",
+        "suggested_fix": "Change «Salme 45:3» to «Salme 45:2».",
+        "translation_quote": "Salme 45:3"
+      },
+      {
+        "location": "HTML, paragraph 6 (Isaiah 50:4 quotation)",
+        "severity": "major",
+        "source_quote": "“The Lord GOD hath given me the tongue of the learned, that I should know how to speak a word in season to him that is weary.”",
+        "suggested_fix": "«Herren Gud har gitt meg en lærds tunge, så jeg kan vite hvordan jeg skal tale et ord i rette tid til den trette.»",
+        "translation_quote": "«Herren Gud har gitt meg en disippels tunge, så jeg kan styrke den trette med et ord.»"
+      },
+      {
+        "location": "HTML, paragraph 5",
+        "severity": "minor",
+        "source_quote": "“the church janitor”",
+        "suggested_fix": "Replace «kirketjeneren» with «vaktmesteren i kirken» to retain the janitorial role.",
+        "translation_quote": "«kirketjeneren»"
+      }
+    ],
+    "findings_complete": true,
+    "passed": false,
+    "score": 88
+  }
+}

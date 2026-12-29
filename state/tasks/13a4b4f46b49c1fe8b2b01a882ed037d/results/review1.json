@@ -1,0 +1,38 @@
+{
+  "provenance": {
+    "model": "gpt-6-luna",
+    "request_id": "4a424088-8780-4215-a226-265dcb6c4d69",
+    "response_id": "chatcmpl-F0WKD3VUS0Uh1nt7wInCx6T8o3KrA",
+    "usage": {
+      "completion_tokens": 737,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 604,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 9976,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 8873,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 10713
+    }
+  },
+  "received_at": "2026-12-29T18:39:32+00:00",
+  "result": {
+    "findings": [
+      {
+        "location": "Footnote 2",
+        "severity": "major",
+        "source_quote": "“Electromagnetic radiation are pulses of ‘magnetic waves’ that travel through the air.”",
+        "suggested_fix": "Retain the source’s reference to frequencies rather than changing it to wavelengths: “... die in feite zeer korte frequenties van elektromagnetische golven zijn.”",
+        "translation_quote": "“... die zijn in feite zeer korte golflengten van elektromagnetische golven.”"
+      }
+    ],
+    "findings_complete": true,
+    "passed": false,
+    "score": 94
+  }
+}

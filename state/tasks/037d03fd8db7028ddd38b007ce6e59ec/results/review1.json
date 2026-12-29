@@ -1,0 +1,52 @@
+{
+  "provenance": {
+    "model": "gpt-6-luna",
+    "request_id": "361ad4d2-bf0d-4552-8597-a806b66e112b",
+    "response_id": "chatcmpl-F0WKp5l8ZPRa4IUoe8U35qdqIZED0",
+    "usage": {
+      "completion_tokens": 1012,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 664,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 5668,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 4565,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 6680
+    }
+  },
+  "received_at": "2026-12-29T18:39:22+00:00",
+  "result": {
+    "findings": [
+      {
+        "location": "Paragraph introducing the quotation on “the lack of soul travail”; quoted paragraph, especially its final two sentences",
+        "severity": "major",
+        "source_quote": "“the lack of soul travail”; “nothing, absolutely nothing short of soul-travail will bring forth spiritual children! ... That was true travail.”",
+        "suggested_fix": "Use wording that conveys spiritual labor or striving for souls, such as “geestelijke worsteling om zielen” or “worsteling voor verloren zielen,” consistently in the introduction and quotation.",
+        "translation_quote": "“het gebrek aan zielennood”; “niets, absoluut niets dan zielennood zal geestelijke kinderen voortbrengen! ... Dat was ware zielennood.”"
+      },
+      {
+        "location": "Paragraph describing the book’s contents",
+        "severity": "minor",
+        "source_quote": "“first hand journal accounts”",
+        "suggested_fix": "Replace “verslagen uit dagboeken van ooggetuigen” with “verslagen uit dagboeken uit de eerste hand” to avoid adding that the journal writers were eyewitnesses.",
+        "translation_quote": "“verslagen uit dagboeken van ooggetuigen”"
+      },
+      {
+        "location": "Quoted paragraph beginning “What are the methods of present-day Evangelism!”",
+        "severity": "minor",
+        "source_quote": "“all such public display as it is carried on in modern campaigns”",
+        "suggested_fix": "Replace the duplicated wording with “al dat publieke vertoon zoals dat bij moderne campagnes plaatsvindt”.",
+        "translation_quote": "“al die publieke vertoonvertoning zoals die bij moderne campagnes plaatsvindt”"
+      }
+    ],
+    "findings_complete": true,
+    "passed": false,
+    "score": 94
+  }
+}

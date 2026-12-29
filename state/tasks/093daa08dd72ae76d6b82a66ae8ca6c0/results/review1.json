@@ -1,0 +1,38 @@
+{
+  "provenance": {
+    "model": "gpt-6-luna",
+    "request_id": "326c1700-7508-444a-83a1-f95feda30e57",
+    "response_id": "chatcmpl-F0WKJh6k2ULwBQ3UjpflN309RLr5g",
+    "usage": {
+      "completion_tokens": 553,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 470,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 4320,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 3217,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 4873
+    }
+  },
+  "received_at": "2026-12-29T18:39:25+00:00",
+  "result": {
+    "findings": [
+      {
+        "location": "Первый абзац",
+        "severity": "minor",
+        "source_quote": "He worked long hard days",
+        "suggested_fix": "Он подолгу и тяжело работал",
+        "translation_quote": "Он работал долгими тяжёлыми днями"
+      }
+    ],
+    "findings_complete": true,
+    "passed": true,
+    "score": 98
+  }
+}

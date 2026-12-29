@@ -1,0 +1,28 @@
+{
+  "findings": [
+    {
+      "location": "Poem, line 14",
+      "severity": "minor",
+      "source_quote": "“Swings for the children, a glider for me,”",
+      "suggested_fix": "«Husker til barna, en gyngesofa til meg,»",
+      "translation_quote": "«Husker til barna, en gyngestol til meg,»"
+    },
+    {
+      "location": "Poem, line 32",
+      "severity": "minor",
+      "source_quote": "“The swing is a vine from a nearby tree,”",
+      "suggested_fix": "«Husken er en lian fra et nærliggende tre,»",
+      "translation_quote": "«Husken er en slyngplante fra et tre i nærheten,»"
+    },
+    {
+      "location": "Poem, line 38",
+      "severity": "minor",
+      "source_quote": "“Of the blessed news a Savior for them lives.”",
+      "suggested_fix": "«Om det velsignede budskapet om at en frelser lever for dem.»",
+      "translation_quote": "«Om det velsignede budskapet om at en frelser lever for dem.»"
+    }
+  ],
+  "outcome": "complete",
+  "reason": null,
+  "stage": "terminal"
+}

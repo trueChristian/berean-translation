@@ -1,0 +1,45 @@
+{
+  "provenance": {
+    "model": "gpt-6-luna",
+    "request_id": "0b62f6f3-7f4a-4523-ae42-9832ecdcf04d",
+    "response_id": "chatcmpl-F0WK5ulOUObc52Wxmjfg2aMABjQRm",
+    "usage": {
+      "completion_tokens": 939,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 790,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 2272,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 1169,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 3211
+    }
+  },
+  "received_at": "2026-12-29T18:39:40+00:00",
+  "result": {
+    "findings": [
+      {
+        "location": "Chant, troisième strophe, quatrième vers",
+        "severity": "minor",
+        "source_quote": "We are kings anointed too.",
+        "suggested_fix": "Nous aussi, nous sommes des rois oints.",
+        "translation_quote": "Nous aussi, nous sommes des rois consacrés."
+      },
+      {
+        "location": "Refrain, premier vers",
+        "severity": "minor",
+        "source_quote": "I am reigning, sweetly reigning,",
+        "suggested_fix": "Je règne, je règne avec bonheur,",
+        "translation_quote": "Je règne, je règne en douceur,"
+      }
+    ],
+    "findings_complete": true,
+    "passed": true,
+    "score": 97
+  }
+}

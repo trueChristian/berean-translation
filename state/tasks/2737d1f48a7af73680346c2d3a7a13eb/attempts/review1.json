@@ -1,0 +1,32 @@
+{
+  "received_at": "2026-12-29T18:39:43+00:00",
+  "response": {
+    "content": "{\"findings\":[{\"location\":\"Paragraf kedua\",\"severity\":\"minor\",\"source_quote\":\"“he was their revivalist / evangelist”\",\"suggested_fix\":\"“ia adalah penginjil dan penggerak kebangunan rohani mereka”\",\"translation_quote\":\"“ia adalah penginjil/kebangunan rohaniwan mereka”\"}],\"findings_complete\":true,\"passed\":true,\"score\":98}",
+    "content_bytes": 332,
+    "content_evidence_truncated": false,
+    "content_sha256": "9d4ed70930a1b169e19978f8e5f4e8dc91dee64c2ea7ed58c5b3330044b85674",
+    "finish_reason": "stop",
+    "model": "gpt-6-luna",
+    "outcome": "structured_response",
+    "provider_failure": null,
+    "usage": {
+      "completion_tokens": 609,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 512,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 7650,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 6547,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 8259
+    }
+  },
+  "review_attempts": 1,
+  "stage": "review1",
+  "translation_attempts": 1
+}

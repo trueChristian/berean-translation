@@ -1,0 +1,21 @@
+{
+  "findings": [
+    {
+      "location": "Section about the Jan/Feb ’03 issue, paragraph 1",
+      "severity": "major",
+      "source_quote": "The article on the Chinese house churches was extremely convicting.",
+      "suggested_fix": "O artigo sobre as igrejas domésticas chinesas foi extremamente tocante à consciência.",
+      "translation_quote": "O artigo sobre as igrejas domésticas chinesas foi extremamente convincente."
+    },
+    {
+      "location": "First letter, paragraph 1",
+      "severity": "minor",
+      "source_quote": "an enclosed contribution for your godly magazine",
+      "suggested_fix": "uma contribuição para sua revista de conteúdo cristão",
+      "translation_quote": "uma contribuição para sua revista piedosa"
+    }
+  ],
+  "outcome": "quality_rejection",
+  "reason": null,
+  "stage": "review1"
+}

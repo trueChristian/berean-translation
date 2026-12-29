@@ -1,0 +1,28 @@
+{
+  "findings": [
+    {
+      "location": "Spreuke 31:10, aangehaalde vers",
+      "severity": "major",
+      "source_quote": "“for her price is far above rubies.”",
+      "suggested_fix": "Vervang “korale” met “robyne” om die genoemde edelsteen te behou.",
+      "translation_quote": "“Want haar waarde is baie hoër as dié van korale.”"
+    },
+    {
+      "location": "Spreuke 31:22, aangehaalde vers",
+      "severity": "major",
+      "source_quote": "“her clothing is silk and purple.”",
+      "suggested_fix": "Vervang “fyn linne” met “sy” sodat die materiaal ooreenstem met die bron.",
+      "translation_quote": "“haar klere is van fyn linne en purper.”"
+    },
+    {
+      "location": "Spreuke 31:30, aangehaalde vers",
+      "severity": "major",
+      "source_quote": "“but a woman that feareth the Lord, she shall be praised.”",
+      "suggested_fix": "Vervang “moet geprys word” met “sal geprys word” om die toekomstige stelling te behou.",
+      "translation_quote": "“’n vrou wat die Here vrees, moet geprys word.”"
+    }
+  ],
+  "outcome": "quality_rejection",
+  "reason": null,
+  "stage": "review1"
+}

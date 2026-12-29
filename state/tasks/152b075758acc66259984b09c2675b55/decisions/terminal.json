@@ -1,0 +1,14 @@
+{
+  "findings": [
+    {
+      "location": "Quoted letter, sentence about listening to teaching",
+      "severity": "minor",
+      "source_quote": "“the sound teaching on the home”",
+      "suggested_fix": "Consider “de degelijke onderwijzing over het gezin” to avoid adding an explicit reference to the Bible that is not stated in the source.",
+      "translation_quote": "“de degelijke Bijbelse onderwijzing over het gezin”"
+    }
+  ],
+  "outcome": "complete",
+  "reason": null,
+  "stage": "terminal"
+}

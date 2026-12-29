@@ -1,0 +1,32 @@
+{
+  "received_at": "2026-12-29T18:39:44+00:00",
+  "response": {
+    "content": "{\"findings\":[{\"location\":\"Introductory paragraph, publication name\",\"severity\":\"major\",\"source_quote\":\"“This little section of The Remnant”\",\"suggested_fix\":\"Replace «Resten» with «The Remnant» to preserve the publication’s name.\",\"translation_quote\":\"“Denne lille spalten i Resten”\"},{\"location\":\"The Poor Wise Man, final sentence\",\"severity\":\"major\",\"source_quote\":\"“when he was lost at sea for fourteen days”\",\"suggested_fix\":\"Change «da han var på havet i fjorten dager» to «da han var fortapt på havet i fjorten dager».\",\"translation_quote\":\"“da han var på havet i fjorten dager”\"}],\"findings_complete\":true,\"passed\":false,\"score\":91}",
+    "content_bytes": 668,
+    "content_evidence_truncated": false,
+    "content_sha256": "a301b75904faa14c76ea3805222132c230c5bb5ceaf9b33ed97bcb2f6c841c59",
+    "finish_reason": "stop",
+    "model": "gpt-6-luna",
+    "outcome": "structured_response",
+    "provider_failure": null,
+    "usage": {
+      "completion_tokens": 587,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 414,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 4448,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 3345,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 5035
+    }
+  },
+  "review_attempts": 1,
+  "stage": "review1",
+  "translation_attempts": 1
+}

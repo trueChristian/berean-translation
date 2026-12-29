@@ -1,0 +1,38 @@
+{
+  "provenance": {
+    "model": "gpt-6-luna",
+    "request_id": "29f1579e-ebec-4006-862c-293b2120c062",
+    "response_id": "chatcmpl-F0WLKl0OqwFxXPYCS63XGt4DSbQwJ",
+    "usage": {
+      "completion_tokens": 805,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 643,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 8339,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 7236,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 9144
+    }
+  },
+  "received_at": "2026-12-29T18:39:47+00:00",
+  "result": {
+    "findings": [
+      {
+        "location": "Párrafo «La cruz que Jesús nos pide llevar no es ascetismo»",
+        "severity": "minor",
+        "source_quote": "“Ascetism is self-flagellation with an intention to merit favor with God.”",
+        "suggested_fix": "Para conservar la referencia explícita a la autoflagelación, cambiar «El ascetismo es mortificarse» por «El ascetismo es autoflagelarse» (o «flagelarse a uno mismo»).",
+        "translation_quote": "«El ascetismo es mortificarse con la intención de ganarse el favor de Dios.»"
+      }
+    ],
+    "findings_complete": true,
+    "passed": true,
+    "score": 99
+  }
+}

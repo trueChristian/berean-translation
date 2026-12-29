@@ -1,0 +1,38 @@
+{
+  "provenance": {
+    "model": "gpt-6-luna",
+    "request_id": "0119f35b-93b6-4074-9414-ffcc45adc1ba",
+    "response_id": "chatcmpl-F0WKPoAw3mfLTJFxvm9MNJFpTrfJo",
+    "usage": {
+      "completion_tokens": 921,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 740,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 5444,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 4341,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 6365
+    }
+  },
+  "received_at": "2026-12-29T18:39:40+00:00",
+  "result": {
+    "findings": [
+      {
+        "location": "Article paragraphs beginning “You see, Jesus wants His church to burn” and “First, the water”",
+        "severity": "major",
+        "source_quote": "“the coal of total consecration”; “chunks of high-grade consecration”",
+        "suggested_fix": "Replace نذر و نیاز in both places with a rendering of consecration, such as مکمل سپردگی: “مکمل سپردگی کا کوئلہ” and “اعلیٰ درجے کی مکمل سپردگی کے کچھ ٹکڑے”.",
+        "translation_quote": "“مکمل نذر و نیاز کا کوئلہ”; “اعلیٰ درجے کی نذر و نیاز کے کچھ ٹکڑے”"
+      }
+    ],
+    "findings_complete": true,
+    "passed": false,
+    "score": 93
+  }
+}

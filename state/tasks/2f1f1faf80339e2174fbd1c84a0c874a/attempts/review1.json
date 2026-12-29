@@ -1,0 +1,32 @@
+{
+  "received_at": "2026-12-29T18:39:48+00:00",
+  "response": {
+    "content": "{\"findings\":[{\"location\":\"पूरे लेख में—प्रारंभिक अनुच्छेदों में, “माँ और पिता कारमाइकल” खंड में (1859 की जागृति, उसके प्रभाव और उसके बाद के संदर्भ), “पुनरुत्थान का व्यावहारिक पक्ष” शीर्षक में और समापन में पुनरुत्थान की धाराओं के उल्लेख में\",\"severity\":\"major\",\"source_quote\":\"“the context of revival”; “The revival fires of 1859”; “Then revival came”; “these fresh streams of revival”\",\"suggested_fix\":\"जहाँ अंग्रेज़ी में “revival” है, वहाँ संदर्भानुसार “आत्मिक जागृति” या “जागृति” करें। उदाहरण के लिए, शीर्षक “जागृति का व्यावहारिक पक्ष” हो; “पुनरुत्थान” न रखें, क्योंकि इससे मसीह के पुनरुत्थान का अर्थ निकलता है, न कि आत्मिक जागृति का।\",\"translation_quote\":\"“पुनरुत्थान के संदर्भ में”; “1859 के पुनरुत्थान की ज्वालाओं”; “फिर पुनरुत्थान आया”; “पुनरुत्थान का व्यावहारिक पक्ष”; “पुनरुत्थान की इन ताज़ा धाराओं”\"}],\"findings_complete\":true,\"passed\":false,\"score\":89}",
+    "content_bytes": 1824,
+    "content_evidence_truncated": false,
+    "content_sha256": "fa3147af5dcf2db1122de7fb745cc7b24c64d53f915088bf925e1073a569eec9",
+    "finish_reason": "stop",
+    "model": "gpt-6-luna",
+    "outcome": "structured_response",
+    "provider_failure": null,
+    "usage": {
+      "completion_tokens": 1008,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 693,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 8882,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 7779,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 9890
+    }
+  },
+  "review_attempts": 1,
+  "stage": "review1",
+  "translation_attempts": 1
+}

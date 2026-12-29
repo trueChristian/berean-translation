@@ -1,0 +1,28 @@
+{
+  "findings": [
+    {
+      "location": "پیرagraph describing the consequences of baptism",
+      "severity": "major",
+      "source_quote": "For some, it meant immediate excommunication from their churches, homes, and many of their earthly possessions.",
+      "suggested_fix": "کچھ لوگوں کے لیے اس کا مطلب یہ تھا کہ انہیں فوراً اپنی کلیسیاؤں سے خارج کر دیا جائے گا، وہ اپنے گھروں سے محروم ہو جائیں گے اور ان کی بہت سی دنیوی ملکیتیں جاتی رہیں گی۔",
+      "translation_quote": "کچھ لوگوں کے لیے اس کا مطلب اپنے کلیسیاؤں، گھروں اور دنیاوی مال و اسباب کی بڑی مقدار سے فوری طور پر بے دخل کیا جانا تھا۔"
+    },
+    {
+      "location": "آخری دعا کی اپیل، بستیوں میں موجود ہٹرائٹس کے لیے دعا والا جملہ",
+      "severity": "major",
+      "source_quote": "Pray for born-again Hutterites still in the colonies as they decide where to move.",
+      "suggested_fix": "بستیوں میں اب بھی موجود نئے سرے سے پیدا ہوئے ہٹرائٹس کے لیے دعا کریں، جب وہ فیصلہ کر رہے ہیں کہ کہاں منتقل ہوں۔",
+      "translation_quote": "بستیوں میں اب بھی موجود نو مولود ہٹرائٹس کے لیے دعا کریں، جب وہ فیصلہ کر رہے ہیں کہ کہاں منتقل ہوں۔"
+    },
+    {
+      "location": "لوگوں کے فون اور خطوط کا ذکر",
+      "severity": "minor",
+      "source_quote": "Yet the phone calls and letters we received were desperate",
+      "suggested_fix": "پھر بھی ہمیں جو فون اور خطوط موصول ہوئے وہ مایوسی اور بے قراری سے بھرے ہوئے تھے",
+      "translation_quote": "پھر بھی ہمیں جو فون اور خطوط موصول ہوئے وہ بے بسی سے بھرے تھے"
+    }
+  ],
+  "outcome": "quality_rejection",
+  "reason": null,
+  "stage": "review1"
+}

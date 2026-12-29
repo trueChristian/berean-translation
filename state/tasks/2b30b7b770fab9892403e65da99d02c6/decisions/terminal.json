@@ -1,0 +1,21 @@
+{
+  "findings": [
+    {
+      "location": "Article, paragraph 4",
+      "severity": "minor",
+      "source_quote": "“Did Warren drift off the road?”",
+      "suggested_fix": "“ওয়ারেন কি রাস্তা থেকে সরে যাচ্ছিল?”",
+      "translation_quote": "“ওয়ারেন কি রাস্তা থেকে গাড়ি সরিয়ে নিয়েছে?”"
+    },
+    {
+      "location": "Article, paragraph 6",
+      "severity": "minor",
+      "source_quote": "“The girl at fault, who is not a Christian, was hysterical.”",
+      "suggested_fix": "“দোষী তরুণীটি খ্রিষ্টান ছিল না; সে আতঙ্কে বিচলিত হয়ে পড়েছিল।”",
+      "translation_quote": "“দোষী তরুণীটি খ্রিষ্টান ছিল না; সে হিস্টিরিয়ায় ভুগছিল।”"
+    }
+  ],
+  "outcome": "complete",
+  "reason": null,
+  "stage": "terminal"
+}

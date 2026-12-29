@@ -1,0 +1,14 @@
+{
+  "findings": [
+    {
+      "location": "Paragraph beginning “Quando Gesù predicò il Sermone sul monte”",
+      "severity": "minor",
+      "source_quote": "“Below is a definition from the Strong’s Concordance”",
+      "suggested_fix": "Change “dal <em>Concordanza di Strong</em>” to “dalla <em>Concordanza di Strong</em>”.",
+      "translation_quote": "“Qui sotto riportiamo la definizione della parola greca <em>charis</em> dal <em>Concordanza di Strong</em>”"
+    }
+  ],
+  "outcome": "complete",
+  "reason": null,
+  "stage": "terminal"
+}

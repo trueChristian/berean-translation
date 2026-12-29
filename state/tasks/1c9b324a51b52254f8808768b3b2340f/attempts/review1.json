@@ -1,0 +1,32 @@
+{
+  "received_at": "2026-12-29T18:39:37+00:00",
+  "response": {
+    "content": "{\"findings\":[{\"location\":\"Paragraph beginning “Quando Gesù predicò il Sermone sul monte”\",\"severity\":\"minor\",\"source_quote\":\"“Below is a definition from the Strong’s Concordance”\",\"suggested_fix\":\"Change “dal <em>Concordanza di Strong</em>” to “dalla <em>Concordanza di Strong</em>”.\",\"translation_quote\":\"“Qui sotto riportiamo la definizione della parola greca <em>charis</em> dal <em>Concordanza di Strong</em>”\"}],\"findings_complete\":true,\"passed\":true,\"score\":99}",
+    "content_bytes": 491,
+    "content_evidence_truncated": false,
+    "content_sha256": "30c0736cb39b84b6b752cb273a26c2a581372875d6fde5029c7a851b61e5799a",
+    "finish_reason": "stop",
+    "model": "gpt-6-luna",
+    "outcome": "structured_response",
+    "provider_failure": null,
+    "usage": {
+      "completion_tokens": 1363,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 1207,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 11134,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 10031,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 12497
+    }
+  },
+  "review_attempts": 1,
+  "stage": "review1",
+  "translation_attempts": 1
+}

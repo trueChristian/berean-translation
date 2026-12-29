@@ -1,0 +1,38 @@
+{
+  "provenance": {
+    "model": "gpt-6-luna",
+    "request_id": "7592c916-22a4-4f96-bf51-21e1e1e5c797",
+    "response_id": "chatcmpl-F0WLJz0B540wzKkLcsofenRHyIwWt",
+    "usage": {
+      "completion_tokens": 951,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 734,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 8186,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 7083,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 9137
+    }
+  },
+  "received_at": "2026-12-29T18:39:35+00:00",
+  "result": {
+    "findings": [
+      {
+        "location": "प्रारंभिक परिचय, दूसरा अनुच्छेद",
+        "severity": "major",
+        "source_quote": "“Inside of the Army structure, he was their revivalist / evangelist.”; “to fan the flames of revival among Salvationists.”",
+        "suggested_fix": "“आर्मी की संरचना में वे उसके आध्यात्मिक जागृति के प्रचारक/सुसमाचार प्रचारक थे। साल्वेशन आर्मी के लोगों के बीच आध्यात्मिक जागृति की आग भड़काने के लिए दुनिया भर में उनका व्यापक रूप से उपयोग किया गया।”",
+        "translation_quote": "“आर्मी की संरचना में वे उसके पुनरुत्थानवादी/सुसमाचार प्रचारक थे।”; “साल्वेशन आर्मी के लोगों के बीच पुनरुत्थान की आग भड़काने के लिए दुनिया भर में उनका व्यापक रूप से उपयोग किया गया।”"
+      }
+    ],
+    "findings_complete": true,
+    "passed": false,
+    "score": 93
+  }
+}

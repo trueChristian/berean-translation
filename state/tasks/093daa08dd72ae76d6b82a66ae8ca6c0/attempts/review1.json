@@ -1,0 +1,32 @@
+{
+  "received_at": "2026-12-29T18:39:25+00:00",
+  "response": {
+    "content": "{\"findings\":[{\"location\":\"Первый абзац\",\"severity\":\"minor\",\"source_quote\":\"He worked long hard days\",\"suggested_fix\":\"Он подолгу и тяжело работал\",\"translation_quote\":\"Он работал долгими тяжёлыми днями\"}],\"findings_complete\":true,\"passed\":true,\"score\":98}",
+    "content_bytes": 318,
+    "content_evidence_truncated": false,
+    "content_sha256": "edb1b56b9c38a56922312caf95054c091f3019692fa729a7d9473faf286e9222",
+    "finish_reason": "stop",
+    "model": "gpt-6-luna",
+    "outcome": "structured_response",
+    "provider_failure": null,
+    "usage": {
+      "completion_tokens": 553,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 470,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 4320,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 3217,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 4873
+    }
+  },
+  "review_attempts": 1,
+  "stage": "review1",
+  "translation_attempts": 1
+}

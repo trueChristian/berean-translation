@@ -1,0 +1,32 @@
+{
+  "received_at": "2026-12-29T18:39:47+00:00",
+  "response": {
+    "content": "{\"findings\":[{\"location\":\"Poem, line 14\",\"severity\":\"minor\",\"source_quote\":\"“Swings for the children, a glider for me,”\",\"suggested_fix\":\"«Husker til barna, en gyngesofa til meg,»\",\"translation_quote\":\"«Husker til barna, en gyngestol til meg,»\"},{\"location\":\"Poem, line 32\",\"severity\":\"minor\",\"source_quote\":\"“The swing is a vine from a nearby tree,”\",\"suggested_fix\":\"«Husken er en lian fra et nærliggende tre,»\",\"translation_quote\":\"«Husken er en slyngplante fra et tre i nærheten,»\"},{\"location\":\"Poem, line 38\",\"severity\":\"minor\",\"source_quote\":\"“Of the blessed news a Savior for them lives.”\",\"suggested_fix\":\"«Om det velsignede budskapet om at en frelser lever for dem.»\",\"translation_quote\":\"«Om det velsignede budskapet om at en frelser lever for dem.»\"}],\"findings_complete\":true,\"passed\":true,\"score\":96}",
+    "content_bytes": 840,
+    "content_evidence_truncated": false,
+    "content_sha256": "2c43e41c1a94184b30fd594753bf112cfb8690d1ab951123e5c9b3a56005c006",
+    "finish_reason": "stop",
+    "model": "gpt-6-luna",
+    "outcome": "structured_response",
+    "provider_failure": null,
+    "usage": {
+      "completion_tokens": 1013,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 760,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 2803,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 1700,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 3816
+    }
+  },
+  "review_attempts": 1,
+  "stage": "review1",
+  "translation_attempts": 1
+}

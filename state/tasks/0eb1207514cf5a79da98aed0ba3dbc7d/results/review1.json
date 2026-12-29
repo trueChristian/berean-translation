@@ -1,0 +1,38 @@
+{
+  "provenance": {
+    "model": "gpt-6-luna",
+    "request_id": "da2d907d-d9a8-4c3d-9cca-56e3e889fe83",
+    "response_id": "chatcmpl-F0WKf4ssGVvlCfsgEX1XA67n43w54",
+    "usage": {
+      "completion_tokens": 947,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 812,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 8489,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 7386,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 9436
+    }
+  },
+  "received_at": "2026-12-29T18:39:29+00:00",
+  "result": {
+    "findings": [
+      {
+        "location": "Paragrafo che inizia «Anzitutto, nella nostra vita personale…»",
+        "severity": "minor",
+        "source_quote": "“the dry and dusty land around him”",
+        "suggested_fix": "Sostituire «che la circonda» con «che circonda quella persona» per rendere chiaro che si tratta della terra intorno alla persona assetata.",
+        "translation_quote": "«la terra arida e polverosa che la circonda»"
+      }
+    ],
+    "findings_complete": true,
+    "passed": true,
+    "score": 99
+  }
+}

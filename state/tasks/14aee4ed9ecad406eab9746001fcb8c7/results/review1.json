@@ -1,0 +1,38 @@
+{
+  "provenance": {
+    "model": "gpt-6-luna",
+    "request_id": "90acae96-40d6-4adc-a65d-6a2cf17ba99f",
+    "response_id": "chatcmpl-F0WKT7Ok8diIVEX9BC9UWexkNB9ue",
+    "usage": {
+      "completion_tokens": 1137,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 961,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 6459,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 5356,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 7596
+    }
+  },
+  "received_at": "2026-12-29T18:39:33+00:00",
+  "result": {
+    "findings": [
+      {
+        "location": "Paragraph beginning “I listen in horror...”",
+        "severity": "major",
+        "source_quote": "“young people are encouraged, yea even aided, in their rebellion—by those who claim to be followers of Jesus.”",
+        "suggested_fix": "Replace the clause with: \"ואז אני כורעת על ברכיי בייאוש מוחלט כשצעירים מעודדים, ואף מסייעים להם, למרוד — בידי מי שטוענים שהם חסידיו של ישוע.\"",
+        "translation_quote": "“כשצעירים מעודדים, ואף מסייעים להם, למרוד — בידי מי שטוענים שהם חסידיו של ישוע.”"
+      }
+    ],
+    "findings_complete": true,
+    "passed": false,
+    "score": 93
+  }
+}

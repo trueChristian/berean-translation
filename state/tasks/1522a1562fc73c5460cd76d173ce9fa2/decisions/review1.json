@@ -1,0 +1,28 @@
+{
+  "findings": [
+    {
+      "location": "HTML, paragraph beginning « Lorsque vous êtes en contact… »",
+      "severity": "minor",
+      "source_quote": "“When a brother is discouraged and feels like a failure”",
+      "suggested_fix": "Remplacer « se sent incapable » par « a l’impression d’être un échec » ou « se croit en échec » pour conserver l’idée de se sentir comme un raté.",
+      "translation_quote": "« Lorsqu’un frère est découragé et se sent incapable »"
+    },
+    {
+      "location": "HTML, paragraphe citant Ésaïe 50:4",
+      "severity": "minor",
+      "source_quote": "“him that is weary”",
+      "suggested_fix": "Remplacer « celui qui est abattu » par « celui qui est las » ou « celui qui est fatigué » pour restituer l’idée de lassitude.",
+      "translation_quote": "« celui qui est abattu »"
+    },
+    {
+      "location": "HTML, paragraphe commençant par « Cet exercice simple pourrait… »",
+      "severity": "minor",
+      "source_quote": "“a thankful, appreciative spirit”",
+      "suggested_fix": "Remplacer « un esprit reconnaissant et appréciatif » par « un esprit reconnaissant et plein de gratitude ».",
+      "translation_quote": "« un esprit reconnaissant et appréciatif »"
+    }
+  ],
+  "outcome": "quality_pass",
+  "reason": null,
+  "stage": "review1"
+}

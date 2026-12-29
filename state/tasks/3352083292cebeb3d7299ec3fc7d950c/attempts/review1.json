@@ -1,0 +1,32 @@
+{
+  "received_at": "2026-12-29T18:39:50+00:00",
+  "response": {
+    "content": "{\"findings\":[{\"location\":\"HTML, quotation on faith and doubt, paragraph beginning “Igual podría yo sumarme…”\",\"severity\":\"minor\",\"source_quote\":\"To [both] I would dare to do nothing else but proclaim the perfect deliverance…\",\"suggested_fix\":\"A [ambos] no me atrevería a hacer otra cosa que proclamar la liberación perfecta…\",\"translation_quote\":\"A [ambos] me atrevería a hacer nada más que proclamar la liberación perfecta…\"}],\"findings_complete\":true,\"passed\":true,\"score\":98}",
+    "content_bytes": 496,
+    "content_evidence_truncated": false,
+    "content_sha256": "5b4cc291d763500f5429054b33ac17a6193b80e737815f9979781ce9c4695d79",
+    "finish_reason": "stop",
+    "model": "gpt-6-luna",
+    "outcome": "structured_response",
+    "provider_failure": null,
+    "usage": {
+      "completion_tokens": 638,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 506,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 5777,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 4674,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 6415
+    }
+  },
+  "review_attempts": 1,
+  "stage": "review1",
+  "translation_attempts": 1
+}

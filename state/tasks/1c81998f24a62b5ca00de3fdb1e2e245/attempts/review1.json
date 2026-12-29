@@ -1,0 +1,32 @@
+{
+  "received_at": "2026-12-29T18:39:37+00:00",
+  "response": {
+    "content": "{\"findings\":[{\"location\":\"الخاتمة، الجملة الأخيرة\",\"severity\":\"minor\",\"source_quote\":\"And the purpose—let it be to the praise of the glory of God’s kingdom.\",\"suggested_fix\":\"«ولتكن الغاية تسبيح مجد ملكوت الله.»\",\"translation_quote\":\"«ولتكن الغاية تمجيد مجد ملكوت الله.»\"}],\"findings_complete\":true,\"passed\":true,\"score\":98}",
+    "content_bytes": 409,
+    "content_evidence_truncated": false,
+    "content_sha256": "57c2207a6f30e272b64de24f47f4c4973962d867a4b9ee05abc5d7d673857a36",
+    "finish_reason": "stop",
+    "model": "gpt-6-luna",
+    "outcome": "structured_response",
+    "provider_failure": null,
+    "usage": {
+      "completion_tokens": 929,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 817,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 7560,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 6457,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 8489
+    }
+  },
+  "review_attempts": 1,
+  "stage": "review1",
+  "translation_attempts": 1
+}

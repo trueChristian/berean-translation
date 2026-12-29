@@ -1,0 +1,45 @@
+{
+  "provenance": {
+    "model": "gpt-6-luna",
+    "request_id": "94a90b3f-4316-4354-ab32-1130bb6cd5a4",
+    "response_id": "chatcmpl-F0WKosuR69b1hczt8xM9tyyt9durk",
+    "usage": {
+      "completion_tokens": 911,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 573,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 8451,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 7348,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 9362
+    }
+  },
+  "received_at": "2026-12-29T18:39:44+00:00",
+  "result": {
+    "findings": [
+      {
+        "location": "Paragraph beginning «ولكن حين شرع يسوع في السنوات الأخيرة الحاسمة»",
+        "severity": "major",
+        "source_quote": "“and true to her faith, Jesus does have the solution.”",
+        "suggested_fix": "استبدل «وصدقًا لإيمانه، كان لدى يسوع الحل بالفعل» بـ«ووفاءً لإيمانها، كان لدى يسوع الحل بالفعل» لتبقى الإشارة إلى إيمان مريم كما في المصدر.",
+        "translation_quote": "«وصدقًا لإيمانه، كان لدى يسوع الحل بالفعل»"
+      },
+      {
+        "location": "Paragraph beginning «ومهما بدت هذه التعقيدات العقائدية سخيفة»",
+        "severity": "major",
+        "source_quote": "“The miracle of His holiness lies not in the fact that Christ was divine—it lies in the fact that not only was He human, but He was also blameless, sinless, and perfect.”",
+        "suggested_fix": "استبدل «بل تكمن في أنه لم يكن إنسانًا فحسب، بل كان أيضًا بلا لوم، بلا خطيئة وكاملًا» بـ«بل تكمن في أنه كان إنسانًا، وكان أيضًا بلا لوم، بلا خطيئة وكاملًا»؛ فالصياغة الحالية تنفي أنه كان إنسانًا فحسب، بينما المصدر يؤكد إنسانيته.",
+        "translation_quote": "«بل تكمن في أنه لم يكن إنسانًا فحسب، بل كان أيضًا بلا لوم، بلا خطيئة وكاملًا»"
+      }
+    ],
+    "findings_complete": true,
+    "passed": false,
+    "score": 91
+  }
+}

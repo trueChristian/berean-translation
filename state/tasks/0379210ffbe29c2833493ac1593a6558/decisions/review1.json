@@ -1,0 +1,14 @@
+{
+  "findings": [
+    {
+      "location": "Article, paragraph 5",
+      "severity": "minor",
+      "source_quote": "He was upstairs, in the dark, all alone.",
+      "suggested_fix": "Change «Det lå oppe i andre etasje, i mørket, helt alene» to «Det lå oppe, i mørket, helt alene» to avoid specifying a floor not stated in the source.",
+      "translation_quote": "Det lå oppe i andre etasje, i mørket, helt alene."
+    }
+  ],
+  "outcome": "quality_pass",
+  "reason": null,
+  "stage": "review1"
+}

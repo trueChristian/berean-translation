@@ -5,7 +5,6 @@
   "autonomous_recovery": false,
   "base_html_sha256": null,
   "base_metadata_sha256": null,
-  "batch": "504ffc3f21a4472e8e88d1c1df88385d",
   "campaign": "auto-7b6003d0ed86329482c50ebb2647951fb6a770eaa0f8e522466c5afc2e0a1b2e",
   "created_at": "2026-12-04T12:24:35+00:00",
   "events": [
@@ -28,10 +27,45 @@
         },
         "total_tokens": 11853
       }
+    },
+    {
+      "model": "gpt-6-luna",
+      "stage": "review1",
+      "usage": {
+        "completion_tokens": 1220,
+        "completion_tokens_details": {
+          "accepted_prediction_tokens": 0,
+          "audio_tokens": 0,
+          "reasoning_tokens": 840,
+          "rejected_prediction_tokens": 0
+        },
+        "prompt_tokens": 12173,
+        "prompt_tokens_details": {
+          "audio_tokens": 0,
+          "cache_write_tokens": 11070,
+          "cached_tokens": 1100
+        },
+        "total_tokens": 13393
+      }
     }
   ],
   "failure_kind": "structured_response",
-  "findings": [],
+  "findings": [
+    {
+      "location": "Final long paragraph, sentence beginning “The living proof”",
+      "severity": "major",
+      "source_quote": "“The living proof that these and many others are to God’s transforming power in Konkomba lives”",
+      "suggested_fix": "Rephrase to convey that the people’s lives testify to God’s transforming power, for example: “Η ζωντανή απόδειξη ότι αυτοί και πολλοί άλλοι μαρτυρούν τη μεταμορφωτική δύναμη του Θεού στις ζωές των Κονκόμπα…”",
+      "translation_quote": "“Η ζωντανή απόδειξη ότι αυτοί και πολλοί άλλοι έχουν παραδοθεί στη μεταμορφωτική δύναμη του Θεού στη ζωή των Κονκόμπα…”"
+    },
+    {
+      "location": "Paragraph introducing the second testimony",
+      "severity": "minor",
+      "source_quote": "“Rather than using his education to pursue wealth or politics as one of the few highly educated Konkombas in this area”",
+      "suggested_fix": "Make clear that he is one of the few highly educated Konkombas in the area, rather than implying that few highly educated Konkombas pursue wealth or politics: “Αντί να χρησιμοποιήσει την εκπαίδευσή του για να επιδιώξει τον πλούτο ή την πολιτική, ως ένας από τους λίγους ιδιαίτερα μορφωμένους Κονκόμπα σε αυτή την περιοχή…”",
+      "translation_quote": "“Αντί να χρησιμοποιήσει την εκπαίδευσή του για να επιδιώξει τον πλούτο ή την πολιτική, όπως κάνουν λίγοι ιδιαίτερα μορφωμένοι Κονκόμπα σε αυτή την περιοχή…”"
+    }
+  ],
   "id": "2522062606220ca5103d25cc677eee89",
   "issue_id": "58e5607a-c1e0-472f-9c84-1527f23cc887",
   "language": "ell",
@@ -120,11 +154,13 @@
     }
   },
   "protected": false,
+  "quality_score": 93,
   "rejection_reason": "Audit the full candidate against the authoritative English and substantiate each finding",
   "review_attempts": 1,
   "review_model": "gpt-6-luna",
+  "review_model_actual": "gpt-6-luna",
   "source_snapshot": "state/sources/22764d7483837728f0c19027f456597f35f5a44a822232c2e4c364e1c7c6c44f.json",
-  "stage": "review1",
+  "stage": "correct",
   "stage_budget": {
     "initial_stage": "translate",
     "max_candidate_bytes": 120000,
@@ -138,7 +174,7 @@
     "total_reserved_usd": 0.09104,
     "version": 1
   },
-  "status": "in_batch",
+  "status": "queued",
   "translation_attempts": 1,
   "translation_key": "be0603771d6a287f67de0163da833a608711db94c144daaebda6cb5485b5ab38",
   "translation_model_actual": "gpt-6-luna"

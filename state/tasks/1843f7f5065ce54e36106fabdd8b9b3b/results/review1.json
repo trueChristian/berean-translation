@@ -1,0 +1,38 @@
+{
+  "provenance": {
+    "model": "gpt-6-luna",
+    "request_id": "7870f358-c6fe-42c2-b4f8-873f42822f64",
+    "response_id": "chatcmpl-F0WLdx64q0rpg9lpBVT5iUrIcIxgq",
+    "usage": {
+      "completion_tokens": 608,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 510,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 6364,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 5261,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 6972
+    }
+  },
+  "received_at": "2026-12-29T18:39:35+00:00",
+  "result": {
+    "findings": [
+      {
+        "location": "HTML, list item beginning «som elsker barna sine»",
+        "severity": "minor",
+        "source_quote": "who love their children and deny their own selves daily",
+        "suggested_fix": "som elsker barna sine og daglig fornekter seg selv",
+        "translation_quote": "som elsker barna sine og daglig fornektet seg selv"
+      }
+    ],
+    "findings_complete": true,
+    "passed": true,
+    "score": 98
+  }
+}

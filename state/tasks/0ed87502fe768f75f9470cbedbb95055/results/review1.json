@@ -1,0 +1,45 @@
+{
+  "provenance": {
+    "model": "gpt-6-luna",
+    "request_id": "1b90ce1b-8e4f-4f16-bf9a-c1d1ed0ef0d7",
+    "response_id": "chatcmpl-F0WM4c9FsRimCMwZRPfgtb1cNsBO8",
+    "usage": {
+      "completion_tokens": 682,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 463,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 4041,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 2938,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 4723
+    }
+  },
+  "received_at": "2026-12-29T18:39:30+00:00",
+  "result": {
+    "findings": [
+      {
+        "location": "HTML, final letter from Zimbabwe, greeting paragraph",
+        "severity": "major",
+        "source_quote": "“our soon coming Lord and Savior of this world”",
+        "suggested_fix": "“onze spoedig komende Heer en Redder van deze wereld”",
+        "translation_quote": "“onze Heer en Redder, die spoedig zal komen om deze wereld te redden”"
+      },
+      {
+        "location": "HTML, opening paragraph",
+        "severity": "minor",
+        "source_quote": "“a free flow of edification, inspiration and burden from us to you, and you to us”",
+        "suggested_fix": "Vertaal “burden” als het delen of dragen van lasten, bijvoorbeeld: “een vrije stroom van opbouw, inspiratie en het delen van lasten, van ons naar jullie en van jullie naar ons.”",
+        "translation_quote": "“een vrije stroom van opbouw, inspiratie en betrokkenheid op gang brengen, van ons naar jullie en van jullie naar ons”"
+      }
+    ],
+    "findings_complete": true,
+    "passed": false,
+    "score": 92
+  }
+}

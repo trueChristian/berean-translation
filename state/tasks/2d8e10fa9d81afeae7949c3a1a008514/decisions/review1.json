@@ -1,0 +1,14 @@
+{
+  "findings": [
+    {
+      "location": "Citatet ur Jesaja 44:3–4",
+      "severity": "major",
+      "source_quote": "“And they shall spring up among the grass, / As willows by the water courses.”",
+      "suggested_fix": "Ändra “som pilar vid vattenbäckar” till “som pilträd vid vattenbäckar” så att bilden av pilträd bevaras.",
+      "translation_quote": "“De ska skjuta upp bland gräset, / som pilar vid vattenbäckar.”"
+    }
+  ],
+  "outcome": "quality_rejection",
+  "reason": null,
+  "stage": "review1"
+}

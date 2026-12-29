@@ -1,0 +1,32 @@
+{
+  "received_at": "2026-12-29T18:39:45+00:00",
+  "response": {
+    "content": "{\"findings\":[{\"location\":\"Article, paragraph 2\",\"severity\":\"minor\",\"source_quote\":\"Self-pity is seldom deserved\",\"suggested_fix\":\"Selfbejammering is selde geregverdig\",\"translation_quote\":\"Selfbejammering is selde verdienstelik\"},{\"location\":\"Article, paragraph 4\",\"severity\":\"minor\",\"source_quote\":\"It makes little compost heaps of indulgence.\",\"suggested_fix\":\"Dit maak klein komposhoopjies van selftoegewing.\",\"translation_quote\":\"Dit maak klein komposhopies van selfbevrediging.\"},{\"location\":\"Article, paragraph 8, Gardner quotation\",\"severity\":\"minor\",\"source_quote\":\"Storybook happiness involves every form of pleasant thumb-twiddling\",\"suggested_fix\":\"Sprokiesgeluk behels elke vorm van aangename ledigheid\",\"translation_quote\":\"Sprokiesgeluk behels elke vorm van aangename duim-tol\"}],\"findings_complete\":true,\"passed\":true,\"score\":96}",
+    "content_bytes": 844,
+    "content_evidence_truncated": false,
+    "content_sha256": "bb7a6cedfec93da3af13e9bfcb1586ae6583c54790ad49340082d7bbf83108cc",
+    "finish_reason": "stop",
+    "model": "gpt-6-luna",
+    "outcome": "structured_response",
+    "provider_failure": null,
+    "usage": {
+      "completion_tokens": 899,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 675,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 3926,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 2823,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 4825
+    }
+  },
+  "review_attempts": 1,
+  "stage": "review1",
+  "translation_attempts": 1
+}

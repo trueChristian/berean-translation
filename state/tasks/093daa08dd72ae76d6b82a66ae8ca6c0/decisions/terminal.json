@@ -1,0 +1,14 @@
+{
+  "findings": [
+    {
+      "location": "Первый абзац",
+      "severity": "minor",
+      "source_quote": "He worked long hard days",
+      "suggested_fix": "Он подолгу и тяжело работал",
+      "translation_quote": "Он работал долгими тяжёлыми днями"
+    }
+  ],
+  "outcome": "complete",
+  "reason": null,
+  "stage": "terminal"
+}

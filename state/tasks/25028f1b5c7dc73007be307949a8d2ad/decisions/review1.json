@@ -1,0 +1,21 @@
+{
+  "findings": [
+    {
+      "location": "Paragraph 3, quotation from Luke 4:22",
+      "severity": "major",
+      "source_quote": "“And all bare him witness, and wondered at the gracious words which proceeded out of his mouth.”",
+      "suggested_fix": "Vervang het citaat door: “Allen getuigden van Hem en verwonderden zich over de genadige woorden die uit Zijn mond kwamen.”",
+      "translation_quote": "“Allen betuigden Hem hun instemming en verwonderden zich over de genadige woorden die uit Zijn mond kwamen.”"
+    },
+    {
+      "location": "Paragraph 7, quotation from Isaiah 50:4",
+      "severity": "major",
+      "source_quote": "“The Lord GOD hath given me the tongue of the learned, that I should know how to speak a word in season to him that is weary.”",
+      "suggested_fix": "Vervang “een tong van discipelen” door “de tong van een leerling” (of “de tong van een onderwezene”), zodat de tekst weergeeft dat de spreker een onderwezen tong heeft gekregen.",
+      "translation_quote": "“De Heere HEERE heeft Mij een tong van discipelen gegeven, zodat Ik met het vermoeide een woord op de juiste tijd kan spreken.”"
+    }
+  ],
+  "outcome": "quality_rejection",
+  "reason": null,
+  "stage": "review1"
+}

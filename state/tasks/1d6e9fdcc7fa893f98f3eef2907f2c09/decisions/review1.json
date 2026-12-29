@@ -1,0 +1,21 @@
+{
+  "findings": [
+    {
+      "location": "첫 문단, 바울의 여러 글에서 모은 인용문",
+      "severity": "major",
+      "source_quote": "“For ye are bought with a price, therefore glorify, and carry about within you, God in your hearts.”",
+      "suggested_fix": "인용문을 “너희는 값으로 사신 바 되었으니, 그러므로 하나님께 영광을 돌리고 하나님을 너희 마음에 모시라.”와 같이 옮겨 ‘너희 몸과 마음에 하나님을 모시고’라는 원문에 없는 내용을 바로잡아 주세요.",
+      "translation_quote": "“너희는 값으로 사신 바 되었으니, 그러므로 너희 몸과 마음에 하나님을 모시고 하나님께 영광을 돌리라.”"
+    },
+    {
+      "location": "넷째 문단, 자기 부인에 관한 설명",
+      "severity": "major",
+      "source_quote": "“Along with laying these down, he should lay down his own loves, his pleasure, and all his profit and interest in this world.”",
+      "suggested_fix": "“자기 사랑”을 자기 자신의 애정이나 애착을 가리키는 표현으로 고쳐, 뒤에서 비판하는 ‘self-love’와 혼동되지 않게 해 주세요. 예: “자신의 애정과 기쁨, 이 세상에서 얻는 모든 이익과 이해관계도 내려놓아야 합니다.”",
+      "translation_quote": "“이를 내려놓을 뿐 아니라 자기 사랑과 기쁨, 이 세상에서 얻는 모든 이익과 권리도 내려놓아야 합니다.”"
+    }
+  ],
+  "outcome": "quality_rejection",
+  "reason": null,
+  "stage": "review1"
+}

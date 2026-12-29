@@ -1,0 +1,32 @@
+{
+  "received_at": "2026-12-29T18:39:41+00:00",
+  "response": {
+    "content": "{\"findings\":[{\"location\":\"Paragraph 7, Isaiah 50:4 quotation\",\"severity\":\"major\",\"source_quote\":\"“The Lord GOD hath given me the tongue of the learned, that I should know how to speak a word in season to him that is weary.”\",\"suggested_fix\":\"“Bwana MUNGU amenipa ulimi wa waliofundishwa, ili nijue kusema neno kwa wakati unaofaa kwa yeye aliyechoka.”\",\"translation_quote\":\"“Bwana MUNGU amenipa ulimi wa wenye kufundishwa, nipate kumjua jinsi ya kumsaidia kwa neno yeye aliyechoka.”\"}],\"findings_complete\":true,\"passed\":false,\"score\":92}",
+    "content_bytes": 548,
+    "content_evidence_truncated": false,
+    "content_sha256": "259500fa40ae9809afc8467d4e5ab26b6ead5d69df164c296d47a987dfbecc90",
+    "finish_reason": "stop",
+    "model": "gpt-6-luna",
+    "outcome": "structured_response",
+    "provider_failure": null,
+    "usage": {
+      "completion_tokens": 673,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 512,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 4239,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 3136,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 4912
+    }
+  },
+  "review_attempts": 1,
+  "stage": "review1",
+  "translation_attempts": 1
+}

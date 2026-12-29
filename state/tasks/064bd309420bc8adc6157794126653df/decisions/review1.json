@@ -1,0 +1,35 @@
+{
+  "findings": [
+    {
+      "location": "Paragraph 4, Ravenhill quotation",
+      "severity": "major",
+      "source_quote": "“who have a love life with the Lord Jesus”",
+      "suggested_fix": "Replace «μια ερωτική σχέση με τον Κύριο Ιησού» with «μια σχέση αγάπης με τον Κύριο Ιησού» to preserve the intended spiritual meaning.",
+      "translation_quote": "«...που να έχουν μια ερωτική σχέση με τον Κύριο Ιησού...»"
+    },
+    {
+      "location": "Paragraph 5",
+      "severity": "minor",
+      "source_quote": "“the Captain of our souls”",
+      "suggested_fix": "Use «τον Αρχηγό των ψυχών μας» or another Greek rendering that preserves the captain/leader metaphor.",
+      "translation_quote": "«τον Κυβερνήτη των ψυχών μας»"
+    },
+    {
+      "location": "Metadata: section and title",
+      "severity": "minor",
+      "source_quote": "“From the Editor”",
+      "suggested_fix": "Use «Από τον συντάκτη» to distinguish the editor from a publisher.",
+      "translation_quote": "«Από τον εκδότη»"
+    },
+    {
+      "location": "Paragraph 2",
+      "severity": "minor",
+      "source_quote": "“at the White Horse, PA tent meeting”",
+      "suggested_fix": "Render “tent meeting” as «υπαίθρια συνάθροιση σε σκηνή» or another idiomatic equivalent, rather than «σκηνική συνάθροιση».",
+      "translation_quote": "«στη σκηνική συνάθροιση στο White Horse της Πενσιλβάνια»"
+    }
+  ],
+  "outcome": "quality_rejection",
+  "reason": null,
+  "stage": "review1"
+}

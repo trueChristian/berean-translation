@@ -1,0 +1,32 @@
+{
+  "received_at": "2026-12-29T18:39:32+00:00",
+  "response": {
+    "content": "{\"findings\":[{\"location\":\"Footnote 2\",\"severity\":\"major\",\"source_quote\":\"“Electromagnetic radiation are pulses of ‘magnetic waves’ that travel through the air.”\",\"suggested_fix\":\"Retain the source’s reference to frequencies rather than changing it to wavelengths: “... die in feite zeer korte frequenties van elektromagnetische golven zijn.”\",\"translation_quote\":\"“... die zijn in feite zeer korte golflengten van elektromagnetische golven.”\"}],\"findings_complete\":true,\"passed\":false,\"score\":94}",
+    "content_bytes": 514,
+    "content_evidence_truncated": false,
+    "content_sha256": "550e49c856f040182dcff40b5beac119fc355bd7fb1d0c33eff1cdf3c1f6bc62",
+    "finish_reason": "stop",
+    "model": "gpt-6-luna",
+    "outcome": "structured_response",
+    "provider_failure": null,
+    "usage": {
+      "completion_tokens": 737,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 604,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 9976,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 8873,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 10713
+    }
+  },
+  "review_attempts": 1,
+  "stage": "review1",
+  "translation_attempts": 1
+}

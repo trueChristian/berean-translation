@@ -1,0 +1,45 @@
+{
+  "provenance": {
+    "model": "gpt-6-luna",
+    "request_id": "d9da1602-21de-4bae-a488-2451beedc8b6",
+    "response_id": "chatcmpl-F0WL8zWwGCe4NrQo7tecymzeqADrZ",
+    "usage": {
+      "completion_tokens": 570,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 355,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 4956,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 3853,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 5526
+    }
+  },
+  "received_at": "2026-12-29T18:39:29+00:00",
+  "result": {
+    "findings": [
+      {
+        "location": "Paragraph 9",
+        "severity": "major",
+        "source_quote": "“And it didn’t work! So I decided it must not be from God.”",
+        "suggested_fix": "«Og det virket ikke! Så jeg bestemte meg for at det ikke kunne være fra Gud.»",
+        "translation_quote": "«Og det virket ikke! Så jeg bestemte meg for at det måtte være fra Gud.»"
+      },
+      {
+        "location": "Paragraph 13",
+        "severity": "major",
+        "source_quote": "“Little did we realize that our involvement in these forms of witchcraft was only adding to our health complications.”",
+        "suggested_fix": "«Vi ante ikke at vår deltakelse i disse formene for hekseri bare bidro til helseproblemene våre.»",
+        "translation_quote": "«Vi skjønte ikke hvor lite vi visste at vår deltakelse i disse formene for hekseri bare bidro til helseproblemene våre.»"
+      }
+    ],
+    "findings_complete": true,
+    "passed": false,
+    "score": 88
+  }
+}

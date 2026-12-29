@@ -1,0 +1,45 @@
+{
+  "provenance": {
+    "model": "gpt-6-luna",
+    "request_id": "e6a5d7c9-840d-42f7-b8be-0569d50d4a6a",
+    "response_id": "chatcmpl-F0WKbYC5djrM4z8NCzLWLp7jOEz1B",
+    "usage": {
+      "completion_tokens": 1009,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 774,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 6044,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 4941,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 7053
+    }
+  },
+  "received_at": "2026-12-29T18:39:25+00:00",
+  "result": {
+    "findings": [
+      {
+        "location": "الاقتباس في فصل «صعوبات تتعلق بالإخفاقات»، الفقرة الثانية",
+        "severity": "minor",
+        "source_quote": "The highway of holiness is not a place, but a way.",
+        "suggested_fix": "استبدل «فطريق القداسة السريع» بـ«فطريق القداسة الرئيسي» أو «فطريق القداسة الممهّد»؛ فكلمة «السريع» توحي بالسرعة لا بالطريق العام المقصود.",
+        "translation_quote": "فطريق القداسة السريع ليس مكانًا، بل طريقًا."
+      },
+      {
+        "location": "الجملة الختامية في مربع التوفر",
+        "severity": "minor",
+        "source_quote": "is available through your local bookstore.",
+        "suggested_fix": "لتوضيح أن المقصود متجر كتب لا مكتبة عامة، استبدل «متاح في مكتبتك المحلية» بـ«متاح عبر متجر الكتب المحلي».",
+        "translation_quote": "متاح في مكتبتك المحلية."
+      }
+    ],
+    "findings_complete": true,
+    "passed": true,
+    "score": 97
+  }
+}

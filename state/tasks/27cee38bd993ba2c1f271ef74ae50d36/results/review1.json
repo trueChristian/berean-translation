@@ -1,0 +1,38 @@
+{
+  "provenance": {
+    "model": "gpt-6-luna",
+    "request_id": "11a1b346-9650-494e-91ac-b1c2d2f9a58c",
+    "response_id": "chatcmpl-F0WKUzLGhfSI2GtRbUXF2o1YT1tA7",
+    "usage": {
+      "completion_tokens": 563,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 452,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 3654,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 2551,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 4217
+    }
+  },
+  "received_at": "2026-12-29T18:39:43+00:00",
+  "result": {
+    "findings": [
+      {
+        "location": "List item beginning «Avvis»",
+        "severity": "major",
+        "source_quote": "Get rid of all magazines, books, immodest clothing",
+        "suggested_fix": "Bytt «sømmeløse klær» med «uanstendige klær» eller «utfordrende klær».",
+        "translation_quote": "Kvitt deg med alle blader, bøker, sømmeløse klær"
+      }
+    ],
+    "findings_complete": true,
+    "passed": false,
+    "score": 93
+  }
+}

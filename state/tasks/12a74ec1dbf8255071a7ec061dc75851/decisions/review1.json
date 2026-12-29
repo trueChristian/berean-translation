@@ -1,0 +1,14 @@
+{
+  "findings": [
+    {
+      "location": "Primeiro parágrafo",
+      "severity": "minor",
+      "source_quote": "“the first robin”",
+      "suggested_fix": "Para deixar explícita a espécie mencionada no contexto norte-americano, use “o primeiro tordo-americano”.",
+      "translation_quote": "“o primeiro tordo”"
+    }
+  ],
+  "outcome": "quality_pass",
+  "reason": null,
+  "stage": "review1"
+}

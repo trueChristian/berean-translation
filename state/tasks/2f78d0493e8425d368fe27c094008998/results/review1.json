@@ -1,0 +1,38 @@
+{
+  "provenance": {
+    "model": "gpt-6-luna",
+    "request_id": "b9d953fb-c64c-4ec5-bcaf-082a09ac50a1",
+    "response_id": "chatcmpl-F0WK5QtYZ2BwN6nyUPDv2JAI0idg5",
+    "usage": {
+      "completion_tokens": 621,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 512,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 7656,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 6553,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 8277
+    }
+  },
+  "received_at": "2026-12-29T18:39:48+00:00",
+  "result": {
+    "findings": [
+      {
+        "location": "Opening quotation",
+        "severity": "minor",
+        "source_quote": "the care you take in personal appearance",
+        "suggested_fix": "ব্যক্তিগত পরিচ্ছন্নতার প্রতি যে যত্ন নেন → ব্যক্তিগত সাজসজ্জা ও বাহ্যিক চেহারার প্রতি যে যত্ন নেন",
+        "translation_quote": "ব্যক্তিগত পরিচ্ছন্নতার প্রতি যে যত্ন নেন"
+      }
+    ],
+    "findings_complete": true,
+    "passed": true,
+    "score": 99
+  }
+}

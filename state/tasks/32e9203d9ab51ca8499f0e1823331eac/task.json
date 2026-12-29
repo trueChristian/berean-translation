@@ -5,7 +5,6 @@
   "autonomous_recovery": false,
   "base_html_sha256": null,
   "base_metadata_sha256": null,
-  "batch": "504ffc3f21a4472e8e88d1c1df88385d",
   "campaign": "auto-7b6003d0ed86329482c50ebb2647951fb6a770eaa0f8e522466c5afc2e0a1b2e",
   "created_at": "2026-12-04T12:24:36+00:00",
   "events": [
@@ -28,10 +27,45 @@
         },
         "total_tokens": 12184
       }
+    },
+    {
+      "model": "gpt-6-luna",
+      "stage": "review1",
+      "usage": {
+        "completion_tokens": 909,
+        "completion_tokens_details": {
+          "accepted_prediction_tokens": 0,
+          "audio_tokens": 0,
+          "reasoning_tokens": 622,
+          "rejected_prediction_tokens": 0
+        },
+        "prompt_tokens": 12508,
+        "prompt_tokens_details": {
+          "audio_tokens": 0,
+          "cache_write_tokens": 11405,
+          "cached_tokens": 1100
+        },
+        "total_tokens": 13417
+      }
     }
   ],
   "failure_kind": "structured_response",
-  "findings": [],
+  "findings": [
+    {
+      "location": "HTML, list item 21 (Revelation 22:1–3), quoted passage",
+      "severity": "major",
+      "source_quote": "“the tree of life, which bare twelve manner of fruits”",
+      "suggested_fix": "Change “ada pohon-pohon kehidupan yang berbuah dua belas kali” to “ada pohon kehidupan yang menghasilkan dua belas macam buah” to preserve the singular tree and the twelve kinds of fruit.",
+      "translation_quote": "“ada pohon-pohon kehidupan yang berbuah dua belas kali”"
+    },
+    {
+      "location": "HTML, list item 21 (Revelation 22:1–3), quoted passage",
+      "severity": "major",
+      "source_quote": "“proceeding out of the throne of God and of the Lamb”; “the throne of God and of the Lamb shall be in it”",
+      "suggested_fix": "In both places, use wording that refers to one throne shared by God and the Lamb, such as “takhta Allah dan Anak Domba,” rather than repeating “takhta” before “Anak Domba.”",
+      "translation_quote": "“mengalir dari takhta Allah dan takhta Anak Domba itu”; “Takhta Allah dan takhta Anak Domba akan ada di dalamnya”"
+    }
+  ],
   "id": "32e9203d9ab51ca8499f0e1823331eac",
   "issue_id": "5b37aca8-4c81-5079-80f9-33af1c139beb",
   "language": "ind",
@@ -120,11 +154,13 @@
     }
   },
   "protected": false,
+  "quality_score": 92,
   "rejection_reason": "Audit the full candidate against the authoritative English and substantiate each finding",
   "review_attempts": 1,
   "review_model": "gpt-6-luna",
+  "review_model_actual": "gpt-6-luna",
   "source_snapshot": "state/sources/b54d3f628425a698fbfa0b812484a38c8a37f481679c27d3c38a3c9279f9b63e.json",
-  "stage": "review1",
+  "stage": "correct",
   "stage_budget": {
     "initial_stage": "translate",
     "max_candidate_bytes": 120000,
@@ -138,7 +174,7 @@
     "total_reserved_usd": 0.129067,
     "version": 1
   },
-  "status": "in_batch",
+  "status": "queued",
   "translation_attempts": 1,
   "translation_key": "f9ce01e9481ef7fd15de40f092892d57626f0060453fa06f0ddfa2a9c90bc75b",
   "translation_model_actual": "gpt-6-luna"

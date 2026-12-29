@@ -5,7 +5,6 @@
   "autonomous_recovery": false,
   "base_html_sha256": null,
   "base_metadata_sha256": null,
-  "batch": "504ffc3f21a4472e8e88d1c1df88385d",
   "campaign": "auto-7b6003d0ed86329482c50ebb2647951fb6a770eaa0f8e522466c5afc2e0a1b2e",
   "created_at": "2026-12-04T12:24:35+00:00",
   "events": [
@@ -28,10 +27,46 @@
         },
         "total_tokens": 3350
       }
+    },
+    {
+      "model": "gpt-6-luna",
+      "stage": "review1",
+      "usage": {
+        "completion_tokens": 787,
+        "completion_tokens_details": {
+          "accepted_prediction_tokens": 0,
+          "audio_tokens": 0,
+          "reasoning_tokens": 542,
+          "rejected_prediction_tokens": 0
+        },
+        "prompt_tokens": 3529,
+        "prompt_tokens_details": {
+          "audio_tokens": 0,
+          "cache_write_tokens": 2426,
+          "cached_tokens": 1100
+        },
+        "total_tokens": 4316
+      }
     }
   ],
   "failure_kind": "structured_response",
-  "findings": [],
+  "findings": [
+    {
+      "location": "HTML, paragraph beginning «Recuérdate»",
+      "severity": "minor",
+      "source_quote": "Remind yourself when tempted of the true consequences of your sin",
+      "suggested_fix": "Change «Recuérdate, cuando sientas la tentación, las verdaderas consecuencias...» to «Recuerda, cuando sientas la tentación, las verdaderas consecuencias...»",
+      "translation_quote": "Recuérdate, cuando sientas la tentación, las verdaderas consecuencias de tu pecado"
+    },
+    {
+      "location": "HTML, same paragraph",
+      "severity": "minor",
+      "source_quote": "what it really does to you, your children, your family, and your testimony",
+      "suggested_fix": "Replace «lo que realmente les hace a ti, a tus hijos, a tu familia y a tu testimonio» with «el efecto que realmente tiene en ti, en tus hijos, en tu familia y en tu testimonio»",
+      "translation_quote": "lo que realmente les hace a ti, a tus hijos, a tu familia y a tu testimonio"
+    }
+  ],
+  "finished_at": "2026-12-29T18:39:20+00:00",
   "id": "015847cd7a777fbe91c13955c96d06a7",
   "issue_id": "5a267233-b126-4092-a82b-2cd2ed4884af",
   "language": "spa",
@@ -120,9 +155,11 @@
     }
   },
   "protected": false,
+  "quality_score": 97,
   "rejection_reason": "Audit the full candidate against the authoritative English and substantiate each finding",
   "review_attempts": 1,
   "review_model": "gpt-6-luna",
+  "review_model_actual": "gpt-6-luna",
   "source_snapshot": "state/sources/0270b82b37e7e09732610515e5b716a501b45e8fef21cdd9bb0c4ca9b21ecf49.json",
   "stage": "review1",
   "stage_budget": {
@@ -138,7 +175,7 @@
     "total_reserved_usd": 0.086909,
     "version": 1
   },
-  "status": "in_batch",
+  "status": "complete",
   "translation_attempts": 1,
   "translation_key": "312a909e9a3e5d4717432a00dd5e8a246d9ad357cdd9dc6b8fdfb2d9a756c580",
   "translation_model_actual": "gpt-6-luna"

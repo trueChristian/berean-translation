@@ -1,0 +1,38 @@
+{
+  "provenance": {
+    "model": "gpt-6-luna",
+    "request_id": "5a87f101-6daf-4cd7-bd06-741484bc5b4e",
+    "response_id": "chatcmpl-F0WK4Er74JZ4XUiLYCn8XMDsIHNhD",
+    "usage": {
+      "completion_tokens": 440,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 300,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 3646,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 2543,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 4086
+    }
+  },
+  "received_at": "2026-12-29T18:39:32+00:00",
+  "result": {
+    "findings": [
+      {
+        "location": "HTML, elenco puntato, paragrafo che inizia «Chiedi l'aiuto»",
+        "severity": "minor",
+        "source_quote": "“it provides daily accountability to help you maintain consistent victory”",
+        "suggested_fix": "Sostituisci «offre una rendicontazione quotidiana» con «offre un sostegno quotidiano nel rendere conto delle tue scelte»",
+        "translation_quote": "«offre una rendicontazione quotidiana che ti aiuta a mantenere una vittoria costante»"
+      }
+    ],
+    "findings_complete": true,
+    "passed": true,
+    "score": 99
+  }
+}

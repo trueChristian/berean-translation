@@ -1,0 +1,38 @@
+{
+  "provenance": {
+    "model": "gpt-6-luna",
+    "request_id": "96dec0a9-2405-4b91-9c7d-88e142791e6a",
+    "response_id": "chatcmpl-F0WKEzAD95p9fek6bEMNswHfMaGto",
+    "usage": {
+      "completion_tokens": 1094,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 945,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 5644,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 4541,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 6738
+    }
+  },
+  "received_at": "2026-12-29T18:39:40+00:00",
+  "result": {
+    "findings": [
+      {
+        "location": "Part 2, stanza beginning “In them let all mankind behold”",
+        "severity": "minor",
+        "source_quote": "“Mighty their envious woes to move”",
+        "suggested_fix": "Use wording that preserves the printed image of moving or affecting their envious woes, without adding that their sufferings provoke envy; for example: «Ισχυροί να συγκινούν με τα δεινά τους».",
+        "translation_quote": "“ικανοί να προκαλούν τον φθόνο με τα δεινά τους”"
+      }
+    ],
+    "findings_complete": true,
+    "passed": true,
+    "score": 97
+  }
+}

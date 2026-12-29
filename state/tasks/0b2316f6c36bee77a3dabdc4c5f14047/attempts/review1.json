@@ -1,0 +1,32 @@
+{
+  "received_at": "2026-12-29T18:39:27+00:00",
+  "response": {
+    "content": "{\"findings\":[{\"location\":\"Paragraph 3\",\"severity\":\"major\",\"source_quote\":\"My brother just younger than I went along also\",\"suggested_fix\":\"Replace “مجھ سے ایک سال چھوٹا میرا بھائی” with “مجھ سے چھوٹا میرا بھائی” to avoid adding an age difference not stated in the source.\",\"translation_quote\":\"مجھ سے ایک سال چھوٹا میرا بھائی بھی ساتھ گیا\"},{\"location\":\"Paragraph 13\",\"severity\":\"major\",\"source_quote\":\"my uncle came to our house to dowse for water\",\"suggested_fix\":\"Replace “پانی کی تلاش کے لیے غوطہ لگانے” with “پانی کا سراغ لگانے” or “پانی ڈھونڈنے کے لیے ڈوزنگ کرنے” to convey dowsing rather than diving.\",\"translation_quote\":\"میرے چچا ہمارے گھر پانی کی تلاش کے لیے غوطہ لگانے آئے تھے\"}],\"findings_complete\":true,\"passed\":false,\"score\":89}",
+    "content_bytes": 950,
+    "content_evidence_truncated": false,
+    "content_sha256": "889f7136fa064dc7b84bec39807e94c494ed9e0403468d74bb100dd1184e23c1",
+    "finish_reason": "stop",
+    "model": "gpt-6-luna",
+    "outcome": "structured_response",
+    "provider_failure": null,
+    "usage": {
+      "completion_tokens": 827,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 605,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 5265,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 4162,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 6092
+    }
+  },
+  "review_attempts": 1,
+  "stage": "review1",
+  "translation_attempts": 1
+}

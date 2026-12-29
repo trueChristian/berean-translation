@@ -5,7 +5,6 @@
   "autonomous_recovery": false,
   "base_html_sha256": null,
   "base_metadata_sha256": null,
-  "batch": "504ffc3f21a4472e8e88d1c1df88385d",
   "campaign": "auto-7b6003d0ed86329482c50ebb2647951fb6a770eaa0f8e522466c5afc2e0a1b2e",
   "created_at": "2026-12-04T12:24:35+00:00",
   "events": [
@@ -28,10 +27,46 @@
         },
         "total_tokens": 7786
       }
+    },
+    {
+      "model": "gpt-6-luna",
+      "stage": "review1",
+      "usage": {
+        "completion_tokens": 983,
+        "completion_tokens_details": {
+          "accepted_prediction_tokens": 0,
+          "audio_tokens": 0,
+          "reasoning_tokens": 734,
+          "rejected_prediction_tokens": 0
+        },
+        "prompt_tokens": 8140,
+        "prompt_tokens_details": {
+          "audio_tokens": 0,
+          "cache_write_tokens": 7037,
+          "cached_tokens": 1100
+        },
+        "total_tokens": 9123
+      }
     }
   ],
   "failure_kind": "structured_response",
-  "findings": [],
+  "findings": [
+    {
+      "location": "HTML body, paragraph beginning “Allereerst moet er…”",
+      "severity": "minor",
+      "source_quote": "“it is the natural overflow of the man who is revived”",
+      "suggested_fix": "Vervang “de natuurlijke overvloed die voortvloeit uit de man die is opgewekt” door “de natuurlijke overvloeiing vanuit de geestelijk opgewekte man” om de beeldspraak en de geestelijke betekenis helder weer te geven.",
+      "translation_quote": "“de natuurlijke overvloed die voortvloeit uit de man die is opgewekt”"
+    },
+    {
+      "location": "HTML body, second item in the list under “DE KRACHT VAN GODVRUCHTIGE OEFENINGEN”",
+      "severity": "minor",
+      "source_quote": "“Was this just happenstance? I think not.”",
+      "suggested_fix": "Vervang “Ik dacht het niet” door “Ik denk het niet” om de tegenwoordige tijd van de bron te behouden.",
+      "translation_quote": "“Was dit zomaar toeval? Ik dacht het niet.”"
+    }
+  ],
+  "finished_at": "2026-12-29T18:39:29+00:00",
   "id": "0e41f23298ccab22f578f248702fcf43",
   "issue_id": "5a267233-b126-4092-a82b-2cd2ed4884af",
   "language": "nld",
@@ -120,9 +155,11 @@
     }
   },
   "protected": false,
+  "quality_score": 98,
   "rejection_reason": "Audit the full candidate against the authoritative English and substantiate each finding",
   "review_attempts": 1,
   "review_model": "gpt-6-luna",
+  "review_model_actual": "gpt-6-luna",
   "source_snapshot": "state/sources/4ef2893db57fce729b32cdf027505d043129fc747c8cd33bb6b8434fd899a3d6.json",
   "stage": "review1",
   "stage_budget": {
@@ -138,7 +175,7 @@
     "total_reserved_usd": 0.089995,
     "version": 1
   },
-  "status": "in_batch",
+  "status": "complete",
   "translation_attempts": 1,
   "translation_key": "6f3bcc1cfeed301f756d83da49eb73b0e242aaebb8ebcae6e84879a63c442724",
   "translation_model_actual": "gpt-6-luna"

@@ -1,0 +1,32 @@
+{
+  "received_at": "2026-12-29T18:39:33+00:00",
+  "response": {
+    "content": "{\"findings\":[{\"location\":\"Paragraph beginning “Zaidi ya hayo, nilikuwa nikifanikiwa katika biashara yangu”\",\"severity\":\"minor\",\"source_quote\":\"“had advised me to look into joining a Country Club”\",\"suggested_fix\":\"Replace “klabu ya nchi” with “klabu ya kijamii ya wanachama” (or another natural Kiswahili rendering of a country club), to avoid suggesting a club associated with a country.\",\"translation_quote\":\"“alikuwa amenishauri nifikirie kujiunga na klabu ya nchi”\"}],\"findings_complete\":true,\"passed\":true,\"score\":98}",
+    "content_bytes": 542,
+    "content_evidence_truncated": false,
+    "content_sha256": "e61c39e455f3837f9720b7db0292a17d1f8aaad0b9aaf22a34fe8566404000fd",
+    "finish_reason": "stop",
+    "model": "gpt-6-luna",
+    "outcome": "structured_response",
+    "provider_failure": null,
+    "usage": {
+      "completion_tokens": 1116,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 968,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 14916,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 13813,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 16032
+    }
+  },
+  "review_attempts": 1,
+  "stage": "review1",
+  "translation_attempts": 1
+}

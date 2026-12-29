@@ -1,0 +1,14 @@
+{
+  "findings": [
+    {
+      "location": "List item beginning «Avvis»",
+      "severity": "major",
+      "source_quote": "Get rid of all magazines, books, immodest clothing",
+      "suggested_fix": "Bytt «sømmeløse klær» med «uanstendige klær» eller «utfordrende klær».",
+      "translation_quote": "Kvitt deg med alle blader, bøker, sømmeløse klær"
+    }
+  ],
+  "outcome": "quality_rejection",
+  "reason": null,
+  "stage": "review1"
+}

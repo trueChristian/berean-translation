@@ -1,0 +1,14 @@
+{
+  "findings": [
+    {
+      "location": "Paragraph beginning “जब हमें प्रसव में मदद करने वाला कोई नहीं मिला”",
+      "severity": "major",
+      "source_quote": "In short, she was full of cancer",
+      "suggested_fix": "संक्षेप में, उन्हें बहुत अधिक कैंसर था",
+      "translation_quote": "संक्षेप में, उनके पूरे शरीर में कैंसर फैल चुका था"
+    }
+  ],
+  "outcome": "quality_rejection",
+  "reason": null,
+  "stage": "review1"
+}

@@ -1,0 +1,45 @@
+{
+  "provenance": {
+    "model": "gpt-6-luna",
+    "request_id": "f0ec3412-13bb-470e-9880-67ef9637dec4",
+    "response_id": "chatcmpl-F0WLKLbPjJPyabURsBQ7UvhseI8Nr",
+    "usage": {
+      "completion_tokens": 1014,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 803,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 8314,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 7211,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 9328
+    }
+  },
+  "received_at": "2026-12-29T18:39:37+00:00",
+  "result": {
+    "findings": [
+      {
+        "location": "Final paragraph",
+        "severity": "minor",
+        "source_quote": "Then she went to Japan for four years, serving there as a missionary and enrolled in the school of Christ.",
+        "suggested_fix": "Then ging sie für vier Jahre nach Japan, wo sie als Missionarin diente und die Schule Christi besuchte.",
+        "translation_quote": "Dann ging sie für vier Jahre nach Japan, wo sie als Missionarin diente und in die Schule Christi aufgenommen wurde."
+      },
+      {
+        "location": "Final paragraph",
+        "severity": "minor",
+        "source_quote": "Dear fellow parents, now it is our turn to raise up vessels for the Lord.",
+        "suggested_fix": "Liebe Eltern, nun sind wir an der Reihe, Gefäße für den Herrn heranzubilden.",
+        "translation_quote": "Liebe Eltern und Mitstreiter, nun sind wir an der Reihe, Gefäße für den Herrn heranzubilden."
+      }
+    ],
+    "findings_complete": true,
+    "passed": true,
+    "score": 98
+  }
+}

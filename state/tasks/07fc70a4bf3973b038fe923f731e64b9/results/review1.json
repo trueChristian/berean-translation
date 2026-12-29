@@ -1,0 +1,45 @@
+{
+  "provenance": {
+    "model": "gpt-6-luna",
+    "request_id": "446e4fee-731e-4f58-b897-4f63da2f0d27",
+    "response_id": "chatcmpl-F0WKKOptjkloBv1MuUwkeopdyqVY3",
+    "usage": {
+      "completion_tokens": 1173,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 958,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 12788,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 11685,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 13961
+    }
+  },
+  "received_at": "2026-12-29T18:39:25+00:00",
+  "result": {
+    "findings": [
+      {
+        "location": "HTML, point 10, nested list, first item",
+        "severity": "major",
+        "source_quote": "“ring a bell over them to call in a spirit to strengthen them”",
+        "suggested_fix": "Replace with « faire sonner une cloche au-dessus du mélange pour appeler un esprit afin qu’il le renforce par un procédé occulte » so the spirit is called to strengthen the mixture, as in the source.",
+        "translation_quote": "« faire sonner une cloche au-dessus du mélange pour appeler un esprit et le renforcer par un procédé occulte »"
+      },
+      {
+        "location": "HTML, point 16, paragraph listing plants mentioned in the Bible",
+        "severity": "major",
+        "source_quote": "“anise”",
+        "suggested_fix": "Replace « l’aneth » with « l’anis » to preserve the plant identity given in the source.",
+        "translation_quote": "« l’aneth »"
+      }
+    ],
+    "findings_complete": true,
+    "passed": false,
+    "score": 92
+  }
+}

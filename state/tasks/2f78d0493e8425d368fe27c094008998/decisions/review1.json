@@ -1,0 +1,14 @@
+{
+  "findings": [
+    {
+      "location": "Opening quotation",
+      "severity": "minor",
+      "source_quote": "the care you take in personal appearance",
+      "suggested_fix": "ব্যক্তিগত পরিচ্ছন্নতার প্রতি যে যত্ন নেন → ব্যক্তিগত সাজসজ্জা ও বাহ্যিক চেহারার প্রতি যে যত্ন নেন",
+      "translation_quote": "ব্যক্তিগত পরিচ্ছন্নতার প্রতি যে যত্ন নেন"
+    }
+  ],
+  "outcome": "quality_pass",
+  "reason": null,
+  "stage": "review1"
+}

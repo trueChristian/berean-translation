@@ -1,0 +1,14 @@
+{
+  "findings": [
+    {
+      "location": "Parágrafo iniciado por “A cruz que Jesus nos pede para carregar não é uma punição pelo nosso pecado.”",
+      "severity": "major",
+      "source_quote": "God does not require us to suffer as a recompense for our sin.",
+      "suggested_fix": "Substitua “como recompensa pelo nosso pecado” por “como castigo pelo nosso pecado” (ou “como punição pelo nosso pecado”).",
+      "translation_quote": "Deus não exige que soframos como recompensa pelo nosso pecado."
+    }
+  ],
+  "outcome": "quality_rejection",
+  "reason": null,
+  "stage": "review1"
+}

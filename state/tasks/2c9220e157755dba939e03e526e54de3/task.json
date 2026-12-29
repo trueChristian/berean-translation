@@ -5,7 +5,6 @@
   "autonomous_recovery": false,
   "base_html_sha256": null,
   "base_metadata_sha256": null,
-  "batch": "504ffc3f21a4472e8e88d1c1df88385d",
   "campaign": "auto-7b6003d0ed86329482c50ebb2647951fb6a770eaa0f8e522466c5afc2e0a1b2e",
   "created_at": "2026-12-04T12:24:35+00:00",
   "events": [
@@ -28,10 +27,45 @@
         },
         "total_tokens": 13938
       }
+    },
+    {
+      "model": "gpt-6-luna",
+      "stage": "review1",
+      "usage": {
+        "completion_tokens": 919,
+        "completion_tokens_details": {
+          "accepted_prediction_tokens": 0,
+          "audio_tokens": 0,
+          "reasoning_tokens": 714,
+          "rejected_prediction_tokens": 0
+        },
+        "prompt_tokens": 14226,
+        "prompt_tokens_details": {
+          "audio_tokens": 0,
+          "cache_write_tokens": 13123,
+          "cached_tokens": 1100
+        },
+        "total_tokens": 15145
+      }
     }
   ],
   "failure_kind": "structured_response",
-  "findings": [],
+  "findings": [
+    {
+      "location": "Proverbes 31:19, citation",
+      "severity": "major",
+      "source_quote": "She layeth her hands to the spindle, and her hands hold the distaff.",
+      "suggested_fix": "Elle met la main au fuseau, et ses mains tiennent la quenouille.",
+      "translation_quote": "Elle met la main à la quenouille, et ses doigts tiennent le fuseau."
+    },
+    {
+      "location": "Proverbes 31:24, citation",
+      "severity": "major",
+      "source_quote": "She maketh fine linen, and selleth it; and delivereth girdles unto the merchants.",
+      "suggested_fix": "Elle fait du linge fin et le vend, et elle livre des ceintures aux marchands.",
+      "translation_quote": "Elle fait des chemises et les vend, et elle livre des ceintures au marchand."
+    }
+  ],
   "id": "2c9220e157755dba939e03e526e54de3",
   "issue_id": "5a267233-b126-4092-a82b-2cd2ed4884af",
   "language": "fra",
@@ -120,11 +154,13 @@
     }
   },
   "protected": false,
+  "quality_score": 92,
   "rejection_reason": "Audit the full candidate against the authoritative English and substantiate each finding",
   "review_attempts": 1,
   "review_model": "gpt-6-luna",
+  "review_model_actual": "gpt-6-luna",
   "source_snapshot": "state/sources/4fefa5472e0d07b148d49a7b032772fb36eba19d28aac699cd787b53a738d123.json",
-  "stage": "review1",
+  "stage": "correct",
   "stage_budget": {
     "initial_stage": "translate",
     "max_candidate_bytes": 120000,
@@ -138,7 +174,7 @@
     "total_reserved_usd": 0.129302,
     "version": 1
   },
-  "status": "in_batch",
+  "status": "queued",
   "translation_attempts": 1,
   "translation_key": "021154e68bad210f90b82af6c2e683c06ab443860b61f717ad491da3fbfe2e55",
   "translation_model_actual": "gpt-6-luna"

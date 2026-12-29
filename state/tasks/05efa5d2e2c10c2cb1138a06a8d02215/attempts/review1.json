@@ -1,0 +1,32 @@
+{
+  "received_at": "2026-12-29T18:39:23+00:00",
+  "response": {
+    "content": "{\"findings\":[{\"location\":\"First letter, paragraph beginning “Thank you for being a solid rock”\",\"severity\":\"minor\",\"source_quote\":\"The hurting world so needs your ministry. How the hurting need fed; how they need the Lord!\",\"suggested_fix\":\"এই দুঃখকষ্টে জর্জরিত পৃথিবীর আপনাদের পরিচর্যার খুবই প্রয়োজন। দুঃখকষ্টে থাকা মানুষদের কত যে আত্মিক আহার দরকার; প্রভুকে তাদের কতই না প্রয়োজন!\",\"translation_quote\":\"এই আহত পৃথিবীর আপনাদের পরিচর্যার খুবই প্রয়োজন। আহত মানুষদের কত যে আহার দরকার; প্রভুকে তাদের কতই না প্রয়োজন!\"}],\"findings_complete\":true,\"passed\":true,\"score\":98}",
+    "content_bytes": 990,
+    "content_evidence_truncated": false,
+    "content_sha256": "d99febfaebc1a338c6a8ddc80936f02dfcc3a62ee2791f9e2dca7b88cff86162",
+    "finish_reason": "stop",
+    "model": "gpt-6-luna",
+    "outcome": "structured_response",
+    "provider_failure": null,
+    "usage": {
+      "completion_tokens": 835,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 655,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 4451,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 3348,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 5286
+    }
+  },
+  "review_attempts": 1,
+  "stage": "review1",
+  "translation_attempts": 1
+}

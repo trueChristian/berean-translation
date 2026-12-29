@@ -1,0 +1,14 @@
+{
+  "findings": [
+    {
+      "location": "Psalm 127:1–2 quotation",
+      "severity": "major",
+      "source_quote": "“for so he giveth his beloved sleep”",
+      "suggested_fix": "Replace “Hy gee dit immers aan sy geliefdes terwyl hulle slaap” with “Hy gee immers slaap aan sy geliefdes” to preserve the meaning that God gives his beloved sleep.",
+      "translation_quote": "“Hy gee dit immers aan sy geliefdes terwyl hulle slaap”"
+    }
+  ],
+  "outcome": "quality_rejection",
+  "reason": null,
+  "stage": "review1"
+}

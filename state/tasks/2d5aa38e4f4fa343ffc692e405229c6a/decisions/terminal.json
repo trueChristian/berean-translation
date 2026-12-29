@@ -1,0 +1,14 @@
+{
+  "findings": [
+    {
+      "location": "Párrafo «La cruz que Jesús nos pide llevar no es ascetismo»",
+      "severity": "minor",
+      "source_quote": "“Ascetism is self-flagellation with an intention to merit favor with God.”",
+      "suggested_fix": "Para conservar la referencia explícita a la autoflagelación, cambiar «El ascetismo es mortificarse» por «El ascetismo es autoflagelarse» (o «flagelarse a uno mismo»).",
+      "translation_quote": "«El ascetismo es mortificarse con la intención de ganarse el favor de Dios.»"
+    }
+  ],
+  "outcome": "complete",
+  "reason": null,
+  "stage": "terminal"
+}

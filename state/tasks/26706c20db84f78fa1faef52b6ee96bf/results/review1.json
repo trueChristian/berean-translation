@@ -1,0 +1,38 @@
+{
+  "provenance": {
+    "model": "gpt-6-luna",
+    "request_id": "58a2673b-8a77-4b71-87f5-393a0c401f5c",
+    "response_id": "chatcmpl-F0WKS79vjzd3ZugESjOMvKKtNr19h",
+    "usage": {
+      "completion_tokens": 881,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 758,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 4404,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 3301,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 5285
+    }
+  },
+  "received_at": "2026-12-29T18:39:42+00:00",
+  "result": {
+    "findings": [
+      {
+        "location": "HTML, first list item",
+        "severity": "minor",
+        "source_quote": "A meaningful lesson in family devotions that you can pass on to other fathers.",
+        "suggested_fix": "לקח משמעותי ממפגש של תפילה ולימוד משפחתי שתוכלו להעביר לאבות אחרים.",
+        "translation_quote": "לקח משמעותי מהתמסרות משפחתית שתוכלו להעביר לאבות אחרים."
+      }
+    ],
+    "findings_complete": true,
+    "passed": true,
+    "score": 98
+  }
+}

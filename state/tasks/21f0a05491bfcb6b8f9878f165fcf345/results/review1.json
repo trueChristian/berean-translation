@@ -1,0 +1,38 @@
+{
+  "provenance": {
+    "model": "gpt-6-luna",
+    "request_id": "14923f44-2a33-4a88-b8ac-13c3386416f6",
+    "response_id": "chatcmpl-F0WK5jUAZVJ6w73RQOc06Qt2WBGYh",
+    "usage": {
+      "completion_tokens": 1070,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 962,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 5152,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 4049,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 6222
+    }
+  },
+  "received_at": "2026-12-29T18:39:40+00:00",
+  "result": {
+    "findings": [
+      {
+        "location": "Poem beginning “For this the pleading Spirit groans,” line 2",
+        "severity": "major",
+        "source_quote": "And cries in all thy banished ones:",
+        "suggested_fix": "Na kulia ndani ya wote walio uhamishoni wako:",
+        "translation_quote": "Na kulia ndani ya wote uliofukuzwa:"
+      }
+    ],
+    "findings_complete": true,
+    "passed": false,
+    "score": 93
+  }
+}

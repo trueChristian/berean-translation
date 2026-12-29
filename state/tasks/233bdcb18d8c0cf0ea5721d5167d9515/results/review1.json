@@ -1,0 +1,38 @@
+{
+  "provenance": {
+    "model": "gpt-6-luna",
+    "request_id": "85eaad00-e86d-48f8-a935-2a0d63cea752",
+    "response_id": "chatcmpl-F0WKEwIzoBscR3Sxh3DL840qv8vVP",
+    "usage": {
+      "completion_tokens": 733,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 619,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 3290,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 2187,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 4023
+    }
+  },
+  "received_at": "2026-12-29T18:39:40+00:00",
+  "result": {
+    "findings": [
+      {
+        "location": "Article, paragraph 5",
+        "severity": "minor",
+        "source_quote": "they bulldozed down sections of the border wall between Israel and Gaza",
+        "suggested_fix": "haalden ze met bulldozers delen van de grensmuur tussen Israël en Gaza neer",
+        "translation_quote": "bulldozerden ze delen van de grensmuur tussen Israël en Gaza neer"
+      }
+    ],
+    "findings_complete": true,
+    "passed": true,
+    "score": 98
+  }
+}

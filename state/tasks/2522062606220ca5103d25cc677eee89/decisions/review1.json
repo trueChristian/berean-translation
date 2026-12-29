@@ -1,0 +1,21 @@
+{
+  "findings": [
+    {
+      "location": "Final long paragraph, sentence beginning “The living proof”",
+      "severity": "major",
+      "source_quote": "“The living proof that these and many others are to God’s transforming power in Konkomba lives”",
+      "suggested_fix": "Rephrase to convey that the people’s lives testify to God’s transforming power, for example: “Η ζωντανή απόδειξη ότι αυτοί και πολλοί άλλοι μαρτυρούν τη μεταμορφωτική δύναμη του Θεού στις ζωές των Κονκόμπα…”",
+      "translation_quote": "“Η ζωντανή απόδειξη ότι αυτοί και πολλοί άλλοι έχουν παραδοθεί στη μεταμορφωτική δύναμη του Θεού στη ζωή των Κονκόμπα…”"
+    },
+    {
+      "location": "Paragraph introducing the second testimony",
+      "severity": "minor",
+      "source_quote": "“Rather than using his education to pursue wealth or politics as one of the few highly educated Konkombas in this area”",
+      "suggested_fix": "Make clear that he is one of the few highly educated Konkombas in the area, rather than implying that few highly educated Konkombas pursue wealth or politics: “Αντί να χρησιμοποιήσει την εκπαίδευσή του για να επιδιώξει τον πλούτο ή την πολιτική, ως ένας από τους λίγους ιδιαίτερα μορφωμένους Κονκόμπα σε αυτή την περιοχή…”",
+      "translation_quote": "“Αντί να χρησιμοποιήσει την εκπαίδευσή του για να επιδιώξει τον πλούτο ή την πολιτική, όπως κάνουν λίγοι ιδιαίτερα μορφωμένοι Κονκόμπα σε αυτή την περιοχή…”"
+    }
+  ],
+  "outcome": "quality_rejection",
+  "reason": null,
+  "stage": "review1"
+}

@@ -1,0 +1,32 @@
+{
+  "received_at": "2026-12-29T18:39:31+00:00",
+  "response": {
+    "content": "{\"findings\":[{\"location\":\"HTML, first paragraph\",\"severity\":\"minor\",\"source_quote\":\"“When God’s Spirit controls a man”\",\"suggested_fix\":\"Replace “einen Menschen leitet” with “einen Menschen beherrscht” or another wording that conveys control, not merely guidance.\",\"translation_quote\":\"“Wenn Gottes Geist einen Menschen leitet”\"}],\"findings_complete\":true,\"passed\":true,\"score\":97}",
+    "content_bytes": 399,
+    "content_evidence_truncated": false,
+    "content_sha256": "ba50815f8acacaa6b8402cde017c288632c2641563f297d49c56c5aae9d19c99",
+    "finish_reason": "stop",
+    "model": "gpt-6-luna",
+    "outcome": "structured_response",
+    "provider_failure": null,
+    "usage": {
+      "completion_tokens": 614,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 512,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 3479,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 2376,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 4093
+    }
+  },
+  "review_attempts": 1,
+  "stage": "review1",
+  "translation_attempts": 1
+}

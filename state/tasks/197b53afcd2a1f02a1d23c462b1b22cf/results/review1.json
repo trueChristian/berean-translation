@@ -1,0 +1,38 @@
+{
+  "provenance": {
+    "model": "gpt-6-luna",
+    "request_id": "90e10067-1132-4fd7-a075-41ab10a635f1",
+    "response_id": "chatcmpl-F0WK75e8stnP1QEzsXDg1fTzEa8i4",
+    "usage": {
+      "completion_tokens": 753,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 647,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 12315,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 11212,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 13068
+    }
+  },
+  "received_at": "2026-12-29T18:39:36+00:00",
+  "result": {
+    "findings": [
+      {
+        "location": "Lista de plantas mencionadas en la Biblia, punto 16",
+        "severity": "major",
+        "source_quote": "“camphire”",
+        "suggested_fix": "Reemplace «ciprés» por «alheña» para identificar correctamente la planta mencionada como “camphire”.",
+        "translation_quote": "“ciprés”"
+      }
+    ],
+    "findings_complete": true,
+    "passed": false,
+    "score": 94
+  }
+}

@@ -1,0 +1,14 @@
+{
+  "findings": [
+    {
+      "location": "HTML, lyric stanza beginning “All this life is blissful sunshine”",
+      "severity": "minor",
+      "source_quote": "All this life is blissful sunshine,",
+      "suggested_fix": "Tutta questa vita è un sole radioso,",
+      "translation_quote": "Tutta questa vita è un sole beato,"
+    }
+  ],
+  "outcome": "quality_pass",
+  "reason": null,
+  "stage": "review1"
+}

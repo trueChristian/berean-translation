@@ -1,0 +1,38 @@
+{
+  "provenance": {
+    "model": "gpt-6-luna",
+    "request_id": "8acff376-cf87-4723-b333-e2f57d1c6aa9",
+    "response_id": "chatcmpl-F0WKLX3YFmQhg0YbPhr3ylWzVHjhT",
+    "usage": {
+      "completion_tokens": 533,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 457,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 4179,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 3076,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 4712
+    }
+  },
+  "received_at": "2026-12-29T18:39:42+00:00",
+  "result": {
+    "findings": [
+      {
+        "location": "HTML, paragraph beginning “Nel corpo di Cristo”",
+        "severity": "minor",
+        "source_quote": "their orderly homes",
+        "suggested_fix": "le loro case ben ordinate",
+        "translation_quote": "le loro famiglie ordinate"
+      }
+    ],
+    "findings_complete": true,
+    "passed": true,
+    "score": 99
+  }
+}

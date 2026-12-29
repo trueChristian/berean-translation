@@ -1,0 +1,14 @@
+{
+  "findings": [
+    {
+      "location": "Poem, final line",
+      "severity": "major",
+      "source_quote": "Victory is promised through grace.",
+      "suggested_fix": "η νίκη είναι υποσχεμένη μέσω της χάρης.",
+      "translation_quote": "η νίκη υπόσχεται χάρη."
+    }
+  ],
+  "outcome": "quality_rejection",
+  "reason": null,
+  "stage": "review1"
+}

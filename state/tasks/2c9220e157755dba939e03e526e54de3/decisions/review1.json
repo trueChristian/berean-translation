@@ -1,0 +1,21 @@
+{
+  "findings": [
+    {
+      "location": "Proverbes 31:19, citation",
+      "severity": "major",
+      "source_quote": "She layeth her hands to the spindle, and her hands hold the distaff.",
+      "suggested_fix": "Elle met la main au fuseau, et ses mains tiennent la quenouille.",
+      "translation_quote": "Elle met la main à la quenouille, et ses doigts tiennent le fuseau."
+    },
+    {
+      "location": "Proverbes 31:24, citation",
+      "severity": "major",
+      "source_quote": "She maketh fine linen, and selleth it; and delivereth girdles unto the merchants.",
+      "suggested_fix": "Elle fait du linge fin et le vend, et elle livre des ceintures aux marchands.",
+      "translation_quote": "Elle fait des chemises et les vend, et elle livre des ceintures au marchand."
+    }
+  ],
+  "outcome": "quality_rejection",
+  "reason": null,
+  "stage": "review1"
+}
