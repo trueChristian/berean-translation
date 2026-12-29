@@ -1,0 +1,32 @@
+{
+  "received_at": "2026-12-29T13:55:48+00:00",
+  "response": {
+    "content": "{\"findings\":[{\"location\":\"translation.html: atributos alt de las imágenes 3 y 5\",\"severity\":\"minor\",\"source_quote\":\"Jaco van der Merwe seated indoors; Woman and small child indoors\",\"suggested_fix\":\"Cambiar los textos alt a «Jaco van der Merwe sentado en un espacio interior» y «Una mujer y un niño pequeño en un espacio interior», respectivamente, conservando los demás atributos.\",\"translation_quote\":\"Jaco van der Merwe sentado en el interior de una casa; Una mujer y un niño pequeño en el interior de una casa\"}],\"findings_complete\":true,\"passed\":true,\"score\":98}",
+    "content_bytes": 577,
+    "content_evidence_truncated": false,
+    "content_sha256": "1726e771e21c686ad3122c4b405355642d60545b5a5d640fb2b053512cb06614",
+    "finish_reason": "stop",
+    "model": "gpt-6-astra",
+    "outcome": "structured_response",
+    "provider_failure": null,
+    "usage": {
+      "completion_tokens": 199,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 54,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 8240,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 7137,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 8439
+    }
+  },
+  "review_attempts": 1,
+  "stage": "review1",
+  "translation_attempts": 1
+}

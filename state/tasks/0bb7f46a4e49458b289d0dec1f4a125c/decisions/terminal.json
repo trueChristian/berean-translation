@@ -1,0 +1,14 @@
+{
+  "findings": [
+    {
+      "location": "translation.html: atributos alt de las imágenes 3 y 5",
+      "severity": "minor",
+      "source_quote": "Jaco van der Merwe seated indoors; Woman and small child indoors",
+      "suggested_fix": "Cambiar los textos alt a «Jaco van der Merwe sentado en un espacio interior» y «Una mujer y un niño pequeño en un espacio interior», respectivamente, conservando los demás atributos.",
+      "translation_quote": "Jaco van der Merwe sentado en el interior de una casa; Una mujer y un niño pequeño en el interior de una casa"
+    }
+  ],
+  "outcome": "complete",
+  "reason": null,
+  "stage": "terminal"
+}
