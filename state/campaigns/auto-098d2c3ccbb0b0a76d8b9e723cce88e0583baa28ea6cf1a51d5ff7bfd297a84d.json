@@ -1,5 +1,5 @@
 {
-  "automatic_acceptance_complete": false,
+  "automatic_acceptance_complete": true,
   "automatic_allocation_before_usd": 2802.776461,
   "automatic_allocation_index": 2678,
   "automatic_allocation_usd": 15.670738,
@@ -4584,6 +4584,32 @@
     "total_reserved_usd": 15.670738,
     "version": 2
   },
-  "status": "acceptance_incomplete",
-  "tasks": []
+  "status": "active",
+  "tasks": [
+    "e1a687b1dcd140239a36eaca103ab367",
+    "8658336fef06376e9616f9c1d7669f00",
+    "e8193d87c693ff69dcc5d8c44960d625",
+    "70eb4bcafa6c7b9b2133260f357c3cf9",
+    "0276372e7bcec6bd96122a13c8672cdb",
+    "5faab9cbcabf376a7e1b24c679fc6c22",
+    "f0302385fcc608661326b9f5c3afd185",
+    "f52f9af8d26b418431dcb6670e02c1c8",
+    "773deb7cf35cd115d80495dbe613af15",
+    "1948b7766f315fbeca59a80815a89bfe",
+    "9b6eee3e582b7d5fbcef34f0924057ca",
+    "f90514eafd1b4f1e14759993ca68d8b2",
+    "28effb7d3d6a3c6abc32ed53fdefa7d8",
+    "490061eb24bdb072893209fd19352090",
+    "8df0304078b6c5465524624c13054e81",
+    "964e782a79c1cf6971a5d8b0d74fa9b3",
+    "cbaec2a8cddbef4b554bf27d8e93d2d2",
+    "b6cdff50d32d4589dcb96423578693d0",
+    "212b983c7cd584cffdb8780074bfb1a2",
+    "e3a40359a752a2dbb4ea0541ad140368",
+    "06d1298113af86a642d2ca74e61d44bc",
+    "b0b271ba534fb5abf145387267c9d870",
+    "016248ff23919bca8226b6e417541460",
+    "1a78673135472c43e232bd4b7a2d2546",
+    "99c8fe9eb1d5058eef506500c8a38df8"
+  ]
 }
