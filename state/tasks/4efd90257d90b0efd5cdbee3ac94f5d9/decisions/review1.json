@@ -1,0 +1,14 @@
+{
+  "findings": [
+    {
+      "location": "HTML, quotation in the chapter “Bondage or Liberty,” first paragraph",
+      "severity": "major",
+      "source_quote": "“The one is honest in the spirit; the other is honest only in the flesh.”",
+      "suggested_fix": "«Первый честен в духе; второй честен лишь по плоти.»",
+      "translation_quote": "«Первый честен лишь внешне; второй честен в самом своем существе.»"
+    }
+  ],
+  "outcome": "quality_rejection",
+  "reason": null,
+  "stage": "review1"
+}

@@ -1,0 +1,32 @@
+{
+  "received_at": "2026-12-29T19:56:17+00:00",
+  "response": {
+    "content": "{\"findings\":[{\"location\":\"HTML paragraph 3, Dr. Waldron quotation\",\"severity\":\"major\",\"source_quote\":\"“We are fearfully and wonderfully made,” writes Dr. Waldron\",\"suggested_fix\":\"ہم نہایت ہیبت انگیز اور حیرت انگیز طور پر بنائے گئے ہیں، لیکن کبھی کبھی...\",\"translation_quote\":\"”ہمیں خوفناک طور پر عجیب اور حیرت انگیز طور پر بنایا گیا ہے، لیکن کبھی کبھی\"} ,{\"location\":\"HTML paragraph 7, Luke 21:28 quotation\",\"severity\":\"minor\",\"source_quote\":\"“And when these things begin to come to pass, then look up, and lift up your heads”\",\"suggested_fix\":\"”اور جب یہ باتیں ہونے لگیں تو نگاہ اٹھاؤ اور اپنے سر بلند کرو، کیونکہ تمہاری مخلصی نزدیک ہے۔“\",\"translation_quote\":\"”اور جب یہ باتیں ہونے لگیں تو سیدھے کھڑے ہو کر اپنے سر اٹھاؤ، کیونکہ تمہاری مخلصی نزدیک ہے۔“\"}],\"findings_complete\":true,\"passed\":false,\"score\":93}",
+    "content_bytes": 1088,
+    "content_evidence_truncated": false,
+    "content_sha256": "ed06001461679863aa3a227a772d4c192bb4d690e5d64289ec19b54fc9d56c98",
+    "finish_reason": "stop",
+    "model": "gpt-6-luna",
+    "outcome": "structured_response",
+    "provider_failure": null,
+    "usage": {
+      "completion_tokens": 853,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 607,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 3559,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 2456,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 4412
+    }
+  },
+  "review_attempts": 1,
+  "stage": "review1",
+  "translation_attempts": 1
+}

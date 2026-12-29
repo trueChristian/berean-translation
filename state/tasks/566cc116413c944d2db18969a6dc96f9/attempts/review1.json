@@ -1,0 +1,32 @@
+{
+  "received_at": "2026-12-29T19:56:10+00:00",
+  "response": {
+    "content": "{\"findings\":[{\"location\":\"Раздел «Затруднение, описанное в Послании к Римлянам 7:7»\",\"severity\":\"minor\",\"source_quote\":\"I can so easily replace “covet” in that verse with other things.\",\"suggested_fix\":\"Заменить «пожелай» на «желать» или «желание», например: «В этом стихе мне легко заменить слово „желать“ другими словами».\",\"translation_quote\":\"В этом стихе мне легко заменить слово «пожелай» другими словами.\"}],\"findings_complete\":true,\"passed\":true,\"score\":98}",
+    "content_bytes": 673,
+    "content_evidence_truncated": false,
+    "content_sha256": "e1da0b5c79166304ad84a11a8dcfd80932c39ff0afa971e994e67f72737a7011",
+    "finish_reason": "stop",
+    "model": "gpt-6-luna",
+    "outcome": "structured_response",
+    "provider_failure": null,
+    "usage": {
+      "completion_tokens": 828,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 676,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 14214,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 13111,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 15042
+    }
+  },
+  "review_attempts": 1,
+  "stage": "review1",
+  "translation_attempts": 1
+}

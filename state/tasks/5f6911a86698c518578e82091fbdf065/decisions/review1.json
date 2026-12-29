@@ -1,0 +1,14 @@
+{
+  "findings": [
+    {
+      "location": "Абзац о приезде Зака Пунена",
+      "severity": "major",
+      "source_quote": "Brother Zac Poonen from India arrived from the States, where he had been preaching.",
+      "suggested_fix": "Брат Зак Пунен из Индии приехал из США, где он проповедовал.",
+      "translation_quote": "из США приехал брат Зак Пунен из Индии, где он проповедовал"
+    }
+  ],
+  "outcome": "quality_rejection",
+  "reason": null,
+  "stage": "review1"
+}

@@ -1,0 +1,45 @@
+{
+  "provenance": {
+    "model": "gpt-6-luna",
+    "request_id": "ab9c223a-c14b-44b6-91ad-03e9417891cf",
+    "response_id": "chatcmpl-F0XLh4Es1ARp2vBPDIRGEexJ1ZLHm",
+    "usage": {
+      "completion_tokens": 873,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 692,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 4566,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 3463,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 5439
+    }
+  },
+  "received_at": "2026-12-29T19:56:26+00:00",
+  "result": {
+    "findings": [
+      {
+        "location": "Poema, línea 7",
+        "severity": "major",
+        "source_quote": "So weep or sigh because I'm blind,",
+        "suggested_fix": "Así que lloren o suspiren porque soy ciega,",
+        "translation_quote": "Así que no lloren ni suspiren porque soy ciega,"
+      },
+      {
+        "location": "Pie de imagen, crédito de Phoebe P. Knapp",
+        "severity": "major",
+        "source_quote": "Lyrics:<br>\n    Phoebe P. Knapp, 1873",
+        "suggested_fix": "Letras:<br>\n    Phoebe P. Knapp, 1873",
+        "translation_quote": "Música:<br>\n    Phoebe P. Knapp, 1873"
+      }
+    ],
+    "findings_complete": true,
+    "passed": false,
+    "score": 90
+  }
+}

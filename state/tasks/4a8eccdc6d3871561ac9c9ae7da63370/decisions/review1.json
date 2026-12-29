@@ -1,0 +1,21 @@
+{
+  "findings": [
+    {
+      "location": "Paragraph beginning «Ah, sono alcuni…»",
+      "severity": "major",
+      "source_quote": "“some of those crazies who believe in holy living”",
+      "suggested_fix": "Replace «credono nella santità della vita» with «credono nel vivere nella santità» or «credono in una vita santa».",
+      "translation_quote": "«sono alcuni di quei pazzi che credono nella santità della vita»"
+    },
+    {
+      "location": "Paragraph beginning «Da qualche parte…»",
+      "severity": "minor",
+      "source_quote": "“betwixt Israel and Shinar”",
+      "suggested_fix": "Use the conventional Italian form of the biblical place name: «tra Israele e Sennaar».",
+      "translation_quote": "«tra Israele e Shinar»"
+    }
+  ],
+  "outcome": "quality_rejection",
+  "reason": null,
+  "stage": "review1"
+}

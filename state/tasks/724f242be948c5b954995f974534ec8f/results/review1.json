@@ -1,0 +1,38 @@
+{
+  "provenance": {
+    "model": "gpt-6-luna",
+    "request_id": "14e1dce0-bc0d-4c0e-b6a2-168f37326648",
+    "response_id": "chatcmpl-F0XLeXQqBZy3RbGlY8HhqH8NdKWeC",
+    "usage": {
+      "completion_tokens": 877,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 710,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 5949,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 4846,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 6826
+    }
+  },
+  "received_at": "2026-12-29T19:56:26+00:00",
+  "result": {
+    "findings": [
+      {
+        "location": "Article body, quotation beginning “The very title of this chapter”",
+        "severity": "major",
+        "source_quote": "“When a believer, who has, as he trusts, entered upon the highway of holiness, finds himself surprised into sin”",
+        "suggested_fix": "Replace “plotseling tot zonde wordt verleid” with wording that says the believer unexpectedly finds that he has sinned, for example: “onverwacht in zonde valt”.",
+        "translation_quote": "“Wanneer een gelovige die, naar hij vertrouwt, de weg van de heiligheid is opgegaan, plotseling tot zonde wordt verleid”"
+      }
+    ],
+    "findings_complete": true,
+    "passed": false,
+    "score": 93
+  }
+}

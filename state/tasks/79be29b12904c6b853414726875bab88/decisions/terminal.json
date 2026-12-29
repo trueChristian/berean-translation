@@ -1,0 +1,14 @@
+{
+  "findings": [
+    {
+      "location": "HTML, poem, sentence 4",
+      "severity": "minor",
+      "source_quote": "They put upon God a scarlet robe of mockery.",
+      "suggested_fix": "Заменить на: «Они надели на Бога алый плащ, чтобы посмеяться над Ним».",
+      "translation_quote": "Они надели на Бога алый плащ насмешки."
+    }
+  ],
+  "outcome": "complete",
+  "reason": null,
+  "stage": "terminal"
+}

@@ -1,0 +1,38 @@
+{
+  "provenance": {
+    "model": "gpt-6-luna",
+    "request_id": "aef8e907-ab9e-4f93-b336-ecde0eda60f7",
+    "response_id": "chatcmpl-F0XLcRlQq5krH7P4OsPKMnTwnGopJ",
+    "usage": {
+      "completion_tokens": 817,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 726,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 7064,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 7061,
+        "cached_tokens": 0
+      },
+      "total_tokens": 7881
+    }
+  },
+  "received_at": "2026-12-29T19:56:02+00:00",
+  "result": {
+    "findings": [
+      {
+        "location": "HTML, paragraph beginning « Dieu nous avait confié… »",
+        "severity": "minor",
+        "source_quote": "Nothing is unordinary.",
+        "suggested_fix": "Rien n’est ordinaire.",
+        "translation_quote": "Rien n’a rien d’ordinaire."
+      }
+    ],
+    "findings_complete": true,
+    "passed": true,
+    "score": 98
+  }
+}

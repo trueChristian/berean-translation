@@ -1,0 +1,14 @@
+{
+  "findings": [
+    {
+      "location": "HTML, paragraph beginning « Dieu nous avait confié… »",
+      "severity": "minor",
+      "source_quote": "Nothing is unordinary.",
+      "suggested_fix": "Rien n’est ordinaire.",
+      "translation_quote": "Rien n’a rien d’ordinaire."
+    }
+  ],
+  "outcome": "quality_pass",
+  "reason": null,
+  "stage": "review1"
+}

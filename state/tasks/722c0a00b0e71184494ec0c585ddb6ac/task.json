@@ -5,7 +5,6 @@
   "autonomous_recovery": false,
   "base_html_sha256": null,
   "base_metadata_sha256": null,
-  "batch": "cc85330c4f0b4bc3ab6bf288e0ffea4f",
   "campaign": "auto-7b6003d0ed86329482c50ebb2647951fb6a770eaa0f8e522466c5afc2e0a1b2e",
   "created_at": "2026-12-04T12:24:35+00:00",
   "events": [
@@ -28,10 +27,46 @@
         },
         "total_tokens": 3005
       }
+    },
+    {
+      "model": "gpt-6-luna",
+      "stage": "review1",
+      "usage": {
+        "completion_tokens": 737,
+        "completion_tokens_details": {
+          "accepted_prediction_tokens": 0,
+          "audio_tokens": 0,
+          "reasoning_tokens": 574,
+          "rejected_prediction_tokens": 0
+        },
+        "prompt_tokens": 3359,
+        "prompt_tokens_details": {
+          "audio_tokens": 0,
+          "cache_write_tokens": 2256,
+          "cached_tokens": 1100
+        },
+        "total_tokens": 4096
+      }
     }
   ],
   "failure_kind": "structured_response",
-  "findings": [],
+  "findings": [
+    {
+      "location": "Absatz 4",
+      "severity": "minor",
+      "source_quote": "“there are quite a few girls your age”",
+      "suggested_fix": "„dass es ziemlich viele Mädchen in deinem Alter gibt“",
+      "translation_quote": "„dass es einige Mädchen in deinem Alter gibt“"
+    },
+    {
+      "location": "Absatz 20",
+      "severity": "minor",
+      "source_quote": "“It’s not fun to see a group of girls having fun”",
+      "suggested_fix": "„Es macht keinen Spaß, eine Gruppe Mädchen zusammen Spaß haben zu sehen“",
+      "translation_quote": "„Es macht keinen Spaß, eine Gruppe Mädchen zusammen lachen zu sehen“"
+    }
+  ],
+  "finished_at": "2026-12-29T19:56:25+00:00",
   "id": "722c0a00b0e71184494ec0c585ddb6ac",
   "issue_id": "5b37aca8-4c81-5079-80f9-33af1c139beb",
   "language": "deu",
@@ -120,9 +155,11 @@
     }
   },
   "protected": false,
+  "quality_score": 97,
   "rejection_reason": "Audit the full candidate against the authoritative English and substantiate each finding",
   "review_attempts": 1,
   "review_model": "gpt-6-luna",
+  "review_model_actual": "gpt-6-luna",
   "source_snapshot": "state/sources/e65240cbd5fe13dc091157f79bcd228908de8cb5414db3906db6962e5597a285.json",
   "stage": "review1",
   "stage_budget": {
@@ -138,7 +175,7 @@
     "total_reserved_usd": 0.086828,
     "version": 1
   },
-  "status": "in_batch",
+  "status": "complete",
   "translation_attempts": 1,
   "translation_key": "985fbe25e3f7a40e65a565cf4589bca26943e4be5ebace1a9bc243969cac321f",
   "translation_model_actual": "gpt-6-luna"

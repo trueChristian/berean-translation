@@ -1,0 +1,38 @@
+{
+  "provenance": {
+    "model": "gpt-6-luna",
+    "request_id": "6f43d3e2-2546-4c54-a4a2-787b8cac3494",
+    "response_id": "chatcmpl-F0XLu4ozdDyJM2R5QbgymTovi77Un",
+    "usage": {
+      "completion_tokens": 774,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 607,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 8084,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 6981,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 8858
+    }
+  },
+  "received_at": "2026-12-29T19:56:18+00:00",
+  "result": {
+    "findings": [
+      {
+        "location": "Paragraph beginning «Если нам недостаёт этой жизненно важной реальности…»",
+        "severity": "major",
+        "source_quote": "«God evaluates our condition by whether we possess His vital presence in our midst or not»",
+        "suggested_fix": "Replace «присутствует ли среди нас Его живая сила» with «присутствует ли среди нас Он Сам» or «есть ли среди нас Его жизненно важное присутствие», preserving the source’s emphasis on God’s presence rather than power.",
+        "translation_quote": "«Бог оценивает нас … по тому, присутствует ли среди нас Его живая сила»"
+      }
+    ],
+    "findings_complete": true,
+    "passed": false,
+    "score": 94
+  }
+}

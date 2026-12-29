@@ -5,7 +5,6 @@
   "autonomous_recovery": false,
   "base_html_sha256": null,
   "base_metadata_sha256": null,
-  "batch": "cc85330c4f0b4bc3ab6bf288e0ffea4f",
   "campaign": "auto-7b6003d0ed86329482c50ebb2647951fb6a770eaa0f8e522466c5afc2e0a1b2e",
   "created_at": "2026-12-04T12:24:36+00:00",
   "events": [
@@ -28,10 +27,52 @@
         },
         "total_tokens": 4961
       }
+    },
+    {
+      "model": "gpt-6-luna",
+      "stage": "review1",
+      "usage": {
+        "completion_tokens": 1222,
+        "completion_tokens_details": {
+          "accepted_prediction_tokens": 0,
+          "audio_tokens": 0,
+          "reasoning_tokens": 871,
+          "rejected_prediction_tokens": 0
+        },
+        "prompt_tokens": 5246,
+        "prompt_tokens_details": {
+          "audio_tokens": 0,
+          "cache_write_tokens": 4143,
+          "cached_tokens": 1100
+        },
+        "total_tokens": 6468
+      }
     }
   ],
   "failure_kind": "structured_response",
-  "findings": [],
+  "findings": [
+    {
+      "location": "Paragraph beginning “First, the water”",
+      "severity": "major",
+      "source_quote": "“Water does two things to a fire: smothers it and cools it.”",
+      "suggested_fix": "Replace “huufunika na kuuzima, na kuupoza” with “huikosesha hewa kwa kuiziba na kuipoza” to preserve the two distinct effects: smothering and cooling.",
+      "translation_quote": "“Maji hufanya mambo mawili kwa moto: huufunika na kuuzima, na kuupoza.”"
+    },
+    {
+      "location": "Paragraph beginning “First, the water”; paragraph beginning “Now the foam”",
+      "severity": "major",
+      "source_quote": "“fuel, heat, and oxygen”; “preventing oxygen from meeting the fuel”",
+      "suggested_fix": "In both places, translate “fuel” as the combustible material, for example “kitu kinachoweza kuwaka,” rather than “nishati ya kuwaka.”",
+      "translation_quote": "“nishati ya kuwaka, joto, na oksijeni”; “oksijeni kukutana na nishati ya kuwaka”"
+    },
+    {
+      "location": "Scripture quotation, Rev. 2:5",
+      "severity": "major",
+      "source_quote": "“Remember therefore from whence thou art fallen”",
+      "suggested_fix": "Replace “kumbuka ulikotoka” with “kumbuka ulipoanguka” to retain the printed meaning, “remember where you have fallen from.”",
+      "translation_quote": "“Basi, kumbuka ulikotoka”"
+    }
+  ],
   "id": "59d112482dfd07777f5a708ff920190f",
   "issue_id": "5f14401b-358f-4995-8dfe-a5c590c7cf33",
   "language": "swa",
@@ -120,11 +161,13 @@
     }
   },
   "protected": false,
+  "quality_score": 89,
   "rejection_reason": "Audit the full candidate against the authoritative English and substantiate each finding",
   "review_attempts": 1,
   "review_model": "gpt-6-luna",
+  "review_model_actual": "gpt-6-luna",
   "source_snapshot": "state/sources/e385a92602f6916978b87dcc2290786be3953b8878fc21605246f7acd524ca7c.json",
-  "stage": "review1",
+  "stage": "correct",
   "stage_budget": {
     "initial_stage": "translate",
     "max_candidate_bytes": 120000,
@@ -138,7 +181,7 @@
     "total_reserved_usd": 0.087754,
     "version": 1
   },
-  "status": "in_batch",
+  "status": "queued",
   "translation_attempts": 1,
   "translation_key": "c2ecb7215ccf0c5ec5779af3aaf56e3e7138d9f97bfd51f62aeb7c06c7df91f3",
   "translation_model_actual": "gpt-6-luna"

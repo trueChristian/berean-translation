@@ -1,0 +1,14 @@
+{
+  "findings": [
+    {
+      "location": "HTML, quote in “Slawerny of vryheid,” second paragraph",
+      "severity": "major",
+      "source_quote": "because they no longer find anything to be a “cross” to them.",
+      "suggested_fix": "Vervang die slotrede deur: “omdat niks meer vir hulle ’n ‘kruis’ is nie.”",
+      "translation_quote": "omdat hulle niks meer as ’n “kruis” ervaar nie."
+    }
+  ],
+  "outcome": "quality_rejection",
+  "reason": null,
+  "stage": "review1"
+}

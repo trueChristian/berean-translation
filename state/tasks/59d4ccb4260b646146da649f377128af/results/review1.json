@@ -1,0 +1,38 @@
+{
+  "provenance": {
+    "model": "gpt-6-luna",
+    "request_id": "0a75d5d7-4fa7-4333-87f8-fa97bde5d5ae",
+    "response_id": "chatcmpl-F0XLd6qogevGwqe2MfLKqyQ7b5jEm",
+    "usage": {
+      "completion_tokens": 500,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 389,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 3391,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 2288,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 3891
+    }
+  },
+  "received_at": "2026-12-29T19:56:12+00:00",
+  "result": {
+    "findings": [
+      {
+        "location": "Paragraf 9",
+        "severity": "minor",
+        "source_quote": "they arrived at the folks’ place where they were planning to stay for the night.",
+        "suggested_fix": "Sesaat sebelum waktu makan malam, mereka tiba di rumah keluarga yang akan mereka tumpangi malam itu.",
+        "translation_quote": "mereka tiba di rumah orang-orang tempat mereka berencana menginap malam itu."
+      }
+    ],
+    "findings_complete": true,
+    "passed": true,
+    "score": 97
+  }
+}

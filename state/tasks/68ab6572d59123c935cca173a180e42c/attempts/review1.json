@@ -1,0 +1,32 @@
+{
+  "received_at": "2026-12-29T19:56:20+00:00",
+  "response": {
+    "content": "{\"findings\":[{\"location\":\"Абзац, начинающийся «Родители побывали на собрании…»\",\"severity\":\"major\",\"source_quote\":\"When the next baby was born we were no longer practicing drawing pain. We had renounced quite a few practices, and what a different baby we had! She was a little sunshine! It was quite different than all the problems we had faced with her brother just older.\",\"suggested_fix\":\"Сохраните женский род для новорождённой и мужской — для её старшего брата: например, «какой же другой была эта малышка! Она была маленьким солнышком! Всё было совсем не так, как с проблемами, с которыми мы столкнулись у её старшего брата».\",\"translation_quote\":\"Когда родился следующий ребёнок, мы уже не практиковали «вытягивание боли». Мы отреклись от многих подобных практик — и каким же другим оказался этот малыш! Он был маленьким солнышком! Всё было совсем не так, как с проблемами, с которыми мы столкнулись у его брата, родившегося незадолго до него.\"}],\"findings_complete\":true,\"passed\":false,\"score\":92}",
+    "content_bytes": 1490,
+    "content_evidence_truncated": false,
+    "content_sha256": "442e0e0b8e3463ea3cfe1ae4796f5599bbad48acdf24920e09e8f7a557b60d1e",
+    "finish_reason": "stop",
+    "model": "gpt-6-luna",
+    "outcome": "structured_response",
+    "provider_failure": null,
+    "usage": {
+      "completion_tokens": 880,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 601,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 5037,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 3934,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 5917
+    }
+  },
+  "review_attempts": 1,
+  "stage": "review1",
+  "translation_attempts": 1
+}

@@ -1,0 +1,45 @@
+{
+  "provenance": {
+    "model": "gpt-6-luna",
+    "request_id": "15ba6a2e-0078-4587-96d4-f0531d3a00aa",
+    "response_id": "chatcmpl-F0XLcw0aEU0mxPbo7hdqjC691g6qC",
+    "usage": {
+      "completion_tokens": 857,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 637,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 2942,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 1839,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 3799
+    }
+  },
+  "received_at": "2026-12-29T19:56:06+00:00",
+  "result": {
+    "findings": [
+      {
+        "location": "blockquote, Isaiah 6:8",
+        "severity": "major",
+        "source_quote": "“Also I heard the voice of the Lord, saying, whom shall I send, and who will go for us?”",
+        "suggested_fix": "“আর আমি প্রভুর রব শুনলাম, তিনি বললেন, ‘আমি কাকে পাঠাব, আর কে আমাদের জন্য যাবে?’”",
+        "translation_quote": "“আর আমি প্রভুর রব শুনলাম, তিনি বললেন, ‘আমি কাকে পাঠাব, আর কে আমাদের হয়ে যাবে?’”"
+      },
+      {
+        "location": "Poem, line beginning “I give You whatever You will ask of me”",
+        "severity": "major",
+        "source_quote": "I give You whatever You will ask of me,",
+        "suggested_fix": "তুমি আমার কাছে যা চাইবে, আমি তা-ই করব,",
+        "translation_quote": "তুমি যা চাইবে, তা-ই তোমাকে দেব,"
+      }
+    ],
+    "findings_complete": true,
+    "passed": false,
+    "score": 90
+  }
+}

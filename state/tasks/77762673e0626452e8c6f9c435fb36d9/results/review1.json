@@ -1,0 +1,45 @@
+{
+  "provenance": {
+    "model": "gpt-6-luna",
+    "request_id": "2d16db94-fadb-44bc-b252-0506de51cdbd",
+    "response_id": "chatcmpl-F0XLlZUuBYZ346pzIPRmjRgClMjFq",
+    "usage": {
+      "completion_tokens": 1049,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 750,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 8467,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 7364,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 9516
+    }
+  },
+  "received_at": "2026-12-29T19:56:29+00:00",
+  "result": {
+    "findings": [
+      {
+        "location": "Paragraph 3",
+        "severity": "major",
+        "source_quote": "“and how they died to the ‘eternal life’ of an intimate knowledge and communion with the Living God”",
+        "suggested_fix": "Change «زندہ خدا کی قربت کی معرفت اور رفاقت کی «ابدی زندگی» کے لیے کیسے مر گئے» to «زندہ خدا کی قربت کی معرفت اور رفاقت کی «ابدی زندگی» سے کیسے محروم ہو گئے»",
+        "translation_quote": "«اور زندہ خدا کی قربت کی معرفت اور رفاقت کی «ابدی زندگی» کے لیے کیسے مر گئے»"
+      },
+      {
+        "location": "Paragraph 12",
+        "severity": "major",
+        "source_quote": "“It is such weighty revelations of neediness which preceded every revival”",
+        "suggested_fix": "Replace «احساسِ خطا» with «اپنی محتاجی کا احساس» so this refers to recognizing neediness, not feeling guilty.",
+        "translation_quote": "«یہی وہ الفاظ اور احساسِ خطا ہیں جنہوں نے بادشاہوں ... اور نبیوں ... کو خدا کی حضوری اور معموری میں پہنچایا۔ ضرورت مندی کے ایسے بھاری انکشافات پرانے اور نئے عہد نامے کی ہر بیداری سے پہلے آئے»"
+      }
+    ],
+    "findings_complete": true,
+    "passed": false,
+    "score": 91
+  }
+}

@@ -5,7 +5,6 @@
   "autonomous_recovery": false,
   "base_html_sha256": null,
   "base_metadata_sha256": null,
-  "batch": "cc85330c4f0b4bc3ab6bf288e0ffea4f",
   "campaign": "auto-7b6003d0ed86329482c50ebb2647951fb6a770eaa0f8e522466c5afc2e0a1b2e",
   "created_at": "2026-12-04T12:24:35+00:00",
   "events": [
@@ -28,10 +27,39 @@
         },
         "total_tokens": 3612
       }
+    },
+    {
+      "model": "gpt-6-luna",
+      "stage": "review1",
+      "usage": {
+        "completion_tokens": 795,
+        "completion_tokens_details": {
+          "accepted_prediction_tokens": 0,
+          "audio_tokens": 0,
+          "reasoning_tokens": 684,
+          "rejected_prediction_tokens": 0
+        },
+        "prompt_tokens": 3842,
+        "prompt_tokens_details": {
+          "audio_tokens": 0,
+          "cache_write_tokens": 2739,
+          "cached_tokens": 1100
+        },
+        "total_tokens": 4637
+      }
     }
   ],
   "failure_kind": "structured_response",
-  "findings": [],
+  "findings": [
+    {
+      "location": "HTML, list item beginning “Refuse”",
+      "severity": "minor",
+      "source_quote": "Refuse to stay defeated and depressed if you fall",
+      "suggested_fix": "गिरने पर पराजित और निराश बने रहने से इनकार करें",
+      "translation_quote": "इनकार करें कि गिरने पर आप पराजित और निराश बने रहें"
+    }
+  ],
+  "finished_at": "2026-12-29T19:56:28+00:00",
   "id": "7451396ac9814b18b8704dac4eb6c4d1",
   "issue_id": "5a267233-b126-4092-a82b-2cd2ed4884af",
   "language": "hin",
@@ -120,9 +148,11 @@
     }
   },
   "protected": false,
+  "quality_score": 97,
   "rejection_reason": "Audit the full candidate against the authoritative English and substantiate each finding",
   "review_attempts": 1,
   "review_model": "gpt-6-luna",
+  "review_model_actual": "gpt-6-luna",
   "source_snapshot": "state/sources/0270b82b37e7e09732610515e5b716a501b45e8fef21cdd9bb0c4ca9b21ecf49.json",
   "stage": "review1",
   "stage_budget": {
@@ -138,7 +168,7 @@
     "total_reserved_usd": 0.086899,
     "version": 1
   },
-  "status": "in_batch",
+  "status": "complete",
   "translation_attempts": 1,
   "translation_key": "312a909e9a3e5d4717432a00dd5e8a246d9ad357cdd9dc6b8fdfb2d9a756c580",
   "translation_model_actual": "gpt-6-luna"

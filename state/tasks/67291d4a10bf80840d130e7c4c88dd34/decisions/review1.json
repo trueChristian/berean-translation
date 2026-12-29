@@ -1,0 +1,21 @@
+{
+  "findings": [
+    {
+      "location": "Poem, line 7",
+      "severity": "major",
+      "source_quote": "So weep or sigh because I'm blind,",
+      "suggested_fix": "Karena itu, jangan menangis atau mengeluh karena aku buta,",
+      "translation_quote": "Jadi, jangan menangis atau mengeluh karena aku buta,"
+    },
+    {
+      "location": "Poem, lines 8",
+      "severity": "major",
+      "source_quote": "I cannot, nor I won't.",
+      "suggested_fix": "Aku tidak bisa, dan memang tidak akan.",
+      "translation_quote": "aku tak bisa, dan tak mau."
+    }
+  ],
+  "outcome": "quality_rejection",
+  "reason": null,
+  "stage": "review1"
+}

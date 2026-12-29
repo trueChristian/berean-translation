@@ -1,0 +1,21 @@
+{
+  "findings": [
+    {
+      "location": "HTML paragraph 4, Dr. Waldron quotation",
+      "severity": "major",
+      "source_quote": "“We are fearfully and wonderfully made,” writes Dr. Waldron",
+      "suggested_fix": "״נבראנו באופן מעורר יראה ומופלא״, כותב ד״ר ולדרון",
+      "translation_quote": "״נוצרנו ביראה ובהפליאוּת״, כותב ד״ר ולדרון"
+    },
+    {
+      "location": "HTML poem, lines 2–4",
+      "severity": "minor",
+      "source_quote": "“And our hearts, though stout and brave, / Still, like muffled drums, are beating / Funeral marches to the grave.”",
+      "suggested_fix": "ולבבותינו, איתנים ואמיצים ככל שיהיו, / עדיין, כתופים עמומים, פועמים / במצעדי אבל בדרכם אל הקבר.",
+      "translation_quote": "ולבנו, איתן ואמיץ ככל שיהיה, / עדיין פועם, כתוף עמום, / במקצב מסע הלוויה אל הקבר."
+    }
+  ],
+  "outcome": "quality_rejection",
+  "reason": null,
+  "stage": "review1"
+}

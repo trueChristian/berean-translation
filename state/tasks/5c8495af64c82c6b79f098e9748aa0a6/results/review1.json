@@ -1,0 +1,38 @@
+{
+  "provenance": {
+    "model": "gpt-6-luna",
+    "request_id": "d5a1221d-305f-4096-9b73-5c926ec48362",
+    "response_id": "chatcmpl-F0XLdnmGxRzXapRlPOVN8Edl3khLZ",
+    "usage": {
+      "completion_tokens": 1120,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 985,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 8727,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 7624,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 9847
+    }
+  },
+  "received_at": "2026-12-29T19:56:13+00:00",
+  "result": {
+    "findings": [
+      {
+        "location": "Paragraph beginning “האם היא מספרת למישהו מה קרה?”",
+        "severity": "minor",
+        "source_quote": "As the Bible states, Joseph is first minded to “put her away privily”",
+        "suggested_fix": "כפי שמציין התנ״ך, תחילה חשב יוסף “לשלחה בסתר”",
+        "translation_quote": "כפי שמציינת התנ״ך, תחילה חשב יוסף “לשלחה בסתר”"
+      }
+    ],
+    "findings_complete": true,
+    "passed": true,
+    "score": 98
+  }
+}

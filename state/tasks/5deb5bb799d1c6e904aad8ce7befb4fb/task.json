@@ -5,7 +5,6 @@
   "autonomous_recovery": false,
   "base_html_sha256": null,
   "base_metadata_sha256": null,
-  "batch": "cc85330c4f0b4bc3ab6bf288e0ffea4f",
   "campaign": "auto-7b6003d0ed86329482c50ebb2647951fb6a770eaa0f8e522466c5afc2e0a1b2e",
   "created_at": "2026-12-04T12:24:35+00:00",
   "events": [
@@ -28,10 +27,45 @@
         },
         "total_tokens": 3201
       }
+    },
+    {
+      "model": "gpt-6-luna",
+      "stage": "review1",
+      "usage": {
+        "completion_tokens": 875,
+        "completion_tokens_details": {
+          "accepted_prediction_tokens": 0,
+          "audio_tokens": 0,
+          "reasoning_tokens": 617,
+          "rejected_prediction_tokens": 0
+        },
+        "prompt_tokens": 3409,
+        "prompt_tokens_details": {
+          "audio_tokens": 0,
+          "cache_write_tokens": 2306,
+          "cached_tokens": 1100
+        },
+        "total_tokens": 4284
+      }
     }
   ],
   "failure_kind": "structured_response",
-  "findings": [],
+  "findings": [
+    {
+      "location": "HTML paragraph 4, Dr. Waldron quotation",
+      "severity": "major",
+      "source_quote": "“We are fearfully and wonderfully made,” writes Dr. Waldron",
+      "suggested_fix": "״נבראנו באופן מעורר יראה ומופלא״, כותב ד״ר ולדרון",
+      "translation_quote": "״נוצרנו ביראה ובהפליאוּת״, כותב ד״ר ולדרון"
+    },
+    {
+      "location": "HTML poem, lines 2–4",
+      "severity": "minor",
+      "source_quote": "“And our hearts, though stout and brave, / Still, like muffled drums, are beating / Funeral marches to the grave.”",
+      "suggested_fix": "ולבבותינו, איתנים ואמיצים ככל שיהיו, / עדיין, כתופים עמומים, פועמים / במצעדי אבל בדרכם אל הקבר.",
+      "translation_quote": "ולבנו, איתן ואמיץ ככל שיהיה, / עדיין פועם, כתוף עמום, / במקצב מסע הלוויה אל הקבר."
+    }
+  ],
   "id": "5deb5bb799d1c6e904aad8ce7befb4fb",
   "issue_id": "5b37aca8-4c81-5079-80f9-33af1c139beb",
   "language": "heb",
@@ -120,11 +154,13 @@
     }
   },
   "protected": false,
+  "quality_score": 92,
   "rejection_reason": "Audit the full candidate against the authoritative English and substantiate each finding",
   "review_attempts": 1,
   "review_model": "gpt-6-luna",
+  "review_model_actual": "gpt-6-luna",
   "source_snapshot": "state/sources/0d1963fbc8a815aaff3e688591d98cfca2c32e91bbe101bcdd43dcaf574006a0.json",
-  "stage": "review1",
+  "stage": "correct",
   "stage_budget": {
     "initial_stage": "translate",
     "max_candidate_bytes": 120000,
@@ -138,7 +174,7 @@
     "total_reserved_usd": 0.086868,
     "version": 1
   },
-  "status": "in_batch",
+  "status": "queued",
   "translation_attempts": 1,
   "translation_key": "07f58393d3846e7265632eb4c2a0fa8dfc60a8ff3afe853347bd95ef8039c115",
   "translation_model_actual": "gpt-6-luna"

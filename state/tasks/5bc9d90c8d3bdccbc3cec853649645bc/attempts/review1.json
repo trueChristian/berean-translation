@@ -1,0 +1,32 @@
+{
+  "received_at": "2026-12-29T19:56:13+00:00",
+  "response": {
+    "content": "{\"findings\":[{\"location\":\"اقتباس، دیباچے کا پیراگراف\",\"severity\":\"major\",\"source_quote\":\"“secret” has always been preserved by an apostolic succession of those who have walked and talked with God.\",\"suggested_fix\":\"لیکن یہ «راز» ہمیشہ اُن رسولی جانشینوں کے تسلسل کے ذریعے محفوظ رہا ہے جنہوں نے خدا کے ساتھ چلتے اور باتیں کرتے ہوئے زندگی گزاری۔\",\"translation_quote\":\"لیکن یہ «راز» ہمیشہ اُن لوگوں کے تسلسل کے ذریعے محفوظ رہا ہے جنہوں نے خدا کے ساتھ چلتے اور باتیں کرتے ہوئے زندگی گزاری۔\"},{\"location\":\"اقتباس، ایمان سے متعلق باب کا تیسرا پیراگراف\",\"severity\":\"major\",\"source_quote\":\"Just as well might I join in with the laments of a drunkard, and unite with him in prayer for grace to endure the discipline of his fatal appetite, as to give way for one instant to the weak complaints of these enslaved souls, and try to console them under their slavery.\",\"suggested_fix\":\"جس طرح کسی شرابی کے ماتم میں شریک ہو کر اُس کے ساتھ اس کی مہلک خواہش کی تربیت برداشت کرنے کے لیے فضل کی دعا کرنا سراسر بے جا ہوگا، اسی طرح ان غلام بنائے گئے لوگوں کی کمزور شکایتوں کے آگے ایک لمحے کے لیے بھی جھکنا اور اُن کی غلامی میں اُنہیں تسلی دینے کی کوشش کرنا بھی بے جا ہوگا۔\",\"translation_quote\":\"میں کسی شرابی کے ماتم میں شریک ہو کر اُس کے ساتھ اس مہلک خواہش کی تربیت برداشت کرنے کے لیے فضل کی دعا کر سکتی ہوں؛ مگر ان غلام بنائے گئے لوگوں کی کمزور شکایتوں کے آگے ایک لمحے کے لیے بھی جھکنا اور اُن کی غلامی میں اُنہیں تسلی دینے کی کوشش کرنا اتنا ہی غلط ہوگا۔\"}],\"findings_complete\":true,\"passed\":false,\"score\":92}",
+    "content_bytes": 2171,
+    "content_evidence_truncated": false,
+    "content_sha256": "b77e898a69397432f0c7ad9371bf33e7273fcacb48d5f2fe5cd82b15a697e30a",
+    "finish_reason": "stop",
+    "model": "gpt-6-luna",
+    "outcome": "structured_response",
+    "provider_failure": null,
+    "usage": {
+      "completion_tokens": 1189,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 766,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 6390,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 5287,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 7579
+    }
+  },
+  "review_attempts": 1,
+  "stage": "review1",
+  "translation_attempts": 1
+}

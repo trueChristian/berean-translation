@@ -1,0 +1,32 @@
+{
+  "received_at": "2026-12-29T19:56:22+00:00",
+  "response": {
+    "content": "{\"findings\":[{\"location\":\"본문, 물리적 방사선 설명 단락\",\"severity\":\"major\",\"source_quote\":\"“X-rays or gamma rays, which are in fact only very short frequencies of electromagnetic waves.”\",\"suggested_fix\":\"“X선이나 감마선도 아닙니다. 이들은 사실 전자기파 가운데 주파수가 매우 높은 것들입니다.”\",\"translation_quote\":\"“X선과 감마선은 사실 전자기파 가운데 파장이 매우 짧은 것들입니다.”\"},{\"location\":\"본문, 성경적 선택지 3번; ‘다시 방사감지술로 돌아가서 …’ 단락\",\"severity\":\"major\",\"source_quote\":\"“Radiesthesia is witchcraft or divination.”; “These are evidences that radiesthesia is either fable or witchcraft.”\",\"suggested_fix\":\"두 곳의 “마술”을 “주술”로 바꾸어 각각 “방사감지술은 주술이나 점술이다”와 “방사감지술이 허구이거나 주술이라는 증거”로 옮기십시오.\",\"translation_quote\":\"“방사감지술은 마술이나 점술이다.”; “방사감지술이 허구이거나 마술이라는 증거입니다.”\"},{\"location\":\"이미지 설명, 앨버트 에이브럼스 사진 캡션\",\"severity\":\"minor\",\"source_quote\":\"“dean of the 20-century charlatans”\",\"suggested_fix\":\"인용 표현을 “20세기 사기꾼들의 대부”로 표기하십시오.\",\"translation_quote\":\"“20<sup>th</sup>세기 사기꾼들의 대부”\"}],\"findings_complete\":true,\"passed\":false,\"score\":91}",
+    "content_bytes": 1472,
+    "content_evidence_truncated": false,
+    "content_sha256": "e1166cbf8784566214fa284ff82c68edfa023fcc2f9c3428dabeb52848c7b6ed",
+    "finish_reason": "stop",
+    "model": "gpt-6-luna",
+    "outcome": "structured_response",
+    "provider_failure": null,
+    "usage": {
+      "completion_tokens": 1302,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 909,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 10558,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 9455,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 11860
+    }
+  },
+  "review_attempts": 1,
+  "stage": "review1",
+  "translation_attempts": 1
+}

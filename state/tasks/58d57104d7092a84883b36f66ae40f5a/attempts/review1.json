@@ -1,0 +1,32 @@
+{
+  "received_at": "2026-12-29T19:56:11+00:00",
+  "response": {
+    "content": "{\"findings\":[{\"location\":\"Article, paragraph beginning “Elke moeder van kleine kinderen”\",\"severity\":\"minor\",\"source_quote\":\"“Every mother of little ones knows that keeping an orderly house is not for the fainthearted.”\",\"suggested_fix\":\"Vervang “niets is voor mensen met een zwakke maag” door bijvoorbeeld “vergt flink wat doorzettingsvermogen”.\",\"translation_quote\":\"“Elke moeder van kleine kinderen weet dat een ordelijk huis houden niets is voor mensen met een zwakke maag.”\"}],\"findings_complete\":true,\"passed\":true,\"score\":98}",
+    "content_bytes": 552,
+    "content_evidence_truncated": false,
+    "content_sha256": "e63ef7e0ef7d6c84392bb0df666007371c82b67faa3e23124b652fb9f79d6824",
+    "finish_reason": "stop",
+    "model": "gpt-6-luna",
+    "outcome": "structured_response",
+    "provider_failure": null,
+    "usage": {
+      "completion_tokens": 873,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 734,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 6712,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 5609,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 7585
+    }
+  },
+  "review_attempts": 1,
+  "stage": "review1",
+  "translation_attempts": 1
+}

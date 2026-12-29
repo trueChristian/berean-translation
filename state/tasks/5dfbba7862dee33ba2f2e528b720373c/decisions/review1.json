@@ -1,0 +1,14 @@
+{
+  "findings": [
+    {
+      "location": "본문, “의사를 아무 의심 없이 믿어야 할까요?” 문단",
+      "severity": "major",
+      "source_quote": "“the ones they are recommending may cause the body to abort after conception”",
+      "suggested_fix": "해당 부분을 “그가 권하는 피임약이 수정 후 몸에서 임신을 중단시킬 수도 있고 암 위험을 높일 수도 있는데도”처럼 고쳐, 원문의 ‘수정 후 낙태를 일으킬 수 있다’는 주장을 보존하십시오.",
+      "translation_quote": "“그가 권하는 약이 수정 후 착상을 중단시키거나 암 위험을 높일 수도 있는데도”"
+    }
+  ],
+  "outcome": "quality_rejection",
+  "reason": null,
+  "stage": "review1"
+}

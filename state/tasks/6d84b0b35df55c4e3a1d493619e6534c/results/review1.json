@@ -1,0 +1,38 @@
+{
+  "provenance": {
+    "model": "gpt-6-luna",
+    "request_id": "3537f25b-bac2-47c8-b4a1-2c73fe1ef69f",
+    "response_id": "chatcmpl-F0XLdjaDL4EMNaUxxEuCJfoZwg4K4",
+    "usage": {
+      "completion_tokens": 555,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 489,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 3703,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 2600,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 4258
+    }
+  },
+  "received_at": "2026-12-29T19:56:22+00:00",
+  "result": {
+    "findings": [
+      {
+        "location": "title",
+        "severity": "minor",
+        "source_quote": "Being A Friend",
+        "suggested_fix": "ایک دوست بننا",
+        "translation_quote": "دوستی نبھانا"
+      }
+    ],
+    "findings_complete": true,
+    "passed": true,
+    "score": 97
+  }
+}

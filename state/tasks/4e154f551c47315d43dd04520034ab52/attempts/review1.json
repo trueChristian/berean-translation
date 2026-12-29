@@ -1,0 +1,32 @@
+{
+  "received_at": "2026-12-29T19:56:05+00:00",
+  "response": {
+    "content": "{\"findings\":[{\"location\":\"Amy’s Perspective, paragraph beginning “Lembro-me muito bem”\",\"severity\":\"minor\",\"source_quote\":\"he was “undone” when he returned from the retreat\",\"suggested_fix\":\"Corrigir para “arrasado”.\",\"translation_quote\":\"ele ficou “arrassado” quando voltou do retiro\"},{\"location\":\"Trabalho, sentence about asking the boss for a demotion\",\"severity\":\"minor\",\"source_quote\":\"I approached my boss about a “demotion”\",\"suggested_fix\":\"Corrigir o gênero: “uma rebaixada de cargo” ou “um rebaixamento de cargo”.\",\"translation_quote\":\"conversei com meu chefe sobre uma “rebaixamento” de cargo\"}],\"findings_complete\":true,\"passed\":true,\"score\":98}",
+    "content_bytes": 693,
+    "content_evidence_truncated": false,
+    "content_sha256": "f238d83fb77f8e522eb6e259a13781bd7db33ecfa8c26354bd8bd80baad3bb60",
+    "finish_reason": "stop",
+    "model": "gpt-6-luna",
+    "outcome": "structured_response",
+    "provider_failure": null,
+    "usage": {
+      "completion_tokens": 853,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 672,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 13450,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 12347,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 14303
+    }
+  },
+  "review_attempts": 1,
+  "stage": "review1",
+  "translation_attempts": 1
+}

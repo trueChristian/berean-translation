@@ -7,9 +7,32 @@
       "event": "automatic_requested",
       "previous_task": null,
       "task": "62dfe4f7cc3fcaf1ec3b7c5e4c589b99"
+    },
+    {
+      "at": "2026-12-29T19:56:18+00:00",
+      "event": "complete",
+      "reason": null,
+      "task": "62dfe4f7cc3fcaf1ec3b7c5e4c589b99"
     }
   ],
   "language": "heb",
   "latest_task": "62dfe4f7cc3fcaf1ec3b7c5e4c589b99",
-  "published": null
+  "published": {
+    "html_path": "content/heb/articles/1140eb64-3891-46b1-9b3f-df09e2c02405.html",
+    "html_sha256": "ebf88ad0a205c7179fdbf8d11ee6c564af348c0c880fc53e3b48c25d8ebcd0fd",
+    "human_review": null,
+    "human_reviewed": false,
+    "issue_id": "5b37aca8-4c81-5079-80f9-33af1c139beb",
+    "metadata_path": "content/heb/articles/1140eb64-3891-46b1-9b3f-df09e2c02405.json",
+    "metadata_sha256": "70a21d4c1e338e752003fd9d1f4fb5fef1478185c828637b24e3008c6e61a73d",
+    "model": "gpt-6-luna",
+    "notice_html": "<aside class=\"translation-notice\" data-translation-notice=\"ai\" lang=\"he\" dir=\"rtl\" role=\"note\">\n  <p>מאמר זה תורגם באמצעות בינה מלאכותית של OpenAI (מודל: gpt-6-luna) וטרם נבדק בידי אדם. המקור באנגלית הוא הגרסה המוסמכת. במקרה של ספק לגבי המשמעות, יש לעיין במקור באנגלית. <a href=\"/en/articles/1140eb64-3891-46b1-9b3f-df09e2c02405/\" data-source-article-id=\"1140eb64-3891-46b1-9b3f-df09e2c02405\" hreflang=\"en\">המקור באנגלית</a></p>\n</aside>",
+    "published_at": "2026-12-29T19:56:18+00:00",
+    "quality_score": 97,
+    "review_model": "gpt-6-luna",
+    "source_revision": "ccefc5a5c3d79409cc78319f94b5490718d30670",
+    "source_snapshot": "state/sources/b54d3f628425a698fbfa0b812484a38c8a37f481679c27d3c38a3c9279f9b63e.json",
+    "task": "62dfe4f7cc3fcaf1ec3b7c5e4c589b99",
+    "translation_key": "f9ce01e9481ef7fd15de40f092892d57626f0060453fa06f0ddfa2a9c90bc75b"
+  }
 }

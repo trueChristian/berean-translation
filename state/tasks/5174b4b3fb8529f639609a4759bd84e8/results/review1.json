@@ -1,0 +1,45 @@
+{
+  "provenance": {
+    "model": "gpt-6-luna",
+    "request_id": "b53ce256-94a8-4f61-aae3-8288e03901ad",
+    "response_id": "chatcmpl-F0XLcYVcH8NLrgS2QkGC6Qf0xTRNx",
+    "usage": {
+      "completion_tokens": 670,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 463,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 7125,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 6022,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 7795
+    }
+  },
+  "received_at": "2026-12-29T19:56:07+00:00",
+  "result": {
+    "findings": [
+      {
+        "location": "Paragraph 5",
+        "severity": "major",
+        "source_quote": "“cleanliness was considered nearly as important as godliness”",
+        "suggested_fix": "Replace “skoonheid” with “netheid”: “waar netheid byna net so belangrik soos godsaligheid geag is.”",
+        "translation_quote": "“waar skoonheid byna net so belangrik soos godsaligheid geag is”"
+      },
+      {
+        "location": "Tip 4",
+        "severity": "major",
+        "source_quote": "“Discontent feeds unnecessary shopping and overflowing cupboards and closets.”",
+        "suggested_fix": "Replace “komberse” with “klerekaste”: “Ontevredenheid lei tot onnodige inkopies en oorvol kaste en klerekaste.”",
+        "translation_quote": "“Ontevredenheid lei tot onnodige inkopies en oorvol kaste en komberse.”"
+      }
+    ],
+    "findings_complete": true,
+    "passed": false,
+    "score": 92
+  }
+}

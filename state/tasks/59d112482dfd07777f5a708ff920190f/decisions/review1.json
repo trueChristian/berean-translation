@@ -1,0 +1,28 @@
+{
+  "findings": [
+    {
+      "location": "Paragraph beginning “First, the water”",
+      "severity": "major",
+      "source_quote": "“Water does two things to a fire: smothers it and cools it.”",
+      "suggested_fix": "Replace “huufunika na kuuzima, na kuupoza” with “huikosesha hewa kwa kuiziba na kuipoza” to preserve the two distinct effects: smothering and cooling.",
+      "translation_quote": "“Maji hufanya mambo mawili kwa moto: huufunika na kuuzima, na kuupoza.”"
+    },
+    {
+      "location": "Paragraph beginning “First, the water”; paragraph beginning “Now the foam”",
+      "severity": "major",
+      "source_quote": "“fuel, heat, and oxygen”; “preventing oxygen from meeting the fuel”",
+      "suggested_fix": "In both places, translate “fuel” as the combustible material, for example “kitu kinachoweza kuwaka,” rather than “nishati ya kuwaka.”",
+      "translation_quote": "“nishati ya kuwaka, joto, na oksijeni”; “oksijeni kukutana na nishati ya kuwaka”"
+    },
+    {
+      "location": "Scripture quotation, Rev. 2:5",
+      "severity": "major",
+      "source_quote": "“Remember therefore from whence thou art fallen”",
+      "suggested_fix": "Replace “kumbuka ulikotoka” with “kumbuka ulipoanguka” to retain the printed meaning, “remember where you have fallen from.”",
+      "translation_quote": "“Basi, kumbuka ulikotoka”"
+    }
+  ],
+  "outcome": "quality_rejection",
+  "reason": null,
+  "stage": "review1"
+}

@@ -1,0 +1,38 @@
+{
+  "provenance": {
+    "model": "gpt-6-luna",
+    "request_id": "0d450a9b-510e-49f2-8178-ec5bc349b01b",
+    "response_id": "chatcmpl-F0XLdG7wWriRKQozqdHM7Y1U6DLtd",
+    "usage": {
+      "completion_tokens": 657,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 512,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 4302,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 3199,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 4959
+    }
+  },
+  "received_at": "2026-12-29T19:56:10+00:00",
+  "result": {
+    "findings": [
+      {
+        "location": "HTML, paragraph 5, Jerry’s barn chores",
+        "severity": "minor",
+        "source_quote": "“go to the barn, clean staffs, feed animals”",
+        "suggested_fix": "Ändra till ”gå till ladugården, städa stallarna, mata djuren” om källans ”staffs” är ett tryckfel för ”stalls”; ”redskap” saknar stöd i källtexten.",
+        "translation_quote": "“gå till ladugården, städa redskap, mata djuren”"
+      }
+    ],
+    "findings_complete": true,
+    "passed": true,
+    "score": 97
+  }
+}

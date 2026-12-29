@@ -1,0 +1,21 @@
+{
+  "findings": [
+    {
+      "location": "Poema, línea 7",
+      "severity": "major",
+      "source_quote": "So weep or sigh because I'm blind,",
+      "suggested_fix": "Así que lloren o suspiren porque soy ciega,",
+      "translation_quote": "Así que no lloren ni suspiren porque soy ciega,"
+    },
+    {
+      "location": "Pie de imagen, crédito de Phoebe P. Knapp",
+      "severity": "major",
+      "source_quote": "Lyrics:<br>\n    Phoebe P. Knapp, 1873",
+      "suggested_fix": "Letras:<br>\n    Phoebe P. Knapp, 1873",
+      "translation_quote": "Música:<br>\n    Phoebe P. Knapp, 1873"
+    }
+  ],
+  "outcome": "quality_rejection",
+  "reason": null,
+  "stage": "review1"
+}

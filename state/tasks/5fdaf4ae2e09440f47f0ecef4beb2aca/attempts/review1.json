@@ -1,0 +1,32 @@
+{
+  "received_at": "2026-12-29T19:56:16+00:00",
+  "response": {
+    "content": "{\"findings\":[{\"location\":\"«Salvado por medio de los metodistas», párrafo que comienza «Cuando Samuel tenía doce años»\",\"severity\":\"minor\",\"source_quote\":\"“that same mourner’s bench where he had watched so many others go”\",\"suggested_fix\":\"«ese mismo banco de penitentes al que había visto acudir a tantos otros»\",\"translation_quote\":\"«ese mismo banco de los afligidos al que había visto acudir a tantos otros»\"}],\"findings_complete\":true,\"passed\":true,\"score\":98}",
+    "content_bytes": 482,
+    "content_evidence_truncated": false,
+    "content_sha256": "99981a3f0ea272b46029ac259e904aeac9849d9e0f8c7f12c8b4c1ee8b7cffb4",
+    "finish_reason": "stop",
+    "model": "gpt-6-luna",
+    "outcome": "structured_response",
+    "provider_failure": null,
+    "usage": {
+      "completion_tokens": 693,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 562,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 7347,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 6244,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 8040
+    }
+  },
+  "review_attempts": 1,
+  "stage": "review1",
+  "translation_attempts": 1
+}

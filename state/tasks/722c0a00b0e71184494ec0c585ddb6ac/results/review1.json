@@ -1,0 +1,45 @@
+{
+  "provenance": {
+    "model": "gpt-6-luna",
+    "request_id": "bf08e616-e2fd-4c47-ab06-983ef1cb560f",
+    "response_id": "chatcmpl-F0XLeVcu5bVY3zJ48ZTbRRlzSCCu5",
+    "usage": {
+      "completion_tokens": 737,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 574,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 3359,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 2256,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 4096
+    }
+  },
+  "received_at": "2026-12-29T19:56:25+00:00",
+  "result": {
+    "findings": [
+      {
+        "location": "Absatz 4",
+        "severity": "minor",
+        "source_quote": "“there are quite a few girls your age”",
+        "suggested_fix": "„dass es ziemlich viele Mädchen in deinem Alter gibt“",
+        "translation_quote": "„dass es einige Mädchen in deinem Alter gibt“"
+      },
+      {
+        "location": "Absatz 20",
+        "severity": "minor",
+        "source_quote": "“It’s not fun to see a group of girls having fun”",
+        "suggested_fix": "„Es macht keinen Spaß, eine Gruppe Mädchen zusammen Spaß haben zu sehen“",
+        "translation_quote": "„Es macht keinen Spaß, eine Gruppe Mädchen zusammen lachen zu sehen“"
+      }
+    ],
+    "findings_complete": true,
+    "passed": true,
+    "score": 97
+  }
+}

@@ -5,7 +5,6 @@
   "autonomous_recovery": false,
   "base_html_sha256": null,
   "base_metadata_sha256": null,
-  "batch": "cc85330c4f0b4bc3ab6bf288e0ffea4f",
   "campaign": "auto-7b6003d0ed86329482c50ebb2647951fb6a770eaa0f8e522466c5afc2e0a1b2e",
   "created_at": "2026-12-04T12:24:35+00:00",
   "events": [
@@ -28,10 +27,45 @@
         },
         "total_tokens": 3785
       }
+    },
+    {
+      "model": "gpt-6-luna",
+      "stage": "review1",
+      "usage": {
+        "completion_tokens": 722,
+        "completion_tokens_details": {
+          "accepted_prediction_tokens": 0,
+          "audio_tokens": 0,
+          "reasoning_tokens": 512,
+          "rejected_prediction_tokens": 0
+        },
+        "prompt_tokens": 4139,
+        "prompt_tokens_details": {
+          "audio_tokens": 0,
+          "cache_write_tokens": 3036,
+          "cached_tokens": 1100
+        },
+        "total_tokens": 4861
+      }
     }
   ],
   "failure_kind": "structured_response",
-  "findings": [],
+  "findings": [
+    {
+      "location": "Sista avsnittet, hälsningsmeningen",
+      "severity": "major",
+      "source_quote": "our soon coming Lord and Savior of this world",
+      "suggested_fix": "Hälsningar till er från Zimbabwe i Afrika, i vår Herres och Frälsares namn, han som snart kommer för denna värld!",
+      "translation_quote": "vår Herres och Frälsares, som snart kommer"
+    },
+    {
+      "location": "Första brevet, stycket som börjar ”Tack för att ni är en fast klippa”",
+      "severity": "minor",
+      "source_quote": "The hurting world so needs your ministry. How the hurting need fed",
+      "suggested_fix": "Den lidande världen behöver er tjänst så väl. De som lider behöver verkligen få näring",
+      "translation_quote": "Den sårade världen behöver er tjänst så väl. De sårade behöver verkligen få näring"
+    }
+  ],
   "id": "6419a4fd4b313617c01f645876d03ac6",
   "issue_id": "58e5607a-c1e0-472f-9c84-1527f23cc887",
   "language": "swe",
@@ -120,11 +154,13 @@
     }
   },
   "protected": false,
+  "quality_score": 93,
   "rejection_reason": "Audit the full candidate against the authoritative English and substantiate each finding",
   "review_attempts": 1,
   "review_model": "gpt-6-luna",
+  "review_model_actual": "gpt-6-luna",
   "source_snapshot": "state/sources/c1e0454446440858515e344215fbf8a8052da3e82a4c6cfa5178d1655ee597ce.json",
-  "stage": "review1",
+  "stage": "correct",
   "stage_budget": {
     "initial_stage": "translate",
     "max_candidate_bytes": 120000,
@@ -138,7 +174,7 @@
     "total_reserved_usd": 0.087215,
     "version": 1
   },
-  "status": "in_batch",
+  "status": "queued",
   "translation_attempts": 1,
   "translation_key": "d1f6d4165e357ac97348d1ebcb57a958f9a585dbbb022820712e8b705821ee03",
   "translation_model_actual": "gpt-6-luna"

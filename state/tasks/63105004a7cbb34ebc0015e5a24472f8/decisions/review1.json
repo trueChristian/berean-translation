@@ -1,0 +1,14 @@
+{
+  "findings": [
+    {
+      "location": "Paragraph beginning «Если нам недостаёт этой жизненно важной реальности…»",
+      "severity": "major",
+      "source_quote": "«God evaluates our condition by whether we possess His vital presence in our midst or not»",
+      "suggested_fix": "Replace «присутствует ли среди нас Его живая сила» with «присутствует ли среди нас Он Сам» or «есть ли среди нас Его жизненно важное присутствие», preserving the source’s emphasis on God’s presence rather than power.",
+      "translation_quote": "«Бог оценивает нас … по тому, присутствует ли среди нас Его живая сила»"
+    }
+  ],
+  "outcome": "quality_rejection",
+  "reason": null,
+  "stage": "review1"
+}

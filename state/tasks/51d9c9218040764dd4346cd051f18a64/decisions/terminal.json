@@ -1,0 +1,21 @@
+{
+  "findings": [
+    {
+      "location": "Paragraf tentang Setan dan para pelempar batu bara",
+      "severity": "minor",
+      "source_quote": "“they could have saved their church in the end, yet so, as by fire.”",
+      "suggested_fix": "“mereka sebenarnya dapat menyelamatkan gereja mereka pada akhirnya, tetapi hanya seolah-olah melalui api.”",
+      "translation_quote": "“mereka dapat menyelamatkan gereja mereka pada akhirnya, tetapi demikian, seolah-olah melalui api.”"
+    },
+    {
+      "location": "Paragraf tentang air dan Roh Kudus",
+      "severity": "minor",
+      "source_quote": "“pour on some honest, humble soul-searching.”",
+      "suggested_fix": "Ganti “pencarian jiwa yang jujur dan rendah hati” dengan “perenungan diri yang jujur dan rendah hati.”",
+      "translation_quote": "“menyiramkan pencarian jiwa yang jujur dan rendah hati.”"
+    }
+  ],
+  "outcome": "complete",
+  "reason": null,
+  "stage": "terminal"
+}

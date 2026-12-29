@@ -1,0 +1,32 @@
+{
+  "received_at": "2026-12-29T19:56:27+00:00",
+  "response": {
+    "content": "{\"findings\":[{\"location\":\"Parágrafo que começa “Depois de quatro anos...”\",\"severity\":\"minor\",\"source_quote\":\"“...landed us 30 minutes down the road at the Christian Aid Ministries base, serving as director.”\",\"suggested_fix\":\"“...nos levou a uma base da Christian Aid Ministries, a 30 minutos estrada abaixo, onde passei a servir como diretor.”\",\"translation_quote\":\"“...nos levou a uma base da Christian Aid Ministries, a 30 minutos estrada abaixo, onde serviríamos como diretor.”\"}],\"findings_complete\":true,\"passed\":true,\"score\":98}",
+    "content_bytes": 555,
+    "content_evidence_truncated": false,
+    "content_sha256": "8fc5c8953939bee0d0c03a9cef671900f795ae0918e4ca3d8a44857226046381",
+    "finish_reason": "stop",
+    "model": "gpt-6-luna",
+    "outcome": "structured_response",
+    "provider_failure": null,
+    "usage": {
+      "completion_tokens": 978,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 835,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 6684,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 5581,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 7662
+    }
+  },
+  "review_attempts": 1,
+  "stage": "review1",
+  "translation_attempts": 1
+}

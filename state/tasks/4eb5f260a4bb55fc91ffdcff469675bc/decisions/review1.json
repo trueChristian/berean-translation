@@ -1,0 +1,21 @@
+{
+  "findings": [
+    {
+      "location": "blockquote, Isaiah 6:8",
+      "severity": "major",
+      "source_quote": "“Also I heard the voice of the Lord, saying, whom shall I send, and who will go for us?”",
+      "suggested_fix": "“আর আমি প্রভুর রব শুনলাম, তিনি বললেন, ‘আমি কাকে পাঠাব, আর কে আমাদের জন্য যাবে?’”",
+      "translation_quote": "“আর আমি প্রভুর রব শুনলাম, তিনি বললেন, ‘আমি কাকে পাঠাব, আর কে আমাদের হয়ে যাবে?’”"
+    },
+    {
+      "location": "Poem, line beginning “I give You whatever You will ask of me”",
+      "severity": "major",
+      "source_quote": "I give You whatever You will ask of me,",
+      "suggested_fix": "তুমি আমার কাছে যা চাইবে, আমি তা-ই করব,",
+      "translation_quote": "তুমি যা চাইবে, তা-ই তোমাকে দেব,"
+    }
+  ],
+  "outcome": "quality_rejection",
+  "reason": null,
+  "stage": "review1"
+}

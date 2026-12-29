@@ -1,0 +1,32 @@
+{
+  "received_at": "2026-12-29T19:56:03+00:00",
+  "response": {
+    "content": "{\"findings\":[{\"location\":\"Article paragraph beginning “Fanny Crosby døde i 1915”\",\"severity\":\"major\",\"source_quote\":\"“our Lord's remarks to Mary, the sister of Lazarus”\",\"suggested_fix\":\"Replace «Marta» with «Maria» so the sentence identifies Mary, Lazarus’s sister.\",\"translation_quote\":\"«Marta, søsteren til Lasarus»\"},{\"location\":\"Figure caption, credit following «Fanny J. Crosby, 1873»\",\"severity\":\"major\",\"source_quote\":\"“Lyrics: Phoebe P. Knapp, 1873”\",\"suggested_fix\":\"Translate “Lyrics” as «Sangtekst:» rather than «Melodi:», preserving the source’s stated credit.\",\"translation_quote\":\"«Melodi: Phoebe P. Knapp, 1873»\"}],\"findings_complete\":true,\"passed\":false,\"score\":91}",
+    "content_bytes": 718,
+    "content_evidence_truncated": false,
+    "content_sha256": "e1540b2b21f023bd9453aa0984759375c8068ee7fe638065412b44f98731c0a8",
+    "finish_reason": "stop",
+    "model": "gpt-6-luna",
+    "outcome": "structured_response",
+    "provider_failure": null,
+    "usage": {
+      "completion_tokens": 614,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 415,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 4722,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 3619,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 5336
+    }
+  },
+  "review_attempts": 1,
+  "stage": "review1",
+  "translation_attempts": 1
+}

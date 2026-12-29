@@ -1,0 +1,38 @@
+{
+  "provenance": {
+    "model": "gpt-6-luna",
+    "request_id": "f00053b1-c1cf-420e-8163-eec411a6ec04",
+    "response_id": "chatcmpl-F0XLd4iHqeCxXxAViNGCf7Ajg9lkB",
+    "usage": {
+      "completion_tokens": 817,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 666,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 5724,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 4621,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 6541
+    }
+  },
+  "received_at": "2026-12-29T19:56:16+00:00",
+  "result": {
+    "findings": [
+      {
+        "location": "Vorletztes Zitat, Beschreibung moderner Evangelisation",
+        "severity": "minor",
+        "source_quote": "“its chilling irreverence, uncalled for slang, and spirit-grieving frivolity”",
+        "suggested_fix": "„ihrer erschreckenden Respektlosigkeit, ihrem unangebrachten Slang und ihrer den Geist betrübenden Leichtfertigkeit“",
+        "translation_quote": "„ihrer abkühlenden Respektlosigkeit, ihrem unangebrachten Slang und ihrer den Geist betrübenden Oberflächlichkeit“"
+      }
+    ],
+    "findings_complete": true,
+    "passed": true,
+    "score": 98
+  }
+}

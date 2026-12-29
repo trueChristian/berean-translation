@@ -1,0 +1,32 @@
+{
+  "received_at": "2026-12-29T19:56:25+00:00",
+  "response": {
+    "content": "{\"findings\":[{\"location\":\"List, item beginning “who have the anguish...”\",\"severity\":\"minor\",\"source_quote\":\"“lost/apostate souls”\",\"suggested_fix\":\"Replace “verlore/apostate siele” with “verlore/afvallige siele”.\",\"translation_quote\":\"“verlore/apostate siele”\"},{\"location\":\"Paragraph beginning “The people are being destroyed...”\",\"severity\":\"minor\",\"source_quote\":\"“they now read romance novels”\",\"suggested_fix\":\"Use “romanse-romans” or another clear Afrikaans equivalent for “romance novels,” rather than the broader “romanse”.\",\"translation_quote\":\"“lees hulle nou romanse”\"}],\"findings_complete\":true,\"passed\":true,\"score\":97}",
+    "content_bytes": 677,
+    "content_evidence_truncated": false,
+    "content_sha256": "7bff875ac9a80c88608ef8819e0b1e497e07a4bd009d3f0dc703d90e4772e441",
+    "finish_reason": "stop",
+    "model": "gpt-6-luna",
+    "outcome": "structured_response",
+    "provider_failure": null,
+    "usage": {
+      "completion_tokens": 810,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 634,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 6517,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 5414,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 7327
+    }
+  },
+  "review_attempts": 1,
+  "stage": "review1",
+  "translation_attempts": 1
+}

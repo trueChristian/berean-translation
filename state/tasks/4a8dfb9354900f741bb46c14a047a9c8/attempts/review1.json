@@ -1,0 +1,32 @@
+{
+  "received_at": "2026-12-29T19:56:04+00:00",
+  "response": {
+    "content": "{\"findings\":[{\"location\":\"Poem, line 2\",\"severity\":\"minor\",\"source_quote\":\"Couches and tables, tidy and neat.\",\"suggested_fix\":\"Banken en tafels, netjes en opgeruimd.\",\"translation_quote\":\"Banken en tafels, netjes en pluis.\"},{\"location\":\"Poem, line 8\",\"severity\":\"minor\",\"source_quote\":\"Central vacuum—no need for a broom.\",\"suggested_fix\":\"Centraal stofzuigsysteem — een bezem is niet nodig.\",\"translation_quote\":\"Centrale stofzuiger — een bezem is niet nodig.\"}],\"findings_complete\":true,\"passed\":true,\"score\":97}",
+    "content_bytes": 522,
+    "content_evidence_truncated": false,
+    "content_sha256": "09e4f5f216c0a0da1271d0ec70d393000ec144f9a5a23106506785852460101d",
+    "finish_reason": "stop",
+    "model": "gpt-6-luna",
+    "outcome": "structured_response",
+    "provider_failure": null,
+    "usage": {
+      "completion_tokens": 927,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 771,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 2746,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 1643,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 3673
+    }
+  },
+  "review_attempts": 1,
+  "stage": "review1",
+  "translation_attempts": 1
+}

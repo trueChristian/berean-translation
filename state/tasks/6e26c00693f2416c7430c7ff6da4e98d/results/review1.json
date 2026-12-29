@@ -1,0 +1,38 @@
+{
+  "provenance": {
+    "model": "gpt-6-luna",
+    "request_id": "6c632c94-ad4e-434b-8cca-a564f9cfa596",
+    "response_id": "chatcmpl-F0XLd0EfaUxnieP2Aa4VUVhLF1Heu",
+    "usage": {
+      "completion_tokens": 570,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 472,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 4377,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 3274,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 4947
+    }
+  },
+  "received_at": "2026-12-29T19:56:23+00:00",
+  "result": {
+    "findings": [
+      {
+        "location": "Paragraph 7",
+        "severity": "major",
+        "source_quote": "He never got to go back home to live with his family.",
+        "suggested_fix": "Hakupata kamwe nafasi ya kurudi nyumbani kuishi na familia yake.",
+        "translation_quote": "Hakuruhusiwa kamwe kurudi kuishi na familia yake."
+      }
+    ],
+    "findings_complete": true,
+    "passed": false,
+    "score": 94
+  }
+}

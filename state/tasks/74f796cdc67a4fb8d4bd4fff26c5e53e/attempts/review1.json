@@ -1,0 +1,32 @@
+{
+  "received_at": "2026-12-29T19:56:28+00:00",
+  "response": {
+    "content": "{\"findings\":[{\"location\":\"Brödtexten, stycket som börjar ”Så, vilka är de”\",\"severity\":\"minor\",\"source_quote\":\"Let me give you some counsel?\",\"suggested_fix\":\"Överväg en idiomatisk formulering som ”Låt mig ge dig ett råd.”\",\"translation_quote\":\"Låt mig ge dig ett råd?\"}],\"findings_complete\":true,\"passed\":true,\"score\":98}",
+    "content_bytes": 340,
+    "content_evidence_truncated": false,
+    "content_sha256": "922fc891cd322baa00646cc236285422cba7ffa648ce55d9738fa132fef2c153",
+    "finish_reason": "stop",
+    "model": "gpt-6-luna",
+    "outcome": "structured_response",
+    "provider_failure": null,
+    "usage": {
+      "completion_tokens": 616,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 512,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 4935,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 3832,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 5551
+    }
+  },
+  "review_attempts": 1,
+  "stage": "review1",
+  "translation_attempts": 1
+}

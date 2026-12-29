@@ -5,7 +5,6 @@
   "autonomous_recovery": false,
   "base_html_sha256": null,
   "base_metadata_sha256": null,
-  "batch": "cc85330c4f0b4bc3ab6bf288e0ffea4f",
   "campaign": "auto-7b6003d0ed86329482c50ebb2647951fb6a770eaa0f8e522466c5afc2e0a1b2e",
   "created_at": "2026-12-04T12:24:36+00:00",
   "events": [
@@ -28,10 +27,39 @@
         },
         "total_tokens": 11245
       }
+    },
+    {
+      "model": "gpt-6-luna",
+      "stage": "review1",
+      "usage": {
+        "completion_tokens": 1044,
+        "completion_tokens_details": {
+          "accepted_prediction_tokens": 0,
+          "audio_tokens": 0,
+          "reasoning_tokens": 916,
+          "rejected_prediction_tokens": 0
+        },
+        "prompt_tokens": 11599,
+        "prompt_tokens_details": {
+          "audio_tokens": 0,
+          "cache_write_tokens": 10496,
+          "cached_tokens": 1100
+        },
+        "total_tokens": 12643
+      }
     }
   ],
   "failure_kind": "structured_response",
-  "findings": [],
+  "findings": [
+    {
+      "location": "Paragraph 6",
+      "severity": "minor",
+      "source_quote": "the “no strings—honest weight” invention",
+      "suggested_fix": "Replace «بے دھاگا» with «بلا شرط» to convey “no strings” idiomatically; for example: «’بلا شرط—درست وزن‘ کا آلہ»",
+      "translation_quote": "’بے دھاگا—درست وزن‘ کا آلہ"
+    }
+  ],
+  "finished_at": "2026-12-29T19:56:21+00:00",
   "id": "6a792058de27dbcc9ecc834a71834cbc",
   "issue_id": "5b37aca8-4c81-5079-80f9-33af1c139beb",
   "language": "urd",
@@ -120,9 +148,11 @@
     }
   },
   "protected": false,
+  "quality_score": 98,
   "rejection_reason": "Audit the full candidate against the authoritative English and substantiate each finding",
   "review_attempts": 1,
   "review_model": "gpt-6-luna",
+  "review_model_actual": "gpt-6-luna",
   "source_snapshot": "state/sources/c4b8988db42d43b920a4077716ce638295baed408c9d1aa3a95dda58412f4a4f.json",
   "stage": "review1",
   "stage_budget": {
@@ -138,7 +168,7 @@
     "total_reserved_usd": 0.09125,
     "version": 1
   },
-  "status": "in_batch",
+  "status": "complete",
   "translation_attempts": 1,
   "translation_key": "bd40a9523cf519f30d85756c6747a5088d61985678d02375aeeedb3e823b6512",
   "translation_model_actual": "gpt-6-luna"

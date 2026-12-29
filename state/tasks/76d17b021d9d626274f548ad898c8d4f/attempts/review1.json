@@ -1,0 +1,32 @@
+{
+  "received_at": "2026-12-29T19:56:28+00:00",
+  "response": {
+    "content": "{\"findings\":[{\"location\":\"HTML paragraph beginning “يتحدث سميث مباشرة” — quoted passage\",\"severity\":\"major\",\"source_quote\":\"“He is willing, more than willing.”\",\"suggested_fix\":\"استبدل «فهو راغب، بل راغب أكثر مما ينبغي» بـ «فهو راغب، بل راغب جدًا»؛ فالصياغة الحالية توحي بأن رغبته تتجاوز الحد المناسب، خلافًا لمعنى التأكيد في الأصل.\",\"translation_quote\":\"«فهو راغب، بل راغب أكثر مما ينبغي»\"},{\"location\":\"HTML paragraph beginning “وزعم سميث”\",\"severity\":\"minor\",\"source_quote\":\"“Smith claimed we should naturally be experiencing His promise”\",\"suggested_fix\":\"استبدل «وزعم سميث» بـ «وأكد سميث» أو «وقال سميث» للحفاظ على نبرة الإسناد المحايدة في الأصل.\",\"translation_quote\":\"«وزعم سميث»\"}],\"findings_complete\":true,\"passed\":false,\"score\":93}",
+    "content_bytes": 1021,
+    "content_evidence_truncated": false,
+    "content_sha256": "50d125764b2a7d4219aa0616caef1e401ccd6c72db57a2d0f692b3bbef93cdc0",
+    "finish_reason": "stop",
+    "model": "gpt-6-luna",
+    "outcome": "structured_response",
+    "provider_failure": null,
+    "usage": {
+      "completion_tokens": 848,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 614,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 5796,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 4693,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 6644
+    }
+  },
+  "review_attempts": 1,
+  "stage": "review1",
+  "translation_attempts": 1
+}

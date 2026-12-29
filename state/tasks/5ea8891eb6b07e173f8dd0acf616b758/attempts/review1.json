@@ -1,0 +1,32 @@
+{
+  "received_at": "2026-12-29T19:56:15+00:00",
+  "response": {
+    "content": "{\"findings\":[{\"location\":\"Part 2, stanza beginning “After my lowly Lord to go”\",\"severity\":\"major\",\"source_quote\":\"And serve the royal heirs of heaven.\",\"suggested_fix\":\"And servire gli eredi reali del cielo.\",\"translation_quote\":\"e servire i regali eredi del cielo.\"},{\"location\":\"Part 2, stanza beginning “O might my lot be cast with these”\",\"severity\":\"major\",\"source_quote\":\"The least of Jesus’ witnesses!\",\"suggested_fix\":\"Il più piccolo dei testimoni di Gesù!\",\"translation_quote\":\"l’ultimo dei testimoni di Gesù!\"},{\"location\":\"Part 2, stanza beginning “From every sinful wrinkle free”\",\"severity\":\"minor\",\"source_quote\":\"The fellowship of saints make known;\",\"suggested_fix\":\"rendi nota la comunione dei santi;\",\"translation_quote\":\">rendi nota la comunione dei santi;\"}],\"findings_complete\":true,\"passed\":false,\"score\":92}",
+    "content_bytes": 850,
+    "content_evidence_truncated": false,
+    "content_sha256": "261d21bebf8b1e549febc5846e535a14210c34a8f7f4e58dfde622b24ea36407",
+    "finish_reason": "stop",
+    "model": "gpt-6-luna",
+    "outcome": "structured_response",
+    "provider_failure": null,
+    "usage": {
+      "completion_tokens": 907,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 682,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 5096,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 3993,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 6003
+    }
+  },
+  "review_attempts": 1,
+  "stage": "review1",
+  "translation_attempts": 1
+}

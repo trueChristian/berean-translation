@@ -1,0 +1,28 @@
+{
+  "findings": [
+    {
+      "location": "Poem, line 14",
+      "severity": "minor",
+      "source_quote": "“Swings for the children, a glider for me”",
+      "suggested_fix": "“بچوں کے لیے جھولے، میرے لیے برآمدے کا جھولنے والا بینچ”",
+      "translation_quote": "“بچوں کے لیے جھولے، میرے لیے جھولنے والی کرسی”"
+    },
+    {
+      "location": "Poem, line 12",
+      "severity": "minor",
+      "source_quote": "“White picket fence, flowers and all.”",
+      "suggested_fix": "“سفید نوکیلی باڑ، پھول اور سب کچھ۔”",
+      "translation_quote": "“سفید باڑ، پھول اور سب کچھ۔”"
+    },
+    {
+      "location": "Poem, line 43",
+      "severity": "minor",
+      "source_quote": "“I give You my family, whatever the call,”",
+      "suggested_fix": "“میں اپنے خاندان کو تجھے دیتا ہوں، خواہ خدمت کی کوئی بھی پکار آئے،”",
+      "translation_quote": "“میں اپنے خاندان کو تجھے دیتا ہوں، پکار کہیں سے بھی آئے،”"
+    }
+  ],
+  "outcome": "complete",
+  "reason": null,
+  "stage": "terminal"
+}

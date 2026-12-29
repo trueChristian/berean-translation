@@ -1,0 +1,21 @@
+{
+  "findings": [
+    {
+      "location": "Article, paragraph 3, Dr. Waldron quotation",
+      "severity": "major",
+      "source_quote": "“We are fearfully and wonderfully made,” writes Dr. Waldron",
+      "suggested_fix": "Replace « Nous sommes une créature merveilleuse et redoutable » with « Nous sommes merveilleusement et admirablement créés » to preserve the meaning that humans are wonderfully made, rather than describing them as fearsome.",
+      "translation_quote": "« Nous sommes une créature merveilleuse et redoutable », écrit le Dr Waldron"
+    },
+    {
+      "location": "Article, paragraph 3",
+      "severity": "minor",
+      "source_quote": "fathers are worn out with all the coming and going",
+      "suggested_fix": "Correct the agreement to « les pères épuisés par toutes les allées et venues ».",
+      "translation_quote": "les pères épuisés par tous les allées et venues"
+    }
+  ],
+  "outcome": "quality_rejection",
+  "reason": null,
+  "stage": "review1"
+}

@@ -1,0 +1,38 @@
+{
+  "provenance": {
+    "model": "gpt-6-luna",
+    "request_id": "1e6d1dd3-e972-4ab3-b8ac-cab27931781d",
+    "response_id": "chatcmpl-F0XLcGuG6Z0jYj3tFyX4TDhwOOuOZ",
+    "usage": {
+      "completion_tokens": 845,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 718,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 10324,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 9221,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 11169
+    }
+  },
+  "received_at": "2026-12-29T19:56:05+00:00",
+  "result": {
+    "findings": [
+      {
+        "location": "Paragraph beginning “Katika makala zilizopita…”",
+        "severity": "major",
+        "source_quote": "“a couple of testimonies”",
+        "suggested_fix": "Replace “ushuhuda kadhaa” with “shuhuda mbili” in “Mzigo wangu katika makala hii ni kuwaunganisha ninyi na shuhuda mbili ambazo ninaamini zitakuwa baraka kwenu.”",
+        "translation_quote": "“ushuhuda kadhaa”"
+      }
+    ],
+    "findings_complete": true,
+    "passed": false,
+    "score": 94
+  }
+}

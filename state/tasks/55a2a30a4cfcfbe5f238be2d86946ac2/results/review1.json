@@ -1,0 +1,38 @@
+{
+  "provenance": {
+    "model": "gpt-6-luna",
+    "request_id": "0d58b314-67af-4157-a5ed-01c46387c615",
+    "response_id": "chatcmpl-F0XLd2hayKbfPNsJ3WT4WD0cqfWES",
+    "usage": {
+      "completion_tokens": 916,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 758,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 5833,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 4730,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 6749
+    }
+  },
+  "received_at": "2026-12-29T19:56:09+00:00",
+  "result": {
+    "findings": [
+      {
+        "location": "Article paragraph beginning “福音仍在曼尼托巴省传开”",
+        "severity": "minor",
+        "source_quote": "The gospel continues to go out in Manitoba through Hutterites-turned-evangelists and cassette tapes.",
+        "suggested_fix": "福音仍在曼尼托巴省借着成为传道人的胡特尔人和盒式磁带传开。",
+        "translation_quote": "福音仍在曼尼托巴省传开，传扬者是改信福音、成为传道人的胡特尔人以及盒式磁带。"
+      }
+    ],
+    "findings_complete": true,
+    "passed": true,
+    "score": 98
+  }
+}

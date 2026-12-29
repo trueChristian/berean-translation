@@ -1,0 +1,38 @@
+{
+  "provenance": {
+    "model": "gpt-6-luna",
+    "request_id": "24399bd6-c0d6-4026-bd39-f68ea997fbd5",
+    "response_id": "chatcmpl-F0XLeEE8YBs4p2BuVEXyW8BGaT0fD",
+    "usage": {
+      "completion_tokens": 799,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 650,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 8757,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 7654,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 9556
+    }
+  },
+  "received_at": "2026-12-29T19:56:24+00:00",
+  "result": {
+    "findings": [
+      {
+        "location": "Paragraph beginning « La croix que Jésus nous demande de porter n’est pas l’ascétisme. »",
+        "severity": "minor",
+        "source_quote": "“Ascetism is self-flagellation with an intention to merit favor with God.”",
+        "suggested_fix": "« L’ascétisme consiste à se flageller dans l’intention de mériter la faveur de Dieu. »",
+        "translation_quote": "« L’ascétisme consiste à se mortifier soi-même dans l’intention de mériter la faveur de Dieu. »"
+      }
+    ],
+    "findings_complete": true,
+    "passed": true,
+    "score": 98
+  }
+}

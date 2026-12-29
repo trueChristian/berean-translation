@@ -1,0 +1,32 @@
+{
+  "received_at": "2026-12-29T19:56:17+00:00",
+  "response": {
+    "content": "{\"findings\":[{\"location\":\"Paragraph beginning “The Greek word in the Bible for sorcery”\",\"severity\":\"minor\",\"source_quote\":\"“(where we get our word pharmacy)”\",\"suggested_fix\":\"Replace the parenthetical with “(שממנה נגזרה המילה האנגלית pharmacy)” to preserve that the source refers to the English word.\",\"translation_quote\":\"“(שממנה נגזרה המילה שלנו ״פרמקיה״)”\"},{\"location\":\"Metadata: section\",\"severity\":\"minor\",\"source_quote\":\"“FEATURED ARTICLE”\",\"suggested_fix\":\"Use “מאמר נבחר” to convey that this is a featured article, rather than a recommended one.\",\"translation_quote\":\"“מאמר מומלץ”\"}],\"findings_complete\":true,\"passed\":true,\"score\":97}",
+    "content_bytes": 739,
+    "content_evidence_truncated": false,
+    "content_sha256": "df5832ee395964160d8aca4ca26c9ce12c7c65d86475608f2d951094887acae7",
+    "finish_reason": "stop",
+    "model": "gpt-6-luna",
+    "outcome": "structured_response",
+    "provider_failure": null,
+    "usage": {
+      "completion_tokens": 1017,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 838,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 13225,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 12122,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 14242
+    }
+  },
+  "review_attempts": 1,
+  "stage": "review1",
+  "translation_attempts": 1
+}

@@ -1,0 +1,21 @@
+{
+  "findings": [
+    {
+      "location": "Opening paragraph, Ephesians 4:21–24 quotation",
+      "severity": "minor",
+      "source_quote": "“the new man, which after God is created in righteousness and true holiness.”",
+      "suggested_fix": "Replace “na God se beeld” with “na God” so the quotation does not add “in the image of God” where the source says “after God.”",
+      "translation_quote": "“die nuwe mens aantrek, wat na God se beeld in geregtigheid en ware heiligheid geskape is.”"
+    },
+    {
+      "location": "Opening paragraph, Ephesians 4:21–24 quotation",
+      "severity": "minor",
+      "source_quote": "“the old man, which is corrupt according to the deceitful lusts”",
+      "suggested_fix": "Render the corruption more directly, for example: “die ou mens, wat volgens die bedrieglike begeertes verdorwe is.”",
+      "translation_quote": "“die ou mens aflê, wat deur bedrieglike begeertes vergaan”"
+    }
+  ],
+  "outcome": "quality_pass",
+  "reason": null,
+  "stage": "review1"
+}

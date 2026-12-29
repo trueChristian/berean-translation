@@ -1,0 +1,32 @@
+{
+  "received_at": "2026-12-29T19:56:30+00:00",
+  "response": {
+    "content": "{\"findings\":[{\"location\":\"Quoted passage beginning «Έχουμε όμως λάβει την ενδυνάμωση με δύναμη;», final sentence\",\"severity\":\"minor\",\"source_quote\":\"By this we stand or fall.\",\"suggested_fix\":\"Από αυτό εξαρτάται αν θα σταθούμε ή θα πέσουμε.\",\"translation_quote\":\"Με αυτό κρινόμαστε.\"}],\"findings_complete\":true,\"passed\":true,\"score\":98}",
+    "content_bytes": 428,
+    "content_evidence_truncated": false,
+    "content_sha256": "1b262e351dbf7d5ad995fdfef7ae2280c97ee981111225e0f9f476f575529c17",
+    "finish_reason": "stop",
+    "model": "gpt-6-luna",
+    "outcome": "structured_response",
+    "provider_failure": null,
+    "usage": {
+      "completion_tokens": 741,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 627,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 6903,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 5800,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 7644
+    }
+  },
+  "review_attempts": 1,
+  "stage": "review1",
+  "translation_attempts": 1
+}

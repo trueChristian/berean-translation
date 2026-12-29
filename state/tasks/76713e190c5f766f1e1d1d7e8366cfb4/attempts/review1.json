@@ -1,0 +1,32 @@
+{
+  "received_at": "2026-12-29T19:56:28+00:00",
+  "response": {
+    "content": "{\"findings\":[{\"location\":\"First quoted letter, paragraph beginning “By the way”\",\"severity\":\"major\",\"source_quote\":\"“wash the dishes and wait on daddy at home”\",\"suggested_fix\":\"Replace «να πλένω τα πιάτα και να περιμένω τον μπαμπά στο σπίτι» with «να πλένω τα πιάτα και να υπηρετώ τον μπαμπά στο σπίτι» to preserve the meaning that she would be serving him.\",\"translation_quote\":\"«να πλένω τα πιάτα και να περιμένω τον μπαμπά στο σπίτι»\"},{\"location\":\"Reply to S. S., paragraph beginning “And suddenly a lot of the ‘rules’ will make sense”\",\"severity\":\"major\",\"source_quote\":\"“tell them how the Super Bowl is really Jacob’s bowl of pottage”\",\"suggested_fix\":\"Replace «το Super Bowl είναι στην πραγματικότητα το πιάτο με τα πρωτοτόκια του Ιακώβ» with «το Super Bowl είναι στην πραγματικότητα το μπολ με το φαγητό του Ιακώβ»; preferably use «φακή» or «φακές» to convey “pottage” as stew, not the birthright itself.\",\"translation_quote\":\"«το Super Bowl είναι στην πραγματικότητα το πιάτο με τα πρωτοτόκια του Ιακώβ»\"},{\"location\":\"Section 5, paragraph beginning “To be sure, many of today’s Anabaptist churches”\",\"severity\":\"major\",\"source_quote\":\"“Some have went belly-up by compromising”\",\"suggested_fix\":\"Replace «Κάποιες χρεοκόπησαν συμβιβαζόμενες» with «Κάποιες κατέρρευσαν λόγω συμβιβασμών» to avoid adding a claim of financial bankruptcy.\",\"translation_quote\":\"«Κάποιες χρεοκόπησαν συμβιβαζόμενες»\"}],\"findings_complete\":true,\"passed\":false,\"score\":91}",
+    "content_bytes": 1909,
+    "content_evidence_truncated": false,
+    "content_sha256": "ec98af3a24d93da9b383f1c9ba3ca40d14c3359087be71762de84ed5ef1f1d66",
+    "finish_reason": "stop",
+    "model": "gpt-6-luna",
+    "outcome": "structured_response",
+    "provider_failure": null,
+    "usage": {
+      "completion_tokens": 1088,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 659,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 16771,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 15668,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 17859
+    }
+  },
+  "review_attempts": 1,
+  "stage": "review1",
+  "translation_attempts": 1
+}

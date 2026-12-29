@@ -5,7 +5,6 @@
   "autonomous_recovery": false,
   "base_html_sha256": null,
   "base_metadata_sha256": null,
-  "batch": "cc85330c4f0b4bc3ab6bf288e0ffea4f",
   "campaign": "auto-7b6003d0ed86329482c50ebb2647951fb6a770eaa0f8e522466c5afc2e0a1b2e",
   "created_at": "2026-12-04T12:24:36+00:00",
   "events": [
@@ -28,10 +27,45 @@
         },
         "total_tokens": 7801
       }
+    },
+    {
+      "model": "gpt-6-luna",
+      "stage": "review1",
+      "usage": {
+        "completion_tokens": 736,
+        "completion_tokens_details": {
+          "accepted_prediction_tokens": 0,
+          "audio_tokens": 0,
+          "reasoning_tokens": 479,
+          "rejected_prediction_tokens": 0
+        },
+        "prompt_tokens": 8155,
+        "prompt_tokens_details": {
+          "audio_tokens": 0,
+          "cache_write_tokens": 7052,
+          "cached_tokens": 1100
+        },
+        "total_tokens": 8891
+      }
     }
   ],
   "failure_kind": "structured_response",
-  "findings": [],
+  "findings": [
+    {
+      "location": "Paragraph beginning “Supaya Aku dapat diam di tengah-tengah mereka”—quotation of Revelation 21:3",
+      "severity": "major",
+      "source_quote": "“And I heard a loud voice from heaven saying”",
+      "suggested_fix": "Change “suara nyaring dari takhta itu berkata” to “suara nyaring dari surga berkata” to preserve where the voice is heard from.",
+      "translation_quote": "“Dan aku mendengar suara nyaring dari takhta itu berkata”"
+    },
+    {
+      "location": "Paragraph beginning “Jika kita kekurangan kenyataan penting...” — quotation of 1 Corinthians 15:34",
+      "severity": "major",
+      "source_quote": "“awake to righteousness, and sin not”",
+      "suggested_fix": "Replace “bangunlah dari tidur dan hiduplah dalam kebenaran, dan jangan berbuat dosa” with “sadarlah akan kebenaran dan jangan berbuat dosa” or another rendering that does not add waking from sleep or change the exhortation to live in righteousness.",
+      "translation_quote": "“bangunlah dari tidur dan hiduplah dalam kebenaran, dan jangan berbuat dosa”"
+    }
+  ],
   "id": "675affae03ecf4f5eac2b6dd98cae484",
   "issue_id": "5ba8507d-53a4-5863-9900-c3f62898ad44",
   "language": "ind",
@@ -120,11 +154,13 @@
     }
   },
   "protected": false,
+  "quality_score": 91,
   "rejection_reason": "Audit the full candidate against the authoritative English and substantiate each finding",
   "review_attempts": 1,
   "review_model": "gpt-6-luna",
+  "review_model_actual": "gpt-6-luna",
   "source_snapshot": "state/sources/23e74f6feaf7ca750df67a6117cbd8b8c691aad9d96fafe6cb0628064f9ff699.json",
-  "stage": "review1",
+  "stage": "correct",
   "stage_budget": {
     "initial_stage": "translate",
     "max_candidate_bytes": 120000,
@@ -138,7 +174,7 @@
     "total_reserved_usd": 0.089356,
     "version": 1
   },
-  "status": "in_batch",
+  "status": "queued",
   "translation_attempts": 1,
   "translation_key": "60bb0d02d2373ab83ba502348b8aba88f2cbbe7a9038a83bc1c1d9f3842e2e9b",
   "translation_model_actual": "gpt-6-luna"

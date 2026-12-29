@@ -1,0 +1,21 @@
+{
+  "findings": [
+    {
+      "location": "Image alt text",
+      "severity": "minor",
+      "source_quote": "Illustration of David removing armor before soldiers",
+      "suggested_fix": "Illustrazione di Davide che si toglie l’armatura davanti ai soldati",
+      "translation_quote": "Illustrazione di Davide che si toglie l’armatura prima della battaglia"
+    },
+    {
+      "location": "Paragraph 6",
+      "severity": "minor",
+      "source_quote": "the powerless weapons and defense of an apostate church",
+      "suggested_fix": "le armi impotenti e la difesa impotente di una chiesa apostata",
+      "translation_quote": "l’arma e la difesa impotenti di una chiesa apostata"
+    }
+  ],
+  "outcome": "quality_pass",
+  "reason": null,
+  "stage": "review1"
+}

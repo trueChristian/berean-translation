@@ -1,0 +1,32 @@
+{
+  "received_at": "2026-12-29T19:56:26+00:00",
+  "response": {
+    "content": "{\"findings\":[{\"location\":\"Poema, línea 7\",\"severity\":\"major\",\"source_quote\":\"So weep or sigh because I'm blind,\",\"suggested_fix\":\"Así que lloren o suspiren porque soy ciega,\",\"translation_quote\":\"Así que no lloren ni suspiren porque soy ciega,\"},{\"location\":\"Pie de imagen, crédito de Phoebe P. Knapp\",\"severity\":\"major\",\"source_quote\":\"Lyrics:<br>\\n    Phoebe P. Knapp, 1873\",\"suggested_fix\":\"Letras:<br>\\n    Phoebe P. Knapp, 1873\",\"translation_quote\":\"Música:<br>\\n    Phoebe P. Knapp, 1873\"}],\"findings_complete\":true,\"passed\":false,\"score\":90}",
+    "content_bytes": 553,
+    "content_evidence_truncated": false,
+    "content_sha256": "f8de01f9db0d423723be2f44deb80d8d4aef42988c21b72eb67f1aa208f96d9e",
+    "finish_reason": "stop",
+    "model": "gpt-6-luna",
+    "outcome": "structured_response",
+    "provider_failure": null,
+    "usage": {
+      "completion_tokens": 873,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 692,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 4566,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 3463,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 5439
+    }
+  },
+  "review_attempts": 1,
+  "stage": "review1",
+  "translation_attempts": 1
+}

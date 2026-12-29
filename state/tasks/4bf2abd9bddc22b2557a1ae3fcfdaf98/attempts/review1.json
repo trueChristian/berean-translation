@@ -1,0 +1,32 @@
+{
+  "received_at": "2026-12-29T19:56:04+00:00",
+  "response": {
+    "content": "{\"findings\":[{\"location\":\"पैराग्राफ 3\",\"severity\":\"major\",\"source_quote\":\"My brother just younger than I went along also\",\"suggested_fix\":\"मुझसे छोटा मेरा भाई भी साथ गया\",\"translation_quote\":\"मुझसे बस एक साल छोटा मेरा भाई भी साथ गया\"}],\"findings_complete\":true,\"passed\":false,\"score\":94}",
+    "content_bytes": 415,
+    "content_evidence_truncated": false,
+    "content_sha256": "d4cd5e49a539803c9b258a951b85ff960518c3a5e9dbc37ee62976318fa265fd",
+    "finish_reason": "stop",
+    "model": "gpt-6-luna",
+    "outcome": "structured_response",
+    "provider_failure": null,
+    "usage": {
+      "completion_tokens": 742,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 644,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 5255,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 4152,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 5997
+    }
+  },
+  "review_attempts": 1,
+  "stage": "review1",
+  "translation_attempts": 1
+}

@@ -1,0 +1,14 @@
+{
+  "findings": [
+    {
+      "location": "Poem, first stanza, second line",
+      "severity": "minor",
+      "source_quote": "There is a mist that blinds my sight.",
+      "suggested_fix": "’n Mis verblind my sig.",
+      "translation_quote": "’n Mis verblind my gesig."
+    }
+  ],
+  "outcome": "complete",
+  "reason": null,
+  "stage": "terminal"
+}

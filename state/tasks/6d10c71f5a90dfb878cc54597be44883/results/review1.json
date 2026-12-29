@@ -1,0 +1,38 @@
+{
+  "provenance": {
+    "model": "gpt-6-luna",
+    "request_id": "3d48473c-e4e0-4d0a-adae-35dc7abb5d87",
+    "response_id": "chatcmpl-F0XLdePW3I3MA82YmJp00fS2qoyp3",
+    "usage": {
+      "completion_tokens": 708,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 619,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 2270,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 1167,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 2978
+    }
+  },
+  "received_at": "2026-12-29T19:56:22+00:00",
+  "result": {
+    "findings": [
+      {
+        "location": "Lyrics, chorus, line 3",
+        "severity": "major",
+        "source_quote": "Far above this world of strife;",
+        "suggested_fix": "Над борьбой этого мира;",
+        "translation_quote": "Над раздорами мира вдали;"
+      }
+    ],
+    "findings_complete": true,
+    "passed": false,
+    "score": 93
+  }
+}

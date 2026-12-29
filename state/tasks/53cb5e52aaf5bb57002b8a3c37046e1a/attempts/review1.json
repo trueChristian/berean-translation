@@ -1,0 +1,32 @@
+{
+  "received_at": "2026-12-29T19:56:08+00:00",
+  "response": {
+    "content": "{\"findings\":[{\"location\":\"Seção “O solo vivo chamado graça”, parágrafo sobre a pergunta de Jesus\",\"severity\":\"major\",\"source_quote\":\"“What thank have ye?” ... translated “thank” in the above verses.\",\"suggested_fix\":\"Substitua “Que recompensa tendes?” por “Que agradecimento tendes?” e, na frase seguinte, substitua “recompensa” por “agradecimento”, preservando a ligação com a explicação sobre charis (graça).\",\"translation_quote\":\"“Que recompensa tendes?” ... traduzida como “recompensa” nos versículos acima.\"},{\"location\":\"Citação de 2 Timóteo 2:19\",\"severity\":\"major\",\"source_quote\":\"“Let every one that nameth the name of Christ depart from iniquity.”\",\"suggested_fix\":\"Altere “nome do Senhor” para “nome de Cristo” para conservar a referência impressa na citação.\",\"translation_quote\":\"“Afaste-se da injustiça todo aquele que professa o nome do Senhor.”\"}],\"findings_complete\":true,\"passed\":false,\"score\":92}",
+    "content_bytes": 984,
+    "content_evidence_truncated": false,
+    "content_sha256": "e713e131fe3e3903d05f320e9903c6d588bd28c5f630febc3f260c3829669c70",
+    "finish_reason": "stop",
+    "model": "gpt-6-luna",
+    "outcome": "structured_response",
+    "provider_failure": null,
+    "usage": {
+      "completion_tokens": 952,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 702,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 10458,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 9355,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 11410
+    }
+  },
+  "review_attempts": 1,
+  "stage": "review1",
+  "translation_attempts": 1
+}

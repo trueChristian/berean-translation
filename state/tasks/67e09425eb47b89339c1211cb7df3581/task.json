@@ -5,7 +5,6 @@
   "autonomous_recovery": false,
   "base_html_sha256": null,
   "base_metadata_sha256": null,
-  "batch": "cc85330c4f0b4bc3ab6bf288e0ffea4f",
   "campaign": "auto-7b6003d0ed86329482c50ebb2647951fb6a770eaa0f8e522466c5afc2e0a1b2e",
   "created_at": "2026-12-04T12:24:35+00:00",
   "events": [
@@ -28,10 +27,38 @@
         },
         "total_tokens": 8151
       }
+    },
+    {
+      "model": "gpt-6-luna",
+      "stage": "review1",
+      "usage": {
+        "completion_tokens": 817,
+        "completion_tokens_details": {
+          "accepted_prediction_tokens": 0,
+          "audio_tokens": 0,
+          "reasoning_tokens": 672,
+          "rejected_prediction_tokens": 0
+        },
+        "prompt_tokens": 8505,
+        "prompt_tokens_details": {
+          "audio_tokens": 0,
+          "cache_write_tokens": 7402,
+          "cached_tokens": 1100
+        },
+        "total_tokens": 9322
+      }
     }
   ],
   "failure_kind": "structured_response",
-  "findings": [],
+  "findings": [
+    {
+      "location": "Paragraph beginning «الصليب الذي يطلب منا يسوع أن نحمله ليس عقابًا على خطايانا»",
+      "severity": "major",
+      "source_quote": "Only the blood of the sinless Son of God could atone for our sin.",
+      "suggested_fix": "Replace «ابن الله البار» with «ابن الله الذي بلا خطية» to preserve the explicit claim that the Son of God was sinless.",
+      "translation_quote": "فدم ابن الله البار وحده يستطيع التكفير عن خطايانا."
+    }
+  ],
   "id": "67e09425eb47b89339c1211cb7df3581",
   "issue_id": "5b37aca8-4c81-5079-80f9-33af1c139beb",
   "language": "ara",
@@ -120,11 +147,13 @@
     }
   },
   "protected": false,
+  "quality_score": 92,
   "rejection_reason": "Audit the full candidate against the authoritative English and substantiate each finding",
   "review_attempts": 1,
   "review_model": "gpt-6-luna",
+  "review_model_actual": "gpt-6-luna",
   "source_snapshot": "state/sources/19427c681c7017bb5d9b10125e759b6df4ba9a7709222dc96b03ad0d4b11413a.json",
-  "stage": "review1",
+  "stage": "correct",
   "stage_budget": {
     "initial_stage": "translate",
     "max_candidate_bytes": 120000,
@@ -138,7 +167,7 @@
     "total_reserved_usd": 0.09013,
     "version": 1
   },
-  "status": "in_batch",
+  "status": "queued",
   "translation_attempts": 1,
   "translation_key": "09714a11b8d33718dece740460d09df0febd8acf1559094536a3550d1621c286",
   "translation_model_actual": "gpt-6-luna"

@@ -1,0 +1,32 @@
+{
+  "received_at": "2026-12-29T19:56:25+00:00",
+  "response": {
+    "content": "{\"findings\":[{\"location\":\"Absatz 6, Zitat aus Jesaja 50,4\",\"severity\":\"major\",\"source_quote\":\"“The Lord GOD hath given me the tongue of the learned”\",\"suggested_fix\":\"„Gott, der HERR, hat mir die Zunge eines Kundigen gegeben“\",\"translation_quote\":\"„Gott, der HERR, hat mir die Zunge eines Jüngers gegeben“\"},{\"location\":\"Absatz 8, Zitat aus Offenbarung 3,2\",\"severity\":\"major\",\"source_quote\":\"“Be watchful, and strengthen the things which remain”\",\"suggested_fix\":\"„Sei wachsam und stärke, was noch übrig ist“\",\"translation_quote\":\"„Wache auf und stärke, was noch übrig ist“\"}],\"findings_complete\":true,\"passed\":false,\"score\":92}",
+    "content_bytes": 658,
+    "content_evidence_truncated": false,
+    "content_sha256": "d64ed1ce818ef1bf51e161e7f14e358637a34e4d4a74019f9afad5af4f82fef8",
+    "finish_reason": "stop",
+    "model": "gpt-6-luna",
+    "outcome": "structured_response",
+    "provider_failure": null,
+    "usage": {
+      "completion_tokens": 805,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 607,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 4114,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 3011,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 4919
+    }
+  },
+  "review_attempts": 1,
+  "stage": "review1",
+  "translation_attempts": 1
+}

@@ -1,0 +1,14 @@
+{
+  "findings": [
+    {
+      "location": "Romans 12:1 quotation",
+      "severity": "major",
+      "source_quote": "“by the mercies of God”",
+      "suggested_fix": "Replace «με βάση τα σπλάχνα του Θεού» with «με το έλεος του Θεού» (or «με τους οικτιρμούς του Θεού»).",
+      "translation_quote": "«με βάση τα σπλάχνα του Θεού»"
+    }
+  ],
+  "outcome": "quality_rejection",
+  "reason": null,
+  "stage": "review1"
+}

@@ -1,0 +1,38 @@
+{
+  "provenance": {
+    "model": "gpt-6-luna",
+    "request_id": "ff2db1f2-a4b4-4cd3-bda2-874c018a89b9",
+    "response_id": "chatcmpl-F0XLdSkA5PU0QiHottqMnaQjbt7zc",
+    "usage": {
+      "completion_tokens": 562,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 470,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 3893,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 2790,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 4455
+    }
+  },
+  "received_at": "2026-12-29T19:56:06+00:00",
+  "result": {
+    "findings": [
+      {
+        "location": "Paragraf 2",
+        "severity": "minor",
+        "source_quote": "“Self-pity is seldom deserved”",
+        "suggested_fix": "“Mengasihani diri sendiri jarang beralasan”",
+        "translation_quote": "“Mengasihani diri sendiri jarang pantas dilakukan”"
+      }
+    ],
+    "findings_complete": true,
+    "passed": true,
+    "score": 98
+  }
+}

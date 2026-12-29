@@ -1,0 +1,21 @@
+{
+  "findings": [
+    {
+      "location": "Sista avsnittet, hälsningsmeningen",
+      "severity": "major",
+      "source_quote": "our soon coming Lord and Savior of this world",
+      "suggested_fix": "Hälsningar till er från Zimbabwe i Afrika, i vår Herres och Frälsares namn, han som snart kommer för denna värld!",
+      "translation_quote": "vår Herres och Frälsares, som snart kommer"
+    },
+    {
+      "location": "Första brevet, stycket som börjar ”Tack för att ni är en fast klippa”",
+      "severity": "minor",
+      "source_quote": "The hurting world so needs your ministry. How the hurting need fed",
+      "suggested_fix": "Den lidande världen behöver er tjänst så väl. De som lider behöver verkligen få näring",
+      "translation_quote": "Den sårade världen behöver er tjänst så väl. De sårade behöver verkligen få näring"
+    }
+  ],
+  "outcome": "quality_rejection",
+  "reason": null,
+  "stage": "review1"
+}

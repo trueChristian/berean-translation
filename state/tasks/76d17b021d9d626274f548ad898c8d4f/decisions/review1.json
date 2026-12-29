@@ -1,0 +1,21 @@
+{
+  "findings": [
+    {
+      "location": "HTML paragraph beginning “يتحدث سميث مباشرة” — quoted passage",
+      "severity": "major",
+      "source_quote": "“He is willing, more than willing.”",
+      "suggested_fix": "استبدل «فهو راغب، بل راغب أكثر مما ينبغي» بـ «فهو راغب، بل راغب جدًا»؛ فالصياغة الحالية توحي بأن رغبته تتجاوز الحد المناسب، خلافًا لمعنى التأكيد في الأصل.",
+      "translation_quote": "«فهو راغب، بل راغب أكثر مما ينبغي»"
+    },
+    {
+      "location": "HTML paragraph beginning “وزعم سميث”",
+      "severity": "minor",
+      "source_quote": "“Smith claimed we should naturally be experiencing His promise”",
+      "suggested_fix": "استبدل «وزعم سميث» بـ «وأكد سميث» أو «وقال سميث» للحفاظ على نبرة الإسناد المحايدة في الأصل.",
+      "translation_quote": "«وزعم سميث»"
+    }
+  ],
+  "outcome": "quality_rejection",
+  "reason": null,
+  "stage": "review1"
+}

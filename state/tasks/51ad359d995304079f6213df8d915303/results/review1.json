@@ -1,0 +1,38 @@
+{
+  "provenance": {
+    "model": "gpt-6-luna",
+    "request_id": "2b9de44d-2486-4d0e-b4e7-c5cdaa82097e",
+    "response_id": "chatcmpl-F0XLdA7ZtRTzfBq7vqAV11MvZSvtH",
+    "usage": {
+      "completion_tokens": 412,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 339,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 3532,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 2429,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 3944
+    }
+  },
+  "received_at": "2026-12-29T19:56:07+00:00",
+  "result": {
+    "findings": [
+      {
+        "location": "HTML table, disbursements row labeled “Miscellaneous”",
+        "severity": "minor",
+        "source_quote": "Miscellaneous",
+        "suggested_fix": "Mengineyo",
+        "translation_quote": "Miscellaneous"
+      }
+    ],
+    "findings_complete": true,
+    "passed": true,
+    "score": 98
+  }
+}

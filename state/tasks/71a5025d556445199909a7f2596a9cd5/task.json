@@ -5,7 +5,6 @@
   "autonomous_recovery": false,
   "base_html_sha256": null,
   "base_metadata_sha256": null,
-  "batch": "cc85330c4f0b4bc3ab6bf288e0ffea4f",
   "campaign": "auto-7b6003d0ed86329482c50ebb2647951fb6a770eaa0f8e522466c5afc2e0a1b2e",
   "created_at": "2026-12-04T12:24:36+00:00",
   "events": [
@@ -28,10 +27,38 @@
         },
         "total_tokens": 6215
       }
+    },
+    {
+      "model": "gpt-6-luna",
+      "stage": "review1",
+      "usage": {
+        "completion_tokens": 895,
+        "completion_tokens_details": {
+          "accepted_prediction_tokens": 0,
+          "audio_tokens": 0,
+          "reasoning_tokens": 728,
+          "rejected_prediction_tokens": 0
+        },
+        "prompt_tokens": 6569,
+        "prompt_tokens_details": {
+          "audio_tokens": 0,
+          "cache_write_tokens": 5466,
+          "cached_tokens": 1100
+        },
+        "total_tokens": 7464
+      }
     }
   ],
   "failure_kind": "structured_response",
-  "findings": [],
+  "findings": [
+    {
+      "location": "रोमियों 5:12-21 का उद्धरण; बाद में पद 19 पर टिप्पणी",
+      "severity": "major",
+      "source_quote": "“by the obedience of one shall many be made righteous.”",
+      "suggested_fix": "दोनों जगह “बहुत लोग धर्मी बनाए जाएँगे” करें, ताकि ‘बनाए जाने’ का अर्थ बना रहे और इसे केवल धर्मी घोषित किए जाने के रूप में न पढ़ा जाए।",
+      "translation_quote": "“वैसे ही एक की आज्ञाकारिता से बहुत लोग धर्मी ठहरेंगे”; बाद में: “बहुत लोग धर्मी ठहरेंगे।”"
+    }
+  ],
   "id": "71a5025d556445199909a7f2596a9cd5",
   "issue_id": "5ba8507d-53a4-5863-9900-c3f62898ad44",
   "language": "hin",
@@ -120,11 +147,13 @@
     }
   },
   "protected": false,
+  "quality_score": 93,
   "rejection_reason": "Audit the full candidate against the authoritative English and substantiate each finding",
   "review_attempts": 1,
   "review_model": "gpt-6-luna",
+  "review_model_actual": "gpt-6-luna",
   "source_snapshot": "state/sources/791619ecee0ec9cf389322f5989ab5ac0958f4177d1b25579e547e9f67eecdb4.json",
-  "stage": "review1",
+  "stage": "correct",
   "stage_budget": {
     "initial_stage": "translate",
     "max_candidate_bytes": 120000,
@@ -138,7 +167,7 @@
     "total_reserved_usd": 0.088515,
     "version": 1
   },
-  "status": "in_batch",
+  "status": "queued",
   "translation_attempts": 1,
   "translation_key": "c7b545fcc54609c400a937134e5ebd205abf6280713ab5c95eee2b13f6ba07d4",
   "translation_model_actual": "gpt-6-luna"

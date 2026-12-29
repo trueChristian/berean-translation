@@ -1,0 +1,14 @@
+{
+  "findings": [
+    {
+      "location": "Parágrafo que começa “Depois de quatro anos...”",
+      "severity": "minor",
+      "source_quote": "“...landed us 30 minutes down the road at the Christian Aid Ministries base, serving as director.”",
+      "suggested_fix": "“...nos levou a uma base da Christian Aid Ministries, a 30 minutos estrada abaixo, onde passei a servir como diretor.”",
+      "translation_quote": "“...nos levou a uma base da Christian Aid Ministries, a 30 minutos estrada abaixo, onde serviríamos como diretor.”"
+    }
+  ],
+  "outcome": "quality_pass",
+  "reason": null,
+  "stage": "review1"
+}

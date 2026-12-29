@@ -1,0 +1,45 @@
+{
+  "provenance": {
+    "model": "gpt-6-luna",
+    "request_id": "7d9e7db3-5220-4c1f-8f53-87b3592d13b9",
+    "response_id": "chatcmpl-F0XLdZ04W8VeUtJCe8s8q7nHgWjHC",
+    "usage": {
+      "completion_tokens": 932,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 707,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 6855,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 5752,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 7787
+    }
+  },
+  "received_at": "2026-12-29T19:56:13+00:00",
+  "result": {
+    "findings": [
+      {
+        "location": "첫 번째 문단",
+        "severity": "minor",
+        "source_quote": "“The Blessing Corner” title, I sensed a witness that this is where our testimony of God’s faithfulness belonged.",
+        "suggested_fix": "“축복의 자리”라는 제목을 읽었을 때, 하나님의 신실하심에 대한 우리의 간증을 전할 곳이 바로 여기라는 마음의 확신이 들었습니다.",
+        "translation_quote": "“축복의 자리”라는 제목을 읽었을 때, 이곳이 하나님의 신실하심에 대한 우리의 간증이 있어야 할 자리라는 증거를 마음속에 느꼈습니다."
+      },
+      {
+        "location": "재커리의 회복을 설명하는 문단",
+        "severity": "minor",
+        "source_quote": "He walks pretty well.",
+        "suggested_fix": "그는 꽤 잘 걷습니다.",
+        "translation_quote": "걷는 모습은 꽤 좋습니다."
+      }
+    ],
+    "findings_complete": true,
+    "passed": true,
+    "score": 97
+  }
+}

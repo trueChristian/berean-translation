@@ -1,0 +1,38 @@
+{
+  "provenance": {
+    "model": "gpt-6-luna",
+    "request_id": "8819c319-f853-411d-af59-fc0a3ff97904",
+    "response_id": "chatcmpl-F0XLdPzOHoyfRBeQFrbL0Vma48wUA",
+    "usage": {
+      "completion_tokens": 955,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 827,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 6006,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 4903,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 6961
+    }
+  },
+  "received_at": "2026-12-29T19:56:18+00:00",
+  "result": {
+    "findings": [
+      {
+        "location": "पहला अनुच्छेद",
+        "severity": "minor",
+        "source_quote": "Saul, backslidden and forsaken of God",
+        "suggested_fix": "शाऊल, जो परमेश्वर से विमुख हो गया था और जिसने उसे त्याग दिया था, अपना सारा साहस और शक्ति खो चुका था।",
+        "translation_quote": "शाऊल, जो पीछे हट गया था और परमेश्वर द्वारा त्याग दिया गया था"
+      }
+    ],
+    "findings_complete": true,
+    "passed": true,
+    "score": 97
+  }
+}

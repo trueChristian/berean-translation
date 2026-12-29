@@ -1,0 +1,32 @@
+{
+  "received_at": "2026-12-29T19:56:02+00:00",
+  "response": {
+    "content": "{\"findings\":[{\"location\":\"HTML, paragraph beginning « Dieu nous avait confié… »\",\"severity\":\"minor\",\"source_quote\":\"Nothing is unordinary.\",\"suggested_fix\":\"Rien n’est ordinaire.\",\"translation_quote\":\"Rien n’a rien d’ordinaire.\"}],\"findings_complete\":true,\"passed\":true,\"score\":98}",
+    "content_bytes": 292,
+    "content_evidence_truncated": false,
+    "content_sha256": "eb356ea008e9e3e129d3c1d42b34c46d73de358fcd5df33d4b8a105a6a59e225",
+    "finish_reason": "stop",
+    "model": "gpt-6-luna",
+    "outcome": "structured_response",
+    "provider_failure": null,
+    "usage": {
+      "completion_tokens": 817,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 726,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 7064,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 7061,
+        "cached_tokens": 0
+      },
+      "total_tokens": 7881
+    }
+  },
+  "review_attempts": 1,
+  "stage": "review1",
+  "translation_attempts": 1
+}

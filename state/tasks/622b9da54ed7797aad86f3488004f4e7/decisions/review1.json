@@ -1,0 +1,21 @@
+{
+  "findings": [
+    {
+      "location": "HTML paragraph 3, Dr. Waldron quotation",
+      "severity": "major",
+      "source_quote": "“We are fearfully and wonderfully made,” writes Dr. Waldron",
+      "suggested_fix": "ہم نہایت ہیبت انگیز اور حیرت انگیز طور پر بنائے گئے ہیں، لیکن کبھی کبھی...",
+      "translation_quote": "”ہمیں خوفناک طور پر عجیب اور حیرت انگیز طور پر بنایا گیا ہے، لیکن کبھی کبھی"
+    },
+    {
+      "location": "HTML paragraph 7, Luke 21:28 quotation",
+      "severity": "minor",
+      "source_quote": "“And when these things begin to come to pass, then look up, and lift up your heads”",
+      "suggested_fix": "”اور جب یہ باتیں ہونے لگیں تو نگاہ اٹھاؤ اور اپنے سر بلند کرو، کیونکہ تمہاری مخلصی نزدیک ہے۔“",
+      "translation_quote": "”اور جب یہ باتیں ہونے لگیں تو سیدھے کھڑے ہو کر اپنے سر اٹھاؤ، کیونکہ تمہاری مخلصی نزدیک ہے۔“"
+    }
+  ],
+  "outcome": "quality_rejection",
+  "reason": null,
+  "stage": "review1"
+}

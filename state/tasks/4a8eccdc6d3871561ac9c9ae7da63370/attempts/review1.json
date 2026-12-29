@@ -1,0 +1,32 @@
+{
+  "received_at": "2026-12-29T19:56:04+00:00",
+  "response": {
+    "content": "{\"findings\":[{\"location\":\"Paragraph beginning «Ah, sono alcuni…»\",\"severity\":\"major\",\"source_quote\":\"“some of those crazies who believe in holy living”\",\"suggested_fix\":\"Replace «credono nella santità della vita» with «credono nel vivere nella santità» or «credono in una vita santa».\",\"translation_quote\":\"«sono alcuni di quei pazzi che credono nella santità della vita»\"},{\"location\":\"Paragraph beginning «Da qualche parte…»\",\"severity\":\"minor\",\"source_quote\":\"“betwixt Israel and Shinar”\",\"suggested_fix\":\"Use the conventional Italian form of the biblical place name: «tra Israele e Sennaar».\",\"translation_quote\":\"«tra Israele e Shinar»\"}],\"findings_complete\":true,\"passed\":false,\"score\":91}",
+    "content_bytes": 726,
+    "content_evidence_truncated": false,
+    "content_sha256": "be9d6130f9eb92189dff6d004c548ba49eaecd432cf89b24b62dcfa79739bab7",
+    "finish_reason": "stop",
+    "model": "gpt-6-luna",
+    "outcome": "structured_response",
+    "provider_failure": null,
+    "usage": {
+      "completion_tokens": 670,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 487,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 5221,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 4118,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 5891
+    }
+  },
+  "review_attempts": 1,
+  "stage": "review1",
+  "translation_attempts": 1
+}

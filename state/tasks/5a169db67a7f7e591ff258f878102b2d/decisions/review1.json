@@ -1,0 +1,14 @@
+{
+  "findings": [
+    {
+      "location": "Poem, line beginning “No dirty windows…”",
+      "severity": "minor",
+      "source_quote": "“No dirty windows that tilt in for ease,”",
+      "suggested_fix": "„Keine Fenster, die sich zum bequemen Putzen kippen lassen,“",
+      "translation_quote": "„Keine schmutzigen Fenster, die sich zum bequemen Putzen kippen lassen,“"
+    }
+  ],
+  "outcome": "quality_pass",
+  "reason": null,
+  "stage": "review1"
+}

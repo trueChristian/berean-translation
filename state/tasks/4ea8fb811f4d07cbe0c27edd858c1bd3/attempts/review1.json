@@ -1,0 +1,32 @@
+{
+  "received_at": "2026-12-29T19:56:05+00:00",
+  "response": {
+    "content": "{\"findings\":[{\"location\":\"Poem, final line\",\"severity\":\"major\",\"source_quote\":\"So weep or sigh because I'm blind, / I cannot, nor I won't.\",\"suggested_fix\":\"Moet dus huil of sug omdat ek blind is; ek kan nie, en ek wil ook nie.\",\"translation_quote\":\"Moet dus nie huil of sug omdat ek blind is nie, / ek kan nie, en ek wil ook nie.\"},{\"location\":\"Figure caption, credit label before Phoebe P. Knapp, 1873\",\"severity\":\"major\",\"source_quote\":\"Lyrics: Phoebe P. Knapp, 1873\",\"suggested_fix\":\"Woorde:<br>\\\\n    Phoebe P. Knapp, 1873\",\"translation_quote\":\"Musiek:<br>\\\\n    Phoebe P. Knapp, 1873\"}],\"findings_complete\":true,\"passed\":false,\"score\":91}",
+    "content_bytes": 644,
+    "content_evidence_truncated": false,
+    "content_sha256": "6697d5c4c1fac080376007e6965fc830759b13493054acb3cc17c637b71ecd22",
+    "finish_reason": "stop",
+    "model": "gpt-6-luna",
+    "outcome": "structured_response",
+    "provider_failure": null,
+    "usage": {
+      "completion_tokens": 749,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 541,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 4889,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 3786,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 5638
+    }
+  },
+  "review_attempts": 1,
+  "stage": "review1",
+  "translation_attempts": 1
+}

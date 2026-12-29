@@ -1,0 +1,38 @@
+{
+  "provenance": {
+    "model": "gpt-6-luna",
+    "request_id": "b31ac09f-0920-4a17-9160-da3e96c96bd1",
+    "response_id": "chatcmpl-F0XLodr7AivIQtyVtGLZowzhDuAZ4",
+    "usage": {
+      "completion_tokens": 1017,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 926,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 15147,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 14044,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 16164
+    }
+  },
+  "received_at": "2026-12-29T19:56:29+00:00",
+  "result": {
+    "findings": [
+      {
+        "location": "First image alt text",
+        "severity": "minor",
+        "source_quote": "The Costanza family outdoors.",
+        "suggested_fix": "کوسٹانزا خاندان کھلی فضا میں۔",
+        "translation_quote": "کوسٹانزا خاندان باہر کھڑا ہے۔"
+      }
+    ],
+    "findings_complete": true,
+    "passed": true,
+    "score": 99
+  }
+}

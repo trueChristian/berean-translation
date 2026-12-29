@@ -1,0 +1,45 @@
+{
+  "provenance": {
+    "model": "gpt-6-luna",
+    "request_id": "15522051-37f0-4918-9b8d-4c12bd03f29d",
+    "response_id": "chatcmpl-F0XLmtL3uBdMWTspew9RhyD4QlSvW",
+    "usage": {
+      "completion_tokens": 940,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 670,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 7750,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 6647,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 8690
+    }
+  },
+  "received_at": "2026-12-29T19:56:29+00:00",
+  "result": {
+    "findings": [
+      {
+        "location": "HTML, paragraph beginning «Материнские наставления…»",
+        "severity": "minor",
+        "source_quote": "“a long and happy marriage to a godly soldier in the Salvation Army”",
+        "suggested_fix": "Заменить «с благочестивой служительницей Армии спасения» на «с благочестивой солдаткой Армии спасения», чтобы сохранить конкретное обозначение члена Армии спасения.",
+        "translation_quote": "«долгий и счастливый брак с благочестивой служительницей Армии спасения»"
+      },
+      {
+        "location": "HTML, заключительный абзац",
+        "severity": "minor",
+        "source_quote": "“let it be to the praise of the glory of God’s kingdom”",
+        "suggested_fix": "Для более естественного русского выражения заменить «И пусть цель будет в том, чтобы прославлялась слава Царства Божьего» на «И пусть всё это служит прославлению Царства Божьего».",
+        "translation_quote": "«И пусть цель будет в том, чтобы прославлялась слава Царства Божьего»"
+      }
+    ],
+    "findings_complete": true,
+    "passed": true,
+    "score": 98
+  }
+}

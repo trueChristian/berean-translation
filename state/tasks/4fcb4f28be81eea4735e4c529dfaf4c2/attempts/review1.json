@@ -1,0 +1,32 @@
+{
+  "received_at": "2026-12-29T19:56:06+00:00",
+  "response": {
+    "content": "{\"findings\":[{\"location\":\"Первый абзац, ссылка на Исайю 44:3–4\",\"severity\":\"minor\",\"source_quote\":\"In Isaiah 44:3-4\",\"suggested_fix\":\"В Исайи 44:3–4\",\"translation_quote\":\"В Исайи 44:3–4\"},{\"location\":\"Цитата из Исайи 44:3–4, первая строка\",\"severity\":\"minor\",\"source_quote\":\"I will pour water upon him that is thirsty\",\"suggested_fix\":\"Я изолью воду на жаждущего\",\"translation_quote\":\"Я изолью воду на жаждущее\"}],\"findings_complete\":true,\"passed\":true,\"score\":97}",
+    "content_bytes": 576,
+    "content_evidence_truncated": false,
+    "content_sha256": "54c5b8828328b4ab8be370b5a9ee853a1f72da02b0a7ab5e2700f1613c3515f3",
+    "finish_reason": "stop",
+    "model": "gpt-6-luna",
+    "outcome": "structured_response",
+    "provider_failure": null,
+    "usage": {
+      "completion_tokens": 976,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 806,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 8313,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 7210,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 9289
+    }
+  },
+  "review_attempts": 1,
+  "stage": "review1",
+  "translation_attempts": 1
+}

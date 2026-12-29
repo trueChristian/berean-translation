@@ -1,0 +1,14 @@
+{
+  "findings": [
+    {
+      "location": "第一节第四行",
+      "severity": "minor",
+      "source_quote": "Lower, dim, gigantic, in the night.",
+      "suggested_fix": "在夜色中低矮、幽暗而庞大。",
+      "translation_quote": "在夜色中低沉、幽暗、庞大。"
+    }
+  ],
+  "outcome": "quality_pass",
+  "reason": null,
+  "stage": "review1"
+}

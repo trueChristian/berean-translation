@@ -1,0 +1,21 @@
+{
+  "findings": [
+    {
+      "location": "Article body, paragraph before “The Blessing of Faithfulness”",
+      "severity": "minor",
+      "source_quote": "“He that is faithful in the unseen things will be given bigger things to do in the future.”",
+      "suggested_fix": "«Тому, кто верен в незаметном, в будущем будут доверены более важные задачи.»",
+      "translation_quote": "«Тому, кто верен в малом и незаметном, в будущем будут доверены более важные задачи.»"
+    },
+    {
+      "location": "“Harmony in the Family” paragraph",
+      "severity": "minor",
+      "source_quote": "“Everyone will agree that this is a terrible way to have family worship.”",
+      "suggested_fix": "«Все согласятся, что так проводить семейное богослужение ужасно.»",
+      "translation_quote": "«Все согласятся, что это неподходящий способ проводить семейное богослужение.»"
+    }
+  ],
+  "outcome": "quality_pass",
+  "reason": null,
+  "stage": "review1"
+}

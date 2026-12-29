@@ -1,0 +1,45 @@
+{
+  "provenance": {
+    "model": "gpt-6-luna",
+    "request_id": "b3c8c73b-4b8b-4ace-8d67-27b9a65be916",
+    "response_id": "chatcmpl-F0XLd5WGF9SA4cWJQ0YnkFt2cpj6w",
+    "usage": {
+      "completion_tokens": 736,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 479,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 8155,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 7052,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 8891
+    }
+  },
+  "received_at": "2026-12-29T19:56:19+00:00",
+  "result": {
+    "findings": [
+      {
+        "location": "Paragraph beginning “Supaya Aku dapat diam di tengah-tengah mereka”—quotation of Revelation 21:3",
+        "severity": "major",
+        "source_quote": "“And I heard a loud voice from heaven saying”",
+        "suggested_fix": "Change “suara nyaring dari takhta itu berkata” to “suara nyaring dari surga berkata” to preserve where the voice is heard from.",
+        "translation_quote": "“Dan aku mendengar suara nyaring dari takhta itu berkata”"
+      },
+      {
+        "location": "Paragraph beginning “Jika kita kekurangan kenyataan penting...” — quotation of 1 Corinthians 15:34",
+        "severity": "major",
+        "source_quote": "“awake to righteousness, and sin not”",
+        "suggested_fix": "Replace “bangunlah dari tidur dan hiduplah dalam kebenaran, dan jangan berbuat dosa” with “sadarlah akan kebenaran dan jangan berbuat dosa” or another rendering that does not add waking from sleep or change the exhortation to live in righteousness.",
+        "translation_quote": "“bangunlah dari tidur dan hiduplah dalam kebenaran, dan jangan berbuat dosa”"
+      }
+    ],
+    "findings_complete": true,
+    "passed": false,
+    "score": 91
+  }
+}

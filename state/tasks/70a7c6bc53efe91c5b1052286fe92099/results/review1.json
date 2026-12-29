@@ -1,0 +1,38 @@
+{
+  "provenance": {
+    "model": "gpt-6-luna",
+    "request_id": "50f1ed0a-d5f3-44d5-8017-64d0be669172",
+    "response_id": "chatcmpl-F0XLkjLodJjG4wibleay08CfDUcLX",
+    "usage": {
+      "completion_tokens": 563,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 453,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 10053,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 8950,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 10616
+    }
+  },
+  "received_at": "2026-12-29T19:56:24+00:00",
+  "result": {
+    "findings": [
+      {
+        "location": "Opening Scripture quotation",
+        "severity": "minor",
+        "source_quote": "“All thy works shall praise thee, O Lord”",
+        "suggested_fix": "Ändra till ”Alla dina verk ska lovprisa dig, Herre” för att återge ”praise” snarare än ”thank”.",
+        "translation_quote": "”Alla dina verk ska tacka dig, Herre”"
+      }
+    ],
+    "findings_complete": true,
+    "passed": true,
+    "score": 98
+  }
+}

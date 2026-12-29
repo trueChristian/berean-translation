@@ -1,0 +1,21 @@
+{
+  "findings": [
+    {
+      "location": "Paragraph beginning “The Greek word in the Bible for sorcery”",
+      "severity": "minor",
+      "source_quote": "“(where we get our word pharmacy)”",
+      "suggested_fix": "Replace the parenthetical with “(שממנה נגזרה המילה האנגלית pharmacy)” to preserve that the source refers to the English word.",
+      "translation_quote": "“(שממנה נגזרה המילה שלנו ״פרמקיה״)”"
+    },
+    {
+      "location": "Metadata: section",
+      "severity": "minor",
+      "source_quote": "“FEATURED ARTICLE”",
+      "suggested_fix": "Use “מאמר נבחר” to convey that this is a featured article, rather than a recommended one.",
+      "translation_quote": "“מאמר מומלץ”"
+    }
+  ],
+  "outcome": "quality_pass",
+  "reason": null,
+  "stage": "review1"
+}

@@ -1,0 +1,45 @@
+{
+  "provenance": {
+    "model": "gpt-6-luna",
+    "request_id": "97bd8598-b47d-462b-a1bd-27ec01fb186d",
+    "response_id": "chatcmpl-F0XLdxpQ8zz1lnGPdVRqo0M4U58tf",
+    "usage": {
+      "completion_tokens": 1052,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 635,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 6309,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 5206,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 7361
+    }
+  },
+  "received_at": "2026-12-29T19:56:23+00:00",
+  "result": {
+    "findings": [
+      {
+        "location": "首段，引述以弗所书 4:21–24",
+        "severity": "major",
+        "source_quote": "“As the truth is in Jesus: that ye put off concerning the former conversation the old man, which is corrupt according to the deceitful lusts; and be renewed in the spirit of your mind; and that ye put on the new man, which after God is created in righteousness and true holiness.”",
+        "suggested_fix": "将引文改为忠实表达原文，例如：“在耶稣里的真理是：你们要脱去从前行为上的旧人；这旧人因迷惑人的私欲而败坏；要在你们心志的灵里更新，并穿上新人；这新人是照着上帝所造的，有公义和真正的圣洁。”",
+        "translation_quote": "“你们既听过他的道，领了他的教，学了他的真理，就要脱去从前行为上的旧人；这旧人是因私欲的迷惑渐渐败坏的；又要将你们的心志改换一新，并且穿上新人；这新人是照着上帝的形像造的，有公义和真正的圣洁。”"
+      },
+      {
+        "location": "首段，关于重价买来的引文",
+        "severity": "major",
+        "source_quote": "“For ye are bought with a price, therefore glorify, and carry about within you, God in your hearts.”",
+        "suggested_fix": "改为忠实表达原文的祈使句，例如：“你们是重价买来的，所以要荣耀上帝，并在你们心里怀着上帝。”",
+        "translation_quote": "“因为你们是重价买来的，所以要在你们心里荣耀上帝，并让上帝住在你们里面。”"
+      }
+    ],
+    "findings_complete": true,
+    "passed": false,
+    "score": 91
+  }
+}

@@ -1,0 +1,21 @@
+{
+  "findings": [
+    {
+      "location": "Dernière section, dernier paragraphe",
+      "severity": "minor",
+      "source_quote": "« it was formed by natural methods starting 300 million years ago »",
+      "suggested_fix": "Remplacer « il s’est formé naturellement à partir d’il y a 300 millions d’années » par « il s’est formé naturellement à partir d’un processus amorcé il y a 300 millions d’années ».",
+      "translation_quote": "« il s’est formé naturellement à partir d’il y a 300 millions d’années »"
+    },
+    {
+      "location": "Dernière section, paragraphe sur le poète",
+      "severity": "minor",
+      "source_quote": "« And that has made all the difference. »",
+      "suggested_fix": "Remplacer « Et cela a tout changé » par « Et cela a fait toute la différence ».",
+      "translation_quote": "« Et cela a tout changé. »"
+    }
+  ],
+  "outcome": "complete",
+  "reason": null,
+  "stage": "terminal"
+}

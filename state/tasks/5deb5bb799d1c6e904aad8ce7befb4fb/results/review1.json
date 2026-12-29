@@ -1,0 +1,45 @@
+{
+  "provenance": {
+    "model": "gpt-6-luna",
+    "request_id": "ad9a319f-87e6-4db1-85b0-a0608adc2fac",
+    "response_id": "chatcmpl-F0XLdzPzffUvzg2L7PMwYxBYtpknE",
+    "usage": {
+      "completion_tokens": 875,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 617,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 3409,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 2306,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 4284
+    }
+  },
+  "received_at": "2026-12-29T19:56:14+00:00",
+  "result": {
+    "findings": [
+      {
+        "location": "HTML paragraph 4, Dr. Waldron quotation",
+        "severity": "major",
+        "source_quote": "“We are fearfully and wonderfully made,” writes Dr. Waldron",
+        "suggested_fix": "״נבראנו באופן מעורר יראה ומופלא״, כותב ד״ר ולדרון",
+        "translation_quote": "״נוצרנו ביראה ובהפליאוּת״, כותב ד״ר ולדרון"
+      },
+      {
+        "location": "HTML poem, lines 2–4",
+        "severity": "minor",
+        "source_quote": "“And our hearts, though stout and brave, / Still, like muffled drums, are beating / Funeral marches to the grave.”",
+        "suggested_fix": "ולבבותינו, איתנים ואמיצים ככל שיהיו, / עדיין, כתופים עמומים, פועמים / במצעדי אבל בדרכם אל הקבר.",
+        "translation_quote": "ולבנו, איתן ואמיץ ככל שיהיה, / עדיין פועם, כתוף עמום, / במקצב מסע הלוויה אל הקבר."
+      }
+    ],
+    "findings_complete": true,
+    "passed": false,
+    "score": 92
+  }
+}

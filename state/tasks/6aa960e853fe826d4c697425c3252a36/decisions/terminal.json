@@ -1,0 +1,21 @@
+{
+  "findings": [
+    {
+      "location": "पहली कविता, चौथी पंक्ति",
+      "severity": "minor",
+      "source_quote": "“Lower, dim, gigantic, in the night.”",
+      "suggested_fix": "“रात में नीचे झुकती, धुँधली, विशाल।”",
+      "translation_quote": "“रात में नीचे, धुँधली, विशाल।”"
+    },
+    {
+      "location": "तीसरी कविता, दूसरी और तीसरी पंक्तियाँ",
+      "severity": "minor",
+      "source_quote": "“A look ineffable of grace, / Of perfect, understanding love,”",
+      "suggested_fix": "“उनके चेहरे पर अनिर्वचनीय अनुग्रह और पूर्ण, समझदार प्रेम की झलक थी,”",
+      "translation_quote": "“अनिर्वचनीय अनुग्रह की एक झलक थी, / पूर्ण, समझने वाले प्रेम की,”"
+    }
+  ],
+  "outcome": "complete",
+  "reason": null,
+  "stage": "terminal"
+}

@@ -1,0 +1,21 @@
+{
+  "findings": [
+    {
+      "location": "Amy’s Perspective, paragraph beginning “Lembro-me muito bem”",
+      "severity": "minor",
+      "source_quote": "he was “undone” when he returned from the retreat",
+      "suggested_fix": "Corrigir para “arrasado”.",
+      "translation_quote": "ele ficou “arrassado” quando voltou do retiro"
+    },
+    {
+      "location": "Trabalho, sentence about asking the boss for a demotion",
+      "severity": "minor",
+      "source_quote": "I approached my boss about a “demotion”",
+      "suggested_fix": "Corrigir o gênero: “uma rebaixada de cargo” ou “um rebaixamento de cargo”.",
+      "translation_quote": "conversei com meu chefe sobre uma “rebaixamento” de cargo"
+    }
+  ],
+  "outcome": "complete",
+  "reason": null,
+  "stage": "terminal"
+}

@@ -1,0 +1,38 @@
+{
+  "provenance": {
+    "model": "gpt-6-luna",
+    "request_id": "67c31922-40a9-4ec7-b9e3-8c8fafca6caf",
+    "response_id": "chatcmpl-F0XLdCsUsDpqupD8CmGTczP6GyYfA",
+    "usage": {
+      "completion_tokens": 495,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 395,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 1929,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 826,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 2424
+    }
+  },
+  "received_at": "2026-12-29T19:56:26+00:00",
+  "result": {
+    "findings": [
+      {
+        "location": "HTML, stanza 1, line 4",
+        "severity": "minor",
+        "source_quote": "Lower, dim, gigantic, in the night.",
+        "suggested_fix": "Di bawah, remang, menjulang raksasa, dalam malam.",
+        "translation_quote": "Menurun, remang, menjulang raksasa, dalam malam."
+      }
+    ],
+    "findings_complete": true,
+    "passed": true,
+    "score": 98
+  }
+}

@@ -1,0 +1,32 @@
+{
+  "received_at": "2026-12-29T19:56:15+00:00",
+  "response": {
+    "content": "{\"findings\":[{\"location\":\"Абзац о приезде Зака Пунена\",\"severity\":\"major\",\"source_quote\":\"Brother Zac Poonen from India arrived from the States, where he had been preaching.\",\"suggested_fix\":\"Брат Зак Пунен из Индии приехал из США, где он проповедовал.\",\"translation_quote\":\"из США приехал брат Зак Пунен из Индии, где он проповедовал\"}],\"findings_complete\":true,\"passed\":false,\"score\":94}",
+    "content_bytes": 508,
+    "content_evidence_truncated": false,
+    "content_sha256": "1dedfca11cc0e8c764b447008714b33de87ac961dc57f8a72934c8102d03d6d4",
+    "finish_reason": "stop",
+    "model": "gpt-6-luna",
+    "outcome": "structured_response",
+    "provider_failure": null,
+    "usage": {
+      "completion_tokens": 597,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 479,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 5991,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 4888,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 6588
+    }
+  },
+  "review_attempts": 1,
+  "stage": "review1",
+  "translation_attempts": 1
+}

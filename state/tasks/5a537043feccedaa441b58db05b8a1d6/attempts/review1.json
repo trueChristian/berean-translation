@@ -1,0 +1,32 @@
+{
+  "received_at": "2026-12-29T19:56:12+00:00",
+  "response": {
+    "content": "{\"findings\":[{\"location\":\"title\",\"severity\":\"minor\",\"source_quote\":\"The Revival We Need\",\"suggested_fix\":\"Die herlewing wat ons nodig het\",\"translation_quote\":\"The Revival We Need\"}],\"findings_complete\":true,\"passed\":true,\"score\":98}",
+    "content_bytes": 233,
+    "content_evidence_truncated": false,
+    "content_sha256": "83a407002dd535bc5aa0036b835defa7a84a90240b5673b9477f94b6bd18dfda",
+    "finish_reason": "stop",
+    "model": "gpt-6-luna",
+    "outcome": "structured_response",
+    "provider_failure": null,
+    "usage": {
+      "completion_tokens": 892,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 818,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 5920,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 4817,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 6812
+    }
+  },
+  "review_attempts": 1,
+  "stage": "review1",
+  "translation_attempts": 1
+}

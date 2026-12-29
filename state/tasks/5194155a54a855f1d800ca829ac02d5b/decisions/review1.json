@@ -1,0 +1,28 @@
+{
+  "findings": [
+    {
+      "location": "Advice paragraph beginning “Und dulde keine Ungerechtigkeit…”",
+      "severity": "major",
+      "source_quote": "“And do not regard iniquity in your heart.”",
+      "suggested_fix": "Replace “Ungerechtigkeit” with “Sünde” or “Missetat” to convey the sense of cherishing sin in one’s heart.",
+      "translation_quote": "„Und dulde keine Ungerechtigkeit in deinem Herzen.“"
+    },
+    {
+      "location": "Sidebar “Das Geheimnis von George Muellers geistlichem Leben,” first list item",
+      "severity": "minor",
+      "source_quote": "“Died to George Mueller: to his tastes, to his opinions, to his preferences and to his will:”",
+      "suggested_fix": "Use an idiomatic formulation such as “George Mueller starb sich selbst ab: seinen Vorlieben, Meinungen, Präferenzen und seinem Willen:”.",
+      "translation_quote": "„Er starb George Mueller ab: seinen Vorlieben, seinen Meinungen, seinen Präferenzen und seinem Willen:“"
+    },
+    {
+      "location": "Sidebar “Das Geheimnis von George Muellers geistlichem Leben,” third list item",
+      "severity": "minor",
+      "source_quote": "“Died to the approval or blame, even of my brethren and friends:”",
+      "suggested_fix": "Render “approval or blame” as “Lob oder Tadel”, for example: “Er starb dem Lob oder Tadel ab, selbst dem seiner Brüder und Freunde:”.",
+      "translation_quote": "„Er starb der Zustimmung oder Schuldzuweisung ab, selbst der seiner Brüder und Freunde:“"
+    }
+  ],
+  "outcome": "quality_rejection",
+  "reason": null,
+  "stage": "review1"
+}

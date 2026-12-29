@@ -1,0 +1,14 @@
+{
+  "findings": [
+    {
+      "location": "Paragraph beginning «الصليب الذي يطلب منا يسوع أن نحمله ليس عقابًا على خطايانا»",
+      "severity": "major",
+      "source_quote": "Only the blood of the sinless Son of God could atone for our sin.",
+      "suggested_fix": "Replace «ابن الله البار» with «ابن الله الذي بلا خطية» to preserve the explicit claim that the Son of God was sinless.",
+      "translation_quote": "فدم ابن الله البار وحده يستطيع التكفير عن خطايانا."
+    }
+  ],
+  "outcome": "quality_rejection",
+  "reason": null,
+  "stage": "review1"
+}

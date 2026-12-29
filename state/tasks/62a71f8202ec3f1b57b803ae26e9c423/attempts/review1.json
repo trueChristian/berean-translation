@@ -1,0 +1,32 @@
+{
+  "received_at": "2026-12-29T19:56:17+00:00",
+  "response": {
+    "content": "{\"findings\":[{\"location\":\"Dernière section, dernier paragraphe\",\"severity\":\"minor\",\"source_quote\":\"« it was formed by natural methods starting 300 million years ago »\",\"suggested_fix\":\"Remplacer « il s’est formé naturellement à partir d’il y a 300 millions d’années » par « il s’est formé naturellement à partir d’un processus amorcé il y a 300 millions d’années ».\",\"translation_quote\":\"« il s’est formé naturellement à partir d’il y a 300 millions d’années »\"},{\"location\":\"Dernière section, paragraphe sur le poète\",\"severity\":\"minor\",\"source_quote\":\"« And that has made all the difference. »\",\"suggested_fix\":\"Remplacer « Et cela a tout changé » par « Et cela a fait toute la différence ».\",\"translation_quote\":\"« Et cela a tout changé. »\"}],\"findings_complete\":true,\"passed\":true,\"score\":98}",
+    "content_bytes": 846,
+    "content_evidence_truncated": false,
+    "content_sha256": "369ac231ebb2ddc0edfdad03b712fa71762640be2558e8737d82156b8797c7cd",
+    "finish_reason": "stop",
+    "model": "gpt-6-luna",
+    "outcome": "structured_response",
+    "provider_failure": null,
+    "usage": {
+      "completion_tokens": 855,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 639,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 8068,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 6965,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 8923
+    }
+  },
+  "review_attempts": 1,
+  "stage": "review1",
+  "translation_attempts": 1
+}

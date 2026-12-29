@@ -1,0 +1,32 @@
+{
+  "received_at": "2026-12-29T19:56:14+00:00",
+  "response": {
+    "content": "{\"findings\":[{\"location\":\"Paragraphe commençant par « Toute mère de jeunes enfants »\",\"severity\":\"minor\",\"source_quote\":\"Realistically, there are times when extra projects are happening...\",\"suggested_fix\":\"Remplacer « En toute réalité, il arrive que » par « En réalité, il arrive que » pour une tournure idiomatique en français.\",\"translation_quote\":\"En toute réalité, il arrive que des projets supplémentaires soient en cours\"}],\"findings_complete\":true,\"passed\":true,\"score\":99}",
+    "content_bytes": 497,
+    "content_evidence_truncated": false,
+    "content_sha256": "a4caaa367159faf068c2a63075b6b656c3be64988b442859e0f7eb2443a3fbd0",
+    "finish_reason": "stop",
+    "model": "gpt-6-luna",
+    "outcome": "structured_response",
+    "provider_failure": null,
+    "usage": {
+      "completion_tokens": 634,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 512,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 6882,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 5779,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 7516
+    }
+  },
+  "review_attempts": 1,
+  "stage": "review1",
+  "translation_attempts": 1
+}

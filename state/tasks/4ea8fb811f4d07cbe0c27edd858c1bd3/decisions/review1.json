@@ -1,0 +1,21 @@
+{
+  "findings": [
+    {
+      "location": "Poem, final line",
+      "severity": "major",
+      "source_quote": "So weep or sigh because I'm blind, / I cannot, nor I won't.",
+      "suggested_fix": "Moet dus huil of sug omdat ek blind is; ek kan nie, en ek wil ook nie.",
+      "translation_quote": "Moet dus nie huil of sug omdat ek blind is nie, / ek kan nie, en ek wil ook nie."
+    },
+    {
+      "location": "Figure caption, credit label before Phoebe P. Knapp, 1873",
+      "severity": "major",
+      "source_quote": "Lyrics: Phoebe P. Knapp, 1873",
+      "suggested_fix": "Woorde:<br>\\n    Phoebe P. Knapp, 1873",
+      "translation_quote": "Musiek:<br>\\n    Phoebe P. Knapp, 1873"
+    }
+  ],
+  "outcome": "quality_rejection",
+  "reason": null,
+  "stage": "review1"
+}

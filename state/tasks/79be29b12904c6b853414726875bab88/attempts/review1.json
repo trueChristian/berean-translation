@@ -1,0 +1,32 @@
+{
+  "received_at": "2026-12-29T19:56:30+00:00",
+  "response": {
+    "content": "{\"findings\":[{\"location\":\"HTML, poem, sentence 4\",\"severity\":\"minor\",\"source_quote\":\"They put upon God a scarlet robe of mockery.\",\"suggested_fix\":\"Заменить на: «Они надели на Бога алый плащ, чтобы посмеяться над Ним».\",\"translation_quote\":\"Они надели на Бога алый плащ насмешки.\"}],\"findings_complete\":true,\"passed\":true,\"score\":99}",
+    "content_bytes": 420,
+    "content_evidence_truncated": false,
+    "content_sha256": "2ba234928186d385f4b173fc4d54db7a6b09e822c35d512d0d51a63f84da0a48",
+    "finish_reason": "stop",
+    "model": "gpt-6-luna",
+    "outcome": "structured_response",
+    "provider_failure": null,
+    "usage": {
+      "completion_tokens": 562,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 450,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 1992,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 889,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 2554
+    }
+  },
+  "review_attempts": 1,
+  "stage": "review1",
+  "translation_attempts": 1
+}

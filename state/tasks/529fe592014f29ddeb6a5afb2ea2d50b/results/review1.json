@@ -1,0 +1,45 @@
+{
+  "provenance": {
+    "model": "gpt-6-luna",
+    "request_id": "7adddec7-44a8-4c76-9301-cdf04df0abdd",
+    "response_id": "chatcmpl-F0XLd6Seqdo0TkZW1b3RN4tECQ1I7",
+    "usage": {
+      "completion_tokens": 756,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 537,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 4433,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 3330,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 5189
+    }
+  },
+  "received_at": "2026-12-29T19:56:08+00:00",
+  "result": {
+    "findings": [
+      {
+        "location": "Article body, paragraph before “The Blessing of Faithfulness”",
+        "severity": "minor",
+        "source_quote": "“He that is faithful in the unseen things will be given bigger things to do in the future.”",
+        "suggested_fix": "«Тому, кто верен в незаметном, в будущем будут доверены более важные задачи.»",
+        "translation_quote": "«Тому, кто верен в малом и незаметном, в будущем будут доверены более важные задачи.»"
+      },
+      {
+        "location": "“Harmony in the Family” paragraph",
+        "severity": "minor",
+        "source_quote": "“Everyone will agree that this is a terrible way to have family worship.”",
+        "suggested_fix": "«Все согласятся, что так проводить семейное богослужение ужасно.»",
+        "translation_quote": "«Все согласятся, что это неподходящий способ проводить семейное богослужение.»"
+      }
+    ],
+    "findings_complete": true,
+    "passed": true,
+    "score": 98
+  }
+}

@@ -1,0 +1,21 @@
+{
+  "findings": [
+    {
+      "location": "Seção “O solo vivo chamado graça”, parágrafo sobre a pergunta de Jesus",
+      "severity": "major",
+      "source_quote": "“What thank have ye?” ... translated “thank” in the above verses.",
+      "suggested_fix": "Substitua “Que recompensa tendes?” por “Que agradecimento tendes?” e, na frase seguinte, substitua “recompensa” por “agradecimento”, preservando a ligação com a explicação sobre charis (graça).",
+      "translation_quote": "“Que recompensa tendes?” ... traduzida como “recompensa” nos versículos acima."
+    },
+    {
+      "location": "Citação de 2 Timóteo 2:19",
+      "severity": "major",
+      "source_quote": "“Let every one that nameth the name of Christ depart from iniquity.”",
+      "suggested_fix": "Altere “nome do Senhor” para “nome de Cristo” para conservar a referência impressa na citação.",
+      "translation_quote": "“Afaste-se da injustiça todo aquele que professa o nome do Senhor.”"
+    }
+  ],
+  "outcome": "quality_rejection",
+  "reason": null,
+  "stage": "review1"
+}

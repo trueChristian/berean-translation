@@ -1,0 +1,21 @@
+{
+  "findings": [
+    {
+      "location": "اقتباس، دیباچے کا پیراگراف",
+      "severity": "major",
+      "source_quote": "“secret” has always been preserved by an apostolic succession of those who have walked and talked with God.",
+      "suggested_fix": "لیکن یہ «راز» ہمیشہ اُن رسولی جانشینوں کے تسلسل کے ذریعے محفوظ رہا ہے جنہوں نے خدا کے ساتھ چلتے اور باتیں کرتے ہوئے زندگی گزاری۔",
+      "translation_quote": "لیکن یہ «راز» ہمیشہ اُن لوگوں کے تسلسل کے ذریعے محفوظ رہا ہے جنہوں نے خدا کے ساتھ چلتے اور باتیں کرتے ہوئے زندگی گزاری۔"
+    },
+    {
+      "location": "اقتباس، ایمان سے متعلق باب کا تیسرا پیراگراف",
+      "severity": "major",
+      "source_quote": "Just as well might I join in with the laments of a drunkard, and unite with him in prayer for grace to endure the discipline of his fatal appetite, as to give way for one instant to the weak complaints of these enslaved souls, and try to console them under their slavery.",
+      "suggested_fix": "جس طرح کسی شرابی کے ماتم میں شریک ہو کر اُس کے ساتھ اس کی مہلک خواہش کی تربیت برداشت کرنے کے لیے فضل کی دعا کرنا سراسر بے جا ہوگا، اسی طرح ان غلام بنائے گئے لوگوں کی کمزور شکایتوں کے آگے ایک لمحے کے لیے بھی جھکنا اور اُن کی غلامی میں اُنہیں تسلی دینے کی کوشش کرنا بھی بے جا ہوگا۔",
+      "translation_quote": "میں کسی شرابی کے ماتم میں شریک ہو کر اُس کے ساتھ اس مہلک خواہش کی تربیت برداشت کرنے کے لیے فضل کی دعا کر سکتی ہوں؛ مگر ان غلام بنائے گئے لوگوں کی کمزور شکایتوں کے آگے ایک لمحے کے لیے بھی جھکنا اور اُن کی غلامی میں اُنہیں تسلی دینے کی کوشش کرنا اتنا ہی غلط ہوگا۔"
+    }
+  ],
+  "outcome": "quality_rejection",
+  "reason": null,
+  "stage": "review1"
+}

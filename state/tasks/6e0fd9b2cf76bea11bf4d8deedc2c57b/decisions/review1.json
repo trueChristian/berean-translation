@@ -1,0 +1,21 @@
+{
+  "findings": [
+    {
+      "location": "Paragraph 4",
+      "severity": "major",
+      "source_quote": "born on March 24, 1820, in southeast Putnam County, New York City",
+      "suggested_fix": "Preserve the source’s stated location, for example: „geboren am 24. März 1820 im Südosten des Putnam County in New York City“.",
+      "translation_quote": "geboren am 24. März 1820 im Südosten des Putnam County im Bundesstaat New York"
+    },
+    {
+      "location": "Figure caption",
+      "severity": "major",
+      "source_quote": "Lyrics:<br>\n    Phoebe P. Knapp, 1873",
+      "suggested_fix": "Translate the printed label faithfully as „Liedtexte:“ rather than changing it to „Musik:“.",
+      "translation_quote": "Musik:<br>\n    Phoebe P. Knapp, 1873"
+    }
+  ],
+  "outcome": "quality_rejection",
+  "reason": null,
+  "stage": "review1"
+}

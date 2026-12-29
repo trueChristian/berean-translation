@@ -1,0 +1,14 @@
+{
+  "findings": [
+    {
+      "location": "HTML, paragraph 5, Jerry’s barn chores",
+      "severity": "minor",
+      "source_quote": "“go to the barn, clean staffs, feed animals”",
+      "suggested_fix": "Ändra till ”gå till ladugården, städa stallarna, mata djuren” om källans ”staffs” är ett tryckfel för ”stalls”; ”redskap” saknar stöd i källtexten.",
+      "translation_quote": "“gå till ladugården, städa redskap, mata djuren”"
+    }
+  ],
+  "outcome": "quality_pass",
+  "reason": null,
+  "stage": "review1"
+}

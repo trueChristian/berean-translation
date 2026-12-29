@@ -1,0 +1,38 @@
+{
+  "provenance": {
+    "model": "gpt-6-luna",
+    "request_id": "6fa2f10e-0f63-45d5-87a5-069e07b9895e",
+    "response_id": "chatcmpl-F0XLdFS4oDKIrh2vFhzgOr4QOiDtK",
+    "usage": {
+      "completion_tokens": 1044,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 916,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 11599,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 10496,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 12643
+    }
+  },
+  "received_at": "2026-12-29T19:56:21+00:00",
+  "result": {
+    "findings": [
+      {
+        "location": "Paragraph 6",
+        "severity": "minor",
+        "source_quote": "the “no strings—honest weight” invention",
+        "suggested_fix": "Replace «بے دھاگا» with «بلا شرط» to convey “no strings” idiomatically; for example: «’بلا شرط—درست وزن‘ کا آلہ»",
+        "translation_quote": "’بے دھاگا—درست وزن‘ کا آلہ"
+      }
+    ],
+    "findings_complete": true,
+    "passed": true,
+    "score": 98
+  }
+}

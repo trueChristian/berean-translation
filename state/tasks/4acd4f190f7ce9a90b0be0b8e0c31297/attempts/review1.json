@@ -1,0 +1,32 @@
+{
+  "received_at": "2026-12-29T19:56:04+00:00",
+  "response": {
+    "content": "{\"findings\":[{\"location\":\"Title\",\"severity\":\"minor\",\"source_quote\":\"Whose God Is Their Belly?\",\"suggested_fix\":\"¿Quién tiene por dios su vientre?\",\"translation_quote\":\"¿Su dios es su vientre?\"},{\"location\":\"First paragraph, Philippians 3:18–19 quotation\",\"severity\":\"minor\",\"source_quote\":\"who mind earthly things\",\"suggested_fix\":\"que piensan en las cosas terrenales\",\"translation_quote\":\"que solo piensan en las cosas terrenales\"}],\"findings_complete\":true,\"passed\":true,\"score\":97}",
+    "content_bytes": 489,
+    "content_evidence_truncated": false,
+    "content_sha256": "fdcc17cfc6f1aad2a5a486b97e8a2fa80dc493b2f2edda378aa36b10f1021557",
+    "finish_reason": "stop",
+    "model": "gpt-6-luna",
+    "outcome": "structured_response",
+    "provider_failure": null,
+    "usage": {
+      "completion_tokens": 963,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 824,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 10358,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 9255,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 11321
+    }
+  },
+  "review_attempts": 1,
+  "stage": "review1",
+  "translation_attempts": 1
+}

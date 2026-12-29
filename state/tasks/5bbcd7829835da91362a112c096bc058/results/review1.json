@@ -1,0 +1,38 @@
+{
+  "provenance": {
+    "model": "gpt-6-luna",
+    "request_id": "128ac843-303c-44f6-b881-de458c18b663",
+    "response_id": "chatcmpl-F0XLdlnwOU9aUXtGJeWqd873d1H1T",
+    "usage": {
+      "completion_tokens": 743,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 623,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 10805,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 9702,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 11548
+    }
+  },
+  "received_at": "2026-12-29T19:56:13+00:00",
+  "result": {
+    "findings": [
+      {
+        "location": "پہلی گواہی، کھیتی کے موسم والا پیراگراف",
+        "severity": "minor",
+        "source_quote": "“I raised 300 yam mounds”",
+        "suggested_fix": "“میں نے شکرقندی کے لیے 300 مٹی کے ٹیلے بنائے تھے”",
+        "translation_quote": "“میں نے شکر قندی کے 300 مounds بنائے تھے”"
+      }
+    ],
+    "findings_complete": true,
+    "passed": true,
+    "score": 99
+  }
+}

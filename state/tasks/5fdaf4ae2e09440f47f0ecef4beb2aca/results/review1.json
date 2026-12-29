@@ -1,0 +1,38 @@
+{
+  "provenance": {
+    "model": "gpt-6-luna",
+    "request_id": "418f1bbf-b166-4dc3-ad1c-4a223d2030fc",
+    "response_id": "chatcmpl-F0XLdjVxkdEBhct1mJ0km6gp2yVGY",
+    "usage": {
+      "completion_tokens": 693,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 562,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 7347,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 6244,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 8040
+    }
+  },
+  "received_at": "2026-12-29T19:56:16+00:00",
+  "result": {
+    "findings": [
+      {
+        "location": "«Salvado por medio de los metodistas», párrafo que comienza «Cuando Samuel tenía doce años»",
+        "severity": "minor",
+        "source_quote": "“that same mourner’s bench where he had watched so many others go”",
+        "suggested_fix": "«ese mismo banco de penitentes al que había visto acudir a tantos otros»",
+        "translation_quote": "«ese mismo banco de los afligidos al que había visto acudir a tantos otros»"
+      }
+    ],
+    "findings_complete": true,
+    "passed": true,
+    "score": 98
+  }
+}

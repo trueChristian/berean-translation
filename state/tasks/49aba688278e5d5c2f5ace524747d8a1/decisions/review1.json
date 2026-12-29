@@ -1,0 +1,21 @@
+{
+  "findings": [
+    {
+      "location": "Paragraph 4, collision description",
+      "severity": "major",
+      "source_quote": "She spun around and hit us again",
+      "suggested_fix": "Alizunguka na kutugonga tena",
+      "translation_quote": "Gari lake lilizunguka na kutugonga tena"
+    },
+    {
+      "location": "Paragraph 11, financial help",
+      "severity": "major",
+      "source_quote": "We are very suspicious that God himself contributed.",
+      "suggested_fix": "Tunashuku sana kwamba Mungu mwenyewe alichangia.",
+      "translation_quote": "Tuna mashaka makubwa kwamba Mungu mwenyewe alichangia."
+    }
+  ],
+  "outcome": "quality_rejection",
+  "reason": null,
+  "stage": "review1"
+}

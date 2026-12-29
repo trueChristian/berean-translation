@@ -1,0 +1,59 @@
+{
+  "provenance": {
+    "model": "gpt-6-luna",
+    "request_id": "7cef6782-d68b-492d-a9a2-695fb1feebcf",
+    "response_id": "chatcmpl-F0XLiMNg1qxEVhLNZSICSzhsVrHNB",
+    "usage": {
+      "completion_tokens": 1312,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 948,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 4988,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 3885,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 6300
+    }
+  },
+  "received_at": "2026-12-29T19:56:19+00:00",
+  "result": {
+    "findings": [
+      {
+        "location": "Part 2, stanza beginning “O let them all thy mind express”",
+        "severity": "major",
+        "source_quote": "“Thy power unto salvation show, / And perfect holiness below:”",
+        "suggested_fix": "„Zeige deine Macht zum Heil / und vollende sie hier unten in Heiligkeit:“",
+        "translation_quote": "„Zeige deine Macht zum Heil / und vollkommne Heiligkeit hier unten:“"
+      },
+      {
+        "location": "Part 1, final stanza",
+        "severity": "major",
+        "source_quote": "“Now, Lord, the glorious fullness give. / And all in all forever live!”",
+        "suggested_fix": "„Nun, Herr, schenke die herrliche Fülle. / Und lass uns für immer in allem leben!“",
+        "translation_quote": "„Nun, Herr, schenke die herrliche Fülle. / Und lebe für immer alles in allem!“"
+      },
+      {
+        "location": "Part 1, stanza beginning “To Jesus they performed their vows”",
+        "severity": "minor",
+        "source_quote": "“To Jesus they performed their vows:”",
+        "suggested_fix": "„Jesus erfüllten sie ihre Gelübde:“ → „Jesus gegenüber erfüllten sie ihre Gelübde:“",
+        "translation_quote": "„Jesus erfüllten sie ihre Gelübde:“"
+      },
+      {
+        "location": "Part 2, stanza beginning “In them let all mankind behold”",
+        "severity": "minor",
+        "source_quote": "“Mighty their envious woes to move,”",
+        "suggested_fix": "„Mächtig, die Klagen ihrer Neider zu bewegen,“",
+        "translation_quote": "„mächtig, ihren Neid und Kummer zu wecken,“"
+      }
+    ],
+    "findings_complete": true,
+    "passed": false,
+    "score": 91
+  }
+}

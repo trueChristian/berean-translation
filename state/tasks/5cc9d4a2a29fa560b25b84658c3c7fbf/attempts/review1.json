@@ -1,0 +1,32 @@
+{
+  "received_at": "2026-12-29T19:56:14+00:00",
+  "response": {
+    "content": "{\"findings\":[{\"location\":\"Paragraph beginning “Some argue that such words are heavy”\",\"severity\":\"major\",\"source_quote\":\"Wesley’s final words were these, “The best of all, God is with us!”\",\"suggested_fix\":\"Replace the quotation with: «O melhor de tudo é que Deus está conosco!»\",\"translation_quote\":\"as últimas palavras de Wesley foram estas: «De tudo o que há de melhor, Deus está conosco!»\"},{\"location\":\"Paragraph beginning “This was the very heart of God in creation”\",\"severity\":\"minor\",\"source_quote\":\"placing His own mouth over the cold and lifeless face of Adam\",\"suggested_fix\":\"Ajuste para preservar a imagem do original: «colocando a Sua própria boca sobre o rosto frio e sem vida de Adão»\",\"translation_quote\":\"aproximando a Sua própria boca do rosto frio e sem vida de Adão\"}],\"findings_complete\":true,\"passed\":false,\"score\":93}",
+    "content_bytes": 871,
+    "content_evidence_truncated": false,
+    "content_sha256": "add0107a8b1892c1764fd2537b1142b36edb49e90055dabaa89481cfc79d5fc0",
+    "finish_reason": "stop",
+    "model": "gpt-6-luna",
+    "outcome": "structured_response",
+    "provider_failure": null,
+    "usage": {
+      "completion_tokens": 918,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 700,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 7831,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 6728,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 8749
+    }
+  },
+  "review_attempts": 1,
+  "stage": "review1",
+  "translation_attempts": 1
+}

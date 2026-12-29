@@ -1,0 +1,45 @@
+{
+  "provenance": {
+    "model": "gpt-6-luna",
+    "request_id": "b3814e2c-82a8-4d6c-a0c9-0de9c520b434",
+    "response_id": "chatcmpl-F0XLfRLyzopHivyBB6Hzu8f6aTWwW",
+    "usage": {
+      "completion_tokens": 141,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 0,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 4712,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 3609,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 4853
+    }
+  },
+  "received_at": "2026-12-29T19:56:19+00:00",
+  "result": {
+    "findings": [
+      {
+        "location": "Poem, line 7",
+        "severity": "major",
+        "source_quote": "So weep or sigh because I'm blind,",
+        "suggested_fix": "Karena itu, jangan menangis atau mengeluh karena aku buta,",
+        "translation_quote": "Jadi, jangan menangis atau mengeluh karena aku buta,"
+      },
+      {
+        "location": "Poem, lines 8",
+        "severity": "major",
+        "source_quote": "I cannot, nor I won't.",
+        "suggested_fix": "Aku tidak bisa, dan memang tidak akan.",
+        "translation_quote": "aku tak bisa, dan tak mau."
+      }
+    ],
+    "findings_complete": true,
+    "passed": false,
+    "score": 89
+  }
+}

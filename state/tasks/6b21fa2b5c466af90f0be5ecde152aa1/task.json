@@ -5,7 +5,6 @@
   "autonomous_recovery": false,
   "base_html_sha256": null,
   "base_metadata_sha256": null,
-  "batch": "cc85330c4f0b4bc3ab6bf288e0ffea4f",
   "campaign": "auto-7b6003d0ed86329482c50ebb2647951fb6a770eaa0f8e522466c5afc2e0a1b2e",
   "created_at": "2026-12-04T12:24:36+00:00",
   "events": [
@@ -28,10 +27,45 @@
         },
         "total_tokens": 6180
       }
+    },
+    {
+      "model": "gpt-6-luna",
+      "stage": "review1",
+      "usage": {
+        "completion_tokens": 918,
+        "completion_tokens_details": {
+          "accepted_prediction_tokens": 0,
+          "audio_tokens": 0,
+          "reasoning_tokens": 594,
+          "rejected_prediction_tokens": 0
+        },
+        "prompt_tokens": 6534,
+        "prompt_tokens_details": {
+          "audio_tokens": 0,
+          "cache_write_tokens": 5431,
+          "cached_tokens": 1100
+        },
+        "total_tokens": 7452
+      }
     }
   ],
   "failure_kind": "structured_response",
-  "findings": [],
+  "findings": [
+    {
+      "location": "الفقرة الثالثة، اقتباس إشعياء 41:10",
+      "severity": "major",
+      "source_quote": "“Fear thou not; for I am with thee: be not dismayed; for I am thy God: I will strengthen thee; yea, I will help thee; yea, I will uphold thee with the right hand of my righteousness”",
+      "suggested_fix": "استبدل نص الآية بـ: «لا تخف لأني معك. لا تجزع لأني إلهك. سأقويك، نعم سأعينك، نعم سأعضدك بيمين بري».",
+      "translation_quote": "«لا تخف لأني معك. لا تتلفت لأني إلهك. قد أيدتك وأعنتك وعضدتك بيمين بري»"
+    },
+    {
+      "location": "الفقرة الثالثة، اقتباس إشعياء 41:10",
+      "severity": "major",
+      "source_quote": "“be not dismayed” و“I will strengthen thee; yea, I will help thee; yea, I will uphold thee”",
+      "suggested_fix": "عبّر عن النهي بمعنى عدم الجزع، وعن الأفعال بصيغة المستقبل: «لا تجزع... سأقويك، نعم سأعينك، نعم سأعضدك».",
+      "translation_quote": "«لا تتلفت... قد أيدتك وأعنتك وعضدتك»"
+    }
+  ],
   "id": "6b21fa2b5c466af90f0be5ecde152aa1",
   "issue_id": "5f14401b-358f-4995-8dfe-a5c590c7cf33",
   "language": "ara",
@@ -120,11 +154,13 @@
     }
   },
   "protected": false,
+  "quality_score": 92,
   "rejection_reason": "Audit the full candidate against the authoritative English and substantiate each finding",
   "review_attempts": 1,
   "review_model": "gpt-6-luna",
+  "review_model_actual": "gpt-6-luna",
   "source_snapshot": "state/sources/ac019dba8524004f72a24c32bf911b0c9a7f064a9d0afec9cc425949e113b7a0.json",
-  "stage": "review1",
+  "stage": "correct",
   "stage_budget": {
     "initial_stage": "translate",
     "max_candidate_bytes": 120000,
@@ -138,7 +174,7 @@
     "total_reserved_usd": 0.088675,
     "version": 1
   },
-  "status": "in_batch",
+  "status": "queued",
   "translation_attempts": 1,
   "translation_key": "1d24a8e982b7373c186a2a8cd0ccd23280adffed1eaee64ff6ae2b714a6c0823",
   "translation_model_actual": "gpt-6-luna"

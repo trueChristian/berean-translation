@@ -1,0 +1,32 @@
+{
+  "received_at": "2026-12-29T19:56:22+00:00",
+  "response": {
+    "content": "{\"findings\":[{\"location\":\"title\",\"severity\":\"minor\",\"source_quote\":\"Being A Friend\",\"suggested_fix\":\"ایک دوست بننا\",\"translation_quote\":\"دوستی نبھانا\"}],\"findings_complete\":true,\"passed\":true,\"score\":97}",
+    "content_bytes": 225,
+    "content_evidence_truncated": false,
+    "content_sha256": "f22c1fb5188315c2e8aaa85a588a62e9e0dae348e56d8a5fe5e84d9698d1e379",
+    "finish_reason": "stop",
+    "model": "gpt-6-luna",
+    "outcome": "structured_response",
+    "provider_failure": null,
+    "usage": {
+      "completion_tokens": 555,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 489,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 3703,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 2600,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 4258
+    }
+  },
+  "review_attempts": 1,
+  "stage": "review1",
+  "translation_attempts": 1
+}

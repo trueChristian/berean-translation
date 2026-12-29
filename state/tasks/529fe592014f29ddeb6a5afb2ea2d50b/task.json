@@ -5,7 +5,6 @@
   "autonomous_recovery": false,
   "base_html_sha256": null,
   "base_metadata_sha256": null,
-  "batch": "cc85330c4f0b4bc3ab6bf288e0ffea4f",
   "campaign": "auto-7b6003d0ed86329482c50ebb2647951fb6a770eaa0f8e522466c5afc2e0a1b2e",
   "created_at": "2026-12-04T12:24:35+00:00",
   "events": [
@@ -28,10 +27,46 @@
         },
         "total_tokens": 4079
       }
+    },
+    {
+      "model": "gpt-6-luna",
+      "stage": "review1",
+      "usage": {
+        "completion_tokens": 756,
+        "completion_tokens_details": {
+          "accepted_prediction_tokens": 0,
+          "audio_tokens": 0,
+          "reasoning_tokens": 537,
+          "rejected_prediction_tokens": 0
+        },
+        "prompt_tokens": 4433,
+        "prompt_tokens_details": {
+          "audio_tokens": 0,
+          "cache_write_tokens": 3330,
+          "cached_tokens": 1100
+        },
+        "total_tokens": 5189
+      }
     }
   ],
   "failure_kind": "structured_response",
-  "findings": [],
+  "findings": [
+    {
+      "location": "Article body, paragraph before “The Blessing of Faithfulness”",
+      "severity": "minor",
+      "source_quote": "“He that is faithful in the unseen things will be given bigger things to do in the future.”",
+      "suggested_fix": "«Тому, кто верен в незаметном, в будущем будут доверены более важные задачи.»",
+      "translation_quote": "«Тому, кто верен в малом и незаметном, в будущем будут доверены более важные задачи.»"
+    },
+    {
+      "location": "“Harmony in the Family” paragraph",
+      "severity": "minor",
+      "source_quote": "“Everyone will agree that this is a terrible way to have family worship.”",
+      "suggested_fix": "«Все согласятся, что так проводить семейное богослужение ужасно.»",
+      "translation_quote": "«Все согласятся, что это неподходящий способ проводить семейное богослужение.»"
+    }
+  ],
+  "finished_at": "2026-12-29T19:56:08+00:00",
   "id": "529fe592014f29ddeb6a5afb2ea2d50b",
   "issue_id": "5a267233-b126-4092-a82b-2cd2ed4884af",
   "language": "rus",
@@ -120,9 +155,11 @@
     }
   },
   "protected": false,
+  "quality_score": 98,
   "rejection_reason": "Audit the full candidate against the authoritative English and substantiate each finding",
   "review_attempts": 1,
   "review_model": "gpt-6-luna",
+  "review_model_actual": "gpt-6-luna",
   "source_snapshot": "state/sources/6ff4609cb2d9f673d0b3785c4c2253d0375652aceedb775f3044ea847acd3a27.json",
   "stage": "review1",
   "stage_budget": {
@@ -138,7 +175,7 @@
     "total_reserved_usd": 0.087595,
     "version": 1
   },
-  "status": "in_batch",
+  "status": "complete",
   "translation_attempts": 1,
   "translation_key": "17ba4870ac2a57e568a5bc975c94b192e94121cf764f594a8122dd2862f5ae30",
   "translation_model_actual": "gpt-6-luna"

@@ -1,0 +1,14 @@
+{
+  "findings": [
+    {
+      "location": "First quoted letter, paragraph beginning “By the way”",
+      "severity": "major",
+      "source_quote": "“consigned myself to do nothing but wash the dishes and wait on daddy at home”",
+      "suggested_fix": "“myself daartoe beperk het om niks anders te doen as skottelgoed te was en pappa by die huis te bedien nie”",
+      "translation_quote": "“myself daartoe beperk het om niks anders te doen as skottelgoed was en by die huis vir pappa te wag nie”"
+    }
+  ],
+  "outcome": "quality_rejection",
+  "reason": null,
+  "stage": "review1"
+}

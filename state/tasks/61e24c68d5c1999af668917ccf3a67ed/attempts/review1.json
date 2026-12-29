@@ -1,0 +1,32 @@
+{
+  "received_at": "2026-12-29T19:56:17+00:00",
+  "response": {
+    "content": "{\"findings\":[{\"location\":\"HTML, quote in “Slawerny of vryheid,” second paragraph\",\"severity\":\"major\",\"source_quote\":\"because they no longer find anything to be a “cross” to them.\",\"suggested_fix\":\"Vervang die slotrede deur: “omdat niks meer vir hulle ’n ‘kruis’ is nie.”\",\"translation_quote\":\"omdat hulle niks meer as ’n “kruis” ervaar nie.\"}],\"findings_complete\":true,\"passed\":false,\"score\":94}",
+    "content_bytes": 419,
+    "content_evidence_truncated": false,
+    "content_sha256": "46f6802ad9743c7668a39b2d6624eb6412a2a8bd7f7292192a6e17d0d7233023",
+    "finish_reason": "stop",
+    "model": "gpt-6-luna",
+    "outcome": "structured_response",
+    "provider_failure": null,
+    "usage": {
+      "completion_tokens": 679,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 548,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 6221,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 5118,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 6900
+    }
+  },
+  "review_attempts": 1,
+  "stage": "review1",
+  "translation_attempts": 1
+}

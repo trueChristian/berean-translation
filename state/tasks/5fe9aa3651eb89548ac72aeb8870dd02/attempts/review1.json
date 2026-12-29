@@ -1,0 +1,32 @@
+{
+  "received_at": "2026-12-29T19:56:16+00:00",
+  "response": {
+    "content": "{\"findings\":[{\"location\":\"Vorletztes Zitat, Beschreibung moderner Evangelisation\",\"severity\":\"minor\",\"source_quote\":\"“its chilling irreverence, uncalled for slang, and spirit-grieving frivolity”\",\"suggested_fix\":\"„ihrer erschreckenden Respektlosigkeit, ihrem unangebrachten Slang und ihrer den Geist betrübenden Leichtfertigkeit“\",\"translation_quote\":\"„ihrer abkühlenden Respektlosigkeit, ihrem unangebrachten Slang und ihrer den Geist betrübenden Oberflächlichkeit“\"}],\"findings_complete\":true,\"passed\":true,\"score\":98}",
+    "content_bytes": 536,
+    "content_evidence_truncated": false,
+    "content_sha256": "6e87c6590a37c08b271f71d4a5d70f14e8d741b807676645aef3dc350e3a5150",
+    "finish_reason": "stop",
+    "model": "gpt-6-luna",
+    "outcome": "structured_response",
+    "provider_failure": null,
+    "usage": {
+      "completion_tokens": 817,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 666,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 5724,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 4621,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 6541
+    }
+  },
+  "review_attempts": 1,
+  "stage": "review1",
+  "translation_attempts": 1
+}

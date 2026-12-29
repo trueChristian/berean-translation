@@ -1,0 +1,32 @@
+{
+  "received_at": "2026-12-29T19:56:10+00:00",
+  "response": {
+    "content": "{\"findings\":[{\"location\":\"Poem, line 2\",\"severity\":\"minor\",\"source_quote\":\"Couches and tables, tidy and neat.\",\"suggested_fix\":\"Banke en tafels, netjies en keurig.\",\"translation_quote\":\"Banke en tafels, netjies en pluis.\"},{\"location\":\"Poem, line 12\",\"severity\":\"minor\",\"source_quote\":\"White picket fence, flowers and all.\",\"suggested_fix\":\"Wit paaltjiesheining, blomme en al.\",\"translation_quote\":\"Wit latheining, blomme en al.\"},{\"location\":\"Poem, line 41\",\"severity\":\"minor\",\"source_quote\":\"I give You my family, whatever the call,\",\"suggested_fix\":\"Ek gee U my familie, wat ook al U roeping van my vereis,\",\"translation_quote\":\"Ek gee U my familie, wat ook al gevra word,\"}],\"findings_complete\":true,\"passed\":true,\"score\":96}",
+    "content_bytes": 729,
+    "content_evidence_truncated": false,
+    "content_sha256": "c1137ac257167e50e59ca91e0a32361d43f67489e0b4d94ae54c64917725d03c",
+    "finish_reason": "stop",
+    "model": "gpt-6-luna",
+    "outcome": "structured_response",
+    "provider_failure": null,
+    "usage": {
+      "completion_tokens": 995,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 776,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 2799,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 1696,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 3794
+    }
+  },
+  "review_attempts": 1,
+  "stage": "review1",
+  "translation_attempts": 1
+}

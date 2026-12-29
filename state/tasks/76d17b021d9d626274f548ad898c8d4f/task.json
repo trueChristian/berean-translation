@@ -5,7 +5,6 @@
   "autonomous_recovery": false,
   "base_html_sha256": null,
   "base_metadata_sha256": null,
-  "batch": "cc85330c4f0b4bc3ab6bf288e0ffea4f",
   "campaign": "auto-7b6003d0ed86329482c50ebb2647951fb6a770eaa0f8e522466c5afc2e0a1b2e",
   "created_at": "2026-12-04T12:24:37+00:00",
   "events": [
@@ -28,10 +27,45 @@
         },
         "total_tokens": 5442
       }
+    },
+    {
+      "model": "gpt-6-luna",
+      "stage": "review1",
+      "usage": {
+        "completion_tokens": 848,
+        "completion_tokens_details": {
+          "accepted_prediction_tokens": 0,
+          "audio_tokens": 0,
+          "reasoning_tokens": 614,
+          "rejected_prediction_tokens": 0
+        },
+        "prompt_tokens": 5796,
+        "prompt_tokens_details": {
+          "audio_tokens": 0,
+          "cache_write_tokens": 4693,
+          "cached_tokens": 1100
+        },
+        "total_tokens": 6644
+      }
     }
   ],
   "failure_kind": "structured_response",
-  "findings": [],
+  "findings": [
+    {
+      "location": "HTML paragraph beginning “يتحدث سميث مباشرة” — quoted passage",
+      "severity": "major",
+      "source_quote": "“He is willing, more than willing.”",
+      "suggested_fix": "استبدل «فهو راغب، بل راغب أكثر مما ينبغي» بـ «فهو راغب، بل راغب جدًا»؛ فالصياغة الحالية توحي بأن رغبته تتجاوز الحد المناسب، خلافًا لمعنى التأكيد في الأصل.",
+      "translation_quote": "«فهو راغب، بل راغب أكثر مما ينبغي»"
+    },
+    {
+      "location": "HTML paragraph beginning “وزعم سميث”",
+      "severity": "minor",
+      "source_quote": "“Smith claimed we should naturally be experiencing His promise”",
+      "suggested_fix": "استبدل «وزعم سميث» بـ «وأكد سميث» أو «وقال سميث» للحفاظ على نبرة الإسناد المحايدة في الأصل.",
+      "translation_quote": "«وزعم سميث»"
+    }
+  ],
   "id": "76d17b021d9d626274f548ad898c8d4f",
   "issue_id": "5f14401b-358f-4995-8dfe-a5c590c7cf33",
   "language": "ara",
@@ -120,11 +154,13 @@
     }
   },
   "protected": false,
+  "quality_score": 93,
   "rejection_reason": "Audit the full candidate against the authoritative English and substantiate each finding",
   "review_attempts": 1,
   "review_model": "gpt-6-luna",
+  "review_model_actual": "gpt-6-luna",
   "source_snapshot": "state/sources/20e31427c44e14bc014bde3baa531e56fb07b946c5eba32e3c74e79248356aa9.json",
-  "stage": "review1",
+  "stage": "correct",
   "stage_budget": {
     "initial_stage": "translate",
     "max_candidate_bytes": 120000,
@@ -138,7 +174,7 @@
     "total_reserved_usd": 0.088251,
     "version": 1
   },
-  "status": "in_batch",
+  "status": "queued",
   "translation_attempts": 1,
   "translation_key": "9981dca71c709543d391aa42619fe81b5423c0d4f64b6855e7f6600a48822c9f",
   "translation_model_actual": "gpt-6-luna"

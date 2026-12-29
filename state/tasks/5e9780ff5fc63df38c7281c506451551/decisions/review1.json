@@ -1,0 +1,14 @@
+{
+  "findings": [
+    {
+      "location": "Elenco numerato, punto 18: frase iniziale e paragrafo sui dati di Haiti",
+      "severity": "major",
+      "source_quote": "“Some try to use the average life expectancy of the population in developing countries… Average age is a very unreliable way to evaluate…”; “the average age was 39… it had risen to 54.”",
+      "suggested_fix": "Sostituire “L’età media” con “La speranza di vita media” e, nel paragrafo sui dati di Haiti, “l’età media era di 39 anni” / “era salita a 54” con “la speranza di vita media era di 39 anni” / “era salita a 54 anni”.",
+      "translation_quote": "“Alcuni cercano di usare la speranza di vita media della popolazione nei paesi in via di sviluppo… L’età media è un criterio molto inaffidabile…”; “l’età media era di 39 anni… era salita a 54.”"
+    }
+  ],
+  "outcome": "quality_rejection",
+  "reason": null,
+  "stage": "review1"
+}

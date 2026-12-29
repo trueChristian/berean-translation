@@ -1,0 +1,45 @@
+{
+  "provenance": {
+    "model": "gpt-6-luna",
+    "request_id": "59c01776-891c-4663-9d86-ec4b721e7116",
+    "response_id": "chatcmpl-F0XLd6RgDc2VZM97Zz8GvGWoHusgU",
+    "usage": {
+      "completion_tokens": 918,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 594,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 6534,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 5431,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 7452
+    }
+  },
+  "received_at": "2026-12-29T19:56:21+00:00",
+  "result": {
+    "findings": [
+      {
+        "location": "الفقرة الثالثة، اقتباس إشعياء 41:10",
+        "severity": "major",
+        "source_quote": "“Fear thou not; for I am with thee: be not dismayed; for I am thy God: I will strengthen thee; yea, I will help thee; yea, I will uphold thee with the right hand of my righteousness”",
+        "suggested_fix": "استبدل نص الآية بـ: «لا تخف لأني معك. لا تجزع لأني إلهك. سأقويك، نعم سأعينك، نعم سأعضدك بيمين بري».",
+        "translation_quote": "«لا تخف لأني معك. لا تتلفت لأني إلهك. قد أيدتك وأعنتك وعضدتك بيمين بري»"
+      },
+      {
+        "location": "الفقرة الثالثة، اقتباس إشعياء 41:10",
+        "severity": "major",
+        "source_quote": "“be not dismayed” و“I will strengthen thee; yea, I will help thee; yea, I will uphold thee”",
+        "suggested_fix": "عبّر عن النهي بمعنى عدم الجزع، وعن الأفعال بصيغة المستقبل: «لا تجزع... سأقويك، نعم سأعينك، نعم سأعضدك».",
+        "translation_quote": "«لا تتلفت... قد أيدتك وأعنتك وعضدتك»"
+      }
+    ],
+    "findings_complete": true,
+    "passed": false,
+    "score": 92
+  }
+}

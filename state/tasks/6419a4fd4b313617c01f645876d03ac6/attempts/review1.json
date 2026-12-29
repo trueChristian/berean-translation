@@ -1,0 +1,32 @@
+{
+  "received_at": "2026-12-29T19:56:18+00:00",
+  "response": {
+    "content": "{\"findings\":[{\"location\":\"Sista avsnittet, hälsningsmeningen\",\"severity\":\"major\",\"source_quote\":\"our soon coming Lord and Savior of this world\",\"suggested_fix\":\"Hälsningar till er från Zimbabwe i Afrika, i vår Herres och Frälsares namn, han som snart kommer för denna värld!\",\"translation_quote\":\"vår Herres och Frälsares, som snart kommer\"},{\"location\":\"Första brevet, stycket som börjar ”Tack för att ni är en fast klippa”\",\"severity\":\"minor\",\"source_quote\":\"The hurting world so needs your ministry. How the hurting need fed\",\"suggested_fix\":\"Den lidande världen behöver er tjänst så väl. De som lider behöver verkligen få näring\",\"translation_quote\":\"Den sårade världen behöver er tjänst så väl. De sårade behöver verkligen få näring\"}],\"findings_complete\":true,\"passed\":false,\"score\":93}",
+    "content_bytes": 827,
+    "content_evidence_truncated": false,
+    "content_sha256": "7be1abb2dffa0ad35e0fea7a7a0c5cdf6c96ed9996c23531aaf26c749bfc16d4",
+    "finish_reason": "stop",
+    "model": "gpt-6-luna",
+    "outcome": "structured_response",
+    "provider_failure": null,
+    "usage": {
+      "completion_tokens": 722,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 512,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 4139,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 3036,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 4861
+    }
+  },
+  "review_attempts": 1,
+  "stage": "review1",
+  "translation_attempts": 1
+}

@@ -5,7 +5,6 @@
   "autonomous_recovery": false,
   "base_html_sha256": null,
   "base_metadata_sha256": null,
-  "batch": "cc85330c4f0b4bc3ab6bf288e0ffea4f",
   "campaign": "auto-7b6003d0ed86329482c50ebb2647951fb6a770eaa0f8e522466c5afc2e0a1b2e",
   "created_at": "2026-12-04T12:24:36+00:00",
   "events": [
@@ -28,10 +27,52 @@
         },
         "total_tokens": 9764
       }
+    },
+    {
+      "model": "gpt-6-luna",
+      "stage": "review1",
+      "usage": {
+        "completion_tokens": 1262,
+        "completion_tokens_details": {
+          "accepted_prediction_tokens": 0,
+          "audio_tokens": 0,
+          "reasoning_tokens": 913,
+          "rejected_prediction_tokens": 0
+        },
+        "prompt_tokens": 10118,
+        "prompt_tokens_details": {
+          "audio_tokens": 0,
+          "cache_write_tokens": 9015,
+          "cached_tokens": 1100
+        },
+        "total_tokens": 11380
+      }
     }
   ],
   "failure_kind": "structured_response",
-  "findings": [],
+  "findings": [
+    {
+      "location": "Advice paragraph beginning “Und dulde keine Ungerechtigkeit…”",
+      "severity": "major",
+      "source_quote": "“And do not regard iniquity in your heart.”",
+      "suggested_fix": "Replace “Ungerechtigkeit” with “Sünde” or “Missetat” to convey the sense of cherishing sin in one’s heart.",
+      "translation_quote": "„Und dulde keine Ungerechtigkeit in deinem Herzen.“"
+    },
+    {
+      "location": "Sidebar “Das Geheimnis von George Muellers geistlichem Leben,” first list item",
+      "severity": "minor",
+      "source_quote": "“Died to George Mueller: to his tastes, to his opinions, to his preferences and to his will:”",
+      "suggested_fix": "Use an idiomatic formulation such as “George Mueller starb sich selbst ab: seinen Vorlieben, Meinungen, Präferenzen und seinem Willen:”.",
+      "translation_quote": "„Er starb George Mueller ab: seinen Vorlieben, seinen Meinungen, seinen Präferenzen und seinem Willen:“"
+    },
+    {
+      "location": "Sidebar “Das Geheimnis von George Muellers geistlichem Leben,” third list item",
+      "severity": "minor",
+      "source_quote": "“Died to the approval or blame, even of my brethren and friends:”",
+      "suggested_fix": "Render “approval or blame” as “Lob oder Tadel”, for example: “Er starb dem Lob oder Tadel ab, selbst dem seiner Brüder und Freunde:”.",
+      "translation_quote": "„Er starb der Zustimmung oder Schuldzuweisung ab, selbst der seiner Brüder und Freunde:“"
+    }
+  ],
   "id": "5194155a54a855f1d800ca829ac02d5b",
   "issue_id": "5f14401b-358f-4995-8dfe-a5c590c7cf33",
   "language": "deu",
@@ -120,11 +161,13 @@
     }
   },
   "protected": false,
+  "quality_score": 93,
   "rejection_reason": "Audit the full candidate against the authoritative English and substantiate each finding",
   "review_attempts": 1,
   "review_model": "gpt-6-luna",
+  "review_model_actual": "gpt-6-luna",
   "source_snapshot": "state/sources/11d2c084842d51b159807411ae50b9ba6785e957165cfb53d59acd99def6459b.json",
-  "stage": "review1",
+  "stage": "correct",
   "stage_budget": {
     "initial_stage": "translate",
     "max_candidate_bytes": 120000,
@@ -138,7 +181,7 @@
     "total_reserved_usd": 0.09088,
     "version": 1
   },
-  "status": "in_batch",
+  "status": "queued",
   "translation_attempts": 1,
   "translation_key": "c257eceb5cdcf9fedbd752f178442a584c847f2a0f5c9aa5adaf55a106f8592b",
   "translation_model_actual": "gpt-6-luna"

@@ -1,0 +1,21 @@
+{
+  "findings": [
+    {
+      "location": "Poem, line 2",
+      "severity": "minor",
+      "source_quote": "Couches and tables, tidy and neat.",
+      "suggested_fix": "Banken en tafels, netjes en opgeruimd.",
+      "translation_quote": "Banken en tafels, netjes en pluis."
+    },
+    {
+      "location": "Poem, line 8",
+      "severity": "minor",
+      "source_quote": "Central vacuum—no need for a broom.",
+      "suggested_fix": "Centraal stofzuigsysteem — een bezem is niet nodig.",
+      "translation_quote": "Centrale stofzuiger — een bezem is niet nodig."
+    }
+  ],
+  "outcome": "complete",
+  "reason": null,
+  "stage": "terminal"
+}

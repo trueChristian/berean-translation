@@ -1,0 +1,14 @@
+{
+  "findings": [
+    {
+      "location": "Абзац, начинающийся «Родители побывали на собрании…»",
+      "severity": "major",
+      "source_quote": "When the next baby was born we were no longer practicing drawing pain. We had renounced quite a few practices, and what a different baby we had! She was a little sunshine! It was quite different than all the problems we had faced with her brother just older.",
+      "suggested_fix": "Сохраните женский род для новорождённой и мужской — для её старшего брата: например, «какой же другой была эта малышка! Она была маленьким солнышком! Всё было совсем не так, как с проблемами, с которыми мы столкнулись у её старшего брата».",
+      "translation_quote": "Когда родился следующий ребёнок, мы уже не практиковали «вытягивание боли». Мы отреклись от многих подобных практик — и каким же другим оказался этот малыш! Он был маленьким солнышком! Всё было совсем не так, как с проблемами, с которыми мы столкнулись у его брата, родившегося незадолго до него."
+    }
+  ],
+  "outcome": "quality_rejection",
+  "reason": null,
+  "stage": "review1"
+}

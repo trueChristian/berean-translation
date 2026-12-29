@@ -1,0 +1,35 @@
+{
+  "findings": [
+    {
+      "location": "Part 2, stanza beginning “O let them all thy mind express”",
+      "severity": "major",
+      "source_quote": "“Thy power unto salvation show, / And perfect holiness below:”",
+      "suggested_fix": "„Zeige deine Macht zum Heil / und vollende sie hier unten in Heiligkeit:“",
+      "translation_quote": "„Zeige deine Macht zum Heil / und vollkommne Heiligkeit hier unten:“"
+    },
+    {
+      "location": "Part 1, final stanza",
+      "severity": "major",
+      "source_quote": "“Now, Lord, the glorious fullness give. / And all in all forever live!”",
+      "suggested_fix": "„Nun, Herr, schenke die herrliche Fülle. / Und lass uns für immer in allem leben!“",
+      "translation_quote": "„Nun, Herr, schenke die herrliche Fülle. / Und lebe für immer alles in allem!“"
+    },
+    {
+      "location": "Part 1, stanza beginning “To Jesus they performed their vows”",
+      "severity": "minor",
+      "source_quote": "“To Jesus they performed their vows:”",
+      "suggested_fix": "„Jesus erfüllten sie ihre Gelübde:“ → „Jesus gegenüber erfüllten sie ihre Gelübde:“",
+      "translation_quote": "„Jesus erfüllten sie ihre Gelübde:“"
+    },
+    {
+      "location": "Part 2, stanza beginning “In them let all mankind behold”",
+      "severity": "minor",
+      "source_quote": "“Mighty their envious woes to move,”",
+      "suggested_fix": "„Mächtig, die Klagen ihrer Neider zu bewegen,“",
+      "translation_quote": "„mächtig, ihren Neid und Kummer zu wecken,“"
+    }
+  ],
+  "outcome": "quality_rejection",
+  "reason": null,
+  "stage": "review1"
+}

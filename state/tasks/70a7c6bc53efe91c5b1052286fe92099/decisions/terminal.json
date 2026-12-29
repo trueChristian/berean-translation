@@ -1,0 +1,14 @@
+{
+  "findings": [
+    {
+      "location": "Opening Scripture quotation",
+      "severity": "minor",
+      "source_quote": "“All thy works shall praise thee, O Lord”",
+      "suggested_fix": "Ändra till ”Alla dina verk ska lovprisa dig, Herre” för att återge ”praise” snarare än ”thank”.",
+      "translation_quote": "”Alla dina verk ska tacka dig, Herre”"
+    }
+  ],
+  "outcome": "complete",
+  "reason": null,
+  "stage": "terminal"
+}

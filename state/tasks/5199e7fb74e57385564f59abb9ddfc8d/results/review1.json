@@ -1,0 +1,38 @@
+{
+  "provenance": {
+    "model": "gpt-6-luna",
+    "request_id": "2f08fc78-8471-4f20-b7d3-40a46e0eebbc",
+    "response_id": "chatcmpl-F0XLd7Oa63rm1GzG5e3KqFTJBPUoF",
+    "usage": {
+      "completion_tokens": 807,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 613,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 6591,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 5488,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 7398
+    }
+  },
+  "received_at": "2026-12-29T19:56:07+00:00",
+  "result": {
+    "findings": [
+      {
+        "location": "Paragrafo 3",
+        "severity": "major",
+        "source_quote": "I am not saying we did not experience pain, many tears, much heartache, sleepless hours, and unshakable grief.",
+        "suggested_fix": "Sostituire «né che il nostro dolore fosse incrollabile» con «e un dolore incrollabile»; per esempio: «Non voglio dire che non abbiamo provato dolore, versato molte lacrime, sofferto molto, trascorso ore insonni e provato un dolore incrollabile.»",
+        "translation_quote": "Non voglio dire che non abbiamo provato dolore, versato molte lacrime, sofferto molto e trascorso ore insonni, né che il nostro dolore fosse incrollabile."
+      }
+    ],
+    "findings_complete": true,
+    "passed": false,
+    "score": 93
+  }
+}

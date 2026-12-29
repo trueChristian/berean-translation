@@ -1,0 +1,21 @@
+{
+  "findings": [
+    {
+      "location": "HTML, list item beginning “Vlucht”",
+      "severity": "major",
+      "source_quote": "“If you find yourself in any compromising situation flee!”",
+      "suggested_fix": "Replace “in een situatie bevindt waarin je in gevaar komt” with “in een compromitterende situatie bevindt” to preserve the instruction to flee any situation that could compromise you, not only one that puts you in danger.",
+      "translation_quote": "“Als je je in een situatie bevindt waarin je in gevaar komt, vlucht dan!”"
+    },
+    {
+      "location": "HTML, list item beginning “Besef”",
+      "severity": "minor",
+      "source_quote": "“you can decide not to give in.”",
+      "suggested_fix": "Change “you kunt besluiten” to “je kunt besluiten”.",
+      "translation_quote": "“you kunt besluiten niet toe te geven.”"
+    }
+  ],
+  "outcome": "quality_rejection",
+  "reason": null,
+  "stage": "review1"
+}

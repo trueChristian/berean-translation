@@ -1,0 +1,38 @@
+{
+  "provenance": {
+    "model": "gpt-6-luna",
+    "request_id": "9cd6ec0e-7cc4-4a99-afcd-a8a4e7469d92",
+    "response_id": "chatcmpl-F0XLdVbyDUotYmT46Gza00VN5YGBi",
+    "usage": {
+      "completion_tokens": 698,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 572,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 6033,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 4930,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 6731
+    }
+  },
+  "received_at": "2026-12-29T19:56:06+00:00",
+  "result": {
+    "findings": [
+      {
+        "location": "HTML, quotation in the chapter “Bondage or Liberty,” first paragraph",
+        "severity": "major",
+        "source_quote": "“The one is honest in the spirit; the other is honest only in the flesh.”",
+        "suggested_fix": "«Первый честен в духе; второй честен лишь по плоти.»",
+        "translation_quote": "«Первый честен лишь внешне; второй честен в самом своем существе.»"
+      }
+    ],
+    "findings_complete": true,
+    "passed": false,
+    "score": 92
+  }
+}

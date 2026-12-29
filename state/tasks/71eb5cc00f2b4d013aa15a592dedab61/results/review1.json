@@ -1,0 +1,45 @@
+{
+  "provenance": {
+    "model": "gpt-6-luna",
+    "request_id": "82026ccd-47b2-4b09-92be-37ae0f9c5f9f",
+    "response_id": "chatcmpl-F0XLicriP5FlHQU1cP5Nf2D9Jxz6y",
+    "usage": {
+      "completion_tokens": 810,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 634,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 6517,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 5414,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 7327
+    }
+  },
+  "received_at": "2026-12-29T19:56:25+00:00",
+  "result": {
+    "findings": [
+      {
+        "location": "List, item beginning “who have the anguish...”",
+        "severity": "minor",
+        "source_quote": "“lost/apostate souls”",
+        "suggested_fix": "Replace “verlore/apostate siele” with “verlore/afvallige siele”.",
+        "translation_quote": "“verlore/apostate siele”"
+      },
+      {
+        "location": "Paragraph beginning “The people are being destroyed...”",
+        "severity": "minor",
+        "source_quote": "“they now read romance novels”",
+        "suggested_fix": "Use “romanse-romans” or another clear Afrikaans equivalent for “romance novels,” rather than the broader “romanse”.",
+        "translation_quote": "“lees hulle nou romanse”"
+      }
+    ],
+    "findings_complete": true,
+    "passed": true,
+    "score": 97
+  }
+}

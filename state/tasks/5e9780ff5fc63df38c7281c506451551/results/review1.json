@@ -1,0 +1,38 @@
+{
+  "provenance": {
+    "model": "gpt-6-luna",
+    "request_id": "72685757-8a4e-43a7-a7d3-2f5ee338db9c",
+    "response_id": "chatcmpl-F0XLdTpw5agWuRE8KIf21ajmAYQh1",
+    "usage": {
+      "completion_tokens": 1100,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 852,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 13006,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 11903,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 14106
+    }
+  },
+  "received_at": "2026-12-29T19:56:15+00:00",
+  "result": {
+    "findings": [
+      {
+        "location": "Elenco numerato, punto 18: frase iniziale e paragrafo sui dati di Haiti",
+        "severity": "major",
+        "source_quote": "“Some try to use the average life expectancy of the population in developing countries… Average age is a very unreliable way to evaluate…”; “the average age was 39… it had risen to 54.”",
+        "suggested_fix": "Sostituire “L’età media” con “La speranza di vita media” e, nel paragrafo sui dati di Haiti, “l’età media era di 39 anni” / “era salita a 54” con “la speranza di vita media era di 39 anni” / “era salita a 54 anni”.",
+        "translation_quote": "“Alcuni cercano di usare la speranza di vita media della popolazione nei paesi in via di sviluppo… L’età media è un criterio molto inaffidabile…”; “l’età media era di 39 anni… era salita a 54.”"
+      }
+    ],
+    "findings_complete": true,
+    "passed": false,
+    "score": 92
+  }
+}

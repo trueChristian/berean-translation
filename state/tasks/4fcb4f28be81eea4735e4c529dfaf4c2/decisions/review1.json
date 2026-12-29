@@ -1,0 +1,21 @@
+{
+  "findings": [
+    {
+      "location": "Первый абзац, ссылка на Исайю 44:3–4",
+      "severity": "minor",
+      "source_quote": "In Isaiah 44:3-4",
+      "suggested_fix": "В Исайи 44:3–4",
+      "translation_quote": "В Исайи 44:3–4"
+    },
+    {
+      "location": "Цитата из Исайи 44:3–4, первая строка",
+      "severity": "minor",
+      "source_quote": "I will pour water upon him that is thirsty",
+      "suggested_fix": "Я изолью воду на жаждущего",
+      "translation_quote": "Я изолью воду на жаждущее"
+    }
+  ],
+  "outcome": "quality_pass",
+  "reason": null,
+  "stage": "review1"
+}

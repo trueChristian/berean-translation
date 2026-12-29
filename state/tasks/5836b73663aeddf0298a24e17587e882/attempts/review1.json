@@ -1,0 +1,32 @@
+{
+  "received_at": "2026-12-29T19:56:11+00:00",
+  "response": {
+    "content": "{\"findings\":[{\"location\":\"Paragraph 8, quotation attributed to John W. Gardner\",\"severity\":\"minor\",\"source_quote\":\"“Self-pity is easily the most destructive of the nonpharmaceutical narcotics; it is addictive…”\",\"suggested_fix\":\"“Kujihurumia bila shaka ndicho kichocheo cha kulevya chenye madhara makubwa zaidi kati ya vile visivyo vya dawa za tiba; kunaleta uraibu…”\",\"translation_quote\":\"“Kujihurumia kwa urahisi ndiko dawa ya kulevya isiyotengenezwa kwa dawa yenye madhara makubwa zaidi; kunaleta uraibu…”\"}],\"findings_complete\":true,\"passed\":true,\"score\":98}",
+    "content_bytes": 580,
+    "content_evidence_truncated": false,
+    "content_sha256": "4eaa8cc16a89f3445d866d53a702cdd198128aa33e1908c2b20c572e46b5364f",
+    "finish_reason": "stop",
+    "model": "gpt-6-luna",
+    "outcome": "structured_response",
+    "provider_failure": null,
+    "usage": {
+      "completion_tokens": 756,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 587,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 3939,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 2836,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 4695
+    }
+  },
+  "review_attempts": 1,
+  "stage": "review1",
+  "translation_attempts": 1
+}

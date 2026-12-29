@@ -1,0 +1,14 @@
+{
+  "findings": [
+    {
+      "location": "HTML, reader letter about the Jan/Feb ’03 issue; quoted article title",
+      "severity": "major",
+      "source_quote": "“The Kingdom of Heaven Suffereth Violence”",
+      "suggested_fix": "Replace the quoted title with “स्वर्ग का राज्य हिंसा सहता है” to preserve the printed title’s meaning.",
+      "translation_quote": "“स्वर्ग का राज्य बलपूर्वक आगे बढ़ता है”"
+    }
+  ],
+  "outcome": "quality_rejection",
+  "reason": null,
+  "stage": "review1"
+}

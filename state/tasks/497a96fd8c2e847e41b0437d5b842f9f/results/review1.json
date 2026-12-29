@@ -1,0 +1,38 @@
+{
+  "provenance": {
+    "model": "gpt-6-luna",
+    "request_id": "e8e7f840-2eb9-4fc6-a174-db94e5601a95",
+    "response_id": "chatcmpl-F0XLcZ9A4i5YCq8pxLQlMb02Kkdjw",
+    "usage": {
+      "completion_tokens": 588,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 512,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 10087,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 8984,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 10675
+    }
+  },
+  "received_at": "2026-12-29T19:56:03+00:00",
+  "result": {
+    "findings": [
+      {
+        "location": "Title",
+        "severity": "minor",
+        "source_quote": "Konkomba Testimonies",
+        "suggested_fix": "Vitnesbyrd fra konkombaene",
+        "translation_quote": "Konkombanes vitnesbyrd"
+      }
+    ],
+    "findings_complete": true,
+    "passed": true,
+    "score": 99
+  }
+}

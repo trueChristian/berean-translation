@@ -1,0 +1,32 @@
+{
+  "received_at": "2026-12-29T19:56:20+00:00",
+  "response": {
+    "content": "{\"findings\":[{\"location\":\"Keterlibatan dalam Gereja Setempat, paragraf tentang pengunduran diri pendeta\",\"severity\":\"major\",\"source_quote\":\"“I sought the counsel of the missionary I was staying with and we prayed.”\",\"suggested_fix\":\"Ganti “Saya meminta nasihat misionaris yang saya tumpangi” dengan “Saya meminta nasihat misionaris yang saya tinggali bersama, lalu kami berdoa.”\",\"translation_quote\":\"“Saya meminta nasihat misionaris yang saya tumpangi dan kami berdoa.”\"}],\"findings_complete\":true,\"passed\":false,\"score\":94}",
+    "content_bytes": 541,
+    "content_evidence_truncated": false,
+    "content_sha256": "ff365a6a97c7cf9d478ab1b9c414624351d237ed176a95e3fe732b29b7da2cd6",
+    "finish_reason": "stop",
+    "model": "gpt-6-luna",
+    "outcome": "structured_response",
+    "provider_failure": null,
+    "usage": {
+      "completion_tokens": 632,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 487,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 14033,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 12930,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 14665
+    }
+  },
+  "review_attempts": 1,
+  "stage": "review1",
+  "translation_attempts": 1
+}

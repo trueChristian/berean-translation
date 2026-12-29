@@ -1,0 +1,32 @@
+{
+  "received_at": "2026-12-29T19:56:20+00:00",
+  "response": {
+    "content": "{\"findings\":[{\"location\":\"Article, paragraph 3, Dr. Waldron quotation\",\"severity\":\"major\",\"source_quote\":\"“We are fearfully and wonderfully made,” writes Dr. Waldron\",\"suggested_fix\":\"Replace « Nous sommes une créature merveilleuse et redoutable » with « Nous sommes merveilleusement et admirablement créés » to preserve the meaning that humans are wonderfully made, rather than describing them as fearsome.\",\"translation_quote\":\"« Nous sommes une créature merveilleuse et redoutable », écrit le Dr Waldron\"},{\"location\":\"Article, paragraph 3\",\"severity\":\"minor\",\"source_quote\":\"fathers are worn out with all the coming and going\",\"suggested_fix\":\"Correct the agreement to « les pères épuisés par toutes les allées et venues ».\",\"translation_quote\":\"les pères épuisés par tous les allées et venues\"}],\"findings_complete\":true,\"passed\":false,\"score\":93}",
+    "content_bytes": 877,
+    "content_evidence_truncated": false,
+    "content_sha256": "02428647a121212d63e5de1cbd95d5675d7cd34630581e32c45201e392177768",
+    "finish_reason": "stop",
+    "model": "gpt-6-luna",
+    "outcome": "structured_response",
+    "provider_failure": null,
+    "usage": {
+      "completion_tokens": 669,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 462,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 3335,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 2232,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 4004
+    }
+  },
+  "review_attempts": 1,
+  "stage": "review1",
+  "translation_attempts": 1
+}

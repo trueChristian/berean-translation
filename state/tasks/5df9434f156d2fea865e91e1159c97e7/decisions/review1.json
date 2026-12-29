@@ -1,0 +1,28 @@
+{
+  "findings": [
+    {
+      "location": "Proverbs 31:15, quoted verse",
+      "severity": "major",
+      "source_quote": "“She riseth also while it is yet night”",
+      "suggested_fix": "Replace “Huondoka alfajiri na mapema” with “Huamka wakati kungali usiku” to preserve that she rises while it is still night.",
+      "translation_quote": "“Huondoka alfajiri na mapema”"
+    },
+    {
+      "location": "Proverbs 31:22, quoted verse",
+      "severity": "major",
+      "source_quote": "“her clothing is silk and purple”",
+      "suggested_fix": "Replace “mavazi yake ni kitani safi na urujuani” with “mavazi yake ni hariri na urujuani” to preserve “silk.”",
+      "translation_quote": "“mavazi yake ni kitani safi na urujuani”"
+    },
+    {
+      "location": "Proverbs 31:16, quoted verse",
+      "severity": "minor",
+      "source_quote": "“with the fruit of her hands she planteth a vineyard”",
+      "suggested_fix": "Replace “kwa mapato ya mikono yake” with “kwa matunda ya kazi ya mikono yake” to retain the source’s image of the fruit of her labor.",
+      "translation_quote": "“kwa mapato ya mikono yake hupanda mizabibu”"
+    }
+  ],
+  "outcome": "quality_rejection",
+  "reason": null,
+  "stage": "review1"
+}

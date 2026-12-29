@@ -1,0 +1,38 @@
+{
+  "provenance": {
+    "model": "gpt-6-luna",
+    "request_id": "825b4b58-902f-414d-87e7-0640fbeb5030",
+    "response_id": "chatcmpl-F0XLc7FgF1uvlqYwHEvWKwdv5IqPv",
+    "usage": {
+      "completion_tokens": 758,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 621,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 8227,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 7124,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 8985
+    }
+  },
+  "received_at": "2026-12-29T19:56:05+00:00",
+  "result": {
+    "findings": [
+      {
+        "location": "Paragrafo sotto “I limiti delle scienze naturali”",
+        "severity": "minor",
+        "source_quote": "“or even the soulish parts of man”",
+        "suggested_fix": "Sostituire «degli aspetti spirituali dell’uomo» con «degli aspetti dell’anima dell’uomo» per conservare la distinzione espressa da “soulish”.",
+        "translation_quote": "“o anche degli aspetti spirituali dell’uomo”"
+      }
+    ],
+    "findings_complete": true,
+    "passed": true,
+    "score": 98
+  }
+}

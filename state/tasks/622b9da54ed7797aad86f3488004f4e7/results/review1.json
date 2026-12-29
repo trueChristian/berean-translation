@@ -1,0 +1,45 @@
+{
+  "provenance": {
+    "model": "gpt-6-luna",
+    "request_id": "75c143fe-fe70-4144-bed4-84a6c10ec1e5",
+    "response_id": "chatcmpl-F0XLdxOWnKPOik43ZzuhwfAtck5XL",
+    "usage": {
+      "completion_tokens": 853,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 607,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 3559,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 2456,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 4412
+    }
+  },
+  "received_at": "2026-12-29T19:56:17+00:00",
+  "result": {
+    "findings": [
+      {
+        "location": "HTML paragraph 3, Dr. Waldron quotation",
+        "severity": "major",
+        "source_quote": "“We are fearfully and wonderfully made,” writes Dr. Waldron",
+        "suggested_fix": "ہم نہایت ہیبت انگیز اور حیرت انگیز طور پر بنائے گئے ہیں، لیکن کبھی کبھی...",
+        "translation_quote": "”ہمیں خوفناک طور پر عجیب اور حیرت انگیز طور پر بنایا گیا ہے، لیکن کبھی کبھی"
+      },
+      {
+        "location": "HTML paragraph 7, Luke 21:28 quotation",
+        "severity": "minor",
+        "source_quote": "“And when these things begin to come to pass, then look up, and lift up your heads”",
+        "suggested_fix": "”اور جب یہ باتیں ہونے لگیں تو نگاہ اٹھاؤ اور اپنے سر بلند کرو، کیونکہ تمہاری مخلصی نزدیک ہے۔“",
+        "translation_quote": "”اور جب یہ باتیں ہونے لگیں تو سیدھے کھڑے ہو کر اپنے سر اٹھاؤ، کیونکہ تمہاری مخلصی نزدیک ہے۔“"
+      }
+    ],
+    "findings_complete": true,
+    "passed": false,
+    "score": 93
+  }
+}

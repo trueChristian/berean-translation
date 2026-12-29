@@ -1,0 +1,14 @@
+{
+  "findings": [
+    {
+      "location": "Article body, quotation beginning “The very title of this chapter”",
+      "severity": "major",
+      "source_quote": "“When a believer, who has, as he trusts, entered upon the highway of holiness, finds himself surprised into sin”",
+      "suggested_fix": "Replace “plotseling tot zonde wordt verleid” with wording that says the believer unexpectedly finds that he has sinned, for example: “onverwacht in zonde valt”.",
+      "translation_quote": "“Wanneer een gelovige die, naar hij vertrouwt, de weg van de heiligheid is opgegaan, plotseling tot zonde wordt verleid”"
+    }
+  ],
+  "outcome": "quality_rejection",
+  "reason": null,
+  "stage": "review1"
+}

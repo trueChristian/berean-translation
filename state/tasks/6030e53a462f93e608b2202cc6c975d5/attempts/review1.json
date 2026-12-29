@@ -1,0 +1,32 @@
+{
+  "received_at": "2026-12-29T19:56:16+00:00",
+  "response": {
+    "content": "{\"findings\":[{\"location\":\"Overview, paragraph 3\",\"severity\":\"minor\",\"source_quote\":\"The music is set in shaped notes.\",\"suggested_fix\":\"A música é escrita em notação com cabeças de notas de formatos diferentes.\",\"translation_quote\":\"A música está escrita em notas com formato.\"}],\"findings_complete\":true,\"passed\":true,\"score\":99}",
+    "content_bytes": 337,
+    "content_evidence_truncated": false,
+    "content_sha256": "cc39c45b638b62c68f53ebd5808a796cd9bd34527dc1d517729856c1a86b4fb7",
+    "finish_reason": "stop",
+    "model": "gpt-6-luna",
+    "outcome": "structured_response",
+    "provider_failure": null,
+    "usage": {
+      "completion_tokens": 601,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 512,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 4439,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 3336,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 5040
+    }
+  },
+  "review_attempts": 1,
+  "stage": "review1",
+  "translation_attempts": 1
+}

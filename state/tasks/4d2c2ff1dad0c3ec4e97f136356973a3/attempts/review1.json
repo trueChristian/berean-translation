@@ -1,0 +1,32 @@
+{
+  "received_at": "2026-12-29T19:56:05+00:00",
+  "response": {
+    "content": "{\"findings\":[{\"location\":\"Paragrafo sotto “I limiti delle scienze naturali”\",\"severity\":\"minor\",\"source_quote\":\"“or even the soulish parts of man”\",\"suggested_fix\":\"Sostituire «degli aspetti spirituali dell’uomo» con «degli aspetti dell’anima dell’uomo» per conservare la distinzione espressa da “soulish”.\",\"translation_quote\":\"“o anche degli aspetti spirituali dell’uomo”\"}],\"findings_complete\":true,\"passed\":true,\"score\":98}",
+    "content_bytes": 455,
+    "content_evidence_truncated": false,
+    "content_sha256": "0ef32672d8e53b2b4b66c3984bc3f8c1d680b7f623d9fb5eb3c61d3c37e658e2",
+    "finish_reason": "stop",
+    "model": "gpt-6-luna",
+    "outcome": "structured_response",
+    "provider_failure": null,
+    "usage": {
+      "completion_tokens": 758,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 621,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 8227,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 7124,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 8985
+    }
+  },
+  "review_attempts": 1,
+  "stage": "review1",
+  "translation_attempts": 1
+}

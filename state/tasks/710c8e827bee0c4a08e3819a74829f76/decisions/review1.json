@@ -1,0 +1,14 @@
+{
+  "findings": [
+    {
+      "location": "HTML, paragraph beginning «Nei, vi kan ikke gå fram»",
+      "severity": "minor",
+      "source_quote": "all this unproved and untried armor of the flesh",
+      "suggested_fix": "Endre «all denne uprøvde og uprøvde rustningen av kjødet» til «all denne uprøvde og uprøvde rustningen av kjødet»? Nei: bruk «all denne uprøvde rustningen av kjødet» eller «all denne uprøvde, uprøvde rustningen av kjødet» only if preserving repetition is intended; better distinguish the source terms as «all denne uprøvde og utestede rustningen av kjødet».",
+      "translation_quote": "all denne uprøvde og uprøvde rustningen av kjødet"
+    }
+  ],
+  "outcome": "quality_pass",
+  "reason": null,
+  "stage": "review1"
+}

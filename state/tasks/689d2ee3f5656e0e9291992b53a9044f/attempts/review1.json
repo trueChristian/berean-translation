@@ -1,0 +1,32 @@
+{
+  "received_at": "2026-12-29T19:56:20+00:00",
+  "response": {
+    "content": "{\"findings\":[{\"location\":\"From Amy’s Perspective, paragraph beginning “The covering was a ‘big one’ for me”\",\"severity\":\"major\",\"source_quote\":\"“the pastor and his wife had conviction in this area but had never resolved it”\",\"suggested_fix\":\"Replace “conviction” with a Hebrew equivalent, for example: „לכומר ולאשתו הייתה עמדה נחרצת בנושא הזה, אך הם מעולם לא הכריעו בו.”\",\"translation_quote\":\"„לכומר ולאשתו הייתה conviction בנושא הזה, אך הם מעולם לא הכריעו בו.”\"},{\"location\":\"Involvement in the Local Church, first paragraph\",\"severity\":\"minor\",\"source_quote\":\"“We jokingly said, ‘We could have a church service in here,’ when we saw it.”\",\"suggested_fix\":\"Use „אפשר לקיים כאן אספה של הכנסייה” or another phrase that conveys holding a church service, rather than a prayer specifically.\",\"translation_quote\":\"„כשראינו אותו, אמרנו בצחוק: ‘אפשר לקיים כאן תפילה בכנסייה’.”\"},{\"location\":\"True Revival vs. an Outward Improvement, final sentence\",\"severity\":\"minor\",\"source_quote\":\"“unless the Lord builds the house,” we labor in vain.\",\"suggested_fix\":\"Correct the typo to „עמלים לשווא”.\",\"translation_quote\":\"„אם ה׳ לא יבנה בית”, עמֵלֵינו לשווא.\"}],\"findings_complete\":true,\"passed\":false,\"score\":94}",
+    "content_bytes": 1456,
+    "content_evidence_truncated": false,
+    "content_sha256": "f3d00babdb8df029b099274e60416008298ed93491a743655526dfb8a6707d9d",
+    "finish_reason": "stop",
+    "model": "gpt-6-luna",
+    "outcome": "structured_response",
+    "provider_failure": null,
+    "usage": {
+      "completion_tokens": 1132,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 802,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 14337,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 13234,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 15469
+    }
+  },
+  "review_attempts": 1,
+  "stage": "review1",
+  "translation_attempts": 1
+}

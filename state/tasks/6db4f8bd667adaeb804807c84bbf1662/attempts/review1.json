@@ -1,0 +1,32 @@
+{
+  "received_at": "2026-12-29T19:56:23+00:00",
+  "response": {
+    "content": "{\"findings\":[{\"location\":\"Absatz „Im ersten Kapitel erklärt die Autorin …“\",\"severity\":\"minor\",\"source_quote\":\"“a joy that would attract unbelievers to this life in Christ”\",\"suggested_fix\":\"„die Ungläubige zu diesem Leben in Christus hinziehen würde“\",\"translation_quote\":\"„einer Freude erfüllt sein sollten, die Ungläubige dazu bewegen würde, dieses Leben in Christus zu suchen“\"},{\"location\":\"Zitat beginnend „Just as well might I join …“\",\"severity\":\"minor\",\"source_quote\":\"“To [both] I would dare to do nothing else but proclaim the perfect deliverance …”\",\"suggested_fix\":\"„Für beide würde ich es wagen, nichts anderes zu tun, als die vollkommene Befreiung … zu verkünden“\",\"translation_quote\":\"„Beiden würde ich es wagen, nichts anderes zu tun, als die vollkommene Befreiung … zu verkünden“\"}],\"findings_complete\":true,\"passed\":true,\"score\":96}",
+    "content_bytes": 904,
+    "content_evidence_truncated": false,
+    "content_sha256": "f5459d669c5c139e7da21243e824fd078bb2d9a13d9a057064d3a00c0078353c",
+    "finish_reason": "stop",
+    "model": "gpt-6-luna",
+    "outcome": "structured_response",
+    "provider_failure": null,
+    "usage": {
+      "completion_tokens": 1057,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 828,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 5962,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 4859,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 7019
+    }
+  },
+  "review_attempts": 1,
+  "stage": "review1",
+  "translation_attempts": 1
+}

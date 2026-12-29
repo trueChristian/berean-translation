@@ -1,0 +1,32 @@
+{
+  "received_at": "2026-12-29T19:56:25+00:00",
+  "response": {
+    "content": "{\"findings\":[{\"location\":\"Absatz 4\",\"severity\":\"minor\",\"source_quote\":\"“there are quite a few girls your age”\",\"suggested_fix\":\"„dass es ziemlich viele Mädchen in deinem Alter gibt“\",\"translation_quote\":\"„dass es einige Mädchen in deinem Alter gibt“\"},{\"location\":\"Absatz 20\",\"severity\":\"minor\",\"source_quote\":\"“It’s not fun to see a group of girls having fun”\",\"suggested_fix\":\"„Es macht keinen Spaß, eine Gruppe Mädchen zusammen Spaß haben zu sehen“\",\"translation_quote\":\"„Es macht keinen Spaß, eine Gruppe Mädchen zusammen lachen zu sehen“\"}],\"findings_complete\":true,\"passed\":true,\"score\":97}",
+    "content_bytes": 629,
+    "content_evidence_truncated": false,
+    "content_sha256": "ee268986aa9907d4f2176a0da5f95c8646054ce711ffd416929d3630154f0fbb",
+    "finish_reason": "stop",
+    "model": "gpt-6-luna",
+    "outcome": "structured_response",
+    "provider_failure": null,
+    "usage": {
+      "completion_tokens": 737,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 574,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 3359,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 2256,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 4096
+    }
+  },
+  "review_attempts": 1,
+  "stage": "review1",
+  "translation_attempts": 1
+}

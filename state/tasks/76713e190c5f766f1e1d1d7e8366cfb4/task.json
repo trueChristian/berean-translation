@@ -5,7 +5,6 @@
   "autonomous_recovery": false,
   "base_html_sha256": null,
   "base_metadata_sha256": null,
-  "batch": "cc85330c4f0b4bc3ab6bf288e0ffea4f",
   "campaign": "auto-7b6003d0ed86329482c50ebb2647951fb6a770eaa0f8e522466c5afc2e0a1b2e",
   "created_at": "2026-12-04T12:24:36+00:00",
   "events": [
@@ -28,10 +27,52 @@
         },
         "total_tokens": 16417
       }
+    },
+    {
+      "model": "gpt-6-luna",
+      "stage": "review1",
+      "usage": {
+        "completion_tokens": 1088,
+        "completion_tokens_details": {
+          "accepted_prediction_tokens": 0,
+          "audio_tokens": 0,
+          "reasoning_tokens": 659,
+          "rejected_prediction_tokens": 0
+        },
+        "prompt_tokens": 16771,
+        "prompt_tokens_details": {
+          "audio_tokens": 0,
+          "cache_write_tokens": 15668,
+          "cached_tokens": 1100
+        },
+        "total_tokens": 17859
+      }
     }
   ],
   "failure_kind": "structured_response",
-  "findings": [],
+  "findings": [
+    {
+      "location": "First quoted letter, paragraph beginning “By the way”",
+      "severity": "major",
+      "source_quote": "“wash the dishes and wait on daddy at home”",
+      "suggested_fix": "Replace «να πλένω τα πιάτα και να περιμένω τον μπαμπά στο σπίτι» with «να πλένω τα πιάτα και να υπηρετώ τον μπαμπά στο σπίτι» to preserve the meaning that she would be serving him.",
+      "translation_quote": "«να πλένω τα πιάτα και να περιμένω τον μπαμπά στο σπίτι»"
+    },
+    {
+      "location": "Reply to S. S., paragraph beginning “And suddenly a lot of the ‘rules’ will make sense”",
+      "severity": "major",
+      "source_quote": "“tell them how the Super Bowl is really Jacob’s bowl of pottage”",
+      "suggested_fix": "Replace «το Super Bowl είναι στην πραγματικότητα το πιάτο με τα πρωτοτόκια του Ιακώβ» with «το Super Bowl είναι στην πραγματικότητα το μπολ με το φαγητό του Ιακώβ»; preferably use «φακή» or «φακές» to convey “pottage” as stew, not the birthright itself.",
+      "translation_quote": "«το Super Bowl είναι στην πραγματικότητα το πιάτο με τα πρωτοτόκια του Ιακώβ»"
+    },
+    {
+      "location": "Section 5, paragraph beginning “To be sure, many of today’s Anabaptist churches”",
+      "severity": "major",
+      "source_quote": "“Some have went belly-up by compromising”",
+      "suggested_fix": "Replace «Κάποιες χρεοκόπησαν συμβιβαζόμενες» with «Κάποιες κατέρρευσαν λόγω συμβιβασμών» to avoid adding a claim of financial bankruptcy.",
+      "translation_quote": "«Κάποιες χρεοκόπησαν συμβιβαζόμενες»"
+    }
+  ],
   "id": "76713e190c5f766f1e1d1d7e8366cfb4",
   "issue_id": "5ba8507d-53a4-5863-9900-c3f62898ad44",
   "language": "ell",
@@ -120,11 +161,13 @@
     }
   },
   "protected": false,
+  "quality_score": 91,
   "rejection_reason": "Audit the full candidate against the authoritative English and substantiate each finding",
   "review_attempts": 1,
   "review_model": "gpt-6-luna",
+  "review_model_actual": "gpt-6-luna",
   "source_snapshot": "state/sources/ab74dc7778f095413d00e94312a98b345fcea40e959334f89b8d8c260e87eeb3.json",
-  "stage": "review1",
+  "stage": "correct",
   "stage_budget": {
     "initial_stage": "translate",
     "max_candidate_bytes": 120000,
@@ -138,7 +181,7 @@
     "total_reserved_usd": 0.129563,
     "version": 1
   },
-  "status": "in_batch",
+  "status": "queued",
   "translation_attempts": 1,
   "translation_key": "831c083607843ad010030a0923eccd8ccba89b3bd54a7d030200b178650ab16f",
   "translation_model_actual": "gpt-6-luna"

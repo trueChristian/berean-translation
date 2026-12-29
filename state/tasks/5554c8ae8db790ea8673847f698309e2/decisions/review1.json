@@ -1,0 +1,21 @@
+{
+  "findings": [
+    {
+      "location": "Первый абзац",
+      "severity": "minor",
+      "source_quote": "we saw the first robin",
+      "suggested_fix": "Неужели только на прошлой неделе мы увидели первую малиновку?",
+      "translation_quote": "мы увидели первого малиновка"
+    },
+    {
+      "location": "Первый абзац",
+      "severity": "minor",
+      "source_quote": "the last colorful leaves flutter to the ground",
+      "suggested_fix": "Один за другим последние разноцветные листья слетают на землю",
+      "translation_quote": "Один за другим последние разноцветные листья порхают на землю"
+    }
+  ],
+  "outcome": "quality_pass",
+  "reason": null,
+  "stage": "review1"
+}

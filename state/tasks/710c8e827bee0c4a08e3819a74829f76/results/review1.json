@@ -1,0 +1,38 @@
+{
+  "provenance": {
+    "model": "gpt-6-luna",
+    "request_id": "f6d1fa25-e99d-40b0-9828-bb6429394ac8",
+    "response_id": "chatcmpl-F0XLg0C2ZhCwvsy2smKkVMTfCUm1i",
+    "usage": {
+      "completion_tokens": 1135,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 939,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 5692,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 4589,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 6827
+    }
+  },
+  "received_at": "2026-12-29T19:56:25+00:00",
+  "result": {
+    "findings": [
+      {
+        "location": "HTML, paragraph beginning «Nei, vi kan ikke gå fram»",
+        "severity": "minor",
+        "source_quote": "all this unproved and untried armor of the flesh",
+        "suggested_fix": "Endre «all denne uprøvde og uprøvde rustningen av kjødet» til «all denne uprøvde og uprøvde rustningen av kjødet»? Nei: bruk «all denne uprøvde rustningen av kjødet» eller «all denne uprøvde, uprøvde rustningen av kjødet» only if preserving repetition is intended; better distinguish the source terms as «all denne uprøvde og utestede rustningen av kjødet».",
+        "translation_quote": "all denne uprøvde og uprøvde rustningen av kjødet"
+      }
+    ],
+    "findings_complete": true,
+    "passed": true,
+    "score": 98
+  }
+}

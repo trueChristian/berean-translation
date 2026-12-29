@@ -1,0 +1,32 @@
+{
+  "received_at": "2026-12-29T19:56:16+00:00",
+  "response": {
+    "content": "{\"findings\":[{\"location\":\"HTML, list item beginning “Vlucht”\",\"severity\":\"major\",\"source_quote\":\"“If you find yourself in any compromising situation flee!”\",\"suggested_fix\":\"Replace “in een situatie bevindt waarin je in gevaar komt” with “in een compromitterende situatie bevindt” to preserve the instruction to flee any situation that could compromise you, not only one that puts you in danger.\",\"translation_quote\":\"“Als je je in een situatie bevindt waarin je in gevaar komt, vlucht dan!”\"},{\"location\":\"HTML, list item beginning “Besef”\",\"severity\":\"minor\",\"source_quote\":\"“you can decide not to give in.”\",\"suggested_fix\":\"Change “you kunt besluiten” to “je kunt besluiten”.\",\"translation_quote\":\"“you kunt besluiten niet toe te geven.”\"}],\"findings_complete\":true,\"passed\":false,\"score\":94}",
+    "content_bytes": 836,
+    "content_evidence_truncated": false,
+    "content_sha256": "39048ab61a0944cb816a0b9b98c1e5e7781938398ec6107f00884444638b6526",
+    "finish_reason": "stop",
+    "model": "gpt-6-luna",
+    "outcome": "structured_response",
+    "provider_failure": null,
+    "usage": {
+      "completion_tokens": 808,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 610,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 3603,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 2500,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 4411
+    }
+  },
+  "review_attempts": 1,
+  "stage": "review1",
+  "translation_attempts": 1
+}

@@ -1,0 +1,45 @@
+{
+  "provenance": {
+    "model": "gpt-6-luna",
+    "request_id": "2669c8dc-7a4a-4378-b71a-0e7b4f1d6e45",
+    "response_id": "chatcmpl-F0XLd7APG9yMaLXmG6pne3sIqBTjv",
+    "usage": {
+      "completion_tokens": 896,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 723,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 5770,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 4667,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 6666
+    }
+  },
+  "received_at": "2026-12-29T19:56:14+00:00",
+  "result": {
+    "findings": [
+      {
+        "location": "Image alt text",
+        "severity": "minor",
+        "source_quote": "Illustration of David removing armor before soldiers",
+        "suggested_fix": "Illustrazione di Davide che si toglie l’armatura davanti ai soldati",
+        "translation_quote": "Illustrazione di Davide che si toglie l’armatura prima della battaglia"
+      },
+      {
+        "location": "Paragraph 6",
+        "severity": "minor",
+        "source_quote": "the powerless weapons and defense of an apostate church",
+        "suggested_fix": "le armi impotenti e la difesa impotente di una chiesa apostata",
+        "translation_quote": "l’arma e la difesa impotenti di una chiesa apostata"
+      }
+    ],
+    "findings_complete": true,
+    "passed": true,
+    "score": 98
+  }
+}

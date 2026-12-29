@@ -1,0 +1,14 @@
+{
+  "findings": [
+    {
+      "location": "Paragraph beginning « La croix que Jésus nous demande de porter n’est pas l’ascétisme. »",
+      "severity": "minor",
+      "source_quote": "“Ascetism is self-flagellation with an intention to merit favor with God.”",
+      "suggested_fix": "« L’ascétisme consiste à se flageller dans l’intention de mériter la faveur de Dieu. »",
+      "translation_quote": "« L’ascétisme consiste à se mortifier soi-même dans l’intention de mériter la faveur de Dieu. »"
+    }
+  ],
+  "outcome": "complete",
+  "reason": null,
+  "stage": "terminal"
+}

@@ -1,0 +1,32 @@
+{
+  "received_at": "2026-12-29T19:56:11+00:00",
+  "response": {
+    "content": "{\"findings\":[{\"location\":\"Paragraph beginning “First, the water”\",\"severity\":\"major\",\"source_quote\":\"“Water does two things to a fire: smothers it and cools it.”\",\"suggested_fix\":\"Replace “huufunika na kuuzima, na kuupoza” with “huikosesha hewa kwa kuiziba na kuipoza” to preserve the two distinct effects: smothering and cooling.\",\"translation_quote\":\"“Maji hufanya mambo mawili kwa moto: huufunika na kuuzima, na kuupoza.”\"},{\"location\":\"Paragraph beginning “First, the water”; paragraph beginning “Now the foam”\",\"severity\":\"major\",\"source_quote\":\"“fuel, heat, and oxygen”; “preventing oxygen from meeting the fuel”\",\"suggested_fix\":\"In both places, translate “fuel” as the combustible material, for example “kitu kinachoweza kuwaka,” rather than “nishati ya kuwaka.”\",\"translation_quote\":\"“nishati ya kuwaka, joto, na oksijeni”; “oksijeni kukutana na nishati ya kuwaka”\"},{\"location\":\"Scripture quotation, Rev. 2:5\",\"severity\":\"major\",\"source_quote\":\"“Remember therefore from whence thou art fallen”\",\"suggested_fix\":\"Replace “kumbuka ulikotoka” with “kumbuka ulipoanguka” to retain the printed meaning, “remember where you have fallen from.”\",\"translation_quote\":\"“Basi, kumbuka ulikotoka”\"}],\"findings_complete\":true,\"passed\":false,\"score\":89}",
+    "content_bytes": 1325,
+    "content_evidence_truncated": false,
+    "content_sha256": "7b71b202c891ea46d59ba19c3e6e6d7a949f1dc598ac8783969299057a13345d",
+    "finish_reason": "stop",
+    "model": "gpt-6-luna",
+    "outcome": "structured_response",
+    "provider_failure": null,
+    "usage": {
+      "completion_tokens": 1222,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 871,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 5246,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 4143,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 6468
+    }
+  },
+  "review_attempts": 1,
+  "stage": "review1",
+  "translation_attempts": 1
+}

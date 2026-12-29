@@ -1,0 +1,32 @@
+{
+  "received_at": "2026-12-29T19:56:28+00:00",
+  "response": {
+    "content": "{\"findings\":[{\"location\":\"Abschnitt „Die Wahrheit“, Absatz über die Sünde des Leibes\",\"severity\":\"minor\",\"source_quote\":\"“which God or god we will serve”\",\"suggested_fix\":\"„welchem Gott oder welchem Gott wir dienen werden“\",\"translation_quote\":\"„welchem Gott oder gott wir dienen werden“\"}],\"findings_complete\":true,\"passed\":true,\"score\":98}",
+    "content_bytes": 359,
+    "content_evidence_truncated": false,
+    "content_sha256": "ae4d0e132aefa24ba030f5c9db85fdefa8a8ca9245ab986b255013cf4c68ef59",
+    "finish_reason": "stop",
+    "model": "gpt-6-luna",
+    "outcome": "structured_response",
+    "provider_failure": null,
+    "usage": {
+      "completion_tokens": 1023,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 920,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 10660,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 9557,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 11683
+    }
+  },
+  "review_attempts": 1,
+  "stage": "review1",
+  "translation_attempts": 1
+}

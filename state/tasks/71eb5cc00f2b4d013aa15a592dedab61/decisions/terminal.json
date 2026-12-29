@@ -1,0 +1,21 @@
+{
+  "findings": [
+    {
+      "location": "List, item beginning “who have the anguish...”",
+      "severity": "minor",
+      "source_quote": "“lost/apostate souls”",
+      "suggested_fix": "Replace “verlore/apostate siele” with “verlore/afvallige siele”.",
+      "translation_quote": "“verlore/apostate siele”"
+    },
+    {
+      "location": "Paragraph beginning “The people are being destroyed...”",
+      "severity": "minor",
+      "source_quote": "“they now read romance novels”",
+      "suggested_fix": "Use “romanse-romans” or another clear Afrikaans equivalent for “romance novels,” rather than the broader “romanse”.",
+      "translation_quote": "“lees hulle nou romanse”"
+    }
+  ],
+  "outcome": "complete",
+  "reason": null,
+  "stage": "terminal"
+}

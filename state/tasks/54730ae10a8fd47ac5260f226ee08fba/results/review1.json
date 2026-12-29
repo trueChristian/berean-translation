@@ -1,0 +1,45 @@
+{
+  "provenance": {
+    "model": "gpt-6-luna",
+    "request_id": "b031228a-d720-4d0c-bd09-d7bd87cba6a4",
+    "response_id": "chatcmpl-F0XLdWOZtNgQLrukbaINC7Dlg6zzj",
+    "usage": {
+      "completion_tokens": 907,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 638,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 6259,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 5156,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 7166
+    }
+  },
+  "received_at": "2026-12-29T19:56:08+00:00",
+  "result": {
+    "findings": [
+      {
+        "location": "Romans 5:21 quotation and explanatory paragraph on «justification»",
+        "severity": "major",
+        "source_quote": "“justification” ... “made (i.e., actually, truly transformed) from an unjust person into a righteous person by God”",
+        "suggested_fix": "Use «rettferdiggjørelse» for «justification» throughout this quotation and explanation, including «rettferdiggjørelse til liv», so the term consistently names the transformation the author describes.",
+        "translation_quote": "«frifinnelse» ... «gjort ... fra et urettferdig menneske til et rettferdig menneske»; «frifinnelse til liv»"
+      },
+      {
+        "location": "Paragraph beginning «Once the co-regency of sin and death...»; quotation of Romans 5:21",
+        "severity": "major",
+        "source_quote": "“as sin hath reigned unto death”",
+        "suggested_fix": "Render «unto death» as «fram mot døden» or «med døden som mål» rather than saying sin reigned «ved døden».",
+        "translation_quote": "«Slik synden hersket ved døden»"
+      }
+    ],
+    "findings_complete": true,
+    "passed": false,
+    "score": 91
+  }
+}

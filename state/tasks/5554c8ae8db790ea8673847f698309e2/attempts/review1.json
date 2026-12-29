@@ -1,0 +1,32 @@
+{
+  "received_at": "2026-12-29T19:56:09+00:00",
+  "response": {
+    "content": "{\"findings\":[{\"location\":\"Первый абзац\",\"severity\":\"minor\",\"source_quote\":\"we saw the first robin\",\"suggested_fix\":\"Неужели только на прошлой неделе мы увидели первую малиновку?\",\"translation_quote\":\"мы увидели первого малиновка\"},{\"location\":\"Первый абзац\",\"severity\":\"minor\",\"source_quote\":\"the last colorful leaves flutter to the ground\",\"suggested_fix\":\"Один за другим последние разноцветные листья слетают на землю\",\"translation_quote\":\"Один за другим последние разноцветные листья порхают на землю\"}],\"findings_complete\":true,\"passed\":true,\"score\":97}",
+    "content_bytes": 762,
+    "content_evidence_truncated": false,
+    "content_sha256": "67397bd674ef4d2d0d850e031395f68ad762a5417d9a57605025097ea8707422",
+    "finish_reason": "stop",
+    "model": "gpt-6-luna",
+    "outcome": "structured_response",
+    "provider_failure": null,
+    "usage": {
+      "completion_tokens": 698,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 545,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 3367,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 2264,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 4065
+    }
+  },
+  "review_attempts": 1,
+  "stage": "review1",
+  "translation_attempts": 1
+}

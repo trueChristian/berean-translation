@@ -1,0 +1,32 @@
+{
+  "received_at": "2026-12-29T19:56:06+00:00",
+  "response": {
+    "content": "{\"findings\":[{\"location\":\"Paragraf 2\",\"severity\":\"minor\",\"source_quote\":\"“Self-pity is seldom deserved”\",\"suggested_fix\":\"“Mengasihani diri sendiri jarang beralasan”\",\"translation_quote\":\"“Mengasihani diri sendiri jarang pantas dilakukan”\"}],\"findings_complete\":true,\"passed\":true,\"score\":98}",
+    "content_bytes": 304,
+    "content_evidence_truncated": false,
+    "content_sha256": "94b6a4f31b9e5055aa0b257d645f216d12a999eb80be2e15a389c11cd9a82363",
+    "finish_reason": "stop",
+    "model": "gpt-6-luna",
+    "outcome": "structured_response",
+    "provider_failure": null,
+    "usage": {
+      "completion_tokens": 562,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 470,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 3893,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 2790,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 4455
+    }
+  },
+  "review_attempts": 1,
+  "stage": "review1",
+  "translation_attempts": 1
+}

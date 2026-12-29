@@ -5,7 +5,6 @@
   "autonomous_recovery": false,
   "base_html_sha256": null,
   "base_metadata_sha256": null,
-  "batch": "cc85330c4f0b4bc3ab6bf288e0ffea4f",
   "campaign": "auto-7b6003d0ed86329482c50ebb2647951fb6a770eaa0f8e522466c5afc2e0a1b2e",
   "created_at": "2026-12-04T12:24:36+00:00",
   "events": [
@@ -28,10 +27,52 @@
         },
         "total_tokens": 10204
       }
+    },
+    {
+      "model": "gpt-6-luna",
+      "stage": "review1",
+      "usage": {
+        "completion_tokens": 1302,
+        "completion_tokens_details": {
+          "accepted_prediction_tokens": 0,
+          "audio_tokens": 0,
+          "reasoning_tokens": 909,
+          "rejected_prediction_tokens": 0
+        },
+        "prompt_tokens": 10558,
+        "prompt_tokens_details": {
+          "audio_tokens": 0,
+          "cache_write_tokens": 9455,
+          "cached_tokens": 1100
+        },
+        "total_tokens": 11860
+      }
     }
   ],
   "failure_kind": "structured_response",
-  "findings": [],
+  "findings": [
+    {
+      "location": "본문, 물리적 방사선 설명 단락",
+      "severity": "major",
+      "source_quote": "“X-rays or gamma rays, which are in fact only very short frequencies of electromagnetic waves.”",
+      "suggested_fix": "“X선이나 감마선도 아닙니다. 이들은 사실 전자기파 가운데 주파수가 매우 높은 것들입니다.”",
+      "translation_quote": "“X선과 감마선은 사실 전자기파 가운데 파장이 매우 짧은 것들입니다.”"
+    },
+    {
+      "location": "본문, 성경적 선택지 3번; ‘다시 방사감지술로 돌아가서 …’ 단락",
+      "severity": "major",
+      "source_quote": "“Radiesthesia is witchcraft or divination.”; “These are evidences that radiesthesia is either fable or witchcraft.”",
+      "suggested_fix": "두 곳의 “마술”을 “주술”로 바꾸어 각각 “방사감지술은 주술이나 점술이다”와 “방사감지술이 허구이거나 주술이라는 증거”로 옮기십시오.",
+      "translation_quote": "“방사감지술은 마술이나 점술이다.”; “방사감지술이 허구이거나 마술이라는 증거입니다.”"
+    },
+    {
+      "location": "이미지 설명, 앨버트 에이브럼스 사진 캡션",
+      "severity": "minor",
+      "source_quote": "“dean of the 20-century charlatans”",
+      "suggested_fix": "인용 표현을 “20세기 사기꾼들의 대부”로 표기하십시오.",
+      "translation_quote": "“20<sup>th</sup>세기 사기꾼들의 대부”"
+    }
+  ],
   "id": "6d2cdb6f1e84d8c6b0fe1443796cd4d5",
   "issue_id": "5ba8507d-53a4-5863-9900-c3f62898ad44",
   "language": "kor",
@@ -120,11 +161,13 @@
     }
   },
   "protected": false,
+  "quality_score": 91,
   "rejection_reason": "Audit the full candidate against the authoritative English and substantiate each finding",
   "review_attempts": 1,
   "review_model": "gpt-6-luna",
+  "review_model_actual": "gpt-6-luna",
   "source_snapshot": "state/sources/c035f91b1ad3df3174195b52c718821c97b0e56796859a65f2aa7b14651bac9b.json",
-  "stage": "review1",
+  "stage": "correct",
   "stage_budget": {
     "initial_stage": "translate",
     "max_candidate_bytes": 120000,
@@ -138,7 +181,7 @@
     "total_reserved_usd": 0.090863,
     "version": 1
   },
-  "status": "in_batch",
+  "status": "queued",
   "translation_attempts": 1,
   "translation_key": "f7d201b3ddfadcf11bbcf9f103cb7a9499d4c3b454c671ed021aee3aa76cde15",
   "translation_model_actual": "gpt-6-luna"
