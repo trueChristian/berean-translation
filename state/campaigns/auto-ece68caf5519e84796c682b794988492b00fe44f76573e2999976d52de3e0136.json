@@ -1,5 +1,5 @@
 {
-  "automatic_acceptance_complete": false,
+  "automatic_acceptance_complete": true,
   "automatic_allocation_before_usd": 2837.015036,
   "automatic_allocation_index": 2673,
   "automatic_allocation_usd": 2.991257,
@@ -2674,6 +2674,8 @@
     "total_reserved_usd": 2.991257,
     "version": 2
   },
-  "status": "acceptance_incomplete",
-  "tasks": []
+  "status": "active",
+  "tasks": [
+    "edc47cf7c89aa0811347111fc59c63e4"
+  ]
 }
