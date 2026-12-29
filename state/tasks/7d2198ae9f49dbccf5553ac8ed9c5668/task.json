@@ -5,7 +5,6 @@
   "autonomous_recovery": true,
   "base_html_sha256": null,
   "base_metadata_sha256": null,
-  "batch": "ae453dbd1722484995e3f92c3af72b35",
   "campaign": "auto-77be33ca9ed254b3dca277d714f0ef66aaf84061ff7e0a05c48792e051318cbb",
   "created_at": "2026-12-09T22:33:37+00:00",
   "events": [
@@ -28,32 +27,31 @@
         },
         "total_tokens": 18686
       }
+    },
+    {
+      "model": "gpt-6.1-sol",
+      "stage": "review2",
+      "usage": {
+        "completion_tokens": 76,
+        "completion_tokens_details": {
+          "accepted_prediction_tokens": 0,
+          "audio_tokens": 0,
+          "reasoning_tokens": 44,
+          "rejected_prediction_tokens": 0
+        },
+        "prompt_tokens": 12120,
+        "prompt_tokens_details": {
+          "audio_tokens": 0,
+          "cache_write_tokens": 11017,
+          "cached_tokens": 1100
+        },
+        "total_tokens": 12196
+      }
     }
   ],
   "failure_kind": "structured_response",
-  "findings": [
-    {
-      "location": "HTML, paragraph beginning «Oltre 700 anni prima…», citazione di Isaia 9:5-7",
-      "severity": "major",
-      "source_quote": "«For every battle of the warrior is with confused noise, and garments rolled in blood; but this shall be with burning and fuel of fire.»",
-      "suggested_fix": "Rendi l’immagine del testo stampato, per esempio: «Ogni battaglia del guerriero è accompagnata da rumore confuso e da vesti intrise di sangue; ma tutto questo sarà dato alle fiamme e consumato dal fuoco.»",
-      "translation_quote": "«Ogni calzatura da guerra calpestata con fracasso e ogni mantello avvolto nel sangue saranno dati alle fiamme, saranno preda del fuoco.»"
-    },
-    {
-      "location": "HTML, paragrafo che cita Romani 4:20-22",
-      "severity": "major",
-      "source_quote": "«He staggered not at the promise of God through unbelief; but was strong in faith, giving glory to God; And being fully persuaded, that, what he had promised, he was able also to perform.»",
-      "suggested_fix": "Elimina l’inciso sul corpo di Abramo e sul grembo di Sara, che non compare nel testo inglese citato; traduci soltanto le parole riportate nella fonte, mantenendo Romani 4:20-22.",
-      "translation_quote": "«Egli non vacillò nella fede, considerando il proprio corpo ormai svigorito — aveva quasi cent’anni — e il grembo di Sara ormai morto; davanti alla promessa di Dio non vacillò per incredulità, ma fu fortificato nella fede e diede gloria a Dio, pienamente convinto che quanto aveva promesso era anche in grado di compierlo.»"
-    },
-    {
-      "location": "HTML, ultimo paragrafo, citazione di Giacomo 4:4-6",
-      "severity": "major",
-      "source_quote": "«The spirit that dwelleth in us lusteth to envy?»",
-      "suggested_fix": "Traduci il senso del testo inglese stampato senza aggiungere che lo Spirito è stato fatto abitare in noi; per esempio: «Lo spirito che dimora in noi brama fino all’invidia?»",
-      "translation_quote": "«Lo Spirito che egli ha fatto abitare in noi ci brama fino alla gelosia?»"
-    }
-  ],
+  "findings": [],
+  "finished_at": "2026-12-29T15:02:15+00:00",
   "id": "7d2198ae9f49dbccf5553ac8ed9c5668",
   "issue_id": "8a34209c-181e-45e2-be87-cf0643e863b8",
   "language": "ita",
@@ -142,9 +140,11 @@
     }
   },
   "protected": false,
+  "quality_score": 99,
   "rejection_reason": "Audit the full candidate against the authoritative English and substantiate each finding",
   "review_attempts": 1,
   "review_model": "gpt-6.1-sol",
+  "review_model_actual": "gpt-6.1-sol",
   "source_snapshot": "state/sources/32a853d80b133fcd40125ffb5e0292470de3c602e58ea6346efd8e0370078025.json",
   "stage": "review2",
   "stage_budget": {
@@ -158,7 +158,7 @@
     "total_reserved_usd": 0.61526,
     "version": 1
   },
-  "status": "in_batch",
+  "status": "complete",
   "translation_attempts": 1,
   "translation_key": "7c29b8d0de5ad1c38420586cd9dab6d5a2574d723151a4e81559a29c426d530e",
   "translation_model_actual": "gpt-6.1-sol"
