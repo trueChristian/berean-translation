@@ -1,0 +1,175 @@
+{
+  "findings": [
+    {
+      "location": "html, Luke 9:3 quotation",
+      "severity": "critical",
+      "source_quote": "Take nothing for your journey, neither staves, nor scrip, neither bread, neither money",
+      "suggested_fix": "উদ্ধৃত অংশটি করুন: “যাত্রার জন্য কিছুই নিয়ো না—লাঠি নয়, ঝুলি নয়, রুটি নয়, টাকাও নয়; আর প্রত্যেকের জন্য দুটি পোশাকও রেখো না”। বর্তমান <em> ট্যাগ ও পদসংখ্যা অক্ষুণ্ণ রাখুন।",
+      "translation_quote": "যাত্রায় কিছুও নাও, লাঠি নাও, ঝোনা নাও, রুটি নাও, টাকা নাও"
+    },
+    {
+      "location": "html, paragraph beginning “Just as there are laws in nature”",
+      "severity": "critical",
+      "source_quote": "Jesus is the embodiment of these truths.",
+      "suggested_fix": "বাক্যটি করুন: “যিশু এই সত্যগুলোর মূর্ত প্রকাশ।”",
+      "translation_quote": "যিশু এই সত্যগুলোর অন্তরায়।"
+    },
+    {
+      "location": "html, paragraph beginning “Peter’s actions were not logical”",
+      "severity": "major",
+      "source_quote": "From baptism, to communion, to foot washing, to anointing with oil",
+      "suggested_fix": "তালিকাটি করুন: “বাপ্তিস্ম থেকে শুরু করে প্রভুর ভোজ, পা ধোয়ানো ও তেল দিয়ে অভিষেক”।",
+      "translation_quote": "অভিষেক থেকে শুরু করে, নাতি গ্রহণ, পাদ ধোয়া, তেল দেওয়া"
+    },
+    {
+      "location": "html, paragraph beginning “Peter’s boat was his security”",
+      "severity": "major",
+      "source_quote": "In reckless abandonment he stepped off her deck",
+      "suggested_fix": "করুন: “সব পরোয়া ছেড়ে তিনি নৌকার ডেক থেকে নেমে গেলেন… এবং একটি অলৌকিক ঘটনা ঘটল।”",
+      "translation_quote": "নির্দয়ভাবে তিনি নৌকার ডেকে লাফ দিলেন"
+    },
+    {
+      "location": "html, first prose paragraph, Matthew 14:22 quotation",
+      "severity": "major",
+      "source_quote": "Jesus constrained his disciples to get into a ship, and to go before him unto the other side, while he sent the multitudes away",
+      "suggested_fix": "উদ্ধৃতির পাঠ করুন: “...যিশু তৎক্ষণাৎ তাঁর শিষ্যদের নৌকায় উঠতে এবং তাঁর আগে অপর পারে যেতে বাধ্য করলেন, আর সেই সময় তিনি জনতাকে বিদায় দিলেন”। বিদ্যমান <em> ট্যাগ ও পদসংখ্যা রাখুন।",
+      "translation_quote": "যিশু সাথে সাথে তাঁর শিষ্যদের বলিল, নৌকায় চড়ে জলে পার হও; এবং লোকদের ছাড়িয়া গেল"
+    },
+    {
+      "location": "html, paragraph beginning “Peter was responding”",
+      "severity": "major",
+      "source_quote": "faith is our response to the clear call of God on our lives ... when God may not be in it at all",
+      "suggested_fix": "সংশ্লিষ্ট অংশগুলো করুন: “বিশ্বাস হলো আমাদের জীবনে ঈশ্বরের স্পষ্ট আহ্বানের প্রতি আমাদের সাড়া” এবং “অথচ তাতে ঈশ্বরের ইচ্ছা আদৌ নাও থাকতে পারে”।",
+      "translation_quote": "বিশ্বাস হলো ঈশ্বরের জীবনে দেয়া স্পষ্ট আহ্বানের প্রতি আমাদের প্রতিক্রিয়া ... অথচ ঈশ্বর সেখানে নেই"
+    },
+    {
+      "location": "html, paragraph beginning “If you want to be a man of faith”",
+      "severity": "major",
+      "source_quote": "Take God at His Word.",
+      "suggested_fix": "বাক্যটি করুন: “ঈশ্বরের কথায় সম্পূর্ণ ভরসা রাখো।”",
+      "translation_quote": "ঈশ্বরকে তাঁর বাক্যের ওপর নাও।"
+    },
+    {
+      "location": "html, paragraph beginning “You do not need to go into foreign missions”",
+      "severity": "major",
+      "source_quote": "Men of faith are men of action",
+      "suggested_fix": "করুন: “বিশ্বাসী পুরুষরা কর্মতৎপর মানুষ”।",
+      "translation_quote": "বিশ্বাসী পুরুষরা কাজী"
+    },
+    {
+      "location": "html, paragraph beginning “Peter’s actions were not logical”, final sentence",
+      "severity": "major",
+      "source_quote": "The significance and the power of each lies in the doing of it with a heart of obedient faith, not in the thing itself.",
+      "suggested_fix": "বাক্যটি করুন: “প্রতিটির তাৎপর্য ও শক্তি বিষয়টির নিজের মধ্যে নয়, বরং আনুগত্যপূর্ণ বিশ্বাস নিয়ে তা পালন করার মধ্যে নিহিত।”",
+      "translation_quote": "প্রতিটির তাৎপর্য ও শক্তি তার নিজস্বাকারে নয়, বরং তা একটি আনুগত বিশ্বাসের হৃৎপিণ্ডে করে কাজে নিহিত।"
+    },
+    {
+      "location": "html, paragraph beginning “So it is with many aspects”",
+      "severity": "major",
+      "source_quote": "We reason away the nonconformed lifestyle. ... Jesus and the apostles taught it",
+      "suggested_fix": "সংশ্লিষ্ট বাক্যাংশগুলো করুন: “আমরা জগতের রীতির অনুগামী না হওয়ার জীবনধারাকে যুক্তি দিয়ে বাতিল করি” এবং “যিশু ও তাঁর প্রেরিতরা তা শিখিয়েছেন”।",
+      "translation_quote": "আমরা অপ্রকৃত জীবনধারাকে যুক্তি দিয়ে মুছে ফেলি। ... যিশু ও তাঁর দাসরা তা শিখিয়েছেন"
+    },
+    {
+      "location": "html, Hebrews 11 introduction and quotation",
+      "severity": "major",
+      "source_quote": "In Hebrews 11 ... faith is the substance of things hoped for, the evidence of things not seen",
+      "suggested_fix": "ভূমিকায় “হিব্রু ১১” বদলে “ইব্রীয় ১১” করুন। উদ্ধৃতির পাঠ করুন: “...বিশ্বাস হলো প্রত্যাশিত বিষয়গুলোর নিশ্চয়তা এবং অদৃশ্য বিষয়গুলোর প্রমাণ”। <em> ট্যাগ ও 11:1 অক্ষুণ্ণ রাখুন।",
+      "translation_quote": "হিব্রু ১১-এ ... বিশ্বাস হলো যে জিনিসগুলোর বিষয় বস্তু যেগুলোর আশা করা হয়, এবং অদৃশ্য জিনিসগুলোর প্রমাণ"
+    },
+    {
+      "location": "html, paragraph immediately following Hebrews 11:1",
+      "severity": "major",
+      "source_quote": "It is our faith that is the substance and our faith that is the evidence of spiritual realities.",
+      "suggested_fix": "করুন: “আমাদের বিশ্বাসই আত্মিক বাস্তবতাগুলোর নিশ্চয়তা এবং আমাদের বিশ্বাসই সেগুলোর প্রমাণ।”",
+      "translation_quote": "আমাদের বিশ্বাসই বস্তু এবং আমাদের বিশ্বাসই আত্মিক বাস্তবতাগুলোর প্রমাণ।"
+    },
+    {
+      "location": "html, John 1:1 quotation",
+      "severity": "major",
+      "source_quote": "In the beginning was the Word [Logos]",
+      "suggested_fix": "উদ্ধৃতির শুরুটি করুন: “আদিতে বাক্য [লোগোস] ছিলেন”।",
+      "translation_quote": "আপনি শুরুতেই ছিল বাক্য [লোগোস]"
+    },
+    {
+      "location": "html, 1 Corinthians 2:14 quotation",
+      "severity": "major",
+      "source_quote": "because they are spiritually discerned",
+      "suggested_fix": "করুন: “কারণ সেগুলো আত্মিকভাবে বিচার করে বুঝতে হয়”।",
+      "translation_quote": "কারণ সেগুলি আত্মিক ভাবেই বিচক্ষণ হয়"
+    },
+    {
+      "location": "html, paragraph beginning “As Peter began to sink”",
+      "severity": "major",
+      "source_quote": "His plaintive cry revealed an absolute trust in his Lord.",
+      "suggested_fix": "বাক্যটি করুন: “তাঁর করুণ আর্তনাদ তাঁর প্রভুর প্রতি সম্পূর্ণ আস্থা প্রকাশ করল।”",
+      "translation_quote": "তার করুণ আহ্বান তাঁর প্রতি সম্পূর্ণ বিশ্বাস প্রকাশ করল।"
+    },
+    {
+      "location": "html, Matthew 14:33 quotation",
+      "severity": "major",
+      "source_quote": "then they that were in the ship came and worshipped him",
+      "suggested_fix": "করুন: “তখন নৌকায় যারা ছিলেন, তাঁরা এসে তাঁর উপাসনা করে বললেন”।",
+      "translation_quote": "তারা নৌকায় থাকিয়া তাঁকে নমস্কার করিয়া বলিল"
+    },
+    {
+      "location": "html, paragraph beginning “To live in harmony with the natural world”",
+      "severity": "major",
+      "source_quote": "we respect the law of gravity",
+      "suggested_fix": "করুন: “আমরা মাধ্যাকর্ষণের নিয়মকে সম্মান করি”।",
+      "translation_quote": "আমরা গভীরতাবেগের নিয়মকে সম্মান করি"
+    },
+    {
+      "location": "html, all Scripture-reference labels and first prose paragraph",
+      "severity": "minor",
+      "source_quote": "Matthew 14:28-29; Matthew 14:22; Matthew 14:25-27; Matthew 14:28; Luke 9:3; Luke 22:35; Matthew 14:30-32; Hebrews 11:1; John 1:1; John 16:13; 1 Corinthians 2:14; Matthew 14:31; Matthew 17:20; Matthew 14:32; Matthew 14:33; Galatians 6:2; Matthew writes",
+      "suggested_fix": "সব বর্তমান পদসংখ্যা, ক্রম ও অবস্থান রেখে বইয়ের নাম বাংলায় করুন: Matthew → মথি; Luke → লূক; Hebrews → ইব্রীয়; John → যোহন; 1 Corinthians → ১ করিন্থীয়; Galatians → গালাতীয়। প্রথম গদ্য অনুচ্ছেদের “Matthew লিখেছেন” করুন “মথি লিখেছেন”।",
+      "translation_quote": "Matthew 14:28-29; Matthew 14:22; Matthew 14:25-27; Matthew 14:28; Luke 9:3; Luke 22:35; Matthew 14:30-32; Hebrews 11:1; John 1:1; John 16:13; 1 Corinthians 2:14; Matthew 14:31; Matthew 17:20; Matthew 14:32; Matthew 14:33; Galatians 6:2; Matthew লিখেছেন"
+    },
+    {
+      "location": "html, opening blockquote and Matthew 14:25-27, 14:30-32 quotations",
+      "severity": "minor",
+      "source_quote": "And Peter answered him ... they were troubled ... when he saw the wind boisterous ... the wind ceased",
+      "suggested_fix": "“পিতরূসে” ও “পিতরূস” করুন “পিতর”; “ব্যথিত হলেন” করুন “বিচলিত হলেন”; “কিন্তু তিনি হূদয় করে দেখিলেন যে বাতাস ওঠে এবং সে আতংকিত হইল” করুন “কিন্তু প্রবল বাতাস দেখে তিনি ভয় পেলেন”; “বাতাস शांत হইয়া গেল” করুন “বাতাস শান্ত হয়ে গেল”।",
+      "translation_quote": "পিতরূসে ... পিতরূস ... ব্যথিত হলেন ... কিন্তু তিনি হূদয় করে দেখিলেন যে বাতাস ওঠে এবং সে আতংকিত হইল ... বাতাস शांत হইয়া গেল"
+    },
+    {
+      "location": "html, first prose paragraph",
+      "severity": "minor",
+      "source_quote": "Discipleship is not for cowards or the faint of heart",
+      "suggested_fix": "করুন: “শিষ্যত্ব কাপুরুষ বা দুর্বলচিত্ত মানুষের জন্য নয়”।",
+      "translation_quote": "শিষ্যত্ব দুর্বল হৃদয়ের লোক বা সাহসে খুঁজে না পাওয়াদের জন্য নয়"
+    },
+    {
+      "location": "html, paragraph beginning “Our forefathers in Europe”",
+      "severity": "minor",
+      "source_quote": "the journey of unreserved discipleship",
+      "suggested_fix": "“নিঃসংশয়ে শিষ্যত্বের পথ” বদলে “নিঃশর্ত শিষ্যত্বের পথ” করুন।",
+      "translation_quote": "নিঃসংশয়ে শিষ্যত্বের পথ"
+    },
+    {
+      "location": "html, paragraph beginning “We, in our western world”",
+      "severity": "minor",
+      "source_quote": "Humanistic philosophy is thinking that is devoid of spiritual reality… that is devoid of faith.",
+      "suggested_fix": "বাক্যটি করুন: “মানবতাবাদী দর্শন হলো এমন চিন্তা, যা আত্মিক বাস্তবতাবর্জিত… যা বিশ্বাসবর্জিত।”",
+      "translation_quote": "মানবতাবাদী দর্শন এমন চিন্তা যা আত্মিক বাস্তবতাকে উপেক্ষা করে… যে বিশ্বাসহীন।"
+    },
+    {
+      "location": "html, final Scripture quotation",
+      "severity": "minor",
+      "source_quote": "one another’s burdens",
+      "suggested_fix": "“একে অপরের বোঝা বাহন করি” বদলে “একে অপরের বোঝা বহন করি” করুন।",
+      "translation_quote": "একে অপরের বোঝা বাহন করি"
+    },
+    {
+      "location": "html, figure img alt",
+      "severity": "minor",
+      "source_quote": "Lightning beneath dark storm clouds over a field",
+      "suggested_fix": "শুধু alt-এর পাঠ করুন: “খেতের ওপর কালো ঝড়ের মেঘের নিচে বজ্রপাত”। অন্য সব img attribute অপরিবর্তিত রাখুন।",
+      "translation_quote": "কালো ঝড়মুখী মেঘের নিচে খেতের ওপর বজ্রবজ্রিপাত"
+    }
+  ],
+  "outcome": "quality_rejection",
+  "reason": null,
+  "stage": "review1"
+}
