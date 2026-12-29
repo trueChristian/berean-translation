@@ -1,0 +1,32 @@
+{
+  "received_at": "2026-12-29T19:09:29+00:00",
+  "response": {
+    "content": "{\"html\":\"<article data-article-id=\\\"cba5e203-d81e-40a3-a3be-690c4de11399\\\">\\n  <figure><img src=\\\"/images/articles/cba5e203-d81e-40a3-a3be-690c4de11399-1.jpg\\\" alt=\\\"צוקים מכוסי שלג מעל צמרותיהם הכהות של עצים ירוקי־עד.\\\"></figure>\\n  <p class=\\\"poem\\\"><strong>אני עומדת, אדוני;<br>ערפל מעוור את עיניי.<br>סלעים תלולים ומשוננים מלפנים, משמאל ומימין,<br>נמוכים, קודרים, עצומים, בלילה.<br>איפה הדרך?</strong></p>\\n  <p class=\\\"poem\\\"><strong>אני עומדת, אדוני;<br>הסלע השחור סוגר עליי מאחור.<br>מעל לראשי רוח מייללת<br>מצננת ומכבידה על הלב ועל הנפש.<br>אני פוחדת!</strong></p>\\n  <p class=\\\"poem\\\"><strong>הוא ענה לי, ועל פניו<br>הבעה של חסד שאין לתאר,<br>של אהבה מושלמת ומבינה,<br>שהסירה את כל תלונותיי.</strong></p>\\n  <p class=\\\"poem\\\"><strong>אני עומדת, אדוני;<br>מאז שדיברת, אדוני, אני רואה:<br>הקפת אותי — הסלעים האלה הם אתה!<br>ומכיוון שאהבתך מקיפה אותי,<br>אני עומדת ושרה.</strong></p>\\n</article>\\n\",\"section\":null,\"subtitle\":null,\"title\":\"אני עומדת\"}",
+    "content_bytes": 1348,
+    "content_evidence_truncated": false,
+    "content_sha256": "41660772537cc49fbc87bef2380e4302bf54af323505131f504aa74d0b9ceb77",
+    "finish_reason": "stop",
+    "model": "gpt-6-luna",
+    "outcome": "structured_response",
+    "provider_failure": null,
+    "usage": {
+      "completion_tokens": 651,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 241,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 1686,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 1683,
+        "cached_tokens": 0
+      },
+      "total_tokens": 2337
+    }
+  },
+  "review_attempts": 1,
+  "stage": "correct",
+  "translation_attempts": 2
+}

@@ -5,7 +5,6 @@
   "autonomous_recovery": false,
   "base_html_sha256": null,
   "base_metadata_sha256": null,
-  "batch": "6e84a90ecbeb4962ba3e2fdfe98b8a9f",
   "campaign": "auto-7b6003d0ed86329482c50ebb2647951fb6a770eaa0f8e522466c5afc2e0a1b2e",
   "created_at": "2026-12-04T12:24:36+00:00",
   "events": [
@@ -48,9 +47,30 @@
         },
         "total_tokens": 7803
       }
+    },
+    {
+      "model": "gpt-6-luna",
+      "stage": "correct",
+      "usage": {
+        "completion_tokens": 3201,
+        "completion_tokens_details": {
+          "accepted_prediction_tokens": 0,
+          "audio_tokens": 0,
+          "reasoning_tokens": 0,
+          "rejected_prediction_tokens": 0
+        },
+        "prompt_tokens": 6717,
+        "prompt_tokens_details": {
+          "audio_tokens": 0,
+          "cache_write_tokens": 6714,
+          "cached_tokens": 0
+        },
+        "total_tokens": 9918
+      }
     }
   ],
-  "failure_kind": "structured_response",
+  "failure": "HTML structure, IDs, links, or immutable attributes changed; first difference at signature[102]: source /article[1]/p[25]/br[7] ('start', 'br', ()); translation /article[1]/p[25] ('end', 'p')",
+  "failure_kind": "invalid_result",
   "findings": [
     {
       "location": "마지막 시 형식 문단, 제출자 표시",
@@ -67,6 +87,7 @@
       "translation_quote": "“우리 구속자 예수 그리스도”"
     }
   ],
+  "finished_at": "2026-12-29T19:09:30+00:00",
   "id": "30bf8603b8f6221e750e29cc5706be93",
   "issue_id": "5ba8507d-53a4-5863-9900-c3f62898ad44",
   "language": "kor",
@@ -175,7 +196,7 @@
     "total_reserved_usd": 0.088676,
     "version": 1
   },
-  "status": "in_batch",
+  "status": "not_ready",
   "translation_attempts": 2,
   "translation_key": "2e102ab0cbb7c62a1dbcf54e73534964d13a3ff230d606a740033b3e7b8521b8",
   "translation_model_actual": "gpt-6-luna"
