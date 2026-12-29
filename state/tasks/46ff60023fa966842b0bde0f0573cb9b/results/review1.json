@@ -1,0 +1,38 @@
+{
+  "provenance": {
+    "model": "gpt-6-luna",
+    "request_id": "994662c0-a51f-4e25-b525-86e0c8d72a09",
+    "response_id": "chatcmpl-F0WiV5KRmbivAkCZ9XtAj3EBKaN8V",
+    "usage": {
+      "completion_tokens": 593,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 461,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 7212,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 6109,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 7805
+    }
+  },
+  "received_at": "2026-12-29T19:10:28+00:00",
+  "result": {
+    "findings": [
+      {
+        "location": "Article, paragraph 2",
+        "severity": "minor",
+        "source_quote": "“Being able to preach in nearly any church, and to a captive audience”",
+        "suggested_fix": "Replace “gehoorsame gehoor” with wording that conveys “captive audience,” such as “’n gehoor wat nie kon weggaan nie” or “’n vasgekeerde gehoor.”",
+        "translation_quote": "“in byna enige kerk en voor ’n gehoorsame gehoor”"
+      }
+    ],
+    "findings_complete": true,
+    "passed": true,
+    "score": 98
+  }
+}

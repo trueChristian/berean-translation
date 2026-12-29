@@ -1,0 +1,21 @@
+{
+  "findings": [
+    {
+      "location": "HTML, second list item",
+      "severity": "major",
+      "source_quote": "God always provides a way of escape.",
+      "suggested_fix": "Заменить «Бог всегда указывает путь к спасению» на «Бог всегда предоставляет путь выхода» или «Бог всегда даёт возможность избежать искушения».",
+      "translation_quote": "Бог всегда указывает путь к спасению."
+    },
+    {
+      "location": "HTML, tenth list item",
+      "severity": "major",
+      "source_quote": "Minimize the temporary pleasures of sin.",
+      "suggested_fix": "Заменить «Не преувеличивайте временные удовольствия греха» на «Не придавайте чрезмерного значения временным удовольствиям греха» или «Уменьшайте в своих глазах временные удовольствия греха».",
+      "translation_quote": "Не преувеличивайте временные удовольствия греха."
+    }
+  ],
+  "outcome": "quality_rejection",
+  "reason": null,
+  "stage": "review1"
+}

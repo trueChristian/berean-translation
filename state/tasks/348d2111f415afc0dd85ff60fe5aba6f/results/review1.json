@@ -1,0 +1,38 @@
+{
+  "provenance": {
+    "model": "gpt-6-luna",
+    "request_id": "66279210-41d7-46ce-8983-41efb47da572",
+    "response_id": "chatcmpl-F0WhOOAJb7uEQesfFBzjAorZ8ZqNR",
+    "usage": {
+      "completion_tokens": 992,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 863,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 5064,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 3961,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 6056
+    }
+  },
+  "received_at": "2026-12-29T19:10:19+00:00",
+  "result": {
+    "findings": [
+      {
+        "location": "Part 2, poem stanza beginning «The fullness of thy grace receive»",
+        "severity": "major",
+        "source_quote": "The fullness of thy grace receive, / And simply to thy glory live;",
+        "suggested_fix": "Måtte de motta fylden av din nåde, / og leve enkelt til din ære;",
+        "translation_quote": "Motta fylden av din nåde, / og lev enkelt til din ære;"
+      }
+    ],
+    "findings_complete": true,
+    "passed": false,
+    "score": 93
+  }
+}

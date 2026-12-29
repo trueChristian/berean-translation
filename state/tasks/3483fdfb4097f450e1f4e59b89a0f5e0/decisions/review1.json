@@ -1,0 +1,14 @@
+{
+  "findings": [
+    {
+      "location": "HTML, section beginning “Dear Remnant,” paragraph ending “I thank God…”",
+      "severity": "major",
+      "source_quote": "“What has happened to what use to be holiness churches?”",
+      "suggested_fix": "Replace with: “¿Qué ha pasado con las iglesias del movimiento de santidad?”",
+      "translation_quote": "“¿Qué ha sido de aquellas iglesias que antes eran santas?”"
+    }
+  ],
+  "outcome": "quality_rejection",
+  "reason": null,
+  "stage": "review1"
+}

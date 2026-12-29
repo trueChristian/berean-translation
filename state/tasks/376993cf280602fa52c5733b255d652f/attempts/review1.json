@@ -1,0 +1,32 @@
+{
+  "received_at": "2026-12-29T19:10:21+00:00",
+  "response": {
+    "content": "{\"findings\":[{\"location\":\"본문 6번째 문단\",\"severity\":\"major\",\"source_quote\":\"“The kind folks of Toledo unselfishly gave us the ‘no strings—honest weight’ invention”\",\"suggested_fix\":\"“톨레도의 친절한 분들은 ‘조건 없이—정직한 체중’이라는 발명품을 사심 없이 우리에게 내주셨지만”처럼 ‘unselfishly’를 ‘사심 없이’ 또는 ‘아낌없이’로 옮기세요.\",\"translation_quote\":\"“톨레도의 친절한 분들은 ‘조건 없이—정직한 체중’이라는 발명품을 이기적으로 우리에게 내주셨지만”\"},{\"location\":\"신명기 21:18-21 인용문\",\"severity\":\"major\",\"source_quote\":\"“he is a glutton, and a drunkard”\",\"suggested_fix\":\"아들의 죄목에 탐식이 포함되도록 “그는 탐식하는 자요 술 취하는 자입니다”로 고치세요.\",\"translation_quote\":\"“방탕하고 술 취하는 자입니다”\"},{\"location\":\"마지막 인용문\",\"severity\":\"major\",\"source_quote\":\"“I saw few people die of hunger—of eating, a hundred thousand.”\",\"suggested_fix\":\"수량을 보존해 “굶주림으로 죽은 사람은 거의 보지 못했지만, 먹다가 죽은 사람은 십만 명이었다”로 고치세요.\",\"translation_quote\":\"“굶주림으로 죽은 사람은 거의 보지 못했지만, 먹다가 죽은 사람은 수없이 보았다.”\"}],\"findings_complete\":true,\"passed\":false,\"score\":89}",
+    "content_bytes": 1428,
+    "content_evidence_truncated": false,
+    "content_sha256": "509d295cc726bc6a0c1aa6e137aeb0586f96532658ee84f0f099533c76e0f764",
+    "finish_reason": "stop",
+    "model": "gpt-6-luna",
+    "outcome": "structured_response",
+    "provider_failure": null,
+    "usage": {
+      "completion_tokens": 1094,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 721,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 11388,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 10285,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 12482
+    }
+  },
+  "review_attempts": 1,
+  "stage": "review1",
+  "translation_attempts": 1
+}

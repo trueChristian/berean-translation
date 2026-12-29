@@ -1,0 +1,14 @@
+{
+  "findings": [
+    {
+      "location": "Final article paragraph; emphasis in quoted title phrase",
+      "severity": "minor",
+      "source_quote": "“revival <em>we</em> need”",
+      "suggested_fix": "Move the emphasis to the verb that conveys “we” in Spanish: «avivamiento que <em>necesitamos</em>».",
+      "translation_quote": "«avivamiento <em>que</em> necesitamos»"
+    }
+  ],
+  "outcome": "quality_pass",
+  "reason": null,
+  "stage": "review1"
+}

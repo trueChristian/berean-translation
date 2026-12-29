@@ -5,7 +5,6 @@
   "autonomous_recovery": false,
   "base_html_sha256": null,
   "base_metadata_sha256": null,
-  "batch": "e31b43c3aa0a486892053ca92753c510",
   "campaign": "auto-7b6003d0ed86329482c50ebb2647951fb6a770eaa0f8e522466c5afc2e0a1b2e",
   "created_at": "2026-12-04T12:24:36+00:00",
   "events": [
@@ -28,10 +27,46 @@
         },
         "total_tokens": 10498
       }
+    },
+    {
+      "model": "gpt-6-luna",
+      "stage": "review1",
+      "usage": {
+        "completion_tokens": 934,
+        "completion_tokens_details": {
+          "accepted_prediction_tokens": 0,
+          "audio_tokens": 0,
+          "reasoning_tokens": 776,
+          "rejected_prediction_tokens": 0
+        },
+        "prompt_tokens": 10852,
+        "prompt_tokens_details": {
+          "audio_tokens": 0,
+          "cache_write_tokens": 9749,
+          "cached_tokens": 1100
+        },
+        "total_tokens": 11786
+      }
     }
   ],
   "failure_kind": "structured_response",
-  "findings": [],
+  "findings": [
+    {
+      "location": "Title",
+      "severity": "minor",
+      "source_quote": "Whose God Is Their Belly?",
+      "suggested_fix": "Deras gud är magen?",
+      "translation_quote": "Deras gud är magen"
+    },
+    {
+      "location": "Article body, biblical quotation in the food-and-taste list (Isaiah 55:1)",
+      "severity": "minor",
+      "source_quote": "Ho, every one that thirsteth, come ye to the waters",
+      "suggested_fix": "Kom, alla ni som törstar, kom till vattnet",
+      "translation_quote": "Hör, alla ni som törstar, kom till vattnet"
+    }
+  ],
+  "finished_at": "2026-12-29T19:10:27+00:00",
   "id": "439917292c97fd8226bc59857ef86be9",
   "issue_id": "5b37aca8-4c81-5079-80f9-33af1c139beb",
   "language": "swe",
@@ -120,9 +155,11 @@
     }
   },
   "protected": false,
+  "quality_score": 97,
   "rejection_reason": "Audit the full candidate against the authoritative English and substantiate each finding",
   "review_attempts": 1,
   "review_model": "gpt-6-luna",
+  "review_model_actual": "gpt-6-luna",
   "source_snapshot": "state/sources/c4b8988db42d43b920a4077716ce638295baed408c9d1aa3a95dda58412f4a4f.json",
   "stage": "review1",
   "stage_budget": {
@@ -138,7 +175,7 @@
     "total_reserved_usd": 0.091245,
     "version": 1
   },
-  "status": "in_batch",
+  "status": "complete",
   "translation_attempts": 1,
   "translation_key": "bd40a9523cf519f30d85756c6747a5088d61985678d02375aeeedb3e823b6512",
   "translation_model_actual": "gpt-6-luna"

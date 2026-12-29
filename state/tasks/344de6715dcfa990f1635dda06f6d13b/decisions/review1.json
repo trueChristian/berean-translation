@@ -1,0 +1,21 @@
+{
+  "findings": [
+    {
+      "location": "Párrafo 7, cita de Isaías 50:4",
+      "severity": "major",
+      "source_quote": "“the tongue of the learned”",
+      "suggested_fix": "«El Señor DIOS me ha dado una lengua instruida, para que sepa decir una palabra oportuna al cansado»",
+      "translation_quote": "«El Señor DIOS me ha dado lengua de discípulo, para que sepa decir una palabra oportuna al cansado»"
+    },
+    {
+      "location": "Párrafo 7, cita de Proverbios 12:25",
+      "severity": "major",
+      "source_quote": "“Heaviness in the heart of man”",
+      "suggested_fix": "«La tristeza en el corazón del hombre lo deprime, pero una buena palabra lo alegra»",
+      "translation_quote": "«La ansiedad en el corazón del hombre lo deprime, pero una buena palabra lo alegra»"
+    }
+  ],
+  "outcome": "quality_rejection",
+  "reason": null,
+  "stage": "review1"
+}

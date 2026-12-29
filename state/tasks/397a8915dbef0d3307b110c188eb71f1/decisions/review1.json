@@ -1,0 +1,21 @@
+{
+  "findings": [
+    {
+      "location": "مریم کی دائمی کنواریت کے عقیدے سے متعلق پیراگراف",
+      "severity": "major",
+      "source_quote": "“the heretical story of her divine conception”",
+      "suggested_fix": "«اس کی الٰہی پیدائش» کو «اس کے الٰہی حمل» یا «اس کے معجزانہ حمل» سے بدلیں تاکہ conception کا مفہوم محفوظ رہے۔",
+      "translation_quote": "«اس کی الٰہی پیدائش»"
+    },
+    {
+      "location": "پروٹوانجیلیمِ یعقوب کے قصے کی تفصیل والا پیراگراف",
+      "severity": "major",
+      "source_quote": "“a guardian from among the most prominent widowers of Israel”",
+      "suggested_fix": "«اسرائیل کے ممتاز بیواؤں میں سے ایک سرپرست» کو «اسرائیل کے ممتاز بیوہ مردوں میں سے ایک سرپرست» سے بدلیں۔",
+      "translation_quote": "«اسرائیل کے ممتاز بیواؤں میں سے ایک سرپرست»"
+    }
+  ],
+  "outcome": "quality_rejection",
+  "reason": null,
+  "stage": "review1"
+}

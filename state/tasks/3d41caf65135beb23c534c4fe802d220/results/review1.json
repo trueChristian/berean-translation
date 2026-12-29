@@ -1,0 +1,38 @@
+{
+  "provenance": {
+    "model": "gpt-6-luna",
+    "request_id": "dbcd475e-f666-430d-b371-724c959931df",
+    "response_id": "chatcmpl-F0WhwWUvZoatTFvd026f2Tj6OOtGt",
+    "usage": {
+      "completion_tokens": 897,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 790,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 4862,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 3759,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 5759
+    }
+  },
+  "received_at": "2026-12-29T19:10:24+00:00",
+  "result": {
+    "findings": [
+      {
+        "location": "HTML, quoted letter, greeting",
+        "severity": "major",
+        "source_quote": "Dear Charity Ministries,",
+        "suggested_fix": "Use a Russian rendering that preserves the organization’s name, for example: «Дорогие представители служения „Charity Ministries“!»",
+        "translation_quote": "Дорогие служители благотворительного служения!"
+      }
+    ],
+    "findings_complete": true,
+    "passed": false,
+    "score": 94
+  }
+}

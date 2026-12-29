@@ -1,0 +1,14 @@
+{
+  "findings": [
+    {
+      "location": "본문, 누가복음 21:28 인용",
+      "severity": "major",
+      "source_quote": "“then look up, and lift up your heads”",
+      "suggested_fix": "“위를 바라보고 머리를 드십시오”",
+      "translation_quote": "“일어서서 머리를 드십시오”"
+    }
+  ],
+  "outcome": "quality_rejection",
+  "reason": null,
+  "stage": "review1"
+}

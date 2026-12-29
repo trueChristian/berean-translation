@@ -1,0 +1,38 @@
+{
+  "provenance": {
+    "model": "gpt-6-luna",
+    "request_id": "894f2b6f-761a-49e5-9fc2-2480bc1c13c4",
+    "response_id": "chatcmpl-F0WhLVKkCVweTPgpwBCeLCM3PvDwQ",
+    "usage": {
+      "completion_tokens": 649,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 508,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 4628,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 3525,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 5277
+    }
+  },
+  "received_at": "2026-12-29T19:10:27+00:00",
+  "result": {
+    "findings": [
+      {
+        "location": "Overview, paragraph on Anabaptist emphases",
+        "severity": "major",
+        "source_quote": "“a distinct Anabaptist emphasis on the Lordship of Christ”",
+        "suggested_fix": "Ganti “ketuhanan Kristus” dengan “ketuanan Kristus” atau “kuasa Kristus sebagai Tuhan” agar makna pemerintahan dan otoritas Kristus tidak bergeser menjadi keilahian-Nya.",
+        "translation_quote": "“penekanan khas Anabaptis pada ketuhanan Kristus”"
+      }
+    ],
+    "findings_complete": true,
+    "passed": false,
+    "score": 94
+  }
+}

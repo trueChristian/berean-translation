@@ -1,0 +1,45 @@
+{
+  "provenance": {
+    "model": "gpt-6-luna",
+    "request_id": "5905fa2b-940d-4347-974b-3688bce53c45",
+    "response_id": "chatcmpl-F0Wi363erZctIL0prfLISOL3NwFiq",
+    "usage": {
+      "completion_tokens": 637,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 472,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 6219,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 5116,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 6856
+    }
+  },
+  "received_at": "2026-12-29T19:10:23+00:00",
+  "result": {
+    "findings": [
+      {
+        "location": "HTML, paragraph 6",
+        "severity": "minor",
+        "source_quote": "“easy to be entreated”",
+        "suggested_fix": "Replace «fácil de persuadir» with «accesible» or «fácil de tratar» to convey that he is approachable and receptive to requests.",
+        "translation_quote": "«fácil de persuadir»"
+      },
+      {
+        "location": "HTML, paragraph 9",
+        "severity": "minor",
+        "source_quote": "“patiently and contentedly”",
+        "suggested_fix": "Replace «con paciencia y conformidad» with «con paciencia y satisfacción» or «con paciencia y contento».",
+        "translation_quote": "«con paciencia y conformidad»"
+      }
+    ],
+    "findings_complete": true,
+    "passed": true,
+    "score": 98
+  }
+}

@@ -1,0 +1,38 @@
+{
+  "provenance": {
+    "model": "gpt-6-luna",
+    "request_id": "ebe4ce84-a5f8-4320-9e92-0796d312dcbe",
+    "response_id": "chatcmpl-F0WhkF0Vu1eD2gFrSICEu75uikxZF",
+    "usage": {
+      "completion_tokens": 743,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 621,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 5582,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 4479,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 6325
+    }
+  },
+  "received_at": "2026-12-29T19:10:28+00:00",
+  "result": {
+    "findings": [
+      {
+        "location": "Final article paragraph; emphasis in quoted title phrase",
+        "severity": "minor",
+        "source_quote": "“revival <em>we</em> need”",
+        "suggested_fix": "Move the emphasis to the verb that conveys “we” in Spanish: «avivamiento que <em>necesitamos</em>».",
+        "translation_quote": "«avivamiento <em>que</em> necesitamos»"
+      }
+    ],
+    "findings_complete": true,
+    "passed": true,
+    "score": 99
+  }
+}

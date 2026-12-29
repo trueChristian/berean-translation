@@ -1,0 +1,38 @@
+{
+  "provenance": {
+    "model": "gpt-6-luna",
+    "request_id": "6bb0f8a5-56d5-4052-88f0-7b27af1a3288",
+    "response_id": "chatcmpl-F0WhLdpNdf0ycJE7ARgFJ8yINB2P0",
+    "usage": {
+      "completion_tokens": 639,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 512,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 4524,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 3421,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 5163
+    }
+  },
+  "received_at": "2026-12-29T19:10:29+00:00",
+  "result": {
+    "findings": [
+      {
+        "location": "Opening paragraph",
+        "severity": "minor",
+        "source_quote": "These simple everyday responsibilities are truly used by God to train us and expand us for future ministry.",
+        "suggested_fix": "Queste semplici responsabilità quotidiane sono davvero usate da Dio per formarci e farci crescere in vista del futuro ministero.",
+        "translation_quote": "Queste semplici responsabilità quotidiane sono davvero usate da Dio per formarci e prepararci a un futuro ministero."
+      }
+    ],
+    "findings_complete": true,
+    "passed": true,
+    "score": 98
+  }
+}

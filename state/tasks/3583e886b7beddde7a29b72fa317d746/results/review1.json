@@ -1,0 +1,45 @@
+{
+  "provenance": {
+    "model": "gpt-6-luna",
+    "request_id": "c473dcde-3af5-418f-b2c7-3282cc8a8a98",
+    "response_id": "chatcmpl-F0WhLqQJMAQBlGJZKfT85Dchu53n1",
+    "usage": {
+      "completion_tokens": 1034,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 828,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 3069,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 1966,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 4103
+    }
+  },
+  "received_at": "2026-12-29T19:10:20+00:00",
+  "result": {
+    "findings": [
+      {
+        "location": "Poem, line 12",
+        "severity": "minor",
+        "source_quote": "White picket fence, flowers and all.",
+        "suggested_fix": "τον λευκό φράχτη με τα κάθετα ξύλινα πηχάκια, τα λουλούδια και όλα τ’ άλλα.",
+        "translation_quote": "τον λευκό φράχτη, τα λουλούδια και όλα τ’ άλλα."
+      },
+      {
+        "location": "Poem, line 13",
+        "severity": "minor",
+        "source_quote": "Swings for the children, a glider for me,",
+        "suggested_fix": "Κούνιες για τα παιδιά, ένα παγκάκι-κούνια για μένα,",
+        "translation_quote": "Κούνιες για τα παιδιά, μια κουνιστή πολυθρόνα για μένα,"
+      }
+    ],
+    "findings_complete": true,
+    "passed": true,
+    "score": 97
+  }
+}

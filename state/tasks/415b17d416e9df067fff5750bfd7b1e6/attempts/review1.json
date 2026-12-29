@@ -1,0 +1,32 @@
+{
+  "received_at": "2026-12-29T19:10:25+00:00",
+  "response": {
+    "content": "{\"findings\":[{\"location\":\"Opening quotation, Matthew 16:26\",\"severity\":\"major\",\"source_quote\":\"“and lose his own soul?”\",\"suggested_fix\":\"Replace «а душе своей повредит?» with «а душу свою потеряет?» to preserve the source’s meaning that the person loses their soul.\",\"translation_quote\":\"«а душе своей повредит?»\"}],\"findings_complete\":true,\"passed\":false,\"score\":93}",
+    "content_bytes": 433,
+    "content_evidence_truncated": false,
+    "content_sha256": "a0ffd7f998f16dccc4ce0909d7b97ae5d2046987fb1d91b3007f660fbbad3458",
+    "finish_reason": "stop",
+    "model": "gpt-6-luna",
+    "outcome": "structured_response",
+    "provider_failure": null,
+    "usage": {
+      "completion_tokens": 931,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 821,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 8882,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 7779,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 9813
+    }
+  },
+  "review_attempts": 1,
+  "stage": "review1",
+  "translation_attempts": 1
+}

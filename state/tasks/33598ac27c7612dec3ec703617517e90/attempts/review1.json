@@ -1,0 +1,32 @@
+{
+  "received_at": "2026-12-29T19:10:19+00:00",
+  "response": {
+    "content": "{\"findings\":[{\"location\":\"শেষের প্রথম তারকাচিহ্নিত নোট\",\"severity\":\"major\",\"source_quote\":\"“AHPA (American Herbal Product Association), the experts looked to by the FDA** as well as many other universities”\",\"suggested_fix\":\"এএইচপিএ (আমেরিকান হার্বাল প্রোডাক্ট অ্যাসোসিয়েশন)—যাদের বিশেষজ্ঞদের পরামর্শ এফডিএ**-সহ আরও বহু বিশ্ববিদ্যালয় গ্রহণ করে—বিভিন্ন ভেষজের ওপর ব্যাপক পরীক্ষা চালিয়েছে...\",\"translation_quote\":\"“এএইচপিএ (আমেরিকান হার্বাল প্রোডাক্ট অ্যাসোসিয়েশন)—এফডিএ**-এর বিশেষজ্ঞরা এবং আরও বহু বিশ্ববিদ্যালয় বিভিন্ন ভেষজের ওপর ব্যাপক পরীক্ষা চালিয়েছেন”\"}],\"findings_complete\":true,\"passed\":false,\"score\":93}",
+    "content_bytes": 1206,
+    "content_evidence_truncated": false,
+    "content_sha256": "4ab8a56b3767c634ce288c7b0b35c230b3ab01057ce71b5ccdee823c0ae73f3d",
+    "finish_reason": "stop",
+    "model": "gpt-6-luna",
+    "outcome": "structured_response",
+    "provider_failure": null,
+    "usage": {
+      "completion_tokens": 925,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 717,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 14165,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 13062,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 15090
+    }
+  },
+  "review_attempts": 1,
+  "stage": "review1",
+  "translation_attempts": 1
+}

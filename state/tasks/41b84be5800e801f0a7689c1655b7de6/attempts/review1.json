@@ -1,0 +1,32 @@
+{
+  "received_at": "2026-12-29T19:10:25+00:00",
+  "response": {
+    "content": "{\"findings\":[{\"location\":\"두 번째 간증 인용문, 두 번째 문단\",\"severity\":\"major\",\"source_quote\":\"my Konkomba tribesmen who do not know about God and the truth that Jesus Christ died for them.\",\"suggested_fix\":\"하나님을 모르고 예수 그리스도께서 그들을 위해 죽으셨다는 진리도 모르는 콘콤바 부족 사람들을\",\"translation_quote\":\"하나님과 예수 그리스도께서 그들을 위해 죽으셨다는 진리를 모르는 콘콤바 부족 사람들을\"},{\"location\":\"첫 번째 간증 인용문, 농번기와 300마운드에 관한 문단\",\"severity\":\"minor\",\"source_quote\":\"the day before I raised 300 yam mounds\",\"suggested_fix\":\"전날 참마 두둑을 300개 쌓았다고\",\"translation_quote\":\"전날 마 300둑을 쌓았다고\"}],\"findings_complete\":true,\"passed\":false,\"score\":92}",
+    "content_bytes": 832,
+    "content_evidence_truncated": false,
+    "content_sha256": "3fdb0cf0d785786a368ee05089eac9ec73f5f60b97bf841b796bd46f34503cb7",
+    "finish_reason": "stop",
+    "model": "gpt-6-luna",
+    "outcome": "structured_response",
+    "provider_failure": null,
+    "usage": {
+      "completion_tokens": 1051,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 821,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 10421,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 9318,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 11472
+    }
+  },
+  "review_attempts": 1,
+  "stage": "review1",
+  "translation_attempts": 1
+}

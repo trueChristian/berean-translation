@@ -1,0 +1,14 @@
+{
+  "findings": [
+    {
+      "location": "HTML, section v. 29, paragraph beginning «كثيرًا ما تساءلت»",
+      "severity": "major",
+      "source_quote": "I think these daughters were daughters like Mary, Miriam, Ruth, Hannah, etc.",
+      "suggested_fix": "Replace the inserted question and correction with a faithful list: «أظن أن هؤلاء البنات كنّ مثل مريم ومريم (أخت موسى) وراعوث وحنة، وغيرهن.»",
+      "translation_quote": "أظن أنهن بنات مثل مريم ومريم المجدلية؟ لا، مريم ومريم، وراعوث وحنة، وغيرهن."
+    }
+  ],
+  "outcome": "quality_rejection",
+  "reason": null,
+  "stage": "review1"
+}

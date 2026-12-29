@@ -1,0 +1,59 @@
+{
+  "provenance": {
+    "model": "gpt-6-luna",
+    "request_id": "7b06020a-df08-4277-b088-c0563461e07c",
+    "response_id": "chatcmpl-F0WhOrLRbIAVoE0JCOIY2tzHkbqOO",
+    "usage": {
+      "completion_tokens": 1256,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 934,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 11175,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 10072,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 12431
+    }
+  },
+  "received_at": "2026-12-29T19:10:23+00:00",
+  "result": {
+    "findings": [
+      {
+        "location": "Paragraph beginning “Another danger we must be aware of”",
+        "severity": "major",
+        "source_quote": "Many fellowships have been leavened with such an approach.",
+        "suggested_fix": "קהילות רבות הושפעו לרעה מגישה כזאת.",
+        "translation_quote": "גישה כזאת החמיצה קהילות רבות."
+      },
+      {
+        "location": "Paragraph beginning “Another tendency found in the church”",
+        "severity": "major",
+        "source_quote": "...other believers have approached it in a legalistic fashion...",
+        "suggested_fix": "...מאמינים אחרים ניגשו אליה באופן חוקי־טקסי או נוקשה...",
+        "translation_quote": "...מאמינים אחרים ניגשו אליה באופן חוקי..."
+      },
+      {
+        "location": "Quotation citing Proverbs 27:17",
+        "severity": "major",
+        "source_quote": "Iron sharpeneth iron; so a man sharpeneth the countenance of his friend.",
+        "suggested_fix": "ברזל מחדד ברזל, ואדם מחדד את פני רעהו.",
+        "translation_quote": "ברזל בברזל יחד, ואיש יחד פני רעהו."
+      },
+      {
+        "location": "Paragraph beginning “A man should not seek to be a bishop”",
+        "severity": "minor",
+        "source_quote": "Our nation is lacking qualified men...",
+        "suggested_fix": "לאומתנו חסרים גברים ראויים...",
+        "translation_quote": "לאומתנו חסרים גברים ראויים..."
+      }
+    ],
+    "findings_complete": true,
+    "passed": false,
+    "score": 89
+  }
+}

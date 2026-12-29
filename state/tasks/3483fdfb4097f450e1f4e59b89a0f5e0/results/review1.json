@@ -1,0 +1,38 @@
+{
+  "provenance": {
+    "model": "gpt-6-luna",
+    "request_id": "bf92d7c2-bfa3-4b3a-8810-15554cd00ded",
+    "response_id": "chatcmpl-F0WiBUtCqCYXWZgU3gyZHeDvNahky",
+    "usage": {
+      "completion_tokens": 481,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 369,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 4184,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 3081,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 4665
+    }
+  },
+  "received_at": "2026-12-29T19:10:19+00:00",
+  "result": {
+    "findings": [
+      {
+        "location": "HTML, section beginning “Dear Remnant,” paragraph ending “I thank God…”",
+        "severity": "major",
+        "source_quote": "“What has happened to what use to be holiness churches?”",
+        "suggested_fix": "Replace with: “¿Qué ha pasado con las iglesias del movimiento de santidad?”",
+        "translation_quote": "“¿Qué ha sido de aquellas iglesias que antes eran santas?”"
+      }
+    ],
+    "findings_complete": true,
+    "passed": false,
+    "score": 93
+  }
+}

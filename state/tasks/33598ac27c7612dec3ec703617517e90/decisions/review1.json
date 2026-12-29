@@ -1,0 +1,14 @@
+{
+  "findings": [
+    {
+      "location": "শেষের প্রথম তারকাচিহ্নিত নোট",
+      "severity": "major",
+      "source_quote": "“AHPA (American Herbal Product Association), the experts looked to by the FDA** as well as many other universities”",
+      "suggested_fix": "এএইচপিএ (আমেরিকান হার্বাল প্রোডাক্ট অ্যাসোসিয়েশন)—যাদের বিশেষজ্ঞদের পরামর্শ এফডিএ**-সহ আরও বহু বিশ্ববিদ্যালয় গ্রহণ করে—বিভিন্ন ভেষজের ওপর ব্যাপক পরীক্ষা চালিয়েছে...",
+      "translation_quote": "“এএইচপিএ (আমেরিকান হার্বাল প্রোডাক্ট অ্যাসোসিয়েশন)—এফডিএ**-এর বিশেষজ্ঞরা এবং আরও বহু বিশ্ববিদ্যালয় বিভিন্ন ভেষজের ওপর ব্যাপক পরীক্ষা চালিয়েছেন”"
+    }
+  ],
+  "outcome": "quality_rejection",
+  "reason": null,
+  "stage": "review1"
+}

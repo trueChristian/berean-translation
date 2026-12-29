@@ -1,0 +1,21 @@
+{
+  "findings": [
+    {
+      "location": "Paragraph 8",
+      "severity": "minor",
+      "source_quote": "He wants to bring us to the end of ourselves.",
+      "suggested_fix": "He wants to bring us to the end of ourselves.",
+      "translation_quote": "Han vill föra oss till slutet av oss själva."
+    },
+    {
+      "location": "Paragraph 9",
+      "severity": "minor",
+      "source_quote": "Rather we are members one of another",
+      "suggested_fix": "Vi är i stället lemmar som hör samman",
+      "translation_quote": "Vi är i stället lemmar i varandra"
+    }
+  ],
+  "outcome": "quality_pass",
+  "reason": null,
+  "stage": "review1"
+}

@@ -1,0 +1,21 @@
+{
+  "findings": [
+    {
+      "location": "Abschnitt 3, P.S.",
+      "severity": "minor",
+      "source_quote": "They really speak the Bible",
+      "suggested_fix": "„Sie vermitteln wirklich biblische Botschaften“",
+      "translation_quote": "Sie sprechen wirklich von der Bibel"
+    },
+    {
+      "location": "Abschnitt 4, Gruß",
+      "severity": "minor",
+      "source_quote": "our soon coming Lord and Savior of this world",
+      "suggested_fix": "„unseres bald kommenden Herrn und Retters dieser Welt“",
+      "translation_quote": "unseres Herrn und Retters, der bald kommen wird, um diese Welt zu retten"
+    }
+  ],
+  "outcome": "quality_pass",
+  "reason": null,
+  "stage": "review1"
+}

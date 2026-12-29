@@ -1,0 +1,38 @@
+{
+  "provenance": {
+    "model": "gpt-6-luna",
+    "request_id": "da82e5e7-e605-49a9-9ff9-a30c0a0c9ee3",
+    "response_id": "chatcmpl-F0Wj9SzQjZQrrFoAVED5aTNQ3STSu",
+    "usage": {
+      "completion_tokens": 759,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 640,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 3440,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 2337,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 4199
+    }
+  },
+  "received_at": "2026-12-29T19:10:26+00:00",
+  "result": {
+    "findings": [
+      {
+        "location": "Article paragraph 4",
+        "severity": "minor",
+        "source_quote": "We have felt for some time that reaping time is coming among these dear people.",
+        "suggested_fix": "Vi har sedan en tid känt att skördetiden närmar sig bland dessa kära människor.",
+        "translation_quote": "Vi har en tid känt att skördetiden närmar sig bland dessa kära människor."
+      }
+    ],
+    "findings_complete": true,
+    "passed": true,
+    "score": 98
+  }
+}

@@ -1,0 +1,14 @@
+{
+  "findings": [
+    {
+      "location": "Article, paragraph beginning “It is our ‘reasonable service’”",
+      "severity": "major",
+      "source_quote": "“we have been redeemed through the sacrifice of another—Jesus Christ.”",
+      "suggested_fix": "Replace «ایک دوسرے کی قربانی» with «کسی دوسرے کی قربانی» so the sentence says redemption came through the sacrifice of another, Jesus Christ.",
+      "translation_quote": "“ہمیں ایک دوسرے کی قربانی—یسوع مسیح—کے وسیلے سے مخلصی ملی ہے۔”"
+    }
+  ],
+  "outcome": "quality_rejection",
+  "reason": null,
+  "stage": "review1"
+}

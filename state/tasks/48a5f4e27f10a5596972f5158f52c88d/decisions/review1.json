@@ -1,0 +1,14 @@
+{
+  "findings": [
+    {
+      "location": "Opening paragraph, publication name “The Remnant”",
+      "severity": "minor",
+      "source_quote": "“This little section of The Remnant is designed to help you…”",
+      "suggested_fix": "Replace “অবশিষ্টাংশ” with a Bengali-script transliteration of the publication name, such as “দ্য রেম্‌ন্যান্ট”, preserving the existing <em> tags.",
+      "translation_quote": "“অবশিষ্টাংশ-এর এই ছোট্ট বিভাগটি আপনাদের…”"
+    }
+  ],
+  "outcome": "quality_pass",
+  "reason": null,
+  "stage": "review1"
+}

@@ -1,0 +1,52 @@
+{
+  "provenance": {
+    "model": "gpt-6-luna",
+    "request_id": "a9750315-12fa-4c8e-a9a1-7594e8040ef8",
+    "response_id": "chatcmpl-F0WhgikdQHMPhk9nsEDoDwCWcp5bP",
+    "usage": {
+      "completion_tokens": 767,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 512,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 4205,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 3102,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 4972
+    }
+  },
+  "received_at": "2026-12-29T19:10:22+00:00",
+  "result": {
+    "findings": [
+      {
+        "location": "Paragraph 2, Scripture reference to Psalm 45:2",
+        "severity": "major",
+        "source_quote": "Psalm 45:2",
+        "suggested_fix": "הכתוב בתהילים מ״ה:ב׳",
+        "translation_quote": "תהילים מ״ה:ג׳"
+      },
+      {
+        "location": "Paragraph 6, quotation and reference to Isaiah 50:4",
+        "severity": "major",
+        "source_quote": "“The Lord GOD hath given me the tongue of the learned, that I should know how to speak a word in season to him that is weary.”",
+        "suggested_fix": "״ה׳ אלוהים נתן לי לשון מלומדת, לדעת לומר דבר בעתו לאדם עייף״",
+        "translation_quote": "״ה׳ אלוהים נתן לי לשון של לימודים, לדעת לומר דבר בעתו לעייף״"
+      },
+      {
+        "location": "Paragraph 8, description of brethren’s example",
+        "severity": "minor",
+        "source_quote": "their godly example",
+        "suggested_fix": "על הדוגמה יראת השמיים שהם מציבים",
+        "translation_quote": "על הדוגמה האלוהית שהם מציבים"
+      }
+    ],
+    "findings_complete": true,
+    "passed": false,
+    "score": 91
+  }
+}

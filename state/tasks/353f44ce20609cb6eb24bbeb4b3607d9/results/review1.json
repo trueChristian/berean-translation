@@ -1,0 +1,38 @@
+{
+  "provenance": {
+    "model": "gpt-6-luna",
+    "request_id": "85cf005e-ae5f-4b04-b141-07d2a5eb42cc",
+    "response_id": "chatcmpl-F0WhLlJ2ZXujQ4FwhX8jYbk0NjLS1",
+    "usage": {
+      "completion_tokens": 571,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 483,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 5453,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 4350,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 6024
+    }
+  },
+  "received_at": "2026-12-29T19:10:20+00:00",
+  "result": {
+    "findings": [
+      {
+        "location": "Point #1",
+        "severity": "minor",
+        "source_quote": "“guide them with His councils”",
+        "suggested_fix": "“अपने परामर्श से उनका मार्गदर्शन करें”",
+        "translation_quote": "“अपनी सम्मतियों से उनका मार्गदर्शन करें”"
+      }
+    ],
+    "findings_complete": true,
+    "passed": true,
+    "score": 98
+  }
+}

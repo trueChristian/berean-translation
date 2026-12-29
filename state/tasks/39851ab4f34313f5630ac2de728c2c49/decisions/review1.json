@@ -1,0 +1,14 @@
+{
+  "findings": [
+    {
+      "location": "Final paragraph",
+      "severity": "major",
+      "source_quote": "Not one of us is complete alone.",
+      "suggested_fix": "«Ingen av oss er fullstendig når vi er alene.»",
+      "translation_quote": "Ingen av oss er fullstendig alene."
+    }
+  ],
+  "outcome": "quality_rejection",
+  "reason": null,
+  "stage": "review1"
+}

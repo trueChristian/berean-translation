@@ -1,0 +1,38 @@
+{
+  "provenance": {
+    "model": "gpt-6-luna",
+    "request_id": "962ab825-888f-4058-9168-c235354026b6",
+    "response_id": "chatcmpl-F0WhXcn7EvtpWOBz1F2rvDCsZWp6N",
+    "usage": {
+      "completion_tokens": 864,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 697,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 14275,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 13172,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 15139
+    }
+  },
+  "received_at": "2026-12-29T19:10:19+00:00",
+  "result": {
+    "findings": [
+      {
+        "location": "HTML, section v. 29, paragraph beginning «كثيرًا ما تساءلت»",
+        "severity": "major",
+        "source_quote": "I think these daughters were daughters like Mary, Miriam, Ruth, Hannah, etc.",
+        "suggested_fix": "Replace the inserted question and correction with a faithful list: «أظن أن هؤلاء البنات كنّ مثل مريم ومريم (أخت موسى) وراعوث وحنة، وغيرهن.»",
+        "translation_quote": "أظن أنهن بنات مثل مريم ومريم المجدلية؟ لا، مريم ومريم، وراعوث وحنة، وغيرهن."
+      }
+    ],
+    "findings_complete": true,
+    "passed": false,
+    "score": 91
+  }
+}

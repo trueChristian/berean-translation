@@ -1,0 +1,32 @@
+{
+  "received_at": "2026-12-29T19:10:23+00:00",
+  "response": {
+    "content": "{\"findings\":[{\"location\":\"Paragraph beginning “Another danger we must be aware of”\",\"severity\":\"major\",\"source_quote\":\"Many fellowships have been leavened with such an approach.\",\"suggested_fix\":\"קהילות רבות הושפעו לרעה מגישה כזאת.\",\"translation_quote\":\"גישה כזאת החמיצה קהילות רבות.\"},{\"location\":\"Paragraph beginning “Another tendency found in the church”\",\"severity\":\"major\",\"source_quote\":\"...other believers have approached it in a legalistic fashion...\",\"suggested_fix\":\"...מאמינים אחרים ניגשו אליה באופן חוקי־טקסי או נוקשה...\",\"translation_quote\":\"...מאמינים אחרים ניגשו אליה באופן חוקי...\"},{\"location\":\"Quotation citing Proverbs 27:17\",\"severity\":\"major\",\"source_quote\":\"Iron sharpeneth iron; so a man sharpeneth the countenance of his friend.\",\"suggested_fix\":\"ברזל מחדד ברזל, ואדם מחדד את פני רעהו.\",\"translation_quote\":\"ברזל בברזל יחד, ואיש יחד פני רעהו.\"},{\"location\":\"Paragraph beginning “A man should not seek to be a bishop”\",\"severity\":\"minor\",\"source_quote\":\"Our nation is lacking qualified men...\",\"suggested_fix\":\"לאומתנו חסרים גברים ראויים...\",\"translation_quote\":\"לאומתנו חסרים גברים ראויים...\"}],\"findings_complete\":true,\"passed\":false,\"score\":89}",
+    "content_bytes": 1408,
+    "content_evidence_truncated": false,
+    "content_sha256": "4a57cb990992973e262e063f93471392a70ed3e6644fa2226465b84be774cd62",
+    "finish_reason": "stop",
+    "model": "gpt-6-luna",
+    "outcome": "structured_response",
+    "provider_failure": null,
+    "usage": {
+      "completion_tokens": 1256,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 934,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 11175,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 10072,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 12431
+    }
+  },
+  "review_attempts": 1,
+  "stage": "review1",
+  "translation_attempts": 1
+}

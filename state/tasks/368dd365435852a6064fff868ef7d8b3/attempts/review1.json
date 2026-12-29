@@ -1,0 +1,32 @@
+{
+  "received_at": "2026-12-29T19:10:20+00:00",
+  "response": {
+    "content": "{\"findings\":[{\"location\":\"Ushindi, aya ya kwanza; Warumi 13:14\",\"severity\":\"major\",\"source_quote\":\"“make not provision for the flesh, to fulfil the lusts thereof”\",\"suggested_fix\":\"Badilisha sehemu ya nukuu iwe: “wala msiuandalie mwili kwa ajili ya kutimiza tamaa zake”\",\"translation_quote\":\"“wala msiuangalie mwili, hata kuwasha tamaa zake”\"}],\"findings_complete\":true,\"passed\":false,\"score\":92}",
+    "content_bytes": 408,
+    "content_evidence_truncated": false,
+    "content_sha256": "157797fb389b3dbc9f919c6ffc688ed350b5218482363d42f833a55c6a50e570",
+    "finish_reason": "stop",
+    "model": "gpt-6-luna",
+    "outcome": "structured_response",
+    "provider_failure": null,
+    "usage": {
+      "completion_tokens": 872,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 739,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 11210,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 10107,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 12082
+    }
+  },
+  "review_attempts": 1,
+  "stage": "review1",
+  "translation_attempts": 1
+}

@@ -1,0 +1,21 @@
+{
+  "findings": [
+    {
+      "location": "Title",
+      "severity": "minor",
+      "source_quote": "Whose God Is Their Belly?",
+      "suggested_fix": "Deras gud är magen?",
+      "translation_quote": "Deras gud är magen"
+    },
+    {
+      "location": "Article body, biblical quotation in the food-and-taste list (Isaiah 55:1)",
+      "severity": "minor",
+      "source_quote": "Ho, every one that thirsteth, come ye to the waters",
+      "suggested_fix": "Kom, alla ni som törstar, kom till vattnet",
+      "translation_quote": "Hör, alla ni som törstar, kom till vattnet"
+    }
+  ],
+  "outcome": "quality_pass",
+  "reason": null,
+  "stage": "review1"
+}

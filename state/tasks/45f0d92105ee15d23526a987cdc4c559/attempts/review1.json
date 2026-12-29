@@ -1,0 +1,32 @@
+{
+  "received_at": "2026-12-29T19:10:27+00:00",
+  "response": {
+    "content": "{\"findings\":[{\"location\":\"Partie 2, première strophe\",\"severity\":\"minor\",\"source_quote\":\"If now thy Spirit moves my breast\",\"suggested_fix\":\"Si maintenant ton Esprit émeut mon cœur\",\"translation_quote\":\"Si maintenant ton Esprit remue ma poitrine\"},{\"location\":\"Partie 2, cinquième strophe\",\"severity\":\"minor\",\"source_quote\":\"Thither collect thy little flock\",\"suggested_fix\":\"Rassemble là ton petit troupeau\",\"translation_quote\":\"Rassemble là ton petit troupeau\"}],\"findings_complete\":true,\"passed\":true,\"score\":97}",
+    "content_bytes": 521,
+    "content_evidence_truncated": false,
+    "content_sha256": "7fd0075c6ed9956da7336cb7a4743e877348f4e60ec4d3e263ff01705fc45bf7",
+    "finish_reason": "stop",
+    "model": "gpt-6-luna",
+    "outcome": "structured_response",
+    "provider_failure": null,
+    "usage": {
+      "completion_tokens": 1024,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 880,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 5042,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 3939,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 6066
+    }
+  },
+  "review_attempts": 1,
+  "stage": "review1",
+  "translation_attempts": 1
+}

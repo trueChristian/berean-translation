@@ -1,0 +1,38 @@
+{
+  "provenance": {
+    "model": "gpt-6-luna",
+    "request_id": "72fa6931-a863-4712-8771-da8424dab1b1",
+    "response_id": "chatcmpl-F0WhQDs5ucx1UaWJHJI0D2DXcZtKV",
+    "usage": {
+      "completion_tokens": 868,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 718,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 5471,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 4368,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 6339
+    }
+  },
+  "received_at": "2026-12-29T19:10:23+00:00",
+  "result": {
+    "findings": [
+      {
+        "location": "Point #9",
+        "severity": "minor",
+        "source_quote": "“make them the witnesses of the agonies, with which I address the throne of grace on their behalf”",
+        "suggested_fix": "“আমার জন্য তাদের পক্ষ থেকে অনুগ্রহের সিংহাসনের সামনে যে যন্ত্রণাকাতর প্রার্থনা করি, তার সাক্ষী তাদের করি।”",
+        "translation_quote": "“তাদের জন্য অনুগ্রহের সিংহাসনের সামনে আমার নিবেদনের যে ব্যাকুলতা, তার সাক্ষী তাদের করি।”"
+      }
+    ],
+    "findings_complete": true,
+    "passed": true,
+    "score": 98
+  }
+}

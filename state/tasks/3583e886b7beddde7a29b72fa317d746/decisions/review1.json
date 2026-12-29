@@ -1,0 +1,21 @@
+{
+  "findings": [
+    {
+      "location": "Poem, line 12",
+      "severity": "minor",
+      "source_quote": "White picket fence, flowers and all.",
+      "suggested_fix": "τον λευκό φράχτη με τα κάθετα ξύλινα πηχάκια, τα λουλούδια και όλα τ’ άλλα.",
+      "translation_quote": "τον λευκό φράχτη, τα λουλούδια και όλα τ’ άλλα."
+    },
+    {
+      "location": "Poem, line 13",
+      "severity": "minor",
+      "source_quote": "Swings for the children, a glider for me,",
+      "suggested_fix": "Κούνιες για τα παιδιά, ένα παγκάκι-κούνια για μένα,",
+      "translation_quote": "Κούνιες για τα παιδιά, μια κουνιστή πολυθρόνα για μένα,"
+    }
+  ],
+  "outcome": "quality_pass",
+  "reason": null,
+  "stage": "review1"
+}

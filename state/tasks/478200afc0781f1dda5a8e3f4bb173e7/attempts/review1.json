@@ -1,0 +1,32 @@
+{
+  "received_at": "2026-12-29T19:10:28+00:00",
+  "response": {
+    "content": "{\"findings\":[{\"location\":\"Abschnitt 3, P.S.\",\"severity\":\"minor\",\"source_quote\":\"They really speak the Bible\",\"suggested_fix\":\"„Sie vermitteln wirklich biblische Botschaften“\",\"translation_quote\":\"Sie sprechen wirklich von der Bibel\"},{\"location\":\"Abschnitt 4, Gruß\",\"severity\":\"minor\",\"source_quote\":\"our soon coming Lord and Savior of this world\",\"suggested_fix\":\"„unseres bald kommenden Herrn und Retters dieser Welt“\",\"translation_quote\":\"unseres Herrn und Retters, der bald kommen wird, um diese Welt zu retten\"}],\"findings_complete\":true,\"passed\":true,\"score\":97}",
+    "content_bytes": 577,
+    "content_evidence_truncated": false,
+    "content_sha256": "fa9a7dcdbb7b7a347e980dfa95ef2b7379cc3f6c36b462c2c2457ec894edad35",
+    "finish_reason": "stop",
+    "model": "gpt-6-luna",
+    "outcome": "structured_response",
+    "provider_failure": null,
+    "usage": {
+      "completion_tokens": 574,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 425,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 4037,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 2934,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 4611
+    }
+  },
+  "review_attempts": 1,
+  "stage": "review1",
+  "translation_attempts": 1
+}

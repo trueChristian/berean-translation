@@ -1,0 +1,45 @@
+{
+  "provenance": {
+    "model": "gpt-6-luna",
+    "request_id": "0925330c-719e-4735-93fa-c5884d94d64a",
+    "response_id": "chatcmpl-F0Whpcs3r3mc7SmYG8shlXTIK8WLN",
+    "usage": {
+      "completion_tokens": 714,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 512,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 4377,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 3274,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 5091
+    }
+  },
+  "received_at": "2026-12-29T19:10:24+00:00",
+  "result": {
+    "findings": [
+      {
+        "location": "Image alt text",
+        "severity": "minor",
+        "source_quote": "A mailbox on a post entwined with flowering vines.",
+        "suggested_fix": "खिलती हुई लताओं से लिपटे खंभे पर लगी एक डाक-पेटी।",
+        "translation_quote": "फूलों वाली लताओं से लिपटा एक डाक-पेटी।"
+      },
+      {
+        "location": "Third letter, paragraph beginning “I love to read the Remnant”",
+        "severity": "minor",
+        "source_quote": "Other than the Bible, these articles are the most scriptural based pieces around.",
+        "suggested_fix": "बाइबल के अलावा, ये लेख उपलब्ध रचनाओं में सबसे अधिक शास्त्र-आधारित हैं।",
+        "translation_quote": "बाइबल के अलावा, ये लेख आसपास की सबसे अधिक शास्त्र-आधारित रचनाएँ हैं।"
+      }
+    ],
+    "findings_complete": true,
+    "passed": true,
+    "score": 97
+  }
+}

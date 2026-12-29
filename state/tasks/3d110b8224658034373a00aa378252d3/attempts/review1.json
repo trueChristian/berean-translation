@@ -1,0 +1,32 @@
+{
+  "received_at": "2026-12-29T19:10:24+00:00",
+  "response": {
+    "content": "{\"findings\":[{\"location\":\"HTML, पहला अनुच्छेद\",\"severity\":\"minor\",\"source_quote\":\"When God’s Spirit controls a man\",\"suggested_fix\":\"जब परमेश्वर की आत्मा किसी व्यक्ति को नियंत्रित करती है\",\"translation_quote\":\"जब परमेश्वर का आत्मा किसी व्यक्ति को नियंत्रित करता है\"}],\"findings_complete\":true,\"passed\":true,\"score\":98}",
+    "content_bytes": 524,
+    "content_evidence_truncated": false,
+    "content_sha256": "f4c04819626c78191de1baa60097cf340053fe2a353061c1ca64a22c264974fc",
+    "finish_reason": "stop",
+    "model": "gpt-6-luna",
+    "outcome": "structured_response",
+    "provider_failure": null,
+    "usage": {
+      "completion_tokens": 708,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 608,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 3682,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 2579,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 4390
+    }
+  },
+  "review_attempts": 1,
+  "stage": "review1",
+  "translation_attempts": 1
+}

@@ -1,0 +1,14 @@
+{
+  "findings": [
+    {
+      "location": "Title; opening paragraph; closing paragraph; availability notice",
+      "severity": "major",
+      "source_quote": "“The Christian’s Secret of a Happy Life”",
+      "suggested_fix": "Use a title that preserves the generic sense of “the Christian,” such as “סוד החיים הנוצריים המאושרים,” in the title and each occurrence in the article.",
+      "translation_quote": "“סודה של הנוצרייה לחיים מאושרים”"
+    }
+  ],
+  "outcome": "quality_rejection",
+  "reason": null,
+  "stage": "review1"
+}

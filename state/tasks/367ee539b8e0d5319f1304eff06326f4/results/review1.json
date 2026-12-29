@@ -1,0 +1,38 @@
+{
+  "provenance": {
+    "model": "gpt-6-luna",
+    "request_id": "f436a78e-1fcb-4109-8d14-2f831e8b16f4",
+    "response_id": "chatcmpl-F0WhLfWPUADtIITRKek1Sga5CMVW3",
+    "usage": {
+      "completion_tokens": 898,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 762,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 4767,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 3664,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 5665
+    }
+  },
+  "received_at": "2026-12-29T19:10:20+00:00",
+  "result": {
+    "findings": [
+      {
+        "location": "Poem, final two lines",
+        "severity": "major",
+        "source_quote": "“So weep or sigh because I'm blind, / I cannot, nor I won't.”",
+        "suggested_fix": "“Så gråter eller suckar jag inte för att jag är blind; det kan jag inte, och det vill jag inte.”",
+        "translation_quote": "“Så gråt eller sucka inte för att jag är blind, / det kan jag inte, och det vill jag inte.”"
+      }
+    ],
+    "findings_complete": true,
+    "passed": false,
+    "score": 93
+  }
+}

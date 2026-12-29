@@ -1,0 +1,45 @@
+{
+  "provenance": {
+    "model": "gpt-6-luna",
+    "request_id": "f43c4e73-9d85-4b82-a190-6893db87b113",
+    "response_id": "chatcmpl-F0WhqYyGAA8QV65hPmVTqrNHPJkc6",
+    "usage": {
+      "completion_tokens": 574,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 425,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 4037,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 2934,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 4611
+    }
+  },
+  "received_at": "2026-12-29T19:10:28+00:00",
+  "result": {
+    "findings": [
+      {
+        "location": "Abschnitt 3, P.S.",
+        "severity": "minor",
+        "source_quote": "They really speak the Bible",
+        "suggested_fix": "„Sie vermitteln wirklich biblische Botschaften“",
+        "translation_quote": "Sie sprechen wirklich von der Bibel"
+      },
+      {
+        "location": "Abschnitt 4, Gruß",
+        "severity": "minor",
+        "source_quote": "our soon coming Lord and Savior of this world",
+        "suggested_fix": "„unseres bald kommenden Herrn und Retters dieser Welt“",
+        "translation_quote": "unseres Herrn und Retters, der bald kommen wird, um diese Welt zu retten"
+      }
+    ],
+    "findings_complete": true,
+    "passed": true,
+    "score": 97
+  }
+}

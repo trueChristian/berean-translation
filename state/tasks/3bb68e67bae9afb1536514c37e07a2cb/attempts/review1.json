@@ -1,0 +1,32 @@
+{
+  "received_at": "2026-12-29T19:10:23+00:00",
+  "response": {
+    "content": "{\"findings\":[{\"location\":\"第二张图片的替代文本\",\"severity\":\"minor\",\"source_quote\":\"A small reproduction of the issue cover artwork.\",\"suggested_fix\":\"一期刊物封面图稿的小型复制品。\",\"translation_quote\":\"一期刊物封面 artwork 的小型复制品。\"}],\"findings_complete\":true,\"passed\":true,\"score\":98}",
+    "content_bytes": 330,
+    "content_evidence_truncated": false,
+    "content_sha256": "d33dff46c8b321481159bb25face2c08618f3fdb18e0b3f693bd9263a93af240",
+    "finish_reason": "stop",
+    "model": "gpt-6-luna",
+    "outcome": "structured_response",
+    "provider_failure": null,
+    "usage": {
+      "completion_tokens": 324,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 232,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 3377,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 2274,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 3701
+    }
+  },
+  "review_attempts": 1,
+  "stage": "review1",
+  "translation_attempts": 1
+}

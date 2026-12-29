@@ -1,0 +1,32 @@
+{
+  "received_at": "2026-12-29T19:10:22+00:00",
+  "response": {
+    "content": "{\"findings\":[{\"location\":\"অনুচ্ছেদ: বধূ ও বরের উপস্থিতি\",\"severity\":\"minor\",\"source_quote\":\"The glory of the bride is the presence of her bridegroom.\",\"suggested_fix\":\"বধূর মহিমা হলো তার বরের উপস্থিতি।\",\"translation_quote\":\"বধূর মহিমা হলো তার বর-এর উপস্থিতি।\"},{\"location\":\"অনুচ্ছেদ: শেষের আবেদন; মালাখি ৪:২\",\"severity\":\"minor\",\"source_quote\":\"He will arise with healing in His wings!\",\"suggested_fix\":\"তিনি তাঁর ডানায় আরোগ্য নিয়ে উদিত হবেন!\",\"translation_quote\":\"তিনি তাঁর পক্ষসমূহে আরোগ্য নিয়ে উদিত হবেন!\"}],\"findings_complete\":true,\"passed\":true,\"score\":98}",
+    "content_bytes": 913,
+    "content_evidence_truncated": false,
+    "content_sha256": "41dca8f3870746a88a97988a056bebdbbccba5d3271150131258578617636da4",
+    "finish_reason": "stop",
+    "model": "gpt-6-luna",
+    "outcome": "structured_response",
+    "provider_failure": null,
+    "usage": {
+      "completion_tokens": 1065,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 878,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 8785,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 7682,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 9850
+    }
+  },
+  "review_attempts": 1,
+  "stage": "review1",
+  "translation_attempts": 1
+}

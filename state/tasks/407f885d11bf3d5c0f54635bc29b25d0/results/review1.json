@@ -1,0 +1,45 @@
+{
+  "provenance": {
+    "model": "gpt-6-luna",
+    "request_id": "9b8644ef-0f48-4cbf-823b-c197378b20cc",
+    "response_id": "chatcmpl-F0WicPrDEfP8MJHwRfDDtLcHvkXdi",
+    "usage": {
+      "completion_tokens": 871,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 677,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 6465,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 5362,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 7336
+    }
+  },
+  "received_at": "2026-12-29T19:10:25+00:00",
+  "result": {
+    "findings": [
+      {
+        "location": "Opening paragraph, quotation from Ephesians 4:23",
+        "severity": "minor",
+        "source_quote": "“and be renewed in the spirit of your mind”",
+        "suggested_fix": "Ändra ”förnyas i er sinnes ande” till ”förnyas i ert sinnes ande”.",
+        "translation_quote": "”... och förnyas i er sinnes ande ...”"
+      },
+      {
+        "location": "Paragraph beginning “Kristus har gått före oss”",
+        "severity": "minor",
+        "source_quote": "“Christ has gone before us in great patience”",
+        "suggested_fix": "Ändra ”i stor tålamod” till ”i stort tålamod”.",
+        "translation_quote": "”Kristus har gått före oss i stor tålamod ...”"
+      }
+    ],
+    "findings_complete": true,
+    "passed": true,
+    "score": 98
+  }
+}

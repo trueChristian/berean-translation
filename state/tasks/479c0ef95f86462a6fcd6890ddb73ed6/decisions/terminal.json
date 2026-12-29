@@ -1,0 +1,21 @@
+{
+  "findings": [
+    {
+      "location": "Paragraph beginning “Et annet ord Bibelen bruker …”",
+      "severity": "minor",
+      "source_quote": "Another word that the Bible uses to describe this death process is mortify.",
+      "suggested_fix": "Replace “å døde” with “å dø” only if the intended sense is dying to the old nature; otherwise use a natural phrase such as “å gjøre … død” or “å døde bort” to convey putting something to death.",
+      "translation_quote": "Et annet ord Bibelen bruker for å beskrive denne dødsprosessen, er å døde."
+    },
+    {
+      "location": "Paragraph beginning “Døden ved korsfestelse …”",
+      "severity": "minor",
+      "source_quote": "The mortification of our carnal nature is not an instant event …",
+      "suggested_fix": "Replace “Dødelingen av vår kjødelige natur” with a natural Bokmål expression such as “Det å døde bort fra vår kjødelige natur” or “Dødsprosessen for vår kjødelige natur”.",
+      "translation_quote": "Dødelingen av vår kjødelige natur skjer ikke på et øyeblikk"
+    }
+  ],
+  "outcome": "complete",
+  "reason": null,
+  "stage": "terminal"
+}

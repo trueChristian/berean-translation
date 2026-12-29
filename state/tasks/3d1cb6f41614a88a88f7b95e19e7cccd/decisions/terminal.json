@@ -1,0 +1,21 @@
+{
+  "findings": [
+    {
+      "location": "Image alt text",
+      "severity": "minor",
+      "source_quote": "A mailbox on a post entwined with flowering vines.",
+      "suggested_fix": "खिलती हुई लताओं से लिपटे खंभे पर लगी एक डाक-पेटी।",
+      "translation_quote": "फूलों वाली लताओं से लिपटा एक डाक-पेटी।"
+    },
+    {
+      "location": "Third letter, paragraph beginning “I love to read the Remnant”",
+      "severity": "minor",
+      "source_quote": "Other than the Bible, these articles are the most scriptural based pieces around.",
+      "suggested_fix": "बाइबल के अलावा, ये लेख उपलब्ध रचनाओं में सबसे अधिक शास्त्र-आधारित हैं।",
+      "translation_quote": "बाइबल के अलावा, ये लेख आसपास की सबसे अधिक शास्त्र-आधारित रचनाएँ हैं।"
+    }
+  ],
+  "outcome": "complete",
+  "reason": null,
+  "stage": "terminal"
+}

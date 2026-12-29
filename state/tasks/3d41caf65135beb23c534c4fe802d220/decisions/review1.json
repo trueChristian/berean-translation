@@ -1,0 +1,14 @@
+{
+  "findings": [
+    {
+      "location": "HTML, quoted letter, greeting",
+      "severity": "major",
+      "source_quote": "Dear Charity Ministries,",
+      "suggested_fix": "Use a Russian rendering that preserves the organization’s name, for example: «Дорогие представители служения „Charity Ministries“!»",
+      "translation_quote": "Дорогие служители благотворительного служения!"
+    }
+  ],
+  "outcome": "quality_rejection",
+  "reason": null,
+  "stage": "review1"
+}

@@ -1,0 +1,32 @@
+{
+  "received_at": "2026-12-29T19:10:25+00:00",
+  "response": {
+    "content": "{\"findings\":[{\"location\":\"Paragraphs 1–2 and 6–8, Scripture-reference introductions\",\"severity\":\"minor\",\"source_quote\":\"“Proverbs 18:21”; “Psalm 45:2”; “Isaiah 50:4”; “Hebrews 3:13”; “Revelation 3:2”\",\"suggested_fix\":\"Use the natural Greek reference forms throughout, for example «Στις Παροιμίες 18:21», «στον Ψαλμό 45:2», «στον Ησαΐα 50:4», «στην προς Εβραίους 3:13» and «στην Αποκάλυψη 3:2».\",\"translation_quote\":\"«Το Παροιμίες 18:21»; «το Ψαλμός 45:2»; «Το Ησαΐας 50:4»; «Το Εβραίους 3:13»; «το Αποκάλυψη 3:2»\"}],\"findings_complete\":true,\"passed\":true,\"score\":96}",
+    "content_bytes": 718,
+    "content_evidence_truncated": false,
+    "content_sha256": "52855c40cd0e10134a245e55b9d02e76ad916c88c223af1b569e4295b40170be",
+    "finish_reason": "stop",
+    "model": "gpt-6-luna",
+    "outcome": "structured_response",
+    "provider_failure": null,
+    "usage": {
+      "completion_tokens": 758,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 512,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 4855,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 3752,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 5613
+    }
+  },
+  "review_attempts": 1,
+  "stage": "review1",
+  "translation_attempts": 1
+}

@@ -1,0 +1,28 @@
+{
+  "findings": [
+    {
+      "location": "Opening interview, first answer about the orphanage’s funding",
+      "severity": "major",
+      "source_quote": "“We have no committees, no collectors, no voting, and no endowment.”",
+      "suggested_fix": "Replace “geen skenkingseinde nie” with “geen skenkingsfonds nie” (or another established Afrikaans equivalent for “endowment”).",
+      "translation_quote": "“Ons het geen komitees, geen fondsinsamelaars, geen stemmery en geen skenkingseinde nie.”"
+    },
+    {
+      "location": "Sidebar, “Die geheim van George Mueller se geestelike lewe,” three list items",
+      "severity": "major",
+      "source_quote": "“Died to George Mueller: to his tastes, to his opinions, to his preferences and to his will: / Died to the world—its approval or censure: / Died to the approval or blame, even of my brethren and friends:”",
+      "suggested_fix": "Render the repeated “died to” idea as dying to self and to worldly or human approval, not dying for them. For example: “Hy het vir George Mueller gesterf: vir sy smaak, sy menings, sy voorkeure en sy wil:” → “Hy het vir George Mueller gesterf: hy het sy eie smaak, menings, voorkeure en wil afgesterf;” and likewise use “hy het vir die wêreld afgesterf” and “hy het afgesterf aan die behoefte aan goedkeuring of die vrees vir blaam, selfs van my broeders en vriende.”",
+      "translation_quote": "“Hy het vir George Mueller gesterf: vir sy smaak, sy menings, sy voorkeure en sy wil: / Hy het vir die wêreld gesterf—vir die goedkeuring of veroordeling daarvan: / Hy het gesterf vir die goedkeuring of blaam, selfs van my broeders en vriende:”"
+    },
+    {
+      "location": "Final sidebar, concluding quotation",
+      "severity": "major",
+      "source_quote": "“Since then, I have studied only to show myself approved unto God.”",
+      "suggested_fix": "Replace “as beproefde” with wording that means “approved by God,” for example “om myself net aan God welbehaaglik te betoon.”",
+      "translation_quote": "“Sedertdien het ek net daarna gestreef om myself aan God as beproefde voor te stel.”"
+    }
+  ],
+  "outcome": "quality_rejection",
+  "reason": null,
+  "stage": "review1"
+}

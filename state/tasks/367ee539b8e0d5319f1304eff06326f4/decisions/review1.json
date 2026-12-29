@@ -1,0 +1,14 @@
+{
+  "findings": [
+    {
+      "location": "Poem, final two lines",
+      "severity": "major",
+      "source_quote": "“So weep or sigh because I'm blind, / I cannot, nor I won't.”",
+      "suggested_fix": "“Så gråter eller suckar jag inte för att jag är blind; det kan jag inte, och det vill jag inte.”",
+      "translation_quote": "“Så gråt eller sucka inte för att jag är blind, / det kan jag inte, och det vill jag inte.”"
+    }
+  ],
+  "outcome": "quality_rejection",
+  "reason": null,
+  "stage": "review1"
+}

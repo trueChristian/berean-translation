@@ -1,0 +1,52 @@
+{
+  "provenance": {
+    "model": "gpt-6-luna",
+    "request_id": "165201e7-3c35-4253-8b0c-16cbef259882",
+    "response_id": "chatcmpl-F0WhnyoOP6lhP4dYPE1bsCVenvubZ",
+    "usage": {
+      "completion_tokens": 1117,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 764,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 6724,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 5621,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 7841
+    }
+  },
+  "received_at": "2026-12-29T19:10:25+00:00",
+  "result": {
+    "findings": [
+      {
+        "location": "Paragraph 10",
+        "severity": "major",
+        "source_quote": "“Because the natural man would much rather lead an unbridled life”",
+        "suggested_fix": "Replace “mtu wa kawaida” with “mwanadamu wa asili” to preserve the theological sense of “natural man.”",
+        "translation_quote": "“Kwa maana mtu wa kawaida angependelea zaidi kuishi maisha yasiyo na vizuizi”"
+      },
+      {
+        "location": "Paragraph 12",
+        "severity": "major",
+        "source_quote": "“nor put on the contempt for self-glory and the reproach of the cross”",
+        "suggested_fix": "Render “contempt for self-glory” as disdain for self-glorification, for example: “kudharau kujitafutia utukufu na kuvumilia shutuma za msalaba.”",
+        "translation_quote": "“wala kuvaa kudharauliwa kwa kujitafutia utukufu na aibu ya msalaba”"
+      },
+      {
+        "location": "Paragraph 13",
+        "severity": "major",
+        "source_quote": "“It would be unworthy of us to expect anything more than to receive the honor of being made in his image!”",
+        "suggested_fix": "Use wording that says it would be unworthy to expect more than this honor, for example: “Lingekuwa jambo lisilotustahili kutarajia jambo lolote zaidi ya kupokea heshima ya kuumbwa kwa mfano wake!”",
+        "translation_quote": "“Haitupasi kustahili kitu chochote zaidi ya kupokea heshima ya kuumbwa kwa mfano wake!”"
+      }
+    ],
+    "findings_complete": true,
+    "passed": false,
+    "score": 91
+  }
+}

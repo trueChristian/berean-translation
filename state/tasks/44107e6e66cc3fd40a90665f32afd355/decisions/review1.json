@@ -1,0 +1,28 @@
+{
+  "findings": [
+    {
+      "location": "HTML, section « L’influence chrétienne de sa mère », paragraphe sur le mariage de Samuel",
+      "severity": "major",
+      "source_quote": "“This commitment eventually brought the rewards of a long and happy marriage to a godly soldier in the Salvation Army.”",
+      "suggested_fix": "Remplacer « avec un soldat pieux de l’Armée du Salut » par « avec une soldate pieuse de l’Armée du Salut » afin de préserver le fait que Samuel épousa une femme.",
+      "translation_quote": "« Cet engagement lui apporta finalement la récompense d’un long et heureux mariage avec un soldat pieux de l’Armée du Salut. »"
+    },
+    {
+      "location": "Métadonnée section",
+      "severity": "minor",
+      "source_quote": "“Home Histories”",
+      "suggested_fix": "Employer une formulation française plus directe, par exemple « Histoires familiales », plutôt que de présenter la rubrique comme appartenant à la page d’accueil.",
+      "translation_quote": "« Histoires de la rubrique Accueil »"
+    },
+    {
+      "location": "HTML, paragraphe final",
+      "severity": "minor",
+      "source_quote": "“the importance of every move we make in the lives of our children”",
+      "suggested_fix": "Remplacer « chaque décision que nous prenons » par « chaque démarche que nous faisons » pour conserver le sens plus large de « move ».",
+      "translation_quote": "« l’importance de chaque décision que nous prenons dans la vie de nos enfants »"
+    }
+  ],
+  "outcome": "quality_rejection",
+  "reason": null,
+  "stage": "review1"
+}

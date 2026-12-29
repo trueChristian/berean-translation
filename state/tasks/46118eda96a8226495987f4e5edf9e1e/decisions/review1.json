@@ -1,0 +1,21 @@
+{
+  "findings": [
+    {
+      "location": "Légende de l’image",
+      "severity": "minor",
+      "source_quote": "“The lives of the martyrs make mine feel sheepishly soft.”",
+      "suggested_fix": "« La vie des martyrs me fait prendre conscience, avec quelque embarras, de la douceur de la mienne. »",
+      "translation_quote": "« La vie des martyrs me fait paraître bien confortablement installé. »"
+    },
+    {
+      "location": "Paragraphe commençant par « Au bout du compte »",
+      "severity": "minor",
+      "source_quote": "“I have even a greater cloud of witnesses cheering me on than I knew I had before.”",
+      "suggested_fix": "« Je comprends que j’ai derrière moi une nuée de témoins encore plus grande que je ne le pensais, qui m’encourage. »",
+      "translation_quote": "« Je comprends que j’ai à mes côtés une nuée de témoins encore plus grande que je ne le pensais. »"
+    }
+  ],
+  "outcome": "quality_pass",
+  "reason": null,
+  "stage": "review1"
+}

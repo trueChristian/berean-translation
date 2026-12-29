@@ -1,0 +1,28 @@
+{
+  "findings": [
+    {
+      "location": "Paragraph 10",
+      "severity": "major",
+      "source_quote": "“Because the natural man would much rather lead an unbridled life”",
+      "suggested_fix": "Replace “mtu wa kawaida” with “mwanadamu wa asili” to preserve the theological sense of “natural man.”",
+      "translation_quote": "“Kwa maana mtu wa kawaida angependelea zaidi kuishi maisha yasiyo na vizuizi”"
+    },
+    {
+      "location": "Paragraph 12",
+      "severity": "major",
+      "source_quote": "“nor put on the contempt for self-glory and the reproach of the cross”",
+      "suggested_fix": "Render “contempt for self-glory” as disdain for self-glorification, for example: “kudharau kujitafutia utukufu na kuvumilia shutuma za msalaba.”",
+      "translation_quote": "“wala kuvaa kudharauliwa kwa kujitafutia utukufu na aibu ya msalaba”"
+    },
+    {
+      "location": "Paragraph 13",
+      "severity": "major",
+      "source_quote": "“It would be unworthy of us to expect anything more than to receive the honor of being made in his image!”",
+      "suggested_fix": "Use wording that says it would be unworthy to expect more than this honor, for example: “Lingekuwa jambo lisilotustahili kutarajia jambo lolote zaidi ya kupokea heshima ya kuumbwa kwa mfano wake!”",
+      "translation_quote": "“Haitupasi kustahili kitu chochote zaidi ya kupokea heshima ya kuumbwa kwa mfano wake!”"
+    }
+  ],
+  "outcome": "quality_rejection",
+  "reason": null,
+  "stage": "review1"
+}

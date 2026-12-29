@@ -1,0 +1,32 @@
+{
+  "received_at": "2026-12-29T19:10:24+00:00",
+  "response": {
+    "content": "{\"findings\":[{\"location\":\"HTML, second list item\",\"severity\":\"major\",\"source_quote\":\"God always provides a way of escape.\",\"suggested_fix\":\"Заменить «Бог всегда указывает путь к спасению» на «Бог всегда предоставляет путь выхода» или «Бог всегда даёт возможность избежать искушения».\",\"translation_quote\":\"Бог всегда указывает путь к спасению.\"},{\"location\":\"HTML, tenth list item\",\"severity\":\"major\",\"source_quote\":\"Minimize the temporary pleasures of sin.\",\"suggested_fix\":\"Заменить «Не преувеличивайте временные удовольствия греха» на «Не придавайте чрезмерного значения временным удовольствиям греха» или «Уменьшайте в своих глазах временные удовольствия греха».\",\"translation_quote\":\"Не преувеличивайте временные удовольствия греха.\"}],\"findings_complete\":true,\"passed\":false,\"score\":89}",
+    "content_bytes": 1157,
+    "content_evidence_truncated": false,
+    "content_sha256": "10953a72ee5d911f88e747318ca31be8156b5413fe5c81e8192475891e67f517",
+    "finish_reason": "stop",
+    "model": "gpt-6-luna",
+    "outcome": "structured_response",
+    "provider_failure": null,
+    "usage": {
+      "completion_tokens": 680,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 467,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 3694,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 2591,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 4374
+    }
+  },
+  "review_attempts": 1,
+  "stage": "review1",
+  "translation_attempts": 1
+}

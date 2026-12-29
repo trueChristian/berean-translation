@@ -5,7 +5,6 @@
   "autonomous_recovery": false,
   "base_html_sha256": null,
   "base_metadata_sha256": null,
-  "batch": "e31b43c3aa0a486892053ca92753c510",
   "campaign": "auto-7b6003d0ed86329482c50ebb2647951fb6a770eaa0f8e522466c5afc2e0a1b2e",
   "created_at": "2026-12-04T12:24:37+00:00",
   "events": [
@@ -28,10 +27,59 @@
         },
         "total_tokens": 10881
       }
+    },
+    {
+      "model": "gpt-6-luna",
+      "stage": "review1",
+      "usage": {
+        "completion_tokens": 1256,
+        "completion_tokens_details": {
+          "accepted_prediction_tokens": 0,
+          "audio_tokens": 0,
+          "reasoning_tokens": 934,
+          "rejected_prediction_tokens": 0
+        },
+        "prompt_tokens": 11175,
+        "prompt_tokens_details": {
+          "audio_tokens": 0,
+          "cache_write_tokens": 10072,
+          "cached_tokens": 1100
+        },
+        "total_tokens": 12431
+      }
     }
   ],
   "failure_kind": "structured_response",
-  "findings": [],
+  "findings": [
+    {
+      "location": "Paragraph beginning “Another danger we must be aware of”",
+      "severity": "major",
+      "source_quote": "Many fellowships have been leavened with such an approach.",
+      "suggested_fix": "קהילות רבות הושפעו לרעה מגישה כזאת.",
+      "translation_quote": "גישה כזאת החמיצה קהילות רבות."
+    },
+    {
+      "location": "Paragraph beginning “Another tendency found in the church”",
+      "severity": "major",
+      "source_quote": "...other believers have approached it in a legalistic fashion...",
+      "suggested_fix": "...מאמינים אחרים ניגשו אליה באופן חוקי־טקסי או נוקשה...",
+      "translation_quote": "...מאמינים אחרים ניגשו אליה באופן חוקי..."
+    },
+    {
+      "location": "Quotation citing Proverbs 27:17",
+      "severity": "major",
+      "source_quote": "Iron sharpeneth iron; so a man sharpeneth the countenance of his friend.",
+      "suggested_fix": "ברזל מחדד ברזל, ואדם מחדד את פני רעהו.",
+      "translation_quote": "ברזל בברזל יחד, ואיש יחד פני רעהו."
+    },
+    {
+      "location": "Paragraph beginning “A man should not seek to be a bishop”",
+      "severity": "minor",
+      "source_quote": "Our nation is lacking qualified men...",
+      "suggested_fix": "לאומתנו חסרים גברים ראויים...",
+      "translation_quote": "לאומתנו חסרים גברים ראויים..."
+    }
+  ],
   "id": "3b5c23f63cea7cb935d254d8919e8862",
   "issue_id": "5f14401b-358f-4995-8dfe-a5c590c7cf33",
   "language": "heb",
@@ -120,11 +168,13 @@
     }
   },
   "protected": false,
+  "quality_score": 89,
   "rejection_reason": "Audit the full candidate against the authoritative English and substantiate each finding",
   "review_attempts": 1,
   "review_model": "gpt-6-luna",
+  "review_model_actual": "gpt-6-luna",
   "source_snapshot": "state/sources/a8c16efcc36f567fddb53a602cfc5f24686d85e703b558cca2cd1f13d6b423e3.json",
-  "stage": "review1",
+  "stage": "correct",
   "stage_budget": {
     "initial_stage": "translate",
     "max_candidate_bytes": 120000,
@@ -138,7 +188,7 @@
     "total_reserved_usd": 0.091459,
     "version": 1
   },
-  "status": "in_batch",
+  "status": "queued",
   "translation_attempts": 1,
   "translation_key": "e1342296e877cd583da92cba2cd1a933be7785b834aeb91b5bc8e846a104f830",
   "translation_model_actual": "gpt-6-luna"

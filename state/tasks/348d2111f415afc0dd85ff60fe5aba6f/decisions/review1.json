@@ -1,0 +1,14 @@
+{
+  "findings": [
+    {
+      "location": "Part 2, poem stanza beginning «The fullness of thy grace receive»",
+      "severity": "major",
+      "source_quote": "The fullness of thy grace receive, / And simply to thy glory live;",
+      "suggested_fix": "Måtte de motta fylden av din nåde, / og leve enkelt til din ære;",
+      "translation_quote": "Motta fylden av din nåde, / og lev enkelt til din ære;"
+    }
+  ],
+  "outcome": "quality_rejection",
+  "reason": null,
+  "stage": "review1"
+}

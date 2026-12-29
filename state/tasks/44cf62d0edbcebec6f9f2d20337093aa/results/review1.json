@@ -1,0 +1,38 @@
+{
+  "provenance": {
+    "model": "gpt-6-luna",
+    "request_id": "f28d4c60-1047-4fd3-830f-9a25694a369a",
+    "response_id": "chatcmpl-F0WiEyaQEnOnfmzf6fIEWv3JSiwYH",
+    "usage": {
+      "completion_tokens": 554,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 460,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 3478,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 2375,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 4032
+    }
+  },
+  "received_at": "2026-12-29T19:10:27+00:00",
+  "result": {
+    "findings": [
+      {
+        "location": "본문, 누가복음 21:28 인용",
+        "severity": "major",
+        "source_quote": "“then look up, and lift up your heads”",
+        "suggested_fix": "“위를 바라보고 머리를 드십시오”",
+        "translation_quote": "“일어서서 머리를 드십시오”"
+      }
+    ],
+    "findings_complete": true,
+    "passed": false,
+    "score": 94
+  }
+}

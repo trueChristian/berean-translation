@@ -1,0 +1,21 @@
+{
+  "findings": [
+    {
+      "location": "Ayat kutipan, Yesaya 41:10",
+      "severity": "major",
+      "source_quote": "“I will uphold thee with the right hand of my righteousness”",
+      "suggested_fix": "Ganti bagian akhir kutipan menjadi “Aku akan menopang engkau dengan tangan kanan-Ku yang adil” agar makna righteousness tetap terjaga.",
+      "translation_quote": "“Aku akan menopang engkau dengan tangan kanan-Ku yang membawa kemenangan”"
+    },
+    {
+      "location": "Paragraf tentang dukungan doa; tiga sebutan “lady”",
+      "severity": "minor",
+      "source_quote": "“One lady told me”; “Another lady, whom I don’t personally know”; “Another lady I don’t personally know”",
+      "suggested_fix": "Ganti “Seorang ibu” / “Seorang ibu lain” menjadi “Seorang perempuan” / “Seorang perempuan lain” pada ketiga kemunculan; sumber tidak menyebut mereka sebagai ibu.",
+      "translation_quote": "“Seorang ibu berkata kepada saya”; “Seorang ibu lain, yang tidak saya kenal secara pribadi”; “Seorang ibu lain yang tidak saya kenal secara pribadi”"
+    }
+  ],
+  "outcome": "quality_rejection",
+  "reason": null,
+  "stage": "review1"
+}

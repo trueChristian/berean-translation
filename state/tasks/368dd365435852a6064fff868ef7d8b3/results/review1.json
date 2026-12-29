@@ -1,0 +1,38 @@
+{
+  "provenance": {
+    "model": "gpt-6-luna",
+    "request_id": "53a13922-1d25-4251-aa76-a94c38234e74",
+    "response_id": "chatcmpl-F0WhSem5XG4jOeEAdQncxdRasO6K3",
+    "usage": {
+      "completion_tokens": 872,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 739,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 11210,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 10107,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 12082
+    }
+  },
+  "received_at": "2026-12-29T19:10:21+00:00",
+  "result": {
+    "findings": [
+      {
+        "location": "Ushindi, aya ya kwanza; Warumi 13:14",
+        "severity": "major",
+        "source_quote": "“make not provision for the flesh, to fulfil the lusts thereof”",
+        "suggested_fix": "Badilisha sehemu ya nukuu iwe: “wala msiuandalie mwili kwa ajili ya kutimiza tamaa zake”",
+        "translation_quote": "“wala msiuangalie mwili, hata kuwasha tamaa zake”"
+      }
+    ],
+    "findings_complete": true,
+    "passed": false,
+    "score": 92
+  }
+}

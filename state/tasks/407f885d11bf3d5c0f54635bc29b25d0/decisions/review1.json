@@ -1,0 +1,21 @@
+{
+  "findings": [
+    {
+      "location": "Opening paragraph, quotation from Ephesians 4:23",
+      "severity": "minor",
+      "source_quote": "“and be renewed in the spirit of your mind”",
+      "suggested_fix": "Ändra ”förnyas i er sinnes ande” till ”förnyas i ert sinnes ande”.",
+      "translation_quote": "”... och förnyas i er sinnes ande ...”"
+    },
+    {
+      "location": "Paragraph beginning “Kristus har gått före oss”",
+      "severity": "minor",
+      "source_quote": "“Christ has gone before us in great patience”",
+      "suggested_fix": "Ändra ”i stor tålamod” till ”i stort tålamod”.",
+      "translation_quote": "”Kristus har gått före oss i stor tålamod ...”"
+    }
+  ],
+  "outcome": "quality_pass",
+  "reason": null,
+  "stage": "review1"
+}

@@ -5,7 +5,6 @@
   "autonomous_recovery": false,
   "base_html_sha256": null,
   "base_metadata_sha256": null,
-  "batch": "e31b43c3aa0a486892053ca92753c510",
   "campaign": "auto-7b6003d0ed86329482c50ebb2647951fb6a770eaa0f8e522466c5afc2e0a1b2e",
   "created_at": "2026-12-04T12:24:35+00:00",
   "events": [
@@ -28,10 +27,45 @@
         },
         "total_tokens": 3710
       }
+    },
+    {
+      "model": "gpt-6-luna",
+      "stage": "review1",
+      "usage": {
+        "completion_tokens": 834,
+        "completion_tokens_details": {
+          "accepted_prediction_tokens": 0,
+          "audio_tokens": 0,
+          "reasoning_tokens": 615,
+          "rejected_prediction_tokens": 0
+        },
+        "prompt_tokens": 4002,
+        "prompt_tokens_details": {
+          "audio_tokens": 0,
+          "cache_write_tokens": 2899,
+          "cached_tokens": 1100
+        },
+        "total_tokens": 4836
+      }
     }
   ],
   "failure_kind": "structured_response",
-  "findings": [],
+  "findings": [
+    {
+      "location": "Párrafo 7, cita de Isaías 50:4",
+      "severity": "major",
+      "source_quote": "“the tongue of the learned”",
+      "suggested_fix": "«El Señor DIOS me ha dado una lengua instruida, para que sepa decir una palabra oportuna al cansado»",
+      "translation_quote": "«El Señor DIOS me ha dado lengua de discípulo, para que sepa decir una palabra oportuna al cansado»"
+    },
+    {
+      "location": "Párrafo 7, cita de Proverbios 12:25",
+      "severity": "major",
+      "source_quote": "“Heaviness in the heart of man”",
+      "suggested_fix": "«La tristeza en el corazón del hombre lo deprime, pero una buena palabra lo alegra»",
+      "translation_quote": "«La ansiedad en el corazón del hombre lo deprime, pero una buena palabra lo alegra»"
+    }
+  ],
   "id": "344de6715dcfa990f1635dda06f6d13b",
   "issue_id": "5a267233-b126-4092-a82b-2cd2ed4884af",
   "language": "spa",
@@ -120,11 +154,13 @@
     }
   },
   "protected": false,
+  "quality_score": 93,
   "rejection_reason": "Audit the full candidate against the authoritative English and substantiate each finding",
   "review_attempts": 1,
   "review_model": "gpt-6-luna",
+  "review_model_actual": "gpt-6-luna",
   "source_snapshot": "state/sources/b973a5c981f4e557f14c743972314438bbd6134f442a4cc8aafa8c56abb681a3.json",
-  "stage": "review1",
+  "stage": "correct",
   "stage_budget": {
     "initial_stage": "translate",
     "max_candidate_bytes": 120000,
@@ -138,7 +174,7 @@
     "total_reserved_usd": 0.087443,
     "version": 1
   },
-  "status": "in_batch",
+  "status": "queued",
   "translation_attempts": 1,
   "translation_key": "b27d720ebaf8138bce799f9773ea199f0fcfecb3344a54cc354a57d4508fdeec",
   "translation_model_actual": "gpt-6-luna"

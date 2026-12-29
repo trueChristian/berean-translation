@@ -1,0 +1,32 @@
+{
+  "received_at": "2026-12-29T19:10:23+00:00",
+  "response": {
+    "content": "{\"findings\":[{\"location\":\"Section “Die krag van godvrugtige oefeninge,” second list item\",\"severity\":\"major\",\"source_quote\":\"God was molding a vessel.\",\"suggested_fix\":\"God was besig om ’n werktuig te vorm.\",\"translation_quote\":\"God was ’n werktuig aan die vorm.\"}],\"findings_complete\":true,\"passed\":false,\"score\":94}",
+    "content_bytes": 325,
+    "content_evidence_truncated": false,
+    "content_sha256": "25c9002af9ef3a766be0d0181a25f3b8405f5c54fedcfb861016c53dd57673a8",
+    "finish_reason": "stop",
+    "model": "gpt-6-luna",
+    "outcome": "structured_response",
+    "provider_failure": null,
+    "usage": {
+      "completion_tokens": 736,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 634,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 8691,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 7588,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 9427
+    }
+  },
+  "review_attempts": 1,
+  "stage": "review1",
+  "translation_attempts": 1
+}

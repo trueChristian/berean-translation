@@ -1,0 +1,21 @@
+{
+  "findings": [
+    {
+      "location": "HTML, paragraph 6",
+      "severity": "minor",
+      "source_quote": "“easy to be entreated”",
+      "suggested_fix": "Replace «fácil de persuadir» with «accesible» or «fácil de tratar» to convey that he is approachable and receptive to requests.",
+      "translation_quote": "«fácil de persuadir»"
+    },
+    {
+      "location": "HTML, paragraph 9",
+      "severity": "minor",
+      "source_quote": "“patiently and contentedly”",
+      "suggested_fix": "Replace «con paciencia y conformidad» with «con paciencia y satisfacción» or «con paciencia y contento».",
+      "translation_quote": "«con paciencia y conformidad»"
+    }
+  ],
+  "outcome": "quality_pass",
+  "reason": null,
+  "stage": "review1"
+}

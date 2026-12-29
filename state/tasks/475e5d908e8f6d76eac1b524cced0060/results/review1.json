@@ -1,0 +1,45 @@
+{
+  "provenance": {
+    "model": "gpt-6-luna",
+    "request_id": "b83f5a3e-90d7-4ed7-b314-eedea6d22589",
+    "response_id": "chatcmpl-F0WiBHxilmG60Xtvx7kjXCvlLQUNh",
+    "usage": {
+      "completion_tokens": 858,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 590,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 6384,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 5281,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 7242
+    }
+  },
+  "received_at": "2026-12-29T19:10:28+00:00",
+  "result": {
+    "findings": [
+      {
+        "location": "Ayat kutipan, Yesaya 41:10",
+        "severity": "major",
+        "source_quote": "“I will uphold thee with the right hand of my righteousness”",
+        "suggested_fix": "Ganti bagian akhir kutipan menjadi “Aku akan menopang engkau dengan tangan kanan-Ku yang adil” agar makna righteousness tetap terjaga.",
+        "translation_quote": "“Aku akan menopang engkau dengan tangan kanan-Ku yang membawa kemenangan”"
+      },
+      {
+        "location": "Paragraf tentang dukungan doa; tiga sebutan “lady”",
+        "severity": "minor",
+        "source_quote": "“One lady told me”; “Another lady, whom I don’t personally know”; “Another lady I don’t personally know”",
+        "suggested_fix": "Ganti “Seorang ibu” / “Seorang ibu lain” menjadi “Seorang perempuan” / “Seorang perempuan lain” pada ketiga kemunculan; sumber tidak menyebut mereka sebagai ibu.",
+        "translation_quote": "“Seorang ibu berkata kepada saya”; “Seorang ibu lain, yang tidak saya kenal secara pribadi”; “Seorang ibu lain yang tidak saya kenal secara pribadi”"
+      }
+    ],
+    "findings_complete": true,
+    "passed": false,
+    "score": 93
+  }
+}

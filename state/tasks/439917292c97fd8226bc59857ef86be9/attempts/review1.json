@@ -1,0 +1,32 @@
+{
+  "received_at": "2026-12-29T19:10:26+00:00",
+  "response": {
+    "content": "{\"findings\":[{\"location\":\"Title\",\"severity\":\"minor\",\"source_quote\":\"Whose God Is Their Belly?\",\"suggested_fix\":\"Deras gud är magen?\",\"translation_quote\":\"Deras gud är magen\"},{\"location\":\"Article body, biblical quotation in the food-and-taste list (Isaiah 55:1)\",\"severity\":\"minor\",\"source_quote\":\"Ho, every one that thirsteth, come ye to the waters\",\"suggested_fix\":\"Kom, alla ni som törstar, kom till vattnet\",\"translation_quote\":\"Hör, alla ni som törstar, kom till vattnet\"}],\"findings_complete\":true,\"passed\":true,\"score\":97}",
+    "content_bytes": 534,
+    "content_evidence_truncated": false,
+    "content_sha256": "c62c19477c30886a253454f713aaee3e63ea5df8147274bbae4bdef08e257d3b",
+    "finish_reason": "stop",
+    "model": "gpt-6-luna",
+    "outcome": "structured_response",
+    "provider_failure": null,
+    "usage": {
+      "completion_tokens": 934,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 776,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 10852,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 9749,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 11786
+    }
+  },
+  "review_attempts": 1,
+  "stage": "review1",
+  "translation_attempts": 1
+}

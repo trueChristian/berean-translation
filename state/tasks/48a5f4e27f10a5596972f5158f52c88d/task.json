@@ -5,7 +5,6 @@
   "autonomous_recovery": false,
   "base_html_sha256": null,
   "base_metadata_sha256": null,
-  "batch": "e31b43c3aa0a486892053ca92753c510",
   "campaign": "auto-7b6003d0ed86329482c50ebb2647951fb6a770eaa0f8e522466c5afc2e0a1b2e",
   "created_at": "2026-12-04T12:24:35+00:00",
   "events": [
@@ -28,10 +27,39 @@
         },
         "total_tokens": 4412
       }
+    },
+    {
+      "model": "gpt-6-luna",
+      "stage": "review1",
+      "usage": {
+        "completion_tokens": 717,
+        "completion_tokens_details": {
+          "accepted_prediction_tokens": 0,
+          "audio_tokens": 0,
+          "reasoning_tokens": 580,
+          "rejected_prediction_tokens": 0
+        },
+        "prompt_tokens": 4766,
+        "prompt_tokens_details": {
+          "audio_tokens": 0,
+          "cache_write_tokens": 3663,
+          "cached_tokens": 1100
+        },
+        "total_tokens": 5483
+      }
     }
   ],
   "failure_kind": "structured_response",
-  "findings": [],
+  "findings": [
+    {
+      "location": "Opening paragraph, publication name “The Remnant”",
+      "severity": "minor",
+      "source_quote": "“This little section of The Remnant is designed to help you…”",
+      "suggested_fix": "Replace “অবশিষ্টাংশ” with a Bengali-script transliteration of the publication name, such as “দ্য রেম্‌ন্যান্ট”, preserving the existing <em> tags.",
+      "translation_quote": "“অবশিষ্টাংশ-এর এই ছোট্ট বিভাগটি আপনাদের…”"
+    }
+  ],
+  "finished_at": "2026-12-29T19:10:29+00:00",
   "id": "48a5f4e27f10a5596972f5158f52c88d",
   "issue_id": "5a267233-b126-4092-a82b-2cd2ed4884af",
   "language": "ben",
@@ -120,9 +148,11 @@
     }
   },
   "protected": false,
+  "quality_score": 98,
   "rejection_reason": "Audit the full candidate against the authoritative English and substantiate each finding",
   "review_attempts": 1,
   "review_model": "gpt-6-luna",
+  "review_model_actual": "gpt-6-luna",
   "source_snapshot": "state/sources/6ff4609cb2d9f673d0b3785c4c2253d0375652aceedb775f3044ea847acd3a27.json",
   "stage": "review1",
   "stage_budget": {
@@ -138,7 +168,7 @@
     "total_reserved_usd": 0.0876,
     "version": 1
   },
-  "status": "in_batch",
+  "status": "complete",
   "translation_attempts": 1,
   "translation_key": "17ba4870ac2a57e568a5bc975c94b192e94121cf764f594a8122dd2862f5ae30",
   "translation_model_actual": "gpt-6-luna"

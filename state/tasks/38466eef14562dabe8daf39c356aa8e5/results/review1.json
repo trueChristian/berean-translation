@@ -1,0 +1,38 @@
+{
+  "provenance": {
+    "model": "gpt-6-luna",
+    "request_id": "7fb8f47d-352d-4221-9a41-769f6ae52bdf",
+    "response_id": "chatcmpl-F0WhajPLEkYa1SNaQJmOue8Aps8pq",
+    "usage": {
+      "completion_tokens": 581,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 486,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 1925,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 822,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 2506
+    }
+  },
+  "received_at": "2026-12-29T19:10:21+00:00",
+  "result": {
+    "findings": [
+      {
+        "location": "Poem, first stanza, fourth line",
+        "severity": "minor",
+        "source_quote": "Lower, dim, gigantic, in the night.",
+        "suggested_fix": "Bas, sombres et gigantesques dans la nuit.",
+        "translation_quote": "S’abaissent, sombres et gigantesques, dans la nuit."
+      }
+    ],
+    "findings_complete": true,
+    "passed": true,
+    "score": 98
+  }
+}

@@ -1,0 +1,38 @@
+{
+  "provenance": {
+    "model": "gpt-6-luna",
+    "request_id": "c7d843bc-1506-4e16-8f38-493e049ac110",
+    "response_id": "chatcmpl-F0WhUZFxpjoLbtkBxBlQzgMjB6cmk",
+    "usage": {
+      "completion_tokens": 836,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 713,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 14432,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 13329,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 15268
+    }
+  },
+  "received_at": "2026-12-29T19:10:19+00:00",
+  "result": {
+    "findings": [
+      {
+        "location": "Amsal 31:22, kutipan ayat",
+        "severity": "major",
+        "source_quote": "her clothing is silk and purple.",
+        "suggested_fix": "<p><em>Ia membuat bagi dirinya sendiri selimut-selimut bersulam; pakaiannya adalah sutra dan kain ungu.</em></p>",
+        "translation_quote": "pakaiannya adalah kain lenan halus dan ungu."
+      }
+    ],
+    "findings_complete": true,
+    "passed": false,
+    "score": 93
+  }
+}

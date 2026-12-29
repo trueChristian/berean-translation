@@ -1,0 +1,38 @@
+{
+  "provenance": {
+    "model": "gpt-6-luna",
+    "request_id": "79e838b6-5b59-4a45-8fa0-6ec1a52359ff",
+    "response_id": "chatcmpl-F0WixrSHP358Mk9UcVbyeFdASqeeW",
+    "usage": {
+      "completion_tokens": 716,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 578,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 6842,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 5739,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 7558
+    }
+  },
+  "received_at": "2026-12-29T19:10:28+00:00",
+  "result": {
+    "findings": [
+      {
+        "location": "Absatz über die Geburt in den USA",
+        "severity": "major",
+        "source_quote": "“where our stateside midwife helped deliver a healthy baby boy”",
+        "suggested_fix": "Ersetze „unsere Hebamme vor Ort“ durch „unsere Hebamme in den USA“: „… wo unsere Hebamme in den USA half, einen gesunden Jungen zur Welt zu bringen.“",
+        "translation_quote": "„wo unsere Hebamme vor Ort einen gesunden Jungen zur Welt brachte“"
+      }
+    ],
+    "findings_complete": true,
+    "passed": false,
+    "score": 94
+  }
+}

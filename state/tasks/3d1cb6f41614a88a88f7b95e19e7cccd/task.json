@@ -5,7 +5,6 @@
   "autonomous_recovery": false,
   "base_html_sha256": null,
   "base_metadata_sha256": null,
-  "batch": "e31b43c3aa0a486892053ca92753c510",
   "campaign": "auto-7b6003d0ed86329482c50ebb2647951fb6a770eaa0f8e522466c5afc2e0a1b2e",
   "created_at": "2026-12-04T12:24:35+00:00",
   "events": [
@@ -28,10 +27,46 @@
         },
         "total_tokens": 4023
       }
+    },
+    {
+      "model": "gpt-6-luna",
+      "stage": "review1",
+      "usage": {
+        "completion_tokens": 714,
+        "completion_tokens_details": {
+          "accepted_prediction_tokens": 0,
+          "audio_tokens": 0,
+          "reasoning_tokens": 512,
+          "rejected_prediction_tokens": 0
+        },
+        "prompt_tokens": 4377,
+        "prompt_tokens_details": {
+          "audio_tokens": 0,
+          "cache_write_tokens": 3274,
+          "cached_tokens": 1100
+        },
+        "total_tokens": 5091
+      }
     }
   ],
   "failure_kind": "structured_response",
-  "findings": [],
+  "findings": [
+    {
+      "location": "Image alt text",
+      "severity": "minor",
+      "source_quote": "A mailbox on a post entwined with flowering vines.",
+      "suggested_fix": "खिलती हुई लताओं से लिपटे खंभे पर लगी एक डाक-पेटी।",
+      "translation_quote": "फूलों वाली लताओं से लिपटा एक डाक-पेटी।"
+    },
+    {
+      "location": "Third letter, paragraph beginning “I love to read the Remnant”",
+      "severity": "minor",
+      "source_quote": "Other than the Bible, these articles are the most scriptural based pieces around.",
+      "suggested_fix": "बाइबल के अलावा, ये लेख उपलब्ध रचनाओं में सबसे अधिक शास्त्र-आधारित हैं।",
+      "translation_quote": "बाइबल के अलावा, ये लेख आसपास की सबसे अधिक शास्त्र-आधारित रचनाएँ हैं।"
+    }
+  ],
+  "finished_at": "2026-12-29T19:10:24+00:00",
   "id": "3d1cb6f41614a88a88f7b95e19e7cccd",
   "issue_id": "58e5607a-c1e0-472f-9c84-1527f23cc887",
   "language": "hin",
@@ -120,9 +155,11 @@
     }
   },
   "protected": false,
+  "quality_score": 97,
   "rejection_reason": "Audit the full candidate against the authoritative English and substantiate each finding",
   "review_attempts": 1,
   "review_model": "gpt-6-luna",
+  "review_model_actual": "gpt-6-luna",
   "source_snapshot": "state/sources/c1e0454446440858515e344215fbf8a8052da3e82a4c6cfa5178d1655ee597ce.json",
   "stage": "review1",
   "stage_budget": {
@@ -138,7 +175,7 @@
     "total_reserved_usd": 0.087218,
     "version": 1
   },
-  "status": "in_batch",
+  "status": "complete",
   "translation_attempts": 1,
   "translation_key": "d1f6d4165e357ac97348d1ebcb57a958f9a585dbbb022820712e8b705821ee03",
   "translation_model_actual": "gpt-6-luna"

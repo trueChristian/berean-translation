@@ -1,0 +1,32 @@
+{
+  "received_at": "2026-12-29T19:10:22+00:00",
+  "response": {
+    "content": "{\"findings\":[{\"location\":\"Final paragraph\",\"severity\":\"major\",\"source_quote\":\"Not one of us is complete alone.\",\"suggested_fix\":\"«Ingen av oss er fullstendig når vi er alene.»\",\"translation_quote\":\"Ingen av oss er fullstendig alene.\"}],\"findings_complete\":true,\"passed\":false,\"score\":93}",
+    "content_bytes": 290,
+    "content_evidence_truncated": false,
+    "content_sha256": "2f280bb961fa932d2a78843b5de79fb3e665857237a20455100cca1f751978cc",
+    "finish_reason": "stop",
+    "model": "gpt-6-luna",
+    "outcome": "structured_response",
+    "provider_failure": null,
+    "usage": {
+      "completion_tokens": 497,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 413,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 3537,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 2434,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 4034
+    }
+  },
+  "review_attempts": 1,
+  "stage": "review1",
+  "translation_attempts": 1
+}

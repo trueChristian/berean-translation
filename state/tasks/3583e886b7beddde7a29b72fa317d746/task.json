@@ -5,7 +5,6 @@
   "autonomous_recovery": false,
   "base_html_sha256": null,
   "base_metadata_sha256": null,
-  "batch": "e31b43c3aa0a486892053ca92753c510",
   "campaign": "auto-7b6003d0ed86329482c50ebb2647951fb6a770eaa0f8e522466c5afc2e0a1b2e",
   "created_at": "2026-12-04T12:24:37+00:00",
   "events": [
@@ -28,10 +27,46 @@
         },
         "total_tokens": 2782
       }
+    },
+    {
+      "model": "gpt-6-luna",
+      "stage": "review1",
+      "usage": {
+        "completion_tokens": 1034,
+        "completion_tokens_details": {
+          "accepted_prediction_tokens": 0,
+          "audio_tokens": 0,
+          "reasoning_tokens": 828,
+          "rejected_prediction_tokens": 0
+        },
+        "prompt_tokens": 3069,
+        "prompt_tokens_details": {
+          "audio_tokens": 0,
+          "cache_write_tokens": 1966,
+          "cached_tokens": 1100
+        },
+        "total_tokens": 4103
+      }
     }
   ],
   "failure_kind": "structured_response",
-  "findings": [],
+  "findings": [
+    {
+      "location": "Poem, line 12",
+      "severity": "minor",
+      "source_quote": "White picket fence, flowers and all.",
+      "suggested_fix": "τον λευκό φράχτη με τα κάθετα ξύλινα πηχάκια, τα λουλούδια και όλα τ’ άλλα.",
+      "translation_quote": "τον λευκό φράχτη, τα λουλούδια και όλα τ’ άλλα."
+    },
+    {
+      "location": "Poem, line 13",
+      "severity": "minor",
+      "source_quote": "Swings for the children, a glider for me,",
+      "suggested_fix": "Κούνιες για τα παιδιά, ένα παγκάκι-κούνια για μένα,",
+      "translation_quote": "Κούνιες για τα παιδιά, μια κουνιστή πολυθρόνα για μένα,"
+    }
+  ],
+  "finished_at": "2026-12-29T19:10:20+00:00",
   "id": "3583e886b7beddde7a29b72fa317d746",
   "issue_id": "5f14401b-358f-4995-8dfe-a5c590c7cf33",
   "language": "ell",
@@ -120,9 +155,11 @@
     }
   },
   "protected": false,
+  "quality_score": 97,
   "rejection_reason": "Audit the full candidate against the authoritative English and substantiate each finding",
   "review_attempts": 1,
   "review_model": "gpt-6-luna",
+  "review_model_actual": "gpt-6-luna",
   "source_snapshot": "state/sources/d8f648b1d4a5ce2ea133fd3d15633458bc63f975d01349432e5322e58e7da269.json",
   "stage": "review1",
   "stage_budget": {
@@ -138,7 +175,7 @@
     "total_reserved_usd": 0.086373,
     "version": 1
   },
-  "status": "in_batch",
+  "status": "complete",
   "translation_attempts": 1,
   "translation_key": "345b3c6c6177a5080b2411414319329259ae11a8da078b2dc57b7040b03e274f",
   "translation_model_actual": "gpt-6-luna"

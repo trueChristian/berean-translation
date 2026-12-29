@@ -1,0 +1,38 @@
+{
+  "provenance": {
+    "model": "gpt-6-luna",
+    "request_id": "15d1d0fd-952b-4438-9a94-4c3744dad1e5",
+    "response_id": "chatcmpl-F0WiFITjdg1oPo0wHRqf7DF6vX49n",
+    "usage": {
+      "completion_tokens": 617,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 511,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 4666,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 3563,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 5283
+    }
+  },
+  "received_at": "2026-12-29T19:10:25+00:00",
+  "result": {
+    "findings": [
+      {
+        "location": "Introduction, paragraph 2; Overview, paragraph 9",
+        "severity": "major",
+        "source_quote": "“nonresistance”",
+        "suggested_fix": "Replace both instances of “icke-våld” with “icke-motstånd” to preserve the distinct Anabaptist emphasis on nonresistance.",
+        "translation_quote": "“icke-våld”"
+      }
+    ],
+    "findings_complete": true,
+    "passed": false,
+    "score": 93
+  }
+}

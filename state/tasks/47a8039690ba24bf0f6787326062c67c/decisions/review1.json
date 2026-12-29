@@ -1,0 +1,14 @@
+{
+  "findings": [
+    {
+      "location": "Absatz über die Geburt in den USA",
+      "severity": "major",
+      "source_quote": "“where our stateside midwife helped deliver a healthy baby boy”",
+      "suggested_fix": "Ersetze „unsere Hebamme vor Ort“ durch „unsere Hebamme in den USA“: „… wo unsere Hebamme in den USA half, einen gesunden Jungen zur Welt zu bringen.“",
+      "translation_quote": "„wo unsere Hebamme vor Ort einen gesunden Jungen zur Welt brachte“"
+    }
+  ],
+  "outcome": "quality_rejection",
+  "reason": null,
+  "stage": "review1"
+}

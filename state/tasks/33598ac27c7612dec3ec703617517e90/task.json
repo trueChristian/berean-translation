@@ -5,7 +5,6 @@
   "autonomous_recovery": false,
   "base_html_sha256": null,
   "base_metadata_sha256": null,
-  "batch": "e31b43c3aa0a486892053ca92753c510",
   "campaign": "auto-7b6003d0ed86329482c50ebb2647951fb6a770eaa0f8e522466c5afc2e0a1b2e",
   "created_at": "2026-12-04T12:24:36+00:00",
   "events": [
@@ -28,10 +27,38 @@
         },
         "total_tokens": 13811
       }
+    },
+    {
+      "model": "gpt-6-luna",
+      "stage": "review1",
+      "usage": {
+        "completion_tokens": 925,
+        "completion_tokens_details": {
+          "accepted_prediction_tokens": 0,
+          "audio_tokens": 0,
+          "reasoning_tokens": 717,
+          "rejected_prediction_tokens": 0
+        },
+        "prompt_tokens": 14165,
+        "prompt_tokens_details": {
+          "audio_tokens": 0,
+          "cache_write_tokens": 13062,
+          "cached_tokens": 1100
+        },
+        "total_tokens": 15090
+      }
     }
   ],
   "failure_kind": "structured_response",
-  "findings": [],
+  "findings": [
+    {
+      "location": "শেষের প্রথম তারকাচিহ্নিত নোট",
+      "severity": "major",
+      "source_quote": "“AHPA (American Herbal Product Association), the experts looked to by the FDA** as well as many other universities”",
+      "suggested_fix": "এএইচপিএ (আমেরিকান হার্বাল প্রোডাক্ট অ্যাসোসিয়েশন)—যাদের বিশেষজ্ঞদের পরামর্শ এফডিএ**-সহ আরও বহু বিশ্ববিদ্যালয় গ্রহণ করে—বিভিন্ন ভেষজের ওপর ব্যাপক পরীক্ষা চালিয়েছে...",
+      "translation_quote": "“এএইচপিএ (আমেরিকান হার্বাল প্রোডাক্ট অ্যাসোসিয়েশন)—এফডিএ**-এর বিশেষজ্ঞরা এবং আরও বহু বিশ্ববিদ্যালয় বিভিন্ন ভেষজের ওপর ব্যাপক পরীক্ষা চালিয়েছেন”"
+    }
+  ],
   "id": "33598ac27c7612dec3ec703617517e90",
   "issue_id": "5b37aca8-4c81-5079-80f9-33af1c139beb",
   "language": "ben",
@@ -120,11 +147,13 @@
     }
   },
   "protected": false,
+  "quality_score": 93,
   "rejection_reason": "Audit the full candidate against the authoritative English and substantiate each finding",
   "review_attempts": 1,
   "review_model": "gpt-6-luna",
+  "review_model_actual": "gpt-6-luna",
   "source_snapshot": "state/sources/b54d3f628425a698fbfa0b812484a38c8a37f481679c27d3c38a3c9279f9b63e.json",
-  "stage": "review1",
+  "stage": "correct",
   "stage_budget": {
     "initial_stage": "translate",
     "max_candidate_bytes": 120000,
@@ -138,7 +167,7 @@
     "total_reserved_usd": 0.129077,
     "version": 1
   },
-  "status": "in_batch",
+  "status": "queued",
   "translation_attempts": 1,
   "translation_key": "f9ce01e9481ef7fd15de40f092892d57626f0060453fa06f0ddfa2a9c90bc75b",
   "translation_model_actual": "gpt-6-luna"

@@ -1,0 +1,38 @@
+{
+  "provenance": {
+    "model": "gpt-6-luna",
+    "request_id": "1a366a59-4d12-41fc-8e27-0fa2d714796d",
+    "response_id": "chatcmpl-F0Wi6Jp7X7WzngDH9lUWhGKJtNMJ2",
+    "usage": {
+      "completion_tokens": 497,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 413,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 3537,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 2434,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 4034
+    }
+  },
+  "received_at": "2026-12-29T19:10:22+00:00",
+  "result": {
+    "findings": [
+      {
+        "location": "Final paragraph",
+        "severity": "major",
+        "source_quote": "Not one of us is complete alone.",
+        "suggested_fix": "«Ingen av oss er fullstendig når vi er alene.»",
+        "translation_quote": "Ingen av oss er fullstendig alene."
+      }
+    ],
+    "findings_complete": true,
+    "passed": false,
+    "score": 93
+  }
+}

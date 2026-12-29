@@ -1,0 +1,21 @@
+{
+  "findings": [
+    {
+      "location": "Paragraphe d’introduction, phrase sur la lettre récurrente",
+      "severity": "minor",
+      "source_quote": "the content of the letter read like a carbon copy of the same letter I have read hundreds of times",
+      "suggested_fix": "le contenu de la lettre ressemblait à s’y méprendre à la même lettre que j’avais lue des centaines de fois",
+      "translation_quote": "le contenu de la lettre ressemblait à s’y méprendre à des centaines d’autres que j’avais déjà lues"
+    },
+    {
+      "location": "Liste à puces, point sur l’instruction à domicile",
+      "severity": "minor",
+      "source_quote": "Many of them got caught by choosing to educate their own at home.",
+      "suggested_fix": "Beaucoup se sont engagés en choisissant d’instruire leurs propres enfants à la maison.",
+      "translation_quote": "Beaucoup se sont retrouvés pris au piège après avoir choisi de scolariser leurs enfants à la maison."
+    }
+  ],
+  "outcome": "complete",
+  "reason": null,
+  "stage": "terminal"
+}

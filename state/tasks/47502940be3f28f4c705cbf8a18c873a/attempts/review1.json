@@ -1,0 +1,32 @@
+{
+  "received_at": "2026-12-29T19:10:28+00:00",
+  "response": {
+    "content": "{\"findings\":[{\"location\":\"Final article paragraph; emphasis in quoted title phrase\",\"severity\":\"minor\",\"source_quote\":\"“revival <em>we</em> need”\",\"suggested_fix\":\"Move the emphasis to the verb that conveys “we” in Spanish: «avivamiento que <em>necesitamos</em>».\",\"translation_quote\":\"«avivamiento <em>que</em> necesitamos»\"}],\"findings_complete\":true,\"passed\":true,\"score\":99}",
+    "content_bytes": 390,
+    "content_evidence_truncated": false,
+    "content_sha256": "0fb03d52c259598b21351bfa57c0ee0dd32321af3b006e4577ff871daa6f4cc5",
+    "finish_reason": "stop",
+    "model": "gpt-6-luna",
+    "outcome": "structured_response",
+    "provider_failure": null,
+    "usage": {
+      "completion_tokens": 743,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 621,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 5582,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 4479,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 6325
+    }
+  },
+  "review_attempts": 1,
+  "stage": "review1",
+  "translation_attempts": 1
+}

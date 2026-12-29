@@ -1,0 +1,32 @@
+{
+  "received_at": "2026-12-29T19:10:24+00:00",
+  "response": {
+    "content": "{\"findings\":[{\"location\":\"Article, paragraph 2\",\"severity\":\"major\",\"source_quote\":\"“We have been challenged and very blessed by the love and support shown to us in so many ways.”\",\"suggested_fix\":\"Replace « nous ont mis à l’épreuve » with « nous ont profondément interpellés » (for example: « L’amour et le soutien qui nous ont été témoignés de tant de façons nous ont profondément interpellés et ont été pour nous une grande bénédiction. »).\",\"translation_quote\":\"« L’amour et le soutien qui nous ont été témoignés de tant de façons nous ont mis à l’épreuve et ont été pour nous une grande bénédiction. »\"}],\"findings_complete\":true,\"passed\":false,\"score\":94}",
+    "content_bytes": 706,
+    "content_evidence_truncated": false,
+    "content_sha256": "52ce5db6ddc33a389fbe208b88c26d085263fad9a42c4b919c6b7c5e290a1364",
+    "finish_reason": "stop",
+    "model": "gpt-6-luna",
+    "outcome": "structured_response",
+    "provider_failure": null,
+    "usage": {
+      "completion_tokens": 1021,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 843,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 6620,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 5517,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 7641
+    }
+  },
+  "review_attempts": 1,
+  "stage": "review1",
+  "translation_attempts": 1
+}

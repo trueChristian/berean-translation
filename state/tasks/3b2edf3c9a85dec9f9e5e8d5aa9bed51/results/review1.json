@@ -1,0 +1,45 @@
+{
+  "provenance": {
+    "model": "gpt-6-luna",
+    "request_id": "a0441f64-ab4b-4023-81fd-d3d35fecdbba",
+    "response_id": "chatcmpl-F0Wi0NAJhY7Y2vfBSSRclU1Zq5xzP",
+    "usage": {
+      "completion_tokens": 792,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 646,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 3527,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 2424,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 4319
+    }
+  },
+  "received_at": "2026-12-29T19:10:23+00:00",
+  "result": {
+    "findings": [
+      {
+        "location": "Paragraph 8",
+        "severity": "minor",
+        "source_quote": "He wants to bring us to the end of ourselves.",
+        "suggested_fix": "He wants to bring us to the end of ourselves.",
+        "translation_quote": "Han vill föra oss till slutet av oss själva."
+      },
+      {
+        "location": "Paragraph 9",
+        "severity": "minor",
+        "source_quote": "Rather we are members one of another",
+        "suggested_fix": "Vi är i stället lemmar som hör samman",
+        "translation_quote": "Vi är i stället lemmar i varandra"
+      }
+    ],
+    "findings_complete": true,
+    "passed": true,
+    "score": 97
+  }
+}

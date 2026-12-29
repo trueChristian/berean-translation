@@ -1,0 +1,38 @@
+{
+  "provenance": {
+    "model": "gpt-6-luna",
+    "request_id": "e7303b73-c845-4201-b3ce-df80f4e88553",
+    "response_id": "chatcmpl-F0Whc7NBRuCGKzrjoyoXYpDUN2CUf",
+    "usage": {
+      "completion_tokens": 771,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 676,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 6409,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 5306,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 7180
+    }
+  },
+  "received_at": "2026-12-29T19:10:26+00:00",
+  "result": {
+    "findings": [
+      {
+        "location": "Final prayer paragraph",
+        "severity": "minor",
+        "source_quote": "Be merciful unto us, oh God!",
+        "suggested_fix": "Sois miséricordieux envers nous, ô Dieu !",
+        "translation_quote": "Sois-nous miséricordieux, ô Dieu !"
+      }
+    ],
+    "findings_complete": true,
+    "passed": true,
+    "score": 98
+  }
+}

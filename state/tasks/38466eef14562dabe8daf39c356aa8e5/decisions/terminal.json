@@ -1,0 +1,14 @@
+{
+  "findings": [
+    {
+      "location": "Poem, first stanza, fourth line",
+      "severity": "minor",
+      "source_quote": "Lower, dim, gigantic, in the night.",
+      "suggested_fix": "Bas, sombres et gigantesques dans la nuit.",
+      "translation_quote": "S’abaissent, sombres et gigantesques, dans la nuit."
+    }
+  ],
+  "outcome": "complete",
+  "reason": null,
+  "stage": "terminal"
+}

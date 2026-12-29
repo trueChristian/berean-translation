@@ -1,0 +1,38 @@
+{
+  "provenance": {
+    "model": "gpt-6-luna",
+    "request_id": "f92474a6-044b-4a28-8b87-d2369cd8222a",
+    "response_id": "chatcmpl-F0WhLMkr7MnaP5xbkSE1oI1lw4Yi1",
+    "usage": {
+      "completion_tokens": 647,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 511,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 9335,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 8232,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 9982
+    }
+  },
+  "received_at": "2026-12-29T19:10:29+00:00",
+  "result": {
+    "findings": [
+      {
+        "location": "Article, paragraph beginning “It is our ‘reasonable service’”",
+        "severity": "major",
+        "source_quote": "“we have been redeemed through the sacrifice of another—Jesus Christ.”",
+        "suggested_fix": "Replace «ایک دوسرے کی قربانی» with «کسی دوسرے کی قربانی» so the sentence says redemption came through the sacrifice of another, Jesus Christ.",
+        "translation_quote": "“ہمیں ایک دوسرے کی قربانی—یسوع مسیح—کے وسیلے سے مخلصی ملی ہے۔”"
+      }
+    ],
+    "findings_complete": true,
+    "passed": false,
+    "score": 94
+  }
+}

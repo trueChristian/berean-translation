@@ -1,0 +1,21 @@
+{
+  "findings": [
+    {
+      "location": "Partie 2, première strophe",
+      "severity": "minor",
+      "source_quote": "If now thy Spirit moves my breast",
+      "suggested_fix": "Si maintenant ton Esprit émeut mon cœur",
+      "translation_quote": "Si maintenant ton Esprit remue ma poitrine"
+    },
+    {
+      "location": "Partie 2, cinquième strophe",
+      "severity": "minor",
+      "source_quote": "Thither collect thy little flock",
+      "suggested_fix": "Rassemble là ton petit troupeau",
+      "translation_quote": "Rassemble là ton petit troupeau"
+    }
+  ],
+  "outcome": "quality_pass",
+  "reason": null,
+  "stage": "review1"
+}

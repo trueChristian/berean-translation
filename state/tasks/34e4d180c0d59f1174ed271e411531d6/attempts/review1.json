@@ -1,0 +1,32 @@
+{
+  "received_at": "2026-12-29T19:10:19+00:00",
+  "response": {
+    "content": "{\"findings\":[{\"location\":\"Title; opening paragraph; closing paragraph; availability notice\",\"severity\":\"major\",\"source_quote\":\"“The Christian’s Secret of a Happy Life”\",\"suggested_fix\":\"Use a title that preserves the generic sense of “the Christian,” such as “סוד החיים הנוצריים המאושרים,” in the title and each occurrence in the article.\",\"translation_quote\":\"“סודה של הנוצרייה לחיים מאושרים”\"}],\"findings_complete\":true,\"passed\":false,\"score\":92}",
+    "content_bytes": 516,
+    "content_evidence_truncated": false,
+    "content_sha256": "746754f15e06200d3f3ed68dfe5df0b575b8ad033e4021f66c95e088872f324c",
+    "finish_reason": "stop",
+    "model": "gpt-6-luna",
+    "outcome": "structured_response",
+    "provider_failure": null,
+    "usage": {
+      "completion_tokens": 1049,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 922,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 6086,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 4983,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 7135
+    }
+  },
+  "review_attempts": 1,
+  "stage": "review1",
+  "translation_attempts": 1
+}

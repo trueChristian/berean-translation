@@ -1,0 +1,32 @@
+{
+  "received_at": "2026-12-29T19:10:29+00:00",
+  "response": {
+    "content": "{\"findings\":[{\"location\":\"Opening paragraph, publication name “The Remnant”\",\"severity\":\"minor\",\"source_quote\":\"“This little section of The Remnant is designed to help you…”\",\"suggested_fix\":\"Replace “অবশিষ্টাংশ” with a Bengali-script transliteration of the publication name, such as “দ্য রেম্‌ন্যান্ট”, preserving the existing <em> tags.\",\"translation_quote\":\"“অবশিষ্টাংশ-এর এই ছোট্ট বিভাগটি আপনাদের…”\"}],\"findings_complete\":true,\"passed\":true,\"score\":98}",
+    "content_bytes": 596,
+    "content_evidence_truncated": false,
+    "content_sha256": "4143595144b8ab986df3557a61a8793a4100540c5e3fcc4cb4e21060ceba86fe",
+    "finish_reason": "stop",
+    "model": "gpt-6-luna",
+    "outcome": "structured_response",
+    "provider_failure": null,
+    "usage": {
+      "completion_tokens": 717,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 580,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 4766,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 3663,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 5483
+    }
+  },
+  "review_attempts": 1,
+  "stage": "review1",
+  "translation_attempts": 1
+}

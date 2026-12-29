@@ -1,0 +1,45 @@
+{
+  "provenance": {
+    "model": "gpt-6-luna",
+    "request_id": "274aa326-ad55-426e-bc73-51a1a2d7f17f",
+    "response_id": "chatcmpl-F0WhYnF5ks4azkvYGPYPQZGO8owmO",
+    "usage": {
+      "completion_tokens": 1024,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 880,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 5042,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 3939,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 6066
+    }
+  },
+  "received_at": "2026-12-29T19:10:27+00:00",
+  "result": {
+    "findings": [
+      {
+        "location": "Partie 2, première strophe",
+        "severity": "minor",
+        "source_quote": "If now thy Spirit moves my breast",
+        "suggested_fix": "Si maintenant ton Esprit émeut mon cœur",
+        "translation_quote": "Si maintenant ton Esprit remue ma poitrine"
+      },
+      {
+        "location": "Partie 2, cinquième strophe",
+        "severity": "minor",
+        "source_quote": "Thither collect thy little flock",
+        "suggested_fix": "Rassemble là ton petit troupeau",
+        "translation_quote": "Rassemble là ton petit troupeau"
+      }
+    ],
+    "findings_complete": true,
+    "passed": true,
+    "score": 97
+  }
+}

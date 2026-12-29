@@ -1,0 +1,52 @@
+{
+  "provenance": {
+    "model": "gpt-6-luna",
+    "request_id": "71d5c95e-c44d-48bc-a407-e9a5df5a3be4",
+    "response_id": "chatcmpl-F0WhODfgOkTnPY73ZXk2MNJ1PHxmB",
+    "usage": {
+      "completion_tokens": 772,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 446,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 7662,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 6559,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 8434
+    }
+  },
+  "received_at": "2026-12-29T19:10:27+00:00",
+  "result": {
+    "findings": [
+      {
+        "location": "HTML, section « L’influence chrétienne de sa mère », paragraphe sur le mariage de Samuel",
+        "severity": "major",
+        "source_quote": "“This commitment eventually brought the rewards of a long and happy marriage to a godly soldier in the Salvation Army.”",
+        "suggested_fix": "Remplacer « avec un soldat pieux de l’Armée du Salut » par « avec une soldate pieuse de l’Armée du Salut » afin de préserver le fait que Samuel épousa une femme.",
+        "translation_quote": "« Cet engagement lui apporta finalement la récompense d’un long et heureux mariage avec un soldat pieux de l’Armée du Salut. »"
+      },
+      {
+        "location": "Métadonnée section",
+        "severity": "minor",
+        "source_quote": "“Home Histories”",
+        "suggested_fix": "Employer une formulation française plus directe, par exemple « Histoires familiales », plutôt que de présenter la rubrique comme appartenant à la page d’accueil.",
+        "translation_quote": "« Histoires de la rubrique Accueil »"
+      },
+      {
+        "location": "HTML, paragraphe final",
+        "severity": "minor",
+        "source_quote": "“the importance of every move we make in the lives of our children”",
+        "suggested_fix": "Remplacer « chaque décision que nous prenons » par « chaque démarche que nous faisons » pour conserver le sens plus large de « move ».",
+        "translation_quote": "« l’importance de chaque décision que nous prenons dans la vie de nos enfants »"
+      }
+    ],
+    "findings_complete": true,
+    "passed": false,
+    "score": 92
+  }
+}

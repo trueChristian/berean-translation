@@ -1,0 +1,32 @@
+{
+  "received_at": "2026-12-29T19:10:25+00:00",
+  "response": {
+    "content": "{\"findings\":[{\"location\":\"Poem, line beginning “Brand new floor” / following line\",\"severity\":\"minor\",\"source_quote\":\"“Plush, rich carpet to step on and sigh.”\",\"suggested_fix\":\"“Karpet tebal dan mewah untuk kupijak sambil menghela napas puas.”\",\"translation_quote\":\"“Karpet tebal dan mewah untuk dipijak dan dikagumi.”\"}],\"findings_complete\":true,\"passed\":true,\"score\":98}",
+    "content_bytes": 389,
+    "content_evidence_truncated": false,
+    "content_sha256": "170864cf7c6a7afdf0a326a89aa3b096acd28ebe7c0db10e679f50951ccd9471",
+    "finish_reason": "stop",
+    "model": "gpt-6-luna",
+    "outcome": "structured_response",
+    "provider_failure": null,
+    "usage": {
+      "completion_tokens": 839,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 717,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 2827,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 1724,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 3666
+    }
+  },
+  "review_attempts": 1,
+  "stage": "review1",
+  "translation_attempts": 1
+}

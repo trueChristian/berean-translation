@@ -1,0 +1,32 @@
+{
+  "received_at": "2026-12-29T19:10:19+00:00",
+  "response": {
+    "content": "{\"findings\":[{\"location\":\"HTML, section v. 29, paragraph beginning «كثيرًا ما تساءلت»\",\"severity\":\"major\",\"source_quote\":\"I think these daughters were daughters like Mary, Miriam, Ruth, Hannah, etc.\",\"suggested_fix\":\"Replace the inserted question and correction with a faithful list: «أظن أن هؤلاء البنات كنّ مثل مريم ومريم (أخت موسى) وراعوث وحنة، وغيرهن.»\",\"translation_quote\":\"أظن أنهن بنات مثل مريم ومريم المجدلية؟ لا، مريم ومريم، وراعوث وحنة، وغيرهن.\"}],\"findings_complete\":true,\"passed\":false,\"score\":91}",
+    "content_bytes": 644,
+    "content_evidence_truncated": false,
+    "content_sha256": "b4d7939378a7a287736ef6a3035fc3374885540f1dc1691cf6eae855efb205a0",
+    "finish_reason": "stop",
+    "model": "gpt-6-luna",
+    "outcome": "structured_response",
+    "provider_failure": null,
+    "usage": {
+      "completion_tokens": 864,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 697,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 14275,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 13172,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 15139
+    }
+  },
+  "review_attempts": 1,
+  "stage": "review1",
+  "translation_attempts": 1
+}
