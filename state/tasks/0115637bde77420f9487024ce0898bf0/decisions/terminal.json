@@ -1,0 +1,14 @@
+{
+  "findings": [
+    {
+      "location": "html, aya inayoanza “Mungu,” nikasema",
+      "severity": "major",
+      "source_quote": "you will stay in Windhoek and take the responsibility of the called out ones in Windhoek",
+      "suggested_fix": "Badili sehemu hiyo iwe: “mtakaa Windhoek na kuchukua jukumu la wale walioitwa kutoka miongoni mwa wengine huko Windhoek”. Hii ihifadhi maana ya watu walioitwa na walioko Windhoek, si watu walioagizwa kuondoka Windhoek.",
+      "translation_quote": "mtakaa Windhoek na kuchukua jukumu la wale walioitwa watoke huko Windhoek"
+    }
+  ],
+  "outcome": "not_ready",
+  "reason": "Final review failed; a recovery continuation must pass admission",
+  "stage": "terminal"
+}

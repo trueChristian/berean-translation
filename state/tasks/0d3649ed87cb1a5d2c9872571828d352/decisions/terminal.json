@@ -1,0 +1,14 @@
+{
+  "findings": [
+    {
+      "location": "translation.html, párrafo sobre el hermano Flyod: «Confiamos en que Dios lo visite…»",
+      "severity": "major",
+      "source_quote": "We are trusting God to visit him some time in the near future.",
+      "suggested_fix": "Confiamos en que Dios nos permita visitarlo en un futuro próximo.",
+      "translation_quote": "Confiamos en que Dios lo visite en algún momento del futuro próximo."
+    }
+  ],
+  "outcome": "not_ready",
+  "reason": "Final review failed; a recovery continuation must pass admission",
+  "stage": "terminal"
+}

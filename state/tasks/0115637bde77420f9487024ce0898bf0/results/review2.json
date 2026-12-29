@@ -1,0 +1,38 @@
+{
+  "provenance": {
+    "model": "gpt-6.1-sol",
+    "request_id": "cf9561f7-c376-441c-a01a-1c478c7cac43",
+    "response_id": "chatcmpl-F0JzVqF3og3t9DTDcfVmYxU5OzXU9",
+    "usage": {
+      "completion_tokens": 338,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 180,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 8821,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 7718,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 9159
+    }
+  },
+  "received_at": "2026-12-29T05:25:09+00:00",
+  "result": {
+    "findings": [
+      {
+        "location": "html, aya inayoanza “Mungu,” nikasema",
+        "severity": "major",
+        "source_quote": "you will stay in Windhoek and take the responsibility of the called out ones in Windhoek",
+        "suggested_fix": "Badili sehemu hiyo iwe: “mtakaa Windhoek na kuchukua jukumu la wale walioitwa kutoka miongoni mwa wengine huko Windhoek”. Hii ihifadhi maana ya watu walioitwa na walioko Windhoek, si watu walioagizwa kuondoka Windhoek.",
+        "translation_quote": "mtakaa Windhoek na kuchukua jukumu la wale walioitwa watoke huko Windhoek"
+      }
+    ],
+    "findings_complete": true,
+    "passed": false,
+    "score": 94
+  }
+}
