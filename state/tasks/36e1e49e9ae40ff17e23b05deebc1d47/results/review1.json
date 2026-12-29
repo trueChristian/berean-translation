@@ -1,0 +1,38 @@
+{
+  "provenance": {
+    "model": "gpt-6-luna",
+    "request_id": "52cf3d16-ee0e-4065-be3d-ee91f5ebea1a",
+    "response_id": "chatcmpl-F0ZYcgBHxJsLHAFI45NQPvOtU8bAm",
+    "usage": {
+      "completion_tokens": 963,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 821,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 5057,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 5054,
+        "cached_tokens": 0
+      },
+      "total_tokens": 6020
+    }
+  },
+  "received_at": "2026-12-29T22:12:33+00:00",
+  "result": {
+    "findings": [
+      {
+        "location": "অনুচ্ছেদ ৫",
+        "severity": "minor",
+        "source_quote": "by breakfast time, with rare exceptions, I am in a peaceful if not happy state of heart.",
+        "suggested_fix": "প্রভুতে আনন্দিত না হলেও, সকালের নাশতার সময় আমার হৃদয় শান্ত অবস্থায় থাকে—বিরল ব্যতিক্রম ছাড়া।",
+        "translation_quote": "বিরল ব্যতিক্রম ছাড়া সকালের নাশতার সময় আমার হৃদয় শান্ত, এমনকি আনন্দিতও থাকে।"
+      }
+    ],
+    "findings_complete": true,
+    "passed": true,
+    "score": 99
+  }
+}
