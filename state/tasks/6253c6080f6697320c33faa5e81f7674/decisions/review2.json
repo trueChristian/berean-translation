@@ -1,0 +1,14 @@
+{
+  "findings": [
+    {
+      "location": "HTML, paragraph 9",
+      "severity": "minor",
+      "source_quote": "they arrived at the folks’ place where they were planning to stay for the night",
+      "suggested_fix": "Un peu avant l’heure du souper, ils arrivèrent chez leurs hôtes, où ils prévoyaient de passer la nuit.",
+      "translation_quote": "ils arrivèrent chez les gens où ils prévoyaient de passer la nuit"
+    }
+  ],
+  "outcome": "quality_pass",
+  "reason": null,
+  "stage": "review2"
+}

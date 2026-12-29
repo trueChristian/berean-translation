@@ -1,0 +1,32 @@
+{
+  "received_at": "2026-12-29T21:03:27+00:00",
+  "response": {
+    "content": "{\"findings\":[{\"location\":\"“Saved Through the Methodists” section, paragraph beginning “When Samuel was twelve years old”\",\"severity\":\"minor\",\"source_quote\":\"“that same mourner’s bench where he had watched so many others go”\",\"suggested_fix\":\"“उसी पश्चात्तापियों की प्रार्थना-पीठ तक”\",\"translation_quote\":\"“उसी विलाप-पीठ तक”\"},{\"location\":\"Romans 8:28 quotation\",\"severity\":\"minor\",\"source_quote\":\"“called according to his purpose”\",\"suggested_fix\":\"“उसके उद्देश्य के अनुसार बुलाए हुए हैं”\",\"translation_quote\":\"“उसकी इच्छा के अनुसार बुलाए हुए हैं”\"},{\"location\":\"“Samuel’s Books” section, quotation from Clarence W. Hall\",\"severity\":\"minor\",\"source_quote\":\"“the tragic terrors of hell”\",\"suggested_fix\":\"“नरक के भयावह आतंक”\",\"translation_quote\":\"“नरक के दुखद भयावहता”\"}],\"findings_complete\":true,\"passed\":true,\"score\":97}",
+    "content_bytes": 1143,
+    "content_evidence_truncated": false,
+    "content_sha256": "477bbdfc46a543bc21877f5170c4868f211f35352e64a18f1b4c85ee73b97954",
+    "finish_reason": "stop",
+    "model": "gpt-6-luna",
+    "outcome": "structured_response",
+    "provider_failure": null,
+    "usage": {
+      "completion_tokens": 882,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 642,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 8190,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 7087,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 9072
+    }
+  },
+  "review_attempts": 2,
+  "stage": "review2",
+  "translation_attempts": 2
+}

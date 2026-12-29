@@ -1,0 +1,38 @@
+{
+  "provenance": {
+    "model": "gpt-6-luna",
+    "request_id": "f584bfdb-8f90-42a0-8fb4-f3fc2291de4e",
+    "response_id": "chatcmpl-F0YV9rIMykmzY3VDPEywdzar9OEd4",
+    "usage": {
+      "completion_tokens": 904,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 721,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 10378,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 9275,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 11282
+    }
+  },
+  "received_at": "2026-12-29T21:03:46+00:00",
+  "result": {
+    "findings": [
+      {
+        "location": "Paragraph beginning «Για να κατανοήσουμε τι εννοούσε ο Ιησούς…»",
+        "severity": "major",
+        "source_quote": "…when He said that we should “take up our cross and follow Him”.",
+        "suggested_fix": "…όταν είπε ότι πρέπει να «σηκώσουμε τον σταυρό μας και να τον ακολουθήσουμε» (or, to make the referent unambiguous: «να σηκώσουμε τον σταυρό μας και να ακολουθήσουμε τον Ιησού»).",
+        "translation_quote": "…όταν είπε ότι πρέπει να «σηκώσουμε τον σταυρό μας και να τον ακολουθήσουμε»."
+      }
+    ],
+    "findings_complete": true,
+    "passed": false,
+    "score": 94
+  }
+}

@@ -5,7 +5,6 @@
   "autonomous_recovery": false,
   "base_html_sha256": null,
   "base_metadata_sha256": null,
-  "batch": "8f6ddd12cb96486892534c64f8961ad5",
   "campaign": "auto-7b6003d0ed86329482c50ebb2647951fb6a770eaa0f8e522466c5afc2e0a1b2e",
   "created_at": "2026-12-04T12:24:35+00:00",
   "events": [
@@ -68,25 +67,31 @@
         },
         "total_tokens": 9484
       }
+    },
+    {
+      "model": "gpt-6-luna",
+      "stage": "review2",
+      "usage": {
+        "completion_tokens": 750,
+        "completion_tokens_details": {
+          "accepted_prediction_tokens": 0,
+          "audio_tokens": 0,
+          "reasoning_tokens": 714,
+          "rejected_prediction_tokens": 0
+        },
+        "prompt_tokens": 6401,
+        "prompt_tokens_details": {
+          "audio_tokens": 0,
+          "cache_write_tokens": 5298,
+          "cached_tokens": 1100
+        },
+        "total_tokens": 7151
+      }
     }
   ],
   "failure_kind": "structured_response",
-  "findings": [
-    {
-      "location": "اقتباس، دیباچے کا پیراگراف",
-      "severity": "major",
-      "source_quote": "“secret” has always been preserved by an apostolic succession of those who have walked and talked with God.",
-      "suggested_fix": "لیکن یہ «راز» ہمیشہ اُن رسولی جانشینوں کے تسلسل کے ذریعے محفوظ رہا ہے جنہوں نے خدا کے ساتھ چلتے اور باتیں کرتے ہوئے زندگی گزاری۔",
-      "translation_quote": "لیکن یہ «راز» ہمیشہ اُن لوگوں کے تسلسل کے ذریعے محفوظ رہا ہے جنہوں نے خدا کے ساتھ چلتے اور باتیں کرتے ہوئے زندگی گزاری۔"
-    },
-    {
-      "location": "اقتباس، ایمان سے متعلق باب کا تیسرا پیراگراف",
-      "severity": "major",
-      "source_quote": "Just as well might I join in with the laments of a drunkard, and unite with him in prayer for grace to endure the discipline of his fatal appetite, as to give way for one instant to the weak complaints of these enslaved souls, and try to console them under their slavery.",
-      "suggested_fix": "جس طرح کسی شرابی کے ماتم میں شریک ہو کر اُس کے ساتھ اس کی مہلک خواہش کی تربیت برداشت کرنے کے لیے فضل کی دعا کرنا سراسر بے جا ہوگا، اسی طرح ان غلام بنائے گئے لوگوں کی کمزور شکایتوں کے آگے ایک لمحے کے لیے بھی جھکنا اور اُن کی غلامی میں اُنہیں تسلی دینے کی کوشش کرنا بھی بے جا ہوگا۔",
-      "translation_quote": "میں کسی شرابی کے ماتم میں شریک ہو کر اُس کے ساتھ اس مہلک خواہش کی تربیت برداشت کرنے کے لیے فضل کی دعا کر سکتی ہوں؛ مگر ان غلام بنائے گئے لوگوں کی کمزور شکایتوں کے آگے ایک لمحے کے لیے بھی جھکنا اور اُن کی غلامی میں اُنہیں تسلی دینے کی کوشش کرنا اتنا ہی غلط ہوگا۔"
-    }
-  ],
+  "findings": [],
+  "finished_at": "2026-12-29T21:03:43+00:00",
   "id": "5bc9d90c8d3bdccbc3cec853649645bc",
   "issue_id": "58e5607a-c1e0-472f-9c84-1527f23cc887",
   "language": "urd",
@@ -175,7 +180,7 @@
     }
   },
   "protected": false,
-  "quality_score": 92,
+  "quality_score": 98,
   "rejection_reason": "Audit the full candidate against the authoritative English and substantiate each finding",
   "review_attempts": 2,
   "review_model": "gpt-6-luna",
@@ -195,7 +200,7 @@
     "total_reserved_usd": 0.088585,
     "version": 1
   },
-  "status": "in_batch",
+  "status": "complete",
   "translation_attempts": 2,
   "translation_key": "42d82edf27ac3c0fcefba4f7008aaecf5f8928dc8babc1edd8deada52a3ce0f3",
   "translation_model_actual": "gpt-6-luna"

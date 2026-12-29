@@ -1,0 +1,32 @@
+{
+  "received_at": "2026-12-29T21:03:23+00:00",
+  "response": {
+    "content": "{\"findings\":[{\"location\":\"Citation de Luc 12:32\",\"severity\":\"minor\",\"source_quote\":\"Fear not, little flock; for it is your Father’s good pleasure to give you the kingdom.\",\"suggested_fix\":\"N’ayez pas peur, petit troupeau, car votre Père a trouvé bon de vous donner le royaume.\",\"translation_quote\":\"N’aie pas peur, petit troupeau, car votre Père a trouvé bon de vous donner le royaume.\"}],\"findings_complete\":true,\"passed\":true,\"score\":99}",
+    "content_bytes": 449,
+    "content_evidence_truncated": false,
+    "content_sha256": "45c4f5488b9c6fbe4a6fb2c995c9f7fe022c21b2c017814ccb3017b562de53d8",
+    "finish_reason": "stop",
+    "model": "gpt-6-luna",
+    "outcome": "structured_response",
+    "provider_failure": null,
+    "usage": {
+      "completion_tokens": 766,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 638,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 8075,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 6972,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 8841
+    }
+  },
+  "review_attempts": 2,
+  "stage": "review2",
+  "translation_attempts": 2
+}

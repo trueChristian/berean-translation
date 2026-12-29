@@ -5,7 +5,6 @@
   "autonomous_recovery": false,
   "base_html_sha256": null,
   "base_metadata_sha256": null,
-  "batch": "8f6ddd12cb96486892534c64f8961ad5",
   "campaign": "auto-7b6003d0ed86329482c50ebb2647951fb6a770eaa0f8e522466c5afc2e0a1b2e",
   "created_at": "2026-12-04T12:24:35+00:00",
   "events": [
@@ -68,18 +67,40 @@
         },
         "total_tokens": 12338
       }
+    },
+    {
+      "model": "gpt-6-luna",
+      "stage": "review2",
+      "usage": {
+        "completion_tokens": 888,
+        "completion_tokens_details": {
+          "accepted_prediction_tokens": 0,
+          "audio_tokens": 0,
+          "reasoning_tokens": 756,
+          "rejected_prediction_tokens": 0
+        },
+        "prompt_tokens": 8519,
+        "prompt_tokens_details": {
+          "audio_tokens": 0,
+          "cache_write_tokens": 7416,
+          "cached_tokens": 1100
+        },
+        "total_tokens": 9407
+      }
     }
   ],
-  "failure_kind": "structured_response",
+  "failure": "Final review failed; a recovery continuation must pass admission",
+  "failure_kind": "quality_rejection",
   "findings": [
     {
-      "location": "Paragraph beginning «Det tredje og mest kjetterske punktet»",
+      "location": "Siste avsnitt, sitat fra Lukas 11:27–28",
       "severity": "major",
-      "source_quote": "“Appeals to Mary, used rarely and with much hesitation in the 3rd century”",
-      "suggested_fix": "Endre «på 300-tallet» til «på 200-tallet» for å bevare henvisningen til det tredje århundret.",
-      "translation_quote": "«Bønner til Maria, som på 300-tallet ble brukt sjelden og med stor nøling»"
+      "source_quote": "“Yea rather, blessed are they that hear the word of God, and keep it.”",
+      "suggested_fix": "«Ja, salige er de som hører Guds ord og tar vare på det.»",
+      "translation_quote": "«Nei, salige er de som hører Guds ord og tar vare på det.»"
     }
   ],
+  "finished_at": "2026-12-29T21:03:23+00:00",
   "id": "0664b5280091703c3c5b5fc64e11c7f4",
   "issue_id": "5b37aca8-4c81-5079-80f9-33af1c139beb",
   "language": "nob",
@@ -168,7 +189,7 @@
     }
   },
   "protected": false,
-  "quality_score": 93,
+  "quality_score": 94,
   "rejection_reason": "Audit the full candidate against the authoritative English and substantiate each finding",
   "review_attempts": 2,
   "review_model": "gpt-6-luna",
@@ -188,7 +209,7 @@
     "total_reserved_usd": 0.090289,
     "version": 1
   },
-  "status": "in_batch",
+  "status": "not_ready",
   "translation_attempts": 2,
   "translation_key": "400edf3bc194ea2d6a29cc6c0415fa531d5ac250c4728bac3ae653fb5ee65618",
   "translation_model_actual": "gpt-6-luna"

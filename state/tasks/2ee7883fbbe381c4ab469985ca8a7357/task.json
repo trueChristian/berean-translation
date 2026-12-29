@@ -5,7 +5,6 @@
   "autonomous_recovery": false,
   "base_html_sha256": null,
   "base_metadata_sha256": null,
-  "batch": "8f6ddd12cb96486892534c64f8961ad5",
   "campaign": "auto-7b6003d0ed86329482c50ebb2647951fb6a770eaa0f8e522466c5afc2e0a1b2e",
   "created_at": "2026-12-04T12:24:35+00:00",
   "events": [
@@ -68,39 +67,39 @@
         },
         "total_tokens": 6031
       }
+    },
+    {
+      "model": "gpt-6-luna",
+      "stage": "review2",
+      "usage": {
+        "completion_tokens": 610,
+        "completion_tokens_details": {
+          "accepted_prediction_tokens": 0,
+          "audio_tokens": 0,
+          "reasoning_tokens": 496,
+          "rejected_prediction_tokens": 0
+        },
+        "prompt_tokens": 4215,
+        "prompt_tokens_details": {
+          "audio_tokens": 0,
+          "cache_write_tokens": 3112,
+          "cached_tokens": 1100
+        },
+        "total_tokens": 4825
+      }
     }
   ],
   "failure_kind": "structured_response",
   "findings": [
     {
-      "location": "Sehemu ya kwanza, aya inayoanza “Nawashukuru sana...”",
-      "severity": "major",
-      "source_quote": "I have grown from reading your publications and hearing your various tape sets.",
-      "suggested_fix": "Nimekua kwa kusoma machapisho yenu na kusikiliza rekodi zenu mbalimbali.",
-      "translation_quote": "Nimekua kwa kusoma machapisho yenu na kusikiliza mikusanyo yenu mbalimbali ya kanda za sauti."
-    },
-    {
-      "location": "Sehemu ya pili, aya inayoanza “Ninataka kutumia fursa hii...”",
-      "severity": "major",
-      "source_quote": "The pages of faith, brokeness, commitment and evangelism have also been such a blessing here.",
-      "suggested_fix": "Kurasa kuhusu imani, kuvunjika moyo, kujitoa na uinjilisti pia zimekuwa baraka kubwa hapa.",
-      "translation_quote": "Kurasa zinazohusu imani, kuvunjika, kujitoa na uinjilisti pia zimekuwa baraka kubwa hapa."
-    },
-    {
-      "location": "Sehemu ya mwisho, aya ya salamu",
-      "severity": "major",
-      "source_quote": "Greetings sent to you from Zimbabwe, Africa and in the name of our soon coming Lord and Savior of this world!",
-      "suggested_fix": "Nawatuma salamu kutoka Zimbabwe, Afrika, katika jina la Bwana na Mwokozi wa ulimwengu huu anayekuja hivi karibuni!",
-      "translation_quote": "Salamu kutoka Zimbabwe, Afrika, katika jina la Bwana na Mwokozi wa ulimwengu wetu, ambaye anakuja hivi karibuni!"
-    },
-    {
-      "location": "Sehemu ya mwisho, aya inayoanza “Kwanza...”",
-      "severity": "major",
-      "source_quote": "May it continue to be a real blessing!",
-      "suggested_fix": "Linaendelea kuwa baraka ya kweli!",
-      "translation_quote": "Lieneelee kuwa baraka ya kweli!"
+      "location": "Section 2, paragraph 2",
+      "severity": "minor",
+      "source_quote": "“faith, brokeness, commitment and evangelism”",
+      "suggested_fix": "Replace “kuvunjika moyo” with “moyo uliovunjika” to better convey “brokenness” in this list.",
+      "translation_quote": "“imani, kuvunjika moyo, kujitoa na uinjilisti”"
     }
   ],
+  "finished_at": "2026-12-29T21:03:34+00:00",
   "id": "2ee7883fbbe381c4ab469985ca8a7357",
   "issue_id": "58e5607a-c1e0-472f-9c84-1527f23cc887",
   "language": "swa",
@@ -189,7 +188,7 @@
     }
   },
   "protected": false,
-  "quality_score": 87,
+  "quality_score": 97,
   "rejection_reason": "Audit the full candidate against the authoritative English and substantiate each finding",
   "review_attempts": 2,
   "review_model": "gpt-6-luna",
@@ -209,7 +208,7 @@
     "total_reserved_usd": 0.08721,
     "version": 1
   },
-  "status": "in_batch",
+  "status": "complete",
   "translation_attempts": 2,
   "translation_key": "d1f6d4165e357ac97348d1ebcb57a958f9a585dbbb022820712e8b705821ee03",
   "translation_model_actual": "gpt-6-luna"

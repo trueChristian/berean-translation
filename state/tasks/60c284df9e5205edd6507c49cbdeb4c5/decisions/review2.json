@@ -1,0 +1,21 @@
+{
+  "findings": [
+    {
+      "location": "List item beginning “Vernieuw”",
+      "severity": "minor",
+      "source_quote": "“don’t let any temptation go unchecked and unrebuked.”",
+      "suggested_fix": "Replace “onbestraft” with “terechtgewezen”: “Laat, net als Jezus, geen enkele verleiding onbeantwoord en onterechtgewezen.” More idiomatically: “Laat, net als Jezus, geen enkele verleiding onbeantwoord; wijs haar terecht.”",
+      "translation_quote": "“Laat, net als Jezus, geen enkele verleiding onbeantwoord en onbestraft.”"
+    },
+    {
+      "location": "List item beginning “Schakel”",
+      "severity": "minor",
+      "source_quote": "“without shaming yourself to another”",
+      "suggested_fix": "Make the disclosure aspect explicit, for example: “Het is onwaarschijnlijk dat je volledig zult overwinnen zonder jezelf tegenover een ander bloot te geven en je schaamte te delen.”",
+      "translation_quote": "“zonder jezelf tegenover een ander kwetsbaar op te stellen.”"
+    }
+  ],
+  "outcome": "quality_pass",
+  "reason": null,
+  "stage": "review2"
+}

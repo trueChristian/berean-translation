@@ -1,0 +1,32 @@
+{
+  "received_at": "2026-12-29T21:03:46+00:00",
+  "response": {
+    "content": "{\"findings\":[{\"location\":\"Paragraf yang memuat Filipi 3:12\",\"severity\":\"minor\",\"source_quote\":\"“May we apprehend all that for which Jesus has apprehended us!”\",\"suggested_fix\":\"Kiranya kita memperoleh semua yang untuknya Yesus telah meraih kita!\",\"translation_quote\":\"“Kiranya kita memperoleh semua yang untuknya Yesus telah menangkap kita!”\"}],\"findings_complete\":true,\"passed\":true,\"score\":98}",
+    "content_bytes": 403,
+    "content_evidence_truncated": false,
+    "content_sha256": "da97cdf470a622810b5933bd491bed8f8415c747f5b9ebfdbb28a4350330c880",
+    "finish_reason": "stop",
+    "model": "gpt-6-luna",
+    "outcome": "structured_response",
+    "provider_failure": null,
+    "usage": {
+      "completion_tokens": 926,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 809,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 8147,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 7044,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 9073
+    }
+  },
+  "review_attempts": 2,
+  "stage": "review2",
+  "translation_attempts": 2
+}

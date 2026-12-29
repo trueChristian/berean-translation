@@ -5,7 +5,6 @@
   "autonomous_recovery": false,
   "base_html_sha256": null,
   "base_metadata_sha256": null,
-  "batch": "8f6ddd12cb96486892534c64f8961ad5",
   "campaign": "auto-7b6003d0ed86329482c50ebb2647951fb6a770eaa0f8e522466c5afc2e0a1b2e",
   "created_at": "2026-12-04T12:24:36+00:00",
   "events": [
@@ -68,32 +67,31 @@
         },
         "total_tokens": 21797
       }
+    },
+    {
+      "model": "gpt-6-luna",
+      "stage": "review2",
+      "usage": {
+        "completion_tokens": 922,
+        "completion_tokens_details": {
+          "accepted_prediction_tokens": 0,
+          "audio_tokens": 0,
+          "reasoning_tokens": 884,
+          "rejected_prediction_tokens": 0
+        },
+        "prompt_tokens": 13969,
+        "prompt_tokens_details": {
+          "audio_tokens": 0,
+          "cache_write_tokens": 12866,
+          "cached_tokens": 1100
+        },
+        "total_tokens": 14891
+      }
     }
   ],
   "failure_kind": "structured_response",
-  "findings": [
-    {
-      "location": "सूची, मद 18, पहला वाक्य",
-      "severity": "major",
-      "source_quote": "“Some try to use the average life expectancy of the population in developing countries to prove the superiority of conventional medicines.”",
-      "suggested_fix": "“कुछ लोग विकासशील देशों की आबादी की औसत जीवन-प्रत्याशा का उपयोग यह साबित करने के लिए करते हैं कि आधुनिक प्रचलित चिकित्सा-पद्धतियाँ श्रेष्ठ हैं।”",
-      "translation_quote": "“कुछ लोग विकासशील देशों की आबादी की औसत जीवन-प्रत्याशा का उपयोग यह साबित करने के लिए करते हैं कि पारंपरिक औषधियाँ श्रेष्ठ हैं।”"
-    },
-    {
-      "location": "सूची, मद 18; साथ ही लेख में ‘conventional medicine/doctors’ वाले अन्य संदर्भ",
-      "severity": "major",
-      "source_quote": "“conventional medicines”; “conventional doctor”; “conventional medicine”",
-      "suggested_fix": "इन संदर्भों में “conventional” के लिए “प्रचलित” या “आधुनिक प्रचलित” का प्रयोग करें, “पारंपरिक” का नहीं। उदाहरण: “पारंपरिक चिकित्सा नई है” को “आधुनिक प्रचलित चिकित्सा नई है” करें।",
-      "translation_quote": "“पारंपरिक औषधियाँ”; “पारंपरिक डॉक्टर”; “पारंपरिक चिकित्सा”"
-    },
-    {
-      "location": "सूची, मद 6, उत्पत्ति 1:29 का उद्धरण",
-      "severity": "major",
-      "source_quote": "“I have given you every herb bearing seed, which is upon the face of all the earth”",
-      "suggested_fix": "“मैंने तुम्हें सारी पृथ्वी पर की हर बीज देने वाली वनस्पति दी है”",
-      "translation_quote": "“जितने बीज वाले छोटे-छोटे पेड़ सारी पृथ्वी के ऊपर हैं”"
-    }
-  ],
+  "findings": [],
+  "finished_at": "2026-12-29T21:03:25+00:00",
   "id": "0bc2bf15b1b81f1d771fe282263abab9",
   "issue_id": "5b37aca8-4c81-5079-80f9-33af1c139beb",
   "language": "hin",
@@ -182,7 +180,7 @@
     }
   },
   "protected": false,
-  "quality_score": 88,
+  "quality_score": 98,
   "rejection_reason": "Audit the full candidate against the authoritative English and substantiate each finding",
   "review_attempts": 2,
   "review_model": "gpt-6-luna",
@@ -202,7 +200,7 @@
     "total_reserved_usd": 0.129073,
     "version": 1
   },
-  "status": "in_batch",
+  "status": "complete",
   "translation_attempts": 2,
   "translation_key": "f9ce01e9481ef7fd15de40f092892d57626f0060453fa06f0ddfa2a9c90bc75b",
   "translation_model_actual": "gpt-6-luna"

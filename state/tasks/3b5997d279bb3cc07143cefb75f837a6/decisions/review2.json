@@ -1,0 +1,14 @@
+{
+  "findings": [
+    {
+      "location": "Paragraph beginning “Amy was the oldest of seven children”",
+      "severity": "minor",
+      "source_quote": "“She developed skills of gentle comfort and care. She had a touch that so ministered to the ailing ones”",
+      "suggested_fix": "Replace “Sy het ’n aanraking gehad wat die siekes so tot diens was” with “Sy het ’n besondere vermoë gehad om siekes sagkens te vertroos en te versorg.”",
+      "translation_quote": "“Sy het vaardighede ontwikkel om hulle sagkens te vertroos en te versorg. Sy het ’n aanraking gehad wat die siekes so tot diens was”"
+    }
+  ],
+  "outcome": "quality_pass",
+  "reason": null,
+  "stage": "review2"
+}

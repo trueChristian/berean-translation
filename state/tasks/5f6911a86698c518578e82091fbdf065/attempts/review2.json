@@ -1,0 +1,32 @@
+{
+  "received_at": "2026-12-29T21:03:44+00:00",
+  "response": {
+    "content": "{\"findings\":[{\"location\":\"Абзац 3\",\"severity\":\"minor\",\"source_quote\":\"turned into colony farms\",\"suggested_fix\":\"Заменить «колониальные фермы» на «фермы при колониях» или «фермы колоний».\",\"translation_quote\":\"превращены в колониальные фермы\"},{\"location\":\"Абзац о крещении в воскресенье\",\"severity\":\"minor\",\"source_quote\":\"the sweet presence of God\",\"suggested_fix\":\"Заменить «сладостное присутствие Бога» на более естественное «благодатное присутствие Бога».\",\"translation_quote\":\"сладостное присутствие Бога\"}],\"findings_complete\":true,\"passed\":true,\"score\":98}",
+    "content_bytes": 794,
+    "content_evidence_truncated": false,
+    "content_sha256": "a046bfea328a99fe2266e2656338a1ed1e0abd92c5b07d95405518b0783bff7c",
+    "finish_reason": "stop",
+    "model": "gpt-6-luna",
+    "outcome": "structured_response",
+    "provider_failure": null,
+    "usage": {
+      "completion_tokens": 703,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 530,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 5990,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 4887,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 6693
+    }
+  },
+  "review_attempts": 2,
+  "stage": "review2",
+  "translation_attempts": 2
+}

@@ -5,7 +5,6 @@
   "autonomous_recovery": false,
   "base_html_sha256": null,
   "base_metadata_sha256": null,
-  "batch": "8f6ddd12cb96486892534c64f8961ad5",
   "campaign": "auto-7b6003d0ed86329482c50ebb2647951fb6a770eaa0f8e522466c5afc2e0a1b2e",
   "created_at": "2026-12-04T12:24:36+00:00",
   "events": [
@@ -68,32 +67,40 @@
         },
         "total_tokens": 7135
       }
+    },
+    {
+      "model": "gpt-6-luna",
+      "stage": "review2",
+      "usage": {
+        "completion_tokens": 951,
+        "completion_tokens_details": {
+          "accepted_prediction_tokens": 0,
+          "audio_tokens": 0,
+          "reasoning_tokens": 792,
+          "rejected_prediction_tokens": 0
+        },
+        "prompt_tokens": 5096,
+        "prompt_tokens_details": {
+          "audio_tokens": 0,
+          "cache_write_tokens": 3993,
+          "cached_tokens": 1100
+        },
+        "total_tokens": 6047
+      }
     }
   ],
-  "failure_kind": "structured_response",
+  "failure": "Final review failed; a recovery continuation must pass admission",
+  "failure_kind": "quality_rejection",
   "findings": [
     {
-      "location": "Part 2, stanza beginning “After my lowly Lord to go”",
+      "location": "Secondo blocco, strofa che inizia «In them let all mankind behold»",
       "severity": "major",
-      "source_quote": "And serve the royal heirs of heaven.",
-      "suggested_fix": "And servire gli eredi reali del cielo.",
-      "translation_quote": "e servire i regali eredi del cielo."
-    },
-    {
-      "location": "Part 2, stanza beginning “O might my lot be cast with these”",
-      "severity": "major",
-      "source_quote": "The least of Jesus’ witnesses!",
-      "suggested_fix": "Il più piccolo dei testimoni di Gesù!",
-      "translation_quote": "l’ultimo dei testimoni di Gesù!"
-    },
-    {
-      "location": "Part 2, stanza beginning “From every sinful wrinkle free”",
-      "severity": "minor",
-      "source_quote": "The fellowship of saints make known;",
-      "suggested_fix": "rendi nota la comunione dei santi;",
-      "translation_quote": ">rendi nota la comunione dei santi;"
+      "source_quote": "Mighty their envious woes to move, / A proverb of reproach—and love.",
+      "suggested_fix": "Rivedi i due versi mantenendo il senso stampato: «Potenti nel commuovere i loro dolori invidiosi, / proverbio di biasimo e d’amore.»",
+      "translation_quote": "possano le loro sofferenze suscitare l’invidia, / proverbio di disprezzo e d’amore."
     }
   ],
+  "finished_at": "2026-12-29T21:03:44+00:00",
   "id": "5ea8891eb6b07e173f8dd0acf616b758",
   "issue_id": "5f14401b-358f-4995-8dfe-a5c590c7cf33",
   "language": "ita",
@@ -202,7 +209,7 @@
     "total_reserved_usd": 0.08749,
     "version": 1
   },
-  "status": "in_batch",
+  "status": "not_ready",
   "translation_attempts": 2,
   "translation_key": "3000230837303a0be2d709f5a6bcf7763021e48e9bd48f6efcbc7776bf9165ee",
   "translation_model_actual": "gpt-6-luna"

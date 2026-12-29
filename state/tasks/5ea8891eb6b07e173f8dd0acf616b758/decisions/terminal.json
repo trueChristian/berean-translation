@@ -1,0 +1,14 @@
+{
+  "findings": [
+    {
+      "location": "Secondo blocco, strofa che inizia «In them let all mankind behold»",
+      "severity": "major",
+      "source_quote": "Mighty their envious woes to move, / A proverb of reproach—and love.",
+      "suggested_fix": "Rivedi i due versi mantenendo il senso stampato: «Potenti nel commuovere i loro dolori invidiosi, / proverbio di biasimo e d’amore.»",
+      "translation_quote": "possano le loro sofferenze suscitare l’invidia, / proverbio di disprezzo e d’amore."
+    }
+  ],
+  "outcome": "not_ready",
+  "reason": "Final review failed; a recovery continuation must pass admission",
+  "stage": "terminal"
+}

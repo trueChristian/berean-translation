@@ -1,0 +1,38 @@
+{
+  "provenance": {
+    "model": "gpt-6-luna",
+    "request_id": "7e1d0873-dd9d-4d15-87d3-1a094315a294",
+    "response_id": "chatcmpl-F0YUzm7bPnDcNxLZZ0GUScwLottEO",
+    "usage": {
+      "completion_tokens": 895,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 737,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 6786,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 5683,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 7681
+    }
+  },
+  "received_at": "2026-12-29T21:03:29+00:00",
+  "result": {
+    "findings": [
+      {
+        "location": "마지막 문단",
+        "severity": "major",
+        "source_quote": "Such a person is a true stranger to this world, but a continual guest and table friend of Christ.",
+        "suggested_fix": "그런 사람은 이 세상에 참으로 낯선 이이지만, 그리스도의 끊임없는 손님이자 식탁의 벗입니다.",
+        "translation_quote": "그런 사람은 이 세상에 참으로 낯선 이이지만, 그리스도께서는 그를 언제나 손님이자 식탁의 벗으로 맞으십니다."
+      }
+    ],
+    "findings_complete": true,
+    "passed": false,
+    "score": 93
+  }
+}

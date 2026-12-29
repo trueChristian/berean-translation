@@ -1,0 +1,14 @@
+{
+  "findings": [
+    {
+      "location": "2 Corinthians 10:3–5 quotation",
+      "severity": "major",
+      "source_quote": "“the weapons of our warfare are not carnal, but mighty through God to the pulling down of strong holds”",
+      "suggested_fix": "Replace «خدا کے نزدیک قلعوں کو ڈھا دینے کے لیے زورآور ہیں» with «خدا کے وسیلے سے قلعوں کو ڈھا دینے کے لیے زورآور ہیں» to convey that their power comes through God.",
+      "translation_quote": "«ہماری جنگ کے ہتھیار جسمانی نہیں بلکہ خدا کے نزدیک قلعوں کو ڈھا دینے کے لیے زورآور ہیں۔»"
+    }
+  ],
+  "outcome": "quality_rejection",
+  "reason": null,
+  "stage": "review2"
+}

@@ -5,7 +5,6 @@
   "autonomous_recovery": false,
   "base_html_sha256": null,
   "base_metadata_sha256": null,
-  "batch": "8f6ddd12cb96486892534c64f8961ad5",
   "campaign": "auto-7b6003d0ed86329482c50ebb2647951fb6a770eaa0f8e522466c5afc2e0a1b2e",
   "created_at": "2026-12-04T12:24:35+00:00",
   "events": [
@@ -68,32 +67,39 @@
         },
         "total_tokens": 5990
       }
+    },
+    {
+      "model": "gpt-6-luna",
+      "stage": "review2",
+      "usage": {
+        "completion_tokens": 882,
+        "completion_tokens_details": {
+          "accepted_prediction_tokens": 0,
+          "audio_tokens": 0,
+          "reasoning_tokens": 796,
+          "rejected_prediction_tokens": 0
+        },
+        "prompt_tokens": 4212,
+        "prompt_tokens_details": {
+          "audio_tokens": 0,
+          "cache_write_tokens": 3109,
+          "cached_tokens": 1100
+        },
+        "total_tokens": 5094
+      }
     }
   ],
   "failure_kind": "structured_response",
   "findings": [
     {
-      "location": "Paragraph 2, Scripture reference to Psalm 45:2",
-      "severity": "major",
-      "source_quote": "Psalm 45:2",
-      "suggested_fix": "הכתוב בתהילים מ״ה:ב׳",
-      "translation_quote": "תהילים מ״ה:ג׳"
-    },
-    {
-      "location": "Paragraph 6, quotation and reference to Isaiah 50:4",
-      "severity": "major",
-      "source_quote": "“The Lord GOD hath given me the tongue of the learned, that I should know how to speak a word in season to him that is weary.”",
-      "suggested_fix": "״ה׳ אלוהים נתן לי לשון מלומדת, לדעת לומר דבר בעתו לאדם עייף״",
-      "translation_quote": "״ה׳ אלוהים נתן לי לשון של לימודים, לדעת לומר דבר בעתו לעייף״"
-    },
-    {
-      "location": "Paragraph 8, description of brethren’s example",
+      "location": "פסקה 1",
       "severity": "minor",
-      "source_quote": "their godly example",
-      "suggested_fix": "על הדוגמה יראת השמיים שהם מציבים",
-      "translation_quote": "על הדוגמה האלוהית שהם מציבים"
+      "source_quote": "transform an unhappy home",
+      "suggested_fix": "להפוך את פניו של בית אומלל",
+      "translation_quote": "להפוך בית אומלל"
     }
   ],
+  "finished_at": "2026-12-29T21:03:37+00:00",
   "id": "395176f0c2e82374bdafccb23e5d0814",
   "issue_id": "5a267233-b126-4092-a82b-2cd2ed4884af",
   "language": "heb",
@@ -182,7 +188,7 @@
     }
   },
   "protected": false,
-  "quality_score": 91,
+  "quality_score": 98,
   "rejection_reason": "Audit the full candidate against the authoritative English and substantiate each finding",
   "review_attempts": 2,
   "review_model": "gpt-6-luna",
@@ -202,7 +208,7 @@
     "total_reserved_usd": 0.08744,
     "version": 1
   },
-  "status": "in_batch",
+  "status": "complete",
   "translation_attempts": 2,
   "translation_key": "b27d720ebaf8138bce799f9773ea199f0fcfecb3344a54cc354a57d4508fdeec",
   "translation_model_actual": "gpt-6-luna"

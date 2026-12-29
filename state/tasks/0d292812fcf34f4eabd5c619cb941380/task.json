@@ -5,7 +5,6 @@
   "autonomous_recovery": false,
   "base_html_sha256": null,
   "base_metadata_sha256": null,
-  "batch": "8f6ddd12cb96486892534c64f8961ad5",
   "campaign": "auto-7b6003d0ed86329482c50ebb2647951fb6a770eaa0f8e522466c5afc2e0a1b2e",
   "created_at": "2026-12-04T12:24:36+00:00",
   "events": [
@@ -68,25 +67,39 @@
         },
         "total_tokens": 7012
       }
+    },
+    {
+      "model": "gpt-6-luna",
+      "stage": "review2",
+      "usage": {
+        "completion_tokens": 594,
+        "completion_tokens_details": {
+          "accepted_prediction_tokens": 0,
+          "audio_tokens": 0,
+          "reasoning_tokens": 482,
+          "rejected_prediction_tokens": 0
+        },
+        "prompt_tokens": 4951,
+        "prompt_tokens_details": {
+          "audio_tokens": 0,
+          "cache_write_tokens": 3848,
+          "cached_tokens": 1100
+        },
+        "total_tokens": 5545
+      }
     }
   ],
   "failure_kind": "structured_response",
   "findings": [
     {
-      "location": "Paragraph 9",
-      "severity": "major",
-      "source_quote": "“And it didn’t work! So I decided it must not be from God.”",
-      "suggested_fix": "«Og det virket ikke! Så jeg bestemte meg for at det ikke kunne være fra Gud.»",
-      "translation_quote": "«Og det virket ikke! Så jeg bestemte meg for at det måtte være fra Gud.»"
-    },
-    {
-      "location": "Paragraph 13",
-      "severity": "major",
-      "source_quote": "“Little did we realize that our involvement in these forms of witchcraft was only adding to our health complications.”",
-      "suggested_fix": "«Vi ante ikke at vår deltakelse i disse formene for hekseri bare bidro til helseproblemene våre.»",
-      "translation_quote": "«Vi skjønte ikke hvor lite vi visste at vår deltakelse i disse formene for hekseri bare bidro til helseproblemene våre.»"
+      "location": "HTML, paragraph 8",
+      "severity": "minor",
+      "source_quote": "“one of the ministers brought up the subject of drawing pain”",
+      "suggested_fix": "Replace «en av prestene» with «en av pastorene» to better reflect “minister” in this Amish context.",
+      "translation_quote": "“der en av prestene tok opp temaet å trekke ut smerte”"
     }
   ],
+  "finished_at": "2026-12-29T21:03:25+00:00",
   "id": "0d292812fcf34f4eabd5c619cb941380",
   "issue_id": "5ba8507d-53a4-5863-9900-c3f62898ad44",
   "language": "nob",
@@ -175,7 +188,7 @@
     }
   },
   "protected": false,
-  "quality_score": 88,
+  "quality_score": 98,
   "rejection_reason": "Audit the full candidate against the authoritative English and substantiate each finding",
   "review_attempts": 2,
   "review_model": "gpt-6-luna",
@@ -195,7 +208,7 @@
     "total_reserved_usd": 0.087815,
     "version": 1
   },
-  "status": "in_batch",
+  "status": "complete",
   "translation_attempts": 2,
   "translation_key": "9a89ea98e614b841765ecbfca661a072f3817bd12cae9097cb6405991bcab6fb",
   "translation_model_actual": "gpt-6-luna"

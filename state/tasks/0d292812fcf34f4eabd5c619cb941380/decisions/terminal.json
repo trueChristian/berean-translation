@@ -1,0 +1,14 @@
+{
+  "findings": [
+    {
+      "location": "HTML, paragraph 8",
+      "severity": "minor",
+      "source_quote": "“one of the ministers brought up the subject of drawing pain”",
+      "suggested_fix": "Replace «en av prestene» with «en av pastorene» to better reflect “minister” in this Amish context.",
+      "translation_quote": "“der en av prestene tok opp temaet å trekke ut smerte”"
+    }
+  ],
+  "outcome": "complete",
+  "reason": null,
+  "stage": "terminal"
+}

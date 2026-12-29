@@ -5,7 +5,6 @@
   "autonomous_recovery": false,
   "base_html_sha256": null,
   "base_metadata_sha256": null,
-  "batch": "8f6ddd12cb96486892534c64f8961ad5",
   "campaign": "auto-7b6003d0ed86329482c50ebb2647951fb6a770eaa0f8e522466c5afc2e0a1b2e",
   "created_at": "2026-12-04T12:24:37+00:00",
   "events": [
@@ -68,18 +67,46 @@
         },
         "total_tokens": 6466
       }
+    },
+    {
+      "model": "gpt-6-luna",
+      "stage": "review2",
+      "usage": {
+        "completion_tokens": 804,
+        "completion_tokens_details": {
+          "accepted_prediction_tokens": 0,
+          "audio_tokens": 0,
+          "reasoning_tokens": 575,
+          "rejected_prediction_tokens": 0
+        },
+        "prompt_tokens": 4638,
+        "prompt_tokens_details": {
+          "audio_tokens": 0,
+          "cache_write_tokens": 3535,
+          "cached_tokens": 1100
+        },
+        "total_tokens": 5442
+      }
     }
   ],
   "failure_kind": "structured_response",
   "findings": [
     {
-      "location": "HTML, reader letter about the Jan/Feb ’03 issue; quoted article title",
-      "severity": "major",
-      "source_quote": "“The Kingdom of Heaven Suffereth Violence”",
-      "suggested_fix": "Replace the quoted title with “स्वर्ग का राज्य हिंसा सहता है” to preserve the printed title’s meaning.",
-      "translation_quote": "“स्वर्ग का राज्य बलपूर्वक आगे बढ़ता है”"
+      "location": "चित्र का alt text",
+      "severity": "minor",
+      "source_quote": "Mailbox decorated with climbing flowers.",
+      "suggested_fix": "लताओं पर चढ़ते फूलों से सजी डाक-पेटी।",
+      "translation_quote": "लताओं पर चढ़ते फूलों से सजा डाक-पेटी।"
+    },
+    {
+      "location": "अंतिम पत्र, पहला अनुच्छेद",
+      "severity": "minor",
+      "source_quote": "I have walked long enough to know the love of God, the power of God, and the resources that are available to the believer",
+      "suggested_fix": "मैं अपनी मसीही यात्रा में इतना आगे चला हूँ कि परमेश्वर के प्रेम, परमेश्वर की सामर्थ्य और विश्वासियों के लिए उपलब्ध साधनों को जान सकूँ",
+      "translation_quote": "मैंने इतना लंबा जीवन जिया है कि परमेश्वर के प्रेम, परमेश्वर की सामर्थ्य और विश्वासियों के लिए उपलब्ध साधनों को जान सकूँ"
     }
   ],
+  "finished_at": "2026-12-29T21:03:49+00:00",
   "id": "72acaa8047de6b58127c4d70a2fe1ff6",
   "issue_id": "5f14401b-358f-4995-8dfe-a5c590c7cf33",
   "language": "hin",
@@ -168,7 +195,7 @@
     }
   },
   "protected": false,
-  "quality_score": 93,
+  "quality_score": 97,
   "rejection_reason": "Audit the full candidate against the authoritative English and substantiate each finding",
   "review_attempts": 2,
   "review_model": "gpt-6-luna",
@@ -188,7 +215,7 @@
     "total_reserved_usd": 0.087369,
     "version": 1
   },
-  "status": "in_batch",
+  "status": "complete",
   "translation_attempts": 2,
   "translation_key": "91c832c689395ea4d6b06ed67167253ed1b0fa31d15576d8193200beae068a75",
   "translation_model_actual": "gpt-6-luna"

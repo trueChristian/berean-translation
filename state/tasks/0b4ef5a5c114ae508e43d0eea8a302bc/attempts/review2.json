@@ -1,0 +1,32 @@
+{
+  "received_at": "2026-12-29T21:03:24+00:00",
+  "response": {
+    "content": "{\"findings\":[{\"location\":\"Paragraf 2\",\"severity\":\"minor\",\"source_quote\":\"“Being able to preach in nearly any church, and to a captive audience”\",\"suggested_fix\":\"“Berkhotbah di hampir semua gereja, di hadapan jemaat yang menjadi pendengar”\",\"translation_quote\":\"“Saya tidak pernah menyangka akan dapat berkhotbah di hampir semua gereja, di hadapan jemaat yang sudah berkumpul.”\"},{\"location\":\"Paragraf 5\",\"severity\":\"minor\",\"source_quote\":\"“It was revolutionary.”\",\"suggested_fix\":\"“Pengalaman itu revolusioner.”\",\"translation_quote\":\"“Pengalaman itu sungguh mengubah segalanya.”\"}],\"findings_complete\":true,\"passed\":true,\"score\":98}",
+    "content_bytes": 657,
+    "content_evidence_truncated": false,
+    "content_sha256": "90feef22118014044f1d5c452a766c7fea4b878a9f7c022675780405489e05c1",
+    "finish_reason": "stop",
+    "model": "gpt-6-luna",
+    "outcome": "structured_response",
+    "provider_failure": null,
+    "usage": {
+      "completion_tokens": 824,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 644,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 6923,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 5820,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 7747
+    }
+  },
+  "review_attempts": 2,
+  "stage": "review2",
+  "translation_attempts": 2
+}

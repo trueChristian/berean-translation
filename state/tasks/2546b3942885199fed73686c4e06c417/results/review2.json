@@ -1,0 +1,38 @@
+{
+  "provenance": {
+    "model": "gpt-6-luna",
+    "request_id": "30e70d67-474f-4876-a845-6aa36a08192a",
+    "response_id": "chatcmpl-F0YVNdkjuTEepdSNqbUlzmB2yGTQu",
+    "usage": {
+      "completion_tokens": 620,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 512,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 4158,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 3055,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 4778
+    }
+  },
+  "received_at": "2026-12-29T21:03:31+00:00",
+  "result": {
+    "findings": [
+      {
+        "location": "Second letter, paragraph beginning “I want to take this opportunity”",
+        "severity": "minor",
+        "source_quote": "The pages of faith, brokeness, commitment and evangelism",
+        "suggested_fix": "Sidene om tro, brokenhet, overgivelse og evangelisering",
+        "translation_quote": "Sidene om tro, sårbarhet, overgivelse og evangelisering"
+      }
+    ],
+    "findings_complete": true,
+    "passed": true,
+    "score": 98
+  }
+}

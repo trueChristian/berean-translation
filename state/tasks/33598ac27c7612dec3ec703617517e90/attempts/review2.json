@@ -1,0 +1,32 @@
+{
+  "received_at": "2026-12-29T21:03:35+00:00",
+  "response": {
+    "content": "{\"findings\":[{\"location\":\"Article, list item 10, nested bullet 1\",\"severity\":\"minor\",\"source_quote\":\"“an herbal company … macerates fresh organic herbs to make life-sustaining tinctures”\",\"suggested_fix\":\"Replace “তাজা জৈব ভেষজ পিষে” with “তাজা জৈব ভেষজ ভিজিয়ে নির্যাস তৈরি করে” to convey maceration rather than grinding.\",\"translation_quote\":\"“কোনো ভেষজ কোম্পানি তাজা জৈব ভেষজ পিষে জীবনধারণে সহায়ক টিংচার তৈরি করে”\"}],\"findings_complete\":true,\"passed\":true,\"score\":98}",
+    "content_bytes": 701,
+    "content_evidence_truncated": false,
+    "content_sha256": "357d42684553b48bd72594c670d0d9c8a3cb11dc299f4813d3c83e66b0baf21f",
+    "finish_reason": "stop",
+    "model": "gpt-6-luna",
+    "outcome": "structured_response",
+    "provider_failure": null,
+    "usage": {
+      "completion_tokens": 975,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 809,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 14172,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 13069,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 15147
+    }
+  },
+  "review_attempts": 2,
+  "stage": "review2",
+  "translation_attempts": 2
+}

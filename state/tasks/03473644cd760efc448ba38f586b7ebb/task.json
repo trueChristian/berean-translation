@@ -5,7 +5,6 @@
   "autonomous_recovery": false,
   "base_html_sha256": null,
   "base_metadata_sha256": null,
-  "batch": "8f6ddd12cb96486892534c64f8961ad5",
   "campaign": "auto-7b6003d0ed86329482c50ebb2647951fb6a770eaa0f8e522466c5afc2e0a1b2e",
   "created_at": "2026-12-04T12:24:35+00:00",
   "events": [
@@ -68,32 +67,39 @@
         },
         "total_tokens": 13445
       }
+    },
+    {
+      "model": "gpt-6-luna",
+      "stage": "review2",
+      "usage": {
+        "completion_tokens": 966,
+        "completion_tokens_details": {
+          "accepted_prediction_tokens": 0,
+          "audio_tokens": 0,
+          "reasoning_tokens": 800,
+          "rejected_prediction_tokens": 0
+        },
+        "prompt_tokens": 8997,
+        "prompt_tokens_details": {
+          "audio_tokens": 0,
+          "cache_write_tokens": 7894,
+          "cached_tokens": 1100
+        },
+        "total_tokens": 9963
+      }
     }
   ],
   "failure_kind": "structured_response",
   "findings": [
     {
-      "location": "HTML, opening quotation (Matthew 16:25) and final quotation (Mark 8:35)",
-      "severity": "major",
-      "source_quote": "“shall lose it”",
-      "suggested_fix": "In both quotations, replace the corrupted word with “atapoteza”: “mtu atakaye kuiokoa nafsi yake, atapoteza;”",
-      "translation_quote": "Opening: “mtu atakaye kuiokoa nafsi yake, atაიpoteza”; final: “mtu atakaye kuiokoa nafsi yake, atაიpoteza”"
-    },
-    {
-      "location": "HTML, Philippians 2:5–8 quotation",
-      "severity": "major",
-      "source_quote": "“was made in the likeness of men”",
-      "suggested_fix": "Replace “akawaana na wanadamu” with “akawa mfano wa wanadamu” to convey that he became like human beings.",
-      "translation_quote": "“akatwaa namna ya mtumwa, akawaana na wanadamu”"
-    },
-    {
-      "location": "HTML, paragraph beginning “Basi Yesu alimaanisha nini”",
+      "location": "HTML paragraph beginning “Basi Yesu alimaanisha nini...”",
       "severity": "minor",
-      "source_quote": "“by taking up our cross”",
-      "suggested_fix": "Change “kututaka tujitie msalaba wetu” to “kututaka tuj itwike msalaba wetu” (without the space: “tujitwike”) for the established meaning of taking up a cross.",
-      "translation_quote": "“Basi Yesu alimaanisha nini kwa kututaka tujitie msalaba wetu?”"
+      "source_quote": "“Basi Yesu alimaanisha nini kwa kututaka tuj itwike msalaba wetu?”",
+      "suggested_fix": "Unganisha neno lililogawanyika: “Basi Yesu alimaanisha nini kwa kututaka tuj itwike msalaba wetu?” → “Basi Yesu alimaanisha nini kwa kututaka tuj itwike msalaba wetu?”",
+      "translation_quote": "“Basi Yesu alimaanisha nini kwa kututaka tuj itwike msalaba wetu?”"
     }
   ],
+  "finished_at": "2026-12-29T21:03:22+00:00",
   "id": "03473644cd760efc448ba38f586b7ebb",
   "issue_id": "5b37aca8-4c81-5079-80f9-33af1c139beb",
   "language": "swa",
@@ -182,7 +188,7 @@
     }
   },
   "protected": false,
-  "quality_score": 91,
+  "quality_score": 99,
   "rejection_reason": "Audit the full candidate against the authoritative English and substantiate each finding",
   "review_attempts": 2,
   "review_model": "gpt-6-luna",
@@ -202,7 +208,7 @@
     "total_reserved_usd": 0.090123,
     "version": 1
   },
-  "status": "in_batch",
+  "status": "complete",
   "translation_attempts": 2,
   "translation_key": "09714a11b8d33718dece740460d09df0febd8acf1559094536a3550d1621c286",
   "translation_model_actual": "gpt-6-luna"

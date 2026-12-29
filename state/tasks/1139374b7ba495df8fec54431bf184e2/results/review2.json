@@ -1,0 +1,38 @@
+{
+  "provenance": {
+    "model": "gpt-6-luna",
+    "request_id": "d327604b-eeed-431c-a1df-5d3c689a619e",
+    "response_id": "chatcmpl-F0YVWPwQnep5UilKImXVk2X6CoZqh",
+    "usage": {
+      "completion_tokens": 822,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 705,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 6451,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 5348,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 7273
+    }
+  },
+  "received_at": "2026-12-29T21:03:26+00:00",
+  "result": {
+    "findings": [
+      {
+        "location": "Абзац 3",
+        "severity": "minor",
+        "source_quote": "“the children of God and sons of the Holiest”",
+        "suggested_fix": "Заменить «сынами Всевышнего» на «сынами Святейшего», чтобы сохранить титул из источника.",
+        "translation_quote": "«детьми Божьими и сынами Всевышнего»"
+      }
+    ],
+    "findings_complete": true,
+    "passed": true,
+    "score": 98
+  }
+}

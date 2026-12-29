@@ -1,0 +1,32 @@
+{
+  "received_at": "2026-12-29T21:03:44+00:00",
+  "response": {
+    "content": "{\"findings\":[{\"location\":\"Article HTML, quotation beginning “But is this all?”, first paragraph\",\"severity\":\"minor\",\"source_quote\":\"could possibly see of the travail of His soul and be satisfied\",\"suggested_fix\":\"Replace “die moeite van sy siel” with “die lyding van sy siel” to convey “the travail of His soul” in context.\",\"translation_quote\":\"die moeite van sy siel sou aanskou en tevrede sou wees\"}],\"findings_complete\":true,\"passed\":true,\"score\":98}",
+    "content_bytes": 470,
+    "content_evidence_truncated": false,
+    "content_sha256": "f84fb276c2286053ee78eb643606cdffbcc9c495442b6332561f4c4ce4a20755",
+    "finish_reason": "stop",
+    "model": "gpt-6-luna",
+    "outcome": "structured_response",
+    "provider_failure": null,
+    "usage": {
+      "completion_tokens": 1001,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 872,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 6220,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 5117,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 7221
+    }
+  },
+  "review_attempts": 2,
+  "stage": "review2",
+  "translation_attempts": 2
+}

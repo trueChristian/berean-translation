@@ -5,7 +5,6 @@
   "autonomous_recovery": false,
   "base_html_sha256": null,
   "base_metadata_sha256": null,
-  "batch": "8f6ddd12cb96486892534c64f8961ad5",
   "campaign": "auto-7b6003d0ed86329482c50ebb2647951fb6a770eaa0f8e522466c5afc2e0a1b2e",
   "created_at": "2026-12-04T12:24:35+00:00",
   "events": [
@@ -68,25 +67,39 @@
         },
         "total_tokens": 21326
       }
+    },
+    {
+      "model": "gpt-6-luna",
+      "stage": "review2",
+      "usage": {
+        "completion_tokens": 775,
+        "completion_tokens_details": {
+          "accepted_prediction_tokens": 0,
+          "audio_tokens": 0,
+          "reasoning_tokens": 637,
+          "rejected_prediction_tokens": 0
+        },
+        "prompt_tokens": 14208,
+        "prompt_tokens_details": {
+          "audio_tokens": 0,
+          "cache_write_tokens": 13105,
+          "cached_tokens": 1100
+        },
+        "total_tokens": 14983
+      }
     }
   ],
   "failure_kind": "structured_response",
   "findings": [
     {
-      "location": "Slippery Rock Retreat, paragraph beginning “Denny preached on true revival”",
-      "severity": "major",
-      "source_quote": "“Not only did I not have that kind of home, I couldn’t remember if I’d ever even seen one!”",
-      "suggested_fix": "“Jag hade inte ett sådant hem; jag kunde inte ens minnas om jag någonsin hade sett ett!”",
-      "translation_quote": "“Jag hade inte bara ett sådant hem; jag kunde inte ens minnas om jag någonsin hade sett ett!”"
-    },
-    {
-      "location": "Heading “The Romans 7:7 Predicament”",
+      "location": "Ministry, paragraph beginning “After I was saved”",
       "severity": "minor",
-      "source_quote": "“The Romans 7:7 Predicament”",
-      "suggested_fix": "“Romarbrevet 7:7-dilemmat”",
-      "translation_quote": "“Romans 7:7-dilemmat”"
+      "source_quote": "“the record company that sponsored them sold over 150,000 copies”",
+      "suggested_fix": "Replace “skivbolaget som gav ut dem sålde över” with “skivbolaget som sponsrade dem sålde över” to preserve the company’s stated role.",
+      "translation_quote": "“skivbolaget som gav ut dem sålde över 150 000 exemplar”"
     }
   ],
+  "finished_at": "2026-12-29T21:03:24+00:00",
   "id": "08ea0d41138c8e839cd72bf4f44fdd6b",
   "issue_id": "5a267233-b126-4092-a82b-2cd2ed4884af",
   "language": "swe",
@@ -175,7 +188,7 @@
     }
   },
   "protected": false,
-  "quality_score": 92,
+  "quality_score": 99,
   "rejection_reason": "Audit the full candidate against the authoritative English and substantiate each finding",
   "review_attempts": 2,
   "review_model": "gpt-6-luna",
@@ -195,7 +208,7 @@
     "total_reserved_usd": 0.130172,
     "version": 1
   },
-  "status": "in_batch",
+  "status": "complete",
   "translation_attempts": 2,
   "translation_key": "ad3950c8fb523e905505b248df154799fec7f04b76ec95bde6f5b9ccc9e6c5cb",
   "translation_model_actual": "gpt-6-luna"

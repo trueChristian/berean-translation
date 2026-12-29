@@ -1,0 +1,38 @@
+{
+  "provenance": {
+    "model": "gpt-6-luna",
+    "request_id": "a6307326-1288-4b45-8190-df1e615674c3",
+    "response_id": "chatcmpl-F0YV0V2Y4O7wAK2rgImMm8XdXAURM",
+    "usage": {
+      "completion_tokens": 938,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 826,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 7367,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 6264,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 8305
+    }
+  },
+  "received_at": "2026-12-29T21:03:23+00:00",
+  "result": {
+    "findings": [
+      {
+        "location": "Paragraph 2",
+        "severity": "minor",
+        "source_quote": "“to a captive audience”",
+        "suggested_fix": "Replace “श्रोताओं के पूरे समूह के सामने” with “ऐसे श्रोताओं के सामने जिन्हें सुनना ही था” to preserve the sense of a captive audience.",
+        "translation_quote": "“श्रोताओं के पूरे समूह के सामने”"
+      }
+    ],
+    "findings_complete": true,
+    "passed": true,
+    "score": 98
+  }
+}

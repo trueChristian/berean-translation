@@ -1,0 +1,32 @@
+{
+  "received_at": "2026-12-29T21:03:24+00:00",
+  "response": {
+    "content": "{\"findings\":[{\"location\":\"Grace section, paragraph beginning “When Jesus was preaching the Sermon on the Mount”\",\"severity\":\"minor\",\"source_quote\":\"“What thank have ye?”\",\"suggested_fix\":\"Replace the quoted Urdu question with «تمہیں کیا اجر ملتا ہے؟» to convey the sense of what credit or reward they receive.\",\"translation_quote\":\"”تمہیں کیا شکریہ ملتا ہے؟“\"}],\"findings_complete\":true,\"passed\":true,\"score\":97}",
+    "content_bytes": 464,
+    "content_evidence_truncated": false,
+    "content_sha256": "2c9d903b1b3f2f4e6ed6b90cb499f6f7cb20d1e141ebbd121333a6a71b657bc8",
+    "finish_reason": "stop",
+    "model": "gpt-6-luna",
+    "outcome": "structured_response",
+    "provider_failure": null,
+    "usage": {
+      "completion_tokens": 877,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 756,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 11807,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 10704,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 12684
+    }
+  },
+  "review_attempts": 2,
+  "stage": "review2",
+  "translation_attempts": 2
+}

@@ -5,7 +5,6 @@
   "autonomous_recovery": false,
   "base_html_sha256": null,
   "base_metadata_sha256": null,
-  "batch": "8f6ddd12cb96486892534c64f8961ad5",
   "campaign": "auto-7b6003d0ed86329482c50ebb2647951fb6a770eaa0f8e522466c5afc2e0a1b2e",
   "created_at": "2026-12-04T12:24:35+00:00",
   "events": [
@@ -68,18 +67,31 @@
         },
         "total_tokens": 2337
       }
+    },
+    {
+      "model": "gpt-6-luna",
+      "stage": "review2",
+      "usage": {
+        "completion_tokens": 353,
+        "completion_tokens_details": {
+          "accepted_prediction_tokens": 0,
+          "audio_tokens": 0,
+          "reasoning_tokens": 321,
+          "rejected_prediction_tokens": 0
+        },
+        "prompt_tokens": 1919,
+        "prompt_tokens_details": {
+          "audio_tokens": 0,
+          "cache_write_tokens": 816,
+          "cached_tokens": 1100
+        },
+        "total_tokens": 2272
+      }
     }
   ],
   "failure_kind": "structured_response",
-  "findings": [
-    {
-      "location": "בית 4, שורה 3",
-      "severity": "major",
-      "source_quote": "Thou hast beset – these rocks are Thee!",
-      "suggested_fix": "הקפת אותי — הסלעים האלה הם אתה!",
-      "translation_quote": "אתה הצבת אותם — הסלעים האלה הם אתה!"
-    }
-  ],
+  "findings": [],
+  "finished_at": "2026-12-29T21:03:33+00:00",
   "id": "2e2fa528fdc7545fe30be2c50f44f185",
   "issue_id": "58e5607a-c1e0-472f-9c84-1527f23cc887",
   "language": "heb",
@@ -168,7 +180,7 @@
     }
   },
   "protected": false,
-  "quality_score": 94,
+  "quality_score": 98,
   "rejection_reason": "Audit the full candidate against the authoritative English and substantiate each finding",
   "review_attempts": 2,
   "review_model": "gpt-6-luna",
@@ -188,7 +200,7 @@
     "total_reserved_usd": 0.085945,
     "version": 1
   },
-  "status": "in_batch",
+  "status": "complete",
   "translation_attempts": 2,
   "translation_key": "79e5c0e3d92cd7254f9a77347be60a17b6aaeab72675432b3d8d55fac6535a75",
   "translation_model_actual": "gpt-6-luna"

@@ -1,0 +1,38 @@
+{
+  "provenance": {
+    "model": "gpt-6-luna",
+    "request_id": "345b817b-c87e-404b-a875-cdb19a0acae0",
+    "response_id": "chatcmpl-F0YVnfAPOD1PgltYwI9WoqGV27jAi",
+    "usage": {
+      "completion_tokens": 636,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 512,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 9974,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 8871,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 10610
+    }
+  },
+  "received_at": "2026-12-29T21:03:26+00:00",
+  "result": {
+    "findings": [
+      {
+        "location": "Opening discussion of Albert Abrams; repeated in the figure caption",
+        "severity": "minor",
+        "source_quote": "“the dean of 20th-century charlatans”",
+        "suggested_fix": "Vervang ‘deken’ door ‘decaan’ in beide passages: ‘de decaan van de charlatans van de 20e eeuw’.",
+        "translation_quote": "‘de deken van de charlatans van de 20e eeuw’"
+      }
+    ],
+    "findings_complete": true,
+    "passed": true,
+    "score": 98
+  }
+}

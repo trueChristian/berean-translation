@@ -1,0 +1,38 @@
+{
+  "provenance": {
+    "model": "gpt-6-luna",
+    "request_id": "8b682474-1d41-4b33-a54b-a470afaf2372",
+    "response_id": "chatcmpl-F0YVJMbxTUbms7tzoFiIszOnUuQls",
+    "usage": {
+      "completion_tokens": 1019,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 880,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 14343,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 13240,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 15362
+    }
+  },
+  "received_at": "2026-12-29T21:03:46+00:00",
+  "result": {
+    "findings": [
+      {
+        "location": "HTML, reply to S. S., paragraph beginning “Jy is beslis ’n ambisieuse dame”",
+        "severity": "minor",
+        "source_quote": "You—and we—have to decide what God’s will is for ambitious young ladies.",
+        "suggested_fix": "Vervang “Jy—and ons—moet besluit” met “Jy—en ons—moet besluit”.",
+        "translation_quote": "Jy—and ons—moet besluit wat God se wil vir ambisieuse jong dames is."
+      }
+    ],
+    "findings_complete": true,
+    "passed": true,
+    "score": 98
+  }
+}

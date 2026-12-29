@@ -1,0 +1,32 @@
+{
+  "received_at": "2026-12-29T21:03:25+00:00",
+  "response": {
+    "content": "{\"findings\":[{\"location\":\"Section 2, P.S.\",\"severity\":\"minor\",\"source_quote\":\"They really speak the Bible and are so inspiring.\",\"suggested_fix\":\"Ze dragen echt een Bijbelse boodschap uit en zijn zo inspirerend.\",\"translation_quote\":\"Ze spreken echt over de Bijbel en zijn zo inspirerend.\"}],\"findings_complete\":true,\"passed\":true,\"score\":98}",
+    "content_bytes": 342,
+    "content_evidence_truncated": false,
+    "content_sha256": "19feb6c2dc94f29df3d5f06080de503666d98a91c17990a81ce7e56089a41446",
+    "finish_reason": "stop",
+    "model": "gpt-6-luna",
+    "outcome": "structured_response",
+    "provider_failure": null,
+    "usage": {
+      "completion_tokens": 756,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 655,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 4037,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 2934,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 4793
+    }
+  },
+  "review_attempts": 2,
+  "stage": "review2",
+  "translation_attempts": 2
+}

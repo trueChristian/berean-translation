@@ -1,0 +1,38 @@
+{
+  "provenance": {
+    "model": "gpt-6-luna",
+    "request_id": "8a101dc2-d550-4164-8a24-e4c59bbb9152",
+    "response_id": "chatcmpl-F0YV3h1sP5uml9kQayM8Qn28c1e0c",
+    "usage": {
+      "completion_tokens": 627,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 512,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 3414,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 2311,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 4041
+    }
+  },
+  "received_at": "2026-12-29T21:03:45+00:00",
+  "result": {
+    "findings": [
+      {
+        "location": "HTML, paragraph 9",
+        "severity": "minor",
+        "source_quote": "they arrived at the folks’ place where they were planning to stay for the night",
+        "suggested_fix": "Un peu avant l’heure du souper, ils arrivèrent chez leurs hôtes, où ils prévoyaient de passer la nuit.",
+        "translation_quote": "ils arrivèrent chez les gens où ils prévoyaient de passer la nuit"
+      }
+    ],
+    "findings_complete": true,
+    "passed": true,
+    "score": 98
+  }
+}

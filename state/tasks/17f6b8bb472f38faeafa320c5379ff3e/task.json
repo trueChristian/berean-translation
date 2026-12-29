@@ -5,7 +5,6 @@
   "autonomous_recovery": false,
   "base_html_sha256": null,
   "base_metadata_sha256": null,
-  "batch": "8f6ddd12cb96486892534c64f8961ad5",
   "campaign": "auto-7b6003d0ed86329482c50ebb2647951fb6a770eaa0f8e522466c5afc2e0a1b2e",
   "created_at": "2026-12-04T12:24:36+00:00",
   "events": [
@@ -68,18 +67,53 @@
         },
         "total_tokens": 12271
       }
+    },
+    {
+      "model": "gpt-6-luna",
+      "stage": "review2",
+      "usage": {
+        "completion_tokens": 882,
+        "completion_tokens_details": {
+          "accepted_prediction_tokens": 0,
+          "audio_tokens": 0,
+          "reasoning_tokens": 642,
+          "rejected_prediction_tokens": 0
+        },
+        "prompt_tokens": 8190,
+        "prompt_tokens_details": {
+          "audio_tokens": 0,
+          "cache_write_tokens": 7087,
+          "cached_tokens": 1100
+        },
+        "total_tokens": 9072
+      }
     }
   ],
   "failure_kind": "structured_response",
   "findings": [
     {
-      "location": "प्रारंभिक परिचय, दूसरा अनुच्छेद",
-      "severity": "major",
-      "source_quote": "“Inside of the Army structure, he was their revivalist / evangelist.”; “to fan the flames of revival among Salvationists.”",
-      "suggested_fix": "“आर्मी की संरचना में वे उसके आध्यात्मिक जागृति के प्रचारक/सुसमाचार प्रचारक थे। साल्वेशन आर्मी के लोगों के बीच आध्यात्मिक जागृति की आग भड़काने के लिए दुनिया भर में उनका व्यापक रूप से उपयोग किया गया।”",
-      "translation_quote": "“आर्मी की संरचना में वे उसके पुनरुत्थानवादी/सुसमाचार प्रचारक थे।”; “साल्वेशन आर्मी के लोगों के बीच पुनरुत्थान की आग भड़काने के लिए दुनिया भर में उनका व्यापक रूप से उपयोग किया गया।”"
+      "location": "“Saved Through the Methodists” section, paragraph beginning “When Samuel was twelve years old”",
+      "severity": "minor",
+      "source_quote": "“that same mourner’s bench where he had watched so many others go”",
+      "suggested_fix": "“उसी पश्चात्तापियों की प्रार्थना-पीठ तक”",
+      "translation_quote": "“उसी विलाप-पीठ तक”"
+    },
+    {
+      "location": "Romans 8:28 quotation",
+      "severity": "minor",
+      "source_quote": "“called according to his purpose”",
+      "suggested_fix": "“उसके उद्देश्य के अनुसार बुलाए हुए हैं”",
+      "translation_quote": "“उसकी इच्छा के अनुसार बुलाए हुए हैं”"
+    },
+    {
+      "location": "“Samuel’s Books” section, quotation from Clarence W. Hall",
+      "severity": "minor",
+      "source_quote": "“the tragic terrors of hell”",
+      "suggested_fix": "“नरक के भयावह आतंक”",
+      "translation_quote": "“नरक के दुखद भयावहता”"
     }
   ],
+  "finished_at": "2026-12-29T21:03:27+00:00",
   "id": "17f6b8bb472f38faeafa320c5379ff3e",
   "issue_id": "5f14401b-358f-4995-8dfe-a5c590c7cf33",
   "language": "hin",
@@ -168,7 +202,7 @@
     }
   },
   "protected": false,
-  "quality_score": 93,
+  "quality_score": 97,
   "rejection_reason": "Audit the full candidate against the authoritative English and substantiate each finding",
   "review_attempts": 2,
   "review_model": "gpt-6-luna",
@@ -188,7 +222,7 @@
     "total_reserved_usd": 0.089569,
     "version": 1
   },
-  "status": "in_batch",
+  "status": "complete",
   "translation_attempts": 2,
   "translation_key": "9f85c813e8631d480d043f6a51a33c08557885370df963640cdcb02485da9c3f",
   "translation_model_actual": "gpt-6-luna"

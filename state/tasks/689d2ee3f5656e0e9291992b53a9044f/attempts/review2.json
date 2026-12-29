@@ -1,0 +1,32 @@
+{
+  "received_at": "2026-12-29T21:03:46+00:00",
+  "response": {
+    "content": "{\"findings\":[{\"location\":\"HTML, heading “מסירות משפחתיות” and following paragraph\",\"severity\":\"minor\",\"source_quote\":\"“Family Devotions” / “we have daily devotions five of the seven days each week.”\",\"suggested_fix\":\"Use a natural Hebrew term for family devotional times, for example: heading “התמסרות משפחתית” or “זמן לימוד ותפילה משפחתי”; in the paragraph, “מקיימים זמן לימוד ותפילה משפחתי מדי יום בחמישה מתוך שבעת ימי השבוע.”\",\"translation_quote\":\"“מסירות משפחתיות” / “אנחנו מקיימים מסירות מדי יום בחמישה מתוך שבעת ימי השבוע.”\"},{\"location\":\"HTML, heading “שינוי בהשקפה על „שנות העשרה””, final sentence\",\"severity\":\"minor\",\"source_quote\":\"“asking God to make those years even better than these.”\",\"suggested_fix\":\"Clarify that the hoped-for teenage years will be better than the years they are living now: “ומתפללים לאלוהים שהשנים האלה יהיו טובות אפילו יותר מהשנים הנוכחיות.”\",\"translation_quote\":\"“ומתפללים לאלוהים שהשנים האלה יהיו אפילו טובות יותר מהשנים האלה.”\"}],\"findings_complete\":true,\"passed\":true,\"score\":97}",
+    "content_bytes": 1367,
+    "content_evidence_truncated": false,
+    "content_sha256": "8c5b1d203778154c5b9d6f3b4695d547d04c02c1b867a9306d75074c0e819b9b",
+    "finish_reason": "stop",
+    "model": "gpt-6-luna",
+    "outcome": "structured_response",
+    "provider_failure": null,
+    "usage": {
+      "completion_tokens": 1207,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 907,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 14339,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 13236,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 15546
+    }
+  },
+  "review_attempts": 2,
+  "stage": "review2",
+  "translation_attempts": 2
+}

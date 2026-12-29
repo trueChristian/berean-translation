@@ -1,0 +1,21 @@
+{
+  "findings": [
+    {
+      "location": "Article, quotation beginning “Then suddenly it happened”",
+      "severity": "minor",
+      "source_quote": "“there stole into my boyish heart a realization”",
+      "suggested_fix": "Replace “moyoni mwangu mdogo” with “moyoni mwangu wa kitoto” to convey “boyish heart.”",
+      "translation_quote": "“moyoni mwangu mdogo, nikapata ufahamu”"
+    },
+    {
+      "location": "Article, paragraph beginning “Smith composed over 1,200 hymns”",
+      "severity": "minor",
+      "source_quote": "“countless printed sermons”",
+      "suggested_fix": "Use “mahubiri mengi sana yaliyochapishwa” to preserve the force of “countless.”",
+      "translation_quote": "“mahubiri mengi yaliyochapishwa”"
+    }
+  ],
+  "outcome": "complete",
+  "reason": null,
+  "stage": "terminal"
+}

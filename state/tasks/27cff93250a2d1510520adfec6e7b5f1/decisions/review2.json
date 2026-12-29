@@ -1,0 +1,21 @@
+{
+  "findings": [
+    {
+      "location": "第3段",
+      "severity": "major",
+      "source_quote": "who were my siblings through adoption.",
+      "suggested_fix": "将“他们是我收养的兄弟姐妹”改为“他们是通过收养成为我兄弟姐妹的”。",
+      "translation_quote": "他们是我收养的兄弟姐妹。"
+    },
+    {
+      "location": "第19项",
+      "severity": "major",
+      "source_quote": "use of the black box (radionics)",
+      "suggested_fix": "将“放射电子学”改为“雷迪奥尼克斯（radionics）”或其他能准确指称 radionics 的译法。",
+      "translation_quote": "黑盒子（放射电子学）"
+    }
+  ],
+  "outcome": "quality_rejection",
+  "reason": null,
+  "stage": "review2"
+}

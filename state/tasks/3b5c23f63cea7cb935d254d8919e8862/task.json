@@ -5,7 +5,6 @@
   "autonomous_recovery": false,
   "base_html_sha256": null,
   "base_metadata_sha256": null,
-  "batch": "8f6ddd12cb96486892534c64f8961ad5",
   "campaign": "auto-7b6003d0ed86329482c50ebb2647951fb6a770eaa0f8e522466c5afc2e0a1b2e",
   "created_at": "2026-12-04T12:24:37+00:00",
   "events": [
@@ -68,39 +67,46 @@
         },
         "total_tokens": 16930
       }
+    },
+    {
+      "model": "gpt-6-luna",
+      "stage": "review2",
+      "usage": {
+        "completion_tokens": 960,
+        "completion_tokens_details": {
+          "accepted_prediction_tokens": 0,
+          "audio_tokens": 0,
+          "reasoning_tokens": 717,
+          "rejected_prediction_tokens": 0
+        },
+        "prompt_tokens": 11191,
+        "prompt_tokens_details": {
+          "audio_tokens": 0,
+          "cache_write_tokens": 10088,
+          "cached_tokens": 1100
+        },
+        "total_tokens": 12151
+      }
     }
   ],
   "failure_kind": "structured_response",
   "findings": [
     {
-      "location": "Paragraph beginning “Another danger we must be aware of”",
-      "severity": "major",
-      "source_quote": "Many fellowships have been leavened with such an approach.",
-      "suggested_fix": "קהילות רבות הושפעו לרעה מגישה כזאת.",
-      "translation_quote": "גישה כזאת החמיצה קהילות רבות."
-    },
-    {
-      "location": "Paragraph beginning “Another tendency found in the church”",
-      "severity": "major",
-      "source_quote": "...other believers have approached it in a legalistic fashion...",
-      "suggested_fix": "...מאמינים אחרים ניגשו אליה באופן חוקי־טקסי או נוקשה...",
-      "translation_quote": "...מאמינים אחרים ניגשו אליה באופן חוקי..."
-    },
-    {
-      "location": "Quotation citing Proverbs 27:17",
-      "severity": "major",
-      "source_quote": "Iron sharpeneth iron; so a man sharpeneth the countenance of his friend.",
-      "suggested_fix": "ברזל מחדד ברזל, ואדם מחדד את פני רעהו.",
-      "translation_quote": "ברזל בברזל יחד, ואיש יחד פני רעהו."
-    },
-    {
-      "location": "Paragraph beginning “A man should not seek to be a bishop”",
+      "location": "HTML, paragraph beginning \"כאשר התשובה האמיתית הזאת מתרחשת\"",
       "severity": "minor",
-      "source_quote": "Our nation is lacking qualified men...",
-      "suggested_fix": "לאומתנו חסרים גברים ראויים...",
-      "translation_quote": "לאומתנו חסרים גברים ראויים..."
+      "source_quote": "until the Holy Spirit stops showing us specific things",
+      "suggested_fix": "להחליף את \"רוח הקודש מפסיק\" ב־\"רוח הקודש מפסיקה\" כדי להתאים את הפועל למין הדקדוקי של \"רוח\".",
+      "translation_quote": "אנו נשארים שם עד שרוח הקודש מפסיק להראות לנו דברים מסוימים"
+    },
+    {
+      "location": "HTML, paragraph beginning \"סכנה נוספת שעלינו להיות מודעים לה\"",
+      "severity": "minor",
+      "source_quote": "If a person is one with God, they should be considered one with the people of God.",
+      "suggested_fix": "לנסח: \"אם אדם מאוחד עם אלוהים, יש לראות בו אחד מאנשי אלוהים.\"",
+      "translation_quote": "אם אדם אחד עם אלוהים, יש לראות בו אחד עם עם אלוהים."
     }
   ],
+  "finished_at": "2026-12-29T21:03:37+00:00",
   "id": "3b5c23f63cea7cb935d254d8919e8862",
   "issue_id": "5f14401b-358f-4995-8dfe-a5c590c7cf33",
   "language": "heb",
@@ -189,7 +195,7 @@
     }
   },
   "protected": false,
-  "quality_score": 89,
+  "quality_score": 98,
   "rejection_reason": "Audit the full candidate against the authoritative English and substantiate each finding",
   "review_attempts": 2,
   "review_model": "gpt-6-luna",
@@ -209,7 +215,7 @@
     "total_reserved_usd": 0.091459,
     "version": 1
   },
-  "status": "in_batch",
+  "status": "complete",
   "translation_attempts": 2,
   "translation_key": "e1342296e877cd583da92cba2cd1a933be7785b834aeb91b5bc8e846a104f830",
   "translation_model_actual": "gpt-6-luna"

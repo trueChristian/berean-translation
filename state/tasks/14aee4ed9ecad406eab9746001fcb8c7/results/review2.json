@@ -1,0 +1,38 @@
+{
+  "provenance": {
+    "model": "gpt-6-luna",
+    "request_id": "6791b7b3-a6e5-4567-96fc-3c8cf04d9a1b",
+    "response_id": "chatcmpl-F0YUr7gZL7ksobA5mQ5WOXO15QTSC",
+    "usage": {
+      "completion_tokens": 835,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 685,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 6459,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 5356,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 7294
+    }
+  },
+  "received_at": "2026-12-29T21:03:27+00:00",
+  "result": {
+    "findings": [
+      {
+        "location": "Paragraph beginning “Let us stop wasting our time…”",
+        "severity": "minor",
+        "source_quote": "“Let us stop wasting our time being lovers of pleasure more than lovers of God.”",
+        "suggested_fix": "Replace “חדלו לבזבז את זמננו” with “נחדל לבזבז את זמננו” to preserve the inclusive “let us” exhortation.",
+        "translation_quote": "“חדלו לבזבז את זמננו על אהבת התענוגות יותר מאשר על אהבת אלוהים.”"
+      }
+    ],
+    "findings_complete": true,
+    "passed": true,
+    "score": 99
+  }
+}

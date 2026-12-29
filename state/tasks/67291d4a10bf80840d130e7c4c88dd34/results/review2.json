@@ -1,0 +1,45 @@
+{
+  "provenance": {
+    "model": "gpt-6-luna",
+    "request_id": "eef868a0-31a6-447e-b7a8-7e50237d0338",
+    "response_id": "chatcmpl-F0YUsfKEjtaPuqxIvtscP5aqhtLXN",
+    "usage": {
+      "completion_tokens": 937,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 721,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 4712,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 3609,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 5649
+    }
+  },
+  "received_at": "2026-12-29T21:03:46+00:00",
+  "result": {
+    "findings": [
+      {
+        "location": "Puisi, baris terakhir",
+        "severity": "major",
+        "source_quote": "“So weep or sigh because I'm blind, / I cannot, nor I won't.”",
+        "suggested_fix": "Ubah menjadi: “Maka menangis atau mengeluh karena aku buta—aku tak bisa, dan tak akan.”",
+        "translation_quote": "“Karena aku buta, menangislah atau mengeluh, / aku tak bisa, dan memang tak akan.”"
+      },
+      {
+        "location": "Keterangan gambar, kredit Phoebe P. Knapp",
+        "severity": "major",
+        "source_quote": "“Lyrics: Phoebe P. Knapp, 1873”",
+        "suggested_fix": "Ubah label “Musik:” menjadi “Lirik:” agar sesuai dengan atribusi yang tercetak pada sumber.",
+        "translation_quote": "“Musik: Phoebe P. Knapp, 1873”"
+      }
+    ],
+    "findings_complete": true,
+    "passed": false,
+    "score": 91
+  }
+}

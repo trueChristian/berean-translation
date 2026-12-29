@@ -1,0 +1,32 @@
+{
+  "received_at": "2026-12-29T21:03:33+00:00",
+  "response": {
+    "content": "{\"findings\":[{\"location\":\"Introduction\",\"severity\":\"minor\",\"source_quote\":\"These sisters have not arrived.\",\"suggested_fix\":\"Hierdie susters het nog nie hul bestemming bereik nie.\",\"translation_quote\":\"Hierdie susters het nog nie gearriveer nie.\"}],\"findings_complete\":true,\"passed\":true,\"score\":98}",
+    "content_bytes": 299,
+    "content_evidence_truncated": false,
+    "content_sha256": "d39249d7dffc6372910e0d7641f8a2ddef39e856006c10ba1e58ff5060cdcb9e",
+    "finish_reason": "stop",
+    "model": "gpt-6-luna",
+    "outcome": "structured_response",
+    "provider_failure": null,
+    "usage": {
+      "completion_tokens": 812,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 724,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 14623,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 13520,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 15435
+    }
+  },
+  "review_attempts": 2,
+  "stage": "review2",
+  "translation_attempts": 2
+}

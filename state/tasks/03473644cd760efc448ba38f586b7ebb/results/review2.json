@@ -1,0 +1,38 @@
+{
+  "provenance": {
+    "model": "gpt-6-luna",
+    "request_id": "ac2b2c68-84ac-4883-9c3e-8f911e52e3a4",
+    "response_id": "chatcmpl-F0YV7jN8bc38kNLbPhspW3QehRwO5",
+    "usage": {
+      "completion_tokens": 966,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 800,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 8997,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 7894,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 9963
+    }
+  },
+  "received_at": "2026-12-29T21:03:22+00:00",
+  "result": {
+    "findings": [
+      {
+        "location": "HTML paragraph beginning “Basi Yesu alimaanisha nini...”",
+        "severity": "minor",
+        "source_quote": "“Basi Yesu alimaanisha nini kwa kututaka tuj itwike msalaba wetu?”",
+        "suggested_fix": "Unganisha neno lililogawanyika: “Basi Yesu alimaanisha nini kwa kututaka tuj itwike msalaba wetu?” → “Basi Yesu alimaanisha nini kwa kututaka tuj itwike msalaba wetu?”",
+        "translation_quote": "“Basi Yesu alimaanisha nini kwa kututaka tuj itwike msalaba wetu?”"
+      }
+    ],
+    "findings_complete": true,
+    "passed": true,
+    "score": 99
+  }
+}

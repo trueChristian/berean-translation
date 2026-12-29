@@ -1,0 +1,14 @@
+{
+  "findings": [
+    {
+      "location": "HTML paragraph 3",
+      "severity": "minor",
+      "source_quote": "“Christ is presented as a zealot who reacted to the religious leaders of His day”",
+      "suggested_fix": "Consider «который реагировал на действия религиозных вождей Своего времени» to retain the source’s less forceful wording.",
+      "translation_quote": "«Христа представляют ревнителем, который вступал в противоборство с религиозными вождями Своего времени»"
+    }
+  ],
+  "outcome": "quality_pass",
+  "reason": null,
+  "stage": "review2"
+}

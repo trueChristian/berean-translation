@@ -1,0 +1,32 @@
+{
+  "received_at": "2026-12-29T21:03:23+00:00",
+  "response": {
+    "content": "{\"findings\":[{\"location\":\"Paragraph 2\",\"severity\":\"minor\",\"source_quote\":\"“to a captive audience”\",\"suggested_fix\":\"Replace “श्रोताओं के पूरे समूह के सामने” with “ऐसे श्रोताओं के सामने जिन्हें सुनना ही था” to preserve the sense of a captive audience.\",\"translation_quote\":\"“श्रोताओं के पूरे समूह के सामने”\"}],\"findings_complete\":true,\"passed\":true,\"score\":98}",
+    "content_bytes": 543,
+    "content_evidence_truncated": false,
+    "content_sha256": "c8442b09900cdcf529b7b543ed8e6d29ab1eea7047ec11f9e642928638af23f0",
+    "finish_reason": "stop",
+    "model": "gpt-6-luna",
+    "outcome": "structured_response",
+    "provider_failure": null,
+    "usage": {
+      "completion_tokens": 938,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 826,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 7367,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 6264,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 8305
+    }
+  },
+  "review_attempts": 2,
+  "stage": "review2",
+  "translation_attempts": 2
+}

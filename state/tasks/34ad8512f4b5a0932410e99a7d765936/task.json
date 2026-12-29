@@ -5,7 +5,6 @@
   "autonomous_recovery": false,
   "base_html_sha256": null,
   "base_metadata_sha256": null,
-  "batch": "8f6ddd12cb96486892534c64f8961ad5",
   "campaign": "auto-7b6003d0ed86329482c50ebb2647951fb6a770eaa0f8e522466c5afc2e0a1b2e",
   "created_at": "2026-12-04T12:24:35+00:00",
   "events": [
@@ -68,18 +67,31 @@
         },
         "total_tokens": 21147
       }
+    },
+    {
+      "model": "gpt-6-luna",
+      "stage": "review2",
+      "usage": {
+        "completion_tokens": 898,
+        "completion_tokens_details": {
+          "accepted_prediction_tokens": 0,
+          "audio_tokens": 0,
+          "reasoning_tokens": 860,
+          "rejected_prediction_tokens": 0
+        },
+        "prompt_tokens": 14266,
+        "prompt_tokens_details": {
+          "audio_tokens": 0,
+          "cache_write_tokens": 13163,
+          "cached_tokens": 1100
+        },
+        "total_tokens": 15164
+      }
     }
   ],
   "failure_kind": "structured_response",
-  "findings": [
-    {
-      "location": "HTML, section v. 29, paragraph beginning «كثيرًا ما تساءلت»",
-      "severity": "major",
-      "source_quote": "I think these daughters were daughters like Mary, Miriam, Ruth, Hannah, etc.",
-      "suggested_fix": "Replace the inserted question and correction with a faithful list: «أظن أن هؤلاء البنات كنّ مثل مريم ومريم (أخت موسى) وراعوث وحنة، وغيرهن.»",
-      "translation_quote": "أظن أنهن بنات مثل مريم ومريم المجدلية؟ لا، مريم ومريم، وراعوث وحنة، وغيرهن."
-    }
-  ],
+  "findings": [],
+  "finished_at": "2026-12-29T21:03:36+00:00",
   "id": "34ad8512f4b5a0932410e99a7d765936",
   "issue_id": "5a267233-b126-4092-a82b-2cd2ed4884af",
   "language": "ara",
@@ -168,7 +180,7 @@
     }
   },
   "protected": false,
-  "quality_score": 91,
+  "quality_score": 99,
   "rejection_reason": "Audit the full candidate against the authoritative English and substantiate each finding",
   "review_attempts": 2,
   "review_model": "gpt-6-luna",
@@ -188,7 +200,7 @@
     "total_reserved_usd": 0.129304,
     "version": 1
   },
-  "status": "in_batch",
+  "status": "complete",
   "translation_attempts": 2,
   "translation_key": "021154e68bad210f90b82af6c2e683c06ab443860b61f717ad491da3fbfe2e55",
   "translation_model_actual": "gpt-6-luna"

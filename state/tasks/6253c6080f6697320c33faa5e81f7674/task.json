@@ -5,7 +5,6 @@
   "autonomous_recovery": false,
   "base_html_sha256": null,
   "base_metadata_sha256": null,
-  "batch": "8f6ddd12cb96486892534c64f8961ad5",
   "campaign": "auto-7b6003d0ed86329482c50ebb2647951fb6a770eaa0f8e522466c5afc2e0a1b2e",
   "created_at": "2026-12-04T12:24:35+00:00",
   "events": [
@@ -68,18 +67,39 @@
         },
         "total_tokens": 4719
       }
+    },
+    {
+      "model": "gpt-6-luna",
+      "stage": "review2",
+      "usage": {
+        "completion_tokens": 627,
+        "completion_tokens_details": {
+          "accepted_prediction_tokens": 0,
+          "audio_tokens": 0,
+          "reasoning_tokens": 512,
+          "rejected_prediction_tokens": 0
+        },
+        "prompt_tokens": 3414,
+        "prompt_tokens_details": {
+          "audio_tokens": 0,
+          "cache_write_tokens": 2311,
+          "cached_tokens": 1100
+        },
+        "total_tokens": 4041
+      }
     }
   ],
   "failure_kind": "structured_response",
   "findings": [
     {
-      "location": "HTML, paragraph 1",
-      "severity": "major",
-      "source_quote": "“Time to go!” Mom called up the stairs to the girls.",
-      "suggested_fix": "« Il est temps d’y aller ! » appela maman dans l’escalier.",
-      "translation_quote": "« Il est temps d’y aller ! » appela maman depuis le bas de l’escalier. Les filles, montez !"
+      "location": "HTML, paragraph 9",
+      "severity": "minor",
+      "source_quote": "they arrived at the folks’ place where they were planning to stay for the night",
+      "suggested_fix": "Un peu avant l’heure du souper, ils arrivèrent chez leurs hôtes, où ils prévoyaient de passer la nuit.",
+      "translation_quote": "ils arrivèrent chez les gens où ils prévoyaient de passer la nuit"
     }
   ],
+  "finished_at": "2026-12-29T21:03:45+00:00",
   "id": "6253c6080f6697320c33faa5e81f7674",
   "issue_id": "5b37aca8-4c81-5079-80f9-33af1c139beb",
   "language": "fra",
@@ -168,7 +188,7 @@
     }
   },
   "protected": false,
-  "quality_score": 93,
+  "quality_score": 98,
   "rejection_reason": "Audit the full candidate against the authoritative English and substantiate each finding",
   "review_attempts": 2,
   "review_model": "gpt-6-luna",
@@ -188,7 +208,7 @@
     "total_reserved_usd": 0.086833,
     "version": 1
   },
-  "status": "in_batch",
+  "status": "complete",
   "translation_attempts": 2,
   "translation_key": "985fbe25e3f7a40e65a565cf4589bca26943e4be5ebace1a9bc243969cac321f",
   "translation_model_actual": "gpt-6-luna"

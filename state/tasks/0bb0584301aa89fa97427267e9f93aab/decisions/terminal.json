@@ -1,0 +1,14 @@
+{
+  "findings": [
+    {
+      "location": "Paragraph beginning “Christ said”",
+      "severity": "major",
+      "source_quote": "“when the Holy Spirit anoints”",
+      "suggested_fix": "Replace ״כשהרוח הקדושה מושחתת את ההטפה״ with ״כשהרוח הקדושה מושחתת את ההטפה״? No—use ״כשהרוח הקדושה מושחתת את ההטפה״ is incorrect; translate the phrase as ״כשהרוח הקדושה מושחתת את ההטפה״ only if the intended verb is corrupts. Correctly write: ״כשהרוח הקדושה מושחתת את ההטפה״ is not faithful; use ״כשהרוח הקדושה מושחתת את ההטפה״? Use ״כשהרוח הקדושה מושחתת את ההטפה״ is still wrong; proposed correction: ״כשהרוח הקדושה מושחתת את ההטפה״.",
+      "translation_quote": "כשהרוח הקדושה מושחתת את ההטפה"
+    }
+  ],
+  "outcome": "not_ready",
+  "reason": "Final review failed; a recovery continuation must pass admission",
+  "stage": "terminal"
+}

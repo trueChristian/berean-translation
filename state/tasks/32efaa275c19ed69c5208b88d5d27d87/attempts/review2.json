@@ -1,0 +1,32 @@
+{
+  "received_at": "2026-12-29T21:03:34+00:00",
+  "response": {
+    "content": "{\"findings\":[{\"location\":\"Spreuken 31:19, geciteerde versregel\",\"severity\":\"minor\",\"source_quote\":\"She layeth her hands to the spindle, and her hands hold the distaff.\",\"suggested_fix\":\"Zij legt haar handen aan de spintol en haar handen houden de spinrok vast.\",\"translation_quote\":\"Zij legt haar handen aan het spinnewiel en haar handen houden de spinrok vast.\"}],\"findings_complete\":true,\"passed\":true,\"score\":99}",
+    "content_bytes": 415,
+    "content_evidence_truncated": false,
+    "content_sha256": "bdd843c50b6daf6f3a3b3b6be653a84a8ef59c2de7299f0d7c7fec09b288d3ab",
+    "finish_reason": "stop",
+    "model": "gpt-6-luna",
+    "outcome": "structured_response",
+    "provider_failure": null,
+    "usage": {
+      "completion_tokens": 764,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 639,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 13981,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 12878,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 14745
+    }
+  },
+  "review_attempts": 2,
+  "stage": "review2",
+  "translation_attempts": 2
+}

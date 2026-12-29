@@ -1,0 +1,45 @@
+{
+  "provenance": {
+    "model": "gpt-6-luna",
+    "request_id": "522de691-4b9c-4be9-be3b-45d646e0f8e0",
+    "response_id": "chatcmpl-F0YUrSpcYQ75oFtXi4IXgT8e0KMc6",
+    "usage": {
+      "completion_tokens": 901,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 665,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 8467,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 7364,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 9368
+    }
+  },
+  "received_at": "2026-12-29T21:03:33+00:00",
+  "result": {
+    "findings": [
+      {
+        "location": "Isaiah 44:3–4 quotation, third and fourth lines",
+        "severity": "major",
+        "source_quote": "I will pour My Spirit upon thy seed, / And My blessing upon thine offspring:",
+        "suggested_fix": "Jag ska hälla min Ande över hans avkomma,<br>och min välsignelse över hans efterkommande:",
+        "translation_quote": "Jag ska hälla min Ande över dina barn, / och min välsignelse över dina efterkommande:"
+      },
+      {
+        "location": "The Power of Godly Exercises, final bullet",
+        "severity": "major",
+        "source_quote": "She also started a weekly class with the mill girls of the city. These were young factory workers.",
+        "suggested_fix": "Hon startade också en veckoklass för stadens unga fabriksarbetare.",
+        "translation_quote": "Hon startade också en veckoklass för stadens flickor som arbetade i kvarnen. De var unga fabriksarbetare."
+      }
+    ],
+    "findings_complete": true,
+    "passed": false,
+    "score": 92
+  }
+}

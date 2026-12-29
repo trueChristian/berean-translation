@@ -1,0 +1,38 @@
+{
+  "provenance": {
+    "model": "gpt-6-luna",
+    "request_id": "094fc74a-d11b-4e80-8238-81097b5967ab",
+    "response_id": "chatcmpl-F0YUshyBBCmc9itkbzvzwYYj3FMTH",
+    "usage": {
+      "completion_tokens": 682,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 512,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 5252,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 4149,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 5934
+    }
+  },
+  "received_at": "2026-12-29T21:03:41+00:00",
+  "result": {
+    "findings": [
+      {
+        "location": "Image caption",
+        "severity": "minor",
+        "source_quote": "In clinical blind tests, reflexology has never proven to be effective.",
+        "suggested_fix": "रिफ्लेक्सोलॉजी का यह चार्ट जादूटोने के उन अनेक प्रकारों या पुरानी लोक-मान्यताओं का एक उदाहरण है, जो परमेश्वर के लोगों को धोखा देने के लिए मौजूद हैं। नैदानिक अंध-परीक्षणों में रिफ्लेक्सोलॉजी कभी प्रभावी सिद्ध नहीं हुई है।",
+        "translation_quote": "नियंत्रित, अंध परीक्षणों में रिफ्लेक्सोलॉजी कभी प्रभावी सिद्ध नहीं हुई है।"
+      }
+    ],
+    "findings_complete": true,
+    "passed": true,
+    "score": 98
+  }
+}

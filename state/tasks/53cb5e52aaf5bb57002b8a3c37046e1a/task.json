@@ -5,7 +5,6 @@
   "autonomous_recovery": false,
   "base_html_sha256": null,
   "base_metadata_sha256": null,
-  "batch": "8f6ddd12cb96486892534c64f8961ad5",
   "campaign": "auto-7b6003d0ed86329482c50ebb2647951fb6a770eaa0f8e522466c5afc2e0a1b2e",
   "created_at": "2026-12-04T12:24:36+00:00",
   "events": [
@@ -68,25 +67,89 @@
         },
         "total_tokens": 15229
       }
-    }
-  ],
-  "failure_kind": "structured_response",
-  "findings": [
-    {
-      "location": "Seção “O solo vivo chamado graça”, parágrafo sobre a pergunta de Jesus",
-      "severity": "major",
-      "source_quote": "“What thank have ye?” ... translated “thank” in the above verses.",
-      "suggested_fix": "Substitua “Que recompensa tendes?” por “Que agradecimento tendes?” e, na frase seguinte, substitua “recompensa” por “agradecimento”, preservando a ligação com a explicação sobre charis (graça).",
-      "translation_quote": "“Que recompensa tendes?” ... traduzida como “recompensa” nos versículos acima."
     },
     {
-      "location": "Citação de 2 Timóteo 2:19",
-      "severity": "major",
-      "source_quote": "“Let every one that nameth the name of Christ depart from iniquity.”",
-      "suggested_fix": "Altere “nome do Senhor” para “nome de Cristo” para conservar a referência impressa na citação.",
-      "translation_quote": "“Afaste-se da injustiça todo aquele que professa o nome do Senhor.”"
+      "model": "gpt-6-luna",
+      "stage": "review2",
+      "usage": {
+        "completion_tokens": 771,
+        "completion_tokens_details": {
+          "accepted_prediction_tokens": 0,
+          "audio_tokens": 0,
+          "reasoning_tokens": 0,
+          "rejected_prediction_tokens": 0
+        },
+        "prompt_tokens": 10457,
+        "prompt_tokens_details": {
+          "audio_tokens": 0,
+          "cache_write_tokens": 9354,
+          "cached_tokens": 1100
+        },
+        "total_tokens": 11228
+      }
     }
   ],
+  "failure": "Final review failed; a recovery continuation must pass admission",
+  "failure_kind": "quality_rejection",
+  "findings": [
+    {
+      "location": "p: Digging Deep, opening paragraph",
+      "severity": "major",
+      "source_quote": "“The Bible refers to this step as true repentance.”",
+      "suggested_fix": "Replace “A Bíblia se refere a essa etapa como verdadeiro arrependimento.” with “A Bíblia se refere a essa etapa como verdadeiro discipulado.”",
+      "translation_quote": "“A Bíblia se refere a essa etapa como verdadeiro arrependimento.”"
+    },
+    {
+      "location": "p: Digging Deep, definition of repentance",
+      "severity": "major",
+      "source_quote": "“The word repentance means a full turning from sin.”",
+      "suggested_fix": "Replace “significa afastar-se completamente do pecado” with “significa uma completa conversão, afastando-se do pecado.”",
+      "translation_quote": "“A palavra arrependimento significa afastar-se completamente do pecado.”"
+    },
+    {
+      "location": "p: Testing the Church’s PH, final sentence",
+      "severity": "major",
+      "source_quote": "“all members of the body need to check their PH reading with the full spectrum of God’s Word.”",
+      "suggested_fix": "Replace “verificar o pH com base em todo o espectro da Palavra de Deus” with “verificar a leitura do pH à luz de todo o espectro da Palavra de Deus.”",
+      "translation_quote": "“todos os membros do corpo precisam verificar o pH com base em todo o espectro da Palavra de Deus.”"
+    },
+    {
+      "location": "p: Testing NPK and Trace Minerals in the Church, first paragraph",
+      "severity": "major",
+      "source_quote": "“faith, hope, and charity”",
+      "suggested_fix": "Preserve “caridade” for the quoted term in the verse, e.g. “permanecem a fé, a esperança e a caridade”; use “amor” in the surrounding prose as appropriate.",
+      "translation_quote": "“permanecem a fé, a esperança e o amor”"
+    },
+    {
+      "location": "p: Testing NPK and Trace Minerals in the Church, paragraph about other books",
+      "severity": "major",
+      "source_quote": "“Today ‘Christian’ bookstores and radio stations are filled with every wind of doctrine available.”",
+      "suggested_fix": "Replace “estão repletas de todo tipo de doutrina” with “estão repletas de toda sorte de doutrinas.”",
+      "translation_quote": "“as livrarias e estações de rádio ‘cristãs’ estão repletas de todo tipo de doutrina.”"
+    },
+    {
+      "location": "p: The Living Soil Called Grace, paragraph about Luke",
+      "severity": "major",
+      "source_quote": "“Three times the Lord asks the question, ‘What thank have ye?’”",
+      "suggested_fix": "Use a Portuguese rendering that preserves the question about what thanks/recompense they have, for example: “Que agradecimento tendes?”",
+      "translation_quote": "“Por três vezes, o Senhor faz a pergunta: ‘Que agradecimento tendes?’”"
+    },
+    {
+      "location": "p: The Living Soil Called Grace, same paragraph",
+      "severity": "major",
+      "source_quote": "“Below is a definition from the Strong’s Concordance defining the Greek word charis, translated ‘thank’ in the above verses.”",
+      "suggested_fix": "Replace “traduzida como ‘agradecimento’ nos versículos acima” with “traduzida como ‘agradecimento’ nas passagens acima.”",
+      "translation_quote": "“traduzida como ‘agradecimento’ nos versículos acima.”"
+    },
+    {
+      "location": "title",
+      "severity": "minor",
+      "source_quote": "“The Vibrant, Organic Church”",
+      "suggested_fix": "Use “A Igreja Orgânica Vibrante” to preserve the source title’s emphasis and avoid the potentially different sense of “e”.",
+      "translation_quote": "“A igreja orgânica e vibrante”"
+    }
+  ],
+  "finished_at": "2026-12-29T21:03:42+00:00",
   "id": "53cb5e52aaf5bb57002b8a3c37046e1a",
   "issue_id": "5f14401b-358f-4995-8dfe-a5c590c7cf33",
   "language": "por",
@@ -175,7 +238,7 @@
     }
   },
   "protected": false,
-  "quality_score": 92,
+  "quality_score": 87,
   "rejection_reason": "Audit the full candidate against the authoritative English and substantiate each finding",
   "review_attempts": 2,
   "review_model": "gpt-6-luna",
@@ -195,7 +258,7 @@
     "total_reserved_usd": 0.091465,
     "version": 1
   },
-  "status": "in_batch",
+  "status": "not_ready",
   "translation_attempts": 2,
   "translation_key": "e1342296e877cd583da92cba2cd1a933be7785b834aeb91b5bc8e846a104f830",
   "translation_model_actual": "gpt-6-luna"

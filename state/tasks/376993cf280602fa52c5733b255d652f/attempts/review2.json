@@ -1,0 +1,32 @@
+{
+  "received_at": "2026-12-29T21:03:36+00:00",
+  "response": {
+    "content": "{\"findings\":[{\"location\":\"본문, “유혹” 절의 1 Corinthians 6:19–20 인용\",\"severity\":\"minor\",\"source_quote\":\"“glorify God in your body, and in your spirit, which are God's”\",\"suggested_fix\":\"인용 끝에 “너희 몸과 영은 하나님의 것이니”에 해당하는 내용을 덧붙여, 몸과 영이 하나님께 속한다는 뜻도 살려 주세요.\",\"translation_quote\":\"“너희 몸과 영으로 하나님께 영광을 돌리라.”\"}],\"findings_complete\":true,\"passed\":true,\"score\":97}",
+    "content_bytes": 512,
+    "content_evidence_truncated": false,
+    "content_sha256": "15de2c88dd7ba0a2226316b5fc82e0e42be7cf8a84f2704c2ce484d60f768216",
+    "finish_reason": "stop",
+    "model": "gpt-6-luna",
+    "outcome": "structured_response",
+    "provider_failure": null,
+    "usage": {
+      "completion_tokens": 1238,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 1081,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 11391,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 10288,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 12629
+    }
+  },
+  "review_attempts": 2,
+  "stage": "review2",
+  "translation_attempts": 2
+}

@@ -1,0 +1,32 @@
+{
+  "received_at": "2026-12-29T21:03:32+00:00",
+  "response": {
+    "content": "{\"findings\":[{\"location\":\"The Poor Wise Man, final sentence\",\"severity\":\"minor\",\"source_quote\":\"“when he was lost at sea for fourteen days”\",\"suggested_fix\":\"Replace «var fortapt til sjøs i fjorten dager» with «var borte på havet i fjorten dager» to convey being lost at sea without the unintended spiritual sense of «fortapt».\",\"translation_quote\":\"«da han var fortapt til sjøs i fjorten dager»\"}],\"findings_complete\":true,\"passed\":true,\"score\":98}",
+    "content_bytes": 464,
+    "content_evidence_truncated": false,
+    "content_sha256": "026ba01184fd3d47e45eb5751d225e7076f4e9be53aa99d01733cff7a50e7788",
+    "finish_reason": "stop",
+    "model": "gpt-6-luna",
+    "outcome": "structured_response",
+    "provider_failure": null,
+    "usage": {
+      "completion_tokens": 680,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 547,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 4451,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 3348,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 5131
+    }
+  },
+  "review_attempts": 2,
+  "stage": "review2",
+  "translation_attempts": 2
+}

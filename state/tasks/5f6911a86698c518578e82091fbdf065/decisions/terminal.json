@@ -1,0 +1,21 @@
+{
+  "findings": [
+    {
+      "location": "Абзац 3",
+      "severity": "minor",
+      "source_quote": "turned into colony farms",
+      "suggested_fix": "Заменить «колониальные фермы» на «фермы при колониях» или «фермы колоний».",
+      "translation_quote": "превращены в колониальные фермы"
+    },
+    {
+      "location": "Абзац о крещении в воскресенье",
+      "severity": "minor",
+      "source_quote": "the sweet presence of God",
+      "suggested_fix": "Заменить «сладостное присутствие Бога» на более естественное «благодатное присутствие Бога».",
+      "translation_quote": "сладостное присутствие Бога"
+    }
+  ],
+  "outcome": "complete",
+  "reason": null,
+  "stage": "terminal"
+}

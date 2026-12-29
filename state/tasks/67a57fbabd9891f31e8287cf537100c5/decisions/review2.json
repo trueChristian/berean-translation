@@ -1,0 +1,14 @@
+{
+  "findings": [
+    {
+      "location": "HTML, reply to S. S., paragraph beginning “Jy is beslis ’n ambisieuse dame”",
+      "severity": "minor",
+      "source_quote": "You—and we—have to decide what God’s will is for ambitious young ladies.",
+      "suggested_fix": "Vervang “Jy—and ons—moet besluit” met “Jy—en ons—moet besluit”.",
+      "translation_quote": "Jy—and ons—moet besluit wat God se wil vir ambisieuse jong dames is."
+    }
+  ],
+  "outcome": "quality_pass",
+  "reason": null,
+  "stage": "review2"
+}

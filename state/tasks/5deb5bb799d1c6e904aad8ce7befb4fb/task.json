@@ -5,7 +5,6 @@
   "autonomous_recovery": false,
   "base_html_sha256": null,
   "base_metadata_sha256": null,
-  "batch": "8f6ddd12cb96486892534c64f8961ad5",
   "campaign": "auto-7b6003d0ed86329482c50ebb2647951fb6a770eaa0f8e522466c5afc2e0a1b2e",
   "created_at": "2026-12-04T12:24:35+00:00",
   "events": [
@@ -68,25 +67,39 @@
         },
         "total_tokens": 4912
       }
+    },
+    {
+      "model": "gpt-6-luna",
+      "stage": "review2",
+      "usage": {
+        "completion_tokens": 470,
+        "completion_tokens_details": {
+          "accepted_prediction_tokens": 0,
+          "audio_tokens": 0,
+          "reasoning_tokens": 377,
+          "rejected_prediction_tokens": 0
+        },
+        "prompt_tokens": 3415,
+        "prompt_tokens_details": {
+          "audio_tokens": 0,
+          "cache_write_tokens": 2312,
+          "cached_tokens": 1100
+        },
+        "total_tokens": 3885
+      }
     }
   ],
   "failure_kind": "structured_response",
   "findings": [
     {
-      "location": "HTML paragraph 4, Dr. Waldron quotation",
-      "severity": "major",
-      "source_quote": "“We are fearfully and wonderfully made,” writes Dr. Waldron",
-      "suggested_fix": "״נבראנו באופן מעורר יראה ומופלא״, כותב ד״ר ולדרון",
-      "translation_quote": "״נוצרנו ביראה ובהפליאוּת״, כותב ד״ר ולדרון"
-    },
-    {
-      "location": "HTML poem, lines 2–4",
+      "location": "HTML, poem, line 3",
       "severity": "minor",
-      "source_quote": "“And our hearts, though stout and brave, / Still, like muffled drums, are beating / Funeral marches to the grave.”",
-      "suggested_fix": "ולבבותינו, איתנים ואמיצים ככל שיהיו, / עדיין, כתופים עמומים, פועמים / במצעדי אבל בדרכם אל הקבר.",
-      "translation_quote": "ולבנו, איתן ואמיץ ככל שיהיה, / עדיין פועם, כתוף עמום, / במקצב מסע הלוויה אל הקבר."
+      "source_quote": "Still, like muffled drums, are beating",
+      "suggested_fix": "עדיין, כמו תופים עמומים, פועמים",
+      "translation_quote": "עדיין, ככתופים עמומים, פועמים"
     }
   ],
+  "finished_at": "2026-12-29T21:03:43+00:00",
   "id": "5deb5bb799d1c6e904aad8ce7befb4fb",
   "issue_id": "5b37aca8-4c81-5079-80f9-33af1c139beb",
   "language": "heb",
@@ -175,7 +188,7 @@
     }
   },
   "protected": false,
-  "quality_score": 92,
+  "quality_score": 98,
   "rejection_reason": "Audit the full candidate against the authoritative English and substantiate each finding",
   "review_attempts": 2,
   "review_model": "gpt-6-luna",
@@ -195,7 +208,7 @@
     "total_reserved_usd": 0.086868,
     "version": 1
   },
-  "status": "in_batch",
+  "status": "complete",
   "translation_attempts": 2,
   "translation_key": "07f58393d3846e7265632eb4c2a0fa8dfc60a8ff3afe853347bd95ef8039c115",
   "translation_model_actual": "gpt-6-luna"

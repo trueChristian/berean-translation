@@ -5,7 +5,6 @@
   "autonomous_recovery": false,
   "base_html_sha256": null,
   "base_metadata_sha256": null,
-  "batch": "8f6ddd12cb96486892534c64f8961ad5",
   "campaign": "auto-7b6003d0ed86329482c50ebb2647951fb6a770eaa0f8e522466c5afc2e0a1b2e",
   "created_at": "2026-12-04T12:24:36+00:00",
   "events": [
@@ -68,32 +67,46 @@
         },
         "total_tokens": 15929
       }
+    },
+    {
+      "model": "gpt-6-luna",
+      "stage": "review2",
+      "usage": {
+        "completion_tokens": 1096,
+        "completion_tokens_details": {
+          "accepted_prediction_tokens": 0,
+          "audio_tokens": 0,
+          "reasoning_tokens": 827,
+          "rejected_prediction_tokens": 0
+        },
+        "prompt_tokens": 10524,
+        "prompt_tokens_details": {
+          "audio_tokens": 0,
+          "cache_write_tokens": 9421,
+          "cached_tokens": 1100
+        },
+        "total_tokens": 11620
+      }
     }
   ],
   "failure_kind": "structured_response",
   "findings": [
     {
-      "location": "Opening interview, first answer about the orphanage’s funding",
-      "severity": "major",
-      "source_quote": "“We have no committees, no collectors, no voting, and no endowment.”",
-      "suggested_fix": "Replace “geen skenkingseinde nie” with “geen skenkingsfonds nie” (or another established Afrikaans equivalent for “endowment”).",
-      "translation_quote": "“Ons het geen komitees, geen fondsinsamelaars, geen stemmery en geen skenkingseinde nie.”"
+      "location": "Paragraph beginning “O, hoe goed…”",
+      "severity": "minor",
+      "source_quote": "“Oh, how good, kind, gracious and condescending is the One with whom we have to do!”",
+      "suggested_fix": "Replace “neerbuigend” with wording that conveys graciously stooping to us, such as “hoe goed, vriendelik, genadig en vol deernis met ons is Hy”.",
+      "translation_quote": "“O, hoe goed, vriendelik, genadig en neerbuigend is Hy met wie ons te doen het!”"
     },
     {
-      "location": "Sidebar, “Die geheim van George Mueller se geestelike lewe,” three list items",
-      "severity": "major",
-      "source_quote": "“Died to George Mueller: to his tastes, to his opinions, to his preferences and to his will: / Died to the world—its approval or censure: / Died to the approval or blame, even of my brethren and friends:”",
-      "suggested_fix": "Render the repeated “died to” idea as dying to self and to worldly or human approval, not dying for them. For example: “Hy het vir George Mueller gesterf: vir sy smaak, sy menings, sy voorkeure en sy wil:” → “Hy het vir George Mueller gesterf: hy het sy eie smaak, menings, voorkeure en wil afgesterf;” and likewise use “hy het vir die wêreld afgesterf” and “hy het afgesterf aan die behoefte aan goedkeuring of die vrees vir blaam, selfs van my broeders en vriende.”",
-      "translation_quote": "“Hy het vir George Mueller gesterf: vir sy smaak, sy menings, sy voorkeure en sy wil: / Hy het vir die wêreld gesterf—vir die goedkeuring of veroordeling daarvan: / Hy het gesterf vir die goedkeuring of blaam, selfs van my broeders en vriende:”"
-    },
-    {
-      "location": "Final sidebar, concluding quotation",
-      "severity": "major",
-      "source_quote": "“Since then, I have studied only to show myself approved unto God.”",
-      "suggested_fix": "Replace “as beproefde” with wording that means “approved by God,” for example “om myself net aan God welbehaaglik te betoon.”",
-      "translation_quote": "“Sedertdien het ek net daarna gestreef om myself aan God as beproefde voor te stel.”"
+      "location": "Final sidebar, third list item",
+      "severity": "minor",
+      "source_quote": "“Died to the approval or blame, even of my brethren and friends:”",
+      "suggested_fix": "Translate the direct contrast as “Afgestorwe aan die goedkeuring of blaam, selfs van my broeders en vriende:” rather than adding a need for approval and a fear of blame.",
+      "translation_quote": "“Hy het die behoefte aan goedkeuring en die vrees vir blaam afgesterf, selfs wat my broeders en vriende betref:”"
     }
   ],
+  "finished_at": "2026-12-29T21:03:38+00:00",
   "id": "3d68441b487db92ecd58fd0f390a6776",
   "issue_id": "5f14401b-358f-4995-8dfe-a5c590c7cf33",
   "language": "afr",
@@ -182,7 +195,7 @@
     }
   },
   "protected": false,
-  "quality_score": 88,
+  "quality_score": 97,
   "rejection_reason": "Audit the full candidate against the authoritative English and substantiate each finding",
   "review_attempts": 2,
   "review_model": "gpt-6-luna",
@@ -202,7 +215,7 @@
     "total_reserved_usd": 0.090883,
     "version": 1
   },
-  "status": "in_batch",
+  "status": "complete",
   "translation_attempts": 2,
   "translation_key": "c257eceb5cdcf9fedbd752f178442a584c847f2a0f5c9aa5adaf55a106f8592b",
   "translation_model_actual": "gpt-6-luna"

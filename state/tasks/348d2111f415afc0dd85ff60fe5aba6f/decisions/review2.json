@@ -1,0 +1,14 @@
+{
+  "findings": [
+    {
+      "location": "HTML, poem beginning “Call them into thy wondrous light”",
+      "severity": "minor",
+      "source_quote": "“Make up thy jewels, Lord, and show”",
+      "suggested_fix": "«Samle dine juveler, Herre, og vis»",
+      "translation_quote": "«gjør dine juveler fullendt, Herre, og vis»"
+    }
+  ],
+  "outcome": "quality_pass",
+  "reason": null,
+  "stage": "review2"
+}

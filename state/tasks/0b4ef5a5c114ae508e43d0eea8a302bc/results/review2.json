@@ -1,0 +1,45 @@
+{
+  "provenance": {
+    "model": "gpt-6-luna",
+    "request_id": "ece76dca-7c26-4075-96b0-6f23680b7a1d",
+    "response_id": "chatcmpl-F0YVrqMLupMD6GmOFmKJyVxN5T3dI",
+    "usage": {
+      "completion_tokens": 824,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 644,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 6923,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 5820,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 7747
+    }
+  },
+  "received_at": "2026-12-29T21:03:24+00:00",
+  "result": {
+    "findings": [
+      {
+        "location": "Paragraf 2",
+        "severity": "minor",
+        "source_quote": "“Being able to preach in nearly any church, and to a captive audience”",
+        "suggested_fix": "“Berkhotbah di hampir semua gereja, di hadapan jemaat yang menjadi pendengar”",
+        "translation_quote": "“Saya tidak pernah menyangka akan dapat berkhotbah di hampir semua gereja, di hadapan jemaat yang sudah berkumpul.”"
+      },
+      {
+        "location": "Paragraf 5",
+        "severity": "minor",
+        "source_quote": "“It was revolutionary.”",
+        "suggested_fix": "“Pengalaman itu revolusioner.”",
+        "translation_quote": "“Pengalaman itu sungguh mengubah segalanya.”"
+      }
+    ],
+    "findings_complete": true,
+    "passed": true,
+    "score": 98
+  }
+}

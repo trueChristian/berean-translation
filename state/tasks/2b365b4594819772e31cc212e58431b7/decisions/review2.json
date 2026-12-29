@@ -1,0 +1,14 @@
+{
+  "findings": [
+    {
+      "location": "HTML, paragrafo con la citazione di Marco 8:34",
+      "severity": "minor",
+      "source_quote": "And [Jesus] when he had called the people unto him[self]",
+      "suggested_fix": "<em>[Gesù], chiamato a sé la folla con i suoi discepoli, disse loro: «Se qualcuno vuol venire dietro a me, <strong>rinneghi sé stesso</strong>, <strong>prenda la sua croce e mi segua</strong>» –Marco 8:34.</em>",
+      "translation_quote": "[Gesù], chiamata a sé la folla con i suoi discepoli"
+    }
+  ],
+  "outcome": "quality_pass",
+  "reason": null,
+  "stage": "review2"
+}

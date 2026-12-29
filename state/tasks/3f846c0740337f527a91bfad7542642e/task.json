@@ -5,7 +5,6 @@
   "autonomous_recovery": false,
   "base_html_sha256": null,
   "base_metadata_sha256": null,
-  "batch": "8f6ddd12cb96486892534c64f8961ad5",
   "campaign": "auto-7b6003d0ed86329482c50ebb2647951fb6a770eaa0f8e522466c5afc2e0a1b2e",
   "created_at": "2026-12-04T12:24:36+00:00",
   "events": [
@@ -68,32 +67,39 @@
         },
         "total_tokens": 10016
       }
+    },
+    {
+      "model": "gpt-6-luna",
+      "stage": "review2",
+      "usage": {
+        "completion_tokens": 851,
+        "completion_tokens_details": {
+          "accepted_prediction_tokens": 0,
+          "audio_tokens": 0,
+          "reasoning_tokens": 720,
+          "rejected_prediction_tokens": 0
+        },
+        "prompt_tokens": 6730,
+        "prompt_tokens_details": {
+          "audio_tokens": 0,
+          "cache_write_tokens": 5627,
+          "cached_tokens": 1100
+        },
+        "total_tokens": 7581
+      }
     }
   ],
   "failure_kind": "structured_response",
   "findings": [
     {
-      "location": "Paragraph 10",
-      "severity": "major",
-      "source_quote": "“Because the natural man would much rather lead an unbridled life”",
-      "suggested_fix": "Replace “mtu wa kawaida” with “mwanadamu wa asili” to preserve the theological sense of “natural man.”",
-      "translation_quote": "“Kwa maana mtu wa kawaida angependelea zaidi kuishi maisha yasiyo na vizuizi”"
-    },
-    {
-      "location": "Paragraph 12",
-      "severity": "major",
-      "source_quote": "“nor put on the contempt for self-glory and the reproach of the cross”",
-      "suggested_fix": "Render “contempt for self-glory” as disdain for self-glorification, for example: “kudharau kujitafutia utukufu na kuvumilia shutuma za msalaba.”",
-      "translation_quote": "“wala kuvaa kudharauliwa kwa kujitafutia utukufu na aibu ya msalaba”"
-    },
-    {
-      "location": "Paragraph 13",
-      "severity": "major",
-      "source_quote": "“It would be unworthy of us to expect anything more than to receive the honor of being made in his image!”",
-      "suggested_fix": "Use wording that says it would be unworthy to expect more than this honor, for example: “Lingekuwa jambo lisilotustahili kutarajia jambo lolote zaidi ya kupokea heshima ya kuumbwa kwa mfano wake!”",
-      "translation_quote": "“Haitupasi kustahili kitu chochote zaidi ya kupokea heshima ya kuumbwa kwa mfano wake!”"
+      "location": "Paragraph beginning “In short, all the saints…”",
+      "severity": "minor",
+      "source_quote": "“they gave thanks for their injuries”",
+      "suggested_fix": "Replace “walishukuru kwa majeraha waliyopata” with “walishukuru kwa madhara waliyopata” to convey injuries as harms or wrongs suffered, not specifically physical wounds.",
+      "translation_quote": "“walishukuru kwa majeraha waliyopata”"
     }
   ],
+  "finished_at": "2026-12-29T21:03:38+00:00",
   "id": "3f846c0740337f527a91bfad7542642e",
   "issue_id": "5ba8507d-53a4-5863-9900-c3f62898ad44",
   "language": "swa",
@@ -182,7 +188,7 @@
     }
   },
   "protected": false,
-  "quality_score": 91,
+  "quality_score": 98,
   "rejection_reason": "Audit the full candidate against the authoritative English and substantiate each finding",
   "review_attempts": 2,
   "review_model": "gpt-6-luna",
@@ -202,7 +208,7 @@
     "total_reserved_usd": 0.088784,
     "version": 1
   },
-  "status": "in_batch",
+  "status": "complete",
   "translation_attempts": 2,
   "translation_key": "8c6f43e949e1f0f55559b85aaf46cc1f4af646e19fca889a9944eb1b377ecb81",
   "translation_model_actual": "gpt-6-luna"

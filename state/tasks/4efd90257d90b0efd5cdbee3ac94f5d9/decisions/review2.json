@@ -1,0 +1,28 @@
+{
+  "findings": [
+    {
+      "location": "Предисловие, цитата",
+      "severity": "minor",
+      "source_quote": "for all struggling, weary souls, of whatever creed or name",
+      "suggested_fix": "…ко всем борющимся и утомленным душам, какого бы вероисповедания они ни были и как бы ни назывались",
+      "translation_quote": "ко всем борющимся и утомленным душам, какой бы веры или имени они ни были"
+    },
+    {
+      "location": "Глава «Как войти», цитата",
+      "severity": "minor",
+      "source_quote": "First, entire abandonment",
+      "suggested_fix": "Во-первых, полная самоотдача",
+      "translation_quote": "Во-первых, полное отречение от всего"
+    },
+    {
+      "location": "Глава о сомнениях, цитата",
+      "severity": "minor",
+      "source_quote": "which require the tenderest sympathy and the utmost consideration",
+      "suggested_fix": "требующих самого нежного сочувствия и величайшего внимания",
+      "translation_quote": "требующих самого нежного сочувствия и величайшего снисхождения"
+    }
+  ],
+  "outcome": "quality_pass",
+  "reason": null,
+  "stage": "review2"
+}

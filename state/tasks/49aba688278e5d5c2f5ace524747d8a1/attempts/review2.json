@@ -1,0 +1,32 @@
+{
+  "received_at": "2026-12-29T21:03:40+00:00",
+  "response": {
+    "content": "{\"findings\":[{\"location\":\"Alt text, first image\",\"severity\":\"minor\",\"source_quote\":\"Nathanael seated for a portrait.\",\"suggested_fix\":\"Nathanael akiwa ameketi kwa ajili ya picha ya mpiga picha.\",\"translation_quote\":\"Nathanael akiwa ameketi kwa ajili ya picha ya ukumbusho.\"},{\"location\":\"Paragraph beginning “Next week it will be one year…”\",\"severity\":\"minor\",\"source_quote\":\"Although his right arm and hand are not functioning well\",\"suggested_fix\":\"Ingawa mkono wake wa kulia na sehemu ya mkono inayotumika kushika vitu havifanyi kazi vizuri\",\"translation_quote\":\"Ingawa mkono wake wa kulia na kiganja havifanyi kazi vizuri\"}],\"findings_complete\":true,\"passed\":true,\"score\":97}",
+    "content_bytes": 686,
+    "content_evidence_truncated": false,
+    "content_sha256": "a7f424e488152e566bf19ec1345c9c3f28e9936a4f19c970458054963b728af8",
+    "finish_reason": "stop",
+    "model": "gpt-6-luna",
+    "outcome": "structured_response",
+    "provider_failure": null,
+    "usage": {
+      "completion_tokens": 920,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 732,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 6744,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 5641,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 7664
+    }
+  },
+  "review_attempts": 2,
+  "stage": "review2",
+  "translation_attempts": 2
+}

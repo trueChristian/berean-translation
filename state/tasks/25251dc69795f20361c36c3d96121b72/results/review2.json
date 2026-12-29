@@ -1,0 +1,38 @@
+{
+  "provenance": {
+    "model": "gpt-6-luna",
+    "request_id": "7a0c9532-3ce8-47ec-be2d-0045deba0b30",
+    "response_id": "chatcmpl-F0YVH7i3X4S5RGgsJ4CAN4CQTIkwe",
+    "usage": {
+      "completion_tokens": 607,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 512,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 4236,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 3133,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 4843
+    }
+  },
+  "received_at": "2026-12-29T21:03:30+00:00",
+  "result": {
+    "findings": [
+      {
+        "location": "HTML, paragraph 3",
+        "severity": "minor",
+        "source_quote": "He constantly experienced Psalm 45:2",
+        "suggested_fix": "Daima alitimiza maneno ya Zaburi 45:2:",
+        "translation_quote": "Alipitia daima maneno ya Zaburi 45:2"
+      }
+    ],
+    "findings_complete": true,
+    "passed": true,
+    "score": 98
+  }
+}

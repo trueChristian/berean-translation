@@ -1,0 +1,14 @@
+{
+  "findings": [
+    {
+      "location": "Figure caption, credit labels",
+      "severity": "major",
+      "source_quote": "“Words: Fanny J. Crosby, 1873 / Lyrics: Phoebe P. Knapp, 1873”",
+      "suggested_fix": "Keep the credit labels faithful to the printed source: change “Musik:” to “Sångtext:” (or another accurate Swedish rendering of “Lyrics:”).",
+      "translation_quote": "“Text: Fanny J. Crosby, 1873 / Musik: Phoebe P. Knapp, 1873”"
+    }
+  ],
+  "outcome": "quality_rejection",
+  "reason": null,
+  "stage": "review2"
+}

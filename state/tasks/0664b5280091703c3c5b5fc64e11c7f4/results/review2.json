@@ -1,0 +1,38 @@
+{
+  "provenance": {
+    "model": "gpt-6-luna",
+    "request_id": "d751c606-3f82-4433-939a-2b8fb79aa74e",
+    "response_id": "chatcmpl-F0YUytvG8zlhZnpRoPNwsaHC8Eu2u",
+    "usage": {
+      "completion_tokens": 888,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 756,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 8519,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 7416,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 9407
+    }
+  },
+  "received_at": "2026-12-29T21:03:23+00:00",
+  "result": {
+    "findings": [
+      {
+        "location": "Siste avsnitt, sitat fra Lukas 11:27–28",
+        "severity": "major",
+        "source_quote": "“Yea rather, blessed are they that hear the word of God, and keep it.”",
+        "suggested_fix": "«Ja, salige er de som hører Guds ord og tar vare på det.»",
+        "translation_quote": "«Nei, salige er de som hører Guds ord og tar vare på det.»"
+      }
+    ],
+    "findings_complete": true,
+    "passed": false,
+    "score": 94
+  }
+}

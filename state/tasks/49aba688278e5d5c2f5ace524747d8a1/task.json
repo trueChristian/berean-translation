@@ -5,7 +5,6 @@
   "autonomous_recovery": false,
   "base_html_sha256": null,
   "base_metadata_sha256": null,
-  "batch": "8f6ddd12cb96486892534c64f8961ad5",
   "campaign": "auto-7b6003d0ed86329482c50ebb2647951fb6a770eaa0f8e522466c5afc2e0a1b2e",
   "created_at": "2026-12-04T12:24:36+00:00",
   "events": [
@@ -68,25 +67,46 @@
         },
         "total_tokens": 9884
       }
+    },
+    {
+      "model": "gpt-6-luna",
+      "stage": "review2",
+      "usage": {
+        "completion_tokens": 920,
+        "completion_tokens_details": {
+          "accepted_prediction_tokens": 0,
+          "audio_tokens": 0,
+          "reasoning_tokens": 732,
+          "rejected_prediction_tokens": 0
+        },
+        "prompt_tokens": 6744,
+        "prompt_tokens_details": {
+          "audio_tokens": 0,
+          "cache_write_tokens": 5641,
+          "cached_tokens": 1100
+        },
+        "total_tokens": 7664
+      }
     }
   ],
   "failure_kind": "structured_response",
   "findings": [
     {
-      "location": "Paragraph 4, collision description",
-      "severity": "major",
-      "source_quote": "She spun around and hit us again",
-      "suggested_fix": "Alizunguka na kutugonga tena",
-      "translation_quote": "Gari lake lilizunguka na kutugonga tena"
+      "location": "Alt text, first image",
+      "severity": "minor",
+      "source_quote": "Nathanael seated for a portrait.",
+      "suggested_fix": "Nathanael akiwa ameketi kwa ajili ya picha ya mpiga picha.",
+      "translation_quote": "Nathanael akiwa ameketi kwa ajili ya picha ya ukumbusho."
     },
     {
-      "location": "Paragraph 11, financial help",
-      "severity": "major",
-      "source_quote": "We are very suspicious that God himself contributed.",
-      "suggested_fix": "Tunashuku sana kwamba Mungu mwenyewe alichangia.",
-      "translation_quote": "Tuna mashaka makubwa kwamba Mungu mwenyewe alichangia."
+      "location": "Paragraph beginning “Next week it will be one year…”",
+      "severity": "minor",
+      "source_quote": "Although his right arm and hand are not functioning well",
+      "suggested_fix": "Ingawa mkono wake wa kulia na sehemu ya mkono inayotumika kushika vitu havifanyi kazi vizuri",
+      "translation_quote": "Ingawa mkono wake wa kulia na kiganja havifanyi kazi vizuri"
     }
   ],
+  "finished_at": "2026-12-29T21:03:40+00:00",
   "id": "49aba688278e5d5c2f5ace524747d8a1",
   "issue_id": "5f14401b-358f-4995-8dfe-a5c590c7cf33",
   "language": "swa",
@@ -175,7 +195,7 @@
     }
   },
   "protected": false,
-  "quality_score": 91,
+  "quality_score": 97,
   "rejection_reason": "Audit the full candidate against the authoritative English and substantiate each finding",
   "review_attempts": 2,
   "review_model": "gpt-6-luna",
@@ -195,7 +215,7 @@
     "total_reserved_usd": 0.088669,
     "version": 1
   },
-  "status": "in_batch",
+  "status": "complete",
   "translation_attempts": 2,
   "translation_key": "1d24a8e982b7373c186a2a8cd0ccd23280adffed1eaee64ff6ae2b714a6c0823",
   "translation_model_actual": "gpt-6-luna"

@@ -1,0 +1,52 @@
+{
+  "provenance": {
+    "model": "gpt-6-luna",
+    "request_id": "a51c82c7-e3ad-49d1-8702-3de6021f0c91",
+    "response_id": "chatcmpl-F0YUvMvlMLN3W2gxEbqmar2yPrx8E",
+    "usage": {
+      "completion_tokens": 807,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 575,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 5253,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 4150,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 6060
+    }
+  },
+  "received_at": "2026-12-29T21:03:43+00:00",
+  "result": {
+    "findings": [
+      {
+        "location": "Paragraph 10",
+        "severity": "minor",
+        "source_quote": "The people rejoiced and patted one another’s backs.",
+        "suggested_fix": "Watu walishangilia na kupigana-piga migongoni kwa furaha.",
+        "translation_quote": "Watu walishangilia na kupigana mabega kwa furaha."
+      },
+      {
+        "location": "Paragraph 11",
+        "severity": "minor",
+        "source_quote": "“Whew, that was close!”",
+        "suggested_fix": "“Lo, tumenusurika chupuchupu!”",
+        "translation_quote": "“Lo, tulikuwa karibu sana!”"
+      },
+      {
+        "location": "Paragraph 5",
+        "severity": "minor",
+        "source_quote": "his flashy red fire trucks sped to the scene.",
+        "suggested_fix": "magari yake mekundu ya kuzima moto yenye mwonekano wa kuvutia yalikimbia hadi eneo hilo.",
+        "translation_quote": "magari yake mekundu ya kifahari ya kuzima moto yalikimbia hadi eneo hilo."
+      }
+    ],
+    "findings_complete": true,
+    "passed": true,
+    "score": 96
+  }
+}

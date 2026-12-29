@@ -1,0 +1,32 @@
+{
+  "received_at": "2026-12-29T21:03:34+00:00",
+  "response": {
+    "content": "{\"findings\":[{\"location\":\"Opening Scripture quotation\",\"severity\":\"minor\",\"source_quote\":\"having our hearts sprinkled from an evil conscience\",\"suggested_fix\":\"Consider «con i cuori aspersi e purificati da una cattiva coscienza» to preserve the source’s sprinkling imagery.\",\"translation_quote\":\"con i cuori purificati da una cattiva coscienza\"}],\"findings_complete\":true,\"passed\":true,\"score\":98}",
+    "content_bytes": 401,
+    "content_evidence_truncated": false,
+    "content_sha256": "5700a0a77e57fc51472a5253f08e497665e0969ac63aa309753eb93d7739e5be",
+    "finish_reason": "stop",
+    "model": "gpt-6-luna",
+    "outcome": "structured_response",
+    "provider_failure": null,
+    "usage": {
+      "completion_tokens": 836,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 724,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 4740,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 3637,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 5576
+    }
+  },
+  "review_attempts": 2,
+  "stage": "review2",
+  "translation_attempts": 2
+}

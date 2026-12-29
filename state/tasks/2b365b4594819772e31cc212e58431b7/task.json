@@ -5,7 +5,6 @@
   "autonomous_recovery": false,
   "base_html_sha256": null,
   "base_metadata_sha256": null,
-  "batch": "8f6ddd12cb96486892534c64f8961ad5",
   "campaign": "auto-7b6003d0ed86329482c50ebb2647951fb6a770eaa0f8e522466c5afc2e0a1b2e",
   "created_at": "2026-12-04T12:24:35+00:00",
   "events": [
@@ -68,25 +67,39 @@
         },
         "total_tokens": 13166
       }
+    },
+    {
+      "model": "gpt-6-luna",
+      "stage": "review2",
+      "usage": {
+        "completion_tokens": 815,
+        "completion_tokens_details": {
+          "accepted_prediction_tokens": 0,
+          "audio_tokens": 0,
+          "reasoning_tokens": 638,
+          "rejected_prediction_tokens": 0
+        },
+        "prompt_tokens": 8869,
+        "prompt_tokens_details": {
+          "audio_tokens": 0,
+          "cache_write_tokens": 7766,
+          "cached_tokens": 1100
+        },
+        "total_tokens": 9684
+      }
     }
   ],
   "failure_kind": "structured_response",
   "findings": [
     {
-      "location": "Paragraph beginning “It is our ‘reasonable service’”; Romans 12:1 quotation",
-      "severity": "major",
-      "source_quote": "“which is your reasonable service”",
-      "suggested_fix": "Translate the quoted phrase as «questo è il vostro ragionevole servizio» (or equivalent), preserving the source’s meaning rather than substituting “culto spirituale.”",
-      "translation_quote": "“questo è il vostro culto spirituale”"
-    },
-    {
-      "location": "Paragraph beginning “The cross that Jesus asks us to bear is not punishment for our sin”",
+      "location": "HTML, paragrafo con la citazione di Marco 8:34",
       "severity": "minor",
-      "source_quote": "“God does not require us to suffer as a recompense for our sin.”",
-      "suggested_fix": "Use «come punizione in riparazione dei nostri peccati» or another rendering that conveys recompense, rather than expiation.",
-      "translation_quote": "“Dio non ci richiede di soffrire come espiazione per il nostro peccato.”"
+      "source_quote": "And [Jesus] when he had called the people unto him[self]",
+      "suggested_fix": "<em>[Gesù], chiamato a sé la folla con i suoi discepoli, disse loro: «Se qualcuno vuol venire dietro a me, <strong>rinneghi sé stesso</strong>, <strong>prenda la sua croce e mi segua</strong>» –Marco 8:34.</em>",
+      "translation_quote": "[Gesù], chiamata a sé la folla con i suoi discepoli"
     }
   ],
+  "finished_at": "2026-12-29T21:03:33+00:00",
   "id": "2b365b4594819772e31cc212e58431b7",
   "issue_id": "5b37aca8-4c81-5079-80f9-33af1c139beb",
   "language": "ita",
@@ -175,7 +188,7 @@
     }
   },
   "protected": false,
-  "quality_score": 94,
+  "quality_score": 99,
   "rejection_reason": "Audit the full candidate against the authoritative English and substantiate each finding",
   "review_attempts": 2,
   "review_model": "gpt-6-luna",
@@ -195,7 +208,7 @@
     "total_reserved_usd": 0.090125,
     "version": 1
   },
-  "status": "in_batch",
+  "status": "complete",
   "translation_attempts": 2,
   "translation_key": "09714a11b8d33718dece740460d09df0febd8acf1559094536a3550d1621c286",
   "translation_model_actual": "gpt-6-luna"

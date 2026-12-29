@@ -1,0 +1,45 @@
+{
+  "provenance": {
+    "model": "gpt-6-luna",
+    "request_id": "091f0cd0-4279-413c-9df1-07f1a3e7088b",
+    "response_id": "chatcmpl-F0YUsuuBmYdt7MjU90q5Mgv5L1Y50",
+    "usage": {
+      "completion_tokens": 1023,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 847,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 11212,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 10109,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 12235
+    }
+  },
+  "received_at": "2026-12-29T21:03:36+00:00",
+  "result": {
+    "findings": [
+      {
+        "location": "Paragraph 2",
+        "severity": "minor",
+        "source_quote": "“a potluck or buffet line”",
+        "suggested_fix": "Replace “foleni ya makofi” with “foleni ya kujihudumia” to convey a buffet line.",
+        "translation_quote": "“chakula cha kuchangia au foleni ya makofi”"
+      },
+      {
+        "location": "List of food and taste analogies, item 4",
+        "severity": "minor",
+        "source_quote": "“every one that thirsteth”",
+        "suggested_fix": "Replace “kila aonaye kiu” with “kila mwenye kiu” for the sense “everyone who is thirsty.”",
+        "translation_quote": "“kila aonaye kiu”"
+      }
+    ],
+    "findings_complete": true,
+    "passed": true,
+    "score": 96
+  }
+}

@@ -5,7 +5,6 @@
   "autonomous_recovery": false,
   "base_html_sha256": null,
   "base_metadata_sha256": null,
-  "batch": "8f6ddd12cb96486892534c64f8961ad5",
   "campaign": "auto-7b6003d0ed86329482c50ebb2647951fb6a770eaa0f8e522466c5afc2e0a1b2e",
   "created_at": "2026-12-04T12:24:37+00:00",
   "events": [
@@ -68,39 +67,46 @@
         },
         "total_tokens": 9024
       }
+    },
+    {
+      "model": "gpt-6-luna",
+      "stage": "review2",
+      "usage": {
+        "completion_tokens": 948,
+        "completion_tokens_details": {
+          "accepted_prediction_tokens": 0,
+          "audio_tokens": 0,
+          "reasoning_tokens": 753,
+          "rejected_prediction_tokens": 0
+        },
+        "prompt_tokens": 6044,
+        "prompt_tokens_details": {
+          "audio_tokens": 0,
+          "cache_write_tokens": 4941,
+          "cached_tokens": 1100
+        },
+        "total_tokens": 6992
+      }
     }
   ],
   "failure_kind": "structured_response",
   "findings": [
     {
-      "location": "Paragraph 5",
-      "severity": "major",
-      "source_quote": "“carrying the gospel to the Indians and backwoods people of Canada”",
-      "suggested_fix": "“akiwapelekea Injili Watu wa Asili wa Kanada na watu wa maeneo ya mbali ya Kanada”",
-      "translation_quote": "“kuwapelekea Injili Wahindi na watu wa maeneo ya mbali ya Kanada”"
+      "location": "Article, quotation beginning “Then suddenly it happened”",
+      "severity": "minor",
+      "source_quote": "“there stole into my boyish heart a realization”",
+      "suggested_fix": "Replace “moyoni mwangu mdogo” with “moyoni mwangu wa kitoto” to convey “boyish heart.”",
+      "translation_quote": "“moyoni mwangu mdogo, nikapata ufahamu”"
     },
     {
-      "location": "Quote beginning “But have we the Enduement of Power?”",
-      "severity": "major",
-      "source_quote": "“But have we the Enduement of Power?”",
-      "suggested_fix": "“Je, tumejaliwa nguvu?”",
-      "translation_quote": "“Je, tunao Utimilifu wa Nguvu?”"
-    },
-    {
-      "location": "Quote beginning “But have we the Enduement of Power?”",
-      "severity": "major",
-      "source_quote": "“Men will break down in our meetings and sob out their sins to God.”",
-      "suggested_fix": "“Watu wataguswa sana katika mikutano yetu na kulia huku wakiziungama dhambi zao kwa Mungu.”",
-      "translation_quote": "“Watu watavunjika moyo katika mikutano yetu na kulia, wakiziungama dhambi zao kwa Mungu.”"
-    },
-    {
-      "location": "Quote beginning “But have we the Enduement of Power?”",
-      "severity": "major",
-      "source_quote": "“souls will break down under my preaching”",
-      "suggested_fix": "“watu wataguswa sana chini ya mahubiri yangu”",
-      "translation_quote": "“watu watavunjika moyo chini ya mahubiri yangu”"
+      "location": "Article, paragraph beginning “Smith composed over 1,200 hymns”",
+      "severity": "minor",
+      "source_quote": "“countless printed sermons”",
+      "suggested_fix": "Use “mahubiri mengi sana yaliyochapishwa” to preserve the force of “countless.”",
+      "translation_quote": "“mahubiri mengi yaliyochapishwa”"
     }
   ],
+  "finished_at": "2026-12-29T21:03:23+00:00",
   "id": "064e93c108c4019489443e9bb6846c17",
   "issue_id": "5f14401b-358f-4995-8dfe-a5c590c7cf33",
   "language": "swa",
@@ -189,7 +195,7 @@
     }
   },
   "protected": false,
-  "quality_score": 88,
+  "quality_score": 98,
   "rejection_reason": "Audit the full candidate against the authoritative English and substantiate each finding",
   "review_attempts": 2,
   "review_model": "gpt-6-luna",
@@ -209,7 +215,7 @@
     "total_reserved_usd": 0.088244,
     "version": 1
   },
-  "status": "in_batch",
+  "status": "complete",
   "translation_attempts": 2,
   "translation_key": "9981dca71c709543d391aa42619fe81b5423c0d4f64b6855e7f6600a48822c9f",
   "translation_model_actual": "gpt-6-luna"

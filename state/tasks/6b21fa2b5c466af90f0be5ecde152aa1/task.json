@@ -5,7 +5,6 @@
   "autonomous_recovery": false,
   "base_html_sha256": null,
   "base_metadata_sha256": null,
-  "batch": "8f6ddd12cb96486892534c64f8961ad5",
   "campaign": "auto-7b6003d0ed86329482c50ebb2647951fb6a770eaa0f8e522466c5afc2e0a1b2e",
   "created_at": "2026-12-04T12:24:36+00:00",
   "events": [
@@ -68,25 +67,40 @@
         },
         "total_tokens": 9632
       }
-    }
-  ],
-  "failure_kind": "structured_response",
-  "findings": [
-    {
-      "location": "الفقرة الثالثة، اقتباس إشعياء 41:10",
-      "severity": "major",
-      "source_quote": "“Fear thou not; for I am with thee: be not dismayed; for I am thy God: I will strengthen thee; yea, I will help thee; yea, I will uphold thee with the right hand of my righteousness”",
-      "suggested_fix": "استبدل نص الآية بـ: «لا تخف لأني معك. لا تجزع لأني إلهك. سأقويك، نعم سأعينك، نعم سأعضدك بيمين بري».",
-      "translation_quote": "«لا تخف لأني معك. لا تتلفت لأني إلهك. قد أيدتك وأعنتك وعضدتك بيمين بري»"
     },
     {
-      "location": "الفقرة الثالثة، اقتباس إشعياء 41:10",
-      "severity": "major",
-      "source_quote": "“be not dismayed” و“I will strengthen thee; yea, I will help thee; yea, I will uphold thee”",
-      "suggested_fix": "عبّر عن النهي بمعنى عدم الجزع، وعن الأفعال بصيغة المستقبل: «لا تجزع... سأقويك، نعم سأعينك، نعم سأعضدك».",
-      "translation_quote": "«لا تتلفت... قد أيدتك وأعنتك وعضدتك»"
+      "model": "gpt-6-luna",
+      "stage": "review2",
+      "usage": {
+        "completion_tokens": 879,
+        "completion_tokens_details": {
+          "accepted_prediction_tokens": 0,
+          "audio_tokens": 0,
+          "reasoning_tokens": 736,
+          "rejected_prediction_tokens": 0
+        },
+        "prompt_tokens": 6536,
+        "prompt_tokens_details": {
+          "audio_tokens": 0,
+          "cache_write_tokens": 5433,
+          "cached_tokens": 1100
+        },
+        "total_tokens": 7415
+      }
     }
   ],
+  "failure": "Final review failed; a recovery continuation must pass admission",
+  "failure_kind": "quality_rejection",
+  "findings": [
+    {
+      "location": "الفقرة التي تبدأ بـ«لا بد أن أتساءل كيف كان سيبدو المشهد كله»",
+      "severity": "major",
+      "source_quote": "Some angels would have been seen carrying our little Nathanael",
+      "suggested_fix": "Replace with «ولرأيت بعض الملائكة وهم يحملون صغيرنا نثنائيل» to retain the hypothetical framing of the imagined view into the spirit world.",
+      "translation_quote": "ولا بد أن ملائكة شوهدت وهي تحمل صغيرنا نثنائيل"
+    }
+  ],
+  "finished_at": "2026-12-29T21:03:47+00:00",
   "id": "6b21fa2b5c466af90f0be5ecde152aa1",
   "issue_id": "5f14401b-358f-4995-8dfe-a5c590c7cf33",
   "language": "ara",
@@ -195,7 +209,7 @@
     "total_reserved_usd": 0.088675,
     "version": 1
   },
-  "status": "in_batch",
+  "status": "not_ready",
   "translation_attempts": 2,
   "translation_key": "1d24a8e982b7373c186a2a8cd0ccd23280adffed1eaee64ff6ae2b714a6c0823",
   "translation_model_actual": "gpt-6-luna"

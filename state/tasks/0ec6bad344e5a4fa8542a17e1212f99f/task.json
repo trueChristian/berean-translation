@@ -5,7 +5,6 @@
   "autonomous_recovery": false,
   "base_html_sha256": null,
   "base_metadata_sha256": null,
-  "batch": "8f6ddd12cb96486892534c64f8961ad5",
   "campaign": "auto-7b6003d0ed86329482c50ebb2647951fb6a770eaa0f8e522466c5afc2e0a1b2e",
   "created_at": "2026-12-04T12:24:36+00:00",
   "events": [
@@ -68,25 +67,39 @@
         },
         "total_tokens": 2923
       }
+    },
+    {
+      "model": "gpt-6-luna",
+      "stage": "review2",
+      "usage": {
+        "completion_tokens": 680,
+        "completion_tokens_details": {
+          "accepted_prediction_tokens": 0,
+          "audio_tokens": 0,
+          "reasoning_tokens": 556,
+          "rejected_prediction_tokens": 0
+        },
+        "prompt_tokens": 2275,
+        "prompt_tokens_details": {
+          "audio_tokens": 0,
+          "cache_write_tokens": 1172,
+          "cached_tokens": 1100
+        },
+        "total_tokens": 2955
+      }
     }
   ],
   "failure_kind": "structured_response",
   "findings": [
     {
-      "location": "Lyrics, stanza 4, line 1",
-      "severity": "major",
-      "source_quote": "Shall we, then, by sin be humbled?",
-      "suggested_fix": "האם נושפל, אם כן, בידי החטא?",
-      "translation_quote": "האם ניכנע, אם כן, לחטא?"
-    },
-    {
-      "location": "Lyrics, stanza 5, line 3",
-      "severity": "major",
-      "source_quote": "Raised from sin to royal honor,",
-      "suggested_fix": "שאועלה מן החטא לכבוד מלכותי,",
-      "translation_quote": "ארומם מן החטא לכבוד מלכותי,"
+      "location": "בית 5, שורות 2–3",
+      "severity": "minor",
+      "source_quote": "That in Jesus I should be / Raised from sin to royal honor,",
+      "suggested_fix": "שבישוע אזכה להיות / מורם מן החטא לכבוד מלכותי,",
+      "translation_quote": "שבי, בישוע, / שאועלה מן החטא לכבוד מלכותי,"
     }
   ],
+  "finished_at": "2026-12-29T21:03:25+00:00",
   "id": "0ec6bad344e5a4fa8542a17e1212f99f",
   "issue_id": "5ba8507d-53a4-5863-9900-c3f62898ad44",
   "language": "heb",
@@ -175,7 +188,7 @@
     }
   },
   "protected": false,
-  "quality_score": 91,
+  "quality_score": 97,
   "rejection_reason": "Audit the full candidate against the authoritative English and substantiate each finding",
   "review_attempts": 2,
   "review_model": "gpt-6-luna",
@@ -195,7 +208,7 @@
     "total_reserved_usd": 0.086129,
     "version": 1
   },
-  "status": "in_batch",
+  "status": "complete",
   "translation_attempts": 2,
   "translation_key": "3b0f8cf5c64b19361d89face8facd5730f95aa3c14847db22aeb6add7a618804",
   "translation_model_actual": "gpt-6-luna"

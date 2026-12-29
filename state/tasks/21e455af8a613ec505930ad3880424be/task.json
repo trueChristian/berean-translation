@@ -5,7 +5,6 @@
   "autonomous_recovery": false,
   "base_html_sha256": null,
   "base_metadata_sha256": null,
-  "batch": "8f6ddd12cb96486892534c64f8961ad5",
   "campaign": "auto-7b6003d0ed86329482c50ebb2647951fb6a770eaa0f8e522466c5afc2e0a1b2e",
   "created_at": "2026-12-04T12:24:35+00:00",
   "events": [
@@ -68,39 +67,39 @@
         },
         "total_tokens": 5893
       }
+    },
+    {
+      "model": "gpt-6-luna",
+      "stage": "review2",
+      "usage": {
+        "completion_tokens": 639,
+        "completion_tokens_details": {
+          "accepted_prediction_tokens": 0,
+          "audio_tokens": 0,
+          "reasoning_tokens": 512,
+          "rejected_prediction_tokens": 0
+        },
+        "prompt_tokens": 4173,
+        "prompt_tokens_details": {
+          "audio_tokens": 0,
+          "cache_write_tokens": 3070,
+          "cached_tokens": 1100
+        },
+        "total_tokens": 4812
+      }
     }
   ],
   "failure_kind": "structured_response",
   "findings": [
     {
-      "location": "HTML, paragraph 2 (Luke 4:22 quotation)",
-      "severity": "major",
-      "source_quote": "“And all bare him witness, and wondered at the gracious words which proceeded out of his mouth.”",
-      "suggested_fix": "«Alle vitnet om ham og undret seg over de nådefulle ordene som kom fra hans munn.»",
-      "translation_quote": "«Alle ga ham sin tilslutning og undret seg over de nådefulle ordene som kom fra hans munn.»"
-    },
-    {
-      "location": "HTML, paragraph 2 (Psalm reference)",
-      "severity": "major",
-      "source_quote": "Psalm 45:2",
-      "suggested_fix": "Change «Salme 45:3» to «Salme 45:2».",
-      "translation_quote": "Salme 45:3"
-    },
-    {
-      "location": "HTML, paragraph 6 (Isaiah 50:4 quotation)",
-      "severity": "major",
-      "source_quote": "“The Lord GOD hath given me the tongue of the learned, that I should know how to speak a word in season to him that is weary.”",
-      "suggested_fix": "«Herren Gud har gitt meg en lærds tunge, så jeg kan vite hvordan jeg skal tale et ord i rette tid til den trette.»",
-      "translation_quote": "«Herren Gud har gitt meg en disippels tunge, så jeg kan styrke den trette med et ord.»"
-    },
-    {
-      "location": "HTML, paragraph 5",
+      "location": "Final paragraph, Proverbs 16:24 quotation",
       "severity": "minor",
-      "source_quote": "“the church janitor”",
-      "suggested_fix": "Replace «kirketjeneren» with «vaktmesteren i kirken» to retain the janitorial role.",
-      "translation_quote": "«kirketjeneren»"
+      "source_quote": "“Pleasant words are as an honeycomb, sweet to the soul, and health to the bones.”",
+      "suggested_fix": "«Vennlige ord er som honningkake, søte for sjelen og helse for beina.»",
+      "translation_quote": "«Vennlige ord er som honningkake, søte for sjelen og helse for kroppen.»"
     }
   ],
+  "finished_at": "2026-12-29T21:03:29+00:00",
   "id": "21e455af8a613ec505930ad3880424be",
   "issue_id": "5a267233-b126-4092-a82b-2cd2ed4884af",
   "language": "nob",
@@ -189,7 +188,7 @@
     }
   },
   "protected": false,
-  "quality_score": 88,
+  "quality_score": 98,
   "rejection_reason": "Audit the full candidate against the authoritative English and substantiate each finding",
   "review_attempts": 2,
   "review_model": "gpt-6-luna",
@@ -209,7 +208,7 @@
     "total_reserved_usd": 0.087439,
     "version": 1
   },
-  "status": "in_batch",
+  "status": "complete",
   "translation_attempts": 2,
   "translation_key": "b27d720ebaf8138bce799f9773ea199f0fcfecb3344a54cc354a57d4508fdeec",
   "translation_model_actual": "gpt-6-luna"

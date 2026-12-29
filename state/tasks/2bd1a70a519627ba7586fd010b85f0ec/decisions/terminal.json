@@ -1,0 +1,21 @@
+{
+  "findings": [
+    {
+      "location": "HTML, “THE POWER OF FIRM DISCIPLINE,” list item 3",
+      "severity": "minor",
+      "source_quote": "To receive a spanking.",
+      "suggested_fix": "Replace “চড়-থাপ্পড় দেওয়া” with “নিতম্বে চড় মারা” to specify spanking rather than slapping generally.",
+      "translation_quote": "চড়-থাপ্পড় দেওয়া।"
+    },
+    {
+      "location": "HTML, “THE POWER OF GODLY EXERCISES,” introductory paragraph",
+      "severity": "minor",
+      "source_quote": "even before they are converted",
+      "suggested_fix": "Replace “ধর্মান্তরিত হওয়ার আগে” with “বিশ্বাসে আসার আগে” to convey Christian conversion without implying conversion from one religion to another.",
+      "translation_quote": "এমনকি তারা ধর্মান্তরিত হওয়ার আগেও"
+    }
+  ],
+  "outcome": "complete",
+  "reason": null,
+  "stage": "terminal"
+}

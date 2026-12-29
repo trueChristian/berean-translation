@@ -1,0 +1,38 @@
+{
+  "provenance": {
+    "model": "gpt-6-luna",
+    "request_id": "a1521fa8-336a-4cc4-8b67-ace25ce65c3b",
+    "response_id": "chatcmpl-F0YVBRamQl1A5UXMJDSZtFhw9Heo7",
+    "usage": {
+      "completion_tokens": 915,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 762,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 8868,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 7765,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 9783
+    }
+  },
+  "received_at": "2026-12-29T21:03:34+00:00",
+  "result": {
+    "findings": [
+      {
+        "location": "पहला उद्धरण और पहला अनुच्छेद",
+        "severity": "minor",
+        "source_quote": "“I will pour My Spirit upon thy seed” / “pour out his Spirit upon that thirsting soul”",
+        "suggested_fix": "लिंग-सामंजस्य के लिए “अपना आत्मा” की जगह “अपनी आत्मा” करें।",
+        "translation_quote": "“मैं तेरे वंश पर अपना आत्मा उण्डेलूँगा” / “उस प्यासी आत्मा पर अपना आत्मा उण्डेलने की प्रतिज्ञा करता है”"
+      }
+    ],
+    "findings_complete": true,
+    "passed": true,
+    "score": 98
+  }
+}

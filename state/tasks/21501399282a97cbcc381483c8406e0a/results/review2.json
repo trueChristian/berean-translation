@@ -1,0 +1,38 @@
+{
+  "provenance": {
+    "model": "gpt-6-luna",
+    "request_id": "7dbc8408-8f79-4228-8ba4-a53eabbd014c",
+    "response_id": "chatcmpl-F0YUrk4Ha1bBXdSMfq1X3TDf0EkSE",
+    "usage": {
+      "completion_tokens": 879,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 709,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 11195,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 10092,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 12074
+    }
+  },
+  "received_at": "2026-12-29T21:03:29+00:00",
+  "result": {
+    "findings": [
+      {
+        "location": "Trädgårdens storlek: kyrkan kommer att växa, första stycket",
+        "severity": "major",
+        "source_quote": "If a man cannot disciple his own children, God’s Word makes it clear that he is not worthy to disciple His children.",
+        "suggested_fix": "Om en man inte kan fostra sina egna barn till lärjungar gör Guds ord klart att han inte är värdig att fostra Guds barn till lärjungar.",
+        "translation_quote": "Om en man inte kan fostra sina egna barn till lärjungar gör Guds ord klart att han inte är värdig att fostra hans barn till lärjungar."
+      }
+    ],
+    "findings_complete": true,
+    "passed": false,
+    "score": 94
+  }
+}

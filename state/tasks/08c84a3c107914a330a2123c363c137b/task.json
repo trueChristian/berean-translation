@@ -5,7 +5,6 @@
   "autonomous_recovery": false,
   "base_html_sha256": null,
   "base_metadata_sha256": null,
-  "batch": "8f6ddd12cb96486892534c64f8961ad5",
   "campaign": "auto-7b6003d0ed86329482c50ebb2647951fb6a770eaa0f8e522466c5afc2e0a1b2e",
   "created_at": "2026-12-04T12:24:36+00:00",
   "events": [
@@ -68,18 +67,39 @@
         },
         "total_tokens": 11576
       }
+    },
+    {
+      "model": "gpt-6-luna",
+      "stage": "review2",
+      "usage": {
+        "completion_tokens": 766,
+        "completion_tokens_details": {
+          "accepted_prediction_tokens": 0,
+          "audio_tokens": 0,
+          "reasoning_tokens": 638,
+          "rejected_prediction_tokens": 0
+        },
+        "prompt_tokens": 8075,
+        "prompt_tokens_details": {
+          "audio_tokens": 0,
+          "cache_write_tokens": 6972,
+          "cached_tokens": 1100
+        },
+        "total_tokens": 8841
+      }
     }
   ],
   "failure_kind": "structured_response",
   "findings": [
     {
-      "location": "Article paragraph beginning « Le désir de Dieu pour l’assemblée de la Nouvelle Alliance… »",
-      "severity": "major",
-      "source_quote": "“would be convicted and convinced”",
-      "suggested_fix": "Remplacer « soient convaincus et confondus » par « soient convaincus et amenés à reconnaître leur faute » (ou une formulation équivalente qui rend le sens de « convicted » sans le confondre avec « confounded »).",
-      "translation_quote": "« soient convaincus et confondus »"
+      "location": "Citation de Luc 12:32",
+      "severity": "minor",
+      "source_quote": "Fear not, little flock; for it is your Father’s good pleasure to give you the kingdom.",
+      "suggested_fix": "N’ayez pas peur, petit troupeau, car votre Père a trouvé bon de vous donner le royaume.",
+      "translation_quote": "N’aie pas peur, petit troupeau, car votre Père a trouvé bon de vous donner le royaume."
     }
   ],
+  "finished_at": "2026-12-29T21:03:23+00:00",
   "id": "08c84a3c107914a330a2123c363c137b",
   "issue_id": "5ba8507d-53a4-5863-9900-c3f62898ad44",
   "language": "fra",
@@ -168,7 +188,7 @@
     }
   },
   "protected": false,
-  "quality_score": 93,
+  "quality_score": 99,
   "rejection_reason": "Audit the full candidate against the authoritative English and substantiate each finding",
   "review_attempts": 2,
   "review_model": "gpt-6-luna",
@@ -188,7 +208,7 @@
     "total_reserved_usd": 0.08936,
     "version": 1
   },
-  "status": "in_batch",
+  "status": "complete",
   "translation_attempts": 2,
   "translation_key": "60bb0d02d2373ab83ba502348b8aba88f2cbbe7a9038a83bc1c1d9f3842e2e9b",
   "translation_model_actual": "gpt-6-luna"

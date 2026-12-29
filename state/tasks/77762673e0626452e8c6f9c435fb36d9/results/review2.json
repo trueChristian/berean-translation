@@ -1,0 +1,38 @@
+{
+  "provenance": {
+    "model": "gpt-6-luna",
+    "request_id": "4a307fce-f973-4894-9a97-4fd6103db959",
+    "response_id": "chatcmpl-F0YUsGl1QM2cW3a6J6GZcamSSZA3G",
+    "usage": {
+      "completion_tokens": 819,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 646,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 8470,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 7367,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 9289
+    }
+  },
+  "received_at": "2026-12-29T21:03:49+00:00",
+  "result": {
+    "findings": [
+      {
+        "location": "Paragraph beginning “When Jesus is in the midst of His people”; also paragraph beginning “God’s desire for the New Covenant assembly”",
+        "severity": "minor",
+        "source_quote": "“He will convict” / “would be convicted and convinced”",
+        "suggested_fix": "For “He will convict,” use “وہ ملامت کرے گا” or “وہ گناہ کا احساس دلائے گا.” For “would be convicted and convinced,” distinguish conviction from persuasion, for example: “گناہ کا احساس دلایا جائے اور قائل ہوں.”",
+        "translation_quote": "“وہ … قائل کرے گا” / “قائل اور مطمئن ہوں”"
+      }
+    ],
+    "findings_complete": true,
+    "passed": true,
+    "score": 98
+  }
+}

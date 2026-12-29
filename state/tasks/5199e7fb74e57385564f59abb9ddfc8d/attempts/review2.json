@@ -1,0 +1,32 @@
+{
+  "received_at": "2026-12-29T21:03:42+00:00",
+  "response": {
+    "content": "{\"findings\":[{\"location\":\"Paragrafo 3\",\"severity\":\"minor\",\"source_quote\":\"“be not dismayed”\",\"suggested_fix\":\"Replace «non ti smarrire» with «non ti sgomentare» to convey the sense of not being dismayed.\",\"translation_quote\":\"«non ti smarrire»\"},{\"location\":\"Paragrafo 9\",\"severity\":\"minor\",\"source_quote\":\"“I was taken by trauma chair to see him.”\",\"suggested_fix\":\"Replace «fui portata da lui su una sedia per traumatizzati» with «fui portata da lui su una sedia di trasporto per pazienti traumatizzati».\",\"translation_quote\":\"«fui portata da lui su una sedia per traumatizzati»\"},{\"location\":\"Paragrafo 3\",\"severity\":\"minor\",\"source_quote\":\"“unshakable grief”\",\"suggested_fix\":\"Replace «dolore incrollabile» with «dolore straziante» or «dolore incessante» for a more idiomatic rendering of profound, persistent grief.\",\"translation_quote\":\"«dolore incrollabile»\"}],\"findings_complete\":true,\"passed\":true,\"score\":97}",
+    "content_bytes": 950,
+    "content_evidence_truncated": false,
+    "content_sha256": "e9e45a7cf3da3d2eada0ace553da6e8b593fc510ba4cafc7d56e62c62360bcb6",
+    "finish_reason": "stop",
+    "model": "gpt-6-luna",
+    "outcome": "structured_response",
+    "provider_failure": null,
+    "usage": {
+      "completion_tokens": 1118,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 853,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 6589,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 5486,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 7707
+    }
+  },
+  "review_attempts": 2,
+  "stage": "review2",
+  "translation_attempts": 2
+}

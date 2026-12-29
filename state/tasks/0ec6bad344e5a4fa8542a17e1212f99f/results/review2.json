@@ -1,0 +1,38 @@
+{
+  "provenance": {
+    "model": "gpt-6-luna",
+    "request_id": "c0610f3a-2425-44e8-bfc8-4ce4400a6a0e",
+    "response_id": "chatcmpl-F0YUxxRh3dAqMAPFqtLnACOGkPmeL",
+    "usage": {
+      "completion_tokens": 680,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 556,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 2275,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 1172,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 2955
+    }
+  },
+  "received_at": "2026-12-29T21:03:25+00:00",
+  "result": {
+    "findings": [
+      {
+        "location": "בית 5, שורות 2–3",
+        "severity": "minor",
+        "source_quote": "That in Jesus I should be / Raised from sin to royal honor,",
+        "suggested_fix": "שבישוע אזכה להיות / מורם מן החטא לכבוד מלכותי,",
+        "translation_quote": "שבי, בישוע, / שאועלה מן החטא לכבוד מלכותי,"
+      }
+    ],
+    "findings_complete": true,
+    "passed": true,
+    "score": 97
+  }
+}

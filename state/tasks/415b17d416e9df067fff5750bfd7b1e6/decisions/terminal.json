@@ -1,0 +1,14 @@
+{
+  "findings": [
+    {
+      "location": "Paragraph beginning «Мы иногда слышим, как люди говорят»",
+      "severity": "major",
+      "source_quote": "«if you look closely at the text in Mark 16 you will see a promise associated with the call to discipleship»",
+      "suggested_fix": "Заменить «в Марка 16» на «в Марка 8», поскольку далее речь идёт о Марка 8:35; оставить отдельную ссылку на Матфея 16:25 в цитате без изменений.",
+      "translation_quote": "«если внимательно прочитать текст в Марка 16, можно увидеть обещание, связанное с призывом к ученичеству»"
+    }
+  ],
+  "outcome": "not_ready",
+  "reason": "Final review failed; a recovery continuation must pass admission",
+  "stage": "terminal"
+}

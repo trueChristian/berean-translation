@@ -1,0 +1,32 @@
+{
+  "received_at": "2026-12-29T21:03:49+00:00",
+  "response": {
+    "content": "{\"findings\":[{\"location\":\"Artículo, párrafo de la cita bíblica inicial\",\"severity\":\"major\",\"source_quote\":\"having our hearts sprinkled from an evil conscience\",\"suggested_fix\":\"Reemplazar «purificados nuestros corazones de una conciencia culpable» por «rociados nuestros corazones para limpiarlos de una mala conciencia» o una formulación equivalente que preserve la imagen de ser rociados.\",\"translation_quote\":\"purificados nuestros corazones de una conciencia culpable\"},{\"location\":\"Artículo, estrofa del poema, versos finales\",\"severity\":\"major\",\"source_quote\":\"So weep or sigh because I'm blind, / I cannot, nor I won't.\",\"suggested_fix\":\"Reformular esos versos para conservar el sentido: «Así que, si lloran o suspiran porque soy ciega, / no puedo hacerlo, ni lo haré».\",\"translation_quote\":\"Así que lloren o suspiren porque soy ciega, / no puedo, ni quiero hacerlo.\"},{\"location\":\"Artículo, párrafo sobre la lápida\",\"severity\":\"major\",\"source_quote\":\"these significant words taken from our Lord's remarks to Mary, the sister of Lazarus, after she had anointed Him with costly perfume: \\\"She hath done what she could.\\\"\",\"suggested_fix\":\"Corregir la atribución: la frase «Ella hizo lo que pudo» corresponde a las palabras de Jesús acerca de la mujer que lo ungió (Marcos 14:8), no a María, hermana de Lázaro; eliminar la identificación de la mujer como María o señalar la discrepancia del texto fuente sin presentarla como hecho.\",\"translation_quote\":\"estas significativas palabras tomadas de lo que nuestro Señor dijo a María, la hermana de Lázaro, después de que ella lo ungiera con un perfume costoso: «Ella hizo lo que pudo»\"}],\"findings_complete\":true,\"passed\":false,\"score\":88}",
+    "content_bytes": 1722,
+    "content_evidence_truncated": false,
+    "content_sha256": "1b221822d6930062e1922b91cfe43d36253b58325c708f8a5245f97850751177",
+    "finish_reason": "stop",
+    "model": "gpt-6-luna",
+    "outcome": "structured_response",
+    "provider_failure": null,
+    "usage": {
+      "completion_tokens": 394,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 0,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 4565,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 3462,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 4959
+    }
+  },
+  "review_attempts": 2,
+  "stage": "review2",
+  "translation_attempts": 2
+}

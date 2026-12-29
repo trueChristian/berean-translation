@@ -1,0 +1,14 @@
+{
+  "findings": [
+    {
+      "location": "Proverbes 31:22, citation du verset",
+      "severity": "major",
+      "source_quote": "She maketh herself coverings of tapestry: her clothing is silk and purple.",
+      "suggested_fix": "Elle se fait des couvertures de tapisserie ; ses vêtements sont de soie et de pourpre.",
+      "translation_quote": "Elle se fait des couvertures, ses vêtements sont de fin lin et de pourpre."
+    }
+  ],
+  "outcome": "quality_rejection",
+  "reason": null,
+  "stage": "review2"
+}

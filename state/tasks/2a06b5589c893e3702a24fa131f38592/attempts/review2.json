@@ -1,0 +1,32 @@
+{
+  "received_at": "2026-12-29T21:03:32+00:00",
+  "response": {
+    "content": "{\"findings\":[{\"location\":\"Раздел «Проверка NPK и микроэлементов в церкви», абзац о склонности сторониться учений\",\"severity\":\"minor\",\"source_quote\":\"Many sincere Christians explain away a doctrine that is very dear to the heart of God\",\"suggested_fix\":\"Многие искренние христиане отвергают учение, очень дорогое сердцу Бога, лишь потому, что другие верующие придерживались его законнически или использовали греховным образом.\",\"translation_quote\":\"Многие искренние христиане объясняют прочь учение, очень дорогое сердцу Бога\"}],\"findings_complete\":true,\"passed\":true,\"score\":98}",
+    "content_bytes": 863,
+    "content_evidence_truncated": false,
+    "content_sha256": "bddfad345322d8915e4525f4d52140298a46f4d2a036d04390d354ee9fe4343a",
+    "finish_reason": "stop",
+    "model": "gpt-6-luna",
+    "outcome": "structured_response",
+    "provider_failure": null,
+    "usage": {
+      "completion_tokens": 985,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 818,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 11032,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 9929,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 12017
+    }
+  },
+  "review_attempts": 2,
+  "stage": "review2",
+  "translation_attempts": 2
+}

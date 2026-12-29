@@ -1,0 +1,32 @@
+{
+  "received_at": "2026-12-29T21:03:27+00:00",
+  "response": {
+    "content": "{\"findings\":[{\"location\":\"HTML, section beginning “I have just appreciated…”, first paragraph\",\"severity\":\"minor\",\"source_quote\":\"How I heard my God calling to me through the pages.\",\"suggested_fix\":\"Wat het ek my God duidelik deur die bladsye na my hoor roep!\",\"translation_quote\":\"Hoe het ek my God deur die bladsye met my hoor roep.\"}],\"findings_complete\":true,\"passed\":true,\"score\":98}",
+    "content_bytes": 395,
+    "content_evidence_truncated": false,
+    "content_sha256": "afd88577fcb7b1ee7f2a604c7dc944100c1b91586963595332763eecc8436b79",
+    "finish_reason": "stop",
+    "model": "gpt-6-luna",
+    "outcome": "structured_response",
+    "provider_failure": null,
+    "usage": {
+      "completion_tokens": 934,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 816,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 5953,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 4850,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 6887
+    }
+  },
+  "review_attempts": 2,
+  "stage": "review2",
+  "translation_attempts": 2
+}

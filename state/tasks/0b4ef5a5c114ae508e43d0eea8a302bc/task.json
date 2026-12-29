@@ -5,7 +5,6 @@
   "autonomous_recovery": false,
   "base_html_sha256": null,
   "base_metadata_sha256": null,
-  "batch": "8f6ddd12cb96486892534c64f8961ad5",
   "campaign": "auto-7b6003d0ed86329482c50ebb2647951fb6a770eaa0f8e522466c5afc2e0a1b2e",
   "created_at": "2026-12-04T12:24:35+00:00",
   "events": [
@@ -68,18 +67,46 @@
         },
         "total_tokens": 10075
       }
+    },
+    {
+      "model": "gpt-6-luna",
+      "stage": "review2",
+      "usage": {
+        "completion_tokens": 824,
+        "completion_tokens_details": {
+          "accepted_prediction_tokens": 0,
+          "audio_tokens": 0,
+          "reasoning_tokens": 644,
+          "rejected_prediction_tokens": 0
+        },
+        "prompt_tokens": 6923,
+        "prompt_tokens_details": {
+          "audio_tokens": 0,
+          "cache_write_tokens": 5820,
+          "cached_tokens": 1100
+        },
+        "total_tokens": 7747
+      }
     }
   ],
   "failure_kind": "structured_response",
   "findings": [
     {
-      "location": "section",
-      "severity": "major",
-      "source_quote": "MUSINGS OF A MISSIONARY",
-      "suggested_fix": "RENUNGAN SEORANG MISIONARIS",
-      "translation_quote": "RENUNGAN SEORANG MISIOLOG"
+      "location": "Paragraf 2",
+      "severity": "minor",
+      "source_quote": "“Being able to preach in nearly any church, and to a captive audience”",
+      "suggested_fix": "“Berkhotbah di hampir semua gereja, di hadapan jemaat yang menjadi pendengar”",
+      "translation_quote": "“Saya tidak pernah menyangka akan dapat berkhotbah di hampir semua gereja, di hadapan jemaat yang sudah berkumpul.”"
+    },
+    {
+      "location": "Paragraf 5",
+      "severity": "minor",
+      "source_quote": "“It was revolutionary.”",
+      "suggested_fix": "“Pengalaman itu revolusioner.”",
+      "translation_quote": "“Pengalaman itu sungguh mengubah segalanya.”"
     }
   ],
+  "finished_at": "2026-12-29T21:03:24+00:00",
   "id": "0b4ef5a5c114ae508e43d0eea8a302bc",
   "issue_id": "5b37aca8-4c81-5079-80f9-33af1c139beb",
   "language": "ind",
@@ -168,7 +195,7 @@
     }
   },
   "protected": false,
-  "quality_score": 94,
+  "quality_score": 98,
   "rejection_reason": "Audit the full candidate against the authoritative English and substantiate each finding",
   "review_attempts": 2,
   "review_model": "gpt-6-luna",
@@ -188,7 +215,7 @@
     "total_reserved_usd": 0.089099,
     "version": 1
   },
-  "status": "in_batch",
+  "status": "complete",
   "translation_attempts": 2,
   "translation_key": "7d58362ec63d24882d6bf00d5552cb5923098a1e3f76f478580498944f689acc",
   "translation_model_actual": "gpt-6-luna"

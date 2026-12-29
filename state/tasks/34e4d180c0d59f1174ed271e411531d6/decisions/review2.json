@@ -1,0 +1,28 @@
+{
+  "findings": [
+    {
+      "location": "Quote beginning “A later chapter speaks about some difficulties involving faith,” first paragraph",
+      "severity": "minor",
+      "source_quote": "“you are insisting upon it that you have no faith”",
+      "suggested_fix": "Use a consistent, gender-neutral or masculine-default second-person address throughout this quotation; for example, replace „את מתעקשת שאין לך אמונה” with „אתה מתעקש שאין לך אמונה” and align the surrounding direct-address forms.",
+      "translation_quote": "„ומכיוון שמעולם לא קיבלת דבר כזה, את מתעקשת שאין לך אמונה”"
+    },
+    {
+      "location": "Quote beginning “Another chapter is entitled ‘Difficulties Concerning Failures,’” first paragraph",
+      "severity": "minor",
+      "source_quote": "“No safe teacher of this interior life ever says”",
+      "suggested_fix": "Replace „מורה בטוח” with „מורה אמין” or „מורה מוסמך” to convey a trustworthy or sound teacher.",
+      "translation_quote": "„שום מורה בטוח בדרכי החיים הפנימיים אינו אומר”"
+    },
+    {
+      "location": "Quote beginning “A later chapter speaks about some difficulties involving faith,” second paragraph",
+      "severity": "minor",
+      "source_quote": "“the necessary discipline of this earthly life”",
+      "suggested_fix": "Replace „החינוך ההכרחי” with „המשמעת ההכרחית” to convey discipline rather than education.",
+      "translation_quote": "„כחלק מן החינוך ההכרחי של החיים הארציים”"
+    }
+  ],
+  "outcome": "quality_pass",
+  "reason": null,
+  "stage": "review2"
+}

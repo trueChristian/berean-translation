@@ -1,0 +1,14 @@
+{
+  "findings": [
+    {
+      "location": "Paragraph beginning «كانت لدى سميث كلمات قوية»",
+      "severity": "major",
+      "source_quote": "He greatly lamented that the church was full of unconverted souls.",
+      "suggested_fix": "Replace «بنَفوس غير متجددة» with «بنفوس غير مؤمنة» to preserve the meaning that they had not been converted.",
+      "translation_quote": "وقد آلمه بشدة أن الكنيسة كانت ملأى بنفوس غير متجددة."
+    }
+  ],
+  "outcome": "not_ready",
+  "reason": "Final review failed; a recovery continuation must pass admission",
+  "stage": "terminal"
+}

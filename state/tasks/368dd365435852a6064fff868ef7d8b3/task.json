@@ -5,7 +5,6 @@
   "autonomous_recovery": false,
   "base_html_sha256": null,
   "base_metadata_sha256": null,
-  "batch": "8f6ddd12cb96486892534c64f8961ad5",
   "campaign": "auto-7b6003d0ed86329482c50ebb2647951fb6a770eaa0f8e522466c5afc2e0a1b2e",
   "created_at": "2026-12-04T12:24:36+00:00",
   "events": [
@@ -68,18 +67,46 @@
         },
         "total_tokens": 16869
       }
+    },
+    {
+      "model": "gpt-6-luna",
+      "stage": "review2",
+      "usage": {
+        "completion_tokens": 1023,
+        "completion_tokens_details": {
+          "accepted_prediction_tokens": 0,
+          "audio_tokens": 0,
+          "reasoning_tokens": 847,
+          "rejected_prediction_tokens": 0
+        },
+        "prompt_tokens": 11212,
+        "prompt_tokens_details": {
+          "audio_tokens": 0,
+          "cache_write_tokens": 10109,
+          "cached_tokens": 1100
+        },
+        "total_tokens": 12235
+      }
     }
   ],
   "failure_kind": "structured_response",
   "findings": [
     {
-      "location": "Ushindi, aya ya kwanza; Warumi 13:14",
-      "severity": "major",
-      "source_quote": "“make not provision for the flesh, to fulfil the lusts thereof”",
-      "suggested_fix": "Badilisha sehemu ya nukuu iwe: “wala msiuandalie mwili kwa ajili ya kutimiza tamaa zake”",
-      "translation_quote": "“wala msiuangalie mwili, hata kuwasha tamaa zake”"
+      "location": "Paragraph 2",
+      "severity": "minor",
+      "source_quote": "“a potluck or buffet line”",
+      "suggested_fix": "Replace “foleni ya makofi” with “foleni ya kujihudumia” to convey a buffet line.",
+      "translation_quote": "“chakula cha kuchangia au foleni ya makofi”"
+    },
+    {
+      "location": "List of food and taste analogies, item 4",
+      "severity": "minor",
+      "source_quote": "“every one that thirsteth”",
+      "suggested_fix": "Replace “kila aonaye kiu” with “kila mwenye kiu” for the sense “everyone who is thirsty.”",
+      "translation_quote": "“kila aonaye kiu”"
     }
   ],
+  "finished_at": "2026-12-29T21:03:36+00:00",
   "id": "368dd365435852a6064fff868ef7d8b3",
   "issue_id": "5b37aca8-4c81-5079-80f9-33af1c139beb",
   "language": "swa",
@@ -168,7 +195,7 @@
     }
   },
   "protected": false,
-  "quality_score": 92,
+  "quality_score": 96,
   "rejection_reason": "Audit the full candidate against the authoritative English and substantiate each finding",
   "review_attempts": 2,
   "review_model": "gpt-6-luna",
@@ -188,7 +215,7 @@
     "total_reserved_usd": 0.09124,
     "version": 1
   },
-  "status": "in_batch",
+  "status": "complete",
   "translation_attempts": 2,
   "translation_key": "bd40a9523cf519f30d85756c6747a5088d61985678d02375aeeedb3e823b6512",
   "translation_model_actual": "gpt-6-luna"

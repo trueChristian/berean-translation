@@ -1,0 +1,32 @@
+{
+  "received_at": "2026-12-29T21:03:38+00:00",
+  "response": {
+    "content": "{\"findings\":[{\"location\":\"Paragraph beginning “In short, all the saints…”\",\"severity\":\"minor\",\"source_quote\":\"“they gave thanks for their injuries”\",\"suggested_fix\":\"Replace “walishukuru kwa majeraha waliyopata” with “walishukuru kwa madhara waliyopata” to convey injuries as harms or wrongs suffered, not specifically physical wounds.\",\"translation_quote\":\"“walishukuru kwa majeraha waliyopata”\"}],\"findings_complete\":true,\"passed\":true,\"score\":98}",
+    "content_bytes": 471,
+    "content_evidence_truncated": false,
+    "content_sha256": "f4d7b13fe78a3e97a3c5c4e4a17438accfd010407ab4e5bc36d67b163cc4b361",
+    "finish_reason": "stop",
+    "model": "gpt-6-luna",
+    "outcome": "structured_response",
+    "provider_failure": null,
+    "usage": {
+      "completion_tokens": 851,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 720,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 6730,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 5627,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 7581
+    }
+  },
+  "review_attempts": 2,
+  "stage": "review2",
+  "translation_attempts": 2
+}

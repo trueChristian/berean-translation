@@ -5,7 +5,6 @@
   "autonomous_recovery": false,
   "base_html_sha256": null,
   "base_metadata_sha256": null,
-  "batch": "8f6ddd12cb96486892534c64f8961ad5",
   "campaign": "auto-7b6003d0ed86329482c50ebb2647951fb6a770eaa0f8e522466c5afc2e0a1b2e",
   "created_at": "2026-12-04T12:24:36+00:00",
   "events": [
@@ -68,25 +67,31 @@
         },
         "total_tokens": 9211
       }
+    },
+    {
+      "model": "gpt-6-luna",
+      "stage": "review2",
+      "usage": {
+        "completion_tokens": 514,
+        "completion_tokens_details": {
+          "accepted_prediction_tokens": 0,
+          "audio_tokens": 0,
+          "reasoning_tokens": 482,
+          "rejected_prediction_tokens": 0
+        },
+        "prompt_tokens": 6383,
+        "prompt_tokens_details": {
+          "audio_tokens": 0,
+          "cache_write_tokens": 5280,
+          "cached_tokens": 1100
+        },
+        "total_tokens": 6897
+      }
     }
   ],
   "failure_kind": "structured_response",
-  "findings": [
-    {
-      "location": "Ayat kutipan, Yesaya 41:10",
-      "severity": "major",
-      "source_quote": "“I will uphold thee with the right hand of my righteousness”",
-      "suggested_fix": "Ganti bagian akhir kutipan menjadi “Aku akan menopang engkau dengan tangan kanan-Ku yang adil” agar makna righteousness tetap terjaga.",
-      "translation_quote": "“Aku akan menopang engkau dengan tangan kanan-Ku yang membawa kemenangan”"
-    },
-    {
-      "location": "Paragraf tentang dukungan doa; tiga sebutan “lady”",
-      "severity": "minor",
-      "source_quote": "“One lady told me”; “Another lady, whom I don’t personally know”; “Another lady I don’t personally know”",
-      "suggested_fix": "Ganti “Seorang ibu” / “Seorang ibu lain” menjadi “Seorang perempuan” / “Seorang perempuan lain” pada ketiga kemunculan; sumber tidak menyebut mereka sebagai ibu.",
-      "translation_quote": "“Seorang ibu berkata kepada saya”; “Seorang ibu lain, yang tidak saya kenal secara pribadi”; “Seorang ibu lain yang tidak saya kenal secara pribadi”"
-    }
-  ],
+  "findings": [],
+  "finished_at": "2026-12-29T21:03:40+00:00",
   "id": "475e5d908e8f6d76eac1b524cced0060",
   "issue_id": "5f14401b-358f-4995-8dfe-a5c590c7cf33",
   "language": "ind",
@@ -175,7 +180,7 @@
     }
   },
   "protected": false,
-  "quality_score": 93,
+  "quality_score": 99,
   "rejection_reason": "Audit the full candidate against the authoritative English and substantiate each finding",
   "review_attempts": 2,
   "review_model": "gpt-6-luna",
@@ -195,7 +200,7 @@
     "total_reserved_usd": 0.08867,
     "version": 1
   },
-  "status": "in_batch",
+  "status": "complete",
   "translation_attempts": 2,
   "translation_key": "1d24a8e982b7373c186a2a8cd0ccd23280adffed1eaee64ff6ae2b714a6c0823",
   "translation_model_actual": "gpt-6-luna"

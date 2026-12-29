@@ -1,0 +1,21 @@
+{
+  "findings": [
+    {
+      "location": "Article, paragraph 2",
+      "severity": "minor",
+      "source_quote": "“our family thrived”",
+      "suggested_fix": "„Unsere Familie blühte auf.“",
+      "translation_quote": "„kam unsere Familie gut zurecht“"
+    },
+    {
+      "location": "Article, paragraph 2",
+      "severity": "minor",
+      "source_quote": "“to a captive audience”",
+      "suggested_fix": "„vor einem Publikum, das nicht einfach weggehen konnte“",
+      "translation_quote": "„ein aufnahmebereites Publikum“"
+    }
+  ],
+  "outcome": "complete",
+  "reason": null,
+  "stage": "terminal"
+}

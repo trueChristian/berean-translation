@@ -5,7 +5,6 @@
   "autonomous_recovery": false,
   "base_html_sha256": null,
   "base_metadata_sha256": null,
-  "batch": "8f6ddd12cb96486892534c64f8961ad5",
   "campaign": "auto-7b6003d0ed86329482c50ebb2647951fb6a770eaa0f8e522466c5afc2e0a1b2e",
   "created_at": "2026-12-04T12:24:35+00:00",
   "events": [
@@ -68,32 +67,39 @@
         },
         "total_tokens": 5729
       }
+    },
+    {
+      "model": "gpt-6-luna",
+      "stage": "review2",
+      "usage": {
+        "completion_tokens": 620,
+        "completion_tokens_details": {
+          "accepted_prediction_tokens": 0,
+          "audio_tokens": 0,
+          "reasoning_tokens": 512,
+          "rejected_prediction_tokens": 0
+        },
+        "prompt_tokens": 4158,
+        "prompt_tokens_details": {
+          "audio_tokens": 0,
+          "cache_write_tokens": 3055,
+          "cached_tokens": 1100
+        },
+        "total_tokens": 4778
+      }
     }
   ],
   "failure_kind": "structured_response",
   "findings": [
     {
-      "location": "Zimbabwe letter, greeting",
-      "severity": "major",
-      "source_quote": "“our soon coming Lord and Savior of this world”",
-      "suggested_fix": "… i vår Herre og frelsers navn, som snart kommer, verdens frelser!",
-      "translation_quote": "“han som snart kommer for å frelse denne verden”"
-    },
-    {
-      "location": "Title",
+      "location": "Second letter, paragraph beginning “I want to take this opportunity”",
       "severity": "minor",
-      "source_quote": "“Precious Letters from Our Readers”",
-      "suggested_fix": "“Dyrebare brev fra leserne våre”",
-      "translation_quote": "“Kjære brev fra leserne våre”"
-    },
-    {
-      "location": "Bullet list, fifth item",
-      "severity": "minor",
-      "source_quote": "“A word of encouragement or counsel about The Remnant, or any section of it.”",
-      "suggested_fix": "“Et oppmuntrende ord eller et råd om <em>Resten</em> eller en hvilken som helst del av det.”",
-      "translation_quote": "“Noen oppmuntrende eller råd om <em>Resten</em>, eller en hvilken som helst del av det.”"
+      "source_quote": "The pages of faith, brokeness, commitment and evangelism",
+      "suggested_fix": "Sidene om tro, brokenhet, overgivelse og evangelisering",
+      "translation_quote": "Sidene om tro, sårbarhet, overgivelse og evangelisering"
     }
   ],
+  "finished_at": "2026-12-29T21:03:31+00:00",
   "id": "2546b3942885199fed73686c4e06c417",
   "issue_id": "58e5607a-c1e0-472f-9c84-1527f23cc887",
   "language": "nob",
@@ -182,7 +188,7 @@
     }
   },
   "protected": false,
-  "quality_score": 93,
+  "quality_score": 98,
   "rejection_reason": "Audit the full candidate against the authoritative English and substantiate each finding",
   "review_attempts": 2,
   "review_model": "gpt-6-luna",
@@ -202,7 +208,7 @@
     "total_reserved_usd": 0.087223,
     "version": 1
   },
-  "status": "in_batch",
+  "status": "complete",
   "translation_attempts": 2,
   "translation_key": "d1f6d4165e357ac97348d1ebcb57a958f9a585dbbb022820712e8b705821ee03",
   "translation_model_actual": "gpt-6-luna"

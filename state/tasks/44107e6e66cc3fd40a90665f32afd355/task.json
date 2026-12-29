@@ -5,7 +5,6 @@
   "autonomous_recovery": false,
   "base_html_sha256": null,
   "base_metadata_sha256": null,
-  "batch": "8f6ddd12cb96486892534c64f8961ad5",
   "campaign": "auto-7b6003d0ed86329482c50ebb2647951fb6a770eaa0f8e522466c5afc2e0a1b2e",
   "created_at": "2026-12-04T12:24:36+00:00",
   "events": [
@@ -68,32 +67,31 @@
         },
         "total_tokens": 11230
       }
+    },
+    {
+      "model": "gpt-6-luna",
+      "stage": "review2",
+      "usage": {
+        "completion_tokens": 323,
+        "completion_tokens_details": {
+          "accepted_prediction_tokens": 0,
+          "audio_tokens": 0,
+          "reasoning_tokens": 291,
+          "rejected_prediction_tokens": 0
+        },
+        "prompt_tokens": 7651,
+        "prompt_tokens_details": {
+          "audio_tokens": 0,
+          "cache_write_tokens": 6548,
+          "cached_tokens": 1100
+        },
+        "total_tokens": 7974
+      }
     }
   ],
   "failure_kind": "structured_response",
-  "findings": [
-    {
-      "location": "HTML, section « L’influence chrétienne de sa mère », paragraphe sur le mariage de Samuel",
-      "severity": "major",
-      "source_quote": "“This commitment eventually brought the rewards of a long and happy marriage to a godly soldier in the Salvation Army.”",
-      "suggested_fix": "Remplacer « avec un soldat pieux de l’Armée du Salut » par « avec une soldate pieuse de l’Armée du Salut » afin de préserver le fait que Samuel épousa une femme.",
-      "translation_quote": "« Cet engagement lui apporta finalement la récompense d’un long et heureux mariage avec un soldat pieux de l’Armée du Salut. »"
-    },
-    {
-      "location": "Métadonnée section",
-      "severity": "minor",
-      "source_quote": "“Home Histories”",
-      "suggested_fix": "Employer une formulation française plus directe, par exemple « Histoires familiales », plutôt que de présenter la rubrique comme appartenant à la page d’accueil.",
-      "translation_quote": "« Histoires de la rubrique Accueil »"
-    },
-    {
-      "location": "HTML, paragraphe final",
-      "severity": "minor",
-      "source_quote": "“the importance of every move we make in the lives of our children”",
-      "suggested_fix": "Remplacer « chaque décision que nous prenons » par « chaque démarche que nous faisons » pour conserver le sens plus large de « move ».",
-      "translation_quote": "« l’importance de chaque décision que nous prenons dans la vie de nos enfants »"
-    }
-  ],
+  "findings": [],
+  "finished_at": "2026-12-29T21:03:39+00:00",
   "id": "44107e6e66cc3fd40a90665f32afd355",
   "issue_id": "5f14401b-358f-4995-8dfe-a5c590c7cf33",
   "language": "fra",
@@ -182,7 +180,7 @@
     }
   },
   "protected": false,
-  "quality_score": 92,
+  "quality_score": 99,
   "rejection_reason": "Audit the full candidate against the authoritative English and substantiate each finding",
   "review_attempts": 2,
   "review_model": "gpt-6-luna",
@@ -202,7 +200,7 @@
     "total_reserved_usd": 0.08957,
     "version": 1
   },
-  "status": "in_batch",
+  "status": "complete",
   "translation_attempts": 2,
   "translation_key": "9f85c813e8631d480d043f6a51a33c08557885370df963640cdcb02485da9c3f",
   "translation_model_actual": "gpt-6-luna"

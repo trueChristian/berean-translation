@@ -1,0 +1,14 @@
+{
+  "findings": [
+    {
+      "location": "Siste avsnitt, sitat fra Lukas 11:27–28",
+      "severity": "major",
+      "source_quote": "“Yea rather, blessed are they that hear the word of God, and keep it.”",
+      "suggested_fix": "«Ja, salige er de som hører Guds ord og tar vare på det.»",
+      "translation_quote": "«Nei, salige er de som hører Guds ord og tar vare på det.»"
+    }
+  ],
+  "outcome": "not_ready",
+  "reason": "Final review failed; a recovery continuation must pass admission",
+  "stage": "terminal"
+}

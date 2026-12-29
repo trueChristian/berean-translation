@@ -1,0 +1,32 @@
+{
+  "received_at": "2026-12-29T21:03:45+00:00",
+  "response": {
+    "content": "{\"findings\":[{\"location\":\"HTML, paragraph 9\",\"severity\":\"minor\",\"source_quote\":\"they arrived at the folks’ place where they were planning to stay for the night\",\"suggested_fix\":\"Un peu avant l’heure du souper, ils arrivèrent chez leurs hôtes, où ils prévoyaient de passer la nuit.\",\"translation_quote\":\"ils arrivèrent chez les gens où ils prévoyaient de passer la nuit\"}],\"findings_complete\":true,\"passed\":true,\"score\":98}",
+    "content_bytes": 433,
+    "content_evidence_truncated": false,
+    "content_sha256": "e8510b93b049d60356756f8068c1fb14b17df76e989a98bfa5451b59fe27d75b",
+    "finish_reason": "stop",
+    "model": "gpt-6-luna",
+    "outcome": "structured_response",
+    "provider_failure": null,
+    "usage": {
+      "completion_tokens": 627,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 512,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 3414,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 2311,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 4041
+    }
+  },
+  "review_attempts": 2,
+  "stage": "review2",
+  "translation_attempts": 2
+}

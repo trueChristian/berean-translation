@@ -1,0 +1,32 @@
+{
+  "received_at": "2026-12-29T21:03:43+00:00",
+  "response": {
+    "content": "{\"findings\":[{\"location\":\"Paragraph 10\",\"severity\":\"minor\",\"source_quote\":\"The people rejoiced and patted one another’s backs.\",\"suggested_fix\":\"Watu walishangilia na kupigana-piga migongoni kwa furaha.\",\"translation_quote\":\"Watu walishangilia na kupigana mabega kwa furaha.\"},{\"location\":\"Paragraph 11\",\"severity\":\"minor\",\"source_quote\":\"“Whew, that was close!”\",\"suggested_fix\":\"“Lo, tumenusurika chupuchupu!”\",\"translation_quote\":\"“Lo, tulikuwa karibu sana!”\"},{\"location\":\"Paragraph 5\",\"severity\":\"minor\",\"source_quote\":\"his flashy red fire trucks sped to the scene.\",\"suggested_fix\":\"magari yake mekundu ya kuzima moto yenye mwonekano wa kuvutia yalikimbia hadi eneo hilo.\",\"translation_quote\":\"magari yake mekundu ya kifahari ya kuzima moto yalikimbia hadi eneo hilo.\"}],\"findings_complete\":true,\"passed\":true,\"score\":96}",
+    "content_bytes": 841,
+    "content_evidence_truncated": false,
+    "content_sha256": "91078686bd385a2e4264a40bc055b253e3aa935666d81e99c310f820b93d3228",
+    "finish_reason": "stop",
+    "model": "gpt-6-luna",
+    "outcome": "structured_response",
+    "provider_failure": null,
+    "usage": {
+      "completion_tokens": 807,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 575,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 5253,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 4150,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 6060
+    }
+  },
+  "review_attempts": 2,
+  "stage": "review2",
+  "translation_attempts": 2
+}

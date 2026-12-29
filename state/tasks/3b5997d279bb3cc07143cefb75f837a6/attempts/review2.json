@@ -1,0 +1,32 @@
+{
+  "received_at": "2026-12-29T21:03:37+00:00",
+  "response": {
+    "content": "{\"findings\":[{\"location\":\"Paragraph beginning “Amy was the oldest of seven children”\",\"severity\":\"minor\",\"source_quote\":\"“She developed skills of gentle comfort and care. She had a touch that so ministered to the ailing ones”\",\"suggested_fix\":\"Replace “Sy het ’n aanraking gehad wat die siekes so tot diens was” with “Sy het ’n besondere vermoë gehad om siekes sagkens te vertroos en te versorg.”\",\"translation_quote\":\"“Sy het vaardighede ontwikkel om hulle sagkens te vertroos en te versorg. Sy het ’n aanraking gehad wat die siekes so tot diens was”\"}],\"findings_complete\":true,\"passed\":true,\"score\":98}",
+    "content_bytes": 632,
+    "content_evidence_truncated": false,
+    "content_sha256": "a6a52f969043fdaa6d59e012eca57107c179c21e4b832372deea347cf6cfb454",
+    "finish_reason": "stop",
+    "model": "gpt-6-luna",
+    "outcome": "structured_response",
+    "provider_failure": null,
+    "usage": {
+      "completion_tokens": 848,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 675,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 8693,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 7590,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 9541
+    }
+  },
+  "review_attempts": 2,
+  "stage": "review2",
+  "translation_attempts": 2
+}

@@ -5,7 +5,6 @@
   "autonomous_recovery": false,
   "base_html_sha256": null,
   "base_metadata_sha256": null,
-  "batch": "8f6ddd12cb96486892534c64f8961ad5",
   "campaign": "auto-7b6003d0ed86329482c50ebb2647951fb6a770eaa0f8e522466c5afc2e0a1b2e",
   "created_at": "2026-12-04T12:24:35+00:00",
   "events": [
@@ -68,18 +67,46 @@
         },
         "total_tokens": 9686
       }
+    },
+    {
+      "model": "gpt-6-luna",
+      "stage": "review2",
+      "usage": {
+        "completion_tokens": 852,
+        "completion_tokens_details": {
+          "accepted_prediction_tokens": 0,
+          "audio_tokens": 0,
+          "reasoning_tokens": 715,
+          "rejected_prediction_tokens": 0
+        },
+        "prompt_tokens": 6846,
+        "prompt_tokens_details": {
+          "audio_tokens": 0,
+          "cache_write_tokens": 5743,
+          "cached_tokens": 1100
+        },
+        "total_tokens": 7698
+      }
     }
   ],
   "failure_kind": "structured_response",
   "findings": [
     {
-      "location": "Absatz über die Geburt in den USA",
-      "severity": "major",
-      "source_quote": "“where our stateside midwife helped deliver a healthy baby boy”",
-      "suggested_fix": "Ersetze „unsere Hebamme vor Ort“ durch „unsere Hebamme in den USA“: „… wo unsere Hebamme in den USA half, einen gesunden Jungen zur Welt zu bringen.“",
-      "translation_quote": "„wo unsere Hebamme vor Ort einen gesunden Jungen zur Welt brachte“"
+      "location": "Article, paragraph 2",
+      "severity": "minor",
+      "source_quote": "“our family thrived”",
+      "suggested_fix": "„Unsere Familie blühte auf.“",
+      "translation_quote": "„kam unsere Familie gut zurecht“"
+    },
+    {
+      "location": "Article, paragraph 2",
+      "severity": "minor",
+      "source_quote": "“to a captive audience”",
+      "suggested_fix": "„vor einem Publikum, das nicht einfach weggehen konnte“",
+      "translation_quote": "„ein aufnahmebereites Publikum“"
     }
   ],
+  "finished_at": "2026-12-29T21:03:40+00:00",
   "id": "47a8039690ba24bf0f6787326062c67c",
   "issue_id": "5b37aca8-4c81-5079-80f9-33af1c139beb",
   "language": "deu",
@@ -168,7 +195,7 @@
     }
   },
   "protected": false,
-  "quality_score": 94,
+  "quality_score": 98,
   "rejection_reason": "Audit the full candidate against the authoritative English and substantiate each finding",
   "review_attempts": 2,
   "review_model": "gpt-6-luna",
@@ -188,7 +215,7 @@
     "total_reserved_usd": 0.089099,
     "version": 1
   },
-  "status": "in_batch",
+  "status": "complete",
   "translation_attempts": 2,
   "translation_key": "7d58362ec63d24882d6bf00d5552cb5923098a1e3f76f478580498944f689acc",
   "translation_model_actual": "gpt-6-luna"

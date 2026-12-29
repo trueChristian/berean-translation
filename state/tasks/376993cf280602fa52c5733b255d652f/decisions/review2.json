@@ -1,0 +1,14 @@
+{
+  "findings": [
+    {
+      "location": "본문, “유혹” 절의 1 Corinthians 6:19–20 인용",
+      "severity": "minor",
+      "source_quote": "“glorify God in your body, and in your spirit, which are God's”",
+      "suggested_fix": "인용 끝에 “너희 몸과 영은 하나님의 것이니”에 해당하는 내용을 덧붙여, 몸과 영이 하나님께 속한다는 뜻도 살려 주세요.",
+      "translation_quote": "“너희 몸과 영으로 하나님께 영광을 돌리라.”"
+    }
+  ],
+  "outcome": "quality_pass",
+  "reason": null,
+  "stage": "review2"
+}

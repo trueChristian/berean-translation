@@ -1,0 +1,32 @@
+{
+  "received_at": "2026-12-29T21:03:37+00:00",
+  "response": {
+    "content": "{\"findings\":[{\"location\":\"HTML, paragraph beginning \\\"כאשר התשובה האמיתית הזאת מתרחשת\\\"\",\"severity\":\"minor\",\"source_quote\":\"until the Holy Spirit stops showing us specific things\",\"suggested_fix\":\"להחליף את \\\"רוח הקודש מפסיק\\\" ב־\\\"רוח הקודש מפסיקה\\\" כדי להתאים את הפועל למין הדקדוקי של \\\"רוח\\\".\",\"translation_quote\":\"אנו נשארים שם עד שרוח הקודש מפסיק להראות לנו דברים מסוימים\"} ,{\"location\":\"HTML, paragraph beginning \\\"סכנה נוספת שעלינו להיות מודעים לה\\\"\",\"severity\":\"minor\",\"source_quote\":\"If a person is one with God, they should be considered one with the people of God.\",\"suggested_fix\":\"לנסח: \\\"אם אדם מאוחד עם אלוהים, יש לראות בו אחד מאנשי אלוהים.\\\"\",\"translation_quote\":\"אם אדם אחד עם אלוהים, יש לראות בו אחד עם עם אלוהים.\"}],\"findings_complete\":true,\"passed\":true,\"score\":98}",
+    "content_bytes": 1039,
+    "content_evidence_truncated": false,
+    "content_sha256": "17a9518f12d6016ff53781fcdf4faec711586fce67af751d7cc94e77d2bdfd06",
+    "finish_reason": "stop",
+    "model": "gpt-6-luna",
+    "outcome": "structured_response",
+    "provider_failure": null,
+    "usage": {
+      "completion_tokens": 960,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 717,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 11191,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 10088,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 12151
+    }
+  },
+  "review_attempts": 2,
+  "stage": "review2",
+  "translation_attempts": 2
+}

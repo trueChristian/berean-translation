@@ -5,7 +5,6 @@
   "autonomous_recovery": false,
   "base_html_sha256": null,
   "base_metadata_sha256": null,
-  "batch": "8f6ddd12cb96486892534c64f8961ad5",
   "campaign": "auto-7b6003d0ed86329482c50ebb2647951fb6a770eaa0f8e522466c5afc2e0a1b2e",
   "created_at": "2026-12-04T12:24:35+00:00",
   "events": [
@@ -68,18 +67,46 @@
         },
         "total_tokens": 8688
       }
+    },
+    {
+      "model": "gpt-6-luna",
+      "stage": "review2",
+      "usage": {
+        "completion_tokens": 703,
+        "completion_tokens_details": {
+          "accepted_prediction_tokens": 0,
+          "audio_tokens": 0,
+          "reasoning_tokens": 530,
+          "rejected_prediction_tokens": 0
+        },
+        "prompt_tokens": 5990,
+        "prompt_tokens_details": {
+          "audio_tokens": 0,
+          "cache_write_tokens": 4887,
+          "cached_tokens": 1100
+        },
+        "total_tokens": 6693
+      }
     }
   ],
   "failure_kind": "structured_response",
   "findings": [
     {
-      "location": "Абзац о приезде Зака Пунена",
-      "severity": "major",
-      "source_quote": "Brother Zac Poonen from India arrived from the States, where he had been preaching.",
-      "suggested_fix": "Брат Зак Пунен из Индии приехал из США, где он проповедовал.",
-      "translation_quote": "из США приехал брат Зак Пунен из Индии, где он проповедовал"
+      "location": "Абзац 3",
+      "severity": "minor",
+      "source_quote": "turned into colony farms",
+      "suggested_fix": "Заменить «колониальные фермы» на «фермы при колониях» или «фермы колоний».",
+      "translation_quote": "превращены в колониальные фермы"
+    },
+    {
+      "location": "Абзац о крещении в воскресенье",
+      "severity": "minor",
+      "source_quote": "the sweet presence of God",
+      "suggested_fix": "Заменить «сладостное присутствие Бога» на более естественное «благодатное присутствие Бога».",
+      "translation_quote": "сладостное присутствие Бога"
     }
   ],
+  "finished_at": "2026-12-29T21:03:44+00:00",
   "id": "5f6911a86698c518578e82091fbdf065",
   "issue_id": "5a267233-b126-4092-a82b-2cd2ed4884af",
   "language": "rus",
@@ -168,7 +195,7 @@
     }
   },
   "protected": false,
-  "quality_score": 94,
+  "quality_score": 98,
   "rejection_reason": "Audit the full candidate against the authoritative English and substantiate each finding",
   "review_attempts": 2,
   "review_model": "gpt-6-luna",
@@ -188,7 +215,7 @@
     "total_reserved_usd": 0.088505,
     "version": 1
   },
-  "status": "in_batch",
+  "status": "complete",
   "translation_attempts": 2,
   "translation_key": "aee563d4e51bcbea4dfb1c6c378f883ed6d03701d1b012873b62b0365ad9d924",
   "translation_model_actual": "gpt-6-luna"

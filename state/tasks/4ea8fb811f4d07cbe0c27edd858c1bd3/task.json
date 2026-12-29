@@ -5,7 +5,6 @@
   "autonomous_recovery": false,
   "base_html_sha256": null,
   "base_metadata_sha256": null,
-  "batch": "8f6ddd12cb96486892534c64f8961ad5",
   "campaign": "auto-7b6003d0ed86329482c50ebb2647951fb6a770eaa0f8e522466c5afc2e0a1b2e",
   "created_at": "2026-12-04T12:24:36+00:00",
   "events": [
@@ -68,25 +67,46 @@
         },
         "total_tokens": 7138
       }
+    },
+    {
+      "model": "gpt-6-luna",
+      "stage": "review2",
+      "usage": {
+        "completion_tokens": 945,
+        "completion_tokens_details": {
+          "accepted_prediction_tokens": 0,
+          "audio_tokens": 0,
+          "reasoning_tokens": 751,
+          "rejected_prediction_tokens": 0
+        },
+        "prompt_tokens": 4886,
+        "prompt_tokens_details": {
+          "audio_tokens": 0,
+          "cache_write_tokens": 3783,
+          "cached_tokens": 1100
+        },
+        "total_tokens": 5831
+      }
     }
   ],
   "failure_kind": "structured_response",
   "findings": [
     {
-      "location": "Poem, final line",
-      "severity": "major",
-      "source_quote": "So weep or sigh because I'm blind, / I cannot, nor I won't.",
-      "suggested_fix": "Moet dus huil of sug omdat ek blind is; ek kan nie, en ek wil ook nie.",
-      "translation_quote": "Moet dus nie huil of sug omdat ek blind is nie, / ek kan nie, en ek wil ook nie."
+      "location": "Opening Scripture quotation",
+      "severity": "minor",
+      "source_quote": "“having our hearts sprinkled from an evil conscience”",
+      "suggested_fix": "Remove the added idea of cleansing: “met ons harte besprinkel van ’n bose gewete”",
+      "translation_quote": "“met ons harte besprinkel en gereinig van ’n bose gewete”"
     },
     {
-      "location": "Figure caption, credit label before Phoebe P. Knapp, 1873",
-      "severity": "major",
-      "source_quote": "Lyrics: Phoebe P. Knapp, 1873",
-      "suggested_fix": "Woorde:<br>\\n    Phoebe P. Knapp, 1873",
-      "translation_quote": "Musiek:<br>\\n    Phoebe P. Knapp, 1873"
+      "location": "Figure caption, label before Phoebe P. Knapp",
+      "severity": "minor",
+      "source_quote": "“Lyrics:<br> Phoebe P. Knapp, 1873”",
+      "suggested_fix": "Translate this label as “Lirieke:” to distinguish it from the preceding “Woorde:” label.",
+      "translation_quote": "“Woorde:<br> Phoebe P. Knapp, 1873”"
     }
   ],
+  "finished_at": "2026-12-29T21:03:41+00:00",
   "id": "4ea8fb811f4d07cbe0c27edd858c1bd3",
   "issue_id": "5b37aca8-4c81-5079-80f9-33af1c139beb",
   "language": "afr",
@@ -175,7 +195,7 @@
     }
   },
   "protected": false,
-  "quality_score": 91,
+  "quality_score": 97,
   "rejection_reason": "Audit the full candidate against the authoritative English and substantiate each finding",
   "review_attempts": 2,
   "review_model": "gpt-6-luna",
@@ -195,7 +215,7 @@
     "total_reserved_usd": 0.087688,
     "version": 1
   },
-  "status": "in_batch",
+  "status": "complete",
   "translation_attempts": 2,
   "translation_key": "0ea1ebb825817c9400b89219418ac3b672692f3265fe797ef71d5ffd972d635c",
   "translation_model_actual": "gpt-6-luna"

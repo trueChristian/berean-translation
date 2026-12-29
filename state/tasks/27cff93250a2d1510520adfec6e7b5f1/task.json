@@ -5,7 +5,6 @@
   "autonomous_recovery": false,
   "base_html_sha256": null,
   "base_metadata_sha256": null,
-  "batch": "8f6ddd12cb96486892534c64f8961ad5",
   "campaign": "auto-7b6003d0ed86329482c50ebb2647951fb6a770eaa0f8e522466c5afc2e0a1b2e",
   "created_at": "2026-12-04T12:24:36+00:00",
   "events": [
@@ -68,18 +67,47 @@
         },
         "total_tokens": 17742
       }
+    },
+    {
+      "model": "gpt-6-luna",
+      "stage": "review2",
+      "usage": {
+        "completion_tokens": 1315,
+        "completion_tokens_details": {
+          "accepted_prediction_tokens": 0,
+          "audio_tokens": 0,
+          "reasoning_tokens": 1127,
+          "rejected_prediction_tokens": 0
+        },
+        "prompt_tokens": 12088,
+        "prompt_tokens_details": {
+          "audio_tokens": 0,
+          "cache_write_tokens": 10985,
+          "cached_tokens": 1100
+        },
+        "total_tokens": 13403
+      }
     }
   ],
-  "failure_kind": "structured_response",
+  "failure": "Final review failed; a recovery continuation must pass admission",
+  "failure_kind": "quality_rejection",
   "findings": [
     {
-      "location": "全文：第4段；“Should Doctors be trusted without question?”标题及首段；“Can Herbs be evil?”第11、12、15、16、18项",
+      "location": "第3段",
       "severity": "major",
-      "source_quote": "“conventional medicine”; “conventional doctor”; “conventional drugs”",
-      "suggested_fix": "将这些语境中的“传统医学／传统医生／传统药物”改为“常规医学／常规医生／常规药物”（或依句意用“现代常规医疗”），以区别于草药疗法和传统疗法。",
-      "translation_quote": "“传统医学”“传统医生”“传统药物”"
+      "source_quote": "who were my siblings through adoption.",
+      "suggested_fix": "将“他们是我收养的兄弟姐妹”改为“他们是通过收养成为我兄弟姐妹的”。",
+      "translation_quote": "他们是我收养的兄弟姐妹。"
+    },
+    {
+      "location": "第19项",
+      "severity": "major",
+      "source_quote": "use of the black box (radionics)",
+      "suggested_fix": "将“放射电子学”改为“雷迪奥尼克斯（radionics）”或其他能准确指称 radionics 的译法。",
+      "translation_quote": "黑盒子（放射电子学）"
     }
   ],
+  "finished_at": "2026-12-29T21:03:31+00:00",
   "id": "27cff93250a2d1510520adfec6e7b5f1",
   "issue_id": "5b37aca8-4c81-5079-80f9-33af1c139beb",
   "language": "cmn",
@@ -168,7 +196,7 @@
     }
   },
   "protected": false,
-  "quality_score": 89,
+  "quality_score": 92,
   "rejection_reason": "Audit the full candidate against the authoritative English and substantiate each finding",
   "review_attempts": 2,
   "review_model": "gpt-6-luna",
@@ -188,7 +216,7 @@
     "total_reserved_usd": 0.129087,
     "version": 1
   },
-  "status": "in_batch",
+  "status": "not_ready",
   "translation_attempts": 2,
   "translation_key": "f9ce01e9481ef7fd15de40f092892d57626f0060453fa06f0ddfa2a9c90bc75b",
   "translation_model_actual": "gpt-6-luna"

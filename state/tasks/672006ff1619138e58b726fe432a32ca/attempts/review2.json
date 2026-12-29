@@ -1,0 +1,32 @@
+{
+  "received_at": "2026-12-29T21:03:45+00:00",
+  "response": {
+    "content": "{\"findings\":[{\"location\":\"Part 2, stanza beginning “In them let all mankind behold”\",\"severity\":\"major\",\"source_quote\":\"Mighty their envious woes to move,\",\"suggested_fix\":\"mächtig, ihre neidvollen Leiden aufzuwühlen,\",\"translation_quote\":\"mächtig, den Neid ihrer Gegner zu wecken,\"}],\"findings_complete\":true,\"passed\":false,\"score\":94}",
+    "content_bytes": 343,
+    "content_evidence_truncated": false,
+    "content_sha256": "957a9dce3660a6c1d2787ab03484111b9a2a4aa97b8a753e57dd483116edba82",
+    "finish_reason": "stop",
+    "model": "gpt-6-luna",
+    "outcome": "structured_response",
+    "provider_failure": null,
+    "usage": {
+      "completion_tokens": 823,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 718,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 4988,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 3885,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 5811
+    }
+  },
+  "review_attempts": 2,
+  "stage": "review2",
+  "translation_attempts": 2
+}

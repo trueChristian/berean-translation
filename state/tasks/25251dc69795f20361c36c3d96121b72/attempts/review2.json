@@ -1,0 +1,32 @@
+{
+  "received_at": "2026-12-29T21:03:30+00:00",
+  "response": {
+    "content": "{\"findings\":[{\"location\":\"HTML, paragraph 3\",\"severity\":\"minor\",\"source_quote\":\"He constantly experienced Psalm 45:2\",\"suggested_fix\":\"Daima alitimiza maneno ya Zaburi 45:2:\",\"translation_quote\":\"Alipitia daima maneno ya Zaburi 45:2\"}],\"findings_complete\":true,\"passed\":true,\"score\":98}",
+    "content_bytes": 286,
+    "content_evidence_truncated": false,
+    "content_sha256": "4552f8b3e4e13b72490ab17ad305c10486a4af1a3b9fbe2edca7b72fe98c8a4a",
+    "finish_reason": "stop",
+    "model": "gpt-6-luna",
+    "outcome": "structured_response",
+    "provider_failure": null,
+    "usage": {
+      "completion_tokens": 607,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 512,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 4236,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 3133,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 4843
+    }
+  },
+  "review_attempts": 2,
+  "stage": "review2",
+  "translation_attempts": 2
+}

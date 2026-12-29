@@ -1,0 +1,14 @@
+{
+  "findings": [
+    {
+      "location": "Article HTML, quotation beginning “But is this all?”, first paragraph",
+      "severity": "minor",
+      "source_quote": "could possibly see of the travail of His soul and be satisfied",
+      "suggested_fix": "Replace “die moeite van sy siel” with “die lyding van sy siel” to convey “the travail of His soul” in context.",
+      "translation_quote": "die moeite van sy siel sou aanskou en tevrede sou wees"
+    }
+  ],
+  "outcome": "quality_pass",
+  "reason": null,
+  "stage": "review2"
+}

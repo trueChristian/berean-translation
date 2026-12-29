@@ -5,7 +5,6 @@
   "autonomous_recovery": false,
   "base_html_sha256": null,
   "base_metadata_sha256": null,
-  "batch": "8f6ddd12cb96486892534c64f8961ad5",
   "campaign": "auto-7b6003d0ed86329482c50ebb2647951fb6a770eaa0f8e522466c5afc2e0a1b2e",
   "created_at": "2026-12-04T12:24:35+00:00",
   "events": [
@@ -68,18 +67,47 @@
         },
         "total_tokens": 12433
       }
+    },
+    {
+      "model": "gpt-6-luna",
+      "stage": "review2",
+      "usage": {
+        "completion_tokens": 901,
+        "completion_tokens_details": {
+          "accepted_prediction_tokens": 0,
+          "audio_tokens": 0,
+          "reasoning_tokens": 665,
+          "rejected_prediction_tokens": 0
+        },
+        "prompt_tokens": 8467,
+        "prompt_tokens_details": {
+          "audio_tokens": 0,
+          "cache_write_tokens": 7364,
+          "cached_tokens": 1100
+        },
+        "total_tokens": 9368
+      }
     }
   ],
-  "failure_kind": "structured_response",
+  "failure": "Final review failed; a recovery continuation must pass admission",
+  "failure_kind": "quality_rejection",
   "findings": [
     {
-      "location": "Citatet ur Jesaja 44:3–4",
+      "location": "Isaiah 44:3–4 quotation, third and fourth lines",
       "severity": "major",
-      "source_quote": "“And they shall spring up among the grass, / As willows by the water courses.”",
-      "suggested_fix": "Ändra “som pilar vid vattenbäckar” till “som pilträd vid vattenbäckar” så att bilden av pilträd bevaras.",
-      "translation_quote": "“De ska skjuta upp bland gräset, / som pilar vid vattenbäckar.”"
+      "source_quote": "I will pour My Spirit upon thy seed, / And My blessing upon thine offspring:",
+      "suggested_fix": "Jag ska hälla min Ande över hans avkomma,<br>och min välsignelse över hans efterkommande:",
+      "translation_quote": "Jag ska hälla min Ande över dina barn, / och min välsignelse över dina efterkommande:"
+    },
+    {
+      "location": "The Power of Godly Exercises, final bullet",
+      "severity": "major",
+      "source_quote": "She also started a weekly class with the mill girls of the city. These were young factory workers.",
+      "suggested_fix": "Hon startade också en veckoklass för stadens unga fabriksarbetare.",
+      "translation_quote": "Hon startade också en veckoklass för stadens flickor som arbetade i kvarnen. De var unga fabriksarbetare."
     }
   ],
+  "finished_at": "2026-12-29T21:03:33+00:00",
   "id": "2d8e10fa9d81afeae7949c3a1a008514",
   "issue_id": "5a267233-b126-4092-a82b-2cd2ed4884af",
   "language": "swe",
@@ -168,7 +196,7 @@
     }
   },
   "protected": false,
-  "quality_score": 93,
+  "quality_score": 92,
   "rejection_reason": "Audit the full candidate against the authoritative English and substantiate each finding",
   "review_attempts": 2,
   "review_model": "gpt-6-luna",
@@ -188,7 +216,7 @@
     "total_reserved_usd": 0.089995,
     "version": 1
   },
-  "status": "in_batch",
+  "status": "not_ready",
   "translation_attempts": 2,
   "translation_key": "6f3bcc1cfeed301f756d83da49eb73b0e242aaebb8ebcae6e84879a63c442724",
   "translation_model_actual": "gpt-6-luna"

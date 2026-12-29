@@ -1,0 +1,38 @@
+{
+  "provenance": {
+    "model": "gpt-6-luna",
+    "request_id": "4e6d0e43-d7b6-4a85-8db4-5341d2729b3d",
+    "response_id": "chatcmpl-F0YVOdycavSeuDVjSVSmc0GSH0Itc",
+    "usage": {
+      "completion_tokens": 778,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 676,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 2271,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 1168,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 3049
+    }
+  },
+  "received_at": "2026-12-29T21:03:47+00:00",
+  "result": {
+    "findings": [
+      {
+        "location": "HTML, lyrics, fifth stanza, first line",
+        "severity": "minor",
+        "source_quote": "Oh, what grace and high promotion,",
+        "suggested_fix": "О, какая благодать и какое высокое возвышение —",
+        "translation_quote": "О, какая благодать и высокое призвание —"
+      }
+    ],
+    "findings_complete": true,
+    "passed": true,
+    "score": 98
+  }
+}

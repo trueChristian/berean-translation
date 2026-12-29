@@ -1,0 +1,14 @@
+{
+  "findings": [
+    {
+      "location": "Part 2, stanza beginning “In them let all mankind behold”",
+      "severity": "major",
+      "source_quote": "“Mighty their envious woes to move,”",
+      "suggested_fix": "Revisit this line and translate the printed wording without adding the idea that their troubles cause envy; preserve the sense of “mighty” and “to move” in context.",
+      "translation_quote": "“Waamshwe wivu mkubwa kwa taabu zao,”"
+    }
+  ],
+  "outcome": "quality_rejection",
+  "reason": null,
+  "stage": "review2"
+}

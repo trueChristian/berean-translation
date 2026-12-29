@@ -1,0 +1,14 @@
+{
+  "findings": [
+    {
+      "location": "Paragraph beginning «Για να κατανοήσουμε τι εννοούσε ο Ιησούς…»",
+      "severity": "major",
+      "source_quote": "…when He said that we should “take up our cross and follow Him”.",
+      "suggested_fix": "…όταν είπε ότι πρέπει να «σηκώσουμε τον σταυρό μας και να τον ακολουθήσουμε» (or, to make the referent unambiguous: «να σηκώσουμε τον σταυρό μας και να ακολουθήσουμε τον Ιησού»).",
+      "translation_quote": "…όταν είπε ότι πρέπει να «σηκώσουμε τον σταυρό μας και να τον ακολουθήσουμε»."
+    }
+  ],
+  "outcome": "not_ready",
+  "reason": "Final review failed; a recovery continuation must pass admission",
+  "stage": "terminal"
+}

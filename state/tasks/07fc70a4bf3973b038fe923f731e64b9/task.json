@@ -5,7 +5,6 @@
   "autonomous_recovery": false,
   "base_html_sha256": null,
   "base_metadata_sha256": null,
-  "batch": "8f6ddd12cb96486892534c64f8961ad5",
   "campaign": "auto-7b6003d0ed86329482c50ebb2647951fb6a770eaa0f8e522466c5afc2e0a1b2e",
   "created_at": "2026-12-04T12:24:36+00:00",
   "events": [
@@ -68,25 +67,31 @@
         },
         "total_tokens": 19217
       }
+    },
+    {
+      "model": "gpt-6-luna",
+      "stage": "review2",
+      "usage": {
+        "completion_tokens": 982,
+        "completion_tokens_details": {
+          "accepted_prediction_tokens": 0,
+          "audio_tokens": 0,
+          "reasoning_tokens": 944,
+          "rejected_prediction_tokens": 0
+        },
+        "prompt_tokens": 12790,
+        "prompt_tokens_details": {
+          "audio_tokens": 0,
+          "cache_write_tokens": 11687,
+          "cached_tokens": 1100
+        },
+        "total_tokens": 13772
+      }
     }
   ],
   "failure_kind": "structured_response",
-  "findings": [
-    {
-      "location": "HTML, point 10, nested list, first item",
-      "severity": "major",
-      "source_quote": "“ring a bell over them to call in a spirit to strengthen them”",
-      "suggested_fix": "Replace with « faire sonner une cloche au-dessus du mélange pour appeler un esprit afin qu’il le renforce par un procédé occulte » so the spirit is called to strengthen the mixture, as in the source.",
-      "translation_quote": "« faire sonner une cloche au-dessus du mélange pour appeler un esprit et le renforcer par un procédé occulte »"
-    },
-    {
-      "location": "HTML, point 16, paragraph listing plants mentioned in the Bible",
-      "severity": "major",
-      "source_quote": "“anise”",
-      "suggested_fix": "Replace « l’aneth » with « l’anis » to preserve the plant identity given in the source.",
-      "translation_quote": "« l’aneth »"
-    }
-  ],
+  "findings": [],
+  "finished_at": "2026-12-29T21:03:23+00:00",
   "id": "07fc70a4bf3973b038fe923f731e64b9",
   "issue_id": "5b37aca8-4c81-5079-80f9-33af1c139beb",
   "language": "fra",
@@ -175,7 +180,7 @@
     }
   },
   "protected": false,
-  "quality_score": 92,
+  "quality_score": 98,
   "rejection_reason": "Audit the full candidate against the authoritative English and substantiate each finding",
   "review_attempts": 2,
   "review_model": "gpt-6-luna",
@@ -195,7 +200,7 @@
     "total_reserved_usd": 0.129073,
     "version": 1
   },
-  "status": "in_batch",
+  "status": "complete",
   "translation_attempts": 2,
   "translation_key": "f9ce01e9481ef7fd15de40f092892d57626f0060453fa06f0ddfa2a9c90bc75b",
   "translation_model_actual": "gpt-6-luna"

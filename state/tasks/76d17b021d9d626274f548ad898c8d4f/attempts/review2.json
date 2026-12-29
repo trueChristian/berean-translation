@@ -1,0 +1,32 @@
+{
+  "received_at": "2026-12-29T21:03:49+00:00",
+  "response": {
+    "content": "{\"findings\":[{\"location\":\"Paragraph beginning «كانت لدى سميث كلمات قوية»\",\"severity\":\"major\",\"source_quote\":\"He greatly lamented that the church was full of unconverted souls.\",\"suggested_fix\":\"Replace «بنَفوس غير متجددة» with «بنفوس غير مؤمنة» to preserve the meaning that they had not been converted.\",\"translation_quote\":\"وقد آلمه بشدة أن الكنيسة كانت ملأى بنفوس غير متجددة.\"}],\"findings_complete\":true,\"passed\":false,\"score\":94}",
+    "content_bytes": 528,
+    "content_evidence_truncated": false,
+    "content_sha256": "ac0228fd23f7db858ac5d7b15032cd57e0298a6da851eca5fa8e324194961fcb",
+    "finish_reason": "stop",
+    "model": "gpt-6-luna",
+    "outcome": "structured_response",
+    "provider_failure": null,
+    "usage": {
+      "completion_tokens": 639,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 512,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 5794,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 4691,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 6433
+    }
+  },
+  "review_attempts": 2,
+  "stage": "review2",
+  "translation_attempts": 2
+}

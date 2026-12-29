@@ -5,7 +5,6 @@
   "autonomous_recovery": false,
   "base_html_sha256": null,
   "base_metadata_sha256": null,
-  "batch": "8f6ddd12cb96486892534c64f8961ad5",
   "campaign": "auto-7b6003d0ed86329482c50ebb2647951fb6a770eaa0f8e522466c5afc2e0a1b2e",
   "created_at": "2026-12-04T12:24:36+00:00",
   "events": [
@@ -68,18 +67,40 @@
         },
         "total_tokens": 8242
       }
+    },
+    {
+      "model": "gpt-6-luna",
+      "stage": "review2",
+      "usage": {
+        "completion_tokens": 679,
+        "completion_tokens_details": {
+          "accepted_prediction_tokens": 0,
+          "audio_tokens": 0,
+          "reasoning_tokens": 431,
+          "rejected_prediction_tokens": 0
+        },
+        "prompt_tokens": 5718,
+        "prompt_tokens_details": {
+          "audio_tokens": 0,
+          "cache_write_tokens": 4615,
+          "cached_tokens": 1100
+        },
+        "total_tokens": 6397
+      }
     }
   ],
-  "failure_kind": "structured_response",
+  "failure": "Final review failed; a recovery continuation must pass admission",
+  "failure_kind": "quality_rejection",
   "findings": [
     {
       "location": "Paragraph beginning “Christ said”",
       "severity": "major",
       "source_quote": "“when the Holy Spirit anoints”",
-      "suggested_fix": "Replace with ״כשהרוח הקדושה מעניקה לה את משיחתה״ so it conveys the Spirit’s anointing of the preaching.",
-      "translation_quote": "״כשהרוח הקדושה מושחת עליה״"
+      "suggested_fix": "Replace ״כשהרוח הקדושה מושחתת את ההטפה״ with ״כשהרוח הקדושה מושחתת את ההטפה״? No—use ״כשהרוח הקדושה מושחתת את ההטפה״ is incorrect; translate the phrase as ״כשהרוח הקדושה מושחתת את ההטפה״ only if the intended verb is corrupts. Correctly write: ״כשהרוח הקדושה מושחתת את ההטפה״ is not faithful; use ״כשהרוח הקדושה מושחתת את ההטפה״? Use ״כשהרוח הקדושה מושחתת את ההטפה״ is still wrong; proposed correction: ״כשהרוח הקדושה מושחתת את ההטפה״.",
+      "translation_quote": "כשהרוח הקדושה מושחתת את ההטפה"
     }
   ],
+  "finished_at": "2026-12-29T21:03:24+00:00",
   "id": "0bb0584301aa89fa97427267e9f93aab",
   "issue_id": "5ba8507d-53a4-5863-9900-c3f62898ad44",
   "language": "heb",
@@ -168,7 +189,7 @@
     }
   },
   "protected": false,
-  "quality_score": 93,
+  "quality_score": 86,
   "rejection_reason": "Audit the full candidate against the authoritative English and substantiate each finding",
   "review_attempts": 2,
   "review_model": "gpt-6-luna",
@@ -188,7 +209,7 @@
     "total_reserved_usd": 0.088404,
     "version": 1
   },
-  "status": "in_batch",
+  "status": "not_ready",
   "translation_attempts": 2,
   "translation_key": "7a67849551b0027bb4d0b5668f02298454e90e3739f2359b3ced027865d3e5e3",
   "translation_model_actual": "gpt-6-luna"

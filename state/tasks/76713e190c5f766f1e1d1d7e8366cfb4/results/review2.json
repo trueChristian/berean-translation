@@ -1,0 +1,38 @@
+{
+  "provenance": {
+    "model": "gpt-6-luna",
+    "request_id": "27397df9-f261-4c8a-abf3-45323137581b",
+    "response_id": "chatcmpl-F0YUsqYjBIzsqLgh0lY8ohH47F10I",
+    "usage": {
+      "completion_tokens": 820,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 698,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 16766,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 15663,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 17586
+    }
+  },
+  "received_at": "2026-12-29T21:03:49+00:00",
+  "result": {
+    "findings": [
+      {
+        "location": "Section 1, paragraph beginning “It is like trying to get a man interested in crocheting”",
+        "severity": "minor",
+        "source_quote": "So, not too many men crochet.",
+        "suggested_fix": "Γι’ αυτό δεν πλέκουν κροσέ πολλοί άντρες.",
+        "translation_quote": "Γι’ αυτό δεν πλέκουν κροσέ και πολλοί άντρες."
+      }
+    ],
+    "findings_complete": true,
+    "passed": true,
+    "score": 98
+  }
+}

@@ -5,7 +5,6 @@
   "autonomous_recovery": false,
   "base_html_sha256": null,
   "base_metadata_sha256": null,
-  "batch": "8f6ddd12cb96486892534c64f8961ad5",
   "campaign": "auto-7b6003d0ed86329482c50ebb2647951fb6a770eaa0f8e522466c5afc2e0a1b2e",
   "created_at": "2026-12-04T12:24:36+00:00",
   "events": [
@@ -68,18 +67,31 @@
         },
         "total_tokens": 19843
       }
+    },
+    {
+      "model": "gpt-6-luna",
+      "stage": "review2",
+      "usage": {
+        "completion_tokens": 813,
+        "completion_tokens_details": {
+          "accepted_prediction_tokens": 0,
+          "audio_tokens": 0,
+          "reasoning_tokens": 775,
+          "rejected_prediction_tokens": 0
+        },
+        "prompt_tokens": 13118,
+        "prompt_tokens_details": {
+          "audio_tokens": 0,
+          "cache_write_tokens": 12015,
+          "cached_tokens": 1100
+        },
+        "total_tokens": 13931
+      }
     }
   ],
   "failure_kind": "structured_response",
-  "findings": [
-    {
-      "location": "본문, “의사를 아무 의심 없이 믿어야 할까요?” 문단",
-      "severity": "major",
-      "source_quote": "“the ones they are recommending may cause the body to abort after conception”",
-      "suggested_fix": "해당 부분을 “그가 권하는 피임약이 수정 후 몸에서 임신을 중단시킬 수도 있고 암 위험을 높일 수도 있는데도”처럼 고쳐, 원문의 ‘수정 후 낙태를 일으킬 수 있다’는 주장을 보존하십시오.",
-      "translation_quote": "“그가 권하는 약이 수정 후 착상을 중단시키거나 암 위험을 높일 수도 있는데도”"
-    }
-  ],
+  "findings": [],
+  "finished_at": "2026-12-29T21:03:44+00:00",
   "id": "5dfbba7862dee33ba2f2e528b720373c",
   "issue_id": "5b37aca8-4c81-5079-80f9-33af1c139beb",
   "language": "kor",
@@ -168,7 +180,7 @@
     }
   },
   "protected": false,
-  "quality_score": 93,
+  "quality_score": 98,
   "rejection_reason": "Audit the full candidate against the authoritative English and substantiate each finding",
   "review_attempts": 2,
   "review_model": "gpt-6-luna",
@@ -188,7 +200,7 @@
     "total_reserved_usd": 0.12908,
     "version": 1
   },
-  "status": "in_batch",
+  "status": "complete",
   "translation_attempts": 2,
   "translation_key": "f9ce01e9481ef7fd15de40f092892d57626f0060453fa06f0ddfa2a9c90bc75b",
   "translation_model_actual": "gpt-6-luna"

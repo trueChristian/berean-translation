@@ -1,0 +1,14 @@
+{
+  "findings": [
+    {
+      "location": "Paragraf tentang keterlibatan keluarga dalam sihir",
+      "severity": "major",
+      "source_quote": "“This we have renounced and have no desire to return to.”",
+      "suggested_fix": "Ganti “Kami telah menyangkal hal itu dan tidak ingin kembali kepadanya” dengan “Kami telah meninggalkan keterlibatan itu dan tidak ingin kembali kepadanya.”",
+      "translation_quote": "“Kami telah menyangkal hal itu dan tidak ingin kembali kepadanya.”"
+    }
+  ],
+  "outcome": "not_ready",
+  "reason": "Final review failed; a recovery continuation must pass admission",
+  "stage": "terminal"
+}

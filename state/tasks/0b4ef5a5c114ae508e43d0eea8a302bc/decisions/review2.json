@@ -1,0 +1,21 @@
+{
+  "findings": [
+    {
+      "location": "Paragraf 2",
+      "severity": "minor",
+      "source_quote": "“Being able to preach in nearly any church, and to a captive audience”",
+      "suggested_fix": "“Berkhotbah di hampir semua gereja, di hadapan jemaat yang menjadi pendengar”",
+      "translation_quote": "“Saya tidak pernah menyangka akan dapat berkhotbah di hampir semua gereja, di hadapan jemaat yang sudah berkumpul.”"
+    },
+    {
+      "location": "Paragraf 5",
+      "severity": "minor",
+      "source_quote": "“It was revolutionary.”",
+      "suggested_fix": "“Pengalaman itu revolusioner.”",
+      "translation_quote": "“Pengalaman itu sungguh mengubah segalanya.”"
+    }
+  ],
+  "outcome": "quality_pass",
+  "reason": null,
+  "stage": "review2"
+}

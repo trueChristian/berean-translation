@@ -5,7 +5,6 @@
   "autonomous_recovery": false,
   "base_html_sha256": null,
   "base_metadata_sha256": null,
-  "batch": "8f6ddd12cb96486892534c64f8961ad5",
   "campaign": "auto-7b6003d0ed86329482c50ebb2647951fb6a770eaa0f8e522466c5afc2e0a1b2e",
   "created_at": "2026-12-04T12:24:36+00:00",
   "events": [
@@ -68,32 +67,31 @@
         },
         "total_tokens": 3561
       }
+    },
+    {
+      "model": "gpt-6-luna",
+      "stage": "review2",
+      "usage": {
+        "completion_tokens": 677,
+        "completion_tokens_details": {
+          "accepted_prediction_tokens": 0,
+          "audio_tokens": 0,
+          "reasoning_tokens": 639,
+          "rejected_prediction_tokens": 0
+        },
+        "prompt_tokens": 2443,
+        "prompt_tokens_details": {
+          "audio_tokens": 0,
+          "cache_write_tokens": 1340,
+          "cached_tokens": 1100
+        },
+        "total_tokens": 3120
+      }
     }
   ],
   "failure_kind": "structured_response",
-  "findings": [
-    {
-      "location": "Lyrics, stanza beginning “Oh, what grace…”",
-      "severity": "major",
-      "source_quote": "That in Jesus I should be / Raised from sin to royal honor",
-      "suggested_fix": "Ω, τι χάρη και τι μεγάλη τιμή,\nπου μέσα στον Ιησού υψώθηκα\nαπό την αμαρτία σε βασιλική τιμή,",
-      "translation_quote": "που μέσα στον Ιησού θα έπρεπε να έχω / υψωθεί από την αμαρτία σε βασιλική τιμή"
-    },
-    {
-      "location": "Lyrics, stanza beginning “All this life…”",
-      "severity": "minor",
-      "source_quote": "All this life is blissful sunshine,",
-      "suggested_fix": "Όλη αυτή η ζωή είναι λουσμένη σε ευτυχισμένη λιακάδα,",
-      "translation_quote": "Όλη αυτή η ζωή είναι ευτυχισμένη λιακάδα,"
-    },
-    {
-      "location": "Lyrics, stanza beginning “All this life…”",
-      "severity": "minor",
-      "source_quote": "Round our throne of love complete.",
-      "suggested_fix": "γύρω από τον θρόνο της τέλειας αγάπης μας.",
-      "translation_quote": "γύρω από τον θρόνο μας, ολοκληρωμένο στην αγάπη."
-    }
-  ],
+  "findings": [],
+  "finished_at": "2026-12-29T21:03:25+00:00",
   "id": "0ea44639686367cc8cbb32b725da0aac",
   "issue_id": "5ba8507d-53a4-5863-9900-c3f62898ad44",
   "language": "ell",
@@ -182,7 +180,7 @@
     }
   },
   "protected": false,
-  "quality_score": 94,
+  "quality_score": 97,
   "rejection_reason": "Audit the full candidate against the authoritative English and substantiate each finding",
   "review_attempts": 2,
   "review_model": "gpt-6-luna",
@@ -202,7 +200,7 @@
     "total_reserved_usd": 0.086125,
     "version": 1
   },
-  "status": "in_batch",
+  "status": "complete",
   "translation_attempts": 2,
   "translation_key": "3b0f8cf5c64b19361d89face8facd5730f95aa3c14847db22aeb6add7a618804",
   "translation_model_actual": "gpt-6-luna"

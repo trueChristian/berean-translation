@@ -1,0 +1,38 @@
+{
+  "provenance": {
+    "model": "gpt-6-luna",
+    "request_id": "6b2c0a49-860a-49fe-b27e-96add9c85dd6",
+    "response_id": "chatcmpl-F0YV3dhJa0O4CrpCug4FENxuERJBB",
+    "usage": {
+      "completion_tokens": 632,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 466,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 9335,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 8232,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 9967
+    }
+  },
+  "received_at": "2026-12-29T21:03:40+00:00",
+  "result": {
+    "findings": [
+      {
+        "location": "2 Corinthians 10:3–5 quotation",
+        "severity": "major",
+        "source_quote": "“the weapons of our warfare are not carnal, but mighty through God to the pulling down of strong holds”",
+        "suggested_fix": "Replace «خدا کے نزدیک قلعوں کو ڈھا دینے کے لیے زورآور ہیں» with «خدا کے وسیلے سے قلعوں کو ڈھا دینے کے لیے زورآور ہیں» to convey that their power comes through God.",
+        "translation_quote": "«ہماری جنگ کے ہتھیار جسمانی نہیں بلکہ خدا کے نزدیک قلعوں کو ڈھا دینے کے لیے زورآور ہیں۔»"
+      }
+    ],
+    "findings_complete": true,
+    "passed": false,
+    "score": 93
+  }
+}

@@ -1,0 +1,32 @@
+{
+  "received_at": "2026-12-29T21:03:38+00:00",
+  "response": {
+    "content": "{\"findings\":[{\"location\":\"Final paragraph\",\"severity\":\"minor\",\"source_quote\":\"“come to grace your experience with His glorious presence”\",\"suggested_fix\":\"Replace “förgylla din erfarenhet” with “välsigna din erfarenhet” to retain the sense of grace or blessing.\",\"translation_quote\":\"“komma för att låta sin härliga närvaro förgylla din erfarenhet”\"}],\"findings_complete\":true,\"passed\":true,\"score\":98}",
+    "content_bytes": 425,
+    "content_evidence_truncated": false,
+    "content_sha256": "9d9d3eafd1997b0c9cd033d41ac9acbab3f51ea1e7edce920fefc3ed4768173e",
+    "finish_reason": "stop",
+    "model": "gpt-6-luna",
+    "outcome": "structured_response",
+    "provider_failure": null,
+    "usage": {
+      "completion_tokens": 856,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 740,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 4666,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 3563,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 5522
+    }
+  },
+  "review_attempts": 2,
+  "stage": "review2",
+  "translation_attempts": 2
+}

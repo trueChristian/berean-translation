@@ -5,7 +5,6 @@
   "autonomous_recovery": false,
   "base_html_sha256": null,
   "base_metadata_sha256": null,
-  "batch": "8f6ddd12cb96486892534c64f8961ad5",
   "campaign": "auto-7b6003d0ed86329482c50ebb2647951fb6a770eaa0f8e522466c5afc2e0a1b2e",
   "created_at": "2026-12-04T12:24:37+00:00",
   "events": [
@@ -68,32 +67,31 @@
         },
         "total_tokens": 8116
       }
+    },
+    {
+      "model": "gpt-6-luna",
+      "stage": "review2",
+      "usage": {
+        "completion_tokens": 429,
+        "completion_tokens_details": {
+          "accepted_prediction_tokens": 0,
+          "audio_tokens": 0,
+          "reasoning_tokens": 397,
+          "rejected_prediction_tokens": 0
+        },
+        "prompt_tokens": 5677,
+        "prompt_tokens_details": {
+          "audio_tokens": 0,
+          "cache_write_tokens": 4574,
+          "cached_tokens": 1100
+        },
+        "total_tokens": 6106
+      }
     }
   ],
   "failure_kind": "structured_response",
-  "findings": [
-    {
-      "location": "Paragraph introducing the quotation on “the lack of soul travail”; quoted paragraph, especially its final two sentences",
-      "severity": "major",
-      "source_quote": "“the lack of soul travail”; “nothing, absolutely nothing short of soul-travail will bring forth spiritual children! ... That was true travail.”",
-      "suggested_fix": "Use wording that conveys spiritual labor or striving for souls, such as “geestelijke worsteling om zielen” or “worsteling voor verloren zielen,” consistently in the introduction and quotation.",
-      "translation_quote": "“het gebrek aan zielennood”; “niets, absoluut niets dan zielennood zal geestelijke kinderen voortbrengen! ... Dat was ware zielennood.”"
-    },
-    {
-      "location": "Paragraph describing the book’s contents",
-      "severity": "minor",
-      "source_quote": "“first hand journal accounts”",
-      "suggested_fix": "Replace “verslagen uit dagboeken van ooggetuigen” with “verslagen uit dagboeken uit de eerste hand” to avoid adding that the journal writers were eyewitnesses.",
-      "translation_quote": "“verslagen uit dagboeken van ooggetuigen”"
-    },
-    {
-      "location": "Quoted paragraph beginning “What are the methods of present-day Evangelism!”",
-      "severity": "minor",
-      "source_quote": "“all such public display as it is carried on in modern campaigns”",
-      "suggested_fix": "Replace the duplicated wording with “al dat publieke vertoon zoals dat bij moderne campagnes plaatsvindt”.",
-      "translation_quote": "“al die publieke vertoonvertoning zoals die bij moderne campagnes plaatsvindt”"
-    }
-  ],
+  "findings": [],
+  "finished_at": "2026-12-29T21:03:22+00:00",
   "id": "037d03fd8db7028ddd38b007ce6e59ec",
   "issue_id": "5f14401b-358f-4995-8dfe-a5c590c7cf33",
   "language": "nld",
@@ -182,7 +180,7 @@
     }
   },
   "protected": false,
-  "quality_score": 94,
+  "quality_score": 100,
   "rejection_reason": "Audit the full candidate against the authoritative English and substantiate each finding",
   "review_attempts": 2,
   "review_model": "gpt-6-luna",
@@ -202,7 +200,7 @@
     "total_reserved_usd": 0.088245,
     "version": 1
   },
-  "status": "in_batch",
+  "status": "complete",
   "translation_attempts": 2,
   "translation_key": "9981dca71c709543d391aa42619fe81b5423c0d4f64b6855e7f6600a48822c9f",
   "translation_model_actual": "gpt-6-luna"

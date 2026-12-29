@@ -1,0 +1,45 @@
+{
+  "provenance": {
+    "model": "gpt-6-luna",
+    "request_id": "43c4c341-a697-42e0-81bd-f0507254690e",
+    "response_id": "chatcmpl-F0YUsHFFpzNoMtgOGUicCLnVF6hLw",
+    "usage": {
+      "completion_tokens": 703,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 530,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 5990,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 4887,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 6693
+    }
+  },
+  "received_at": "2026-12-29T21:03:44+00:00",
+  "result": {
+    "findings": [
+      {
+        "location": "Абзац 3",
+        "severity": "minor",
+        "source_quote": "turned into colony farms",
+        "suggested_fix": "Заменить «колониальные фермы» на «фермы при колониях» или «фермы колоний».",
+        "translation_quote": "превращены в колониальные фермы"
+      },
+      {
+        "location": "Абзац о крещении в воскресенье",
+        "severity": "minor",
+        "source_quote": "the sweet presence of God",
+        "suggested_fix": "Заменить «сладостное присутствие Бога» на более естественное «благодатное присутствие Бога».",
+        "translation_quote": "сладостное присутствие Бога"
+      }
+    ],
+    "findings_complete": true,
+    "passed": true,
+    "score": 98
+  }
+}

@@ -1,0 +1,21 @@
+{
+  "findings": [
+    {
+      "location": "Romans 5:15 quotation",
+      "severity": "major",
+      "source_quote": "“the grace of God, and the gift by grace, which is by one man, Jesus Christ, hath abounded unto many”",
+      "suggested_fix": "«Guds nåde og gaven av nåde, som kom ved det ene mennesket Jesus Kristus, har strømmet over til de mange»",
+      "translation_quote": "«Guds nåde og gaven i nåde, som kom ved det ene mennesket Jesus Kristus, nådd fram til de mange»"
+    },
+    {
+      "location": "Luke 17:20b–21 quotation",
+      "severity": "major",
+      "source_quote": "“behold, the kingdom of God is within you.”",
+      "suggested_fix": "Replace «For Guds rike er iblant dere» with «For Guds rike er inni dere» to preserve the printed meaning of “within you.”",
+      "translation_quote": "«For Guds rike er iblant dere.»"
+    }
+  ],
+  "outcome": "quality_rejection",
+  "reason": null,
+  "stage": "review2"
+}

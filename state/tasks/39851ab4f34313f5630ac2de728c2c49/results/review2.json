@@ -1,0 +1,45 @@
+{
+  "provenance": {
+    "model": "gpt-6-luna",
+    "request_id": "72b73485-4924-438a-9a9f-21921bc713c1",
+    "response_id": "chatcmpl-F0YV2R6aNF2lDFGIskFxIpJ5zkyOp",
+    "usage": {
+      "completion_tokens": 732,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 561,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 3541,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 2438,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 4273
+    }
+  },
+  "received_at": "2026-12-29T21:03:37+00:00",
+  "result": {
+    "findings": [
+      {
+        "location": "Article, paragraph 2",
+        "severity": "minor",
+        "source_quote": "The Spirit-filled man is possessed by the One who has all wisdom and power.",
+        "suggested_fix": "Den Åndsfylte tilhører ham som har all visdom og makt.",
+        "translation_quote": "Den Åndsfylte er i hans besittelse som har all visdom og makt."
+      },
+      {
+        "location": "Article, paragraph 2",
+        "severity": "minor",
+        "source_quote": "responding to God’s provision for him",
+        "suggested_fix": "svarer på Guds forsørgelse av ham",
+        "translation_quote": "svarer på Guds omsorg for ham"
+      }
+    ],
+    "findings_complete": true,
+    "passed": true,
+    "score": 97
+  }
+}

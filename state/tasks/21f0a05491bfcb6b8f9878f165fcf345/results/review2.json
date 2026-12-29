@@ -1,0 +1,38 @@
+{
+  "provenance": {
+    "model": "gpt-6-luna",
+    "request_id": "c654ca92-8ce4-4755-8887-7e0d0028d027",
+    "response_id": "chatcmpl-F0YUrsuMZkM3LpYj11Hlzk2yWAzSa",
+    "usage": {
+      "completion_tokens": 1330,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 1193,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 5153,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 4050,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 6483
+    }
+  },
+  "received_at": "2026-12-29T21:03:30+00:00",
+  "result": {
+    "findings": [
+      {
+        "location": "Part 2, stanza beginning “In them let all mankind behold”",
+        "severity": "major",
+        "source_quote": "“Mighty their envious woes to move,”",
+        "suggested_fix": "Revisit this line and translate the printed wording without adding the idea that their troubles cause envy; preserve the sense of “mighty” and “to move” in context.",
+        "translation_quote": "“Waamshwe wivu mkubwa kwa taabu zao,”"
+      }
+    ],
+    "findings_complete": true,
+    "passed": false,
+    "score": 94
+  }
+}

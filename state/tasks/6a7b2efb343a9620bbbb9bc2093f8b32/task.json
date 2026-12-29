@@ -5,7 +5,6 @@
   "autonomous_recovery": false,
   "base_html_sha256": null,
   "base_metadata_sha256": null,
-  "batch": "8f6ddd12cb96486892534c64f8961ad5",
   "campaign": "auto-7b6003d0ed86329482c50ebb2647951fb6a770eaa0f8e522466c5afc2e0a1b2e",
   "created_at": "2026-12-04T12:24:35+00:00",
   "events": [
@@ -68,18 +67,31 @@
         },
         "total_tokens": 4784
       }
+    },
+    {
+      "model": "gpt-6-luna",
+      "stage": "review2",
+      "usage": {
+        "completion_tokens": 571,
+        "completion_tokens_details": {
+          "accepted_prediction_tokens": 0,
+          "audio_tokens": 0,
+          "reasoning_tokens": 533,
+          "rejected_prediction_tokens": 0
+        },
+        "prompt_tokens": 3479,
+        "prompt_tokens_details": {
+          "audio_tokens": 0,
+          "cache_write_tokens": 2376,
+          "cached_tokens": 1100
+        },
+        "total_tokens": 4050
+      }
     }
   ],
   "failure_kind": "structured_response",
-  "findings": [
-    {
-      "location": "본문 4번째 문단",
-      "severity": "major",
-      "source_quote": "The Spirit of God is beginning to visit these hungry souls with light, and life, and salvation.",
-      "suggested_fix": "하나님의 영께서 이 굶주린 영혼들에게 빛과 생명과 구원을 베풀기 시작하셨습니다.",
-      "translation_quote": "하나님의 영께서 빛과 생명과 구원을 갈망하는 이 영혼들을 찾아오기 시작하셨습니다."
-    }
-  ],
+  "findings": [],
+  "finished_at": "2026-12-29T21:03:47+00:00",
   "id": "6a7b2efb343a9620bbbb9bc2093f8b32",
   "issue_id": "5a267233-b126-4092-a82b-2cd2ed4884af",
   "language": "kor",
@@ -168,7 +180,7 @@
     }
   },
   "protected": false,
-  "quality_score": 93,
+  "quality_score": 99,
   "rejection_reason": "Audit the full candidate against the authoritative English and substantiate each finding",
   "review_attempts": 2,
   "review_model": "gpt-6-luna",
@@ -188,7 +200,7 @@
     "total_reserved_usd": 0.086705,
     "version": 1
   },
-  "status": "in_batch",
+  "status": "complete",
   "translation_attempts": 2,
   "translation_key": "065f7e305e664d31c364c5ae8c9257fd9713353479618b340dcebdb729379f72",
   "translation_model_actual": "gpt-6-luna"

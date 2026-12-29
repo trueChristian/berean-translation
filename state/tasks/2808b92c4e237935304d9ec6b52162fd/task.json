@@ -5,7 +5,6 @@
   "autonomous_recovery": false,
   "base_html_sha256": null,
   "base_metadata_sha256": null,
-  "batch": "8f6ddd12cb96486892534c64f8961ad5",
   "campaign": "auto-7b6003d0ed86329482c50ebb2647951fb6a770eaa0f8e522466c5afc2e0a1b2e",
   "created_at": "2026-12-04T12:24:36+00:00",
   "events": [
@@ -68,25 +67,31 @@
         },
         "total_tokens": 9234
       }
+    },
+    {
+      "model": "gpt-6-luna",
+      "stage": "review2",
+      "usage": {
+        "completion_tokens": 544,
+        "completion_tokens_details": {
+          "accepted_prediction_tokens": 0,
+          "audio_tokens": 0,
+          "reasoning_tokens": 512,
+          "rejected_prediction_tokens": 0
+        },
+        "prompt_tokens": 6411,
+        "prompt_tokens_details": {
+          "audio_tokens": 0,
+          "cache_write_tokens": 5308,
+          "cached_tokens": 1100
+        },
+        "total_tokens": 6955
+      }
     }
   ],
   "failure_kind": "structured_response",
-  "findings": [
-    {
-      "location": "HTML, paragraph 4",
-      "severity": "major",
-      "source_quote": "“he should lay down his own loves, his pleasure”",
-      "suggested_fix": "Replace „seine eigenen Lieben“ with „seine eigenen Neigungen“ (or „seine eigenen Liebhabereien“), preserving the distinction from „seine Vergnügungen“.",
-      "translation_quote": "„soll er seine eigenen Lieben, seine Vergnügungen“"
-    },
-    {
-      "location": "HTML, paragraph 6",
-      "severity": "minor",
-      "source_quote": "“easy to be entreated”",
-      "suggested_fix": "Replace „leicht zu bewegen“ with „zugänglich“ or „leicht zu bitten“ to express being receptive to entreaties.",
-      "translation_quote": "„leicht zu bewegen“"
-    }
-  ],
+  "findings": [],
+  "finished_at": "2026-12-29T21:03:32+00:00",
   "id": "2808b92c4e237935304d9ec6b52162fd",
   "issue_id": "5ba8507d-53a4-5863-9900-c3f62898ad44",
   "language": "deu",
@@ -175,7 +180,7 @@
     }
   },
   "protected": false,
-  "quality_score": 94,
+  "quality_score": 99,
   "rejection_reason": "Audit the full candidate against the authoritative English and substantiate each finding",
   "review_attempts": 2,
   "review_model": "gpt-6-luna",
@@ -195,7 +200,7 @@
     "total_reserved_usd": 0.088785,
     "version": 1
   },
-  "status": "in_batch",
+  "status": "complete",
   "translation_attempts": 2,
   "translation_key": "8c6f43e949e1f0f55559b85aaf46cc1f4af646e19fca889a9944eb1b377ecb81",
   "translation_model_actual": "gpt-6-luna"

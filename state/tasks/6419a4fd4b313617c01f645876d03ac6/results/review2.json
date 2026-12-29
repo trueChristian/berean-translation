@@ -1,0 +1,38 @@
+{
+  "provenance": {
+    "model": "gpt-6-luna",
+    "request_id": "e141d193-1e86-4013-838e-ac6cc97711b2",
+    "response_id": "chatcmpl-F0YVHJd11Wz3l0BgOTs1hLLLYXLpI",
+    "usage": {
+      "completion_tokens": 652,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 512,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 4140,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 3037,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 4792
+    }
+  },
+  "received_at": "2026-12-29T21:03:45+00:00",
+  "result": {
+    "findings": [
+      {
+        "location": "Avsnittet från Zimbabwe, hälsningsstycket",
+        "severity": "minor",
+        "source_quote": "“our soon coming Lord and Savior of this world”",
+        "suggested_fix": "Ändra till exempelvis: ”vår Herre och Frälsare, som snart ska komma till världen” för att tydligare återge att Herren snart ska komma och är världens Frälsare.",
+        "translation_quote": "“vår Herres och Frälsares namn, han som snart kommer för denna värld”"
+      }
+    ],
+    "findings_complete": true,
+    "passed": true,
+    "score": 98
+  }
+}

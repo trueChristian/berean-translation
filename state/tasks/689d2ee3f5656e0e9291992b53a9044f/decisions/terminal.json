@@ -1,0 +1,21 @@
+{
+  "findings": [
+    {
+      "location": "HTML, heading “מסירות משפחתיות” and following paragraph",
+      "severity": "minor",
+      "source_quote": "“Family Devotions” / “we have daily devotions five of the seven days each week.”",
+      "suggested_fix": "Use a natural Hebrew term for family devotional times, for example: heading “התמסרות משפחתית” or “זמן לימוד ותפילה משפחתי”; in the paragraph, “מקיימים זמן לימוד ותפילה משפחתי מדי יום בחמישה מתוך שבעת ימי השבוע.”",
+      "translation_quote": "“מסירות משפחתיות” / “אנחנו מקיימים מסירות מדי יום בחמישה מתוך שבעת ימי השבוע.”"
+    },
+    {
+      "location": "HTML, heading “שינוי בהשקפה על „שנות העשרה””, final sentence",
+      "severity": "minor",
+      "source_quote": "“asking God to make those years even better than these.”",
+      "suggested_fix": "Clarify that the hoped-for teenage years will be better than the years they are living now: “ומתפללים לאלוהים שהשנים האלה יהיו טובות אפילו יותר מהשנים הנוכחיות.”",
+      "translation_quote": "“ומתפללים לאלוהים שהשנים האלה יהיו אפילו טובות יותר מהשנים האלה.”"
+    }
+  ],
+  "outcome": "complete",
+  "reason": null,
+  "stage": "terminal"
+}

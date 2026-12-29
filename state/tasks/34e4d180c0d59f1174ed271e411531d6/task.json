@@ -5,7 +5,6 @@
   "autonomous_recovery": false,
   "base_html_sha256": null,
   "base_metadata_sha256": null,
-  "batch": "8f6ddd12cb96486892534c64f8961ad5",
   "campaign": "auto-7b6003d0ed86329482c50ebb2647951fb6a770eaa0f8e522466c5afc2e0a1b2e",
   "created_at": "2026-12-04T12:24:35+00:00",
   "events": [
@@ -68,18 +67,53 @@
         },
         "total_tokens": 8757
       }
+    },
+    {
+      "model": "gpt-6-luna",
+      "stage": "review2",
+      "usage": {
+        "completion_tokens": 994,
+        "completion_tokens_details": {
+          "accepted_prediction_tokens": 0,
+          "audio_tokens": 0,
+          "reasoning_tokens": 656,
+          "rejected_prediction_tokens": 0
+        },
+        "prompt_tokens": 6078,
+        "prompt_tokens_details": {
+          "audio_tokens": 0,
+          "cache_write_tokens": 4975,
+          "cached_tokens": 1100
+        },
+        "total_tokens": 7072
+      }
     }
   ],
   "failure_kind": "structured_response",
   "findings": [
     {
-      "location": "Title; opening paragraph; closing paragraph; availability notice",
-      "severity": "major",
-      "source_quote": "“The Christian’s Secret of a Happy Life”",
-      "suggested_fix": "Use a title that preserves the generic sense of “the Christian,” such as “סוד החיים הנוצריים המאושרים,” in the title and each occurrence in the article.",
-      "translation_quote": "“סודה של הנוצרייה לחיים מאושרים”"
+      "location": "Quote beginning “A later chapter speaks about some difficulties involving faith,” first paragraph",
+      "severity": "minor",
+      "source_quote": "“you are insisting upon it that you have no faith”",
+      "suggested_fix": "Use a consistent, gender-neutral or masculine-default second-person address throughout this quotation; for example, replace „את מתעקשת שאין לך אמונה” with „אתה מתעקש שאין לך אמונה” and align the surrounding direct-address forms.",
+      "translation_quote": "„ומכיוון שמעולם לא קיבלת דבר כזה, את מתעקשת שאין לך אמונה”"
+    },
+    {
+      "location": "Quote beginning “Another chapter is entitled ‘Difficulties Concerning Failures,’” first paragraph",
+      "severity": "minor",
+      "source_quote": "“No safe teacher of this interior life ever says”",
+      "suggested_fix": "Replace „מורה בטוח” with „מורה אמין” or „מורה מוסמך” to convey a trustworthy or sound teacher.",
+      "translation_quote": "„שום מורה בטוח בדרכי החיים הפנימיים אינו אומר”"
+    },
+    {
+      "location": "Quote beginning “A later chapter speaks about some difficulties involving faith,” second paragraph",
+      "severity": "minor",
+      "source_quote": "“the necessary discipline of this earthly life”",
+      "suggested_fix": "Replace „החינוך ההכרחי” with „המשמעת ההכרחית” to convey discipline rather than education.",
+      "translation_quote": "„כחלק מן החינוך ההכרחי של החיים הארציים”"
     }
   ],
+  "finished_at": "2026-12-29T21:03:36+00:00",
   "id": "34e4d180c0d59f1174ed271e411531d6",
   "issue_id": "58e5607a-c1e0-472f-9c84-1527f23cc887",
   "language": "heb",
@@ -168,7 +202,7 @@
     }
   },
   "protected": false,
-  "quality_score": 92,
+  "quality_score": 97,
   "rejection_reason": "Audit the full candidate against the authoritative English and substantiate each finding",
   "review_attempts": 2,
   "review_model": "gpt-6-luna",
@@ -188,7 +222,7 @@
     "total_reserved_usd": 0.08859,
     "version": 1
   },
-  "status": "in_batch",
+  "status": "complete",
   "translation_attempts": 2,
   "translation_key": "42d82edf27ac3c0fcefba4f7008aaecf5f8928dc8babc1edd8deada52a3ce0f3",
   "translation_model_actual": "gpt-6-luna"

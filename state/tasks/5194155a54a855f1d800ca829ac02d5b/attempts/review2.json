@@ -1,0 +1,32 @@
+{
+  "received_at": "2026-12-29T21:03:42+00:00",
+  "response": {
+    "content": "{\"findings\":[{\"location\":\"First paragraph\",\"severity\":\"minor\",\"source_quote\":\"“the shady groves of Ashley Hill”\",\"suggested_fix\":\"Replace “Hohlwege” with “Haine” or “Baumgruppen” to preserve the image of shady groves.\",\"translation_quote\":\"“die schattigen Hohlwege des Ashley Hill”\"}],\"findings_complete\":true,\"passed\":true,\"score\":99}",
+    "content_bytes": 355,
+    "content_evidence_truncated": false,
+    "content_sha256": "3f4458bddd8f4869bbf915250f7a2448673b73f12a163f20aa0ad9754f74557c",
+    "finish_reason": "stop",
+    "model": "gpt-6-luna",
+    "outcome": "structured_response",
+    "provider_failure": null,
+    "usage": {
+      "completion_tokens": 1067,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 960,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 10117,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 9014,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 11184
+    }
+  },
+  "review_attempts": 2,
+  "stage": "review2",
+  "translation_attempts": 2
+}

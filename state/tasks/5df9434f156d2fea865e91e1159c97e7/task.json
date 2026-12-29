@@ -5,7 +5,6 @@
   "autonomous_recovery": false,
   "base_html_sha256": null,
   "base_metadata_sha256": null,
-  "batch": "8f6ddd12cb96486892534c64f8961ad5",
   "campaign": "auto-7b6003d0ed86329482c50ebb2647951fb6a770eaa0f8e522466c5afc2e0a1b2e",
   "created_at": "2026-12-04T12:24:35+00:00",
   "events": [
@@ -68,32 +67,40 @@
         },
         "total_tokens": 22220
       }
+    },
+    {
+      "model": "gpt-6-luna",
+      "stage": "review2",
+      "usage": {
+        "completion_tokens": 1080,
+        "completion_tokens_details": {
+          "accepted_prediction_tokens": 0,
+          "audio_tokens": 0,
+          "reasoning_tokens": 979,
+          "rejected_prediction_tokens": 0
+        },
+        "prompt_tokens": 14734,
+        "prompt_tokens_details": {
+          "audio_tokens": 0,
+          "cache_write_tokens": 13631,
+          "cached_tokens": 1100
+        },
+        "total_tokens": 15814
+      }
     }
   ],
-  "failure_kind": "structured_response",
+  "failure": "Final review failed; a recovery continuation must pass admission",
+  "failure_kind": "quality_rejection",
   "findings": [
     {
-      "location": "Proverbs 31:15, quoted verse",
+      "location": "Proverbs 31:28, quoted verse",
       "severity": "major",
-      "source_quote": "“She riseth also while it is yet night”",
-      "suggested_fix": "Replace “Huondoka alfajiri na mapema” with “Huamka wakati kungali usiku” to preserve that she rises while it is still night.",
-      "translation_quote": "“Huondoka alfajiri na mapema”"
-    },
-    {
-      "location": "Proverbs 31:22, quoted verse",
-      "severity": "major",
-      "source_quote": "“her clothing is silk and purple”",
-      "suggested_fix": "Replace “mavazi yake ni kitani safi na urujuani” with “mavazi yake ni hariri na urujuani” to preserve “silk.”",
-      "translation_quote": "“mavazi yake ni kitani safi na urujuani”"
-    },
-    {
-      "location": "Proverbs 31:16, quoted verse",
-      "severity": "minor",
-      "source_quote": "“with the fruit of her hands she planteth a vineyard”",
-      "suggested_fix": "Replace “kwa mapato ya mikono yake” with “kwa matunda ya kazi ya mikono yake” to retain the source’s image of the fruit of her labor.",
-      "translation_quote": "“kwa mapato ya mikono yake hupanda mizabibu”"
+      "source_quote": "Her children arise up, and call her blessed",
+      "suggested_fix": "Wanawe huinuka na kumwita heri",
+      "translation_quote": "Wanawe huondoka na kumwita heri"
     }
   ],
+  "finished_at": "2026-12-29T21:03:43+00:00",
   "id": "5df9434f156d2fea865e91e1159c97e7",
   "issue_id": "5a267233-b126-4092-a82b-2cd2ed4884af",
   "language": "swa",
@@ -202,7 +209,7 @@
     "total_reserved_usd": 0.12929,
     "version": 1
   },
-  "status": "in_batch",
+  "status": "not_ready",
   "translation_attempts": 2,
   "translation_key": "021154e68bad210f90b82af6c2e683c06ab443860b61f717ad491da3fbfe2e55",
   "translation_model_actual": "gpt-6-luna"

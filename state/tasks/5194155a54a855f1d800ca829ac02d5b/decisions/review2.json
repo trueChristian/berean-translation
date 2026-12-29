@@ -1,0 +1,14 @@
+{
+  "findings": [
+    {
+      "location": "First paragraph",
+      "severity": "minor",
+      "source_quote": "“the shady groves of Ashley Hill”",
+      "suggested_fix": "Replace “Hohlwege” with “Haine” or “Baumgruppen” to preserve the image of shady groves.",
+      "translation_quote": "“die schattigen Hohlwege des Ashley Hill”"
+    }
+  ],
+  "outcome": "quality_pass",
+  "reason": null,
+  "stage": "review2"
+}

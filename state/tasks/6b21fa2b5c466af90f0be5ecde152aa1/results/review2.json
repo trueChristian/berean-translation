@@ -1,0 +1,38 @@
+{
+  "provenance": {
+    "model": "gpt-6-luna",
+    "request_id": "3bd7deab-acd2-4238-9364-bb3b7b71715f",
+    "response_id": "chatcmpl-F0YVEvSHIdOKexG3VCyI4ILJU8Q4o",
+    "usage": {
+      "completion_tokens": 879,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 736,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 6536,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 5433,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 7415
+    }
+  },
+  "received_at": "2026-12-29T21:03:47+00:00",
+  "result": {
+    "findings": [
+      {
+        "location": "الفقرة التي تبدأ بـ«لا بد أن أتساءل كيف كان سيبدو المشهد كله»",
+        "severity": "major",
+        "source_quote": "Some angels would have been seen carrying our little Nathanael",
+        "suggested_fix": "Replace with «ولرأيت بعض الملائكة وهم يحملون صغيرنا نثنائيل» to retain the hypothetical framing of the imagined view into the spirit world.",
+        "translation_quote": "ولا بد أن ملائكة شوهدت وهي تحمل صغيرنا نثنائيل"
+      }
+    ],
+    "findings_complete": true,
+    "passed": false,
+    "score": 92
+  }
+}

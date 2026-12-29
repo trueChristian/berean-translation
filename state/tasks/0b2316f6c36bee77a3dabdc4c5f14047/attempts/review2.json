@@ -1,0 +1,32 @@
+{
+  "received_at": "2026-12-29T21:03:24+00:00",
+  "response": {
+    "content": "{\"findings\":[{\"location\":\"تصویر کا کیپشن\",\"severity\":\"minor\",\"source_quote\":\"In clinical blind tests, reflexology has never proven to be effective.\",\"suggested_fix\":\"طبی تحقیق کے بلائنڈ ٹیسٹوں میں انعکاسِ قدم کبھی مؤثر ثابت نہیں ہوا۔\",\"translation_quote\":\"طبی شعبے کے اندھے تجربات میں انعکاسِ قدم کبھی مؤثر ثابت نہیں ہوا۔\"}],\"findings_complete\":true,\"passed\":true,\"score\":98}",
+    "content_bytes": 495,
+    "content_evidence_truncated": false,
+    "content_sha256": "612679e8d7ddbd4b4623e43eba5432993bad7c29ebc044d7d996dfe328b7d711",
+    "finish_reason": "stop",
+    "model": "gpt-6-luna",
+    "outcome": "structured_response",
+    "provider_failure": null,
+    "usage": {
+      "completion_tokens": 758,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 634,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 5259,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 4156,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 6017
+    }
+  },
+  "review_attempts": 2,
+  "stage": "review2",
+  "translation_attempts": 2
+}

@@ -1,0 +1,38 @@
+{
+  "provenance": {
+    "model": "gpt-6-luna",
+    "request_id": "d87d5cae-4ea2-4e4f-8317-26053afe1425",
+    "response_id": "chatcmpl-F0YUyaNhwDYxaTlYMrdoelOiibPV4",
+    "usage": {
+      "completion_tokens": 89,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 0,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 4380,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 3277,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 4469
+    }
+  },
+  "received_at": "2026-12-29T21:03:48+00:00",
+  "result": {
+    "findings": [
+      {
+        "location": "P5, Jerry's chores",
+        "severity": "major",
+        "source_quote": "clean staffs",
+        "suggested_fix": "Replace “kusafisha vibanda” with “kusafisha vifaa” to reflect “clean staffs” as printed, without introducing a different object.",
+        "translation_quote": "kusafisha vibanda"
+      }
+    ],
+    "findings_complete": true,
+    "passed": false,
+    "score": 94
+  }
+}

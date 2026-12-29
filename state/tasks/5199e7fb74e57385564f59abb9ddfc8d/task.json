@@ -5,7 +5,6 @@
   "autonomous_recovery": false,
   "base_html_sha256": null,
   "base_metadata_sha256": null,
-  "batch": "8f6ddd12cb96486892534c64f8961ad5",
   "campaign": "auto-7b6003d0ed86329482c50ebb2647951fb6a770eaa0f8e522466c5afc2e0a1b2e",
   "created_at": "2026-12-04T12:24:36+00:00",
   "events": [
@@ -68,18 +67,53 @@
         },
         "total_tokens": 9477
       }
+    },
+    {
+      "model": "gpt-6-luna",
+      "stage": "review2",
+      "usage": {
+        "completion_tokens": 1118,
+        "completion_tokens_details": {
+          "accepted_prediction_tokens": 0,
+          "audio_tokens": 0,
+          "reasoning_tokens": 853,
+          "rejected_prediction_tokens": 0
+        },
+        "prompt_tokens": 6589,
+        "prompt_tokens_details": {
+          "audio_tokens": 0,
+          "cache_write_tokens": 5486,
+          "cached_tokens": 1100
+        },
+        "total_tokens": 7707
+      }
     }
   ],
   "failure_kind": "structured_response",
   "findings": [
     {
       "location": "Paragrafo 3",
-      "severity": "major",
-      "source_quote": "I am not saying we did not experience pain, many tears, much heartache, sleepless hours, and unshakable grief.",
-      "suggested_fix": "Sostituire «né che il nostro dolore fosse incrollabile» con «e un dolore incrollabile»; per esempio: «Non voglio dire che non abbiamo provato dolore, versato molte lacrime, sofferto molto, trascorso ore insonni e provato un dolore incrollabile.»",
-      "translation_quote": "Non voglio dire che non abbiamo provato dolore, versato molte lacrime, sofferto molto e trascorso ore insonni, né che il nostro dolore fosse incrollabile."
+      "severity": "minor",
+      "source_quote": "“be not dismayed”",
+      "suggested_fix": "Replace «non ti smarrire» with «non ti sgomentare» to convey the sense of not being dismayed.",
+      "translation_quote": "«non ti smarrire»"
+    },
+    {
+      "location": "Paragrafo 9",
+      "severity": "minor",
+      "source_quote": "“I was taken by trauma chair to see him.”",
+      "suggested_fix": "Replace «fui portata da lui su una sedia per traumatizzati» with «fui portata da lui su una sedia di trasporto per pazienti traumatizzati».",
+      "translation_quote": "«fui portata da lui su una sedia per traumatizzati»"
+    },
+    {
+      "location": "Paragrafo 3",
+      "severity": "minor",
+      "source_quote": "“unshakable grief”",
+      "suggested_fix": "Replace «dolore incrollabile» with «dolore straziante» or «dolore incessante» for a more idiomatic rendering of profound, persistent grief.",
+      "translation_quote": "«dolore incrollabile»"
     }
   ],
+  "finished_at": "2026-12-29T21:03:42+00:00",
   "id": "5199e7fb74e57385564f59abb9ddfc8d",
   "issue_id": "5f14401b-358f-4995-8dfe-a5c590c7cf33",
   "language": "ita",
@@ -168,7 +202,7 @@
     }
   },
   "protected": false,
-  "quality_score": 93,
+  "quality_score": 97,
   "rejection_reason": "Audit the full candidate against the authoritative English and substantiate each finding",
   "review_attempts": 2,
   "review_model": "gpt-6-luna",
@@ -188,7 +222,7 @@
     "total_reserved_usd": 0.08867,
     "version": 1
   },
-  "status": "in_batch",
+  "status": "complete",
   "translation_attempts": 2,
   "translation_key": "1d24a8e982b7373c186a2a8cd0ccd23280adffed1eaee64ff6ae2b714a6c0823",
   "translation_model_actual": "gpt-6-luna"

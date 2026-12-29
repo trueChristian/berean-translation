@@ -1,0 +1,32 @@
+{
+  "received_at": "2026-12-29T21:03:40+00:00",
+  "response": {
+    "content": "{\"findings\":[{\"location\":\"Article, paragraph 2\",\"severity\":\"minor\",\"source_quote\":\"“our family thrived”\",\"suggested_fix\":\"„Unsere Familie blühte auf.“\",\"translation_quote\":\"„kam unsere Familie gut zurecht“\"},{\"location\":\"Article, paragraph 2\",\"severity\":\"minor\",\"source_quote\":\"“to a captive audience”\",\"suggested_fix\":\"„vor einem Publikum, das nicht einfach weggehen konnte“\",\"translation_quote\":\"„ein aufnahmebereites Publikum“\"}],\"findings_complete\":true,\"passed\":true,\"score\":98}",
+    "content_bytes": 508,
+    "content_evidence_truncated": false,
+    "content_sha256": "5e691649b31defe5b0893bdfaaf9c45108010c47c0cac59aea5f9f5b12f71b56",
+    "finish_reason": "stop",
+    "model": "gpt-6-luna",
+    "outcome": "structured_response",
+    "provider_failure": null,
+    "usage": {
+      "completion_tokens": 852,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 715,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 6846,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 5743,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 7698
+    }
+  },
+  "review_attempts": 2,
+  "stage": "review2",
+  "translation_attempts": 2
+}

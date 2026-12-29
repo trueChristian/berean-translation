@@ -1,0 +1,28 @@
+{
+  "findings": [
+    {
+      "location": "Artículo, párrafo de la cita bíblica inicial",
+      "severity": "major",
+      "source_quote": "having our hearts sprinkled from an evil conscience",
+      "suggested_fix": "Reemplazar «purificados nuestros corazones de una conciencia culpable» por «rociados nuestros corazones para limpiarlos de una mala conciencia» o una formulación equivalente que preserve la imagen de ser rociados.",
+      "translation_quote": "purificados nuestros corazones de una conciencia culpable"
+    },
+    {
+      "location": "Artículo, estrofa del poema, versos finales",
+      "severity": "major",
+      "source_quote": "So weep or sigh because I'm blind, / I cannot, nor I won't.",
+      "suggested_fix": "Reformular esos versos para conservar el sentido: «Así que, si lloran o suspiran porque soy ciega, / no puedo hacerlo, ni lo haré».",
+      "translation_quote": "Así que lloren o suspiren porque soy ciega, / no puedo, ni quiero hacerlo."
+    },
+    {
+      "location": "Artículo, párrafo sobre la lápida",
+      "severity": "major",
+      "source_quote": "these significant words taken from our Lord's remarks to Mary, the sister of Lazarus, after she had anointed Him with costly perfume: \"She hath done what she could.\"",
+      "suggested_fix": "Corregir la atribución: la frase «Ella hizo lo que pudo» corresponde a las palabras de Jesús acerca de la mujer que lo ungió (Marcos 14:8), no a María, hermana de Lázaro; eliminar la identificación de la mujer como María o señalar la discrepancia del texto fuente sin presentarla como hecho.",
+      "translation_quote": "estas significativas palabras tomadas de lo que nuestro Señor dijo a María, la hermana de Lázaro, después de que ella lo ungiera con un perfume costoso: «Ella hizo lo que pudo»"
+    }
+  ],
+  "outcome": "quality_rejection",
+  "reason": null,
+  "stage": "review2"
+}

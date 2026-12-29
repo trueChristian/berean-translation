@@ -5,7 +5,6 @@
   "autonomous_recovery": false,
   "base_html_sha256": null,
   "base_metadata_sha256": null,
-  "batch": "8f6ddd12cb96486892534c64f8961ad5",
   "campaign": "auto-7b6003d0ed86329482c50ebb2647951fb6a770eaa0f8e522466c5afc2e0a1b2e",
   "created_at": "2026-12-04T12:24:35+00:00",
   "events": [
@@ -68,25 +67,31 @@
         },
         "total_tokens": 12596
       }
+    },
+    {
+      "model": "gpt-6-luna",
+      "stage": "review2",
+      "usage": {
+        "completion_tokens": 873,
+        "completion_tokens_details": {
+          "accepted_prediction_tokens": 0,
+          "audio_tokens": 0,
+          "reasoning_tokens": 835,
+          "rejected_prediction_tokens": 0
+        },
+        "prompt_tokens": 8448,
+        "prompt_tokens_details": {
+          "audio_tokens": 0,
+          "cache_write_tokens": 7345,
+          "cached_tokens": 1100
+        },
+        "total_tokens": 9321
+      }
     }
   ],
   "failure_kind": "structured_response",
-  "findings": [
-    {
-      "location": "Paragraph beginning «ولكن حين شرع يسوع في السنوات الأخيرة الحاسمة»",
-      "severity": "major",
-      "source_quote": "“and true to her faith, Jesus does have the solution.”",
-      "suggested_fix": "استبدل «وصدقًا لإيمانه، كان لدى يسوع الحل بالفعل» بـ«ووفاءً لإيمانها، كان لدى يسوع الحل بالفعل» لتبقى الإشارة إلى إيمان مريم كما في المصدر.",
-      "translation_quote": "«وصدقًا لإيمانه، كان لدى يسوع الحل بالفعل»"
-    },
-    {
-      "location": "Paragraph beginning «ومهما بدت هذه التعقيدات العقائدية سخيفة»",
-      "severity": "major",
-      "source_quote": "“The miracle of His holiness lies not in the fact that Christ was divine—it lies in the fact that not only was He human, but He was also blameless, sinless, and perfect.”",
-      "suggested_fix": "استبدل «بل تكمن في أنه لم يكن إنسانًا فحسب، بل كان أيضًا بلا لوم، بلا خطيئة وكاملًا» بـ«بل تكمن في أنه كان إنسانًا، وكان أيضًا بلا لوم، بلا خطيئة وكاملًا»؛ فالصياغة الحالية تنفي أنه كان إنسانًا فحسب، بينما المصدر يؤكد إنسانيته.",
-      "translation_quote": "«بل تكمن في أنه لم يكن إنسانًا فحسب، بل كان أيضًا بلا لوم، بلا خطيئة وكاملًا»"
-    }
-  ],
+  "findings": [],
+  "finished_at": "2026-12-29T21:03:32+00:00",
   "id": "27f81f44db373cd9d4f1c2bac271e8c1",
   "issue_id": "5b37aca8-4c81-5079-80f9-33af1c139beb",
   "language": "ara",
@@ -175,7 +180,7 @@
     }
   },
   "protected": false,
-  "quality_score": 91,
+  "quality_score": 99,
   "rejection_reason": "Audit the full candidate against the authoritative English and substantiate each finding",
   "review_attempts": 2,
   "review_model": "gpt-6-luna",
@@ -195,7 +200,7 @@
     "total_reserved_usd": 0.090285,
     "version": 1
   },
-  "status": "in_batch",
+  "status": "complete",
   "translation_attempts": 2,
   "translation_key": "400edf3bc194ea2d6a29cc6c0415fa531d5ac250c4728bac3ae653fb5ee65618",
   "translation_model_actual": "gpt-6-luna"

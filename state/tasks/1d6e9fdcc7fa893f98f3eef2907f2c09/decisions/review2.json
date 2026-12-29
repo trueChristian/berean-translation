@@ -1,0 +1,14 @@
+{
+  "findings": [
+    {
+      "location": "마지막 문단",
+      "severity": "major",
+      "source_quote": "Such a person is a true stranger to this world, but a continual guest and table friend of Christ.",
+      "suggested_fix": "그런 사람은 이 세상에 참으로 낯선 이이지만, 그리스도의 끊임없는 손님이자 식탁의 벗입니다.",
+      "translation_quote": "그런 사람은 이 세상에 참으로 낯선 이이지만, 그리스도께서는 그를 언제나 손님이자 식탁의 벗으로 맞으십니다."
+    }
+  ],
+  "outcome": "quality_rejection",
+  "reason": null,
+  "stage": "review2"
+}

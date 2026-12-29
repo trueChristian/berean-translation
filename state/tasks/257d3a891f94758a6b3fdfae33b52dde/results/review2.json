@@ -1,0 +1,38 @@
+{
+  "provenance": {
+    "model": "gpt-6-luna",
+    "request_id": "f9c61150-da43-4e16-a2ac-ef382e19dd09",
+    "response_id": "chatcmpl-F0YVTxg4RIs0xfFAWJZXtkTWDBvae",
+    "usage": {
+      "completion_tokens": 962,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 831,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 6955,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 5852,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 7917
+    }
+  },
+  "received_at": "2026-12-29T21:03:31+00:00",
+  "result": {
+    "findings": [
+      {
+        "location": "HTML, paragraph beginning «Я также провела несколько лет…»",
+        "severity": "minor",
+        "source_quote": "“the ‘clean’ appeal of a freshly mudded wall”",
+        "suggested_fix": "Заменить «Мне нравился вид свежевымащенных стен» на «Мне нравился вид стен, покрытых свежим слоем глины»",
+        "translation_quote": "«Мне нравился вид свежевымащенных стен»"
+      }
+    ],
+    "findings_complete": true,
+    "passed": true,
+    "score": 98
+  }
+}

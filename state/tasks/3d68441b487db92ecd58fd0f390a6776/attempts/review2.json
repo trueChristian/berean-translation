@@ -1,0 +1,32 @@
+{
+  "received_at": "2026-12-29T21:03:38+00:00",
+  "response": {
+    "content": "{\"findings\":[{\"location\":\"Paragraph beginning “O, hoe goed…”\",\"severity\":\"minor\",\"source_quote\":\"“Oh, how good, kind, gracious and condescending is the One with whom we have to do!”\",\"suggested_fix\":\"Replace “neerbuigend” with wording that conveys graciously stooping to us, such as “hoe goed, vriendelik, genadig en vol deernis met ons is Hy”.\",\"translation_quote\":\"“O, hoe goed, vriendelik, genadig en neerbuigend is Hy met wie ons te doen het!”\"},{\"location\":\"Final sidebar, third list item\",\"severity\":\"minor\",\"source_quote\":\"“Died to the approval or blame, even of my brethren and friends:”\",\"suggested_fix\":\"Translate the direct contrast as “Afgestorwe aan die goedkeuring of blaam, selfs van my broeders en vriende:” rather than adding a need for approval and a fear of blame.\",\"translation_quote\":\"“Hy het die behoefte aan goedkeuring en die vrees vir blaam afgesterf, selfs wat my broeders en vriende betref:”\"}],\"findings_complete\":true,\"passed\":true,\"score\":97}",
+    "content_bytes": 1006,
+    "content_evidence_truncated": false,
+    "content_sha256": "348fb61920a10cd9ded5f56a823e848a4bc11de8eed519ee266f43fddec914a0",
+    "finish_reason": "stop",
+    "model": "gpt-6-luna",
+    "outcome": "structured_response",
+    "provider_failure": null,
+    "usage": {
+      "completion_tokens": 1096,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 827,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 10524,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 9421,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 11620
+    }
+  },
+  "review_attempts": 2,
+  "stage": "review2",
+  "translation_attempts": 2
+}

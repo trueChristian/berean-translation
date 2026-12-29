@@ -1,0 +1,38 @@
+{
+  "provenance": {
+    "model": "gpt-6-luna",
+    "request_id": "d10c96e2-023f-4af4-b502-f4bdbc7bc665",
+    "response_id": "chatcmpl-F0YVdzSdaCKlZiuoX0o4F7kdeyzQt",
+    "usage": {
+      "completion_tokens": 646,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 512,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 3497,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 2394,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 4143
+    }
+  },
+  "received_at": "2026-12-29T21:03:24+00:00",
+  "result": {
+    "findings": [
+      {
+        "location": "HTML paragraph 3",
+        "severity": "minor",
+        "source_quote": "“Christ is presented as a zealot who reacted to the religious leaders of His day”",
+        "suggested_fix": "Consider «который реагировал на действия религиозных вождей Своего времени» to retain the source’s less forceful wording.",
+        "translation_quote": "«Христа представляют ревнителем, который вступал в противоборство с религиозными вождями Своего времени»"
+      }
+    ],
+    "findings_complete": true,
+    "passed": true,
+    "score": 98
+  }
+}

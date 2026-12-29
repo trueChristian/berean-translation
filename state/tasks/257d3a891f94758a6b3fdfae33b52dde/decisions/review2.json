@@ -1,0 +1,14 @@
+{
+  "findings": [
+    {
+      "location": "HTML, paragraph beginning «Я также провела несколько лет…»",
+      "severity": "minor",
+      "source_quote": "“the ‘clean’ appeal of a freshly mudded wall”",
+      "suggested_fix": "Заменить «Мне нравился вид свежевымащенных стен» на «Мне нравился вид стен, покрытых свежим слоем глины»",
+      "translation_quote": "«Мне нравился вид свежевымащенных стен»"
+    }
+  ],
+  "outcome": "quality_pass",
+  "reason": null,
+  "stage": "review2"
+}

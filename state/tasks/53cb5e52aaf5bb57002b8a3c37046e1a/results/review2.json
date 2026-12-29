@@ -1,0 +1,87 @@
+{
+  "provenance": {
+    "model": "gpt-6-luna",
+    "request_id": "423d2e16-381d-4dcc-9070-6c7add541e59",
+    "response_id": "chatcmpl-F0YVKf4w7gIkmxMVEaCt917DvI4jk",
+    "usage": {
+      "completion_tokens": 771,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 0,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 10457,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 9354,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 11228
+    }
+  },
+  "received_at": "2026-12-29T21:03:42+00:00",
+  "result": {
+    "findings": [
+      {
+        "location": "p: Digging Deep, opening paragraph",
+        "severity": "major",
+        "source_quote": "“The Bible refers to this step as true repentance.”",
+        "suggested_fix": "Replace “A Bíblia se refere a essa etapa como verdadeiro arrependimento.” with “A Bíblia se refere a essa etapa como verdadeiro discipulado.”",
+        "translation_quote": "“A Bíblia se refere a essa etapa como verdadeiro arrependimento.”"
+      },
+      {
+        "location": "p: Digging Deep, definition of repentance",
+        "severity": "major",
+        "source_quote": "“The word repentance means a full turning from sin.”",
+        "suggested_fix": "Replace “significa afastar-se completamente do pecado” with “significa uma completa conversão, afastando-se do pecado.”",
+        "translation_quote": "“A palavra arrependimento significa afastar-se completamente do pecado.”"
+      },
+      {
+        "location": "p: Testing the Church’s PH, final sentence",
+        "severity": "major",
+        "source_quote": "“all members of the body need to check their PH reading with the full spectrum of God’s Word.”",
+        "suggested_fix": "Replace “verificar o pH com base em todo o espectro da Palavra de Deus” with “verificar a leitura do pH à luz de todo o espectro da Palavra de Deus.”",
+        "translation_quote": "“todos os membros do corpo precisam verificar o pH com base em todo o espectro da Palavra de Deus.”"
+      },
+      {
+        "location": "p: Testing NPK and Trace Minerals in the Church, first paragraph",
+        "severity": "major",
+        "source_quote": "“faith, hope, and charity”",
+        "suggested_fix": "Preserve “caridade” for the quoted term in the verse, e.g. “permanecem a fé, a esperança e a caridade”; use “amor” in the surrounding prose as appropriate.",
+        "translation_quote": "“permanecem a fé, a esperança e o amor”"
+      },
+      {
+        "location": "p: Testing NPK and Trace Minerals in the Church, paragraph about other books",
+        "severity": "major",
+        "source_quote": "“Today ‘Christian’ bookstores and radio stations are filled with every wind of doctrine available.”",
+        "suggested_fix": "Replace “estão repletas de todo tipo de doutrina” with “estão repletas de toda sorte de doutrinas.”",
+        "translation_quote": "“as livrarias e estações de rádio ‘cristãs’ estão repletas de todo tipo de doutrina.”"
+      },
+      {
+        "location": "p: The Living Soil Called Grace, paragraph about Luke",
+        "severity": "major",
+        "source_quote": "“Three times the Lord asks the question, ‘What thank have ye?’”",
+        "suggested_fix": "Use a Portuguese rendering that preserves the question about what thanks/recompense they have, for example: “Que agradecimento tendes?”",
+        "translation_quote": "“Por três vezes, o Senhor faz a pergunta: ‘Que agradecimento tendes?’”"
+      },
+      {
+        "location": "p: The Living Soil Called Grace, same paragraph",
+        "severity": "major",
+        "source_quote": "“Below is a definition from the Strong’s Concordance defining the Greek word charis, translated ‘thank’ in the above verses.”",
+        "suggested_fix": "Replace “traduzida como ‘agradecimento’ nos versículos acima” with “traduzida como ‘agradecimento’ nas passagens acima.”",
+        "translation_quote": "“traduzida como ‘agradecimento’ nos versículos acima.”"
+      },
+      {
+        "location": "title",
+        "severity": "minor",
+        "source_quote": "“The Vibrant, Organic Church”",
+        "suggested_fix": "Use “A Igreja Orgânica Vibrante” to preserve the source title’s emphasis and avoid the potentially different sense of “e”.",
+        "translation_quote": "“A igreja orgânica e vibrante”"
+      }
+    ],
+    "findings_complete": true,
+    "passed": false,
+    "score": 87
+  }
+}

@@ -1,0 +1,45 @@
+{
+  "provenance": {
+    "model": "gpt-6-luna",
+    "request_id": "02a77056-0309-4234-8d26-77ecaa3727e8",
+    "response_id": "chatcmpl-F0YVDBjIHf2BvtRYtt7TJX1vy86dZ",
+    "usage": {
+      "completion_tokens": 948,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 753,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 6044,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 4941,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 6992
+    }
+  },
+  "received_at": "2026-12-29T21:03:22+00:00",
+  "result": {
+    "findings": [
+      {
+        "location": "Article, quotation beginning “Then suddenly it happened”",
+        "severity": "minor",
+        "source_quote": "“there stole into my boyish heart a realization”",
+        "suggested_fix": "Replace “moyoni mwangu mdogo” with “moyoni mwangu wa kitoto” to convey “boyish heart.”",
+        "translation_quote": "“moyoni mwangu mdogo, nikapata ufahamu”"
+      },
+      {
+        "location": "Article, paragraph beginning “Smith composed over 1,200 hymns”",
+        "severity": "minor",
+        "source_quote": "“countless printed sermons”",
+        "suggested_fix": "Use “mahubiri mengi sana yaliyochapishwa” to preserve the force of “countless.”",
+        "translation_quote": "“mahubiri mengi yaliyochapishwa”"
+      }
+    ],
+    "findings_complete": true,
+    "passed": true,
+    "score": 98
+  }
+}

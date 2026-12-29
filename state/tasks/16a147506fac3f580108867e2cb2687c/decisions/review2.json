@@ -1,0 +1,14 @@
+{
+  "findings": [
+    {
+      "location": "HTML, section beginning “I have just appreciated…”, first paragraph",
+      "severity": "minor",
+      "source_quote": "How I heard my God calling to me through the pages.",
+      "suggested_fix": "Wat het ek my God duidelik deur die bladsye na my hoor roep!",
+      "translation_quote": "Hoe het ek my God deur die bladsye met my hoor roep."
+    }
+  ],
+  "outcome": "quality_pass",
+  "reason": null,
+  "stage": "review2"
+}

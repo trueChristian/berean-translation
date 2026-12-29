@@ -5,7 +5,6 @@
   "autonomous_recovery": false,
   "base_html_sha256": null,
   "base_metadata_sha256": null,
-  "batch": "8f6ddd12cb96486892534c64f8961ad5",
   "campaign": "auto-7b6003d0ed86329482c50ebb2647951fb6a770eaa0f8e522466c5afc2e0a1b2e",
   "created_at": "2026-12-04T12:24:36+00:00",
   "events": [
@@ -68,25 +67,39 @@
         },
         "total_tokens": 11992
       }
+    },
+    {
+      "model": "gpt-6-luna",
+      "stage": "review2",
+      "usage": {
+        "completion_tokens": 926,
+        "completion_tokens_details": {
+          "accepted_prediction_tokens": 0,
+          "audio_tokens": 0,
+          "reasoning_tokens": 809,
+          "rejected_prediction_tokens": 0
+        },
+        "prompt_tokens": 8147,
+        "prompt_tokens_details": {
+          "audio_tokens": 0,
+          "cache_write_tokens": 7044,
+          "cached_tokens": 1100
+        },
+        "total_tokens": 9073
+      }
     }
   ],
   "failure_kind": "structured_response",
   "findings": [
     {
-      "location": "Paragraph beginning “Supaya Aku dapat diam di tengah-tengah mereka”—quotation of Revelation 21:3",
-      "severity": "major",
-      "source_quote": "“And I heard a loud voice from heaven saying”",
-      "suggested_fix": "Change “suara nyaring dari takhta itu berkata” to “suara nyaring dari surga berkata” to preserve where the voice is heard from.",
-      "translation_quote": "“Dan aku mendengar suara nyaring dari takhta itu berkata”"
-    },
-    {
-      "location": "Paragraph beginning “Jika kita kekurangan kenyataan penting...” — quotation of 1 Corinthians 15:34",
-      "severity": "major",
-      "source_quote": "“awake to righteousness, and sin not”",
-      "suggested_fix": "Replace “bangunlah dari tidur dan hiduplah dalam kebenaran, dan jangan berbuat dosa” with “sadarlah akan kebenaran dan jangan berbuat dosa” or another rendering that does not add waking from sleep or change the exhortation to live in righteousness.",
-      "translation_quote": "“bangunlah dari tidur dan hiduplah dalam kebenaran, dan jangan berbuat dosa”"
+      "location": "Paragraf yang memuat Filipi 3:12",
+      "severity": "minor",
+      "source_quote": "“May we apprehend all that for which Jesus has apprehended us!”",
+      "suggested_fix": "Kiranya kita memperoleh semua yang untuknya Yesus telah meraih kita!",
+      "translation_quote": "“Kiranya kita memperoleh semua yang untuknya Yesus telah menangkap kita!”"
     }
   ],
+  "finished_at": "2026-12-29T21:03:46+00:00",
   "id": "675affae03ecf4f5eac2b6dd98cae484",
   "issue_id": "5ba8507d-53a4-5863-9900-c3f62898ad44",
   "language": "ind",
@@ -175,7 +188,7 @@
     }
   },
   "protected": false,
-  "quality_score": 91,
+  "quality_score": 98,
   "rejection_reason": "Audit the full candidate against the authoritative English and substantiate each finding",
   "review_attempts": 2,
   "review_model": "gpt-6-luna",
@@ -195,7 +208,7 @@
     "total_reserved_usd": 0.089356,
     "version": 1
   },
-  "status": "in_batch",
+  "status": "complete",
   "translation_attempts": 2,
   "translation_key": "60bb0d02d2373ab83ba502348b8aba88f2cbbe7a9038a83bc1c1d9f3842e2e9b",
   "translation_model_actual": "gpt-6-luna"

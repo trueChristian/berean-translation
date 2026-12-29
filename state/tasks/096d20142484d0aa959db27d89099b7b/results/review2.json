@@ -1,0 +1,38 @@
+{
+  "provenance": {
+    "model": "gpt-6-luna",
+    "request_id": "3a56c6c5-5637-4ecc-bcda-b0f59d393f76",
+    "response_id": "chatcmpl-F0YVXqD3I3tqT0MXnHBDaxQLV70FQ",
+    "usage": {
+      "completion_tokens": 877,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 756,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 11807,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 10704,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 12684
+    }
+  },
+  "received_at": "2026-12-29T21:03:24+00:00",
+  "result": {
+    "findings": [
+      {
+        "location": "Grace section, paragraph beginning “When Jesus was preaching the Sermon on the Mount”",
+        "severity": "minor",
+        "source_quote": "“What thank have ye?”",
+        "suggested_fix": "Replace the quoted Urdu question with «تمہیں کیا اجر ملتا ہے؟» to convey the sense of what credit or reward they receive.",
+        "translation_quote": "”تمہیں کیا شکریہ ملتا ہے؟“"
+      }
+    ],
+    "findings_complete": true,
+    "passed": true,
+    "score": 97
+  }
+}

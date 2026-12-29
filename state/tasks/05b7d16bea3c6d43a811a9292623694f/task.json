@@ -5,7 +5,6 @@
   "autonomous_recovery": false,
   "base_html_sha256": null,
   "base_metadata_sha256": null,
-  "batch": "8f6ddd12cb96486892534c64f8961ad5",
   "campaign": "auto-7b6003d0ed86329482c50ebb2647951fb6a770eaa0f8e522466c5afc2e0a1b2e",
   "created_at": "2026-12-04T12:24:36+00:00",
   "events": [
@@ -68,18 +67,89 @@
         },
         "total_tokens": 9323
       }
+    },
+    {
+      "model": "gpt-6-luna",
+      "stage": "review2",
+      "usage": {
+        "completion_tokens": 680,
+        "completion_tokens_details": {
+          "accepted_prediction_tokens": 0,
+          "audio_tokens": 0,
+          "reasoning_tokens": 0,
+          "rejected_prediction_tokens": 0
+        },
+        "prompt_tokens": 6522,
+        "prompt_tokens_details": {
+          "audio_tokens": 0,
+          "cache_write_tokens": 5419,
+          "cached_tokens": 1100
+        },
+        "total_tokens": 7202
+      }
     }
   ],
-  "failure_kind": "structured_response",
+  "failure": "Final review failed; a recovery continuation must pass admission",
+  "failure_kind": "quality_rejection",
   "findings": [
     {
-      "location": "Article, paragraph beginning “Namwomba Mungu awaepushe...”",
+      "location": "Kifungu cha 3",
       "severity": "major",
-      "source_quote": "“And I pray that these dear little ones will desire God”",
-      "suggested_fix": "Replace “hawa wadogo wapendwe na Mungu” with “hawa wadogo wamtamani Mungu” to preserve the prayer that the children themselves will desire God.",
-      "translation_quote": "“Nami naomba kwamba hawa wadogo wapendwe na Mungu”"
+      "source_quote": "Where once they gathered for daily prayer and exhortation",
+      "suggested_fix": "Zamani walipokusanyika kwa maombi ya kila siku na kutiana moyo",
+      "translation_quote": "Zamani walipokutana kwa maombi na maonyo ya kila siku"
+    },
+    {
+      "location": "Kifungu cha 5",
+      "severity": "major",
+      "source_quote": "defame Him by cursing and dishonoring their parents",
+      "suggested_fix": "wakimkufuru kwa kutukana na kutowaheshimu wazazi wao",
+      "translation_quote": "wakimvunjia heshima kwa kulaani na kuwadharau wazazi wao"
+    },
+    {
+      "location": "Kifungu cha 6",
+      "severity": "major",
+      "source_quote": "by not keeping the children’s hearts while their husbands are away from home working long hours",
+      "suggested_fix": "na kwa kutoyalinda mioyo ya watoto wao waume zao wanapokuwa mbali na nyumbani wakifanya kazi saa nyingi",
+      "translation_quote": "na kwa kutowatunza mioyo ya watoto wao huku waume zao wakiwa mbali na nyumbani wakifanya kazi saa nyingi"
+    },
+    {
+      "location": "Kifungu cha 8",
+      "severity": "major",
+      "source_quote": "My heart cries out for them to be converted so that they may have to give to their children.",
+      "suggested_fix": "Moyo wangu unawalilia wageuzwe ili wawe na kitu cha kuwapa watoto wao.",
+      "translation_quote": "Moyo wangu unawalilia wabadilike ili waweze kuwa na kitu cha kuwapa watoto wao."
+    },
+    {
+      "location": "Orodha, kipengee cha 13",
+      "severity": "major",
+      "source_quote": "Mothers delight in filling their place, created by God.",
+      "suggested_fix": "Akina mama hufurahia kutimiza nafasi yao, waliyoumbiwa na Mungu.",
+      "translation_quote": "Akina mama hufurahia kutimiza nafasi yao waliyoumbiwa na Mungu."
+    },
+    {
+      "location": "Orodha, kipengee cha 13",
+      "severity": "major",
+      "source_quote": "keeping their souls while their husbands are away at work",
+      "suggested_fix": "wakiilinda mioyo ya watoto wao waume zao wanapokuwa kazini",
+      "translation_quote": "wakitunza nafsi za watoto wao waume zao wanapokuwa kazini"
+    },
+    {
+      "location": "Orodha, kipengee cha 13",
+      "severity": "major",
+      "source_quote": "They have a vision for growing in the grace and knowledge of the Lord Jesus Christ",
+      "suggested_fix": "Wana maono ya kukua katika neema na kumjua Bwana Yesu Kristo",
+      "translation_quote": "Wana maono ya kukua katika neema na kumjua Bwana Yesu Kristo"
+    },
+    {
+      "location": "Orodha, kipengee cha 13",
+      "severity": "major",
+      "source_quote": "Homes of these families reflect the glory of God as these overcomers walk in the Way.",
+      "suggested_fix": "Nyumba za familia hizi hudhihirisha utukufu wa Mungu hawa washindi wanapotembea katika Njia.",
+      "translation_quote": "Nyumba za familia hizi hudhihirisha utukufu wa Mungu hawa washindi wanapotembea katika Njia."
     }
   ],
+  "finished_at": "2026-12-29T21:03:22+00:00",
   "id": "05b7d16bea3c6d43a811a9292623694f",
   "issue_id": "5ba8507d-53a4-5863-9900-c3f62898ad44",
   "language": "swa",
@@ -168,7 +238,7 @@
     }
   },
   "protected": false,
-  "quality_score": 94,
+  "quality_score": 90,
   "rejection_reason": "Audit the full candidate against the authoritative English and substantiate each finding",
   "review_attempts": 2,
   "review_model": "gpt-6-luna",
@@ -188,7 +258,7 @@
     "total_reserved_usd": 0.088665,
     "version": 1
   },
-  "status": "in_batch",
+  "status": "not_ready",
   "translation_attempts": 2,
   "translation_key": "2e102ab0cbb7c62a1dbcf54e73534964d13a3ff230d606a740033b3e7b8521b8",
   "translation_model_actual": "gpt-6-luna"

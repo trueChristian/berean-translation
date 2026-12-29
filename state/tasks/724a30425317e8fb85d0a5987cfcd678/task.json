@@ -5,7 +5,6 @@
   "autonomous_recovery": false,
   "base_html_sha256": null,
   "base_metadata_sha256": null,
-  "batch": "8f6ddd12cb96486892534c64f8961ad5",
   "campaign": "auto-7b6003d0ed86329482c50ebb2647951fb6a770eaa0f8e522466c5afc2e0a1b2e",
   "created_at": "2026-12-04T12:24:35+00:00",
   "events": [
@@ -68,25 +67,31 @@
         },
         "total_tokens": 5794
       }
+    },
+    {
+      "model": "gpt-6-luna",
+      "stage": "review2",
+      "usage": {
+        "completion_tokens": 451,
+        "completion_tokens_details": {
+          "accepted_prediction_tokens": 0,
+          "audio_tokens": 0,
+          "reasoning_tokens": 419,
+          "rejected_prediction_tokens": 0
+        },
+        "prompt_tokens": 4115,
+        "prompt_tokens_details": {
+          "audio_tokens": 0,
+          "cache_write_tokens": 3012,
+          "cached_tokens": 1100
+        },
+        "total_tokens": 4566
+      }
     }
   ],
   "failure_kind": "structured_response",
-  "findings": [
-    {
-      "location": "Absatz 6, Zitat aus Jesaja 50,4",
-      "severity": "major",
-      "source_quote": "“The Lord GOD hath given me the tongue of the learned”",
-      "suggested_fix": "„Gott, der HERR, hat mir die Zunge eines Kundigen gegeben“",
-      "translation_quote": "„Gott, der HERR, hat mir die Zunge eines Jüngers gegeben“"
-    },
-    {
-      "location": "Absatz 8, Zitat aus Offenbarung 3,2",
-      "severity": "major",
-      "source_quote": "“Be watchful, and strengthen the things which remain”",
-      "suggested_fix": "„Sei wachsam und stärke, was noch übrig ist“",
-      "translation_quote": "„Wache auf und stärke, was noch übrig ist“"
-    }
-  ],
+  "findings": [],
+  "finished_at": "2026-12-29T21:03:48+00:00",
   "id": "724a30425317e8fb85d0a5987cfcd678",
   "issue_id": "5a267233-b126-4092-a82b-2cd2ed4884af",
   "language": "deu",
@@ -175,7 +180,7 @@
     }
   },
   "protected": false,
-  "quality_score": 92,
+  "quality_score": 99,
   "rejection_reason": "Audit the full candidate against the authoritative English and substantiate each finding",
   "review_attempts": 2,
   "review_model": "gpt-6-luna",
@@ -195,7 +200,7 @@
     "total_reserved_usd": 0.08743,
     "version": 1
   },
-  "status": "in_batch",
+  "status": "complete",
   "translation_attempts": 2,
   "translation_key": "b27d720ebaf8138bce799f9773ea199f0fcfecb3344a54cc354a57d4508fdeec",
   "translation_model_actual": "gpt-6-luna"

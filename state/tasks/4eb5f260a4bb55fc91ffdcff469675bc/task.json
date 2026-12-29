@@ -5,7 +5,6 @@
   "autonomous_recovery": false,
   "base_html_sha256": null,
   "base_metadata_sha256": null,
-  "batch": "8f6ddd12cb96486892534c64f8961ad5",
   "campaign": "auto-7b6003d0ed86329482c50ebb2647951fb6a770eaa0f8e522466c5afc2e0a1b2e",
   "created_at": "2026-12-04T12:24:37+00:00",
   "events": [
@@ -68,25 +67,31 @@
         },
         "total_tokens": 4211
       }
+    },
+    {
+      "model": "gpt-6-luna",
+      "stage": "review2",
+      "usage": {
+        "completion_tokens": 750,
+        "completion_tokens_details": {
+          "accepted_prediction_tokens": 0,
+          "audio_tokens": 0,
+          "reasoning_tokens": 712,
+          "rejected_prediction_tokens": 0
+        },
+        "prompt_tokens": 2951,
+        "prompt_tokens_details": {
+          "audio_tokens": 0,
+          "cache_write_tokens": 1848,
+          "cached_tokens": 1100
+        },
+        "total_tokens": 3701
+      }
     }
   ],
   "failure_kind": "structured_response",
-  "findings": [
-    {
-      "location": "blockquote, Isaiah 6:8",
-      "severity": "major",
-      "source_quote": "“Also I heard the voice of the Lord, saying, whom shall I send, and who will go for us?”",
-      "suggested_fix": "“আর আমি প্রভুর রব শুনলাম, তিনি বললেন, ‘আমি কাকে পাঠাব, আর কে আমাদের জন্য যাবে?’”",
-      "translation_quote": "“আর আমি প্রভুর রব শুনলাম, তিনি বললেন, ‘আমি কাকে পাঠাব, আর কে আমাদের হয়ে যাবে?’”"
-    },
-    {
-      "location": "Poem, line beginning “I give You whatever You will ask of me”",
-      "severity": "major",
-      "source_quote": "I give You whatever You will ask of me,",
-      "suggested_fix": "তুমি আমার কাছে যা চাইবে, আমি তা-ই করব,",
-      "translation_quote": "তুমি যা চাইবে, তা-ই তোমাকে দেব,"
-    }
-  ],
+  "findings": [],
+  "finished_at": "2026-12-29T21:03:41+00:00",
   "id": "4eb5f260a4bb55fc91ffdcff469675bc",
   "issue_id": "5f14401b-358f-4995-8dfe-a5c590c7cf33",
   "language": "ben",
@@ -175,7 +180,7 @@
     }
   },
   "protected": false,
-  "quality_score": 90,
+  "quality_score": 98,
   "rejection_reason": "Audit the full candidate against the authoritative English and substantiate each finding",
   "review_attempts": 2,
   "review_model": "gpt-6-luna",
@@ -195,7 +200,7 @@
     "total_reserved_usd": 0.08637,
     "version": 1
   },
-  "status": "in_batch",
+  "status": "complete",
   "translation_attempts": 2,
   "translation_key": "345b3c6c6177a5080b2411414319329259ae11a8da078b2dc57b7040b03e274f",
   "translation_model_actual": "gpt-6-luna"

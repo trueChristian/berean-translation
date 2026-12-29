@@ -1,0 +1,38 @@
+{
+  "provenance": {
+    "model": "gpt-6-luna",
+    "request_id": "ec2ba833-9cbc-4681-860e-8326374b6ad6",
+    "response_id": "chatcmpl-F0YVgOPZ7vVhSbWAGyBsRAoIZqYnR",
+    "usage": {
+      "completion_tokens": 680,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 547,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 4451,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 3348,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 5131
+    }
+  },
+  "received_at": "2026-12-29T21:03:32+00:00",
+  "result": {
+    "findings": [
+      {
+        "location": "The Poor Wise Man, final sentence",
+        "severity": "minor",
+        "source_quote": "“when he was lost at sea for fourteen days”",
+        "suggested_fix": "Replace «var fortapt til sjøs i fjorten dager» with «var borte på havet i fjorten dager» to convey being lost at sea without the unintended spiritual sense of «fortapt».",
+        "translation_quote": "«da han var fortapt til sjøs i fjorten dager»"
+      }
+    ],
+    "findings_complete": true,
+    "passed": true,
+    "score": 98
+  }
+}

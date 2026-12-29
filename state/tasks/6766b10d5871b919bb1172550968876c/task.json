@@ -5,7 +5,6 @@
   "autonomous_recovery": false,
   "base_html_sha256": null,
   "base_metadata_sha256": null,
-  "batch": "8f6ddd12cb96486892534c64f8961ad5",
   "campaign": "auto-7b6003d0ed86329482c50ebb2647951fb6a770eaa0f8e522466c5afc2e0a1b2e",
   "created_at": "2026-12-04T12:24:35+00:00",
   "events": [
@@ -68,18 +67,40 @@
         },
         "total_tokens": 15895
       }
+    },
+    {
+      "model": "gpt-6-luna",
+      "stage": "review2",
+      "usage": {
+        "completion_tokens": 904,
+        "completion_tokens_details": {
+          "accepted_prediction_tokens": 0,
+          "audio_tokens": 0,
+          "reasoning_tokens": 721,
+          "rejected_prediction_tokens": 0
+        },
+        "prompt_tokens": 10378,
+        "prompt_tokens_details": {
+          "audio_tokens": 0,
+          "cache_write_tokens": 9275,
+          "cached_tokens": 1100
+        },
+        "total_tokens": 11282
+      }
     }
   ],
-  "failure_kind": "structured_response",
+  "failure": "Final review failed; a recovery continuation must pass admission",
+  "failure_kind": "quality_rejection",
   "findings": [
     {
-      "location": "Romans 12:1 quotation",
+      "location": "Paragraph beginning «Για να κατανοήσουμε τι εννοούσε ο Ιησούς…»",
       "severity": "major",
-      "source_quote": "“by the mercies of God”",
-      "suggested_fix": "Replace «με βάση τα σπλάχνα του Θεού» with «με το έλεος του Θεού» (or «με τους οικτιρμούς του Θεού»).",
-      "translation_quote": "«με βάση τα σπλάχνα του Θεού»"
+      "source_quote": "…when He said that we should “take up our cross and follow Him”.",
+      "suggested_fix": "…όταν είπε ότι πρέπει να «σηκώσουμε τον σταυρό μας και να τον ακολουθήσουμε» (or, to make the referent unambiguous: «να σηκώσουμε τον σταυρό μας και να ακολουθήσουμε τον Ιησού»).",
+      "translation_quote": "…όταν είπε ότι πρέπει να «σηκώσουμε τον σταυρό μας και να τον ακολουθήσουμε»."
     }
   ],
+  "finished_at": "2026-12-29T21:03:46+00:00",
   "id": "6766b10d5871b919bb1172550968876c",
   "issue_id": "5b37aca8-4c81-5079-80f9-33af1c139beb",
   "language": "ell",
@@ -168,7 +189,7 @@
     }
   },
   "protected": false,
-  "quality_score": 93,
+  "quality_score": 94,
   "rejection_reason": "Audit the full candidate against the authoritative English and substantiate each finding",
   "review_attempts": 2,
   "review_model": "gpt-6-luna",
@@ -188,7 +209,7 @@
     "total_reserved_usd": 0.090133,
     "version": 1
   },
-  "status": "in_batch",
+  "status": "not_ready",
   "translation_attempts": 2,
   "translation_key": "09714a11b8d33718dece740460d09df0febd8acf1559094536a3550d1621c286",
   "translation_model_actual": "gpt-6-luna"

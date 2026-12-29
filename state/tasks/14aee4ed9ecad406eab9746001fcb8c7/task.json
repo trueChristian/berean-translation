@@ -5,7 +5,6 @@
   "autonomous_recovery": false,
   "base_html_sha256": null,
   "base_metadata_sha256": null,
-  "batch": "8f6ddd12cb96486892534c64f8961ad5",
   "campaign": "auto-7b6003d0ed86329482c50ebb2647951fb6a770eaa0f8e522466c5afc2e0a1b2e",
   "created_at": "2026-12-04T12:24:36+00:00",
   "events": [
@@ -68,18 +67,39 @@
         },
         "total_tokens": 9234
       }
+    },
+    {
+      "model": "gpt-6-luna",
+      "stage": "review2",
+      "usage": {
+        "completion_tokens": 835,
+        "completion_tokens_details": {
+          "accepted_prediction_tokens": 0,
+          "audio_tokens": 0,
+          "reasoning_tokens": 685,
+          "rejected_prediction_tokens": 0
+        },
+        "prompt_tokens": 6459,
+        "prompt_tokens_details": {
+          "audio_tokens": 0,
+          "cache_write_tokens": 5356,
+          "cached_tokens": 1100
+        },
+        "total_tokens": 7294
+      }
     }
   ],
   "failure_kind": "structured_response",
   "findings": [
     {
-      "location": "Paragraph beginning “I listen in horror...”",
-      "severity": "major",
-      "source_quote": "“young people are encouraged, yea even aided, in their rebellion—by those who claim to be followers of Jesus.”",
-      "suggested_fix": "Replace the clause with: \"ואז אני כורעת על ברכיי בייאוש מוחלט כשצעירים מעודדים, ואף מסייעים להם, למרוד — בידי מי שטוענים שהם חסידיו של ישוע.\"",
-      "translation_quote": "“כשצעירים מעודדים, ואף מסייעים להם, למרוד — בידי מי שטוענים שהם חסידיו של ישוע.”"
+      "location": "Paragraph beginning “Let us stop wasting our time…”",
+      "severity": "minor",
+      "source_quote": "“Let us stop wasting our time being lovers of pleasure more than lovers of God.”",
+      "suggested_fix": "Replace “חדלו לבזבז את זמננו” with “נחדל לבזבז את זמננו” to preserve the inclusive “let us” exhortation.",
+      "translation_quote": "“חדלו לבזבז את זמננו על אהבת התענוגות יותר מאשר על אהבת אלוהים.”"
     }
   ],
+  "finished_at": "2026-12-29T21:03:27+00:00",
   "id": "14aee4ed9ecad406eab9746001fcb8c7",
   "issue_id": "5ba8507d-53a4-5863-9900-c3f62898ad44",
   "language": "heb",
@@ -168,7 +188,7 @@
     }
   },
   "protected": false,
-  "quality_score": 93,
+  "quality_score": 99,
   "rejection_reason": "Audit the full candidate against the authoritative English and substantiate each finding",
   "review_attempts": 2,
   "review_model": "gpt-6-luna",
@@ -188,7 +208,7 @@
     "total_reserved_usd": 0.088678,
     "version": 1
   },
-  "status": "in_batch",
+  "status": "complete",
   "translation_attempts": 2,
   "translation_key": "2e102ab0cbb7c62a1dbcf54e73534964d13a3ff230d606a740033b3e7b8521b8",
   "translation_model_actual": "gpt-6-luna"

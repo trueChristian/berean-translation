@@ -1,0 +1,45 @@
+{
+  "provenance": {
+    "model": "gpt-6-luna",
+    "request_id": "add7cb85-5eda-4cc4-83e5-51fd83649b77",
+    "response_id": "chatcmpl-F0YUsgHEhQSTPxRDf95PuayZLDVqA",
+    "usage": {
+      "completion_tokens": 852,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 715,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 6846,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 5743,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 7698
+    }
+  },
+  "received_at": "2026-12-29T21:03:40+00:00",
+  "result": {
+    "findings": [
+      {
+        "location": "Article, paragraph 2",
+        "severity": "minor",
+        "source_quote": "“our family thrived”",
+        "suggested_fix": "„Unsere Familie blühte auf.“",
+        "translation_quote": "„kam unsere Familie gut zurecht“"
+      },
+      {
+        "location": "Article, paragraph 2",
+        "severity": "minor",
+        "source_quote": "“to a captive audience”",
+        "suggested_fix": "„vor einem Publikum, das nicht einfach weggehen konnte“",
+        "translation_quote": "„ein aufnahmebereites Publikum“"
+      }
+    ],
+    "findings_complete": true,
+    "passed": true,
+    "score": 98
+  }
+}

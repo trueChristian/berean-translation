@@ -1,0 +1,38 @@
+{
+  "provenance": {
+    "model": "gpt-6-luna",
+    "request_id": "9cca6a06-b77c-49df-9255-7a735577cbeb",
+    "response_id": "chatcmpl-F0YUrD6PO9AXIHGlj2pySLx3kOriN",
+    "usage": {
+      "completion_tokens": 639,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 512,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 4173,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 3070,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 4812
+    }
+  },
+  "received_at": "2026-12-29T21:03:29+00:00",
+  "result": {
+    "findings": [
+      {
+        "location": "Final paragraph, Proverbs 16:24 quotation",
+        "severity": "minor",
+        "source_quote": "“Pleasant words are as an honeycomb, sweet to the soul, and health to the bones.”",
+        "suggested_fix": "«Vennlige ord er som honningkake, søte for sjelen og helse for beina.»",
+        "translation_quote": "«Vennlige ord er som honningkake, søte for sjelen og helse for kroppen.»"
+      }
+    ],
+    "findings_complete": true,
+    "passed": true,
+    "score": 98
+  }
+}

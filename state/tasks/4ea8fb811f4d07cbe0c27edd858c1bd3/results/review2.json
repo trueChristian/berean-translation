@@ -1,0 +1,45 @@
+{
+  "provenance": {
+    "model": "gpt-6-luna",
+    "request_id": "93046da3-75ae-4805-9f5b-0f8fd7f428af",
+    "response_id": "chatcmpl-F0YUskTTgaqFZ0ggmT6I5OaZh7qb4",
+    "usage": {
+      "completion_tokens": 945,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 751,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 4886,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 3783,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 5831
+    }
+  },
+  "received_at": "2026-12-29T21:03:41+00:00",
+  "result": {
+    "findings": [
+      {
+        "location": "Opening Scripture quotation",
+        "severity": "minor",
+        "source_quote": "“having our hearts sprinkled from an evil conscience”",
+        "suggested_fix": "Remove the added idea of cleansing: “met ons harte besprinkel van ’n bose gewete”",
+        "translation_quote": "“met ons harte besprinkel en gereinig van ’n bose gewete”"
+      },
+      {
+        "location": "Figure caption, label before Phoebe P. Knapp",
+        "severity": "minor",
+        "source_quote": "“Lyrics:<br> Phoebe P. Knapp, 1873”",
+        "suggested_fix": "Translate this label as “Lirieke:” to distinguish it from the preceding “Woorde:” label.",
+        "translation_quote": "“Woorde:<br> Phoebe P. Knapp, 1873”"
+      }
+    ],
+    "findings_complete": true,
+    "passed": true,
+    "score": 97
+  }
+}

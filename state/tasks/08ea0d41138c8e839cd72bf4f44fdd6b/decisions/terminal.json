@@ -1,0 +1,14 @@
+{
+  "findings": [
+    {
+      "location": "Ministry, paragraph beginning “After I was saved”",
+      "severity": "minor",
+      "source_quote": "“the record company that sponsored them sold over 150,000 copies”",
+      "suggested_fix": "Replace “skivbolaget som gav ut dem sålde över” with “skivbolaget som sponsrade dem sålde över” to preserve the company’s stated role.",
+      "translation_quote": "“skivbolaget som gav ut dem sålde över 150 000 exemplar”"
+    }
+  ],
+  "outcome": "complete",
+  "reason": null,
+  "stage": "terminal"
+}

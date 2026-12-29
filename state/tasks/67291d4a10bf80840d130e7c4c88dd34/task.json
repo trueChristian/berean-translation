@@ -5,7 +5,6 @@
   "autonomous_recovery": false,
   "base_html_sha256": null,
   "base_metadata_sha256": null,
-  "batch": "8f6ddd12cb96486892534c64f8961ad5",
   "campaign": "auto-7b6003d0ed86329482c50ebb2647951fb6a770eaa0f8e522466c5afc2e0a1b2e",
   "created_at": "2026-12-04T12:24:36+00:00",
   "events": [
@@ -68,25 +67,47 @@
         },
         "total_tokens": 6433
       }
-    }
-  ],
-  "failure_kind": "structured_response",
-  "findings": [
-    {
-      "location": "Poem, line 7",
-      "severity": "major",
-      "source_quote": "So weep or sigh because I'm blind,",
-      "suggested_fix": "Karena itu, jangan menangis atau mengeluh karena aku buta,",
-      "translation_quote": "Jadi, jangan menangis atau mengeluh karena aku buta,"
     },
     {
-      "location": "Poem, lines 8",
-      "severity": "major",
-      "source_quote": "I cannot, nor I won't.",
-      "suggested_fix": "Aku tidak bisa, dan memang tidak akan.",
-      "translation_quote": "aku tak bisa, dan tak mau."
+      "model": "gpt-6-luna",
+      "stage": "review2",
+      "usage": {
+        "completion_tokens": 937,
+        "completion_tokens_details": {
+          "accepted_prediction_tokens": 0,
+          "audio_tokens": 0,
+          "reasoning_tokens": 721,
+          "rejected_prediction_tokens": 0
+        },
+        "prompt_tokens": 4712,
+        "prompt_tokens_details": {
+          "audio_tokens": 0,
+          "cache_write_tokens": 3609,
+          "cached_tokens": 1100
+        },
+        "total_tokens": 5649
+      }
     }
   ],
+  "failure": "Final review failed; a recovery continuation must pass admission",
+  "failure_kind": "quality_rejection",
+  "findings": [
+    {
+      "location": "Puisi, baris terakhir",
+      "severity": "major",
+      "source_quote": "“So weep or sigh because I'm blind, / I cannot, nor I won't.”",
+      "suggested_fix": "Ubah menjadi: “Maka menangis atau mengeluh karena aku buta—aku tak bisa, dan tak akan.”",
+      "translation_quote": "“Karena aku buta, menangislah atau mengeluh, / aku tak bisa, dan memang tak akan.”"
+    },
+    {
+      "location": "Keterangan gambar, kredit Phoebe P. Knapp",
+      "severity": "major",
+      "source_quote": "“Lyrics: Phoebe P. Knapp, 1873”",
+      "suggested_fix": "Ubah label “Musik:” menjadi “Lirik:” agar sesuai dengan atribusi yang tercetak pada sumber.",
+      "translation_quote": "“Musik: Phoebe P. Knapp, 1873”"
+    }
+  ],
+  "finished_at": "2026-12-29T21:03:46+00:00",
   "id": "67291d4a10bf80840d130e7c4c88dd34",
   "issue_id": "5b37aca8-4c81-5079-80f9-33af1c139beb",
   "language": "ind",
@@ -175,7 +196,7 @@
     }
   },
   "protected": false,
-  "quality_score": 89,
+  "quality_score": 91,
   "rejection_reason": "Audit the full candidate against the authoritative English and substantiate each finding",
   "review_attempts": 2,
   "review_model": "gpt-6-luna",
@@ -195,7 +216,7 @@
     "total_reserved_usd": 0.087685,
     "version": 1
   },
-  "status": "in_batch",
+  "status": "not_ready",
   "translation_attempts": 2,
   "translation_key": "0ea1ebb825817c9400b89219418ac3b672692f3265fe797ef71d5ffd972d635c",
   "translation_model_actual": "gpt-6-luna"

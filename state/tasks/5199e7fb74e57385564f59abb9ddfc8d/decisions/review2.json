@@ -1,0 +1,28 @@
+{
+  "findings": [
+    {
+      "location": "Paragrafo 3",
+      "severity": "minor",
+      "source_quote": "“be not dismayed”",
+      "suggested_fix": "Replace «non ti smarrire» with «non ti sgomentare» to convey the sense of not being dismayed.",
+      "translation_quote": "«non ti smarrire»"
+    },
+    {
+      "location": "Paragrafo 9",
+      "severity": "minor",
+      "source_quote": "“I was taken by trauma chair to see him.”",
+      "suggested_fix": "Replace «fui portata da lui su una sedia per traumatizzati» with «fui portata da lui su una sedia di trasporto per pazienti traumatizzati».",
+      "translation_quote": "«fui portata da lui su una sedia per traumatizzati»"
+    },
+    {
+      "location": "Paragrafo 3",
+      "severity": "minor",
+      "source_quote": "“unshakable grief”",
+      "suggested_fix": "Replace «dolore incrollabile» with «dolore straziante» or «dolore incessante» for a more idiomatic rendering of profound, persistent grief.",
+      "translation_quote": "«dolore incrollabile»"
+    }
+  ],
+  "outcome": "quality_pass",
+  "reason": null,
+  "stage": "review2"
+}

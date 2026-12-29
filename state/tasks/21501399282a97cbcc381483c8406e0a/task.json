@@ -5,7 +5,6 @@
   "autonomous_recovery": false,
   "base_html_sha256": null,
   "base_metadata_sha256": null,
-  "batch": "8f6ddd12cb96486892534c64f8961ad5",
   "campaign": "auto-7b6003d0ed86329482c50ebb2647951fb6a770eaa0f8e522466c5afc2e0a1b2e",
   "created_at": "2026-12-04T12:24:37+00:00",
   "events": [
@@ -68,32 +67,40 @@
         },
         "total_tokens": 16972
       }
+    },
+    {
+      "model": "gpt-6-luna",
+      "stage": "review2",
+      "usage": {
+        "completion_tokens": 879,
+        "completion_tokens_details": {
+          "accepted_prediction_tokens": 0,
+          "audio_tokens": 0,
+          "reasoning_tokens": 709,
+          "rejected_prediction_tokens": 0
+        },
+        "prompt_tokens": 11195,
+        "prompt_tokens_details": {
+          "audio_tokens": 0,
+          "cache_write_tokens": 10092,
+          "cached_tokens": 1100
+        },
+        "total_tokens": 12074
+      }
     }
   ],
-  "failure_kind": "structured_response",
+  "failure": "Final review failed; a recovery continuation must pass admission",
+  "failure_kind": "quality_rejection",
   "findings": [
     {
-      "location": "Citatet från 2 Timotheosbrevet 2:19",
+      "location": "Trädgårdens storlek: kyrkan kommer att växa, första stycket",
       "severity": "major",
-      "source_quote": "“Let every one that nameth the name of Christ depart from iniquity.”",
-      "suggested_fix": "Ändra till: ”Var och en som nämner Kristi namn skall hålla sig borta från orättfärdighet.”",
-      "translation_quote": "”Var och en som nämner Herrens namn skall hålla sig borta från orättfärdighet.”"
-    },
-    {
-      "location": "Avsnittet ”Att mäta NPK och spårmineraler i kyrkan”, första stycket",
-      "severity": "minor",
-      "source_quote": "“the organic church has FHC (faith, hope, and love)”",
-      "suggested_fix": "Använd en svensk förkortning som stämmer med orden i parentesen, till exempel ”THK (tro, hopp och kärlek)”, och använd den konsekvent där FHC återkommer.",
-      "translation_quote": "”den ekologiska kyrkan FHO (tro, hopp och kärlek)”"
-    },
-    {
-      "location": "Avsnittet ”Den levande jorden som kallas nåd”, stycket om Jesu fråga",
-      "severity": "minor",
-      "source_quote": "“What thank have ye?”",
-      "suggested_fix": "Ändra till idiomatisk svenska, exempelvis: ”Vad har ni för tack?”",
-      "translation_quote": "”Vilken tack har ni?”"
+      "source_quote": "If a man cannot disciple his own children, God’s Word makes it clear that he is not worthy to disciple His children.",
+      "suggested_fix": "Om en man inte kan fostra sina egna barn till lärjungar gör Guds ord klart att han inte är värdig att fostra Guds barn till lärjungar.",
+      "translation_quote": "Om en man inte kan fostra sina egna barn till lärjungar gör Guds ord klart att han inte är värdig att fostra hans barn till lärjungar."
     }
   ],
+  "finished_at": "2026-12-29T21:03:29+00:00",
   "id": "21501399282a97cbcc381483c8406e0a",
   "issue_id": "5f14401b-358f-4995-8dfe-a5c590c7cf33",
   "language": "swe",
@@ -182,7 +189,7 @@
     }
   },
   "protected": false,
-  "quality_score": 93,
+  "quality_score": 94,
   "rejection_reason": "Audit the full candidate against the authoritative English and substantiate each finding",
   "review_attempts": 2,
   "review_model": "gpt-6-luna",
@@ -202,7 +209,7 @@
     "total_reserved_usd": 0.091449,
     "version": 1
   },
-  "status": "in_batch",
+  "status": "not_ready",
   "translation_attempts": 2,
   "translation_key": "e1342296e877cd583da92cba2cd1a933be7785b834aeb91b5bc8e846a104f830",
   "translation_model_actual": "gpt-6-luna"

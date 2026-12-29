@@ -1,0 +1,38 @@
+{
+  "provenance": {
+    "model": "gpt-6-luna",
+    "request_id": "a105c8dd-9dd3-4ced-aac7-6f22cd70ddce",
+    "response_id": "chatcmpl-F0YUsb3sxo9drPnEEmUN69ugYWzQE",
+    "usage": {
+      "completion_tokens": 680,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 512,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 8883,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 7780,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 9563
+    }
+  },
+  "received_at": "2026-12-29T21:03:39+00:00",
+  "result": {
+    "findings": [
+      {
+        "location": "Paragraph beginning «Мы иногда слышим, как люди говорят»",
+        "severity": "major",
+        "source_quote": "«if you look closely at the text in Mark 16 you will see a promise associated with the call to discipleship»",
+        "suggested_fix": "Заменить «в Марка 16» на «в Марка 8», поскольку далее речь идёт о Марка 8:35; оставить отдельную ссылку на Матфея 16:25 в цитате без изменений.",
+        "translation_quote": "«если внимательно прочитать текст в Марка 16, можно увидеть обещание, связанное с призывом к ученичеству»"
+      }
+    ],
+    "findings_complete": true,
+    "passed": false,
+    "score": 94
+  }
+}

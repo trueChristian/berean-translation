@@ -5,7 +5,6 @@
   "autonomous_recovery": false,
   "base_html_sha256": null,
   "base_metadata_sha256": null,
-  "batch": "8f6ddd12cb96486892534c64f8961ad5",
   "campaign": "auto-7b6003d0ed86329482c50ebb2647951fb6a770eaa0f8e522466c5afc2e0a1b2e",
   "created_at": "2026-12-04T12:24:35+00:00",
   "events": [
@@ -68,25 +67,46 @@
         },
         "total_tokens": 4897
       }
+    },
+    {
+      "model": "gpt-6-luna",
+      "stage": "review2",
+      "usage": {
+        "completion_tokens": 807,
+        "completion_tokens_details": {
+          "accepted_prediction_tokens": 0,
+          "audio_tokens": 0,
+          "reasoning_tokens": 564,
+          "rejected_prediction_tokens": 0
+        },
+        "prompt_tokens": 3602,
+        "prompt_tokens_details": {
+          "audio_tokens": 0,
+          "cache_write_tokens": 2499,
+          "cached_tokens": 1100
+        },
+        "total_tokens": 4409
+      }
     }
   ],
   "failure_kind": "structured_response",
   "findings": [
     {
-      "location": "HTML, list item beginning “Vlucht”",
-      "severity": "major",
-      "source_quote": "“If you find yourself in any compromising situation flee!”",
-      "suggested_fix": "Replace “in een situatie bevindt waarin je in gevaar komt” with “in een compromitterende situatie bevindt” to preserve the instruction to flee any situation that could compromise you, not only one that puts you in danger.",
-      "translation_quote": "“Als je je in een situatie bevindt waarin je in gevaar komt, vlucht dan!”"
+      "location": "List item beginning “Vernieuw”",
+      "severity": "minor",
+      "source_quote": "“don’t let any temptation go unchecked and unrebuked.”",
+      "suggested_fix": "Replace “onbestraft” with “terechtgewezen”: “Laat, net als Jezus, geen enkele verleiding onbeantwoord en onterechtgewezen.” More idiomatically: “Laat, net als Jezus, geen enkele verleiding onbeantwoord; wijs haar terecht.”",
+      "translation_quote": "“Laat, net als Jezus, geen enkele verleiding onbeantwoord en onbestraft.”"
     },
     {
-      "location": "HTML, list item beginning “Besef”",
+      "location": "List item beginning “Schakel”",
       "severity": "minor",
-      "source_quote": "“you can decide not to give in.”",
-      "suggested_fix": "Change “you kunt besluiten” to “je kunt besluiten”.",
-      "translation_quote": "“you kunt besluiten niet toe te geven.”"
+      "source_quote": "“without shaming yourself to another”",
+      "suggested_fix": "Make the disclosure aspect explicit, for example: “Het is onwaarschijnlijk dat je volledig zult overwinnen zonder jezelf tegenover een ander bloot te geven en je schaamte te delen.”",
+      "translation_quote": "“zonder jezelf tegenover een ander kwetsbaar op te stellen.”"
     }
   ],
+  "finished_at": "2026-12-29T21:03:44+00:00",
   "id": "60c284df9e5205edd6507c49cbdeb4c5",
   "issue_id": "5a267233-b126-4092-a82b-2cd2ed4884af",
   "language": "nld",
@@ -175,7 +195,7 @@
     }
   },
   "protected": false,
-  "quality_score": 94,
+  "quality_score": 97,
   "rejection_reason": "Audit the full candidate against the authoritative English and substantiate each finding",
   "review_attempts": 2,
   "review_model": "gpt-6-luna",
@@ -195,7 +215,7 @@
     "total_reserved_usd": 0.086894,
     "version": 1
   },
-  "status": "in_batch",
+  "status": "complete",
   "translation_attempts": 2,
   "translation_key": "312a909e9a3e5d4717432a00dd5e8a246d9ad357cdd9dc6b8fdfb2d9a756c580",
   "translation_model_actual": "gpt-6-luna"

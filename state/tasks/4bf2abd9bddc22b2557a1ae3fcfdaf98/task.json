@@ -5,7 +5,6 @@
   "autonomous_recovery": false,
   "base_html_sha256": null,
   "base_metadata_sha256": null,
-  "batch": "8f6ddd12cb96486892534c64f8961ad5",
   "campaign": "auto-7b6003d0ed86329482c50ebb2647951fb6a770eaa0f8e522466c5afc2e0a1b2e",
   "created_at": "2026-12-04T12:24:36+00:00",
   "events": [
@@ -68,18 +67,39 @@
         },
         "total_tokens": 7524
       }
+    },
+    {
+      "model": "gpt-6-luna",
+      "stage": "review2",
+      "usage": {
+        "completion_tokens": 682,
+        "completion_tokens_details": {
+          "accepted_prediction_tokens": 0,
+          "audio_tokens": 0,
+          "reasoning_tokens": 512,
+          "rejected_prediction_tokens": 0
+        },
+        "prompt_tokens": 5252,
+        "prompt_tokens_details": {
+          "audio_tokens": 0,
+          "cache_write_tokens": 4149,
+          "cached_tokens": 1100
+        },
+        "total_tokens": 5934
+      }
     }
   ],
   "failure_kind": "structured_response",
   "findings": [
     {
-      "location": "पैराग्राफ 3",
-      "severity": "major",
-      "source_quote": "My brother just younger than I went along also",
-      "suggested_fix": "मुझसे छोटा मेरा भाई भी साथ गया",
-      "translation_quote": "मुझसे बस एक साल छोटा मेरा भाई भी साथ गया"
+      "location": "Image caption",
+      "severity": "minor",
+      "source_quote": "In clinical blind tests, reflexology has never proven to be effective.",
+      "suggested_fix": "रिफ्लेक्सोलॉजी का यह चार्ट जादूटोने के उन अनेक प्रकारों या पुरानी लोक-मान्यताओं का एक उदाहरण है, जो परमेश्वर के लोगों को धोखा देने के लिए मौजूद हैं। नैदानिक अंध-परीक्षणों में रिफ्लेक्सोलॉजी कभी प्रभावी सिद्ध नहीं हुई है।",
+      "translation_quote": "नियंत्रित, अंध परीक्षणों में रिफ्लेक्सोलॉजी कभी प्रभावी सिद्ध नहीं हुई है।"
     }
   ],
+  "finished_at": "2026-12-29T21:03:41+00:00",
   "id": "4bf2abd9bddc22b2557a1ae3fcfdaf98",
   "issue_id": "5ba8507d-53a4-5863-9900-c3f62898ad44",
   "language": "hin",
@@ -168,7 +188,7 @@
     }
   },
   "protected": false,
-  "quality_score": 94,
+  "quality_score": 98,
   "rejection_reason": "Audit the full candidate against the authoritative English and substantiate each finding",
   "review_attempts": 2,
   "review_model": "gpt-6-luna",
@@ -188,7 +208,7 @@
     "total_reserved_usd": 0.08781,
     "version": 1
   },
-  "status": "in_batch",
+  "status": "complete",
   "translation_attempts": 2,
   "translation_key": "9a89ea98e614b841765ecbfca661a072f3817bd12cae9097cb6405991bcab6fb",
   "translation_model_actual": "gpt-6-luna"

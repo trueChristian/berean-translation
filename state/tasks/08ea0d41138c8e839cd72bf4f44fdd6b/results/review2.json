@@ -1,0 +1,38 @@
+{
+  "provenance": {
+    "model": "gpt-6-luna",
+    "request_id": "f5e527fd-928b-4249-a28e-3c8e1cf3b0d9",
+    "response_id": "chatcmpl-F0YUrqoVB8FBZ1iGryx4X4TuAjEtq",
+    "usage": {
+      "completion_tokens": 775,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 637,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 14208,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 13105,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 14983
+    }
+  },
+  "received_at": "2026-12-29T21:03:23+00:00",
+  "result": {
+    "findings": [
+      {
+        "location": "Ministry, paragraph beginning “After I was saved”",
+        "severity": "minor",
+        "source_quote": "“the record company that sponsored them sold over 150,000 copies”",
+        "suggested_fix": "Replace “skivbolaget som gav ut dem sålde över” with “skivbolaget som sponsrade dem sålde över” to preserve the company’s stated role.",
+        "translation_quote": "“skivbolaget som gav ut dem sålde över 150 000 exemplar”"
+      }
+    ],
+    "findings_complete": true,
+    "passed": true,
+    "score": 99
+  }
+}

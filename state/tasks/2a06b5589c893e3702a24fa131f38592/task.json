@@ -5,7 +5,6 @@
   "autonomous_recovery": false,
   "base_html_sha256": null,
   "base_metadata_sha256": null,
-  "batch": "8f6ddd12cb96486892534c64f8961ad5",
   "campaign": "auto-7b6003d0ed86329482c50ebb2647951fb6a770eaa0f8e522466c5afc2e0a1b2e",
   "created_at": "2026-12-04T12:24:37+00:00",
   "events": [
@@ -68,25 +67,39 @@
         },
         "total_tokens": 16518
       }
+    },
+    {
+      "model": "gpt-6-luna",
+      "stage": "review2",
+      "usage": {
+        "completion_tokens": 985,
+        "completion_tokens_details": {
+          "accepted_prediction_tokens": 0,
+          "audio_tokens": 0,
+          "reasoning_tokens": 818,
+          "rejected_prediction_tokens": 0
+        },
+        "prompt_tokens": 11032,
+        "prompt_tokens_details": {
+          "audio_tokens": 0,
+          "cache_write_tokens": 9929,
+          "cached_tokens": 1100
+        },
+        "total_tokens": 12017
+      }
     }
   ],
   "failure_kind": "structured_response",
   "findings": [
     {
-      "location": "HTML, paragraph beginning «Слово покаяние означает…»",
-      "severity": "major",
-      "source_quote": "The word repentance means a full turning from sin.",
-      "suggested_fix": "Заменить «полное отвращение от греха» на «полное отвращение от греха и обращение от него» или «полный поворот от греха» — передать именно отказ от греха и отход от него.",
-      "translation_quote": "Слово покаяние означает полное отвращение от греха."
-    },
-    {
-      "location": "HTML, цитата 2 Тимофею 2:19",
-      "severity": "major",
-      "source_quote": "And, Let every one that nameth the name of Christ depart from iniquity.",
-      "suggested_fix": "Заменить «исповедующего имя Господа» на «исповедующего имя Христа», сохранив остальной текст цитаты.",
-      "translation_quote": "и: «да отступит от неправды всякий, исповедующий имя Господа»."
+      "location": "Раздел «Проверка NPK и микроэлементов в церкви», абзац о склонности сторониться учений",
+      "severity": "minor",
+      "source_quote": "Many sincere Christians explain away a doctrine that is very dear to the heart of God",
+      "suggested_fix": "Многие искренние христиане отвергают учение, очень дорогое сердцу Бога, лишь потому, что другие верующие придерживались его законнически или использовали греховным образом.",
+      "translation_quote": "Многие искренние христиане объясняют прочь учение, очень дорогое сердцу Бога"
     }
   ],
+  "finished_at": "2026-12-29T21:03:32+00:00",
   "id": "2a06b5589c893e3702a24fa131f38592",
   "issue_id": "5f14401b-358f-4995-8dfe-a5c590c7cf33",
   "language": "rus",
@@ -175,7 +188,7 @@
     }
   },
   "protected": false,
-  "quality_score": 92,
+  "quality_score": 98,
   "rejection_reason": "Audit the full candidate against the authoritative English and substantiate each finding",
   "review_attempts": 2,
   "review_model": "gpt-6-luna",
@@ -195,7 +208,7 @@
     "total_reserved_usd": 0.091449,
     "version": 1
   },
-  "status": "in_batch",
+  "status": "complete",
   "translation_attempts": 2,
   "translation_key": "e1342296e877cd583da92cba2cd1a933be7785b834aeb91b5bc8e846a104f830",
   "translation_model_actual": "gpt-6-luna"

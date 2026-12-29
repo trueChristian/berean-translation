@@ -5,7 +5,6 @@
   "autonomous_recovery": false,
   "base_html_sha256": null,
   "base_metadata_sha256": null,
-  "batch": "8f6ddd12cb96486892534c64f8961ad5",
   "campaign": "auto-7b6003d0ed86329482c50ebb2647951fb6a770eaa0f8e522466c5afc2e0a1b2e",
   "created_at": "2026-12-04T12:24:36+00:00",
   "events": [
@@ -68,25 +67,47 @@
         },
         "total_tokens": 8993
       }
-    }
-  ],
-  "failure_kind": "structured_response",
-  "findings": [
-    {
-      "location": "Romans 5:21 quotation and explanatory paragraph on «justification»",
-      "severity": "major",
-      "source_quote": "“justification” ... “made (i.e., actually, truly transformed) from an unjust person into a righteous person by God”",
-      "suggested_fix": "Use «rettferdiggjørelse» for «justification» throughout this quotation and explanation, including «rettferdiggjørelse til liv», so the term consistently names the transformation the author describes.",
-      "translation_quote": "«frifinnelse» ... «gjort ... fra et urettferdig menneske til et rettferdig menneske»; «frifinnelse til liv»"
     },
     {
-      "location": "Paragraph beginning «Once the co-regency of sin and death...»; quotation of Romans 5:21",
-      "severity": "major",
-      "source_quote": "“as sin hath reigned unto death”",
-      "suggested_fix": "Render «unto death» as «fram mot døden» or «med døden som mål» rather than saying sin reigned «ved døden».",
-      "translation_quote": "«Slik synden hersket ved døden»"
+      "model": "gpt-6-luna",
+      "stage": "review2",
+      "usage": {
+        "completion_tokens": 787,
+        "completion_tokens_details": {
+          "accepted_prediction_tokens": 0,
+          "audio_tokens": 0,
+          "reasoning_tokens": 549,
+          "rejected_prediction_tokens": 0
+        },
+        "prompt_tokens": 6272,
+        "prompt_tokens_details": {
+          "audio_tokens": 0,
+          "cache_write_tokens": 5169,
+          "cached_tokens": 1100
+        },
+        "total_tokens": 7059
+      }
     }
   ],
+  "failure": "Final review failed; a recovery continuation must pass admission",
+  "failure_kind": "quality_rejection",
+  "findings": [
+    {
+      "location": "Romans 5:15 quotation",
+      "severity": "major",
+      "source_quote": "“the grace of God, and the gift by grace, which is by one man, Jesus Christ, hath abounded unto many”",
+      "suggested_fix": "«Guds nåde og gaven av nåde, som kom ved det ene mennesket Jesus Kristus, har strømmet over til de mange»",
+      "translation_quote": "«Guds nåde og gaven i nåde, som kom ved det ene mennesket Jesus Kristus, nådd fram til de mange»"
+    },
+    {
+      "location": "Luke 17:20b–21 quotation",
+      "severity": "major",
+      "source_quote": "“behold, the kingdom of God is within you.”",
+      "suggested_fix": "Replace «For Guds rike er iblant dere» with «For Guds rike er inni dere» to preserve the printed meaning of “within you.”",
+      "translation_quote": "«For Guds rike er iblant dere.»"
+    }
+  ],
+  "finished_at": "2026-12-29T21:03:42+00:00",
   "id": "54730ae10a8fd47ac5260f226ee08fba",
   "issue_id": "5ba8507d-53a4-5863-9900-c3f62898ad44",
   "language": "nob",
@@ -195,7 +216,7 @@
     "total_reserved_usd": 0.08852,
     "version": 1
   },
-  "status": "in_batch",
+  "status": "not_ready",
   "translation_attempts": 2,
   "translation_key": "c7b545fcc54609c400a937134e5ebd205abf6280713ab5c95eee2b13f6ba07d4",
   "translation_model_actual": "gpt-6-luna"

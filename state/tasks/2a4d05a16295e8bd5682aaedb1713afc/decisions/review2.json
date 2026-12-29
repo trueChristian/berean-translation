@@ -1,0 +1,14 @@
+{
+  "findings": [
+    {
+      "location": "The Poor Wise Man, final sentence",
+      "severity": "minor",
+      "source_quote": "“when he was lost at sea for fourteen days”",
+      "suggested_fix": "Replace «var fortapt til sjøs i fjorten dager» with «var borte på havet i fjorten dager» to convey being lost at sea without the unintended spiritual sense of «fortapt».",
+      "translation_quote": "«da han var fortapt til sjøs i fjorten dager»"
+    }
+  ],
+  "outcome": "quality_pass",
+  "reason": null,
+  "stage": "review2"
+}

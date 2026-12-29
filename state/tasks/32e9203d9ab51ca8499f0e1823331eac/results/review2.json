@@ -1,0 +1,38 @@
+{
+  "provenance": {
+    "model": "gpt-6-luna",
+    "request_id": "790a4414-3041-4ca3-a0bc-33e60b3532af",
+    "response_id": "chatcmpl-F0YVFzeHLIAJDvJTpMSAiMs5gYmc8",
+    "usage": {
+      "completion_tokens": 821,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 687,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 12504,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 11401,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 13325
+    }
+  },
+  "received_at": "2026-12-29T21:03:34+00:00",
+  "result": {
+    "findings": [
+      {
+        "location": "Paragraf tentang keterlibatan keluarga dalam sihir",
+        "severity": "major",
+        "source_quote": "“This we have renounced and have no desire to return to.”",
+        "suggested_fix": "Ganti “Kami telah menyangkal hal itu dan tidak ingin kembali kepadanya” dengan “Kami telah meninggalkan keterlibatan itu dan tidak ingin kembali kepadanya.”",
+        "translation_quote": "“Kami telah menyangkal hal itu dan tidak ingin kembali kepadanya.”"
+      }
+    ],
+    "findings_complete": true,
+    "passed": false,
+    "score": 94
+  }
+}

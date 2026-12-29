@@ -5,7 +5,6 @@
   "autonomous_recovery": false,
   "base_html_sha256": null,
   "base_metadata_sha256": null,
-  "batch": "8f6ddd12cb96486892534c64f8961ad5",
   "campaign": "auto-7b6003d0ed86329482c50ebb2647951fb6a770eaa0f8e522466c5afc2e0a1b2e",
   "created_at": "2026-12-04T12:24:37+00:00",
   "events": [
@@ -68,18 +67,31 @@
         },
         "total_tokens": 6838
       }
+    },
+    {
+      "model": "gpt-6-luna",
+      "stage": "review2",
+      "usage": {
+        "completion_tokens": 588,
+        "completion_tokens_details": {
+          "accepted_prediction_tokens": 0,
+          "audio_tokens": 0,
+          "reasoning_tokens": 550,
+          "rejected_prediction_tokens": 0
+        },
+        "prompt_tokens": 4694,
+        "prompt_tokens_details": {
+          "audio_tokens": 0,
+          "cache_write_tokens": 3591,
+          "cached_tokens": 1100
+        },
+        "total_tokens": 5282
+      }
     }
   ],
   "failure_kind": "structured_response",
-  "findings": [
-    {
-      "location": "Texas letter, paragraph 1 (two occurrences)",
-      "severity": "major",
-      "source_quote": "“God is here on Death Row in Texas”; “I have been on Death Row for five years now.”",
-      "suggested_fix": "Replace both instances of “মৃত্যুদণ্ডের অপেক্ষাকক্ষে” with wording that identifies the prison unit for condemned inmates, such as “মৃত্যুদণ্ডপ্রাপ্ত বন্দিদের সেলে”.",
-      "translation_quote": "“টেক্সাসের মৃত্যুদণ্ডের অপেক্ষাকক্ষে ঈশ্বর আমার সঙ্গে আছেন”; “পাঁচ বছর ধরে আমি মৃত্যুদণ্ডের অপেক্ষাকক্ষে আছি।”"
-    }
-  ],
+  "findings": [],
+  "finished_at": "2026-12-29T21:03:28+00:00",
   "id": "19e1720855c702ef12ab020717bf8eeb",
   "issue_id": "5f14401b-358f-4995-8dfe-a5c590c7cf33",
   "language": "ben",
@@ -168,7 +180,7 @@
     }
   },
   "protected": false,
-  "quality_score": 93,
+  "quality_score": 100,
   "rejection_reason": "Audit the full candidate against the authoritative English and substantiate each finding",
   "review_attempts": 2,
   "review_model": "gpt-6-luna",
@@ -188,7 +200,7 @@
     "total_reserved_usd": 0.08737,
     "version": 1
   },
-  "status": "in_batch",
+  "status": "complete",
   "translation_attempts": 2,
   "translation_key": "91c832c689395ea4d6b06ed67167253ed1b0fa31d15576d8193200beae068a75",
   "translation_model_actual": "gpt-6-luna"

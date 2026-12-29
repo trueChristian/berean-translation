@@ -1,0 +1,38 @@
+{
+  "provenance": {
+    "model": "gpt-6-luna",
+    "request_id": "9df1e673-c1ef-4b0e-abb7-661c2ea05c6b",
+    "response_id": "chatcmpl-F0YUrjo35zxvG8TYyTUswVt9qKTfd",
+    "usage": {
+      "completion_tokens": 882,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 796,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 4212,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 3109,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 5094
+    }
+  },
+  "received_at": "2026-12-29T21:03:37+00:00",
+  "result": {
+    "findings": [
+      {
+        "location": "פסקה 1",
+        "severity": "minor",
+        "source_quote": "transform an unhappy home",
+        "suggested_fix": "להפוך את פניו של בית אומלל",
+        "translation_quote": "להפוך בית אומלל"
+      }
+    ],
+    "findings_complete": true,
+    "passed": true,
+    "score": 98
+  }
+}

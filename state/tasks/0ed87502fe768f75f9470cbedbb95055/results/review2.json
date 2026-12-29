@@ -1,0 +1,38 @@
+{
+  "provenance": {
+    "model": "gpt-6-luna",
+    "request_id": "44e7b83c-9a76-4a1c-a427-6bfcc0121b75",
+    "response_id": "chatcmpl-F0YV2Gm8gEthh9gbjNQgT6jGcQGPr",
+    "usage": {
+      "completion_tokens": 756,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 655,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 4037,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 2934,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 4793
+    }
+  },
+  "received_at": "2026-12-29T21:03:25+00:00",
+  "result": {
+    "findings": [
+      {
+        "location": "Section 2, P.S.",
+        "severity": "minor",
+        "source_quote": "They really speak the Bible and are so inspiring.",
+        "suggested_fix": "Ze dragen echt een Bijbelse boodschap uit en zijn zo inspirerend.",
+        "translation_quote": "Ze spreken echt over de Bijbel en zijn zo inspirerend."
+      }
+    ],
+    "findings_complete": true,
+    "passed": true,
+    "score": 98
+  }
+}

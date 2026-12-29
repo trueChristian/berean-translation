@@ -1,0 +1,32 @@
+{
+  "received_at": "2026-12-29T21:03:31+00:00",
+  "response": {
+    "content": "{\"findings\":[{\"location\":\"第3段\",\"severity\":\"major\",\"source_quote\":\"who were my siblings through adoption.\",\"suggested_fix\":\"将“他们是我收养的兄弟姐妹”改为“他们是通过收养成为我兄弟姐妹的”。\",\"translation_quote\":\"他们是我收养的兄弟姐妹。\"},{\"location\":\"第19项\",\"severity\":\"major\",\"source_quote\":\"use of the black box (radionics)\",\"suggested_fix\":\"将“放射电子学”改为“雷迪奥尼克斯（radionics）”或其他能准确指称 radionics 的译法。\",\"translation_quote\":\"黑盒子（放射电子学）\"}],\"findings_complete\":true,\"passed\":false,\"score\":92}",
+    "content_bytes": 624,
+    "content_evidence_truncated": false,
+    "content_sha256": "fb3866a57189b244d19bfd81d869493c028609d0c2989a25a348049cbadf848f",
+    "finish_reason": "stop",
+    "model": "gpt-6-luna",
+    "outcome": "structured_response",
+    "provider_failure": null,
+    "usage": {
+      "completion_tokens": 1315,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 1127,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 12088,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 10985,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 13403
+    }
+  },
+  "review_attempts": 2,
+  "stage": "review2",
+  "translation_attempts": 2
+}

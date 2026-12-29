@@ -1,0 +1,21 @@
+{
+  "findings": [
+    {
+      "location": "Paragraph beginning “O, hoe goed…”",
+      "severity": "minor",
+      "source_quote": "“Oh, how good, kind, gracious and condescending is the One with whom we have to do!”",
+      "suggested_fix": "Replace “neerbuigend” with wording that conveys graciously stooping to us, such as “hoe goed, vriendelik, genadig en vol deernis met ons is Hy”.",
+      "translation_quote": "“O, hoe goed, vriendelik, genadig en neerbuigend is Hy met wie ons te doen het!”"
+    },
+    {
+      "location": "Final sidebar, third list item",
+      "severity": "minor",
+      "source_quote": "“Died to the approval or blame, even of my brethren and friends:”",
+      "suggested_fix": "Translate the direct contrast as “Afgestorwe aan die goedkeuring of blaam, selfs van my broeders en vriende:” rather than adding a need for approval and a fear of blame.",
+      "translation_quote": "“Hy het die behoefte aan goedkeuring en die vrees vir blaam afgesterf, selfs wat my broeders en vriende betref:”"
+    }
+  ],
+  "outcome": "complete",
+  "reason": null,
+  "stage": "terminal"
+}

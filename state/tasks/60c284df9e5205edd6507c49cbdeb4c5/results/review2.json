@@ -1,0 +1,45 @@
+{
+  "provenance": {
+    "model": "gpt-6-luna",
+    "request_id": "f7d780bb-6632-4348-acef-186c7233c1d2",
+    "response_id": "chatcmpl-F0YUsfsonGli3jA2uG3dBVF60D1Bs",
+    "usage": {
+      "completion_tokens": 807,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 564,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 3602,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 2499,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 4409
+    }
+  },
+  "received_at": "2026-12-29T21:03:44+00:00",
+  "result": {
+    "findings": [
+      {
+        "location": "List item beginning “Vernieuw”",
+        "severity": "minor",
+        "source_quote": "“don’t let any temptation go unchecked and unrebuked.”",
+        "suggested_fix": "Replace “onbestraft” with “terechtgewezen”: “Laat, net als Jezus, geen enkele verleiding onbeantwoord en onterechtgewezen.” More idiomatically: “Laat, net als Jezus, geen enkele verleiding onbeantwoord; wijs haar terecht.”",
+        "translation_quote": "“Laat, net als Jezus, geen enkele verleiding onbeantwoord en onbestraft.”"
+      },
+      {
+        "location": "List item beginning “Schakel”",
+        "severity": "minor",
+        "source_quote": "“without shaming yourself to another”",
+        "suggested_fix": "Make the disclosure aspect explicit, for example: “Het is onwaarschijnlijk dat je volledig zult overwinnen zonder jezelf tegenover een ander bloot te geven en je schaamte te delen.”",
+        "translation_quote": "“zonder jezelf tegenover een ander kwetsbaar op te stellen.”"
+      }
+    ],
+    "findings_complete": true,
+    "passed": true,
+    "score": 97
+  }
+}

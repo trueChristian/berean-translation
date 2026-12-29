@@ -5,7 +5,6 @@
   "autonomous_recovery": false,
   "base_html_sha256": null,
   "base_metadata_sha256": null,
-  "batch": "8f6ddd12cb96486892534c64f8961ad5",
   "campaign": "auto-7b6003d0ed86329482c50ebb2647951fb6a770eaa0f8e522466c5afc2e0a1b2e",
   "created_at": "2026-12-04T12:24:35+00:00",
   "events": [
@@ -68,25 +67,46 @@
         },
         "total_tokens": 13890
       }
+    },
+    {
+      "model": "gpt-6-luna",
+      "stage": "review2",
+      "usage": {
+        "completion_tokens": 899,
+        "completion_tokens_details": {
+          "accepted_prediction_tokens": 0,
+          "audio_tokens": 0,
+          "reasoning_tokens": 696,
+          "rejected_prediction_tokens": 0
+        },
+        "prompt_tokens": 9140,
+        "prompt_tokens_details": {
+          "audio_tokens": 0,
+          "cache_write_tokens": 8037,
+          "cached_tokens": 1100
+        },
+        "total_tokens": 10039
+      }
     }
   ],
   "failure_kind": "structured_response",
   "findings": [
     {
-      "location": "ঈশ্বরভীরু অনুশীলনের শক্তি, প্রথম তালিকাভুক্ত অনুচ্ছেদ",
-      "severity": "major",
-      "source_quote": "God was molding Amy through a Mother’s hands without her knowing it.",
-      "suggested_fix": "মা নিজে তা না জেনেই ঈশ্বর মায়ের হাতের মাধ্যমে অ্যামিকে গড়ে তুলছিলেন।",
-      "translation_quote": "মা নিজে তা না জেনেই ঈশ্বরের হাতের মাধ্যমে অ্যামিকে গড়ে তুলছিলেন।"
+      "location": "HTML, “THE POWER OF FIRM DISCIPLINE,” list item 3",
+      "severity": "minor",
+      "source_quote": "To receive a spanking.",
+      "suggested_fix": "Replace “চড়-থাপ্পড় দেওয়া” with “নিতম্বে চড় মারা” to specify spanking rather than slapping generally.",
+      "translation_quote": "চড়-থাপ্পড় দেওয়া।"
     },
     {
-      "location": "যিশুর মতো এক জীবন, গীতসংহিতা ১-সংক্রান্ত বাক্য",
-      "severity": "major",
-      "source_quote": "Its leaves did not wither either",
-      "suggested_fix": "তার পাতাও শুকিয়ে যেত না",
-      "translation_quote": "তার পাতাও ঝরে পড়ত না"
+      "location": "HTML, “THE POWER OF GODLY EXERCISES,” introductory paragraph",
+      "severity": "minor",
+      "source_quote": "even before they are converted",
+      "suggested_fix": "Replace “ধর্মান্তরিত হওয়ার আগে” with “বিশ্বাসে আসার আগে” to convey Christian conversion without implying conversion from one religion to another.",
+      "translation_quote": "এমনকি তারা ধর্মান্তরিত হওয়ার আগেও"
     }
   ],
+  "finished_at": "2026-12-29T21:03:33+00:00",
   "id": "2bd1a70a519627ba7586fd010b85f0ec",
   "issue_id": "5a267233-b126-4092-a82b-2cd2ed4884af",
   "language": "ben",
@@ -175,7 +195,7 @@
     }
   },
   "protected": false,
-  "quality_score": 94,
+  "quality_score": 97,
   "rejection_reason": "Audit the full candidate against the authoritative English and substantiate each finding",
   "review_attempts": 2,
   "review_model": "gpt-6-luna",
@@ -195,7 +215,7 @@
     "total_reserved_usd": 0.09,
     "version": 1
   },
-  "status": "in_batch",
+  "status": "complete",
   "translation_attempts": 2,
   "translation_key": "6f3bcc1cfeed301f756d83da49eb73b0e242aaebb8ebcae6e84879a63c442724",
   "translation_model_actual": "gpt-6-luna"

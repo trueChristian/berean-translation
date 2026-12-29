@@ -1,0 +1,32 @@
+{
+  "received_at": "2026-12-29T21:03:36+00:00",
+  "response": {
+    "content": "{\"findings\":[{\"location\":\"Quote beginning “A later chapter speaks about some difficulties involving faith,” first paragraph\",\"severity\":\"minor\",\"source_quote\":\"“you are insisting upon it that you have no faith”\",\"suggested_fix\":\"Use a consistent, gender-neutral or masculine-default second-person address throughout this quotation; for example, replace „את מתעקשת שאין לך אמונה” with „אתה מתעקש שאין לך אמונה” and align the surrounding direct-address forms.\",\"translation_quote\":\"„ומכיוון שמעולם לא קיבלת דבר כזה, את מתעקשת שאין לך אמונה”\"},{\"location\":\"Quote beginning “Another chapter is entitled ‘Difficulties Concerning Failures,’” first paragraph\",\"severity\":\"minor\",\"source_quote\":\"“No safe teacher of this interior life ever says”\",\"suggested_fix\":\"Replace „מורה בטוח” with „מורה אמין” or „מורה מוסמך” to convey a trustworthy or sound teacher.\",\"translation_quote\":\"„שום מורה בטוח בדרכי החיים הפנימיים אינו אומר”\"},{\"location\":\"Quote beginning “A later chapter speaks about some difficulties involving faith,” second paragraph\",\"severity\":\"minor\",\"source_quote\":\"“the necessary discipline of this earthly life”\",\"suggested_fix\":\"Replace „החינוך ההכרחי” with „המשמעת ההכרחית” to convey discipline rather than education.\",\"translation_quote\":\"„כחלק מן החינוך ההכרחי של החיים הארציים”\"}],\"findings_complete\":true,\"passed\":true,\"score\":97}",
+    "content_bytes": 1612,
+    "content_evidence_truncated": false,
+    "content_sha256": "0347189513be244f9f5e2e3f69d5ee259c2878fe662578f769baa776ac6464de",
+    "finish_reason": "stop",
+    "model": "gpt-6-luna",
+    "outcome": "structured_response",
+    "provider_failure": null,
+    "usage": {
+      "completion_tokens": 994,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 656,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 6078,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 4975,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 7072
+    }
+  },
+  "review_attempts": 2,
+  "stage": "review2",
+  "translation_attempts": 2
+}

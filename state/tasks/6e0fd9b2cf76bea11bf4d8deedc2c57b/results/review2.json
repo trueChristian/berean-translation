@@ -1,0 +1,38 @@
+{
+  "provenance": {
+    "model": "gpt-6-luna",
+    "request_id": "279d4c59-ddb8-43db-b803-08e88113394b",
+    "response_id": "chatcmpl-F0YUwuEC6bzKo2bD9uslRKyyhVxsb",
+    "usage": {
+      "completion_tokens": 1088,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 927,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 4675,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 3572,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 5763
+    }
+  },
+  "received_at": "2026-12-29T21:03:48+00:00",
+  "result": {
+    "findings": [
+      {
+        "location": "Gedicht, letzte zwei Zeilen",
+        "severity": "major",
+        "source_quote": "“So weep or sigh because I'm blind, / I cannot, nor I won't.”",
+        "suggested_fix": "Ändere die Zeile so, dass sie die Anrede und den Sinn des Originals beibehält, etwa: „Also weint oder seufzt nicht, weil ich blind bin; ich kann es nicht und will es auch nicht.“",
+        "translation_quote": "„Darum weine oder seufze ich nicht, weil ich blind bin, / das kann ich nicht und will ich nicht.“"
+      }
+    ],
+    "findings_complete": true,
+    "passed": false,
+    "score": 93
+  }
+}

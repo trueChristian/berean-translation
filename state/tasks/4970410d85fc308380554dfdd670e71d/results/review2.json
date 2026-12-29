@@ -1,0 +1,38 @@
+{
+  "provenance": {
+    "model": "gpt-6-luna",
+    "request_id": "8bd9e52b-89a2-45d5-a628-6b71a0dbec0e",
+    "response_id": "chatcmpl-F0YUsCzRqnGMYx0Dmjw3qESZ2ljCm",
+    "usage": {
+      "completion_tokens": 900,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 800,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 4722,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 3619,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 5622
+    }
+  },
+  "received_at": "2026-12-29T21:03:40+00:00",
+  "result": {
+    "findings": [
+      {
+        "location": "Article body, paragraph 3",
+        "severity": "minor",
+        "source_quote": "for the past one and a half centuries",
+        "suggested_fix": "Change «de siste halvannet århundrene» to «det siste halvannet århundret».",
+        "translation_quote": "de siste halvannet århundrene"
+      }
+    ],
+    "findings_complete": true,
+    "passed": true,
+    "score": 98
+  }
+}

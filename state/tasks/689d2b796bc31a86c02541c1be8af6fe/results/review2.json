@@ -1,0 +1,45 @@
+{
+  "provenance": {
+    "model": "gpt-6-luna",
+    "request_id": "a4822c00-c819-4dcd-9fa8-f83e77e61c42",
+    "response_id": "chatcmpl-F0YVO6xCOkmuquYQpVuQL2hMr4tsF",
+    "usage": {
+      "completion_tokens": 758,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 484,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 3333,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 2230,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 4091
+    }
+  },
+  "received_at": "2026-12-29T21:03:46+00:00",
+  "result": {
+    "findings": [
+      {
+        "location": "Premier paragraphe, titre du poème cité",
+        "severity": "major",
+        "source_quote": "“The Psalm of Life”",
+        "suggested_fix": "Remplacer « La Prière de la vie » par « Le Psaume de la vie » afin de préserver le titre de l’œuvre citée.",
+        "translation_quote": "« La Prière de la vie »"
+      },
+      {
+        "location": "Poème cité, vers 2 à 4",
+        "severity": "major",
+        "source_quote": "“And our hearts, though stout and brave, / Still, like muffled drums, are beating / Funeral marches to the grave.”",
+        "suggested_fix": "Remplacer ces vers par une traduction qui conserve l’image des cœurs vaillants battant comme des tambours assourdis des marches funèbres vers la tombe, par exemple : « Et nos cœurs, si vaillants et hardis, / Battent encore, comme des tambours assourdis, / Des marches funèbres vers la tombe. »",
+        "translation_quote": "« Et nos cœurs, malgré leur courage, / Battent encore, comme des tambours assourdis, / Le glas funèbre de notre voyage. »"
+      }
+    ],
+    "findings_complete": true,
+    "passed": false,
+    "score": 92
+  }
+}

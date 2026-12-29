@@ -1,0 +1,32 @@
+{
+  "received_at": "2026-12-29T21:03:26+00:00",
+  "response": {
+    "content": "{\"findings\":[{\"location\":\"Абзац 3\",\"severity\":\"minor\",\"source_quote\":\"“the children of God and sons of the Holiest”\",\"suggested_fix\":\"Заменить «сынами Всевышнего» на «сынами Святейшего», чтобы сохранить титул из источника.\",\"translation_quote\":\"«детьми Божьими и сынами Всевышнего»\"}],\"findings_complete\":true,\"passed\":true,\"score\":98}",
+    "content_bytes": 452,
+    "content_evidence_truncated": false,
+    "content_sha256": "5d6ec7829e5978a340017aa60b6134fddb0f5f544827881db04416237d0cf8bd",
+    "finish_reason": "stop",
+    "model": "gpt-6-luna",
+    "outcome": "structured_response",
+    "provider_failure": null,
+    "usage": {
+      "completion_tokens": 822,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 705,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 6451,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 5348,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 7273
+    }
+  },
+  "review_attempts": 2,
+  "stage": "review2",
+  "translation_attempts": 2
+}

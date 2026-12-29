@@ -5,7 +5,6 @@
   "autonomous_recovery": false,
   "base_html_sha256": null,
   "base_metadata_sha256": null,
-  "batch": "8f6ddd12cb96486892534c64f8961ad5",
   "campaign": "auto-7b6003d0ed86329482c50ebb2647951fb6a770eaa0f8e522466c5afc2e0a1b2e",
   "created_at": "2026-12-04T12:24:35+00:00",
   "events": [
@@ -68,25 +67,31 @@
         },
         "total_tokens": 11551
       }
+    },
+    {
+      "model": "gpt-6-luna",
+      "stage": "review2",
+      "usage": {
+        "completion_tokens": 544,
+        "completion_tokens_details": {
+          "accepted_prediction_tokens": 0,
+          "audio_tokens": 0,
+          "reasoning_tokens": 512,
+          "rejected_prediction_tokens": 0
+        },
+        "prompt_tokens": 7314,
+        "prompt_tokens_details": {
+          "audio_tokens": 0,
+          "cache_write_tokens": 6211,
+          "cached_tokens": 1100
+        },
+        "total_tokens": 7858
+      }
     }
   ],
   "failure_kind": "structured_response",
-  "findings": [
-    {
-      "location": "Paragraph beginning «Το επόμενο βράδυ ήταν Πέμπτη»",
-      "severity": "major",
-      "source_quote": "“You will never see a Hutterite at an altar.” … “one Hutterite stood, went to the altar”",
-      "suggested_fix": "Αντικαταστήστε και τις δύο αποδόσεις «στο βήμα» με «στο θυσιαστήριο», π.χ. «Δεν θα δείτε ποτέ Χουτερίτη να πηγαίνει στο θυσιαστήριο» και «σηκώθηκε ένας Χουτερίτης, πήγε στο θυσιαστήριο και άρχισε να κλαίει».",
-      "translation_quote": "«Δεν θα δείτε ποτέ Χουτερίτη να πηγαίνει στο βήμα» … «σηκώθηκε ένας Χουτερίτης, πήγε στο βήμα και άρχισε να κλαίει»."
-    },
-    {
-      "location": "Paragraph beginning «Αρκετοί άνθρωποι ζήτησαν να βαφτιστούν»",
-      "severity": "minor",
-      "source_quote": "“For some, it meant immediate excommunication from their churches, homes, and many of their earthly possessions.”",
-      "suggested_fix": "Αποδώστε χωριστά τον αφορισμό από τις εκκλησίες και την απώλεια σπιτιού και υπαρχόντων, π.χ. «Για κάποιους, αυτό σήμαινε άμεσο αφορισμό από τις εκκλησίες τους και απώλεια των σπιτιών τους και πολλών από τα επίγεια υπάρχοντά τους».",
-      "translation_quote": "«Για κάποιους, αυτό σήμαινε άμεσο αφορισμό από τις εκκλησίες και τα σπίτια τους, καθώς και απώλεια πολλών από τα επίγεια υπάρχοντά τους»."
-    }
-  ],
+  "findings": [],
+  "finished_at": "2026-12-29T21:03:29+00:00",
   "id": "1c273eb851374fb2cf4e97029d9b31b5",
   "issue_id": "5a267233-b126-4092-a82b-2cd2ed4884af",
   "language": "ell",
@@ -175,7 +180,7 @@
     }
   },
   "protected": false,
-  "quality_score": 93,
+  "quality_score": 98,
   "rejection_reason": "Audit the full candidate against the authoritative English and substantiate each finding",
   "review_attempts": 2,
   "review_model": "gpt-6-luna",
@@ -195,7 +200,7 @@
     "total_reserved_usd": 0.088514,
     "version": 1
   },
-  "status": "in_batch",
+  "status": "complete",
   "translation_attempts": 2,
   "translation_key": "aee563d4e51bcbea4dfb1c6c378f883ed6d03701d1b012873b62b0365ad9d924",
   "translation_model_actual": "gpt-6-luna"

@@ -1,0 +1,32 @@
+{
+  "received_at": "2026-12-29T21:03:40+00:00",
+  "response": {
+    "content": "{\"findings\":[{\"location\":\"Article body, paragraph 3\",\"severity\":\"minor\",\"source_quote\":\"for the past one and a half centuries\",\"suggested_fix\":\"Change «de siste halvannet århundrene» to «det siste halvannet århundret».\",\"translation_quote\":\"de siste halvannet århundrene\"}],\"findings_complete\":true,\"passed\":true,\"score\":98}",
+    "content_bytes": 331,
+    "content_evidence_truncated": false,
+    "content_sha256": "a3fe7f53d477a563eabf42cefddd7fd88af8cf264698bd3e546c2e53e8e40fe3",
+    "finish_reason": "stop",
+    "model": "gpt-6-luna",
+    "outcome": "structured_response",
+    "provider_failure": null,
+    "usage": {
+      "completion_tokens": 900,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 800,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 4722,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 3619,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 5622
+    }
+  },
+  "review_attempts": 2,
+  "stage": "review2",
+  "translation_attempts": 2
+}

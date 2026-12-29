@@ -1,0 +1,38 @@
+{
+  "provenance": {
+    "model": "gpt-6-luna",
+    "request_id": "05becb2f-88a1-4d80-98fe-6e097ffa4a68",
+    "response_id": "chatcmpl-F0YVkSAm2yeKkWkcBddQACC7rt18Q",
+    "usage": {
+      "completion_tokens": 758,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 634,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 5259,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 4156,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 6017
+    }
+  },
+  "received_at": "2026-12-29T21:03:24+00:00",
+  "result": {
+    "findings": [
+      {
+        "location": "تصویر کا کیپشن",
+        "severity": "minor",
+        "source_quote": "In clinical blind tests, reflexology has never proven to be effective.",
+        "suggested_fix": "طبی تحقیق کے بلائنڈ ٹیسٹوں میں انعکاسِ قدم کبھی مؤثر ثابت نہیں ہوا۔",
+        "translation_quote": "طبی شعبے کے اندھے تجربات میں انعکاسِ قدم کبھی مؤثر ثابت نہیں ہوا۔"
+      }
+    ],
+    "findings_complete": true,
+    "passed": true,
+    "score": 98
+  }
+}

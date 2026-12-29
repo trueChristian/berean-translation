@@ -1,0 +1,21 @@
+{
+  "findings": [
+    {
+      "location": "Alt text, first image",
+      "severity": "minor",
+      "source_quote": "Nathanael seated for a portrait.",
+      "suggested_fix": "Nathanael akiwa ameketi kwa ajili ya picha ya mpiga picha.",
+      "translation_quote": "Nathanael akiwa ameketi kwa ajili ya picha ya ukumbusho."
+    },
+    {
+      "location": "Paragraph beginning “Next week it will be one year…”",
+      "severity": "minor",
+      "source_quote": "Although his right arm and hand are not functioning well",
+      "suggested_fix": "Ingawa mkono wake wa kulia na sehemu ya mkono inayotumika kushika vitu havifanyi kazi vizuri",
+      "translation_quote": "Ingawa mkono wake wa kulia na kiganja havifanyi kazi vizuri"
+    }
+  ],
+  "outcome": "quality_pass",
+  "reason": null,
+  "stage": "review2"
+}

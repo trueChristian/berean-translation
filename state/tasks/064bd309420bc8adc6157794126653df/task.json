@@ -5,7 +5,6 @@
   "autonomous_recovery": false,
   "base_html_sha256": null,
   "base_metadata_sha256": null,
-  "batch": "8f6ddd12cb96486892534c64f8961ad5",
   "campaign": "auto-7b6003d0ed86329482c50ebb2647951fb6a770eaa0f8e522466c5afc2e0a1b2e",
   "created_at": "2026-12-04T12:24:36+00:00",
   "events": [
@@ -68,39 +67,31 @@
         },
         "total_tokens": 6206
       }
+    },
+    {
+      "model": "gpt-6-luna",
+      "stage": "review2",
+      "usage": {
+        "completion_tokens": 529,
+        "completion_tokens_details": {
+          "accepted_prediction_tokens": 0,
+          "audio_tokens": 0,
+          "reasoning_tokens": 497,
+          "rejected_prediction_tokens": 0
+        },
+        "prompt_tokens": 4253,
+        "prompt_tokens_details": {
+          "audio_tokens": 0,
+          "cache_write_tokens": 3150,
+          "cached_tokens": 1100
+        },
+        "total_tokens": 4782
+      }
     }
   ],
   "failure_kind": "structured_response",
-  "findings": [
-    {
-      "location": "Paragraph 4, Ravenhill quotation",
-      "severity": "major",
-      "source_quote": "“who have a love life with the Lord Jesus”",
-      "suggested_fix": "Replace «μια ερωτική σχέση με τον Κύριο Ιησού» with «μια σχέση αγάπης με τον Κύριο Ιησού» to preserve the intended spiritual meaning.",
-      "translation_quote": "«...που να έχουν μια ερωτική σχέση με τον Κύριο Ιησού...»"
-    },
-    {
-      "location": "Paragraph 5",
-      "severity": "minor",
-      "source_quote": "“the Captain of our souls”",
-      "suggested_fix": "Use «τον Αρχηγό των ψυχών μας» or another Greek rendering that preserves the captain/leader metaphor.",
-      "translation_quote": "«τον Κυβερνήτη των ψυχών μας»"
-    },
-    {
-      "location": "Metadata: section and title",
-      "severity": "minor",
-      "source_quote": "“From the Editor”",
-      "suggested_fix": "Use «Από τον συντάκτη» to distinguish the editor from a publisher.",
-      "translation_quote": "«Από τον εκδότη»"
-    },
-    {
-      "location": "Paragraph 2",
-      "severity": "minor",
-      "source_quote": "“at the White Horse, PA tent meeting”",
-      "suggested_fix": "Render “tent meeting” as «υπαίθρια συνάθροιση σε σκηνή» or another idiomatic equivalent, rather than «σκηνική συνάθροιση».",
-      "translation_quote": "«στη σκηνική συνάθροιση στο White Horse της Πενσιλβάνια»"
-    }
-  ],
+  "findings": [],
+  "finished_at": "2026-12-29T21:03:22+00:00",
   "id": "064bd309420bc8adc6157794126653df",
   "issue_id": "5ba8507d-53a4-5863-9900-c3f62898ad44",
   "language": "ell",
@@ -189,7 +180,7 @@
     }
   },
   "protected": false,
-  "quality_score": 92,
+  "quality_score": 99,
   "rejection_reason": "Audit the full candidate against the authoritative English and substantiate each finding",
   "review_attempts": 2,
   "review_model": "gpt-6-luna",
@@ -209,7 +200,7 @@
     "total_reserved_usd": 0.087079,
     "version": 1
   },
-  "status": "in_batch",
+  "status": "complete",
   "translation_attempts": 2,
   "translation_key": "564117b39b3e784698e45219cb05572bcc34f94bc57d2f493a9573e7b2fee80b",
   "translation_model_actual": "gpt-6-luna"

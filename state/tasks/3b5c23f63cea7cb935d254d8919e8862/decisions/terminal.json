@@ -1,0 +1,21 @@
+{
+  "findings": [
+    {
+      "location": "HTML, paragraph beginning \"כאשר התשובה האמיתית הזאת מתרחשת\"",
+      "severity": "minor",
+      "source_quote": "until the Holy Spirit stops showing us specific things",
+      "suggested_fix": "להחליף את \"רוח הקודש מפסיק\" ב־\"רוח הקודש מפסיקה\" כדי להתאים את הפועל למין הדקדוקי של \"רוח\".",
+      "translation_quote": "אנו נשארים שם עד שרוח הקודש מפסיק להראות לנו דברים מסוימים"
+    },
+    {
+      "location": "HTML, paragraph beginning \"סכנה נוספת שעלינו להיות מודעים לה\"",
+      "severity": "minor",
+      "source_quote": "If a person is one with God, they should be considered one with the people of God.",
+      "suggested_fix": "לנסח: \"אם אדם מאוחד עם אלוהים, יש לראות בו אחד מאנשי אלוהים.\"",
+      "translation_quote": "אם אדם אחד עם אלוהים, יש לראות בו אחד עם עם אלוהים."
+    }
+  ],
+  "outcome": "complete",
+  "reason": null,
+  "stage": "terminal"
+}

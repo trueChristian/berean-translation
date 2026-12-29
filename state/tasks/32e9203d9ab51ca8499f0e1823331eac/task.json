@@ -5,7 +5,6 @@
   "autonomous_recovery": false,
   "base_html_sha256": null,
   "base_metadata_sha256": null,
-  "batch": "8f6ddd12cb96486892534c64f8961ad5",
   "campaign": "auto-7b6003d0ed86329482c50ebb2647951fb6a770eaa0f8e522466c5afc2e0a1b2e",
   "created_at": "2026-12-04T12:24:36+00:00",
   "events": [
@@ -68,25 +67,40 @@
         },
         "total_tokens": 18698
       }
-    }
-  ],
-  "failure_kind": "structured_response",
-  "findings": [
-    {
-      "location": "HTML, list item 21 (Revelation 22:1–3), quoted passage",
-      "severity": "major",
-      "source_quote": "“the tree of life, which bare twelve manner of fruits”",
-      "suggested_fix": "Change “ada pohon-pohon kehidupan yang berbuah dua belas kali” to “ada pohon kehidupan yang menghasilkan dua belas macam buah” to preserve the singular tree and the twelve kinds of fruit.",
-      "translation_quote": "“ada pohon-pohon kehidupan yang berbuah dua belas kali”"
     },
     {
-      "location": "HTML, list item 21 (Revelation 22:1–3), quoted passage",
-      "severity": "major",
-      "source_quote": "“proceeding out of the throne of God and of the Lamb”; “the throne of God and of the Lamb shall be in it”",
-      "suggested_fix": "In both places, use wording that refers to one throne shared by God and the Lamb, such as “takhta Allah dan Anak Domba,” rather than repeating “takhta” before “Anak Domba.”",
-      "translation_quote": "“mengalir dari takhta Allah dan takhta Anak Domba itu”; “Takhta Allah dan takhta Anak Domba akan ada di dalamnya”"
+      "model": "gpt-6-luna",
+      "stage": "review2",
+      "usage": {
+        "completion_tokens": 821,
+        "completion_tokens_details": {
+          "accepted_prediction_tokens": 0,
+          "audio_tokens": 0,
+          "reasoning_tokens": 687,
+          "rejected_prediction_tokens": 0
+        },
+        "prompt_tokens": 12504,
+        "prompt_tokens_details": {
+          "audio_tokens": 0,
+          "cache_write_tokens": 11401,
+          "cached_tokens": 1100
+        },
+        "total_tokens": 13325
+      }
     }
   ],
+  "failure": "Final review failed; a recovery continuation must pass admission",
+  "failure_kind": "quality_rejection",
+  "findings": [
+    {
+      "location": "Paragraf tentang keterlibatan keluarga dalam sihir",
+      "severity": "major",
+      "source_quote": "“This we have renounced and have no desire to return to.”",
+      "suggested_fix": "Ganti “Kami telah menyangkal hal itu dan tidak ingin kembali kepadanya” dengan “Kami telah meninggalkan keterlibatan itu dan tidak ingin kembali kepadanya.”",
+      "translation_quote": "“Kami telah menyangkal hal itu dan tidak ingin kembali kepadanya.”"
+    }
+  ],
+  "finished_at": "2026-12-29T21:03:34+00:00",
   "id": "32e9203d9ab51ca8499f0e1823331eac",
   "issue_id": "5b37aca8-4c81-5079-80f9-33af1c139beb",
   "language": "ind",
@@ -175,7 +189,7 @@
     }
   },
   "protected": false,
-  "quality_score": 92,
+  "quality_score": 94,
   "rejection_reason": "Audit the full candidate against the authoritative English and substantiate each finding",
   "review_attempts": 2,
   "review_model": "gpt-6-luna",
@@ -195,7 +209,7 @@
     "total_reserved_usd": 0.129067,
     "version": 1
   },
-  "status": "in_batch",
+  "status": "not_ready",
   "translation_attempts": 2,
   "translation_key": "f9ce01e9481ef7fd15de40f092892d57626f0060453fa06f0ddfa2a9c90bc75b",
   "translation_model_actual": "gpt-6-luna"

@@ -5,7 +5,6 @@
   "autonomous_recovery": false,
   "base_html_sha256": null,
   "base_metadata_sha256": null,
-  "batch": "8f6ddd12cb96486892534c64f8961ad5",
   "campaign": "auto-7b6003d0ed86329482c50ebb2647951fb6a770eaa0f8e522466c5afc2e0a1b2e",
   "created_at": "2026-12-04T12:24:35+00:00",
   "events": [
@@ -68,18 +67,40 @@
         },
         "total_tokens": 13821
       }
+    },
+    {
+      "model": "gpt-6-luna",
+      "stage": "review2",
+      "usage": {
+        "completion_tokens": 632,
+        "completion_tokens_details": {
+          "accepted_prediction_tokens": 0,
+          "audio_tokens": 0,
+          "reasoning_tokens": 466,
+          "rejected_prediction_tokens": 0
+        },
+        "prompt_tokens": 9335,
+        "prompt_tokens_details": {
+          "audio_tokens": 0,
+          "cache_write_tokens": 8232,
+          "cached_tokens": 1100
+        },
+        "total_tokens": 9967
+      }
     }
   ],
-  "failure_kind": "structured_response",
+  "failure": "Final review failed; a recovery continuation must pass admission",
+  "failure_kind": "quality_rejection",
   "findings": [
     {
-      "location": "Article, paragraph beginning “It is our ‘reasonable service’”",
+      "location": "2 Corinthians 10:3–5 quotation",
       "severity": "major",
-      "source_quote": "“we have been redeemed through the sacrifice of another—Jesus Christ.”",
-      "suggested_fix": "Replace «ایک دوسرے کی قربانی» with «کسی دوسرے کی قربانی» so the sentence says redemption came through the sacrifice of another, Jesus Christ.",
-      "translation_quote": "“ہمیں ایک دوسرے کی قربانی—یسوع مسیح—کے وسیلے سے مخلصی ملی ہے۔”"
+      "source_quote": "“the weapons of our warfare are not carnal, but mighty through God to the pulling down of strong holds”",
+      "suggested_fix": "Replace «خدا کے نزدیک قلعوں کو ڈھا دینے کے لیے زورآور ہیں» with «خدا کے وسیلے سے قلعوں کو ڈھا دینے کے لیے زورآور ہیں» to convey that their power comes through God.",
+      "translation_quote": "«ہماری جنگ کے ہتھیار جسمانی نہیں بلکہ خدا کے نزدیک قلعوں کو ڈھا دینے کے لیے زورآور ہیں۔»"
     }
   ],
+  "finished_at": "2026-12-29T21:03:40+00:00",
   "id": "482b46d2f208e5630632514c2380fd78",
   "issue_id": "5b37aca8-4c81-5079-80f9-33af1c139beb",
   "language": "urd",
@@ -168,7 +189,7 @@
     }
   },
   "protected": false,
-  "quality_score": 94,
+  "quality_score": 93,
   "rejection_reason": "Audit the full candidate against the authoritative English and substantiate each finding",
   "review_attempts": 2,
   "review_model": "gpt-6-luna",
@@ -188,7 +209,7 @@
     "total_reserved_usd": 0.09013,
     "version": 1
   },
-  "status": "in_batch",
+  "status": "not_ready",
   "translation_attempts": 2,
   "translation_key": "09714a11b8d33718dece740460d09df0febd8acf1559094536a3550d1621c286",
   "translation_model_actual": "gpt-6-luna"
