@@ -1,0 +1,135 @@
+{
+  "article_id": "81a91478-5833-4e2a-939b-6149bf90af5d",
+  "automatic_previous_task": "30bf8603b8f6221e750e29cc5706be93",
+  "autonomous": true,
+  "autonomous_recovery": true,
+  "base_html_sha256": null,
+  "base_metadata_sha256": null,
+  "campaign": "auto-7fa687641b674af9cd9eb1c28680f93ab5e0b4250b95fdc615168966d63da3fd",
+  "created_at": "2026-12-29T19:15:19+00:00",
+  "events": [],
+  "findings": [
+    {
+      "location": "마지막 시 형식 문단, 제출자 표시",
+      "severity": "major",
+      "source_quote": "“~submitted by one who has in times past been a hypocrite, a lifeless ‘Christian’ ... but who has been forever changed by the merciful gift of salvation through Jesus Christ.”",
+      "suggested_fix": "“~과거에는 위선자였고<br>생명 없는 ‘그리스도인’이었으나 ...<br>예수 그리스도를 통한<br>자비로운 구원의 선물로<br>영원히 변화된 이가<br>투고함<br>아멘”처럼 ‘보냄’을 투고자 표시로 바로잡아 주세요.",
+      "translation_quote": "“한때 위선자였고<br>생명 없는 ‘그리스도인’이었으나 ...<br>그러나<br>예수 그리스도를 통한<br>자비로운 구원의 선물로<br>영원히 변화된 사람이<br>보냄<br>아멘”"
+    },
+    {
+      "location": "구원 간증 문단, ‘our Ransom’",
+      "severity": "minor",
+      "source_quote": "“Jesus Christ, our Ransom”",
+      "suggested_fix": "“우리의 대속물이신 예수 그리스도”처럼 ‘Ransom’의 대속 의미를 살려 주세요.",
+      "translation_quote": "“우리 구속자 예수 그리스도”"
+    }
+  ],
+  "id": "96e64c4ca6858050505c773df636d773",
+  "issue_id": "5ba8507d-53a4-5863-9900-c3f62898ad44",
+  "language": "kor",
+  "model": "gpt-6.1-sol",
+  "models": {
+    "gpt-4.1": {
+      "api_model": "gpt-4.1-2025-04-14",
+      "context_tokens": 1047576,
+      "input_batch_usd_per_million": 1.0,
+      "max_output_tokens": 32768,
+      "output_batch_usd_per_million": 4.0,
+      "quality_note": "Higher-cost translation or reviewer option.",
+      "reasoning_effort": null
+    },
+    "gpt-4.1-mini": {
+      "api_model": "gpt-4.1-mini-2025-04-14",
+      "context_tokens": 1047576,
+      "input_batch_usd_per_million": 0.2,
+      "max_output_tokens": 32768,
+      "output_batch_usd_per_million": 0.8,
+      "quality_note": "Default cost-conscious candidate; not certified for theological accuracy in every language.",
+      "reasoning_effort": null
+    },
+    "gpt-4.1-nano": {
+      "api_model": "gpt-4.1-nano-2025-04-14",
+      "context_tokens": 1047576,
+      "input_batch_usd_per_million": 0.05,
+      "max_output_tokens": 32768,
+      "output_batch_usd_per_million": 0.2,
+      "quality_note": "Lowest-cost option in this registry; benchmark before bulk publication.",
+      "reasoning_effort": null
+    },
+    "gpt-5-mini": {
+      "api_model": "gpt-5-mini-2025-08-07",
+      "context_tokens": 400000,
+      "input_batch_usd_per_million": 0.125,
+      "max_output_tokens": 128000,
+      "output_batch_usd_per_million": 1.0,
+      "quality_note": "Reasoning tokens consume output budget; benchmark total cost and quality.",
+      "reasoning_effort": "low"
+    },
+    "gpt-6-astra": {
+      "api_model": "gpt-6-astra",
+      "cache_write_batch_usd_per_million": 6.25,
+      "cached_input_batch_usd_per_million": 0.5,
+      "context_tokens": 1050000,
+      "input_batch_usd_per_million": 5.0,
+      "long_context_input_multiplier": 2.0,
+      "long_context_output_multiplier": 1.5,
+      "long_context_threshold_tokens": 272000,
+      "max_output_tokens": 128000,
+      "output_batch_usd_per_million": 25.0,
+      "pricing_verified_on": "2026-10-02",
+      "quality_note": "Higher-cost manual recovery option. Documented API alias; no dated snapshot is published. Reasoning shares the output cap. Quality gates remain required.",
+      "reasoning_effort": "low"
+    },
+    "gpt-6-luna": {
+      "api_model": "gpt-6-luna",
+      "cache_write_batch_usd_per_million": 0.0625,
+      "cached_input_batch_usd_per_million": 0.005,
+      "context_tokens": 1050000,
+      "input_batch_usd_per_million": 0.05,
+      "long_context_input_multiplier": 2.0,
+      "long_context_output_multiplier": 1.5,
+      "long_context_threshold_tokens": 272000,
+      "max_output_tokens": 128000,
+      "output_batch_usd_per_million": 0.25,
+      "pricing_verified_on": "2026-10-02",
+      "quality_note": "Affordable default for new manual translation and review campaigns. Documented API alias; no dated snapshot is published. Reasoning shares the output cap. Benchmark theological accuracy; quality gates remain required.",
+      "reasoning_effort": "low"
+    },
+    "gpt-6.1-sol": {
+      "api_model": "gpt-6.1-sol",
+      "cache_write_batch_usd_per_million": 1.25,
+      "cached_input_batch_usd_per_million": 0.05,
+      "context_tokens": 1050000,
+      "input_batch_usd_per_million": 1.0,
+      "long_context_input_multiplier": 2.0,
+      "long_context_output_multiplier": 1.5,
+      "long_context_threshold_tokens": 272000,
+      "max_output_tokens": 128000,
+      "output_batch_usd_per_million": 5.0,
+      "pricing_verified_on": "2026-10-02",
+      "quality_note": "Stronger downstream recovery option. Documented API alias; no dated snapshot is published. Reasoning shares the output cap. Quality gates remain required.",
+      "reasoning_effort": "low"
+    }
+  },
+  "protected": false,
+  "rejection_reason": "Audit the full candidate against the authoritative English and substantiate each finding",
+  "review_attempts": 0,
+  "review_model": "gpt-6.1-sol",
+  "source_snapshot": "state/sources/19f358b7669a7d4ff48a7fefbcdc687e35a6a12510ee8ba4de3897f5f511830e.json",
+  "stage": "correct",
+  "stage_budget": {
+    "initial_stage": "correct",
+    "max_candidate_bytes": 120000,
+    "max_findings_bytes": 32768,
+    "stages_usd": {
+      "correct": 0.206138,
+      "review2": 0.366922
+    },
+    "total_reserved_usd": 0.57306,
+    "version": 1
+  },
+  "status": "queued",
+  "translation_attempts": 0,
+  "translation_key": "2e102ab0cbb7c62a1dbcf54e73534964d13a3ff230d606a740033b3e7b8521b8",
+  "translation_model_actual": "gpt-6-luna"
+}
