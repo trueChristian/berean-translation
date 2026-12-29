@@ -20,9 +20,32 @@
       "event": "automatic_requested",
       "previous_task": "3ec2f96f0b3413747f31137693ba3878",
       "task": "2aa080838356e0a54d54c21dd670f568"
+    },
+    {
+      "at": "2026-12-29T14:09:32+00:00",
+      "event": "complete",
+      "reason": null,
+      "task": "2aa080838356e0a54d54c21dd670f568"
     }
   ],
   "language": "heb",
   "latest_task": "2aa080838356e0a54d54c21dd670f568",
-  "published": null
+  "published": {
+    "html_path": "content/heb/articles/491f78d6-ae99-4029-bd7e-193248398514.html",
+    "html_sha256": "c587844639991e6265d8e31d32998a140609a2fe397532f5d25358ad9d8facd6",
+    "human_review": null,
+    "human_reviewed": false,
+    "issue_id": "82d9c013-5a75-453c-9193-1270033b393d",
+    "metadata_path": "content/heb/articles/491f78d6-ae99-4029-bd7e-193248398514.json",
+    "metadata_sha256": "10f2eae40bed1f711b938b308c04c0bb72c23a777a15b0bfa1a6dbeb269d2c18",
+    "model": "gpt-6.1-sol",
+    "notice_html": "<aside class=\"translation-notice\" data-translation-notice=\"ai\" lang=\"he\" dir=\"rtl\" role=\"note\">\n  <p>מאמר זה תורגם באמצעות בינה מלאכותית של OpenAI (מודל: gpt-6.1-sol) וטרם נבדק בידי אדם. המקור באנגלית הוא הגרסה המוסמכת. במקרה של ספק לגבי המשמעות, יש לעיין במקור באנגלית. <a href=\"/en/articles/491f78d6-ae99-4029-bd7e-193248398514/\" data-source-article-id=\"491f78d6-ae99-4029-bd7e-193248398514\" hreflang=\"en\">המקור באנגלית</a></p>\n</aside>",
+    "published_at": "2026-12-29T14:09:32+00:00",
+    "quality_score": 99,
+    "review_model": "gpt-6.1-sol",
+    "source_revision": "ccefc5a5c3d79409cc78319f94b5490718d30670",
+    "source_snapshot": "state/sources/162ef4143c152b1ccbedbf5437c0bb1b7836283038e91330f0b022f4425a49fb.json",
+    "task": "2aa080838356e0a54d54c21dd670f568",
+    "translation_key": "eee0ef5caa9c9226d0823875640b142bc44e30ee80745f247d536767070e3452"
+  }
 }

@@ -5,7 +5,6 @@
   "autonomous_recovery": true,
   "base_html_sha256": null,
   "base_metadata_sha256": null,
-  "batch": "350800aff252484fa2fd3fd0453719d0",
   "campaign": "auto-77be33ca9ed254b3dca277d714f0ef66aaf84061ff7e0a05c48792e051318cbb",
   "created_at": "2026-12-09T22:33:31+00:00",
   "events": [
@@ -28,18 +27,31 @@
         },
         "total_tokens": 6464
       }
+    },
+    {
+      "model": "gpt-6.1-sol",
+      "stage": "review2",
+      "usage": {
+        "completion_tokens": 134,
+        "completion_tokens_details": {
+          "accepted_prediction_tokens": 0,
+          "audio_tokens": 0,
+          "reasoning_tokens": 102,
+          "rejected_prediction_tokens": 0
+        },
+        "prompt_tokens": 4476,
+        "prompt_tokens_details": {
+          "audio_tokens": 0,
+          "cache_write_tokens": 3373,
+          "cached_tokens": 1100
+        },
+        "total_tokens": 4610
+      }
     }
   ],
   "failure_kind": "structured_response",
-  "findings": [
-    {
-      "location": "Paragraph beginning ״אם אנחנו באמת תלמידיו״",
-      "severity": "major",
-      "source_quote": "“Let the sodomites have Sodom to themselves”",
-      "suggested_fix": "Replace ״הסדומאים״ with ״הסדומיטים״ here, to preserve the source’s reference to homosexuals rather than residents of ancient Sodom.",
-      "translation_quote": "״שהסדומאים ישאירו את סדום לעצמם״"
-    }
-  ],
+  "findings": [],
+  "finished_at": "2026-12-29T14:09:32+00:00",
   "id": "2e538ebb197e1f7728a02244718bcb4b",
   "issue_id": "80908504-b3e7-43ef-9dde-1ac6cf22a040",
   "language": "heb",
@@ -128,9 +140,11 @@
     }
   },
   "protected": false,
+  "quality_score": 98,
   "rejection_reason": "Audit the full candidate against the authoritative English and substantiate each finding",
   "review_attempts": 1,
   "review_model": "gpt-6.1-sol",
+  "review_model_actual": "gpt-6.1-sol",
   "source_snapshot": "state/sources/9218a400f5e5fc8ad7e4e5b9a50ee998da6aee20887075a47a3b98338ef59460.json",
   "stage": "review2",
   "stage_budget": {
@@ -144,7 +158,7 @@
     "total_reserved_usd": 0.557933,
     "version": 1
   },
-  "status": "in_batch",
+  "status": "complete",
   "translation_attempts": 1,
   "translation_key": "ece0fe536509454063962295d6248273ea1ae23ff90a12003b50f30eb0df9582",
   "translation_model_actual": "gpt-6.1-sol"

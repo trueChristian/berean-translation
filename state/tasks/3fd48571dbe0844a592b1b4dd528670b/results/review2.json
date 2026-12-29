@@ -1,0 +1,38 @@
+{
+  "provenance": {
+    "model": "gpt-6.1-sol",
+    "request_id": "f1fc1864-9c0e-40ff-b868-ebe39cffaea0",
+    "response_id": "chatcmpl-F0S0osDkBPq2gsD6FfPsBGTbCiuOE",
+    "usage": {
+      "completion_tokens": 280,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 151,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 3103,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 2000,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 3383
+    }
+  },
+  "received_at": "2026-12-29T14:09:32+00:00",
+  "result": {
+    "findings": [
+      {
+        "location": "translation.html, strof 14, rad 1",
+        "severity": "minor",
+        "source_quote": "For now, dear Master, these lush fields",
+        "suggested_fix": "Ersätt ”För nu, käre Mästare, ger dessa frodiga fält” med ”Ty nu, käre Mästare, ger dessa frodiga fält”.",
+        "translation_quote": "För nu, käre Mästare, ger dessa frodiga fält"
+      }
+    ],
+    "findings_complete": true,
+    "passed": true,
+    "score": 98
+  }
+}

@@ -1,0 +1,38 @@
+{
+  "provenance": {
+    "model": "gpt-6.1-sol",
+    "request_id": "d05c4696-ff85-49ba-ba39-92294764da84",
+    "response_id": "chatcmpl-F0S0nyBfI4OQAtL9gdbXwtdoJMV4W",
+    "usage": {
+      "completion_tokens": 267,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 74,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 12053,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 10950,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 12320
+    }
+  },
+  "received_at": "2026-12-29T14:09:32+00:00",
+  "result": {
+    "findings": [
+      {
+        "location": "translation.html, paragraf yang dimulai dengan “Kedagingan saya, atau naluri manusiawi saya”",
+        "severity": "minor",
+        "source_quote": "But I found that God was just as concerned with <em>how</em> I did things as He was with <em>why</em> I was doing them.",
+        "suggested_fix": "Namun, saya mendapati bahwa Allah memperhatikan <em>bagaimana</em> saya melakukan sesuatu sama besarnya dengan perhatian-Nya terhadap <em>mengapa</em> saya melakukannya.",
+        "translation_quote": "Namun, saya mendapati bahwa Allah sama memperhatikan <em>bagaimana</em> saya melakukan sesuatu seperti halnya Dia memperhatikan <em>mengapa</em> saya melakukannya."
+      }
+    ],
+    "findings_complete": true,
+    "passed": true,
+    "score": 98
+  }
+}

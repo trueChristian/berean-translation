@@ -1,0 +1,14 @@
+{
+  "findings": [
+    {
+      "location": "translation.html, strof 14, rad 1",
+      "severity": "minor",
+      "source_quote": "For now, dear Master, these lush fields",
+      "suggested_fix": "Ersätt ”För nu, käre Mästare, ger dessa frodiga fält” med ”Ty nu, käre Mästare, ger dessa frodiga fält”.",
+      "translation_quote": "För nu, käre Mästare, ger dessa frodiga fält"
+    }
+  ],
+  "outcome": "quality_pass",
+  "reason": null,
+  "stage": "review2"
+}

@@ -5,7 +5,6 @@
   "autonomous_recovery": true,
   "base_html_sha256": null,
   "base_metadata_sha256": null,
-  "batch": "350800aff252484fa2fd3fd0453719d0",
   "campaign": "auto-77be33ca9ed254b3dca277d714f0ef66aaf84061ff7e0a05c48792e051318cbb",
   "created_at": "2026-12-09T22:33:37+00:00",
   "events": [
@@ -28,32 +27,39 @@
         },
         "total_tokens": 18621
       }
+    },
+    {
+      "model": "gpt-6.1-sol",
+      "stage": "review2",
+      "usage": {
+        "completion_tokens": 267,
+        "completion_tokens_details": {
+          "accepted_prediction_tokens": 0,
+          "audio_tokens": 0,
+          "reasoning_tokens": 74,
+          "rejected_prediction_tokens": 0
+        },
+        "prompt_tokens": 12053,
+        "prompt_tokens_details": {
+          "audio_tokens": 0,
+          "cache_write_tokens": 10950,
+          "cached_tokens": 1100
+        },
+        "total_tokens": 12320
+      }
     }
   ],
   "failure_kind": "structured_response",
   "findings": [
     {
-      "location": "Paragraf tentang Abraham; kutipan Roma 4:20-22",
-      "severity": "major",
-      "source_quote": "“He staggered not at the promise of God through unbelief; but was strong in faith, giving glory to God; And being fully persuaded that, what he had promised, he was able also to perform. And therefore it was imputed to him for righteousness”",
-      "suggested_fix": "Ganti kutipan dengan terjemahan setia, misalnya: “Terhadap janji Allah ia tidak bimbang karena ketidakpercayaan, melainkan dikuatkan dalam iman dan memuliakan Allah, serta dengan penuh keyakinan bahwa Allah berkuasa melaksanakan apa yang telah dijanjikan-Nya. Karena itu hal tersebut diperhitungkan kepadanya sebagai kebenaran” (Roma 4:20-22).",
-      "translation_quote": "“Dengan tidak menjadi lemah dalam iman, ia tidak memperhatikan tubuhnya sendiri yang sudah sangat lemah, karena umurnya kira-kira seratus tahun, dan ia tidak memperhatikan rahim Sara yang telah tertutup. Tetapi terhadap janji Allah ia tidak bimbang karena ketidakpercayaan, malah ia diperkuat dalam imannya dan memuliakan Allah, dengan penuh keyakinan bahwa Allah berkuasa untuk melaksanakan apa yang telah Ia janjikan. Karena itu hal ini diperhitungkan kepadanya sebagai kebenaran” (Roma 4:20-22)."
-    },
-    {
-      "location": "Paragraf penutup; kutipan Yakobus 4:4-6",
-      "severity": "major",
-      "source_quote": "“The spirit that dwelleth in us lusteth to envy? But he giveth more grace.”",
-      "suggested_fix": "Terjemahkan dengan mempertahankan makna bahwa roh yang diam di dalam kita mengingini dengan cemburu, lalu Allah memberi lebih banyak kasih karunia. Contoh: “Roh yang diam di dalam kita mengingini dengan cemburu? Tetapi Ia memberi lebih banyak kasih karunia.”",
-      "translation_quote": "“Roh yang ditempatkan Allah di dalam diri kita, diingini-Nya dengan cemburu’? Tetapi kasih karunia yang dianugerahkan-Nya kepada kita lebih besar daripada itu.”"
-    },
-    {
-      "location": "Alt gambar kedua",
+      "location": "translation.html, paragraf yang dimulai dengan “Kedagingan saya, atau naluri manusiawi saya”",
       "severity": "minor",
-      "source_quote": "alt=\"Men gathered in an assembly room\"",
-      "suggested_fix": "alt=\"Para pria berkumpul di sebuah ruang pertemuan\"",
-      "translation_quote": "alt=\"Para pria berkumpul di sebuah ruang sidang\""
+      "source_quote": "But I found that God was just as concerned with <em>how</em> I did things as He was with <em>why</em> I was doing them.",
+      "suggested_fix": "Namun, saya mendapati bahwa Allah memperhatikan <em>bagaimana</em> saya melakukan sesuatu sama besarnya dengan perhatian-Nya terhadap <em>mengapa</em> saya melakukannya.",
+      "translation_quote": "Namun, saya mendapati bahwa Allah sama memperhatikan <em>bagaimana</em> saya melakukan sesuatu seperti halnya Dia memperhatikan <em>mengapa</em> saya melakukannya."
     }
   ],
+  "finished_at": "2026-12-29T14:09:32+00:00",
   "id": "3f511be30c1a02958b30ee07172a3386",
   "issue_id": "8a34209c-181e-45e2-be87-cf0643e863b8",
   "language": "ind",
@@ -142,9 +148,11 @@
     }
   },
   "protected": false,
+  "quality_score": 98,
   "rejection_reason": "Audit the full candidate against the authoritative English and substantiate each finding",
   "review_attempts": 1,
   "review_model": "gpt-6.1-sol",
+  "review_model_actual": "gpt-6.1-sol",
   "source_snapshot": "state/sources/32a853d80b133fcd40125ffb5e0292470de3c602e58ea6346efd8e0370078025.json",
   "stage": "review2",
   "stage_budget": {
@@ -158,7 +166,7 @@
     "total_reserved_usd": 0.617144,
     "version": 1
   },
-  "status": "in_batch",
+  "status": "complete",
   "translation_attempts": 1,
   "translation_key": "7c29b8d0de5ad1c38420586cd9dab6d5a2574d723151a4e81559a29c426d530e",
   "translation_model_actual": "gpt-6.1-sol"

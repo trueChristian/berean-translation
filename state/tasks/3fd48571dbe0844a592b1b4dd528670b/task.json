@@ -5,7 +5,6 @@
   "autonomous_recovery": true,
   "base_html_sha256": null,
   "base_metadata_sha256": null,
-  "batch": "350800aff252484fa2fd3fd0453719d0",
   "campaign": "auto-77be33ca9ed254b3dca277d714f0ef66aaf84061ff7e0a05c48792e051318cbb",
   "created_at": "2026-12-09T22:33:31+00:00",
   "events": [
@@ -28,39 +27,39 @@
         },
         "total_tokens": 4551
       }
+    },
+    {
+      "model": "gpt-6.1-sol",
+      "stage": "review2",
+      "usage": {
+        "completion_tokens": 280,
+        "completion_tokens_details": {
+          "accepted_prediction_tokens": 0,
+          "audio_tokens": 0,
+          "reasoning_tokens": 151,
+          "rejected_prediction_tokens": 0
+        },
+        "prompt_tokens": 3103,
+        "prompt_tokens_details": {
+          "audio_tokens": 0,
+          "cache_write_tokens": 2000,
+          "cached_tokens": 1100
+        },
+        "total_tokens": 3383
+      }
     }
   ],
   "failure_kind": "structured_response",
   "findings": [
     {
-      "location": "Diktens sjätte strof",
-      "severity": "major",
-      "source_quote": "“Whence all that sod would break and turn / Potential fruits which now are spurned.”",
-      "suggested_fix": "”som kunde bryta upp och vända all den där jorden / till möjliga frukter som nu förkastas.”",
-      "translation_quote": "“med vilket all den där jorden kunde brytas och vändas / till möjliga frukter som nu försmås.”"
-    },
-    {
-      "location": "Diktens tolfte strof",
-      "severity": "major",
-      "source_quote": "“For labors long my life I’ll lose.”",
-      "suggested_fix": "”För långvarigt arbete ska jag ge mitt liv.”",
-      "translation_quote": "“I långvarigt arbete ska jag förlora mitt liv.”"
-    },
-    {
-      "location": "Diktens trettonde strof",
-      "severity": "major",
-      "source_quote": "“My Lord, if life’s prime morn You’ll spend”",
-      "suggested_fix": "”Min Herre, om du låter min livs vår förbrukas”",
-      "translation_quote": "“min Herre, om du tar min livs vår”"
-    },
-    {
-      "location": "Diktens femtonde strof",
-      "severity": "major",
-      "source_quote": "“So Lord, I give myself away, / For either or for both, I pray.”",
-      "suggested_fix": "”Så Herre, ger jag mig själv / för det ena eller båda, ber jag.”",
-      "translation_quote": "“Så Herre, ger jag mig själv, / för det ena eller båda, ber jag.”"
+      "location": "translation.html, strof 14, rad 1",
+      "severity": "minor",
+      "source_quote": "For now, dear Master, these lush fields",
+      "suggested_fix": "Ersätt ”För nu, käre Mästare, ger dessa frodiga fält” med ”Ty nu, käre Mästare, ger dessa frodiga fält”.",
+      "translation_quote": "För nu, käre Mästare, ger dessa frodiga fält"
     }
   ],
+  "finished_at": "2026-12-29T14:09:32+00:00",
   "id": "3fd48571dbe0844a592b1b4dd528670b",
   "issue_id": "80908504-b3e7-43ef-9dde-1ac6cf22a040",
   "language": "swe",
@@ -149,9 +148,11 @@
     }
   },
   "protected": false,
+  "quality_score": 98,
   "rejection_reason": "Audit the full candidate against the authoritative English and substantiate each finding",
   "review_attempts": 1,
   "review_model": "gpt-6.1-sol",
+  "review_model_actual": "gpt-6.1-sol",
   "source_snapshot": "state/sources/02ea399276c4482d3333069d4c90dd8d10f3f8709c2fd29860553678ac1e0ed4.json",
   "stage": "review2",
   "stage_budget": {
@@ -165,7 +166,7 @@
     "total_reserved_usd": 0.54506,
     "version": 1
   },
-  "status": "in_batch",
+  "status": "complete",
   "translation_attempts": 1,
   "translation_key": "bb20efbea22327cfead013e0a4926ca9959d89abcb83dcb4c37aed0709f00041",
   "translation_model_actual": "gpt-6.1-sol"

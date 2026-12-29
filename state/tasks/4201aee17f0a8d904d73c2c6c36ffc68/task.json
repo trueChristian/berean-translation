@@ -5,7 +5,6 @@
   "autonomous_recovery": true,
   "base_html_sha256": null,
   "base_metadata_sha256": null,
-  "batch": "350800aff252484fa2fd3fd0453719d0",
   "campaign": "auto-77be33ca9ed254b3dca277d714f0ef66aaf84061ff7e0a05c48792e051318cbb",
   "created_at": "2026-12-09T22:33:38+00:00",
   "events": [
@@ -28,18 +27,31 @@
         },
         "total_tokens": 8573
       }
+    },
+    {
+      "model": "gpt-6.1-sol",
+      "stage": "review2",
+      "usage": {
+        "completion_tokens": 62,
+        "completion_tokens_details": {
+          "accepted_prediction_tokens": 0,
+          "audio_tokens": 0,
+          "reasoning_tokens": 30,
+          "rejected_prediction_tokens": 0
+        },
+        "prompt_tokens": 5825,
+        "prompt_tokens_details": {
+          "audio_tokens": 0,
+          "cache_write_tokens": 4722,
+          "cached_tokens": 1100
+        },
+        "total_tokens": 5887
+      }
     }
   ],
   "failure_kind": "structured_response",
-  "findings": [
-    {
-      "location": "Premier paragraphe, citation sur Elstow Green, paragraphe sur le sermon et paragraphe sur les divertissements du sabbat",
-      "severity": "major",
-      "source_quote": "“it is Sabbath evening”; “the sin of Sabbath-breaking”; “to spend his Sabbaths in the same riot as before.”",
-      "suggested_fix": "Dans ces passages, traduire « Sabbath » par « dimanche » pour rendre le sens historique, par exemple « le dimanche soir », « le péché de profaner le dimanche » et « passer ses dimanches dans la même débauche qu’auparavant ».",
-      "translation_quote": "« c’est le soir du sabbat » ; « le péché de profanation du sabbat » ; « passer ses sabbats dans la même débauche qu’auparavant »"
-    }
-  ],
+  "findings": [],
+  "finished_at": "2026-12-29T14:09:32+00:00",
   "id": "4201aee17f0a8d904d73c2c6c36ffc68",
   "issue_id": "8a34209c-181e-45e2-be87-cf0643e863b8",
   "language": "fra",
@@ -128,9 +140,11 @@
     }
   },
   "protected": false,
+  "quality_score": 99,
   "rejection_reason": "Audit the full candidate against the authoritative English and substantiate each finding",
   "review_attempts": 1,
   "review_model": "gpt-6.1-sol",
+  "review_model_actual": "gpt-6.1-sol",
   "source_snapshot": "state/sources/f96c93562090e348a2b43566d46740645d570005b9fb3f56c1a9e8135c1d57d0.json",
   "stage": "review2",
   "stage_budget": {
@@ -144,7 +158,7 @@
     "total_reserved_usd": 0.568717,
     "version": 1
   },
-  "status": "in_batch",
+  "status": "complete",
   "translation_attempts": 1,
   "translation_key": "5bcd2d714371e5f30b3c969f46720d7d92eda732dde6bef9bf3505d243867da7",
   "translation_model_actual": "gpt-6.1-sol"
