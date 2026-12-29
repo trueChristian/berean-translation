@@ -5,7 +5,6 @@
   "autonomous_recovery": true,
   "base_html_sha256": null,
   "base_metadata_sha256": null,
-  "batch": "9098e3a467df4536b76f88c3240a42ac",
   "campaign": "auto-77be33ca9ed254b3dca277d714f0ef66aaf84061ff7e0a05c48792e051318cbb",
   "created_at": "2026-12-09T22:33:32+00:00",
   "events": [
@@ -28,18 +27,31 @@
         },
         "total_tokens": 22483
       }
+    },
+    {
+      "model": "gpt-6.1-sol",
+      "stage": "review2",
+      "usage": {
+        "completion_tokens": 91,
+        "completion_tokens_details": {
+          "accepted_prediction_tokens": 0,
+          "audio_tokens": 0,
+          "reasoning_tokens": 59,
+          "rejected_prediction_tokens": 0
+        },
+        "prompt_tokens": 13288,
+        "prompt_tokens_details": {
+          "audio_tokens": 0,
+          "cache_write_tokens": 12185,
+          "cached_tokens": 1100
+        },
+        "total_tokens": 13379
+      }
     }
   ],
   "failure_kind": "structured_response",
-  "findings": [
-    {
-      "location": "Scripture quotations throughout, especially Genesis 2:19–22; Luke 2:39–42, 42–50, 51–52; 1 Timothy 2:1–4; Hebrews 13:15; and 1 Corinthians 7:2–28, 32–34",
-      "severity": "major",
-      "source_quote": "“And out of the ground the LORD God formed every beast of the field, and every fowl of the air; and brought them unto Adam…” (Genesis 2:19–22); “And the child grew, and waxed strong in spirit…” (Luke 2:39–42); “I exhort therefore, that, first of all, supplications, prayers, intercessions, and giving of thanks…” (1 Timothy 2:1–4).",
-      "suggested_fix": "Translate the quoted English passages as printed into contemporary Hebrew, preserving their meaning and all references, rather than substituting the wording of the Hebrew Bible. For example, render the Genesis and Luke quotations in clear contemporary Hebrew while retaining their cited chapter and verse numbers.",
-      "translation_quote": "״וַיִּצֶר יְהוָה אֱלֹהִים מִן־הָאֲדָמָה כָּל־חַיַּת הַשָּׂדֶה…״ (בראשית ב׳:19–22); ״וְהַיֶּלֶד גָּדֵל וְהִתְחַזֵּק בָּרוּחַ…״ (לוקס ב׳:39–42); ״לָכֵן אֲנִי מַפְצִיר לְהַעֲלוֹת תְּחִנּוֹת, תְּפִלּוֹת…״ (טימותיאוס א׳ ב׳:1–4)."
-    }
-  ],
+  "findings": [],
+  "finished_at": "2026-12-29T16:02:46+00:00",
   "id": "e7925381c461d9b757405a75224fe847",
   "issue_id": "81196f7a-e1f3-5653-ba8e-1ca6a2824470",
   "language": "heb",
@@ -128,9 +140,11 @@
     }
   },
   "protected": false,
+  "quality_score": 98,
   "rejection_reason": "Audit the full candidate against the authoritative English and substantiate each finding",
   "review_attempts": 1,
   "review_model": "gpt-6.1-sol",
+  "review_model_actual": "gpt-6.1-sol",
   "source_snapshot": "state/sources/6d8ebb1fc28905890c456493d0be2452d8dbd53cf000298b982d45f9fe0ed10a.json",
   "stage": "review2",
   "stage_budget": {
@@ -144,7 +158,7 @@
     "total_reserved_usd": 0.98666,
     "version": 1
   },
-  "status": "in_batch",
+  "status": "complete",
   "translation_attempts": 1,
   "translation_key": "f3231b8d7f73f04ebeee0754e5499e7fea923d4fccd0f66e174ecd721bab068a",
   "translation_model_actual": "gpt-6.1-sol"

@@ -1,0 +1,32 @@
+{
+  "received_at": "2026-12-29T16:02:46+00:00",
+  "response": {
+    "content": "{\"findings\":[{\"location\":\"translation.title\",\"severity\":\"minor\",\"source_quote\":\"The Reformed Pastor\",\"suggested_fix\":\"مضمون کا عنوان اردو میں «اصلاح یافتہ پادری» رکھیں؛ متن میں کتاب کا اصل انگریزی نام برقرار رہ سکتا ہے۔\",\"translation_quote\":\"The Reformed Pastor\"}],\"findings_complete\":true,\"passed\":true,\"score\":98}",
+    "content_bytes": 397,
+    "content_evidence_truncated": false,
+    "content_sha256": "52ac2f3382bb81f68294fb3e22662326b95b402f6cae737b5dc58fb553615db3",
+    "finish_reason": "stop",
+    "model": "gpt-6.1-sol",
+    "outcome": "structured_response",
+    "provider_failure": null,
+    "usage": {
+      "completion_tokens": 237,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 142,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 7470,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 6367,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 7707
+    }
+  },
+  "review_attempts": 1,
+  "stage": "review2",
+  "translation_attempts": 1
+}

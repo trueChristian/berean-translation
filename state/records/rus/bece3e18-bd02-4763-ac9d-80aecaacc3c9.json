@@ -20,9 +20,32 @@
       "event": "automatic_requested",
       "previous_task": "1405e80b801350389f14e37ab7c50673",
       "task": "e23f3a93ba3490781b453ea9127f6674"
+    },
+    {
+      "at": "2026-12-29T16:02:46+00:00",
+      "event": "complete",
+      "reason": null,
+      "task": "e23f3a93ba3490781b453ea9127f6674"
     }
   ],
   "language": "rus",
   "latest_task": "e23f3a93ba3490781b453ea9127f6674",
-  "published": null
+  "published": {
+    "html_path": "content/rus/articles/bece3e18-bd02-4763-ac9d-80aecaacc3c9.html",
+    "html_sha256": "c69b20bab7809405eba80216b54a04333c02fdd29357a15ca59aec50704db7de",
+    "human_review": null,
+    "human_reviewed": false,
+    "issue_id": "8a34209c-181e-45e2-be87-cf0643e863b8",
+    "metadata_path": "content/rus/articles/bece3e18-bd02-4763-ac9d-80aecaacc3c9.json",
+    "metadata_sha256": "61d60c3de5994f48d989995fdbef94de7e4694df3a037abed28bb5bff9e797b3",
+    "model": "gpt-6.1-sol",
+    "notice_html": "<aside class=\"translation-notice\" data-translation-notice=\"ai\" lang=\"ru\" dir=\"ltr\" role=\"note\">\n  <p>Эта статья переведена с помощью искусственного интеллекта OpenAI (модель: gpt-6.1-sol) и ещё не проверена человеком. Английский оригинал является авторитетной версией. При сомнениях в смысле обращайтесь к английскому оригиналу. <a href=\"/en/articles/bece3e18-bd02-4763-ac9d-80aecaacc3c9/\" data-source-article-id=\"bece3e18-bd02-4763-ac9d-80aecaacc3c9\" hreflang=\"en\">Английский оригинал</a></p>\n</aside>",
+    "published_at": "2026-12-29T16:02:46+00:00",
+    "quality_score": 99,
+    "review_model": "gpt-6.1-sol",
+    "source_revision": "ccefc5a5c3d79409cc78319f94b5490718d30670",
+    "source_snapshot": "state/sources/650a91bca195ef6128a27747c6c656bfe6f85e695918bcee2584f0cce9370707.json",
+    "task": "e23f3a93ba3490781b453ea9127f6674",
+    "translation_key": "7c5479065c0fca8efe3e55327b163df2887675df949c2646061a8bedef8efedc"
+  }
 }

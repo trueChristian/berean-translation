@@ -1,0 +1,38 @@
+{
+  "provenance": {
+    "model": "gpt-6.1-sol",
+    "request_id": "bf3ba6b8-02fb-4b36-8ded-c2d19e61bee3",
+    "response_id": "chatcmpl-F0Tkuzle4aiqn6wurOZq0LeGmEj54",
+    "usage": {
+      "completion_tokens": 226,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 153,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 7065,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 5962,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 7291
+    }
+  },
+  "received_at": "2026-12-29T16:02:46+00:00",
+  "result": {
+    "findings": [
+      {
+        "location": "translation.title",
+        "severity": "major",
+        "source_quote": "The Reformed Pastor",
+        "suggested_fix": "Mchungaji Aliyefanywa Upya",
+        "translation_quote": "The Reformed Pastor"
+      }
+    ],
+    "findings_complete": true,
+    "passed": false,
+    "score": 94
+  }
+}

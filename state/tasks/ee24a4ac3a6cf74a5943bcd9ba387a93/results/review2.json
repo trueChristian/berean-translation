@@ -1,0 +1,38 @@
+{
+  "provenance": {
+    "model": "gpt-6.1-sol",
+    "request_id": "26ee63a3-0a52-4766-8c86-13879112b418",
+    "response_id": "chatcmpl-F0Tl46B0O9ABBIOhBnr3QQUTb1ofs",
+    "usage": {
+      "completion_tokens": 237,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 142,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 7470,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 6367,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 7707
+    }
+  },
+  "received_at": "2026-12-29T16:02:46+00:00",
+  "result": {
+    "findings": [
+      {
+        "location": "translation.title",
+        "severity": "minor",
+        "source_quote": "The Reformed Pastor",
+        "suggested_fix": "مضمون کا عنوان اردو میں «اصلاح یافتہ پادری» رکھیں؛ متن میں کتاب کا اصل انگریزی نام برقرار رہ سکتا ہے۔",
+        "translation_quote": "The Reformed Pastor"
+      }
+    ],
+    "findings_complete": true,
+    "passed": true,
+    "score": 98
+  }
+}
