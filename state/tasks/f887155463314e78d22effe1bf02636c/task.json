@@ -5,7 +5,6 @@
   "autonomous_recovery": true,
   "base_html_sha256": null,
   "base_metadata_sha256": null,
-  "batch": "25852e6a115a4d5aa63c73fc5259324b",
   "campaign": "auto-77be33ca9ed254b3dca277d714f0ef66aaf84061ff7e0a05c48792e051318cbb",
   "created_at": "2026-12-09T22:33:35+00:00",
   "events": [
@@ -28,32 +27,31 @@
         },
         "total_tokens": 9474
       }
+    },
+    {
+      "model": "gpt-6.1-sol",
+      "stage": "review2",
+      "usage": {
+        "completion_tokens": 92,
+        "completion_tokens_details": {
+          "accepted_prediction_tokens": 0,
+          "audio_tokens": 0,
+          "reasoning_tokens": 60,
+          "rejected_prediction_tokens": 0
+        },
+        "prompt_tokens": 6349,
+        "prompt_tokens_details": {
+          "audio_tokens": 0,
+          "cache_write_tokens": 6346,
+          "cached_tokens": 0
+        },
+        "total_tokens": 6441
+      }
     }
   ],
   "failure_kind": "structured_response",
-  "findings": [
-    {
-      "location": "Paragraph 3, quotation about Addison’s birth",
-      "severity": "major",
-      "source_quote": "“he was laid out for dead as soon as he was born.”",
-      "suggested_fix": "«اعتُبر ميتًا فور ولادته»",
-      "translation_quote": "«وُضع بين الموتى فور ولادته»"
-    },
-    {
-      "location": "Paragraph on Addison’s marriage, quoted passage",
-      "severity": "major",
-      "source_quote": "“it neither found them nor made them equal.”",
-      "suggested_fix": "«لم يجدهما متساويين ولم يجعلهما كذلك»",
-      "translation_quote": "«فلم يجدهما متوافقين ولم يجعلهما كذلك»"
-    },
-    {
-      "location": "Final paragraph, concluding quotation",
-      "severity": "major",
-      "source_quote": "“employed to recommend to the reader his real interest, the care of pleasing the Author of his being.”",
-      "suggested_fix": "«سُخّر كل سحر الخيال وكل قوة الحجة ليبيّن للقارئ مصلحته الحقيقية، وهي الحرص على إرضاء خالق وجوده»",
-      "translation_quote": "«سخّر كل سحر الخيال وكل قوة الحجة ليحث القارئ على الاهتمام الحقيقي به، وهو أن يحرص على إرضاء خالق وجوده»"
-    }
-  ],
+  "findings": [],
+  "finished_at": "2026-12-29T16:10:40+00:00",
   "id": "f887155463314e78d22effe1bf02636c",
   "issue_id": "88b65b14-fda8-5b6b-bfa2-9830cabf064d",
   "language": "ara",
@@ -142,9 +140,11 @@
     }
   },
   "protected": false,
+  "quality_score": 99,
   "rejection_reason": "Audit the full candidate against the authoritative English and substantiate each finding",
   "review_attempts": 1,
   "review_model": "gpt-6.1-sol",
+  "review_model_actual": "gpt-6.1-sol",
   "source_snapshot": "state/sources/ffdffdf63fe0a733158b626487634eba307f12d7306d203177baa183769cdddb.json",
   "stage": "review2",
   "stage_budget": {
@@ -158,7 +158,7 @@
     "total_reserved_usd": 0.571179,
     "version": 1
   },
-  "status": "in_batch",
+  "status": "complete",
   "translation_attempts": 1,
   "translation_key": "409a1d827a2ddcbc2f07b2b19e42624b65874dcaec028ff3f8062dd7545b58a6",
   "translation_model_actual": "gpt-6.1-sol"

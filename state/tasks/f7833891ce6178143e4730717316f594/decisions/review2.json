@@ -1,0 +1,21 @@
+{
+  "findings": [
+    {
+      "location": "translation.html, aya ya pili",
+      "severity": "minor",
+      "source_quote": "and we therefore forget it",
+      "suggested_fix": "Badilisha “tunauusahau” kuwa “tunausahau”.",
+      "translation_quote": "na kwa hiyo tunauusahau"
+    },
+    {
+      "location": "translation.html, aya inayoanza “Mtume anatoa tiba”",
+      "severity": "minor",
+      "source_quote": "Calling upon His Name.",
+      "suggested_fix": "Badilisha “Mkiitia Jina Lake.” kuwa “M ლiitia Jina Lake.” kwa kutumia umbo sahihi “Mki­liitia” bila nafasi au alama za ziada.",
+      "translation_quote": "Mkiitia Jina Lake."
+    }
+  ],
+  "outcome": "quality_pass",
+  "reason": null,
+  "stage": "review2"
+}

@@ -1,0 +1,32 @@
+{
+  "received_at": "2026-12-29T16:10:40+00:00",
+  "response": {
+    "content": "{\"findings\":[{\"location\":\"translation.html, aya ya pili\",\"severity\":\"minor\",\"source_quote\":\"and we therefore forget it\",\"suggested_fix\":\"Badilisha “tunauusahau” kuwa “tunausahau”.\",\"translation_quote\":\"na kwa hiyo tunauusahau\"},{\"location\":\"translation.html, aya inayoanza “Mtume anatoa tiba”\",\"severity\":\"minor\",\"source_quote\":\"Calling upon His Name.\",\"suggested_fix\":\"Badilisha “Mkiitia Jina Lake.” kuwa “M ლiitia Jina Lake.” kwa kutumia umbo sahihi “Mki­liitia” bila nafasi au alama za ziada.\",\"translation_quote\":\"Mkiitia Jina Lake.\"}],\"findings_complete\":true,\"passed\":true,\"score\":98}",
+    "content_bytes": 617,
+    "content_evidence_truncated": false,
+    "content_sha256": "aab6d3f4f7d998fc9dd4f0d2fb30ed356ebe0a5523e953d66324d5372c16c7f0",
+    "finish_reason": "stop",
+    "model": "gpt-6.1-sol",
+    "outcome": "structured_response",
+    "provider_failure": null,
+    "usage": {
+      "completion_tokens": 211,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 38,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 5325,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 4222,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 5536
+    }
+  },
+  "review_attempts": 1,
+  "stage": "review2",
+  "translation_attempts": 1
+}

@@ -5,7 +5,6 @@
   "autonomous_recovery": true,
   "base_html_sha256": null,
   "base_metadata_sha256": null,
-  "batch": "25852e6a115a4d5aa63c73fc5259324b",
   "campaign": "auto-77be33ca9ed254b3dca277d714f0ef66aaf84061ff7e0a05c48792e051318cbb",
   "created_at": "2026-12-09T22:33:30+00:00",
   "events": [
@@ -28,46 +27,46 @@
         },
         "total_tokens": 8255
       }
+    },
+    {
+      "model": "gpt-6.1-sol",
+      "stage": "review2",
+      "usage": {
+        "completion_tokens": 211,
+        "completion_tokens_details": {
+          "accepted_prediction_tokens": 0,
+          "audio_tokens": 0,
+          "reasoning_tokens": 38,
+          "rejected_prediction_tokens": 0
+        },
+        "prompt_tokens": 5325,
+        "prompt_tokens_details": {
+          "audio_tokens": 0,
+          "cache_write_tokens": 4222,
+          "cached_tokens": 1100
+        },
+        "total_tokens": 5536
+      }
     }
   ],
   "failure_kind": "structured_response",
   "findings": [
     {
-      "location": "Paragraph 1",
-      "severity": "major",
-      "source_quote": "All the events of the day now seem as one empty turmoil.",
-      "suggested_fix": "Matukio yote ya siku hiyo sasa yanaonekana kuwa vurugu tupu.",
-      "translation_quote": "Matukio yote ya siku hiyo sasa yanaonekana kuwa msukosuko mmoja mtupu."
+      "location": "translation.html, aya ya pili",
+      "severity": "minor",
+      "source_quote": "and we therefore forget it",
+      "suggested_fix": "Badilisha “tunauusahau” kuwa “tunausahau”.",
+      "translation_quote": "na kwa hiyo tunauusahau"
     },
     {
-      "location": "Paragraph 3",
-      "severity": "major",
-      "source_quote": "Yet, how could anyone be said to really depend upon God who lies down to sleep each night with merely a formal prayer to God to protect him, yet all the while scarcely thinking but that He will protect him without any prayer at all?",
-      "suggested_fix": "Hata hivyo, mtu anayelala kila usiku baada tu ya kutoa sala ya mazoea ya kumwomba Mungu amlinde, huku karibu bila kufikiri akiamini kwamba Mungu atamlinda hata bila sala yoyote, anawezaje kusemwa kuwa anamtegemea Mungu kweli?",
-      "translation_quote": "Hata hivyo, mtu anayelala kila usiku baada tu ya kutoa sala ya mazoea ya kumwomba Mungu amlinde, huku karibu bila kufikiri akiamini kwamba Mungu atamlinda hata bila sala yoyote, anawezaje kusemwa kuwa anamtegemea Mungu kweli?"
-    },
-    {
-      "location": "Paragraph 8",
-      "severity": "major",
-      "source_quote": "Of the many conversations carried on every moment throughout the Christian world, for how many of them is any aid of God at all asked?",
-      "suggested_fix": "Kati ya mazungumzo mengi yanayoendelea kila wakati katika ulimwengu wa Kikristo, ni mangapi ambayo msaada wa Mungu umeombwa?",
-      "translation_quote": "Kati ya mazungumzo mengi yanayoendelea kila wakati katika ulimwengu wa Kikristo, ni mangapi ambayo msaada wa Mungu umeombwa?"
-    },
-    {
-      "location": "Paragraph 10",
-      "severity": "major",
-      "source_quote": "The Reward to Whom we look for all things that were done through Him and unto Him.",
-      "suggested_fix": "Thawabu ambaye tunamtazamia, kwa ajili ya mambo yote yaliyotendwa kupitia kwake na kwa ajili yake.",
-      "translation_quote": "Thawabu ambaye tunamtazamia kwa ajili ya mambo yote yaliyotendwa kupitia kwake na kwa ajili yake."
-    },
-    {
-      "location": "Paragraph 11",
-      "severity": "major",
-      "source_quote": "Rivet yourself unto Himself to steady your soul and to guide you.",
-      "suggested_fix": "Jifungamanisheni naye kabisa ili kuipa nafsi yenu uthabiti na kuwaongoza.",
-      "translation_quote": "Jifungamanisheni naye kabisa ili kuipa nafsi yenu uthabiti na kuiongoza."
+      "location": "translation.html, aya inayoanza “Mtume anatoa tiba”",
+      "severity": "minor",
+      "source_quote": "Calling upon His Name.",
+      "suggested_fix": "Badilisha “Mkiitia Jina Lake.” kuwa “M ლiitia Jina Lake.” kwa kutumia umbo sahihi “Mki­liitia” bila nafasi au alama za ziada.",
+      "translation_quote": "Mkiitia Jina Lake."
     }
   ],
+  "finished_at": "2026-12-29T16:10:40+00:00",
   "id": "f7833891ce6178143e4730717316f594",
   "issue_id": "80908504-b3e7-43ef-9dde-1ac6cf22a040",
   "language": "swa",
@@ -156,9 +155,11 @@
     }
   },
   "protected": false,
+  "quality_score": 98,
   "rejection_reason": "Audit the full candidate against the authoritative English and substantiate each finding",
   "review_attempts": 1,
   "review_model": "gpt-6.1-sol",
+  "review_model_actual": "gpt-6.1-sol",
   "source_snapshot": "state/sources/8fb1640da528f05fb26e2b9dee8a3c4b48e850d93b3d577dee6a3cac08acb672.json",
   "stage": "review2",
   "stage_budget": {
@@ -172,7 +173,7 @@
     "total_reserved_usd": 0.563342,
     "version": 1
   },
-  "status": "in_batch",
+  "status": "complete",
   "translation_attempts": 1,
   "translation_key": "cd7ec63c6b799c3e1b538f2829d42a57edd908f82be2872ff5c8fe03b4d1ceaa",
   "translation_model_actual": "gpt-6.1-sol"
