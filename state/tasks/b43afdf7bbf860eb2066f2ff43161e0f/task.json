@@ -5,7 +5,6 @@
   "autonomous_recovery": true,
   "base_html_sha256": null,
   "base_metadata_sha256": null,
-  "batch": "0d2d274fdf4d4c08b6209aedd018a4fc",
   "campaign": "auto-77be33ca9ed254b3dca277d714f0ef66aaf84061ff7e0a05c48792e051318cbb",
   "created_at": "2026-12-09T22:33:30+00:00",
   "events": [
@@ -28,25 +27,31 @@
         },
         "total_tokens": 6912
       }
+    },
+    {
+      "model": "gpt-6.1-sol",
+      "stage": "review2",
+      "usage": {
+        "completion_tokens": 91,
+        "completion_tokens_details": {
+          "accepted_prediction_tokens": 0,
+          "audio_tokens": 0,
+          "reasoning_tokens": 59,
+          "rejected_prediction_tokens": 0
+        },
+        "prompt_tokens": 4900,
+        "prompt_tokens_details": {
+          "audio_tokens": 0,
+          "cache_write_tokens": 3797,
+          "cached_tokens": 1100
+        },
+        "total_tokens": 4991
+      }
     }
   ],
   "failure_kind": "structured_response",
-  "findings": [
-    {
-      "location": "List of Scripture quotations, seventh item",
-      "severity": "major",
-      "source_quote": "“If we be dead with Christ....”",
-      "suggested_fix": "“Se estamos mortos com Cristo....”",
-      "translation_quote": "“Se morremos com Cristo....”"
-    },
-    {
-      "location": "Paragraph beginning “The Apostle gives the remedy,” sentence beginning “He is the Author and Finisher”",
-      "severity": "major",
-      "source_quote": "“The Beginning from Whom all flows.”",
-      "suggested_fix": "“O princípio de quem tudo flui.”",
-      "translation_quote": "“O princípio de quem tudo flui.”"
-    }
-  ],
+  "findings": [],
+  "finished_at": "2026-12-29T15:16:45+00:00",
   "id": "b43afdf7bbf860eb2066f2ff43161e0f",
   "issue_id": "80908504-b3e7-43ef-9dde-1ac6cf22a040",
   "language": "por",
@@ -135,9 +140,11 @@
     }
   },
   "protected": false,
+  "quality_score": 98,
   "rejection_reason": "Audit the full candidate against the authoritative English and substantiate each finding",
   "review_attempts": 1,
   "review_model": "gpt-6.1-sol",
+  "review_model_actual": "gpt-6.1-sol",
   "source_snapshot": "state/sources/8fb1640da528f05fb26e2b9dee8a3c4b48e850d93b3d577dee6a3cac08acb672.json",
   "stage": "review2",
   "stage_budget": {
@@ -151,7 +158,7 @@
     "total_reserved_usd": 0.561003,
     "version": 1
   },
-  "status": "in_batch",
+  "status": "complete",
   "translation_attempts": 1,
   "translation_key": "cd7ec63c6b799c3e1b538f2829d42a57edd908f82be2872ff5c8fe03b4d1ceaa",
   "translation_model_actual": "gpt-6.1-sol"

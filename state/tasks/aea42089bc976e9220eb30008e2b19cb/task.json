@@ -5,7 +5,6 @@
   "autonomous_recovery": true,
   "base_html_sha256": null,
   "base_metadata_sha256": null,
-  "batch": "0d2d274fdf4d4c08b6209aedd018a4fc",
   "campaign": "auto-77be33ca9ed254b3dca277d714f0ef66aaf84061ff7e0a05c48792e051318cbb",
   "created_at": "2026-12-09T22:33:28+00:00",
   "events": [
@@ -28,32 +27,31 @@
         },
         "total_tokens": 10712
       }
+    },
+    {
+      "model": "gpt-6.1-sol",
+      "stage": "review2",
+      "usage": {
+        "completion_tokens": 96,
+        "completion_tokens_details": {
+          "accepted_prediction_tokens": 0,
+          "audio_tokens": 0,
+          "reasoning_tokens": 64,
+          "rejected_prediction_tokens": 0
+        },
+        "prompt_tokens": 6926,
+        "prompt_tokens_details": {
+          "audio_tokens": 0,
+          "cache_write_tokens": 5823,
+          "cached_tokens": 1100
+        },
+        "total_tokens": 7022
+      }
     }
   ],
   "failure_kind": "structured_response",
-  "findings": [
-    {
-      "location": "पैराग्राफ: “पवित्रता क्या है” के अंतर्गत, पहला बिंदु",
-      "severity": "major",
-      "source_quote": "“Amaziah did that which was right in the sight of the Lord, but not with a perfect heart all that he did was not acceptable to God”",
-      "suggested_fix": "“अमस्याह ने वह किया जो प्रभु की दृष्टि में उचित था, लेकिन उसका मन सिद्ध नहीं था; इसलिए उसने जो कुछ किया, वह परमेश्वर को स्वीकार्य नहीं था।”",
-      "translation_quote": "“अमस्याह ने वह किया जो प्रभु की दृष्टि में उचित था, लेकिन पूरे मन से नहीं; उसने जो कुछ किया, वह परमेश्वर को स्वीकार्य नहीं था।”"
-    },
-    {
-      "location": "पैराग्राफ: “पवित्रता क्या है” के अंतर्गत, दूसरा बिंदु",
-      "severity": "major",
-      "source_quote": "“wonderful instances of condescension, humility, meekness, lowliness, love to men, love to his enemies, charity and patience”",
-      "suggested_fix": "“दूसरों के प्रति कृपालुता, दीनता, नम्रता, विनम्रता, मनुष्यों से प्रेम, अपने शत्रुओं से प्रेम, उदारता और धीरज के आश्चर्यजनक उदाहरण”",
-      "translation_quote": "“दूसरों के प्रति कृपालुता, विनम्रता, नम्रता, दीनता, मनुष्यों से प्रेम, अपने शत्रुओं से प्रेम, उदारता और धीरज के आश्चर्यजनक उदाहरण”"
-    },
-    {
-      "location": "पैराग्राफ: “पवित्रता क्या है” के अंतर्गत, तीसरा बिंदु",
-      "severity": "major",
-      "source_quote": "“If you feel Christ’s Sermon upon the Mount engraver on the fleshly tables of your hearts”",
-      "suggested_fix": "“यदि तुम्हें मसीह का पहाड़ी उपदेश अपने हृदय की मांसल पट्टियों पर अंकित महसूस होता है”",
-      "translation_quote": "“यदि तुम्हें मसीह का पहाड़ी उपदेश अपने हृदय की मांसल पट्टियों पर अंकित महसूस होता है”"
-    }
-  ],
+  "findings": [],
+  "finished_at": "2026-12-29T15:16:45+00:00",
   "id": "aea42089bc976e9220eb30008e2b19cb",
   "issue_id": "80483f58-63d9-4e25-ac7a-6dffabdec46a",
   "language": "hin",
@@ -142,9 +140,11 @@
     }
   },
   "protected": false,
+  "quality_score": 98,
   "rejection_reason": "Audit the full candidate against the authoritative English and substantiate each finding",
   "review_attempts": 1,
   "review_model": "gpt-6.1-sol",
+  "review_model_actual": "gpt-6.1-sol",
   "source_snapshot": "state/sources/986885eede7cd36fa6bc9c5efc9ba4ffb6926b6e5e0795d117a8deb3ead60668.json",
   "stage": "review2",
   "stage_budget": {
@@ -158,7 +158,7 @@
     "total_reserved_usd": 0.59151,
     "version": 1
   },
-  "status": "in_batch",
+  "status": "complete",
   "translation_attempts": 1,
   "translation_key": "ade166e650fc9b4b66967e9e913f120b38037c8abd1be4aaf86919d7db82891f",
   "translation_model_actual": "gpt-6.1-sol"

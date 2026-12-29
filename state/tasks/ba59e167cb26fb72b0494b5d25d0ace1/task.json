@@ -5,7 +5,6 @@
   "autonomous_recovery": true,
   "base_html_sha256": null,
   "base_metadata_sha256": null,
-  "batch": "0d2d274fdf4d4c08b6209aedd018a4fc",
   "campaign": "auto-77be33ca9ed254b3dca277d714f0ef66aaf84061ff7e0a05c48792e051318cbb",
   "created_at": "2026-12-09T22:33:33+00:00",
   "events": [
@@ -28,18 +27,31 @@
         },
         "total_tokens": 15504
       }
+    },
+    {
+      "model": "gpt-6.1-sol",
+      "stage": "review2",
+      "usage": {
+        "completion_tokens": 99,
+        "completion_tokens_details": {
+          "accepted_prediction_tokens": 0,
+          "audio_tokens": 0,
+          "reasoning_tokens": 67,
+          "rejected_prediction_tokens": 0
+        },
+        "prompt_tokens": 10508,
+        "prompt_tokens_details": {
+          "audio_tokens": 0,
+          "cache_write_tokens": 10505,
+          "cached_tokens": 0
+        },
+        "total_tokens": 10607
+      }
     }
   ],
   "failure_kind": "structured_response",
-  "findings": [
-    {
-      "location": "The second Scripture quotation after Romans 13:1",
-      "severity": "major",
-      "source_quote": "“And when they had ordained them elders in every church ...” (Ro 13:23)",
-      "suggested_fix": "Behoud de in de bron afgedrukte verwijzing en vertaal die als “(Rom 13:23)”.",
-      "translation_quote": "“En nadat zij in elke gemeente oudsten hadden aangesteld ...” (Hand 14:23)"
-    }
-  ],
+  "findings": [],
+  "finished_at": "2026-12-29T15:16:45+00:00",
   "id": "ba59e167cb26fb72b0494b5d25d0ace1",
   "issue_id": "82d9c013-5a75-453c-9193-1270033b393d",
   "language": "nld",
@@ -128,9 +140,11 @@
     }
   },
   "protected": false,
+  "quality_score": 99,
   "rejection_reason": "Audit the full candidate against the authoritative English and substantiate each finding",
   "review_attempts": 1,
   "review_model": "gpt-6.1-sol",
+  "review_model_actual": "gpt-6.1-sol",
   "source_snapshot": "state/sources/28d46eb18b3e48de69ab0ac6873346ebf2b5ab9b54603ef21de3027315cff247.json",
   "stage": "review2",
   "stage_budget": {
@@ -144,7 +158,7 @@
     "total_reserved_usd": 0.600862,
     "version": 1
   },
-  "status": "in_batch",
+  "status": "complete",
   "translation_attempts": 1,
   "translation_key": "74c457f5005601a5708420deaf12d8c74f6c06ebd62d74ee4b0a0d2931a3918e",
   "translation_model_actual": "gpt-6.1-sol"

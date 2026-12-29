@@ -5,7 +5,6 @@
   "autonomous_recovery": true,
   "base_html_sha256": null,
   "base_metadata_sha256": null,
-  "batch": "0d2d274fdf4d4c08b6209aedd018a4fc",
   "campaign": "auto-77be33ca9ed254b3dca277d714f0ef66aaf84061ff7e0a05c48792e051318cbb",
   "created_at": "2026-12-09T22:33:36+00:00",
   "events": [
@@ -28,18 +27,31 @@
         },
         "total_tokens": 4809
       }
+    },
+    {
+      "model": "gpt-6.1-sol",
+      "stage": "review2",
+      "usage": {
+        "completion_tokens": 64,
+        "completion_tokens_details": {
+          "accepted_prediction_tokens": 0,
+          "audio_tokens": 0,
+          "reasoning_tokens": 32,
+          "rejected_prediction_tokens": 0
+        },
+        "prompt_tokens": 3436,
+        "prompt_tokens_details": {
+          "audio_tokens": 0,
+          "cache_write_tokens": 2333,
+          "cached_tokens": 1100
+        },
+        "total_tokens": 3500
+      }
     }
   ],
   "failure_kind": "structured_response",
-  "findings": [
-    {
-      "location": "HTML, paragraph beginning «Jeg ber innstendig alle …»",
-      "severity": "major",
-      "source_quote": "«… ask Him to-day, upon their knees, if He has not some work for them to do now.»",
-      "suggested_fix": "Endre til «… spørre ham i dag, på kne, om han har et arbeid de skal gjøre nå.»",
-      "translation_quote": "«… spørre ham i dag, på kne, om han ikke har et arbeid de skal gjøre nå.»"
-    }
-  ],
+  "findings": [],
+  "finished_at": "2026-12-29T15:16:45+00:00",
   "id": "b27e08e212f30d93d66b4cc8c0c76a37",
   "issue_id": "8a34209c-181e-45e2-be87-cf0643e863b8",
   "language": "nob",
@@ -128,9 +140,11 @@
     }
   },
   "protected": false,
+  "quality_score": 100,
   "rejection_reason": "Audit the full candidate against the authoritative English and substantiate each finding",
   "review_attempts": 1,
   "review_model": "gpt-6.1-sol",
+  "review_model_actual": "gpt-6.1-sol",
   "source_snapshot": "state/sources/f4237cbdcfa63f64eeb02bd3965df39daa648d24a8a7de1a02e9ef6494d90266.json",
   "stage": "review2",
   "stage_budget": {
@@ -144,7 +158,7 @@
     "total_reserved_usd": 0.548332,
     "version": 1
   },
-  "status": "in_batch",
+  "status": "complete",
   "translation_attempts": 1,
   "translation_key": "8506eb0ca7ad01c7b554c7a84da857753c722b907bdacad610074e7ed125ac22",
   "translation_model_actual": "gpt-6.1-sol"

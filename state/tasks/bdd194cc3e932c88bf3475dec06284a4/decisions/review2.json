@@ -1,0 +1,14 @@
+{
+  "findings": [
+    {
+      "location": "translation.html — раздел «НЕОТСТУПНАЯ МОЛИТВА», первый абзац",
+      "severity": "minor",
+      "source_quote": "All-night prayer meeting to God for their beloved pastor!",
+      "suggested_fix": "Заменить «Ночное молитвенное собрание» на «Молитвенное собрание, продолжавшееся всю ночь», сохранив остальной текст абзаца.",
+      "translation_quote": "Ночное молитвенное собрание — молитва Богу за любимого пастыря!"
+    }
+  ],
+  "outcome": "quality_pass",
+  "reason": null,
+  "stage": "review2"
+}

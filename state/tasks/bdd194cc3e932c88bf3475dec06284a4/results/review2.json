@@ -1,0 +1,38 @@
+{
+  "provenance": {
+    "model": "gpt-6.1-sol",
+    "request_id": "417ffe1e-30c7-420a-9ab3-dc8c8e6393f5",
+    "response_id": "chatcmpl-F0T3k25hl9qCz2YTVEZDEe75oC5oY",
+    "usage": {
+      "completion_tokens": 223,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 81,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 7267,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 6164,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 7490
+    }
+  },
+  "received_at": "2026-12-29T15:16:45+00:00",
+  "result": {
+    "findings": [
+      {
+        "location": "translation.html — раздел «НЕОТСТУПНАЯ МОЛИТВА», первый абзац",
+        "severity": "minor",
+        "source_quote": "All-night prayer meeting to God for their beloved pastor!",
+        "suggested_fix": "Заменить «Ночное молитвенное собрание» на «Молитвенное собрание, продолжавшееся всю ночь», сохранив остальной текст абзаца.",
+        "translation_quote": "Ночное молитвенное собрание — молитва Богу за любимого пастыря!"
+      }
+    ],
+    "findings_complete": true,
+    "passed": true,
+    "score": 98
+  }
+}

@@ -1,0 +1,32 @@
+{
+  "received_at": "2026-12-29T15:16:45+00:00",
+  "response": {
+    "content": "{\"findings\":[{\"location\":\"translation.html — раздел «НЕОТСТУПНАЯ МОЛИТВА», первый абзац\",\"severity\":\"minor\",\"source_quote\":\"All-night prayer meeting to God for their beloved pastor!\",\"suggested_fix\":\"Заменить «Ночное молитвенное собрание» на «Молитвенное собрание, продолжавшееся всю ночь», сохранив остальной текст абзаца.\",\"translation_quote\":\"Ночное молитвенное собрание — молитва Богу за любимого пастыря!\"}],\"findings_complete\":true,\"passed\":true,\"score\":98}",
+    "content_bytes": 664,
+    "content_evidence_truncated": false,
+    "content_sha256": "4bf9e1ca79e63093a68e299eeb08f9ce6b79b51175fa9ed3a341ffb2737a079e",
+    "finish_reason": "stop",
+    "model": "gpt-6.1-sol",
+    "outcome": "structured_response",
+    "provider_failure": null,
+    "usage": {
+      "completion_tokens": 223,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 81,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 7267,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 6164,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 7490
+    }
+  },
+  "review_attempts": 1,
+  "stage": "review2",
+  "translation_attempts": 1
+}
