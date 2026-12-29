@@ -1,0 +1,14 @@
+{
+  "findings": [
+    {
+      "location": "translation.html، section.lyrics، نواں بند، پہلی سطر",
+      "severity": "major",
+      "source_quote": "Ten thousand thousand precious gifts",
+      "suggested_fix": "پہلی سطر کو یوں درست کریں: «دس کروڑ بیش قیمت نعمتیں»۔ موجودہ HTML ساخت برقرار رکھیں۔",
+      "translation_quote": "ایک کروڑ بیش قیمت نعمتیں"
+    }
+  ],
+  "outcome": "quality_rejection",
+  "reason": null,
+  "stage": "review2"
+}

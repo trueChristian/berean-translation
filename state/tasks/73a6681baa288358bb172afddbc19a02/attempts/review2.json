@@ -1,0 +1,32 @@
+{
+  "received_at": "2026-12-29T14:38:09+00:00",
+  "response": {
+    "content": "{\"findings\":[{\"location\":\"translation.html، section.lyrics، نواں بند، پہلی سطر\",\"severity\":\"major\",\"source_quote\":\"Ten thousand thousand precious gifts\",\"suggested_fix\":\"پہلی سطر کو یوں درست کریں: «دس کروڑ بیش قیمت نعمتیں»۔ موجودہ HTML ساخت برقرار رکھیں۔\",\"translation_quote\":\"ایک کروڑ بیش قیمت نعمتیں\"}],\"findings_complete\":true,\"passed\":false,\"score\":94}",
+    "content_bytes": 457,
+    "content_evidence_truncated": false,
+    "content_sha256": "cf3d7a9e5dd4f9f79a97a8aee7a24644aa21566f15272f27e6204df6418bd535",
+    "finish_reason": "stop",
+    "model": "gpt-6.1-sol",
+    "outcome": "structured_response",
+    "provider_failure": null,
+    "usage": {
+      "completion_tokens": 185,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 73,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 6679,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 5576,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 6864
+    }
+  },
+  "review_attempts": 1,
+  "stage": "review2",
+  "translation_attempts": 1
+}

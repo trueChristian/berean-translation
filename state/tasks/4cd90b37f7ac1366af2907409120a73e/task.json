@@ -5,7 +5,6 @@
   "autonomous_recovery": true,
   "base_html_sha256": null,
   "base_metadata_sha256": null,
-  "batch": "b0cf1db89f0e47bfbf1348bbe0ed6958",
   "campaign": "auto-77be33ca9ed254b3dca277d714f0ef66aaf84061ff7e0a05c48792e051318cbb",
   "created_at": "2026-12-09T22:33:37+00:00",
   "events": [
@@ -28,18 +27,40 @@
         },
         "total_tokens": 19251
       }
+    },
+    {
+      "model": "gpt-6.1-sol",
+      "stage": "review2",
+      "usage": {
+        "completion_tokens": 277,
+        "completion_tokens_details": {
+          "accepted_prediction_tokens": 0,
+          "audio_tokens": 0,
+          "reasoning_tokens": 87,
+          "rejected_prediction_tokens": 0
+        },
+        "prompt_tokens": 12586,
+        "prompt_tokens_details": {
+          "audio_tokens": 0,
+          "cache_write_tokens": 11483,
+          "cached_tokens": 1100
+        },
+        "total_tokens": 12863
+      }
     }
   ],
-  "failure_kind": "structured_response",
+  "failure": "Final review failed; a recovery continuation must pass admission",
+  "failure_kind": "quality_rejection",
   "findings": [
     {
-      "location": "Isaiah quotation, paragraph beginning “Zaidi ya miaka 700...”",
+      "location": "translation.html, aya inayoanza “Msalaba wa Yesu Kristo unasimama”",
       "severity": "major",
-      "source_quote": "“For every battle of the warrior is with confused noise, and garments rolled in blood; but this shall be with burning and fuel of fire.”",
-      "suggested_fix": "Rekebisha sehemu hii ili ihifadhi maana iliyochapishwa: “Kwa maana kila vita vya shujaa huwa na kelele za fujo, na mavazi yaliyokunjwa katika damu; lakini haya yatateketezwa kwa moto na kuni za moto.”",
-      "translation_quote": "“Kwa maana kila kiatu cha shujaa apigaye kelele vitani, na kila vazi lililokunjwa-kunjwa katika damu, vitakuwa vya kuchomwa moto, vitateketezwa kabisa.”"
+      "source_quote": "the way of Christ is not won by our own strength, but by laying our life down, even to the point of death",
+      "suggested_fix": "Badilisha “njia ya Kristo haishindiwi kwa nguvu zetu wenyewe, bali kwa kuutoa uhai wetu, hata kufikia kifo” kuwa “ushindi katika njia ya Kristo haupatikani kwa nguvu zetu wenyewe, bali kwa kuutoa uhai wetu, hata kufikia kifo”.",
+      "translation_quote": "njia ya Kristo haishindiwi kwa nguvu zetu wenyewe, bali kwa kuutoa uhai wetu, hata kufikia kifo"
     }
   ],
+  "finished_at": "2026-12-29T14:38:08+00:00",
   "id": "4cd90b37f7ac1366af2907409120a73e",
   "issue_id": "8a34209c-181e-45e2-be87-cf0643e863b8",
   "language": "swa",
@@ -128,9 +149,11 @@
     }
   },
   "protected": false,
+  "quality_score": 94,
   "rejection_reason": "Audit the full candidate against the authoritative English and substantiate each finding",
   "review_attempts": 1,
   "review_model": "gpt-6.1-sol",
+  "review_model_actual": "gpt-6.1-sol",
   "source_snapshot": "state/sources/32a853d80b133fcd40125ffb5e0292470de3c602e58ea6346efd8e0370078025.json",
   "stage": "review2",
   "stage_budget": {
@@ -144,7 +167,7 @@
     "total_reserved_usd": 0.612352,
     "version": 1
   },
-  "status": "in_batch",
+  "status": "not_ready",
   "translation_attempts": 1,
   "translation_key": "7c29b8d0de5ad1c38420586cd9dab6d5a2574d723151a4e81559a29c426d530e",
   "translation_model_actual": "gpt-6.1-sol"

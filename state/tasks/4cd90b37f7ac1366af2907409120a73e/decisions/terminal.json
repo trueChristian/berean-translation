@@ -1,0 +1,14 @@
+{
+  "findings": [
+    {
+      "location": "translation.html, aya inayoanza “Msalaba wa Yesu Kristo unasimama”",
+      "severity": "major",
+      "source_quote": "the way of Christ is not won by our own strength, but by laying our life down, even to the point of death",
+      "suggested_fix": "Badilisha “njia ya Kristo haishindiwi kwa nguvu zetu wenyewe, bali kwa kuutoa uhai wetu, hata kufikia kifo” kuwa “ushindi katika njia ya Kristo haupatikani kwa nguvu zetu wenyewe, bali kwa kuutoa uhai wetu, hata kufikia kifo”.",
+      "translation_quote": "njia ya Kristo haishindiwi kwa nguvu zetu wenyewe, bali kwa kuutoa uhai wetu, hata kufikia kifo"
+    }
+  ],
+  "outcome": "not_ready",
+  "reason": "Final review failed; a recovery continuation must pass admission",
+  "stage": "terminal"
+}

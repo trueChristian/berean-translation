@@ -5,7 +5,6 @@
   "autonomous_recovery": true,
   "base_html_sha256": null,
   "base_metadata_sha256": null,
-  "batch": "b0cf1db89f0e47bfbf1348bbe0ed6958",
   "campaign": "auto-77be33ca9ed254b3dca277d714f0ef66aaf84061ff7e0a05c48792e051318cbb",
   "created_at": "2026-12-09T22:33:36+00:00",
   "events": [
@@ -28,25 +27,40 @@
         },
         "total_tokens": 9984
       }
-    }
-  ],
-  "failure_kind": "structured_response",
-  "findings": [
-    {
-      "location": "پاراگراف 10، شارلٹ سے شادی کے اقتباس میں",
-      "severity": "major",
-      "source_quote": "“it neither found them nor made them equal.”",
-      "suggested_fix": "”اس نے نہ انہیں برابر پایا اور نہ انہیں برابر بنایا۔“",
-      "translation_quote": "”اس نے نہ انہیں پہلے سے خوش پایا اور نہ انہیں برابر بنایا۔“"
     },
     {
-      "location": "پاراگراف 12، لارڈ واروک کی شخصیت",
-      "severity": "major",
-      "source_quote": "“rough and loose in character”",
-      "suggested_fix": "”جس کا کردار درشت اور بدچلن تھا“",
-      "translation_quote": "”جس کا کردار سخت اور آزاد منش تھا“"
+      "model": "gpt-6.1-sol",
+      "stage": "review2",
+      "usage": {
+        "completion_tokens": 185,
+        "completion_tokens_details": {
+          "accepted_prediction_tokens": 0,
+          "audio_tokens": 0,
+          "reasoning_tokens": 73,
+          "rejected_prediction_tokens": 0
+        },
+        "prompt_tokens": 6679,
+        "prompt_tokens_details": {
+          "audio_tokens": 0,
+          "cache_write_tokens": 5576,
+          "cached_tokens": 1100
+        },
+        "total_tokens": 6864
+      }
     }
   ],
+  "failure": "Final review failed; a recovery continuation must pass admission",
+  "failure_kind": "quality_rejection",
+  "findings": [
+    {
+      "location": "translation.html، section.lyrics، نواں بند، پہلی سطر",
+      "severity": "major",
+      "source_quote": "Ten thousand thousand precious gifts",
+      "suggested_fix": "پہلی سطر کو یوں درست کریں: «دس کروڑ بیش قیمت نعمتیں»۔ موجودہ HTML ساخت برقرار رکھیں۔",
+      "translation_quote": "ایک کروڑ بیش قیمت نعمتیں"
+    }
+  ],
+  "finished_at": "2026-12-29T14:38:09+00:00",
   "id": "73a6681baa288358bb172afddbc19a02",
   "issue_id": "88b65b14-fda8-5b6b-bfa2-9830cabf064d",
   "language": "urd",
@@ -135,9 +149,11 @@
     }
   },
   "protected": false,
+  "quality_score": 94,
   "rejection_reason": "Audit the full candidate against the authoritative English and substantiate each finding",
   "review_attempts": 1,
   "review_model": "gpt-6.1-sol",
+  "review_model_actual": "gpt-6.1-sol",
   "source_snapshot": "state/sources/ffdffdf63fe0a733158b626487634eba307f12d7306d203177baa183769cdddb.json",
   "stage": "review2",
   "stage_budget": {
@@ -151,7 +167,7 @@
     "total_reserved_usd": 0.573126,
     "version": 1
   },
-  "status": "in_batch",
+  "status": "not_ready",
   "translation_attempts": 1,
   "translation_key": "409a1d827a2ddcbc2f07b2b19e42624b65874dcaec028ff3f8062dd7545b58a6",
   "translation_model_actual": "gpt-6.1-sol"

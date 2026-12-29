@@ -1,0 +1,14 @@
+{
+  "findings": [
+    {
+      "location": "html: eerste paragraaf onder “Die huisgemeentebeweging”",
+      "severity": "major",
+      "source_quote": "little cells of awakened pilgrims are meeting together to encourage, challenge, and worship",
+      "suggested_fix": "Vervang “om mekaar aan te moedig, uit te daag en te aanbid” met “om mekaar aan te moedig en uit te daag, en om God te aanbid”.",
+      "translation_quote": "klein groepies ontwaakte pelgrims bymekaar om mekaar aan te moedig, uit te daag en te aanbid"
+    }
+  ],
+  "outcome": "quality_rejection",
+  "reason": null,
+  "stage": "review2"
+}

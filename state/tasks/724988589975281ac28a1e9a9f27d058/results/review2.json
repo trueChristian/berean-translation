@@ -1,0 +1,38 @@
+{
+  "provenance": {
+    "model": "gpt-6.1-sol",
+    "request_id": "f92c4149-8239-465a-af28-d472ed4d8630",
+    "response_id": "chatcmpl-F0SOPx24l6R5OpOz7AQwKEAE7WrEa",
+    "usage": {
+      "completion_tokens": 261,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 131,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 4663,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 3560,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 4924
+    }
+  },
+  "received_at": "2026-12-29T14:38:09+00:00",
+  "result": {
+    "findings": [
+      {
+        "location": "translation.html، لوط کے انتخاب لڑنے والا پیراگراف",
+        "severity": "minor",
+        "source_quote": "a coveted position sitting in the city gate",
+        "suggested_fix": "شہر کے دروازے پر بیٹھنے کا ایک ایسا منصب جیت لیا جسے لوگ حاصل کرنے کے خواہش مند تھے۔",
+        "translation_quote": "شہر کے دروازے پر بیٹھنے کا ایک ایسا منصب جیت لیا جس کے حصول کے لوگ خواہش مند تھے۔"
+      }
+    ],
+    "findings_complete": true,
+    "passed": true,
+    "score": 98
+  }
+}

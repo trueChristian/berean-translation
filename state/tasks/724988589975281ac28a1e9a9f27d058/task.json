@@ -5,7 +5,6 @@
   "autonomous_recovery": true,
   "base_html_sha256": null,
   "base_metadata_sha256": null,
-  "batch": "b0cf1db89f0e47bfbf1348bbe0ed6958",
   "campaign": "auto-77be33ca9ed254b3dca277d714f0ef66aaf84061ff7e0a05c48792e051318cbb",
   "created_at": "2026-12-09T22:33:31+00:00",
   "events": [
@@ -28,53 +27,39 @@
         },
         "total_tokens": 7211
       }
+    },
+    {
+      "model": "gpt-6.1-sol",
+      "stage": "review2",
+      "usage": {
+        "completion_tokens": 261,
+        "completion_tokens_details": {
+          "accepted_prediction_tokens": 0,
+          "audio_tokens": 0,
+          "reasoning_tokens": 131,
+          "rejected_prediction_tokens": 0
+        },
+        "prompt_tokens": 4663,
+        "prompt_tokens_details": {
+          "audio_tokens": 0,
+          "cache_write_tokens": 3560,
+          "cached_tokens": 1100
+        },
+        "total_tokens": 4924
+      }
     }
   ],
   "failure_kind": "structured_response",
   "findings": [
     {
-      "location": "پیراگراف 6",
-      "severity": "major",
+      "location": "translation.html، لوط کے انتخاب لڑنے والا پیراگراف",
+      "severity": "minor",
       "source_quote": "a coveted position sitting in the city gate",
-      "suggested_fix": "شہر کے دروازے پر بیٹھنے کا ایک مطلوبہ عہدہ",
-      "translation_quote": "شہر کے دروازے پر بیٹھنے کا مطلوبہ منصب"
-    },
-    {
-      "location": "پیراگراف 11",
-      "severity": "major",
-      "source_quote": "He was spending a significant amount of time on his knees",
-      "suggested_fix": "وہ گھٹنوں کے بل بیٹھ کر خاصا وقت گزار رہا تھا",
-      "translation_quote": "وہ گھٹنوں پر جھک کر خاصا وقت ... گزار رہا تھا"
-    },
-    {
-      "location": "پیراگراف 12",
-      "severity": "major",
-      "source_quote": "with nothing but the clothes on his back and only part of his family",
-      "suggested_fix": "صرف اپنے بدن کے کپڑوں اور اپنے خاندان کے چند افراد کے ساتھ",
-      "translation_quote": "وہ صرف وہی کپڑے لے کر بچ نکلا جو اس کے تن پر تھے، اور اپنے خاندان کے بھی صرف کچھ افراد کے ساتھ"
-    },
-    {
-      "location": "پیراگراف 14",
-      "severity": "major",
-      "source_quote": "Let the sodomites have Sodom to themselves, or fight it out with the Mormons if they wish",
-      "suggested_fix": "سدومیوں کو سدوم اپنے پاس رکھنے دیں، یا اگر وہ چاہیں تو مورمنوں سے لڑتے رہیں",
-      "translation_quote": "ہم جنس پرستوں کو سدوم اپنے پاس رکھنے دیں، یا اگر چاہیں تو مورمنوں سے لڑتے رہیں"
-    },
-    {
-      "location": "پیراگراف 14",
-      "severity": "major",
-      "source_quote": "without us Christians sitting in the city gates making a nuisance of ourselves",
-      "suggested_fix": "اور ہم مسیحی شہر کے دروازوں پر بیٹھ کر خود کو ان کے لیے باعثِ زحمت نہ بنائیں",
-      "translation_quote": "ہم مسیحی شہر کے دروازوں پر بیٹھ کر خود کو ان کے لیے باعثِ زحمت نہ بنائیں"
-    },
-    {
-      "location": "پیراگراف 15",
-      "severity": "major",
-      "source_quote": "My kingdom is not of this world: if My kingdom were of this world, then would My servants fight....",
-      "suggested_fix": "’’میری بادشاہی اس دنیا کی نہیں؛ اگر میری بادشاہی اس دنیا کی ہوتی تو میرے خادم لڑتے....‘‘",
-      "translation_quote": "’’میری بادشاہی اس دنیا کی نہیں؛ اگر میری بادشاہی اس دنیا کی ہوتی تو میرے خادم لڑتے....‘‘"
+      "suggested_fix": "شہر کے دروازے پر بیٹھنے کا ایک ایسا منصب جیت لیا جسے لوگ حاصل کرنے کے خواہش مند تھے۔",
+      "translation_quote": "شہر کے دروازے پر بیٹھنے کا ایک ایسا منصب جیت لیا جس کے حصول کے لوگ خواہش مند تھے۔"
     }
   ],
+  "finished_at": "2026-12-29T14:38:09+00:00",
   "id": "724988589975281ac28a1e9a9f27d058",
   "issue_id": "80908504-b3e7-43ef-9dde-1ac6cf22a040",
   "language": "urd",
@@ -163,9 +148,11 @@
     }
   },
   "protected": false,
+  "quality_score": 98,
   "rejection_reason": "Audit the full candidate against the authoritative English and substantiate each finding",
   "review_attempts": 1,
   "review_model": "gpt-6.1-sol",
+  "review_model_actual": "gpt-6.1-sol",
   "source_snapshot": "state/sources/9218a400f5e5fc8ad7e4e5b9a50ee998da6aee20887075a47a3b98338ef59460.json",
   "stage": "review2",
   "stage_budget": {
@@ -179,7 +166,7 @@
     "total_reserved_usd": 0.563582,
     "version": 1
   },
-  "status": "in_batch",
+  "status": "complete",
   "translation_attempts": 1,
   "translation_key": "ece0fe536509454063962295d6248273ea1ae23ff90a12003b50f30eb0df9582",
   "translation_model_actual": "gpt-6.1-sol"

@@ -1,0 +1,38 @@
+{
+  "provenance": {
+    "model": "gpt-6.1-sol",
+    "request_id": "6b255f73-8e24-4add-b230-d7cedb014109",
+    "response_id": "chatcmpl-F0SSyc0sU4uLoQq49p2DS8YMv4eve",
+    "usage": {
+      "completion_tokens": 277,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 87,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 12586,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 11483,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 12863
+    }
+  },
+  "received_at": "2026-12-29T14:38:08+00:00",
+  "result": {
+    "findings": [
+      {
+        "location": "translation.html, aya inayoanza “Msalaba wa Yesu Kristo unasimama”",
+        "severity": "major",
+        "source_quote": "the way of Christ is not won by our own strength, but by laying our life down, even to the point of death",
+        "suggested_fix": "Badilisha “njia ya Kristo haishindiwi kwa nguvu zetu wenyewe, bali kwa kuutoa uhai wetu, hata kufikia kifo” kuwa “ushindi katika njia ya Kristo haupatikani kwa nguvu zetu wenyewe, bali kwa kuutoa uhai wetu, hata kufikia kifo”.",
+        "translation_quote": "njia ya Kristo haishindiwi kwa nguvu zetu wenyewe, bali kwa kuutoa uhai wetu, hata kufikia kifo"
+      }
+    ],
+    "findings_complete": true,
+    "passed": false,
+    "score": 94
+  }
+}

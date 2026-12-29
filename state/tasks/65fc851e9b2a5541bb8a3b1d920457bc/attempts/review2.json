@@ -1,0 +1,32 @@
+{
+  "received_at": "2026-12-29T14:38:09+00:00",
+  "response": {
+    "content": "{\"findings\":[{\"location\":\"html: eerste paragraaf onder “Die huisgemeentebeweging”\",\"severity\":\"major\",\"source_quote\":\"little cells of awakened pilgrims are meeting together to encourage, challenge, and worship\",\"suggested_fix\":\"Vervang “om mekaar aan te moedig, uit te daag en te aanbid” met “om mekaar aan te moedig en uit te daag, en om God te aanbid”.\",\"translation_quote\":\"klein groepies ontwaakte pelgrims bymekaar om mekaar aan te moedig, uit te daag en te aanbid\"}],\"findings_complete\":true,\"passed\":false,\"score\":96}",
+    "content_bytes": 536,
+    "content_evidence_truncated": false,
+    "content_sha256": "31da1999022dc485ad2f3c374ffe344fe5a6720902507c1b22ba6dd92993d2de",
+    "finish_reason": "stop",
+    "model": "gpt-6.1-sol",
+    "outcome": "structured_response",
+    "provider_failure": null,
+    "usage": {
+      "completion_tokens": 239,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 84,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 21650,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 20547,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 21889
+    }
+  },
+  "review_attempts": 1,
+  "stage": "review2",
+  "translation_attempts": 1
+}
