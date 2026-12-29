@@ -33,9 +33,32 @@
       "event": "automatic_requested",
       "previous_task": "0115637bde77420f9487024ce0898bf0",
       "task": "c28216aafa9315013477574f7e1b060d"
+    },
+    {
+      "at": "2026-12-29T13:36:13+00:00",
+      "event": "complete",
+      "reason": null,
+      "task": "c28216aafa9315013477574f7e1b060d"
     }
   ],
   "language": "swa",
   "latest_task": "c28216aafa9315013477574f7e1b060d",
-  "published": null
+  "published": {
+    "html_path": "content/swa/articles/bd0b23ac-be3e-45b5-8782-83679a911aba.html",
+    "html_sha256": "0d7347ae2997fd6a6249faa829f3c045c52e5c1d1c359c44a9e0348b99e11219",
+    "human_review": null,
+    "human_reviewed": false,
+    "issue_id": "80908504-b3e7-43ef-9dde-1ac6cf22a040",
+    "metadata_path": "content/swa/articles/bd0b23ac-be3e-45b5-8782-83679a911aba.json",
+    "metadata_sha256": "2cb876cd5cd864759050eba4b070308e6eac28695c515cbaf1c811a1f8bd67e9",
+    "model": "gpt-6-astra",
+    "notice_html": "<aside class=\"translation-notice\" data-translation-notice=\"ai\" lang=\"sw\" dir=\"ltr\" role=\"note\">\n  <p>Makala hii imetafsiriwa kwa akili bandia ya OpenAI (modeli: gpt-6-astra) na bado haijahakikiwa na binadamu. Maandishi asilia ya Kiingereza ndiyo toleo lenye mamlaka. Ikiwa kuna shaka kuhusu maana, tafadhali rejelea maandishi asilia ya Kiingereza. <a href=\"/en/articles/bd0b23ac-be3e-45b5-8782-83679a911aba/\" data-source-article-id=\"bd0b23ac-be3e-45b5-8782-83679a911aba\" hreflang=\"en\">Maandishi asilia ya Kiingereza</a></p>\n</aside>",
+    "published_at": "2026-12-29T13:36:13+00:00",
+    "quality_score": 99,
+    "review_model": "gpt-6-astra",
+    "source_revision": "ccefc5a5c3d79409cc78319f94b5490718d30670",
+    "source_snapshot": "state/sources/d422ead759352d452824af94b236e6b892c10f446cc6f87ea6d9fad7dbe061ef.json",
+    "task": "c28216aafa9315013477574f7e1b060d",
+    "translation_key": "266c1718f629b7bba0c9f8ee76c412da7a2c26adc712dab5210596488f2c46de"
+  }
 }

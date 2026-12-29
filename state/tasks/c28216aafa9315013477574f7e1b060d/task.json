@@ -5,7 +5,6 @@
   "autonomous_recovery": true,
   "base_html_sha256": null,
   "base_metadata_sha256": null,
-  "batch": "11670190a09842358c22bf30943d9dc2",
   "campaign": "auto-431e87dcae1ae83c84fd3059381263b823b1b8d25b187ae3504e93c90b31be1d",
   "created_at": "2026-12-29T05:41:05+00:00",
   "events": [
@@ -28,18 +27,31 @@
         },
         "total_tokens": 13384
       }
+    },
+    {
+      "model": "gpt-6-astra",
+      "stage": "review2",
+      "usage": {
+        "completion_tokens": 140,
+        "completion_tokens_details": {
+          "accepted_prediction_tokens": 0,
+          "audio_tokens": 0,
+          "reasoning_tokens": 108,
+          "rejected_prediction_tokens": 0
+        },
+        "prompt_tokens": 8832,
+        "prompt_tokens_details": {
+          "audio_tokens": 0,
+          "cache_write_tokens": 8829,
+          "cached_tokens": 0
+        },
+        "total_tokens": 8972
+      }
     }
   ],
   "failure_kind": "structured_response",
-  "findings": [
-    {
-      "location": "html, aya inayoanza “Mungu,” nikasema",
-      "severity": "major",
-      "source_quote": "you will stay in Windhoek and take the responsibility of the called out ones in Windhoek",
-      "suggested_fix": "Badili sehemu hiyo iwe: “mtakaa Windhoek na kuchukua jukumu la wale walioitwa kutoka miongoni mwa wengine huko Windhoek”. Hii ihifadhi maana ya watu walioitwa na walioko Windhoek, si watu walioagizwa kuondoka Windhoek.",
-      "translation_quote": "mtakaa Windhoek na kuchukua jukumu la wale walioitwa watoke huko Windhoek"
-    }
-  ],
+  "findings": [],
+  "finished_at": "2026-12-29T13:36:13+00:00",
   "id": "c28216aafa9315013477574f7e1b060d",
   "issue_id": "80908504-b3e7-43ef-9dde-1ac6cf22a040",
   "language": "swa",
@@ -128,9 +140,11 @@
     }
   },
   "protected": false,
+  "quality_score": 99,
   "rejection_reason": "Audit the full candidate against the authoritative English and substantiate each finding",
   "review_attempts": 1,
   "review_model": "gpt-6-astra",
+  "review_model_actual": "gpt-6-astra",
   "source_snapshot": "state/sources/d422ead759352d452824af94b236e6b892c10f446cc6f87ea6d9fad7dbe061ef.json",
   "stage": "review2",
   "stage_budget": {
@@ -144,7 +158,7 @@
     "total_reserved_usd": 2.928432,
     "version": 1
   },
-  "status": "in_batch",
+  "status": "complete",
   "translation_attempts": 1,
   "translation_key": "266c1718f629b7bba0c9f8ee76c412da7a2c26adc712dab5210596488f2c46de",
   "translation_model_actual": "gpt-6-astra"
