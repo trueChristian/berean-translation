@@ -1,0 +1,32 @@
+{
+  "received_at": "2026-12-29T22:11:55+00:00",
+  "response": {
+    "content": "{\"html\":\"<article data-article-id=\\\"7a66963a-8f7e-4083-bed3-227b354fae1b\\\">\\n  <figure>\\n    <img src=\\\"/images/articles/7a66963a-8f7e-4083-bed3-227b354fae1b-1.jpg\\\" alt=\\\"Un tramonto incorniciato dagli alberi, con una figura appena visibile sulla croce.\\\">\\n  </figure>\\n  <p class=\\\"poem\\\">Allora i Giudei gridarono: «Crocifiggano <strong>Dio</strong>.<br>\\n  Il sangue di <strong>Dio</strong> ricada su di noi e sui nostri figli».<br>\\n  Allora i soldati presero <strong>Dio</strong> e gli tolsero i vestiti.<br>\\n  Misero addosso a <strong>Dio</strong> una veste scarlatta per schernirlo.<br>\\n  Gli spinsero una corona di spine sulla testa.<br>\\n  E gli misero in mano destra una canna come scettro.<br>\\n  Si inginocchiarono davanti a <strong>Dio</strong> e lo schernirono.<br>\\n  Gli sputarono in faccia e lo colpirono sulla testa.<br>\\n  Poi condussero via <strong>Dio</strong> e lo crocifissero.<br>\\n  Molti di quelli che passavano insultavano <strong>Dio</strong>, scuotendo il capo.<br>\\n  E su tutta la terra calarono le tenebre.<br>\\n  Allora <strong>Dio</strong> gridò a gran voce: «<strong>È compiuto</strong>».</p>\\n</article>\\n\",\"section\":null,\"subtitle\":null,\"title\":\"Crocifissero Dio\"}",
+    "content_bytes": 1211,
+    "content_evidence_truncated": false,
+    "content_sha256": "a0f29fb35a1b927d497caf9b39632e94f45261851a0a69c5e26dd7502f749eaf",
+    "finish_reason": "stop",
+    "model": "gpt-6-luna",
+    "outcome": "structured_response",
+    "provider_failure": null,
+    "usage": {
+      "completion_tokens": 547,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 114,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 1190,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 1187,
+        "cached_tokens": 0
+      },
+      "total_tokens": 1737
+    }
+  },
+  "review_attempts": 0,
+  "stage": "translate",
+  "translation_attempts": 1
+}

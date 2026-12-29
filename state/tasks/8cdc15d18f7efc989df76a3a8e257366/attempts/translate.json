@@ -1,0 +1,32 @@
+{
+  "received_at": "2026-12-29T22:11:55+00:00",
+  "response": {
+    "content": "{\"html\":\"<article data-article-id=\\\"7a66963a-8f7e-4083-bed3-227b354fae1b\\\">\\n  <figure>\\n    <img src=\\\"/images/articles/7a66963a-8f7e-4083-bed3-227b354fae1b-1.jpg\\\" alt=\\\"Ένα ηλιοβασίλεμα πλαισιωμένο από δέντρα, με μια αχνή μορφή σταυρωμένου.\\\">\\n  </figure>\\n  <p class=\\\"poem\\\">Τότε οι Ιουδαίοι φώναξαν: «Ας σταυρωθεί ο <strong>Θεός</strong>.<br>\\n  Ας πέσει το αίμα του <strong>Θεού</strong> πάνω μας και πάνω στα παιδιά μας».<br>\\n  Τότε οι στρατιώτες πήραν τον <strong>Θεό</strong> και του έβγαλαν τα ρούχα.<br>\\n  Έβαλαν πάνω στον <strong>Θεό</strong> έναν κόκκινο μανδύα για να τον περιγελάσουν.<br>\\n  Έσπρωξαν ένα ακάνθινο στεφάνι στο κεφάλι του <strong>Θεού</strong>.<br>\\n  Και έβαλαν ένα καλάμι για σκήπτρο στο δεξί χέρι του <strong>Θεού</strong>.<br>\\n  Γονάτισαν μπροστά στον <strong>Θεό</strong> και τον περιγέλασαν.<br>\\n  Έφτυσαν στο πρόσωπο του <strong>Θεού</strong> και τον χτύπησαν στο κεφάλι.<br>\\n  Και τότε πήραν τον <strong>Θεό</strong> και τον σταύρωσαν.<br>\\n  Πολλοί περαστικοί χλεύαζαν τον <strong>Θεό</strong>, κουνώντας το κεφάλι τους.<br>\\n  Και σκοτάδι απλώθηκε σε όλη τη γη.<br>\\n  Τότε ο <strong>Θεός</strong> φώναξε με δυνατή φωνή: «<strong>Έχει τελειώσει</strong>».</p>\\n</article>\\n\",\"section\":null,\"subtitle\":null,\"title\":\"Σταύρωσαν τον Θεό\"}",
+    "content_bytes": 1870,
+    "content_evidence_truncated": false,
+    "content_sha256": "1ae7bb4eece7e21c5c9b18ea19c25797d49e3bfd7001d7a263ab0fd55159895e",
+    "finish_reason": "stop",
+    "model": "gpt-6-luna",
+    "outcome": "structured_response",
+    "provider_failure": null,
+    "usage": {
+      "completion_tokens": 737,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 192,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 1197,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 1194,
+        "cached_tokens": 0
+      },
+      "total_tokens": 1934
+    }
+  },
+  "review_attempts": 0,
+  "stage": "translate",
+  "translation_attempts": 1
+}

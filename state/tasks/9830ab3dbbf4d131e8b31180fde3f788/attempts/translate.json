@@ -1,0 +1,32 @@
+{
+  "received_at": "2026-12-29T22:11:58+00:00",
+  "response": {
+    "content": "{\"html\":\"<article data-article-id=\\\"7a66963a-8f7e-4083-bed3-227b354fae1b\\\">\\n  <figure>\\n    <img src=\\\"/images/articles/7a66963a-8f7e-4083-bed3-227b354fae1b-1.jpg\\\" alt=\\\"En solnedgang innrammet av trær, med en svak skikkelse på korset.\\\">\\n  </figure>\\n  <p class=\\\"poem\\\">Da ropte jødene: «La <strong>Gud</strong> bli korsfestet.<br>\\n  La <strong>Guds</strong> blod komme over oss og våre barn.»<br>\\n  Så tok soldatene <strong>Gud</strong> og rev klærne av ham.<br>\\n  De la en skarlagenrød spottekappe på <strong>Gud</strong>.<br>\\n  De presset en tornekrone ned på <strong>Guds</strong> hode.<br>\\n  Og la et siv i <strong>Guds</strong> høyre hånd som septer.<br>\\n  De bøyde kne for <strong>Gud</strong> og hånte ham.<br>\\n  De spyttet på <strong>Guds</strong> ansikt og slo ham i hodet.<br>\\n  Så førte de <strong>Gud</strong> bort og korsfestet ham.<br>\\n  Mange av dem som gikk forbi, hånte <strong>Gud</strong> og ristet på hodet.<br>\\n  Og det ble mørkt over hele landet.<br>\\n  Da ropte <strong>Gud</strong> med høy røst: «<strong>Det er fullbrakt</strong>».</p>\\n</article>\\n\",\"section\":null,\"subtitle\":null,\"title\":\"De korsfestet Gud\"}",
+    "content_bytes": 1176,
+    "content_evidence_truncated": false,
+    "content_sha256": "9cf67aad3fe65a74dd6aaaf456301c16c11675a52dcc4e47dba5f0124208c3c8",
+    "finish_reason": "stop",
+    "model": "gpt-6-luna",
+    "outcome": "structured_response",
+    "provider_failure": null,
+    "usage": {
+      "completion_tokens": 427,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 0,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 1202,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 1199,
+        "cached_tokens": 0
+      },
+      "total_tokens": 1629
+    }
+  },
+  "review_attempts": 0,
+  "stage": "translate",
+  "translation_attempts": 1
+}

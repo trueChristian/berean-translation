@@ -1,0 +1,30 @@
+{
+  "provenance": {
+    "model": "gpt-6-luna",
+    "request_id": "e907f487-037c-45b0-91e5-d19f2ca9250c",
+    "response_id": "chatcmpl-F0ZWJc4Gb3ohGi8VfLJLUwDZ6dHKw",
+    "usage": {
+      "completion_tokens": 609,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 215,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 1155,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 1152,
+        "cached_tokens": 0
+      },
+      "total_tokens": 1764
+    }
+  },
+  "received_at": "2026-12-29T22:11:57+00:00",
+  "result": {
+    "html": "<article data-article-id=\"cba5e203-d81e-40a3-a3be-690c4de11399\">\n  <figure><img src=\"/images/articles/cba5e203-d81e-40a3-a3be-690c4de11399-1.jpg\" alt=\"Schneebedeckte Bergklippen über den dunklen Wipfeln immergrüner Bäume.\"></figure>\n  <p class=\"poem\"><strong>Ich stehe, Herr;<br>Ein Nebel blendet meinen Blick.<br>Steile, schroffe Felsen vorn, links, rechts,<br>Tief, düster, riesengroß in dieser Nacht.<br>Wo ist der Weg?</strong></p>\n  <p class=\"poem\"><strong>Ich stehe, Herr;<br>Der schwarze Fels schließt mich nach hinten ein.<br>Über mir heult der Wind<br>Und kühlt und bedrückt Herz und Sinn.<br>Ich habe Angst!</strong></p>\n  <p class=\"poem\"><strong>Er antwortete mir, und auf seinem Gesicht<br>Lag ein unaussprechlicher Ausdruck der Gnade,<br>Vollkommener, verständnisvoller Liebe,<br>Die all mein Murren verstummen ließ.</strong></p>\n  <p class=\"poem\"><strong>Ich stehe, Herr;<br>Seit du gesprochen hast, Herr, sehe ich:<br>Du hast mich umschlossen – diese Felsen, das bist du!<br>Und weil deine Liebe mich umfängt,<br>Stehe ich da und singe.</strong></p>\n</article>\n",
+    "section": null,
+    "subtitle": null,
+    "title": "Ich stehe"
+  }
+}

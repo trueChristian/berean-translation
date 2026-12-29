@@ -1,0 +1,32 @@
+{
+  "received_at": "2026-12-29T22:11:57+00:00",
+  "response": {
+    "content": "{\"html\":\"<article data-article-id=\\\"90180fb7-c941-483c-a4e1-8d45335b1131\\\">\\n  <blockquote>\\n    <p><em>For om døden hersket ved den enes overtredelse på grunn av én, skal de som tar imot en overflod av nåde og rettferdighetens gave, så mye mer herske i livet ved den ene, Jesus Kristus.</em><br>\\n    Romerne 5:17</p>\\n  </blockquote>\\n\\n  <div class=\\\"lyrics\\\">\\n    <p>Seirer du, min bror,<br>\\n    over all denne syndens verden?<br>\\n    I hver prøvelsens storm,<br>\\n    hersker Jesus i deg?</p>\\n\\n    <p><em>Refreng</em><br>\\n    Jeg hersker, salig hersker,<br>\\n    høyt over stridens verden;<br>\\n    i min velsignede, kjærlige frelser<br>\\n    hersker jeg i dette livet.</p>\\n\\n    <p>Én hyller vi som udødelig konge,<br>\\n    han beseiret jord og helvete;<br>\\n    og da han skjenket oss sin herlighet,<br>\\n    ble også vi salvede konger.</p>\\n\\n    <p>Skal vi da ydmykes av synd?<br>\\n    Må vi gi etter for noen fiende?<br>\\n    Nei, ved himmelens gave hersker vi<br>\\n    over alt her nede i verden.</p>\\n\\n    <p>Å, hvilken nåde og opphøyelse,<br>\\n    at jeg i Jesus skulle bli<br>\\n    løftet fra synd til kongelig ære,<br>\\n    ja, herske, Herre, med deg.</p>\\n\\n    <p>Hele livet er salig solskinn,<br>\\n    jorden ligger under våre føtter;<br>\\n    himmelen øser sine rikeste velsignelser<br>\\n    rundt vår fullkomne kjærlighetstrone.</p>\\n\\n    <p>Da skal vi synge og rope ut fortellingen<br>\\n    om det underfulle, guddommelige blodet;<br>\\n    full frelse, herlighet, herlighet!<br>\\n    Jeg hersker hele tiden.</p>\\n  </div>\\n</article>\\n\",\"section\":null,\"subtitle\":null,\"title\":\"Å herske i dette livet\"}",
+    "content_bytes": 1654,
+    "content_evidence_truncated": false,
+    "content_sha256": "626964b31fd94cb912206bcf3f2fc118744df37789d3c0ad2507528346a98cbb",
+    "finish_reason": "stop",
+    "model": "gpt-6-luna",
+    "outcome": "structured_response",
+    "provider_failure": null,
+    "usage": {
+      "completion_tokens": 572,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 0,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 1340,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 1337,
+        "cached_tokens": 0
+      },
+      "total_tokens": 1912
+    }
+  },
+  "review_attempts": 0,
+  "stage": "translate",
+  "translation_attempts": 1
+}

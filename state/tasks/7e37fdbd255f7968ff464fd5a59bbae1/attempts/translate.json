@@ -1,0 +1,32 @@
+{
+  "received_at": "2026-12-29T22:11:50+00:00",
+  "response": {
+    "content": "{\"html\":\"<article data-article-id=\\\"7a66963a-8f7e-4083-bed3-227b354fae1b\\\">\\n  <figure>\\n    <img src=\\\"/images/articles/7a66963a-8f7e-4083-bed3-227b354fae1b-1.jpg\\\" alt=\\\"En solnedgång inramad av träd, med en svag silhuett av en korsfäst person.\\\">\\n  </figure>\\n  <p class=\\\"poem\\\">Då ropade judarna: ”Låt <strong>Gud</strong> korsfästas.<br>\\n  Låt <strong>Guds</strong> blod komma över oss och våra barn.”<br>\\n  Då tog soldaterna <strong>Gud</strong> och slet av honom kläderna.<br>\\n  De klädde <strong>Gud</strong> i en scharlakansröd hånfull mantel.<br>\\n  De tryckte ner en törnekrona på <strong>Guds</strong> huvud.<br>\\n  Och satte en käpp som spira i <strong>Guds</strong> högra hand.<br>\\n  De föll på knä inför <strong>Gud</strong> och hånade honom.<br>\\n  De spottade <strong>Gud</strong> i ansiktet och slog honom i huvudet.<br>\\n  Och sedan förde de bort <strong>Gud</strong> och korsfäste honom.<br>\\n  Många av dem som gick förbi hånade <strong>Gud</strong> och skakade på huvudet.<br>\\n  Och det blev mörkt över hela landet.<br>\\n  Då ropade <strong>Gud</strong> med hög röst: ”<strong>Det är fullbordat</strong>.”</p>\\n</article>\\n\",\"section\":null,\"subtitle\":null,\"title\":\"De korsfäste Gud\"}",
+    "content_bytes": 1256,
+    "content_evidence_truncated": false,
+    "content_sha256": "517a5d52a73c6d180a9f6ca8b181dd26c1fbfe8bf947b1313e569b5c62c414e3",
+    "finish_reason": "stop",
+    "model": "gpt-6-luna",
+    "outcome": "structured_response",
+    "provider_failure": null,
+    "usage": {
+      "completion_tokens": 446,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 0,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 1191,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 1188,
+        "cached_tokens": 0
+      },
+      "total_tokens": 1637
+    }
+  },
+  "review_attempts": 0,
+  "stage": "translate",
+  "translation_attempts": 1
+}
