@@ -5,7 +5,6 @@
   "autonomous_recovery": true,
   "base_html_sha256": "cd014f5bd987821317c42b975c37a416b87fcb463fee87a794ea7f26cca4af9a",
   "base_metadata_sha256": "7e34ef140ea15011b4229038263e2ec811cc698a0147346be477a406696479a6",
-  "batch": "38210a3923174b7bb560d8c69016f9fd",
   "campaign": "auto-77be33ca9ed254b3dca277d714f0ef66aaf84061ff7e0a05c48792e051318cbb",
   "created_at": "2026-12-09T22:33:31+00:00",
   "events": [
@@ -28,18 +27,31 @@
         },
         "total_tokens": 19750
       }
+    },
+    {
+      "model": "gpt-6.1-sol",
+      "stage": "review2",
+      "usage": {
+        "completion_tokens": 79,
+        "completion_tokens_details": {
+          "accepted_prediction_tokens": 0,
+          "audio_tokens": 0,
+          "reasoning_tokens": 47,
+          "rejected_prediction_tokens": 0
+        },
+        "prompt_tokens": 13096,
+        "prompt_tokens_details": {
+          "audio_tokens": 0,
+          "cache_write_tokens": 11993,
+          "cached_tokens": 1100
+        },
+        "total_tokens": 13175
+      }
     }
   ],
   "failure_kind": "structured_response",
-  "findings": [
-    {
-      "location": "Judul, catatan pembuka, dan paragraf pengantar",
-      "severity": "major",
-      "source_quote": "“A Christ-centered Courtship is a series of messages on godly courtship” and “A Christ-Centered Courtship Series”; “Today’s topic is about waiting on God’s timing and plan for marriage.”",
-      "suggested_fix": "Ganti “Perjodohan yang Berpusat pada Kristus” dengan “Masa Perkenalan Menuju Pernikahan yang Berpusat pada Kristus” pada catatan pembuka dan judul. Gunakan “masa perkenalan” untuk “courtship” pada bagian terkait, misalnya: “Dalam edisi terakhir, kita membahas Jebakan Iblis bagi pria dan wanita. Topik hari ini adalah menantikan waktu dan rencana Allah bagi pernikahan.”",
-      "translation_quote": "“Perjodohan yang Berpusat pada Kristus adalah serangkaian pesan tentang perjodohan yang saleh”; “Seri Perjodohan yang Berpusat pada Kristus”; “menantikan waktu dan rencana Allah bagi pernikahan.”"
-    }
-  ],
+  "findings": [],
+  "finished_at": "2026-12-29T05:43:08+00:00",
   "id": "221d85bbfc69769d806ff89c69c7ee09",
   "issue_id": "81196f7a-e1f3-5653-ba8e-1ca6a2824470",
   "language": "ind",
@@ -128,9 +140,11 @@
     }
   },
   "protected": false,
+  "quality_score": 98,
   "rejection_reason": "Audit the full candidate against the authoritative English and substantiate each finding",
   "review_attempts": 1,
   "review_model": "gpt-6.1-sol",
+  "review_model_actual": "gpt-6.1-sol",
   "source_snapshot": "state/sources/6d8ebb1fc28905890c456493d0be2452d8dbd53cf000298b982d45f9fe0ed10a.json",
   "stage": "review2",
   "stage_budget": {
@@ -144,7 +158,7 @@
     "total_reserved_usd": 0.979523,
     "version": 1
   },
-  "status": "in_batch",
+  "status": "complete",
   "translation_attempts": 1,
   "translation_key": "f3231b8d7f73f04ebeee0754e5499e7fea923d4fccd0f66e174ecd721bab068a",
   "translation_model_actual": "gpt-6.1-sol"
