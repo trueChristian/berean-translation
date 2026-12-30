@@ -5,7 +5,6 @@
   "autonomous_recovery": false,
   "base_html_sha256": null,
   "base_metadata_sha256": null,
-  "batch": "8c6bf5c7edeb4a9ea33746324f5b5d2e",
   "campaign": "auto-7b6003d0ed86329482c50ebb2647951fb6a770eaa0f8e522466c5afc2e0a1b2e",
   "created_at": "2026-12-04T12:24:35+00:00",
   "events": [
@@ -28,10 +27,45 @@
         },
         "total_tokens": 9933
       }
+    },
+    {
+      "model": "gpt-6-luna",
+      "stage": "review1",
+      "usage": {
+        "completion_tokens": 418,
+        "completion_tokens_details": {
+          "accepted_prediction_tokens": 0,
+          "audio_tokens": 0,
+          "reasoning_tokens": 0,
+          "rejected_prediction_tokens": 0
+        },
+        "prompt_tokens": 10287,
+        "prompt_tokens_details": {
+          "audio_tokens": 0,
+          "cache_write_tokens": 9184,
+          "cached_tokens": 1100
+        },
+        "total_tokens": 10705
+      }
     }
   ],
   "failure_kind": "structured_response",
-  "findings": [],
+  "findings": [
+    {
+      "location": "HTML, paragraph beginning «Η Έιμι προοριζόταν…» (bullet 1)",
+      "severity": "major",
+      "source_quote": "«Amy was destined to fulfill a calling to minister to the poor in India.»",
+      "suggested_fix": "Replace «Η Έιμι προοριζόταν να εκπληρώσει την κλήση της να διακονήσει τους φτωχούς στην Ινδία» with «Η Έιμι προοριζόταν να ανταποκριθεί σε μια κλήση να διακονήσει τους φτωχούς στην Ινδία».",
+      "translation_quote": "«Η Έιμι προοριζόταν να εκπληρώσει την κλήση της να διακονήσει τους φτωχούς στην Ινδία.»"
+    },
+    {
+      "location": "HTML, paragraph beginning «Ποιο ήταν το αποτέλεσμα…»",
+      "severity": "major",
+      "source_quote": "«It was truly a tree planted by the rivers of water, that brought forth its fruit in its season. Its leaves did not wither either, and whatsoever it did prospered. (Psalm 1)»",
+      "suggested_fix": "Use the conventional Greek rendering of Psalm 1: «Ήταν αληθινά δέντρο φυτεμένο δίπλα σε ρυάκια νερών, που έδινε τον καρπό του στην εποχή του. Τα φύλλα του δεν μαραίνονταν, και καθετί που έκανε ευοδωνόταν. (Ψαλμός 1)»",
+      "translation_quote": "«Ήταν αληθινά δέντρο φυτεμένο δίπλα σε ποτάμια νερών, που έδινε τον καρπό του στην εποχή του. Τα φύλλα του δεν μαραίνονταν, και ό,τι έκανε ευοδωνόταν. (Ψαλμός 1)»"
+    }
+  ],
   "id": "d0f7a5b6221e2441853c70fa1396c8fa",
   "issue_id": "5a267233-b126-4092-a82b-2cd2ed4884af",
   "language": "ell",
@@ -120,11 +154,13 @@
     }
   },
   "protected": false,
+  "quality_score": 92,
   "rejection_reason": "Audit the full candidate against the authoritative English and substantiate each finding",
   "review_attempts": 1,
   "review_model": "gpt-6-luna",
+  "review_model_actual": "gpt-6-luna",
   "source_snapshot": "state/sources/4ef2893db57fce729b32cdf027505d043129fc747c8cd33bb6b8434fd899a3d6.json",
-  "stage": "review1",
+  "stage": "correct",
   "stage_budget": {
     "initial_stage": "translate",
     "max_candidate_bytes": 120000,
@@ -138,7 +174,7 @@
     "total_reserved_usd": 0.090004,
     "version": 1
   },
-  "status": "in_batch",
+  "status": "queued",
   "translation_attempts": 1,
   "translation_key": "6f3bcc1cfeed301f756d83da49eb73b0e242aaebb8ebcae6e84879a63c442724",
   "translation_model_actual": "gpt-6-luna"

@@ -1,0 +1,45 @@
+{
+  "provenance": {
+    "model": "gpt-6-luna",
+    "request_id": "3609de7d-4b6b-4f72-b34a-ea7c81d9b637",
+    "response_id": "chatcmpl-F0otNruiWDBCaTK6y5aLi9TNz6A6J",
+    "usage": {
+      "completion_tokens": 1063,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 917,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 8735,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 7632,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 9798
+    }
+  },
+  "received_at": "2026-12-30T14:35:29+00:00",
+  "result": {
+    "findings": [
+      {
+        "location": "Paragraph 3",
+        "severity": "minor",
+        "source_quote": "As we, in posterity know",
+        "suggested_fix": "Soos ons later weet",
+        "translation_quote": "Soos ons nageslag weet"
+      },
+      {
+        "location": "Paragraph 23",
+        "severity": "minor",
+        "source_quote": "a distant, awful part of the Godhead",
+        "suggested_fix": "’n afsydige, vreesaanjaende deel van die Godheid",
+        "translation_quote": "’n afsydige, ontsagwekkende deel van die Godheid"
+      }
+    ],
+    "findings_complete": true,
+    "passed": true,
+    "score": 98
+  }
+}

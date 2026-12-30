@@ -1,0 +1,32 @@
+{
+  "received_at": "2026-12-30T14:35:36+00:00",
+  "response": {
+    "content": "{\"findings\":[{\"location\":\"Poem, line beginning “Swings for the children”\",\"severity\":\"minor\",\"source_quote\":\"“Swings for the children, a glider for me”\",\"suggested_fix\":\"«Детям — качели, мне — садовая скамья-качалка»\",\"translation_quote\":\"«Детям — качели, мне — кресло-качалка»\"},{\"location\":\"Poem, line beginning “I give You my family”\",\"severity\":\"minor\",\"source_quote\":\"“I give You my family, whatever the call”\",\"suggested_fix\":\"«Тебе отдаю свою семью, каким бы ни был Твой призыв»\",\"translation_quote\":\"«Тебе отдаю свою семью — чего бы это ни стоило»\"}],\"findings_complete\":true,\"passed\":true,\"score\":96}",
+    "content_bytes": 779,
+    "content_evidence_truncated": false,
+    "content_sha256": "1325cab0bbc2bf8d7f5ecc1f0a3556a42d985ebe88874b5acb11e6de259996ed",
+    "finish_reason": "stop",
+    "model": "gpt-6-luna",
+    "outcome": "structured_response",
+    "provider_failure": null,
+    "usage": {
+      "completion_tokens": 905,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 705,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 2812,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 1709,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 3717
+    }
+  },
+  "review_attempts": 1,
+  "stage": "review1",
+  "translation_attempts": 1
+}

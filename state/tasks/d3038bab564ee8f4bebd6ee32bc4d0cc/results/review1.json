@@ -1,0 +1,38 @@
+{
+  "provenance": {
+    "model": "gpt-6-luna",
+    "request_id": "e894353a-50ac-4b17-84f8-ef8e6be9165b",
+    "response_id": "chatcmpl-F0otO4sInjUD5C6PxyweNrEZc71Lx",
+    "usage": {
+      "completion_tokens": 873,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 761,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 5811,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 4708,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 6684
+    }
+  },
+  "received_at": "2026-12-30T14:35:27+00:00",
+  "result": {
+    "findings": [
+      {
+        "location": "Citation de Smith sur la puissance, dernière phrase",
+        "severity": "major",
+        "source_quote": "“By this we stand or fall.”",
+        "suggested_fix": "Remplacer par : « C’est là-dessus que nous tenons ou que nous tombons. »",
+        "translation_quote": "« C’est à cela que nous devons notre succès ou notre échec. »"
+      }
+    ],
+    "findings_complete": true,
+    "passed": false,
+    "score": 93
+  }
+}

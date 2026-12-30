@@ -1,0 +1,14 @@
+{
+  "findings": [
+    {
+      "location": "Citation de Smith sur la puissance, dernière phrase",
+      "severity": "major",
+      "source_quote": "“By this we stand or fall.”",
+      "suggested_fix": "Remplacer par : « C’est là-dessus que nous tenons ou que nous tombons. »",
+      "translation_quote": "« C’est à cela que nous devons notre succès ou notre échec. »"
+    }
+  ],
+  "outcome": "quality_rejection",
+  "reason": null,
+  "stage": "review1"
+}

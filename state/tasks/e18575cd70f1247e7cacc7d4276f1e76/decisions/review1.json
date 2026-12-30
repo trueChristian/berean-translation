@@ -1,0 +1,21 @@
+{
+  "findings": [
+    {
+      "location": "Paragraaf over de geboorte van Julia’s vierde kind",
+      "severity": "major",
+      "source_quote": "“our stateside midwife helped deliver a healthy baby boy”",
+      "suggested_fix": "Vervang “onze verloskundige thuis” door “onze verloskundige in de Verenigde Staten”, zodat duidelijk blijft dat het om de in de VS gevestigde verloskundige gaat.",
+      "translation_quote": "“waar onze verloskundige thuis hielp bij de geboorte van een gezonde zoon”"
+    },
+    {
+      "location": "Paragraaf over de gelijkenis van de schat in de akker",
+      "severity": "minor",
+      "source_quote": "“he then will go away feeling rejected”",
+      "suggested_fix": "Vervang “teleurgesteld weggaan” door “zich afgewezen voelen en weggaan”.",
+      "translation_quote": "“zal hij vervolgens teleurgesteld weggaan”"
+    }
+  ],
+  "outcome": "quality_rejection",
+  "reason": null,
+  "stage": "review1"
+}

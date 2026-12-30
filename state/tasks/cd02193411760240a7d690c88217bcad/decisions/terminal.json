@@ -1,0 +1,14 @@
+{
+  "findings": [
+    {
+      "location": "第1段",
+      "severity": "minor",
+      "source_quote": "Jerry had four brothers and six sisters.",
+      "suggested_fix": "杰里有四个兄弟和六个姐妹。",
+      "translation_quote": "杰里有四个哥哥和六个姐姐。"
+    }
+  ],
+  "outcome": "complete",
+  "reason": null,
+  "stage": "terminal"
+}

@@ -1,0 +1,38 @@
+{
+  "provenance": {
+    "model": "gpt-6-luna",
+    "request_id": "69fa1a9a-ae88-43ac-bf20-0a4b3366b63d",
+    "response_id": "chatcmpl-F0otOqjjz47Ifye09iHSGAcu0xcTK",
+    "usage": {
+      "completion_tokens": 692,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 597,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 3383,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 2280,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 4075
+    }
+  },
+  "received_at": "2026-12-30T14:35:33+00:00",
+  "result": {
+    "findings": [
+      {
+        "location": "HTML, párrafo 8",
+        "severity": "minor",
+        "source_quote": "He wants to bring us to the end of ourselves.",
+        "suggested_fix": "Quiere llevarnos a renunciar a nosotros mismos.",
+        "translation_quote": "Quiere llevarnos al fin de nosotros mismos."
+      }
+    ],
+    "findings_complete": true,
+    "passed": true,
+    "score": 98
+  }
+}

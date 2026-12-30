@@ -5,7 +5,6 @@
   "autonomous_recovery": false,
   "base_html_sha256": null,
   "base_metadata_sha256": null,
-  "batch": "8c6bf5c7edeb4a9ea33746324f5b5d2e",
   "campaign": "auto-7b6003d0ed86329482c50ebb2647951fb6a770eaa0f8e522466c5afc2e0a1b2e",
   "created_at": "2026-12-04T12:24:35+00:00",
   "events": [
@@ -28,10 +27,39 @@
         },
         "total_tokens": 7701
       }
+    },
+    {
+      "model": "gpt-6-luna",
+      "stage": "review1",
+      "usage": {
+        "completion_tokens": 739,
+        "completion_tokens_details": {
+          "accepted_prediction_tokens": 0,
+          "audio_tokens": 0,
+          "reasoning_tokens": 612,
+          "rejected_prediction_tokens": 0
+        },
+        "prompt_tokens": 8028,
+        "prompt_tokens_details": {
+          "audio_tokens": 0,
+          "cache_write_tokens": 6925,
+          "cached_tokens": 1100
+        },
+        "total_tokens": 8767
+      }
     }
   ],
   "failure_kind": "structured_response",
-  "findings": [],
+  "findings": [
+    {
+      "location": "Parágrafo final, primeira frase",
+      "severity": "minor",
+      "source_quote": "What was the result of these fresh streams of revival that flowed through the home where Amy lived?",
+      "suggested_fix": "Qual foi o resultado dessas novas correntes de avivamento que fluíram pelo lar onde Amy vivia?",
+      "translation_quote": "Qual foi o resultado desses novos cursos de avivamento que fluíram pelo lar onde Amy vivia?"
+    }
+  ],
+  "finished_at": "2026-12-30T14:35:27+00:00",
   "id": "d307ded3f0c1a1b0883660d546cb27f3",
   "issue_id": "5a267233-b126-4092-a82b-2cd2ed4884af",
   "language": "por",
@@ -120,9 +148,11 @@
     }
   },
   "protected": false,
+  "quality_score": 98,
   "rejection_reason": "Audit the full candidate against the authoritative English and substantiate each finding",
   "review_attempts": 1,
   "review_model": "gpt-6-luna",
+  "review_model_actual": "gpt-6-luna",
   "source_snapshot": "state/sources/4ef2893db57fce729b32cdf027505d043129fc747c8cd33bb6b8434fd899a3d6.json",
   "stage": "review1",
   "stage_budget": {
@@ -138,7 +168,7 @@
     "total_reserved_usd": 0.090014,
     "version": 1
   },
-  "status": "in_batch",
+  "status": "complete",
   "translation_attempts": 1,
   "translation_key": "6f3bcc1cfeed301f756d83da49eb73b0e242aaebb8ebcae6e84879a63c442724",
   "translation_model_actual": "gpt-6-luna"

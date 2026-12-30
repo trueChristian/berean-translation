@@ -1,0 +1,38 @@
+{
+  "provenance": {
+    "model": "gpt-6-luna",
+    "request_id": "6948f155-68f5-49cc-aa3e-2ef2f8d3bbd3",
+    "response_id": "chatcmpl-F0otNB317ZPw0TSvoOtOVHzoVhzTI",
+    "usage": {
+      "completion_tokens": 1013,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 849,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 10693,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 9590,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 11706
+    }
+  },
+  "received_at": "2026-12-30T14:35:17+00:00",
+  "result": {
+    "findings": [
+      {
+        "location": "الفقرة التي تبدأ بـ«يفضل كثيرون اعتباره مجرد جريمة صغيرة بحق الجسد»",
+        "severity": "major",
+        "source_quote": "“…men shall be … lovers of pleasures more than lovers of God –2 Timothy 3:2-4.”",
+        "suggested_fix": "استبدل «محبين للذات أكثر من محبتهم لله» بـ«محبين للملذات أكثر من محبتهم لله» في الاقتباس.",
+        "translation_quote": "«…يكون الناس … محبين للذات أكثر من محبتهم لله» – تيموثاوس الثانية 3:2-4."
+      }
+    ],
+    "findings_complete": true,
+    "passed": false,
+    "score": 94
+  }
+}

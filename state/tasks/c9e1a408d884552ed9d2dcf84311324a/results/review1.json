@@ -1,0 +1,52 @@
+{
+  "provenance": {
+    "model": "gpt-6-luna",
+    "request_id": "0b0686e3-9d3b-4be8-a373-d8924489f8eb",
+    "response_id": "chatcmpl-F0otN3nsZ5Vb7rZazt71N7W2UN01x",
+    "usage": {
+      "completion_tokens": 1129,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 826,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 5187,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 4084,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 6316
+    }
+  },
+  "received_at": "2026-12-30T14:35:18+00:00",
+  "result": {
+    "findings": [
+      {
+        "location": "Paragraph 3, sentence beginning “I know we need revival”",
+        "severity": "major",
+        "source_quote": "“I know we need revival, and that many are praying for it.”",
+        "suggested_fix": "“मैं जानता हूँ कि हमें आत्मिक जागृति की आवश्यकता है और बहुत-से लोग इसके लिए प्रार्थना कर रहे हैं।”",
+        "translation_quote": "“मैं जानता हूँ कि हमें पुनरुत्थान की आवश्यकता है और बहुत-से लोग इसके लिए प्रार्थना कर रहे हैं।”"
+      },
+      {
+        "location": "List item 6",
+        "severity": "minor",
+        "source_quote": "“They are weary of the worldly mixture they find among professing Christians.”",
+        "suggested_fix": "“वे मसीही होने का दावा करने वालों के बीच सांसारिकता और मसीही विश्वास के मिले-जुले रूप से थक चुके हैं।”",
+        "translation_quote": "“वे उन लोगों के बीच पाए जाने वाले संसारिक मेल-जोल से थक चुके हैं जो मसीही होने का दावा करते हैं।”"
+      },
+      {
+        "location": "List item 10",
+        "severity": "minor",
+        "source_quote": "“the pure flow of the Holy Spirit”",
+        "suggested_fix": "“पवित्र आत्मा के शुद्ध प्रवाह”",
+        "translation_quote": "“उस पवित्र पवित्र आत्मा के प्रवाह”"
+      }
+    ],
+    "findings_complete": true,
+    "passed": false,
+    "score": 92
+  }
+}

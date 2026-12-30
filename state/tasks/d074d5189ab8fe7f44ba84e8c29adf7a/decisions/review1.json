@@ -1,0 +1,14 @@
+{
+  "findings": [
+    {
+      "location": "Heading “Slippery Rock Retreat”; paragraphs beginning “In the midst of this all” and “I remember very clearly when Kim agreed”; paragraph beginning “When I returned home Saturday evening”",
+      "severity": "major",
+      "source_quote": "“Slippery Rock Retreat”; “a small retreat for men”; “the Slippery Rock men’s retreat”",
+      "suggested_fix": "Replace «κατασκήνωση» in these references with «πνευματική σύναξη» or another Greek term for a retreat, preserving the distinction from a camp.",
+      "translation_quote": "«Η κατασκήνωση στο Σλίπερι Ροκ»; «μια μικρή κατασκήνωση για άνδρες»; «στην κατασκήνωση ανδρών στο Σλίπερι Ροκ»"
+    }
+  ],
+  "outcome": "quality_rejection",
+  "reason": null,
+  "stage": "review1"
+}

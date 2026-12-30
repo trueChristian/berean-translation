@@ -1,0 +1,14 @@
+{
+  "findings": [
+    {
+      "location": "HTML paragraph 5",
+      "severity": "minor",
+      "source_quote": "The Spirit of God is beginning to visit these hungry souls with light, and life, and salvation.",
+      "suggested_fix": "Replace «خدا کا روح» with «خدا کی روح» to agree with the feminine Urdu noun «روح».",
+      "translation_quote": "خدا کا روح ان بھوکی جانوں پر نور، زندگی اور نجات کے ساتھ جلوہ گر ہونا شروع ہو رہا ہے۔"
+    }
+  ],
+  "outcome": "complete",
+  "reason": null,
+  "stage": "terminal"
+}

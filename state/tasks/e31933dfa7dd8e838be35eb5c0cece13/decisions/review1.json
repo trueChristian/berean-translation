@@ -1,0 +1,14 @@
+{
+  "findings": [
+    {
+      "location": "HTML, opening paragraph",
+      "severity": "minor",
+      "source_quote": "“you will find it a pleasure to read”",
+      "suggested_fix": "Replace «du vil finne den en glede å lese» with «du vil synes det er en glede å lese».",
+      "translation_quote": "«du vil finne den en glede å lese»"
+    }
+  ],
+  "outcome": "quality_pass",
+  "reason": null,
+  "stage": "review1"
+}

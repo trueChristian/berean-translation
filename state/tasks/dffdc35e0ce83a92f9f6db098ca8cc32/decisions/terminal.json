@@ -1,0 +1,14 @@
+{
+  "findings": [
+    {
+      "location": "HTML paragraph 2, opening letter",
+      "severity": "minor",
+      "source_quote": "Dozens of times as we are sitting together, and I am teaching from some portion of Scripture, it dawns on me, “This is a sermon.”",
+      "suggested_fix": "Add the specific frequency, for example: «عشرات المرات، ونحن جالسون معًا وأعلّم من جزء من الكتاب المقدس، يخطر لي: «هذه عظة»»",
+      "translation_quote": "فكثيرًا ما يخطر لي، ونحن جالسون معًا وأعلّم من جزء من الكتاب المقدس: «هذه عظة»."
+    }
+  ],
+  "outcome": "complete",
+  "reason": null,
+  "stage": "terminal"
+}

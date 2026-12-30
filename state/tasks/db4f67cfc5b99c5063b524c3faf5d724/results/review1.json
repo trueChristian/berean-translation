@@ -1,0 +1,45 @@
+{
+  "provenance": {
+    "model": "gpt-6-luna",
+    "request_id": "e8c504bf-310b-412d-9a20-e2c515203879",
+    "response_id": "chatcmpl-F0otObzF276s9z7DhIoVrYDuB21PE",
+    "usage": {
+      "completion_tokens": 905,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 705,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 2812,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 1709,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 3717
+    }
+  },
+  "received_at": "2026-12-30T14:35:36+00:00",
+  "result": {
+    "findings": [
+      {
+        "location": "Poem, line beginning “Swings for the children”",
+        "severity": "minor",
+        "source_quote": "“Swings for the children, a glider for me”",
+        "suggested_fix": "«Детям — качели, мне — садовая скамья-качалка»",
+        "translation_quote": "«Детям — качели, мне — кресло-качалка»"
+      },
+      {
+        "location": "Poem, line beginning “I give You my family”",
+        "severity": "minor",
+        "source_quote": "“I give You my family, whatever the call”",
+        "suggested_fix": "«Тебе отдаю свою семью, каким бы ни был Твой призыв»",
+        "translation_quote": "«Тебе отдаю свою семью — чего бы это ни стоило»"
+      }
+    ],
+    "findings_complete": true,
+    "passed": true,
+    "score": 96
+  }
+}

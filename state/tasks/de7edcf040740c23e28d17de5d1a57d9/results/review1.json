@@ -1,0 +1,38 @@
+{
+  "provenance": {
+    "model": "gpt-6-luna",
+    "request_id": "2be61cfd-82b9-400e-9c7d-af4d66c1e781",
+    "response_id": "chatcmpl-F0otOMlBiz3mDkcsL933ATppPHzOw",
+    "usage": {
+      "completion_tokens": 557,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 435,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 3820,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 2717,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 4377
+    }
+  },
+  "received_at": "2026-12-30T14:35:38+00:00",
+  "result": {
+    "findings": [
+      {
+        "location": "Article, paragraph 2",
+        "severity": "minor",
+        "source_quote": "“made me feel pretty sheepish when comparing myself to them”",
+        "suggested_fix": "Replace “kleinmoedig laat voel” with “skaam laat voel” to convey the embarrassed self-consciousness of “sheepish” in this comparison.",
+        "translation_quote": "“het my nogal kleinmoedig laat voel wanneer ek myself met hulle vergelyk het”"
+      }
+    ],
+    "findings_complete": true,
+    "passed": true,
+    "score": 98
+  }
+}

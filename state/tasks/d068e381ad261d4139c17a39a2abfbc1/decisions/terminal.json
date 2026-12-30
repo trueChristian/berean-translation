@@ -1,0 +1,28 @@
+{
+  "findings": [
+    {
+      "location": "Article, paragraph beginning ״שהיתי עם נסיך התפילה״",
+      "severity": "minor",
+      "source_quote": "one of the largest families on earth",
+      "suggested_fix": "Replace ״בת למשפחה הגדולה בעולם״ with ״בת לאחת המשפחות הגדולות בעולם״, preserving the source’s plural comparison.",
+      "translation_quote": "בת למשפחה הגדולה בעולם"
+    },
+    {
+      "location": "Article, first-person account of the donation during the sermon",
+      "severity": "minor",
+      "source_quote": "handed it to me when the service was over",
+      "suggested_fix": "Replace ״בתום התפילה״ with ״בתום ההתכנסות״ or another wording for the church service, rather than specifying that a prayer ended.",
+      "translation_quote": "והגיש לי אותה בתום התפילה"
+    },
+    {
+      "location": "Title",
+      "severity": "minor",
+      "source_quote": "A Personal Interview with George Mueller",
+      "suggested_fix": "Use ״ריאיון אישי עם ג'ורג' מילר״ to retain the meaning of “interview.”",
+      "translation_quote": "מפגש אישי עם ג'ורג' מילר"
+    }
+  ],
+  "outcome": "complete",
+  "reason": null,
+  "stage": "terminal"
+}

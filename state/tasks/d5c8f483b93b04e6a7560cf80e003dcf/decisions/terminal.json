@@ -1,0 +1,14 @@
+{
+  "findings": [
+    {
+      "location": "正文诗歌，第4行",
+      "severity": "minor",
+      "source_quote": "They put upon God a scarlet robe of mockery.",
+      "suggested_fix": "他们给<strong>上帝</strong>披上一件猩红色的袍子，以此嘲弄祂。",
+      "translation_quote": "他们给<strong>上帝</strong>披上一件猩红色的戏弄袍。"
+    }
+  ],
+  "outcome": "complete",
+  "reason": null,
+  "stage": "terminal"
+}

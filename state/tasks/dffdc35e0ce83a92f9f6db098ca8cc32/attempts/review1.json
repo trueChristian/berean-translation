@@ -1,0 +1,32 @@
+{
+  "received_at": "2026-12-30T14:35:39+00:00",
+  "response": {
+    "content": "{\"findings\":[{\"location\":\"HTML paragraph 2, opening letter\",\"severity\":\"minor\",\"source_quote\":\"Dozens of times as we are sitting together, and I am teaching from some portion of Scripture, it dawns on me, “This is a sermon.”\",\"suggested_fix\":\"Add the specific frequency, for example: «عشرات المرات، ونحن جالسون معًا وأعلّم من جزء من الكتاب المقدس، يخطر لي: «هذه عظة»»\",\"translation_quote\":\"فكثيرًا ما يخطر لي، ونحن جالسون معًا وأعلّم من جزء من الكتاب المقدس: «هذه عظة».\"}],\"findings_complete\":true,\"passed\":true,\"score\":98}",
+    "content_bytes": 658,
+    "content_evidence_truncated": false,
+    "content_sha256": "b2d6a30ae1457f24b2dd3f4c434f430c7f2fa38cd711242032c5ecf3d61187ee",
+    "finish_reason": "stop",
+    "model": "gpt-6-luna",
+    "outcome": "structured_response",
+    "provider_failure": null,
+    "usage": {
+      "completion_tokens": 750,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 581,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 4441,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 3338,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 5191
+    }
+  },
+  "review_attempts": 1,
+  "stage": "review1",
+  "translation_attempts": 1
+}

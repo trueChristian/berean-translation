@@ -5,7 +5,6 @@
   "autonomous_recovery": false,
   "base_html_sha256": null,
   "base_metadata_sha256": null,
-  "batch": "8c6bf5c7edeb4a9ea33746324f5b5d2e",
   "campaign": "auto-7b6003d0ed86329482c50ebb2647951fb6a770eaa0f8e522466c5afc2e0a1b2e",
   "created_at": "2026-12-04T12:24:35+00:00",
   "events": [
@@ -28,10 +27,46 @@
         },
         "total_tokens": 3041
       }
+    },
+    {
+      "model": "gpt-6-luna",
+      "stage": "review1",
+      "usage": {
+        "completion_tokens": 587,
+        "completion_tokens_details": {
+          "accepted_prediction_tokens": 0,
+          "audio_tokens": 0,
+          "reasoning_tokens": 450,
+          "rejected_prediction_tokens": 0
+        },
+        "prompt_tokens": 3395,
+        "prompt_tokens_details": {
+          "audio_tokens": 0,
+          "cache_write_tokens": 2292,
+          "cached_tokens": 1100
+        },
+        "total_tokens": 3982
+      }
     }
   ],
   "failure_kind": "structured_response",
-  "findings": [],
+  "findings": [
+    {
+      "location": "Poem, fourth line",
+      "severity": "minor",
+      "source_quote": "Funeral marches to the grave.",
+      "suggested_fix": "Begrafnismarse na die graf toe.",
+      "translation_quote": "Begrafnismarsje na die graf toe."
+    },
+    {
+      "location": "Paragraph beginning “Op 9 Oktober”",
+      "severity": "minor",
+      "source_quote": "kidnapping Israelis for hostages",
+      "suggested_fix": "Israeli’s as gyselaars ontvoer",
+      "translation_quote": "Israeli’s as gyselaars ontvoer"
+    }
+  ],
+  "finished_at": "2026-12-30T14:35:24+00:00",
   "id": "cff917038275e54c76ff6c32833cd01e",
   "issue_id": "5b37aca8-4c81-5079-80f9-33af1c139beb",
   "language": "afr",
@@ -120,9 +155,11 @@
     }
   },
   "protected": false,
+  "quality_score": 97,
   "rejection_reason": "Audit the full candidate against the authoritative English and substantiate each finding",
   "review_attempts": 1,
   "review_model": "gpt-6-luna",
+  "review_model_actual": "gpt-6-luna",
   "source_snapshot": "state/sources/0d1963fbc8a815aaff3e688591d98cfca2c32e91bbe101bcdd43dcaf574006a0.json",
   "stage": "review1",
   "stage_budget": {
@@ -138,7 +175,7 @@
     "total_reserved_usd": 0.086859,
     "version": 1
   },
-  "status": "in_batch",
+  "status": "complete",
   "translation_attempts": 1,
   "translation_key": "07f58393d3846e7265632eb4c2a0fa8dfc60a8ff3afe853347bd95ef8039c115",
   "translation_model_actual": "gpt-6-luna"

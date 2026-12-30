@@ -1,0 +1,14 @@
+{
+  "findings": [
+    {
+      "location": "Article paragraph citing Isaiah 50:4",
+      "severity": "major",
+      "source_quote": "“The Lord GOD hath given me the tongue of the learned”",
+      "suggested_fix": "Replace “en lärjunges tunga” with “en lärds tunga” to convey “the tongue of the learned.”",
+      "translation_quote": "”Herren GUD har gett mig en lärjunges tunga”"
+    }
+  ],
+  "outcome": "quality_rejection",
+  "reason": null,
+  "stage": "review1"
+}

@@ -1,0 +1,32 @@
+{
+  "received_at": "2026-12-30T14:35:19+00:00",
+  "response": {
+    "content": "{\"findings\":[{\"location\":\"Dikten, raden som börjar ”Vitt staket”\",\"severity\":\"minor\",\"source_quote\":\"“White picket fence, flowers and all.”\",\"suggested_fix\":\"”Vitt spjälstaket, blommor och allt.”\",\"translation_quote\":\"”Vitt staket, blommor och allt.”\"},{\"location\":\"Dikten, raden som börjar ”Gungor åt barnen”\",\"severity\":\"minor\",\"source_quote\":\"“Swings for the children, a glider for me,”\",\"suggested_fix\":\"”Gungor åt barnen, en gungsoffa åt mig,”\",\"translation_quote\":\"”Gungor åt barnen, en gungstol åt mig,”\"}],\"findings_complete\":true,\"passed\":true,\"score\":97}",
+    "content_bytes": 604,
+    "content_evidence_truncated": false,
+    "content_sha256": "d706a9e723459ffb38cfa72454cd14dad01eb7043af41fa6e17b21d862f53e27",
+    "finish_reason": "stop",
+    "model": "gpt-6-luna",
+    "outcome": "structured_response",
+    "provider_failure": null,
+    "usage": {
+      "completion_tokens": 766,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 579,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 2832,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 1729,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 3598
+    }
+  },
+  "review_attempts": 1,
+  "stage": "review1",
+  "translation_attempts": 1
+}

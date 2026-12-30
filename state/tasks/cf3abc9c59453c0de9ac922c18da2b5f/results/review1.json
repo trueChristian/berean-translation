@@ -1,0 +1,38 @@
+{
+  "provenance": {
+    "model": "gpt-6-luna",
+    "request_id": "cda229bf-c179-4dd4-8aa3-f9e84cc3701f",
+    "response_id": "chatcmpl-F0otQyC6YLNADzz6DdoIWeX91PXJc",
+    "usage": {
+      "completion_tokens": 647,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 503,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 5079,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 3976,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 5726
+    }
+  },
+  "received_at": "2026-12-30T14:35:23+00:00",
+  "result": {
+    "findings": [
+      {
+        "location": "Figure caption",
+        "severity": "minor",
+        "source_quote": "In clinical blind tests, reflexology has never proven to be effective.",
+        "suggested_fix": "Hierdie refleksologiekaart is ’n voorbeeld van die talle soorte heksery of ouvrou-stories wat bestaan om God se volk te mislei. In kliniese blinde toetse is refleksologie nog nooit as doeltreffend bewys nie.",
+        "translation_quote": "In kliniese dubbelblinde toetse is refleksologie nog nooit bewys as doeltreffend nie."
+      }
+    ],
+    "findings_complete": true,
+    "passed": true,
+    "score": 99
+  }
+}

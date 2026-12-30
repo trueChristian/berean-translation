@@ -1,0 +1,38 @@
+{
+  "provenance": {
+    "model": "gpt-6-luna",
+    "request_id": "1c0069a6-3cc3-447b-88e3-943c20ec173f",
+    "response_id": "chatcmpl-F0otOAV8HXJiQkuJJ2pRHOnXGG3g2",
+    "usage": {
+      "completion_tokens": 578,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 469,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 3586,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 2483,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 4164
+    }
+  },
+  "received_at": "2026-12-30T14:35:31+00:00",
+  "result": {
+    "findings": [
+      {
+        "location": "মূল লেখার লূক ২১:২৮-এর উদ্ধৃতি",
+        "severity": "minor",
+        "source_quote": "“look up, and lift up your heads”",
+        "suggested_fix": "“ওপরের দিকে তাকাও এবং মাথা উঁচু করো”",
+        "translation_quote": "“ওপরের দিকে তাকাও এবং মাথা তুলে দাঁড়াও”"
+      }
+    ],
+    "findings_complete": true,
+    "passed": true,
+    "score": 99
+  }
+}

@@ -1,0 +1,45 @@
+{
+  "provenance": {
+    "model": "gpt-6-luna",
+    "request_id": "e9059b30-3bf4-4a5e-ac23-37340d76fcc3",
+    "response_id": "chatcmpl-F0otTh1p9KSeZNncuZ5ltcxO9Tyf2",
+    "usage": {
+      "completion_tokens": 701,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 512,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 3862,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 2759,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 4563
+    }
+  },
+  "received_at": "2026-12-30T14:35:20+00:00",
+  "result": {
+    "findings": [
+      {
+        "location": "Абзац 8: атрибуция Джона У. Гарднера",
+        "severity": "major",
+        "source_quote": "“a founding chair of Common Cause”",
+        "suggested_fix": "Заменить на «председателем-основателем организации Common Cause»",
+        "translation_quote": "«одному из основателей организации Common Cause»"
+      },
+      {
+        "location": "Абзац 8: цитата о жалости к себе",
+        "severity": "minor",
+        "source_quote": "“the most destructive of the nonpharmaceutical narcotics”",
+        "suggested_fix": "Заменить «непредписываемых наркотических средств» на «нефармацевтических наркотиков»",
+        "translation_quote": "«самое разрушительное из непредписываемых наркотических средств»"
+      }
+    ],
+    "findings_complete": true,
+    "passed": false,
+    "score": 93
+  }
+}

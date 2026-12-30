@@ -1,0 +1,38 @@
+{
+  "provenance": {
+    "model": "gpt-6-luna",
+    "request_id": "61340d99-3d1e-41f3-93e6-010cbd4e7816",
+    "response_id": "chatcmpl-F0otNZuO4JX54NKSSfmST40gGH7ZD",
+    "usage": {
+      "completion_tokens": 556,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 470,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 4155,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 3052,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 4711
+    }
+  },
+  "received_at": "2026-12-30T14:35:21+00:00",
+  "result": {
+    "findings": [
+      {
+        "location": "第1段",
+        "severity": "minor",
+        "source_quote": "Jerry had four brothers and six sisters.",
+        "suggested_fix": "杰里有四个兄弟和六个姐妹。",
+        "translation_quote": "杰里有四个哥哥和六个姐姐。"
+      }
+    ],
+    "findings_complete": true,
+    "passed": true,
+    "score": 98
+  }
+}

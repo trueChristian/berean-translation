@@ -1,0 +1,38 @@
+{
+  "provenance": {
+    "model": "gpt-6-luna",
+    "request_id": "1c6c9e9e-f220-4a8d-9e70-2f1e8bc78c86",
+    "response_id": "chatcmpl-F0otOvBGrn3bFThcyBCJFIJqI8lvs",
+    "usage": {
+      "completion_tokens": 744,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 618,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 5482,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 4379,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 6226
+    }
+  },
+  "received_at": "2026-12-30T14:35:39+00:00",
+  "result": {
+    "findings": [
+      {
+        "location": "Paragraph 5",
+        "severity": "major",
+        "source_quote": "while sin rages on every hand unrebuked",
+        "suggested_fix": "Replace «الخطأ» with «الخطيئة» or «الخطية» so the sentence reads «بينما تستشري الخطيئة من كل جانب بلا توبيخ».",
+        "translation_quote": "بينما يستشري الخطأ من كل جانب بلا توبيخ"
+      }
+    ],
+    "findings_complete": true,
+    "passed": false,
+    "score": 93
+  }
+}

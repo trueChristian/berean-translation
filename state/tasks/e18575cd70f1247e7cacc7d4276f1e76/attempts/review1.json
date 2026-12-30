@@ -1,0 +1,32 @@
+{
+  "received_at": "2026-12-30T14:35:40+00:00",
+  "response": {
+    "content": "{\"findings\":[{\"location\":\"Paragraaf over de geboorte van Julia’s vierde kind\",\"severity\":\"major\",\"source_quote\":\"“our stateside midwife helped deliver a healthy baby boy”\",\"suggested_fix\":\"Vervang “onze verloskundige thuis” door “onze verloskundige in de Verenigde Staten”, zodat duidelijk blijft dat het om de in de VS gevestigde verloskundige gaat.\",\"translation_quote\":\"“waar onze verloskundige thuis hielp bij de geboorte van een gezonde zoon”\"},{\"location\":\"Paragraaf over de gelijkenis van de schat in de akker\",\"severity\":\"minor\",\"source_quote\":\"“he then will go away feeling rejected”\",\"suggested_fix\":\"Vervang “teleurgesteld weggaan” door “zich afgewezen voelen en weggaan”.\",\"translation_quote\":\"“zal hij vervolgens teleurgesteld weggaan”\"}],\"findings_complete\":true,\"passed\":false,\"score\":93}",
+    "content_bytes": 837,
+    "content_evidence_truncated": false,
+    "content_sha256": "2926a07da84ff36a8ab47347dd492092912773d0188fe77cf4a760201c9ae59f",
+    "finish_reason": "stop",
+    "model": "gpt-6-luna",
+    "outcome": "structured_response",
+    "provider_failure": null,
+    "usage": {
+      "completion_tokens": 852,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 637,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 6775,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 5672,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 7627
+    }
+  },
+  "review_attempts": 1,
+  "stage": "review1",
+  "translation_attempts": 1
+}

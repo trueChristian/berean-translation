@@ -1,0 +1,38 @@
+{
+  "provenance": {
+    "model": "gpt-6-luna",
+    "request_id": "80d0ccde-9419-4bef-982f-d13533284d57",
+    "response_id": "chatcmpl-F0otNjz4KYXz3a3SB4uJ80ua2mVpo",
+    "usage": {
+      "completion_tokens": 856,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 720,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 5911,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 4808,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 6767
+    }
+  },
+  "received_at": "2026-12-30T14:35:20+00:00",
+  "result": {
+    "findings": [
+      {
+        "location": "Paragraph 4",
+        "severity": "minor",
+        "source_quote": "“the vain display and seeking and receiving honor to the flesh”",
+        "suggested_fix": "Replace “گوشت کو خالی شان و شوکت دکھانا” with “جسمانیت کی بے فائدہ نمائش” to convey “flesh” as sinful human nature, not meat.",
+        "translation_quote": "“گوشت کو خالی شان و شوکت دکھانا، عزت چاہنا اور پانا”"
+      }
+    ],
+    "findings_complete": true,
+    "passed": true,
+    "score": 98
+  }
+}

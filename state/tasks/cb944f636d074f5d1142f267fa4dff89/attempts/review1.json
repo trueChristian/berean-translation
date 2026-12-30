@@ -1,0 +1,32 @@
+{
+  "received_at": "2026-12-30T14:35:20+00:00",
+  "response": {
+    "content": "{\"findings\":[{\"location\":\"शीर्षक\",\"severity\":\"minor\",\"source_quote\":\"Sitting on Your Very Own Pity Potty\",\"suggested_fix\":\"शीर्षक को “अपने ही तरस खाने के कमोड पर बैठना” के बजाय अधिक स्वाभाविक रूप से “अपने ही आत्म-दया के कमोड पर बैठना” करें।\",\"translation_quote\":\"अपने ही तरस खाने के कमोड पर बैठना\"}],\"findings_complete\":true,\"passed\":true,\"score\":98}",
+    "content_bytes": 600,
+    "content_evidence_truncated": false,
+    "content_sha256": "2f010984382b6139aca3bdb9e361970ece11210d7cddd394149a18bd2216260d",
+    "finish_reason": "stop",
+    "model": "gpt-6-luna",
+    "outcome": "structured_response",
+    "provider_failure": null,
+    "usage": {
+      "completion_tokens": 112,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 0,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 4054,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 2951,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 4166
+    }
+  },
+  "review_attempts": 1,
+  "stage": "review1",
+  "translation_attempts": 1
+}

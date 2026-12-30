@@ -1,0 +1,21 @@
+{
+  "findings": [
+    {
+      "location": "Dikten, raden som börjar ”Vitt staket”",
+      "severity": "minor",
+      "source_quote": "“White picket fence, flowers and all.”",
+      "suggested_fix": "”Vitt spjälstaket, blommor och allt.”",
+      "translation_quote": "”Vitt staket, blommor och allt.”"
+    },
+    {
+      "location": "Dikten, raden som börjar ”Gungor åt barnen”",
+      "severity": "minor",
+      "source_quote": "“Swings for the children, a glider for me,”",
+      "suggested_fix": "”Gungor åt barnen, en gungsoffa åt mig,”",
+      "translation_quote": "”Gungor åt barnen, en gungstol åt mig,”"
+    }
+  ],
+  "outcome": "complete",
+  "reason": null,
+  "stage": "terminal"
+}

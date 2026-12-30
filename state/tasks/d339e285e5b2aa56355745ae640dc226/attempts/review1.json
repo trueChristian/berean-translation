@@ -1,0 +1,32 @@
+{
+  "received_at": "2026-12-30T14:35:28+00:00",
+  "response": {
+    "content": "{\"findings\":[{\"location\":\"Lyrics, stanza beginning “All this life is blissful sunshine”\",\"severity\":\"minor\",\"source_quote\":\"All this life is blissful sunshine,\",\"suggested_fix\":\"Toda esta vida es un resplandor de dicha,\",\"translation_quote\":\"Toda esta vida es un sol dichoso,\"}],\"findings_complete\":true,\"passed\":true,\"score\":98}",
+    "content_bytes": 333,
+    "content_evidence_truncated": false,
+    "content_sha256": "58ba5b9f6a7cd3f4496eeca4377fed46b7469f5466097a08e2c61b3a54195e85",
+    "finish_reason": "stop",
+    "model": "gpt-6-luna",
+    "outcome": "structured_response",
+    "provider_failure": null,
+    "usage": {
+      "completion_tokens": 600,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 506,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 2232,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 1129,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 2832
+    }
+  },
+  "review_attempts": 1,
+  "stage": "review1",
+  "translation_attempts": 1
+}

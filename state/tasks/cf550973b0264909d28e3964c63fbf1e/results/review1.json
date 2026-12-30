@@ -1,0 +1,52 @@
+{
+  "provenance": {
+    "model": "gpt-6-luna",
+    "request_id": "1fe79461-c675-4800-ad16-19e5edab8404",
+    "response_id": "chatcmpl-F0otNfTKk6g0fqripexUa6rqOEdcr",
+    "usage": {
+      "completion_tokens": 332,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 0,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 10155,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 9052,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 10487
+    }
+  },
+  "received_at": "2026-12-30T14:35:23+00:00",
+  "result": {
+    "findings": [
+      {
+        "location": "HTML, Absatz nach Ester 6,1",
+        "severity": "major",
+        "source_quote": "King Ahaseurus was not able to sleep in Esther 6:1.",
+        "suggested_fix": "König Ahasveros konnte in Ester 6,1 nicht schlafen.",
+        "translation_quote": "König Ahasveros konnte in Ester 6,1 nicht schlafen."
+      },
+      {
+        "location": "HTML, Absatz „Eine letzte wichtige Anmerkung“",
+        "severity": "major",
+        "source_quote": "The solution for these folks is simply to rebalance their schedules so that they can get adequate sleep.",
+        "suggested_fix": "Es ist wohl offensichtlich, aber für diese Menschen besteht die Lösung einfach darin, ihren Tagesablauf neu auszubalancieren, damit sie genug Schlaf bekommen.",
+        "translation_quote": "Es ist wohl offensichtlich, aber für diese Menschen besteht die Lösung einfach darin, ihren Tagesablauf neu auszubalancieren, damit sie genug Schlaf bekommen."
+      },
+      {
+        "location": "HTML, Abschnitt „Gute Schlafhygiene praktizieren“, Absatz über den Tagesplan",
+        "severity": "major",
+        "source_quote": "if you wake up at 6:00 am on weekdays and then sleep in till 9:00 am on the weekends",
+        "suggested_fix": "Wenn man jedoch unter der Woche um 6:00 Uhr morgens aufsteht, am Wochenende bis 9:00 Uhr schläft ...",
+        "translation_quote": "Wenn man jedoch unter der Woche um 6:00 Uhr morgens aufsteht, am Wochenende bis 9:00 Uhr schläft ..."
+      }
+    ],
+    "findings_complete": true,
+    "passed": false,
+    "score": 91
+  }
+}

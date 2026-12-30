@@ -1,0 +1,45 @@
+{
+  "provenance": {
+    "model": "gpt-6-luna",
+    "request_id": "b1fc0072-9c01-497e-97b6-65cce341e758",
+    "response_id": "chatcmpl-F0otP6dBaNkhQeCRZcejDsHkn5xwR",
+    "usage": {
+      "completion_tokens": 819,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 658,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 3503,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 2400,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 4322
+    }
+  },
+  "received_at": "2026-12-30T14:35:21+00:00",
+  "result": {
+    "findings": [
+      {
+        "location": "Paragraph 2",
+        "severity": "major",
+        "source_quote": "The Spirit-filled man is possessed by the One who has all wisdom and power.",
+        "suggested_fix": "האדם המלא ברוח נשלט בידי מי שיש בו כל החוכמה והעוצמה.",
+        "translation_quote": "האדם המלא ברוח שייך למי שיש בו כל החוכמה והעוצמה."
+      },
+      {
+        "location": "Title",
+        "severity": "minor",
+        "source_quote": "Reacting or Responding",
+        "suggested_fix": "להגיב או להשיב",
+        "translation_quote": "להגיב מתוך דחף או להשיב"
+      }
+    ],
+    "findings_complete": true,
+    "passed": false,
+    "score": 94
+  }
+}

@@ -1,0 +1,32 @@
+{
+  "received_at": "2026-12-30T14:35:30+00:00",
+  "response": {
+    "content": "{\"findings\":[{\"location\":\"5번째 문단\",\"severity\":\"minor\",\"source_quote\":\"a great and unprecedented a withdrawal of the glory and presence and working of the Holy Spirit\",\"suggested_fix\":\"“성령의 영광과 임재와 역사가 전례 없이 크게 물러났다는 사실”로 수정해 ‘withdrawal’의 의미를 더 분명히 하십시오.\",\"translation_quote\":\"성령의 영광과 임재와 역사가 전례 없이 크게 거두어진 일이 있었고\"}],\"findings_complete\":true,\"passed\":true,\"score\":98}",
+    "content_bytes": 518,
+    "content_evidence_truncated": false,
+    "content_sha256": "ff7ab9abc6b70bb43066cb06828331af2563ea7ed0d21155eaafdd473c43ef31",
+    "finish_reason": "stop",
+    "model": "gpt-6-luna",
+    "outcome": "structured_response",
+    "provider_failure": null,
+    "usage": {
+      "completion_tokens": 949,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 810,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 5903,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 4800,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 6852
+    }
+  },
+  "review_attempts": 1,
+  "stage": "review1",
+  "translation_attempts": 1
+}

@@ -5,7 +5,6 @@
   "autonomous_recovery": false,
   "base_html_sha256": null,
   "base_metadata_sha256": null,
-  "batch": "8c6bf5c7edeb4a9ea33746324f5b5d2e",
   "campaign": "auto-7b6003d0ed86329482c50ebb2647951fb6a770eaa0f8e522466c5afc2e0a1b2e",
   "created_at": "2026-12-04T12:24:35+00:00",
   "events": [
@@ -28,10 +27,46 @@
         },
         "total_tokens": 3867
       }
+    },
+    {
+      "model": "gpt-6-luna",
+      "stage": "review1",
+      "usage": {
+        "completion_tokens": 756,
+        "completion_tokens_details": {
+          "accepted_prediction_tokens": 0,
+          "audio_tokens": 0,
+          "reasoning_tokens": 512,
+          "rejected_prediction_tokens": 0
+        },
+        "prompt_tokens": 4166,
+        "prompt_tokens_details": {
+          "audio_tokens": 0,
+          "cache_write_tokens": 3063,
+          "cached_tokens": 1100
+        },
+        "total_tokens": 4922
+      }
     }
   ],
   "failure_kind": "structured_response",
-  "findings": [],
+  "findings": [
+    {
+      "location": "Первый абзац, цитата Притчей 25:11",
+      "severity": "minor",
+      "source_quote": "“apples of gold in pictures of silver”",
+      "suggested_fix": "Заменить «в серебряных прозрачных сосудах» на формулировку, передающую образ серебряного обрамления или изображения, например: «Слово, сказанное кстати, — что золотые яблоки в серебряном обрамлении».",
+      "translation_quote": "«что золотые яблоки в серебряных прозрачных сосудах»"
+    },
+    {
+      "location": "Абзац о Теле Христовом",
+      "severity": "minor",
+      "source_quote": "“their orderly homes”",
+      "suggested_fix": "Заменить «благочестивый порядок в доме» на «порядок в их домах» или «их устроенные дома», чтобы не добавлять отсутствующий в источнике оттенок благочестия.",
+      "translation_quote": "«благочестивый порядок в доме»"
+    }
+  ],
+  "finished_at": "2026-12-30T14:35:28+00:00",
   "id": "d3310b66017a30ae5a158b8be59a783c",
   "issue_id": "5a267233-b126-4092-a82b-2cd2ed4884af",
   "language": "rus",
@@ -120,9 +155,11 @@
     }
   },
   "protected": false,
+  "quality_score": 97,
   "rejection_reason": "Audit the full candidate against the authoritative English and substantiate each finding",
   "review_attempts": 1,
   "review_model": "gpt-6-luna",
+  "review_model_actual": "gpt-6-luna",
   "source_snapshot": "state/sources/b973a5c981f4e557f14c743972314438bbd6134f442a4cc8aafa8c56abb681a3.json",
   "stage": "review1",
   "stage_budget": {
@@ -138,7 +175,7 @@
     "total_reserved_usd": 0.08743,
     "version": 1
   },
-  "status": "in_batch",
+  "status": "complete",
   "translation_attempts": 1,
   "translation_key": "b27d720ebaf8138bce799f9773ea199f0fcfecb3344a54cc354a57d4508fdeec",
   "translation_model_actual": "gpt-6-luna"

@@ -1,0 +1,32 @@
+{
+  "received_at": "2026-12-30T14:35:18+00:00",
+  "response": {
+    "content": "{\"findings\":[{\"location\":\"Article paragraph 8, attribution to John W. Gardner\",\"severity\":\"major\",\"source_quote\":\"“a founding chair of Common Cause”\",\"suggested_fix\":\"«en av de første styrelederne i Common Cause»\",\"translation_quote\":\"«en av grunnleggerne av Common Cause»\"},{\"location\":\"Article paragraph 8, Gardner quotation\",\"severity\":\"minor\",\"source_quote\":\"“every form of pleasant thumb-twiddling”\",\"suggested_fix\":\"«alle former for behagelig tidsfordriv»\",\"translation_quote\":\"«enhver form for behagelig tommelfingertrilling»\"}],\"findings_complete\":true,\"passed\":false,\"score\":93}",
+    "content_bytes": 604,
+    "content_evidence_truncated": false,
+    "content_sha256": "d3ddc60263eb10f70a1df0fe8241af6a51895cacd396d00f5a4563d2603e49ab",
+    "finish_reason": "stop",
+    "model": "gpt-6-luna",
+    "outcome": "structured_response",
+    "provider_failure": null,
+    "usage": {
+      "completion_tokens": 944,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 778,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 3887,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 2784,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 4831
+    }
+  },
+  "review_attempts": 1,
+  "stage": "review1",
+  "translation_attempts": 1
+}

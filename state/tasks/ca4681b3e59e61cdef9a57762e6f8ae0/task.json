@@ -5,7 +5,6 @@
   "autonomous_recovery": false,
   "base_html_sha256": null,
   "base_metadata_sha256": null,
-  "batch": "8c6bf5c7edeb4a9ea33746324f5b5d2e",
   "campaign": "auto-7b6003d0ed86329482c50ebb2647951fb6a770eaa0f8e522466c5afc2e0a1b2e",
   "created_at": "2026-12-04T12:24:36+00:00",
   "events": [
@@ -28,10 +27,45 @@
         },
         "total_tokens": 7319
       }
+    },
+    {
+      "model": "gpt-6-luna",
+      "stage": "review1",
+      "usage": {
+        "completion_tokens": 969,
+        "completion_tokens_details": {
+          "accepted_prediction_tokens": 0,
+          "audio_tokens": 0,
+          "reasoning_tokens": 716,
+          "rejected_prediction_tokens": 0
+        },
+        "prompt_tokens": 7672,
+        "prompt_tokens_details": {
+          "audio_tokens": 0,
+          "cache_write_tokens": 6569,
+          "cached_tokens": 1100
+        },
+        "total_tokens": 8641
+      }
     }
   ],
   "failure_kind": "structured_response",
-  "findings": [],
+  "findings": [
+    {
+      "location": "Conclusion, final paragraph",
+      "severity": "major",
+      "source_quote": "A wise Heavenly Father tempered Samuel’s brilliant mind with the rigors of poverty and prairie life",
+      "suggested_fix": "En vis himmelsk Fader härdade Samuels briljanta sinne genom fattigdomens och prärielivets strapatser och förberedde därigenom ett hederskärl, ödmjukt men levande av talang och förmåga.",
+      "translation_quote": "En vis himmelsk Fader jämnade ut Samuels briljanta sinne med fattigdomens och prärielivets strapatser"
+    },
+    {
+      "location": "Paragraph beginning “Father and mother were warm-hearted”",
+      "severity": "minor",
+      "source_quote": "They served the Lord with all of their heart, mind, soul, and strength.",
+      "suggested_fix": "De tjänade Herren av hela sitt hjärta, hela sitt sinne, hela sin själ och hela sin kraft.",
+      "translation_quote": "De tjänade Herren av hela sitt hjärta, hela sin själ och hela sin kraft."
+    }
+  ],
   "id": "ca4681b3e59e61cdef9a57762e6f8ae0",
   "issue_id": "5f14401b-358f-4995-8dfe-a5c590c7cf33",
   "language": "swe",
@@ -120,11 +154,13 @@
     }
   },
   "protected": false,
+  "quality_score": 93,
   "rejection_reason": "Audit the full candidate against the authoritative English and substantiate each finding",
   "review_attempts": 1,
   "review_model": "gpt-6-luna",
+  "review_model_actual": "gpt-6-luna",
   "source_snapshot": "state/sources/66865a64cf4d9c6fe3c77d41d9a88f979e992ba99b7af6e22a279b8112ecfb88.json",
-  "stage": "review1",
+  "stage": "correct",
   "stage_budget": {
     "initial_stage": "translate",
     "max_candidate_bytes": 120000,
@@ -138,7 +174,7 @@
     "total_reserved_usd": 0.089565,
     "version": 1
   },
-  "status": "in_batch",
+  "status": "queued",
   "translation_attempts": 1,
   "translation_key": "9f85c813e8631d480d043f6a51a33c08557885370df963640cdcb02485da9c3f",
   "translation_model_actual": "gpt-6-luna"

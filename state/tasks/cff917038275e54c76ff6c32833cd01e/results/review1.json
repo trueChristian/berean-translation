@@ -1,0 +1,45 @@
+{
+  "provenance": {
+    "model": "gpt-6-luna",
+    "request_id": "021db3ba-b9f8-4234-a02f-b7040358a478",
+    "response_id": "chatcmpl-F0otRjsDBjJyhKVUgaoofa5fYV131",
+    "usage": {
+      "completion_tokens": 587,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 450,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 3395,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 2292,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 3982
+    }
+  },
+  "received_at": "2026-12-30T14:35:24+00:00",
+  "result": {
+    "findings": [
+      {
+        "location": "Poem, fourth line",
+        "severity": "minor",
+        "source_quote": "Funeral marches to the grave.",
+        "suggested_fix": "Begrafnismarse na die graf toe.",
+        "translation_quote": "Begrafnismarsje na die graf toe."
+      },
+      {
+        "location": "Paragraph beginning “Op 9 Oktober”",
+        "severity": "minor",
+        "source_quote": "kidnapping Israelis for hostages",
+        "suggested_fix": "Israeli’s as gyselaars ontvoer",
+        "translation_quote": "Israeli’s as gyselaars ontvoer"
+      }
+    ],
+    "findings_complete": true,
+    "passed": true,
+    "score": 97
+  }
+}

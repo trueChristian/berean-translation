@@ -1,0 +1,32 @@
+{
+  "received_at": "2026-12-30T14:35:19+00:00",
+  "response": {
+    "content": "{\"findings\":[{\"location\":\"Digging Deep, quotation of 2 Timothy 2:19\",\"severity\":\"major\",\"source_quote\":\"“Let every one that nameth the name of Christ depart from iniquity.”\",\"suggested_fix\":\"Translate “Christ” as “খ্রিস্ট” here, for example: “যে কেউ খ্রিস্টের নাম উচ্চারণ করে, সে অধার্মিকতা থেকে দূরে থাকুক।”\",\"translation_quote\":\"“যে কেউ প্রভুর নাম উচ্চারণ করে, সে অধার্মিকতা থেকে দূরে থাকুক।”\"}],\"findings_complete\":true,\"passed\":false,\"score\":94}",
+    "content_bytes": 689,
+    "content_evidence_truncated": false,
+    "content_sha256": "97a4b41a1a7d24cfe2a809d5341092ee8a0efbfd3afa122c4c74de198109ac1a",
+    "finish_reason": "stop",
+    "model": "gpt-6-luna",
+    "outcome": "structured_response",
+    "provider_failure": null,
+    "usage": {
+      "completion_tokens": 841,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 688,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 12085,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 10982,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 12926
+    }
+  },
+  "review_attempts": 1,
+  "stage": "review1",
+  "translation_attempts": 1
+}

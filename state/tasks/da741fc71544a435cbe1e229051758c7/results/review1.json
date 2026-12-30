@@ -1,0 +1,45 @@
+{
+  "provenance": {
+    "model": "gpt-6-luna",
+    "request_id": "ae405d57-a36c-45be-b5cc-fb961c63e898",
+    "response_id": "chatcmpl-F0otOJIT0LH78l3RTv9nB1ZZLLaQg",
+    "usage": {
+      "completion_tokens": 987,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 721,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 13789,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 12686,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 14776
+    }
+  },
+  "received_at": "2026-12-30T14:35:34+00:00",
+  "result": {
+    "findings": [
+      {
+        "location": "Provérbios 31:11 — citação e parágrafo de encerramento da seção",
+        "severity": "major",
+        "source_quote": "“so he shall have no need of spoil” / “so that he shall have no need of spoil”",
+        "suggested_fix": "Substitua “não haverá falta de ganho” e “para que não haja falta de ganho” por uma formulação que preserve a ideia de não ter necessidade de despojo, por exemplo, “não lhe faltará despojo” — mantendo a mesma formulação nas duas ocorrências.",
+        "translation_quote": "“e não haverá falta de ganho” / “para que não haja falta de ganho”"
+      },
+      {
+        "location": "Seção v. 29, parágrafo sobre as virtudes cristãs",
+        "severity": "major",
+        "source_quote": "“listed in 2 Peter 1:57”",
+        "suggested_fix": "Preserve os números impressos na referência: altere “2 Pedro 1:5-7” para “2 Pedro 1:57”.",
+        "translation_quote": "“listadas em 2 Pedro 1:5-7”"
+      }
+    ],
+    "findings_complete": true,
+    "passed": false,
+    "score": 92
+  }
+}

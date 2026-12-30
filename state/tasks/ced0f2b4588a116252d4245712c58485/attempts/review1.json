@@ -1,0 +1,32 @@
+{
+  "received_at": "2026-12-30T14:35:22+00:00",
+  "response": {
+    "content": "{\"findings\":[{\"location\":\"आत्मिक जीवन के रहस्य वाला sidebar, तीनों सूची-बिंदु\",\"severity\":\"major\",\"source_quote\":\"“Died to George Mueller: to his tastes, to his opinions, to his preferences and to his will:”; “Died to the world—its approval or censure:”; “Died to the approval or blame, even of my brethren and friends:”\",\"suggested_fix\":\"तीनों पंक्तियों में “के लिए मर गया” को “के प्रति मर गया” या ऐसे हिंदी रूप से बदलें जो ‘इन बातों के प्रति मर जाना/इनसे विरक्त होना’ व्यक्त करे। उदाहरण: “जॉर्ज म्यूलर के पुराने ‘मैं’ के प्रति मर गया—अपनी रुचियों, राय, पसंद और इच्छा के प्रति”; “संसार के प्रति मर गया—उसकी प्रशंसा या निंदा के प्रति”; “प्रशंसा या दोषारोपण के प्रति मर गया—यहाँ तक कि अपने भाइयों और मित्रों की ओर से होने वाली प्रशंसा या दोषारोपण के प्रति भी।”\",\"translation_quote\":\"“जॉर्ज म्यूलर के लिए मर गया: अपनी रुचियों, अपनी राय, अपनी पसंद और अपनी इच्छा के लिए:”; “संसार के लिए मर गया—उसकी प्रशंसा या निंदा के लिए:”; “प्रशंसा या दोषारोपण के लिए मर गया—यहाँ तक कि अपने भाइयों और मित्रों की ओर से भी:”\"}],\"findings_complete\":true,\"passed\":false,\"score\":91}",
+    "content_bytes": 2155,
+    "content_evidence_truncated": false,
+    "content_sha256": "8e6ed358f0bfabf91c4b2c7fd41ca39fcfc2cf1442446eb11d7ccc2947b26c6c",
+    "finish_reason": "stop",
+    "model": "gpt-6-luna",
+    "outcome": "structured_response",
+    "provider_failure": null,
+    "usage": {
+      "completion_tokens": 1187,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 833,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 10864,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 9761,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 12051
+    }
+  },
+  "review_attempts": 1,
+  "stage": "review1",
+  "translation_attempts": 1
+}

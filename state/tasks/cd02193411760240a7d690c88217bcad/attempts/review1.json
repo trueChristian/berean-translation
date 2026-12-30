@@ -1,0 +1,32 @@
+{
+  "received_at": "2026-12-30T14:35:21+00:00",
+  "response": {
+    "content": "{\"findings\":[{\"location\":\"第1段\",\"severity\":\"minor\",\"source_quote\":\"Jerry had four brothers and six sisters.\",\"suggested_fix\":\"杰里有四个兄弟和六个姐妹。\",\"translation_quote\":\"杰里有四个哥哥和六个姐姐。\"}],\"findings_complete\":true,\"passed\":true,\"score\":98}",
+    "content_bytes": 284,
+    "content_evidence_truncated": false,
+    "content_sha256": "e281fed948b0fef2ed60b4d8782a0bd54c94399a763843684d2c7b810e3efcb6",
+    "finish_reason": "stop",
+    "model": "gpt-6-luna",
+    "outcome": "structured_response",
+    "provider_failure": null,
+    "usage": {
+      "completion_tokens": 556,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 470,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 4155,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 3052,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 4711
+    }
+  },
+  "review_attempts": 1,
+  "stage": "review1",
+  "translation_attempts": 1
+}

@@ -5,7 +5,6 @@
   "autonomous_recovery": false,
   "base_html_sha256": null,
   "base_metadata_sha256": null,
-  "batch": "8c6bf5c7edeb4a9ea33746324f5b5d2e",
   "campaign": "auto-7b6003d0ed86329482c50ebb2647951fb6a770eaa0f8e522466c5afc2e0a1b2e",
   "created_at": "2026-12-04T12:24:37+00:00",
   "events": [
@@ -28,10 +27,45 @@
         },
         "total_tokens": 4198
       }
+    },
+    {
+      "model": "gpt-6-luna",
+      "stage": "review1",
+      "usage": {
+        "completion_tokens": 920,
+        "completion_tokens_details": {
+          "accepted_prediction_tokens": 0,
+          "audio_tokens": 0,
+          "reasoning_tokens": 699,
+          "rejected_prediction_tokens": 0
+        },
+        "prompt_tokens": 4552,
+        "prompt_tokens_details": {
+          "audio_tokens": 0,
+          "cache_write_tokens": 3449,
+          "cached_tokens": 1100
+        },
+        "total_tokens": 5472
+      }
     }
   ],
   "failure_kind": "structured_response",
-  "findings": [],
+  "findings": [
+    {
+      "location": "도박에 관한 편지, 세 번째 문장",
+      "severity": "major",
+      "source_quote": "Not one of the churches mentioned to get money said anything about gambling being a sin.",
+      "suggested_fix": "당첨금을 받으려고 거론된 교회들 가운데 도박이 죄라고 말한 곳은 하나도 없었습니다.",
+      "translation_quote": "그에게 돈을 달라고 언급한 교회 중 도박이 죄라고 말한 곳은 하나도 없었습니다."
+    },
+    {
+      "location": "펜실베이니아 편지, 첫 문장",
+      "severity": "minor",
+      "source_quote": "Enclosed is a contribution for your godly magazine.",
+      "suggested_fix": "경건한 잡지에 보탬이 되고자 헌금을 동봉합니다.",
+      "translation_quote": "경건한 귀 잡지에 보탬이 되고자 헌금을 동봉합니다."
+    }
+  ],
   "id": "d725a3a828178373bf444635b38c2746",
   "issue_id": "5f14401b-358f-4995-8dfe-a5c590c7cf33",
   "language": "kor",
@@ -120,11 +154,13 @@
     }
   },
   "protected": false,
+  "quality_score": 91,
   "rejection_reason": "Audit the full candidate against the authoritative English and substantiate each finding",
   "review_attempts": 1,
   "review_model": "gpt-6-luna",
+  "review_model_actual": "gpt-6-luna",
   "source_snapshot": "state/sources/f27b0f7d0ca768f5f716c3bb77604d9257b0a8e6519c992a287cfe48360be06e.json",
-  "stage": "review1",
+  "stage": "correct",
   "stage_budget": {
     "initial_stage": "translate",
     "max_candidate_bytes": 120000,
@@ -138,7 +174,7 @@
     "total_reserved_usd": 0.087375,
     "version": 1
   },
-  "status": "in_batch",
+  "status": "queued",
   "translation_attempts": 1,
   "translation_key": "91c832c689395ea4d6b06ed67167253ed1b0fa31d15576d8193200beae068a75",
   "translation_model_actual": "gpt-6-luna"

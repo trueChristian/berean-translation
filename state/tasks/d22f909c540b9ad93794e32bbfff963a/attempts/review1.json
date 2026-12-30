@@ -1,0 +1,32 @@
+{
+  "received_at": "2026-12-30T14:35:26+00:00",
+  "response": {
+    "content": "{\"findings\":[{\"location\":\"본문 4문단\",\"severity\":\"minor\",\"source_quote\":\"It makes little compost heaps of indulgence.\",\"suggested_fix\":\"자기 탐닉으로 이루어진 작은 퇴비 더미를 만들고\",\"translation_quote\":\"자기 마음대로 하려는 작은 퇴비 더미를 만들고\"}],\"findings_complete\":true,\"passed\":true,\"score\":98}",
+    "content_bytes": 346,
+    "content_evidence_truncated": false,
+    "content_sha256": "d0d883390a90fddcf7360d1a5468a926ffb78dcba3b7d44f375d815193164f48",
+    "finish_reason": "stop",
+    "model": "gpt-6-luna",
+    "outcome": "structured_response",
+    "provider_failure": null,
+    "usage": {
+      "completion_tokens": 767,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 663,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 4057,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 2954,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 4824
+    }
+  },
+  "review_attempts": 1,
+  "stage": "review1",
+  "translation_attempts": 1
+}

@@ -1,0 +1,32 @@
+{
+  "received_at": "2026-12-30T14:35:32+00:00",
+  "response": {
+    "content": "{\"findings\":[{\"location\":\"Article, paragraph beginning “I listen in horror…”\",\"severity\":\"major\",\"source_quote\":\"“young people who claim identity in Christ defame Him by cursing and dishonoring their parents”\",\"suggested_fix\":\"改为：“我惊恐地听着那些自称属于基督的年轻人咒骂并羞辱自己的父母，从而诋毁祂……”\",\"translation_quote\":\"“自称在基督里有身份的年轻人咒骂并羞辱祂、诋毁祂”\"},{\"location\":\"Article, paragraph beginning “In great sorrow, I watch…”\",\"severity\":\"major\",\"source_quote\":\"“children grow up destitute of the knowledge of the most important Person in the entire world from the Book that can enlighten the eyes”\",\"suggested_fix\":\"改为：“我看着孩子们长大，却未能从那本能使人眼目明亮的书中认识全世界最重要的那一位。”\",\"translation_quote\":\"“孩子们长大，却对全世界最重要的那一位一无所知；那本能使人眼目明亮的书，他们也全然不识。”\"}],\"findings_complete\":true,\"passed\":false,\"score\":88}",
+    "content_bytes": 1074,
+    "content_evidence_truncated": false,
+    "content_sha256": "d28cb162c3a864c1baaf2d7b143d0a9ce7e7d58cf407e616909feed33fe95f95",
+    "finish_reason": "stop",
+    "model": "gpt-6-luna",
+    "outcome": "structured_response",
+    "provider_failure": null,
+    "usage": {
+      "completion_tokens": 930,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 642,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 6321,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 5218,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 7251
+    }
+  },
+  "review_attempts": 1,
+  "stage": "review1",
+  "translation_attempts": 1
+}

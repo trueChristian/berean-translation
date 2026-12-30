@@ -1,0 +1,21 @@
+{
+  "findings": [
+    {
+      "location": "第3段",
+      "severity": "major",
+      "source_quote": "“for she is to be mother of the Most High, Saviour of His people.”",
+      "suggested_fix": "将“成为至高者的母亲，成为祂子民的救主”改为“成为至高者的母亲，祂子民的救主（基督）将由她所生”，以免把救主的身份赋予玛利亚。",
+      "translation_quote": "“因为她将成为至高者的母亲，成为祂子民的救主。”"
+    },
+    {
+      "location": "关于亚流派争论的段落",
+      "severity": "major",
+      "source_quote": "“Father and Son were both uncreated beings, being of one another but with different roles in the Trinity.”",
+      "suggested_fix": "将“彼此同质”改为“彼此而出”，以保留原文所说圣父与圣子彼此而出、但在三位一体中承担不同角色的意思。",
+      "translation_quote": "“圣父与圣子都是非受造者，彼此同质，但在三位一体中承担不同角色。”"
+    }
+  ],
+  "outcome": "quality_rejection",
+  "reason": null,
+  "stage": "review1"
+}

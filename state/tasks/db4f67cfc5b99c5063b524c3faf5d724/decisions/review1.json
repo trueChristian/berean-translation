@@ -1,0 +1,21 @@
+{
+  "findings": [
+    {
+      "location": "Poem, line beginning “Swings for the children”",
+      "severity": "minor",
+      "source_quote": "“Swings for the children, a glider for me”",
+      "suggested_fix": "«Детям — качели, мне — садовая скамья-качалка»",
+      "translation_quote": "«Детям — качели, мне — кресло-качалка»"
+    },
+    {
+      "location": "Poem, line beginning “I give You my family”",
+      "severity": "minor",
+      "source_quote": "“I give You my family, whatever the call”",
+      "suggested_fix": "«Тебе отдаю свою семью, каким бы ни был Твой призыв»",
+      "translation_quote": "«Тебе отдаю свою семью — чего бы это ни стоило»"
+    }
+  ],
+  "outcome": "quality_pass",
+  "reason": null,
+  "stage": "review1"
+}

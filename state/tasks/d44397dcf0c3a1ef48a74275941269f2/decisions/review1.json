@@ -1,0 +1,28 @@
+{
+  "findings": [
+    {
+      "location": "Part 2, stanza beginning “In them let all mankind behold”",
+      "severity": "major",
+      "source_quote": "Mighty their envious woes to move,",
+      "suggested_fix": "उनके ईर्ष्यापूर्ण दुःखों को झकझोरने में वे समर्थ हों,",
+      "translation_quote": "उनकी सामर्थ्य ईर्ष्यालुओं को व्याकुल करे,"
+    },
+    {
+      "location": "Stanza beginning “O what an age of golden days!”",
+      "severity": "minor",
+      "source_quote": "Anointed kings and priests to God.",
+      "suggested_fix": "परमेश्वर के लिए अभिषिक्त राजा और याजक।",
+      "translation_quote": "परमेश्वर के अभिषिक्त राजा और याजक।"
+    },
+    {
+      "location": "Title",
+      "severity": "minor",
+      "source_quote": "Primitive Christianity",
+      "suggested_fix": "प्रारंभिक ईसाई धर्म",
+      "translation_quote": "आदिम ईसाई धर्म"
+    }
+  ],
+  "outcome": "quality_rejection",
+  "reason": null,
+  "stage": "review1"
+}

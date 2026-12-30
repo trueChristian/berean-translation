@@ -1,0 +1,45 @@
+{
+  "provenance": {
+    "model": "gpt-6-luna",
+    "request_id": "d747d61c-901f-4895-b7e6-be4a51d6ac51",
+    "response_id": "chatcmpl-F0otOfKnln6VSaFkZUuXdWiKKea51",
+    "usage": {
+      "completion_tokens": 1019,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 736,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 8492,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 7389,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 9511
+    }
+  },
+  "received_at": "2026-12-30T14:35:34+00:00",
+  "result": {
+    "findings": [
+      {
+        "location": "第3段",
+        "severity": "major",
+        "source_quote": "“for she is to be mother of the Most High, Saviour of His people.”",
+        "suggested_fix": "将“成为至高者的母亲，成为祂子民的救主”改为“成为至高者的母亲，祂子民的救主（基督）将由她所生”，以免把救主的身份赋予玛利亚。",
+        "translation_quote": "“因为她将成为至高者的母亲，成为祂子民的救主。”"
+      },
+      {
+        "location": "关于亚流派争论的段落",
+        "severity": "major",
+        "source_quote": "“Father and Son were both uncreated beings, being of one another but with different roles in the Trinity.”",
+        "suggested_fix": "将“彼此同质”改为“彼此而出”，以保留原文所说圣父与圣子彼此而出、但在三位一体中承担不同角色的意思。",
+        "translation_quote": "“圣父与圣子都是非受造者，彼此同质，但在三位一体中承担不同角色。”"
+      }
+    ],
+    "findings_complete": true,
+    "passed": false,
+    "score": 88
+  }
+}

@@ -1,0 +1,14 @@
+{
+  "findings": [
+    {
+      "location": "HTML, paragraph beginning «Όταν ο Ιησούς βρίσκεται ανάμεσα στον λαό Του»",
+      "severity": "major",
+      "source_quote": "He will teach, He will convict, He will forgive, He will cleanse, He will pardon, He will bless, and He will heal.",
+      "suggested_fix": "Replace «θα pardεί» with «θα απαλλάσσει» or another clear Greek rendering of “will pardon.”",
+      "translation_quote": "Θα διδάσκει, θα ελέγχει, θα συγχωρεί, θα καθαρίζει, θα pardεί, θα ευλογεί και θα θεραπεύει."
+    }
+  ],
+  "outcome": "quality_rejection",
+  "reason": null,
+  "stage": "review1"
+}

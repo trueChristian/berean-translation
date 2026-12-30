@@ -1,0 +1,32 @@
+{
+  "received_at": "2026-12-30T14:35:41+00:00",
+  "response": {
+    "content": "{\"findings\":[{\"location\":\"HTML, opening paragraph\",\"severity\":\"minor\",\"source_quote\":\"“you will find it a pleasure to read”\",\"suggested_fix\":\"Replace «du vil finne den en glede å lese» with «du vil synes det er en glede å lese».\",\"translation_quote\":\"«du vil finne den en glede å lese»\"}],\"findings_complete\":true,\"passed\":true,\"score\":98}",
+    "content_bytes": 352,
+    "content_evidence_truncated": false,
+    "content_sha256": "ecd905dd721ff6a3e0ba24ff62584f0aeef6679118bef9939942b0139ed4de14",
+    "finish_reason": "stop",
+    "model": "gpt-6-luna",
+    "outcome": "structured_response",
+    "provider_failure": null,
+    "usage": {
+      "completion_tokens": 542,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 442,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 6120,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 5017,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 6662
+    }
+  },
+  "review_attempts": 1,
+  "stage": "review1",
+  "translation_attempts": 1
+}

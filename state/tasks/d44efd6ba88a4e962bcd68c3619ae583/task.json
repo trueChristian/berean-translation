@@ -5,7 +5,6 @@
   "autonomous_recovery": false,
   "base_html_sha256": null,
   "base_metadata_sha256": null,
-  "batch": "8c6bf5c7edeb4a9ea33746324f5b5d2e",
   "campaign": "auto-7b6003d0ed86329482c50ebb2647951fb6a770eaa0f8e522466c5afc2e0a1b2e",
   "created_at": "2026-12-04T12:24:35+00:00",
   "events": [
@@ -28,10 +27,39 @@
         },
         "total_tokens": 3308
       }
+    },
+    {
+      "model": "gpt-6-luna",
+      "stage": "review1",
+      "usage": {
+        "completion_tokens": 496,
+        "completion_tokens_details": {
+          "accepted_prediction_tokens": 0,
+          "audio_tokens": 0,
+          "reasoning_tokens": 368,
+          "rejected_prediction_tokens": 0
+        },
+        "prompt_tokens": 3543,
+        "prompt_tokens_details": {
+          "audio_tokens": 0,
+          "cache_write_tokens": 2440,
+          "cached_tokens": 1100
+        },
+        "total_tokens": 4039
+      }
     }
   ],
   "failure_kind": "structured_response",
-  "findings": [],
+  "findings": [
+    {
+      "location": "HTML paragraph 5",
+      "severity": "minor",
+      "source_quote": "The Spirit of God is beginning to visit these hungry souls with light, and life, and salvation.",
+      "suggested_fix": "Replace «خدا کا روح» with «خدا کی روح» to agree with the feminine Urdu noun «روح».",
+      "translation_quote": "خدا کا روح ان بھوکی جانوں پر نور، زندگی اور نجات کے ساتھ جلوہ گر ہونا شروع ہو رہا ہے۔"
+    }
+  ],
+  "finished_at": "2026-12-30T14:35:29+00:00",
   "id": "d44efd6ba88a4e962bcd68c3619ae583",
   "issue_id": "5a267233-b126-4092-a82b-2cd2ed4884af",
   "language": "urd",
@@ -120,9 +148,11 @@
     }
   },
   "protected": false,
+  "quality_score": 99,
   "rejection_reason": "Audit the full candidate against the authoritative English and substantiate each finding",
   "review_attempts": 1,
   "review_model": "gpt-6-luna",
+  "review_model_actual": "gpt-6-luna",
   "source_snapshot": "state/sources/1a8774e77a8115f6be8c48efc3e994fcb6453d9bf16069b363afb7f8a38bbb32.json",
   "stage": "review1",
   "stage_budget": {
@@ -138,7 +168,7 @@
     "total_reserved_usd": 0.0867,
     "version": 1
   },
-  "status": "in_batch",
+  "status": "complete",
   "translation_attempts": 1,
   "translation_key": "065f7e305e664d31c364c5ae8c9257fd9713353479618b340dcebdb729379f72",
   "translation_model_actual": "gpt-6-luna"

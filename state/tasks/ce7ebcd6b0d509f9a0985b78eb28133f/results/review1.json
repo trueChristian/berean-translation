@@ -1,0 +1,45 @@
+{
+  "provenance": {
+    "model": "gpt-6-luna",
+    "request_id": "7d739b92-43d8-4017-beb1-1c4e3f199287",
+    "response_id": "chatcmpl-F0otNqw6IkUlr7pFM8nUlgHuxLPpK",
+    "usage": {
+      "completion_tokens": 882,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 668,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 14393,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 13290,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 15275
+    }
+  },
+  "received_at": "2026-12-30T14:35:22+00:00",
+  "result": {
+    "findings": [
+      {
+        "location": "Educare i nostri figli, frase sul poter avere cinque figli",
+        "severity": "minor",
+        "source_quote": "I would have never thought that I could have five children and be sane, let alone happy.",
+        "suggested_fix": "Non avrei mai pensato di poter avere cinque figli e restare sano di mente, figuriamoci essere felice.",
+        "translation_quote": "Non avrei mai pensato di poter avere cinque figli e restare sana di mente, figuriamoci essere felice."
+      },
+      {
+        "location": "Paragrafo finale",
+        "severity": "minor",
+        "source_quote": "It is our prayer that God would revive and refresh His people.",
+        "suggested_fix": "È nostra preghiera che Dio ravvivi e ristori il Suo popolo.",
+        "translation_quote": "È nostra preghiera che Dio ravvivi e ristorI il Suo popolo."
+      }
+    ],
+    "findings_complete": true,
+    "passed": true,
+    "score": 98
+  }
+}

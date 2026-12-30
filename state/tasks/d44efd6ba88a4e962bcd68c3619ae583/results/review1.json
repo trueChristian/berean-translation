@@ -1,0 +1,38 @@
+{
+  "provenance": {
+    "model": "gpt-6-luna",
+    "request_id": "b14f0f8b-6e87-4000-bace-505befc3c51a",
+    "response_id": "chatcmpl-F0otOZw8Ud9IyjhSUoSOm6jW6AuVg",
+    "usage": {
+      "completion_tokens": 496,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 368,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 3543,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 2440,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 4039
+    }
+  },
+  "received_at": "2026-12-30T14:35:29+00:00",
+  "result": {
+    "findings": [
+      {
+        "location": "HTML paragraph 5",
+        "severity": "minor",
+        "source_quote": "The Spirit of God is beginning to visit these hungry souls with light, and life, and salvation.",
+        "suggested_fix": "Replace «خدا کا روح» with «خدا کی روح» to agree with the feminine Urdu noun «روح».",
+        "translation_quote": "خدا کا روح ان بھوکی جانوں پر نور، زندگی اور نجات کے ساتھ جلوہ گر ہونا شروع ہو رہا ہے۔"
+      }
+    ],
+    "findings_complete": true,
+    "passed": true,
+    "score": 99
+  }
+}

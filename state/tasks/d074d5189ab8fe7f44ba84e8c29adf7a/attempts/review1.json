@@ -1,0 +1,32 @@
+{
+  "received_at": "2026-12-30T14:35:25+00:00",
+  "response": {
+    "content": "{\"findings\":[{\"location\":\"Heading “Slippery Rock Retreat”; paragraphs beginning “In the midst of this all” and “I remember very clearly when Kim agreed”; paragraph beginning “When I returned home Saturday evening”\",\"severity\":\"major\",\"source_quote\":\"“Slippery Rock Retreat”; “a small retreat for men”; “the Slippery Rock men’s retreat”\",\"suggested_fix\":\"Replace «κατασκήνωση» in these references with «πνευματική σύναξη» or another Greek term for a retreat, preserving the distinction from a camp.\",\"translation_quote\":\"«Η κατασκήνωση στο Σλίπερι Ροκ»; «μια μικρή κατασκήνωση για άνδρες»; «στην κατασκήνωση ανδρών στο Σλίπερι Ροκ»\"}],\"findings_complete\":true,\"passed\":false,\"score\":93}",
+    "content_bytes": 839,
+    "content_evidence_truncated": false,
+    "content_sha256": "c2bafe692586727b5809fa55fa88b474a80bb28e91380b4992faf4439c9c8be2",
+    "finish_reason": "stop",
+    "model": "gpt-6-luna",
+    "outcome": "structured_response",
+    "provider_failure": null,
+    "usage": {
+      "completion_tokens": 1233,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 1023,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 17387,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 16284,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 18620
+    }
+  },
+  "review_attempts": 1,
+  "stage": "review1",
+  "translation_attempts": 1
+}

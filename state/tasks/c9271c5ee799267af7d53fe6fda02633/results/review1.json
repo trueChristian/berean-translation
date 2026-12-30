@@ -1,0 +1,38 @@
+{
+  "provenance": {
+    "model": "gpt-6-luna",
+    "request_id": "56c73b25-f1c6-46cd-b0b3-e7a68961c8a0",
+    "response_id": "chatcmpl-F0otNznPlBd5sWHej4dtWelSkqeOo",
+    "usage": {
+      "completion_tokens": 761,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 592,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 4119,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 4116,
+        "cached_tokens": 0
+      },
+      "total_tokens": 4880
+    }
+  },
+  "received_at": "2026-12-30T14:35:18+00:00",
+  "result": {
+    "findings": [
+      {
+        "location": "Titel; alinea’s 5 en 8; laatste alinea (attributie)",
+        "severity": "minor",
+        "source_quote": "“Jerry’s Choice”; “Jerry’s father”; “Jerrys daughter”",
+        "suggested_fix": "Gebruik de Nederlandse bezitsvorm met apostrof: “Jerry’s keuze”, “Jerry’s vader” en “-door Jerry’s dochter”. Pas dit ook toe op de tweede vermelding van “Jerrys vader” in alinea 5.",
+        "translation_quote": "“Jerrys keuze”; “Jerrys vader” (tweemaal); “-door Jerrys dochter”"
+      }
+    ],
+    "findings_complete": true,
+    "passed": true,
+    "score": 98
+  }
+}

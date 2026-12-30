@@ -1,0 +1,32 @@
+{
+  "received_at": "2026-12-30T14:35:33+00:00",
+  "response": {
+    "content": "{\"findings\":[{\"location\":\"HTML, párrafo 8\",\"severity\":\"minor\",\"source_quote\":\"He wants to bring us to the end of ourselves.\",\"suggested_fix\":\"Quiere llevarnos a renunciar a nosotros mismos.\",\"translation_quote\":\"Quiere llevarnos al fin de nosotros mismos.\"}],\"findings_complete\":true,\"passed\":true,\"score\":98}",
+    "content_bytes": 310,
+    "content_evidence_truncated": false,
+    "content_sha256": "ee9906fc77efe42cb5f8907feae347062b196407d481b698e8170a93e0c08b38",
+    "finish_reason": "stop",
+    "model": "gpt-6-luna",
+    "outcome": "structured_response",
+    "provider_failure": null,
+    "usage": {
+      "completion_tokens": 692,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 597,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 3383,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 2280,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 4075
+    }
+  },
+  "review_attempts": 1,
+  "stage": "review1",
+  "translation_attempts": 1
+}

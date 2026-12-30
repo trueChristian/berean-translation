@@ -1,0 +1,45 @@
+{
+  "provenance": {
+    "model": "gpt-6-luna",
+    "request_id": "ec3e8b39-8478-4977-bb2b-b26531c4e5fd",
+    "response_id": "chatcmpl-F0otV3ClDTjlQKcfH5AybqtP1zdav",
+    "usage": {
+      "completion_tokens": 920,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 699,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 4552,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 3449,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 5472
+    }
+  },
+  "received_at": "2026-12-30T14:35:32+00:00",
+  "result": {
+    "findings": [
+      {
+        "location": "도박에 관한 편지, 세 번째 문장",
+        "severity": "major",
+        "source_quote": "Not one of the churches mentioned to get money said anything about gambling being a sin.",
+        "suggested_fix": "당첨금을 받으려고 거론된 교회들 가운데 도박이 죄라고 말한 곳은 하나도 없었습니다.",
+        "translation_quote": "그에게 돈을 달라고 언급한 교회 중 도박이 죄라고 말한 곳은 하나도 없었습니다."
+      },
+      {
+        "location": "펜실베이니아 편지, 첫 문장",
+        "severity": "minor",
+        "source_quote": "Enclosed is a contribution for your godly magazine.",
+        "suggested_fix": "경건한 잡지에 보탬이 되고자 헌금을 동봉합니다.",
+        "translation_quote": "경건한 귀 잡지에 보탬이 되고자 헌금을 동봉합니다."
+      }
+    ],
+    "findings_complete": true,
+    "passed": false,
+    "score": 91
+  }
+}

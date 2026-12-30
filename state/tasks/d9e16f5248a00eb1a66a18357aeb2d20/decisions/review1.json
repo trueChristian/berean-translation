@@ -1,0 +1,14 @@
+{
+  "findings": [
+    {
+      "location": "Sprüche 31:19, Verszitat",
+      "severity": "major",
+      "source_quote": "She layeth her hands to the spindle, and her hands hold the distaff.",
+      "suggested_fix": "Sie legt ihre Hände an die Spindel, und ihre Hände halten den Spinnrocken.",
+      "translation_quote": "Sie legt ihre Hände an den Spinnrocken, und ihre Hände halten die Spindel."
+    }
+  ],
+  "outcome": "quality_rejection",
+  "reason": null,
+  "stage": "review1"
+}

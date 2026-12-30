@@ -1,0 +1,14 @@
+{
+  "findings": [
+    {
+      "location": "HTML: poem stanza beginning “In them let all mankind behold”",
+      "severity": "major",
+      "source_quote": "“Mighty their envious woes to move,”",
+      "suggested_fix": "“তাদের ঈর্ষাকাতর দুঃখগুলোকে প্রবলভাবে আন্দোলিত করে,”",
+      "translation_quote": "“তাদের ঈর্ষাকাতর শত্রুদের মনে প্রবল ক্ষোভ জাগিয়ে,”"
+    }
+  ],
+  "outcome": "quality_rejection",
+  "reason": null,
+  "stage": "review1"
+}

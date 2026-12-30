@@ -5,7 +5,6 @@
   "autonomous_recovery": false,
   "base_html_sha256": null,
   "base_metadata_sha256": null,
-  "batch": "8c6bf5c7edeb4a9ea33746324f5b5d2e",
   "campaign": "auto-7b6003d0ed86329482c50ebb2647951fb6a770eaa0f8e522466c5afc2e0a1b2e",
   "created_at": "2026-12-04T12:24:36+00:00",
   "events": [
@@ -28,10 +27,45 @@
         },
         "total_tokens": 11627
       }
+    },
+    {
+      "model": "gpt-6-luna",
+      "stage": "review1",
+      "usage": {
+        "completion_tokens": 1044,
+        "completion_tokens_details": {
+          "accepted_prediction_tokens": 0,
+          "audio_tokens": 0,
+          "reasoning_tokens": 737,
+          "rejected_prediction_tokens": 0
+        },
+        "prompt_tokens": 11937,
+        "prompt_tokens_details": {
+          "audio_tokens": 0,
+          "cache_write_tokens": 10834,
+          "cached_tokens": 1100
+        },
+        "total_tokens": 12981
+      }
     }
   ],
   "failure_kind": "structured_response",
-  "findings": [],
+  "findings": [
+    {
+      "location": "“The Living Soil Called Grace,” paragraph beginning “When Jesus was preaching…”",
+      "severity": "major",
+      "source_quote": "Three times the Lord asks the question, “What thank have ye?” He was challenging their weak lives in these verses. He is really saying, “what grace have ye?”",
+      "suggested_fix": "तीन बार प्रभु यह प्रश्न पूछते हैं, “तुम्हें क्या धन्यवाद मिलता है?” इन पदों में वे उनके कमजोर जीवनों को चुनौती दे रहे थे। उनका असल मतलब है, “तुम्हें कैसा अनुग्रह मिलता है?”",
+      "translation_quote": "प्रभु तीन बार यह प्रश्न पूछते हैं, “तुम्हें क्या प्रतिफल मिलता है?” इन पदों में वे उनके कमजोर जीवनों को चुनौती दे रहे थे। उनका असल मतलब है, “तुम्हें कैसा अनुग्रह मिलता है?”"
+    },
+    {
+      "location": "“Digging Deep,” quotation of 2 Timothy 2:19",
+      "severity": "minor",
+      "source_quote": "Let every one that nameth the name of Christ depart from iniquity.",
+      "suggested_fix": "“जो कोई मसीह का नाम लेता है, वह अधर्म से दूर रहे।”",
+      "translation_quote": "“जो कोई प्रभु का नाम लेता है, वह अधर्म से दूर रहे।”"
+    }
+  ],
   "id": "cb36ab8ca3b4feab1f82a9dc51fc3698",
   "issue_id": "5f14401b-358f-4995-8dfe-a5c590c7cf33",
   "language": "hin",
@@ -120,11 +154,13 @@
     }
   },
   "protected": false,
+  "quality_score": 92,
   "rejection_reason": "Audit the full candidate against the authoritative English and substantiate each finding",
   "review_attempts": 1,
   "review_model": "gpt-6-luna",
+  "review_model_actual": "gpt-6-luna",
   "source_snapshot": "state/sources/a8c16efcc36f567fddb53a602cfc5f24686d85e703b558cca2cd1f13d6b423e3.json",
-  "stage": "review1",
+  "stage": "correct",
   "stage_budget": {
     "initial_stage": "translate",
     "max_candidate_bytes": 120000,
@@ -138,7 +174,7 @@
     "total_reserved_usd": 0.09145,
     "version": 1
   },
-  "status": "in_batch",
+  "status": "queued",
   "translation_attempts": 1,
   "translation_key": "e1342296e877cd583da92cba2cd1a933be7785b834aeb91b5bc8e846a104f830",
   "translation_model_actual": "gpt-6-luna"

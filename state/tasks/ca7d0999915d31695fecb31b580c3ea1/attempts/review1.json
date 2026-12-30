@@ -1,0 +1,32 @@
+{
+  "received_at": "2026-12-30T14:35:18+00:00",
+  "response": {
+    "content": "{\"findings\":[{\"location\":\"Proverbios 31:10, cita bíblica\",\"severity\":\"major\",\"source_quote\":\"“for her price is far above rubies.”\",\"suggested_fix\":\"«¿Quién puede hallar una mujer virtuosa? Porque su valor sobrepasa mucho al de los rubíes.»\",\"translation_quote\":\"“Porque su valor sobrepasa mucho al de las piedras preciosas.”\"},{\"location\":\"Proverbios 31:22, cita bíblica\",\"severity\":\"major\",\"source_quote\":\"“her clothing is silk and purple.”\",\"suggested_fix\":\"«Se hace coberturas de tapiz; su vestido es de seda y púrpura.»\",\"translation_quote\":\"“su vestido es de lino fino y púrpura.”\"},{\"location\":\"Proverbios 31:31, primer párrafo\",\"severity\":\"minor\",\"source_quote\":\"“Give her of the fruit of her hands”\",\"suggested_fix\":\"«Denle del fruto de sus manos.»\",\"translation_quote\":\"“Dénle del fruto de sus manos.”\"}],\"findings_complete\":true,\"passed\":false,\"score\":92}",
+    "content_bytes": 904,
+    "content_evidence_truncated": false,
+    "content_sha256": "7a581cddd7c664e9be651b178623142f45abade8ad452c8f14e7f4fe2c4a17e0",
+    "finish_reason": "stop",
+    "model": "gpt-6-luna",
+    "outcome": "structured_response",
+    "provider_failure": null,
+    "usage": {
+      "completion_tokens": 915,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 666,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 13733,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 12630,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 14648
+    }
+  },
+  "review_attempts": 1,
+  "stage": "review1",
+  "translation_attempts": 1
+}

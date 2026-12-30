@@ -1,0 +1,14 @@
+{
+  "findings": [
+    {
+      "location": "HTML, paragraph beginning « Comparons maintenant… »",
+      "severity": "major",
+      "source_quote": "“If you offer this latter what he takes to be an affront”",
+      "suggested_fix": "Remplacer « Si vous faites à ce dernier une proposition qu’il prend pour une offense » par « Si vous faites à ce dernier ce qu’il considère comme une offense »",
+      "translation_quote": "« Si vous faites à ce dernier une proposition qu’il prend pour une offense »"
+    }
+  ],
+  "outcome": "quality_rejection",
+  "reason": null,
+  "stage": "review1"
+}

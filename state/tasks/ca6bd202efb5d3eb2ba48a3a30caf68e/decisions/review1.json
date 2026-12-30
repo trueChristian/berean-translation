@@ -1,0 +1,21 @@
+{
+  "findings": [
+    {
+      "location": "Article paragraph 8, attribution to John W. Gardner",
+      "severity": "major",
+      "source_quote": "“a founding chair of Common Cause”",
+      "suggested_fix": "«en av de første styrelederne i Common Cause»",
+      "translation_quote": "«en av grunnleggerne av Common Cause»"
+    },
+    {
+      "location": "Article paragraph 8, Gardner quotation",
+      "severity": "minor",
+      "source_quote": "“every form of pleasant thumb-twiddling”",
+      "suggested_fix": "«alle former for behagelig tidsfordriv»",
+      "translation_quote": "«enhver form for behagelig tommelfingertrilling»"
+    }
+  ],
+  "outcome": "quality_rejection",
+  "reason": null,
+  "stage": "review1"
+}

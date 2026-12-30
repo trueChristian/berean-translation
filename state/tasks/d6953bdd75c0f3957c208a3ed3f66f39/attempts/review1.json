@@ -1,0 +1,32 @@
+{
+  "received_at": "2026-12-30T14:35:31+00:00",
+  "response": {
+    "content": "{\"findings\":[{\"location\":\"মূল লেখার লূক ২১:২৮-এর উদ্ধৃতি\",\"severity\":\"minor\",\"source_quote\":\"“look up, and lift up your heads”\",\"suggested_fix\":\"“ওপরের দিকে তাকাও এবং মাথা উঁচু করো”\",\"translation_quote\":\"“ওপরের দিকে তাকাও এবং মাথা তুলে দাঁড়াও”\"}],\"findings_complete\":true,\"passed\":true,\"score\":99}",
+    "content_bytes": 478,
+    "content_evidence_truncated": false,
+    "content_sha256": "4d5d504389b047ddb7bda019fb57c1ca033d7ab7f85b4993426cd3d94075af5a",
+    "finish_reason": "stop",
+    "model": "gpt-6-luna",
+    "outcome": "structured_response",
+    "provider_failure": null,
+    "usage": {
+      "completion_tokens": 578,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 469,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 3586,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 2483,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 4164
+    }
+  },
+  "review_attempts": 1,
+  "stage": "review1",
+  "translation_attempts": 1
+}

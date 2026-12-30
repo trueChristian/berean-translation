@@ -1,0 +1,21 @@
+{
+  "findings": [
+    {
+      "location": "Paragraph 3",
+      "severity": "minor",
+      "source_quote": "As we, in posterity know",
+      "suggested_fix": "Soos ons later weet",
+      "translation_quote": "Soos ons nageslag weet"
+    },
+    {
+      "location": "Paragraph 23",
+      "severity": "minor",
+      "source_quote": "a distant, awful part of the Godhead",
+      "suggested_fix": "’n afsydige, vreesaanjaende deel van die Godheid",
+      "translation_quote": "’n afsydige, ontsagwekkende deel van die Godheid"
+    }
+  ],
+  "outcome": "complete",
+  "reason": null,
+  "stage": "terminal"
+}

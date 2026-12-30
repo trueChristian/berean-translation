@@ -1,0 +1,32 @@
+{
+  "received_at": "2026-12-30T14:35:20+00:00",
+  "response": {
+    "content": "{\"findings\":[{\"location\":\"HTML, tip 6\",\"severity\":\"minor\",\"source_quote\":\"“for only a few dollars”\",\"suggested_fix\":\"Replace “per pochi euro” with “per pochi dollari” to preserve the source’s stated currency.\",\"translation_quote\":\"“per pochi euro”\"}],\"findings_complete\":true,\"passed\":true,\"score\":99}",
+    "content_bytes": 319,
+    "content_evidence_truncated": false,
+    "content_sha256": "e8b7de1d306ae65016cbe8f779f333141c6f1df66c91e52683ac7b6963436063",
+    "finish_reason": "stop",
+    "model": "gpt-6-luna",
+    "outcome": "structured_response",
+    "provider_failure": null,
+    "usage": {
+      "completion_tokens": 407,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 317,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 6987,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 5884,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 7394
+    }
+  },
+  "review_attempts": 1,
+  "stage": "review1",
+  "translation_attempts": 1
+}

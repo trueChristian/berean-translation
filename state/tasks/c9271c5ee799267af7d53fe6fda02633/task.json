@@ -5,7 +5,6 @@
   "autonomous_recovery": false,
   "base_html_sha256": null,
   "base_metadata_sha256": null,
-  "batch": "8c6bf5c7edeb4a9ea33746324f5b5d2e",
   "campaign": "auto-7b6003d0ed86329482c50ebb2647951fb6a770eaa0f8e522466c5afc2e0a1b2e",
   "created_at": "2026-12-04T12:24:35+00:00",
   "events": [
@@ -28,10 +27,39 @@
         },
         "total_tokens": 3765
       }
+    },
+    {
+      "model": "gpt-6-luna",
+      "stage": "review1",
+      "usage": {
+        "completion_tokens": 761,
+        "completion_tokens_details": {
+          "accepted_prediction_tokens": 0,
+          "audio_tokens": 0,
+          "reasoning_tokens": 592,
+          "rejected_prediction_tokens": 0
+        },
+        "prompt_tokens": 4119,
+        "prompt_tokens_details": {
+          "audio_tokens": 0,
+          "cache_write_tokens": 4116,
+          "cached_tokens": 0
+        },
+        "total_tokens": 4880
+      }
     }
   ],
   "failure_kind": "structured_response",
-  "findings": [],
+  "findings": [
+    {
+      "location": "Titel; alinea’s 5 en 8; laatste alinea (attributie)",
+      "severity": "minor",
+      "source_quote": "“Jerry’s Choice”; “Jerry’s father”; “Jerrys daughter”",
+      "suggested_fix": "Gebruik de Nederlandse bezitsvorm met apostrof: “Jerry’s keuze”, “Jerry’s vader” en “-door Jerry’s dochter”. Pas dit ook toe op de tweede vermelding van “Jerrys vader” in alinea 5.",
+      "translation_quote": "“Jerrys keuze”; “Jerrys vader” (tweemaal); “-door Jerrys dochter”"
+    }
+  ],
+  "finished_at": "2026-12-30T14:35:18+00:00",
   "id": "c9271c5ee799267af7d53fe6fda02633",
   "issue_id": "5a267233-b126-4092-a82b-2cd2ed4884af",
   "language": "nld",
@@ -120,9 +148,11 @@
     }
   },
   "protected": false,
+  "quality_score": 98,
   "rejection_reason": "Audit the full candidate against the authoritative English and substantiate each finding",
   "review_attempts": 1,
   "review_model": "gpt-6-luna",
+  "review_model_actual": "gpt-6-luna",
   "source_snapshot": "state/sources/493701b1f0ad35e028933d758adf9544c5caa88ce347bf87008fb12b719c7f14.json",
   "stage": "review1",
   "stage_budget": {
@@ -138,7 +168,7 @@
     "total_reserved_usd": 0.08736,
     "version": 1
   },
-  "status": "in_batch",
+  "status": "complete",
   "translation_attempts": 1,
   "translation_key": "e1e174bc8122b64eb95fc36f211734f638ee967286c1aab713f6b29d9317000d",
   "translation_model_actual": "gpt-6-luna"

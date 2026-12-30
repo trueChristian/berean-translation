@@ -1,0 +1,21 @@
+{
+  "findings": [
+    {
+      "location": "पैराग्राफ 9",
+      "severity": "major",
+      "source_quote": "“They were talking and laughing, but none of them came and talked with her.”",
+      "suggested_fix": "“वे बातें कर रही थीं और हँस रही थीं, लेकिन उनमें से कोई भी उसके पास आकर उससे बात करने नहीं आई।”",
+      "translation_quote": "“वे बातें कर रही थीं और हँस रही थीं, लेकिन उनमें से कोई भी उसके पास आकर उससे बात नहीं कर रही थी।”"
+    },
+    {
+      "location": "पैराग्राफ 20",
+      "severity": "major",
+      "source_quote": "“Suddenly, Angela remembered what Mom had told her when they had visited, and no one talked to her.”",
+      "suggested_fix": "“अचानक एंजेला को याद आया कि जब वे चर्च देखने आए थे, तब माँ ने उससे क्या कहा था—जब कोई नई लड़की चर्च आए तो उससे बात करने जाना—और यह भी कि उस दिन कोई उससे बात करने नहीं आया था।”",
+      "translation_quote": "“अचानक एंजेला को याद आया कि जब वे चर्च देखने आए थे, तब माँ ने उससे क्या कहा था और कोई उससे बात करने नहीं आया था।”"
+    }
+  ],
+  "outcome": "quality_rejection",
+  "reason": null,
+  "stage": "review1"
+}

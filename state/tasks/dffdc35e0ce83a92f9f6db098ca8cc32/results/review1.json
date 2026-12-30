@@ -1,0 +1,38 @@
+{
+  "provenance": {
+    "model": "gpt-6-luna",
+    "request_id": "ed0ef9dd-795a-41cc-a8a9-c53ca3f98475",
+    "response_id": "chatcmpl-F0otOCH5E8GtOcBNsbHgaNIt5vhGo",
+    "usage": {
+      "completion_tokens": 750,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 581,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 4441,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 3338,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 5191
+    }
+  },
+  "received_at": "2026-12-30T14:35:39+00:00",
+  "result": {
+    "findings": [
+      {
+        "location": "HTML paragraph 2, opening letter",
+        "severity": "minor",
+        "source_quote": "Dozens of times as we are sitting together, and I am teaching from some portion of Scripture, it dawns on me, “This is a sermon.”",
+        "suggested_fix": "Add the specific frequency, for example: «عشرات المرات، ونحن جالسون معًا وأعلّم من جزء من الكتاب المقدس، يخطر لي: «هذه عظة»»",
+        "translation_quote": "فكثيرًا ما يخطر لي، ونحن جالسون معًا وأعلّم من جزء من الكتاب المقدس: «هذه عظة»."
+      }
+    ],
+    "findings_complete": true,
+    "passed": true,
+    "score": 98
+  }
+}

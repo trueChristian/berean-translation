@@ -1,0 +1,21 @@
+{
+  "findings": [
+    {
+      "location": "HTML, opening Scripture quotation",
+      "severity": "major",
+      "source_quote": "“having our hearts sprinkled from an evil conscience”",
+      "suggested_fix": "Replace “我们的心已经洒去邪恶的良心” with “我们的心已经洒净，脱离邪恶的良心” to convey that the hearts are cleansed from an evil conscience.",
+      "translation_quote": "“我们的心已经洒去邪恶的良心”"
+    },
+    {
+      "location": "HTML, paragraph beginning “This was the life story”",
+      "severity": "major",
+      "source_quote": "“a full and blest life of nearly four score and fifteen years”",
+      "suggested_fix": "Change “近七十五年” to “近九十五年”。",
+      "translation_quote": "“她蒙福而充实的一生近七十五年”"
+    }
+  ],
+  "outcome": "quality_rejection",
+  "reason": null,
+  "stage": "review1"
+}

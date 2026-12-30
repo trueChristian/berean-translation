@@ -1,0 +1,38 @@
+{
+  "provenance": {
+    "model": "gpt-6-luna",
+    "request_id": "803eb0c1-5f5d-4ba0-9146-10a2f1fac595",
+    "response_id": "chatcmpl-F0otN0eBCTOjcjtcQFiPDhbwvpUH3",
+    "usage": {
+      "completion_tokens": 670,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 528,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 5120,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 4017,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 5790
+    }
+  },
+  "received_at": "2026-12-30T14:35:21+00:00",
+  "result": {
+    "findings": [
+      {
+        "location": "Paragraph 3",
+        "severity": "minor",
+        "source_quote": "My brother just younger than I went along also",
+        "suggested_fix": "Replace “Ndugu yangu wa kiume aliyekuwa mdogo kwangu kwa mwaka mmoja” with “Ndugu yangu wa kiume aliyekuwa mdogo kuliko mimi” to avoid adding an exact age difference not stated in the source.",
+        "translation_quote": "Ndugu yangu wa kiume aliyekuwa mdogo kwangu kwa mwaka mmoja pia alikwenda nao"
+      }
+    ],
+    "findings_complete": true,
+    "passed": true,
+    "score": 98
+  }
+}

@@ -1,0 +1,21 @@
+{
+  "findings": [
+    {
+      "location": "Абзац 8: атрибуция Джона У. Гарднера",
+      "severity": "major",
+      "source_quote": "“a founding chair of Common Cause”",
+      "suggested_fix": "Заменить на «председателем-основателем организации Common Cause»",
+      "translation_quote": "«одному из основателей организации Common Cause»"
+    },
+    {
+      "location": "Абзац 8: цитата о жалости к себе",
+      "severity": "minor",
+      "source_quote": "“the most destructive of the nonpharmaceutical narcotics”",
+      "suggested_fix": "Заменить «непредписываемых наркотических средств» на «нефармацевтических наркотиков»",
+      "translation_quote": "«самое разрушительное из непредписываемых наркотических средств»"
+    }
+  ],
+  "outcome": "quality_rejection",
+  "reason": null,
+  "stage": "review1"
+}

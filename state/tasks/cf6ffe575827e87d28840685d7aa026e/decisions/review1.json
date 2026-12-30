@@ -1,0 +1,42 @@
+{
+  "findings": [
+    {
+      "location": "Притчи 31:10, цитата",
+      "severity": "major",
+      "source_quote": "for her price is far above rubies.",
+      "suggested_fix": "Кто найдет добродетельную жену? цена ее выше рубинов.",
+      "translation_quote": "цена ее выше жемчугов."
+    },
+    {
+      "location": "Притчи 31:15, цитата",
+      "severity": "major",
+      "source_quote": "and a portion to her maidens.",
+      "suggested_fix": "и дает пищу в доме своем и долю служанкам своим.",
+      "translation_quote": "и дает пищу в доме своем и урок служанкам своим."
+    },
+    {
+      "location": "Притчи 31:18, цитата и разъяснение",
+      "severity": "major",
+      "source_quote": "She perceiveth that her merchandise is good",
+      "suggested_fix": "«Она видит, что ее товар хорош». В прочитанном мной комментарии говорится, что она заботится о том, чтобы производить лучшие изделия своего рода и назначать разумную цену, благодаря чему ее товары охотно покупают.",
+      "translation_quote": "Она чувствует, что занятие ее хорошо. В прочитанном мной комментарии говорится, что она заботится о том, чтобы производить лучшие изделия своего рода и назначать разумную цену, благодаря чему ее товары охотно покупают."
+    },
+    {
+      "location": "Притчи 31:21, цитата",
+      "severity": "major",
+      "source_quote": "for all her household are clothed with scarlet.",
+      "suggested_fix": "потому что вся семья ее одета в червленое.",
+      "translation_quote": "потому что вся семья ее одета в двойные одежды."
+    },
+    {
+      "location": "Притчи 31:22, цитата",
+      "severity": "minor",
+      "source_quote": "She maketh herself coverings of tapestry",
+      "suggested_fix": "Она делает себе гобелены; виссон и пурпур — одежда ее.",
+      "translation_quote": "Она делает себе ковры; виссон и пурпур — одежда ее."
+    }
+  ],
+  "outcome": "quality_rejection",
+  "reason": null,
+  "stage": "review1"
+}

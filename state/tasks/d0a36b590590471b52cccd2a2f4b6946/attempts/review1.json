@@ -1,0 +1,32 @@
+{
+  "received_at": "2026-12-30T14:35:25+00:00",
+  "response": {
+    "content": "{\"findings\":[{\"location\":\"HTML, paragraph 9\",\"severity\":\"minor\",\"source_quote\":\"they arrived at the folks’ place where they were planning to stay for the night.\",\"suggested_fix\":\"Λίγο πριν από την ώρα του βραδινού, έφτασαν στο σπίτι όπου θα φιλοξενούνταν για τη νύχτα.\",\"translation_quote\":\"έφτασαν στο σπίτι των ανθρώπων όπου σχεδίαζαν να διανυκτερεύσουν.\"},{\"location\":\"HTML, paragraph 10\",\"severity\":\"minor\",\"source_quote\":\"a group of girls her age gathered in the back of the sanctuary.\",\"suggested_fix\":\"είδε μια παρέα κοριτσιών στην ηλικία της μαζεμένη στο πίσω μέρος του ναού.\",\"translation_quote\":\"είδε μια παρέα κοριτσιών στην ηλικία της μαζεμένα στο πίσω μέρος του ναού.\"}],\"findings_complete\":true,\"passed\":true,\"score\":97}",
+    "content_bytes": 986,
+    "content_evidence_truncated": false,
+    "content_sha256": "c6cea6f31d3c8c005ff965b6b878fffab27be69319a0e2fb4e152b00a6f0eae2",
+    "finish_reason": "stop",
+    "model": "gpt-6-luna",
+    "outcome": "structured_response",
+    "provider_failure": null,
+    "usage": {
+      "completion_tokens": 775,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 551,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 4006,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 2903,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 4781
+    }
+  },
+  "review_attempts": 1,
+  "stage": "review1",
+  "translation_attempts": 1
+}

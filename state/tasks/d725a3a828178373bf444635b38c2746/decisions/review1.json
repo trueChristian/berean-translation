@@ -1,0 +1,21 @@
+{
+  "findings": [
+    {
+      "location": "도박에 관한 편지, 세 번째 문장",
+      "severity": "major",
+      "source_quote": "Not one of the churches mentioned to get money said anything about gambling being a sin.",
+      "suggested_fix": "당첨금을 받으려고 거론된 교회들 가운데 도박이 죄라고 말한 곳은 하나도 없었습니다.",
+      "translation_quote": "그에게 돈을 달라고 언급한 교회 중 도박이 죄라고 말한 곳은 하나도 없었습니다."
+    },
+    {
+      "location": "펜실베이니아 편지, 첫 문장",
+      "severity": "minor",
+      "source_quote": "Enclosed is a contribution for your godly magazine.",
+      "suggested_fix": "경건한 잡지에 보탬이 되고자 헌금을 동봉합니다.",
+      "translation_quote": "경건한 귀 잡지에 보탬이 되고자 헌금을 동봉합니다."
+    }
+  ],
+  "outcome": "quality_rejection",
+  "reason": null,
+  "stage": "review1"
+}

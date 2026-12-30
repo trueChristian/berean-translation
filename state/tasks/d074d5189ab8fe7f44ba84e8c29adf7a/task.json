@@ -5,7 +5,6 @@
   "autonomous_recovery": false,
   "base_html_sha256": null,
   "base_metadata_sha256": null,
-  "batch": "8c6bf5c7edeb4a9ea33746324f5b5d2e",
   "campaign": "auto-7b6003d0ed86329482c50ebb2647951fb6a770eaa0f8e522466c5afc2e0a1b2e",
   "created_at": "2026-12-04T12:24:35+00:00",
   "events": [
@@ -28,10 +27,38 @@
         },
         "total_tokens": 17072
       }
+    },
+    {
+      "model": "gpt-6-luna",
+      "stage": "review1",
+      "usage": {
+        "completion_tokens": 1233,
+        "completion_tokens_details": {
+          "accepted_prediction_tokens": 0,
+          "audio_tokens": 0,
+          "reasoning_tokens": 1023,
+          "rejected_prediction_tokens": 0
+        },
+        "prompt_tokens": 17387,
+        "prompt_tokens_details": {
+          "audio_tokens": 0,
+          "cache_write_tokens": 16284,
+          "cached_tokens": 1100
+        },
+        "total_tokens": 18620
+      }
     }
   ],
   "failure_kind": "structured_response",
-  "findings": [],
+  "findings": [
+    {
+      "location": "Heading “Slippery Rock Retreat”; paragraphs beginning “In the midst of this all” and “I remember very clearly when Kim agreed”; paragraph beginning “When I returned home Saturday evening”",
+      "severity": "major",
+      "source_quote": "“Slippery Rock Retreat”; “a small retreat for men”; “the Slippery Rock men’s retreat”",
+      "suggested_fix": "Replace «κατασκήνωση» in these references with «πνευματική σύναξη» or another Greek term for a retreat, preserving the distinction from a camp.",
+      "translation_quote": "«Η κατασκήνωση στο Σλίπερι Ροκ»; «μια μικρή κατασκήνωση για άνδρες»; «στην κατασκήνωση ανδρών στο Σλίπερι Ροκ»"
+    }
+  ],
   "id": "d074d5189ab8fe7f44ba84e8c29adf7a",
   "issue_id": "5a267233-b126-4092-a82b-2cd2ed4884af",
   "language": "ell",
@@ -120,11 +147,13 @@
     }
   },
   "protected": false,
+  "quality_score": 93,
   "rejection_reason": "Audit the full candidate against the authoritative English and substantiate each finding",
   "review_attempts": 1,
   "review_model": "gpt-6-luna",
+  "review_model_actual": "gpt-6-luna",
   "source_snapshot": "state/sources/05a332e1d646657b6a89de718d7c4dc4a94ae19684f67813a1b0612229abb92e.json",
-  "stage": "review1",
+  "stage": "correct",
   "stage_budget": {
     "initial_stage": "translate",
     "max_candidate_bytes": 120000,
@@ -138,7 +167,7 @@
     "total_reserved_usd": 0.130183,
     "version": 1
   },
-  "status": "in_batch",
+  "status": "queued",
   "translation_attempts": 1,
   "translation_key": "ad3950c8fb523e905505b248df154799fec7f04b76ec95bde6f5b9ccc9e6c5cb",
   "translation_model_actual": "gpt-6-luna"

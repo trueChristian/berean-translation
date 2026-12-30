@@ -1,0 +1,38 @@
+{
+  "provenance": {
+    "model": "gpt-6-luna",
+    "request_id": "4b2d95e2-cdaa-4b5e-8444-f3f4846d1dbe",
+    "response_id": "chatcmpl-F0otOJd0uMLh1cpOtG1ktsBMIwgtI",
+    "usage": {
+      "completion_tokens": 451,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 331,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 2035,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 932,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 2486
+    }
+  },
+  "received_at": "2026-12-30T14:35:31+00:00",
+  "result": {
+    "findings": [
+      {
+        "location": "正文诗歌，第4行",
+        "severity": "minor",
+        "source_quote": "They put upon God a scarlet robe of mockery.",
+        "suggested_fix": "他们给<strong>上帝</strong>披上一件猩红色的袍子，以此嘲弄祂。",
+        "translation_quote": "他们给<strong>上帝</strong>披上一件猩红色的戏弄袍。"
+      }
+    ],
+    "findings_complete": true,
+    "passed": true,
+    "score": 98
+  }
+}

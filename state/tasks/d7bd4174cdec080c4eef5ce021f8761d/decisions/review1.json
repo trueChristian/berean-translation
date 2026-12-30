@@ -1,0 +1,42 @@
+{
+  "findings": [
+    {
+      "location": "箴言31:10，引文",
+      "severity": "major",
+      "source_quote": "for her price is far above rubies.",
+      "suggested_fix": "将“她的价值远胜过珍珠”改为“她的价值远胜过红宝石”。",
+      "translation_quote": "她的价值远胜过珍珠。"
+    },
+    {
+      "location": "箴言31:15，引文",
+      "severity": "major",
+      "source_quote": "and a portion to her maidens.",
+      "suggested_fix": "将“也分派工作给使女”改为“也把一份食物分给使女”，以表达给使女分配食物的意思。",
+      "translation_quote": "也分派工作给使女。"
+    },
+    {
+      "location": "箴言31:19，引文",
+      "severity": "major",
+      "source_quote": "her hands hold the distaff.",
+      "suggested_fix": "将“手把纺线车”改为“手拿纺锤架”（或其他准确表达“distaff”的说法）。",
+      "translation_quote": "她伸手拿着捻线竿，手把纺线车。"
+    },
+    {
+      "location": "箴言31:22，引文",
+      "severity": "major",
+      "source_quote": "her clothing is silk and purple.",
+      "suggested_fix": "将“她的衣服是细麻和紫色布做的”改为“她的衣服是丝绸和紫色布料做的”。",
+      "translation_quote": "她为自己制作绣花毯子；她的衣服是细麻和紫色布做的。"
+    },
+    {
+      "location": "箴言31:27，引文",
+      "severity": "major",
+      "source_quote": "She looketh well to the ways of her household",
+      "suggested_fix": "将“她观察家务”改为“她悉心照料家中的事务”或“她看顾家中的一切”。",
+      "translation_quote": "她观察家务，并不吃闲饭。"
+    }
+  ],
+  "outcome": "quality_rejection",
+  "reason": null,
+  "stage": "review1"
+}

@@ -1,0 +1,32 @@
+{
+  "received_at": "2026-12-30T14:35:34+00:00",
+  "response": {
+    "content": "{\"findings\":[{\"location\":\"Sprüche 31:19, Verszitat\",\"severity\":\"major\",\"source_quote\":\"She layeth her hands to the spindle, and her hands hold the distaff.\",\"suggested_fix\":\"Sie legt ihre Hände an die Spindel, und ihre Hände halten den Spinnrocken.\",\"translation_quote\":\"Sie legt ihre Hände an den Spinnrocken, und ihre Hände halten die Spindel.\"}],\"findings_complete\":true,\"passed\":false,\"score\":94}",
+    "content_bytes": 405,
+    "content_evidence_truncated": false,
+    "content_sha256": "e56c5cb2706bec90945f7f2e43a5416930e74424ee6aa7058513c7092b440e1a",
+    "finish_reason": "stop",
+    "model": "gpt-6-luna",
+    "outcome": "structured_response",
+    "provider_failure": null,
+    "usage": {
+      "completion_tokens": 664,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 540,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 14170,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 13067,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 14834
+    }
+  },
+  "review_attempts": 1,
+  "stage": "review1",
+  "translation_attempts": 1
+}

@@ -1,0 +1,38 @@
+{
+  "provenance": {
+    "model": "gpt-6-luna",
+    "request_id": "89d19fa5-abc6-4150-8cba-ab2b31f86de6",
+    "response_id": "chatcmpl-F0otOlQuLSkvu8H9w2DkZefIpOUiX",
+    "usage": {
+      "completion_tokens": 739,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 612,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 8028,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 6925,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 8767
+    }
+  },
+  "received_at": "2026-12-30T14:35:27+00:00",
+  "result": {
+    "findings": [
+      {
+        "location": "Parágrafo final, primeira frase",
+        "severity": "minor",
+        "source_quote": "What was the result of these fresh streams of revival that flowed through the home where Amy lived?",
+        "suggested_fix": "Qual foi o resultado dessas novas correntes de avivamento que fluíram pelo lar onde Amy vivia?",
+        "translation_quote": "Qual foi o resultado desses novos cursos de avivamento que fluíram pelo lar onde Amy vivia?"
+      }
+    ],
+    "findings_complete": true,
+    "passed": true,
+    "score": 98
+  }
+}

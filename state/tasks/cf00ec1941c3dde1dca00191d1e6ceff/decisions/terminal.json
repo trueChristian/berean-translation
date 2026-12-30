@@ -1,0 +1,14 @@
+{
+  "findings": [
+    {
+      "location": "Article paragraph beginning “In short, Haiti…”",
+      "severity": "minor",
+      "source_quote": "“In short, she was full of cancer”",
+      "suggested_fix": "Replace “她已癌症晚期” with “她已癌症缠身” to avoid specifying a stage not stated in the source.",
+      "translation_quote": "“简而言之，她已癌症晚期”"
+    }
+  ],
+  "outcome": "complete",
+  "reason": null,
+  "stage": "terminal"
+}

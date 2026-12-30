@@ -1,0 +1,45 @@
+{
+  "provenance": {
+    "model": "gpt-6-luna",
+    "request_id": "68d2c886-c988-4c82-bf74-743b7b6665ec",
+    "response_id": "chatcmpl-F0otNw9Kv0OM6Himq2K7q2nnFSHt8",
+    "usage": {
+      "completion_tokens": 969,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 716,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 7672,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 6569,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 8641
+    }
+  },
+  "received_at": "2026-12-30T14:35:18+00:00",
+  "result": {
+    "findings": [
+      {
+        "location": "Conclusion, final paragraph",
+        "severity": "major",
+        "source_quote": "A wise Heavenly Father tempered Samuel’s brilliant mind with the rigors of poverty and prairie life",
+        "suggested_fix": "En vis himmelsk Fader härdade Samuels briljanta sinne genom fattigdomens och prärielivets strapatser och förberedde därigenom ett hederskärl, ödmjukt men levande av talang och förmåga.",
+        "translation_quote": "En vis himmelsk Fader jämnade ut Samuels briljanta sinne med fattigdomens och prärielivets strapatser"
+      },
+      {
+        "location": "Paragraph beginning “Father and mother were warm-hearted”",
+        "severity": "minor",
+        "source_quote": "They served the Lord with all of their heart, mind, soul, and strength.",
+        "suggested_fix": "De tjänade Herren av hela sitt hjärta, hela sitt sinne, hela sin själ och hela sin kraft.",
+        "translation_quote": "De tjänade Herren av hela sitt hjärta, hela sin själ och hela sin kraft."
+      }
+    ],
+    "findings_complete": true,
+    "passed": false,
+    "score": 93
+  }
+}

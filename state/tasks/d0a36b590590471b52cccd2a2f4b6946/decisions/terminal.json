@@ -1,0 +1,21 @@
+{
+  "findings": [
+    {
+      "location": "HTML, paragraph 9",
+      "severity": "minor",
+      "source_quote": "they arrived at the folks’ place where they were planning to stay for the night.",
+      "suggested_fix": "Λίγο πριν από την ώρα του βραδινού, έφτασαν στο σπίτι όπου θα φιλοξενούνταν για τη νύχτα.",
+      "translation_quote": "έφτασαν στο σπίτι των ανθρώπων όπου σχεδίαζαν να διανυκτερεύσουν."
+    },
+    {
+      "location": "HTML, paragraph 10",
+      "severity": "minor",
+      "source_quote": "a group of girls her age gathered in the back of the sanctuary.",
+      "suggested_fix": "είδε μια παρέα κοριτσιών στην ηλικία της μαζεμένη στο πίσω μέρος του ναού.",
+      "translation_quote": "είδε μια παρέα κοριτσιών στην ηλικία της μαζεμένα στο πίσω μέρος του ναού."
+    }
+  ],
+  "outcome": "complete",
+  "reason": null,
+  "stage": "terminal"
+}

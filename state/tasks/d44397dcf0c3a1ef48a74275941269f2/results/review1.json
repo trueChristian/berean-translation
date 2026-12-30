@@ -1,0 +1,52 @@
+{
+  "provenance": {
+    "model": "gpt-6-luna",
+    "request_id": "d3eee887-d79c-4397-bd9c-52b5cf36a140",
+    "response_id": "chatcmpl-F0otONNGtwubk6HGmnG5XsIou8laR",
+    "usage": {
+      "completion_tokens": 996,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 770,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 5307,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 4204,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 6303
+    }
+  },
+  "received_at": "2026-12-30T14:35:29+00:00",
+  "result": {
+    "findings": [
+      {
+        "location": "Part 2, stanza beginning “In them let all mankind behold”",
+        "severity": "major",
+        "source_quote": "Mighty their envious woes to move,",
+        "suggested_fix": "उनके ईर्ष्यापूर्ण दुःखों को झकझोरने में वे समर्थ हों,",
+        "translation_quote": "उनकी सामर्थ्य ईर्ष्यालुओं को व्याकुल करे,"
+      },
+      {
+        "location": "Stanza beginning “O what an age of golden days!”",
+        "severity": "minor",
+        "source_quote": "Anointed kings and priests to God.",
+        "suggested_fix": "परमेश्वर के लिए अभिषिक्त राजा और याजक।",
+        "translation_quote": "परमेश्वर के अभिषिक्त राजा और याजक।"
+      },
+      {
+        "location": "Title",
+        "severity": "minor",
+        "source_quote": "Primitive Christianity",
+        "suggested_fix": "प्रारंभिक ईसाई धर्म",
+        "translation_quote": "आदिम ईसाई धर्म"
+      }
+    ],
+    "findings_complete": true,
+    "passed": false,
+    "score": 91
+  }
+}

@@ -1,0 +1,38 @@
+{
+  "provenance": {
+    "model": "gpt-6-luna",
+    "request_id": "71c5f24f-acb4-4202-8a24-afb4e69e1f28",
+    "response_id": "chatcmpl-F0otN7q9ZbJMoFuk2fKIPk8DdpvGU",
+    "usage": {
+      "completion_tokens": 699,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 587,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 5021,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 3918,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 5720
+    }
+  },
+  "received_at": "2026-12-30T14:35:23+00:00",
+  "result": {
+    "findings": [
+      {
+        "location": "Schlusszitat, Offb. 2:5",
+        "severity": "minor",
+        "source_quote": "“...will remove thy candlestick out of his place...”",
+        "suggested_fix": "„...und deinen Leuchter von seiner Stelle wegnehmen...“",
+        "translation_quote": "„...und deinen Leuchter von seiner Stelle wegstoßen...“"
+      }
+    ],
+    "findings_complete": true,
+    "passed": true,
+    "score": 99
+  }
+}

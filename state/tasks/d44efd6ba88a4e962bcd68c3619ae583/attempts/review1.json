@@ -1,0 +1,32 @@
+{
+  "received_at": "2026-12-30T14:35:29+00:00",
+  "response": {
+    "content": "{\"findings\":[{\"location\":\"HTML paragraph 5\",\"severity\":\"minor\",\"source_quote\":\"The Spirit of God is beginning to visit these hungry souls with light, and life, and salvation.\",\"suggested_fix\":\"Replace «خدا کا روح» with «خدا کی روح» to agree with the feminine Urdu noun «روح».\",\"translation_quote\":\"خدا کا روح ان بھوکی جانوں پر نور، زندگی اور نجات کے ساتھ جلوہ گر ہونا شروع ہو رہا ہے۔\"}],\"findings_complete\":true,\"passed\":true,\"score\":99}",
+    "content_bytes": 528,
+    "content_evidence_truncated": false,
+    "content_sha256": "d3bb9eadf195c809edca79b00997781595a5b408b5e8964c3042bcc35073ac1c",
+    "finish_reason": "stop",
+    "model": "gpt-6-luna",
+    "outcome": "structured_response",
+    "provider_failure": null,
+    "usage": {
+      "completion_tokens": 496,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 368,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 3543,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 2440,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 4039
+    }
+  },
+  "review_attempts": 1,
+  "stage": "review1",
+  "translation_attempts": 1
+}

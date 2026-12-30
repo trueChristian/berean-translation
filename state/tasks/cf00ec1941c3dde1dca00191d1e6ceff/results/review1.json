@@ -1,0 +1,38 @@
+{
+  "provenance": {
+    "model": "gpt-6-luna",
+    "request_id": "48b02215-f570-424e-8891-022dfe66835a",
+    "response_id": "chatcmpl-F0otNf1T3cziw6SEVtWXVCOTjbcBy",
+    "usage": {
+      "completion_tokens": 1226,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 1103,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 6770,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 5667,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 7996
+    }
+  },
+  "received_at": "2026-12-30T14:35:23+00:00",
+  "result": {
+    "findings": [
+      {
+        "location": "Article paragraph beginning “In short, Haiti…”",
+        "severity": "minor",
+        "source_quote": "“In short, she was full of cancer”",
+        "suggested_fix": "Replace “她已癌症晚期” with “她已癌症缠身” to avoid specifying a stage not stated in the source.",
+        "translation_quote": "“简而言之，她已癌症晚期”"
+      }
+    ],
+    "findings_complete": true,
+    "passed": true,
+    "score": 98
+  }
+}

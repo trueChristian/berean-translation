@@ -1,0 +1,45 @@
+{
+  "provenance": {
+    "model": "gpt-6-luna",
+    "request_id": "83e3213f-41f3-4db4-b58c-68dbbc07de47",
+    "response_id": "chatcmpl-F0otNtPMmGRK1FFhYK5ORQXnUDPVk",
+    "usage": {
+      "completion_tokens": 1150,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 936,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 5204,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 4101,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 6354
+    }
+  },
+  "received_at": "2026-12-30T14:35:17+00:00",
+  "result": {
+    "findings": [
+      {
+        "location": "Puisi, bait yang dimulai “Ye different sects”",
+        "severity": "major",
+        "source_quote": "“Your stronger proofs divinely give,”",
+        "suggested_fix": "“Berikanlah bukti-bukti yang lebih kuat dengan pertolongan ilahi,”",
+        "translation_quote": "“Tunjukkan bukti-buktimu yang lebih kuat dari Allah,”"
+      },
+      {
+        "location": "Puisi, bait yang dimulai “In them let all mankind behold”",
+        "severity": "minor",
+        "source_quote": "“Mighty their envious woes to move,”",
+        "suggested_fix": "Terjemahkan “woes” sebagai kesengsaraan atau penderitaan, bukan kedengkian; misalnya, “Sungguh kuat menggerakkan kesengsaraan yang mereka timbulkan karena iri,”",
+        "translation_quote": "“Menggerakkan kedengkian mereka dengan dahsyat,”"
+      }
+    ],
+    "findings_complete": true,
+    "passed": false,
+    "score": 92
+  }
+}

@@ -1,0 +1,38 @@
+{
+  "provenance": {
+    "model": "gpt-6-luna",
+    "request_id": "8a2bdc28-ae99-47a0-bb28-de2f4c5483ed",
+    "response_id": "chatcmpl-F0otOhchxJ1rPwvHBPsndFcwLmYFN",
+    "usage": {
+      "completion_tokens": 962,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 761,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 6242,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 5139,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 7204
+    }
+  },
+  "received_at": "2026-12-30T14:35:37+00:00",
+  "result": {
+    "findings": [
+      {
+        "location": "Dibaji, dondoo",
+        "severity": "major",
+        "source_quote": "“the ‘secret’ has always been preserved by an apostolic succession of those who have walked and talked with God.”",
+        "suggested_fix": "Replace “Lakini ‘siri’ hiyo imehifadhiwa daima kupitia mfululizo wa mitume wa wale waliotembea na kuzungumza na Mungu” with “Lakini ‘siri’ hiyo imehifadhiwa daima kupitia mfululizo wa urithi wa kitume miongoni mwa wale waliotembea na kuzungumza na Mungu.”",
+        "translation_quote": "Lakini “siri” hiyo imehifadhiwa daima kupitia mfululizo wa mitume wa wale waliotembea na kuzungumza na Mungu."
+      }
+    ],
+    "findings_complete": true,
+    "passed": false,
+    "score": 93
+  }
+}

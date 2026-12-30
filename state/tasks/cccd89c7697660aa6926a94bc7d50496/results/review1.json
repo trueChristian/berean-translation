@@ -1,0 +1,38 @@
+{
+  "provenance": {
+    "model": "gpt-6-luna",
+    "request_id": "0b150411-1312-43de-9f82-6ec3046c238d",
+    "response_id": "chatcmpl-F0otZIuqZVrxG2d09pmjBlonfKzVJ",
+    "usage": {
+      "completion_tokens": 553,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 480,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 6113,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 5010,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 6666
+    }
+  },
+  "received_at": "2026-12-30T14:35:21+00:00",
+  "result": {
+    "findings": [
+      {
+        "location": "title",
+        "severity": "minor",
+        "source_quote": "The Wind Blows in Manitoba",
+        "suggested_fix": "Upepo Unavuma Manitoba",
+        "translation_quote": "Upepo Vuma Manitoba"
+      }
+    ],
+    "findings_complete": true,
+    "passed": true,
+    "score": 99
+  }
+}

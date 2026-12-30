@@ -1,0 +1,45 @@
+{
+  "provenance": {
+    "model": "gpt-6-luna",
+    "request_id": "031aed41-9e86-4113-b7d4-3f8522d90619",
+    "response_id": "chatcmpl-F0otN4D6SDeNgooCkEevVP1dbLiCG",
+    "usage": {
+      "completion_tokens": 944,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 778,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 3887,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 2784,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 4831
+    }
+  },
+  "received_at": "2026-12-30T14:35:18+00:00",
+  "result": {
+    "findings": [
+      {
+        "location": "Article paragraph 8, attribution to John W. Gardner",
+        "severity": "major",
+        "source_quote": "“a founding chair of Common Cause”",
+        "suggested_fix": "«en av de første styrelederne i Common Cause»",
+        "translation_quote": "«en av grunnleggerne av Common Cause»"
+      },
+      {
+        "location": "Article paragraph 8, Gardner quotation",
+        "severity": "minor",
+        "source_quote": "“every form of pleasant thumb-twiddling”",
+        "suggested_fix": "«alle former for behagelig tidsfordriv»",
+        "translation_quote": "«enhver form for behagelig tommelfingertrilling»"
+      }
+    ],
+    "findings_complete": true,
+    "passed": false,
+    "score": 93
+  }
+}

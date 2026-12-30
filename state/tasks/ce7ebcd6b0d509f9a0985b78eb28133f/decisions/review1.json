@@ -1,0 +1,21 @@
+{
+  "findings": [
+    {
+      "location": "Educare i nostri figli, frase sul poter avere cinque figli",
+      "severity": "minor",
+      "source_quote": "I would have never thought that I could have five children and be sane, let alone happy.",
+      "suggested_fix": "Non avrei mai pensato di poter avere cinque figli e restare sano di mente, figuriamoci essere felice.",
+      "translation_quote": "Non avrei mai pensato di poter avere cinque figli e restare sana di mente, figuriamoci essere felice."
+    },
+    {
+      "location": "Paragrafo finale",
+      "severity": "minor",
+      "source_quote": "It is our prayer that God would revive and refresh His people.",
+      "suggested_fix": "È nostra preghiera che Dio ravvivi e ristori il Suo popolo.",
+      "translation_quote": "È nostra preghiera che Dio ravvivi e ristorI il Suo popolo."
+    }
+  ],
+  "outcome": "quality_pass",
+  "reason": null,
+  "stage": "review1"
+}

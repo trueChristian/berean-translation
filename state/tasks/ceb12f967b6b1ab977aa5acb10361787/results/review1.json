@@ -1,0 +1,38 @@
+{
+  "provenance": {
+    "model": "gpt-6-luna",
+    "request_id": "05103c22-3724-9b0c-8a28-83231be75b6d",
+    "response_id": "chatcmpl-F0otNy4qTS429KIAla2EAeTyrIkab",
+    "usage": {
+      "completion_tokens": 630,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 512,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 5429,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 4326,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 6059
+    }
+  },
+  "received_at": "2026-12-30T14:35:22+00:00",
+  "result": {
+    "findings": [
+      {
+        "location": "HTML: poem stanza beginning “In them let all mankind behold”",
+        "severity": "major",
+        "source_quote": "“Mighty their envious woes to move,”",
+        "suggested_fix": "“তাদের ঈর্ষাকাতর দুঃখগুলোকে প্রবলভাবে আন্দোলিত করে,”",
+        "translation_quote": "“তাদের ঈর্ষাকাতর শত্রুদের মনে প্রবল ক্ষোভ জাগিয়ে,”"
+      }
+    ],
+    "findings_complete": true,
+    "passed": false,
+    "score": 93
+  }
+}

@@ -1,0 +1,38 @@
+{
+  "provenance": {
+    "model": "gpt-6-luna",
+    "request_id": "55deb89a-6101-4635-9faa-7c31ca63776a",
+    "response_id": "chatcmpl-F0otQs91KgdUu5gmylyMQJHS2k1B4",
+    "usage": {
+      "completion_tokens": 131,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 0,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 3801,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 2698,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 3932
+    }
+  },
+  "received_at": "2026-12-30T14:35:28+00:00",
+  "result": {
+    "findings": [
+      {
+        "location": "正文第7段",
+        "severity": "major",
+        "source_quote": "“sit on the pity potty.”",
+        "suggested_fix": "将“自怜的小便盆”改为更贴切地表达俏皮说法的“自怜便盆”或其他能保留原文双关意味的译法；当前译文不应把“pity”限定为小便盆的所有者。",
+        "translation_quote": "坐在“自怜的小便盆”上"
+      }
+    ],
+    "findings_complete": true,
+    "passed": false,
+    "score": 92
+  }
+}

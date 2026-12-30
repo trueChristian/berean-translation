@@ -1,0 +1,14 @@
+{
+  "findings": [
+    {
+      "location": "Conclusion, second paragraph",
+      "severity": "major",
+      "source_quote": "We are “fearfully and wonderfully made,”",
+      "suggested_fix": "استبدل العبارة المقتبسة بـ «خُلِقْنا على نحوٍ مهيبٍ وعجيبٍ» أو بصياغة عربية تنقل معنى «fearfully and wonderfully made» دون إسقاط معنى المهابة.",
+      "translation_quote": "لقد «صُنِعْنَا بِعَجِيبٍ» و«تَعَجُّبٍ»"
+    }
+  ],
+  "outcome": "quality_rejection",
+  "reason": null,
+  "stage": "review1"
+}

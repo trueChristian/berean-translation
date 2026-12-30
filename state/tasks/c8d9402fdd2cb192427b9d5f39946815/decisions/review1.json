@@ -1,0 +1,21 @@
+{
+  "findings": [
+    {
+      "location": "Puisi, bait yang dimulai “Ye different sects”",
+      "severity": "major",
+      "source_quote": "“Your stronger proofs divinely give,”",
+      "suggested_fix": "“Berikanlah bukti-bukti yang lebih kuat dengan pertolongan ilahi,”",
+      "translation_quote": "“Tunjukkan bukti-buktimu yang lebih kuat dari Allah,”"
+    },
+    {
+      "location": "Puisi, bait yang dimulai “In them let all mankind behold”",
+      "severity": "minor",
+      "source_quote": "“Mighty their envious woes to move,”",
+      "suggested_fix": "Terjemahkan “woes” sebagai kesengsaraan atau penderitaan, bukan kedengkian; misalnya, “Sungguh kuat menggerakkan kesengsaraan yang mereka timbulkan karena iri,”",
+      "translation_quote": "“Menggerakkan kedengkian mereka dengan dahsyat,”"
+    }
+  ],
+  "outcome": "quality_rejection",
+  "reason": null,
+  "stage": "review1"
+}

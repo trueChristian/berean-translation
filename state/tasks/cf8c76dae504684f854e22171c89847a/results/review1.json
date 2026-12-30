@@ -1,0 +1,38 @@
+{
+  "provenance": {
+    "model": "gpt-6-luna",
+    "request_id": "5920b735-c0e7-411c-be0d-9025c5eb97b7",
+    "response_id": "chatcmpl-F0otNag56DFCJroBWDb4Ti7NolH8Q",
+    "usage": {
+      "completion_tokens": 967,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 816,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 10603,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 9500,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 11570
+    }
+  },
+  "received_at": "2026-12-30T14:35:23+00:00",
+  "result": {
+    "findings": [
+      {
+        "location": "Conclusion, second paragraph",
+        "severity": "major",
+        "source_quote": "We are “fearfully and wonderfully made,”",
+        "suggested_fix": "استبدل العبارة المقتبسة بـ «خُلِقْنا على نحوٍ مهيبٍ وعجيبٍ» أو بصياغة عربية تنقل معنى «fearfully and wonderfully made» دون إسقاط معنى المهابة.",
+        "translation_quote": "لقد «صُنِعْنَا بِعَجِيبٍ» و«تَعَجُّبٍ»"
+      }
+    ],
+    "findings_complete": true,
+    "passed": false,
+    "score": 93
+  }
+}

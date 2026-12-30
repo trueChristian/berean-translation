@@ -1,0 +1,38 @@
+{
+  "provenance": {
+    "model": "gpt-6-luna",
+    "request_id": "b3fd18c0-52aa-49a5-9bf2-b64bcb715c71",
+    "response_id": "chatcmpl-F0otShyMVKUSnbwxSG3b0ZaJMScrV",
+    "usage": {
+      "completion_tokens": 675,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 512,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 9466,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 8363,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 10141
+    }
+  },
+  "received_at": "2026-12-30T14:35:37+00:00",
+  "result": {
+    "findings": [
+      {
+        "location": "HTML, paragraph beginning «Όταν ο Ιησούς βρίσκεται ανάμεσα στον λαό Του»",
+        "severity": "major",
+        "source_quote": "He will teach, He will convict, He will forgive, He will cleanse, He will pardon, He will bless, and He will heal.",
+        "suggested_fix": "Replace «θα pardεί» with «θα απαλλάσσει» or another clear Greek rendering of “will pardon.”",
+        "translation_quote": "Θα διδάσκει, θα ελέγχει, θα συγχωρεί, θα καθαρίζει, θα pardεί, θα ευλογεί και θα θεραπεύει."
+      }
+    ],
+    "findings_complete": true,
+    "passed": false,
+    "score": 94
+  }
+}

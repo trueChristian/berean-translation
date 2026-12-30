@@ -1,0 +1,32 @@
+{
+  "received_at": "2026-12-30T14:35:30+00:00",
+  "response": {
+    "content": "{\"findings\":[{\"location\":\"Article paragraph citing Isaiah 50:4\",\"severity\":\"major\",\"source_quote\":\"“The Lord GOD hath given me the tongue of the learned”\",\"suggested_fix\":\"Replace “en lärjunges tunga” with “en lärds tunga” to convey “the tongue of the learned.”\",\"translation_quote\":\"”Herren GUD har gett mig en lärjunges tunga”\"}],\"findings_complete\":true,\"passed\":false,\"score\":93}",
+    "content_bytes": 406,
+    "content_evidence_truncated": false,
+    "content_sha256": "13ba3037e802fbf7488656e3b32f2a224b37c87057167ba92a2c8406b87e1b0a",
+    "finish_reason": "stop",
+    "model": "gpt-6-luna",
+    "outcome": "structured_response",
+    "provider_failure": null,
+    "usage": {
+      "completion_tokens": 505,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 389,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 4203,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 3100,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 4708
+    }
+  },
+  "review_attempts": 1,
+  "stage": "review1",
+  "translation_attempts": 1
+}

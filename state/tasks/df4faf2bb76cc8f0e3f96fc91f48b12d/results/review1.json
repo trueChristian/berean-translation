@@ -1,0 +1,45 @@
+{
+  "provenance": {
+    "model": "gpt-6-luna",
+    "request_id": "4523bd45-7635-4e6c-a16a-33b8f22afa90",
+    "response_id": "chatcmpl-F0otOmGjLQfCBKxMivW4uy7lMzIsz",
+    "usage": {
+      "completion_tokens": 806,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 643,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 2569,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 1466,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 3375
+    }
+  },
+  "received_at": "2026-12-30T14:35:38+00:00",
+  "result": {
+    "findings": [
+      {
+        "location": "Diktens sjätte strof",
+        "severity": "minor",
+        "source_quote": "Can words or thoughts or actions come / From where they’ve never been?",
+        "suggested_fix": "Kan ord, tankar eller handlingar komma / från en plats där de aldrig har varit?",
+        "translation_quote": "Kan ord eller tankar eller handlingar komma / från något de aldrig varit i?"
+      },
+      {
+        "location": "Diktens nionde strof",
+        "severity": "minor",
+        "source_quote": "When you are making plans.",
+        "suggested_fix": "när du gör planer.",
+        "translation_quote": "när du planerar din framtid."
+      }
+    ],
+    "findings_complete": true,
+    "passed": true,
+    "score": 97
+  }
+}

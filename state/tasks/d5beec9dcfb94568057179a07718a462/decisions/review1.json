@@ -1,0 +1,28 @@
+{
+  "findings": [
+    {
+      "location": "“我们的目标必须是永恒的”段落，希伯来书 12:2 引文",
+      "severity": "major",
+      "source_quote": "“…Jesus … who for the joy that was set before him endured the cross…”",
+      "suggested_fix": "将引文改为忠实对应原文的“……耶稣……因那摆在前面的喜乐，忍受了十字架……”，不要加入原文没有的内容。",
+      "translation_quote": "“……耶稣……因那摆在前面的喜乐，就轻看羞辱，忍受了十字架……”"
+    },
+    {
+      "location": "“眼睛看见妇人”段落，箴言 23:31 引文",
+      "severity": "major",
+      "source_quote": "“Look not thou upon the wine when it is red, when it giveth his colour in the cup, when it moveth itself aright”",
+      "suggested_fix": "将引文限制为原文所引内容，例如：“酒发红，在杯中显色，流动顺畅时，你不可观看。”删去原文未引出的后续内容。",
+      "translation_quote": "“酒发红，在杯中闪烁，你不可观看；它下咽舒畅，末后却如蛇咬你，像毒蛇伤你。”"
+    },
+    {
+      "location": "“圣经中有如此多以食物和味觉为喻”列表，彼得前书 2:2",
+      "severity": "minor",
+      "source_quote": "“…desire the sincere milk of the word… 1Pet 2:2”",
+      "suggested_fix": "删去重复的英文书名缩写，保留中文书名及经文号：“……爱慕那纯净的灵奶……——彼得前书 2:2”。",
+      "translation_quote": "“……爱慕那纯净的灵奶……——彼得前书 1Pet 2:2”"
+    }
+  ],
+  "outcome": "quality_rejection",
+  "reason": null,
+  "stage": "review1"
+}

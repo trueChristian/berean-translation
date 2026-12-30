@@ -1,0 +1,32 @@
+{
+  "received_at": "2026-12-30T14:35:23+00:00",
+  "response": {
+    "content": "{\"findings\":[{\"location\":\"Figure caption\",\"severity\":\"minor\",\"source_quote\":\"In clinical blind tests, reflexology has never proven to be effective.\",\"suggested_fix\":\"Hierdie refleksologiekaart is ’n voorbeeld van die talle soorte heksery of ouvrou-stories wat bestaan om God se volk te mislei. In kliniese blinde toetse is refleksologie nog nooit as doeltreffend bewys nie.\",\"translation_quote\":\"In kliniese dubbelblinde toetse is refleksologie nog nooit bewys as doeltreffend nie.\"}],\"findings_complete\":true,\"passed\":true,\"score\":99}",
+    "content_bytes": 537,
+    "content_evidence_truncated": false,
+    "content_sha256": "bbb75fcc9c539987f8c2fd65b0b30d21119aeb8d38ada13ec2a11cda95075995",
+    "finish_reason": "stop",
+    "model": "gpt-6-luna",
+    "outcome": "structured_response",
+    "provider_failure": null,
+    "usage": {
+      "completion_tokens": 647,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 503,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 5079,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 3976,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 5726
+    }
+  },
+  "review_attempts": 1,
+  "stage": "review1",
+  "translation_attempts": 1
+}

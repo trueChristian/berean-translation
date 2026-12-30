@@ -1,0 +1,14 @@
+{
+  "findings": [
+    {
+      "location": "Paragraph 5",
+      "severity": "major",
+      "source_quote": "while sin rages on every hand unrebuked",
+      "suggested_fix": "Replace «الخطأ» with «الخطيئة» or «الخطية» so the sentence reads «بينما تستشري الخطيئة من كل جانب بلا توبيخ».",
+      "translation_quote": "بينما يستشري الخطأ من كل جانب بلا توبيخ"
+    }
+  ],
+  "outcome": "quality_rejection",
+  "reason": null,
+  "stage": "review1"
+}

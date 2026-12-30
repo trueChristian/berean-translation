@@ -1,0 +1,38 @@
+{
+  "provenance": {
+    "model": "gpt-6-luna",
+    "request_id": "9972b5bc-ab3c-49c5-9754-4edc28e1b862",
+    "response_id": "chatcmpl-F0otNp2KVwLAjPyLCsNlb5AHhXvRj",
+    "usage": {
+      "completion_tokens": 798,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 681,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 1992,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 889,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 2790
+    }
+  },
+  "received_at": "2026-12-30T14:35:26+00:00",
+  "result": {
+    "findings": [
+      {
+        "location": "Poem, stanza 4, line 3",
+        "severity": "minor",
+        "source_quote": "Thou hast beset – these rocks are Thee!",
+        "suggested_fix": "کہ تو نے مجھے گھیر رکھا ہے—یہ چٹانیں تو ہی ہیں!",
+        "translation_quote": "کہ تو نے مجھے گھیر رکھا ہے—یہ چٹانیں تو ہی ہے!"
+      }
+    ],
+    "findings_complete": true,
+    "passed": true,
+    "score": 97
+  }
+}

@@ -1,0 +1,32 @@
+{
+  "received_at": "2026-12-30T14:35:32+00:00",
+  "response": {
+    "content": "{\"findings\":[{\"location\":\"Point #3\",\"severity\":\"minor\",\"source_quote\":\"But who can tell, what may be the effect of a continual dropping?\",\"suggested_fix\":\"Maar wie kan zeggen wat het effect kan zijn van het voortdurend blijven druppelen?\",\"translation_quote\":\"Maar wie kan zeggen wat het effect kan zijn van voortdurend druppelen?\"}],\"findings_complete\":true,\"passed\":true,\"score\":98}",
+    "content_bytes": 384,
+    "content_evidence_truncated": false,
+    "content_sha256": "dabd6cedd1050cf8986c13aefc6a86eb11c521e86676272d3ecfe36e66d2128d",
+    "finish_reason": "stop",
+    "model": "gpt-6-luna",
+    "outcome": "structured_response",
+    "provider_failure": null,
+    "usage": {
+      "completion_tokens": 761,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 651,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 5016,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 3913,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 5777
+    }
+  },
+  "review_attempts": 1,
+  "stage": "review1",
+  "translation_attempts": 1
+}

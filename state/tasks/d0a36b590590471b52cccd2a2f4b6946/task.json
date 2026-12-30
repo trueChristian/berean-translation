@@ -5,7 +5,6 @@
   "autonomous_recovery": false,
   "base_html_sha256": null,
   "base_metadata_sha256": null,
-  "batch": "8c6bf5c7edeb4a9ea33746324f5b5d2e",
   "campaign": "auto-7b6003d0ed86329482c50ebb2647951fb6a770eaa0f8e522466c5afc2e0a1b2e",
   "created_at": "2026-12-04T12:24:35+00:00",
   "events": [
@@ -28,10 +27,46 @@
         },
         "total_tokens": 3652
       }
+    },
+    {
+      "model": "gpt-6-luna",
+      "stage": "review1",
+      "usage": {
+        "completion_tokens": 775,
+        "completion_tokens_details": {
+          "accepted_prediction_tokens": 0,
+          "audio_tokens": 0,
+          "reasoning_tokens": 551,
+          "rejected_prediction_tokens": 0
+        },
+        "prompt_tokens": 4006,
+        "prompt_tokens_details": {
+          "audio_tokens": 0,
+          "cache_write_tokens": 2903,
+          "cached_tokens": 1100
+        },
+        "total_tokens": 4781
+      }
     }
   ],
   "failure_kind": "structured_response",
-  "findings": [],
+  "findings": [
+    {
+      "location": "HTML, paragraph 9",
+      "severity": "minor",
+      "source_quote": "they arrived at the folks’ place where they were planning to stay for the night.",
+      "suggested_fix": "Λίγο πριν από την ώρα του βραδινού, έφτασαν στο σπίτι όπου θα φιλοξενούνταν για τη νύχτα.",
+      "translation_quote": "έφτασαν στο σπίτι των ανθρώπων όπου σχεδίαζαν να διανυκτερεύσουν."
+    },
+    {
+      "location": "HTML, paragraph 10",
+      "severity": "minor",
+      "source_quote": "a group of girls her age gathered in the back of the sanctuary.",
+      "suggested_fix": "είδε μια παρέα κοριτσιών στην ηλικία της μαζεμένη στο πίσω μέρος του ναού.",
+      "translation_quote": "είδε μια παρέα κοριτσιών στην ηλικία της μαζεμένα στο πίσω μέρος του ναού."
+    }
+  ],
+  "finished_at": "2026-12-30T14:35:25+00:00",
   "id": "d0a36b590590471b52cccd2a2f4b6946",
   "issue_id": "5b37aca8-4c81-5079-80f9-33af1c139beb",
   "language": "ell",
@@ -120,9 +155,11 @@
     }
   },
   "protected": false,
+  "quality_score": 97,
   "rejection_reason": "Audit the full candidate against the authoritative English and substantiate each finding",
   "review_attempts": 1,
   "review_model": "gpt-6-luna",
+  "review_model_actual": "gpt-6-luna",
   "source_snapshot": "state/sources/e65240cbd5fe13dc091157f79bcd228908de8cb5414db3906db6962e5597a285.json",
   "stage": "review1",
   "stage_budget": {
@@ -138,7 +175,7 @@
     "total_reserved_usd": 0.086835,
     "version": 1
   },
-  "status": "in_batch",
+  "status": "complete",
   "translation_attempts": 1,
   "translation_key": "985fbe25e3f7a40e65a565cf4589bca26943e4be5ebace1a9bc243969cac321f",
   "translation_model_actual": "gpt-6-luna"

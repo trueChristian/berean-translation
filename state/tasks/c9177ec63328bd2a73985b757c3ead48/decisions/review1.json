@@ -1,0 +1,14 @@
+{
+  "findings": [
+    {
+      "location": "الفقرة التي تبدأ بـ«يفضل كثيرون اعتباره مجرد جريمة صغيرة بحق الجسد»",
+      "severity": "major",
+      "source_quote": "“…men shall be … lovers of pleasures more than lovers of God –2 Timothy 3:2-4.”",
+      "suggested_fix": "استبدل «محبين للذات أكثر من محبتهم لله» بـ«محبين للملذات أكثر من محبتهم لله» في الاقتباس.",
+      "translation_quote": "«…يكون الناس … محبين للذات أكثر من محبتهم لله» – تيموثاوس الثانية 3:2-4."
+    }
+  ],
+  "outcome": "quality_rejection",
+  "reason": null,
+  "stage": "review1"
+}

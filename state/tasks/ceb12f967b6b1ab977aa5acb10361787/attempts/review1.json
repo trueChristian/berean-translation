@@ -1,0 +1,32 @@
+{
+  "received_at": "2026-12-30T14:35:22+00:00",
+  "response": {
+    "content": "{\"findings\":[{\"location\":\"HTML: poem stanza beginning “In them let all mankind behold”\",\"severity\":\"major\",\"source_quote\":\"“Mighty their envious woes to move,”\",\"suggested_fix\":\"“তাদের ঈর্ষাকাতর দুঃখগুলোকে প্রবলভাবে আন্দোলিত করে,”\",\"translation_quote\":\"“তাদের ঈর্ষাকাতর শত্রুদের মনে প্রবল ক্ষোভ জাগিয়ে,”\"}],\"findings_complete\":true,\"passed\":false,\"score\":93}",
+    "content_bytes": 547,
+    "content_evidence_truncated": false,
+    "content_sha256": "3fd4ef3f090d2d681af5f2047e1d3c7b62c75239d773270ded7e2eb1014492d7",
+    "finish_reason": "stop",
+    "model": "gpt-6-luna",
+    "outcome": "structured_response",
+    "provider_failure": null,
+    "usage": {
+      "completion_tokens": 630,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 512,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 5429,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 4326,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 6059
+    }
+  },
+  "review_attempts": 1,
+  "stage": "review1",
+  "translation_attempts": 1
+}
