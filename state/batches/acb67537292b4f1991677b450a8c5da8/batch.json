@@ -1,0 +1,22 @@
+{
+  "campaign": "auto-7b6003d0ed86329482c50ebb2647951fb6a770eaa0f8e522466c5afc2e0a1b2e",
+  "created_at": "2026-12-30T11:30:09+00:00",
+  "custom_ids": [
+    "c7a198e8b5a8bf2c46e983dd6e5f2e75:translate",
+    "c89ce2ab5cea5d441b77eedaf4fc22e2:translate",
+    "c8ac8a670944dc94b720eb2788eba8ea:translate"
+  ],
+  "id": "acb67537292b4f1991677b450a8c5da8",
+  "input_file_id": null,
+  "model": "gpt-6-luna",
+  "payload_sha256": "4c13357c77fe0e11931a77b40fcced953afc61c12cb4d812c4c7f9b84cd736f4",
+  "remote_id": null,
+  "reserved_usd": 0.015448,
+  "stage": "translate",
+  "status": "prepared",
+  "tasks": [
+    "c7a198e8b5a8bf2c46e983dd6e5f2e75",
+    "c89ce2ab5cea5d441b77eedaf4fc22e2",
+    "c8ac8a670944dc94b720eb2788eba8ea"
+  ]
+}
