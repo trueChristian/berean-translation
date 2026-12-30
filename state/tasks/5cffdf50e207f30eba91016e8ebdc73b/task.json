@@ -5,7 +5,6 @@
   "autonomous_recovery": true,
   "base_html_sha256": null,
   "base_metadata_sha256": null,
-  "batch": "fa7e063539204952b09b806b7f3b27a5",
   "campaign": "auto-7b9c12451d352a1f1128d16bfa26db6c5af959879135d389c52d5a7937e41652",
   "created_at": "2026-12-07T08:26:57+00:00",
   "events": [
@@ -48,81 +47,31 @@
         },
         "total_tokens": 9431
       }
+    },
+    {
+      "model": "gpt-6.1-sol",
+      "stage": "review2",
+      "usage": {
+        "completion_tokens": 62,
+        "completion_tokens_details": {
+          "accepted_prediction_tokens": 0,
+          "audio_tokens": 0,
+          "reasoning_tokens": 30,
+          "rejected_prediction_tokens": 0
+        },
+        "prompt_tokens": 5667,
+        "prompt_tokens_details": {
+          "audio_tokens": 0,
+          "cache_write_tokens": 5664,
+          "cached_tokens": 0
+        },
+        "total_tokens": 5729
+      }
     }
   ],
   "failure_kind": "structured_response",
-  "findings": [
-    {
-      "location": "source.html / translation.html — lyrics, first stanza, fourth line",
-      "severity": "major",
-      "source_quote": "For our use Thy folds prepare:",
-      "suggested_fix": "Replace the line with «Ετοίμασε τις μάντρες σου για εμάς:<br>». Here “folds” means sheepfolds, not sheep.",
-      "translation_quote": "Και ετοίμασε τα πρόβατά σου για εμάς:"
-    },
-    {
-      "location": "source.html / translation.html — lyrics, first stanza, third line",
-      "severity": "major",
-      "source_quote": "In Thy pleasant pastures feed us,",
-      "suggested_fix": "Replace the line with «Στα όμορφα βοσκοτόπια σου θρέψε μας,<br>», preserving whose pastures they are and the request to be fed.",
-      "translation_quote": "Στις ευχάριστες βοσκές μας βόσκησέ μας,"
-    },
-    {
-      "location": "source.html / translation.html — paragraph beginning “I wish we would sing”",
-      "severity": "major",
-      "source_quote": "It’s been a long time since we have.",
-      "suggested_fix": "Replace the italicized sentence with «Έχει περάσει πολύς καιρός από τότε που το τραγουδήσαμε.» The Greek currently suggests hours rather than a long interval between occasions.",
-      "translation_quote": "Πέρασε πολλή ώρα από τότε που το τραγουδήσαμε."
-    },
-    {
-      "location": "translation.html — hymn title in the third prose paragraph, Ellie's request, h3, and first lyric line",
-      "severity": "minor",
-      "source_quote": "Saviour, Like a Shepherd Lead Us",
-      "suggested_fix": "At all four occurrences, replace the nominative address «Σωτήρας» with the vocative «Σωτήρα», preserving surrounding tags and quotation marks.",
-      "translation_quote": "Σωτήρας, σαν Ποιμένας, οδήγησέ μας / Σωτήρας, σαν Ποιμένας οδήγησέ μας,"
-    },
-    {
-      "location": "translation.html — paragraph beginning “Yes, I will ask him”",
-      "severity": "minor",
-      "source_quote": "She followed Grandpa out the door and as he walked across the porch",
-      "suggested_fix": "Replace the corresponding clause with «Ακολούθησε τον παππού έξω από την πόρτα και, καθώς εκείνος διέσχιζε τη βεράντα,».",
-      "translation_quote": "Ακολούθησε τον παππού μέχρι την πόρτα και καθώς αυτός περπατούσε στην πόρτα του σπιτιού"
-    },
-    {
-      "location": "translation.html — paragraph beginning “Ellie could scarcely wait”",
-      "severity": "minor",
-      "source_quote": "Ellie could scarcely wait for church the following Sunday.",
-      "suggested_fix": "Replace the sentence with «Η Έλι ανυπομονούσε να πάει στην εκκλησία την επόμενη Κυριακή.»",
-      "translation_quote": "Η Έλι μόλις περίμενε την επόμενη Κυριακή με ανυπομονησία."
-    },
-    {
-      "location": "translation.html — image alt attribute",
-      "severity": "minor",
-      "source_quote": "Pink cosmos flowers against a softly blurred background",
-      "suggested_fix": "Replace only the alt value with «Ροζ λουλούδια κόσμος με φόντο απαλά θολωμένο».",
-      "translation_quote": "Ροζ άνθη κοσμούς πάνω σε απαλώς θολό φόντο"
-    },
-    {
-      "location": "translation.html — third prose paragraph and Sunday-morning singing paragraph",
-      "severity": "minor",
-      "source_quote": "the song leaders all sat / The first and second songs / as a Shepherd and a Friend",
-      "suggested_fix": "Correct the respective phrases to «οι υπεύθυνοι των τραγουδιών κάθονταν όλοι», «Το πρώτο και το δεύτερο τραγούδι ήταν άγνωστα σε εκείνη» and «ως ποιμένα και φίλου».",
-      "translation_quote": "οι υπεύθυνοι των τραγουδιών καθόταν όλοι / Τα πρώτα και δεύτερα τραγούδια / ως ποιμένα και φίλο"
-    },
-    {
-      "location": "translation.html — lyrics, first stanza, second line",
-      "severity": "minor",
-      "source_quote": "Much we need Thy tender care.",
-      "suggested_fix": "Replace the line with «Πολύ χρειαζόμαστε την τρυφερή σου φροντίδα.<br>».",
-      "translation_quote": "Πολύ χρειάζόμαστε τη τρυφερή σου φροντίδα."
-    },
-    {
-      "location": "translation.html — lyrics, second stanza, first line",
-      "severity": "minor",
-      "source_quote": "We are Thine, do Thou befriend us,",
-      "suggested_fix": "Replace the line with «Είμαστε δικοί σου, στάσου φίλος μας,<br>», retaining the request for friendship rather than changing it into a form of address and a request for care.",
-      "translation_quote": "Είμαστε δικοί σου, φίλε μας, φρόντισε μας,"
-    }
-  ],
+  "findings": [],
+  "finished_at": "2026-12-30T17:35:02+00:00",
   "id": "5cffdf50e207f30eba91016e8ebdc73b",
   "issue_id": "0fc3e612-5622-5b7c-987c-9dca3404fcb5",
   "language": "ell",
@@ -211,7 +160,7 @@
     }
   },
   "protected": false,
-  "quality_score": 87,
+  "quality_score": 98,
   "rejection_reason": "Audit the full candidate against the authoritative English and substantiate each finding",
   "review_attempts": 2,
   "review_model": "gpt-6.1-sol",
@@ -230,7 +179,7 @@
     "total_reserved_usd": 0.72173,
     "version": 1
   },
-  "status": "in_batch",
+  "status": "complete",
   "translation_attempts": 1,
   "translation_key": "d141263ef5e8a0b21b848818d2926b208c06eeac97c84e44af137498d97ac1dd",
   "translation_model_actual": "gpt-6.1-sol"
