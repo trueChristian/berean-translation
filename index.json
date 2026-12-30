@@ -19342,6 +19342,34 @@
     {
       "ai_notice_required": true,
       "direction": "ltr",
+      "html": "content/afr/articles/f3b6d2e3-f25b-42da-a140-5208ab236aa7.html",
+      "html_sha256": "6142aae1162578f5960562e40acc2ccb413161a1437be4c6534b303cfdd2ceda",
+      "human_reviewed": false,
+      "id": "f3b6d2e3-f25b-42da-a140-5208ab236aa7",
+      "images": [
+        {
+          "alt": "Illustrasie van ’n man wat vir ’n versamelde skare preek.",
+          "public_path": "/images/articles/f3b6d2e3-f25b-42da-a140-5208ab236aa7-1.jpg"
+        }
+      ],
+      "issue_id": "5f14401b-358f-4995-8dfe-a5c590c7cf33",
+      "language": "afr",
+      "language_tag": "af",
+      "metadata": "content/afr/articles/f3b6d2e3-f25b-42da-a140-5208ab236aa7.json",
+      "metadata_sha256": "92ee2403d5d759d213498dc21abca13bb1859dfc076eec5688472414a55902a1",
+      "provider": "OpenAI",
+      "review_model": "gpt-6.1-sol",
+      "section": null,
+      "source_revision": "ccefc5a5c3d79409cc78319f94b5490718d30670",
+      "source_translation_key": "3000230837303a0be2d709f5a6bcf7763021e48e9bd48f6efcbc7776bf9165ee",
+      "status": "ready",
+      "subtitle": null,
+      "title": "Die vroeë Christendom",
+      "translation_model": "gpt-6.1-sol"
+    },
+    {
+      "ai_notice_required": true,
+      "direction": "ltr",
       "html": "content/afr/articles/f3dc712f-f89d-476b-9cc6-f94dc67a339d.html",
       "html_sha256": "f7efa113b82117b4c704a605436836444432adba866309fc87b54291c5d9e42e",
       "human_reviewed": false,
@@ -253885,6 +253913,38 @@
       "subtitle": null,
       "title": "Gled deg sammen med henne",
       "translation_model": "gpt-6-luna"
+    },
+    {
+      "ai_notice_required": true,
+      "direction": "ltr",
+      "html": "content/nob/articles/1140eb64-3891-46b1-9b3f-df09e2c02405.html",
+      "html_sha256": "a2fb2b5149788a783a45df0f488180ea78699ce69e6518dc8a83b95d5309a707",
+      "human_reviewed": false,
+      "id": "1140eb64-3891-46b1-9b3f-df09e2c02405",
+      "images": [
+        {
+          "alt": "Våte, svarte steiner og en rosa tulipan på en mørk, reflekterende flate",
+          "public_path": "/images/articles/1140eb64-3891-46b1-9b3f-df09e2c02405-1.jpg"
+        },
+        {
+          "alt": "Et utvalg tørkede urter og teer i runde treskåler",
+          "public_path": "/images/articles/1140eb64-3891-46b1-9b3f-df09e2c02405-2.jpg"
+        }
+      ],
+      "issue_id": "5b37aca8-4c81-5079-80f9-33af1c139beb",
+      "language": "nob",
+      "language_tag": "nb",
+      "metadata": "content/nob/articles/1140eb64-3891-46b1-9b3f-df09e2c02405.json",
+      "metadata_sha256": "09e742ccf738aa5b2a5066afcdb57e9d7bba5db0fd650885d1ee89af60ef52d3",
+      "provider": "OpenAI",
+      "review_model": "gpt-6.1-sol",
+      "section": "UTVALGT ARTIKKEL",
+      "source_revision": "ccefc5a5c3d79409cc78319f94b5490718d30670",
+      "source_translation_key": "f9ce01e9481ef7fd15de40f092892d57626f0060453fa06f0ddfa2a9c90bc75b",
+      "status": "ready",
+      "subtitle": null,
+      "title": "Er alle alternative medisiner og behandlingsformer like?",
+      "translation_model": "gpt-6.1-sol"
     },
     {
       "ai_notice_required": true,

@@ -5,7 +5,6 @@
   "autonomous_recovery": true,
   "base_html_sha256": null,
   "base_metadata_sha256": null,
-  "batch": "2b89c7606aa6459f99c1a21b4ccbca7e",
   "campaign": "auto-2153cc955abcc6a548b3d236844279165d0a0bf64bbe414ba0e0b8a3d50413d2",
   "created_at": "2026-12-30T16:12:04+00:00",
   "events": [
@@ -28,18 +27,31 @@
         },
         "total_tokens": 7296
       }
+    },
+    {
+      "model": "gpt-6.1-sol",
+      "stage": "review2",
+      "usage": {
+        "completion_tokens": 104,
+        "completion_tokens_details": {
+          "accepted_prediction_tokens": 0,
+          "audio_tokens": 0,
+          "reasoning_tokens": 72,
+          "rejected_prediction_tokens": 0
+        },
+        "prompt_tokens": 5098,
+        "prompt_tokens_details": {
+          "audio_tokens": 0,
+          "cache_write_tokens": 3995,
+          "cached_tokens": 1100
+        },
+        "total_tokens": 5202
+      }
     }
   ],
   "failure_kind": "structured_response",
-  "findings": [
-    {
-      "location": "Part 2, stanza 2, line 1",
-      "severity": "major",
-      "source_quote": "The few that truly call thee Lord,",
-      "suggested_fix": "Die paar wat U waarlik Here noem,",
-      "translation_quote": "Die paar wat U waarlik Here noem,"
-    }
-  ],
+  "findings": [],
+  "finished_at": "2026-12-30T16:52:54+00:00",
   "id": "a4f1294fb7d38e23bcd4f5e607a5f032",
   "issue_id": "5f14401b-358f-4995-8dfe-a5c590c7cf33",
   "language": "afr",
@@ -128,9 +140,11 @@
     }
   },
   "protected": false,
+  "quality_score": 98,
   "rejection_reason": "Audit the full candidate against the authoritative English and substantiate each finding",
   "review_attempts": 1,
   "review_model": "gpt-6.1-sol",
+  "review_model_actual": "gpt-6.1-sol",
   "source_snapshot": "state/sources/abbaaafa39af77fe53805be7b4a265ab0b36e50c44918962bee569152b21cc99.json",
   "stage": "review2",
   "stage_budget": {
@@ -144,7 +158,7 @@
     "total_reserved_usd": 0.555474,
     "version": 1
   },
-  "status": "in_batch",
+  "status": "complete",
   "translation_attempts": 1,
   "translation_key": "3000230837303a0be2d709f5a6bcf7763021e48e9bd48f6efcbc7776bf9165ee",
   "translation_model_actual": "gpt-6.1-sol"
