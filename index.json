@@ -83564,6 +83564,34 @@
     {
       "ai_notice_required": true,
       "direction": "ltr",
+      "html": "content/deu/articles/7783f526-dda5-4e3d-8f54-9840aa68a419.html",
+      "html_sha256": "d14ce732461ca9f8ad0c08725379bfc50a437a5af902f60a60a8a4c1dc2ac829",
+      "human_reviewed": false,
+      "id": "7783f526-dda5-4e3d-8f54-9840aa68a419",
+      "images": [
+        {
+          "alt": "Notenblatt zu Blessed Assurance, Jesus Is Mine",
+          "public_path": "/images/articles/7783f526-dda5-4e3d-8f54-9840aa68a419-1.png"
+        }
+      ],
+      "issue_id": "5b37aca8-4c81-5079-80f9-33af1c139beb",
+      "language": "deu",
+      "language_tag": "de",
+      "metadata": "content/deu/articles/7783f526-dda5-4e3d-8f54-9840aa68a419.json",
+      "metadata_sha256": "73e7086bdf1f596e85c31f0a88bc86c934fe145965cb94a93f85c5f5ddafb4d1",
+      "provider": "OpenAI",
+      "review_model": "gpt-6.1-sol",
+      "section": "GESCHICHTE DES KIRCHENLIEDES",
+      "source_revision": "ccefc5a5c3d79409cc78319f94b5490718d30670",
+      "source_translation_key": "0ea1ebb825817c9400b89219418ac3b672692f3265fe797ef71d5ffd972d635c",
+      "status": "ready",
+      "subtitle": null,
+      "title": "Selige Gewissheit",
+      "translation_model": "gpt-6.1-sol"
+    },
+    {
+      "ai_notice_required": true,
+      "direction": "ltr",
       "html": "content/deu/articles/7793006e-9b0e-4ad7-a803-59c7b9e16969.html",
       "html_sha256": "4002b0119e8cb0db0ae3f8d65974dca6723a6a50b7d6c25108c26069944c1972",
       "human_reviewed": false,
@@ -177341,6 +177369,38 @@
     {
       "ai_notice_required": true,
       "direction": "ltr",
+      "html": "content/ind/articles/6f2a677e-f161-4cf2-af5d-58fb97254702.html",
+      "html_sha256": "e5fdfacb8cfc7ece86c3147f7c6b655e643c4634ed68d141c582075b5e6e11f1",
+      "human_reviewed": false,
+      "id": "6f2a677e-f161-4cf2-af5d-58fb97254702",
+      "images": [
+        {
+          "alt": "Tanaman taman di sekitar ambang pintu batu.",
+          "public_path": "/images/articles/6f2a677e-f161-4cf2-af5d-58fb97254702-1.jpg"
+        },
+        {
+          "alt": "Entri kamus bahasa Yunani untuk charis.",
+          "public_path": "/images/articles/6f2a677e-f161-4cf2-af5d-58fb97254702-2.jpg"
+        }
+      ],
+      "issue_id": "5f14401b-358f-4995-8dfe-a5c590c7cf33",
+      "language": "ind",
+      "language_tag": "id",
+      "metadata": "content/ind/articles/6f2a677e-f161-4cf2-af5d-58fb97254702.json",
+      "metadata_sha256": "84f56e885ab8eac1c58c22c3f620d74bc21d60eb7c020afcb7cfb4a8d387a114",
+      "provider": "OpenAI",
+      "review_model": "gpt-6.1-sol",
+      "section": null,
+      "source_revision": "ccefc5a5c3d79409cc78319f94b5490718d30670",
+      "source_translation_key": "e1342296e877cd583da92cba2cd1a933be7785b834aeb91b5bc8e846a104f830",
+      "status": "ready",
+      "subtitle": null,
+      "title": "Gereja Organik yang Bersemangat",
+      "translation_model": "gpt-6.1-sol"
+    },
+    {
+      "ai_notice_required": true,
+      "direction": "ltr",
       "html": "content/ind/articles/6f528c85-5ee6-4ccd-804f-63652b5c3a1d.html",
       "html_sha256": "b7c6e1a0586f440046f9dfd63f22dbfe84a6ab9abf9ea80739f2d4e467e3f7e7",
       "human_reviewed": false,
@@ -222322,6 +222382,34 @@
       "status": "ready",
       "subtitle": null,
       "title": "남성의 단정한 옷차림",
+      "translation_model": "gpt-6.1-sol"
+    },
+    {
+      "ai_notice_required": true,
+      "direction": "ltr",
+      "html": "content/kor/articles/c865ee9b-c60f-4a93-915e-091fc7d6eae0.html",
+      "html_sha256": "41e91b5a1d858079fae47a606abe7882f1033c6e2b58860cf7219f1de00bfc37",
+      "human_reviewed": false,
+      "id": "c865ee9b-c60f-4a93-915e-091fc7d6eae0",
+      "images": [
+        {
+          "alt": "애버크롬비 앤드 피치 매장 앞을 지나며 십자가를 지고 가는 사람",
+          "public_path": "/images/articles/c865ee9b-c60f-4a93-915e-091fc7d6eae0-1.png"
+        }
+      ],
+      "issue_id": "5ba8507d-53a4-5863-9900-c3f62898ad44",
+      "language": "kor",
+      "language_tag": "ko",
+      "metadata": "content/kor/articles/c865ee9b-c60f-4a93-915e-091fc7d6eae0.json",
+      "metadata_sha256": "1063b3a056ddc93bbf6c8233b31b1e1124cab9ac8e7aed57f08c9df22657193c",
+      "provider": "OpenAI",
+      "review_model": "gpt-6.1-sol",
+      "section": null,
+      "source_revision": "ccefc5a5c3d79409cc78319f94b5490718d30670",
+      "source_translation_key": "8c6f43e949e1f0f55559b85aaf46cc1f4af646e19fca889a9944eb1b377ecb81",
+      "status": "ready",
+      "subtitle": null,
+      "title": "그리스도의 참된 십자가란 무엇인가",
       "translation_model": "gpt-6.1-sol"
     },
     {
@@ -347539,6 +347627,38 @@
     {
       "ai_notice_required": true,
       "direction": "ltr",
+      "html": "content/swe/articles/6f2a677e-f161-4cf2-af5d-58fb97254702.html",
+      "html_sha256": "c86c78ad02025e6d56b1105e6dcea60a7f42c44abdb100423854533363382760",
+      "human_reviewed": false,
+      "id": "6f2a677e-f161-4cf2-af5d-58fb97254702",
+      "images": [
+        {
+          "alt": "Trädgårdsväxter kring en dörröppning av sten.",
+          "public_path": "/images/articles/6f2a677e-f161-4cf2-af5d-58fb97254702-1.jpg"
+        },
+        {
+          "alt": "Grekisk ordboksartikel för charis.",
+          "public_path": "/images/articles/6f2a677e-f161-4cf2-af5d-58fb97254702-2.jpg"
+        }
+      ],
+      "issue_id": "5f14401b-358f-4995-8dfe-a5c590c7cf33",
+      "language": "swe",
+      "language_tag": "sv",
+      "metadata": "content/swe/articles/6f2a677e-f161-4cf2-af5d-58fb97254702.json",
+      "metadata_sha256": "41c9735a618c09e4c6605928571e0bff4447424f5f4d4dea920aa300f3a0b98a",
+      "provider": "OpenAI",
+      "review_model": "gpt-6.1-sol",
+      "section": null,
+      "source_revision": "ccefc5a5c3d79409cc78319f94b5490718d30670",
+      "source_translation_key": "e1342296e877cd583da92cba2cd1a933be7785b834aeb91b5bc8e846a104f830",
+      "status": "ready",
+      "subtitle": null,
+      "title": "Den livfulla, organiska kyrkan",
+      "translation_model": "gpt-6.1-sol"
+    },
+    {
+      "ai_notice_required": true,
+      "direction": "ltr",
       "html": "content/swe/articles/6f528c85-5ee6-4ccd-804f-63652b5c3a1d.html",
       "html_sha256": "d5d4635c841a4f843cd3a5abf87f1ed94c28edeaee269f0a4c115383e2a42651",
       "human_reviewed": false,
@@ -348268,6 +348388,34 @@
       "subtitle": null,
       "title": "Vänlighetens kraft",
       "translation_model": "gpt-6-luna"
+    },
+    {
+      "ai_notice_required": true,
+      "direction": "ltr",
+      "html": "content/swe/articles/7783f526-dda5-4e3d-8f54-9840aa68a419.html",
+      "html_sha256": "4273f08684db229d367ef35540fa809e076fa0aec0693d851daf504b2d10a7ee",
+      "human_reviewed": false,
+      "id": "7783f526-dda5-4e3d-8f54-9840aa68a419",
+      "images": [
+        {
+          "alt": "Noter till Blessed Assurance, Jesus Is Mine",
+          "public_path": "/images/articles/7783f526-dda5-4e3d-8f54-9840aa68a419-1.png"
+        }
+      ],
+      "issue_id": "5b37aca8-4c81-5079-80f9-33af1c139beb",
+      "language": "swe",
+      "language_tag": "sv",
+      "metadata": "content/swe/articles/7783f526-dda5-4e3d-8f54-9840aa68a419.json",
+      "metadata_sha256": "c9407a5d01629c5ea540b46695c3df99836ff477d2bbf5c33194f644f250b59d",
+      "provider": "OpenAI",
+      "review_model": "gpt-6.1-sol",
+      "section": "Hymnhistoria",
+      "source_revision": "ccefc5a5c3d79409cc78319f94b5490718d30670",
+      "source_translation_key": "0ea1ebb825817c9400b89219418ac3b672692f3265fe797ef71d5ffd972d635c",
+      "status": "ready",
+      "subtitle": null,
+      "title": "Saliga visshet",
+      "translation_model": "gpt-6.1-sol"
     },
     {
       "ai_notice_required": true,

@@ -5,7 +5,6 @@
   "autonomous_recovery": true,
   "base_html_sha256": null,
   "base_metadata_sha256": null,
-  "batch": "e315eaea4ab44538af78ad85fe9c522a",
   "campaign": "auto-55f0d60350162d7a22be4eaf651dc4684c3bbf1ffe1bc92386e36a31c02ec207",
   "created_at": "2026-12-29T21:09:48+00:00",
   "events": [
@@ -28,18 +27,31 @@
         },
         "total_tokens": 6830
       }
+    },
+    {
+      "model": "gpt-6.1-sol",
+      "stage": "review2",
+      "usage": {
+        "completion_tokens": 71,
+        "completion_tokens_details": {
+          "accepted_prediction_tokens": 0,
+          "audio_tokens": 0,
+          "reasoning_tokens": 39,
+          "rejected_prediction_tokens": 0
+        },
+        "prompt_tokens": 4768,
+        "prompt_tokens_details": {
+          "audio_tokens": 0,
+          "cache_write_tokens": 3665,
+          "cached_tokens": 1100
+        },
+        "total_tokens": 4839
+      }
     }
   ],
   "failure_kind": "structured_response",
-  "findings": [
-    {
-      "location": "Figure caption, credit labels",
-      "severity": "major",
-      "source_quote": "“Words: Fanny J. Crosby, 1873 / Lyrics: Phoebe P. Knapp, 1873”",
-      "suggested_fix": "Keep the credit labels faithful to the printed source: change “Musik:” to “Sångtext:” (or another accurate Swedish rendering of “Lyrics:”).",
-      "translation_quote": "“Text: Fanny J. Crosby, 1873 / Musik: Phoebe P. Knapp, 1873”"
-    }
-  ],
+  "findings": [],
+  "finished_at": "2026-12-30T05:07:23+00:00",
   "id": "095b698517a1478152d9b0f34150d678",
   "issue_id": "5b37aca8-4c81-5079-80f9-33af1c139beb",
   "language": "swe",
@@ -128,9 +140,11 @@
     }
   },
   "protected": false,
+  "quality_score": 99,
   "rejection_reason": "Audit the full candidate against the authoritative English and substantiate each finding",
   "review_attempts": 1,
   "review_model": "gpt-6.1-sol",
+  "review_model_actual": "gpt-6.1-sol",
   "source_snapshot": "state/sources/5ee389dfae32f4e307fcb6d5490eeed79870be18d1dfd48827e80861261ea29f.json",
   "stage": "review2",
   "stage_budget": {
@@ -144,7 +158,7 @@
     "total_reserved_usd": 0.557883,
     "version": 1
   },
-  "status": "in_batch",
+  "status": "complete",
   "translation_attempts": 1,
   "translation_key": "0ea1ebb825817c9400b89219418ac3b672692f3265fe797ef71d5ffd972d635c",
   "translation_model_actual": "gpt-6.1-sol"
