@@ -5,7 +5,6 @@
   "autonomous_recovery": false,
   "base_html_sha256": null,
   "base_metadata_sha256": null,
-  "batch": "c99f3d0c048c4135b4113380c1416408",
   "campaign": "auto-7b6003d0ed86329482c50ebb2647951fb6a770eaa0f8e522466c5afc2e0a1b2e",
   "created_at": "2026-12-04T12:24:36+00:00",
   "events": [
@@ -48,18 +47,46 @@
         },
         "total_tokens": 6401
       }
+    },
+    {
+      "model": "gpt-6-luna",
+      "stage": "review2",
+      "usage": {
+        "completion_tokens": 770,
+        "completion_tokens_details": {
+          "accepted_prediction_tokens": 0,
+          "audio_tokens": 0,
+          "reasoning_tokens": 531,
+          "rejected_prediction_tokens": 0
+        },
+        "prompt_tokens": 4459,
+        "prompt_tokens_details": {
+          "audio_tokens": 0,
+          "cache_write_tokens": 3356,
+          "cached_tokens": 1100
+        },
+        "total_tokens": 5229
+      }
     }
   ],
   "failure_kind": "structured_response",
   "findings": [
     {
-      "location": "HTML/metadata contract",
-      "severity": "critical",
-      "source_quote": "",
-      "suggested_fix": "HTML structure, IDs, links, or immutable attributes changed; first difference at signature[54]: source /article[1]/p[9] ('end', 'p'); translation /article[1]/p[9]/em[1] ('start', 'em', ())",
-      "translation_quote": ""
+      "location": "Overview, paragraphs 3 and 8",
+      "severity": "minor",
+      "source_quote": "“200 gospel songs”; “A smaller proportion of the selections are gospel songs”",
+      "suggested_fix": "Use “cantos evangélicos” in both places to preserve the hymn-book genre rather than suggest songs specifically for evangelism.",
+      "translation_quote": "“200 canciones de evangelización”; “Una proporción menor de las selecciones son canciones de evangelización”"
+    },
+    {
+      "location": "Overview, paragraph 9",
+      "severity": "minor",
+      "source_quote": "“songwriters who could exquisitely hymn the infinite excellencies of God’s character”",
+      "suggested_fix": "Replace “compositores de canciones que podían cantar con exquisita belleza” with “compositores que podían plasmar en himnos, con exquisita belleza, las infinitas excelencias del carácter de Dios.”",
+      "translation_quote": "“compositores de canciones que podían cantar con exquisita belleza las infinitas excelencias del carácter de Dios”"
     }
   ],
+  "finished_at": "2026-12-30T19:49:50+00:00",
   "id": "ebe6e4f059d0668c3828c71b75d0b79c",
   "issue_id": "5ba8507d-53a4-5863-9900-c3f62898ad44",
   "language": "spa",
@@ -148,9 +175,11 @@
     }
   },
   "protected": false,
+  "quality_score": 96,
   "rejection_reason": "Audit the full candidate against the authoritative English and substantiate each finding",
   "review_attempts": 1,
   "review_model": "gpt-6-luna",
+  "review_model_actual": "gpt-6-luna",
   "source_snapshot": "state/sources/d3b0eac503a248e9a7b9f2332e426f84d2a2cd0f857b5396f19997ca465015bc.json",
   "stage": "review2",
   "stage_budget": {
@@ -166,7 +195,7 @@
     "total_reserved_usd": 0.087588,
     "version": 1
   },
-  "status": "in_batch",
+  "status": "complete",
   "translation_attempts": 2,
   "translation_key": "464bff5cb1f718341fd59308e21f4e4922bccd97440ce7d7bd23ac63da1ac424",
   "translation_model_actual": "gpt-6-luna"

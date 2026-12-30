@@ -1,0 +1,32 @@
+{
+  "received_at": "2026-12-30T19:49:51+00:00",
+  "response": {
+    "content": "{\"findings\":[{\"location\":\"नीतिवचन 31:10 का उद्धरण\",\"severity\":\"major\",\"source_quote\":\"Who can find a virtuous woman? for her price is far above rubies.\",\"suggested_fix\":\"<p><em>भली स्त्री किसको मिल सकती है? उसका मूल्य माणिकों से भी बढ़कर है।</em></p>\",\"translation_quote\":\"भली स्त्री किसको मिल सकती है? उसका मूल्य मूँगों से भी बढ़कर है।\"},{\"location\":\"पद 29, 2 पतरस का संदर्भ\",\"severity\":\"major\",\"source_quote\":\"2 Peter 1:57\",\"suggested_fix\":\"संदर्भ के अंकों को स्रोत के अनुसार रखें: “2 पतरस 1:57”।\",\"translation_quote\":\"2 पतरस 1:5-7\"},{\"location\":\"पद 30 का उद्धरण और उसकी व्याख्या\",\"severity\":\"minor\",\"source_quote\":\"Favor is deceitful, and beauty is vain; ... outward and physical pleasure or attractiveness\",\"suggested_fix\":\"“Favor” को “मोहकता” या “आकर्षण” कहें, ताकि वह “beauty” से अलग रहे; उदाहरण: “मोहकता छलनेवाली और सुन्दरता व्यर्थ है।” व्याख्या में भी उसी भेद को बनाए रखें।\",\"translation_quote\":\"सुन्दरता छलनेवाली और शोभा व्यर्थ है; ... बाहरी और शारीरिक सुख या आकर्षण\"}],\"findings_complete\":true,\"passed\":false,\"score\":90}",
+    "content_bytes": 1760,
+    "content_evidence_truncated": false,
+    "content_sha256": "838ba88c49006c0958d35db84700293abea5675037c69b47dc9cd54dee9b7170",
+    "finish_reason": "stop",
+    "model": "gpt-6-luna",
+    "outcome": "structured_response",
+    "provider_failure": null,
+    "usage": {
+      "completion_tokens": 1035,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 687,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 15372,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 14269,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 16407
+    }
+  },
+  "review_attempts": 1,
+  "stage": "review2",
+  "translation_attempts": 2
+}

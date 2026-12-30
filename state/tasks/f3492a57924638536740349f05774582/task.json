@@ -5,7 +5,6 @@
   "autonomous_recovery": false,
   "base_html_sha256": null,
   "base_metadata_sha256": null,
-  "batch": "c99f3d0c048c4135b4113380c1416408",
   "campaign": "auto-7b6003d0ed86329482c50ebb2647951fb6a770eaa0f8e522466c5afc2e0a1b2e",
   "created_at": "2026-12-04T12:24:36+00:00",
   "events": [
@@ -48,18 +47,53 @@
         },
         "total_tokens": 10996
       }
+    },
+    {
+      "model": "gpt-6-luna",
+      "stage": "review2",
+      "usage": {
+        "completion_tokens": 967,
+        "completion_tokens_details": {
+          "accepted_prediction_tokens": 0,
+          "audio_tokens": 0,
+          "reasoning_tokens": 673,
+          "rejected_prediction_tokens": 0
+        },
+        "prompt_tokens": 7612,
+        "prompt_tokens_details": {
+          "audio_tokens": 0,
+          "cache_write_tokens": 6509,
+          "cached_tokens": 1100
+        },
+        "total_tokens": 8579
+      }
     }
   ],
   "failure_kind": "structured_response",
   "findings": [
     {
-      "location": "HTML/metadata contract",
-      "severity": "critical",
-      "source_quote": "",
-      "suggested_fix": "Article UUID mismatch",
-      "translation_quote": ""
+      "location": "Avsnittet som begynner «Romerne 8:28 sier»",
+      "severity": "minor",
+      "source_quote": "“the humility of failure”",
+      "suggested_fix": "Endre «ydmykelsen ved nederlag» til «ydmykheten som følger av nederlag».",
+      "translation_quote": "«ydmykelsen ved nederlag»"
+    },
+    {
+      "location": "Avsnittet som siterer Clarence W. Hall",
+      "severity": "minor",
+      "source_quote": "“a painter of word pictures”",
+      "suggested_fix": "Skriv «en maler av ordbilder» i stedet for «en maler av ord bilder».",
+      "translation_quote": "«en maler av ord bilder»"
+    },
+    {
+      "location": "Konklusjon",
+      "severity": "minor",
+      "source_quote": "“Oh, to have eternal eyes to see the importance of every move we make in the lives of our children.”",
+      "suggested_fix": "Juster setningsbygningen, for eksempel: «Å, om vi bare hadde evige øyne til å se hvor viktig hvert skritt vi tar i barnas liv er.»",
+      "translation_quote": "«Å, om vi bare hadde evige øyne til å se hvor viktig hvert skritt vi tar i barnas liv, er.»"
     }
   ],
+  "finished_at": "2026-12-30T19:49:51+00:00",
   "id": "f3492a57924638536740349f05774582",
   "issue_id": "5f14401b-358f-4995-8dfe-a5c590c7cf33",
   "language": "nob",
@@ -148,9 +182,11 @@
     }
   },
   "protected": false,
+  "quality_score": 97,
   "rejection_reason": "Audit the full candidate against the authoritative English and substantiate each finding",
   "review_attempts": 1,
   "review_model": "gpt-6-luna",
+  "review_model_actual": "gpt-6-luna",
   "source_snapshot": "state/sources/66865a64cf4d9c6fe3c77d41d9a88f979e992ba99b7af6e22a279b8112ecfb88.json",
   "stage": "review2",
   "stage_budget": {
@@ -166,7 +202,7 @@
     "total_reserved_usd": 0.089574,
     "version": 1
   },
-  "status": "in_batch",
+  "status": "complete",
   "translation_attempts": 2,
   "translation_key": "9f85c813e8631d480d043f6a51a33c08557885370df963640cdcb02485da9c3f",
   "translation_model_actual": "gpt-6-luna"

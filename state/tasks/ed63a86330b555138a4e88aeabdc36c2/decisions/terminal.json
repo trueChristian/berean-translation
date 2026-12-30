@@ -1,0 +1,14 @@
+{
+  "findings": [
+    {
+      "location": "HTML quotation beginning “Just as well might I join…”",
+      "severity": "major",
+      "source_quote": "Just as well might I join in with the laments of a drunkard, and unite with him in prayer for grace to endure the discipline of his fatal appetite, as to give way for one instant to the weak complaints of these enslaved souls, and try to console them under their slavery.",
+      "suggested_fix": "我若附和醉汉的哀叹，与他一同祷告，求恩典使他忍受致命欲望的操练，就如同我向这些受奴役的灵魂软弱的抱怨让步片刻、试图安慰他们继续受奴役一样荒谬。",
+      "translation_quote": "我若附和醉汉的哀叹，与他一同祷告，求恩典使他忍受致命欲望的操练，这还情有可原；但要我向这些受奴役的灵魂软弱的抱怨让步片刻，试图安慰他们继续受奴役，那就同样荒谬了。"
+    }
+  ],
+  "outcome": "not_ready",
+  "reason": "Final review failed; a recovery continuation must pass admission",
+  "stage": "terminal"
+}

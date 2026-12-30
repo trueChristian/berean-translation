@@ -1,0 +1,32 @@
+{
+  "received_at": "2026-12-30T19:49:49+00:00",
+  "response": {
+    "content": "{\"findings\":[{\"location\":\"목요일 저녁 집회에 관한 문단\",\"severity\":\"minor\",\"source_quote\":\"Brother Zac Poonen from India arrived from the States, where he had been preaching.\",\"suggested_fix\":\"인도 출신의 잭 푸넨 형제가 미국에서 설교 사역을 하다가 도착했습니다.\",\"translation_quote\":\"인도 출신의 잭 푸넨 형제가 설교를 마치고 미국에서 도착했습니다.\"}],\"findings_complete\":true,\"passed\":true,\"score\":98}",
+    "content_bytes": 469,
+    "content_evidence_truncated": false,
+    "content_sha256": "2af79545a5484e663cdb45304fe094ce3de581a8cf3f6e6a1f665674df259fa7",
+    "finish_reason": "stop",
+    "model": "gpt-6-luna",
+    "outcome": "structured_response",
+    "provider_failure": null,
+    "usage": {
+      "completion_tokens": 777,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 641,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 6313,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 5210,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 7090
+    }
+  },
+  "review_attempts": 1,
+  "stage": "review2",
+  "translation_attempts": 2
+}

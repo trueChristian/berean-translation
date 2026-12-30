@@ -5,7 +5,6 @@
   "autonomous_recovery": false,
   "base_html_sha256": null,
   "base_metadata_sha256": null,
-  "batch": "c99f3d0c048c4135b4113380c1416408",
   "campaign": "auto-7b6003d0ed86329482c50ebb2647951fb6a770eaa0f8e522466c5afc2e0a1b2e",
   "created_at": "2026-12-04T12:24:36+00:00",
   "events": [
@@ -48,18 +47,39 @@
         },
         "total_tokens": 21233
       }
+    },
+    {
+      "model": "gpt-6-luna",
+      "stage": "review2",
+      "usage": {
+        "completion_tokens": 882,
+        "completion_tokens_details": {
+          "accepted_prediction_tokens": 0,
+          "audio_tokens": 0,
+          "reasoning_tokens": 726,
+          "rejected_prediction_tokens": 0
+        },
+        "prompt_tokens": 14061,
+        "prompt_tokens_details": {
+          "audio_tokens": 0,
+          "cache_write_tokens": 12958,
+          "cached_tokens": 1100
+        },
+        "total_tokens": 14943
+      }
     }
   ],
   "failure_kind": "structured_response",
   "findings": [
     {
-      "location": "HTML/metadata contract",
-      "severity": "critical",
-      "source_quote": "",
-      "suggested_fix": "HTML structure, IDs, links, or immutable attributes changed; first difference at signature[14]: source /article[1]/blockquote[1]/p[3]/sup[1] ('start', 'sup', ()); translation /article[1]/blockquote[1]/p[3] ('end', 'p')",
-      "translation_quote": ""
+      "location": "Första svaret, stycket med hänvisningarna till 1 Timoteusbrevet 3:2,12",
+      "severity": "minor",
+      "source_quote": "“not being called to be bishops or deacons”",
+      "suggested_fix": "Ändra ”församlingsledare eller diakoner” till ”biskopar eller diakoner” för att återge de specifika ämbetena i källtexten.",
+      "translation_quote": "“inte vara kallade till att vara församlingsledare eller diakoner”"
     }
   ],
+  "finished_at": "2026-12-30T19:49:49+00:00",
   "id": "e83df93f495b3d75db9d19dbfb29938f",
   "issue_id": "5ba8507d-53a4-5863-9900-c3f62898ad44",
   "language": "swe",
@@ -148,9 +168,11 @@
     }
   },
   "protected": false,
+  "quality_score": 98,
   "rejection_reason": "Audit the full candidate against the authoritative English and substantiate each finding",
   "review_attempts": 1,
   "review_model": "gpt-6-luna",
+  "review_model_actual": "gpt-6-luna",
   "source_snapshot": "state/sources/ab74dc7778f095413d00e94312a98b345fcea40e959334f89b8d8c260e87eeb3.json",
   "stage": "review2",
   "stage_budget": {
@@ -166,7 +188,7 @@
     "total_reserved_usd": 0.129554,
     "version": 1
   },
-  "status": "in_batch",
+  "status": "complete",
   "translation_attempts": 2,
   "translation_key": "831c083607843ad010030a0923eccd8ccba89b3bd54a7d030200b178650ab16f",
   "translation_model_actual": "gpt-6-luna"

@@ -1,0 +1,45 @@
+{
+  "provenance": {
+    "model": "gpt-6-luna",
+    "request_id": "db61a5ef-42d7-402b-804b-7185afb70ae9",
+    "response_id": "chatcmpl-F0tsdY46eYsBOvsaByza6Nedg5EIz",
+    "usage": {
+      "completion_tokens": 226,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 0,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 8143,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 7040,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 8369
+    }
+  },
+  "received_at": "2026-12-30T19:49:49+00:00",
+  "result": {
+    "findings": [
+      {
+        "location": "‘어머니의 기독교적 영향’ 단락, 가족 예배 설명",
+        "severity": "major",
+        "source_quote": "She carried the burden and responsibility to lead the family in devotions each day while father sat and listened along with the children.",
+        "suggested_fix": "아버지가 자녀들과 함께 앉아 듣는 동안, 어머니는 매일 가족 예배를 인도하는 책임을 맡았습니다.",
+        "translation_quote": "아버지가 자녀들과 함께 앉아 듣는 동안, 어머니는 매일 가족 예배를 인도하는 책임을 맡았습니다."
+      },
+      {
+        "location": "‘감리교를 통해 구원받다’ 단락, 책임을 질 나이 표현",
+        "severity": "major",
+        "source_quote": "as he came closer to his age of accountability.",
+        "suggested_fix": "책임을 질 나이가 가까워지던 새뮤얼에게",
+        "translation_quote": "책임을 질 나이가 가까워지던 새뮤얼에게"
+      }
+    ],
+    "findings_complete": true,
+    "passed": false,
+    "score": 89
+  }
+}

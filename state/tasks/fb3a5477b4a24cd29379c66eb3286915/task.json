@@ -5,7 +5,6 @@
   "autonomous_recovery": false,
   "base_html_sha256": null,
   "base_metadata_sha256": null,
-  "batch": "c99f3d0c048c4135b4113380c1416408",
   "campaign": "auto-7b6003d0ed86329482c50ebb2647951fb6a770eaa0f8e522466c5afc2e0a1b2e",
   "created_at": "2026-12-04T12:24:35+00:00",
   "events": [
@@ -48,18 +47,40 @@
         },
         "total_tokens": 5828
       }
+    },
+    {
+      "model": "gpt-6-luna",
+      "stage": "review2",
+      "usage": {
+        "completion_tokens": 143,
+        "completion_tokens_details": {
+          "accepted_prediction_tokens": 0,
+          "audio_tokens": 0,
+          "reasoning_tokens": 0,
+          "rejected_prediction_tokens": 0
+        },
+        "prompt_tokens": 4188,
+        "prompt_tokens_details": {
+          "audio_tokens": 0,
+          "cache_write_tokens": 3085,
+          "cached_tokens": 1100
+        },
+        "total_tokens": 4331
+      }
     }
   ],
-  "failure_kind": "structured_response",
+  "failure": "Final review failed; a recovery continuation must pass admission",
+  "failure_kind": "quality_rejection",
   "findings": [
     {
-      "location": "HTML/metadata contract",
-      "severity": "critical",
-      "source_quote": "",
-      "suggested_fix": "HTML structure, IDs, links, or immutable attributes changed; first difference at signature[10]: source /article[1]/ul[1]/li[2]/em[1] ('start', 'em', ()); translation /article[1]/ul[1]/li[2] ('end', 'li')",
-      "translation_quote": ""
+      "location": "第一封读者来信，第3段",
+      "severity": "major",
+      "source_quote": "Pray too for our current fellowship, just newly formed, that the Spirit will move and set everyone on fire for the Lord.",
+      "suggested_fix": "也请为我们目前的团契祷告；它刚刚成立，求圣灵运行，使每个人都为主火热起来。",
+      "translation_quote": "也请为我们目前的团契祷告；它刚刚成立，求圣灵运行，使每个人都为主火热起来。"
     }
   ],
+  "finished_at": "2026-12-30T19:49:51+00:00",
   "id": "fb3a5477b4a24cd29379c66eb3286915",
   "issue_id": "58e5607a-c1e0-472f-9c84-1527f23cc887",
   "language": "cmn",
@@ -148,9 +169,11 @@
     }
   },
   "protected": false,
+  "quality_score": 91,
   "rejection_reason": "Audit the full candidate against the authoritative English and substantiate each finding",
   "review_attempts": 1,
   "review_model": "gpt-6-luna",
+  "review_model_actual": "gpt-6-luna",
   "source_snapshot": "state/sources/c1e0454446440858515e344215fbf8a8052da3e82a4c6cfa5178d1655ee597ce.json",
   "stage": "review2",
   "stage_budget": {
@@ -166,7 +189,7 @@
     "total_reserved_usd": 0.087229,
     "version": 1
   },
-  "status": "in_batch",
+  "status": "not_ready",
   "translation_attempts": 2,
   "translation_key": "d1f6d4165e357ac97348d1ebcb57a958f9a585dbbb022820712e8b705821ee03",
   "translation_model_actual": "gpt-6-luna"

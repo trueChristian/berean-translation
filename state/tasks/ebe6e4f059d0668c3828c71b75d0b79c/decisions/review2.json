@@ -1,0 +1,21 @@
+{
+  "findings": [
+    {
+      "location": "Overview, paragraphs 3 and 8",
+      "severity": "minor",
+      "source_quote": "“200 gospel songs”; “A smaller proportion of the selections are gospel songs”",
+      "suggested_fix": "Use “cantos evangélicos” in both places to preserve the hymn-book genre rather than suggest songs specifically for evangelism.",
+      "translation_quote": "“200 canciones de evangelización”; “Una proporción menor de las selecciones son canciones de evangelización”"
+    },
+    {
+      "location": "Overview, paragraph 9",
+      "severity": "minor",
+      "source_quote": "“songwriters who could exquisitely hymn the infinite excellencies of God’s character”",
+      "suggested_fix": "Replace “compositores de canciones que podían cantar con exquisita belleza” with “compositores que podían plasmar en himnos, con exquisita belleza, las infinitas excelencias del carácter de Dios.”",
+      "translation_quote": "“compositores de canciones que podían cantar con exquisita belleza las infinitas excelencias del carácter de Dios”"
+    }
+  ],
+  "outcome": "quality_pass",
+  "reason": null,
+  "stage": "review2"
+}

@@ -1,0 +1,45 @@
+{
+  "provenance": {
+    "model": "gpt-6-luna",
+    "request_id": "b57d7a34-d477-4b5d-b6d3-bb9f19bad321",
+    "response_id": "chatcmpl-F0tsaQs5eyr040XITZfRqECvzXIXZ",
+    "usage": {
+      "completion_tokens": 1145,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 885,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 6320,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 5217,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 7465
+    }
+  },
+  "received_at": "2026-12-30T19:49:49+00:00",
+  "result": {
+    "findings": [
+      {
+        "location": "Revelation quotation, Upp. 5:9–10",
+        "severity": "major",
+        "source_quote": "“hast redeemed us to God by thy blood” and “hast made us unto our God kings and priests”",
+        "suggested_fix": "Change the quotation’s “friköpt människor åt Gud” to “friköpt oss åt Gud” and “gjort dem till kungar och präster” to “gjort oss till kungar och präster” to preserve the first-person testimony.",
+        "translation_quote": "“har med ditt blod friköpt människor åt Gud” and “Du har gjort dem till kungar och präster åt vår Gud”"
+      },
+      {
+        "location": "Paragraph beginning “Förstår du nu en glimt”",
+        "severity": "minor",
+        "source_quote": "“Do you now catch a glimpse of how grace saves us?”",
+        "suggested_fix": "Use the idiomatic “Får du nu en glimt av hur nåden frälser oss?”",
+        "translation_quote": "“Förstår du nu en glimt av hur nåden frälser oss?”"
+      }
+    ],
+    "findings_complete": true,
+    "passed": false,
+    "score": 94
+  }
+}

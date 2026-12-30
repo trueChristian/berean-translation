@@ -1,0 +1,28 @@
+{
+  "findings": [
+    {
+      "location": "Avsnittet som begynner «Romerne 8:28 sier»",
+      "severity": "minor",
+      "source_quote": "“the humility of failure”",
+      "suggested_fix": "Endre «ydmykelsen ved nederlag» til «ydmykheten som følger av nederlag».",
+      "translation_quote": "«ydmykelsen ved nederlag»"
+    },
+    {
+      "location": "Avsnittet som siterer Clarence W. Hall",
+      "severity": "minor",
+      "source_quote": "“a painter of word pictures”",
+      "suggested_fix": "Skriv «en maler av ordbilder» i stedet for «en maler av ord bilder».",
+      "translation_quote": "«en maler av ord bilder»"
+    },
+    {
+      "location": "Konklusjon",
+      "severity": "minor",
+      "source_quote": "“Oh, to have eternal eyes to see the importance of every move we make in the lives of our children.”",
+      "suggested_fix": "Juster setningsbygningen, for eksempel: «Å, om vi bare hadde evige øyne til å se hvor viktig hvert skritt vi tar i barnas liv er.»",
+      "translation_quote": "«Å, om vi bare hadde evige øyne til å se hvor viktig hvert skritt vi tar i barnas liv, er.»"
+    }
+  ],
+  "outcome": "quality_pass",
+  "reason": null,
+  "stage": "review2"
+}

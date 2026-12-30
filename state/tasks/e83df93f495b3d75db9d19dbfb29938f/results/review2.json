@@ -1,0 +1,38 @@
+{
+  "provenance": {
+    "model": "gpt-6-luna",
+    "request_id": "480d488e-037b-9882-a94b-e9e4a9a32eaf",
+    "response_id": "chatcmpl-F0tsXESExYyq0r95vvbUFQktBdZXP",
+    "usage": {
+      "completion_tokens": 882,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 726,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 14061,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 12958,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 14943
+    }
+  },
+  "received_at": "2026-12-30T19:49:49+00:00",
+  "result": {
+    "findings": [
+      {
+        "location": "Första svaret, stycket med hänvisningarna till 1 Timoteusbrevet 3:2,12",
+        "severity": "minor",
+        "source_quote": "“not being called to be bishops or deacons”",
+        "suggested_fix": "Ändra ”församlingsledare eller diakoner” till ”biskopar eller diakoner” för att återge de specifika ämbetena i källtexten.",
+        "translation_quote": "“inte vara kallade till att vara församlingsledare eller diakoner”"
+      }
+    ],
+    "findings_complete": true,
+    "passed": true,
+    "score": 98
+  }
+}

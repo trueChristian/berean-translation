@@ -1,0 +1,52 @@
+{
+  "provenance": {
+    "model": "gpt-6-luna",
+    "request_id": "49133d48-a354-4a8f-bc7a-c2e83bc04325",
+    "response_id": "chatcmpl-F0tsVcg4HErwP6zFi0STvxSLMFAlX",
+    "usage": {
+      "completion_tokens": 967,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 673,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 7612,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 6509,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 8579
+    }
+  },
+  "received_at": "2026-12-30T19:49:51+00:00",
+  "result": {
+    "findings": [
+      {
+        "location": "Avsnittet som begynner «Romerne 8:28 sier»",
+        "severity": "minor",
+        "source_quote": "“the humility of failure”",
+        "suggested_fix": "Endre «ydmykelsen ved nederlag» til «ydmykheten som følger av nederlag».",
+        "translation_quote": "«ydmykelsen ved nederlag»"
+      },
+      {
+        "location": "Avsnittet som siterer Clarence W. Hall",
+        "severity": "minor",
+        "source_quote": "“a painter of word pictures”",
+        "suggested_fix": "Skriv «en maler av ordbilder» i stedet for «en maler av ord bilder».",
+        "translation_quote": "«en maler av ord bilder»"
+      },
+      {
+        "location": "Konklusjon",
+        "severity": "minor",
+        "source_quote": "“Oh, to have eternal eyes to see the importance of every move we make in the lives of our children.”",
+        "suggested_fix": "Juster setningsbygningen, for eksempel: «Å, om vi bare hadde evige øyne til å se hvor viktig hvert skritt vi tar i barnas liv er.»",
+        "translation_quote": "«Å, om vi bare hadde evige øyne til å se hvor viktig hvert skritt vi tar i barnas liv, er.»"
+      }
+    ],
+    "findings_complete": true,
+    "passed": true,
+    "score": 97
+  }
+}

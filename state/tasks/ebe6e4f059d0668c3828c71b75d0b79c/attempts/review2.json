@@ -1,0 +1,32 @@
+{
+  "received_at": "2026-12-30T19:49:49+00:00",
+  "response": {
+    "content": "{\"findings\":[{\"location\":\"Overview, paragraphs 3 and 8\",\"severity\":\"minor\",\"source_quote\":\"“200 gospel songs”; “A smaller proportion of the selections are gospel songs”\",\"suggested_fix\":\"Use “cantos evangélicos” in both places to preserve the hymn-book genre rather than suggest songs specifically for evangelism.\",\"translation_quote\":\"“200 canciones de evangelización”; “Una proporción menor de las selecciones son canciones de evangelización”\"},{\"location\":\"Overview, paragraph 9\",\"severity\":\"minor\",\"source_quote\":\"“songwriters who could exquisitely hymn the infinite excellencies of God’s character”\",\"suggested_fix\":\"Replace “compositores de canciones que podían cantar con exquisita belleza” with “compositores que podían plasmar en himnos, con exquisita belleza, las infinitas excelencias del carácter de Dios.”\",\"translation_quote\":\"“compositores de canciones que podían cantar con exquisita belleza las infinitas excelencias del carácter de Dios”\"}],\"findings_complete\":true,\"passed\":true,\"score\":96}",
+    "content_bytes": 1056,
+    "content_evidence_truncated": false,
+    "content_sha256": "b6c512c279ea80b5623f61d317b292703573996bfb142807607d1b1818e00ff2",
+    "finish_reason": "stop",
+    "model": "gpt-6-luna",
+    "outcome": "structured_response",
+    "provider_failure": null,
+    "usage": {
+      "completion_tokens": 770,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 531,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 4459,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 3356,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 5229
+    }
+  },
+  "review_attempts": 1,
+  "stage": "review2",
+  "translation_attempts": 2
+}

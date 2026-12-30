@@ -1,0 +1,38 @@
+{
+  "provenance": {
+    "model": "gpt-6-luna",
+    "request_id": "f4e2cf51-77a5-4889-93ea-d8281435e242",
+    "response_id": "chatcmpl-F0tscjEORe6vJTWndRDYC5Mfi9KWp",
+    "usage": {
+      "completion_tokens": 143,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 0,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 4188,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 3085,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 4331
+    }
+  },
+  "received_at": "2026-12-30T19:49:51+00:00",
+  "result": {
+    "findings": [
+      {
+        "location": "第一封读者来信，第3段",
+        "severity": "major",
+        "source_quote": "Pray too for our current fellowship, just newly formed, that the Spirit will move and set everyone on fire for the Lord.",
+        "suggested_fix": "也请为我们目前的团契祷告；它刚刚成立，求圣灵运行，使每个人都为主火热起来。",
+        "translation_quote": "也请为我们目前的团契祷告；它刚刚成立，求圣灵运行，使每个人都为主火热起来。"
+      }
+    ],
+    "findings_complete": true,
+    "passed": false,
+    "score": 91
+  }
+}

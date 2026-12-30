@@ -1,0 +1,32 @@
+{
+  "received_at": "2026-12-30T19:49:50+00:00",
+  "response": {
+    "content": "{\"findings\":[{\"location\":\"HTML quotation beginning “Just as well might I join…”\",\"severity\":\"major\",\"source_quote\":\"Just as well might I join in with the laments of a drunkard, and unite with him in prayer for grace to endure the discipline of his fatal appetite, as to give way for one instant to the weak complaints of these enslaved souls, and try to console them under their slavery.\",\"suggested_fix\":\"我若附和醉汉的哀叹，与他一同祷告，求恩典使他忍受致命欲望的操练，就如同我向这些受奴役的灵魂软弱的抱怨让步片刻、试图安慰他们继续受奴役一样荒谬。\",\"translation_quote\":\"我若附和醉汉的哀叹，与他一同祷告，求恩典使他忍受致命欲望的操练，这还情有可原；但要我向这些受奴役的灵魂软弱的抱怨让步片刻，试图安慰他们继续受奴役，那就同样荒谬了。\"}],\"findings_complete\":true,\"passed\":false,\"score\":92}",
+    "content_bytes": 946,
+    "content_evidence_truncated": false,
+    "content_sha256": "7893d185844dbdb9765864a4919eb99ee4bf275dea9207159ec1793f68bf58b3",
+    "finish_reason": "stop",
+    "model": "gpt-6-luna",
+    "outcome": "structured_response",
+    "provider_failure": null,
+    "usage": {
+      "completion_tokens": 675,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 403,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 5894,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 4791,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 6569
+    }
+  },
+  "review_attempts": 1,
+  "stage": "review2",
+  "translation_attempts": 2
+}

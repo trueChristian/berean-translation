@@ -1,0 +1,21 @@
+{
+  "findings": [
+    {
+      "location": "Revelation quotation, Upp. 5:9–10",
+      "severity": "major",
+      "source_quote": "“hast redeemed us to God by thy blood” and “hast made us unto our God kings and priests”",
+      "suggested_fix": "Change the quotation’s “friköpt människor åt Gud” to “friköpt oss åt Gud” and “gjort dem till kungar och präster” to “gjort oss till kungar och präster” to preserve the first-person testimony.",
+      "translation_quote": "“har med ditt blod friköpt människor åt Gud” and “Du har gjort dem till kungar och präster åt vår Gud”"
+    },
+    {
+      "location": "Paragraph beginning “Förstår du nu en glimt”",
+      "severity": "minor",
+      "source_quote": "“Do you now catch a glimpse of how grace saves us?”",
+      "suggested_fix": "Use the idiomatic “Får du nu en glimt av hur nåden frälser oss?”",
+      "translation_quote": "“Förstår du nu en glimt av hur nåden frälser oss?”"
+    }
+  ],
+  "outcome": "not_ready",
+  "reason": "Final review failed; a recovery continuation must pass admission",
+  "stage": "terminal"
+}

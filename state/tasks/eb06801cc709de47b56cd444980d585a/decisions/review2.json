@@ -1,0 +1,21 @@
+{
+  "findings": [
+    {
+      "location": "‘어머니의 기독교적 영향’ 단락, 가족 예배 설명",
+      "severity": "major",
+      "source_quote": "She carried the burden and responsibility to lead the family in devotions each day while father sat and listened along with the children.",
+      "suggested_fix": "아버지가 자녀들과 함께 앉아 듣는 동안, 어머니는 매일 가족 예배를 인도하는 책임을 맡았습니다.",
+      "translation_quote": "아버지가 자녀들과 함께 앉아 듣는 동안, 어머니는 매일 가족 예배를 인도하는 책임을 맡았습니다."
+    },
+    {
+      "location": "‘감리교를 통해 구원받다’ 단락, 책임을 질 나이 표현",
+      "severity": "major",
+      "source_quote": "as he came closer to his age of accountability.",
+      "suggested_fix": "책임을 질 나이가 가까워지던 새뮤얼에게",
+      "translation_quote": "책임을 질 나이가 가까워지던 새뮤얼에게"
+    }
+  ],
+  "outcome": "quality_rejection",
+  "reason": null,
+  "stage": "review2"
+}
