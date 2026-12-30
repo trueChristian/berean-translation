@@ -3,9 +3,9 @@
   "automatic_enabled": true,
   "automatic_policy_version": 3,
   "budget_enforcement": "monthly_calendar_pacing",
-  "committed_usd": 2824.139107,
+  "committed_usd": 2808.84274,
   "counts": {
-    "active": 11152,
+    "active": 11147,
     "already_translated": 106,
     "human_reviewed_or_edited_protected": 2
   },
@@ -8684,14 +8684,6 @@
       "language": "ara",
       "latest_task": "21472f2b367d7bbfc9f07e81951d20ef",
       "processing_status": "queued",
-      "reason": "active"
-    },
-    {
-      "accepted_cycles": 1,
-      "article_id": "f7636acb-8866-40ab-a534-2984e0a0b890",
-      "language": "ara",
-      "latest_task": "f0302385fcc608661326b9f5c3afd185",
-      "processing_status": "in_batch",
       "reason": "active"
     },
     {
@@ -44895,14 +44887,6 @@
       "reason": "active"
     },
     {
-      "accepted_cycles": 1,
-      "article_id": "f7636acb-8866-40ab-a534-2984e0a0b890",
-      "language": "ind",
-      "latest_task": "f52f9af8d26b418431dcb6670e02c1c8",
-      "processing_status": "in_batch",
-      "reason": "active"
-    },
-    {
       "accepted_cycles": 0,
       "article_id": "f7ba4c67-7685-441e-ac39-867a12200eea",
       "language": "ind",
@@ -51235,14 +51219,6 @@
       "article_id": "65cde85d-5f09-47af-ac75-0a3ea061d639",
       "language": "kor",
       "latest_task": "367bafb673594305f1070100c5131548",
-      "processing_status": "queued",
-      "reason": "active"
-    },
-    {
-      "accepted_cycles": 1,
-      "article_id": "65ec4c0a-ea46-40fe-acbc-d50026df60f5",
-      "language": "kor",
-      "latest_task": "c3092c39d96adf0897dc6cccab0fd98e",
       "processing_status": "queued",
       "reason": "active"
     },
@@ -69079,14 +69055,6 @@
       "reason": "active"
     },
     {
-      "accepted_cycles": 1,
-      "article_id": "65ec4c0a-ea46-40fe-acbc-d50026df60f5",
-      "language": "rus",
-      "latest_task": "f90514eafd1b4f1e14759993ca68d8b2",
-      "processing_status": "in_batch",
-      "reason": "active"
-    },
-    {
       "accepted_cycles": 0,
       "article_id": "6675e3be-25f0-4595-aa7e-ddb2fbed6722",
       "language": "rus",
@@ -78692,14 +78660,6 @@
       "language": "swa",
       "latest_task": "adf5b3f2880d7c2a82f6da026cd996d6",
       "processing_status": "queued",
-      "reason": "active"
-    },
-    {
-      "accepted_cycles": 1,
-      "article_id": "7ce3bf43-b279-45a5-9805-11db5429a89e",
-      "language": "swa",
-      "latest_task": "e8193d87c693ff69dcc5d8c44960d625",
-      "processing_status": "in_batch",
       "reason": "active"
     },
     {
@@ -90096,7 +90056,7 @@
     }
   ],
   "monthly_budget_usd": 120.0,
-  "settled_unused_usd": 3024.206021,
+  "settled_unused_usd": 3039.502388,
   "source_revision": "d9c815975966c7850cf4b10ad7245f8526f2a5a1",
   "spending_policy": "owner-2026-12-10-monthly-paced-spending",
   "usage_description": "Provider-reported usage priced at frozen rates; not invoice reconciliation"
