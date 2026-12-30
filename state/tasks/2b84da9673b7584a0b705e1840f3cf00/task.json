@@ -1,0 +1,177 @@
+{
+  "article_id": "90ad55fb-56d0-42e9-b36d-409fd97f2156",
+  "automatic_previous_task": "6487dc820371a522660c1dfac839d8dd",
+  "autonomous": true,
+  "autonomous_recovery": true,
+  "base_html_sha256": null,
+  "base_metadata_sha256": null,
+  "campaign": "auto-ff603f7c869aa3a75e7d5949881ab72bf8df3b7a1785ed157c9b54bd3d79740c",
+  "created_at": "2026-12-30T07:51:16+00:00",
+  "events": [],
+  "findings": [
+    {
+      "location": "본문, 1문단",
+      "severity": "minor",
+      "source_quote": "compiled by a living person, John D. Martin, of Chambersburg, PA",
+      "suggested_fix": "‘생존 인물’ 대신 ‘생존한 편집자’로 옮기면 문맥상 자연스럽습니다.",
+      "translation_quote": "펜실베이니아주 챔버즈버그의 존 D. 마틴이라는 생존 인물이 편집한"
+    },
+    {
+      "location": "본문, 3문단",
+      "severity": "minor",
+      "source_quote": "by Peter Riedemann",
+      "suggested_fix": "이름을 통용되는 한글 표기인 ‘페터 리데만’ 등으로 표기하는 것을 고려할 수 있습니다.",
+      "translation_quote": "피터 리더만이 쓴"
+    },
+    {
+      "location": "본문, 6문단",
+      "severity": "minor",
+      "source_quote": "about 15 years",
+      "suggested_fix": "‘약 15년 동안’은 정확한 옮김이므로 별도 수정이 필요하지 않습니다.",
+      "translation_quote": "약 15년 동안"
+    },
+    {
+      "location": "본문, 9문단",
+      "severity": "major",
+      "source_quote": "The 1019 songs ... include approximately 800 hymns, 200 gospel songs, and 20 full choral arrangements",
+      "suggested_fix": "수량·분류 관계가 원문과 일치하도록 ‘1,019곡에는 약 800곡의 찬송가와 200곡의 복음성가, 그리고 ...을 포함한 20곡의 완전한 합창 편곡이 포함됩니다’처럼 고치십시오.",
+      "translation_quote": "1,019곡은 약 800곡의 찬송가, 200곡의 복음성가, 그리고 ... 20곡의 완전한 합창 편곡을 포함합니다."
+    },
+    {
+      "location": "본문, 11문단",
+      "severity": "minor",
+      "source_quote": "The majority of the songs in Hymns of the Church",
+      "suggested_fix": "책 제목을 일관되게 이탤릭체로 표기하려면 ‘교회의 찬송가’에 실린 노래들의 대다수로 쓰십시오.",
+      "translation_quote": "교회의 찬송가에 실린 노래들의 대다수"
+    },
+    {
+      "location": "본문, 13문단",
+      "severity": "major",
+      "source_quote": "They nurture the singers to a deep practical understanding of God and His purposes for His children.",
+      "suggested_fix": "‘하나님과 그분의 자녀들을 향한 목적’이 아니라 ‘하나님과 그분께서 자녀들을 위해 세우신 목적’을 깊이 실제적으로 이해하도록 한다는 뜻으로 옮기십시오.",
+      "translation_quote": "하나님과 그분의 자녀들을 향한 목적을 실제적으로 깊이 이해하도록"
+    },
+    {
+      "location": "본문, 15문단",
+      "severity": "minor",
+      "source_quote": "organized in a user-friendly manner",
+      "suggested_fix": "‘사용하기 편리하게 구성된’도 의미를 전달하므로 수정은 선택 사항입니다.",
+      "translation_quote": "사용하기 편리하게 구성된"
+    },
+    {
+      "location": "본문, 16문단",
+      "severity": "minor",
+      "source_quote": "spiritual conquest",
+      "suggested_fix": "‘영적 정복’은 직역으로 이해될 수 있지만, 문맥에 따라 ‘영적 승리를 위한 준비’처럼 옮기는 것도 고려할 수 있습니다.",
+      "translation_quote": "영적 정복을 위해"
+    }
+  ],
+  "id": "2b84da9673b7584a0b705e1840f3cf00",
+  "issue_id": "5ba8507d-53a4-5863-9900-c3f62898ad44",
+  "language": "kor",
+  "model": "gpt-6.1-sol",
+  "models": {
+    "gpt-4.1": {
+      "api_model": "gpt-4.1-2025-04-14",
+      "context_tokens": 1047576,
+      "input_batch_usd_per_million": 1.0,
+      "max_output_tokens": 32768,
+      "output_batch_usd_per_million": 4.0,
+      "quality_note": "Higher-cost translation or reviewer option.",
+      "reasoning_effort": null
+    },
+    "gpt-4.1-mini": {
+      "api_model": "gpt-4.1-mini-2025-04-14",
+      "context_tokens": 1047576,
+      "input_batch_usd_per_million": 0.2,
+      "max_output_tokens": 32768,
+      "output_batch_usd_per_million": 0.8,
+      "quality_note": "Default cost-conscious candidate; not certified for theological accuracy in every language.",
+      "reasoning_effort": null
+    },
+    "gpt-4.1-nano": {
+      "api_model": "gpt-4.1-nano-2025-04-14",
+      "context_tokens": 1047576,
+      "input_batch_usd_per_million": 0.05,
+      "max_output_tokens": 32768,
+      "output_batch_usd_per_million": 0.2,
+      "quality_note": "Lowest-cost option in this registry; benchmark before bulk publication.",
+      "reasoning_effort": null
+    },
+    "gpt-5-mini": {
+      "api_model": "gpt-5-mini-2025-08-07",
+      "context_tokens": 400000,
+      "input_batch_usd_per_million": 0.125,
+      "max_output_tokens": 128000,
+      "output_batch_usd_per_million": 1.0,
+      "quality_note": "Reasoning tokens consume output budget; benchmark total cost and quality.",
+      "reasoning_effort": "low"
+    },
+    "gpt-6-astra": {
+      "api_model": "gpt-6-astra",
+      "cache_write_batch_usd_per_million": 6.25,
+      "cached_input_batch_usd_per_million": 0.5,
+      "context_tokens": 1050000,
+      "input_batch_usd_per_million": 5.0,
+      "long_context_input_multiplier": 2.0,
+      "long_context_output_multiplier": 1.5,
+      "long_context_threshold_tokens": 272000,
+      "max_output_tokens": 128000,
+      "output_batch_usd_per_million": 25.0,
+      "pricing_verified_on": "2026-10-02",
+      "quality_note": "Higher-cost manual recovery option. Documented API alias; no dated snapshot is published. Reasoning shares the output cap. Quality gates remain required.",
+      "reasoning_effort": "low"
+    },
+    "gpt-6-luna": {
+      "api_model": "gpt-6-luna",
+      "cache_write_batch_usd_per_million": 0.0625,
+      "cached_input_batch_usd_per_million": 0.005,
+      "context_tokens": 1050000,
+      "input_batch_usd_per_million": 0.05,
+      "long_context_input_multiplier": 2.0,
+      "long_context_output_multiplier": 1.5,
+      "long_context_threshold_tokens": 272000,
+      "max_output_tokens": 128000,
+      "output_batch_usd_per_million": 0.25,
+      "pricing_verified_on": "2026-10-02",
+      "quality_note": "Affordable default for new manual translation and review campaigns. Documented API alias; no dated snapshot is published. Reasoning shares the output cap. Benchmark theological accuracy; quality gates remain required.",
+      "reasoning_effort": "low"
+    },
+    "gpt-6.1-sol": {
+      "api_model": "gpt-6.1-sol",
+      "cache_write_batch_usd_per_million": 1.25,
+      "cached_input_batch_usd_per_million": 0.05,
+      "context_tokens": 1050000,
+      "input_batch_usd_per_million": 1.0,
+      "long_context_input_multiplier": 2.0,
+      "long_context_output_multiplier": 1.5,
+      "long_context_threshold_tokens": 272000,
+      "max_output_tokens": 128000,
+      "output_batch_usd_per_million": 5.0,
+      "pricing_verified_on": "2026-10-02",
+      "quality_note": "Stronger downstream recovery option. Documented API alias; no dated snapshot is published. Reasoning shares the output cap. Quality gates remain required.",
+      "reasoning_effort": "low"
+    }
+  },
+  "protected": false,
+  "rejection_reason": "Audit the full candidate against the authoritative English and substantiate each finding",
+  "review_attempts": 0,
+  "review_model": "gpt-6.1-sol",
+  "source_snapshot": "state/sources/d3b0eac503a248e9a7b9f2332e426f84d2a2cd0f857b5396f19997ca465015bc.json",
+  "stage": "correct",
+  "stage_budget": {
+    "initial_stage": "correct",
+    "max_candidate_bytes": 120000,
+    "max_findings_bytes": 32768,
+    "stages_usd": {
+      "correct": 0.198757,
+      "review2": 0.362549
+    },
+    "total_reserved_usd": 0.561306,
+    "version": 1
+  },
+  "status": "queued",
+  "translation_attempts": 0,
+  "translation_key": "464bff5cb1f718341fd59308e21f4e4922bccd97440ce7d7bd23ac63da1ac424",
+  "translation_model_actual": "gpt-6-luna"
+}

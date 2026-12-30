@@ -1,0 +1,163 @@
+{
+  "article_id": "1bd826f1-263f-4891-aa7a-62c7a7ca70ca",
+  "automatic_previous_task": "41d9b99e64491dfd62c2187137e121ed",
+  "autonomous": true,
+  "autonomous_recovery": true,
+  "base_html_sha256": null,
+  "base_metadata_sha256": null,
+  "campaign": "auto-ff603f7c869aa3a75e7d5949881ab72bf8df3b7a1785ed157c9b54bd3d79740c",
+  "created_at": "2026-12-30T07:51:15+00:00",
+  "events": [],
+  "findings": [
+    {
+      "location": "Абзац с цитатой из Второзакония 21:18–21",
+      "severity": "major",
+      "source_quote": "“he is a glutton, and a drunkard”",
+      "suggested_fix": "Заменить «мот и пьяница» на «обжора и пьяница» или «чревоугодник и пьяница», сохранив смысл цитаты.",
+      "translation_quote": "«мот и пьяница»"
+    },
+    {
+      "location": "Абзац с цитатой из Евреям 12:2",
+      "severity": "major",
+      "source_quote": "“who for the joy that was set before him endured the cross”",
+      "suggested_fix": "Заменить «вместо предлежавшей Ему радости» на «ради предлежавшей Ему радости», чтобы передать, что Христос претерпел крест ради радости.",
+      "translation_quote": "«Иисуса, Который, вместо предлежавшей Ему радости, претерпел крест»"
+    },
+    {
+      "location": "Раздел «Искушение», цитата из 1-го Коринфянам 6:19–20",
+      "severity": "major",
+      "source_quote": "“glorify God in your body, and in your spirit, which are God's”",
+      "suggested_fix": "Заменить «в телах ваших, и в душах ваших» на «в телах ваших и в духах ваших» (или на иной точный русский эквивалент слова «spirit»), сохранив указание на дух, а не душу.",
+      "translation_quote": "«прославляйте Бога и в телах ваших, и в душах ваших, которые суть Божии»"
+    },
+    {
+      "location": "Раздел «Победа», цитата из Римлянам 13:14",
+      "severity": "major",
+      "source_quote": "“make not provision for the flesh, to fulfil the lusts thereof”",
+      "suggested_fix": "Передать запрет давать повод или потакать плоти для удовлетворения её похотей, например: «и не заботьтесь о плоти, чтобы угождать её похотям».",
+      "translation_quote": "«попечения о плоти не превращайте в похоти»"
+    },
+    {
+      "location": "Абзац о борьбе духа и тела; цитата из Матфея 4:4",
+      "severity": "major",
+      "source_quote": "“His spirit ruled His flesh, and His spirit was subject to … every word that proceedeth out of the mouth of God”",
+      "suggested_fix": "Уточнить, что Христос подчинил Свою плоть духу и что Его дух был подчинён Божьему слову; например: «Его дух властвовал над плотью и был подчинён всякому слову, исходящему из уст Божиих».",
+      "translation_quote": "«Его дух властвовал над плотью и был подчинен „…всякому слову, исходящему из уст Божиих“»"
+    },
+    {
+      "location": "Абзац о переедании; цитата из Притчей 23:31",
+      "severity": "major",
+      "source_quote": "“when it moveth itself aright”",
+      "suggested_fix": "Заменить бессмысленное «как оно ухаживается ровно» на выражение, передающее, как вино движется в чаше, например «как оно плавно искрится в чаше» или «как оно переливается в чаше».",
+      "translation_quote": "«как оно ухаживается ровно»"
+    }
+  ],
+  "id": "c2b78944c92189c9bbb35db29142e318",
+  "issue_id": "5b37aca8-4c81-5079-80f9-33af1c139beb",
+  "language": "rus",
+  "model": "gpt-6.1-sol",
+  "models": {
+    "gpt-4.1": {
+      "api_model": "gpt-4.1-2025-04-14",
+      "context_tokens": 1047576,
+      "input_batch_usd_per_million": 1.0,
+      "max_output_tokens": 32768,
+      "output_batch_usd_per_million": 4.0,
+      "quality_note": "Higher-cost translation or reviewer option.",
+      "reasoning_effort": null
+    },
+    "gpt-4.1-mini": {
+      "api_model": "gpt-4.1-mini-2025-04-14",
+      "context_tokens": 1047576,
+      "input_batch_usd_per_million": 0.2,
+      "max_output_tokens": 32768,
+      "output_batch_usd_per_million": 0.8,
+      "quality_note": "Default cost-conscious candidate; not certified for theological accuracy in every language.",
+      "reasoning_effort": null
+    },
+    "gpt-4.1-nano": {
+      "api_model": "gpt-4.1-nano-2025-04-14",
+      "context_tokens": 1047576,
+      "input_batch_usd_per_million": 0.05,
+      "max_output_tokens": 32768,
+      "output_batch_usd_per_million": 0.2,
+      "quality_note": "Lowest-cost option in this registry; benchmark before bulk publication.",
+      "reasoning_effort": null
+    },
+    "gpt-5-mini": {
+      "api_model": "gpt-5-mini-2025-08-07",
+      "context_tokens": 400000,
+      "input_batch_usd_per_million": 0.125,
+      "max_output_tokens": 128000,
+      "output_batch_usd_per_million": 1.0,
+      "quality_note": "Reasoning tokens consume output budget; benchmark total cost and quality.",
+      "reasoning_effort": "low"
+    },
+    "gpt-6-astra": {
+      "api_model": "gpt-6-astra",
+      "cache_write_batch_usd_per_million": 6.25,
+      "cached_input_batch_usd_per_million": 0.5,
+      "context_tokens": 1050000,
+      "input_batch_usd_per_million": 5.0,
+      "long_context_input_multiplier": 2.0,
+      "long_context_output_multiplier": 1.5,
+      "long_context_threshold_tokens": 272000,
+      "max_output_tokens": 128000,
+      "output_batch_usd_per_million": 25.0,
+      "pricing_verified_on": "2026-10-02",
+      "quality_note": "Higher-cost manual recovery option. Documented API alias; no dated snapshot is published. Reasoning shares the output cap. Quality gates remain required.",
+      "reasoning_effort": "low"
+    },
+    "gpt-6-luna": {
+      "api_model": "gpt-6-luna",
+      "cache_write_batch_usd_per_million": 0.0625,
+      "cached_input_batch_usd_per_million": 0.005,
+      "context_tokens": 1050000,
+      "input_batch_usd_per_million": 0.05,
+      "long_context_input_multiplier": 2.0,
+      "long_context_output_multiplier": 1.5,
+      "long_context_threshold_tokens": 272000,
+      "max_output_tokens": 128000,
+      "output_batch_usd_per_million": 0.25,
+      "pricing_verified_on": "2026-10-02",
+      "quality_note": "Affordable default for new manual translation and review campaigns. Documented API alias; no dated snapshot is published. Reasoning shares the output cap. Benchmark theological accuracy; quality gates remain required.",
+      "reasoning_effort": "low"
+    },
+    "gpt-6.1-sol": {
+      "api_model": "gpt-6.1-sol",
+      "cache_write_batch_usd_per_million": 1.25,
+      "cached_input_batch_usd_per_million": 0.05,
+      "context_tokens": 1050000,
+      "input_batch_usd_per_million": 1.0,
+      "long_context_input_multiplier": 2.0,
+      "long_context_output_multiplier": 1.5,
+      "long_context_threshold_tokens": 272000,
+      "max_output_tokens": 128000,
+      "output_batch_usd_per_million": 5.0,
+      "pricing_verified_on": "2026-10-02",
+      "quality_note": "Stronger downstream recovery option. Documented API alias; no dated snapshot is published. Reasoning shares the output cap. Quality gates remain required.",
+      "reasoning_effort": "low"
+    }
+  },
+  "protected": false,
+  "rejection_reason": "Audit the full candidate against the authoritative English and substantiate each finding",
+  "review_attempts": 0,
+  "review_model": "gpt-6.1-sol",
+  "source_snapshot": "state/sources/c4b8988db42d43b920a4077716ce638295baed408c9d1aa3a95dda58412f4a4f.json",
+  "stage": "correct",
+  "stage_budget": {
+    "initial_stage": "correct",
+    "max_candidate_bytes": 120000,
+    "max_findings_bytes": 32768,
+    "stages_usd": {
+      "correct": 0.24277,
+      "review2": 0.377194
+    },
+    "total_reserved_usd": 0.619964,
+    "version": 1
+  },
+  "status": "queued",
+  "translation_attempts": 0,
+  "translation_key": "bd40a9523cf519f30d85756c6747a5088d61985678d02375aeeedb3e823b6512",
+  "translation_model_actual": "gpt-6-luna"
+}
