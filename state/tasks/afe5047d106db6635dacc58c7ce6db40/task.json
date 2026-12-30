@@ -5,7 +5,6 @@
   "autonomous_recovery": false,
   "base_html_sha256": null,
   "base_metadata_sha256": null,
-  "batch": "ce72be975f954dbb960131a7e62ca927",
   "campaign": "auto-7b6003d0ed86329482c50ebb2647951fb6a770eaa0f8e522466c5afc2e0a1b2e",
   "created_at": "2026-12-04T12:24:37+00:00",
   "events": [
@@ -68,46 +67,31 @@
         },
         "total_tokens": 21358
       }
+    },
+    {
+      "model": "gpt-6-luna",
+      "stage": "review2",
+      "usage": {
+        "completion_tokens": 710,
+        "completion_tokens_details": {
+          "accepted_prediction_tokens": 0,
+          "audio_tokens": 0,
+          "reasoning_tokens": 672,
+          "rejected_prediction_tokens": 0
+        },
+        "prompt_tokens": 13263,
+        "prompt_tokens_details": {
+          "audio_tokens": 0,
+          "cache_write_tokens": 12160,
+          "cached_tokens": 1100
+        },
+        "total_tokens": 13973
+      }
     }
   ],
   "failure_kind": "structured_response",
-  "findings": [
-    {
-      "location": "HTML, παράγραφος «Testing the Church’s PH»",
-      "severity": "major",
-      "source_quote": "«the full spectrum of God’s Word»",
-      "suggested_fix": "«με βάση όλο το εύρος του Λόγου του Θεού»",
-      "translation_quote": "«με βάση όλο το φάσμα του Λόγου του Θεού»"
-    },
-    {
-      "location": "HTML, παράγραφος για τα μέλη με επίσημη ιδιότητα μέλους",
-      "severity": "major",
-      "source_quote": "«a person has not made a formal commitment to the local body»",
-      "suggested_fix": "«επειδή κάποιος δεν έχει δεσμευτεί επίσημα στο τοπικό εκκλησιαστικό σώμα»",
-      "translation_quote": "«επειδή κάποιος δεν έχει δεσμευτεί επίσημα στο τοπικό σώμα»"
-    },
-    {
-      "location": "HTML, παράγραφος για την ευθύνη των πατέρων",
-      "severity": "major",
-      "source_quote": "«his ability to make disciples in his own home»; «he is not worthy to disciple His children»",
-      "suggested_fix": "«την ικανότητά του να μαθητεύει τα δικά του παιδιά»; «δεν είναι άξιος να μαθητεύει τα παιδιά του Θεού»",
-      "translation_quote": "«την ικανότητά του να μαθητεύει τα μέλη της δικής του οικογένειας»; «δεν είναι άξιος να μαθητεύσει τα παιδιά Του»"
-    },
-    {
-      "location": "HTML, παράγραφος για το Λουκά κεφάλαιο έξι",
-      "severity": "major",
-      "source_quote": "«When Jesus was preaching the Sermon on the Mount (in Luke chapter six)»",
-      "suggested_fix": "«Όταν ο Ιησούς κήρυττε την Επί του Όρους Ομιλία (στο έκτο κεφάλαιο του Λουκά)» → «Όταν ο Ιησούς κήρυττε στην πεδιάδα (στο έκτο κεφάλαιο του Λουκά)»",
-      "translation_quote": "«Όταν ο Ιησούς κήρυττε την Επί του Όρους Ομιλία (στο έκτο κεφάλαιο του Λουκά)»"
-    },
-    {
-      "location": "HTML, τελική παράγραφος με το απόσπασμα του A. W. Tozer",
-      "severity": "major",
-      "source_quote": "«Bible exposition without moral application raises no opposition.»",
-      "suggested_fix": "«Η ερμηνευτική έκθεση της Βίβλου χωρίς ηθική εφαρμογή δεν προκαλεί καμία αντίδραση.»",
-      "translation_quote": "«Η έκθεση της Βίβλου χωρίς ηθική εφαρμογή δεν προκαλεί καμία αντίδραση.»"
-    }
-  ],
+  "findings": [],
+  "finished_at": "2026-12-30T16:08:29+00:00",
   "id": "afe5047d106db6635dacc58c7ce6db40",
   "issue_id": "5f14401b-358f-4995-8dfe-a5c590c7cf33",
   "language": "ell",
@@ -196,7 +180,7 @@
     }
   },
   "protected": false,
-  "quality_score": 91,
+  "quality_score": 98,
   "rejection_reason": "Audit the full candidate against the authoritative English and substantiate each finding",
   "review_attempts": 2,
   "review_model": "gpt-6-luna",
@@ -216,7 +200,7 @@
     "total_reserved_usd": 0.091455,
     "version": 1
   },
-  "status": "in_batch",
+  "status": "complete",
   "translation_attempts": 2,
   "translation_key": "e1342296e877cd583da92cba2cd1a933be7785b834aeb91b5bc8e846a104f830",
   "translation_model_actual": "gpt-6-luna"

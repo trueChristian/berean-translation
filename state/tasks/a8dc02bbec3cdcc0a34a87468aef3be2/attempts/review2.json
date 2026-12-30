@@ -1,0 +1,32 @@
+{
+  "received_at": "2026-12-30T16:08:27+00:00",
+  "response": {
+    "content": "{\"findings\":[{\"location\":\"Opening paragraph\",\"severity\":\"minor\",\"source_quote\":\"“the most striking object lesson in faith it has ever seen”\",\"suggested_fix\":\"«самый поразительный наглядный урок веры, который когда-либо видел мир»\",\"translation_quote\":\"«самый поразительный наглядный урок веры из всех, какие он когда-либо видел»\"}],\"findings_complete\":true,\"passed\":true,\"score\":99}",
+    "content_bytes": 511,
+    "content_evidence_truncated": false,
+    "content_sha256": "2a9b31f3c417abb5317a0309f9b326fae7e64654ecc38320b175c01366e5b3b3",
+    "finish_reason": "stop",
+    "model": "gpt-6-luna",
+    "outcome": "structured_response",
+    "provider_failure": null,
+    "usage": {
+      "completion_tokens": 989,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 875,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 10326,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 9223,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 11315
+    }
+  },
+  "review_attempts": 2,
+  "stage": "review2",
+  "translation_attempts": 2
+}

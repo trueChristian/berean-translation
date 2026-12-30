@@ -1,0 +1,32 @@
+{
+  "received_at": "2026-12-30T16:08:28+00:00",
+  "response": {
+    "content": "{\"findings\":[{\"location\":\"Punkt 16, listen over planter som er særskilt nevnt i Bibelen\",\"severity\":\"major\",\"source_quote\":\"“camphire”\",\"suggested_fix\":\"Erstatt «kamfer» med «henna»; «camphire» viser til henna, ikke kamfer.\",\"translation_quote\":\"«kamfer»\"}],\"findings_complete\":true,\"passed\":false,\"score\":94}",
+    "content_bytes": 322,
+    "content_evidence_truncated": false,
+    "content_sha256": "3f289588bc4f44d6d8f2cf30c9d1909b494ac00af3f1eb6058e5946a074dc770",
+    "finish_reason": "stop",
+    "model": "gpt-6-luna",
+    "outcome": "structured_response",
+    "provider_failure": null,
+    "usage": {
+      "completion_tokens": 804,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 693,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 12802,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 11699,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 13606
+    }
+  },
+  "review_attempts": 2,
+  "stage": "review2",
+  "translation_attempts": 2
+}

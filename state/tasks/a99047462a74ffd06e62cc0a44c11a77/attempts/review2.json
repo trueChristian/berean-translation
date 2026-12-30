@@ -1,0 +1,32 @@
+{
+  "received_at": "2026-12-30T16:08:27+00:00",
+  "response": {
+    "content": "{\"findings\":[{\"location\":\"Article, editor’s comments\",\"severity\":\"minor\",\"source_quote\":\"“many of which had to do with the raising of children and education”\",\"suggested_fix\":\"Remplacer « l’éducation et l’éducation des enfants » par « l’éducation des enfants et l’instruction » pour distinguer les deux sujets.\",\"translation_quote\":\"« dont beaucoup portaient sur l’éducation et l’éducation des enfants »\"}],\"findings_complete\":true,\"passed\":true,\"score\":99}",
+    "content_bytes": 486,
+    "content_evidence_truncated": false,
+    "content_sha256": "49db023ccf61d9e6e461e506ddca83e74a05371287f37b77b6180f2c3a8655b9",
+    "finish_reason": "stop",
+    "model": "gpt-6-luna",
+    "outcome": "structured_response",
+    "provider_failure": null,
+    "usage": {
+      "completion_tokens": 491,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 376,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 5074,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 5071,
+        "cached_tokens": 0
+      },
+      "total_tokens": 5565
+    }
+  },
+  "review_attempts": 2,
+  "stage": "review2",
+  "translation_attempts": 2
+}

@@ -1,0 +1,38 @@
+{
+  "provenance": {
+    "model": "gpt-6-luna",
+    "request_id": "0e62cd1a-edc8-489c-b71a-45cd81091325",
+    "response_id": "chatcmpl-F0qQB8bI6ScUdpccxpe13EQIAOS2O",
+    "usage": {
+      "completion_tokens": 491,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 376,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 5074,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 5071,
+        "cached_tokens": 0
+      },
+      "total_tokens": 5565
+    }
+  },
+  "received_at": "2026-12-30T16:08:27+00:00",
+  "result": {
+    "findings": [
+      {
+        "location": "Article, editor’s comments",
+        "severity": "minor",
+        "source_quote": "“many of which had to do with the raising of children and education”",
+        "suggested_fix": "Remplacer « l’éducation et l’éducation des enfants » par « l’éducation des enfants et l’instruction » pour distinguer les deux sujets.",
+        "translation_quote": "« dont beaucoup portaient sur l’éducation et l’éducation des enfants »"
+      }
+    ],
+    "findings_complete": true,
+    "passed": true,
+    "score": 99
+  }
+}

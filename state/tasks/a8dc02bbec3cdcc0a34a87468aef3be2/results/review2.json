@@ -1,0 +1,38 @@
+{
+  "provenance": {
+    "model": "gpt-6-luna",
+    "request_id": "1c67af58-9b14-436a-987d-a14dbccdc1a2",
+    "response_id": "chatcmpl-F0qQBee4s2toGd43Hz2Z5fy0LULRt",
+    "usage": {
+      "completion_tokens": 989,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 875,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 10326,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 9223,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 11315
+    }
+  },
+  "received_at": "2026-12-30T16:08:27+00:00",
+  "result": {
+    "findings": [
+      {
+        "location": "Opening paragraph",
+        "severity": "minor",
+        "source_quote": "“the most striking object lesson in faith it has ever seen”",
+        "suggested_fix": "«самый поразительный наглядный урок веры, который когда-либо видел мир»",
+        "translation_quote": "«самый поразительный наглядный урок веры из всех, какие он когда-либо видел»"
+      }
+    ],
+    "findings_complete": true,
+    "passed": true,
+    "score": 99
+  }
+}

@@ -1,0 +1,38 @@
+{
+  "provenance": {
+    "model": "gpt-6-luna",
+    "request_id": "07307bf8-e9a3-41f6-b720-e6997d0b0da7",
+    "response_id": "chatcmpl-F0qQBG5K8Es1OsV0yoaOszg0I6h9y",
+    "usage": {
+      "completion_tokens": 804,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 693,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 12802,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 11699,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 13606
+    }
+  },
+  "received_at": "2026-12-30T16:08:28+00:00",
+  "result": {
+    "findings": [
+      {
+        "location": "Punkt 16, listen over planter som er særskilt nevnt i Bibelen",
+        "severity": "major",
+        "source_quote": "“camphire”",
+        "suggested_fix": "Erstatt «kamfer» med «henna»; «camphire» viser til henna, ikke kamfer.",
+        "translation_quote": "«kamfer»"
+      }
+    ],
+    "findings_complete": true,
+    "passed": false,
+    "score": 94
+  }
+}

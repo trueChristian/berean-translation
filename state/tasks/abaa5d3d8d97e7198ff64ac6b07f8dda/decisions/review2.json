@@ -1,0 +1,21 @@
+{
+  "findings": [
+    {
+      "location": "Article, opening paragraph",
+      "severity": "minor",
+      "source_quote": "When I read “The Blessing Corner” title, I sensed a witness that this is where our testimony of God’s faithfulness belonged.",
+      "suggested_fix": "Toen ik de titel ‘The Blessing Corner’ las, voelde ik de bevestiging dat dit de plek was waar ons getuigenis van Gods trouw thuishoorde.",
+      "translation_quote": "Toen ik de titel ‘The Blessing Corner’ las, voelde ik als getuigenis dat dit de plek was waar ons getuigenis van Gods trouw thuishoorde."
+    },
+    {
+      "location": "Alt text, first image",
+      "severity": "minor",
+      "source_quote": "Nathanael seated for a portrait.",
+      "suggested_fix": "Nathanael poseert voor een portret.",
+      "translation_quote": "Nathanael zittend voor een portret."
+    }
+  ],
+  "outcome": "quality_pass",
+  "reason": null,
+  "stage": "review2"
+}

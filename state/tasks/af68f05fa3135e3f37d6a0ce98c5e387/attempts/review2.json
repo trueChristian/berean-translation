@@ -1,0 +1,32 @@
+{
+  "received_at": "2026-12-30T16:08:28+00:00",
+  "response": {
+    "content": "{\"findings\":[{\"location\":\"Sista bibelcitatet, Luk. 12:32\",\"severity\":\"minor\",\"source_quote\":\"Fear not, little flock; for it is your Father’s good pleasure to give you the kingdom.\",\"suggested_fix\":\"Var inte rädd, du lilla hjord, för er Fader gläder sig åt att ge er riket.\",\"translation_quote\":\"Var inte rädd, du lilla hjord, för er Fader har beslutat att ge er riket.\"}],\"findings_complete\":true,\"passed\":true,\"score\":98}",
+    "content_bytes": 430,
+    "content_evidence_truncated": false,
+    "content_sha256": "90df5179c7d9f28a75c0465cfec4d4d075a4cc3f4ba171aa14e4850c2bb83150",
+    "finish_reason": "stop",
+    "model": "gpt-6-luna",
+    "outcome": "structured_response",
+    "provider_failure": null,
+    "usage": {
+      "completion_tokens": 741,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 603,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 8078,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 6975,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 8819
+    }
+  },
+  "review_attempts": 2,
+  "stage": "review2",
+  "translation_attempts": 2
+}

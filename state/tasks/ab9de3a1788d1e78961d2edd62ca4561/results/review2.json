@@ -1,0 +1,38 @@
+{
+  "provenance": {
+    "model": "gpt-6-luna",
+    "request_id": "5f9c216f-d3cb-4e44-be12-ad4c832074bd",
+    "response_id": "chatcmpl-F0qQBwJfSmob4IA1mkHZvu7GzgqQz",
+    "usage": {
+      "completion_tokens": 865,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 741,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 10241,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 9138,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 11106
+    }
+  },
+  "received_at": "2026-12-30T16:08:28+00:00",
+  "result": {
+    "findings": [
+      {
+        "location": "Opening paragraph",
+        "severity": "minor",
+        "source_quote": "We want to provide a link of information and heart sharing about the Konkombas",
+        "suggested_fix": "Ons wil ’n skakel bied om inligting oor die Konkombas te deel en uit die hart oor hulle te praat",
+        "translation_quote": "Ons wil ’n skakel vorm wat inligting en harte met julle oor die Konkombas deel"
+      }
+    ],
+    "findings_complete": true,
+    "passed": true,
+    "score": 98
+  }
+}

@@ -1,0 +1,38 @@
+{
+  "provenance": {
+    "model": "gpt-6-luna",
+    "request_id": "0fdadcca-91c7-4cee-8b5b-6029f2a4a46b",
+    "response_id": "chatcmpl-F0qQBWx4MfRjZl3JKszbDijZP03r2",
+    "usage": {
+      "completion_tokens": 916,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 818,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 5089,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 3986,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 6005
+    }
+  },
+  "received_at": "2026-12-30T16:08:28+00:00",
+  "result": {
+    "findings": [
+      {
+        "location": "Part 2, stanza 2, line 1",
+        "severity": "major",
+        "source_quote": "The few that truly call thee Lord,",
+        "suggested_fix": "Die paar wat U waarlik Here noem,",
+        "translation_quote": "Die paar wat U waarlik Here noem,"
+      }
+    ],
+    "findings_complete": true,
+    "passed": false,
+    "score": 92
+  }
+}

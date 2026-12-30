@@ -1,0 +1,32 @@
+{
+  "received_at": "2026-12-30T16:08:28+00:00",
+  "response": {
+    "content": "{\"findings\":[{\"location\":\"Article, opening paragraph\",\"severity\":\"minor\",\"source_quote\":\"When I read “The Blessing Corner” title, I sensed a witness that this is where our testimony of God’s faithfulness belonged.\",\"suggested_fix\":\"Toen ik de titel ‘The Blessing Corner’ las, voelde ik de bevestiging dat dit de plek was waar ons getuigenis van Gods trouw thuishoorde.\",\"translation_quote\":\"Toen ik de titel ‘The Blessing Corner’ las, voelde ik als getuigenis dat dit de plek was waar ons getuigenis van Gods trouw thuishoorde.\"},{\"location\":\"Alt text, first image\",\"severity\":\"minor\",\"source_quote\":\"Nathanael seated for a portrait.\",\"suggested_fix\":\"Nathanael poseert voor een portret.\",\"translation_quote\":\"Nathanael zittend voor een portret.\"}],\"findings_complete\":true,\"passed\":true,\"score\":98}",
+    "content_bytes": 813,
+    "content_evidence_truncated": false,
+    "content_sha256": "d7f2d832aa62c257c39c0c81635b2b399f8790930aec7e5a2842f0a7dcbf3ffc",
+    "finish_reason": "stop",
+    "model": "gpt-6-luna",
+    "outcome": "structured_response",
+    "provider_failure": null,
+    "usage": {
+      "completion_tokens": 828,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 615,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 6286,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 5183,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 7114
+    }
+  },
+  "review_attempts": 2,
+  "stage": "review2",
+  "translation_attempts": 2
+}

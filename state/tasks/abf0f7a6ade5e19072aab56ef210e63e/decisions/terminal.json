@@ -1,0 +1,14 @@
+{
+  "findings": [
+    {
+      "location": "Part 2, stanza 2, line 1",
+      "severity": "major",
+      "source_quote": "The few that truly call thee Lord,",
+      "suggested_fix": "Die paar wat U waarlik Here noem,",
+      "translation_quote": "Die paar wat U waarlik Here noem,"
+    }
+  ],
+  "outcome": "not_ready",
+  "reason": "Final review failed; a recovery continuation must pass admission",
+  "stage": "terminal"
+}
