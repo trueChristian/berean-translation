@@ -5,7 +5,6 @@
   "autonomous_recovery": true,
   "base_html_sha256": null,
   "base_metadata_sha256": null,
-  "batch": "b1124fe026024b2cb7bb4a0261f6338b",
   "campaign": "auto-55f0d60350162d7a22be4eaf651dc4684c3bbf1ffe1bc92386e36a31c02ec207",
   "created_at": "2026-12-29T21:09:46+00:00",
   "events": [
@@ -28,25 +27,31 @@
         },
         "total_tokens": 4818
       }
+    },
+    {
+      "model": "gpt-6.1-sol",
+      "stage": "review2",
+      "usage": {
+        "completion_tokens": 61,
+        "completion_tokens_details": {
+          "accepted_prediction_tokens": 0,
+          "audio_tokens": 0,
+          "reasoning_tokens": 29,
+          "rejected_prediction_tokens": 0
+        },
+        "prompt_tokens": 3351,
+        "prompt_tokens_details": {
+          "audio_tokens": 0,
+          "cache_write_tokens": 2248,
+          "cached_tokens": 1100
+        },
+        "total_tokens": 3412
+      }
     }
   ],
   "failure_kind": "structured_response",
-  "findings": [
-    {
-      "location": "Premier paragraphe, titre du poème cité",
-      "severity": "major",
-      "source_quote": "“The Psalm of Life”",
-      "suggested_fix": "Remplacer « La Prière de la vie » par « Le Psaume de la vie » afin de préserver le titre de l’œuvre citée.",
-      "translation_quote": "« La Prière de la vie »"
-    },
-    {
-      "location": "Poème cité, vers 2 à 4",
-      "severity": "major",
-      "source_quote": "“And our hearts, though stout and brave, / Still, like muffled drums, are beating / Funeral marches to the grave.”",
-      "suggested_fix": "Remplacer ces vers par une traduction qui conserve l’image des cœurs vaillants battant comme des tambours assourdis des marches funèbres vers la tombe, par exemple : « Et nos cœurs, si vaillants et hardis, / Battent encore, comme des tambours assourdis, / Des marches funèbres vers la tombe. »",
-      "translation_quote": "« Et nos cœurs, malgré leur courage, / Battent encore, comme des tambours assourdis, / Le glas funèbre de notre voyage. »"
-    }
-  ],
+  "findings": [],
+  "finished_at": "2026-12-30T06:18:10+00:00",
   "id": "c7e37bb48f9857322fa20a25db267e7b",
   "issue_id": "5b37aca8-4c81-5079-80f9-33af1c139beb",
   "language": "fra",
@@ -135,9 +140,11 @@
     }
   },
   "protected": false,
+  "quality_score": 100,
   "rejection_reason": "Audit the full candidate against the authoritative English and substantiate each finding",
   "review_attempts": 1,
   "review_model": "gpt-6.1-sol",
+  "review_model_actual": "gpt-6.1-sol",
   "source_snapshot": "state/sources/0d1963fbc8a815aaff3e688591d98cfca2c32e91bbe101bcdd43dcaf574006a0.json",
   "stage": "review2",
   "stage_budget": {
@@ -151,7 +158,7 @@
     "total_reserved_usd": 0.5493,
     "version": 1
   },
-  "status": "in_batch",
+  "status": "complete",
   "translation_attempts": 1,
   "translation_key": "07f58393d3846e7265632eb4c2a0fa8dfc60a8ff3afe853347bd95ef8039c115",
   "translation_model_actual": "gpt-6.1-sol"

@@ -5,7 +5,6 @@
   "autonomous_recovery": true,
   "base_html_sha256": null,
   "base_metadata_sha256": null,
-  "batch": "b1124fe026024b2cb7bb4a0261f6338b",
   "campaign": "auto-55f0d60350162d7a22be4eaf651dc4684c3bbf1ffe1bc92386e36a31c02ec207",
   "created_at": "2026-12-29T21:09:48+00:00",
   "events": [
@@ -28,67 +27,31 @@
         },
         "total_tokens": 10211
       }
+    },
+    {
+      "model": "gpt-6.1-sol",
+      "stage": "review2",
+      "usage": {
+        "completion_tokens": 144,
+        "completion_tokens_details": {
+          "accepted_prediction_tokens": 0,
+          "audio_tokens": 0,
+          "reasoning_tokens": 112,
+          "rejected_prediction_tokens": 0
+        },
+        "prompt_tokens": 6558,
+        "prompt_tokens_details": {
+          "audio_tokens": 0,
+          "cache_write_tokens": 5455,
+          "cached_tokens": 1100
+        },
+        "total_tokens": 6702
+      }
     }
   ],
   "failure_kind": "structured_response",
-  "findings": [
-    {
-      "location": "Kifungu cha 3",
-      "severity": "major",
-      "source_quote": "Where once they gathered for daily prayer and exhortation",
-      "suggested_fix": "Zamani walipokusanyika kwa maombi ya kila siku na kutiana moyo",
-      "translation_quote": "Zamani walipokutana kwa maombi na maonyo ya kila siku"
-    },
-    {
-      "location": "Kifungu cha 5",
-      "severity": "major",
-      "source_quote": "defame Him by cursing and dishonoring their parents",
-      "suggested_fix": "wakimkufuru kwa kutukana na kutowaheshimu wazazi wao",
-      "translation_quote": "wakimvunjia heshima kwa kulaani na kuwadharau wazazi wao"
-    },
-    {
-      "location": "Kifungu cha 6",
-      "severity": "major",
-      "source_quote": "by not keeping the children’s hearts while their husbands are away from home working long hours",
-      "suggested_fix": "na kwa kutoyalinda mioyo ya watoto wao waume zao wanapokuwa mbali na nyumbani wakifanya kazi saa nyingi",
-      "translation_quote": "na kwa kutowatunza mioyo ya watoto wao huku waume zao wakiwa mbali na nyumbani wakifanya kazi saa nyingi"
-    },
-    {
-      "location": "Kifungu cha 8",
-      "severity": "major",
-      "source_quote": "My heart cries out for them to be converted so that they may have to give to their children.",
-      "suggested_fix": "Moyo wangu unawalilia wageuzwe ili wawe na kitu cha kuwapa watoto wao.",
-      "translation_quote": "Moyo wangu unawalilia wabadilike ili waweze kuwa na kitu cha kuwapa watoto wao."
-    },
-    {
-      "location": "Orodha, kipengee cha 13",
-      "severity": "major",
-      "source_quote": "Mothers delight in filling their place, created by God.",
-      "suggested_fix": "Akina mama hufurahia kutimiza nafasi yao, waliyoumbiwa na Mungu.",
-      "translation_quote": "Akina mama hufurahia kutimiza nafasi yao waliyoumbiwa na Mungu."
-    },
-    {
-      "location": "Orodha, kipengee cha 13",
-      "severity": "major",
-      "source_quote": "keeping their souls while their husbands are away at work",
-      "suggested_fix": "wakiilinda mioyo ya watoto wao waume zao wanapokuwa kazini",
-      "translation_quote": "wakitunza nafsi za watoto wao waume zao wanapokuwa kazini"
-    },
-    {
-      "location": "Orodha, kipengee cha 13",
-      "severity": "major",
-      "source_quote": "They have a vision for growing in the grace and knowledge of the Lord Jesus Christ",
-      "suggested_fix": "Wana maono ya kukua katika neema na kumjua Bwana Yesu Kristo",
-      "translation_quote": "Wana maono ya kukua katika neema na kumjua Bwana Yesu Kristo"
-    },
-    {
-      "location": "Orodha, kipengee cha 13",
-      "severity": "major",
-      "source_quote": "Homes of these families reflect the glory of God as these overcomers walk in the Way.",
-      "suggested_fix": "Nyumba za familia hizi hudhihirisha utukufu wa Mungu hawa washindi wanapotembea katika Njia.",
-      "translation_quote": "Nyumba za familia hizi hudhihirisha utukufu wa Mungu hawa washindi wanapotembea katika Njia."
-    }
-  ],
+  "findings": [],
+  "finished_at": "2026-12-30T06:18:10+00:00",
   "id": "d2f254f3fa5dbee754929b76930b5dce",
   "issue_id": "5ba8507d-53a4-5863-9900-c3f62898ad44",
   "language": "swa",
@@ -177,9 +140,11 @@
     }
   },
   "protected": false,
+  "quality_score": 98,
   "rejection_reason": "Audit the full candidate against the authoritative English and substantiate each finding",
   "review_attempts": 1,
   "review_model": "gpt-6.1-sol",
+  "review_model_actual": "gpt-6.1-sol",
   "source_snapshot": "state/sources/19f358b7669a7d4ff48a7fefbcdc687e35a6a12510ee8ba4de3897f5f511830e.json",
   "stage": "review2",
   "stage_budget": {
@@ -193,7 +158,7 @@
     "total_reserved_usd": 0.572235,
     "version": 1
   },
-  "status": "in_batch",
+  "status": "complete",
   "translation_attempts": 1,
   "translation_key": "2e102ab0cbb7c62a1dbcf54e73534964d13a3ff230d606a740033b3e7b8521b8",
   "translation_model_actual": "gpt-6.1-sol"

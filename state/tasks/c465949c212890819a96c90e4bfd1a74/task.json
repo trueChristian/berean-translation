@@ -5,7 +5,6 @@
   "autonomous_recovery": true,
   "base_html_sha256": null,
   "base_metadata_sha256": null,
-  "batch": "b1124fe026024b2cb7bb4a0261f6338b",
   "campaign": "auto-55f0d60350162d7a22be4eaf651dc4684c3bbf1ffe1bc92386e36a31c02ec207",
   "created_at": "2026-12-29T21:09:48+00:00",
   "events": [
@@ -28,25 +27,31 @@
         },
         "total_tokens": 9287
       }
+    },
+    {
+      "model": "gpt-6.1-sol",
+      "stage": "review2",
+      "usage": {
+        "completion_tokens": 57,
+        "completion_tokens_details": {
+          "accepted_prediction_tokens": 0,
+          "audio_tokens": 0,
+          "reasoning_tokens": 25,
+          "rejected_prediction_tokens": 0
+        },
+        "prompt_tokens": 6293,
+        "prompt_tokens_details": {
+          "audio_tokens": 0,
+          "cache_write_tokens": 5190,
+          "cached_tokens": 1100
+        },
+        "total_tokens": 6350
+      }
     }
   ],
   "failure_kind": "structured_response",
-  "findings": [
-    {
-      "location": "Romans 5:15 quotation",
-      "severity": "major",
-      "source_quote": "“the grace of God, and the gift by grace, which is by one man, Jesus Christ, hath abounded unto many”",
-      "suggested_fix": "«Guds nåde og gaven av nåde, som kom ved det ene mennesket Jesus Kristus, har strømmet over til de mange»",
-      "translation_quote": "«Guds nåde og gaven i nåde, som kom ved det ene mennesket Jesus Kristus, nådd fram til de mange»"
-    },
-    {
-      "location": "Luke 17:20b–21 quotation",
-      "severity": "major",
-      "source_quote": "“behold, the kingdom of God is within you.”",
-      "suggested_fix": "Replace «For Guds rike er iblant dere» with «For Guds rike er inni dere» to preserve the printed meaning of “within you.”",
-      "translation_quote": "«For Guds rike er iblant dere.»"
-    }
-  ],
+  "findings": [],
+  "finished_at": "2026-12-30T06:18:10+00:00",
   "id": "c465949c212890819a96c90e4bfd1a74",
   "issue_id": "5ba8507d-53a4-5863-9900-c3f62898ad44",
   "language": "nob",
@@ -135,9 +140,11 @@
     }
   },
   "protected": false,
+  "quality_score": 99,
   "rejection_reason": "Audit the full candidate against the authoritative English and substantiate each finding",
   "review_attempts": 1,
   "review_model": "gpt-6.1-sol",
+  "review_model_actual": "gpt-6.1-sol",
   "source_snapshot": "state/sources/791619ecee0ec9cf389322f5989ab5ac0958f4177d1b25579e547e9f67eecdb4.json",
   "stage": "review2",
   "stage_budget": {
@@ -151,7 +158,7 @@
     "total_reserved_usd": 0.568215,
     "version": 1
   },
-  "status": "in_batch",
+  "status": "complete",
   "translation_attempts": 1,
   "translation_key": "c7b545fcc54609c400a937134e5ebd205abf6280713ab5c95eee2b13f6ba07d4",
   "translation_model_actual": "gpt-6.1-sol"
