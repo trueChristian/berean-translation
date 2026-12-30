@@ -22244,6 +22244,38 @@
     {
       "ai_notice_required": true,
       "direction": "rtl",
+      "html": "content/ara/articles/1fb11dd9-8813-4447-a91c-f33005907b91.html",
+      "html_sha256": "1de6e5263bb327c76c7594e46837286f67d10659f09bb360ce410c58be17ae14",
+      "human_reviewed": false,
+      "id": "1fb11dd9-8813-4447-a91c-f33005907b91",
+      "images": [
+        {
+          "alt": "مكتب كتابة عليه كتب وشمعة وريشة كتابة ورسائل",
+          "public_path": "/images/articles/1fb11dd9-8813-4447-a91c-f33005907b91-1.jpg"
+        },
+        {
+          "alt": "أطباق وأكواب في ماء وصابون",
+          "public_path": "/images/articles/1fb11dd9-8813-4447-a91c-f33005907b91-2.jpg"
+        }
+      ],
+      "issue_id": "5ba8507d-53a4-5863-9900-c3f62898ad44",
+      "language": "ara",
+      "language_tag": "ar",
+      "metadata": "content/ara/articles/1fb11dd9-8813-4447-a91c-f33005907b91.json",
+      "metadata_sha256": "43fee96289d111936220ceef5ef63f48ea9fc26b211808e07dabad12d469bd4d",
+      "provider": "OpenAI",
+      "review_model": "gpt-6.1-sol",
+      "section": null,
+      "source_revision": "ccefc5a5c3d79409cc78319f94b5490718d30670",
+      "source_translation_key": "831c083607843ad010030a0923eccd8ccba89b3bd54a7d030200b178650ab16f",
+      "status": "ready",
+      "subtitle": null,
+      "title": "رسائل من قرائنا...",
+      "translation_model": "gpt-6.1-sol"
+    },
+    {
+      "ai_notice_required": true,
+      "direction": "rtl",
       "html": "content/ara/articles/200fe7c6-0f3b-4e3a-82d0-47962413f574.html",
       "html_sha256": "5ba770921aa60248163c9168cb996d4f778dc1e2223f9bfe86edf653731d4d8e",
       "human_reviewed": false,
@@ -73920,6 +73952,34 @@
       "subtitle": null,
       "title": "平安如江河",
       "translation_model": "gpt-6-luna"
+    },
+    {
+      "ai_notice_required": true,
+      "direction": "ltr",
+      "html": "content/cmn/articles/e5b8d801-2044-43e8-a608-a7896996f346.html",
+      "html_sha256": "f8479c0b46dbd331aa4160ac12bd5e16b97661eb76eef13e5b2dc46c57addb25",
+      "human_reviewed": false,
+      "id": "e5b8d801-2044-43e8-a608-a7896996f346",
+      "images": [
+        {
+          "alt": "日落时分，藤蔓缠绕的木制十字架",
+          "public_path": "/images/articles/e5b8d801-2044-43e8-a608-a7896996f346-1.jpg"
+        }
+      ],
+      "issue_id": "5b37aca8-4c81-5079-80f9-33af1c139beb",
+      "language": "cmn",
+      "language_tag": "zh-Hans",
+      "metadata": "content/cmn/articles/e5b8d801-2044-43e8-a608-a7896996f346.json",
+      "metadata_sha256": "ccc6b18eb7a11b859b434310872be2a05cf523935a55506e7501e2e7edbc005c",
+      "provider": "OpenAI",
+      "review_model": "gpt-6.1-sol",
+      "section": "基督徒门徒生活",
+      "source_revision": "ccefc5a5c3d79409cc78319f94b5490718d30670",
+      "source_translation_key": "09714a11b8d33718dece740460d09df0febd8acf1559094536a3550d1621c286",
+      "status": "ready",
+      "subtitle": "门徒生活系列",
+      "title": "背起十字架",
+      "translation_model": "gpt-6.1-sol"
     },
     {
       "ai_notice_required": true,
@@ -162209,6 +162269,34 @@
       "subtitle": null,
       "title": "एक शांत और चैन का जीवन?",
       "translation_model": "gpt-6-luna"
+    },
+    {
+      "ai_notice_required": true,
+      "direction": "ltr",
+      "html": "content/hin/articles/7ce3bf43-b279-45a5-9805-11db5429a89e.html",
+      "html_sha256": "8695cc37414929f0449af7f525f7c394970f23c5348b92e45f55c8875a8bc72f",
+      "human_reviewed": false,
+      "id": "7ce3bf43-b279-45a5-9805-11db5429a89e",
+      "images": [
+        {
+          "alt": "",
+          "public_path": "/images/articles/7ce3bf43-b279-45a5-9805-11db5429a89e-1.png"
+        }
+      ],
+      "issue_id": "5a267233-b126-4092-a82b-2cd2ed4884af",
+      "language": "hin",
+      "language_tag": "hi",
+      "metadata": "content/hin/articles/7ce3bf43-b279-45a5-9805-11db5429a89e.json",
+      "metadata_sha256": "50bf9ac05f605f13bea501175582388ac24d76f92d168661c5298e02cc9d5ff2",
+      "provider": "OpenAI",
+      "review_model": "gpt-6.1-sol",
+      "section": null,
+      "source_revision": "ccefc5a5c3d79409cc78319f94b5490718d30670",
+      "source_translation_key": "f14c0cbe02db036002c5b0958392995fa8cb1219e0066cf6d330b033b3a3f695",
+      "status": "ready",
+      "subtitle": null,
+      "title": "हमारे पाठकों के अनमोल पत्र",
+      "translation_model": "gpt-6.1-sol"
     },
     {
       "ai_notice_required": true,

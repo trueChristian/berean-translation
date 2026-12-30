@@ -1,0 +1,14 @@
+{
+  "findings": [
+    {
+      "location": "translation.html: कैंटन, ओहायो के पत्र में बच्चों की उम्र बताने वाला वाक्य",
+      "severity": "minor",
+      "source_quote": "Kenn and I have a 2 year old and a 9 month old.",
+      "suggested_fix": "केन और मेरे दो बच्चे हैं—एक दो साल का और दूसरा नौ महीने का।",
+      "translation_quote": "केन और मेरे दो साल का एक बच्चा और नौ महीने का एक बच्चा है।"
+    }
+  ],
+  "outcome": "quality_pass",
+  "reason": null,
+  "stage": "review2"
+}

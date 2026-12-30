@@ -1,0 +1,38 @@
+{
+  "provenance": {
+    "model": "gpt-6.1-sol",
+    "request_id": "2a6f692e-14cc-4ad2-8d74-6b86398b02c1",
+    "response_id": "chatcmpl-F0l5UEDhn07nwYAkqm184NtmW4AJf",
+    "usage": {
+      "completion_tokens": 203,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 46,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 6299,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 0,
+        "cached_tokens": 0
+      },
+      "total_tokens": 6502
+    }
+  },
+  "received_at": "2026-12-30T10:46:13+00:00",
+  "result": {
+    "findings": [
+      {
+        "location": "translation.html: कैंटन, ओहायो के पत्र में बच्चों की उम्र बताने वाला वाक्य",
+        "severity": "minor",
+        "source_quote": "Kenn and I have a 2 year old and a 9 month old.",
+        "suggested_fix": "केन और मेरे दो बच्चे हैं—एक दो साल का और दूसरा नौ महीने का।",
+        "translation_quote": "केन और मेरे दो साल का एक बच्चा और नौ महीने का एक बच्चा है।"
+      }
+    ],
+    "findings_complete": true,
+    "passed": true,
+    "score": 98
+  }
+}
