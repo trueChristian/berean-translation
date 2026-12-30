@@ -1,0 +1,21 @@
+{
+  "findings": [
+    {
+      "location": "Paragraph beginning “Ao contrário”",
+      "severity": "minor",
+      "source_quote": "“easy to be entreated”",
+      "suggested_fix": "Replace “fácil de persuadir” with “fácil de atender” or “acessível a súplicas,” to convey being readily approachable or entreated.",
+      "translation_quote": "“fácil de persuadir”"
+    },
+    {
+      "location": "Image alt text",
+      "severity": "minor",
+      "source_quote": "“carrying a cross past an Abercrombie & Fitch storefront”",
+      "suggested_fix": "Change “diante de uma loja” to “passando por uma loja” to preserve the sense of carrying the cross past the storefront.",
+      "translation_quote": "“carregando uma cruz diante de uma loja Abercrombie & Fitch”"
+    }
+  ],
+  "outcome": "quality_pass",
+  "reason": null,
+  "stage": "review1"
+}

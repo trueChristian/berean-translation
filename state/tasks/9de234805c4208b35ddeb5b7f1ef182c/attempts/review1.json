@@ -1,0 +1,32 @@
+{
+  "received_at": "2026-12-30T10:47:00+00:00",
+  "response": {
+    "content": "{\"findings\":[{\"location\":\"Bijbelse verwijzingen naar een rustgevende slaap, alinea met Psalm 4\",\"severity\":\"major\",\"source_quote\":\"–Psalm 4:8.\",\"suggested_fix\":\"Vervang de verwijzing door ‘– Psalm 4:8.’\",\"translation_quote\":\"– Psalm 4:9.\"},{\"location\":\"Bijbelse verwijzingen naar een rustgevende slaap, alinea met Spreuken\",\"severity\":\"major\",\"source_quote\":\"Proverbs 3:22 speaks of those who follow wisdom and discretion as having “sweet sleep.”\",\"suggested_fix\":\"Behoud de bronverwijzing en vertaal de zin bijvoorbeeld als: ‘Spreuken 3:22 spreekt over mensen die wijsheid en bedachtzaamheid volgen en daardoor “rustig zullen slapen”.’\",\"translation_quote\":\"Spreuken 3:24 spreekt over mensen die wijsheid en bedachtzaamheid volgen en daardoor ‘rustig zullen slapen’.\"},{\"location\":\"Bijbelse verwijzingen naar een rustgevende slaap, alinea over Darius\",\"severity\":\"major\",\"source_quote\":\"Daniel 6:18 tells of a time when Darius the Persian was unable to sleep\",\"suggested_fix\":\"Vervang ‘Daniël 6:19’ door ‘Daniël 6:18’.\",\"translation_quote\":\"Daniël 6:19 vertelt over een moment waarop Darius de Pers niet kon slapen\"}],\"findings_complete\":true,\"passed\":false,\"score\":91}",
+    "content_bytes": 1207,
+    "content_evidence_truncated": false,
+    "content_sha256": "176a6aefab0cbdbe53fcbd9829df43903c7a23b9739a6cc95ddb777dc24fbbfb",
+    "finish_reason": "stop",
+    "model": "gpt-6-luna",
+    "outcome": "structured_response",
+    "provider_failure": null,
+    "usage": {
+      "completion_tokens": 656,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 339,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 9992,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 8889,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 10648
+    }
+  },
+  "review_attempts": 1,
+  "stage": "review1",
+  "translation_attempts": 1
+}

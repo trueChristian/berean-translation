@@ -5,7 +5,6 @@
   "autonomous_recovery": false,
   "base_html_sha256": null,
   "base_metadata_sha256": null,
-  "batch": "daa25c56a61d4375950975c825137413",
   "campaign": "auto-7b6003d0ed86329482c50ebb2647951fb6a770eaa0f8e522466c5afc2e0a1b2e",
   "created_at": "2026-12-04T12:24:37+00:00",
   "events": [
@@ -28,10 +27,39 @@
         },
         "total_tokens": 5215
       }
+    },
+    {
+      "model": "gpt-6-luna",
+      "stage": "review1",
+      "usage": {
+        "completion_tokens": 464,
+        "completion_tokens_details": {
+          "accepted_prediction_tokens": 0,
+          "audio_tokens": 0,
+          "reasoning_tokens": 377,
+          "rejected_prediction_tokens": 0
+        },
+        "prompt_tokens": 5523,
+        "prompt_tokens_details": {
+          "audio_tokens": 0,
+          "cache_write_tokens": 4420,
+          "cached_tokens": 1100
+        },
+        "total_tokens": 5987
+      }
     }
   ],
   "failure_kind": "structured_response",
-  "findings": [],
+  "findings": [
+    {
+      "location": "Primeiro parágrafo",
+      "severity": "minor",
+      "source_quote": "Smith claimed the very best seat he could find",
+      "suggested_fix": "Smith garantiu para si o melhor lugar que conseguiu encontrar",
+      "translation_quote": "Smith reivindicou o melhor lugar que conseguiu encontrar"
+    }
+  ],
+  "finished_at": "2026-12-30T10:47:04+00:00",
   "id": "a41201e1cbdb530444186af17b650ed4",
   "issue_id": "5f14401b-358f-4995-8dfe-a5c590c7cf33",
   "language": "por",
@@ -120,9 +148,11 @@
     }
   },
   "protected": false,
+  "quality_score": 99,
   "rejection_reason": "Audit the full candidate against the authoritative English and substantiate each finding",
   "review_attempts": 1,
   "review_model": "gpt-6-luna",
+  "review_model_actual": "gpt-6-luna",
   "source_snapshot": "state/sources/20e31427c44e14bc014bde3baa531e56fb07b946c5eba32e3c74e79248356aa9.json",
   "stage": "review1",
   "stage_budget": {
@@ -138,7 +168,7 @@
     "total_reserved_usd": 0.088265,
     "version": 1
   },
-  "status": "in_batch",
+  "status": "complete",
   "translation_attempts": 1,
   "translation_key": "9981dca71c709543d391aa42619fe81b5423c0d4f64b6855e7f6600a48822c9f",
   "translation_model_actual": "gpt-6-luna"

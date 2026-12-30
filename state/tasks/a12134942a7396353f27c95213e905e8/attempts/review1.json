@@ -1,0 +1,32 @@
+{
+  "received_at": "2026-12-30T10:47:02+00:00",
+  "response": {
+    "content": "{\"findings\":[{\"location\":\"Paragraph 2\",\"severity\":\"minor\",\"source_quote\":\"The Hutterite people originated in Austria during the late 1500s.\",\"suggested_fix\":\"מקורו של העם ההוטריטי באוסטריה בשלהי המאה ה־16.\",\"translation_quote\":\"העם ההוטריטי נוצר באוסטריה בשלהי המאה ה־16.\"}],\"findings_complete\":true,\"passed\":true,\"score\":99}",
+    "content_bytes": 396,
+    "content_evidence_truncated": false,
+    "content_sha256": "8451b852579492f9522239311403e62ce9408097c6331eda5f10a7488d6072e1",
+    "finish_reason": "stop",
+    "model": "gpt-6-luna",
+    "outcome": "structured_response",
+    "provider_failure": null,
+    "usage": {
+      "completion_tokens": 1084,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 968,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 6050,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 4947,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 7134
+    }
+  },
+  "review_attempts": 1,
+  "stage": "review1",
+  "translation_attempts": 1
+}

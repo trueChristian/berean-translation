@@ -1,0 +1,38 @@
+{
+  "provenance": {
+    "model": "gpt-6-luna",
+    "request_id": "e4d6327b-4a8c-4317-8dac-f0484af9f82e",
+    "response_id": "chatcmpl-F0lA2t2Pr1gx9RIevK3HL6TOwCqQr",
+    "usage": {
+      "completion_tokens": 701,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 575,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 4894,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 3791,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 5595
+    }
+  },
+  "received_at": "2026-12-30T10:47:01+00:00",
+  "result": {
+    "findings": [
+      {
+        "location": "Paragraph 12, quoted reply to the narrator",
+        "severity": "major",
+        "source_quote": "“Yes, Dad and I recently renounced that, too.”",
+        "suggested_fix": "Replace «أنا وأبي» with «أنا ووالدك» so the mother refers to the narrator’s father, not her own father.",
+        "translation_quote": "«نعم، أنا وأبي تبرأنا من ذلك أيضًا مؤخرًا»"
+      }
+    ],
+    "findings_complete": true,
+    "passed": false,
+    "score": 96
+  }
+}

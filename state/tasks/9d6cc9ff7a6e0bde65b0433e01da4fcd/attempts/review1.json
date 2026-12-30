@@ -1,0 +1,32 @@
+{
+  "received_at": "2026-12-30T10:46:59+00:00",
+  "response": {
+    "content": "{\"findings\":[{\"location\":\"v. 30 quotation and first explanatory paragraph\",\"severity\":\"major\",\"source_quote\":\"Favor is deceitful, and beauty is vain; ... The meaning of these words is as follows: outward and physical pleasure or attractiveness\",\"suggested_fix\":\"Replace «Nåde kan bedra» with «Ynde er bedragersk» in both the quotation and the explanatory paragraph, so the text refers to charm or attractiveness rather than grace.\",\"translation_quote\":\"Nåde kan bedra, og skjønnhet er forgjengelig ... Ordene betyr følgende: ytre og fysisk nytelse eller tiltrekningskraft\"}],\"findings_complete\":true,\"passed\":false,\"score\":93}",
+    "content_bytes": 634,
+    "content_evidence_truncated": false,
+    "content_sha256": "8a2c0ab2e7de6501ceff9750462c89aa3247a24066414690b32d04a9105f6ebd",
+    "finish_reason": "stop",
+    "model": "gpt-6-luna",
+    "outcome": "structured_response",
+    "provider_failure": null,
+    "usage": {
+      "completion_tokens": 923,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 759,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 14367,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 13264,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 15290
+    }
+  },
+  "review_attempts": 1,
+  "stage": "review1",
+  "translation_attempts": 1
+}

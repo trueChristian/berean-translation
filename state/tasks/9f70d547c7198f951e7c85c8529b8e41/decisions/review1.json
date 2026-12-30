@@ -1,0 +1,14 @@
+{
+  "findings": [
+    {
+      "location": "Paragraph 12, quoted reply to the narrator",
+      "severity": "major",
+      "source_quote": "“Yes, Dad and I recently renounced that, too.”",
+      "suggested_fix": "Replace «أنا وأبي» with «أنا ووالدك» so the mother refers to the narrator’s father, not her own father.",
+      "translation_quote": "«نعم، أنا وأبي تبرأنا من ذلك أيضًا مؤخرًا»"
+    }
+  ],
+  "outcome": "quality_rejection",
+  "reason": null,
+  "stage": "review1"
+}

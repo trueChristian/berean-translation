@@ -1,0 +1,45 @@
+{
+  "provenance": {
+    "model": "gpt-6-luna",
+    "request_id": "a0802de7-7e22-400b-aa3d-2d4b33755b82",
+    "response_id": "chatcmpl-F0lA1t9rQmi35Fltv4iqcn9VF8eZY",
+    "usage": {
+      "completion_tokens": 748,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 499,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 6762,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 5659,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 7510
+    }
+  },
+  "received_at": "2026-12-30T10:47:01+00:00",
+  "result": {
+    "findings": [
+      {
+        "location": "Paragraph beginning “Όχι, δεν μπορούμε να προχωρήσουμε…”",
+        "severity": "minor",
+        "source_quote": "The early church had none of the present-day accompaniments to religion.",
+        "suggested_fix": "Αντικαταστήστε «Η πρώτη εκκλησία» με «Η αρχαία εκκλησία» ή «Η εκκλησία των πρώτων χριστιανών», ώστε να αποδίδεται η έννοια της πρώιμης εκκλησίας.",
+        "translation_quote": "Η πρώτη εκκλησία δεν είχε κανένα από τα σημερινά συνοδευτικά στοιχεία της θρησκείας."
+      },
+      {
+        "location": "Paragraph beginning “Πού είναι ο λαός…”",
+        "severity": "minor",
+        "source_quote": "the example of the primitive church",
+        "suggested_fix": "Αντικαταστήστε «της πρώτης εκκλησίας» με «της αρχαίας εκκλησίας» ή «της εκκλησίας των πρώτων χριστιανών».",
+        "translation_quote": "το παράδειγμα της πρώτης εκκλησίας"
+      }
+    ],
+    "findings_complete": true,
+    "passed": true,
+    "score": 97
+  }
+}

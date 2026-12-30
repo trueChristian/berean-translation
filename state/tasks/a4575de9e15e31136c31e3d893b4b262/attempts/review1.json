@@ -1,0 +1,32 @@
+{
+  "received_at": "2026-12-30T10:47:04+00:00",
+  "response": {
+    "content": "{\"findings\":[{\"location\":\"Article, paragraph beginning «Οι συγγενείς, οι φίλοι…»\",\"severity\":\"major\",\"source_quote\":\"“Even the doctors and nurses were amazed by our support!”\",\"suggested_fix\":\"Replace «εντυπωσιάστηκαν από τη στήριξή μας» with «εντυπωσιάστηκαν από τη στήριξη που λαμβάναμε» to preserve that others were supporting the family.\",\"translation_quote\":\"«Ακόμη και οι γιατροί και οι νοσοκόμοι εντυπωσιάστηκαν από τη στήριξή μας!»\"},{\"location\":\"Article, paragraph beginning «Είδαμε την πιστότητα του Θεού…»\",\"severity\":\"minor\",\"source_quote\":\"“We have been challenged and very blessed by the love and support shown to us in so many ways.”\",\"suggested_fix\":\"Use «Η αγάπη και η στήριξη που μας έδειξαν με τόσους τρόπους μάς παρακίνησαν και μας ευλόγησαν βαθιά» to convey the positive sense of “challenged” in context.\",\"translation_quote\":\"«Η αγάπη και η στήριξη που μας έδειξαν με τόσους τρόπους μάς έθεσαν σε δοκιμασία και μας ευλόγησαν βαθιά.»\"}],\"findings_complete\":true,\"passed\":false,\"score\":93}",
+    "content_bytes": 1376,
+    "content_evidence_truncated": false,
+    "content_sha256": "83924a97480909d8eba609cc661c67ce05e33429ffe6fb4f124fb09cc1d96afa",
+    "finish_reason": "stop",
+    "model": "gpt-6-luna",
+    "outcome": "structured_response",
+    "provider_failure": null,
+    "usage": {
+      "completion_tokens": 818,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 512,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 7803,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 6700,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 8621
+    }
+  },
+  "review_attempts": 1,
+  "stage": "review1",
+  "translation_attempts": 1
+}

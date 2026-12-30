@@ -1,0 +1,45 @@
+{
+  "provenance": {
+    "model": "gpt-6-luna",
+    "request_id": "41cf524f-7c66-4c9f-89b5-11cd15414c5f",
+    "response_id": "chatcmpl-F0lAR80vLyvNtFRNWpMQelr4c0WAg",
+    "usage": {
+      "completion_tokens": 871,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 706,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 9841,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 8738,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 10712
+    }
+  },
+  "received_at": "2026-12-30T10:47:04+00:00",
+  "result": {
+    "findings": [
+      {
+        "location": "正文第4段",
+        "severity": "minor",
+        "source_quote": "sometimes referred to as radionics, as well",
+        "suggested_fix": "据推广辐射感知的人说（有时也称为“radionics”〔辐射疗法〕），",
+        "translation_quote": "（有时也称为辐射电子学）"
+      },
+      {
+        "location": "正文第5段及图片说明",
+        "severity": "minor",
+        "source_quote": "the dean of 20th-century charlatans",
+        "suggested_fix": "“20世纪骗子中的领军人物”",
+        "translation_quote": "“20世纪骗子之王”"
+      }
+    ],
+    "findings_complete": true,
+    "passed": true,
+    "score": 97
+  }
+}

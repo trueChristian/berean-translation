@@ -1,0 +1,32 @@
+{
+  "received_at": "2026-12-30T10:47:01+00:00",
+  "response": {
+    "content": "{\"findings\":[{\"location\":\"First reader letter, paragraph 2\",\"severity\":\"minor\",\"source_quote\":\"Enclosed is a contribution for your godly magazine.\",\"suggested_fix\":\"Beiliegend findet ihr eine Spende für eure gottesfürchtige Zeitschrift.\",\"translation_quote\":\"Beiliegend findet ihr einen Beitrag für eure gottesfürchtige Zeitschrift.\"},{\"location\":\"Final reader letter, paragraph 1\",\"severity\":\"minor\",\"source_quote\":\"I have walked long enough to know the love of God, the power of God, and the resources that are available to the believer, but I am not there now.\",\"suggested_fix\":\"Ich bin schon lange genug auf dem Glaubensweg, um die Liebe Gottes, die Kraft Gottes und die Hilfen zu kennen, die dem Gläubigen zur Verfügung stehen, aber derzeit lebe ich nicht in dieser Wirklichkeit.\",\"translation_quote\":\"Ich bin schon lange genug auf dem Weg, um die Liebe Gottes, die Kraft Gottes und die Hilfen zu kennen, die dem Gläubigen zur Verfügung stehen, aber ich bin jetzt nicht dort.\"}],\"findings_complete\":true,\"passed\":true,\"score\":97}",
+    "content_bytes": 1042,
+    "content_evidence_truncated": false,
+    "content_sha256": "e93dbc6e68a401f7a88896bb8d5243761c4c63b521d99656a984c17f0f9e8fff",
+    "finish_reason": "stop",
+    "model": "gpt-6-luna",
+    "outcome": "structured_response",
+    "provider_failure": null,
+    "usage": {
+      "completion_tokens": 854,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 597,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 4280,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 3177,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 5134
+    }
+  },
+  "review_attempts": 1,
+  "stage": "review1",
+  "translation_attempts": 1
+}

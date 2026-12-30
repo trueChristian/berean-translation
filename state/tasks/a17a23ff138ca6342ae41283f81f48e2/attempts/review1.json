@@ -1,0 +1,32 @@
+{
+  "received_at": "2026-12-30T10:47:02+00:00",
+  "response": {
+    "content": "{\"findings\":[{\"location\":\"Laatste citaat over de dichter\",\"severity\":\"minor\",\"source_quote\":\"“And that has made all the difference.”\",\"suggested_fix\":\"Vervang ‘En dat heeft alles veranderd’ door ‘En dat heeft het verschil gemaakt.’\",\"translation_quote\":\"‘En dat heeft alles veranderd.’\"}],\"findings_complete\":true,\"passed\":true,\"score\":99}",
+    "content_bytes": 355,
+    "content_evidence_truncated": false,
+    "content_sha256": "1fcd444460b53b2a3c5ee137bf6f48125c73c602a011c6860b0c46499f6ca671",
+    "finish_reason": "stop",
+    "model": "gpt-6-luna",
+    "outcome": "structured_response",
+    "provider_failure": null,
+    "usage": {
+      "completion_tokens": 544,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 449,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 7996,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 6893,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 8540
+    }
+  },
+  "review_attempts": 1,
+  "stage": "review1",
+  "translation_attempts": 1
+}

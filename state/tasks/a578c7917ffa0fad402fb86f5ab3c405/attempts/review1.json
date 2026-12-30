@@ -1,0 +1,32 @@
+{
+  "received_at": "2026-12-30T10:47:04+00:00",
+  "response": {
+    "content": "{\"findings\":[{\"location\":\"Sidebar “El secreto de la vida espiritual de George Mueller”, three list items\",\"severity\":\"major\",\"source_quote\":\"“Died to George Mueller: to his tastes, to his opinions, to his preferences and to his will”; “Died to the world—its approval or censure”; “Died to the approval or blame, even of my brethren and friends”\",\"suggested_fix\":\"Use wording that conveys renouncing or being dead to these things, not dying for them. For example: “Renunció a George Mueller: a sus gustos, opiniones, preferencias y voluntad”; “Renunció al mundo: a su aprobación o censura”; “Renunció a la aprobación o crítica, incluso de mis hermanos y amigos”.\",\"translation_quote\":\"“Murió para George Mueller: para sus gustos, sus opiniones, sus preferencias y su voluntad”; “Murió para el mundo, para su aprobación o censura”; “Murió para la aprobación o la crítica, incluso de mis hermanos y amigos”\"}],\"findings_complete\":true,\"passed\":false,\"score\":92}",
+    "content_bytes": 1012,
+    "content_evidence_truncated": false,
+    "content_sha256": "60d60a30fad0b6bd5d50732d2ef95cdcf0c23269f43e9d8d713575aac9e28592",
+    "finish_reason": "stop",
+    "model": "gpt-6-luna",
+    "outcome": "structured_response",
+    "provider_failure": null,
+    "usage": {
+      "completion_tokens": 1253,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 1005,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 9807,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 8704,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 11060
+    }
+  },
+  "review_attempts": 1,
+  "stage": "review1",
+  "translation_attempts": 1
+}

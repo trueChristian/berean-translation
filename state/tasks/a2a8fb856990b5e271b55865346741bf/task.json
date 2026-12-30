@@ -5,7 +5,6 @@
   "autonomous_recovery": false,
   "base_html_sha256": null,
   "base_metadata_sha256": null,
-  "batch": "daa25c56a61d4375950975c825137413",
   "campaign": "auto-7b6003d0ed86329482c50ebb2647951fb6a770eaa0f8e522466c5afc2e0a1b2e",
   "created_at": "2026-12-04T12:24:35+00:00",
   "events": [
@@ -28,10 +27,66 @@
         },
         "total_tokens": 9573
       }
+    },
+    {
+      "model": "gpt-6-luna",
+      "stage": "review1",
+      "usage": {
+        "completion_tokens": 805,
+        "completion_tokens_details": {
+          "accepted_prediction_tokens": 0,
+          "audio_tokens": 0,
+          "reasoning_tokens": 0,
+          "rejected_prediction_tokens": 0
+        },
+        "prompt_tokens": 9897,
+        "prompt_tokens_details": {
+          "audio_tokens": 0,
+          "cache_write_tokens": 8794,
+          "cached_tokens": 1100
+        },
+        "total_tokens": 10702
+      }
     }
   ],
   "failure_kind": "structured_response",
-  "findings": [],
+  "findings": [
+    {
+      "location": "الاقتباس الكتابي، مزمور 145: 9-12",
+      "severity": "major",
+      "source_quote": "“The Lord is good to all: and his tender mercies are over all his works. All thy works shall praise thee, O Lord; and thy saints shall bless thee. They shall speak of the glory of thy kingdom, and talk of thy power; to make known to the sons of men his mighty acts, and the glorious majesty of his kingdom.” Psalms 145:9-12",
+      "suggested_fix": "استبدل الاقتباس بترجمة عربية أمينة للمعنى المطبوع، مع الحفاظ على المرجع «مزمور 145: 9-12». لا تُسند عبارة «بجبروته» إلى بني آدم؛ فالأصل يقول إنهم يُعرَّفون بأعمال الله الجبارة.",
+      "translation_quote": "«الرب صالح للكل، ومراحمه على كل أعماله. تحمدك يا رب كل أعمالك، ويباركك أتقياؤك. بمجد ملكوتك ينطقون، وبجبروتك يتكلمون، ليُعرّفوا بني آدم بجبروته ومجد جلال ملكوته» (المزامير 145: 9-12)."
+    },
+    {
+      "location": "الشهادة الأولى، فقرة حديث المرض والسفر إلى توغو",
+      "severity": "major",
+      "source_quote": "“Since my sickness was not going, I decided to travel over to the border with Togo because most of the powerful doctors are in that area.”",
+      "suggested_fix": "صحّح «ولما لم يزل مرضي» إلى «ولما لم يزُل مرضي» أو «ولما لم يتحسن مرضي»، فالمقصود أن المرض لم يبرأ.",
+      "translation_quote": "«ولما لم يزل مرضي، قررت السفر إلى الحدود مع توغو»"
+    },
+    {
+      "location": "رسالة الشاب، فقرة متى 28:18-20",
+      "severity": "major",
+      "source_quote": "“Jesus says in Matthew 28:18-20 that we should go everywhere and make disciples.”",
+      "suggested_fix": "استبدل «نتلمذ الناس» بـ«نصنع تلاميذ» أو صياغة عربية واضحة تفيد دعوة الناس إلى التلمذة، لا جعلهم معلمين.",
+      "translation_quote": "«إن علينا أن نذهب إلى كل مكان ونتلمذ الناس»"
+    },
+    {
+      "location": "رسالة الشاب، فقرة فيلبي 2:5-8",
+      "severity": "major",
+      "source_quote": "“not counting myself too big or educated to help poor villagers”",
+      "suggested_fix": "أعد صياغة العبارة لتفيد ألا يرى نفسه أكبر من أن يساعد أهل القرى الفقراء، أو أرقى منهم بسبب تعليمه؛ لا أن التعليم يجعله «أرقى» بالمعنى المجرد.",
+      "translation_quote": "«وألا أرى نفسي أكبر من أن أساعد أهل القرى الفقراء أو أرقى من ذلك بسبب تعليمي»"
+    },
+    {
+      "location": "الفقرة الختامية، إثبات أثر الله المحوِّل",
+      "severity": "major",
+      "source_quote": "“The living proof that these and many others are to God’s transforming power in Konkomba lives has been a real source of motivation and energy…”",
+      "suggested_fix": "صحّح العبارة لتقول إن هذين الرجلين وكثيرين غيرهما دليل حي على قدرة الله المحوِّلة، مثل: «إن هذين الرجلين وكثيرين غيرهما دليل حي على قدرة الله على تغيير حياة أبناء الكونكومبا».",
+      "translation_quote": "«إن الدليل الحي على قدرة الله على تغيير حياة أبناء الكونكومبا، كما يتجلى في هذين الرجلين وكثيرين غيرهما»"
+    }
+  ],
   "id": "a2a8fb856990b5e271b55865346741bf",
   "issue_id": "58e5607a-c1e0-472f-9c84-1527f23cc887",
   "language": "ara",
@@ -120,11 +175,13 @@
     }
   },
   "protected": false,
+  "quality_score": 88,
   "rejection_reason": "Audit the full candidate against the authoritative English and substantiate each finding",
   "review_attempts": 1,
   "review_model": "gpt-6-luna",
+  "review_model_actual": "gpt-6-luna",
   "source_snapshot": "state/sources/22764d7483837728f0c19027f456597f35f5a44a822232c2e4c364e1c7c6c44f.json",
-  "stage": "review1",
+  "stage": "correct",
   "stage_budget": {
     "initial_stage": "translate",
     "max_candidate_bytes": 120000,
@@ -138,7 +195,7 @@
     "total_reserved_usd": 0.091039,
     "version": 1
   },
-  "status": "in_batch",
+  "status": "queued",
   "translation_attempts": 1,
   "translation_key": "be0603771d6a287f67de0163da833a608711db94c144daaebda6cb5485b5ab38",
   "translation_model_actual": "gpt-6-luna"

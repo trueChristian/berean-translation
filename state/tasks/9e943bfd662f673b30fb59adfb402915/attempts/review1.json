@@ -1,0 +1,32 @@
+{
+  "received_at": "2026-12-30T10:47:00+00:00",
+  "response": {
+    "content": "{\"findings\":[{\"location\":\"Heading “Saved Through the Methodists” / corresponding Dutch heading\",\"severity\":\"minor\",\"source_quote\":\"Saved Through the Methodists\",\"suggested_fix\":\"Change the heading to “Gered door de methodisten.”\",\"translation_quote\":\"Geredd door de methodisten\"},{\"location\":\"Paragraph beginning “Toen Samuel twaalf jaar oud was”\",\"severity\":\"minor\",\"source_quote\":\"“that same mourner’s bench where he had watched so many others go”\",\"suggested_fix\":\"Replace “rouwbank” with “bank voor berouwvollen” or another Dutch term for the place where people came forward to seek salvation.\",\"translation_quote\":\"“diezelfde rouwbank waar hij zoveel anderen naartoe had zien gaan”\"}],\"findings_complete\":true,\"passed\":true,\"score\":97}",
+    "content_bytes": 770,
+    "content_evidence_truncated": false,
+    "content_sha256": "413792fd4cc51edfac9e750ab1d8ea8fd2cf6f51e9bfb1b40e67bad8a66f9769",
+    "finish_reason": "stop",
+    "model": "gpt-6-luna",
+    "outcome": "structured_response",
+    "provider_failure": null,
+    "usage": {
+      "completion_tokens": 831,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 648,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 7485,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 6382,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 8316
+    }
+  },
+  "review_attempts": 1,
+  "stage": "review1",
+  "translation_attempts": 1
+}

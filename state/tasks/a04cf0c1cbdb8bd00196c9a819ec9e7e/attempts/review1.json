@@ -1,0 +1,32 @@
+{
+  "received_at": "2026-12-30T10:47:01+00:00",
+  "response": {
+    "content": "{\"findings\":[{\"location\":\"Paragraph beginning “Ao contrário”\",\"severity\":\"minor\",\"source_quote\":\"“easy to be entreated”\",\"suggested_fix\":\"Replace “fácil de persuadir” with “fácil de atender” or “acessível a súplicas,” to convey being readily approachable or entreated.\",\"translation_quote\":\"“fácil de persuadir”\"},{\"location\":\"Image alt text\",\"severity\":\"minor\",\"source_quote\":\"“carrying a cross past an Abercrombie & Fitch storefront”\",\"suggested_fix\":\"Change “diante de uma loja” to “passando por uma loja” to preserve the sense of carrying the cross past the storefront.\",\"translation_quote\":\"“carregando uma cruz diante de uma loja Abercrombie & Fitch”\"}],\"findings_complete\":true,\"passed\":true,\"score\":98}",
+    "content_bytes": 756,
+    "content_evidence_truncated": false,
+    "content_sha256": "284131efb05aacad7ee1131e8f8ed61118eec9aef261f7c0b4b61b694247da3b",
+    "finish_reason": "stop",
+    "model": "gpt-6-luna",
+    "outcome": "structured_response",
+    "provider_failure": null,
+    "usage": {
+      "completion_tokens": 754,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 560,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 6224,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 5121,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 6978
+    }
+  },
+  "review_attempts": 1,
+  "stage": "review1",
+  "translation_attempts": 1
+}

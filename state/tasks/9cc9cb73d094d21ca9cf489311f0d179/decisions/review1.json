@@ -1,0 +1,21 @@
+{
+  "findings": [
+    {
+      "location": "হিতোপদেশ ৩১, পদ ১০-এর উদ্ধৃতি",
+      "severity": "major",
+      "source_quote": "for her price is far above rubies.",
+      "suggested_fix": "গুণবতী স্ত্রী কে পায়? তাহার মূল্য চুনির অপেক্ষা অধিক।",
+      "translation_quote": "তাহার মূল্য প্রবালের অপেক্ষা অধিক।"
+    },
+    {
+      "location": "হিতোপদেশ ৩১, পদ ২২-এর উদ্ধৃতি",
+      "severity": "major",
+      "source_quote": "her clothing is silk and purple.",
+      "suggested_fix": "তাহার বস্ত্র রেশম ও বেগুনি।",
+      "translation_quote": "তাহার বস্ত্র মসীনা ও বেগুনি।"
+    }
+  ],
+  "outcome": "quality_rejection",
+  "reason": null,
+  "stage": "review1"
+}

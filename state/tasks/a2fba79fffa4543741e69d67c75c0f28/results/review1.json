@@ -1,0 +1,38 @@
+{
+  "provenance": {
+    "model": "gpt-6-luna",
+    "request_id": "cf1daa68-8d4a-4ad3-bb87-46905701b39e",
+    "response_id": "chatcmpl-F0l9wPceW4afAK72kgQa7tW8F7HOd",
+    "usage": {
+      "completion_tokens": 957,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 812,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 14202,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 13099,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 15159
+    }
+  },
+  "received_at": "2026-12-30T10:47:03+00:00",
+  "result": {
+    "findings": [
+      {
+        "location": "Slippery Rock Retreat, paragraph beginning “Denny preached on the home”",
+        "severity": "major",
+        "source_quote": "Not only did I not have that kind of home, I couldn’t remember if I’d ever even seen one!",
+        "suggested_fix": "Jeg hadde ikke et slikt hjem; jeg kunne ikke engang huske om jeg noen gang hadde sett et!",
+        "translation_quote": "Jeg hadde ikke bare et slikt hjem; jeg kunne ikke engang huske om jeg noen gang hadde sett et!"
+      }
+    ],
+    "findings_complete": true,
+    "passed": false,
+    "score": 93
+  }
+}

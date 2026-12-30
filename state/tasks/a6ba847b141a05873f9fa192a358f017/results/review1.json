@@ -1,0 +1,38 @@
+{
+  "provenance": {
+    "model": "gpt-6-luna",
+    "request_id": "fbb537c1-5ba6-4256-87f4-5014845d2f74",
+    "response_id": "chatcmpl-F0l9xXxH9PbpK01EGiSctZNQYicIY",
+    "usage": {
+      "completion_tokens": 646,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 512,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 6700,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 5597,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 7346
+    }
+  },
+  "received_at": "2026-12-30T10:47:05+00:00",
+  "result": {
+    "findings": [
+      {
+        "location": "آخری پیراگراف، آخری جملہ",
+        "severity": "minor",
+        "source_quote": "put grace on the throne of your life today!",
+        "suggested_fix": "اگر آپ کو معلوم ہو کہ آپ بادشاہ نہیں ہیں، تو آج ہی اپنی زندگی کے تخت پر فضل کو بٹھائیے!",
+        "translation_quote": "اگر آپ کو معلوم ہو کہ آپ بادشاہ نہیں ہیں، تو آج ہی اپنے دل کی تخت نشینی پر فضل کو بٹھائیے!"
+      }
+    ],
+    "findings_complete": true,
+    "passed": true,
+    "score": 99
+  }
+}

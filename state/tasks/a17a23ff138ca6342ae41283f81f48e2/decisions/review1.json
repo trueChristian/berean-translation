@@ -1,0 +1,14 @@
+{
+  "findings": [
+    {
+      "location": "Laatste citaat over de dichter",
+      "severity": "minor",
+      "source_quote": "“And that has made all the difference.”",
+      "suggested_fix": "Vervang ‘En dat heeft alles veranderd’ door ‘En dat heeft het verschil gemaakt.’",
+      "translation_quote": "‘En dat heeft alles veranderd.’"
+    }
+  ],
+  "outcome": "quality_pass",
+  "reason": null,
+  "stage": "review1"
+}

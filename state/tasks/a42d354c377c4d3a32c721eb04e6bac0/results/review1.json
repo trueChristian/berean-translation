@@ -1,0 +1,52 @@
+{
+  "provenance": {
+    "model": "gpt-6-luna",
+    "request_id": "153e7eca-a2b1-4ee3-a9a9-64e9e3f68ed5",
+    "response_id": "chatcmpl-F0lADHhrVj6oj4jQJeNj6DpFd5iFs",
+    "usage": {
+      "completion_tokens": 256,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 0,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 5055,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 3952,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 5311
+    }
+  },
+  "received_at": "2026-12-30T10:47:04+00:00",
+  "result": {
+    "findings": [
+      {
+        "location": "Paragraph 3, lyrics, line 4",
+        "severity": "minor",
+        "source_quote": "Watching and waiting, looking above!",
+        "suggested_fix": "Replace «نگاہ کیے، منتظر، اوپر دیکھتے ہوئے!» with a more natural Urdu rendering such as «نگاہ اوپر کیے، منتظر!»",
+        "translation_quote": "نگاہ کیے، منتظر، اوپر دیکھتے ہوئے!"
+      },
+      {
+        "location": "Paragraph 6, poem, line 6",
+        "severity": "major",
+        "source_quote": "That other people don't!",
+        "suggested_fix": "Replace «اور دوسرے لوگ نہیں ہوتے!» with «جو دوسرے لوگوں کو حاصل نہیں!»",
+        "translation_quote": "اور دوسرے لوگ نہیں ہوتے!"
+      },
+      {
+        "location": "Paragraph 6, poem, line 7",
+        "severity": "major",
+        "source_quote": "So weep or sigh because I'm blind,",
+        "suggested_fix": "Replace «سو، میرے نابینا ہونے پر روؤ یا آہ بھرو،» with «پس، میرے نابینا ہونے پر رونا یا آہ بھرنا مت،»",
+        "translation_quote": "سو، میرے نابینا ہونے پر روؤ یا آہ بھرو،"
+      }
+    ],
+    "findings_complete": true,
+    "passed": false,
+    "score": 91
+  }
+}

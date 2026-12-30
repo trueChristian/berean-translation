@@ -1,0 +1,32 @@
+{
+  "received_at": "2026-12-30T10:47:04+00:00",
+  "response": {
+    "content": "{\"findings\":[{\"location\":\"Primeiro parágrafo\",\"severity\":\"minor\",\"source_quote\":\"Smith claimed the very best seat he could find\",\"suggested_fix\":\"Smith garantiu para si o melhor lugar que conseguiu encontrar\",\"translation_quote\":\"Smith reivindicou o melhor lugar que conseguiu encontrar\"}],\"findings_complete\":true,\"passed\":true,\"score\":99}",
+    "content_bytes": 341,
+    "content_evidence_truncated": false,
+    "content_sha256": "6ee1687f7e7e7c68827463435169c1ee2ba3e0de77cc6952427811ef48195846",
+    "finish_reason": "stop",
+    "model": "gpt-6-luna",
+    "outcome": "structured_response",
+    "provider_failure": null,
+    "usage": {
+      "completion_tokens": 464,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 377,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 5523,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 4420,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 5987
+    }
+  },
+  "review_attempts": 1,
+  "stage": "review1",
+  "translation_attempts": 1
+}

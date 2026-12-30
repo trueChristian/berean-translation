@@ -1,0 +1,45 @@
+{
+  "provenance": {
+    "model": "gpt-6-luna",
+    "request_id": "3460ba6a-b2f1-441f-9500-e2cdb586a059",
+    "response_id": "chatcmpl-F0lA0iqNPgOLde6KASRdA5IarghW1",
+    "usage": {
+      "completion_tokens": 1157,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 977,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 15461,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 14358,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 16618
+    }
+  },
+  "received_at": "2026-12-30T10:46:59+00:00",
+  "result": {
+    "findings": [
+      {
+        "location": "হিতোপদেশ ৩১, পদ ১০-এর উদ্ধৃতি",
+        "severity": "major",
+        "source_quote": "for her price is far above rubies.",
+        "suggested_fix": "গুণবতী স্ত্রী কে পায়? তাহার মূল্য চুনির অপেক্ষা অধিক।",
+        "translation_quote": "তাহার মূল্য প্রবালের অপেক্ষা অধিক।"
+      },
+      {
+        "location": "হিতোপদেশ ৩১, পদ ২২-এর উদ্ধৃতি",
+        "severity": "major",
+        "source_quote": "her clothing is silk and purple.",
+        "suggested_fix": "তাহার বস্ত্র রেশম ও বেগুনি।",
+        "translation_quote": "তাহার বস্ত্র মসীনা ও বেগুনি।"
+      }
+    ],
+    "findings_complete": true,
+    "passed": false,
+    "score": 93
+  }
+}

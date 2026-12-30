@@ -1,0 +1,38 @@
+{
+  "provenance": {
+    "model": "gpt-6-luna",
+    "request_id": "38a29653-5ca0-4b6a-8e54-53954451c62b",
+    "response_id": "chatcmpl-F0l9wm836LsBiTuIzuvyA8wsqC0qt",
+    "usage": {
+      "completion_tokens": 560,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 467,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 2305,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 2302,
+        "cached_tokens": 0
+      },
+      "total_tokens": 2865
+    }
+  },
+  "received_at": "2026-12-30T10:47:00+00:00",
+  "result": {
+    "findings": [
+      {
+        "location": "Lyrics, chorus, line 3",
+        "severity": "minor",
+        "source_quote": "Far above this world of strife;",
+        "suggested_fix": "Juu sana ya ulimwengu huu wa mapambano;",
+        "translation_quote": "Juu sana ya ulimwengu huu wa fitina;"
+      }
+    ],
+    "findings_complete": true,
+    "passed": true,
+    "score": 97
+  }
+}

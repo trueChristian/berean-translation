@@ -1,0 +1,21 @@
+{
+  "findings": [
+    {
+      "location": "Párrafo 2",
+      "severity": "minor",
+      "source_quote": "“Oakville lies about one hours drive west of Winnipeg”",
+      "suggested_fix": "«Oakville está a aproximadamente una hora en automóvil al oeste de Winnipeg»",
+      "translation_quote": "«Oakville está a aproximadamente una hora en automóvil al oeste de Winnipeg»"
+    },
+    {
+      "location": "Párrafo 5",
+      "severity": "minor",
+      "source_quote": "“the longing, searching hearts would not be quieted long”",
+      "suggested_fix": "«los corazones anhelantes y buscadores no tardaban en volver a inquietarse»",
+      "translation_quote": "«los corazones anhelantes y buscadores no tardaban en volver a inquietarse»"
+    }
+  ],
+  "outcome": "complete",
+  "reason": null,
+  "stage": "terminal"
+}

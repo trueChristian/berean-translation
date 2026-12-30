@@ -1,0 +1,21 @@
+{
+  "findings": [
+    {
+      "location": "Heading “Saved Through the Methodists” / corresponding Dutch heading",
+      "severity": "minor",
+      "source_quote": "Saved Through the Methodists",
+      "suggested_fix": "Change the heading to “Gered door de methodisten.”",
+      "translation_quote": "Geredd door de methodisten"
+    },
+    {
+      "location": "Paragraph beginning “Toen Samuel twaalf jaar oud was”",
+      "severity": "minor",
+      "source_quote": "“that same mourner’s bench where he had watched so many others go”",
+      "suggested_fix": "Replace “rouwbank” with “bank voor berouwvollen” or another Dutch term for the place where people came forward to seek salvation.",
+      "translation_quote": "“diezelfde rouwbank waar hij zoveel anderen naartoe had zien gaan”"
+    }
+  ],
+  "outcome": "complete",
+  "reason": null,
+  "stage": "terminal"
+}

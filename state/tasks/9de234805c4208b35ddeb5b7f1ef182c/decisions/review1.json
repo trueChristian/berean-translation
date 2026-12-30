@@ -1,0 +1,28 @@
+{
+  "findings": [
+    {
+      "location": "Bijbelse verwijzingen naar een rustgevende slaap, alinea met Psalm 4",
+      "severity": "major",
+      "source_quote": "–Psalm 4:8.",
+      "suggested_fix": "Vervang de verwijzing door ‘– Psalm 4:8.’",
+      "translation_quote": "– Psalm 4:9."
+    },
+    {
+      "location": "Bijbelse verwijzingen naar een rustgevende slaap, alinea met Spreuken",
+      "severity": "major",
+      "source_quote": "Proverbs 3:22 speaks of those who follow wisdom and discretion as having “sweet sleep.”",
+      "suggested_fix": "Behoud de bronverwijzing en vertaal de zin bijvoorbeeld als: ‘Spreuken 3:22 spreekt over mensen die wijsheid en bedachtzaamheid volgen en daardoor “rustig zullen slapen”.’",
+      "translation_quote": "Spreuken 3:24 spreekt over mensen die wijsheid en bedachtzaamheid volgen en daardoor ‘rustig zullen slapen’."
+    },
+    {
+      "location": "Bijbelse verwijzingen naar een rustgevende slaap, alinea over Darius",
+      "severity": "major",
+      "source_quote": "Daniel 6:18 tells of a time when Darius the Persian was unable to sleep",
+      "suggested_fix": "Vervang ‘Daniël 6:19’ door ‘Daniël 6:18’.",
+      "translation_quote": "Daniël 6:19 vertelt over een moment waarop Darius de Pers niet kon slapen"
+    }
+  ],
+  "outcome": "quality_rejection",
+  "reason": null,
+  "stage": "review1"
+}

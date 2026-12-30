@@ -1,0 +1,38 @@
+{
+  "provenance": {
+    "model": "gpt-6-luna",
+    "request_id": "4371aa5d-9aec-4609-953a-bf3b0fbda301",
+    "response_id": "chatcmpl-F0l9wxOwaDIqf1wclUoLPjffrjQl8",
+    "usage": {
+      "completion_tokens": 836,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 709,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 7093,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 5990,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 7929
+    }
+  },
+  "received_at": "2026-12-30T10:47:00+00:00",
+  "result": {
+    "findings": [
+      {
+        "location": "Paragraph 12",
+        "severity": "major",
+        "source_quote": "“the contempt for self-glory and the reproach of the cross”",
+        "suggested_fix": "“আত্মগৌরবকে তুচ্ছ করা এবং ক্রুশের কারণে নিন্দা ও অপমান সহ্য করা”",
+        "translation_quote": "“আত্মগৌরবের প্রতি অবজ্ঞা ও ক্রুশের নিন্দা গ্রহণ”"
+      }
+    ],
+    "findings_complete": true,
+    "passed": false,
+    "score": 93
+  }
+}

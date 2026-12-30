@@ -1,0 +1,38 @@
+{
+  "provenance": {
+    "model": "gpt-6-luna",
+    "request_id": "c0e71d43-d13e-44ad-a05e-85edf2e403a5",
+    "response_id": "chatcmpl-F0l9wiRZN7sF6VsDoEUuXqMdvxO9G",
+    "usage": {
+      "completion_tokens": 975,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 745,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 10245,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 9142,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 11220
+    }
+  },
+  "received_at": "2026-12-30T10:47:03+00:00",
+  "result": {
+    "findings": [
+      {
+        "location": "Final sidebar, “The Secret of George Mueller’s Spiritual Life,” three list items",
+        "severity": "major",
+        "source_quote": "“Died to George Mueller: to his tastes, to his opinions, to his preferences and to his will:” and “Died to the world—its approval or censure:”",
+        "suggested_fix": "Use wording that conveys dying to one’s own self and to the world’s approval, for example: «Døde fra sitt eget jeg: fra sine ønsker, meninger, preferanser og sin vilje:» and «Døde fra verden – fra dens anerkjennelse eller kritikk:». Apply the same «døde fra» construction to the final list item.",
+        "translation_quote": "«Døde fra George Mueller: fra smakene sine, meningene sine, preferansene sine og viljen sin:» and «Døde fra verden — dens anerkjennelse eller kritikk:»"
+      }
+    ],
+    "findings_complete": true,
+    "passed": false,
+    "score": 93
+  }
+}

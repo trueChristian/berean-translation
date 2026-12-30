@@ -1,0 +1,28 @@
+{
+  "findings": [
+    {
+      "location": "Paragraph beginning “When I moved to Haiti in 1997” (inside item 18)",
+      "severity": "major",
+      "source_quote": "“the average age was 39. By the time I came back to America in the year 2000, it had risen to 54.”",
+      "suggested_fix": "Replace both instances of “اوسط عمر” in this paragraph with “متوقع عمر” to convey life expectancy rather than average age.",
+      "translation_quote": "“اوسط عمر 39 سال تھی… تو یہ بڑھ کر 54 سال ہو گئی تھی۔”"
+    },
+    {
+      "location": "List of plants specifically mentioned in the Bible (inside item 17)",
+      "severity": "minor",
+      "source_quote": "“spikenard”",
+      "suggested_fix": "Replace “سنبل الطیب” with a conventional Urdu rendering for spikenard, such as “سنبل ہندی”.",
+      "translation_quote": "“سنبل الطیب”"
+    },
+    {
+      "location": "Revelation quotation in item 21",
+      "severity": "major",
+      "source_quote": "“and his servants shall serve him.”",
+      "suggested_fix": "Replace “اور اُس کے بندے اُس کی عبادت کریں گے” with “اور اُس کے بندے اُس کی خدمت کریں گے” to preserve the printed meaning.",
+      "translation_quote": "“اور اُس کے بندے اُس کی عبادت کریں گے۔”"
+    }
+  ],
+  "outcome": "quality_rejection",
+  "reason": null,
+  "stage": "review1"
+}

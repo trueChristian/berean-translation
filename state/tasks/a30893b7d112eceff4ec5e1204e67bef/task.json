@@ -5,7 +5,6 @@
   "autonomous_recovery": false,
   "base_html_sha256": null,
   "base_metadata_sha256": null,
-  "batch": "daa25c56a61d4375950975c825137413",
   "campaign": "auto-7b6003d0ed86329482c50ebb2647951fb6a770eaa0f8e522466c5afc2e0a1b2e",
   "created_at": "2026-12-04T12:24:36+00:00",
   "events": [
@@ -28,10 +27,38 @@
         },
         "total_tokens": 9950
       }
+    },
+    {
+      "model": "gpt-6-luna",
+      "stage": "review1",
+      "usage": {
+        "completion_tokens": 975,
+        "completion_tokens_details": {
+          "accepted_prediction_tokens": 0,
+          "audio_tokens": 0,
+          "reasoning_tokens": 745,
+          "rejected_prediction_tokens": 0
+        },
+        "prompt_tokens": 10245,
+        "prompt_tokens_details": {
+          "audio_tokens": 0,
+          "cache_write_tokens": 9142,
+          "cached_tokens": 1100
+        },
+        "total_tokens": 11220
+      }
     }
   ],
   "failure_kind": "structured_response",
-  "findings": [],
+  "findings": [
+    {
+      "location": "Final sidebar, “The Secret of George Mueller’s Spiritual Life,” three list items",
+      "severity": "major",
+      "source_quote": "“Died to George Mueller: to his tastes, to his opinions, to his preferences and to his will:” and “Died to the world—its approval or censure:”",
+      "suggested_fix": "Use wording that conveys dying to one’s own self and to the world’s approval, for example: «Døde fra sitt eget jeg: fra sine ønsker, meninger, preferanser og sin vilje:» and «Døde fra verden – fra dens anerkjennelse eller kritikk:». Apply the same «døde fra» construction to the final list item.",
+      "translation_quote": "«Døde fra George Mueller: fra smakene sine, meningene sine, preferansene sine og viljen sin:» and «Døde fra verden — dens anerkjennelse eller kritikk:»"
+    }
+  ],
   "id": "a30893b7d112eceff4ec5e1204e67bef",
   "issue_id": "5f14401b-358f-4995-8dfe-a5c590c7cf33",
   "language": "nob",
@@ -120,11 +147,13 @@
     }
   },
   "protected": false,
+  "quality_score": 93,
   "rejection_reason": "Audit the full candidate against the authoritative English and substantiate each finding",
   "review_attempts": 1,
   "review_model": "gpt-6-luna",
+  "review_model_actual": "gpt-6-luna",
   "source_snapshot": "state/sources/11d2c084842d51b159807411ae50b9ba6785e957165cfb53d59acd99def6459b.json",
-  "stage": "review1",
+  "stage": "correct",
   "stage_budget": {
     "initial_stage": "translate",
     "max_candidate_bytes": 120000,
@@ -138,7 +167,7 @@
     "total_reserved_usd": 0.090889,
     "version": 1
   },
-  "status": "in_batch",
+  "status": "queued",
   "translation_attempts": 1,
   "translation_key": "c257eceb5cdcf9fedbd752f178442a584c847f2a0f5c9aa5adaf55a106f8592b",
   "translation_model_actual": "gpt-6-luna"

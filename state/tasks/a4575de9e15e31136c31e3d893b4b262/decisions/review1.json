@@ -1,0 +1,21 @@
+{
+  "findings": [
+    {
+      "location": "Article, paragraph beginning «Οι συγγενείς, οι φίλοι…»",
+      "severity": "major",
+      "source_quote": "“Even the doctors and nurses were amazed by our support!”",
+      "suggested_fix": "Replace «εντυπωσιάστηκαν από τη στήριξή μας» with «εντυπωσιάστηκαν από τη στήριξη που λαμβάναμε» to preserve that others were supporting the family.",
+      "translation_quote": "«Ακόμη και οι γιατροί και οι νοσοκόμοι εντυπωσιάστηκαν από τη στήριξή μας!»"
+    },
+    {
+      "location": "Article, paragraph beginning «Είδαμε την πιστότητα του Θεού…»",
+      "severity": "minor",
+      "source_quote": "“We have been challenged and very blessed by the love and support shown to us in so many ways.”",
+      "suggested_fix": "Use «Η αγάπη και η στήριξη που μας έδειξαν με τόσους τρόπους μάς παρακίνησαν και μας ευλόγησαν βαθιά» to convey the positive sense of “challenged” in context.",
+      "translation_quote": "«Η αγάπη και η στήριξη που μας έδειξαν με τόσους τρόπους μάς έθεσαν σε δοκιμασία και μας ευλόγησαν βαθιά.»"
+    }
+  ],
+  "outcome": "quality_rejection",
+  "reason": null,
+  "stage": "review1"
+}

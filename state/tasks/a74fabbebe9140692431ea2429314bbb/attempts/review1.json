@@ -1,0 +1,32 @@
+{
+  "received_at": "2026-12-30T10:47:05+00:00",
+  "response": {
+    "content": "{\"findings\":[{\"location\":\"भूमिका के उद्धृत अंश\",\"severity\":\"minor\",\"source_quote\":\"“an apostolic succession of those who have walked and talked with God”\",\"suggested_fix\":\"“परमेश्वर के साथ चले और उससे बातें कीं” करें, ताकि क्रिया “जिन्होंने” के साथ व्याकरणिक रूप से मेल खाए।\",\"translation_quote\":\"“जिन्होंने परमेश्वर के साथ-साथ चला और उससे बातें की हैं।”\"}],\"findings_complete\":true,\"passed\":true,\"score\":98}",
+    "content_bytes": 706,
+    "content_evidence_truncated": false,
+    "content_sha256": "ab13c88f97c1fccdd325f133fa8a5d54186f1759a5e37523b87813d90e3704f3",
+    "finish_reason": "stop",
+    "model": "gpt-6-luna",
+    "outcome": "structured_response",
+    "provider_failure": null,
+    "usage": {
+      "completion_tokens": 1030,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 894,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 6381,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 5278,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 7411
+    }
+  },
+  "review_attempts": 1,
+  "stage": "review1",
+  "translation_attempts": 1
+}

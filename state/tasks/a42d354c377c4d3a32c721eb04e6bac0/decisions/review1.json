@@ -1,0 +1,28 @@
+{
+  "findings": [
+    {
+      "location": "Paragraph 3, lyrics, line 4",
+      "severity": "minor",
+      "source_quote": "Watching and waiting, looking above!",
+      "suggested_fix": "Replace «نگاہ کیے، منتظر، اوپر دیکھتے ہوئے!» with a more natural Urdu rendering such as «نگاہ اوپر کیے، منتظر!»",
+      "translation_quote": "نگاہ کیے، منتظر، اوپر دیکھتے ہوئے!"
+    },
+    {
+      "location": "Paragraph 6, poem, line 6",
+      "severity": "major",
+      "source_quote": "That other people don't!",
+      "suggested_fix": "Replace «اور دوسرے لوگ نہیں ہوتے!» with «جو دوسرے لوگوں کو حاصل نہیں!»",
+      "translation_quote": "اور دوسرے لوگ نہیں ہوتے!"
+    },
+    {
+      "location": "Paragraph 6, poem, line 7",
+      "severity": "major",
+      "source_quote": "So weep or sigh because I'm blind,",
+      "suggested_fix": "Replace «سو، میرے نابینا ہونے پر روؤ یا آہ بھرو،» with «پس، میرے نابینا ہونے پر رونا یا آہ بھرنا مت،»",
+      "translation_quote": "سو، میرے نابینا ہونے پر روؤ یا آہ بھرو،"
+    }
+  ],
+  "outcome": "quality_rejection",
+  "reason": null,
+  "stage": "review1"
+}

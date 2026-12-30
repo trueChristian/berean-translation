@@ -1,0 +1,14 @@
+{
+  "findings": [
+    {
+      "location": "Sidebar “El secreto de la vida espiritual de George Mueller”, three list items",
+      "severity": "major",
+      "source_quote": "“Died to George Mueller: to his tastes, to his opinions, to his preferences and to his will”; “Died to the world—its approval or censure”; “Died to the approval or blame, even of my brethren and friends”",
+      "suggested_fix": "Use wording that conveys renouncing or being dead to these things, not dying for them. For example: “Renunció a George Mueller: a sus gustos, opiniones, preferencias y voluntad”; “Renunció al mundo: a su aprobación o censura”; “Renunció a la aprobación o crítica, incluso de mis hermanos y amigos”.",
+      "translation_quote": "“Murió para George Mueller: para sus gustos, sus opiniones, sus preferencias y su voluntad”; “Murió para el mundo, para su aprobación o censura”; “Murió para la aprobación o la crítica, incluso de mis hermanos y amigos”"
+    }
+  ],
+  "outcome": "quality_rejection",
+  "reason": null,
+  "stage": "review1"
+}

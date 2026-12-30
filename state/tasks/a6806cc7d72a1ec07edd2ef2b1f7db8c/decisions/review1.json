@@ -1,0 +1,21 @@
+{
+  "findings": [
+    {
+      "location": "HTML paragraph 7, Isaiah 50:4 quotation",
+      "severity": "major",
+      "source_quote": "“The Lord GOD hath given me the tongue of the learned”",
+      "suggested_fix": "Replace “شاگردوں کی زبان” with “تعلیم یافتہ کی زبان” or another Urdu phrase meaning “the tongue of the learned.”",
+      "translation_quote": "’’خداوند خدا نے مجھے شاگردوں کی زبان دی ہے“"
+    },
+    {
+      "location": "HTML paragraph 4, instruction to form a habit",
+      "severity": "minor",
+      "source_quote": "“a habit of blessing and complimenting people”",
+      "suggested_fix": "Revise “تعریف اور حوصلہ افزائی کرنے” to “برکت دینے اور تعریف کرنے” so the instruction explicitly retains both blessing and complimenting.",
+      "translation_quote": "“لوگوں کی خوبیوں اور کامیابیوں کے لیے ان کی تعریف اور حوصلہ افزائی کرنے کی عادت”"
+    }
+  ],
+  "outcome": "quality_rejection",
+  "reason": null,
+  "stage": "review1"
+}

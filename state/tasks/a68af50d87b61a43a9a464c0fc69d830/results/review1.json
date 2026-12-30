@@ -1,0 +1,38 @@
+{
+  "provenance": {
+    "model": "gpt-6-luna",
+    "request_id": "bab71200-b7d8-4a4b-b47c-57b71a7f9595",
+    "response_id": "chatcmpl-F0lAs4gjX2rAMokLkzJskCdwW11Ke",
+    "usage": {
+      "completion_tokens": 128,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 0,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 4626,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 3523,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 4754
+    }
+  },
+  "received_at": "2026-12-30T10:47:05+00:00",
+  "result": {
+    "findings": [
+      {
+        "location": "Paragraph 5",
+        "severity": "major",
+        "source_quote": "Jerry had to get up early, go to the barn, clean staffs, feed animals",
+        "suggested_fix": "جیری کو صبح سویرے اٹھنا پڑتا، اصطبل جانا، اصطبل کا سامان صاف کرنا، جانوروں کو چارہ ڈالنا",
+        "translation_quote": "جیری کو صبح سویرے اٹھنا پڑتا، اصطبل جانا، سامان صاف کرنا، جانوروں کو چارہ ڈالنا"
+      }
+    ],
+    "findings_complete": true,
+    "passed": true,
+    "score": 98
+  }
+}

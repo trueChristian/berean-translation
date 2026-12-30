@@ -1,0 +1,45 @@
+{
+  "provenance": {
+    "model": "gpt-6-luna",
+    "request_id": "f58cdc88-3d50-4cac-8c5e-0a7883248922",
+    "response_id": "chatcmpl-F0lAjtUDkSPHUHK3sf6og7m2gOApv",
+    "usage": {
+      "completion_tokens": 985,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 759,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 4404,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 3301,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 5389
+    }
+  },
+  "received_at": "2026-12-30T10:47:05+00:00",
+  "result": {
+    "findings": [
+      {
+        "location": "HTML paragraph 7, Isaiah 50:4 quotation",
+        "severity": "major",
+        "source_quote": "“The Lord GOD hath given me the tongue of the learned”",
+        "suggested_fix": "Replace “شاگردوں کی زبان” with “تعلیم یافتہ کی زبان” or another Urdu phrase meaning “the tongue of the learned.”",
+        "translation_quote": "’’خداوند خدا نے مجھے شاگردوں کی زبان دی ہے“"
+      },
+      {
+        "location": "HTML paragraph 4, instruction to form a habit",
+        "severity": "minor",
+        "source_quote": "“a habit of blessing and complimenting people”",
+        "suggested_fix": "Revise “تعریف اور حوصلہ افزائی کرنے” to “برکت دینے اور تعریف کرنے” so the instruction explicitly retains both blessing and complimenting.",
+        "translation_quote": "“لوگوں کی خوبیوں اور کامیابیوں کے لیے ان کی تعریف اور حوصلہ افزائی کرنے کی عادت”"
+      }
+    ],
+    "findings_complete": true,
+    "passed": false,
+    "score": 92
+  }
+}

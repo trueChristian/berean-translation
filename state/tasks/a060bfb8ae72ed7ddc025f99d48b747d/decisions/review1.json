@@ -1,0 +1,21 @@
+{
+  "findings": [
+    {
+      "location": "First reader letter, paragraph 2",
+      "severity": "minor",
+      "source_quote": "Enclosed is a contribution for your godly magazine.",
+      "suggested_fix": "Beiliegend findet ihr eine Spende für eure gottesfürchtige Zeitschrift.",
+      "translation_quote": "Beiliegend findet ihr einen Beitrag für eure gottesfürchtige Zeitschrift."
+    },
+    {
+      "location": "Final reader letter, paragraph 1",
+      "severity": "minor",
+      "source_quote": "I have walked long enough to know the love of God, the power of God, and the resources that are available to the believer, but I am not there now.",
+      "suggested_fix": "Ich bin schon lange genug auf dem Glaubensweg, um die Liebe Gottes, die Kraft Gottes und die Hilfen zu kennen, die dem Gläubigen zur Verfügung stehen, aber derzeit lebe ich nicht in dieser Wirklichkeit.",
+      "translation_quote": "Ich bin schon lange genug auf dem Weg, um die Liebe Gottes, die Kraft Gottes und die Hilfen zu kennen, die dem Gläubigen zur Verfügung stehen, aber ich bin jetzt nicht dort."
+    }
+  ],
+  "outcome": "quality_pass",
+  "reason": null,
+  "stage": "review1"
+}

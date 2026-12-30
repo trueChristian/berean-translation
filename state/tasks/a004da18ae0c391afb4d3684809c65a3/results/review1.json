@@ -1,0 +1,45 @@
+{
+  "provenance": {
+    "model": "gpt-6-luna",
+    "request_id": "3ba8bc48-141a-408c-a58d-5aee40f1535d",
+    "response_id": "chatcmpl-F0lA31RvurVVg38GVpBwoEDxFepSA",
+    "usage": {
+      "completion_tokens": 972,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 769,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 8186,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 7083,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 9158
+    }
+  },
+  "received_at": "2026-12-30T10:47:01+00:00",
+  "result": {
+    "findings": [
+      {
+        "location": "First paragraph",
+        "severity": "minor",
+        "source_quote": "“...being placed in the Garden of Eden ... just like Adam did in the Bible.”",
+        "suggested_fix": "«...å bli plassert i Edens hage ... akkurat slik Adam ble plassert der ifølge Bibelen.»",
+        "translation_quote": "«...å bli plassert i Edens hage ... akkurat slik Adam ble i Bibelen.»"
+      },
+      {
+        "location": "Paragraph beginning “Slik er det også med kull”",
+        "severity": "minor",
+        "source_quote": "“...we in the 21st century would need coal.”",
+        "suggested_fix": "«...vi i det 21. århundre ville trenge kull.»",
+        "translation_quote": "«...vi i det 21.<sup> århundre</sup> ville trenge kull.»"
+      }
+    ],
+    "findings_complete": true,
+    "passed": true,
+    "score": 97
+  }
+}

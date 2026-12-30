@@ -1,0 +1,42 @@
+{
+  "findings": [
+    {
+      "location": "Part 2, stanza beginning “O make them of one soul and heart”",
+      "severity": "major",
+      "source_quote": "“The all-conforming mind impart;”",
+      "suggested_fix": "استبدل «وامنحهم الفكر الذي يوحّد الجميع» بـ«وامنحهم الفكر الذي يجعلهم جميعًا على مثال مشيئتك»؛ فالمعنى هو فكرٌ يطبع الجميع على مثال واحد، لا مجرد فكر يوحّدهم.",
+      "translation_quote": "«وامنحهم الفكر الذي يوحّد الجميع؛»"
+    },
+    {
+      "location": "Part 2, stanza beginning “O make them of one soul and heart”",
+      "severity": "major",
+      "source_quote": "“The sinless mind that was in thee.”",
+      "suggested_fix": "استبدل «الفكر البريء الذي كان فيك» بـ«الفكر الخالي من الخطية الذي كان فيك»؛ فـ«sinless» تعني خاليًا من الخطية، لا بريئًا.",
+      "translation_quote": "«امنحهم الفكر البريء الذي كان فيك.»"
+    },
+    {
+      "location": "Part 1, stanza beginning “Ye different sects”",
+      "severity": "minor",
+      "source_quote": "“Your stronger proofs divinely give,”",
+      "suggested_fix": "استبدل «فهاتوا براهينكم الأقوى من السماء» بـ«فقدّموا براهين أقوى يمنحها الله»؛ فالنص يطلب براهين تُعطى من الله، لا براهين أقوى من السماء.",
+      "translation_quote": "«فهاتوا براهينكم الأقوى من السماء،»"
+    },
+    {
+      "location": "Part 2, stanza beginning “The few that truly call thee Lord”",
+      "severity": "minor",
+      "source_quote": "“And wait thy sanctifying word,”",
+      "suggested_fix": "للدلالة على أن الكلمة تُقدّسهم، استبدل «وينتظرون كلمتك المقدِّسة» بـ«وينتظرون كلمتك التي تقدّسهم».",
+      "translation_quote": "«وينتظرون كلمتك المقدِّسة،»"
+    },
+    {
+      "location": "Part 1, stanza beginning “Scattered o’er all the earth”",
+      "severity": "minor",
+      "source_quote": "“Scattered o’er all the earth they lie,”",
+      "suggested_fix": "استبدل «مبعثرون على وجه الأرض يرقدون» بـ«مبعثرون في أرجاء الأرض»؛ فـ«lie» هنا تصف موضعهم ولا تفيد الرقاد.",
+      "translation_quote": "«مبعثرون على وجه الأرض يرقدون،»"
+    }
+  ],
+  "outcome": "quality_rejection",
+  "reason": null,
+  "stage": "review1"
+}

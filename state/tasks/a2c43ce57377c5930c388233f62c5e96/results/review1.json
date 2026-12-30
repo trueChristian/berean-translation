@@ -1,0 +1,38 @@
+{
+  "provenance": {
+    "model": "gpt-6-luna",
+    "request_id": "a6b48940-10ac-43d4-841d-301d08958a40",
+    "response_id": "chatcmpl-F0l9w795twc8TYVre14z7gZZzG4t6",
+    "usage": {
+      "completion_tokens": 882,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 781,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 10803,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 9700,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 11685
+    }
+  },
+  "received_at": "2026-12-30T10:47:03+00:00",
+  "result": {
+    "findings": [
+      {
+        "location": "Opening Psalm quotation",
+        "severity": "minor",
+        "source_quote": "All thy works shall praise thee, O Lord",
+        "suggested_fix": "«हे यहोवा, तेरे सब काम तेरी स्तुति करेंगे»",
+        "translation_quote": "हे यहोवा, तेरे सब काम तेरा धन्यवाद करेंगे"
+      }
+    ],
+    "findings_complete": true,
+    "passed": true,
+    "score": 98
+  }
+}

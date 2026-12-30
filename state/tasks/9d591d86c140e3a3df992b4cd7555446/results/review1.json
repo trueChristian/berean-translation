@@ -1,0 +1,45 @@
+{
+  "provenance": {
+    "model": "gpt-6-luna",
+    "request_id": "93bd94f9-8444-4529-8b68-560b277e46fa",
+    "response_id": "chatcmpl-F0l9wg3vjrt5NcnOur58OxYZr77Nc",
+    "usage": {
+      "completion_tokens": 170,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 0,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 5731,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 4628,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 5901
+    }
+  },
+  "received_at": "2026-12-30T10:46:59+00:00",
+  "result": {
+    "findings": [
+      {
+        "location": "Párrafo 2",
+        "severity": "minor",
+        "source_quote": "“Oakville lies about one hours drive west of Winnipeg”",
+        "suggested_fix": "«Oakville está a aproximadamente una hora en automóvil al oeste de Winnipeg»",
+        "translation_quote": "«Oakville está a aproximadamente una hora en automóvil al oeste de Winnipeg»"
+      },
+      {
+        "location": "Párrafo 5",
+        "severity": "minor",
+        "source_quote": "“the longing, searching hearts would not be quieted long”",
+        "suggested_fix": "«los corazones anhelantes y buscadores no tardaban en volver a inquietarse»",
+        "translation_quote": "«los corazones anhelantes y buscadores no tardaban en volver a inquietarse»"
+      }
+    ],
+    "findings_complete": true,
+    "passed": true,
+    "score": 98
+  }
+}

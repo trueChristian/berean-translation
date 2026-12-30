@@ -1,0 +1,32 @@
+{
+  "received_at": "2026-12-30T10:46:59+00:00",
+  "response": {
+    "content": "{\"findings\":[{\"location\":\"Saved Through the Methodists, paragraph 4\",\"severity\":\"major\",\"source_quote\":\"“that same mourner’s bench where he had watched so many others go”\",\"suggested_fix\":\"Replace “শোকপীড়িতদের বেঞ্চে” with “অনুতপ্তদের বেঞ্চে” to convey the religious sense of a bench for those seeking repentance.\",\"translation_quote\":\"“সেই শোকপীড়িতদের বেঞ্চে নিয়ে এসেছিলেন”\"}],\"findings_complete\":true,\"passed\":false,\"score\":94}",
+    "content_bytes": 586,
+    "content_evidence_truncated": false,
+    "content_sha256": "b3003892fd2e55b6c12be2281729b4d3b81e73c655bd89933f98fb282283aa1e",
+    "finish_reason": "stop",
+    "model": "gpt-6-luna",
+    "outcome": "structured_response",
+    "provider_failure": null,
+    "usage": {
+      "completion_tokens": 943,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 807,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 8571,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 7468,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 9514
+    }
+  },
+  "review_attempts": 1,
+  "stage": "review1",
+  "translation_attempts": 1
+}

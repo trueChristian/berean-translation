@@ -1,0 +1,21 @@
+{
+  "findings": [
+    {
+      "location": "First paragraph",
+      "severity": "minor",
+      "source_quote": "“...being placed in the Garden of Eden ... just like Adam did in the Bible.”",
+      "suggested_fix": "«...å bli plassert i Edens hage ... akkurat slik Adam ble plassert der ifølge Bibelen.»",
+      "translation_quote": "«...å bli plassert i Edens hage ... akkurat slik Adam ble i Bibelen.»"
+    },
+    {
+      "location": "Paragraph beginning “Slik er det også med kull”",
+      "severity": "minor",
+      "source_quote": "“...we in the 21st century would need coal.”",
+      "suggested_fix": "«...vi i det 21. århundre ville trenge kull.»",
+      "translation_quote": "«...vi i det 21.<sup> århundre</sup> ville trenge kull.»"
+    }
+  ],
+  "outcome": "complete",
+  "reason": null,
+  "stage": "terminal"
+}

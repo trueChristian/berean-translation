@@ -1,0 +1,14 @@
+{
+  "findings": [
+    {
+      "location": "Opening Psalm quotation",
+      "severity": "minor",
+      "source_quote": "All thy works shall praise thee, O Lord",
+      "suggested_fix": "«हे यहोवा, तेरे सब काम तेरी स्तुति करेंगे»",
+      "translation_quote": "हे यहोवा, तेरे सब काम तेरा धन्यवाद करेंगे"
+    }
+  ],
+  "outcome": "quality_pass",
+  "reason": null,
+  "stage": "review1"
+}
