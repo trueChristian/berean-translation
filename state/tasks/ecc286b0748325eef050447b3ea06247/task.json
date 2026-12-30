@@ -5,7 +5,6 @@
   "autonomous_recovery": false,
   "base_html_sha256": null,
   "base_metadata_sha256": null,
-  "batch": "6a91a218fbbb465a9e7feba7a17e3ea5",
   "campaign": "auto-7b6003d0ed86329482c50ebb2647951fb6a770eaa0f8e522466c5afc2e0a1b2e",
   "created_at": "2026-12-04T12:24:35+00:00",
   "events": [
@@ -28,10 +27,45 @@
         },
         "total_tokens": 14903
       }
+    },
+    {
+      "model": "gpt-6-luna",
+      "stage": "review1",
+      "usage": {
+        "completion_tokens": 1110,
+        "completion_tokens_details": {
+          "accepted_prediction_tokens": 0,
+          "audio_tokens": 0,
+          "reasoning_tokens": 805,
+          "rejected_prediction_tokens": 0
+        },
+        "prompt_tokens": 15215,
+        "prompt_tokens_details": {
+          "audio_tokens": 0,
+          "cache_write_tokens": 14112,
+          "cached_tokens": 1100
+        },
+        "total_tokens": 16325
+      }
     }
   ],
   "failure_kind": "structured_response",
-  "findings": [],
+  "findings": [
+    {
+      "location": "Proverbs 31:20, paragraph beginning “הפסוק הזה נתון בין שני פסוקים”",
+      "severity": "minor",
+      "source_quote": "“It is true that a mother is a keeper at home”",
+      "suggested_fix": "Replace “נכון שאם היא היא המופקדת על הבית” with “נכון שאם היא מופקדת על הבית” only if retaining the conditional intended by the next clause; preferably translate the source assertion directly as “נכון שאם היא אם, עליה להיות מופקדת על הבית” is not faithful. A faithful correction is “נכון שאם היא אם, היא מופקדת על הבית” only if the source is read conditionally; otherwise use “נכון שאם היא אם, עליה להיות מופקדת על הבית” is not faithful.",
+      "translation_quote": "“נכון שאם היא היא המופקדת על הבית”"
+    },
+    {
+      "location": "Proverbs 31:29, paragraph listing the seven Christian virtues",
+      "severity": "major",
+      "source_quote": "“listed in 2 Peter 1:57”",
+      "suggested_fix": "Change the reference to “פטרוס השנייה א׳:57” to preserve the printed chapter and verse numbers exactly.",
+      "translation_quote": "“המנויות בפטרוס השנייה א׳:5-7”"
+    }
+  ],
   "id": "ecc286b0748325eef050447b3ea06247",
   "issue_id": "5a267233-b126-4092-a82b-2cd2ed4884af",
   "language": "heb",
@@ -120,11 +154,13 @@
     }
   },
   "protected": false,
+  "quality_score": 91,
   "rejection_reason": "Audit the full candidate against the authoritative English and substantiate each finding",
   "review_attempts": 1,
   "review_model": "gpt-6-luna",
+  "review_model_actual": "gpt-6-luna",
   "source_snapshot": "state/sources/4fefa5472e0d07b148d49a7b032772fb36eba19d28aac699cd787b53a738d123.json",
-  "stage": "review1",
+  "stage": "correct",
   "stage_budget": {
     "initial_stage": "translate",
     "max_candidate_bytes": 120000,
@@ -138,7 +174,7 @@
     "total_reserved_usd": 0.129311,
     "version": 1
   },
-  "status": "in_batch",
+  "status": "queued",
   "translation_attempts": 1,
   "translation_key": "021154e68bad210f90b82af6c2e683c06ab443860b61f717ad491da3fbfe2e55",
   "translation_model_actual": "gpt-6-luna"

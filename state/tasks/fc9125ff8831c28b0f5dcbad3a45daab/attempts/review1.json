@@ -1,0 +1,32 @@
+{
+  "received_at": "2026-12-30T19:43:19+00:00",
+  "response": {
+    "content": "{\"findings\":[{\"location\":\"Paragraph beginning «واجهت إحباطات كثيرة»\",\"severity\":\"minor\",\"source_quote\":\"“Faint not if the blessing tarries.”\",\"suggested_fix\":\"استبدل «لا تفشل إن تأخرت البركة» بـ«لا تفتر عزيمتك إن تأخرت البركة» أو «لا تيأس إن تأخرت البركة».\",\"translation_quote\":\"«لا تفشل إن تأخرت البركة.»\"}],\"findings_complete\":true,\"passed\":true,\"score\":98}",
+    "content_bytes": 482,
+    "content_evidence_truncated": false,
+    "content_sha256": "4eba299bdeaa1ebf81bbefadc815a4ac43e589140b7782e8a2b4c4e7c4e62b76",
+    "finish_reason": "stop",
+    "model": "gpt-6-luna",
+    "outcome": "structured_response",
+    "provider_failure": null,
+    "usage": {
+      "completion_tokens": 948,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 817,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 10021,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 8918,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 10969
+    }
+  },
+  "review_attempts": 1,
+  "stage": "review1",
+  "translation_attempts": 1
+}

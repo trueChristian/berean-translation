@@ -1,0 +1,14 @@
+{
+  "findings": [
+    {
+      "location": "HTML, párrafo 2",
+      "severity": "minor",
+      "source_quote": "the flickering blue light of the screen of amusement",
+      "suggested_fix": "...con la luz azul parpadeante de la pantalla de la diversión.",
+      "translation_quote": "la luz azul parpadeante de la pantalla del entretenimiento"
+    }
+  ],
+  "outcome": "quality_pass",
+  "reason": null,
+  "stage": "review1"
+}

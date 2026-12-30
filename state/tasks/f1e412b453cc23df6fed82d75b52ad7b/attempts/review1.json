@@ -1,0 +1,32 @@
+{
+  "received_at": "2026-12-30T19:43:11+00:00",
+  "response": {
+    "content": "{\"findings\":[{\"location\":\"Article, “없애십시오” paragraph\",\"severity\":\"minor\",\"source_quote\":\"Remove all bitterness (Hebrews 12:15,16). Bitterness is a root problem\",\"suggested_fix\":\"‘모든 원한을 없애십시오’ 및 ‘원한은 도덕적 불결함을 낳는 근본 문제입니다’처럼 ‘bitterness’를 문맥에 맞게 옮기십시오.\",\"translation_quote\":\"모든 쓴 마음을(히브리서 12:15,16). 쓴 마음은 도덕적 불결함을 낳는 근본적인 문제입니다.\"}],\"findings_complete\":true,\"passed\":true,\"score\":98}",
+    "content_bytes": 558,
+    "content_evidence_truncated": false,
+    "content_sha256": "ba2e72782783ce301bc0230a06f55314aba5693c04011428e2cb75bff832f2a9",
+    "finish_reason": "stop",
+    "model": "gpt-6-luna",
+    "outcome": "structured_response",
+    "provider_failure": null,
+    "usage": {
+      "completion_tokens": 674,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 512,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 3752,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 2649,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 4426
+    }
+  },
+  "review_attempts": 1,
+  "stage": "review1",
+  "translation_attempts": 1
+}

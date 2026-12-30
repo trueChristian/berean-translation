@@ -1,0 +1,38 @@
+{
+  "provenance": {
+    "model": "gpt-6-luna",
+    "request_id": "5043f89e-792f-446a-a7a0-e85cffcecfaf",
+    "response_id": "chatcmpl-F0toSDJu9rZaQIkXtyGzncjhm35ub",
+    "usage": {
+      "completion_tokens": 804,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 696,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 4372,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 3269,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 5176
+    }
+  },
+  "received_at": "2026-12-30T19:43:01+00:00",
+  "result": {
+    "findings": [
+      {
+        "location": "HTML, seção “O número de telefone de Deus”",
+        "severity": "minor",
+        "source_quote": "He is never away from the throne",
+        "suggested_fix": "Expliquem às crianças que Ele nunca se afasta do trono e está sempre pronto para ouvi-las quando clamam.",
+        "translation_quote": "Ele nunca está longe do trono"
+      }
+    ],
+    "findings_complete": true,
+    "passed": true,
+    "score": 99
+  }
+}

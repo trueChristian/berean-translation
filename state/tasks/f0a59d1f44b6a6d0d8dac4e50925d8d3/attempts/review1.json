@@ -1,0 +1,32 @@
+{
+  "received_at": "2026-12-30T19:43:10+00:00",
+  "response": {
+    "content": "{\"findings\":[{\"location\":\"Second testimony introduction\",\"severity\":\"minor\",\"source_quote\":\"voices that call for him to be “successful.”\",\"suggested_fix\":\"Replace „Erfolgreichkeit“ with „Erfolg“: „… die ihn zu „Erfolg“ drängen.“\",\"translation_quote\":\"Stimmen, die ihn zur „Erfolgreichkeit“ aufrufen.\"}],\"findings_complete\":true,\"passed\":true,\"score\":98}",
+    "content_bytes": 380,
+    "content_evidence_truncated": false,
+    "content_sha256": "2881f0aee2494a435eee327f4928df8cd4910806a9564599d4c2f401218580db",
+    "finish_reason": "stop",
+    "model": "gpt-6-luna",
+    "outcome": "structured_response",
+    "provider_failure": null,
+    "usage": {
+      "completion_tokens": 743,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 629,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 9864,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 8761,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 10607
+    }
+  },
+  "review_attempts": 1,
+  "stage": "review1",
+  "translation_attempts": 1
+}

@@ -1,0 +1,32 @@
+{
+  "received_at": "2026-12-30T19:43:20+00:00",
+  "response": {
+    "content": "{\"findings\":[{\"location\":\"الفقرة التي تبدأ بـ«أدرك أنك معرّض للسقوط الأخلاقي»\",\"severity\":\"minor\",\"source_quote\":\"All of us are prime targets for the lust of the eyes and of the flesh.\",\"suggested_fix\":\"كلنا أهداف رئيسية لشهوة العين وشهوة الجسد.\",\"translation_quote\":\"كلنا أهداف رئيسية لشهوة العين وشهوة الجسد.\"},{\"location\":\"الفقرة التي تبدأ بـ«ارفض كل ما في حياتك»\",\"severity\":\"minor\",\"source_quote\":\"Proverbs 4:14, 15,23.\",\"suggested_fix\":\"(أمثال 4:14، 15، 23).\",\"translation_quote\":\"(أمثال 4:14، 15،23.).\"},{\"location\":\"الفقرة التي تبدأ بـ«جدّد ذهنك»\",\"severity\":\"minor\",\"source_quote\":\"Like Jesus did, dont let any temptation go unchecked and unrebuked.\",\"suggested_fix\":\"وكما فعل يسوع، لا تدع أي تجربة تمر من دون أن تواجهها وتوبخها.\",\"translation_quote\":\"وكما فعل يسوع، لا تدع أي تجربة تمر من دون أن تواجهها وتوبخها.\"}],\"findings_complete\":true,\"passed\":true,\"score\":98}",
+    "content_bytes": 1159,
+    "content_evidence_truncated": false,
+    "content_sha256": "1c239062071d73d0d967e07268fce943b5b3066fcb28d9ec2a96fdb73798ec27",
+    "finish_reason": "stop",
+    "model": "gpt-6-luna",
+    "outcome": "structured_response",
+    "provider_failure": null,
+    "usage": {
+      "completion_tokens": 275,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 0,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 3623,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 2520,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 3898
+    }
+  },
+  "review_attempts": 1,
+  "stage": "review1",
+  "translation_attempts": 1
+}

@@ -1,0 +1,38 @@
+{
+  "provenance": {
+    "model": "gpt-6-luna",
+    "request_id": "33e27d8a-dbfa-4f51-9a12-9039622e6101",
+    "response_id": "chatcmpl-F0tob7DNeBlU3aGd1St90bXPr4ROi",
+    "usage": {
+      "completion_tokens": 850,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 748,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 6223,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 5120,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 7073
+    }
+  },
+  "received_at": "2026-12-30T19:42:59+00:00",
+  "result": {
+    "findings": [
+      {
+        "location": "HTML, párrafo 2",
+        "severity": "minor",
+        "source_quote": "the flickering blue light of the screen of amusement",
+        "suggested_fix": "...con la luz azul parpadeante de la pantalla de la diversión.",
+        "translation_quote": "la luz azul parpadeante de la pantalla del entretenimiento"
+      }
+    ],
+    "findings_complete": true,
+    "passed": true,
+    "score": 99
+  }
+}

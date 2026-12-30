@@ -1,0 +1,52 @@
+{
+  "provenance": {
+    "model": "gpt-6-luna",
+    "request_id": "bf153796-d4b2-4a22-afa0-81ef21baa0a4",
+    "response_id": "chatcmpl-F0toV9PdAMdpEL6FG1AKmClkCGLyd",
+    "usage": {
+      "completion_tokens": 1513,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 982,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 7960,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 6857,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 9473
+    }
+  },
+  "received_at": "2026-12-30T19:43:06+00:00",
+  "result": {
+    "findings": [
+      {
+        "location": "HTML, Part 1, stanza beginning “For this the pleading Spirit groans”",
+        "severity": "major",
+        "source_quote": "“For this the pleading Spirit groans”",
+        "suggested_fix": "Replace “רוּחַ הַתַּחֲנוּנִים” with wording that conveys the Spirit interceding or pleading, such as “רוּחַ הַמַּפְגִּיעַ” or “רוּחַ הַתְּפִלָּה הַמַּפְגִּיעָה”.",
+        "translation_quote": "“עַל כָּךְ נֶאֱנָח רוּחַ הַתַּחֲנוּנִים”"
+      },
+      {
+        "location": "HTML, Part 2, stanza beginning “Thither collect thy little flock”",
+        "severity": "major",
+        "source_quote": "“The holy seed, the royal race”",
+        "suggested_fix": "Replace “הַשְּׁכוּלָה הַמְּלָכִית” with a phrase meaning “the royal race,” such as “הַשְּׁוֹשֶׁלֶת הַמְּלָכִית”.",
+        "translation_quote": "“הַזֶּרַע הַקָּדוֹשׁ, הַשְּׁכוּלָה הַמְּלָכִית”"
+      },
+      {
+        "location": "HTML, Part 1, final line of stanza beginning “Join every soul that looks to thee”",
+        "severity": "major",
+        "source_quote": "“And all in all forever live!”",
+        "suggested_fix": "Replace “וְחַי לָנֶצַח בַּכֹּל וּבַכֹּל” with wording that expresses the requested life of all in God as “all in all,” for example “וְנִחְיֶה לָנֶצַח, וְאַתָּה תִּהְיֶה הַכֹּל בַּכֹּל”.",
+        "translation_quote": "“וְחַי לָנֶצַח בַּכֹּל וּבַכֹּל!”"
+      }
+    ],
+    "findings_complete": true,
+    "passed": false,
+    "score": 89
+  }
+}

@@ -1,0 +1,14 @@
+{
+  "findings": [
+    {
+      "location": "Title and throughout the article, especially paragraphs 1–2, 7–9",
+      "severity": "major",
+      "source_quote": "The title contrasts “Reacting or Responding.” Paragraph 1 distinguishes responding “in obedience to the voice of God” from reacting “in the flesh”; paragraph 2 describes the Spirit-filled man as he “responds to his God”; paragraph 9 ends, “May God be glorified as we respond to Him.”",
+      "suggested_fix": "Preserve the article’s central distinction consistently: use “reageer” for “react” and “antwoord” for “respond.” For example, change the title to “Reageer of antwoord”; in paragraph 1 use “gehoorsaam op God se stem antwoord” for “respond in obedience to the voice of God” and “vleeslik reageer” for “react in the flesh”; use “antwoord” for the other instances of “respond,” including the closing sentence.",
+      "translation_quote": "Title: “Reageer of antwoord.” Paragraph 1: “gehoorsaam op God se stem te reageer, eerder as om vleeslik te reageer.” Paragraph 2: “wanneer hy op sy God reageer.” Paragraph 9: “wanneer ons op Hom reageer.”"
+    }
+  ],
+  "outcome": "quality_rejection",
+  "reason": null,
+  "stage": "review1"
+}

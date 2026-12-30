@@ -1,0 +1,32 @@
+{
+  "received_at": "2026-12-30T19:43:00+00:00",
+  "response": {
+    "content": "{\"findings\":[{\"location\":\"अंतिम अनुच्छेद\",\"severity\":\"minor\",\"source_quote\":\"those who secure God's principles to conquer this colossal foe will possess the grace to rule over many others as well.\",\"suggested_fix\":\"निश्चिंत रहो, जो लोग इस विशाल शत्रु को जीतने के लिए परमेश्वर के सिद्धांतों को अपनाते हैं, उनमें बहुत-से अन्य लोगों पर भी राज्य करने का अनुग्रह होगा।\",\"translation_quote\":\"निश्चिंत रहो, जो लोग इस विशाल शत्रु को जीतने के लिए परमेश्वर के सिद्धांतों को अपनाते हैं, उनमें बहुत-से अन्य शत्रुओं पर भी राज्य करने का अनुग्रह होगा।\"}],\"findings_complete\":true,\"passed\":true,\"score\":98}",
+    "content_bytes": 1092,
+    "content_evidence_truncated": false,
+    "content_sha256": "59116519dccda7f3bf2e3557ef3a5d9cdff3884ba1d74215798e7224200faf80",
+    "finish_reason": "stop",
+    "model": "gpt-6-luna",
+    "outcome": "structured_response",
+    "provider_failure": null,
+    "usage": {
+      "completion_tokens": 1113,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 931,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 11538,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 10435,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 12651
+    }
+  },
+  "review_attempts": 1,
+  "stage": "review1",
+  "translation_attempts": 1
+}

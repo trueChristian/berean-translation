@@ -1,0 +1,32 @@
+{
+  "received_at": "2026-12-30T19:43:09+00:00",
+  "response": {
+    "content": "{\"findings\":[{\"location\":\"Psalm 127:1–2 quotation\",\"severity\":\"major\",\"source_quote\":\"“to eat the bread of sorrows”\",\"suggested_fix\":\"Replace “äter ert slit och släp” with “äter sorgens bröd” to preserve the printed image and meaning.\",\"translation_quote\":\"“äter ert slit och släp”\"},{\"location\":\"Conclusion, paragraph 2\",\"severity\":\"major\",\"source_quote\":\"“We are ‘fearfully and wonderfully made’”\",\"suggested_fix\":\"Replace “Vi är ’underbart skapade’” with “Vi är ’på ett vördnadsvärt och underbart sätt skapade’” to retain both parts of the quotation.\",\"translation_quote\":\"“Vi är ’underbart skapade’”\"},{\"location\":\"Isaiah 26:3 quotation, Conclusion\",\"severity\":\"major\",\"source_quote\":\"“Thou wilt keep him in perfect peace, whose mind is stayed on thee”\",\"suggested_fix\":\"Replace “Du bevarar den i fullkomlig frid, den vars sinne är vänt till dig” with “Du bevarar den vars sinne är vänt till dig i fullkomlig frid” so the reference is to a person, not an object.\",\"translation_quote\":\"“Du bevarar den i fullkomlig frid, den vars sinne är vänt till dig”\"}],\"findings_complete\":true,\"passed\":false,\"score\":91}",
+    "content_bytes": 1196,
+    "content_evidence_truncated": false,
+    "content_sha256": "5be390fdd15eb0d34669e8aabc5d5a5313a7baf964ce248bf46e0248e2c2e486",
+    "finish_reason": "stop",
+    "model": "gpt-6-luna",
+    "outcome": "structured_response",
+    "provider_failure": null,
+    "usage": {
+      "completion_tokens": 1055,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 743,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 10376,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 9273,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 11431
+    }
+  },
+  "review_attempts": 1,
+  "stage": "review1",
+  "translation_attempts": 1
+}

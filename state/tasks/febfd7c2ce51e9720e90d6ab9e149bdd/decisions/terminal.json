@@ -1,0 +1,21 @@
+{
+  "findings": [
+    {
+      "location": "ছবির ক্যাপশন",
+      "severity": "minor",
+      "source_quote": "In clinical blind tests, reflexology has never proven to be effective.",
+      "suggested_fix": "“ব্লাইন্ড ক্লিনিক্যাল পরীক্ষায় রিফ্লেক্সোলজির কার্যকারিতা কখনো প্রমাণিত হয়নি।”",
+      "translation_quote": "অন্ধ ক্লিনিক্যাল পরীক্ষায় রিফ্লেক্সোলজির কার্যকারিতা কখনো প্রমাণিত হয়নি।"
+    },
+    {
+      "location": "শেষ অনুচ্ছেদ",
+      "severity": "minor",
+      "source_quote": "how shocking it is to realize",
+      "suggested_fix": "“এটা উপলব্ধি করা কতটা চমকে দেওয়ার মতো”",
+      "translation_quote": "এটা উপলব্ধি করা কতটা বিস্ময়কর"
+    }
+  ],
+  "outcome": "complete",
+  "reason": null,
+  "stage": "terminal"
+}

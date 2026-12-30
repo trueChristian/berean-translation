@@ -5,7 +5,6 @@
   "autonomous_recovery": false,
   "base_html_sha256": null,
   "base_metadata_sha256": null,
-  "batch": "6a91a218fbbb465a9e7feba7a17e3ea5",
   "campaign": "auto-7b6003d0ed86329482c50ebb2647951fb6a770eaa0f8e522466c5afc2e0a1b2e",
   "created_at": "2026-12-04T12:24:35+00:00",
   "events": [
@@ -28,10 +27,52 @@
         },
         "total_tokens": 8127
       }
+    },
+    {
+      "model": "gpt-6-luna",
+      "stage": "review1",
+      "usage": {
+        "completion_tokens": 292,
+        "completion_tokens_details": {
+          "accepted_prediction_tokens": 0,
+          "audio_tokens": 0,
+          "reasoning_tokens": 0,
+          "rejected_prediction_tokens": 0
+        },
+        "prompt_tokens": 8459,
+        "prompt_tokens_details": {
+          "audio_tokens": 0,
+          "cache_write_tokens": 7356,
+          "cached_tokens": 1100
+        },
+        "total_tokens": 8751
+      }
     }
   ],
   "failure_kind": "structured_response",
-  "findings": [],
+  "findings": [
+    {
+      "location": "Paragraphe 4, référence biblique",
+      "severity": "major",
+      "source_quote": "“(-see Luke 1:31-35)”",
+      "suggested_fix": "« (voir Luc 1:31-35) »",
+      "translation_quote": "« (Voir Luc 1:31-35.) »"
+    },
+    {
+      "location": "Paragraphe 18, description de la décision de 360",
+      "severity": "major",
+      "source_quote": "“Father and Son were both uncreated beings, being of one another but with different roles in the Trinity.”",
+      "suggested_fix": "« il fut décidé que le Père et le Fils étaient tous deux incréés, qu’ils étaient l’un et l’autre, mais qu’ils avaient des rôles différents dans la Trinité »",
+      "translation_quote": "« il fut décidé que le Père et le Fils étaient tous deux incréés, qu’ils étaient l’un de même nature que l’autre, mais qu’ils avaient des rôles différents dans la Trinité »"
+    },
+    {
+      "location": "Paragraphe 19, référence à Cana",
+      "severity": "minor",
+      "source_quote": "“coming in faith to Jesus at the wedding”",
+      "suggested_fix": "« venant trouver Jésus avec foi au mariage »",
+      "translation_quote": "« elle vient trouver Jésus avec foi au mariage »"
+    }
+  ],
   "id": "fd6b70104664ca70c8526017284ed8f8",
   "issue_id": "5b37aca8-4c81-5079-80f9-33af1c139beb",
   "language": "fra",
@@ -120,11 +161,13 @@
     }
   },
   "protected": false,
+  "quality_score": 91,
   "rejection_reason": "Audit the full candidate against the authoritative English and substantiate each finding",
   "review_attempts": 1,
   "review_model": "gpt-6-luna",
+  "review_model_actual": "gpt-6-luna",
   "source_snapshot": "state/sources/f9b4418b2710bd1c309aef8ed25360d151678fe63843f70fcb80cf52b766539b.json",
-  "stage": "review1",
+  "stage": "correct",
   "stage_budget": {
     "initial_stage": "translate",
     "max_candidate_bytes": 120000,
@@ -138,7 +181,7 @@
     "total_reserved_usd": 0.090285,
     "version": 1
   },
-  "status": "in_batch",
+  "status": "queued",
   "translation_attempts": 1,
   "translation_key": "400edf3bc194ea2d6a29cc6c0415fa531d5ac250c4728bac3ae653fb5ee65618",
   "translation_model_actual": "gpt-6-luna"

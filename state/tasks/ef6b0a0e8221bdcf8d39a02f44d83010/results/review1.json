@@ -1,0 +1,38 @@
+{
+  "provenance": {
+    "model": "gpt-6-luna",
+    "request_id": "922a476b-93ed-41ec-a7c1-6e1f5ccb41b5",
+    "response_id": "chatcmpl-F0tocS9N9eBffex7UxEhFV9GZRXPu",
+    "usage": {
+      "completion_tokens": 744,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 615,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 5870,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 4767,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 6614
+    }
+  },
+  "received_at": "2026-12-30T19:43:08+00:00",
+  "result": {
+    "findings": [
+      {
+        "location": "Kutipan tentang menerima kuasa",
+        "severity": "minor",
+        "source_quote": "“endued with power from on High”",
+        "suggested_fix": "Ganti “dari tempat yang Mahatinggi” dengan “dari tempat yang tinggi” atau “dari atas” agar ungkapan ini menyampaikan kuasa yang berasal dari atas.",
+        "translation_quote": "“diperlengkapi dengan kuasa dari tempat yang Mahatinggi”"
+      }
+    ],
+    "findings_complete": true,
+    "passed": true,
+    "score": 98
+  }
+}

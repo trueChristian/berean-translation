@@ -1,0 +1,38 @@
+{
+  "provenance": {
+    "model": "gpt-6-luna",
+    "request_id": "c104b80c-54e3-42e2-91dd-a6ec291d3da1",
+    "response_id": "chatcmpl-F0toN26lswAm4XEPIiiV8g3N4G0DS",
+    "usage": {
+      "completion_tokens": 1109,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 1013,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 8683,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 7580,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 9792
+    }
+  },
+  "received_at": "2026-12-30T19:43:14+00:00",
+  "result": {
+    "findings": [
+      {
+        "location": "כותרת המשנה של סעיף “THE POWER OF HOME EDUCATION”",
+        "severity": "minor",
+        "source_quote": "THE POWER OF HOME EDUCATION",
+        "suggested_fix": "כוחו של חינוך ביתי",
+        "translation_quote": "כוחה של חינוך ביתי"
+      }
+    ],
+    "findings_complete": true,
+    "passed": true,
+    "score": 98
+  }
+}

@@ -1,0 +1,14 @@
+{
+  "findings": [
+    {
+      "location": "HTML, paragraph beginning “Gli occhi del mio cuore...”",
+      "severity": "minor",
+      "source_quote": "The eyes of my understanding were enlightened",
+      "suggested_fix": "Gli occhi della mia comprensione furono illuminati",
+      "translation_quote": "Gli occhi del mio cuore furono illuminati"
+    }
+  ],
+  "outcome": "complete",
+  "reason": null,
+  "stage": "terminal"
+}

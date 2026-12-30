@@ -1,0 +1,32 @@
+{
+  "received_at": "2026-12-30T19:43:13+00:00",
+  "response": {
+    "content": "{\"findings\":[{\"location\":\"Image caption, credits (figcaption)\",\"severity\":\"major\",\"source_quote\":\"Lyrics:<br> Phoebe P. Knapp, 1873\",\"suggested_fix\":\"استبدل «اللحن» بـ«الكلمات» للمحافظة على فئة الاعتماد كما وردت في المصدر: «الكلمات:<br> فيبي ب. ناب، 1873».\",\"translation_quote\":\"اللحن:<br> فيبي ب. ناب، 1873\"},{\"location\":\"Paragraph 12, tombstone inscription context\",\"severity\":\"minor\",\"source_quote\":\"after she had anointed Him with costly perfume\",\"suggested_fix\":\"احذف التحديد المضاف «قدميه» واكتفِ بعبارة «بعد أن دهنتْه بعطر غالي الثمن».\",\"translation_quote\":\"بعد أن دهنت قدميه بعطر غالي الثمن\"}],\"findings_complete\":true,\"passed\":false,\"score\":96}",
+    "content_bytes": 835,
+    "content_evidence_truncated": false,
+    "content_sha256": "8a17f1b18bfa7c2b4e7afda33ec126bb3604de8837e5ee9221d98c46a50d81c7",
+    "finish_reason": "stop",
+    "model": "gpt-6-luna",
+    "outcome": "structured_response",
+    "provider_failure": null,
+    "usage": {
+      "completion_tokens": 1045,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 826,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 4802,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 3699,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 5847
+    }
+  },
+  "review_attempts": 1,
+  "stage": "review1",
+  "translation_attempts": 1
+}

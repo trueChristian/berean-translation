@@ -1,0 +1,14 @@
+{
+  "findings": [
+    {
+      "location": "HTML, quotation beginning «Αυτά που έχω να διηγηθώ…»",
+      "severity": "minor",
+      "source_quote": "“sent out in tender sympathy and yearning love”",
+      "suggested_fix": "Replace «με βαθιά συμπόνια και λαχτάρα αγάπη» with «με τρυφερή συμπόνια και αγάπη γεμάτη λαχτάρα».",
+      "translation_quote": "«Το βιβλίο κυκλοφορεί με βαθιά συμπόνια και λαχτάρα αγάπη»"
+    }
+  ],
+  "outcome": "quality_pass",
+  "reason": null,
+  "stage": "review1"
+}

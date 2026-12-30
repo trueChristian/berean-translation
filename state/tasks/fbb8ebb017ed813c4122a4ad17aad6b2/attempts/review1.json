@@ -1,0 +1,32 @@
+{
+  "received_at": "2026-12-30T19:43:18+00:00",
+  "response": {
+    "content": "{\"findings\":[{\"location\":\"Poem, line beginning “So weep or sigh”\",\"severity\":\"major\",\"source_quote\":\"“So weep or sigh because I'm blind, / I cannot, nor I won't.”\",\"suggested_fix\":\"Translate the first line without adding a prohibition, for example: “তাই আমি অন্ধ বলে কাঁদো বা দীর্ঘশ্বাস ফেলো; / আমি পারি না, আর করবও না।”\",\"translation_quote\":\"“তাই আমি অন্ধ বলে কেঁদো না বা দীর্ঘশ্বাস ফেলো না, / আমি তা পারি না, আর করবও না।”\"},{\"location\":\"Opening Hebrews 10:22 quotation\",\"severity\":\"minor\",\"source_quote\":\"“having our hearts sprinkled from an evil conscience”\",\"suggested_fix\":\"Clarify that the sprinkling cleanses the heart from an evil conscience, for example: “আমাদের হৃদয় মন্দ বিবেক থেকে শুচি করা হয়েছে।”\",\"translation_quote\":\"“আমাদের হৃদয় মন্দ বিবেক থেকে ছিটানো হয়েছে”\"}],\"findings_complete\":true,\"passed\":false,\"score\":92}",
+    "content_bytes": 1229,
+    "content_evidence_truncated": false,
+    "content_sha256": "17d50016b2f3cb67486cd210e39ce75fce16fdc080e22045530a2f9b5e0a7d23",
+    "finish_reason": "stop",
+    "model": "gpt-6-luna",
+    "outcome": "structured_response",
+    "provider_failure": null,
+    "usage": {
+      "completion_tokens": 1090,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 840,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 5122,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 4019,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 6212
+    }
+  },
+  "review_attempts": 1,
+  "stage": "review1",
+  "translation_attempts": 1
+}

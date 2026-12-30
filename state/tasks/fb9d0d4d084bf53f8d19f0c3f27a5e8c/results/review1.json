@@ -1,0 +1,38 @@
+{
+  "provenance": {
+    "model": "gpt-6-luna",
+    "request_id": "ac010529-ae5f-4aaa-9211-7671e1e16a9c",
+    "response_id": "chatcmpl-F0toSfzUmsAKf9f1wGapQNn6Pwk0z",
+    "usage": {
+      "completion_tokens": 499,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 392,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 4293,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 3190,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 4792
+    }
+  },
+  "received_at": "2026-12-30T19:43:17+00:00",
+  "result": {
+    "findings": [
+      {
+        "location": "Surat dari North Carolina, paragraf kedua",
+        "severity": "minor",
+        "source_quote": "What has happened to what use to be holiness churches?",
+        "suggested_fix": "Apa yang terjadi dengan gereja-gereja aliran Holiness yang dahulu?",
+        "translation_quote": "Apa yang terjadi dengan gereja-gereja yang dahulu biasa menjunjung kekudusan?"
+      }
+    ],
+    "findings_complete": true,
+    "passed": true,
+    "score": 98
+  }
+}

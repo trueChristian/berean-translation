@@ -5,7 +5,6 @@
   "autonomous_recovery": false,
   "base_html_sha256": null,
   "base_metadata_sha256": null,
-  "batch": "6a91a218fbbb465a9e7feba7a17e3ea5",
   "campaign": "auto-7b6003d0ed86329482c50ebb2647951fb6a770eaa0f8e522466c5afc2e0a1b2e",
   "created_at": "2026-12-04T12:24:36+00:00",
   "events": [
@@ -28,10 +27,39 @@
         },
         "total_tokens": 10616
       }
+    },
+    {
+      "model": "gpt-6-luna",
+      "stage": "review1",
+      "usage": {
+        "completion_tokens": 640,
+        "completion_tokens_details": {
+          "accepted_prediction_tokens": 0,
+          "audio_tokens": 0,
+          "reasoning_tokens": 500,
+          "rejected_prediction_tokens": 0
+        },
+        "prompt_tokens": 10944,
+        "prompt_tokens_details": {
+          "audio_tokens": 0,
+          "cache_write_tokens": 9841,
+          "cached_tokens": 1100
+        },
+        "total_tokens": 11584
+      }
     }
   ],
   "failure_kind": "structured_response",
-  "findings": [],
+  "findings": [
+    {
+      "location": "दूसरी सूची, मद 3; “वैकल्पिक चिकित्सा” वाला अनुच्छेद; निष्कर्ष के बाद वाला अनुच्छेद",
+      "severity": "minor",
+      "source_quote": "“witchcraft or divination”; “at worst divination”; “dabbling in divination”",
+      "suggested_fix": "तीनों स्थानों पर “भाविष्यकथन” को सही वर्तनी “भविष्यकथन” से बदलें।",
+      "translation_quote": "“भाविष्यकथन”"
+    }
+  ],
+  "finished_at": "2026-12-30T19:43:18+00:00",
   "id": "fc295eee41d02139b2b21a4478308d4a",
   "issue_id": "5ba8507d-53a4-5863-9900-c3f62898ad44",
   "language": "hin",
@@ -120,9 +148,11 @@
     }
   },
   "protected": false,
+  "quality_score": 99,
   "rejection_reason": "Audit the full candidate against the authoritative English and substantiate each finding",
   "review_attempts": 1,
   "review_model": "gpt-6-luna",
+  "review_model_actual": "gpt-6-luna",
   "source_snapshot": "state/sources/c035f91b1ad3df3174195b52c718821c97b0e56796859a65f2aa7b14651bac9b.json",
   "stage": "review1",
   "stage_budget": {
@@ -138,7 +168,7 @@
     "total_reserved_usd": 0.090855,
     "version": 1
   },
-  "status": "in_batch",
+  "status": "complete",
   "translation_attempts": 1,
   "translation_key": "f7d201b3ddfadcf11bbcf9f103cb7a9499d4c3b454c671ed021aee3aa76cde15",
   "translation_model_actual": "gpt-6-luna"

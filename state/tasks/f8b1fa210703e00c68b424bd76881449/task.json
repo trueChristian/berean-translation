@@ -5,7 +5,6 @@
   "autonomous_recovery": false,
   "base_html_sha256": null,
   "base_metadata_sha256": null,
-  "batch": "6a91a218fbbb465a9e7feba7a17e3ea5",
   "campaign": "auto-7b6003d0ed86329482c50ebb2647951fb6a770eaa0f8e522466c5afc2e0a1b2e",
   "created_at": "2026-12-04T12:24:35+00:00",
   "events": [
@@ -28,10 +27,45 @@
         },
         "total_tokens": 16620
       }
+    },
+    {
+      "model": "gpt-6-luna",
+      "stage": "review1",
+      "usage": {
+        "completion_tokens": 1137,
+        "completion_tokens_details": {
+          "accepted_prediction_tokens": 0,
+          "audio_tokens": 0,
+          "reasoning_tokens": 823,
+          "rejected_prediction_tokens": 0
+        },
+        "prompt_tokens": 16917,
+        "prompt_tokens_details": {
+          "audio_tokens": 0,
+          "cache_write_tokens": 15814,
+          "cached_tokens": 1100
+        },
+        "total_tokens": 18054
+      }
     }
   ],
   "failure_kind": "structured_response",
-  "findings": [],
+  "findings": [
+    {
+      "location": "v. 28, paragraph beginning «Στην Ενισχυμένη Βίβλο»",
+      "severity": "major",
+      "source_quote": "“Call and blessed both refer to the same Hebrew word in the concordance.”",
+      "suggested_fix": "Replace «στο ταμείο» with «στο λεξικό της Βίβλου» or «στο ευρετήριο της συμφωνίας» so it refers to a concordance, not a cash register.",
+      "translation_quote": "«Οι λέξεις „αποκαλούν“ και „μακάρια“ αναφέρονται και οι δύο στην ίδια εβραϊκή λέξη στο ταμείο.»"
+    },
+    {
+      "location": "v. 30, quoted verse and paragraph beginning «1.»",
+      "severity": "major",
+      "source_quote": "“Favor is deceitful, and beauty is vain”; the following explanation describes outward attractiveness.",
+      "suggested_fix": "Use «Η γοητεία είναι απατηλή» (or another contemporary Greek term for charm/attractiveness) in both the verse and the opening of item 1, rather than «Η χάρη», which suggests grace or favor.",
+      "translation_quote": "«Η χάρη είναι απατηλή και η ομορφιά μάταιη»; «1. Η χάρη είναι απατηλή και η ομορφιά μάταιη.»"
+    }
+  ],
   "id": "f8b1fa210703e00c68b424bd76881449",
   "issue_id": "5a267233-b126-4092-a82b-2cd2ed4884af",
   "language": "ell",
@@ -120,11 +154,13 @@
     }
   },
   "protected": false,
+  "quality_score": 91,
   "rejection_reason": "Audit the full candidate against the authoritative English and substantiate each finding",
   "review_attempts": 1,
   "review_model": "gpt-6-luna",
+  "review_model_actual": "gpt-6-luna",
   "source_snapshot": "state/sources/4fefa5472e0d07b148d49a7b032772fb36eba19d28aac699cd787b53a738d123.json",
-  "stage": "review1",
+  "stage": "correct",
   "stage_budget": {
     "initial_stage": "translate",
     "max_candidate_bytes": 120000,
@@ -138,7 +174,7 @@
     "total_reserved_usd": 0.129305,
     "version": 1
   },
-  "status": "in_batch",
+  "status": "queued",
   "translation_attempts": 1,
   "translation_key": "021154e68bad210f90b82af6c2e683c06ab443860b61f717ad491da3fbfe2e55",
   "translation_model_actual": "gpt-6-luna"

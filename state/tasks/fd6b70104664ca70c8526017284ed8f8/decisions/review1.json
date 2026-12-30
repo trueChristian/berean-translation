@@ -1,0 +1,28 @@
+{
+  "findings": [
+    {
+      "location": "Paragraphe 4, référence biblique",
+      "severity": "major",
+      "source_quote": "“(-see Luke 1:31-35)”",
+      "suggested_fix": "« (voir Luc 1:31-35) »",
+      "translation_quote": "« (Voir Luc 1:31-35.) »"
+    },
+    {
+      "location": "Paragraphe 18, description de la décision de 360",
+      "severity": "major",
+      "source_quote": "“Father and Son were both uncreated beings, being of one another but with different roles in the Trinity.”",
+      "suggested_fix": "« il fut décidé que le Père et le Fils étaient tous deux incréés, qu’ils étaient l’un et l’autre, mais qu’ils avaient des rôles différents dans la Trinité »",
+      "translation_quote": "« il fut décidé que le Père et le Fils étaient tous deux incréés, qu’ils étaient l’un de même nature que l’autre, mais qu’ils avaient des rôles différents dans la Trinité »"
+    },
+    {
+      "location": "Paragraphe 19, référence à Cana",
+      "severity": "minor",
+      "source_quote": "“coming in faith to Jesus at the wedding”",
+      "suggested_fix": "« venant trouver Jésus avec foi au mariage »",
+      "translation_quote": "« elle vient trouver Jésus avec foi au mariage »"
+    }
+  ],
+  "outcome": "quality_rejection",
+  "reason": null,
+  "stage": "review1"
+}

@@ -1,0 +1,45 @@
+{
+  "provenance": {
+    "model": "gpt-6-luna",
+    "request_id": "5f4afc29-090e-40f4-9a7d-280026ea0a0a",
+    "response_id": "chatcmpl-F0toHEzBfKScMmqy2E5dzDFMOrEPf",
+    "usage": {
+      "completion_tokens": 1194,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 991,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 2833,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 1730,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 4027
+    }
+  },
+  "received_at": "2026-12-30T19:43:13+00:00",
+  "result": {
+    "findings": [
+      {
+        "location": "Poem, line beginning “White picket fence”",
+        "severity": "minor",
+        "source_quote": "“White picket fence, flowers and all.”",
+        "suggested_fix": "“גדר כלונסאות לבנה, פרחים וכל השאר.”",
+        "translation_quote": "“גדר לבנה, פרחים וכל השאר.”"
+      },
+      {
+        "location": "Closing dedication, first two lines",
+        "severity": "minor",
+        "source_quote": "“To the glory and praise of God Almighty / And His blessed Son, Jesus Christ,”",
+        "suggested_fix": "“לתהילת האל הכול יכול ולשבחו, / ולתהילת בנו המבורך, ישוע המשיח,”",
+        "translation_quote": "“לתהילת האל הכול יכול ולשבחו / ולתהילת בנו המבורך, ישוע המשיח,”"
+      }
+    ],
+    "findings_complete": true,
+    "passed": true,
+    "score": 98
+  }
+}

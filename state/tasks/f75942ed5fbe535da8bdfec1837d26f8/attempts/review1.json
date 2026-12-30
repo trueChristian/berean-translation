@@ -1,0 +1,32 @@
+{
+  "received_at": "2026-12-30T19:43:13+00:00",
+  "response": {
+    "content": "{\"findings\":[{\"location\":\"Title and throughout the article, especially paragraphs 1–2, 7–9\",\"severity\":\"major\",\"source_quote\":\"The title contrasts “Reacting or Responding.” Paragraph 1 distinguishes responding “in obedience to the voice of God” from reacting “in the flesh”; paragraph 2 describes the Spirit-filled man as he “responds to his God”; paragraph 9 ends, “May God be glorified as we respond to Him.”\",\"suggested_fix\":\"Preserve the article’s central distinction consistently: use “reageer” for “react” and “antwoord” for “respond.” For example, change the title to “Reageer of antwoord”; in paragraph 1 use “gehoorsaam op God se stem antwoord” for “respond in obedience to the voice of God” and “vleeslik reageer” for “react in the flesh”; use “antwoord” for the other instances of “respond,” including the closing sentence.\",\"translation_quote\":\"Title: “Reageer of antwoord.” Paragraph 1: “gehoorsaam op God se stem te reageer, eerder as om vleeslik te reageer.” Paragraph 2: “wanneer hy op sy God reageer.” Paragraph 9: “wanneer ons op Hom reageer.”\"}],\"findings_complete\":true,\"passed\":false,\"score\":91}",
+    "content_bytes": 1202,
+    "content_evidence_truncated": false,
+    "content_sha256": "a5af32e526987b4e30e24c5f31724a4e75e93450ff1168abae416b0892f0451f",
+    "finish_reason": "stop",
+    "model": "gpt-6-luna",
+    "outcome": "structured_response",
+    "provider_failure": null,
+    "usage": {
+      "completion_tokens": 883,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 579,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 3557,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 2454,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 4440
+    }
+  },
+  "review_attempts": 1,
+  "stage": "review1",
+  "translation_attempts": 1
+}

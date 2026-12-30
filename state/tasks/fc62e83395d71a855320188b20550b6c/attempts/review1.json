@@ -1,0 +1,32 @@
+{
+  "received_at": "2026-12-30T19:43:18+00:00",
+  "response": {
+    "content": "{\"findings\":[{\"location\":\"Paragraph beginning “Τι είναι, λοιπόν, μέσα στον άνθρωπο…”\",\"severity\":\"major\",\"source_quote\":\"“We foolishly vex ourselves, willfully.”\",\"suggested_fix\":\"Replace «Μωρά βασανίζουμε εκούσια τον εαυτό μας» with «Ανόητα βασανίζουμε εκούσια τον εαυτό μας» to convey that people foolishly torment themselves on purpose.\",\"translation_quote\":\"«Μωρά βασανίζουμε εκούσια τον εαυτό μας.»\"}],\"findings_complete\":true,\"passed\":false,\"score\":94}",
+    "content_bytes": 603,
+    "content_evidence_truncated": false,
+    "content_sha256": "d5d7ac13cf517237eaaa8a87fd36b82054b6afeead8084a6905b99846e132d30",
+    "finish_reason": "stop",
+    "model": "gpt-6-luna",
+    "outcome": "structured_response",
+    "provider_failure": null,
+    "usage": {
+      "completion_tokens": 951,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 804,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 7702,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 6599,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 8653
+    }
+  },
+  "review_attempts": 1,
+  "stage": "review1",
+  "translation_attempts": 1
+}

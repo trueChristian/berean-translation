@@ -1,0 +1,21 @@
+{
+  "findings": [
+    {
+      "location": "Poem, line beginning “So weep or sigh”",
+      "severity": "major",
+      "source_quote": "“So weep or sigh because I'm blind, / I cannot, nor I won't.”",
+      "suggested_fix": "Translate the first line without adding a prohibition, for example: “তাই আমি অন্ধ বলে কাঁদো বা দীর্ঘশ্বাস ফেলো; / আমি পারি না, আর করবও না।”",
+      "translation_quote": "“তাই আমি অন্ধ বলে কেঁদো না বা দীর্ঘশ্বাস ফেলো না, / আমি তা পারি না, আর করবও না।”"
+    },
+    {
+      "location": "Opening Hebrews 10:22 quotation",
+      "severity": "minor",
+      "source_quote": "“having our hearts sprinkled from an evil conscience”",
+      "suggested_fix": "Clarify that the sprinkling cleanses the heart from an evil conscience, for example: “আমাদের হৃদয় মন্দ বিবেক থেকে শুচি করা হয়েছে।”",
+      "translation_quote": "“আমাদের হৃদয় মন্দ বিবেক থেকে ছিটানো হয়েছে”"
+    }
+  ],
+  "outcome": "quality_rejection",
+  "reason": null,
+  "stage": "review1"
+}

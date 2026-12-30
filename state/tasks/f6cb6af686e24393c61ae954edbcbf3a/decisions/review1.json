@@ -1,0 +1,21 @@
+{
+  "findings": [
+    {
+      "location": "Poem, line beginning “White picket fence”",
+      "severity": "minor",
+      "source_quote": "“White picket fence, flowers and all.”",
+      "suggested_fix": "“גדר כלונסאות לבנה, פרחים וכל השאר.”",
+      "translation_quote": "“גדר לבנה, פרחים וכל השאר.”"
+    },
+    {
+      "location": "Closing dedication, first two lines",
+      "severity": "minor",
+      "source_quote": "“To the glory and praise of God Almighty / And His blessed Son, Jesus Christ,”",
+      "suggested_fix": "“לתהילת האל הכול יכול ולשבחו, / ולתהילת בנו המבורך, ישוע המשיח,”",
+      "translation_quote": "“לתהילת האל הכול יכול ולשבחו / ולתהילת בנו המבורך, ישוע המשיח,”"
+    }
+  ],
+  "outcome": "quality_pass",
+  "reason": null,
+  "stage": "review1"
+}

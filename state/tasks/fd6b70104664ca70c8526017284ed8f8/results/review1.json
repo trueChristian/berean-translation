@@ -1,0 +1,52 @@
+{
+  "provenance": {
+    "model": "gpt-6-luna",
+    "request_id": "bd96b085-ec8a-4400-b2da-b12e79cb4c54",
+    "response_id": "chatcmpl-F0toUY5ANSDAVT1uAohTyaCiEERa0",
+    "usage": {
+      "completion_tokens": 292,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 0,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 8459,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 7356,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 8751
+    }
+  },
+  "received_at": "2026-12-30T19:43:20+00:00",
+  "result": {
+    "findings": [
+      {
+        "location": "Paragraphe 4, référence biblique",
+        "severity": "major",
+        "source_quote": "“(-see Luke 1:31-35)”",
+        "suggested_fix": "« (voir Luc 1:31-35) »",
+        "translation_quote": "« (Voir Luc 1:31-35.) »"
+      },
+      {
+        "location": "Paragraphe 18, description de la décision de 360",
+        "severity": "major",
+        "source_quote": "“Father and Son were both uncreated beings, being of one another but with different roles in the Trinity.”",
+        "suggested_fix": "« il fut décidé que le Père et le Fils étaient tous deux incréés, qu’ils étaient l’un et l’autre, mais qu’ils avaient des rôles différents dans la Trinité »",
+        "translation_quote": "« il fut décidé que le Père et le Fils étaient tous deux incréés, qu’ils étaient l’un de même nature que l’autre, mais qu’ils avaient des rôles différents dans la Trinité »"
+      },
+      {
+        "location": "Paragraphe 19, référence à Cana",
+        "severity": "minor",
+        "source_quote": "“coming in faith to Jesus at the wedding”",
+        "suggested_fix": "« venant trouver Jésus avec foi au mariage »",
+        "translation_quote": "« elle vient trouver Jésus avec foi au mariage »"
+      }
+    ],
+    "findings_complete": true,
+    "passed": false,
+    "score": 91
+  }
+}

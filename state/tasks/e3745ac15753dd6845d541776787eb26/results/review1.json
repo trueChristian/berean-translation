@@ -1,0 +1,45 @@
+{
+  "provenance": {
+    "model": "gpt-6-luna",
+    "request_id": "6b382e29-1826-4295-92df-1174b1d69355",
+    "response_id": "chatcmpl-F0toWRx1D9avEDTBsTjtiC7wE9SJn",
+    "usage": {
+      "completion_tokens": 947,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 733,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 14203,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 13100,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 15150
+    }
+  },
+  "received_at": "2026-12-30T19:42:58+00:00",
+  "result": {
+    "findings": [
+      {
+        "location": "Slippery Rock Retreat, paragraph beginning « Au milieu de tout cela »",
+        "severity": "major",
+        "source_quote": "Denny preached on true revival–and I knew I didn’t have it.",
+        "suggested_fix": "Denny prêchait sur le véritable réveil, et je savais que je ne l’avais pas connu.",
+        "translation_quote": "Denny prêchait sur le véritable réveil, et je savais que je ne le connaissais pas."
+      },
+      {
+        "location": "Engagement dans l’église locale, paragraph beginning « Pendant des mois »",
+        "severity": "minor",
+        "source_quote": "On Christmas Eve, we had seventy people show up at our home!",
+        "suggested_fix": "La veille de Noël, soixante-dix personnes sont venues chez nous !",
+        "translation_quote": "Le soir de Noël, soixante-dix personnes sont venues chez nous !"
+      }
+    ],
+    "findings_complete": true,
+    "passed": false,
+    "score": 93
+  }
+}

@@ -1,0 +1,21 @@
+{
+  "findings": [
+    {
+      "location": "Image caption, credits (figcaption)",
+      "severity": "major",
+      "source_quote": "Lyrics:<br> Phoebe P. Knapp, 1873",
+      "suggested_fix": "استبدل «اللحن» بـ«الكلمات» للمحافظة على فئة الاعتماد كما وردت في المصدر: «الكلمات:<br> فيبي ب. ناب، 1873».",
+      "translation_quote": "اللحن:<br> فيبي ب. ناب، 1873"
+    },
+    {
+      "location": "Paragraph 12, tombstone inscription context",
+      "severity": "minor",
+      "source_quote": "after she had anointed Him with costly perfume",
+      "suggested_fix": "احذف التحديد المضاف «قدميه» واكتفِ بعبارة «بعد أن دهنتْه بعطر غالي الثمن».",
+      "translation_quote": "بعد أن دهنت قدميه بعطر غالي الثمن"
+    }
+  ],
+  "outcome": "quality_rejection",
+  "reason": null,
+  "stage": "review1"
+}

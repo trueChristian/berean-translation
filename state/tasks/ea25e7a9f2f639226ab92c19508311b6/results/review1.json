@@ -1,0 +1,52 @@
+{
+  "provenance": {
+    "model": "gpt-6-luna",
+    "request_id": "fa462290-41d1-4f0f-b9ed-f31eea8cca9d",
+    "response_id": "chatcmpl-F0toGULdyjiEprTcgXiDoLdONK1E2",
+    "usage": {
+      "completion_tokens": 685,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 468,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 5921,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 4818,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 6606
+    }
+  },
+  "received_at": "2026-12-30T19:43:02+00:00",
+  "result": {
+    "findings": [
+      {
+        "location": "HTML, paragraph beginning «Onsdag ba flere sentrale hutterittledere»",
+        "severity": "minor",
+        "source_quote": "In the heavenlies, God was listening",
+        "suggested_fix": "På det himmelske plan lyttet Gud",
+        "translation_quote": "I himmelrommet lyttet Gud"
+      },
+      {
+        "location": "HTML, paragraph beginning «Den følgende kvelden var det torsdag»",
+        "severity": "minor",
+        "source_quote": "the Spirit of God moved in and broke the spirit of fear",
+        "suggested_fix": "virket Guds Ånd og brøt fryktens ånd",
+        "translation_quote": "kom Guds Ånd nærværende og brøt fryktens ånd"
+      },
+      {
+        "location": "HTML, final paragraph",
+        "severity": "minor",
+        "source_quote": "in this thrust of the gospel",
+        "suggested_fix": "i denne satsingen på evangeliet",
+        "translation_quote": "i denne offensiven for evangeliet"
+      }
+    ],
+    "findings_complete": true,
+    "passed": true,
+    "score": 97
+  }
+}

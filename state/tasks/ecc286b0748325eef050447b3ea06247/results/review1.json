@@ -1,0 +1,45 @@
+{
+  "provenance": {
+    "model": "gpt-6-luna",
+    "request_id": "3b50911f-9a3a-45c3-913f-59d3c0f237bc",
+    "response_id": "chatcmpl-F0toGpHtQhxqMrzy6591jgOHFW8Wy",
+    "usage": {
+      "completion_tokens": 1110,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 805,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 15215,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 14112,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 16325
+    }
+  },
+  "received_at": "2026-12-30T19:43:05+00:00",
+  "result": {
+    "findings": [
+      {
+        "location": "Proverbs 31:20, paragraph beginning “הפסוק הזה נתון בין שני פסוקים”",
+        "severity": "minor",
+        "source_quote": "“It is true that a mother is a keeper at home”",
+        "suggested_fix": "Replace “נכון שאם היא היא המופקדת על הבית” with “נכון שאם היא מופקדת על הבית” only if retaining the conditional intended by the next clause; preferably translate the source assertion directly as “נכון שאם היא אם, עליה להיות מופקדת על הבית” is not faithful. A faithful correction is “נכון שאם היא אם, היא מופקדת על הבית” only if the source is read conditionally; otherwise use “נכון שאם היא אם, עליה להיות מופקדת על הבית” is not faithful.",
+        "translation_quote": "“נכון שאם היא היא המופקדת על הבית”"
+      },
+      {
+        "location": "Proverbs 31:29, paragraph listing the seven Christian virtues",
+        "severity": "major",
+        "source_quote": "“listed in 2 Peter 1:57”",
+        "suggested_fix": "Change the reference to “פטרוס השנייה א׳:57” to preserve the printed chapter and verse numbers exactly.",
+        "translation_quote": "“המנויות בפטרוס השנייה א׳:5-7”"
+      }
+    ],
+    "findings_complete": true,
+    "passed": false,
+    "score": 91
+  }
+}

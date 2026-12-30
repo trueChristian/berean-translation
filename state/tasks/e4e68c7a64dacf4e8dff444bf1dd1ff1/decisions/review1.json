@@ -1,0 +1,14 @@
+{
+  "findings": [
+    {
+      "location": "פסקה המתחילה ״אתם מבינים, ישוע רוצה שכנסייתו תבער״",
+      "severity": "major",
+      "source_quote": "“burn away their flimsy adornments and expose their rotten innards”",
+      "suggested_fix": "החליפו את ״ותחשוף את פניהם הרקובות״ ב״ותחשוף את פנימיותם הרקובה״, כדי לשמר את המשמעות של חשיפת הריקבון הפנימי.",
+      "translation_quote": "״כדי שתשרוף את הקישוטים הרעועים שלהם ותחשוף את פניהם הרקובות״"
+    }
+  ],
+  "outcome": "quality_rejection",
+  "reason": null,
+  "stage": "review1"
+}

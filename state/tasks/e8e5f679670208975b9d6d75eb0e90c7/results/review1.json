@@ -1,0 +1,38 @@
+{
+  "provenance": {
+    "model": "gpt-6-luna",
+    "request_id": "a6a57506-fed2-4612-be99-7ad5d05c6df1",
+    "response_id": "chatcmpl-F0toGKKjcJb45YZ1VLiP4NS4k7gnC",
+    "usage": {
+      "completion_tokens": 878,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 724,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 7347,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 6244,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 8225
+    }
+  },
+  "received_at": "2026-12-30T19:43:02+00:00",
+  "result": {
+    "findings": [
+      {
+        "location": "Paragraph beginning “After it was all over”",
+        "severity": "major",
+        "source_quote": "“After it was all over (62 days later), the mission was abandoned, and the workers went home.”",
+        "suggested_fix": "“모든 일이 끝난 뒤(62일 후), 선교 사역은 폐기되었고 사역자들은 집으로 돌아갔습니다.”",
+        "translation_quote": "“모든 일이 끝난 뒤(62일 후), 선교 사역은 중단되었고 사역자들은 집으로 돌아갔습니다.”"
+      }
+    ],
+    "findings_complete": true,
+    "passed": false,
+    "score": 94
+  }
+}

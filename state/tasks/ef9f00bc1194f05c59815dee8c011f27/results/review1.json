@@ -1,0 +1,45 @@
+{
+  "provenance": {
+    "model": "gpt-6-luna",
+    "request_id": "8085063b-4fed-4da6-8c9d-efb0bf99c205",
+    "response_id": "chatcmpl-F0toYf35ijj93rPYeU3gxeaoA6QFw",
+    "usage": {
+      "completion_tokens": 969,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 792,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 5269,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 4166,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 6238
+    }
+  },
+  "received_at": "2026-12-30T19:43:09+00:00",
+  "result": {
+    "findings": [
+      {
+        "location": "第二部分，“Call them into thy wondrous light”诗节第二行",
+        "severity": "minor",
+        "source_quote": "Worthy to walk with thee in white;",
+        "suggested_fix": "使他们配穿白衣与你同行；",
+        "translation_quote": "使他们配与穿白衣的你同行；"
+      },
+      {
+        "location": "第二部分，“O make them of one soul and heart”诗节第二行",
+        "severity": "minor",
+        "source_quote": "The all-conforming mind impart;",
+        "suggested_fix": "将使他们全然效法你的心志赐给他们；",
+        "translation_quote": "将那使万有归一的心赐给他们；"
+      }
+    ],
+    "findings_complete": true,
+    "passed": true,
+    "score": 97
+  }
+}

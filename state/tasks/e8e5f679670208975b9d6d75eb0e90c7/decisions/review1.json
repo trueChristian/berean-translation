@@ -1,0 +1,14 @@
+{
+  "findings": [
+    {
+      "location": "Paragraph beginning “After it was all over”",
+      "severity": "major",
+      "source_quote": "“After it was all over (62 days later), the mission was abandoned, and the workers went home.”",
+      "suggested_fix": "“모든 일이 끝난 뒤(62일 후), 선교 사역은 폐기되었고 사역자들은 집으로 돌아갔습니다.”",
+      "translation_quote": "“모든 일이 끝난 뒤(62일 후), 선교 사역은 중단되었고 사역자들은 집으로 돌아갔습니다.”"
+    }
+  ],
+  "outcome": "quality_rejection",
+  "reason": null,
+  "stage": "review1"
+}

@@ -1,0 +1,32 @@
+{
+  "received_at": "2026-12-30T19:42:58+00:00",
+  "response": {
+    "content": "{\"findings\":[{\"location\":\"First paragraph; repeated in paragraph 3\",\"severity\":\"minor\",\"source_quote\":\"“in the context of revival”\",\"suggested_fix\":\"Replace “vekkelsesseskontekst” with “vekkelseskontekst” in both occurrences.\",\"translation_quote\":\"“i en vekkelsseskontekst”; “I denne vakre vekkelsseskonteksten”\"},{\"location\":\"Heading “THE POWER OF MOTHER’S LOVE”\",\"severity\":\"minor\",\"source_quote\":\"“THE POWER OF MOTHER’S LOVE”\",\"suggested_fix\":\"Correct the heading to “KRAFTEN I MORSKJÆRLIGHET”.\",\"translation_quote\":\"“KRAFTEN I MORSSKJÆRLIGHET”\"}],\"findings_complete\":true,\"passed\":true,\"score\":98}",
+    "content_bytes": 643,
+    "content_evidence_truncated": false,
+    "content_sha256": "309c0144aa64b135a72848ec6979f8fb5e0ed8d02c3a22164051d0f991056175",
+    "finish_reason": "stop",
+    "model": "gpt-6-luna",
+    "outcome": "structured_response",
+    "provider_failure": null,
+    "usage": {
+      "completion_tokens": 903,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 713,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 8377,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 7274,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 9280
+    }
+  },
+  "review_attempts": 1,
+  "stage": "review1",
+  "translation_attempts": 1
+}

@@ -1,0 +1,32 @@
+{
+  "received_at": "2026-12-30T19:42:59+00:00",
+  "response": {
+    "content": "{\"findings\":[{\"location\":\"HTML, paragraph beginning “Primero, el agua”\",\"severity\":\"minor\",\"source_quote\":\"“pour on some honest, humble soul-searching”\",\"suggested_fix\":\"Replace “derramando una búsqueda sincera y humilde del alma” with “haciendo un examen de conciencia sincero y humilde” to convey the idiom naturally.\",\"translation_quote\":\"“derramando una búsqueda sincera y humilde del alma”\"},{\"location\":\"HTML, paragraph beginning “La gente se alegró”\",\"severity\":\"minor\",\"source_quote\":\"“The people rejoiced and patted one another’s backs.”\",\"suggested_fix\":\"Use “La gente se alegró y se dio palmadas en la espalda” for a more natural Spanish expression.\",\"translation_quote\":\"“La gente se alegró y se palmeó la espalda mutuamente.”\"}],\"findings_complete\":true,\"passed\":true,\"score\":98}",
+    "content_bytes": 836,
+    "content_evidence_truncated": false,
+    "content_sha256": "f30114a0817149ad24f37df20f09b11f2a8393a349b61cc31d0be41a9a055691",
+    "finish_reason": "stop",
+    "model": "gpt-6-luna",
+    "outcome": "structured_response",
+    "provider_failure": null,
+    "usage": {
+      "completion_tokens": 809,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 600,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 5018,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 3915,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 5827
+    }
+  },
+  "review_attempts": 1,
+  "stage": "review1",
+  "translation_attempts": 1
+}

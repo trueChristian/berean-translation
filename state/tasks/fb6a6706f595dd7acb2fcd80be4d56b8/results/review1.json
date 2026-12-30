@@ -1,0 +1,38 @@
+{
+  "provenance": {
+    "model": "gpt-6-luna",
+    "request_id": "9b308eb0-4b6b-405a-adee-10d5fc16d8b3",
+    "response_id": "chatcmpl-F0toMSKC2VsWaTDLiVRuIxqkJlQsM",
+    "usage": {
+      "completion_tokens": 791,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 695,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 4536,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 3433,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 5327
+    }
+  },
+  "received_at": "2026-12-30T19:43:17+00:00",
+  "result": {
+    "findings": [
+      {
+        "location": "पैराग्राफ 4",
+        "severity": "minor",
+        "source_quote": "One day Mr. Pete had an accident",
+        "suggested_fix": "एक दिन मिस्टर पीट की दुर्घटना हो गई",
+        "translation_quote": "एक दिन मिस्टर पीट का दुर्घटना हो गई"
+      }
+    ],
+    "findings_complete": true,
+    "passed": true,
+    "score": 98
+  }
+}

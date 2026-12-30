@@ -1,0 +1,28 @@
+{
+  "findings": [
+    {
+      "location": "HTML, Part 1, stanza beginning “For this the pleading Spirit groans”",
+      "severity": "major",
+      "source_quote": "“For this the pleading Spirit groans”",
+      "suggested_fix": "Replace “רוּחַ הַתַּחֲנוּנִים” with wording that conveys the Spirit interceding or pleading, such as “רוּחַ הַמַּפְגִּיעַ” or “רוּחַ הַתְּפִלָּה הַמַּפְגִּיעָה”.",
+      "translation_quote": "“עַל כָּךְ נֶאֱנָח רוּחַ הַתַּחֲנוּנִים”"
+    },
+    {
+      "location": "HTML, Part 2, stanza beginning “Thither collect thy little flock”",
+      "severity": "major",
+      "source_quote": "“The holy seed, the royal race”",
+      "suggested_fix": "Replace “הַשְּׁכוּלָה הַמְּלָכִית” with a phrase meaning “the royal race,” such as “הַשְּׁוֹשֶׁלֶת הַמְּלָכִית”.",
+      "translation_quote": "“הַזֶּרַע הַקָּדוֹשׁ, הַשְּׁכוּלָה הַמְּלָכִית”"
+    },
+    {
+      "location": "HTML, Part 1, final line of stanza beginning “Join every soul that looks to thee”",
+      "severity": "major",
+      "source_quote": "“And all in all forever live!”",
+      "suggested_fix": "Replace “וְחַי לָנֶצַח בַּכֹּל וּבַכֹּל” with wording that expresses the requested life of all in God as “all in all,” for example “וְנִחְיֶה לָנֶצַח, וְאַתָּה תִּהְיֶה הַכֹּל בַּכֹּל”.",
+      "translation_quote": "“וְחַי לָנֶצַח בַּכֹּל וּבַכֹּל!”"
+    }
+  ],
+  "outcome": "quality_rejection",
+  "reason": null,
+  "stage": "review1"
+}

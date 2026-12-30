@@ -1,0 +1,14 @@
+{
+  "findings": [
+    {
+      "location": "Paragrafo che inizia «Quando tutto finì»",
+      "severity": "major",
+      "source_quote": "I never thought that getting home safely was the objective; few Christian missionaries before us did.",
+      "suggested_fix": "«Non avevo mai pensato che tornare a casa sani e salvi fosse l’obiettivo; pochi missionari cristiani prima di noi lo avevano considerato tale.»",
+      "translation_quote": "Non avevo mai pensato che tornare a casa sani e salvi fosse l’obiettivo; pochi missionari cristiani prima di noi lo avevano fatto."
+    }
+  ],
+  "outcome": "quality_rejection",
+  "reason": null,
+  "stage": "review1"
+}

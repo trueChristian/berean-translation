@@ -1,0 +1,32 @@
+{
+  "received_at": "2026-12-30T19:43:00+00:00",
+  "response": {
+    "content": "{\"findings\":[{\"location\":\"Article paragraph beginning “Och så fortsatte livet i Sömnådalen.”\",\"severity\":\"minor\",\"source_quote\":\"“The church was patched over”\",\"suggested_fix\":\"Ändra “Kyrkan lagades” till “Kyrkan lappades över” för att bevara innebörden av att skadorna täcktes över snarare än att kyrkan reparerades ordentligt.\",\"translation_quote\":\"“Kyrkan lagades”\"}],\"findings_complete\":true,\"passed\":true,\"score\":98}",
+    "content_bytes": 451,
+    "content_evidence_truncated": false,
+    "content_sha256": "84564bf01ad48e6e7195c40eecbebd4cf58cec49655ddaafd3b1b547ef8f6079",
+    "finish_reason": "stop",
+    "model": "gpt-6-luna",
+    "outcome": "structured_response",
+    "provider_failure": null,
+    "usage": {
+      "completion_tokens": 818,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 682,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 5118,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 4015,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 5936
+    }
+  },
+  "review_attempts": 1,
+  "stage": "review1",
+  "translation_attempts": 1
+}

@@ -1,0 +1,32 @@
+{
+  "received_at": "2026-12-30T19:43:08+00:00",
+  "response": {
+    "content": "{\"findings\":[{\"location\":\"Article, section « Creuser en profondeur », définition de « disciple »\",\"severity\":\"major\",\"source_quote\":\"The word disciple literally means a “disciplined follower.”\",\"suggested_fix\":\"Replace « un disciple qui se discipline » with « un disciple discipliné » or « un adepte discipliné » to preserve the sense of a disciplined follower.\",\"translation_quote\":\"Le mot disciple signifie littéralement « un disciple qui se discipline ».\"},{\"location\":\"Article, section « Taille du jardin : l’Église grandira », paragraphe sur les pères\",\"severity\":\"major\",\"source_quote\":\"If a man cannot disciple his own children, God’s Word makes it clear that he is not worthy to disciple His children.\",\"suggested_fix\":\"Replace the final clause with « la Parole de Dieu dit clairement qu’il n’est pas digne de faire des disciples parmi les enfants de Dieu » so the reference is to God’s children, not his own.\",\"translation_quote\":\"Si un homme ne peut pas faire de ses propres enfants des disciples, la Parole de Dieu dit clairement qu’il n’est pas digne de faire de ses enfants des disciples.\"}],\"findings_complete\":true,\"passed\":false,\"score\":91}",
+    "content_bytes": 1196,
+    "content_evidence_truncated": false,
+    "content_sha256": "5637d8a21e3355956780114fac2bbc02afe01be40bcebdf8549b3d2e3eeba02a",
+    "finish_reason": "stop",
+    "model": "gpt-6-luna",
+    "outcome": "structured_response",
+    "provider_failure": null,
+    "usage": {
+      "completion_tokens": 744,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 479,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 10894,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 9791,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 11638
+    }
+  },
+  "review_attempts": 1,
+  "stage": "review1",
+  "translation_attempts": 1
+}

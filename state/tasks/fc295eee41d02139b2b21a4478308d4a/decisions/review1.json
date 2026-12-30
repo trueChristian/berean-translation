@@ -1,0 +1,14 @@
+{
+  "findings": [
+    {
+      "location": "दूसरी सूची, मद 3; “वैकल्पिक चिकित्सा” वाला अनुच्छेद; निष्कर्ष के बाद वाला अनुच्छेद",
+      "severity": "minor",
+      "source_quote": "“witchcraft or divination”; “at worst divination”; “dabbling in divination”",
+      "suggested_fix": "तीनों स्थानों पर “भाविष्यकथन” को सही वर्तनी “भविष्यकथन” से बदलें।",
+      "translation_quote": "“भाविष्यकथन”"
+    }
+  ],
+  "outcome": "quality_pass",
+  "reason": null,
+  "stage": "review1"
+}

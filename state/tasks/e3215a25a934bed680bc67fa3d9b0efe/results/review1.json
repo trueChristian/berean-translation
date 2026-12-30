@@ -1,0 +1,45 @@
+{
+  "provenance": {
+    "model": "gpt-6-luna",
+    "request_id": "2c747c1f-8a33-48d5-9a66-4aafc3a3c61b",
+    "response_id": "chatcmpl-F0toRMBFl3NJwOfIiOD7B76xFBklt",
+    "usage": {
+      "completion_tokens": 903,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 713,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 8377,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 7274,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 9280
+    }
+  },
+  "received_at": "2026-12-30T19:42:58+00:00",
+  "result": {
+    "findings": [
+      {
+        "location": "First paragraph; repeated in paragraph 3",
+        "severity": "minor",
+        "source_quote": "“in the context of revival”",
+        "suggested_fix": "Replace “vekkelsesseskontekst” with “vekkelseskontekst” in both occurrences.",
+        "translation_quote": "“i en vekkelsseskontekst”; “I denne vakre vekkelsseskonteksten”"
+      },
+      {
+        "location": "Heading “THE POWER OF MOTHER’S LOVE”",
+        "severity": "minor",
+        "source_quote": "“THE POWER OF MOTHER’S LOVE”",
+        "suggested_fix": "Correct the heading to “KRAFTEN I MORSKJÆRLIGHET”.",
+        "translation_quote": "“KRAFTEN I MORSSKJÆRLIGHET”"
+      }
+    ],
+    "findings_complete": true,
+    "passed": true,
+    "score": 98
+  }
+}

@@ -1,0 +1,38 @@
+{
+  "provenance": {
+    "model": "gpt-6-luna",
+    "request_id": "596dc2ad-5bff-4544-9554-4d4db96319d1",
+    "response_id": "chatcmpl-F0toJPA1sYd296Nm0Ws7QXd4Zj51V",
+    "usage": {
+      "completion_tokens": 764,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 630,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 4417,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 3314,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 5181
+    }
+  },
+  "received_at": "2026-12-30T19:43:10+00:00",
+  "result": {
+    "findings": [
+      {
+        "location": "Second letter, paragraph 2",
+        "severity": "minor",
+        "source_quote": "“all the home histories have been a real challenge and encouragement”",
+        "suggested_fix": "“خاندانی زندگی کے تمام احوال واقعی میرے لیے چیلنج اور حوصلہ افزائی کا باعث بنے ہیں”",
+        "translation_quote": "“گھریلو زندگی کے تمام واقعات واقعی میرے لیے ایک چیلنج اور حوصلہ افزائی کا باعث بنے ہیں”"
+      }
+    ],
+    "findings_complete": true,
+    "passed": true,
+    "score": 97
+  }
+}

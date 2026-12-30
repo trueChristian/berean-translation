@@ -1,0 +1,32 @@
+{
+  "received_at": "2026-12-30T19:42:58+00:00",
+  "response": {
+    "content": "{\"findings\":[{\"location\":\"Slippery Rock Retreat, paragraph beginning « Au milieu de tout cela »\",\"severity\":\"major\",\"source_quote\":\"Denny preached on true revival–and I knew I didn’t have it.\",\"suggested_fix\":\"Denny prêchait sur le véritable réveil, et je savais que je ne l’avais pas connu.\",\"translation_quote\":\"Denny prêchait sur le véritable réveil, et je savais que je ne le connaissais pas.\"},{\"location\":\"Engagement dans l’église locale, paragraph beginning « Pendant des mois »\",\"severity\":\"minor\",\"source_quote\":\"On Christmas Eve, we had seventy people show up at our home!\",\"suggested_fix\":\"La veille de Noël, soixante-dix personnes sont venues chez nous !\",\"translation_quote\":\"Le soir de Noël, soixante-dix personnes sont venues chez nous !\"}],\"findings_complete\":true,\"passed\":false,\"score\":93}",
+    "content_bytes": 828,
+    "content_evidence_truncated": false,
+    "content_sha256": "e9e4785fc5df1b3eaa0607410e72e15ea25bea13d3e697942142cd29c0684c18",
+    "finish_reason": "stop",
+    "model": "gpt-6-luna",
+    "outcome": "structured_response",
+    "provider_failure": null,
+    "usage": {
+      "completion_tokens": 947,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 733,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 14203,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 13100,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 15150
+    }
+  },
+  "review_attempts": 1,
+  "stage": "review1",
+  "translation_attempts": 1
+}

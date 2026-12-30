@@ -1,0 +1,38 @@
+{
+  "provenance": {
+    "model": "gpt-6-luna",
+    "request_id": "35f55a8e-25ab-4a01-b007-296111899638",
+    "response_id": "chatcmpl-F0toLfukZ17LcftekKQAhymEr8KxI",
+    "usage": {
+      "completion_tokens": 657,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 512,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 7532,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 6429,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 8189
+    }
+  },
+  "received_at": "2026-12-30T19:43:00+00:00",
+  "result": {
+    "findings": [
+      {
+        "location": "Absatz „Der christliche Einfluss seiner Mutter“",
+        "severity": "major",
+        "source_quote": "This commitment eventually brought the rewards of a long and happy marriage to a godly soldier in the Salvation Army.",
+        "suggested_fix": "Diese Entschlossenheit brachte schließlich die Belohnung einer langen und glücklichen Ehe mit einer gottesfürchtigen Soldatin der Heilsarmee.",
+        "translation_quote": "Diese Entschlossenheit brachte schließlich die Belohnung einer langen und glücklichen Ehe mit einem gottesfürchtigen Soldaten der Heilsarmee."
+      }
+    ],
+    "findings_complete": true,
+    "passed": false,
+    "score": 94
+  }
+}

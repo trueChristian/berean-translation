@@ -1,0 +1,32 @@
+{
+  "received_at": "2026-12-30T19:43:09+00:00",
+  "response": {
+    "content": "{\"findings\":[{\"location\":\"Poem, “No beautiful carpet, but dirt door to door.”\",\"severity\":\"minor\",\"source_quote\":\"“No beautiful carpet, but dirt door to door.”\",\"suggested_fix\":\"아름다운 카펫 대신 집 안 곳곳이 흙바닥이네.\",\"translation_quote\":\"“아름다운 카펫 대신 문마다 온통 흙바닥이네.”\"},{\"location\":\"Poem, “No dirty windows that tilt in for ease,”\",\"severity\":\"minor\",\"source_quote\":\"“No dirty windows that tilt in for ease,”\",\"suggested_fix\":\"쉽게 기울여 열어 청소할 수 있는 창문도 없고,\",\"translation_quote\":\"“쉽게 안으로 기울여 여는 더러운 창문도 없고,”\"}],\"findings_complete\":true,\"passed\":true,\"score\":96}",
+    "content_bytes": 710,
+    "content_evidence_truncated": false,
+    "content_sha256": "7190af84e42f9b80b4d8a3f8d30fbbafb9800a42d049dd51e171ad8d4abca3c6",
+    "finish_reason": "stop",
+    "model": "gpt-6-luna",
+    "outcome": "structured_response",
+    "provider_failure": null,
+    "usage": {
+      "completion_tokens": 862,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 662,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 2940,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 1837,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 3802
+    }
+  },
+  "review_attempts": 1,
+  "stage": "review1",
+  "translation_attempts": 1
+}

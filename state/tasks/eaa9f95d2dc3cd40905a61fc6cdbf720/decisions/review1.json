@@ -1,0 +1,14 @@
+{
+  "findings": [
+    {
+      "location": "Romans 5:16 quotation",
+      "severity": "major",
+      "source_quote": "“the free gift is of many offences unto justification.”",
+      "suggested_fix": "Replace “বহু অপরাধের পর দানটি এসে ধার্মিক গণ্য হওয়ার সুযোগ দিয়েছে” with “বহু অপরাধ সত্ত্বেও দানটি ধার্মিক গণ্য হওয়ার দিকে নিয়ে যায়” to convey that the gift addresses many offenses and results in justification, rather than merely offering an opportunity after them.",
+      "translation_quote": "“কিন্তু বহু অপরাধের পর দানটি এসে ধার্মিক গণ্য হওয়ার সুযোগ দিয়েছে।”"
+    }
+  ],
+  "outcome": "quality_rejection",
+  "reason": null,
+  "stage": "review1"
+}

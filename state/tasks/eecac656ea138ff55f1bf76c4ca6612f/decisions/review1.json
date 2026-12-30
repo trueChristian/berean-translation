@@ -1,0 +1,14 @@
+{
+  "findings": [
+    {
+      "location": "HTML, stanza beginning “On God, they cast their every care”",
+      "severity": "minor",
+      "source_quote": "They claimed the grace, through Jesus given;",
+      "suggested_fix": "Recebiam a graça concedida por Jesus;",
+      "translation_quote": "Reclamavam a graça concedida por Jesus;"
+    }
+  ],
+  "outcome": "quality_pass",
+  "reason": null,
+  "stage": "review1"
+}

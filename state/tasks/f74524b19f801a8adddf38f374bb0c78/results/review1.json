@@ -1,0 +1,45 @@
+{
+  "provenance": {
+    "model": "gpt-6-luna",
+    "request_id": "a72e70f2-a5b7-4b6d-afb8-6afc13e2f6a5",
+    "response_id": "chatcmpl-F0toLahFYj4vZE5DllaGj5CZ4YQTk",
+    "usage": {
+      "completion_tokens": 1045,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 826,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 4802,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 3699,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 5847
+    }
+  },
+  "received_at": "2026-12-30T19:43:13+00:00",
+  "result": {
+    "findings": [
+      {
+        "location": "Image caption, credits (figcaption)",
+        "severity": "major",
+        "source_quote": "Lyrics:<br> Phoebe P. Knapp, 1873",
+        "suggested_fix": "استبدل «اللحن» بـ«الكلمات» للمحافظة على فئة الاعتماد كما وردت في المصدر: «الكلمات:<br> فيبي ب. ناب، 1873».",
+        "translation_quote": "اللحن:<br> فيبي ب. ناب، 1873"
+      },
+      {
+        "location": "Paragraph 12, tombstone inscription context",
+        "severity": "minor",
+        "source_quote": "after she had anointed Him with costly perfume",
+        "suggested_fix": "احذف التحديد المضاف «قدميه» واكتفِ بعبارة «بعد أن دهنتْه بعطر غالي الثمن».",
+        "translation_quote": "بعد أن دهنت قدميه بعطر غالي الثمن"
+      }
+    ],
+    "findings_complete": true,
+    "passed": false,
+    "score": 96
+  }
+}

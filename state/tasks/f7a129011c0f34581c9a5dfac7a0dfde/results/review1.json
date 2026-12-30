@@ -1,0 +1,38 @@
+{
+  "provenance": {
+    "model": "gpt-6-luna",
+    "request_id": "9078f63e-3922-4d8b-a3e6-6d695789ea54",
+    "response_id": "chatcmpl-F0toLB2vXN7ZTIluYWxiW818kJ2ev",
+    "usage": {
+      "completion_tokens": 732,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 637,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 10307,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 9204,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 11039
+    }
+  },
+  "received_at": "2026-12-30T19:43:14+00:00",
+  "result": {
+    "findings": [
+      {
+        "location": "Conclusion, second paragraph",
+        "severity": "minor",
+        "source_quote": "We are “fearfully and wonderfully made,”",
+        "suggested_fix": "Nous sommes « faits d’une manière redoutable et merveilleuse »,",
+        "translation_quote": "Nous sommes « merveilleusement bien faits »,"
+      }
+    ],
+    "findings_complete": true,
+    "passed": true,
+    "score": 99
+  }
+}

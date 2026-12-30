@@ -1,0 +1,38 @@
+{
+  "provenance": {
+    "model": "gpt-6-luna",
+    "request_id": "ed40827e-2111-4f29-8b5e-e140d28a7b0e",
+    "response_id": "chatcmpl-F0toG4DJfH7mQFfnHFjpqEx6RzOVK",
+    "usage": {
+      "completion_tokens": 801,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 631,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 5212,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 4109,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 6013
+    }
+  },
+  "received_at": "2026-12-30T19:42:59+00:00",
+  "result": {
+    "findings": [
+      {
+        "location": "פסקה המתחילה ״אתם מבינים, ישוע רוצה שכנסייתו תבער״",
+        "severity": "major",
+        "source_quote": "“burn away their flimsy adornments and expose their rotten innards”",
+        "suggested_fix": "החליפו את ״ותחשוף את פניהם הרקובות״ ב״ותחשוף את פנימיותם הרקובה״, כדי לשמר את המשמעות של חשיפת הריקבון הפנימי.",
+        "translation_quote": "״כדי שתשרוף את הקישוטים הרעועים שלהם ותחשוף את פניהם הרקובות״"
+      }
+    ],
+    "findings_complete": true,
+    "passed": false,
+    "score": 93
+  }
+}

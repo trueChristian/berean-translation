@@ -1,0 +1,32 @@
+{
+  "received_at": "2026-12-30T19:43:22+00:00",
+  "response": {
+    "content": "{\"findings\":[{\"location\":\"গানের ষষ্ঠ স্তবক, প্রথম পঙ্‌ক্তি\",\"severity\":\"minor\",\"source_quote\":\"All this life is blissful sunshine,\",\"suggested_fix\":\"এই জীবনটাই যেন আনন্দের রোদে ঝলমল করে,\",\"translation_quote\":\"এই সমগ্র জীবন আনন্দময় রৌদ্রোজ্জ্বল,\"}],\"findings_complete\":true,\"passed\":true,\"score\":98}",
+    "content_bytes": 475,
+    "content_evidence_truncated": false,
+    "content_sha256": "7bea47845b8084a58769fd89dba9175eaa2c14a40fcf4ef8c472ad0db4dc2045",
+    "finish_reason": "stop",
+    "model": "gpt-6-luna",
+    "outcome": "structured_response",
+    "provider_failure": null,
+    "usage": {
+      "completion_tokens": 792,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 679,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 2376,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 1273,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 3168
+    }
+  },
+  "review_attempts": 1,
+  "stage": "review1",
+  "translation_attempts": 1
+}

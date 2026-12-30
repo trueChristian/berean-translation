@@ -1,0 +1,32 @@
+{
+  "received_at": "2026-12-30T19:43:06+00:00",
+  "response": {
+    "content": "{\"findings\":[{\"location\":\"Lyrics, stanza 3, line 3\",\"severity\":\"minor\",\"source_quote\":\"And bequeathing us His glory,\",\"suggested_fix\":\"En deur sy heerlikheid aan ons na te laat,\",\"translation_quote\":\"En omdat Hy sy heerlikheid aan ons bemaak het,\"}],\"findings_complete\":true,\"passed\":true,\"score\":98}",
+    "content_bytes": 300,
+    "content_evidence_truncated": false,
+    "content_sha256": "b017d67d04bd5216ae78ca4d61cef65e45bba2ed848edbae8d48c91a6ccdc3c7",
+    "finish_reason": "stop",
+    "model": "gpt-6-luna",
+    "outcome": "structured_response",
+    "provider_failure": null,
+    "usage": {
+      "completion_tokens": 608,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 512,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 2270,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 1167,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 2878
+    }
+  },
+  "review_attempts": 1,
+  "stage": "review1",
+  "translation_attempts": 1
+}

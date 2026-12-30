@@ -1,0 +1,32 @@
+{
+  "received_at": "2026-12-30T19:42:59+00:00",
+  "response": {
+    "content": "{\"findings\":[{\"location\":\"HTML, paragraph beginning “True compassion”\",\"severity\":\"minor\",\"source_quote\":\"This is the true antidote of self-pity.\",\"suggested_fix\":\"זהו התרופה האמיתית לרחמים עצמיים.\",\"translation_quote\":\"זהו התרופה האמיתית לרחמים עצמיים.\"}],\"findings_complete\":true,\"passed\":true,\"score\":99}",
+    "content_bytes": 367,
+    "content_evidence_truncated": false,
+    "content_sha256": "792e40782aa33997c3fe33ac62d5995e84b4cec7637f7479dc212f5d98cbc045",
+    "finish_reason": "stop",
+    "model": "gpt-6-luna",
+    "outcome": "structured_response",
+    "provider_failure": null,
+    "usage": {
+      "completion_tokens": 666,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 564,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 3926,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 2823,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 4592
+    }
+  },
+  "review_attempts": 1,
+  "stage": "review1",
+  "translation_attempts": 1
+}

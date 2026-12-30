@@ -1,0 +1,38 @@
+{
+  "provenance": {
+    "model": "gpt-6-luna",
+    "request_id": "39912599-e977-4682-8d8e-d65a4f613dbf",
+    "response_id": "chatcmpl-F0toGxifhkYPoUgYrDd15mY1UAgz5",
+    "usage": {
+      "completion_tokens": 882,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 780,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 4925,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 3822,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 5807
+    }
+  },
+  "received_at": "2026-12-30T19:43:08+00:00",
+  "result": {
+    "findings": [
+      {
+        "location": "HTML, stanza beginning “On God, they cast their every care”",
+        "severity": "minor",
+        "source_quote": "They claimed the grace, through Jesus given;",
+        "suggested_fix": "Recebiam a graça concedida por Jesus;",
+        "translation_quote": "Reclamavam a graça concedida por Jesus;"
+      }
+    ],
+    "findings_complete": true,
+    "passed": true,
+    "score": 98
+  }
+}

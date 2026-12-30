@@ -1,0 +1,38 @@
+{
+  "provenance": {
+    "model": "gpt-6-luna",
+    "request_id": "6e2ae725-546d-4fac-86ce-c032e62bac9b",
+    "response_id": "chatcmpl-F0toTL6FZ1i30z7WSzTzzfmbRnLMA",
+    "usage": {
+      "completion_tokens": 569,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 504,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 3723,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 2620,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 4292
+    }
+  },
+  "received_at": "2026-12-30T19:43:06+00:00",
+  "result": {
+    "findings": [
+      {
+        "location": "title",
+        "severity": "minor",
+        "source_quote": "Being A Friend",
+        "suggested_fix": "বন্ধু হওয়া",
+        "translation_quote": "বন্ধুত্ব করা"
+      }
+    ],
+    "findings_complete": true,
+    "passed": true,
+    "score": 98
+  }
+}

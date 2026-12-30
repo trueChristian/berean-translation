@@ -1,0 +1,14 @@
+{
+  "findings": [
+    {
+      "location": "Paragraph beginning “Τι είναι, λοιπόν, μέσα στον άνθρωπο…”",
+      "severity": "major",
+      "source_quote": "“We foolishly vex ourselves, willfully.”",
+      "suggested_fix": "Replace «Μωρά βασανίζουμε εκούσια τον εαυτό μας» with «Ανόητα βασανίζουμε εκούσια τον εαυτό μας» to convey that people foolishly torment themselves on purpose.",
+      "translation_quote": "«Μωρά βασανίζουμε εκούσια τον εαυτό μας.»"
+    }
+  ],
+  "outcome": "quality_rejection",
+  "reason": null,
+  "stage": "review1"
+}

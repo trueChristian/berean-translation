@@ -5,7 +5,6 @@
   "autonomous_recovery": false,
   "base_html_sha256": null,
   "base_metadata_sha256": null,
-  "batch": "6a91a218fbbb465a9e7feba7a17e3ea5",
   "campaign": "auto-7b6003d0ed86329482c50ebb2647951fb6a770eaa0f8e522466c5afc2e0a1b2e",
   "created_at": "2026-12-04T12:24:35+00:00",
   "events": [
@@ -28,10 +27,38 @@
         },
         "total_tokens": 3203
       }
+    },
+    {
+      "model": "gpt-6-luna",
+      "stage": "review1",
+      "usage": {
+        "completion_tokens": 883,
+        "completion_tokens_details": {
+          "accepted_prediction_tokens": 0,
+          "audio_tokens": 0,
+          "reasoning_tokens": 579,
+          "rejected_prediction_tokens": 0
+        },
+        "prompt_tokens": 3557,
+        "prompt_tokens_details": {
+          "audio_tokens": 0,
+          "cache_write_tokens": 2454,
+          "cached_tokens": 1100
+        },
+        "total_tokens": 4440
+      }
     }
   ],
   "failure_kind": "structured_response",
-  "findings": [],
+  "findings": [
+    {
+      "location": "Title and throughout the article, especially paragraphs 1–2, 7–9",
+      "severity": "major",
+      "source_quote": "The title contrasts “Reacting or Responding.” Paragraph 1 distinguishes responding “in obedience to the voice of God” from reacting “in the flesh”; paragraph 2 describes the Spirit-filled man as he “responds to his God”; paragraph 9 ends, “May God be glorified as we respond to Him.”",
+      "suggested_fix": "Preserve the article’s central distinction consistently: use “reageer” for “react” and “antwoord” for “respond.” For example, change the title to “Reageer of antwoord”; in paragraph 1 use “gehoorsaam op God se stem antwoord” for “respond in obedience to the voice of God” and “vleeslik reageer” for “react in the flesh”; use “antwoord” for the other instances of “respond,” including the closing sentence.",
+      "translation_quote": "Title: “Reageer of antwoord.” Paragraph 1: “gehoorsaam op God se stem te reageer, eerder as om vleeslik te reageer.” Paragraph 2: “wanneer hy op sy God reageer.” Paragraph 9: “wanneer ons op Hom reageer.”"
+    }
+  ],
   "id": "f75942ed5fbe535da8bdfec1837d26f8",
   "issue_id": "58e5607a-c1e0-472f-9c84-1527f23cc887",
   "language": "afr",
@@ -120,11 +147,13 @@
     }
   },
   "protected": false,
+  "quality_score": 91,
   "rejection_reason": "Audit the full candidate against the authoritative English and substantiate each finding",
   "review_attempts": 1,
   "review_model": "gpt-6-luna",
+  "review_model_actual": "gpt-6-luna",
   "source_snapshot": "state/sources/7903de85b035dddaa5c4e525d071cda19ff80b8c3ef34dddc5664d14d88561bb.json",
-  "stage": "review1",
+  "stage": "correct",
   "stage_budget": {
     "initial_stage": "translate",
     "max_candidate_bytes": 120000,
@@ -138,7 +167,7 @@
     "total_reserved_usd": 0.086989,
     "version": 1
   },
-  "status": "in_batch",
+  "status": "queued",
   "translation_attempts": 1,
   "translation_key": "b49918e163cfc8e598404acd59ab00ae228678e99b2eb24c2d57351985cd1f11",
   "translation_model_actual": "gpt-6-luna"

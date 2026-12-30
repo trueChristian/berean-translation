@@ -1,0 +1,38 @@
+{
+  "provenance": {
+    "model": "gpt-6-luna",
+    "request_id": "63ab664a-65c4-4832-b3ed-13b88765a2a0",
+    "response_id": "chatcmpl-F0toLkUi32AXmjsQhSkFzyQ5oIomX",
+    "usage": {
+      "completion_tokens": 608,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 512,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 2270,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 1167,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 2878
+    }
+  },
+  "received_at": "2026-12-30T19:43:06+00:00",
+  "result": {
+    "findings": [
+      {
+        "location": "Lyrics, stanza 3, line 3",
+        "severity": "minor",
+        "source_quote": "And bequeathing us His glory,",
+        "suggested_fix": "En deur sy heerlikheid aan ons na te laat,",
+        "translation_quote": "En omdat Hy sy heerlikheid aan ons bemaak het,"
+      }
+    ],
+    "findings_complete": true,
+    "passed": true,
+    "score": 98
+  }
+}

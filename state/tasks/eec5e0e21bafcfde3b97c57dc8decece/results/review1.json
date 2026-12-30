@@ -1,0 +1,45 @@
+{
+  "provenance": {
+    "model": "gpt-6-luna",
+    "request_id": "38b7e575-deb0-410b-8295-1e81bae8413a",
+    "response_id": "chatcmpl-F0toY0Kyi7yJv1771TagxZsvlzryr",
+    "usage": {
+      "completion_tokens": 744,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 479,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 10894,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 9791,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 11638
+    }
+  },
+  "received_at": "2026-12-30T19:43:08+00:00",
+  "result": {
+    "findings": [
+      {
+        "location": "Article, section « Creuser en profondeur », définition de « disciple »",
+        "severity": "major",
+        "source_quote": "The word disciple literally means a “disciplined follower.”",
+        "suggested_fix": "Replace « un disciple qui se discipline » with « un disciple discipliné » or « un adepte discipliné » to preserve the sense of a disciplined follower.",
+        "translation_quote": "Le mot disciple signifie littéralement « un disciple qui se discipline »."
+      },
+      {
+        "location": "Article, section « Taille du jardin : l’Église grandira », paragraphe sur les pères",
+        "severity": "major",
+        "source_quote": "If a man cannot disciple his own children, God’s Word makes it clear that he is not worthy to disciple His children.",
+        "suggested_fix": "Replace the final clause with « la Parole de Dieu dit clairement qu’il n’est pas digne de faire des disciples parmi les enfants de Dieu » so the reference is to God’s children, not his own.",
+        "translation_quote": "Si un homme ne peut pas faire de ses propres enfants des disciples, la Parole de Dieu dit clairement qu’il n’est pas digne de faire de ses enfants des disciples."
+      }
+    ],
+    "findings_complete": true,
+    "passed": false,
+    "score": 91
+  }
+}

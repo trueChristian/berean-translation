@@ -1,0 +1,21 @@
+{
+  "findings": [
+    {
+      "location": "Paragraph beginning “לפעמים אנו שומעים אנשים אומרים”",
+      "severity": "major",
+      "source_quote": "“if you look closely at the text in Mark 16”",
+      "suggested_fix": "Replace ״במרקוס 16״ with ״במרקוס 8״. The surrounding discussion refers to Mark 8:34, and the promise is also stated at Mark 8:35.",
+      "translation_quote": "״אם תעיין היטב בכתוב במרקוס 16״"
+    },
+    {
+      "location": "Paragraph beginning “מוות בצליבה היה מוות איטי ומייסר”",
+      "severity": "minor",
+      "source_quote": "“The mortification of our carnal nature is not an instant event”",
+      "suggested_fix": "Replace ״המיתת טבענו הגשמי״ with the grammatical ״המתת טבענו הגשמי״.",
+      "translation_quote": "״המיתת טבענו הגשמי אינה מתרחשת ברגע אחד״"
+    }
+  ],
+  "outcome": "quality_rejection",
+  "reason": null,
+  "stage": "review1"
+}

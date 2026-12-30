@@ -1,0 +1,21 @@
+{
+  "findings": [
+    {
+      "location": "Poem, “No beautiful carpet, but dirt door to door.”",
+      "severity": "minor",
+      "source_quote": "“No beautiful carpet, but dirt door to door.”",
+      "suggested_fix": "아름다운 카펫 대신 집 안 곳곳이 흙바닥이네.",
+      "translation_quote": "“아름다운 카펫 대신 문마다 온통 흙바닥이네.”"
+    },
+    {
+      "location": "Poem, “No dirty windows that tilt in for ease,”",
+      "severity": "minor",
+      "source_quote": "“No dirty windows that tilt in for ease,”",
+      "suggested_fix": "쉽게 기울여 열어 청소할 수 있는 창문도 없고,",
+      "translation_quote": "“쉽게 안으로 기울여 여는 더러운 창문도 없고,”"
+    }
+  ],
+  "outcome": "quality_pass",
+  "reason": null,
+  "stage": "review1"
+}

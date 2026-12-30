@@ -1,0 +1,52 @@
+{
+  "provenance": {
+    "model": "gpt-6-luna",
+    "request_id": "b5df0cff-7233-418f-89c4-c9b1f3ed399b",
+    "response_id": "chatcmpl-F0toNsdaJ8mPDzNJUKUU2keGfpMG1",
+    "usage": {
+      "completion_tokens": 826,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 504,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 2088,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 985,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 2914
+    }
+  },
+  "received_at": "2026-12-30T19:43:00+00:00",
+  "result": {
+    "findings": [
+      {
+        "location": "Poem, line 4",
+        "severity": "minor",
+        "source_quote": "They put upon God a scarlet robe of mockery.",
+        "suggested_fix": "Replace “লালচে বেগুনি রঙের পোশাক” with “উজ্জ্বল লাল পোশাক” to preserve “scarlet.”",
+        "translation_quote": "উপহাসের জন্য তারা ঈশ্বরের গায়ে লালচে বেগুনি রঙের পোশাক পরিয়ে দিল।"
+      },
+      {
+        "location": "Poem, line 6",
+        "severity": "minor",
+        "source_quote": "And placed a reed for a scepter, in God's right hand.",
+        "suggested_fix": "Replace “রাজদণ্ডের বদলে একটি নলখাগড়া দিল” with “রাজদণ্ড হিসেবে একটি নলখাগড়া দিল” to convey that the reed was used as a scepter.",
+        "translation_quote": "আর ঈশ্বরের ডান হাতে রাজদণ্ডের বদলে একটি নলখাগড়া দিল।"
+      },
+      {
+        "location": "Poem, final line",
+        "severity": "minor",
+        "source_quote": "Then God cried out with a loud voice, “It Is Finished”.",
+        "suggested_fix": "Replace “সব শেষ” with “সমাপ্ত হয়েছে” to convey completion rather than the potentially broader sense that everything is over.",
+        "translation_quote": "তখন ঈশ্বর উচ্চস্বরে চিৎকার করে বললেন, “সব শেষ।”"
+      }
+    ],
+    "findings_complete": true,
+    "passed": true,
+    "score": 96
+  }
+}

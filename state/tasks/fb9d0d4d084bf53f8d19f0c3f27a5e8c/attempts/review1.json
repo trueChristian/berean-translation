@@ -1,0 +1,32 @@
+{
+  "received_at": "2026-12-30T19:43:17+00:00",
+  "response": {
+    "content": "{\"findings\":[{\"location\":\"Surat dari North Carolina, paragraf kedua\",\"severity\":\"minor\",\"source_quote\":\"What has happened to what use to be holiness churches?\",\"suggested_fix\":\"Apa yang terjadi dengan gereja-gereja aliran Holiness yang dahulu?\",\"translation_quote\":\"Apa yang terjadi dengan gereja-gereja yang dahulu biasa menjunjung kekudusan?\"}],\"findings_complete\":true,\"passed\":true,\"score\":98}",
+    "content_bytes": 397,
+    "content_evidence_truncated": false,
+    "content_sha256": "e6d8aceb99a52526bed543a3b122ffbbd28a2984de6cce05ca1f8397fcce4b48",
+    "finish_reason": "stop",
+    "model": "gpt-6-luna",
+    "outcome": "structured_response",
+    "provider_failure": null,
+    "usage": {
+      "completion_tokens": 499,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 392,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 4293,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 3190,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 4792
+    }
+  },
+  "review_attempts": 1,
+  "stage": "review1",
+  "translation_attempts": 1
+}

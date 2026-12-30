@@ -1,0 +1,38 @@
+{
+  "provenance": {
+    "model": "gpt-6-luna",
+    "request_id": "3ca6b2ce-1d5a-4ee8-bc8c-65ec933568cc",
+    "response_id": "chatcmpl-F0toVX7kVARSKtb1BR4rYXfLst2r0",
+    "usage": {
+      "completion_tokens": 1041,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 945,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 6466,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 5363,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 7507
+    }
+  },
+  "received_at": "2026-12-30T19:43:12+00:00",
+  "result": {
+    "findings": [
+      {
+        "location": "HTML, paragraph beginning “Gli occhi del mio cuore...”",
+        "severity": "minor",
+        "source_quote": "The eyes of my understanding were enlightened",
+        "suggested_fix": "Gli occhi della mia comprensione furono illuminati",
+        "translation_quote": "Gli occhi del mio cuore furono illuminati"
+      }
+    ],
+    "findings_complete": true,
+    "passed": true,
+    "score": 98
+  }
+}

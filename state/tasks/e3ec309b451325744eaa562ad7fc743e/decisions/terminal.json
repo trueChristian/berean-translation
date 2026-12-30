@@ -1,0 +1,14 @@
+{
+  "findings": [
+    {
+      "location": "HTML, paragraph beginning “A tentação deve ser enfrentada”",
+      "severity": "minor",
+      "source_quote": "“When Adão and Eva believed the devil, they literally ate themselves out of house and home.”",
+      "suggested_fix": "“Quando Adão e Eva acreditaram no diabo, literalmente comeram até perder a casa e tudo o que tinham.”",
+      "translation_quote": "“Quando Adão e Eva acreditaram no diabo, literalmente comeram a si mesmos para fora de casa e do lar.”"
+    }
+  ],
+  "outcome": "complete",
+  "reason": null,
+  "stage": "terminal"
+}

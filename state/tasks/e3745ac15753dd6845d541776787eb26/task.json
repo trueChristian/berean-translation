@@ -5,7 +5,6 @@
   "autonomous_recovery": false,
   "base_html_sha256": null,
   "base_metadata_sha256": null,
-  "batch": "6a91a218fbbb465a9e7feba7a17e3ea5",
   "campaign": "auto-7b6003d0ed86329482c50ebb2647951fb6a770eaa0f8e522466c5afc2e0a1b2e",
   "created_at": "2026-12-04T12:24:35+00:00",
   "events": [
@@ -28,10 +27,45 @@
         },
         "total_tokens": 13887
       }
+    },
+    {
+      "model": "gpt-6-luna",
+      "stage": "review1",
+      "usage": {
+        "completion_tokens": 947,
+        "completion_tokens_details": {
+          "accepted_prediction_tokens": 0,
+          "audio_tokens": 0,
+          "reasoning_tokens": 733,
+          "rejected_prediction_tokens": 0
+        },
+        "prompt_tokens": 14203,
+        "prompt_tokens_details": {
+          "audio_tokens": 0,
+          "cache_write_tokens": 13100,
+          "cached_tokens": 1100
+        },
+        "total_tokens": 15150
+      }
     }
   ],
   "failure_kind": "structured_response",
-  "findings": [],
+  "findings": [
+    {
+      "location": "Slippery Rock Retreat, paragraph beginning « Au milieu de tout cela »",
+      "severity": "major",
+      "source_quote": "Denny preached on true revival–and I knew I didn’t have it.",
+      "suggested_fix": "Denny prêchait sur le véritable réveil, et je savais que je ne l’avais pas connu.",
+      "translation_quote": "Denny prêchait sur le véritable réveil, et je savais que je ne le connaissais pas."
+    },
+    {
+      "location": "Engagement dans l’église locale, paragraph beginning « Pendant des mois »",
+      "severity": "minor",
+      "source_quote": "On Christmas Eve, we had seventy people show up at our home!",
+      "suggested_fix": "La veille de Noël, soixante-dix personnes sont venues chez nous !",
+      "translation_quote": "Le soir de Noël, soixante-dix personnes sont venues chez nous !"
+    }
+  ],
   "id": "e3745ac15753dd6845d541776787eb26",
   "issue_id": "5a267233-b126-4092-a82b-2cd2ed4884af",
   "language": "fra",
@@ -120,11 +154,13 @@
     }
   },
   "protected": false,
+  "quality_score": 93,
   "rejection_reason": "Audit the full candidate against the authoritative English and substantiate each finding",
   "review_attempts": 1,
   "review_model": "gpt-6-luna",
+  "review_model_actual": "gpt-6-luna",
   "source_snapshot": "state/sources/05a332e1d646657b6a89de718d7c4dc4a94ae19684f67813a1b0612229abb92e.json",
-  "stage": "review1",
+  "stage": "correct",
   "stage_budget": {
     "initial_stage": "translate",
     "max_candidate_bytes": 120000,
@@ -138,7 +174,7 @@
     "total_reserved_usd": 0.130179,
     "version": 1
   },
-  "status": "in_batch",
+  "status": "queued",
   "translation_attempts": 1,
   "translation_key": "ad3950c8fb523e905505b248df154799fec7f04b76ec95bde6f5b9ccc9e6c5cb",
   "translation_model_actual": "gpt-6-luna"

@@ -1,0 +1,38 @@
+{
+  "provenance": {
+    "model": "gpt-6-luna",
+    "request_id": "1811efec-6991-4264-85e9-3777c94519b2",
+    "response_id": "chatcmpl-F0toZh3UgAcU8zNtmN1A9Erzv3ptY",
+    "usage": {
+      "completion_tokens": 640,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 500,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 10944,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 9841,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 11584
+    }
+  },
+  "received_at": "2026-12-30T19:43:18+00:00",
+  "result": {
+    "findings": [
+      {
+        "location": "दूसरी सूची, मद 3; “वैकल्पिक चिकित्सा” वाला अनुच्छेद; निष्कर्ष के बाद वाला अनुच्छेद",
+        "severity": "minor",
+        "source_quote": "“witchcraft or divination”; “at worst divination”; “dabbling in divination”",
+        "suggested_fix": "तीनों स्थानों पर “भाविष्यकथन” को सही वर्तनी “भविष्यकथन” से बदलें।",
+        "translation_quote": "“भाविष्यकथन”"
+      }
+    ],
+    "findings_complete": true,
+    "passed": true,
+    "score": 99
+  }
+}

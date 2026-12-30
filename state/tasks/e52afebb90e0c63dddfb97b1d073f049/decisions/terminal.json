@@ -1,0 +1,21 @@
+{
+  "findings": [
+    {
+      "location": "HTML, paragraph beginning “Primero, el agua”",
+      "severity": "minor",
+      "source_quote": "“pour on some honest, humble soul-searching”",
+      "suggested_fix": "Replace “derramando una búsqueda sincera y humilde del alma” with “haciendo un examen de conciencia sincero y humilde” to convey the idiom naturally.",
+      "translation_quote": "“derramando una búsqueda sincera y humilde del alma”"
+    },
+    {
+      "location": "HTML, paragraph beginning “La gente se alegró”",
+      "severity": "minor",
+      "source_quote": "“The people rejoiced and patted one another’s backs.”",
+      "suggested_fix": "Use “La gente se alegró y se dio palmadas en la espalda” for a more natural Spanish expression.",
+      "translation_quote": "“La gente se alegró y se palmeó la espalda mutuamente.”"
+    }
+  ],
+  "outcome": "complete",
+  "reason": null,
+  "stage": "terminal"
+}

@@ -1,0 +1,38 @@
+{
+  "provenance": {
+    "model": "gpt-6-luna",
+    "request_id": "2942de84-2fe5-44eb-a294-565bead90072",
+    "response_id": "chatcmpl-F0toYe64ILvUvVPbQ6B9zMWr7YaSu",
+    "usage": {
+      "completion_tokens": 649,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 512,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 10330,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 9227,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 10979
+    }
+  },
+  "received_at": "2026-12-30T19:42:58+00:00",
+  "result": {
+    "findings": [
+      {
+        "location": "HTML, paragraph beginning “A tentação deve ser enfrentada”",
+        "severity": "minor",
+        "source_quote": "“When Adão and Eva believed the devil, they literally ate themselves out of house and home.”",
+        "suggested_fix": "“Quando Adão e Eva acreditaram no diabo, literalmente comeram até perder a casa e tudo o que tinham.”",
+        "translation_quote": "“Quando Adão e Eva acreditaram no diabo, literalmente comeram a si mesmos para fora de casa e do lar.”"
+      }
+    ],
+    "findings_complete": true,
+    "passed": true,
+    "score": 98
+  }
+}

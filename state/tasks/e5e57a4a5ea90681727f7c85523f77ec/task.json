@@ -5,7 +5,6 @@
   "autonomous_recovery": false,
   "base_html_sha256": null,
   "base_metadata_sha256": null,
-  "batch": "6a91a218fbbb465a9e7feba7a17e3ea5",
   "campaign": "auto-7b6003d0ed86329482c50ebb2647951fb6a770eaa0f8e522466c5afc2e0a1b2e",
   "created_at": "2026-12-04T12:24:35+00:00",
   "events": [
@@ -28,10 +27,53 @@
         },
         "total_tokens": 1734
       }
+    },
+    {
+      "model": "gpt-6-luna",
+      "stage": "review1",
+      "usage": {
+        "completion_tokens": 826,
+        "completion_tokens_details": {
+          "accepted_prediction_tokens": 0,
+          "audio_tokens": 0,
+          "reasoning_tokens": 504,
+          "rejected_prediction_tokens": 0
+        },
+        "prompt_tokens": 2088,
+        "prompt_tokens_details": {
+          "audio_tokens": 0,
+          "cache_write_tokens": 985,
+          "cached_tokens": 1100
+        },
+        "total_tokens": 2914
+      }
     }
   ],
   "failure_kind": "structured_response",
-  "findings": [],
+  "findings": [
+    {
+      "location": "Poem, line 4",
+      "severity": "minor",
+      "source_quote": "They put upon God a scarlet robe of mockery.",
+      "suggested_fix": "Replace “লালচে বেগুনি রঙের পোশাক” with “উজ্জ্বল লাল পোশাক” to preserve “scarlet.”",
+      "translation_quote": "উপহাসের জন্য তারা ঈশ্বরের গায়ে লালচে বেগুনি রঙের পোশাক পরিয়ে দিল।"
+    },
+    {
+      "location": "Poem, line 6",
+      "severity": "minor",
+      "source_quote": "And placed a reed for a scepter, in God's right hand.",
+      "suggested_fix": "Replace “রাজদণ্ডের বদলে একটি নলখাগড়া দিল” with “রাজদণ্ড হিসেবে একটি নলখাগড়া দিল” to convey that the reed was used as a scepter.",
+      "translation_quote": "আর ঈশ্বরের ডান হাতে রাজদণ্ডের বদলে একটি নলখাগড়া দিল।"
+    },
+    {
+      "location": "Poem, final line",
+      "severity": "minor",
+      "source_quote": "Then God cried out with a loud voice, “It Is Finished”.",
+      "suggested_fix": "Replace “সব শেষ” with “সমাপ্ত হয়েছে” to convey completion rather than the potentially broader sense that everything is over.",
+      "translation_quote": "তখন ঈশ্বর উচ্চস্বরে চিৎকার করে বললেন, “সব শেষ।”"
+    }
+  ],
+  "finished_at": "2026-12-30T19:43:00+00:00",
   "id": "e5e57a4a5ea90681727f7c85523f77ec",
   "issue_id": "5a267233-b126-4092-a82b-2cd2ed4884af",
   "language": "ben",
@@ -120,9 +162,11 @@
     }
   },
   "protected": false,
+  "quality_score": 96,
   "rejection_reason": "Audit the full candidate against the authoritative English and substantiate each finding",
   "review_attempts": 1,
   "review_model": "gpt-6-luna",
+  "review_model_actual": "gpt-6-luna",
   "source_snapshot": "state/sources/47f4e6f9e0a6762940e01c884adf193921d09fbfd50d3e3800c91f03888bae47.json",
   "stage": "review1",
   "stage_budget": {
@@ -138,7 +182,7 @@
     "total_reserved_usd": 0.08596,
     "version": 1
   },
-  "status": "in_batch",
+  "status": "complete",
   "translation_attempts": 1,
   "translation_key": "a62fa8e01b0980a89877ff1409f540737ba89ecd5ad2b60164c6ec41328d3eae",
   "translation_model_actual": "gpt-6-luna"

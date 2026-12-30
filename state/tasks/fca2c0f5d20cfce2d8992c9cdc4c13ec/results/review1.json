@@ -1,0 +1,52 @@
+{
+  "provenance": {
+    "model": "gpt-6-luna",
+    "request_id": "427088de-c94d-476f-81df-549364c59f2b",
+    "response_id": "chatcmpl-F0toeZzkv8WxEpEI4LkDtWx0k9XbU",
+    "usage": {
+      "completion_tokens": 1150,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 676,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 10425,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 9322,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 11575
+    }
+  },
+  "received_at": "2026-12-30T19:43:19+00:00",
+  "result": {
+    "findings": [
+      {
+        "location": "Första stycket efter frågan om att spara åt sig själv (beskrivningen av Muellers hållning)",
+        "severity": "major",
+        "source_quote": "“The aged saint with all his faculties unimpaired”",
+        "suggested_fix": "Ändra till ”Den åldrige helige, med alla sina själsförmögenheter i behåll” (eller motsvarande).",
+        "translation_quote": "”Den åldrige helige, med alla sina förmögenheter oskadda”"
+      },
+      {
+        "location": "Sidofältet ”Hemligheten bakom George Muellers andliga liv”, de tre punktlistorna",
+        "severity": "major",
+        "source_quote": "“Died to George Mueller: to his tastes, to his opinions, to his preferences and to his will”; “Died to the world—its approval or censure”; “Died to the approval or blame, even of my brethren and friends”",
+        "suggested_fix": "Återge uttrycket ”died to” som att dö bort från sitt eget jag och från världens eller andras bifall och klander. Exempel: ”Död från sitt eget jag: från sina önskningar, åsikter, preferenser och sin vilja”; ”Död från världen – dess bifall eller klander”; ”Död från bifall eller klander, även från mina bröder och vänner.”",
+        "translation_quote": "”Död från George Mueller: från hans smak, åsikter, preferenser och vilja”; ”Död från världen — dess bifall eller klander”; ”Död från bifall eller klander, även från mina bröder och vänner”"
+      },
+      {
+        "location": "Redaktörens stycke med uppgifter om resorna",
+        "severity": "minor",
+        "source_quote": "“He traveled two hundred thousand miles in forty-two countries.”",
+        "suggested_fix": "Översätt enheten, till exempel: ”Han reste två hundra tusen engelska mil i fyrtiotvå länder.”",
+        "translation_quote": "”Han reste två hundra tusen miles i fyrtiotvå länder.”"
+      }
+    ],
+    "findings_complete": true,
+    "passed": false,
+    "score": 91
+  }
+}

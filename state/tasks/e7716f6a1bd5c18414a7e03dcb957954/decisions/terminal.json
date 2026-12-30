@@ -1,0 +1,14 @@
+{
+  "findings": [
+    {
+      "location": "Article paragraph beginning “Och så fortsatte livet i Sömnådalen.”",
+      "severity": "minor",
+      "source_quote": "“The church was patched over”",
+      "suggested_fix": "Ändra “Kyrkan lagades” till “Kyrkan lappades över” för att bevara innebörden av att skadorna täcktes över snarare än att kyrkan reparerades ordentligt.",
+      "translation_quote": "“Kyrkan lagades”"
+    }
+  ],
+  "outcome": "complete",
+  "reason": null,
+  "stage": "terminal"
+}

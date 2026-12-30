@@ -1,0 +1,21 @@
+{
+  "findings": [
+    {
+      "location": "Article, section « Creuser en profondeur », définition de « disciple »",
+      "severity": "major",
+      "source_quote": "The word disciple literally means a “disciplined follower.”",
+      "suggested_fix": "Replace « un disciple qui se discipline » with « un disciple discipliné » or « un adepte discipliné » to preserve the sense of a disciplined follower.",
+      "translation_quote": "Le mot disciple signifie littéralement « un disciple qui se discipline »."
+    },
+    {
+      "location": "Article, section « Taille du jardin : l’Église grandira », paragraphe sur les pères",
+      "severity": "major",
+      "source_quote": "If a man cannot disciple his own children, God’s Word makes it clear that he is not worthy to disciple His children.",
+      "suggested_fix": "Replace the final clause with « la Parole de Dieu dit clairement qu’il n’est pas digne de faire des disciples parmi les enfants de Dieu » so the reference is to God’s children, not his own.",
+      "translation_quote": "Si un homme ne peut pas faire de ses propres enfants des disciples, la Parole de Dieu dit clairement qu’il n’est pas digne de faire de ses enfants des disciples."
+    }
+  ],
+  "outcome": "quality_rejection",
+  "reason": null,
+  "stage": "review1"
+}

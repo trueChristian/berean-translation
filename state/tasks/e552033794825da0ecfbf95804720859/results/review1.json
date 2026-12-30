@@ -1,0 +1,38 @@
+{
+  "provenance": {
+    "model": "gpt-6-luna",
+    "request_id": "3122c1e2-e1d6-48c9-bf8d-778fadfa9be6",
+    "response_id": "chatcmpl-F0toG6vrDC0EAZcf3d2hqx1P2CUCJ",
+    "usage": {
+      "completion_tokens": 628,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 477,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 7074,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 7071,
+        "cached_tokens": 0
+      },
+      "total_tokens": 7702
+    }
+  },
+  "received_at": "2026-12-30T19:42:59+00:00",
+  "result": {
+    "findings": [
+      {
+        "location": "Paragrafo che inizia «Quando tutto finì»",
+        "severity": "major",
+        "source_quote": "I never thought that getting home safely was the objective; few Christian missionaries before us did.",
+        "suggested_fix": "«Non avevo mai pensato che tornare a casa sani e salvi fosse l’obiettivo; pochi missionari cristiani prima di noi lo avevano considerato tale.»",
+        "translation_quote": "Non avevo mai pensato che tornare a casa sani e salvi fosse l’obiettivo; pochi missionari cristiani prima di noi lo avevano fatto."
+      }
+    ],
+    "findings_complete": true,
+    "passed": false,
+    "score": 93
+  }
+}
