@@ -1,0 +1,32 @@
+{
+  "received_at": "2026-12-30T15:41:29+00:00",
+  "response": {
+    "content": "{\n  \"findings\": [\n    {\n      \"location\": \"source.html / translation.html — lyrics, first stanza, fourth line\",\n      \"severity\": \"major\",\n      \"source_quote\": \"For our use Thy folds prepare:\",\n      \"suggested_fix\": \"Replace the line with «Ετοίμασε τις μάντρες σου για εμάς:<br>». Here “folds” means sheepfolds, not sheep.\",\n      \"translation_quote\": \"Και ετοίμασε τα πρόβατά σου για εμάς:\"\n    },\n    {\n      \"location\": \"source.html / translation.html — lyrics, first stanza, third line\",\n      \"severity\": \"major\",\n      \"source_quote\": \"In Thy pleasant pastures feed us,\",\n      \"suggested_fix\": \"Replace the line with «Στα όμορφα βοσκοτόπια σου θρέψε μας,<br>», preserving whose pastures they are and the request to be fed.\",\n      \"translation_quote\": \"Στις ευχάριστες βοσκές μας βόσκησέ μας,\"\n    },\n    {\n      \"location\": \"source.html / translation.html — paragraph beginning “I wish we would sing”\",\n      \"severity\": \"major\",\n      \"source_quote\": \"It’s been a long time since we have.\",\n      \"suggested_fix\": \"Replace the italicized sentence with «Έχει περάσει πολύς καιρός από τότε που το τραγουδήσαμε.» The Greek currently suggests hours rather than a long interval between occasions.\",\n      \"translation_quote\": \"Πέρασε πολλή ώρα από τότε που το τραγουδήσαμε.\"\n    },\n    {\n      \"location\": \"translation.html — hymn title in the third prose paragraph, Ellie's request, h3, and first lyric line\",\n      \"severity\": \"minor\",\n      \"source_quote\": \"Saviour, Like a Shepherd Lead Us\",\n      \"suggested_fix\": \"At all four occurrences, replace the nominative address «Σωτήρας» with the vocative «Σωτήρα», preserving surrounding tags and quotation marks.\",\n      \"translation_quote\": \"Σωτήρας, σαν Ποιμένας, οδήγησέ μας / Σωτήρας, σαν Ποιμένας οδήγησέ μας,\"\n    },\n    {\n      \"location\": \"translation.html — paragraph beginning “Yes, I will ask him”\",\n      \"severity\": \"minor\",\n      \"source_quote\": \"She followed Grandpa out the door and as he walked across the porch\",\n      \"suggested_fix\": \"Replace the corresponding clause with «Ακολούθησε τον παππού έξω από την πόρτα και, καθώς εκείνος διέσχιζε τη βεράντα,».\",\n      \"translation_quote\": \"Ακολούθησε τον παππού μέχρι την πόρτα και καθώς αυτός περπατούσε στην πόρτα του σπιτιού\"\n    },\n    {\n      \"location\": \"translation.html — paragraph beginning “Ellie could scarcely wait”\",\n      \"severity\": \"minor\",\n      \"source_quote\": \"Ellie could scarcely wait for church the following Sunday.\",\n      \"suggested_fix\": \"Replace the sentence with «Η Έλι ανυπομονούσε να πάει στην εκκλησία την επόμενη Κυριακή.»\",\n      \"translation_quote\": \"Η Έλι μόλις περίμενε την επόμενη Κυριακή με ανυπομονησία.\"\n    },\n    {\n      \"location\": \"translation.html — image alt attribute\",\n      \"severity\": \"minor\",\n      \"source_quote\": \"Pink cosmos flowers against a softly blurred background\",\n      \"suggested_fix\": \"Replace only the alt value with «Ροζ λουλούδια κόσμος με φόντο απαλά θολωμένο».\",\n      \"translation_quote\": \"Ροζ άνθη κοσμούς πάνω σε απαλώς θολό φόντο\"\n    },\n    {\n      \"location\": \"translation.html — third prose paragraph and Sunday-morning singing paragraph\",\n      \"severity\": \"minor\",\n      \"source_quote\": \"the song leaders all sat / The first and second songs / as a Shepherd and a Friend\",\n      \"suggested_fix\": \"Correct the respective phrases to «οι υπεύθυνοι των τραγουδιών κάθονταν όλοι», «Το πρώτο και το δεύτερο τραγούδι ήταν άγνωστα σε εκείνη» and «ως ποιμένα και φίλου».\",\n      \"translation_quote\": \"οι υπεύθυνοι των τραγουδιών καθόταν όλοι / Τα πρώτα και δεύτερα τραγούδια / ως ποιμένα και φίλο\"\n    },\n    {\n      \"location\": \"translation.html — lyrics, first stanza, second line\",\n      \"severity\": \"minor\",\n      \"source_quote\": \"Much we need Thy tender care.\",\n      \"suggested_fix\": \"Replace the line with «Πολύ χρειαζόμαστε την τρυφερή σου φροντίδα.<br>».\",\n      \"translation_quote\": \"Πολύ χρειάζόμαστε τη τρυφερή σου φροντίδα.\"\n    },\n    {\n      \"location\": \"translation.html — lyrics, second stanza, first line\",\n      \"severity\": \"minor\",\n      \"source_quote\": \"We are Thine, do Thou befriend us,\",\n      \"suggested_fix\": \"Replace the line with «Είμαστε δικοί σου, στάσου φίλος μας,<br>», retaining the request for friendship rather than changing it into a form of address and a request for care.\",\n      \"translation_quote\": \"Είμαστε δικοί σου, φίλε μας, φρόντισε μας,\"\n    }\n  ],\n  \"findings_complete\": true,\n  \"passed\": false,\n  \"score\": 87\n}",
+    "content_bytes": 5408,
+    "content_evidence_truncated": false,
+    "content_sha256": "71c0ddcf97a83a1d97142da8947193abb83252acae70ad63d04b6e0a9ec6fe9f",
+    "finish_reason": "stop",
+    "model": "gpt-6.1-sol",
+    "outcome": "structured_response",
+    "provider_failure": null,
+    "usage": {
+      "completion_tokens": 1336,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 100,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 5594,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 5591,
+        "cached_tokens": 0
+      },
+      "total_tokens": 6930
+    }
+  },
+  "review_attempts": 1,
+  "stage": "review1",
+  "translation_attempts": 0
+}
