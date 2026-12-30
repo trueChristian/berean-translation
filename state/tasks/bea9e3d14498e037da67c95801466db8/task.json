@@ -5,7 +5,6 @@
   "autonomous_recovery": false,
   "base_html_sha256": null,
   "base_metadata_sha256": null,
-  "batch": "67cee8e9981d451fadcdf43e788a4cc8",
   "campaign": "auto-7b6003d0ed86329482c50ebb2647951fb6a770eaa0f8e522466c5afc2e0a1b2e",
   "created_at": "2026-12-04T12:24:35+00:00",
   "events": [
@@ -68,25 +67,31 @@
         },
         "total_tokens": 7744
       }
+    },
+    {
+      "model": "gpt-6-luna",
+      "stage": "review2",
+      "usage": {
+        "completion_tokens": 537,
+        "completion_tokens_details": {
+          "accepted_prediction_tokens": 0,
+          "audio_tokens": 0,
+          "reasoning_tokens": 505,
+          "rejected_prediction_tokens": 0
+        },
+        "prompt_tokens": 5264,
+        "prompt_tokens_details": {
+          "audio_tokens": 0,
+          "cache_write_tokens": 4161,
+          "cached_tokens": 1100
+        },
+        "total_tokens": 5801
+      }
     }
   ],
   "failure_kind": "structured_response",
-  "findings": [
-    {
-      "location": "Opening paragraph",
-      "severity": "major",
-      "source_quote": "“how many sermons I get while conducting family devotions”",
-      "suggested_fix": "Replace “οικογενειακές devotions” with “οικογενειακές ώρες λατρείας” (or another natural Greek equivalent).",
-      "translation_quote": "“πόσα κηρύγματα λαμβάνω όταν κάνω οικογενειακές devotions”"
-    },
-    {
-      "location": "Final paragraph",
-      "severity": "major",
-      "source_quote": "“the Apostle Paul when he was lost at sea for fourteen days”",
-      "suggested_fix": "Replace “όταν ναυαγός στη θάλασσα επί δεκατέσσερις ημέρες” with “όταν βρέθηκε χαμένος στη θάλασσα επί δεκατέσσερις ημέρες” to avoid stating that he was shipwrecked during that period.",
-      "translation_quote": "“του αποστόλου Παύλου, όταν ναυαγός στη θάλασσα επί δεκατέσσερις ημέρες”"
-    }
-  ],
+  "findings": [],
+  "finished_at": "2026-12-30T19:29:49+00:00",
   "id": "bea9e3d14498e037da67c95801466db8",
   "issue_id": "5a267233-b126-4092-a82b-2cd2ed4884af",
   "language": "ell",
@@ -175,7 +180,7 @@
     }
   },
   "protected": false,
-  "quality_score": 91,
+  "quality_score": 100,
   "rejection_reason": "Audit the full candidate against the authoritative English and substantiate each finding",
   "review_attempts": 2,
   "review_model": "gpt-6-luna",
@@ -195,7 +200,7 @@
     "total_reserved_usd": 0.0876,
     "version": 1
   },
-  "status": "in_batch",
+  "status": "complete",
   "translation_attempts": 2,
   "translation_key": "17ba4870ac2a57e568a5bc975c94b192e94121cf764f594a8122dd2862f5ae30",
   "translation_model_actual": "gpt-6-luna"

@@ -1,0 +1,32 @@
+{
+  "received_at": "2026-12-30T19:29:47+00:00",
+  "response": {
+    "content": "{\"findings\":[{\"location\":\"Article, Proverbs 31:15 reflection\",\"severity\":\"major\",\"source_quote\":\"“I dont rise up while it is still night, but I want to.”\",\"suggested_fix\":\"Replace “میں ابھی رات ہوتے ہی نہیں اُٹھتی” with “میں ابھی رات باقی ہوتے ہوئے نہیں اُٹھتی” to preserve that she does not rise while it is still night.\",\"translation_quote\":\"“میں ابھی رات ہوتے ہی نہیں اُٹھتی، مگر چاہتی ہوں کہ اُٹھوں۔”\"}],\"findings_complete\":true,\"passed\":false,\"score\":94}",
+    "content_bytes": 580,
+    "content_evidence_truncated": false,
+    "content_sha256": "b85190cf08b75593bf9980248c5d071bd7abbbf0cf80112f1e8bdfa9c7b5c927",
+    "finish_reason": "stop",
+    "model": "gpt-6-luna",
+    "outcome": "structured_response",
+    "provider_failure": null,
+    "usage": {
+      "completion_tokens": 817,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 676,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 15488,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 14385,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 16305
+    }
+  },
+  "review_attempts": 2,
+  "stage": "review2",
+  "translation_attempts": 2
+}

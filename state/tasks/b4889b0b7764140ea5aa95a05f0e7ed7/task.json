@@ -5,7 +5,6 @@
   "autonomous_recovery": false,
   "base_html_sha256": null,
   "base_metadata_sha256": null,
-  "batch": "67cee8e9981d451fadcdf43e788a4cc8",
   "campaign": "auto-7b6003d0ed86329482c50ebb2647951fb6a770eaa0f8e522466c5afc2e0a1b2e",
   "created_at": "2026-12-04T12:24:36+00:00",
   "events": [
@@ -68,18 +67,40 @@
         },
         "total_tokens": 17030
       }
+    },
+    {
+      "model": "gpt-6-luna",
+      "stage": "review2",
+      "usage": {
+        "completion_tokens": 992,
+        "completion_tokens_details": {
+          "accepted_prediction_tokens": 0,
+          "audio_tokens": 0,
+          "reasoning_tokens": 808,
+          "rejected_prediction_tokens": 0
+        },
+        "prompt_tokens": 11214,
+        "prompt_tokens_details": {
+          "audio_tokens": 0,
+          "cache_write_tokens": 10111,
+          "cached_tokens": 1100
+        },
+        "total_tokens": 12206
+      }
     }
   ],
-  "failure_kind": "structured_response",
+  "failure": "Final review failed; a recovery continuation must pass admission",
+  "failure_kind": "quality_rejection",
   "findings": [
     {
-      "location": "Paragraph beginning “There was a glow of holy enthusiasm...”",
+      "location": "শেষ সাইডবার, “জর্জ মুলারের আধ্যাত্মিক জীবনের রহস্য”, প্রথম তালিকাভুক্ত বক্তব্য",
       "severity": "major",
-      "source_quote": "“Hundreds of thousands of men and women, of almost every nation had come to hear him”",
-      "suggested_fix": "“প্রায় প্রতিটি জাতির কয়েক লক্ষ নারী-পুরুষ তাঁকে শুনতে এসেছিলেন”",
-      "translation_quote": "“প্রায় প্রতিটি জাতির লক্ষ লক্ষ নারী-পুরুষ তাঁকে শুনতে এসেছিলেন”"
+      "source_quote": "“Died to George Mueller: to his tastes, to his opinions, to his preferences and to his will:”",
+      "suggested_fix": "“জর্জ মুলারের নিজের সত্তার প্রতি—তাঁর রুচি, মতামত, পছন্দ ও ইচ্ছার প্রতি—মৃত্যুবরণ করেছিলেন:”",
+      "translation_quote": "“জর্জ মুলারের প্রতি—তাঁর রুচি, মতামত, পছন্দ এবং ইচ্ছার প্রতি—মৃত্যুবরণ করেছিলেন:”"
     }
   ],
+  "finished_at": "2026-12-30T19:29:47+00:00",
   "id": "b4889b0b7764140ea5aa95a05f0e7ed7",
   "issue_id": "5f14401b-358f-4995-8dfe-a5c590c7cf33",
   "language": "ben",
@@ -188,7 +209,7 @@
     "total_reserved_usd": 0.090885,
     "version": 1
   },
-  "status": "in_batch",
+  "status": "not_ready",
   "translation_attempts": 2,
   "translation_key": "c257eceb5cdcf9fedbd752f178442a584c847f2a0f5c9aa5adaf55a106f8592b",
   "translation_model_actual": "gpt-6-luna"

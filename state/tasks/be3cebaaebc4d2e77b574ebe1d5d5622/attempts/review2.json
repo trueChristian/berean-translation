@@ -1,0 +1,32 @@
+{
+  "received_at": "2026-12-30T19:29:48+00:00",
+  "response": {
+    "content": "{\"findings\":[{\"location\":\"First stanza, line 3\",\"severity\":\"minor\",\"source_quote\":\"Joined by the unction from above,\",\"suggested_fix\":\"Соединённые помазанием свыше,\",\"translation_quote\":\"Свыше помазанием соединены,\"},{\"location\":\"Fourth stanza, line 3\",\"severity\":\"minor\",\"source_quote\":\"They joyfully conspired to raise\",\"suggested_fix\":\"Они радостно объединились, чтобы вознести\",\"translation_quote\":\"Они радостно сговорились вознести\"},{\"location\":\"Part 2, stanza 7, line 3\",\"severity\":\"minor\",\"source_quote\":\"Strongly reflect the light divine,\",\"suggested_fix\":\"Ярко отражают божественный свет\",\"translation_quote\":\"Пусть ярко отражают божественный свет\"},{\"location\":\"Part 2, stanza 11, line 1\",\"severity\":\"minor\",\"source_quote\":\"From every sinful wrinkle free,\",\"suggested_fix\":\"Свободную от всякого порока,\",\"translation_quote\":\"Свободную от всякой порочной складки,\"},{\"location\":\"Part 2, stanza 16, line 3\",\"severity\":\"minor\",\"source_quote\":\"If now thy Spirit moves my breast,\",\"suggested_fix\":\"Если ныне Дух Твой волнует моё сердце,\",\"translation_quote\":\"Если ныне Дух Твой волнует мою грудь,\"}],\"findings_complete\":true,\"passed\":true,\"score\":96}",
+    "content_bytes": 1450,
+    "content_evidence_truncated": false,
+    "content_sha256": "4ef15e9b84fc062d268c2f637b1adc2df7b585784c9795f0eb8ced45958f83ce",
+    "finish_reason": "stop",
+    "model": "gpt-6-luna",
+    "outcome": "structured_response",
+    "provider_failure": null,
+    "usage": {
+      "completion_tokens": 1162,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 833,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 5184,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 4081,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 6346
+    }
+  },
+  "review_attempts": 2,
+  "stage": "review2",
+  "translation_attempts": 2
+}

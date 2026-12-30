@@ -1,0 +1,21 @@
+{
+  "findings": [
+    {
+      "location": "v. 30, quoted verse and following explanation",
+      "severity": "minor",
+      "source_quote": "Favor is deceitful",
+      "suggested_fix": "Use «Il fascino è ingannevole» in the verse and in the following explanation, to convey the sense of outward attractiveness described in the source.",
+      "translation_quote": "La grazia è ingannevole"
+    },
+    {
+      "location": "v. 15, first explanatory paragraph",
+      "severity": "minor",
+      "source_quote": "our family has never gone without food, and they are well taken care of",
+      "suggested_fix": "Change «e si è sempre presa cura di loro» to «e tutti sono sempre stati ben accuditi».",
+      "translation_quote": "la nostra famiglia non è mai rimasta senza cibo e si è sempre presa cura di loro"
+    }
+  ],
+  "outcome": "complete",
+  "reason": null,
+  "stage": "terminal"
+}

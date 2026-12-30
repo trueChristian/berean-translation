@@ -1,0 +1,38 @@
+{
+  "provenance": {
+    "model": "gpt-6-luna",
+    "request_id": "d6c1f13d-e33c-4723-8120-cb2de0c52777",
+    "response_id": "chatcmpl-F0tWt5bb4blEvJpx6P4zLcrwbrOoN",
+    "usage": {
+      "completion_tokens": 903,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 795,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 12234,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 11131,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 13137
+    }
+  },
+  "received_at": "2026-12-30T19:29:47+00:00",
+  "result": {
+    "findings": [
+      {
+        "location": "HTML, paragraph 3",
+        "severity": "minor",
+        "source_quote": "The bell was answered by an orphan",
+        "suggested_fix": "Στο κουδούνι απάντησε ένα ορφανό, που με οδήγησε...",
+        "translation_quote": "Το κουδούνι απάντησε ένα ορφανό"
+      }
+    ],
+    "findings_complete": true,
+    "passed": true,
+    "score": 99
+  }
+}

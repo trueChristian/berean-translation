@@ -1,0 +1,38 @@
+{
+  "provenance": {
+    "model": "gpt-6-luna",
+    "request_id": "040b65d4-a51b-4b3d-bc21-4d71bbef6c73",
+    "response_id": "chatcmpl-F0tWtuDn3tV0EvvyyLhYCQIFcqvTf",
+    "usage": {
+      "completion_tokens": 771,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 660,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 2846,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 2843,
+        "cached_tokens": 0
+      },
+      "total_tokens": 3617
+    }
+  },
+  "received_at": "2026-12-30T19:29:48+00:00",
+  "result": {
+    "findings": [
+      {
+        "location": "Poem, line beginning «وأهبك أسرتي»",
+        "severity": "major",
+        "source_quote": "“I give You my family, whatever the call,”",
+        "suggested_fix": "وأهبك أسرتي، أيًّا كانت دعوتك،",
+        "translation_quote": "«وأهبك أسرتي، مهما كان الثمن،»"
+      }
+    ],
+    "findings_complete": true,
+    "passed": false,
+    "score": 94
+  }
+}

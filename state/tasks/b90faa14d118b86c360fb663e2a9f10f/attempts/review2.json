@@ -1,0 +1,32 @@
+{
+  "received_at": "2026-12-30T19:29:48+00:00",
+  "response": {
+    "content": "{\"findings\":[{\"location\":\"Paragraph beginning ״אחרי ארבע שנים״\",\"severity\":\"major\",\"source_quote\":\"“serving as director”\",\"suggested_fix\":\"Replace ״שם שירתנו כמנהלים״ with ״שם שירתתי כמנהל״ to preserve the singular narrator and his role as director.\",\"translation_quote\":\"״שם שירתנו כמנהלים״\"}],\"findings_complete\":true,\"passed\":false,\"score\":94}",
+    "content_bytes": 413,
+    "content_evidence_truncated": false,
+    "content_sha256": "3e316d4a115a142b0b62a866b604b97a1208ac712f27c9a6533fcc8fc6061f02",
+    "finish_reason": "stop",
+    "model": "gpt-6-luna",
+    "outcome": "structured_response",
+    "provider_failure": null,
+    "usage": {
+      "completion_tokens": 620,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 512,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 7000,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 5897,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 7620
+    }
+  },
+  "review_attempts": 2,
+  "stage": "review2",
+  "translation_attempts": 2
+}

@@ -1,0 +1,21 @@
+{
+  "findings": [
+    {
+      "location": "Absatz 13",
+      "severity": "minor",
+      "source_quote": "Jesus Christ, our Ransom.",
+      "suggested_fix": "Jesus Christus, unser Lösegeld.",
+      "translation_quote": "Jesus Christus, unseren Erlöser."
+    },
+    {
+      "location": "Liste, Punkt 10",
+      "severity": "minor",
+      "source_quote": "who have the anguish of lost/apostate souls stamped deeply on their hearts",
+      "suggested_fix": "deren Herzen tief von der Not um verlorene/abgefallene Seelen geprägt sind",
+      "translation_quote": "deren Herzen tief die Not um verlorene/abgefallene Seelen eingeprägt ist"
+    }
+  ],
+  "outcome": "quality_pass",
+  "reason": null,
+  "stage": "review2"
+}

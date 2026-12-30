@@ -1,0 +1,66 @@
+{
+  "provenance": {
+    "model": "gpt-6-luna",
+    "request_id": "3ca03561-aedb-4000-9701-a8f81e8572ba",
+    "response_id": "chatcmpl-F0tWtxbl8cZIwCOFQ1QYTMoNN4zsq",
+    "usage": {
+      "completion_tokens": 1162,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 833,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 5184,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 4081,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 6346
+    }
+  },
+  "received_at": "2026-12-30T19:29:48+00:00",
+  "result": {
+    "findings": [
+      {
+        "location": "First stanza, line 3",
+        "severity": "minor",
+        "source_quote": "Joined by the unction from above,",
+        "suggested_fix": "Соединённые помазанием свыше,",
+        "translation_quote": "Свыше помазанием соединены,"
+      },
+      {
+        "location": "Fourth stanza, line 3",
+        "severity": "minor",
+        "source_quote": "They joyfully conspired to raise",
+        "suggested_fix": "Они радостно объединились, чтобы вознести",
+        "translation_quote": "Они радостно сговорились вознести"
+      },
+      {
+        "location": "Part 2, stanza 7, line 3",
+        "severity": "minor",
+        "source_quote": "Strongly reflect the light divine,",
+        "suggested_fix": "Ярко отражают божественный свет",
+        "translation_quote": "Пусть ярко отражают божественный свет"
+      },
+      {
+        "location": "Part 2, stanza 11, line 1",
+        "severity": "minor",
+        "source_quote": "From every sinful wrinkle free,",
+        "suggested_fix": "Свободную от всякого порока,",
+        "translation_quote": "Свободную от всякой порочной складки,"
+      },
+      {
+        "location": "Part 2, stanza 16, line 3",
+        "severity": "minor",
+        "source_quote": "If now thy Spirit moves my breast,",
+        "suggested_fix": "Если ныне Дух Твой волнует моё сердце,",
+        "translation_quote": "Если ныне Дух Твой волнует мою грудь,"
+      }
+    ],
+    "findings_complete": true,
+    "passed": true,
+    "score": 96
+  }
+}

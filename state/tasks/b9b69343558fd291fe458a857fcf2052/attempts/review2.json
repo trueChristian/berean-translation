@@ -1,0 +1,32 @@
+{
+  "received_at": "2026-12-30T19:29:48+00:00",
+  "response": {
+    "content": "{\"findings\":[{\"location\":\"فقرة «تغيّر رؤيتنا لـ«سنوات المراهقة»»\",\"severity\":\"minor\",\"source_quote\":\"People were constantly remarking about what lovely children we had.\",\"suggested_fix\":\"كان الناس يعلّقون باستمرار على كم كان أطفالنا رائعين.\",\"translation_quote\":\"وكان الناس يعلّقون باستمرار على جمال أخلاق أطفالنا.\"},{\"location\":\"فقرة «التلفاز»\",\"severity\":\"minor\",\"source_quote\":\"In several of the tapes from Charity, men challenged to avoid the television.\",\"suggested_fix\":\"وفي بعض أشرطة تشاريتي، حثّ رجال على تجنب التلفاز.\",\"translation_quote\":\"وفي بعض أشرطة جمعية «تشاريتي»، حثّ رجال على تجنب التلفاز.\"}],\"findings_complete\":true,\"passed\":true,\"score\":97}",
+    "content_bytes": 881,
+    "content_evidence_truncated": false,
+    "content_sha256": "c5fcbb21860a329b0332fca3c0ed6310fa1e7be27a99ceb2f28ce34834a7a96d",
+    "finish_reason": "stop",
+    "model": "gpt-6-luna",
+    "outcome": "structured_response",
+    "provider_failure": null,
+    "usage": {
+      "completion_tokens": 1185,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 987,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 14114,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 13011,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 15299
+    }
+  },
+  "review_attempts": 2,
+  "stage": "review2",
+  "translation_attempts": 2
+}

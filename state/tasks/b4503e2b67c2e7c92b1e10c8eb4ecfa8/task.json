@@ -5,7 +5,6 @@
   "autonomous_recovery": false,
   "base_html_sha256": null,
   "base_metadata_sha256": null,
-  "batch": "67cee8e9981d451fadcdf43e788a4cc8",
   "campaign": "auto-7b6003d0ed86329482c50ebb2647951fb6a770eaa0f8e522466c5afc2e0a1b2e",
   "created_at": "2026-12-04T12:24:36+00:00",
   "events": [
@@ -68,25 +67,39 @@
         },
         "total_tokens": 15437
       }
+    },
+    {
+      "model": "gpt-6-luna",
+      "stage": "review2",
+      "usage": {
+        "completion_tokens": 828,
+        "completion_tokens_details": {
+          "accepted_prediction_tokens": 0,
+          "audio_tokens": 0,
+          "reasoning_tokens": 717,
+          "rejected_prediction_tokens": 0
+        },
+        "prompt_tokens": 10334,
+        "prompt_tokens_details": {
+          "audio_tokens": 0,
+          "cache_write_tokens": 9231,
+          "cached_tokens": 1100
+        },
+        "total_tokens": 11162
+      }
     }
   ],
   "failure_kind": "structured_response",
   "findings": [
     {
-      "location": "Isaia 40:29 quotation",
-      "severity": "major",
-      "source_quote": "“He giveth power to the faint, and to them that have no might. He increaseth strength”",
-      "suggested_fix": "«Egli dà forza allo stanco e a chi non ne ha; accresce il vigore»",
-      "translation_quote": "«Egli dà forza allo stanco e accresce il vigore di colui che è spossato»"
-    },
-    {
-      "location": "Sidebar, “Il segreto della vita spirituale di George Mueller,” first elenco puntato",
-      "severity": "major",
-      "source_quote": "“Died to George Mueller: to his tastes, to his opinions, to his preferences and to his will:”",
-      "suggested_fix": "«Morì a se stesso, a George Mueller: ai suoi gusti, alle sue opinioni, alle sue preferenze e alla sua volontà:»",
-      "translation_quote": "«Morì a George Mueller: ai suoi gusti, alle sue opinioni, alle sue preferenze e alla sua volontà:»"
+      "location": "HTML, paragraph beginning «Il volto di quest’uomo anziano e fedele»",
+      "severity": "minor",
+      "source_quote": "although he had been praying for it all week",
+      "suggested_fix": "«benché avesse pregato per esso tutta la settimana»",
+      "translation_quote": "benché avesse pregato per esso tutta la settimana"
     }
   ],
+  "finished_at": "2026-12-30T19:29:47+00:00",
   "id": "b4503e2b67c2e7c92b1e10c8eb4ecfa8",
   "issue_id": "5f14401b-358f-4995-8dfe-a5c590c7cf33",
   "language": "ita",
@@ -175,7 +188,7 @@
     }
   },
   "protected": false,
-  "quality_score": 91,
+  "quality_score": 99,
   "rejection_reason": "Audit the full candidate against the authoritative English and substantiate each finding",
   "review_attempts": 2,
   "review_model": "gpt-6-luna",
@@ -195,7 +208,7 @@
     "total_reserved_usd": 0.09088,
     "version": 1
   },
-  "status": "in_batch",
+  "status": "complete",
   "translation_attempts": 2,
   "translation_key": "c257eceb5cdcf9fedbd752f178442a584c847f2a0f5c9aa5adaf55a106f8592b",
   "translation_model_actual": "gpt-6-luna"

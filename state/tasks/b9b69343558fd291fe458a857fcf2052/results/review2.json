@@ -1,0 +1,45 @@
+{
+  "provenance": {
+    "model": "gpt-6-luna",
+    "request_id": "0a582a4f-9649-4547-9a01-579e8a6ecedd",
+    "response_id": "chatcmpl-F0tWtOnZJVRslJcxMTMaTYvXPqYyV",
+    "usage": {
+      "completion_tokens": 1185,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 987,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 14114,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 13011,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 15299
+    }
+  },
+  "received_at": "2026-12-30T19:29:48+00:00",
+  "result": {
+    "findings": [
+      {
+        "location": "فقرة «تغيّر رؤيتنا لـ«سنوات المراهقة»»",
+        "severity": "minor",
+        "source_quote": "People were constantly remarking about what lovely children we had.",
+        "suggested_fix": "كان الناس يعلّقون باستمرار على كم كان أطفالنا رائعين.",
+        "translation_quote": "وكان الناس يعلّقون باستمرار على جمال أخلاق أطفالنا."
+      },
+      {
+        "location": "فقرة «التلفاز»",
+        "severity": "minor",
+        "source_quote": "In several of the tapes from Charity, men challenged to avoid the television.",
+        "suggested_fix": "وفي بعض أشرطة تشاريتي، حثّ رجال على تجنب التلفاز.",
+        "translation_quote": "وفي بعض أشرطة جمعية «تشاريتي»، حثّ رجال على تجنب التلفاز."
+      }
+    ],
+    "findings_complete": true,
+    "passed": true,
+    "score": 97
+  }
+}

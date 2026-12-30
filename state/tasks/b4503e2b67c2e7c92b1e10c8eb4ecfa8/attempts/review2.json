@@ -1,0 +1,32 @@
+{
+  "received_at": "2026-12-30T19:29:47+00:00",
+  "response": {
+    "content": "{\"findings\":[{\"location\":\"HTML, paragraph beginning «Il volto di quest’uomo anziano e fedele»\",\"severity\":\"minor\",\"source_quote\":\"although he had been praying for it all week\",\"suggested_fix\":\"«benché avesse pregato per esso tutta la settimana»\",\"translation_quote\":\"benché avesse pregato per esso tutta la settimana\"}],\"findings_complete\":true,\"passed\":true,\"score\":99}",
+    "content_bytes": 378,
+    "content_evidence_truncated": false,
+    "content_sha256": "c9aa8dc7d95ecbf5a4bf626286c4f371c32b89dad31d35f4fc71348d9a191c0f",
+    "finish_reason": "stop",
+    "model": "gpt-6-luna",
+    "outcome": "structured_response",
+    "provider_failure": null,
+    "usage": {
+      "completion_tokens": 828,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 717,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 10334,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 9231,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 11162
+    }
+  },
+  "review_attempts": 2,
+  "stage": "review2",
+  "translation_attempts": 2
+}

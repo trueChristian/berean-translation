@@ -1,0 +1,45 @@
+{
+  "provenance": {
+    "model": "gpt-6-luna",
+    "request_id": "26548496-41e4-49e0-8e3d-d555844b71f6",
+    "response_id": "chatcmpl-F0tWtQG7GYJNqEpM6yLfY3thODC6h",
+    "usage": {
+      "completion_tokens": 891,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 694,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 14367,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 13264,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 15258
+    }
+  },
+  "received_at": "2026-12-30T19:29:48+00:00",
+  "result": {
+    "findings": [
+      {
+        "location": "v. 30, quoted verse and following explanation",
+        "severity": "minor",
+        "source_quote": "Favor is deceitful",
+        "suggested_fix": "Use «Il fascino è ingannevole» in the verse and in the following explanation, to convey the sense of outward attractiveness described in the source.",
+        "translation_quote": "La grazia è ingannevole"
+      },
+      {
+        "location": "v. 15, first explanatory paragraph",
+        "severity": "minor",
+        "source_quote": "our family has never gone without food, and they are well taken care of",
+        "suggested_fix": "Change «e si è sempre presa cura di loro» to «e tutti sono sempre stati ben accuditi».",
+        "translation_quote": "la nostra famiglia non è mai rimasta senza cibo e si è sempre presa cura di loro"
+      }
+    ],
+    "findings_complete": true,
+    "passed": true,
+    "score": 97
+  }
+}

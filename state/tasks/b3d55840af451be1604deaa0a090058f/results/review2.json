@@ -1,0 +1,38 @@
+{
+  "provenance": {
+    "model": "gpt-6-luna",
+    "request_id": "fd6c1f49-7214-4cc7-85b1-dc9348a00272",
+    "response_id": "chatcmpl-F0tWtIBKY2LpNaZ9ir3bi1HCAVHEj",
+    "usage": {
+      "completion_tokens": 821,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 711,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 6571,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 5468,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 7392
+    }
+  },
+  "received_at": "2026-12-30T19:29:47+00:00",
+  "result": {
+    "findings": [
+      {
+        "location": "Paragraph beginning “It is our desire that Jesus be glorified”",
+        "severity": "minor",
+        "source_quote": "“Great is thy faithfulness, O God my Father.”",
+        "suggested_fix": "„גדולה נאמנותך, אלוהיי אבי.”",
+        "translation_quote": "„גדולה נאמנותך, אלוהיי ואבי.”"
+      }
+    ],
+    "findings_complete": true,
+    "passed": true,
+    "score": 98
+  }
+}

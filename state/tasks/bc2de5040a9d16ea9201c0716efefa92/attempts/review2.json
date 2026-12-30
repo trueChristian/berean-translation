@@ -1,0 +1,32 @@
+{
+  "received_at": "2026-12-30T19:29:48+00:00",
+  "response": {
+    "content": "{\"findings\":[{\"location\":\"Poem, line beginning «وأهبك أسرتي»\",\"severity\":\"major\",\"source_quote\":\"“I give You my family, whatever the call,”\",\"suggested_fix\":\"وأهبك أسرتي، أيًّا كانت دعوتك،\",\"translation_quote\":\"«وأهبك أسرتي، مهما كان الثمن،»\"}],\"findings_complete\":true,\"passed\":false,\"score\":94}",
+    "content_bytes": 364,
+    "content_evidence_truncated": false,
+    "content_sha256": "896b3a9b96a4672907a031fd9393788cb8ffceb49c46152636670631806377f3",
+    "finish_reason": "stop",
+    "model": "gpt-6-luna",
+    "outcome": "structured_response",
+    "provider_failure": null,
+    "usage": {
+      "completion_tokens": 771,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 660,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 2846,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 2843,
+        "cached_tokens": 0
+      },
+      "total_tokens": 3617
+    }
+  },
+  "review_attempts": 2,
+  "stage": "review2",
+  "translation_attempts": 2
+}

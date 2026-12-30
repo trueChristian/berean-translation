@@ -1,0 +1,14 @@
+{
+  "findings": [
+    {
+      "location": "Poem, line beginning «وأهبك أسرتي»",
+      "severity": "major",
+      "source_quote": "“I give You my family, whatever the call,”",
+      "suggested_fix": "وأهبك أسرتي، أيًّا كانت دعوتك،",
+      "translation_quote": "«وأهبك أسرتي، مهما كان الثمن،»"
+    }
+  ],
+  "outcome": "quality_rejection",
+  "reason": null,
+  "stage": "review2"
+}

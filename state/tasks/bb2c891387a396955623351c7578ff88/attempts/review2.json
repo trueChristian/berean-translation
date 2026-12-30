@@ -1,0 +1,32 @@
+{
+  "received_at": "2026-12-30T19:29:48+00:00",
+  "response": {
+    "content": "{\"findings\":[{\"location\":\"अनुच्छेद 2\",\"severity\":\"minor\",\"source_quote\":\"“communities with all things common”\",\"suggested_fix\":\"“ऐसे समुदायों में रहते थे जहाँ सब कुछ साझा होता था”\",\"translation_quote\":\"“ऐसी समुदायों में रहते थे जहाँ सब कुछ साझा होता था”\"},{\"location\":\"अनुच्छेद 3\",\"severity\":\"minor\",\"source_quote\":\"“Their numbers increased through generations of large families.”\",\"suggested_fix\":\"“बड़े परिवारों की पीढ़ियों के कारण उनकी संख्या बढ़ती गई।”\",\"translation_quote\":\"“बड़ी-बड़ी पीढ़ियों वाले परिवारों के कारण उनकी संख्या बढ़ती गई।”\"}],\"findings_complete\":true,\"passed\":true,\"score\":98}",
+    "content_bytes": 1005,
+    "content_evidence_truncated": false,
+    "content_sha256": "5ee1f38256c83c82b16cccfacf126f6ff1b23c63233817b85e951f47a8230e9d",
+    "finish_reason": "stop",
+    "model": "gpt-6-luna",
+    "outcome": "structured_response",
+    "provider_failure": null,
+    "usage": {
+      "completion_tokens": 651,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 482,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 6282,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 5179,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 6933
+    }
+  },
+  "review_attempts": 2,
+  "stage": "review2",
+  "translation_attempts": 2
+}

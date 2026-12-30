@@ -1,0 +1,21 @@
+{
+  "findings": [
+    {
+      "location": "فقرة «تغيّر رؤيتنا لـ«سنوات المراهقة»»",
+      "severity": "minor",
+      "source_quote": "People were constantly remarking about what lovely children we had.",
+      "suggested_fix": "كان الناس يعلّقون باستمرار على كم كان أطفالنا رائعين.",
+      "translation_quote": "وكان الناس يعلّقون باستمرار على جمال أخلاق أطفالنا."
+    },
+    {
+      "location": "فقرة «التلفاز»",
+      "severity": "minor",
+      "source_quote": "In several of the tapes from Charity, men challenged to avoid the television.",
+      "suggested_fix": "وفي بعض أشرطة تشاريتي، حثّ رجال على تجنب التلفاز.",
+      "translation_quote": "وفي بعض أشرطة جمعية «تشاريتي»، حثّ رجال على تجنب التلفاز."
+    }
+  ],
+  "outcome": "quality_pass",
+  "reason": null,
+  "stage": "review2"
+}

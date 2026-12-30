@@ -1,0 +1,38 @@
+{
+  "provenance": {
+    "model": "gpt-6-luna",
+    "request_id": "6d4dc6ba-bf43-4840-8e8d-0c159945923d",
+    "response_id": "chatcmpl-F0tWtujCsBEFNNIA8WNoHaBRDMfiV",
+    "usage": {
+      "completion_tokens": 992,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 808,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 11214,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 10111,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 12206
+    }
+  },
+  "received_at": "2026-12-30T19:29:47+00:00",
+  "result": {
+    "findings": [
+      {
+        "location": "শেষ সাইডবার, “জর্জ মুলারের আধ্যাত্মিক জীবনের রহস্য”, প্রথম তালিকাভুক্ত বক্তব্য",
+        "severity": "major",
+        "source_quote": "“Died to George Mueller: to his tastes, to his opinions, to his preferences and to his will:”",
+        "suggested_fix": "“জর্জ মুলারের নিজের সত্তার প্রতি—তাঁর রুচি, মতামত, পছন্দ ও ইচ্ছার প্রতি—মৃত্যুবরণ করেছিলেন:”",
+        "translation_quote": "“জর্জ মুলারের প্রতি—তাঁর রুচি, মতামত, পছন্দ এবং ইচ্ছার প্রতি—মৃত্যুবরণ করেছিলেন:”"
+      }
+    ],
+    "findings_complete": true,
+    "passed": false,
+    "score": 94
+  }
+}

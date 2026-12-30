@@ -5,7 +5,6 @@
   "autonomous_recovery": false,
   "base_html_sha256": null,
   "base_metadata_sha256": null,
-  "batch": "67cee8e9981d451fadcdf43e788a4cc8",
   "campaign": "auto-7b6003d0ed86329482c50ebb2647951fb6a770eaa0f8e522466c5afc2e0a1b2e",
   "created_at": "2026-12-04T12:24:37+00:00",
   "events": [
@@ -68,32 +67,40 @@
         },
         "total_tokens": 6340
       }
+    },
+    {
+      "model": "gpt-6-luna",
+      "stage": "review2",
+      "usage": {
+        "completion_tokens": 634,
+        "completion_tokens_details": {
+          "accepted_prediction_tokens": 0,
+          "audio_tokens": 0,
+          "reasoning_tokens": 462,
+          "rejected_prediction_tokens": 0
+        },
+        "prompt_tokens": 4347,
+        "prompt_tokens_details": {
+          "audio_tokens": 0,
+          "cache_write_tokens": 3244,
+          "cached_tokens": 1100
+        },
+        "total_tokens": 4981
+      }
     }
   ],
-  "failure_kind": "structured_response",
+  "failure": "Final review failed; a recovery continuation must pass admission",
+  "failure_kind": "quality_rejection",
   "findings": [
     {
-      "location": "Первое письмо читателя, абзац 2",
+      "location": "HTML, section about the January/February 2003 issue, paragraph 1",
       "severity": "major",
-      "source_quote": "I think my niece in Louisiana had it sent to me.",
-      "suggested_fix": "Я думаю, племянница из Луизианы попросила присылать его мне.",
-      "translation_quote": "Думаю, моя племянница из Луизианы подписала меня на него."
-    },
-    {
-      "location": "Письмо из Кении, абзац 2",
-      "severity": "major",
-      "source_quote": "I have discovered that many people that come to my home library love to pick your tapes and “The Remnant” magazine.",
-      "suggested_fix": "Я заметил, что многие приходящие в мою домашнюю библиотеку любят брать ваши кассеты и журнал «The Remnant».",
-      "translation_quote": "Я заметил, что многие приходящие в мою домашнюю библиотеку любят брать ваши кассеты и журнал «The Remnant»."
-    },
-    {
-      "location": "Письмо из Кении, абзац 2",
-      "severity": "major",
-      "source_quote": "Many express to me how greatly they have been blessed.",
-      "suggested_fix": "Многие говорят мне, как сильно они получили благословение.",
-      "translation_quote": "Многие говорят мне, насколько великим благословением они для них стали."
+      "source_quote": "“helped me see the importance of being ‘violent’ in order to receive God’s blessing on my life”",
+      "suggested_fix": "Replace «понял, как важно быть „ревностным“, чтобы получить Божье благословение в своей жизни» with «понял, как важно прилагать усилия, чтобы получить Божье благословение в своей жизни» to preserve the source’s emphasis on strenuous effort.",
+      "translation_quote": "«понял, как важно быть „ревностным“, чтобы получить Божье благословение в своей жизни»"
     }
   ],
+  "finished_at": "2026-12-30T19:29:49+00:00",
   "id": "c7a198e8b5a8bf2c46e983dd6e5f2e75",
   "issue_id": "5f14401b-358f-4995-8dfe-a5c590c7cf33",
   "language": "rus",
@@ -182,7 +189,7 @@
     }
   },
   "protected": false,
-  "quality_score": 92,
+  "quality_score": 93,
   "rejection_reason": "Audit the full candidate against the authoritative English and substantiate each finding",
   "review_attempts": 2,
   "review_model": "gpt-6-luna",
@@ -202,7 +209,7 @@
     "total_reserved_usd": 0.087365,
     "version": 1
   },
-  "status": "in_batch",
+  "status": "not_ready",
   "translation_attempts": 2,
   "translation_key": "91c832c689395ea4d6b06ed67167253ed1b0fa31d15576d8193200beae068a75",
   "translation_model_actual": "gpt-6-luna"

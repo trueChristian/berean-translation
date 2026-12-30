@@ -5,7 +5,6 @@
   "autonomous_recovery": false,
   "base_html_sha256": null,
   "base_metadata_sha256": null,
-  "batch": "67cee8e9981d451fadcdf43e788a4cc8",
   "campaign": "auto-7b6003d0ed86329482c50ebb2647951fb6a770eaa0f8e522466c5afc2e0a1b2e",
   "created_at": "2026-12-04T12:24:35+00:00",
   "events": [
@@ -68,18 +67,46 @@
         },
         "total_tokens": 9216
       }
+    },
+    {
+      "model": "gpt-6-luna",
+      "stage": "review2",
+      "usage": {
+        "completion_tokens": 651,
+        "completion_tokens_details": {
+          "accepted_prediction_tokens": 0,
+          "audio_tokens": 0,
+          "reasoning_tokens": 482,
+          "rejected_prediction_tokens": 0
+        },
+        "prompt_tokens": 6282,
+        "prompt_tokens_details": {
+          "audio_tokens": 0,
+          "cache_write_tokens": 5179,
+          "cached_tokens": 1100
+        },
+        "total_tokens": 6933
+      }
     }
   ],
   "failure_kind": "structured_response",
   "findings": [
     {
-      "location": "अंतिम अनुच्छेद, प्रार्थना अनुरोध",
-      "severity": "major",
-      "source_quote": "Pray for born-again Hutterites still in the colonies as they decide where to move.",
-      "suggested_fix": "बस्तियों में रह रहे उन हटराइटों के लिए प्रार्थना करें जिन्होंने नया जन्म पाया है और जो यह तय कर रहे हैं कि कहाँ जाना है।",
-      "translation_quote": "बस्तियों में रह रहे उन नए जन्मे हटराइटों के लिए प्रार्थना करें, जो यह तय कर रहे हैं कि कहाँ जाना है।"
+      "location": "अनुच्छेद 2",
+      "severity": "minor",
+      "source_quote": "“communities with all things common”",
+      "suggested_fix": "“ऐसे समुदायों में रहते थे जहाँ सब कुछ साझा होता था”",
+      "translation_quote": "“ऐसी समुदायों में रहते थे जहाँ सब कुछ साझा होता था”"
+    },
+    {
+      "location": "अनुच्छेद 3",
+      "severity": "minor",
+      "source_quote": "“Their numbers increased through generations of large families.”",
+      "suggested_fix": "“बड़े परिवारों की पीढ़ियों के कारण उनकी संख्या बढ़ती गई।”",
+      "translation_quote": "“बड़ी-बड़ी पीढ़ियों वाले परिवारों के कारण उनकी संख्या बढ़ती गई।”"
     }
   ],
+  "finished_at": "2026-12-30T19:29:48+00:00",
   "id": "bb2c891387a396955623351c7578ff88",
   "issue_id": "5a267233-b126-4092-a82b-2cd2ed4884af",
   "language": "hin",
@@ -168,7 +195,7 @@
     }
   },
   "protected": false,
-  "quality_score": 94,
+  "quality_score": 98,
   "rejection_reason": "Audit the full candidate against the authoritative English and substantiate each finding",
   "review_attempts": 2,
   "review_model": "gpt-6-luna",
@@ -188,7 +215,7 @@
     "total_reserved_usd": 0.08851,
     "version": 1
   },
-  "status": "in_batch",
+  "status": "complete",
   "translation_attempts": 2,
   "translation_key": "aee563d4e51bcbea4dfb1c6c378f883ed6d03701d1b012873b62b0365ad9d924",
   "translation_model_actual": "gpt-6-luna"

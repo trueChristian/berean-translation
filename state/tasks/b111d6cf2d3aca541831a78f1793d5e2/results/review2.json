@@ -1,0 +1,38 @@
+{
+  "provenance": {
+    "model": "gpt-6-luna",
+    "request_id": "52f45769-230c-459b-b9ff-d79b3cdfb186",
+    "response_id": "chatcmpl-F0tWtVi3ptK9D0EeyUQgE2EPeQDXM",
+    "usage": {
+      "completion_tokens": 840,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 705,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 7819,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 6716,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 8659
+    }
+  },
+  "received_at": "2026-12-30T19:29:46+00:00",
+  "result": {
+    "findings": [
+      {
+        "location": "Paragraph beginning “Romans 8:28 states”",
+        "severity": "minor",
+        "source_quote": "“to them who are the called according to his purpose.”",
+        "suggested_fix": "Replace ״הקרואים על פי עצתו״ with ״הקרואים על פי תכליתו״ to convey “called according to his purpose.”",
+        "translation_quote": "״לאוהבי אלוהים, הקרואים על פי עצתו, הכול חובר לטוב.״"
+      }
+    ],
+    "findings_complete": true,
+    "passed": true,
+    "score": 98
+  }
+}

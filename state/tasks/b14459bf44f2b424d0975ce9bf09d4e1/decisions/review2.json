@@ -1,0 +1,14 @@
+{
+  "findings": [
+    {
+      "location": "HTML, paragraph 3",
+      "severity": "minor",
+      "source_quote": "The bell was answered by an orphan",
+      "suggested_fix": "Στο κουδούνι απάντησε ένα ορφανό, που με οδήγησε...",
+      "translation_quote": "Το κουδούνι απάντησε ένα ορφανό"
+    }
+  ],
+  "outcome": "quality_pass",
+  "reason": null,
+  "stage": "review2"
+}

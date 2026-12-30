@@ -1,0 +1,45 @@
+{
+  "provenance": {
+    "model": "gpt-6-luna",
+    "request_id": "5e1ada20-a5f0-493b-8bf4-be120bd866bc",
+    "response_id": "chatcmpl-F0tWtGbK9kW44w7OuB1nKWeIYPaW7",
+    "usage": {
+      "completion_tokens": 845,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 684,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 6302,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 5199,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 7147
+    }
+  },
+  "received_at": "2026-12-30T19:29:49+00:00",
+  "result": {
+    "findings": [
+      {
+        "location": "Absatz 13",
+        "severity": "minor",
+        "source_quote": "Jesus Christ, our Ransom.",
+        "suggested_fix": "Jesus Christus, unser Lösegeld.",
+        "translation_quote": "Jesus Christus, unseren Erlöser."
+      },
+      {
+        "location": "Liste, Punkt 10",
+        "severity": "minor",
+        "source_quote": "who have the anguish of lost/apostate souls stamped deeply on their hearts",
+        "suggested_fix": "deren Herzen tief von der Not um verlorene/abgefallene Seelen geprägt sind",
+        "translation_quote": "deren Herzen tief die Not um verlorene/abgefallene Seelen eingeprägt ist"
+      }
+    ],
+    "findings_complete": true,
+    "passed": true,
+    "score": 97
+  }
+}

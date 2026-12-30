@@ -1,0 +1,14 @@
+{
+  "findings": [
+    {
+      "location": "HTML, paragraph beginning «Il volto di quest’uomo anziano e fedele»",
+      "severity": "minor",
+      "source_quote": "although he had been praying for it all week",
+      "suggested_fix": "«benché avesse pregato per esso tutta la settimana»",
+      "translation_quote": "benché avesse pregato per esso tutta la settimana"
+    }
+  ],
+  "outcome": "quality_pass",
+  "reason": null,
+  "stage": "review2"
+}

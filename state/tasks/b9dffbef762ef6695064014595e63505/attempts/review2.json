@@ -1,0 +1,32 @@
+{
+  "received_at": "2026-12-30T19:29:48+00:00",
+  "response": {
+    "content": "{\"findings\":[{\"location\":\"“속박인가 자유인가” 인용문, 마지막 문장\",\"severity\":\"major\",\"source_quote\":\"“The one is honest in the spirit; the other is honest only in the flesh.”\",\"suggested_fix\":\"앞서 말한 두 번째 사람은 영으로 정직하고, 첫 번째 사람은 육으로만 정직합니다.\",\"translation_quote\":\"한 사람은 영으로 정직하고, 다른 사람은 육으로만 정직합니다.\"}],\"findings_complete\":true,\"passed\":false,\"score\":93}",
+    "content_bytes": 489,
+    "content_evidence_truncated": false,
+    "content_sha256": "54edebfd21532e3e8dc9570bcad739d4ab89ff9c07e23419ffc11e70d9b5a367",
+    "finish_reason": "stop",
+    "model": "gpt-6-luna",
+    "outcome": "structured_response",
+    "provider_failure": null,
+    "usage": {
+      "completion_tokens": 746,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 612,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 6290,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 5187,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 7036
+    }
+  },
+  "review_attempts": 2,
+  "stage": "review2",
+  "translation_attempts": 2
+}

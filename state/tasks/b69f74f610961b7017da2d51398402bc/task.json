@@ -5,7 +5,6 @@
   "autonomous_recovery": false,
   "base_html_sha256": null,
   "base_metadata_sha256": null,
-  "batch": "67cee8e9981d451fadcdf43e788a4cc8",
   "campaign": "auto-7b6003d0ed86329482c50ebb2647951fb6a770eaa0f8e522466c5afc2e0a1b2e",
   "created_at": "2026-12-04T12:24:37+00:00",
   "events": [
@@ -68,18 +67,53 @@
         },
         "total_tokens": 8259
       }
+    },
+    {
+      "model": "gpt-6-luna",
+      "stage": "review2",
+      "usage": {
+        "completion_tokens": 871,
+        "completion_tokens_details": {
+          "accepted_prediction_tokens": 0,
+          "audio_tokens": 0,
+          "reasoning_tokens": 574,
+          "rejected_prediction_tokens": 0
+        },
+        "prompt_tokens": 5828,
+        "prompt_tokens_details": {
+          "audio_tokens": 0,
+          "cache_write_tokens": 4725,
+          "cached_tokens": 1100
+        },
+        "total_tokens": 6699
+      }
     }
   ],
   "failure_kind": "structured_response",
   "findings": [
     {
-      "location": "Quoted passage beginning “But have we the Enduement of Power?”",
-      "severity": "major",
-      "source_quote": "“By this we stand or fall.”",
-      "suggested_fix": "Replace the final sentence with: “På detta står eller faller vi.”",
-      "translation_quote": "“Efter detta ska vi bestå eller falla.”"
+      "location": "Opening paragraph",
+      "severity": "minor",
+      "source_quote": "“claimed the very best seat he could find”",
+      "suggested_fix": "Replace “gjorde anspråk på den allra bästa plats han kunde hitta” with “försökte få den allra bästa plats han kunde hitta” to convey that he sought out the best seat, rather than claimed ownership of it.",
+      "translation_quote": "“Han gjorde anspråk på den allra bästa plats han kunde hitta”"
+    },
+    {
+      "location": "Paragraph beginning “Så småningom förde hans iver”",
+      "severity": "minor",
+      "source_quote": "“a pioneer in mission conferences and missions propagation”",
+      "suggested_fix": "Replace “missionsutbredning” with “missionsfrämjande” to convey promoting missions rather than their geographical spread.",
+      "translation_quote": "“var en pionjär inom missionskonferenser och missionsutbredning”"
+    },
+    {
+      "location": "Paragraph beginning “I sin bok återger Smith”",
+      "severity": "minor",
+      "source_quote": "“the spirit of the atmosphere in which they lived”",
+      "suggested_fix": "Use “stämningen i den atmosfär de levde i” for a more natural Swedish rendering of this figurative phrase.",
+      "translation_quote": "“den atmosfärs ande som de levde i”"
     }
   ],
+  "finished_at": "2026-12-30T19:29:48+00:00",
   "id": "b69f74f610961b7017da2d51398402bc",
   "issue_id": "5f14401b-358f-4995-8dfe-a5c590c7cf33",
   "language": "swe",
@@ -168,7 +202,7 @@
     }
   },
   "protected": false,
-  "quality_score": 94,
+  "quality_score": 97,
   "rejection_reason": "Audit the full candidate against the authoritative English and substantiate each finding",
   "review_attempts": 2,
   "review_model": "gpt-6-luna",
@@ -188,7 +222,7 @@
     "total_reserved_usd": 0.088246,
     "version": 1
   },
-  "status": "in_batch",
+  "status": "complete",
   "translation_attempts": 2,
   "translation_key": "9981dca71c709543d391aa42619fe81b5423c0d4f64b6855e7f6600a48822c9f",
   "translation_model_actual": "gpt-6-luna"

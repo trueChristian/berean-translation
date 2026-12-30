@@ -1,0 +1,14 @@
+{
+  "findings": [
+    {
+      "location": "HTML, section about the January/February 2003 issue, paragraph 1",
+      "severity": "major",
+      "source_quote": "“helped me see the importance of being ‘violent’ in order to receive God’s blessing on my life”",
+      "suggested_fix": "Replace «понял, как важно быть „ревностным“, чтобы получить Божье благословение в своей жизни» with «понял, как важно прилагать усилия, чтобы получить Божье благословение в своей жизни» to preserve the source’s emphasis on strenuous effort.",
+      "translation_quote": "«понял, как важно быть „ревностным“, чтобы получить Божье благословение в своей жизни»"
+    }
+  ],
+  "outcome": "not_ready",
+  "reason": "Final review failed; a recovery continuation must pass admission",
+  "stage": "terminal"
+}

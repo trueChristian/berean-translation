@@ -5,7 +5,6 @@
   "autonomous_recovery": false,
   "base_html_sha256": null,
   "base_metadata_sha256": null,
-  "batch": "67cee8e9981d451fadcdf43e788a4cc8",
   "campaign": "auto-7b6003d0ed86329482c50ebb2647951fb6a770eaa0f8e522466c5afc2e0a1b2e",
   "created_at": "2026-12-04T12:24:36+00:00",
   "events": [
@@ -68,18 +67,31 @@
         },
         "total_tokens": 7662
       }
+    },
+    {
+      "model": "gpt-6-luna",
+      "stage": "review2",
+      "usage": {
+        "completion_tokens": 383,
+        "completion_tokens_details": {
+          "accepted_prediction_tokens": 0,
+          "audio_tokens": 0,
+          "reasoning_tokens": 351,
+          "rejected_prediction_tokens": 0
+        },
+        "prompt_tokens": 5354,
+        "prompt_tokens_details": {
+          "audio_tokens": 0,
+          "cache_write_tokens": 4251,
+          "cached_tokens": 1100
+        },
+        "total_tokens": 5737
+      }
     }
   ],
   "failure_kind": "structured_response",
-  "findings": [
-    {
-      "location": "पानी वाले अनुच्छेद में, “Then the devil’s lukewarmness will not have a chance.”",
-      "severity": "major",
-      "source_quote": "Then the devil’s lukewarmness will not have a chance.",
-      "suggested_fix": "तब शैतान के गुनगुनेपन को मौका नहीं मिलेगा।",
-      "translation_quote": "तब शैतान की गुनगुनाहट को मौका नहीं मिलेगा।"
-    }
-  ],
+  "findings": [],
+  "finished_at": "2026-12-30T19:29:48+00:00",
   "id": "bd1083bf55294fc5997c7dfd646a326f",
   "issue_id": "5f14401b-358f-4995-8dfe-a5c590c7cf33",
   "language": "hin",
@@ -168,7 +180,7 @@
     }
   },
   "protected": false,
-  "quality_score": 93,
+  "quality_score": 98,
   "rejection_reason": "Audit the full candidate against the authoritative English and substantiate each finding",
   "review_attempts": 2,
   "review_model": "gpt-6-luna",
@@ -188,7 +200,7 @@
     "total_reserved_usd": 0.08776,
     "version": 1
   },
-  "status": "in_batch",
+  "status": "complete",
   "translation_attempts": 2,
   "translation_key": "c2ecb7215ccf0c5ec5779af3aaf56e3e7138d9f97bfd51f62aeb7c06c7df91f3",
   "translation_model_actual": "gpt-6-luna"

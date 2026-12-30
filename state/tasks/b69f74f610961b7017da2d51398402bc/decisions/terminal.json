@@ -1,0 +1,28 @@
+{
+  "findings": [
+    {
+      "location": "Opening paragraph",
+      "severity": "minor",
+      "source_quote": "“claimed the very best seat he could find”",
+      "suggested_fix": "Replace “gjorde anspråk på den allra bästa plats han kunde hitta” with “försökte få den allra bästa plats han kunde hitta” to convey that he sought out the best seat, rather than claimed ownership of it.",
+      "translation_quote": "“Han gjorde anspråk på den allra bästa plats han kunde hitta”"
+    },
+    {
+      "location": "Paragraph beginning “Så småningom förde hans iver”",
+      "severity": "minor",
+      "source_quote": "“a pioneer in mission conferences and missions propagation”",
+      "suggested_fix": "Replace “missionsutbredning” with “missionsfrämjande” to convey promoting missions rather than their geographical spread.",
+      "translation_quote": "“var en pionjär inom missionskonferenser och missionsutbredning”"
+    },
+    {
+      "location": "Paragraph beginning “I sin bok återger Smith”",
+      "severity": "minor",
+      "source_quote": "“the spirit of the atmosphere in which they lived”",
+      "suggested_fix": "Use “stämningen i den atmosfär de levde i” for a more natural Swedish rendering of this figurative phrase.",
+      "translation_quote": "“den atmosfärs ande som de levde i”"
+    }
+  ],
+  "outcome": "complete",
+  "reason": null,
+  "stage": "terminal"
+}

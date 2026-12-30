@@ -5,7 +5,6 @@
   "autonomous_recovery": false,
   "base_html_sha256": null,
   "base_metadata_sha256": null,
-  "batch": "67cee8e9981d451fadcdf43e788a4cc8",
   "campaign": "auto-7b6003d0ed86329482c50ebb2647951fb6a770eaa0f8e522466c5afc2e0a1b2e",
   "created_at": "2026-12-04T12:24:36+00:00",
   "events": [
@@ -68,32 +67,67 @@
         },
         "total_tokens": 7804
       }
+    },
+    {
+      "model": "gpt-6-luna",
+      "stage": "review2",
+      "usage": {
+        "completion_tokens": 1162,
+        "completion_tokens_details": {
+          "accepted_prediction_tokens": 0,
+          "audio_tokens": 0,
+          "reasoning_tokens": 833,
+          "rejected_prediction_tokens": 0
+        },
+        "prompt_tokens": 5184,
+        "prompt_tokens_details": {
+          "audio_tokens": 0,
+          "cache_write_tokens": 4081,
+          "cached_tokens": 1100
+        },
+        "total_tokens": 6346
+      }
     }
   ],
   "failure_kind": "structured_response",
   "findings": [
     {
-      "location": "Poem, stanza beginning “Propriety was there unknown”",
-      "severity": "major",
-      "source_quote": "“Propriety was there unknown, / None called what he possessed his own”",
-      "suggested_fix": "Replace “Приличия там были неведомы” with “Частной собственности там не знали” to convey the stanza’s point about possessions.",
-      "translation_quote": "“Приличия там были неведомы, / Никто не называл своим то, чем владел”"
+      "location": "First stanza, line 3",
+      "severity": "minor",
+      "source_quote": "Joined by the unction from above,",
+      "suggested_fix": "Соединённые помазанием свыше,",
+      "translation_quote": "Свыше помазанием соединены,"
     },
     {
-      "location": "Poem, stanza beginning “O what an age of golden days!”",
-      "severity": "major",
-      "source_quote": "“Anointed kings and priests to God.”",
-      "suggested_fix": "Replace “Помазанные Богом цари и священники” with “Помазанные цари и священники для Бога” so the line does not say that God is the one performing the anointing.",
-      "translation_quote": "“Помазанные Богом цари и священники.”"
+      "location": "Fourth stanza, line 3",
+      "severity": "minor",
+      "source_quote": "They joyfully conspired to raise",
+      "suggested_fix": "Они радостно объединились, чтобы вознести",
+      "translation_quote": "Они радостно сговорились вознести"
     },
     {
-      "location": "Poem, stanza beginning “In them let all mankind behold”",
-      "severity": "major",
-      "source_quote": "“Mighty their envious foes to move, / A proverb of reproach—and love.”",
-      "suggested_fix": "Translate “envious foes” as “завистливых врагов” and preserve the idea that the Christians’ example moves or affects those foes; for example: “Могущие тронуть завистливых врагов, / Стать притчей к поношению — и любви.”",
-      "translation_quote": "“Они настолько сильны, что вызывают завистливые страдания, / Притчу для поношения — и любви.”"
+      "location": "Part 2, stanza 7, line 3",
+      "severity": "minor",
+      "source_quote": "Strongly reflect the light divine,",
+      "suggested_fix": "Ярко отражают божественный свет",
+      "translation_quote": "Пусть ярко отражают божественный свет"
+    },
+    {
+      "location": "Part 2, stanza 11, line 1",
+      "severity": "minor",
+      "source_quote": "From every sinful wrinkle free,",
+      "suggested_fix": "Свободную от всякого порока,",
+      "translation_quote": "Свободную от всякой порочной складки,"
+    },
+    {
+      "location": "Part 2, stanza 16, line 3",
+      "severity": "minor",
+      "source_quote": "If now thy Spirit moves my breast,",
+      "suggested_fix": "Если ныне Дух Твой волнует моё сердце,",
+      "translation_quote": "Если ныне Дух Твой волнует мою грудь,"
     }
   ],
+  "finished_at": "2026-12-30T19:29:49+00:00",
   "id": "be3cebaaebc4d2e77b574ebe1d5d5622",
   "issue_id": "5f14401b-358f-4995-8dfe-a5c590c7cf33",
   "language": "rus",
@@ -182,7 +216,7 @@
     }
   },
   "protected": false,
-  "quality_score": 85,
+  "quality_score": 96,
   "rejection_reason": "Audit the full candidate against the authoritative English and substantiate each finding",
   "review_attempts": 2,
   "review_model": "gpt-6-luna",
@@ -202,7 +236,7 @@
     "total_reserved_usd": 0.08749,
     "version": 1
   },
-  "status": "in_batch",
+  "status": "complete",
   "translation_attempts": 2,
   "translation_key": "3000230837303a0be2d709f5a6bcf7763021e48e9bd48f6efcbc7776bf9165ee",
   "translation_model_actual": "gpt-6-luna"

@@ -1,0 +1,14 @@
+{
+  "findings": [
+    {
+      "location": "Article, Proverbs 31:15 reflection",
+      "severity": "major",
+      "source_quote": "“I dont rise up while it is still night, but I want to.”",
+      "suggested_fix": "Replace “میں ابھی رات ہوتے ہی نہیں اُٹھتی” with “میں ابھی رات باقی ہوتے ہوئے نہیں اُٹھتی” to preserve that she does not rise while it is still night.",
+      "translation_quote": "“میں ابھی رات ہوتے ہی نہیں اُٹھتی، مگر چاہتی ہوں کہ اُٹھوں۔”"
+    }
+  ],
+  "outcome": "not_ready",
+  "reason": "Final review failed; a recovery continuation must pass admission",
+  "stage": "terminal"
+}

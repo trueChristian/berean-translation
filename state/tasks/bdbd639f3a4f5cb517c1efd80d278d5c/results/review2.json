@@ -1,0 +1,38 @@
+{
+  "provenance": {
+    "model": "gpt-6-luna",
+    "request_id": "152b8798-e5ec-4e0d-972c-db290f7c743f",
+    "response_id": "chatcmpl-F0tWtfhqHckSUgVTRqCZnhk3Ocgcp",
+    "usage": {
+      "completion_tokens": 817,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 679,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 11403,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 10300,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 12220
+    }
+  },
+  "received_at": "2026-12-30T19:29:48+00:00",
+  "result": {
+    "findings": [
+      {
+        "location": "HTML, paragraph beginning “Unaweza kuokoka tu…”",
+        "severity": "minor",
+        "source_quote": "“which comes as the Holy Spirit reveals the depth of sin in your life”",
+        "suggested_fix": "“inayokuja wakati Roho Mtakatifu anapofunua kina cha dhambi maishani mwako”",
+        "translation_quote": "“inayokuja Roho Mtakatifu anapofunua kina cha dhambi maishani mwako”"
+      }
+    ],
+    "findings_complete": true,
+    "passed": true,
+    "score": 99
+  }
+}

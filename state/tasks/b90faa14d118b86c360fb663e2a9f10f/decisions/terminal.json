@@ -1,0 +1,14 @@
+{
+  "findings": [
+    {
+      "location": "Paragraph beginning ״אחרי ארבע שנים״",
+      "severity": "major",
+      "source_quote": "“serving as director”",
+      "suggested_fix": "Replace ״שם שירתנו כמנהלים״ with ״שם שירתתי כמנהל״ to preserve the singular narrator and his role as director.",
+      "translation_quote": "״שם שירתנו כמנהלים״"
+    }
+  ],
+  "outcome": "not_ready",
+  "reason": "Final review failed; a recovery continuation must pass admission",
+  "stage": "terminal"
+}

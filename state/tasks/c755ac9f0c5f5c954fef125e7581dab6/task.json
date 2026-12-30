@@ -5,7 +5,6 @@
   "autonomous_recovery": false,
   "base_html_sha256": null,
   "base_metadata_sha256": null,
-  "batch": "67cee8e9981d451fadcdf43e788a4cc8",
   "campaign": "auto-7b6003d0ed86329482c50ebb2647951fb6a770eaa0f8e522466c5afc2e0a1b2e",
   "created_at": "2026-12-04T12:24:35+00:00",
   "events": [
@@ -68,18 +67,31 @@
         },
         "total_tokens": 14227
       }
+    },
+    {
+      "model": "gpt-6-luna",
+      "stage": "review2",
+      "usage": {
+        "completion_tokens": 471,
+        "completion_tokens_details": {
+          "accepted_prediction_tokens": 0,
+          "audio_tokens": 0,
+          "reasoning_tokens": 439,
+          "rejected_prediction_tokens": 0
+        },
+        "prompt_tokens": 9842,
+        "prompt_tokens_details": {
+          "audio_tokens": 0,
+          "cache_write_tokens": 8739,
+          "cached_tokens": 1100
+        },
+        "total_tokens": 10313
+      }
     }
   ],
   "failure_kind": "structured_response",
-  "findings": [
-    {
-      "location": "诗篇127:1–2引文",
-      "severity": "major",
-      "source_quote": "“It is vain for you to rise up early, to sit up late, to eat the bread of sorrows”",
-      "suggested_fix": "将“你们清晨早起，夜晚安歇，吃劳碌得来的饭，本是枉然”改为“你们清晨早起，夜晚迟睡，吃劳碌得来的饭，也是枉然”。",
-      "translation_quote": "“你们清晨早起，夜晚安歇，吃劳碌得来的饭，本是枉然”"
-    }
-  ],
+  "findings": [],
+  "finished_at": "2026-12-30T19:29:49+00:00",
   "id": "c755ac9f0c5f5c954fef125e7581dab6",
   "issue_id": "5b37aca8-4c81-5079-80f9-33af1c139beb",
   "language": "cmn",
@@ -168,7 +180,7 @@
     }
   },
   "protected": false,
-  "quality_score": 94,
+  "quality_score": 100,
   "rejection_reason": "Audit the full candidate against the authoritative English and substantiate each finding",
   "review_attempts": 2,
   "review_model": "gpt-6-luna",
@@ -188,7 +200,7 @@
     "total_reserved_usd": 0.091145,
     "version": 1
   },
-  "status": "in_batch",
+  "status": "complete",
   "translation_attempts": 2,
   "translation_key": "a12e87985901235ad187778a6ac87ad556fd445b1ae436a67f62ae59329a2f12",
   "translation_model_actual": "gpt-6-luna"
