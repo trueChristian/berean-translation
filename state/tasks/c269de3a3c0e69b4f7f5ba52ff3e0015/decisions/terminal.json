@@ -1,0 +1,14 @@
+{
+  "findings": [
+    {
+      "location": "translation.html, stycket om sågningen av den fallna eken",
+      "severity": "minor",
+      "source_quote": "The outer two inches are pretty soft",
+      "suggested_fix": "Ändra ”De yttersta två tummen” till ”De yttersta två tum” och behåll resten av meningen oförändrad.",
+      "translation_quote": "De yttersta två tummen är ganska mjuka"
+    }
+  ],
+  "outcome": "complete",
+  "reason": null,
+  "stage": "terminal"
+}

@@ -1,0 +1,38 @@
+{
+  "provenance": {
+    "model": "gpt-6.1-sol",
+    "request_id": "a0eeb78f-c310-44dd-9e60-e9a63597a19c",
+    "response_id": "chatcmpl-F0oEGIdni0u0fu7iZyRz7UPlUwKgU",
+    "usage": {
+      "completion_tokens": 168,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 54,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 8245,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 8242,
+        "cached_tokens": 0
+      },
+      "total_tokens": 8413
+    }
+  },
+  "received_at": "2026-12-30T14:15:18+00:00",
+  "result": {
+    "findings": [
+      {
+        "location": "translation.html, stycket om sågningen av den fallna eken",
+        "severity": "minor",
+        "source_quote": "The outer two inches are pretty soft",
+        "suggested_fix": "Ändra ”De yttersta två tummen” till ”De yttersta två tum” och behåll resten av meningen oförändrad.",
+        "translation_quote": "De yttersta två tummen är ganska mjuka"
+      }
+    ],
+    "findings_complete": true,
+    "passed": true,
+    "score": 99
+  }
+}
