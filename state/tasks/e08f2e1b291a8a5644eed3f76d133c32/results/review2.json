@@ -1,0 +1,38 @@
+{
+  "provenance": {
+    "model": "gpt-6.1-sol",
+    "request_id": "2ca09a99-48b0-4515-b57b-1f6cc30ee606",
+    "response_id": "chatcmpl-F0hMHj3U6fpLUk6o7XSNAQb6czF9Y",
+    "usage": {
+      "completion_tokens": 218,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 91,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 8474,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 7371,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 8692
+    }
+  },
+  "received_at": "2026-12-30T06:23:30+00:00",
+  "result": {
+    "findings": [
+      {
+        "location": "translation.html, avsnittet ”KRAFTEN I GUDFRUKTIGA ÖVNINGAR”, andra listpunkten",
+        "severity": "minor",
+        "source_quote": "they often called for her when sick",
+        "suggested_fix": "Ändra ”de ofta bad efter henne när de blev sjuka” till ”de ofta frågade efter henne när de var sjuka”.",
+        "translation_quote": "de ofta bad efter henne när de blev sjuka"
+      }
+    ],
+    "findings_complete": true,
+    "passed": true,
+    "score": 99
+  }
+}

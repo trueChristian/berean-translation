@@ -273031,6 +273031,38 @@
     {
       "ai_notice_required": true,
       "direction": "ltr",
+      "html": "content/por/articles/6f2a677e-f161-4cf2-af5d-58fb97254702.html",
+      "html_sha256": "9f0cd9977749d55c4537188cbb4b6b78e84a824647d2ec9a04ed2b256ae540ba",
+      "human_reviewed": false,
+      "id": "6f2a677e-f161-4cf2-af5d-58fb97254702",
+      "images": [
+        {
+          "alt": "Plantas de jardim ao redor de uma porta de pedra.",
+          "public_path": "/images/articles/6f2a677e-f161-4cf2-af5d-58fb97254702-1.jpg"
+        },
+        {
+          "alt": "Verbete de dicionário grego para charis.",
+          "public_path": "/images/articles/6f2a677e-f161-4cf2-af5d-58fb97254702-2.jpg"
+        }
+      ],
+      "issue_id": "5f14401b-358f-4995-8dfe-a5c590c7cf33",
+      "language": "por",
+      "language_tag": "pt",
+      "metadata": "content/por/articles/6f2a677e-f161-4cf2-af5d-58fb97254702.json",
+      "metadata_sha256": "c12d597e213eb2bd7476b75167554638b21f724362cb45f088e3bb05a72e9f61",
+      "provider": "OpenAI",
+      "review_model": "gpt-6.1-sol",
+      "section": null,
+      "source_revision": "ccefc5a5c3d79409cc78319f94b5490718d30670",
+      "source_translation_key": "e1342296e877cd583da92cba2cd1a933be7785b834aeb91b5bc8e846a104f830",
+      "status": "ready",
+      "subtitle": null,
+      "title": "A igreja orgânica e vibrante",
+      "translation_model": "gpt-6.1-sol"
+    },
+    {
+      "ai_notice_required": true,
+      "direction": "ltr",
       "html": "content/por/articles/6f47869b-59cb-4c25-8754-44ac48de6098.html",
       "html_sha256": "88c11c17fe67acfc8bef21a82ad51eff0ae7de7008905fd540dcbecc3e18adee",
       "human_reviewed": false,
@@ -347900,6 +347932,34 @@
       "subtitle": "Förstlingsfrukt från herrnhuternas indianmission i Amerika",
       "title": "Tschoop",
       "translation_model": "gpt-6-luna"
+    },
+    {
+      "ai_notice_required": true,
+      "direction": "ltr",
+      "html": "content/swe/articles/691f67b8-a430-4420-8b25-499101aec0c3.html",
+      "html_sha256": "f310f2862e8228518257644ff7c863362ec4cce0d996f0ec983628907d5df874",
+      "human_reviewed": false,
+      "id": "691f67b8-a430-4420-8b25-499101aec0c3",
+      "images": [
+        {
+          "alt": "Amy Carmichael i indisk klädsel.",
+          "public_path": "/images/articles/691f67b8-a430-4420-8b25-499101aec0c3-1.jpg"
+        }
+      ],
+      "issue_id": "5a267233-b126-4092-a82b-2cd2ed4884af",
+      "language": "swe",
+      "language_tag": "sv",
+      "metadata": "content/swe/articles/691f67b8-a430-4420-8b25-499101aec0c3.json",
+      "metadata_sha256": "3316f972bb8dc77af38eea31af79cc133cfe762509031f8fe3748552cbf17985",
+      "provider": "OpenAI",
+      "review_model": "gpt-6.1-sol",
+      "section": "Hemlivets historia",
+      "source_revision": "ccefc5a5c3d79409cc78319f94b5490718d30670",
+      "source_translation_key": "6f3bcc1cfeed301f756d83da49eb73b0e242aaebb8ebcae6e84879a63c442724",
+      "status": "ready",
+      "subtitle": "Livet i hemmet",
+      "title": "Amy Carmichael från Dohnavur",
+      "translation_model": "gpt-6.1-sol"
     },
     {
       "ai_notice_required": true,

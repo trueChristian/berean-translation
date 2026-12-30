@@ -5,7 +5,6 @@
   "autonomous_recovery": true,
   "base_html_sha256": null,
   "base_metadata_sha256": null,
-  "batch": "3fb1089622b0463280f8c7b0af483bb5",
   "campaign": "auto-55f0d60350162d7a22be4eaf651dc4684c3bbf1ffe1bc92386e36a31c02ec207",
   "created_at": "2026-12-29T21:09:46+00:00",
   "events": [
@@ -28,25 +27,39 @@
         },
         "total_tokens": 12724
       }
+    },
+    {
+      "model": "gpt-6.1-sol",
+      "stage": "review2",
+      "usage": {
+        "completion_tokens": 218,
+        "completion_tokens_details": {
+          "accepted_prediction_tokens": 0,
+          "audio_tokens": 0,
+          "reasoning_tokens": 91,
+          "rejected_prediction_tokens": 0
+        },
+        "prompt_tokens": 8474,
+        "prompt_tokens_details": {
+          "audio_tokens": 0,
+          "cache_write_tokens": 7371,
+          "cached_tokens": 1100
+        },
+        "total_tokens": 8692
+      }
     }
   ],
   "failure_kind": "structured_response",
   "findings": [
     {
-      "location": "Isaiah 44:3–4 quotation, third and fourth lines",
-      "severity": "major",
-      "source_quote": "I will pour My Spirit upon thy seed, / And My blessing upon thine offspring:",
-      "suggested_fix": "Jag ska hälla min Ande över hans avkomma,<br>och min välsignelse över hans efterkommande:",
-      "translation_quote": "Jag ska hälla min Ande över dina barn, / och min välsignelse över dina efterkommande:"
-    },
-    {
-      "location": "The Power of Godly Exercises, final bullet",
-      "severity": "major",
-      "source_quote": "She also started a weekly class with the mill girls of the city. These were young factory workers.",
-      "suggested_fix": "Hon startade också en veckoklass för stadens unga fabriksarbetare.",
-      "translation_quote": "Hon startade också en veckoklass för stadens flickor som arbetade i kvarnen. De var unga fabriksarbetare."
+      "location": "translation.html, avsnittet ”KRAFTEN I GUDFRUKTIGA ÖVNINGAR”, andra listpunkten",
+      "severity": "minor",
+      "source_quote": "they often called for her when sick",
+      "suggested_fix": "Ändra ”de ofta bad efter henne när de blev sjuka” till ”de ofta frågade efter henne när de var sjuka”.",
+      "translation_quote": "de ofta bad efter henne när de blev sjuka"
     }
   ],
+  "finished_at": "2026-12-30T06:23:30+00:00",
   "id": "e08f2e1b291a8a5644eed3f76d133c32",
   "issue_id": "5a267233-b126-4092-a82b-2cd2ed4884af",
   "language": "swe",
@@ -135,9 +148,11 @@
     }
   },
   "protected": false,
+  "quality_score": 99,
   "rejection_reason": "Audit the full candidate against the authoritative English and substantiate each finding",
   "review_attempts": 1,
   "review_model": "gpt-6.1-sol",
+  "review_model_actual": "gpt-6.1-sol",
   "source_snapshot": "state/sources/4ef2893db57fce729b32cdf027505d043129fc747c8cd33bb6b8434fd899a3d6.json",
   "stage": "review2",
   "stage_budget": {
@@ -151,7 +166,7 @@
     "total_reserved_usd": 0.586008,
     "version": 1
   },
-  "status": "in_batch",
+  "status": "complete",
   "translation_attempts": 1,
   "translation_key": "6f3bcc1cfeed301f756d83da49eb73b0e242aaebb8ebcae6e84879a63c442724",
   "translation_model_actual": "gpt-6.1-sol"
