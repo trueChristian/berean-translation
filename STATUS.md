@@ -2,7 +2,7 @@
 
 Generated from the pinned source catalogue and durable work records. No API call is made by this report.
 
-Generated: 2026-12-30T11:33:01+00:00.
+Generated: 2026-12-30T11:41:53+00:00.
 Published means an accepted translation is exportable here; live deployment is verified separately.
 Target categories are disjoint. Accepted publications remain published during replacement work. Source-stale versions and replacement outcomes are reported separately.
 Ready means source-compatible and exportable here; live deployment is verified separately.
@@ -19,10 +19,10 @@ New API batch submissions are spaced by 180 seconds. The next interval opens at 
 ## Monthly spending pace
 
 UTC month: 2026-12. Monthly limit: $120.000000. Allowance is released continuously across the actual calendar month.
-Released so far: $114.122594. Recorded usage at frozen prices: $112.409217. Unresolved request reservations: $1.703480.
-Available for a new request: $0.009897. Remaining monthly headroom: $5.887303.
+Released so far: $114.146385. Recorded usage at frozen prices: $112.409217. Unresolved request reservations: $1.703480.
+Available for a new request: $0.033688. Remaining monthly headroom: $5.887303.
 Reservations are conservative potential charges, not a provider invoice. Collection, reconciliation and publication continue while new purchases wait.
-Calculated at 2026-12-30T11:33:36.308541+00:00. [Detailed allowance and accounting diagnostics](state/monthly-budget-status.json).
+Calculated at 2026-12-30T11:42:27.316359+00:00. [Detailed allowance and accounting diagnostics](state/monthly-budget-status.json).
 
 | Issue selector | Articles | Published / target | Unstarted | Queued / admission | Active | Held without publication | Source stale | Failed replacements |
 | --- | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: |
