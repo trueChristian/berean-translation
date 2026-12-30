@@ -1,0 +1,32 @@
+{
+  "received_at": "2026-12-30T07:47:05+00:00",
+  "response": {
+    "content": "{\"findings\":[{\"location\":\"要点八\",\"severity\":\"major\",\"source_quote\":\"“yet I would neglect no endeavors, to have higher principles infused into them.”\",\"suggested_fix\":\"将“然而，我也不会忽略任何努力，不让更高的原则灌输到他们心中”改为“然而，我也不会放过任何努力把更高的原则灌输到他们心中”。\",\"translation_quote\":\"“然而，我也不会忽略任何努力，不让更高的原则灌输到他们心中。”\"}],\"findings_complete\":true,\"passed\":false,\"score\":92}",
+    "content_bytes": 532,
+    "content_evidence_truncated": false,
+    "content_sha256": "97c985940d31cb192b781437400164933f9883709c2f4b09a85535d816a12acf",
+    "finish_reason": "stop",
+    "model": "gpt-6-luna",
+    "outcome": "structured_response",
+    "provider_failure": null,
+    "usage": {
+      "completion_tokens": 789,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 640,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 5051,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 3948,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 5840
+    }
+  },
+  "review_attempts": 1,
+  "stage": "review2",
+  "translation_attempts": 2
+}

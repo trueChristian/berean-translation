@@ -5,7 +5,6 @@
   "autonomous_recovery": false,
   "base_html_sha256": null,
   "base_metadata_sha256": null,
-  "batch": "f39b942febcc4f3588e0713c4169638e",
   "campaign": "auto-7b6003d0ed86329482c50ebb2647951fb6a770eaa0f8e522466c5afc2e0a1b2e",
   "created_at": "2026-12-04T12:24:36+00:00",
   "events": [
@@ -48,18 +47,47 @@
         },
         "total_tokens": 14417
       }
+    },
+    {
+      "model": "gpt-6-luna",
+      "stage": "review2",
+      "usage": {
+        "completion_tokens": 1108,
+        "completion_tokens_details": {
+          "accepted_prediction_tokens": 0,
+          "audio_tokens": 0,
+          "reasoning_tokens": 734,
+          "rejected_prediction_tokens": 0
+        },
+        "prompt_tokens": 9327,
+        "prompt_tokens_details": {
+          "audio_tokens": 0,
+          "cache_write_tokens": 8224,
+          "cached_tokens": 1100
+        },
+        "total_tokens": 10435
+      }
     }
   ],
-  "failure_kind": "structured_response",
+  "failure": "Final review failed; a recovery continuation must pass admission",
+  "failure_kind": "quality_rejection",
   "findings": [
     {
-      "location": "HTML/metadata contract",
-      "severity": "critical",
-      "source_quote": "",
-      "suggested_fix": "Article UUID mismatch",
-      "translation_quote": ""
+      "location": "Paragraph under “Η χριστιανική επιρροή της μητέρας”",
+      "severity": "major",
+      "source_quote": "“to save his heart for the one woman God would give him. This commitment eventually brought the rewards of a long and happy marriage to a godly soldier in the Salvation Army.”",
+      "suggested_fix": "Change «με έναν ευσεβή στρατιώτη του Στρατού της Σωτηρίας» to «με μια ευσεβή στρατιώτισσα του Στρατού της Σωτηρίας», preserving the reference to the woman he married.",
+      "translation_quote": "«να φυλάξει την καρδιά του για τη μία γυναίκα που θα του έδινε ο Θεός. Αυτή η δέσμευση έφερε τελικά ως ανταμοιβή έναν μακρύ και ευτυχισμένο γάμο με έναν ευσεβή στρατιώτη του Στρατού της Σωτηρίας.»"
+    },
+    {
+      "location": "Paragraph quoting Clarence W. Hall, sentence beginning «Αυτά ήταν τα εφόδια του Σάμιουελ»",
+      "severity": "minor",
+      "source_quote": "“possessions which then helped to relieve the monotony of prairie life”",
+      "suggested_fix": "Change «εφόδια που τότε βοηθούσαν να απαλύνει τη μονοτονία» to «εφόδια που τότε τον βοηθούσαν να απαλύνει τη μονοτονία».",
+      "translation_quote": "«εφόδια που τότε βοηθούσαν να απαλύνει τη μονοτονία της ζωής στα λιβάδια»"
     }
   ],
+  "finished_at": "2026-12-30T07:47:04+00:00",
   "id": "6a59d0015b8a2baaa91fdc601a6a7e7f",
   "issue_id": "5f14401b-358f-4995-8dfe-a5c590c7cf33",
   "language": "ell",
@@ -148,9 +176,11 @@
     }
   },
   "protected": false,
+  "quality_score": 92,
   "rejection_reason": "Audit the full candidate against the authoritative English and substantiate each finding",
   "review_attempts": 1,
   "review_model": "gpt-6-luna",
+  "review_model_actual": "gpt-6-luna",
   "source_snapshot": "state/sources/66865a64cf4d9c6fe3c77d41d9a88f979e992ba99b7af6e22a279b8112ecfb88.json",
   "stage": "review2",
   "stage_budget": {
@@ -166,7 +196,7 @@
     "total_reserved_usd": 0.089573,
     "version": 1
   },
-  "status": "in_batch",
+  "status": "not_ready",
   "translation_attempts": 2,
   "translation_key": "9f85c813e8631d480d043f6a51a33c08557885370df963640cdcb02485da9c3f",
   "translation_model_actual": "gpt-6-luna"

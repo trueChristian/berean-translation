@@ -1,0 +1,52 @@
+{
+  "provenance": {
+    "model": "gpt-6-luna",
+    "request_id": "f1b8a773-cc53-44c5-9106-b52638d6cc40",
+    "response_id": "chatcmpl-F0iSwAxY4triqnLzjhLi2cA0hUofT",
+    "usage": {
+      "completion_tokens": 933,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 682,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 6360,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 5257,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 7293
+    }
+  },
+  "received_at": "2026-12-30T07:47:04+00:00",
+  "result": {
+    "findings": [
+      {
+        "location": "প্রথম অনুচ্ছেদ",
+        "severity": "minor",
+        "source_quote": "Night after night he felt conviction.",
+        "suggested_fix": "রাতের পর রাত তিনি নিজের পাপ সম্পর্কে গভীর বোধে আক্রান্ত হতে থাকেন।",
+        "translation_quote": "রাতের পর রাত তিনি পাপের ব্যাপারে অনুতাপবোধ করতে থাকেন।"
+      },
+      {
+        "location": "আধ্যাত্মিকতা-সংক্রান্ত উদ্ধৃতি",
+        "severity": "minor",
+        "source_quote": "the heart was unmoved",
+        "suggested_fix": "হৃদয় ছিল অবিচলিত/অস্পর্শিত",
+        "translation_quote": "হৃদয় ছিল অবিচল"
+      },
+      {
+        "location": "আধুনিক সুসমাচার প্রচার-সংক্রান্ত উদ্ধৃতি",
+        "severity": "minor",
+        "source_quote": "But with conviction absent it is fruitless.",
+        "suggested_fix": "কিন্তু পাপ সম্পর্কে গভীর বোধ না থাকলে তা নিষ্ফল।",
+        "translation_quote": "কিন্তু অনুতাপ জাগানোর বিষয়টি অনুপস্থিত থাকলে তা নিষ্ফল।"
+      }
+    ],
+    "findings_complete": true,
+    "passed": true,
+    "score": 96
+  }
+}

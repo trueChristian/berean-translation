@@ -1,0 +1,38 @@
+{
+  "provenance": {
+    "model": "gpt-6-luna",
+    "request_id": "95a40ea0-921a-4b6d-814b-7b87100b8921",
+    "response_id": "chatcmpl-F0iSwNMpUOeTiSi0K5i7DdwGWDfj7",
+    "usage": {
+      "completion_tokens": 892,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 715,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 5542,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 4439,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 6434
+    }
+  },
+  "received_at": "2026-12-30T07:47:06+00:00",
+  "result": {
+    "findings": [
+      {
+        "location": "第7段",
+        "severity": "major",
+        "source_quote": "we cannot help but notice how God worked outside of the ordinary and expected channels, where the human systems would have choked out the workings of God’s Spirit.",
+        "suggested_fix": "将相关句子改为：“我们不禁注意到，神如何在常规且意料之中的途径之外作工；人的体系本会扼杀神的灵在那些地方的作为。”",
+        "translation_quote": "不禁注意到，神如何在通常和意料之外的途径中作工；若按人的体系行事，神的灵的作为就会被扼杀。"
+      }
+    ],
+    "findings_complete": true,
+    "passed": false,
+    "score": 94
+  }
+}

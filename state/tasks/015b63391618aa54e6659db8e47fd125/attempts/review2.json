@@ -1,0 +1,32 @@
+{
+  "received_at": "2026-12-30T07:46:59+00:00",
+  "response": {
+    "content": "{\"findings\":[{\"location\":\"본문 마지막 인용문, 현대 전도에 관한 문장\",\"severity\":\"minor\",\"source_quote\":\"can by no means lead up to conviction of sin and result in a spiritual outcome\",\"suggested_fix\":\"죄를 깨닫게 하거나 영적인 열매를 낳는 데 결코 이르지 못합니다.\",\"translation_quote\":\"죄를 깨닫게 하거나 영적인 열매를 낳는 데 결코 이르지 못할 수 있습니다.\"}],\"findings_complete\":true,\"passed\":true,\"score\":98}",
+    "content_bytes": 482,
+    "content_evidence_truncated": false,
+    "content_sha256": "6e80d0ecbf99b61ce580223146c9f81c2440aacc507b873fcce8d8b1aa0c02d4",
+    "finish_reason": "stop",
+    "model": "gpt-6-luna",
+    "outcome": "structured_response",
+    "provider_failure": null,
+    "usage": {
+      "completion_tokens": 744,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 607,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 6054,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 4951,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 6798
+    }
+  },
+  "review_attempts": 1,
+  "stage": "review2",
+  "translation_attempts": 2
+}

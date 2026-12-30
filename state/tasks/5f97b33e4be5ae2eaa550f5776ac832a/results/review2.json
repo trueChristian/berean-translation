@@ -1,0 +1,38 @@
+{
+  "provenance": {
+    "model": "gpt-6-luna",
+    "request_id": "eb1b8606-5454-4d95-b09d-344986b86e80",
+    "response_id": "chatcmpl-F0iSwQUD4AYLqvJ3zcf6O3JqTw53j",
+    "usage": {
+      "completion_tokens": 902,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 760,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 8304,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 7201,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 9206
+    }
+  },
+  "received_at": "2026-12-30T07:47:03+00:00",
+  "result": {
+    "findings": [
+      {
+        "location": "Luke 11:9–10 quotation",
+        "severity": "major",
+        "source_quote": "“seek, and ye shall find”; “he that seeketh findeth”",
+        "suggested_fix": "Change the two instances of “mtaona” and “huona” to “mtapata” and “hupata,” respectively, so the quotation says that those who seek will find.",
+        "translation_quote": "“tafuteni, nanyi mtaona”; “naye atafutaye huona”"
+      }
+    ],
+    "findings_complete": true,
+    "passed": false,
+    "score": 93
+  }
+}

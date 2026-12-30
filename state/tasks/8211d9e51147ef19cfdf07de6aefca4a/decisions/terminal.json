@@ -1,0 +1,14 @@
+{
+  "findings": [
+    {
+      "location": "第7段",
+      "severity": "major",
+      "source_quote": "we cannot help but notice how God worked outside of the ordinary and expected channels, where the human systems would have choked out the workings of God’s Spirit.",
+      "suggested_fix": "将相关句子改为：“我们不禁注意到，神如何在常规且意料之中的途径之外作工；人的体系本会扼杀神的灵在那些地方的作为。”",
+      "translation_quote": "不禁注意到，神如何在通常和意料之外的途径中作工；若按人的体系行事，神的灵的作为就会被扼杀。"
+    }
+  ],
+  "outcome": "not_ready",
+  "reason": "Final review failed; a recovery continuation must pass admission",
+  "stage": "terminal"
+}

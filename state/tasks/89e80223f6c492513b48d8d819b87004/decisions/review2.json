@@ -1,0 +1,14 @@
+{
+  "findings": [
+    {
+      "location": "Metadata: section and title",
+      "severity": "minor",
+      "source_quote": "From the EDITOR; From the Editor",
+      "suggested_fix": "Use «DALL’EDITORE» for the section and «Dall’editore» for the title to preserve the source’s reference to the editor rather than the editorial office.",
+      "translation_quote": "Dalla REDAZIONE; Dalla redazione"
+    }
+  ],
+  "outcome": "quality_pass",
+  "reason": null,
+  "stage": "review2"
+}

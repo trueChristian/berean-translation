@@ -1,0 +1,21 @@
+{
+  "findings": [
+    {
+      "location": "Point 16, biblical list of plants",
+      "severity": "major",
+      "source_quote": "“camphire”",
+      "suggested_fix": "Replace «القنّبّ» with «الحنّاء» to render the plant name intended by “camphire.”",
+      "translation_quote": "«القنّبّ»"
+    },
+    {
+      "location": "Point 20, chiropractors",
+      "severity": "major",
+      "source_quote": "“others use a form of spiritism.”",
+      "suggested_fix": "Replace «شكلًا من الروحانية» with «شكلًا من استحضار الأرواح» to preserve the occult meaning of “spiritism.”",
+      "translation_quote": "«يستخدم آخرون شكلًا من الروحانية»"
+    }
+  ],
+  "outcome": "not_ready",
+  "reason": "Final review failed; a recovery continuation must pass admission",
+  "stage": "terminal"
+}

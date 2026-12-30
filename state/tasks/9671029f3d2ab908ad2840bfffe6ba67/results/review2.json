@@ -1,0 +1,45 @@
+{
+  "provenance": {
+    "model": "gpt-6-luna",
+    "request_id": "cd3cb537-1188-4cf3-931d-9f906e7f8ae8",
+    "response_id": "chatcmpl-F0iSwQ4MMAOcxPGBYtyO6MmO3xQUO",
+    "usage": {
+      "completion_tokens": 734,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 556,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 4911,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 3808,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 5645
+    }
+  },
+  "received_at": "2026-12-30T07:47:09+00:00",
+  "result": {
+    "findings": [
+      {
+        "location": "Overview section, paragraph on gospel songs",
+        "severity": "major",
+        "source_quote": "“replaces solemn worship with musical harangue”",
+        "suggested_fix": "सस्ते सुसमाचार गीत से बचने का प्रयास किया गया, जो गंभीर आराधना की जगह संगीतमय भाषणबाज़ी ले आता है।",
+        "translation_quote": "“सतही आराधना की जगह संगीतमय भाषणबाज़ी रखने वाले सस्ते सुसमाचार गीत”"
+      },
+      {
+        "location": "Overview heading",
+        "severity": "minor",
+        "source_quote": "“Overview”",
+        "suggested_fix": "“अवलोकन”",
+        "translation_quote": "“परिचय”"
+      }
+    ],
+    "findings_complete": true,
+    "passed": false,
+    "score": 92
+  }
+}

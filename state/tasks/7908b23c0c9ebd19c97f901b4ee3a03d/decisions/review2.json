@@ -1,0 +1,21 @@
+{
+  "findings": [
+    {
+      "location": "Dernière phrase de l’article",
+      "severity": "major",
+      "source_quote": "May God bless you and enable you to daily enjoy <em>The Christian’s Secret of A Happy Life.</em>",
+      "suggested_fix": "Que Dieu vous bénisse et vous permette de goûter chaque jour au <em>Secret d’une vie chrétienne heureuse.</em>",
+      "translation_quote": "Que Dieu vous bénisse et vous permette de goûter chaque jour au bonheur de <em>La vie chrétienne heureuse.</em>"
+    },
+    {
+      "location": "Citation du chapitre sur les difficultés liées à la foi, dernière phrase",
+      "severity": "major",
+      "source_quote": "You ought to be free, you can be free, you must be free!",
+      "suggested_fix": "Vous devez être libres, vous pouvez être libres, vous devez être libres !",
+      "translation_quote": "Vous devez être libres, vous pouvez être libres, vous serez libres !"
+    }
+  ],
+  "outcome": "quality_rejection",
+  "reason": null,
+  "stage": "review2"
+}

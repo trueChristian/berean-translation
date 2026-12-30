@@ -1,0 +1,52 @@
+{
+  "provenance": {
+    "model": "gpt-6-luna",
+    "request_id": "663a0387-46df-44d3-a277-0654cf2ed565",
+    "response_id": "chatcmpl-F0iSwKWWgdWhHyF8ubbSabb6D8Hjt",
+    "usage": {
+      "completion_tokens": 972,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 648,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 3717,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 2614,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 4689
+    }
+  },
+  "received_at": "2026-12-30T07:47:04+00:00",
+  "result": {
+    "findings": [
+      {
+        "location": "Абзац 2",
+        "severity": "minor",
+        "source_quote": "“made me feel pretty sheepish when comparing myself to them”",
+        "suggested_fix": "Заменить «почувствовал себя довольно малодушным» на «почувствовал себя довольно неловко» или «почувствовал себя пристыженным»: здесь речь о смущении при сравнении себя с ними, а не о недостатке мужества.",
+        "translation_quote": "«я почувствовал себя довольно малодушным, сравнивая себя с ними»"
+      },
+      {
+        "location": "Первый абзац",
+        "severity": "minor",
+        "source_quote": "“a 5-week course on Anabaptist History”",
+        "suggested_fix": "Написать «пятинедельный курс» без дефиса.",
+        "translation_quote": "«пяти-недельный курс»"
+      },
+      {
+        "location": "Подпись к изображению",
+        "severity": "minor",
+        "source_quote": "“The lives of the martyrs make mine feel sheepishly soft.”",
+        "suggested_fix": "Заменить «беспечна и мягка» на формулировку, передающую контраст с мягкой, удобной жизнью мучеников, например «кажется до стыда мягкой».",
+        "translation_quote": "«Жизнь мучеников заставляет меня чувствовать, насколько моя жизнь беспечна и мягка»"
+      }
+    ],
+    "findings_complete": true,
+    "passed": true,
+    "score": 96
+  }
+}

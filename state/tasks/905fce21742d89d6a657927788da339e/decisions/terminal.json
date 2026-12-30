@@ -1,0 +1,14 @@
+{
+  "findings": [
+    {
+      "location": "Mtu Maskini Mwenye Hekima, final sentence",
+      "severity": "major",
+      "source_quote": "“when he was lost at sea for fourteen days”",
+      "suggested_fix": "Replace “alipokuwa baharini kwa siku kumi na nne” with “alipopotea baharini kwa siku kumi na nne” to preserve that he was lost at sea.",
+      "translation_quote": "“alipokuwa baharini kwa siku kumi na nne”"
+    }
+  ],
+  "outcome": "not_ready",
+  "reason": "Final review failed; a recovery continuation must pass admission",
+  "stage": "terminal"
+}

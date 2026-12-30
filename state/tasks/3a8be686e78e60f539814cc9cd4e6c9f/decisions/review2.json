@@ -1,0 +1,14 @@
+{
+  "findings": [
+    {
+      "location": "Paragraph beginning “Men det går ännu längre …”",
+      "severity": "minor",
+      "source_quote": "“the dean of 20<sup>th</sup>-century charlatans.”",
+      "suggested_fix": "Ta bort den tomma markören <sup></sup> efter citatet.",
+      "translation_quote": "”1900-talets charlataners dekanus”<sup></sup>"
+    }
+  ],
+  "outcome": "quality_pass",
+  "reason": null,
+  "stage": "review2"
+}

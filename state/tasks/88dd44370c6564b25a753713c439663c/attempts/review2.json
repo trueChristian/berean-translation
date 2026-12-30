@@ -1,0 +1,32 @@
+{
+  "received_at": "2026-12-30T07:47:07+00:00",
+  "response": {
+    "content": "{\"findings\":[{\"location\":\"HTML, final author-note paragraph\",\"severity\":\"minor\",\"source_quote\":\"Andrew lives in Michigan with his parents and attends Allen County Christian Fellowship near Ft. Wayne, Indiana.\",\"suggested_fix\":\"Andrew vive nel Michigan con i suoi genitori e frequenta l’Allen County Christian Fellowship vicino a Fort Wayne, nell’Indiana.\",\"translation_quote\":\"Andrew vive nel Michigan con i suoi genitori e frequenta la Allen County Christian Fellowship vicino a Fort Wayne, nell’Indiana.\"}],\"findings_complete\":true,\"passed\":true,\"score\":99}",
+    "content_bytes": 565,
+    "content_evidence_truncated": false,
+    "content_sha256": "8d5916687c952e8b40bcec6d23dc3b39808757800789dd20186126c7e8e0e282",
+    "finish_reason": "stop",
+    "model": "gpt-6-luna",
+    "outcome": "structured_response",
+    "provider_failure": null,
+    "usage": {
+      "completion_tokens": 642,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 511,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 6404,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 5301,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 7046
+    }
+  },
+  "review_attempts": 2,
+  "stage": "review2",
+  "translation_attempts": 2
+}

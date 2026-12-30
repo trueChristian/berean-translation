@@ -1,0 +1,32 @@
+{
+  "received_at": "2026-12-30T07:47:01+00:00",
+  "response": {
+    "content": "{\"findings\":[{\"location\":\"HTML, paragraph beginning “En los años siguientes”\",\"severity\":\"minor\",\"source_quote\":\"“the signs of His Godly origin and deity”\",\"suggested_fix\":\"Replace “el origen divino y la deidad de él” with “su origen divino y su divinidad” for more natural Spanish.\",\"translation_quote\":\"“esas señales del origen divino y la deidad de él”\"},{\"location\":\"HTML, paragraph beginning “Además, hubo varios factores”\",\"severity\":\"minor\",\"source_quote\":\"“where were they to gain an ear to listen to their woes, and a mouth to approach God with their prayers?”\",\"suggested_fix\":\"For clearer Spanish, revise the closing question to “¿quién los escucharía en sus aflicciones y quién presentaría a Dios sus oraciones?”\",\"translation_quote\":\"“¿a quién podían acudir para que escuchara sus aflicciones y les ofreciera una voz con la que dirigirse a Dios en sus oraciones?”\"}],\"findings_complete\":true,\"passed\":true,\"score\":98}",
+    "content_bytes": 979,
+    "content_evidence_truncated": false,
+    "content_sha256": "7db2390d139b0e886df38464540d020e5c9604d4e3cfcd0e8731bca074d97d97",
+    "finish_reason": "stop",
+    "model": "gpt-6-luna",
+    "outcome": "structured_response",
+    "provider_failure": null,
+    "usage": {
+      "completion_tokens": 1087,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 847,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 8178,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 7075,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 9265
+    }
+  },
+  "review_attempts": 1,
+  "stage": "review2",
+  "translation_attempts": 2
+}

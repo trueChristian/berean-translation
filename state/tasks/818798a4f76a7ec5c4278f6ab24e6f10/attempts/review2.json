@@ -1,0 +1,32 @@
+{
+  "received_at": "2026-12-30T07:47:06+00:00",
+  "response": {
+    "content": "{\"findings\":[{\"location\":\"HTML, paragraph 5: Jerry’s morning chores\",\"severity\":\"minor\",\"source_quote\":\"go to the barn, clean staffs, feed animals\",\"suggested_fix\":\"Sostituire «pulire gli attrezzi» con «pulire le stalle», se «staffs» è un refuso per «stalls» nel testo originale.\",\"translation_quote\":\"andare nella stalla, pulire gli attrezzi, dar da mangiare agli animali\"}],\"findings_complete\":true,\"passed\":true,\"score\":98}",
+    "content_bytes": 437,
+    "content_evidence_truncated": false,
+    "content_sha256": "ae23c362619ab1c16dc396b6e2de79119938989c5f89c009ffa83b48056e16ae",
+    "finish_reason": "stop",
+    "model": "gpt-6-luna",
+    "outcome": "structured_response",
+    "provider_failure": null,
+    "usage": {
+      "completion_tokens": 633,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 503,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 4307,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 4304,
+        "cached_tokens": 0
+      },
+      "total_tokens": 4940
+    }
+  },
+  "review_attempts": 2,
+  "stage": "review2",
+  "translation_attempts": 2
+}

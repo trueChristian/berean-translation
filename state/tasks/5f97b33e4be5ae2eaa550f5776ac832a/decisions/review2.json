@@ -1,0 +1,14 @@
+{
+  "findings": [
+    {
+      "location": "Luke 11:9–10 quotation",
+      "severity": "major",
+      "source_quote": "“seek, and ye shall find”; “he that seeketh findeth”",
+      "suggested_fix": "Change the two instances of “mtaona” and “huona” to “mtapata” and “hupata,” respectively, so the quotation says that those who seek will find.",
+      "translation_quote": "“tafuteni, nanyi mtaona”; “naye atafutaye huona”"
+    }
+  ],
+  "outcome": "quality_rejection",
+  "reason": null,
+  "stage": "review2"
+}

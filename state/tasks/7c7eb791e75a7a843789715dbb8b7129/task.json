@@ -5,7 +5,6 @@
   "autonomous_recovery": false,
   "base_html_sha256": null,
   "base_metadata_sha256": null,
-  "batch": "f39b942febcc4f3588e0713c4169638e",
   "campaign": "auto-7b6003d0ed86329482c50ebb2647951fb6a770eaa0f8e522466c5afc2e0a1b2e",
   "created_at": "2026-12-04T12:24:36+00:00",
   "events": [
@@ -48,18 +47,40 @@
         },
         "total_tokens": 7055
       }
+    },
+    {
+      "model": "gpt-6-luna",
+      "stage": "review2",
+      "usage": {
+        "completion_tokens": 789,
+        "completion_tokens_details": {
+          "accepted_prediction_tokens": 0,
+          "audio_tokens": 0,
+          "reasoning_tokens": 640,
+          "rejected_prediction_tokens": 0
+        },
+        "prompt_tokens": 5051,
+        "prompt_tokens_details": {
+          "audio_tokens": 0,
+          "cache_write_tokens": 3948,
+          "cached_tokens": 1100
+        },
+        "total_tokens": 5840
+      }
     }
   ],
-  "failure_kind": "structured_response",
+  "failure": "Final review failed; a recovery continuation must pass admission",
+  "failure_kind": "quality_rejection",
   "findings": [
     {
-      "location": "HTML/metadata contract",
-      "severity": "critical",
-      "source_quote": "",
-      "suggested_fix": "HTML structure, IDs, links, or immutable attributes changed; first difference at signature[8]: source /article[1]/p[1]/em[2] ('start', 'em', ()); translation /article[1]/p[1] ('end', 'p')",
-      "translation_quote": ""
+      "location": "要点八",
+      "severity": "major",
+      "source_quote": "“yet I would neglect no endeavors, to have higher principles infused into them.”",
+      "suggested_fix": "将“然而，我也不会忽略任何努力，不让更高的原则灌输到他们心中”改为“然而，我也不会放过任何努力把更高的原则灌输到他们心中”。",
+      "translation_quote": "“然而，我也不会忽略任何努力，不让更高的原则灌输到他们心中。”"
     }
   ],
+  "finished_at": "2026-12-30T07:47:05+00:00",
   "id": "7c7eb791e75a7a843789715dbb8b7129",
   "issue_id": "5f14401b-358f-4995-8dfe-a5c590c7cf33",
   "language": "cmn",
@@ -148,9 +169,11 @@
     }
   },
   "protected": false,
+  "quality_score": 92,
   "rejection_reason": "Audit the full candidate against the authoritative English and substantiate each finding",
   "review_attempts": 1,
   "review_model": "gpt-6-luna",
+  "review_model_actual": "gpt-6-luna",
   "source_snapshot": "state/sources/bbc79b9e7e69b18a5cc2b20f755a60f39373bed9f0040fd137912b0bb6b55cd9.json",
   "stage": "review2",
   "stage_budget": {
@@ -166,7 +189,7 @@
     "total_reserved_usd": 0.087944,
     "version": 1
   },
-  "status": "in_batch",
+  "status": "not_ready",
   "translation_attempts": 2,
   "translation_key": "b97fa7bd2cdacb35b7bc2ba506990a4b222e31190c895ef672408c93dbb2ed75",
   "translation_model_actual": "gpt-6-luna"

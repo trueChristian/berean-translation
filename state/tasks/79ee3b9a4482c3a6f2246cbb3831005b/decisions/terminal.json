@@ -1,0 +1,21 @@
+{
+  "findings": [
+    {
+      "location": "Paragraph beginning “When God created this world”",
+      "severity": "major",
+      "source_quote": "“we in the 21st century would need coal”",
+      "suggested_fix": "Replace the century wording with “אנחנו, בני המאה ה־21, נזדקק לפחם” and remove the superscript attached to the numeral; the source has no footnote here.",
+      "translation_quote": "“אנחנו, בני המאה ה-2<sup>1</sup>, נזדקק לפחם”"
+    },
+    {
+      "location": "Paragraph beginning “Then you spot that old fallen oak”",
+      "severity": "minor",
+      "source_quote": "“The outer two inches are pretty soft”",
+      "suggested_fix": "Translate the measurement rather than describing layers, for example: “שני האינץ' החיצוניים רכים למדי”.",
+      "translation_quote": "“שתי השכבות החיצוניות רכות למדי”"
+    }
+  ],
+  "outcome": "not_ready",
+  "reason": "Final review failed; a recovery continuation must pass admission",
+  "stage": "terminal"
+}

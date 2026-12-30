@@ -5,7 +5,6 @@
   "autonomous_recovery": false,
   "base_html_sha256": null,
   "base_metadata_sha256": null,
-  "batch": "f39b942febcc4f3588e0713c4169638e",
   "campaign": "auto-7b6003d0ed86329482c50ebb2647951fb6a770eaa0f8e522466c5afc2e0a1b2e",
   "created_at": "2026-12-04T12:24:36+00:00",
   "events": [
@@ -48,18 +47,53 @@
         },
         "total_tokens": 5146
       }
+    },
+    {
+      "model": "gpt-6-luna",
+      "stage": "review2",
+      "usage": {
+        "completion_tokens": 972,
+        "completion_tokens_details": {
+          "accepted_prediction_tokens": 0,
+          "audio_tokens": 0,
+          "reasoning_tokens": 648,
+          "rejected_prediction_tokens": 0
+        },
+        "prompt_tokens": 3717,
+        "prompt_tokens_details": {
+          "audio_tokens": 0,
+          "cache_write_tokens": 2614,
+          "cached_tokens": 1100
+        },
+        "total_tokens": 4689
+      }
     }
   ],
   "failure_kind": "structured_response",
   "findings": [
     {
-      "location": "HTML/metadata contract",
-      "severity": "critical",
-      "source_quote": "",
-      "suggested_fix": "HTML structure, IDs, links, or immutable attributes changed; first difference at signature[23]: source /article[1]/p[8]/sup[1] ('start', 'sup', ()); translation /article[1]/p[8] ('end', 'p')",
-      "translation_quote": ""
+      "location": "Абзац 2",
+      "severity": "minor",
+      "source_quote": "“made me feel pretty sheepish when comparing myself to them”",
+      "suggested_fix": "Заменить «почувствовал себя довольно малодушным» на «почувствовал себя довольно неловко» или «почувствовал себя пристыженным»: здесь речь о смущении при сравнении себя с ними, а не о недостатке мужества.",
+      "translation_quote": "«я почувствовал себя довольно малодушным, сравнивая себя с ними»"
+    },
+    {
+      "location": "Первый абзац",
+      "severity": "minor",
+      "source_quote": "“a 5-week course on Anabaptist History”",
+      "suggested_fix": "Написать «пятинедельный курс» без дефиса.",
+      "translation_quote": "«пяти-недельный курс»"
+    },
+    {
+      "location": "Подпись к изображению",
+      "severity": "minor",
+      "source_quote": "“The lives of the martyrs make mine feel sheepishly soft.”",
+      "suggested_fix": "Заменить «беспечна и мягка» на формулировку, передающую контраст с мягкой, удобной жизнью мучеников, например «кажется до стыда мягкой».",
+      "translation_quote": "«Жизнь мучеников заставляет меня чувствовать, насколько моя жизнь беспечна и мягка»"
     }
   ],
+  "finished_at": "2026-12-30T07:47:04+00:00",
   "id": "6ebc2968abf530cf39e30363d3c96f36",
   "issue_id": "5ba8507d-53a4-5863-9900-c3f62898ad44",
   "language": "rus",
@@ -148,9 +182,11 @@
     }
   },
   "protected": false,
+  "quality_score": 96,
   "rejection_reason": "Audit the full candidate against the authoritative English and substantiate each finding",
   "review_attempts": 1,
   "review_model": "gpt-6-luna",
+  "review_model_actual": "gpt-6-luna",
   "source_snapshot": "state/sources/960feac5d87326a319af22d03b1b0fdca20ab0446a42d713256fbb15167986c1.json",
   "stage": "review2",
   "stage_budget": {
@@ -166,7 +202,7 @@
     "total_reserved_usd": 0.08707,
     "version": 1
   },
-  "status": "in_batch",
+  "status": "complete",
   "translation_attempts": 2,
   "translation_key": "564117b39b3e784698e45219cb05572bcc34f94bc57d2f493a9573e7b2fee80b",
   "translation_model_actual": "gpt-6-luna"

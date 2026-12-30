@@ -1,0 +1,32 @@
+{
+  "received_at": "2026-12-30T07:47:03+00:00",
+  "response": {
+    "content": "{\"findings\":[{\"location\":\"Article, opening paragraph\",\"severity\":\"minor\",\"source_quote\":\"“...being placed in the Garden of Eden on the sixth day of this universe’s existence, just like Adam did in the Bible.”\",\"suggested_fix\":\"“...kuwekwa katika Bustani ya Edeni siku ya sita ya kuwapo kwa ulimwengu huu, kama Adamu anavyosimuliwa katika Biblia.”\",\"translation_quote\":\"“...kuwekwa katika Bustani ya Edeni siku ya sita ya kuwapo kwa ulimwengu huu, kama vile Adamu alivyowekwa katika Biblia.”\"}],\"findings_complete\":true,\"passed\":true,\"score\":97}",
+    "content_bytes": 558,
+    "content_evidence_truncated": false,
+    "content_sha256": "239a977a9cf4634d8095e28521a2e4be6f55a0be0a9d0b78126724dfeccfc706",
+    "finish_reason": "stop",
+    "model": "gpt-6-luna",
+    "outcome": "structured_response",
+    "provider_failure": null,
+    "usage": {
+      "completion_tokens": 664,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 512,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 8596,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 7493,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 9260
+    }
+  },
+  "review_attempts": 1,
+  "stage": "review2",
+  "translation_attempts": 2
+}

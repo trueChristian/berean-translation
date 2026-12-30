@@ -5,7 +5,6 @@
   "autonomous_recovery": false,
   "base_html_sha256": null,
   "base_metadata_sha256": null,
-  "batch": "f39b942febcc4f3588e0713c4169638e",
   "campaign": "auto-7b6003d0ed86329482c50ebb2647951fb6a770eaa0f8e522466c5afc2e0a1b2e",
   "created_at": "2026-12-04T12:24:35+00:00",
   "events": [
@@ -68,18 +67,31 @@
         },
         "total_tokens": 15035
       }
+    },
+    {
+      "model": "gpt-6-luna",
+      "stage": "review2",
+      "usage": {
+        "completion_tokens": 514,
+        "completion_tokens_details": {
+          "accepted_prediction_tokens": 0,
+          "audio_tokens": 0,
+          "reasoning_tokens": 482,
+          "rejected_prediction_tokens": 0
+        },
+        "prompt_tokens": 10130,
+        "prompt_tokens_details": {
+          "audio_tokens": 0,
+          "cache_write_tokens": 9027,
+          "cached_tokens": 1100
+        },
+        "total_tokens": 10644
+      }
     }
   ],
   "failure_kind": "structured_response",
-  "findings": [
-    {
-      "location": "Prima testimonianza, paragrafo sul lavoro nei campi e i 300 monticelli",
-      "severity": "major",
-      "source_quote": "“I raised 300 yam mounds”",
-      "suggested_fix": "Sostituisci «300 monticelli per le patate dolci» con «300 monticelli per gli ignami» (o «per le patate yam»), mantenendo il numero e il confronto.",
-      "translation_quote": "«avevo preparato 300 monticelli per le patate dolci»"
-    }
-  ],
+  "findings": [],
+  "finished_at": "2026-12-30T07:47:05+00:00",
   "id": "7c15e65cae13a7062aee4a425964b2a6",
   "issue_id": "58e5607a-c1e0-472f-9c84-1527f23cc887",
   "language": "ita",
@@ -168,7 +180,7 @@
     }
   },
   "protected": false,
-  "quality_score": 93,
+  "quality_score": 99,
   "rejection_reason": "Audit the full candidate against the authoritative English and substantiate each finding",
   "review_attempts": 2,
   "review_model": "gpt-6-luna",
@@ -188,7 +200,7 @@
     "total_reserved_usd": 0.091034,
     "version": 1
   },
-  "status": "in_batch",
+  "status": "complete",
   "translation_attempts": 2,
   "translation_key": "be0603771d6a287f67de0163da833a608711db94c144daaebda6cb5485b5ab38",
   "translation_model_actual": "gpt-6-luna"

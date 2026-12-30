@@ -5,7 +5,6 @@
   "autonomous_recovery": false,
   "base_html_sha256": null,
   "base_metadata_sha256": null,
-  "batch": "f39b942febcc4f3588e0713c4169638e",
   "campaign": "auto-7b6003d0ed86329482c50ebb2647951fb6a770eaa0f8e522466c5afc2e0a1b2e",
   "created_at": "2026-12-04T12:24:35+00:00",
   "events": [
@@ -68,18 +67,39 @@
         },
         "total_tokens": 5831
       }
+    },
+    {
+      "model": "gpt-6-luna",
+      "stage": "review2",
+      "usage": {
+        "completion_tokens": 633,
+        "completion_tokens_details": {
+          "accepted_prediction_tokens": 0,
+          "audio_tokens": 0,
+          "reasoning_tokens": 503,
+          "rejected_prediction_tokens": 0
+        },
+        "prompt_tokens": 4307,
+        "prompt_tokens_details": {
+          "audio_tokens": 0,
+          "cache_write_tokens": 4304,
+          "cached_tokens": 0
+        },
+        "total_tokens": 4940
+      }
     }
   ],
   "failure_kind": "structured_response",
   "findings": [
     {
-      "location": "HTML, paragrafo 5",
-      "severity": "major",
-      "source_quote": "Jerry doveva alzarsi presto, andare nella stalla, clean staffs",
-      "suggested_fix": "Jerry doveva alzarsi presto, andare nella stalla, pulire gli attrezzi",
-      "translation_quote": "Jerry doveva alzarsi presto, andare nella stalla, pulire le stalle"
+      "location": "HTML, paragraph 5: Jerry’s morning chores",
+      "severity": "minor",
+      "source_quote": "go to the barn, clean staffs, feed animals",
+      "suggested_fix": "Sostituire «pulire gli attrezzi» con «pulire le stalle», se «staffs» è un refuso per «stalls» nel testo originale.",
+      "translation_quote": "andare nella stalla, pulire gli attrezzi, dar da mangiare agli animali"
     }
   ],
+  "finished_at": "2026-12-30T07:47:06+00:00",
   "id": "818798a4f76a7ec5c4278f6ab24e6f10",
   "issue_id": "5a267233-b126-4092-a82b-2cd2ed4884af",
   "language": "ita",
@@ -168,7 +188,7 @@
     }
   },
   "protected": false,
-  "quality_score": 93,
+  "quality_score": 98,
   "rejection_reason": "Audit the full candidate against the authoritative English and substantiate each finding",
   "review_attempts": 2,
   "review_model": "gpt-6-luna",
@@ -188,7 +208,7 @@
     "total_reserved_usd": 0.08736,
     "version": 1
   },
-  "status": "in_batch",
+  "status": "complete",
   "translation_attempts": 2,
   "translation_key": "e1e174bc8122b64eb95fc36f211734f638ee967286c1aab713f6b29d9317000d",
   "translation_model_actual": "gpt-6-luna"

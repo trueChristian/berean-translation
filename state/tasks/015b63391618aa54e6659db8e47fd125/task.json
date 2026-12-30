@@ -5,7 +5,6 @@
   "autonomous_recovery": false,
   "base_html_sha256": null,
   "base_metadata_sha256": null,
-  "batch": "f39b942febcc4f3588e0713c4169638e",
   "campaign": "auto-7b6003d0ed86329482c50ebb2647951fb6a770eaa0f8e522466c5afc2e0a1b2e",
   "created_at": "2026-12-04T12:24:37+00:00",
   "events": [
@@ -48,18 +47,39 @@
         },
         "total_tokens": 8769
       }
+    },
+    {
+      "model": "gpt-6-luna",
+      "stage": "review2",
+      "usage": {
+        "completion_tokens": 744,
+        "completion_tokens_details": {
+          "accepted_prediction_tokens": 0,
+          "audio_tokens": 0,
+          "reasoning_tokens": 607,
+          "rejected_prediction_tokens": 0
+        },
+        "prompt_tokens": 6054,
+        "prompt_tokens_details": {
+          "audio_tokens": 0,
+          "cache_write_tokens": 4951,
+          "cached_tokens": 1100
+        },
+        "total_tokens": 6798
+      }
     }
   ],
   "failure_kind": "structured_response",
   "findings": [
     {
-      "location": "HTML/metadata contract",
-      "severity": "critical",
-      "source_quote": "",
-      "suggested_fix": "HTML structure, IDs, links, or immutable attributes changed; first difference at signature[19]: source /article[1]/p[5]/em[1] ('start', 'em', ()); translation /article[1]/p[5] ('end', 'p')",
-      "translation_quote": ""
+      "location": "본문 마지막 인용문, 현대 전도에 관한 문장",
+      "severity": "minor",
+      "source_quote": "can by no means lead up to conviction of sin and result in a spiritual outcome",
+      "suggested_fix": "죄를 깨닫게 하거나 영적인 열매를 낳는 데 결코 이르지 못합니다.",
+      "translation_quote": "죄를 깨닫게 하거나 영적인 열매를 낳는 데 결코 이르지 못할 수 있습니다."
     }
   ],
+  "finished_at": "2026-12-30T07:47:00+00:00",
   "id": "015b63391618aa54e6659db8e47fd125",
   "issue_id": "5f14401b-358f-4995-8dfe-a5c590c7cf33",
   "language": "kor",
@@ -148,9 +168,11 @@
     }
   },
   "protected": false,
+  "quality_score": 98,
   "rejection_reason": "Audit the full candidate against the authoritative English and substantiate each finding",
   "review_attempts": 1,
   "review_model": "gpt-6-luna",
+  "review_model_actual": "gpt-6-luna",
   "source_snapshot": "state/sources/20e31427c44e14bc014bde3baa531e56fb07b946c5eba32e3c74e79248356aa9.json",
   "stage": "review2",
   "stage_budget": {
@@ -166,7 +188,7 @@
     "total_reserved_usd": 0.088255,
     "version": 1
   },
-  "status": "in_batch",
+  "status": "complete",
   "translation_attempts": 2,
   "translation_key": "9981dca71c709543d391aa42619fe81b5423c0d4f64b6855e7f6600a48822c9f",
   "translation_model_actual": "gpt-6-luna"

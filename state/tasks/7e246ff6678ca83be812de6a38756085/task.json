@@ -5,7 +5,6 @@
   "autonomous_recovery": false,
   "base_html_sha256": null,
   "base_metadata_sha256": null,
-  "batch": "f39b942febcc4f3588e0713c4169638e",
   "campaign": "auto-7b6003d0ed86329482c50ebb2647951fb6a770eaa0f8e522466c5afc2e0a1b2e",
   "created_at": "2026-12-04T12:24:36+00:00",
   "events": [
@@ -68,18 +67,31 @@
         },
         "total_tokens": 6376
       }
+    },
+    {
+      "model": "gpt-6-luna",
+      "stage": "review2",
+      "usage": {
+        "completion_tokens": 523,
+        "completion_tokens_details": {
+          "accepted_prediction_tokens": 0,
+          "audio_tokens": 0,
+          "reasoning_tokens": 491,
+          "rejected_prediction_tokens": 0
+        },
+        "prompt_tokens": 4361,
+        "prompt_tokens_details": {
+          "audio_tokens": 0,
+          "cache_write_tokens": 3258,
+          "cached_tokens": 1100
+        },
+        "total_tokens": 4884
+      }
     }
   ],
   "failure_kind": "structured_response",
-  "findings": [
-    {
-      "location": "HTML, paragraph beginning «Η αυτολύπηση είναι μακράν...»",
-      "severity": "major",
-      "source_quote": "“a founding chair of Common Cause”",
-      "suggested_fix": "Αυτή η σύνοψη είναι του Τζον Γ. Γκάρντνερ, προέδρου του Ιδρύματος Carnegie, ιδρυτικού προέδρου του διοικητικού συμβουλίου της Common Cause και υπουργού Υγείας, Παιδείας και Πρόνοιας.",
-      "translation_quote": "«ιδρυτικού προέδρου της Common Cause»"
-    }
-  ],
+  "findings": [],
+  "finished_at": "2026-12-30T07:47:05+00:00",
   "id": "7e246ff6678ca83be812de6a38756085",
   "issue_id": "5ba8507d-53a4-5863-9900-c3f62898ad44",
   "language": "ell",
@@ -168,7 +180,7 @@
     }
   },
   "protected": false,
-  "quality_score": 94,
+  "quality_score": 99,
   "rejection_reason": "Audit the full candidate against the authoritative English and substantiate each finding",
   "review_attempts": 2,
   "review_model": "gpt-6-luna",
@@ -188,7 +200,7 @@
     "total_reserved_usd": 0.087074,
     "version": 1
   },
-  "status": "in_batch",
+  "status": "complete",
   "translation_attempts": 2,
   "translation_key": "31389bc74d9ca098df9de5ad631ec07075e6a446f3ea724e8ce1e06cacc0492b",
   "translation_model_actual": "gpt-6-luna"

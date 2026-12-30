@@ -5,7 +5,6 @@
   "autonomous_recovery": false,
   "base_html_sha256": null,
   "base_metadata_sha256": null,
-  "batch": "f39b942febcc4f3588e0713c4169638e",
   "campaign": "auto-7b6003d0ed86329482c50ebb2647951fb6a770eaa0f8e522466c5afc2e0a1b2e",
   "created_at": "2026-12-04T12:24:36+00:00",
   "events": [
@@ -48,18 +47,47 @@
         },
         "total_tokens": 18974
       }
+    },
+    {
+      "model": "gpt-6-luna",
+      "stage": "review2",
+      "usage": {
+        "completion_tokens": 1018,
+        "completion_tokens_details": {
+          "accepted_prediction_tokens": 0,
+          "audio_tokens": 0,
+          "reasoning_tokens": 834,
+          "rejected_prediction_tokens": 0
+        },
+        "prompt_tokens": 12704,
+        "prompt_tokens_details": {
+          "audio_tokens": 0,
+          "cache_write_tokens": 11601,
+          "cached_tokens": 1100
+        },
+        "total_tokens": 13722
+      }
     }
   ],
-  "failure_kind": "structured_response",
+  "failure": "Final review failed; a recovery continuation must pass admission",
+  "failure_kind": "quality_rejection",
   "findings": [
     {
-      "location": "HTML/metadata contract",
-      "severity": "critical",
-      "source_quote": "",
-      "suggested_fix": "HTML structure, IDs, links, or immutable attributes changed; first difference at signature[20]: source /article[1]/p[9]/strong[1] ('start', 'strong', ()); translation /article[1]/p[9] ('end', 'p')",
-      "translation_quote": ""
+      "location": "Point 16, biblical list of plants",
+      "severity": "major",
+      "source_quote": "“camphire”",
+      "suggested_fix": "Replace «القنّبّ» with «الحنّاء» to render the plant name intended by “camphire.”",
+      "translation_quote": "«القنّبّ»"
+    },
+    {
+      "location": "Point 20, chiropractors",
+      "severity": "major",
+      "source_quote": "“others use a form of spiritism.”",
+      "suggested_fix": "Replace «شكلًا من الروحانية» with «شكلًا من استحضار الأرواح» to preserve the occult meaning of “spiritism.”",
+      "translation_quote": "«يستخدم آخرون شكلًا من الروحانية»"
     }
   ],
+  "finished_at": "2026-12-30T07:47:02+00:00",
   "id": "3ae23a0eb9fedb499090532896cfacaf",
   "issue_id": "5b37aca8-4c81-5079-80f9-33af1c139beb",
   "language": "ara",
@@ -148,9 +176,11 @@
     }
   },
   "protected": false,
+  "quality_score": 92,
   "rejection_reason": "Audit the full candidate against the authoritative English and substantiate each finding",
   "review_attempts": 1,
   "review_model": "gpt-6-luna",
+  "review_model_actual": "gpt-6-luna",
   "source_snapshot": "state/sources/b54d3f628425a698fbfa0b812484a38c8a37f481679c27d3c38a3c9279f9b63e.json",
   "stage": "review2",
   "stage_budget": {
@@ -166,7 +196,7 @@
     "total_reserved_usd": 0.129076,
     "version": 1
   },
-  "status": "in_batch",
+  "status": "not_ready",
   "translation_attempts": 2,
   "translation_key": "f9ce01e9481ef7fd15de40f092892d57626f0060453fa06f0ddfa2a9c90bc75b",
   "translation_model_actual": "gpt-6-luna"

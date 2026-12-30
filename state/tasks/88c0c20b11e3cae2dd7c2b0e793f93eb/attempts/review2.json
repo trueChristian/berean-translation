@@ -1,0 +1,32 @@
+{
+  "received_at": "2026-12-30T07:47:07+00:00",
+  "response": {
+    "content": "{\"findings\":[{\"location\":\"Paragraph 3, sentence beginning “אני פוגש אותם”\",\"severity\":\"minor\",\"source_quote\":\"I meet them by the hundreds as I travel.\",\"suggested_fix\":\"אני פוגש מאות מהם כשאני נוסע.\",\"translation_quote\":\"אני פוגש אותם במאותיי כשאני נוסע.\"}],\"findings_complete\":true,\"passed\":true,\"score\":98}",
+    "content_bytes": 373,
+    "content_evidence_truncated": false,
+    "content_sha256": "ec66a28efded30b953bbf56b7607d6c97b4025d387c14f50ee9ad17bfcb20864",
+    "finish_reason": "stop",
+    "model": "gpt-6-luna",
+    "outcome": "structured_response",
+    "provider_failure": null,
+    "usage": {
+      "completion_tokens": 609,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 511,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 4958,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 3855,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 5567
+    }
+  },
+  "review_attempts": 2,
+  "stage": "review2",
+  "translation_attempts": 2
+}

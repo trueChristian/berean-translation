@@ -1,0 +1,14 @@
+{
+  "findings": [
+    {
+      "location": "HTML, абзац 6",
+      "severity": "minor",
+      "source_quote": "which not only has not been proven and tried and found true in the holy warfare",
+      "suggested_fix": "Заменить на: «которые не только не были испытаны, проверены и признаны верными в святой войне»",
+      "translation_quote": "которые не только не были испытаны и проверены в святой войне"
+    }
+  ],
+  "outcome": "quality_pass",
+  "reason": null,
+  "stage": "review2"
+}

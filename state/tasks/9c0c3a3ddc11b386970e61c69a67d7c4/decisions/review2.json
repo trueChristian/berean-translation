@@ -1,0 +1,14 @@
+{
+  "findings": [
+    {
+      "location": "Punkt 10, underpunkten om örtmedelsföretag",
+      "severity": "major",
+      "source_quote": "“macerates fresh organic herbs to make life-sustaining tinctures”",
+      "suggested_fix": "Byt ”finfördela” mot ”macererar”, till exempel: ”macererar färska ekologiska örter för att framställa livsuppehållande tinkturer”.",
+      "translation_quote": "“finfördela färska ekologiska örter för att framställa livsuppehållande tinkturer”"
+    }
+  ],
+  "outcome": "quality_rejection",
+  "reason": null,
+  "stage": "review2"
+}

@@ -1,0 +1,14 @@
+{
+  "findings": [
+    {
+      "location": "HTML, section « La tentation », citation de Genèse 25:30-32",
+      "severity": "major",
+      "source_quote": "…feed me, I pray thee, with that same red pottage; for I am faint…",
+      "suggested_fix": "Remplacer la formulation fautive par « …donne-moi, je te prie, de ce ragoût rouge, car je suis épuisé… »",
+      "translation_quote": "…donne-moi, je te prie, de ce roux, de ce roux rouge, car je suis épuisé…"
+    }
+  ],
+  "outcome": "not_ready",
+  "reason": "Final review failed; a recovery continuation must pass admission",
+  "stage": "terminal"
+}

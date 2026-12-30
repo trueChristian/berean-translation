@@ -5,7 +5,6 @@
   "autonomous_recovery": false,
   "base_html_sha256": null,
   "base_metadata_sha256": null,
-  "batch": "f39b942febcc4f3588e0713c4169638e",
   "campaign": "auto-7b6003d0ed86329482c50ebb2647951fb6a770eaa0f8e522466c5afc2e0a1b2e",
   "created_at": "2026-12-04T12:24:36+00:00",
   "events": [
@@ -68,18 +67,39 @@
         },
         "total_tokens": 12877
       }
+    },
+    {
+      "model": "gpt-6-luna",
+      "stage": "review2",
+      "usage": {
+        "completion_tokens": 611,
+        "completion_tokens_details": {
+          "accepted_prediction_tokens": 0,
+          "audio_tokens": 0,
+          "reasoning_tokens": 507,
+          "rejected_prediction_tokens": 0
+        },
+        "prompt_tokens": 8713,
+        "prompt_tokens_details": {
+          "audio_tokens": 0,
+          "cache_write_tokens": 7610,
+          "cached_tokens": 1100
+        },
+        "total_tokens": 9324
+      }
     }
   ],
   "failure_kind": "structured_response",
   "findings": [
     {
-      "location": "HTML, paragraph under “चीज़ों को पहले से पुराना बनाकर रचना”",
-      "severity": "major",
-      "source_quote": "“young earth creationism”",
-      "suggested_fix": "इस पद को “युवा-पृथ्वी सृष्टिवाद” करें, ताकि इसका अर्थ “young earth” रहे, “new earth” नहीं।",
-      "translation_quote": "“नई पृथ्वी सृष्टिवाद”"
+      "location": "प्राकृतिक विज्ञान की सीमाएँ, पहला अनुच्छेद",
+      "severity": "minor",
+      "source_quote": "“or even the soulish parts of man”",
+      "suggested_fix": "“यहाँ तक कि मनुष्य के आत्मा-संबंधी पक्षों”",
+      "translation_quote": "“यहाँ तक कि मनुष्य के आत्मिक पक्षों”"
     }
   ],
+  "finished_at": "2026-12-30T07:47:08+00:00",
   "id": "8ccf503e3278d52e1706070b9601421c",
   "issue_id": "5ba8507d-53a4-5863-9900-c3f62898ad44",
   "language": "hin",
@@ -168,7 +188,7 @@
     }
   },
   "protected": false,
-  "quality_score": 94,
+  "quality_score": 98,
   "rejection_reason": "Audit the full candidate against the authoritative English and substantiate each finding",
   "review_attempts": 2,
   "review_model": "gpt-6-luna",
@@ -188,7 +208,7 @@
     "total_reserved_usd": 0.089665,
     "version": 1
   },
-  "status": "in_batch",
+  "status": "complete",
   "translation_attempts": 2,
   "translation_key": "e4fd99180c04ba94cb951b173998aafe175b2b135115de819b95899773992d8b",
   "translation_model_actual": "gpt-6-luna"

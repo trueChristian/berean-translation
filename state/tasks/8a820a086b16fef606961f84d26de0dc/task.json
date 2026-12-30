@@ -5,7 +5,6 @@
   "autonomous_recovery": false,
   "base_html_sha256": null,
   "base_metadata_sha256": null,
-  "batch": "f39b942febcc4f3588e0713c4169638e",
   "campaign": "auto-7b6003d0ed86329482c50ebb2647951fb6a770eaa0f8e522466c5afc2e0a1b2e",
   "created_at": "2026-12-04T12:24:36+00:00",
   "events": [
@@ -48,18 +47,68 @@
         },
         "total_tokens": 20760
       }
+    },
+    {
+      "model": "gpt-6-luna",
+      "stage": "review2",
+      "usage": {
+        "completion_tokens": 1408,
+        "completion_tokens_details": {
+          "accepted_prediction_tokens": 0,
+          "audio_tokens": 0,
+          "reasoning_tokens": 902,
+          "rejected_prediction_tokens": 0
+        },
+        "prompt_tokens": 13855,
+        "prompt_tokens_details": {
+          "audio_tokens": 0,
+          "cache_write_tokens": 12752,
+          "cached_tokens": 1100
+        },
+        "total_tokens": 15263
+      }
     }
   ],
-  "failure_kind": "structured_response",
+  "failure": "Final review failed; a recovery continuation must pass admission",
+  "failure_kind": "quality_rejection",
   "findings": [
     {
-      "location": "HTML/metadata contract",
-      "severity": "critical",
-      "source_quote": "",
-      "suggested_fix": "HTML structure, IDs, links, or immutable attributes changed; first difference at signature[14]: source /article[1]/blockquote[1]/p[3]/sup[1] ('start', 'sup', ()); translation /article[1]/blockquote[1]/p[3] ('end', 'p')",
-      "translation_quote": ""
+      "location": "Quoted letter from S. S., paragraph beginning “Alle prestasjonene mine”",
+      "severity": "major",
+      "source_quote": "“I am graduating at the top of my class.”",
+      "suggested_fix": "Change «jeg uteksamineres blant de beste i klassen» to «jeg uteksamineres øverst i klassen» to preserve the claim that she is at the very top of her class.",
+      "translation_quote": "«jeg uteksamineres blant de beste i klassen»"
+    },
+    {
+      "location": "Quoted letter from S. S., paragraph beginning “Forresten er det eksamensuke”",
+      "severity": "major",
+      "source_quote": "“consigned myself to do nothing but wash the dishes and wait on daddy at home.”",
+      "suggested_fix": "Replace «vente på pappa hjemme» with «oppvarte pappa hjemme» so the line conveys serving him, not waiting for him.",
+      "translation_quote": "«vaske opp og vente på pappa hjemme»"
+    },
+    {
+      "location": "Reply to S. S., paragraph beginning “Du har bestemt deg for at når Bibelen taler”",
+      "severity": "major",
+      "source_quote": "“being keepers at home (Ti. 2:5)”",
+      "suggested_fix": "Replace «være huslige» with «holde seg hjemme» or another expression that preserves the source’s specific claim about women being at home.",
+      "translation_quote": "«være huslige (Tit 2:5)»"
+    },
+    {
+      "location": "Reply to the concerned brother, paragraph beginning “Først og fremst, takk”",
+      "severity": "minor",
+      "source_quote": "“bigoted, cross-eyed Pharisees of the first degree”",
+      "suggested_fix": "Replace «skjeggete» with «skjeløyde» to retain the source’s description.",
+      "translation_quote": "«trangsynte, skjeggete fariseere av første klasse»"
+    },
+    {
+      "location": "Quoted email from the concerned brother, paragraph beginning “Dette førte meg til et helt nytt nivå”",
+      "severity": "minor",
+      "source_quote": "“realize our coal black sinfulness”",
+      "suggested_fix": "For grammatical clarity, change «hvor kullsvart syndige vi er» to «hvor kullsvarte syndere vi er».",
+      "translation_quote": "«innse hvor kullsvart syndige vi er»"
     }
   ],
+  "finished_at": "2026-12-30T07:47:08+00:00",
   "id": "8a820a086b16fef606961f84d26de0dc",
   "issue_id": "5ba8507d-53a4-5863-9900-c3f62898ad44",
   "language": "nob",
@@ -148,9 +197,11 @@
     }
   },
   "protected": false,
+  "quality_score": 91,
   "rejection_reason": "Audit the full candidate against the authoritative English and substantiate each finding",
   "review_attempts": 1,
   "review_model": "gpt-6-luna",
+  "review_model_actual": "gpt-6-luna",
   "source_snapshot": "state/sources/ab74dc7778f095413d00e94312a98b345fcea40e959334f89b8d8c260e87eeb3.json",
   "stage": "review2",
   "stage_budget": {
@@ -166,7 +217,7 @@
     "total_reserved_usd": 0.129566,
     "version": 1
   },
-  "status": "in_batch",
+  "status": "not_ready",
   "translation_attempts": 2,
   "translation_key": "831c083607843ad010030a0923eccd8ccba89b3bd54a7d030200b178650ab16f",
   "translation_model_actual": "gpt-6-luna"

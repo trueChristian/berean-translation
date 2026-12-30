@@ -1,0 +1,32 @@
+{
+  "received_at": "2026-12-30T07:47:07+00:00",
+  "response": {
+    "content": "{\"findings\":[{\"location\":\"Metadata: section and title\",\"severity\":\"minor\",\"source_quote\":\"From the EDITOR; From the Editor\",\"suggested_fix\":\"Use «DALL’EDITORE» for the section and «Dall’editore» for the title to preserve the source’s reference to the editor rather than the editorial office.\",\"translation_quote\":\"Dalla REDAZIONE; Dalla redazione\"}],\"findings_complete\":true,\"passed\":true,\"score\":98}",
+    "content_bytes": 410,
+    "content_evidence_truncated": false,
+    "content_sha256": "ca97bf807d5be57030708dee26ab70a4602867beb071e354fac519c0d075aff5",
+    "finish_reason": "stop",
+    "model": "gpt-6-luna",
+    "outcome": "structured_response",
+    "provider_failure": null,
+    "usage": {
+      "completion_tokens": 865,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 747,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 3366,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 2263,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 4231
+    }
+  },
+  "review_attempts": 1,
+  "stage": "review2",
+  "translation_attempts": 2
+}

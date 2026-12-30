@@ -1,0 +1,32 @@
+{
+  "received_at": "2026-12-30T07:47:02+00:00",
+  "response": {
+    "content": "{\"findings\":[{\"location\":\"الخاتمة، الفقرة الأولى\",\"severity\":\"minor\",\"source_quote\":\"Many people are or have been innocently involved in radiesthesia.\",\"suggested_fix\":\"كثيرون ضالعون أو كانوا ضالعين في الراديستيزيا بحسن نية.\",\"translation_quote\":\"كثيرون ضالعون أو كانوا ضالعين في الراديستيزيا دون أن يدركوا ذلك.\"}],\"findings_complete\":true,\"passed\":true,\"score\":98}",
+    "content_bytes": 484,
+    "content_evidence_truncated": false,
+    "content_sha256": "f7125e050ef0f44fa81f19761e1396d08d16ee4eb39e1166cd3c253aab4afc74",
+    "finish_reason": "stop",
+    "model": "gpt-6-luna",
+    "outcome": "structured_response",
+    "provider_failure": null,
+    "usage": {
+      "completion_tokens": 766,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 643,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 10179,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 9076,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 10945
+    }
+  },
+  "review_attempts": 1,
+  "stage": "review2",
+  "translation_attempts": 2
+}

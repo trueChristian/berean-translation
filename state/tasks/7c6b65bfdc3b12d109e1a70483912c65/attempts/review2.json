@@ -1,0 +1,32 @@
+{
+  "received_at": "2026-12-30T07:47:05+00:00",
+  "response": {
+    "content": "{\"findings\":[{\"location\":\"Paragraf tentang uang yang dikirim untuk penggunaan pribadi\",\"severity\":\"minor\",\"source_quote\":\"“they belong to Him, whose I am, and whom I serve.”\",\"suggested_fix\":\"“semuanya milik Dia, yang kepunyaan-Nya saya ini dan yang saya layani.”\",\"translation_quote\":\"“semuanya milik Dia, yang adalah Tuan saya dan yang saya layani.”\"}],\"findings_complete\":true,\"passed\":true,\"score\":98}",
+    "content_bytes": 417,
+    "content_evidence_truncated": false,
+    "content_sha256": "abce325dfd579bdd9d258642c8a022cbb204ba08c6cfbf8a47ba24636d5dce26",
+    "finish_reason": "stop",
+    "model": "gpt-6-luna",
+    "outcome": "structured_response",
+    "provider_failure": null,
+    "usage": {
+      "completion_tokens": 747,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 622,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 10366,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 9263,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 11113
+    }
+  },
+  "review_attempts": 2,
+  "stage": "review2",
+  "translation_attempts": 2
+}

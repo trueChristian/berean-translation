@@ -1,0 +1,45 @@
+{
+  "provenance": {
+    "model": "gpt-6-luna",
+    "request_id": "e36b7066-5fea-438f-af5a-32755a8088d5",
+    "response_id": "chatcmpl-F0iSw6FpWZYBLKoSVrSMIFRI105QN",
+    "usage": {
+      "completion_tokens": 929,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 669,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 4759,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 3656,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 5688
+    }
+  },
+  "received_at": "2026-12-30T07:47:06+00:00",
+  "result": {
+    "findings": [
+      {
+        "location": "Article, paragraph beginning «Такова была жизнь…»",
+        "severity": "major",
+        "source_quote": "“a full and blest life of nearly four score and fifteen years”",
+        "suggested_fix": "Replace «почти семьдесят пять лет» with «почти девяносто пять лет»; «four score and fifteen» means 95.",
+        "translation_quote": "«Она прожила долгую и благословенную жизнь — почти семьдесят пять лет — служа Господу.»"
+      },
+      {
+        "location": "Article, poem, final two lines",
+        "severity": "major",
+        "source_quote": "“So weep or sigh because I'm blind, / I cannot, nor I won't.”",
+        "suggested_fix": "Clarify that she says she will not weep or sigh because of her blindness: «Не плачьте и не вздыхайте, что я слепа: / Я не могу — да и не стану.»",
+        "translation_quote": "«Так что не плачьте и не вздыхайте, что я слепа: / Я не могу — да и не хочу.»"
+      }
+    ],
+    "findings_complete": true,
+    "passed": false,
+    "score": 91
+  }
+}

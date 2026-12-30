@@ -1,0 +1,38 @@
+{
+  "provenance": {
+    "model": "gpt-6-luna",
+    "request_id": "f97031b8-6491-41ad-b580-502e5d1e561b",
+    "response_id": "chatcmpl-F0iSwNeSID8P2bQmaoiBXO0bJRnZE",
+    "usage": {
+      "completion_tokens": 742,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 584,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 4592,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 3489,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 5334
+    }
+  },
+  "received_at": "2026-12-30T07:47:09+00:00",
+  "result": {
+    "findings": [
+      {
+        "location": "Overview, paragraph 2",
+        "severity": "minor",
+        "source_quote": "“it simply outgrew its original purpose, to become a full-sized church hymnal”",
+        "suggested_fix": "«Dette supplementprosjektet ble satt i gang for mer enn 10 år siden, og vokste ganske enkelt ut over sitt opprinnelige formål og ble til en fullverdig salmebok for kirken.»",
+        "translation_quote": "“det vokste ganske enkelt ut over sitt opprinnelige formål og ble til en fullstendig salmebok for kirken”"
+      }
+    ],
+    "findings_complete": true,
+    "passed": true,
+    "score": 98
+  }
+}

@@ -1,0 +1,32 @@
+{
+  "received_at": "2026-12-30T07:47:00+00:00",
+  "response": {
+    "content": "{\"findings\":[{\"location\":\"HTML, section addressed “Dear Charity,” paragraph beginning “I love to read the Remnant”\",\"severity\":\"minor\",\"source_quote\":\"Other than the Bible, these articles are the most scriptural based pieces around.\",\"suggested_fix\":\"Além da Bíblia, esses artigos são os textos mais fundamentados nas Escrituras que existem.\",\"translation_quote\":\"Além da Bíblia, esses artigos estão entre os textos mais fundamentados nas Escrituras que existem.\"}],\"findings_complete\":true,\"passed\":true,\"score\":98}",
+    "content_bytes": 530,
+    "content_evidence_truncated": false,
+    "content_sha256": "a4e4e165fdcd09da52188d7335df626a6bd8b7cc357d2d4a4d535f8e74b16106",
+    "finish_reason": "stop",
+    "model": "gpt-6-luna",
+    "outcome": "structured_response",
+    "provider_failure": null,
+    "usage": {
+      "completion_tokens": 794,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 665,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 3985,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 2882,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 4779
+    }
+  },
+  "review_attempts": 1,
+  "stage": "review2",
+  "translation_attempts": 2
+}

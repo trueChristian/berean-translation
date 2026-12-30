@@ -1,0 +1,32 @@
+{
+  "received_at": "2026-12-30T07:47:03+00:00",
+  "response": {
+    "content": "{\"findings\":[{\"location\":\"HTML، خطِ اول، پیراگراف 3\",\"severity\":\"major\",\"source_quote\":\"I can’t truly express how grateful I am to you, for all your articles.\",\"suggested_fix\":\"میں آپ کے تمام مضامین کے لیے اپنی شکرگزاری کا صحیح طور پر اظہار نہیں کر سکتی۔\",\"translation_quote\":\"میں اپنے تمام مضامین کے لیے آپ کی شکرگزاری کا صحیح طور پر اظہار نہیں کر سکتی۔\"},{\"location\":\"HTML، خط از فینکس، پیراگراف 1\",\"severity\":\"major\",\"source_quote\":\"You are only the 3rd person whom I’ve heard teach that.\",\"suggested_fix\":\"آپ صرف تیسرے شخص ہیں جنہیں میں نے یہ تعلیم دیتے سنا ہے۔\",\"translation_quote\":\"آپ وہ 3رے شخص ہیں جنہیں میں نے یہ تعلیم دیتے سنا ہے۔\"},{\"location\":\"HTML، مضمون اور اینڈریو مرے کی کتاب پر خط، پیراگراف 2\",\"severity\":\"major\",\"source_quote\":\"A line on the article concerning Andrew Murray’s book Absolute Surrender. Shortly after reading the article I came across the book and was able to borrow it and read it and Scripture on my knees in my devotions most of the winter.\",\"suggested_fix\":\"اینڈریو مرے کی کتاب <em>مکمل سپردگی</em> کے بارے میں مضمون کی ایک سطر نے مجھ پر اثر کیا۔ مضمون پڑھنے کے کچھ ہی عرصے بعد مجھے یہ کتاب مل گئی؛ میں اسے ادھار لے سکا اور سردیوں کے بیشتر حصے میں اپنی عبادت کے دوران گھٹنوں پر بیٹھ کر اسے اور صحیفے کو پڑھتا رہا۔\",\"translation_quote\":\"اینڈریو مرے کی کتاب <em>مکمل سپردگی۔</em> سے متعلق مضمون کی ایک سطر۔ مضمون پڑھنے کے کچھ ہی عرصے بعد مجھے یہ کتاب مل گئی، میں نے اسے ادھار لیا اور سردیوں کے بیشتر حصے میں اپنی عبادت کے دوران گھٹنوں پر بیٹھ کر اسے اور صحیفے کو پڑھا۔ زندگی بدل گئی!\"},{\"location\":\"HTML، بچوں کی تربیت سے متعلق خط، پیراگراف 1\",\"severity\":\"major\",\"source_quote\":\"Kenn and I have a 2 year old and a 9 month old.\",\"suggested_fix\":\"کین اور میرے دو بچے ہیں: ایک 2 سال کا اور دوسرا 9 ماہ کا۔\",\"translation_quote\":\"کین اور میرے دو بچے ہیں، ایک 2 سال کا اور دوسرا 9 ماہ کا۔\"},{\"location\":\"HTML، میمفس خط، مقام کی سطر\",\"severity\":\"major\",\"source_quote\":\"Mempis, TN\",\"suggested_fix\":\"میمپس، ٹینیسی\",\"translation_quote\":\"میمفس، ٹینیسی\"}],\"findings_complete\":true,\"passed\":false,\"score\":88}",
+    "content_bytes": 2843,
+    "content_evidence_truncated": false,
+    "content_sha256": "ad930f11cff867bf8e6b07eb31ddf387ef906fbba4504e4fcf998340cf81d71a",
+    "finish_reason": "stop",
+    "model": "gpt-6-luna",
+    "outcome": "structured_response",
+    "provider_failure": null,
+    "usage": {
+      "completion_tokens": 601,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 0,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 6320,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 5217,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 6921
+    }
+  },
+  "review_attempts": 1,
+  "stage": "review2",
+  "translation_attempts": 2
+}

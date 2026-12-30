@@ -5,7 +5,6 @@
   "autonomous_recovery": false,
   "base_html_sha256": null,
   "base_metadata_sha256": null,
-  "batch": "f39b942febcc4f3588e0713c4169638e",
   "campaign": "auto-7b6003d0ed86329482c50ebb2647951fb6a770eaa0f8e522466c5afc2e0a1b2e",
   "created_at": "2026-12-04T12:24:37+00:00",
   "events": [
@@ -68,25 +67,31 @@
         },
         "total_tokens": 6201
       }
+    },
+    {
+      "model": "gpt-6-luna",
+      "stage": "review2",
+      "usage": {
+        "completion_tokens": 694,
+        "completion_tokens_details": {
+          "accepted_prediction_tokens": 0,
+          "audio_tokens": 0,
+          "reasoning_tokens": 656,
+          "rejected_prediction_tokens": 0
+        },
+        "prompt_tokens": 4449,
+        "prompt_tokens_details": {
+          "audio_tokens": 0,
+          "cache_write_tokens": 3346,
+          "cached_tokens": 1100
+        },
+        "total_tokens": 5143
+      }
     }
   ],
   "failure_kind": "structured_response",
-  "findings": [
-    {
-      "location": "Article HTML, reader letter from Florida",
-      "severity": "major",
-      "source_quote": "helped me see the importance of being ‘violent’ in order to receive God’s blessing on my life.",
-      "suggested_fix": "Replace “kuwa ‘mwenye bidii’ ili nipokee” with “kutumia ‘nguvu’ ili nipokee” to preserve the source’s forceful, ‘violent’ wording.",
-      "translation_quote": "kunisaidia kuona umuhimu wa kuwa ‘mwenye bidii’ ili nipokee baraka ya Mungu maishani mwangu."
-    },
-    {
-      "location": "Article HTML, image alt text",
-      "severity": "minor",
-      "source_quote": "Mailbox decorated with climbing flowers.",
-      "suggested_fix": "Replace “maua ya mitambaa” with “mimea ya maua inayopanda” or another natural Kiswahili equivalent for climbing flowers.",
-      "translation_quote": "Sanduku la barua lililopambwa kwa maua ya mitambaa."
-    }
-  ],
+  "findings": [],
+  "finished_at": "2026-12-30T07:47:07+00:00",
   "id": "87f78eb9fc617ab7b9dc4840d3fb63f2",
   "issue_id": "5f14401b-358f-4995-8dfe-a5c590c7cf33",
   "language": "swa",
@@ -175,7 +180,7 @@
     }
   },
   "protected": false,
-  "quality_score": 91,
+  "quality_score": 98,
   "rejection_reason": "Audit the full candidate against the authoritative English and substantiate each finding",
   "review_attempts": 2,
   "review_model": "gpt-6-luna",
@@ -195,7 +200,7 @@
     "total_reserved_usd": 0.087363,
     "version": 1
   },
-  "status": "in_batch",
+  "status": "complete",
   "translation_attempts": 2,
   "translation_key": "91c832c689395ea4d6b06ed67167253ed1b0fa31d15576d8193200beae068a75",
   "translation_model_actual": "gpt-6-luna"

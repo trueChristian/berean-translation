@@ -1,0 +1,32 @@
+{
+  "received_at": "2026-12-30T07:47:10+00:00",
+  "response": {
+    "content": "{\"findings\":[{\"location\":\"HTML, parágrafo sob “Suas raízes familiares”\",\"severity\":\"minor\",\"source_quote\":\"the arrival of young Samuel in the pioneering West\",\"suggested_fix\":\"Trocar “ao pioneiro Oeste” por “à região pioneira do Oeste”.\",\"translation_quote\":\"a chegada do jovem Samuel ao pioneiro Oeste\"}],\"findings_complete\":true,\"passed\":true,\"score\":98}",
+    "content_bytes": 372,
+    "content_evidence_truncated": false,
+    "content_sha256": "5eff9e7aa941499e01e7633dbfc403f4a444d280114754a4c322d6929cbf4af9",
+    "finish_reason": "stop",
+    "model": "gpt-6-luna",
+    "outcome": "structured_response",
+    "provider_failure": null,
+    "usage": {
+      "completion_tokens": 760,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 654,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 7293,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 6190,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 8053
+    }
+  },
+  "review_attempts": 1,
+  "stage": "review2",
+  "translation_attempts": 2
+}

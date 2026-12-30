@@ -1,0 +1,32 @@
+{
+  "received_at": "2026-12-30T07:47:01+00:00",
+  "response": {
+    "content": "{\"findings\":[{\"location\":\"Paragraph beginning “Πριν προχωρήσουμε”\",\"severity\":\"minor\",\"source_quote\":\"“X-rays or gamma rays, which are in fact only very short frequencies of electromagnetic waves.”\",\"suggested_fix\":\"Για πιο στενή αντιστοιχία με τη διατύπωση της πηγής, αλλάξτε το «κύματα ηλεκτρομαγνητικής ακτινοβολίας πολύ μικρού μήκους κύματος» σε «ηλεκτρομαγνητικά κύματα πολύ υψηλής συχνότητας».\",\"translation_quote\":\"«ακτίνες Χ ή ακτίνες γ, οι οποίες είναι στην πραγματικότητα κύματα ηλεκτρομαγνητικής ακτινοβολίας πολύ μικρού μήκους κύματος»\"}],\"findings_complete\":true,\"passed\":true,\"score\":98}",
+    "content_bytes": 891,
+    "content_evidence_truncated": false,
+    "content_sha256": "1cecb95354653b8b28f09b196e8b5bf309dd91b8ab2f9c60419f1a8a155e81c9",
+    "finish_reason": "stop",
+    "model": "gpt-6-luna",
+    "outcome": "structured_response",
+    "provider_failure": null,
+    "usage": {
+      "completion_tokens": 1094,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 898,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 12151,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 11048,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 13245
+    }
+  },
+  "review_attempts": 1,
+  "stage": "review2",
+  "translation_attempts": 2
+}

@@ -1,0 +1,49 @@
+{
+  "findings": [
+    {
+      "location": "Абзац с цитатой из Второзакония 21:18–21",
+      "severity": "major",
+      "source_quote": "“he is a glutton, and a drunkard”",
+      "suggested_fix": "Заменить «мот и пьяница» на «обжора и пьяница» или «чревоугодник и пьяница», сохранив смысл цитаты.",
+      "translation_quote": "«мот и пьяница»"
+    },
+    {
+      "location": "Абзац с цитатой из Евреям 12:2",
+      "severity": "major",
+      "source_quote": "“who for the joy that was set before him endured the cross”",
+      "suggested_fix": "Заменить «вместо предлежавшей Ему радости» на «ради предлежавшей Ему радости», чтобы передать, что Христос претерпел крест ради радости.",
+      "translation_quote": "«Иисуса, Который, вместо предлежавшей Ему радости, претерпел крест»"
+    },
+    {
+      "location": "Раздел «Искушение», цитата из 1-го Коринфянам 6:19–20",
+      "severity": "major",
+      "source_quote": "“glorify God in your body, and in your spirit, which are God's”",
+      "suggested_fix": "Заменить «в телах ваших, и в душах ваших» на «в телах ваших и в духах ваших» (или на иной точный русский эквивалент слова «spirit»), сохранив указание на дух, а не душу.",
+      "translation_quote": "«прославляйте Бога и в телах ваших, и в душах ваших, которые суть Божии»"
+    },
+    {
+      "location": "Раздел «Победа», цитата из Римлянам 13:14",
+      "severity": "major",
+      "source_quote": "“make not provision for the flesh, to fulfil the lusts thereof”",
+      "suggested_fix": "Передать запрет давать повод или потакать плоти для удовлетворения её похотей, например: «и не заботьтесь о плоти, чтобы угождать её похотям».",
+      "translation_quote": "«попечения о плоти не превращайте в похоти»"
+    },
+    {
+      "location": "Абзац о борьбе духа и тела; цитата из Матфея 4:4",
+      "severity": "major",
+      "source_quote": "“His spirit ruled His flesh, and His spirit was subject to … every word that proceedeth out of the mouth of God”",
+      "suggested_fix": "Уточнить, что Христос подчинил Свою плоть духу и что Его дух был подчинён Божьему слову; например: «Его дух властвовал над плотью и был подчинён всякому слову, исходящему из уст Божиих».",
+      "translation_quote": "«Его дух властвовал над плотью и был подчинен „…всякому слову, исходящему из уст Божиих“»"
+    },
+    {
+      "location": "Абзац о переедании; цитата из Притчей 23:31",
+      "severity": "major",
+      "source_quote": "“when it moveth itself aright”",
+      "suggested_fix": "Заменить бессмысленное «как оно ухаживается ровно» на выражение, передающее, как вино движется в чаше, например «как оно плавно искрится в чаше» или «как оно переливается в чаше».",
+      "translation_quote": "«как оно ухаживается ровно»"
+    }
+  ],
+  "outcome": "quality_rejection",
+  "reason": null,
+  "stage": "review2"
+}

@@ -1,0 +1,14 @@
+{
+  "findings": [
+    {
+      "location": "HTML, section beginning “Beste redacteur” (Phoenix letter)",
+      "severity": "minor",
+      "source_quote": "You are only the 3<sup>rd</sup> person whom I’ve heard teach that.",
+      "suggested_fix": "Vervang `<3<sup>e</sup>` door `3<sup>e</sup>` zodat het rangtelwoord correct wordt weergegeven.",
+      "translation_quote": "U bent pas de <3<sup>e</sup> persoon van wie ik dat heb horen onderwijzen."
+    }
+  ],
+  "outcome": "complete",
+  "reason": null,
+  "stage": "terminal"
+}

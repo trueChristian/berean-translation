@@ -1,0 +1,38 @@
+{
+  "provenance": {
+    "model": "gpt-6-luna",
+    "request_id": "624f847e-9784-4a1f-beab-c72f32b8c0fa",
+    "response_id": "chatcmpl-F0iSw293Pz7xs2s6cAaxRYTzk8RiK",
+    "usage": {
+      "completion_tokens": 596,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 466,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 3702,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 2599,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 4298
+    }
+  },
+  "received_at": "2026-12-30T07:47:02+00:00",
+  "result": {
+    "findings": [
+      {
+        "location": "HTML, paragrafo 5",
+        "severity": "minor",
+        "source_quote": "“our black-(red)-and-white Bible”",
+        "suggested_fix": "Sostituire «la nostra Bibbia in bianco-(rosso)-e-nero» con «la nostra Bibbia in nero-(rosso)-e-bianco», mantenendo l’ordine dei colori dell’originale.",
+        "translation_quote": "«la nostra Bibbia in bianco-(rosso)-e-nero»"
+      }
+    ],
+    "findings_complete": true,
+    "passed": true,
+    "score": 98
+  }
+}

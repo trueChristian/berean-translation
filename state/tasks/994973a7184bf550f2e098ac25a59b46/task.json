@@ -5,7 +5,6 @@
   "autonomous_recovery": false,
   "base_html_sha256": null,
   "base_metadata_sha256": null,
-  "batch": "f39b942febcc4f3588e0713c4169638e",
   "campaign": "auto-7b6003d0ed86329482c50ebb2647951fb6a770eaa0f8e522466c5afc2e0a1b2e",
   "created_at": "2026-12-04T12:24:36+00:00",
   "events": [
@@ -68,18 +67,31 @@
         },
         "total_tokens": 12587
       }
+    },
+    {
+      "model": "gpt-6-luna",
+      "stage": "review2",
+      "usage": {
+        "completion_tokens": 752,
+        "completion_tokens_details": {
+          "accepted_prediction_tokens": 0,
+          "audio_tokens": 0,
+          "reasoning_tokens": 714,
+          "rejected_prediction_tokens": 0
+        },
+        "prompt_tokens": 8512,
+        "prompt_tokens_details": {
+          "audio_tokens": 0,
+          "cache_write_tokens": 7409,
+          "cached_tokens": 1100
+        },
+        "total_tokens": 9264
+      }
     }
   ],
   "failure_kind": "structured_response",
-  "findings": [
-    {
-      "location": "본문 4번째 문단, 요한계시록 21:3 인용",
-      "severity": "major",
-      "source_quote": "“And I heard a loud voice from heaven saying”",
-      "suggested_fix": "“또 내가 들으니 하늘에서 큰 음성이 나서 이르되”로 수정하세요.",
-      "translation_quote": "“또 내가 들으니 보좌에서 큰 음성이 나서 이르되”"
-    }
-  ],
+  "findings": [],
+  "finished_at": "2026-12-30T07:47:09+00:00",
   "id": "994973a7184bf550f2e098ac25a59b46",
   "issue_id": "5ba8507d-53a4-5863-9900-c3f62898ad44",
   "language": "kor",
@@ -168,7 +180,7 @@
     }
   },
   "protected": false,
-  "quality_score": 94,
+  "quality_score": 99,
   "rejection_reason": "Audit the full candidate against the authoritative English and substantiate each finding",
   "review_attempts": 2,
   "review_model": "gpt-6-luna",
@@ -188,7 +200,7 @@
     "total_reserved_usd": 0.089365,
     "version": 1
   },
-  "status": "in_batch",
+  "status": "complete",
   "translation_attempts": 2,
   "translation_key": "60bb0d02d2373ab83ba502348b8aba88f2cbbe7a9038a83bc1c1d9f3842e2e9b",
   "translation_model_actual": "gpt-6-luna"

@@ -1,0 +1,32 @@
+{
+  "received_at": "2026-12-30T07:47:08+00:00",
+  "response": {
+    "content": "{\"findings\":[{\"location\":\"HTML, paragraph beginning “जब आपका इन लोगों से संपर्क होता है”; Isaiah 50:4 quotation\",\"severity\":\"minor\",\"source_quote\":\"“The Lord GOD hath given me the tongue of the learned”\",\"suggested_fix\":\"“प्रभु यहोवा ने मुझे सीखे हुओं की जीभ दी है”\",\"translation_quote\":\"“प्रभु यहोवा ने मुझे सीखने वालों की सी जीभ दी है”\"}],\"findings_complete\":true,\"passed\":true,\"score\":98}",
+    "content_bytes": 601,
+    "content_evidence_truncated": false,
+    "content_sha256": "a99d073a27cceaecb3b9023b05fe3c651b0e4647c10c40637d7b6535e8242b40",
+    "finish_reason": "stop",
+    "model": "gpt-6-luna",
+    "outcome": "structured_response",
+    "provider_failure": null,
+    "usage": {
+      "completion_tokens": 535,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 410,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 4417,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 3314,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 4952
+    }
+  },
+  "review_attempts": 2,
+  "stage": "review2",
+  "translation_attempts": 2
+}

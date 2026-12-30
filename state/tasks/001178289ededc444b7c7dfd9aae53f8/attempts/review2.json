@@ -1,0 +1,32 @@
+{
+  "received_at": "2026-12-30T07:46:59+00:00",
+  "response": {
+    "content": "{\"findings\":[{\"location\":\"1 Korintiërs 13:13-quote\",\"severity\":\"minor\",\"source_quote\":\"but the greatest of these is charity.\",\"suggested_fix\":\"maar de grootste van deze is de liefde.\",\"translation_quote\":\"maar de meeste van deze is de liefde.\"}],\"findings_complete\":true,\"passed\":true,\"score\":98}",
+    "content_bytes": 297,
+    "content_evidence_truncated": false,
+    "content_sha256": "475bccdebf501f3dca1d20e41855e97149f71ba5b818af9ad23dc474f31fe90a",
+    "finish_reason": "stop",
+    "model": "gpt-6-luna",
+    "outcome": "structured_response",
+    "provider_failure": null,
+    "usage": {
+      "completion_tokens": 851,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 757,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 10787,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 9684,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 11638
+    }
+  },
+  "review_attempts": 1,
+  "stage": "review2",
+  "translation_attempts": 2
+}

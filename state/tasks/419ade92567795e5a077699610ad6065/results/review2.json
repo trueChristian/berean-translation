@@ -1,0 +1,45 @@
+{
+  "provenance": {
+    "model": "gpt-6-luna",
+    "request_id": "74bb36c1-33c1-4a52-8136-a27fde486c87",
+    "response_id": "chatcmpl-F0iSwc9YLR2KjDQf1IZBIylPiiCOn",
+    "usage": {
+      "completion_tokens": 1024,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 801,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 10144,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 9041,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 11168
+    }
+  },
+  "received_at": "2026-12-30T07:47:02+00:00",
+  "result": {
+    "findings": [
+      {
+        "location": "Main article, paragraph beginning “But it goes deeper yet …”",
+        "severity": "minor",
+        "source_quote": "“the dean of 20<sup>th</sup>-century charlatans”",
+        "suggested_fix": "Use normal Norwegian century notation without a superscript zero: «dekanen blant 1900-tallets sjarlataner».",
+        "translation_quote": "«dekanen blant 190<sup>0</sup>-tallets sjarlataner»"
+      },
+      {
+        "location": "Footnote 5",
+        "severity": "minor",
+        "source_quote": "“They are supernatural, which means ‘above the natural.’”",
+        "suggested_fix": "Replace «ovenfor det naturlige» with «utover det naturlige» to express the intended sense of ‘beyond the natural.’",
+        "translation_quote": "«De er overnaturlige, noe som betyr ‘ovenfor det naturlige’.»"
+      }
+    ],
+    "findings_complete": true,
+    "passed": true,
+    "score": 98
+  }
+}

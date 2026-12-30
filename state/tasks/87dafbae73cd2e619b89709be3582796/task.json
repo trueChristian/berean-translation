@@ -5,7 +5,6 @@
   "autonomous_recovery": false,
   "base_html_sha256": null,
   "base_metadata_sha256": null,
-  "batch": "f39b942febcc4f3588e0713c4169638e",
   "campaign": "auto-7b6003d0ed86329482c50ebb2647951fb6a770eaa0f8e522466c5afc2e0a1b2e",
   "created_at": "2026-12-04T12:24:36+00:00",
   "events": [
@@ -68,25 +67,47 @@
         },
         "total_tokens": 6788
       }
-    }
-  ],
-  "failure_kind": "structured_response",
-  "findings": [
-    {
-      "location": "Paragraph beginning “Fanny Jane Crosby, born…”",
-      "severity": "major",
-      "source_quote": "“in southeast Putnam County, New York City”",
-      "suggested_fix": "Replace «в юго-восточной части округа Патнам, штат Нью-Йорк» with «в юго-восточной части округа Патнам, Нью-Йорк-Сити», preserving the location as printed in the source.",
-      "translation_quote": "«в юго-восточной части округа Патнам, штат Нью-Йорк»"
     },
     {
-      "location": "Figure caption, label immediately before “Phoebe P. Knapp, 1873”",
-      "severity": "major",
-      "source_quote": "“Lyrics:<br> Phoebe P. Knapp, 1873”",
-      "suggested_fix": "Replace «Музыка:<br> Фиби П. Кнапп, 1873» with «Текст:<br> Фиби П. Кнапп, 1873», translating the printed label without changing its attribution.",
-      "translation_quote": "«Музыка:<br> Фиби П. Кнапп, 1873»"
+      "model": "gpt-6-luna",
+      "stage": "review2",
+      "usage": {
+        "completion_tokens": 929,
+        "completion_tokens_details": {
+          "accepted_prediction_tokens": 0,
+          "audio_tokens": 0,
+          "reasoning_tokens": 669,
+          "rejected_prediction_tokens": 0
+        },
+        "prompt_tokens": 4759,
+        "prompt_tokens_details": {
+          "audio_tokens": 0,
+          "cache_write_tokens": 3656,
+          "cached_tokens": 1100
+        },
+        "total_tokens": 5688
+      }
     }
   ],
+  "failure": "Final review failed; a recovery continuation must pass admission",
+  "failure_kind": "quality_rejection",
+  "findings": [
+    {
+      "location": "Article, paragraph beginning «Такова была жизнь…»",
+      "severity": "major",
+      "source_quote": "“a full and blest life of nearly four score and fifteen years”",
+      "suggested_fix": "Replace «почти семьдесят пять лет» with «почти девяносто пять лет»; «four score and fifteen» means 95.",
+      "translation_quote": "«Она прожила долгую и благословенную жизнь — почти семьдесят пять лет — служа Господу.»"
+    },
+    {
+      "location": "Article, poem, final two lines",
+      "severity": "major",
+      "source_quote": "“So weep or sigh because I'm blind, / I cannot, nor I won't.”",
+      "suggested_fix": "Clarify that she says she will not weep or sigh because of her blindness: «Не плачьте и не вздыхайте, что я слепа: / Я не могу — да и не стану.»",
+      "translation_quote": "«Так что не плачьте и не вздыхайте, что я слепа: / Я не могу — да и не хочу.»"
+    }
+  ],
+  "finished_at": "2026-12-30T07:47:07+00:00",
   "id": "87dafbae73cd2e619b89709be3582796",
   "issue_id": "5b37aca8-4c81-5079-80f9-33af1c139beb",
   "language": "rus",
@@ -195,7 +216,7 @@
     "total_reserved_usd": 0.087685,
     "version": 1
   },
-  "status": "in_batch",
+  "status": "not_ready",
   "translation_attempts": 2,
   "translation_key": "0ea1ebb825817c9400b89219418ac3b672692f3265fe797ef71d5ffd972d635c",
   "translation_model_actual": "gpt-6-luna"

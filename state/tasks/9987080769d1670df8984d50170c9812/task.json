@@ -5,7 +5,6 @@
   "autonomous_recovery": false,
   "base_html_sha256": null,
   "base_metadata_sha256": null,
-  "batch": "f39b942febcc4f3588e0713c4169638e",
   "campaign": "auto-7b6003d0ed86329482c50ebb2647951fb6a770eaa0f8e522466c5afc2e0a1b2e",
   "created_at": "2026-12-04T12:24:36+00:00",
   "events": [
@@ -68,18 +67,39 @@
         },
         "total_tokens": 6262
       }
+    },
+    {
+      "model": "gpt-6-luna",
+      "stage": "review2",
+      "usage": {
+        "completion_tokens": 742,
+        "completion_tokens_details": {
+          "accepted_prediction_tokens": 0,
+          "audio_tokens": 0,
+          "reasoning_tokens": 584,
+          "rejected_prediction_tokens": 0
+        },
+        "prompt_tokens": 4592,
+        "prompt_tokens_details": {
+          "audio_tokens": 0,
+          "cache_write_tokens": 3489,
+          "cached_tokens": 1100
+        },
+        "total_tokens": 5334
+      }
     }
   ],
   "failure_kind": "structured_response",
   "findings": [
     {
-      "location": "Introduction, paragraph 5",
-      "severity": "major",
-      "source_quote": "We now turn to the compiler’s overview which he has graciously supplied to us.",
-      "suggested_fix": "Vi går nå over til oversikten fra kompilatoren, som han vennlig har sendt oss.",
-      "translation_quote": "Vi går nå over til oversikten fra redaktøren, som han vennlig har sendt oss."
+      "location": "Overview, paragraph 2",
+      "severity": "minor",
+      "source_quote": "“it simply outgrew its original purpose, to become a full-sized church hymnal”",
+      "suggested_fix": "«Dette supplementprosjektet ble satt i gang for mer enn 10 år siden, og vokste ganske enkelt ut over sitt opprinnelige formål og ble til en fullverdig salmebok for kirken.»",
+      "translation_quote": "“det vokste ganske enkelt ut over sitt opprinnelige formål og ble til en fullstendig salmebok for kirken”"
     }
   ],
+  "finished_at": "2026-12-30T07:47:09+00:00",
   "id": "9987080769d1670df8984d50170c9812",
   "issue_id": "5ba8507d-53a4-5863-9900-c3f62898ad44",
   "language": "nob",
@@ -168,7 +188,7 @@
     }
   },
   "protected": false,
-  "quality_score": 94,
+  "quality_score": 98,
   "rejection_reason": "Audit the full candidate against the authoritative English and substantiate each finding",
   "review_attempts": 2,
   "review_model": "gpt-6-luna",
@@ -188,7 +208,7 @@
     "total_reserved_usd": 0.087584,
     "version": 1
   },
-  "status": "in_batch",
+  "status": "complete",
   "translation_attempts": 2,
   "translation_key": "464bff5cb1f718341fd59308e21f4e4922bccd97440ce7d7bd23ac63da1ac424",
   "translation_model_actual": "gpt-6-luna"

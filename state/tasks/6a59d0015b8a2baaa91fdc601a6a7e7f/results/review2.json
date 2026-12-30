@@ -1,0 +1,45 @@
+{
+  "provenance": {
+    "model": "gpt-6-luna",
+    "request_id": "bfb9f792-9df2-4737-9bf2-cdfb1697f1c4",
+    "response_id": "chatcmpl-F0iSwpfkoxXq5Z20IuziET9DGrbVo",
+    "usage": {
+      "completion_tokens": 1108,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 734,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 9327,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 8224,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 10435
+    }
+  },
+  "received_at": "2026-12-30T07:47:04+00:00",
+  "result": {
+    "findings": [
+      {
+        "location": "Paragraph under “Η χριστιανική επιρροή της μητέρας”",
+        "severity": "major",
+        "source_quote": "“to save his heart for the one woman God would give him. This commitment eventually brought the rewards of a long and happy marriage to a godly soldier in the Salvation Army.”",
+        "suggested_fix": "Change «με έναν ευσεβή στρατιώτη του Στρατού της Σωτηρίας» to «με μια ευσεβή στρατιώτισσα του Στρατού της Σωτηρίας», preserving the reference to the woman he married.",
+        "translation_quote": "«να φυλάξει την καρδιά του για τη μία γυναίκα που θα του έδινε ο Θεός. Αυτή η δέσμευση έφερε τελικά ως ανταμοιβή έναν μακρύ και ευτυχισμένο γάμο με έναν ευσεβή στρατιώτη του Στρατού της Σωτηρίας.»"
+      },
+      {
+        "location": "Paragraph quoting Clarence W. Hall, sentence beginning «Αυτά ήταν τα εφόδια του Σάμιουελ»",
+        "severity": "minor",
+        "source_quote": "“possessions which then helped to relieve the monotony of prairie life”",
+        "suggested_fix": "Change «εφόδια που τότε βοηθούσαν να απαλύνει τη μονοτονία» to «εφόδια που τότε τον βοηθούσαν να απαλύνει τη μονοτονία».",
+        "translation_quote": "«εφόδια που τότε βοηθούσαν να απαλύνει τη μονοτονία της ζωής στα λιβάδια»"
+      }
+    ],
+    "findings_complete": true,
+    "passed": false,
+    "score": 92
+  }
+}

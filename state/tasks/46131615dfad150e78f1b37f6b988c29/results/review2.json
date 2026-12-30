@@ -1,0 +1,38 @@
+{
+  "provenance": {
+    "model": "gpt-6-luna",
+    "request_id": "f7552ae0-9fc4-4fff-8686-b73a6750c01c",
+    "response_id": "chatcmpl-F0iSwflpyB7hBJmKPEF0VpxBUi5NA",
+    "usage": {
+      "completion_tokens": 696,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 612,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 5863,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 4760,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 6559
+    }
+  },
+  "received_at": "2026-12-30T07:47:03+00:00",
+  "result": {
+    "findings": [
+      {
+        "location": "title",
+        "severity": "minor",
+        "source_quote": "Precious Letters from Our Readers",
+        "suggested_fix": "Värdefulla brev från våra läsare",
+        "translation_quote": "Kära brev från våra läsare"
+      }
+    ],
+    "findings_complete": true,
+    "passed": true,
+    "score": 99
+  }
+}

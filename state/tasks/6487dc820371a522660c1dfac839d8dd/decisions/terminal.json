@@ -1,0 +1,63 @@
+{
+  "findings": [
+    {
+      "location": "본문, 1문단",
+      "severity": "minor",
+      "source_quote": "compiled by a living person, John D. Martin, of Chambersburg, PA",
+      "suggested_fix": "‘생존 인물’ 대신 ‘생존한 편집자’로 옮기면 문맥상 자연스럽습니다.",
+      "translation_quote": "펜실베이니아주 챔버즈버그의 존 D. 마틴이라는 생존 인물이 편집한"
+    },
+    {
+      "location": "본문, 3문단",
+      "severity": "minor",
+      "source_quote": "by Peter Riedemann",
+      "suggested_fix": "이름을 통용되는 한글 표기인 ‘페터 리데만’ 등으로 표기하는 것을 고려할 수 있습니다.",
+      "translation_quote": "피터 리더만이 쓴"
+    },
+    {
+      "location": "본문, 6문단",
+      "severity": "minor",
+      "source_quote": "about 15 years",
+      "suggested_fix": "‘약 15년 동안’은 정확한 옮김이므로 별도 수정이 필요하지 않습니다.",
+      "translation_quote": "약 15년 동안"
+    },
+    {
+      "location": "본문, 9문단",
+      "severity": "major",
+      "source_quote": "The 1019 songs ... include approximately 800 hymns, 200 gospel songs, and 20 full choral arrangements",
+      "suggested_fix": "수량·분류 관계가 원문과 일치하도록 ‘1,019곡에는 약 800곡의 찬송가와 200곡의 복음성가, 그리고 ...을 포함한 20곡의 완전한 합창 편곡이 포함됩니다’처럼 고치십시오.",
+      "translation_quote": "1,019곡은 약 800곡의 찬송가, 200곡의 복음성가, 그리고 ... 20곡의 완전한 합창 편곡을 포함합니다."
+    },
+    {
+      "location": "본문, 11문단",
+      "severity": "minor",
+      "source_quote": "The majority of the songs in Hymns of the Church",
+      "suggested_fix": "책 제목을 일관되게 이탤릭체로 표기하려면 ‘교회의 찬송가’에 실린 노래들의 대다수로 쓰십시오.",
+      "translation_quote": "교회의 찬송가에 실린 노래들의 대다수"
+    },
+    {
+      "location": "본문, 13문단",
+      "severity": "major",
+      "source_quote": "They nurture the singers to a deep practical understanding of God and His purposes for His children.",
+      "suggested_fix": "‘하나님과 그분의 자녀들을 향한 목적’이 아니라 ‘하나님과 그분께서 자녀들을 위해 세우신 목적’을 깊이 실제적으로 이해하도록 한다는 뜻으로 옮기십시오.",
+      "translation_quote": "하나님과 그분의 자녀들을 향한 목적을 실제적으로 깊이 이해하도록"
+    },
+    {
+      "location": "본문, 15문단",
+      "severity": "minor",
+      "source_quote": "organized in a user-friendly manner",
+      "suggested_fix": "‘사용하기 편리하게 구성된’도 의미를 전달하므로 수정은 선택 사항입니다.",
+      "translation_quote": "사용하기 편리하게 구성된"
+    },
+    {
+      "location": "본문, 16문단",
+      "severity": "minor",
+      "source_quote": "spiritual conquest",
+      "suggested_fix": "‘영적 정복’은 직역으로 이해될 수 있지만, 문맥에 따라 ‘영적 승리를 위한 준비’처럼 옮기는 것도 고려할 수 있습니다.",
+      "translation_quote": "영적 정복을 위해"
+    }
+  ],
+  "outcome": "not_ready",
+  "reason": "Final review failed; a recovery continuation must pass admission",
+  "stage": "terminal"
+}

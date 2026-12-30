@@ -1,0 +1,38 @@
+{
+  "provenance": {
+    "model": "gpt-6-luna",
+    "request_id": "1fa2c13c-9a34-4a1b-a251-a927e7cdca6d",
+    "response_id": "chatcmpl-F0iSwIOp0yq9yncHi5uz6XR2GeWbL",
+    "usage": {
+      "completion_tokens": 804,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 707,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 13239,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 12136,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 14043
+    }
+  },
+  "received_at": "2026-12-30T07:47:02+00:00",
+  "result": {
+    "findings": [
+      {
+        "location": "Paragraph beginning “Nem todos os que nos escrevem...”",
+        "severity": "minor",
+        "source_quote": "“probably a score of times by now”",
+        "suggested_fix": "“provavelmente umas vinte vezes até agora”",
+        "translation_quote": "“provavelmente dezenas de vezes até agora”"
+      }
+    ],
+    "findings_complete": true,
+    "passed": true,
+    "score": 99
+  }
+}

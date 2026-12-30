@@ -1,0 +1,14 @@
+{
+  "findings": [
+    {
+      "location": "HTML, paragrafo 5",
+      "severity": "minor",
+      "source_quote": "“our black-(red)-and-white Bible”",
+      "suggested_fix": "Sostituire «la nostra Bibbia in bianco-(rosso)-e-nero» con «la nostra Bibbia in nero-(rosso)-e-bianco», mantenendo l’ordine dei colori dell’originale.",
+      "translation_quote": "«la nostra Bibbia in bianco-(rosso)-e-nero»"
+    }
+  ],
+  "outcome": "complete",
+  "reason": null,
+  "stage": "terminal"
+}

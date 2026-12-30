@@ -5,7 +5,6 @@
   "autonomous_recovery": false,
   "base_html_sha256": null,
   "base_metadata_sha256": null,
-  "batch": "f39b942febcc4f3588e0713c4169638e",
   "campaign": "auto-7b6003d0ed86329482c50ebb2647951fb6a770eaa0f8e522466c5afc2e0a1b2e",
   "created_at": "2026-12-04T12:24:35+00:00",
   "events": [
@@ -68,32 +67,39 @@
         },
         "total_tokens": 6330
       }
+    },
+    {
+      "model": "gpt-6-luna",
+      "stage": "review2",
+      "usage": {
+        "completion_tokens": 535,
+        "completion_tokens_details": {
+          "accepted_prediction_tokens": 0,
+          "audio_tokens": 0,
+          "reasoning_tokens": 410,
+          "rejected_prediction_tokens": 0
+        },
+        "prompt_tokens": 4417,
+        "prompt_tokens_details": {
+          "audio_tokens": 0,
+          "cache_write_tokens": 3314,
+          "cached_tokens": 1100
+        },
+        "total_tokens": 4952
+      }
     }
   ],
   "failure_kind": "structured_response",
   "findings": [
     {
-      "location": "Paragraph 7, Isaiah 50:4 quotation",
-      "severity": "major",
+      "location": "HTML, paragraph beginning “जब आपका इन लोगों से संपर्क होता है”; Isaiah 50:4 quotation",
+      "severity": "minor",
       "source_quote": "“The Lord GOD hath given me the tongue of the learned”",
-      "suggested_fix": "Replace “चेलों की सी जीभ” with “सीखने वालों की सी जीभ” to convey “the tongue of the learned.”",
-      "translation_quote": "“प्रभु यहोवा ने मुझे चेलों की सी जीभ दी है”"
-    },
-    {
-      "location": "Paragraph 6, spouse sentence",
-      "severity": "minor",
-      "source_quote": "“Think of your spouse’s companionship, love and loyalty.”",
-      "suggested_fix": "Revise to “अपने जीवनसाथी के साथ से मिलने वाली संगति, उसके प्रेम और निष्ठा के बारे में सोचें।”",
-      "translation_quote": "“अपने जीवनसाथी के साथ, उसके प्रेम और निष्ठा के बारे में सोचें।”"
-    },
-    {
-      "location": "Paragraph 5, final sentence",
-      "severity": "minor",
-      "source_quote": "“Eulogizing the dead is a poor substitute for encouraging the living.”",
-      "suggested_fix": "Use “मृतकों की प्रशस्ति करना जीवितों का हौसला बढ़ाने का अपर्याप्त विकल्प है।” instead of “घटिया विकल्प,” which suggests poor quality rather than insufficiency.",
-      "translation_quote": "“मृतकों की प्रशस्ति करना जीवितों का हौसला बढ़ाने का घटिया विकल्प है।”"
+      "suggested_fix": "“प्रभु यहोवा ने मुझे सीखे हुओं की जीभ दी है”",
+      "translation_quote": "“प्रभु यहोवा ने मुझे सीखने वालों की सी जीभ दी है”"
     }
   ],
+  "finished_at": "2026-12-30T07:47:08+00:00",
   "id": "93415da5d2302894448a64e2c4accae1",
   "issue_id": "5a267233-b126-4092-a82b-2cd2ed4884af",
   "language": "hin",
@@ -182,7 +188,7 @@
     }
   },
   "protected": false,
-  "quality_score": 91,
+  "quality_score": 98,
   "rejection_reason": "Audit the full candidate against the authoritative English and substantiate each finding",
   "review_attempts": 2,
   "review_model": "gpt-6-luna",
@@ -202,7 +208,7 @@
     "total_reserved_usd": 0.087434,
     "version": 1
   },
-  "status": "in_batch",
+  "status": "complete",
   "translation_attempts": 2,
   "translation_key": "b27d720ebaf8138bce799f9773ea199f0fcfecb3344a54cc354a57d4508fdeec",
   "translation_model_actual": "gpt-6-luna"

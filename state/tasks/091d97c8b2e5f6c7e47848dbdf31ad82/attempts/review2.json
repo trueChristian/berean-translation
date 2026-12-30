@@ -1,0 +1,32 @@
+{
+  "received_at": "2026-12-30T07:47:00+00:00",
+  "response": {
+    "content": "{\"findings\":[{\"location\":\"First paragraph\",\"severity\":\"minor\",\"source_quote\":\"“a free flow of edification, inspiration, and burden; from us to you, and you to us”\",\"suggested_fix\":\"Replace “preocupação” with “encargos” to better convey the spiritual sense of shared burdens: “um fluxo livre de edificação, inspiração e encargos: de nós para vocês e de vocês para nós.”\",\"translation_quote\":\"“um fluxo livre de edificação, inspiração e preocupação: de nós para vocês e de vocês para nós”\"}],\"findings_complete\":true,\"passed\":true,\"score\":98}",
+    "content_bytes": 580,
+    "content_evidence_truncated": false,
+    "content_sha256": "f10b33ad54afde035f3e84e37241ecd636576e770686c63e9fd02e776ef3b39a",
+    "finish_reason": "stop",
+    "model": "gpt-6-luna",
+    "outcome": "structured_response",
+    "provider_failure": null,
+    "usage": {
+      "completion_tokens": 651,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 507,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 5664,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 4561,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 6315
+    }
+  },
+  "review_attempts": 1,
+  "stage": "review2",
+  "translation_attempts": 2
+}

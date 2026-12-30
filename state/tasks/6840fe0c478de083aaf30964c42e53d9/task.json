@@ -5,7 +5,6 @@
   "autonomous_recovery": false,
   "base_html_sha256": null,
   "base_metadata_sha256": null,
-  "batch": "f39b942febcc4f3588e0713c4169638e",
   "campaign": "auto-7b6003d0ed86329482c50ebb2647951fb6a770eaa0f8e522466c5afc2e0a1b2e",
   "created_at": "2026-12-04T12:24:36+00:00",
   "events": [
@@ -48,18 +47,47 @@
         },
         "total_tokens": 9172
       }
+    },
+    {
+      "model": "gpt-6-luna",
+      "stage": "review2",
+      "usage": {
+        "completion_tokens": 1137,
+        "completion_tokens_details": {
+          "accepted_prediction_tokens": 0,
+          "audio_tokens": 0,
+          "reasoning_tokens": 829,
+          "rejected_prediction_tokens": 0
+        },
+        "prompt_tokens": 6296,
+        "prompt_tokens_details": {
+          "audio_tokens": 0,
+          "cache_write_tokens": 5193,
+          "cached_tokens": 1100
+        },
+        "total_tokens": 7433
+      }
     }
   ],
-  "failure_kind": "structured_response",
+  "failure": "Final review failed; a recovery continuation must pass admission",
+  "failure_kind": "quality_rejection",
   "findings": [
     {
-      "location": "HTML/metadata contract",
-      "severity": "critical",
-      "source_quote": "",
-      "suggested_fix": "HTML structure, IDs, links, or immutable attributes changed; first difference at signature[21]: source /article[1]/p[7]/em[1] ('start', 'em', ()); translation /article[1]/p[7] ('end', 'p')",
-      "translation_quote": ""
+      "location": "הציטוט מהתגלות ה׳ 9–10",
+      "severity": "major",
+      "source_quote": "“and hast redeemed us to God by thy blood out of every kindred, and tongue, and people, and nation; And hast made us unto our God kings and priests”",
+      "suggested_fix": "תקנו את הכינויים כך שישמרו את גוף ראשון רבים שבמקור: „ובדמך קנית אותנו לאלוהים מכל שבט ולשון ועם ואומה; ועשית אותנו לאלוהינו למלכים ולכוהנים”.",
+      "translation_quote": "„ובדמך קנית לאלוהים אנשים מכל שבט ולשון ועם ואומה; ועשית אותם לאלוהינו למלכים ולכוהנים”"
+    },
+    {
+      "location": "הפסקה על הגדרת המילה בקונקורדנציה של סטרונג",
+      "severity": "minor",
+      "source_quote": "“surplusage, i.e. superabundance … superfluity”",
+      "suggested_fix": "החליפו את „מותרות” במונח המציין עודפות או שפע־יתר, למשל: „עודף, כלומר שפע־יתר… עודפות”.",
+      "translation_quote": "„עודף, כלומר שפע־יתר… מותרות”"
     }
   ],
+  "finished_at": "2026-12-30T07:47:04+00:00",
   "id": "6840fe0c478de083aaf30964c42e53d9",
   "issue_id": "5ba8507d-53a4-5863-9900-c3f62898ad44",
   "language": "heb",
@@ -148,9 +176,11 @@
     }
   },
   "protected": false,
+  "quality_score": 92,
   "rejection_reason": "Audit the full candidate against the authoritative English and substantiate each finding",
   "review_attempts": 1,
   "review_model": "gpt-6-luna",
+  "review_model_actual": "gpt-6-luna",
   "source_snapshot": "state/sources/791619ecee0ec9cf389322f5989ab5ac0958f4177d1b25579e547e9f67eecdb4.json",
   "stage": "review2",
   "stage_budget": {
@@ -166,7 +196,7 @@
     "total_reserved_usd": 0.08852,
     "version": 1
   },
-  "status": "in_batch",
+  "status": "not_ready",
   "translation_attempts": 2,
   "translation_key": "c7b545fcc54609c400a937134e5ebd205abf6280713ab5c95eee2b13f6ba07d4",
   "translation_model_actual": "gpt-6-luna"

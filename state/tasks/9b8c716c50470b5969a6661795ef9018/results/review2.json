@@ -1,0 +1,45 @@
+{
+  "provenance": {
+    "model": "gpt-6-luna",
+    "request_id": "ac3252d2-5ba9-406d-b1b9-ca35f3e55519",
+    "response_id": "chatcmpl-F0iSwvfksdeiiz44CCWnv3zRLlR53",
+    "usage": {
+      "completion_tokens": 1158,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 886,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 8561,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 7458,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 9719
+    }
+  },
+  "received_at": "2026-12-30T07:47:10+00:00",
+  "result": {
+    "findings": [
+      {
+        "location": "Arian controversy paragraph",
+        "severity": "major",
+        "source_quote": "“Father and Son were both uncreated beings, being of one another but with different roles in the Trinity.”",
+        "suggested_fix": "Replace “av samma väsen” with wording that preserves the source’s claim that Father and Son are “of one another,” for example: “Fadern och Sonen var båda oskapade väsen, som härrörde från varandra men hade olika roller i Treenigheten.”",
+        "translation_quote": "“Fadern och Sonen var båda oskapade väsen, av samma väsen men med olika roller i Treenigheten.”"
+      },
+      {
+        "location": "Final paragraph, Luke 11:27–28 quotation",
+        "severity": "minor",
+        "source_quote": "“Yea rather, blessed are they that hear the word of God, and keep it.”",
+        "suggested_fix": "Render the contrast in “rather,” for example: “Nej, snarare: saliga är de som hör Guds ord och tar vara på det.”",
+        "translation_quote": "“Ja, saliga är de som hör Guds ord och tar vara på det.”"
+      }
+    ],
+    "findings_complete": true,
+    "passed": false,
+    "score": 92
+  }
+}

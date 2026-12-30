@@ -1,0 +1,32 @@
+{
+  "received_at": "2026-12-30T07:47:03+00:00",
+  "response": {
+    "content": "{\"findings\":[{\"location\":\"Paragraph 9\",\"severity\":\"minor\",\"source_quote\":\"“they arrived at the folks’ place where they were planning to stay for the night.”\",\"suggested_fix\":\"Use a more natural phrase for the home where they were staying, such as “walifika nyumbani kwa wenyeji wao, ambako walipanga kukaa usiku huo.”\",\"translation_quote\":\"“walifika nyumbani kwa watu ambao walikuwa wamepanga kukaa huko usiku huo.”\"}],\"findings_complete\":true,\"passed\":true,\"score\":97}",
+    "content_bytes": 483,
+    "content_evidence_truncated": false,
+    "content_sha256": "a3259131b43f9fc8a2dc2b2b723ea13cf1e701249726d5b840d918d468e2f2f9",
+    "finish_reason": "stop",
+    "model": "gpt-6-luna",
+    "outcome": "structured_response",
+    "provider_failure": null,
+    "usage": {
+      "completion_tokens": 590,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 460,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 3497,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 2394,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 4087
+    }
+  },
+  "review_attempts": 1,
+  "stage": "review2",
+  "translation_attempts": 2
+}

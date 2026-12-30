@@ -1,0 +1,21 @@
+{
+  "findings": [
+    {
+      "location": "First quoted letter, paragraph beginning “All my accomplishments…”",
+      "severity": "minor",
+      "source_quote": "“a woman asserting herself and her abilities”",
+      "suggested_fix": "Replace “mwanamke kujidai na kuonyesha uwezo wake” with “mwanamke kujitetea na kutumia uwezo wake” to convey asserting oneself without implying conceit.",
+      "translation_quote": "“mwanamke kujidai na kuonyesha uwezo wake”"
+    },
+    {
+      "location": "First quoted letter, paragraph beginning “I would like to welcome you…”",
+      "severity": "minor",
+      "source_quote": "“we are all one in Christ!”",
+      "suggested_fix": "Change “sisi sote tu umoja katika Kristo!” to “sisi sote tu wamoja katika Kristo!”",
+      "translation_quote": "“sisi sote tu umoja katika Kristo!”"
+    }
+  ],
+  "outcome": "quality_pass",
+  "reason": null,
+  "stage": "review2"
+}

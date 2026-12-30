@@ -1,0 +1,14 @@
+{
+  "findings": [
+    {
+      "location": "Paragraph beginning “Πριν προχωρήσουμε”",
+      "severity": "minor",
+      "source_quote": "“X-rays or gamma rays, which are in fact only very short frequencies of electromagnetic waves.”",
+      "suggested_fix": "Για πιο στενή αντιστοιχία με τη διατύπωση της πηγής, αλλάξτε το «κύματα ηλεκτρομαγνητικής ακτινοβολίας πολύ μικρού μήκους κύματος» σε «ηλεκτρομαγνητικά κύματα πολύ υψηλής συχνότητας».",
+      "translation_quote": "«ακτίνες Χ ή ακτίνες γ, οι οποίες είναι στην πραγματικότητα κύματα ηλεκτρομαγνητικής ακτινοβολίας πολύ μικρού μήκους κύματος»"
+    }
+  ],
+  "outcome": "complete",
+  "reason": null,
+  "stage": "terminal"
+}

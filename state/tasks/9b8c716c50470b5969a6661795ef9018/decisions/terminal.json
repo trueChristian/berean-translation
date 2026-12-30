@@ -1,0 +1,21 @@
+{
+  "findings": [
+    {
+      "location": "Arian controversy paragraph",
+      "severity": "major",
+      "source_quote": "“Father and Son were both uncreated beings, being of one another but with different roles in the Trinity.”",
+      "suggested_fix": "Replace “av samma väsen” with wording that preserves the source’s claim that Father and Son are “of one another,” for example: “Fadern och Sonen var båda oskapade väsen, som härrörde från varandra men hade olika roller i Treenigheten.”",
+      "translation_quote": "“Fadern och Sonen var båda oskapade väsen, av samma väsen men med olika roller i Treenigheten.”"
+    },
+    {
+      "location": "Final paragraph, Luke 11:27–28 quotation",
+      "severity": "minor",
+      "source_quote": "“Yea rather, blessed are they that hear the word of God, and keep it.”",
+      "suggested_fix": "Render the contrast in “rather,” for example: “Nej, snarare: saliga är de som hör Guds ord och tar vara på det.”",
+      "translation_quote": "“Ja, saliga är de som hör Guds ord och tar vara på det.”"
+    }
+  ],
+  "outcome": "not_ready",
+  "reason": "Final review failed; a recovery continuation must pass admission",
+  "stage": "terminal"
+}

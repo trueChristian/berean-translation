@@ -5,7 +5,6 @@
   "autonomous_recovery": false,
   "base_html_sha256": null,
   "base_metadata_sha256": null,
-  "batch": "f39b942febcc4f3588e0713c4169638e",
   "campaign": "auto-7b6003d0ed86329482c50ebb2647951fb6a770eaa0f8e522466c5afc2e0a1b2e",
   "created_at": "2026-12-04T12:24:35+00:00",
   "events": [
@@ -48,18 +47,39 @@
         },
         "total_tokens": 5590
       }
+    },
+    {
+      "model": "gpt-6-luna",
+      "stage": "review2",
+      "usage": {
+        "completion_tokens": 794,
+        "completion_tokens_details": {
+          "accepted_prediction_tokens": 0,
+          "audio_tokens": 0,
+          "reasoning_tokens": 665,
+          "rejected_prediction_tokens": 0
+        },
+        "prompt_tokens": 3985,
+        "prompt_tokens_details": {
+          "audio_tokens": 0,
+          "cache_write_tokens": 2882,
+          "cached_tokens": 1100
+        },
+        "total_tokens": 4779
+      }
     }
   ],
   "failure_kind": "structured_response",
   "findings": [
     {
-      "location": "HTML/metadata contract",
-      "severity": "critical",
-      "source_quote": "",
-      "suggested_fix": "HTML structure, IDs, links, or immutable attributes changed; first difference at signature[30]: source /article[1]/section[1]/p[2] ('end', 'p'); translation /article[1]/section[1]/p[2]/em[1] ('start', 'em', ())",
-      "translation_quote": ""
+      "location": "HTML, section addressed “Dear Charity,” paragraph beginning “I love to read the Remnant”",
+      "severity": "minor",
+      "source_quote": "Other than the Bible, these articles are the most scriptural based pieces around.",
+      "suggested_fix": "Além da Bíblia, esses artigos são os textos mais fundamentados nas Escrituras que existem.",
+      "translation_quote": "Além da Bíblia, esses artigos estão entre os textos mais fundamentados nas Escrituras que existem."
     }
   ],
+  "finished_at": "2026-12-30T07:47:00+00:00",
   "id": "0d769ab091dafebd6585748dff1ebafd",
   "issue_id": "58e5607a-c1e0-472f-9c84-1527f23cc887",
   "language": "por",
@@ -148,9 +168,11 @@
     }
   },
   "protected": false,
+  "quality_score": 98,
   "rejection_reason": "Audit the full candidate against the authoritative English and substantiate each finding",
   "review_attempts": 1,
   "review_model": "gpt-6-luna",
+  "review_model_actual": "gpt-6-luna",
   "source_snapshot": "state/sources/c1e0454446440858515e344215fbf8a8052da3e82a4c6cfa5178d1655ee597ce.json",
   "stage": "review2",
   "stage_budget": {
@@ -166,7 +188,7 @@
     "total_reserved_usd": 0.087233,
     "version": 1
   },
-  "status": "in_batch",
+  "status": "complete",
   "translation_attempts": 2,
   "translation_key": "d1f6d4165e357ac97348d1ebcb57a958f9a585dbbb022820712e8b705821ee03",
   "translation_model_actual": "gpt-6-luna"

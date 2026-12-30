@@ -5,7 +5,6 @@
   "autonomous_recovery": false,
   "base_html_sha256": null,
   "base_metadata_sha256": null,
-  "batch": "f39b942febcc4f3588e0713c4169638e",
   "campaign": "auto-7b6003d0ed86329482c50ebb2647951fb6a770eaa0f8e522466c5afc2e0a1b2e",
   "created_at": "2026-12-04T12:24:36+00:00",
   "events": [
@@ -68,25 +67,46 @@
         },
         "total_tokens": 12104
       }
+    },
+    {
+      "model": "gpt-6-luna",
+      "stage": "review2",
+      "usage": {
+        "completion_tokens": 874,
+        "completion_tokens_details": {
+          "accepted_prediction_tokens": 0,
+          "audio_tokens": 0,
+          "reasoning_tokens": 613,
+          "rejected_prediction_tokens": 0
+        },
+        "prompt_tokens": 8242,
+        "prompt_tokens_details": {
+          "audio_tokens": 0,
+          "cache_write_tokens": 7139,
+          "cached_tokens": 1100
+        },
+        "total_tokens": 9116
+      }
     }
   ],
   "failure_kind": "structured_response",
   "findings": [
     {
-      "location": "Ephesians 2:18 quotation",
-      "severity": "major",
-      "source_quote": "For through him we both have access by one Spirit unto the Father.",
-      "suggested_fix": "我们两下借着祂，靠着一位圣灵得以进到父面前。",
-      "translation_quote": "我们两下借着祂，被一个圣灵所感，得以进到父面前。"
+      "location": "第8段，“This is the essence of New Covenant life”段",
+      "severity": "minor",
+      "source_quote": "“we both individually, and collectively as His body”",
+      "suggested_fix": "将“我们每一个人，无论单独还是作为祂身体的一同”改为“我们每个人单独如此，也作为祂的身体共同如此”，以清楚表达个人与群体两个层面。",
+      "translation_quote": "“我们每一个人，无论单独还是作为祂身体的一同”"
     },
     {
-      "location": "Paragraph beginning “If we are lacking the vital reality of His presence”",
-      "severity": "major",
-      "source_quote": "Let us “awake to righteousness, and sin not; for some have not the knowledge of God: I speak [this] to your shame!”",
-      "suggested_fix": "让我们“醒悟过来，行义不犯罪；因为有人不认识上帝。我说这话是叫你们羞愧！”",
-      "translation_quote": "让我们“总要警醒，务要圣洁；因为有人不认识上帝。我说这话是叫你们羞愧！”"
+      "location": "末尾诗歌，第3行",
+      "severity": "minor",
+      "source_quote": "“Whate’er thy want may be, here is the grace for thee,”",
+      "suggested_fix": "可将“无论你有何所求，这里有恩典为你预备”改为“无论你有何需要，这里都有恩典为你预备”，以更准确表达 want 在此处的“需要”。",
+      "translation_quote": "“无论你有何所求，这里有恩典为你预备，”"
     }
   ],
+  "finished_at": "2026-12-30T07:47:07+00:00",
   "id": "87f9a456b040f58f8ef865c30c1e1dc4",
   "issue_id": "5ba8507d-53a4-5863-9900-c3f62898ad44",
   "language": "cmn",
@@ -175,7 +195,7 @@
     }
   },
   "protected": false,
-  "quality_score": 91,
+  "quality_score": 97,
   "rejection_reason": "Audit the full candidate against the authoritative English and substantiate each finding",
   "review_attempts": 2,
   "review_model": "gpt-6-luna",
@@ -195,7 +215,7 @@
     "total_reserved_usd": 0.08937,
     "version": 1
   },
-  "status": "in_batch",
+  "status": "complete",
   "translation_attempts": 2,
   "translation_key": "60bb0d02d2373ab83ba502348b8aba88f2cbbe7a9038a83bc1c1d9f3842e2e9b",
   "translation_model_actual": "gpt-6-luna"

@@ -1,0 +1,38 @@
+{
+  "provenance": {
+    "model": "gpt-6-luna",
+    "request_id": "9faad52a-df24-492b-934d-bee0e6d885dd",
+    "response_id": "chatcmpl-F0iSwuYT86TiDn1Ev5JgAHIbk08hQ",
+    "usage": {
+      "completion_tokens": 844,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 723,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 10177,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 9074,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 11021
+    }
+  },
+  "received_at": "2026-12-30T07:47:02+00:00",
+  "result": {
+    "findings": [
+      {
+        "location": "Paragraph beginning “Men det går ännu längre …”",
+        "severity": "minor",
+        "source_quote": "“the dean of 20<sup>th</sup>-century charlatans.”",
+        "suggested_fix": "Ta bort den tomma markören <sup></sup> efter citatet.",
+        "translation_quote": "”1900-talets charlataners dekanus”<sup></sup>"
+      }
+    ],
+    "findings_complete": true,
+    "passed": true,
+    "score": 99
+  }
+}

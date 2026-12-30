@@ -5,7 +5,6 @@
   "autonomous_recovery": false,
   "base_html_sha256": null,
   "base_metadata_sha256": null,
-  "batch": "f39b942febcc4f3588e0713c4169638e",
   "campaign": "auto-7b6003d0ed86329482c50ebb2647951fb6a770eaa0f8e522466c5afc2e0a1b2e",
   "created_at": "2026-12-04T12:24:36+00:00",
   "events": [
@@ -68,18 +67,40 @@
         },
         "total_tokens": 5516
       }
+    },
+    {
+      "model": "gpt-6-luna",
+      "stage": "review2",
+      "usage": {
+        "completion_tokens": 831,
+        "completion_tokens_details": {
+          "accepted_prediction_tokens": 0,
+          "audio_tokens": 0,
+          "reasoning_tokens": 713,
+          "rejected_prediction_tokens": 0
+        },
+        "prompt_tokens": 3822,
+        "prompt_tokens_details": {
+          "audio_tokens": 0,
+          "cache_write_tokens": 2719,
+          "cached_tokens": 1100
+        },
+        "total_tokens": 4653
+      }
     }
   ],
-  "failure_kind": "structured_response",
+  "failure": "Final review failed; a recovery continuation must pass admission",
+  "failure_kind": "quality_rejection",
   "findings": [
     {
-      "location": "Paragraph 8",
+      "location": "Paragraph 5",
       "severity": "major",
-      "source_quote": "“creation science and occult activities”",
-      "suggested_fix": "Replace „פעילויות נסתר” with „פעילויות אוקולטיות” or „פעילויות הקשורות לתורת הנסתר” to convey occult activities rather than merely hidden activities.",
-      "translation_quote": "„מדע הבריאה ופעילויות נסתר”"
+      "source_quote": "If not for Jesus, the Captain of our souls, we would all be lost.",
+      "suggested_fix": "אלמלא ישוע, קברניט נשמותינו, כולנו היינו אבודים.",
+      "translation_quote": "אלמלא ישוע, שר נשמותינו, כולנו היינו אבודים."
     }
   ],
+  "finished_at": "2026-12-30T07:47:09+00:00",
   "id": "9549e0f8ffde7e03ec9e0fa82a667833",
   "issue_id": "5ba8507d-53a4-5863-9900-c3f62898ad44",
   "language": "heb",
@@ -168,7 +189,7 @@
     }
   },
   "protected": false,
-  "quality_score": 93,
+  "quality_score": 94,
   "rejection_reason": "Audit the full candidate against the authoritative English and substantiate each finding",
   "review_attempts": 2,
   "review_model": "gpt-6-luna",
@@ -188,7 +209,7 @@
     "total_reserved_usd": 0.08708,
     "version": 1
   },
-  "status": "in_batch",
+  "status": "not_ready",
   "translation_attempts": 2,
   "translation_key": "564117b39b3e784698e45219cb05572bcc34f94bc57d2f493a9573e7b2fee80b",
   "translation_model_actual": "gpt-6-luna"

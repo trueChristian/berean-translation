@@ -1,0 +1,38 @@
+{
+  "provenance": {
+    "model": "gpt-6-luna",
+    "request_id": "7cc9d7ae-71c7-4056-9f78-33314c1bcfd9",
+    "response_id": "chatcmpl-F0iSwSrjMoksZVY9lZbou0MoaIQm4",
+    "usage": {
+      "completion_tokens": 513,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 420,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 5462,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 4359,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 5975
+    }
+  },
+  "received_at": "2026-12-30T07:47:06+00:00",
+  "result": {
+    "findings": [
+      {
+        "location": "alt text de la imagen",
+        "severity": "minor",
+        "source_quote": "Illustration of David removing armor before soldiers",
+        "suggested_fix": "Ilustración de David quitándose la armadura ante los soldados",
+        "translation_quote": "Ilustración de David quitándose la armadura antes de la batalla"
+      }
+    ],
+    "findings_complete": true,
+    "passed": true,
+    "score": 99
+  }
+}

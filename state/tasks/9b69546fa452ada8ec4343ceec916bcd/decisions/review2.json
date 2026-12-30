@@ -1,0 +1,14 @@
+{
+  "findings": [
+    {
+      "location": "HTML, parágrafo sob “Suas raízes familiares”",
+      "severity": "minor",
+      "source_quote": "the arrival of young Samuel in the pioneering West",
+      "suggested_fix": "Trocar “ao pioneiro Oeste” por “à região pioneira do Oeste”.",
+      "translation_quote": "a chegada do jovem Samuel ao pioneiro Oeste"
+    }
+  ],
+  "outcome": "quality_pass",
+  "reason": null,
+  "stage": "review2"
+}

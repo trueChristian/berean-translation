@@ -1,0 +1,28 @@
+{
+  "findings": [
+    {
+      "location": "Абзац 2",
+      "severity": "minor",
+      "source_quote": "“made me feel pretty sheepish when comparing myself to them”",
+      "suggested_fix": "Заменить «почувствовал себя довольно малодушным» на «почувствовал себя довольно неловко» или «почувствовал себя пристыженным»: здесь речь о смущении при сравнении себя с ними, а не о недостатке мужества.",
+      "translation_quote": "«я почувствовал себя довольно малодушным, сравнивая себя с ними»"
+    },
+    {
+      "location": "Первый абзац",
+      "severity": "minor",
+      "source_quote": "“a 5-week course on Anabaptist History”",
+      "suggested_fix": "Написать «пятинедельный курс» без дефиса.",
+      "translation_quote": "«пяти-недельный курс»"
+    },
+    {
+      "location": "Подпись к изображению",
+      "severity": "minor",
+      "source_quote": "“The lives of the martyrs make mine feel sheepishly soft.”",
+      "suggested_fix": "Заменить «беспечна и мягка» на формулировку, передающую контраст с мягкой, удобной жизнью мучеников, например «кажется до стыда мягкой».",
+      "translation_quote": "«Жизнь мучеников заставляет меня чувствовать, насколько моя жизнь беспечна и мягка»"
+    }
+  ],
+  "outcome": "quality_pass",
+  "reason": null,
+  "stage": "review2"
+}

@@ -1,0 +1,38 @@
+{
+  "provenance": {
+    "model": "gpt-6-luna",
+    "request_id": "cde5b36c-7cc3-4465-ba7a-81f1d6f718b4",
+    "response_id": "chatcmpl-F0iSwODjpRQ0xYMPlGHazRZSBEkZ9",
+    "usage": {
+      "completion_tokens": 893,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 767,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 5652,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 4549,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 6545
+    }
+  },
+  "received_at": "2026-12-30T07:47:06+00:00",
+  "result": {
+    "findings": [
+      {
+        "location": "HTML, абзац 6",
+        "severity": "minor",
+        "source_quote": "which not only has not been proven and tried and found true in the holy warfare",
+        "suggested_fix": "Заменить на: «которые не только не были испытаны, проверены и признаны верными в святой войне»",
+        "translation_quote": "которые не только не были испытаны и проверены в святой войне"
+      }
+    ],
+    "findings_complete": true,
+    "passed": true,
+    "score": 99
+  }
+}

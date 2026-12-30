@@ -1,0 +1,38 @@
+{
+  "provenance": {
+    "model": "gpt-6-luna",
+    "request_id": "06e283b1-65ca-4624-b9a7-e7c66cfe398d",
+    "response_id": "chatcmpl-F0iSwpaW0MxlXvczz8Mx3WkRJ5EVK",
+    "usage": {
+      "completion_tokens": 744,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 607,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 6054,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 4951,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 6798
+    }
+  },
+  "received_at": "2026-12-30T07:46:59+00:00",
+  "result": {
+    "findings": [
+      {
+        "location": "본문 마지막 인용문, 현대 전도에 관한 문장",
+        "severity": "minor",
+        "source_quote": "can by no means lead up to conviction of sin and result in a spiritual outcome",
+        "suggested_fix": "죄를 깨닫게 하거나 영적인 열매를 낳는 데 결코 이르지 못합니다.",
+        "translation_quote": "죄를 깨닫게 하거나 영적인 열매를 낳는 데 결코 이르지 못할 수 있습니다."
+      }
+    ],
+    "findings_complete": true,
+    "passed": true,
+    "score": 98
+  }
+}

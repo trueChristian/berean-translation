@@ -1,0 +1,45 @@
+{
+  "provenance": {
+    "model": "gpt-6-luna",
+    "request_id": "e0dd845f-42a6-42a5-9ccc-3a1a311f9215",
+    "response_id": "chatcmpl-F0iSweckZWJd2ogqqFMZBP1MplR9s",
+    "usage": {
+      "completion_tokens": 1018,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 834,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 12704,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 11601,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 13722
+    }
+  },
+  "received_at": "2026-12-30T07:47:02+00:00",
+  "result": {
+    "findings": [
+      {
+        "location": "Point 16, biblical list of plants",
+        "severity": "major",
+        "source_quote": "“camphire”",
+        "suggested_fix": "Replace «القنّبّ» with «الحنّاء» to render the plant name intended by “camphire.”",
+        "translation_quote": "«القنّبّ»"
+      },
+      {
+        "location": "Point 20, chiropractors",
+        "severity": "major",
+        "source_quote": "“others use a form of spiritism.”",
+        "suggested_fix": "Replace «شكلًا من الروحانية» with «شكلًا من استحضار الأرواح» to preserve the occult meaning of “spiritism.”",
+        "translation_quote": "«يستخدم آخرون شكلًا من الروحانية»"
+      }
+    ],
+    "findings_complete": true,
+    "passed": false,
+    "score": 92
+  }
+}

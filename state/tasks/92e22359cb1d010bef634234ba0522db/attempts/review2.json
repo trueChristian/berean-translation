@@ -1,0 +1,32 @@
+{
+  "received_at": "2026-12-30T07:47:08+00:00",
+  "response": {
+    "content": "{\"findings\":[{\"location\":\"HTML paragraph beginning «أصغي في رعب إلى شبان...»\",\"severity\":\"major\",\"source_quote\":\"“young people are encouraged, yea even aided, in their rebellion”\",\"suggested_fix\":\"استبدل «بل ويُعانون، على التمرد» بـ«بل ويُساعَدون على التمرد» أو «بل ويُسانَدون في تمردهم».\",\"translation_quote\":\"«حين يُشجَّع الشبان، بل ويُعانون، على التمرد»\"}],\"findings_complete\":true,\"passed\":false,\"score\":92}",
+    "content_bytes": 549,
+    "content_evidence_truncated": false,
+    "content_sha256": "c988c0339addaf41c29f1e0b16a03aab07eb8feb976f02f695a9259edb81adae",
+    "finish_reason": "stop",
+    "model": "gpt-6-luna",
+    "outcome": "structured_response",
+    "provider_failure": null,
+    "usage": {
+      "completion_tokens": 786,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 636,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 6343,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 5240,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 7129
+    }
+  },
+  "review_attempts": 2,
+  "stage": "review2",
+  "translation_attempts": 2
+}

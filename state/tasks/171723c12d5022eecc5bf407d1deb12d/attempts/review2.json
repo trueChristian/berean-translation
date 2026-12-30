@@ -1,0 +1,32 @@
+{
+  "received_at": "2026-12-30T07:47:00+00:00",
+  "response": {
+    "content": "{\"findings\":[{\"location\":\"Párrafo sobre Albert Abrams\",\"severity\":\"minor\",\"source_quote\":\"“the dean of 20<sup>th</sup>-century charlatans”\",\"suggested_fix\":\"Cambiar «del siglo 20<sup>º</sup>» por «del siglo XX» para usar la forma convencional en español.\",\"translation_quote\":\"«el decano de los charlatanes del siglo 20<sup>º</sup>»\"}],\"findings_complete\":true,\"passed\":true,\"score\":99}",
+    "content_bytes": 400,
+    "content_evidence_truncated": false,
+    "content_sha256": "0f1d345cea6020536a91fc0a361817cb45ebae4fc5305bf67ce09a4b46461281",
+    "finish_reason": "stop",
+    "model": "gpt-6-luna",
+    "outcome": "structured_response",
+    "provider_failure": null,
+    "usage": {
+      "completion_tokens": 654,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 521,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 9846,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 8743,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 10500
+    }
+  },
+  "review_attempts": 1,
+  "stage": "review2",
+  "translation_attempts": 2
+}

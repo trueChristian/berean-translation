@@ -1,0 +1,38 @@
+{
+  "provenance": {
+    "model": "gpt-6-luna",
+    "request_id": "92e7401a-6cb3-42d9-9b5a-09830bd64e62",
+    "response_id": "chatcmpl-F0iSwcCybSo7Q9u1VSJALDZzNO8IZ",
+    "usage": {
+      "completion_tokens": 1359,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 1138,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 5932,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 4829,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 7291
+    }
+  },
+  "received_at": "2026-12-30T07:47:09+00:00",
+  "result": {
+    "findings": [
+      {
+        "location": "HTML, section beginning “We’re sorry that it costs you so much…”",
+        "severity": "major",
+        "source_quote": "“We’re sorry that it costs you so much to send your magazine to Australia!” and “if you find it too expensive to post”",
+        "suggested_fix": "Replace the paragraph with: “Ci dispiace che vi costi così tanto spedire la vostra rivista in Australia! Apprezziamo davvero molto il vostro sacrificio. Ci piace Il Rimanente e lo condividiamo con un’altra famiglia, ma se ritenete troppo costoso spedirla, capiremo se penserete sia saggio toglierci dalla vostra lista di spedizione.”",
+        "translation_quote": "“Ci dispiace che spedirvi la rivista in Australia vi costi così tanto!” and “se spedirvelo vi costa troppo”"
+      }
+    ],
+    "findings_complete": true,
+    "passed": false,
+    "score": 92
+  }
+}

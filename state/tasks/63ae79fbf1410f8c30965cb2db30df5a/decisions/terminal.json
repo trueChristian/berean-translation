@@ -1,0 +1,28 @@
+{
+  "findings": [
+    {
+      "location": "প্রথম অনুচ্ছেদ",
+      "severity": "minor",
+      "source_quote": "Night after night he felt conviction.",
+      "suggested_fix": "রাতের পর রাত তিনি নিজের পাপ সম্পর্কে গভীর বোধে আক্রান্ত হতে থাকেন।",
+      "translation_quote": "রাতের পর রাত তিনি পাপের ব্যাপারে অনুতাপবোধ করতে থাকেন।"
+    },
+    {
+      "location": "আধ্যাত্মিকতা-সংক্রান্ত উদ্ধৃতি",
+      "severity": "minor",
+      "source_quote": "the heart was unmoved",
+      "suggested_fix": "হৃদয় ছিল অবিচলিত/অস্পর্শিত",
+      "translation_quote": "হৃদয় ছিল অবিচল"
+    },
+    {
+      "location": "আধুনিক সুসমাচার প্রচার-সংক্রান্ত উদ্ধৃতি",
+      "severity": "minor",
+      "source_quote": "But with conviction absent it is fruitless.",
+      "suggested_fix": "কিন্তু পাপ সম্পর্কে গভীর বোধ না থাকলে তা নিষ্ফল।",
+      "translation_quote": "কিন্তু অনুতাপ জাগানোর বিষয়টি অনুপস্থিত থাকলে তা নিষ্ফল।"
+    }
+  ],
+  "outcome": "complete",
+  "reason": null,
+  "stage": "terminal"
+}

@@ -1,0 +1,14 @@
+{
+  "findings": [
+    {
+      "location": "Párrafo que comienza «Cuando todo terminó»",
+      "severity": "major",
+      "source_quote": "I never thought that getting home safely was the objective; few Christian missionaries before us did.",
+      "suggested_fix": "Eso no me consolaba en absoluto. Nunca pensé que el objetivo fuera regresar sanos y salvos a casa; pocos misioneros cristianos antes que nosotros pensaban que ese fuera el objetivo.",
+      "translation_quote": "Nunca pensé que el objetivo fuera regresar sanos y salvos a casa; pocos misioneros cristianos antes que nosotros lo hicieron."
+    }
+  ],
+  "outcome": "quality_rejection",
+  "reason": null,
+  "stage": "review2"
+}

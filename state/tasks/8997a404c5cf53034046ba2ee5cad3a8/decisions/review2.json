@@ -1,0 +1,21 @@
+{
+  "findings": [
+    {
+      "location": "Opening Scripture quotation",
+      "severity": "major",
+      "source_quote": "“having our hearts sprinkled from an evil conscience”",
+      "suggested_fix": "Replace “לאחר שלבבנו טוהר ממצפון רע” with “לאחר שלבבנו הוזה מדם כדי להיטהר ממצפון רע” (or another natural Hebrew rendering that preserves the image of sprinkling).",
+      "translation_quote": "“לאחר שלבבנו טוהר ממצפון רע”"
+    },
+    {
+      "location": "Paragraph beginning “Fanny Jane Crosby”",
+      "severity": "minor",
+      "source_quote": "“southeast Putnam County, New York City”",
+      "suggested_fix": "Preserve the source’s stated location rather than narrowing it to the state: “בדרום־מזרח מחוז פאטנם, ניו יורק סיטי”.",
+      "translation_quote": "“בדרום־מזרח מחוז פאטנם שבמדינת ניו יורק”"
+    }
+  ],
+  "outcome": "quality_rejection",
+  "reason": null,
+  "stage": "review2"
+}

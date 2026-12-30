@@ -5,7 +5,6 @@
   "autonomous_recovery": false,
   "base_html_sha256": null,
   "base_metadata_sha256": null,
-  "batch": "f39b942febcc4f3588e0713c4169638e",
   "campaign": "auto-7b6003d0ed86329482c50ebb2647951fb6a770eaa0f8e522466c5afc2e0a1b2e",
   "created_at": "2026-12-04T12:24:36+00:00",
   "events": [
@@ -68,18 +67,40 @@
         },
         "total_tokens": 8974
       }
+    },
+    {
+      "model": "gpt-6-luna",
+      "stage": "review2",
+      "usage": {
+        "completion_tokens": 786,
+        "completion_tokens_details": {
+          "accepted_prediction_tokens": 0,
+          "audio_tokens": 0,
+          "reasoning_tokens": 636,
+          "rejected_prediction_tokens": 0
+        },
+        "prompt_tokens": 6343,
+        "prompt_tokens_details": {
+          "audio_tokens": 0,
+          "cache_write_tokens": 5240,
+          "cached_tokens": 1100
+        },
+        "total_tokens": 7129
+      }
     }
   ],
-  "failure_kind": "structured_response",
+  "failure": "Final review failed; a recovery continuation must pass admission",
+  "failure_kind": "quality_rejection",
   "findings": [
     {
-      "location": "الفقرة التي تبدأ «لنكفّ عن إضاعة وقتنا»",
+      "location": "HTML paragraph beginning «أصغي في رعب إلى شبان...»",
       "severity": "major",
-      "source_quote": "Let us stop wasting our time being lovers of pleasure more than lovers of God.",
-      "suggested_fix": "<p>لنكفّ عن إضاعة وقتنا، إذ نكون محبين للذة أكثر من محبتنا لله.</p>",
-      "translation_quote": "لنكفّ عن إضاعة وقتنا، إذ نكون محبين للذات أكثر من محبتنا لله."
+      "source_quote": "“young people are encouraged, yea even aided, in their rebellion”",
+      "suggested_fix": "استبدل «بل ويُعانون، على التمرد» بـ«بل ويُساعَدون على التمرد» أو «بل ويُسانَدون في تمردهم».",
+      "translation_quote": "«حين يُشجَّع الشبان، بل ويُعانون، على التمرد»"
     }
   ],
+  "finished_at": "2026-12-30T07:47:08+00:00",
   "id": "92e22359cb1d010bef634234ba0522db",
   "issue_id": "5ba8507d-53a4-5863-9900-c3f62898ad44",
   "language": "ara",
@@ -188,7 +209,7 @@
     "total_reserved_usd": 0.088674,
     "version": 1
   },
-  "status": "in_batch",
+  "status": "not_ready",
   "translation_attempts": 2,
   "translation_key": "2e102ab0cbb7c62a1dbcf54e73534964d13a3ff230d606a740033b3e7b8521b8",
   "translation_model_actual": "gpt-6-luna"

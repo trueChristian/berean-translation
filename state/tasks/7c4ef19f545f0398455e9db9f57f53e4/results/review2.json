@@ -1,0 +1,38 @@
+{
+  "provenance": {
+    "model": "gpt-6-luna",
+    "request_id": "9a524b05-4379-4ade-8b56-dd408173eecb",
+    "response_id": "chatcmpl-F0iSwSsqyHsmsEDANeiKGNEcPizRz",
+    "usage": {
+      "completion_tokens": 795,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 678,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 3959,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 2856,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 4754
+    }
+  },
+  "received_at": "2026-12-30T07:47:05+00:00",
+  "result": {
+    "findings": [
+      {
+        "location": "Paragraph 8",
+        "severity": "minor",
+        "source_quote": "He wants to bring us to the end of ourselves.",
+        "suggested_fix": "«Θέλει να μας οδηγήσει στο σημείο να πάψουμε να βασιζόμαστε στον εαυτό μας.»",
+        "translation_quote": "Θέλει να μας οδηγήσει στο τέλος του εαυτού μας."
+      }
+    ],
+    "findings_complete": true,
+    "passed": true,
+    "score": 98
+  }
+}

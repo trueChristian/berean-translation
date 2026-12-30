@@ -1,0 +1,32 @@
+{
+  "received_at": "2026-12-30T07:47:04+00:00",
+  "response": {
+    "content": "{\"findings\":[{\"location\":\"HTML, раздел письма из Canton, OH, абзац о маленьких детях\",\"severity\":\"major\",\"source_quote\":\"Kenn and I have a 2 year old and a 9 month old.\",\"suggested_fix\":\"Удалить ошибочное предложение «Нам с Кенном два года и девять месяцев». Заменить «У нас двухлетняя дочь и девятимесячный малыш» на нейтральное «У нас двое детей: одному два года, другому девять месяцев», поскольку исходник не указывает пол детей.\",\"translation_quote\":\"Нам с Кенном два года и девять месяцев. У нас двухлетняя дочь и девятимесячный малыш.\"},{\"location\":\"Заголовок\",\"severity\":\"minor\",\"source_quote\":\"Precious Letters from Our Readers\",\"suggested_fix\":\"Заменить на «Драгоценные письма наших читателей» или другой вариант, передающий значение «дорогие сердцу, ценные», а не «дорогие по цене».\",\"translation_quote\":\"Дорогие письма наших читателей\"}],\"findings_complete\":true,\"passed\":false,\"score\":91}",
+    "content_bytes": 1361,
+    "content_evidence_truncated": false,
+    "content_sha256": "069e1907379511845ef1541630d101b7dd60437c8f3b02e7f8387940109b1ce5",
+    "finish_reason": "stop",
+    "model": "gpt-6-luna",
+    "outcome": "structured_response",
+    "provider_failure": null,
+    "usage": {
+      "completion_tokens": 952,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 687,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 5960,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 4857,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 6912
+    }
+  },
+  "review_attempts": 1,
+  "stage": "review2",
+  "translation_attempts": 2
+}

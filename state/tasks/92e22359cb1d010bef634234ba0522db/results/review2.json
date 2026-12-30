@@ -1,0 +1,38 @@
+{
+  "provenance": {
+    "model": "gpt-6-luna",
+    "request_id": "21433e55-d521-450c-a6ce-23b8a8c7930d",
+    "response_id": "chatcmpl-F0iSwkJfaFgGHz1YA4XboSJxcLXsG",
+    "usage": {
+      "completion_tokens": 786,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 636,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 6343,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 5240,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 7129
+    }
+  },
+  "received_at": "2026-12-30T07:47:08+00:00",
+  "result": {
+    "findings": [
+      {
+        "location": "HTML paragraph beginning «أصغي في رعب إلى شبان...»",
+        "severity": "major",
+        "source_quote": "“young people are encouraged, yea even aided, in their rebellion”",
+        "suggested_fix": "استبدل «بل ويُعانون، على التمرد» بـ«بل ويُساعَدون على التمرد» أو «بل ويُسانَدون في تمردهم».",
+        "translation_quote": "«حين يُشجَّع الشبان، بل ويُعانون، على التمرد»"
+      }
+    ],
+    "findings_complete": true,
+    "passed": false,
+    "score": 92
+  }
+}

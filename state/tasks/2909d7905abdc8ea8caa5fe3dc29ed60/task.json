@@ -5,7 +5,6 @@
   "autonomous_recovery": false,
   "base_html_sha256": null,
   "base_metadata_sha256": null,
-  "batch": "f39b942febcc4f3588e0713c4169638e",
   "campaign": "auto-7b6003d0ed86329482c50ebb2647951fb6a770eaa0f8e522466c5afc2e0a1b2e",
   "created_at": "2026-12-04T12:24:36+00:00",
   "events": [
@@ -48,18 +47,39 @@
         },
         "total_tokens": 5319
       }
+    },
+    {
+      "model": "gpt-6-luna",
+      "stage": "review2",
+      "usage": {
+        "completion_tokens": 694,
+        "completion_tokens_details": {
+          "accepted_prediction_tokens": 0,
+          "audio_tokens": 0,
+          "reasoning_tokens": 560,
+          "rejected_prediction_tokens": 0
+        },
+        "prompt_tokens": 3794,
+        "prompt_tokens_details": {
+          "audio_tokens": 0,
+          "cache_write_tokens": 2691,
+          "cached_tokens": 1100
+        },
+        "total_tokens": 4488
+      }
     }
   ],
   "failure_kind": "structured_response",
   "findings": [
     {
-      "location": "HTML/metadata contract",
-      "severity": "critical",
-      "source_quote": "",
-      "suggested_fix": "HTML structure, IDs, links, or immutable attributes changed; first difference at signature[11]: source /article[1]/p[3] ('end', 'p'); translation /article[1]/p[3]/em[1] ('start', 'em', ())",
-      "translation_quote": ""
+      "location": "본문 5번째 문단",
+      "severity": "minor",
+      "source_quote": "our black-(red)-and-white Bible turns a kaleidoscope of different shades of grey",
+      "suggested_fix": "‘흑색-(적색)-백색 성경’처럼 원문의 괄호 속 색상도 살려 표현해 주세요.",
+      "translation_quote": "흑백으로 된 성경은 여러 가지 회색 음영의 만화경으로 변해 버립니다"
     }
   ],
+  "finished_at": "2026-12-30T07:47:01+00:00",
   "id": "2909d7905abdc8ea8caa5fe3dc29ed60",
   "issue_id": "5ba8507d-53a4-5863-9900-c3f62898ad44",
   "language": "kor",
@@ -148,9 +168,11 @@
     }
   },
   "protected": false,
+  "quality_score": 98,
   "rejection_reason": "Audit the full candidate against the authoritative English and substantiate each finding",
   "review_attempts": 1,
   "review_model": "gpt-6-luna",
+  "review_model_actual": "gpt-6-luna",
   "source_snapshot": "state/sources/960feac5d87326a319af22d03b1b0fdca20ab0446a42d713256fbb15167986c1.json",
   "stage": "review2",
   "stage_budget": {
@@ -166,7 +188,7 @@
     "total_reserved_usd": 0.08708,
     "version": 1
   },
-  "status": "in_batch",
+  "status": "complete",
   "translation_attempts": 2,
   "translation_key": "564117b39b3e784698e45219cb05572bcc34f94bc57d2f493a9573e7b2fee80b",
   "translation_model_actual": "gpt-6-luna"

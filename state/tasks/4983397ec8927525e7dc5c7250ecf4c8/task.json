@@ -5,7 +5,6 @@
   "autonomous_recovery": false,
   "base_html_sha256": null,
   "base_metadata_sha256": null,
-  "batch": "f39b942febcc4f3588e0713c4169638e",
   "campaign": "auto-7b6003d0ed86329482c50ebb2647951fb6a770eaa0f8e522466c5afc2e0a1b2e",
   "created_at": "2026-12-04T12:24:35+00:00",
   "events": [
@@ -48,18 +47,47 @@
         },
         "total_tokens": 13422
       }
+    },
+    {
+      "model": "gpt-6-luna",
+      "stage": "review2",
+      "usage": {
+        "completion_tokens": 851,
+        "completion_tokens_details": {
+          "accepted_prediction_tokens": 0,
+          "audio_tokens": 0,
+          "reasoning_tokens": 574,
+          "rejected_prediction_tokens": 0
+        },
+        "prompt_tokens": 8889,
+        "prompt_tokens_details": {
+          "audio_tokens": 0,
+          "cache_write_tokens": 7786,
+          "cached_tokens": 1100
+        },
+        "total_tokens": 9740
+      }
     }
   ],
-  "failure_kind": "structured_response",
+  "failure": "Final review failed; a recovery continuation must pass admission",
+  "failure_kind": "quality_rejection",
   "findings": [
     {
-      "location": "HTML/metadata contract",
-      "severity": "critical",
-      "source_quote": "",
-      "suggested_fix": "HTML structure, IDs, links, or immutable attributes changed; first difference at signature[82]: source /article[1]/p[12] ('end', 'p'); translation /article[1]/p[12]/em[2] ('start', 'em', ())",
-      "translation_quote": ""
+      "location": "경건한 훈련의 힘, 첫 번째 목록 항목",
+      "severity": "major",
+      "source_quote": "“Amy and her brother would have the opportunity to carry this soup into the village”",
+      "suggested_fix": "“에이미와 남동생은 그 수프를 마을로 가져가 어려운 이들에게 나누어 줄 기회를 얻었습니다.”",
+      "translation_quote": "“에이미와 오빠는 그 수프를 마을로 가져가 어려운 이들에게 나누어 줄 기회를 얻었습니다.”"
+    },
+    {
+      "location": "어머니의 사랑이 지닌 힘, 첫 번째 문단",
+      "severity": "minor",
+      "source_quote": "“Full of tender love, and full of what I call grit”",
+      "suggested_fix": "“다정한 사랑이 가득하면서도, 제가 ‘강인함’이라고 부르는 굳센 기질도 지녔다는 말이 그녀를 가장 잘 묘사합니다.”",
+      "translation_quote": "“다정한 사랑이 가득하면서도, 제가 ‘강단’이라고 부르는 굳센 기질도 지녔다는 말이 그녀를 가장 잘 묘사합니다.”"
     }
   ],
+  "finished_at": "2026-12-30T07:47:03+00:00",
   "id": "4983397ec8927525e7dc5c7250ecf4c8",
   "issue_id": "5a267233-b126-4092-a82b-2cd2ed4884af",
   "language": "kor",
@@ -148,9 +176,11 @@
     }
   },
   "protected": false,
+  "quality_score": 94,
   "rejection_reason": "Audit the full candidate against the authoritative English and substantiate each finding",
   "review_attempts": 1,
   "review_model": "gpt-6-luna",
+  "review_model_actual": "gpt-6-luna",
   "source_snapshot": "state/sources/4ef2893db57fce729b32cdf027505d043129fc747c8cd33bb6b8434fd899a3d6.json",
   "stage": "review2",
   "stage_budget": {
@@ -166,7 +196,7 @@
     "total_reserved_usd": 0.090005,
     "version": 1
   },
-  "status": "in_batch",
+  "status": "not_ready",
   "translation_attempts": 2,
   "translation_key": "6f3bcc1cfeed301f756d83da49eb73b0e242aaebb8ebcae6e84879a63c442724",
   "translation_model_actual": "gpt-6-luna"

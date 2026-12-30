@@ -1,0 +1,14 @@
+{
+  "findings": [
+    {
+      "location": "HTML paragraph beginning «أصغي في رعب إلى شبان...»",
+      "severity": "major",
+      "source_quote": "“young people are encouraged, yea even aided, in their rebellion”",
+      "suggested_fix": "استبدل «بل ويُعانون، على التمرد» بـ«بل ويُساعَدون على التمرد» أو «بل ويُسانَدون في تمردهم».",
+      "translation_quote": "«حين يُشجَّع الشبان، بل ويُعانون، على التمرد»"
+    }
+  ],
+  "outcome": "quality_rejection",
+  "reason": null,
+  "stage": "review2"
+}

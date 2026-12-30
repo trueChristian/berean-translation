@@ -1,0 +1,14 @@
+{
+  "findings": [
+    {
+      "location": "ציטוט מישעיהו ס״ו:ח׳",
+      "severity": "major",
+      "source_quote": "“as soon as Zion travailed she brought forth her children”",
+      "suggested_fix": "החליפו את „ברגע שציון חלה, היא ילדה את בניה” ב„ברגע שציון כרעה ללדת, היא ילדה את בניה” כדי לשמר את דימוי הלידה שבמקור.",
+      "translation_quote": "„ברגע שציון חלה, היא ילדה את בניה”"
+    }
+  ],
+  "outcome": "not_ready",
+  "reason": "Final review failed; a recovery continuation must pass admission",
+  "stage": "terminal"
+}

@@ -1,0 +1,42 @@
+{
+  "findings": [
+    {
+      "location": "Quoted letter from S. S., paragraph beginning “Alle prestasjonene mine”",
+      "severity": "major",
+      "source_quote": "“I am graduating at the top of my class.”",
+      "suggested_fix": "Change «jeg uteksamineres blant de beste i klassen» to «jeg uteksamineres øverst i klassen» to preserve the claim that she is at the very top of her class.",
+      "translation_quote": "«jeg uteksamineres blant de beste i klassen»"
+    },
+    {
+      "location": "Quoted letter from S. S., paragraph beginning “Forresten er det eksamensuke”",
+      "severity": "major",
+      "source_quote": "“consigned myself to do nothing but wash the dishes and wait on daddy at home.”",
+      "suggested_fix": "Replace «vente på pappa hjemme» with «oppvarte pappa hjemme» so the line conveys serving him, not waiting for him.",
+      "translation_quote": "«vaske opp og vente på pappa hjemme»"
+    },
+    {
+      "location": "Reply to S. S., paragraph beginning “Du har bestemt deg for at når Bibelen taler”",
+      "severity": "major",
+      "source_quote": "“being keepers at home (Ti. 2:5)”",
+      "suggested_fix": "Replace «være huslige» with «holde seg hjemme» or another expression that preserves the source’s specific claim about women being at home.",
+      "translation_quote": "«være huslige (Tit 2:5)»"
+    },
+    {
+      "location": "Reply to the concerned brother, paragraph beginning “Først og fremst, takk”",
+      "severity": "minor",
+      "source_quote": "“bigoted, cross-eyed Pharisees of the first degree”",
+      "suggested_fix": "Replace «skjeggete» with «skjeløyde» to retain the source’s description.",
+      "translation_quote": "«trangsynte, skjeggete fariseere av første klasse»"
+    },
+    {
+      "location": "Quoted email from the concerned brother, paragraph beginning “Dette førte meg til et helt nytt nivå”",
+      "severity": "minor",
+      "source_quote": "“realize our coal black sinfulness”",
+      "suggested_fix": "For grammatical clarity, change «hvor kullsvart syndige vi er» to «hvor kullsvarte syndere vi er».",
+      "translation_quote": "«innse hvor kullsvart syndige vi er»"
+    }
+  ],
+  "outcome": "quality_rejection",
+  "reason": null,
+  "stage": "review2"
+}

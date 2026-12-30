@@ -1,0 +1,21 @@
+{
+  "findings": [
+    {
+      "location": "Overview, paragraph beginning “By contrast”",
+      "severity": "minor",
+      "source_quote": "“songwriters who could exquisitely hymn the infinite excellencies of God’s character”",
+      "suggested_fix": "« auteurs de chants capables de célébrer avec une finesse exquise les perfections infinies du caractère de Dieu »",
+      "translation_quote": "« compositeurs qui savaient chanter avec une finesse exquise les perfections infinies du caractère de Dieu »"
+    },
+    {
+      "location": "Final paragraph",
+      "severity": "minor",
+      "source_quote": "“come to grace your experience with His glorious presence”",
+      "suggested_fix": "« et vienne bénir votre expérience de sa présence glorieuse »",
+      "translation_quote": "« et vienne embellir votre expérience de sa présence glorieuse »"
+    }
+  ],
+  "outcome": "complete",
+  "reason": null,
+  "stage": "terminal"
+}

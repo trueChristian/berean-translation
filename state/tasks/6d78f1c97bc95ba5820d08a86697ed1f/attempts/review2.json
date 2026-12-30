@@ -1,0 +1,32 @@
+{
+  "received_at": "2026-12-30T07:47:04+00:00",
+  "response": {
+    "content": "{\"findings\":[{\"location\":\"HTML, section « La tentation », citation de Genèse 25:30-32\",\"severity\":\"major\",\"source_quote\":\"…feed me, I pray thee, with that same red pottage; for I am faint…\",\"suggested_fix\":\"Remplacer la formulation fautive par « …donne-moi, je te prie, de ce ragoût rouge, car je suis épuisé… »\",\"translation_quote\":\"…donne-moi, je te prie, de ce roux, de ce roux rouge, car je suis épuisé…\"}],\"findings_complete\":true,\"passed\":false,\"score\":92}",
+    "content_bytes": 484,
+    "content_evidence_truncated": false,
+    "content_sha256": "dfb35fb53c003b5e751f3cc1773af493abb839981eba9f6f57e133fc66dd5926",
+    "finish_reason": "stop",
+    "model": "gpt-6-luna",
+    "outcome": "structured_response",
+    "provider_failure": null,
+    "usage": {
+      "completion_tokens": 932,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 776,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 10828,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 9725,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 11760
+    }
+  },
+  "review_attempts": 1,
+  "stage": "review2",
+  "translation_attempts": 2
+}

@@ -1,0 +1,21 @@
+{
+  "findings": [
+    {
+      "location": "Main article, paragraph beginning “But it goes deeper yet …”",
+      "severity": "minor",
+      "source_quote": "“the dean of 20<sup>th</sup>-century charlatans”",
+      "suggested_fix": "Use normal Norwegian century notation without a superscript zero: «dekanen blant 1900-tallets sjarlataner».",
+      "translation_quote": "«dekanen blant 190<sup>0</sup>-tallets sjarlataner»"
+    },
+    {
+      "location": "Footnote 5",
+      "severity": "minor",
+      "source_quote": "“They are supernatural, which means ‘above the natural.’”",
+      "suggested_fix": "Replace «ovenfor det naturlige» with «utover det naturlige» to express the intended sense of ‘beyond the natural.’",
+      "translation_quote": "«De er overnaturlige, noe som betyr ‘ovenfor det naturlige’.»"
+    }
+  ],
+  "outcome": "complete",
+  "reason": null,
+  "stage": "terminal"
+}

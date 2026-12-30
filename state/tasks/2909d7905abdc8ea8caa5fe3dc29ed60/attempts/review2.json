@@ -1,0 +1,32 @@
+{
+  "received_at": "2026-12-30T07:47:01+00:00",
+  "response": {
+    "content": "{\"findings\":[{\"location\":\"본문 5번째 문단\",\"severity\":\"minor\",\"source_quote\":\"our black-(red)-and-white Bible turns a kaleidoscope of different shades of grey\",\"suggested_fix\":\"‘흑색-(적색)-백색 성경’처럼 원문의 괄호 속 색상도 살려 표현해 주세요.\",\"translation_quote\":\"흑백으로 된 성경은 여러 가지 회색 음영의 만화경으로 변해 버립니다\"}],\"findings_complete\":true,\"passed\":true,\"score\":98}",
+    "content_bytes": 453,
+    "content_evidence_truncated": false,
+    "content_sha256": "9b913920e730db2412c7f6f6417b1be3111bc3b8e969a40c9f05be91c008bb86",
+    "finish_reason": "stop",
+    "model": "gpt-6-luna",
+    "outcome": "structured_response",
+    "provider_failure": null,
+    "usage": {
+      "completion_tokens": 694,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 560,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 3794,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 2691,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 4488
+    }
+  },
+  "review_attempts": 1,
+  "stage": "review2",
+  "translation_attempts": 2
+}

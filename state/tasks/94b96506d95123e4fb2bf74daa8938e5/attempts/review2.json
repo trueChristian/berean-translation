@@ -1,0 +1,32 @@
+{
+  "received_at": "2026-12-30T07:47:09+00:00",
+  "response": {
+    "content": "{\"findings\":[{\"location\":\"v. 11, bibelcitatet\",\"severity\":\"minor\",\"source_quote\":\"“so he shall have no need of spoil”\",\"suggested_fix\":\"Överväg att återge “spoil” som byte eller rov, exempelvis: “så att han inte saknar byte.”\",\"translation_quote\":\"“och han saknar inte vinning”\"},{\"location\":\"v. 18, bibelcitatet\",\"severity\":\"minor\",\"source_quote\":\"“She perceiveth that her merchandise is good”\",\"suggested_fix\":\"Ändra till exempelvis: “Hon märker att hennes varor är av god kvalitet.”\",\"translation_quote\":\"“Hon märker att hennes handel går bra”\"}],\"findings_complete\":true,\"passed\":true,\"score\":96}",
+    "content_bytes": 637,
+    "content_evidence_truncated": false,
+    "content_sha256": "789fb7ad93489280094506e733483e908ad67980f727d312c2a32dcbe216d05f",
+    "finish_reason": "stop",
+    "model": "gpt-6-luna",
+    "outcome": "structured_response",
+    "provider_failure": null,
+    "usage": {
+      "completion_tokens": 867,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 680,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 14586,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 13483,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 15453
+    }
+  },
+  "review_attempts": 2,
+  "stage": "review2",
+  "translation_attempts": 2
+}

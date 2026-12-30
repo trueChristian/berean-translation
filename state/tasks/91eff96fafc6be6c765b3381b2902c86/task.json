@@ -5,7 +5,6 @@
   "autonomous_recovery": false,
   "base_html_sha256": null,
   "base_metadata_sha256": null,
-  "batch": "f39b942febcc4f3588e0713c4169638e",
   "campaign": "auto-7b6003d0ed86329482c50ebb2647951fb6a770eaa0f8e522466c5afc2e0a1b2e",
   "created_at": "2026-12-04T12:24:35+00:00",
   "events": [
@@ -68,18 +67,31 @@
         },
         "total_tokens": 4778
       }
+    },
+    {
+      "model": "gpt-6-luna",
+      "stage": "review2",
+      "usage": {
+        "completion_tokens": 401,
+        "completion_tokens_details": {
+          "accepted_prediction_tokens": 0,
+          "audio_tokens": 0,
+          "reasoning_tokens": 369,
+          "rejected_prediction_tokens": 0
+        },
+        "prompt_tokens": 3482,
+        "prompt_tokens_details": {
+          "audio_tokens": 0,
+          "cache_write_tokens": 2379,
+          "cached_tokens": 1100
+        },
+        "total_tokens": 3883
+      }
     }
   ],
   "failure_kind": "structured_response",
-  "findings": [
-    {
-      "location": "Paragraph 6, Luke 21:28 quotation",
-      "severity": "major",
-      "source_quote": "“then look up, and lift up your heads”",
-      "suggested_fix": "Replace “inukeni, mkaviinue vichwa vyenu” with “tazameni juu, mkaviinue vichwa vyenu” to preserve the instruction to look upward.",
-      "translation_quote": "“inukeni, mkaviinue vichwa vyenu”"
-    }
-  ],
+  "findings": [],
+  "finished_at": "2026-12-30T07:47:08+00:00",
   "id": "91eff96fafc6be6c765b3381b2902c86",
   "issue_id": "5b37aca8-4c81-5079-80f9-33af1c139beb",
   "language": "swa",
@@ -168,7 +180,7 @@
     }
   },
   "protected": false,
-  "quality_score": 94,
+  "quality_score": 99,
   "rejection_reason": "Audit the full candidate against the authoritative English and substantiate each finding",
   "review_attempts": 2,
   "review_model": "gpt-6-luna",
@@ -188,7 +200,7 @@
     "total_reserved_usd": 0.086854,
     "version": 1
   },
-  "status": "in_batch",
+  "status": "complete",
   "translation_attempts": 2,
   "translation_key": "07f58393d3846e7265632eb4c2a0fa8dfc60a8ff3afe853347bd95ef8039c115",
   "translation_model_actual": "gpt-6-luna"

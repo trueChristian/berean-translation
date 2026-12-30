@@ -1,0 +1,45 @@
+{
+  "provenance": {
+    "model": "gpt-6-luna",
+    "request_id": "60b955fd-0f53-42ce-9912-98fb6b634047",
+    "response_id": "chatcmpl-F0iSwyXyL2TzefGbbpiuwUq4aYtbl",
+    "usage": {
+      "completion_tokens": 874,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 613,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 8242,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 7139,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 9116
+    }
+  },
+  "received_at": "2026-12-30T07:47:07+00:00",
+  "result": {
+    "findings": [
+      {
+        "location": "第8段，“This is the essence of New Covenant life”段",
+        "severity": "minor",
+        "source_quote": "“we both individually, and collectively as His body”",
+        "suggested_fix": "将“我们每一个人，无论单独还是作为祂身体的一同”改为“我们每个人单独如此，也作为祂的身体共同如此”，以清楚表达个人与群体两个层面。",
+        "translation_quote": "“我们每一个人，无论单独还是作为祂身体的一同”"
+      },
+      {
+        "location": "末尾诗歌，第3行",
+        "severity": "minor",
+        "source_quote": "“Whate’er thy want may be, here is the grace for thee,”",
+        "suggested_fix": "可将“无论你有何所求，这里有恩典为你预备”改为“无论你有何需要，这里都有恩典为你预备”，以更准确表达 want 在此处的“需要”。",
+        "translation_quote": "“无论你有何所求，这里有恩典为你预备，”"
+      }
+    ],
+    "findings_complete": true,
+    "passed": true,
+    "score": 97
+  }
+}

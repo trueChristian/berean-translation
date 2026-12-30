@@ -1,0 +1,21 @@
+{
+  "findings": [
+    {
+      "location": "v. 11, bibelcitatet",
+      "severity": "minor",
+      "source_quote": "“so he shall have no need of spoil”",
+      "suggested_fix": "Överväg att återge “spoil” som byte eller rov, exempelvis: “så att han inte saknar byte.”",
+      "translation_quote": "“och han saknar inte vinning”"
+    },
+    {
+      "location": "v. 18, bibelcitatet",
+      "severity": "minor",
+      "source_quote": "“She perceiveth that her merchandise is good”",
+      "suggested_fix": "Ändra till exempelvis: “Hon märker att hennes varor är av god kvalitet.”",
+      "translation_quote": "“Hon märker att hennes handel går bra”"
+    }
+  ],
+  "outcome": "quality_pass",
+  "reason": null,
+  "stage": "review2"
+}

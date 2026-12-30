@@ -5,7 +5,6 @@
   "autonomous_recovery": false,
   "base_html_sha256": null,
   "base_metadata_sha256": null,
-  "batch": "f39b942febcc4f3588e0713c4169638e",
   "campaign": "auto-7b6003d0ed86329482c50ebb2647951fb6a770eaa0f8e522466c5afc2e0a1b2e",
   "created_at": "2026-12-04T12:24:35+00:00",
   "events": [
@@ -68,18 +67,39 @@
         },
         "total_tokens": 5560
       }
+    },
+    {
+      "model": "gpt-6-luna",
+      "stage": "review2",
+      "usage": {
+        "completion_tokens": 795,
+        "completion_tokens_details": {
+          "accepted_prediction_tokens": 0,
+          "audio_tokens": 0,
+          "reasoning_tokens": 678,
+          "rejected_prediction_tokens": 0
+        },
+        "prompt_tokens": 3959,
+        "prompt_tokens_details": {
+          "audio_tokens": 0,
+          "cache_write_tokens": 2856,
+          "cached_tokens": 1100
+        },
+        "total_tokens": 4754
+      }
     }
   ],
   "failure_kind": "structured_response",
   "findings": [
     {
-      "location": "First paragraph",
-      "severity": "major",
-      "source_quote": "When God’s Spirit controls a man",
-      "suggested_fix": "Όταν το Πνεύμα του Θεού κυριαρχεί στη ζωή ενός ανθρώπου",
-      "translation_quote": "Όταν το Πνεύμα του Θεού καθοδηγεί έναν άνθρωπο"
+      "location": "Paragraph 8",
+      "severity": "minor",
+      "source_quote": "He wants to bring us to the end of ourselves.",
+      "suggested_fix": "«Θέλει να μας οδηγήσει στο σημείο να πάψουμε να βασιζόμαστε στον εαυτό μας.»",
+      "translation_quote": "Θέλει να μας οδηγήσει στο τέλος του εαυτού μας."
     }
   ],
+  "finished_at": "2026-12-30T07:47:05+00:00",
   "id": "7c4ef19f545f0398455e9db9f57f53e4",
   "issue_id": "58e5607a-c1e0-472f-9c84-1527f23cc887",
   "language": "ell",
@@ -168,7 +188,7 @@
     }
   },
   "protected": false,
-  "quality_score": 94,
+  "quality_score": 98,
   "rejection_reason": "Audit the full candidate against the authoritative English and substantiate each finding",
   "review_attempts": 2,
   "review_model": "gpt-6-luna",
@@ -188,7 +208,7 @@
     "total_reserved_usd": 0.086995,
     "version": 1
   },
-  "status": "in_batch",
+  "status": "complete",
   "translation_attempts": 2,
   "translation_key": "b49918e163cfc8e598404acd59ab00ae228678e99b2eb24c2d57351985cd1f11",
   "translation_model_actual": "gpt-6-luna"

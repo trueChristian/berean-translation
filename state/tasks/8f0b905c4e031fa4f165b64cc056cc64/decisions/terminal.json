@@ -1,0 +1,14 @@
+{
+  "findings": [
+    {
+      "location": "title; HTML paragraph quoting 1 Samuel 17:39 (paragraph 3)",
+      "severity": "minor",
+      "source_quote": "“I Cannot Go with These” / “I cannot go with these”",
+      "suggested_fix": "Use “Ik kan hiermee niet gaan” in both places for a more idiomatic Dutch rendering of the armor context.",
+      "translation_quote": "“Ik kan hierin niet gaan”"
+    }
+  ],
+  "outcome": "complete",
+  "reason": null,
+  "stage": "terminal"
+}

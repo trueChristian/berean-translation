@@ -5,7 +5,6 @@
   "autonomous_recovery": false,
   "base_html_sha256": null,
   "base_metadata_sha256": null,
-  "batch": "f39b942febcc4f3588e0713c4169638e",
   "campaign": "auto-7b6003d0ed86329482c50ebb2647951fb6a770eaa0f8e522466c5afc2e0a1b2e",
   "created_at": "2026-12-04T12:24:35+00:00",
   "events": [
@@ -48,18 +47,47 @@
         },
         "total_tokens": 8535
       }
+    },
+    {
+      "model": "gpt-6-luna",
+      "stage": "review2",
+      "usage": {
+        "completion_tokens": 952,
+        "completion_tokens_details": {
+          "accepted_prediction_tokens": 0,
+          "audio_tokens": 0,
+          "reasoning_tokens": 687,
+          "rejected_prediction_tokens": 0
+        },
+        "prompt_tokens": 5960,
+        "prompt_tokens_details": {
+          "audio_tokens": 0,
+          "cache_write_tokens": 4857,
+          "cached_tokens": 1100
+        },
+        "total_tokens": 6912
+      }
     }
   ],
-  "failure_kind": "structured_response",
+  "failure": "Final review failed; a recovery continuation must pass admission",
+  "failure_kind": "quality_rejection",
   "findings": [
     {
-      "location": "HTML/metadata contract",
-      "severity": "critical",
-      "source_quote": "",
-      "suggested_fix": "HTML structure, IDs, links, or immutable attributes changed; first difference at signature[57]: source /article[1]/section[3]/p[2]/sup[1] ('start', 'sup', ()); translation /article[1]/section[3]/p[2] ('end', 'p')",
-      "translation_quote": ""
+      "location": "HTML, раздел письма из Canton, OH, абзац о маленьких детях",
+      "severity": "major",
+      "source_quote": "Kenn and I have a 2 year old and a 9 month old.",
+      "suggested_fix": "Удалить ошибочное предложение «Нам с Кенном два года и девять месяцев». Заменить «У нас двухлетняя дочь и девятимесячный малыш» на нейтральное «У нас двое детей: одному два года, другому девять месяцев», поскольку исходник не указывает пол детей.",
+      "translation_quote": "Нам с Кенном два года и девять месяцев. У нас двухлетняя дочь и девятимесячный малыш."
+    },
+    {
+      "location": "Заголовок",
+      "severity": "minor",
+      "source_quote": "Precious Letters from Our Readers",
+      "suggested_fix": "Заменить на «Драгоценные письма наших читателей» или другой вариант, передающий значение «дорогие сердцу, ценные», а не «дорогие по цене».",
+      "translation_quote": "Дорогие письма наших читателей"
     }
   ],
+  "finished_at": "2026-12-30T07:47:04+00:00",
   "id": "653c9424433241b3f3eec05b90afd5c9",
   "issue_id": "5a267233-b126-4092-a82b-2cd2ed4884af",
   "language": "rus",
@@ -148,9 +176,11 @@
     }
   },
   "protected": false,
+  "quality_score": 91,
   "rejection_reason": "Audit the full candidate against the authoritative English and substantiate each finding",
   "review_attempts": 1,
   "review_model": "gpt-6-luna",
+  "review_model_actual": "gpt-6-luna",
   "source_snapshot": "state/sources/5e81d05aa283e8793892211a5550f6529b33d639a51ed9928778f12596abc106.json",
   "stage": "review2",
   "stage_budget": {
@@ -166,7 +196,7 @@
     "total_reserved_usd": 0.088204,
     "version": 1
   },
-  "status": "in_batch",
+  "status": "not_ready",
   "translation_attempts": 2,
   "translation_key": "f14c0cbe02db036002c5b0958392995fa8cb1219e0066cf6d330b033b3a3f695",
   "translation_model_actual": "gpt-6-luna"

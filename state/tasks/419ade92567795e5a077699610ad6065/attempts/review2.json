@@ -1,0 +1,32 @@
+{
+  "received_at": "2026-12-30T07:47:02+00:00",
+  "response": {
+    "content": "{\"findings\":[{\"location\":\"Main article, paragraph beginning “But it goes deeper yet …”\",\"severity\":\"minor\",\"source_quote\":\"“the dean of 20<sup>th</sup>-century charlatans”\",\"suggested_fix\":\"Use normal Norwegian century notation without a superscript zero: «dekanen blant 1900-tallets sjarlataner».\",\"translation_quote\":\"«dekanen blant 190<sup>0</sup>-tallets sjarlataner»\"},{\"location\":\"Footnote 5\",\"severity\":\"minor\",\"source_quote\":\"“They are supernatural, which means ‘above the natural.’”\",\"suggested_fix\":\"Replace «ovenfor det naturlige» with «utover det naturlige» to express the intended sense of ‘beyond the natural.’\",\"translation_quote\":\"«De er overnaturlige, noe som betyr ‘ovenfor det naturlige’.»\"}],\"findings_complete\":true,\"passed\":true,\"score\":98}",
+    "content_bytes": 798,
+    "content_evidence_truncated": false,
+    "content_sha256": "749656d285487c602d7bd596778c9cfa6607b51e05ab14544db65ebfd8fe748b",
+    "finish_reason": "stop",
+    "model": "gpt-6-luna",
+    "outcome": "structured_response",
+    "provider_failure": null,
+    "usage": {
+      "completion_tokens": 1024,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 801,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 10144,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 9041,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 11168
+    }
+  },
+  "review_attempts": 1,
+  "stage": "review2",
+  "translation_attempts": 2
+}

@@ -1,0 +1,32 @@
+{
+  "received_at": "2026-12-30T07:47:03+00:00",
+  "response": {
+    "content": "{\"findings\":[{\"location\":\"경건한 훈련의 힘, 첫 번째 목록 항목\",\"severity\":\"major\",\"source_quote\":\"“Amy and her brother would have the opportunity to carry this soup into the village”\",\"suggested_fix\":\"“에이미와 남동생은 그 수프를 마을로 가져가 어려운 이들에게 나누어 줄 기회를 얻었습니다.”\",\"translation_quote\":\"“에이미와 오빠는 그 수프를 마을로 가져가 어려운 이들에게 나누어 줄 기회를 얻었습니다.”\"},{\"location\":\"어머니의 사랑이 지닌 힘, 첫 번째 문단\",\"severity\":\"minor\",\"source_quote\":\"“Full of tender love, and full of what I call grit”\",\"suggested_fix\":\"“다정한 사랑이 가득하면서도, 제가 ‘강인함’이라고 부르는 굳센 기질도 지녔다는 말이 그녀를 가장 잘 묘사합니다.”\",\"translation_quote\":\"“다정한 사랑이 가득하면서도, 제가 ‘강단’이라고 부르는 굳센 기질도 지녔다는 말이 그녀를 가장 잘 묘사합니다.”\"}],\"findings_complete\":true,\"passed\":false,\"score\":94}",
+    "content_bytes": 1075,
+    "content_evidence_truncated": false,
+    "content_sha256": "bcf40b0e3b5253ba332c83d96ab0970bb08d9810bb5e0ac9640a13d2da772c48",
+    "finish_reason": "stop",
+    "model": "gpt-6-luna",
+    "outcome": "structured_response",
+    "provider_failure": null,
+    "usage": {
+      "completion_tokens": 851,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 574,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 8889,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 7786,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 9740
+    }
+  },
+  "review_attempts": 1,
+  "stage": "review2",
+  "translation_attempts": 2
+}

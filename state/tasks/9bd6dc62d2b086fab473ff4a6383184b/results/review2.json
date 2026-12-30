@@ -1,0 +1,38 @@
+{
+  "provenance": {
+    "model": "gpt-6-luna",
+    "request_id": "8cfa24dd-b3c3-4690-8787-8401c458a278",
+    "response_id": "chatcmpl-F0iSwxGnuYsEtwqnGolzZ1t084ipm",
+    "usage": {
+      "completion_tokens": 847,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 726,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 4749,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 3646,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 5596
+    }
+  },
+  "received_at": "2026-12-30T07:47:10+00:00",
+  "result": {
+    "findings": [
+      {
+        "location": "Paragraphe 3",
+        "severity": "minor",
+        "source_quote": "Her contribution to modern hymnity has been a great and important part of sacred worship",
+        "suggested_fix": "Sa contribution à l’hymnodie moderne a constitué une part grande et importante du culte sacré",
+        "translation_quote": "Sa contribution à l’hymnodie moderne a constitué une part importante du culte sacré"
+      }
+    ],
+    "findings_complete": true,
+    "passed": true,
+    "score": 99
+  }
+}

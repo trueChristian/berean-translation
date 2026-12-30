@@ -1,0 +1,38 @@
+{
+  "provenance": {
+    "model": "gpt-6-luna",
+    "request_id": "096aa232-35cc-4e90-a1db-e26e129ef197",
+    "response_id": "chatcmpl-F0iSwlBONVrxdMXN2iOfEov4FeaGh",
+    "usage": {
+      "completion_tokens": 659,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 512,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 5951,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 4848,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 6610
+    }
+  },
+  "received_at": "2026-12-30T07:47:00+00:00",
+  "result": {
+    "findings": [
+      {
+        "location": "ציטוט מישעיהו ס״ו:ח׳",
+        "severity": "major",
+        "source_quote": "“as soon as Zion travailed she brought forth her children”",
+        "suggested_fix": "החליפו את „ברגע שציון חלה, היא ילדה את בניה” ב„ברגע שציון כרעה ללדת, היא ילדה את בניה” כדי לשמר את דימוי הלידה שבמקור.",
+        "translation_quote": "„ברגע שציון חלה, היא ילדה את בניה”"
+      }
+    ],
+    "findings_complete": true,
+    "passed": false,
+    "score": 93
+  }
+}

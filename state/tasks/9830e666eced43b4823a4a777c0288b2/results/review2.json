@@ -1,0 +1,38 @@
+{
+  "provenance": {
+    "model": "gpt-6-luna",
+    "request_id": "1a54e8a2-b5e3-435d-8217-d63cbfb3eee9",
+    "response_id": "chatcmpl-F0iSwLduw29WR8hn7bxZfuBghC9yj",
+    "usage": {
+      "completion_tokens": 996,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 890,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 5008,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 3905,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 6004
+    }
+  },
+  "received_at": "2026-12-30T07:47:09+00:00",
+  "result": {
+    "findings": [
+      {
+        "location": "Opening Scripture quotation",
+        "severity": "minor",
+        "source_quote": "“in full assurance of faith”",
+        "suggested_fix": "Replace “पूरे विश्वास के भरोसे के साथ” with “विश्वास के पूर्ण भरोसे के साथ” for a more natural rendering.",
+        "translation_quote": "“पूरे विश्वास के भरोसे के साथ”"
+      }
+    ],
+    "findings_complete": true,
+    "passed": true,
+    "score": 98
+  }
+}

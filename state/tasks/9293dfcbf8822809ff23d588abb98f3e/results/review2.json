@@ -1,0 +1,38 @@
+{
+  "provenance": {
+    "model": "gpt-6-luna",
+    "request_id": "50ec6813-3af4-4976-9cea-f3a3ccc15261",
+    "response_id": "chatcmpl-F0iSwzqathB7i8FhbxR6fBdKUEiuE",
+    "usage": {
+      "completion_tokens": 1018,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 877,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 13971,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 12868,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 14989
+    }
+  },
+  "received_at": "2026-12-30T07:47:08+00:00",
+  "result": {
+    "findings": [
+      {
+        "location": "First quoted letter, paragraph beginning “A proposito”",
+        "severity": "major",
+        "source_quote": "“consigned myself to do nothing but wash the dishes and wait on daddy at home”",
+        "suggested_fix": "Replace “aspettare papà a casa” with “servire papà a casa” to preserve the meaning of waiting on him.",
+        "translation_quote": "“mi fossi rassegnata a non fare altro che lavare i piatti e aspettare papà a casa”"
+      }
+    ],
+    "findings_complete": true,
+    "passed": false,
+    "score": 94
+  }
+}

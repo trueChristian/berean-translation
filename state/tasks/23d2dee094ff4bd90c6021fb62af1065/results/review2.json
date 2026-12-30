@@ -1,0 +1,38 @@
+{
+  "provenance": {
+    "model": "gpt-6-luna",
+    "request_id": "b016cec7-8f94-45bd-853f-126c9be49cff",
+    "response_id": "chatcmpl-F0iSwGVgBZgO76nvwB4kbteeLIkGV",
+    "usage": {
+      "completion_tokens": 894,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 752,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 9984,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 8881,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 10878
+    }
+  },
+  "received_at": "2026-12-30T07:47:01+00:00",
+  "result": {
+    "findings": [
+      {
+        "location": "Einleitender Absatz",
+        "severity": "minor",
+        "source_quote": "“Water witching,” “dowsing,” and “divining” are all various forms of radiesthesia.",
+        "suggested_fix": "„Wasser suchen mit der Wünschelrute“, „Rutengehen“ und „Wahrsagen“ sind verschiedene Formen der Radiästhesie.",
+        "translation_quote": "„Wasserwünschen“, „Rutengehen“ und „Wahrsagen“ sind verschiedene Formen der Radiästhesie."
+      }
+    ],
+    "findings_complete": true,
+    "passed": true,
+    "score": 99
+  }
+}

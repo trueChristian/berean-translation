@@ -1,0 +1,14 @@
+{
+  "findings": [
+    {
+      "location": "First quoted letter, paragraph beginning “A proposito”",
+      "severity": "major",
+      "source_quote": "“consigned myself to do nothing but wash the dishes and wait on daddy at home”",
+      "suggested_fix": "Replace “aspettare papà a casa” with “servire papà a casa” to preserve the meaning of waiting on him.",
+      "translation_quote": "“mi fossi rassegnata a non fare altro che lavare i piatti e aspettare papà a casa”"
+    }
+  ],
+  "outcome": "quality_rejection",
+  "reason": null,
+  "stage": "review2"
+}

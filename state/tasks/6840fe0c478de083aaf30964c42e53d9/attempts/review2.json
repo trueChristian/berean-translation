@@ -1,0 +1,32 @@
+{
+  "received_at": "2026-12-30T07:47:04+00:00",
+  "response": {
+    "content": "{\"findings\":[{\"location\":\"הציטוט מהתגלות ה׳ 9–10\",\"severity\":\"major\",\"source_quote\":\"“and hast redeemed us to God by thy blood out of every kindred, and tongue, and people, and nation; And hast made us unto our God kings and priests”\",\"suggested_fix\":\"תקנו את הכינויים כך שישמרו את גוף ראשון רבים שבמקור: „ובדמך קנית אותנו לאלוהים מכל שבט ולשון ועם ואומה; ועשית אותנו לאלוהינו למלכים ולכוהנים”.\",\"translation_quote\":\"„ובדמך קנית לאלוהים אנשים מכל שבט ולשון ועם ואומה; ועשית אותם לאלוהינו למלכים ולכוהנים”\"},{\"location\":\"הפסקה על הגדרת המילה בקונקורדנציה של סטרונג\",\"severity\":\"minor\",\"source_quote\":\"“surplusage, i.e. superabundance … superfluity”\",\"suggested_fix\":\"החליפו את „מותרות” במונח המציין עודפות או שפע־יתר, למשל: „עודף, כלומר שפע־יתר… עודפות”.\",\"translation_quote\":\"„עודף, כלומר שפע־יתר… מותרות”\"}],\"findings_complete\":true,\"passed\":false,\"score\":92}",
+    "content_bytes": 1221,
+    "content_evidence_truncated": false,
+    "content_sha256": "d92d006877baa1ddd0ce344e529ed26cd44aefe8e832da0c7e5df222c55a5ebf",
+    "finish_reason": "stop",
+    "model": "gpt-6-luna",
+    "outcome": "structured_response",
+    "provider_failure": null,
+    "usage": {
+      "completion_tokens": 1137,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 829,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 6296,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 5193,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 7433
+    }
+  },
+  "review_attempts": 1,
+  "stage": "review2",
+  "translation_attempts": 2
+}

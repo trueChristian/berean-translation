@@ -1,0 +1,38 @@
+{
+  "provenance": {
+    "model": "gpt-6-luna",
+    "request_id": "789e3997-39d7-4619-ab46-1fe63e8e16a5",
+    "response_id": "chatcmpl-F0iSwp5A5dIkKHNHLZOBcjmX4LeS9",
+    "usage": {
+      "completion_tokens": 626,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 512,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 5586,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 4483,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 6212
+    }
+  },
+  "received_at": "2026-12-30T07:47:08+00:00",
+  "result": {
+    "findings": [
+      {
+        "location": "title; HTML paragraph quoting 1 Samuel 17:39 (paragraph 3)",
+        "severity": "minor",
+        "source_quote": "“I Cannot Go with These” / “I cannot go with these”",
+        "suggested_fix": "Use “Ik kan hiermee niet gaan” in both places for a more idiomatic Dutch rendering of the armor context.",
+        "translation_quote": "“Ik kan hierin niet gaan”"
+      }
+    ],
+    "findings_complete": true,
+    "passed": true,
+    "score": 98
+  }
+}

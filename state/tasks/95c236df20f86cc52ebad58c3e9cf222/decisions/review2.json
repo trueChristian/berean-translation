@@ -1,0 +1,14 @@
+{
+  "findings": [
+    {
+      "location": "HTML, section beginning “We’re sorry that it costs you so much…”",
+      "severity": "major",
+      "source_quote": "“We’re sorry that it costs you so much to send your magazine to Australia!” and “if you find it too expensive to post”",
+      "suggested_fix": "Replace the paragraph with: “Ci dispiace che vi costi così tanto spedire la vostra rivista in Australia! Apprezziamo davvero molto il vostro sacrificio. Ci piace Il Rimanente e lo condividiamo con un’altra famiglia, ma se ritenete troppo costoso spedirla, capiremo se penserete sia saggio toglierci dalla vostra lista di spedizione.”",
+      "translation_quote": "“Ci dispiace che spedirvi la rivista in Australia vi costi così tanto!” and “se spedirvelo vi costa troppo”"
+    }
+  ],
+  "outcome": "quality_rejection",
+  "reason": null,
+  "stage": "review2"
+}

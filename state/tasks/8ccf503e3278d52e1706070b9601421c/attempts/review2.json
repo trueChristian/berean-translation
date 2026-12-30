@@ -1,0 +1,32 @@
+{
+  "received_at": "2026-12-30T07:47:08+00:00",
+  "response": {
+    "content": "{\"findings\":[{\"location\":\"प्राकृतिक विज्ञान की सीमाएँ, पहला अनुच्छेद\",\"severity\":\"minor\",\"source_quote\":\"“or even the soulish parts of man”\",\"suggested_fix\":\"“यहाँ तक कि मनुष्य के आत्मा-संबंधी पक्षों”\",\"translation_quote\":\"“यहाँ तक कि मनुष्य के आत्मिक पक्षों”\"}],\"findings_complete\":true,\"passed\":true,\"score\":98}",
+    "content_bytes": 519,
+    "content_evidence_truncated": false,
+    "content_sha256": "165be95f6096d1854b33e0c35c5b52bc70862609a9da3230f6c20c130897f2a7",
+    "finish_reason": "stop",
+    "model": "gpt-6-luna",
+    "outcome": "structured_response",
+    "provider_failure": null,
+    "usage": {
+      "completion_tokens": 611,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 507,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 8713,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 7610,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 9324
+    }
+  },
+  "review_attempts": 2,
+  "stage": "review2",
+  "translation_attempts": 2
+}

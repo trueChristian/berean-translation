@@ -5,7 +5,6 @@
   "autonomous_recovery": false,
   "base_html_sha256": null,
   "base_metadata_sha256": null,
-  "batch": "f39b942febcc4f3588e0713c4169638e",
   "campaign": "auto-7b6003d0ed86329482c50ebb2647951fb6a770eaa0f8e522466c5afc2e0a1b2e",
   "created_at": "2026-12-04T12:24:35+00:00",
   "events": [
@@ -48,18 +47,46 @@
         },
         "total_tokens": 11790
       }
+    },
+    {
+      "model": "gpt-6-luna",
+      "stage": "review2",
+      "usage": {
+        "completion_tokens": 1087,
+        "completion_tokens_details": {
+          "accepted_prediction_tokens": 0,
+          "audio_tokens": 0,
+          "reasoning_tokens": 847,
+          "rejected_prediction_tokens": 0
+        },
+        "prompt_tokens": 8178,
+        "prompt_tokens_details": {
+          "audio_tokens": 0,
+          "cache_write_tokens": 7075,
+          "cached_tokens": 1100
+        },
+        "total_tokens": 9265
+      }
     }
   ],
   "failure_kind": "structured_response",
   "findings": [
     {
-      "location": "HTML/metadata contract",
-      "severity": "critical",
-      "source_quote": "",
-      "suggested_fix": "HTML structure, IDs, links, or immutable attributes changed; first difference at signature[34]: source /article[1]/p[11] ('end', 'p'); translation /article[1]/p[11]/em[1] ('start', 'em', ())",
-      "translation_quote": ""
+      "location": "HTML, paragraph beginning “En los años siguientes”",
+      "severity": "minor",
+      "source_quote": "“the signs of His Godly origin and deity”",
+      "suggested_fix": "Replace “el origen divino y la deidad de él” with “su origen divino y su divinidad” for more natural Spanish.",
+      "translation_quote": "“esas señales del origen divino y la deidad de él”"
+    },
+    {
+      "location": "HTML, paragraph beginning “Además, hubo varios factores”",
+      "severity": "minor",
+      "source_quote": "“where were they to gain an ear to listen to their woes, and a mouth to approach God with their prayers?”",
+      "suggested_fix": "For clearer Spanish, revise the closing question to “¿quién los escucharía en sus aflicciones y quién presentaría a Dios sus oraciones?”",
+      "translation_quote": "“¿a quién podían acudir para que escuchara sus aflicciones y les ofreciera una voz con la que dirigirse a Dios en sus oraciones?”"
     }
   ],
+  "finished_at": "2026-12-30T07:47:02+00:00",
   "id": "34b50902fc7e7699c82fbb70ae213dec",
   "issue_id": "5b37aca8-4c81-5079-80f9-33af1c139beb",
   "language": "spa",
@@ -148,9 +175,11 @@
     }
   },
   "protected": false,
+  "quality_score": 98,
   "rejection_reason": "Audit the full candidate against the authoritative English and substantiate each finding",
   "review_attempts": 1,
   "review_model": "gpt-6-luna",
+  "review_model_actual": "gpt-6-luna",
   "source_snapshot": "state/sources/f9b4418b2710bd1c309aef8ed25360d151678fe63843f70fcb80cf52b766539b.json",
   "stage": "review2",
   "stage_budget": {
@@ -166,7 +195,7 @@
     "total_reserved_usd": 0.090294,
     "version": 1
   },
-  "status": "in_batch",
+  "status": "complete",
   "translation_attempts": 2,
   "translation_key": "400edf3bc194ea2d6a29cc6c0415fa531d5ac250c4728bac3ae653fb5ee65618",
   "translation_model_actual": "gpt-6-luna"

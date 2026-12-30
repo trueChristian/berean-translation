@@ -1,0 +1,32 @@
+{
+  "received_at": "2026-12-30T07:47:02+00:00",
+  "response": {
+    "content": "{\"findings\":[{\"location\":\"Paragraph beginning “Nem todos os que nos escrevem...”\",\"severity\":\"minor\",\"source_quote\":\"“probably a score of times by now”\",\"suggested_fix\":\"“provavelmente umas vinte vezes até agora”\",\"translation_quote\":\"“provavelmente dezenas de vezes até agora”\"}],\"findings_complete\":true,\"passed\":true,\"score\":99}",
+    "content_bytes": 349,
+    "content_evidence_truncated": false,
+    "content_sha256": "29aec69eec0c54084a2a5b6925a0205532197e1388d59236796d19fc2c84c3d0",
+    "finish_reason": "stop",
+    "model": "gpt-6-luna",
+    "outcome": "structured_response",
+    "provider_failure": null,
+    "usage": {
+      "completion_tokens": 804,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 707,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 13239,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 12136,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 14043
+    }
+  },
+  "review_attempts": 1,
+  "stage": "review2",
+  "translation_attempts": 2
+}

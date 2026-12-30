@@ -1,0 +1,32 @@
+{
+  "received_at": "2026-12-30T07:47:09+00:00",
+  "response": {
+    "content": "{\"findings\":[{\"location\":\"Opening Scripture quotation\",\"severity\":\"minor\",\"source_quote\":\"“in full assurance of faith”\",\"suggested_fix\":\"Replace “पूरे विश्वास के भरोसे के साथ” with “विश्वास के पूर्ण भरोसे के साथ” for a more natural rendering.\",\"translation_quote\":\"“पूरे विश्वास के भरोसे के साथ”\"}],\"findings_complete\":true,\"passed\":true,\"score\":98}",
+    "content_bytes": 505,
+    "content_evidence_truncated": false,
+    "content_sha256": "d98d5fd1090b9ef2482c7a8324ec6a1d20fb1b1af18df2b790db055889399eb6",
+    "finish_reason": "stop",
+    "model": "gpt-6-luna",
+    "outcome": "structured_response",
+    "provider_failure": null,
+    "usage": {
+      "completion_tokens": 996,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 890,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 5008,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 3905,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 6004
+    }
+  },
+  "review_attempts": 2,
+  "stage": "review2",
+  "translation_attempts": 2
+}

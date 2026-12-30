@@ -1,0 +1,21 @@
+{
+  "findings": [
+    {
+      "location": "경건한 훈련의 힘, 첫 번째 목록 항목",
+      "severity": "major",
+      "source_quote": "“Amy and her brother would have the opportunity to carry this soup into the village”",
+      "suggested_fix": "“에이미와 남동생은 그 수프를 마을로 가져가 어려운 이들에게 나누어 줄 기회를 얻었습니다.”",
+      "translation_quote": "“에이미와 오빠는 그 수프를 마을로 가져가 어려운 이들에게 나누어 줄 기회를 얻었습니다.”"
+    },
+    {
+      "location": "어머니의 사랑이 지닌 힘, 첫 번째 문단",
+      "severity": "minor",
+      "source_quote": "“Full of tender love, and full of what I call grit”",
+      "suggested_fix": "“다정한 사랑이 가득하면서도, 제가 ‘강인함’이라고 부르는 굳센 기질도 지녔다는 말이 그녀를 가장 잘 묘사합니다.”",
+      "translation_quote": "“다정한 사랑이 가득하면서도, 제가 ‘강단’이라고 부르는 굳센 기질도 지녔다는 말이 그녀를 가장 잘 묘사합니다.”"
+    }
+  ],
+  "outcome": "not_ready",
+  "reason": "Final review failed; a recovery continuation must pass admission",
+  "stage": "terminal"
+}

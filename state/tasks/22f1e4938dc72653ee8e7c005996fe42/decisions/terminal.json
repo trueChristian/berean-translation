@@ -1,0 +1,14 @@
+{
+  "findings": [
+    {
+      "location": "HTML, раздел «5) Анабаптизм», абзац об эмоциональных собраниях",
+      "severity": "major",
+      "source_quote": "“a former Old Order Amish church”",
+      "suggested_fix": "Заменить на «бывшую общину амишей старого порядка» (или другой общепринятый русский эквивалент названия Old Order Amish), чтобы сохранить указание на конкретную группу.",
+      "translation_quote": "«бывшую церковь старообрядческих амишей»"
+    }
+  ],
+  "outcome": "not_ready",
+  "reason": "Final review failed; a recovery continuation must pass admission",
+  "stage": "terminal"
+}
