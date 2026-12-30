@@ -1,0 +1,32 @@
+{
+  "received_at": "2026-12-30T06:44:28+00:00",
+  "response": {
+    "content": "{\"findings\":[{\"location\":\"Article body, paragraph beginning “These hormones are cyclical”\",\"severity\":\"minor\",\"source_quote\":\"These hormones are cyclical and are affected by our exposure to sunlight\",\"suggested_fix\":\"یہ ہارمونز چکر کے مطابق بدلتے ہیں اور سورج کی روشنی کے سامنے ہماری موجودگی سے متاثر ہوتے ہیں\",\"translation_quote\":\"یہ ہارمونز چکر کے مطابق بدلتے ہیں اور سورج کی روشنی سے ہمارے واسطے اور ہمارے برقرار رکھے ہوئے نیند و بیداری کے معمولات سے متاثر ہوتے ہیں\"}],\"findings_complete\":true,\"passed\":true,\"score\":98}",
+    "content_bytes": 709,
+    "content_evidence_truncated": false,
+    "content_sha256": "2db42a6aeb19ab1c3f45d4c7851d3206d8c83391b253d661f66498500f749830",
+    "finish_reason": "stop",
+    "model": "gpt-6-luna",
+    "outcome": "structured_response",
+    "provider_failure": null,
+    "usage": {
+      "completion_tokens": 1051,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 898,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 11347,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 10244,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 12398
+    }
+  },
+  "review_attempts": 1,
+  "stage": "review1",
+  "translation_attempts": 1
+}

@@ -1,0 +1,38 @@
+{
+  "provenance": {
+    "model": "gpt-6-luna",
+    "request_id": "45726bac-de89-41a2-8d33-c8f706cb8f0d",
+    "response_id": "chatcmpl-F0hfMGaXSMyes9wzVp8GyX9h5GrFE",
+    "usage": {
+      "completion_tokens": 548,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 448,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 1991,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 888,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 2539
+    }
+  },
+  "received_at": "2026-12-30T06:44:35+00:00",
+  "result": {
+    "findings": [
+      {
+        "location": "Paragraf puisi, baris 4",
+        "severity": "minor",
+        "source_quote": "They put upon God a scarlet robe of mockery.",
+        "suggested_fix": "Mereka mengenakan jubah merah tua kepada Allah sebagai ejekan.",
+        "translation_quote": "Mereka mengenakan jubah merah tua ejekan pada Allah."
+      }
+    ],
+    "findings_complete": true,
+    "passed": true,
+    "score": 99
+  }
+}

@@ -1,0 +1,38 @@
+{
+  "provenance": {
+    "model": "gpt-6-luna",
+    "request_id": "85f6069d-70d5-4785-a569-7305b3c7f9de",
+    "response_id": "chatcmpl-F0hfQk3woAqD6lNWKxWPSaXFm2YO5",
+    "usage": {
+      "completion_tokens": 781,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 657,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 8711,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 7608,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 9492
+    }
+  },
+  "received_at": "2026-12-30T06:44:36+00:00",
+  "result": {
+    "findings": [
+      {
+        "location": "HTML, paragraph under “चीज़ों को पहले से पुराना बनाकर रचना”",
+        "severity": "major",
+        "source_quote": "“young earth creationism”",
+        "suggested_fix": "इस पद को “युवा-पृथ्वी सृष्टिवाद” करें, ताकि इसका अर्थ “young earth” रहे, “new earth” नहीं।",
+        "translation_quote": "“नई पृथ्वी सृष्टिवाद”"
+      }
+    ],
+    "findings_complete": true,
+    "passed": false,
+    "score": 94
+  }
+}

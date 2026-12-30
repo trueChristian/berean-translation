@@ -1,0 +1,38 @@
+{
+  "provenance": {
+    "model": "gpt-6-luna",
+    "request_id": "ae34af58-32cd-418e-827f-c976d0a92da0",
+    "response_id": "chatcmpl-F0hgTZ7E5KRz98i9iznq1bxlnOZIB",
+    "usage": {
+      "completion_tokens": 636,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 512,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 5009,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 3906,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 5645
+    }
+  },
+  "received_at": "2026-12-30T06:44:42+00:00",
+  "result": {
+    "findings": [
+      {
+        "location": "पहला जीवन-वृत्तांत अनुच्छेद",
+        "severity": "major",
+        "source_quote": "She had a full and blest life of nearly four score and fifteen years in service for the Lord.",
+        "suggested_fix": "प्रभु की सेवा में उनका जीवन लगभग पचानवे वर्षों तक पूर्ण और धन्य रहा।",
+        "translation_quote": "प्रभु की सेवा में उनका जीवन लगभग पचहत्तर वर्षों तक पूर्ण और धन्य रहा।"
+      }
+    ],
+    "findings_complete": true,
+    "passed": false,
+    "score": 94
+  }
+}

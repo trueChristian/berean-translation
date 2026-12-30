@@ -1,0 +1,38 @@
+{
+  "provenance": {
+    "model": "gpt-6-luna",
+    "request_id": "6dd77d64-0324-479b-8a89-b6fb0ad35ac6",
+    "response_id": "chatcmpl-F0hgJ7lPfHJziW5AmWWzgbuinhNU4",
+    "usage": {
+      "completion_tokens": 686,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 590,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 4831,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 3728,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 5517
+    }
+  },
+  "received_at": "2026-12-30T06:44:24+00:00",
+  "result": {
+    "findings": [
+      {
+        "location": "Paragraph 7",
+        "severity": "minor",
+        "source_quote": "I had never even questioned if it was wrong.",
+        "suggested_fix": "Ik had me zelfs nooit afgevraagd of het verkeerd was.",
+        "translation_quote": "Ik had er zelfs nooit aan getwijfeld of het verkeerd was."
+      }
+    ],
+    "findings_complete": true,
+    "passed": true,
+    "score": 98
+  }
+}

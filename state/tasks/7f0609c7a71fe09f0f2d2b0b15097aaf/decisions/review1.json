@@ -1,0 +1,14 @@
+{
+  "findings": [
+    {
+      "location": "Абзац 3: цитата и повторное упоминание слов Давида",
+      "severity": "major",
+      "source_quote": "“I have not proved them.”",
+      "suggested_fix": "В обоих местах замените «я не привык к этому» на «я не испытал их» (в цитате: «я не испытал этого»), чтобы сохранить смысл: Давид не проверял доспехи.",
+      "translation_quote": "«я не привык к этому»"
+    }
+  ],
+  "outcome": "quality_rejection",
+  "reason": null,
+  "stage": "review1"
+}

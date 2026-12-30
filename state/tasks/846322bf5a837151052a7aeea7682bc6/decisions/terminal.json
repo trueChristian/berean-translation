@@ -1,0 +1,28 @@
+{
+  "findings": [
+    {
+      "location": "HTML, item 16",
+      "severity": "minor",
+      "source_quote": "“a lowly dandelion in your yard”",
+      "suggested_fix": "Change «ένα ταπεινό πικραλίδα» to «μια ταπεινή πικραλίδα».",
+      "translation_quote": "«ένα ταπεινό πικραλίδα στην αυλή σας»"
+    },
+    {
+      "location": "HTML, item 11",
+      "severity": "minor",
+      "source_quote": "“Conventional medicine is the newcomer.”",
+      "suggested_fix": "Use the feminine form to agree with «ιατρική»: «Η συμβατική ιατρική είναι η νεοφερμένη.»",
+      "translation_quote": "«Η συμβατική ιατρική είναι ο νεοφερμένος.»"
+    },
+    {
+      "location": "Metadata, section",
+      "severity": "minor",
+      "source_quote": "“FEATURED ARTICLE”",
+      "suggested_fix": "Consider «ΠΡΟΒΕΒΛΗΜΕΝΟ ΑΡΘΡΟ» to retain the sense of “featured.”",
+      "translation_quote": "«ΚΥΡΙΟ ΑΡΘΡΟ»"
+    }
+  ],
+  "outcome": "complete",
+  "reason": null,
+  "stage": "terminal"
+}

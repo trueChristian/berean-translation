@@ -1,0 +1,45 @@
+{
+  "provenance": {
+    "model": "gpt-6-luna",
+    "request_id": "b32ce22f-8639-405d-ae87-3104bc83ec03",
+    "response_id": "chatcmpl-F0hguar2db87FLpIg7rrWGIec4Wle",
+    "usage": {
+      "completion_tokens": 980,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 733,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 4599,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 3496,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 5579
+    }
+  },
+  "received_at": "2026-12-30T06:44:37+00:00",
+  "result": {
+    "findings": [
+      {
+        "location": "Opening paragraph",
+        "severity": "major",
+        "source_quote": "These simple everyday responsibilities are truly used by God to train us and expand us for future ministry.",
+        "suggested_fix": "Replace “kutuzoeza na kutukuza” with “kutuzoeza na kutukuza/kukuza uwezo wetu” (for example: “kutuzoeza na kutukuza uwezo wetu kwa ajili ya huduma ya siku zijazo”).",
+        "translation_quote": "Majukumu haya rahisi ya kila siku kwa kweli hutumiwa na Mungu kutuzoeza na kutukuza kwa ajili ya huduma ya siku zijazo."
+      },
+      {
+        "location": "Article title and heading in opening paragraph",
+        "severity": "minor",
+        "source_quote": "Sharpened Words for Little Ones",
+        "suggested_fix": "Use a title conveying words that sharpen or develop children, such as “Maneno Yanayowanoa Watoto Wadogo,” rather than “Maneno Makali kwa Watoto Wadogo,” which suggests harsh words.",
+        "translation_quote": "Maneno Makali kwa Watoto Wadogo"
+      }
+    ],
+    "findings_complete": true,
+    "passed": false,
+    "score": 91
+  }
+}

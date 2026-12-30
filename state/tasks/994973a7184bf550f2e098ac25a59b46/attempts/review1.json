@@ -1,0 +1,32 @@
+{
+  "received_at": "2026-12-30T06:44:43+00:00",
+  "response": {
+    "content": "{\"findings\":[{\"location\":\"본문 4번째 문단, 요한계시록 21:3 인용\",\"severity\":\"major\",\"source_quote\":\"“And I heard a loud voice from heaven saying”\",\"suggested_fix\":\"“또 내가 들으니 하늘에서 큰 음성이 나서 이르되”로 수정하세요.\",\"translation_quote\":\"“또 내가 들으니 보좌에서 큰 음성이 나서 이르되”\"}],\"findings_complete\":true,\"passed\":false,\"score\":94}",
+    "content_bytes": 419,
+    "content_evidence_truncated": false,
+    "content_sha256": "04755936f124e9e477ea55fb56e8b109c540403b3aba4ff8e30a2274d1e60bb1",
+    "finish_reason": "stop",
+    "model": "gpt-6-luna",
+    "outcome": "structured_response",
+    "provider_failure": null,
+    "usage": {
+      "completion_tokens": 633,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 512,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 8512,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 7409,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 9145
+    }
+  },
+  "review_attempts": 1,
+  "stage": "review1",
+  "translation_attempts": 1
+}

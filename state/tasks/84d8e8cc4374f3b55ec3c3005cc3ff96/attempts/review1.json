@@ -1,0 +1,32 @@
+{
+  "received_at": "2026-12-30T06:44:31+00:00",
+  "response": {
+    "content": "{\"findings\":[{\"location\":\"الفقرة الأولى\",\"severity\":\"minor\",\"source_quote\":\"May I be so bold as to ask you to stop and read these two verses out loud?\",\"suggested_fix\":\"هل لي أن أجرؤ على أن أطلب منكم التوقف وقراءة هاتين الآيتين بصوت عالٍ؟\",\"translation_quote\":\"هل تسمحون لي أن أطلب منكم الجرأة على التوقف وقراءة هاتين الآيتين بصوت عالٍ؟\"},{\"location\":\"الفقرة: وصف تشبيه الصفصاف\",\"severity\":\"minor\",\"source_quote\":\"the parents that are revived are the spiritual rivers that supply a never ending portion of the Spirit’s influence in the children’s lives\",\"suggested_fix\":\"الوالدان اللذان نالا النهضة هما النهران الروحيان اللذان يمدّان حياة الأولاد بفيض لا ينقطع من تأثير الروح\",\"translation_quote\":\"الوالدان اللذان نالا النهضة هما النهران الروحيان اللذان يمدّان حياة الأولاد بتأثير الروح الذي لا ينضب\"},{\"location\":\"الفقرة: عائلة كارمايكل\",\"severity\":\"minor\",\"source_quote\":\"there were weekly activities that stir the soul on toward God\",\"suggested_fix\":\"كانت هناك أنشطة أسبوعية تحرّك النفس نحو الله\",\"translation_quote\":\"كانت هناك أنشطة أسبوعية تحرك النفس نحو الله\"},{\"location\":\"الفقرة: التعليم المنزلي\",\"severity\":\"minor\",\"source_quote\":\"Poetry, history, and geography all came alive to the children\",\"suggested_fix\":\"كان الشعر والتاريخ والجغرافيا كلّها تنبض بالحياة في نفوس الأولاد\",\"translation_quote\":\"وكانت الشعر والتاريخ والجغرافيا تنبض بالحياة في نفوس الأولاد\"},{\"location\":\"العنوان الفرعي الأخير\",\"severity\":\"minor\",\"source_quote\":\"THE POWER OF GODLY EXERCISES\",\"suggested_fix\":\"قوة الممارسات التقوية\",\"translation_quote\":\"قوة الممارسات التقوية\"}],\"findings_complete\":true,\"passed\":true,\"score\":97}",
+    "content_bytes": 2212,
+    "content_evidence_truncated": false,
+    "content_sha256": "20dd391fdbb8e7e213f59fc21a458e0592722d65fe06972378e5a787b78fd535",
+    "finish_reason": "stop",
+    "model": "gpt-6-luna",
+    "outcome": "structured_response",
+    "provider_failure": null,
+    "usage": {
+      "completion_tokens": 446,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 0,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 8323,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 7220,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 8769
+    }
+  },
+  "review_attempts": 1,
+  "stage": "review1",
+  "translation_attempts": 1
+}

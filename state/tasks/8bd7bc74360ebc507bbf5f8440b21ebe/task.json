@@ -5,7 +5,6 @@
   "autonomous_recovery": false,
   "base_html_sha256": null,
   "base_metadata_sha256": null,
-  "batch": "03e1df3c8ab8438ca4ddbb47d2151044",
   "campaign": "auto-7b6003d0ed86329482c50ebb2647951fb6a770eaa0f8e522466c5afc2e0a1b2e",
   "created_at": "2026-12-04T12:24:35+00:00",
   "events": [
@@ -28,10 +27,53 @@
         },
         "total_tokens": 4403
       }
+    },
+    {
+      "model": "gpt-6-luna",
+      "stage": "review1",
+      "usage": {
+        "completion_tokens": 1113,
+        "completion_tokens_details": {
+          "accepted_prediction_tokens": 0,
+          "audio_tokens": 0,
+          "reasoning_tokens": 785,
+          "rejected_prediction_tokens": 0
+        },
+        "prompt_tokens": 4757,
+        "prompt_tokens_details": {
+          "audio_tokens": 0,
+          "cache_write_tokens": 3654,
+          "cached_tokens": 1100
+        },
+        "total_tokens": 5870
+      }
     }
   ],
   "failure_kind": "structured_response",
-  "findings": [],
+  "findings": [
+    {
+      "location": "首封信",
+      "severity": "minor",
+      "source_quote": "The music, the worldly youth department, and the general compromise on clear issues in the Bible stop us short each time.",
+      "suggested_fix": "将“对圣经中明确问题的普遍妥协”改为“对圣经中明确教导的普遍妥协”，以表达他们所反对的是对圣经明确教导的妥协。",
+      "translation_quote": "音乐、世俗化的青少年事工，以及对圣经中明确问题的普遍妥协，每次都让我们止步。"
+    },
+    {
+      "location": "要点列表第4项",
+      "severity": "minor",
+      "source_quote": "Many of them got caught by choosing to educate their own at home.",
+      "suggested_fix": "可改为“他们中许多人因选择在家教育自己的孩子而卷入其中”，以表达他们因这一选择而投入这项事业。",
+      "translation_quote": "许多人因为选择在家教育自己的孩子而深受影响。"
+    },
+    {
+      "location": "要点列表第8项",
+      "severity": "minor",
+      "source_quote": "what the Bible says about modesty and sensuality",
+      "suggested_fix": "可将“性感”改为“感官放纵”或“淫欲”，以更准确表达此处与端庄相对的 sensuality。",
+      "translation_quote": "圣经关于端庄和性感的教导"
+    }
+  ],
+  "finished_at": "2026-12-30T06:44:35+00:00",
   "id": "8bd7bc74360ebc507bbf5f8440b21ebe",
   "issue_id": "5a267233-b126-4092-a82b-2cd2ed4884af",
   "language": "cmn",
@@ -120,9 +162,11 @@
     }
   },
   "protected": false,
+  "quality_score": 97,
   "rejection_reason": "Audit the full candidate against the authoritative English and substantiate each finding",
   "review_attempts": 1,
   "review_model": "gpt-6-luna",
+  "review_model_actual": "gpt-6-luna",
   "source_snapshot": "state/sources/f1b7ef30532854f6ff02c46dcb1297a94fc7729de5f8af5c982aca956037fb2b.json",
   "stage": "review1",
   "stage_budget": {
@@ -138,7 +182,7 @@
     "total_reserved_usd": 0.087798,
     "version": 1
   },
-  "status": "in_batch",
+  "status": "complete",
   "translation_attempts": 1,
   "translation_key": "86fe12b56d705cad617a7858e151dbddac0ea8186ecf0c20d763aeedee65c11a",
   "translation_model_actual": "gpt-6-luna"

@@ -5,7 +5,6 @@
   "autonomous_recovery": false,
   "base_html_sha256": null,
   "base_metadata_sha256": null,
-  "batch": "03e1df3c8ab8438ca4ddbb47d2151044",
   "campaign": "auto-7b6003d0ed86329482c50ebb2647951fb6a770eaa0f8e522466c5afc2e0a1b2e",
   "created_at": "2026-12-04T12:24:36+00:00",
   "events": [
@@ -28,10 +27,52 @@
         },
         "total_tokens": 6112
       }
+    },
+    {
+      "model": "gpt-6-luna",
+      "stage": "review1",
+      "usage": {
+        "completion_tokens": 383,
+        "completion_tokens_details": {
+          "accepted_prediction_tokens": 0,
+          "audio_tokens": 0,
+          "reasoning_tokens": 0,
+          "rejected_prediction_tokens": 0
+        },
+        "prompt_tokens": 6400,
+        "prompt_tokens_details": {
+          "audio_tokens": 0,
+          "cache_write_tokens": 5297,
+          "cached_tokens": 1100
+        },
+        "total_tokens": 6783
+      }
     }
   ],
   "failure_kind": "structured_response",
-  "findings": [],
+  "findings": [
+    {
+      "location": "Primo paragrafo dopo la citazione di Romani 5:12-21",
+      "severity": "major",
+      "source_quote": "“the spirit rebelled against the sin I found in me, death held fast onto me so that I would not have the strength (life) to be able to carry on warfare against sin.”",
+      "suggested_fix": "“la morte mi teneva saldamente in pugno, così che non avessi la forza (la vita) necessaria per continuare a combattere contro il peccato.”",
+      "translation_quote": "“la morte mi teneva saldamente in pugno, impedendomi di avere la forza (la vita) necessaria per continuare a combattere contro il peccato.”"
+    },
+    {
+      "location": "Paragrafo che inizia «Una volta rovesciato il dominio congiunto…»",
+      "severity": "major",
+      "source_quote": "“he has appointed a co-regency of two lesser kings to reign over the lives of each believer.”",
+      "suggested_fix": "“ha nominato due re subordinati che regnino ciascuno sulla vita di ogni credente.”",
+      "translation_quote": "“ha nominato due re subordinati che regnino insieme sulla vita di ogni credente.”"
+    },
+    {
+      "location": "Citazione di Apocalisse 5:9-10",
+      "severity": "major",
+      "source_quote": "“And hast made us unto our God kings and priests: and we shall reign on the earth.”",
+      "suggested_fix": "“e hai fatto di noi un regno di sacerdoti per il nostro Dio, e regneremo sulla terra.”",
+      "translation_quote": "“e ne hai fatti per il nostro Dio un regno e dei sacerdoti, e regneranno sulla terra”"
+    }
+  ],
   "id": "88dd44370c6564b25a753713c439663c",
   "issue_id": "5ba8507d-53a4-5863-9900-c3f62898ad44",
   "language": "ita",
@@ -120,11 +161,13 @@
     }
   },
   "protected": false,
+  "quality_score": 92,
   "rejection_reason": "Audit the full candidate against the authoritative English and substantiate each finding",
   "review_attempts": 1,
   "review_model": "gpt-6-luna",
+  "review_model_actual": "gpt-6-luna",
   "source_snapshot": "state/sources/791619ecee0ec9cf389322f5989ab5ac0958f4177d1b25579e547e9f67eecdb4.json",
-  "stage": "review1",
+  "stage": "correct",
   "stage_budget": {
     "initial_stage": "translate",
     "max_candidate_bytes": 120000,
@@ -138,7 +181,7 @@
     "total_reserved_usd": 0.08851,
     "version": 1
   },
-  "status": "in_batch",
+  "status": "queued",
   "translation_attempts": 1,
   "translation_key": "c7b545fcc54609c400a937134e5ebd205abf6280713ab5c95eee2b13f6ba07d4",
   "translation_model_actual": "gpt-6-luna"

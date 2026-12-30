@@ -1,0 +1,14 @@
+{
+  "findings": [
+    {
+      "location": "HTML, Kenya letter, paragraph 2",
+      "severity": "major",
+      "source_quote": "“you and the Charity Ministry”",
+      "suggested_fix": "استبدل «خدمة المحبة» بـ «خدمة الأعمال الخيرية» للمحافظة على معنى Charity Ministry.",
+      "translation_quote": "«أنتم وخدمة المحبة»"
+    }
+  ],
+  "outcome": "quality_rejection",
+  "reason": null,
+  "stage": "review1"
+}

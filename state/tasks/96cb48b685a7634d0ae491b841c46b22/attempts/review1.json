@@ -1,0 +1,32 @@
+{
+  "received_at": "2026-12-30T06:44:41+00:00",
+  "response": {
+    "content": "{\"findings\":[{\"location\":\"پہلا پیراگراف\",\"severity\":\"minor\",\"source_quote\":\"We would love to hear from you in any of the following ways:\",\"suggested_fix\":\"ہمیں درج ذیل میں سے کسی بھی طریقے سے آپ کی بات سن کر بہت خوشی ہوگی:\",\"translation_quote\":\"ہمیں آپ کے درج ذیل میں سے کسی بھی طریقے سے خط سن کر بہت خوشی ہوگی:\"},{\"location\":\"جوئے کے بارے میں خط\",\"severity\":\"minor\",\"source_quote\":\"the guy that won the big dollar lottery\",\"suggested_fix\":\"اس آدمی کے بارے میں جس نے لاٹری میں بڑی رقم جیتی تھی\",\"translation_quote\":\"اس آدمی کے بارے میں ... جس نے بڑی رقم کی لاٹری جیتی تھی\"},{\"location\":\"چین کی گھریلو کلیسیاؤں والا خط\",\"severity\":\"minor\",\"source_quote\":\"was extremely convicting\",\"suggested_fix\":\"نے ہمیں بہت زیادہ احساسِ جرم دلایا\",\"translation_quote\":\"نے ہمیں گہرائی سے قائل کیا\"},{\"location\":\"کینیا والا خط\",\"severity\":\"minor\",\"source_quote\":\"your tapes\",\"suggested_fix\":\"آپ کی ریکارڈ شدہ آڈیو ٹیپیں\",\"translation_quote\":\"آپ کی کیسٹیں\"}],\"findings_complete\":true,\"passed\":true,\"score\":96}",
+    "content_bytes": 1313,
+    "content_evidence_truncated": false,
+    "content_sha256": "8e8eef5d662e5af0b18c89b24b56c290782e39eb8cf7a9a090f28624173da93c",
+    "finish_reason": "stop",
+    "model": "gpt-6-luna",
+    "outcome": "structured_response",
+    "provider_failure": null,
+    "usage": {
+      "completion_tokens": 276,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 0,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 4657,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 3554,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 4933
+    }
+  },
+  "review_attempts": 1,
+  "stage": "review1",
+  "translation_attempts": 1
+}

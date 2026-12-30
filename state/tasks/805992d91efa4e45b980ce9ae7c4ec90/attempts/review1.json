@@ -1,0 +1,32 @@
+{
+  "received_at": "2026-12-30T06:44:28+00:00",
+  "response": {
+    "content": "{\"findings\":[{\"location\":\"HTML, Kenya letter, paragraph 2\",\"severity\":\"major\",\"source_quote\":\"“you and the Charity Ministry”\",\"suggested_fix\":\"استبدل «خدمة المحبة» بـ «خدمة الأعمال الخيرية» للمحافظة على معنى Charity Ministry.\",\"translation_quote\":\"«أنتم وخدمة المحبة»\"}],\"findings_complete\":true,\"passed\":false,\"score\":94}",
+    "content_bytes": 398,
+    "content_evidence_truncated": false,
+    "content_sha256": "4f27b674e66bf1091eafcaf8ec68272efc169aaf3699be4ce5ba83e5250e8043",
+    "finish_reason": "stop",
+    "model": "gpt-6-luna",
+    "outcome": "structured_response",
+    "provider_failure": null,
+    "usage": {
+      "completion_tokens": 754,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 648,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 4331,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 3228,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 5085
+    }
+  },
+  "review_attempts": 1,
+  "stage": "review1",
+  "translation_attempts": 1
+}

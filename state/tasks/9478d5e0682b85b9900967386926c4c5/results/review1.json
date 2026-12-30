@@ -1,0 +1,38 @@
+{
+  "provenance": {
+    "model": "gpt-6-luna",
+    "request_id": "626198c3-2028-49a8-8cf5-87967186e8c7",
+    "response_id": "chatcmpl-F0hfI5xEA6UbrzXqkwmAxq3vVcSSG",
+    "usage": {
+      "completion_tokens": 521,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 426,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 1906,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 803,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 2427
+    }
+  },
+  "received_at": "2026-12-30T06:44:40+00:00",
+  "result": {
+    "findings": [
+      {
+        "location": "Texto alternativo da imagem",
+        "severity": "minor",
+        "source_quote": "dark evergreen treetops",
+        "suggested_fix": "Penhascos montanhosos cobertos de neve acima das copas escuras de árvores sempre-verdes.",
+        "translation_quote": "copas escuras de árvores perenes"
+      }
+    ],
+    "findings_complete": true,
+    "passed": true,
+    "score": 99
+  }
+}

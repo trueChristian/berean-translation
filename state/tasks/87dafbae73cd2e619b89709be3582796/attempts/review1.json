@@ -1,0 +1,32 @@
+{
+  "received_at": "2026-12-30T06:44:31+00:00",
+  "response": {
+    "content": "{\"findings\":[{\"location\":\"Paragraph beginning “Fanny Jane Crosby, born…”\",\"severity\":\"major\",\"source_quote\":\"“in southeast Putnam County, New York City”\",\"suggested_fix\":\"Replace «в юго-восточной части округа Патнам, штат Нью-Йорк» with «в юго-восточной части округа Патнам, Нью-Йорк-Сити», preserving the location as printed in the source.\",\"translation_quote\":\"«в юго-восточной части округа Патнам, штат Нью-Йорк»\"},{\"location\":\"Figure caption, label immediately before “Phoebe P. Knapp, 1873”\",\"severity\":\"major\",\"source_quote\":\"“Lyrics:<br> Phoebe P. Knapp, 1873”\",\"suggested_fix\":\"Replace «Музыка:<br> Фиби П. Кнапп, 1873» with «Текст:<br> Фиби П. Кнапп, 1873», translating the printed label without changing its attribution.\",\"translation_quote\":\"«Музыка:<br> Фиби П. Кнапп, 1873»\"}],\"findings_complete\":true,\"passed\":false,\"score\":91}",
+    "content_bytes": 1041,
+    "content_evidence_truncated": false,
+    "content_sha256": "62a031c17e8bc5577146702f8439bb82690951a56840fa7916c9958535d2803f",
+    "finish_reason": "stop",
+    "model": "gpt-6-luna",
+    "outcome": "structured_response",
+    "provider_failure": null,
+    "usage": {
+      "completion_tokens": 893,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 625,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 4759,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 3656,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 5652
+    }
+  },
+  "review_attempts": 1,
+  "stage": "review1",
+  "translation_attempts": 1
+}

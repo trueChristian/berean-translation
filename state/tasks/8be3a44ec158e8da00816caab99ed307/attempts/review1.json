@@ -1,0 +1,32 @@
+{
+  "received_at": "2026-12-30T06:44:36+00:00",
+  "response": {
+    "content": "{\"findings\":[{\"location\":\"Schlussabsatz, Satz über die Buchbesprechung\",\"severity\":\"minor\",\"source_quote\":\"Get a copy of the Pilgrim Church, the book featured in the Book Review of this issue.\",\"suggested_fix\":\"Besorg dir ein Exemplar von „The Pilgrim Church“, dem Buch, das in der Buchbesprechung dieser Ausgabe vorgestellt wird.\",\"translation_quote\":\"Besorg dir ein Exemplar von „The Pilgrim Church“, dem Buch, das in der Buchbesprechung dieser Ausgabe vorgestellt wird.\"}],\"findings_complete\":true,\"passed\":true,\"score\":98}",
+    "content_bytes": 535,
+    "content_evidence_truncated": false,
+    "content_sha256": "a7e118677ee3a2632abee8f4e7709cfafdfa155ffa514dbf496ee1b5d0f37674",
+    "finish_reason": "stop",
+    "model": "gpt-6-luna",
+    "outcome": "structured_response",
+    "provider_failure": null,
+    "usage": {
+      "completion_tokens": 133,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 0,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 4888,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 3785,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 5021
+    }
+  },
+  "review_attempts": 1,
+  "stage": "review1",
+  "translation_attempts": 1
+}

@@ -1,0 +1,45 @@
+{
+  "provenance": {
+    "model": "gpt-6-luna",
+    "request_id": "1d40fe40-c755-4368-862d-c139ad53d524",
+    "response_id": "chatcmpl-F0hfEauYZwFMUhhE9pd5kt5NRCP7E",
+    "usage": {
+      "completion_tokens": 890,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 651,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 6589,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 5486,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 7479
+    }
+  },
+  "received_at": "2026-12-30T06:44:29+00:00",
+  "result": {
+    "findings": [
+      {
+        "location": "Article, paragraph 3, Isaiah 41:10 quotation",
+        "severity": "major",
+        "source_quote": "“I will uphold thee with the right hand of my righteousness”",
+        "suggested_fix": "Change “my reddende regterhand” to “die regterhand van my geregtigheid” so the quotation retains the source’s meaning.",
+        "translation_quote": "“Ek ... ondersteun Ek jou met my reddende regterhand”"
+      },
+      {
+        "location": "Article, paragraph 9, Zachary’s condition",
+        "severity": "major",
+        "source_quote": "“my active, healthy firstborn, totally unresponsive, being kept alive by machines”",
+        "suggested_fix": "Replace “heeltemal onbeweeglik” with “heeltemal sonder reaksie” to convey that he was unresponsive, not merely motionless.",
+        "translation_quote": "“my aktiewe, gesonde eersgeborene heeltemal onbeweeglik te sien, aan masjiene wat hom aan die lewe gehou het”"
+      }
+    ],
+    "findings_complete": true,
+    "passed": false,
+    "score": 90
+  }
+}

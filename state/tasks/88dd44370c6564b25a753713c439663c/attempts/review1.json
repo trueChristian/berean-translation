@@ -1,0 +1,32 @@
+{
+  "received_at": "2026-12-30T06:44:33+00:00",
+  "response": {
+    "content": "{\"findings\":[{\"location\":\"Primo paragrafo dopo la citazione di Romani 5:12-21\",\"severity\":\"major\",\"source_quote\":\"“the spirit rebelled against the sin I found in me, death held fast onto me so that I would not have the strength (life) to be able to carry on warfare against sin.”\",\"suggested_fix\":\"“la morte mi teneva saldamente in pugno, così che non avessi la forza (la vita) necessaria per continuare a combattere contro il peccato.”\",\"translation_quote\":\"“la morte mi teneva saldamente in pugno, impedendomi di avere la forza (la vita) necessaria per continuare a combattere contro il peccato.”\"},{\"location\":\"Paragrafo che inizia «Una volta rovesciato il dominio congiunto…»\",\"severity\":\"major\",\"source_quote\":\"“he has appointed a co-regency of two lesser kings to reign over the lives of each believer.”\",\"suggested_fix\":\"“ha nominato due re subordinati che regnino ciascuno sulla vita di ogni credente.”\",\"translation_quote\":\"“ha nominato due re subordinati che regnino insieme sulla vita di ogni credente.”\"},{\"location\":\"Citazione di Apocalisse 5:9-10\",\"severity\":\"major\",\"source_quote\":\"“And hast made us unto our God kings and priests: and we shall reign on the earth.”\",\"suggested_fix\":\"“e hai fatto di noi un regno di sacerdoti per il nostro Dio, e regneremo sulla terra.”\",\"translation_quote\":\"“e ne hai fatti per il nostro Dio un regno e dei sacerdoti, e regneranno sulla terra”\"}],\"findings_complete\":true,\"passed\":false,\"score\":92}",
+    "content_bytes": 1489,
+    "content_evidence_truncated": false,
+    "content_sha256": "7e83d2a933ee6d2c09495fbb52fb55b059b0f011952763c50a46c614fa8fc361",
+    "finish_reason": "stop",
+    "model": "gpt-6-luna",
+    "outcome": "structured_response",
+    "provider_failure": null,
+    "usage": {
+      "completion_tokens": 383,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 0,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 6400,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 5297,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 6783
+    }
+  },
+  "review_attempts": 1,
+  "stage": "review1",
+  "translation_attempts": 1
+}

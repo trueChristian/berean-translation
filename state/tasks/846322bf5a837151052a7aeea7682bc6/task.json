@@ -5,7 +5,6 @@
   "autonomous_recovery": false,
   "base_html_sha256": null,
   "base_metadata_sha256": null,
-  "batch": "03e1df3c8ab8438ca4ddbb47d2151044",
   "campaign": "auto-7b6003d0ed86329482c50ebb2647951fb6a770eaa0f8e522466c5afc2e0a1b2e",
   "created_at": "2026-12-04T12:24:36+00:00",
   "events": [
@@ -28,10 +27,53 @@
         },
         "total_tokens": 15247
       }
+    },
+    {
+      "model": "gpt-6-luna",
+      "stage": "review1",
+      "usage": {
+        "completion_tokens": 1072,
+        "completion_tokens_details": {
+          "accepted_prediction_tokens": 0,
+          "audio_tokens": 0,
+          "reasoning_tokens": 814,
+          "rejected_prediction_tokens": 0
+        },
+        "prompt_tokens": 15601,
+        "prompt_tokens_details": {
+          "audio_tokens": 0,
+          "cache_write_tokens": 14498,
+          "cached_tokens": 1100
+        },
+        "total_tokens": 16673
+      }
     }
   ],
   "failure_kind": "structured_response",
-  "findings": [],
+  "findings": [
+    {
+      "location": "HTML, item 16",
+      "severity": "minor",
+      "source_quote": "“a lowly dandelion in your yard”",
+      "suggested_fix": "Change «ένα ταπεινό πικραλίδα» to «μια ταπεινή πικραλίδα».",
+      "translation_quote": "«ένα ταπεινό πικραλίδα στην αυλή σας»"
+    },
+    {
+      "location": "HTML, item 11",
+      "severity": "minor",
+      "source_quote": "“Conventional medicine is the newcomer.”",
+      "suggested_fix": "Use the feminine form to agree with «ιατρική»: «Η συμβατική ιατρική είναι η νεοφερμένη.»",
+      "translation_quote": "«Η συμβατική ιατρική είναι ο νεοφερμένος.»"
+    },
+    {
+      "location": "Metadata, section",
+      "severity": "minor",
+      "source_quote": "“FEATURED ARTICLE”",
+      "suggested_fix": "Consider «ΠΡΟΒΕΒΛΗΜΕΝΟ ΑΡΘΡΟ» to retain the sense of “featured.”",
+      "translation_quote": "«ΚΥΡΙΟ ΑΡΘΡΟ»"
+    }
+  ],
+  "finished_at": "2026-12-30T06:44:31+00:00",
   "id": "846322bf5a837151052a7aeea7682bc6",
   "issue_id": "5b37aca8-4c81-5079-80f9-33af1c139beb",
   "language": "ell",
@@ -120,9 +162,11 @@
     }
   },
   "protected": false,
+  "quality_score": 97,
   "rejection_reason": "Audit the full candidate against the authoritative English and substantiate each finding",
   "review_attempts": 1,
   "review_model": "gpt-6-luna",
+  "review_model_actual": "gpt-6-luna",
   "source_snapshot": "state/sources/b54d3f628425a698fbfa0b812484a38c8a37f481679c27d3c38a3c9279f9b63e.json",
   "stage": "review1",
   "stage_budget": {
@@ -138,7 +182,7 @@
     "total_reserved_usd": 0.129077,
     "version": 1
   },
-  "status": "in_batch",
+  "status": "complete",
   "translation_attempts": 1,
   "translation_key": "f9ce01e9481ef7fd15de40f092892d57626f0060453fa06f0ddfa2a9c90bc75b",
   "translation_model_actual": "gpt-6-luna"

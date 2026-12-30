@@ -1,0 +1,28 @@
+{
+  "findings": [
+    {
+      "location": "首封信",
+      "severity": "minor",
+      "source_quote": "The music, the worldly youth department, and the general compromise on clear issues in the Bible stop us short each time.",
+      "suggested_fix": "将“对圣经中明确问题的普遍妥协”改为“对圣经中明确教导的普遍妥协”，以表达他们所反对的是对圣经明确教导的妥协。",
+      "translation_quote": "音乐、世俗化的青少年事工，以及对圣经中明确问题的普遍妥协，每次都让我们止步。"
+    },
+    {
+      "location": "要点列表第4项",
+      "severity": "minor",
+      "source_quote": "Many of them got caught by choosing to educate their own at home.",
+      "suggested_fix": "可改为“他们中许多人因选择在家教育自己的孩子而卷入其中”，以表达他们因这一选择而投入这项事业。",
+      "translation_quote": "许多人因为选择在家教育自己的孩子而深受影响。"
+    },
+    {
+      "location": "要点列表第8项",
+      "severity": "minor",
+      "source_quote": "what the Bible says about modesty and sensuality",
+      "suggested_fix": "可将“性感”改为“感官放纵”或“淫欲”，以更准确表达此处与端庄相对的 sensuality。",
+      "translation_quote": "圣经关于端庄和性感的教导"
+    }
+  ],
+  "outcome": "quality_pass",
+  "reason": null,
+  "stage": "review1"
+}

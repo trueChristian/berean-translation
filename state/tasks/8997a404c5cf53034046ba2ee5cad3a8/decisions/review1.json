@@ -1,0 +1,14 @@
+{
+  "findings": [
+    {
+      "location": "Paragraph 4",
+      "severity": "major",
+      "source_quote": "“was the only child of her parents”",
+      "suggested_fix": "Replace ״בתם היחידה״ with ״ילדתם היחידה״ to preserve that she was their only child, not merely their only daughter.",
+      "translation_quote": "״הייתה בתם היחידה של ג׳ון ומרסי קרוסבי״"
+    }
+  ],
+  "outcome": "quality_rejection",
+  "reason": null,
+  "stage": "review1"
+}

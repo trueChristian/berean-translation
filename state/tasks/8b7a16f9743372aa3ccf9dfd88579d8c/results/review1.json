@@ -1,0 +1,38 @@
+{
+  "provenance": {
+    "model": "gpt-6-luna",
+    "request_id": "d136d42e-f15b-4095-8001-067f1b81d714",
+    "response_id": "chatcmpl-F0hfqHmQUd3SAcePDb6hrCjQBxC8G",
+    "usage": {
+      "completion_tokens": 992,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 862,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 4745,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 3642,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 5737
+    }
+  },
+  "received_at": "2026-12-30T06:44:35+00:00",
+  "result": {
+    "findings": [
+      {
+        "location": "Introduction, paragraph 2 (publication name)",
+        "severity": "major",
+        "source_quote": "“This little section of The Remnant is designed to help you…”",
+        "suggested_fix": "Render the publication title as a name, e.g. “دی ریمیننٹ” instead of translating it as a common noun.",
+        "translation_quote": "“بقیہ کا یہ چھوٹا سا حصہ آپ کی مدد کے لیے ترتیب دیا گیا ہے…”"
+      }
+    ],
+    "findings_complete": true,
+    "passed": false,
+    "score": 93
+  }
+}

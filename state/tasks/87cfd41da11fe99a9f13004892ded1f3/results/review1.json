@@ -1,0 +1,38 @@
+{
+  "provenance": {
+    "model": "gpt-6-luna",
+    "request_id": "99a41985-ac37-43b3-9650-b3b3e463fa7e",
+    "response_id": "chatcmpl-F0hg1QL9UxEqAkLW9hvDluyr2vfTj",
+    "usage": {
+      "completion_tokens": 798,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 691,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 7819,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 6716,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 8617
+    }
+  },
+  "received_at": "2026-12-30T06:44:31+00:00",
+  "result": {
+    "findings": [
+      {
+        "location": "Poem, final line",
+        "severity": "minor",
+        "source_quote": "Jesus thine only plea; Come, Christian, come!",
+        "suggested_fix": "Jesús, tu único recurso; ¡ven, cristiano, ven!",
+        "translation_quote": "Jesús, tu único ruego; ¡ven, cristiano, ven!"
+      }
+    ],
+    "findings_complete": true,
+    "passed": true,
+    "score": 99
+  }
+}

@@ -1,0 +1,32 @@
+{
+  "received_at": "2026-12-30T06:44:35+00:00",
+  "response": {
+    "content": "{\"findings\":[{\"location\":\"Introduction, paragraph 2 (publication name)\",\"severity\":\"major\",\"source_quote\":\"“This little section of The Remnant is designed to help you…”\",\"suggested_fix\":\"Render the publication title as a name, e.g. “دی ریمیننٹ” instead of translating it as a common noun.\",\"translation_quote\":\"“بقیہ کا یہ چھوٹا سا حصہ آپ کی مدد کے لیے ترتیب دیا گیا ہے…”\"}],\"findings_complete\":true,\"passed\":false,\"score\":93}",
+    "content_bytes": 494,
+    "content_evidence_truncated": false,
+    "content_sha256": "999c35e1af8295c10885d159e8d7a6007ada415225d7339fc4a8aa1afbbf0080",
+    "finish_reason": "stop",
+    "model": "gpt-6-luna",
+    "outcome": "structured_response",
+    "provider_failure": null,
+    "usage": {
+      "completion_tokens": 992,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 862,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 4745,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 3642,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 5737
+    }
+  },
+  "review_attempts": 1,
+  "stage": "review1",
+  "translation_attempts": 1
+}

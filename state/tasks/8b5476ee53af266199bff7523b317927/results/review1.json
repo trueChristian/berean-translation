@@ -1,0 +1,38 @@
+{
+  "provenance": {
+    "model": "gpt-6-luna",
+    "request_id": "ba622463-f238-4420-bb08-8bdbffdbf624",
+    "response_id": "chatcmpl-F0hgOce8PWndElP886i1MWqk8Lq88",
+    "usage": {
+      "completion_tokens": 587,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 499,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 6092,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 4989,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 6679
+    }
+  },
+  "received_at": "2026-12-30T06:44:35+00:00",
+  "result": {
+    "findings": [
+      {
+        "location": "Image alt text",
+        "severity": "minor",
+        "source_quote": "An ornate royal crown topped by a cross",
+        "suggested_fix": "تاج ملكي مزخرف يعلوه صليب",
+        "translation_quote": "تاج ملكي مزخرف تعلوه صليب"
+      }
+    ],
+    "findings_complete": true,
+    "passed": true,
+    "score": 99
+  }
+}

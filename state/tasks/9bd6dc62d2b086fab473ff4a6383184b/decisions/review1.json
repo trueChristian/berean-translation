@@ -1,0 +1,14 @@
+{
+  "findings": [
+    {
+      "location": "Figure caption, credit for Phoebe P. Knapp",
+      "severity": "major",
+      "source_quote": "Lyrics:<br> Phoebe P. Knapp, 1873",
+      "suggested_fix": "Replace « Musique : » with « Paroles : » to preserve the credit label in the source.",
+      "translation_quote": "Musique :<br> Phoebe P. Knapp, 1873"
+    }
+  ],
+  "outcome": "quality_rejection",
+  "reason": null,
+  "stage": "review1"
+}

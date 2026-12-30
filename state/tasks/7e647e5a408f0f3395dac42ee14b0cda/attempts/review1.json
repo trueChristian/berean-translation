@@ -1,0 +1,32 @@
+{
+  "received_at": "2026-12-30T06:44:26+00:00",
+  "response": {
+    "content": "{\"findings\":[{\"location\":\"HTML, paragrafo 7\",\"severity\":\"major\",\"source_quote\":\"I had never even questioned if it was wrong.\",\"suggested_fix\":\"Non mi ero mai neppure chiesta se fosse sbagliata.\",\"translation_quote\":\"Non avevo mai neppure messo in dubbio che fosse sbagliata.\"},{\"location\":\"HTML, paragrafo 5\",\"severity\":\"major\",\"source_quote\":\"When the next baby was born ... what a different baby we had! She was a little sunshine! ... after the baby was born\",\"suggested_fix\":\"Quando nacque la bambina successiva ... che bambina diversa! Era un piccolo raggio di sole! ... dopo la nascita della bambina\",\"translation_quote\":\"Quando nacque il bambino successivo ... che differenza con quel bambino! Era un piccolo raggio di sole! ... dopo la nascita del bambino\"}],\"findings_complete\":true,\"passed\":false,\"score\":87}",
+    "content_bytes": 817,
+    "content_evidence_truncated": false,
+    "content_sha256": "bdd6618e622d2e585382660cde0b30e60829e630ea1ba21f89aaf8eaeec1aca7",
+    "finish_reason": "stop",
+    "model": "gpt-6-luna",
+    "outcome": "structured_response",
+    "provider_failure": null,
+    "usage": {
+      "completion_tokens": 726,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 512,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 5012,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 3909,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 5738
+    }
+  },
+  "review_attempts": 1,
+  "stage": "review1",
+  "translation_attempts": 1
+}

@@ -5,7 +5,6 @@
   "autonomous_recovery": false,
   "base_html_sha256": null,
   "base_metadata_sha256": null,
-  "batch": "03e1df3c8ab8438ca4ddbb47d2151044",
   "campaign": "auto-7b6003d0ed86329482c50ebb2647951fb6a770eaa0f8e522466c5afc2e0a1b2e",
   "created_at": "2026-12-04T12:24:36+00:00",
   "events": [
@@ -28,10 +27,38 @@
         },
         "total_tokens": 5297
       }
+    },
+    {
+      "model": "gpt-6-luna",
+      "stage": "review1",
+      "usage": {
+        "completion_tokens": 823,
+        "completion_tokens_details": {
+          "accepted_prediction_tokens": 0,
+          "audio_tokens": 0,
+          "reasoning_tokens": 686,
+          "rejected_prediction_tokens": 0
+        },
+        "prompt_tokens": 5651,
+        "prompt_tokens_details": {
+          "audio_tokens": 0,
+          "cache_write_tokens": 4548,
+          "cached_tokens": 1100
+        },
+        "total_tokens": 6474
+      }
     }
   ],
   "failure_kind": "structured_response",
-  "findings": [],
+  "findings": [
+    {
+      "location": "Абзац 3: цитата и повторное упоминание слов Давида",
+      "severity": "major",
+      "source_quote": "“I have not proved them.”",
+      "suggested_fix": "В обоих местах замените «я не привык к этому» на «я не испытал их» (в цитате: «я не испытал этого»), чтобы сохранить смысл: Давид не проверял доспехи.",
+      "translation_quote": "«я не привык к этому»"
+    }
+  ],
   "id": "7f0609c7a71fe09f0f2d2b0b15097aaf",
   "issue_id": "5ba8507d-53a4-5863-9900-c3f62898ad44",
   "language": "rus",
@@ -120,11 +147,13 @@
     }
   },
   "protected": false,
+  "quality_score": 92,
   "rejection_reason": "Audit the full candidate against the authoritative English and substantiate each finding",
   "review_attempts": 1,
   "review_model": "gpt-6-luna",
+  "review_model_actual": "gpt-6-luna",
   "source_snapshot": "state/sources/6b42da23e7f67b8ba1f7d90bcd175e22dfd3b4e8e91fa37e4ebf76f5fae11668.json",
-  "stage": "review1",
+  "stage": "correct",
   "stage_budget": {
     "initial_stage": "translate",
     "max_candidate_bytes": 120000,
@@ -138,7 +167,7 @@
     "total_reserved_usd": 0.088394,
     "version": 1
   },
-  "status": "in_batch",
+  "status": "queued",
   "translation_attempts": 1,
   "translation_key": "7a67849551b0027bb4d0b5668f02298454e90e3739f2359b3ced027865d3e5e3",
   "translation_model_actual": "gpt-6-luna"

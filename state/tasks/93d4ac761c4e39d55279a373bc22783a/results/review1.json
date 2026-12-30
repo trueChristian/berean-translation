@@ -1,0 +1,38 @@
+{
+  "provenance": {
+    "model": "gpt-6-luna",
+    "request_id": "87d23236-55dd-4ecd-92b9-ff74af689218",
+    "response_id": "chatcmpl-F0hfDbNNIgrMRhSoVjE8U3t8028oX",
+    "usage": {
+      "completion_tokens": 813,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 556,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 12600,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 11497,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 13413
+    }
+  },
+  "received_at": "2026-12-30T06:44:39+00:00",
+  "result": {
+    "findings": [
+      {
+        "location": "Punkt 18 und der darin enthaltene Absatz über Haiti",
+        "severity": "major",
+        "source_quote": "“Some try to use the average life expectancy of the population in developing countries…”; “Average age is a very unreliable way…”; “the average age was 39 … it had risen to 54.”",
+        "suggested_fix": "Ersetze in Punkt 18 „durchschnittliches Alter“ beziehungsweise „Durchschnittsalter“ durch „durchschnittliche Lebenserwartung“ beziehungsweise „Lebenserwartung“, einschließlich der Angaben für Haiti: „Als ich 1997 nach Haiti zog, lag die durchschnittliche Lebenserwartung bei 39 Jahren. … war sie auf 54 Jahre gestiegen.“",
+        "translation_quote": "„Manche versuchen, anhand der durchschnittlichen Lebenserwartung der Bevölkerung in Entwicklungsländern …“; „Das Durchschnittsalter ist eine sehr unzuverlässige Methode …“; „Als ich 1997 nach Haiti zog, lag das Durchschnittsalter bei 39 Jahren. … war es auf 54 gestiegen.“"
+      }
+    ],
+    "findings_complete": true,
+    "passed": false,
+    "score": 92
+  }
+}

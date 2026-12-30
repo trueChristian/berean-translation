@@ -1,0 +1,14 @@
+{
+  "findings": [
+    {
+      "location": "Article, paragraph beginning “ঈশ্বরকে খুঁজে পাওয়ার চেষ্টা করছেন…”",
+      "severity": "minor",
+      "source_quote": "he might go home and sell only some of his things.",
+      "suggested_fix": "Replace “তবে হয়তো বাড়ি গিয়ে নিজের জিনিসপত্রের কিছুই কেবল বিক্রি করত” with “তবে হয়তো বাড়ি গিয়ে নিজের জিনিসপত্রের মাত্র কিছু অংশ বিক্রি করত” for clear, idiomatic Bengali.",
+      "translation_quote": "তবে হয়তো বাড়ি গিয়ে নিজের জিনিসপত্রের কিছুই কেবল বিক্রি করত।"
+    }
+  ],
+  "outcome": "quality_pass",
+  "reason": null,
+  "stage": "review1"
+}

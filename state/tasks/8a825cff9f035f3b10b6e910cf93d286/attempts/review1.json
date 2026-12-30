@@ -1,0 +1,32 @@
+{
+  "received_at": "2026-12-30T06:44:34+00:00",
+  "response": {
+    "content": "{\"findings\":[{\"location\":\"section\",\"severity\":\"minor\",\"source_quote\":\"God’s People Keep Singing\",\"suggested_fix\":\"עמו של אלוהים ממשיך לשיר\",\"translation_quote\":\"עם אלוהים ממשיך לשיר\"}],\"findings_complete\":true,\"passed\":true,\"score\":97}",
+    "content_bytes": 274,
+    "content_evidence_truncated": false,
+    "content_sha256": "941a32a93adff026f3c9ebec7dd0acf44535b3620ce3d5d93c43c271915d37b3",
+    "finish_reason": "stop",
+    "model": "gpt-6-luna",
+    "outcome": "structured_response",
+    "provider_failure": null,
+    "usage": {
+      "completion_tokens": 955,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 874,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 4771,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 3668,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 5726
+    }
+  },
+  "review_attempts": 1,
+  "stage": "review1",
+  "translation_attempts": 1
+}

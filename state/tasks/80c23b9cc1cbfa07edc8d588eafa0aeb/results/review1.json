@@ -1,0 +1,38 @@
+{
+  "provenance": {
+    "model": "gpt-6-luna",
+    "request_id": "11be1bde-6393-4727-bd09-52efde7f736e",
+    "response_id": "chatcmpl-F0hfQtofBTRHQEvscLc8AdpwHceKy",
+    "usage": {
+      "completion_tokens": 570,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 438,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 4170,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 3067,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 4740
+    }
+  },
+  "received_at": "2026-12-30T06:44:28+00:00",
+  "result": {
+    "findings": [
+      {
+        "location": "HTML, paragraph beginning «Ζήτησε τη βοήθεια…»",
+        "severity": "minor",
+        "source_quote": "“without shaming yourself to another”",
+        "suggested_fix": "Replace «χωρίς να εκτεθείς σε κάποιον άλλο» with «χωρίς να ταπεινωθείς μπροστά σε κάποιον άλλον» to convey the idea of humbling oneself before another person.",
+        "translation_quote": "«χωρίς να εκτεθείς σε κάποιον άλλο»"
+      }
+    ],
+    "findings_complete": true,
+    "passed": true,
+    "score": 98
+  }
+}

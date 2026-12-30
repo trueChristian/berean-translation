@@ -1,0 +1,38 @@
+{
+  "provenance": {
+    "model": "gpt-6-luna",
+    "request_id": "e379e955-1bee-4b84-9b41-0ad34beb6dbe",
+    "response_id": "chatcmpl-F0hf0GUdvF7r9prq4bQABg2RLr3wX",
+    "usage": {
+      "completion_tokens": 1009,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 848,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 4352,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 4349,
+        "cached_tokens": 0
+      },
+      "total_tokens": 5361
+    }
+  },
+  "received_at": "2026-12-30T06:44:26+00:00",
+  "result": {
+    "findings": [
+      {
+        "location": "HTML, paragraph beginning «Η αυτολύπηση είναι μακράν...»",
+        "severity": "major",
+        "source_quote": "“a founding chair of Common Cause”",
+        "suggested_fix": "Αυτή η σύνοψη είναι του Τζον Γ. Γκάρντνερ, προέδρου του Ιδρύματος Carnegie, ιδρυτικού προέδρου του διοικητικού συμβουλίου της Common Cause και υπουργού Υγείας, Παιδείας και Πρόνοιας.",
+        "translation_quote": "«ιδρυτικού προέδρου της Common Cause»"
+      }
+    ],
+    "findings_complete": true,
+    "passed": false,
+    "score": 94
+  }
+}

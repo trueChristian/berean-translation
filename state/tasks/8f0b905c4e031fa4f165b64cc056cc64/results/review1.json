@@ -1,0 +1,38 @@
+{
+  "provenance": {
+    "model": "gpt-6-luna",
+    "request_id": "0adc06ff-3b15-4339-a6b3-32114c22cdec",
+    "response_id": "chatcmpl-F0hfVEYK5tGrxQtPiyIRkqJJWdnyM",
+    "usage": {
+      "completion_tokens": 651,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 512,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 5588,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 4485,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 6239
+    }
+  },
+  "received_at": "2026-12-30T06:44:36+00:00",
+  "result": {
+    "findings": [
+      {
+        "location": "Final paragraph, quoted phrase",
+        "severity": "major",
+        "source_quote": "“the weapons of our warfare, which are not carnal, but mighty through God”",
+        "suggested_fix": "Vervang ‘wapenrusting van onze strijd’ door ‘wapens van onze strijd’, zodat het onderscheid tussen wapens en wapenrusting behouden blijft.",
+        "translation_quote": "‘wapenrusting van onze strijd’, ‘die niet vleselijk is, maar krachtig door God, tot afbraak van bolwerken’"
+      }
+    ],
+    "findings_complete": true,
+    "passed": false,
+    "score": 94
+  }
+}

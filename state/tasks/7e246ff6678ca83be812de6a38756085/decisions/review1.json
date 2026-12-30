@@ -1,0 +1,14 @@
+{
+  "findings": [
+    {
+      "location": "HTML, paragraph beginning «Η αυτολύπηση είναι μακράν...»",
+      "severity": "major",
+      "source_quote": "“a founding chair of Common Cause”",
+      "suggested_fix": "Αυτή η σύνοψη είναι του Τζον Γ. Γκάρντνερ, προέδρου του Ιδρύματος Carnegie, ιδρυτικού προέδρου του διοικητικού συμβουλίου της Common Cause και υπουργού Υγείας, Παιδείας και Πρόνοιας.",
+      "translation_quote": "«ιδρυτικού προέδρου της Common Cause»"
+    }
+  ],
+  "outcome": "quality_rejection",
+  "reason": null,
+  "stage": "review1"
+}

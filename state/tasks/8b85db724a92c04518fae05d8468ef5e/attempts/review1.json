@@ -1,0 +1,32 @@
+{
+  "received_at": "2026-12-30T06:44:35+00:00",
+  "response": {
+    "content": "{\"findings\":[{\"location\":\"Paragraf puisi, baris 4\",\"severity\":\"minor\",\"source_quote\":\"They put upon God a scarlet robe of mockery.\",\"suggested_fix\":\"Mereka mengenakan jubah merah tua kepada Allah sebagai ejekan.\",\"translation_quote\":\"Mereka mengenakan jubah merah tua ejekan pada Allah.\"}],\"findings_complete\":true,\"passed\":true,\"score\":99}",
+    "content_bytes": 340,
+    "content_evidence_truncated": false,
+    "content_sha256": "feabd0ae9c0f8bf8402eaa21dfbd5c5f47542e4ca48620d724078dafd78313a4",
+    "finish_reason": "stop",
+    "model": "gpt-6-luna",
+    "outcome": "structured_response",
+    "provider_failure": null,
+    "usage": {
+      "completion_tokens": 548,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 448,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 1991,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 888,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 2539
+    }
+  },
+  "review_attempts": 1,
+  "stage": "review1",
+  "translation_attempts": 1
+}

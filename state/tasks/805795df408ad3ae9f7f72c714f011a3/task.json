@@ -5,7 +5,6 @@
   "autonomous_recovery": false,
   "base_html_sha256": null,
   "base_metadata_sha256": null,
-  "batch": "03e1df3c8ab8438ca4ddbb47d2151044",
   "campaign": "auto-7b6003d0ed86329482c50ebb2647951fb6a770eaa0f8e522466c5afc2e0a1b2e",
   "created_at": "2026-12-04T12:24:35+00:00",
   "events": [
@@ -28,10 +27,53 @@
         },
         "total_tokens": 8288
       }
+    },
+    {
+      "model": "gpt-6-luna",
+      "stage": "review1",
+      "usage": {
+        "completion_tokens": 1041,
+        "completion_tokens_details": {
+          "accepted_prediction_tokens": 0,
+          "audio_tokens": 0,
+          "reasoning_tokens": 743,
+          "rejected_prediction_tokens": 0
+        },
+        "prompt_tokens": 8595,
+        "prompt_tokens_details": {
+          "audio_tokens": 0,
+          "cache_write_tokens": 7492,
+          "cached_tokens": 1100
+        },
+        "total_tokens": 9636
+      }
     }
   ],
   "failure_kind": "structured_response",
-  "findings": [],
+  "findings": [
+    {
+      "location": "HTML, paragraph 2",
+      "severity": "minor",
+      "source_quote": "Mary, according to church tradition, spent her early years in the Galilean town of Nazareth.",
+      "suggested_fix": "Согласно церковному преданию, Мария провела детство в галилейском городе Назарете.",
+      "translation_quote": "Согласно церковному преданию, Марию детство прошло в галилейском городе Назарете."
+    },
+    {
+      "location": "HTML, paragraph 13",
+      "severity": "minor",
+      "source_quote": "Therefore, removing the humanity of Christ negates His message of hope to a lost humanity.",
+      "suggested_fix": "Следовательно, отрицание человеческой природы Христа лишает погибшее человечество Его вести надежды.",
+      "translation_quote": "Следовательно, отрицание человеческой природы Христа лишает Его весть надежды погибшее человечество."
+    },
+    {
+      "location": "HTML, final paragraph",
+      "severity": "minor",
+      "source_quote": "“Yea rather, blessed are they that hear the word of God, and keep it.”",
+      "suggested_fix": "«Но более того: блаженны слышащие слово Божие и соблюдающие его».",
+      "translation_quote": "«Но Он сказал: блаженны слышащие слово Божие и соблюдающие его»."
+    }
+  ],
+  "finished_at": "2026-12-30T06:44:27+00:00",
   "id": "805795df408ad3ae9f7f72c714f011a3",
   "issue_id": "5b37aca8-4c81-5079-80f9-33af1c139beb",
   "language": "rus",
@@ -120,9 +162,11 @@
     }
   },
   "protected": false,
+  "quality_score": 96,
   "rejection_reason": "Audit the full candidate against the authoritative English and substantiate each finding",
   "review_attempts": 1,
   "review_model": "gpt-6-luna",
+  "review_model_actual": "gpt-6-luna",
   "source_snapshot": "state/sources/f9b4418b2710bd1c309aef8ed25360d151678fe63843f70fcb80cf52b766539b.json",
   "stage": "review1",
   "stage_budget": {
@@ -138,7 +182,7 @@
     "total_reserved_usd": 0.09028,
     "version": 1
   },
-  "status": "in_batch",
+  "status": "complete",
   "translation_attempts": 1,
   "translation_key": "400edf3bc194ea2d6a29cc6c0415fa531d5ac250c4728bac3ae653fb5ee65618",
   "translation_model_actual": "gpt-6-luna"

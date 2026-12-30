@@ -1,0 +1,21 @@
+{
+  "findings": [
+    {
+      "location": "Opening paragraph",
+      "severity": "major",
+      "source_quote": "These simple everyday responsibilities are truly used by God to train us and expand us for future ministry.",
+      "suggested_fix": "Replace “kutuzoeza na kutukuza” with “kutuzoeza na kutukuza/kukuza uwezo wetu” (for example: “kutuzoeza na kutukuza uwezo wetu kwa ajili ya huduma ya siku zijazo”).",
+      "translation_quote": "Majukumu haya rahisi ya kila siku kwa kweli hutumiwa na Mungu kutuzoeza na kutukuza kwa ajili ya huduma ya siku zijazo."
+    },
+    {
+      "location": "Article title and heading in opening paragraph",
+      "severity": "minor",
+      "source_quote": "Sharpened Words for Little Ones",
+      "suggested_fix": "Use a title conveying words that sharpen or develop children, such as “Maneno Yanayowanoa Watoto Wadogo,” rather than “Maneno Makali kwa Watoto Wadogo,” which suggests harsh words.",
+      "translation_quote": "Maneno Makali kwa Watoto Wadogo"
+    }
+  ],
+  "outcome": "quality_rejection",
+  "reason": null,
+  "stage": "review1"
+}

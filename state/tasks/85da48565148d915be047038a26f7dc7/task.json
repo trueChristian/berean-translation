@@ -5,7 +5,6 @@
   "autonomous_recovery": false,
   "base_html_sha256": null,
   "base_metadata_sha256": null,
-  "batch": "03e1df3c8ab8438ca4ddbb47d2151044",
   "campaign": "auto-7b6003d0ed86329482c50ebb2647951fb6a770eaa0f8e522466c5afc2e0a1b2e",
   "created_at": "2026-12-04T12:24:36+00:00",
   "events": [
@@ -28,10 +27,53 @@
         },
         "total_tokens": 9838
       }
+    },
+    {
+      "model": "gpt-6-luna",
+      "stage": "review1",
+      "usage": {
+        "completion_tokens": 953,
+        "completion_tokens_details": {
+          "accepted_prediction_tokens": 0,
+          "audio_tokens": 0,
+          "reasoning_tokens": 598,
+          "rejected_prediction_tokens": 0
+        },
+        "prompt_tokens": 10192,
+        "prompt_tokens_details": {
+          "audio_tokens": 0,
+          "cache_write_tokens": 9089,
+          "cached_tokens": 1100
+        },
+        "total_tokens": 11145
+      }
     }
   ],
   "failure_kind": "structured_response",
-  "findings": [],
+  "findings": [
+    {
+      "location": "Article body, paragraph beginning « C’est pourquoi »",
+      "severity": "minor",
+      "source_quote": "Wherefore putting away lying, speak every man truth with his neighbor. Ep 4:25",
+      "suggested_fix": "C’est pourquoi, renoncez au mensonge, et que chacun parle avec son prochain selon la vérité. Éphésiens 4:25",
+      "translation_quote": "C’est pourquoi, renoncez au mensonge, et que chacun parle avec son prochain selon la vérité. Ep 4:25"
+    },
+    {
+      "location": "Article body, paragraph beginning « Certains pratiquent même la radiesthésie »",
+      "severity": "minor",
+      "source_quote": "Could a gold nugget emitting a signal in California be found on a map in New York?",
+      "suggested_fix": "Une pépite d’or émettant un signal en Californie pourrait-elle être trouvée sur une carte à New York ?",
+      "translation_quote": "Un pépite d’or émettant un signal en Californie pourrait-elle être trouvée sur une carte à New York ?"
+    },
+    {
+      "location": "Article body, first paragraph under « Conclusion »",
+      "severity": "minor",
+      "source_quote": "To those who have experimented with radiesthesia, you need to repent even though you may have never had any success.",
+      "suggested_fix": "Vous qui avez expérimenté la radiesthésie, vous devez vous repentir, même si vous n’avez jamais obtenu de résultat.",
+      "translation_quote": "À ceux qui ont expérimenté la radiesthésie, il faut vous repentir, même si vous n’avez jamais obtenu de résultat."
+    }
+  ],
+  "finished_at": "2026-12-30T06:44:31+00:00",
   "id": "85da48565148d915be047038a26f7dc7",
   "issue_id": "5ba8507d-53a4-5863-9900-c3f62898ad44",
   "language": "fra",
@@ -120,9 +162,11 @@
     }
   },
   "protected": false,
+  "quality_score": 97,
   "rejection_reason": "Audit the full candidate against the authoritative English and substantiate each finding",
   "review_attempts": 1,
   "review_model": "gpt-6-luna",
+  "review_model_actual": "gpt-6-luna",
   "source_snapshot": "state/sources/c035f91b1ad3df3174195b52c718821c97b0e56796859a65f2aa7b14651bac9b.json",
   "stage": "review1",
   "stage_budget": {
@@ -138,7 +182,7 @@
     "total_reserved_usd": 0.090859,
     "version": 1
   },
-  "status": "in_batch",
+  "status": "complete",
   "translation_attempts": 1,
   "translation_key": "f7d201b3ddfadcf11bbcf9f103cb7a9499d4c3b454c671ed021aee3aa76cde15",
   "translation_model_actual": "gpt-6-luna"

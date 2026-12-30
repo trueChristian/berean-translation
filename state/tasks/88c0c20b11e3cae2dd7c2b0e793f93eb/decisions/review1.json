@@ -1,0 +1,14 @@
+{
+  "findings": [
+    {
+      "location": "הציטוט במכתב, המשפט על המוזיקה ומחלקת הנוער",
+      "severity": "major",
+      "source_quote": "The music, the worldly youth department, and the general compromise on clear issues in the Bible stop us short each time.",
+      "suggested_fix": "החליפו את \"מחלקת הנוער העולמית\" ב\"מחלקת הנוער בעלת האופי העולמי\"? Wait worldly means secular: use \"מחלקת הנוער בעלת האופי החילוני\". המשפט: \"המוזיקה, מחלקת הנוער בעלת האופי החילוני והפשרה הכללית בעניינים ברורים בתנ״ך עוצרים אותנו בכל פעם.\"",
+      "translation_quote": "המוזיקה, מחלקת הנוער העולמית והפשרה הכללית בעניינים ברורים בתנ״ך עוצרים אותנו בכל פעם."
+    }
+  ],
+  "outcome": "quality_rejection",
+  "reason": null,
+  "stage": "review1"
+}

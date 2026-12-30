@@ -1,0 +1,32 @@
+{
+  "received_at": "2026-12-30T06:44:29+00:00",
+  "response": {
+    "content": "{\"findings\":[{\"location\":\"正文第5段，列举常被忽略的人\",\"severity\":\"minor\",\"source_quote\":\"the church janitor\",\"suggested_fix\":\"将“教会的管理员”改为“教会的清洁工”或“教会的勤杂人员”，以表达 janitor 的职务。\",\"translation_quote\":\"教会的管理员\"}],\"findings_complete\":true,\"passed\":true,\"score\":98}",
+    "content_bytes": 355,
+    "content_evidence_truncated": false,
+    "content_sha256": "40551c5277b5b5f9f3d32874e87253709c121bb664be1b924fea563f9176a553",
+    "finish_reason": "stop",
+    "model": "gpt-6-luna",
+    "outcome": "structured_response",
+    "provider_failure": null,
+    "usage": {
+      "completion_tokens": 538,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 431,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 4059,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 2956,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 4597
+    }
+  },
+  "review_attempts": 1,
+  "stage": "review1",
+  "translation_attempts": 1
+}

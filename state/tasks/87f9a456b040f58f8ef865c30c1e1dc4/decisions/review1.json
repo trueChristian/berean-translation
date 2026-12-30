@@ -1,0 +1,21 @@
+{
+  "findings": [
+    {
+      "location": "Ephesians 2:18 quotation",
+      "severity": "major",
+      "source_quote": "For through him we both have access by one Spirit unto the Father.",
+      "suggested_fix": "我们两下借着祂，靠着一位圣灵得以进到父面前。",
+      "translation_quote": "我们两下借着祂，被一个圣灵所感，得以进到父面前。"
+    },
+    {
+      "location": "Paragraph beginning “If we are lacking the vital reality of His presence”",
+      "severity": "major",
+      "source_quote": "Let us “awake to righteousness, and sin not; for some have not the knowledge of God: I speak [this] to your shame!”",
+      "suggested_fix": "让我们“醒悟过来，行义不犯罪；因为有人不认识上帝。我说这话是叫你们羞愧！”",
+      "translation_quote": "让我们“总要警醒，务要圣洁；因为有人不认识上帝。我说这话是叫你们羞愧！”"
+    }
+  ],
+  "outcome": "quality_rejection",
+  "reason": null,
+  "stage": "review1"
+}

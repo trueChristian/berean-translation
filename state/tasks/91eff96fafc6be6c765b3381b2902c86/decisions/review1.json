@@ -1,0 +1,14 @@
+{
+  "findings": [
+    {
+      "location": "Paragraph 6, Luke 21:28 quotation",
+      "severity": "major",
+      "source_quote": "“then look up, and lift up your heads”",
+      "suggested_fix": "Replace “inukeni, mkaviinue vichwa vyenu” with “tazameni juu, mkaviinue vichwa vyenu” to preserve the instruction to look upward.",
+      "translation_quote": "“inukeni, mkaviinue vichwa vyenu”"
+    }
+  ],
+  "outcome": "quality_rejection",
+  "reason": null,
+  "stage": "review1"
+}

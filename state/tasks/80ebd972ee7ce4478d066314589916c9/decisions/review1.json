@@ -1,0 +1,21 @@
+{
+  "findings": [
+    {
+      "location": "Article, paragraph 3, Isaiah 41:10 quotation",
+      "severity": "major",
+      "source_quote": "“I will uphold thee with the right hand of my righteousness”",
+      "suggested_fix": "Change “my reddende regterhand” to “die regterhand van my geregtigheid” so the quotation retains the source’s meaning.",
+      "translation_quote": "“Ek ... ondersteun Ek jou met my reddende regterhand”"
+    },
+    {
+      "location": "Article, paragraph 9, Zachary’s condition",
+      "severity": "major",
+      "source_quote": "“my active, healthy firstborn, totally unresponsive, being kept alive by machines”",
+      "suggested_fix": "Replace “heeltemal onbeweeglik” with “heeltemal sonder reaksie” to convey that he was unresponsive, not merely motionless.",
+      "translation_quote": "“my aktiewe, gesonde eersgeborene heeltemal onbeweeglik te sien, aan masjiene wat hom aan die lewe gehou het”"
+    }
+  ],
+  "outcome": "quality_rejection",
+  "reason": null,
+  "stage": "review1"
+}

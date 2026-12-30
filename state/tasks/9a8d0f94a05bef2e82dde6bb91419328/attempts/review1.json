@@ -1,0 +1,32 @@
+{
+  "received_at": "2026-12-30T06:44:44+00:00",
+  "response": {
+    "content": "{\"findings\":[{\"location\":\"Pokok #7\",\"severity\":\"major\",\"source_quote\":\"“an high opinion of their Father’s love to them and of His being best able to judge what shall be good for them”\",\"suggested_fix\":\"Ubah menjadi “keyakinan yang tinggi akan kasih ayah mereka kepada mereka dan bahwa ayah mereka paling mampu menilai apa yang baik bagi mereka” agar jelas bahwa yang dimaksud ialah ayah mereka, sebagaimana ditegaskan oleh “they must resign all to me” berikutnya.\",\"translation_quote\":\"“keyakinan yang tinggi akan kasih Bapa mereka kepada mereka dan akan kemampuan-Nya yang paling baik untuk menilai apa yang akan baik bagi mereka”\"},{\"location\":\"Pokok #10\",\"severity\":\"major\",\"source_quote\":\"“their consent unto the glorious articles of the New Covenant”\",\"suggested_fix\":\"Ganti “Perjanjian Baru” dengan “Perjanjian yang Baru” agar tidak terbaca sebagai rujukan kepada kitab Perjanjian Baru; misalnya, “persetujuan mereka terhadap ketentuan-ketentuan mulia dalam Perjanjian yang Baru.”\",\"translation_quote\":\"“persetujuan mereka terhadap pasal-pasal mulia dalam Perjanjian Baru”\"}],\"findings_complete\":true,\"passed\":false,\"score\":90}",
+    "content_bytes": 1171,
+    "content_evidence_truncated": false,
+    "content_sha256": "6de9b3a2b3f9eb1fc42aad8b68183ea2f7a3fe793f38197b772772ecf03a4984",
+    "finish_reason": "stop",
+    "model": "gpt-6-luna",
+    "outcome": "structured_response",
+    "provider_failure": null,
+    "usage": {
+      "completion_tokens": 799,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 512,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 5210,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 4107,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 6009
+    }
+  },
+  "review_attempts": 1,
+  "stage": "review1",
+  "translation_attempts": 1
+}

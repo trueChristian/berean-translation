@@ -1,0 +1,21 @@
+{
+  "findings": [
+    {
+      "location": "Opening paragraph",
+      "severity": "minor",
+      "source_quote": "“It is a classic”",
+      "suggested_fix": "Replace “Ni kitabu cha zamani kilicho bora” with “Ni kitabu cha zamani kilichopata hadhi ya kazi ya kale” or another natural rendering that conveys its status as a classic.",
+      "translation_quote": "“Ni kitabu cha zamani kilicho bora”"
+    },
+    {
+      "location": "Paragraph beginning “Warumi 8:28 inasema”",
+      "severity": "minor",
+      "source_quote": "“ing though he did not understand it at the time.”",
+      "suggested_fix": "Correct “hakuuielewa” to “hakuuelewa.”",
+      "translation_quote": "“ingawa wakati huo hakuuielewa.”"
+    }
+  ],
+  "outcome": "quality_pass",
+  "reason": null,
+  "stage": "review1"
+}

@@ -1,0 +1,38 @@
+{
+  "provenance": {
+    "model": "gpt-6-luna",
+    "request_id": "c43febdc-558d-4914-8cdb-caaafdb3b981",
+    "response_id": "chatcmpl-F0hgSbFcCCSz2CzlbRyJlOcWbPvS6",
+    "usage": {
+      "completion_tokens": 805,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 680,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 8303,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 7200,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 9108
+    }
+  },
+  "received_at": "2026-12-30T06:44:36+00:00",
+  "result": {
+    "findings": [
+      {
+        "location": "Saved Through the Methodists, paragraph 4",
+        "severity": "minor",
+        "source_quote": "“that same mourner’s bench where he had watched so many others go”",
+        "suggested_fix": "“اسی توبہ کرنے والوں کی مخصوص نشست تک، جہاں اس نے بہت سے دوسرے لوگوں کو جاتے دیکھا تھا”",
+        "translation_quote": "“اسی غمگساروں کی بنچ تک لانے کے لیے”"
+      }
+    ],
+    "findings_complete": true,
+    "passed": true,
+    "score": 98
+  }
+}

@@ -1,0 +1,32 @@
+{
+  "received_at": "2026-12-30T06:44:34+00:00",
+  "response": {
+    "content": "{\"findings\":[{\"location\":\"Paragraph 4\",\"severity\":\"major\",\"source_quote\":\"“was the only child of her parents”\",\"suggested_fix\":\"Replace ״בתם היחידה״ with ״ילדתם היחידה״ to preserve that she was their only child, not merely their only daughter.\",\"translation_quote\":\"״הייתה בתם היחידה של ג׳ון ומרסי קרוסבי״\"}],\"findings_complete\":true,\"passed\":false,\"score\":94}",
+    "content_bytes": 421,
+    "content_evidence_truncated": false,
+    "content_sha256": "5a783db67c9015491b9db1c71ada80108e59085427408a0ab491e6bce13c3c83",
+    "finish_reason": "stop",
+    "model": "gpt-6-luna",
+    "outcome": "structured_response",
+    "provider_failure": null,
+    "usage": {
+      "completion_tokens": 1027,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 906,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 4832,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 3729,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 5859
+    }
+  },
+  "review_attempts": 1,
+  "stage": "review1",
+  "translation_attempts": 1
+}

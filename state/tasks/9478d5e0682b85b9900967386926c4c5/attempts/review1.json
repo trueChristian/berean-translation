@@ -1,0 +1,32 @@
+{
+  "received_at": "2026-12-30T06:44:40+00:00",
+  "response": {
+    "content": "{\"findings\":[{\"location\":\"Texto alternativo da imagem\",\"severity\":\"minor\",\"source_quote\":\"dark evergreen treetops\",\"suggested_fix\":\"Penhascos montanhosos cobertos de neve acima das copas escuras de árvores sempre-verdes.\",\"translation_quote\":\"copas escuras de árvores perenes\"}],\"findings_complete\":true,\"passed\":true,\"score\":99}",
+    "content_bytes": 331,
+    "content_evidence_truncated": false,
+    "content_sha256": "2ea739afefe8f056f6f164fe06119761b3fa5dc1b5c56bb8d45f3436452042b4",
+    "finish_reason": "stop",
+    "model": "gpt-6-luna",
+    "outcome": "structured_response",
+    "provider_failure": null,
+    "usage": {
+      "completion_tokens": 521,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 426,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 1906,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 803,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 2427
+    }
+  },
+  "review_attempts": 1,
+  "stage": "review1",
+  "translation_attempts": 1
+}

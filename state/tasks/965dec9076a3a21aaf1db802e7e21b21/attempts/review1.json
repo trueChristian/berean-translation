@@ -1,0 +1,32 @@
+{
+  "received_at": "2026-12-30T06:44:41+00:00",
+  "response": {
+    "content": "{\"findings\":[{\"location\":\"Paragraf tentang keluarga William dan Catherine\",\"severity\":\"minor\",\"source_quote\":\"William was known by all in the little village of Millisle for his honesty, integrity, mercy, and heart of giving.\",\"suggested_fix\":\"William dikenal oleh semua orang di desa kecil Millisle karena kejujuran, integritas, belas kasih, dan kemurahan hatinya dalam memberi.\",\"translation_quote\":\"William dikenal oleh semua orang di desa kecil Millisle karena kejujuran, integritas, kemurahan hati, dan kemurahan hatinya dalam memberi.\"}],\"findings_complete\":true,\"passed\":true,\"score\":98}",
+    "content_bytes": 593,
+    "content_evidence_truncated": false,
+    "content_sha256": "c25b6b27eadcd9444a8b30975281591bc175745988cc6910d2259f307c87ff9f",
+    "finish_reason": "stop",
+    "model": "gpt-6-luna",
+    "outcome": "structured_response",
+    "provider_failure": null,
+    "usage": {
+      "completion_tokens": 817,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 663,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 8482,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 7379,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 9299
+    }
+  },
+  "review_attempts": 1,
+  "stage": "review1",
+  "translation_attempts": 1
+}

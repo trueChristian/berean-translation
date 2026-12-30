@@ -1,0 +1,14 @@
+{
+  "findings": [
+    {
+      "location": "본문 4번째 문단, 요한계시록 21:3 인용",
+      "severity": "major",
+      "source_quote": "“And I heard a loud voice from heaven saying”",
+      "suggested_fix": "“또 내가 들으니 하늘에서 큰 음성이 나서 이르되”로 수정하세요.",
+      "translation_quote": "“또 내가 들으니 보좌에서 큰 음성이 나서 이르되”"
+    }
+  ],
+  "outcome": "quality_rejection",
+  "reason": null,
+  "stage": "review1"
+}

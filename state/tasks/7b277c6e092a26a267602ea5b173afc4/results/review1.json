@@ -1,0 +1,66 @@
+{
+  "provenance": {
+    "model": "gpt-6-luna",
+    "request_id": "fce9fc5a-b710-4c9d-b6d4-1fbd568f1cde",
+    "response_id": "chatcmpl-F0hf6f3SJVYfuwpWXrJfTwqjSjwSY",
+    "usage": {
+      "completion_tokens": 1261,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 426,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 10677,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 9574,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 11938
+    }
+  },
+  "received_at": "2026-12-30T06:44:24+00:00",
+  "result": {
+    "findings": [
+      {
+        "location": "הפסקה המצטטת את תהילים ד׳",
+        "severity": "major",
+        "source_quote": "“I will both lay me down in peace, and sleep: for thou, LORD, only makest me dwell in safety –Psalm 4:8.”",
+        "suggested_fix": "תקנו את מספר הפסוק ל־8, בלי לשנות את יתר התרגום: „גם אשכב בשלום ואישן, כי אתה, יהוה, לבדד לבטח תושיבני — תהילים ד׳ 8.”",
+        "translation_quote": "„גם אשכב בשלום ואישן, כי אתה, יהוה, לבדד לבטח תושיבני — תהילים ד׳ 9.”"
+      },
+      {
+        "location": "הפסקה המתחילה „משלי ג׳”",
+        "severity": "major",
+        "source_quote": "“Proverbs 3:22 speaks of those who follow wisdom and discretion as having ‘sweet sleep.’”",
+        "suggested_fix": "תקנו את מספר הפסוק ל־22: „משלי ג׳ 22 מדבר על מי שנוהגים בחוכמה ובתבונה כמי שזוכים ל׳שינה מתוקה׳.”",
+        "translation_quote": "„משלי ג׳ 24 מדבר על מי שנוהגים בחוכמה ובתבונה כמי שזוכים ל׳שינה מתוקה׳.”"
+      },
+      {
+        "location": "הפסקה המתחילה „דניאל ו׳”",
+        "severity": "major",
+        "source_quote": "“Daniel 6:18 tells of a time when Darius the Persian was unable to sleep due to his anxiety around the problem of Daniel being in the den of lions.”",
+        "suggested_fix": "תקנו את מספר הפסוק ל־18: „דניאל ו׳ 18 מספר על פעם שבה דריווש הפרסי לא הצליח לישון בגלל חרדתו לנוכח הבעיה של דניאל, שהיה בגוב האריות.”",
+        "translation_quote": "„דניאל ו׳ 19 מספר על פעם שבה דריווש הפרסי לא הצליח לישון בגלל חרדתו לנוכח הבעיה של דניאל, שהיה בגוב האריות.”"
+      },
+      {
+        "location": "הפסקה המתחילה „כלל אצבע טוב”",
+        "severity": "major",
+        "source_quote": "“avoid drinking anything caffeinated past noon on any given day.”",
+        "suggested_fix": "החליפו את שעת ההגבלה ל„אחרי 12 בצהריים”: „כלל אצבע טוב שאני מציע למטופליי הוא להימנע משתיית כל משקה המכיל קפאין אחרי 12 בצהריים.”",
+        "translation_quote": "„כלל אצבע טוב שאני מציע למטופליי הוא להימנע משתיית כל משקה המכיל קפאין אחרי הצהריים בכל יום.”"
+      },
+      {
+        "location": "הציטוט בסוף המאמר, ישעיהו כ״ו 3",
+        "severity": "major",
+        "source_quote": "“Thou wilt keep him in perfect peace, whose mind is stayed on thee: because he trusteth in thee”",
+        "suggested_fix": "השלימו את הציטוט כך שישמרו בו גם הרעיון שה׳ שומר על מי שמחשבתו נשענת עליו וגם הסיבה לכך שהוא בוטח בו. למשל: „תִּצֹּר שָׁלוֹם שָׁלוֹם לְבַעַל מַחְשָׁבוֹת, כִּי בְךָ בָּטוּחַ — ישעיהו כ״ו 3.”",
+        "translation_quote": "„תִּצֹּר שָׁלוֹם שָׁלוֹם כִּי בְךָ בָּטוּחַ — ישעיהו כ״ו 3.”"
+      }
+    ],
+    "findings_complete": true,
+    "passed": false,
+    "score": 88
+  }
+}

@@ -1,0 +1,14 @@
+{
+  "findings": [
+    {
+      "location": "HTML, paragraph beginning «Ζήτησε τη βοήθεια…»",
+      "severity": "minor",
+      "source_quote": "“without shaming yourself to another”",
+      "suggested_fix": "Replace «χωρίς να εκτεθείς σε κάποιον άλλο» with «χωρίς να ταπεινωθείς μπροστά σε κάποιον άλλον» to convey the idea of humbling oneself before another person.",
+      "translation_quote": "«χωρίς να εκτεθείς σε κάποιον άλλο»"
+    }
+  ],
+  "outcome": "quality_pass",
+  "reason": null,
+  "stage": "review1"
+}

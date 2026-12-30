@@ -1,0 +1,32 @@
+{
+  "received_at": "2026-12-30T06:44:44+00:00",
+  "response": {
+    "content": "{\"findings\":[{\"location\":\"Figure caption, credit for Phoebe P. Knapp\",\"severity\":\"major\",\"source_quote\":\"Lyrics:<br> Phoebe P. Knapp, 1873\",\"suggested_fix\":\"Replace « Musique : » with « Paroles : » to preserve the credit label in the source.\",\"translation_quote\":\"Musique :<br> Phoebe P. Knapp, 1873\"}],\"findings_complete\":true,\"passed\":false,\"score\":94}",
+    "content_bytes": 358,
+    "content_evidence_truncated": false,
+    "content_sha256": "0a7561a1c81bdf438db556c8e2df61a6915a84b614474aa320c265a0bcc3fe51",
+    "finish_reason": "stop",
+    "model": "gpt-6-luna",
+    "outcome": "structured_response",
+    "provider_failure": null,
+    "usage": {
+      "completion_tokens": 693,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 573,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 4749,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 3646,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 5442
+    }
+  },
+  "review_attempts": 1,
+  "stage": "review1",
+  "translation_attempts": 1
+}

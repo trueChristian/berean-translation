@@ -1,0 +1,32 @@
+{
+  "received_at": "2026-12-30T06:44:44+00:00",
+  "response": {
+    "content": "{\"findings\":[{\"location\":\"Oriental or Occidental, paragraph beginning “The simplest way…”\",\"severity\":\"major\",\"source_quote\":\"“Oriental (eastern culture)”\",\"suggested_fix\":\"Ändra till exempelvis ”Orienten (östlig kultur)” så att definitionen inte begränsar begreppet till Östasien.\",\"translation_quote\":\"“Orienten (östasiatisk kultur)”\"},{\"location\":\"Can Herbs be evil?, list item 2\",\"severity\":\"major\",\"source_quote\":\"“God alone is the Creator of all things living.”\",\"suggested_fix\":\"Ändra till ”Gud ensam är Skaparen av allt levande.”\",\"translation_quote\":\"“Gud ensam är alltings levande Skapare.”\"},{\"location\":\"List item 19, list of dark practices\",\"severity\":\"minor\",\"source_quote\":\"“psychic readings”\",\"suggested_fix\":\"Ersätt ”mediumistiska seanser” med ”mediala läsningar” eller annan svensk formulering för psykiska/mediala avläsningar.\",\"translation_quote\":\"“mediumistiska seanser”\"}],\"findings_complete\":true,\"passed\":false,\"score\":91}",
+    "content_bytes": 1005,
+    "content_evidence_truncated": false,
+    "content_sha256": "62f1cdae4f977440e62de4a2090337b29ebcc1ef7ebbc41bbd60b4f8dc3d38f6",
+    "finish_reason": "stop",
+    "model": "gpt-6-luna",
+    "outcome": "structured_response",
+    "provider_failure": null,
+    "usage": {
+      "completion_tokens": 958,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 698,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 12899,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 11796,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 13857
+    }
+  },
+  "review_attempts": 1,
+  "stage": "review1",
+  "translation_attempts": 1
+}

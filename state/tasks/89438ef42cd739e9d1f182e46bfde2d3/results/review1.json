@@ -1,0 +1,38 @@
+{
+  "provenance": {
+    "model": "gpt-6-luna",
+    "request_id": "8a5e64b7-4579-4b85-a0bb-fcdf7ed13225",
+    "response_id": "chatcmpl-F0hfA96us5It3ZqmE1ILsGzhHY6UG",
+    "usage": {
+      "completion_tokens": 1022,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 853,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 7582,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 6479,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 8604
+    }
+  },
+  "received_at": "2026-12-30T06:44:33+00:00",
+  "result": {
+    "findings": [
+      {
+        "location": "Article, paragraph beginning “ঈশ্বরকে খুঁজে পাওয়ার চেষ্টা করছেন…”",
+        "severity": "minor",
+        "source_quote": "he might go home and sell only some of his things.",
+        "suggested_fix": "Replace “তবে হয়তো বাড়ি গিয়ে নিজের জিনিসপত্রের কিছুই কেবল বিক্রি করত” with “তবে হয়তো বাড়ি গিয়ে নিজের জিনিসপত্রের মাত্র কিছু অংশ বিক্রি করত” for clear, idiomatic Bengali.",
+        "translation_quote": "তবে হয়তো বাড়ি গিয়ে নিজের জিনিসপত্রের কিছুই কেবল বিক্রি করত।"
+      }
+    ],
+    "findings_complete": true,
+    "passed": true,
+    "score": 99
+  }
+}

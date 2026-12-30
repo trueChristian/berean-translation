@@ -1,0 +1,32 @@
+{
+  "received_at": "2026-12-30T06:44:32+00:00",
+  "response": {
+    "content": "{\"findings\":[{\"location\":\"الفقرة الأولى\",\"severity\":\"major\",\"source_quote\":\"“...the church that they planned to attend there.”\",\"suggested_fix\":\"استبدل «الكنيسة التي كانوا يخططون للانضمام إليها هناك» بـ«الكنيسة التي كانوا يخططون لارتِيادها هناك».\",\"translation_quote\":\"«...الكنيسة التي كانوا يخططون للانضمام إليها هناك»\"}],\"findings_complete\":true,\"passed\":false,\"score\":93}",
+    "content_bytes": 518,
+    "content_evidence_truncated": false,
+    "content_sha256": "0188877d077dbde7268fd76006e6b9e1a319819f57a80afd899446e95c2b7725",
+    "finish_reason": "stop",
+    "model": "gpt-6-luna",
+    "outcome": "structured_response",
+    "provider_failure": null,
+    "usage": {
+      "completion_tokens": 636,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 512,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 3535,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 2432,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 4171
+    }
+  },
+  "review_attempts": 1,
+  "stage": "review1",
+  "translation_attempts": 1
+}

@@ -5,7 +5,6 @@
   "autonomous_recovery": false,
   "base_html_sha256": null,
   "base_metadata_sha256": null,
-  "batch": "03e1df3c8ab8438ca4ddbb47d2151044",
   "campaign": "auto-7b6003d0ed86329482c50ebb2647951fb6a770eaa0f8e522466c5afc2e0a1b2e",
   "created_at": "2026-12-04T12:24:36+00:00",
   "events": [
@@ -28,10 +27,38 @@
         },
         "total_tokens": 4716
       }
+    },
+    {
+      "model": "gpt-6-luna",
+      "stage": "review1",
+      "usage": {
+        "completion_tokens": 636,
+        "completion_tokens_details": {
+          "accepted_prediction_tokens": 0,
+          "audio_tokens": 0,
+          "reasoning_tokens": 512,
+          "rejected_prediction_tokens": 0
+        },
+        "prompt_tokens": 5009,
+        "prompt_tokens_details": {
+          "audio_tokens": 0,
+          "cache_write_tokens": 3906,
+          "cached_tokens": 1100
+        },
+        "total_tokens": 5645
+      }
     }
   ],
   "failure_kind": "structured_response",
-  "findings": [],
+  "findings": [
+    {
+      "location": "पहला जीवन-वृत्तांत अनुच्छेद",
+      "severity": "major",
+      "source_quote": "She had a full and blest life of nearly four score and fifteen years in service for the Lord.",
+      "suggested_fix": "प्रभु की सेवा में उनका जीवन लगभग पचानवे वर्षों तक पूर्ण और धन्य रहा।",
+      "translation_quote": "प्रभु की सेवा में उनका जीवन लगभग पचहत्तर वर्षों तक पूर्ण और धन्य रहा।"
+    }
+  ],
   "id": "9830e666eced43b4823a4a777c0288b2",
   "issue_id": "5b37aca8-4c81-5079-80f9-33af1c139beb",
   "language": "hin",
@@ -120,11 +147,13 @@
     }
   },
   "protected": false,
+  "quality_score": 94,
   "rejection_reason": "Audit the full candidate against the authoritative English and substantiate each finding",
   "review_attempts": 1,
   "review_model": "gpt-6-luna",
+  "review_model_actual": "gpt-6-luna",
   "source_snapshot": "state/sources/5ee389dfae32f4e307fcb6d5490eeed79870be18d1dfd48827e80861261ea29f.json",
-  "stage": "review1",
+  "stage": "correct",
   "stage_budget": {
     "initial_stage": "translate",
     "max_candidate_bytes": 120000,
@@ -138,7 +167,7 @@
     "total_reserved_usd": 0.087689,
     "version": 1
   },
-  "status": "in_batch",
+  "status": "queued",
   "translation_attempts": 1,
   "translation_key": "0ea1ebb825817c9400b89219418ac3b672692f3265fe797ef71d5ffd972d635c",
   "translation_model_actual": "gpt-6-luna"

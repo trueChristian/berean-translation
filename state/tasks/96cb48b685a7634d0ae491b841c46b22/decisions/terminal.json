@@ -1,0 +1,35 @@
+{
+  "findings": [
+    {
+      "location": "پہلا پیراگراف",
+      "severity": "minor",
+      "source_quote": "We would love to hear from you in any of the following ways:",
+      "suggested_fix": "ہمیں درج ذیل میں سے کسی بھی طریقے سے آپ کی بات سن کر بہت خوشی ہوگی:",
+      "translation_quote": "ہمیں آپ کے درج ذیل میں سے کسی بھی طریقے سے خط سن کر بہت خوشی ہوگی:"
+    },
+    {
+      "location": "جوئے کے بارے میں خط",
+      "severity": "minor",
+      "source_quote": "the guy that won the big dollar lottery",
+      "suggested_fix": "اس آدمی کے بارے میں جس نے لاٹری میں بڑی رقم جیتی تھی",
+      "translation_quote": "اس آدمی کے بارے میں ... جس نے بڑی رقم کی لاٹری جیتی تھی"
+    },
+    {
+      "location": "چین کی گھریلو کلیسیاؤں والا خط",
+      "severity": "minor",
+      "source_quote": "was extremely convicting",
+      "suggested_fix": "نے ہمیں بہت زیادہ احساسِ جرم دلایا",
+      "translation_quote": "نے ہمیں گہرائی سے قائل کیا"
+    },
+    {
+      "location": "کینیا والا خط",
+      "severity": "minor",
+      "source_quote": "your tapes",
+      "suggested_fix": "آپ کی ریکارڈ شدہ آڈیو ٹیپیں",
+      "translation_quote": "آپ کی کیسٹیں"
+    }
+  ],
+  "outcome": "complete",
+  "reason": null,
+  "stage": "terminal"
+}

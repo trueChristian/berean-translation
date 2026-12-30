@@ -1,0 +1,32 @@
+{
+  "received_at": "2026-12-30T06:44:44+00:00",
+  "response": {
+    "content": "{\"findings\":[{\"location\":\"First paragraph after second image; paragraph beginning “Nu kommer vi till frågan”\",\"severity\":\"major\",\"source_quote\":\"Does she intercede for sinners, as stated in the well-known Catholic prayer?\",\"suggested_fix\":\"Ändra till: ”Går hon i förbön för syndare, som det sägs i den välkända katolska bönen?”\",\"translation_quote\":\"Ber hon för syndare, som det står i den välkända katolska bönen?\"},{\"location\":\"Paragraph beginning “För det tredje, och mest kätterskt”\",\"severity\":\"major\",\"source_quote\":\"the belief that Mary intercedes for sinners\",\"suggested_fix\":\"Ändra till: ”tron att Maria går i förbön för syndare”\",\"translation_quote\":\"tron att Maria ber för syndare\"},{\"location\":\"Sista stycket, Lukas 11:27–28-citatet\",\"severity\":\"major\",\"source_quote\":\"“Yea rather, blessed are they that hear the word of God, and keep it.”\",\"suggested_fix\":\"Ändra citatets inledning till ”Ja, saliga är de som hör Guds ord och tar vara på det.”\",\"translation_quote\":\"”Nej, saliga är de som hör Guds ord och tar vara på det.”\"}],\"findings_complete\":true,\"passed\":false,\"score\":91}",
+    "content_bytes": 1151,
+    "content_evidence_truncated": false,
+    "content_sha256": "d13b9a5ea5a6fb6f92db74dd0f5cc02b71036dae1c5f2248e1124d0b2469a26d",
+    "finish_reason": "stop",
+    "model": "gpt-6-luna",
+    "outcome": "structured_response",
+    "provider_failure": null,
+    "usage": {
+      "completion_tokens": 1110,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 801,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 8554,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 7451,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 9664
+    }
+  },
+  "review_attempts": 1,
+  "stage": "review1",
+  "translation_attempts": 1
+}

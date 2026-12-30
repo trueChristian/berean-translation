@@ -1,0 +1,38 @@
+{
+  "provenance": {
+    "model": "gpt-6-luna",
+    "request_id": "fb333d17-53ea-4651-826a-cc04190f51e8",
+    "response_id": "chatcmpl-F0hfKvqEFiRO6m4wgmBHdRXGLUyjF",
+    "usage": {
+      "completion_tokens": 759,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 627,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 3483,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 2380,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 4242
+    }
+  },
+  "received_at": "2026-12-30T06:44:38+00:00",
+  "result": {
+    "findings": [
+      {
+        "location": "Paragraph 6, Luke 21:28 quotation",
+        "severity": "major",
+        "source_quote": "“then look up, and lift up your heads”",
+        "suggested_fix": "Replace “inukeni, mkaviinue vichwa vyenu” with “tazameni juu, mkaviinue vichwa vyenu” to preserve the instruction to look upward.",
+        "translation_quote": "“inukeni, mkaviinue vichwa vyenu”"
+      }
+    ],
+    "findings_complete": true,
+    "passed": false,
+    "score": 94
+  }
+}

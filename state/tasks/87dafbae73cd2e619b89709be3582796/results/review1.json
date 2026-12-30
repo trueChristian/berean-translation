@@ -1,0 +1,45 @@
+{
+  "provenance": {
+    "model": "gpt-6-luna",
+    "request_id": "e7c3fec7-dcf9-42a4-a065-af74c3728125",
+    "response_id": "chatcmpl-F0hg97iZZAtdBrWMPaCFJzgtIgt1b",
+    "usage": {
+      "completion_tokens": 893,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 625,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 4759,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 3656,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 5652
+    }
+  },
+  "received_at": "2026-12-30T06:44:31+00:00",
+  "result": {
+    "findings": [
+      {
+        "location": "Paragraph beginning “Fanny Jane Crosby, born…”",
+        "severity": "major",
+        "source_quote": "“in southeast Putnam County, New York City”",
+        "suggested_fix": "Replace «в юго-восточной части округа Патнам, штат Нью-Йорк» with «в юго-восточной части округа Патнам, Нью-Йорк-Сити», preserving the location as printed in the source.",
+        "translation_quote": "«в юго-восточной части округа Патнам, штат Нью-Йорк»"
+      },
+      {
+        "location": "Figure caption, label immediately before “Phoebe P. Knapp, 1873”",
+        "severity": "major",
+        "source_quote": "“Lyrics:<br> Phoebe P. Knapp, 1873”",
+        "suggested_fix": "Replace «Музыка:<br> Фиби П. Кнапп, 1873» with «Текст:<br> Фиби П. Кнапп, 1873», translating the printed label without changing its attribution.",
+        "translation_quote": "«Музыка:<br> Фиби П. Кнапп, 1873»"
+      }
+    ],
+    "findings_complete": true,
+    "passed": false,
+    "score": 91
+  }
+}

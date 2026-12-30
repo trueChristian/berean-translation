@@ -1,0 +1,21 @@
+{
+  "findings": [
+    {
+      "location": "Poem, line beginning “The swing is a vine”",
+      "severity": "minor",
+      "source_quote": "The swing is a vine from a nearby tree,",
+      "suggested_fix": "Bembea yao ni liana kutoka kwenye mti ulio karibu,",
+      "translation_quote": "Bembea yao ni mzabibu kutoka kwenye mti ulio karibu,"
+    },
+    {
+      "location": "Poem, line beginning “No need for a vacuum”",
+      "severity": "minor",
+      "source_quote": "No need for a vacuum, a palm branch will do;",
+      "suggested_fix": "Hakuna haja ya kisafishaji cha utupu, tawi la mtende litatosha;",
+      "translation_quote": "Hakuna haja ya kisafishaji cha utupu, tawi la mnazi litatosha;"
+    }
+  ],
+  "outcome": "complete",
+  "reason": null,
+  "stage": "terminal"
+}

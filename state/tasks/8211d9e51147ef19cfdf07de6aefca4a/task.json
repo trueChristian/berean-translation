@@ -5,7 +5,6 @@
   "autonomous_recovery": false,
   "base_html_sha256": null,
   "base_metadata_sha256": null,
-  "batch": "03e1df3c8ab8438ca4ddbb47d2151044",
   "campaign": "auto-7b6003d0ed86329482c50ebb2647951fb6a770eaa0f8e522466c5afc2e0a1b2e",
   "created_at": "2026-12-04T12:24:36+00:00",
   "events": [
@@ -28,10 +27,45 @@
         },
         "total_tokens": 5184
       }
+    },
+    {
+      "model": "gpt-6-luna",
+      "stage": "review1",
+      "usage": {
+        "completion_tokens": 978,
+        "completion_tokens_details": {
+          "accepted_prediction_tokens": 0,
+          "audio_tokens": 0,
+          "reasoning_tokens": 653,
+          "rejected_prediction_tokens": 0
+        },
+        "prompt_tokens": 5538,
+        "prompt_tokens_details": {
+          "audio_tokens": 0,
+          "cache_write_tokens": 4435,
+          "cached_tokens": 1100
+        },
+        "total_tokens": 6516
+      }
     }
   ],
   "failure_kind": "structured_response",
-  "findings": [],
+  "findings": [
+    {
+      "location": "Paragraph 5",
+      "severity": "major",
+      "source_quote": "Have not simplicity and humility and separation from what is worldly and fleshly been always characteristic of the time of true revival and manifestation of God’s power?",
+      "suggested_fix": "将“真正复兴、彰显神的大能时，不总是以单纯、谦卑，以及与世俗和肉体分别为特征吗？”改为“真正复兴、彰显神的大能时，岂不总是以单纯、谦卑，以及与世俗和肉体分别为特征吗？”",
+      "translation_quote": "真正复兴、彰显神的大能时，不总是以单纯、谦卑，以及与世俗和肉体分别为特征吗？"
+    },
+    {
+      "location": "最后一段",
+      "severity": "major",
+      "source_quote": "the weapons of our warfare, which are not carnal, but mighty through God to the pulling down of strongholds",
+      "suggested_fix": "将“本不是属血气的，乃是在神面前有能力，可以攻破坚固的营垒”改为“本不是属血气的，乃是借着神大有能力，可以攻破坚固的营垒”。",
+      "translation_quote": "本不是属血气的，乃是在神面前有能力，可以攻破坚固的营垒"
+    }
+  ],
   "id": "8211d9e51147ef19cfdf07de6aefca4a",
   "issue_id": "5ba8507d-53a4-5863-9900-c3f62898ad44",
   "language": "cmn",
@@ -120,11 +154,13 @@
     }
   },
   "protected": false,
+  "quality_score": 90,
   "rejection_reason": "Audit the full candidate against the authoritative English and substantiate each finding",
   "review_attempts": 1,
   "review_model": "gpt-6-luna",
+  "review_model_actual": "gpt-6-luna",
   "source_snapshot": "state/sources/6b42da23e7f67b8ba1f7d90bcd175e22dfd3b4e8e91fa37e4ebf76f5fae11668.json",
-  "stage": "review1",
+  "stage": "correct",
   "stage_budget": {
     "initial_stage": "translate",
     "max_candidate_bytes": 120000,
@@ -138,7 +174,7 @@
     "total_reserved_usd": 0.088409,
     "version": 1
   },
-  "status": "in_batch",
+  "status": "queued",
   "translation_attempts": 1,
   "translation_key": "7a67849551b0027bb4d0b5668f02298454e90e3739f2359b3ced027865d3e5e3",
   "translation_model_actual": "gpt-6-luna"

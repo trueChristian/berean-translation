@@ -1,0 +1,32 @@
+{
+  "received_at": "2026-12-30T06:44:39+00:00",
+  "response": {
+    "content": "{\"findings\":[{\"location\":\"الفقرة التي تبدأ «لنكفّ عن إضاعة وقتنا»\",\"severity\":\"major\",\"source_quote\":\"Let us stop wasting our time being lovers of pleasure more than lovers of God.\",\"suggested_fix\":\"<p>لنكفّ عن إضاعة وقتنا، إذ نكون محبين للذة أكثر من محبتنا لله.</p>\",\"translation_quote\":\"لنكفّ عن إضاعة وقتنا، إذ نكون محبين للذات أكثر من محبتنا لله.\"}],\"findings_complete\":true,\"passed\":false,\"score\":92}",
+    "content_bytes": 535,
+    "content_evidence_truncated": false,
+    "content_sha256": "92ef112e0f979e76cf25bf6de7033767e5695fe01625afc281ac40bea66bfcf1",
+    "finish_reason": "stop",
+    "model": "gpt-6-luna",
+    "outcome": "structured_response",
+    "provider_failure": null,
+    "usage": {
+      "completion_tokens": 824,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 680,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 6346,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 5243,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 7170
+    }
+  },
+  "review_attempts": 1,
+  "stage": "review1",
+  "translation_attempts": 1
+}

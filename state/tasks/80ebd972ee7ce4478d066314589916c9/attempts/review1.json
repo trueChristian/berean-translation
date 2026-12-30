@@ -1,0 +1,32 @@
+{
+  "received_at": "2026-12-30T06:44:28+00:00",
+  "response": {
+    "content": "{\"findings\":[{\"location\":\"Article, paragraph 3, Isaiah 41:10 quotation\",\"severity\":\"major\",\"source_quote\":\"“I will uphold thee with the right hand of my righteousness”\",\"suggested_fix\":\"Change “my reddende regterhand” to “die regterhand van my geregtigheid” so the quotation retains the source’s meaning.\",\"translation_quote\":\"“Ek ... ondersteun Ek jou met my reddende regterhand”\"},{\"location\":\"Article, paragraph 9, Zachary’s condition\",\"severity\":\"major\",\"source_quote\":\"“my active, healthy firstborn, totally unresponsive, being kept alive by machines”\",\"suggested_fix\":\"Replace “heeltemal onbeweeglik” with “heeltemal sonder reaksie” to convey that he was unresponsive, not merely motionless.\",\"translation_quote\":\"“my aktiewe, gesonde eersgeborene heeltemal onbeweeglik te sien, aan masjiene wat hom aan die lewe gehou het”\"}],\"findings_complete\":true,\"passed\":false,\"score\":90}",
+    "content_bytes": 920,
+    "content_evidence_truncated": false,
+    "content_sha256": "48a108fc1283f0561b892b47741c93d695239437fa0a5574df0eb4d33fd54840",
+    "finish_reason": "stop",
+    "model": "gpt-6-luna",
+    "outcome": "structured_response",
+    "provider_failure": null,
+    "usage": {
+      "completion_tokens": 890,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 651,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 6589,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 5486,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 7479
+    }
+  },
+  "review_attempts": 1,
+  "stage": "review1",
+  "translation_attempts": 1
+}

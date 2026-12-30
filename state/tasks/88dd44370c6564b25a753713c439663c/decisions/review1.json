@@ -1,0 +1,28 @@
+{
+  "findings": [
+    {
+      "location": "Primo paragrafo dopo la citazione di Romani 5:12-21",
+      "severity": "major",
+      "source_quote": "“the spirit rebelled against the sin I found in me, death held fast onto me so that I would not have the strength (life) to be able to carry on warfare against sin.”",
+      "suggested_fix": "“la morte mi teneva saldamente in pugno, così che non avessi la forza (la vita) necessaria per continuare a combattere contro il peccato.”",
+      "translation_quote": "“la morte mi teneva saldamente in pugno, impedendomi di avere la forza (la vita) necessaria per continuare a combattere contro il peccato.”"
+    },
+    {
+      "location": "Paragrafo che inizia «Una volta rovesciato il dominio congiunto…»",
+      "severity": "major",
+      "source_quote": "“he has appointed a co-regency of two lesser kings to reign over the lives of each believer.”",
+      "suggested_fix": "“ha nominato due re subordinati che regnino ciascuno sulla vita di ogni credente.”",
+      "translation_quote": "“ha nominato due re subordinati che regnino insieme sulla vita di ogni credente.”"
+    },
+    {
+      "location": "Citazione di Apocalisse 5:9-10",
+      "severity": "major",
+      "source_quote": "“And hast made us unto our God kings and priests: and we shall reign on the earth.”",
+      "suggested_fix": "“e hai fatto di noi un regno di sacerdoti per il nostro Dio, e regneremo sulla terra.”",
+      "translation_quote": "“e ne hai fatti per il nostro Dio un regno e dei sacerdoti, e regneranno sulla terra”"
+    }
+  ],
+  "outcome": "quality_rejection",
+  "reason": null,
+  "stage": "review1"
+}

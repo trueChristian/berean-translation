@@ -1,0 +1,42 @@
+{
+  "findings": [
+    {
+      "location": "الفقرة الأولى",
+      "severity": "minor",
+      "source_quote": "May I be so bold as to ask you to stop and read these two verses out loud?",
+      "suggested_fix": "هل لي أن أجرؤ على أن أطلب منكم التوقف وقراءة هاتين الآيتين بصوت عالٍ؟",
+      "translation_quote": "هل تسمحون لي أن أطلب منكم الجرأة على التوقف وقراءة هاتين الآيتين بصوت عالٍ؟"
+    },
+    {
+      "location": "الفقرة: وصف تشبيه الصفصاف",
+      "severity": "minor",
+      "source_quote": "the parents that are revived are the spiritual rivers that supply a never ending portion of the Spirit’s influence in the children’s lives",
+      "suggested_fix": "الوالدان اللذان نالا النهضة هما النهران الروحيان اللذان يمدّان حياة الأولاد بفيض لا ينقطع من تأثير الروح",
+      "translation_quote": "الوالدان اللذان نالا النهضة هما النهران الروحيان اللذان يمدّان حياة الأولاد بتأثير الروح الذي لا ينضب"
+    },
+    {
+      "location": "الفقرة: عائلة كارمايكل",
+      "severity": "minor",
+      "source_quote": "there were weekly activities that stir the soul on toward God",
+      "suggested_fix": "كانت هناك أنشطة أسبوعية تحرّك النفس نحو الله",
+      "translation_quote": "كانت هناك أنشطة أسبوعية تحرك النفس نحو الله"
+    },
+    {
+      "location": "الفقرة: التعليم المنزلي",
+      "severity": "minor",
+      "source_quote": "Poetry, history, and geography all came alive to the children",
+      "suggested_fix": "كان الشعر والتاريخ والجغرافيا كلّها تنبض بالحياة في نفوس الأولاد",
+      "translation_quote": "وكانت الشعر والتاريخ والجغرافيا تنبض بالحياة في نفوس الأولاد"
+    },
+    {
+      "location": "العنوان الفرعي الأخير",
+      "severity": "minor",
+      "source_quote": "THE POWER OF GODLY EXERCISES",
+      "suggested_fix": "قوة الممارسات التقوية",
+      "translation_quote": "قوة الممارسات التقوية"
+    }
+  ],
+  "outcome": "quality_pass",
+  "reason": null,
+  "stage": "review1"
+}

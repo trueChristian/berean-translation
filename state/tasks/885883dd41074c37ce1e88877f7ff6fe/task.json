@@ -5,7 +5,6 @@
   "autonomous_recovery": false,
   "base_html_sha256": null,
   "base_metadata_sha256": null,
-  "batch": "03e1df3c8ab8438ca4ddbb47d2151044",
   "campaign": "auto-7b6003d0ed86329482c50ebb2647951fb6a770eaa0f8e522466c5afc2e0a1b2e",
   "created_at": "2026-12-04T12:24:35+00:00",
   "events": [
@@ -28,10 +27,38 @@
         },
         "total_tokens": 3402
       }
+    },
+    {
+      "model": "gpt-6-luna",
+      "stage": "review1",
+      "usage": {
+        "completion_tokens": 662,
+        "completion_tokens_details": {
+          "accepted_prediction_tokens": 0,
+          "audio_tokens": 0,
+          "reasoning_tokens": 512,
+          "rejected_prediction_tokens": 0
+        },
+        "prompt_tokens": 3548,
+        "prompt_tokens_details": {
+          "audio_tokens": 0,
+          "cache_write_tokens": 2445,
+          "cached_tokens": 1100
+        },
+        "total_tokens": 4210
+      }
     }
   ],
   "failure_kind": "structured_response",
-  "findings": [],
+  "findings": [
+    {
+      "location": "HTML, Luke 21:28 quotation",
+      "severity": "major",
+      "source_quote": "“And when these things begin to come to pass, then look up, and lift up your heads”",
+      "suggested_fix": "Replace “सीधे खड़े होकर अपने सिर उठाना” with “ऊपर देखो और अपने सिर उठाओ” so the quotation conveys “look up” rather than adding an instruction to stand straight.",
+      "translation_quote": "“जब ये बातें होने लगें, तो सीधे खड़े होकर अपने सिर उठाना, क्योंकि तुम्हारा छुटकारा निकट है।”"
+    }
+  ],
   "id": "885883dd41074c37ce1e88877f7ff6fe",
   "issue_id": "5b37aca8-4c81-5079-80f9-33af1c139beb",
   "language": "hin",
@@ -120,11 +147,13 @@
     }
   },
   "protected": false,
+  "quality_score": 93,
   "rejection_reason": "Audit the full candidate against the authoritative English and substantiate each finding",
   "review_attempts": 1,
   "review_model": "gpt-6-luna",
+  "review_model_actual": "gpt-6-luna",
   "source_snapshot": "state/sources/0d1963fbc8a815aaff3e688591d98cfca2c32e91bbe101bcdd43dcaf574006a0.json",
-  "stage": "review1",
+  "stage": "correct",
   "stage_budget": {
     "initial_stage": "translate",
     "max_candidate_bytes": 120000,
@@ -138,7 +167,7 @@
     "total_reserved_usd": 0.08686,
     "version": 1
   },
-  "status": "in_batch",
+  "status": "queued",
   "translation_attempts": 1,
   "translation_key": "07f58393d3846e7265632eb4c2a0fa8dfc60a8ff3afe853347bd95ef8039c115",
   "translation_model_actual": "gpt-6-luna"

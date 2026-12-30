@@ -1,0 +1,38 @@
+{
+  "provenance": {
+    "model": "gpt-6-luna",
+    "request_id": "fd1aff8b-bb4f-4859-9e45-bba8d6c12d3a",
+    "response_id": "chatcmpl-F0hf72VcXGwQGwUPD6YYjV33nKUWJ",
+    "usage": {
+      "completion_tokens": 791,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 671,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 4593,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 3490,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 5384
+    }
+  },
+  "received_at": "2026-12-30T06:44:43+00:00",
+  "result": {
+    "findings": [
+      {
+        "location": "Introduction, paragraph 5",
+        "severity": "major",
+        "source_quote": "We now turn to the compiler’s overview which he has graciously supplied to us.",
+        "suggested_fix": "Vi går nå over til oversikten fra kompilatoren, som han vennlig har sendt oss.",
+        "translation_quote": "Vi går nå over til oversikten fra redaktøren, som han vennlig har sendt oss."
+      }
+    ],
+    "findings_complete": true,
+    "passed": false,
+    "score": 94
+  }
+}

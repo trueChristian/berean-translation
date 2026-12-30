@@ -1,0 +1,28 @@
+{
+  "findings": [
+    {
+      "location": "HTML paragraph beginning “The body cannot wholly serve the Lord”",
+      "severity": "major",
+      "source_quote": "“the addiction of our affection”",
+      "suggested_fix": "Replace “התמכרות של רגשותינו” with “ההיקשרות הממכרת שלנו” or another rendering that conveys attachment/affection, not emotions.",
+      "translation_quote": "“התמכרות של רגשותינו”"
+    },
+    {
+      "location": "HTML paragraph beginning “If we give our minds to being satisfied”",
+      "severity": "major",
+      "source_quote": "“our physical desire to be comforted by food”",
+      "suggested_fix": "Replace “תשוקתו הגופנית של המזון לנחם אותנו” with “תשוקתנו הגופנית להתנחם באמצעות מזון” or equivalent.",
+      "translation_quote": "“תשוקתו הגופנית של המזון לנחם אותנו”"
+    },
+    {
+      "location": "HTML paragraph under heading “הניצחון”",
+      "severity": "major",
+      "source_quote": "“make not provision for the flesh, to fulfil the lusts thereof”",
+      "suggested_fix": "Replace “ואל תדאגו לבשר כדי למלא את תאוותיו” with “ואל תספקו את צורכי הבשר כדי למלא את תאוותיו” or equivalent; the source says not to provide for the flesh, not not to worry about it.",
+      "translation_quote": "“ואל תדאגו לבשר כדי למלא את תאוותיו”"
+    }
+  ],
+  "outcome": "quality_rejection",
+  "reason": null,
+  "stage": "review1"
+}

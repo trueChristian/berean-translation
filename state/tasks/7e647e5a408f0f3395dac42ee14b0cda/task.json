@@ -5,7 +5,6 @@
   "autonomous_recovery": false,
   "base_html_sha256": null,
   "base_metadata_sha256": null,
-  "batch": "03e1df3c8ab8438ca4ddbb47d2151044",
   "campaign": "auto-7b6003d0ed86329482c50ebb2647951fb6a770eaa0f8e522466c5afc2e0a1b2e",
   "created_at": "2026-12-04T12:24:36+00:00",
   "events": [
@@ -28,10 +27,45 @@
         },
         "total_tokens": 4658
       }
+    },
+    {
+      "model": "gpt-6-luna",
+      "stage": "review1",
+      "usage": {
+        "completion_tokens": 726,
+        "completion_tokens_details": {
+          "accepted_prediction_tokens": 0,
+          "audio_tokens": 0,
+          "reasoning_tokens": 512,
+          "rejected_prediction_tokens": 0
+        },
+        "prompt_tokens": 5012,
+        "prompt_tokens_details": {
+          "audio_tokens": 0,
+          "cache_write_tokens": 3909,
+          "cached_tokens": 1100
+        },
+        "total_tokens": 5738
+      }
     }
   ],
   "failure_kind": "structured_response",
-  "findings": [],
+  "findings": [
+    {
+      "location": "HTML, paragrafo 7",
+      "severity": "major",
+      "source_quote": "I had never even questioned if it was wrong.",
+      "suggested_fix": "Non mi ero mai neppure chiesta se fosse sbagliata.",
+      "translation_quote": "Non avevo mai neppure messo in dubbio che fosse sbagliata."
+    },
+    {
+      "location": "HTML, paragrafo 5",
+      "severity": "major",
+      "source_quote": "When the next baby was born ... what a different baby we had! She was a little sunshine! ... after the baby was born",
+      "suggested_fix": "Quando nacque la bambina successiva ... che bambina diversa! Era un piccolo raggio di sole! ... dopo la nascita della bambina",
+      "translation_quote": "Quando nacque il bambino successivo ... che differenza con quel bambino! Era un piccolo raggio di sole! ... dopo la nascita del bambino"
+    }
+  ],
   "id": "7e647e5a408f0f3395dac42ee14b0cda",
   "issue_id": "5ba8507d-53a4-5863-9900-c3f62898ad44",
   "language": "ita",
@@ -120,11 +154,13 @@
     }
   },
   "protected": false,
+  "quality_score": 87,
   "rejection_reason": "Audit the full candidate against the authoritative English and substantiate each finding",
   "review_attempts": 1,
   "review_model": "gpt-6-luna",
+  "review_model_actual": "gpt-6-luna",
   "source_snapshot": "state/sources/3b81d39985dc7526a2c9d0fb15aa2ccd0590598c7357d5fa75c163e9770284b9.json",
-  "stage": "review1",
+  "stage": "correct",
   "stage_budget": {
     "initial_stage": "translate",
     "max_candidate_bytes": 120000,
@@ -138,7 +174,7 @@
     "total_reserved_usd": 0.087808,
     "version": 1
   },
-  "status": "in_batch",
+  "status": "queued",
   "translation_attempts": 1,
   "translation_key": "9a89ea98e614b841765ecbfca661a072f3817bd12cae9097cb6405991bcab6fb",
   "translation_model_actual": "gpt-6-luna"

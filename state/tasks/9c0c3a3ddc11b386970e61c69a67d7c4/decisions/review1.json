@@ -1,0 +1,28 @@
+{
+  "findings": [
+    {
+      "location": "Oriental or Occidental, paragraph beginning “The simplest way…”",
+      "severity": "major",
+      "source_quote": "“Oriental (eastern culture)”",
+      "suggested_fix": "Ändra till exempelvis ”Orienten (östlig kultur)” så att definitionen inte begränsar begreppet till Östasien.",
+      "translation_quote": "“Orienten (östasiatisk kultur)”"
+    },
+    {
+      "location": "Can Herbs be evil?, list item 2",
+      "severity": "major",
+      "source_quote": "“God alone is the Creator of all things living.”",
+      "suggested_fix": "Ändra till ”Gud ensam är Skaparen av allt levande.”",
+      "translation_quote": "“Gud ensam är alltings levande Skapare.”"
+    },
+    {
+      "location": "List item 19, list of dark practices",
+      "severity": "minor",
+      "source_quote": "“psychic readings”",
+      "suggested_fix": "Ersätt ”mediumistiska seanser” med ”mediala läsningar” eller annan svensk formulering för psykiska/mediala avläsningar.",
+      "translation_quote": "“mediumistiska seanser”"
+    }
+  ],
+  "outcome": "quality_rejection",
+  "reason": null,
+  "stage": "review1"
+}

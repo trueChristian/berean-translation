@@ -1,0 +1,28 @@
+{
+  "findings": [
+    {
+      "location": "Paragraph 7, Isaiah 50:4 quotation",
+      "severity": "major",
+      "source_quote": "“The Lord GOD hath given me the tongue of the learned”",
+      "suggested_fix": "Replace “चेलों की सी जीभ” with “सीखने वालों की सी जीभ” to convey “the tongue of the learned.”",
+      "translation_quote": "“प्रभु यहोवा ने मुझे चेलों की सी जीभ दी है”"
+    },
+    {
+      "location": "Paragraph 6, spouse sentence",
+      "severity": "minor",
+      "source_quote": "“Think of your spouse’s companionship, love and loyalty.”",
+      "suggested_fix": "Revise to “अपने जीवनसाथी के साथ से मिलने वाली संगति, उसके प्रेम और निष्ठा के बारे में सोचें।”",
+      "translation_quote": "“अपने जीवनसाथी के साथ, उसके प्रेम और निष्ठा के बारे में सोचें।”"
+    },
+    {
+      "location": "Paragraph 5, final sentence",
+      "severity": "minor",
+      "source_quote": "“Eulogizing the dead is a poor substitute for encouraging the living.”",
+      "suggested_fix": "Use “मृतकों की प्रशस्ति करना जीवितों का हौसला बढ़ाने का अपर्याप्त विकल्प है।” instead of “घटिया विकल्प,” which suggests poor quality rather than insufficiency.",
+      "translation_quote": "“मृतकों की प्रशस्ति करना जीवितों का हौसला बढ़ाने का घटिया विकल्प है।”"
+    }
+  ],
+  "outcome": "quality_rejection",
+  "reason": null,
+  "stage": "review1"
+}

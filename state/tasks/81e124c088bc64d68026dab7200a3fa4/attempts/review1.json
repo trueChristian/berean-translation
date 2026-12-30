@@ -1,0 +1,32 @@
+{
+  "received_at": "2026-12-30T06:44:29+00:00",
+  "response": {
+    "content": "{\"findings\":[{\"location\":\"Punto n.º 8\",\"severity\":\"minor\",\"source_quote\":\"I therefore betimes awe them with the eye of God upon them.\",\"suggested_fix\":\"Por eso, desde temprano, infundo en ellos temor reverente al hacerles conscientes de que Dios los observa.\",\"translation_quote\":\"Por eso, desde temprano los hago reverenciar a Dios, cuyo ojo está sobre ellos.\"}],\"findings_complete\":true,\"passed\":true,\"score\":99}",
+    "content_bytes": 416,
+    "content_evidence_truncated": false,
+    "content_sha256": "09300564d24581c29c4a32745bd696092d954453ac3733c47f0c5829b492d9ba",
+    "finish_reason": "stop",
+    "model": "gpt-6-luna",
+    "outcome": "structured_response",
+    "provider_failure": null,
+    "usage": {
+      "completion_tokens": 787,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 669,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 4975,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 3872,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 5762
+    }
+  },
+  "review_attempts": 1,
+  "stage": "review1",
+  "translation_attempts": 1
+}

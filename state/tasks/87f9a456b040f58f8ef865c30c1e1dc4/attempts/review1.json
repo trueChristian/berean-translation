@@ -1,0 +1,32 @@
+{
+  "received_at": "2026-12-30T06:44:32+00:00",
+  "response": {
+    "content": "{\"findings\":[{\"location\":\"Ephesians 2:18 quotation\",\"severity\":\"major\",\"source_quote\":\"For through him we both have access by one Spirit unto the Father.\",\"suggested_fix\":\"我们两下借着祂，靠着一位圣灵得以进到父面前。\",\"translation_quote\":\"我们两下借着祂，被一个圣灵所感，得以进到父面前。\"},{\"location\":\"Paragraph beginning “If we are lacking the vital reality of His presence”\",\"severity\":\"major\",\"source_quote\":\"Let us “awake to righteousness, and sin not; for some have not the knowledge of God: I speak [this] to your shame!”\",\"suggested_fix\":\"让我们“醒悟过来，行义不犯罪；因为有人不认识上帝。我说这话是叫你们羞愧！”\",\"translation_quote\":\"让我们“总要警醒，务要圣洁；因为有人不认识上帝。我说这话是叫你们羞愧！”\"}],\"findings_complete\":true,\"passed\":false,\"score\":91}",
+    "content_bytes": 898,
+    "content_evidence_truncated": false,
+    "content_sha256": "c3aa5f396bd9890a5a774d9efa945fe472133273301bc66f8af785cf963ceb86",
+    "finish_reason": "stop",
+    "model": "gpt-6-luna",
+    "outcome": "structured_response",
+    "provider_failure": null,
+    "usage": {
+      "completion_tokens": 818,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 570,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 8242,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 7139,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 9060
+    }
+  },
+  "review_attempts": 1,
+  "stage": "review1",
+  "translation_attempts": 1
+}

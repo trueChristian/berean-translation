@@ -1,0 +1,52 @@
+{
+  "provenance": {
+    "model": "gpt-6-luna",
+    "request_id": "046c0d49-97e2-46f5-b4c3-00bdd4fb61c7",
+    "response_id": "chatcmpl-F0hf3QWdGF6uCGqrdreZUDd4VVCBA",
+    "usage": {
+      "completion_tokens": 1041,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 743,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 8595,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 7492,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 9636
+    }
+  },
+  "received_at": "2026-12-30T06:44:27+00:00",
+  "result": {
+    "findings": [
+      {
+        "location": "HTML, paragraph 2",
+        "severity": "minor",
+        "source_quote": "Mary, according to church tradition, spent her early years in the Galilean town of Nazareth.",
+        "suggested_fix": "Согласно церковному преданию, Мария провела детство в галилейском городе Назарете.",
+        "translation_quote": "Согласно церковному преданию, Марию детство прошло в галилейском городе Назарете."
+      },
+      {
+        "location": "HTML, paragraph 13",
+        "severity": "minor",
+        "source_quote": "Therefore, removing the humanity of Christ negates His message of hope to a lost humanity.",
+        "suggested_fix": "Следовательно, отрицание человеческой природы Христа лишает погибшее человечество Его вести надежды.",
+        "translation_quote": "Следовательно, отрицание человеческой природы Христа лишает Его весть надежды погибшее человечество."
+      },
+      {
+        "location": "HTML, final paragraph",
+        "severity": "minor",
+        "source_quote": "“Yea rather, blessed are they that hear the word of God, and keep it.”",
+        "suggested_fix": "«Но более того: блаженны слышащие слово Божие и соблюдающие его».",
+        "translation_quote": "«Но Он сказал: блаженны слышащие слово Божие и соблюдающие его»."
+      }
+    ],
+    "findings_complete": true,
+    "passed": true,
+    "score": 96
+  }
+}

@@ -1,0 +1,38 @@
+{
+  "provenance": {
+    "model": "gpt-6-luna",
+    "request_id": "7e1cb674-ee48-4eca-b693-59338b816343",
+    "response_id": "chatcmpl-F0hh3J3OzQiGyXoFxkqaYMqkbAYZY",
+    "usage": {
+      "completion_tokens": 835,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 707,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 8173,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 7070,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 9008
+    }
+  },
+  "received_at": "2026-12-30T06:44:37+00:00",
+  "result": {
+    "findings": [
+      {
+        "location": "Paragraph beginning “Wanneer Jesus in die midde…”",
+        "severity": "minor",
+        "source_quote": "“outsiders and unbelievers who enter our assemblies would be convicted and convinced”",
+        "suggested_fix": "“oortuig en tot skuldinsig gebring sal word”",
+        "translation_quote": "“buitestanders en ongelowiges wat die Nuwe Verbond se byeenkomste bywoon, oortuig sal word”"
+      }
+    ],
+    "findings_complete": true,
+    "passed": true,
+    "score": 98
+  }
+}

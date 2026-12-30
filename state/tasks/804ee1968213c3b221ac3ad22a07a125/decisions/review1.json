@@ -1,0 +1,14 @@
+{
+  "findings": [
+    {
+      "location": "Párrafo 3, cita y repetición de la cita",
+      "severity": "major",
+      "source_quote": "“I cannot go with these, for I have not proved them.” ... He said, “I have not proved them.”",
+      "suggested_fix": "Cambiar ambas apariciones de «No puedo andar con esto, porque nunca lo practiqué» / «Nunca lo practiqué» por «No puedo ir con estas cosas, porque no las he probado» / «No las he probado».",
+      "translation_quote": "«No puedo andar con esto, porque nunca lo practiqué». ... Dijo: «Nunca lo practiqué»."
+    }
+  ],
+  "outcome": "quality_rejection",
+  "reason": null,
+  "stage": "review1"
+}

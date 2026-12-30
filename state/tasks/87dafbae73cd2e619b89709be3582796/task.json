@@ -5,7 +5,6 @@
   "autonomous_recovery": false,
   "base_html_sha256": null,
   "base_metadata_sha256": null,
-  "batch": "03e1df3c8ab8438ca4ddbb47d2151044",
   "campaign": "auto-7b6003d0ed86329482c50ebb2647951fb6a770eaa0f8e522466c5afc2e0a1b2e",
   "created_at": "2026-12-04T12:24:36+00:00",
   "events": [
@@ -28,10 +27,45 @@
         },
         "total_tokens": 4405
       }
+    },
+    {
+      "model": "gpt-6-luna",
+      "stage": "review1",
+      "usage": {
+        "completion_tokens": 893,
+        "completion_tokens_details": {
+          "accepted_prediction_tokens": 0,
+          "audio_tokens": 0,
+          "reasoning_tokens": 625,
+          "rejected_prediction_tokens": 0
+        },
+        "prompt_tokens": 4759,
+        "prompt_tokens_details": {
+          "audio_tokens": 0,
+          "cache_write_tokens": 3656,
+          "cached_tokens": 1100
+        },
+        "total_tokens": 5652
+      }
     }
   ],
   "failure_kind": "structured_response",
-  "findings": [],
+  "findings": [
+    {
+      "location": "Paragraph beginning “Fanny Jane Crosby, born…”",
+      "severity": "major",
+      "source_quote": "“in southeast Putnam County, New York City”",
+      "suggested_fix": "Replace «в юго-восточной части округа Патнам, штат Нью-Йорк» with «в юго-восточной части округа Патнам, Нью-Йорк-Сити», preserving the location as printed in the source.",
+      "translation_quote": "«в юго-восточной части округа Патнам, штат Нью-Йорк»"
+    },
+    {
+      "location": "Figure caption, label immediately before “Phoebe P. Knapp, 1873”",
+      "severity": "major",
+      "source_quote": "“Lyrics:<br> Phoebe P. Knapp, 1873”",
+      "suggested_fix": "Replace «Музыка:<br> Фиби П. Кнапп, 1873» with «Текст:<br> Фиби П. Кнапп, 1873», translating the printed label without changing its attribution.",
+      "translation_quote": "«Музыка:<br> Фиби П. Кнапп, 1873»"
+    }
+  ],
   "id": "87dafbae73cd2e619b89709be3582796",
   "issue_id": "5b37aca8-4c81-5079-80f9-33af1c139beb",
   "language": "rus",
@@ -120,11 +154,13 @@
     }
   },
   "protected": false,
+  "quality_score": 91,
   "rejection_reason": "Audit the full candidate against the authoritative English and substantiate each finding",
   "review_attempts": 1,
   "review_model": "gpt-6-luna",
+  "review_model_actual": "gpt-6-luna",
   "source_snapshot": "state/sources/5ee389dfae32f4e307fcb6d5490eeed79870be18d1dfd48827e80861261ea29f.json",
-  "stage": "review1",
+  "stage": "correct",
   "stage_budget": {
     "initial_stage": "translate",
     "max_candidate_bytes": 120000,
@@ -138,7 +174,7 @@
     "total_reserved_usd": 0.087685,
     "version": 1
   },
-  "status": "in_batch",
+  "status": "queued",
   "translation_attempts": 1,
   "translation_key": "0ea1ebb825817c9400b89219418ac3b672692f3265fe797ef71d5ffd972d635c",
   "translation_model_actual": "gpt-6-luna"

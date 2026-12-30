@@ -1,0 +1,38 @@
+{
+  "provenance": {
+    "model": "gpt-6-luna",
+    "request_id": "4d8da082-985d-48e0-9070-46a86e9dc87d",
+    "response_id": "chatcmpl-F0hf32aJavcBZ5ixMQUF7Mw1oqgDE",
+    "usage": {
+      "completion_tokens": 764,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 595,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 5462,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 4359,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 6226
+    }
+  },
+  "received_at": "2026-12-30T06:44:27+00:00",
+  "result": {
+    "findings": [
+      {
+        "location": "Párrafo 3, cita y repetición de la cita",
+        "severity": "major",
+        "source_quote": "“I cannot go with these, for I have not proved them.” ... He said, “I have not proved them.”",
+        "suggested_fix": "Cambiar ambas apariciones de «No puedo andar con esto, porque nunca lo practiqué» / «Nunca lo practiqué» por «No puedo ir con estas cosas, porque no las he probado» / «No las he probado».",
+        "translation_quote": "«No puedo andar con esto, porque nunca lo practiqué». ... Dijo: «Nunca lo practiqué»."
+      }
+    ],
+    "findings_complete": true,
+    "passed": false,
+    "score": 93
+  }
+}

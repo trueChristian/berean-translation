@@ -5,7 +5,6 @@
   "autonomous_recovery": false,
   "base_html_sha256": null,
   "base_metadata_sha256": null,
-  "batch": "03e1df3c8ab8438ca4ddbb47d2151044",
   "campaign": "auto-7b6003d0ed86329482c50ebb2647951fb6a770eaa0f8e522466c5afc2e0a1b2e",
   "created_at": "2026-12-04T12:24:35+00:00",
   "events": [
@@ -28,10 +27,67 @@
         },
         "total_tokens": 7992
       }
+    },
+    {
+      "model": "gpt-6-luna",
+      "stage": "review1",
+      "usage": {
+        "completion_tokens": 446,
+        "completion_tokens_details": {
+          "accepted_prediction_tokens": 0,
+          "audio_tokens": 0,
+          "reasoning_tokens": 0,
+          "rejected_prediction_tokens": 0
+        },
+        "prompt_tokens": 8323,
+        "prompt_tokens_details": {
+          "audio_tokens": 0,
+          "cache_write_tokens": 7220,
+          "cached_tokens": 1100
+        },
+        "total_tokens": 8769
+      }
     }
   ],
   "failure_kind": "structured_response",
-  "findings": [],
+  "findings": [
+    {
+      "location": "الفقرة الأولى",
+      "severity": "minor",
+      "source_quote": "May I be so bold as to ask you to stop and read these two verses out loud?",
+      "suggested_fix": "هل لي أن أجرؤ على أن أطلب منكم التوقف وقراءة هاتين الآيتين بصوت عالٍ؟",
+      "translation_quote": "هل تسمحون لي أن أطلب منكم الجرأة على التوقف وقراءة هاتين الآيتين بصوت عالٍ؟"
+    },
+    {
+      "location": "الفقرة: وصف تشبيه الصفصاف",
+      "severity": "minor",
+      "source_quote": "the parents that are revived are the spiritual rivers that supply a never ending portion of the Spirit’s influence in the children’s lives",
+      "suggested_fix": "الوالدان اللذان نالا النهضة هما النهران الروحيان اللذان يمدّان حياة الأولاد بفيض لا ينقطع من تأثير الروح",
+      "translation_quote": "الوالدان اللذان نالا النهضة هما النهران الروحيان اللذان يمدّان حياة الأولاد بتأثير الروح الذي لا ينضب"
+    },
+    {
+      "location": "الفقرة: عائلة كارمايكل",
+      "severity": "minor",
+      "source_quote": "there were weekly activities that stir the soul on toward God",
+      "suggested_fix": "كانت هناك أنشطة أسبوعية تحرّك النفس نحو الله",
+      "translation_quote": "كانت هناك أنشطة أسبوعية تحرك النفس نحو الله"
+    },
+    {
+      "location": "الفقرة: التعليم المنزلي",
+      "severity": "minor",
+      "source_quote": "Poetry, history, and geography all came alive to the children",
+      "suggested_fix": "كان الشعر والتاريخ والجغرافيا كلّها تنبض بالحياة في نفوس الأولاد",
+      "translation_quote": "وكانت الشعر والتاريخ والجغرافيا تنبض بالحياة في نفوس الأولاد"
+    },
+    {
+      "location": "العنوان الفرعي الأخير",
+      "severity": "minor",
+      "source_quote": "THE POWER OF GODLY EXERCISES",
+      "suggested_fix": "قوة الممارسات التقوية",
+      "translation_quote": "قوة الممارسات التقوية"
+    }
+  ],
+  "finished_at": "2026-12-30T06:44:31+00:00",
   "id": "84d8e8cc4374f3b55ec3c3005cc3ff96",
   "issue_id": "5a267233-b126-4092-a82b-2cd2ed4884af",
   "language": "ara",
@@ -120,9 +176,11 @@
     }
   },
   "protected": false,
+  "quality_score": 97,
   "rejection_reason": "Audit the full candidate against the authoritative English and substantiate each finding",
   "review_attempts": 1,
   "review_model": "gpt-6-luna",
+  "review_model_actual": "gpt-6-luna",
   "source_snapshot": "state/sources/4ef2893db57fce729b32cdf027505d043129fc747c8cd33bb6b8434fd899a3d6.json",
   "stage": "review1",
   "stage_budget": {
@@ -138,7 +196,7 @@
     "total_reserved_usd": 0.09,
     "version": 1
   },
-  "status": "in_batch",
+  "status": "complete",
   "translation_attempts": 1,
   "translation_key": "6f3bcc1cfeed301f756d83da49eb73b0e242aaebb8ebcae6e84879a63c442724",
   "translation_model_actual": "gpt-6-luna"

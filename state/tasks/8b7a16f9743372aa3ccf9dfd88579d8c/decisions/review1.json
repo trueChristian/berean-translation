@@ -1,0 +1,14 @@
+{
+  "findings": [
+    {
+      "location": "Introduction, paragraph 2 (publication name)",
+      "severity": "major",
+      "source_quote": "“This little section of The Remnant is designed to help you…”",
+      "suggested_fix": "Render the publication title as a name, e.g. “دی ریمیننٹ” instead of translating it as a common noun.",
+      "translation_quote": "“بقیہ کا یہ چھوٹا سا حصہ آپ کی مدد کے لیے ترتیب دیا گیا ہے…”"
+    }
+  ],
+  "outcome": "quality_rejection",
+  "reason": null,
+  "stage": "review1"
+}

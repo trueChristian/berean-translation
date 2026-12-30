@@ -1,0 +1,38 @@
+{
+  "provenance": {
+    "model": "gpt-6-luna",
+    "request_id": "ea118412-9209-4c3a-8078-7a04a68dcb16",
+    "response_id": "chatcmpl-F0hfBVehGHFBGpB9QjjxyFawY2a9g",
+    "usage": {
+      "completion_tokens": 1027,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 906,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 4832,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 3729,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 5859
+    }
+  },
+  "received_at": "2026-12-30T06:44:34+00:00",
+  "result": {
+    "findings": [
+      {
+        "location": "Paragraph 4",
+        "severity": "major",
+        "source_quote": "“was the only child of her parents”",
+        "suggested_fix": "Replace ״בתם היחידה״ with ״ילדתם היחידה״ to preserve that she was their only child, not merely their only daughter.",
+        "translation_quote": "״הייתה בתם היחידה של ג׳ון ומרסי קרוסבי״"
+      }
+    ],
+    "findings_complete": true,
+    "passed": false,
+    "score": 94
+  }
+}

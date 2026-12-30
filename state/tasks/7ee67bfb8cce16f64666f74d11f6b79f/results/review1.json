@@ -1,0 +1,38 @@
+{
+  "provenance": {
+    "model": "gpt-6-luna",
+    "request_id": "8417a52e-4d0f-4eae-9ceb-1f256a295341",
+    "response_id": "chatcmpl-F0hf54DONXdeI7rZpjD1IfZ0Ixssa",
+    "usage": {
+      "completion_tokens": 908,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 812,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 11002,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 9899,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 11910
+    }
+  },
+  "received_at": "2026-12-30T06:44:26+00:00",
+  "result": {
+    "findings": [
+      {
+        "location": "Paragraph beginning “Jesus sê vir hulle”",
+        "severity": "minor",
+        "source_quote": "God has given us His Spirit without measure",
+        "suggested_fix": "God het ons sy Gees sonder maat gegee",
+        "translation_quote": "God het ons sonder maat met sy Gees vervul"
+      }
+    ],
+    "findings_complete": true,
+    "passed": true,
+    "score": 98
+  }
+}

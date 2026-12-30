@@ -1,0 +1,32 @@
+{
+  "received_at": "2026-12-30T06:44:38+00:00",
+  "response": {
+    "content": "{\"findings\":[{\"location\":\"Dikt, første linje\",\"severity\":\"minor\",\"source_quote\":\"Art is long, and Time is fleeting,\",\"suggested_fix\":\"Kunsten varer lenge, og tiden flyr,\",\"translation_quote\":\"Kunstens dager er lange, og tiden flyr,\"}],\"findings_complete\":true,\"passed\":true,\"score\":98}",
+    "content_bytes": 286,
+    "content_evidence_truncated": false,
+    "content_sha256": "7d2716623f6d1af2349b3d66df686119420166baa6e91467749f32239e558c1c",
+    "finish_reason": "stop",
+    "model": "gpt-6-luna",
+    "outcome": "structured_response",
+    "provider_failure": null,
+    "usage": {
+      "completion_tokens": 595,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 505,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 3342,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 2239,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 3937
+    }
+  },
+  "review_attempts": 1,
+  "stage": "review1",
+  "translation_attempts": 1
+}

@@ -1,0 +1,32 @@
+{
+  "received_at": "2026-12-30T06:44:37+00:00",
+  "response": {
+    "content": "{\"findings\":[{\"location\":\"Poem, line beginning “Swings for the children”\",\"severity\":\"minor\",\"source_quote\":\"“a glider for me”\",\"suggested_fix\":\"Consider «un dondolo per me» to preserve the sense of a glider-style swing.\",\"translation_quote\":\"“una sedia a dondolo per me”\"}],\"findings_complete\":true,\"passed\":true,\"score\":98}",
+    "content_bytes": 339,
+    "content_evidence_truncated": false,
+    "content_sha256": "9aa9c3053bd1e17f15decb153366c8ca8e0bfe341c5335095dd155d5040bff64",
+    "finish_reason": "stop",
+    "model": "gpt-6-luna",
+    "outcome": "structured_response",
+    "provider_failure": null,
+    "usage": {
+      "completion_tokens": 822,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 714,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 2823,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 1720,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 3645
+    }
+  },
+  "review_attempts": 1,
+  "stage": "review1",
+  "translation_attempts": 1
+}

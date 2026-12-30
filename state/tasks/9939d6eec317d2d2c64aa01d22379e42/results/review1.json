@@ -1,0 +1,38 @@
+{
+  "provenance": {
+    "model": "gpt-6-luna",
+    "request_id": "618dff33-e006-440c-b77a-3d260dda2eb0",
+    "response_id": "chatcmpl-F0hgRjJ1Y7BuwGO8bGowjgMA1d8AP",
+    "usage": {
+      "completion_tokens": 914,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 827,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 7341,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 6238,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 8255
+    }
+  },
+  "received_at": "2026-12-30T06:44:43+00:00",
+  "result": {
+    "findings": [
+      {
+        "location": "section",
+        "severity": "minor",
+        "source_quote": "MUSINGS OF A MISSIONARY",
+        "suggested_fix": "TAFAKARI ZA MMISHONARI",
+        "translation_quote": "TAFAKARI ZA MUMISHONARI"
+      }
+    ],
+    "findings_complete": true,
+    "passed": true,
+    "score": 98
+  }
+}

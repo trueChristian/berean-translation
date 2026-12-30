@@ -1,0 +1,21 @@
+{
+  "findings": [
+    {
+      "location": "Pokok #7",
+      "severity": "major",
+      "source_quote": "“an high opinion of their Father’s love to them and of His being best able to judge what shall be good for them”",
+      "suggested_fix": "Ubah menjadi “keyakinan yang tinggi akan kasih ayah mereka kepada mereka dan bahwa ayah mereka paling mampu menilai apa yang baik bagi mereka” agar jelas bahwa yang dimaksud ialah ayah mereka, sebagaimana ditegaskan oleh “they must resign all to me” berikutnya.",
+      "translation_quote": "“keyakinan yang tinggi akan kasih Bapa mereka kepada mereka dan akan kemampuan-Nya yang paling baik untuk menilai apa yang akan baik bagi mereka”"
+    },
+    {
+      "location": "Pokok #10",
+      "severity": "major",
+      "source_quote": "“their consent unto the glorious articles of the New Covenant”",
+      "suggested_fix": "Ganti “Perjanjian Baru” dengan “Perjanjian yang Baru” agar tidak terbaca sebagai rujukan kepada kitab Perjanjian Baru; misalnya, “persetujuan mereka terhadap ketentuan-ketentuan mulia dalam Perjanjian yang Baru.”",
+      "translation_quote": "“persetujuan mereka terhadap pasal-pasal mulia dalam Perjanjian Baru”"
+    }
+  ],
+  "outcome": "quality_rejection",
+  "reason": null,
+  "stage": "review1"
+}

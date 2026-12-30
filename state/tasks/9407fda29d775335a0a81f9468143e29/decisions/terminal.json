@@ -1,0 +1,28 @@
+{
+  "findings": [
+    {
+      "location": "Absatz über Wäschetage, Tipp 3",
+      "severity": "minor",
+      "source_quote": "One of those ‘laundry free’ days",
+      "suggested_fix": "Ersetze „wäschef reien“ durch „wäschef reien“? Korrekt wäre: „wäschef reien“ → „wäschef reien“.",
+      "translation_quote": "Einer dieser „wäschef reien“ Tage"
+    },
+    {
+      "location": "Tipp 6",
+      "severity": "minor",
+      "source_quote": "for only a few dollars",
+      "suggested_fix": "„für nur ein paar Dollar“",
+      "translation_quote": "für nur wenige Euro"
+    },
+    {
+      "location": "Schlussabsatz",
+      "severity": "minor",
+      "source_quote": "a small slice of His kingdom come",
+      "suggested_fix": "„ein kleines Stück seines auf die Erde gekommenen Reiches“",
+      "translation_quote": "ein kleines Stück seines kommenden Reiches"
+    }
+  ],
+  "outcome": "complete",
+  "reason": null,
+  "stage": "terminal"
+}

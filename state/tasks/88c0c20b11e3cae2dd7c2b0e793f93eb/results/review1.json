@@ -1,0 +1,38 @@
+{
+  "provenance": {
+    "model": "gpt-6-luna",
+    "request_id": "ccb1d6cc-75d1-4025-9856-202b9b73d5ea",
+    "response_id": "chatcmpl-F0hfW5AtOn93BjqooiI9cw1gmrJOF",
+    "usage": {
+      "completion_tokens": 850,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 629,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 4958,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 3855,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 5808
+    }
+  },
+  "received_at": "2026-12-30T06:44:33+00:00",
+  "result": {
+    "findings": [
+      {
+        "location": "הציטוט במכתב, המשפט על המוזיקה ומחלקת הנוער",
+        "severity": "major",
+        "source_quote": "The music, the worldly youth department, and the general compromise on clear issues in the Bible stop us short each time.",
+        "suggested_fix": "החליפו את \"מחלקת הנוער העולמית\" ב\"מחלקת הנוער בעלת האופי העולמי\"? Wait worldly means secular: use \"מחלקת הנוער בעלת האופי החילוני\". המשפט: \"המוזיקה, מחלקת הנוער בעלת האופי החילוני והפשרה הכללית בעניינים ברורים בתנ״ך עוצרים אותנו בכל פעם.\"",
+        "translation_quote": "המוזיקה, מחלקת הנוער העולמית והפשרה הכללית בעניינים ברורים בתנ״ך עוצרים אותנו בכל פעם."
+      }
+    ],
+    "findings_complete": true,
+    "passed": false,
+    "score": 94
+  }
+}

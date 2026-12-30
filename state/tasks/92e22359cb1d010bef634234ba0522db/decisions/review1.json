@@ -1,0 +1,14 @@
+{
+  "findings": [
+    {
+      "location": "الفقرة التي تبدأ «لنكفّ عن إضاعة وقتنا»",
+      "severity": "major",
+      "source_quote": "Let us stop wasting our time being lovers of pleasure more than lovers of God.",
+      "suggested_fix": "<p>لنكفّ عن إضاعة وقتنا، إذ نكون محبين للذة أكثر من محبتنا لله.</p>",
+      "translation_quote": "لنكفّ عن إضاعة وقتنا، إذ نكون محبين للذات أكثر من محبتنا لله."
+    }
+  ],
+  "outcome": "quality_rejection",
+  "reason": null,
+  "stage": "review1"
+}

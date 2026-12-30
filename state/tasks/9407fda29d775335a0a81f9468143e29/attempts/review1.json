@@ -1,0 +1,32 @@
+{
+  "received_at": "2026-12-30T06:44:39+00:00",
+  "response": {
+    "content": "{\"findings\":[{\"location\":\"Absatz über Wäschetage, Tipp 3\",\"severity\":\"minor\",\"source_quote\":\"One of those ‘laundry free’ days\",\"suggested_fix\":\"Ersetze „wäschef reien“ durch „wäschef reien“? Korrekt wäre: „wäschef reien“ → „wäschef reien“.\",\"translation_quote\":\"Einer dieser „wäschef reien“ Tage\"},{\"location\":\"Tipp 6\",\"severity\":\"minor\",\"source_quote\":\"for only a few dollars\",\"suggested_fix\":\"„für nur ein paar Dollar“\",\"translation_quote\":\"für nur wenige Euro\"},{\"location\":\"Schlussabsatz\",\"severity\":\"minor\",\"source_quote\":\"a small slice of His kingdom come\",\"suggested_fix\":\"„ein kleines Stück seines auf die Erde gekommenen Reiches“\",\"translation_quote\":\"ein kleines Stück seines kommenden Reiches\"}],\"findings_complete\":true,\"passed\":true,\"score\":96}",
+    "content_bytes": 803,
+    "content_evidence_truncated": false,
+    "content_sha256": "9fda71fa1746165e0351e97c127f712a8b456f6058b0c18a345a9bfaf1a66e1b",
+    "finish_reason": "stop",
+    "model": "gpt-6-luna",
+    "outcome": "structured_response",
+    "provider_failure": null,
+    "usage": {
+      "completion_tokens": 914,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 695,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 6874,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 5771,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 7788
+    }
+  },
+  "review_attempts": 1,
+  "stage": "review1",
+  "translation_attempts": 1
+}

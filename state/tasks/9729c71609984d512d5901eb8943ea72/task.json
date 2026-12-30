@@ -5,7 +5,6 @@
   "autonomous_recovery": false,
   "base_html_sha256": null,
   "base_metadata_sha256": null,
-  "batch": "03e1df3c8ab8438ca4ddbb47d2151044",
   "campaign": "auto-7b6003d0ed86329482c50ebb2647951fb6a770eaa0f8e522466c5afc2e0a1b2e",
   "created_at": "2026-12-04T12:24:36+00:00",
   "events": [
@@ -28,10 +27,46 @@
         },
         "total_tokens": 7672
       }
+    },
+    {
+      "model": "gpt-6-luna",
+      "stage": "review1",
+      "usage": {
+        "completion_tokens": 726,
+        "completion_tokens_details": {
+          "accepted_prediction_tokens": 0,
+          "audio_tokens": 0,
+          "reasoning_tokens": 541,
+          "rejected_prediction_tokens": 0
+        },
+        "prompt_tokens": 7999,
+        "prompt_tokens_details": {
+          "audio_tokens": 0,
+          "cache_write_tokens": 6896,
+          "cached_tokens": 1100
+        },
+        "total_tokens": 8725
+      }
     }
   ],
   "failure_kind": "structured_response",
-  "findings": [],
+  "findings": [
+    {
+      "location": "Opening paragraph",
+      "severity": "minor",
+      "source_quote": "“It is a classic”",
+      "suggested_fix": "Replace “Ni kitabu cha zamani kilicho bora” with “Ni kitabu cha zamani kilichopata hadhi ya kazi ya kale” or another natural rendering that conveys its status as a classic.",
+      "translation_quote": "“Ni kitabu cha zamani kilicho bora”"
+    },
+    {
+      "location": "Paragraph beginning “Warumi 8:28 inasema”",
+      "severity": "minor",
+      "source_quote": "“ing though he did not understand it at the time.”",
+      "suggested_fix": "Correct “hakuuielewa” to “hakuuelewa.”",
+      "translation_quote": "“ingawa wakati huo hakuuielewa.”"
+    }
+  ],
+  "finished_at": "2026-12-30T06:44:41+00:00",
   "id": "9729c71609984d512d5901eb8943ea72",
   "issue_id": "5f14401b-358f-4995-8dfe-a5c590c7cf33",
   "language": "swa",
@@ -120,9 +155,11 @@
     }
   },
   "protected": false,
+  "quality_score": 97,
   "rejection_reason": "Audit the full candidate against the authoritative English and substantiate each finding",
   "review_attempts": 1,
   "review_model": "gpt-6-luna",
+  "review_model_actual": "gpt-6-luna",
   "source_snapshot": "state/sources/66865a64cf4d9c6fe3c77d41d9a88f979e992ba99b7af6e22a279b8112ecfb88.json",
   "stage": "review1",
   "stage_budget": {
@@ -138,7 +175,7 @@
     "total_reserved_usd": 0.089561,
     "version": 1
   },
-  "status": "in_batch",
+  "status": "complete",
   "translation_attempts": 1,
   "translation_key": "9f85c813e8631d480d043f6a51a33c08557885370df963640cdcb02485da9c3f",
   "translation_model_actual": "gpt-6-luna"

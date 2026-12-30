@@ -1,0 +1,21 @@
+{
+  "findings": [
+    {
+      "location": "Article, paragraph 5",
+      "severity": "minor",
+      "source_quote": "“clean staffs”",
+      "suggested_fix": "Dans le contexte des tâches à l’étable, rendre par « nettoyer les stalles » si le terme visé dans la source est « stalls » ; sinon, conserver le sens littéral de la source.",
+      "translation_quote": "« nettoyer le matériel »"
+    },
+    {
+      "location": "Article, paragraph 7",
+      "severity": "minor",
+      "source_quote": "“her parents were very special to him”",
+      "suggested_fix": "« les parents de celle-ci comptaient beaucoup pour lui »",
+      "translation_quote": "« les parents de celle-ci furent très importants pour lui »"
+    }
+  ],
+  "outcome": "complete",
+  "reason": null,
+  "stage": "terminal"
+}

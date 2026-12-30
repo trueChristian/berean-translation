@@ -1,0 +1,38 @@
+{
+  "provenance": {
+    "model": "gpt-6-luna",
+    "request_id": "1665441e-0357-4790-93a5-267d5d727b6c",
+    "response_id": "chatcmpl-F0hfiMRlqTTi3GO8okpU9Nf7V6z8k",
+    "usage": {
+      "completion_tokens": 574,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 491,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 2237,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 1134,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 2811
+    }
+  },
+  "received_at": "2026-12-30T06:44:41+00:00",
+  "result": {
+    "findings": [
+      {
+        "location": "Letra, primeira estrofe, segunda linha",
+        "severity": "minor",
+        "source_quote": "Over all this world of sin?",
+        "suggested_fix": "Sobre todo este mundo de pecado?",
+        "translation_quote": "Sobre este mundo de pecado?"
+      }
+    ],
+    "findings_complete": true,
+    "passed": true,
+    "score": 98
+  }
+}

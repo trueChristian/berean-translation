@@ -1,0 +1,14 @@
+{
+  "findings": [
+    {
+      "location": "HTML, paragrafo 5",
+      "severity": "major",
+      "source_quote": "Jerry doveva alzarsi presto, andare nella stalla, clean staffs",
+      "suggested_fix": "Jerry doveva alzarsi presto, andare nella stalla, pulire gli attrezzi",
+      "translation_quote": "Jerry doveva alzarsi presto, andare nella stalla, pulire le stalle"
+    }
+  ],
+  "outcome": "quality_rejection",
+  "reason": null,
+  "stage": "review1"
+}

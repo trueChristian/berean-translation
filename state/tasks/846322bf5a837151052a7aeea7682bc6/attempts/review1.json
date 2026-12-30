@@ -1,0 +1,32 @@
+{
+  "received_at": "2026-12-30T06:44:30+00:00",
+  "response": {
+    "content": "{\"findings\":[{\"location\":\"HTML, item 16\",\"severity\":\"minor\",\"source_quote\":\"“a lowly dandelion in your yard”\",\"suggested_fix\":\"Change «ένα ταπεινό πικραλίδα» to «μια ταπεινή πικραλίδα».\",\"translation_quote\":\"«ένα ταπεινό πικραλίδα στην αυλή σας»\"},{\"location\":\"HTML, item 11\",\"severity\":\"minor\",\"source_quote\":\"“Conventional medicine is the newcomer.”\",\"suggested_fix\":\"Use the feminine form to agree with «ιατρική»: «Η συμβατική ιατρική είναι η νεοφερμένη.»\",\"translation_quote\":\"«Η συμβατική ιατρική είναι ο νεοφερμένος.»\"},{\"location\":\"Metadata, section\",\"severity\":\"minor\",\"source_quote\":\"“FEATURED ARTICLE”\",\"suggested_fix\":\"Consider «ΠΡΟΒΕΒΛΗΜΕΝΟ ΑΡΘΡΟ» to retain the sense of “featured.”\",\"translation_quote\":\"«ΚΥΡΙΟ ΑΡΘΡΟ»\"}],\"findings_complete\":true,\"passed\":true,\"score\":97}",
+    "content_bytes": 985,
+    "content_evidence_truncated": false,
+    "content_sha256": "3277109877ca6fa112c379fcdcc5cd851d8055640af34cf8cdea2dff52f942ce",
+    "finish_reason": "stop",
+    "model": "gpt-6-luna",
+    "outcome": "structured_response",
+    "provider_failure": null,
+    "usage": {
+      "completion_tokens": 1072,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 814,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 15601,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 14498,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 16673
+    }
+  },
+  "review_attempts": 1,
+  "stage": "review1",
+  "translation_attempts": 1
+}

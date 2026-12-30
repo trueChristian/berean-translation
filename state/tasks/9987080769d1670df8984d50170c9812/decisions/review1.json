@@ -1,0 +1,14 @@
+{
+  "findings": [
+    {
+      "location": "Introduction, paragraph 5",
+      "severity": "major",
+      "source_quote": "We now turn to the compiler’s overview which he has graciously supplied to us.",
+      "suggested_fix": "Vi går nå over til oversikten fra kompilatoren, som han vennlig har sendt oss.",
+      "translation_quote": "Vi går nå over til oversikten fra redaktøren, som han vennlig har sendt oss."
+    }
+  ],
+  "outcome": "quality_rejection",
+  "reason": null,
+  "stage": "review1"
+}

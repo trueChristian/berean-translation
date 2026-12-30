@@ -1,0 +1,32 @@
+{
+  "received_at": "2026-12-30T06:44:32+00:00",
+  "response": {
+    "content": "{\"findings\":[{\"location\":\"HTML, Luke 21:28 quotation\",\"severity\":\"major\",\"source_quote\":\"“And when these things begin to come to pass, then look up, and lift up your heads”\",\"suggested_fix\":\"Replace “सीधे खड़े होकर अपने सिर उठाना” with “ऊपर देखो और अपने सिर उठाओ” so the quotation conveys “look up” rather than adding an instruction to stand straight.\",\"translation_quote\":\"“जब ये बातें होने लगें, तो सीधे खड़े होकर अपने सिर उठाना, क्योंकि तुम्हारा छुटकारा निकट है।”\"}],\"findings_complete\":true,\"passed\":false,\"score\":93}",
+    "content_bytes": 773,
+    "content_evidence_truncated": false,
+    "content_sha256": "4f0dd73ccaa938206d275e4b1832917fd202d31a800a306ceb4efb7bb129d684",
+    "finish_reason": "stop",
+    "model": "gpt-6-luna",
+    "outcome": "structured_response",
+    "provider_failure": null,
+    "usage": {
+      "completion_tokens": 662,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 512,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 3548,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 2445,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 4210
+    }
+  },
+  "review_attempts": 1,
+  "stage": "review1",
+  "translation_attempts": 1
+}

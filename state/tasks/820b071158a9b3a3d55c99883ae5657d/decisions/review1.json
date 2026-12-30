@@ -1,0 +1,14 @@
+{
+  "findings": [
+    {
+      "location": "正文第5段，列举常被忽略的人",
+      "severity": "minor",
+      "source_quote": "the church janitor",
+      "suggested_fix": "将“教会的管理员”改为“教会的清洁工”或“教会的勤杂人员”，以表达 janitor 的职务。",
+      "translation_quote": "教会的管理员"
+    }
+  ],
+  "outcome": "quality_pass",
+  "reason": null,
+  "stage": "review1"
+}

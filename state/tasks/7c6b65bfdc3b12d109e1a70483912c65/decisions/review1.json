@@ -1,0 +1,14 @@
+{
+  "findings": [
+    {
+      "location": "Paragraf tentang dana cadangan, kutipan Mazmur 34:8",
+      "severity": "major",
+      "source_quote": "“Blessed is the man that trusteth in Him” (Psalm 34:8).",
+      "suggested_fix": "Ganti kutipan tersebut menjadi “Berbahagialah orang yang percaya kepada-Nya” (Mazmur 34:8).",
+      "translation_quote": "“Berbahagialah orang yang berlindung pada-Nya” (Mazmur 34:8)."
+    }
+  ],
+  "outcome": "quality_rejection",
+  "reason": null,
+  "stage": "review1"
+}

@@ -1,0 +1,32 @@
+{
+  "received_at": "2026-12-30T06:44:32+00:00",
+  "response": {
+    "content": "{\"findings\":[{\"location\":\"Article HTML, reader letter from Florida\",\"severity\":\"major\",\"source_quote\":\"helped me see the importance of being ‘violent’ in order to receive God’s blessing on my life.\",\"suggested_fix\":\"Replace “kuwa ‘mwenye bidii’ ili nipokee” with “kutumia ‘nguvu’ ili nipokee” to preserve the source’s forceful, ‘violent’ wording.\",\"translation_quote\":\"kunisaidia kuona umuhimu wa kuwa ‘mwenye bidii’ ili nipokee baraka ya Mungu maishani mwangu.\"},{\"location\":\"Article HTML, image alt text\",\"severity\":\"minor\",\"source_quote\":\"Mailbox decorated with climbing flowers.\",\"suggested_fix\":\"Replace “maua ya mitambaa” with “mimea ya maua inayopanda” or another natural Kiswahili equivalent for climbing flowers.\",\"translation_quote\":\"Sanduku la barua lililopambwa kwa maua ya mitambaa.\"}],\"findings_complete\":true,\"passed\":false,\"score\":91}",
+    "content_bytes": 890,
+    "content_evidence_truncated": false,
+    "content_sha256": "f12e3cecabbd370b1bfe4097ab8b66c8f1457892da7ebda1559a264bfeb689b6",
+    "finish_reason": "stop",
+    "model": "gpt-6-luna",
+    "outcome": "structured_response",
+    "provider_failure": null,
+    "usage": {
+      "completion_tokens": 736,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 512,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 4450,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 3347,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 5186
+    }
+  },
+  "review_attempts": 1,
+  "stage": "review1",
+  "translation_attempts": 1
+}

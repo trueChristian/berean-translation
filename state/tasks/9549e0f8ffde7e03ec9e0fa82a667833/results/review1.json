@@ -1,0 +1,38 @@
+{
+  "provenance": {
+    "model": "gpt-6-luna",
+    "request_id": "84f24d9b-61f0-4a59-b75f-dfec3e3e0c05",
+    "response_id": "chatcmpl-F0hfWY9IoJ6FD7ofcn47udNtRvlni",
+    "usage": {
+      "completion_tokens": 753,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 631,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 3817,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 2714,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 4570
+    }
+  },
+  "received_at": "2026-12-30T06:44:41+00:00",
+  "result": {
+    "findings": [
+      {
+        "location": "Paragraph 8",
+        "severity": "major",
+        "source_quote": "“creation science and occult activities”",
+        "suggested_fix": "Replace „פעילויות נסתר” with „פעילויות אוקולטיות” or „פעילויות הקשורות לתורת הנסתר” to convey occult activities rather than merely hidden activities.",
+        "translation_quote": "„מדע הבריאה ופעילויות נסתר”"
+      }
+    ],
+    "findings_complete": true,
+    "passed": false,
+    "score": 93
+  }
+}

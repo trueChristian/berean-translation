@@ -1,0 +1,28 @@
+{
+  "findings": [
+    {
+      "location": "First paragraph after second image; paragraph beginning “Nu kommer vi till frågan”",
+      "severity": "major",
+      "source_quote": "Does she intercede for sinners, as stated in the well-known Catholic prayer?",
+      "suggested_fix": "Ändra till: ”Går hon i förbön för syndare, som det sägs i den välkända katolska bönen?”",
+      "translation_quote": "Ber hon för syndare, som det står i den välkända katolska bönen?"
+    },
+    {
+      "location": "Paragraph beginning “För det tredje, och mest kätterskt”",
+      "severity": "major",
+      "source_quote": "the belief that Mary intercedes for sinners",
+      "suggested_fix": "Ändra till: ”tron att Maria går i förbön för syndare”",
+      "translation_quote": "tron att Maria ber för syndare"
+    },
+    {
+      "location": "Sista stycket, Lukas 11:27–28-citatet",
+      "severity": "major",
+      "source_quote": "“Yea rather, blessed are they that hear the word of God, and keep it.”",
+      "suggested_fix": "Ändra citatets inledning till ”Ja, saliga är de som hör Guds ord och tar vara på det.”",
+      "translation_quote": "”Nej, saliga är de som hör Guds ord och tar vara på det.”"
+    }
+  ],
+  "outcome": "quality_rejection",
+  "reason": null,
+  "stage": "review1"
+}

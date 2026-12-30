@@ -1,0 +1,32 @@
+{
+  "received_at": "2026-12-30T06:44:26+00:00",
+  "response": {
+    "content": "{\"findings\":[{\"location\":\"HTML paragraph beginning “The body cannot wholly serve the Lord”\",\"severity\":\"major\",\"source_quote\":\"“the addiction of our affection”\",\"suggested_fix\":\"Replace “התמכרות של רגשותינו” with “ההיקשרות הממכרת שלנו” or another rendering that conveys attachment/affection, not emotions.\",\"translation_quote\":\"“התמכרות של רגשותינו”\"},{\"location\":\"HTML paragraph beginning “If we give our minds to being satisfied”\",\"severity\":\"major\",\"source_quote\":\"“our physical desire to be comforted by food”\",\"suggested_fix\":\"Replace “תשוקתו הגופנית של המזון לנחם אותנו” with “תשוקתנו הגופנית להתנחם באמצעות מזון” or equivalent.\",\"translation_quote\":\"“תשוקתו הגופנית של המזון לנחם אותנו”\"},{\"location\":\"HTML paragraph under heading “הניצחון”\",\"severity\":\"major\",\"source_quote\":\"“make not provision for the flesh, to fulfil the lusts thereof”\",\"suggested_fix\":\"Replace “ואל תדאגו לבשר כדי למלא את תאוותיו” with “ואל תספקו את צורכי הבשר כדי למלא את תאוותיו” or equivalent; the source says not to provide for the flesh, not not to worry about it.\",\"translation_quote\":\"“ואל תדאגו לבשר כדי למלא את תאוותיו”\"}],\"findings_complete\":true,\"passed\":false,\"score\":90}",
+    "content_bytes": 1462,
+    "content_evidence_truncated": false,
+    "content_sha256": "e7e15c37de47556035ec6428a92ee33ec4a5db03fc7cc16578c6e664c9f2494e",
+    "finish_reason": "stop",
+    "model": "gpt-6-luna",
+    "outcome": "structured_response",
+    "provider_failure": null,
+    "usage": {
+      "completion_tokens": 1143,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 803,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 10946,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 9843,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 12089
+    }
+  },
+  "review_attempts": 1,
+  "stage": "review1",
+  "translation_attempts": 1
+}

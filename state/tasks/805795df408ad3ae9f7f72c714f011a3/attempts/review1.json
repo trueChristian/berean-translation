@@ -1,0 +1,32 @@
+{
+  "received_at": "2026-12-30T06:44:27+00:00",
+  "response": {
+    "content": "{\"findings\":[{\"location\":\"HTML, paragraph 2\",\"severity\":\"minor\",\"source_quote\":\"Mary, according to church tradition, spent her early years in the Galilean town of Nazareth.\",\"suggested_fix\":\"Согласно церковному преданию, Мария провела детство в галилейском городе Назарете.\",\"translation_quote\":\"Согласно церковному преданию, Марию детство прошло в галилейском городе Назарете.\"},{\"location\":\"HTML, paragraph 13\",\"severity\":\"minor\",\"source_quote\":\"Therefore, removing the humanity of Christ negates His message of hope to a lost humanity.\",\"suggested_fix\":\"Следовательно, отрицание человеческой природы Христа лишает погибшее человечество Его вести надежды.\",\"translation_quote\":\"Следовательно, отрицание человеческой природы Христа лишает Его весть надежды погибшее человечество.\"},{\"location\":\"HTML, final paragraph\",\"severity\":\"minor\",\"source_quote\":\"“Yea rather, blessed are they that hear the word of God, and keep it.”\",\"suggested_fix\":\"«Но более того: блаженны слышащие слово Божие и соблюдающие его».\",\"translation_quote\":\"«Но Он сказал: блаженны слышащие слово Божие и соблюдающие его».\"}],\"findings_complete\":true,\"passed\":true,\"score\":96}",
+    "content_bytes": 1577,
+    "content_evidence_truncated": false,
+    "content_sha256": "d21f46159c5ee76a64699d743b2e35210071fc9429f35cda74d8951dfbf25a3d",
+    "finish_reason": "stop",
+    "model": "gpt-6-luna",
+    "outcome": "structured_response",
+    "provider_failure": null,
+    "usage": {
+      "completion_tokens": 1041,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 743,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 8595,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 7492,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 9636
+    }
+  },
+  "review_attempts": 1,
+  "stage": "review1",
+  "translation_attempts": 1
+}

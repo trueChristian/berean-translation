@@ -5,7 +5,6 @@
   "autonomous_recovery": false,
   "base_html_sha256": null,
   "base_metadata_sha256": null,
-  "batch": "03e1df3c8ab8438ca4ddbb47d2151044",
   "campaign": "auto-7b6003d0ed86329482c50ebb2647951fb6a770eaa0f8e522466c5afc2e0a1b2e",
   "created_at": "2026-12-04T12:24:36+00:00",
   "events": [
@@ -28,10 +27,45 @@
         },
         "total_tokens": 4926
       }
+    },
+    {
+      "model": "gpt-6-luna",
+      "stage": "review1",
+      "usage": {
+        "completion_tokens": 799,
+        "completion_tokens_details": {
+          "accepted_prediction_tokens": 0,
+          "audio_tokens": 0,
+          "reasoning_tokens": 512,
+          "rejected_prediction_tokens": 0
+        },
+        "prompt_tokens": 5210,
+        "prompt_tokens_details": {
+          "audio_tokens": 0,
+          "cache_write_tokens": 4107,
+          "cached_tokens": 1100
+        },
+        "total_tokens": 6009
+      }
     }
   ],
   "failure_kind": "structured_response",
-  "findings": [],
+  "findings": [
+    {
+      "location": "Pokok #7",
+      "severity": "major",
+      "source_quote": "“an high opinion of their Father’s love to them and of His being best able to judge what shall be good for them”",
+      "suggested_fix": "Ubah menjadi “keyakinan yang tinggi akan kasih ayah mereka kepada mereka dan bahwa ayah mereka paling mampu menilai apa yang baik bagi mereka” agar jelas bahwa yang dimaksud ialah ayah mereka, sebagaimana ditegaskan oleh “they must resign all to me” berikutnya.",
+      "translation_quote": "“keyakinan yang tinggi akan kasih Bapa mereka kepada mereka dan akan kemampuan-Nya yang paling baik untuk menilai apa yang akan baik bagi mereka”"
+    },
+    {
+      "location": "Pokok #10",
+      "severity": "major",
+      "source_quote": "“their consent unto the glorious articles of the New Covenant”",
+      "suggested_fix": "Ganti “Perjanjian Baru” dengan “Perjanjian yang Baru” agar tidak terbaca sebagai rujukan kepada kitab Perjanjian Baru; misalnya, “persetujuan mereka terhadap ketentuan-ketentuan mulia dalam Perjanjian yang Baru.”",
+      "translation_quote": "“persetujuan mereka terhadap pasal-pasal mulia dalam Perjanjian Baru”"
+    }
+  ],
   "id": "9a8d0f94a05bef2e82dde6bb91419328",
   "issue_id": "5f14401b-358f-4995-8dfe-a5c590c7cf33",
   "language": "ind",
@@ -120,11 +154,13 @@
     }
   },
   "protected": false,
+  "quality_score": 90,
   "rejection_reason": "Audit the full candidate against the authoritative English and substantiate each finding",
   "review_attempts": 1,
   "review_model": "gpt-6-luna",
+  "review_model_actual": "gpt-6-luna",
   "source_snapshot": "state/sources/bbc79b9e7e69b18a5cc2b20f755a60f39373bed9f0040fd137912b0bb6b55cd9.json",
-  "stage": "review1",
+  "stage": "correct",
   "stage_budget": {
     "initial_stage": "translate",
     "max_candidate_bytes": 120000,
@@ -138,7 +174,7 @@
     "total_reserved_usd": 0.087929,
     "version": 1
   },
-  "status": "in_batch",
+  "status": "queued",
   "translation_attempts": 1,
   "translation_key": "b97fa7bd2cdacb35b7bc2ba506990a4b222e31190c895ef672408c93dbb2ed75",
   "translation_model_actual": "gpt-6-luna"

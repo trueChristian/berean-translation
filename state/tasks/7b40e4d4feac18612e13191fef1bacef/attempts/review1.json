@@ -1,0 +1,32 @@
+{
+  "received_at": "2026-12-30T06:44:24+00:00",
+  "response": {
+    "content": "{\"findings\":[{\"location\":\"Paragraph 7\",\"severity\":\"minor\",\"source_quote\":\"I had never even questioned if it was wrong.\",\"suggested_fix\":\"Ik had me zelfs nooit afgevraagd of het verkeerd was.\",\"translation_quote\":\"Ik had er zelfs nooit aan getwijfeld of het verkeerd was.\"}],\"findings_complete\":true,\"passed\":true,\"score\":98}",
+    "content_bytes": 324,
+    "content_evidence_truncated": false,
+    "content_sha256": "47a400506594bed3839fda4a23d24added08758986beae6d7dc05541906e5940",
+    "finish_reason": "stop",
+    "model": "gpt-6-luna",
+    "outcome": "structured_response",
+    "provider_failure": null,
+    "usage": {
+      "completion_tokens": 686,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 590,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 4831,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 3728,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 5517
+    }
+  },
+  "review_attempts": 1,
+  "stage": "review1",
+  "translation_attempts": 1
+}

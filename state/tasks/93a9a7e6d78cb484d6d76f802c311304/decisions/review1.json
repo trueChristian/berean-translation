@@ -1,0 +1,14 @@
+{
+  "findings": [
+    {
+      "location": "Innledende bibelsitat, Romerne 5:17",
+      "severity": "major",
+      "source_quote": "For if by one man’s offence death reigned by one",
+      "suggested_fix": "For om døden hersket ved den enes overtredelse, skal de som tar imot en overflod av nåde og rettferdighetens gave, så mye mer herske i livet ved den ene, Jesus Kristus.",
+      "translation_quote": "For om døden hersket ved den enes overtredelse på grunn av én, skal de som tar imot en overflod av nåde og rettferdighetens gave, så mye mer herske i livet ved den ene, Jesus Kristus."
+    }
+  ],
+  "outcome": "quality_rejection",
+  "reason": null,
+  "stage": "review1"
+}

@@ -1,0 +1,38 @@
+{
+  "provenance": {
+    "model": "gpt-6-luna",
+    "request_id": "8f4bd839-62bc-4550-ad52-c72d29592532",
+    "response_id": "chatcmpl-F0hf5CRfVEawPPzBuG7csgrVUXstA",
+    "usage": {
+      "completion_tokens": 754,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 627,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 5256,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 4153,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 6010
+    }
+  },
+  "received_at": "2026-12-30T06:44:27+00:00",
+  "result": {
+    "findings": [
+      {
+        "location": "Point #6",
+        "severity": "minor",
+        "source_quote": "“have a deep impression made upon their minds by such things”",
+        "suggested_fix": "Replace “mambo hayo yafanye kumbukumbu ya kina akilini mwao” with “mambo hayo yaache athari ya kina akilini mwao.”",
+        "translation_quote": "“mambo hayo yafanye kumbukumbu ya kina akilini mwao”"
+      }
+    ],
+    "findings_complete": true,
+    "passed": true,
+    "score": 98
+  }
+}

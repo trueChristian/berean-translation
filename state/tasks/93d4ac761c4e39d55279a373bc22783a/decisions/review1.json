@@ -1,0 +1,14 @@
+{
+  "findings": [
+    {
+      "location": "Punkt 18 und der darin enthaltene Absatz über Haiti",
+      "severity": "major",
+      "source_quote": "“Some try to use the average life expectancy of the population in developing countries…”; “Average age is a very unreliable way…”; “the average age was 39 … it had risen to 54.”",
+      "suggested_fix": "Ersetze in Punkt 18 „durchschnittliches Alter“ beziehungsweise „Durchschnittsalter“ durch „durchschnittliche Lebenserwartung“ beziehungsweise „Lebenserwartung“, einschließlich der Angaben für Haiti: „Als ich 1997 nach Haiti zog, lag die durchschnittliche Lebenserwartung bei 39 Jahren. … war sie auf 54 Jahre gestiegen.“",
+      "translation_quote": "„Manche versuchen, anhand der durchschnittlichen Lebenserwartung der Bevölkerung in Entwicklungsländern …“; „Das Durchschnittsalter ist eine sehr unzuverlässige Methode …“; „Als ich 1997 nach Haiti zog, lag das Durchschnittsalter bei 39 Jahren. … war es auf 54 gestiegen.“"
+    }
+  ],
+  "outcome": "quality_rejection",
+  "reason": null,
+  "stage": "review1"
+}

@@ -1,0 +1,38 @@
+{
+  "provenance": {
+    "model": "gpt-6-luna",
+    "request_id": "1641b3e9-1bd3-454d-943e-c94e64a1fc0b",
+    "response_id": "chatcmpl-F0hfDUiwrmGlGFvplvwFxf8ixS2nC",
+    "usage": {
+      "completion_tokens": 741,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 620,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 7032,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 5929,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 7773
+    }
+  },
+  "received_at": "2026-12-30T06:44:27+00:00",
+  "result": {
+    "findings": [
+      {
+        "location": "Article paragraph beginning “Vi har beslutat att hjälpa till…”",
+        "severity": "minor",
+        "source_quote": "“help with an outreach church in Shelbyville”",
+        "suggested_fix": "“hjälpa till i en församling med utåtriktat arbete i Shelbyville”",
+        "translation_quote": "“hjälpa till i en utåtriktad församling i Shelbyville”"
+      }
+    ],
+    "findings_complete": true,
+    "passed": true,
+    "score": 98
+  }
+}

@@ -1,0 +1,45 @@
+{
+  "provenance": {
+    "model": "gpt-6-luna",
+    "request_id": "817f6c74-a3f6-4081-ad4f-db4d1ea48a5d",
+    "response_id": "chatcmpl-F0hfFQJAcE86jETdTnoqHl75ClhLN",
+    "usage": {
+      "completion_tokens": 702,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 512,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 2883,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 1780,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 3585
+    }
+  },
+  "received_at": "2026-12-30T06:44:44+00:00",
+  "result": {
+    "findings": [
+      {
+        "location": "Poem, line beginning “The swing is a vine”",
+        "severity": "minor",
+        "source_quote": "The swing is a vine from a nearby tree,",
+        "suggested_fix": "Bembea yao ni liana kutoka kwenye mti ulio karibu,",
+        "translation_quote": "Bembea yao ni mzabibu kutoka kwenye mti ulio karibu,"
+      },
+      {
+        "location": "Poem, line beginning “No need for a vacuum”",
+        "severity": "minor",
+        "source_quote": "No need for a vacuum, a palm branch will do;",
+        "suggested_fix": "Hakuna haja ya kisafishaji cha utupu, tawi la mtende litatosha;",
+        "translation_quote": "Hakuna haja ya kisafishaji cha utupu, tawi la mnazi litatosha;"
+      }
+    ],
+    "findings_complete": true,
+    "passed": true,
+    "score": 97
+  }
+}

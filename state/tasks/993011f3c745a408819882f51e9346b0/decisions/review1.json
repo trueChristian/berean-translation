@@ -1,0 +1,21 @@
+{
+  "findings": [
+    {
+      "location": "HTML, Absatz 4; Zitat von Dr. Waldron",
+      "severity": "major",
+      "source_quote": "“We are fearfully and wonderfully made,”",
+      "suggested_fix": "„Wir sind auf ehrfurchtgebietende und wunderbare Weise geschaffen“,",
+      "translation_quote": "„Wir sind auf furchtbare und wunderbare Weise geschaffen“"
+    },
+    {
+      "location": "Titel und Abschnitt",
+      "severity": "minor",
+      "source_quote": "title: “From the Editor”; section: “From the EDITOR”",
+      "suggested_fix": "title: „Vom Herausgeber“; section: „Vom HERAUSGEBER“",
+      "translation_quote": "title: „Aus dem Herausgeber“; section: „Aus dem EDITOR“"
+    }
+  ],
+  "outcome": "quality_rejection",
+  "reason": null,
+  "stage": "review1"
+}
