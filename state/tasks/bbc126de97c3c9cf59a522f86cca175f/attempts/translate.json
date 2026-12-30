@@ -1,0 +1,32 @@
+{
+  "received_at": "2026-12-30T12:19:32+00:00",
+  "response": {
+    "content": "{\"html\":\"<article data-article-id=\\\"90180fb7-c941-483c-a4e1-8d45335b1131\\\">\\n  <blockquote>\\n    <p><em>Denn wenn durch die Übertretung des einen der Tod durch den einen geherrscht hat, um wie viel mehr werden die, die Überfluss an Gnade und an der Gabe der Gerechtigkeit empfangen, durch den einen, Jesus Christus, im Leben herrschen.</em><br>\\n    Römer 5:17</p>\\n  </blockquote>\\n\\n  <div class=\\\"lyrics\\\">\\n    <p>Triumphierst du, mein Bruder,<br>\\n    über diese sündige Welt?<br>\\n    Herrscht Jesus in dir,<br>\\n    in jedem Sturm der Trübsal?</p>\\n\\n    <p><em>Refrain</em><br>\\n    Ich herrsche, herrsche selig,<br>\\n    hoch über dieser Welt im Streit;<br>\\n    in meinem seligen, liebenden Heiland<br>\\n    herrsche ich in diesem Leben.</p>\\n\\n    <p>Den Einen begrüßen wir als unsterblichen König,<br>\\n    er hat Erde und Hölle bezwungen;<br>\\n    und da er uns seine Herrlichkeit vermacht,<br>\\n    sind auch wir gesalbte Könige.</p>\\n\\n    <p>Sollen wir uns also von der Sünde demütigen lassen?<br>\\n    Müssen wir irgendeinem Feind nachgeben?<br>\\n    Nein, durch die Gabe des Himmels herrschen wir<br>\\n    über alles hier auf Erden.</p>\\n\\n    <p>O, welch eine Gnade und hohe Erhebung,<br>\\n    dass ich in Jesus<br>\\n    aus der Sünde zu königlicher Ehre erhoben werde,<br>\\n    ja, Herr, mit dir herrsche.</p>\\n\\n    <p>Dieses ganze Leben ist seliger Sonnenschein,<br>\\n    die Erde liegt uns zu Füßen;<br>\\n    der Himmel ergießt seine reichsten Segnungen<br>\\n    rings um unseren vollkommenen Thron der Liebe.</p>\\n\\n    <p>Dann werden wir die Geschichte besingen und ausrufen,<br>\\n    vom wundersamen göttlichen Blut;<br>\\n    volle Erlösung, Herrlichkeit, Herrlichkeit!<br>\\n    Ich herrsche allezeit.</p>\\n  </div>\\n</article>\\n\",\"section\":null,\"subtitle\":null,\"title\":\"Herrschen in diesem Leben\"}",
+    "content_bytes": 1847,
+    "content_evidence_truncated": false,
+    "content_sha256": "eae0d704cd000373b6ab7dab860533c4c08ac5eaa93d16644a66c27cedc29ba6",
+    "finish_reason": "stop",
+    "model": "gpt-6-luna",
+    "outcome": "structured_response",
+    "provider_failure": null,
+    "usage": {
+      "completion_tokens": 575,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 0,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 1328,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 1325,
+        "cached_tokens": 0
+      },
+      "total_tokens": 1903
+    }
+  },
+  "review_attempts": 0,
+  "stage": "translate",
+  "translation_attempts": 1
+}

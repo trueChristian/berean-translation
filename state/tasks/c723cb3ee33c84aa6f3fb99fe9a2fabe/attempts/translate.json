@@ -1,0 +1,32 @@
+{
+  "received_at": "2026-12-30T12:19:35+00:00",
+  "response": {
+    "content": "{\"html\":\"<article data-article-id=\\\"cba5e203-d81e-40a3-a3be-690c4de11399\\\">\\n  <figure><img src=\\\"/images/articles/cba5e203-d81e-40a3-a3be-690c4de11399-1.jpg\\\" alt=\\\"Χιονισμένοι ορεινοί γκρεμοί πάνω από τις σκοτεινές κορυφές αειθαλών δέντρων.\\\"></figure>\\n  <p class=\\\"poem\\\"><strong>Στέκομαι, Κύριε·<br>Μια ομίχλη θολώνει το βλέμμα μου.<br>Απόκρημνοι, κοφτερά οδοντωτοί βράχοι, μπροστά, αριστερά και δεξιά,<br>χαμηλοί, σκοτεινοί, πελώριοι, μέσα στη νύχτα.<br>Πού είναι ο δρόμος;</strong></p>\\n  <p class=\\\"poem\\\"><strong>Στέκομαι, Κύριε·<br>Ο μαύρος βράχος με κλείνει από πίσω.<br>Πάνω από το κεφάλι μου ένας άνεμος που βογκάει<br>παγώνει και βαραίνει την καρδιά και τον νου.<br>Φοβάμαι!</strong></p>\\n  <p class=\\\"poem\\\"><strong>Μου απάντησε, κι στο πρόσωπό Του<br>μια έκφραση χάρης ανείπωτη,<br>αγάπης τέλειας, γεμάτης κατανόηση,<br>που έσβησε κάθε μου παράπονο.</strong></p>\\n  <p class=\\\"poem\\\"><strong>Στέκομαι, Κύριε·<br>Αφού μίλησες, Κύριε, βλέπω:<br>Με έχεις περικυκλώσει — αυτοί οι βράχοι είσαι Εσύ!<br>Και, αφού η αγάπη Σου με περικλείει,<br>στέκομαι και τραγουδώ.</strong></p>\\n</article>\\n\",\"section\":null,\"subtitle\":null,\"title\":\"Στέκομαι\"}",
+    "content_bytes": 1725,
+    "content_evidence_truncated": false,
+    "content_sha256": "c67e94266ff1f61ba371c359be13a3ec0c8af94f270cb8aaf1d87db27517f817",
+    "finish_reason": "stop",
+    "model": "gpt-6-luna",
+    "outcome": "structured_response",
+    "provider_failure": null,
+    "usage": {
+      "completion_tokens": 766,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 250,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 1162,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 1159,
+        "cached_tokens": 0
+      },
+      "total_tokens": 1928
+    }
+  },
+  "review_attempts": 0,
+  "stage": "translate",
+  "translation_attempts": 1
+}

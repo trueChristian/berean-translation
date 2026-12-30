@@ -1,0 +1,32 @@
+{
+  "received_at": "2026-12-30T12:19:30+00:00",
+  "response": {
+    "content": "{\"html\":\"<article data-article-id=\\\"7a66963a-8f7e-4083-bed3-227b354fae1b\\\">\\n  <figure>\\n    <img src=\\\"/images/articles/7a66963a-8f7e-4083-bed3-227b354fae1b-1.jpg\\\" alt=\\\"Ein Sonnenuntergang, eingerahmt von Bäumen, mit einer undeutlichen Gestalt am Kreuz.\\\">\\n  </figure>\\n  <p class=\\\"poem\\\">Da schrien die Juden: „Lasst <strong>Gott</strong> kreuzigen.<br>\\n  <strong>Gottes</strong> Blut komme über uns und unsere Kinder.“<br>\\n  Da nahmen die Soldaten <strong>Gott</strong> und zogen Ihm die Kleider aus.<br>\\n  Sie legten <strong>Gott</strong> ein scharlachrotes Spottgewand um.<br>\\n  Sie drückten <strong>Gott</strong> eine Dornenkrone auf das Haupt.<br>\\n  Und legten Ihm ein Rohr als Zepter in die rechte Hand.<br>\\n  Sie beugten vor <strong>Gott</strong> das Knie und verspotteten Ihn.<br>\\n  Sie spuckten <strong>Gott</strong> ins Gesicht und schlugen Ihn auf den Kopf.<br>\\n  Und dann führten sie <strong>Gott</strong> fort und kreuzigten Ihn.<br>\\n  Viele, die vorübergingen, verhöhnten <strong>Gott</strong> und schüttelten den Kopf.<br>\\n  Und Finsternis lag über dem ganzen Land.<br>\\n  Da rief <strong>Gott</strong> mit lauter Stimme: „<strong>Es ist vollbracht</strong>.“</p>\\n</article>\\n\",\"section\":null,\"subtitle\":null,\"title\":\"Sie kreuzigten Gott\"}",
+    "content_bytes": 1287,
+    "content_evidence_truncated": false,
+    "content_sha256": "cb12e1c94fa1802d81b9596c7c8217571f6caba31fe52f6fb53831ba8f4ad05a",
+    "finish_reason": "stop",
+    "model": "gpt-6-luna",
+    "outcome": "structured_response",
+    "provider_failure": null,
+    "usage": {
+      "completion_tokens": 765,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 314,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 1190,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 1187,
+        "cached_tokens": 0
+      },
+      "total_tokens": 1955
+    }
+  },
+  "review_attempts": 0,
+  "stage": "translate",
+  "translation_attempts": 1
+}

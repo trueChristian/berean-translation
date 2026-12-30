@@ -1,0 +1,32 @@
+{
+  "received_at": "2026-12-30T12:19:29+00:00",
+  "response": {
+    "content": "{\"html\":\"<article data-article-id=\\\"cba5e203-d81e-40a3-a3be-690c4de11399\\\">\\n  <figure><img src=\\\"/images/articles/cba5e203-d81e-40a3-a3be-690c4de11399-1.jpg\\\" alt=\\\"어두운 상록수 꼭대기 위로 눈 덮인 산의 절벽이 솟아 있다.\\\"></figure>\\n  <p class=\\\"poem\\\"><strong>주님, 저는 서 있습니다;<br>안개가 앞을 가려 보이지 않습니다.<br>앞에도 왼쪽에도 오른쪽에도 가파르고 험한 바위들,<br>밤 속에 낮고 어둡고 거대하게 자리합니다.<br>길은 어디에 있습니까?</strong></p>\\n  <p class=\\\"poem\\\"><strong>주님, 저는 서 있습니다;<br>뒤에서는 검은 바위가 저를 에워쌉니다.<br>머리 위로 신음하는 바람이 불어와<br>마음과 생각을 얼리고 짓누릅니다.<br>두렵습니다!</strong></p>\\n  <p class=\\\"poem\\\"><strong>그분은 제게 대답하셨고, 그분의 얼굴에는<br>형언할 수 없는 은혜의 표정이 어려 있었습니다.<br>온전하고 이해심 깊은 사랑의 표정,<br>그 사랑은 제 모든 불평을 씻어 주었습니다.</strong></p>\\n  <p class=\\\"poem\\\"><strong>주님, 저는 서 있습니다;<br>주님께서 말씀하셨으니 이제 저는 봅니다.<br>주님께서 저를 에워싸셨으니—이 바위들이 바로 주님이십니다!<br>그리고 주님의 사랑이 저를 둘러싸고 있으니,<br>저는 서서 노래합니다.</strong></p>\\n</article>\\n\",\"section\":null,\"subtitle\":null,\"title\":\"저는 서 있습니다\"}",
+    "content_bytes": 1485,
+    "content_evidence_truncated": false,
+    "content_sha256": "861a1fbe4882dfa2fc2dc7a1c66e428eaa7fa013fe57b46bd40a84afed87b1b6",
+    "finish_reason": "stop",
+    "model": "gpt-6-luna",
+    "outcome": "structured_response",
+    "provider_failure": null,
+    "usage": {
+      "completion_tokens": 603,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 142,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 1161,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 1158,
+        "cached_tokens": 0
+      },
+      "total_tokens": 1764
+    }
+  },
+  "review_attempts": 0,
+  "stage": "translate",
+  "translation_attempts": 1
+}
