@@ -78,11 +78,22 @@
   "id": "805ac1d112bf49d484eb8c8e319737f6",
   "input_file_id": "file-M7XU6kwF1zZowRUqLfFFig",
   "model": "gpt-6-luna",
+  "monthly_budget_reservations": [
+    {
+      "amount_usd": "0.294690",
+      "payload_sha256": "38e0fa09325d5b6c38bd7b52ce54613c5833eda76cf250c6cbdc0c2baba01326",
+      "period": "2026-12",
+      "policy": "owner-2026-12-10-monthly-paced-spending",
+      "reserved_at": "2026-12-30T12:36:53+00:00",
+      "version": 1
+    }
+  ],
   "payload_sha256": "38e0fa09325d5b6c38bd7b52ce54613c5833eda76cf250c6cbdc0c2baba01326",
   "remote_id": null,
   "reserved_usd": 0.29469,
   "stage": "review1",
-  "status": "prepared",
+  "status": "submitting",
+  "submission_started_at": "2026-12-30T12:36:54+00:00",
   "tasks": [
     "b111d6cf2d3aca541831a78f1793d5e2",
     "b14459bf44f2b424d0975ce9bf09d4e1",
