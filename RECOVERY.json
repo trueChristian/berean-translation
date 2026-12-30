@@ -3,9 +3,9 @@
   "automatic_enabled": true,
   "automatic_policy_version": 3,
   "budget_enforcement": "monthly_calendar_pacing",
-  "committed_usd": 2821.929707,
+  "committed_usd": 2821.383032,
   "counts": {
-    "active": 10974,
+    "active": 10973,
     "already_translated": 106,
     "human_reviewed_or_edited_protected": 2
   },
@@ -15220,14 +15220,6 @@
       "language": "cmn",
       "latest_task": "eceb778e3b6a2cb4f4aec0550696db52",
       "processing_status": "queued",
-      "reason": "active"
-    },
-    {
-      "accepted_cycles": 1,
-      "article_id": "6f2a677e-f161-4cf2-af5d-58fb97254702",
-      "language": "cmn",
-      "latest_task": "895ba404d78b1aebcbc776abf0823c7a",
-      "processing_status": "in_batch",
       "reason": "active"
     },
     {
@@ -33163,7 +33155,7 @@
       "article_id": "7ce3bf43-b279-45a5-9805-11db5429a89e",
       "language": "heb",
       "latest_task": "8197dd48fe070ef608e25e761684e251",
-      "processing_status": "queued",
+      "processing_status": "in_batch",
       "reason": "active"
     },
     {
@@ -34315,7 +34307,7 @@
       "article_id": "c0c54efd-2fe8-4f0d-9231-f961f3b114c2",
       "language": "heb",
       "latest_task": "24578964baad49d4b373dd59ffa9338d",
-      "processing_status": "queued",
+      "processing_status": "in_batch",
       "reason": "active"
     },
     {
@@ -88672,7 +88664,7 @@
     }
   ],
   "monthly_budget_usd": 120.0,
-  "settled_unused_usd": 3056.216556,
+  "settled_unused_usd": 3056.763231,
   "source_revision": "d9c815975966c7850cf4b10ad7245f8526f2a5a1",
   "spending_policy": "owner-2026-12-10-monthly-paced-spending",
   "usage_description": "Provider-reported usage priced at frozen rates; not invoice reconciliation"
