@@ -5,7 +5,6 @@
   "autonomous_recovery": false,
   "base_html_sha256": null,
   "base_metadata_sha256": null,
-  "batch": "805ac1d112bf49d484eb8c8e319737f6",
   "campaign": "auto-7b6003d0ed86329482c50ebb2647951fb6a770eaa0f8e522466c5afc2e0a1b2e",
   "created_at": "2026-12-04T12:24:35+00:00",
   "events": [
@@ -28,10 +27,39 @@
         },
         "total_tokens": 3035
       }
+    },
+    {
+      "model": "gpt-6-luna",
+      "stage": "review1",
+      "usage": {
+        "completion_tokens": 694,
+        "completion_tokens_details": {
+          "accepted_prediction_tokens": 0,
+          "audio_tokens": 0,
+          "reasoning_tokens": 582,
+          "rejected_prediction_tokens": 0
+        },
+        "prompt_tokens": 3389,
+        "prompt_tokens_details": {
+          "audio_tokens": 0,
+          "cache_write_tokens": 2286,
+          "cached_tokens": 1100
+        },
+        "total_tokens": 4083
+      }
     }
   ],
   "failure_kind": "structured_response",
-  "findings": [],
+  "findings": [
+    {
+      "location": "Article, paragraph 9",
+      "severity": "minor",
+      "source_quote": "they arrived at the folks’ place where they were planning to stay for the night.",
+      "suggested_fix": "En liten stund före middagstid kom de fram till familjen de skulle bo hos över natten.",
+      "translation_quote": "kom de fram till stället där de skulle övernatta."
+    }
+  ],
+  "finished_at": "2026-12-30T12:57:25+00:00",
   "id": "b1ee10bf490472ab2032ff64cca52bca",
   "issue_id": "5b37aca8-4c81-5079-80f9-33af1c139beb",
   "language": "swe",
@@ -120,9 +148,11 @@
     }
   },
   "protected": false,
+  "quality_score": 98,
   "rejection_reason": "Audit the full candidate against the authoritative English and substantiate each finding",
   "review_attempts": 1,
   "review_model": "gpt-6-luna",
+  "review_model_actual": "gpt-6-luna",
   "source_snapshot": "state/sources/e65240cbd5fe13dc091157f79bcd228908de8cb5414db3906db6962e5597a285.json",
   "stage": "review1",
   "stage_budget": {
@@ -138,7 +168,7 @@
     "total_reserved_usd": 0.086829,
     "version": 1
   },
-  "status": "in_batch",
+  "status": "complete",
   "translation_attempts": 1,
   "translation_key": "985fbe25e3f7a40e65a565cf4589bca26943e4be5ebace1a9bc243969cac321f",
   "translation_model_actual": "gpt-6-luna"

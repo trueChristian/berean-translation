@@ -1,0 +1,14 @@
+{
+  "findings": [
+    {
+      "location": "HTML, paragraph beginning “You will never put on the humility…”",
+      "severity": "major",
+      "source_quote": "“the contempt for self-glory and the reproach of the cross”",
+      "suggested_fix": "Change “क्रूस की निन्दा” to “क्रूस का अपमान” or “क्रूस की निन्दा सहना” so it conveys enduring the reproach of the cross, not condemning the cross.",
+      "translation_quote": "“आत्म-महिमा के तिरस्कार और क्रूस की निन्दा”"
+    }
+  ],
+  "outcome": "quality_rejection",
+  "reason": null,
+  "stage": "review1"
+}

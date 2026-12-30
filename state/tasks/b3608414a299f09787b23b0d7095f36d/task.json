@@ -5,7 +5,6 @@
   "autonomous_recovery": false,
   "base_html_sha256": null,
   "base_metadata_sha256": null,
-  "batch": "805ac1d112bf49d484eb8c8e319737f6",
   "campaign": "auto-7b6003d0ed86329482c50ebb2647951fb6a770eaa0f8e522466c5afc2e0a1b2e",
   "created_at": "2026-12-04T12:24:35+00:00",
   "events": [
@@ -28,10 +27,46 @@
         },
         "total_tokens": 5487
       }
+    },
+    {
+      "model": "gpt-6-luna",
+      "stage": "review1",
+      "usage": {
+        "completion_tokens": 175,
+        "completion_tokens_details": {
+          "accepted_prediction_tokens": 0,
+          "audio_tokens": 0,
+          "reasoning_tokens": 0,
+          "rejected_prediction_tokens": 0
+        },
+        "prompt_tokens": 5767,
+        "prompt_tokens_details": {
+          "audio_tokens": 0,
+          "cache_write_tokens": 4664,
+          "cached_tokens": 1100
+        },
+        "total_tokens": 5942
+      }
     }
   ],
   "failure_kind": "structured_response",
-  "findings": [],
+  "findings": [
+    {
+      "location": "Article body, paragraph beginning “In the past two thousand years”",
+      "severity": "minor",
+      "source_quote": "“Many different ethnos or people groups”",
+      "suggested_fix": "Vertaal dit bijvoorbeeld als “Veel verschillende etnische groepen of volken”.",
+      "translation_quote": "“Veel verschillende etnische groepen of volken”"
+    },
+    {
+      "location": "Article body, paragraph beginning “As the decades, and even centuries rolled by”",
+      "severity": "minor",
+      "source_quote": "“Whosoever lives in community shall be saved.”",
+      "suggested_fix": "Overweeg “Wie in gemeenschap leeft, zal gered worden” voor de algemene formulering van het Engels.",
+      "translation_quote": "“wie in gemeenschap leeft, zal gered worden”"
+    }
+  ],
+  "finished_at": "2026-12-30T12:57:25+00:00",
   "id": "b3608414a299f09787b23b0d7095f36d",
   "issue_id": "5a267233-b126-4092-a82b-2cd2ed4884af",
   "language": "nld",
@@ -120,9 +155,11 @@
     }
   },
   "protected": false,
+  "quality_score": 98,
   "rejection_reason": "Audit the full candidate against the authoritative English and substantiate each finding",
   "review_attempts": 1,
   "review_model": "gpt-6-luna",
+  "review_model_actual": "gpt-6-luna",
   "source_snapshot": "state/sources/9914681793eb61e6ad70e75a05757514d344977c4ef36a6f329cd81373352df8.json",
   "stage": "review1",
   "stage_budget": {
@@ -138,7 +175,7 @@
     "total_reserved_usd": 0.088505,
     "version": 1
   },
-  "status": "in_batch",
+  "status": "complete",
   "translation_attempts": 1,
   "translation_key": "aee563d4e51bcbea4dfb1c6c378f883ed6d03701d1b012873b62b0365ad9d924",
   "translation_model_actual": "gpt-6-luna"

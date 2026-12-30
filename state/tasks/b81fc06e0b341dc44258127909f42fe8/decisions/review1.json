@@ -1,0 +1,21 @@
+{
+  "findings": [
+    {
+      "location": "Opening paragraph, article title in body",
+      "severity": "major",
+      "source_quote": "We have entitled the article accordingly—The Sisters Holy Desires.",
+      "suggested_fix": "Replace the English title with the Italian title already used in the metadata: <em>Abbiamo intitolato l’articolo di conseguenza: </em>I santi desideri delle sorelle.",
+      "translation_quote": "Abbiamo intitolato l’articolo di conseguenza: The Sisters Holy Desires."
+    },
+    {
+      "location": "v. 22, Scripture quotation",
+      "severity": "major",
+      "source_quote": "She maketh herself coverings of tapestry: her clothing is silk and purple.",
+      "suggested_fix": "Translate the verse preserving both the tapestry coverings and the silk garments, for example: «Si fa delle coperte di tessuto lavorato; le sue vesti sono di seta e di porpora.»",
+      "translation_quote": "Si fa delle coperte; le sue vesti sono di lino fino e di porpora."
+    }
+  ],
+  "outcome": "quality_rejection",
+  "reason": null,
+  "stage": "review1"
+}

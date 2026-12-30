@@ -1,0 +1,21 @@
+{
+  "findings": [
+    {
+      "location": "2 Timotheo 2:19 quotation",
+      "severity": "major",
+      "source_quote": "“every one that nameth the name of Christ”",
+      "suggested_fix": "Replace “Kila alitajaye jina la Bwana” with “Kila alitajaye jina la Kristo” to preserve the source’s wording and reference to Christ.",
+      "translation_quote": "“Kila alitajaye jina la Bwana”"
+    },
+    {
+      "location": "Title",
+      "severity": "minor",
+      "source_quote": "The Vibrant, Organic Church",
+      "suggested_fix": "Include the meaning of “Vibrant,” for example: “Kanisa Changamfu la Kilimo-Hai.”",
+      "translation_quote": "Kanisa Hai la Kilimo-Hai"
+    }
+  ],
+  "outcome": "quality_rejection",
+  "reason": null,
+  "stage": "review1"
+}

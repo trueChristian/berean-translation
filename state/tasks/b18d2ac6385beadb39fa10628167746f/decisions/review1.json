@@ -1,0 +1,21 @@
+{
+  "findings": [
+    {
+      "location": "Parágrafo iniciado por “Meu coração se alegra”",
+      "severity": "minor",
+      "source_quote": "My heart is comforted whenever I am privileged to meet fellow travelers such as these.",
+      "suggested_fix": "Meu coração é consolado sempre que tenho o privilégio de encontrar companheiros de jornada como estes.",
+      "translation_quote": "Meu coração se alegra sempre que tenho o privilégio de encontrar companheiros de jornada como estes."
+    },
+    {
+      "location": "Item da lista iniciado por “amam os filhos”",
+      "severity": "minor",
+      "source_quote": "Mothers delight in filling their place, created by God.",
+      "suggested_fix": "As mães se alegram em ocupar o lugar que Deus criou para elas.",
+      "translation_quote": "As mães se alegram em preencher o lugar que Deus lhes designou."
+    }
+  ],
+  "outcome": "quality_pass",
+  "reason": null,
+  "stage": "review1"
+}

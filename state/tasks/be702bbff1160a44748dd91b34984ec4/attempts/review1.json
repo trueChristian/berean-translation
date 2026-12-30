@@ -1,0 +1,32 @@
+{
+  "received_at": "2026-12-30T12:57:29+00:00",
+  "response": {
+    "content": "{\"findings\":[{\"location\":\"title\",\"severity\":\"minor\",\"source_quote\":\"They Crucified God\",\"suggested_fix\":\"Walisulubisha Mungu\",\"translation_quote\":\"Walimwua Mungu Msalabani\"}],\"findings_complete\":true,\"passed\":true,\"score\":97}",
+    "content_bytes": 225,
+    "content_evidence_truncated": false,
+    "content_sha256": "b9354b16c3a2c8fffff624bded7f341092aa4b467eeb16b1a277c2683c48b8b8",
+    "finish_reason": "stop",
+    "model": "gpt-6-luna",
+    "outcome": "structured_response",
+    "provider_failure": null,
+    "usage": {
+      "completion_tokens": 499,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 426,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 2016,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 913,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 2515
+    }
+  },
+  "review_attempts": 1,
+  "stage": "review1",
+  "translation_attempts": 1
+}

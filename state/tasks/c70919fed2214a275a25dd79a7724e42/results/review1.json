@@ -1,0 +1,38 @@
+{
+  "provenance": {
+    "model": "gpt-6-luna",
+    "request_id": "62389c1c-a40c-4b38-9003-3321d480512c",
+    "response_id": "chatcmpl-F0nDkpud4YOsxhMUdnlvMzPqr18nt",
+    "usage": {
+      "completion_tokens": 528,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 429,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 4138,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 3035,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 4666
+    }
+  },
+  "received_at": "2026-12-30T12:57:31+00:00",
+  "result": {
+    "findings": [
+      {
+        "location": "Párrafo 2",
+        "severity": "minor",
+        "source_quote": "They had a very nice farm, house, and animals",
+        "suggested_fix": "Tenían una granja muy bonita, una casa muy bonita y animales muy bonitos",
+        "translation_quote": "Tenían una granja, una casa y animales muy bonitos"
+      }
+    ],
+    "findings_complete": true,
+    "passed": true,
+    "score": 99
+  }
+}

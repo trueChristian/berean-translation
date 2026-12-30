@@ -1,0 +1,32 @@
+{
+  "received_at": "2026-12-30T12:57:29+00:00",
+  "response": {
+    "content": "{\"findings\":[{\"location\":\"Opening paragraph\",\"severity\":\"major\",\"source_quote\":\"“how many sermons I get while conducting family devotions”\",\"suggested_fix\":\"Replace “οικογενειακές devotions” with “οικογενειακές ώρες λατρείας” (or another natural Greek equivalent).\",\"translation_quote\":\"“πόσα κηρύγματα λαμβάνω όταν κάνω οικογενειακές devotions”\"},{\"location\":\"Final paragraph\",\"severity\":\"major\",\"source_quote\":\"“the Apostle Paul when he was lost at sea for fourteen days”\",\"suggested_fix\":\"Replace “όταν ναυαγός στη θάλασσα επί δεκατέσσερις ημέρες” with “όταν βρέθηκε χαμένος στη θάλασσα επί δεκατέσσερις ημέρες” to avoid stating that he was shipwrecked during that period.\",\"translation_quote\":\"“του αποστόλου Παύλου, όταν ναυαγός στη θάλασσα επί δεκατέσσερις ημέρες”\"}],\"findings_complete\":true,\"passed\":false,\"score\":91}",
+    "content_bytes": 1087,
+    "content_evidence_truncated": false,
+    "content_sha256": "c706365234c92e85a9b279f6db2dcbc2ddf8d1036e982c9b99829335bf915ae7",
+    "finish_reason": "stop",
+    "model": "gpt-6-luna",
+    "outcome": "structured_response",
+    "provider_failure": null,
+    "usage": {
+      "completion_tokens": 817,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 565,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 5260,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 4157,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 6077
+    }
+  },
+  "review_attempts": 1,
+  "stage": "review1",
+  "translation_attempts": 1
+}

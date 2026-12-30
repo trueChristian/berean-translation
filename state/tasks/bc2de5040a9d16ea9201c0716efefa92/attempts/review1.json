@@ -1,0 +1,32 @@
+{
+  "received_at": "2026-12-30T12:57:28+00:00",
+  "response": {
+    "content": "{\"findings\":[{\"location\":\"blockquote, Isaiah 6:8, first quotation\",\"severity\":\"major\",\"source_quote\":\"“whom shall I send, and who will go for us?”\",\"suggested_fix\":\"«مَن أُرسِلُ؟ ومَن يذهب من أجلنا؟»\",\"translation_quote\":\"«من أُرسل؟ ومن يذهب من أجلنا؟»\"},{\"location\":\"Poem, line beginning “The swing is a vine”\",\"severity\":\"minor\",\"source_quote\":\"The swing is a vine from a nearby tree,\",\"suggested_fix\":\"الأرجوحة من كرمةٍ متدلية من شجرة قريبة،\",\"translation_quote\":\"الأرجوحة غصن متدلٍ من شجرة قريبة،\"}],\"findings_complete\":true,\"passed\":false,\"score\":93}",
+    "content_bytes": 678,
+    "content_evidence_truncated": false,
+    "content_sha256": "39c1dc3fb4abcf8fed4b224c45a11a90447c06020b9e8c0e825298cea643328a",
+    "finish_reason": "stop",
+    "model": "gpt-6-luna",
+    "outcome": "structured_response",
+    "provider_failure": null,
+    "usage": {
+      "completion_tokens": 1172,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 984,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 2841,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 1738,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 4013
+    }
+  },
+  "review_attempts": 1,
+  "stage": "review1",
+  "translation_attempts": 1
+}

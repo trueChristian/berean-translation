@@ -1,0 +1,14 @@
+{
+  "findings": [
+    {
+      "location": "Opening paragraph",
+      "severity": "minor",
+      "source_quote": "“a free flow of edification, inspiration, and burden”",
+      "suggested_fix": "Replace « sujets de prière » with « fardeaux spirituels » to preserve the source’s reference to shared burdens without narrowing it to prayer topics.",
+      "translation_quote": "« un libre échange d’édification, d’inspiration et de sujets de prière »"
+    }
+  ],
+  "outcome": "quality_pass",
+  "reason": null,
+  "stage": "review1"
+}

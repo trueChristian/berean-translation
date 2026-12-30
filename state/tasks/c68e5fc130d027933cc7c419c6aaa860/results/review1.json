@@ -1,0 +1,38 @@
+{
+  "provenance": {
+    "model": "gpt-6-luna",
+    "request_id": "266ab835-2037-479f-8d64-d500e4833a77",
+    "response_id": "chatcmpl-F0nDUeGfLKpUbMKUkGRcpaAFengde",
+    "usage": {
+      "completion_tokens": 679,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 512,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 4863,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 3760,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 5542
+    }
+  },
+  "received_at": "2026-12-30T12:57:31+00:00",
+  "result": {
+    "findings": [
+      {
+        "location": "Paragraph beginning «إذًا، من هم؟ وما اسمهم؟»",
+        "severity": "minor",
+        "source_quote": "As the Spirit of Christ broods over the world stirring and drawing out a people who will love Him with all their heart, and walk in His ways.",
+        "suggested_fix": "Replace «فالروح المسيح يحوم فوق العالم» with «فروح المسيح يحوم فوق العالم» to express “the Spirit of Christ” in natural Arabic.",
+        "translation_quote": "فالروح المسيح يحوم فوق العالم، ويحرّك شعبًا ويجتذبه، شعبًا سيحبه من كل قلبه ويسلك في طرقه."
+      }
+    ],
+    "findings_complete": true,
+    "passed": true,
+    "score": 98
+  }
+}

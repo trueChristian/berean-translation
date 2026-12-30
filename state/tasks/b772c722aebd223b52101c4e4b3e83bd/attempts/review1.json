@@ -1,0 +1,32 @@
+{
+  "received_at": "2026-12-30T12:57:26+00:00",
+  "response": {
+    "content": "{\"findings\":[{\"location\":\"section\",\"severity\":\"minor\",\"source_quote\":\"The Heartbeat of The Remnant\",\"suggested_fix\":\"Φιλανθρωπική Διακονία Ευαγγελικών Κασετών & Ο Σφυγμός του Remnant\",\"translation_quote\":\"Η Καρδιά του Remnant\"}],\"findings_complete\":true,\"passed\":true,\"score\":99}",
+    "content_bytes": 338,
+    "content_evidence_truncated": false,
+    "content_sha256": "fde8f60c3230b26dc4a97d0954a527f182dffc906143a89a5d43171e3b2d4233",
+    "finish_reason": "stop",
+    "model": "gpt-6-luna",
+    "outcome": "structured_response",
+    "provider_failure": null,
+    "usage": {
+      "completion_tokens": 488,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 394,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 3733,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 2630,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 4221
+    }
+  },
+  "review_attempts": 1,
+  "stage": "review1",
+  "translation_attempts": 1
+}

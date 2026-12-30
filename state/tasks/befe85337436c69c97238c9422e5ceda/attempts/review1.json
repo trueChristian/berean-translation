@@ -1,0 +1,32 @@
+{
+  "received_at": "2026-12-30T12:57:29+00:00",
+  "response": {
+    "content": "{\"findings\":[{\"location\":\"HTML, bullet 4\",\"severity\":\"minor\",\"source_quote\":\"Many of them got caught by choosing to educate their own at home.\",\"suggested_fix\":\"Mange av dem ble grepet av beslutningen om å undervise sine egne barn hjemme.\",\"translation_quote\":\"Mange av dem ble fanget av valget om å undervise sine egne barn hjemme.\"},{\"location\":\"HTML, bullet 5\",\"severity\":\"minor\",\"source_quote\":\"slow down, and turn aside to seek the Lord.\",\"suggested_fix\":\"roe ned og vende seg til side for å søke Herren.\",\"translation_quote\":\"roe ned og vende seg bort for å søke Herren.\"}],\"findings_complete\":true,\"passed\":true,\"score\":97}",
+    "content_bytes": 636,
+    "content_evidence_truncated": false,
+    "content_sha256": "04688480c56dac364c406b85def497e61c82263a666bc13e4cf0b11c955651e6",
+    "finish_reason": "stop",
+    "model": "gpt-6-luna",
+    "outcome": "structured_response",
+    "provider_failure": null,
+    "usage": {
+      "completion_tokens": 915,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 742,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 4952,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 3849,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 5867
+    }
+  },
+  "review_attempts": 1,
+  "stage": "review1",
+  "translation_attempts": 1
+}

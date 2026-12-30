@@ -1,0 +1,38 @@
+{
+  "provenance": {
+    "model": "gpt-6-luna",
+    "request_id": "18c433db-fd93-4a57-be97-ca1c4d397acb",
+    "response_id": "chatcmpl-F0nDU1TwPgoaLJfigBpEqo731uoXV",
+    "usage": {
+      "completion_tokens": 909,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 759,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 6954,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 5851,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 7863
+    }
+  },
+  "received_at": "2026-12-30T12:57:31+00:00",
+  "result": {
+    "findings": [
+      {
+        "location": "HTML, paragraph beginning “You will never put on the humility…”",
+        "severity": "major",
+        "source_quote": "“the contempt for self-glory and the reproach of the cross”",
+        "suggested_fix": "Change “क्रूस की निन्दा” to “क्रूस का अपमान” or “क्रूस की निन्दा सहना” so it conveys enduring the reproach of the cross, not condemning the cross.",
+        "translation_quote": "“आत्म-महिमा के तिरस्कार और क्रूस की निन्दा”"
+      }
+    ],
+    "findings_complete": true,
+    "passed": false,
+    "score": 93
+  }
+}

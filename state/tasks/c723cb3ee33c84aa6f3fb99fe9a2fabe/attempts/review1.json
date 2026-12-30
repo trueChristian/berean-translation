@@ -1,0 +1,32 @@
+{
+  "received_at": "2026-12-30T12:57:31+00:00",
+  "response": {
+    "content": "{\"findings\":[{\"location\":\"First stanza, third line\",\"severity\":\"minor\",\"source_quote\":\"Steep jagged rocks, front, left and right,\",\"suggested_fix\":\"Απόκρημνοι, κοφτεροί και οδοντωτοί βράχοι, μπροστά, αριστερά και δεξιά,\",\"translation_quote\":\"Απόκρημνοι, κοφτερά οδοντωτοί βράχοι, μπροστά, αριστερά και δεξιά,\"}],\"findings_complete\":true,\"passed\":true,\"score\":98}",
+    "content_bytes": 476,
+    "content_evidence_truncated": false,
+    "content_sha256": "e693c95baa7a37bcc1c1d73ca1aba00c255d71e19aa0a9c28e45f86bb050065d",
+    "finish_reason": "stop",
+    "model": "gpt-6-luna",
+    "outcome": "structured_response",
+    "provider_failure": null,
+    "usage": {
+      "completion_tokens": 708,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 561,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 2026,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 923,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 2734
+    }
+  },
+  "review_attempts": 1,
+  "stage": "review1",
+  "translation_attempts": 1
+}

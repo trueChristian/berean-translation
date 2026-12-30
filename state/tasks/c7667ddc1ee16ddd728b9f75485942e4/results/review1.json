@@ -1,0 +1,38 @@
+{
+  "provenance": {
+    "model": "gpt-6-luna",
+    "request_id": "a1c02f71-386f-481a-aca8-cad081674450",
+    "response_id": "chatcmpl-F0nFH1tLhUZIlRm3h1I51GkU1pBu5",
+    "usage": {
+      "completion_tokens": 758,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 624,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 4678,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 3575,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 5436
+    }
+  },
+  "received_at": "2026-12-30T12:57:31+00:00",
+  "result": {
+    "findings": [
+      {
+        "location": "Article body, paragraph beginning “A faithful man at home…”",
+        "severity": "minor",
+        "source_quote": "“we have become an able minister without even going away to a school to prepare.”",
+        "suggested_fix": "Replace the closing clause with “और देखो, किसी विद्यालय में जाकर तैयारी किए बिना ही हम कुशल सेवक बन गए हैं।”",
+        "translation_quote": "“बिना तैयारी के लिए किसी विद्यालय गए ही हम कुशल सेवक बन गए हैं।”"
+      }
+    ],
+    "findings_complete": true,
+    "passed": true,
+    "score": 98
+  }
+}

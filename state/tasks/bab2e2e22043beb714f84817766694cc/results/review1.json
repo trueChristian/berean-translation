@@ -1,0 +1,38 @@
+{
+  "provenance": {
+    "model": "gpt-6-luna",
+    "request_id": "c03c6b74-25c2-40f0-9e08-7e891be5b031",
+    "response_id": "chatcmpl-F0nDQCpRmecHT7By1EX5EWJxMJZqv",
+    "usage": {
+      "completion_tokens": 479,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 373,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 4384,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 3281,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 4863
+    }
+  },
+  "received_at": "2026-12-30T12:57:28+00:00",
+  "result": {
+    "findings": [
+      {
+        "location": "HTML, sección «Armonía en la familia»",
+        "severity": "minor",
+        "source_quote": "“ask them to help you by singing a different song”",
+        "suggested_fix": "Cambiar «pídánles» por «pídanles».",
+        "translation_quote": "«pídánles que los ayuden cantando una canción distinta»"
+      }
+    ],
+    "findings_complete": true,
+    "passed": true,
+    "score": 98
+  }
+}

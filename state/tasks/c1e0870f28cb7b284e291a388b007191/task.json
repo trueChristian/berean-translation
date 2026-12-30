@@ -5,7 +5,6 @@
   "autonomous_recovery": false,
   "base_html_sha256": null,
   "base_metadata_sha256": null,
-  "batch": "805ac1d112bf49d484eb8c8e319737f6",
   "campaign": "auto-7b6003d0ed86329482c50ebb2647951fb6a770eaa0f8e522466c5afc2e0a1b2e",
   "created_at": "2026-12-04T12:24:36+00:00",
   "events": [
@@ -28,10 +27,59 @@
         },
         "total_tokens": 5949
       }
+    },
+    {
+      "model": "gpt-6-luna",
+      "stage": "review1",
+      "usage": {
+        "completion_tokens": 1157,
+        "completion_tokens_details": {
+          "accepted_prediction_tokens": 0,
+          "audio_tokens": 0,
+          "reasoning_tokens": 723,
+          "rejected_prediction_tokens": 0
+        },
+        "prompt_tokens": 6303,
+        "prompt_tokens_details": {
+          "audio_tokens": 0,
+          "cache_write_tokens": 5200,
+          "cached_tokens": 1100
+        },
+        "total_tokens": 7460
+      }
     }
   ],
   "failure_kind": "structured_response",
-  "findings": [],
+  "findings": [
+    {
+      "location": "Paragraph beginning “My eyes run like rivers”",
+      "severity": "major",
+      "source_quote": "“choose mixed religion over ‘true religion and undefiled.’”",
+      "suggested_fix": "Replace with “eine gemischte Religion der „wahren und unbefleckten Religion“ vorziehen.”",
+      "translation_quote": "“eine gemischte Religion der „wahren Religion und unbefleckten“ vorzieht.”"
+    },
+    {
+      "location": "List item beginning “who do not bow the knee to Baal”",
+      "severity": "major",
+      "source_quote": "“who do not bow the knee to Baal, the false gods of humanism, amusement, or wealth”",
+      "suggested_fix": "Replace with “die Baal – den falschen Göttern des Humanismus, der Unterhaltung oder des Reichtums – nicht die Knie beugen.”",
+      "translation_quote": "“die Baal nicht die Knie beugen, den falschen Göttern des Humanismus, der Unterhaltung oder des Reichtums”"
+    },
+    {
+      "location": "Paragraph beginning “In shocked disbelief”",
+      "severity": "major",
+      "source_quote": "“the knowledge of the most important Person in the entire world from the Book that can enlighten the eyes”",
+      "suggested_fix": "Clarify that the knowledge comes from the Book, for example: “wie Kinder ohne die Erkenntnis der wichtigsten Person der ganzen Welt aufwachsen, die ihnen das Buch vermitteln kann, das die Augen erleuchtet.”",
+      "translation_quote": "“wie Kinder ohne die Erkenntnis der wichtigsten Person der ganzen Welt aufwachsen, die aus dem Buch kommt, das die Augen erleuchten kann.”"
+    },
+    {
+      "location": "Paragraph beginning “In my distress”",
+      "severity": "minor",
+      "source_quote": "“Jesus Christ, our Ransom”",
+      "suggested_fix": "Use the idiomatic theological rendering “Jesus Christus, unseren Erlöser” in place of “unseren Lösegeldgeber.”",
+      "translation_quote": "“Jesus Christus, unseren Lösegeldgeber”"
+    }
+  ],
   "id": "c1e0870f28cb7b284e291a388b007191",
   "issue_id": "5ba8507d-53a4-5863-9900-c3f62898ad44",
   "language": "deu",
@@ -120,11 +168,13 @@
     }
   },
   "protected": false,
+  "quality_score": 88,
   "rejection_reason": "Audit the full candidate against the authoritative English and substantiate each finding",
   "review_attempts": 1,
   "review_model": "gpt-6-luna",
+  "review_model_actual": "gpt-6-luna",
   "source_snapshot": "state/sources/19f358b7669a7d4ff48a7fefbcdc687e35a6a12510ee8ba4de3897f5f511830e.json",
-  "stage": "review1",
+  "stage": "correct",
   "stage_budget": {
     "initial_stage": "translate",
     "max_candidate_bytes": 120000,
@@ -138,7 +188,7 @@
     "total_reserved_usd": 0.088668,
     "version": 1
   },
-  "status": "in_batch",
+  "status": "queued",
   "translation_attempts": 1,
   "translation_key": "2e102ab0cbb7c62a1dbcf54e73534964d13a3ff230d606a740033b3e7b8521b8",
   "translation_model_actual": "gpt-6-luna"

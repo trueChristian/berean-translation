@@ -1,0 +1,32 @@
+{
+  "received_at": "2026-12-30T12:57:29+00:00",
+  "response": {
+    "content": "{\"findings\":[{\"location\":\"Poem, stanza beginning “Propriety was there unknown”\",\"severity\":\"major\",\"source_quote\":\"“Propriety was there unknown, / None called what he possessed his own”\",\"suggested_fix\":\"Replace “Приличия там были неведомы” with “Частной собственности там не знали” to convey the stanza’s point about possessions.\",\"translation_quote\":\"“Приличия там были неведомы, / Никто не называл своим то, чем владел”\"},{\"location\":\"Poem, stanza beginning “O what an age of golden days!”\",\"severity\":\"major\",\"source_quote\":\"“Anointed kings and priests to God.”\",\"suggested_fix\":\"Replace “Помазанные Богом цари и священники” with “Помазанные цари и священники для Бога” so the line does not say that God is the one performing the anointing.\",\"translation_quote\":\"“Помазанные Богом цари и священники.”\"},{\"location\":\"Poem, stanza beginning “In them let all mankind behold”\",\"severity\":\"major\",\"source_quote\":\"“Mighty their envious foes to move, / A proverb of reproach—and love.”\",\"suggested_fix\":\"Translate “envious foes” as “завистливых врагов” and preserve the idea that the Christians’ example moves or affects those foes; for example: “Могущие тронуть завистливых врагов, / Стать притчей к поношению — и любви.”\",\"translation_quote\":\"“Они настолько сильны, что вызывают завистливые страдания, / Притчу для поношения — и любви.”\"}],\"findings_complete\":true,\"passed\":false,\"score\":85}",
+    "content_bytes": 1811,
+    "content_evidence_truncated": false,
+    "content_sha256": "c71870e61d10cbf33cbc0031ea87d756937484e77de840686479e7aa4dc168c6",
+    "finish_reason": "stop",
+    "model": "gpt-6-luna",
+    "outcome": "structured_response",
+    "provider_failure": null,
+    "usage": {
+      "completion_tokens": 1075,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 686,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 5181,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 4078,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 6256
+    }
+  },
+  "review_attempts": 1,
+  "stage": "review1",
+  "translation_attempts": 1
+}

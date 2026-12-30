@@ -1,0 +1,28 @@
+{
+  "findings": [
+    {
+      "location": "Poem, stanza beginning “Propriety was there unknown”",
+      "severity": "major",
+      "source_quote": "“Propriety was there unknown, / None called what he possessed his own”",
+      "suggested_fix": "Replace “Приличия там были неведомы” with “Частной собственности там не знали” to convey the stanza’s point about possessions.",
+      "translation_quote": "“Приличия там были неведомы, / Никто не называл своим то, чем владел”"
+    },
+    {
+      "location": "Poem, stanza beginning “O what an age of golden days!”",
+      "severity": "major",
+      "source_quote": "“Anointed kings and priests to God.”",
+      "suggested_fix": "Replace “Помазанные Богом цари и священники” with “Помазанные цари и священники для Бога” so the line does not say that God is the one performing the anointing.",
+      "translation_quote": "“Помазанные Богом цари и священники.”"
+    },
+    {
+      "location": "Poem, stanza beginning “In them let all mankind behold”",
+      "severity": "major",
+      "source_quote": "“Mighty their envious foes to move, / A proverb of reproach—and love.”",
+      "suggested_fix": "Translate “envious foes” as “завистливых врагов” and preserve the idea that the Christians’ example moves or affects those foes; for example: “Могущие тронуть завистливых врагов, / Стать притчей к поношению — и любви.”",
+      "translation_quote": "“Они настолько сильны, что вызывают завистливые страдания, / Притчу для поношения — и любви.”"
+    }
+  ],
+  "outcome": "quality_rejection",
+  "reason": null,
+  "stage": "review1"
+}

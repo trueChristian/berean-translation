@@ -1,0 +1,38 @@
+{
+  "provenance": {
+    "model": "gpt-6-luna",
+    "request_id": "2eadfcac-d697-420d-ae6e-1da7d772fa89",
+    "response_id": "chatcmpl-F0nDQysf2KrS3CLaVcadjca1l0ddH",
+    "usage": {
+      "completion_tokens": 659,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 512,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 5397,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 4294,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 6056
+    }
+  },
+  "received_at": "2026-12-30T12:57:27+00:00",
+  "result": {
+    "findings": [
+      {
+        "location": "دوسرا شعری بند، تیسری سطر",
+        "severity": "minor",
+        "source_quote": "Brake the commemorative bread, / And drank the Spirit of their Head.",
+        "suggested_fix": "ترجمے میں مے یا پیالے کا اضافہ نہ ہو؛ مثلاً: «یادگاری روٹی توڑتے، / اور اپنے پیشوا کی روح پیتے تھے۔»",
+        "translation_quote": "یادگاری روٹی توڑتے، / اور اپنے پیشوا کی روح کا پیالہ پیتے تھے۔"
+      }
+    ],
+    "findings_complete": true,
+    "passed": true,
+    "score": 98
+  }
+}

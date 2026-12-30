@@ -1,0 +1,14 @@
+{
+  "findings": [
+    {
+      "location": "诗篇127:1–2引文",
+      "severity": "major",
+      "source_quote": "“It is vain for you to rise up early, to sit up late, to eat the bread of sorrows”",
+      "suggested_fix": "将“你们清晨早起，夜晚安歇，吃劳碌得来的饭，本是枉然”改为“你们清晨早起，夜晚迟睡，吃劳碌得来的饭，也是枉然”。",
+      "translation_quote": "“你们清晨早起，夜晚安歇，吃劳碌得来的饭，本是枉然”"
+    }
+  ],
+  "outcome": "quality_rejection",
+  "reason": null,
+  "stage": "review1"
+}

@@ -1,0 +1,59 @@
+{
+  "provenance": {
+    "model": "gpt-6-luna",
+    "request_id": "1856df11-46ff-4a63-b818-fdb918b1332f",
+    "response_id": "chatcmpl-F0nDly7rZTDr4N254ISU3mx1v4t7e",
+    "usage": {
+      "completion_tokens": 1157,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 723,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 6303,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 5200,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 7460
+    }
+  },
+  "received_at": "2026-12-30T12:57:30+00:00",
+  "result": {
+    "findings": [
+      {
+        "location": "Paragraph beginning “My eyes run like rivers”",
+        "severity": "major",
+        "source_quote": "“choose mixed religion over ‘true religion and undefiled.’”",
+        "suggested_fix": "Replace with “eine gemischte Religion der „wahren und unbefleckten Religion“ vorziehen.”",
+        "translation_quote": "“eine gemischte Religion der „wahren Religion und unbefleckten“ vorzieht.”"
+      },
+      {
+        "location": "List item beginning “who do not bow the knee to Baal”",
+        "severity": "major",
+        "source_quote": "“who do not bow the knee to Baal, the false gods of humanism, amusement, or wealth”",
+        "suggested_fix": "Replace with “die Baal – den falschen Göttern des Humanismus, der Unterhaltung oder des Reichtums – nicht die Knie beugen.”",
+        "translation_quote": "“die Baal nicht die Knie beugen, den falschen Göttern des Humanismus, der Unterhaltung oder des Reichtums”"
+      },
+      {
+        "location": "Paragraph beginning “In shocked disbelief”",
+        "severity": "major",
+        "source_quote": "“the knowledge of the most important Person in the entire world from the Book that can enlighten the eyes”",
+        "suggested_fix": "Clarify that the knowledge comes from the Book, for example: “wie Kinder ohne die Erkenntnis der wichtigsten Person der ganzen Welt aufwachsen, die ihnen das Buch vermitteln kann, das die Augen erleuchtet.”",
+        "translation_quote": "“wie Kinder ohne die Erkenntnis der wichtigsten Person der ganzen Welt aufwachsen, die aus dem Buch kommt, das die Augen erleuchten kann.”"
+      },
+      {
+        "location": "Paragraph beginning “In my distress”",
+        "severity": "minor",
+        "source_quote": "“Jesus Christ, our Ransom”",
+        "suggested_fix": "Use the idiomatic theological rendering “Jesus Christus, unseren Erlöser” in place of “unseren Lösegeldgeber.”",
+        "translation_quote": "“Jesus Christus, unseren Lösegeldgeber”"
+      }
+    ],
+    "findings_complete": true,
+    "passed": false,
+    "score": 88
+  }
+}

@@ -1,0 +1,52 @@
+{
+  "provenance": {
+    "model": "gpt-6-luna",
+    "request_id": "ec99f701-0151-43be-9ee7-22a55465428e",
+    "response_id": "chatcmpl-F0nDQFbGOfdeceFJFkRdiyCfyRWRG",
+    "usage": {
+      "completion_tokens": 1074,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 773,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 6999,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 5896,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 8073
+    }
+  },
+  "received_at": "2026-12-30T12:57:27+00:00",
+  "result": {
+    "findings": [
+      {
+        "location": "Paragraph 4",
+        "severity": "major",
+        "source_quote": "Miracles abound and demons roam free. Nothing is unordinary.",
+        "suggested_fix": "Replace \"שום דבר אינו יוצא דופן\" with \"שום דבר אינו רגיל\" to convey that nothing is ordinary.",
+        "translation_quote": "ניסים מצויים בשפע ושדים מסתובבים חופשיים. שום דבר אינו יוצא דופן."
+      },
+      {
+        "location": "Paragraph beginning “We have decided to help…”",
+        "severity": "major",
+        "source_quote": "We have decided to help with an outreach church in Shelbyville, Indiana, close to Indianapolis.",
+        "suggested_fix": "Replace \"בכנסייה העוסקת בפעילות outreach\" with \"בכנסייה העוסקת בפעילות קירוב לקהילה\".",
+        "translation_quote": "החלטנו לסייע בכנסייה העוסקת בפעילות outreach בשלבייוויל, אינדיאנה, סמוך לאינדיאנפוליס."
+      },
+      {
+        "location": "Poem, final line",
+        "severity": "minor",
+        "source_quote": "Victory is promised through grace.",
+        "suggested_fix": "Replace \"מובטחת ניצחון בחסד\" with \"מובטח ניצחון בחסד\".",
+        "translation_quote": "מובטחת ניצחון בחסד."
+      }
+    ],
+    "findings_complete": true,
+    "passed": false,
+    "score": 91
+  }
+}

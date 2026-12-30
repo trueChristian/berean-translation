@@ -1,0 +1,38 @@
+{
+  "provenance": {
+    "model": "gpt-6-luna",
+    "request_id": "58698d19-2f5f-4963-9059-1c054e04886e",
+    "response_id": "chatcmpl-F0nDQGPLG9pHiWSX4zPHNNb6M749r",
+    "usage": {
+      "completion_tokens": 624,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 505,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 4867,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 3764,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 5491
+    }
+  },
+  "received_at": "2026-12-30T12:57:32+00:00",
+  "result": {
+    "findings": [
+      {
+        "location": "Paragraf ketujuh, kalimat terakhir",
+        "severity": "minor",
+        "source_quote": "Many are leaving the cities to find jobs more suitable for family work, etc.",
+        "suggested_fix": "Banyak yang meninggalkan kota untuk mencari pekerjaan yang lebih cocok bagi kehidupan keluarga, dan sebagainya.",
+        "translation_quote": "Banyak yang meninggalkan kota-kota untuk mencari pekerjaan yang lebih sesuai dengan pekerjaan keluarga, dan sebagainya."
+      }
+    ],
+    "findings_complete": true,
+    "passed": true,
+    "score": 98
+  }
+}

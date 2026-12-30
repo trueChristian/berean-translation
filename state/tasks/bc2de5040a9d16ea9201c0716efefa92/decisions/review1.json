@@ -1,0 +1,21 @@
+{
+  "findings": [
+    {
+      "location": "blockquote, Isaiah 6:8, first quotation",
+      "severity": "major",
+      "source_quote": "“whom shall I send, and who will go for us?”",
+      "suggested_fix": "«مَن أُرسِلُ؟ ومَن يذهب من أجلنا؟»",
+      "translation_quote": "«من أُرسل؟ ومن يذهب من أجلنا؟»"
+    },
+    {
+      "location": "Poem, line beginning “The swing is a vine”",
+      "severity": "minor",
+      "source_quote": "The swing is a vine from a nearby tree,",
+      "suggested_fix": "الأرجوحة من كرمةٍ متدلية من شجرة قريبة،",
+      "translation_quote": "الأرجوحة غصن متدلٍ من شجرة قريبة،"
+    }
+  ],
+  "outcome": "quality_rejection",
+  "reason": null,
+  "stage": "review1"
+}

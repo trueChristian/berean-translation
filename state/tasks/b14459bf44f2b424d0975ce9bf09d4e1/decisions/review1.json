@@ -1,0 +1,21 @@
+{
+  "findings": [
+    {
+      "location": "Παράγραφος με τη συμβουλή «Και πάνω απ’ όλα...»",
+      "severity": "major",
+      "source_quote": "“rely only on the merits of our adorable Lord and Savior”",
+      "suggested_fix": "Αντικαταστήστε το «να βασίζεσαι μόνο στα αξιώματα του λατρευτού Κυρίου και Σωτήρα μας» με «να βασίζεσαι μόνο στην αξία του λατρευτού Κυρίου και Σωτήρα μας».",
+      "translation_quote": "«να βασίζεσαι μόνο στα αξιώματα του λατρευτού Κυρίου και Σωτήρα μας»"
+    },
+    {
+      "location": "Προσευχή του κ. Μίλερ, τελευταία παράγραφος πριν από το «Από τον συντάκτη...»",
+      "severity": "major",
+      "source_quote": "“I ask it through the merits of Thy dear Son, our Lord, and Savior Jesus Christ.”",
+      "suggested_fix": "Αντικαταστήστε το «Σε παρακαλώ για χάρη των αξιωμάτων του αγαπημένου Σου Υιού» με «Σε παρακαλώ με βάση την αξία του αγαπημένου Σου Υιού».",
+      "translation_quote": "«Σε παρακαλώ για χάρη των αξιωμάτων του αγαπημένου Σου Υιού»"
+    }
+  ],
+  "outcome": "quality_rejection",
+  "reason": null,
+  "stage": "review1"
+}

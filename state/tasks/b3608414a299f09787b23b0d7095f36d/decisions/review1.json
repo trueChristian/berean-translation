@@ -1,0 +1,21 @@
+{
+  "findings": [
+    {
+      "location": "Article body, paragraph beginning “In the past two thousand years”",
+      "severity": "minor",
+      "source_quote": "“Many different ethnos or people groups”",
+      "suggested_fix": "Vertaal dit bijvoorbeeld als “Veel verschillende etnische groepen of volken”.",
+      "translation_quote": "“Veel verschillende etnische groepen of volken”"
+    },
+    {
+      "location": "Article body, paragraph beginning “As the decades, and even centuries rolled by”",
+      "severity": "minor",
+      "source_quote": "“Whosoever lives in community shall be saved.”",
+      "suggested_fix": "Overweeg “Wie in gemeenschap leeft, zal gered worden” voor de algemene formulering van het Engels.",
+      "translation_quote": "“wie in gemeenschap leeft, zal gered worden”"
+    }
+  ],
+  "outcome": "quality_pass",
+  "reason": null,
+  "stage": "review1"
+}

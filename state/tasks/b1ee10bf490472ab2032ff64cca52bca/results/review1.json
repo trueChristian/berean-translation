@@ -1,0 +1,38 @@
+{
+  "provenance": {
+    "model": "gpt-6-luna",
+    "request_id": "72f5078f-aa10-4560-b450-205d0c8176be",
+    "response_id": "chatcmpl-F0nDQU69eo2GnZbEA41cswt8loR9b",
+    "usage": {
+      "completion_tokens": 694,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 582,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 3389,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 2286,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 4083
+    }
+  },
+  "received_at": "2026-12-30T12:57:25+00:00",
+  "result": {
+    "findings": [
+      {
+        "location": "Article, paragraph 9",
+        "severity": "minor",
+        "source_quote": "they arrived at the folks’ place where they were planning to stay for the night.",
+        "suggested_fix": "En liten stund före middagstid kom de fram till familjen de skulle bo hos över natten.",
+        "translation_quote": "kom de fram till stället där de skulle övernatta."
+      }
+    ],
+    "findings_complete": true,
+    "passed": true,
+    "score": 98
+  }
+}

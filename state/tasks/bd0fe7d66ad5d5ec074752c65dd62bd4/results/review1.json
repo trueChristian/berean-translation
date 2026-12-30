@@ -1,0 +1,38 @@
+{
+  "provenance": {
+    "model": "gpt-6-luna",
+    "request_id": "f2819790-a024-4d8f-b486-2b94c035fb42",
+    "response_id": "chatcmpl-F0nDYgpjGHx1TmeyZKunwqkcFDlPj",
+    "usage": {
+      "completion_tokens": 846,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 754,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 6509,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 5406,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 7355
+    }
+  },
+  "received_at": "2026-12-30T12:57:28+00:00",
+  "result": {
+    "findings": [
+      {
+        "location": "Image 1 alt text",
+        "severity": "minor",
+        "source_quote": "Nathanael seated for a portrait.",
+        "suggested_fix": "Nathanael sitter modell for et portrett.",
+        "translation_quote": "Nathanael sitter for et portrett."
+      }
+    ],
+    "findings_complete": true,
+    "passed": true,
+    "score": 99
+  }
+}

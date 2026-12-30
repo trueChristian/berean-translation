@@ -1,0 +1,38 @@
+{
+  "provenance": {
+    "model": "gpt-6-luna",
+    "request_id": "bbc662c8-9c00-4ba6-9491-cb4ad56ea5f0",
+    "response_id": "chatcmpl-F0nDSAHHb3F74VnYcDH0TWWOoEW5W",
+    "usage": {
+      "completion_tokens": 815,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 712,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 3478,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 2375,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 4293
+    }
+  },
+  "received_at": "2026-12-30T12:57:29+00:00",
+  "result": {
+    "findings": [
+      {
+        "location": "HTML, paragraph 5",
+        "severity": "minor",
+        "source_quote": "“After all, you usually are,” she grinned.",
+        "suggested_fix": "«В конце концов, ты обычно права», — сказала она с улыбкой.",
+        "translation_quote": "«В конце концов, обычно так и бывает»."
+      }
+    ],
+    "findings_complete": true,
+    "passed": true,
+    "score": 98
+  }
+}

@@ -1,0 +1,38 @@
+{
+  "provenance": {
+    "model": "gpt-6-luna",
+    "request_id": "15e77514-d6f3-4467-a760-2c5750310333",
+    "response_id": "chatcmpl-F0nDeyJY1kVXRSSe7wo4Sh5Shi098",
+    "usage": {
+      "completion_tokens": 1006,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 855,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 5138,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 4035,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 6144
+    }
+  },
+  "received_at": "2026-12-30T12:57:30+00:00",
+  "result": {
+    "findings": [
+      {
+        "location": "Paragraph beginning «حتى الشيطان»",
+        "severity": "minor",
+        "source_quote": "they could have saved their church in the end, yet so, as by fire.",
+        "suggested_fix": "ولو اختاروا الوقوف إلى جانب ملقي الفحم، لكانوا قد أنقذوا كنيستهم في النهاية، لكنهم كانوا سينجون كما من خلال النار.",
+        "translation_quote": "ولو اختاروا الوقوف إلى جانب ملقي الفحم، لكانوا قد أنقذوا كنيستهم في النهاية، ولكن كما بنار."
+      }
+    ],
+    "findings_complete": true,
+    "passed": true,
+    "score": 98
+  }
+}

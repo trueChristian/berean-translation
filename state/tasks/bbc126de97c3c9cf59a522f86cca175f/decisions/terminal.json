@@ -1,0 +1,14 @@
+{
+  "findings": [
+    {
+      "location": "Lyrics, final stanza, first two lines",
+      "severity": "minor",
+      "source_quote": "Then we’ll sing and shout the story, / Of the wondrous blood divine;",
+      "suggested_fix": "Dann besingen und verkünden wir die Geschichte / vom wundersamen göttlichen Blut;",
+      "translation_quote": "Dann werden wir die Geschichte besingen und ausrufen, / vom wundersamen göttlichen Blut;"
+    }
+  ],
+  "outcome": "complete",
+  "reason": null,
+  "stage": "terminal"
+}

@@ -1,0 +1,32 @@
+{
+  "received_at": "2026-12-30T12:57:28+00:00",
+  "response": {
+    "content": "{\"findings\":[{\"location\":\"कविता, पंक्ति: “To tidy the floor, it serves as a broom.”\",\"severity\":\"minor\",\"source_quote\":\"To tidy the floor, it serves as a broom.\",\"suggested_fix\":\"फ़र्श साफ़ करने के लिए वही झाड़ू का काम करती है।\",\"translation_quote\":\"फ़र्श समेटने के लिए वही झाड़ू का काम करती है।\"}],\"findings_complete\":true,\"passed\":true,\"score\":98}",
+    "content_bytes": 523,
+    "content_evidence_truncated": false,
+    "content_sha256": "3d0d437eb1a654aeb2a5299882c66aa23c720c59d2c820aeccf841f2c907c564",
+    "finish_reason": "stop",
+    "model": "gpt-6-luna",
+    "outcome": "structured_response",
+    "provider_failure": null,
+    "usage": {
+      "completion_tokens": 763,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 642,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 2939,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 1836,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 3702
+    }
+  },
+  "review_attempts": 1,
+  "stage": "review1",
+  "translation_attempts": 1
+}

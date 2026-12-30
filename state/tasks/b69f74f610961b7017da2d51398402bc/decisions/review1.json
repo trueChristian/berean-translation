@@ -1,0 +1,14 @@
+{
+  "findings": [
+    {
+      "location": "Quoted passage beginning “But have we the Enduement of Power?”",
+      "severity": "major",
+      "source_quote": "“By this we stand or fall.”",
+      "suggested_fix": "Replace the final sentence with: “På detta står eller faller vi.”",
+      "translation_quote": "“Efter detta ska vi bestå eller falla.”"
+    }
+  ],
+  "outcome": "quality_rejection",
+  "reason": null,
+  "stage": "review1"
+}

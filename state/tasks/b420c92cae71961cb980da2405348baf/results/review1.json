@@ -1,0 +1,38 @@
+{
+  "provenance": {
+    "model": "gpt-6-luna",
+    "request_id": "ce4a0e6f-4f09-4960-be31-a05cfa843e6a",
+    "response_id": "chatcmpl-F0nDozLHZPsiTiA23obo6GlQG7iAz",
+    "usage": {
+      "completion_tokens": 993,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 854,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 5592,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 4489,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 6585
+    }
+  },
+  "received_at": "2026-12-30T12:57:25+00:00",
+  "result": {
+    "findings": [
+      {
+        "location": "Opening Scripture quotation (Hebrews 10:22)",
+        "severity": "major",
+        "source_quote": "“having our hearts sprinkled from an evil conscience”",
+        "suggested_fix": "Replace «ραντισμένες και καθαρισμένες από κακή συνείδηση» with «ραντισμένες από κακή συνείδηση» to avoid adding a cleansing claim absent from the printed quotation.",
+        "translation_quote": "«ραντισμένες και καθαρισμένες από κακή συνείδηση»"
+      }
+    ],
+    "findings_complete": true,
+    "passed": false,
+    "score": 94
+  }
+}

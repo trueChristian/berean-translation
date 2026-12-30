@@ -1,0 +1,35 @@
+{
+  "findings": [
+    {
+      "location": "آیت 13، حوالہ 1 پطرس 5:2",
+      "severity": "major",
+      "source_quote": "1 Peter 5:2 explains how elders are to feed the flock of God with eagerness",
+      "suggested_fix": "1 پطرس 5:2 بتاتا ہے کہ بزرگوں کو کس طرح شوق اور آمادگی سے خدا کے گلے کو کھلانا ہے",
+      "translation_quote": "1 پطرس 5:2 بتاتا ہے کہ بزرگوں کو کس طرح خدا کے گلے کی نگہبانی کرنی ہے: شوق سے، اپنی مرضی سے"
+    },
+    {
+      "location": "آیت 14، پہلا پیراگراف",
+      "severity": "major",
+      "source_quote": "We should not yield to the spirit of this feminist age we live in.",
+      "suggested_fix": "ہمیں اس نسائیت پسند دور کی روح کے آگے نہیں جھکنا چاہیے جس میں ہم رہتے ہیں۔",
+      "translation_quote": "ہمیں اپنے اس نسوانی دور کی روح کے آگے نہیں جھکنا چاہیے جس میں ہم رہتے ہیں۔"
+    },
+    {
+      "location": "آیت 22، بائبل کا اقتباس",
+      "severity": "major",
+      "source_quote": "her clothing is silk and purple.",
+      "suggested_fix": "اُس کا لباس ریشم اور ارغوانی رنگ کا ہے۔",
+      "translation_quote": "اُس کا لباس باریک کتان اور ارغوانی رنگ کا ہے۔"
+    },
+    {
+      "location": "آیت 30، بائبل کا اقتباس اور اس کی وضاحت",
+      "severity": "major",
+      "source_quote": "Favor is deceitful, and beauty is vain",
+      "suggested_fix": "دلکشی فریب دیتی ہے اور حسن بے ثبات ہے",
+      "translation_quote": "دل فریبی ہے اور حسن بے ثبات"
+    }
+  ],
+  "outcome": "quality_rejection",
+  "reason": null,
+  "stage": "review1"
+}

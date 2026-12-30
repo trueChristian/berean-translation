@@ -1,0 +1,38 @@
+{
+  "provenance": {
+    "model": "gpt-6-luna",
+    "request_id": "90fba9e7-2672-43f6-8f18-c869b882b33a",
+    "response_id": "chatcmpl-F0nDQlR4wWnYlHw8mB0gd73vdmaRp",
+    "usage": {
+      "completion_tokens": 735,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 561,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 9844,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 8741,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 10579
+    }
+  },
+  "received_at": "2026-12-30T12:57:31+00:00",
+  "result": {
+    "findings": [
+      {
+        "location": "诗篇127:1–2引文",
+        "severity": "major",
+        "source_quote": "“It is vain for you to rise up early, to sit up late, to eat the bread of sorrows”",
+        "suggested_fix": "将“你们清晨早起，夜晚安歇，吃劳碌得来的饭，本是枉然”改为“你们清晨早起，夜晚迟睡，吃劳碌得来的饭，也是枉然”。",
+        "translation_quote": "“你们清晨早起，夜晚安歇，吃劳碌得来的饭，本是枉然”"
+      }
+    ],
+    "findings_complete": true,
+    "passed": false,
+    "score": 94
+  }
+}

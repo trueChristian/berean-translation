@@ -1,0 +1,14 @@
+{
+  "findings": [
+    {
+      "location": "Paragraph beginning “Saya rasa Elisabeth Elliot akan setuju.”",
+      "severity": "minor",
+      "source_quote": "“Elisabeth had unusually disciplined parents.”",
+      "suggested_fix": "“Orang tua Elisabeth sangat disiplin, bahkan tidak seperti kebanyakan orang tua.”",
+      "translation_quote": "“Orang tua Elisabeth sangat disiplin.”"
+    }
+  ],
+  "outcome": "quality_pass",
+  "reason": null,
+  "stage": "review1"
+}

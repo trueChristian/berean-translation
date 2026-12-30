@@ -1,0 +1,28 @@
+{
+  "findings": [
+    {
+      "location": "Первое письмо читателя, абзац 2",
+      "severity": "major",
+      "source_quote": "I think my niece in Louisiana had it sent to me.",
+      "suggested_fix": "Я думаю, племянница из Луизианы попросила присылать его мне.",
+      "translation_quote": "Думаю, моя племянница из Луизианы подписала меня на него."
+    },
+    {
+      "location": "Письмо из Кении, абзац 2",
+      "severity": "major",
+      "source_quote": "I have discovered that many people that come to my home library love to pick your tapes and “The Remnant” magazine.",
+      "suggested_fix": "Я заметил, что многие приходящие в мою домашнюю библиотеку любят брать ваши кассеты и журнал «The Remnant».",
+      "translation_quote": "Я заметил, что многие приходящие в мою домашнюю библиотеку любят брать ваши кассеты и журнал «The Remnant»."
+    },
+    {
+      "location": "Письмо из Кении, абзац 2",
+      "severity": "major",
+      "source_quote": "Many express to me how greatly they have been blessed.",
+      "suggested_fix": "Многие говорят мне, как сильно они получили благословение.",
+      "translation_quote": "Многие говорят мне, насколько великим благословением они для них стали."
+    }
+  ],
+  "outcome": "quality_rejection",
+  "reason": null,
+  "stage": "review1"
+}

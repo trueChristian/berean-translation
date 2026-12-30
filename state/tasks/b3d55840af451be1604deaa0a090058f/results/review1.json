@@ -1,0 +1,38 @@
+{
+  "provenance": {
+    "model": "gpt-6-luna",
+    "request_id": "56917a19-fcf7-41b4-af04-7d450587a02b",
+    "response_id": "chatcmpl-F0nDQfpOaAVlt1OmSZnSggexIvmVN",
+    "usage": {
+      "completion_tokens": 1067,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 926,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 6567,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 5464,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 7634
+    }
+  },
+  "received_at": "2026-12-30T12:57:25+00:00",
+  "result": {
+    "findings": [
+      {
+        "location": "Paragraph 3, Isaiah 41:10 quotation",
+        "severity": "major",
+        "source_quote": "“I will strengthen thee; yea, I will help thee; yea, I will uphold thee”",
+        "suggested_fix": "Replace the relevant wording in the quotation with future forms that convey the source: „אחזק אותך; כן, אעזור לך; כן, אתמוך בך...”",
+        "translation_quote": "„אמצתיך, אף עזרתיך, אף תמכתיך”"
+      }
+    ],
+    "findings_complete": true,
+    "passed": false,
+    "score": 94
+  }
+}

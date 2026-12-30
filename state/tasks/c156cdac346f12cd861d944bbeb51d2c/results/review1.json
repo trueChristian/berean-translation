@@ -1,0 +1,38 @@
+{
+  "provenance": {
+    "model": "gpt-6-luna",
+    "request_id": "3c38b51b-bb24-4a82-b381-bd643ac39f0b",
+    "response_id": "chatcmpl-F0nDQcztfmJSN5BQVs0zc1HV9fwOa",
+    "usage": {
+      "completion_tokens": 450,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 327,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 2075,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 972,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 2525
+    }
+  },
+  "received_at": "2026-12-30T12:57:30+00:00",
+  "result": {
+    "findings": [
+      {
+        "location": "Poem, robe line",
+        "severity": "minor",
+        "source_quote": "They put upon God a scarlet robe of mockery.",
+        "suggested_fix": "उन्होंने उपहास के लिए <strong>परमेश्वर</strong> को सुर्ख लाल रंग का चोगा पहनाया।",
+        "translation_quote": "उन्होंने उपहास के लिए <strong>परमेश्वर</strong> को लाल रंग का चोगा पहनाया।"
+      }
+    ],
+    "findings_complete": true,
+    "passed": true,
+    "score": 99
+  }
+}

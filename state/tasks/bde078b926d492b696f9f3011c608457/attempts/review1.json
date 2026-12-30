@@ -1,0 +1,32 @@
+{
+  "received_at": "2026-12-30T12:57:29+00:00",
+  "response": {
+    "content": "{\"findings\":[{\"location\":\"HTML, paragraph 5\",\"severity\":\"minor\",\"source_quote\":\"“After all, you usually are,” she grinned.\",\"suggested_fix\":\"«В конце концов, ты обычно права», — сказала она с улыбкой.\",\"translation_quote\":\"«В конце концов, обычно так и бывает».\"}],\"findings_complete\":true,\"passed\":true,\"score\":98}",
+    "content_bytes": 396,
+    "content_evidence_truncated": false,
+    "content_sha256": "8b571835e010e148fcc2c0a637f1c68c6b301178904f418579f6463d25bf2fef",
+    "finish_reason": "stop",
+    "model": "gpt-6-luna",
+    "outcome": "structured_response",
+    "provider_failure": null,
+    "usage": {
+      "completion_tokens": 815,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 712,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 3478,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 2375,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 4293
+    }
+  },
+  "review_attempts": 1,
+  "stage": "review1",
+  "translation_attempts": 1
+}

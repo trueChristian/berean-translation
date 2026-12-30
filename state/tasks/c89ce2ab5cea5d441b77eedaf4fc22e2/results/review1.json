@@ -1,0 +1,38 @@
+{
+  "provenance": {
+    "model": "gpt-6-luna",
+    "request_id": "fc9890de-7635-418e-8ed7-0fb8de3c3dd6",
+    "response_id": "chatcmpl-F0nDk48kcmKRAFBpUUKHG28Xuhx7M",
+    "usage": {
+      "completion_tokens": 556,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 457,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 6829,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 5726,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 7385
+    }
+  },
+  "received_at": "2026-12-30T12:57:32+00:00",
+  "result": {
+    "findings": [
+      {
+        "location": "Paragraph beginning “Saya rasa Elisabeth Elliot akan setuju.”",
+        "severity": "minor",
+        "source_quote": "“Elisabeth had unusually disciplined parents.”",
+        "suggested_fix": "“Orang tua Elisabeth sangat disiplin, bahkan tidak seperti kebanyakan orang tua.”",
+        "translation_quote": "“Orang tua Elisabeth sangat disiplin.”"
+      }
+    ],
+    "findings_complete": true,
+    "passed": true,
+    "score": 98
+  }
+}

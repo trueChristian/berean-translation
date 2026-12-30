@@ -1,0 +1,14 @@
+{
+  "findings": [
+    {
+      "location": "Paragraph beginning «إذًا، من هم؟ وما اسمهم؟»",
+      "severity": "minor",
+      "source_quote": "As the Spirit of Christ broods over the world stirring and drawing out a people who will love Him with all their heart, and walk in His ways.",
+      "suggested_fix": "Replace «فالروح المسيح يحوم فوق العالم» with «فروح المسيح يحوم فوق العالم» to express “the Spirit of Christ” in natural Arabic.",
+      "translation_quote": "فالروح المسيح يحوم فوق العالم، ويحرّك شعبًا ويجتذبه، شعبًا سيحبه من كل قلبه ويسلك في طرقه."
+    }
+  ],
+  "outcome": "complete",
+  "reason": null,
+  "stage": "terminal"
+}

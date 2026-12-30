@@ -1,0 +1,45 @@
+{
+  "provenance": {
+    "model": "gpt-6-luna",
+    "request_id": "c59e8b0c-1ecf-423d-bb7d-fe8e617b451d",
+    "response_id": "chatcmpl-F0nDhQaAqKfrVOL2MDatGyuzKLvtP",
+    "usage": {
+      "completion_tokens": 1172,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 984,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 2841,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 1738,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 4013
+    }
+  },
+  "received_at": "2026-12-30T12:57:28+00:00",
+  "result": {
+    "findings": [
+      {
+        "location": "blockquote, Isaiah 6:8, first quotation",
+        "severity": "major",
+        "source_quote": "“whom shall I send, and who will go for us?”",
+        "suggested_fix": "«مَن أُرسِلُ؟ ومَن يذهب من أجلنا؟»",
+        "translation_quote": "«من أُرسل؟ ومن يذهب من أجلنا؟»"
+      },
+      {
+        "location": "Poem, line beginning “The swing is a vine”",
+        "severity": "minor",
+        "source_quote": "The swing is a vine from a nearby tree,",
+        "suggested_fix": "الأرجوحة من كرمةٍ متدلية من شجرة قريبة،",
+        "translation_quote": "الأرجوحة غصن متدلٍ من شجرة قريبة،"
+      }
+    ],
+    "findings_complete": true,
+    "passed": false,
+    "score": 93
+  }
+}

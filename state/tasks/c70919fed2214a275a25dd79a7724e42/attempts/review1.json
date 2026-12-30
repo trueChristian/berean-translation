@@ -1,0 +1,32 @@
+{
+  "received_at": "2026-12-30T12:57:31+00:00",
+  "response": {
+    "content": "{\"findings\":[{\"location\":\"Párrafo 2\",\"severity\":\"minor\",\"source_quote\":\"They had a very nice farm, house, and animals\",\"suggested_fix\":\"Tenían una granja muy bonita, una casa muy bonita y animales muy bonitos\",\"translation_quote\":\"Tenían una granja, una casa y animales muy bonitos\"}],\"findings_complete\":true,\"passed\":true,\"score\":99}",
+    "content_bytes": 338,
+    "content_evidence_truncated": false,
+    "content_sha256": "deb7751a6d80ebeeb6adefa9f214fd3c9156a160c012c0f33975017cce79fc6c",
+    "finish_reason": "stop",
+    "model": "gpt-6-luna",
+    "outcome": "structured_response",
+    "provider_failure": null,
+    "usage": {
+      "completion_tokens": 528,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 429,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 4138,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 3035,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 4666
+    }
+  },
+  "review_attempts": 1,
+  "stage": "review1",
+  "translation_attempts": 1
+}

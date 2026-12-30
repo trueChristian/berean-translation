@@ -5,7 +5,6 @@
   "autonomous_recovery": false,
   "base_html_sha256": null,
   "base_metadata_sha256": null,
-  "batch": "805ac1d112bf49d484eb8c8e319737f6",
   "campaign": "auto-7b6003d0ed86329482c50ebb2647951fb6a770eaa0f8e522466c5afc2e0a1b2e",
   "created_at": "2026-12-04T12:24:35+00:00",
   "events": [
@@ -28,10 +27,38 @@
         },
         "total_tokens": 6016
       }
+    },
+    {
+      "model": "gpt-6-luna",
+      "stage": "review1",
+      "usage": {
+        "completion_tokens": 921,
+        "completion_tokens_details": {
+          "accepted_prediction_tokens": 0,
+          "audio_tokens": 0,
+          "reasoning_tokens": 640,
+          "rejected_prediction_tokens": 0
+        },
+        "prompt_tokens": 6293,
+        "prompt_tokens_details": {
+          "audio_tokens": 0,
+          "cache_write_tokens": 5190,
+          "cached_tokens": 1100
+        },
+        "total_tokens": 7214
+      }
     }
   ],
   "failure_kind": "structured_response",
-  "findings": [],
+  "findings": [
+    {
+      "location": "본문, 믿음에 관한 장의 세 번째 인용문",
+      "severity": "major",
+      "source_quote": "Just as well might I join in with the laments of a drunkard, and unite with him in prayer for grace to endure the discipline of his fatal appetite, as to give way for one instant to the weak complaints of these enslaved souls, and try to console them under their slavery.",
+      "suggested_fix": "술주정뱅이의 한탄에 동조하고 그의 치명적인 욕망을 견딜 은혜를 달라고 함께 기도하는 것은, 이처럼 사로잡힌 영혼들의 나약한 불평에 한순간이라도 굴복하고 그들의 속박을 위로하는 것과 마찬가지일 것입니다.",
+      "translation_quote": "술주정뱅이의 한탄에 동조하고, 그의 치명적인 욕망을 견딜 은혜를 달라고 함께 기도하는 편이, 이처럼 사로잡힌 영혼들의 나약한 불평에 한순간이라도 굴복하고 그들의 속박을 위로하는 것만큼이나 나을 것입니다."
+    }
+  ],
   "id": "b9dffbef762ef6695064014595e63505",
   "issue_id": "58e5607a-c1e0-472f-9c84-1527f23cc887",
   "language": "kor",
@@ -120,11 +147,13 @@
     }
   },
   "protected": false,
+  "quality_score": 92,
   "rejection_reason": "Audit the full candidate against the authoritative English and substantiate each finding",
   "review_attempts": 1,
   "review_model": "gpt-6-luna",
+  "review_model_actual": "gpt-6-luna",
   "source_snapshot": "state/sources/f5ca834c83718db49cbe7c10e55727b03a2e583f1b998d9f576ba2ebe854dede.json",
-  "stage": "review1",
+  "stage": "correct",
   "stage_budget": {
     "initial_stage": "translate",
     "max_candidate_bytes": 120000,
@@ -138,7 +167,7 @@
     "total_reserved_usd": 0.08859,
     "version": 1
   },
-  "status": "in_batch",
+  "status": "queued",
   "translation_attempts": 1,
   "translation_key": "42d82edf27ac3c0fcefba4f7008aaecf5f8928dc8babc1edd8deada52a3ce0f3",
   "translation_model_actual": "gpt-6-luna"

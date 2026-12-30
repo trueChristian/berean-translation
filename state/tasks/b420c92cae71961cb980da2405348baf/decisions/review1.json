@@ -1,0 +1,14 @@
+{
+  "findings": [
+    {
+      "location": "Opening Scripture quotation (Hebrews 10:22)",
+      "severity": "major",
+      "source_quote": "“having our hearts sprinkled from an evil conscience”",
+      "suggested_fix": "Replace «ραντισμένες και καθαρισμένες από κακή συνείδηση» with «ραντισμένες από κακή συνείδηση» to avoid adding a cleansing claim absent from the printed quotation.",
+      "translation_quote": "«ραντισμένες και καθαρισμένες από κακή συνείδηση»"
+    }
+  ],
+  "outcome": "quality_rejection",
+  "reason": null,
+  "stage": "review1"
+}

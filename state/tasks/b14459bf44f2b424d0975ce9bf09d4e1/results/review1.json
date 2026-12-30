@@ -1,0 +1,45 @@
+{
+  "provenance": {
+    "model": "gpt-6-luna",
+    "request_id": "9c3c16ac-8ca9-4442-a117-f58ebd13e952",
+    "response_id": "chatcmpl-F0nDcSj2rThAOO0eWFzf2FdyULJ7z",
+    "usage": {
+      "completion_tokens": 948,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 637,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 12236,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 11133,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 13184
+    }
+  },
+  "received_at": "2026-12-30T12:57:25+00:00",
+  "result": {
+    "findings": [
+      {
+        "location": "Παράγραφος με τη συμβουλή «Και πάνω απ’ όλα...»",
+        "severity": "major",
+        "source_quote": "“rely only on the merits of our adorable Lord and Savior”",
+        "suggested_fix": "Αντικαταστήστε το «να βασίζεσαι μόνο στα αξιώματα του λατρευτού Κυρίου και Σωτήρα μας» με «να βασίζεσαι μόνο στην αξία του λατρευτού Κυρίου και Σωτήρα μας».",
+        "translation_quote": "«να βασίζεσαι μόνο στα αξιώματα του λατρευτού Κυρίου και Σωτήρα μας»"
+      },
+      {
+        "location": "Προσευχή του κ. Μίλερ, τελευταία παράγραφος πριν από το «Από τον συντάκτη...»",
+        "severity": "major",
+        "source_quote": "“I ask it through the merits of Thy dear Son, our Lord, and Savior Jesus Christ.”",
+        "suggested_fix": "Αντικαταστήστε το «Σε παρακαλώ για χάρη των αξιωμάτων του αγαπημένου Σου Υιού» με «Σε παρακαλώ με βάση την αξία του αγαπημένου Σου Υιού».",
+        "translation_quote": "«Σε παρακαλώ για χάρη των αξιωμάτων του αγαπημένου Σου Υιού»"
+      }
+    ],
+    "findings_complete": true,
+    "passed": false,
+    "score": 92
+  }
+}

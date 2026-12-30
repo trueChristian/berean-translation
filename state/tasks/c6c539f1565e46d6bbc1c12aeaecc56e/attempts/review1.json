@@ -1,0 +1,32 @@
+{
+  "received_at": "2026-12-30T12:57:31+00:00",
+  "response": {
+    "content": "{\"findings\":[{\"location\":\"पहली तस्वीर का alt पाठ\",\"severity\":\"minor\",\"source_quote\":\"Nathanael seated for a portrait.\",\"suggested_fix\":\"alt पाठ को अधिक स्वाभाविक रूप से लिखें: “नथानाएल चित्र बनवाने के लिए बैठा हुआ।”\",\"translation_quote\":\"चित्र के लिए बैठा नथानाएल।\"}],\"findings_complete\":true,\"passed\":true,\"score\":99}",
+    "content_bytes": 514,
+    "content_evidence_truncated": false,
+    "content_sha256": "6bd83cb5cdff69427fde53330450052220b6f4acc78cdac2de9abcc8ddfee0b3",
+    "finish_reason": "stop",
+    "model": "gpt-6-luna",
+    "outcome": "structured_response",
+    "provider_failure": null,
+    "usage": {
+      "completion_tokens": 864,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 751,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 6818,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 5715,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 7682
+    }
+  },
+  "review_attempts": 1,
+  "stage": "review1",
+  "translation_attempts": 1
+}

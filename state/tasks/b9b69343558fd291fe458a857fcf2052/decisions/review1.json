@@ -1,0 +1,21 @@
+{
+  "findings": [
+    {
+      "location": "مأزق رومية 7:7، الفقرة الأولى",
+      "severity": "major",
+      "source_quote": "by the grace and mercy of God",
+      "suggested_fix": "إن كانت ادعاءات هذا الرجل حقيقية وممكنة، فلا بد لي بطريقة ما — بنعمة الله ورحمته — أن أحصل عليها.",
+      "translation_quote": "بنِعمة الله ورحمته — أن أحصل عليها"
+    },
+    {
+      "location": "من وجهة نظر إيمي، الفقرة الأخيرة قبل «المشاركة في الكنيسة المحلية»",
+      "severity": "minor",
+      "source_quote": "when I am praying or prophesying",
+      "suggested_fix": "لكن ما دامت الكتب المقدسة واضحة، فإن رأسي يكون مغطى حين أصلي أو أتنبأ.",
+      "translation_quote": "لكن ما دامت الكتب المقدسة واضحة، فإن رأسي يكون مغطى حين أصلي أو أتنبا."
+    }
+  ],
+  "outcome": "quality_rejection",
+  "reason": null,
+  "stage": "review1"
+}

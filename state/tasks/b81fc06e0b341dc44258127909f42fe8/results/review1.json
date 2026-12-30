@@ -1,0 +1,45 @@
+{
+  "provenance": {
+    "model": "gpt-6-luna",
+    "request_id": "59f4a5ee-6810-4614-aa4b-299c7064e579",
+    "response_id": "chatcmpl-F0nDQkVucUEfLpoZ2rDKU130QqmP0",
+    "usage": {
+      "completion_tokens": 1001,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 765,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 14361,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 13258,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 15362
+    }
+  },
+  "received_at": "2026-12-30T12:57:27+00:00",
+  "result": {
+    "findings": [
+      {
+        "location": "Opening paragraph, article title in body",
+        "severity": "major",
+        "source_quote": "We have entitled the article accordingly—The Sisters Holy Desires.",
+        "suggested_fix": "Replace the English title with the Italian title already used in the metadata: <em>Abbiamo intitolato l’articolo di conseguenza: </em>I santi desideri delle sorelle.",
+        "translation_quote": "Abbiamo intitolato l’articolo di conseguenza: The Sisters Holy Desires."
+      },
+      {
+        "location": "v. 22, Scripture quotation",
+        "severity": "major",
+        "source_quote": "She maketh herself coverings of tapestry: her clothing is silk and purple.",
+        "suggested_fix": "Translate the verse preserving both the tapestry coverings and the silk garments, for example: «Si fa delle coperte di tessuto lavorato; le sue vesti sono di seta e di porpora.»",
+        "translation_quote": "Si fa delle coperte; le sue vesti sono di lino fino e di porpora."
+      }
+    ],
+    "findings_complete": true,
+    "passed": false,
+    "score": 91
+  }
+}

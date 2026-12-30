@@ -1,0 +1,38 @@
+{
+  "provenance": {
+    "model": "gpt-6-luna",
+    "request_id": "426bb0ce-13d0-445e-a517-1f450f8167e6",
+    "response_id": "chatcmpl-F0nDWmSn8yYGcP8GXNqYGQAlD4uGz",
+    "usage": {
+      "completion_tokens": 726,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 603,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 5837,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 4734,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 6563
+    }
+  },
+  "received_at": "2026-12-30T12:57:25+00:00",
+  "result": {
+    "findings": [
+      {
+        "location": "Opening paragraph",
+        "severity": "minor",
+        "source_quote": "“a free flow of edification, inspiration, and burden”",
+        "suggested_fix": "Replace « sujets de prière » with « fardeaux spirituels » to preserve the source’s reference to shared burdens without narrowing it to prayer topics.",
+        "translation_quote": "« un libre échange d’édification, d’inspiration et de sujets de prière »"
+      }
+    ],
+    "findings_complete": true,
+    "passed": true,
+    "score": 98
+  }
+}

@@ -1,0 +1,38 @@
+{
+  "provenance": {
+    "model": "gpt-6-luna",
+    "request_id": "34991e04-e2d5-4694-8838-5cd9bcd8ca90",
+    "response_id": "chatcmpl-F0nEGcBere8LOMPupHQB8ZTy1JYGG",
+    "usage": {
+      "completion_tokens": 724,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 618,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 5829,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 4726,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 6553
+    }
+  },
+  "received_at": "2026-12-30T12:57:26+00:00",
+  "result": {
+    "findings": [
+      {
+        "location": "Quoted passage beginning “But have we the Enduement of Power?”",
+        "severity": "major",
+        "source_quote": "“By this we stand or fall.”",
+        "suggested_fix": "Replace the final sentence with: “På detta står eller faller vi.”",
+        "translation_quote": "“Efter detta ska vi bestå eller falla.”"
+      }
+    ],
+    "findings_complete": true,
+    "passed": false,
+    "score": 94
+  }
+}

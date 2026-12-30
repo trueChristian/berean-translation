@@ -5,7 +5,6 @@
   "autonomous_recovery": false,
   "base_html_sha256": null,
   "base_metadata_sha256": null,
-  "batch": "805ac1d112bf49d484eb8c8e319737f6",
   "campaign": "auto-7b6003d0ed86329482c50ebb2647951fb6a770eaa0f8e522466c5afc2e0a1b2e",
   "created_at": "2026-12-04T12:24:36+00:00",
   "events": [
@@ -28,10 +27,45 @@
         },
         "total_tokens": 11882
       }
+    },
+    {
+      "model": "gpt-6-luna",
+      "stage": "review1",
+      "usage": {
+        "completion_tokens": 948,
+        "completion_tokens_details": {
+          "accepted_prediction_tokens": 0,
+          "audio_tokens": 0,
+          "reasoning_tokens": 637,
+          "rejected_prediction_tokens": 0
+        },
+        "prompt_tokens": 12236,
+        "prompt_tokens_details": {
+          "audio_tokens": 0,
+          "cache_write_tokens": 11133,
+          "cached_tokens": 1100
+        },
+        "total_tokens": 13184
+      }
     }
   ],
   "failure_kind": "structured_response",
-  "findings": [],
+  "findings": [
+    {
+      "location": "Παράγραφος με τη συμβουλή «Και πάνω απ’ όλα...»",
+      "severity": "major",
+      "source_quote": "“rely only on the merits of our adorable Lord and Savior”",
+      "suggested_fix": "Αντικαταστήστε το «να βασίζεσαι μόνο στα αξιώματα του λατρευτού Κυρίου και Σωτήρα μας» με «να βασίζεσαι μόνο στην αξία του λατρευτού Κυρίου και Σωτήρα μας».",
+      "translation_quote": "«να βασίζεσαι μόνο στα αξιώματα του λατρευτού Κυρίου και Σωτήρα μας»"
+    },
+    {
+      "location": "Προσευχή του κ. Μίλερ, τελευταία παράγραφος πριν από το «Από τον συντάκτη...»",
+      "severity": "major",
+      "source_quote": "“I ask it through the merits of Thy dear Son, our Lord, and Savior Jesus Christ.”",
+      "suggested_fix": "Αντικαταστήστε το «Σε παρακαλώ για χάρη των αξιωμάτων του αγαπημένου Σου Υιού» με «Σε παρακαλώ με βάση την αξία του αγαπημένου Σου Υιού».",
+      "translation_quote": "«Σε παρακαλώ για χάρη των αξιωμάτων του αγαπημένου Σου Υιού»"
+    }
+  ],
   "id": "b14459bf44f2b424d0975ce9bf09d4e1",
   "issue_id": "5f14401b-358f-4995-8dfe-a5c590c7cf33",
   "language": "ell",
@@ -120,11 +154,13 @@
     }
   },
   "protected": false,
+  "quality_score": 92,
   "rejection_reason": "Audit the full candidate against the authoritative English and substantiate each finding",
   "review_attempts": 1,
   "review_model": "gpt-6-luna",
+  "review_model_actual": "gpt-6-luna",
   "source_snapshot": "state/sources/11d2c084842d51b159807411ae50b9ba6785e957165cfb53d59acd99def6459b.json",
-  "stage": "review1",
+  "stage": "correct",
   "stage_budget": {
     "initial_stage": "translate",
     "max_candidate_bytes": 120000,
@@ -138,7 +174,7 @@
     "total_reserved_usd": 0.090889,
     "version": 1
   },
-  "status": "in_batch",
+  "status": "queued",
   "translation_attempts": 1,
   "translation_key": "c257eceb5cdcf9fedbd752f178442a584c847f2a0f5c9aa5adaf55a106f8592b",
   "translation_model_actual": "gpt-6-luna"

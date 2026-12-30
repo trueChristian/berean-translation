@@ -1,0 +1,32 @@
+{
+  "received_at": "2026-12-30T12:57:29+00:00",
+  "response": {
+    "content": "{\"findings\":[{\"location\":\"पानी वाले अनुच्छेद में, “Then the devil’s lukewarmness will not have a chance.”\",\"severity\":\"major\",\"source_quote\":\"Then the devil’s lukewarmness will not have a chance.\",\"suggested_fix\":\"तब शैतान के गुनगुनेपन को मौका नहीं मिलेगा।\",\"translation_quote\":\"तब शैतान की गुनगुनाहट को मौका नहीं मिलेगा।\"}],\"findings_complete\":true,\"passed\":false,\"score\":93}",
+    "content_bytes": 562,
+    "content_evidence_truncated": false,
+    "content_sha256": "d5351bd4dccc9d3d9e98d9d2ef23c4addc88c3210877aa001ffc5f7463f85f59",
+    "finish_reason": "stop",
+    "model": "gpt-6-luna",
+    "outcome": "structured_response",
+    "provider_failure": null,
+    "usage": {
+      "completion_tokens": 571,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 448,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 5354,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 4251,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 5925
+    }
+  },
+  "review_attempts": 1,
+  "stage": "review1",
+  "translation_attempts": 1
+}

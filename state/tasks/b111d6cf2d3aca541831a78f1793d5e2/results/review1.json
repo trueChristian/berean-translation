@@ -1,0 +1,45 @@
+{
+  "provenance": {
+    "model": "gpt-6-luna",
+    "request_id": "35fa5a86-5f3d-4c91-8de2-eb14f39de2c7",
+    "response_id": "chatcmpl-F0nDalYePVlBnztde72jETl4cJG0Q",
+    "usage": {
+      "completion_tokens": 1417,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 1148,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 7817,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 6714,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 9234
+    }
+  },
+  "received_at": "2026-12-30T12:57:24+00:00",
+  "result": {
+    "findings": [
+      {
+        "location": "Paragraph under “Mother’s Christian Influence,” sentence beginning “This commitment eventually brought…”",
+        "severity": "major",
+        "source_quote": "“the rewards of a long and happy marriage to a godly soldier in the Salvation Army”",
+        "suggested_fix": "Replace “ללוחם ירא אלוהים בצבא הישע” with “לחיילת יראת אלוהים בצבא הישע” to preserve that Samuel married a godly woman.",
+        "translation_quote": "“את הגמול של נישואים ארוכים ומאושרים ללוחם ירא אלוהים בצבא הישע”"
+      },
+      {
+        "location": "Paragraph under “Early Tragedy,” sentence describing the father’s return from the Civil War",
+        "severity": "minor",
+        "source_quote": "“he returned home a very sick man and an invalid”",
+        "suggested_fix": "Replace “חולה מאוד ומרותק למיטתו” with “חולה מאוד ונכה” (or another accurate rendering of “invalid”) without asserting that he was confined to bed.",
+        "translation_quote": "“הוא חזר הביתה חולה מאוד ומרותק למיטתו”"
+      }
+    ],
+    "findings_complete": true,
+    "passed": false,
+    "score": 93
+  }
+}

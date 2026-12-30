@@ -1,0 +1,28 @@
+{
+  "findings": [
+    {
+      "location": "Paragraph 4",
+      "severity": "major",
+      "source_quote": "Miracles abound and demons roam free. Nothing is unordinary.",
+      "suggested_fix": "Replace \"שום דבר אינו יוצא דופן\" with \"שום דבר אינו רגיל\" to convey that nothing is ordinary.",
+      "translation_quote": "ניסים מצויים בשפע ושדים מסתובבים חופשיים. שום דבר אינו יוצא דופן."
+    },
+    {
+      "location": "Paragraph beginning “We have decided to help…”",
+      "severity": "major",
+      "source_quote": "We have decided to help with an outreach church in Shelbyville, Indiana, close to Indianapolis.",
+      "suggested_fix": "Replace \"בכנסייה העוסקת בפעילות outreach\" with \"בכנסייה העוסקת בפעילות קירוב לקהילה\".",
+      "translation_quote": "החלטנו לסייע בכנסייה העוסקת בפעילות outreach בשלבייוויל, אינדיאנה, סמוך לאינדיאנפוליס."
+    },
+    {
+      "location": "Poem, final line",
+      "severity": "minor",
+      "source_quote": "Victory is promised through grace.",
+      "suggested_fix": "Replace \"מובטחת ניצחון בחסד\" with \"מובטח ניצחון בחסד\".",
+      "translation_quote": "מובטחת ניצחון בחסד."
+    }
+  ],
+  "outcome": "quality_rejection",
+  "reason": null,
+  "stage": "review1"
+}

@@ -1,0 +1,45 @@
+{
+  "provenance": {
+    "model": "gpt-6-luna",
+    "request_id": "4daee538-4d3b-46b9-80ba-18cea6e5d650",
+    "response_id": "chatcmpl-F0nESF4s5Zwk5d2BCTT7693lKb0XQ",
+    "usage": {
+      "completion_tokens": 175,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 0,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 5767,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 4664,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 5942
+    }
+  },
+  "received_at": "2026-12-30T12:57:25+00:00",
+  "result": {
+    "findings": [
+      {
+        "location": "Article body, paragraph beginning “In the past two thousand years”",
+        "severity": "minor",
+        "source_quote": "“Many different ethnos or people groups”",
+        "suggested_fix": "Vertaal dit bijvoorbeeld als “Veel verschillende etnische groepen of volken”.",
+        "translation_quote": "“Veel verschillende etnische groepen of volken”"
+      },
+      {
+        "location": "Article body, paragraph beginning “As the decades, and even centuries rolled by”",
+        "severity": "minor",
+        "source_quote": "“Whosoever lives in community shall be saved.”",
+        "suggested_fix": "Overweeg “Wie in gemeenschap leeft, zal gered worden” voor de algemene formulering van het Engels.",
+        "translation_quote": "“wie in gemeenschap leeft, zal gered worden”"
+      }
+    ],
+    "findings_complete": true,
+    "passed": true,
+    "score": 98
+  }
+}

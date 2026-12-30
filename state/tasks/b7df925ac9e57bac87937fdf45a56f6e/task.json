@@ -5,7 +5,6 @@
   "autonomous_recovery": false,
   "base_html_sha256": null,
   "base_metadata_sha256": null,
-  "batch": "805ac1d112bf49d484eb8c8e319737f6",
   "campaign": "auto-7b6003d0ed86329482c50ebb2647951fb6a770eaa0f8e522466c5afc2e0a1b2e",
   "created_at": "2026-12-04T12:24:36+00:00",
   "events": [
@@ -28,10 +27,39 @@
         },
         "total_tokens": 5096
       }
+    },
+    {
+      "model": "gpt-6-luna",
+      "stage": "review1",
+      "usage": {
+        "completion_tokens": 659,
+        "completion_tokens_details": {
+          "accepted_prediction_tokens": 0,
+          "audio_tokens": 0,
+          "reasoning_tokens": 512,
+          "rejected_prediction_tokens": 0
+        },
+        "prompt_tokens": 5397,
+        "prompt_tokens_details": {
+          "audio_tokens": 0,
+          "cache_write_tokens": 4294,
+          "cached_tokens": 1100
+        },
+        "total_tokens": 6056
+      }
     }
   ],
   "failure_kind": "structured_response",
-  "findings": [],
+  "findings": [
+    {
+      "location": "دوسرا شعری بند، تیسری سطر",
+      "severity": "minor",
+      "source_quote": "Brake the commemorative bread, / And drank the Spirit of their Head.",
+      "suggested_fix": "ترجمے میں مے یا پیالے کا اضافہ نہ ہو؛ مثلاً: «یادگاری روٹی توڑتے، / اور اپنے پیشوا کی روح پیتے تھے۔»",
+      "translation_quote": "یادگاری روٹی توڑتے، / اور اپنے پیشوا کی روح کا پیالہ پیتے تھے۔"
+    }
+  ],
+  "finished_at": "2026-12-30T12:57:27+00:00",
   "id": "b7df925ac9e57bac87937fdf45a56f6e",
   "issue_id": "5f14401b-358f-4995-8dfe-a5c590c7cf33",
   "language": "urd",
@@ -120,9 +148,11 @@
     }
   },
   "protected": false,
+  "quality_score": 98,
   "rejection_reason": "Audit the full candidate against the authoritative English and substantiate each finding",
   "review_attempts": 1,
   "review_model": "gpt-6-luna",
+  "review_model_actual": "gpt-6-luna",
   "source_snapshot": "state/sources/abbaaafa39af77fe53805be7b4a265ab0b36e50c44918962bee569152b21cc99.json",
   "stage": "review1",
   "stage_budget": {
@@ -138,7 +168,7 @@
     "total_reserved_usd": 0.087495,
     "version": 1
   },
-  "status": "in_batch",
+  "status": "complete",
   "translation_attempts": 1,
   "translation_key": "3000230837303a0be2d709f5a6bcf7763021e48e9bd48f6efcbc7776bf9165ee",
   "translation_model_actual": "gpt-6-luna"

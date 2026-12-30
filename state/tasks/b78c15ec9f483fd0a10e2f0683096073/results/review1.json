@@ -1,0 +1,38 @@
+{
+  "provenance": {
+    "model": "gpt-6-luna",
+    "request_id": "7f5c9ddf-c6cb-489b-ab52-d6181560f5ea",
+    "response_id": "chatcmpl-F0nEHP3y6fKZaDZN3ExiIecqamYIu",
+    "usage": {
+      "completion_tokens": 691,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 593,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 8864,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 7761,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 9555
+    }
+  },
+  "received_at": "2026-12-30T12:57:26+00:00",
+  "result": {
+    "findings": [
+      {
+        "location": "آخری پیراگراف",
+        "severity": "minor",
+        "source_quote": "Dear fellow parents, now it is our turn",
+        "suggested_fix": "میرے عزیز والدین، اب ہماری باری ہے",
+        "translation_quote": "عزیز ہم والدین، اب ہماری باری ہے"
+      }
+    ],
+    "findings_complete": true,
+    "passed": true,
+    "score": 98
+  }
+}

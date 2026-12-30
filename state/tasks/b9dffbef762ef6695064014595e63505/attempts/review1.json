@@ -1,0 +1,32 @@
+{
+  "received_at": "2026-12-30T12:57:27+00:00",
+  "response": {
+    "content": "{\"findings\":[{\"location\":\"본문, 믿음에 관한 장의 세 번째 인용문\",\"severity\":\"major\",\"source_quote\":\"Just as well might I join in with the laments of a drunkard, and unite with him in prayer for grace to endure the discipline of his fatal appetite, as to give way for one instant to the weak complaints of these enslaved souls, and try to console them under their slavery.\",\"suggested_fix\":\"술주정뱅이의 한탄에 동조하고 그의 치명적인 욕망을 견딜 은혜를 달라고 함께 기도하는 것은, 이처럼 사로잡힌 영혼들의 나약한 불평에 한순간이라도 굴복하고 그들의 속박을 위로하는 것과 마찬가지일 것입니다.\",\"translation_quote\":\"술주정뱅이의 한탄에 동조하고, 그의 치명적인 욕망을 견딜 은혜를 달라고 함께 기도하는 편이, 이처럼 사로잡힌 영혼들의 나약한 불평에 한순간이라도 굴복하고 그들의 속박을 위로하는 것만큼이나 나을 것입니다.\"}],\"findings_complete\":true,\"passed\":false,\"score\":92}",
+    "content_bytes": 1052,
+    "content_evidence_truncated": false,
+    "content_sha256": "9be04c8ff92a79a68706450af489e64fbe167bef0a8ba5f38eb1ebd33fa0b9bd",
+    "finish_reason": "stop",
+    "model": "gpt-6-luna",
+    "outcome": "structured_response",
+    "provider_failure": null,
+    "usage": {
+      "completion_tokens": 921,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 640,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 6293,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 5190,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 7214
+    }
+  },
+  "review_attempts": 1,
+  "stage": "review1",
+  "translation_attempts": 1
+}

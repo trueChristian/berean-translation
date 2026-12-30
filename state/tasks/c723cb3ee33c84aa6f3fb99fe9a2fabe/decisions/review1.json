@@ -1,0 +1,14 @@
+{
+  "findings": [
+    {
+      "location": "First stanza, third line",
+      "severity": "minor",
+      "source_quote": "Steep jagged rocks, front, left and right,",
+      "suggested_fix": "Απόκρημνοι, κοφτεροί και οδοντωτοί βράχοι, μπροστά, αριστερά και δεξιά,",
+      "translation_quote": "Απόκρημνοι, κοφτερά οδοντωτοί βράχοι, μπροστά, αριστερά και δεξιά,"
+    }
+  ],
+  "outcome": "quality_pass",
+  "reason": null,
+  "stage": "review1"
+}

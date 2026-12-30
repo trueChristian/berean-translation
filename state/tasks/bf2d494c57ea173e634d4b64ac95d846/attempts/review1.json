@@ -1,0 +1,32 @@
+{
+  "received_at": "2026-12-30T12:57:30+00:00",
+  "response": {
+    "content": "{\"findings\":[{\"location\":\"Párrafo que comienza «Lo que debe destacarnos…»\",\"severity\":\"minor\",\"source_quote\":\"What should stand out to us as we consider what is said in this definition\",\"suggested_fix\":\"Lo que debe llamarnos la atención al considerar lo que dice esta definición\",\"translation_quote\":\"Lo que debe destacarnos al considerar lo que dice esta definición\"}],\"findings_complete\":true,\"passed\":true,\"score\":98}",
+    "content_bytes": 428,
+    "content_evidence_truncated": false,
+    "content_sha256": "cd370b97be063f6773fe0b6e50ef64dbd6775bacba879d1d2d014cc6aef2ab9e",
+    "finish_reason": "stop",
+    "model": "gpt-6-luna",
+    "outcome": "structured_response",
+    "provider_failure": null,
+    "usage": {
+      "completion_tokens": 840,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 727,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 10496,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 9393,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 11336
+    }
+  },
+  "review_attempts": 1,
+  "stage": "review1",
+  "translation_attempts": 1
+}

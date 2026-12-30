@@ -1,0 +1,38 @@
+{
+  "provenance": {
+    "model": "gpt-6-luna",
+    "request_id": "fa4d27f1-d790-4a0c-9064-a3afafab30eb",
+    "response_id": "chatcmpl-F0nDZeMtSMzuFg5MRcGe0LT62YJ1z",
+    "usage": {
+      "completion_tokens": 499,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 426,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 2016,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 913,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 2515
+    }
+  },
+  "received_at": "2026-12-30T12:57:29+00:00",
+  "result": {
+    "findings": [
+      {
+        "location": "title",
+        "severity": "minor",
+        "source_quote": "They Crucified God",
+        "suggested_fix": "Walisulubisha Mungu",
+        "translation_quote": "Walimwua Mungu Msalabani"
+      }
+    ],
+    "findings_complete": true,
+    "passed": true,
+    "score": 97
+  }
+}

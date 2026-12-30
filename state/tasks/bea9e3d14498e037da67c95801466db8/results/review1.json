@@ -1,0 +1,45 @@
+{
+  "provenance": {
+    "model": "gpt-6-luna",
+    "request_id": "9d8e9161-f0c3-4c5c-ba25-efe43f4b138a",
+    "response_id": "chatcmpl-F0nDhhUULJqyH55ENOp2zthxtoxIs",
+    "usage": {
+      "completion_tokens": 817,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 565,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 5260,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 4157,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 6077
+    }
+  },
+  "received_at": "2026-12-30T12:57:29+00:00",
+  "result": {
+    "findings": [
+      {
+        "location": "Opening paragraph",
+        "severity": "major",
+        "source_quote": "“how many sermons I get while conducting family devotions”",
+        "suggested_fix": "Replace “οικογενειακές devotions” with “οικογενειακές ώρες λατρείας” (or another natural Greek equivalent).",
+        "translation_quote": "“πόσα κηρύγματα λαμβάνω όταν κάνω οικογενειακές devotions”"
+      },
+      {
+        "location": "Final paragraph",
+        "severity": "major",
+        "source_quote": "“the Apostle Paul when he was lost at sea for fourteen days”",
+        "suggested_fix": "Replace “όταν ναυαγός στη θάλασσα επί δεκατέσσερις ημέρες” with “όταν βρέθηκε χαμένος στη θάλασσα επί δεκατέσσερις ημέρες” to avoid stating that he was shipwrecked during that period.",
+        "translation_quote": "“του αποστόλου Παύλου, όταν ναυαγός στη θάλασσα επί δεκατέσσερις ημέρες”"
+      }
+    ],
+    "findings_complete": true,
+    "passed": false,
+    "score": 91
+  }
+}

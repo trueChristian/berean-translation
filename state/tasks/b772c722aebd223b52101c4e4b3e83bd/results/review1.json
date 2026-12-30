@@ -1,0 +1,38 @@
+{
+  "provenance": {
+    "model": "gpt-6-luna",
+    "request_id": "bf4d7c23-356d-4852-a8a5-17e3ec18cea2",
+    "response_id": "chatcmpl-F0nEAlaI2xoy2R8ZxGKeZNeDwcwbC",
+    "usage": {
+      "completion_tokens": 488,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 394,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 3733,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 2630,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 4221
+    }
+  },
+  "received_at": "2026-12-30T12:57:26+00:00",
+  "result": {
+    "findings": [
+      {
+        "location": "section",
+        "severity": "minor",
+        "source_quote": "The Heartbeat of The Remnant",
+        "suggested_fix": "Φιλανθρωπική Διακονία Ευαγγελικών Κασετών & Ο Σφυγμός του Remnant",
+        "translation_quote": "Η Καρδιά του Remnant"
+      }
+    ],
+    "findings_complete": true,
+    "passed": true,
+    "score": 99
+  }
+}

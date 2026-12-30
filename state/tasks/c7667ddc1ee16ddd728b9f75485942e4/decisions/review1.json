@@ -1,0 +1,14 @@
+{
+  "findings": [
+    {
+      "location": "Article body, paragraph beginning “A faithful man at home…”",
+      "severity": "minor",
+      "source_quote": "“we have become an able minister without even going away to a school to prepare.”",
+      "suggested_fix": "Replace the closing clause with “और देखो, किसी विद्यालय में जाकर तैयारी किए बिना ही हम कुशल सेवक बन गए हैं।”",
+      "translation_quote": "“बिना तैयारी के लिए किसी विद्यालय गए ही हम कुशल सेवक बन गए हैं।”"
+    }
+  ],
+  "outcome": "quality_pass",
+  "reason": null,
+  "stage": "review1"
+}

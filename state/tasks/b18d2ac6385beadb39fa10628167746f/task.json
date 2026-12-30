@@ -5,7 +5,6 @@
   "autonomous_recovery": false,
   "base_html_sha256": null,
   "base_metadata_sha256": null,
-  "batch": "805ac1d112bf49d484eb8c8e319737f6",
   "campaign": "auto-7b6003d0ed86329482c50ebb2647951fb6a770eaa0f8e522466c5afc2e0a1b2e",
   "created_at": "2026-12-04T12:24:36+00:00",
   "events": [
@@ -28,10 +27,46 @@
         },
         "total_tokens": 5828
       }
+    },
+    {
+      "model": "gpt-6-luna",
+      "stage": "review1",
+      "usage": {
+        "completion_tokens": 688,
+        "completion_tokens_details": {
+          "accepted_prediction_tokens": 0,
+          "audio_tokens": 0,
+          "reasoning_tokens": 499,
+          "rejected_prediction_tokens": 0
+        },
+        "prompt_tokens": 6182,
+        "prompt_tokens_details": {
+          "audio_tokens": 0,
+          "cache_write_tokens": 6179,
+          "cached_tokens": 0
+        },
+        "total_tokens": 6870
+      }
     }
   ],
   "failure_kind": "structured_response",
-  "findings": [],
+  "findings": [
+    {
+      "location": "Parágrafo iniciado por “Meu coração se alegra”",
+      "severity": "minor",
+      "source_quote": "My heart is comforted whenever I am privileged to meet fellow travelers such as these.",
+      "suggested_fix": "Meu coração é consolado sempre que tenho o privilégio de encontrar companheiros de jornada como estes.",
+      "translation_quote": "Meu coração se alegra sempre que tenho o privilégio de encontrar companheiros de jornada como estes."
+    },
+    {
+      "location": "Item da lista iniciado por “amam os filhos”",
+      "severity": "minor",
+      "source_quote": "Mothers delight in filling their place, created by God.",
+      "suggested_fix": "As mães se alegram em ocupar o lugar que Deus criou para elas.",
+      "translation_quote": "As mães se alegram em preencher o lugar que Deus lhes designou."
+    }
+  ],
+  "finished_at": "2026-12-30T12:57:25+00:00",
   "id": "b18d2ac6385beadb39fa10628167746f",
   "issue_id": "5ba8507d-53a4-5863-9900-c3f62898ad44",
   "language": "por",
@@ -120,9 +155,11 @@
     }
   },
   "protected": false,
+  "quality_score": 98,
   "rejection_reason": "Audit the full candidate against the authoritative English and substantiate each finding",
   "review_attempts": 1,
   "review_model": "gpt-6-luna",
+  "review_model_actual": "gpt-6-luna",
   "source_snapshot": "state/sources/19f358b7669a7d4ff48a7fefbcdc687e35a6a12510ee8ba4de3897f5f511830e.json",
   "stage": "review1",
   "stage_budget": {
@@ -138,7 +175,7 @@
     "total_reserved_usd": 0.088685,
     "version": 1
   },
-  "status": "in_batch",
+  "status": "complete",
   "translation_attempts": 1,
   "translation_key": "2e102ab0cbb7c62a1dbcf54e73534964d13a3ff230d606a740033b3e7b8521b8",
   "translation_model_actual": "gpt-6-luna"

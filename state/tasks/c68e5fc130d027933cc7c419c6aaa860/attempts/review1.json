@@ -1,0 +1,32 @@
+{
+  "received_at": "2026-12-30T12:57:31+00:00",
+  "response": {
+    "content": "{\"findings\":[{\"location\":\"Paragraph beginning «إذًا، من هم؟ وما اسمهم؟»\",\"severity\":\"minor\",\"source_quote\":\"As the Spirit of Christ broods over the world stirring and drawing out a people who will love Him with all their heart, and walk in His ways.\",\"suggested_fix\":\"Replace «فالروح المسيح يحوم فوق العالم» with «فروح المسيح يحوم فوق العالم» to express “the Spirit of Christ” in natural Arabic.\",\"translation_quote\":\"فالروح المسيح يحوم فوق العالم، ويحرّك شعبًا ويجتذبه، شعبًا سيحبه من كل قلبه ويسلك في طرقه.\"}],\"findings_complete\":true,\"passed\":true,\"score\":98}",
+    "content_bytes": 713,
+    "content_evidence_truncated": false,
+    "content_sha256": "51a065bfd6f4c26747bb064adc7c0317283f3ffc8a6ecbadd395ce0ee9314bb4",
+    "finish_reason": "stop",
+    "model": "gpt-6-luna",
+    "outcome": "structured_response",
+    "provider_failure": null,
+    "usage": {
+      "completion_tokens": 679,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 512,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 4863,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 3760,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 5542
+    }
+  },
+  "review_attempts": 1,
+  "stage": "review1",
+  "translation_attempts": 1
+}

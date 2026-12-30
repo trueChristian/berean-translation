@@ -1,0 +1,32 @@
+{
+  "received_at": "2026-12-30T12:57:30+00:00",
+  "response": {
+    "content": "{\"findings\":[{\"location\":\"Image caption\",\"severity\":\"minor\",\"source_quote\":\"old wives’ fables\",\"suggested_fix\":\"Replace “fábulas de velhas” with “crendices populares” for a more natural, internationally intelligible rendering.\",\"translation_quote\":\"fábulas de velhas\"}],\"findings_complete\":true,\"passed\":true,\"score\":99}",
+    "content_bytes": 332,
+    "content_evidence_truncated": false,
+    "content_sha256": "0268aeadb78ca1401c92448476e0ddbedaedc397af496eb94158025df57d7562",
+    "finish_reason": "stop",
+    "model": "gpt-6-luna",
+    "outcome": "structured_response",
+    "provider_failure": null,
+    "usage": {
+      "completion_tokens": 702,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 605,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 4787,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 3684,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 5489
+    }
+  },
+  "review_attempts": 1,
+  "stage": "review1",
+  "translation_attempts": 1
+}

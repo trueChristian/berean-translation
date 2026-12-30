@@ -1,0 +1,32 @@
+{
+  "received_at": "2026-12-30T12:57:26+00:00",
+  "response": {
+    "content": "{\"findings\":[{\"location\":\"Paragraph beginning “There was a glow of holy enthusiasm...”\",\"severity\":\"major\",\"source_quote\":\"“Hundreds of thousands of men and women, of almost every nation had come to hear him”\",\"suggested_fix\":\"“প্রায় প্রতিটি জাতির কয়েক লক্ষ নারী-পুরুষ তাঁকে শুনতে এসেছিলেন”\",\"translation_quote\":\"“প্রায় প্রতিটি জাতির লক্ষ লক্ষ নারী-পুরুষ তাঁকে শুনতে এসেছিলেন”\"}],\"findings_complete\":true,\"passed\":false,\"score\":94}",
+    "content_bytes": 664,
+    "content_evidence_truncated": false,
+    "content_sha256": "334b99815a8f3e1dde2162cca5be56b78aeb4bbd0a030ec3ece5866c9bbfd687",
+    "finish_reason": "stop",
+    "model": "gpt-6-luna",
+    "outcome": "structured_response",
+    "provider_failure": null,
+    "usage": {
+      "completion_tokens": 909,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 777,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 11213,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 10110,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 12122
+    }
+  },
+  "review_attempts": 1,
+  "stage": "review1",
+  "translation_attempts": 1
+}

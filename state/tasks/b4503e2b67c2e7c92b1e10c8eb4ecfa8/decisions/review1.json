@@ -1,0 +1,21 @@
+{
+  "findings": [
+    {
+      "location": "Isaia 40:29 quotation",
+      "severity": "major",
+      "source_quote": "“He giveth power to the faint, and to them that have no might. He increaseth strength”",
+      "suggested_fix": "«Egli dà forza allo stanco e a chi non ne ha; accresce il vigore»",
+      "translation_quote": "«Egli dà forza allo stanco e accresce il vigore di colui che è spossato»"
+    },
+    {
+      "location": "Sidebar, “Il segreto della vita spirituale di George Mueller,” first elenco puntato",
+      "severity": "major",
+      "source_quote": "“Died to George Mueller: to his tastes, to his opinions, to his preferences and to his will:”",
+      "suggested_fix": "«Morì a se stesso, a George Mueller: ai suoi gusti, alle sue opinioni, alle sue preferenze e alla sua volontà:»",
+      "translation_quote": "«Morì a George Mueller: ai suoi gusti, alle sue opinioni, alle sue preferenze e alla sua volontà:»"
+    }
+  ],
+  "outcome": "quality_rejection",
+  "reason": null,
+  "stage": "review1"
+}

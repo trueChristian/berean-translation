@@ -1,0 +1,14 @@
+{
+  "findings": [
+    {
+      "location": "Paragraph 3, Isaiah 41:10 quotation",
+      "severity": "major",
+      "source_quote": "“I will strengthen thee; yea, I will help thee; yea, I will uphold thee”",
+      "suggested_fix": "Replace the relevant wording in the quotation with future forms that convey the source: „אחזק אותך; כן, אעזור לך; כן, אתמוך בך...”",
+      "translation_quote": "„אמצתיך, אף עזרתיך, אף תמכתיך”"
+    }
+  ],
+  "outcome": "quality_rejection",
+  "reason": null,
+  "stage": "review1"
+}

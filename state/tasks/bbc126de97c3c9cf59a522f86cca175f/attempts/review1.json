@@ -1,0 +1,32 @@
+{
+  "received_at": "2026-12-30T12:57:28+00:00",
+  "response": {
+    "content": "{\"findings\":[{\"location\":\"Lyrics, final stanza, first two lines\",\"severity\":\"minor\",\"source_quote\":\"Then we’ll sing and shout the story, / Of the wondrous blood divine;\",\"suggested_fix\":\"Dann besingen und verkünden wir die Geschichte / vom wundersamen göttlichen Blut;\",\"translation_quote\":\"Dann werden wir die Geschichte besingen und ausrufen, / vom wundersamen göttlichen Blut;\"}],\"findings_complete\":true,\"passed\":true,\"score\":98}",
+    "content_bytes": 438,
+    "content_evidence_truncated": false,
+    "content_sha256": "f8a53496424adc1a776798a33824819fd87dcbedcc65518c58ce217de9a8dc89",
+    "finish_reason": "stop",
+    "model": "gpt-6-luna",
+    "outcome": "structured_response",
+    "provider_failure": null,
+    "usage": {
+      "completion_tokens": 860,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 736,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 2257,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 1154,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 3117
+    }
+  },
+  "review_attempts": 1,
+  "stage": "review1",
+  "translation_attempts": 1
+}

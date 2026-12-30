@@ -1,0 +1,32 @@
+{
+  "received_at": "2026-12-30T12:57:25+00:00",
+  "response": {
+    "content": "{\"findings\":[{\"location\":\"Parágrafo iniciado por “Meu coração se alegra”\",\"severity\":\"minor\",\"source_quote\":\"My heart is comforted whenever I am privileged to meet fellow travelers such as these.\",\"suggested_fix\":\"Meu coração é consolado sempre que tenho o privilégio de encontrar companheiros de jornada como estes.\",\"translation_quote\":\"Meu coração se alegra sempre que tenho o privilégio de encontrar companheiros de jornada como estes.\"},{\"location\":\"Item da lista iniciado por “amam os filhos”\",\"severity\":\"minor\",\"source_quote\":\"Mothers delight in filling their place, created by God.\",\"suggested_fix\":\"As mães se alegram em ocupar o lugar que Deus criou para elas.\",\"translation_quote\":\"As mães se alegram em preencher o lugar que Deus lhes designou.\"}],\"findings_complete\":true,\"passed\":true,\"score\":98}",
+    "content_bytes": 831,
+    "content_evidence_truncated": false,
+    "content_sha256": "9f1c17b6598fa8938167e51c08c56287f3efedc8ae2b4af3d3fbb428a47c98e5",
+    "finish_reason": "stop",
+    "model": "gpt-6-luna",
+    "outcome": "structured_response",
+    "provider_failure": null,
+    "usage": {
+      "completion_tokens": 688,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 499,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 6182,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 6179,
+        "cached_tokens": 0
+      },
+      "total_tokens": 6870
+    }
+  },
+  "review_attempts": 1,
+  "stage": "review1",
+  "translation_attempts": 1
+}

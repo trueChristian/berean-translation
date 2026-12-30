@@ -1,0 +1,45 @@
+{
+  "provenance": {
+    "model": "gpt-6-luna",
+    "request_id": "1984e061-7972-434c-9397-7357ebacf0e0",
+    "response_id": "chatcmpl-F0nDj0ypLDRAwOrrE8uVasUwyVWTP",
+    "usage": {
+      "completion_tokens": 695,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 483,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 14114,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 13011,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 14809
+    }
+  },
+  "received_at": "2026-12-30T12:57:27+00:00",
+  "result": {
+    "findings": [
+      {
+        "location": "مأزق رومية 7:7، الفقرة الأولى",
+        "severity": "major",
+        "source_quote": "by the grace and mercy of God",
+        "suggested_fix": "إن كانت ادعاءات هذا الرجل حقيقية وممكنة، فلا بد لي بطريقة ما — بنعمة الله ورحمته — أن أحصل عليها.",
+        "translation_quote": "بنِعمة الله ورحمته — أن أحصل عليها"
+      },
+      {
+        "location": "من وجهة نظر إيمي، الفقرة الأخيرة قبل «المشاركة في الكنيسة المحلية»",
+        "severity": "minor",
+        "source_quote": "when I am praying or prophesying",
+        "suggested_fix": "لكن ما دامت الكتب المقدسة واضحة، فإن رأسي يكون مغطى حين أصلي أو أتنبأ.",
+        "translation_quote": "لكن ما دامت الكتب المقدسة واضحة، فإن رأسي يكون مغطى حين أصلي أو أتنبا."
+      }
+    ],
+    "findings_complete": true,
+    "passed": false,
+    "score": 92
+  }
+}

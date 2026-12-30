@@ -1,0 +1,45 @@
+{
+  "provenance": {
+    "model": "gpt-6-luna",
+    "request_id": "71e9b790-0a66-42f8-88e8-cb46335fca47",
+    "response_id": "chatcmpl-F0nDQHR3rBh1lnabvWOVreer7of1L",
+    "usage": {
+      "completion_tokens": 915,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 734,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 11402,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 10299,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 12317
+    }
+  },
+  "received_at": "2026-12-30T12:57:29+00:00",
+  "result": {
+    "findings": [
+      {
+        "location": "2 Timotheo 2:19 quotation",
+        "severity": "major",
+        "source_quote": "“every one that nameth the name of Christ”",
+        "suggested_fix": "Replace “Kila alitajaye jina la Bwana” with “Kila alitajaye jina la Kristo” to preserve the source’s wording and reference to Christ.",
+        "translation_quote": "“Kila alitajaye jina la Bwana”"
+      },
+      {
+        "location": "Title",
+        "severity": "minor",
+        "source_quote": "The Vibrant, Organic Church",
+        "suggested_fix": "Include the meaning of “Vibrant,” for example: “Kanisa Changamfu la Kilimo-Hai.”",
+        "translation_quote": "Kanisa Hai la Kilimo-Hai"
+      }
+    ],
+    "findings_complete": true,
+    "passed": false,
+    "score": 92
+  }
+}

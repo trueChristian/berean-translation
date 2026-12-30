@@ -1,0 +1,14 @@
+{
+  "findings": [
+    {
+      "location": "Poem, robe line",
+      "severity": "minor",
+      "source_quote": "They put upon God a scarlet robe of mockery.",
+      "suggested_fix": "उन्होंने उपहास के लिए <strong>परमेश्वर</strong> को सुर्ख लाल रंग का चोगा पहनाया।",
+      "translation_quote": "उन्होंने उपहास के लिए <strong>परमेश्वर</strong> को लाल रंग का चोगा पहनाया।"
+    }
+  ],
+  "outcome": "complete",
+  "reason": null,
+  "stage": "terminal"
+}

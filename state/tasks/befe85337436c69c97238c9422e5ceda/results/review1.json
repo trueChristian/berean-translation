@@ -1,0 +1,45 @@
+{
+  "provenance": {
+    "model": "gpt-6-luna",
+    "request_id": "8dfa892d-b1dc-46f7-9d9b-a9d74e43ce7e",
+    "response_id": "chatcmpl-F0nDxKQX0qtQi5JDMgz702QcBg0n7",
+    "usage": {
+      "completion_tokens": 915,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 742,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 4952,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 3849,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 5867
+    }
+  },
+  "received_at": "2026-12-30T12:57:29+00:00",
+  "result": {
+    "findings": [
+      {
+        "location": "HTML, bullet 4",
+        "severity": "minor",
+        "source_quote": "Many of them got caught by choosing to educate their own at home.",
+        "suggested_fix": "Mange av dem ble grepet av beslutningen om å undervise sine egne barn hjemme.",
+        "translation_quote": "Mange av dem ble fanget av valget om å undervise sine egne barn hjemme."
+      },
+      {
+        "location": "HTML, bullet 5",
+        "severity": "minor",
+        "source_quote": "slow down, and turn aside to seek the Lord.",
+        "suggested_fix": "roe ned og vende seg til side for å søke Herren.",
+        "translation_quote": "roe ned og vende seg bort for å søke Herren."
+      }
+    ],
+    "findings_complete": true,
+    "passed": true,
+    "score": 97
+  }
+}

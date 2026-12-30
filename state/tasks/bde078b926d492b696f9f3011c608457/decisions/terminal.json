@@ -1,0 +1,14 @@
+{
+  "findings": [
+    {
+      "location": "HTML, paragraph 5",
+      "severity": "minor",
+      "source_quote": "“After all, you usually are,” she grinned.",
+      "suggested_fix": "«В конце концов, ты обычно права», — сказала она с улыбкой.",
+      "translation_quote": "«В конце концов, обычно так и бывает»."
+    }
+  ],
+  "outcome": "complete",
+  "reason": null,
+  "stage": "terminal"
+}

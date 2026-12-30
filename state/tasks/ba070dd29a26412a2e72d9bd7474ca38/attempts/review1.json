@@ -1,0 +1,32 @@
+{
+  "received_at": "2026-12-30T12:57:27+00:00",
+  "response": {
+    "content": "{\"findings\":[{\"location\":\"Titel en artikel: eerste alinea; tweede alinea; laatste alinea\",\"severity\":\"major\",\"source_quote\":\"“Reacting or Responding”; “respond in obedience to the voice of God rather than to react in the flesh”; “as he responds to his God”; “as we respond to Him.”\",\"suggested_fix\":\"Behoud het onderscheid tussen reageren en antwoorden. Gebruik in de eerste alinea bijvoorbeeld “gehoorzaam antwoord te geven op Gods stem, in plaats van vleselijk te reageren”. Vertaal ook de genoemde gevallen van “responds” met passende vormen van “antwoorden”, zoals “wanneer hij zijn God antwoordt” en “wanneer we Hem antwoorden”.\",\"translation_quote\":\"“Reageren of antwoorden”; “gehoorzaam te reageren op Gods stem, in plaats van vleselijk te reageren”; “wanneer hij op zijn God reageert”; “wanneer we op Hem reageren”\"}],\"findings_complete\":true,\"passed\":false,\"score\":92}",
+    "content_bytes": 929,
+    "content_evidence_truncated": false,
+    "content_sha256": "4ec7a5baf3a64b83c6c4b271b4b4412a438cd171a3f27fb2960aa04a47b7e446",
+    "finish_reason": "stop",
+    "model": "gpt-6-luna",
+    "outcome": "structured_response",
+    "provider_failure": null,
+    "usage": {
+      "completion_tokens": 820,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 584,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 3445,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 2342,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 4265
+    }
+  },
+  "review_attempts": 1,
+  "stage": "review1",
+  "translation_attempts": 1
+}

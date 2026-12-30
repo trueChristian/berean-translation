@@ -1,0 +1,32 @@
+{
+  "received_at": "2026-12-30T12:57:28+00:00",
+  "response": {
+    "content": "{\"findings\":[{\"location\":\"अंतिम अनुच्छेद, प्रार्थना अनुरोध\",\"severity\":\"major\",\"source_quote\":\"Pray for born-again Hutterites still in the colonies as they decide where to move.\",\"suggested_fix\":\"बस्तियों में रह रहे उन हटराइटों के लिए प्रार्थना करें जिन्होंने नया जन्म पाया है और जो यह तय कर रहे हैं कि कहाँ जाना है।\",\"translation_quote\":\"बस्तियों में रह रहे उन नए जन्मे हटराइटों के लिए प्रार्थना करें, जो यह तय कर रहे हैं कि कहाँ जाना है।\"}],\"findings_complete\":true,\"passed\":false,\"score\":94}",
+    "content_bytes": 896,
+    "content_evidence_truncated": false,
+    "content_sha256": "e5aeb5b393613cfc58c1ade345365bdd16c459e62d971fae36e0e1851f6484d9",
+    "finish_reason": "stop",
+    "model": "gpt-6-luna",
+    "outcome": "structured_response",
+    "provider_failure": null,
+    "usage": {
+      "completion_tokens": 728,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 572,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 6280,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 5177,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 7008
+    }
+  },
+  "review_attempts": 1,
+  "stage": "review1",
+  "translation_attempts": 1
+}

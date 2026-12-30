@@ -1,0 +1,45 @@
+{
+  "provenance": {
+    "model": "gpt-6-luna",
+    "request_id": "1d7c6ca7-f1c7-44eb-b8ec-5b76d00d1257",
+    "response_id": "chatcmpl-F0nDcy4J3DC7kzsKGjf4sDIAqURNh",
+    "usage": {
+      "completion_tokens": 1034,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 743,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 13554,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 12451,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 14588
+    }
+  },
+  "received_at": "2026-12-30T12:57:28+00:00",
+  "result": {
+    "findings": [
+      {
+        "location": "Paragraph 5; paragraph 6; paragraph beginning “Every culture strives”; item 7",
+        "severity": "minor",
+        "source_quote": "“a hybrid form of animism”; “their animistic world view”; “The more primitive cultures (animists)”",
+        "suggested_fix": "Use a Kiswahili term that conveys belief in spirits, such as “imani ya roho za asili” or “uhai wa roho,” rather than “uhamasishaji/uhuishaji wa kila kitu.” For example: “mchanganyiko wa imani ya roho za asili …”",
+        "translation_quote": "“mchanganyiko wa uhuishaji wa kila kitu”; “mtazamo wao wa ulimwengu wa aina hiyo”; “wenye imani ya uhuishaji wa kila kitu”"
+      },
+      {
+        "location": "Paragraph 6",
+        "severity": "minor",
+        "source_quote": "“charms, spells, and lots of fear”",
+        "suggested_fix": "Replace “mazingaombwe” with “maneno ya uchawi” or another term for spells/incantations, e.g. “hirizi, maneno ya uchawi na hofu nyingi.”",
+        "translation_quote": "“hirizi, mazingaombwe na hofu nyingi”"
+      }
+    ],
+    "findings_complete": true,
+    "passed": true,
+    "score": 97
+  }
+}
