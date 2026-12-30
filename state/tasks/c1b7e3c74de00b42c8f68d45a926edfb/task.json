@@ -5,7 +5,6 @@
   "autonomous_recovery": false,
   "base_html_sha256": null,
   "base_metadata_sha256": null,
-  "batch": "e9e8a335d8f04fb8a0a1bdfae2088540",
   "campaign": "auto-7b6003d0ed86329482c50ebb2647951fb6a770eaa0f8e522466c5afc2e0a1b2e",
   "created_at": "2026-12-04T12:24:36+00:00",
   "events": [
@@ -48,18 +47,54 @@
         },
         "total_tokens": 12564
       }
+    },
+    {
+      "model": "gpt-6-luna",
+      "stage": "review2",
+      "usage": {
+        "completion_tokens": 314,
+        "completion_tokens_details": {
+          "accepted_prediction_tokens": 0,
+          "audio_tokens": 0,
+          "reasoning_tokens": 0,
+          "rejected_prediction_tokens": 0
+        },
+        "prompt_tokens": 8242,
+        "prompt_tokens_details": {
+          "audio_tokens": 0,
+          "cache_write_tokens": 7139,
+          "cached_tokens": 1100
+        },
+        "total_tokens": 8556
+      }
     }
   ],
-  "failure_kind": "structured_response",
+  "failure": "Final review failed; a recovery continuation must pass admission",
+  "failure_kind": "quality_rejection",
   "findings": [
     {
-      "location": "HTML/metadata contract",
-      "severity": "critical",
-      "source_quote": "",
-      "suggested_fix": "HTML structure, IDs, links, or immutable attributes changed; first difference at signature[52]: source /article[1]/p[16]/sup[2] ('start', 'sup', ()); translation /article[1]/p[16] ('end', 'p')",
-      "translation_quote": ""
+      "location": "HTML, paragraph beginning “Och så är det med kol”; century expression",
+      "severity": "major",
+      "source_quote": "“we in the 21st century would need coal”",
+      "suggested_fix": "Ändra till ”vi på 2000-talet skulle behöva kol” (utan tomt <sup>-element).",
+      "translation_quote": "“vi på 2000<sup></sup>-talet skulle behöva kol”"
+    },
+    {
+      "location": "HTML, paragraph beginning “Har jag några vetenskapliga bevis för att Gud gjorde kol”; age of coal",
+      "severity": "major",
+      "source_quote": "“coal that was already 2,994,000 million years old”",
+      "suggested_fix": "Bevara den tryckta mängden, exempelvis: ”kol som redan var 2 994 000 miljoner år gammalt”.",
+      "translation_quote": "“kol som redan var 2 994 000 miljoner år gammalt”"
+    },
+    {
+      "location": "HTML, blockquote; Hebrews 11:3 quotation",
+      "severity": "major",
+      "source_quote": "“so that things which are seen were not made of things which do appear”",
+      "suggested_fix": "Översätt meningen utan att vända dess betydelse, exempelvis: ”så att det synliga inte har blivit till av det som är synligt.”",
+      "translation_quote": "“så att det synliga inte har blivit till av något synligt.”"
     }
   ],
+  "finished_at": "2026-12-30T13:20:11+00:00",
   "id": "c1b7e3c74de00b42c8f68d45a926edfb",
   "issue_id": "5ba8507d-53a4-5863-9900-c3f62898ad44",
   "language": "swe",
@@ -148,9 +183,11 @@
     }
   },
   "protected": false,
+  "quality_score": 89,
   "rejection_reason": "Audit the full candidate against the authoritative English and substantiate each finding",
   "review_attempts": 1,
   "review_model": "gpt-6-luna",
+  "review_model_actual": "gpt-6-luna",
   "source_snapshot": "state/sources/7a29dc08d1acc6ceb87056db62e87d522aa46dea061fe18eab51356cfe6a0da7.json",
   "stage": "review2",
   "stage_budget": {
@@ -166,7 +203,7 @@
     "total_reserved_usd": 0.089663,
     "version": 1
   },
-  "status": "in_batch",
+  "status": "not_ready",
   "translation_attempts": 2,
   "translation_key": "e4fd99180c04ba94cb951b173998aafe175b2b135115de819b95899773992d8b",
   "translation_model_actual": "gpt-6-luna"

@@ -1,0 +1,32 @@
+{
+  "received_at": "2026-12-30T13:20:10+00:00",
+  "response": {
+    "content": "{\"findings\":[{\"location\":\"HTML, Gedichtzeile 8\",\"severity\":\"minor\",\"source_quote\":\"They spit upon God's face and smote Him on the head.\",\"suggested_fix\":\"Sie spuckten Gott ins Gesicht und schlugen Ihn auf den Kopf.\",\"translation_quote\":\"Sie spuckten Gottes Gesicht an und schlugen Ihn auf den Kopf.\"}],\"findings_complete\":true,\"passed\":true,\"score\":99}",
+    "content_bytes": 352,
+    "content_evidence_truncated": false,
+    "content_sha256": "7d62935e45fb2a110f5cfb4c0bd1cb4934867ab9dd82fc9aff49bc7f94db8dcc",
+    "finish_reason": "stop",
+    "model": "gpt-6-luna",
+    "outcome": "structured_response",
+    "provider_failure": null,
+    "usage": {
+      "completion_tokens": 383,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 279,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 1993,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 1990,
+        "cached_tokens": 0
+      },
+      "total_tokens": 2376
+    }
+  },
+  "review_attempts": 1,
+  "stage": "review2",
+  "translation_attempts": 2
+}

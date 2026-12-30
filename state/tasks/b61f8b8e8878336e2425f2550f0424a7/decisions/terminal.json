@@ -1,0 +1,14 @@
+{
+  "findings": [
+    {
+      "location": "HTML, Gedichtzeile 8",
+      "severity": "minor",
+      "source_quote": "They spit upon God's face and smote Him on the head.",
+      "suggested_fix": "Sie spuckten Gott ins Gesicht und schlugen Ihn auf den Kopf.",
+      "translation_quote": "Sie spuckten Gottes Gesicht an und schlugen Ihn auf den Kopf."
+    }
+  ],
+  "outcome": "complete",
+  "reason": null,
+  "stage": "terminal"
+}

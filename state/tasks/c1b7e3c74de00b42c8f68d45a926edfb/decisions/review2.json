@@ -1,0 +1,28 @@
+{
+  "findings": [
+    {
+      "location": "HTML, paragraph beginning “Och så är det med kol”; century expression",
+      "severity": "major",
+      "source_quote": "“we in the 21st century would need coal”",
+      "suggested_fix": "Ändra till ”vi på 2000-talet skulle behöva kol” (utan tomt <sup>-element).",
+      "translation_quote": "“vi på 2000<sup></sup>-talet skulle behöva kol”"
+    },
+    {
+      "location": "HTML, paragraph beginning “Har jag några vetenskapliga bevis för att Gud gjorde kol”; age of coal",
+      "severity": "major",
+      "source_quote": "“coal that was already 2,994,000 million years old”",
+      "suggested_fix": "Bevara den tryckta mängden, exempelvis: ”kol som redan var 2 994 000 miljoner år gammalt”.",
+      "translation_quote": "“kol som redan var 2 994 000 miljoner år gammalt”"
+    },
+    {
+      "location": "HTML, blockquote; Hebrews 11:3 quotation",
+      "severity": "major",
+      "source_quote": "“so that things which are seen were not made of things which do appear”",
+      "suggested_fix": "Översätt meningen utan att vända dess betydelse, exempelvis: ”så att det synliga inte har blivit till av det som är synligt.”",
+      "translation_quote": "“så att det synliga inte har blivit till av något synligt.”"
+    }
+  ],
+  "outcome": "quality_rejection",
+  "reason": null,
+  "stage": "review2"
+}
