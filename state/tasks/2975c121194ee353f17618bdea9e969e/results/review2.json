@@ -1,0 +1,38 @@
+{
+  "provenance": {
+    "model": "gpt-6.1-sol",
+    "request_id": "ce60aeae-0b98-480a-a8db-d6624a3f029c",
+    "response_id": "chatcmpl-F0gQICl70aPOKxOOpO3F1FSnCrTax",
+    "usage": {
+      "completion_tokens": 350,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 243,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 5006,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 3903,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 5356
+    }
+  },
+  "received_at": "2026-12-30T05:23:53+00:00",
+  "result": {
+    "findings": [
+      {
+        "location": "translation.html, Teil 2, Strophe „O mache sie einer Seele und eines Herzens“, Zeile 1",
+        "severity": "minor",
+        "source_quote": "O make them of one soul and heart,",
+        "suggested_fix": "O lass sie eines Herzens und einer Seele sein,",
+        "translation_quote": "O mache sie einer Seele und eines Herzens,"
+      }
+    ],
+    "findings_complete": true,
+    "passed": true,
+    "score": 98
+  }
+}

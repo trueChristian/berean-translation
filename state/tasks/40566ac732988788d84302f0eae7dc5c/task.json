@@ -5,7 +5,6 @@
   "autonomous_recovery": true,
   "base_html_sha256": null,
   "base_metadata_sha256": null,
-  "batch": "5876263b75ae45338f1477e5551a9b31",
   "campaign": "auto-55f0d60350162d7a22be4eaf651dc4684c3bbf1ffe1bc92386e36a31c02ec207",
   "created_at": "2026-12-29T21:09:46+00:00",
   "events": [
@@ -28,18 +27,31 @@
         },
         "total_tokens": 6272
       }
+    },
+    {
+      "model": "gpt-6.1-sol",
+      "stage": "review2",
+      "usage": {
+        "completion_tokens": 96,
+        "completion_tokens_details": {
+          "accepted_prediction_tokens": 0,
+          "audio_tokens": 0,
+          "reasoning_tokens": 64,
+          "rejected_prediction_tokens": 0
+        },
+        "prompt_tokens": 4386,
+        "prompt_tokens_details": {
+          "audio_tokens": 0,
+          "cache_write_tokens": 3283,
+          "cached_tokens": 1100
+        },
+        "total_tokens": 4482
+      }
     }
   ],
   "failure_kind": "structured_response",
-  "findings": [
-    {
-      "location": "P5, Jerry's chores",
-      "severity": "major",
-      "source_quote": "clean staffs",
-      "suggested_fix": "Replace “kusafisha vibanda” with “kusafisha vifaa” to reflect “clean staffs” as printed, without introducing a different object.",
-      "translation_quote": "kusafisha vibanda"
-    }
-  ],
+  "findings": [],
+  "finished_at": "2026-12-30T05:23:53+00:00",
   "id": "40566ac732988788d84302f0eae7dc5c",
   "issue_id": "5a267233-b126-4092-a82b-2cd2ed4884af",
   "language": "swa",
@@ -128,9 +140,11 @@
     }
   },
   "protected": false,
+  "quality_score": 99,
   "rejection_reason": "Audit the full candidate against the authoritative English and substantiate each finding",
   "review_attempts": 1,
   "review_model": "gpt-6.1-sol",
+  "review_model_actual": "gpt-6.1-sol",
   "source_snapshot": "state/sources/493701b1f0ad35e028933d758adf9544c5caa88ce347bf87008fb12b719c7f14.json",
   "stage": "review2",
   "stage_budget": {
@@ -144,7 +158,7 @@
     "total_reserved_usd": 0.554283,
     "version": 1
   },
-  "status": "in_batch",
+  "status": "complete",
   "translation_attempts": 1,
   "translation_key": "e1e174bc8122b64eb95fc36f211734f638ee967286c1aab713f6b29d9317000d",
   "translation_model_actual": "gpt-6.1-sol"

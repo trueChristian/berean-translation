@@ -5,7 +5,6 @@
   "autonomous_recovery": true,
   "base_html_sha256": null,
   "base_metadata_sha256": null,
-  "batch": "5876263b75ae45338f1477e5551a9b31",
   "campaign": "auto-55f0d60350162d7a22be4eaf651dc4684c3bbf1ffe1bc92386e36a31c02ec207",
   "created_at": "2026-12-29T21:09:48+00:00",
   "events": [
@@ -28,18 +27,31 @@
         },
         "total_tokens": 9612
       }
+    },
+    {
+      "model": "gpt-6.1-sol",
+      "stage": "review2",
+      "usage": {
+        "completion_tokens": 72,
+        "completion_tokens_details": {
+          "accepted_prediction_tokens": 0,
+          "audio_tokens": 0,
+          "reasoning_tokens": 40,
+          "rejected_prediction_tokens": 0
+        },
+        "prompt_tokens": 6536,
+        "prompt_tokens_details": {
+          "audio_tokens": 0,
+          "cache_write_tokens": 6533,
+          "cached_tokens": 0
+        },
+        "total_tokens": 6608
+      }
     }
   ],
   "failure_kind": "structured_response",
-  "findings": [
-    {
-      "location": "الفقرة التي تبدأ بـ«لا بد أن أتساءل كيف كان سيبدو المشهد كله»",
-      "severity": "major",
-      "source_quote": "Some angels would have been seen carrying our little Nathanael",
-      "suggested_fix": "Replace with «ولرأيت بعض الملائكة وهم يحملون صغيرنا نثنائيل» to retain the hypothetical framing of the imagined view into the spirit world.",
-      "translation_quote": "ولا بد أن ملائكة شوهدت وهي تحمل صغيرنا نثنائيل"
-    }
-  ],
+  "findings": [],
+  "finished_at": "2026-12-30T05:23:53+00:00",
   "id": "1d9c12d594b44276033e346d93e174e4",
   "issue_id": "5f14401b-358f-4995-8dfe-a5c590c7cf33",
   "language": "ara",
@@ -128,9 +140,11 @@
     }
   },
   "protected": false,
+  "quality_score": 98,
   "rejection_reason": "Audit the full candidate against the authoritative English and substantiate each finding",
   "review_attempts": 1,
   "review_model": "gpt-6.1-sol",
+  "review_model_actual": "gpt-6.1-sol",
   "source_snapshot": "state/sources/ac019dba8524004f72a24c32bf911b0c9a7f064a9d0afec9cc425949e113b7a0.json",
   "stage": "review2",
   "stage_budget": {
@@ -144,7 +158,7 @@
     "total_reserved_usd": 0.575103,
     "version": 1
   },
-  "status": "in_batch",
+  "status": "complete",
   "translation_attempts": 1,
   "translation_key": "1d24a8e982b7373c186a2a8cd0ccd23280adffed1eaee64ff6ae2b714a6c0823",
   "translation_model_actual": "gpt-6.1-sol"

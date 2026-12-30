@@ -5,7 +5,6 @@
   "autonomous_recovery": true,
   "base_html_sha256": null,
   "base_metadata_sha256": null,
-  "batch": "5876263b75ae45338f1477e5551a9b31",
   "campaign": "auto-55f0d60350162d7a22be4eaf651dc4684c3bbf1ffe1bc92386e36a31c02ec207",
   "created_at": "2026-12-29T21:09:49+00:00",
   "events": [
@@ -28,18 +27,31 @@
         },
         "total_tokens": 7509
       }
+    },
+    {
+      "model": "gpt-6.1-sol",
+      "stage": "review2",
+      "usage": {
+        "completion_tokens": 167,
+        "completion_tokens_details": {
+          "accepted_prediction_tokens": 0,
+          "audio_tokens": 0,
+          "reasoning_tokens": 135,
+          "rejected_prediction_tokens": 0
+        },
+        "prompt_tokens": 5105,
+        "prompt_tokens_details": {
+          "audio_tokens": 0,
+          "cache_write_tokens": 4002,
+          "cached_tokens": 1100
+        },
+        "total_tokens": 5272
+      }
     }
   ],
   "failure_kind": "structured_response",
-  "findings": [
-    {
-      "location": "Secondo blocco, strofa che inizia «In them let all mankind behold»",
-      "severity": "major",
-      "source_quote": "Mighty their envious woes to move, / A proverb of reproach—and love.",
-      "suggested_fix": "Rivedi i due versi mantenendo il senso stampato: «Potenti nel commuovere i loro dolori invidiosi, / proverbio di biasimo e d’amore.»",
-      "translation_quote": "possano le loro sofferenze suscitare l’invidia, / proverbio di disprezzo e d’amore."
-    }
-  ],
+  "findings": [],
+  "finished_at": "2026-12-30T05:23:53+00:00",
   "id": "390120512e24bba23cb52294b4acec9f",
   "issue_id": "5f14401b-358f-4995-8dfe-a5c590c7cf33",
   "language": "ita",
@@ -128,9 +140,11 @@
     }
   },
   "protected": false,
+  "quality_score": 98,
   "rejection_reason": "Audit the full candidate against the authoritative English and substantiate each finding",
   "review_attempts": 1,
   "review_model": "gpt-6.1-sol",
+  "review_model_actual": "gpt-6.1-sol",
   "source_snapshot": "state/sources/abbaaafa39af77fe53805be7b4a265ab0b36e50c44918962bee569152b21cc99.json",
   "stage": "review2",
   "stage_budget": {
@@ -144,7 +158,7 @@
     "total_reserved_usd": 0.556027,
     "version": 1
   },
-  "status": "in_batch",
+  "status": "complete",
   "translation_attempts": 1,
   "translation_key": "3000230837303a0be2d709f5a6bcf7763021e48e9bd48f6efcbc7776bf9165ee",
   "translation_model_actual": "gpt-6.1-sol"
