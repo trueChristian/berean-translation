@@ -1,0 +1,32 @@
+{
+  "received_at": "2026-12-30T08:09:05+00:00",
+  "response": {
+    "content": "{\"html\":\"<article data-article-id=\\\"cba5e203-d81e-40a3-a3be-690c4de11399\\\">\\n  <figure><img src=\\\"/images/articles/cba5e203-d81e-40a3-a3be-690c4de11399-1.jpg\\\" alt=\\\"منحدرات جبلية تغطيها الثلوج تعلو قمم أشجار دائمة الخضرة داكنة.\\\"></figure>\\n  <p class=\\\"poem\\\"><strong>أنا واقف، يا رب؛<br>ضبابٌ يحجب عن عينيّ الرؤية.<br>صخورٌ شاهقةٌ حادّة، أمامي وعن يميني ويساري،<br>منخفضةٌ، قاتمةٌ، هائلةٌ، في الليل.<br>أين الطريق؟</strong></p>\\n  <p class=\\\"poem\\\"><strong>أنا واقف، يا رب؛<br>الصخر الأسود يطوّقني من خلفي.<br>وفوق رأسي ريحٌ عاتيةٌ تئنّ،<br>تبعث البرد والضيق في القلب والعقل.<br>إني خائف!</strong></p>\\n  <p class=\\\"poem\\\"><strong>أجابني، وعلى وجهه<br>نظرةٌ من نعمةٍ لا توصف،<br>ومن محبةٍ كاملةٍ متفهمة،<br>أزالت كل تذمّري.</strong></p>\\n  <p class=\\\"poem\\\"><strong>أنا واقف، يا رب؛<br>منذ أن تكلمتَ، يا رب، أبصرتُ<br>أنك أحطتَ بي — هذه الصخور هي أنت!<br>وبما أن محبتك تطوّقني،<br>أقف وأرنّم.</strong></p>\\n</article>\\n\",\"section\":null,\"subtitle\":null,\"title\":\"أنا واقف\"}",
+    "content_bytes": 1397,
+    "content_evidence_truncated": false,
+    "content_sha256": "c021561c7eb2c2e7117d43564d8179a2b5c2a2268f28520a603c6b8075274183",
+    "finish_reason": "stop",
+    "model": "gpt-6-luna",
+    "outcome": "structured_response",
+    "provider_failure": null,
+    "usage": {
+      "completion_tokens": 529,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 94,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 1160,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 1157,
+        "cached_tokens": 0
+      },
+      "total_tokens": 1689
+    }
+  },
+  "review_attempts": 0,
+  "stage": "translate",
+  "translation_attempts": 1
+}

@@ -1,0 +1,30 @@
+{
+  "provenance": {
+    "model": "gpt-6-luna",
+    "request_id": "3e690cfc-63c7-4e70-bfbb-42c65cffb502",
+    "response_id": "chatcmpl-F0ivGLgReI508HPH9wWKYqj5HwR5z",
+    "usage": {
+      "completion_tokens": 408,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 0,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 1155,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 1152,
+        "cached_tokens": 0
+      },
+      "total_tokens": 1563
+    }
+  },
+  "received_at": "2026-12-30T08:09:05+00:00",
+  "result": {
+    "html": "<article data-article-id=\"cba5e203-d81e-40a3-a3be-690c4de11399\">\n  <figure><img src=\"/images/articles/cba5e203-d81e-40a3-a3be-690c4de11399-1.jpg\" alt=\"Scogliere montane coperte di neve sopra le cime scure di alberi sempreverdi.\"></figure>\n  <p class=\"poem\"><strong>Resto in piedi, Signore;<br>C’è una nebbia che mi offusca la vista.<br>Ripide rocce frastagliate, davanti, a sinistra e a destra,<br>Più in basso, cupe, gigantesche, nella notte.<br>Dov’è la via?</strong></p>\n  <p class=\"poem\"><strong>Resto in piedi, Signore;<br>La nera roccia mi stringe alle spalle.<br>Sopra il mio capo un vento lamentoso<br>Mi gela e opprime il cuore e la mente.<br>Ho paura!</strong></p>\n  <p class=\"poem\"><strong>Mi rispose e sul suo volto<br>Un’espressione ineffabile di grazia,<br>Di amore perfetto e comprensivo,<br>Che fece cessare ogni mio mormorio.</strong></p>\n  <p class=\"poem\"><strong>Resto in piedi, Signore;<br>Da quando hai parlato, Signore, vedo<br>Che mi hai circondato: queste rocce sei Tu!<br>E, poiché il tuo amore mi avvolge,<br>Resto in piedi e canto.</strong></p>\n</article>\n",
+    "section": null,
+    "subtitle": null,
+    "title": "Resto in piedi"
+  }
+}
