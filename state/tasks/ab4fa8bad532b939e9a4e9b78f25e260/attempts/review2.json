@@ -1,0 +1,32 @@
+{
+  "received_at": "2026-12-30T05:58:24+00:00",
+  "response": {
+    "content": "{\"findings\":[{\"location\":\"html: абзац «Мы иногда слышим, как люди говорят…»\",\"severity\":\"minor\",\"source_quote\":\"if you look closely at the text in Mark 16\",\"suggested_fix\":\"Заменить «если внимательно прочитать текст в Марка 16» на «если внимательно прочитать текст в 16-й главе Евангелия от Марка».\",\"translation_quote\":\"если внимательно прочитать текст в Марка 16\"}],\"findings_complete\":true,\"passed\":true,\"score\":98}",
+    "content_bytes": 591,
+    "content_evidence_truncated": false,
+    "content_sha256": "12dc576978117c46ef1df1e37f8722db6264d06bc725db4c615ea63bd141ae3c",
+    "finish_reason": "stop",
+    "model": "gpt-6.1-sol",
+    "outcome": "structured_response",
+    "provider_failure": null,
+    "usage": {
+      "completion_tokens": 242,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 116,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 8932,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 7829,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 9174
+    }
+  },
+  "review_attempts": 1,
+  "stage": "review2",
+  "translation_attempts": 1
+}

@@ -5,7 +5,6 @@
   "autonomous_recovery": true,
   "base_html_sha256": null,
   "base_metadata_sha256": null,
-  "batch": "b0259ff3ae1441fba151536db7b1ca95",
   "campaign": "auto-55f0d60350162d7a22be4eaf651dc4684c3bbf1ffe1bc92386e36a31c02ec207",
   "created_at": "2026-12-29T21:09:46+00:00",
   "events": [
@@ -28,18 +27,31 @@
         },
         "total_tokens": 21217
       }
+    },
+    {
+      "model": "gpt-6.1-sol",
+      "stage": "review2",
+      "usage": {
+        "completion_tokens": 75,
+        "completion_tokens_details": {
+          "accepted_prediction_tokens": 0,
+          "audio_tokens": 0,
+          "reasoning_tokens": 43,
+          "rejected_prediction_tokens": 0
+        },
+        "prompt_tokens": 14278,
+        "prompt_tokens_details": {
+          "audio_tokens": 0,
+          "cache_write_tokens": 13175,
+          "cached_tokens": 1100
+        },
+        "total_tokens": 14353
+      }
     }
   ],
   "failure_kind": "structured_response",
-  "findings": [
-    {
-      "location": "Proverbes 31:22, citation du verset",
-      "severity": "major",
-      "source_quote": "She maketh herself coverings of tapestry: her clothing is silk and purple.",
-      "suggested_fix": "Elle se fait des couvertures de tapisserie ; ses vêtements sont de soie et de pourpre.",
-      "translation_quote": "Elle se fait des couvertures, ses vêtements sont de fin lin et de pourpre."
-    }
-  ],
+  "findings": [],
+  "finished_at": "2026-12-30T05:58:24+00:00",
   "id": "8026be7994179082f1c3c8ee4a945239",
   "issue_id": "5a267233-b126-4092-a82b-2cd2ed4884af",
   "language": "fra",
@@ -128,9 +140,11 @@
     }
   },
   "protected": false,
+  "quality_score": 98,
   "rejection_reason": "Audit the full candidate against the authoritative English and substantiate each finding",
   "review_attempts": 1,
   "review_model": "gpt-6.1-sol",
+  "review_model_actual": "gpt-6.1-sol",
   "source_snapshot": "state/sources/4fefa5472e0d07b148d49a7b032772fb36eba19d28aac699cd787b53a738d123.json",
   "stage": "review2",
   "stage_budget": {
@@ -144,7 +158,7 @@
     "total_reserved_usd": 0.98728,
     "version": 1
   },
-  "status": "in_batch",
+  "status": "complete",
   "translation_attempts": 1,
   "translation_key": "021154e68bad210f90b82af6c2e683c06ab443860b61f717ad491da3fbfe2e55",
   "translation_model_actual": "gpt-6.1-sol"

@@ -5,7 +5,6 @@
   "autonomous_recovery": true,
   "base_html_sha256": null,
   "base_metadata_sha256": null,
-  "batch": "b0259ff3ae1441fba151536db7b1ca95",
   "campaign": "auto-55f0d60350162d7a22be4eaf651dc4684c3bbf1ffe1bc92386e36a31c02ec207",
   "created_at": "2026-12-29T21:09:47+00:00",
   "events": [
@@ -28,18 +27,31 @@
         },
         "total_tokens": 18792
       }
+    },
+    {
+      "model": "gpt-6.1-sol",
+      "stage": "review2",
+      "usage": {
+        "completion_tokens": 112,
+        "completion_tokens_details": {
+          "accepted_prediction_tokens": 0,
+          "audio_tokens": 0,
+          "reasoning_tokens": 80,
+          "rejected_prediction_tokens": 0
+        },
+        "prompt_tokens": 12545,
+        "prompt_tokens_details": {
+          "audio_tokens": 0,
+          "cache_write_tokens": 11442,
+          "cached_tokens": 1100
+        },
+        "total_tokens": 12657
+      }
     }
   ],
   "failure_kind": "structured_response",
-  "findings": [
-    {
-      "location": "Paragraf tentang keterlibatan keluarga dalam sihir",
-      "severity": "major",
-      "source_quote": "“This we have renounced and have no desire to return to.”",
-      "suggested_fix": "Ganti “Kami telah menyangkal hal itu dan tidak ingin kembali kepadanya” dengan “Kami telah meninggalkan keterlibatan itu dan tidak ingin kembali kepadanya.”",
-      "translation_quote": "“Kami telah menyangkal hal itu dan tidak ingin kembali kepadanya.”"
-    }
-  ],
+  "findings": [],
+  "finished_at": "2026-12-30T05:58:24+00:00",
   "id": "9bc1110eb1fc4d12aac0c7aabf7fe24c",
   "issue_id": "5b37aca8-4c81-5079-80f9-33af1c139beb",
   "language": "ind",
@@ -128,9 +140,11 @@
     }
   },
   "protected": false,
+  "quality_score": 99,
   "rejection_reason": "Audit the full candidate against the authoritative English and substantiate each finding",
   "review_attempts": 1,
   "review_model": "gpt-6.1-sol",
+  "review_model_actual": "gpt-6.1-sol",
   "source_snapshot": "state/sources/b54d3f628425a698fbfa0b812484a38c8a37f481679c27d3c38a3c9279f9b63e.json",
   "stage": "review2",
   "stage_budget": {
@@ -144,7 +158,7 @@
     "total_reserved_usd": 0.984433,
     "version": 1
   },
-  "status": "in_batch",
+  "status": "complete",
   "translation_attempts": 1,
   "translation_key": "f9ce01e9481ef7fd15de40f092892d57626f0060453fa06f0ddfa2a9c90bc75b",
   "translation_model_actual": "gpt-6.1-sol"

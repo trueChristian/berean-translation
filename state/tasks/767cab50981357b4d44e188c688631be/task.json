@@ -5,7 +5,6 @@
   "autonomous_recovery": true,
   "base_html_sha256": null,
   "base_metadata_sha256": null,
-  "batch": "b0259ff3ae1441fba151536db7b1ca95",
   "campaign": "auto-55f0d60350162d7a22be4eaf651dc4684c3bbf1ffe1bc92386e36a31c02ec207",
   "created_at": "2026-12-29T21:09:46+00:00",
   "events": [
@@ -28,18 +27,39 @@
         },
         "total_tokens": 14190
       }
+    },
+    {
+      "model": "gpt-6.1-sol",
+      "stage": "review2",
+      "usage": {
+        "completion_tokens": 180,
+        "completion_tokens_details": {
+          "accepted_prediction_tokens": 0,
+          "audio_tokens": 0,
+          "reasoning_tokens": 64,
+          "rejected_prediction_tokens": 0
+        },
+        "prompt_tokens": 9373,
+        "prompt_tokens_details": {
+          "audio_tokens": 0,
+          "cache_write_tokens": 8270,
+          "cached_tokens": 1100
+        },
+        "total_tokens": 9553
+      }
     }
   ],
   "failure_kind": "structured_response",
   "findings": [
     {
-      "location": "2 Corinthians 10:3–5 quotation",
-      "severity": "major",
-      "source_quote": "“the weapons of our warfare are not carnal, but mighty through God to the pulling down of strong holds”",
-      "suggested_fix": "Replace «خدا کے نزدیک قلعوں کو ڈھا دینے کے لیے زورآور ہیں» with «خدا کے وسیلے سے قلعوں کو ڈھا دینے کے لیے زورآور ہیں» to convey that their power comes through God.",
-      "translation_quote": "«ہماری جنگ کے ہتھیار جسمانی نہیں بلکہ خدا کے نزدیک قلعوں کو ڈھا دینے کے لیے زورآور ہیں۔»"
+      "location": "translation.html، عنوان «جسم کے گناہ» کے بعد پہلا پیراگراف",
+      "severity": "minor",
+      "source_quote": "we bring our flesh into subjection to the spirit of God",
+      "suggested_fix": "«خدا کے روح کے تابع» کو «خدا کی روح کے تابع» کریں۔",
+      "translation_quote": "ہم اپنے جسم کو خدا کے روح کے تابع کرتے ہیں۔"
     }
   ],
+  "finished_at": "2026-12-30T05:58:24+00:00",
   "id": "767cab50981357b4d44e188c688631be",
   "issue_id": "5b37aca8-4c81-5079-80f9-33af1c139beb",
   "language": "urd",
@@ -128,9 +148,11 @@
     }
   },
   "protected": false,
+  "quality_score": 99,
   "rejection_reason": "Audit the full candidate against the authoritative English and substantiate each finding",
   "review_attempts": 1,
   "review_model": "gpt-6.1-sol",
+  "review_model_actual": "gpt-6.1-sol",
   "source_snapshot": "state/sources/19427c681c7017bb5d9b10125e759b6df4ba9a7709222dc96b03ad0d4b11413a.json",
   "stage": "review2",
   "stage_budget": {
@@ -144,7 +166,7 @@
     "total_reserved_usd": 0.597816,
     "version": 1
   },
-  "status": "in_batch",
+  "status": "complete",
   "translation_attempts": 1,
   "translation_key": "09714a11b8d33718dece740460d09df0febd8acf1559094536a3550d1621c286",
   "translation_model_actual": "gpt-6.1-sol"

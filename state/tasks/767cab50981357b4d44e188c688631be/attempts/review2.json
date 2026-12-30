@@ -1,0 +1,32 @@
+{
+  "received_at": "2026-12-30T05:58:24+00:00",
+  "response": {
+    "content": "{\"findings\":[{\"location\":\"translation.html، عنوان «جسم کے گناہ» کے بعد پہلا پیراگراف\",\"severity\":\"minor\",\"source_quote\":\"we bring our flesh into subjection to the spirit of God\",\"suggested_fix\":\"«خدا کے روح کے تابع» کو «خدا کی روح کے تابع» کریں۔\",\"translation_quote\":\"ہم اپنے جسم کو خدا کے روح کے تابع کرتے ہیں۔\"}],\"findings_complete\":true,\"passed\":true,\"score\":99}",
+    "content_bytes": 471,
+    "content_evidence_truncated": false,
+    "content_sha256": "98f0a16f4cdc65e1bbedafb5db4a49facc8226987987d79ad4e6ca682794e253",
+    "finish_reason": "stop",
+    "model": "gpt-6.1-sol",
+    "outcome": "structured_response",
+    "provider_failure": null,
+    "usage": {
+      "completion_tokens": 180,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 64,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 9373,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 8270,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 9553
+    }
+  },
+  "review_attempts": 1,
+  "stage": "review2",
+  "translation_attempts": 1
+}

@@ -1,0 +1,14 @@
+{
+  "findings": [
+    {
+      "location": "html: абзац «Мы иногда слышим, как люди говорят…»",
+      "severity": "minor",
+      "source_quote": "if you look closely at the text in Mark 16",
+      "suggested_fix": "Заменить «если внимательно прочитать текст в Марка 16» на «если внимательно прочитать текст в 16-й главе Евангелия от Марка».",
+      "translation_quote": "если внимательно прочитать текст в Марка 16"
+    }
+  ],
+  "outcome": "complete",
+  "reason": null,
+  "stage": "terminal"
+}
