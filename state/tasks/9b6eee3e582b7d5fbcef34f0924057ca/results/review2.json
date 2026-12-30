@@ -1,0 +1,45 @@
+{
+  "provenance": {
+    "model": "gpt-6.1-sol",
+    "request_id": "4509565f-a0c3-4f8f-b362-39bd1363360d",
+    "response_id": "chatcmpl-F0cKeHyEdbN7VIQjQ9Ffaw5nmLI38",
+    "usage": {
+      "completion_tokens": 325,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 89,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 11020,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 9917,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 11345
+    }
+  },
+  "received_at": "2026-12-30T01:02:03+00:00",
+  "result": {
+    "findings": [
+      {
+        "location": "html: لفظ کی اصل بیان کرنے والا دوسرا پیراگراف",
+        "severity": "minor",
+        "source_quote": "like the spokes of a wheel or the rays from the sun",
+        "suggested_fix": "”جیسے پہیے کے ترجمان یا سورج کی کرنیں“ کو ”جیسے پہیے کی تیلیاں یا سورج کی کرنیں“ سے بدلیں۔",
+        "translation_quote": "جیسے پہیے کے ترجمان یا سورج کی کرنیں"
+      },
+      {
+        "location": "html: عنوان ”اگر اس کی بنیاد طبیعیات پر نہیں …“ کے بعد پہلا پیراگراف",
+        "severity": "minor",
+        "source_quote": "But my copper wires never crossed.",
+        "suggested_fix": "”کرتیں تھیں“ کی جگہ ”کرتی تھیں“ لکھیں: ”لیکن میری تانبے کی تاریں کبھی ایک دوسرے کو قطع نہیں کرتی تھیں۔“",
+        "translation_quote": "لیکن میری تانبے کی تاریں کبھی ایک دوسرے کو قطع نہیں کرتیں تھیں۔"
+      }
+    ],
+    "findings_complete": true,
+    "passed": true,
+    "score": 97
+  }
+}

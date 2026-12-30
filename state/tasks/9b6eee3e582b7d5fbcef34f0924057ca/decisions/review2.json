@@ -1,0 +1,21 @@
+{
+  "findings": [
+    {
+      "location": "html: لفظ کی اصل بیان کرنے والا دوسرا پیراگراف",
+      "severity": "minor",
+      "source_quote": "like the spokes of a wheel or the rays from the sun",
+      "suggested_fix": "”جیسے پہیے کے ترجمان یا سورج کی کرنیں“ کو ”جیسے پہیے کی تیلیاں یا سورج کی کرنیں“ سے بدلیں۔",
+      "translation_quote": "جیسے پہیے کے ترجمان یا سورج کی کرنیں"
+    },
+    {
+      "location": "html: عنوان ”اگر اس کی بنیاد طبیعیات پر نہیں …“ کے بعد پہلا پیراگراف",
+      "severity": "minor",
+      "source_quote": "But my copper wires never crossed.",
+      "suggested_fix": "”کرتیں تھیں“ کی جگہ ”کرتی تھیں“ لکھیں: ”لیکن میری تانبے کی تاریں کبھی ایک دوسرے کو قطع نہیں کرتی تھیں۔“",
+      "translation_quote": "لیکن میری تانبے کی تاریں کبھی ایک دوسرے کو قطع نہیں کرتیں تھیں۔"
+    }
+  ],
+  "outcome": "quality_pass",
+  "reason": null,
+  "stage": "review2"
+}
