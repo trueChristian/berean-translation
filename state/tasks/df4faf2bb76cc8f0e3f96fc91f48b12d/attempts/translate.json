@@ -1,0 +1,32 @@
+{
+  "received_at": "2026-12-30T13:32:54+00:00",
+  "response": {
+    "content": "{\"html\":\"<article data-article-id=\\\"bb70a7bb-68b1-4cdd-b85a-f732afefeaa2\\\">\\n  <figure><img src=\\\"/images/articles/bb70a7bb-68b1-4cdd-b85a-f732afefeaa2-1.png\\\" alt=\\\"En uniformerad soldat som bär ett gevär med bajonett.\\\"></figure>\\n  <figure><img src=\\\"/images/articles/bb70a7bb-68b1-4cdd-b85a-f732afefeaa2-2.png\\\" alt=\\\"Ett hjärta med en stängd dörr i mitten.\\\"></figure>\\n  <div class=\\\"poem\\\">\\n    <p><strong>Min vän, de val som du gör,<br>allt det du tar dig för…<br>Beslut, även om de tycks små,<br>kommer till sist att forma dig.</strong></p>\\n    <p><strong>Böckerna du läser, det du köper,<br>platserna du besöker…<br>Varje dag ställs du inför val;<br>du svarar ”ja” eller ”nej”.</strong></p>\\n    <p><strong>Varje val du gör är som ett frö;<br>det fröet kommer säkert att gro;<br>det du sår i ditt hjärta<br>slår rot i din själ.</strong></p>\\n    <p><strong>Det arga ordet när du blir överrumplad—<br>en olyckshändelse?—Åh nej!<br>Det blottade bara hjärtats verkliga tillstånd,<br>så att alla kunde se.</strong></p>\\n    <p><strong>”Men det där är inte jag egentligen”, säger du.<br>Jaså? Då får jag fråga:<br>Var kom det ifrån, min vän, egentligen—<br>om inte bakom masken?</strong></p>\\n    <p><strong>Kan ord eller tankar eller handlingar komma<br>från något de aldrig varit i?<br>Det som går in kommer säkert ut;<br>det är bevisat.</strong></p>\\n    <p><strong>De hemliga nöjen du njuter av,<br>som din ande livnär sig på,<br>det som upptar dina tankar<br>kommer snart att visa sig i dina gärningar.</strong></p>\\n    <p><strong>Det du gör när ingen ser<br>visar vem du verkligen är;<br>och likt en spegel kommer dina handlingar<br>att återspegla hjärtats tillstånd.</strong></p>\\n    <p><strong>Du gör ett val—det valet formar dig—<br>en livets lag som står fast.<br>Tänk därför på varje val, min vän,<br>när du planerar din framtid.</strong></p>\\n    <p><strong>Så vaka över ditt hjärta,<br>och bevara det noggrant.<br>För allt som hör livet till<br>flödar fram ur det!</strong></p>\\n  </div>\\n</article>\\n\",\"section\":null,\"subtitle\":\"Ordspråksboken 4:23\",\"title\":\"Bevara ditt hjärta med all omsorg\"}",
+    "content_bytes": 2215,
+    "content_evidence_truncated": false,
+    "content_sha256": "3ee1ae01493c79ae8d70dfa58ef201c0b6dcc0589bfbce480908a05da8a464ce",
+    "finish_reason": "stop",
+    "model": "gpt-6-luna",
+    "outcome": "structured_response",
+    "provider_failure": null,
+    "usage": {
+      "completion_tokens": 937,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 186,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 1470,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 1467,
+        "cached_tokens": 0
+      },
+      "total_tokens": 2407
+    }
+  },
+  "review_attempts": 0,
+  "stage": "translate",
+  "translation_attempts": 1
+}

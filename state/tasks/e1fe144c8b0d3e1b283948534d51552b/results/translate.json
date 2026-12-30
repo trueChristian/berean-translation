@@ -1,0 +1,30 @@
+{
+  "provenance": {
+    "model": "gpt-6-luna",
+    "request_id": "41501fe3-506a-96ba-a0eb-031d8a5e9ff5",
+    "response_id": "chatcmpl-F0nvvXPQ9HtGRq1ICyoqZf2PInSAl",
+    "usage": {
+      "completion_tokens": 608,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 213,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 1167,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 1164,
+        "cached_tokens": 0
+      },
+      "total_tokens": 1775
+    }
+  },
+  "received_at": "2026-12-30T13:32:55+00:00",
+  "result": {
+    "html": "<article data-article-id=\"cba5e203-d81e-40a3-a3be-690c4de11399\">\n  <figure><img src=\"/images/articles/cba5e203-d81e-40a3-a3be-690c4de11399-1.jpg\" alt=\"Snødekte fjellskrenter over mørke, eviggrønne tretopper.\"></figure>\n  <p class=\"poem\"><strong>Jeg står, Herre;<br>En tåke blinder mitt syn.<br>Bratte, taggete klipper foran, til venstre og høyre,<br>lavere, dunkle, veldige i natten.<br>Hvor går veien?</strong></p>\n  <p class=\"poem\"><strong>Jeg står, Herre;<br>Den svarte klippen stenger meg inne bakfra.<br>Over hodet mitt stønner en vind<br>som kjølner og tynger hjerte og sinn.<br>Jeg er redd!</strong></p>\n  <p class=\"poem\"><strong>Han svarte meg, og i ansiktet hans<br>var et nådens uttrykk som ikke kan beskrives,<br>av fullkommen, forståelsesfull kjærlighet,<br>som tok bort all min klaging.</strong></p>\n  <p class=\"poem\"><strong>Jeg står, Herre;<br>Siden du har talt, Herre, ser jeg<br>at du har omringet meg – disse klippene er deg!<br>Og siden din kjærlighet omslutter meg,<br>står jeg og synger.</strong></p>\n</article>\n",
+    "section": null,
+    "subtitle": null,
+    "title": "Jeg står"
+  }
+}
