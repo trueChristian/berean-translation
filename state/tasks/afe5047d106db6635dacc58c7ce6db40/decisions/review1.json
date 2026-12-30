@@ -1,0 +1,42 @@
+{
+  "findings": [
+    {
+      "location": "HTML, παράγραφος «Testing the Church’s PH»",
+      "severity": "major",
+      "source_quote": "«the full spectrum of God’s Word»",
+      "suggested_fix": "«με βάση όλο το εύρος του Λόγου του Θεού»",
+      "translation_quote": "«με βάση όλο το φάσμα του Λόγου του Θεού»"
+    },
+    {
+      "location": "HTML, παράγραφος για τα μέλη με επίσημη ιδιότητα μέλους",
+      "severity": "major",
+      "source_quote": "«a person has not made a formal commitment to the local body»",
+      "suggested_fix": "«επειδή κάποιος δεν έχει δεσμευτεί επίσημα στο τοπικό εκκλησιαστικό σώμα»",
+      "translation_quote": "«επειδή κάποιος δεν έχει δεσμευτεί επίσημα στο τοπικό σώμα»"
+    },
+    {
+      "location": "HTML, παράγραφος για την ευθύνη των πατέρων",
+      "severity": "major",
+      "source_quote": "«his ability to make disciples in his own home»; «he is not worthy to disciple His children»",
+      "suggested_fix": "«την ικανότητά του να μαθητεύει τα δικά του παιδιά»; «δεν είναι άξιος να μαθητεύει τα παιδιά του Θεού»",
+      "translation_quote": "«την ικανότητά του να μαθητεύει τα μέλη της δικής του οικογένειας»; «δεν είναι άξιος να μαθητεύσει τα παιδιά Του»"
+    },
+    {
+      "location": "HTML, παράγραφος για το Λουκά κεφάλαιο έξι",
+      "severity": "major",
+      "source_quote": "«When Jesus was preaching the Sermon on the Mount (in Luke chapter six)»",
+      "suggested_fix": "«Όταν ο Ιησούς κήρυττε την Επί του Όρους Ομιλία (στο έκτο κεφάλαιο του Λουκά)» → «Όταν ο Ιησούς κήρυττε στην πεδιάδα (στο έκτο κεφάλαιο του Λουκά)»",
+      "translation_quote": "«Όταν ο Ιησούς κήρυττε την Επί του Όρους Ομιλία (στο έκτο κεφάλαιο του Λουκά)»"
+    },
+    {
+      "location": "HTML, τελική παράγραφος με το απόσπασμα του A. W. Tozer",
+      "severity": "major",
+      "source_quote": "«Bible exposition without moral application raises no opposition.»",
+      "suggested_fix": "«Η ερμηνευτική έκθεση της Βίβλου χωρίς ηθική εφαρμογή δεν προκαλεί καμία αντίδραση.»",
+      "translation_quote": "«Η έκθεση της Βίβλου χωρίς ηθική εφαρμογή δεν προκαλεί καμία αντίδραση.»"
+    }
+  ],
+  "outcome": "quality_rejection",
+  "reason": null,
+  "stage": "review1"
+}

@@ -1,0 +1,32 @@
+{
+  "received_at": "2026-12-30T11:51:23+00:00",
+  "response": {
+    "content": "{\"findings\":[{\"location\":\"HTML，第4段\",\"severity\":\"major\",\"source_quote\":\"my brother tested for way too much electricity in his body\",\"suggested_fix\":\"将“检查发现我弟弟体内的电过多”改为“检查发现我弟弟体内的电多得异常”。\",\"translation_quote\":\"检查发现我弟弟体内的电过多\"},{\"location\":\"HTML，第12段\",\"severity\":\"major\",\"source_quote\":\"He saw how much I was longing for truth.\",\"suggested_fix\":\"将“祂看见我多么渴望真理”改为“祂看见我多么渴望知道真相”。\",\"translation_quote\":\"祂看见我多么渴望真理\"},{\"location\":\"HTML，第13段\",\"severity\":\"major\",\"source_quote\":\"I was afraid she would try and convince me differently.\",\"suggested_fix\":\"将“我担心她会试图说服我，让我相信并非如此”改为“我担心她会试图说服我，让我相信这并非巫术”。\",\"translation_quote\":\"我担心她会试图说服我，让我相信并非如此\"},{\"location\":\"HTML，第15段\",\"severity\":\"major\",\"source_quote\":\"As God revealed these areas of witchcraft to us, we renounced each one.\",\"suggested_fix\":\"将“上帝向我们揭示这些巫术之后，我们便逐一弃绝”改为“上帝向我们揭示这些巫术之后，我们便逐一弃绝这些做法”。\",\"translation_quote\":\"上帝向我们揭示这些巫术之后，我们便逐一弃绝\"},{\"location\":\"HTML，第16段\",\"severity\":\"minor\",\"source_quote\":\"I either know of or was involved in most of the things on the tapes.\",\"suggested_fix\":\"将“想到录音带里提到的那些事情，我竟然大多数都听说过，或者亲身参与过”改为“想到录音带里提到的那些事情，我竟然大多都听说过或亲身参与过”。\",\"translation_quote\":\"想到录音带里提到的那些事情，我竟然大多数都听说过，或者亲身参与过\"}],\"findings_complete\":true,\"passed\":false,\"score\":93}",
+    "content_bytes": 1899,
+    "content_evidence_truncated": false,
+    "content_sha256": "c272e4a639c1bb5c16d8dcd480b0886908531faa9e9d2fff9d0b773d469578f7",
+    "finish_reason": "stop",
+    "model": "gpt-6-luna",
+    "outcome": "structured_response",
+    "provider_failure": null,
+    "usage": {
+      "completion_tokens": 493,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 0,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 4775,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 3672,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 5268
+    }
+  },
+  "review_attempts": 1,
+  "stage": "review1",
+  "translation_attempts": 1
+}

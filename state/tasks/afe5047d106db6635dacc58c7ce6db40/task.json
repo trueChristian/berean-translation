@@ -5,7 +5,6 @@
   "autonomous_recovery": false,
   "base_html_sha256": null,
   "base_metadata_sha256": null,
-  "batch": "bf2aaa9bd96f40439e10f4ba1ab130f0",
   "campaign": "auto-7b6003d0ed86329482c50ebb2647951fb6a770eaa0f8e522466c5afc2e0a1b2e",
   "created_at": "2026-12-04T12:24:37+00:00",
   "events": [
@@ -28,10 +27,66 @@
         },
         "total_tokens": 13013
       }
+    },
+    {
+      "model": "gpt-6-luna",
+      "stage": "review1",
+      "usage": {
+        "completion_tokens": 593,
+        "completion_tokens_details": {
+          "accepted_prediction_tokens": 0,
+          "audio_tokens": 0,
+          "reasoning_tokens": 0,
+          "rejected_prediction_tokens": 0
+        },
+        "prompt_tokens": 13257,
+        "prompt_tokens_details": {
+          "audio_tokens": 0,
+          "cache_write_tokens": 12154,
+          "cached_tokens": 1100
+        },
+        "total_tokens": 13850
+      }
     }
   ],
   "failure_kind": "structured_response",
-  "findings": [],
+  "findings": [
+    {
+      "location": "HTML, παράγραφος «Testing the Church’s PH»",
+      "severity": "major",
+      "source_quote": "«the full spectrum of God’s Word»",
+      "suggested_fix": "«με βάση όλο το εύρος του Λόγου του Θεού»",
+      "translation_quote": "«με βάση όλο το φάσμα του Λόγου του Θεού»"
+    },
+    {
+      "location": "HTML, παράγραφος για τα μέλη με επίσημη ιδιότητα μέλους",
+      "severity": "major",
+      "source_quote": "«a person has not made a formal commitment to the local body»",
+      "suggested_fix": "«επειδή κάποιος δεν έχει δεσμευτεί επίσημα στο τοπικό εκκλησιαστικό σώμα»",
+      "translation_quote": "«επειδή κάποιος δεν έχει δεσμευτεί επίσημα στο τοπικό σώμα»"
+    },
+    {
+      "location": "HTML, παράγραφος για την ευθύνη των πατέρων",
+      "severity": "major",
+      "source_quote": "«his ability to make disciples in his own home»; «he is not worthy to disciple His children»",
+      "suggested_fix": "«την ικανότητά του να μαθητεύει τα δικά του παιδιά»; «δεν είναι άξιος να μαθητεύει τα παιδιά του Θεού»",
+      "translation_quote": "«την ικανότητά του να μαθητεύει τα μέλη της δικής του οικογένειας»; «δεν είναι άξιος να μαθητεύσει τα παιδιά Του»"
+    },
+    {
+      "location": "HTML, παράγραφος για το Λουκά κεφάλαιο έξι",
+      "severity": "major",
+      "source_quote": "«When Jesus was preaching the Sermon on the Mount (in Luke chapter six)»",
+      "suggested_fix": "«Όταν ο Ιησούς κήρυττε την Επί του Όρους Ομιλία (στο έκτο κεφάλαιο του Λουκά)» → «Όταν ο Ιησούς κήρυττε στην πεδιάδα (στο έκτο κεφάλαιο του Λουκά)»",
+      "translation_quote": "«Όταν ο Ιησούς κήρυττε την Επί του Όρους Ομιλία (στο έκτο κεφάλαιο του Λουκά)»"
+    },
+    {
+      "location": "HTML, τελική παράγραφος με το απόσπασμα του A. W. Tozer",
+      "severity": "major",
+      "source_quote": "«Bible exposition without moral application raises no opposition.»",
+      "suggested_fix": "«Η ερμηνευτική έκθεση της Βίβλου χωρίς ηθική εφαρμογή δεν προκαλεί καμία αντίδραση.»",
+      "translation_quote": "«Η έκθεση της Βίβλου χωρίς ηθική εφαρμογή δεν προκαλεί καμία αντίδραση.»"
+    }
+  ],
   "id": "afe5047d106db6635dacc58c7ce6db40",
   "issue_id": "5f14401b-358f-4995-8dfe-a5c590c7cf33",
   "language": "ell",
@@ -120,11 +175,13 @@
     }
   },
   "protected": false,
+  "quality_score": 91,
   "rejection_reason": "Audit the full candidate against the authoritative English and substantiate each finding",
   "review_attempts": 1,
   "review_model": "gpt-6-luna",
+  "review_model_actual": "gpt-6-luna",
   "source_snapshot": "state/sources/a8c16efcc36f567fddb53a602cfc5f24686d85e703b558cca2cd1f13d6b423e3.json",
-  "stage": "review1",
+  "stage": "correct",
   "stage_budget": {
     "initial_stage": "translate",
     "max_candidate_bytes": 120000,
@@ -138,7 +195,7 @@
     "total_reserved_usd": 0.091455,
     "version": 1
   },
-  "status": "in_batch",
+  "status": "queued",
   "translation_attempts": 1,
   "translation_key": "e1342296e877cd583da92cba2cd1a933be7785b834aeb91b5bc8e846a104f830",
   "translation_model_actual": "gpt-6-luna"

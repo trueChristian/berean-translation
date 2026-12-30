@@ -1,0 +1,32 @@
+{
+  "received_at": "2026-12-30T11:51:27+00:00",
+  "response": {
+    "content": "{\"findings\":[{\"location\":\"Part 2, stanza beginning “The few that truly call thee Lord”\",\"severity\":\"major\",\"source_quote\":\"“The few that truly call thee Lord”\",\"suggested_fix\":\"Die paar wat U waarlik Here noem,\",\"translation_quote\":\"“Die minnes wat U waarlik Here noem,”\"},{\"location\":\"Part 2, stanza beginning “In them let all mankind behold”\",\"severity\":\"minor\",\"source_quote\":\"“Mighty their envious woes to move,”\",\"suggested_fix\":\"Hersien die Afrikaanse reël sodat dit natuurlik lees en die bron se betekenis van “woes” as smarte behou.\",\"translation_quote\":\"“Kragtig om hulle afgunstige leed te beweeg,”\"},{\"location\":\"Part 2, stanza beginning “Call them into thy wondrous light”\",\"severity\":\"minor\",\"source_quote\":\"“Make up thy jewels, Lord, and show”\",\"suggested_fix\":\"O, versamel u juwele, Here, en toon\",\"translation_quote\":\"“Maak u juwele volledig, Here, en toon”\"}],\"findings_complete\":true,\"passed\":false,\"score\":92}",
+    "content_bytes": 969,
+    "content_evidence_truncated": false,
+    "content_sha256": "fe1fa4a196d87c22521ec5d2cdab4f13e2dcb542469fb145139379fd62bb22b3",
+    "finish_reason": "stop",
+    "model": "gpt-6-luna",
+    "outcome": "structured_response",
+    "provider_failure": null,
+    "usage": {
+      "completion_tokens": 1411,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 1142,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 5088,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 3985,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 6499
+    }
+  },
+  "review_attempts": 1,
+  "stage": "review1",
+  "translation_attempts": 1
+}

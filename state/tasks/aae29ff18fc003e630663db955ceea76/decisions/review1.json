@@ -1,0 +1,21 @@
+{
+  "findings": [
+    {
+      "location": "HTML paragraph 1",
+      "severity": "minor",
+      "source_quote": "“They were going on a trip to Ohio. Their family was planning to move to Ohio, and they wanted to visit the church that they planned to attend there.”",
+      "suggested_fix": "Vervang het slot door: “en wilde de kerk bezoeken waar ze later naartoe zouden gaan.”",
+      "translation_quote": "“Ze gingen op reis naar Ohio. Hun gezin was van plan naar Ohio te verhuizen en wilde de kerk bezoeken waar ze van plan waren daar naartoe te gaan.”"
+    },
+    {
+      "location": "HTML paragraph 4",
+      "severity": "minor",
+      "source_quote": "“I wrote to one of the girls from the church there”",
+      "suggested_fix": "Vervang “Ik heb een van de meisjes van de kerk daar geschreven” door “Ik heb een brief geschreven aan een van de meisjes van de kerk daar”.",
+      "translation_quote": "“Ik heb een van de meisjes van de kerk daar geschreven”"
+    }
+  ],
+  "outcome": "quality_pass",
+  "reason": null,
+  "stage": "review1"
+}

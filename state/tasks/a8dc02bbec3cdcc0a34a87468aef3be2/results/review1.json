@@ -1,0 +1,38 @@
+{
+  "provenance": {
+    "model": "gpt-6-luna",
+    "request_id": "180885db-d15f-48ff-9a9f-40ddee96b205",
+    "response_id": "chatcmpl-F0mBGlwD5Fv992h1oqtidSHE0vrH5",
+    "usage": {
+      "completion_tokens": 964,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 737,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 10358,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 9255,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 11322
+    }
+  },
+  "received_at": "2026-12-30T11:51:24+00:00",
+  "result": {
+    "findings": [
+      {
+        "location": "Абзац с цитатой из Исаии 40:29",
+        "severity": "major",
+        "source_quote": "“He giveth power to the faint, and to them that have no might. He increaseth strength” (Isaiah 40:29).",
+        "suggested_fix": "Ограничить цитату смыслом Исаии 40:29, например: «Он дает утомленному силу и изнемогшему дарует крепость» (Исаия 40:29). Удалить добавленное продолжение о юношах и надеющихся на Господа.",
+        "translation_quote": "«Он дает утомленному силу и изнемогшему дарует крепость. Утомляются и юноши и ослабевают, и молодые люди падают, а надеющиеся на Господа обновятся в силе» (Исаия 40:29)."
+      }
+    ],
+    "findings_complete": true,
+    "passed": false,
+    "score": 92
+  }
+}

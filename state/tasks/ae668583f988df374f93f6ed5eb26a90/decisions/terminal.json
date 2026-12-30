@@ -1,0 +1,21 @@
+{
+  "findings": [
+    {
+      "location": "Paragraph 2",
+      "severity": "minor",
+      "source_quote": "“Garden of Delight and Pleasantness”",
+      "suggested_fix": "«gledens og behagelighetens hage»",
+      "translation_quote": "«gledens og herlighetens hage»"
+    },
+    {
+      "location": "Paragraph 11",
+      "severity": "minor",
+      "source_quote": "“That move of God changed the face of individuals, homes, churches, communities, and even nations”",
+      "suggested_fix": "«Denne Guds bevegelse forandret enkeltmennesker, hjem, menigheter, lokalsamfunn og til og med nasjoner»",
+      "translation_quote": "«Denne Guds bevegelse forandret ansiktene til enkeltmennesker, hjem, menigheter, lokalsamfunn og til og med nasjoner»"
+    }
+  ],
+  "outcome": "complete",
+  "reason": null,
+  "stage": "terminal"
+}

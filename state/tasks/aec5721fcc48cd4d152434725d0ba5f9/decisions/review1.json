@@ -1,0 +1,21 @@
+{
+  "findings": [
+    {
+      "location": "Article, tip 6",
+      "severity": "minor",
+      "source_quote": "Own what you love.",
+      "suggested_fix": "Velg ting du virkelig liker.",
+      "translation_quote": "Ta vare på det du er glad i."
+    },
+    {
+      "location": "Paragraph about the African village",
+      "severity": "minor",
+      "source_quote": "if she wants to be well thought of in the neighborhood",
+      "suggested_fix": "hvis hun vil bli godt ansett i nabolaget",
+      "translation_quote": "hvis hun vil bli ansett som vel ansett i nabolaget"
+    }
+  ],
+  "outcome": "quality_pass",
+  "reason": null,
+  "stage": "review1"
+}

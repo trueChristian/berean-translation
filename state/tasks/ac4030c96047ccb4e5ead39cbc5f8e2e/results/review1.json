@@ -1,0 +1,38 @@
+{
+  "provenance": {
+    "model": "gpt-6-luna",
+    "request_id": "3283f8fd-8c4e-497e-b165-e55f66e82687",
+    "response_id": "chatcmpl-F0mBIZWtFBOpRMOiN85UkfdRuiW9q",
+    "usage": {
+      "completion_tokens": 504,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 425,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 3391,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 2288,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 3895
+    }
+  },
+  "received_at": "2026-12-30T11:51:27+00:00",
+  "result": {
+    "findings": [
+      {
+        "location": "section",
+        "severity": "minor",
+        "source_quote": "Charity Gospel Tape Ministry",
+        "suggested_fix": "Ministerio benéfico de cintas del Evangelio",
+        "translation_quote": "Ministerio benéfico de cintas Gospel"
+      }
+    ],
+    "findings_complete": true,
+    "passed": true,
+    "score": 98
+  }
+}

@@ -5,7 +5,6 @@
   "autonomous_recovery": false,
   "base_html_sha256": null,
   "base_metadata_sha256": null,
-  "batch": "bf2aaa9bd96f40439e10f4ba1ab130f0",
   "campaign": "auto-7b6003d0ed86329482c50ebb2647951fb6a770eaa0f8e522466c5afc2e0a1b2e",
   "created_at": "2026-12-04T12:24:35+00:00",
   "events": [
@@ -28,10 +27,46 @@
         },
         "total_tokens": 2958
       }
+    },
+    {
+      "model": "gpt-6-luna",
+      "stage": "review1",
+      "usage": {
+        "completion_tokens": 607,
+        "completion_tokens_details": {
+          "accepted_prediction_tokens": 0,
+          "audio_tokens": 0,
+          "reasoning_tokens": 379,
+          "rejected_prediction_tokens": 0
+        },
+        "prompt_tokens": 3312,
+        "prompt_tokens_details": {
+          "audio_tokens": 0,
+          "cache_write_tokens": 2209,
+          "cached_tokens": 1100
+        },
+        "total_tokens": 3919
+      }
     }
   ],
   "failure_kind": "structured_response",
-  "findings": [],
+  "findings": [
+    {
+      "location": "HTML paragraph 1",
+      "severity": "minor",
+      "source_quote": "“They were going on a trip to Ohio. Their family was planning to move to Ohio, and they wanted to visit the church that they planned to attend there.”",
+      "suggested_fix": "Vervang het slot door: “en wilde de kerk bezoeken waar ze later naartoe zouden gaan.”",
+      "translation_quote": "“Ze gingen op reis naar Ohio. Hun gezin was van plan naar Ohio te verhuizen en wilde de kerk bezoeken waar ze van plan waren daar naartoe te gaan.”"
+    },
+    {
+      "location": "HTML paragraph 4",
+      "severity": "minor",
+      "source_quote": "“I wrote to one of the girls from the church there”",
+      "suggested_fix": "Vervang “Ik heb een van de meisjes van de kerk daar geschreven” door “Ik heb een brief geschreven aan een van de meisjes van de kerk daar”.",
+      "translation_quote": "“Ik heb een van de meisjes van de kerk daar geschreven”"
+    }
+  ],
+  "finished_at": "2026-12-30T11:51:26+00:00",
   "id": "aae29ff18fc003e630663db955ceea76",
   "issue_id": "5b37aca8-4c81-5079-80f9-33af1c139beb",
   "language": "nld",
@@ -120,9 +155,11 @@
     }
   },
   "protected": false,
+  "quality_score": 97,
   "rejection_reason": "Audit the full candidate against the authoritative English and substantiate each finding",
   "review_attempts": 1,
   "review_model": "gpt-6-luna",
+  "review_model_actual": "gpt-6-luna",
   "source_snapshot": "state/sources/e65240cbd5fe13dc091157f79bcd228908de8cb5414db3906db6962e5597a285.json",
   "stage": "review1",
   "stage_budget": {
@@ -138,7 +175,7 @@
     "total_reserved_usd": 0.086826,
     "version": 1
   },
-  "status": "in_batch",
+  "status": "complete",
   "translation_attempts": 1,
   "translation_key": "985fbe25e3f7a40e65a565cf4589bca26943e4be5ebace1a9bc243969cac321f",
   "translation_model_actual": "gpt-6-luna"

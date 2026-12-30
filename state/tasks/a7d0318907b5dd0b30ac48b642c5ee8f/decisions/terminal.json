@@ -1,0 +1,14 @@
+{
+  "findings": [
+    {
+      "location": "HTML, paragraph 4: quotation from Dr. Waldron",
+      "severity": "minor",
+      "source_quote": "“We are fearfully and wonderfully made,”",
+      "suggested_fix": "«Hemos sido hechos de manera asombrosa y maravillosa»,",
+      "translation_quote": "«Hemos sido hechos de manera formidable y maravillosa»"
+    }
+  ],
+  "outcome": "complete",
+  "reason": null,
+  "stage": "terminal"
+}

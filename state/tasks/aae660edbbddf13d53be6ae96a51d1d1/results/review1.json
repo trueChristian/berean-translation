@@ -1,0 +1,38 @@
+{
+  "provenance": {
+    "model": "gpt-6-luna",
+    "request_id": "720627cd-520e-4980-b040-70128eba2261",
+    "response_id": "chatcmpl-F0mBHSiSlbFpKkK1amnsxNoNhs9uv",
+    "usage": {
+      "completion_tokens": 700,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 583,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 6267,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 5164,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 6967
+    }
+  },
+  "received_at": "2026-12-30T11:51:26+00:00",
+  "result": {
+    "findings": [
+      {
+        "location": "HTML, paragraph beginning “Laten we God…”",
+        "severity": "major",
+        "source_quote": "Let us allow God to plant holy fear of Him in our hearts",
+        "suggested_fix": "Laten we God toestaan heilige vrees voor Hem in ons hart te planten",
+        "translation_quote": "Laten we God toejuichen heilige vrees voor Hem in ons hart te planten"
+      }
+    ],
+    "findings_complete": true,
+    "passed": false,
+    "score": 94
+  }
+}

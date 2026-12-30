@@ -5,7 +5,6 @@
   "autonomous_recovery": false,
   "base_html_sha256": null,
   "base_metadata_sha256": null,
-  "batch": "bf2aaa9bd96f40439e10f4ba1ab130f0",
   "campaign": "auto-7b6003d0ed86329482c50ebb2647951fb6a770eaa0f8e522466c5afc2e0a1b2e",
   "created_at": "2026-12-04T12:24:36+00:00",
   "events": [
@@ -28,10 +27,39 @@
         },
         "total_tokens": 13512
       }
+    },
+    {
+      "model": "gpt-6-luna",
+      "stage": "review1",
+      "usage": {
+        "completion_tokens": 892,
+        "completion_tokens_details": {
+          "accepted_prediction_tokens": 0,
+          "audio_tokens": 0,
+          "reasoning_tokens": 757,
+          "rejected_prediction_tokens": 0
+        },
+        "prompt_tokens": 13835,
+        "prompt_tokens_details": {
+          "audio_tokens": 0,
+          "cache_write_tokens": 12732,
+          "cached_tokens": 1100
+        },
+        "total_tokens": 14727
+      }
     }
   ],
   "failure_kind": "structured_response",
-  "findings": [],
+  "findings": [
+    {
+      "location": "Premier courrier cité, paragraphe commençant par « Au fait, c’est la semaine des examens finaux »",
+      "severity": "minor",
+      "source_quote": "“wash the dishes and wait on daddy at home”",
+      "suggested_fix": "Remplacer « attendre papa à la maison » par « servir papa à la maison » pour rendre le sens de « wait on » dans ce contexte.",
+      "translation_quote": "« laver la vaisselle et attendre papa à la maison »"
+    }
+  ],
+  "finished_at": "2026-12-30T11:51:27+00:00",
   "id": "ac3e3e424d7d8a580dad22c4fccc8df1",
   "issue_id": "5ba8507d-53a4-5863-9900-c3f62898ad44",
   "language": "fra",
@@ -120,9 +148,11 @@
     }
   },
   "protected": false,
+  "quality_score": 97,
   "rejection_reason": "Audit the full candidate against the authoritative English and substantiate each finding",
   "review_attempts": 1,
   "review_model": "gpt-6-luna",
+  "review_model_actual": "gpt-6-luna",
   "source_snapshot": "state/sources/ab74dc7778f095413d00e94312a98b345fcea40e959334f89b8d8c260e87eeb3.json",
   "stage": "review1",
   "stage_budget": {
@@ -138,7 +168,7 @@
     "total_reserved_usd": 0.12956,
     "version": 1
   },
-  "status": "in_batch",
+  "status": "complete",
   "translation_attempts": 1,
   "translation_key": "831c083607843ad010030a0923eccd8ccba89b3bd54a7d030200b178650ab16f",
   "translation_model_actual": "gpt-6-luna"

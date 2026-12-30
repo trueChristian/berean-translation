@@ -5,7 +5,6 @@
   "autonomous_recovery": false,
   "base_html_sha256": null,
   "base_metadata_sha256": null,
-  "batch": "bf2aaa9bd96f40439e10f4ba1ab130f0",
   "campaign": "auto-7b6003d0ed86329482c50ebb2647951fb6a770eaa0f8e522466c5afc2e0a1b2e",
   "created_at": "2026-12-04T12:24:36+00:00",
   "events": [
@@ -28,10 +27,46 @@
         },
         "total_tokens": 10256
       }
+    },
+    {
+      "model": "gpt-6-luna",
+      "stage": "review1",
+      "usage": {
+        "completion_tokens": 1038,
+        "completion_tokens_details": {
+          "accepted_prediction_tokens": 0,
+          "audio_tokens": 0,
+          "reasoning_tokens": 826,
+          "rejected_prediction_tokens": 0
+        },
+        "prompt_tokens": 10609,
+        "prompt_tokens_details": {
+          "audio_tokens": 0,
+          "cache_write_tokens": 9506,
+          "cached_tokens": 1100
+        },
+        "total_tokens": 11647
+      }
     }
   ],
   "failure_kind": "structured_response",
-  "findings": [],
+  "findings": [
+    {
+      "location": "Poem, first line",
+      "severity": "minor",
+      "source_quote": "“There was the speechless awe that dared not move;",
+      "suggested_fix": "“Kulikuwa na kicho kisichoweza kusemwa, kisichothubutu kusogea;",
+      "translation_quote": "“Kulikuwa na kicho kisichoweza kusemwa, kilichothubutu kutikisika;"
+    },
+    {
+      "location": "Paragraph beginning “Sitasahau kwa urahisi…”",
+      "severity": "minor",
+      "source_quote": "“I do not know whether the question sounded to him as a sordid one”",
+      "suggested_fix": "“Sijui kama swali hilo lilisikika kwake kuwa la kujishughulisha na mambo ya fedha,”",
+      "translation_quote": "“Sijui kama swali hilo lilisikika kwake kuwa la ubinafsi,”"
+    }
+  ],
+  "finished_at": "2026-12-30T11:51:24+00:00",
   "id": "a9456db5b2766aa48d3eaa2dd2ac396d",
   "issue_id": "5f14401b-358f-4995-8dfe-a5c590c7cf33",
   "language": "swa",
@@ -120,9 +155,11 @@
     }
   },
   "protected": false,
+  "quality_score": 98,
   "rejection_reason": "Audit the full candidate against the authoritative English and substantiate each finding",
   "review_attempts": 1,
   "review_model": "gpt-6-luna",
+  "review_model_actual": "gpt-6-luna",
   "source_snapshot": "state/sources/11d2c084842d51b159807411ae50b9ba6785e957165cfb53d59acd99def6459b.json",
   "stage": "review1",
   "stage_budget": {
@@ -138,7 +175,7 @@
     "total_reserved_usd": 0.090878,
     "version": 1
   },
-  "status": "in_batch",
+  "status": "complete",
   "translation_attempts": 1,
   "translation_key": "c257eceb5cdcf9fedbd752f178442a584c847f2a0f5c9aa5adaf55a106f8592b",
   "translation_model_actual": "gpt-6-luna"

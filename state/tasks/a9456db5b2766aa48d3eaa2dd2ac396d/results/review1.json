@@ -1,0 +1,45 @@
+{
+  "provenance": {
+    "model": "gpt-6-luna",
+    "request_id": "2c8c8848-55c0-43a0-ba0f-a9a257d31d09",
+    "response_id": "chatcmpl-F0mBGha8etbLscUJ4KZGolJtDwKIW",
+    "usage": {
+      "completion_tokens": 1038,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 826,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 10609,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 9506,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 11647
+    }
+  },
+  "received_at": "2026-12-30T11:51:24+00:00",
+  "result": {
+    "findings": [
+      {
+        "location": "Poem, first line",
+        "severity": "minor",
+        "source_quote": "“There was the speechless awe that dared not move;",
+        "suggested_fix": "“Kulikuwa na kicho kisichoweza kusemwa, kisichothubutu kusogea;",
+        "translation_quote": "“Kulikuwa na kicho kisichoweza kusemwa, kilichothubutu kutikisika;"
+      },
+      {
+        "location": "Paragraph beginning “Sitasahau kwa urahisi…”",
+        "severity": "minor",
+        "source_quote": "“I do not know whether the question sounded to him as a sordid one”",
+        "suggested_fix": "“Sijui kama swali hilo lilisikika kwake kuwa la kujishughulisha na mambo ya fedha,”",
+        "translation_quote": "“Sijui kama swali hilo lilisikika kwake kuwa la ubinafsi,”"
+      }
+    ],
+    "findings_complete": true,
+    "passed": true,
+    "score": 98
+  }
+}

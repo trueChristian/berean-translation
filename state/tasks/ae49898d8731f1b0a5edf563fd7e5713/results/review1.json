@@ -1,0 +1,38 @@
+{
+  "provenance": {
+    "model": "gpt-6-luna",
+    "request_id": "3ecec70b-dad0-4e40-b630-1eeea4e9f291",
+    "response_id": "chatcmpl-F0mBIFP3KbAUChmeMVqf6EAGaNT6Z",
+    "usage": {
+      "completion_tokens": 800,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 703,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 4290,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 3187,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 5090
+    }
+  },
+  "received_at": "2026-12-30T11:51:29+00:00",
+  "result": {
+    "findings": [
+      {
+        "location": "Final paragraph, author attribution",
+        "severity": "major",
+        "source_quote": "<em>-by Jerrys daughter</em>",
+        "suggested_fix": "<em>- بقلم ابنة جيري</em>",
+        "translation_quote": "<em>-ابنة جيري</em>"
+      }
+    ],
+    "findings_complete": true,
+    "passed": false,
+    "score": 94
+  }
+}

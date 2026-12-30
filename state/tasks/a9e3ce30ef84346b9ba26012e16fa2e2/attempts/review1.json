@@ -1,0 +1,32 @@
+{
+  "received_at": "2026-12-30T11:51:25+00:00",
+  "response": {
+    "content": "{\"findings\":[{\"location\":\"Brief uit Texas, eerste paragraaf (dieselfde term kom drie keer voor)\",\"severity\":\"minor\",\"source_quote\":\"“God is here on Death Row in Texas”\",\"suggested_fix\":\"Vervang “Texas se dodedoodvonnisafdeling” en die twee latere voorkomste van “die dodedoodvonnisafdeling” deur “die afdeling vir ter dood veroordeeldes in Texas” en “die afdeling vir ter dood veroordeeldes”.\",\"translation_quote\":\"“God hier op Texas se dodedoodvonnisafdeling is”\"}],\"findings_complete\":true,\"passed\":true,\"score\":98}",
+    "content_bytes": 541,
+    "content_evidence_truncated": false,
+    "content_sha256": "a2d2cafff469bc73ea04ee4de4aced6dfa0f1e18482dc6b251bf690799d92b1f",
+    "finish_reason": "stop",
+    "model": "gpt-6-luna",
+    "outcome": "structured_response",
+    "provider_failure": null,
+    "usage": {
+      "completion_tokens": 706,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 545,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 4398,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 3295,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 5104
+    }
+  },
+  "review_attempts": 1,
+  "stage": "review1",
+  "translation_attempts": 1
+}

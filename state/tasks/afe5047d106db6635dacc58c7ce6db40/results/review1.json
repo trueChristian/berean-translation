@@ -1,0 +1,66 @@
+{
+  "provenance": {
+    "model": "gpt-6-luna",
+    "request_id": "f2d87b07-0197-4d18-b622-8ee4f4b0b03d",
+    "response_id": "chatcmpl-F0mBJnS1jKQb5d2GtE18IPbjWuOuv",
+    "usage": {
+      "completion_tokens": 593,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 0,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 13257,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 12154,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 13850
+    }
+  },
+  "received_at": "2026-12-30T11:51:30+00:00",
+  "result": {
+    "findings": [
+      {
+        "location": "HTML, παράγραφος «Testing the Church’s PH»",
+        "severity": "major",
+        "source_quote": "«the full spectrum of God’s Word»",
+        "suggested_fix": "«με βάση όλο το εύρος του Λόγου του Θεού»",
+        "translation_quote": "«με βάση όλο το φάσμα του Λόγου του Θεού»"
+      },
+      {
+        "location": "HTML, παράγραφος για τα μέλη με επίσημη ιδιότητα μέλους",
+        "severity": "major",
+        "source_quote": "«a person has not made a formal commitment to the local body»",
+        "suggested_fix": "«επειδή κάποιος δεν έχει δεσμευτεί επίσημα στο τοπικό εκκλησιαστικό σώμα»",
+        "translation_quote": "«επειδή κάποιος δεν έχει δεσμευτεί επίσημα στο τοπικό σώμα»"
+      },
+      {
+        "location": "HTML, παράγραφος για την ευθύνη των πατέρων",
+        "severity": "major",
+        "source_quote": "«his ability to make disciples in his own home»; «he is not worthy to disciple His children»",
+        "suggested_fix": "«την ικανότητά του να μαθητεύει τα δικά του παιδιά»; «δεν είναι άξιος να μαθητεύει τα παιδιά του Θεού»",
+        "translation_quote": "«την ικανότητά του να μαθητεύει τα μέλη της δικής του οικογένειας»; «δεν είναι άξιος να μαθητεύσει τα παιδιά Του»"
+      },
+      {
+        "location": "HTML, παράγραφος για το Λουκά κεφάλαιο έξι",
+        "severity": "major",
+        "source_quote": "«When Jesus was preaching the Sermon on the Mount (in Luke chapter six)»",
+        "suggested_fix": "«Όταν ο Ιησούς κήρυττε την Επί του Όρους Ομιλία (στο έκτο κεφάλαιο του Λουκά)» → «Όταν ο Ιησούς κήρυττε στην πεδιάδα (στο έκτο κεφάλαιο του Λουκά)»",
+        "translation_quote": "«Όταν ο Ιησούς κήρυττε την Επί του Όρους Ομιλία (στο έκτο κεφάλαιο του Λουκά)»"
+      },
+      {
+        "location": "HTML, τελική παράγραφος με το απόσπασμα του A. W. Tozer",
+        "severity": "major",
+        "source_quote": "«Bible exposition without moral application raises no opposition.»",
+        "suggested_fix": "«Η ερμηνευτική έκθεση της Βίβλου χωρίς ηθική εφαρμογή δεν προκαλεί καμία αντίδραση.»",
+        "translation_quote": "«Η έκθεση της Βίβλου χωρίς ηθική εφαρμογή δεν προκαλεί καμία αντίδραση.»"
+      }
+    ],
+    "findings_complete": true,
+    "passed": false,
+    "score": 91
+  }
+}

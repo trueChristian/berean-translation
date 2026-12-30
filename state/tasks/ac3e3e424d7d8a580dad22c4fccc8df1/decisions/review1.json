@@ -1,0 +1,14 @@
+{
+  "findings": [
+    {
+      "location": "Premier courrier cité, paragraphe commençant par « Au fait, c’est la semaine des examens finaux »",
+      "severity": "minor",
+      "source_quote": "“wash the dishes and wait on daddy at home”",
+      "suggested_fix": "Remplacer « attendre papa à la maison » par « servir papa à la maison » pour rendre le sens de « wait on » dans ce contexte.",
+      "translation_quote": "« laver la vaisselle et attendre papa à la maison »"
+    }
+  ],
+  "outcome": "quality_pass",
+  "reason": null,
+  "stage": "review1"
+}

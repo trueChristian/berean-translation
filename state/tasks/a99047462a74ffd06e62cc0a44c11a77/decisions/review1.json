@@ -1,0 +1,14 @@
+{
+  "findings": [
+    {
+      "location": "Éditorial introductif",
+      "severity": "major",
+      "source_quote": "“had mastered most of the Greek New Testament”",
+      "suggested_fix": "Remplacer « avait étudié la majeure partie du Nouveau Testament grec » par « maîtrisait la majeure partie du Nouveau Testament grec » afin de préserver l’affirmation de maîtrise.",
+      "translation_quote": "« avait étudié la majeure partie du Nouveau Testament grec »"
+    }
+  ],
+  "outcome": "quality_rejection",
+  "reason": null,
+  "stage": "review1"
+}

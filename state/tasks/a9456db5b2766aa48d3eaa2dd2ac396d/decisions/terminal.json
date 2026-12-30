@@ -1,0 +1,21 @@
+{
+  "findings": [
+    {
+      "location": "Poem, first line",
+      "severity": "minor",
+      "source_quote": "“There was the speechless awe that dared not move;",
+      "suggested_fix": "“Kulikuwa na kicho kisichoweza kusemwa, kisichothubutu kusogea;",
+      "translation_quote": "“Kulikuwa na kicho kisichoweza kusemwa, kilichothubutu kutikisika;"
+    },
+    {
+      "location": "Paragraph beginning “Sitasahau kwa urahisi…”",
+      "severity": "minor",
+      "source_quote": "“I do not know whether the question sounded to him as a sordid one”",
+      "suggested_fix": "“Sijui kama swali hilo lilisikika kwake kuwa la kujishughulisha na mambo ya fedha,”",
+      "translation_quote": "“Sijui kama swali hilo lilisikika kwake kuwa la ubinafsi,”"
+    }
+  ],
+  "outcome": "complete",
+  "reason": null,
+  "stage": "terminal"
+}

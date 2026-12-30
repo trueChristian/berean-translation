@@ -1,0 +1,38 @@
+{
+  "provenance": {
+    "model": "gpt-6-luna",
+    "request_id": "71fa3826-db7a-4f97-8b98-f8ea8fa567c0",
+    "response_id": "chatcmpl-F0mBHyh2BqJ7B15pBYqf4uwXSXcOZ",
+    "usage": {
+      "completion_tokens": 614,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 512,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 1943,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 840,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 2557
+    }
+  },
+  "received_at": "2026-12-30T11:51:24+00:00",
+  "result": {
+    "findings": [
+      {
+        "location": "Poem, stanzas 1, 2, and 4",
+        "severity": "minor",
+        "source_quote": "“I’m standing, Lord;”",
+        "suggested_fix": "Use the feminine form in each repeated line: “أنا واقفة، يا رب؛”",
+        "translation_quote": "“أنا واقف، يا رب؛”"
+      }
+    ],
+    "findings_complete": true,
+    "passed": true,
+    "score": 98
+  }
+}

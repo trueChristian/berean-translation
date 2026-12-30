@@ -5,7 +5,6 @@
   "autonomous_recovery": false,
   "base_html_sha256": null,
   "base_metadata_sha256": null,
-  "batch": "bf2aaa9bd96f40439e10f4ba1ab130f0",
   "campaign": "auto-7b6003d0ed86329482c50ebb2647951fb6a770eaa0f8e522466c5afc2e0a1b2e",
   "created_at": "2026-12-04T12:24:36+00:00",
   "events": [
@@ -28,10 +27,39 @@
         },
         "total_tokens": 4909
       }
+    },
+    {
+      "model": "gpt-6-luna",
+      "stage": "review1",
+      "usage": {
+        "completion_tokens": 761,
+        "completion_tokens_details": {
+          "accepted_prediction_tokens": 0,
+          "audio_tokens": 0,
+          "reasoning_tokens": 610,
+          "rejected_prediction_tokens": 0
+        },
+        "prompt_tokens": 5177,
+        "prompt_tokens_details": {
+          "audio_tokens": 0,
+          "cache_write_tokens": 4074,
+          "cached_tokens": 1100
+        },
+        "total_tokens": 5938
+      }
     }
   ],
   "failure_kind": "structured_response",
-  "findings": [],
+  "findings": [
+    {
+      "location": "Introduzione",
+      "severity": "minor",
+      "source_quote": "he could already read Greek, Latin, and Hebrew and had mastered most of the Greek New Testament",
+      "suggested_fix": "Replace «aveva imparato a memoria gran parte del Nuovo Testamento greco» with «aveva già una padronanza approfondita di gran parte del Nuovo Testamento greco».",
+      "translation_quote": "sapeva già leggere il greco, il latino e l’ebraico e aveva imparato a memoria gran parte del Nuovo Testamento greco"
+    }
+  ],
+  "finished_at": "2026-12-30T11:51:26+00:00",
   "id": "aabf21b4185300dd873cae705a8bbb89",
   "issue_id": "5f14401b-358f-4995-8dfe-a5c590c7cf33",
   "language": "ita",
@@ -120,9 +148,11 @@
     }
   },
   "protected": false,
+  "quality_score": 99,
   "rejection_reason": "Audit the full candidate against the authoritative English and substantiate each finding",
   "review_attempts": 1,
   "review_model": "gpt-6-luna",
+  "review_model_actual": "gpt-6-luna",
   "source_snapshot": "state/sources/bbc79b9e7e69b18a5cc2b20f755a60f39373bed9f0040fd137912b0bb6b55cd9.json",
   "stage": "review1",
   "stage_budget": {
@@ -138,7 +168,7 @@
     "total_reserved_usd": 0.08793,
     "version": 1
   },
-  "status": "in_batch",
+  "status": "complete",
   "translation_attempts": 1,
   "translation_key": "b97fa7bd2cdacb35b7bc2ba506990a4b222e31190c895ef672408c93dbb2ed75",
   "translation_model_actual": "gpt-6-luna"

@@ -1,0 +1,45 @@
+{
+  "provenance": {
+    "model": "gpt-6-luna",
+    "request_id": "88717e9c-6271-403b-a9ef-fc5731a23709",
+    "response_id": "chatcmpl-F0mBH4MEcDY3kWM3LEFCAZYHHDKSR",
+    "usage": {
+      "completion_tokens": 607,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 379,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 3312,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 2209,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 3919
+    }
+  },
+  "received_at": "2026-12-30T11:51:26+00:00",
+  "result": {
+    "findings": [
+      {
+        "location": "HTML paragraph 1",
+        "severity": "minor",
+        "source_quote": "“They were going on a trip to Ohio. Their family was planning to move to Ohio, and they wanted to visit the church that they planned to attend there.”",
+        "suggested_fix": "Vervang het slot door: “en wilde de kerk bezoeken waar ze later naartoe zouden gaan.”",
+        "translation_quote": "“Ze gingen op reis naar Ohio. Hun gezin was van plan naar Ohio te verhuizen en wilde de kerk bezoeken waar ze van plan waren daar naartoe te gaan.”"
+      },
+      {
+        "location": "HTML paragraph 4",
+        "severity": "minor",
+        "source_quote": "“I wrote to one of the girls from the church there”",
+        "suggested_fix": "Vervang “Ik heb een van de meisjes van de kerk daar geschreven” door “Ik heb een brief geschreven aan een van de meisjes van de kerk daar”.",
+        "translation_quote": "“Ik heb een van de meisjes van de kerk daar geschreven”"
+      }
+    ],
+    "findings_complete": true,
+    "passed": true,
+    "score": 97
+  }
+}

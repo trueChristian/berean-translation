@@ -1,0 +1,45 @@
+{
+  "provenance": {
+    "model": "gpt-6-luna",
+    "request_id": "dbe71ae6-2e63-4c12-9935-0ff1ea1e6347",
+    "response_id": "chatcmpl-F0mBI67hF2dV8HdkwBz1wb3IFZ4eb",
+    "usage": {
+      "completion_tokens": 951,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 733,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 3682,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 2579,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 4633
+    }
+  },
+  "received_at": "2026-12-30T11:51:28+00:00",
+  "result": {
+    "findings": [
+      {
+        "location": "First list item",
+        "severity": "minor",
+        "source_quote": "“All of us are prime targets for the lust of the eyes and of the flesh.”",
+        "suggested_fix": "Replace “Sisi sote tunaweza kulengwa kwa urahisi” with “Sisi sote ni walengwa wakuu” to retain the emphasis of “prime targets.”",
+        "translation_quote": "“Sisi sote tunaweza kulengwa kwa urahisi na tamaa ya macho na ya mwili.”"
+      },
+      {
+        "location": "Second list item",
+        "severity": "minor",
+        "source_quote": "“you can decide not to give in.”",
+        "suggested_fix": "Replace “unaweza kuamua kutokubali kushindwa” with “unaweza kuamua kutokubali kushawishika” to express refusing to yield to temptation.",
+        "translation_quote": "“unaweza kuamua kutokubali kushindwa.”"
+      }
+    ],
+    "findings_complete": true,
+    "passed": true,
+    "score": 98
+  }
+}

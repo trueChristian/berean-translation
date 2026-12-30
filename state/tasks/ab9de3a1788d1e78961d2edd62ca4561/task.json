@@ -5,7 +5,6 @@
   "autonomous_recovery": false,
   "base_html_sha256": null,
   "base_metadata_sha256": null,
-  "batch": "bf2aaa9bd96f40439e10f4ba1ab130f0",
   "campaign": "auto-7b6003d0ed86329482c50ebb2647951fb6a770eaa0f8e522466c5afc2e0a1b2e",
   "created_at": "2026-12-04T12:24:35+00:00",
   "events": [
@@ -28,10 +27,66 @@
         },
         "total_tokens": 9884
       }
+    },
+    {
+      "model": "gpt-6-luna",
+      "stage": "review1",
+      "usage": {
+        "completion_tokens": 579,
+        "completion_tokens_details": {
+          "accepted_prediction_tokens": 0,
+          "audio_tokens": 0,
+          "reasoning_tokens": 0,
+          "rejected_prediction_tokens": 0
+        },
+        "prompt_tokens": 10238,
+        "prompt_tokens_details": {
+          "audio_tokens": 0,
+          "cache_write_tokens": 9135,
+          "cached_tokens": 1100
+        },
+        "total_tokens": 10817
+      }
     }
   ],
   "failure_kind": "structured_response",
-  "findings": [],
+  "findings": [
+    {
+      "location": "Eerste beeld, alt-teks",
+      "severity": "major",
+      "source_quote": "alt=\"Charity African Missions globe logo.\"",
+      "suggested_fix": "Vertaal die beskrywing: alt=\"Liefdadigheidsorganisasie African Missions se aardbol-logo.\"",
+      "translation_quote": "alt=\"Charity African Missions-globallogo.\""
+    },
+    {
+      "location": "Getuienis van die jong man, paragraaf 3",
+      "severity": "major",
+      "source_quote": "“I burned some of my juju”",
+      "suggested_fix": "Vervang “toorkuns” hier en in die res van hierdie getuienis waar “juju” as die plaaslike geestelike voorwerpe/praktyk bedoel word; byvoorbeeld: “Ek het van my juju-goed verbrand”.",
+      "translation_quote": "“Ek het van my toorkuns verbrand”"
+    },
+    {
+      "location": "Getuienis van die jong man, paragraaf 4",
+      "severity": "major",
+      "source_quote": "“I gathered all of my juju and idols”",
+      "suggested_fix": "Maak dit duidelik dat hy die voorwerpe bymekaargemaak het, nie ’n abstrakte toorkuns nie: “het ek al my juju-goed en afgode bymekaargemaak”.",
+      "translation_quote": "“het ek dus al my toorkuns en afgode bymekaargemaak”"
+    },
+    {
+      "location": "Getuienis van die jong man, slotparagraaf",
+      "severity": "major",
+      "source_quote": "“how I left my sin and juju to follow Jesus’ path.”",
+      "suggested_fix": "Gebruik ’n term vir die plaaslike rituele/voorwerpe in plaas van “toorkuns”: “hoe ek my sonde en juju-goed agtergelaat het om Jesus se pad te volg.”",
+      "translation_quote": "“hoe ek my sonde en toorkuns agtergelaat het om Jesus se pad te volg.”"
+    },
+    {
+      "location": "Brief, paragraaf 4",
+      "severity": "major",
+      "source_quote": "“not counting myself too big or educated to help poor villagers”",
+      "suggested_fix": "Herstel die eerste persoon in die hele versoek: “Help my in gebed sodat ek God se doel vir my lewe kan vervul en ander kan dien soos Jesus gedoen het, sonder om myself te belangrik of te geleerd te ag om arm dorpenaars te help; laat my gereed wees om myself te verneder en te ly …”",
+      "translation_quote": "“Ek moet myself nie te belangrik of te geleerd ag om arm dorpenaars te help nie, maar gereed wees om myself te verneder en te ly”"
+    }
+  ],
   "id": "ab9de3a1788d1e78961d2edd62ca4561",
   "issue_id": "58e5607a-c1e0-472f-9c84-1527f23cc887",
   "language": "afr",
@@ -120,11 +175,13 @@
     }
   },
   "protected": false,
+  "quality_score": 91,
   "rejection_reason": "Audit the full candidate against the authoritative English and substantiate each finding",
   "review_attempts": 1,
   "review_model": "gpt-6-luna",
+  "review_model_actual": "gpt-6-luna",
   "source_snapshot": "state/sources/22764d7483837728f0c19027f456597f35f5a44a822232c2e4c364e1c7c6c44f.json",
-  "stage": "review1",
+  "stage": "correct",
   "stage_budget": {
     "initial_stage": "translate",
     "max_candidate_bytes": 120000,
@@ -138,7 +195,7 @@
     "total_reserved_usd": 0.091034,
     "version": 1
   },
-  "status": "in_batch",
+  "status": "queued",
   "translation_attempts": 1,
   "translation_key": "be0603771d6a287f67de0163da833a608711db94c144daaebda6cb5485b5ab38",
   "translation_model_actual": "gpt-6-luna"

@@ -5,7 +5,6 @@
   "autonomous_recovery": false,
   "base_html_sha256": null,
   "base_metadata_sha256": null,
-  "batch": "bf2aaa9bd96f40439e10f4ba1ab130f0",
   "campaign": "auto-7b6003d0ed86329482c50ebb2647951fb6a770eaa0f8e522466c5afc2e0a1b2e",
   "created_at": "2026-12-04T12:24:36+00:00",
   "events": [
@@ -28,10 +27,46 @@
         },
         "total_tokens": 7687
       }
+    },
+    {
+      "model": "gpt-6-luna",
+      "stage": "review1",
+      "usage": {
+        "completion_tokens": 676,
+        "completion_tokens_details": {
+          "accepted_prediction_tokens": 0,
+          "audio_tokens": 0,
+          "reasoning_tokens": 478,
+          "rejected_prediction_tokens": 0
+        },
+        "prompt_tokens": 7990,
+        "prompt_tokens_details": {
+          "audio_tokens": 0,
+          "cache_write_tokens": 6887,
+          "cached_tokens": 1100
+        },
+        "total_tokens": 8666
+      }
     }
   ],
   "failure_kind": "structured_response",
-  "findings": [],
+  "findings": [
+    {
+      "location": "Paragraph 2",
+      "severity": "minor",
+      "source_quote": "“Garden of Delight and Pleasantness”",
+      "suggested_fix": "«gledens og behagelighetens hage»",
+      "translation_quote": "«gledens og herlighetens hage»"
+    },
+    {
+      "location": "Paragraph 11",
+      "severity": "minor",
+      "source_quote": "“That move of God changed the face of individuals, homes, churches, communities, and even nations”",
+      "suggested_fix": "«Denne Guds bevegelse forandret enkeltmennesker, hjem, menigheter, lokalsamfunn og til og med nasjoner»",
+      "translation_quote": "«Denne Guds bevegelse forandret ansiktene til enkeltmennesker, hjem, menigheter, lokalsamfunn og til og med nasjoner»"
+    }
+  ],
+  "finished_at": "2026-12-30T11:51:29+00:00",
   "id": "ae668583f988df374f93f6ed5eb26a90",
   "issue_id": "5ba8507d-53a4-5863-9900-c3f62898ad44",
   "language": "nob",
@@ -120,9 +155,11 @@
     }
   },
   "protected": false,
+  "quality_score": 98,
   "rejection_reason": "Audit the full candidate against the authoritative English and substantiate each finding",
   "review_attempts": 1,
   "review_model": "gpt-6-luna",
+  "review_model_actual": "gpt-6-luna",
   "source_snapshot": "state/sources/23e74f6feaf7ca750df67a6117cbd8b8c691aad9d96fafe6cb0628064f9ff699.json",
   "stage": "review1",
   "stage_budget": {
@@ -138,7 +175,7 @@
     "total_reserved_usd": 0.089365,
     "version": 1
   },
-  "status": "in_batch",
+  "status": "complete",
   "translation_attempts": 1,
   "translation_key": "60bb0d02d2373ab83ba502348b8aba88f2cbbe7a9038a83bc1c1d9f3842e2e9b",
   "translation_model_actual": "gpt-6-luna"

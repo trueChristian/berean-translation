@@ -1,0 +1,32 @@
+{
+  "received_at": "2026-12-30T11:51:27+00:00",
+  "response": {
+    "content": "{\"findings\":[{\"location\":\"Premier courrier cité, paragraphe commençant par « Au fait, c’est la semaine des examens finaux »\",\"severity\":\"minor\",\"source_quote\":\"“wash the dishes and wait on daddy at home”\",\"suggested_fix\":\"Remplacer « attendre papa à la maison » par « servir papa à la maison » pour rendre le sens de « wait on » dans ce contexte.\",\"translation_quote\":\"« laver la vaisselle et attendre papa à la maison »\"}],\"findings_complete\":true,\"passed\":true,\"score\":97}",
+    "content_bytes": 495,
+    "content_evidence_truncated": false,
+    "content_sha256": "2edaf7ad05a69aa1bb9c132bc18e0a22805236cd3b48b1e7bf6035a316b4f333",
+    "finish_reason": "stop",
+    "model": "gpt-6-luna",
+    "outcome": "structured_response",
+    "provider_failure": null,
+    "usage": {
+      "completion_tokens": 892,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 757,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 13835,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 12732,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 14727
+    }
+  },
+  "review_attempts": 1,
+  "stage": "review1",
+  "translation_attempts": 1
+}

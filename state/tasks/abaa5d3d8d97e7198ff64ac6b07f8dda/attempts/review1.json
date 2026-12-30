@@ -1,0 +1,32 @@
+{
+  "received_at": "2026-12-30T11:51:27+00:00",
+  "response": {
+    "content": "{\"findings\":[{\"location\":\"Alinea 3, citaat de Jesaja 41:10\",\"severity\":\"major\",\"source_quote\":\"“I will uphold thee with the right hand of my righteousness”\",\"suggested_fix\":\"Vervang ‘Ik steun je met mijn heilrijke rechterhand’ door ‘Ik ondersteun je met de rechterhand van mijn gerechtigheid’.\" ,\"translation_quote\":\"‘Ik steun je met mijn heilrijke rechterhand’\"}],\"findings_complete\":true,\"passed\":false,\"score\":94}",
+    "content_bytes": 432,
+    "content_evidence_truncated": false,
+    "content_sha256": "90c5e0380e557a5836abd9acc894ea00e36fd23ac7ebab5a9f492925d3fc5e78",
+    "finish_reason": "stop",
+    "model": "gpt-6-luna",
+    "outcome": "structured_response",
+    "provider_failure": null,
+    "usage": {
+      "completion_tokens": 598,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 477,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 6280,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 5177,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 6878
+    }
+  },
+  "review_attempts": 1,
+  "stage": "review1",
+  "translation_attempts": 1
+}

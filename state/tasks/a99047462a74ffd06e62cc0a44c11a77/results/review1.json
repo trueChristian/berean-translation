@@ -1,0 +1,38 @@
+{
+  "provenance": {
+    "model": "gpt-6-luna",
+    "request_id": "7c837478-9a39-4a20-9f08-ae64a25c34d3",
+    "response_id": "chatcmpl-F0mBGOkNJdReR0L6txxewzk43vUCh",
+    "usage": {
+      "completion_tokens": 581,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 465,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 5074,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 3971,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 5655
+    }
+  },
+  "received_at": "2026-12-30T11:51:24+00:00",
+  "result": {
+    "findings": [
+      {
+        "location": "Éditorial introductif",
+        "severity": "major",
+        "source_quote": "“had mastered most of the Greek New Testament”",
+        "suggested_fix": "Remplacer « avait étudié la majeure partie du Nouveau Testament grec » par « maîtrisait la majeure partie du Nouveau Testament grec » afin de préserver l’affirmation de maîtrise.",
+        "translation_quote": "« avait étudié la majeure partie du Nouveau Testament grec »"
+      }
+    ],
+    "findings_complete": true,
+    "passed": false,
+    "score": 93
+  }
+}

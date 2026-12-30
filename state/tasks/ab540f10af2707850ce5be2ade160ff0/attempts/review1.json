@@ -1,0 +1,32 @@
+{
+  "received_at": "2026-12-30T11:51:26+00:00",
+  "response": {
+    "content": "{\"findings\":[{\"location\":\"Overview, paragraph beginning “Among these hymns”\",\"severity\":\"major\",\"source_quote\":\"“a distinct Anabaptist emphasis on the Lordship of Christ”\",\"suggested_fix\":\"Replace “die heerskappy van die Here” with “die heerskappy van Christus” to preserve the explicit reference to Christ.\",\"translation_quote\":\"“’n duidelike Anabaptistiese klem weerspieël op die heerskappy van die Here”\"}],\"findings_complete\":true,\"passed\":false,\"score\":96}",
+    "content_bytes": 484,
+    "content_evidence_truncated": false,
+    "content_sha256": "598659de6a274c17701a894f84fdd272e745ab44ddf9ad6fc5c0f18075cb896e",
+    "finish_reason": "stop",
+    "model": "gpt-6-luna",
+    "outcome": "structured_response",
+    "provider_failure": null,
+    "usage": {
+      "completion_tokens": 766,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 628,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 4672,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 3569,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 5438
+    }
+  },
+  "review_attempts": 1,
+  "stage": "review1",
+  "translation_attempts": 1
+}

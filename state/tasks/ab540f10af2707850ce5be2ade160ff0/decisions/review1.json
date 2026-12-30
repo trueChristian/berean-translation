@@ -1,0 +1,14 @@
+{
+  "findings": [
+    {
+      "location": "Overview, paragraph beginning “Among these hymns”",
+      "severity": "major",
+      "source_quote": "“a distinct Anabaptist emphasis on the Lordship of Christ”",
+      "suggested_fix": "Replace “die heerskappy van die Here” with “die heerskappy van Christus” to preserve the explicit reference to Christ.",
+      "translation_quote": "“’n duidelike Anabaptistiese klem weerspieël op die heerskappy van die Here”"
+    }
+  ],
+  "outcome": "quality_rejection",
+  "reason": null,
+  "stage": "review1"
+}

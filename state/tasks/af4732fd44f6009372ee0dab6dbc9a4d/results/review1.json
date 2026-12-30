@@ -1,0 +1,38 @@
+{
+  "provenance": {
+    "model": "gpt-6-luna",
+    "request_id": "1db5747e-1b02-4291-b2da-6075eec21061",
+    "response_id": "chatcmpl-F0mBJ5ywUH40m0413iZF9Bv3Qp4l0",
+    "usage": {
+      "completion_tokens": 583,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 512,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 3789,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 2686,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 4372
+    }
+  },
+  "received_at": "2026-12-30T11:51:29+00:00",
+  "result": {
+    "findings": [
+      {
+        "location": "Article body, final paragraph",
+        "severity": "minor",
+        "source_quote": "Look outward.",
+        "suggested_fix": "Richt je blik naar buiten.",
+        "translation_quote": "Kijk naar buiten."
+      }
+    ],
+    "findings_complete": true,
+    "passed": true,
+    "score": 98
+  }
+}

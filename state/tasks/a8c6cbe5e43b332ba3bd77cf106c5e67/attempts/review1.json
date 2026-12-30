@@ -1,0 +1,32 @@
+{
+  "received_at": "2026-12-30T11:51:23+00:00",
+  "response": {
+    "content": "{\"findings\":[{\"location\":\"Article, subheading before Amy’s first section\",\"severity\":\"minor\",\"source_quote\":\"From Amy’s Perspective\",\"suggested_fix\":\"<h3><em>Vanuit Amy's perspectief</em></h3>\",\"translation_quote\":\"Vanuit Amys perspectief\"},{\"location\":\"Article, subheading before Amy’s modesty and covering section\",\"severity\":\"minor\",\"source_quote\":\"From Amy’s Perspective…\",\"suggested_fix\":\"<h3><em>Vanuit Amy's perspectief…</em></h3>\",\"translation_quote\":\"Vanuit Amys perspectief…\"},{\"location\":\"Article, “The Romans 7:7 Predicament” section\",\"severity\":\"minor\",\"source_quote\":\"travel through the Romans 7 crossing\",\"suggested_fix\":\"…op een gegeven moment door het kruispunt van Romeinen 7 gaan.\",\"translation_quote\":\"…op een gegeven moment door de oversteekplaats van Romeinen 7 gaan.\"}],\"findings_complete\":true,\"passed\":true,\"score\":98}",
+    "content_bytes": 865,
+    "content_evidence_truncated": false,
+    "content_sha256": "7acbe055d124b6370f2a6a03a043ded734dae4d62c7f9f80852217f81c23e1b0",
+    "finish_reason": "stop",
+    "model": "gpt-6-luna",
+    "outcome": "structured_response",
+    "provider_failure": null,
+    "usage": {
+      "completion_tokens": 967,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 734,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 13625,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 12522,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 14592
+    }
+  },
+  "review_attempts": 1,
+  "stage": "review1",
+  "translation_attempts": 1
+}

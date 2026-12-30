@@ -1,0 +1,32 @@
+{
+  "received_at": "2026-12-30T11:51:25+00:00",
+  "response": {
+    "content": "{\"findings\":[{\"location\":\"Introduzione\",\"severity\":\"minor\",\"source_quote\":\"he could already read Greek, Latin, and Hebrew and had mastered most of the Greek New Testament\",\"suggested_fix\":\"Replace «aveva imparato a memoria gran parte del Nuovo Testamento greco» with «aveva già una padronanza approfondita di gran parte del Nuovo Testamento greco».\",\"translation_quote\":\"sapeva già leggere il greco, il latino e l’ebraico e aveva imparato a memoria gran parte del Nuovo Testamento greco\"}],\"findings_complete\":true,\"passed\":true,\"score\":99}",
+    "content_bytes": 548,
+    "content_evidence_truncated": false,
+    "content_sha256": "77bf003364e529435249281f3225314c71a9b51c5f1c40b5540751e95f380a3b",
+    "finish_reason": "stop",
+    "model": "gpt-6-luna",
+    "outcome": "structured_response",
+    "provider_failure": null,
+    "usage": {
+      "completion_tokens": 761,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 610,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 5177,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 4074,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 5938
+    }
+  },
+  "review_attempts": 1,
+  "stage": "review1",
+  "translation_attempts": 1
+}

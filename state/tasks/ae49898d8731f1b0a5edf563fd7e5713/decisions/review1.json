@@ -1,0 +1,14 @@
+{
+  "findings": [
+    {
+      "location": "Final paragraph, author attribution",
+      "severity": "major",
+      "source_quote": "<em>-by Jerrys daughter</em>",
+      "suggested_fix": "<em>- بقلم ابنة جيري</em>",
+      "translation_quote": "<em>-ابنة جيري</em>"
+    }
+  ],
+  "outcome": "quality_rejection",
+  "reason": null,
+  "stage": "review1"
+}

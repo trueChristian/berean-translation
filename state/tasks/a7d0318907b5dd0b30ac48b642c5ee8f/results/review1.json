@@ -1,0 +1,38 @@
+{
+  "provenance": {
+    "model": "gpt-6-luna",
+    "request_id": "5ef7df13-f4b1-438a-b4f2-706b3db450d9",
+    "response_id": "chatcmpl-F0mBGd5bnp3WHOYJp0G4dK4cvMYaE",
+    "usage": {
+      "completion_tokens": 593,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 493,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 3259,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 2156,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 3852
+    }
+  },
+  "received_at": "2026-12-30T11:51:23+00:00",
+  "result": {
+    "findings": [
+      {
+        "location": "HTML, paragraph 4: quotation from Dr. Waldron",
+        "severity": "minor",
+        "source_quote": "“We are fearfully and wonderfully made,”",
+        "suggested_fix": "«Hemos sido hechos de manera asombrosa y maravillosa»,",
+        "translation_quote": "«Hemos sido hechos de manera formidable y maravillosa»"
+      }
+    ],
+    "findings_complete": true,
+    "passed": true,
+    "score": 98
+  }
+}

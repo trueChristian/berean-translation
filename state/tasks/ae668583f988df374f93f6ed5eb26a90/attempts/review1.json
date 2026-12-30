@@ -1,0 +1,32 @@
+{
+  "received_at": "2026-12-30T11:51:29+00:00",
+  "response": {
+    "content": "{\"findings\":[{\"location\":\"Paragraph 2\",\"severity\":\"minor\",\"source_quote\":\"“Garden of Delight and Pleasantness”\",\"suggested_fix\":\"«gledens og behagelighetens hage»\",\"translation_quote\":\"«gledens og herlighetens hage»\"},{\"location\":\"Paragraph 11\",\"severity\":\"minor\",\"source_quote\":\"“That move of God changed the face of individuals, homes, churches, communities, and even nations”\",\"suggested_fix\":\"«Denne Guds bevegelse forandret enkeltmennesker, hjem, menigheter, lokalsamfunn og til og med nasjoner»\",\"translation_quote\":\"«Denne Guds bevegelse forandret ansiktene til enkeltmennesker, hjem, menigheter, lokalsamfunn og til og med nasjoner»\"}],\"findings_complete\":true,\"passed\":true,\"score\":98}",
+    "content_bytes": 710,
+    "content_evidence_truncated": false,
+    "content_sha256": "ea1256fe28c6e9ed5adc87c60d083178921adfb6c2d8bc0c1b06c8c96232c037",
+    "finish_reason": "stop",
+    "model": "gpt-6-luna",
+    "outcome": "structured_response",
+    "provider_failure": null,
+    "usage": {
+      "completion_tokens": 676,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 478,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 7990,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 6887,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 8666
+    }
+  },
+  "review_attempts": 1,
+  "stage": "review1",
+  "translation_attempts": 1
+}

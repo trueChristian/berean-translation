@@ -1,0 +1,14 @@
+{
+  "findings": [
+    {
+      "location": "HTML, paragrafo sotto “Non stressarti per il sonno”",
+      "severity": "minor",
+      "source_quote": "“If you can keep from stressing about falling asleep or the amount that you are sleeping”",
+      "suggested_fix": "Sostituire «per l’addormentarti» con «per addormentarti».",
+      "translation_quote": "«Se riesci a non stressarti per l’addormentarti o per la quantità di sonno che fai»"
+    }
+  ],
+  "outcome": "quality_pass",
+  "reason": null,
+  "stage": "review1"
+}

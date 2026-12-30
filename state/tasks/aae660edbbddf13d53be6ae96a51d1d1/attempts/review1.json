@@ -1,0 +1,32 @@
+{
+  "received_at": "2026-12-30T11:51:26+00:00",
+  "response": {
+    "content": "{\"findings\":[{\"location\":\"HTML, paragraph beginning “Laten we God…”\",\"severity\":\"major\",\"source_quote\":\"Let us allow God to plant holy fear of Him in our hearts\",\"suggested_fix\":\"Laten we God toestaan heilige vrees voor Hem in ons hart te planten\",\"translation_quote\":\"Laten we God toejuichen heilige vrees voor Hem in ons hart te planten\"}],\"findings_complete\":true,\"passed\":false,\"score\":94}",
+    "content_bytes": 399,
+    "content_evidence_truncated": false,
+    "content_sha256": "15d7e4e411bf8b167aae123d45f34f4c4ff4b5aebe96a2b6400765d5c7333d81",
+    "finish_reason": "stop",
+    "model": "gpt-6-luna",
+    "outcome": "structured_response",
+    "provider_failure": null,
+    "usage": {
+      "completion_tokens": 700,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 583,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 6267,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 5164,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 6967
+    }
+  },
+  "review_attempts": 1,
+  "stage": "review1",
+  "translation_attempts": 1
+}

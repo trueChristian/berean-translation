@@ -1,0 +1,42 @@
+{
+  "findings": [
+    {
+      "location": "HTML，第4段",
+      "severity": "major",
+      "source_quote": "my brother tested for way too much electricity in his body",
+      "suggested_fix": "将“检查发现我弟弟体内的电过多”改为“检查发现我弟弟体内的电多得异常”。",
+      "translation_quote": "检查发现我弟弟体内的电过多"
+    },
+    {
+      "location": "HTML，第12段",
+      "severity": "major",
+      "source_quote": "He saw how much I was longing for truth.",
+      "suggested_fix": "将“祂看见我多么渴望真理”改为“祂看见我多么渴望知道真相”。",
+      "translation_quote": "祂看见我多么渴望真理"
+    },
+    {
+      "location": "HTML，第13段",
+      "severity": "major",
+      "source_quote": "I was afraid she would try and convince me differently.",
+      "suggested_fix": "将“我担心她会试图说服我，让我相信并非如此”改为“我担心她会试图说服我，让我相信这并非巫术”。",
+      "translation_quote": "我担心她会试图说服我，让我相信并非如此"
+    },
+    {
+      "location": "HTML，第15段",
+      "severity": "major",
+      "source_quote": "As God revealed these areas of witchcraft to us, we renounced each one.",
+      "suggested_fix": "将“上帝向我们揭示这些巫术之后，我们便逐一弃绝”改为“上帝向我们揭示这些巫术之后，我们便逐一弃绝这些做法”。",
+      "translation_quote": "上帝向我们揭示这些巫术之后，我们便逐一弃绝"
+    },
+    {
+      "location": "HTML，第16段",
+      "severity": "minor",
+      "source_quote": "I either know of or was involved in most of the things on the tapes.",
+      "suggested_fix": "将“想到录音带里提到的那些事情，我竟然大多数都听说过，或者亲身参与过”改为“想到录音带里提到的那些事情，我竟然大多都听说过或亲身参与过”。",
+      "translation_quote": "想到录音带里提到的那些事情，我竟然大多数都听说过，或者亲身参与过"
+    }
+  ],
+  "outcome": "quality_rejection",
+  "reason": null,
+  "stage": "review1"
+}

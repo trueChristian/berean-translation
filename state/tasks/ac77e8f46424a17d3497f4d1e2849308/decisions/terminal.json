@@ -1,0 +1,21 @@
+{
+  "findings": [
+    {
+      "location": "First list item",
+      "severity": "minor",
+      "source_quote": "“All of us are prime targets for the lust of the eyes and of the flesh.”",
+      "suggested_fix": "Replace “Sisi sote tunaweza kulengwa kwa urahisi” with “Sisi sote ni walengwa wakuu” to retain the emphasis of “prime targets.”",
+      "translation_quote": "“Sisi sote tunaweza kulengwa kwa urahisi na tamaa ya macho na ya mwili.”"
+    },
+    {
+      "location": "Second list item",
+      "severity": "minor",
+      "source_quote": "“you can decide not to give in.”",
+      "suggested_fix": "Replace “unaweza kuamua kutokubali kushindwa” with “unaweza kuamua kutokubali kushawishika” to express refusing to yield to temptation.",
+      "translation_quote": "“unaweza kuamua kutokubali kushindwa.”"
+    }
+  ],
+  "outcome": "complete",
+  "reason": null,
+  "stage": "terminal"
+}

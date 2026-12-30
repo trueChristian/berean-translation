@@ -1,0 +1,32 @@
+{
+  "received_at": "2026-12-30T11:51:29+00:00",
+  "response": {
+    "content": "{\"findings\":[{\"location\":\"Article, tip 6\",\"severity\":\"minor\",\"source_quote\":\"Own what you love.\",\"suggested_fix\":\"Velg ting du virkelig liker.\",\"translation_quote\":\"Ta vare på det du er glad i.\"},{\"location\":\"Paragraph about the African village\",\"severity\":\"minor\",\"source_quote\":\"if she wants to be well thought of in the neighborhood\",\"suggested_fix\":\"hvis hun vil bli godt ansett i nabolaget\",\"translation_quote\":\"hvis hun vil bli ansett som vel ansett i nabolaget\"}],\"findings_complete\":true,\"passed\":true,\"score\":97}",
+    "content_bytes": 522,
+    "content_evidence_truncated": false,
+    "content_sha256": "a08f643718e44e65cf82ae84e99487e3edc84c0f4a1b654460fc52dd0b8764a2",
+    "finish_reason": "stop",
+    "model": "gpt-6-luna",
+    "outcome": "structured_response",
+    "provider_failure": null,
+    "usage": {
+      "completion_tokens": 702,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 556,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 6936,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 5833,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 7638
+    }
+  },
+  "review_attempts": 1,
+  "stage": "review1",
+  "translation_attempts": 1
+}

@@ -1,0 +1,38 @@
+{
+  "provenance": {
+    "model": "gpt-6-luna",
+    "request_id": "4f130908-9bb0-442f-aa2d-3c625477bc9d",
+    "response_id": "chatcmpl-F0mBHVqzmCStiz8vEccESDtueAHID",
+    "usage": {
+      "completion_tokens": 892,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 757,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 13835,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 12732,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 14727
+    }
+  },
+  "received_at": "2026-12-30T11:51:27+00:00",
+  "result": {
+    "findings": [
+      {
+        "location": "Premier courrier cité, paragraphe commençant par « Au fait, c’est la semaine des examens finaux »",
+        "severity": "minor",
+        "source_quote": "“wash the dishes and wait on daddy at home”",
+        "suggested_fix": "Remplacer « attendre papa à la maison » par « servir papa à la maison » pour rendre le sens de « wait on » dans ce contexte.",
+        "translation_quote": "« laver la vaisselle et attendre papa à la maison »"
+      }
+    ],
+    "findings_complete": true,
+    "passed": true,
+    "score": 97
+  }
+}

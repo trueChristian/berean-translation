@@ -1,0 +1,32 @@
+{
+  "received_at": "2026-12-30T11:51:29+00:00",
+  "response": {
+    "content": "{\"findings\":[{\"location\":\"Brödtext, stycke 11\",\"severity\":\"major\",\"source_quote\":\"“The best of all, God is with us!”\",\"suggested_fix\":\"Ändra till exempelvis: ”Det bästa av allt: Gud är med oss!”\",\"translation_quote\":\"”Det bästa av allt är att Gud är med oss!”\"},{\"location\":\"Dikt, rad 2\",\"severity\":\"major\",\"source_quote\":\"He who would win the race must tarry here.\",\"suggested_fix\":\"Översätt raden med betydelsen att den som vill vinna loppet måste dröja kvar här, till exempel: ”Den som vill vinna loppet måste dröja kvar här.”\",\"translation_quote\":\"Den som vill vinna loppet måste stanna här.\"},{\"location\":\"Dikt, rad 4\",\"severity\":\"major\",\"source_quote\":\"Jesus thine only plea; Come, Christian, come!\",\"suggested_fix\":\"Översätt ”plea” som vädjan/bön, inte som att Jesus är den enda bönen, till exempel: ”Jesus, din enda vädjan; kom, kristen, kom!”\",\"translation_quote\":\"Jesus är din enda bön; kom, kristen, kom!\"}],\"findings_complete\":true,\"passed\":false,\"score\":92}",
+    "content_bytes": 1020,
+    "content_evidence_truncated": false,
+    "content_sha256": "dfc3a77ab157489bd010b22a1648a98187dac26c4715883957ff901876657bc9",
+    "finish_reason": "stop",
+    "model": "gpt-6-luna",
+    "outcome": "structured_response",
+    "provider_failure": null,
+    "usage": {
+      "completion_tokens": 276,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 0,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 8076,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 6973,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 8352
+    }
+  },
+  "review_attempts": 1,
+  "stage": "review1",
+  "translation_attempts": 1
+}

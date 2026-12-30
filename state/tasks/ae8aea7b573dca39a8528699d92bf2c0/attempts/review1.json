@@ -1,0 +1,32 @@
+{
+  "received_at": "2026-12-30T11:51:29+00:00",
+  "response": {
+    "content": "{\"findings\":[{\"location\":\"第9条（Recruit）\",\"severity\":\"minor\",\"source_quote\":\"It is doubtful you will come to total victory without shaming yourself to another.\",\"suggested_fix\":\"若不向别人坦承那些令自己羞耻的事，你恐怕无法彻底得胜。\",\"translation_quote\":\"若不向别人承认自己的羞耻，你恐怕无法彻底得胜。\"}],\"findings_complete\":true,\"passed\":true,\"score\":98}",
+    "content_bytes": 411,
+    "content_evidence_truncated": false,
+    "content_sha256": "ade4dd8120eb161ce0f093d05442f88232935511fdc77ee58a740b920d31b33d",
+    "finish_reason": "stop",
+    "model": "gpt-6-luna",
+    "outcome": "structured_response",
+    "provider_failure": null,
+    "usage": {
+      "completion_tokens": 689,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 567,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 3571,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 2468,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 4260
+    }
+  },
+  "review_attempts": 1,
+  "stage": "review1",
+  "translation_attempts": 1
+}

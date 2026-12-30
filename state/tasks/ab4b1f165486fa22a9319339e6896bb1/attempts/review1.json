@@ -1,0 +1,32 @@
+{
+  "received_at": "2026-12-30T11:51:26+00:00",
+  "response": {
+    "content": "{\"findings\":[{\"location\":\"HTML, paragrafo sotto “Non stressarti per il sonno”\",\"severity\":\"minor\",\"source_quote\":\"“If you can keep from stressing about falling asleep or the amount that you are sleeping”\",\"suggested_fix\":\"Sostituire «per l’addormentarti» con «per addormentarti».\",\"translation_quote\":\"«Se riesci a non stressarti per l’addormentarti o per la quantità di sonno che fai»\"}],\"findings_complete\":true,\"passed\":true,\"score\":98}",
+    "content_bytes": 458,
+    "content_evidence_truncated": false,
+    "content_sha256": "39e2305aaea1f0ba7cb62dbafd5129728e536d031d202020e3195688bc73d9fd",
+    "finish_reason": "stop",
+    "model": "gpt-6-luna",
+    "outcome": "structured_response",
+    "provider_failure": null,
+    "usage": {
+      "completion_tokens": 712,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 574,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 10472,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 9369,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 11184
+    }
+  },
+  "review_attempts": 1,
+  "stage": "review1",
+  "translation_attempts": 1
+}
