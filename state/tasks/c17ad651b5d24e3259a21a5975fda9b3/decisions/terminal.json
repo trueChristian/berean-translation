@@ -1,0 +1,14 @@
+{
+  "findings": [
+    {
+      "location": "translation.html — رسالة كانتون، الفقرة الأولى",
+      "severity": "minor",
+      "source_quote": "Kenn and I have a 2 year old and a 9 month old.",
+      "suggested_fix": "استبدال «لدى كين وأنا» بـ«لديّ ولدى كين»، مع إبقاء بقية الجملة كما هي.",
+      "translation_quote": "لدى كين وأنا طفلة عمرها سنتان وطفل عمره تسعة أشهر."
+    }
+  ],
+  "outcome": "complete",
+  "reason": null,
+  "stage": "terminal"
+}

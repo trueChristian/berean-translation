@@ -1,0 +1,32 @@
+{
+  "received_at": "2026-12-30T10:16:34+00:00",
+  "response": {
+    "content": "{\"findings\":[{\"location\":\"translation.html — رسالة كانتون، الفقرة الأولى\",\"severity\":\"minor\",\"source_quote\":\"Kenn and I have a 2 year old and a 9 month old.\",\"suggested_fix\":\"استبدال «لدى كين وأنا» بـ«لديّ ولدى كين»، مع إبقاء بقية الجملة كما هي.\",\"translation_quote\":\"لدى كين وأنا طفلة عمرها سنتان وطفل عمره تسعة أشهر.\"}],\"findings_complete\":true,\"passed\":true,\"score\":98}",
+    "content_bytes": 495,
+    "content_evidence_truncated": false,
+    "content_sha256": "6e07f18ede22d6b343135308646cba36b365bcdeaf02b06016fe46a37cb41530",
+    "finish_reason": "stop",
+    "model": "gpt-6.1-sol",
+    "outcome": "structured_response",
+    "provider_failure": null,
+    "usage": {
+      "completion_tokens": 214,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 87,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 5909,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 4806,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 6123
+    }
+  },
+  "review_attempts": 1,
+  "stage": "review2",
+  "translation_attempts": 1
+}
