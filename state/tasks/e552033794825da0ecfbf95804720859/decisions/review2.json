@@ -1,0 +1,14 @@
+{
+  "findings": [
+    {
+      "location": "HTML, paragraph beginning “Dio ci aveva affidato un messaggio”",
+      "severity": "major",
+      "source_quote": "“Miracles abound and demons roam free. Nothing is unordinary.”",
+      "suggested_fix": "Replace “Nulla è fuori dall’ordinario” with “Nulla è ordinario” to preserve the meaning that nothing is ordinary in this culture.",
+      "translation_quote": "“I miracoli abbondano e i demoni vagano liberamente. Nulla è fuori dall’ordinario.”"
+    }
+  ],
+  "outcome": "quality_rejection",
+  "reason": null,
+  "stage": "review2"
+}

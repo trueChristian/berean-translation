@@ -5,7 +5,6 @@
   "autonomous_recovery": false,
   "base_html_sha256": null,
   "base_metadata_sha256": null,
-  "batch": "71056c8ba1e841efb8d731520cd50393",
   "campaign": "auto-7b6003d0ed86329482c50ebb2647951fb6a770eaa0f8e522466c5afc2e0a1b2e",
   "created_at": "2026-12-04T12:24:35+00:00",
   "events": [
@@ -68,18 +67,40 @@
         },
         "total_tokens": 10168
       }
+    },
+    {
+      "model": "gpt-6-luna",
+      "stage": "review2",
+      "usage": {
+        "completion_tokens": 970,
+        "completion_tokens_details": {
+          "accepted_prediction_tokens": 0,
+          "audio_tokens": 0,
+          "reasoning_tokens": 828,
+          "rejected_prediction_tokens": 0
+        },
+        "prompt_tokens": 7077,
+        "prompt_tokens_details": {
+          "audio_tokens": 0,
+          "cache_write_tokens": 5974,
+          "cached_tokens": 1100
+        },
+        "total_tokens": 8047
+      }
     }
   ],
-  "failure_kind": "structured_response",
+  "failure": "Final review failed; a recovery continuation must pass admission",
+  "failure_kind": "quality_rejection",
   "findings": [
     {
-      "location": "Paragrafo che inizia «Quando tutto finì»",
+      "location": "HTML, paragraph beginning “Dio ci aveva affidato un messaggio”",
       "severity": "major",
-      "source_quote": "I never thought that getting home safely was the objective; few Christian missionaries before us did.",
-      "suggested_fix": "«Non avevo mai pensato che tornare a casa sani e salvi fosse l’obiettivo; pochi missionari cristiani prima di noi lo avevano considerato tale.»",
-      "translation_quote": "Non avevo mai pensato che tornare a casa sani e salvi fosse l’obiettivo; pochi missionari cristiani prima di noi lo avevano fatto."
+      "source_quote": "“Miracles abound and demons roam free. Nothing is unordinary.”",
+      "suggested_fix": "Replace “Nulla è fuori dall’ordinario” with “Nulla è ordinario” to preserve the meaning that nothing is ordinary in this culture.",
+      "translation_quote": "“I miracoli abbondano e i demoni vagano liberamente. Nulla è fuori dall’ordinario.”"
     }
   ],
+  "finished_at": "2026-12-30T23:30:46+00:00",
   "id": "e552033794825da0ecfbf95804720859",
   "issue_id": "5b37aca8-4c81-5079-80f9-33af1c139beb",
   "language": "ita",
@@ -168,7 +189,7 @@
     }
   },
   "protected": false,
-  "quality_score": 93,
+  "quality_score": 94,
   "rejection_reason": "Audit the full candidate against the authoritative English and substantiate each finding",
   "review_attempts": 2,
   "review_model": "gpt-6-luna",
@@ -188,7 +209,7 @@
     "total_reserved_usd": 0.0891,
     "version": 1
   },
-  "status": "in_batch",
+  "status": "not_ready",
   "translation_attempts": 2,
   "translation_key": "7d58362ec63d24882d6bf00d5552cb5923098a1e3f76f478580498944f689acc",
   "translation_model_actual": "gpt-6-luna"

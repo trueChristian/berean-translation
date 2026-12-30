@@ -1,0 +1,38 @@
+{
+  "provenance": {
+    "model": "gpt-6-luna",
+    "request_id": "01bab381-7a27-4f6f-bad3-4b41a77ab982",
+    "response_id": "chatcmpl-F0xMpoNS0x282rKZicXSjbniPGUjU",
+    "usage": {
+      "completion_tokens": 883,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 702,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 10896,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 9793,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 11779
+    }
+  },
+  "received_at": "2026-12-30T23:30:48+00:00",
+  "result": {
+    "findings": [
+      {
+        "location": "Section « Vérifier les NPK et les oligoéléments dans l’Église », paragraph beginning « Nous devons également faire preuve… »",
+        "severity": "minor",
+        "source_quote": "“the man of God who spends too much time in other books will also be deficient”",
+        "suggested_fix": "Replace « l’homme de Dieu qui passe trop de temps à lire d’autres livres en souffrira également » with « l’homme de Dieu qui passe trop de temps à lire d’autres livres souffrira également de carences » to preserve the source’s explicit point about deficiencies.",
+        "translation_quote": "« l’homme de Dieu qui passe trop de temps à lire d’autres livres en souffrira également »"
+      }
+    ],
+    "findings_complete": true,
+    "passed": true,
+    "score": 99
+  }
+}

@@ -1,0 +1,32 @@
+{
+  "received_at": "2026-12-30T23:30:50+00:00",
+  "response": {
+    "content": "{\"findings\":[{\"location\":\"Paragraph 3\",\"severity\":\"minor\",\"source_quote\":\"“the children of God and sons of the Holiest”\",\"suggested_fix\":\"Replace «γιοι του Πανύψιστου» with «γιοι του Αγιοτάτου» to preserve “the Holiest” rather than changing the title to “the Most High.”\",\"translation_quote\":\"«παιδιά του Θεού και γιοι του Πανύψιστου»\"}],\"findings_complete\":true,\"passed\":true,\"score\":98}",
+    "content_bytes": 472,
+    "content_evidence_truncated": false,
+    "content_sha256": "9d4e0f440f579bfcf5965130c86c07f6688a4182db357901e76c87415872020f",
+    "finish_reason": "stop",
+    "model": "gpt-6-luna",
+    "outcome": "structured_response",
+    "provider_failure": null,
+    "usage": {
+      "completion_tokens": 977,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 844,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 7703,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 6600,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 8680
+    }
+  },
+  "review_attempts": 2,
+  "stage": "review2",
+  "translation_attempts": 2
+}

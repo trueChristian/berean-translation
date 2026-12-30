@@ -1,0 +1,45 @@
+{
+  "provenance": {
+    "model": "gpt-6-luna",
+    "request_id": "b9575064-3fc1-4e23-b979-ed19fde1f243",
+    "response_id": "chatcmpl-F0xMppejQBzLOcqT487K2EyhJG4qh",
+    "usage": {
+      "completion_tokens": 1254,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 967,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 8742,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 7639,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 9996
+    }
+  },
+  "received_at": "2026-12-30T23:30:50+00:00",
+  "result": {
+    "findings": [
+      {
+        "location": "HTML, paragraph under “The cross of kingdom living”",
+        "severity": "minor",
+        "source_quote": "“come to a place of brokenness and humility—surrender to the Lord Jesus Christ”",
+        "suggested_fix": "Replace “שברון לב” with “שבירות רוחנית” to convey spiritual brokenness rather than heartbreak: “שהגיעו למקום של שבירות רוחנית וענווה — התמסרות לאדון ישוע המשיח.”",
+        "translation_quote": "“הגיעו למקום של שברון לב וענווה — התמסרות לאדון ישוע המשיח”"
+      },
+      {
+        "location": "HTML, paragraph beginning “It is our ‘reasonable service’”",
+        "severity": "minor",
+        "source_quote": "“It is only reasonable that we would be willing to present ourselves as a sacrificial offering to God”",
+        "suggested_fix": "To retain the sense of reasonable willingness, replace “אך טבעי שנרצה” with “מן הראוי שנהיה מוכנים”: “מן הראוי שנהיה מוכנים למסור את עצמנו לאלוהים כקורבן...”",
+        "translation_quote": "“אך טבעי שנרצה למסור את עצמנו לאלוהים כקורבן”"
+      }
+    ],
+    "findings_complete": true,
+    "passed": true,
+    "score": 97
+  }
+}

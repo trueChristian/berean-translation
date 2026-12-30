@@ -1,0 +1,32 @@
+{
+  "received_at": "2026-12-30T23:30:50+00:00",
+  "response": {
+    "content": "{\"findings\":[{\"location\":\"Figure caption, credit line for Phoebe P. Knapp\",\"severity\":\"major\",\"source_quote\":\"Lyrics: Phoebe P. Knapp, 1873\",\"suggested_fix\":\"সুর: লাইনটি “গানের কথা:” করুন, যাতে উৎসে মুদ্রিত “Lyrics:” ক্রেডিটটি অক্ষুণ্ণ থাকে।\",\"translation_quote\":\"সুর: ফিবি পি. ন্যাপ, ১৮৭৩\"}],\"findings_complete\":true,\"passed\":false,\"score\":92}",
+    "content_bytes": 504,
+    "content_evidence_truncated": false,
+    "content_sha256": "b39c0183d4344382a4acc3e9fd8750c1ddb692b4dfef42dfc9bec9167c840df4",
+    "finish_reason": "stop",
+    "model": "gpt-6-luna",
+    "outcome": "structured_response",
+    "provider_failure": null,
+    "usage": {
+      "completion_tokens": 622,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 496,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 5129,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 5126,
+        "cached_tokens": 0
+      },
+      "total_tokens": 5751
+    }
+  },
+  "review_attempts": 2,
+  "stage": "review2",
+  "translation_attempts": 2
+}

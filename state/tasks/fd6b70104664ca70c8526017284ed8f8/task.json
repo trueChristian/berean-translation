@@ -5,7 +5,6 @@
   "autonomous_recovery": false,
   "base_html_sha256": null,
   "base_metadata_sha256": null,
-  "batch": "71056c8ba1e841efb8d731520cd50393",
   "campaign": "auto-7b6003d0ed86329482c50ebb2647951fb6a770eaa0f8e522466c5afc2e0a1b2e",
   "created_at": "2026-12-04T12:24:35+00:00",
   "events": [
@@ -68,32 +67,47 @@
         },
         "total_tokens": 12722
       }
+    },
+    {
+      "model": "gpt-6-luna",
+      "stage": "review2",
+      "usage": {
+        "completion_tokens": 278,
+        "completion_tokens_details": {
+          "accepted_prediction_tokens": 0,
+          "audio_tokens": 0,
+          "reasoning_tokens": 0,
+          "rejected_prediction_tokens": 0
+        },
+        "prompt_tokens": 8455,
+        "prompt_tokens_details": {
+          "audio_tokens": 0,
+          "cache_write_tokens": 7352,
+          "cached_tokens": 1100
+        },
+        "total_tokens": 8733
+      }
     }
   ],
-  "failure_kind": "structured_response",
+  "failure": "Final review failed; a recovery continuation must pass admission",
+  "failure_kind": "quality_rejection",
   "findings": [
     {
-      "location": "Paragraphe 4, référence biblique",
+      "location": "HTML, paragraphe 4 (référence biblique)",
       "severity": "major",
       "source_quote": "“(-see Luke 1:31-35)”",
-      "suggested_fix": "« (voir Luc 1:31-35) »",
-      "translation_quote": "« (Voir Luc 1:31-35.) »"
+      "suggested_fix": "Keep the translation’s existing reference but clarify that this passage is cited as confirmation of what Mary had already been told; the reference in the source appears to be incorrect for the angel’s confirmation to Joseph.",
+      "translation_quote": "« … l’enfant doit être le Fils de Dieu. (voir Luc 1:31-35) »"
     },
     {
-      "location": "Paragraphe 18, description de la décision de 360",
+      "location": "HTML, paragraphe 14",
       "severity": "major",
-      "source_quote": "“Father and Son were both uncreated beings, being of one another but with different roles in the Trinity.”",
-      "suggested_fix": "« il fut décidé que le Père et le Fils étaient tous deux incréés, qu’ils étaient l’un et l’autre, mais qu’ils avaient des rôles différents dans la Trinité »",
-      "translation_quote": "« il fut décidé que le Père et le Fils étaient tous deux incréés, qu’ils étaient l’un de même nature que l’autre, mais qu’ils avaient des rôles différents dans la Trinité »"
-    },
-    {
-      "location": "Paragraphe 19, référence à Cana",
-      "severity": "minor",
-      "source_quote": "“coming in faith to Jesus at the wedding”",
-      "suggested_fix": "« venant trouver Jésus avec foi au mariage »",
-      "translation_quote": "« elle vient trouver Jésus avec foi au mariage »"
+      "source_quote": "“This belief, however, is not as widely accepted and the first point, as even Augustine repeatedly asserts that she was born in original sin.”",
+      "suggested_fix": "Correct the comparison so it says that this belief is not as widely accepted as the first point: « Cette croyance n’est toutefois pas aussi largement acceptée que la première, puisque Augustin affirme à plusieurs reprises qu’elle est née dans le péché originel. »",
+      "translation_quote": "« Cette croyance n’est toutefois pas aussi largement acceptée que la première, puisque Augustin affirme à plusieurs reprises qu’elle est née dans le péché originel. »"
     }
   ],
+  "finished_at": "2026-12-30T23:30:51+00:00",
   "id": "fd6b70104664ca70c8526017284ed8f8",
   "issue_id": "5b37aca8-4c81-5079-80f9-33af1c139beb",
   "language": "fra",
@@ -202,7 +216,7 @@
     "total_reserved_usd": 0.090285,
     "version": 1
   },
-  "status": "in_batch",
+  "status": "not_ready",
   "translation_attempts": 2,
   "translation_key": "400edf3bc194ea2d6a29cc6c0415fa531d5ac250c4728bac3ae653fb5ee65618",
   "translation_model_actual": "gpt-6-luna"

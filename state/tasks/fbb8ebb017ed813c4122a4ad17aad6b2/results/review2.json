@@ -1,0 +1,38 @@
+{
+  "provenance": {
+    "model": "gpt-6-luna",
+    "request_id": "fb57161b-e599-43b0-8766-fad7c48f92f7",
+    "response_id": "chatcmpl-F0xMpbQIa4xQrXZaNKFeHAZ0pbr7T",
+    "usage": {
+      "completion_tokens": 622,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 496,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 5129,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 5126,
+        "cached_tokens": 0
+      },
+      "total_tokens": 5751
+    }
+  },
+  "received_at": "2026-12-30T23:30:50+00:00",
+  "result": {
+    "findings": [
+      {
+        "location": "Figure caption, credit line for Phoebe P. Knapp",
+        "severity": "major",
+        "source_quote": "Lyrics: Phoebe P. Knapp, 1873",
+        "suggested_fix": "সুর: লাইনটি “গানের কথা:” করুন, যাতে উৎসে মুদ্রিত “Lyrics:” ক্রেডিটটি অক্ষুণ্ণ থাকে।",
+        "translation_quote": "সুর: ফিবি পি. ন্যাপ, ১৮৭৩"
+      }
+    ],
+    "findings_complete": true,
+    "passed": false,
+    "score": 92
+  }
+}

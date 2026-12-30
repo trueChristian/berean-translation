@@ -1,0 +1,28 @@
+{
+  "findings": [
+    {
+      "location": "Proverbs 31:10 quotation",
+      "severity": "major",
+      "source_quote": "“for her price is far above rubies.”",
+      "suggested_fix": "Replace “פנינים” with “אודמים” in the quotation so it preserves the source’s “rubies.”",
+      "translation_quote": "“וְרָחוֹק מִפְּנִינִים מִכְרָהּ.”"
+    },
+    {
+      "location": "Proverbs 31:22 quotation",
+      "severity": "major",
+      "source_quote": "“her clothing is silk and purple.”",
+      "suggested_fix": "Replace “שֵׁשׁ” with “מֶשִׁי” to render “silk” as printed in the source.",
+      "translation_quote": "“שֵׁשׁ וְאַרְגָּמָן לְבוּשָׁהּ.”"
+    },
+    {
+      "location": "Verse 29, Scripture reference",
+      "severity": "major",
+      "source_quote": "“2 Peter 1:57”",
+      "suggested_fix": "Preserve the source’s printed reference numbers; change “פטרוס השנייה א׳:5-7” to “פטרוס השנייה א׳:57”.",
+      "translation_quote": "“פטרוס השנייה א׳:5-7”"
+    }
+  ],
+  "outcome": "not_ready",
+  "reason": "Final review failed; a recovery continuation must pass admission",
+  "stage": "terminal"
+}

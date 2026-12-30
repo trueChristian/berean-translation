@@ -1,0 +1,32 @@
+{
+  "received_at": "2026-12-30T23:30:48+00:00",
+  "response": {
+    "content": "{\"findings\":[{\"location\":\"الفقرة الأولى، اقتباس عبرانيين 10:22\",\"severity\":\"minor\",\"source_quote\":\"having our hearts sprinkled from an evil conscience\",\"suggested_fix\":\"استبدل «وقد رُشَّت قلوبنا من ضمير شرير» بـ«وقد طُهِّرت قلوبنا برشّها من ضمير شرير» لتوضيح معنى التطهير مع الحفاظ على صورة الرش.\",\"translation_quote\":\"وقد رُشَّت قلوبنا من ضمير شرير\"},{\"location\":\"التسمية التوضيحية للصورة\",\"severity\":\"minor\",\"source_quote\":\"Words: Fanny J. Crosby, 1873 / Lyrics: Phoebe P. Knapp, 1873\",\"suggested_fix\":\"ميّز بين التسميتين، مثل «النص:» مقابل «كلمات الترنيمة:»، بدل تكرار «الكلمات:» لكليهما.\",\"translation_quote\":\"الكلمات: فاني ج. كروسبي، 1873 / الكلمات: فيبي ب. ناب، 1873\"}],\"findings_complete\":true,\"passed\":true,\"score\":98}",
+    "content_bytes": 1011,
+    "content_evidence_truncated": false,
+    "content_sha256": "06d9a955ee6869b8dc899643246b822e5b2cd1fbdd12979c9160addef4088efe",
+    "finish_reason": "stop",
+    "model": "gpt-6-luna",
+    "outcome": "structured_response",
+    "provider_failure": null,
+    "usage": {
+      "completion_tokens": 1113,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 851,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 4800,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 3697,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 5913
+    }
+  },
+  "review_attempts": 2,
+  "stage": "review2",
+  "translation_attempts": 2
+}

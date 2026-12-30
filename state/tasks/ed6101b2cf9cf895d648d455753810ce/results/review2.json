@@ -1,0 +1,52 @@
+{
+  "provenance": {
+    "model": "gpt-6-luna",
+    "request_id": "684ad92d-2306-4d73-80c2-34ade7045585",
+    "response_id": "chatcmpl-F0xMpuBUnkX58nk0NhDr2kAMpDyII",
+    "usage": {
+      "completion_tokens": 1334,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 1013,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 7981,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 6878,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 9315
+    }
+  },
+  "received_at": "2026-12-30T23:30:47+00:00",
+  "result": {
+    "findings": [
+      {
+        "location": "HTML, poem stanza 2, line 4",
+        "severity": "major",
+        "source_quote": "And drank the Spirit of their Head.",
+        "suggested_fix": "וְשָׁתוּ מֵרוּחוֹ שֶׁל מַנְהִיגָם.",
+        "translation_quote": "וְשָׁתוּ מֵרוּחוֹ שֶׁל רֹאשָׁם."
+      },
+      {
+        "location": "HTML, poem stanza 13, line 2",
+        "severity": "major",
+        "source_quote": "And cries in all thy banished ones:",
+        "suggested_fix": "וְקוֹרֵא בְּכָל גָּלוּיֶיךָ:",
+        "translation_quote": "וּבְכָל גָּלוּיֶיךָ הוּא זוֹעֵק:"
+      },
+      {
+        "location": "HTML, Part 2, poem stanza 2, line 2",
+        "severity": "minor",
+        "source_quote": "And wait thy sanctifying word,",
+        "suggested_fix": "וּמְצַפִּים לִדְבַרְךָ הַמְקַדֵּשׁ,",
+        "translation_quote": "וּמְצַפִּים לִדְבַר קָדְשְׁךָ,"
+      }
+    ],
+    "findings_complete": true,
+    "passed": false,
+    "score": 91
+  }
+}

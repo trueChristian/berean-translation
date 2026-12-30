@@ -1,0 +1,32 @@
+{
+  "received_at": "2026-12-30T23:30:46+00:00",
+  "response": {
+    "content": "{\"findings\":[{\"location\":\"HTML, paragraph beginning “Dio ci aveva affidato un messaggio”\",\"severity\":\"major\",\"source_quote\":\"“Miracles abound and demons roam free. Nothing is unordinary.”\",\"suggested_fix\":\"Replace “Nulla è fuori dall’ordinario” with “Nulla è ordinario” to preserve the meaning that nothing is ordinary in this culture.\",\"translation_quote\":\"“I miracoli abbondano e i demoni vagano liberamente. Nulla è fuori dall’ordinario.”\"}],\"findings_complete\":true,\"passed\":false,\"score\":94}",
+    "content_bytes": 523,
+    "content_evidence_truncated": false,
+    "content_sha256": "91ea1ccc3df69885768c39b67f24df747cca3509ed000d17b3dc8b433891a237",
+    "finish_reason": "stop",
+    "model": "gpt-6-luna",
+    "outcome": "structured_response",
+    "provider_failure": null,
+    "usage": {
+      "completion_tokens": 970,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 828,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 7077,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 5974,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 8047
+    }
+  },
+  "review_attempts": 2,
+  "stage": "review2",
+  "translation_attempts": 2
+}

@@ -1,0 +1,32 @@
+{
+  "received_at": "2026-12-30T23:30:47+00:00",
+  "response": {
+    "content": "{\"findings\":[{\"location\":\"본문, 갈림길과 인도하심에 관한 문단\",\"severity\":\"major\",\"source_quote\":\"Eventually, God in His mercy, would confirm the direction He had chosen.\",\"suggested_fix\":\"결국 하나님께서는 자비로 하나님께서 정하신 방향을 확인해 주셨습니다.\",\"translation_quote\":\"결국 하나님께서는 자비로 우리가 선택한 방향을 확인해 주셨습니다.\"}],\"findings_complete\":true,\"passed\":false,\"score\":94}",
+    "content_bytes": 472,
+    "content_evidence_truncated": false,
+    "content_sha256": "7c17c26e62be568f7be7493d690bb726bb32e07071c554f56e6f258b708ddcba",
+    "finish_reason": "stop",
+    "model": "gpt-6-luna",
+    "outcome": "structured_response",
+    "provider_failure": null,
+    "usage": {
+      "completion_tokens": 718,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 593,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 7347,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 6244,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 8065
+    }
+  },
+  "review_attempts": 2,
+  "stage": "review2",
+  "translation_attempts": 2
+}

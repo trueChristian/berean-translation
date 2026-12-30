@@ -1,0 +1,14 @@
+{
+  "findings": [
+    {
+      "location": "Paragraphe commençant par « En outre, mon activité professionnelle était florissante »",
+      "severity": "minor",
+      "source_quote": "“advised me to look into joining a Country Club”",
+      "suggested_fix": "Remplacer « adhérer à un club de golf » par « adhérer à un country club » ou « rejoindre un club privé » pour ne pas préciser qu’il s’agit d’un club de golf.",
+      "translation_quote": "« m’avait conseillé de songer à adhérer à un club de golf »"
+    }
+  ],
+  "outcome": "complete",
+  "reason": null,
+  "stage": "terminal"
+}

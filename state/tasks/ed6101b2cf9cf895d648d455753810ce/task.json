@@ -5,7 +5,6 @@
   "autonomous_recovery": false,
   "base_html_sha256": null,
   "base_metadata_sha256": null,
-  "batch": "71056c8ba1e841efb8d731520cd50393",
   "campaign": "auto-7b6003d0ed86329482c50ebb2647951fb6a770eaa0f8e522466c5afc2e0a1b2e",
   "created_at": "2026-12-04T12:24:36+00:00",
   "events": [
@@ -68,32 +67,54 @@
         },
         "total_tokens": 13524
       }
+    },
+    {
+      "model": "gpt-6-luna",
+      "stage": "review2",
+      "usage": {
+        "completion_tokens": 1334,
+        "completion_tokens_details": {
+          "accepted_prediction_tokens": 0,
+          "audio_tokens": 0,
+          "reasoning_tokens": 1013,
+          "rejected_prediction_tokens": 0
+        },
+        "prompt_tokens": 7981,
+        "prompt_tokens_details": {
+          "audio_tokens": 0,
+          "cache_write_tokens": 6878,
+          "cached_tokens": 1100
+        },
+        "total_tokens": 9315
+      }
     }
   ],
-  "failure_kind": "structured_response",
+  "failure": "Final review failed; a recovery continuation must pass admission",
+  "failure_kind": "quality_rejection",
   "findings": [
     {
-      "location": "HTML, Part 1, stanza beginning “For this the pleading Spirit groans”",
+      "location": "HTML, poem stanza 2, line 4",
       "severity": "major",
-      "source_quote": "“For this the pleading Spirit groans”",
-      "suggested_fix": "Replace “רוּחַ הַתַּחֲנוּנִים” with wording that conveys the Spirit interceding or pleading, such as “רוּחַ הַמַּפְגִּיעַ” or “רוּחַ הַתְּפִלָּה הַמַּפְגִּיעָה”.",
-      "translation_quote": "“עַל כָּךְ נֶאֱנָח רוּחַ הַתַּחֲנוּנִים”"
+      "source_quote": "And drank the Spirit of their Head.",
+      "suggested_fix": "וְשָׁתוּ מֵרוּחוֹ שֶׁל מַנְהִיגָם.",
+      "translation_quote": "וְשָׁתוּ מֵרוּחוֹ שֶׁל רֹאשָׁם."
     },
     {
-      "location": "HTML, Part 2, stanza beginning “Thither collect thy little flock”",
+      "location": "HTML, poem stanza 13, line 2",
       "severity": "major",
-      "source_quote": "“The holy seed, the royal race”",
-      "suggested_fix": "Replace “הַשְּׁכוּלָה הַמְּלָכִית” with a phrase meaning “the royal race,” such as “הַשְּׁוֹשֶׁלֶת הַמְּלָכִית”.",
-      "translation_quote": "“הַזֶּרַע הַקָּדוֹשׁ, הַשְּׁכוּלָה הַמְּלָכִית”"
+      "source_quote": "And cries in all thy banished ones:",
+      "suggested_fix": "וְקוֹרֵא בְּכָל גָּלוּיֶיךָ:",
+      "translation_quote": "וּבְכָל גָּלוּיֶיךָ הוּא זוֹעֵק:"
     },
     {
-      "location": "HTML, Part 1, final line of stanza beginning “Join every soul that looks to thee”",
-      "severity": "major",
-      "source_quote": "“And all in all forever live!”",
-      "suggested_fix": "Replace “וְחַי לָנֶצַח בַּכֹּל וּבַכֹּל” with wording that expresses the requested life of all in God as “all in all,” for example “וְנִחְיֶה לָנֶצַח, וְאַתָּה תִּהְיֶה הַכֹּל בַּכֹּל”.",
-      "translation_quote": "“וְחַי לָנֶצַח בַּכֹּל וּבַכֹּל!”"
+      "location": "HTML, Part 2, poem stanza 2, line 2",
+      "severity": "minor",
+      "source_quote": "And wait thy sanctifying word,",
+      "suggested_fix": "וּמְצַפִּים לִדְבַרְךָ הַמְקַדֵּשׁ,",
+      "translation_quote": "וּמְצַפִּים לִדְבַר קָדְשְׁךָ,"
     }
   ],
+  "finished_at": "2026-12-30T23:30:47+00:00",
   "id": "ed6101b2cf9cf895d648d455753810ce",
   "issue_id": "5f14401b-358f-4995-8dfe-a5c590c7cf33",
   "language": "heb",
@@ -182,7 +203,7 @@
     }
   },
   "protected": false,
-  "quality_score": 89,
+  "quality_score": 91,
   "rejection_reason": "Audit the full candidate against the authoritative English and substantiate each finding",
   "review_attempts": 2,
   "review_model": "gpt-6-luna",
@@ -202,7 +223,7 @@
     "total_reserved_usd": 0.0875,
     "version": 1
   },
-  "status": "in_batch",
+  "status": "not_ready",
   "translation_attempts": 2,
   "translation_key": "3000230837303a0be2d709f5a6bcf7763021e48e9bd48f6efcbc7776bf9165ee",
   "translation_model_actual": "gpt-6-luna"

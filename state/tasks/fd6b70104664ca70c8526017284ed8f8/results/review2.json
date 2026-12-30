@@ -1,0 +1,45 @@
+{
+  "provenance": {
+    "model": "gpt-6-luna",
+    "request_id": "d2e099e3-bddd-468d-a478-d340ade5856c",
+    "response_id": "chatcmpl-F0xMpXb5qYdbMcfJ0t2Bvd93TRhB1",
+    "usage": {
+      "completion_tokens": 278,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 0,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 8455,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 7352,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 8733
+    }
+  },
+  "received_at": "2026-12-30T23:30:51+00:00",
+  "result": {
+    "findings": [
+      {
+        "location": "HTML, paragraphe 4 (référence biblique)",
+        "severity": "major",
+        "source_quote": "“(-see Luke 1:31-35)”",
+        "suggested_fix": "Keep the translation’s existing reference but clarify that this passage is cited as confirmation of what Mary had already been told; the reference in the source appears to be incorrect for the angel’s confirmation to Joseph.",
+        "translation_quote": "« … l’enfant doit être le Fils de Dieu. (voir Luc 1:31-35) »"
+      },
+      {
+        "location": "HTML, paragraphe 14",
+        "severity": "major",
+        "source_quote": "“This belief, however, is not as widely accepted and the first point, as even Augustine repeatedly asserts that she was born in original sin.”",
+        "suggested_fix": "Correct the comparison so it says that this belief is not as widely accepted as the first point: « Cette croyance n’est toutefois pas aussi largement acceptée que la première, puisque Augustin affirme à plusieurs reprises qu’elle est née dans le péché originel. »",
+        "translation_quote": "« Cette croyance n’est toutefois pas aussi largement acceptée que la première, puisque Augustin affirme à plusieurs reprises qu’elle est née dans le péché originel. »"
+      }
+    ],
+    "findings_complete": true,
+    "passed": false,
+    "score": 91
+  }
+}

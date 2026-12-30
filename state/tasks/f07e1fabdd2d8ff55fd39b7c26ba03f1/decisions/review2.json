@@ -1,0 +1,21 @@
+{
+  "findings": [
+    {
+      "location": "Title and opening paragraph; also paragraph beginning “The issue may be…”",
+      "severity": "major",
+      "source_quote": "Title: “Reacting or Responding.” Opening: “respond in obedience to the voice of God rather than to react in the flesh.” Paragraph 7: “We may react to the faults of our parents, church leaders or other brothers and sisters.”",
+      "suggested_fix": "Preserve the article’s distinction between a deliberate response and an impulsive reaction. For the title, use “Kutenda kwa msukumo au Kuitikia.” In the opening, change the contrast to “kuitikia kwa utii sauti ya Mungu badala ya kutenda kwa msukumo wa mwili.” In paragraph 7, render “react to the faults” as “kutenda kwa msukumo kutokana na makosa.”",
+      "translation_quote": "Title: “Kuitikia au Kujibu.” Opening: “kuitikia kwa utii sauti ya Mungu badala ya kuitikia kwa jinsi ya mwili.” Paragraph 7: “Tunaweza kuitikia makosa ya wazazi wetu, viongozi wa kanisa au ndugu na dada wengine.”"
+    },
+    {
+      "location": "Paragraph 9",
+      "severity": "minor",
+      "source_quote": "“When we have an attitude of humble submission to God’s plan”",
+      "suggested_fix": "Remove the redundant wording, for example: “Tunapojinyenyekeza chini ya mpango wa Mungu.”",
+      "translation_quote": "“Tunapokuwa na mtazamo wa kujinyenyekeza kwa unyenyekevu chini ya mpango wa Mungu”"
+    }
+  ],
+  "outcome": "quality_rejection",
+  "reason": null,
+  "stage": "review2"
+}

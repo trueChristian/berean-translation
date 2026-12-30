@@ -1,0 +1,21 @@
+{
+  "findings": [
+    {
+      "location": "HTML, paragraphe 4 (référence biblique)",
+      "severity": "major",
+      "source_quote": "“(-see Luke 1:31-35)”",
+      "suggested_fix": "Keep the translation’s existing reference but clarify that this passage is cited as confirmation of what Mary had already been told; the reference in the source appears to be incorrect for the angel’s confirmation to Joseph.",
+      "translation_quote": "« … l’enfant doit être le Fils de Dieu. (voir Luc 1:31-35) »"
+    },
+    {
+      "location": "HTML, paragraphe 14",
+      "severity": "major",
+      "source_quote": "“This belief, however, is not as widely accepted and the first point, as even Augustine repeatedly asserts that she was born in original sin.”",
+      "suggested_fix": "Correct the comparison so it says that this belief is not as widely accepted as the first point: « Cette croyance n’est toutefois pas aussi largement acceptée que la première, puisque Augustin affirme à plusieurs reprises qu’elle est née dans le péché originel. »",
+      "translation_quote": "« Cette croyance n’est toutefois pas aussi largement acceptée que la première, puisque Augustin affirme à plusieurs reprises qu’elle est née dans le péché originel. »"
+    }
+  ],
+  "outcome": "quality_rejection",
+  "reason": null,
+  "stage": "review2"
+}

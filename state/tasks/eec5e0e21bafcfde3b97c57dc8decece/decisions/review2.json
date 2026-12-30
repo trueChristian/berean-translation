@@ -1,0 +1,14 @@
+{
+  "findings": [
+    {
+      "location": "Section « Vérifier les NPK et les oligoéléments dans l’Église », paragraph beginning « Nous devons également faire preuve… »",
+      "severity": "minor",
+      "source_quote": "“the man of God who spends too much time in other books will also be deficient”",
+      "suggested_fix": "Replace « l’homme de Dieu qui passe trop de temps à lire d’autres livres en souffrira également » with « l’homme de Dieu qui passe trop de temps à lire d’autres livres souffrira également de carences » to preserve the source’s explicit point about deficiencies.",
+      "translation_quote": "« l’homme de Dieu qui passe trop de temps à lire d’autres livres en souffrira également »"
+    }
+  ],
+  "outcome": "quality_pass",
+  "reason": null,
+  "stage": "review2"
+}

@@ -1,0 +1,38 @@
+{
+  "provenance": {
+    "model": "gpt-6-luna",
+    "request_id": "26820c39-28fe-4fec-b2b5-779194f338ab",
+    "response_id": "chatcmpl-F0xMpZdWNSjlXAWUjvGF2BYmB8CNc",
+    "usage": {
+      "completion_tokens": 970,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 828,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 7077,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 5974,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 8047
+    }
+  },
+  "received_at": "2026-12-30T23:30:46+00:00",
+  "result": {
+    "findings": [
+      {
+        "location": "HTML, paragraph beginning “Dio ci aveva affidato un messaggio”",
+        "severity": "major",
+        "source_quote": "“Miracles abound and demons roam free. Nothing is unordinary.”",
+        "suggested_fix": "Replace “Nulla è fuori dall’ordinario” with “Nulla è ordinario” to preserve the meaning that nothing is ordinary in this culture.",
+        "translation_quote": "“I miracoli abbondano e i demoni vagano liberamente. Nulla è fuori dall’ordinario.”"
+      }
+    ],
+    "findings_complete": true,
+    "passed": false,
+    "score": 94
+  }
+}

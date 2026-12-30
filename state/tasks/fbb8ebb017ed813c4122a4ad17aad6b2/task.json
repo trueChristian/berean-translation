@@ -5,7 +5,6 @@
   "autonomous_recovery": false,
   "base_html_sha256": null,
   "base_metadata_sha256": null,
-  "batch": "71056c8ba1e841efb8d731520cd50393",
   "campaign": "auto-7b6003d0ed86329482c50ebb2647951fb6a770eaa0f8e522466c5afc2e0a1b2e",
   "created_at": "2026-12-04T12:24:36+00:00",
   "events": [
@@ -68,25 +67,40 @@
         },
         "total_tokens": 7354
       }
-    }
-  ],
-  "failure_kind": "structured_response",
-  "findings": [
-    {
-      "location": "Poem, line beginning “So weep or sigh”",
-      "severity": "major",
-      "source_quote": "“So weep or sigh because I'm blind, / I cannot, nor I won't.”",
-      "suggested_fix": "Translate the first line without adding a prohibition, for example: “তাই আমি অন্ধ বলে কাঁদো বা দীর্ঘশ্বাস ফেলো; / আমি পারি না, আর করবও না।”",
-      "translation_quote": "“তাই আমি অন্ধ বলে কেঁদো না বা দীর্ঘশ্বাস ফেলো না, / আমি তা পারি না, আর করবও না।”"
     },
     {
-      "location": "Opening Hebrews 10:22 quotation",
-      "severity": "minor",
-      "source_quote": "“having our hearts sprinkled from an evil conscience”",
-      "suggested_fix": "Clarify that the sprinkling cleanses the heart from an evil conscience, for example: “আমাদের হৃদয় মন্দ বিবেক থেকে শুচি করা হয়েছে।”",
-      "translation_quote": "“আমাদের হৃদয় মন্দ বিবেক থেকে ছিটানো হয়েছে”"
+      "model": "gpt-6-luna",
+      "stage": "review2",
+      "usage": {
+        "completion_tokens": 622,
+        "completion_tokens_details": {
+          "accepted_prediction_tokens": 0,
+          "audio_tokens": 0,
+          "reasoning_tokens": 496,
+          "rejected_prediction_tokens": 0
+        },
+        "prompt_tokens": 5129,
+        "prompt_tokens_details": {
+          "audio_tokens": 0,
+          "cache_write_tokens": 5126,
+          "cached_tokens": 0
+        },
+        "total_tokens": 5751
+      }
     }
   ],
+  "failure": "Final review failed; a recovery continuation must pass admission",
+  "failure_kind": "quality_rejection",
+  "findings": [
+    {
+      "location": "Figure caption, credit line for Phoebe P. Knapp",
+      "severity": "major",
+      "source_quote": "Lyrics: Phoebe P. Knapp, 1873",
+      "suggested_fix": "সুর: লাইনটি “গানের কথা:” করুন, যাতে উৎসে মুদ্রিত “Lyrics:” ক্রেডিটটি অক্ষুণ্ণ থাকে।",
+      "translation_quote": "সুর: ফিবি পি. ন্যাপ, ১৮৭৩"
+    }
+  ],
+  "finished_at": "2026-12-30T23:30:50+00:00",
   "id": "fbb8ebb017ed813c4122a4ad17aad6b2",
   "issue_id": "5b37aca8-4c81-5079-80f9-33af1c139beb",
   "language": "ben",
@@ -195,7 +209,7 @@
     "total_reserved_usd": 0.08769,
     "version": 1
   },
-  "status": "in_batch",
+  "status": "not_ready",
   "translation_attempts": 2,
   "translation_key": "0ea1ebb825817c9400b89219418ac3b672692f3265fe797ef71d5ffd972d635c",
   "translation_model_actual": "gpt-6-luna"

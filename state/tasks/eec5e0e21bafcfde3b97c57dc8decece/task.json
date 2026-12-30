@@ -5,7 +5,6 @@
   "autonomous_recovery": false,
   "base_html_sha256": null,
   "base_metadata_sha256": null,
-  "batch": "71056c8ba1e841efb8d731520cd50393",
   "campaign": "auto-7b6003d0ed86329482c50ebb2647951fb6a770eaa0f8e522466c5afc2e0a1b2e",
   "created_at": "2026-12-04T12:24:36+00:00",
   "events": [
@@ -68,25 +67,39 @@
         },
         "total_tokens": 16132
       }
+    },
+    {
+      "model": "gpt-6-luna",
+      "stage": "review2",
+      "usage": {
+        "completion_tokens": 883,
+        "completion_tokens_details": {
+          "accepted_prediction_tokens": 0,
+          "audio_tokens": 0,
+          "reasoning_tokens": 702,
+          "rejected_prediction_tokens": 0
+        },
+        "prompt_tokens": 10896,
+        "prompt_tokens_details": {
+          "audio_tokens": 0,
+          "cache_write_tokens": 9793,
+          "cached_tokens": 1100
+        },
+        "total_tokens": 11779
+      }
     }
   ],
   "failure_kind": "structured_response",
   "findings": [
     {
-      "location": "Article, section « Creuser en profondeur », définition de « disciple »",
-      "severity": "major",
-      "source_quote": "The word disciple literally means a “disciplined follower.”",
-      "suggested_fix": "Replace « un disciple qui se discipline » with « un disciple discipliné » or « un adepte discipliné » to preserve the sense of a disciplined follower.",
-      "translation_quote": "Le mot disciple signifie littéralement « un disciple qui se discipline »."
-    },
-    {
-      "location": "Article, section « Taille du jardin : l’Église grandira », paragraphe sur les pères",
-      "severity": "major",
-      "source_quote": "If a man cannot disciple his own children, God’s Word makes it clear that he is not worthy to disciple His children.",
-      "suggested_fix": "Replace the final clause with « la Parole de Dieu dit clairement qu’il n’est pas digne de faire des disciples parmi les enfants de Dieu » so the reference is to God’s children, not his own.",
-      "translation_quote": "Si un homme ne peut pas faire de ses propres enfants des disciples, la Parole de Dieu dit clairement qu’il n’est pas digne de faire de ses enfants des disciples."
+      "location": "Section « Vérifier les NPK et les oligoéléments dans l’Église », paragraph beginning « Nous devons également faire preuve… »",
+      "severity": "minor",
+      "source_quote": "“the man of God who spends too much time in other books will also be deficient”",
+      "suggested_fix": "Replace « l’homme de Dieu qui passe trop de temps à lire d’autres livres en souffrira également » with « l’homme de Dieu qui passe trop de temps à lire d’autres livres souffrira également de carences » to preserve the source’s explicit point about deficiencies.",
+      "translation_quote": "« l’homme de Dieu qui passe trop de temps à lire d’autres livres en souffrira également »"
     }
   ],
+  "finished_at": "2026-12-30T23:30:48+00:00",
   "id": "eec5e0e21bafcfde3b97c57dc8decece",
   "issue_id": "5f14401b-358f-4995-8dfe-a5c590c7cf33",
   "language": "fra",
@@ -175,7 +188,7 @@
     }
   },
   "protected": false,
-  "quality_score": 91,
+  "quality_score": 99,
   "rejection_reason": "Audit the full candidate against the authoritative English and substantiate each finding",
   "review_attempts": 2,
   "review_model": "gpt-6-luna",
@@ -195,7 +208,7 @@
     "total_reserved_usd": 0.091454,
     "version": 1
   },
-  "status": "in_batch",
+  "status": "complete",
   "translation_attempts": 2,
   "translation_key": "e1342296e877cd583da92cba2cd1a933be7785b834aeb91b5bc8e846a104f830",
   "translation_model_actual": "gpt-6-luna"

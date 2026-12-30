@@ -5,7 +5,6 @@
   "autonomous_recovery": false,
   "base_html_sha256": null,
   "base_metadata_sha256": null,
-  "batch": "71056c8ba1e841efb8d731520cd50393",
   "campaign": "auto-7b6003d0ed86329482c50ebb2647951fb6a770eaa0f8e522466c5afc2e0a1b2e",
   "created_at": "2026-12-04T12:24:36+00:00",
   "events": [
@@ -68,18 +67,39 @@
         },
         "total_tokens": 9890
       }
+    },
+    {
+      "model": "gpt-6-luna",
+      "stage": "review2",
+      "usage": {
+        "completion_tokens": 926,
+        "completion_tokens_details": {
+          "accepted_prediction_tokens": 0,
+          "audio_tokens": 0,
+          "reasoning_tokens": 762,
+          "rejected_prediction_tokens": 0
+        },
+        "prompt_tokens": 6760,
+        "prompt_tokens_details": {
+          "audio_tokens": 0,
+          "cache_write_tokens": 5657,
+          "cached_tokens": 1100
+        },
+        "total_tokens": 7686
+      }
     }
   ],
   "failure_kind": "structured_response",
   "findings": [
     {
-      "location": "Romans 5:16 quotation",
-      "severity": "major",
-      "source_quote": "“the free gift is of many offences unto justification.”",
-      "suggested_fix": "Replace “বহু অপরাধের পর দানটি এসে ধার্মিক গণ্য হওয়ার সুযোগ দিয়েছে” with “বহু অপরাধ সত্ত্বেও দানটি ধার্মিক গণ্য হওয়ার দিকে নিয়ে যায়” to convey that the gift addresses many offenses and results in justification, rather than merely offering an opportunity after them.",
+      "location": "Romans 5:12–21 quotation, verse 16",
+      "severity": "minor",
+      "source_quote": "“the free gift is of many offences unto justification”",
+      "suggested_fix": "Replace “দানটি এসে ধার্মিক গণ্য হওয়ার সুযোগ দিয়েছে” with “দানটি বহু অপরাধ সত্ত্বেও ধার্মিক গণ্য হওয়ার ফলস্বরূপ এসেছে” or another rendering that expresses the gift leading to justification, not merely providing an opportunity for it.",
       "translation_quote": "“কিন্তু বহু অপরাধের পর দানটি এসে ধার্মিক গণ্য হওয়ার সুযোগ দিয়েছে।”"
     }
   ],
+  "finished_at": "2026-12-30T23:30:47+00:00",
   "id": "eaa9f95d2dc3cd40905a61fc6cdbf720",
   "issue_id": "5ba8507d-53a4-5863-9900-c3f62898ad44",
   "language": "ben",
@@ -168,7 +188,7 @@
     }
   },
   "protected": false,
-  "quality_score": 92,
+  "quality_score": 98,
   "rejection_reason": "Audit the full candidate against the authoritative English and substantiate each finding",
   "review_attempts": 2,
   "review_model": "gpt-6-luna",
@@ -188,7 +208,7 @@
     "total_reserved_usd": 0.088516,
     "version": 1
   },
-  "status": "in_batch",
+  "status": "complete",
   "translation_attempts": 2,
   "translation_key": "c7b545fcc54609c400a937134e5ebd205abf6280713ab5c95eee2b13f6ba07d4",
   "translation_model_actual": "gpt-6-luna"

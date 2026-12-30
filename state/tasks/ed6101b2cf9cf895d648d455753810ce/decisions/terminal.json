@@ -1,0 +1,28 @@
+{
+  "findings": [
+    {
+      "location": "HTML, poem stanza 2, line 4",
+      "severity": "major",
+      "source_quote": "And drank the Spirit of their Head.",
+      "suggested_fix": "וְשָׁתוּ מֵרוּחוֹ שֶׁל מַנְהִיגָם.",
+      "translation_quote": "וְשָׁתוּ מֵרוּחוֹ שֶׁל רֹאשָׁם."
+    },
+    {
+      "location": "HTML, poem stanza 13, line 2",
+      "severity": "major",
+      "source_quote": "And cries in all thy banished ones:",
+      "suggested_fix": "וְקוֹרֵא בְּכָל גָּלוּיֶיךָ:",
+      "translation_quote": "וּבְכָל גָּלוּיֶיךָ הוּא זוֹעֵק:"
+    },
+    {
+      "location": "HTML, Part 2, poem stanza 2, line 2",
+      "severity": "minor",
+      "source_quote": "And wait thy sanctifying word,",
+      "suggested_fix": "וּמְצַפִּים לִדְבַרְךָ הַמְקַדֵּשׁ,",
+      "translation_quote": "וּמְצַפִּים לִדְבַר קָדְשְׁךָ,"
+    }
+  ],
+  "outcome": "not_ready",
+  "reason": "Final review failed; a recovery continuation must pass admission",
+  "stage": "terminal"
+}

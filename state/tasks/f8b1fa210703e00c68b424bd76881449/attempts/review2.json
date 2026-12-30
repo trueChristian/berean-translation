@@ -1,0 +1,32 @@
+{
+  "received_at": "2026-12-30T23:30:49+00:00",
+  "response": {
+    "content": "{\"findings\":[{\"location\":\"Commentary on Proverbs 31:27, definition of “Looketh”\",\"severity\":\"minor\",\"source_quote\":\"“to peer into the distance”\",\"suggested_fix\":\"Replace «να κοιτάζεις προς την απόσταση» with «να κοιτάζεις μακριά» for idiomatic contemporary Greek.\",\"translation_quote\":\"«να κοιτάζεις προς την απόσταση»\"}],\"findings_complete\":true,\"passed\":true,\"score\":99}",
+    "content_bytes": 455,
+    "content_evidence_truncated": false,
+    "content_sha256": "05d12f7766baf56d56780a0a5bcf6a5a88c03bfbd5c63a1753153a903caacdd8",
+    "finish_reason": "stop",
+    "model": "gpt-6-luna",
+    "outcome": "structured_response",
+    "provider_failure": null,
+    "usage": {
+      "completion_tokens": 1006,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 886,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 16928,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 15825,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 17934
+    }
+  },
+  "review_attempts": 2,
+  "stage": "review2",
+  "translation_attempts": 2
+}
