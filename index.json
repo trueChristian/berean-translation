@@ -110721,6 +110721,34 @@
     {
       "ai_notice_required": true,
       "direction": "ltr",
+      "html": "content/ell/articles/e5b8d801-2044-43e8-a608-a7896996f346.html",
+      "html_sha256": "06e9d9273d21ab29601c581738af024fcf6d49e5c0787f3930edf8c6665deb06",
+      "human_reviewed": false,
+      "id": "e5b8d801-2044-43e8-a608-a7896996f346",
+      "images": [
+        {
+          "alt": "Ξύλινος σταυρός τυλιγμένος με κληματίδα στο ηλιοβασίλεμα",
+          "public_path": "/images/articles/e5b8d801-2044-43e8-a608-a7896996f346-1.jpg"
+        }
+      ],
+      "issue_id": "5b37aca8-4c81-5079-80f9-33af1c139beb",
+      "language": "ell",
+      "language_tag": "el",
+      "metadata": "content/ell/articles/e5b8d801-2044-43e8-a608-a7896996f346.json",
+      "metadata_sha256": "cae89cfe1821e1a495a9e8375c882360bfe6bf1b63c4e4bba167be407cdc73a0",
+      "provider": "OpenAI",
+      "review_model": "gpt-6.1-sol",
+      "section": "ΧΡΙΣΤΙΑΝΙΚΗ ΜΑΘΗΤΕΙΑ",
+      "source_revision": "ccefc5a5c3d79409cc78319f94b5490718d30670",
+      "source_translation_key": "09714a11b8d33718dece740460d09df0febd8acf1559094536a3550d1621c286",
+      "status": "ready",
+      "subtitle": "Η σειρά για τη μαθητεία",
+      "title": "Σηκώνοντας τον σταυρό",
+      "translation_model": "gpt-6.1-sol"
+    },
+    {
+      "ai_notice_required": true,
+      "direction": "ltr",
       "html": "content/ell/articles/e66a02d4-667c-4f50-b5e1-158ff98b82d5.html",
       "html_sha256": "d1481977926a07903fcdfd339892dd3d7ec54e619dc5865627b5916685f9fbfc",
       "human_reviewed": false,
@@ -136307,6 +136335,34 @@
       "subtitle": null,
       "title": "מכתבים יקרים מקוראינו",
       "translation_model": "gpt-6-luna"
+    },
+    {
+      "ai_notice_required": true,
+      "direction": "rtl",
+      "html": "content/heb/articles/3564cda3-0cd9-4e36-a17b-4056aa520000.html",
+      "html_sha256": "0dc0db44a38c5c91f6f5e38a536c86eb584d3b63e2882a3a4ff73bb0da522a18",
+      "human_reviewed": false,
+      "id": "3564cda3-0cd9-4e36-a17b-4056aa520000",
+      "images": [
+        {
+          "alt": "איור של דוד מסיר את שריונו לפני חיילים",
+          "public_path": "/images/articles/3564cda3-0cd9-4e36-a17b-4056aa520000-1.png"
+        }
+      ],
+      "issue_id": "5ba8507d-53a4-5863-9900-c3f62898ad44",
+      "language": "heb",
+      "language_tag": "he",
+      "metadata": "content/heb/articles/3564cda3-0cd9-4e36-a17b-4056aa520000.json",
+      "metadata_sha256": "c5e07694402aff7324af21f177aea512a31cff69bdaad63cc2b53157939c385e",
+      "provider": "OpenAI",
+      "review_model": "gpt-6.1-sol",
+      "section": null,
+      "source_revision": "ccefc5a5c3d79409cc78319f94b5490718d30670",
+      "source_translation_key": "7a67849551b0027bb4d0b5668f02298454e90e3739f2359b3ced027865d3e5e3",
+      "status": "ready",
+      "subtitle": null,
+      "title": "איני יכול ללכת באלה",
+      "translation_model": "gpt-6.1-sol"
     },
     {
       "ai_notice_required": true,
@@ -178286,6 +178342,34 @@
       "subtitle": null,
       "title": "Kekuatan Kebaikan",
       "translation_model": "gpt-6-luna"
+    },
+    {
+      "ai_notice_required": true,
+      "direction": "ltr",
+      "html": "content/ind/articles/7783f526-dda5-4e3d-8f54-9840aa68a419.html",
+      "html_sha256": "198ef1625170f9d61e44e39c8f8a214004770a693c01483137b12224d2d1d983",
+      "human_reviewed": false,
+      "id": "7783f526-dda5-4e3d-8f54-9840aa68a419",
+      "images": [
+        {
+          "alt": "Notasi musik untuk Keyakinan yang Diberkati, Yesus Milikku",
+          "public_path": "/images/articles/7783f526-dda5-4e3d-8f54-9840aa68a419-1.png"
+        }
+      ],
+      "issue_id": "5b37aca8-4c81-5079-80f9-33af1c139beb",
+      "language": "ind",
+      "language_tag": "id",
+      "metadata": "content/ind/articles/7783f526-dda5-4e3d-8f54-9840aa68a419.json",
+      "metadata_sha256": "cbcd00e4fa46232f5b53045ee4798a4f1e4d089514eb48f7fe4d35abb67b3814",
+      "provider": "OpenAI",
+      "review_model": "gpt-6.1-sol",
+      "section": "RIWAYAT HIMNE",
+      "source_revision": "ccefc5a5c3d79409cc78319f94b5490718d30670",
+      "source_translation_key": "0ea1ebb825817c9400b89219418ac3b672692f3265fe797ef71d5ffd972d635c",
+      "status": "ready",
+      "subtitle": null,
+      "title": "Keyakinan yang Diberkati",
+      "translation_model": "gpt-6.1-sol"
     },
     {
       "ai_notice_required": true,
@@ -311879,6 +311963,34 @@
     {
       "ai_notice_required": true,
       "direction": "ltr",
+      "html": "content/spa/articles/7783f526-dda5-4e3d-8f54-9840aa68a419.html",
+      "html_sha256": "2a7392fb33e3e0ad4f7cad867cca0932c001c6b8e42e782195f2f25bc97543f5",
+      "human_reviewed": false,
+      "id": "7783f526-dda5-4e3d-8f54-9840aa68a419",
+      "images": [
+        {
+          "alt": "Partitura de Bendita seguridad, Jesús es mío",
+          "public_path": "/images/articles/7783f526-dda5-4e3d-8f54-9840aa68a419-1.png"
+        }
+      ],
+      "issue_id": "5b37aca8-4c81-5079-80f9-33af1c139beb",
+      "language": "spa",
+      "language_tag": "es",
+      "metadata": "content/spa/articles/7783f526-dda5-4e3d-8f54-9840aa68a419.json",
+      "metadata_sha256": "fb40ab0d510325c75d150a767d3b395c775e3a7d19cec02fad8ee30ac3503309",
+      "provider": "OpenAI",
+      "review_model": "gpt-6.1-sol",
+      "section": "Historia de los himnos",
+      "source_revision": "ccefc5a5c3d79409cc78319f94b5490718d30670",
+      "source_translation_key": "0ea1ebb825817c9400b89219418ac3b672692f3265fe797ef71d5ffd972d635c",
+      "status": "ready",
+      "subtitle": null,
+      "title": "Bendita seguridad",
+      "translation_model": "gpt-6.1-sol"
+    },
+    {
+      "ai_notice_required": true,
+      "direction": "ltr",
       "html": "content/spa/articles/7793006e-9b0e-4ad7-a803-59c7b9e16969.html",
       "html_sha256": "c405a18951c8d1272f5b241d79439865f3ae56295da9949fc088c51b73713ed2",
       "human_reviewed": false,
@@ -333307,6 +333419,38 @@
       "subtitle": "Hadithi Kuhusu Shukrani",
       "title": "Mwanaume wa Mints",
       "translation_model": "gpt-5-mini-2025-08-07"
+    },
+    {
+      "ai_notice_required": true,
+      "direction": "ltr",
+      "html": "content/swa/articles/a5232cdc-2e95-42b0-85f1-b2bfd9ad160c.html",
+      "html_sha256": "5aef9c9ffe80d6bc215c3022d7e374dd967dc351e8eaf4bb90c8048c8201ccac",
+      "human_reviewed": false,
+      "id": "a5232cdc-2e95-42b0-85f1-b2bfd9ad160c",
+      "images": [
+        {
+          "alt": "Wanawake wamekusanyika kwa ajili ya picha ya pamoja.",
+          "public_path": "/images/articles/a5232cdc-2e95-42b0-85f1-b2bfd9ad160c-1.png"
+        },
+        {
+          "alt": "Wanawake watatu wakikusanya masalia katika shamba lililovunwa.",
+          "public_path": "/images/articles/a5232cdc-2e95-42b0-85f1-b2bfd9ad160c-2.png"
+        }
+      ],
+      "issue_id": "5a267233-b126-4092-a82b-2cd2ed4884af",
+      "language": "swa",
+      "language_tag": "sw",
+      "metadata": "content/swa/articles/a5232cdc-2e95-42b0-85f1-b2bfd9ad160c.json",
+      "metadata_sha256": "3f6a85c77f13b61e0bd7ffe8301055428368cb934a6d7c7c2bcdbca7f50c9ff4",
+      "provider": "OpenAI",
+      "review_model": "gpt-6.1-sol",
+      "section": null,
+      "source_revision": "ccefc5a5c3d79409cc78319f94b5490718d30670",
+      "source_translation_key": "021154e68bad210f90b82af6c2e683c06ab443860b61f717ad491da3fbfe2e55",
+      "status": "ready",
+      "subtitle": null,
+      "title": "Matamanio Matakatifu ya Akina Dada",
+      "translation_model": "gpt-6.1-sol"
     },
     {
       "ai_notice_required": true,

@@ -5,7 +5,6 @@
   "autonomous_recovery": true,
   "base_html_sha256": null,
   "base_metadata_sha256": null,
-  "batch": "640dc8fa794c42d6a3d0d9c0039b3483",
   "campaign": "auto-55f0d60350162d7a22be4eaf651dc4684c3bbf1ffe1bc92386e36a31c02ec207",
   "created_at": "2026-12-29T21:09:47+00:00",
   "events": [
@@ -28,32 +27,31 @@
         },
         "total_tokens": 6682
       }
+    },
+    {
+      "model": "gpt-6.1-sol",
+      "stage": "review2",
+      "usage": {
+        "completion_tokens": 79,
+        "completion_tokens_details": {
+          "accepted_prediction_tokens": 0,
+          "audio_tokens": 0,
+          "reasoning_tokens": 47,
+          "rejected_prediction_tokens": 0
+        },
+        "prompt_tokens": 4570,
+        "prompt_tokens_details": {
+          "audio_tokens": 0,
+          "cache_write_tokens": 3467,
+          "cached_tokens": 1100
+        },
+        "total_tokens": 4649
+      }
     }
   ],
   "failure_kind": "structured_response",
-  "findings": [
-    {
-      "location": "Artículo, párrafo de la cita bíblica inicial",
-      "severity": "major",
-      "source_quote": "having our hearts sprinkled from an evil conscience",
-      "suggested_fix": "Reemplazar «purificados nuestros corazones de una conciencia culpable» por «rociados nuestros corazones para limpiarlos de una mala conciencia» o una formulación equivalente que preserve la imagen de ser rociados.",
-      "translation_quote": "purificados nuestros corazones de una conciencia culpable"
-    },
-    {
-      "location": "Artículo, estrofa del poema, versos finales",
-      "severity": "major",
-      "source_quote": "So weep or sigh because I'm blind, / I cannot, nor I won't.",
-      "suggested_fix": "Reformular esos versos para conservar el sentido: «Así que, si lloran o suspiran porque soy ciega, / no puedo hacerlo, ni lo haré».",
-      "translation_quote": "Así que lloren o suspiren porque soy ciega, / no puedo, ni quiero hacerlo."
-    },
-    {
-      "location": "Artículo, párrafo sobre la lápida",
-      "severity": "major",
-      "source_quote": "these significant words taken from our Lord's remarks to Mary, the sister of Lazarus, after she had anointed Him with costly perfume: \"She hath done what she could.\"",
-      "suggested_fix": "Corregir la atribución: la frase «Ella hizo lo que pudo» corresponde a las palabras de Jesús acerca de la mujer que lo ungió (Marcos 14:8), no a María, hermana de Lázaro; eliminar la identificación de la mujer como María o señalar la discrepancia del texto fuente sin presentarla como hecho.",
-      "translation_quote": "estas significativas palabras tomadas de lo que nuestro Señor dijo a María, la hermana de Lázaro, después de que ella lo ungiera con un perfume costoso: «Ella hizo lo que pudo»"
-    }
-  ],
+  "findings": [],
+  "finished_at": "2026-12-30T05:28:37+00:00",
   "id": "55ed4a295d1b9440d72a7bbc91ae89a2",
   "issue_id": "5b37aca8-4c81-5079-80f9-33af1c139beb",
   "language": "spa",
@@ -142,9 +140,11 @@
     }
   },
   "protected": false,
+  "quality_score": 99,
   "rejection_reason": "Audit the full candidate against the authoritative English and substantiate each finding",
   "review_attempts": 1,
   "review_model": "gpt-6.1-sol",
+  "review_model_actual": "gpt-6.1-sol",
   "source_snapshot": "state/sources/5ee389dfae32f4e307fcb6d5490eeed79870be18d1dfd48827e80861261ea29f.json",
   "stage": "review2",
   "stage_budget": {
@@ -158,7 +158,7 @@
     "total_reserved_usd": 0.559541,
     "version": 1
   },
-  "status": "in_batch",
+  "status": "complete",
   "translation_attempts": 1,
   "translation_key": "0ea1ebb825817c9400b89219418ac3b672692f3265fe797ef71d5ffd972d635c",
   "translation_model_actual": "gpt-6.1-sol"

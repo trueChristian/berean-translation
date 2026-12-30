@@ -5,7 +5,6 @@
   "autonomous_recovery": true,
   "base_html_sha256": null,
   "base_metadata_sha256": null,
-  "batch": "640dc8fa794c42d6a3d0d9c0039b3483",
   "campaign": "auto-55f0d60350162d7a22be4eaf651dc4684c3bbf1ffe1bc92386e36a31c02ec207",
   "created_at": "2026-12-29T21:09:47+00:00",
   "events": [
@@ -28,18 +27,31 @@
         },
         "total_tokens": 16302
       }
+    },
+    {
+      "model": "gpt-6.1-sol",
+      "stage": "review2",
+      "usage": {
+        "completion_tokens": 84,
+        "completion_tokens_details": {
+          "accepted_prediction_tokens": 0,
+          "audio_tokens": 0,
+          "reasoning_tokens": 52,
+          "rejected_prediction_tokens": 0
+        },
+        "prompt_tokens": 10386,
+        "prompt_tokens_details": {
+          "audio_tokens": 0,
+          "cache_write_tokens": 9283,
+          "cached_tokens": 1100
+        },
+        "total_tokens": 10470
+      }
     }
   ],
   "failure_kind": "structured_response",
-  "findings": [
-    {
-      "location": "Paragraph beginning «Για να κατανοήσουμε τι εννοούσε ο Ιησούς…»",
-      "severity": "major",
-      "source_quote": "…when He said that we should “take up our cross and follow Him”.",
-      "suggested_fix": "…όταν είπε ότι πρέπει να «σηκώσουμε τον σταυρό μας και να τον ακολουθήσουμε» (or, to make the referent unambiguous: «να σηκώσουμε τον σταυρό μας και να ακολουθήσουμε τον Ιησού»).",
-      "translation_quote": "…όταν είπε ότι πρέπει να «σηκώσουμε τον σταυρό μας και να τον ακολουθήσουμε»."
-    }
-  ],
+  "findings": [],
+  "finished_at": "2026-12-30T05:28:37+00:00",
   "id": "71fcea6bda4ff3dbb1eb446a6caf736a",
   "issue_id": "5b37aca8-4c81-5079-80f9-33af1c139beb",
   "language": "ell",
@@ -128,9 +140,11 @@
     }
   },
   "protected": false,
+  "quality_score": 98,
   "rejection_reason": "Audit the full candidate against the authoritative English and substantiate each finding",
   "review_attempts": 1,
   "review_model": "gpt-6.1-sol",
+  "review_model_actual": "gpt-6.1-sol",
   "source_snapshot": "state/sources/19427c681c7017bb5d9b10125e759b6df4ba9a7709222dc96b03ad0d4b11413a.json",
   "stage": "review2",
   "stage_budget": {
@@ -144,7 +158,7 @@
     "total_reserved_usd": 0.602877,
     "version": 1
   },
-  "status": "in_batch",
+  "status": "complete",
   "translation_attempts": 1,
   "translation_key": "09714a11b8d33718dece740460d09df0febd8acf1559094536a3550d1621c286",
   "translation_model_actual": "gpt-6.1-sol"
