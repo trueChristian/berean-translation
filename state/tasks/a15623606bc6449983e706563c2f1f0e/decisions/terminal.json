@@ -1,0 +1,14 @@
+{
+  "findings": [
+    {
+      "location": "HTML, paragraph beginning “Hata hivyo, labda jambo…”",
+      "severity": "minor",
+      "source_quote": "“in the 21st century”",
+      "suggested_fix": "Replace “21<sup>st</sup>” with “21” so the ordinal is rendered naturally in Kiswahili.",
+      "translation_quote": "“katika karne ya 21<sup>st</sup>”"
+    }
+  ],
+  "outcome": "complete",
+  "reason": null,
+  "stage": "terminal"
+}

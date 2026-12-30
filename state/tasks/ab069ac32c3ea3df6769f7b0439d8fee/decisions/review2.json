@@ -1,0 +1,14 @@
+{
+  "findings": [
+    {
+      "location": "세 번째 독자 편지, 첫 문단",
+      "severity": "major",
+      "source_quote": "You are only the 3rd person whom I’ve heard teach that.",
+      "suggested_fix": "당신은 제가 그런 가르침을 하시는 것을 들은 세 번째 분에 불과합니다.",
+      "translation_quote": "제가 그런 가르침을 들은 <3<sup>번째</sup> 사람입니다."
+    }
+  ],
+  "outcome": "quality_rejection",
+  "reason": null,
+  "stage": "review2"
+}

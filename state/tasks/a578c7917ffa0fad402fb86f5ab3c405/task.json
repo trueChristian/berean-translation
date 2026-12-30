@@ -5,7 +5,6 @@
   "autonomous_recovery": false,
   "base_html_sha256": null,
   "base_metadata_sha256": null,
-  "batch": "11b0334408f545ba8671e5d33623d2eb",
   "campaign": "auto-7b6003d0ed86329482c50ebb2647951fb6a770eaa0f8e522466c5afc2e0a1b2e",
   "created_at": "2026-12-04T12:24:36+00:00",
   "events": [
@@ -68,18 +67,39 @@
         },
         "total_tokens": 14382
       }
+    },
+    {
+      "model": "gpt-6-luna",
+      "stage": "review2",
+      "usage": {
+        "completion_tokens": 853,
+        "completion_tokens_details": {
+          "accepted_prediction_tokens": 0,
+          "audio_tokens": 0,
+          "reasoning_tokens": 701,
+          "rejected_prediction_tokens": 0
+        },
+        "prompt_tokens": 9806,
+        "prompt_tokens_details": {
+          "audio_tokens": 0,
+          "cache_write_tokens": 8703,
+          "cached_tokens": 1100
+        },
+        "total_tokens": 10659
+      }
     }
   ],
   "failure_kind": "structured_response",
   "findings": [
     {
-      "location": "Sidebar “El secreto de la vida espiritual de George Mueller”, three list items",
-      "severity": "major",
-      "source_quote": "“Died to George Mueller: to his tastes, to his opinions, to his preferences and to his will”; “Died to the world—its approval or censure”; “Died to the approval or blame, even of my brethren and friends”",
-      "suggested_fix": "Use wording that conveys renouncing or being dead to these things, not dying for them. For example: “Renunció a George Mueller: a sus gustos, opiniones, preferencias y voluntad”; “Renunció al mundo: a su aprobación o censura”; “Renunció a la aprobación o crítica, incluso de mis hermanos y amigos”.",
-      "translation_quote": "“Murió para George Mueller: para sus gustos, sus opiniones, sus preferencias y su voluntad”; “Murió para el mundo, para su aprobación o censura”; “Murió para la aprobación o la crítica, incluso de mis hermanos y amigos”"
+      "location": "Párrafo sobre el principio de vida de George Mueller",
+      "severity": "minor",
+      "source_quote": "“it does not become the children of God to be ostentatious in style, appointment, dress, or manner of living”",
+      "suggested_fix": "«no corresponde a los hijos de Dios ser ostentosos en su estilo, mobiliario, vestimenta ni manera de vivir»",
+      "translation_quote": "“no corresponde a los hijos de Dios ser ostentosos en su estilo, sus posesiones, su vestimenta ni su manera de vivir”"
     }
   ],
+  "finished_at": "2026-12-30T11:23:15+00:00",
   "id": "a578c7917ffa0fad402fb86f5ab3c405",
   "issue_id": "5f14401b-358f-4995-8dfe-a5c590c7cf33",
   "language": "spa",
@@ -168,7 +188,7 @@
     }
   },
   "protected": false,
-  "quality_score": 92,
+  "quality_score": 99,
   "rejection_reason": "Audit the full candidate against the authoritative English and substantiate each finding",
   "review_attempts": 2,
   "review_model": "gpt-6-luna",
@@ -188,7 +208,7 @@
     "total_reserved_usd": 0.090894,
     "version": 1
   },
-  "status": "in_batch",
+  "status": "complete",
   "translation_attempts": 2,
   "translation_key": "c257eceb5cdcf9fedbd752f178442a584c847f2a0f5c9aa5adaf55a106f8592b",
   "translation_model_actual": "gpt-6-luna"

@@ -5,7 +5,6 @@
   "autonomous_recovery": false,
   "base_html_sha256": null,
   "base_metadata_sha256": null,
-  "batch": "11b0334408f545ba8671e5d33623d2eb",
   "campaign": "auto-7b6003d0ed86329482c50ebb2647951fb6a770eaa0f8e522466c5afc2e0a1b2e",
   "created_at": "2026-12-04T12:24:36+00:00",
   "events": [
@@ -68,32 +67,39 @@
         },
         "total_tokens": 7225
       }
+    },
+    {
+      "model": "gpt-6-luna",
+      "stage": "review2",
+      "usage": {
+        "completion_tokens": 850,
+        "completion_tokens_details": {
+          "accepted_prediction_tokens": 0,
+          "audio_tokens": 0,
+          "reasoning_tokens": 755,
+          "rejected_prediction_tokens": 0
+        },
+        "prompt_tokens": 5052,
+        "prompt_tokens_details": {
+          "audio_tokens": 0,
+          "cache_write_tokens": 3949,
+          "cached_tokens": 1100
+        },
+        "total_tokens": 5902
+      }
     }
   ],
   "failure_kind": "structured_response",
   "findings": [
     {
-      "location": "Paragraph 3, lyrics, line 4",
+      "location": "Opening Scripture quotation",
       "severity": "minor",
-      "source_quote": "Watching and waiting, looking above!",
-      "suggested_fix": "Replace «نگاہ کیے، منتظر، اوپر دیکھتے ہوئے!» with a more natural Urdu rendering such as «نگاہ اوپر کیے، منتظر!»",
-      "translation_quote": "نگاہ کیے، منتظر، اوپر دیکھتے ہوئے!"
-    },
-    {
-      "location": "Paragraph 6, poem, line 6",
-      "severity": "major",
-      "source_quote": "That other people don't!",
-      "suggested_fix": "Replace «اور دوسرے لوگ نہیں ہوتے!» with «جو دوسرے لوگوں کو حاصل نہیں!»",
-      "translation_quote": "اور دوسرے لوگ نہیں ہوتے!"
-    },
-    {
-      "location": "Paragraph 6, poem, line 7",
-      "severity": "major",
-      "source_quote": "So weep or sigh because I'm blind,",
-      "suggested_fix": "Replace «سو، میرے نابینا ہونے پر روؤ یا آہ بھرو،» with «پس، میرے نابینا ہونے پر رونا یا آہ بھرنا مت،»",
-      "translation_quote": "سو، میرے نابینا ہونے پر روؤ یا آہ بھرو،"
+      "source_quote": "having our hearts sprinkled from an evil conscience",
+      "suggested_fix": "ہمارے دل برے ضمیر سے پاک کیے گئے ہوں",
+      "translation_quote": "ہمارے دل بدضمیر سے چھڑکے ہوئے"
     }
   ],
+  "finished_at": "2026-12-30T11:23:15+00:00",
   "id": "a42d354c377c4d3a32c721eb04e6bac0",
   "issue_id": "5b37aca8-4c81-5079-80f9-33af1c139beb",
   "language": "urd",
@@ -182,7 +188,7 @@
     }
   },
   "protected": false,
-  "quality_score": 91,
+  "quality_score": 97,
   "rejection_reason": "Audit the full candidate against the authoritative English and substantiate each finding",
   "review_attempts": 2,
   "review_model": "gpt-6-luna",
@@ -202,7 +208,7 @@
     "total_reserved_usd": 0.08769,
     "version": 1
   },
-  "status": "in_batch",
+  "status": "complete",
   "translation_attempts": 2,
   "translation_key": "0ea1ebb825817c9400b89219418ac3b672692f3265fe797ef71d5ffd972d635c",
   "translation_model_actual": "gpt-6-luna"

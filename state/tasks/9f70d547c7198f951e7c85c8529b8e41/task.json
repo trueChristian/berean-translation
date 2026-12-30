@@ -5,7 +5,6 @@
   "autonomous_recovery": false,
   "base_html_sha256": null,
   "base_metadata_sha256": null,
-  "batch": "11b0334408f545ba8671e5d33623d2eb",
   "campaign": "auto-7b6003d0ed86329482c50ebb2647951fb6a770eaa0f8e522466c5afc2e0a1b2e",
   "created_at": "2026-12-04T12:24:36+00:00",
   "events": [
@@ -68,18 +67,31 @@
         },
         "total_tokens": 6715
       }
+    },
+    {
+      "model": "gpt-6-luna",
+      "stage": "review2",
+      "usage": {
+        "completion_tokens": 523,
+        "completion_tokens_details": {
+          "accepted_prediction_tokens": 0,
+          "audio_tokens": 0,
+          "reasoning_tokens": 491,
+          "rejected_prediction_tokens": 0
+        },
+        "prompt_tokens": 4897,
+        "prompt_tokens_details": {
+          "audio_tokens": 0,
+          "cache_write_tokens": 3794,
+          "cached_tokens": 1100
+        },
+        "total_tokens": 5420
+      }
     }
   ],
   "failure_kind": "structured_response",
-  "findings": [
-    {
-      "location": "Paragraph 12, quoted reply to the narrator",
-      "severity": "major",
-      "source_quote": "“Yes, Dad and I recently renounced that, too.”",
-      "suggested_fix": "Replace «أنا وأبي» with «أنا ووالدك» so the mother refers to the narrator’s father, not her own father.",
-      "translation_quote": "«نعم، أنا وأبي تبرأنا من ذلك أيضًا مؤخرًا»"
-    }
-  ],
+  "findings": [],
+  "finished_at": "2026-12-30T11:23:14+00:00",
   "id": "9f70d547c7198f951e7c85c8529b8e41",
   "issue_id": "5ba8507d-53a4-5863-9900-c3f62898ad44",
   "language": "ara",
@@ -168,7 +180,7 @@
     }
   },
   "protected": false,
-  "quality_score": 96,
+  "quality_score": 98,
   "rejection_reason": "Audit the full candidate against the authoritative English and substantiate each finding",
   "review_attempts": 2,
   "review_model": "gpt-6-luna",
@@ -188,7 +200,7 @@
     "total_reserved_usd": 0.087813,
     "version": 1
   },
-  "status": "in_batch",
+  "status": "complete",
   "translation_attempts": 2,
   "translation_key": "9a89ea98e614b841765ecbfca661a072f3817bd12cae9097cb6405991bcab6fb",
   "translation_model_actual": "gpt-6-luna"

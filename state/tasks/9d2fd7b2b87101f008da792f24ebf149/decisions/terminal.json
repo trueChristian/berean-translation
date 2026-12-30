@@ -1,0 +1,14 @@
+{
+  "findings": [
+    {
+      "location": "Article, paragraph beginning “En este número…”, book-review sentence",
+      "severity": "minor",
+      "source_quote": "“A challenging chapter from a book about our everyday choices fills the book review section”",
+      "suggested_fix": "Replace “Una desafiante sección de un libro” with “Un capítulo desafiante de un libro”.",
+      "translation_quote": "“Una desafiante sección de un libro sobre nuestras decisiones cotidianas ocupa la sección de reseñas de libros”"
+    }
+  ],
+  "outcome": "complete",
+  "reason": null,
+  "stage": "terminal"
+}

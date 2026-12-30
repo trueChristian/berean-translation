@@ -1,0 +1,14 @@
+{
+  "findings": [
+    {
+      "location": "Paragraph beginning «Da alt var over (62 dager senere)»",
+      "severity": "major",
+      "source_quote": "I never thought that getting home safely was the objective; few Christian missionaries before us did.",
+      "suggested_fix": "Jeg hadde aldri trodd at målet var å komme trygt hjem; få kristne misjonærer før oss hadde heller hatt det som mål.",
+      "translation_quote": "Jeg hadde aldri trodd at målet var å komme trygt hjem; det hadde få kristne misjonærer før oss gjort."
+    }
+  ],
+  "outcome": "quality_rejection",
+  "reason": null,
+  "stage": "review2"
+}

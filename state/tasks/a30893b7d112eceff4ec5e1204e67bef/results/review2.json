@@ -1,0 +1,52 @@
+{
+  "provenance": {
+    "model": "gpt-6-luna",
+    "request_id": "0f47d6ce-14e0-45b5-8bef-151f3b579483",
+    "response_id": "chatcmpl-F0lvIEudo7SM64gFo5PZprA8bty7R",
+    "usage": {
+      "completion_tokens": 1072,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 763,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 10247,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 9144,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 11319
+    }
+  },
+  "received_at": "2026-12-30T11:23:15+00:00",
+  "result": {
+    "findings": [
+      {
+        "location": "Main article, paragraph beginning “There was a glow of holy enthusiasm”",
+        "severity": "major",
+        "source_quote": "“traveling from place to place, in some instances thousands of miles apart”",
+        "suggested_fix": "Replace «tusenvis av mil fra hverandre» with «tusenvis av engelske miles fra hverandre» (or another wording that preserves the source distance).",
+        "translation_quote": "«noen ganger tusenvis av mil fra hverandre»"
+      },
+      {
+        "location": "Editor’s note, final paragraph",
+        "severity": "major",
+        "source_quote": "“He traveled two hundred thousand miles in forty-two countries.”",
+        "suggested_fix": "Replace «to hundre tusen mil» with «to hundre tusen engelske miles» (or another wording that preserves the source distance).",
+        "translation_quote": "«Han reiste to hundre tusen mil i førtito land.»"
+      },
+      {
+        "location": "Main article, paragraph beginning “Not easily nor soon shall I forget”",
+        "severity": "minor",
+        "source_quote": "“my loving, gracious, all-bountiful Father”",
+        "suggested_fix": "Replace «allmektige Far» with «rikelig gavmilde Far» or another rendering conveying “all-bountiful.”",
+        "translation_quote": "«min kjærlige, nådige og allmektige Far»"
+      }
+    ],
+    "findings_complete": true,
+    "passed": false,
+    "score": 91
+  }
+}

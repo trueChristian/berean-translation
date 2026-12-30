@@ -1,0 +1,38 @@
+{
+  "provenance": {
+    "model": "gpt-6-luna",
+    "request_id": "a2923cc7-fdd0-4865-ade9-e9f6ae893118",
+    "response_id": "chatcmpl-F0lvDdHF1i5HcURuUmQjXIDU8jQx4",
+    "usage": {
+      "completion_tokens": 935,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 807,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 7099,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 7096,
+        "cached_tokens": 0
+      },
+      "total_tokens": 8034
+    }
+  },
+  "received_at": "2026-12-30T11:23:14+00:00",
+  "result": {
+    "findings": [
+      {
+        "location": "অনুচ্ছেদ: “তুমিও যদি রাজ্যে প্রবেশ করতে চাও…”",
+        "severity": "minor",
+        "source_quote": "“worthy of all the evils that may or can befall you”",
+        "suggested_fix": "“তোমার ওপর ঘটতে পারে এমন সমস্ত মন্দের যোগ্য”",
+        "translation_quote": "“তোমার ওপর ঘটতে পারে বা ঘটবেই এমন সমস্ত মন্দের যোগ্য”"
+      }
+    ],
+    "findings_complete": true,
+    "passed": true,
+    "score": 99
+  }
+}

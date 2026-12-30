@@ -1,0 +1,32 @@
+{
+  "received_at": "2026-12-30T11:23:14+00:00",
+  "response": {
+    "content": "{\"findings\":[{\"location\":\"Poem, stanza beginning “For this the pleading Spirit groans”\",\"severity\":\"minor\",\"source_quote\":\"“For this the pleading Spirit groans, / And cries in all thy banished ones”\",\"suggested_fix\":\"للحفاظ على صورة الروح الذي يتضرع ويئنّ، لا روح التضرع بوصفه مفهومًا مجردًا: «من أجل هذا يئنّ الروح المتضرّع، / ويصرخ في جميع منفييك:»\",\"translation_quote\":\"«من أجل هذا يئن روح التضرع، / ويصرخ في جميع من نفيتهم:»\"}],\"findings_complete\":true,\"passed\":true,\"score\":97}",
+    "content_bytes": 639,
+    "content_evidence_truncated": false,
+    "content_sha256": "5a23d05b0930e73d66e0315a2e3f1635268a0f406f2596c629663ed3650d189b",
+    "finish_reason": "stop",
+    "model": "gpt-6-luna",
+    "outcome": "structured_response",
+    "provider_failure": null,
+    "usage": {
+      "completion_tokens": 1330,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 1156,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 5147,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 4044,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 6477
+    }
+  },
+  "review_attempts": 2,
+  "stage": "review2",
+  "translation_attempts": 2
+}

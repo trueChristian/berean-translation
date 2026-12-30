@@ -1,0 +1,14 @@
+{
+  "findings": [
+    {
+      "location": "Alinea na ‘Medicijnen’, Tylenol-voorbeeld",
+      "severity": "major",
+      "source_quote": "“It could be that taking Tylenol at night could make a big difference in the amount of sleep that someone with severe arthritis gets.”",
+      "suggested_fix": "<p>Mensen die ergens anders last van hebben waardoor ze moeilijk slapen, zullen dat probleem moeten aanpakken. Mensen met bijvoorbeeld zeer ernstige artritispijn moeten die pijn aanpakken. Het kan zijn dat ’s avonds Tylenol innemen een groot verschil maakt voor de hoeveelheid slaap die iemand met ernstige artritis krijgt.</p>",
+      "translation_quote": "“Het kan zijn dat ’s avonds Tylenol innemen een groot verschil maakt voor de hoeveelheid slaap die iemand met ernstige artritis krijgt.”"
+    }
+  ],
+  "outcome": "quality_rejection",
+  "reason": null,
+  "stage": "review2"
+}

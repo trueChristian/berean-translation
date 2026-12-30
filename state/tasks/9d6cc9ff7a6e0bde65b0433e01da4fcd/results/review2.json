@@ -1,0 +1,45 @@
+{
+  "provenance": {
+    "model": "gpt-6-luna",
+    "request_id": "8d1ec62e-b79e-46ad-b256-3719ffa664f1",
+    "response_id": "chatcmpl-F0lvIGytNj5QVmP8i2tXox6kJnUQ3",
+    "usage": {
+      "completion_tokens": 1151,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 948,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 14370,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 13267,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 15521
+    }
+  },
+  "received_at": "2026-12-30T11:23:13+00:00",
+  "result": {
+    "findings": [
+      {
+        "location": "v. 25, quoted verse",
+        "severity": "major",
+        "source_quote": "and she shall rejoice in time to come.",
+        "suggested_fix": "<p><em>Styrke og ære er hennes klær, og hun skal glede seg over tiden som kommer.</em></p>",
+        "translation_quote": "og hun ler av dagene som kommer."
+      },
+      {
+        "location": "v. 28, quoted verse",
+        "severity": "minor",
+        "source_quote": "Her children arise up, and call her blessed",
+        "suggested_fix": "<p><em>Barna hennes står opp og kaller henne velsignet; mannen hennes også, og han roser henne.</em></p>",
+        "translation_quote": "Barna hennes står opp og kaller henne lykkelig; mannen hennes også, og han roser henne."
+      }
+    ],
+    "findings_complete": true,
+    "passed": false,
+    "score": 91
+  }
+}

@@ -1,0 +1,32 @@
+{
+  "received_at": "2026-12-30T11:23:14+00:00",
+  "response": {
+    "content": "{\"findings\":[{\"location\":\"Paragraph beginning «Da alt var over (62 dager senere)»\",\"severity\":\"major\",\"source_quote\":\"I never thought that getting home safely was the objective; few Christian missionaries before us did.\",\"suggested_fix\":\"Jeg hadde aldri trodd at målet var å komme trygt hjem; få kristne misjonærer før oss hadde heller hatt det som mål.\",\"translation_quote\":\"Jeg hadde aldri trodd at målet var å komme trygt hjem; det hadde få kristne misjonærer før oss gjort.\"}],\"findings_complete\":true,\"passed\":false,\"score\":94}",
+    "content_bytes": 545,
+    "content_evidence_truncated": false,
+    "content_sha256": "0004162490110d9cf77e9500f11cbfee146330a9bb4c1d4fbac5be0d9cb34627",
+    "finish_reason": "stop",
+    "model": "gpt-6-luna",
+    "outcome": "structured_response",
+    "provider_failure": null,
+    "usage": {
+      "completion_tokens": 704,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 559,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 6962,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 5859,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 7666
+    }
+  },
+  "review_attempts": 1,
+  "stage": "review2",
+  "translation_attempts": 2
+}

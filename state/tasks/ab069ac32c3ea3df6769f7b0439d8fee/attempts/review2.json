@@ -1,0 +1,32 @@
+{
+  "received_at": "2026-12-30T11:23:16+00:00",
+  "response": {
+    "content": "{\"findings\":[{\"location\":\"세 번째 독자 편지, 첫 문단\",\"severity\":\"major\",\"source_quote\":\"You are only the 3rd person whom I’ve heard teach that.\",\"suggested_fix\":\"당신은 제가 그런 가르침을 하시는 것을 들은 세 번째 분에 불과합니다.\",\"translation_quote\":\"제가 그런 가르침을 들은 <3<sup>번째</sup> 사람입니다.\"}],\"findings_complete\":true,\"passed\":false,\"score\":92}",
+    "content_bytes": 418,
+    "content_evidence_truncated": false,
+    "content_sha256": "c8dd44581e00f9e4f445acdb9d8adfd3d256ca7dae4d8fc12f7e8e043f3aa80e",
+    "finish_reason": "stop",
+    "model": "gpt-6-luna",
+    "outcome": "structured_response",
+    "provider_failure": null,
+    "usage": {
+      "completion_tokens": 579,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 461,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 6126,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 5023,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 6705
+    }
+  },
+  "review_attempts": 1,
+  "stage": "review2",
+  "translation_attempts": 2
+}

@@ -1,0 +1,14 @@
+{
+  "findings": [
+    {
+      "location": "잠언 31:22 인용문",
+      "severity": "major",
+      "source_quote": "her clothing is silk and purple.",
+      "suggested_fix": "그는 자기를 위하여 태피스트리 덮개를 만들며 비단과 자색 옷을 입으며.",
+      "translation_quote": "세마포와 자색 옷을 입으며."
+    }
+  ],
+  "outcome": "quality_rejection",
+  "reason": null,
+  "stage": "review2"
+}

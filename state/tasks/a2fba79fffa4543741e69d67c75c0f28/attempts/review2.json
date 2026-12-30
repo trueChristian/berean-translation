@@ -1,0 +1,32 @@
+{
+  "received_at": "2026-12-30T11:23:15+00:00",
+  "response": {
+    "content": "{\"findings\":[{\"location\":\"Avsnittet «Skjerming kontra isolasjon»\",\"severity\":\"minor\",\"source_quote\":\"there is a temptation to “come out and be separate” in a way that God never intended.\",\"suggested_fix\":\"there is a temptation to «komme ut og skille seg fra verden» på en måte Gud aldri hadde tenkt.\",\"translation_quote\":\"er det en fristelse til å «komme ut og skille seg ut» på en måte Gud aldri hadde tenkt.\"}],\"findings_complete\":true,\"passed\":true,\"score\":98}",
+    "content_bytes": 478,
+    "content_evidence_truncated": false,
+    "content_sha256": "8d699047db0939eeb1a7626c1ad2e9e903d43f7c1b34c0b7068be2e90dd3bfbf",
+    "finish_reason": "stop",
+    "model": "gpt-6-luna",
+    "outcome": "structured_response",
+    "provider_failure": null,
+    "usage": {
+      "completion_tokens": 867,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 726,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 14200,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 13097,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 15067
+    }
+  },
+  "review_attempts": 2,
+  "stage": "review2",
+  "translation_attempts": 2
+}

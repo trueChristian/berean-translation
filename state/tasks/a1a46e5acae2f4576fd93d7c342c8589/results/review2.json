@@ -1,0 +1,38 @@
+{
+  "provenance": {
+    "model": "gpt-6-luna",
+    "request_id": "e3b74cab-c64b-45e8-bf59-e95247cdc592",
+    "response_id": "chatcmpl-F0lvJfSvrRcAnA0EUHilJ4zZDGOnT",
+    "usage": {
+      "completion_tokens": 919,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 791,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 8038,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 6935,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 8957
+    }
+  },
+  "received_at": "2026-12-30T11:23:14+00:00",
+  "result": {
+    "findings": [
+      {
+        "location": "حدود العلوم الطبيعية، الفقرة الأولى",
+        "severity": "major",
+        "source_quote": "“or even the soulish parts of man”",
+        "suggested_fix": "استبدل «الجوانب النفسية لدى الإنسان» بـ«الجوانب المتعلقة بالنفس لدى الإنسان» للحفاظ على الإشارة إلى النفس لا إلى الجوانب النفسية فحسب.",
+        "translation_quote": "«أو حتى الجوانب النفسية لدى الإنسان»"
+      }
+    ],
+    "findings_complete": true,
+    "passed": false,
+    "score": 94
+  }
+}

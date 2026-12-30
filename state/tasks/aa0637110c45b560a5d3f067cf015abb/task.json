@@ -5,7 +5,6 @@
   "autonomous_recovery": false,
   "base_html_sha256": null,
   "base_metadata_sha256": null,
-  "batch": "11b0334408f545ba8671e5d33623d2eb",
   "campaign": "auto-7b6003d0ed86329482c50ebb2647951fb6a770eaa0f8e522466c5afc2e0a1b2e",
   "created_at": "2026-12-04T12:24:36+00:00",
   "events": [
@@ -48,18 +47,40 @@
         },
         "total_tokens": 19592
       }
+    },
+    {
+      "model": "gpt-6-luna",
+      "stage": "review2",
+      "usage": {
+        "completion_tokens": 141,
+        "completion_tokens_details": {
+          "accepted_prediction_tokens": 0,
+          "audio_tokens": 0,
+          "reasoning_tokens": 0,
+          "rejected_prediction_tokens": 0
+        },
+        "prompt_tokens": 13309,
+        "prompt_tokens_details": {
+          "audio_tokens": 0,
+          "cache_write_tokens": 12206,
+          "cached_tokens": 1100
+        },
+        "total_tokens": 13450
+      }
     }
   ],
-  "failure_kind": "structured_response",
+  "failure": "Final review failed; a recovery continuation must pass admission",
+  "failure_kind": "quality_rejection",
   "findings": [
     {
-      "location": "HTML/metadata contract",
-      "severity": "critical",
-      "source_quote": "",
-      "suggested_fix": "HTML structure, IDs, links, or immutable attributes changed; first difference at signature[14]: source /article[1]/blockquote[1]/p[3]/sup[1] ('start', 'sup', ()); translation /article[1]/blockquote[1]/p[3] ('end', 'p')",
-      "translation_quote": ""
+      "location": "Primer bloque de la carta, párrafo que empieza «Por cierto»",
+      "severity": "major",
+      "source_quote": "To think all this could be avoided if only I was an obedient daughter and consigned myself to do nothing but wash the dishes and wait on daddy at home.",
+      "suggested_fix": "Cambiar «atender a papá en casa» por «esperar a papá en casa» para conservar la idea de esperar a su padre, no de atenderlo.",
+      "translation_quote": "«...lavar los platos y atender a papá en casa»"
     }
   ],
+  "finished_at": "2026-12-30T11:23:15+00:00",
   "id": "aa0637110c45b560a5d3f067cf015abb",
   "issue_id": "5ba8507d-53a4-5863-9900-c3f62898ad44",
   "language": "spa",
@@ -148,9 +169,11 @@
     }
   },
   "protected": false,
+  "quality_score": 98,
   "rejection_reason": "Audit the full candidate against the authoritative English and substantiate each finding",
   "review_attempts": 1,
   "review_model": "gpt-6-luna",
+  "review_model_actual": "gpt-6-luna",
   "source_snapshot": "state/sources/ab74dc7778f095413d00e94312a98b345fcea40e959334f89b8d8c260e87eeb3.json",
   "stage": "review2",
   "stage_budget": {
@@ -166,7 +189,7 @@
     "total_reserved_usd": 0.129571,
     "version": 1
   },
-  "status": "in_batch",
+  "status": "not_ready",
   "translation_attempts": 2,
   "translation_key": "831c083607843ad010030a0923eccd8ccba89b3bd54a7d030200b178650ab16f",
   "translation_model_actual": "gpt-6-luna"

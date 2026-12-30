@@ -1,0 +1,21 @@
+{
+  "findings": [
+    {
+      "location": "Alt text, first image",
+      "severity": "minor",
+      "source_quote": "Charity African Missions globe logo.",
+      "suggested_fix": "شعار مؤسسة Charity African Missions على الكرة الأرضية.",
+      "translation_quote": "شعار الكرة الأرضية لبعثات المحبة المسيحية في أفريقيا."
+    },
+    {
+      "location": "First testimony, paragraph beginning «بدأ موسم الزراعة»",
+      "severity": "minor",
+      "source_quote": "the day before I raised 300 yam mounds",
+      "suggested_fix": "أخبرته أنني أعددت في اليوم السابق 300 كومة لزراعة اليام",
+      "translation_quote": "أخبرته أنني حرثت في اليوم السابق 300 كومة لزراعة اليام"
+    }
+  ],
+  "outcome": "quality_pass",
+  "reason": null,
+  "stage": "review2"
+}

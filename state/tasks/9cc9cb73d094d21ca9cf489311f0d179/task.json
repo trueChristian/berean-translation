@@ -5,7 +5,6 @@
   "autonomous_recovery": false,
   "base_html_sha256": null,
   "base_metadata_sha256": null,
-  "batch": "11b0334408f545ba8671e5d33623d2eb",
   "campaign": "auto-7b6003d0ed86329482c50ebb2647951fb6a770eaa0f8e522466c5afc2e0a1b2e",
   "created_at": "2026-12-04T12:24:35+00:00",
   "events": [
@@ -68,25 +67,39 @@
         },
         "total_tokens": 23522
       }
+    },
+    {
+      "model": "gpt-6-luna",
+      "stage": "review2",
+      "usage": {
+        "completion_tokens": 935,
+        "completion_tokens_details": {
+          "accepted_prediction_tokens": 0,
+          "audio_tokens": 0,
+          "reasoning_tokens": 831,
+          "rejected_prediction_tokens": 0
+        },
+        "prompt_tokens": 15461,
+        "prompt_tokens_details": {
+          "audio_tokens": 0,
+          "cache_write_tokens": 14358,
+          "cached_tokens": 1100
+        },
+        "total_tokens": 16396
+      }
     }
   ],
   "failure_kind": "structured_response",
   "findings": [
     {
-      "location": "হিতোপদেশ ৩১, পদ ১০-এর উদ্ধৃতি",
-      "severity": "major",
-      "source_quote": "for her price is far above rubies.",
-      "suggested_fix": "গুণবতী স্ত্রী কে পায়? তাহার মূল্য চুনির অপেক্ষা অধিক।",
-      "translation_quote": "তাহার মূল্য প্রবালের অপেক্ষা অধিক।"
-    },
-    {
-      "location": "হিতোপদেশ ৩১, পদ ২২-এর উদ্ধৃতি",
-      "severity": "major",
-      "source_quote": "her clothing is silk and purple.",
-      "suggested_fix": "তাহার বস্ত্র রেশম ও বেগুনি।",
-      "translation_quote": "তাহার বস্ত্র মসীনা ও বেগুনি।"
+      "location": "পদ ১৩, ১ করিন্থীয় ৯:১৭-এর উল্লেখ",
+      "severity": "minor",
+      "source_quote": "1 Cor. 9:17",
+      "suggested_fix": "“১ করিন্থীয় ৯:১৭” লিখুন।",
+      "translation_quote": "১ করি. ৯:১৭"
     }
   ],
+  "finished_at": "2026-12-30T11:23:13+00:00",
   "id": "9cc9cb73d094d21ca9cf489311f0d179",
   "issue_id": "5a267233-b126-4092-a82b-2cd2ed4884af",
   "language": "ben",
@@ -175,7 +188,7 @@
     }
   },
   "protected": false,
-  "quality_score": 93,
+  "quality_score": 98,
   "rejection_reason": "Audit the full candidate against the authoritative English and substantiate each finding",
   "review_attempts": 2,
   "review_model": "gpt-6-luna",
@@ -195,7 +208,7 @@
     "total_reserved_usd": 0.129304,
     "version": 1
   },
-  "status": "in_batch",
+  "status": "complete",
   "translation_attempts": 2,
   "translation_key": "021154e68bad210f90b82af6c2e683c06ab443860b61f717ad491da3fbfe2e55",
   "translation_model_actual": "gpt-6-luna"

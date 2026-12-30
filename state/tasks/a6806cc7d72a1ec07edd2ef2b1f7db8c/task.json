@@ -5,7 +5,6 @@
   "autonomous_recovery": false,
   "base_html_sha256": null,
   "base_metadata_sha256": null,
-  "batch": "11b0334408f545ba8671e5d33623d2eb",
   "campaign": "auto-7b6003d0ed86329482c50ebb2647951fb6a770eaa0f8e522466c5afc2e0a1b2e",
   "created_at": "2026-12-04T12:24:35+00:00",
   "events": [
@@ -68,25 +67,31 @@
         },
         "total_tokens": 6343
       }
+    },
+    {
+      "model": "gpt-6-luna",
+      "stage": "review2",
+      "usage": {
+        "completion_tokens": 508,
+        "completion_tokens_details": {
+          "accepted_prediction_tokens": 0,
+          "audio_tokens": 0,
+          "reasoning_tokens": 476,
+          "rejected_prediction_tokens": 0
+        },
+        "prompt_tokens": 4406,
+        "prompt_tokens_details": {
+          "audio_tokens": 0,
+          "cache_write_tokens": 3303,
+          "cached_tokens": 1100
+        },
+        "total_tokens": 4914
+      }
     }
   ],
   "failure_kind": "structured_response",
-  "findings": [
-    {
-      "location": "HTML paragraph 7, Isaiah 50:4 quotation",
-      "severity": "major",
-      "source_quote": "“The Lord GOD hath given me the tongue of the learned”",
-      "suggested_fix": "Replace “شاگردوں کی زبان” with “تعلیم یافتہ کی زبان” or another Urdu phrase meaning “the tongue of the learned.”",
-      "translation_quote": "’’خداوند خدا نے مجھے شاگردوں کی زبان دی ہے“"
-    },
-    {
-      "location": "HTML paragraph 4, instruction to form a habit",
-      "severity": "minor",
-      "source_quote": "“a habit of blessing and complimenting people”",
-      "suggested_fix": "Revise “تعریف اور حوصلہ افزائی کرنے” to “برکت دینے اور تعریف کرنے” so the instruction explicitly retains both blessing and complimenting.",
-      "translation_quote": "“لوگوں کی خوبیوں اور کامیابیوں کے لیے ان کی تعریف اور حوصلہ افزائی کرنے کی عادت”"
-    }
-  ],
+  "findings": [],
+  "finished_at": "2026-12-30T11:23:15+00:00",
   "id": "a6806cc7d72a1ec07edd2ef2b1f7db8c",
   "issue_id": "5a267233-b126-4092-a82b-2cd2ed4884af",
   "language": "urd",
@@ -175,7 +180,7 @@
     }
   },
   "protected": false,
-  "quality_score": 92,
+  "quality_score": 98,
   "rejection_reason": "Audit the full candidate against the authoritative English and substantiate each finding",
   "review_attempts": 2,
   "review_model": "gpt-6-luna",
@@ -195,7 +200,7 @@
     "total_reserved_usd": 0.087435,
     "version": 1
   },
-  "status": "in_batch",
+  "status": "complete",
   "translation_attempts": 2,
   "translation_key": "b27d720ebaf8138bce799f9773ea199f0fcfecb3344a54cc354a57d4508fdeec",
   "translation_model_actual": "gpt-6-luna"

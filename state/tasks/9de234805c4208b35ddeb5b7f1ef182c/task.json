@@ -5,7 +5,6 @@
   "autonomous_recovery": false,
   "base_html_sha256": null,
   "base_metadata_sha256": null,
-  "batch": "11b0334408f545ba8671e5d33623d2eb",
   "campaign": "auto-7b6003d0ed86329482c50ebb2647951fb6a770eaa0f8e522466c5afc2e0a1b2e",
   "created_at": "2026-12-04T12:24:35+00:00",
   "events": [
@@ -68,32 +67,40 @@
         },
         "total_tokens": 14606
       }
+    },
+    {
+      "model": "gpt-6-luna",
+      "stage": "review2",
+      "usage": {
+        "completion_tokens": 184,
+        "completion_tokens_details": {
+          "accepted_prediction_tokens": 0,
+          "audio_tokens": 0,
+          "reasoning_tokens": 0,
+          "rejected_prediction_tokens": 0
+        },
+        "prompt_tokens": 9992,
+        "prompt_tokens_details": {
+          "audio_tokens": 0,
+          "cache_write_tokens": 8889,
+          "cached_tokens": 1100
+        },
+        "total_tokens": 10176
+      }
     }
   ],
-  "failure_kind": "structured_response",
+  "failure": "Final review failed; a recovery continuation must pass admission",
+  "failure_kind": "quality_rejection",
   "findings": [
     {
-      "location": "Bijbelse verwijzingen naar een rustgevende slaap, alinea met Psalm 4",
+      "location": "Alinea na ‘Medicijnen’, Tylenol-voorbeeld",
       "severity": "major",
-      "source_quote": "–Psalm 4:8.",
-      "suggested_fix": "Vervang de verwijzing door ‘– Psalm 4:8.’",
-      "translation_quote": "– Psalm 4:9."
-    },
-    {
-      "location": "Bijbelse verwijzingen naar een rustgevende slaap, alinea met Spreuken",
-      "severity": "major",
-      "source_quote": "Proverbs 3:22 speaks of those who follow wisdom and discretion as having “sweet sleep.”",
-      "suggested_fix": "Behoud de bronverwijzing en vertaal de zin bijvoorbeeld als: ‘Spreuken 3:22 spreekt over mensen die wijsheid en bedachtzaamheid volgen en daardoor “rustig zullen slapen”.’",
-      "translation_quote": "Spreuken 3:24 spreekt over mensen die wijsheid en bedachtzaamheid volgen en daardoor ‘rustig zullen slapen’."
-    },
-    {
-      "location": "Bijbelse verwijzingen naar een rustgevende slaap, alinea over Darius",
-      "severity": "major",
-      "source_quote": "Daniel 6:18 tells of a time when Darius the Persian was unable to sleep",
-      "suggested_fix": "Vervang ‘Daniël 6:19’ door ‘Daniël 6:18’.",
-      "translation_quote": "Daniël 6:19 vertelt over een moment waarop Darius de Pers niet kon slapen"
+      "source_quote": "“It could be that taking Tylenol at night could make a big difference in the amount of sleep that someone with severe arthritis gets.”",
+      "suggested_fix": "<p>Mensen die ergens anders last van hebben waardoor ze moeilijk slapen, zullen dat probleem moeten aanpakken. Mensen met bijvoorbeeld zeer ernstige artritispijn moeten die pijn aanpakken. Het kan zijn dat ’s avonds Tylenol innemen een groot verschil maakt voor de hoeveelheid slaap die iemand met ernstige artritis krijgt.</p>",
+      "translation_quote": "“Het kan zijn dat ’s avonds Tylenol innemen een groot verschil maakt voor de hoeveelheid slaap die iemand met ernstige artritis krijgt.”"
     }
   ],
+  "finished_at": "2026-12-30T11:23:14+00:00",
   "id": "9de234805c4208b35ddeb5b7f1ef182c",
   "issue_id": "5b37aca8-4c81-5079-80f9-33af1c139beb",
   "language": "nld",
@@ -182,7 +189,7 @@
     }
   },
   "protected": false,
-  "quality_score": 91,
+  "quality_score": 97,
   "rejection_reason": "Audit the full candidate against the authoritative English and substantiate each finding",
   "review_attempts": 2,
   "review_model": "gpt-6-luna",
@@ -202,7 +209,7 @@
     "total_reserved_usd": 0.091129,
     "version": 1
   },
-  "status": "in_batch",
+  "status": "not_ready",
   "translation_attempts": 2,
   "translation_key": "a12e87985901235ad187778a6ac87ad556fd445b1ae436a67f62ae59329a2f12",
   "translation_model_actual": "gpt-6-luna"

@@ -1,0 +1,14 @@
+{
+  "findings": [
+    {
+      "location": "Primer bloque de la carta, párrafo que empieza «Por cierto»",
+      "severity": "major",
+      "source_quote": "To think all this could be avoided if only I was an obedient daughter and consigned myself to do nothing but wash the dishes and wait on daddy at home.",
+      "suggested_fix": "Cambiar «atender a papá en casa» por «esperar a papá en casa» para conservar la idea de esperar a su padre, no de atenderlo.",
+      "translation_quote": "«...lavar los platos y atender a papá en casa»"
+    }
+  ],
+  "outcome": "not_ready",
+  "reason": "Final review failed; a recovery continuation must pass admission",
+  "stage": "terminal"
+}

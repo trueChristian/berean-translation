@@ -1,0 +1,45 @@
+{
+  "provenance": {
+    "model": "gpt-6-luna",
+    "request_id": "4842bdd3-9fa0-4a13-a58e-41b3a8a17841",
+    "response_id": "chatcmpl-F0lvKIqRWFeSuXlIFgRgzndadiu94",
+    "usage": {
+      "completion_tokens": 863,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 688,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 9906,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 8803,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 10769
+    }
+  },
+  "received_at": "2026-12-30T11:23:14+00:00",
+  "result": {
+    "findings": [
+      {
+        "location": "Alt text, first image",
+        "severity": "minor",
+        "source_quote": "Charity African Missions globe logo.",
+        "suggested_fix": "شعار مؤسسة Charity African Missions على الكرة الأرضية.",
+        "translation_quote": "شعار الكرة الأرضية لبعثات المحبة المسيحية في أفريقيا."
+      },
+      {
+        "location": "First testimony, paragraph beginning «بدأ موسم الزراعة»",
+        "severity": "minor",
+        "source_quote": "the day before I raised 300 yam mounds",
+        "suggested_fix": "أخبرته أنني أعددت في اليوم السابق 300 كومة لزراعة اليام",
+        "translation_quote": "أخبرته أنني حرثت في اليوم السابق 300 كومة لزراعة اليام"
+      }
+    ],
+    "findings_complete": true,
+    "passed": true,
+    "score": 97
+  }
+}

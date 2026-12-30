@@ -1,0 +1,14 @@
+{
+  "findings": [
+    {
+      "location": "Poem, stanza beginning “For this the pleading Spirit groans”",
+      "severity": "minor",
+      "source_quote": "“For this the pleading Spirit groans, / And cries in all thy banished ones”",
+      "suggested_fix": "للحفاظ على صورة الروح الذي يتضرع ويئنّ، لا روح التضرع بوصفه مفهومًا مجردًا: «من أجل هذا يئنّ الروح المتضرّع، / ويصرخ في جميع منفييك:»",
+      "translation_quote": "«من أجل هذا يئن روح التضرع، / ويصرخ في جميع من نفيتهم:»"
+    }
+  ],
+  "outcome": "quality_pass",
+  "reason": null,
+  "stage": "review2"
+}

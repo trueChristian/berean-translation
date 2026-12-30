@@ -1,0 +1,14 @@
+{
+  "findings": [
+    {
+      "location": "حدود العلوم الطبيعية، الفقرة الأولى",
+      "severity": "major",
+      "source_quote": "“or even the soulish parts of man”",
+      "suggested_fix": "استبدل «الجوانب النفسية لدى الإنسان» بـ«الجوانب المتعلقة بالنفس لدى الإنسان» للحفاظ على الإشارة إلى النفس لا إلى الجوانب النفسية فحسب.",
+      "translation_quote": "«أو حتى الجوانب النفسية لدى الإنسان»"
+    }
+  ],
+  "outcome": "not_ready",
+  "reason": "Final review failed; a recovery continuation must pass admission",
+  "stage": "terminal"
+}

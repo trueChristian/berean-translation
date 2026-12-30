@@ -1,0 +1,28 @@
+{
+  "findings": [
+    {
+      "location": "Main article, paragraph beginning “There was a glow of holy enthusiasm”",
+      "severity": "major",
+      "source_quote": "“traveling from place to place, in some instances thousands of miles apart”",
+      "suggested_fix": "Replace «tusenvis av mil fra hverandre» with «tusenvis av engelske miles fra hverandre» (or another wording that preserves the source distance).",
+      "translation_quote": "«noen ganger tusenvis av mil fra hverandre»"
+    },
+    {
+      "location": "Editor’s note, final paragraph",
+      "severity": "major",
+      "source_quote": "“He traveled two hundred thousand miles in forty-two countries.”",
+      "suggested_fix": "Replace «to hundre tusen mil» with «to hundre tusen engelske miles» (or another wording that preserves the source distance).",
+      "translation_quote": "«Han reiste to hundre tusen mil i førtito land.»"
+    },
+    {
+      "location": "Main article, paragraph beginning “Not easily nor soon shall I forget”",
+      "severity": "minor",
+      "source_quote": "“my loving, gracious, all-bountiful Father”",
+      "suggested_fix": "Replace «allmektige Far» with «rikelig gavmilde Far» or another rendering conveying “all-bountiful.”",
+      "translation_quote": "«min kjærlige, nådige og allmektige Far»"
+    }
+  ],
+  "outcome": "quality_rejection",
+  "reason": null,
+  "stage": "review2"
+}

@@ -5,7 +5,6 @@
   "autonomous_recovery": false,
   "base_html_sha256": null,
   "base_metadata_sha256": null,
-  "batch": "11b0334408f545ba8671e5d33623d2eb",
   "campaign": "auto-7b6003d0ed86329482c50ebb2647951fb6a770eaa0f8e522466c5afc2e0a1b2e",
   "created_at": "2026-12-04T12:24:36+00:00",
   "events": [
@@ -48,18 +47,40 @@
         },
         "total_tokens": 11913
       }
+    },
+    {
+      "model": "gpt-6-luna",
+      "stage": "review2",
+      "usage": {
+        "completion_tokens": 919,
+        "completion_tokens_details": {
+          "accepted_prediction_tokens": 0,
+          "audio_tokens": 0,
+          "reasoning_tokens": 791,
+          "rejected_prediction_tokens": 0
+        },
+        "prompt_tokens": 8038,
+        "prompt_tokens_details": {
+          "audio_tokens": 0,
+          "cache_write_tokens": 6935,
+          "cached_tokens": 1100
+        },
+        "total_tokens": 8957
+      }
     }
   ],
-  "failure_kind": "structured_response",
+  "failure": "Final review failed; a recovery continuation must pass admission",
+  "failure_kind": "quality_rejection",
   "findings": [
     {
-      "location": "HTML/metadata contract",
-      "severity": "critical",
-      "source_quote": "",
-      "suggested_fix": "HTML structure, IDs, links, or immutable attributes changed; first difference at signature[52]: source /article[1]/p[16]/sup[2] ('start', 'sup', ()); translation /article[1]/p[16] ('end', 'p')",
-      "translation_quote": ""
+      "location": "حدود العلوم الطبيعية، الفقرة الأولى",
+      "severity": "major",
+      "source_quote": "“or even the soulish parts of man”",
+      "suggested_fix": "استبدل «الجوانب النفسية لدى الإنسان» بـ«الجوانب المتعلقة بالنفس لدى الإنسان» للحفاظ على الإشارة إلى النفس لا إلى الجوانب النفسية فحسب.",
+      "translation_quote": "«أو حتى الجوانب النفسية لدى الإنسان»"
     }
   ],
+  "finished_at": "2026-12-30T11:23:14+00:00",
   "id": "a1a46e5acae2f4576fd93d7c342c8589",
   "issue_id": "5ba8507d-53a4-5863-9900-c3f62898ad44",
   "language": "ara",
@@ -148,9 +169,11 @@
     }
   },
   "protected": false,
+  "quality_score": 94,
   "rejection_reason": "Audit the full candidate against the authoritative English and substantiate each finding",
   "review_attempts": 1,
   "review_model": "gpt-6-luna",
+  "review_model_actual": "gpt-6-luna",
   "source_snapshot": "state/sources/7a29dc08d1acc6ceb87056db62e87d522aa46dea061fe18eab51356cfe6a0da7.json",
   "stage": "review2",
   "stage_budget": {
@@ -166,7 +189,7 @@
     "total_reserved_usd": 0.089668,
     "version": 1
   },
-  "status": "in_batch",
+  "status": "not_ready",
   "translation_attempts": 2,
   "translation_key": "e4fd99180c04ba94cb951b173998aafe175b2b135115de819b95899773992d8b",
   "translation_model_actual": "gpt-6-luna"

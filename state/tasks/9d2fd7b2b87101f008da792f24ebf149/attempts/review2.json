@@ -1,0 +1,32 @@
+{
+  "received_at": "2026-12-30T11:23:13+00:00",
+  "response": {
+    "content": "{\"findings\":[{\"location\":\"Article, paragraph beginning “En este número…”, book-review sentence\",\"severity\":\"minor\",\"source_quote\":\"“A challenging chapter from a book about our everyday choices fills the book review section”\",\"suggested_fix\":\"Replace “Una desafiante sección de un libro” with “Un capítulo desafiante de un libro”.\",\"translation_quote\":\"“Una desafiante sección de un libro sobre nuestras decisiones cotidianas ocupa la sección de reseñas de libros”\"}],\"findings_complete\":true,\"passed\":true,\"score\":98}",
+    "content_bytes": 545,
+    "content_evidence_truncated": false,
+    "content_sha256": "5004b6d32282cfd80f844dc7b0908f4075b1b84df412ea3e9da81750e4368bc9",
+    "finish_reason": "stop",
+    "model": "gpt-6-luna",
+    "outcome": "structured_response",
+    "provider_failure": null,
+    "usage": {
+      "completion_tokens": 735,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 603,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 3579,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 2476,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 4314
+    }
+  },
+  "review_attempts": 1,
+  "stage": "review2",
+  "translation_attempts": 2
+}

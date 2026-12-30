@@ -5,7 +5,6 @@
   "autonomous_recovery": false,
   "base_html_sha256": null,
   "base_metadata_sha256": null,
-  "batch": "11b0334408f545ba8671e5d33623d2eb",
   "campaign": "auto-7b6003d0ed86329482c50ebb2647951fb6a770eaa0f8e522466c5afc2e0a1b2e",
   "created_at": "2026-12-04T12:24:36+00:00",
   "events": [
@@ -68,18 +67,54 @@
         },
         "total_tokens": 15075
       }
+    },
+    {
+      "model": "gpt-6-luna",
+      "stage": "review2",
+      "usage": {
+        "completion_tokens": 1072,
+        "completion_tokens_details": {
+          "accepted_prediction_tokens": 0,
+          "audio_tokens": 0,
+          "reasoning_tokens": 763,
+          "rejected_prediction_tokens": 0
+        },
+        "prompt_tokens": 10247,
+        "prompt_tokens_details": {
+          "audio_tokens": 0,
+          "cache_write_tokens": 9144,
+          "cached_tokens": 1100
+        },
+        "total_tokens": 11319
+      }
     }
   ],
-  "failure_kind": "structured_response",
+  "failure": "Final review failed; a recovery continuation must pass admission",
+  "failure_kind": "quality_rejection",
   "findings": [
     {
-      "location": "Final sidebar, “The Secret of George Mueller’s Spiritual Life,” three list items",
+      "location": "Main article, paragraph beginning “There was a glow of holy enthusiasm”",
       "severity": "major",
-      "source_quote": "“Died to George Mueller: to his tastes, to his opinions, to his preferences and to his will:” and “Died to the world—its approval or censure:”",
-      "suggested_fix": "Use wording that conveys dying to one’s own self and to the world’s approval, for example: «Døde fra sitt eget jeg: fra sine ønsker, meninger, preferanser og sin vilje:» and «Døde fra verden – fra dens anerkjennelse eller kritikk:». Apply the same «døde fra» construction to the final list item.",
-      "translation_quote": "«Døde fra George Mueller: fra smakene sine, meningene sine, preferansene sine og viljen sin:» and «Døde fra verden — dens anerkjennelse eller kritikk:»"
+      "source_quote": "“traveling from place to place, in some instances thousands of miles apart”",
+      "suggested_fix": "Replace «tusenvis av mil fra hverandre» with «tusenvis av engelske miles fra hverandre» (or another wording that preserves the source distance).",
+      "translation_quote": "«noen ganger tusenvis av mil fra hverandre»"
+    },
+    {
+      "location": "Editor’s note, final paragraph",
+      "severity": "major",
+      "source_quote": "“He traveled two hundred thousand miles in forty-two countries.”",
+      "suggested_fix": "Replace «to hundre tusen mil» with «to hundre tusen engelske miles» (or another wording that preserves the source distance).",
+      "translation_quote": "«Han reiste to hundre tusen mil i førtito land.»"
+    },
+    {
+      "location": "Main article, paragraph beginning “Not easily nor soon shall I forget”",
+      "severity": "minor",
+      "source_quote": "“my loving, gracious, all-bountiful Father”",
+      "suggested_fix": "Replace «allmektige Far» with «rikelig gavmilde Far» or another rendering conveying “all-bountiful.”",
+      "translation_quote": "«min kjærlige, nådige og allmektige Far»"
     }
   ],
+  "finished_at": "2026-12-30T11:23:15+00:00",
   "id": "a30893b7d112eceff4ec5e1204e67bef",
   "issue_id": "5f14401b-358f-4995-8dfe-a5c590c7cf33",
   "language": "nob",
@@ -168,7 +203,7 @@
     }
   },
   "protected": false,
-  "quality_score": 93,
+  "quality_score": 91,
   "rejection_reason": "Audit the full candidate against the authoritative English and substantiate each finding",
   "review_attempts": 2,
   "review_model": "gpt-6-luna",
@@ -188,7 +223,7 @@
     "total_reserved_usd": 0.090889,
     "version": 1
   },
-  "status": "in_batch",
+  "status": "not_ready",
   "translation_attempts": 2,
   "translation_key": "c257eceb5cdcf9fedbd752f178442a584c847f2a0f5c9aa5adaf55a106f8592b",
   "translation_model_actual": "gpt-6-luna"

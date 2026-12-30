@@ -1,0 +1,38 @@
+{
+  "provenance": {
+    "model": "gpt-6-luna",
+    "request_id": "b1b87549-90fe-46db-b7f1-9d0670051af7",
+    "response_id": "chatcmpl-F0lvFxbVyZQjXnfD7240s38Sc8AYC",
+    "usage": {
+      "completion_tokens": 850,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 755,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 5052,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 3949,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 5902
+    }
+  },
+  "received_at": "2026-12-30T11:23:15+00:00",
+  "result": {
+    "findings": [
+      {
+        "location": "Opening Scripture quotation",
+        "severity": "minor",
+        "source_quote": "having our hearts sprinkled from an evil conscience",
+        "suggested_fix": "ہمارے دل برے ضمیر سے پاک کیے گئے ہوں",
+        "translation_quote": "ہمارے دل بدضمیر سے چھڑکے ہوئے"
+      }
+    ],
+    "findings_complete": true,
+    "passed": true,
+    "score": 97
+  }
+}

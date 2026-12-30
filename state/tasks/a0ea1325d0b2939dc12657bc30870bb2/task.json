@@ -5,7 +5,6 @@
   "autonomous_recovery": false,
   "base_html_sha256": null,
   "base_metadata_sha256": null,
-  "batch": "11b0334408f545ba8671e5d33623d2eb",
   "campaign": "auto-7b6003d0ed86329482c50ebb2647951fb6a770eaa0f8e522466c5afc2e0a1b2e",
   "created_at": "2026-12-04T12:24:36+00:00",
   "events": [
@@ -68,32 +67,40 @@
         },
         "total_tokens": 21351
       }
+    },
+    {
+      "model": "gpt-6-luna",
+      "stage": "review2",
+      "usage": {
+        "completion_tokens": 711,
+        "completion_tokens_details": {
+          "accepted_prediction_tokens": 0,
+          "audio_tokens": 0,
+          "reasoning_tokens": 512,
+          "rejected_prediction_tokens": 0
+        },
+        "prompt_tokens": 13813,
+        "prompt_tokens_details": {
+          "audio_tokens": 0,
+          "cache_write_tokens": 12710,
+          "cached_tokens": 1100
+        },
+        "total_tokens": 14524
+      }
     }
   ],
-  "failure_kind": "structured_response",
+  "failure": "Final review failed; a recovery continuation must pass admission",
+  "failure_kind": "quality_rejection",
   "findings": [
     {
-      "location": "Paragraph beginning “When I moved to Haiti in 1997” (inside item 18)",
+      "location": "نظریۂ کائنات کیا ہے؟، صنعتی دنیا والا پیراگراف",
       "severity": "major",
-      "source_quote": "“the average age was 39. By the time I came back to America in the year 2000, it had risen to 54.”",
-      "suggested_fix": "Replace both instances of “اوسط عمر” in this paragraph with “متوقع عمر” to convey life expectancy rather than average age.",
-      "translation_quote": "“اوسط عمر 39 سال تھی… تو یہ بڑھ کر 54 سال ہو گئی تھی۔”"
-    },
-    {
-      "location": "List of plants specifically mentioned in the Bible (inside item 17)",
-      "severity": "minor",
-      "source_quote": "“spikenard”",
-      "suggested_fix": "Replace “سنبل الطیب” with a conventional Urdu rendering for spikenard, such as “سنبل ہندی”.",
-      "translation_quote": "“سنبل الطیب”"
-    },
-    {
-      "location": "Revelation quotation in item 21",
-      "severity": "major",
-      "source_quote": "“and his servants shall serve him.”",
-      "suggested_fix": "Replace “اور اُس کے بندے اُس کی عبادت کریں گے” with “اور اُس کے بندے اُس کی خدمت کریں گے” to preserve the printed meaning.",
-      "translation_quote": "“اور اُس کے بندے اُس کی عبادت کریں گے۔”"
+      "source_quote": "“adopting secular humanism and the godless theory of evolution” / “their secular humanistic education”",
+      "suggested_fix": "دونوں جگہ «سیکولر انسان دوستی/انسان دوست» کے بجائے «سیکولر انسان پرستی/انسان پرستانہ» لکھیں، مثلاً: «سیکولر انسان پرستی اور خدا سے عاری نظریۂ ارتقا» اور «ان کی سیکولر انسان پرستانہ تعلیم»۔",
+      "translation_quote": "«سیکولر انسان دوستی اور خدا سے عاری نظریۂ ارتقا» / «ان کی سیکولر انسان دوست تعلیم»"
     }
   ],
+  "finished_at": "2026-12-30T11:23:14+00:00",
   "id": "a0ea1325d0b2939dc12657bc30870bb2",
   "issue_id": "5b37aca8-4c81-5079-80f9-33af1c139beb",
   "language": "urd",
@@ -182,7 +189,7 @@
     }
   },
   "protected": false,
-  "quality_score": 91,
+  "quality_score": 93,
   "rejection_reason": "Audit the full candidate against the authoritative English and substantiate each finding",
   "review_attempts": 2,
   "review_model": "gpt-6-luna",
@@ -202,7 +209,7 @@
     "total_reserved_usd": 0.129076,
     "version": 1
   },
-  "status": "in_batch",
+  "status": "not_ready",
   "translation_attempts": 2,
   "translation_key": "f9ce01e9481ef7fd15de40f092892d57626f0060453fa06f0ddfa2a9c90bc75b",
   "translation_model_actual": "gpt-6-luna"

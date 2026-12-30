@@ -5,7 +5,6 @@
   "autonomous_recovery": false,
   "base_html_sha256": null,
   "base_metadata_sha256": null,
-  "batch": "11b0334408f545ba8671e5d33623d2eb",
   "campaign": "auto-7b6003d0ed86329482c50ebb2647951fb6a770eaa0f8e522466c5afc2e0a1b2e",
   "created_at": "2026-12-04T12:24:36+00:00",
   "events": [
@@ -68,18 +67,39 @@
         },
         "total_tokens": 10599
       }
+    },
+    {
+      "model": "gpt-6-luna",
+      "stage": "review2",
+      "usage": {
+        "completion_tokens": 935,
+        "completion_tokens_details": {
+          "accepted_prediction_tokens": 0,
+          "audio_tokens": 0,
+          "reasoning_tokens": 807,
+          "rejected_prediction_tokens": 0
+        },
+        "prompt_tokens": 7099,
+        "prompt_tokens_details": {
+          "audio_tokens": 0,
+          "cache_write_tokens": 7096,
+          "cached_tokens": 0
+        },
+        "total_tokens": 8034
+      }
     }
   ],
   "failure_kind": "structured_response",
   "findings": [
     {
-      "location": "Paragraph 12",
-      "severity": "major",
-      "source_quote": "“the contempt for self-glory and the reproach of the cross”",
-      "suggested_fix": "“আত্মগৌরবকে তুচ্ছ করা এবং ক্রুশের কারণে নিন্দা ও অপমান সহ্য করা”",
-      "translation_quote": "“আত্মগৌরবের প্রতি অবজ্ঞা ও ক্রুশের নিন্দা গ্রহণ”"
+      "location": "অনুচ্ছেদ: “তুমিও যদি রাজ্যে প্রবেশ করতে চাও…”",
+      "severity": "minor",
+      "source_quote": "“worthy of all the evils that may or can befall you”",
+      "suggested_fix": "“তোমার ওপর ঘটতে পারে এমন সমস্ত মন্দের যোগ্য”",
+      "translation_quote": "“তোমার ওপর ঘটতে পারে বা ঘটবেই এমন সমস্ত মন্দের যোগ্য”"
     }
   ],
+  "finished_at": "2026-12-30T11:23:14+00:00",
   "id": "9eff49f739cd61c55609451614be72ae",
   "issue_id": "5ba8507d-53a4-5863-9900-c3f62898ad44",
   "language": "ben",
@@ -168,7 +188,7 @@
     }
   },
   "protected": false,
-  "quality_score": 93,
+  "quality_score": 99,
   "rejection_reason": "Audit the full candidate against the authoritative English and substantiate each finding",
   "review_attempts": 2,
   "review_model": "gpt-6-luna",
@@ -188,7 +208,7 @@
     "total_reserved_usd": 0.088793,
     "version": 1
   },
-  "status": "in_batch",
+  "status": "complete",
   "translation_attempts": 2,
   "translation_key": "8c6f43e949e1f0f55559b85aaf46cc1f4af646e19fca889a9944eb1b377ecb81",
   "translation_model_actual": "gpt-6-luna"

@@ -1,0 +1,21 @@
+{
+  "findings": [
+    {
+      "location": "v. 25, quoted verse",
+      "severity": "major",
+      "source_quote": "and she shall rejoice in time to come.",
+      "suggested_fix": "<p><em>Styrke og ære er hennes klær, og hun skal glede seg over tiden som kommer.</em></p>",
+      "translation_quote": "og hun ler av dagene som kommer."
+    },
+    {
+      "location": "v. 28, quoted verse",
+      "severity": "minor",
+      "source_quote": "Her children arise up, and call her blessed",
+      "suggested_fix": "<p><em>Barna hennes står opp og kaller henne velsignet; mannen hennes også, og han roser henne.</em></p>",
+      "translation_quote": "Barna hennes står opp og kaller henne lykkelig; mannen hennes også, og han roser henne."
+    }
+  ],
+  "outcome": "quality_rejection",
+  "reason": null,
+  "stage": "review2"
+}

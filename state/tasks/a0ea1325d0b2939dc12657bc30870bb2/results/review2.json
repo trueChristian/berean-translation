@@ -1,0 +1,38 @@
+{
+  "provenance": {
+    "model": "gpt-6-luna",
+    "request_id": "2cb5ca4e-efb8-4f2e-9bf7-9a08ac0ef1a3",
+    "response_id": "chatcmpl-F0lvDnCLFQVgAcycBM6PgmFX49DTa",
+    "usage": {
+      "completion_tokens": 711,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 512,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 13813,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 12710,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 14524
+    }
+  },
+  "received_at": "2026-12-30T11:23:14+00:00",
+  "result": {
+    "findings": [
+      {
+        "location": "نظریۂ کائنات کیا ہے؟، صنعتی دنیا والا پیراگراف",
+        "severity": "major",
+        "source_quote": "“adopting secular humanism and the godless theory of evolution” / “their secular humanistic education”",
+        "suggested_fix": "دونوں جگہ «سیکولر انسان دوستی/انسان دوست» کے بجائے «سیکولر انسان پرستی/انسان پرستانہ» لکھیں، مثلاً: «سیکولر انسان پرستی اور خدا سے عاری نظریۂ ارتقا» اور «ان کی سیکولر انسان پرستانہ تعلیم»۔",
+        "translation_quote": "«سیکولر انسان دوستی اور خدا سے عاری نظریۂ ارتقا» / «ان کی سیکولر انسان دوست تعلیم»"
+      }
+    ],
+    "findings_complete": true,
+    "passed": false,
+    "score": 93
+  }
+}

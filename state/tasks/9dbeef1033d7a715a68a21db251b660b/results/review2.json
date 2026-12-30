@@ -1,0 +1,38 @@
+{
+  "provenance": {
+    "model": "gpt-6-luna",
+    "request_id": "33987284-0da9-46a9-8473-aa2121990227",
+    "response_id": "chatcmpl-F0lvDEI6mmsq1tADE64O4eEq3pYh1",
+    "usage": {
+      "completion_tokens": 1330,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 1156,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 5147,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 4044,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 6477
+    }
+  },
+  "received_at": "2026-12-30T11:23:14+00:00",
+  "result": {
+    "findings": [
+      {
+        "location": "Poem, stanza beginning “For this the pleading Spirit groans”",
+        "severity": "minor",
+        "source_quote": "“For this the pleading Spirit groans, / And cries in all thy banished ones”",
+        "suggested_fix": "للحفاظ على صورة الروح الذي يتضرع ويئنّ، لا روح التضرع بوصفه مفهومًا مجردًا: «من أجل هذا يئنّ الروح المتضرّع، / ويصرخ في جميع منفييك:»",
+        "translation_quote": "«من أجل هذا يئن روح التضرع، / ويصرخ في جميع من نفيتهم:»"
+      }
+    ],
+    "findings_complete": true,
+    "passed": true,
+    "score": 97
+  }
+}

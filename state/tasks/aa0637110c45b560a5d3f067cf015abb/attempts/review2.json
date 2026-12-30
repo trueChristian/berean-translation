@@ -1,0 +1,32 @@
+{
+  "received_at": "2026-12-30T11:23:15+00:00",
+  "response": {
+    "content": "{\"findings\":[{\"location\":\"Primer bloque de la carta, párrafo que empieza «Por cierto»\",\"severity\":\"major\",\"source_quote\":\"To think all this could be avoided if only I was an obedient daughter and consigned myself to do nothing but wash the dishes and wait on daddy at home.\",\"suggested_fix\":\"Cambiar «atender a papá en casa» por «esperar a papá en casa» para conservar la idea de esperar a su padre, no de atenderlo.\",\"translation_quote\":\"«...lavar los platos y atender a papá en casa»\"}],\"findings_complete\":true,\"passed\":true,\"score\":98}",
+    "content_bytes": 551,
+    "content_evidence_truncated": false,
+    "content_sha256": "de3e65d523e35c2bed488e717e92088314c355ce42db307076d46c49a2cf8738",
+    "finish_reason": "stop",
+    "model": "gpt-6-luna",
+    "outcome": "structured_response",
+    "provider_failure": null,
+    "usage": {
+      "completion_tokens": 141,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 0,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 13309,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 12206,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 13450
+    }
+  },
+  "review_attempts": 1,
+  "stage": "review2",
+  "translation_attempts": 2
+}

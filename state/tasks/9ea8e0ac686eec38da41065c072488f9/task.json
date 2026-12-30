@@ -5,7 +5,6 @@
   "autonomous_recovery": false,
   "base_html_sha256": null,
   "base_metadata_sha256": null,
-  "batch": "11b0334408f545ba8671e5d33623d2eb",
   "campaign": "auto-7b6003d0ed86329482c50ebb2647951fb6a770eaa0f8e522466c5afc2e0a1b2e",
   "created_at": "2026-12-04T12:24:35+00:00",
   "events": [
@@ -68,60 +67,40 @@
         },
         "total_tokens": 22966
       }
+    },
+    {
+      "model": "gpt-6-luna",
+      "stage": "review2",
+      "usage": {
+        "completion_tokens": 854,
+        "completion_tokens_details": {
+          "accepted_prediction_tokens": 0,
+          "audio_tokens": 0,
+          "reasoning_tokens": 742,
+          "rejected_prediction_tokens": 0
+        },
+        "prompt_tokens": 14934,
+        "prompt_tokens_details": {
+          "audio_tokens": 0,
+          "cache_write_tokens": 13831,
+          "cached_tokens": 1100
+        },
+        "total_tokens": 15788
+      }
     }
   ],
-  "failure_kind": "structured_response",
+  "failure": "Final review failed; a recovery continuation must pass admission",
+  "failure_kind": "quality_rejection",
   "findings": [
-    {
-      "location": "잠언 31:10 인용문",
-      "severity": "major",
-      "source_quote": "“for her price is far above rubies.”",
-      "suggested_fix": "인용문을 “그 값은 루비보다 훨씬 더하니라”처럼 루비를 가리키도록 고쳐 주세요.",
-      "translation_quote": "“그 값은 진주보다 더하니라.”"
-    },
-    {
-      "location": "잠언 31:15 인용문",
-      "severity": "major",
-      "source_quote": "“and a portion to her maidens.”",
-      "suggested_fix": "여종들에게 음식을 나누어 준다는 뜻으로 고쳐 주세요. 예: “여종들에게 몫을 나누어 주며.”",
-      "translation_quote": "“여종에게 일을 정하여 맡기며.”"
-    },
-    {
-      "location": "잠언 31:19 인용문",
-      "severity": "major",
-      "source_quote": "“She layeth her hands to the spindle, and her hands hold the distaff.”",
-      "suggested_fix": "물레와 가락(실을 잣는 도구)을 손에 든다는 뜻으로 바로잡아 주세요.",
-      "translation_quote": "“손으로 솜뭉치를 들고 손가락으로 가락을 잡으며.”"
-    },
     {
       "location": "잠언 31:22 인용문",
       "severity": "major",
-      "source_quote": "“She maketh herself coverings of tapestry.”",
-      "suggested_fix": "태피스트리로 덮개를 만든다는 뜻으로 고쳐 주세요.",
-      "translation_quote": "“그는 자기를 위하여 아름다운 방석을 지으며.”"
-    },
-    {
-      "location": "잠언 31:28 인용문",
-      "severity": "major",
-      "source_quote": "“Her children arise up, and call her blessed.”",
-      "suggested_fix": "자녀들이 일어나 그녀를 복되다 한다는 뜻으로 고쳐 주세요.",
-      "translation_quote": "“그 자식들은 일어나 사례하며.”"
-    },
-    {
-      "location": "잠언 31:29 해설의 성경 참조",
-      "severity": "major",
-      "source_quote": "“2 Peter 1:57”",
-      "suggested_fix": "원문의 장·절 표기 “2 Peter 1:57”을 그대로 반영해 주세요.",
-      "translation_quote": "“베드로후서 1:5-7”"
-    },
-    {
-      "location": "잠언 31:31 인용문",
-      "severity": "major",
-      "source_quote": "“Give her of the fruit of her hands”",
-      "suggested_fix": "그녀에게 손의 열매를 주라는 명령의 뜻을 살려 주세요.",
-      "translation_quote": "“그 손의 열매가 그에게로 돌아갈 것이요.”"
+      "source_quote": "her clothing is silk and purple.",
+      "suggested_fix": "그는 자기를 위하여 태피스트리 덮개를 만들며 비단과 자색 옷을 입으며.",
+      "translation_quote": "세마포와 자색 옷을 입으며."
     }
   ],
+  "finished_at": "2026-12-30T11:23:14+00:00",
   "id": "9ea8e0ac686eec38da41065c072488f9",
   "issue_id": "5a267233-b126-4092-a82b-2cd2ed4884af",
   "language": "kor",
@@ -210,7 +189,7 @@
     }
   },
   "protected": false,
-  "quality_score": 82,
+  "quality_score": 92,
   "rejection_reason": "Audit the full candidate against the authoritative English and substantiate each finding",
   "review_attempts": 2,
   "review_model": "gpt-6-luna",
@@ -230,7 +209,7 @@
     "total_reserved_usd": 0.129308,
     "version": 1
   },
-  "status": "in_batch",
+  "status": "not_ready",
   "translation_attempts": 2,
   "translation_key": "021154e68bad210f90b82af6c2e683c06ab443860b61f717ad491da3fbfe2e55",
   "translation_model_actual": "gpt-6-luna"

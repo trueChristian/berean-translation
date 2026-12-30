@@ -1,0 +1,38 @@
+{
+  "provenance": {
+    "model": "gpt-6-luna",
+    "request_id": "fd73aca1-7c4f-4cc6-8db9-6cb16405bc55",
+    "response_id": "chatcmpl-F0lvINFMIEPoTzY5KSK54LMHzgrI1",
+    "usage": {
+      "completion_tokens": 853,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 701,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 9806,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 8703,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 10659
+    }
+  },
+  "received_at": "2026-12-30T11:23:15+00:00",
+  "result": {
+    "findings": [
+      {
+        "location": "Párrafo sobre el principio de vida de George Mueller",
+        "severity": "minor",
+        "source_quote": "“it does not become the children of God to be ostentatious in style, appointment, dress, or manner of living”",
+        "suggested_fix": "«no corresponde a los hijos de Dios ser ostentosos en su estilo, mobiliario, vestimenta ni manera de vivir»",
+        "translation_quote": "“no corresponde a los hijos de Dios ser ostentosos en su estilo, sus posesiones, su vestimenta ni su manera de vivir”"
+      }
+    ],
+    "findings_complete": true,
+    "passed": true,
+    "score": 99
+  }
+}

@@ -1,0 +1,32 @@
+{
+  "received_at": "2026-12-30T11:23:14+00:00",
+  "response": {
+    "content": "{\"findings\":[{\"location\":\"HTML, paragraph beginning “Hata hivyo, labda jambo…”\",\"severity\":\"minor\",\"source_quote\":\"“in the 21st century”\",\"suggested_fix\":\"Replace “21<sup>st</sup>” with “21” so the ordinal is rendered naturally in Kiswahili.\",\"translation_quote\":\"“katika karne ya 21<sup>st</sup>”\"}],\"findings_complete\":true,\"passed\":true,\"score\":98}",
+    "content_bytes": 373,
+    "content_evidence_truncated": false,
+    "content_sha256": "46fa15b32219f1be0b3b5abe5657d9e101daca84a65e7b096cc0626250c664ea",
+    "finish_reason": "stop",
+    "model": "gpt-6-luna",
+    "outcome": "structured_response",
+    "provider_failure": null,
+    "usage": {
+      "completion_tokens": 627,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 512,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 3776,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 2673,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 4403
+    }
+  },
+  "review_attempts": 1,
+  "stage": "review2",
+  "translation_attempts": 2
+}

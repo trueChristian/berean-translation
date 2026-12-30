@@ -1,0 +1,38 @@
+{
+  "provenance": {
+    "model": "gpt-6-luna",
+    "request_id": "80c7a291-85c1-4b6f-b7d3-e658e8b680e4",
+    "response_id": "chatcmpl-F0lvGse5kz5JNkzaQSCaOOmBxrfyo",
+    "usage": {
+      "completion_tokens": 735,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 603,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 3579,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 2476,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 4314
+    }
+  },
+  "received_at": "2026-12-30T11:23:13+00:00",
+  "result": {
+    "findings": [
+      {
+        "location": "Article, paragraph beginning “En este número…”, book-review sentence",
+        "severity": "minor",
+        "source_quote": "“A challenging chapter from a book about our everyday choices fills the book review section”",
+        "suggested_fix": "Replace “Una desafiante sección de un libro” with “Un capítulo desafiante de un libro”.",
+        "translation_quote": "“Una desafiante sección de un libro sobre nuestras decisiones cotidianas ocupa la sección de reseñas de libros”"
+      }
+    ],
+    "findings_complete": true,
+    "passed": true,
+    "score": 98
+  }
+}

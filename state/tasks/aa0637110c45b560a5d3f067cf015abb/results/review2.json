@@ -1,0 +1,38 @@
+{
+  "provenance": {
+    "model": "gpt-6-luna",
+    "request_id": "a6ddf761-773e-43ff-a63c-a9140dea64f3",
+    "response_id": "chatcmpl-F0lvJ9qpwz2Qnlzv8CBQxR46i7Fcn",
+    "usage": {
+      "completion_tokens": 141,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 0,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 13309,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 12206,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 13450
+    }
+  },
+  "received_at": "2026-12-30T11:23:15+00:00",
+  "result": {
+    "findings": [
+      {
+        "location": "Primer bloque de la carta, párrafo que empieza «Por cierto»",
+        "severity": "major",
+        "source_quote": "To think all this could be avoided if only I was an obedient daughter and consigned myself to do nothing but wash the dishes and wait on daddy at home.",
+        "suggested_fix": "Cambiar «atender a papá en casa» por «esperar a papá en casa» para conservar la idea de esperar a su padre, no de atenderlo.",
+        "translation_quote": "«...lavar los platos y atender a papá en casa»"
+      }
+    ],
+    "findings_complete": true,
+    "passed": true,
+    "score": 98
+  }
+}
