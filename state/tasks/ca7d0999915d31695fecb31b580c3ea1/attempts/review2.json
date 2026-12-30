@@ -1,0 +1,32 @@
+{
+  "received_at": "2026-12-30T15:08:51+00:00",
+  "response": {
+    "content": "{\"findings\":[{\"location\":\"Proverbios 31:22, cita bíblica\",\"severity\":\"minor\",\"source_quote\":\"She maketh herself coverings of tapestry\",\"suggested_fix\":\"Se hace coberturas de tapiz → Se hace coberturas de tapiz (or, for grammatical agreement: Se hace coberturas de tapiz → Se hace coberturas de tapiz).\",\"translation_quote\":\"Se hace coberturas de tapiz\"}],\"findings_complete\":true,\"passed\":true,\"score\":98}",
+    "content_bytes": 410,
+    "content_evidence_truncated": false,
+    "content_sha256": "e827e78a4f709f0214bc318805e0019f28e40fd78c3d762085f9fc5568b12ced",
+    "finish_reason": "stop",
+    "model": "gpt-6-luna",
+    "outcome": "structured_response",
+    "provider_failure": null,
+    "usage": {
+      "completion_tokens": 750,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 623,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 13736,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 12633,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 14486
+    }
+  },
+  "review_attempts": 2,
+  "stage": "review2",
+  "translation_attempts": 2
+}

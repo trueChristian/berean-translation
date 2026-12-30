@@ -1,0 +1,32 @@
+{
+  "received_at": "2026-12-30T15:08:53+00:00",
+  "response": {
+    "content": "{\"findings\":[{\"location\":\"HTML, paragraph beginning « Au contraire, le véritable chrétien »\",\"severity\":\"major\",\"source_quote\":\"“easy to be entreated”\",\"suggested_fix\":\"Remplacer « facile à supplier » par « accommodant » ou « facile à convaincre », selon le sens visé : un chrétien disposé à écouter et à céder, non quelqu’un qu’il est facile de supplier.\",\"translation_quote\":\"« facile à supplier »\"}],\"findings_complete\":true,\"passed\":false,\"score\":94}",
+    "content_bytes": 484,
+    "content_evidence_truncated": false,
+    "content_sha256": "e2efae4a46684ea7cf406e1b67deecebcd4379998f93739a343ee97586467469",
+    "finish_reason": "stop",
+    "model": "gpt-6-luna",
+    "outcome": "structured_response",
+    "provider_failure": null,
+    "usage": {
+      "completion_tokens": 764,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 635,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 6425,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 5322,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 7189
+    }
+  },
+  "review_attempts": 2,
+  "stage": "review2",
+  "translation_attempts": 2
+}

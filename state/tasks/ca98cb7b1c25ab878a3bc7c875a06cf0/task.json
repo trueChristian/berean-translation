@@ -5,7 +5,6 @@
   "autonomous_recovery": false,
   "base_html_sha256": null,
   "base_metadata_sha256": null,
-  "batch": "b01bcca527e54789b2c2537cd220491c",
   "campaign": "auto-7b6003d0ed86329482c50ebb2647951fb6a770eaa0f8e522466c5afc2e0a1b2e",
   "created_at": "2026-12-04T12:24:36+00:00",
   "events": [
@@ -68,18 +67,40 @@
         },
         "total_tokens": 18493
       }
+    },
+    {
+      "model": "gpt-6-luna",
+      "stage": "review2",
+      "usage": {
+        "completion_tokens": 1066,
+        "completion_tokens_details": {
+          "accepted_prediction_tokens": 0,
+          "audio_tokens": 0,
+          "reasoning_tokens": 891,
+          "rejected_prediction_tokens": 0
+        },
+        "prompt_tokens": 12086,
+        "prompt_tokens_details": {
+          "audio_tokens": 0,
+          "cache_write_tokens": 10983,
+          "cached_tokens": 1100
+        },
+        "total_tokens": 13152
+      }
     }
   ],
-  "failure_kind": "structured_response",
+  "failure": "Final review failed; a recovery continuation must pass admission",
+  "failure_kind": "quality_rejection",
   "findings": [
     {
-      "location": "Digging Deep, quotation of 2 Timothy 2:19",
+      "location": "“Size of the Garden: the Church Will Grow,” final paragraph",
       "severity": "major",
-      "source_quote": "“Let every one that nameth the name of Christ depart from iniquity.”",
-      "suggested_fix": "Translate “Christ” as “খ্রিস্ট” here, for example: “যে কেউ খ্রিস্টের নাম উচ্চারণ করে, সে অধার্মিকতা থেকে দূরে থাকুক।”",
-      "translation_quote": "“যে কেউ প্রভুর নাম উচ্চারণ করে, সে অধার্মিকতা থেকে দূরে থাকুক।”"
+      "source_quote": "“Discipling is a daily commitment that the whole body with all the gifts needs to embrace with the same mind as Christ.”",
+      "suggested_fix": "শিষ্যত্ব গড়ে তোলা হলো প্রতিদিনের অঙ্গীকার, যা সমগ্র দেহের সকল সদস্যকে খ্রিস্টের একই মনোভাব নিয়ে গ্রহণ করতে হবে।",
+      "translation_quote": "“শিষ্যত্ব হলো প্রতিদিনের অঙ্গীকার, যা সমগ্র দেহের সকল দানকে খ্রিস্টের একই মনোভাব নিয়ে গ্রহণ করতে হবে।”"
     }
   ],
+  "finished_at": "2026-12-30T15:08:51+00:00",
   "id": "ca98cb7b1c25ab878a3bc7c875a06cf0",
   "issue_id": "5f14401b-358f-4995-8dfe-a5c590c7cf33",
   "language": "ben",
@@ -188,7 +209,7 @@
     "total_reserved_usd": 0.091454,
     "version": 1
   },
-  "status": "in_batch",
+  "status": "not_ready",
   "translation_attempts": 2,
   "translation_key": "e1342296e877cd583da92cba2cd1a933be7785b834aeb91b5bc8e846a104f830",
   "translation_model_actual": "gpt-6-luna"

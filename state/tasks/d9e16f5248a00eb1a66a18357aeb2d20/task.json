@@ -5,7 +5,6 @@
   "autonomous_recovery": false,
   "base_html_sha256": null,
   "base_metadata_sha256": null,
-  "batch": "b01bcca527e54789b2c2537cd220491c",
   "campaign": "auto-7b6003d0ed86329482c50ebb2647951fb6a770eaa0f8e522466c5afc2e0a1b2e",
   "created_at": "2026-12-04T12:24:35+00:00",
   "events": [
@@ -68,18 +67,31 @@
         },
         "total_tokens": 20865
       }
+    },
+    {
+      "model": "gpt-6-luna",
+      "stage": "review2",
+      "usage": {
+        "completion_tokens": 544,
+        "completion_tokens_details": {
+          "accepted_prediction_tokens": 0,
+          "audio_tokens": 0,
+          "reasoning_tokens": 512,
+          "rejected_prediction_tokens": 0
+        },
+        "prompt_tokens": 14170,
+        "prompt_tokens_details": {
+          "audio_tokens": 0,
+          "cache_write_tokens": 13067,
+          "cached_tokens": 1100
+        },
+        "total_tokens": 14714
+      }
     }
   ],
   "failure_kind": "structured_response",
-  "findings": [
-    {
-      "location": "Sprüche 31:19, Verszitat",
-      "severity": "major",
-      "source_quote": "She layeth her hands to the spindle, and her hands hold the distaff.",
-      "suggested_fix": "Sie legt ihre Hände an die Spindel, und ihre Hände halten den Spinnrocken.",
-      "translation_quote": "Sie legt ihre Hände an den Spinnrocken, und ihre Hände halten die Spindel."
-    }
-  ],
+  "findings": [],
+  "finished_at": "2026-12-30T15:08:54+00:00",
   "id": "d9e16f5248a00eb1a66a18357aeb2d20",
   "issue_id": "5a267233-b126-4092-a82b-2cd2ed4884af",
   "language": "deu",
@@ -168,7 +180,7 @@
     }
   },
   "protected": false,
-  "quality_score": 94,
+  "quality_score": 98,
   "rejection_reason": "Audit the full candidate against the authoritative English and substantiate each finding",
   "review_attempts": 2,
   "review_model": "gpt-6-luna",
@@ -188,7 +200,7 @@
     "total_reserved_usd": 0.129295,
     "version": 1
   },
-  "status": "in_batch",
+  "status": "complete",
   "translation_attempts": 2,
   "translation_key": "021154e68bad210f90b82af6c2e683c06ab443860b61f717ad491da3fbfe2e55",
   "translation_model_actual": "gpt-6-luna"

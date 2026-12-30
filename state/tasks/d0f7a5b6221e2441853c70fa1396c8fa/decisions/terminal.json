@@ -1,0 +1,21 @@
+{
+  "findings": [
+    {
+      "location": "HTML, list of five forms of correction, item 3; paragraph beginning «Είναι πάντα χαρά…»",
+      "severity": "major",
+      "source_quote": "“To receive a spanking.” / “If the children needed a spanking, they got one right away.”",
+      "suggested_fix": "Use wording for a spanking rather than a beating in both places, e.g. «Να δέχεσαι μια ξυλιά.» and «Αν τα παιδιά χρειάζονταν μια ξυλιά, την έτρωγαν αμέσως.»",
+      "translation_quote": "«Να δέχεσαι ξυλοδαρμό.» / «Αν τα παιδιά χρειάζονταν ξυλοδαρμό, τον δέχονταν αμέσως.»"
+    },
+    {
+      "location": "HTML, paragraph beginning «Η οικογένεια του Γουίλιαμ…»",
+      "severity": "minor",
+      "source_quote": "“the usual Sunday morning meeting which were now full of life and never missed”",
+      "suggested_fix": "Clarify that the family did not miss the meeting: «…και η καθιερωμένη πρωινή συνάθροιση της Κυριακής, που τώρα ήταν γεμάτη ζωή και στην οποία δεν έλειπαν ποτέ.»",
+      "translation_quote": "«…και η καθιερωμένη πρωινή συνάθροιση της Κυριακής, που τώρα ήταν γεμάτη ζωή και δεν χανόταν ποτέ.»"
+    }
+  ],
+  "outcome": "not_ready",
+  "reason": "Final review failed; a recovery continuation must pass admission",
+  "stage": "terminal"
+}

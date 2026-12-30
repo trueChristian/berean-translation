@@ -1,0 +1,14 @@
+{
+  "findings": [
+    {
+      "location": "Insulation vs. Isolation, first sentence",
+      "severity": "major",
+      "source_quote": "“come out and be separate” in a way that God never intended.",
+      "suggested_fix": "Καθώς προσπαθούμε να ζούμε μια άγια ζωή, ευάρεστη στον Θεό, υπάρχει ο πειρασμός να «αποχωριστούμε και να ξεχωρίσουμε» με τρόπο που ο Θεός ποτέ δεν προόρισε.",
+      "translation_quote": "«βγούμε ανάμεσα στους άλλους και να ξεχωρίσουμε» με τρόπο που ο Θεός ποτέ δεν προόρισε."
+    }
+  ],
+  "outcome": "not_ready",
+  "reason": "Final review failed; a recovery continuation must pass admission",
+  "stage": "terminal"
+}

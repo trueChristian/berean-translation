@@ -1,0 +1,14 @@
+{
+  "findings": [
+    {
+      "location": "HTML, stycket med Romarbrevet 8:28",
+      "severity": "minor",
+      "source_quote": "“to them who are the called according to his purpose.”",
+      "suggested_fix": "Ändra slutet av citatet till: ”dem som är kallade enligt hans syfte.”",
+      "translation_quote": "”dem som är kallade efter hans beslut.”"
+    }
+  ],
+  "outcome": "complete",
+  "reason": null,
+  "stage": "terminal"
+}

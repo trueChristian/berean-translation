@@ -1,0 +1,14 @@
+{
+  "findings": [
+    {
+      "location": "Paragraph beginning “मेरे विश्वास की परीक्षा…”",
+      "severity": "major",
+      "source_quote": "“Expect great things from God and great things you will have.”",
+      "suggested_fix": "Replace “परमेश्वर से बड़ी बातें करने की आशा रखो, और तुम्हें बड़ी बातें मिलेंगी।” with “परमेश्वर से बड़ी-बड़ी बातों की आशा रखो, और तुम्हें बड़ी बातें मिलेंगी।”",
+      "translation_quote": "“परमेश्वर से बड़ी बातें करने की आशा रखो, और तुम्हें बड़ी बातें मिलेंगी।”"
+    }
+  ],
+  "outcome": "not_ready",
+  "reason": "Final review failed; a recovery continuation must pass admission",
+  "stage": "terminal"
+}

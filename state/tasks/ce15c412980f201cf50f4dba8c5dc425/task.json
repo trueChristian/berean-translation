@@ -5,7 +5,6 @@
   "autonomous_recovery": false,
   "base_html_sha256": null,
   "base_metadata_sha256": null,
-  "batch": "b01bcca527e54789b2c2537cd220491c",
   "campaign": "auto-7b6003d0ed86329482c50ebb2647951fb6a770eaa0f8e522466c5afc2e0a1b2e",
   "created_at": "2026-12-04T12:24:35+00:00",
   "events": [
@@ -68,25 +67,31 @@
         },
         "total_tokens": 4835
       }
+    },
+    {
+      "model": "gpt-6-luna",
+      "stage": "review2",
+      "usage": {
+        "completion_tokens": 544,
+        "completion_tokens_details": {
+          "accepted_prediction_tokens": 0,
+          "audio_tokens": 0,
+          "reasoning_tokens": 512,
+          "rejected_prediction_tokens": 0
+        },
+        "prompt_tokens": 3503,
+        "prompt_tokens_details": {
+          "audio_tokens": 0,
+          "cache_write_tokens": 2400,
+          "cached_tokens": 1100
+        },
+        "total_tokens": 4047
+      }
     }
   ],
   "failure_kind": "structured_response",
-  "findings": [
-    {
-      "location": "Paragraph 2",
-      "severity": "major",
-      "source_quote": "The Spirit-filled man is possessed by the One who has all wisdom and power.",
-      "suggested_fix": "האדם המלא ברוח נשלט בידי מי שיש בו כל החוכמה והעוצמה.",
-      "translation_quote": "האדם המלא ברוח שייך למי שיש בו כל החוכמה והעוצמה."
-    },
-    {
-      "location": "Title",
-      "severity": "minor",
-      "source_quote": "Reacting or Responding",
-      "suggested_fix": "להגיב או להשיב",
-      "translation_quote": "להגיב מתוך דחף או להשיב"
-    }
-  ],
+  "findings": [],
+  "finished_at": "2026-12-30T15:08:52+00:00",
   "id": "ce15c412980f201cf50f4dba8c5dc425",
   "issue_id": "58e5607a-c1e0-472f-9c84-1527f23cc887",
   "language": "heb",
@@ -175,7 +180,7 @@
     }
   },
   "protected": false,
-  "quality_score": 94,
+  "quality_score": 99,
   "rejection_reason": "Audit the full candidate against the authoritative English and substantiate each finding",
   "review_attempts": 2,
   "review_model": "gpt-6-luna",
@@ -195,7 +200,7 @@
     "total_reserved_usd": 0.086998,
     "version": 1
   },
-  "status": "in_batch",
+  "status": "complete",
   "translation_attempts": 2,
   "translation_key": "b49918e163cfc8e598404acd59ab00ae228678e99b2eb24c2d57351985cd1f11",
   "translation_model_actual": "gpt-6-luna"

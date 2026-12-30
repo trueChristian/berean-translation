@@ -1,0 +1,38 @@
+{
+  "provenance": {
+    "model": "gpt-6-luna",
+    "request_id": "fe533f24-5fcb-453d-9488-9ef999d0b851",
+    "response_id": "chatcmpl-F0pZAUlcy4O6mvlrGLu559nv6sBnS",
+    "usage": {
+      "completion_tokens": 937,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 810,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 5315,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 4212,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 6252
+    }
+  },
+  "received_at": "2026-12-30T15:08:53+00:00",
+  "result": {
+    "findings": [
+      {
+        "location": "Part 2, stanza beginning “In them let all mankind behold”",
+        "severity": "major",
+        "source_quote": "“Mighty their envious foes to move,”",
+        "suggested_fix": "“वे अपने ईर्ष्यालु शत्रुओं को झकझोरने में समर्थ हों,”",
+        "translation_quote": "“उनके ईर्ष्यापूर्ण दुःखों को झकझोरने में वे समर्थ हों,”"
+      }
+    ],
+    "findings_complete": true,
+    "passed": false,
+    "score": 93
+  }
+}

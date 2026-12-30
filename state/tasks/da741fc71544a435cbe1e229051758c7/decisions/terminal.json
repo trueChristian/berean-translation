@@ -1,0 +1,21 @@
+{
+  "findings": [
+    {
+      "location": "v. 11, parágrafo sobre rubis (duas ocorrências)",
+      "severity": "minor",
+      "source_quote": "“Rubies are the rarest of all gems.” / “the rubies of reverence and respect”",
+      "suggested_fix": "Use o plural masculino “os rubis” nas duas ocorrências: “Os rubis são as mais raras de todas as gemas” e “os rubis da reverência e do respeito”.",
+      "translation_quote": "“As rubis são as mais raras de todas as gemas.” / “as rubis da reverência e do respeito”"
+    },
+    {
+      "location": "v. 28, segundo parágrafo",
+      "severity": "minor",
+      "source_quote": "“The children and husband see her as one that is blessed.”",
+      "suggested_fix": "Ajuste a concordância de gênero: “Os filhos e o marido a veem como alguém abençoada.”",
+      "translation_quote": "“Os filhos e o marido a veem como alguém abençoado.”"
+    }
+  ],
+  "outcome": "complete",
+  "reason": null,
+  "stage": "terminal"
+}

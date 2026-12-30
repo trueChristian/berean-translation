@@ -1,0 +1,45 @@
+{
+  "provenance": {
+    "model": "gpt-6-luna",
+    "request_id": "1000a063-9735-4e4e-928e-07344da3d50d",
+    "response_id": "chatcmpl-F0pYMPApXIZV7V6mdsqJ78y8zSf1d",
+    "usage": {
+      "completion_tokens": 700,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 512,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 6248,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 5145,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 6948
+    }
+  },
+  "received_at": "2026-12-30T15:08:55+00:00",
+  "result": {
+    "findings": [
+      {
+        "location": "HTML, paragraph introducing the chapter on faith",
+        "severity": "minor",
+        "source_quote": "A later chapter speaks about some difficulties involving faith:",
+        "suggested_fix": "Sura ya baadaye inazungumzia baadhi ya matatizo yanayohusu imani:",
+        "translation_quote": "Sura inayofuata inazungumzia baadhi ya matatizo yanayohusu imani:"
+      },
+      {
+        "location": "HTML, quotation beginning “The very title of this chapter”",
+        "severity": "minor",
+        "source_quote": "No safe teacher of this interior life ever says",
+        "suggested_fix": "Hakuna mwalimu yeyote anayetegemewa wa maisha haya ya ndani anayesema",
+        "translation_quote": "Hakuna mwalimu salama wa maisha haya ya ndani anayesema"
+      }
+    ],
+    "findings_complete": true,
+    "passed": true,
+    "score": 97
+  }
+}

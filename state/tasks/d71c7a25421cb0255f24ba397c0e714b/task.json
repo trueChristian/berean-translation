@@ -5,7 +5,6 @@
   "autonomous_recovery": false,
   "base_html_sha256": null,
   "base_metadata_sha256": null,
-  "batch": "b01bcca527e54789b2c2537cd220491c",
   "campaign": "auto-7b6003d0ed86329482c50ebb2647951fb6a770eaa0f8e522466c5afc2e0a1b2e",
   "created_at": "2026-12-04T12:24:36+00:00",
   "events": [
@@ -68,25 +67,39 @@
         },
         "total_tokens": 9056
       }
+    },
+    {
+      "model": "gpt-6-luna",
+      "stage": "review2",
+      "usage": {
+        "completion_tokens": 785,
+        "completion_tokens_details": {
+          "accepted_prediction_tokens": 0,
+          "audio_tokens": 0,
+          "reasoning_tokens": 695,
+          "rejected_prediction_tokens": 0
+        },
+        "prompt_tokens": 6313,
+        "prompt_tokens_details": {
+          "audio_tokens": 0,
+          "cache_write_tokens": 5210,
+          "cached_tokens": 1100
+        },
+        "total_tokens": 7098
+      }
     }
   ],
   "failure_kind": "structured_response",
   "findings": [
     {
-      "location": "Article, paragraph beginning “I listen in horror…”",
-      "severity": "major",
-      "source_quote": "“young people who claim identity in Christ defame Him by cursing and dishonoring their parents”",
-      "suggested_fix": "改为：“我惊恐地听着那些自称属于基督的年轻人咒骂并羞辱自己的父母，从而诋毁祂……”",
-      "translation_quote": "“自称在基督里有身份的年轻人咒骂并羞辱祂、诋毁祂”"
-    },
-    {
-      "location": "Article, paragraph beginning “In great sorrow, I watch…”",
-      "severity": "major",
-      "source_quote": "“children grow up destitute of the knowledge of the most important Person in the entire world from the Book that can enlighten the eyes”",
-      "suggested_fix": "改为：“我看着孩子们长大，却未能从那本能使人眼目明亮的书中认识全世界最重要的那一位。”",
-      "translation_quote": "“孩子们长大，却对全世界最重要的那一位一无所知；那本能使人眼目明亮的书，他们也全然不识。”"
+      "location": "诗歌引文",
+      "severity": "minor",
+      "source_quote": "will heal their land.",
+      "suggested_fix": "将“医治他们的地”改为“医治他们的国土”。",
+      "translation_quote": "医治他们的地。"
     }
   ],
+  "finished_at": "2026-12-30T15:08:54+00:00",
   "id": "d71c7a25421cb0255f24ba397c0e714b",
   "issue_id": "5ba8507d-53a4-5863-9900-c3f62898ad44",
   "language": "cmn",
@@ -175,7 +188,7 @@
     }
   },
   "protected": false,
-  "quality_score": 88,
+  "quality_score": 99,
   "rejection_reason": "Audit the full candidate against the authoritative English and substantiate each finding",
   "review_attempts": 2,
   "review_model": "gpt-6-luna",
@@ -195,7 +208,7 @@
     "total_reserved_usd": 0.088681,
     "version": 1
   },
-  "status": "in_batch",
+  "status": "complete",
   "translation_attempts": 2,
   "translation_key": "2e102ab0cbb7c62a1dbcf54e73534964d13a3ff230d606a740033b3e7b8521b8",
   "translation_model_actual": "gpt-6-luna"

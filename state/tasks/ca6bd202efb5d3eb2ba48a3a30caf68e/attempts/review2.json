@@ -1,0 +1,32 @@
+{
+  "received_at": "2026-12-30T15:08:51+00:00",
+  "response": {
+    "content": "{\"findings\":[{\"location\":\"Article paragraph 8, John W. Gardner attribution\",\"severity\":\"major\",\"source_quote\":\"“a founding chair of Common Cause”\",\"suggested_fix\":\"«en av grunnleggerne og styrelederne i Common Cause»\",\"translation_quote\":\"«en av de første styrelederne i Common Cause»\"}],\"findings_complete\":true,\"passed\":false,\"score\":94}",
+    "content_bytes": 348,
+    "content_evidence_truncated": false,
+    "content_sha256": "35e331734c447ca01734fb8fdc32437fc28febcac413b668e1dcbe4b46f1868d",
+    "finish_reason": "stop",
+    "model": "gpt-6-luna",
+    "outcome": "structured_response",
+    "provider_failure": null,
+    "usage": {
+      "completion_tokens": 691,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 585,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 3886,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 2783,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 4577
+    }
+  },
+  "review_attempts": 2,
+  "stage": "review2",
+  "translation_attempts": 2
+}

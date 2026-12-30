@@ -1,0 +1,32 @@
+{
+  "received_at": "2026-12-30T15:08:56+00:00",
+  "response": {
+    "content": "{\"findings\":[{\"location\":\"Citation d’Apocalypse 5:9-10, bloc de citation\",\"severity\":\"major\",\"source_quote\":\"“and hast redeemed us to God by thy blood ... And hast made us unto our God kings and priests”\",\"suggested_fix\":\"Rétablir la première personne et traduire directement l’image du texte : « tu nous as rachetés pour Dieu par ton sang ... et tu as fait de nous, pour notre Dieu, des rois et des prêtres » ; supprimer « un royaume de » qui n’apparaît pas dans le texte source.\",\"translation_quote\":\"« tu as racheté pour Dieu, par ton sang, des hommes ... et tu as fait d’eux pour notre Dieu un royaume de rois et de prêtres »\"},{\"location\":\"Paragraphe commençant par « Sur qui le croyant est-il appelé à régner ? »\",\"severity\":\"minor\",\"source_quote\":\"“The government of the believer has turned upside down”\",\"suggested_fix\":\"Rendre l’idée de renversement de l’ordre de pouvoir sans laisser entendre que le gouvernement a été abattu, par exemple : « L’ordre des choses dans la vie du croyant a été bouleversé ».\",\"translation_quote\":\"« Le gouvernement du croyant a été renversé »\"}],\"findings_complete\":true,\"passed\":false,\"score\":92}",
+    "content_bytes": 1191,
+    "content_evidence_truncated": false,
+    "content_sha256": "9819bfa063117073ea471e1d0e377ee870f33e3dc7aba3a37fff7a8d4fcab8fc",
+    "finish_reason": "stop",
+    "model": "gpt-6-luna",
+    "outcome": "structured_response",
+    "provider_failure": null,
+    "usage": {
+      "completion_tokens": 929,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 623,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 6357,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 5254,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 7286
+    }
+  },
+  "review_attempts": 1,
+  "stage": "review2",
+  "translation_attempts": 2
+}

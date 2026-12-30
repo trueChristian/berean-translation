@@ -1,0 +1,38 @@
+{
+  "provenance": {
+    "model": "gpt-6-luna",
+    "request_id": "f6fc0677-3847-4eb5-a6e3-64ae38bc94ae",
+    "response_id": "chatcmpl-F0pYclvtSymKElYOw3STJO7FseLzl",
+    "usage": {
+      "completion_tokens": 920,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 752,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 17399,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 16296,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 18319
+    }
+  },
+  "received_at": "2026-12-30T15:08:53+00:00",
+  "result": {
+    "findings": [
+      {
+        "location": "Insulation vs. Isolation, first sentence",
+        "severity": "major",
+        "source_quote": "“come out and be separate” in a way that God never intended.",
+        "suggested_fix": "Καθώς προσπαθούμε να ζούμε μια άγια ζωή, ευάρεστη στον Θεό, υπάρχει ο πειρασμός να «αποχωριστούμε και να ξεχωρίσουμε» με τρόπο που ο Θεός ποτέ δεν προόρισε.",
+        "translation_quote": "«βγούμε ανάμεσα στους άλλους και να ξεχωρίσουμε» με τρόπο που ο Θεός ποτέ δεν προόρισε."
+      }
+    ],
+    "findings_complete": true,
+    "passed": false,
+    "score": 93
+  }
+}

@@ -5,7 +5,6 @@
   "autonomous_recovery": false,
   "base_html_sha256": null,
   "base_metadata_sha256": null,
-  "batch": "b01bcca527e54789b2c2537cd220491c",
   "campaign": "auto-7b6003d0ed86329482c50ebb2647951fb6a770eaa0f8e522466c5afc2e0a1b2e",
   "created_at": "2026-12-04T12:24:35+00:00",
   "events": [
@@ -68,18 +67,40 @@
         },
         "total_tokens": 27860
       }
+    },
+    {
+      "model": "gpt-6-luna",
+      "stage": "review2",
+      "usage": {
+        "completion_tokens": 920,
+        "completion_tokens_details": {
+          "accepted_prediction_tokens": 0,
+          "audio_tokens": 0,
+          "reasoning_tokens": 752,
+          "rejected_prediction_tokens": 0
+        },
+        "prompt_tokens": 17399,
+        "prompt_tokens_details": {
+          "audio_tokens": 0,
+          "cache_write_tokens": 16296,
+          "cached_tokens": 1100
+        },
+        "total_tokens": 18319
+      }
     }
   ],
-  "failure_kind": "structured_response",
+  "failure": "Final review failed; a recovery continuation must pass admission",
+  "failure_kind": "quality_rejection",
   "findings": [
     {
-      "location": "Heading “Slippery Rock Retreat”; paragraphs beginning “In the midst of this all” and “I remember very clearly when Kim agreed”; paragraph beginning “When I returned home Saturday evening”",
+      "location": "Insulation vs. Isolation, first sentence",
       "severity": "major",
-      "source_quote": "“Slippery Rock Retreat”; “a small retreat for men”; “the Slippery Rock men’s retreat”",
-      "suggested_fix": "Replace «κατασκήνωση» in these references with «πνευματική σύναξη» or another Greek term for a retreat, preserving the distinction from a camp.",
-      "translation_quote": "«Η κατασκήνωση στο Σλίπερι Ροκ»; «μια μικρή κατασκήνωση για άνδρες»; «στην κατασκήνωση ανδρών στο Σλίπερι Ροκ»"
+      "source_quote": "“come out and be separate” in a way that God never intended.",
+      "suggested_fix": "Καθώς προσπαθούμε να ζούμε μια άγια ζωή, ευάρεστη στον Θεό, υπάρχει ο πειρασμός να «αποχωριστούμε και να ξεχωρίσουμε» με τρόπο που ο Θεός ποτέ δεν προόρισε.",
+      "translation_quote": "«βγούμε ανάμεσα στους άλλους και να ξεχωρίσουμε» με τρόπο που ο Θεός ποτέ δεν προόρισε."
     }
   ],
+  "finished_at": "2026-12-30T15:08:53+00:00",
   "id": "d074d5189ab8fe7f44ba84e8c29adf7a",
   "issue_id": "5a267233-b126-4092-a82b-2cd2ed4884af",
   "language": "ell",
@@ -188,7 +209,7 @@
     "total_reserved_usd": 0.130183,
     "version": 1
   },
-  "status": "in_batch",
+  "status": "not_ready",
   "translation_attempts": 2,
   "translation_key": "ad3950c8fb523e905505b248df154799fec7f04b76ec95bde6f5b9ccc9e6c5cb",
   "translation_model_actual": "gpt-6-luna"

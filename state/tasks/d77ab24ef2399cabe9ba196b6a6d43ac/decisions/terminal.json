@@ -1,0 +1,21 @@
+{
+  "findings": [
+    {
+      "location": "Hagens størrelse: Kirken vil vokse, første avsnitt",
+      "severity": "major",
+      "source_quote": "If a man cannot disciple his own children, God’s Word makes it clear that he is not worthy to disciple His children.",
+      "suggested_fix": "Endre «...ikke er verdig til å gjøre hans barn til disipler» til «...ikke er verdig til å gjøre Guds barn til disipler» for å tydeliggjøre at det er Guds barn det siktes til.",
+      "translation_quote": "Hvis en mann ikke kan gjøre sine egne barn til disipler, gjør Guds Ord det klart at han ikke er verdig til å gjøre hans barn til disipler."
+    },
+    {
+      "location": "Testing av NPK og spormineraler i kirken; første avsnitt under overskriften og neste avsnitt",
+      "severity": "minor",
+      "source_quote": "the organic church has FHC (faith, hope, and love) ... as well as our FHC.",
+      "suggested_fix": "Bruk en konsekvent forkortelse som samsvarer med de norske ordene, for eksempel «THK (tro, håp og kjærlighet)», begge steder.",
+      "translation_quote": "den organiske kirken THT (tro, håp og kjærlighet) ... så vel som vår THT."
+    }
+  ],
+  "outcome": "not_ready",
+  "reason": "Final review failed; a recovery continuation must pass admission",
+  "stage": "terminal"
+}

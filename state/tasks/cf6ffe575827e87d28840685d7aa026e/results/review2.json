@@ -1,0 +1,45 @@
+{
+  "provenance": {
+    "model": "gpt-6-luna",
+    "request_id": "4af40aa0-68d8-45b4-a2bd-7e5762944ada",
+    "response_id": "chatcmpl-F0pYMNhaUgOezimKhKeOWylbiEuf4",
+    "usage": {
+      "completion_tokens": 1116,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 961,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 14288,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 13185,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 15404
+    }
+  },
+  "received_at": "2026-12-30T15:08:52+00:00",
+  "result": {
+    "findings": [
+      {
+        "location": "Introductory paragraph",
+        "severity": "minor",
+        "source_quote": "So many of you have requested more input for the sisters.",
+        "suggested_fix": "Многие из вас просили больше материалов для сестер.",
+        "translation_quote": "Многие из вас просили чаще обращаться к сестрам."
+      },
+      {
+        "location": "Proverbs 31:22, quoted verse",
+        "severity": "major",
+        "source_quote": "her clothing is silk and purple.",
+        "suggested_fix": "одежда ее — шелк и пурпур.",
+        "translation_quote": "виссон и пурпур — одежда ее."
+      }
+    ],
+    "findings_complete": true,
+    "passed": false,
+    "score": 93
+  }
+}

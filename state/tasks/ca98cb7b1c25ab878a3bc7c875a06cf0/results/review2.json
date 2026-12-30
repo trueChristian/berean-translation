@@ -1,0 +1,38 @@
+{
+  "provenance": {
+    "model": "gpt-6-luna",
+    "request_id": "1888655d-9445-4015-9db9-f54b20a8a499",
+    "response_id": "chatcmpl-F0pYRbPXE5VJHNkFGEQDLcR87YvE9",
+    "usage": {
+      "completion_tokens": 1066,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 891,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 12086,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 10983,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 13152
+    }
+  },
+  "received_at": "2026-12-30T15:08:51+00:00",
+  "result": {
+    "findings": [
+      {
+        "location": "“Size of the Garden: the Church Will Grow,” final paragraph",
+        "severity": "major",
+        "source_quote": "“Discipling is a daily commitment that the whole body with all the gifts needs to embrace with the same mind as Christ.”",
+        "suggested_fix": "শিষ্যত্ব গড়ে তোলা হলো প্রতিদিনের অঙ্গীকার, যা সমগ্র দেহের সকল সদস্যকে খ্রিস্টের একই মনোভাব নিয়ে গ্রহণ করতে হবে।",
+        "translation_quote": "“শিষ্যত্ব হলো প্রতিদিনের অঙ্গীকার, যা সমগ্র দেহের সকল দানকে খ্রিস্টের একই মনোভাব নিয়ে গ্রহণ করতে হবে।”"
+      }
+    ],
+    "findings_complete": true,
+    "passed": false,
+    "score": 94
+  }
+}

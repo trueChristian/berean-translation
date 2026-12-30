@@ -5,7 +5,6 @@
   "autonomous_recovery": false,
   "base_html_sha256": null,
   "base_metadata_sha256": null,
-  "batch": "b01bcca527e54789b2c2537cd220491c",
   "campaign": "auto-7b6003d0ed86329482c50ebb2647951fb6a770eaa0f8e522466c5afc2e0a1b2e",
   "created_at": "2026-12-04T12:24:36+00:00",
   "events": [
@@ -68,18 +67,40 @@
         },
         "total_tokens": 15745
       }
+    },
+    {
+      "model": "gpt-6-luna",
+      "stage": "review2",
+      "usage": {
+        "completion_tokens": 1372,
+        "completion_tokens_details": {
+          "accepted_prediction_tokens": 0,
+          "audio_tokens": 0,
+          "reasoning_tokens": 1214,
+          "rejected_prediction_tokens": 0
+        },
+        "prompt_tokens": 10694,
+        "prompt_tokens_details": {
+          "audio_tokens": 0,
+          "cache_write_tokens": 9591,
+          "cached_tokens": 1100
+        },
+        "total_tokens": 12066
+      }
     }
   ],
-  "failure_kind": "structured_response",
+  "failure": "Final review failed; a recovery continuation must pass admission",
+  "failure_kind": "quality_rejection",
   "findings": [
     {
-      "location": "الفقرة التي تبدأ بـ«يفضل كثيرون اعتباره مجرد جريمة صغيرة بحق الجسد»",
+      "location": "Paragraph beginning «يفضل كثيرون اعتباره…», quotation Proverbs 23:20-21",
       "severity": "major",
-      "source_quote": "“…men shall be … lovers of pleasures more than lovers of God –2 Timothy 3:2-4.”",
-      "suggested_fix": "استبدل «محبين للذات أكثر من محبتهم لله» بـ«محبين للملذات أكثر من محبتهم لله» في الاقتباس.",
-      "translation_quote": "«…يكون الناس … محبين للذات أكثر من محبتهم لله» – تيموثاوس الثانية 3:2-4."
+      "source_quote": "“Be not among winebibbers; among riotous eaters of flesh”",
+      "suggested_fix": "استبدل «بين المتلفين أجسادهم» بـ«بين المسرفين في أكل اللحم» أو صياغة عربية تنقل معنى الإفراط في أكل اللحم.",
+      "translation_quote": "«لا تكن بين شَرّابي الخمر، بين المتلفين أجسادهم»"
     }
   ],
+  "finished_at": "2026-12-30T15:08:51+00:00",
   "id": "c9177ec63328bd2a73985b757c3ead48",
   "issue_id": "5b37aca8-4c81-5079-80f9-33af1c139beb",
   "language": "ara",
@@ -168,7 +189,7 @@
     }
   },
   "protected": false,
-  "quality_score": 94,
+  "quality_score": 93,
   "rejection_reason": "Audit the full candidate against the authoritative English and substantiate each finding",
   "review_attempts": 2,
   "review_model": "gpt-6-luna",
@@ -188,7 +209,7 @@
     "total_reserved_usd": 0.09125,
     "version": 1
   },
-  "status": "in_batch",
+  "status": "not_ready",
   "translation_attempts": 2,
   "translation_key": "bd40a9523cf519f30d85756c6747a5088d61985678d02375aeeedb3e823b6512",
   "translation_model_actual": "gpt-6-luna"

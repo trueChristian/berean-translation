@@ -1,0 +1,21 @@
+{
+  "findings": [
+    {
+      "location": "HTML, paragraph introducing the chapter on faith",
+      "severity": "minor",
+      "source_quote": "A later chapter speaks about some difficulties involving faith:",
+      "suggested_fix": "Sura ya baadaye inazungumzia baadhi ya matatizo yanayohusu imani:",
+      "translation_quote": "Sura inayofuata inazungumzia baadhi ya matatizo yanayohusu imani:"
+    },
+    {
+      "location": "HTML, quotation beginning “The very title of this chapter”",
+      "severity": "minor",
+      "source_quote": "No safe teacher of this interior life ever says",
+      "suggested_fix": "Hakuna mwalimu yeyote anayetegemewa wa maisha haya ya ndani anayesema",
+      "translation_quote": "Hakuna mwalimu salama wa maisha haya ya ndani anayesema"
+    }
+  ],
+  "outcome": "complete",
+  "reason": null,
+  "stage": "terminal"
+}

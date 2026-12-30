@@ -1,0 +1,21 @@
+{
+  "findings": [
+    {
+      "location": "Article paragraph beginning “Dans son livre, Smith relate…”",
+      "severity": "minor",
+      "source_quote": "“first hand journal accounts and news reports”",
+      "suggested_fix": "Remplacer par « des récits de journaux et des reportages de première main » pour préserver l’idée de récits consignés dans des journaux, sans suggérer des journaux intimes.",
+      "translation_quote": "« des récits tirés de journaux intimes et de reportages de première main »"
+    },
+    {
+      "location": "Article paragraph beginning “Smith s’adresse directement à l’Église…”",
+      "severity": "minor",
+      "source_quote": "“its lack of soul travail”",
+      "suggested_fix": "Remplacer « son manque de souffrance d’âme » par « son manque de travail de l’âme » ou une formulation équivalente qui conserve l’idée de lutte spirituelle fervente.",
+      "translation_quote": "« son manque de souffrance d’âme »"
+    }
+  ],
+  "outcome": "complete",
+  "reason": null,
+  "stage": "terminal"
+}

@@ -5,7 +5,6 @@
   "autonomous_recovery": false,
   "base_html_sha256": null,
   "base_metadata_sha256": null,
-  "batch": "b01bcca527e54789b2c2537cd220491c",
   "campaign": "auto-7b6003d0ed86329482c50ebb2647951fb6a770eaa0f8e522466c5afc2e0a1b2e",
   "created_at": "2026-12-04T12:24:35+00:00",
   "events": [
@@ -68,25 +67,46 @@
         },
         "total_tokens": 9751
       }
+    },
+    {
+      "model": "gpt-6-luna",
+      "stage": "review2",
+      "usage": {
+        "completion_tokens": 960,
+        "completion_tokens_details": {
+          "accepted_prediction_tokens": 0,
+          "audio_tokens": 0,
+          "reasoning_tokens": 761,
+          "rejected_prediction_tokens": 0
+        },
+        "prompt_tokens": 6782,
+        "prompt_tokens_details": {
+          "audio_tokens": 0,
+          "cache_write_tokens": 5679,
+          "cached_tokens": 1100
+        },
+        "total_tokens": 7742
+      }
     }
   ],
   "failure_kind": "structured_response",
   "findings": [
     {
-      "location": "Paragraaf over de geboorte van Julia’s vierde kind",
-      "severity": "major",
-      "source_quote": "“our stateside midwife helped deliver a healthy baby boy”",
-      "suggested_fix": "Vervang “onze verloskundige thuis” door “onze verloskundige in de Verenigde Staten”, zodat duidelijk blijft dat het om de in de VS gevestigde verloskundige gaat.",
-      "translation_quote": "“waar onze verloskundige thuis hielp bij de geboorte van een gezonde zoon”"
+      "location": "HTML, paragraph beginning “Onze tijd in Haïti”",
+      "severity": "minor",
+      "source_quote": "“Being able to preach in nearly any church, and to a captive audience”",
+      "suggested_fix": "Vervang “voor een aandachtig gehoor” door “voor een gehoor dat niet zomaar weg kon” (of een andere passende weergave van “captive audience”).",
+      "translation_quote": "“in vrijwel elke kerk zou kunnen preken, en voor een aandachtig gehoor”"
     },
     {
-      "location": "Paragraaf over de gelijkenis van de schat in de akker",
+      "location": "HTML, poem, second line",
       "severity": "minor",
-      "source_quote": "“he then will go away feeling rejected”",
-      "suggested_fix": "Vervang “teleurgesteld weggaan” door “zich afgewezen voelen en weggaan”.",
-      "translation_quote": "“zal hij vervolgens teleurgesteld weggaan”"
+      "source_quote": "“Not to the swift is the race.”",
+      "suggested_fix": "Vervang “de race” door “de wedloop”.",
+      "translation_quote": "“Niet aan de snellen de race.”"
     }
   ],
+  "finished_at": "2026-12-30T15:08:56+00:00",
   "id": "e18575cd70f1247e7cacc7d4276f1e76",
   "issue_id": "5b37aca8-4c81-5079-80f9-33af1c139beb",
   "language": "nld",
@@ -175,7 +195,7 @@
     }
   },
   "protected": false,
-  "quality_score": 93,
+  "quality_score": 98,
   "rejection_reason": "Audit the full candidate against the authoritative English and substantiate each finding",
   "review_attempts": 2,
   "review_model": "gpt-6-luna",
@@ -195,7 +215,7 @@
     "total_reserved_usd": 0.089099,
     "version": 1
   },
-  "status": "in_batch",
+  "status": "complete",
   "translation_attempts": 2,
   "translation_key": "7d58362ec63d24882d6bf00d5552cb5923098a1e3f76f478580498944f689acc",
   "translation_model_actual": "gpt-6-luna"

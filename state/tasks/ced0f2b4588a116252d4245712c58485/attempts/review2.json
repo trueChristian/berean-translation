@@ -1,0 +1,32 @@
+{
+  "received_at": "2026-12-30T15:08:52+00:00",
+  "response": {
+    "content": "{\"findings\":[{\"location\":\"Paragraph beginning “मेरे विश्वास की परीक्षा…”\",\"severity\":\"major\",\"source_quote\":\"“Expect great things from God and great things you will have.”\",\"suggested_fix\":\"Replace “परमेश्वर से बड़ी बातें करने की आशा रखो, और तुम्हें बड़ी बातें मिलेंगी।” with “परमेश्वर से बड़ी-बड़ी बातों की आशा रखो, और तुम्हें बड़ी बातें मिलेंगी।”\",\"translation_quote\":\"“परमेश्वर से बड़ी बातें करने की आशा रखो, और तुम्हें बड़ी बातें मिलेंगी।”\"}],\"findings_complete\":true,\"passed\":false,\"score\":97}",
+    "content_bytes": 902,
+    "content_evidence_truncated": false,
+    "content_sha256": "e8dab35e01834bc9ef35f0c7d70893ba1113170c349e905a77cbaa42b73e235c",
+    "finish_reason": "stop",
+    "model": "gpt-6-luna",
+    "outcome": "structured_response",
+    "provider_failure": null,
+    "usage": {
+      "completion_tokens": 1068,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 911,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 10882,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 9779,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 11950
+    }
+  },
+  "review_attempts": 2,
+  "stage": "review2",
+  "translation_attempts": 2
+}

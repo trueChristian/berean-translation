@@ -1,0 +1,14 @@
+{
+  "findings": [
+    {
+      "location": "Абзац о сострадании",
+      "severity": "minor",
+      "source_quote": "“It requires empathy, which is directed toward understanding others.”",
+      "suggested_fix": "«Оно требует эмпатии, направленной на понимание других» (или «сопереживания»).",
+      "translation_quote": "«Оно требует сочувствия, направленного на понимание других»"
+    }
+  ],
+  "outcome": "quality_pass",
+  "reason": null,
+  "stage": "review2"
+}

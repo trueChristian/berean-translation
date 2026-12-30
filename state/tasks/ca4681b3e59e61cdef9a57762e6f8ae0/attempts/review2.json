@@ -1,0 +1,32 @@
+{
+  "received_at": "2026-12-30T15:08:51+00:00",
+  "response": {
+    "content": "{\"findings\":[{\"location\":\"HTML, stycket med Romarbrevet 8:28\",\"severity\":\"minor\",\"source_quote\":\"“to them who are the called according to his purpose.”\",\"suggested_fix\":\"Ändra slutet av citatet till: ”dem som är kallade enligt hans syfte.”\",\"translation_quote\":\"”dem som är kallade efter hans beslut.”\"}],\"findings_complete\":true,\"passed\":true,\"score\":98}",
+    "content_bytes": 370,
+    "content_evidence_truncated": false,
+    "content_sha256": "ca8d2f342a30e0194c098f1ad1562e7a5a930e2aac1b5f90f4b6482138983de9",
+    "finish_reason": "stop",
+    "model": "gpt-6-luna",
+    "outcome": "structured_response",
+    "provider_failure": null,
+    "usage": {
+      "completion_tokens": 542,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 433,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 7675,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 6572,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 8217
+    }
+  },
+  "review_attempts": 2,
+  "stage": "review2",
+  "translation_attempts": 2
+}

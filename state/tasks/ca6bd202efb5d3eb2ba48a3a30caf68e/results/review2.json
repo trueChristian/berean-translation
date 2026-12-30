@@ -1,0 +1,38 @@
+{
+  "provenance": {
+    "model": "gpt-6-luna",
+    "request_id": "34a714f5-6361-480c-8f70-8ee419a4ec61",
+    "response_id": "chatcmpl-F0pYYtR6hWuIJZt87lKfoHCpOXsqJ",
+    "usage": {
+      "completion_tokens": 691,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 585,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 3886,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 2783,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 4577
+    }
+  },
+  "received_at": "2026-12-30T15:08:51+00:00",
+  "result": {
+    "findings": [
+      {
+        "location": "Article paragraph 8, John W. Gardner attribution",
+        "severity": "major",
+        "source_quote": "“a founding chair of Common Cause”",
+        "suggested_fix": "«en av grunnleggerne og styrelederne i Common Cause»",
+        "translation_quote": "«en av de første styrelederne i Common Cause»"
+      }
+    ],
+    "findings_complete": true,
+    "passed": false,
+    "score": 94
+  }
+}

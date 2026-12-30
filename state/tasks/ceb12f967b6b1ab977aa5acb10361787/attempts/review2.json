@@ -1,0 +1,32 @@
+{
+  "received_at": "2026-12-30T15:08:52+00:00",
+  "response": {
+    "content": "{\"findings\":[{\"location\":\"Part 2, stanza beginning “O make them of one soul and heart”\",\"severity\":\"major\",\"source_quote\":\"“The all-conforming mind impart”\",\"suggested_fix\":\"“সবকিছুর সঙ্গে সামঞ্জস্যপূর্ণ মন দাও” বদলে “তোমার ইচ্ছার সঙ্গে সম্পূর্ণ সঙ্গতিপূর্ণ মন দাও” লিখুন।\",\"translation_quote\":\"“সবকিছুর সঙ্গে সামঞ্জস্যপূর্ণ মন দাও”\"},{\"location\":\"Part 2, stanza beginning “Mighty their envious woes to move”\",\"severity\":\"major\",\"source_quote\":\"“Mighty their envious woes to move”\",\"suggested_fix\":\"“তাদের ঈর্ষাকাতর দুঃখগুলোকে প্রবলভাবে আন্দোলিত করে” বদলে এমনভাবে লিখুন যাতে বোঝায় যে তাদের জীবন ঈর্ষা জাগানোর মতো শক্তিশালী, যেমন “তাদের জীবন ঈর্ষা জাগাতে প্রবল”।\",\"translation_quote\":\"“তাদের ঈর্ষাকাতর দুঃখগুলোকে প্রবলভাবে আন্দোলিত করে”\"},{\"location\":\"Part 2, stanza beginning “Lord, if I now thy drawings feel”\",\"severity\":\"minor\",\"source_quote\":\"“Confirm the prayer, the seal impart”\",\"suggested_fix\":\"“এই প্রার্থনা নিশ্চিত করো, মুদ্রা দাও” বদলে “প্রার্থনাটি নিশ্চিত করো, তোমার নিশ্চয়তার মোহর দাও” লিখুন।\",\"translation_quote\":\"“এই প্রার্থনা নিশ্চিত করো, মুদ্রা দাও”\"}],\"findings_complete\":true,\"passed\":false,\"score\":92}",
+    "content_bytes": 1991,
+    "content_evidence_truncated": false,
+    "content_sha256": "86b2fad560c92807c6b2ac09e818cc5c089f49485568db244f9d18d1a59a6e96",
+    "finish_reason": "stop",
+    "model": "gpt-6-luna",
+    "outcome": "structured_response",
+    "provider_failure": null,
+    "usage": {
+      "completion_tokens": 1026,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 664,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 5429,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 5426,
+        "cached_tokens": 0
+      },
+      "total_tokens": 6455
+    }
+  },
+  "review_attempts": 2,
+  "stage": "review2",
+  "translation_attempts": 2
+}

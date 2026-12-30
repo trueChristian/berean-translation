@@ -1,0 +1,32 @@
+{
+  "received_at": "2026-12-30T15:08:55+00:00",
+  "response": {
+    "content": "{\"findings\":[{\"location\":\"Τελικό απόσπασμα, Λουκάς 12:32\",\"severity\":\"minor\",\"source_quote\":\"“Fear not, little flock; for it is your Father’s good pleasure to give you the kingdom.”\",\"suggested_fix\":\"Μη φοβάστε, μικρό ποίμνιο, γιατί ο Πατέρας σας ευδόκησε να σας δώσει τη βασιλεία.\",\"translation_quote\":\"Μη φοβάσαι, μικρό ποίμνιο, γιατί ο Πατέρας σας ευδόκησε να σας δώσει τη βασιλεία.\"}],\"findings_complete\":true,\"passed\":true,\"score\":98}",
+    "content_bytes": 596,
+    "content_evidence_truncated": false,
+    "content_sha256": "ad8e00a54fc839c3e1b108089a04d71401bfb608758a7943e664f5d1bc0cec07",
+    "finish_reason": "stop",
+    "model": "gpt-6-luna",
+    "outcome": "structured_response",
+    "provider_failure": null,
+    "usage": {
+      "completion_tokens": 932,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 768,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 9468,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 8365,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 10400
+    }
+  },
+  "review_attempts": 2,
+  "stage": "review2",
+  "translation_attempts": 2
+}

@@ -1,0 +1,45 @@
+{
+  "provenance": {
+    "model": "gpt-6-luna",
+    "request_id": "57063ff3-21a0-4a41-b73a-55c44c6359fd",
+    "response_id": "chatcmpl-F0pYMmr0KQ9uF7GYcUE1yBbaotg8e",
+    "usage": {
+      "completion_tokens": 887,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 683,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 4552,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 3449,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 5439
+    }
+  },
+  "received_at": "2026-12-30T15:08:54+00:00",
+  "result": {
+    "findings": [
+      {
+        "location": "사형수 수용동에 관한 편지, 첫 문단",
+        "severity": "minor",
+        "source_quote": "I think my niece in Louisiana had it sent to me.",
+        "suggested_fix": "루이지애나에 사는 조카딸이 제게 보내 준 것 같습니다.",
+        "translation_quote": "루이지애나에 사는 조카딸이 제게 구독을 보내 준 것 같습니다."
+      },
+      {
+        "location": "사형수 수용동에 관한 편지, 첫 문단",
+        "severity": "minor",
+        "source_quote": "I have been on Death Row for five years now.",
+        "suggested_fix": "저는 이제 사형수 수용동에서 5년째 지내고 있습니다.",
+        "translation_quote": "저는 이제 사형수 수용동에서 5년을 보냈습니다."
+      }
+    ],
+    "findings_complete": true,
+    "passed": true,
+    "score": 97
+  }
+}

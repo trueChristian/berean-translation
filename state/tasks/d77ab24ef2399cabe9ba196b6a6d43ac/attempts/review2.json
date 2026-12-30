@@ -1,0 +1,32 @@
+{
+  "received_at": "2026-12-30T15:08:54+00:00",
+  "response": {
+    "content": "{\"findings\":[{\"location\":\"Hagens størrelse: Kirken vil vokse, første avsnitt\",\"severity\":\"major\",\"source_quote\":\"If a man cannot disciple his own children, God’s Word makes it clear that he is not worthy to disciple His children.\",\"suggested_fix\":\"Endre «...ikke er verdig til å gjøre hans barn til disipler» til «...ikke er verdig til å gjøre Guds barn til disipler» for å tydeliggjøre at det er Guds barn det siktes til.\",\"translation_quote\":\"Hvis en mann ikke kan gjøre sine egne barn til disipler, gjør Guds Ord det klart at han ikke er verdig til å gjøre hans barn til disipler.\"},{\"location\":\"Testing av NPK og spormineraler i kirken; første avsnitt under overskriften og neste avsnitt\",\"severity\":\"minor\",\"source_quote\":\"the organic church has FHC (faith, hope, and love) ... as well as our FHC.\",\"suggested_fix\":\"Bruk en konsekvent forkortelse som samsvarer med de norske ordene, for eksempel «THK (tro, håp og kjærlighet)», begge steder.\",\"translation_quote\":\"den organiske kirken THT (tro, håp og kjærlighet) ... så vel som vår THT.\"}],\"findings_complete\":true,\"passed\":false,\"score\":93}",
+    "content_bytes": 1124,
+    "content_evidence_truncated": false,
+    "content_sha256": "6f3dcd16d4120f3b138455624f0c03f3b19feca61e4d53d6110144d64994a07a",
+    "finish_reason": "stop",
+    "model": "gpt-6-luna",
+    "outcome": "structured_response",
+    "provider_failure": null,
+    "usage": {
+      "completion_tokens": 921,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 615,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 11091,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 9988,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 12012
+    }
+  },
+  "review_attempts": 1,
+  "stage": "review2",
+  "translation_attempts": 2
+}

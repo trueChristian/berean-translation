@@ -5,7 +5,6 @@
   "autonomous_recovery": false,
   "base_html_sha256": null,
   "base_metadata_sha256": null,
-  "batch": "b01bcca527e54789b2c2537cd220491c",
   "campaign": "auto-7b6003d0ed86329482c50ebb2647951fb6a770eaa0f8e522466c5afc2e0a1b2e",
   "created_at": "2026-12-04T12:24:35+00:00",
   "events": [
@@ -68,46 +67,39 @@
         },
         "total_tokens": 20792
       }
+    },
+    {
+      "model": "gpt-6-luna",
+      "stage": "review2",
+      "usage": {
+        "completion_tokens": 656,
+        "completion_tokens_details": {
+          "accepted_prediction_tokens": 0,
+          "audio_tokens": 0,
+          "reasoning_tokens": 512,
+          "rejected_prediction_tokens": 0
+        },
+        "prompt_tokens": 14036,
+        "prompt_tokens_details": {
+          "audio_tokens": 0,
+          "cache_write_tokens": 12933,
+          "cached_tokens": 1100
+        },
+        "total_tokens": 14692
+      }
     }
   ],
   "failure_kind": "structured_response",
   "findings": [
     {
-      "location": "箴言31:10，引文",
-      "severity": "major",
-      "source_quote": "for her price is far above rubies.",
-      "suggested_fix": "将“她的价值远胜过珍珠”改为“她的价值远胜过红宝石”。",
-      "translation_quote": "她的价值远胜过珍珠。"
-    },
-    {
-      "location": "箴言31:15，引文",
-      "severity": "major",
-      "source_quote": "and a portion to her maidens.",
-      "suggested_fix": "将“也分派工作给使女”改为“也把一份食物分给使女”，以表达给使女分配食物的意思。",
-      "translation_quote": "也分派工作给使女。"
-    },
-    {
-      "location": "箴言31:19，引文",
-      "severity": "major",
-      "source_quote": "her hands hold the distaff.",
-      "suggested_fix": "将“手把纺线车”改为“手拿纺锤架”（或其他准确表达“distaff”的说法）。",
-      "translation_quote": "她伸手拿着捻线竿，手把纺线车。"
-    },
-    {
-      "location": "箴言31:22，引文",
-      "severity": "major",
-      "source_quote": "her clothing is silk and purple.",
-      "suggested_fix": "将“她的衣服是细麻和紫色布做的”改为“她的衣服是丝绸和紫色布料做的”。",
-      "translation_quote": "她为自己制作绣花毯子；她的衣服是细麻和紫色布做的。"
-    },
-    {
-      "location": "箴言31:27，引文",
-      "severity": "major",
-      "source_quote": "She looketh well to the ways of her household",
-      "suggested_fix": "将“她观察家务”改为“她悉心照料家中的事务”或“她看顾家中的一切”。",
-      "translation_quote": "她观察家务，并不吃闲饭。"
+      "location": "箴言第27节的解释段",
+      "severity": "minor",
+      "source_quote": "“Looketh” in this verse means: to peer into the distance",
+      "suggested_fix": "将“本节中的‘观察’意为”改为“本节中的‘悉心照料’意为”，使所解释的词与本节译文一致。",
+      "translation_quote": "本节中的“观察”意为：眺望远方，看顾自己的家人，以及上帝安排在我们家中的其他人。"
     }
   ],
+  "finished_at": "2026-12-30T15:08:54+00:00",
   "id": "d7bd4174cdec080c4eef5ce021f8761d",
   "issue_id": "5a267233-b126-4092-a82b-2cd2ed4884af",
   "language": "cmn",
@@ -196,7 +188,7 @@
     }
   },
   "protected": false,
-  "quality_score": 88,
+  "quality_score": 99,
   "rejection_reason": "Audit the full candidate against the authoritative English and substantiate each finding",
   "review_attempts": 2,
   "review_model": "gpt-6-luna",
@@ -216,7 +208,7 @@
     "total_reserved_usd": 0.129315,
     "version": 1
   },
-  "status": "in_batch",
+  "status": "complete",
   "translation_attempts": 2,
   "translation_key": "021154e68bad210f90b82af6c2e683c06ab443860b61f717ad491da3fbfe2e55",
   "translation_model_actual": "gpt-6-luna"

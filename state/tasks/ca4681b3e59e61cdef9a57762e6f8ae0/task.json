@@ -5,7 +5,6 @@
   "autonomous_recovery": false,
   "base_html_sha256": null,
   "base_metadata_sha256": null,
-  "batch": "b01bcca527e54789b2c2537cd220491c",
   "campaign": "auto-7b6003d0ed86329482c50ebb2647951fb6a770eaa0f8e522466c5afc2e0a1b2e",
   "created_at": "2026-12-04T12:24:36+00:00",
   "events": [
@@ -68,25 +67,39 @@
         },
         "total_tokens": 11186
       }
+    },
+    {
+      "model": "gpt-6-luna",
+      "stage": "review2",
+      "usage": {
+        "completion_tokens": 542,
+        "completion_tokens_details": {
+          "accepted_prediction_tokens": 0,
+          "audio_tokens": 0,
+          "reasoning_tokens": 433,
+          "rejected_prediction_tokens": 0
+        },
+        "prompt_tokens": 7675,
+        "prompt_tokens_details": {
+          "audio_tokens": 0,
+          "cache_write_tokens": 6572,
+          "cached_tokens": 1100
+        },
+        "total_tokens": 8217
+      }
     }
   ],
   "failure_kind": "structured_response",
   "findings": [
     {
-      "location": "Conclusion, final paragraph",
-      "severity": "major",
-      "source_quote": "A wise Heavenly Father tempered Samuel’s brilliant mind with the rigors of poverty and prairie life",
-      "suggested_fix": "En vis himmelsk Fader härdade Samuels briljanta sinne genom fattigdomens och prärielivets strapatser och förberedde därigenom ett hederskärl, ödmjukt men levande av talang och förmåga.",
-      "translation_quote": "En vis himmelsk Fader jämnade ut Samuels briljanta sinne med fattigdomens och prärielivets strapatser"
-    },
-    {
-      "location": "Paragraph beginning “Father and mother were warm-hearted”",
+      "location": "HTML, stycket med Romarbrevet 8:28",
       "severity": "minor",
-      "source_quote": "They served the Lord with all of their heart, mind, soul, and strength.",
-      "suggested_fix": "De tjänade Herren av hela sitt hjärta, hela sitt sinne, hela sin själ och hela sin kraft.",
-      "translation_quote": "De tjänade Herren av hela sitt hjärta, hela sin själ och hela sin kraft."
+      "source_quote": "“to them who are the called according to his purpose.”",
+      "suggested_fix": "Ändra slutet av citatet till: ”dem som är kallade enligt hans syfte.”",
+      "translation_quote": "”dem som är kallade efter hans beslut.”"
     }
   ],
+  "finished_at": "2026-12-30T15:08:51+00:00",
   "id": "ca4681b3e59e61cdef9a57762e6f8ae0",
   "issue_id": "5f14401b-358f-4995-8dfe-a5c590c7cf33",
   "language": "swe",
@@ -175,7 +188,7 @@
     }
   },
   "protected": false,
-  "quality_score": 93,
+  "quality_score": 98,
   "rejection_reason": "Audit the full candidate against the authoritative English and substantiate each finding",
   "review_attempts": 2,
   "review_model": "gpt-6-luna",
@@ -195,7 +208,7 @@
     "total_reserved_usd": 0.089565,
     "version": 1
   },
-  "status": "in_batch",
+  "status": "complete",
   "translation_attempts": 2,
   "translation_key": "9f85c813e8631d480d043f6a51a33c08557885370df963640cdcb02485da9c3f",
   "translation_model_actual": "gpt-6-luna"

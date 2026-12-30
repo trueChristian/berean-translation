@@ -1,0 +1,45 @@
+{
+  "provenance": {
+    "model": "gpt-6-luna",
+    "request_id": "acb7ddd3-54f4-492f-af58-2dba6ed3acad",
+    "response_id": "chatcmpl-F0pYcI0EdPpJfBo4i2YN1fie9WgGg",
+    "usage": {
+      "completion_tokens": 960,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 761,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 6782,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 5679,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 7742
+    }
+  },
+  "received_at": "2026-12-30T15:08:56+00:00",
+  "result": {
+    "findings": [
+      {
+        "location": "HTML, paragraph beginning “Onze tijd in Haïti”",
+        "severity": "minor",
+        "source_quote": "“Being able to preach in nearly any church, and to a captive audience”",
+        "suggested_fix": "Vervang “voor een aandachtig gehoor” door “voor een gehoor dat niet zomaar weg kon” (of een andere passende weergave van “captive audience”).",
+        "translation_quote": "“in vrijwel elke kerk zou kunnen preken, en voor een aandachtig gehoor”"
+      },
+      {
+        "location": "HTML, poem, second line",
+        "severity": "minor",
+        "source_quote": "“Not to the swift is the race.”",
+        "suggested_fix": "Vervang “de race” door “de wedloop”.",
+        "translation_quote": "“Niet aan de snellen de race.”"
+      }
+    ],
+    "findings_complete": true,
+    "passed": true,
+    "score": 98
+  }
+}

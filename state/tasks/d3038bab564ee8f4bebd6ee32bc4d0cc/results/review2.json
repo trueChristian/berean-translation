@@ -1,0 +1,45 @@
+{
+  "provenance": {
+    "model": "gpt-6-luna",
+    "request_id": "21d341c6-0f36-4324-bc2f-e14563da8a2a",
+    "response_id": "chatcmpl-F0pYwSwvYpsg3EYDQgDDJcQ1JVV6h",
+    "usage": {
+      "completion_tokens": 872,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 645,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 5811,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 4708,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 6683
+    }
+  },
+  "received_at": "2026-12-30T15:08:53+00:00",
+  "result": {
+    "findings": [
+      {
+        "location": "Article paragraph beginning “Dans son livre, Smith relate…”",
+        "severity": "minor",
+        "source_quote": "“first hand journal accounts and news reports”",
+        "suggested_fix": "Remplacer par « des récits de journaux et des reportages de première main » pour préserver l’idée de récits consignés dans des journaux, sans suggérer des journaux intimes.",
+        "translation_quote": "« des récits tirés de journaux intimes et de reportages de première main »"
+      },
+      {
+        "location": "Article paragraph beginning “Smith s’adresse directement à l’Église…”",
+        "severity": "minor",
+        "source_quote": "“its lack of soul travail”",
+        "suggested_fix": "Remplacer « son manque de souffrance d’âme » par « son manque de travail de l’âme » ou une formulation équivalente qui conserve l’idée de lutte spirituelle fervente.",
+        "translation_quote": "« son manque de souffrance d’âme »"
+      }
+    ],
+    "findings_complete": true,
+    "passed": true,
+    "score": 97
+  }
+}

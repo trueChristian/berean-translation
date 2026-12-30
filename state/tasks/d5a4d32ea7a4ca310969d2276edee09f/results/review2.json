@@ -1,0 +1,38 @@
+{
+  "provenance": {
+    "model": "gpt-6-luna",
+    "request_id": "4d519895-4c59-4d6d-9ce3-240f542025fe",
+    "response_id": "chatcmpl-F0pZJJXXX53FwnII6ahUb3agSQ9g2",
+    "usage": {
+      "completion_tokens": 764,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 635,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 6425,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 5322,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 7189
+    }
+  },
+  "received_at": "2026-12-30T15:08:54+00:00",
+  "result": {
+    "findings": [
+      {
+        "location": "HTML, paragraph beginning « Au contraire, le véritable chrétien »",
+        "severity": "major",
+        "source_quote": "“easy to be entreated”",
+        "suggested_fix": "Remplacer « facile à supplier » par « accommodant » ou « facile à convaincre », selon le sens visé : un chrétien disposé à écouter et à céder, non quelqu’un qu’il est facile de supplier.",
+        "translation_quote": "« facile à supplier »"
+      }
+    ],
+    "findings_complete": true,
+    "passed": false,
+    "score": 94
+  }
+}

@@ -5,7 +5,6 @@
   "autonomous_recovery": false,
   "base_html_sha256": null,
   "base_metadata_sha256": null,
-  "batch": "b01bcca527e54789b2c2537cd220491c",
   "campaign": "auto-7b6003d0ed86329482c50ebb2647951fb6a770eaa0f8e522466c5afc2e0a1b2e",
   "created_at": "2026-12-04T12:24:37+00:00",
   "events": [
@@ -68,18 +67,46 @@
         },
         "total_tokens": 8155
       }
+    },
+    {
+      "model": "gpt-6-luna",
+      "stage": "review2",
+      "usage": {
+        "completion_tokens": 872,
+        "completion_tokens_details": {
+          "accepted_prediction_tokens": 0,
+          "audio_tokens": 0,
+          "reasoning_tokens": 645,
+          "rejected_prediction_tokens": 0
+        },
+        "prompt_tokens": 5811,
+        "prompt_tokens_details": {
+          "audio_tokens": 0,
+          "cache_write_tokens": 4708,
+          "cached_tokens": 1100
+        },
+        "total_tokens": 6683
+      }
     }
   ],
   "failure_kind": "structured_response",
   "findings": [
     {
-      "location": "Citation de Smith sur la puissance, dernière phrase",
-      "severity": "major",
-      "source_quote": "“By this we stand or fall.”",
-      "suggested_fix": "Remplacer par : « C’est là-dessus que nous tenons ou que nous tombons. »",
-      "translation_quote": "« C’est à cela que nous devons notre succès ou notre échec. »"
+      "location": "Article paragraph beginning “Dans son livre, Smith relate…”",
+      "severity": "minor",
+      "source_quote": "“first hand journal accounts and news reports”",
+      "suggested_fix": "Remplacer par « des récits de journaux et des reportages de première main » pour préserver l’idée de récits consignés dans des journaux, sans suggérer des journaux intimes.",
+      "translation_quote": "« des récits tirés de journaux intimes et de reportages de première main »"
+    },
+    {
+      "location": "Article paragraph beginning “Smith s’adresse directement à l’Église…”",
+      "severity": "minor",
+      "source_quote": "“its lack of soul travail”",
+      "suggested_fix": "Remplacer « son manque de souffrance d’âme » par « son manque de travail de l’âme » ou une formulation équivalente qui conserve l’idée de lutte spirituelle fervente.",
+      "translation_quote": "« son manque de souffrance d’âme »"
     }
   ],
+  "finished_at": "2026-12-30T15:08:53+00:00",
   "id": "d3038bab564ee8f4bebd6ee32bc4d0cc",
   "issue_id": "5f14401b-358f-4995-8dfe-a5c590c7cf33",
   "language": "fra",
@@ -168,7 +195,7 @@
     }
   },
   "protected": false,
-  "quality_score": 93,
+  "quality_score": 97,
   "rejection_reason": "Audit the full candidate against the authoritative English and substantiate each finding",
   "review_attempts": 2,
   "review_model": "gpt-6-luna",
@@ -188,7 +215,7 @@
     "total_reserved_usd": 0.08825,
     "version": 1
   },
-  "status": "in_batch",
+  "status": "complete",
   "translation_attempts": 2,
   "translation_key": "9981dca71c709543d391aa42619fe81b5423c0d4f64b6855e7f6600a48822c9f",
   "translation_model_actual": "gpt-6-luna"

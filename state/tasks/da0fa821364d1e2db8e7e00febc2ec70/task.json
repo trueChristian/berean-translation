@@ -5,7 +5,6 @@
   "autonomous_recovery": false,
   "base_html_sha256": null,
   "base_metadata_sha256": null,
-  "batch": "b01bcca527e54789b2c2537cd220491c",
   "campaign": "auto-7b6003d0ed86329482c50ebb2647951fb6a770eaa0f8e522466c5afc2e0a1b2e",
   "created_at": "2026-12-04T12:24:35+00:00",
   "events": [
@@ -68,25 +67,31 @@
         },
         "total_tokens": 12607
       }
+    },
+    {
+      "model": "gpt-6-luna",
+      "stage": "review2",
+      "usage": {
+        "completion_tokens": 894,
+        "completion_tokens_details": {
+          "accepted_prediction_tokens": 0,
+          "audio_tokens": 0,
+          "reasoning_tokens": 856,
+          "rejected_prediction_tokens": 0
+        },
+        "prompt_tokens": 8496,
+        "prompt_tokens_details": {
+          "audio_tokens": 0,
+          "cache_write_tokens": 7393,
+          "cached_tokens": 1100
+        },
+        "total_tokens": 9390
+      }
     }
   ],
   "failure_kind": "structured_response",
-  "findings": [
-    {
-      "location": "第3段",
-      "severity": "major",
-      "source_quote": "“for she is to be mother of the Most High, Saviour of His people.”",
-      "suggested_fix": "将“成为至高者的母亲，成为祂子民的救主”改为“成为至高者的母亲，祂子民的救主（基督）将由她所生”，以免把救主的身份赋予玛利亚。",
-      "translation_quote": "“因为她将成为至高者的母亲，成为祂子民的救主。”"
-    },
-    {
-      "location": "关于亚流派争论的段落",
-      "severity": "major",
-      "source_quote": "“Father and Son were both uncreated beings, being of one another but with different roles in the Trinity.”",
-      "suggested_fix": "将“彼此同质”改为“彼此而出”，以保留原文所说圣父与圣子彼此而出、但在三位一体中承担不同角色的意思。",
-      "translation_quote": "“圣父与圣子都是非受造者，彼此同质，但在三位一体中承担不同角色。”"
-    }
-  ],
+  "findings": [],
+  "finished_at": "2026-12-30T15:08:54+00:00",
   "id": "da0fa821364d1e2db8e7e00febc2ec70",
   "issue_id": "5b37aca8-4c81-5079-80f9-33af1c139beb",
   "language": "cmn",
@@ -175,7 +180,7 @@
     }
   },
   "protected": false,
-  "quality_score": 88,
+  "quality_score": 100,
   "rejection_reason": "Audit the full candidate against the authoritative English and substantiate each finding",
   "review_attempts": 2,
   "review_model": "gpt-6-luna",
@@ -195,7 +200,7 @@
     "total_reserved_usd": 0.090295,
     "version": 1
   },
-  "status": "in_batch",
+  "status": "complete",
   "translation_attempts": 2,
   "translation_key": "400edf3bc194ea2d6a29cc6c0415fa531d5ac250c4728bac3ae653fb5ee65618",
   "translation_model_actual": "gpt-6-luna"

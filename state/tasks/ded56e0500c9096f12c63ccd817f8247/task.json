@@ -5,7 +5,6 @@
   "autonomous_recovery": false,
   "base_html_sha256": null,
   "base_metadata_sha256": null,
-  "batch": "b01bcca527e54789b2c2537cd220491c",
   "campaign": "auto-7b6003d0ed86329482c50ebb2647951fb6a770eaa0f8e522466c5afc2e0a1b2e",
   "created_at": "2026-12-04T12:24:36+00:00",
   "events": [
@@ -68,25 +67,31 @@
         },
         "total_tokens": 6431
       }
+    },
+    {
+      "model": "gpt-6-luna",
+      "stage": "review2",
+      "usage": {
+        "completion_tokens": 742,
+        "completion_tokens_details": {
+          "accepted_prediction_tokens": 0,
+          "audio_tokens": 0,
+          "reasoning_tokens": 704,
+          "rejected_prediction_tokens": 0
+        },
+        "prompt_tokens": 4647,
+        "prompt_tokens_details": {
+          "audio_tokens": 0,
+          "cache_write_tokens": 3544,
+          "cached_tokens": 1100
+        },
+        "total_tokens": 5389
+      }
     }
   ],
   "failure_kind": "structured_response",
-  "findings": [
-    {
-      "location": "HTML, opening Scripture quotation",
-      "severity": "major",
-      "source_quote": "“having our hearts sprinkled from an evil conscience”",
-      "suggested_fix": "Replace “我们的心已经洒去邪恶的良心” with “我们的心已经洒净，脱离邪恶的良心” to convey that the hearts are cleansed from an evil conscience.",
-      "translation_quote": "“我们的心已经洒去邪恶的良心”"
-    },
-    {
-      "location": "HTML, paragraph beginning “This was the life story”",
-      "severity": "major",
-      "source_quote": "“a full and blest life of nearly four score and fifteen years”",
-      "suggested_fix": "Change “近七十五年” to “近九十五年”。",
-      "translation_quote": "“她蒙福而充实的一生近七十五年”"
-    }
-  ],
+  "findings": [],
+  "finished_at": "2026-12-30T15:08:55+00:00",
   "id": "ded56e0500c9096f12c63ccd817f8247",
   "issue_id": "5b37aca8-4c81-5079-80f9-33af1c139beb",
   "language": "cmn",
@@ -175,7 +180,7 @@
     }
   },
   "protected": false,
-  "quality_score": 87,
+  "quality_score": 99,
   "rejection_reason": "Audit the full candidate against the authoritative English and substantiate each finding",
   "review_attempts": 2,
   "review_model": "gpt-6-luna",
@@ -195,7 +200,7 @@
     "total_reserved_usd": 0.0877,
     "version": 1
   },
-  "status": "in_batch",
+  "status": "complete",
   "translation_attempts": 2,
   "translation_key": "0ea1ebb825817c9400b89219418ac3b672692f3265fe797ef71d5ffd972d635c",
   "translation_model_actual": "gpt-6-luna"

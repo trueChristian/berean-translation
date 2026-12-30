@@ -1,0 +1,45 @@
+{
+  "provenance": {
+    "model": "gpt-6-luna",
+    "request_id": "cd92c7f4-9c90-4f4d-8db2-00be419f4d7a",
+    "response_id": "chatcmpl-F0pYUTxaGeSwD2e7cwGSVRoIfmAMx",
+    "usage": {
+      "completion_tokens": 890,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 643,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 13793,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 12690,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 14683
+    }
+  },
+  "received_at": "2026-12-30T15:08:54+00:00",
+  "result": {
+    "findings": [
+      {
+        "location": "v. 11, parágrafo sobre rubis (duas ocorrências)",
+        "severity": "minor",
+        "source_quote": "“Rubies are the rarest of all gems.” / “the rubies of reverence and respect”",
+        "suggested_fix": "Use o plural masculino “os rubis” nas duas ocorrências: “Os rubis são as mais raras de todas as gemas” e “os rubis da reverência e do respeito”.",
+        "translation_quote": "“As rubis são as mais raras de todas as gemas.” / “as rubis da reverência e do respeito”"
+      },
+      {
+        "location": "v. 28, segundo parágrafo",
+        "severity": "minor",
+        "source_quote": "“The children and husband see her as one that is blessed.”",
+        "suggested_fix": "Ajuste a concordância de gênero: “Os filhos e o marido a veem como alguém abençoada.”",
+        "translation_quote": "“Os filhos e o marido a veem como alguém abençoado.”"
+      }
+    ],
+    "findings_complete": true,
+    "passed": true,
+    "score": 98
+  }
+}

@@ -5,7 +5,6 @@
   "autonomous_recovery": false,
   "base_html_sha256": null,
   "base_metadata_sha256": null,
-  "batch": "b01bcca527e54789b2c2537cd220491c",
   "campaign": "auto-7b6003d0ed86329482c50ebb2647951fb6a770eaa0f8e522466c5afc2e0a1b2e",
   "created_at": "2026-12-04T12:24:36+00:00",
   "events": [
@@ -68,25 +67,39 @@
         },
         "total_tokens": 5218
       }
+    },
+    {
+      "model": "gpt-6-luna",
+      "stage": "review2",
+      "usage": {
+        "completion_tokens": 624,
+        "completion_tokens_details": {
+          "accepted_prediction_tokens": 0,
+          "audio_tokens": 0,
+          "reasoning_tokens": 512,
+          "rejected_prediction_tokens": 0
+        },
+        "prompt_tokens": 3862,
+        "prompt_tokens_details": {
+          "audio_tokens": 0,
+          "cache_write_tokens": 2759,
+          "cached_tokens": 1100
+        },
+        "total_tokens": 4486
+      }
     }
   ],
   "failure_kind": "structured_response",
   "findings": [
     {
-      "location": "Абзац 8: атрибуция Джона У. Гарднера",
-      "severity": "major",
-      "source_quote": "“a founding chair of Common Cause”",
-      "suggested_fix": "Заменить на «председателем-основателем организации Common Cause»",
-      "translation_quote": "«одному из основателей организации Common Cause»"
-    },
-    {
-      "location": "Абзац 8: цитата о жалости к себе",
+      "location": "Абзац о сострадании",
       "severity": "minor",
-      "source_quote": "“the most destructive of the nonpharmaceutical narcotics”",
-      "suggested_fix": "Заменить «непредписываемых наркотических средств» на «нефармацевтических наркотиков»",
-      "translation_quote": "«самое разрушительное из непредписываемых наркотических средств»"
+      "source_quote": "“It requires empathy, which is directed toward understanding others.”",
+      "suggested_fix": "«Оно требует эмпатии, направленной на понимание других» (или «сопереживания»).",
+      "translation_quote": "«Оно требует сочувствия, направленного на понимание других»"
     }
   ],
+  "finished_at": "2026-12-30T15:08:52+00:00",
   "id": "cc66cc0758d0d29b00cf7acd9472ba63",
   "issue_id": "5ba8507d-53a4-5863-9900-c3f62898ad44",
   "language": "rus",
@@ -175,7 +188,7 @@
     }
   },
   "protected": false,
-  "quality_score": 93,
+  "quality_score": 98,
   "rejection_reason": "Audit the full candidate against the authoritative English and substantiate each finding",
   "review_attempts": 2,
   "review_model": "gpt-6-luna",
@@ -195,7 +208,7 @@
     "total_reserved_usd": 0.087068,
     "version": 1
   },
-  "status": "in_batch",
+  "status": "complete",
   "translation_attempts": 2,
   "translation_key": "31389bc74d9ca098df9de5ad631ec07075e6a446f3ea724e8ce1e06cacc0492b",
   "translation_model_actual": "gpt-6-luna"

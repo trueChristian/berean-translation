@@ -1,0 +1,32 @@
+{
+  "received_at": "2026-12-30T15:08:54+00:00",
+  "response": {
+    "content": "{\"findings\":[{\"location\":\"箴言第27节的解释段\",\"severity\":\"minor\",\"source_quote\":\"“Looketh” in this verse means: to peer into the distance\",\"suggested_fix\":\"将“本节中的‘观察’意为”改为“本节中的‘悉心照料’意为”，使所解释的词与本节译文一致。\",\"translation_quote\":\"本节中的“观察”意为：眺望远方，看顾自己的家人，以及上帝安排在我们家中的其他人。\"}],\"findings_complete\":true,\"passed\":true,\"score\":99}",
+    "content_bytes": 497,
+    "content_evidence_truncated": false,
+    "content_sha256": "f4c60ffbde0f590307f5614063a8cef394f9d4db366c1a7da846a06434ba99d5",
+    "finish_reason": "stop",
+    "model": "gpt-6-luna",
+    "outcome": "structured_response",
+    "provider_failure": null,
+    "usage": {
+      "completion_tokens": 656,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 512,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 14036,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 12933,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 14692
+    }
+  },
+  "review_attempts": 2,
+  "stage": "review2",
+  "translation_attempts": 2
+}

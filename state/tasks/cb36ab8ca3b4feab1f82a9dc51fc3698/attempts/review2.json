@@ -1,0 +1,32 @@
+{
+  "received_at": "2026-12-30T15:08:51+00:00",
+  "response": {
+    "content": "{\"findings\":[{\"location\":\"बगीचे का आकार: कलीसिया बढ़ेगी — दूसरा अनुच्छेद\",\"severity\":\"major\",\"source_quote\":\"A man should not seek to be a bishop (minister) or a deacon\",\"suggested_fix\":\"किसी पुरुष को बिशप (मंत्री) या उपयाजक बनने की इच्छा नहीं करनी चाहिए\",\"translation_quote\":\"किसी पुरुष को अध्यक्ष (सेवक) या उपयाजक बनने की इच्छा नहीं करनी चाहिए\"}],\"findings_complete\":true,\"passed\":false,\"score\":96}",
+    "content_bytes": 690,
+    "content_evidence_truncated": false,
+    "content_sha256": "4ec6e9b0d7293b72616401dc02a7862f6a54cbaf1bec5ae0f0f6999924e0fc37",
+    "finish_reason": "stop",
+    "model": "gpt-6-luna",
+    "outcome": "structured_response",
+    "provider_failure": null,
+    "usage": {
+      "completion_tokens": 716,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 578,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 11936,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 10833,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 12652
+    }
+  },
+  "review_attempts": 2,
+  "stage": "review2",
+  "translation_attempts": 2
+}

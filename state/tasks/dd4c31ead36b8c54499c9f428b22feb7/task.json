@@ -5,7 +5,6 @@
   "autonomous_recovery": false,
   "base_html_sha256": null,
   "base_metadata_sha256": null,
-  "batch": "b01bcca527e54789b2c2537cd220491c",
   "campaign": "auto-7b6003d0ed86329482c50ebb2647951fb6a770eaa0f8e522466c5afc2e0a1b2e",
   "created_at": "2026-12-04T12:24:35+00:00",
   "events": [
@@ -68,18 +67,46 @@
         },
         "total_tokens": 8967
       }
+    },
+    {
+      "model": "gpt-6-luna",
+      "stage": "review2",
+      "usage": {
+        "completion_tokens": 700,
+        "completion_tokens_details": {
+          "accepted_prediction_tokens": 0,
+          "audio_tokens": 0,
+          "reasoning_tokens": 512,
+          "rejected_prediction_tokens": 0
+        },
+        "prompt_tokens": 6248,
+        "prompt_tokens_details": {
+          "audio_tokens": 0,
+          "cache_write_tokens": 5145,
+          "cached_tokens": 1100
+        },
+        "total_tokens": 6948
+      }
     }
   ],
   "failure_kind": "structured_response",
   "findings": [
     {
-      "location": "Dibaji, dondoo",
-      "severity": "major",
-      "source_quote": "“the ‘secret’ has always been preserved by an apostolic succession of those who have walked and talked with God.”",
-      "suggested_fix": "Replace “Lakini ‘siri’ hiyo imehifadhiwa daima kupitia mfululizo wa mitume wa wale waliotembea na kuzungumza na Mungu” with “Lakini ‘siri’ hiyo imehifadhiwa daima kupitia mfululizo wa urithi wa kitume miongoni mwa wale waliotembea na kuzungumza na Mungu.”",
-      "translation_quote": "Lakini “siri” hiyo imehifadhiwa daima kupitia mfululizo wa mitume wa wale waliotembea na kuzungumza na Mungu."
+      "location": "HTML, paragraph introducing the chapter on faith",
+      "severity": "minor",
+      "source_quote": "A later chapter speaks about some difficulties involving faith:",
+      "suggested_fix": "Sura ya baadaye inazungumzia baadhi ya matatizo yanayohusu imani:",
+      "translation_quote": "Sura inayofuata inazungumzia baadhi ya matatizo yanayohusu imani:"
+    },
+    {
+      "location": "HTML, quotation beginning “The very title of this chapter”",
+      "severity": "minor",
+      "source_quote": "No safe teacher of this interior life ever says",
+      "suggested_fix": "Hakuna mwalimu yeyote anayetegemewa wa maisha haya ya ndani anayesema",
+      "translation_quote": "Hakuna mwalimu salama wa maisha haya ya ndani anayesema"
     }
   ],
+  "finished_at": "2026-12-30T15:08:55+00:00",
   "id": "dd4c31ead36b8c54499c9f428b22feb7",
   "issue_id": "58e5607a-c1e0-472f-9c84-1527f23cc887",
   "language": "swa",
@@ -168,7 +195,7 @@
     }
   },
   "protected": false,
-  "quality_score": 93,
+  "quality_score": 97,
   "rejection_reason": "Audit the full candidate against the authoritative English and substantiate each finding",
   "review_attempts": 2,
   "review_model": "gpt-6-luna",
@@ -188,7 +215,7 @@
     "total_reserved_usd": 0.088579,
     "version": 1
   },
-  "status": "in_batch",
+  "status": "complete",
   "translation_attempts": 2,
   "translation_key": "42d82edf27ac3c0fcefba4f7008aaecf5f8928dc8babc1edd8deada52a3ce0f3",
   "translation_model_actual": "gpt-6-luna"

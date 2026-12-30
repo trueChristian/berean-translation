@@ -5,7 +5,6 @@
   "autonomous_recovery": false,
   "base_html_sha256": null,
   "base_metadata_sha256": null,
-  "batch": "b01bcca527e54789b2c2537cd220491c",
   "campaign": "auto-7b6003d0ed86329482c50ebb2647951fb6a770eaa0f8e522466c5afc2e0a1b2e",
   "created_at": "2026-12-04T12:24:36+00:00",
   "events": [
@@ -68,18 +67,39 @@
         },
         "total_tokens": 5167
       }
+    },
+    {
+      "model": "gpt-6-luna",
+      "stage": "review2",
+      "usage": {
+        "completion_tokens": 699,
+        "completion_tokens_details": {
+          "accepted_prediction_tokens": 0,
+          "audio_tokens": 0,
+          "reasoning_tokens": 613,
+          "rejected_prediction_tokens": 0
+        },
+        "prompt_tokens": 3801,
+        "prompt_tokens_details": {
+          "audio_tokens": 0,
+          "cache_write_tokens": 2698,
+          "cached_tokens": 1100
+        },
+        "total_tokens": 4500
+      }
     }
   ],
   "failure_kind": "structured_response",
   "findings": [
     {
-      "location": "正文第7段",
-      "severity": "major",
-      "source_quote": "“sit on the pity potty.”",
-      "suggested_fix": "将“自怜的小便盆”改为更贴切地表达俏皮说法的“自怜便盆”或其他能保留原文双关意味的译法；当前译文不应把“pity”限定为小便盆的所有者。",
-      "translation_quote": "坐在“自怜的小便盆”上"
+      "location": "第二段",
+      "severity": "minor",
+      "source_quote": "Self-pity is seldom deserved",
+      "suggested_fix": "自怜很少是情有可原的",
+      "translation_quote": "自怜鲜有其理"
     }
   ],
+  "finished_at": "2026-12-30T15:08:53+00:00",
   "id": "d33b7324c3543cfcb5815f2d09293f30",
   "issue_id": "5ba8507d-53a4-5863-9900-c3f62898ad44",
   "language": "cmn",
@@ -168,7 +188,7 @@
     }
   },
   "protected": false,
-  "quality_score": 92,
+  "quality_score": 99,
   "rejection_reason": "Audit the full candidate against the authoritative English and substantiate each finding",
   "review_attempts": 2,
   "review_model": "gpt-6-luna",
@@ -188,7 +208,7 @@
     "total_reserved_usd": 0.08708,
     "version": 1
   },
-  "status": "in_batch",
+  "status": "complete",
   "translation_attempts": 2,
   "translation_key": "31389bc74d9ca098df9de5ad631ec07075e6a446f3ea724e8ce1e06cacc0492b",
   "translation_model_actual": "gpt-6-luna"

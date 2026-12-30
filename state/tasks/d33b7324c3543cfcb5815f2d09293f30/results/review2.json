@@ -1,0 +1,38 @@
+{
+  "provenance": {
+    "model": "gpt-6-luna",
+    "request_id": "6931462c-9c15-487a-9f29-4d45da3b7195",
+    "response_id": "chatcmpl-F0pZ4RmzbYLvuFfRpgLBCsRoIOeMi",
+    "usage": {
+      "completion_tokens": 699,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 613,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 3801,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 2698,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 4500
+    }
+  },
+  "received_at": "2026-12-30T15:08:53+00:00",
+  "result": {
+    "findings": [
+      {
+        "location": "第二段",
+        "severity": "minor",
+        "source_quote": "Self-pity is seldom deserved",
+        "suggested_fix": "自怜很少是情有可原的",
+        "translation_quote": "自怜鲜有其理"
+      }
+    ],
+    "findings_complete": true,
+    "passed": true,
+    "score": 99
+  }
+}

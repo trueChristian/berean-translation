@@ -1,0 +1,28 @@
+{
+  "findings": [
+    {
+      "location": "Part 2, stanza beginning “O make them of one soul and heart”",
+      "severity": "major",
+      "source_quote": "“The all-conforming mind impart”",
+      "suggested_fix": "“সবকিছুর সঙ্গে সামঞ্জস্যপূর্ণ মন দাও” বদলে “তোমার ইচ্ছার সঙ্গে সম্পূর্ণ সঙ্গতিপূর্ণ মন দাও” লিখুন।",
+      "translation_quote": "“সবকিছুর সঙ্গে সামঞ্জস্যপূর্ণ মন দাও”"
+    },
+    {
+      "location": "Part 2, stanza beginning “Mighty their envious woes to move”",
+      "severity": "major",
+      "source_quote": "“Mighty their envious woes to move”",
+      "suggested_fix": "“তাদের ঈর্ষাকাতর দুঃখগুলোকে প্রবলভাবে আন্দোলিত করে” বদলে এমনভাবে লিখুন যাতে বোঝায় যে তাদের জীবন ঈর্ষা জাগানোর মতো শক্তিশালী, যেমন “তাদের জীবন ঈর্ষা জাগাতে প্রবল”।",
+      "translation_quote": "“তাদের ঈর্ষাকাতর দুঃখগুলোকে প্রবলভাবে আন্দোলিত করে”"
+    },
+    {
+      "location": "Part 2, stanza beginning “Lord, if I now thy drawings feel”",
+      "severity": "minor",
+      "source_quote": "“Confirm the prayer, the seal impart”",
+      "suggested_fix": "“এই প্রার্থনা নিশ্চিত করো, মুদ্রা দাও” বদলে “প্রার্থনাটি নিশ্চিত করো, তোমার নিশ্চয়তার মোহর দাও” লিখুন।",
+      "translation_quote": "“এই প্রার্থনা নিশ্চিত করো, মুদ্রা দাও”"
+    }
+  ],
+  "outcome": "quality_rejection",
+  "reason": null,
+  "stage": "review2"
+}

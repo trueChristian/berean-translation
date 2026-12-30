@@ -1,0 +1,21 @@
+{
+  "findings": [
+    {
+      "location": "Citation d’Apocalypse 5:9-10, bloc de citation",
+      "severity": "major",
+      "source_quote": "“and hast redeemed us to God by thy blood ... And hast made us unto our God kings and priests”",
+      "suggested_fix": "Rétablir la première personne et traduire directement l’image du texte : « tu nous as rachetés pour Dieu par ton sang ... et tu as fait de nous, pour notre Dieu, des rois et des prêtres » ; supprimer « un royaume de » qui n’apparaît pas dans le texte source.",
+      "translation_quote": "« tu as racheté pour Dieu, par ton sang, des hommes ... et tu as fait d’eux pour notre Dieu un royaume de rois et de prêtres »"
+    },
+    {
+      "location": "Paragraphe commençant par « Sur qui le croyant est-il appelé à régner ? »",
+      "severity": "minor",
+      "source_quote": "“The government of the believer has turned upside down”",
+      "suggested_fix": "Rendre l’idée de renversement de l’ordre de pouvoir sans laisser entendre que le gouvernement a été abattu, par exemple : « L’ordre des choses dans la vie du croyant a été bouleversé ».",
+      "translation_quote": "« Le gouvernement du croyant a été renversé »"
+    }
+  ],
+  "outcome": "quality_rejection",
+  "reason": null,
+  "stage": "review2"
+}

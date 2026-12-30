@@ -1,0 +1,32 @@
+{
+  "received_at": "2026-12-30T15:08:52+00:00",
+  "response": {
+    "content": "{\"findings\":[{\"location\":\"शीर्षक (title)\",\"severity\":\"minor\",\"source_quote\":\"Being A Friend\",\"suggested_fix\":\"शीर्षक को “दोस्त बनना” या “एक अच्छी दोस्त बनना” करें।\",\"translation_quote\":\"दोस्ती निभाना\"}],\"findings_complete\":true,\"passed\":true,\"score\":98}",
+    "content_bytes": 377,
+    "content_evidence_truncated": false,
+    "content_sha256": "a03be02c1ca9cd755a95f76cfe37161a222b7f3a7a89d8dba7b660101218e969",
+    "finish_reason": "stop",
+    "model": "gpt-6-luna",
+    "outcome": "structured_response",
+    "provider_failure": null,
+    "usage": {
+      "completion_tokens": 80,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 0,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 3630,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 2527,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 3710
+    }
+  },
+  "review_attempts": 2,
+  "stage": "review2",
+  "translation_attempts": 2
+}

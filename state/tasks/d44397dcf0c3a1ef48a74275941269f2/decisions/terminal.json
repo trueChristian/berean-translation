@@ -1,0 +1,14 @@
+{
+  "findings": [
+    {
+      "location": "Part 2, stanza beginning “In them let all mankind behold”",
+      "severity": "major",
+      "source_quote": "“Mighty their envious foes to move,”",
+      "suggested_fix": "“वे अपने ईर्ष्यालु शत्रुओं को झकझोरने में समर्थ हों,”",
+      "translation_quote": "“उनके ईर्ष्यापूर्ण दुःखों को झकझोरने में वे समर्थ हों,”"
+    }
+  ],
+  "outcome": "not_ready",
+  "reason": "Final review failed; a recovery continuation must pass admission",
+  "stage": "terminal"
+}

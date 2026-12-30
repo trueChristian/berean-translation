@@ -1,0 +1,32 @@
+{
+  "received_at": "2026-12-30T15:08:51+00:00",
+  "response": {
+    "content": "{\"findings\":[{\"location\":\"Paragraph beginning «يفضل كثيرون اعتباره…», quotation Proverbs 23:20-21\",\"severity\":\"major\",\"source_quote\":\"“Be not among winebibbers; among riotous eaters of flesh”\",\"suggested_fix\":\"استبدل «بين المتلفين أجسادهم» بـ«بين المسرفين في أكل اللحم» أو صياغة عربية تنقل معنى الإفراط في أكل اللحم.\",\"translation_quote\":\"«لا تكن بين شَرّابي الخمر، بين المتلفين أجسادهم»\"}],\"findings_complete\":true,\"passed\":false,\"score\":93}",
+    "content_bytes": 596,
+    "content_evidence_truncated": false,
+    "content_sha256": "3ac5117c4dd9847652cb1b334c35dae5dac8d6a5390a9340a037289b22349421",
+    "finish_reason": "stop",
+    "model": "gpt-6-luna",
+    "outcome": "structured_response",
+    "provider_failure": null,
+    "usage": {
+      "completion_tokens": 1372,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 1214,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 10694,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 9591,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 12066
+    }
+  },
+  "review_attempts": 2,
+  "stage": "review2",
+  "translation_attempts": 2
+}

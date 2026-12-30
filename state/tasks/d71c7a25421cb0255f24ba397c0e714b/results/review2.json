@@ -1,0 +1,38 @@
+{
+  "provenance": {
+    "model": "gpt-6-luna",
+    "request_id": "39aeb0f9-0733-496b-b4c3-8593b8fb1216",
+    "response_id": "chatcmpl-F0pYM3yqrmKaXfl01ctjVlaXcdXga",
+    "usage": {
+      "completion_tokens": 785,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 695,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 6313,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 5210,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 7098
+    }
+  },
+  "received_at": "2026-12-30T15:08:54+00:00",
+  "result": {
+    "findings": [
+      {
+        "location": "诗歌引文",
+        "severity": "minor",
+        "source_quote": "will heal their land.",
+        "suggested_fix": "将“医治他们的地”改为“医治他们的国土”。",
+        "translation_quote": "医治他们的地。"
+      }
+    ],
+    "findings_complete": true,
+    "passed": true,
+    "score": 99
+  }
+}

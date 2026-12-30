@@ -1,0 +1,14 @@
+{
+  "findings": [
+    {
+      "location": "Paragraph beginning «يفضل كثيرون اعتباره…», quotation Proverbs 23:20-21",
+      "severity": "major",
+      "source_quote": "“Be not among winebibbers; among riotous eaters of flesh”",
+      "suggested_fix": "استبدل «بين المتلفين أجسادهم» بـ«بين المسرفين في أكل اللحم» أو صياغة عربية تنقل معنى الإفراط في أكل اللحم.",
+      "translation_quote": "«لا تكن بين شَرّابي الخمر، بين المتلفين أجسادهم»"
+    }
+  ],
+  "outcome": "not_ready",
+  "reason": "Final review failed; a recovery continuation must pass admission",
+  "stage": "terminal"
+}

@@ -1,0 +1,21 @@
+{
+  "findings": [
+    {
+      "location": "Introductory paragraph",
+      "severity": "minor",
+      "source_quote": "So many of you have requested more input for the sisters.",
+      "suggested_fix": "Многие из вас просили больше материалов для сестер.",
+      "translation_quote": "Многие из вас просили чаще обращаться к сестрам."
+    },
+    {
+      "location": "Proverbs 31:22, quoted verse",
+      "severity": "major",
+      "source_quote": "her clothing is silk and purple.",
+      "suggested_fix": "одежда ее — шелк и пурпур.",
+      "translation_quote": "виссон и пурпур — одежда ее."
+    }
+  ],
+  "outcome": "not_ready",
+  "reason": "Final review failed; a recovery continuation must pass admission",
+  "stage": "terminal"
+}

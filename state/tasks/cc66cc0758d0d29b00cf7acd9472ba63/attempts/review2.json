@@ -1,0 +1,32 @@
+{
+  "received_at": "2026-12-30T15:08:52+00:00",
+  "response": {
+    "content": "{\"findings\":[{\"location\":\"Абзац о сострадании\",\"severity\":\"minor\",\"source_quote\":\"“It requires empathy, which is directed toward understanding others.”\",\"suggested_fix\":\"«Оно требует эмпатии, направленной на понимание других» (или «сопереживания»).\",\"translation_quote\":\"«Оно требует сочувствия, направленного на понимание других»\"}],\"findings_complete\":true,\"passed\":true,\"score\":98}",
+    "content_bytes": 523,
+    "content_evidence_truncated": false,
+    "content_sha256": "73ca82bfaec9236d9257b50ed27c38a2cb08a92adebffcd4dcb613087750e9df",
+    "finish_reason": "stop",
+    "model": "gpt-6-luna",
+    "outcome": "structured_response",
+    "provider_failure": null,
+    "usage": {
+      "completion_tokens": 624,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 512,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 3862,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 2759,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 4486
+    }
+  },
+  "review_attempts": 2,
+  "stage": "review2",
+  "translation_attempts": 2
+}

@@ -1,0 +1,38 @@
+{
+  "provenance": {
+    "model": "gpt-6-luna",
+    "request_id": "fdfdf44a-e68e-4b96-8b92-9e50292c741b",
+    "response_id": "chatcmpl-F0pYTfQPz3S1x4GSVXYc69YQQ2aCG",
+    "usage": {
+      "completion_tokens": 80,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 0,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 3630,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 2527,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 3710
+    }
+  },
+  "received_at": "2026-12-30T15:08:52+00:00",
+  "result": {
+    "findings": [
+      {
+        "location": "शीर्षक (title)",
+        "severity": "minor",
+        "source_quote": "Being A Friend",
+        "suggested_fix": "शीर्षक को “दोस्त बनना” या “एक अच्छी दोस्त बनना” करें।",
+        "translation_quote": "दोस्ती निभाना"
+      }
+    ],
+    "findings_complete": true,
+    "passed": true,
+    "score": 98
+  }
+}
