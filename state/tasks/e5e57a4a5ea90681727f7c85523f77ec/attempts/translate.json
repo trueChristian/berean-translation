@@ -1,0 +1,32 @@
+{
+  "received_at": "2026-12-30T18:59:49+00:00",
+  "response": {
+    "content": "{\"html\":\"<article data-article-id=\\\"7a66963a-8f7e-4083-bed3-227b354fae1b\\\">\\n  <figure>\\n    <img src=\\\"/images/articles/7a66963a-8f7e-4083-bed3-227b354fae1b-1.jpg\\\" alt=\\\"গাছের ফাঁকে সূর্যাস্ত, সঙ্গে ক্রুশবিদ্ধ এক অস্পষ্ট অবয়ব।\\\">\\n  </figure>\\n  <p class=\\\"poem\\\">তখন ইহুদিরা চিৎকার করে বলল, “<strong>ঈশ্বরকে</strong> ক্রুশবিদ্ধ করা হোক।<br>\\n  <strong>ঈশ্বরের</strong> রক্ত আমাদের ও আমাদের সন্তানদের ওপর পড়ুক।”<br>\\n  তখন সৈন্যরা <strong>ঈশ্বরকে</strong> নিয়ে তাঁর পোশাক খুলে ফেলল।<br>\\n  উপহাসের জন্য তারা <strong>ঈশ্বরের</strong> গায়ে লালচে বেগুনি রঙের পোশাক পরিয়ে দিল।<br>\\n  তারা <strong>ঈশ্বরের</strong> মাথায় কাঁটার মুকুট চেপে বসাল।<br>\\n  আর <strong>ঈশ্বরের</strong> ডান হাতে রাজদণ্ডের বদলে একটি নলখাগড়া দিল।<br>\\n  তারা <strong>ঈশ্বরের</strong> সামনে হাঁটু গেড়ে তাঁকে উপহাস করল।<br>\\n  তারা <strong>ঈশ্বরের</strong> মুখে থুতু দিল এবং মাথায় আঘাত করল।<br>\\n  তারপর তারা <strong>ঈশ্বরকে</strong> নিয়ে গেল এবং তাঁকে ক্রুশবিদ্ধ করল।<br>\\n  যারা পাশ দিয়ে যাচ্ছিল, তাদের অনেকে মাথা নেড়ে <strong>ঈশ্বরকে</strong> অপমান করল।<br>\\n  আর সারা দেশ অন্ধকারে ঢেকে গেল।<br>\\n  তখন <strong>ঈশ্বর</strong> উচ্চস্বরে চিৎকার করে বললেন, “<strong>সব শেষ</strong>।”</p>\\n</article>\\n\",\"section\":null,\"subtitle\":null,\"title\":\"তারা ঈশ্বরকে ক্রুশবিদ্ধ করেছিল\"}",
+    "content_bytes": 2433,
+    "content_evidence_truncated": false,
+    "content_sha256": "d0fd5dbf2f9aee3ee9e199721a6123470e668a1c5326080352abf70d5ad9b2fb",
+    "finish_reason": "stop",
+    "model": "gpt-6-luna",
+    "outcome": "structured_response",
+    "provider_failure": null,
+    "usage": {
+      "completion_tokens": 539,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 0,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 1195,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 1192,
+        "cached_tokens": 0
+      },
+      "total_tokens": 1734
+    }
+  },
+  "review_attempts": 0,
+  "stage": "translate",
+  "translation_attempts": 1
+}
