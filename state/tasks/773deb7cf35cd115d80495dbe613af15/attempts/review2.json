@@ -1,0 +1,32 @@
+{
+  "received_at": "2026-12-30T00:34:00+00:00",
+  "response": {
+    "content": "{\"findings\":[{\"location\":\"translation.html، آٹھواں پیراگراف، تبصرۂ کتب کا ذکر\",\"severity\":\"major\",\"source_quote\":\"A challenging chapter from a book about our everyday choices fills the book review section\",\"suggested_fix\":\"متعلقہ جملے کا یہ حصہ یوں کریں: ”ہمارے روزمرہ کے انتخاب کے بارے میں ایک کتاب کا ایک غور و عمل کی دعوت دینے والا باب تبصرۂ کتب کے حصے میں پیش کیا گیا ہے“۔ باقی جملہ اور HTML ساخت برقرار رکھیں۔\",\"translation_quote\":\"ہمارے روزمرہ کے انتخاب کے بارے میں ایک کتاب کا ایک غور و عمل کی دعوت دینے والا باب تبصرۂ کتب کے حصے پر مشتمل ہے\"}],\"findings_complete\":true,\"passed\":false,\"score\":96}",
+    "content_bytes": 865,
+    "content_evidence_truncated": false,
+    "content_sha256": "743d7b280a720e3e826b29330392b05f94d59a5b84e94b2ca67add3c86630cde",
+    "finish_reason": "stop",
+    "model": "gpt-6.1-sol",
+    "outcome": "structured_response",
+    "provider_failure": null,
+    "usage": {
+      "completion_tokens": 327,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 139,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 3977,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 2874,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 4304
+    }
+  },
+  "review_attempts": 1,
+  "stage": "review2",
+  "translation_attempts": 1
+}

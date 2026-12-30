@@ -1,0 +1,38 @@
+{
+  "provenance": {
+    "model": "gpt-6.1-sol",
+    "request_id": "334f07ef-766b-4214-b4bc-4118684fde8f",
+    "response_id": "chatcmpl-F0btyaqjLQfaeQKAHMgRHNza9FebB",
+    "usage": {
+      "completion_tokens": 282,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 147,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 10775,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 9672,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 11057
+    }
+  },
+  "received_at": "2026-12-30T00:34:00+00:00",
+  "result": {
+    "findings": [
+      {
+        "location": "translation.html, avsnittet som begynner «Nylig stilte jeg meg på vekten»",
+        "severity": "major",
+        "source_quote": "the “no strings—honest weight” invention",
+        "suggested_fix": "Erstatt «ingen fjærer – ærlig vekt» med «uten forpliktelser – ærlig vekt». Behold resten av avsnittet uendret.",
+        "translation_quote": "oppfinnelsen med «ingen fjærer – ærlig vekt»"
+      }
+    ],
+    "findings_complete": true,
+    "passed": false,
+    "score": 94
+  }
+}

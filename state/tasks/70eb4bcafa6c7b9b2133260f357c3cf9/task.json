@@ -5,7 +5,6 @@
   "autonomous_recovery": true,
   "base_html_sha256": null,
   "base_metadata_sha256": null,
-  "batch": "5e48089e74cc4811865293b2ecb31f5c",
   "campaign": "auto-098d2c3ccbb0b0a76d8b9e723cce88e0583baa28ea6cf1a51d5ff7bfd297a84d",
   "created_at": "2026-12-29T21:28:11+00:00",
   "events": [
@@ -28,18 +27,40 @@
         },
         "total_tokens": 15987
       }
+    },
+    {
+      "model": "gpt-6.1-sol",
+      "stage": "review2",
+      "usage": {
+        "completion_tokens": 282,
+        "completion_tokens_details": {
+          "accepted_prediction_tokens": 0,
+          "audio_tokens": 0,
+          "reasoning_tokens": 147,
+          "rejected_prediction_tokens": 0
+        },
+        "prompt_tokens": 10775,
+        "prompt_tokens_details": {
+          "audio_tokens": 0,
+          "cache_write_tokens": 9672,
+          "cached_tokens": 1100
+        },
+        "total_tokens": 11057
+      }
     }
   ],
-  "failure_kind": "structured_response",
+  "failure": "Final review failed; a recovery continuation must pass admission",
+  "failure_kind": "quality_rejection",
   "findings": [
     {
-      "location": "HTML/metadata contract",
-      "severity": "critical",
-      "source_quote": "",
-      "suggested_fix": "HTML structure, IDs, links, or immutable attributes changed; first difference at signature[8]: source /article[1]/p[3]/em[1] ('start', 'em', ()); translation /article[1]/p[3] ('end', 'p')",
-      "translation_quote": ""
+      "location": "translation.html, avsnittet som begynner «Nylig stilte jeg meg på vekten»",
+      "severity": "major",
+      "source_quote": "the “no strings—honest weight” invention",
+      "suggested_fix": "Erstatt «ingen fjærer – ærlig vekt» med «uten forpliktelser – ærlig vekt». Behold resten av avsnittet uendret.",
+      "translation_quote": "oppfinnelsen med «ingen fjærer – ærlig vekt»"
     }
   ],
+  "finished_at": "2026-12-30T00:34:00+00:00",
   "id": "70eb4bcafa6c7b9b2133260f357c3cf9",
   "issue_id": "5b37aca8-4c81-5079-80f9-33af1c139beb",
   "language": "nob",
@@ -128,9 +149,11 @@
     }
   },
   "protected": false,
+  "quality_score": 94,
   "rejection_reason": "Audit the full candidate against the authoritative English and substantiate each finding",
   "review_attempts": 1,
   "review_model": "gpt-6.1-sol",
+  "review_model_actual": "gpt-6.1-sol",
   "source_snapshot": "state/sources/c4b8988db42d43b920a4077716ce638295baed408c9d1aa3a95dda58412f4a4f.json",
   "stage": "review2",
   "stage_budget": {
@@ -144,7 +167,7 @@
     "total_reserved_usd": 0.599971,
     "version": 1
   },
-  "status": "in_batch",
+  "status": "not_ready",
   "translation_attempts": 1,
   "translation_key": "bd40a9523cf519f30d85756c6747a5088d61985678d02375aeeedb3e823b6512",
   "translation_model_actual": "gpt-6.1-sol"

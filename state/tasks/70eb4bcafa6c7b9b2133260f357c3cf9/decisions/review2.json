@@ -1,0 +1,14 @@
+{
+  "findings": [
+    {
+      "location": "translation.html, avsnittet som begynner «Nylig stilte jeg meg på vekten»",
+      "severity": "major",
+      "source_quote": "the “no strings—honest weight” invention",
+      "suggested_fix": "Erstatt «ingen fjærer – ærlig vekt» med «uten forpliktelser – ærlig vekt». Behold resten av avsnittet uendret.",
+      "translation_quote": "oppfinnelsen med «ingen fjærer – ærlig vekt»"
+    }
+  ],
+  "outcome": "quality_rejection",
+  "reason": null,
+  "stage": "review2"
+}
