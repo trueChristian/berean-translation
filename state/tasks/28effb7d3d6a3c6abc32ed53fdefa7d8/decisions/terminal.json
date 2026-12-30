@@ -1,0 +1,14 @@
+{
+  "findings": [
+    {
+      "location": "translation.html, primo paragrafo sotto «Se non si basa sulla fisica…»",
+      "severity": "minor",
+      "source_quote": "If something does not work by the presently known laws of physics, it is automatically written off as fable.",
+      "suggested_fix": "Sostituire «viene automaticamente liquidata come una favola» con «viene automaticamente liquidato come una favola», concordando il participio con «qualcosa».",
+      "translation_quote": "Se qualcosa non funziona secondo le leggi della fisica attualmente conosciute, viene automaticamente liquidata come una favola."
+    }
+  ],
+  "outcome": "complete",
+  "reason": null,
+  "stage": "terminal"
+}
