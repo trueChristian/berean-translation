@@ -5,10 +5,31 @@
   "autonomous_recovery": true,
   "base_html_sha256": null,
   "base_metadata_sha256": null,
-  "batch": "78b23f595a8f4cfebb85977362995fb2",
   "campaign": "auto-7bbe675ca46b2a21662887052fb277bc51f8dafdafd04665f994fbf7764ea105",
   "created_at": "2026-12-29T14:42:09+00:00",
-  "events": [],
+  "events": [
+    {
+      "model": "gpt-6-astra",
+      "stage": "correct",
+      "usage": {
+        "completion_tokens": 6644,
+        "completion_tokens_details": {
+          "accepted_prediction_tokens": 0,
+          "audio_tokens": 0,
+          "reasoning_tokens": 98,
+          "rejected_prediction_tokens": 0
+        },
+        "prompt_tokens": 12700,
+        "prompt_tokens_details": {
+          "audio_tokens": 0,
+          "cache_write_tokens": 12697,
+          "cached_tokens": 0
+        },
+        "total_tokens": 19344
+      }
+    }
+  ],
+  "failure_kind": "structured_response",
   "findings": [
     {
       "location": "translation.html, aya inayoanza “Msalaba wa Yesu Kristo unasimama”",
@@ -110,7 +131,7 @@
   "review_attempts": 0,
   "review_model": "gpt-6-astra",
   "source_snapshot": "state/sources/32a853d80b133fcd40125ffb5e0292470de3c602e58ea6346efd8e0370078025.json",
-  "stage": "correct",
+  "stage": "review2",
   "stage_budget": {
     "initial_stage": "correct",
     "max_candidate_bytes": 120000,
@@ -122,8 +143,8 @@
     "total_reserved_usd": 3.062332,
     "version": 1
   },
-  "status": "in_batch",
+  "status": "queued",
   "translation_attempts": 1,
   "translation_key": "7c29b8d0de5ad1c38420586cd9dab6d5a2574d723151a4e81559a29c426d530e",
-  "translation_model_actual": "gpt-6.1-sol"
+  "translation_model_actual": "gpt-6-astra"
 }
