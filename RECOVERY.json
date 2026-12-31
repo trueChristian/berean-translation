@@ -3,9 +3,9 @@
   "automatic_enabled": true,
   "automatic_policy_version": 3,
   "budget_enforcement": "monthly_calendar_pacing",
-  "committed_usd": 2744.528592,
+  "committed_usd": 2736.371778,
   "counts": {
-    "active": 10644,
+    "active": 10641,
     "already_translated": 106,
     "human_reviewed_or_edited_protected": 2
   },
@@ -24175,14 +24175,6 @@
       "reason": "active"
     },
     {
-      "accepted_cycles": 2,
-      "article_id": "992b01b6-fa76-4785-84ee-045ff7ef6cc9",
-      "language": "ell",
-      "latest_task": "a07d126484b8ba45eb3e301f3c2951aa",
-      "processing_status": "queued",
-      "reason": "active"
-    },
-    {
       "accepted_cycles": 0,
       "article_id": "9998080a-f62f-4190-9980-da11bf8f8fde",
       "language": "ell",
@@ -45595,14 +45587,6 @@
       "article_id": "985af9cb-04f6-43ae-a860-3b598a733505",
       "language": "ita",
       "latest_task": "cd9119a6d594cb51694b80d37a5111c6",
-      "processing_status": "queued",
-      "reason": "active"
-    },
-    {
-      "accepted_cycles": 2,
-      "article_id": "992b01b6-fa76-4785-84ee-045ff7ef6cc9",
-      "language": "ita",
-      "latest_task": "c3f00c6a5c8bd0f1b7698121d123fdf9",
       "processing_status": "queued",
       "reason": "active"
     },
@@ -82711,14 +82695,6 @@
       "reason": "active"
     },
     {
-      "accepted_cycles": 2,
-      "article_id": "479fe3f1-65fb-437f-93b2-41f0794d47d2",
-      "language": "urd",
-      "latest_task": "dfdf2215cdb7a6f89a8bb69c2b4f107d",
-      "processing_status": "in_batch",
-      "reason": "active"
-    },
-    {
       "accepted_cycles": 0,
       "article_id": "47c2bd87-06a9-4c31-854b-84c64975d399",
       "language": "urd",
@@ -86032,7 +86008,7 @@
     }
   ],
   "monthly_budget_usd": 120.0,
-  "settled_unused_usd": 3168.435325,
+  "settled_unused_usd": 3176.592139,
   "source_revision": "d9c815975966c7850cf4b10ad7245f8526f2a5a1",
   "spending_policy": "owner-2026-12-10-monthly-paced-spending",
   "usage_description": "Provider-reported usage priced at frozen rates; not invoice reconciliation"
