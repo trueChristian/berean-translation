@@ -5,7 +5,6 @@
   "autonomous_recovery": true,
   "base_html_sha256": null,
   "base_metadata_sha256": null,
-  "batch": "a44262cae50d42499afd69a1ee521765",
   "campaign": "auto-7bbe675ca46b2a21662887052fb277bc51f8dafdafd04665f994fbf7764ea105",
   "created_at": "2026-12-29T14:42:09+00:00",
   "events": [
@@ -28,18 +27,31 @@
         },
         "total_tokens": 9939
       }
+    },
+    {
+      "model": "gpt-6-astra",
+      "stage": "review2",
+      "usage": {
+        "completion_tokens": 60,
+        "completion_tokens_details": {
+          "accepted_prediction_tokens": 0,
+          "audio_tokens": 0,
+          "reasoning_tokens": 28,
+          "rejected_prediction_tokens": 0
+        },
+        "prompt_tokens": 6680,
+        "prompt_tokens_details": {
+          "audio_tokens": 0,
+          "cache_write_tokens": 5577,
+          "cached_tokens": 1100
+        },
+        "total_tokens": 6740
+      }
     }
   ],
   "failure_kind": "structured_response",
-  "findings": [
-    {
-      "location": "translation.html، section.lyrics، نواں بند، پہلی سطر",
-      "severity": "major",
-      "source_quote": "Ten thousand thousand precious gifts",
-      "suggested_fix": "پہلی سطر کو یوں درست کریں: «دس کروڑ بیش قیمت نعمتیں»۔ موجودہ HTML ساخت برقرار رکھیں۔",
-      "translation_quote": "ایک کروڑ بیش قیمت نعمتیں"
-    }
-  ],
+  "findings": [],
+  "finished_at": "2026-12-31T03:24:45+00:00",
   "id": "fdc32c815f5036524d49f6fa5a1d4878",
   "issue_id": "88b65b14-fda8-5b6b-bfa2-9830cabf064d",
   "language": "urd",
@@ -128,9 +140,11 @@
     }
   },
   "protected": false,
+  "quality_score": 98,
   "rejection_reason": "Audit the full candidate against the authoritative English and substantiate each finding",
   "review_attempts": 1,
   "review_model": "gpt-6-astra",
+  "review_model_actual": "gpt-6-astra",
   "source_snapshot": "state/sources/ffdffdf63fe0a733158b626487634eba307f12d7306d203177baa183769cdddb.json",
   "stage": "review2",
   "stage_budget": {
@@ -144,7 +158,7 @@
     "total_reserved_usd": 2.86502,
     "version": 1
   },
-  "status": "in_batch",
+  "status": "complete",
   "translation_attempts": 1,
   "translation_key": "409a1d827a2ddcbc2f07b2b19e42624b65874dcaec028ff3f8062dd7545b58a6",
   "translation_model_actual": "gpt-6-astra"
