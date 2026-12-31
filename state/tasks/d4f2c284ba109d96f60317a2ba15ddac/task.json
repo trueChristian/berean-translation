@@ -5,7 +5,6 @@
   "autonomous_recovery": true,
   "base_html_sha256": null,
   "base_metadata_sha256": null,
-  "batch": "6f7f26c13c0847dc9fea8053f26bd4a9",
   "campaign": "auto-7dbbf0799c735051d430a9d0fb564c1f39d3b2887fe0576d414460c2d9992ccf",
   "created_at": "2026-12-28T20:58:09+00:00",
   "events": [
@@ -28,25 +27,31 @@
         },
         "total_tokens": 2653
       }
+    },
+    {
+      "model": "gpt-6.1-sol",
+      "stage": "review2",
+      "usage": {
+        "completion_tokens": 62,
+        "completion_tokens_details": {
+          "accepted_prediction_tokens": 0,
+          "audio_tokens": 0,
+          "reasoning_tokens": 30,
+          "rejected_prediction_tokens": 0
+        },
+        "prompt_tokens": 1981,
+        "prompt_tokens_details": {
+          "audio_tokens": 0,
+          "cache_write_tokens": 878,
+          "cached_tokens": 1100
+        },
+        "total_tokens": 2043
+      }
     }
   ],
   "failure_kind": "structured_response",
-  "findings": [
-    {
-      "location": "Poem, line beginning “Where storms will show…”",
-      "severity": "major",
-      "source_quote": "Where storms will show your mastery;",
-      "suggested_fix": "Where storms will show your power/control: “ambako dhoruba zitaonyesha uwezo wako”;",
-      "translation_quote": "ambako dhoruba zitaonyesha ukuu wako;"
-    },
-    {
-      "location": "Second stanza, first line",
-      "severity": "minor",
-      "source_quote": "We ask You to push back / The horizons of our hopes;",
-      "suggested_fix": "Use a more idiomatic phrase conveying that our hopes’ horizons are widened, for example: “Tunakuomba upanue upeo wa matumaini yetu;”",
-      "translation_quote": "Tunakuomba urudishe nyuma / Mipaka ya upeo wa matumaini yetu;"
-    }
-  ],
+  "findings": [],
+  "finished_at": "2026-12-31T11:11:03+00:00",
   "id": "d4f2c284ba109d96f60317a2ba15ddac",
   "issue_id": "05538f8e-6560-5f96-b313-890e87c05daf",
   "language": "swa",
@@ -135,9 +140,11 @@
     }
   },
   "protected": false,
+  "quality_score": 99,
   "rejection_reason": "Audit the full candidate against the authoritative English and substantiate each finding",
   "review_attempts": 1,
   "review_model": "gpt-6.1-sol",
+  "review_model_actual": "gpt-6.1-sol",
   "source_snapshot": "state/sources/142536cf76cb3ce5593ab2646ebfb169b13a5a62fd6d312bc3fd6f674bbb3403.json",
   "stage": "review2",
   "stage_budget": {
@@ -151,7 +158,7 @@
     "total_reserved_usd": 0.53739,
     "version": 1
   },
-  "status": "in_batch",
+  "status": "complete",
   "translation_attempts": 1,
   "translation_key": "f09293496cf7064cac9d811c142aa21cf794debdc06f581afb437004e3c54f52",
   "translation_model_actual": "gpt-6.1-sol"

@@ -140428,6 +140428,38 @@
     {
       "ai_notice_required": true,
       "direction": "rtl",
+      "html": "content/heb/articles/27d98489-2986-4710-bc1e-590b9ad02133.html",
+      "html_sha256": "cc752a959776ceaa16a3ca91bc73745f3f5026cb2a0bd91a14b961ac9c7ef594",
+      "human_reviewed": false,
+      "id": "27d98489-2986-4710-bc1e-590b9ad02133",
+      "images": [
+        {
+          "alt": "כריכת הספר האהבה היא כמו אש: הצהרתו של אסיר אנבפטיסטי מאת פטר רידמן",
+          "public_path": "/images/articles/27d98489-2986-4710-bc1e-590b9ad02133-1.png"
+        },
+        {
+          "alt": "כריכת הספר הצהרת אמונה מאת פטר רידמן",
+          "public_path": "/images/articles/27d98489-2986-4710-bc1e-590b9ad02133-2.png"
+        }
+      ],
+      "issue_id": "741bac3b-c01c-483d-8837-db76602fbe4f",
+      "language": "heb",
+      "language_tag": "he",
+      "metadata": "content/heb/articles/27d98489-2986-4710-bc1e-590b9ad02133.json",
+      "metadata_sha256": "e4b0f3980c31c5bce8721c0c293f48c52ae599fb94fe0ad199233cb0e97292cd",
+      "provider": "OpenAI",
+      "review_model": "gpt-6.1-sol",
+      "section": "מדף הספרים",
+      "source_revision": "ccefc5a5c3d79409cc78319f94b5490718d30670",
+      "source_translation_key": "9fd869050c67fffd73acd87679e62c8312ac616d29be250ba873eabf300f05bc",
+      "status": "ready",
+      "subtitle": null,
+      "title": "הצהרות האמונה של פטר רידמן",
+      "translation_model": "gpt-6.1-sol"
+    },
+    {
+      "ai_notice_required": true,
+      "direction": "rtl",
       "html": "content/heb/articles/28cd0392-f481-4e7c-9674-fbeb3c49fdf1.html",
       "html_sha256": "1d0bfb8f9300e9b60ea57583fab495633ba3c6aef8a0ae4b532ff0b68ec11d00",
       "human_reviewed": false,
@@ -340392,6 +340424,29 @@
       "subtitle": "Funzo la Biblia kuhusu Mamlaka ya Kiroho",
       "title": "Nguvu ya “Exousia”",
       "translation_model": "gpt-6-luna"
+    },
+    {
+      "ai_notice_required": true,
+      "direction": "ltr",
+      "html": "content/swa/articles/4fa4c74d-d2b0-433f-8108-15ed3ef8a9db.html",
+      "html_sha256": "9f2fde1fd6ecdc4f00369b56c569b0b8438606b06f659369fc5f220a1f38720e",
+      "human_reviewed": false,
+      "id": "4fa4c74d-d2b0-433f-8108-15ed3ef8a9db",
+      "images": [],
+      "issue_id": "05538f8e-6560-5f96-b313-890e87c05daf",
+      "language": "swa",
+      "language_tag": "sw",
+      "metadata": "content/swa/articles/4fa4c74d-d2b0-433f-8108-15ed3ef8a9db.json",
+      "metadata_sha256": "4fd5c42df7722f3ca09de02cc156bc24db650eb43ea8e14a866051b26072c614",
+      "provider": "OpenAI",
+      "review_model": "gpt-6.1-sol",
+      "section": null,
+      "source_revision": "ccefc5a5c3d79409cc78319f94b5490718d30670",
+      "source_translation_key": "f09293496cf7064cac9d811c142aa21cf794debdc06f581afb437004e3c54f52",
+      "status": "ready",
+      "subtitle": null,
+      "title": "Utusumbue, Bwana",
+      "translation_model": "gpt-6.1-sol"
     },
     {
       "ai_notice_required": true,

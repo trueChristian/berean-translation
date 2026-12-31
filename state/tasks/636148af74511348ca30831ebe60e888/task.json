@@ -5,7 +5,6 @@
   "autonomous_recovery": true,
   "base_html_sha256": null,
   "base_metadata_sha256": null,
-  "batch": "6f7f26c13c0847dc9fea8053f26bd4a9",
   "campaign": "auto-7dbbf0799c735051d430a9d0fb564c1f39d3b2887fe0576d414460c2d9992ccf",
   "created_at": "2026-12-28T20:58:09+00:00",
   "events": [
@@ -28,18 +27,31 @@
         },
         "total_tokens": 17730
       }
+    },
+    {
+      "model": "gpt-6.1-sol",
+      "stage": "review2",
+      "usage": {
+        "completion_tokens": 117,
+        "completion_tokens_details": {
+          "accepted_prediction_tokens": 0,
+          "audio_tokens": 0,
+          "reasoning_tokens": 85,
+          "rejected_prediction_tokens": 0
+        },
+        "prompt_tokens": 11779,
+        "prompt_tokens_details": {
+          "audio_tokens": 0,
+          "cache_write_tokens": 11776,
+          "cached_tokens": 0
+        },
+        "total_tokens": 11896
+      }
     }
   ],
   "failure_kind": "structured_response",
-  "findings": [
-    {
-      "location": "HTML/metadata contract",
-      "severity": "critical",
-      "source_quote": "",
-      "suggested_fix": "HTML structure, IDs, links, or immutable attributes changed; first difference at signature[176]: source /article[1]/section[1]/div[1]/p[1] ('end', 'p'); translation /article[1]/section[1]/div[1]/p[1]/em[1] ('start', 'em', ())",
-      "translation_quote": ""
-    }
-  ],
+  "findings": [],
+  "finished_at": "2026-12-31T11:11:03+00:00",
   "id": "636148af74511348ca30831ebe60e888",
   "issue_id": "741bac3b-c01c-483d-8837-db76602fbe4f",
   "language": "heb",
@@ -128,9 +140,11 @@
     }
   },
   "protected": false,
+  "quality_score": 98,
   "rejection_reason": "Audit the full candidate against the authoritative English and substantiate each finding",
   "review_attempts": 1,
   "review_model": "gpt-6.1-sol",
+  "review_model_actual": "gpt-6.1-sol",
   "source_snapshot": "state/sources/975e09af289dece3466530d8964574c9986c27bf84d61005ff947982bf831859.json",
   "stage": "review2",
   "stage_budget": {
@@ -144,7 +158,7 @@
     "total_reserved_usd": 0.611702,
     "version": 1
   },
-  "status": "in_batch",
+  "status": "complete",
   "translation_attempts": 1,
   "translation_key": "9fd869050c67fffd73acd87679e62c8312ac616d29be250ba873eabf300f05bc",
   "translation_model_actual": "gpt-6.1-sol"
