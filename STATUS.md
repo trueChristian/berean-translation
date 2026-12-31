@@ -2,7 +2,7 @@
 
 Generated from the pinned source catalogue and durable work records. No API call is made by this report.
 
-Generated: 2026-12-31T20:52:23+00:00.
+Generated: 2026-12-31T21:13:05+00:00.
 Published means an accepted translation is exportable here; live deployment is verified separately.
 Target categories are disjoint. Accepted publications remain published during replacement work. Source-stale versions and replacement outcomes are reported separately.
 Ready means source-compatible and exportable here; live deployment is verified separately.
@@ -12,17 +12,17 @@ Observed English revision: `d9c815975966c7850cf4b10ad7245f8526f2a5a1`
 
 Total target: 23560 article/language pairs. published: 13080 | unstarted: 0 | queued: 10477 | active: 3 | held without publication: 0.
 
-Last collection: 2026-12-31T20:51:59+00:00; newly published: 0; stop reason: wait_budget_exhausted; submitted batches remaining: 0.
+Last collection: 2026-12-31T21:12:41+00:00; newly published: 0; stop reason: wait_budget_exhausted; submitted batches remaining: 1.
 
-New API batch submissions are spaced by 180 seconds. The next interval opens at 2026-12-31T20:49:58+00:00. Collection, reconciliation and publication continue during this interval.
+New API batch submissions are spaced by 180 seconds. The next interval opens at 2026-12-31T21:08:17+00:00. Collection, reconciliation and publication continue during this interval.
 
 ## Monthly spending pace
 
 UTC month: 2026-12. Monthly limit: $120.000000. Allowance is released continuously across the actual calendar month.
-Released so far: $119.497751. Recorded usage at frozen prices: $117.959764. Unresolved request reservations: $1.131691.
-Available for a new request: $0.406296. Remaining monthly headroom: $0.908545.
+Released so far: $119.553259. Recorded usage at frozen prices: $117.959764. Unresolved request reservations: $1.431910.
+Available for a new request: $0.161585. Remaining monthly headroom: $0.608326.
 Reservations are conservative potential charges, not a provider invoice. Collection, reconciliation and publication continue while new purchases wait.
-Calculated at 2026-12-31T20:53:09.811554+00:00. [Detailed allowance and accounting diagnostics](state/monthly-budget-status.json).
+Calculated at 2026-12-31T21:13:48.742659+00:00. [Detailed allowance and accounting diagnostics](state/monthly-budget-status.json).
 
 | Issue selector | Articles | Published / target | Unstarted | Queued / admission | Active | Held without publication | Source stale | Failed replacements |
 | --- | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: |
@@ -7963,7 +7963,7 @@ Provider completion and local collection are separate clocks. Older records with
 | [6dcde977fa474f74a0ef53119a6fddaf](state/batches/6dcde977fa474f74a0ef53119a6fddaf/batch.json) / correct | collected / completed | 2 / 2 / 0 | 2026-12-31T13:45:24+00:00 | 2026-12-31T14:06:25+00:00 | 2026-12-31T14:06:23+00:00 |
 | [6dd79bb12ae64b7d8ae5e5a8686d06d4](state/batches/6dd79bb12ae64b7d8ae5e5a8686d06d4/batch.json) / review1 | collected / completed | 1 / 1 / 0 | 2026-10-29T10:32:46+00:00 | 2026-10-29T12:23:12+00:00 | 2026-10-29T12:23:12+00:00 |
 | [6ddb92a470aa406ebda0bb0772f33483](state/batches/6ddb92a470aa406ebda0bb0772f33483/batch.json) / translate | collected / completed | 10 / 10 / 0 | 2026-10-01T19:12:08+00:00 | 2026-10-01T19:12:34+00:00 | 2026-10-01T19:12:34+00:00 |
-| [6de1d577f5b54a41b066c737f8a01cfc](state/batches/6de1d577f5b54a41b066c737f8a01cfc/batch.json) / correct | prepared / not recorded | ? / ? / ? | not recorded | not collected | not recorded |
+| [6de1d577f5b54a41b066c737f8a01cfc](state/batches/6de1d577f5b54a41b066c737f8a01cfc/batch.json) / correct | submitted / in_progress | 1 / 0 / 0 | not recorded | not collected | 2026-12-31T21:11:16+00:00 |
 | [6de949d699254770a7a69f858e48c953](state/batches/6de949d699254770a7a69f858e48c953/batch.json) / correct | collected / completed | 1 / 1 / 0 | 2026-11-23T01:08:42+00:00 | 2026-11-23T01:24:27+00:00 | 2026-11-23T01:24:27+00:00 |
 | [6de9ead7f017400781579bd6160c4db4](state/batches/6de9ead7f017400781579bd6160c4db4/batch.json) / review2 | collected / completed | 1 / 1 / 0 | 2026-12-09T03:57:59+00:00 | 2026-12-09T03:58:38+00:00 | 2026-12-09T03:58:37+00:00 |
 | [6dfa439ee84b4bc2a7d9563743ce7cb3](state/batches/6dfa439ee84b4bc2a7d9563743ce7cb3/batch.json) / translate | collected / completed | 1 / 1 / 0 | 2026-10-11T13:10:30+00:00 | 2026-10-11T13:12:33+00:00 | 2026-10-11T13:12:33+00:00 |
