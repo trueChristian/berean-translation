@@ -1,0 +1,32 @@
+{
+  "received_at": "2026-12-31T02:35:57+00:00",
+  "response": {
+    "content": "{\"findings\":[{\"location\":\"translation.html: aya inayoanza “Wakati huo, naamini Mungu...”\",\"severity\":\"minor\",\"source_quote\":\"one that I knew by heart\",\"suggested_fix\":\"Badilisha “mstari nilioujua kwa moyo” kuwa “mstari nilioujua kwa kukariri”.\",\"translation_quote\":\"mstari nilioujua kwa moyo\"}],\"findings_complete\":true,\"passed\":true,\"score\":98}",
+    "content_bytes": 357,
+    "content_evidence_truncated": false,
+    "content_sha256": "43233abf4e7b1e51900fa5b874cfd6c4cfa4878cac185e9bd975fd528da404ad",
+    "finish_reason": "stop",
+    "model": "gpt-6-astra",
+    "outcome": "structured_response",
+    "provider_failure": null,
+    "usage": {
+      "completion_tokens": 209,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 97,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 12597,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 12594,
+        "cached_tokens": 0
+      },
+      "total_tokens": 12806
+    }
+  },
+  "review_attempts": 1,
+  "stage": "review2",
+  "translation_attempts": 1
+}

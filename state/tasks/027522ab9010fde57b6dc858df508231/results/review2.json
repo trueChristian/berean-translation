@@ -1,0 +1,38 @@
+{
+  "provenance": {
+    "model": "gpt-6-astra",
+    "request_id": "193a4562-4529-4a37-8423-59b80534b9d2",
+    "response_id": "chatcmpl-F10H7knKIaXOd3DWh9bQI08bEY3yc",
+    "usage": {
+      "completion_tokens": 209,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 97,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 12597,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 12594,
+        "cached_tokens": 0
+      },
+      "total_tokens": 12806
+    }
+  },
+  "received_at": "2026-12-31T02:35:57+00:00",
+  "result": {
+    "findings": [
+      {
+        "location": "translation.html: aya inayoanza “Wakati huo, naamini Mungu...”",
+        "severity": "minor",
+        "source_quote": "one that I knew by heart",
+        "suggested_fix": "Badilisha “mstari nilioujua kwa moyo” kuwa “mstari nilioujua kwa kukariri”.",
+        "translation_quote": "mstari nilioujua kwa moyo"
+      }
+    ],
+    "findings_complete": true,
+    "passed": true,
+    "score": 98
+  }
+}
