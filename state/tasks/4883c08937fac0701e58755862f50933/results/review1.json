@@ -1,0 +1,38 @@
+{
+  "provenance": {
+    "model": "gpt-6-luna",
+    "request_id": "b4a8bc49-b01b-4340-b731-ffdbbbcf659d",
+    "response_id": "chatcmpl-F18BDr8b2cr4gLXqVxorn0Z5rft2Q",
+    "usage": {
+      "completion_tokens": 901,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 777,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 9918,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 9915,
+        "cached_tokens": 0
+      },
+      "total_tokens": 10819
+    }
+  },
+  "received_at": "2026-12-31T11:10:22+00:00",
+  "result": {
+    "findings": [
+      {
+        "location": "HTML paragraph 1",
+        "severity": "minor",
+        "source_quote": "A man may get hold of the wrong end of a poker",
+        "suggested_fix": "Replace “poker” with a clear Kiswahili description, such as “chuma cha kuchokolea moto,” so the object in the analogy is not mistaken for the card game.",
+        "translation_quote": "Mtu anaweza kuushika poker upande usiofaa"
+      }
+    ],
+    "findings_complete": true,
+    "passed": true,
+    "score": 98
+  }
+}

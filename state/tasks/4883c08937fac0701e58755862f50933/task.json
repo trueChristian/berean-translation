@@ -5,7 +5,6 @@
   "autonomous_recovery": false,
   "base_html_sha256": null,
   "base_metadata_sha256": null,
-  "batch": "5c34fa161943417b8e2d203a671f862b",
   "campaign": "auto-7c8ec6072a2550df52882e5cf9aa3bd3392e014aba25c525e5c7ee9861906041",
   "created_at": "2026-12-07T10:00:27+00:00",
   "events": [
@@ -28,10 +27,39 @@
         },
         "total_tokens": 9624
       }
+    },
+    {
+      "model": "gpt-6-luna",
+      "stage": "review1",
+      "usage": {
+        "completion_tokens": 901,
+        "completion_tokens_details": {
+          "accepted_prediction_tokens": 0,
+          "audio_tokens": 0,
+          "reasoning_tokens": 777,
+          "rejected_prediction_tokens": 0
+        },
+        "prompt_tokens": 9918,
+        "prompt_tokens_details": {
+          "audio_tokens": 0,
+          "cache_write_tokens": 9915,
+          "cached_tokens": 0
+        },
+        "total_tokens": 10819
+      }
     }
   ],
   "failure_kind": "structured_response",
-  "findings": [],
+  "findings": [
+    {
+      "location": "HTML paragraph 1",
+      "severity": "minor",
+      "source_quote": "A man may get hold of the wrong end of a poker",
+      "suggested_fix": "Replace “poker” with a clear Kiswahili description, such as “chuma cha kuchokolea moto,” so the object in the analogy is not mistaken for the card game.",
+      "translation_quote": "Mtu anaweza kuushika poker upande usiofaa"
+    }
+  ],
+  "finished_at": "2026-12-31T11:10:22+00:00",
   "id": "4883c08937fac0701e58755862f50933",
   "issue_id": "07955de4-6574-4a4b-9c1b-f216374c02ee",
   "language": "swa",
@@ -120,9 +148,11 @@
     }
   },
   "protected": false,
+  "quality_score": 98,
   "rejection_reason": "Audit the full candidate against the authoritative English and substantiate each finding",
   "review_attempts": 1,
   "review_model": "gpt-6-luna",
+  "review_model_actual": "gpt-6-luna",
   "source_snapshot": "state/sources/6787fee846694f72d833f4352ef327e83aee10bbd66c84077ba84aeb33384982.json",
   "stage": "review1",
   "stage_budget": {
@@ -138,7 +168,7 @@
     "total_reserved_usd": 0.09073,
     "version": 1
   },
-  "status": "in_batch",
+  "status": "complete",
   "translation_attempts": 1,
   "translation_key": "12ecac15cfbc01dc73c6465f6e9b62b72e07659904a3aab7621b587b0c2472e4",
   "translation_model_actual": "gpt-6-luna"

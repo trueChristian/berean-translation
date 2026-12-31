@@ -1,0 +1,14 @@
+{
+  "findings": [
+    {
+      "location": "HTML paragraph 1",
+      "severity": "minor",
+      "source_quote": "A man may get hold of the wrong end of a poker",
+      "suggested_fix": "Replace “poker” with a clear Kiswahili description, such as “chuma cha kuchokolea moto,” so the object in the analogy is not mistaken for the card game.",
+      "translation_quote": "Mtu anaweza kuushika poker upande usiofaa"
+    }
+  ],
+  "outcome": "complete",
+  "reason": null,
+  "stage": "terminal"
+}
