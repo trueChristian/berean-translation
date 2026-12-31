@@ -1,0 +1,30 @@
+{
+  "provenance": {
+    "model": "gpt-6.1-sol",
+    "request_id": "d7634a81-9911-4a83-822d-0ab4d876ef82",
+    "response_id": "chatcmpl-F1888lc0mLj9gn64Z4Xx0S6vtDimx",
+    "usage": {
+      "completion_tokens": 553,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 106,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 2100,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 1065,
+        "cached_tokens": 1032
+      },
+      "total_tokens": 2653
+    }
+  },
+  "received_at": "2026-12-31T11:04:10+00:00",
+  "result": {
+    "html": "<article data-article-id=\"4fa4c74d-d2b0-433f-8108-15ed3ef8a9db\">\n  <div class=\"poem\">\n    <p><strong>Utusumbue, Bwana,</strong> wakati<br>\n    tunaporidhika mno na nafsi zetu;<br>\n    Wakati ndoto zetu zimetimia<br>\n    kwa sababu tuliota mambo madogo mno;<br>\n    Wakati tulipowasili salama<br>\n    kwa sababu tulisafiri kwa meli karibu mno na ufuo.<br>\n    Utusumbue, Bwana, wakati<br>\n    Kwa wingi wa vitu tulivyo navyo<br>\n    tumepoteza kiu yetu<br>\n    ya maji ya uzima;<br>\n    Baada ya kuyapenda maisha,<br>\n    tumeacha kuota kuhusu umilele;<br>\n    Na katika juhudi zetu za kujenga dunia mpya,<br>\n    tumeruhusu maono yetu<br>\n    ya mbingu mpya kufifia.<br>\n    Utusumbue, Bwana, ili tuthubutu kwa ujasiri zaidi,<br>\n    Kuelekea bahari pana zaidi<br>\n    ambako dhoruba zitaonyesha uwezo wako wa kutawala;<br>\n    Ambako tukiacha kuiona nchi kavu,<br>\n    tutaziona nyota.</p>\n\n    <p>Tunakuomba upanue<br>\n    Upeo wa matumaini yetu;<br>\n    Na utusukume kuelekea wakati ujao<br>\n    Kwa nguvu, ujasiri, tumaini na upendo.</p>\n  </div>\n\n  <p class=\"byline\">~Sir Frances Drake 1577</p>\n</article>\n",
+    "section": null,
+    "subtitle": null,
+    "title": "Utusumbue, Bwana"
+  }
+}
