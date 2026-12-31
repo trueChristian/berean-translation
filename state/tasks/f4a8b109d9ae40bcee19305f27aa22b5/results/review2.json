@@ -1,0 +1,38 @@
+{
+  "provenance": {
+    "model": "gpt-6.1-sol",
+    "request_id": "5ecdaa43-b851-4a1d-9104-f5226c0fedf0",
+    "response_id": "chatcmpl-F0yKtB9sBiatWZYmvisNCtP2tyAzW",
+    "usage": {
+      "completion_tokens": 226,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 88,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 7073,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 5970,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 7299
+    }
+  },
+  "received_at": "2026-12-31T00:42:37+00:00",
+  "result": {
+    "findings": [
+      {
+        "location": "translation.html, secondo paragrafo",
+        "severity": "minor",
+        "source_quote": "to a captive audience",
+        "suggested_fix": "Sostituire «davanti a un pubblico che non poteva andarsene» con «davanti a un pubblico dall’ascolto assicurato».",
+        "translation_quote": "davanti a un pubblico che non poteva andarsene"
+      }
+    ],
+    "findings_complete": true,
+    "passed": true,
+    "score": 98
+  }
+}

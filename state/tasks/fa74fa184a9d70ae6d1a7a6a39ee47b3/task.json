@@ -5,7 +5,6 @@
   "autonomous_recovery": true,
   "base_html_sha256": null,
   "base_metadata_sha256": null,
-  "batch": "d06252775d174d2a96f9ffdb51b8a993",
   "campaign": "auto-798a566149f3561cb38196bfa9fb3786aa912cb18e1511cdee55140b2c683acf",
   "created_at": "2026-12-30T23:34:53+00:00",
   "events": [
@@ -28,25 +27,31 @@
         },
         "total_tokens": 5368
       }
+    },
+    {
+      "model": "gpt-6.1-sol",
+      "stage": "review2",
+      "usage": {
+        "completion_tokens": 109,
+        "completion_tokens_details": {
+          "accepted_prediction_tokens": 0,
+          "audio_tokens": 0,
+          "reasoning_tokens": 77,
+          "rejected_prediction_tokens": 0
+        },
+        "prompt_tokens": 3628,
+        "prompt_tokens_details": {
+          "audio_tokens": 0,
+          "cache_write_tokens": 2525,
+          "cached_tokens": 1100
+        },
+        "total_tokens": 3737
+      }
     }
   ],
   "failure_kind": "structured_response",
-  "findings": [
-    {
-      "location": "Title and opening paragraph; also paragraph beginning “The issue may be…”",
-      "severity": "major",
-      "source_quote": "Title: “Reacting or Responding.” Opening: “respond in obedience to the voice of God rather than to react in the flesh.” Paragraph 7: “We may react to the faults of our parents, church leaders or other brothers and sisters.”",
-      "suggested_fix": "Preserve the article’s distinction between a deliberate response and an impulsive reaction. For the title, use “Kutenda kwa msukumo au Kuitikia.” In the opening, change the contrast to “kuitikia kwa utii sauti ya Mungu badala ya kutenda kwa msukumo wa mwili.” In paragraph 7, render “react to the faults” as “kutenda kwa msukumo kutokana na makosa.”",
-      "translation_quote": "Title: “Kuitikia au Kujibu.” Opening: “kuitikia kwa utii sauti ya Mungu badala ya kuitikia kwa jinsi ya mwili.” Paragraph 7: “Tunaweza kuitikia makosa ya wazazi wetu, viongozi wa kanisa au ndugu na dada wengine.”"
-    },
-    {
-      "location": "Paragraph 9",
-      "severity": "minor",
-      "source_quote": "“When we have an attitude of humble submission to God’s plan”",
-      "suggested_fix": "Remove the redundant wording, for example: “Tunapojinyenyekeza chini ya mpango wa Mungu.”",
-      "translation_quote": "“Tunapokuwa na mtazamo wa kujinyenyekeza kwa unyenyekevu chini ya mpango wa Mungu”"
-    }
-  ],
+  "findings": [],
+  "finished_at": "2026-12-31T00:42:37+00:00",
   "id": "fa74fa184a9d70ae6d1a7a6a39ee47b3",
   "issue_id": "58e5607a-c1e0-472f-9c84-1527f23cc887",
   "language": "swa",
@@ -135,9 +140,11 @@
     }
   },
   "protected": false,
+  "quality_score": 99,
   "rejection_reason": "Audit the full candidate against the authoritative English and substantiate each finding",
   "review_attempts": 1,
   "review_model": "gpt-6.1-sol",
+  "review_model_actual": "gpt-6.1-sol",
   "source_snapshot": "state/sources/7903de85b035dddaa5c4e525d071cda19ff80b8c3ef34dddc5664d14d88561bb.json",
   "stage": "review2",
   "stage_budget": {
@@ -151,7 +158,7 @@
     "total_reserved_usd": 0.550551,
     "version": 1
   },
-  "status": "in_batch",
+  "status": "complete",
   "translation_attempts": 1,
   "translation_key": "b49918e163cfc8e598404acd59ab00ae228678e99b2eb24c2d57351985cd1f11",
   "translation_model_actual": "gpt-6.1-sol"

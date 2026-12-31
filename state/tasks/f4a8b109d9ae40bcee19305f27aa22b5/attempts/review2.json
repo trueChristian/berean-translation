@@ -1,0 +1,32 @@
+{
+  "received_at": "2026-12-31T00:42:37+00:00",
+  "response": {
+    "content": "{\n  \"findings\": [\n    {\n      \"location\": \"translation.html, secondo paragrafo\",\n      \"severity\": \"minor\",\n      \"source_quote\": \"to a captive audience\",\n      \"suggested_fix\": \"Sostituire «davanti a un pubblico che non poteva andarsene» con «davanti a un pubblico dall’ascolto assicurato».\",\n      \"translation_quote\": \"davanti a un pubblico che non poteva andarsene\"\n    }\n  ],\n  \"findings_complete\": true,\n  \"passed\": true,\n  \"score\": 98\n}",
+    "content_bytes": 449,
+    "content_evidence_truncated": false,
+    "content_sha256": "6848225e23cb750568b4f3683cc6481852c4324450569c7bbcdc034efd0d8cc7",
+    "finish_reason": "stop",
+    "model": "gpt-6.1-sol",
+    "outcome": "structured_response",
+    "provider_failure": null,
+    "usage": {
+      "completion_tokens": 226,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 88,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 7073,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 5970,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 7299
+    }
+  },
+  "review_attempts": 1,
+  "stage": "review2",
+  "translation_attempts": 1
+}

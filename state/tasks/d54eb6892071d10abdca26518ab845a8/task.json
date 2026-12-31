@@ -5,7 +5,6 @@
   "autonomous_recovery": true,
   "base_html_sha256": null,
   "base_metadata_sha256": null,
-  "batch": "d06252775d174d2a96f9ffdb51b8a993",
   "campaign": "auto-798a566149f3561cb38196bfa9fb3786aa912cb18e1511cdee55140b2c683acf",
   "created_at": "2026-12-30T23:34:53+00:00",
   "events": [
@@ -28,32 +27,31 @@
         },
         "total_tokens": 22652
       }
+    },
+    {
+      "model": "gpt-6.1-sol",
+      "stage": "review2",
+      "usage": {
+        "completion_tokens": 130,
+        "completion_tokens_details": {
+          "accepted_prediction_tokens": 0,
+          "audio_tokens": 0,
+          "reasoning_tokens": 98,
+          "rejected_prediction_tokens": 0
+        },
+        "prompt_tokens": 14564,
+        "prompt_tokens_details": {
+          "audio_tokens": 0,
+          "cache_write_tokens": 13461,
+          "cached_tokens": 1100
+        },
+        "total_tokens": 14694
+      }
     }
   ],
   "failure_kind": "structured_response",
-  "findings": [
-    {
-      "location": "Proverbs 31:10 quotation",
-      "severity": "major",
-      "source_quote": "“for her price is far above rubies.”",
-      "suggested_fix": "Replace “פנינים” with “אודמים” in the quotation so it preserves the source’s “rubies.”",
-      "translation_quote": "“וְרָחוֹק מִפְּנִינִים מִכְרָהּ.”"
-    },
-    {
-      "location": "Proverbs 31:22 quotation",
-      "severity": "major",
-      "source_quote": "“her clothing is silk and purple.”",
-      "suggested_fix": "Replace “שֵׁשׁ” with “מֶשִׁי” to render “silk” as printed in the source.",
-      "translation_quote": "“שֵׁשׁ וְאַרְגָּמָן לְבוּשָׁהּ.”"
-    },
-    {
-      "location": "Verse 29, Scripture reference",
-      "severity": "major",
-      "source_quote": "“2 Peter 1:57”",
-      "suggested_fix": "Preserve the source’s printed reference numbers; change “פטרוס השנייה א׳:5-7” to “פטרוס השנייה א׳:57”.",
-      "translation_quote": "“פטרוס השנייה א׳:5-7”"
-    }
-  ],
+  "findings": [],
+  "finished_at": "2026-12-31T00:42:37+00:00",
   "id": "d54eb6892071d10abdca26518ab845a8",
   "issue_id": "5a267233-b126-4092-a82b-2cd2ed4884af",
   "language": "heb",
@@ -142,9 +140,11 @@
     }
   },
   "protected": false,
+  "quality_score": 98,
   "rejection_reason": "Audit the full candidate against the authoritative English and substantiate each finding",
   "review_attempts": 1,
   "review_model": "gpt-6.1-sol",
+  "review_model_actual": "gpt-6.1-sol",
   "source_snapshot": "state/sources/4fefa5472e0d07b148d49a7b032772fb36eba19d28aac699cd787b53a738d123.json",
   "stage": "review2",
   "stage_budget": {
@@ -158,7 +158,7 @@
     "total_reserved_usd": 0.992278,
     "version": 1
   },
-  "status": "in_batch",
+  "status": "complete",
   "translation_attempts": 1,
   "translation_key": "021154e68bad210f90b82af6c2e683c06ab443860b61f717ad491da3fbfe2e55",
   "translation_model_actual": "gpt-6.1-sol"

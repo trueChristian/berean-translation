@@ -5,7 +5,6 @@
   "autonomous_recovery": true,
   "base_html_sha256": null,
   "base_metadata_sha256": null,
-  "batch": "d06252775d174d2a96f9ffdb51b8a993",
   "campaign": "auto-798a566149f3561cb38196bfa9fb3786aa912cb18e1511cdee55140b2c683acf",
   "created_at": "2026-12-30T23:34:54+00:00",
   "events": [
@@ -28,25 +27,31 @@
         },
         "total_tokens": 12707
       }
+    },
+    {
+      "model": "gpt-6.1-sol",
+      "stage": "review2",
+      "usage": {
+        "completion_tokens": 76,
+        "completion_tokens_details": {
+          "accepted_prediction_tokens": 0,
+          "audio_tokens": 0,
+          "reasoning_tokens": 44,
+          "rejected_prediction_tokens": 0
+        },
+        "prompt_tokens": 8470,
+        "prompt_tokens_details": {
+          "audio_tokens": 0,
+          "cache_write_tokens": 7367,
+          "cached_tokens": 1100
+        },
+        "total_tokens": 8546
+      }
     }
   ],
   "failure_kind": "structured_response",
-  "findings": [
-    {
-      "location": "HTML, paragraphe 4 (référence biblique)",
-      "severity": "major",
-      "source_quote": "“(-see Luke 1:31-35)”",
-      "suggested_fix": "Keep the translation’s existing reference but clarify that this passage is cited as confirmation of what Mary had already been told; the reference in the source appears to be incorrect for the angel’s confirmation to Joseph.",
-      "translation_quote": "« … l’enfant doit être le Fils de Dieu. (voir Luc 1:31-35) »"
-    },
-    {
-      "location": "HTML, paragraphe 14",
-      "severity": "major",
-      "source_quote": "“This belief, however, is not as widely accepted and the first point, as even Augustine repeatedly asserts that she was born in original sin.”",
-      "suggested_fix": "Correct the comparison so it says that this belief is not as widely accepted as the first point: « Cette croyance n’est toutefois pas aussi largement acceptée que la première, puisque Augustin affirme à plusieurs reprises qu’elle est née dans le péché originel. »",
-      "translation_quote": "« Cette croyance n’est toutefois pas aussi largement acceptée que la première, puisque Augustin affirme à plusieurs reprises qu’elle est née dans le péché originel. »"
-    }
-  ],
+  "findings": [],
+  "finished_at": "2026-12-31T00:42:37+00:00",
   "id": "dc7575a4fe072edcee27e6a4410971ff",
   "issue_id": "5b37aca8-4c81-5079-80f9-33af1c139beb",
   "language": "fra",
@@ -135,9 +140,11 @@
     }
   },
   "protected": false,
+  "quality_score": 99,
   "rejection_reason": "Audit the full candidate against the authoritative English and substantiate each finding",
   "review_attempts": 1,
   "review_model": "gpt-6.1-sol",
+  "review_model_actual": "gpt-6.1-sol",
   "source_snapshot": "state/sources/f9b4418b2710bd1c309aef8ed25360d151678fe63843f70fcb80cf52b766539b.json",
   "stage": "review2",
   "stage_budget": {
@@ -151,7 +158,7 @@
     "total_reserved_usd": 0.592131,
     "version": 1
   },
-  "status": "in_batch",
+  "status": "complete",
   "translation_attempts": 1,
   "translation_key": "400edf3bc194ea2d6a29cc6c0415fa531d5ac250c4728bac3ae653fb5ee65618",
   "translation_model_actual": "gpt-6.1-sol"
