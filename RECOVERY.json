@@ -5,7 +5,7 @@
   "budget_enforcement": "monthly_calendar_pacing",
   "committed_usd": 2755.26534,
   "counts": {
-    "active": 10648,
+    "active": 10647,
     "already_translated": 106,
     "human_reviewed_or_edited_protected": 2
   },
@@ -2555,7 +2555,7 @@
       "article_id": "9e00796d-c208-41a6-afd0-4873b7ac1393",
       "language": "afr",
       "latest_task": "d2367a85af0dd7d2bfc2ce80df5c4356",
-      "processing_status": "queued",
+      "processing_status": "in_batch",
       "reason": "active"
     },
     {
@@ -73835,14 +73835,6 @@
       "article_id": "3c3a0a2c-4d64-404e-b159-df13ba7e3cf2",
       "language": "swa",
       "latest_task": "377fcf3036b553d8dc34994f9bc7e0b8",
-      "processing_status": "queued",
-      "reason": "active"
-    },
-    {
-      "accepted_cycles": 2,
-      "article_id": "3c96074a-7088-4b10-a116-82baa7bafb1e",
-      "language": "swa",
-      "latest_task": "027522ab9010fde57b6dc858df508231",
       "processing_status": "queued",
       "reason": "active"
     },
