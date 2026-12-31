@@ -1,0 +1,38 @@
+{
+  "provenance": {
+    "model": "gpt-6.1-sol",
+    "request_id": "a73f4a02-9669-4752-a3b0-6236e12d317d",
+    "response_id": "chatcmpl-F11KjULaHguxxaKoBiATWgfC9HQ4a",
+    "usage": {
+      "completion_tokens": 245,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 84,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 8583,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 8580,
+        "cached_tokens": 0
+      },
+      "total_tokens": 8828
+    }
+  },
+  "received_at": "2026-12-31T03:42:59+00:00",
+  "result": {
+    "findings": [
+      {
+        "location": "translation.html, eerste alinea onder ‘Helpers en dienaren’",
+        "severity": "minor",
+        "source_quote": "but as fellow doers who are helpers of each other’s joy",
+        "suggested_fix": "Vervang ‘als mededaders die bijdragen aan elkaars vreugde’ door ‘als mensen die samen het Woord doen en bijdragen aan elkaars vreugde’.",
+        "translation_quote": "maar als mededaders die bijdragen aan elkaars vreugde"
+      }
+    ],
+    "findings_complete": true,
+    "passed": true,
+    "score": 98
+  }
+}

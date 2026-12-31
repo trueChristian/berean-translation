@@ -5,7 +5,6 @@
   "autonomous_recovery": true,
   "base_html_sha256": null,
   "base_metadata_sha256": null,
-  "batch": "a0673341e60e427ab2648eab7fa5c49a",
   "campaign": "auto-7c0bad57e51d6bdfa998dcfd76d89e1406a46848cd79034ea2d4b6308b3d359f",
   "created_at": "2026-12-28T19:30:20+00:00",
   "events": [
@@ -28,32 +27,39 @@
         },
         "total_tokens": 12773
       }
+    },
+    {
+      "model": "gpt-6.1-sol",
+      "stage": "review2",
+      "usage": {
+        "completion_tokens": 245,
+        "completion_tokens_details": {
+          "accepted_prediction_tokens": 0,
+          "audio_tokens": 0,
+          "reasoning_tokens": 84,
+          "rejected_prediction_tokens": 0
+        },
+        "prompt_tokens": 8583,
+        "prompt_tokens_details": {
+          "audio_tokens": 0,
+          "cache_write_tokens": 8580,
+          "cached_tokens": 0
+        },
+        "total_tokens": 8828
+      }
     }
   ],
   "failure_kind": "structured_response",
   "findings": [
     {
-      "location": "1 Corinthians 11:31–32 and Hebrews 12:5 discussion",
-      "severity": "major",
-      "source_quote": "“producing in us the image of His sons”",
-      "suggested_fix": "Change “het beeld van Zijn Zoon” to “het beeld van Zijn kinderen” to preserve the source’s plural reference.",
-      "translation_quote": "“het beeld van Zijn Zoon in ons voortbrengt”"
-    },
-    {
-      "location": "James 3:13–18 quotation",
-      "severity": "major",
-      "source_quote": "“easy to be intreated”",
-      "suggested_fix": "Replace “gezeggelijk” with “voor rede vatbaar” or “inschikkelijk” to convey openness to being reasoned with.",
-      "translation_quote": "“vriendelijk, gezeggelijk, vol barmhartigheid”"
-    },
-    {
-      "location": "Helpers and servants; Hebrews 12:12–13",
-      "severity": "major",
-      "source_quote": "“so that the lame would be healed rather than turned away”",
-      "suggested_fix": "Replace “en niet van de weg afraakt” with “in plaats van afgewezen te worden” to preserve the contrast with being turned away.",
-      "translation_quote": "“zodat de kreupele genezen wordt en niet van de weg afraakt”"
+      "location": "translation.html, eerste alinea onder ‘Helpers en dienaren’",
+      "severity": "minor",
+      "source_quote": "but as fellow doers who are helpers of each other’s joy",
+      "suggested_fix": "Vervang ‘als mededaders die bijdragen aan elkaars vreugde’ door ‘als mensen die samen het Woord doen en bijdragen aan elkaars vreugde’.",
+      "translation_quote": "maar als mededaders die bijdragen aan elkaars vreugde"
     }
   ],
+  "finished_at": "2026-12-31T03:42:59+00:00",
   "id": "5dcaa62638bd85bc4f42aa3b0b874b44",
   "issue_id": "05538f8e-6560-5f96-b313-890e87c05daf",
   "language": "nld",
@@ -142,9 +148,11 @@
     }
   },
   "protected": false,
+  "quality_score": 98,
   "rejection_reason": "Audit the full candidate against the authoritative English and substantiate each finding",
   "review_attempts": 1,
   "review_model": "gpt-6.1-sol",
+  "review_model_actual": "gpt-6.1-sol",
   "source_snapshot": "state/sources/32709e9e1ee997edaa9434162a212908742319d7ee3ae5bc20e75ad2766e917f.json",
   "stage": "review2",
   "stage_budget": {
@@ -158,7 +166,7 @@
     "total_reserved_usd": 0.586282,
     "version": 1
   },
-  "status": "in_batch",
+  "status": "complete",
   "translation_attempts": 1,
   "translation_key": "ebe7ecab4743984d98acf839285c9c41a9c35b253dfb10d6a7c258ac09968d3c",
   "translation_model_actual": "gpt-6.1-sol"
