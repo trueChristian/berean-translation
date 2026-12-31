@@ -18,10 +18,27 @@
     }
   ],
   "payload_sha256": "00302b247d63fbec79592f32b0a9cf43266ad00a4e24e8aca9ceed186e20747e",
-  "remote_id": null,
+  "remote_cancelled_at": null,
+  "remote_cancelling_at": null,
+  "remote_completed_at": null,
+  "remote_created_at": 1798681990,
+  "remote_errors": [],
+  "remote_expired_at": null,
+  "remote_expires_at": 1798768390,
+  "remote_failed_at": null,
+  "remote_finalizing_at": null,
+  "remote_id": "batch_6b35b58637a4819083080131054c966f",
+  "remote_in_progress_at": null,
+  "remote_observed_at": "2026-12-31T01:53:10+00:00",
+  "remote_request_counts": {
+    "completed": 0,
+    "failed": 0,
+    "total": 0
+  },
+  "remote_status": "validating",
   "reserved_usd": 1.388882,
   "stage": "correct",
-  "status": "submitting",
+  "status": "submitted",
   "submission_started_at": "2026-12-31T01:53:04+00:00",
   "tasks": [
     "d2367a85af0dd7d2bfc2ce80df5c4356"
