@@ -16,11 +16,22 @@
   "input_file_id": "file-ErWG1eDEseMu7rpGNUzBX1",
   "last_collector_visit_at": "2027-01-01T21:10:39+00:00",
   "model": "gpt-6.1-sol",
+  "monthly_budget_reservations": [
+    {
+      "amount_usd": "0.861526",
+      "payload_sha256": "1b9fd1ce623437aa0b37c165e0220e58e19d6d6616a94e2925a7e39e9f9875c8",
+      "period": "2027-01",
+      "policy": "owner-2026-12-10-monthly-paced-spending",
+      "reserved_at": "2027-01-01T21:11:48+00:00",
+      "version": 1
+    }
+  ],
   "payload_sha256": "1b9fd1ce623437aa0b37c165e0220e58e19d6d6616a94e2925a7e39e9f9875c8",
   "remote_id": null,
   "reserved_usd": 0.861526,
   "stage": "review2",
-  "status": "prepared",
+  "status": "submitting",
+  "submission_started_at": "2027-01-01T21:11:49+00:00",
   "tasks": [
     "a7de1ea963e61441ce8129acbb7e9660",
     "a93549128da542e12cf8422af771f474",
