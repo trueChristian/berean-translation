@@ -5,7 +5,6 @@
   "autonomous_recovery": true,
   "base_html_sha256": null,
   "base_metadata_sha256": null,
-  "batch": "e21232cd46144b0b88070a32c8c5f48c",
   "campaign": "auto-7ed1f1a8a7c3a80261f96cbad4653711bad7d2a533990c0b4ad700ce3a5c97e5",
   "created_at": "2026-12-10T08:28:40+00:00",
   "events": [
@@ -28,18 +27,31 @@
         },
         "total_tokens": 38539
       }
+    },
+    {
+      "model": "gpt-6.1-sol",
+      "stage": "review2",
+      "usage": {
+        "completion_tokens": 102,
+        "completion_tokens_details": {
+          "accepted_prediction_tokens": 0,
+          "audio_tokens": 0,
+          "reasoning_tokens": 70,
+          "rejected_prediction_tokens": 0
+        },
+        "prompt_tokens": 25456,
+        "prompt_tokens_details": {
+          "audio_tokens": 0,
+          "cache_write_tokens": 24353,
+          "cached_tokens": 1100
+        },
+        "total_tokens": 25558
+      }
     }
   ],
   "failure_kind": "structured_response",
-  "findings": [
-    {
-      "location": "Lukas 16, Abschnitt „Macht euch Freunde …“",
-      "severity": "major",
-      "source_quote": "“Make to yourselves friends of the mammon of unrighteousness; that, when ye fail, they may receive you into everlasting habitations.”",
-      "suggested_fix": "Ändere „wenn er zu Ende geht“ zu einer Formulierung, die sich auf „ihr“ bezieht, etwa „wenn ihr am Ende seid“ oder „wenn ihr sterbt“; der englische Text sagt „when ye fail“, nicht dass der Mammon zu Ende geht.",
-      "translation_quote": "„Macht euch Freunde mit dem ungerechten Mammon, damit sie euch, wenn er zu Ende geht, in die ewigen Wohnungen aufnehmen.“"
-    }
-  ],
+  "findings": [],
+  "finished_at": "2027-01-01T08:33:19+00:00",
   "id": "25d74e5f14ed95efc656faaeef09f479",
   "issue_id": "e4a7fc78-9aac-5bb1-9566-12c2a6c03eff",
   "language": "deu",
@@ -128,9 +140,11 @@
     }
   },
   "protected": false,
+  "quality_score": 98,
   "rejection_reason": "Audit the full candidate against the authoritative English and substantiate each finding",
   "review_attempts": 1,
   "review_model": "gpt-6.1-sol",
+  "review_model_actual": "gpt-6.1-sol",
   "source_snapshot": "state/sources/16e9ec026a3f8ee93067448d8dae005a3c2da253ca1e93ba1a8e3f97d617f7fc.json",
   "stage": "review2",
   "stage_budget": {
@@ -144,7 +158,7 @@
     "total_reserved_usd": 1.102013,
     "version": 1
   },
-  "status": "in_batch",
+  "status": "complete",
   "translation_attempts": 1,
   "translation_key": "04b8d0bd0c661c7c1e08511390c13857b08a26a0c950e7f8a20a1402f175f118",
   "translation_model_actual": "gpt-6.1-sol"

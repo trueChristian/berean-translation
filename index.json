@@ -27764,6 +27764,29 @@
     {
       "ai_notice_required": true,
       "direction": "rtl",
+      "html": "content/ara/articles/5ad40684-ea16-43ba-be8d-a8a1687a446c.html",
+      "html_sha256": "2f03d84a7058f66adaf992147187553de62c25717c4a06741da2a13fe489b012",
+      "human_reviewed": false,
+      "id": "5ad40684-ea16-43ba-be8d-a8a1687a446c",
+      "images": [],
+      "issue_id": "e4a7fc78-9aac-5bb1-9566-12c2a6c03eff",
+      "language": "ara",
+      "language_tag": "ar",
+      "metadata": "content/ara/articles/5ad40684-ea16-43ba-be8d-a8a1687a446c.json",
+      "metadata_sha256": "c663320717f8c3689122d7fff63bdc02684f119b8f414533d86d0ee5263c56cb",
+      "provider": "OpenAI",
+      "review_model": "gpt-6.1-sol",
+      "section": null,
+      "source_revision": "ccefc5a5c3d79409cc78319f94b5490718d30670",
+      "source_translation_key": "850926ba17e8070275b1a775fc07905107f9a396f0c46d539a047ce2950a25d5",
+      "status": "ready",
+      "subtitle": null,
+      "title": "الطريق الحق إلى الرجوع إلى الله",
+      "translation_model": "gpt-6.1-sol"
+    },
+    {
+      "ai_notice_required": true,
+      "direction": "rtl",
       "html": "content/ara/articles/5ceb9812-b69d-435f-8fad-34a0371ac0f3.html",
       "html_sha256": "044633c8a3f90ee7663927cbeed3ca8aa54cd6863dfe5f8281afad5390dcf29d",
       "human_reviewed": false,
@@ -80355,6 +80378,58 @@
       "status": "ready",
       "subtitle": null,
       "title": "Gottes Treue zeigt sich sogar im Fluch",
+      "translation_model": "gpt-6.1-sol"
+    },
+    {
+      "ai_notice_required": true,
+      "direction": "ltr",
+      "html": "content/deu/articles/21e37c11-b16f-40bd-97a2-097867fa1ab3.html",
+      "html_sha256": "57be3d65be46557a4cf698c752517bd02184d2baa9db6f6cff26d786f40b1ac0",
+      "human_reviewed": false,
+      "id": "21e37c11-b16f-40bd-97a2-097867fa1ab3",
+      "images": [
+        {
+          "alt": "",
+          "public_path": "/images/articles/21e37c11-b16f-40bd-97a2-097867fa1ab3-1.jpg"
+        },
+        {
+          "alt": "Eine mit einem großen Dollarzeichen verzierte Getränkedose",
+          "public_path": "/images/articles/21e37c11-b16f-40bd-97a2-097867fa1ab3-2.jpg"
+        },
+        {
+          "alt": "Zwei Kreise vergleichen 5 % der Weltbevölkerung mit 50 % des weltweiten Vermögens",
+          "public_path": "/images/articles/21e37c11-b16f-40bd-97a2-097867fa1ab3-3.png"
+        },
+        {
+          "alt": "Eine Darstellung von John Wesley beim Predigen, mit einem Buch in einer erhobenen Hand",
+          "public_path": "/images/articles/21e37c11-b16f-40bd-97a2-097867fa1ab3-4.jpg"
+        },
+        {
+          "alt": "Ein junges Mädchen in zerlumpter Kleidung steht in einem eingerichteten Raum",
+          "public_path": "/images/articles/21e37c11-b16f-40bd-97a2-097867fa1ab3-5.jpg"
+        },
+        {
+          "alt": "Ein Pick-up",
+          "public_path": "/images/articles/21e37c11-b16f-40bd-97a2-097867fa1ab3-6.jpg"
+        },
+        {
+          "alt": "Ein großes zweistöckiges Haus mit gestreiften Markisen",
+          "public_path": "/images/articles/21e37c11-b16f-40bd-97a2-097867fa1ab3-7.jpg"
+        }
+      ],
+      "issue_id": "e4a7fc78-9aac-5bb1-9566-12c2a6c03eff",
+      "language": "deu",
+      "language_tag": "de",
+      "metadata": "content/deu/articles/21e37c11-b16f-40bd-97a2-097867fa1ab3.json",
+      "metadata_sha256": "eb838ac9c94b5503c6b22f19e7c3f74ffef0c38d4600f9c3da6a055971d0dc6c",
+      "provider": "OpenAI",
+      "review_model": "gpt-6.1-sol",
+      "section": null,
+      "source_revision": "ccefc5a5c3d79409cc78319f94b5490718d30670",
+      "source_translation_key": "04b8d0bd0c661c7c1e08511390c13857b08a26a0c950e7f8a20a1402f175f118",
+      "status": "ready",
+      "subtitle": null,
+      "title": "Unsere Welt und unser Reichtum",
       "translation_model": "gpt-6.1-sol"
     },
     {

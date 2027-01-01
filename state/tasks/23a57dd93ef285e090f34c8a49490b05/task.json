@@ -5,7 +5,6 @@
   "autonomous_recovery": true,
   "base_html_sha256": null,
   "base_metadata_sha256": null,
-  "batch": "e21232cd46144b0b88070a32c8c5f48c",
   "campaign": "auto-7ed1f1a8a7c3a80261f96cbad4653711bad7d2a533990c0b4ad700ce3a5c97e5",
   "created_at": "2026-12-10T08:28:40+00:00",
   "events": [
@@ -28,25 +27,31 @@
         },
         "total_tokens": 7652
       }
+    },
+    {
+      "model": "gpt-6.1-sol",
+      "stage": "review2",
+      "usage": {
+        "completion_tokens": 89,
+        "completion_tokens_details": {
+          "accepted_prediction_tokens": 0,
+          "audio_tokens": 0,
+          "reasoning_tokens": 57,
+          "rejected_prediction_tokens": 0
+        },
+        "prompt_tokens": 5185,
+        "prompt_tokens_details": {
+          "audio_tokens": 0,
+          "cache_write_tokens": 4082,
+          "cached_tokens": 1100
+        },
+        "total_tokens": 5274
+      }
     }
   ],
   "failure_kind": "structured_response",
-  "findings": [
-    {
-      "location": "Paragraph 4",
-      "severity": "major",
-      "source_quote": "“it will bring all that is good into you”",
-      "suggested_fix": "استبدل «ويأتي بك بكل ما هو صالح» بـ«ويُدخل فيك كل ما هو صالح»؛ فالمقصود أن الخير يدخل إلى الإنسان، لا أن يُؤتى بالإنسان ومعه الخير.",
-      "translation_quote": "«ويأتي بك بكل ما هو صالح»"
-    },
-    {
-      "location": "Paragraph 6",
-      "severity": "major",
-      "source_quote": "“There all carnal wisdom, arts of advancement, with every pride and glory of this life, are as so many heathen idols all willingly renounced”",
-      "suggested_fix": "استبدل «وهناك تُنبذ طوعًا كل حكمة جسدية، وفنون الترقي، وكل كبرياء ومجد هذه الحياة، كما تُنبذ أصنام وثنية كثيرة» بـ«وهناك تُنبذ طوعًا كل حكمة جسدية وفنون الترقي، وكل كبرياء ومجد هذه الحياة، كما تُنبذ أصنام وثنية كثيرة» مع صياغة توضّح أن هذه الأمور نفسها تُرفض كما تُرفض الأصنام الوثنية، لا أنها تُرفض بطريقة مماثلة لنبذ أصنام أخرى.",
-      "translation_quote": "«وهناك تُنبذ طوعًا كل حكمة جسدية، وفنون الترقي، وكل كبرياء ومجد هذه الحياة، كما تُنبذ أصنام وثنية كثيرة»"
-    }
-  ],
+  "findings": [],
+  "finished_at": "2027-01-01T08:33:19+00:00",
   "id": "23a57dd93ef285e090f34c8a49490b05",
   "issue_id": "e4a7fc78-9aac-5bb1-9566-12c2a6c03eff",
   "language": "ara",
@@ -135,9 +140,11 @@
     }
   },
   "protected": false,
+  "quality_score": 99,
   "rejection_reason": "Audit the full candidate against the authoritative English and substantiate each finding",
   "review_attempts": 1,
   "review_model": "gpt-6.1-sol",
+  "review_model_actual": "gpt-6.1-sol",
   "source_snapshot": "state/sources/bfbeae5fd39af481761767e48b0a50f9db0a492dff486aeaa0383d376f449970.json",
   "stage": "review2",
   "stage_budget": {
@@ -151,7 +158,7 @@
     "total_reserved_usd": 0.566308,
     "version": 1
   },
-  "status": "in_batch",
+  "status": "complete",
   "translation_attempts": 1,
   "translation_key": "850926ba17e8070275b1a775fc07905107f9a396f0c46d539a047ce2950a25d5",
   "translation_model_actual": "gpt-6.1-sol"
