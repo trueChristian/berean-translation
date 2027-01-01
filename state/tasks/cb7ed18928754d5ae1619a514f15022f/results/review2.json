@@ -1,0 +1,38 @@
+{
+  "provenance": {
+    "model": "gpt-6.1-sol",
+    "request_id": "1dcbaa66-2d19-4883-b8be-1d5ffa5acbea",
+    "response_id": "chatcmpl-F1eHUDGa6AroBtyxGummpFWObZWAW",
+    "usage": {
+      "completion_tokens": 198,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 69,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 17079,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 15976,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 17277
+    }
+  },
+  "received_at": "2027-01-01T21:18:46+00:00",
+  "result": {
+    "findings": [
+      {
+        "location": "২ করিন্থীয় ৬:১১-১৩-এর উদ্ধৃতি, বন্ধনীর ভেতরের বাক্য",
+        "severity": "major",
+        "source_quote": "(I speak as unto my children,)",
+        "suggested_fix": "বন্ধনীর অংশটি করুন: “(আমি আমার সন্তানদের উদ্দেশে বলার মতো করে বলছি,)”। বিদ্যমান HTML অপরিবর্তিত রাখুন।",
+        "translation_quote": "(আমি তোমাদের সন্তানদের মতো বলছি,)"
+      }
+    ],
+    "findings_complete": true,
+    "passed": false,
+    "score": 94
+  }
+}

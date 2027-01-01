@@ -5,7 +5,6 @@
   "autonomous_recovery": true,
   "base_html_sha256": null,
   "base_metadata_sha256": null,
-  "batch": "1f7aac277538433ba1cb792c90344788",
   "campaign": "auto-7ed1f1a8a7c3a80261f96cbad4653711bad7d2a533990c0b4ad700ce3a5c97e5",
   "created_at": "2026-12-10T08:28:36+00:00",
   "events": [
@@ -28,25 +27,40 @@
         },
         "total_tokens": 26463
       }
-    }
-  ],
-  "failure_kind": "structured_response",
-  "findings": [
-    {
-      "location": "অনুচ্ছেদ ৪",
-      "severity": "major",
-      "source_quote": "“the mere thought of having my wife wear dresses really stretched me.”",
-      "suggested_fix": "“শুরু থেকেই, আমার স্ত্রীকে পোশাক পরতে বলার নিছক ধারণাটিই আমার কাছে বড় পরিবর্তনের বিষয় ছিল।”",
-      "translation_quote": "“শুরু থেকেই আমার স্ত্রীকে পোশাক পরতে দেখার নিছক ধারণাটিও আমার কাছে বড় পরিবর্তনের বিষয় ছিল।”"
     },
     {
-      "location": "“কালজয়ী শিক্ষা” বিভাগ, সাইপ্রিয়ান-সংক্রান্ত অনুচ্ছেদ",
-      "severity": "major",
-      "source_quote": "“Cyprian, writing in the later 200s”",
-      "suggested_fix": "“সাইপ্রিয়ান, যিনি তৃতীয় শতাব্দীর শেষভাগে লিখেছিলেন,”",
-      "translation_quote": "“সাইপ্রিয়ান, যিনি দ্বিতীয় শতাব্দীর শেষভাগে লিখেছিলেন,”"
+      "model": "gpt-6.1-sol",
+      "stage": "review2",
+      "usage": {
+        "completion_tokens": 198,
+        "completion_tokens_details": {
+          "accepted_prediction_tokens": 0,
+          "audio_tokens": 0,
+          "reasoning_tokens": 69,
+          "rejected_prediction_tokens": 0
+        },
+        "prompt_tokens": 17079,
+        "prompt_tokens_details": {
+          "audio_tokens": 0,
+          "cache_write_tokens": 15976,
+          "cached_tokens": 1100
+        },
+        "total_tokens": 17277
+      }
     }
   ],
+  "failure": "Final review failed; a recovery continuation must pass admission",
+  "failure_kind": "quality_rejection",
+  "findings": [
+    {
+      "location": "২ করিন্থীয় ৬:১১-১৩-এর উদ্ধৃতি, বন্ধনীর ভেতরের বাক্য",
+      "severity": "major",
+      "source_quote": "(I speak as unto my children,)",
+      "suggested_fix": "বন্ধনীর অংশটি করুন: “(আমি আমার সন্তানদের উদ্দেশে বলার মতো করে বলছি,)”। বিদ্যমান HTML অপরিবর্তিত রাখুন।",
+      "translation_quote": "(আমি তোমাদের সন্তানদের মতো বলছি,)"
+    }
+  ],
+  "finished_at": "2027-01-01T21:18:46+00:00",
   "id": "cb7ed18928754d5ae1619a514f15022f",
   "issue_id": "e0397047-e2ff-4ec0-bacc-8c286b979f15",
   "language": "ben",
@@ -135,9 +149,11 @@
     }
   },
   "protected": false,
+  "quality_score": 94,
   "rejection_reason": "Audit the full candidate against the authoritative English and substantiate each finding",
   "review_attempts": 1,
   "review_model": "gpt-6.1-sol",
+  "review_model_actual": "gpt-6.1-sol",
   "source_snapshot": "state/sources/8b360f68cc849bed58b6dd8f038ae2284fe6385e146c8eaf75d5bc2e9c84b115.json",
   "stage": "review2",
   "stage_budget": {
@@ -151,7 +167,7 @@
     "total_reserved_usd": 1.044454,
     "version": 1
   },
-  "status": "in_batch",
+  "status": "not_ready",
   "translation_attempts": 1,
   "translation_key": "48766baf36d5138ccae34130476e9a75f95c903e80d02ee2c372acd4838841d1",
   "translation_model_actual": "gpt-6.1-sol"

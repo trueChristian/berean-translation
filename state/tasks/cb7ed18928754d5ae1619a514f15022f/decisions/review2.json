@@ -1,0 +1,14 @@
+{
+  "findings": [
+    {
+      "location": "২ করিন্থীয় ৬:১১-১৩-এর উদ্ধৃতি, বন্ধনীর ভেতরের বাক্য",
+      "severity": "major",
+      "source_quote": "(I speak as unto my children,)",
+      "suggested_fix": "বন্ধনীর অংশটি করুন: “(আমি আমার সন্তানদের উদ্দেশে বলার মতো করে বলছি,)”। বিদ্যমান HTML অপরিবর্তিত রাখুন।",
+      "translation_quote": "(আমি তোমাদের সন্তানদের মতো বলছি,)"
+    }
+  ],
+  "outcome": "quality_rejection",
+  "reason": null,
+  "stage": "review2"
+}
