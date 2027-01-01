@@ -5,7 +5,6 @@
   "autonomous_recovery": true,
   "base_html_sha256": null,
   "base_metadata_sha256": null,
-  "batch": "96566109983d4e89b0b46a09990910e4",
   "campaign": "auto-7ed1f1a8a7c3a80261f96cbad4653711bad7d2a533990c0b4ad700ce3a5c97e5",
   "created_at": "2026-12-10T08:28:35+00:00",
   "events": [
@@ -28,18 +27,31 @@
         },
         "total_tokens": 9800
       }
+    },
+    {
+      "model": "gpt-6.1-sol",
+      "stage": "review2",
+      "usage": {
+        "completion_tokens": 69,
+        "completion_tokens_details": {
+          "accepted_prediction_tokens": 0,
+          "audio_tokens": 0,
+          "reasoning_tokens": 37,
+          "rejected_prediction_tokens": 0
+        },
+        "prompt_tokens": 6704,
+        "prompt_tokens_details": {
+          "audio_tokens": 0,
+          "cache_write_tokens": 5601,
+          "cached_tokens": 1100
+        },
+        "total_tokens": 6773
+      }
     }
   ],
   "failure_kind": "structured_response",
-  "findings": [
-    {
-      "location": "Listenpunkt zu Psalm 17,15b; außerdem Abschnitt „Unzufriedenheit“",
-      "severity": "major",
-      "source_quote": "“I will be satisfied when I awake with Thy likeness.”",
-      "suggested_fix": "Übersetze die Aussage an beiden Stellen so, dass sie ausdrückt, dass der Sprecher beim Erwachen an Gottes Bild satt wird, z. B.: „Ich werde satt werden, wenn ich erwache und dein Bild sehe.“",
-      "translation_quote": "„Ich will zufrieden sein, wenn ich erwache und dir gleich bin.“"
-    }
-  ],
+  "findings": [],
+  "finished_at": "2027-01-01T17:22:48+00:00",
   "id": "7f129866705171702f6cf5805cfdc540",
   "issue_id": "da792693-72ef-5710-88dc-6b10ec428ba6",
   "language": "deu",
@@ -128,9 +140,11 @@
     }
   },
   "protected": false,
+  "quality_score": 98,
   "rejection_reason": "Audit the full candidate against the authoritative English and substantiate each finding",
   "review_attempts": 1,
   "review_model": "gpt-6.1-sol",
+  "review_model_actual": "gpt-6.1-sol",
   "source_snapshot": "state/sources/b2f19481a48521c4d0322aae6704a95f20e957ce5577b440de831e16df290fcb.json",
   "stage": "review2",
   "stage_budget": {
@@ -144,7 +158,7 @@
     "total_reserved_usd": 0.572348,
     "version": 1
   },
-  "status": "in_batch",
+  "status": "complete",
   "translation_attempts": 1,
   "translation_key": "9b139dcc19047f916d902b0877182776363814fcc8a0e6d49a2d647192f4495e",
   "translation_model_actual": "gpt-6.1-sol"

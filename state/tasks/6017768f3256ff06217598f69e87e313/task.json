@@ -5,7 +5,6 @@
   "autonomous_recovery": true,
   "base_html_sha256": null,
   "base_metadata_sha256": null,
-  "batch": "96566109983d4e89b0b46a09990910e4",
   "campaign": "auto-7ed1f1a8a7c3a80261f96cbad4653711bad7d2a533990c0b4ad700ce3a5c97e5",
   "created_at": "2026-12-10T08:28:40+00:00",
   "events": [
@@ -28,25 +27,31 @@
         },
         "total_tokens": 38073
       }
+    },
+    {
+      "model": "gpt-6.1-sol",
+      "stage": "review2",
+      "usage": {
+        "completion_tokens": 98,
+        "completion_tokens_details": {
+          "accepted_prediction_tokens": 0,
+          "audio_tokens": 0,
+          "reasoning_tokens": 66,
+          "rejected_prediction_tokens": 0
+        },
+        "prompt_tokens": 25216,
+        "prompt_tokens_details": {
+          "audio_tokens": 0,
+          "cache_write_tokens": 24113,
+          "cached_tokens": 1100
+        },
+        "total_tokens": 25314
+      }
     }
   ],
   "failure_kind": "structured_response",
-  "findings": [
-    {
-      "location": "Luke 16 quotation, paragraph beginning “En Ik zeg u”",
-      "severity": "major",
-      "source_quote": "“that, when ye fail, they may receive you into everlasting habitations.”",
-      "suggested_fix": "Vervang “wanneer u tekortschiet” door “wanneer u sterft”, zodat de verwijzing naar de dood behouden blijft.",
-      "translation_quote": "“opdat zij u, wanneer u tekortschiet, in de eeuwige woningen ontvangen.”"
-    },
-    {
-      "location": "Luke 16 quotation, paragraph beginning “Jezus legt vervolgens uit”",
-      "severity": "major",
-      "source_quote": "“who will commit to your trust the true riches?”",
-      "suggested_fix": "Vertaal “the true riches” als “de ware rijkdom” of “de ware rijkdommen”; bijvoorbeeld: “wie zal u de ware rijkdom toevertrouwen?”",
-      "translation_quote": "“wie zal u het ware toevertrouwen?”"
-    }
-  ],
+  "findings": [],
+  "finished_at": "2027-01-01T17:22:47+00:00",
   "id": "6017768f3256ff06217598f69e87e313",
   "issue_id": "e4a7fc78-9aac-5bb1-9566-12c2a6c03eff",
   "language": "nld",
@@ -135,9 +140,11 @@
     }
   },
   "protected": false,
+  "quality_score": 99,
   "rejection_reason": "Audit the full candidate against the authoritative English and substantiate each finding",
   "review_attempts": 1,
   "review_model": "gpt-6.1-sol",
+  "review_model_actual": "gpt-6.1-sol",
   "source_snapshot": "state/sources/16e9ec026a3f8ee93067448d8dae005a3c2da253ca1e93ba1a8e3f97d617f7fc.json",
   "stage": "review2",
   "stage_budget": {
@@ -151,7 +158,7 @@
     "total_reserved_usd": 1.09978,
     "version": 1
   },
-  "status": "in_batch",
+  "status": "complete",
   "translation_attempts": 1,
   "translation_key": "04b8d0bd0c661c7c1e08511390c13857b08a26a0c950e7f8a20a1402f175f118",
   "translation_model_actual": "gpt-6.1-sol"

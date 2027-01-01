@@ -1,0 +1,21 @@
+{
+  "findings": [
+    {
+      "location": "html, avsnittet med Andre Korinterbrev 8:14-15",
+      "severity": "minor",
+      "source_quote": "your abundance may be a supply for their want, that their abundance also may be a supply for your want",
+      "suggested_fix": "Gjør skillet mellom gruppene tydelig: «Nå skal overfloden deres avhjelpe mangelen hos de andre, så overfloden hos de andre også kan avhjelpe deres behov.»",
+      "translation_quote": "Nå skal deres overflod avhjelpe deres mangel, så deres overflod også kan avhjelpe deres behov."
+    },
+    {
+      "location": "html, første blockquote under «Slagskip eller luksuslinjeskip?»",
+      "severity": "minor",
+      "source_quote": "a troop carrier for the navy, the likes of which had never been built before",
+      "suggested_fix": "Erstatt «maken til noe som aldri før var blitt bygd» med «som det aldri før var blitt bygd maken til».",
+      "translation_quote": "et troppetransportskip for marinen, maken til noe som aldri før var blitt bygd"
+    }
+  ],
+  "outcome": "complete",
+  "reason": null,
+  "stage": "terminal"
+}

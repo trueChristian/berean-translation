@@ -5,7 +5,6 @@
   "autonomous_recovery": true,
   "base_html_sha256": null,
   "base_metadata_sha256": null,
-  "batch": "96566109983d4e89b0b46a09990910e4",
   "campaign": "auto-7ed1f1a8a7c3a80261f96cbad4653711bad7d2a533990c0b4ad700ce3a5c97e5",
   "created_at": "2026-12-10T08:28:38+00:00",
   "events": [
@@ -28,18 +27,39 @@
         },
         "total_tokens": 15755
       }
+    },
+    {
+      "model": "gpt-6.1-sol",
+      "stage": "review2",
+      "usage": {
+        "completion_tokens": 235,
+        "completion_tokens_details": {
+          "accepted_prediction_tokens": 0,
+          "audio_tokens": 0,
+          "reasoning_tokens": 68,
+          "rejected_prediction_tokens": 0
+        },
+        "prompt_tokens": 10578,
+        "prompt_tokens_details": {
+          "audio_tokens": 0,
+          "cache_write_tokens": 9475,
+          "cached_tokens": 1100
+        },
+        "total_tokens": 10813
+      }
     }
   ],
   "failure_kind": "structured_response",
   "findings": [
     {
-      "location": "Абзац, начинающийся «Сначала я хочу обратиться…»",
-      "severity": "major",
-      "source_quote": "“If you lack a spiritual authority in your life, I encourage you to pray about it, seek the Lord, and find one.”",
-      "suggested_fix": "«Если в вашей жизни нет духовного авторитета, я призываю вас молиться об этом, искать Господа и найти такого человека». Далее: «Найдите духовного авторитета, которому сможете подчиниться и у которого сможете искать совета».",
-      "translation_quote": "«Если в вашей жизни нет духовного наставника, я призываю вас молиться об этом, искать Господа и найти такого наставника»; «Найдите духовного наставника, которому сможете подчиниться и у которого сможете искать совета»."
+      "location": "translation.html, первый абзац раздела «7. Отдай сердце твое мне.»",
+      "severity": "minor",
+      "source_quote": "“My son, give me your heart. Let your eyes observe my ways” (Proverbs 23:26).",
+      "suggested_fix": "Заменить «отдай Мне сердце твое» на «отдай мне сердце твое», согласовав написание с предыдущими цитатами и контекстом обращения отца к сыну.",
+      "translation_quote": "«Сын мой, отдай Мне сердце твое. Пусть глаза твои наблюдают пути мои» (Притчи 23:26)."
     }
   ],
+  "finished_at": "2027-01-01T17:22:48+00:00",
   "id": "64681cd63f71e18aef7c4122361044dd",
   "issue_id": "e0ce36a8-9040-4c54-94ea-6db6d0dcd0b7",
   "language": "rus",
@@ -128,9 +148,11 @@
     }
   },
   "protected": false,
+  "quality_score": 98,
   "rejection_reason": "Audit the full candidate against the authoritative English and substantiate each finding",
   "review_attempts": 1,
   "review_model": "gpt-6.1-sol",
+  "review_model_actual": "gpt-6.1-sol",
   "source_snapshot": "state/sources/1541de9360908254f4c976c96f1de3242d34a93b4a5d267b2798ed9244c32833.json",
   "stage": "review2",
   "stage_budget": {
@@ -144,7 +166,7 @@
     "total_reserved_usd": 0.614401,
     "version": 1
   },
-  "status": "in_batch",
+  "status": "complete",
   "translation_attempts": 1,
   "translation_key": "af774244fbdd8ce2c252f4809af475d03627ed67e251dbf13230ba2e58845bc1",
   "translation_model_actual": "gpt-6.1-sol"

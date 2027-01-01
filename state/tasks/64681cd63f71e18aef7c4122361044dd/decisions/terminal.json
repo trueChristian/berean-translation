@@ -1,0 +1,14 @@
+{
+  "findings": [
+    {
+      "location": "translation.html, первый абзац раздела «7. Отдай сердце твое мне.»",
+      "severity": "minor",
+      "source_quote": "“My son, give me your heart. Let your eyes observe my ways” (Proverbs 23:26).",
+      "suggested_fix": "Заменить «отдай Мне сердце твое» на «отдай мне сердце твое», согласовав написание с предыдущими цитатами и контекстом обращения отца к сыну.",
+      "translation_quote": "«Сын мой, отдай Мне сердце твое. Пусть глаза твои наблюдают пути мои» (Притчи 23:26)."
+    }
+  ],
+  "outcome": "complete",
+  "reason": null,
+  "stage": "terminal"
+}

@@ -1,0 +1,45 @@
+{
+  "provenance": {
+    "model": "gpt-6.1-sol",
+    "request_id": "061667e8-1012-4210-9172-deff2fea67aa",
+    "response_id": "chatcmpl-F1abXT29aCvlsbW8T8hBWztJ1sVoO",
+    "usage": {
+      "completion_tokens": 483,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 220,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 25813,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 24710,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 26296
+    }
+  },
+  "received_at": "2027-01-01T17:22:47+00:00",
+  "result": {
+    "findings": [
+      {
+        "location": "html, avsnittet med Andre Korinterbrev 8:14-15",
+        "severity": "minor",
+        "source_quote": "your abundance may be a supply for their want, that their abundance also may be a supply for your want",
+        "suggested_fix": "Gjør skillet mellom gruppene tydelig: «Nå skal overfloden deres avhjelpe mangelen hos de andre, så overfloden hos de andre også kan avhjelpe deres behov.»",
+        "translation_quote": "Nå skal deres overflod avhjelpe deres mangel, så deres overflod også kan avhjelpe deres behov."
+      },
+      {
+        "location": "html, første blockquote under «Slagskip eller luksuslinjeskip?»",
+        "severity": "minor",
+        "source_quote": "a troop carrier for the navy, the likes of which had never been built before",
+        "suggested_fix": "Erstatt «maken til noe som aldri før var blitt bygd» med «som det aldri før var blitt bygd maken til».",
+        "translation_quote": "et troppetransportskip for marinen, maken til noe som aldri før var blitt bygd"
+      }
+    ],
+    "findings_complete": true,
+    "passed": true,
+    "score": 97
+  }
+}

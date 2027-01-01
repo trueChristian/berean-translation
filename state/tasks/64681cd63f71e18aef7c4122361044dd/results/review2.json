@@ -1,0 +1,38 @@
+{
+  "provenance": {
+    "model": "gpt-6.1-sol",
+    "request_id": "384248ec-f8ee-4f2b-b68a-58118d0acfb7",
+    "response_id": "chatcmpl-F1abXFrulbnxH4EFrZb6TamyvbW90",
+    "usage": {
+      "completion_tokens": 235,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 68,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 10578,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 9475,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 10813
+    }
+  },
+  "received_at": "2027-01-01T17:22:47+00:00",
+  "result": {
+    "findings": [
+      {
+        "location": "translation.html, первый абзац раздела «7. Отдай сердце твое мне.»",
+        "severity": "minor",
+        "source_quote": "“My son, give me your heart. Let your eyes observe my ways” (Proverbs 23:26).",
+        "suggested_fix": "Заменить «отдай Мне сердце твое» на «отдай мне сердце твое», согласовав написание с предыдущими цитатами и контекстом обращения отца к сыну.",
+        "translation_quote": "«Сын мой, отдай Мне сердце твое. Пусть глаза твои наблюдают пути мои» (Притчи 23:26)."
+      }
+    ],
+    "findings_complete": true,
+    "passed": true,
+    "score": 98
+  }
+}
