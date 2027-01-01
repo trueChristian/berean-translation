@@ -1,0 +1,38 @@
+{
+  "provenance": {
+    "model": "gpt-6.1-sol",
+    "request_id": "36c41b00-ad3d-49a5-96ce-d4dd978cf257",
+    "response_id": "chatcmpl-F1T11UZdTwPD9eloQicEBWaZmcM8A",
+    "usage": {
+      "completion_tokens": 265,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 93,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 7744,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 6641,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 8009
+    }
+  },
+  "received_at": "2027-01-01T09:26:51+00:00",
+  "result": {
+    "findings": [
+      {
+        "location": "translation.html: “হাইতিতে মণ্ডলীর পালক থাকাকালে” দিয়ে শুরু অনুচ্ছেদ",
+        "severity": "major",
+        "source_quote": "If you’re not tired of your sin and want to walk away from it forever, you can’t return.",
+        "suggested_fix": "বাক্যটি করুন: “তুমি যদি তোমার পাপে ক্লান্ত না হও এবং তা চিরতরে ছেড়ে যেতে না চাও, তবে তুমি ফিরে আসতে পারবে না।”",
+        "translation_quote": "তুমি যদি তোমার পাপে ক্লান্ত না হও এবং তা চিরতরে ছেড়ে যেতে চাও, তবে তুমি ফিরে আসতে পারবে না।"
+      }
+    ],
+    "findings_complete": true,
+    "passed": false,
+    "score": 94
+  }
+}

@@ -1,0 +1,14 @@
+{
+  "findings": [
+    {
+      "location": "translation.html，“装饰”词源说明段",
+      "severity": "minor",
+      "source_quote": "This is where we get our word for the cosmos or universe.",
+      "suggested_fix": "将“我们表示宇宙的词便由此而来”改为“英语中表示宇宙的 cosmos 一词便由此而来”。",
+      "translation_quote": "我们表示宇宙的词便由此而来。"
+    }
+  ],
+  "outcome": "quality_pass",
+  "reason": null,
+  "stage": "review2"
+}

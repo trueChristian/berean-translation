@@ -74157,6 +74157,42 @@
     {
       "ai_notice_required": true,
       "direction": "ltr",
+      "html": "content/cmn/articles/c830db53-56e5-4b70-8021-8471740a3aa3.html",
+      "html_sha256": "253810466f0c189f90ac41f31a83c1f0598a2f0c026a7cec73d0ad7487c082eb",
+      "human_reviewed": false,
+      "id": "c830db53-56e5-4b70-8021-8471740a3aa3",
+      "images": [
+        {
+          "alt": "两对男女的漫画：一名穿着随意的男子说：‘穆斯林让他们的女人穿得保守，男人却看起来和其他人一样，这难道不可怕吗？’一名女子回答：‘嗯……’",
+          "public_path": "/images/articles/c830db53-56e5-4b70-8021-8471740a3aa3-1.jpg"
+        },
+        {
+          "alt": "一队役马站在犁过的田地里",
+          "public_path": "/images/articles/c830db53-56e5-4b70-8021-8471740a3aa3-2.jpg"
+        },
+        {
+          "alt": "插图：一个人独自站在两排彼此分开的人群之间",
+          "public_path": "/images/articles/c830db53-56e5-4b70-8021-8471740a3aa3-3.jpg"
+        }
+      ],
+      "issue_id": "e0397047-e2ff-4ec0-bacc-8c286b979f15",
+      "language": "cmn",
+      "language_tag": "zh-Hans",
+      "metadata": "content/cmn/articles/c830db53-56e5-4b70-8021-8471740a3aa3.json",
+      "metadata_sha256": "626f58239aa0d797927c28e40d3cd53947cd63bd9c4c5f1df7d7e94c32d3ed58",
+      "provider": "OpenAI",
+      "review_model": "gpt-6.1-sol",
+      "section": null,
+      "source_revision": "ccefc5a5c3d79409cc78319f94b5490718d30670",
+      "source_translation_key": "48766baf36d5138ccae34130476e9a75f95c903e80d02ee2c372acd4838841d1",
+      "status": "ready",
+      "subtitle": null,
+      "title": "男人的端庄穿着",
+      "translation_model": "gpt-6.1-sol"
+    },
+    {
+      "ai_notice_required": true,
+      "direction": "ltr",
       "html": "content/cmn/articles/c865ee9b-c60f-4a93-915e-091fc7d6eae0.html",
       "html_sha256": "0c4412975394d9ee67695ac7b00e33159dd01b0891e8b21905564022c68ae4fa",
       "human_reviewed": false,
@@ -156055,6 +156091,38 @@
       "status": "ready",
       "subtitle": null,
       "title": "שיר חורף",
+      "translation_model": "gpt-6.1-sol"
+    },
+    {
+      "ai_notice_required": true,
+      "direction": "rtl",
+      "html": "content/heb/articles/f362a4bd-2f1c-496a-ac02-aa08c128d834.html",
+      "html_sha256": "4abcfa710749f9bc12428c92f22c6cf035184c143763c2f2d40343462f30c6f5",
+      "human_reviewed": false,
+      "id": "f362a4bd-2f1c-496a-ac02-aa08c128d834",
+      "images": [
+        {
+          "alt": "גלים פוגשים חוף חולי בדמדומים, מתחת לציטוט המיוחס להנרי ואן דייק.",
+          "public_path": "/images/articles/f362a4bd-2f1c-496a-ac02-aa08c128d834-1.jpg"
+        },
+        {
+          "alt": "התווים המודפסים של המזמור ‘שמחים, שמחים, אנו מעריצים אותך’ בארבעה בתים, בשיטת תווי הצורה, עם מילים מאת הנרי ואן דייק, 1908, ועיבוד על פי לודוויג ואן בטהובן, 1823.",
+          "public_path": "/images/articles/f362a4bd-2f1c-496a-ac02-aa08c128d834-2.png"
+        }
+      ],
+      "issue_id": "e0ce36a8-9040-4c54-94ea-6db6d0dcd0b7",
+      "language": "heb",
+      "language_tag": "he",
+      "metadata": "content/heb/articles/f362a4bd-2f1c-496a-ac02-aa08c128d834.json",
+      "metadata_sha256": "64699fb711963369722d49f573eebe05f71f20b12256ee9ab2bb40128a4dc30e",
+      "provider": "OpenAI",
+      "review_model": "gpt-6.1-sol",
+      "section": "היסטוריה של מזמורים",
+      "source_revision": "ccefc5a5c3d79409cc78319f94b5490718d30670",
+      "source_translation_key": "eed2c8bf93aeb5a52905d52c3e22299274130809c8a7fdf4a1b3abc03a373a6b",
+      "status": "ready",
+      "subtitle": null,
+      "title": "שמחים, שמחים, אנו מעריצים אותך",
       "translation_model": "gpt-6.1-sol"
     },
     {

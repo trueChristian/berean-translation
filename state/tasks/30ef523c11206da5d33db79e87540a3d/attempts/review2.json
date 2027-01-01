@@ -1,0 +1,32 @@
+{
+  "received_at": "2027-01-01T09:26:51+00:00",
+  "response": {
+    "content": "{\"findings\":[{\"location\":\"translation.html，“装饰”词源说明段\",\"severity\":\"minor\",\"source_quote\":\"This is where we get our word for the cosmos or universe.\",\"suggested_fix\":\"将“我们表示宇宙的词便由此而来”改为“英语中表示宇宙的 cosmos 一词便由此而来”。\",\"translation_quote\":\"我们表示宇宙的词便由此而来。\"}],\"findings_complete\":true,\"passed\":true,\"score\":98}",
+    "content_bytes": 420,
+    "content_evidence_truncated": false,
+    "content_sha256": "75661307c0dc0b50f29f3871b337920417f8aef0797e30d3cfe36cd52e04d2fb",
+    "finish_reason": "stop",
+    "model": "gpt-6.1-sol",
+    "outcome": "structured_response",
+    "provider_failure": null,
+    "usage": {
+      "completion_tokens": 299,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 177,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 15135,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 14032,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 15434
+    }
+  },
+  "review_attempts": 1,
+  "stage": "review2",
+  "translation_attempts": 1
+}
