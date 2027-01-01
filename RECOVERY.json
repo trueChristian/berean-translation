@@ -5,7 +5,7 @@
   "budget_enforcement": "monthly_calendar_pacing",
   "committed_usd": 2735.199603,
   "counts": {
-    "active": 10630,
+    "active": 10627,
     "already_translated": 106,
     "human_reviewed_or_edited_protected": 2
   },
@@ -5555,7 +5555,7 @@
       "article_id": "5ad40684-ea16-43ba-be8d-a8a1687a446c",
       "language": "ara",
       "latest_task": "23a57dd93ef285e090f34c8a49490b05",
-      "processing_status": "queued",
+      "processing_status": "in_batch",
       "reason": "active"
     },
     {
@@ -17851,7 +17851,7 @@
       "article_id": "21e37c11-b16f-40bd-97a2-097867fa1ab3",
       "language": "deu",
       "latest_task": "25d74e5f14ed95efc656faaeef09f479",
-      "processing_status": "queued",
+      "processing_status": "in_batch",
       "reason": "active"
     },
     {
@@ -25599,14 +25599,6 @@
       "reason": "active"
     },
     {
-      "accepted_cycles": 1,
-      "article_id": "f362a4bd-2f1c-496a-ac02-aa08c128d834",
-      "language": "ell",
-      "latest_task": "1eb9e762272c68e66187b10be14f620e",
-      "processing_status": "queued",
-      "reason": "active"
-    },
-    {
       "accepted_cycles": 0,
       "article_id": "f36a6490-da0e-4867-895b-57c0e63c6463",
       "language": "ell",
@@ -29115,14 +29107,6 @@
       "article_id": "c8b6a38f-9c78-49c9-b79e-b9ab0a61f48b",
       "language": "fra",
       "latest_task": "583ab34203a1ef98bf341ef65a7a2376",
-      "processing_status": "queued",
-      "reason": "active"
-    },
-    {
-      "accepted_cycles": 1,
-      "article_id": "c8e8ffd0-a26f-45b5-b681-047c36258d73",
-      "language": "fra",
-      "latest_task": "1f0c15b315c7134bed411e8335e51928",
       "processing_status": "queued",
       "reason": "active"
     },
@@ -81963,14 +81947,6 @@
       "article_id": "208978c6-0174-434b-abf7-a8ad5343e252",
       "language": "urd",
       "latest_task": "695ec840e0cfb418f739e87e7760a535",
-      "processing_status": "queued",
-      "reason": "active"
-    },
-    {
-      "accepted_cycles": 1,
-      "article_id": "21090339-b5d7-437e-9376-c299f8dbada9",
-      "language": "urd",
-      "latest_task": "1c947360911806cf787a3b6335133b0b",
       "processing_status": "queued",
       "reason": "active"
     },
