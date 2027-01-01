@@ -1,0 +1,19 @@
+{
+  "autonomous": true,
+  "id": "auto-39ab9639b75d1d560c31cbacac175c0c4276efd67c65449780dbf20f78bcd729",
+  "operation": "automatic",
+  "requested_by": "owner-authorized-autonomous-archive",
+  "selections": [
+    {
+      "article_id": "c830db53-56e5-4b70-8021-8471740a3aa3",
+      "candidate_sha256": "8b8685508e47f886bec837ab15118ddb9bbb9bfa40193f92928eae76a5f8cd75",
+      "issue_id": "e0397047-e2ff-4ec0-bacc-8c286b979f15",
+      "language": "ben",
+      "previous_task_id": "cb7ed18928754d5ae1619a514f15022f",
+      "previous_task_sha256": "307f84e43abf19d982e30d1143916dbe21c74a6d11716387d5615175090d0873",
+      "recovery": true,
+      "stage": "correct",
+      "translation_key": "48766baf36d5138ccae34130476e9a75f95c903e80d02ee2c372acd4838841d1"
+    }
+  ]
+}
