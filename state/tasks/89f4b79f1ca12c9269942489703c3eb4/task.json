@@ -5,7 +5,6 @@
   "autonomous_recovery": true,
   "base_html_sha256": null,
   "base_metadata_sha256": null,
-  "batch": "3dd68234fb3f44d39efa5983c9be8d10",
   "campaign": "auto-7ed1f1a8a7c3a80261f96cbad4653711bad7d2a533990c0b4ad700ce3a5c97e5",
   "created_at": "2026-12-10T08:28:35+00:00",
   "events": [
@@ -28,32 +27,40 @@
         },
         "total_tokens": 24154
       }
+    },
+    {
+      "model": "gpt-6.1-sol",
+      "stage": "review2",
+      "usage": {
+        "completion_tokens": 325,
+        "completion_tokens_details": {
+          "accepted_prediction_tokens": 0,
+          "audio_tokens": 0,
+          "reasoning_tokens": 123,
+          "rejected_prediction_tokens": 0
+        },
+        "prompt_tokens": 15706,
+        "prompt_tokens_details": {
+          "audio_tokens": 0,
+          "cache_write_tokens": 14603,
+          "cached_tokens": 1100
+        },
+        "total_tokens": 16031
+      }
     }
   ],
-  "failure_kind": "structured_response",
+  "failure": "Final review failed; a recovery continuation must pass admission",
+  "failure_kind": "quality_rejection",
   "findings": [
     {
-      "location": "Joanne Smith testimony, paragraph beginning “Nilimkutana na Bobby”",
+      "location": "translation.html: Majibu ya jaribio la dhehebu katika ushuhuda wa Joanne na aya inayofuata",
       "severity": "major",
-      "source_quote": "I met Bobby when Corban was about a year old.",
-      "suggested_fix": "Nilimkutana na Bobby Corban alipokuwa na umri wa takriban mwaka mmoja.",
-      "translation_quote": "Nilimkutana na Bobby Corban alipokuwa na umri wa takriban mwaka mmoja."
-    },
-    {
-      "location": "Joanne Smith testimony, paragraph about being “saved” in her grandmother’s car",
-      "severity": "major",
-      "source_quote": "My grandma’s dear friend was in the front passenger seat—she helped “lead me to Christ.”",
-      "suggested_fix": "Rafiki mpendwa wa bibi yangu alikuwa kwenye kiti cha mbele cha abiria—alinisaidia na kuniongoza kwa Kristo.",
-      "translation_quote": "Rafiki mpendwa wa bibi yangu alikuwa kwenye kiti cha mbele cha abiria—alinisaidia “kumwelekeza kwa Kristo.”"
-    },
-    {
-      "location": "Joanne Smith testimony, paragraph about homeschooling",
-      "severity": "minor",
-      "source_quote": "I was the minority in every group we visited.",
-      "suggested_fix": "Mimi nilikuwa miongoni mwa wachache katika kila kikundi tulichotembelea.",
-      "translation_quote": "mimi nilikuwa wachache katika kila kikundi tulichotembelea."
+      "source_quote": "“Anabaptist.” / I did some research, since I had no idea what an “Anabaptist” was.",
+      "suggested_fix": "Katika maeneo yote mawili, badilisha “Mwanabaptisti wa harakati ya Anabaptisti” kuwa “Mwanaanabaptisti” ili kutaja utambulisho wa Anabaptisti bila kuongeza utambulisho wa Kibaptisti.",
+      "translation_quote": "“Mwanabaptisti wa harakati ya Anabaptisti.” / Nilifanya utafiti, kwa kuwa sikujua kabisa “Mwanabaptisti wa harakati ya Anabaptisti” ni nini."
     }
   ],
+  "finished_at": "2027-01-01T17:36:24+00:00",
   "id": "89f4b79f1ca12c9269942489703c3eb4",
   "issue_id": "e0397047-e2ff-4ec0-bacc-8c286b979f15",
   "language": "swa",
@@ -142,9 +149,11 @@
     }
   },
   "protected": false,
+  "quality_score": 96,
   "rejection_reason": "Audit the full candidate against the authoritative English and substantiate each finding",
   "review_attempts": 1,
   "review_model": "gpt-6.1-sol",
+  "review_model_actual": "gpt-6.1-sol",
   "source_snapshot": "state/sources/828336b8b24b2b91b6ff8d8f94830ced3dee17fae4f285d3c8315b11040d52cd.json",
   "stage": "review2",
   "stage_budget": {
@@ -158,7 +167,7 @@
     "total_reserved_usd": 1.000015,
     "version": 1
   },
-  "status": "in_batch",
+  "status": "not_ready",
   "translation_attempts": 1,
   "translation_key": "ad0fa07f54f002dd6cd5e98925cda5b90cdf7634ce3284a13c2559eb8e702758",
   "translation_model_actual": "gpt-6.1-sol"

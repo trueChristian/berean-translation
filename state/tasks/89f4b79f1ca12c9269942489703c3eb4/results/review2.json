@@ -1,0 +1,38 @@
+{
+  "provenance": {
+    "model": "gpt-6.1-sol",
+    "request_id": "69205765-4b82-4bd7-9d86-8a429c9716cb",
+    "response_id": "chatcmpl-F1ag4ILYrOSTJT3YplTGX6Iat2ffa",
+    "usage": {
+      "completion_tokens": 325,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 123,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 15706,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 14603,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 16031
+    }
+  },
+  "received_at": "2027-01-01T17:36:24+00:00",
+  "result": {
+    "findings": [
+      {
+        "location": "translation.html: Majibu ya jaribio la dhehebu katika ushuhuda wa Joanne na aya inayofuata",
+        "severity": "major",
+        "source_quote": "“Anabaptist.” / I did some research, since I had no idea what an “Anabaptist” was.",
+        "suggested_fix": "Katika maeneo yote mawili, badilisha “Mwanabaptisti wa harakati ya Anabaptisti” kuwa “Mwanaanabaptisti” ili kutaja utambulisho wa Anabaptisti bila kuongeza utambulisho wa Kibaptisti.",
+        "translation_quote": "“Mwanabaptisti wa harakati ya Anabaptisti.” / Nilifanya utafiti, kwa kuwa sikujua kabisa “Mwanabaptisti wa harakati ya Anabaptisti” ni nini."
+      }
+    ],
+    "findings_complete": true,
+    "passed": false,
+    "score": 96
+  }
+}

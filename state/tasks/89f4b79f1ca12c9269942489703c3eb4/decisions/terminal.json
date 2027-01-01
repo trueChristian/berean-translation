@@ -1,0 +1,14 @@
+{
+  "findings": [
+    {
+      "location": "translation.html: Majibu ya jaribio la dhehebu katika ushuhuda wa Joanne na aya inayofuata",
+      "severity": "major",
+      "source_quote": "“Anabaptist.” / I did some research, since I had no idea what an “Anabaptist” was.",
+      "suggested_fix": "Katika maeneo yote mawili, badilisha “Mwanabaptisti wa harakati ya Anabaptisti” kuwa “Mwanaanabaptisti” ili kutaja utambulisho wa Anabaptisti bila kuongeza utambulisho wa Kibaptisti.",
+      "translation_quote": "“Mwanabaptisti wa harakati ya Anabaptisti.” / Nilifanya utafiti, kwa kuwa sikujua kabisa “Mwanabaptisti wa harakati ya Anabaptisti” ni nini."
+    }
+  ],
+  "outcome": "not_ready",
+  "reason": "Final review failed; a recovery continuation must pass admission",
+  "stage": "terminal"
+}
