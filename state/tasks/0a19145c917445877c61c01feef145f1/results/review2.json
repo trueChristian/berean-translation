@@ -1,0 +1,38 @@
+{
+  "provenance": {
+    "model": "gpt-6.1-sol",
+    "request_id": "1e85a49a-9dcd-4951-a984-33f06c9a53fb",
+    "response_id": "chatcmpl-F1RmszvLjn2G7wCUXyUVumY5eNIJ1",
+    "usage": {
+      "completion_tokens": 296,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 114,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 16058,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 14955,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 16354
+    }
+  },
+  "received_at": "2027-01-01T07:58:24+00:00",
+  "result": {
+    "findings": [
+      {
+        "location": "html: Cyprianus-aanhaling, laaste sin",
+        "severity": "minor",
+        "source_quote": "And he who has been glittering in gold and purple, and has been noted for his expensive clothes, when does he reduce himself to mundane and simple clothing?",
+        "suggested_fix": "Vervang die laaste sin met: “En wanneer stel die een wat in goud en purper geskitter het en bekend was vir sy duur klere, homself met alledaagse en eenvoudige klere tevrede?”",
+        "translation_quote": "En wanneer laat die een wat in goud en purper geskitter het en bekend was vir sy duur klere, homself met alledaagse en eenvoudige klere tevrede stel?"
+      }
+    ],
+    "findings_complete": true,
+    "passed": true,
+    "score": 98
+  }
+}

@@ -1,0 +1,32 @@
+{
+  "received_at": "2027-01-01T07:58:24+00:00",
+  "response": {
+    "content": "{\"findings\":[{\"location\":\"html: Cyprianus-aanhaling, laaste sin\",\"severity\":\"minor\",\"source_quote\":\"And he who has been glittering in gold and purple, and has been noted for his expensive clothes, when does he reduce himself to mundane and simple clothing?\",\"suggested_fix\":\"Vervang die laaste sin met: “En wanneer stel die een wat in goud en purper geskitter het en bekend was vir sy duur klere, homself met alledaagse en eenvoudige klere tevrede?”\",\"translation_quote\":\"En wanneer laat die een wat in goud en purper geskitter het en bekend was vir sy duur klere, homself met alledaagse en eenvoudige klere tevrede stel?\"}],\"findings_complete\":true,\"passed\":true,\"score\":98}",
+    "content_bytes": 679,
+    "content_evidence_truncated": false,
+    "content_sha256": "3f51d1942e8a1073144eaa3a9297520629573bd37a20a6f50a378f64c2ba8469",
+    "finish_reason": "stop",
+    "model": "gpt-6.1-sol",
+    "outcome": "structured_response",
+    "provider_failure": null,
+    "usage": {
+      "completion_tokens": 296,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 114,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 16058,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 14955,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 16354
+    }
+  },
+  "review_attempts": 1,
+  "stage": "review2",
+  "translation_attempts": 1
+}
