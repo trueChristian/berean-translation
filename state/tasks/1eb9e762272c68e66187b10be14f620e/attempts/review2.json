@@ -1,0 +1,32 @@
+{
+  "received_at": "2027-01-01T08:18:46+00:00",
+  "response": {
+    "content": "{\"findings\":[{\"location\":\"translation.html, παράγραφος που αρχίζει «Ατενίζοντας τα επιβλητικά βουνά»\",\"severity\":\"minor\",\"source_quote\":\"Gazing upon the majestic mountains, a rush of joy overwhelmed him\",\"suggested_fix\":\"Αντικαταστήστε το «Ατενίζοντας τα επιβλητικά βουνά, τον κατέκλυσε ένα κύμα χαράς» με «Καθώς ατένιζε τα επιβλητικά βουνά, τον κατέκλυσε ένα κύμα χαράς».\",\"translation_quote\":\"Ατενίζοντας τα επιβλητικά βουνά, τον κατέκλυσε ένα κύμα χαράς\"}],\"findings_complete\":true,\"passed\":true,\"score\":98}",
+    "content_bytes": 739,
+    "content_evidence_truncated": false,
+    "content_sha256": "19bdab8b38084dcb2bbc56b8492331a3ebb758588ea9885f74a04c146a97ee85",
+    "finish_reason": "stop",
+    "model": "gpt-6.1-sol",
+    "outcome": "structured_response",
+    "provider_failure": null,
+    "usage": {
+      "completion_tokens": 277,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 92,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 7108,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 6005,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 7385
+    }
+  },
+  "review_attempts": 1,
+  "stage": "review2",
+  "translation_attempts": 1
+}

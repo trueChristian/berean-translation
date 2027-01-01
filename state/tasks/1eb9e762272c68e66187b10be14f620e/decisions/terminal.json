@@ -1,0 +1,14 @@
+{
+  "findings": [
+    {
+      "location": "translation.html, παράγραφος που αρχίζει «Ατενίζοντας τα επιβλητικά βουνά»",
+      "severity": "minor",
+      "source_quote": "Gazing upon the majestic mountains, a rush of joy overwhelmed him",
+      "suggested_fix": "Αντικαταστήστε το «Ατενίζοντας τα επιβλητικά βουνά, τον κατέκλυσε ένα κύμα χαράς» με «Καθώς ατένιζε τα επιβλητικά βουνά, τον κατέκλυσε ένα κύμα χαράς».",
+      "translation_quote": "Ατενίζοντας τα επιβλητικά βουνά, τον κατέκλυσε ένα κύμα χαράς"
+    }
+  ],
+  "outcome": "complete",
+  "reason": null,
+  "stage": "terminal"
+}

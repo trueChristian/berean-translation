@@ -5,7 +5,6 @@
   "autonomous_recovery": true,
   "base_html_sha256": null,
   "base_metadata_sha256": null,
-  "batch": "add7ef07786b45dc8eee70a87f98dc0c",
   "campaign": "auto-7ed1f1a8a7c3a80261f96cbad4653711bad7d2a533990c0b4ad700ce3a5c97e5",
   "created_at": "2026-12-10T08:28:43+00:00",
   "events": [
@@ -28,18 +27,31 @@
         },
         "total_tokens": 13931
       }
+    },
+    {
+      "model": "gpt-6.1-sol",
+      "stage": "review2",
+      "usage": {
+        "completion_tokens": 79,
+        "completion_tokens_details": {
+          "accepted_prediction_tokens": 0,
+          "audio_tokens": 0,
+          "reasoning_tokens": 47,
+          "rejected_prediction_tokens": 0
+        },
+        "prompt_tokens": 9160,
+        "prompt_tokens_details": {
+          "audio_tokens": 0,
+          "cache_write_tokens": 8057,
+          "cached_tokens": 1100
+        },
+        "total_tokens": 9239
+      }
     }
   ],
   "failure_kind": "structured_response",
-  "findings": [
-    {
-      "location": "Paragraph beginning “Yes, we understand the role of civil government…”",
-      "severity": "major",
-      "source_quote": "“the role of civil government in restraining unregenerate man”",
-      "suggested_fix": "Replace “غیر مبدل انسان” with “غیر نجات یافتہ انسان” or “غیر ایماندار انسان” to convey the theological sense of “unregenerate.”",
-      "translation_quote": "“غیر مبدل انسان کو قابو میں رکھنے میں شہری حکومت کا کیا کردار ہے”"
-    }
-  ],
+  "findings": [],
+  "finished_at": "2027-01-01T08:18:46+00:00",
   "id": "1c947360911806cf787a3b6335133b0b",
   "issue_id": "e79821c1-b5b2-4e3c-b7e1-2fbddec2a742",
   "language": "urd",
@@ -128,9 +140,11 @@
     }
   },
   "protected": false,
+  "quality_score": 98,
   "rejection_reason": "Audit the full candidate against the authoritative English and substantiate each finding",
   "review_attempts": 1,
   "review_model": "gpt-6.1-sol",
+  "review_model_actual": "gpt-6.1-sol",
   "source_snapshot": "state/sources/c450e3fe6f9e81d14ba562819e46598cb18bee1227e19c0c578efafce00dd7e9.json",
   "stage": "review2",
   "stage_budget": {
@@ -144,7 +158,7 @@
     "total_reserved_usd": 0.595073,
     "version": 1
   },
-  "status": "in_batch",
+  "status": "complete",
   "translation_attempts": 1,
   "translation_key": "f81f47f74cfa359a15c2b643e092de0ce0864e6e3957b880fe7c375645585789",
   "translation_model_actual": "gpt-6.1-sol"
