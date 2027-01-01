@@ -5,7 +5,6 @@
   "autonomous_recovery": true,
   "base_html_sha256": null,
   "base_metadata_sha256": null,
-  "batch": "f531142fabf2464790b9a7152617d2a1",
   "campaign": "auto-7ed1f1a8a7c3a80261f96cbad4653711bad7d2a533990c0b4ad700ce3a5c97e5",
   "created_at": "2026-12-10T08:28:36+00:00",
   "events": [
@@ -28,18 +27,31 @@
         },
         "total_tokens": 22332
       }
+    },
+    {
+      "model": "gpt-6.1-sol",
+      "stage": "review2",
+      "usage": {
+        "completion_tokens": 68,
+        "completion_tokens_details": {
+          "accepted_prediction_tokens": 0,
+          "audio_tokens": 0,
+          "reasoning_tokens": 36,
+          "rejected_prediction_tokens": 0
+        },
+        "prompt_tokens": 15023,
+        "prompt_tokens_details": {
+          "audio_tokens": 0,
+          "cache_write_tokens": 15020,
+          "cached_tokens": 0
+        },
+        "total_tokens": 15091
+      }
     }
   ],
   "failure_kind": "structured_response",
-  "findings": [
-    {
-      "location": "Aside “Já viu um cavalo de trabalho manso?”, paragraph beginning “Ao ouvir uma palavra...”",
-      "severity": "major",
-      "source_quote": "“those five or six tons of muscle and bones”",
-      "suggested_fix": "Substitua “aquelas duas ou três toneladas de músculos e ossos” por “aquelas cinco ou seis toneladas de músculos e ossos”.",
-      "translation_quote": "“aquelas duas ou três toneladas de músculos e ossos”"
-    }
-  ],
+  "findings": [],
+  "finished_at": "2027-01-01T07:32:39+00:00",
   "id": "0253c20340b82193b51e3d1cf2735814",
   "issue_id": "e0397047-e2ff-4ec0-bacc-8c286b979f15",
   "language": "por",
@@ -128,9 +140,11 @@
     }
   },
   "protected": false,
+  "quality_score": 98,
   "rejection_reason": "Audit the full candidate against the authoritative English and substantiate each finding",
   "review_attempts": 1,
   "review_model": "gpt-6.1-sol",
+  "review_model_actual": "gpt-6.1-sol",
   "source_snapshot": "state/sources/8b360f68cc849bed58b6dd8f038ae2284fe6385e146c8eaf75d5bc2e9c84b115.json",
   "stage": "review2",
   "stage_budget": {
@@ -144,7 +158,7 @@
     "total_reserved_usd": 1.003296,
     "version": 1
   },
-  "status": "in_batch",
+  "status": "complete",
   "translation_attempts": 1,
   "translation_key": "48766baf36d5138ccae34130476e9a75f95c903e80d02ee2c372acd4838841d1",
   "translation_model_actual": "gpt-6.1-sol"
