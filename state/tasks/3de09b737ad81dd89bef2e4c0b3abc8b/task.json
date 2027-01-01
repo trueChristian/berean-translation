@@ -5,7 +5,6 @@
   "autonomous_recovery": true,
   "base_html_sha256": null,
   "base_metadata_sha256": null,
-  "batch": "351b3cb4f648401d8edc1c7174e6dd60",
   "campaign": "auto-7ed1f1a8a7c3a80261f96cbad4653711bad7d2a533990c0b4ad700ce3a5c97e5",
   "created_at": "2026-12-10T08:28:40+00:00",
   "events": [
@@ -28,25 +27,31 @@
         },
         "total_tokens": 7836
       }
+    },
+    {
+      "model": "gpt-6.1-sol",
+      "stage": "review2",
+      "usage": {
+        "completion_tokens": 79,
+        "completion_tokens_details": {
+          "accepted_prediction_tokens": 0,
+          "audio_tokens": 0,
+          "reasoning_tokens": 47,
+          "rejected_prediction_tokens": 0
+        },
+        "prompt_tokens": 5239,
+        "prompt_tokens_details": {
+          "audio_tokens": 0,
+          "cache_write_tokens": 4136,
+          "cached_tokens": 1100
+        },
+        "total_tokens": 5318
+      }
     }
   ],
   "failure_kind": "structured_response",
-  "findings": [
-    {
-      "location": "Абзац 10",
-      "severity": "major",
-      "source_quote": "His renunciation of the spirit, wisdom, and honors of this world",
-      "suggested_fix": "Его отречение от духа, мудрости и почестей этого мира",
-      "translation_quote": "Его отречение от духа, мудрости и почестей этого мира"
-    },
-    {
-      "location": "Абзац 14",
-      "severity": "major",
-      "source_quote": "a Christ within us, an inward Savior raising a birth of His own nature, life, and Spirit within us is rejected as gross enthusiasm.",
-      "suggested_fix": "Христа внутри нас — внутреннего Спасителя, рождающего в нас Свою природу, жизнь и Дух, — отвергают как крайний религиозный энтузиазм.",
-      "translation_quote": "Христа внутри нас — внутреннего Спасителя, рождающего в нас Свою природу, жизнь и Дух, — отвергают как вопиющее фанатическое заблуждение."
-    }
-  ],
+  "findings": [],
+  "finished_at": "2027-01-01T09:32:21+00:00",
   "id": "3de09b737ad81dd89bef2e4c0b3abc8b",
   "issue_id": "e4a7fc78-9aac-5bb1-9566-12c2a6c03eff",
   "language": "rus",
@@ -135,9 +140,11 @@
     }
   },
   "protected": false,
+  "quality_score": 98,
   "rejection_reason": "Audit the full candidate against the authoritative English and substantiate each finding",
   "review_attempts": 1,
   "review_model": "gpt-6.1-sol",
+  "review_model_actual": "gpt-6.1-sol",
   "source_snapshot": "state/sources/bfbeae5fd39af481761767e48b0a50f9db0a492dff486aeaa0383d376f449970.json",
   "stage": "review2",
   "stage_budget": {
@@ -151,7 +158,7 @@
     "total_reserved_usd": 0.569874,
     "version": 1
   },
-  "status": "in_batch",
+  "status": "complete",
   "translation_attempts": 1,
   "translation_key": "850926ba17e8070275b1a775fc07905107f9a396f0c46d539a047ce2950a25d5",
   "translation_model_actual": "gpt-6.1-sol"

@@ -20,9 +20,32 @@
       "event": "automatic_requested",
       "previous_task": "8de3e2c26839861b3ad7ec394834f156",
       "task": "3de09b737ad81dd89bef2e4c0b3abc8b"
+    },
+    {
+      "at": "2027-01-01T09:32:21+00:00",
+      "event": "complete",
+      "reason": null,
+      "task": "3de09b737ad81dd89bef2e4c0b3abc8b"
     }
   ],
   "language": "rus",
   "latest_task": "3de09b737ad81dd89bef2e4c0b3abc8b",
-  "published": null
+  "published": {
+    "html_path": "content/rus/articles/5ad40684-ea16-43ba-be8d-a8a1687a446c.html",
+    "html_sha256": "8c2b4c886aef903c4c5cd819f54dcf703276ef0f57c1faff994af4d445792d6b",
+    "human_review": null,
+    "human_reviewed": false,
+    "issue_id": "e4a7fc78-9aac-5bb1-9566-12c2a6c03eff",
+    "metadata_path": "content/rus/articles/5ad40684-ea16-43ba-be8d-a8a1687a446c.json",
+    "metadata_sha256": "b3f9c6360fc3fde0d9b91df50cb523cf231c3381df89741fe0603b7c9b6fac27",
+    "model": "gpt-6.1-sol",
+    "notice_html": "<aside class=\"translation-notice\" data-translation-notice=\"ai\" lang=\"ru\" dir=\"ltr\" role=\"note\">\n  <p>Эта статья переведена с помощью искусственного интеллекта OpenAI (модель: gpt-6.1-sol) и ещё не проверена человеком. Английский оригинал является авторитетной версией. При сомнениях в смысле обращайтесь к английскому оригиналу. <a href=\"/en/articles/5ad40684-ea16-43ba-be8d-a8a1687a446c/\" data-source-article-id=\"5ad40684-ea16-43ba-be8d-a8a1687a446c\" hreflang=\"en\">Английский оригинал</a></p>\n</aside>",
+    "published_at": "2027-01-01T09:32:21+00:00",
+    "quality_score": 98,
+    "review_model": "gpt-6.1-sol",
+    "source_revision": "ccefc5a5c3d79409cc78319f94b5490718d30670",
+    "source_snapshot": "state/sources/bfbeae5fd39af481761767e48b0a50f9db0a492dff486aeaa0383d376f449970.json",
+    "task": "3de09b737ad81dd89bef2e4c0b3abc8b",
+    "translation_key": "850926ba17e8070275b1a775fc07905107f9a396f0c46d539a047ce2950a25d5"
+  }
 }

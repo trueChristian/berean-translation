@@ -1,0 +1,14 @@
+{
+  "findings": [
+    {
+      "location": "translation.html, Strophe „O mache sie einer Seele und eines Herzens“, erste Zeile",
+      "severity": "minor",
+      "source_quote": "O make them of one soul and heart,",
+      "suggested_fix": "Ersetze die erste Zeile durch: „O lass sie eine Seele und ein Herz sein,“; behalte das anschließende <br> bei.",
+      "translation_quote": "O mache sie einer Seele und eines Herzens,"
+    }
+  ],
+  "outcome": "complete",
+  "reason": null,
+  "stage": "terminal"
+}

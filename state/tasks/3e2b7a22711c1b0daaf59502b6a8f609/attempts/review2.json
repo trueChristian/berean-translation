@@ -1,0 +1,32 @@
+{
+  "received_at": "2027-01-01T09:32:21+00:00",
+  "response": {
+    "content": "{\"findings\":[{\"location\":\"translation.html, Strophe „O mache sie einer Seele und eines Herzens“, erste Zeile\",\"severity\":\"minor\",\"source_quote\":\"O make them of one soul and heart,\",\"suggested_fix\":\"Ersetze die erste Zeile durch: „O lass sie eine Seele und ein Herz sein,“; behalte das anschließende <br> bei.\",\"translation_quote\":\"O mache sie einer Seele und eines Herzens,\"}],\"findings_complete\":true,\"passed\":true,\"score\":98}",
+    "content_bytes": 436,
+    "content_evidence_truncated": false,
+    "content_sha256": "62b63eb7d82a757275957c9adc45be502f66306a28a9a8c898a1865e241fe757",
+    "finish_reason": "stop",
+    "model": "gpt-6.1-sol",
+    "outcome": "structured_response",
+    "provider_failure": null,
+    "usage": {
+      "completion_tokens": 215,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 93,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 4694,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 3591,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 4909
+    }
+  },
+  "review_attempts": 1,
+  "stage": "review2",
+  "translation_attempts": 1
+}
