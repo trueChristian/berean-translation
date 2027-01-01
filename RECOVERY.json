@@ -3,9 +3,9 @@
   "automatic_enabled": true,
   "automatic_policy_version": 3,
   "budget_enforcement": "monthly_calendar_pacing",
-  "committed_usd": 2746.014915,
+  "committed_usd": 2741.423876,
   "counts": {
-    "active": 10580,
+    "active": 10579,
     "already_translated": 106,
     "human_reviewed_or_edited_protected": 2
   },
@@ -5563,7 +5563,7 @@
       "article_id": "5bf8da8e-cd24-40e9-97d0-319b00f6d0af",
       "language": "ara",
       "latest_task": "b597c3e8e54ce4421a7dd3ff0700cf5d",
-      "processing_status": "queued",
+      "processing_status": "in_batch",
       "reason": "active"
     },
     {
@@ -16843,7 +16843,7 @@
       "article_id": "eab36978-f9e2-481d-a3cd-d6721f07a41e",
       "language": "cmn",
       "latest_task": "aa077ed323d871dcc71b98333feb515c",
-      "processing_status": "queued",
+      "processing_status": "in_batch",
       "reason": "active"
     },
     {
@@ -34491,7 +34491,7 @@
       "article_id": "15543f73-d6cc-49f1-bd36-cf6693c2cfc2",
       "language": "hin",
       "latest_task": "b20d79ab0fd344a5b4d2e04f5f9fb175",
-      "processing_status": "queued",
+      "processing_status": "in_batch",
       "reason": "active"
     },
     {
@@ -39075,7 +39075,7 @@
       "article_id": "21e37c11-b16f-40bd-97a2-097867fa1ab3",
       "language": "ind",
       "latest_task": "ac8eda6739b379891e89c7d0f82ef354",
-      "processing_status": "queued",
+      "processing_status": "in_batch",
       "reason": "active"
     },
     {
@@ -40187,7 +40187,7 @@
       "article_id": "6355a30b-fbbb-411c-8e9b-b4f2dc5f8b8d",
       "language": "ind",
       "latest_task": "b6f3df293b421940dc9fc4d04355dc4d",
-      "processing_status": "queued",
+      "processing_status": "in_batch",
       "reason": "active"
     },
     {
@@ -48171,7 +48171,7 @@
       "article_id": "4c281a52-8d82-4455-9559-37d18c0a4a7b",
       "language": "kor",
       "latest_task": "a7de1ea963e61441ce8129acbb7e9660",
-      "processing_status": "queued",
+      "processing_status": "in_batch",
       "reason": "active"
     },
     {
@@ -48475,7 +48475,7 @@
       "article_id": "5ad40684-ea16-43ba-be8d-a8a1687a446c",
       "language": "kor",
       "latest_task": "b30d3e8f197fb1da2c54e661f26ee187",
-      "processing_status": "queued",
+      "processing_status": "in_batch",
       "reason": "active"
     },
     {
@@ -73127,14 +73127,6 @@
       "reason": "active"
     },
     {
-      "accepted_cycles": 2,
-      "article_id": "2e922d22-8801-4686-9c9f-2a123a258f7d",
-      "language": "swa",
-      "latest_task": "4b4c763e6e5b4e7b91bbc551600f86fd",
-      "processing_status": "in_batch",
-      "reason": "active"
-    },
-    {
       "accepted_cycles": 0,
       "article_id": "2f50b47f-7258-403c-8c55-57ea6d80560c",
       "language": "swa",
@@ -76539,7 +76531,7 @@
       "article_id": "eccdcd73-d0b6-41d3-b1b9-846efb218233",
       "language": "swa",
       "latest_task": "b55f482c33191f3a4d315af72ae55964",
-      "processing_status": "queued",
+      "processing_status": "in_batch",
       "reason": "active"
     },
     {
@@ -85307,7 +85299,7 @@
       "article_id": "f362a4bd-2f1c-496a-ac02-aa08c128d834",
       "language": "urd",
       "latest_task": "a93549128da542e12cf8422af771f474",
-      "processing_status": "queued",
+      "processing_status": "in_batch",
       "reason": "active"
     },
     {
@@ -85520,7 +85512,7 @@
     }
   ],
   "monthly_budget_usd": 120.0,
-  "settled_unused_usd": 3197.36333,
+  "settled_unused_usd": 3201.954369,
   "source_revision": "d9c815975966c7850cf4b10ad7245f8526f2a5a1",
   "spending_policy": "owner-2026-12-10-monthly-paced-spending",
   "usage_description": "Provider-reported usage priced at frozen rates; not invoice reconciliation"
