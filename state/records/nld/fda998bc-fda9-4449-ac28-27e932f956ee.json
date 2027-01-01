@@ -20,9 +20,32 @@
       "event": "automatic_requested",
       "previous_task": "c4b256eb4e32469af293141d6a73025a",
       "task": "a7c88f2d0679a0e3c4e948be6fda3d1d"
+    },
+    {
+      "at": "2027-01-01T17:43:55+00:00",
+      "event": "complete",
+      "reason": null,
+      "task": "a7c88f2d0679a0e3c4e948be6fda3d1d"
     }
   ],
   "language": "nld",
   "latest_task": "a7c88f2d0679a0e3c4e948be6fda3d1d",
-  "published": null
+  "published": {
+    "html_path": "content/nld/articles/fda998bc-fda9-4449-ac28-27e932f956ee.html",
+    "html_sha256": "97817de3c48b03cb11c93630aad1d2daf12363694c498183a1edb076d349d6cb",
+    "human_review": null,
+    "human_reviewed": false,
+    "issue_id": "e782e138-2ae7-4159-adcb-8df536c52447",
+    "metadata_path": "content/nld/articles/fda998bc-fda9-4449-ac28-27e932f956ee.json",
+    "metadata_sha256": "e2fb00f799a4f877666bfe21c0d69d5262c264ccbfb77723cdc0b353f6ee3cef",
+    "model": "gpt-6.1-sol",
+    "notice_html": "<aside class=\"translation-notice\" data-translation-notice=\"ai\" lang=\"nl\" dir=\"ltr\" role=\"note\">\n  <p>Dit artikel is vertaald met kunstmatige intelligentie van OpenAI (model: gpt-6.1-sol) en is nog niet door een mens gecontroleerd. Het Engelse origineel is de gezaghebbende versie. Raadpleeg bij twijfel over de betekenis het Engelse origineel. <a href=\"/en/articles/fda998bc-fda9-4449-ac28-27e932f956ee/\" data-source-article-id=\"fda998bc-fda9-4449-ac28-27e932f956ee\" hreflang=\"en\">Engels origineel</a></p>\n</aside>",
+    "published_at": "2027-01-01T17:43:55+00:00",
+    "quality_score": 99,
+    "review_model": "gpt-6.1-sol",
+    "source_revision": "ccefc5a5c3d79409cc78319f94b5490718d30670",
+    "source_snapshot": "state/sources/def553e09d6550f9956d488ea60b2c2f979cde290e40eba94ee730be6c1b8dc4.json",
+    "task": "a7c88f2d0679a0e3c4e948be6fda3d1d",
+    "translation_key": "e22db095bb2ac3f790fe96b6354d8ce4fe9daf4998bdc7ca6f82521927cdab4d"
+  }
 }

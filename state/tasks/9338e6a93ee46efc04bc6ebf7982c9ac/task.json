@@ -5,7 +5,6 @@
   "autonomous_recovery": true,
   "base_html_sha256": null,
   "base_metadata_sha256": null,
-  "batch": "9fd6fe48ac154fcb8f8d1bf8b59b8edd",
   "campaign": "auto-7ed1f1a8a7c3a80261f96cbad4653711bad7d2a533990c0b4ad700ce3a5c97e5",
   "created_at": "2026-12-10T08:28:37+00:00",
   "events": [
@@ -28,18 +27,31 @@
         },
         "total_tokens": 10234
       }
+    },
+    {
+      "model": "gpt-6.1-sol",
+      "stage": "review2",
+      "usage": {
+        "completion_tokens": 118,
+        "completion_tokens_details": {
+          "accepted_prediction_tokens": 0,
+          "audio_tokens": 0,
+          "reasoning_tokens": 86,
+          "rejected_prediction_tokens": 0
+        },
+        "prompt_tokens": 6991,
+        "prompt_tokens_details": {
+          "audio_tokens": 0,
+          "cache_write_tokens": 5888,
+          "cached_tokens": 1100
+        },
+        "total_tokens": 7109
+      }
     }
   ],
   "failure_kind": "structured_response",
-  "findings": [
-    {
-      "location": "الفقرة الأخيرة، الجملة الثانية",
-      "severity": "major",
-      "source_quote": "We have enough insincere people in the church",
-      "suggested_fix": "لدينا ما يكفي من الناس غير الصادقين في الكنيسة",
-      "translation_quote": "لدينا ما يكفي من غير المخلصين في الكنيسة"
-    }
-  ],
+  "findings": [],
+  "finished_at": "2027-01-01T17:43:55+00:00",
   "id": "9338e6a93ee46efc04bc6ebf7982c9ac",
   "issue_id": "e0ce36a8-9040-4c54-94ea-6db6d0dcd0b7",
   "language": "ara",
@@ -128,9 +140,11 @@
     }
   },
   "protected": false,
+  "quality_score": 99,
   "rejection_reason": "Audit the full candidate against the authoritative English and substantiate each finding",
   "review_attempts": 1,
   "review_model": "gpt-6.1-sol",
+  "review_model_actual": "gpt-6.1-sol",
   "source_snapshot": "state/sources/8775977bf11b150a358658b5f6d37e8c3e063a29819b777bf4576449a883ded7.json",
   "stage": "review2",
   "stage_budget": {
@@ -144,7 +158,7 @@
     "total_reserved_usd": 0.579563,
     "version": 1
   },
-  "status": "in_batch",
+  "status": "complete",
   "translation_attempts": 1,
   "translation_key": "caca62c207853f6f3d61d0a4efbfa3bf54676601f4544a53646d94ad313897ab",
   "translation_model_actual": "gpt-6.1-sol"

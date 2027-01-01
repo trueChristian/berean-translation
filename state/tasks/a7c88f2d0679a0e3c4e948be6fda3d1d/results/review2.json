@@ -1,0 +1,38 @@
+{
+  "provenance": {
+    "model": "gpt-6.1-sol",
+    "request_id": "f339e73b-a113-4f21-b758-4662c3dea8b0",
+    "response_id": "chatcmpl-F1auFLqATzqxnYHMVPqfeYXtytNmN",
+    "usage": {
+      "completion_tokens": 216,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 73,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 8138,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 7035,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 8354
+    }
+  },
+  "received_at": "2027-01-01T17:43:55+00:00",
+  "result": {
+    "findings": [
+      {
+        "location": "html — citaat van Dale Gish in de alinea over gebrokenheid",
+        "severity": "minor",
+        "source_quote": "<strong>you</strong> might look good, but not <strong>God.</strong>",
+        "suggested_fix": "Vervang dit fragment door: <strong>jij</strong> ziet er misschien goed uit, maar <strong>God</strong> niet.",
+        "translation_quote": "<strong>jij</strong> ziet er misschien goed uit, maar <strong>God.</strong> niet."
+      }
+    ],
+    "findings_complete": true,
+    "passed": true,
+    "score": 99
+  }
+}

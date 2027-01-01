@@ -1,0 +1,14 @@
+{
+  "findings": [
+    {
+      "location": "html — citaat van Dale Gish in de alinea over gebrokenheid",
+      "severity": "minor",
+      "source_quote": "<strong>you</strong> might look good, but not <strong>God.</strong>",
+      "suggested_fix": "Vervang dit fragment door: <strong>jij</strong> ziet er misschien goed uit, maar <strong>God</strong> niet.",
+      "translation_quote": "<strong>jij</strong> ziet er misschien goed uit, maar <strong>God.</strong> niet."
+    }
+  ],
+  "outcome": "quality_pass",
+  "reason": null,
+  "stage": "review2"
+}
