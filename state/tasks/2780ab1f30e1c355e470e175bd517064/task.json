@@ -5,7 +5,6 @@
   "autonomous_recovery": true,
   "base_html_sha256": null,
   "base_metadata_sha256": null,
-  "batch": "914806962ccf418b8a6f9adfe219dbd7",
   "campaign": "auto-7ed1f1a8a7c3a80261f96cbad4653711bad7d2a533990c0b4ad700ce3a5c97e5",
   "created_at": "2026-12-10T08:28:35+00:00",
   "events": [
@@ -28,25 +27,31 @@
         },
         "total_tokens": 5442
       }
+    },
+    {
+      "model": "gpt-6.1-sol",
+      "stage": "review2",
+      "usage": {
+        "completion_tokens": 95,
+        "completion_tokens_details": {
+          "accepted_prediction_tokens": 0,
+          "audio_tokens": 0,
+          "reasoning_tokens": 63,
+          "rejected_prediction_tokens": 0
+        },
+        "prompt_tokens": 3797,
+        "prompt_tokens_details": {
+          "audio_tokens": 0,
+          "cache_write_tokens": 2694,
+          "cached_tokens": 1100
+        },
+        "total_tokens": 3892
+      }
     }
   ],
   "failure_kind": "structured_response",
-  "findings": [
-    {
-      "location": "Quoted passage, Deuteronomy 32:33",
-      "severity": "major",
-      "source_quote": "“Their wine is the poison of dragons”",
-      "suggested_fix": "Replace «serpenti» with «draghi» to preserve the creature named in the source: «Il loro vino è veleno di draghi, veleno crudele di vipere.»",
-      "translation_quote": "«Il loro vino è veleno di serpenti, veleno crudele di vipere.»"
-    },
-    {
-      "location": "Quoted passage, Deuteronomy 32:32",
-      "severity": "minor",
-      "source_quote": "“their grapes are grapes of gall”",
-      "suggested_fix": "Render «gall» as bitterness rather than simply as poison, for example: «i loro acini sono acini amari».",
-      "translation_quote": "«i loro acini sono acini velenosi»"
-    }
-  ],
+  "findings": [],
+  "finished_at": "2027-01-01T08:40:06+00:00",
   "id": "2780ab1f30e1c355e470e175bd517064",
   "issue_id": "e0397047-e2ff-4ec0-bacc-8c286b979f15",
   "language": "ita",
@@ -135,9 +140,11 @@
     }
   },
   "protected": false,
+  "quality_score": 99,
   "rejection_reason": "Audit the full candidate against the authoritative English and substantiate each finding",
   "review_attempts": 1,
   "review_model": "gpt-6.1-sol",
+  "review_model_actual": "gpt-6.1-sol",
   "source_snapshot": "state/sources/64d081048b84989b27789550f5bb3de0d5761e9021ee6bf90dbebf93d3d2466d.json",
   "stage": "review2",
   "stage_budget": {
@@ -151,7 +158,7 @@
     "total_reserved_usd": 0.551868,
     "version": 1
   },
-  "status": "in_batch",
+  "status": "complete",
   "translation_attempts": 1,
   "translation_key": "49ddc4eb4b3e5dd2bf64b2486b4c7c8160502019ee0b5e0661a9eb80c5b51108",
   "translation_model_actual": "gpt-6.1-sol"
