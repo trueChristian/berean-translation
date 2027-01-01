@@ -1,0 +1,32 @@
+{
+  "received_at": "2027-01-01T08:03:04+00:00",
+  "response": {
+    "content": "{\"findings\":[{\"location\":\"translation.html — “हमारे स्थान को” शीर्षक के अंतर्गत अनुच्छेद\",\"severity\":\"minor\",\"source_quote\":\"It was nonsensical, but Abraham did it.\",\"suggested_fix\":\"“यह निरर्थक था, फिर भी अब्राहम ने ऐसा किया।” को “यह तर्क से परे था, फिर भी अब्राहम ने ऐसा किया।” से बदलें।\",\"translation_quote\":\"यह निरर्थक था, फिर भी अब्राहम ने ऐसा किया।\"}],\"findings_complete\":true,\"passed\":true,\"score\":97}",
+    "content_bytes": 714,
+    "content_evidence_truncated": false,
+    "content_sha256": "6cd6ce9c2f2f4ea69bdd9c7efd8875d22dbb961df0adf4f920054f7171275d83",
+    "finish_reason": "stop",
+    "model": "gpt-6.1-sol",
+    "outcome": "structured_response",
+    "provider_failure": null,
+    "usage": {
+      "completion_tokens": 270,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 133,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 9543,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 8440,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 9813
+    }
+  },
+  "review_attempts": 1,
+  "stage": "review2",
+  "translation_attempts": 1
+}

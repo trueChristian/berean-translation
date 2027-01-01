@@ -174326,6 +174326,34 @@
     {
       "ai_notice_required": true,
       "direction": "ltr",
+      "html": "content/hin/articles/eab36978-f9e2-481d-a3cd-d6721f07a41e.html",
+      "html_sha256": "f4b39871acef52a1aed38d2e2a162662bbe8cd8dcaecd15bd6e541bdbf8cb3a6",
+      "human_reviewed": false,
+      "id": "eab36978-f9e2-481d-a3cd-d6721f07a41e",
+      "images": [
+        {
+          "alt": "लकड़ी के तख्ते पर हरी पत्तियों के पास रखी गोल रोटी।",
+          "public_path": "/images/articles/eab36978-f9e2-481d-a3cd-d6721f07a41e-1.jpg"
+        }
+      ],
+      "issue_id": "e0ce36a8-9040-4c54-94ea-6db6d0dcd0b7",
+      "language": "hin",
+      "language_tag": "hi",
+      "metadata": "content/hin/articles/eab36978-f9e2-481d-a3cd-d6721f07a41e.json",
+      "metadata_sha256": "06afc155970d506cf5cd2ef257970a51440263a6df9e82b53d1d65da69af4151",
+      "provider": "OpenAI",
+      "review_model": "gpt-6.1-sol",
+      "section": null,
+      "source_revision": "ccefc5a5c3d79409cc78319f94b5490718d30670",
+      "source_translation_key": "940a583c816b57e1e0d911ca21736a7905fee27a37b223058ed55f5245834e41",
+      "status": "ready",
+      "subtitle": null,
+      "title": "मसीह—रोटी",
+      "translation_model": "gpt-6.1-sol"
+    },
+    {
+      "ai_notice_required": true,
+      "direction": "ltr",
       "html": "content/hin/articles/ead77cbc-fa20-4919-ad5d-a220d48d9f14.html",
       "html_sha256": "c7f1c1f01a7b0e8947b3c701791a3d327b79441fe67ef3e79933e391f4f626ed",
       "human_reviewed": false,
@@ -246964,6 +246992,58 @@
       "subtitle": null,
       "title": "De haven van rust",
       "translation_model": "gpt-5-mini-2025-08-07"
+    },
+    {
+      "ai_notice_required": true,
+      "direction": "ltr",
+      "html": "content/nld/articles/958da9ad-3de2-4e1f-a3dc-c777af6d11ab.html",
+      "html_sha256": "753f88d48279ecf864c09347fdb00193ccc34bff32e9cb88bac3cff2491a50a2",
+      "human_reviewed": false,
+      "id": "958da9ad-3de2-4e1f-a3dc-c777af6d11ab",
+      "images": [
+        {
+          "alt": "Illustratie van een vraagteken",
+          "public_path": "/images/articles/958da9ad-3de2-4e1f-a3dc-c777af6d11ab-1.jpg"
+        },
+        {
+          "alt": "Illustratie van een open Bijbel",
+          "public_path": "/images/articles/958da9ad-3de2-4e1f-a3dc-c777af6d11ab-2.jpg"
+        },
+        {
+          "alt": "Tekening van een slangenkop",
+          "public_path": "/images/articles/958da9ad-3de2-4e1f-a3dc-c777af6d11ab-3.jpg"
+        },
+        {
+          "alt": "Tekening van een man die een hart vasthoudt",
+          "public_path": "/images/articles/958da9ad-3de2-4e1f-a3dc-c777af6d11ab-4.jpg"
+        },
+        {
+          "alt": "Middeleeuwse stad en gevechtsscène",
+          "public_path": "/images/articles/958da9ad-3de2-4e1f-a3dc-c777af6d11ab-5.jpg"
+        },
+        {
+          "alt": "Tekening van geweren die op mensen gericht zijn",
+          "public_path": "/images/articles/958da9ad-3de2-4e1f-a3dc-c777af6d11ab-6.png"
+        },
+        {
+          "alt": "Kleine figuur bij de ingang van een donkere kuil",
+          "public_path": "/images/articles/958da9ad-3de2-4e1f-a3dc-c777af6d11ab-7.png"
+        }
+      ],
+      "issue_id": "e0397047-e2ff-4ec0-bacc-8c286b979f15",
+      "language": "nld",
+      "language_tag": "nl",
+      "metadata": "content/nld/articles/958da9ad-3de2-4e1f-a3dc-c777af6d11ab.json",
+      "metadata_sha256": "efe7880c25342bb64a74f39b3b8d458ed36615f9bf4b2c80c1eb034f70e12ce3",
+      "provider": "OpenAI",
+      "review_model": "gpt-6.1-sol",
+      "section": null,
+      "source_revision": "ccefc5a5c3d79409cc78319f94b5490718d30670",
+      "source_translation_key": "cfa317479a3174d1f89fcaa3912b0afaf1faff4de61f2e77ec373d84b4d0090a",
+      "status": "ready",
+      "subtitle": null,
+      "title": "Wat is het evangelie?",
+      "translation_model": "gpt-6.1-sol"
     },
     {
       "ai_notice_required": true,
