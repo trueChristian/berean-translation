@@ -1,0 +1,32 @@
+{
+  "received_at": "2027-01-01T21:14:02+00:00",
+  "response": {
+    "content": "{\"findings\":[{\"location\":\"html, aya inayoanza “Hata hivyo, kadiri muda ulivyosonga”\",\"severity\":\"minor\",\"source_quote\":\"One by one the years rolled by.\",\"suggested_fix\":\"Badilisha “Miaka ilipita mmoja baada ya mwingine” kuwa “Miaka ilipita mmoja baada ya mwingine” si sahihi kisarufi; tumia “Miaka ilipita mwaka mmoja baada ya mwingine.”\",\"translation_quote\":\"Miaka ilipita mmoja baada ya mwingine.\"},{\"location\":\"html, aya ya hitimisho inayoanza “Kwa kumalizia”\",\"severity\":\"minor\",\"source_quote\":\"God does have marriage in store for most people.\",\"suggested_fix\":\"Badilisha “kwa ajili ya watu wengi” kuwa “kwa ajili ya watu walio wengi” ili kuhifadhi maana ya wengi kuliko nusu, badala ya idadi kubwa tu.\",\"translation_quote\":\"Mungu amepanga ndoa kwa ajili ya watu wengi.\"}],\"findings_complete\":true,\"passed\":true,\"score\":98}",
+    "content_bytes": 855,
+    "content_evidence_truncated": false,
+    "content_sha256": "396d57e532ae7295eeda209471124e9a36a1445f40821607ccf4a6e8d61da97e",
+    "finish_reason": "stop",
+    "model": "gpt-6.1-sol",
+    "outcome": "structured_response",
+    "provider_failure": null,
+    "usage": {
+      "completion_tokens": 376,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 146,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 8872,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 7769,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 9248
+    }
+  },
+  "review_attempts": 1,
+  "stage": "review2",
+  "translation_attempts": 1
+}

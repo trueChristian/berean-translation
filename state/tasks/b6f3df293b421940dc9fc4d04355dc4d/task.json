@@ -5,7 +5,6 @@
   "autonomous_recovery": true,
   "base_html_sha256": null,
   "base_metadata_sha256": null,
-  "batch": "8f0e9b88ce2d4429835b520f42a74d85",
   "campaign": "auto-7ed1f1a8a7c3a80261f96cbad4653711bad7d2a533990c0b4ad700ce3a5c97e5",
   "created_at": "2026-12-10T08:28:40+00:00",
   "events": [
@@ -28,18 +27,31 @@
         },
         "total_tokens": 6647
       }
+    },
+    {
+      "model": "gpt-6.1-sol",
+      "stage": "review2",
+      "usage": {
+        "completion_tokens": 65,
+        "completion_tokens_details": {
+          "accepted_prediction_tokens": 0,
+          "audio_tokens": 0,
+          "reasoning_tokens": 33,
+          "rejected_prediction_tokens": 0
+        },
+        "prompt_tokens": 4628,
+        "prompt_tokens_details": {
+          "audio_tokens": 0,
+          "cache_write_tokens": 3525,
+          "cached_tokens": 1100
+        },
+        "total_tokens": 4693
+      }
     }
   ],
   "failure_kind": "structured_response",
-  "findings": [
-    {
-      "location": "Paragraf 12",
-      "severity": "major",
-      "source_quote": "It is those who dwell “in the secret place of the most High.”",
-      "suggested_fix": "Ganti kutipan itu menjadi “dalam tempat rahasia Yang Mahatinggi” agar gagasan tentang tempat rahasia tetap jelas dalam penjelasan yang mengikutinya.",
-      "translation_quote": "Mereka yang tinggal “dalam naungan Yang Mahatinggi.”"
-    }
-  ],
+  "findings": [],
+  "finished_at": "2027-01-01T21:14:02+00:00",
   "id": "b6f3df293b421940dc9fc4d04355dc4d",
   "issue_id": "e4a7fc78-9aac-5bb1-9566-12c2a6c03eff",
   "language": "ind",
@@ -128,9 +140,11 @@
     }
   },
   "protected": false,
+  "quality_score": 99,
   "rejection_reason": "Audit the full candidate against the authoritative English and substantiate each finding",
   "review_attempts": 1,
   "review_model": "gpt-6.1-sol",
+  "review_model_actual": "gpt-6.1-sol",
   "source_snapshot": "state/sources/e813598f9d590a6f2981a2f3e359b79e1ba35c96e56f8d03caaeda6514d6b661.json",
   "stage": "review2",
   "stage_budget": {
@@ -144,7 +158,7 @@
     "total_reserved_usd": 0.555676,
     "version": 1
   },
-  "status": "in_batch",
+  "status": "complete",
   "translation_attempts": 1,
   "translation_key": "bbdca49608c4cac66fec2e51f6f2fdba2c100e777f9f8acb35f98506f6a62069",
   "translation_model_actual": "gpt-6.1-sol"

@@ -5,7 +5,6 @@
   "autonomous_recovery": true,
   "base_html_sha256": null,
   "base_metadata_sha256": null,
-  "batch": "8f0e9b88ce2d4429835b520f42a74d85",
   "campaign": "auto-7ed1f1a8a7c3a80261f96cbad4653711bad7d2a533990c0b4ad700ce3a5c97e5",
   "created_at": "2026-12-10T08:28:36+00:00",
   "events": [
@@ -28,32 +27,46 @@
         },
         "total_tokens": 13538
       }
+    },
+    {
+      "model": "gpt-6.1-sol",
+      "stage": "review2",
+      "usage": {
+        "completion_tokens": 376,
+        "completion_tokens_details": {
+          "accepted_prediction_tokens": 0,
+          "audio_tokens": 0,
+          "reasoning_tokens": 146,
+          "rejected_prediction_tokens": 0
+        },
+        "prompt_tokens": 8872,
+        "prompt_tokens_details": {
+          "audio_tokens": 0,
+          "cache_write_tokens": 7769,
+          "cached_tokens": 1100
+        },
+        "total_tokens": 9248
+      }
     }
   ],
   "failure_kind": "structured_response",
   "findings": [
     {
-      "location": "Part 2, paragraph beginning “One night”; Scripture quotation; paragraph beginning “Now that I was certain”; conclusion",
-      "severity": "major",
-      "source_quote": "“the hundred and forty and four thousand” (Re. 14:3-5); “the hundred and forty and four thousand singles”; “God’s hundred and forty and four thousand firstfruits”",
-      "suggested_fix": "At each occurrence, render 144,000 as “laki moja na elfu arobaini na nne” (including the quoted Scripture), preserving the reference as Ufu. 14:3-5.",
-      "translation_quote": "“elfu mia moja arobaini na nne” (Ufu. 14:3-5); “waseja elfu mia moja arobaini na nne”; “malimbuko Wake elfu mia moja arobaini na nne”"
+      "location": "html, aya inayoanza “Hata hivyo, kadiri muda ulivyosonga”",
+      "severity": "minor",
+      "source_quote": "One by one the years rolled by.",
+      "suggested_fix": "Badilisha “Miaka ilipita mmoja baada ya mwingine” kuwa “Miaka ilipita mmoja baada ya mwingine” si sahihi kisarufi; tumia “Miaka ilipita mwaka mmoja baada ya mwingine.”",
+      "translation_quote": "Miaka ilipita mmoja baada ya mwingine."
     },
     {
-      "location": "Image 4 alt text",
+      "location": "html, aya ya hitimisho inayoanza “Kwa kumalizia”",
       "severity": "minor",
-      "source_quote": "“Pineapple, pears, and citrus fruit”",
-      "suggested_fix": "Replace “mapera” with “peari” to describe the pears shown in the source caption.",
-      "translation_quote": "“Nanasi, mapera na matunda ya jamii ya machungwa”"
-    },
-    {
-      "location": "Section metadata",
-      "severity": "minor",
-      "source_quote": "“The Sisters’ Corner”",
-      "suggested_fix": "Use “Kona ya Dada” to retain the meaning of “Corner” in the section name.",
-      "translation_quote": "“Sehemu ya Dada”"
+      "source_quote": "God does have marriage in store for most people.",
+      "suggested_fix": "Badilisha “kwa ajili ya watu wengi” kuwa “kwa ajili ya watu walio wengi” ili kuhifadhi maana ya wengi kuliko nusu, badala ya idadi kubwa tu.",
+      "translation_quote": "Mungu amepanga ndoa kwa ajili ya watu wengi."
     }
   ],
+  "finished_at": "2027-01-01T21:14:02+00:00",
   "id": "b55f482c33191f3a4d315af72ae55964",
   "issue_id": "e0397047-e2ff-4ec0-bacc-8c286b979f15",
   "language": "swa",
@@ -142,9 +155,11 @@
     }
   },
   "protected": false,
+  "quality_score": 98,
   "rejection_reason": "Audit the full candidate against the authoritative English and substantiate each finding",
   "review_attempts": 1,
   "review_model": "gpt-6.1-sol",
+  "review_model_actual": "gpt-6.1-sol",
   "source_snapshot": "state/sources/82380ab9a313874358cba8b6ee9cc9943cd149b6bc363e7b9690928a02bdd670.json",
   "stage": "review2",
   "stage_budget": {
@@ -158,7 +173,7 @@
     "total_reserved_usd": 0.586071,
     "version": 1
   },
-  "status": "in_batch",
+  "status": "complete",
   "translation_attempts": 1,
   "translation_key": "d11b4848c1dffeaf8f6c02cf3139d337d3be47bf3a7bf27a06f69a5038aacbdd",
   "translation_model_actual": "gpt-6.1-sol"

@@ -1,0 +1,21 @@
+{
+  "findings": [
+    {
+      "location": "html, aya inayoanza “Hata hivyo, kadiri muda ulivyosonga”",
+      "severity": "minor",
+      "source_quote": "One by one the years rolled by.",
+      "suggested_fix": "Badilisha “Miaka ilipita mmoja baada ya mwingine” kuwa “Miaka ilipita mmoja baada ya mwingine” si sahihi kisarufi; tumia “Miaka ilipita mwaka mmoja baada ya mwingine.”",
+      "translation_quote": "Miaka ilipita mmoja baada ya mwingine."
+    },
+    {
+      "location": "html, aya ya hitimisho inayoanza “Kwa kumalizia”",
+      "severity": "minor",
+      "source_quote": "God does have marriage in store for most people.",
+      "suggested_fix": "Badilisha “kwa ajili ya watu wengi” kuwa “kwa ajili ya watu walio wengi” ili kuhifadhi maana ya wengi kuliko nusu, badala ya idadi kubwa tu.",
+      "translation_quote": "Mungu amepanga ndoa kwa ajili ya watu wengi."
+    }
+  ],
+  "outcome": "complete",
+  "reason": null,
+  "stage": "terminal"
+}
