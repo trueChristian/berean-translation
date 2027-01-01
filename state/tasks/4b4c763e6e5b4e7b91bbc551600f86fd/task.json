@@ -5,6 +5,7 @@
   "autonomous_recovery": true,
   "base_html_sha256": null,
   "base_metadata_sha256": null,
+  "batch": "2dda93bf306f41268a6d7c6c4f353014",
   "campaign": "auto-68f906592899393f40c495b748630943c0c5df43a6e093c3e9a6c759ed3082ac",
   "created_at": "2027-01-01T17:41:28+00:00",
   "events": [
@@ -128,7 +129,7 @@
   },
   "protected": false,
   "rejection_reason": "Audit the full candidate against the authoritative English and substantiate each finding",
-  "review_attempts": 0,
+  "review_attempts": 1,
   "review_model": "gpt-6-astra",
   "source_snapshot": "state/sources/828336b8b24b2b91b6ff8d8f94830ced3dee17fae4f285d3c8315b11040d52cd.json",
   "stage": "review2",
@@ -143,7 +144,7 @@
     "total_reserved_usd": 4.997307,
     "version": 1
   },
-  "status": "queued",
+  "status": "in_batch",
   "translation_attempts": 1,
   "translation_key": "ad0fa07f54f002dd6cd5e98925cda5b90cdf7634ce3284a13c2559eb8e702758",
   "translation_model_actual": "gpt-6-astra"
