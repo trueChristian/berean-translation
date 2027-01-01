@@ -1,0 +1,45 @@
+{
+  "provenance": {
+    "model": "gpt-6.1-sol",
+    "request_id": "91a245a9-9851-4caf-9d51-049016726cc2",
+    "response_id": "chatcmpl-F1aNFJNgpv2R4tomdvSvObJtjiBLN",
+    "usage": {
+      "completion_tokens": 277,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 82,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 14882,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 13779,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 15159
+    }
+  },
+  "received_at": "2027-01-01T17:16:59+00:00",
+  "result": {
+    "findings": [
+      {
+        "location": "translation.html، الفقرة الافتتاحية، داخل <strong>",
+        "severity": "minor",
+        "source_quote": "Three typical American “Christians.”",
+        "suggested_fix": "ثلاثة «مسيحيون» أمريكيون نموذجيون.",
+        "translation_quote": "ثلاثة «مسيحيين» أمريكيين نموذجيين."
+      },
+      {
+        "location": "translation.html، شهادة كاثلين، فقرة زيارة متجر الكتب المسيحية",
+        "severity": "minor",
+        "source_quote": "some very well-known, looked-up-to authors, pastors, and speakers",
+        "suggested_fix": "استبدال «والمحل تقدير» بـ«الذين يحظون بالتقدير».",
+        "translation_quote": "من الكتّاب والوعاظ والمتحدثين المعروفين جدًا والمحل تقدير"
+      }
+    ],
+    "findings_complete": true,
+    "passed": true,
+    "score": 98
+  }
+}

@@ -5,7 +5,6 @@
   "autonomous_recovery": true,
   "base_html_sha256": null,
   "base_metadata_sha256": null,
-  "batch": "52cd2c8ada024e2193704efd9f46bacd",
   "campaign": "auto-7ed1f1a8a7c3a80261f96cbad4653711bad7d2a533990c0b4ad700ce3a5c97e5",
   "created_at": "2026-12-10T08:28:36+00:00",
   "events": [
@@ -28,25 +27,31 @@
         },
         "total_tokens": 22645
       }
+    },
+    {
+      "model": "gpt-6.1-sol",
+      "stage": "review2",
+      "usage": {
+        "completion_tokens": 74,
+        "completion_tokens_details": {
+          "accepted_prediction_tokens": 0,
+          "audio_tokens": 0,
+          "reasoning_tokens": 42,
+          "rejected_prediction_tokens": 0
+        },
+        "prompt_tokens": 15154,
+        "prompt_tokens_details": {
+          "audio_tokens": 0,
+          "cache_write_tokens": 14051,
+          "cached_tokens": 1100
+        },
+        "total_tokens": 15228
+      }
     }
   ],
   "failure_kind": "structured_response",
-  "findings": [
-    {
-      "location": "1 Timoteo 2:8-10, cita bíblica",
-      "severity": "major",
-      "source_quote": "“without wrath and doubting.”",
-      "suggested_fix": "«sin ira ni dudas»",
-      "translation_quote": "«sin ira ni contienda»"
-    },
-    {
-      "location": "Cita final de Charles Spurgeon, segundo párrafo",
-      "severity": "major",
-      "source_quote": "“while I would not spare any man’s soul”",
-      "suggested_fix": "«y, aunque no dejaría de advertir a ningún hombre por el bien de su alma»",
-      "translation_quote": "«y, aunque no perdonaría el alma de ningún hombre»"
-    }
-  ],
+  "findings": [],
+  "finished_at": "2027-01-01T17:16:59+00:00",
   "id": "487fa74d0848cb1da0c5c76dcea00693",
   "issue_id": "e0397047-e2ff-4ec0-bacc-8c286b979f15",
   "language": "spa",
@@ -135,9 +140,11 @@
     }
   },
   "protected": false,
+  "quality_score": 98,
   "rejection_reason": "Audit the full candidate against the authoritative English and substantiate each finding",
   "review_attempts": 1,
   "review_model": "gpt-6.1-sol",
+  "review_model_actual": "gpt-6.1-sol",
   "source_snapshot": "state/sources/8b360f68cc849bed58b6dd8f038ae2284fe6385e146c8eaf75d5bc2e9c84b115.json",
   "stage": "review2",
   "stage_budget": {
@@ -151,7 +158,7 @@
     "total_reserved_usd": 1.003669,
     "version": 1
   },
-  "status": "in_batch",
+  "status": "complete",
   "translation_attempts": 1,
   "translation_key": "48766baf36d5138ccae34130476e9a75f95c903e80d02ee2c372acd4838841d1",
   "translation_model_actual": "gpt-6.1-sol"

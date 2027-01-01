@@ -1,0 +1,14 @@
+{
+  "findings": [
+    {
+      "location": "translation.html, section.footnotes, υποσημείωση 6",
+      "severity": "major",
+      "source_quote": "Quite a number of nonresistant Christian Indian villages were formed during the following decades.",
+      "suggested_fix": "Αντικαταστήστε το «που ακολουθούσαν την αρχή της μη βίαιης αντίστασης» με «που ακολουθούσαν την αρχή της μη αντίστασης στο κακό».",
+      "translation_quote": "Τις επόμενες δεκαετίες ιδρύθηκαν αρκετά χριστιανικά ινδιάνικα χωριά που ακολουθούσαν την αρχή της μη βίαιης αντίστασης."
+    }
+  ],
+  "outcome": "quality_rejection",
+  "reason": null,
+  "stage": "review2"
+}

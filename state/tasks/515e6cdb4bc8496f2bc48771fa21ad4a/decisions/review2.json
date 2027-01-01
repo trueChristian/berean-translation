@@ -1,0 +1,21 @@
+{
+  "findings": [
+    {
+      "location": "translation.html، الفقرة الافتتاحية، داخل <strong>",
+      "severity": "minor",
+      "source_quote": "Three typical American “Christians.”",
+      "suggested_fix": "ثلاثة «مسيحيون» أمريكيون نموذجيون.",
+      "translation_quote": "ثلاثة «مسيحيين» أمريكيين نموذجيين."
+    },
+    {
+      "location": "translation.html، شهادة كاثلين، فقرة زيارة متجر الكتب المسيحية",
+      "severity": "minor",
+      "source_quote": "some very well-known, looked-up-to authors, pastors, and speakers",
+      "suggested_fix": "استبدال «والمحل تقدير» بـ«الذين يحظون بالتقدير».",
+      "translation_quote": "من الكتّاب والوعاظ والمتحدثين المعروفين جدًا والمحل تقدير"
+    }
+  ],
+  "outcome": "quality_pass",
+  "reason": null,
+  "stage": "review2"
+}

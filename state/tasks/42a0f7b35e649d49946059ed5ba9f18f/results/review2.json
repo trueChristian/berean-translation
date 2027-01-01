@@ -1,0 +1,38 @@
+{
+  "provenance": {
+    "model": "gpt-6.1-sol",
+    "request_id": "26a14da9-ca02-42a4-b530-cdd969974c4f",
+    "response_id": "chatcmpl-F1aN6H14M2ofItH7fov8qbEN1eqxi",
+    "usage": {
+      "completion_tokens": 319,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 140,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 24706,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 23603,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 25025
+    }
+  },
+  "received_at": "2027-01-01T17:16:59+00:00",
+  "result": {
+    "findings": [
+      {
+        "location": "translation.html, section.footnotes, υποσημείωση 6",
+        "severity": "major",
+        "source_quote": "Quite a number of nonresistant Christian Indian villages were formed during the following decades.",
+        "suggested_fix": "Αντικαταστήστε το «που ακολουθούσαν την αρχή της μη βίαιης αντίστασης» με «που ακολουθούσαν την αρχή της μη αντίστασης στο κακό».",
+        "translation_quote": "Τις επόμενες δεκαετίες ιδρύθηκαν αρκετά χριστιανικά ινδιάνικα χωριά που ακολουθούσαν την αρχή της μη βίαιης αντίστασης."
+      }
+    ],
+    "findings_complete": true,
+    "passed": false,
+    "score": 96
+  }
+}

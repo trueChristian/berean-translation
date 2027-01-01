@@ -5,7 +5,6 @@
   "autonomous_recovery": true,
   "base_html_sha256": null,
   "base_metadata_sha256": null,
-  "batch": "52cd2c8ada024e2193704efd9f46bacd",
   "campaign": "auto-7ed1f1a8a7c3a80261f96cbad4653711bad7d2a533990c0b4ad700ce3a5c97e5",
   "created_at": "2026-12-10T08:28:37+00:00",
   "events": [
@@ -28,18 +27,31 @@
         },
         "total_tokens": 14221
       }
+    },
+    {
+      "model": "gpt-6.1-sol",
+      "stage": "review2",
+      "usage": {
+        "completion_tokens": 102,
+        "completion_tokens_details": {
+          "accepted_prediction_tokens": 0,
+          "audio_tokens": 0,
+          "reasoning_tokens": 70,
+          "rejected_prediction_tokens": 0
+        },
+        "prompt_tokens": 9377,
+        "prompt_tokens_details": {
+          "audio_tokens": 0,
+          "cache_write_tokens": 8274,
+          "cached_tokens": 1100
+        },
+        "total_tokens": 9479
+      }
     }
   ],
   "failure_kind": "structured_response",
-  "findings": [
-    {
-      "location": "Paragraph under “Why It’s Perceived as a Disorder”",
-      "severity": "major",
-      "source_quote": "When touched in his heart by the Love of God, this child who tends toward aloofness may learn and experience the deep bonds of love.",
-      "suggested_fix": "Replace «وعندما يمسّ محبة الله قلب هذا الطفل» with «وعندما تمسّ محبةُ الله قلبَ هذا الطفل» so God’s love is the thing touching the child’s heart.",
-      "translation_quote": "وعندما يمسّ محبة الله قلب هذا الطفل الذي يميل إلى الجفاء، فقد يتعلم ويختبر روابط المحبة العميقة."
-    }
-  ],
+  "findings": [],
+  "finished_at": "2027-01-01T17:16:59+00:00",
   "id": "56c6abf188ff8c60667fa72fc78d87e7",
   "issue_id": "e0ce36a8-9040-4c54-94ea-6db6d0dcd0b7",
   "language": "ara",
@@ -128,9 +140,11 @@
     }
   },
   "protected": false,
+  "quality_score": 98,
   "rejection_reason": "Audit the full candidate against the authoritative English and substantiate each finding",
   "review_attempts": 1,
   "review_model": "gpt-6.1-sol",
+  "review_model_actual": "gpt-6.1-sol",
   "source_snapshot": "state/sources/b3667773b599cd305aa3dda9fc6473f86e1e14e58e47ffd7ad83ee1052e95b79.json",
   "stage": "review2",
   "stage_budget": {
@@ -144,7 +158,7 @@
     "total_reserved_usd": 0.600714,
     "version": 1
   },
-  "status": "in_batch",
+  "status": "complete",
   "translation_attempts": 1,
   "translation_key": "05dc265d1e71f29b3b089f643c5ee4e5466aa05c785e5b2fed3eaa2b0d050bc5",
   "translation_model_actual": "gpt-6.1-sol"
