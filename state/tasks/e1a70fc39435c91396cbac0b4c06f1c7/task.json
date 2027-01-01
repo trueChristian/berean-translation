@@ -5,7 +5,6 @@
   "autonomous_recovery": true,
   "base_html_sha256": null,
   "base_metadata_sha256": null,
-  "batch": "118aee072ec34af6b32504f0edb45e6e",
   "campaign": "auto-7ed1f1a8a7c3a80261f96cbad4653711bad7d2a533990c0b4ad700ce3a5c97e5",
   "created_at": "2026-12-10T08:28:40+00:00",
   "events": [
@@ -28,18 +27,31 @@
         },
         "total_tokens": 39732
       }
+    },
+    {
+      "model": "gpt-6.1-sol",
+      "stage": "review2",
+      "usage": {
+        "completion_tokens": 99,
+        "completion_tokens_details": {
+          "accepted_prediction_tokens": 0,
+          "audio_tokens": 0,
+          "reasoning_tokens": 67,
+          "rejected_prediction_tokens": 0
+        },
+        "prompt_tokens": 26100,
+        "prompt_tokens_details": {
+          "audio_tokens": 0,
+          "cache_write_tokens": 24997,
+          "cached_tokens": 1100
+        },
+        "total_tokens": 26199
+      }
     }
   ],
   "failure_kind": "structured_response",
-  "findings": [
-    {
-      "location": "Paragraph beginning “God has repeatedly admonished…”",
-      "severity": "major",
-      "source_quote": "“your indulgence is someone else’s suffering. Indulgence cannot be practiced with impunity.”",
-      "suggested_fix": "Replace “ditt överflöd” with “ditt överdåd” and “överflöd” with “överdåd” in these sentences, so the claim concerns self-indulgence rather than abundance itself.",
-      "translation_quote": "“ditt överflöd innebär någon annans lidande. Man kan inte hänge sig åt överflöd utan konsekvenser.”"
-    }
-  ],
+  "findings": [],
+  "finished_at": "2027-01-01T21:35:12+00:00",
   "id": "e1a70fc39435c91396cbac0b4c06f1c7",
   "issue_id": "e4a7fc78-9aac-5bb1-9566-12c2a6c03eff",
   "language": "swe",
@@ -128,9 +140,11 @@
     }
   },
   "protected": false,
+  "quality_score": 99,
   "rejection_reason": "Audit the full candidate against the authoritative English and substantiate each finding",
   "review_attempts": 1,
   "review_model": "gpt-6.1-sol",
+  "review_model_actual": "gpt-6.1-sol",
   "source_snapshot": "state/sources/16e9ec026a3f8ee93067448d8dae005a3c2da253ca1e93ba1a8e3f97d617f7fc.json",
   "stage": "review2",
   "stage_budget": {
@@ -144,7 +158,7 @@
     "total_reserved_usd": 1.098126,
     "version": 1
   },
-  "status": "in_batch",
+  "status": "complete",
   "translation_attempts": 1,
   "translation_key": "04b8d0bd0c661c7c1e08511390c13857b08a26a0c950e7f8a20a1402f175f118",
   "translation_model_actual": "gpt-6.1-sol"

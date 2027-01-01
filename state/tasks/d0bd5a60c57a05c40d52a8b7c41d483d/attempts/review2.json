@@ -1,0 +1,32 @@
+{
+  "received_at": "2027-01-01T21:35:12+00:00",
+  "response": {
+    "content": "{\"findings\":[{\"location\":\"translation.html, paragraph beginning “Na ilikuwa kweli!”\",\"severity\":\"minor\",\"source_quote\":\"“Don’t read to us from that no-good English Bible!”\",\"suggested_fix\":\"Badilisha “Msitesomee” kuwa “Msitusomee”: “Msitusomee Biblia hiyo ya Kiingereza isiyo na maana!”\",\"translation_quote\":\"“Msitesomee Biblia hiyo ya Kiingereza isiyo na maana!”\"}],\"findings_complete\":true,\"passed\":true,\"score\":98}",
+    "content_bytes": 443,
+    "content_evidence_truncated": false,
+    "content_sha256": "7eee10de2c2fe7c61a0337c479c48e59d853da3aabae0da9e23344823fbae91e",
+    "finish_reason": "stop",
+    "model": "gpt-6.1-sol",
+    "outcome": "structured_response",
+    "provider_failure": null,
+    "usage": {
+      "completion_tokens": 191,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 67,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 7119,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 7116,
+        "cached_tokens": 0
+      },
+      "total_tokens": 7310
+    }
+  },
+  "review_attempts": 1,
+  "stage": "review2",
+  "translation_attempts": 1
+}

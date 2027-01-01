@@ -1,0 +1,38 @@
+{
+  "provenance": {
+    "model": "gpt-6.1-sol",
+    "request_id": "cab0e735-e39e-43fd-b2cb-835a8ac4ff7b",
+    "response_id": "chatcmpl-F1eWRMQC6RiTVax5j61zp1JgPv9vd",
+    "usage": {
+      "completion_tokens": 352,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 175,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 26726,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 25623,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 27078
+    }
+  },
+  "received_at": "2027-01-01T21:35:12+00:00",
+  "result": {
+    "findings": [
+      {
+        "location": "translation.html: maelezo ya picha ya nyumba, /images/articles/21e37c11-b16f-40bd-97a2-097867fa1ab3-7.jpg",
+        "severity": "minor",
+        "source_quote": "A large two-story house with striped awnings",
+        "suggested_fix": "Katika sifa ya alt, badili “vibanda vya kujikinga na jua vya kitambaa chenye milia” kuwa “vifuniko vya kujikinga na jua vya kitambaa chenye milia”.",
+        "translation_quote": "Nyumba kubwa ya ghorofa mbili yenye vibanda vya kujikinga na jua vya kitambaa chenye milia"
+      }
+    ],
+    "findings_complete": true,
+    "passed": true,
+    "score": 98
+  }
+}

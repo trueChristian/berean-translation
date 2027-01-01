@@ -5,7 +5,6 @@
   "autonomous_recovery": true,
   "base_html_sha256": null,
   "base_metadata_sha256": null,
-  "batch": "118aee072ec34af6b32504f0edb45e6e",
   "campaign": "auto-7ed1f1a8a7c3a80261f96cbad4653711bad7d2a533990c0b4ad700ce3a5c97e5",
   "created_at": "2026-12-10T08:28:42+00:00",
   "events": [
@@ -28,18 +27,39 @@
         },
         "total_tokens": 10659
       }
+    },
+    {
+      "model": "gpt-6.1-sol",
+      "stage": "review2",
+      "usage": {
+        "completion_tokens": 191,
+        "completion_tokens_details": {
+          "accepted_prediction_tokens": 0,
+          "audio_tokens": 0,
+          "reasoning_tokens": 67,
+          "rejected_prediction_tokens": 0
+        },
+        "prompt_tokens": 7119,
+        "prompt_tokens_details": {
+          "audio_tokens": 0,
+          "cache_write_tokens": 7116,
+          "cached_tokens": 0
+        },
+        "total_tokens": 7310
+      }
     }
   ],
   "failure_kind": "structured_response",
   "findings": [
     {
-      "location": "Final paragraph, Scripture quotation (John 4:35)",
-      "severity": "major",
-      "source_quote": "“lift up our eyes, and look on the fields; for they are white already to harvest.”",
-      "suggested_fix": "<em>tuinue macho yetu na kuyaangalia mashamba; maana yamekwisha kuwa meupe tayari kwa mavuno.</em>",
-      "translation_quote": "<em>tutainua macho yetu na kuangalia mashamba; maana yamekwisha kuwa meupe tayari kwa mavuno.</em>"
+      "location": "translation.html, paragraph beginning “Na ilikuwa kweli!”",
+      "severity": "minor",
+      "source_quote": "“Don’t read to us from that no-good English Bible!”",
+      "suggested_fix": "Badilisha “Msitesomee” kuwa “Msitusomee”: “Msitusomee Biblia hiyo ya Kiingereza isiyo na maana!”",
+      "translation_quote": "“Msitesomee Biblia hiyo ya Kiingereza isiyo na maana!”"
     }
   ],
+  "finished_at": "2027-01-01T21:35:12+00:00",
   "id": "d0bd5a60c57a05c40d52a8b7c41d483d",
   "issue_id": "e782e138-2ae7-4159-adcb-8df536c52447",
   "language": "swa",
@@ -128,9 +148,11 @@
     }
   },
   "protected": false,
+  "quality_score": 98,
   "rejection_reason": "Audit the full candidate against the authoritative English and substantiate each finding",
   "review_attempts": 1,
   "review_model": "gpt-6.1-sol",
+  "review_model_actual": "gpt-6.1-sol",
   "source_snapshot": "state/sources/b4248981bb2adfb174683f6061f834a696320f637a82fb62482cb7e8cc61cfe2.json",
   "stage": "review2",
   "stage_budget": {
@@ -144,7 +166,7 @@
     "total_reserved_usd": 0.574376,
     "version": 1
   },
-  "status": "in_batch",
+  "status": "complete",
   "translation_attempts": 1,
   "translation_key": "359486b5a8541e018b2b081bfadedf58103f3cb9fdf7d811bce9f234a49a076f",
   "translation_model_actual": "gpt-6.1-sol"

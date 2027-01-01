@@ -1,0 +1,38 @@
+{
+  "provenance": {
+    "model": "gpt-6.1-sol",
+    "request_id": "a51e1eb7-7517-43b7-82e7-23dc67e0d12c",
+    "response_id": "chatcmpl-F1eWR8u5g4QJx3f9jI006gWYZSiyF",
+    "usage": {
+      "completion_tokens": 191,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 67,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 7119,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 7116,
+        "cached_tokens": 0
+      },
+      "total_tokens": 7310
+    }
+  },
+  "received_at": "2027-01-01T21:35:12+00:00",
+  "result": {
+    "findings": [
+      {
+        "location": "translation.html, paragraph beginning “Na ilikuwa kweli!”",
+        "severity": "minor",
+        "source_quote": "“Don’t read to us from that no-good English Bible!”",
+        "suggested_fix": "Badilisha “Msitesomee” kuwa “Msitusomee”: “Msitusomee Biblia hiyo ya Kiingereza isiyo na maana!”",
+        "translation_quote": "“Msitesomee Biblia hiyo ya Kiingereza isiyo na maana!”"
+      }
+    ],
+    "findings_complete": true,
+    "passed": true,
+    "score": 98
+  }
+}
