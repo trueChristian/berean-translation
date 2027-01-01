@@ -7,11 +7,22 @@
   "id": "0bfce21f14294aa28b9fad16988ea000",
   "input_file_id": "file-CKcQ6XHSSSwS7YFQiUK5gM",
   "model": "gpt-6-astra",
+  "monthly_budget_reservations": [
+    {
+      "amount_usd": "1.227532",
+      "payload_sha256": "646c687357eac25e245bf003264b71d549b0cc41262611caf7e0593b83bd113e",
+      "period": "2027-01",
+      "policy": "owner-2026-12-10-monthly-paced-spending",
+      "reserved_at": "2027-01-01T20:26:15+00:00",
+      "version": 1
+    }
+  ],
   "payload_sha256": "646c687357eac25e245bf003264b71d549b0cc41262611caf7e0593b83bd113e",
   "remote_id": null,
   "reserved_usd": 1.227532,
   "stage": "correct",
-  "status": "prepared",
+  "status": "submitting",
+  "submission_started_at": "2027-01-01T20:26:16+00:00",
   "tasks": [
     "4b4c763e6e5b4e7b91bbc551600f86fd"
   ]
