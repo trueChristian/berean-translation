@@ -3,15 +3,15 @@
   "automatic_enabled": true,
   "automatic_policy_version": 3,
   "budget_enforcement": "monthly_calendar_pacing",
-  "committed_usd": 2735.199603,
+  "committed_usd": 2755.205342,
   "counts": {
-    "active": 10622,
+    "active": 10616,
     "already_translated": 106,
     "human_reviewed_or_edited_protected": 2
   },
   "derived": true,
   "format_version": "2",
-  "gross_allocated_usd": 5912.963917,
+  "gross_allocated_usd": 5932.969656,
   "historical_approved_total_usd": 30.0,
   "items": [
     {
@@ -10695,11 +10695,11 @@
       "reason": "active"
     },
     {
-      "accepted_cycles": 1,
+      "accepted_cycles": 2,
       "article_id": "8217b078-a164-411f-bcbd-056253d4bb3e",
       "language": "ben",
-      "latest_task": "2cce302a9c85490c4cb077c48c123882",
-      "processing_status": "in_batch",
+      "latest_task": "d262b97197ddd1686d07c80931c1567b",
+      "processing_status": "queued",
       "reason": "active"
     },
     {
@@ -16287,14 +16287,6 @@
       "reason": "active"
     },
     {
-      "accepted_cycles": 1,
-      "article_id": "c830db53-56e5-4b70-8021-8471740a3aa3",
-      "language": "cmn",
-      "latest_task": "30ef523c11206da5d33db79e87540a3d",
-      "processing_status": "in_batch",
-      "reason": "active"
-    },
-    {
       "accepted_cycles": 0,
       "article_id": "c87011e8-5c7c-4c5d-87b0-0c3c0081a622",
       "language": "cmn",
@@ -19115,14 +19107,6 @@
       "article_id": "6d2d8e07-c253-4ded-80b0-f14a9634e29b",
       "language": "deu",
       "latest_task": "c6d8d29f098408c9f5704312114946ef",
-      "processing_status": "queued",
-      "reason": "active"
-    },
-    {
-      "accepted_cycles": 1,
-      "article_id": "6dc8b6bd-0d37-462e-9c0a-f8f735b56a0b",
-      "language": "deu",
-      "latest_task": "3e2b7a22711c1b0daaf59502b6a8f609",
       "processing_status": "queued",
       "reason": "active"
     },
@@ -22063,11 +22047,11 @@
       "reason": "active"
     },
     {
-      "accepted_cycles": 1,
+      "accepted_cycles": 2,
       "article_id": "216f3f3f-af90-4920-88cb-5e950f320ecc",
       "language": "ell",
-      "latest_task": "31f296675598484d862464e66a39d9ea",
-      "processing_status": "in_batch",
+      "latest_task": "0281afac46fed08b790c2d3f9425f87c",
+      "processing_status": "queued",
       "reason": "active"
     },
     {
@@ -34084,14 +34068,6 @@
       "language": "heb",
       "latest_task": "f2326b92c8e5c48c2bd609fcdd110b67",
       "processing_status": "queued",
-      "reason": "active"
-    },
-    {
-      "accepted_cycles": 1,
-      "article_id": "f362a4bd-2f1c-496a-ac02-aa08c128d834",
-      "language": "heb",
-      "latest_task": "2b8f78249ba88608bc7415aa38cb7284",
-      "processing_status": "in_batch",
       "reason": "active"
     },
     {
@@ -54807,14 +54783,6 @@
       "reason": "active"
     },
     {
-      "accepted_cycles": 1,
-      "article_id": "c830db53-56e5-4b70-8021-8471740a3aa3",
-      "language": "nld",
-      "latest_task": "41d884e5f747b43dc886778e2f5953c6",
-      "processing_status": "queued",
-      "reason": "active"
-    },
-    {
       "accepted_cycles": 0,
       "article_id": "c87011e8-5c7c-4c5d-87b0-0c3c0081a622",
       "language": "nld",
@@ -65627,14 +65595,6 @@
       "article_id": "5aa2e91b-9e23-4ae9-9d6f-c4e6054197f2",
       "language": "rus",
       "latest_task": "821129e12489e5347cbe835c4dc61d32",
-      "processing_status": "queued",
-      "reason": "active"
-    },
-    {
-      "accepted_cycles": 1,
-      "article_id": "5ad40684-ea16-43ba-be8d-a8a1687a446c",
-      "language": "rus",
-      "latest_task": "3de09b737ad81dd89bef2e4c0b3abc8b",
       "processing_status": "queued",
       "reason": "active"
     },
@@ -77115,14 +77075,6 @@
       "article_id": "fd4b0e3a-4e95-4927-ada8-70576e3bf708",
       "language": "swa",
       "latest_task": "e20ee02fd0f4544276f5399278a07086",
-      "processing_status": "queued",
-      "reason": "active"
-    },
-    {
-      "accepted_cycles": 1,
-      "article_id": "fda998bc-fda9-4449-ac28-27e932f956ee",
-      "language": "swa",
-      "latest_task": "36b35fd79edd6381fa0f1bc21764b3a8",
       "processing_status": "queued",
       "reason": "active"
     },
