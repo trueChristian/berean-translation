@@ -1,0 +1,14 @@
+{
+  "findings": [
+    {
+      "location": "translation.html — κατάλογος θεραπειών, τέταρτο στοιχείο",
+      "severity": "major",
+      "source_quote": "Acupressure",
+      "suggested_fix": "Αντικαταστήστε το «Πιεσοθεραπεία» με «Δακτυλοπίεση», διατηρώντας τα υπάρχοντα στοιχεία <br> και <strong>.",
+      "translation_quote": "Πιεσοθεραπεία"
+    }
+  ],
+  "outcome": "not_ready",
+  "reason": "Final review failed; a recovery continuation must pass admission",
+  "stage": "terminal"
+}

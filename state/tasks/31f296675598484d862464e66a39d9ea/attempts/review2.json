@@ -1,0 +1,32 @@
+{
+  "received_at": "2027-01-01T09:27:24+00:00",
+  "response": {
+    "content": "{\"findings\":[{\"location\":\"translation.html — κατάλογος θεραπειών, τέταρτο στοιχείο\",\"severity\":\"major\",\"source_quote\":\"Acupressure\",\"suggested_fix\":\"Αντικαταστήστε το «Πιεσοθεραπεία» με «Δακτυλοπίεση», διατηρώντας τα υπάρχοντα στοιχεία <br> και <strong>.\",\"translation_quote\":\"Πιεσοθεραπεία\"}],\"findings_complete\":true,\"passed\":false,\"score\":96}",
+    "content_bytes": 473,
+    "content_evidence_truncated": false,
+    "content_sha256": "e9910861fce557bdb4de9e0b25f6ecd0604ff5446e372c718b54a66d54b8aa32",
+    "finish_reason": "stop",
+    "model": "gpt-6.1-sol",
+    "outcome": "structured_response",
+    "provider_failure": null,
+    "usage": {
+      "completion_tokens": 204,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 79,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 10107,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 9004,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 10311
+    }
+  },
+  "review_attempts": 1,
+  "stage": "review2",
+  "translation_attempts": 1
+}

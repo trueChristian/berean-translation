@@ -1,0 +1,38 @@
+{
+  "provenance": {
+    "model": "gpt-6.1-sol",
+    "request_id": "5784eb6d-2f08-4dff-95fe-baa59161f583",
+    "response_id": "chatcmpl-F1T2b6KzBDuiteQAMpBfYwIRaBwPB",
+    "usage": {
+      "completion_tokens": 204,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 79,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 10107,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 9004,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 10311
+    }
+  },
+  "received_at": "2027-01-01T09:27:24+00:00",
+  "result": {
+    "findings": [
+      {
+        "location": "translation.html — κατάλογος θεραπειών, τέταρτο στοιχείο",
+        "severity": "major",
+        "source_quote": "Acupressure",
+        "suggested_fix": "Αντικαταστήστε το «Πιεσοθεραπεία» με «Δακτυλοπίεση», διατηρώντας τα υπάρχοντα στοιχεία <br> και <strong>.",
+        "translation_quote": "Πιεσοθεραπεία"
+      }
+    ],
+    "findings_complete": true,
+    "passed": false,
+    "score": 96
+  }
+}

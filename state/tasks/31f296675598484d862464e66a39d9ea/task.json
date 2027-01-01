@@ -5,7 +5,6 @@
   "autonomous_recovery": true,
   "base_html_sha256": null,
   "base_metadata_sha256": null,
-  "batch": "3de4ae507a5842a38a6b580521cc5eab",
   "campaign": "auto-7ed1f1a8a7c3a80261f96cbad4653711bad7d2a533990c0b4ad700ce3a5c97e5",
   "created_at": "2026-12-10T08:28:42+00:00",
   "events": [
@@ -28,18 +27,40 @@
         },
         "total_tokens": 15706
       }
+    },
+    {
+      "model": "gpt-6.1-sol",
+      "stage": "review2",
+      "usage": {
+        "completion_tokens": 204,
+        "completion_tokens_details": {
+          "accepted_prediction_tokens": 0,
+          "audio_tokens": 0,
+          "reasoning_tokens": 79,
+          "rejected_prediction_tokens": 0
+        },
+        "prompt_tokens": 10107,
+        "prompt_tokens_details": {
+          "audio_tokens": 0,
+          "cache_write_tokens": 9004,
+          "cached_tokens": 1100
+        },
+        "total_tokens": 10311
+      }
     }
   ],
-  "failure_kind": "structured_response",
+  "failure": "Final review failed; a recovery continuation must pass admission",
+  "failure_kind": "quality_rejection",
   "findings": [
     {
-      "location": "Article therapy list, item following «Βελονισμός»",
+      "location": "translation.html — κατάλογος θεραπειών, τέταρτο στοιχείο",
       "severity": "major",
       "source_quote": "Acupressure",
-      "suggested_fix": "Πιεσοθεραπεία",
-      "translation_quote": "Βελονισμός με πίεση"
+      "suggested_fix": "Αντικαταστήστε το «Πιεσοθεραπεία» με «Δακτυλοπίεση», διατηρώντας τα υπάρχοντα στοιχεία <br> και <strong>.",
+      "translation_quote": "Πιεσοθεραπεία"
     }
   ],
+  "finished_at": "2027-01-01T09:27:24+00:00",
   "id": "31f296675598484d862464e66a39d9ea",
   "issue_id": "e782e138-2ae7-4159-adcb-8df536c52447",
   "language": "ell",
@@ -128,9 +149,11 @@
     }
   },
   "protected": false,
+  "quality_score": 96,
   "rejection_reason": "Audit the full candidate against the authoritative English and substantiate each finding",
   "review_attempts": 1,
   "review_model": "gpt-6.1-sol",
+  "review_model_actual": "gpt-6.1-sol",
   "source_snapshot": "state/sources/d48d0e077e6b9679ff93998b696cce257906d237e18fc9e1ddbe709bdd94f8da.json",
   "stage": "review2",
   "stage_budget": {
@@ -144,7 +167,7 @@
     "total_reserved_usd": 0.60143,
     "version": 1
   },
-  "status": "in_batch",
+  "status": "not_ready",
   "translation_attempts": 1,
   "translation_key": "93d6ea2c05e1da040bc485d2ac0d60daac65e6796e5894ef04431754dbab7d52",
   "translation_model_actual": "gpt-6.1-sol"
