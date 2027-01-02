@@ -2,7 +2,7 @@
 
 Generated from the pinned source catalogue and durable work records. No API call is made by this report.
 
-Generated: 2027-01-01T22:09:46+00:00.
+Generated: 2027-01-02T01:24:33+00:00.
 Published means an accepted translation is exportable here; live deployment is verified separately.
 Target categories are disjoint. Accepted publications remain published during replacement work. Source-stale versions and replacement outcomes are reported separately.
 Ready means source-compatible and exportable here; live deployment is verified separately.
@@ -12,17 +12,17 @@ Observed English revision: `d9c815975966c7850cf4b10ad7245f8526f2a5a1`
 
 Total target: 23560 article/language pairs. published: 13163 | unstarted: 0 | queued: 10395 | active: 2 | held without publication: 0.
 
-Last collection: 2027-01-01T21:38:02+00:00; newly published: 7; stop reason: no_submitted_batches; submitted batches remaining: 0.
+Last collection: 2027-01-02T01:24:12+00:00; newly published: 0; stop reason: no_submitted_batches; submitted batches remaining: 0.
 
 New API batch submissions are spaced by 180 seconds. The next interval opens at 2027-01-01T21:35:13+00:00. Collection, reconciliation and publication continue during this interval.
 
 ## Monthly spending pace
 
 UTC month: 2027-01. Monthly limit: $120.000000. Allowance is released continuously across the actual calendar month.
-Released so far: $3.576619. Recorded usage at frozen prices: $2.518508. Unresolved request reservations: $0.220755.
-Available for a new request: $0.837356. Remaining monthly headroom: $117.260737.
+Released so far: $4.099879. Recorded usage at frozen prices: $2.518508. Unresolved request reservations: $0.220755.
+Available for a new request: $1.360616. Remaining monthly headroom: $117.260737.
 Reservations are conservative potential charges, not a provider invoice. Collection, reconciliation and publication continue while new purchases wait.
-Calculated at 2027-01-01T22:10:30.141271+00:00. [Detailed allowance and accounting diagnostics](state/monthly-budget-status.json).
+Calculated at 2027-01-02T01:25:09.314496+00:00. [Detailed allowance and accounting diagnostics](state/monthly-budget-status.json).
 
 | Issue selector | Articles | Published / target | Unstarted | Queued / admission | Active | Held without publication | Source stale | Failed replacements |
 | --- | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: |
