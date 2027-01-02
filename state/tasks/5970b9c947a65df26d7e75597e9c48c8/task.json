@@ -5,10 +5,31 @@
   "autonomous_recovery": true,
   "base_html_sha256": null,
   "base_metadata_sha256": null,
-  "batch": "573b30ff4c3c4ece9f45fad540820753",
   "campaign": "auto-1ea51c451c958f402979a9e8f550564ce4f28cbea4b2b059c15fc93e2848849c",
   "created_at": "2027-01-02T14:58:16+00:00",
-  "events": [],
+  "events": [
+    {
+      "model": "gpt-6-astra",
+      "stage": "correct",
+      "usage": {
+        "completion_tokens": 1078,
+        "completion_tokens_details": {
+          "accepted_prediction_tokens": 0,
+          "audio_tokens": 0,
+          "reasoning_tokens": 27,
+          "rejected_prediction_tokens": 0
+        },
+        "prompt_tokens": 3465,
+        "prompt_tokens_details": {
+          "audio_tokens": 0,
+          "cache_write_tokens": 3462,
+          "cached_tokens": 0
+        },
+        "total_tokens": 4543
+      }
+    }
+  ],
+  "failure_kind": "structured_response",
   "findings": [
     {
       "location": "translation.html — passage de « je devais accepter de renoncer » à « en Son nom »",
@@ -110,7 +131,7 @@
   "review_attempts": 0,
   "review_model": "gpt-6-astra",
   "source_snapshot": "state/sources/d1c69b8b64fbb6bd3d477e086e88633ba79ca336e98de3ebc4b4e70183142779.json",
-  "stage": "correct",
+  "stage": "review2",
   "stage_budget": {
     "initial_stage": "correct",
     "max_candidate_bytes": 120000,
@@ -122,8 +143,8 @@
     "total_reserved_usd": 2.726576,
     "version": 1
   },
-  "status": "in_batch",
+  "status": "queued",
   "translation_attempts": 1,
   "translation_key": "aad921ec68edfd469d75ca4d175beab0aade592bea3897f2be6f02b4ace663fd",
-  "translation_model_actual": "gpt-6.1-sol"
+  "translation_model_actual": "gpt-6-astra"
 }
