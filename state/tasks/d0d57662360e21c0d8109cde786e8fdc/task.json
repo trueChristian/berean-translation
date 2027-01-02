@@ -5,6 +5,7 @@
   "autonomous_recovery": true,
   "base_html_sha256": null,
   "base_metadata_sha256": null,
+  "batch": "0e7e9f014f184bcd9e6f60e54aa4965c",
   "campaign": "auto-3e57bb7e515e1e434688ecfcf6104e081821e627aa792b13d2ec3864df442c33",
   "created_at": "2027-01-02T05:21:19+00:00",
   "events": [
@@ -128,7 +129,7 @@
   },
   "protected": false,
   "rejection_reason": "Audit the full candidate against the authoritative English and substantiate each finding",
-  "review_attempts": 0,
+  "review_attempts": 1,
   "review_model": "gpt-6.1-sol",
   "source_snapshot": "state/sources/a9880a8bafc18b30ff1abb5187e5a2d0a4d03162871a76ff837cdf152490bf2f.json",
   "stage": "review2",
@@ -143,7 +144,7 @@
     "total_reserved_usd": 0.562067,
     "version": 1
   },
-  "status": "queued",
+  "status": "in_batch",
   "translation_attempts": 1,
   "translation_key": "526def7bdec650716d3cc4a20c700bb64c826ed5957924c07e61f9e69dbe9c99",
   "translation_model_actual": "gpt-6.1-sol"
