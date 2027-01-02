@@ -3166,8 +3166,9 @@
   },
   "status": "active",
   "task_counts": {
-    "in_batch": 3,
-    "queued": 3
+    "complete": 3,
+    "in_batch": 1,
+    "not_ready": 2
   },
   "tasks": [
     "a83e796de24e11136cd1cada175b9965",
