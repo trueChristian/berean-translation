@@ -75538,6 +75538,50 @@
     {
       "ai_notice_required": true,
       "direction": "ltr",
+      "html": "content/cmn/articles/c0b4ca5f-79e2-4dd2-9528-437467095383.html",
+      "html_sha256": "42b4c0fc60d193ed4277a1d9c87146567dec6e50088bec7c44c3922c5a699f4f",
+      "human_reviewed": false,
+      "id": "c0b4ca5f-79e2-4dd2-9528-437467095383",
+      "images": [
+        {
+          "alt": "一张网的插图",
+          "public_path": "/images/articles/c0b4ca5f-79e2-4dd2-9528-437467095383-1.jpg"
+        },
+        {
+          "alt": "一只野猫蹲伏在树上的图画",
+          "public_path": "/images/articles/c0b4ca5f-79e2-4dd2-9528-437467095383-2.jpg"
+        },
+        {
+          "alt": "灰色蜘蛛网上方的 WWW 字母",
+          "public_path": "/images/articles/c0b4ca5f-79e2-4dd2-9528-437467095383-3.png"
+        },
+        {
+          "alt": "一幅古老版画：花园里有条蛇，旁边站着两个人",
+          "public_path": "/images/articles/c0b4ca5f-79e2-4dd2-9528-437467095383-4.jpg"
+        },
+        {
+          "alt": "一把左轮手枪的剪影",
+          "public_path": "/images/articles/c0b4ca5f-79e2-4dd2-9528-437467095383-5.jpg"
+        }
+      ],
+      "issue_id": "445343a4-be17-4610-a1af-e3e197cb048d",
+      "language": "cmn",
+      "language_tag": "zh-Hans",
+      "metadata": "content/cmn/articles/c0b4ca5f-79e2-4dd2-9528-437467095383.json",
+      "metadata_sha256": "48726e7aaa6b413a57726660c7063b3e07f8e647e29ff009f9b4a3568559df93",
+      "provider": "OpenAI",
+      "review_model": "gpt-6-astra",
+      "section": "社交网络：",
+      "source_revision": "ccefc5a5c3d79409cc78319f94b5490718d30670",
+      "source_translation_key": "d934f7a8e553b330a7f371ac9055f87f588195effe38be42210e1e00f945bc91",
+      "status": "ready",
+      "subtitle": null,
+      "title": "祝福还是咒诅？",
+      "translation_model": "gpt-6-astra"
+    },
+    {
+      "ai_notice_required": true,
+      "direction": "ltr",
       "html": "content/cmn/articles/c16663c4-9436-466b-bffd-dd954a5f3442.html",
       "html_sha256": "4eb6f710e344791dc339e2ddace5c449795785d82b9c3979eb60f18e7993d114",
       "human_reviewed": false,
@@ -127768,6 +127812,34 @@
       "subtitle": null,
       "title": "Une influence qui change la vie",
       "translation_model": "gpt-5-mini-2025-08-07"
+    },
+    {
+      "ai_notice_required": true,
+      "direction": "ltr",
+      "html": "content/fra/articles/594e6de0-71ae-4367-8d81-2ae37c93b98b.html",
+      "html_sha256": "392ce5717813b4d1582110a7c89ca65f4d644a5e0a60035a9e0b769089ca9935",
+      "human_reviewed": false,
+      "id": "594e6de0-71ae-4367-8d81-2ae37c93b98b",
+      "images": [
+        {
+          "alt": "illustration au trait d’un adulte et d’un enfant",
+          "public_path": "/images/articles/594e6de0-71ae-4367-8d81-2ae37c93b98b-1.jpg"
+        }
+      ],
+      "issue_id": "445343a4-be17-4610-a1af-e3e197cb048d",
+      "language": "fra",
+      "language_tag": "fr",
+      "metadata": "content/fra/articles/594e6de0-71ae-4367-8d81-2ae37c93b98b.json",
+      "metadata_sha256": "e8466a0e19bf9e465bd92c958cb35fe0f4806f3f5abae69086edb33ba1748e1f",
+      "provider": "OpenAI",
+      "review_model": "gpt-6-astra",
+      "section": null,
+      "source_revision": "ccefc5a5c3d79409cc78319f94b5490718d30670",
+      "source_translation_key": "aad921ec68edfd469d75ca4d175beab0aade592bea3897f2be6f02b4ace663fd",
+      "status": "ready",
+      "subtitle": null,
+      "title": "Comme Jésus a aimé",
+      "translation_model": "gpt-6-astra"
     },
     {
       "ai_notice_required": true,

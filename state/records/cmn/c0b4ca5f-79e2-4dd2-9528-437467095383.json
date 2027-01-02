@@ -33,9 +33,32 @@
       "event": "automatic_requested",
       "previous_task": "084232a882cfa4896911941e6481cf6d",
       "task": "ddd787f12c31184e10806cc5a90cdc8e"
+    },
+    {
+      "at": "2027-01-02T18:53:59+00:00",
+      "event": "complete",
+      "reason": null,
+      "task": "ddd787f12c31184e10806cc5a90cdc8e"
     }
   ],
   "language": "cmn",
   "latest_task": "ddd787f12c31184e10806cc5a90cdc8e",
-  "published": null
+  "published": {
+    "html_path": "content/cmn/articles/c0b4ca5f-79e2-4dd2-9528-437467095383.html",
+    "html_sha256": "42b4c0fc60d193ed4277a1d9c87146567dec6e50088bec7c44c3922c5a699f4f",
+    "human_review": null,
+    "human_reviewed": false,
+    "issue_id": "445343a4-be17-4610-a1af-e3e197cb048d",
+    "metadata_path": "content/cmn/articles/c0b4ca5f-79e2-4dd2-9528-437467095383.json",
+    "metadata_sha256": "48726e7aaa6b413a57726660c7063b3e07f8e647e29ff009f9b4a3568559df93",
+    "model": "gpt-6-astra",
+    "notice_html": "<aside class=\"translation-notice\" data-translation-notice=\"ai\" lang=\"zh-Hans\" dir=\"ltr\" role=\"note\">\n  <p>本文由 OpenAI（模型：gpt-6-astra）通过人工智能翻译，尚未经人工审核。英文原文为权威版本。如对含义有疑问，请参阅英文原文。 <a href=\"/en/articles/c0b4ca5f-79e2-4dd2-9528-437467095383/\" data-source-article-id=\"c0b4ca5f-79e2-4dd2-9528-437467095383\" hreflang=\"en\">英文原文</a></p>\n</aside>",
+    "published_at": "2027-01-02T18:53:59+00:00",
+    "quality_score": 98,
+    "review_model": "gpt-6-astra",
+    "source_revision": "ccefc5a5c3d79409cc78319f94b5490718d30670",
+    "source_snapshot": "state/sources/99e31a717176e0fa16c545730ab9930df0c51cd9469fc0ddcfc7170a719b9c9b.json",
+    "task": "ddd787f12c31184e10806cc5a90cdc8e",
+    "translation_key": "d934f7a8e553b330a7f371ac9055f87f588195effe38be42210e1e00f945bc91"
+  }
 }

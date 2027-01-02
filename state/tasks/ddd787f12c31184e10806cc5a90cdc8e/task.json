@@ -5,7 +5,6 @@
   "autonomous_recovery": true,
   "base_html_sha256": null,
   "base_metadata_sha256": null,
-  "batch": "49933dc6ab1543a19ea7f9c2bd90c082",
   "campaign": "auto-1ea51c451c958f402979a9e8f550564ce4f28cbea4b2b059c15fc93e2848849c",
   "created_at": "2027-01-02T14:58:16+00:00",
   "events": [
@@ -28,18 +27,31 @@
         },
         "total_tokens": 19632
       }
+    },
+    {
+      "model": "gpt-6-astra",
+      "stage": "review2",
+      "usage": {
+        "completion_tokens": 71,
+        "completion_tokens_details": {
+          "accepted_prediction_tokens": 0,
+          "audio_tokens": 0,
+          "reasoning_tokens": 39,
+          "rejected_prediction_tokens": 0
+        },
+        "prompt_tokens": 13213,
+        "prompt_tokens_details": {
+          "audio_tokens": 0,
+          "cache_write_tokens": 12110,
+          "cached_tokens": 1100
+        },
+        "total_tokens": 13284
+      }
     }
   ],
   "failure_kind": "structured_response",
-  "findings": [
-    {
-      "location": "正文中以“但请想想一位作者所说的话”及“这个人家里大概也有电视”开头的两段",
-      "severity": "major",
-      "source_quote": "“Flirting, sensual photos …”; “sensual, wicked, and defiling commercials”",
-      "suggested_fix": "将“调情、煽情的照片……”改为“调情、带有色情意味的照片……”；将“煽情、邪恶、污秽的广告”改为“带有色情意味、邪恶、污秽的广告”。保留原有 HTML 结构。",
-      "translation_quote": "“调情、煽情的照片……”；“煽情、邪恶、污秽的广告”"
-    }
-  ],
+  "findings": [],
+  "finished_at": "2027-01-02T18:53:59+00:00",
   "id": "ddd787f12c31184e10806cc5a90cdc8e",
   "issue_id": "445343a4-be17-4610-a1af-e3e197cb048d",
   "language": "cmn",
@@ -128,9 +140,11 @@
     }
   },
   "protected": false,
+  "quality_score": 98,
   "rejection_reason": "Audit the full candidate against the authoritative English and substantiate each finding",
   "review_attempts": 1,
   "review_model": "gpt-6-astra",
+  "review_model_actual": "gpt-6-astra",
   "source_snapshot": "state/sources/99e31a717176e0fa16c545730ab9930df0c51cd9469fc0ddcfc7170a719b9c9b.json",
   "stage": "review2",
   "stage_budget": {
@@ -144,7 +158,7 @@
     "total_reserved_usd": 4.898557,
     "version": 1
   },
-  "status": "in_batch",
+  "status": "complete",
   "translation_attempts": 1,
   "translation_key": "d934f7a8e553b330a7f371ac9055f87f588195effe38be42210e1e00f945bc91",
   "translation_model_actual": "gpt-6-astra"
