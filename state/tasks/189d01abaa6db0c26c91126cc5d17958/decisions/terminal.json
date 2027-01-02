@@ -1,0 +1,14 @@
+{
+  "findings": [
+    {
+      "location": "诗歌中“我竟从另一边走了过去”处",
+      "severity": "major",
+      "source_quote": "that I was passing by / on the other side",
+      "suggested_fix": "将“我竟从另一边走了过去”改为“我竟从另一边绕道而行”，以表达像故事中路人那样避开需要帮助的人。",
+      "translation_quote": "我竟从另一边 / 走了过去，"
+    }
+  ],
+  "outcome": "not_ready",
+  "reason": "HTML structure, IDs, links, or immutable attributes changed; first difference at signature[65]: source /article[1]/p[1]/br[61] ('start', 'br', ()); translation /article[1]/p[1] ('end', 'p')",
+  "stage": "terminal"
+}
