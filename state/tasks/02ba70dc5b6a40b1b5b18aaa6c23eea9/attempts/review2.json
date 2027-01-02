@@ -1,0 +1,32 @@
+{
+  "received_at": "2027-01-02T06:25:53+00:00",
+  "response": {
+    "content": "{\"findings\":[{\"location\":\"HTML paragraph beginning “Pada 29”; date and superscript ordinal\",\"severity\":\"minor\",\"source_quote\":\"On September 29<sup>th</sup>, 2004\",\"suggested_fix\":\"Use the standard Indonesian date form and remove the ordinal suffix: “Pada 29 September 2004”.\",\"translation_quote\":\"Pada 29<sup>ke</sup> September, 2004\"}],\"findings_complete\":true,\"passed\":true,\"score\":99}",
+    "content_bytes": 395,
+    "content_evidence_truncated": false,
+    "content_sha256": "765341c3b21b2efe15800d97418476451b9028e0a1a5a385d2f2fa217288ea61",
+    "finish_reason": "stop",
+    "model": "gpt-6-luna",
+    "outcome": "structured_response",
+    "provider_failure": null,
+    "usage": {
+      "completion_tokens": 731,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 609,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 10597,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 9494,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 11328
+    }
+  },
+  "review_attempts": 2,
+  "stage": "review2",
+  "translation_attempts": 2
+}

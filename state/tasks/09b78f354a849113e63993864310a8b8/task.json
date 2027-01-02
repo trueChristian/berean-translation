@@ -5,7 +5,6 @@
   "autonomous_recovery": false,
   "base_html_sha256": null,
   "base_metadata_sha256": null,
-  "batch": "0f57e3d9d4744b8c8647e42b9287541b",
   "campaign": "auto-7f0add8bfa4ecf4ec6308491de7831ded60fcebf1cb236c30e037d82d1553f61",
   "created_at": "2026-12-04T12:38:23+00:00",
   "events": [
@@ -68,18 +67,39 @@
         },
         "total_tokens": 3698
       }
+    },
+    {
+      "model": "gpt-6-luna",
+      "stage": "review2",
+      "usage": {
+        "completion_tokens": 866,
+        "completion_tokens_details": {
+          "accepted_prediction_tokens": 0,
+          "audio_tokens": 0,
+          "reasoning_tokens": 732,
+          "rejected_prediction_tokens": 0
+        },
+        "prompt_tokens": 2834,
+        "prompt_tokens_details": {
+          "audio_tokens": 0,
+          "cache_write_tokens": 1731,
+          "cached_tokens": 1100
+        },
+        "total_tokens": 3700
+      }
     }
   ],
   "failure_kind": "structured_response",
   "findings": [
     {
-      "location": "Siste setning i biografien",
-      "severity": "major",
-      "source_quote": "Leonard’s career as a rebaptized disciple of Jesus lasted a total of about nine months.",
-      "suggested_fix": "Leonards virke som gjendøpt disippel av Jesus varte i alt omtrent ni måneder.",
-      "translation_quote": "Leonards virke som gjenfødt disippel av Jesus varte i alt omtrent ni måneder."
+      "location": "HTML, paragraph 6",
+      "severity": "minor",
+      "source_quote": "afterwards it brings peaceful fruit of righteousness to those who have waited patiently",
+      "suggested_fix": "«men etterpå bærer det fram fredens frukt, rettferdighet, hos dem som har ventet tålmodig»",
+      "translation_quote": "«men etterpå bærer det fredelig rettferdighets frukt hos dem som har ventet tålmodig»"
     }
   ],
+  "finished_at": "2027-01-02T06:25:55+00:00",
   "id": "09b78f354a849113e63993864310a8b8",
   "issue_id": "366e9292-c1d1-4599-a047-8f440f0b65c0",
   "language": "nob",
@@ -168,7 +188,7 @@
     }
   },
   "protected": false,
-  "quality_score": 94,
+  "quality_score": 98,
   "rejection_reason": "Audit the full candidate against the authoritative English and substantiate each finding",
   "review_attempts": 2,
   "review_model": "gpt-6-luna",
@@ -188,7 +208,7 @@
     "total_reserved_usd": 0.086554,
     "version": 1
   },
-  "status": "in_batch",
+  "status": "complete",
   "translation_attempts": 2,
   "translation_key": "4d2a7bf97b6d9911eb5b2eb04b1551164053123478fe08a657a2133e4079f6e6",
   "translation_model_actual": "gpt-6-luna"

@@ -1,0 +1,14 @@
+{
+  "findings": [
+    {
+      "location": "HTML paragraph beginning “Pada 29”; date and superscript ordinal",
+      "severity": "minor",
+      "source_quote": "On September 29<sup>th</sup>, 2004",
+      "suggested_fix": "Use the standard Indonesian date form and remove the ordinal suffix: “Pada 29 September 2004”.",
+      "translation_quote": "Pada 29<sup>ke</sup> September, 2004"
+    }
+  ],
+  "outcome": "complete",
+  "reason": null,
+  "stage": "terminal"
+}

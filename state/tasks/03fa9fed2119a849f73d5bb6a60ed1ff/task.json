@@ -5,7 +5,6 @@
   "autonomous_recovery": false,
   "base_html_sha256": null,
   "base_metadata_sha256": null,
-  "batch": "0f57e3d9d4744b8c8647e42b9287541b",
   "campaign": "auto-7f0add8bfa4ecf4ec6308491de7831ded60fcebf1cb236c30e037d82d1553f61",
   "created_at": "2026-12-04T12:38:25+00:00",
   "events": [
@@ -68,18 +67,39 @@
         },
         "total_tokens": 3950
       }
+    },
+    {
+      "model": "gpt-6-luna",
+      "stage": "review2",
+      "usage": {
+        "completion_tokens": 606,
+        "completion_tokens_details": {
+          "accepted_prediction_tokens": 0,
+          "audio_tokens": 0,
+          "reasoning_tokens": 512,
+          "rejected_prediction_tokens": 0
+        },
+        "prompt_tokens": 2905,
+        "prompt_tokens_details": {
+          "audio_tokens": 0,
+          "cache_write_tokens": 1802,
+          "cached_tokens": 1100
+        },
+        "total_tokens": 3511
+      }
     }
   ],
   "failure_kind": "structured_response",
   "findings": [
     {
-      "location": "دوسرا پیراگراف، اقتباس (۲ تیمتھیس ۲:۲)",
-      "severity": "major",
-      "source_quote": "“that we may lead a quiet and peaceable life in all godliness and honesty.”",
-      "suggested_fix": "اقتباس کے آخری حصے کو یوں کریں: ”تاکہ ہم پوری دینداری اور ایمانداری کے ساتھ امن اور سکون کی زندگی گزاریں۔“",
-      "translation_quote": "”تاکہ ہم پوری دینداری اور سنجیدگی کے ساتھ امن اور سکون کی زندگی گزاریں۔“"
+      "location": "دوسری تصویر کا alt متن",
+      "severity": "minor",
+      "source_quote": "portrait of a bearded man seated at a desk",
+      "suggested_fix": "میز پر بیٹھے داڑھی والے شخص کی تصویر",
+      "translation_quote": "میز پر بیٹھے داڑھی والے شخص کی تصویر"
     }
   ],
+  "finished_at": "2027-01-02T06:25:54+00:00",
   "id": "03fa9fed2119a849f73d5bb6a60ed1ff",
   "issue_id": "445343a4-be17-4610-a1af-e3e197cb048d",
   "language": "urd",
@@ -168,7 +188,7 @@
     }
   },
   "protected": false,
-  "quality_score": 94,
+  "quality_score": 99,
   "rejection_reason": "Audit the full candidate against the authoritative English and substantiate each finding",
   "review_attempts": 2,
   "review_model": "gpt-6-luna",
@@ -188,7 +208,7 @@
     "total_reserved_usd": 0.086515,
     "version": 1
   },
-  "status": "in_batch",
+  "status": "complete",
   "translation_attempts": 2,
   "translation_key": "202e0cf939087d12135e6042583a801b50d0cf375fd12769568dccb7fe9b2e46",
   "translation_model_actual": "gpt-6-luna"

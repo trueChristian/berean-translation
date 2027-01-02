@@ -1,0 +1,38 @@
+{
+  "provenance": {
+    "model": "gpt-6-luna",
+    "request_id": "685f0daf-1224-438c-bd68-dd263863eec1",
+    "response_id": "chatcmpl-F1maoP1RTDNcn31deAuAQ4FjkOP0i",
+    "usage": {
+      "completion_tokens": 1042,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 915,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 21798,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 20695,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 22840
+    }
+  },
+  "received_at": "2027-01-02T06:25:56+00:00",
+  "result": {
+    "findings": [
+      {
+        "location": "Paragraph beginning «إن الذي عيّن الأوقات المحددة سلفاً»",
+        "severity": "minor",
+        "source_quote": "Some are born to wealth and honor, others to poverty and obscurity.",
+        "suggested_fix": "يولد بعضهم في الغنى والكرامة، وبعضهم في الفقر والخمول.",
+        "translation_quote": "يولد بعضهم في الغنى والكرامة، وبعضهم في الفقر والخمول."
+      }
+    ],
+    "findings_complete": true,
+    "passed": true,
+    "score": 98
+  }
+}

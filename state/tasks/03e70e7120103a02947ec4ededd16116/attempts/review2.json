@@ -1,0 +1,32 @@
+{
+  "received_at": "2027-01-02T06:25:54+00:00",
+  "response": {
+    "content": "{\"findings\":[{\"location\":\"title\",\"severity\":\"minor\",\"source_quote\":\"The Matthew Road to the Kingdom of Heaven\",\"suggested_fix\":\"הדרך אל מלכות השמים על פי מתי\",\"translation_quote\":\"דרך מתי אל מלכות השמים\"}],\"findings_complete\":true,\"passed\":true,\"score\":98}",
+    "content_bytes": 297,
+    "content_evidence_truncated": false,
+    "content_sha256": "73556aacf5b6e8f0f387c9f84ad377db9d3946c245228a7ee9d545122e2d983d",
+    "finish_reason": "stop",
+    "model": "gpt-6-luna",
+    "outcome": "structured_response",
+    "provider_failure": null,
+    "usage": {
+      "completion_tokens": 806,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 719,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 8116,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 7013,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 8922
+    }
+  },
+  "review_attempts": 2,
+  "stage": "review2",
+  "translation_attempts": 2
+}

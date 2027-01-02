@@ -5,7 +5,6 @@
   "autonomous_recovery": false,
   "base_html_sha256": null,
   "base_metadata_sha256": null,
-  "batch": "0f57e3d9d4744b8c8647e42b9287541b",
   "campaign": "auto-7f0add8bfa4ecf4ec6308491de7831ded60fcebf1cb236c30e037d82d1553f61",
   "created_at": "2026-12-04T12:38:25+00:00",
   "events": [
@@ -68,25 +67,39 @@
         },
         "total_tokens": 11987
       }
+    },
+    {
+      "model": "gpt-6-luna",
+      "stage": "review2",
+      "usage": {
+        "completion_tokens": 806,
+        "completion_tokens_details": {
+          "accepted_prediction_tokens": 0,
+          "audio_tokens": 0,
+          "reasoning_tokens": 719,
+          "rejected_prediction_tokens": 0
+        },
+        "prompt_tokens": 8116,
+        "prompt_tokens_details": {
+          "audio_tokens": 0,
+          "cache_write_tokens": 7013,
+          "cached_tokens": 1100
+        },
+        "total_tokens": 8922
+      }
     }
   ],
   "failure_kind": "structured_response",
   "findings": [
     {
-      "location": "רשימת הפסוקים, הציטוט ממתי 19:16–21",
-      "severity": "major",
-      "source_quote": "“Why callest thou me good? there is none good but one, that is, God”",
-      "suggested_fix": "„למה אתה קורא לי טוב? אין טוב כי אם אחד, והוא אלוהים.“",
-      "translation_quote": "„למה אתה שואל אותי על הטוב? אחד הוא הטוב.“"
-    },
-    {
-      "location": "רשימת הפסוקים, ההסבר אחרי מתי 4:17",
-      "severity": "major",
-      "source_quote": "“Now the kingdom of heaven was about to be established on earth.”",
-      "suggested_fix": "כעת עמדה מלכות השמים להתכונן לכונן את שלטונה על פני הארץ.",
-      "translation_quote": "כעת עמדה מלכות השמים להתכונן לכונן את שלטונה על פני הארץ."
+      "location": "title",
+      "severity": "minor",
+      "source_quote": "The Matthew Road to the Kingdom of Heaven",
+      "suggested_fix": "הדרך אל מלכות השמים על פי מתי",
+      "translation_quote": "דרך מתי אל מלכות השמים"
     }
   ],
+  "finished_at": "2027-01-02T06:25:54+00:00",
   "id": "03e70e7120103a02947ec4ededd16116",
   "issue_id": "41c5b6cc-f63c-5044-a15f-dd5847aa3f25",
   "language": "heb",
@@ -175,7 +188,7 @@
     }
   },
   "protected": false,
-  "quality_score": 91,
+  "quality_score": 98,
   "rejection_reason": "Audit the full candidate against the authoritative English and substantiate each finding",
   "review_attempts": 2,
   "review_model": "gpt-6-luna",
@@ -195,7 +208,7 @@
     "total_reserved_usd": 0.089835,
     "version": 1
   },
-  "status": "in_batch",
+  "status": "complete",
   "translation_attempts": 2,
   "translation_key": "57b6cda64b7ba82b2f5d9d4d1974d601f337c070f12758de99432c7748786211",
   "translation_model_actual": "gpt-6-luna"

@@ -1,0 +1,38 @@
+{
+  "provenance": {
+    "model": "gpt-6-luna",
+    "request_id": "176c1f1e-dc8e-4c85-820a-9b46d1d5a2b3",
+    "response_id": "chatcmpl-F1manwNbsCwebeCgtuF0Yv437R8IT",
+    "usage": {
+      "completion_tokens": 819,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 686,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 10119,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 9016,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 10938
+    }
+  },
+  "received_at": "2027-01-02T06:25:53+00:00",
+  "result": {
+    "findings": [
+      {
+        "location": "Article, paragraph beginning “O mundo conhece você?”",
+        "severity": "minor",
+        "source_quote": "“Why in the world did someone make a decision like that?”",
+        "suggested_fix": "Replace “Por que alguém no mundo tomaria uma decisão dessas?” with “Por que alguém tomaria uma decisão dessas, afinal?” to convey “in the world” as an expression of astonishment.",
+        "translation_quote": "“Por que alguém no mundo tomaria uma decisão dessas?”"
+      }
+    ],
+    "findings_complete": true,
+    "passed": true,
+    "score": 98
+  }
+}

@@ -5,7 +5,6 @@
   "autonomous_recovery": false,
   "base_html_sha256": null,
   "base_metadata_sha256": null,
-  "batch": "0f57e3d9d4744b8c8647e42b9287541b",
   "campaign": "auto-7f0add8bfa4ecf4ec6308491de7831ded60fcebf1cb236c30e037d82d1553f61",
   "created_at": "2026-12-04T12:38:25+00:00",
   "events": [
@@ -68,18 +67,39 @@
         },
         "total_tokens": 3314
       }
+    },
+    {
+      "model": "gpt-6-luna",
+      "stage": "review2",
+      "usage": {
+        "completion_tokens": 1067,
+        "completion_tokens_details": {
+          "accepted_prediction_tokens": 0,
+          "audio_tokens": 0,
+          "reasoning_tokens": 981,
+          "rejected_prediction_tokens": 0
+        },
+        "prompt_tokens": 2728,
+        "prompt_tokens_details": {
+          "audio_tokens": 0,
+          "cache_write_tokens": 2725,
+          "cached_tokens": 0
+        },
+        "total_tokens": 3795
+      }
     }
   ],
   "failure_kind": "structured_response",
   "findings": [
     {
-      "location": "Laatste alinea",
-      "severity": "major",
-      "source_quote": "help bring the magazine back to its former bi-monthly status",
-      "suggested_fix": "...om het tijdschrift weer eens per twee maanden te laten verschijnen.",
-      "translation_quote": "om het tijdschrift weer twee keer per maand te laten verschijnen"
+      "location": "Article, paragraph 3",
+      "severity": "minor",
+      "source_quote": "It’s the only thing that will.",
+      "suggested_fix": "Alleen dat kan deze honger stillen.",
+      "translation_quote": "Alleen dat zal helpen."
     }
   ],
+  "finished_at": "2027-01-02T06:25:53+00:00",
   "id": "00806346a54d8bc5d96bba1d188326ad",
   "issue_id": "445343a4-be17-4610-a1af-e3e197cb048d",
   "language": "nld",
@@ -168,7 +188,7 @@
     }
   },
   "protected": false,
-  "quality_score": 92,
+  "quality_score": 98,
   "rejection_reason": "Audit the full candidate against the authoritative English and substantiate each finding",
   "review_attempts": 2,
   "review_model": "gpt-6-luna",
@@ -188,7 +208,7 @@
     "total_reserved_usd": 0.086509,
     "version": 1
   },
-  "status": "in_batch",
+  "status": "complete",
   "translation_attempts": 2,
   "translation_key": "202e0cf939087d12135e6042583a801b50d0cf375fd12769568dccb7fe9b2e46",
   "translation_model_actual": "gpt-6-luna"

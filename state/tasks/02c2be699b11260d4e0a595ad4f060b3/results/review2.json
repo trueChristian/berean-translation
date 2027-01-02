@@ -1,0 +1,38 @@
+{
+  "provenance": {
+    "model": "gpt-6-luna",
+    "request_id": "6abaed17-0e15-4a2f-bbad-5eb3a6beff7c",
+    "response_id": "chatcmpl-F1manNUVsHY7hN1S9EC6cpWE6ndRE",
+    "usage": {
+      "completion_tokens": 1062,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 874,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 10339,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 9236,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 11401
+    }
+  },
+  "received_at": "2027-01-02T06:25:53+00:00",
+  "result": {
+    "findings": [
+      {
+        "location": "Methodius quotation",
+        "severity": "major",
+        "source_quote": "“those who bought Him might for thirty pieces of silver covenant for Him who, with His life-giving blood, was to redeem the world”",
+        "suggested_fix": "Rephrase the clause to make clear that Christ—not the contract—was to redeem the world, for example: „und damit diejenigen, die ihn kauften, für dreißig Silberstücke einen Vertrag über ihn schlossen – über ihn, der mit seinem lebenspendenden Blut die Welt erlösen sollte“",
+        "translation_quote": "„damit diejenigen, die ihn kauften, für dreißig Silberstücke einen Vertrag über ihn schlossen, der mit seinem lebenspendenden Blut die Welt erlösen sollte“"
+      }
+    ],
+    "findings_complete": true,
+    "passed": false,
+    "score": 93
+  }
+}

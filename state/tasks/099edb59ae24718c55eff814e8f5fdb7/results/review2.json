@@ -1,0 +1,38 @@
+{
+  "provenance": {
+    "model": "gpt-6-luna",
+    "request_id": "9ccff716-4005-4dc7-86ce-7aeb1da5d7a8",
+    "response_id": "chatcmpl-F1maoVoBhK06wEpYdG5kBo3OYIeZv",
+    "usage": {
+      "completion_tokens": 611,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 483,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 5399,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 4296,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 6010
+    }
+  },
+  "received_at": "2027-01-02T06:25:55+00:00",
+  "result": {
+    "findings": [
+      {
+        "location": "Paragraph under “אם אני נכשל שוב ושוב באותו חטא”",
+        "severity": "minor",
+        "source_quote": "when I fully trust God for victory",
+        "suggested_fix": "Replace “בוטח במלואי באלוהים” with “בוטח בכל לבי באלוהים” for a natural rendering of “fully trust.”",
+        "translation_quote": "כשאני בוטח במלואי באלוהים שייתן לי ניצחון"
+      }
+    ],
+    "findings_complete": true,
+    "passed": true,
+    "score": 98
+  }
+}

@@ -1,0 +1,14 @@
+{
+  "findings": [
+    {
+      "location": "Opening Scripture quotation",
+      "severity": "major",
+      "source_quote": "“They shall be abundantly satisfied.... and thou shalt make them drink of the river of thy pleasures.”",
+      "suggested_fix": "« Ils sont abondamment rassasiés… et tu les abreuves au torrent de tes délices. »",
+      "translation_quote": "« Ils se rassasient de l’abondance de ta maison, et tu les abreuves au torrent de tes délices. »"
+    }
+  ],
+  "outcome": "quality_rejection",
+  "reason": null,
+  "stage": "review2"
+}

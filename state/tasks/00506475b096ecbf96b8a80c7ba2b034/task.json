@@ -5,7 +5,6 @@
   "autonomous_recovery": false,
   "base_html_sha256": null,
   "base_metadata_sha256": null,
-  "batch": "0f57e3d9d4744b8c8647e42b9287541b",
   "campaign": "auto-7f0add8bfa4ecf4ec6308491de7831ded60fcebf1cb236c30e037d82d1553f61",
   "created_at": "2026-12-04T12:38:25+00:00",
   "events": [
@@ -68,18 +67,31 @@
         },
         "total_tokens": 4895
       }
+    },
+    {
+      "model": "gpt-6-luna",
+      "stage": "review2",
+      "usage": {
+        "completion_tokens": 383,
+        "completion_tokens_details": {
+          "accepted_prediction_tokens": 0,
+          "audio_tokens": 0,
+          "reasoning_tokens": 351,
+          "rejected_prediction_tokens": 0
+        },
+        "prompt_tokens": 3673,
+        "prompt_tokens_details": {
+          "audio_tokens": 0,
+          "cache_write_tokens": 2570,
+          "cached_tokens": 1100
+        },
+        "total_tokens": 4056
+      }
     }
   ],
   "failure_kind": "structured_response",
-  "findings": [
-    {
-      "location": "Article body, paragraph beginning “Als ons lot zo beschikt is”",
-      "severity": "major",
-      "source_quote": "“If our lot is so cast that we can exercise our ministry free from stripes, fines, imprisonments, and death—it is more than the gospel has promised to us!”",
-      "suggested_fix": "“Als ons lot zo beschikt is dat wij ons ambt kunnen uitoefenen zonder slagen, boetes, gevangenschap en de dood — dan is dat meer dan het evangelie ons heeft beloofd!”",
-      "translation_quote": "“Als ons lot zo beschikt is dat wij ons ambt kunnen uitoefenen zonder slagen, boetes, gevangenschap en de dood — dan is ons meer beloofd dan het evangelie ons heeft toegezegd!”"
-    }
-  ],
+  "findings": [],
+  "finished_at": "2027-01-02T06:25:52+00:00",
   "id": "00506475b096ecbf96b8a80c7ba2b034",
   "issue_id": "445343a4-be17-4610-a1af-e3e197cb048d",
   "language": "nld",
@@ -168,7 +180,7 @@
     }
   },
   "protected": false,
-  "quality_score": 92,
+  "quality_score": 99,
   "rejection_reason": "Audit the full candidate against the authoritative English and substantiate each finding",
   "review_attempts": 2,
   "review_model": "gpt-6-luna",
@@ -188,7 +200,7 @@
     "total_reserved_usd": 0.087084,
     "version": 1
   },
-  "status": "in_batch",
+  "status": "complete",
   "translation_attempts": 2,
   "translation_key": "81ffcbee9dd1bcc8bc1067614ed88cbce7fb02b4becd27bfb10f422301ac2c76",
   "translation_model_actual": "gpt-6-luna"

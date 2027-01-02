@@ -1,0 +1,32 @@
+{
+  "received_at": "2027-01-02T06:25:54+00:00",
+  "response": {
+    "content": "{\"findings\":[{\"location\":\"دوسری تصویر کا alt متن\",\"severity\":\"minor\",\"source_quote\":\"portrait of a bearded man seated at a desk\",\"suggested_fix\":\"میز پر بیٹھے داڑھی والے شخص کی تصویر\",\"translation_quote\":\"میز پر بیٹھے داڑھی والے شخص کی تصویر\"}],\"findings_complete\":true,\"passed\":true,\"score\":99}",
+    "content_bytes": 368,
+    "content_evidence_truncated": false,
+    "content_sha256": "910dee478504b4e17513860db6bae97331274b0fe45dd9c583d230efec52dbef",
+    "finish_reason": "stop",
+    "model": "gpt-6-luna",
+    "outcome": "structured_response",
+    "provider_failure": null,
+    "usage": {
+      "completion_tokens": 606,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 512,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 2905,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 1802,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 3511
+    }
+  },
+  "review_attempts": 2,
+  "stage": "review2",
+  "translation_attempts": 2
+}

@@ -5,7 +5,6 @@
   "autonomous_recovery": false,
   "base_html_sha256": null,
   "base_metadata_sha256": null,
-  "batch": "0f57e3d9d4744b8c8647e42b9287541b",
   "campaign": "auto-7f0add8bfa4ecf4ec6308491de7831ded60fcebf1cb236c30e037d82d1553f61",
   "created_at": "2026-12-04T12:38:26+00:00",
   "events": [
@@ -68,25 +67,40 @@
         },
         "total_tokens": 15242
       }
-    }
-  ],
-  "failure_kind": "structured_response",
-  "findings": [
-    {
-      "location": "Absatz beginnend „Nun die gute Nachricht!“",
-      "severity": "major",
-      "source_quote": "“the word literally means ‘at-one-ment’, two separated things made one once again”",
-      "suggested_fix": "„das Wort bedeutet wörtlich ‚Wiedervereinigung‘, also dass zwei getrennte Dinge wieder eins werden“",
-      "translation_quote": "„das Wort bedeutet wörtlich ‚eins-zu-eins-machung‘, also dass zwei getrennte Dinge wieder eins werden“"
     },
     {
-      "location": "Aufzählung, Punkt mit Hebräer 13,21",
-      "severity": "minor",
-      "source_quote": "“Perfects our doing of good works, things that are well-pleasing to Him”",
-      "suggested_fix": "„Es vervollkommnet unser Tun guter Werke, die ihm wohlgefällig sind (Hebräer 13,21)“",
-      "translation_quote": "„Es befähigt uns, gute Werke zu tun, die ihm wohlgefällig sind (Hebräer 13,21)“"
+      "model": "gpt-6-luna",
+      "stage": "review2",
+      "usage": {
+        "completion_tokens": 1062,
+        "completion_tokens_details": {
+          "accepted_prediction_tokens": 0,
+          "audio_tokens": 0,
+          "reasoning_tokens": 874,
+          "rejected_prediction_tokens": 0
+        },
+        "prompt_tokens": 10339,
+        "prompt_tokens_details": {
+          "audio_tokens": 0,
+          "cache_write_tokens": 9236,
+          "cached_tokens": 1100
+        },
+        "total_tokens": 11401
+      }
     }
   ],
+  "failure": "Final review failed; a recovery continuation must pass admission",
+  "failure_kind": "quality_rejection",
+  "findings": [
+    {
+      "location": "Methodius quotation",
+      "severity": "major",
+      "source_quote": "“those who bought Him might for thirty pieces of silver covenant for Him who, with His life-giving blood, was to redeem the world”",
+      "suggested_fix": "Rephrase the clause to make clear that Christ—not the contract—was to redeem the world, for example: „und damit diejenigen, die ihn kauften, für dreißig Silberstücke einen Vertrag über ihn schlossen – über ihn, der mit seinem lebenspendenden Blut die Welt erlösen sollte“",
+      "translation_quote": "„damit diejenigen, die ihn kauften, für dreißig Silberstücke einen Vertrag über ihn schlossen, der mit seinem lebenspendenden Blut die Welt erlösen sollte“"
+    }
+  ],
+  "finished_at": "2027-01-02T06:25:53+00:00",
   "id": "02c2be699b11260d4e0a595ad4f060b3",
   "issue_id": "445343a4-be17-4610-a1af-e3e197cb048d",
   "language": "deu",
@@ -195,7 +209,7 @@
     "total_reserved_usd": 0.090785,
     "version": 1
   },
-  "status": "in_batch",
+  "status": "not_ready",
   "translation_attempts": 2,
   "translation_key": "f7440e66b2f50ccc4009054b74488fa87490276d5f97dc27d4de4320f01107c0",
   "translation_model_actual": "gpt-6-luna"

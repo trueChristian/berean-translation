@@ -1,0 +1,14 @@
+{
+  "findings": [
+    {
+      "location": "HTML, paragraph beginning «Vi er blitt fridd ut fra mørkets makt»",
+      "severity": "major",
+      "source_quote": "“We have been delivered from the power of darkness and translated to the kingdom of His dear Son.”",
+      "suggested_fix": "Endre «sin elskede Sønns rike» til «hans elskede Sønns rike», slik at det er klart at det er Guds Sønn det siktes til.",
+      "translation_quote": "«Vi er blitt fridd ut fra mørkets makt og overført til sin elskede Sønns rike.»"
+    }
+  ],
+  "outcome": "quality_rejection",
+  "reason": null,
+  "stage": "review2"
+}

@@ -5,7 +5,6 @@
   "autonomous_recovery": false,
   "base_html_sha256": null,
   "base_metadata_sha256": null,
-  "batch": "0f57e3d9d4744b8c8647e42b9287541b",
   "campaign": "auto-7f0add8bfa4ecf4ec6308491de7831ded60fcebf1cb236c30e037d82d1553f61",
   "created_at": "2026-12-04T12:38:24+00:00",
   "events": [
@@ -68,18 +67,31 @@
         },
         "total_tokens": 6189
       }
+    },
+    {
+      "model": "gpt-6-luna",
+      "stage": "review2",
+      "usage": {
+        "completion_tokens": 562,
+        "completion_tokens_details": {
+          "accepted_prediction_tokens": 0,
+          "audio_tokens": 0,
+          "reasoning_tokens": 524,
+          "rejected_prediction_tokens": 0
+        },
+        "prompt_tokens": 4457,
+        "prompt_tokens_details": {
+          "audio_tokens": 0,
+          "cache_write_tokens": 3354,
+          "cached_tokens": 1100
+        },
+        "total_tokens": 5019
+      }
     }
   ],
   "failure_kind": "structured_response",
-  "findings": [
-    {
-      "location": "Poem, stanza beginning “The love her husband feels for her”",
-      "severity": "major",
-      "source_quote": "“In her his heart may safely trust; she does him only good;”",
-      "suggested_fix": "“Han kan tryggt lita på henne; hon gör honom bara gott;”",
-      "translation_quote": "“Hennes hjärta kan tryggt lita på henne; hon gör honom bara gott;”"
-    }
-  ],
+  "findings": [],
+  "finished_at": "2027-01-02T06:25:55+00:00",
   "id": "0b4ae30bf8c21ca30aeb3194e755a67f",
   "issue_id": "41c5b6cc-f63c-5044-a15f-dd5847aa3f25",
   "language": "swe",
@@ -168,7 +180,7 @@
     }
   },
   "protected": false,
-  "quality_score": 92,
+  "quality_score": 98,
   "rejection_reason": "Audit the full candidate against the authoritative English and substantiate each finding",
   "review_attempts": 2,
   "review_model": "gpt-6-luna",
@@ -188,7 +200,7 @@
     "total_reserved_usd": 0.087215,
     "version": 1
   },
-  "status": "in_batch",
+  "status": "complete",
   "translation_attempts": 2,
   "translation_key": "ad5d6b479f2e992bee28b6652766e80690bcc06faae47551b0db5eeb9776a7e5",
   "translation_model_actual": "gpt-6-luna"

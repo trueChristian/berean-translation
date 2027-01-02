@@ -1,0 +1,38 @@
+{
+  "provenance": {
+    "model": "gpt-6-luna",
+    "request_id": "cb603100-49d8-4a3c-b51f-fb32c982dc67",
+    "response_id": "chatcmpl-F1man1CctrwNJRVIoxc0Zs9HGpF0i",
+    "usage": {
+      "completion_tokens": 806,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 719,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 8116,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 7013,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 8922
+    }
+  },
+  "received_at": "2027-01-02T06:25:54+00:00",
+  "result": {
+    "findings": [
+      {
+        "location": "title",
+        "severity": "minor",
+        "source_quote": "The Matthew Road to the Kingdom of Heaven",
+        "suggested_fix": "הדרך אל מלכות השמים על פי מתי",
+        "translation_quote": "דרך מתי אל מלכות השמים"
+      }
+    ],
+    "findings_complete": true,
+    "passed": true,
+    "score": 98
+  }
+}

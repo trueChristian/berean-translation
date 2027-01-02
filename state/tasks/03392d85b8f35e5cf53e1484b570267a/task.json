@@ -5,7 +5,6 @@
   "autonomous_recovery": false,
   "base_html_sha256": null,
   "base_metadata_sha256": null,
-  "batch": "0f57e3d9d4744b8c8647e42b9287541b",
   "campaign": "auto-7f0add8bfa4ecf4ec6308491de7831ded60fcebf1cb236c30e037d82d1553f61",
   "created_at": "2026-12-04T12:38:23+00:00",
   "events": [
@@ -68,18 +67,31 @@
         },
         "total_tokens": 5277
       }
+    },
+    {
+      "model": "gpt-6-luna",
+      "stage": "review2",
+      "usage": {
+        "completion_tokens": 380,
+        "completion_tokens_details": {
+          "accepted_prediction_tokens": 0,
+          "audio_tokens": 0,
+          "reasoning_tokens": 348,
+          "rejected_prediction_tokens": 0
+        },
+        "prompt_tokens": 3818,
+        "prompt_tokens_details": {
+          "audio_tokens": 0,
+          "cache_write_tokens": 2715,
+          "cached_tokens": 1100
+        },
+        "total_tokens": 4198
+      }
     }
   ],
   "failure_kind": "structured_response",
-  "findings": [
-    {
-      "location": "Article, paragraph 9",
-      "severity": "major",
-      "source_quote": "“some of the thoughts about ritualism and rationalism on that page. These two curses are great modern hindrances”",
-      "suggested_fix": "Replace “urasimu wa kidini” with “ushikiliaji wa taratibu za kidini” (or another standard Kiswahili equivalent for ritualism), preserving “urazini” for rationalism.",
-      "translation_quote": "“baadhi ya mawazo kuhusu urasimu wa kidini na urazini yaliyo kwenye ukurasa huo. Laana hizi mbili ni vikwazo vikubwa vya kisasa”"
-    }
-  ],
+  "findings": [],
+  "finished_at": "2027-01-02T06:25:54+00:00",
   "id": "03392d85b8f35e5cf53e1484b570267a",
   "issue_id": "3fba45ba-eb36-49bf-9272-4767bc5087d3",
   "language": "swa",
@@ -168,7 +180,7 @@
     }
   },
   "protected": false,
-  "quality_score": 93,
+  "quality_score": 98,
   "rejection_reason": "Audit the full candidate against the authoritative English and substantiate each finding",
   "review_attempts": 2,
   "review_model": "gpt-6-luna",
@@ -188,7 +200,7 @@
     "total_reserved_usd": 0.087054,
     "version": 1
   },
-  "status": "in_batch",
+  "status": "complete",
   "translation_attempts": 2,
   "translation_key": "8644fff26320ffd9e6944295085048e6d8dda557b4a01ed319edfc645e572e5c",
   "translation_model_actual": "gpt-6-luna"

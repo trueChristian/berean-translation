@@ -1,0 +1,38 @@
+{
+  "provenance": {
+    "model": "gpt-6-luna",
+    "request_id": "7ddb18dc-c922-4a05-8d81-e243f64e3c74",
+    "response_id": "chatcmpl-F1man9tvniDzlpzuVMRiGV5sTAaZi",
+    "usage": {
+      "completion_tokens": 1079,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 913,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 10708,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 9605,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 11787
+    }
+  },
+  "received_at": "2027-01-02T06:25:55+00:00",
+  "result": {
+    "findings": [
+      {
+        "location": "HTML, paragraph beginning «Vi er blitt fridd ut fra mørkets makt»",
+        "severity": "major",
+        "source_quote": "“We have been delivered from the power of darkness and translated to the kingdom of His dear Son.”",
+        "suggested_fix": "Endre «sin elskede Sønns rike» til «hans elskede Sønns rike», slik at det er klart at det er Guds Sønn det siktes til.",
+        "translation_quote": "«Vi er blitt fridd ut fra mørkets makt og overført til sin elskede Sønns rike.»"
+      }
+    ],
+    "findings_complete": true,
+    "passed": false,
+    "score": 96
+  }
+}

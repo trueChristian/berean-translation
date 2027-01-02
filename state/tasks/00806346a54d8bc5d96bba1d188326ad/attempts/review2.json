@@ -1,0 +1,32 @@
+{
+  "received_at": "2027-01-02T06:25:52+00:00",
+  "response": {
+    "content": "{\"findings\":[{\"location\":\"Article, paragraph 3\",\"severity\":\"minor\",\"source_quote\":\"It’s the only thing that will.\",\"suggested_fix\":\"Alleen dat kan deze honger stillen.\",\"translation_quote\":\"Alleen dat zal helpen.\"}],\"findings_complete\":true,\"passed\":true,\"score\":98}",
+    "content_bytes": 268,
+    "content_evidence_truncated": false,
+    "content_sha256": "9c8fe251f1034d62b0db9d5679266d9bab852746156169abfb3b6a361f2ffaf3",
+    "finish_reason": "stop",
+    "model": "gpt-6-luna",
+    "outcome": "structured_response",
+    "provider_failure": null,
+    "usage": {
+      "completion_tokens": 1067,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 981,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 2728,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 2725,
+        "cached_tokens": 0
+      },
+      "total_tokens": 3795
+    }
+  },
+  "review_attempts": 2,
+  "stage": "review2",
+  "translation_attempts": 2
+}

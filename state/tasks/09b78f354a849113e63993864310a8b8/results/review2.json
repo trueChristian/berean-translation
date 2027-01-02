@@ -1,0 +1,38 @@
+{
+  "provenance": {
+    "model": "gpt-6-luna",
+    "request_id": "cf9dd14f-3fb1-4061-a2b1-e8db89d57e64",
+    "response_id": "chatcmpl-F1manPDs52KWIakNHzmhKxOW9oQEN",
+    "usage": {
+      "completion_tokens": 866,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 732,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 2834,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 1731,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 3700
+    }
+  },
+  "received_at": "2027-01-02T06:25:55+00:00",
+  "result": {
+    "findings": [
+      {
+        "location": "HTML, paragraph 6",
+        "severity": "minor",
+        "source_quote": "afterwards it brings peaceful fruit of righteousness to those who have waited patiently",
+        "suggested_fix": "«men etterpå bærer det fram fredens frukt, rettferdighet, hos dem som har ventet tålmodig»",
+        "translation_quote": "«men etterpå bærer det fredelig rettferdighets frukt hos dem som har ventet tålmodig»"
+      }
+    ],
+    "findings_complete": true,
+    "passed": true,
+    "score": 98
+  }
+}

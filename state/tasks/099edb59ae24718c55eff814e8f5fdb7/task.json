@@ -5,7 +5,6 @@
   "autonomous_recovery": false,
   "base_html_sha256": null,
   "base_metadata_sha256": null,
-  "batch": "0f57e3d9d4744b8c8647e42b9287541b",
   "campaign": "auto-7f0add8bfa4ecf4ec6308491de7831ded60fcebf1cb236c30e037d82d1553f61",
   "created_at": "2026-12-04T12:38:24+00:00",
   "events": [
@@ -68,18 +67,39 @@
         },
         "total_tokens": 7767
       }
+    },
+    {
+      "model": "gpt-6-luna",
+      "stage": "review2",
+      "usage": {
+        "completion_tokens": 611,
+        "completion_tokens_details": {
+          "accepted_prediction_tokens": 0,
+          "audio_tokens": 0,
+          "reasoning_tokens": 483,
+          "rejected_prediction_tokens": 0
+        },
+        "prompt_tokens": 5399,
+        "prompt_tokens_details": {
+          "audio_tokens": 0,
+          "cache_write_tokens": 4296,
+          "cached_tokens": 1100
+        },
+        "total_tokens": 6010
+      }
     }
   ],
   "failure_kind": "structured_response",
   "findings": [
     {
-      "location": "Heading and paragraph under “If I teach and demand of others things not found in the Bible”; also heading “If I am kept from sin only because…”",
-      "severity": "major",
-      "source_quote": "“things not found in the Bible” / “the Bible says I shouldn’t do it”",
-      "suggested_fix": "Replace “בתנ״ך” with “בכתבי הקודש” in both locations, so the wording refers to the Bible as a whole and does not narrow it to the Hebrew Bible.",
-      "translation_quote": "“דברים שאינם מופיעים בתנ״ך” / “התנ״ך אומר שאסור לי לעשות זאת”"
+      "location": "Paragraph under “אם אני נכשל שוב ושוב באותו חטא”",
+      "severity": "minor",
+      "source_quote": "when I fully trust God for victory",
+      "suggested_fix": "Replace “בוטח במלואי באלוהים” with “בוטח בכל לבי באלוהים” for a natural rendering of “fully trust.”",
+      "translation_quote": "כשאני בוטח במלואי באלוהים שייתן לי ניצחון"
     }
   ],
+  "finished_at": "2027-01-02T06:25:55+00:00",
   "id": "099edb59ae24718c55eff814e8f5fdb7",
   "issue_id": "3fba45ba-eb36-49bf-9272-4767bc5087d3",
   "language": "heb",
@@ -168,7 +188,7 @@
     }
   },
   "protected": false,
-  "quality_score": 92,
+  "quality_score": 98,
   "rejection_reason": "Audit the full candidate against the authoritative English and substantiate each finding",
   "review_attempts": 2,
   "review_model": "gpt-6-luna",
@@ -188,7 +208,7 @@
     "total_reserved_usd": 0.08779,
     "version": 1
   },
-  "status": "in_batch",
+  "status": "complete",
   "translation_attempts": 2,
   "translation_key": "d2cc37273a0aae29ffa6fd3a18d71c5e934aaff8e4a1a088bc2a5442246dee95",
   "translation_model_actual": "gpt-6-luna"

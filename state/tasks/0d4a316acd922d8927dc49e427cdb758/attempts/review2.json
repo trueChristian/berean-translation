@@ -1,0 +1,32 @@
+{
+  "received_at": "2027-01-02T06:25:56+00:00",
+  "response": {
+    "content": "{\"findings\":[{\"location\":\"Paragraph beginning «إن الذي عيّن الأوقات المحددة سلفاً»\",\"severity\":\"minor\",\"source_quote\":\"Some are born to wealth and honor, others to poverty and obscurity.\",\"suggested_fix\":\"يولد بعضهم في الغنى والكرامة، وبعضهم في الفقر والخمول.\",\"translation_quote\":\"يولد بعضهم في الغنى والكرامة، وبعضهم في الفقر والخمول.\"}],\"findings_complete\":true,\"passed\":true,\"score\":98}",
+    "content_bytes": 511,
+    "content_evidence_truncated": false,
+    "content_sha256": "9b516c698d203ccc9b8506546d56a16cecbe91aa61100fca1836772fe265fc93",
+    "finish_reason": "stop",
+    "model": "gpt-6-luna",
+    "outcome": "structured_response",
+    "provider_failure": null,
+    "usage": {
+      "completion_tokens": 1042,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 915,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 21798,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 20695,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 22840
+    }
+  },
+  "review_attempts": 2,
+  "stage": "review2",
+  "translation_attempts": 2
+}

@@ -1,0 +1,14 @@
+{
+  "findings": [
+    {
+      "location": "Article, paragraph beginning “O mundo conhece você?”",
+      "severity": "minor",
+      "source_quote": "“Why in the world did someone make a decision like that?”",
+      "suggested_fix": "Replace “Por que alguém no mundo tomaria uma decisão dessas?” with “Por que alguém tomaria uma decisão dessas, afinal?” to convey “in the world” as an expression of astonishment.",
+      "translation_quote": "“Por que alguém no mundo tomaria uma decisão dessas?”"
+    }
+  ],
+  "outcome": "complete",
+  "reason": null,
+  "stage": "terminal"
+}
