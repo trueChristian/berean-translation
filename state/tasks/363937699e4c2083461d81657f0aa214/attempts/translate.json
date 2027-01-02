@@ -1,0 +1,32 @@
+{
+  "received_at": "2027-01-02T12:19:09+00:00",
+  "response": {
+    "content": "{\"html\":\"<article data-article-id=\\\"894895bc-1b0b-4f33-a9b9-b7242c114387\\\">\\n  <p class=\\\"poem\\\">Jag har aldrig skurit halsen av min granne,<br>\\n  Aldrig stulit min grannes guld;<br>\\n  Aldrig ödelagt hans hus och ägor;<br>\\n  Men Gud, förbarma dig över min själ!</p>\\n\\n  <p class=\\\"poem\\\">Ty jag hemsöks natt och dag<br>\\n  Av alla dåd jag inte har utfört;<br>\\n  Å, den skönhet jag aldrig ens försökt nå!<br>\\n  Å, den dyrbara tapperhet jag aldrig vann!</p>\\n</article>\\n\",\"section\":null,\"subtitle\":null,\"title\":\"SKYLDIG\"}",
+    "content_bytes": 540,
+    "content_evidence_truncated": false,
+    "content_sha256": "e1970832fd1f18af0544ca66de5605c23a85d2d4de6b2b1947fe7c7e4598f90f",
+    "finish_reason": "stop",
+    "model": "gpt-6-luna",
+    "outcome": "structured_response",
+    "provider_failure": null,
+    "usage": {
+      "completion_tokens": 608,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 406,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 981,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 0,
+        "cached_tokens": 0
+      },
+      "total_tokens": 1589
+    }
+  },
+  "review_attempts": 0,
+  "stage": "translate",
+  "translation_attempts": 1
+}

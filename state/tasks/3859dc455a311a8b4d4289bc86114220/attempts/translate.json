@@ -1,0 +1,32 @@
+{
+  "received_at": "2027-01-02T12:19:10+00:00",
+  "response": {
+    "content": "{\"html\":\"<article data-article-id=\\\"894895bc-1b0b-4f33-a9b9-b7242c114387\\\">\\n  <p class=\\\"poem\\\">Ek het nooit my naaste se keel afgesny nie,<br>\\n  Nooit my naaste se goud gesteel nie;<br>\\n  Nooit sy huis en grond beskadig nie;<br>\\n  Maar God, wees my siel genadig!</p>\\n\\n  <p class=\\\"poem\\\">Want dag en nag word ek gekwel<br>\\n  deur al die dade wat ek nie gedoen het nie;<br>\\n  O, lieflikheid wat ek nooit probeer verwesenlik het nie!<br>\\n  O, duur dapperheid wat nooit behaal is nie!</p>\\n</article>\\n\",\"section\":null,\"subtitle\":null,\"title\":\"SKULDIG\"}",
+    "content_bytes": 560,
+    "content_evidence_truncated": false,
+    "content_sha256": "f48f76d8925d3874685cd71e572b3ae9f5e6cddc6e1edafe8c4630263afd57c9",
+    "finish_reason": "stop",
+    "model": "gpt-6-luna",
+    "outcome": "structured_response",
+    "provider_failure": null,
+    "usage": {
+      "completion_tokens": 461,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 252,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 983,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 0,
+        "cached_tokens": 0
+      },
+      "total_tokens": 1444
+    }
+  },
+  "review_attempts": 0,
+  "stage": "translate",
+  "translation_attempts": 1
+}

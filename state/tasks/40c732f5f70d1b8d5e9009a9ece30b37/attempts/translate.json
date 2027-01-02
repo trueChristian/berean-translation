@@ -1,0 +1,32 @@
+{
+  "received_at": "2027-01-02T12:19:13+00:00",
+  "response": {
+    "content": "{\"html\":\"<article data-article-id=\\\"436c4216-73af-44ee-b363-dac6656bdd1b\\\">\\n  <p class=\\\"poem\\\"><strong>Det var en gang en østers</strong><br>\\n    hvis historie jeg forteller,<br>\\n    som oppdaget at litt sand<br>\\n    hadde kommet inn i skallet.</p>\\n\\n  <p class=\\\"poem\\\">Det var bare et sandkorn,<br>\\n    men det voldte ham stor sorg.<br>\\n    For østers har følelser,<br>\\n    selv om de er så enkle.</p>\\n\\n  <p class=\\\"poem\\\">Skjelte han ut<br>\\n    skjebnens harde spill,<br>\\n    som hadde ført ham<br>\\n    til en så bedrøvelig tilstand?</p>\\n\\n  <p class=\\\"poem\\\">Forbannet han regjeringen,<br>\\n    krevde nyvalg<br>\\n    og påsto at havet burde<br>\\n    ha gitt ham beskyttelse?</p>\\n\\n  <p class=\\\"poem\\\">«Nei», sa han til seg selv<br>\\n    mens han lå på et skjell,<br>\\n    siden jeg ikke kan fjerne det,<br>\\n    skal jeg prøve å gjøre det bedre.</p>\\n\\n  <p class=\\\"poem\\\">Nå har årene gått,<br>\\n    slik år alltid gjør,<br>\\n    og han nådde til slutt<br>\\n    sin endelige skjebne – som stuing.</p>\\n\\n  <p class=\\\"poem\\\">Og det lille sandkornet<br>\\n    som hadde plaget ham så,<br>\\n    var en vakker perle<br>\\n    som strålte så rikt.</p>\\n\\n  <p class=\\\"poem\\\">Nå har fortellingen en moral,<br>\\n    for er det ikke flott<br>\\n    hva en østers kan gjøre<br>\\n    med en liten sandbit?</p>\\n\\n  <p class=\\\"poem\\\">Hva kunne ikke vi gjøre<br>\\n    hvis vi bare begynte<br>\\n    med noen av de tingene<br>\\n    som går oss på nervene.</p>\\n\\n  <p class=\\\"byline\\\">~Ukjent forfatter</p>\\n</article>\\n\",\"section\":null,\"subtitle\":null,\"title\":\"Det var en gang en østers\"}",
+    "content_bytes": 1627,
+    "content_evidence_truncated": false,
+    "content_sha256": "4567f232d00853f20c4ef31f1859cec8523582f94bf345cdf298913df64b38d3",
+    "finish_reason": "stop",
+    "model": "gpt-6-luna",
+    "outcome": "structured_response",
+    "provider_failure": null,
+    "usage": {
+      "completion_tokens": 790,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 235,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 1317,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 1314,
+        "cached_tokens": 0
+      },
+      "total_tokens": 2107
+    }
+  },
+  "review_attempts": 0,
+  "stage": "translate",
+  "translation_attempts": 1
+}

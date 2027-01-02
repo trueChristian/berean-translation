@@ -1,0 +1,32 @@
+{
+  "received_at": "2027-01-02T12:19:13+00:00",
+  "response": {
+    "content": "{\"html\":\"<article data-article-id=\\\"0bf1b51d-876c-4dea-b470-2be1ea1bfbe3\\\">\\n  <p>Wasomaji wapendwa waaminifu wa Home Histories,</p>\\n  <p>Katika toleo hili la Remnant hakuna makala kuhusu historia ya nyumba za kumcha Mungu. Samahani kwa hilo. Kwa miezi miwili iliyopita nimekuwa nikiandika kitabu kuhusu nyumba, saa nane kila siku. Wengi wameomba kwa miaka mingi kwamba nifanyie kazi mradi huu. Sasa ninaanza kuufanyia kazi. Makala ya Historia ya Nyumba haipo kwa sababu nilihitaji kuelekeza umakini wangu wote kwenye kitabu. Natumaini kukichapisha kufikia mwisho wa kiangazi. Nitawajulisha kitakapopatikana.</p>\\n  <p>Pia, ninaendelea kukabili changamoto kubwa ya kupata nyenzo nzuri na zenye msingi kuhusu nyumba za kumcha Mungu za zamani. Ikiwa mtu yeyote ana pendekezo la makala za baadaye, tafadhali nitumie barua yenye taarifa.</p>\\n  <p><em>--Ndugu Denny</em></p>\\n</article>\\n\",\"section\":null,\"subtitle\":null,\"title\":\"Historia za Nyumba\"}",
+    "content_bytes": 947,
+    "content_evidence_truncated": false,
+    "content_sha256": "0bb01e7595f12f0fce0501498450138d7de6e4fe53ee90d7aba4f4636d3d019b",
+    "finish_reason": "stop",
+    "model": "gpt-6-luna",
+    "outcome": "structured_response",
+    "provider_failure": null,
+    "usage": {
+      "completion_tokens": 297,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 0,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 1053,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 1050,
+        "cached_tokens": 0
+      },
+      "total_tokens": 1350
+    }
+  },
+  "review_attempts": 0,
+  "stage": "translate",
+  "translation_attempts": 1
+}

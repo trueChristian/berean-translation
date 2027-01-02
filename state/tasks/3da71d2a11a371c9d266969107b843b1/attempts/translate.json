@@ -1,0 +1,32 @@
+{
+  "received_at": "2027-01-02T12:19:12+00:00",
+  "response": {
+    "content": "{\"html\":\"<article data-article-id=\\\"894895bc-1b0b-4f33-a9b9-b7242c114387\\\">\\n  <p class=\\\"poem\\\">میں نے کبھی اپنے ہمسائے کا گلا نہیں کاٹا،<br>\\n  نہ کبھی اس کا سونا چرایا؛<br>\\n  نہ اس کا گھر اور زمین برباد کی؛<br>\\n  مگر خدا میری روح پر رحم کرے!</p>\\n\\n  <p class=\\\"poem\\\">کیونکہ دن رات مجھے ستاتے ہیں<br>\\n  وہ سب کام جو میں نے نہیں کیے؛<br>\\n  آہ، وہ دلکشی جسے آزمایا ہی نہیں!<br>\\n  آہ، وہ قیمتی بہادری جو کبھی جیتی نہ گئی!</p>\\n</article>\\n\",\"section\":null,\"subtitle\":null,\"title\":\"مجرم\"}",
+    "content_bytes": 696,
+    "content_evidence_truncated": false,
+    "content_sha256": "98b1ce1652274d078b11ea60201f1d6bb441efde31575e395796e44f3f325194",
+    "finish_reason": "stop",
+    "model": "gpt-6-luna",
+    "outcome": "structured_response",
+    "provider_failure": null,
+    "usage": {
+      "completion_tokens": 423,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 214,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 988,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 0,
+        "cached_tokens": 0
+      },
+      "total_tokens": 1411
+    }
+  },
+  "review_attempts": 0,
+  "stage": "translate",
+  "translation_attempts": 1
+}

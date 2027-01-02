@@ -1,0 +1,32 @@
+{
+  "received_at": "2027-01-02T12:19:07+00:00",
+  "response": {
+    "content": "{\"html\":\"<article data-article-id=\\\"0bf1b51d-876c-4dea-b470-2be1ea1bfbe3\\\">\\n  <p>Beste trouwe lezers van Home Histories,</p>\\n  <p>In deze editie van de Remnant staat geen artikel over de geschiedenis van godvruchtige gezinnen. Het spijt me. De afgelopen twee maanden heb ik elke dag acht uur aan een boek over het gezin geschreven. Velen hebben me al jarenlang gevraagd dit project op me te nemen. Nu ben ik er eindelijk aan toegekomen. De Home History ontbreekt omdat ik mijn ‘aandacht voor het gezin’ bij het boek moest houden. Ik hoop het tegen het einde van de zomer te publiceren. Ik houd u op de hoogte wanneer het beschikbaar is.</p>\\n  <p>Daarnaast vind ik het voortdurend erg moeilijk om goed, degelijk materiaal te vinden over godvruchtige gezinnen uit het verleden. Als iemand een suggestie heeft voor toekomstige artikelen, stuur me dan een brief met informatie.</p>\\n  <p><em>--Bro. Denny</em></p>\\n</article>\\n\",\"section\":null,\"subtitle\":null,\"title\":\"Geschiedenissen van gezinnen\"}",
+    "content_bytes": 1002,
+    "content_evidence_truncated": false,
+    "content_sha256": "46b5814fc0a674b19d14368ce0e345ff96679e15397243d2131c346efee91c78",
+    "finish_reason": "stop",
+    "model": "gpt-6-luna",
+    "outcome": "structured_response",
+    "provider_failure": null,
+    "usage": {
+      "completion_tokens": 265,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 0,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 1050,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 1047,
+        "cached_tokens": 0
+      },
+      "total_tokens": 1315
+    }
+  },
+  "review_attempts": 0,
+  "stage": "translate",
+  "translation_attempts": 1
+}

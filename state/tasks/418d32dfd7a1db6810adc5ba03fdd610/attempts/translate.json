@@ -1,0 +1,32 @@
+{
+  "received_at": "2027-01-02T12:19:13+00:00",
+  "response": {
+    "content": "{\"html\":\"<article data-article-id=\\\"de1ad3c0-8efc-4a93-a965-a92172801455\\\">\\n  <figure><img src=\\\"/images/articles/de1ad3c0-8efc-4a93-a965-a92172801455-1.jpg\\\" alt=\\\"一个人走过横跨深渊的一座窄桥，深渊标着“地狱”，前方是“天堂”。\\\"></figure>\\n  <p>你可能在某处看到过类似的内容，印在一张福音单张上，标题大概是“如何到达天堂”之类。但从教义上说，这幅图错得很严重。错在哪里？</p>\\n  <p>这个人误用了十字架！他本该背起十字架，而不是把它当作桥来用。我们从未被告知要把十字架当作通往天堂的桥梁。但耶稣亲自告诉我们，除非我们背起十字架跟从祂，否则就不可能作祂的门徒。我们必须像祂那样使用十字架。</p>\\n  <p>读过上一期的读者会记得，文中比较了再洗礼派与福音派。上面的图和下面的图生动地展现了这两种神学思维方式的差异。保罗对加拉太人说：“但我断不以别的夸口，只夸我们主耶稣基督的十字架。”许多人读到这里就停下了，并以为保罗指的是耶稣在十字架上所成就的事。但这节经文还没有结束！他接着说：“……借着祂，就我而论，世界已经钉在十字架上；就世界而论，我也已经钉在十字架上。”保罗所夸耀的基督的十字架，是指像基督所背的那样背起十字架；如今背起它的是保罗，跟随基督的脚踪。借着天天向自我、罪和肉体死，基督便能住在保罗里面，并使他得荣耀。若保罗不背起十字架，这一切就不可能发生。</p>\\n  <p>你背起自己的十字架了吗？还是只打算等身体死后把它当作桥来用？抱歉，十字架不是桥；它是死亡的刑具，要在我们活在世上的时候使用，而不是死后。~</p>\\n  <figure><img src=\\\"/images/articles/de1ad3c0-8efc-4a93-a965-a92172801455-2.jpg\\\" alt=\\\"一个人指着一幅场景，画中有两个人、通往“宽阔街”和“各各他”的路标，以及一个背着十字架的人。\\\"></figure>\\n</article>\\n\",\"section\":null,\"subtitle\":null,\"title\":\"这幅图错在哪里？\"}",
+    "content_bytes": 2169,
+    "content_evidence_truncated": false,
+    "content_sha256": "c4fcd10aca172457072f4dfc2116b2c50d57eb1c370dd1d006dff8daa29232e3",
+    "finish_reason": "stop",
+    "model": "gpt-6-luna",
+    "outcome": "structured_response",
+    "provider_failure": null,
+    "usage": {
+      "completion_tokens": 692,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 0,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 1379,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 1376,
+        "cached_tokens": 0
+      },
+      "total_tokens": 2071
+    }
+  },
+  "review_attempts": 0,
+  "stage": "translate",
+  "translation_attempts": 1
+}
