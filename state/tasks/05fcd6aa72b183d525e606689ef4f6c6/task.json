@@ -5,7 +5,6 @@
   "autonomous_recovery": false,
   "base_html_sha256": null,
   "base_metadata_sha256": null,
-  "batch": "666aef4aeda14f4e9e2da6c55a3c6a82",
   "campaign": "auto-7f0add8bfa4ecf4ec6308491de7831ded60fcebf1cb236c30e037d82d1553f61",
   "created_at": "2026-12-04T12:38:22+00:00",
   "events": [
@@ -48,18 +47,40 @@
         },
         "total_tokens": 15769
       }
+    },
+    {
+      "model": "gpt-6-luna",
+      "stage": "review2",
+      "usage": {
+        "completion_tokens": 966,
+        "completion_tokens_details": {
+          "accepted_prediction_tokens": 0,
+          "audio_tokens": 0,
+          "reasoning_tokens": 701,
+          "rejected_prediction_tokens": 0
+        },
+        "prompt_tokens": 10613,
+        "prompt_tokens_details": {
+          "audio_tokens": 0,
+          "cache_write_tokens": 9510,
+          "cached_tokens": 1100
+        },
+        "total_tokens": 11579
+      }
     }
   ],
-  "failure_kind": "structured_response",
+  "failure": "Final review failed; a recovery continuation must pass admission",
+  "failure_kind": "quality_rejection",
   "findings": [
     {
-      "location": "HTML/metadata contract",
-      "severity": "critical",
-      "source_quote": "",
-      "suggested_fix": "HTML structure, IDs, links, or immutable attributes changed; first difference at signature[35]: source /article[1]/p[16]/sup[1] ('start', 'sup', ()); translation /article[1]/p[16] ('end', 'p')",
-      "translation_quote": ""
+      "location": "HTML, paragraph beginning «حين سمعت ديني للمرة الأولى»",
+      "severity": "major",
+      "source_quote": "“To say the least I cried and cried the whole tape through, for not only was I not a radiant wife, filled with the joy of the Lord, but I didn’t even love my husband; so I didn’t have a desire to be a radiant wife.”",
+      "suggested_fix": "Replace «فلم أكن زوجة متألقة مملوءة بفرح الرب فحسب، بل لم أكن أحب زوجي أيضًا» with «لم أكن زوجة متألقة مملوءة بفرح الرب، بل إنني لم أكن أحب زوجي أصلًا؛ لذلك لم تكن لديّ رغبة في أن أكون زوجة متألقة».",
+      "translation_quote": "«ولا مبالغة في القول إنني بكيت طوال الشريط؛ فلم أكن زوجة متألقة مملوءة بفرح الرب فحسب، بل لم أكن أحب زوجي أيضًا، ولذلك لم تكن لدي رغبة في أن أكون زوجة متألقة.»"
     }
   ],
+  "finished_at": "2027-01-02T05:23:44+00:00",
   "id": "05fcd6aa72b183d525e606689ef4f6c6",
   "issue_id": "334634f2-e3de-4f67-a9b9-57217f161635",
   "language": "ara",
@@ -148,9 +169,11 @@
     }
   },
   "protected": false,
+  "quality_score": 93,
   "rejection_reason": "Audit the full candidate against the authoritative English and substantiate each finding",
   "review_attempts": 1,
   "review_model": "gpt-6-luna",
+  "review_model_actual": "gpt-6-luna",
   "source_snapshot": "state/sources/e6cf4b88f613f9939bfb5e4d6d8ffdbcd383754972e88cbb29e93b4040f6beba.json",
   "stage": "review2",
   "stage_budget": {
@@ -166,7 +189,7 @@
     "total_reserved_usd": 0.091639,
     "version": 1
   },
-  "status": "in_batch",
+  "status": "not_ready",
   "translation_attempts": 2,
   "translation_key": "ae77d6f4808ebfb767865937c57472a22995ef6fb200b485eb874e698fb3dcf1",
   "translation_model_actual": "gpt-6-luna"

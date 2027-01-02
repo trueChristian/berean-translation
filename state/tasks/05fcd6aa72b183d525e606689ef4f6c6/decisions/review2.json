@@ -1,0 +1,14 @@
+{
+  "findings": [
+    {
+      "location": "HTML, paragraph beginning «حين سمعت ديني للمرة الأولى»",
+      "severity": "major",
+      "source_quote": "“To say the least I cried and cried the whole tape through, for not only was I not a radiant wife, filled with the joy of the Lord, but I didn’t even love my husband; so I didn’t have a desire to be a radiant wife.”",
+      "suggested_fix": "Replace «فلم أكن زوجة متألقة مملوءة بفرح الرب فحسب، بل لم أكن أحب زوجي أيضًا» with «لم أكن زوجة متألقة مملوءة بفرح الرب، بل إنني لم أكن أحب زوجي أصلًا؛ لذلك لم تكن لديّ رغبة في أن أكون زوجة متألقة».",
+      "translation_quote": "«ولا مبالغة في القول إنني بكيت طوال الشريط؛ فلم أكن زوجة متألقة مملوءة بفرح الرب فحسب، بل لم أكن أحب زوجي أيضًا، ولذلك لم تكن لدي رغبة في أن أكون زوجة متألقة.»"
+    }
+  ],
+  "outcome": "quality_rejection",
+  "reason": null,
+  "stage": "review2"
+}

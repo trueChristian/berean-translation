@@ -1,0 +1,32 @@
+{
+  "received_at": "2027-01-02T05:23:44+00:00",
+  "response": {
+    "content": "{\"findings\":[{\"location\":\"HTML, paragraph beginning «حين سمعت ديني للمرة الأولى»\",\"severity\":\"major\",\"source_quote\":\"“To say the least I cried and cried the whole tape through, for not only was I not a radiant wife, filled with the joy of the Lord, but I didn’t even love my husband; so I didn’t have a desire to be a radiant wife.”\",\"suggested_fix\":\"Replace «فلم أكن زوجة متألقة مملوءة بفرح الرب فحسب، بل لم أكن أحب زوجي أيضًا» with «لم أكن زوجة متألقة مملوءة بفرح الرب، بل إنني لم أكن أحب زوجي أصلًا؛ لذلك لم تكن لديّ رغبة في أن أكون زوجة متألقة».\",\"translation_quote\":\"«ولا مبالغة في القول إنني بكيت طوال الشريط؛ فلم أكن زوجة متألقة مملوءة بفرح الرب فحسب، بل لم أكن أحب زوجي أيضًا، ولذلك لم تكن لدي رغبة في أن أكون زوجة متألقة.»\"}],\"findings_complete\":true,\"passed\":false,\"score\":93}",
+    "content_bytes": 1092,
+    "content_evidence_truncated": false,
+    "content_sha256": "8cb36b80eee06ffd2716e58dad3484dcff20e525c6eba15b897abb0f9b0cef7b",
+    "finish_reason": "stop",
+    "model": "gpt-6-luna",
+    "outcome": "structured_response",
+    "provider_failure": null,
+    "usage": {
+      "completion_tokens": 966,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 701,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 10613,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 9510,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 11579
+    }
+  },
+  "review_attempts": 1,
+  "stage": "review2",
+  "translation_attempts": 2
+}

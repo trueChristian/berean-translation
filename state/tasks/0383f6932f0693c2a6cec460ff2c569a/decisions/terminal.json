@@ -1,0 +1,21 @@
+{
+  "findings": [
+    {
+      "location": "Article, paragraph beginning « Je vais donc commencer par mon enfance », sentence about the family’s background",
+      "severity": "minor",
+      "source_quote": "“we were not plain people”",
+      "suggested_fix": "Préciser le sens de « plain people » dans ce contexte, par exemple : « nous ne faisions pas partie des communautés anabaptistes aux vêtements simples »",
+      "translation_quote": "« nous n’étions pas des gens “à part” »"
+    },
+    {
+      "location": "Article, paragraph beginning « Après la naissance de Nadia », passage sur les cassettes",
+      "severity": "minor",
+      "source_quote": "“I took one look at them […] (I was looking at Denny’s family picture).”",
+      "suggested_fix": "Faire comprendre que la narratrice juge l’apparence de la famille sur la photo, par exemple : « J’ai jeté un coup d’œil à la photo de famille de Denny et j’ai dit à Cliff de rendre les cassettes… »",
+      "translation_quote": "« Je les ai regardées et j’ai dit à Cliff de les rendre […] (je regardais la photo de famille de Denny). »"
+    }
+  ],
+  "outcome": "complete",
+  "reason": null,
+  "stage": "terminal"
+}

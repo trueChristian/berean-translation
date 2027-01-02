@@ -1,0 +1,38 @@
+{
+  "provenance": {
+    "model": "gpt-6-luna",
+    "request_id": "2147ff0f-665f-40b9-b97b-cc5bb346c9a5",
+    "response_id": "chatcmpl-F1lpsc7SQIPLmxajrvQNjXMjmTK7y",
+    "usage": {
+      "completion_tokens": 966,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 701,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 10613,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 9510,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 11579
+    }
+  },
+  "received_at": "2027-01-02T05:23:44+00:00",
+  "result": {
+    "findings": [
+      {
+        "location": "HTML, paragraph beginning «حين سمعت ديني للمرة الأولى»",
+        "severity": "major",
+        "source_quote": "“To say the least I cried and cried the whole tape through, for not only was I not a radiant wife, filled with the joy of the Lord, but I didn’t even love my husband; so I didn’t have a desire to be a radiant wife.”",
+        "suggested_fix": "Replace «فلم أكن زوجة متألقة مملوءة بفرح الرب فحسب، بل لم أكن أحب زوجي أيضًا» with «لم أكن زوجة متألقة مملوءة بفرح الرب، بل إنني لم أكن أحب زوجي أصلًا؛ لذلك لم تكن لديّ رغبة في أن أكون زوجة متألقة».",
+        "translation_quote": "«ولا مبالغة في القول إنني بكيت طوال الشريط؛ فلم أكن زوجة متألقة مملوءة بفرح الرب فحسب، بل لم أكن أحب زوجي أيضًا، ولذلك لم تكن لدي رغبة في أن أكون زوجة متألقة.»"
+      }
+    ],
+    "findings_complete": true,
+    "passed": false,
+    "score": 93
+  }
+}
