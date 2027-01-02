@@ -1,0 +1,52 @@
+{
+  "provenance": {
+    "model": "gpt-6-luna",
+    "request_id": "4c297a21-e418-4300-bc57-0c96e9dc8a71",
+    "response_id": "chatcmpl-F1szAoYdQTWJ09buHNfCo0ECn3baJ",
+    "usage": {
+      "completion_tokens": 1133,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 646,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 13236,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 12133,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 14369
+    }
+  },
+  "received_at": "2027-01-02T13:06:48+00:00",
+  "result": {
+    "findings": [
+      {
+        "location": "Article paragraph beginning “我们难道不能诚实地看看自己所处的时代吗？” (Hebrews 12:1 quotation)",
+        "severity": "major",
+        "source_quote": "“Let us lay aside every weight, and the sin which doth so easily beset us, and let us run with patience the race that is set before us.”",
+        "suggested_fix": "将引文改为仅对应原文所引部分：“就当放下各样的重担，脱去容易缠累我们的罪，存心忍耐，奔那摆在我们前头的路程。”删除“我们既有这许多的见证人，如同云彩围着我们”。",
+        "translation_quote": "“我们既有这许多的见证人，如同云彩围着我们，就当放下各样的重担，脱去容易缠累我们的罪，存心忍耐，奔那摆在我们前头的路程。”"
+      },
+      {
+        "location": "Article paragraph beginning “我们该只是试着驯服这个怪物吗？” (Romans 13:14 quotation)",
+        "severity": "major",
+        "source_quote": "“make not provision for the flesh, to fulfil the lusts thereof.”",
+        "suggested_fix": "删除引文中原文未包含的“总要披戴主耶稣基督，”；保留“不要为肉体安排，去放纵私欲。”",
+        "translation_quote": "“总要披戴主耶稣基督，不要为肉体安排，去放纵私欲。”"
+      },
+      {
+        "location": "Article paragraph beginning “接下来，我们得正视愚昧的问题。” (Job 15:2-4 quotation)",
+        "severity": "major",
+        "source_quote": "“Yea, thou castest off fear, and restrainest prayer before God.”",
+        "suggested_fix": "将“在神面前阻止敬虔”改为表达“在神面前阻止祷告”的译文，例如“在神面前阻止祷告”。",
+        "translation_quote": "“你使敬畏废弃，在神面前阻止敬虔。”"
+      }
+    ],
+    "findings_complete": true,
+    "passed": false,
+    "score": 91
+  }
+}

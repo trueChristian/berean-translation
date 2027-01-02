@@ -1,0 +1,14 @@
+{
+  "findings": [
+    {
+      "location": "«Kjærlighetens kraft», første setning etter overskriften",
+      "severity": "major",
+      "source_quote": "He openeth not the house of his prisoners.",
+      "suggested_fix": "Han setter ikke fangene sine fri.",
+      "translation_quote": "Han åpner ikke huset for fangene sine."
+    }
+  ],
+  "outcome": "not_ready",
+  "reason": "Final review failed; a recovery continuation must pass admission",
+  "stage": "terminal"
+}

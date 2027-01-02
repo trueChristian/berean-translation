@@ -1,0 +1,14 @@
+{
+  "findings": [
+    {
+      "location": "פסקאות 3 ו-5",
+      "severity": "major",
+      "source_quote": "“we were not plain people” / “who was from a plain background”",
+      "suggested_fix": "בפסקה 3: החליפו את ״לא היינו אנשים פשוטים״ בניסוח שמבהיר שלא השתייכו לקהילות המנוניטיות של אנשי הלבוש הפשוט, למשל ״לא השתייכנו לזרם המנוניטי של אנשי הלבוש הפשוט״. בפסקה 5: החליפו את ״רקע של אנשים פשוטים״ ב״רקע מנוניטי של אנשי הלבוש הפשוט״.",
+      "translation_quote": "״לא היינו אנשים פשוטים״ / ״שבא מרקע של אנשים פשוטים״"
+    }
+  ],
+  "outcome": "quality_rejection",
+  "reason": null,
+  "stage": "review2"
+}

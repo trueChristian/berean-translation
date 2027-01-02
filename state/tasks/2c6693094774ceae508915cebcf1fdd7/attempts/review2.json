@@ -1,0 +1,32 @@
+{
+  "received_at": "2027-01-02T13:06:48+00:00",
+  "response": {
+    "content": "{\"findings\":[{\"location\":\"HTML, paragraph beginning « Si nous vivons dans la crainte de Dieu »\",\"severity\":\"major\",\"source_quote\":\"« nous serons prêts à affronter les épreuves que Jésus a annoncées » corresponds to “we will be ready to face the trouble that Jesus faced”\",\"suggested_fix\":\"Remplacer « les épreuves que Jésus a annoncées » par « les épreuves auxquelles Jésus a fait face » pour préserver le sens du texte source.\",\"translation_quote\":\"« nous serons prêts à affronter les épreuves que Jésus a annoncées »\"},{\"location\":\"HTML, citation de Matthieu 24:42-44, première phrase\",\"severity\":\"minor\",\"source_quote\":\"“for ye know not what hour your Lord doth come”\",\"suggested_fix\":\"Remplacer « quel jour votre Seigneur viendra » par « à quelle heure votre Seigneur viendra » afin de conserver l’unité de temps imprimée dans la citation.\",\"translation_quote\":\"« puisque vous ne savez pas quel jour votre Seigneur viendra »\"}],\"findings_complete\":true,\"passed\":false,\"score\":92}",
+    "content_bytes": 1029,
+    "content_evidence_truncated": false,
+    "content_sha256": "f1d3eabee1bc41b586910985de5ccc4ca5ca6a3727554ec6c5dd3a28046e67fc",
+    "finish_reason": "stop",
+    "model": "gpt-6-luna",
+    "outcome": "structured_response",
+    "provider_failure": null,
+    "usage": {
+      "completion_tokens": 909,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 660,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 8147,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 7044,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 9056
+    }
+  },
+  "review_attempts": 1,
+  "stage": "review2",
+  "translation_attempts": 2
+}

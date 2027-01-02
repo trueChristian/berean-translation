@@ -5,7 +5,6 @@
   "autonomous_recovery": false,
   "base_html_sha256": null,
   "base_metadata_sha256": null,
-  "batch": "ef5a26b6bacc4ca7aa815dee270a6cff",
   "campaign": "auto-7f0add8bfa4ecf4ec6308491de7831ded60fcebf1cb236c30e037d82d1553f61",
   "created_at": "2026-12-04T12:38:25+00:00",
   "events": [
@@ -48,18 +47,40 @@
         },
         "total_tokens": 4156
       }
+    },
+    {
+      "model": "gpt-6-luna",
+      "stage": "review2",
+      "usage": {
+        "completion_tokens": 422,
+        "completion_tokens_details": {
+          "accepted_prediction_tokens": 0,
+          "audio_tokens": 0,
+          "reasoning_tokens": 334,
+          "rejected_prediction_tokens": 0
+        },
+        "prompt_tokens": 3163,
+        "prompt_tokens_details": {
+          "audio_tokens": 0,
+          "cache_write_tokens": 2060,
+          "cached_tokens": 1100
+        },
+        "total_tokens": 3585
+      }
     }
   ],
-  "failure_kind": "structured_response",
+  "failure": "Final review failed; a recovery continuation must pass admission",
+  "failure_kind": "quality_rejection",
   "findings": [
     {
-      "location": "HTML/metadata contract",
-      "severity": "critical",
-      "source_quote": "",
-      "suggested_fix": "HTML structure, IDs, links, or immutable attributes changed; first difference at signature[65]: source /article[1]/p[1]/br[61] ('start', 'br', ()); translation /article[1]/p[1] ('end', 'p')",
-      "translation_quote": ""
+      "location": "Poème, ligne « He ate with publicans »",
+      "severity": "major",
+      "source_quote": "He ate with publicans",
+      "suggested_fix": "Il a mangé avec les collecteurs d’impôts",
+      "translation_quote": "Il a mangé avec les péagers"
     }
   ],
+  "finished_at": "2027-01-02T13:06:48+00:00",
   "id": "3a14103e35c54acbffc6b492ed501b96",
   "issue_id": "445343a4-be17-4610-a1af-e3e197cb048d",
   "language": "fra",
@@ -148,9 +169,11 @@
     }
   },
   "protected": false,
+  "quality_score": 94,
   "rejection_reason": "Audit the full candidate against the authoritative English and substantiate each finding",
   "review_attempts": 1,
   "review_model": "gpt-6-luna",
+  "review_model_actual": "gpt-6-luna",
   "source_snapshot": "state/sources/d1c69b8b64fbb6bd3d477e086e88633ba79ca336e98de3ebc4b4e70183142779.json",
   "stage": "review2",
   "stage_budget": {
@@ -166,7 +189,7 @@
     "total_reserved_usd": 0.086534,
     "version": 1
   },
-  "status": "in_batch",
+  "status": "not_ready",
   "translation_attempts": 2,
   "translation_key": "aad921ec68edfd469d75ca4d175beab0aade592bea3897f2be6f02b4ace663fd",
   "translation_model_actual": "gpt-6-luna"

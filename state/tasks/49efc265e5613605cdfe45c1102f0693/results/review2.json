@@ -1,0 +1,38 @@
+{
+  "provenance": {
+    "model": "gpt-6-luna",
+    "request_id": "c17a06b7-7f31-4099-8c5d-3264b14136f0",
+    "response_id": "chatcmpl-F1sx3XA6DM1vIBR9ikb2LsPu9XB0E",
+    "usage": {
+      "completion_tokens": 856,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 756,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 10408,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 9305,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 11264
+    }
+  },
+  "received_at": "2027-01-02T13:06:49+00:00",
+  "result": {
+    "findings": [
+      {
+        "location": "«Kjærlighetens kraft», første setning etter overskriften",
+        "severity": "major",
+        "source_quote": "He openeth not the house of his prisoners.",
+        "suggested_fix": "Han setter ikke fangene sine fri.",
+        "translation_quote": "Han åpner ikke huset for fangene sine."
+      }
+    ],
+    "findings_complete": true,
+    "passed": false,
+    "score": 96
+  }
+}

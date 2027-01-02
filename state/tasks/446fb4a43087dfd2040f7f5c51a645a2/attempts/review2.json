@@ -1,0 +1,32 @@
+{
+  "received_at": "2027-01-02T13:06:49+00:00",
+  "response": {
+    "content": "{\"findings\":[{\"location\":\"Paragraph beginning “Should we just try to tame this monster?”\",\"severity\":\"major\",\"source_quote\":\"“make not provision for the flesh, to fulfil the lusts thereof.”\",\"suggested_fix\":\"Replace the quotation with: <em>״אל תספקו את צורכי הבשר כדי למלא את תאוותיו.״</em>\",\"translation_quote\":\"״אל תדאגו לבשר כדי למלא את תאוותיו.״\"},{\"location\":\"Paragraph beginning “Jesus said,” quoting Mark 4:18–19\",\"severity\":\"major\",\"source_quote\":\"“the deceitfulness of riches”\",\"suggested_fix\":\"Replace ״פיתוי העושר״ with ״מרמת העושר״ to convey the source’s meaning of riches deceiving people.\",\"translation_quote\":\"״פיתוי העושר״\"}],\"findings_complete\":true,\"passed\":false,\"score\":92}",
+    "content_bytes": 813,
+    "content_evidence_truncated": false,
+    "content_sha256": "634e61e816a43fe8ef9db6d3ecee8c69b77c4a1fc192a4b9ae352138192cbd03",
+    "finish_reason": "stop",
+    "model": "gpt-6-luna",
+    "outcome": "structured_response",
+    "provider_failure": null,
+    "usage": {
+      "completion_tokens": 989,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 777,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 13790,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 12687,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 14779
+    }
+  },
+  "review_attempts": 1,
+  "stage": "review2",
+  "translation_attempts": 2
+}

@@ -1,0 +1,21 @@
+{
+  "findings": [
+    {
+      "location": "HTML, paragraph beginning « Si nous vivons dans la crainte de Dieu »",
+      "severity": "major",
+      "source_quote": "« nous serons prêts à affronter les épreuves que Jésus a annoncées » corresponds to “we will be ready to face the trouble that Jesus faced”",
+      "suggested_fix": "Remplacer « les épreuves que Jésus a annoncées » par « les épreuves auxquelles Jésus a fait face » pour préserver le sens du texte source.",
+      "translation_quote": "« nous serons prêts à affronter les épreuves que Jésus a annoncées »"
+    },
+    {
+      "location": "HTML, citation de Matthieu 24:42-44, première phrase",
+      "severity": "minor",
+      "source_quote": "“for ye know not what hour your Lord doth come”",
+      "suggested_fix": "Remplacer « quel jour votre Seigneur viendra » par « à quelle heure votre Seigneur viendra » afin de conserver l’unité de temps imprimée dans la citation.",
+      "translation_quote": "« puisque vous ne savez pas quel jour votre Seigneur viendra »"
+    }
+  ],
+  "outcome": "not_ready",
+  "reason": "Final review failed; a recovery continuation must pass admission",
+  "stage": "terminal"
+}

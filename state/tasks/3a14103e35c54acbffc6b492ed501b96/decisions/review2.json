@@ -1,0 +1,14 @@
+{
+  "findings": [
+    {
+      "location": "Poème, ligne « He ate with publicans »",
+      "severity": "major",
+      "source_quote": "He ate with publicans",
+      "suggested_fix": "Il a mangé avec les collecteurs d’impôts",
+      "translation_quote": "Il a mangé avec les péagers"
+    }
+  ],
+  "outcome": "quality_rejection",
+  "reason": null,
+  "stage": "review2"
+}

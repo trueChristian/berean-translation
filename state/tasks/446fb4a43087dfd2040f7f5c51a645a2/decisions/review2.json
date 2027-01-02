@@ -1,0 +1,21 @@
+{
+  "findings": [
+    {
+      "location": "Paragraph beginning “Should we just try to tame this monster?”",
+      "severity": "major",
+      "source_quote": "“make not provision for the flesh, to fulfil the lusts thereof.”",
+      "suggested_fix": "Replace the quotation with: <em>״אל תספקו את צורכי הבשר כדי למלא את תאוותיו.״</em>",
+      "translation_quote": "״אל תדאגו לבשר כדי למלא את תאוותיו.״"
+    },
+    {
+      "location": "Paragraph beginning “Jesus said,” quoting Mark 4:18–19",
+      "severity": "major",
+      "source_quote": "“the deceitfulness of riches”",
+      "suggested_fix": "Replace ״פיתוי העושר״ with ״מרמת העושר״ to convey the source’s meaning of riches deceiving people.",
+      "translation_quote": "״פיתוי העושר״"
+    }
+  ],
+  "outcome": "quality_rejection",
+  "reason": null,
+  "stage": "review2"
+}
