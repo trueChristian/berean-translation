@@ -5,7 +5,6 @@
   "autonomous_recovery": false,
   "base_html_sha256": null,
   "base_metadata_sha256": null,
-  "batch": "60b719ef08154b449b8dc9256f3de217",
   "campaign": "auto-7f0add8bfa4ecf4ec6308491de7831ded60fcebf1cb236c30e037d82d1553f61",
   "created_at": "2026-12-04T12:38:24+00:00",
   "events": [
@@ -28,10 +27,39 @@
         },
         "total_tokens": 8975
       }
+    },
+    {
+      "model": "gpt-6-luna",
+      "stage": "review1",
+      "usage": {
+        "completion_tokens": 932,
+        "completion_tokens_details": {
+          "accepted_prediction_tokens": 0,
+          "audio_tokens": 0,
+          "reasoning_tokens": 776,
+          "rejected_prediction_tokens": 0
+        },
+        "prompt_tokens": 9300,
+        "prompt_tokens_details": {
+          "audio_tokens": 0,
+          "cache_write_tokens": 8197,
+          "cached_tokens": 1100
+        },
+        "total_tokens": 10232
+      }
     }
   ],
   "failure_kind": "structured_response",
-  "findings": [],
+  "findings": [
+    {
+      "location": "Paragraf setelah heading “Pelayanan yang Paling-paling Menipu”",
+      "severity": "minor",
+      "source_quote": "“a holy, pure, without wax, (sincere) ministry”",
+      "suggested_fix": "Ganti “tanpa lilin (tulus)” dengan “tulus” atau “tanpa kepalsuan (tulus)” agar makna “without wax” yang dijelaskan sebagai “sincere” tersampaikan secara alami.",
+      "translation_quote": "“pelayanan yang kudus, murni, tanpa lilin (tulus)”"
+    }
+  ],
+  "finished_at": "2027-01-02T10:26:18+00:00",
   "id": "291348b8835abadfd3ef2081cfefbd98",
   "issue_id": "3fba45ba-eb36-49bf-9272-4767bc5087d3",
   "language": "ind",
@@ -120,9 +148,11 @@
     }
   },
   "protected": false,
+  "quality_score": 97,
   "rejection_reason": "Audit the full candidate against the authoritative English and substantiate each finding",
   "review_attempts": 1,
   "review_model": "gpt-6-luna",
+  "review_model_actual": "gpt-6-luna",
   "source_snapshot": "state/sources/b2d2e7ad773ba6fc6634d4d36179aaf23eedd332eeda906ac1d98937e5b48a8e.json",
   "stage": "review1",
   "stage_budget": {
@@ -138,7 +168,7 @@
     "total_reserved_usd": 0.090625,
     "version": 1
   },
-  "status": "in_batch",
+  "status": "complete",
   "translation_attempts": 1,
   "translation_key": "1d314548d00d8db05349b8e9f8d2e2c38838f103ffde5f602ba5be829de952bf",
   "translation_model_actual": "gpt-6-luna"

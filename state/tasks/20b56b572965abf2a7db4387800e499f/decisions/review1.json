@@ -1,0 +1,21 @@
+{
+  "findings": [
+    {
+      "location": "Paragraph beginning „זה כמו עוזא והארון”",
+      "severity": "major",
+      "source_quote": "“They had the ark on the cart, with the oxen pulling.”",
+      "suggested_fix": "Replace „השוררים משכו אותה” with „השׁוורים משכו אותה” (or „השוורים משכו את העגלה”).",
+      "translation_quote": "„הם הניחו את הארון על העגלה, והשוררים משכו אותה.”"
+    },
+    {
+      "location": "Paragraph beginning „„מועיל” היא אחת המילים”",
+      "severity": "major",
+      "source_quote": "“When I worked for an electric company, we had people called ‘expediters,’ a word which comes from the word ‘expedient.’”",
+      "suggested_fix": "Preserve the English term whose wordplay the explanation depends on; for example: „כשעבדתי בחברת חשמל היו לנו עובדים שנקראו ‘expediters’ — מונח שמקורו במילה ‘expedient’.”",
+      "translation_quote": "„כשעבדתי בחברת חשמל היו לנו עובדים שנקראו ‘מתאמי ביצוע’, מונח שמקורו במילה ‘מועיל’.”"
+    }
+  ],
+  "outcome": "quality_rejection",
+  "reason": null,
+  "stage": "review1"
+}

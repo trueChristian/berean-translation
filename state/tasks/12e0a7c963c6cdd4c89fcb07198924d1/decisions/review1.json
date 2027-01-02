@@ -1,0 +1,14 @@
+{
+  "findings": [
+    {
+      "location": "HTML, список, пункт 2",
+      "severity": "minor",
+      "source_quote": "“This is an absolute right in the kingdom of God”",
+      "suggested_fix": "Заменить «Это неотъемлемое право в Царстве Божьем» на «Это безусловное право в Царстве Божьем», чтобы сохранить значение «absolute».",
+      "translation_quote": "«Это неотъемлемое право в Царстве Божьем»"
+    }
+  ],
+  "outcome": "quality_pass",
+  "reason": null,
+  "stage": "review1"
+}

@@ -1,0 +1,38 @@
+{
+  "provenance": {
+    "model": "gpt-6-luna",
+    "request_id": "8584dee1-75cc-4359-923a-d1254767ee5a",
+    "response_id": "chatcmpl-F1qYyK5BZ0Rk78i32KLaH3BsJM8ws",
+    "usage": {
+      "completion_tokens": 674,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 563,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 11185,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 10082,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 11859
+    }
+  },
+  "received_at": "2027-01-02T10:26:09+00:00",
+  "result": {
+    "findings": [
+      {
+        "location": "दूसरा साइप्रियन उद्धरण",
+        "severity": "minor",
+        "source_quote": "He has renewed us by the quickening of His blood",
+        "suggested_fix": "उसने अपने लहू के जीवनदायी प्रभाव से हमें नया किया है",
+        "translation_quote": "उसने अपने लहू के जीवनदायी प्रभाव से हमारा नया जीवन किया है"
+      }
+    ],
+    "findings_complete": true,
+    "passed": true,
+    "score": 99
+  }
+}

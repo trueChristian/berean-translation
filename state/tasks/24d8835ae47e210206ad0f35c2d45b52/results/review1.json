@@ -1,0 +1,38 @@
+{
+  "provenance": {
+    "model": "gpt-6-luna",
+    "request_id": "b33e809b-ea0e-4601-820c-cac1f151b271",
+    "response_id": "chatcmpl-F1qYy9A9SPTJV1uGcCOeWcIXdainb",
+    "usage": {
+      "completion_tokens": 450,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 332,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 3876,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 2773,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 4326
+    }
+  },
+  "received_at": "2027-01-02T10:26:15+00:00",
+  "result": {
+    "findings": [
+      {
+        "location": "正文，财务报告段落",
+        "severity": "minor",
+        "source_quote": "I sincerely thank each one of you who have helped in any way with the work here.",
+        "suggested_fix": "我衷心感谢你们每一位以任何方式帮助这里事工的人。",
+        "translation_quote": "我衷心感谢你们每一位以任何方式帮助这里工作的弟兄姊妹。"
+      }
+    ],
+    "findings_complete": true,
+    "passed": true,
+    "score": 98
+  }
+}

@@ -1,0 +1,38 @@
+{
+  "provenance": {
+    "model": "gpt-6-luna",
+    "request_id": "3e648953-1395-4f3a-8e6d-17e172d02d14",
+    "response_id": "chatcmpl-F1qYxV4e9T1DoUflmd3ccPUU0mbcK",
+    "usage": {
+      "completion_tokens": 602,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 452,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 2503,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 1400,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 3105
+    }
+  },
+  "received_at": "2027-01-02T10:26:05+00:00",
+  "result": {
+    "findings": [
+      {
+        "location": "Ordered list item 1; second blockquote",
+        "severity": "major",
+        "source_quote": "“Death to self.” / “that among these are Death to self”",
+        "suggested_fix": "Replace the phrase in both locations with “اپنی خودی کو موت دینا” (for example, “اپنی خودی کو موت دیں” in the list and “اپنی خودی کو موت دینا” in the quotation), preserving the existing HTML structure.",
+        "translation_quote": "“اپنی ذات کے لیے مر جائیں” / “اپنی ذات کے لیے مر جانا”"
+      }
+    ],
+    "findings_complete": true,
+    "passed": false,
+    "score": 92
+  }
+}

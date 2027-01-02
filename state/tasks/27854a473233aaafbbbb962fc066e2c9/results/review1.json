@@ -1,0 +1,38 @@
+{
+  "provenance": {
+    "model": "gpt-6-luna",
+    "request_id": "d8fe2aad-aed7-48f4-9176-5c50aac12982",
+    "response_id": "chatcmpl-F1qYyeApchqYXGdeIIpfLKslYPNdU",
+    "usage": {
+      "completion_tokens": 841,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 701,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 6079,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 4976,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 6920
+    }
+  },
+  "received_at": "2027-01-02T10:26:17+00:00",
+  "result": {
+    "findings": [
+      {
+        "location": "HTML, paragraph beginning “Många av oss har gått igenom svåra tider”",
+        "severity": "minor",
+        "source_quote": "“I have caught a lot of tears the last few years”",
+        "suggested_fix": "Byt “fångat upp många tårar” mot exempelvis “tagit emot många tårar” för ett naturligare svenskt uttryck.",
+        "translation_quote": "“De senaste åren har jag fångat upp många tårar”"
+      }
+    ],
+    "findings_complete": true,
+    "passed": true,
+    "score": 99
+  }
+}

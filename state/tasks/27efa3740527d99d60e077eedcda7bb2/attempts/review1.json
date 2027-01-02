@@ -1,0 +1,32 @@
+{
+  "received_at": "2027-01-02T10:26:17+00:00",
+  "response": {
+    "content": "{\"findings\":[{\"location\":\"HTML, first blockquote, manager’s response\",\"severity\":\"major\",\"source_quote\":\"“I was told firmly by the manager ... ‘We are a conservative Christian store and we don’t take sides; having American flags does that.’ He echoed what the female cashier said”\",\"suggested_fix\":\"Change “A gerente me disse com firmeza” to “O gerente me disse com firmeza” and “Ela repetiu” to “Ele repetiu” to preserve the manager’s male pronouns in the source.\",\"translation_quote\":\"“A gerente me disse com firmeza ... ‘Somos uma loja cristã conservadora e não tomamos partido; ter bandeiras americanas seria tomar partido.’” / “Ela repetiu o que a caixa havia dito”\"}],\"findings_complete\":true,\"passed\":false,\"score\":93}",
+    "content_bytes": 769,
+    "content_evidence_truncated": false,
+    "content_sha256": "5f696e42922029bca7de3399c9a366ce77852334bb9dd46d7e4b4602887fa3b2",
+    "finish_reason": "stop",
+    "model": "gpt-6-luna",
+    "outcome": "structured_response",
+    "provider_failure": null,
+    "usage": {
+      "completion_tokens": 699,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 512,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 4057,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 2954,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 4756
+    }
+  },
+  "review_attempts": 1,
+  "stage": "review1",
+  "translation_attempts": 1
+}

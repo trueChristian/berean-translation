@@ -1,0 +1,32 @@
+{
+  "received_at": "2027-01-02T10:26:04+00:00",
+  "response": {
+    "content": "{\"findings\":[{\"location\":\"Aya ya mwisho\",\"severity\":\"major\",\"source_quote\":\"If only the church would have the dedication and persistence that commercial America has, we could circle the globe with the Gospel many times over.\",\"suggested_fix\":\"Laiti kanisa lingekuwa na bidii na ustahimilivu kama ule wa Marekani ya kibiashara, tungeweza kuizunguka dunia na Injili mara nyingi sana.\",\"translation_quote\":\"Laiti kanisa lingekuwa na bidii na ustahimilivu kama ule wa biashara ya kibiashara ya Marekani, tungeweza kuizunguka dunia na Injili mara nyingi sana.\"},{\"location\":\"Aya ya mwisho\",\"severity\":\"major\",\"source_quote\":\"God give us a burden for the lost that surpasses that of American consumerism!\",\"suggested_fix\":\"Mungu atupe mzigo kwa ajili ya waliopotea unaozidi ule wa utamaduni wa Marekani wa kutumia bidhaa!\",\"translation_quote\":\"Mungu atupe mzigo kwa ajili ya waliopotea unaozidi ule wa ubinafsi wa matumizi ya bidhaa wa Marekani!\"}],\"findings_complete\":true,\"passed\":false,\"score\":91}",
+    "content_bytes": 994,
+    "content_evidence_truncated": false,
+    "content_sha256": "5b83b31d22fa40fc32af3fce1df8058903bb9b8801ec0f225ac906002bfd5792",
+    "finish_reason": "stop",
+    "model": "gpt-6-luna",
+    "outcome": "structured_response",
+    "provider_failure": null,
+    "usage": {
+      "completion_tokens": 246,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 0,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 2447,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 1344,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 2693
+    }
+  },
+  "review_attempts": 1,
+  "stage": "review1",
+  "translation_attempts": 1
+}

@@ -1,0 +1,38 @@
+{
+  "provenance": {
+    "model": "gpt-6-luna",
+    "request_id": "722509e7-5086-488b-a7c8-29dbd6c80d4a",
+    "response_id": "chatcmpl-F1qYxIt9k9jMd2Ccjc9tlYgmRo8S3",
+    "usage": {
+      "completion_tokens": 898,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 757,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 7107,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 6004,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 8005
+    }
+  },
+  "received_at": "2027-01-02T10:26:05+00:00",
+  "result": {
+    "findings": [
+      {
+        "location": "Paragraph 7",
+        "severity": "major",
+        "source_quote": "If I as a father am not drawn to my children, like Christ is to us, is it not sin?",
+        "suggested_fix": "אם אני כאב איני חש קרבה לילדיי, כפי שהמשיח חש כלפינו, האם אין זה חטא?",
+        "translation_quote": "אם אני כאב אינני חש משיכה אל ילדיי כפי שיש למשיח כלפינו, האם אין זה חטא?"
+      }
+    ],
+    "findings_complete": true,
+    "passed": false,
+    "score": 93
+  }
+}

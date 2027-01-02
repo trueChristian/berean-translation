@@ -1,0 +1,38 @@
+{
+  "provenance": {
+    "model": "gpt-6-luna",
+    "request_id": "eaf0b930-f5cd-409c-9be1-a4d7fd736cbb",
+    "response_id": "chatcmpl-F1qYyfvb2bNpYVyQZYUulSvwIQU1K",
+    "usage": {
+      "completion_tokens": 610,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 504,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 2429,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 1326,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 3039
+    }
+  },
+  "received_at": "2027-01-02T10:26:14+00:00",
+  "result": {
+    "findings": [
+      {
+        "location": "Paragraf penutup",
+        "severity": "minor",
+        "source_quote": "“the galling chains of Satan”",
+        "suggested_fix": "Ganti “Satan” dengan “Setan” agar sesuai dengan bentuk nama yang lazim dalam bahasa Indonesia: “rantai-rantai berat Setan”.",
+        "translation_quote": "“rantai-rantai berat Satan”"
+      }
+    ],
+    "findings_complete": true,
+    "passed": true,
+    "score": 99
+  }
+}

@@ -1,0 +1,14 @@
+{
+  "findings": [
+    {
+      "location": "Reader letter from Pennsylvania, sentence beginning «Γιατί οι ανθρώπινες γνώμες σας…»",
+      "severity": "major",
+      "source_quote": "Why are your human opinions keeping you from moving on with God…",
+      "suggested_fix": "Γιατί οι ανθρώπινες γνώμες σας σας εμποδίζουν να προχωρήσετε με τον Θεό…",
+      "translation_quote": "Γιατί οι ανθρώπινες γνώμες σας με εμποδίζουν να προχωρήσω με τον Θεό…"
+    }
+  ],
+  "outcome": "quality_rejection",
+  "reason": null,
+  "stage": "review1"
+}

@@ -5,7 +5,6 @@
   "autonomous_recovery": false,
   "base_html_sha256": null,
   "base_metadata_sha256": null,
-  "batch": "60b719ef08154b449b8dc9256f3de217",
   "campaign": "auto-7f0add8bfa4ecf4ec6308491de7831ded60fcebf1cb236c30e037d82d1553f61",
   "created_at": "2026-12-04T12:38:23+00:00",
   "events": [
@@ -28,10 +27,38 @@
         },
         "total_tokens": 21237
       }
+    },
+    {
+      "model": "gpt-6-luna",
+      "stage": "review1",
+      "usage": {
+        "completion_tokens": 1059,
+        "completion_tokens_details": {
+          "accepted_prediction_tokens": 0,
+          "audio_tokens": 0,
+          "reasoning_tokens": 935,
+          "rejected_prediction_tokens": 0
+        },
+        "prompt_tokens": 21552,
+        "prompt_tokens_details": {
+          "audio_tokens": 0,
+          "cache_write_tokens": 20449,
+          "cached_tokens": 1100
+        },
+        "total_tokens": 22611
+      }
     }
   ],
   "failure_kind": "structured_response",
-  "findings": [],
+  "findings": [
+    {
+      "location": "HTML, paragraph beginning «¡Por amor a Dios…»",
+      "severity": "major",
+      "source_quote": "Dread them as you would a devouring fire, or a destroying plague",
+      "suggested_fix": "Témanlos como temerían un fuego devorador o una plaga destructora",
+      "translation_quote": "Témannos como temerían un fuego devorador o una plaga destructora"
+    }
+  ],
   "id": "1ffcd8c0aa5b6d830a795a096ca5f3e4",
   "issue_id": "366e9292-c1d1-4599-a047-8f440f0b65c0",
   "language": "spa",
@@ -120,11 +147,13 @@
     }
   },
   "protected": false,
+  "quality_score": 94,
   "rejection_reason": "Audit the full candidate against the authoritative English and substantiate each finding",
   "review_attempts": 1,
   "review_model": "gpt-6-luna",
+  "review_model_actual": "gpt-6-luna",
   "source_snapshot": "state/sources/3a061aaf82b0d660c28e6d27ceaea3a636d849824987f79847bd10e810ed5278.json",
-  "stage": "review1",
+  "stage": "correct",
   "stage_budget": {
     "initial_stage": "translate",
     "max_candidate_bytes": 120000,
@@ -138,7 +167,7 @@
     "total_reserved_usd": 0.137249,
     "version": 1
   },
-  "status": "in_batch",
+  "status": "queued",
   "translation_attempts": 1,
   "translation_key": "dfe3b5f800ee5632acebcf447a2dc924628e9725141cce0d21cdce45239d3c54",
   "translation_model_actual": "gpt-6-luna"

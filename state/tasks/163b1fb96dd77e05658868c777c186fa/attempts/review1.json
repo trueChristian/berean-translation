@@ -1,0 +1,32 @@
+{
+  "received_at": "2027-01-02T10:26:08+00:00",
+  "response": {
+    "content": "{\"findings\":[{\"location\":\"1 John 3:1–3 quotation\",\"severity\":\"minor\",\"source_quote\":\"“that we should be called the sons of God: therefore the world knoweth us not”\",\"suggested_fix\":\"Make the causal link explicit, for example: «کہ ہم خدا کے فرزند کہلائیں؛ اسی لیے دنیا ہمیں نہیں جانتی، کیونکہ اُس نے اُسے بھی نہیں جانا۔»\",\"translation_quote\":\"«کہ ہم خدا کے فرزند کہلائیں؛ اور ہم ہیں بھی۔ دنیا ہمیں نہیں جانتی، کیونکہ اُس نے اُسے بھی نہیں جانا۔»\"},{\"location\":\"Paragraph beginning “And if the society wakes up”\",\"severity\":\"minor\",\"source_quote\":\"“if the society wakes up and gets converted”\",\"suggested_fix\":\"Clarify that the society turns to Christian faith, for example: «اور اگر معاشرہ بیدار ہو کر مسیحی ایمان قبول کر لے، تو پھر ہم بھی معاشرے جیسے ہی ہوں گے۔»\",\"translation_quote\":\"«اور اگر معاشرہ بیدار ہو کر تبدیل ہو جائے، تو پھر ہم بھی معاشرے جیسے ہی ہوں گے۔»\"}],\"findings_complete\":true,\"passed\":true,\"score\":96}",
+    "content_bytes": 1221,
+    "content_evidence_truncated": false,
+    "content_sha256": "c31d4617936d656b0516e394e2a4301ec9f41b8d2c4dfa961e7bdf915dd1565e",
+    "finish_reason": "stop",
+    "model": "gpt-6-luna",
+    "outcome": "structured_response",
+    "provider_failure": null,
+    "usage": {
+      "completion_tokens": 1232,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 962,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 11489,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 10386,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 12721
+    }
+  },
+  "review_attempts": 1,
+  "stage": "review1",
+  "translation_attempts": 1
+}

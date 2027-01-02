@@ -1,0 +1,14 @@
+{
+  "findings": [
+    {
+      "location": "第九段，描述波士顿事工的三位好友",
+      "severity": "major",
+      "source_quote": "A former skinhead, a Harvard graduate, and a nice “normal” guy",
+      "suggested_fix": "改为“一位前光头族、一位哈佛毕业生和一位不错的‘普通人’”，避免把 skinhead 误译成某个党派的成员。",
+      "translation_quote": "一位前光头党成员、一位哈佛毕业生和一位不错的“普通人”"
+    }
+  ],
+  "outcome": "quality_rejection",
+  "reason": null,
+  "stage": "review1"
+}

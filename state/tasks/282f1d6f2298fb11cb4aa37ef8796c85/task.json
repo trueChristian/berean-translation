@@ -5,7 +5,6 @@
   "autonomous_recovery": false,
   "base_html_sha256": null,
   "base_metadata_sha256": null,
-  "batch": "60b719ef08154b449b8dc9256f3de217",
   "campaign": "auto-7f0add8bfa4ecf4ec6308491de7831ded60fcebf1cb236c30e037d82d1553f61",
   "created_at": "2026-12-04T12:38:25+00:00",
   "events": [
@@ -28,10 +27,38 @@
         },
         "total_tokens": 8991
       }
+    },
+    {
+      "model": "gpt-6-luna",
+      "stage": "review1",
+      "usage": {
+        "completion_tokens": 487,
+        "completion_tokens_details": {
+          "accepted_prediction_tokens": 0,
+          "audio_tokens": 0,
+          "reasoning_tokens": 368,
+          "rejected_prediction_tokens": 0
+        },
+        "prompt_tokens": 9284,
+        "prompt_tokens_details": {
+          "audio_tokens": 0,
+          "cache_write_tokens": 8181,
+          "cached_tokens": 1100
+        },
+        "total_tokens": 9771
+      }
     }
   ],
   "failure_kind": "structured_response",
-  "findings": [],
+  "findings": [
+    {
+      "location": "HTML: quote from Genesis 50:15–21, final blockquote",
+      "severity": "major",
+      "source_quote": "And Joseph said unto them, Fear not: for am I in the place of God?",
+      "suggested_fix": "И сказал Иосиф: не бойтесь, разве я на месте Бога?",
+      "translation_quote": "И сказал Иосиф: не бойтесь, ибо я боюсь Бога;"
+    }
+  ],
   "id": "282f1d6f2298fb11cb4aa37ef8796c85",
   "issue_id": "41c5b6cc-f63c-5044-a15f-dd5847aa3f25",
   "language": "rus",
@@ -120,11 +147,13 @@
     }
   },
   "protected": false,
+  "quality_score": 93,
   "rejection_reason": "Audit the full candidate against the authoritative English and substantiate each finding",
   "review_attempts": 1,
   "review_model": "gpt-6-luna",
+  "review_model_actual": "gpt-6-luna",
   "source_snapshot": "state/sources/7195e4d4e41b674b777c6e8c67ba84512c65032baf43341fc379bb9d9a790525.json",
-  "stage": "review1",
+  "stage": "correct",
   "stage_budget": {
     "initial_stage": "translate",
     "max_candidate_bytes": 120000,
@@ -138,7 +167,7 @@
     "total_reserved_usd": 0.090235,
     "version": 1
   },
-  "status": "in_batch",
+  "status": "queued",
   "translation_attempts": 1,
   "translation_key": "8a406518a6379b21ece5b647ff4de0c4d06f27d99e16accc338a50ee84ebdf19",
   "translation_model_actual": "gpt-6-luna"

@@ -1,0 +1,14 @@
+{
+  "findings": [
+    {
+      "location": "Premier bloc de citation, Apocalypse 20:11-15",
+      "severity": "major",
+      "source_quote": "“This is the second death.”",
+      "suggested_fix": "Remplacer par : « C’est la seconde mort. »",
+      "translation_quote": "« C’est la seconde mort, l’étang de feu. »"
+    }
+  ],
+  "outcome": "quality_rejection",
+  "reason": null,
+  "stage": "review1"
+}

@@ -1,0 +1,45 @@
+{
+  "provenance": {
+    "model": "gpt-6-luna",
+    "request_id": "6ec5c9e3-a56e-47fa-9617-9903cdfd4bc0",
+    "response_id": "chatcmpl-F1qYxamOtqKU9klKkJh0ClhA4X0zb",
+    "usage": {
+      "completion_tokens": 596,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 423,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 3863,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 2760,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 4459
+    }
+  },
+  "received_at": "2027-01-02T10:26:10+00:00",
+  "result": {
+    "findings": [
+      {
+        "location": "Image alt text",
+        "severity": "minor",
+        "source_quote": "A seated man reads and writes at a desk beside a window.",
+        "suggested_fix": "एक बैठा हुआ पुरुष खिड़की के पास मेज़ पर पढ़ और लिख रहा है।",
+        "translation_quote": "एक व्यक्ति खिड़की के पास मेज़ पर बैठकर पढ़ और लिख रहा है।"
+      },
+      {
+        "location": "Paragraph 6",
+        "severity": "minor",
+        "source_quote": "By now I am finishing the fourth steno-pad",
+        "suggested_fix": "अब तक मैं चौथा शॉर्टहैंड पैड लगभग पूरा कर रही हूँ",
+        "translation_quote": "अब तक मेरा चौथा शॉर्टहैंड पैड भरने वाला है"
+      }
+    ],
+    "findings_complete": true,
+    "passed": true,
+    "score": 98
+  }
+}

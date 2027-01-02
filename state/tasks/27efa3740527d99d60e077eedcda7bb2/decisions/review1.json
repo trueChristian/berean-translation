@@ -1,0 +1,14 @@
+{
+  "findings": [
+    {
+      "location": "HTML, first blockquote, manager’s response",
+      "severity": "major",
+      "source_quote": "“I was told firmly by the manager ... ‘We are a conservative Christian store and we don’t take sides; having American flags does that.’ He echoed what the female cashier said”",
+      "suggested_fix": "Change “A gerente me disse com firmeza” to “O gerente me disse com firmeza” and “Ela repetiu” to “Ele repetiu” to preserve the manager’s male pronouns in the source.",
+      "translation_quote": "“A gerente me disse com firmeza ... ‘Somos uma loja cristã conservadora e não tomamos partido; ter bandeiras americanas seria tomar partido.’” / “Ela repetiu o que a caixa havia dito”"
+    }
+  ],
+  "outcome": "quality_rejection",
+  "reason": null,
+  "stage": "review1"
+}

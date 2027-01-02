@@ -5,7 +5,6 @@
   "autonomous_recovery": false,
   "base_html_sha256": null,
   "base_metadata_sha256": null,
-  "batch": "60b719ef08154b449b8dc9256f3de217",
   "campaign": "auto-7f0add8bfa4ecf4ec6308491de7831ded60fcebf1cb236c30e037d82d1553f61",
   "created_at": "2026-12-04T12:38:24+00:00",
   "events": [
@@ -28,10 +27,39 @@
         },
         "total_tokens": 5719
       }
+    },
+    {
+      "model": "gpt-6-luna",
+      "stage": "review1",
+      "usage": {
+        "completion_tokens": 852,
+        "completion_tokens_details": {
+          "accepted_prediction_tokens": 0,
+          "audio_tokens": 0,
+          "reasoning_tokens": 701,
+          "rejected_prediction_tokens": 0
+        },
+        "prompt_tokens": 6072,
+        "prompt_tokens_details": {
+          "audio_tokens": 0,
+          "cache_write_tokens": 4969,
+          "cached_tokens": 1100
+        },
+        "total_tokens": 6924
+      }
     }
   ],
   "failure_kind": "structured_response",
-  "findings": [],
+  "findings": [
+    {
+      "location": "Body, paragraph beginning «Jeg tror fullt og fast»; Scripture quotation, footnote 1",
+      "severity": "minor",
+      "source_quote": "“And every branch that beareth fruit, he purgeth it, that it may bring forth more fruit.”",
+      "suggested_fix": "«Hver gren som bærer frukt, renser han, for at den skal bære mer frukt.»",
+      "translation_quote": "«Hver gren på meg som bærer frukt, renser han, for at den skal bære mer frukt.»"
+    }
+  ],
+  "finished_at": "2027-01-02T10:26:06+00:00",
   "id": "11a2b410dbd3184479edbd562d675eac",
   "issue_id": "41c5b6cc-f63c-5044-a15f-dd5847aa3f25",
   "language": "nob",
@@ -120,9 +148,11 @@
     }
   },
   "protected": false,
+  "quality_score": 99,
   "rejection_reason": "Audit the full candidate against the authoritative English and substantiate each finding",
   "review_attempts": 1,
   "review_model": "gpt-6-luna",
+  "review_model_actual": "gpt-6-luna",
   "source_snapshot": "state/sources/8de4eebb3e81b2c1d8cfae9b08b891d58db8ac7b8091801f8ec70f5a0b6df8aa.json",
   "stage": "review1",
   "stage_budget": {
@@ -138,7 +168,7 @@
     "total_reserved_usd": 0.08853,
     "version": 1
   },
-  "status": "in_batch",
+  "status": "complete",
   "translation_attempts": 1,
   "translation_key": "f4361296dae990ee2ce875f55229f8721747698a2122771a44bc197309db5bb0",
   "translation_model_actual": "gpt-6-luna"

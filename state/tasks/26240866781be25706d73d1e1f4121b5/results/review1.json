@@ -1,0 +1,38 @@
+{
+  "provenance": {
+    "model": "gpt-6-luna",
+    "request_id": "ad995db0-da2f-445c-937e-6e29d9bcda3d",
+    "response_id": "chatcmpl-F1qYypyvXIjkWrwv1AIfUa35NFskp",
+    "usage": {
+      "completion_tokens": 752,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 631,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 2509,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 1406,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 3261
+    }
+  },
+  "received_at": "2027-01-02T10:26:16+00:00",
+  "result": {
+    "findings": [
+      {
+        "location": "শেষ অনুচ্ছেদ",
+        "severity": "minor",
+        "source_quote": "the galling chains of Satan, self, and the flesh",
+        "suggested_fix": "শয়তান, নিজের সত্তা এবং দেহের দুর্বিষহ শৃঙ্খল",
+        "translation_quote": "শয়তান, স্বয়ং এবং দেহের দুর্বিষহ শৃঙ্খল"
+      }
+    ],
+    "findings_complete": true,
+    "passed": true,
+    "score": 98
+  }
+}

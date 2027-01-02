@@ -1,0 +1,38 @@
+{
+  "provenance": {
+    "model": "gpt-6-luna",
+    "request_id": "87989bad-0383-41df-bb97-a24345c3f8ce",
+    "response_id": "chatcmpl-F1qYx6srd8aBmFAm6Ayy6DRdPR42S",
+    "usage": {
+      "completion_tokens": 833,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 663,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 9061,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 9058,
+        "cached_tokens": 0
+      },
+      "total_tokens": 9894
+    }
+  },
+  "received_at": "2027-01-02T10:26:05+00:00",
+  "result": {
+    "findings": [
+      {
+        "location": "HTML, laatste genummerde lijst, eerste item",
+        "severity": "major",
+        "source_quote": "“Rebellion is as the sin of witchcraft,” and no witch is right with God!",
+        "suggested_fix": "Vervang „waarzeggerij” en „waarzegger” door termen voor toverij/heks, bijvoorbeeld: „Opstandigheid is als de zonde van toverij”, en geen beoefenaar van toverij staat in Gods gunst!",
+        "translation_quote": "„Opstandigheid is als de zonde van waarzeggerij”, en geen waarzegger staat in Gods gunst!"
+      }
+    ],
+    "findings_complete": true,
+    "passed": false,
+    "score": 94
+  }
+}

@@ -1,0 +1,38 @@
+{
+  "provenance": {
+    "model": "gpt-6-luna",
+    "request_id": "e79d219b-a326-4713-b47e-8a7af8c5c96b",
+    "response_id": "chatcmpl-F1qYyNORsKJOEjcqLsi4vzySPIlqo",
+    "usage": {
+      "completion_tokens": 932,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 776,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 9300,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 8197,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 10232
+    }
+  },
+  "received_at": "2027-01-02T10:26:18+00:00",
+  "result": {
+    "findings": [
+      {
+        "location": "Paragraf setelah heading “Pelayanan yang Paling-paling Menipu”",
+        "severity": "minor",
+        "source_quote": "“a holy, pure, without wax, (sincere) ministry”",
+        "suggested_fix": "Ganti “tanpa lilin (tulus)” dengan “tulus” atau “tanpa kepalsuan (tulus)” agar makna “without wax” yang dijelaskan sebagai “sincere” tersampaikan secara alami.",
+        "translation_quote": "“pelayanan yang kudus, murni, tanpa lilin (tulus)”"
+      }
+    ],
+    "findings_complete": true,
+    "passed": true,
+    "score": 97
+  }
+}

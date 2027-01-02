@@ -1,0 +1,14 @@
+{
+  "findings": [
+    {
+      "location": "HTML, paragraph beginning “Und was ist mit uns?”",
+      "severity": "major",
+      "source_quote": "“The first article by Pablo Yoder tells us the story of a man who has had to suffer much from the consequences of his decisions, but also demonstrates the redeeming power of how God can use someone like Pablo when they yield themselves to His Word.”",
+      "suggested_fix": "Change the clause so the article, rather than the man, is the subject of “zeigt”: “Der erste Artikel von Pablo Yoder erzählt uns die Geschichte eines Mannes, der wegen der Folgen seiner Entscheidungen viel leiden musste, und zeigt zugleich die erlösende Kraft darin, dass Gott jemanden wie Pablo gebrauchen kann, wenn dieser sich seinem Wort unterordnet.”",
+      "translation_quote": "“Der erste Artikel von Pablo Yoder erzählt uns die Geschichte eines Mannes, der wegen der Folgen seiner Entscheidungen viel leiden musste, aber auch zeigt, welche erlösende Kraft darin liegt, dass Gott jemanden wie Pablo gebrauchen kann, wenn dieser sich seinem Wort unterordnet.”"
+    }
+  ],
+  "outcome": "quality_rejection",
+  "reason": null,
+  "stage": "review1"
+}

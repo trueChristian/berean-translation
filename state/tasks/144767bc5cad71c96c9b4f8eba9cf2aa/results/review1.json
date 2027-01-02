@@ -1,0 +1,38 @@
+{
+  "provenance": {
+    "model": "gpt-6-luna",
+    "request_id": "1f5d59fd-6093-48b4-a986-58145412a54f",
+    "response_id": "chatcmpl-F1qYxu8pmSEeLKYjzt8Gvkvmw9hLM",
+    "usage": {
+      "completion_tokens": 1310,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 1162,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 11932,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 10829,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 13242
+    }
+  },
+  "received_at": "2027-01-02T10:26:07+00:00",
+  "result": {
+    "findings": [
+      {
+        "location": "HTML, paragraph beginning “사람들은 귀 기울여 듣고”",
+        "severity": "minor",
+        "source_quote": "“commenting on some parts and grunting their approval”",
+        "suggested_fix": "“일부 대목에는 의견을 말하고 거의 모든 절 끝에 낮은 탄성으로 찬성을 나타냅니다.”",
+        "translation_quote": "“일부 대목에는 의견을 말하며 거의 모든 절 끝에 찬성의 뜻으로 으르렁거립니다.”"
+      }
+    ],
+    "findings_complete": true,
+    "passed": true,
+    "score": 98
+  }
+}

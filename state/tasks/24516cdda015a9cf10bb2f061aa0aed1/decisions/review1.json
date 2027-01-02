@@ -1,0 +1,14 @@
+{
+  "findings": [
+    {
+      "location": "第11段，火灾地点",
+      "severity": "major",
+      "source_quote": "a fire started in Rome’s Circus Maximus",
+      "suggested_fix": "将“罗马大竞技场”改为“罗马的马克西穆斯竞技场”，以保留原文所指的 Circus Maximus，而非可能被理解为罗马斗兽场。",
+      "translation_quote": "罗马大竞技场起火"
+    }
+  ],
+  "outcome": "quality_rejection",
+  "reason": null,
+  "stage": "review1"
+}

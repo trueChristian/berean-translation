@@ -1,0 +1,14 @@
+{
+  "findings": [
+    {
+      "location": "HTML, paragraph beginning “Många av oss har gått igenom svåra tider”",
+      "severity": "minor",
+      "source_quote": "“I have caught a lot of tears the last few years”",
+      "suggested_fix": "Byt “fångat upp många tårar” mot exempelvis “tagit emot många tårar” för ett naturligare svenskt uttryck.",
+      "translation_quote": "“De senaste åren har jag fångat upp många tårar”"
+    }
+  ],
+  "outcome": "complete",
+  "reason": null,
+  "stage": "terminal"
+}

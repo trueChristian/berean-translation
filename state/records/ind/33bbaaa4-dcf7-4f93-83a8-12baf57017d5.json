@@ -7,9 +7,32 @@
       "event": "automatic_requested",
       "previous_task": null,
       "task": "1d4c569c1412cba6bf2c75b344378bc5"
+    },
+    {
+      "at": "2027-01-02T10:26:11+00:00",
+      "event": "complete",
+      "reason": null,
+      "task": "1d4c569c1412cba6bf2c75b344378bc5"
     }
   ],
   "language": "ind",
   "latest_task": "1d4c569c1412cba6bf2c75b344378bc5",
-  "published": null
+  "published": {
+    "html_path": "content/ind/articles/33bbaaa4-dcf7-4f93-83a8-12baf57017d5.html",
+    "html_sha256": "4fc09d952987606849309da6c217fc3ba2e5a4cea0166314530a688d1471598b",
+    "human_review": null,
+    "human_reviewed": false,
+    "issue_id": "445343a4-be17-4610-a1af-e3e197cb048d",
+    "metadata_path": "content/ind/articles/33bbaaa4-dcf7-4f93-83a8-12baf57017d5.json",
+    "metadata_sha256": "39315b0303da8ec27702df142418e049f82337105dcfb0ecfea73fa8d2e3ebbe",
+    "model": "gpt-6-luna",
+    "notice_html": "<aside class=\"translation-notice\" data-translation-notice=\"ai\" lang=\"id\" dir=\"ltr\" role=\"note\">\n  <p>Artikel ini diterjemahkan menggunakan kecerdasan buatan OpenAI (model: gpt-6-luna) dan belum ditinjau oleh manusia. Naskah asli berbahasa Inggris merupakan versi yang berwenang. Jika terdapat keraguan mengenai maknanya, silakan merujuk pada naskah asli berbahasa Inggris. <a href=\"/en/articles/33bbaaa4-dcf7-4f93-83a8-12baf57017d5/\" data-source-article-id=\"33bbaaa4-dcf7-4f93-83a8-12baf57017d5\" hreflang=\"en\">Naskah asli bahasa Inggris</a></p>\n</aside>",
+    "published_at": "2027-01-02T10:26:11+00:00",
+    "quality_score": 98,
+    "review_model": "gpt-6-luna",
+    "source_revision": "ccefc5a5c3d79409cc78319f94b5490718d30670",
+    "source_snapshot": "state/sources/8f421172d74858dacbe54225c2e77e2e9a528c4ccb042ec2afc6f77fde6c1d4f.json",
+    "task": "1d4c569c1412cba6bf2c75b344378bc5",
+    "translation_key": "cffd6fefbf914933d75471c94a0938dd9f439c4ab913b0e65c7b3ed534f7d73f"
+  }
 }

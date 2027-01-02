@@ -5,7 +5,6 @@
   "autonomous_recovery": false,
   "base_html_sha256": null,
   "base_metadata_sha256": null,
-  "batch": "60b719ef08154b449b8dc9256f3de217",
   "campaign": "auto-7f0add8bfa4ecf4ec6308491de7831ded60fcebf1cb236c30e037d82d1553f61",
   "created_at": "2026-12-04T12:38:23+00:00",
   "events": [
@@ -28,10 +27,45 @@
         },
         "total_tokens": 10022
       }
+    },
+    {
+      "model": "gpt-6-luna",
+      "stage": "review1",
+      "usage": {
+        "completion_tokens": 928,
+        "completion_tokens_details": {
+          "accepted_prediction_tokens": 0,
+          "audio_tokens": 0,
+          "reasoning_tokens": 688,
+          "rejected_prediction_tokens": 0
+        },
+        "prompt_tokens": 10346,
+        "prompt_tokens_details": {
+          "audio_tokens": 0,
+          "cache_write_tokens": 9243,
+          "cached_tokens": 1100
+        },
+        "total_tokens": 11274
+      }
     }
   ],
   "failure_kind": "structured_response",
-  "findings": [],
+  "findings": [
+    {
+      "location": "Article, heading « Endurer les difficultés », final sentence",
+      "severity": "major",
+      "source_quote": "“love not our lives unto the death.”",
+      "suggested_fix": "Replace « n’aimons pas notre vie jusqu’à craindre la mort » with « n’aimons pas notre vie jusqu’à la mort » so the sentence conveys that they do not love their lives even in the face of death.",
+      "translation_quote": "« n’aimons pas notre vie jusqu’à craindre la mort »"
+    },
+    {
+      "location": "Article, quotation II Cor. 10:3-4",
+      "severity": "major",
+      "source_quote": "“For though we walk in the flesh, we do not war after the flesh”",
+      "suggested_fix": "Replace « Si nous marchons dans la chair » with « Bien que nous marchions dans la chair » to preserve the concessive meaning of “though.”",
+      "translation_quote": "« Si nous marchons dans la chair, nous ne combattons pas selon la chair. »"
+    }
+  ],
   "id": "24bfede23d7f07ba1c4b75eb8b4ee06b",
   "issue_id": "3fba45ba-eb36-49bf-9272-4767bc5087d3",
   "language": "fra",
@@ -120,11 +154,13 @@
     }
   },
   "protected": false,
+  "quality_score": 92,
   "rejection_reason": "Audit the full candidate against the authoritative English and substantiate each finding",
   "review_attempts": 1,
   "review_model": "gpt-6-luna",
+  "review_model_actual": "gpt-6-luna",
   "source_snapshot": "state/sources/cb27b9a77e0b4bc8beef23cd5756781e346e923a8d8dc42e3c0c5cfcd601f328.json",
-  "stage": "review1",
+  "stage": "correct",
   "stage_budget": {
     "initial_stage": "translate",
     "max_candidate_bytes": 120000,
@@ -138,7 +174,7 @@
     "total_reserved_usd": 0.091005,
     "version": 1
   },
-  "status": "in_batch",
+  "status": "queued",
   "translation_attempts": 1,
   "translation_key": "a30340183e4c838019995615cddb458ea25ca9863afa60e714fd1a7495b5d677",
   "translation_model_actual": "gpt-6-luna"

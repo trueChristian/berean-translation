@@ -1,0 +1,45 @@
+{
+  "provenance": {
+    "model": "gpt-6-luna",
+    "request_id": "180961c4-ebd1-4c31-b8af-0d74feef6d4c",
+    "response_id": "chatcmpl-F1qYyt5vZImeKjXohO8dNn15qAfux",
+    "usage": {
+      "completion_tokens": 1239,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 1006,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 14026,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 12923,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 15265
+    }
+  },
+  "received_at": "2027-01-02T10:26:13+00:00",
+  "result": {
+    "findings": [
+      {
+        "location": "Holidays, paragraph 3",
+        "severity": "minor",
+        "source_quote": "“By American standards the lake is very underdeveloped”",
+        "suggested_fix": "«Με αμερικανικά δεδομένα, η λίμνη είναι πολύ υποανάπτυκτη»",
+        "translation_quote": "«Με αμερικανικά δεδομένα, η λίμνη είναι πολύ ανεπτυγμένη σε μικρό βαθμό»"
+      },
+      {
+        "location": "Hopes, paragraph 4",
+        "severity": "minor",
+        "source_quote": "“add to this spiritual tinderbox a special move of His saving grace”",
+        "suggested_fix": "«προσθέσει σε αυτή την πνευματικά εύφλεκτη κατάσταση μια ξεχωριστή κίνηση της σωτήριας χάρης Του»",
+        "translation_quote": "«προσθέσει σε αυτόν τον πνευματικό πυροσωλήνα μια ξεχωριστή κίνηση της σωτήριας χάρης Του»"
+      }
+    ],
+    "findings_complete": true,
+    "passed": true,
+    "score": 96
+  }
+}

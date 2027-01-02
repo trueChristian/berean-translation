@@ -1,0 +1,28 @@
+{
+  "findings": [
+    {
+      "location": "Párrafo 1",
+      "severity": "minor",
+      "source_quote": "“ingratitude is a root of many horrible sins”",
+      "suggested_fix": "«la ingratitud es una de las raíces de muchos pecados horribles»",
+      "translation_quote": "“la ingratitud es la raíz de muchos pecados horribles”"
+    },
+    {
+      "location": "Párrafo 7",
+      "severity": "minor",
+      "source_quote": "“every drink of water”",
+      "suggested_fix": "«cada vez que bebemos agua»",
+      "translation_quote": "“cada vaso de agua”"
+    },
+    {
+      "location": "Párrafo 8",
+      "severity": "minor",
+      "source_quote": "“These signs quickened the minds of the children to be thankful in everything”",
+      "suggested_fix": "«Estos letreros avivaban en los niños la disposición a ser agradecidos en todo»",
+      "translation_quote": "“Estos letreros despertaban en los niños el deseo de ser agradecidos en todo”"
+    }
+  ],
+  "outcome": "complete",
+  "reason": null,
+  "stage": "terminal"
+}

@@ -1,0 +1,32 @@
+{
+  "received_at": "2027-01-02T10:26:08+00:00",
+  "response": {
+    "content": "{\"findings\":[{\"location\":\"HTML, paragraph beginning “Non mi fermeranno…”\",\"severity\":\"minor\",\"source_quote\":\"“weather cannot weary me”\",\"suggested_fix\":\"Replace “il tempo non mi sfinirà” with “le condizioni meteorologiche non mi sfiniranno” to make clear that “weather” refers to weather, not time.\",\"translation_quote\":\"“il tempo non mi sfinirà”\"}],\"findings_complete\":true,\"passed\":true,\"score\":98}",
+    "content_bytes": 428,
+    "content_evidence_truncated": false,
+    "content_sha256": "1b84c90ab39b01570d878d3aeaef09cc9f4e4bf0b48449ee48462c51c18025fe",
+    "finish_reason": "stop",
+    "model": "gpt-6-luna",
+    "outcome": "structured_response",
+    "provider_failure": null,
+    "usage": {
+      "completion_tokens": 667,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 548,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 2696,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 1593,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 3363
+    }
+  },
+  "review_attempts": 1,
+  "stage": "review1",
+  "translation_attempts": 1
+}

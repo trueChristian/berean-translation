@@ -5,7 +5,6 @@
   "autonomous_recovery": false,
   "base_html_sha256": null,
   "base_metadata_sha256": null,
-  "batch": "60b719ef08154b449b8dc9256f3de217",
   "campaign": "auto-7f0add8bfa4ecf4ec6308491de7831ded60fcebf1cb236c30e037d82d1553f61",
   "created_at": "2026-12-04T12:38:25+00:00",
   "events": [
@@ -28,10 +27,39 @@
         },
         "total_tokens": 8546
       }
+    },
+    {
+      "model": "gpt-6-luna",
+      "stage": "review1",
+      "usage": {
+        "completion_tokens": 874,
+        "completion_tokens_details": {
+          "accepted_prediction_tokens": 0,
+          "audio_tokens": 0,
+          "reasoning_tokens": 728,
+          "rejected_prediction_tokens": 0
+        },
+        "prompt_tokens": 8865,
+        "prompt_tokens_details": {
+          "audio_tokens": 0,
+          "cache_write_tokens": 7762,
+          "cached_tokens": 1100
+        },
+        "total_tokens": 9739
+      }
     }
   ],
   "failure_kind": "structured_response",
-  "findings": [],
+  "findings": [
+    {
+      "location": "HTML, segunda lista numerada, item 1",
+      "severity": "minor",
+      "source_quote": "“Rebellion is as the sin of witchcraft,” and no witch is right with God!",
+      "suggested_fix": "“A rebelião é como o pecado da feitiçaria”, e nenhum feiticeiro está em situação correta diante de Deus!",
+      "translation_quote": "“A rebelião é como o pecado da feitiçaria”, e nenhuma pessoa que pratica feitiçaria está em paz com Deus!"
+    }
+  ],
+  "finished_at": "2027-01-02T10:26:13+00:00",
   "id": "21b07b7b135b635a3850e2bb4f67f7ad",
   "issue_id": "445343a4-be17-4610-a1af-e3e197cb048d",
   "language": "por",
@@ -120,9 +148,11 @@
     }
   },
   "protected": false,
+  "quality_score": 98,
   "rejection_reason": "Audit the full candidate against the authoritative English and substantiate each finding",
   "review_attempts": 1,
   "review_model": "gpt-6-luna",
+  "review_model_actual": "gpt-6-luna",
   "source_snapshot": "state/sources/f880e150284b8b970b3e91f3b5a1f3d2a753f06d42ad95a313877241fbe18621.json",
   "stage": "review1",
   "stage_budget": {
@@ -138,7 +168,7 @@
     "total_reserved_usd": 0.090105,
     "version": 1
   },
-  "status": "in_batch",
+  "status": "complete",
   "translation_attempts": 1,
   "translation_key": "b1091ae033ea2ec8f01cc6bb22973f1ef549e0ae16e398cae88dc8e6acfa0256",
   "translation_model_actual": "gpt-6-luna"

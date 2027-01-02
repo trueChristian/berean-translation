@@ -7,9 +7,32 @@
       "event": "automatic_requested",
       "previous_task": null,
       "task": "17422ad88a1019a1fc423ce09aa07eee"
+    },
+    {
+      "at": "2027-01-02T10:26:08+00:00",
+      "event": "complete",
+      "reason": null,
+      "task": "17422ad88a1019a1fc423ce09aa07eee"
     }
   ],
   "language": "spa",
   "latest_task": "17422ad88a1019a1fc423ce09aa07eee",
-  "published": null
+  "published": {
+    "html_path": "content/spa/articles/e9f126ba-9346-4443-b985-c4042ccd5b95.html",
+    "html_sha256": "85d74530aa66d2d389e228e7a2b6a0f65cec87d042d3444a50c83e0f2d492b5c",
+    "human_review": null,
+    "human_reviewed": false,
+    "issue_id": "334634f2-e3de-4f67-a9b9-57217f161635",
+    "metadata_path": "content/spa/articles/e9f126ba-9346-4443-b985-c4042ccd5b95.json",
+    "metadata_sha256": "96b2c0f17e2f86efb8e5c5fda8516072228e75840dfc1d50cd28633eda1b136e",
+    "model": "gpt-6-luna",
+    "notice_html": "<aside class=\"translation-notice\" data-translation-notice=\"ai\" lang=\"es\" dir=\"ltr\" role=\"note\">\n  <p>Este artículo ha sido traducido mediante inteligencia artificial por OpenAI (modelo: gpt-6-luna) y aún no ha sido revisado por una persona. El original en inglés es la versión autorizada. Si existen dudas sobre el significado, consulte el original en inglés. <a href=\"/en/articles/e9f126ba-9346-4443-b985-c4042ccd5b95/\" data-source-article-id=\"e9f126ba-9346-4443-b985-c4042ccd5b95\" hreflang=\"en\">Original en inglés</a></p>\n</aside>",
+    "published_at": "2027-01-02T10:26:08+00:00",
+    "quality_score": 99,
+    "review_model": "gpt-6-luna",
+    "source_revision": "ccefc5a5c3d79409cc78319f94b5490718d30670",
+    "source_snapshot": "state/sources/a9880a8bafc18b30ff1abb5187e5a2d0a4d03162871a76ff837cdf152490bf2f.json",
+    "task": "17422ad88a1019a1fc423ce09aa07eee",
+    "translation_key": "526def7bdec650716d3cc4a20c700bb64c826ed5957924c07e61f9e69dbe9c99"
+  }
 }

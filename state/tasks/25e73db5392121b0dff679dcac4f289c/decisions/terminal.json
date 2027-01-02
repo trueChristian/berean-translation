@@ -1,0 +1,28 @@
+{
+  "findings": [
+    {
+      "location": "Paragrafo sulla vacanza a Kumasi",
+      "severity": "minor",
+      "source_quote": "“the quart of local ice cream that we splurged and bought”",
+      "suggested_fix": "Sostituire «al litro di gelato locale» con «al quasi litro di gelato locale» per conservare più fedelmente la quantità indicata.",
+      "translation_quote": "«al litro di gelato locale che ci siamo concessi»"
+    },
+    {
+      "location": "Paragrafo sulla vacanza a Kumasi",
+      "severity": "minor",
+      "source_quote": "“from the enjoyable shopping in the big stores of Kumasi”",
+      "suggested_fix": "Correggere l’accordo in «agli acquisti piacevoli nei grandi negozi di Kumasi».",
+      "translation_quote": "«agli piacevoli acquisti nei grandi negozi di Kumasi»"
+    },
+    {
+      "location": "Titolo della sezione prima del paragrafo «Come famiglia...»",
+      "severity": "minor",
+      "source_quote": "“Holidays”",
+      "suggested_fix": "Usare «Vacanze» come intestazione, più coerente con il contenuto della sezione.",
+      "translation_quote": "«Feste»"
+    }
+  ],
+  "outcome": "complete",
+  "reason": null,
+  "stage": "terminal"
+}

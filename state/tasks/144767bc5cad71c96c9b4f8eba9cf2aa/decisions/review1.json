@@ -1,0 +1,14 @@
+{
+  "findings": [
+    {
+      "location": "HTML, paragraph beginning “사람들은 귀 기울여 듣고”",
+      "severity": "minor",
+      "source_quote": "“commenting on some parts and grunting their approval”",
+      "suggested_fix": "“일부 대목에는 의견을 말하고 거의 모든 절 끝에 낮은 탄성으로 찬성을 나타냅니다.”",
+      "translation_quote": "“일부 대목에는 의견을 말하며 거의 모든 절 끝에 찬성의 뜻으로 으르렁거립니다.”"
+    }
+  ],
+  "outcome": "quality_pass",
+  "reason": null,
+  "stage": "review1"
+}

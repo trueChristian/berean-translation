@@ -5,7 +5,6 @@
   "autonomous_recovery": false,
   "base_html_sha256": null,
   "base_metadata_sha256": null,
-  "batch": "60b719ef08154b449b8dc9256f3de217",
   "campaign": "auto-7f0add8bfa4ecf4ec6308491de7831ded60fcebf1cb236c30e037d82d1553f61",
   "created_at": "2026-12-04T12:38:22+00:00",
   "events": [
@@ -28,10 +27,38 @@
         },
         "total_tokens": 3090
       }
+    },
+    {
+      "model": "gpt-6-luna",
+      "stage": "review1",
+      "usage": {
+        "completion_tokens": 749,
+        "completion_tokens_details": {
+          "accepted_prediction_tokens": 0,
+          "audio_tokens": 0,
+          "reasoning_tokens": 618,
+          "rejected_prediction_tokens": 0
+        },
+        "prompt_tokens": 3367,
+        "prompt_tokens_details": {
+          "audio_tokens": 0,
+          "cache_write_tokens": 2264,
+          "cached_tokens": 1100
+        },
+        "total_tokens": 4116
+      }
     }
   ],
   "failure_kind": "structured_response",
-  "findings": [],
+  "findings": [
+    {
+      "location": "HTML, paragraph 9",
+      "severity": "major",
+      "source_quote": "The outreach that I have been involved with for years has become much more intense in this man’s soul",
+      "suggested_fix": "Работа по благовестию, которой я занимаюсь уже много лет, стала гораздо более напряжённой для моей души",
+      "translation_quote": "Дело, которым я занимаюсь уже много лет, стало гораздо сильнее волновать мою душу"
+    }
+  ],
   "id": "16319184814eb10f9b44ae0a04821e15",
   "issue_id": "334634f2-e3de-4f67-a9b9-57217f161635",
   "language": "rus",
@@ -120,11 +147,13 @@
     }
   },
   "protected": false,
+  "quality_score": 93,
   "rejection_reason": "Audit the full candidate against the authoritative English and substantiate each finding",
   "review_attempts": 1,
   "review_model": "gpt-6-luna",
+  "review_model_actual": "gpt-6-luna",
   "source_snapshot": "state/sources/5a5496008a9efb1d70e6eb7313c6506cd44a7f7dfd8c09e6735590ba2278a025.json",
-  "stage": "review1",
+  "stage": "correct",
   "stage_budget": {
     "initial_stage": "translate",
     "max_candidate_bytes": 120000,
@@ -138,7 +167,7 @@
     "total_reserved_usd": 0.0869,
     "version": 1
   },
-  "status": "in_batch",
+  "status": "queued",
   "translation_attempts": 1,
   "translation_key": "f900902a3abc666ac1fe04bf89d81d949eac458d9c4e35ee815d931cf2dfb28a",
   "translation_model_actual": "gpt-6-luna"

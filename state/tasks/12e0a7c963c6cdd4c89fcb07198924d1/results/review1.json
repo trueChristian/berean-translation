@@ -1,0 +1,38 @@
+{
+  "provenance": {
+    "model": "gpt-6-luna",
+    "request_id": "fc68b2ee-fe33-47a7-b469-f5644ac69081",
+    "response_id": "chatcmpl-F1qYyzdEIIDQQVafyv8gyojc7bS4f",
+    "usage": {
+      "completion_tokens": 761,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 630,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 2416,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 1313,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 3177
+    }
+  },
+  "received_at": "2027-01-02T10:26:06+00:00",
+  "result": {
+    "findings": [
+      {
+        "location": "HTML, список, пункт 2",
+        "severity": "minor",
+        "source_quote": "“This is an absolute right in the kingdom of God”",
+        "suggested_fix": "Заменить «Это неотъемлемое право в Царстве Божьем» на «Это безусловное право в Царстве Божьем», чтобы сохранить значение «absolute».",
+        "translation_quote": "«Это неотъемлемое право в Царстве Божьем»"
+      }
+    ],
+    "findings_complete": true,
+    "passed": true,
+    "score": 98
+  }
+}

@@ -1,0 +1,32 @@
+{
+  "received_at": "2027-01-02T10:26:15+00:00",
+  "response": {
+    "content": "{\"findings\":[{\"location\":\"正文，财务报告段落\",\"severity\":\"minor\",\"source_quote\":\"I sincerely thank each one of you who have helped in any way with the work here.\",\"suggested_fix\":\"我衷心感谢你们每一位以任何方式帮助这里事工的人。\",\"translation_quote\":\"我衷心感谢你们每一位以任何方式帮助这里工作的弟兄姊妹。\"}],\"findings_complete\":true,\"passed\":true,\"score\":98}",
+    "content_bytes": 419,
+    "content_evidence_truncated": false,
+    "content_sha256": "e9e1905c4e371ec9efa26623ca18f8a343c918f225cf0b95a362eb95d4f93502",
+    "finish_reason": "stop",
+    "model": "gpt-6-luna",
+    "outcome": "structured_response",
+    "provider_failure": null,
+    "usage": {
+      "completion_tokens": 450,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 332,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 3876,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 2773,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 4326
+    }
+  },
+  "review_attempts": 1,
+  "stage": "review1",
+  "translation_attempts": 1
+}

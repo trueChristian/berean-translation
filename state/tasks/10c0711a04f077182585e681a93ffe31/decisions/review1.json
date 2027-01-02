@@ -1,0 +1,14 @@
+{
+  "findings": [
+    {
+      "location": "HTML, laatste genummerde lijst, eerste item",
+      "severity": "major",
+      "source_quote": "“Rebellion is as the sin of witchcraft,” and no witch is right with God!",
+      "suggested_fix": "Vervang „waarzeggerij” en „waarzegger” door termen voor toverij/heks, bijvoorbeeld: „Opstandigheid is als de zonde van toverij”, en geen beoefenaar van toverij staat in Gods gunst!",
+      "translation_quote": "„Opstandigheid is als de zonde van waarzeggerij”, en geen waarzegger staat in Gods gunst!"
+    }
+  ],
+  "outcome": "quality_rejection",
+  "reason": null,
+  "stage": "review1"
+}

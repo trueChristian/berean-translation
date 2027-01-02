@@ -1,0 +1,14 @@
+{
+  "findings": [
+    {
+      "location": "HTML 본문, 마태복음 21:28-31 인용문",
+      "severity": "major",
+      "source_quote": "“He answered and said, I will not: but afterward he repented, and went. And he came to the second ... And he answered and said, I go, sir: and went not.”",
+      "suggested_fix": "두 아들의 대답과 행동을 원문 순서에 맞게 바로잡으십시오. 예: 맏아들은 “싫소이다” 하였다가 그 후에 뉘우치고 갔고, 둘째 아들은 “가겠나이다” 하고 가지 않았다고 번역합니다.",
+      "translation_quote": "“맏아들에게 가서 이르되 얘 오늘 포도원에 가서 일하라 하니 대답하여 이르되 아버지여 가겠나이다 하더니 가지 아니하고 둘째 아들에게 가서 또 그와 같이 말하니 대답하여 이르되 싫소이다 하였다가 그 후에 뉘우치고 갔으니”"
+    }
+  ],
+  "outcome": "quality_rejection",
+  "reason": null,
+  "stage": "review1"
+}

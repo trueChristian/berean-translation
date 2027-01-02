@@ -1,0 +1,38 @@
+{
+  "provenance": {
+    "model": "gpt-6-luna",
+    "request_id": "69944a97-7217-4462-a9de-25b982f369f1",
+    "response_id": "chatcmpl-F1qYy67INtkF4JAe2BNW1YHOazIYq",
+    "usage": {
+      "completion_tokens": 892,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 689,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 10210,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 9107,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 11102
+    }
+  },
+  "received_at": "2027-01-02T10:26:16+00:00",
+  "result": {
+    "findings": [
+      {
+        "location": "Paragraph beginning “Heaviness in the heart…”",
+        "severity": "minor",
+        "source_quote": "“The Lord God hath given me the tongue of the learned, that I should know how to speak a word in season to him that is weary ... He wakeneth mine ear to hear as the learned.”",
+        "suggested_fix": "شاگردوں کی زبان / شاگردوں کی طرح سنوں کی جگہ تعلیم یافتہ (یا سکھائے ہوئے) لوگوں کی زبان / تعلیم یافتہ لوگوں کی طرح سنوں لکھیں۔",
+        "translation_quote": "’’خداوند خدا نے مجھے شاگردوں کی زبان دی ہے تاکہ میں جانوں کہ تھکے ماندے سے کس طرح وقت پر بات کروں ... وہ ہر صبح میرا کان جگاتا ہے تاکہ میں شاگردوں کی طرح سنوں۔‘‘"
+      }
+    ],
+    "findings_complete": true,
+    "passed": true,
+    "score": 98
+  }
+}

@@ -5,7 +5,6 @@
   "autonomous_recovery": false,
   "base_html_sha256": null,
   "base_metadata_sha256": null,
-  "batch": "60b719ef08154b449b8dc9256f3de217",
   "campaign": "auto-7f0add8bfa4ecf4ec6308491de7831ded60fcebf1cb236c30e037d82d1553f61",
   "created_at": "2026-12-04T12:38:26+00:00",
   "events": [
@@ -28,10 +27,39 @@
         },
         "total_tokens": 4243
       }
+    },
+    {
+      "model": "gpt-6-luna",
+      "stage": "review1",
+      "usage": {
+        "completion_tokens": 788,
+        "completion_tokens_details": {
+          "accepted_prediction_tokens": 0,
+          "audio_tokens": 0,
+          "reasoning_tokens": 618,
+          "rejected_prediction_tokens": 0
+        },
+        "prompt_tokens": 4486,
+        "prompt_tokens_details": {
+          "audio_tokens": 0,
+          "cache_write_tokens": 3383,
+          "cached_tokens": 1100
+        },
+        "total_tokens": 5274
+      }
     }
   ],
   "failure_kind": "structured_response",
-  "findings": [],
+  "findings": [
+    {
+      "location": "سرکاری مؤقف کا اقتباس، شہری حکومت کی حمایت والا جملہ",
+      "severity": "minor",
+      "source_quote": "“We believe it is our duty to support our civil government in following its laws and paying taxes…”",
+      "suggested_fix": "جملے میں ’’اپنے شہری حکومت‘‘ کو ’’اپنی شہری حکومت‘‘ کریں؛ زیادہ فطری متبادل: ’’ہم سمجھتے ہیں کہ اپنے شہری حکومت کی حمایت کرنا ہمارا فرض ہے…‘‘",
+      "translation_quote": "ہم سمجھتے ہیں کہ ہمارا فرض ہے کہ اپنے شہری حکومت کی حمایت کریں، اس کے قوانین کی پیروی کریں اور ٹیکس ادا کریں…"
+    }
+  ],
+  "finished_at": "2027-01-02T10:26:14+00:00",
   "id": "22bcfd76677d4855b64ac709cefc0b3d",
   "issue_id": "445343a4-be17-4610-a1af-e3e197cb048d",
   "language": "urd",
@@ -120,9 +148,11 @@
     }
   },
   "protected": false,
+  "quality_score": 99,
   "rejection_reason": "Audit the full candidate against the authoritative English and substantiate each finding",
   "review_attempts": 1,
   "review_model": "gpt-6-luna",
+  "review_model_actual": "gpt-6-luna",
   "source_snapshot": "state/sources/079c4e630eaf4227f3c3d76b73c5335e8bf2364c47e713ab239b635aebaea148.json",
   "stage": "review1",
   "stage_budget": {
@@ -138,7 +168,7 @@
     "total_reserved_usd": 0.087384,
     "version": 1
   },
-  "status": "in_batch",
+  "status": "complete",
   "translation_attempts": 1,
   "translation_key": "a50d6d95b80b3f07b76b340f27a3f0b93bbbc00294fbb5674a8d51095f75640d",
   "translation_model_actual": "gpt-6-luna"

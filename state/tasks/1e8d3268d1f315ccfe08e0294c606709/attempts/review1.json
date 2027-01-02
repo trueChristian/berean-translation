@@ -1,0 +1,32 @@
+{
+  "received_at": "2027-01-02T10:26:12+00:00",
+  "response": {
+    "content": "{\"findings\":[{\"location\":\"Opening Scripture quotation\",\"severity\":\"minor\",\"source_quote\":\"“out of the miry clay”\",\"suggested_fix\":\"Use a natural Kiswahili phrase for muddy mire, such as “kutoka katika matope mazito,” instead of the redundant “matope yenye tope.”\",\"translation_quote\":\"“kutoka katika matope yenye tope”\"},{\"location\":\"Paragraph beginning “Nilikuwa chini ya hatia kubwa moyoni”\",\"severity\":\"minor\",\"source_quote\":\"“I was under deep conviction all week.”\",\"suggested_fix\":\"Render the spiritual sense of conviction more clearly, for example: “Nilihisi kwa nguvu sana kushawishiwa moyoni kutubu wiki nzima.”\",\"translation_quote\":\"“Nilikuwa chini ya hatia kubwa moyoni wiki nzima.”\"},{\"location\":\"Paragraph beginning “Nilikuwa chini ya hatia kubwa moyoni,” sentence about the Saturday-night sermon\",\"severity\":\"minor\",\"source_quote\":\"“This message really convicted me”\",\"suggested_fix\":\"Use wording that conveys being deeply convicted in conscience, such as “Ujumbe huo ulinichochea sana kutambua dhambi zangu,” rather than wording that can suggest condemnation.\",\"translation_quote\":\"“Ujumbe huo ulinihukumu sana”\"}],\"findings_complete\":true,\"passed\":true,\"score\":96}",
+    "content_bytes": 1227,
+    "content_evidence_truncated": false,
+    "content_sha256": "650a06621e8ceeb93bbb5f64b8c3659c816530ba6ddfc4c7d1440293c6a03721",
+    "finish_reason": "stop",
+    "model": "gpt-6-luna",
+    "outcome": "structured_response",
+    "provider_failure": null,
+    "usage": {
+      "completion_tokens": 884,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 590,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 5187,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 4084,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 6071
+    }
+  },
+  "review_attempts": 1,
+  "stage": "review1",
+  "translation_attempts": 1
+}

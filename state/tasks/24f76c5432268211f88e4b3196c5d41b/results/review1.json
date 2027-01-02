@@ -1,0 +1,38 @@
+{
+  "provenance": {
+    "model": "gpt-6-luna",
+    "request_id": "25fc74d4-7533-4f56-9357-0f0c569876d5",
+    "response_id": "chatcmpl-F1qYy38K8ERcUfpDrJDP5U0a6823G",
+    "usage": {
+      "completion_tokens": 602,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 481,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 5788,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 4685,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 6390
+    }
+  },
+  "received_at": "2027-01-02T10:26:15+00:00",
+  "result": {
+    "findings": [
+      {
+        "location": "Párrafo sobre el ministerio eclesial en Boston",
+        "severity": "minor",
+        "source_quote": "A former skinhead, a Harvard graduate, and a nice “normal” guy",
+        "suggested_fix": "Un antiguo miembro del movimiento skinhead, un graduado de Harvard y un hombre agradable y «normal»",
+        "translation_quote": "Un antiguo cabeza rapada, un graduado de Harvard y un hombre agradable y «normal»"
+      }
+    ],
+    "findings_complete": true,
+    "passed": true,
+    "score": 98
+  }
+}

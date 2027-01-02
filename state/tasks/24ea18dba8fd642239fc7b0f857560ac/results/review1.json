@@ -1,0 +1,52 @@
+{
+  "provenance": {
+    "model": "gpt-6-luna",
+    "request_id": "9e710c50-6740-4a47-ad40-8ccda477aa77",
+    "response_id": "chatcmpl-F1qYyfRG2p5NOvVLyy8z7A1eFJZFV",
+    "usage": {
+      "completion_tokens": 840,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 541,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 9184,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 8081,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 10024
+    }
+  },
+  "received_at": "2027-01-02T10:26:15+00:00",
+  "result": {
+    "findings": [
+      {
+        "location": "Image alt text, first and second images",
+        "severity": "minor",
+        "source_quote": "“left forearm and hand wearing a shackle” / “right forearm and hand wearing a shackle”",
+        "suggested_fix": "Use « avant-bras et main gauches portant des fers » and « avant-bras et main droits portant des fers » to convey the restraint naturally in French.",
+        "translation_quote": "« avant-bras et main gauches portant un entrave » / « avant-bras et main droits portant un entrave »"
+      },
+      {
+        "location": "Numbered list, item 5",
+        "severity": "minor",
+        "source_quote": "“carry his pack for a mile”",
+        "suggested_fix": "Replace « porter son paquet sur un mille » with « porter son paquet sur une distance d’un mille » for more idiomatic French.",
+        "translation_quote": "« porter son paquet sur un mille »"
+      },
+      {
+        "location": "Numbered list of recommendations, item 2",
+        "severity": "minor",
+        "source_quote": "“without a single plea before the crucified Lord Jesus”",
+        "suggested_fix": "Replace « sans la moindre excuse » with « sans le moindre argument à faire valoir » to convey the sense of having no plea before the Lord.",
+        "translation_quote": "« sans la moindre excuse devant le Seigneur Jésus crucifié »"
+      }
+    ],
+    "findings_complete": true,
+    "passed": true,
+    "score": 96
+  }
+}

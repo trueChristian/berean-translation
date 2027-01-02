@@ -1,0 +1,32 @@
+{
+  "received_at": "2027-01-02T10:26:11+00:00",
+  "response": {
+    "content": "{\"findings\":[{\"location\":\"HTML, paragraph beginning “Und was ist mit uns?”\",\"severity\":\"major\",\"source_quote\":\"“The first article by Pablo Yoder tells us the story of a man who has had to suffer much from the consequences of his decisions, but also demonstrates the redeeming power of how God can use someone like Pablo when they yield themselves to His Word.”\",\"suggested_fix\":\"Change the clause so the article, rather than the man, is the subject of “zeigt”: “Der erste Artikel von Pablo Yoder erzählt uns die Geschichte eines Mannes, der wegen der Folgen seiner Entscheidungen viel leiden musste, und zeigt zugleich die erlösende Kraft darin, dass Gott jemanden wie Pablo gebrauchen kann, wenn dieser sich seinem Wort unterordnet.”\",\"translation_quote\":\"“Der erste Artikel von Pablo Yoder erzählt uns die Geschichte eines Mannes, der wegen der Folgen seiner Entscheidungen viel leiden musste, aber auch zeigt, welche erlösende Kraft darin liegt, dass Gott jemanden wie Pablo gebrauchen kann, wenn dieser sich seinem Wort unterordnet.”\"}],\"findings_complete\":true,\"passed\":false,\"score\":93}",
+    "content_bytes": 1116,
+    "content_evidence_truncated": false,
+    "content_sha256": "42ec4fef8b762e8dd0c23c7a9be0924373715ed5704b899252150467490a226c",
+    "finish_reason": "stop",
+    "model": "gpt-6-luna",
+    "outcome": "structured_response",
+    "provider_failure": null,
+    "usage": {
+      "completion_tokens": 1025,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 777,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 3749,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 2646,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 4774
+    }
+  },
+  "review_attempts": 1,
+  "stage": "review1",
+  "translation_attempts": 1
+}

@@ -1,0 +1,14 @@
+{
+  "findings": [
+    {
+      "location": "Fotnot 2",
+      "severity": "major",
+      "source_quote": "“the difference between love and charity is that charity is love in action!”",
+      "suggested_fix": "Ändra till: ”Lägg märke till skillnaden mellan kärlek och kärleksgärningar: kärleksgärningar är kärlek i handling!”",
+      "translation_quote": "”skillnaden mellan kärlek och barmhärtighet: barmhärtighet är kärlek i handling!”"
+    }
+  ],
+  "outcome": "quality_rejection",
+  "reason": null,
+  "stage": "review1"
+}

@@ -5,7 +5,6 @@
   "autonomous_recovery": false,
   "base_html_sha256": null,
   "base_metadata_sha256": null,
-  "batch": "60b719ef08154b449b8dc9256f3de217",
   "campaign": "auto-7f0add8bfa4ecf4ec6308491de7831ded60fcebf1cb236c30e037d82d1553f61",
   "created_at": "2026-12-04T12:38:24+00:00",
   "events": [
@@ -28,10 +27,53 @@
         },
         "total_tokens": 11234
       }
+    },
+    {
+      "model": "gpt-6-luna",
+      "stage": "review1",
+      "usage": {
+        "completion_tokens": 866,
+        "completion_tokens_details": {
+          "accepted_prediction_tokens": 0,
+          "audio_tokens": 0,
+          "reasoning_tokens": 598,
+          "rejected_prediction_tokens": 0
+        },
+        "prompt_tokens": 11588,
+        "prompt_tokens_details": {
+          "audio_tokens": 0,
+          "cache_write_tokens": 10485,
+          "cached_tokens": 1100
+        },
+        "total_tokens": 12454
+      }
     }
   ],
   "failure_kind": "structured_response",
-  "findings": [],
+  "findings": [
+    {
+      "location": "Paragrafo sulla vacanza a Kumasi",
+      "severity": "minor",
+      "source_quote": "“the quart of local ice cream that we splurged and bought”",
+      "suggested_fix": "Sostituire «al litro di gelato locale» con «al quasi litro di gelato locale» per conservare più fedelmente la quantità indicata.",
+      "translation_quote": "«al litro di gelato locale che ci siamo concessi»"
+    },
+    {
+      "location": "Paragrafo sulla vacanza a Kumasi",
+      "severity": "minor",
+      "source_quote": "“from the enjoyable shopping in the big stores of Kumasi”",
+      "suggested_fix": "Correggere l’accordo in «agli acquisti piacevoli nei grandi negozi di Kumasi».",
+      "translation_quote": "«agli piacevoli acquisti nei grandi negozi di Kumasi»"
+    },
+    {
+      "location": "Titolo della sezione prima del paragrafo «Come famiglia...»",
+      "severity": "minor",
+      "source_quote": "“Holidays”",
+      "suggested_fix": "Usare «Vacanze» come intestazione, più coerente con il contenuto della sezione.",
+      "translation_quote": "«Feste»"
+    }
+  ],
+  "finished_at": "2027-01-02T10:26:16+00:00",
   "id": "25e73db5392121b0dff679dcac4f289c",
   "issue_id": "3fba45ba-eb36-49bf-9272-4767bc5087d3",
   "language": "ita",
@@ -120,9 +162,11 @@
     }
   },
   "protected": false,
+  "quality_score": 97,
   "rejection_reason": "Audit the full candidate against the authoritative English and substantiate each finding",
   "review_attempts": 1,
   "review_model": "gpt-6-luna",
+  "review_model_actual": "gpt-6-luna",
   "source_snapshot": "state/sources/bc2e217ff66e0fd69bd7b24abb85374f7e779c03073f6a7fc22f6b3a02dfcdfe.json",
   "stage": "review1",
   "stage_budget": {
@@ -138,7 +182,7 @@
     "total_reserved_usd": 0.092064,
     "version": 1
   },
-  "status": "in_batch",
+  "status": "complete",
   "translation_attempts": 1,
   "translation_key": "27d530acf5505607eb6c14583ee7223feb5af2ecfb7bb812c3284c02e6e2a27d",
   "translation_model_actual": "gpt-6-luna"

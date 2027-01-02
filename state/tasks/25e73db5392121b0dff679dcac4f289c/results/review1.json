@@ -1,0 +1,52 @@
+{
+  "provenance": {
+    "model": "gpt-6-luna",
+    "request_id": "694db6d7-c790-4eff-b41a-2b2fe829ef72",
+    "response_id": "chatcmpl-F1qYyLciD6ZA26RWge7MQ88aV2C93",
+    "usage": {
+      "completion_tokens": 866,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 598,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 11588,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 10485,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 12454
+    }
+  },
+  "received_at": "2027-01-02T10:26:16+00:00",
+  "result": {
+    "findings": [
+      {
+        "location": "Paragrafo sulla vacanza a Kumasi",
+        "severity": "minor",
+        "source_quote": "“the quart of local ice cream that we splurged and bought”",
+        "suggested_fix": "Sostituire «al litro di gelato locale» con «al quasi litro di gelato locale» per conservare più fedelmente la quantità indicata.",
+        "translation_quote": "«al litro di gelato locale che ci siamo concessi»"
+      },
+      {
+        "location": "Paragrafo sulla vacanza a Kumasi",
+        "severity": "minor",
+        "source_quote": "“from the enjoyable shopping in the big stores of Kumasi”",
+        "suggested_fix": "Correggere l’accordo in «agli acquisti piacevoli nei grandi negozi di Kumasi».",
+        "translation_quote": "«agli piacevoli acquisti nei grandi negozi di Kumasi»"
+      },
+      {
+        "location": "Titolo della sezione prima del paragrafo «Come famiglia...»",
+        "severity": "minor",
+        "source_quote": "“Holidays”",
+        "suggested_fix": "Usare «Vacanze» come intestazione, più coerente con il contenuto della sezione.",
+        "translation_quote": "«Feste»"
+      }
+    ],
+    "findings_complete": true,
+    "passed": true,
+    "score": 97
+  }
+}

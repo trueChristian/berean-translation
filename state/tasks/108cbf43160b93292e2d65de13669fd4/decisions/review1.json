@@ -1,0 +1,14 @@
+{
+  "findings": [
+    {
+      "location": "Ordered list item 1; second blockquote",
+      "severity": "major",
+      "source_quote": "“Death to self.” / “that among these are Death to self”",
+      "suggested_fix": "Replace the phrase in both locations with “اپنی خودی کو موت دینا” (for example, “اپنی خودی کو موت دیں” in the list and “اپنی خودی کو موت دینا” in the quotation), preserving the existing HTML structure.",
+      "translation_quote": "“اپنی ذات کے لیے مر جائیں” / “اپنی ذات کے لیے مر جانا”"
+    }
+  ],
+  "outcome": "quality_rejection",
+  "reason": null,
+  "stage": "review1"
+}

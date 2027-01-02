@@ -1,0 +1,28 @@
+{
+  "findings": [
+    {
+      "location": "Stanza 3, line 1",
+      "severity": "minor",
+      "source_quote": "“did he berate / The harsh workings of fate”",
+      "suggested_fix": "“Ora, será que ele censurou / O cruel curso do destino”",
+      "translation_quote": "“Ora, será que ele lamentou / O cruel curso do destino”"
+    },
+    {
+      "location": "Stanza 7, line 4",
+      "severity": "minor",
+      "source_quote": "“All richly aglow.”",
+      "suggested_fix": "“Brilhando intensamente.”",
+      "translation_quote": "“Resplandecente e preciosa.”"
+    },
+    {
+      "location": "Stanza 8, line 4",
+      "severity": "minor",
+      "source_quote": "“With a morsel of sand?”",
+      "suggested_fix": "“Com um grãozinho de areia?”",
+      "translation_quote": "“Com um punhado de areia?”"
+    }
+  ],
+  "outcome": "complete",
+  "reason": null,
+  "stage": "terminal"
+}

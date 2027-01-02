@@ -5,7 +5,6 @@
   "autonomous_recovery": false,
   "base_html_sha256": null,
   "base_metadata_sha256": null,
-  "batch": "60b719ef08154b449b8dc9256f3de217",
   "campaign": "auto-7f0add8bfa4ecf4ec6308491de7831ded60fcebf1cb236c30e037d82d1553f61",
   "created_at": "2026-12-04T12:38:22+00:00",
   "events": [
@@ -28,10 +27,38 @@
         },
         "total_tokens": 2609
       }
+    },
+    {
+      "model": "gpt-6-luna",
+      "stage": "review1",
+      "usage": {
+        "completion_tokens": 670,
+        "completion_tokens_details": {
+          "accepted_prediction_tokens": 0,
+          "audio_tokens": 0,
+          "reasoning_tokens": 555,
+          "rejected_prediction_tokens": 0
+        },
+        "prompt_tokens": 2848,
+        "prompt_tokens_details": {
+          "audio_tokens": 0,
+          "cache_write_tokens": 1745,
+          "cached_tokens": 1100
+        },
+        "total_tokens": 3518
+      }
     }
   ],
   "failure_kind": "structured_response",
-  "findings": [],
+  "findings": [
+    {
+      "location": "الفقرة السادسة",
+      "severity": "major",
+      "source_quote": "afterwards it brings peaceful fruit of righteousness to those who have waited patiently.",
+      "suggested_fix": "لكنه بعد ذلك يأتي بثمر البر الذي ينعم بالسلام للذين انتظروا بصبر.",
+      "translation_quote": "لكنه بعد ذلك يأتي بثمر البر والسلام للذين انتظروا بصبر."
+    }
+  ],
   "id": "21d29e35ddf9c4c22d5b40f6223299f4",
   "issue_id": "366e9292-c1d1-4599-a047-8f440f0b65c0",
   "language": "ara",
@@ -120,11 +147,13 @@
     }
   },
   "protected": false,
+  "quality_score": 94,
   "rejection_reason": "Audit the full candidate against the authoritative English and substantiate each finding",
   "review_attempts": 1,
   "review_model": "gpt-6-luna",
+  "review_model_actual": "gpt-6-luna",
   "source_snapshot": "state/sources/fc396e0db32558b4a7b4ba53198ff33e74168fc79d3693f8994f152df4bb51d8.json",
-  "stage": "review1",
+  "stage": "correct",
   "stage_budget": {
     "initial_stage": "translate",
     "max_candidate_bytes": 120000,
@@ -138,7 +167,7 @@
     "total_reserved_usd": 0.08655,
     "version": 1
   },
-  "status": "in_batch",
+  "status": "queued",
   "translation_attempts": 1,
   "translation_key": "4d2a7bf97b6d9911eb5b2eb04b1551164053123478fe08a657a2133e4079f6e6",
   "translation_model_actual": "gpt-6-luna"

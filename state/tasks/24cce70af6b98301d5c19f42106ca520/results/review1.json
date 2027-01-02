@@ -1,0 +1,45 @@
+{
+  "provenance": {
+    "model": "gpt-6-luna",
+    "request_id": "74b003e8-5b6f-4776-b6b0-8a1ba5500c77",
+    "response_id": "chatcmpl-F1qYyzofNv21sr6G99uesj2AlnBtf",
+    "usage": {
+      "completion_tokens": 796,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 599,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 5001,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 3898,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 5797
+    }
+  },
+  "received_at": "2027-01-02T10:26:15+00:00",
+  "result": {
+    "findings": [
+      {
+        "location": "Paragraph under “Make me an edifying Sister…”",
+        "severity": "major",
+        "source_quote": "“any widows or fatherless children in our church family”",
+        "suggested_fix": "Replace “anak-anak yatim” with “anak-anak yang tidak memiliki ayah” to preserve the source’s reference to fatherless children, not necessarily children orphaned of both parents.",
+        "translation_quote": "“para janda atau anak-anak yatim di keluarga jemaat kami”"
+      },
+      {
+        "location": "Psalm 61:1–2 quotation",
+        "severity": "minor",
+        "source_quote": "“when my heart is overwhelmed”",
+        "suggested_fix": "Consider “ketika hatiku diliputi kesesakan” to convey being overwhelmed more directly.",
+        "translation_quote": "“ketika hatiku lemah lesu”"
+      }
+    ],
+    "findings_complete": true,
+    "passed": false,
+    "score": 94
+  }
+}

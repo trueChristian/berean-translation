@@ -1,0 +1,21 @@
+{
+  "findings": [
+    {
+      "location": "Paragraph under “Make me an edifying Sister…”",
+      "severity": "major",
+      "source_quote": "“any widows or fatherless children in our church family”",
+      "suggested_fix": "Replace “anak-anak yatim” with “anak-anak yang tidak memiliki ayah” to preserve the source’s reference to fatherless children, not necessarily children orphaned of both parents.",
+      "translation_quote": "“para janda atau anak-anak yatim di keluarga jemaat kami”"
+    },
+    {
+      "location": "Psalm 61:1–2 quotation",
+      "severity": "minor",
+      "source_quote": "“when my heart is overwhelmed”",
+      "suggested_fix": "Consider “ketika hatiku diliputi kesesakan” to convey being overwhelmed more directly.",
+      "translation_quote": "“ketika hatiku lemah lesu”"
+    }
+  ],
+  "outcome": "quality_rejection",
+  "reason": null,
+  "stage": "review1"
+}

@@ -1,0 +1,38 @@
+{
+  "provenance": {
+    "model": "gpt-6-luna",
+    "request_id": "a5498f93-a3aa-46aa-8381-217747c1d0c2",
+    "response_id": "chatcmpl-F1qYyD6B3eiq67yGZq9Sk7DpHLFKu",
+    "usage": {
+      "completion_tokens": 908,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 771,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 17772,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 16669,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 18680
+    }
+  },
+  "received_at": "2027-01-02T10:26:13+00:00",
+  "result": {
+    "findings": [
+      {
+        "location": "Fotnot 2",
+        "severity": "major",
+        "source_quote": "“the difference between love and charity is that charity is love in action!”",
+        "suggested_fix": "Ändra till: ”Lägg märke till skillnaden mellan kärlek och kärleksgärningar: kärleksgärningar är kärlek i handling!”",
+        "translation_quote": "”skillnaden mellan kärlek och barmhärtighet: barmhärtighet är kärlek i handling!”"
+      }
+    ],
+    "findings_complete": true,
+    "passed": false,
+    "score": 94
+  }
+}

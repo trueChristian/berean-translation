@@ -1,0 +1,14 @@
+{
+  "findings": [
+    {
+      "location": "HTML, paragraph beginning «¡Por amor a Dios…»",
+      "severity": "major",
+      "source_quote": "Dread them as you would a devouring fire, or a destroying plague",
+      "suggested_fix": "Témanlos como temerían un fuego devorador o una plaga destructora",
+      "translation_quote": "Témannos como temerían un fuego devorador o una plaga destructora"
+    }
+  ],
+  "outcome": "quality_rejection",
+  "reason": null,
+  "stage": "review1"
+}

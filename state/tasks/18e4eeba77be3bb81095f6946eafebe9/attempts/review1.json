@@ -1,0 +1,32 @@
+{
+  "received_at": "2027-01-02T10:26:09+00:00",
+  "response": {
+    "content": "{\"findings\":[{\"location\":\"Segundo poema, descripción del primer extremo\",\"severity\":\"minor\",\"source_quote\":\"One extreme is completely mealy and wobbly-souled\",\"suggested_fix\":\"Un extremo es completamente apocado y de espíritu vacilante;\",\"translation_quote\":\"Un extremo es completamente dócil y de espíritu vacilante;\"}],\"findings_complete\":true,\"passed\":true,\"score\":98}",
+    "content_bytes": 375,
+    "content_evidence_truncated": false,
+    "content_sha256": "ed609a8d203aa0cb83eca2798ada3c22e04341b88c93b7465950a1f14b145ebe",
+    "finish_reason": "stop",
+    "model": "gpt-6-luna",
+    "outcome": "structured_response",
+    "provider_failure": null,
+    "usage": {
+      "completion_tokens": 677,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 572,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 2385,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 1282,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 3062
+    }
+  },
+  "review_attempts": 1,
+  "stage": "review1",
+  "translation_attempts": 1
+}

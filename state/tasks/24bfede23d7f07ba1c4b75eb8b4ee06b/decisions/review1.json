@@ -1,0 +1,21 @@
+{
+  "findings": [
+    {
+      "location": "Article, heading « Endurer les difficultés », final sentence",
+      "severity": "major",
+      "source_quote": "“love not our lives unto the death.”",
+      "suggested_fix": "Replace « n’aimons pas notre vie jusqu’à craindre la mort » with « n’aimons pas notre vie jusqu’à la mort » so the sentence conveys that they do not love their lives even in the face of death.",
+      "translation_quote": "« n’aimons pas notre vie jusqu’à craindre la mort »"
+    },
+    {
+      "location": "Article, quotation II Cor. 10:3-4",
+      "severity": "major",
+      "source_quote": "“For though we walk in the flesh, we do not war after the flesh”",
+      "suggested_fix": "Replace « Si nous marchons dans la chair » with « Bien que nous marchions dans la chair » to preserve the concessive meaning of “though.”",
+      "translation_quote": "« Si nous marchons dans la chair, nous ne combattons pas selon la chair. »"
+    }
+  ],
+  "outcome": "quality_rejection",
+  "reason": null,
+  "stage": "review1"
+}

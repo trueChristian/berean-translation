@@ -1,0 +1,21 @@
+{
+  "findings": [
+    {
+      "location": "Paragraph 3",
+      "severity": "minor",
+      "source_quote": "this “spirit of world peace”",
+      "suggested_fix": "Change “huu ‘roho ya amani ya ulimwengu’” to “roho hii ya amani ya ulimwengu” for natural Kiswahili agreement.",
+      "translation_quote": "huu “roho ya amani ya ulimwengu”"
+    },
+    {
+      "location": "Paragraph 5",
+      "severity": "minor",
+      "source_quote": "I took him up on his offer.",
+      "suggested_fix": "Replace “Nilikubali ombi lake” with “Nilikubali ofa yake” to retain the sense of accepting his offer.",
+      "translation_quote": "Nilikubali ombi lake."
+    }
+  ],
+  "outcome": "quality_pass",
+  "reason": null,
+  "stage": "review1"
+}

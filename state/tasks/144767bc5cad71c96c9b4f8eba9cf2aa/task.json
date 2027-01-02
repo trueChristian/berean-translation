@@ -5,7 +5,6 @@
   "autonomous_recovery": false,
   "base_html_sha256": null,
   "base_metadata_sha256": null,
-  "batch": "60b719ef08154b449b8dc9256f3de217",
   "campaign": "auto-7f0add8bfa4ecf4ec6308491de7831ded60fcebf1cb236c30e037d82d1553f61",
   "created_at": "2026-12-04T12:38:24+00:00",
   "events": [
@@ -28,10 +27,39 @@
         },
         "total_tokens": 11578
       }
+    },
+    {
+      "model": "gpt-6-luna",
+      "stage": "review1",
+      "usage": {
+        "completion_tokens": 1310,
+        "completion_tokens_details": {
+          "accepted_prediction_tokens": 0,
+          "audio_tokens": 0,
+          "reasoning_tokens": 1162,
+          "rejected_prediction_tokens": 0
+        },
+        "prompt_tokens": 11932,
+        "prompt_tokens_details": {
+          "audio_tokens": 0,
+          "cache_write_tokens": 10829,
+          "cached_tokens": 1100
+        },
+        "total_tokens": 13242
+      }
     }
   ],
   "failure_kind": "structured_response",
-  "findings": [],
+  "findings": [
+    {
+      "location": "HTML, paragraph beginning “사람들은 귀 기울여 듣고”",
+      "severity": "minor",
+      "source_quote": "“commenting on some parts and grunting their approval”",
+      "suggested_fix": "“일부 대목에는 의견을 말하고 거의 모든 절 끝에 낮은 탄성으로 찬성을 나타냅니다.”",
+      "translation_quote": "“일부 대목에는 의견을 말하며 거의 모든 절 끝에 찬성의 뜻으로 으르렁거립니다.”"
+    }
+  ],
+  "finished_at": "2027-01-02T10:26:08+00:00",
   "id": "144767bc5cad71c96c9b4f8eba9cf2aa",
   "issue_id": "3fba45ba-eb36-49bf-9272-4767bc5087d3",
   "language": "kor",
@@ -120,9 +148,11 @@
     }
   },
   "protected": false,
+  "quality_score": 98,
   "rejection_reason": "Audit the full candidate against the authoritative English and substantiate each finding",
   "review_attempts": 1,
   "review_model": "gpt-6-luna",
+  "review_model_actual": "gpt-6-luna",
   "source_snapshot": "state/sources/bc2e217ff66e0fd69bd7b24abb85374f7e779c03073f6a7fc22f6b3a02dfcdfe.json",
   "stage": "review1",
   "stage_budget": {
@@ -138,7 +168,7 @@
     "total_reserved_usd": 0.092073,
     "version": 1
   },
-  "status": "in_batch",
+  "status": "complete",
   "translation_attempts": 1,
   "translation_key": "27d530acf5505607eb6c14583ee7223feb5af2ecfb7bb812c3284c02e6e2a27d",
   "translation_model_actual": "gpt-6-luna"

@@ -1,0 +1,14 @@
+{
+  "findings": [
+    {
+      "location": "HTML, paragraph beginning « Nous pouvons véritablement faire l’expérience de la nouvelle naissance »",
+      "severity": "minor",
+      "source_quote": "“the cares of life, riches, wives, farms, and other interests”",
+      "suggested_fix": "Remplacer « les femmes » par « les épouses » pour préserver le sens de « wives » dans cette liste.",
+      "translation_quote": "« les soucis de la vie, les richesses, les femmes, les fermes et d’autres intérêts »"
+    }
+  ],
+  "outcome": "quality_pass",
+  "reason": null,
+  "stage": "review1"
+}

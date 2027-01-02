@@ -1,0 +1,14 @@
+{
+  "findings": [
+    {
+      "location": "HTML: quote from Genesis 50:15–21, final blockquote",
+      "severity": "major",
+      "source_quote": "And Joseph said unto them, Fear not: for am I in the place of God?",
+      "suggested_fix": "И сказал Иосиф: не бойтесь, разве я на месте Бога?",
+      "translation_quote": "И сказал Иосиф: не бойтесь, ибо я боюсь Бога;"
+    }
+  ],
+  "outcome": "quality_rejection",
+  "reason": null,
+  "stage": "review1"
+}

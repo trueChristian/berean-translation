@@ -1,0 +1,38 @@
+{
+  "provenance": {
+    "model": "gpt-6-luna",
+    "request_id": "56502bc7-e579-45d5-92c7-b070e86a0b26",
+    "response_id": "chatcmpl-F1qYyx7wvnOdMq2oglDzzdByinPJv",
+    "usage": {
+      "completion_tokens": 477,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 385,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 1551,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 448,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 2028
+    }
+  },
+  "received_at": "2027-01-02T10:26:11+00:00",
+  "result": {
+    "findings": [
+      {
+        "location": "第二节第4行",
+        "severity": "minor",
+        "source_quote": "Oh, costly valor never won!",
+        "suggested_fix": "啊，那从未赢得、代价高昂的英勇！",
+        "translation_quote": "啊，那从未赢得的昂贵勇气！"
+      }
+    ],
+    "findings_complete": true,
+    "passed": true,
+    "score": 98
+  }
+}

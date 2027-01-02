@@ -1,0 +1,45 @@
+{
+  "provenance": {
+    "model": "gpt-6-luna",
+    "request_id": "afc89502-ea52-41a9-9661-7dcccdb87b2b",
+    "response_id": "chatcmpl-F1qYxAobrFftx4qG4LGA8ETj56LZa",
+    "usage": {
+      "completion_tokens": 993,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 750,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 13823,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 12720,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 14816
+    }
+  },
+  "received_at": "2027-01-02T10:26:05+00:00",
+  "result": {
+    "findings": [
+      {
+        "location": "Paragraph beginning “I am jealous over you”",
+        "severity": "major",
+        "source_quote": "I am jealous over you, brethren, with a godly jealously.",
+        "suggested_fix": "Ek is jaloers oor julle, broers, met ’n goddelike jaloersheid.",
+        "translation_quote": "Ek is besorg oor julle, broers, met ’n goddelike besorgdheid."
+      },
+      {
+        "location": "Paragraph beginning “I don’t think that is the correct approach”",
+        "severity": "major",
+        "source_quote": "And dad is “up to here” trying to keep up with several children and all their accounts and “friends”.",
+        "suggested_fix": "En Pa is “tot hier toe” keelvol daarvoor om met verskeie kinders en al hulle rekeninge en “vriende” te probeer byhou.",
+        "translation_quote": "En Pa is “hier bo” besig om te probeer byhou met verskeie kinders en al hulle rekeninge en “vriende”."
+      }
+    ],
+    "findings_complete": true,
+    "passed": false,
+    "score": 93
+  }
+}

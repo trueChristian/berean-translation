@@ -1,0 +1,32 @@
+{
+  "received_at": "2027-01-02T10:26:07+00:00",
+  "response": {
+    "content": "{\"findings\":[{\"location\":\"Opening paragraph, 2 Corinthians 2:15–17 quotation\",\"severity\":\"major\",\"source_quote\":\"“For we are not as many, which corrupt the word of God: but as of sincerity, but as of God, in the sight of God speak we in Christ.”\",\"suggested_fix\":\"Replace the final clause with wording that preserves the source’s claim without adding that the speakers were “sent” by God, for example: «…αλλά μιλάμε με ειλικρίνεια, ως άνθρωποι από τον Θεό, ενώπιον του Θεού, εν Χριστώ.»\",\"translation_quote\":\"«Γιατί δεν είμαστε σαν τους πολλούς που νοθεύουν τον λόγο του Θεού, αλλά μιλάμε με ειλικρίνεια, σαν άνθρωποι σταλμένοι από τον Θεό, ενώπιον του Θεού, εν Χριστώ.»\"},{\"location\":\"Quotation reference after Colossians 3:1–3\",\"severity\":\"minor\",\"source_quote\":\"Co. 3:1-3\",\"suggested_fix\":\"Use the conventional Greek abbreviation for Colossians: «Κολ. 3:1-3».\",\"translation_quote\":\"Κο. 3:1-3\"},{\"location\":\"Quotation reference after Colossians 3:4\",\"severity\":\"minor\",\"source_quote\":\"Co. 3:4\",\"suggested_fix\":\"Use the conventional Greek abbreviation for Colossians: «Κολ. 3:4».\",\"translation_quote\":\"Κο. 3:4\"}],\"findings_complete\":true,\"passed\":false,\"score\":93}",
+    "content_bytes": 1391,
+    "content_evidence_truncated": false,
+    "content_sha256": "08d2e029581ac7c41e3341e7271b734a4f05bd8647ab5d5b179a30dc51be8c8e",
+    "finish_reason": "stop",
+    "model": "gpt-6-luna",
+    "outcome": "structured_response",
+    "provider_failure": null,
+    "usage": {
+      "completion_tokens": 1264,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 902,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 11066,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 9963,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 12330
+    }
+  },
+  "review_attempts": 1,
+  "stage": "review1",
+  "translation_attempts": 1
+}

@@ -1,0 +1,35 @@
+{
+  "findings": [
+    {
+      "location": "Image alt text",
+      "severity": "minor",
+      "source_quote": "A seated man reads and writes at a desk beside a window.",
+      "suggested_fix": "رجل جالس يقرأ ويكتب على مكتب بجوار نافذة.",
+      "translation_quote": "رجل جالس يقرأ ويكتب إلى مكتب بجوار نافذة."
+    },
+    {
+      "location": "Paragraph 3",
+      "severity": "minor",
+      "source_quote": "I chose a steno-pad as the spiral is on the top and would not interfere with my hand.",
+      "suggested_fix": "فاخترت دفترًا للتدوين المختزل، لأن سلكه الحلزوني في أعلاه ولن يعيق يدي.",
+      "translation_quote": "فاخترت دفترًا مختزلًا، لأن سلكه الحلزوني في أعلاه ولن يعيق يدي."
+    },
+    {
+      "location": "Paragraph 3",
+      "severity": "minor",
+      "source_quote": "writing other pertinent thoughts on the overleaf as well.",
+      "suggested_fix": "ثم سرعان ما بدأت أدوّن أفكارًا أخرى ذات صلة على ظهر الورقة أيضًا.",
+      "translation_quote": "ثم سرعان ما بدأت أدوّن أفكارًا أخرى ذات صلة على الصفحة المقابلة أيضًا."
+    },
+    {
+      "location": "Final paragraph",
+      "severity": "minor",
+      "source_quote": "step into the waters of spiritual exercises.",
+      "suggested_fix": "والانخراط في الممارسات الروحية.",
+      "translation_quote": "والخوض في مياه الممارسات الروحية."
+    }
+  ],
+  "outcome": "quality_pass",
+  "reason": null,
+  "stage": "review1"
+}

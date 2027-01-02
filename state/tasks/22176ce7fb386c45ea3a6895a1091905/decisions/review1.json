@@ -1,0 +1,21 @@
+{
+  "findings": [
+    {
+      "location": "Holidays, paragraph 3",
+      "severity": "minor",
+      "source_quote": "“By American standards the lake is very underdeveloped”",
+      "suggested_fix": "«Με αμερικανικά δεδομένα, η λίμνη είναι πολύ υποανάπτυκτη»",
+      "translation_quote": "«Με αμερικανικά δεδομένα, η λίμνη είναι πολύ ανεπτυγμένη σε μικρό βαθμό»"
+    },
+    {
+      "location": "Hopes, paragraph 4",
+      "severity": "minor",
+      "source_quote": "“add to this spiritual tinderbox a special move of His saving grace”",
+      "suggested_fix": "«προσθέσει σε αυτή την πνευματικά εύφλεκτη κατάσταση μια ξεχωριστή κίνηση της σωτήριας χάρης Του»",
+      "translation_quote": "«προσθέσει σε αυτόν τον πνευματικό πυροσωλήνα μια ξεχωριστή κίνηση της σωτήριας χάρης Του»"
+    }
+  ],
+  "outcome": "quality_pass",
+  "reason": null,
+  "stage": "review1"
+}

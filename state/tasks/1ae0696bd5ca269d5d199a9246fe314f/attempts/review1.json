@@ -1,0 +1,32 @@
+{
+  "received_at": "2027-01-02T10:26:10+00:00",
+  "response": {
+    "content": "{\"findings\":[{\"location\":\"Reader letter from Pennsylvania, sentence beginning «Γιατί οι ανθρώπινες γνώμες σας…»\",\"severity\":\"major\",\"source_quote\":\"Why are your human opinions keeping you from moving on with God…\",\"suggested_fix\":\"Γιατί οι ανθρώπινες γνώμες σας σας εμποδίζουν να προχωρήσετε με τον Θεό…\",\"translation_quote\":\"Γιατί οι ανθρώπινες γνώμες σας με εμποδίζουν να προχωρήσω με τον Θεό…\"}],\"findings_complete\":true,\"passed\":false,\"score\":94}",
+    "content_bytes": 603,
+    "content_evidence_truncated": false,
+    "content_sha256": "2e0f9b44740f97240982b0eb2b11e9704169cde1db9e200f2cb6f84664875348",
+    "finish_reason": "stop",
+    "model": "gpt-6-luna",
+    "outcome": "structured_response",
+    "provider_failure": null,
+    "usage": {
+      "completion_tokens": 771,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 626,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 4898,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 3795,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 5669
+    }
+  },
+  "review_attempts": 1,
+  "stage": "review1",
+  "translation_attempts": 1
+}

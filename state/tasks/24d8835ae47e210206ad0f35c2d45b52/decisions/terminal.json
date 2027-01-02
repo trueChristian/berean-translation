@@ -1,0 +1,14 @@
+{
+  "findings": [
+    {
+      "location": "正文，财务报告段落",
+      "severity": "minor",
+      "source_quote": "I sincerely thank each one of you who have helped in any way with the work here.",
+      "suggested_fix": "我衷心感谢你们每一位以任何方式帮助这里事工的人。",
+      "translation_quote": "我衷心感谢你们每一位以任何方式帮助这里工作的弟兄姊妹。"
+    }
+  ],
+  "outcome": "complete",
+  "reason": null,
+  "stage": "terminal"
+}

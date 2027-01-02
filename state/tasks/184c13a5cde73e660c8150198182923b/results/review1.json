@@ -1,0 +1,38 @@
+{
+  "provenance": {
+    "model": "gpt-6-luna",
+    "request_id": "4e12ea7e-8233-4c17-b21e-fa9561977297",
+    "response_id": "chatcmpl-F1qYxs3ds4atPiJuDwpqfHGQNPpRw",
+    "usage": {
+      "completion_tokens": 759,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 622,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 6491,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 5388,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 7250
+    }
+  },
+  "received_at": "2027-01-02T10:26:09+00:00",
+  "result": {
+    "findings": [
+      {
+        "location": "HTML, paragraph beginning « Nous pouvons véritablement faire l’expérience de la nouvelle naissance »",
+        "severity": "minor",
+        "source_quote": "“the cares of life, riches, wives, farms, and other interests”",
+        "suggested_fix": "Remplacer « les femmes » par « les épouses » pour préserver le sens de « wives » dans cette liste.",
+        "translation_quote": "« les soucis de la vie, les richesses, les femmes, les fermes et d’autres intérêts »"
+      }
+    ],
+    "findings_complete": true,
+    "passed": true,
+    "score": 99
+  }
+}

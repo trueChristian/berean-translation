@@ -1,0 +1,59 @@
+{
+  "provenance": {
+    "model": "gpt-6-luna",
+    "request_id": "7514a641-7f3f-4708-bcc1-f806b3381fe7",
+    "response_id": "chatcmpl-F1qYyDbJaE7h3Y9YvMwTrx5kK04TX",
+    "usage": {
+      "completion_tokens": 722,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 400,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 3690,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 2587,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 4412
+    }
+  },
+  "received_at": "2027-01-02T10:26:06+00:00",
+  "result": {
+    "findings": [
+      {
+        "location": "Image alt text",
+        "severity": "minor",
+        "source_quote": "A seated man reads and writes at a desk beside a window.",
+        "suggested_fix": "رجل جالس يقرأ ويكتب على مكتب بجوار نافذة.",
+        "translation_quote": "رجل جالس يقرأ ويكتب إلى مكتب بجوار نافذة."
+      },
+      {
+        "location": "Paragraph 3",
+        "severity": "minor",
+        "source_quote": "I chose a steno-pad as the spiral is on the top and would not interfere with my hand.",
+        "suggested_fix": "فاخترت دفترًا للتدوين المختزل، لأن سلكه الحلزوني في أعلاه ولن يعيق يدي.",
+        "translation_quote": "فاخترت دفترًا مختزلًا، لأن سلكه الحلزوني في أعلاه ولن يعيق يدي."
+      },
+      {
+        "location": "Paragraph 3",
+        "severity": "minor",
+        "source_quote": "writing other pertinent thoughts on the overleaf as well.",
+        "suggested_fix": "ثم سرعان ما بدأت أدوّن أفكارًا أخرى ذات صلة على ظهر الورقة أيضًا.",
+        "translation_quote": "ثم سرعان ما بدأت أدوّن أفكارًا أخرى ذات صلة على الصفحة المقابلة أيضًا."
+      },
+      {
+        "location": "Final paragraph",
+        "severity": "minor",
+        "source_quote": "step into the waters of spiritual exercises.",
+        "suggested_fix": "والانخراط في الممارسات الروحية.",
+        "translation_quote": "والخوض في مياه الممارسات الروحية."
+      }
+    ],
+    "findings_complete": true,
+    "passed": true,
+    "score": 97
+  }
+}

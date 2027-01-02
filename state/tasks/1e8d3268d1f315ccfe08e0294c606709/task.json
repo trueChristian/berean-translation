@@ -5,7 +5,6 @@
   "autonomous_recovery": false,
   "base_html_sha256": null,
   "base_metadata_sha256": null,
-  "batch": "60b719ef08154b449b8dc9256f3de217",
   "campaign": "auto-7f0add8bfa4ecf4ec6308491de7831ded60fcebf1cb236c30e037d82d1553f61",
   "created_at": "2026-12-04T12:38:24+00:00",
   "events": [
@@ -28,10 +27,53 @@
         },
         "total_tokens": 4833
       }
+    },
+    {
+      "model": "gpt-6-luna",
+      "stage": "review1",
+      "usage": {
+        "completion_tokens": 884,
+        "completion_tokens_details": {
+          "accepted_prediction_tokens": 0,
+          "audio_tokens": 0,
+          "reasoning_tokens": 590,
+          "rejected_prediction_tokens": 0
+        },
+        "prompt_tokens": 5187,
+        "prompt_tokens_details": {
+          "audio_tokens": 0,
+          "cache_write_tokens": 4084,
+          "cached_tokens": 1100
+        },
+        "total_tokens": 6071
+      }
     }
   ],
   "failure_kind": "structured_response",
-  "findings": [],
+  "findings": [
+    {
+      "location": "Opening Scripture quotation",
+      "severity": "minor",
+      "source_quote": "“out of the miry clay”",
+      "suggested_fix": "Use a natural Kiswahili phrase for muddy mire, such as “kutoka katika matope mazito,” instead of the redundant “matope yenye tope.”",
+      "translation_quote": "“kutoka katika matope yenye tope”"
+    },
+    {
+      "location": "Paragraph beginning “Nilikuwa chini ya hatia kubwa moyoni”",
+      "severity": "minor",
+      "source_quote": "“I was under deep conviction all week.”",
+      "suggested_fix": "Render the spiritual sense of conviction more clearly, for example: “Nilihisi kwa nguvu sana kushawishiwa moyoni kutubu wiki nzima.”",
+      "translation_quote": "“Nilikuwa chini ya hatia kubwa moyoni wiki nzima.”"
+    },
+    {
+      "location": "Paragraph beginning “Nilikuwa chini ya hatia kubwa moyoni,” sentence about the Saturday-night sermon",
+      "severity": "minor",
+      "source_quote": "“This message really convicted me”",
+      "suggested_fix": "Use wording that conveys being deeply convicted in conscience, such as “Ujumbe huo ulinichochea sana kutambua dhambi zangu,” rather than wording that can suggest condemnation.",
+      "translation_quote": "“Ujumbe huo ulinihukumu sana”"
+    }
+  ],
+  "finished_at": "2027-01-02T10:26:12+00:00",
   "id": "1e8d3268d1f315ccfe08e0294c606709",
   "issue_id": "3fba45ba-eb36-49bf-9272-4767bc5087d3",
   "language": "swa",
@@ -120,9 +162,11 @@
     }
   },
   "protected": false,
+  "quality_score": 96,
   "rejection_reason": "Audit the full candidate against the authoritative English and substantiate each finding",
   "review_attempts": 1,
   "review_model": "gpt-6-luna",
+  "review_model_actual": "gpt-6-luna",
   "source_snapshot": "state/sources/dd21885a57e0a533a59a139079980a62fe55fd655b3011fc942f3ca2dc29494f.json",
   "stage": "review1",
   "stage_budget": {
@@ -138,7 +182,7 @@
     "total_reserved_usd": 0.08783,
     "version": 1
   },
-  "status": "in_batch",
+  "status": "complete",
   "translation_attempts": 1,
   "translation_key": "44c0a533a1b35d8b91f354bfc750b36b51106c43302290cdeabfc70c24b126d8",
   "translation_model_actual": "gpt-6-luna"

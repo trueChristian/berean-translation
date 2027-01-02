@@ -5,7 +5,6 @@
   "autonomous_recovery": false,
   "base_html_sha256": null,
   "base_metadata_sha256": null,
-  "batch": "60b719ef08154b449b8dc9256f3de217",
   "campaign": "auto-7f0add8bfa4ecf4ec6308491de7831ded60fcebf1cb236c30e037d82d1553f61",
   "created_at": "2026-12-04T12:38:25+00:00",
   "events": [
@@ -28,10 +27,53 @@
         },
         "total_tokens": 8830
       }
+    },
+    {
+      "model": "gpt-6-luna",
+      "stage": "review1",
+      "usage": {
+        "completion_tokens": 840,
+        "completion_tokens_details": {
+          "accepted_prediction_tokens": 0,
+          "audio_tokens": 0,
+          "reasoning_tokens": 541,
+          "rejected_prediction_tokens": 0
+        },
+        "prompt_tokens": 9184,
+        "prompt_tokens_details": {
+          "audio_tokens": 0,
+          "cache_write_tokens": 8081,
+          "cached_tokens": 1100
+        },
+        "total_tokens": 10024
+      }
     }
   ],
   "failure_kind": "structured_response",
-  "findings": [],
+  "findings": [
+    {
+      "location": "Image alt text, first and second images",
+      "severity": "minor",
+      "source_quote": "“left forearm and hand wearing a shackle” / “right forearm and hand wearing a shackle”",
+      "suggested_fix": "Use « avant-bras et main gauches portant des fers » and « avant-bras et main droits portant des fers » to convey the restraint naturally in French.",
+      "translation_quote": "« avant-bras et main gauches portant un entrave » / « avant-bras et main droits portant un entrave »"
+    },
+    {
+      "location": "Numbered list, item 5",
+      "severity": "minor",
+      "source_quote": "“carry his pack for a mile”",
+      "suggested_fix": "Replace « porter son paquet sur un mille » with « porter son paquet sur une distance d’un mille » for more idiomatic French.",
+      "translation_quote": "« porter son paquet sur un mille »"
+    },
+    {
+      "location": "Numbered list of recommendations, item 2",
+      "severity": "minor",
+      "source_quote": "“without a single plea before the crucified Lord Jesus”",
+      "suggested_fix": "Replace « sans la moindre excuse » with « sans le moindre argument à faire valoir » to convey the sense of having no plea before the Lord.",
+      "translation_quote": "« sans la moindre excuse devant le Seigneur Jésus crucifié »"
+    }
+  ],
+  "finished_at": "2027-01-02T10:26:15+00:00",
   "id": "24ea18dba8fd642239fc7b0f857560ac",
   "issue_id": "445343a4-be17-4610-a1af-e3e197cb048d",
   "language": "fra",
@@ -120,9 +162,11 @@
     }
   },
   "protected": false,
+  "quality_score": 96,
   "rejection_reason": "Audit the full candidate against the authoritative English and substantiate each finding",
   "review_attempts": 1,
   "review_model": "gpt-6-luna",
+  "review_model_actual": "gpt-6-luna",
   "source_snapshot": "state/sources/f880e150284b8b970b3e91f3b5a1f3d2a753f06d42ad95a313877241fbe18621.json",
   "stage": "review1",
   "stage_budget": {
@@ -138,7 +182,7 @@
     "total_reserved_usd": 0.090091,
     "version": 1
   },
-  "status": "in_batch",
+  "status": "complete",
   "translation_attempts": 1,
   "translation_key": "b1091ae033ea2ec8f01cc6bb22973f1ef549e0ae16e398cae88dc8e6acfa0256",
   "translation_model_actual": "gpt-6-luna"

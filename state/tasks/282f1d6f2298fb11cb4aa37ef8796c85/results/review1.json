@@ -1,0 +1,38 @@
+{
+  "provenance": {
+    "model": "gpt-6-luna",
+    "request_id": "4d3565f5-cbae-4cba-92d3-3996024d0f2c",
+    "response_id": "chatcmpl-F1qYyK0IceRi8UzkV13XWqxoqV4HE",
+    "usage": {
+      "completion_tokens": 487,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 368,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 9284,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 8181,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 9771
+    }
+  },
+  "received_at": "2027-01-02T10:26:18+00:00",
+  "result": {
+    "findings": [
+      {
+        "location": "HTML: quote from Genesis 50:15–21, final blockquote",
+        "severity": "major",
+        "source_quote": "And Joseph said unto them, Fear not: for am I in the place of God?",
+        "suggested_fix": "И сказал Иосиф: не бойтесь, разве я на месте Бога?",
+        "translation_quote": "И сказал Иосиф: не бойтесь, ибо я боюсь Бога;"
+      }
+    ],
+    "findings_complete": true,
+    "passed": false,
+    "score": 93
+  }
+}

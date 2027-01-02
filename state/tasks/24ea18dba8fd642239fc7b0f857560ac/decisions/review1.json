@@ -1,0 +1,28 @@
+{
+  "findings": [
+    {
+      "location": "Image alt text, first and second images",
+      "severity": "minor",
+      "source_quote": "“left forearm and hand wearing a shackle” / “right forearm and hand wearing a shackle”",
+      "suggested_fix": "Use « avant-bras et main gauches portant des fers » and « avant-bras et main droits portant des fers » to convey the restraint naturally in French.",
+      "translation_quote": "« avant-bras et main gauches portant un entrave » / « avant-bras et main droits portant un entrave »"
+    },
+    {
+      "location": "Numbered list, item 5",
+      "severity": "minor",
+      "source_quote": "“carry his pack for a mile”",
+      "suggested_fix": "Replace « porter son paquet sur un mille » with « porter son paquet sur une distance d’un mille » for more idiomatic French.",
+      "translation_quote": "« porter son paquet sur un mille »"
+    },
+    {
+      "location": "Numbered list of recommendations, item 2",
+      "severity": "minor",
+      "source_quote": "“without a single plea before the crucified Lord Jesus”",
+      "suggested_fix": "Replace « sans la moindre excuse » with « sans le moindre argument à faire valoir » to convey the sense of having no plea before the Lord.",
+      "translation_quote": "« sans la moindre excuse devant le Seigneur Jésus crucifié »"
+    }
+  ],
+  "outcome": "quality_pass",
+  "reason": null,
+  "stage": "review1"
+}

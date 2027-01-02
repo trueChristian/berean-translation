@@ -5,7 +5,6 @@
   "autonomous_recovery": false,
   "base_html_sha256": null,
   "base_metadata_sha256": null,
-  "batch": "60b719ef08154b449b8dc9256f3de217",
   "campaign": "auto-7f0add8bfa4ecf4ec6308491de7831ded60fcebf1cb236c30e037d82d1553f61",
   "created_at": "2026-12-04T12:38:22+00:00",
   "events": [
@@ -28,10 +27,38 @@
         },
         "total_tokens": 17446
       }
+    },
+    {
+      "model": "gpt-6-luna",
+      "stage": "review1",
+      "usage": {
+        "completion_tokens": 908,
+        "completion_tokens_details": {
+          "accepted_prediction_tokens": 0,
+          "audio_tokens": 0,
+          "reasoning_tokens": 771,
+          "rejected_prediction_tokens": 0
+        },
+        "prompt_tokens": 17772,
+        "prompt_tokens_details": {
+          "audio_tokens": 0,
+          "cache_write_tokens": 16669,
+          "cached_tokens": 1100
+        },
+        "total_tokens": 18680
+      }
     }
   ],
   "failure_kind": "structured_response",
-  "findings": [],
+  "findings": [
+    {
+      "location": "Fotnot 2",
+      "severity": "major",
+      "source_quote": "“the difference between love and charity is that charity is love in action!”",
+      "suggested_fix": "Ändra till: ”Lägg märke till skillnaden mellan kärlek och kärleksgärningar: kärleksgärningar är kärlek i handling!”",
+      "translation_quote": "”skillnaden mellan kärlek och barmhärtighet: barmhärtighet är kärlek i handling!”"
+    }
+  ],
   "id": "21e17d4ec584cd846a771890f940cf87",
   "issue_id": "366e9292-c1d1-4599-a047-8f440f0b65c0",
   "language": "swe",
@@ -120,11 +147,13 @@
     }
   },
   "protected": false,
+  "quality_score": 94,
   "rejection_reason": "Audit the full candidate against the authoritative English and substantiate each finding",
   "review_attempts": 1,
   "review_model": "gpt-6-luna",
+  "review_model_actual": "gpt-6-luna",
   "source_snapshot": "state/sources/fadf4e9cebb95aaf76f34d8368f13c34d448838a790b13cef1d52df443483e94.json",
-  "stage": "review1",
+  "stage": "correct",
   "stage_budget": {
     "initial_stage": "translate",
     "max_candidate_bytes": 120000,
@@ -138,7 +167,7 @@
     "total_reserved_usd": 0.132419,
     "version": 1
   },
-  "status": "in_batch",
+  "status": "queued",
   "translation_attempts": 1,
   "translation_key": "6c4c88bf19355b666915f3613ba8c1b06560df0374516b6dbb1ed3d024789dbc",
   "translation_model_actual": "gpt-6-luna"

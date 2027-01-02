@@ -1,0 +1,32 @@
+{
+  "received_at": "2027-01-02T10:26:17+00:00",
+  "response": {
+    "content": "{\"findings\":[{\"location\":\"Paragrafo sotto «Se, quando lo Spirito mi convince…»\",\"severity\":\"minor\",\"source_quote\":\"The new covenant’s standard is impossibly high for the flesh.\",\"suggested_fix\":\"Il criterio della nuova alleanza è troppo elevato perché la carne possa raggiungerlo.\",\"translation_quote\":\"Il criterio della nuova alleanza è impossibilmente elevato per la carne.\"}],\"findings_complete\":true,\"passed\":true,\"score\":99}",
+    "content_bytes": 438,
+    "content_evidence_truncated": false,
+    "content_sha256": "141e059272a8f5a69e6bfdfadccaac345b6d3451b6965b4f1f00db22f16d6e4a",
+    "finish_reason": "stop",
+    "model": "gpt-6-luna",
+    "outcome": "structured_response",
+    "provider_failure": null,
+    "usage": {
+      "completion_tokens": 510,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 397,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 5246,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 4143,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 5756
+    }
+  },
+  "review_attempts": 1,
+  "stage": "review1",
+  "translation_attempts": 1
+}

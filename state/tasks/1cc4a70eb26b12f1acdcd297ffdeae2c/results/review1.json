@@ -1,0 +1,38 @@
+{
+  "provenance": {
+    "model": "gpt-6-luna",
+    "request_id": "a6499c99-2be5-413a-8908-d7f446a9539d",
+    "response_id": "chatcmpl-F1qYyO65ow7tXzxGyhViqu5yQnAiY",
+    "usage": {
+      "completion_tokens": 566,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 470,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 3401,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 2298,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 3967
+    }
+  },
+  "received_at": "2027-01-02T10:26:11+00:00",
+  "result": {
+    "findings": [
+      {
+        "location": "title",
+        "severity": "minor",
+        "source_quote": "The Refining of a Burdened and Unworthy Disciple",
+        "suggested_fix": "En betungad och ovärdig lärjunge luttras",
+        "translation_quote": "En tyngdbelastad och ovärdig lärjunge luttras"
+      }
+    ],
+    "findings_complete": true,
+    "passed": true,
+    "score": 99
+  }
+}

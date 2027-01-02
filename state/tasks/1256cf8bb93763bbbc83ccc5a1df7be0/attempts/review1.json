@@ -1,0 +1,32 @@
+{
+  "received_at": "2027-01-02T10:26:06+00:00",
+  "response": {
+    "content": "{\"findings\":[{\"location\":\"Jeremia 2:13-aanhaling\",\"severity\":\"major\",\"source_quote\":\"“they have forsaken me the fountain of living waters, and hewed them out cisterns, broken cisterns, that can hold no water.”\",\"suggested_fix\":\"Vervang albei voorkomste van “opgaarputte” met “waterbakke” om die beeld van waterhouende reservoirs te behou: “hulle het My, die fontein van lewende water, verlaat en vir hulle waterbakke uitgekap, gebarste waterbakke wat nie water kan hou nie.”\",\"translation_quote\":\"“hulle het My, die fontein van lewende water, verlaat en vir hulle opgaarputte uitgekap, gebarste opgaarputte wat nie water kan hou nie.”\"}],\"findings_complete\":true,\"passed\":false,\"score\":94}",
+    "content_bytes": 709,
+    "content_evidence_truncated": false,
+    "content_sha256": "b12627698680793673123a58da285ffd4adc3e2a1d2b6430e2dbb996a9a1ae64",
+    "finish_reason": "stop",
+    "model": "gpt-6-luna",
+    "outcome": "structured_response",
+    "provider_failure": null,
+    "usage": {
+      "completion_tokens": 905,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 693,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 9727,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 8624,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 10632
+    }
+  },
+  "review_attempts": 1,
+  "stage": "review1",
+  "translation_attempts": 1
+}

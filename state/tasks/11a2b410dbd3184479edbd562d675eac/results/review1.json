@@ -1,0 +1,38 @@
+{
+  "provenance": {
+    "model": "gpt-6-luna",
+    "request_id": "e114b4cb-15d7-4dc3-8538-df9503aa5638",
+    "response_id": "chatcmpl-F1qYykzHyChl5CCFpePcxv0H5Gwyv",
+    "usage": {
+      "completion_tokens": 852,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 701,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 6072,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 4969,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 6924
+    }
+  },
+  "received_at": "2027-01-02T10:26:06+00:00",
+  "result": {
+    "findings": [
+      {
+        "location": "Body, paragraph beginning «Jeg tror fullt og fast»; Scripture quotation, footnote 1",
+        "severity": "minor",
+        "source_quote": "“And every branch that beareth fruit, he purgeth it, that it may bring forth more fruit.”",
+        "suggested_fix": "«Hver gren som bærer frukt, renser han, for at den skal bære mer frukt.»",
+        "translation_quote": "«Hver gren på meg som bærer frukt, renser han, for at den skal bære mer frukt.»"
+      }
+    ],
+    "findings_complete": true,
+    "passed": true,
+    "score": 99
+  }
+}

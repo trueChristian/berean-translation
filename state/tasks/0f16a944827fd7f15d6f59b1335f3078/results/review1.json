@@ -1,0 +1,45 @@
+{
+  "provenance": {
+    "model": "gpt-6-luna",
+    "request_id": "b583470c-83bb-41aa-847d-156a7ebffb49",
+    "response_id": "chatcmpl-F1qYxkfVdJrct2GhIRsG04BuYQkyd",
+    "usage": {
+      "completion_tokens": 246,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 0,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 2447,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 1344,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 2693
+    }
+  },
+  "received_at": "2027-01-02T10:26:04+00:00",
+  "result": {
+    "findings": [
+      {
+        "location": "Aya ya mwisho",
+        "severity": "major",
+        "source_quote": "If only the church would have the dedication and persistence that commercial America has, we could circle the globe with the Gospel many times over.",
+        "suggested_fix": "Laiti kanisa lingekuwa na bidii na ustahimilivu kama ule wa Marekani ya kibiashara, tungeweza kuizunguka dunia na Injili mara nyingi sana.",
+        "translation_quote": "Laiti kanisa lingekuwa na bidii na ustahimilivu kama ule wa biashara ya kibiashara ya Marekani, tungeweza kuizunguka dunia na Injili mara nyingi sana."
+      },
+      {
+        "location": "Aya ya mwisho",
+        "severity": "major",
+        "source_quote": "God give us a burden for the lost that surpasses that of American consumerism!",
+        "suggested_fix": "Mungu atupe mzigo kwa ajili ya waliopotea unaozidi ule wa utamaduni wa Marekani wa kutumia bidhaa!",
+        "translation_quote": "Mungu atupe mzigo kwa ajili ya waliopotea unaozidi ule wa ubinafsi wa matumizi ya bidhaa wa Marekani!"
+      }
+    ],
+    "findings_complete": true,
+    "passed": false,
+    "score": 91
+  }
+}

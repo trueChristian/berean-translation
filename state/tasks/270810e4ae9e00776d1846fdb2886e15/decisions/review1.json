@@ -1,0 +1,14 @@
+{
+  "findings": [
+    {
+      "location": "Paragraph beginning “Vi behöver vara proaktiva i våra beslut”",
+      "severity": "major",
+      "source_quote": "“Don’t sit back and let circumstances happen, go out and happen the circumstances.”",
+      "suggested_fix": "Ändra den citerade uppmaningen till exempelvis: ”Sitt inte tillbaka och låt omständigheterna styra; gå ut och skapa de omständigheter som behövs.”",
+      "translation_quote": "”Sitt inte tillbaka och låt omständigheterna hända, gå ut och låt omständigheterna hända.”"
+    }
+  ],
+  "outcome": "quality_rejection",
+  "reason": null,
+  "stage": "review1"
+}

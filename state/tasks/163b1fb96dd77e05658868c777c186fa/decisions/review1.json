@@ -1,0 +1,21 @@
+{
+  "findings": [
+    {
+      "location": "1 John 3:1–3 quotation",
+      "severity": "minor",
+      "source_quote": "“that we should be called the sons of God: therefore the world knoweth us not”",
+      "suggested_fix": "Make the causal link explicit, for example: «کہ ہم خدا کے فرزند کہلائیں؛ اسی لیے دنیا ہمیں نہیں جانتی، کیونکہ اُس نے اُسے بھی نہیں جانا۔»",
+      "translation_quote": "«کہ ہم خدا کے فرزند کہلائیں؛ اور ہم ہیں بھی۔ دنیا ہمیں نہیں جانتی، کیونکہ اُس نے اُسے بھی نہیں جانا۔»"
+    },
+    {
+      "location": "Paragraph beginning “And if the society wakes up”",
+      "severity": "minor",
+      "source_quote": "“if the society wakes up and gets converted”",
+      "suggested_fix": "Clarify that the society turns to Christian faith, for example: «اور اگر معاشرہ بیدار ہو کر مسیحی ایمان قبول کر لے، تو پھر ہم بھی معاشرے جیسے ہی ہوں گے۔»",
+      "translation_quote": "«اور اگر معاشرہ بیدار ہو کر تبدیل ہو جائے، تو پھر ہم بھی معاشرے جیسے ہی ہوں گے۔»"
+    }
+  ],
+  "outcome": "quality_pass",
+  "reason": null,
+  "stage": "review1"
+}

@@ -1,0 +1,45 @@
+{
+  "provenance": {
+    "model": "gpt-6-luna",
+    "request_id": "93022673-d6e7-47dc-917f-90e559af5139",
+    "response_id": "chatcmpl-F1qYyyRBjRPfvXgYwh9efL8ufXzz0",
+    "usage": {
+      "completion_tokens": 1157,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 866,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 10721,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 9618,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 11878
+    }
+  },
+  "received_at": "2027-01-02T10:26:12+00:00",
+  "result": {
+    "findings": [
+      {
+        "location": "Paragraph beginning „זה כמו עוזא והארון”",
+        "severity": "major",
+        "source_quote": "“They had the ark on the cart, with the oxen pulling.”",
+        "suggested_fix": "Replace „השוררים משכו אותה” with „השׁוורים משכו אותה” (or „השוורים משכו את העגלה”).",
+        "translation_quote": "„הם הניחו את הארון על העגלה, והשוררים משכו אותה.”"
+      },
+      {
+        "location": "Paragraph beginning „„מועיל” היא אחת המילים”",
+        "severity": "major",
+        "source_quote": "“When I worked for an electric company, we had people called ‘expediters,’ a word which comes from the word ‘expedient.’”",
+        "suggested_fix": "Preserve the English term whose wordplay the explanation depends on; for example: „כשעבדתי בחברת חשמל היו לנו עובדים שנקראו ‘expediters’ — מונח שמקורו במילה ‘expedient’.”",
+        "translation_quote": "„כשעבדתי בחברת חשמל היו לנו עובדים שנקראו ‘מתאמי ביצוע’, מונח שמקורו במילה ‘מועיל’.”"
+      }
+    ],
+    "findings_complete": true,
+    "passed": false,
+    "score": 90
+  }
+}

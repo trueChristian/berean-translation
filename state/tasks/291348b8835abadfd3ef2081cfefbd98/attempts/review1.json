@@ -1,0 +1,32 @@
+{
+  "received_at": "2027-01-02T10:26:18+00:00",
+  "response": {
+    "content": "{\"findings\":[{\"location\":\"Paragraf setelah heading “Pelayanan yang Paling-paling Menipu”\",\"severity\":\"minor\",\"source_quote\":\"“a holy, pure, without wax, (sincere) ministry”\",\"suggested_fix\":\"Ganti “tanpa lilin (tulus)” dengan “tulus” atau “tanpa kepalsuan (tulus)” agar makna “without wax” yang dijelaskan sebagai “sincere” tersampaikan secara alami.\",\"translation_quote\":\"“pelayanan yang kudus, murni, tanpa lilin (tulus)”\"}],\"findings_complete\":true,\"passed\":true,\"score\":97}",
+    "content_bytes": 509,
+    "content_evidence_truncated": false,
+    "content_sha256": "ceef899d03fee145ef14eef572d4d6593c80deb79d08ca17b2d7f607ba1c1204",
+    "finish_reason": "stop",
+    "model": "gpt-6-luna",
+    "outcome": "structured_response",
+    "provider_failure": null,
+    "usage": {
+      "completion_tokens": 932,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 776,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 9300,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 8197,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 10232
+    }
+  },
+  "review_attempts": 1,
+  "stage": "review1",
+  "translation_attempts": 1
+}

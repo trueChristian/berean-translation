@@ -1,0 +1,32 @@
+{
+  "received_at": "2027-01-02T10:26:16+00:00",
+  "response": {
+    "content": "{\"findings\":[{\"location\":\"मुख्य लेख, दूसरा अनुच्छेद\",\"severity\":\"major\",\"source_quote\":\"I have been writing a book on the home, eight hours a day for the last two months.\",\"suggested_fix\":\"पिछले दो महीनों से मैं रोज़ाना आठ घंटे घर के विषय पर एक पुस्तक लिख रहा हूँ।\",\"translation_quote\":\"पिछले दो महीनों से मैं रोज़ाना आठ घंटे घर पर एक पुस्तक लिख रहा हूँ।\"}],\"findings_complete\":true,\"passed\":false,\"score\":92}",
+    "content_bytes": 675,
+    "content_evidence_truncated": false,
+    "content_sha256": "217866aee86b1ca9b72156c3823932a3467da2ecfeb54cdbd73ec5fb02d35dd9",
+    "finish_reason": "stop",
+    "model": "gpt-6-luna",
+    "outcome": "structured_response",
+    "provider_failure": null,
+    "usage": {
+      "completion_tokens": 421,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 297,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 1722,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 619,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 2143
+    }
+  },
+  "review_attempts": 1,
+  "stage": "review1",
+  "translation_attempts": 1
+}

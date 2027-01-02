@@ -1,0 +1,38 @@
+{
+  "provenance": {
+    "model": "gpt-6-luna",
+    "request_id": "f00663b1-fe36-4c3b-8752-14acfac37b45",
+    "response_id": "chatcmpl-F1qYylkr4nBQO1FLTzYu0yEx2gXwb",
+    "usage": {
+      "completion_tokens": 790,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 660,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 3725,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 2622,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 4515
+    }
+  },
+  "received_at": "2027-01-02T10:26:13+00:00",
+  "result": {
+    "findings": [
+      {
+        "location": "Paragraf 5",
+        "severity": "minor",
+        "source_quote": "“that God’s wrath may yet be averted, and our national mercies prolonged”",
+        "suggested_fix": "“agar murka Allah masih dapat dihindarkan dan berkat-berkat-Nya bagi bangsa kita diperpanjang”",
+        "translation_quote": "“supaya murka Allah masih dapat diredakan dan belas kasih-Nya kepada bangsa kita diperpanjang”"
+      }
+    ],
+    "findings_complete": true,
+    "passed": true,
+    "score": 98
+  }
+}

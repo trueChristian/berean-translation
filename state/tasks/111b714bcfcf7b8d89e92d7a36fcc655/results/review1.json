@@ -1,0 +1,38 @@
+{
+  "provenance": {
+    "model": "gpt-6-luna",
+    "request_id": "2359ce57-0f95-4ee2-89d3-f9bdc0cbc287",
+    "response_id": "chatcmpl-F1qYxF3wStjqtEG316ffDVNApmPFG",
+    "usage": {
+      "completion_tokens": 505,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 405,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 2258,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 1155,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 2763
+    }
+  },
+  "received_at": "2027-01-02T10:26:06+00:00",
+  "result": {
+    "findings": [
+      {
+        "location": "Paragraph 2, line 4",
+        "severity": "minor",
+        "source_quote": "Where is the good example that I should have shown.",
+        "suggested_fix": "Ke mana perginya teladan baik yang seharusnya kutunjukkan?",
+        "translation_quote": "Teladan baik apa yang seharusnya kutunjukkan?"
+      }
+    ],
+    "findings_complete": true,
+    "passed": true,
+    "score": 98
+  }
+}

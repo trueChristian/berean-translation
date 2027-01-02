@@ -1,0 +1,38 @@
+{
+  "provenance": {
+    "model": "gpt-6-luna",
+    "request_id": "1d094884-26aa-4d67-9717-2153c92155e0",
+    "response_id": "chatcmpl-F1qYy7X2H2mFIvXQsoQTjV3dn3X9n",
+    "usage": {
+      "completion_tokens": 386,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 297,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 2534,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 1431,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 2920
+    }
+  },
+  "received_at": "2027-01-02T10:26:11+00:00",
+  "result": {
+    "findings": [
+      {
+        "location": "Paragraf 3",
+        "severity": "minor",
+        "source_quote": "logs like the one Daniel is standing on",
+        "suggested_fix": "gelondongan kayu seperti yang sedang diduduki Daniel",
+        "translation_quote": "gelondongan kayu seperti yang sedang diinjak Daniel"
+      }
+    ],
+    "findings_complete": true,
+    "passed": true,
+    "score": 98
+  }
+}

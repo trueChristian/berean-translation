@@ -1,0 +1,14 @@
+{
+  "findings": [
+    {
+      "location": "मुख्य लेख, दूसरा अनुच्छेद",
+      "severity": "major",
+      "source_quote": "I have been writing a book on the home, eight hours a day for the last two months.",
+      "suggested_fix": "पिछले दो महीनों से मैं रोज़ाना आठ घंटे घर के विषय पर एक पुस्तक लिख रहा हूँ।",
+      "translation_quote": "पिछले दो महीनों से मैं रोज़ाना आठ घंटे घर पर एक पुस्तक लिख रहा हूँ।"
+    }
+  ],
+  "outcome": "quality_rejection",
+  "reason": null,
+  "stage": "review1"
+}

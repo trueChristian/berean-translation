@@ -1,0 +1,32 @@
+{
+  "received_at": "2027-01-02T10:26:15+00:00",
+  "response": {
+    "content": "{\"findings\":[{\"location\":\"第11段，火灾地点\",\"severity\":\"major\",\"source_quote\":\"a fire started in Rome’s Circus Maximus\",\"suggested_fix\":\"将“罗马大竞技场”改为“罗马的马克西穆斯竞技场”，以保留原文所指的 Circus Maximus，而非可能被理解为罗马斗兽场。\",\"translation_quote\":\"罗马大竞技场起火\"}],\"findings_complete\":true,\"passed\":false,\"score\":92}",
+    "content_bytes": 407,
+    "content_evidence_truncated": false,
+    "content_sha256": "d6c8e129e696586c41af5b298d5d9a3880ac479da00ded511435b5898e16d4c9",
+    "finish_reason": "stop",
+    "model": "gpt-6-luna",
+    "outcome": "structured_response",
+    "provider_failure": null,
+    "usage": {
+      "completion_tokens": 801,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 675,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 6261,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 5158,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 7062
+    }
+  },
+  "review_attempts": 1,
+  "stage": "review1",
+  "translation_attempts": 1
+}

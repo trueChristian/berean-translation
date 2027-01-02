@@ -1,0 +1,32 @@
+{
+  "received_at": "2027-01-02T10:26:10+00:00",
+  "response": {
+    "content": "{\"findings\":[{\"location\":\"시 6연\",\"severity\":\"minor\",\"source_quote\":\"To see so many Christians / Behind this thinking hide, / And taking refuge in these “truths,” / Indulge in self and pride?\",\"suggested_fix\":\"이런 생각 뒤에 숨어 있는 / 그토록 많은 그리스도인이 / 이런 “진리”에 몸을 숨긴 채 / 자기만족과 교만을 누리는 모습을?\",\"translation_quote\":\"이런 생각 뒤에 숨어 있는 / 그토록 많은 그리스도인과, / 이런 “진리”에 몸을 숨긴 채 / 자기만족과 교만을 누리는 모습을?\"}],\"findings_complete\":true,\"passed\":true,\"score\":98}",
+    "content_bytes": 622,
+    "content_evidence_truncated": false,
+    "content_sha256": "aaca2ab9bc9bd5235c5211ce769976455ee6dfa5d9ea9c832888e23ff6e15cc6",
+    "finish_reason": "stop",
+    "model": "gpt-6-luna",
+    "outcome": "structured_response",
+    "provider_failure": null,
+    "usage": {
+      "completion_tokens": 882,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 705,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 4107,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 3004,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 4989
+    }
+  },
+  "review_attempts": 1,
+  "stage": "review1",
+  "translation_attempts": 1
+}

@@ -1,0 +1,14 @@
+{
+  "findings": [
+    {
+      "location": "HTML paragraph beginning “While I was actually working on this article…”",
+      "severity": "major",
+      "source_quote": "“without the Evangelical baggage that often comes along with some groups”",
+      "suggested_fix": "اس حصے کو یوں کریں: «اور وہ بعض گروہوں کے ساتھ اکثر آنے والے ایونجیلیکل نظریاتی بوجھ کے بغیر بنیاد پرست شاگردی فراہم کرنا چاہتے ہیں۔»",
+      "translation_quote": "«انجیلی بشارت کے ایسے بوجھ کے بغیر بنیاد پرست شاگردی فراہم کرنا چاہتے ہیں جو اکثر بعض گروہوں کے ساتھ آتا ہے»"
+    }
+  ],
+  "outcome": "quality_rejection",
+  "reason": null,
+  "stage": "review1"
+}

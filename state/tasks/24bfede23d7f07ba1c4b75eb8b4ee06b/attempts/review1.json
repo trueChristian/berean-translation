@@ -1,0 +1,32 @@
+{
+  "received_at": "2027-01-02T10:26:15+00:00",
+  "response": {
+    "content": "{\"findings\":[{\"location\":\"Article, heading « Endurer les difficultés », final sentence\",\"severity\":\"major\",\"source_quote\":\"“love not our lives unto the death.”\",\"suggested_fix\":\"Replace « n’aimons pas notre vie jusqu’à craindre la mort » with « n’aimons pas notre vie jusqu’à la mort » so the sentence conveys that they do not love their lives even in the face of death.\",\"translation_quote\":\"« n’aimons pas notre vie jusqu’à craindre la mort »\"},{\"location\":\"Article, quotation II Cor. 10:3-4\",\"severity\":\"major\",\"source_quote\":\"“For though we walk in the flesh, we do not war after the flesh”\",\"suggested_fix\":\"Replace « Si nous marchons dans la chair » with « Bien que nous marchions dans la chair » to preserve the concessive meaning of “though.”\",\"translation_quote\":\"« Si nous marchons dans la chair, nous ne combattons pas selon la chair. »\"}],\"findings_complete\":true,\"passed\":false,\"score\":92}",
+    "content_bytes": 944,
+    "content_evidence_truncated": false,
+    "content_sha256": "446ee2c3bad3e5fc89a646b968e778e01a0484298f1d84027bd182752da2a20b",
+    "finish_reason": "stop",
+    "model": "gpt-6-luna",
+    "outcome": "structured_response",
+    "provider_failure": null,
+    "usage": {
+      "completion_tokens": 928,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 688,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 10346,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 9243,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 11274
+    }
+  },
+  "review_attempts": 1,
+  "stage": "review1",
+  "translation_attempts": 1
+}

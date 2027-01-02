@@ -1,0 +1,32 @@
+{
+  "received_at": "2027-01-02T10:26:13+00:00",
+  "response": {
+    "content": "{\"findings\":[{\"location\":\"HTML, segunda lista numerada, item 1\",\"severity\":\"minor\",\"source_quote\":\"“Rebellion is as the sin of witchcraft,” and no witch is right with God!\",\"suggested_fix\":\"“A rebelião é como o pecado da feitiçaria”, e nenhum feiticeiro está em situação correta diante de Deus!\",\"translation_quote\":\"“A rebelião é como o pecado da feitiçaria”, e nenhuma pessoa que pratica feitiçaria está em paz com Deus!\"}],\"findings_complete\":true,\"passed\":true,\"score\":98}",
+    "content_bytes": 499,
+    "content_evidence_truncated": false,
+    "content_sha256": "8f4fbff26c9796abe1d55c991ce27a58404f3f6b7004f66ee9107a3db71e2983",
+    "finish_reason": "stop",
+    "model": "gpt-6-luna",
+    "outcome": "structured_response",
+    "provider_failure": null,
+    "usage": {
+      "completion_tokens": 874,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 728,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 8865,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 7762,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 9739
+    }
+  },
+  "review_attempts": 1,
+  "stage": "review1",
+  "translation_attempts": 1
+}

@@ -1,0 +1,21 @@
+{
+  "findings": [
+    {
+      "location": "Image alt text",
+      "severity": "minor",
+      "source_quote": "A seated man reads and writes at a desk beside a window.",
+      "suggested_fix": "एक बैठा हुआ पुरुष खिड़की के पास मेज़ पर पढ़ और लिख रहा है।",
+      "translation_quote": "एक व्यक्ति खिड़की के पास मेज़ पर बैठकर पढ़ और लिख रहा है।"
+    },
+    {
+      "location": "Paragraph 6",
+      "severity": "minor",
+      "source_quote": "By now I am finishing the fourth steno-pad",
+      "suggested_fix": "अब तक मैं चौथा शॉर्टहैंड पैड लगभग पूरा कर रही हूँ",
+      "translation_quote": "अब तक मेरा चौथा शॉर्टहैंड पैड भरने वाला है"
+    }
+  ],
+  "outcome": "complete",
+  "reason": null,
+  "stage": "terminal"
+}
