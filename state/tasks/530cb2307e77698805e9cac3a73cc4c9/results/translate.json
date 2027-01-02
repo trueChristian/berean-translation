@@ -1,0 +1,30 @@
+{
+  "provenance": {
+    "model": "gpt-6-luna",
+    "request_id": "ecdb75e7-64b1-4ba0-9306-8f0fd3b31f32",
+    "response_id": "chatcmpl-F1sOpGRQwsKj4UL7OLdolAtTDvwTz",
+    "usage": {
+      "completion_tokens": 400,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 184,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 1000,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 0,
+        "cached_tokens": 0
+      },
+      "total_tokens": 1400
+    }
+  },
+  "received_at": "2027-01-02T12:23:37+00:00",
+  "result": {
+    "html": "<article data-article-id=\"69583771-9cc5-4b3e-aff1-e6c5968f7f50\">\n  <p class=\"poem\">Unapoishi katika yaliyopita,<br>pamoja na makosa na majuto yake,<br>ni vigumu. Sipo huko.<br>Jina langu si Nilikuwa.</p>\n  <p class=\"poem\">Unapoishi katika yajayo,<br>pamoja na matatizo na hofu zake,<br>ni vigumu. Sipo huko.<br>Jina langu si Nitakuwa.</p>\n  <p class=\"poem\">Unapoishi katika wakati huu,<br>si vigumu. Nipo hapa.<br><strong>Jina langu ni MIMI NIKO.</strong></p>\n</article>\n",
+    "section": null,
+    "subtitle": null,
+    "title": "Jina Langu ni MIMI NIKO"
+  }
+}
