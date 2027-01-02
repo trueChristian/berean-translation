@@ -1,0 +1,38 @@
+{
+  "provenance": {
+    "model": "gpt-6.1-sol",
+    "request_id": "c4d281f2-9e24-4e26-8182-c064ffe06bb9",
+    "response_id": "chatcmpl-F1puuuToYgKhGzwdYhJVQmEXxMlTL",
+    "usage": {
+      "completion_tokens": 282,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 153,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 13739,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 12636,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 14021
+    }
+  },
+  "received_at": "2027-01-02T09:51:46+00:00",
+  "result": {
+    "findings": [
+      {
+        "location": "translation.html، پیراگراف جو «انہیں موسیقی اور فن» سے شروع ہوتا ہے",
+        "severity": "minor",
+        "source_quote": "Teach them the proper use and appreciation of music and art.",
+        "suggested_fix": "جملہ یوں درست کریں: «انہیں موسیقی اور فن کا درست استعمال کرنا اور ان کی قدر کرنا سکھائیں۔»",
+        "translation_quote": "انہیں موسیقی اور فن کے درست استعمال اور قدر کرنا سکھائیں۔"
+      }
+    ],
+    "findings_complete": true,
+    "passed": true,
+    "score": 98
+  }
+}

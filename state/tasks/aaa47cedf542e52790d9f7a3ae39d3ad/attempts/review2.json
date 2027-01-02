@@ -1,0 +1,32 @@
+{
+  "received_at": "2027-01-02T09:51:46+00:00",
+  "response": {
+    "content": "{\"findings\":[{\"location\":\"translation.html：俄利根引文中关于米利暗的句子\",\"severity\":\"minor\",\"source_quote\":\"When Miriam the prophetess spoke, she was leading a choir of women\",\"suggested_fix\":\"将“她带领的是一队妇女”改为“她带领的是一支妇女歌咏队”。\",\"translation_quote\":\"女先知米利暗发言时，她带领的是一队妇女\"},{\"location\":\"translation.html：脚注1首句\",\"severity\":\"minor\",\"source_quote\":\"I am referring to The Gospel Trumpet, published by the Church of God, Restoration.\",\"suggested_fix\":\"删除“我指的是由”中的“由”，改为“我指的是<em>《福音号角》</em>这份刊物，其出版者是<em>上帝教会复兴派</em>。”\",\"translation_quote\":\"我指的是由<em>《福音号角》</em>这份刊物，其出版者是<em>上帝教会复兴派</em>。\"}],\"findings_complete\":true,\"passed\":true,\"score\":97}",
+    "content_bytes": 903,
+    "content_evidence_truncated": false,
+    "content_sha256": "b4eae2fad8dfb9a63b3cc0cd9ccb02eb64dc5d770063d9b97f1403e70700c407",
+    "finish_reason": "stop",
+    "model": "gpt-6.1-sol",
+    "outcome": "structured_response",
+    "provider_failure": null,
+    "usage": {
+      "completion_tokens": 347,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 86,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 14589,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 13486,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 14936
+    }
+  },
+  "review_attempts": 1,
+  "stage": "review2",
+  "translation_attempts": 1
+}

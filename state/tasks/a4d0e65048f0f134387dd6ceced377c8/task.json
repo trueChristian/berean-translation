@@ -5,7 +5,6 @@
   "autonomous_recovery": true,
   "base_html_sha256": null,
   "base_metadata_sha256": null,
-  "batch": "daa85de38d124d8b86028568b74bed4e",
   "campaign": "auto-6948c0c576cdb5153ea77049b3f919984230a51a0c60f98a333427c444d8881f",
   "created_at": "2027-01-02T06:57:09+00:00",
   "events": [
@@ -28,18 +27,39 @@
         },
         "total_tokens": 21055
       }
+    },
+    {
+      "model": "gpt-6.1-sol",
+      "stage": "review2",
+      "usage": {
+        "completion_tokens": 282,
+        "completion_tokens_details": {
+          "accepted_prediction_tokens": 0,
+          "audio_tokens": 0,
+          "reasoning_tokens": 153,
+          "rejected_prediction_tokens": 0
+        },
+        "prompt_tokens": 13739,
+        "prompt_tokens_details": {
+          "audio_tokens": 0,
+          "cache_write_tokens": 12636,
+          "cached_tokens": 1100
+        },
+        "total_tokens": 14021
+      }
     }
   ],
   "failure_kind": "structured_response",
   "findings": [
     {
-      "location": "HTML/metadata contract",
-      "severity": "critical",
-      "source_quote": "",
-      "suggested_fix": "HTML structure, IDs, links, or immutable attributes changed; first difference at signature[30]: source /article[1]/p[5]/em[5] ('start', 'em', ()); translation /article[1]/p[5]/sup[1] ('start', 'sup', ())",
-      "translation_quote": ""
+      "location": "translation.html، پیراگراف جو «انہیں موسیقی اور فن» سے شروع ہوتا ہے",
+      "severity": "minor",
+      "source_quote": "Teach them the proper use and appreciation of music and art.",
+      "suggested_fix": "جملہ یوں درست کریں: «انہیں موسیقی اور فن کا درست استعمال کرنا اور ان کی قدر کرنا سکھائیں۔»",
+      "translation_quote": "انہیں موسیقی اور فن کے درست استعمال اور قدر کرنا سکھائیں۔"
     }
   ],
+  "finished_at": "2027-01-02T09:51:46+00:00",
   "id": "a4d0e65048f0f134387dd6ceced377c8",
   "issue_id": "445343a4-be17-4610-a1af-e3e197cb048d",
   "language": "urd",
@@ -128,9 +148,11 @@
     }
   },
   "protected": false,
+  "quality_score": 98,
   "rejection_reason": "Audit the full candidate against the authoritative English and substantiate each finding",
   "review_attempts": 1,
   "review_model": "gpt-6.1-sol",
+  "review_model_actual": "gpt-6.1-sol",
   "source_snapshot": "state/sources/478f744b4616ee6b048e8b5d05732783a38ae7bdd9f992a755d5a031d2fd3d2a.json",
   "stage": "review2",
   "stage_budget": {
@@ -144,7 +166,7 @@
     "total_reserved_usd": 0.995584,
     "version": 1
   },
-  "status": "in_batch",
+  "status": "complete",
   "translation_attempts": 1,
   "translation_key": "137e28f805efa463a70083e8376d38f6c3ef177b707315cdb6b0a8ac0bf5e3e5",
   "translation_model_actual": "gpt-6.1-sol"

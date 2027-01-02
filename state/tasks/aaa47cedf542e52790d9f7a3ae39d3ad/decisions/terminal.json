@@ -1,0 +1,21 @@
+{
+  "findings": [
+    {
+      "location": "translation.html：俄利根引文中关于米利暗的句子",
+      "severity": "minor",
+      "source_quote": "When Miriam the prophetess spoke, she was leading a choir of women",
+      "suggested_fix": "将“她带领的是一队妇女”改为“她带领的是一支妇女歌咏队”。",
+      "translation_quote": "女先知米利暗发言时，她带领的是一队妇女"
+    },
+    {
+      "location": "translation.html：脚注1首句",
+      "severity": "minor",
+      "source_quote": "I am referring to The Gospel Trumpet, published by the Church of God, Restoration.",
+      "suggested_fix": "删除“我指的是由”中的“由”，改为“我指的是<em>《福音号角》</em>这份刊物，其出版者是<em>上帝教会复兴派</em>。”",
+      "translation_quote": "我指的是由<em>《福音号角》</em>这份刊物，其出版者是<em>上帝教会复兴派</em>。"
+    }
+  ],
+  "outcome": "complete",
+  "reason": null,
+  "stage": "terminal"
+}
