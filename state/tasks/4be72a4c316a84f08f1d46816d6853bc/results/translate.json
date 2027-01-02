@@ -1,0 +1,30 @@
+{
+  "provenance": {
+    "model": "gpt-6-luna",
+    "request_id": "31ce9c0a-3fb6-4a2a-aea4-e497afe019c2",
+    "response_id": "chatcmpl-F1tjsw6oa4tqCRGgwXXMioL8ibFSy",
+    "usage": {
+      "completion_tokens": 461,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 248,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 985,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 0,
+        "cached_tokens": 0
+      },
+      "total_tokens": 1446
+    }
+  },
+  "received_at": "2027-01-02T14:10:39+00:00",
+  "result": {
+    "html": "<article data-article-id=\"894895bc-1b0b-4f33-a9b9-b7242c114387\">\n  <p class=\"poem\">मैंने पड़ोसी का गला कभी नहीं काटा,<br>\n  पड़ोसी का सोना कभी नहीं चुराया;<br>\n  उसका घर और ज़मीन कभी बरबाद नहीं की;<br>\n  पर परमेश्वर मेरी आत्मा पर दया करे!</p>\n\n  <p class=\"poem\">क्योंकि रात-दिन मुझे सताते हैं<br>\n  वे सारे काम जो मैंने किए ही नहीं;<br>\n  ओह, वह सुंदरता जिसे पाने का प्रयत्न ही नहीं किया!<br>\n  ओह, वह महँगी वीरता जिसे कभी हासिल नहीं किया!</p>\n</article>\n",
+    "section": null,
+    "subtitle": null,
+    "title": "दोषी"
+  }
+}

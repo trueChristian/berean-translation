@@ -1,0 +1,32 @@
+{
+  "received_at": "2027-01-02T14:10:40+00:00",
+  "response": {
+    "content": "{\"html\":\"<article data-article-id=\\\"69583771-9cc5-4b3e-aff1-e6c5968f7f50\\\">\\n  <p class=\\\"poem\\\">Wanneer jy in die verlede leef,<br>met sy foute en spyt,<br>is dit moeilik. Ek is nie daar nie.<br>My naam is nie Ek Was nie.</p>\\n  <p class=\\\"poem\\\">Wanneer jy in die toekoms leef,<br>met sy probleme en vrese,<br>is dit moeilik. Ek is nie daar nie.<br>My naam is nie Ek Sal Wees nie.</p>\\n  <p class=\\\"poem\\\">Wanneer jy in hierdie oomblik leef,<br>is dit nie moeilik nie. Ek is hier.<br><strong>My naam is EK IS.</strong></p>\\n</article>\\n\",\"section\":null,\"subtitle\":null,\"title\":\"My Naam is EK IS\"}",
+    "content_bytes": 598,
+    "content_evidence_truncated": false,
+    "content_sha256": "6e6eff56fc31c38d7242dccd3a7aeabe0bedb0475ac70e1600de3ade785dabc5",
+    "finish_reason": "stop",
+    "model": "gpt-6-luna",
+    "outcome": "structured_response",
+    "provider_failure": null,
+    "usage": {
+      "completion_tokens": 213,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 0,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 1000,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 0,
+        "cached_tokens": 0
+      },
+      "total_tokens": 1213
+    }
+  },
+  "review_attempts": 0,
+  "stage": "translate",
+  "translation_attempts": 1
+}
