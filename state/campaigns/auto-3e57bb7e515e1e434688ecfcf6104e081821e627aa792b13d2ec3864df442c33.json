@@ -1,5 +1,5 @@
 {
-  "automatic_acceptance_complete": false,
+  "automatic_acceptance_complete": true,
   "automatic_allocation_before_usd": 2679.25294,
   "automatic_allocation_index": 2698,
   "automatic_allocation_usd": 4.251757,
@@ -3154,6 +3154,13 @@
     "total_reserved_usd": 4.251757,
     "version": 2
   },
-  "status": "acceptance_incomplete",
-  "tasks": []
+  "status": "active",
+  "tasks": [
+    "d0d57662360e21c0d8109cde786e8fdc",
+    "4a7b0103d6552441654aa8cb5ab482c5",
+    "911416968060db7500995d1b3e23aa2e",
+    "de144dca3b9589f81faa33e93012aa17",
+    "1f74370fc238bf0a884c97859bddf67f",
+    "d3709b23f8312c052a45f3ed5166ec4c"
+  ]
 }
