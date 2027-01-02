@@ -1,0 +1,32 @@
+{
+  "received_at": "2027-01-02T19:34:26+00:00",
+  "response": {
+    "content": "{\"findings\":[{\"location\":\"Paragraph beginning “Wazeloti walikuwa madhehebu…”\",\"severity\":\"major\",\"source_quote\":\"“Levi and Simeon (who avenged their sister’s rape upon Shechem)”\",\"suggested_fix\":\"“Lawi na Simeoni (waliolipiza kisasi kwa Shekemu kwa sababu alimbaka dada yao)”\",\"translation_quote\":\"“Lawi na Simeoni (waliolipiza kisasi kwa Shekemu kwa kumbaka dada yao)”\"},{\"location\":\"Numbered list, item beginning “Amri ya mwisho ambayo Yesu alitoa…”\",\"severity\":\"major\",\"source_quote\":\"“Jews didn’t become Gentiles, Gentiles didn’t become Jews”\",\"suggested_fix\":\"“Wayahudi hawakuwa watu wa Mataifa, wala watu wa Mataifa hawakuwa Wayahudi”\",\"translation_quote\":\"“Wayahudi hawakuwageuza watu wa Mataifa kuwa Wayahudi; Wayahudi hawakuwa watu wa Mataifa”\"},{\"location\":\"Final numbered list, item 3\",\"severity\":\"minor\",\"source_quote\":\"“Believe His word!”\",\"suggested_fix\":\"“Amini neno lake!”\",\"translation_quote\":\"“Liami neno lake!”\"}],\"findings_complete\":true,\"passed\":false,\"score\":88}",
+    "content_bytes": 1038,
+    "content_evidence_truncated": false,
+    "content_sha256": "7c01e8e7c4262aff02d1510be4030f74c6575430642c265ad834100656b7b4eb",
+    "finish_reason": "stop",
+    "model": "gpt-6-luna",
+    "outcome": "structured_response",
+    "provider_failure": null,
+    "usage": {
+      "completion_tokens": 1136,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 851,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 9468,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 8365,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 10604
+    }
+  },
+  "review_attempts": 1,
+  "stage": "review1",
+  "translation_attempts": 1
+}

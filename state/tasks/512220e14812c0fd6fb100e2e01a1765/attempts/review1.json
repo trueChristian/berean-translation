@@ -1,0 +1,32 @@
+{
+  "received_at": "2027-01-02T19:34:27+00:00",
+  "response": {
+    "content": "{\"findings\":[{\"location\":\"Image alt text\",\"severity\":\"minor\",\"source_quote\":\"A man and a woman bow their heads in a field.\",\"suggested_fix\":\"一男一女在田野中低头。\",\"translation_quote\":\"一男一女在田野中低头祷告。\"}],\"findings_complete\":true,\"passed\":true,\"score\":98}",
+    "content_bytes": 290,
+    "content_evidence_truncated": false,
+    "content_sha256": "917641cd20d3b44421aa771d36c3503aae4860c9f260510dc0a20c5e9f529033",
+    "finish_reason": "stop",
+    "model": "gpt-6-luna",
+    "outcome": "structured_response",
+    "provider_failure": null,
+    "usage": {
+      "completion_tokens": 386,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 294,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 4457,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 3354,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 4843
+    }
+  },
+  "review_attempts": 1,
+  "stage": "review1",
+  "translation_attempts": 1
+}

@@ -1,0 +1,52 @@
+{
+  "provenance": {
+    "model": "gpt-6-luna",
+    "request_id": "bf1bee98-5e7c-46e6-bb1d-bb899549e914",
+    "response_id": "chatcmpl-F1ytyxlx5m7BvISBdwBPkMYhKw6UN",
+    "usage": {
+      "completion_tokens": 894,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 567,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 10502,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 9399,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 11396
+    }
+  },
+  "received_at": "2027-01-02T19:34:24+00:00",
+  "result": {
+    "findings": [
+      {
+        "location": "فقرة الاقتباس، بعد عنوان «قوة التخلي عنه»",
+        "severity": "major",
+        "source_quote": "“Take heed lest by any means this liberty of yours become a stumbling block to them that are weak …”",
+        "suggested_fix": "«انظروا لئلا تصير هذه الحرية التي لكم معثرة للضعفاء...»",
+        "translation_quote": "«انظروا لئلا يصير سلطانكم هذا معثرة للضعفاء...»"
+      },
+      {
+        "location": "فقرة الاقتباس، بعد عنوان «قوة التخلي عنه»",
+        "severity": "major",
+        "source_quote": "“If therefore meat make my brother to offend, I will eat no flesh as long as the world standeth.”",
+        "suggested_fix": "«لذلك إن كان الطعام يعثر أخي، فلن آكل لحمًا ما دام العالم قائمًا.»",
+        "translation_quote": "«لذلك إن كان طعام يعثر أخي فلن آكل لحمًا إلى الأبد.»"
+      },
+      {
+        "location": "فقرة شرح مسألة القانونية، بعد عنوان «ما هو نافع»",
+        "severity": "minor",
+        "source_quote": "“Paul sweeps the whole question of legality to the side for the moment.”",
+        "suggested_fix": "«لكن بولس يترك جانبًا مسألة القانونية بكاملها في الوقت الراهن.»",
+        "translation_quote": "«لكن بولس يترك جانبًا مسألة legality بكاملها في الوقت الراهن.»"
+      }
+    ],
+    "findings_complete": true,
+    "passed": false,
+    "score": 91
+  }
+}

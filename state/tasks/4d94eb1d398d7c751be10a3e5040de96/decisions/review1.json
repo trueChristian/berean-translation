@@ -1,0 +1,14 @@
+{
+  "findings": [
+    {
+      "location": "HTML, second blockquote (preamble of the Kingdom of God)",
+      "severity": "major",
+      "source_quote": "“that all Christians are reborn equal”",
+      "suggested_fix": "„dass alle Christen durch die Wiedergeburt gleich sind“",
+      "translation_quote": "„dass alle Christen gleich wiedergeboren sind“"
+    }
+  ],
+  "outcome": "quality_rejection",
+  "reason": null,
+  "stage": "review1"
+}

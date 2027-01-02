@@ -5,7 +5,6 @@
   "autonomous_recovery": false,
   "base_html_sha256": "9f650ae0d4b067fccdfb835089d6f6cc79ad30fba27909cde287c840422fef77",
   "base_metadata_sha256": "a58da1b6855ed13777dd4a38b862dc8fcef17cb7b557d4aff056aa0c683e6267",
-  "batch": "7b14d5157b6f428ab45a44d6f1287a80",
   "campaign": "auto-7f0add8bfa4ecf4ec6308491de7831ded60fcebf1cb236c30e037d82d1553f61",
   "created_at": "2026-12-04T12:38:23+00:00",
   "events": [
@@ -28,10 +27,39 @@
         },
         "total_tokens": 6032
       }
+    },
+    {
+      "model": "gpt-6-luna",
+      "stage": "review1",
+      "usage": {
+        "completion_tokens": 604,
+        "completion_tokens_details": {
+          "accepted_prediction_tokens": 0,
+          "audio_tokens": 0,
+          "reasoning_tokens": 511,
+          "rejected_prediction_tokens": 0
+        },
+        "prompt_tokens": 6386,
+        "prompt_tokens_details": {
+          "audio_tokens": 0,
+          "cache_write_tokens": 5283,
+          "cached_tokens": 1100
+        },
+        "total_tokens": 6990
+      }
     }
   ],
   "failure_kind": "structured_response",
-  "findings": [],
+  "findings": [
+    {
+      "location": "Paragraf 12, kalimat terakhir",
+      "severity": "minor",
+      "source_quote": "How did Christians respond to him?",
+      "suggested_fix": "Bagaimana orang-orang Kristen menanggapinya?",
+      "translation_quote": "Bagaimana <em>para</em> orang Kristen menanggapinya?"
+    }
+  ],
+  "finished_at": "2027-01-02T19:34:27+00:00",
   "id": "5076b0bc8e480c158290d37d51ac7cbe",
   "issue_id": "377baa09-4d0f-5fa0-a5b2-d1e98807db01",
   "language": "ind",
@@ -120,9 +148,11 @@
     }
   },
   "protected": false,
+  "quality_score": 98,
   "rejection_reason": "Audit the full candidate against the authoritative English and substantiate each finding",
   "review_attempts": 1,
   "review_model": "gpt-6-luna",
+  "review_model_actual": "gpt-6-luna",
   "source_snapshot": "state/sources/c75cac66b4c90c3702a1d611677aaa0361317c973e98a22f6fb9ad0de73ab25d.json",
   "stage": "review1",
   "stage_budget": {
@@ -138,7 +168,7 @@
     "total_reserved_usd": 0.088705,
     "version": 1
   },
-  "status": "in_batch",
+  "status": "complete",
   "translation_attempts": 1,
   "translation_key": "c5b424044b94ea01936ee1b89fbf5b029de356df24ff2180ed36f5e555e26fd9",
   "translation_model_actual": "gpt-6-luna"

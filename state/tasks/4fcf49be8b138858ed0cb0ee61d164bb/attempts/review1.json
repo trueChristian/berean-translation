@@ -1,0 +1,32 @@
+{
+  "received_at": "2027-01-02T19:34:27+00:00",
+  "response": {
+    "content": "{\"findings\":[{\"location\":\"Paragraphe commençant par « En raison de la pureté de ce ministère »\",\"severity\":\"major\",\"source_quote\":\"« Cursed be he that doeth the work of the Lord deceitfully. »\",\"suggested_fix\":\"Remplacer « avec négligence » par « avec tromperie » : « Maudit soit celui qui accomplit avec tromperie l’œuvre de l’Éternel. »\",\"translation_quote\":\"« Maudit soit celui qui accomplit avec négligence l’œuvre de l’Éternel. »\"}],\"findings_complete\":true,\"passed\":false,\"score\":94}",
+    "content_bytes": 518,
+    "content_evidence_truncated": false,
+    "content_sha256": "06dc89dec9c96fd898d2fcf785e6c17ec0d4538d90dc5e7e79f2524dcf23fe7b",
+    "finish_reason": "stop",
+    "model": "gpt-6-luna",
+    "outcome": "structured_response",
+    "provider_failure": null,
+    "usage": {
+      "completion_tokens": 659,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 512,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 9373,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 8270,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 10032
+    }
+  },
+  "review_attempts": 1,
+  "stage": "review1",
+  "translation_attempts": 1
+}

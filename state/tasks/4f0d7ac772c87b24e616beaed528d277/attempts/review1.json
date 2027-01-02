@@ -1,0 +1,32 @@
+{
+  "received_at": "2027-01-02T19:34:26+00:00",
+  "response": {
+    "content": "{\"findings\":[{\"location\":\"Saludo de la cuarta carta\",\"severity\":\"major\",\"source_quote\":\"Dear Friends and Co-Laborers with Him,\",\"suggested_fix\":\"Estimados amigos y colaboradores con Él:\",\"translation_quote\":\"Estimados amigos y colaboradores suyos:\"}],\"findings_complete\":true,\"passed\":false,\"score\":94}",
+    "content_bytes": 303,
+    "content_evidence_truncated": false,
+    "content_sha256": "1379625dafbdaeb2bd2a51858b75cfb6449f49ffe681373eb97c46481f8162a5",
+    "finish_reason": "stop",
+    "model": "gpt-6-luna",
+    "outcome": "structured_response",
+    "provider_failure": null,
+    "usage": {
+      "completion_tokens": 752,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 660,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 5788,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 4685,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 6540
+    }
+  },
+  "review_attempts": 1,
+  "stage": "review1",
+  "translation_attempts": 1
+}

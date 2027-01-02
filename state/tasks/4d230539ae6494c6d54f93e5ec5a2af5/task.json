@@ -5,7 +5,6 @@
   "autonomous_recovery": false,
   "base_html_sha256": null,
   "base_metadata_sha256": null,
-  "batch": "7b14d5157b6f428ab45a44d6f1287a80",
   "campaign": "auto-7f0add8bfa4ecf4ec6308491de7831ded60fcebf1cb236c30e037d82d1553f61",
   "created_at": "2026-12-04T12:38:25+00:00",
   "events": [
@@ -28,10 +27,52 @@
         },
         "total_tokens": 3369
       }
+    },
+    {
+      "model": "gpt-6-luna",
+      "stage": "review1",
+      "usage": {
+        "completion_tokens": 1037,
+        "completion_tokens_details": {
+          "accepted_prediction_tokens": 0,
+          "audio_tokens": 0,
+          "reasoning_tokens": 642,
+          "rejected_prediction_tokens": 0
+        },
+        "prompt_tokens": 3677,
+        "prompt_tokens_details": {
+          "audio_tokens": 0,
+          "cache_write_tokens": 2574,
+          "cached_tokens": 1100
+        },
+        "total_tokens": 4714
+      }
     }
   ],
   "failure_kind": "structured_response",
-  "findings": [],
+  "findings": [
+    {
+      "location": "HTML paragraph 4",
+      "severity": "major",
+      "source_quote": "“that God’s wrath may yet be averted, and our national mercies prolonged!”",
+      "suggested_fix": "استبدل «وتُمدَّد مراحمنا الوطنية» بـ«ويُطالَ أمدُ مراحم الله على أمتنا» للحفاظ على أن المراحم من الله وممنوحة للأمة.",
+      "translation_quote": "«لكي تُرفع عنا بعدُ نقمة الله وتُمدَّد مراحمنا الوطنية!»"
+    },
+    {
+      "location": "HTML final paragraph",
+      "severity": "major",
+      "source_quote": "“to throw our energies into the spiritual realm, in which we are to be heaven’s storm troopers!”",
+      "suggested_fix": "استبدل «جنودًا صاعقي السماء» بتعبير مثل «جنود اقتحام السماء» لنقل صورة قوات الصدمة في المجال الروحي، لا جنودًا يُصعقون السماء.",
+      "translation_quote": "«وتوجيه طاقاتنا إلى المجال الروحي، حيث ينبغي لنا أن نكون جنودًا صاعقي السماء!»"
+    },
+    {
+      "location": "HTML paragraphs 2 and 8",
+      "severity": "minor",
+      "source_quote": "“they are strangers and pilgrims upon earth”؛ “I am a stranger and a pilgrim here in this world.”",
+      "suggested_fix": "استبدل «نزلاء» بـ«رحالة» أو «غرباء عابرين» في الموضعين، مثل «غرباء ورحالة على الأرض» و«غريب ورحالة هنا في هذا العالم»، لنقل معنى pilgrim.",
+      "translation_quote": "«فهم غرباء ونزلاء على الأرض»؛ «لكنني غريب ونزيل هنا في هذا العالم»"
+    }
+  ],
   "id": "4d230539ae6494c6d54f93e5ec5a2af5",
   "issue_id": "445343a4-be17-4610-a1af-e3e197cb048d",
   "language": "ara",
@@ -120,11 +161,13 @@
     }
   },
   "protected": false,
+  "quality_score": 91,
   "rejection_reason": "Audit the full candidate against the authoritative English and substantiate each finding",
   "review_attempts": 1,
   "review_model": "gpt-6-luna",
+  "review_model_actual": "gpt-6-luna",
   "source_snapshot": "state/sources/b22bf21e16049603404d8ed6a83320cabfd2b5767436b792c5eab9e0dfd2d51d.json",
-  "stage": "review1",
+  "stage": "correct",
   "stage_budget": {
     "initial_stage": "translate",
     "max_candidate_bytes": 120000,
@@ -138,7 +181,7 @@
     "total_reserved_usd": 0.08709,
     "version": 1
   },
-  "status": "in_batch",
+  "status": "queued",
   "translation_attempts": 1,
   "translation_key": "81ffcbee9dd1bcc8bc1067614ed88cbce7fb02b4becd27bfb10f422301ac2c76",
   "translation_model_actual": "gpt-6-luna"

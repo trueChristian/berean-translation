@@ -1,0 +1,32 @@
+{
+  "received_at": "2027-01-02T19:34:25+00:00",
+  "response": {
+    "content": "{\"findings\":[{\"location\":\"Article paragraph beginning “The devil, our enemy…” and paragraph beginning “Where are we in this?”\",\"severity\":\"minor\",\"source_quote\":\"“having our regular devotions and prayer”; “we allow ourselves to walk in the lusts of our flesh”\",\"suggested_fix\":\"For more idiomatic agreement, use “اپنے معمول کے عبادت اور دعا کے اوقات” → “عبادت اور دعا کے اپنے معمول کے اوقات” in the first paragraph, and “اپنے جسمانی خواہشات” → “اپنی جسمانی خواہشات” in the second.\",\"translation_quote\":\"“اپنے معمول کے عبادت اور دعا کے اوقات”; “اپنے جسمانی خواہشات”\"}],\"findings_complete\":true,\"passed\":true,\"score\":97}",
+    "content_bytes": 802,
+    "content_evidence_truncated": false,
+    "content_sha256": "ecf0b3e778473432846963f0491f0a3e9069b93f6b89e83755958c8a6a83327e",
+    "finish_reason": "stop",
+    "model": "gpt-6-luna",
+    "outcome": "structured_response",
+    "provider_failure": null,
+    "usage": {
+      "completion_tokens": 1034,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 849,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 6810,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 5707,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 7844
+    }
+  },
+  "review_attempts": 1,
+  "stage": "review1",
+  "translation_attempts": 1
+}

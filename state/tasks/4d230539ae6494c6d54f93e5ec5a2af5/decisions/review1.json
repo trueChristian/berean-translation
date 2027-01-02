@@ -1,0 +1,28 @@
+{
+  "findings": [
+    {
+      "location": "HTML paragraph 4",
+      "severity": "major",
+      "source_quote": "“that God’s wrath may yet be averted, and our national mercies prolonged!”",
+      "suggested_fix": "استبدل «وتُمدَّد مراحمنا الوطنية» بـ«ويُطالَ أمدُ مراحم الله على أمتنا» للحفاظ على أن المراحم من الله وممنوحة للأمة.",
+      "translation_quote": "«لكي تُرفع عنا بعدُ نقمة الله وتُمدَّد مراحمنا الوطنية!»"
+    },
+    {
+      "location": "HTML final paragraph",
+      "severity": "major",
+      "source_quote": "“to throw our energies into the spiritual realm, in which we are to be heaven’s storm troopers!”",
+      "suggested_fix": "استبدل «جنودًا صاعقي السماء» بتعبير مثل «جنود اقتحام السماء» لنقل صورة قوات الصدمة في المجال الروحي، لا جنودًا يُصعقون السماء.",
+      "translation_quote": "«وتوجيه طاقاتنا إلى المجال الروحي، حيث ينبغي لنا أن نكون جنودًا صاعقي السماء!»"
+    },
+    {
+      "location": "HTML paragraphs 2 and 8",
+      "severity": "minor",
+      "source_quote": "“they are strangers and pilgrims upon earth”؛ “I am a stranger and a pilgrim here in this world.”",
+      "suggested_fix": "استبدل «نزلاء» بـ«رحالة» أو «غرباء عابرين» في الموضعين، مثل «غرباء ورحالة على الأرض» و«غريب ورحالة هنا في هذا العالم»، لنقل معنى pilgrim.",
+      "translation_quote": "«فهم غرباء ونزلاء على الأرض»؛ «لكنني غريب ونزيل هنا في هذا العالم»"
+    }
+  ],
+  "outcome": "quality_rejection",
+  "reason": null,
+  "stage": "review1"
+}

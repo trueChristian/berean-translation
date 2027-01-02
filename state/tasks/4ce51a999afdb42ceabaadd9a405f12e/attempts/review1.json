@@ -1,0 +1,32 @@
+{
+  "received_at": "2027-01-02T19:34:25+00:00",
+  "response": {
+    "content": "{\"findings\":[{\"location\":\"Paragraf yang diawali “Hawa nafsu kedagingan yang nyata”\",\"severity\":\"major\",\"source_quote\":\"“adultery, fornication, uncleanness, and lasciviousness”\",\"suggested_fix\":\"Ubah daftar menjadi “perzinaan, percabulan, kenajisan, dan hawa nafsu cabul” agar keempat jenis dosa dalam sumber tetap tercakup.\",\"translation_quote\":\"“percabulan, kenajisan dan hawa nafsu”\"}],\"findings_complete\":true,\"passed\":false,\"score\":93}",
+    "content_bytes": 455,
+    "content_evidence_truncated": false,
+    "content_sha256": "9e0073cee1f938a3cba64405363ade7b734b60f06a0dcf2cce6469cfe3efeef8",
+    "finish_reason": "stop",
+    "model": "gpt-6-luna",
+    "outcome": "structured_response",
+    "provider_failure": null,
+    "usage": {
+      "completion_tokens": 1170,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 1024,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 22501,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 21398,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 23671
+    }
+  },
+  "review_attempts": 1,
+  "stage": "review1",
+  "translation_attempts": 1
+}

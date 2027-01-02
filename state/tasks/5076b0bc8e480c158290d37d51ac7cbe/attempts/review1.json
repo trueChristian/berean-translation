@@ -1,0 +1,32 @@
+{
+  "received_at": "2027-01-02T19:34:27+00:00",
+  "response": {
+    "content": "{\"findings\":[{\"location\":\"Paragraf 12, kalimat terakhir\",\"severity\":\"minor\",\"source_quote\":\"How did Christians respond to him?\",\"suggested_fix\":\"Bagaimana orang-orang Kristen menanggapinya?\",\"translation_quote\":\"Bagaimana <em>para</em> orang Kristen menanggapinya?\"}],\"findings_complete\":true,\"passed\":true,\"score\":98}",
+    "content_bytes": 318,
+    "content_evidence_truncated": false,
+    "content_sha256": "638564936a12d4eb408a635d58d1e941e21fa1a92fd10218db77fbeed0611640",
+    "finish_reason": "stop",
+    "model": "gpt-6-luna",
+    "outcome": "structured_response",
+    "provider_failure": null,
+    "usage": {
+      "completion_tokens": 604,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 511,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 6386,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 5283,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 6990
+    }
+  },
+  "review_attempts": 1,
+  "stage": "review1",
+  "translation_attempts": 1
+}

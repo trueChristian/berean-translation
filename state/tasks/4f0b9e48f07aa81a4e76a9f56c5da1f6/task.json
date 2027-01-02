@@ -5,7 +5,6 @@
   "autonomous_recovery": false,
   "base_html_sha256": null,
   "base_metadata_sha256": null,
-  "batch": "7b14d5157b6f428ab45a44d6f1287a80",
   "campaign": "auto-7f0add8bfa4ecf4ec6308491de7831ded60fcebf1cb236c30e037d82d1553f61",
   "created_at": "2026-12-04T12:38:23+00:00",
   "events": [
@@ -28,10 +27,39 @@
         },
         "total_tokens": 12507
       }
+    },
+    {
+      "model": "gpt-6-luna",
+      "stage": "review1",
+      "usage": {
+        "completion_tokens": 840,
+        "completion_tokens_details": {
+          "accepted_prediction_tokens": 0,
+          "audio_tokens": 0,
+          "reasoning_tokens": 720,
+          "rejected_prediction_tokens": 0
+        },
+        "prompt_tokens": 12821,
+        "prompt_tokens_details": {
+          "audio_tokens": 0,
+          "cache_write_tokens": 11718,
+          "cached_tokens": 1100
+        },
+        "total_tokens": 13661
+      }
     }
   ],
   "failure_kind": "structured_response",
-  "findings": [],
+  "findings": [
+    {
+      "location": "Paragraf tentang kematian pria saat khotbah",
+      "severity": "minor",
+      "source_quote": "“A tear came down her face as the reality settled down upon her.”",
+      "suggested_fix": "“Air mata mengalir di wajahnya saat kenyataan itu mulai terasa baginya.”",
+      "translation_quote": "“Air mata mengalir di wajahnya saat kenyataan itu menyadarinya.”"
+    }
+  ],
+  "finished_at": "2027-01-02T19:34:26+00:00",
   "id": "4f0b9e48f07aa81a4e76a9f56c5da1f6",
   "issue_id": "3fba45ba-eb36-49bf-9272-4767bc5087d3",
   "language": "ind",
@@ -120,9 +148,11 @@
     }
   },
   "protected": false,
+  "quality_score": 98,
   "rejection_reason": "Audit the full candidate against the authoritative English and substantiate each finding",
   "review_attempts": 1,
   "review_model": "gpt-6-luna",
+  "review_model_actual": "gpt-6-luna",
   "source_snapshot": "state/sources/4297d68c79724b0efa550756f2f3d3f1d3cd5b92a73f69dbb8751f5f0bda05aa.json",
   "stage": "review1",
   "stage_budget": {
@@ -138,7 +168,7 @@
     "total_reserved_usd": 0.128293,
     "version": 1
   },
-  "status": "in_batch",
+  "status": "complete",
   "translation_attempts": 1,
   "translation_key": "96dadc01f16dd9df7233a5946d2dc7e79b3319a702b539e01331a272064e4cd9",
   "translation_model_actual": "gpt-6-luna"

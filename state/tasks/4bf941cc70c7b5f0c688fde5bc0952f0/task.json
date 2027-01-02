@@ -5,7 +5,6 @@
   "autonomous_recovery": false,
   "base_html_sha256": null,
   "base_metadata_sha256": null,
-  "batch": "7b14d5157b6f428ab45a44d6f1287a80",
   "campaign": "auto-7f0add8bfa4ecf4ec6308491de7831ded60fcebf1cb236c30e037d82d1553f61",
   "created_at": "2026-12-04T12:38:22+00:00",
   "events": [
@@ -28,10 +27,52 @@
         },
         "total_tokens": 10184
       }
+    },
+    {
+      "model": "gpt-6-luna",
+      "stage": "review1",
+      "usage": {
+        "completion_tokens": 894,
+        "completion_tokens_details": {
+          "accepted_prediction_tokens": 0,
+          "audio_tokens": 0,
+          "reasoning_tokens": 567,
+          "rejected_prediction_tokens": 0
+        },
+        "prompt_tokens": 10502,
+        "prompt_tokens_details": {
+          "audio_tokens": 0,
+          "cache_write_tokens": 9399,
+          "cached_tokens": 1100
+        },
+        "total_tokens": 11396
+      }
     }
   ],
   "failure_kind": "structured_response",
-  "findings": [],
+  "findings": [
+    {
+      "location": "فقرة الاقتباس، بعد عنوان «قوة التخلي عنه»",
+      "severity": "major",
+      "source_quote": "“Take heed lest by any means this liberty of yours become a stumbling block to them that are weak …”",
+      "suggested_fix": "«انظروا لئلا تصير هذه الحرية التي لكم معثرة للضعفاء...»",
+      "translation_quote": "«انظروا لئلا يصير سلطانكم هذا معثرة للضعفاء...»"
+    },
+    {
+      "location": "فقرة الاقتباس، بعد عنوان «قوة التخلي عنه»",
+      "severity": "major",
+      "source_quote": "“If therefore meat make my brother to offend, I will eat no flesh as long as the world standeth.”",
+      "suggested_fix": "«لذلك إن كان الطعام يعثر أخي، فلن آكل لحمًا ما دام العالم قائمًا.»",
+      "translation_quote": "«لذلك إن كان طعام يعثر أخي فلن آكل لحمًا إلى الأبد.»"
+    },
+    {
+      "location": "فقرة شرح مسألة القانونية، بعد عنوان «ما هو نافع»",
+      "severity": "minor",
+      "source_quote": "“Paul sweeps the whole question of legality to the side for the moment.”",
+      "suggested_fix": "«لكن بولس يترك جانبًا مسألة القانونية بكاملها في الوقت الراهن.»",
+      "translation_quote": "«لكن بولس يترك جانبًا مسألة legality بكاملها في الوقت الراهن.»"
+    }
+  ],
   "id": "4bf941cc70c7b5f0c688fde5bc0952f0",
   "issue_id": "366e9292-c1d1-4599-a047-8f440f0b65c0",
   "language": "ara",
@@ -120,11 +161,13 @@
     }
   },
   "protected": false,
+  "quality_score": 91,
   "rejection_reason": "Audit the full candidate against the authoritative English and substantiate each finding",
   "review_attempts": 1,
   "review_model": "gpt-6-luna",
+  "review_model_actual": "gpt-6-luna",
   "source_snapshot": "state/sources/32756a71a3bc2529bf0274288c78e4cbd0f9bc3d8ea3302e55ee169666ff45d5.json",
-  "stage": "review1",
+  "stage": "correct",
   "stage_budget": {
     "initial_stage": "translate",
     "max_candidate_bytes": 120000,
@@ -138,7 +181,7 @@
     "total_reserved_usd": 0.091394,
     "version": 1
   },
-  "status": "in_batch",
+  "status": "queued",
   "translation_attempts": 1,
   "translation_key": "81bd8c17996736f9891fbbcd91ffe29f22f913e8009bd5399ce4f904528026db",
   "translation_model_actual": "gpt-6-luna"

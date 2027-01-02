@@ -1,0 +1,14 @@
+{
+  "findings": [
+    {
+      "location": "Paragraphe commençant par « En raison de la pureté de ce ministère »",
+      "severity": "major",
+      "source_quote": "« Cursed be he that doeth the work of the Lord deceitfully. »",
+      "suggested_fix": "Remplacer « avec négligence » par « avec tromperie » : « Maudit soit celui qui accomplit avec tromperie l’œuvre de l’Éternel. »",
+      "translation_quote": "« Maudit soit celui qui accomplit avec négligence l’œuvre de l’Éternel. »"
+    }
+  ],
+  "outcome": "quality_rejection",
+  "reason": null,
+  "stage": "review1"
+}

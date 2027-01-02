@@ -1,0 +1,38 @@
+{
+  "provenance": {
+    "model": "gpt-6-luna",
+    "request_id": "ade52c52-8eb2-4aa1-92f9-fcce4f2f15d1",
+    "response_id": "chatcmpl-F1ytxLAob1UVAFHdaTJMSfMHgX34D",
+    "usage": {
+      "completion_tokens": 1034,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 849,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 6810,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 5707,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 7844
+    }
+  },
+  "received_at": "2027-01-02T19:34:25+00:00",
+  "result": {
+    "findings": [
+      {
+        "location": "Article paragraph beginning “The devil, our enemy…” and paragraph beginning “Where are we in this?”",
+        "severity": "minor",
+        "source_quote": "“having our regular devotions and prayer”; “we allow ourselves to walk in the lusts of our flesh”",
+        "suggested_fix": "For more idiomatic agreement, use “اپنے معمول کے عبادت اور دعا کے اوقات” → “عبادت اور دعا کے اپنے معمول کے اوقات” in the first paragraph, and “اپنے جسمانی خواہشات” → “اپنی جسمانی خواہشات” in the second.",
+        "translation_quote": "“اپنے معمول کے عبادت اور دعا کے اوقات”; “اپنے جسمانی خواہشات”"
+      }
+    ],
+    "findings_complete": true,
+    "passed": true,
+    "score": 97
+  }
+}

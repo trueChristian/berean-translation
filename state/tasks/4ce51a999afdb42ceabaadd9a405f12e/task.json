@@ -5,7 +5,6 @@
   "autonomous_recovery": false,
   "base_html_sha256": null,
   "base_metadata_sha256": null,
-  "batch": "7b14d5157b6f428ab45a44d6f1287a80",
   "campaign": "auto-7f0add8bfa4ecf4ec6308491de7831ded60fcebf1cb236c30e037d82d1553f61",
   "created_at": "2026-12-04T12:38:23+00:00",
   "events": [
@@ -28,10 +27,38 @@
         },
         "total_tokens": 22191
       }
+    },
+    {
+      "model": "gpt-6-luna",
+      "stage": "review1",
+      "usage": {
+        "completion_tokens": 1170,
+        "completion_tokens_details": {
+          "accepted_prediction_tokens": 0,
+          "audio_tokens": 0,
+          "reasoning_tokens": 1024,
+          "rejected_prediction_tokens": 0
+        },
+        "prompt_tokens": 22501,
+        "prompt_tokens_details": {
+          "audio_tokens": 0,
+          "cache_write_tokens": 21398,
+          "cached_tokens": 1100
+        },
+        "total_tokens": 23671
+      }
     }
   ],
   "failure_kind": "structured_response",
-  "findings": [],
+  "findings": [
+    {
+      "location": "Paragraf yang diawali “Hawa nafsu kedagingan yang nyata”",
+      "severity": "major",
+      "source_quote": "“adultery, fornication, uncleanness, and lasciviousness”",
+      "suggested_fix": "Ubah daftar menjadi “perzinaan, percabulan, kenajisan, dan hawa nafsu cabul” agar keempat jenis dosa dalam sumber tetap tercakup.",
+      "translation_quote": "“percabulan, kenajisan dan hawa nafsu”"
+    }
+  ],
   "id": "4ce51a999afdb42ceabaadd9a405f12e",
   "issue_id": "366e9292-c1d1-4599-a047-8f440f0b65c0",
   "language": "ind",
@@ -120,11 +147,13 @@
     }
   },
   "protected": false,
+  "quality_score": 93,
   "rejection_reason": "Audit the full candidate against the authoritative English and substantiate each finding",
   "review_attempts": 1,
   "review_model": "gpt-6-luna",
+  "review_model_actual": "gpt-6-luna",
   "source_snapshot": "state/sources/3a061aaf82b0d660c28e6d27ceaea3a636d849824987f79847bd10e810ed5278.json",
-  "stage": "review1",
+  "stage": "correct",
   "stage_budget": {
     "initial_stage": "translate",
     "max_candidate_bytes": 120000,
@@ -138,7 +167,7 @@
     "total_reserved_usd": 0.137229,
     "version": 1
   },
-  "status": "in_batch",
+  "status": "queued",
   "translation_attempts": 1,
   "translation_key": "dfe3b5f800ee5632acebcf447a2dc924628e9725141cce0d21cdce45239d3c54",
   "translation_model_actual": "gpt-6-luna"

@@ -1,0 +1,32 @@
+{
+  "received_at": "2027-01-02T19:34:25+00:00",
+  "response": {
+    "content": "{\"findings\":[{\"location\":\"Opening Scripture quotation\",\"severity\":\"major\",\"source_quote\":\"“They shall be abundantly satisfied.... and thou shalt make them drink of the river of thy pleasures.”\",\"suggested_fix\":\"Replace “Fartam-se da abundância da tua casa” with “Ficam abundantemente satisfeitos...”, preserving the omission marked by the source ellipsis and not adding “da tua casa”.\",\"translation_quote\":\"“Fartam-se da abundância da tua casa, e tu os fazes beber da torrente das tuas delícias.”\"}],\"findings_complete\":true,\"passed\":false,\"score\":94}",
+    "content_bytes": 574,
+    "content_evidence_truncated": false,
+    "content_sha256": "5dd4eb5ed22eb46384449f87bf05fe7d997b8b98f223895730d01084a08cfd55",
+    "finish_reason": "stop",
+    "model": "gpt-6-luna",
+    "outcome": "structured_response",
+    "provider_failure": null,
+    "usage": {
+      "completion_tokens": 1056,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 907,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 10884,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 9781,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 11940
+    }
+  },
+  "review_attempts": 1,
+  "stage": "review1",
+  "translation_attempts": 1
+}

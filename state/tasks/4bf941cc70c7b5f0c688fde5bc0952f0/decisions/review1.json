@@ -1,0 +1,28 @@
+{
+  "findings": [
+    {
+      "location": "فقرة الاقتباس، بعد عنوان «قوة التخلي عنه»",
+      "severity": "major",
+      "source_quote": "“Take heed lest by any means this liberty of yours become a stumbling block to them that are weak …”",
+      "suggested_fix": "«انظروا لئلا تصير هذه الحرية التي لكم معثرة للضعفاء...»",
+      "translation_quote": "«انظروا لئلا يصير سلطانكم هذا معثرة للضعفاء...»"
+    },
+    {
+      "location": "فقرة الاقتباس، بعد عنوان «قوة التخلي عنه»",
+      "severity": "major",
+      "source_quote": "“If therefore meat make my brother to offend, I will eat no flesh as long as the world standeth.”",
+      "suggested_fix": "«لذلك إن كان الطعام يعثر أخي، فلن آكل لحمًا ما دام العالم قائمًا.»",
+      "translation_quote": "«لذلك إن كان طعام يعثر أخي فلن آكل لحمًا إلى الأبد.»"
+    },
+    {
+      "location": "فقرة شرح مسألة القانونية، بعد عنوان «ما هو نافع»",
+      "severity": "minor",
+      "source_quote": "“Paul sweeps the whole question of legality to the side for the moment.”",
+      "suggested_fix": "«لكن بولس يترك جانبًا مسألة القانونية بكاملها في الوقت الراهن.»",
+      "translation_quote": "«لكن بولس يترك جانبًا مسألة legality بكاملها في الوقت الراهن.»"
+    }
+  ],
+  "outcome": "quality_rejection",
+  "reason": null,
+  "stage": "review1"
+}

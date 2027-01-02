@@ -1,0 +1,32 @@
+{
+  "received_at": "2027-01-02T19:34:26+00:00",
+  "response": {
+    "content": "{\"findings\":[{\"location\":\"Paragraf tentang kematian pria saat khotbah\",\"severity\":\"minor\",\"source_quote\":\"“A tear came down her face as the reality settled down upon her.”\",\"suggested_fix\":\"“Air mata mengalir di wajahnya saat kenyataan itu mulai terasa baginya.”\",\"translation_quote\":\"“Air mata mengalir di wajahnya saat kenyataan itu menyadarinya.”\"}],\"findings_complete\":true,\"passed\":true,\"score\":98}",
+    "content_bytes": 415,
+    "content_evidence_truncated": false,
+    "content_sha256": "0ee98b0bf24381e9b878861f45bc36c8ba25f80d26e8d0b3f9dfef392cf0291e",
+    "finish_reason": "stop",
+    "model": "gpt-6-luna",
+    "outcome": "structured_response",
+    "provider_failure": null,
+    "usage": {
+      "completion_tokens": 840,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 720,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 12821,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 11718,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 13661
+    }
+  },
+  "review_attempts": 1,
+  "stage": "review1",
+  "translation_attempts": 1
+}

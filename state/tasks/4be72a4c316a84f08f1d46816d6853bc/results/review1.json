@@ -1,0 +1,38 @@
+{
+  "provenance": {
+    "model": "gpt-6-luna",
+    "request_id": "d0691f2c-be6a-4587-bbb5-08f7beadef13",
+    "response_id": "chatcmpl-F1ytx63sBtiVWH5yDOxGIxC76FnhB",
+    "usage": {
+      "completion_tokens": 545,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 439,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 1546,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 1543,
+        "cached_tokens": 0
+      },
+      "total_tokens": 2091
+    }
+  },
+  "received_at": "2027-01-02T19:34:24+00:00",
+  "result": {
+    "findings": [
+      {
+        "location": "दूसरे पद की अंतिम पंक्ति",
+        "severity": "minor",
+        "source_quote": "Oh, costly valor never won!",
+        "suggested_fix": "ओह, वह वीरता जिसके लिए बड़ी कीमत चुकानी पड़ती—जो कभी हासिल न हुई!",
+        "translation_quote": "ओह, वह महँगी वीरता जिसे कभी हासिल नहीं किया!"
+      }
+    ],
+    "findings_complete": true,
+    "passed": true,
+    "score": 98
+  }
+}

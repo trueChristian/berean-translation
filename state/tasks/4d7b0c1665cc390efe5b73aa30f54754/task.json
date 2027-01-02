@@ -5,7 +5,6 @@
   "autonomous_recovery": false,
   "base_html_sha256": null,
   "base_metadata_sha256": null,
-  "batch": "7b14d5157b6f428ab45a44d6f1287a80",
   "campaign": "auto-7f0add8bfa4ecf4ec6308491de7831ded60fcebf1cb236c30e037d82d1553f61",
   "created_at": "2026-12-04T12:38:25+00:00",
   "events": [
@@ -28,10 +27,39 @@
         },
         "total_tokens": 6456
       }
+    },
+    {
+      "model": "gpt-6-luna",
+      "stage": "review1",
+      "usage": {
+        "completion_tokens": 1034,
+        "completion_tokens_details": {
+          "accepted_prediction_tokens": 0,
+          "audio_tokens": 0,
+          "reasoning_tokens": 849,
+          "rejected_prediction_tokens": 0
+        },
+        "prompt_tokens": 6810,
+        "prompt_tokens_details": {
+          "audio_tokens": 0,
+          "cache_write_tokens": 5707,
+          "cached_tokens": 1100
+        },
+        "total_tokens": 7844
+      }
     }
   ],
   "failure_kind": "structured_response",
-  "findings": [],
+  "findings": [
+    {
+      "location": "Article paragraph beginning “The devil, our enemy…” and paragraph beginning “Where are we in this?”",
+      "severity": "minor",
+      "source_quote": "“having our regular devotions and prayer”; “we allow ourselves to walk in the lusts of our flesh”",
+      "suggested_fix": "For more idiomatic agreement, use “اپنے معمول کے عبادت اور دعا کے اوقات” → “عبادت اور دعا کے اپنے معمول کے اوقات” in the first paragraph, and “اپنے جسمانی خواہشات” → “اپنی جسمانی خواہشات” in the second.",
+      "translation_quote": "“اپنے معمول کے عبادت اور دعا کے اوقات”; “اپنے جسمانی خواہشات”"
+    }
+  ],
+  "finished_at": "2027-01-02T19:34:25+00:00",
   "id": "4d7b0c1665cc390efe5b73aa30f54754",
   "issue_id": "445343a4-be17-4610-a1af-e3e197cb048d",
   "language": "urd",
@@ -120,9 +148,11 @@
     }
   },
   "protected": false,
+  "quality_score": 97,
   "rejection_reason": "Audit the full candidate against the authoritative English and substantiate each finding",
   "review_attempts": 1,
   "review_model": "gpt-6-luna",
+  "review_model_actual": "gpt-6-luna",
   "source_snapshot": "state/sources/99511201ede5285a199e016e991e150ab3c130b442238d26cd0474462d15aeab.json",
   "stage": "review1",
   "stage_budget": {
@@ -138,7 +168,7 @@
     "total_reserved_usd": 0.08861,
     "version": 1
   },
-  "status": "in_batch",
+  "status": "complete",
   "translation_attempts": 1,
   "translation_key": "69681319477c30165f2f052651e529b90ee5ef8cd1d1ce6da5a132d57c9cabc8",
   "translation_model_actual": "gpt-6-luna"

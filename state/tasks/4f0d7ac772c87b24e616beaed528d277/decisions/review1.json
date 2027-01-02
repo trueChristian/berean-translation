@@ -1,0 +1,14 @@
+{
+  "findings": [
+    {
+      "location": "Saludo de la cuarta carta",
+      "severity": "major",
+      "source_quote": "Dear Friends and Co-Laborers with Him,",
+      "suggested_fix": "Estimados amigos y colaboradores con Él:",
+      "translation_quote": "Estimados amigos y colaboradores suyos:"
+    }
+  ],
+  "outcome": "quality_rejection",
+  "reason": null,
+  "stage": "review1"
+}

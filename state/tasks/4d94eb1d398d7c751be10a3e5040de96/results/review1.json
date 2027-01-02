@@ -1,0 +1,38 @@
+{
+  "provenance": {
+    "model": "gpt-6-luna",
+    "request_id": "d4896c87-4656-4fb6-a2f7-d30db7b1fbc4",
+    "response_id": "chatcmpl-F1ytx5yBTE9sI9aSuAy4IDdUpTh6m",
+    "usage": {
+      "completion_tokens": 656,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 549,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 2402,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 1299,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 3058
+    }
+  },
+  "received_at": "2027-01-02T19:34:25+00:00",
+  "result": {
+    "findings": [
+      {
+        "location": "HTML, second blockquote (preamble of the Kingdom of God)",
+        "severity": "major",
+        "source_quote": "“that all Christians are reborn equal”",
+        "suggested_fix": "„dass alle Christen durch die Wiedergeburt gleich sind“",
+        "translation_quote": "„dass alle Christen gleich wiedergeboren sind“"
+      }
+    ],
+    "findings_complete": true,
+    "passed": false,
+    "score": 94
+  }
+}

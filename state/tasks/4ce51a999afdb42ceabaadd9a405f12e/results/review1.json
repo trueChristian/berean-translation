@@ -1,0 +1,38 @@
+{
+  "provenance": {
+    "model": "gpt-6-luna",
+    "request_id": "de73dad4-a347-4bb8-9098-43000da474e1",
+    "response_id": "chatcmpl-F1ytxCTlQRtAbB7LqJKjP9dYky3O3",
+    "usage": {
+      "completion_tokens": 1170,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 1024,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 22501,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 21398,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 23671
+    }
+  },
+  "received_at": "2027-01-02T19:34:25+00:00",
+  "result": {
+    "findings": [
+      {
+        "location": "Paragraf yang diawali “Hawa nafsu kedagingan yang nyata”",
+        "severity": "major",
+        "source_quote": "“adultery, fornication, uncleanness, and lasciviousness”",
+        "suggested_fix": "Ubah daftar menjadi “perzinaan, percabulan, kenajisan, dan hawa nafsu cabul” agar keempat jenis dosa dalam sumber tetap tercakup.",
+        "translation_quote": "“percabulan, kenajisan dan hawa nafsu”"
+      }
+    ],
+    "findings_complete": true,
+    "passed": false,
+    "score": 93
+  }
+}

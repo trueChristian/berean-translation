@@ -1,0 +1,52 @@
+{
+  "provenance": {
+    "model": "gpt-6-luna",
+    "request_id": "24928956-4c0c-4ab2-ac27-88b27b8d8f30",
+    "response_id": "chatcmpl-F1ytyqcHpoHzxcVYpaBTLY7PvW7Ih",
+    "usage": {
+      "completion_tokens": 1037,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 642,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 3677,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 2574,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 4714
+    }
+  },
+  "received_at": "2027-01-02T19:34:25+00:00",
+  "result": {
+    "findings": [
+      {
+        "location": "HTML paragraph 4",
+        "severity": "major",
+        "source_quote": "“that God’s wrath may yet be averted, and our national mercies prolonged!”",
+        "suggested_fix": "استبدل «وتُمدَّد مراحمنا الوطنية» بـ«ويُطالَ أمدُ مراحم الله على أمتنا» للحفاظ على أن المراحم من الله وممنوحة للأمة.",
+        "translation_quote": "«لكي تُرفع عنا بعدُ نقمة الله وتُمدَّد مراحمنا الوطنية!»"
+      },
+      {
+        "location": "HTML final paragraph",
+        "severity": "major",
+        "source_quote": "“to throw our energies into the spiritual realm, in which we are to be heaven’s storm troopers!”",
+        "suggested_fix": "استبدل «جنودًا صاعقي السماء» بتعبير مثل «جنود اقتحام السماء» لنقل صورة قوات الصدمة في المجال الروحي، لا جنودًا يُصعقون السماء.",
+        "translation_quote": "«وتوجيه طاقاتنا إلى المجال الروحي، حيث ينبغي لنا أن نكون جنودًا صاعقي السماء!»"
+      },
+      {
+        "location": "HTML paragraphs 2 and 8",
+        "severity": "minor",
+        "source_quote": "“they are strangers and pilgrims upon earth”؛ “I am a stranger and a pilgrim here in this world.”",
+        "suggested_fix": "استبدل «نزلاء» بـ«رحالة» أو «غرباء عابرين» في الموضعين، مثل «غرباء ورحالة على الأرض» و«غريب ورحالة هنا في هذا العالم»، لنقل معنى pilgrim.",
+        "translation_quote": "«فهم غرباء ونزلاء على الأرض»؛ «لكنني غريب ونزيل هنا في هذا العالم»"
+      }
+    ],
+    "findings_complete": true,
+    "passed": false,
+    "score": 91
+  }
+}

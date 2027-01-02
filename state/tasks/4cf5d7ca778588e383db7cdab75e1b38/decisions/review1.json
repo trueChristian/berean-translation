@@ -1,0 +1,14 @@
+{
+  "findings": [
+    {
+      "location": "Opening Scripture quotation",
+      "severity": "major",
+      "source_quote": "“They shall be abundantly satisfied.... and thou shalt make them drink of the river of thy pleasures.”",
+      "suggested_fix": "Replace “Fartam-se da abundância da tua casa” with “Ficam abundantemente satisfeitos...”, preserving the omission marked by the source ellipsis and not adding “da tua casa”.",
+      "translation_quote": "“Fartam-se da abundância da tua casa, e tu os fazes beber da torrente das tuas delícias.”"
+    }
+  ],
+  "outcome": "quality_rejection",
+  "reason": null,
+  "stage": "review1"
+}
