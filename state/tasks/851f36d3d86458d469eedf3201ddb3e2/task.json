@@ -5,7 +5,6 @@
   "autonomous_recovery": true,
   "base_html_sha256": null,
   "base_metadata_sha256": null,
-  "batch": "c267ab347c1b4871a913b64347de519b",
   "campaign": "auto-1d33813a3c4bf3327c0c52b9b05b3e86632c0a462142c77d34d9346aac12f4c5",
   "created_at": "2027-01-02T06:30:36+00:00",
   "events": [
@@ -28,18 +27,31 @@
         },
         "total_tokens": 17089
       }
+    },
+    {
+      "model": "gpt-6.1-sol",
+      "stage": "review2",
+      "usage": {
+        "completion_tokens": 66,
+        "completion_tokens_details": {
+          "accepted_prediction_tokens": 0,
+          "audio_tokens": 0,
+          "reasoning_tokens": 34,
+          "rejected_prediction_tokens": 0
+        },
+        "prompt_tokens": 11375,
+        "prompt_tokens_details": {
+          "audio_tokens": 0,
+          "cache_write_tokens": 10272,
+          "cached_tokens": 1100
+        },
+        "total_tokens": 11441
+      }
     }
   ],
   "failure_kind": "structured_response",
-  "findings": [
-    {
-      "location": "Opening Scripture quotation",
-      "severity": "major",
-      "source_quote": "“They shall be abundantly satisfied.... and thou shalt make them drink of the river of thy pleasures.”",
-      "suggested_fix": "« Ils sont abondamment rassasiés… et tu les abreuves au torrent de tes délices. »",
-      "translation_quote": "« Ils se rassasient de l’abondance de ta maison, et tu les abreuves au torrent de tes délices. »"
-    }
-  ],
+  "findings": [],
+  "finished_at": "2027-01-02T07:20:30+00:00",
   "id": "851f36d3d86458d469eedf3201ddb3e2",
   "issue_id": "3fba45ba-eb36-49bf-9272-4767bc5087d3",
   "language": "fra",
@@ -128,9 +140,11 @@
     }
   },
   "protected": false,
+  "quality_score": 98,
   "rejection_reason": "Audit the full candidate against the authoritative English and substantiate each finding",
   "review_attempts": 1,
   "review_model": "gpt-6.1-sol",
+  "review_model_actual": "gpt-6.1-sol",
   "source_snapshot": "state/sources/bc2e217ff66e0fd69bd7b24abb85374f7e779c03073f6a7fc22f6b3a02dfcdfe.json",
   "stage": "review2",
   "stage_budget": {
@@ -144,7 +158,7 @@
     "total_reserved_usd": 0.615229,
     "version": 1
   },
-  "status": "in_batch",
+  "status": "complete",
   "translation_attempts": 1,
   "translation_key": "27d530acf5505607eb6c14583ee7223feb5af2ecfb7bb812c3284c02e6e2a27d",
   "translation_model_actual": "gpt-6.1-sol"
