@@ -2,7 +2,7 @@
 
 Generated from the pinned source catalogue and durable work records. No API call is made by this report.
 
-Generated: 2027-01-02T05:26:42+00:00.
+Generated: 2027-01-02T05:37:50+00:00.
 Published means an accepted translation is exportable here; live deployment is verified separately.
 Target categories are disjoint. Accepted publications remain published during replacement work. Source-stale versions and replacement outcomes are reported separately.
 Ready means source-compatible and exportable here; live deployment is verified separately.
@@ -10,7 +10,7 @@ Finished means processing has stopped, not that every requested translation pass
 
 Observed English revision: `d9c815975966c7850cf4b10ad7245f8526f2a5a1`
 
-Total target: 23560 article/language pairs. published: 13207 | unstarted: 0 | queued: 10350 | active: 2 | held without publication: 1.
+Total target: 23560 article/language pairs. published: 13207 | unstarted: 0 | queued: 10351 | active: 2 | held without publication: 0.
 
 Last collection: 2027-01-02T05:26:17+00:00; newly published: 3; stop reason: wait_budget_exhausted; submitted batches remaining: 0.
 
@@ -19,10 +19,10 @@ New API batch submissions are spaced by 180 seconds. The next interval opens at 
 ## Monthly spending pace
 
 UTC month: 2027-01. Monthly limit: $120.000000. Allowance is released continuously across the actual calendar month.
-Released so far: $4.751188. Recorded usage at frozen prices: $3.224425. Unresolved request reservations: $0.220755.
-Available for a new request: $1.306008. Remaining monthly headroom: $116.554820.
+Released so far: $4.781094. Recorded usage at frozen prices: $3.224425. Unresolved request reservations: $0.220755.
+Available for a new request: $1.335914. Remaining monthly headroom: $116.554820.
 Reservations are conservative potential charges, not a provider invoice. Collection, reconciliation and publication continue while new purchases wait.
-Calculated at 2027-01-02T05:27:26.527418+00:00. [Detailed allowance and accounting diagnostics](state/monthly-budget-status.json).
+Calculated at 2027-01-02T05:38:34.040000+00:00. [Detailed allowance and accounting diagnostics](state/monthly-budget-status.json).
 
 | Issue selector | Articles | Published / target | Unstarted | Queued / admission | Active | Held without publication | Source stale | Failed replacements |
 | --- | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: |
@@ -91,7 +91,7 @@ Calculated at 2027-01-02T05:27:26.527418+00:00. [Detailed allowance and accounti
 | `heartbeat-remnant-2006-01` | 12 | 229 / 240 | 0 | 11 | 0 | 0 | 0 | 0 |
 | `heartbeat-remnant-2005-11` | 12 | 221 / 240 | 0 | 19 | 0 | 0 | 0 | 0 |
 | `heartbeat-remnant-2005-09` | 15 | 0 / 300 | 0 | 300 | 0 | 0 | 0 | 0 |
-| `heartbeat-remnant-2005-07` | 13 | 4 / 260 | 0 | 255 | 0 | 1 | 0 | 0 |
+| `heartbeat-remnant-2005-07` | 13 | 4 / 260 | 0 | 256 | 0 | 0 | 0 | 0 |
 | `heartbeat-remnant-2005-05` | 12 | 0 / 240 | 0 | 240 | 0 | 0 | 0 | 0 |
 | `heartbeat-remnant-2005-03` | 12 | 0 / 240 | 0 | 240 | 0 | 0 | 0 | 0 |
 | `heartbeat-remnant-2025-winter` | 11 | 202 / 220 | 0 | 18 | 0 | 0 | 0 | 0 |
@@ -135,7 +135,7 @@ Calculated at 2027-01-02T05:27:26.527418+00:00. [Detailed allowance and accounti
 | `cmn` (zh-Hans) | 633 / 1178 | 0 | 545 | 0 | 0 | 8 | 5 | 0 | 177 |
 | `hin` (hi) | 642 / 1178 | 0 | 536 | 0 | 0 | 7 | 7 | 0 | 205 |
 | `spa` (es) | 678 / 1178 | 0 | 500 | 0 | 0 | 10 | 5 | 0 | 173 |
-| `ara` (ar) | 662 / 1178 | 0 | 515 | 0 | 1 | 7 | 9 | 0 | 218 |
+| `ara` (ar) | 662 / 1178 | 0 | 516 | 0 | 0 | 7 | 9 | 0 | 218 |
 | `fra` (fr) | 672 / 1178 | 0 | 506 | 0 | 0 | 9 | 9 | 0 | 183 |
 | `ben` (bn) | 649 / 1178 | 0 | 529 | 0 | 0 | 8 | 7 | 0 | 178 |
 | `por` (pt) | 680 / 1178 | 0 | 497 | 1 | 0 | 9 | 6 | 0 | 159 |
@@ -1462,7 +1462,7 @@ Every source issue and configured language appears, including unstarted work. Re
 | `heartbeat-remnant-2005-07` | `cmn` | 0 / 13 | 0 | 13 | 0 | 0 | 0 |
 | `heartbeat-remnant-2005-07` | `hin` | 0 / 13 | 0 | 13 | 0 | 0 | 0 |
 | `heartbeat-remnant-2005-07` | `spa` | 0 / 13 | 0 | 13 | 0 | 0 | 0 |
-| `heartbeat-remnant-2005-07` | `ara` | 0 / 13 | 0 | 12 | 0 | 1 | 0 |
+| `heartbeat-remnant-2005-07` | `ara` | 0 / 13 | 0 | 13 | 0 | 0 | 0 |
 | `heartbeat-remnant-2005-07` | `fra` | 1 / 13 | 0 | 12 | 0 | 0 | 0 |
 | `heartbeat-remnant-2005-07` | `ben` | 0 / 13 | 0 | 13 | 0 | 0 | 0 |
 | `heartbeat-remnant-2005-07` | `por` | 0 / 13 | 0 | 13 | 0 | 0 | 0 |
@@ -2194,7 +2194,7 @@ Progressing repairs can continue beyond three historical cycles. Repeated or unc
 Accepted shared allocations: $6.000000 across 6 runs. Allocations are not recycled after failure or cancellation.
 Separately authorized manual workflow allocations: $160.000000 across 10 accepted runs. Historical per-campaign allocations remain audit data. Current global spending controls apply to new purchases.
 [Recovery frontier](RECOVERY.json) lists missing work, admission holds, latest task outcomes and explicit blocking reasons. It is a derived report, not spending authority.
-active: 10509 | already_translated: 106 | eligible_automatic: 1 | human_reviewed_or_edited_protected: 2
+active: 10509 | already_translated: 106 | human_reviewed_or_edited_protected: 2 | pending_automatic_admission: 1
 A finished original campaign remains historical; current publication readiness is shown in the issue/language rows.
 
 ## Preserved overlong negative reviews
