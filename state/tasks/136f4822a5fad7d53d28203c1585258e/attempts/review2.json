@@ -1,0 +1,32 @@
+{
+  "received_at": "2027-01-02T10:57:59+00:00",
+  "response": {
+    "content": "{\"findings\":[{\"location\":\"Matthew 10:38 quotation\",\"severity\":\"major\",\"source_quote\":\"“And he that taketh not his cross, and followeth after me, is not worthy of me.”\",\"suggested_fix\":\"Change to «Κι όποιος δεν παίρνει τον σταυρό του και με ακολουθεί, δεν είναι άξιος για μένα.»\",\"translation_quote\":\"«Κι όποιος δεν παίρνει τον σταυρό του και δεν με ακολουθεί, δεν είναι άξιος για μένα.»\"}],\"findings_complete\":true,\"passed\":false,\"score\":93}",
+    "content_bytes": 580,
+    "content_evidence_truncated": false,
+    "content_sha256": "0b8d022bdfa33cf2c5763a7b367b79e5236278c02a1dcc6ebbb2e9593453756b",
+    "finish_reason": "stop",
+    "model": "gpt-6-luna",
+    "outcome": "structured_response",
+    "provider_failure": null,
+    "usage": {
+      "completion_tokens": 1308,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 1153,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 11065,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 9962,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 12373
+    }
+  },
+  "review_attempts": 2,
+  "stage": "review2",
+  "translation_attempts": 2
+}

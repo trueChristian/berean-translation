@@ -5,7 +5,6 @@
   "autonomous_recovery": false,
   "base_html_sha256": null,
   "base_metadata_sha256": null,
-  "batch": "f4f4a9466bf246138d6ab4390da872a5",
   "campaign": "auto-7f0add8bfa4ecf4ec6308491de7831ded60fcebf1cb236c30e037d82d1553f61",
   "created_at": "2026-12-04T12:38:22+00:00",
   "events": [
@@ -68,18 +67,31 @@
         },
         "total_tokens": 7056
       }
+    },
+    {
+      "model": "gpt-6-luna",
+      "stage": "review2",
+      "usage": {
+        "completion_tokens": 856,
+        "completion_tokens_details": {
+          "accepted_prediction_tokens": 0,
+          "audio_tokens": 0,
+          "reasoning_tokens": 819,
+          "rejected_prediction_tokens": 0
+        },
+        "prompt_tokens": 4898,
+        "prompt_tokens_details": {
+          "audio_tokens": 0,
+          "cache_write_tokens": 3795,
+          "cached_tokens": 1100
+        },
+        "total_tokens": 5754
+      }
     }
   ],
   "failure_kind": "structured_response",
-  "findings": [
-    {
-      "location": "Reader letter from Pennsylvania, sentence beginning «Γιατί οι ανθρώπινες γνώμες σας…»",
-      "severity": "major",
-      "source_quote": "Why are your human opinions keeping you from moving on with God…",
-      "suggested_fix": "Γιατί οι ανθρώπινες γνώμες σας σας εμποδίζουν να προχωρήσετε με τον Θεό…",
-      "translation_quote": "Γιατί οι ανθρώπινες γνώμες σας με εμποδίζουν να προχωρήσω με τον Θεό…"
-    }
-  ],
+  "findings": [],
+  "finished_at": "2027-01-02T10:58:00+00:00",
   "id": "1ae0696bd5ca269d5d199a9246fe314f",
   "issue_id": "334634f2-e3de-4f67-a9b9-57217f161635",
   "language": "ell",
@@ -168,7 +180,7 @@
     }
   },
   "protected": false,
-  "quality_score": 94,
+  "quality_score": 98,
   "rejection_reason": "Audit the full candidate against the authoritative English and substantiate each finding",
   "review_attempts": 2,
   "review_model": "gpt-6-luna",
@@ -188,7 +200,7 @@
     "total_reserved_usd": 0.08726,
     "version": 1
   },
-  "status": "in_batch",
+  "status": "complete",
   "translation_attempts": 2,
   "translation_key": "526def7bdec650716d3cc4a20c700bb64c826ed5957924c07e61f9e69dbe9c99",
   "translation_model_actual": "gpt-6-luna"

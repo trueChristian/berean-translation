@@ -1,0 +1,38 @@
+{
+  "provenance": {
+    "model": "gpt-6-luna",
+    "request_id": "fd108b85-94c2-4733-8e0e-8fbc3d90d110",
+    "response_id": "chatcmpl-F1qrqxKOMmwda1b1hzSWbxGjpm3wi",
+    "usage": {
+      "completion_tokens": 977,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 855,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 9285,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 8182,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 10262
+    }
+  },
+  "received_at": "2027-01-02T10:58:02+00:00",
+  "result": {
+    "findings": [
+      {
+        "location": "«Как избежать реакции», абзац о единственном способе избежать реакции",
+        "severity": "minor",
+        "source_quote": "“The only way to avoid reaction is to be rid of all self.”",
+        "suggested_fix": "«Единственный способ избежать реакции — полностью отречься от себя»",
+        "translation_quote": "«Единственный способ избежать реакции — избавиться от всякого себялюбия»"
+      }
+    ],
+    "findings_complete": true,
+    "passed": true,
+    "score": 98
+  }
+}

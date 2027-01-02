@@ -5,7 +5,6 @@
   "autonomous_recovery": false,
   "base_html_sha256": null,
   "base_metadata_sha256": null,
-  "batch": "f4f4a9466bf246138d6ab4390da872a5",
   "campaign": "auto-7f0add8bfa4ecf4ec6308491de7831ded60fcebf1cb236c30e037d82d1553f61",
   "created_at": "2026-12-04T12:38:25+00:00",
   "events": [
@@ -48,18 +47,31 @@
         },
         "total_tokens": 15372
       }
+    },
+    {
+      "model": "gpt-6-luna",
+      "stage": "review2",
+      "usage": {
+        "completion_tokens": 784,
+        "completion_tokens_details": {
+          "accepted_prediction_tokens": 0,
+          "audio_tokens": 0,
+          "reasoning_tokens": 746,
+          "rejected_prediction_tokens": 0
+        },
+        "prompt_tokens": 10109,
+        "prompt_tokens_details": {
+          "audio_tokens": 0,
+          "cache_write_tokens": 9006,
+          "cached_tokens": 1100
+        },
+        "total_tokens": 10893
+      }
     }
   ],
   "failure_kind": "structured_response",
-  "findings": [
-    {
-      "location": "HTML/metadata contract",
-      "severity": "critical",
-      "source_quote": "",
-      "suggested_fix": "HTML structure, IDs, links, or immutable attributes changed; first difference at signature[94]: source /article[1]/ol[1]/li[17] ('end', 'li'); translation /article[1]/ol[1]/li[17]/em[2] ('start', 'em', ())",
-      "translation_quote": ""
-    }
-  ],
+  "findings": [],
+  "finished_at": "2027-01-02T10:58:00+00:00",
   "id": "20509cc7d2f964681c3698a6c6007ca9",
   "issue_id": "445343a4-be17-4610-a1af-e3e197cb048d",
   "language": "ben",
@@ -148,9 +160,11 @@
     }
   },
   "protected": false,
+  "quality_score": 98,
   "rejection_reason": "Audit the full candidate against the authoritative English and substantiate each finding",
   "review_attempts": 1,
   "review_model": "gpt-6-luna",
+  "review_model_actual": "gpt-6-luna",
   "source_snapshot": "state/sources/f880e150284b8b970b3e91f3b5a1f3d2a753f06d42ad95a313877241fbe18621.json",
   "stage": "review2",
   "stage_budget": {
@@ -166,7 +180,7 @@
     "total_reserved_usd": 0.090094,
     "version": 1
   },
-  "status": "in_batch",
+  "status": "complete",
   "translation_attempts": 2,
   "translation_key": "b1091ae033ea2ec8f01cc6bb22973f1ef549e0ae16e398cae88dc8e6acfa0256",
   "translation_model_actual": "gpt-6-luna"

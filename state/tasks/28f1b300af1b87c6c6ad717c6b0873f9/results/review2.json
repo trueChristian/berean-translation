@@ -1,0 +1,38 @@
+{
+  "provenance": {
+    "model": "gpt-6-luna",
+    "request_id": "080216d6-9657-4fbd-b675-b76ee63b66c9",
+    "response_id": "chatcmpl-F1qtXJNDtWVhwTa6JwiWB6IqQR2N7",
+    "usage": {
+      "completion_tokens": 505,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 413,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 2828,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 1725,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 3333
+    }
+  },
+  "received_at": "2027-01-02T10:58:02+00:00",
+  "result": {
+    "findings": [
+      {
+        "location": "두 번째 문단, 성경 인용 뒤 참조",
+        "severity": "major",
+        "source_quote": "(2 Ti. 2:2)",
+        "suggested_fix": "(딤후 2:2)",
+        "translation_quote": "(딤전 2:2)"
+      }
+    ],
+    "findings_complete": true,
+    "passed": false,
+    "score": 92
+  }
+}

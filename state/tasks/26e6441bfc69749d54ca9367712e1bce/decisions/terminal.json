@@ -1,0 +1,14 @@
+{
+  "findings": [
+    {
+      "location": "title; first paragraph",
+      "severity": "minor",
+      "source_quote": "“Home Histories”; “Dear faithful readers of Home Histories,”",
+      "suggested_fix": "Use a plural title, for example “घरों के इतिहास”, and render the salutation consistently: “घरों के इतिहास के मेरे प्रिय निष्ठावान पाठकों,”",
+      "translation_quote": "“घर का इतिहास”; “घर का इतिहास पढ़ने वाले मेरे प्रिय विश्वासयोग्य पाठकों,”"
+    }
+  ],
+  "outcome": "complete",
+  "reason": null,
+  "stage": "terminal"
+}

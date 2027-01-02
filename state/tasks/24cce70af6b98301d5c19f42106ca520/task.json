@@ -5,7 +5,6 @@
   "autonomous_recovery": false,
   "base_html_sha256": null,
   "base_metadata_sha256": null,
-  "batch": "f4f4a9466bf246138d6ab4390da872a5",
   "campaign": "auto-7f0add8bfa4ecf4ec6308491de7831ded60fcebf1cb236c30e037d82d1553f61",
   "created_at": "2026-12-04T12:38:24+00:00",
   "events": [
@@ -68,25 +67,39 @@
         },
         "total_tokens": 7032
       }
+    },
+    {
+      "model": "gpt-6-luna",
+      "stage": "review2",
+      "usage": {
+        "completion_tokens": 710,
+        "completion_tokens_details": {
+          "accepted_prediction_tokens": 0,
+          "audio_tokens": 0,
+          "reasoning_tokens": 594,
+          "rejected_prediction_tokens": 0
+        },
+        "prompt_tokens": 5006,
+        "prompt_tokens_details": {
+          "audio_tokens": 0,
+          "cache_write_tokens": 3903,
+          "cached_tokens": 1100
+        },
+        "total_tokens": 5716
+      }
     }
   ],
   "failure_kind": "structured_response",
   "findings": [
     {
-      "location": "Paragraph under “Make me an edifying Sister…”",
-      "severity": "major",
-      "source_quote": "“any widows or fatherless children in our church family”",
-      "suggested_fix": "Replace “anak-anak yatim” with “anak-anak yang tidak memiliki ayah” to preserve the source’s reference to fatherless children, not necessarily children orphaned of both parents.",
-      "translation_quote": "“para janda atau anak-anak yatim di keluarga jemaat kami”"
-    },
-    {
-      "location": "Psalm 61:1–2 quotation",
+      "location": "Paragraf tentang istri",
       "severity": "minor",
-      "source_quote": "“when my heart is overwhelmed”",
-      "suggested_fix": "Consider “ketika hatiku diliputi kesesakan” to convey being overwhelmed more directly.",
-      "translation_quote": "“ketika hatiku lemah lesu”"
+      "source_quote": "“that he might safely trust in me”",
+      "suggested_fix": "Ganti “sehingga ia dapat mempercayai aku dengan aman” menjadi “sehingga ia dapat sepenuhnya mengandalkanku.”",
+      "translation_quote": "“sehingga ia dapat mempercayai aku dengan aman”"
     }
   ],
+  "finished_at": "2027-01-02T10:58:01+00:00",
   "id": "24cce70af6b98301d5c19f42106ca520",
   "issue_id": "3fba45ba-eb36-49bf-9272-4767bc5087d3",
   "language": "ind",
@@ -175,7 +188,7 @@
     }
   },
   "protected": false,
-  "quality_score": 94,
+  "quality_score": 99,
   "rejection_reason": "Audit the full candidate against the authoritative English and substantiate each finding",
   "review_attempts": 2,
   "review_model": "gpt-6-luna",
@@ -195,7 +208,7 @@
     "total_reserved_usd": 0.087799,
     "version": 1
   },
-  "status": "in_batch",
+  "status": "complete",
   "translation_attempts": 2,
   "translation_key": "650b89b53c80d3abfeaca25830a5a1c2595c5345889aaf56e3f5539436e48949",
   "translation_model_actual": "gpt-6-luna"

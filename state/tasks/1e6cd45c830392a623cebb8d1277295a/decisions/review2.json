@@ -1,0 +1,21 @@
+{
+  "findings": [
+    {
+      "location": "마지막 문단",
+      "severity": "minor",
+      "source_quote": "If you start with the Master first, you will find that Peter, John, Paul, James, and Jude all preached and walked the same “road” that Jesus did.",
+      "suggested_fix": "먼저 스승이신 예수님부터 시작하면 베드로, 요한, 바울, 야고보, 유다가 모두 예수님과 같은 ‘길’을 전하고 걸었다는 것을 알게 될 것입니다.",
+      "translation_quote": "먼저 주님을 읽기 시작하면 베드로, 요한, 바울, 야고보, 유다가 모두 예수님과 같은 ‘길’을 전하고 걸었다는 것을 알게 될 것입니다."
+    },
+    {
+      "location": "첫 번째 로마서 구절 목록, 로마서 6:23 인용",
+      "severity": "minor",
+      "source_quote": "the gift of God is eternal life through Jesus Christ our Lord",
+      "suggested_fix": "하나님의 은사는 우리 주 예수 그리스도로 말미암는 영생이니라.",
+      "translation_quote": "하나님의 은사는 우리 주 그리스도 예수 안에 있는 영생이니라."
+    }
+  ],
+  "outcome": "quality_pass",
+  "reason": null,
+  "stage": "review2"
+}

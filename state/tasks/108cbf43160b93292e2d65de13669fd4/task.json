@@ -5,7 +5,6 @@
   "autonomous_recovery": false,
   "base_html_sha256": null,
   "base_metadata_sha256": null,
-  "batch": "f4f4a9466bf246138d6ab4390da872a5",
   "campaign": "auto-7f0add8bfa4ecf4ec6308491de7831ded60fcebf1cb236c30e037d82d1553f61",
   "created_at": "2026-12-04T12:38:25+00:00",
   "events": [
@@ -68,18 +67,31 @@
         },
         "total_tokens": 3334
       }
+    },
+    {
+      "model": "gpt-6-luna",
+      "stage": "review2",
+      "usage": {
+        "completion_tokens": 465,
+        "completion_tokens_details": {
+          "accepted_prediction_tokens": 0,
+          "audio_tokens": 0,
+          "reasoning_tokens": 433,
+          "rejected_prediction_tokens": 0
+        },
+        "prompt_tokens": 2506,
+        "prompt_tokens_details": {
+          "audio_tokens": 0,
+          "cache_write_tokens": 1403,
+          "cached_tokens": 1100
+        },
+        "total_tokens": 2971
+      }
     }
   ],
   "failure_kind": "structured_response",
-  "findings": [
-    {
-      "location": "Ordered list item 1; second blockquote",
-      "severity": "major",
-      "source_quote": "“Death to self.” / “that among these are Death to self”",
-      "suggested_fix": "Replace the phrase in both locations with “اپنی خودی کو موت دینا” (for example, “اپنی خودی کو موت دیں” in the list and “اپنی خودی کو موت دینا” in the quotation), preserving the existing HTML structure.",
-      "translation_quote": "“اپنی ذات کے لیے مر جائیں” / “اپنی ذات کے لیے مر جانا”"
-    }
-  ],
+  "findings": [],
+  "finished_at": "2027-01-02T10:57:58+00:00",
   "id": "108cbf43160b93292e2d65de13669fd4",
   "issue_id": "445343a4-be17-4610-a1af-e3e197cb048d",
   "language": "urd",
@@ -168,7 +180,7 @@
     }
   },
   "protected": false,
-  "quality_score": 92,
+  "quality_score": 98,
   "rejection_reason": "Audit the full candidate against the authoritative English and substantiate each finding",
   "review_attempts": 2,
   "review_model": "gpt-6-luna",
@@ -188,7 +200,7 @@
     "total_reserved_usd": 0.086265,
     "version": 1
   },
-  "status": "in_batch",
+  "status": "complete",
   "translation_attempts": 2,
   "translation_key": "1fb5ec0ba1d68fe2faeb907f4835161721f2ae42735529db7514d749fd137690",
   "translation_model_actual": "gpt-6-luna"

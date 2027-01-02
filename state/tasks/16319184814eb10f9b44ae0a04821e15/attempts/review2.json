@@ -1,0 +1,32 @@
+{
+  "received_at": "2027-01-02T10:57:59+00:00",
+  "response": {
+    "content": "{\"findings\":[{\"location\":\"Абзац 2\",\"severity\":\"minor\",\"source_quote\":\"there was a chance for this nation to turn before God poured His judgment upon it\",\"suggested_fix\":\"«что у этой страны есть шанс обратиться к Богу, прежде чем Бог изольёт на неё Свой суд»\",\"translation_quote\":\"что у этой страны есть шанс измениться прежде, чем Бог изольёт на неё Свой суд\"}],\"findings_complete\":true,\"passed\":true,\"score\":98}",
+    "content_bytes": 550,
+    "content_evidence_truncated": false,
+    "content_sha256": "ae3566cf242e1a29be72b6c0031647746dd8d07ec6254b1b21864f70f30a76b9",
+    "finish_reason": "stop",
+    "model": "gpt-6-luna",
+    "outcome": "structured_response",
+    "provider_failure": null,
+    "usage": {
+      "completion_tokens": 630,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 512,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 3368,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 2265,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 3998
+    }
+  },
+  "review_attempts": 2,
+  "stage": "review2",
+  "translation_attempts": 2
+}

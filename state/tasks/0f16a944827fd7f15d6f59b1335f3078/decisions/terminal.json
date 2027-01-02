@@ -1,0 +1,28 @@
+{
+  "findings": [
+    {
+      "location": "Lead paragraph, drop-cap span",
+      "severity": "minor",
+      "source_quote": "<span class=\"drop-cap\">A</span> few years ago",
+      "suggested_fix": "<span class=\"drop-cap\">M</span> Miaka michache iliyopita",
+      "translation_quote": "<span class=\"drop-cap\">A</span> Miaka michache iliyopita"
+    },
+    {
+      "location": "Fourth paragraph, Daniel’s reflection",
+      "severity": "minor",
+      "source_quote": "the Lord smote his heart",
+      "suggested_fix": "Bwana alimsadikisha moyoni",
+      "translation_quote": "Bwana aliugusa moyo wake"
+    },
+    {
+      "location": "Fourth paragraph, quoted reflection",
+      "severity": "minor",
+      "source_quote": "Coca-Cola got to this remote, unreached African tribe before the gospel did.",
+      "suggested_fix": "“Ni jambo la kutisha kwamba Coca-Cola ilifika kwa kabila hili la Kiafrika lililo mbali na ambalo halikuwa limefikiwa na Injili kabla Injili haijafika huko.”",
+      "translation_quote": "“Ni jambo la kutisha kwamba Coca-Cola ilifika kwa kabila hili la Kiafrika lililo mbali na ambalo halikuwa limefikiwa na Injili kabla ya Injili yenyewe.”"
+    }
+  ],
+  "outcome": "complete",
+  "reason": null,
+  "stage": "terminal"
+}

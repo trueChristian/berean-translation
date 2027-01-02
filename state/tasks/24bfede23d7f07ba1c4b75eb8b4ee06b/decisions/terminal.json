@@ -1,0 +1,14 @@
+{
+  "findings": [
+    {
+      "location": "Armes de notre combat, paragraphe d’introduction",
+      "severity": "major",
+      "source_quote": "“through God we shall tread down our enemies.”",
+      "suggested_fix": "Remplacer la citation par « Par Dieu, nous piétinerons nos ennemis. »",
+      "translation_quote": "« Avec Dieu, nous ferons des exploits contre nos ennemis. »"
+    }
+  ],
+  "outcome": "not_ready",
+  "reason": "Final review failed; a recovery continuation must pass admission",
+  "stage": "terminal"
+}

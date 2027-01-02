@@ -1,0 +1,38 @@
+{
+  "provenance": {
+    "model": "gpt-6-luna",
+    "request_id": "ebc03759-e7f9-40e3-875c-3afb6e061d37",
+    "response_id": "chatcmpl-F1qs43QRHu36I83jEQNyE0UFLOgHX",
+    "usage": {
+      "completion_tokens": 901,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 722,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 13826,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 12723,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 14727
+    }
+  },
+  "received_at": "2027-01-02T10:57:58+00:00",
+  "result": {
+    "findings": [
+      {
+        "location": "HTML, paragraph beginning “Moet ons maar probeer om hierdie monster te tem?”",
+        "severity": "major",
+        "source_quote": "“make not provision for the flesh, to fulfil the lusts thereof.” (Ro 13:14)",
+        "suggested_fix": "Vervang die aangehaalde gedeelte met: <em>“maak geen voorsorg vir die vlees om sy begeerlikhede te bevredig nie.”</em> (Rom. 13:14)",
+        "translation_quote": "“beklee julle met die Here Jesus Christus, en maak geen voorsorg vir die vlees om sy begeerlikhede te bevredig nie.” (Rom. 13:14)"
+      }
+    ],
+    "findings_complete": true,
+    "passed": false,
+    "score": 96
+  }
+}

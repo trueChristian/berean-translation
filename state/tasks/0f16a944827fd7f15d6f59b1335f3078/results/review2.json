@@ -1,0 +1,52 @@
+{
+  "provenance": {
+    "model": "gpt-6-luna",
+    "request_id": "5a378d9a-3c10-4fdd-95a2-9f3122a7be4e",
+    "response_id": "chatcmpl-F1qrl9T21Ed4zsu9HXWEg56tcsFpt",
+    "usage": {
+      "completion_tokens": 762,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 487,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 2444,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 1341,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 3206
+    }
+  },
+  "received_at": "2027-01-02T10:57:58+00:00",
+  "result": {
+    "findings": [
+      {
+        "location": "Lead paragraph, drop-cap span",
+        "severity": "minor",
+        "source_quote": "<span class=\"drop-cap\">A</span> few years ago",
+        "suggested_fix": "<span class=\"drop-cap\">M</span> Miaka michache iliyopita",
+        "translation_quote": "<span class=\"drop-cap\">A</span> Miaka michache iliyopita"
+      },
+      {
+        "location": "Fourth paragraph, Daniel’s reflection",
+        "severity": "minor",
+        "source_quote": "the Lord smote his heart",
+        "suggested_fix": "Bwana alimsadikisha moyoni",
+        "translation_quote": "Bwana aliugusa moyo wake"
+      },
+      {
+        "location": "Fourth paragraph, quoted reflection",
+        "severity": "minor",
+        "source_quote": "Coca-Cola got to this remote, unreached African tribe before the gospel did.",
+        "suggested_fix": "“Ni jambo la kutisha kwamba Coca-Cola ilifika kwa kabila hili la Kiafrika lililo mbali na ambalo halikuwa limefikiwa na Injili kabla Injili haijafika huko.”",
+        "translation_quote": "“Ni jambo la kutisha kwamba Coca-Cola ilifika kwa kabila hili la Kiafrika lililo mbali na ambalo halikuwa limefikiwa na Injili kabla ya Injili yenyewe.”"
+      }
+    ],
+    "findings_complete": true,
+    "passed": true,
+    "score": 96
+  }
+}

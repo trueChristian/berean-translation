@@ -1,0 +1,14 @@
+{
+  "findings": [
+    {
+      "location": "HTML：温尼伯市中心事工段落",
+      "severity": "major",
+      "source_quote": "Living by faith for their support",
+      "suggested_fix": "将“这些年轻人凭信心生活，并仰赖信徒的支持”改为“这些年轻人凭信心生活，并凭信心仰赖供养”或“这些年轻人凭信心仰赖生活所需的供养”，避免将供养来源具体说成信徒。",
+      "translation_quote": "这些年轻人凭信心生活，并仰赖信徒的支持"
+    }
+  ],
+  "outcome": "quality_rejection",
+  "reason": null,
+  "stage": "review2"
+}

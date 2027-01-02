@@ -5,7 +5,6 @@
   "autonomous_recovery": false,
   "base_html_sha256": null,
   "base_metadata_sha256": null,
-  "batch": "f4f4a9466bf246138d6ab4390da872a5",
   "campaign": "auto-7f0add8bfa4ecf4ec6308491de7831ded60fcebf1cb236c30e037d82d1553f61",
   "created_at": "2026-12-04T12:38:26+00:00",
   "events": [
@@ -68,18 +67,39 @@
         },
         "total_tokens": 5487
       }
+    },
+    {
+      "model": "gpt-6-luna",
+      "stage": "review2",
+      "usage": {
+        "completion_tokens": 534,
+        "completion_tokens_details": {
+          "accepted_prediction_tokens": 0,
+          "audio_tokens": 0,
+          "reasoning_tokens": 406,
+          "rejected_prediction_tokens": 0
+        },
+        "prompt_tokens": 4057,
+        "prompt_tokens_details": {
+          "audio_tokens": 0,
+          "cache_write_tokens": 2954,
+          "cached_tokens": 1100
+        },
+        "total_tokens": 4591
+      }
     }
   ],
   "failure_kind": "structured_response",
   "findings": [
     {
-      "location": "HTML, first blockquote, manager’s response",
-      "severity": "major",
-      "source_quote": "“I was told firmly by the manager ... ‘We are a conservative Christian store and we don’t take sides; having American flags does that.’ He echoed what the female cashier said”",
-      "suggested_fix": "Change “A gerente me disse com firmeza” to “O gerente me disse com firmeza” and “Ela repetiu” to “Ele repetiu” to preserve the manager’s male pronouns in the source.",
-      "translation_quote": "“A gerente me disse com firmeza ... ‘Somos uma loja cristã conservadora e não tomamos partido; ter bandeiras americanas seria tomar partido.’” / “Ela repetiu o que a caixa havia dito”"
+      "location": "Title and quoted statement in the first blockquote",
+      "severity": "minor",
+      "source_quote": "“You won’t find THOSE here ...”",
+      "suggested_fix": "Use a plural demonstrative, for example: title “Você não vai encontrar essas aqui ...” and in the quotation “Você não vai encontrar ESSAS aqui ...”.",
+      "translation_quote": "Title: “Você não vai encontrar isso aqui ...”; quotation: “Você não vai encontrar ISSO aqui ...”"
     }
   ],
+  "finished_at": "2027-01-02T10:58:02+00:00",
   "id": "27efa3740527d99d60e077eedcda7bb2",
   "issue_id": "445343a4-be17-4610-a1af-e3e197cb048d",
   "language": "por",
@@ -168,7 +188,7 @@
     }
   },
   "protected": false,
-  "quality_score": 93,
+  "quality_score": 98,
   "rejection_reason": "Audit the full candidate against the authoritative English and substantiate each finding",
   "review_attempts": 2,
   "review_model": "gpt-6-luna",
@@ -188,7 +208,7 @@
     "total_reserved_usd": 0.087395,
     "version": 1
   },
-  "status": "in_batch",
+  "status": "complete",
   "translation_attempts": 2,
   "translation_key": "a50d6d95b80b3f07b76b340f27a3f0b93bbbc00294fbb5674a8d51095f75640d",
   "translation_model_actual": "gpt-6-luna"

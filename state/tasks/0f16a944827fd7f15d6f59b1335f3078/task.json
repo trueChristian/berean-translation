@@ -5,7 +5,6 @@
   "autonomous_recovery": false,
   "base_html_sha256": null,
   "base_metadata_sha256": null,
-  "batch": "f4f4a9466bf246138d6ab4390da872a5",
   "campaign": "auto-7f0add8bfa4ecf4ec6308491de7831ded60fcebf1cb236c30e037d82d1553f61",
   "created_at": "2026-12-04T12:38:25+00:00",
   "events": [
@@ -68,25 +67,53 @@
         },
         "total_tokens": 3099
       }
+    },
+    {
+      "model": "gpt-6-luna",
+      "stage": "review2",
+      "usage": {
+        "completion_tokens": 762,
+        "completion_tokens_details": {
+          "accepted_prediction_tokens": 0,
+          "audio_tokens": 0,
+          "reasoning_tokens": 487,
+          "rejected_prediction_tokens": 0
+        },
+        "prompt_tokens": 2444,
+        "prompt_tokens_details": {
+          "audio_tokens": 0,
+          "cache_write_tokens": 1341,
+          "cached_tokens": 1100
+        },
+        "total_tokens": 3206
+      }
     }
   ],
   "failure_kind": "structured_response",
   "findings": [
     {
-      "location": "Aya ya mwisho",
-      "severity": "major",
-      "source_quote": "If only the church would have the dedication and persistence that commercial America has, we could circle the globe with the Gospel many times over.",
-      "suggested_fix": "Laiti kanisa lingekuwa na bidii na ustahimilivu kama ule wa Marekani ya kibiashara, tungeweza kuizunguka dunia na Injili mara nyingi sana.",
-      "translation_quote": "Laiti kanisa lingekuwa na bidii na ustahimilivu kama ule wa biashara ya kibiashara ya Marekani, tungeweza kuizunguka dunia na Injili mara nyingi sana."
+      "location": "Lead paragraph, drop-cap span",
+      "severity": "minor",
+      "source_quote": "<span class=\"drop-cap\">A</span> few years ago",
+      "suggested_fix": "<span class=\"drop-cap\">M</span> Miaka michache iliyopita",
+      "translation_quote": "<span class=\"drop-cap\">A</span> Miaka michache iliyopita"
     },
     {
-      "location": "Aya ya mwisho",
-      "severity": "major",
-      "source_quote": "God give us a burden for the lost that surpasses that of American consumerism!",
-      "suggested_fix": "Mungu atupe mzigo kwa ajili ya waliopotea unaozidi ule wa utamaduni wa Marekani wa kutumia bidhaa!",
-      "translation_quote": "Mungu atupe mzigo kwa ajili ya waliopotea unaozidi ule wa ubinafsi wa matumizi ya bidhaa wa Marekani!"
+      "location": "Fourth paragraph, Daniel’s reflection",
+      "severity": "minor",
+      "source_quote": "the Lord smote his heart",
+      "suggested_fix": "Bwana alimsadikisha moyoni",
+      "translation_quote": "Bwana aliugusa moyo wake"
+    },
+    {
+      "location": "Fourth paragraph, quoted reflection",
+      "severity": "minor",
+      "source_quote": "Coca-Cola got to this remote, unreached African tribe before the gospel did.",
+      "suggested_fix": "“Ni jambo la kutisha kwamba Coca-Cola ilifika kwa kabila hili la Kiafrika lililo mbali na ambalo halikuwa limefikiwa na Injili kabla Injili haijafika huko.”",
+      "translation_quote": "“Ni jambo la kutisha kwamba Coca-Cola ilifika kwa kabila hili la Kiafrika lililo mbali na ambalo halikuwa limefikiwa na Injili kabla ya Injili yenyewe.”"
     }
   ],
+  "finished_at": "2027-01-02T10:57:58+00:00",
   "id": "0f16a944827fd7f15d6f59b1335f3078",
   "issue_id": "41c5b6cc-f63c-5044-a15f-dd5847aa3f25",
   "language": "swa",
@@ -175,7 +202,7 @@
     }
   },
   "protected": false,
-  "quality_score": 91,
+  "quality_score": 96,
   "rejection_reason": "Audit the full candidate against the authoritative English and substantiate each finding",
   "review_attempts": 2,
   "review_model": "gpt-6-luna",
@@ -195,7 +222,7 @@
     "total_reserved_usd": 0.08626,
     "version": 1
   },
-  "status": "in_batch",
+  "status": "complete",
   "translation_attempts": 2,
   "translation_key": "eedda1627ea950312823c459c37ed1ff5b4c0769528ae29ff0495450db6aba2f",
   "translation_model_actual": "gpt-6-luna"

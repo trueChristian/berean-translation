@@ -1,0 +1,32 @@
+{
+  "received_at": "2027-01-02T10:58:01+00:00",
+  "response": {
+    "content": "{\"findings\":[{\"location\":\"الفقرة 3\",\"severity\":\"minor\",\"source_quote\":\"the mortar called “the cross.”\",\"suggested_fix\":\"Replace «الهاون المسماة» with «الهاون المسمى» to match the masculine noun «الهاون».\",\"translation_quote\":\"سحقته الهاون المسماة «الصليب»\"}],\"findings_complete\":true,\"passed\":true,\"score\":99}",
+    "content_bytes": 382,
+    "content_evidence_truncated": false,
+    "content_sha256": "48b326985e909cfd3b6ee75118a541a9d3a4f6962fd7093186127c4a5625e042",
+    "finish_reason": "stop",
+    "model": "gpt-6-luna",
+    "outcome": "structured_response",
+    "provider_failure": null,
+    "usage": {
+      "completion_tokens": 725,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 613,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 2852,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 1749,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 3577
+    }
+  },
+  "review_attempts": 2,
+  "stage": "review2",
+  "translation_attempts": 2
+}

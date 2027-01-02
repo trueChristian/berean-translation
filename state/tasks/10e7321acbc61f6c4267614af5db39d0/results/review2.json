@@ -1,0 +1,38 @@
+{
+  "provenance": {
+    "model": "gpt-6-luna",
+    "request_id": "980056e3-188a-405b-8b01-9024fe806acc",
+    "response_id": "chatcmpl-F1qrikBjraYLD9G0Ho86dNlOR9W9T",
+    "usage": {
+      "completion_tokens": 1134,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 1001,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 7111,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 6008,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 8245
+    }
+  },
+  "received_at": "2027-01-02T10:57:58+00:00",
+  "result": {
+    "findings": [
+      {
+        "location": "Paragraph beginning “מה מצבנו בעניין הזה?”",
+        "severity": "minor",
+        "source_quote": "Are we merely professing Christ, yet continuing to live in our lusts",
+        "suggested_fix": "האם אנחנו רק מצהירים על אמונתנו במשיח, ובכל זאת ממשיכים לחיות בתאוותינו",
+        "translation_quote": "האם אנחנו רק מתיימרים להאמין במשיח, ובכל זאת ממשיכים לחיות בתאוותינו"
+      }
+    ],
+    "findings_complete": true,
+    "passed": true,
+    "score": 98
+  }
+}

@@ -1,0 +1,32 @@
+{
+  "received_at": "2027-01-02T10:58:00+00:00",
+  "response": {
+    "content": "{\"findings\":[{\"location\":\"HTML paragraph beginning “In a few months I will be going on a mini mission trip…”\",\"severity\":\"major\",\"source_quote\":\"“As I prepare to go, I have been reading their stories and testimonies … and again I am blessed.”\",\"suggested_fix\":\"Replace «اور ایک بار پھر میرے لیے باعثِ برکت بنا ہوں» with «اور ایک بار پھر برکت پائی ہے» so the narrator is the recipient of the blessing.\",\"translation_quote\":\"«جانے کی تیاری کرتے ہوئے میں ان کی کہانیاں اور گواہیاں پڑھتا رہا ہوں… اور ایک بار پھر میرے لیے باعثِ برکت بنا ہوں۔»\"},{\"location\":\"HTML paragraph beginning “Many of us have been through tough times lately.”\",\"severity\":\"major\",\"source_quote\":\"“I have caught a lot of tears the last few years”\",\"suggested_fix\":\"Use wording that conveys witnessing or experiencing many tears, rather than actively wiping them; for example, «پچھلے چند برسوں میں میں نے بہت سے آنسو دیکھے ہیں»\",\"translation_quote\":\"«پچھلے چند برسوں میں میں نے بہت سے لوگوں کے آنسو پونچھے ہیں»\"},{\"location\":\"HTML paragraph beginning “While I was actually working on this article…”\",\"severity\":\"minor\",\"source_quote\":\"“without the Evangelical baggage that often comes along with some groups”\",\"suggested_fix\":\"Replace «ایونجیلیکل نظریاتی بوجھ» with a more neutral rendering such as «ایونجیلیکل حلقوں سے وابستہ اضافی بوجھ» to avoid specifying that the baggage is doctrinal.\",\"translation_quote\":\"«ایسے ایونجیلیکل نظریاتی بوجھ کے بغیر بنیاد پرست شاگردی»\"}],\"findings_complete\":true,\"passed\":false,\"score\":91}",
+    "content_bytes": 1867,
+    "content_evidence_truncated": false,
+    "content_sha256": "98bca20c075818fcaac6b785039094899b5e49e5568bbdf59770ddeb3ed7fcc8",
+    "finish_reason": "stop",
+    "model": "gpt-6-luna",
+    "outcome": "structured_response",
+    "provider_failure": null,
+    "usage": {
+      "completion_tokens": 1053,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 657,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 6594,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 5491,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 7647
+    }
+  },
+  "review_attempts": 2,
+  "stage": "review2",
+  "translation_attempts": 2
+}

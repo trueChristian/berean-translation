@@ -1,0 +1,14 @@
+{
+  "findings": [
+    {
+      "location": "Första stycket; styckena 2–4; stycket som börjar ”Vid första anblicken”; stycket som börjar ”Låt mig fråga er”; samt fotnot 2",
+      "severity": "major",
+      "source_quote": "“ordaining women to leadership roles”; “ordained ministers”; “no recorded case has been found of an early Anabaptist woman being ordained to the ministry in the official sense of the word. The word ‘minister’ means serve (verb), or servant (noun).”",
+      "suggested_fix": "Skilj genomgående mellan *minister/ministry* och *preacher/preaching*: använd exempelvis ”tjänare/tjänst” för *minister/ministry* och reservera ”predikant/predikotjänst” för *preacher/preaching*. Skriv i stycke 4: ”Det engelska ordet ’minister’ betyder tjäna (verb) eller tjänare (substantiv).” Ändra också fotnot 2:s ”det tyska ordet för predikant” till ”det tyska ordet för tjänare/minister” så att den följer källans term.",
+      "translation_quote": "”ordineras till ledarroller”; ”ordinerade predikanter”; ”ordinerats till predikotjänst i ordets officiella bemärkelse. Ordet ’predikant’ betyder tjäna (verb) eller tjänare (substantiv)”; fotnot 2: ”det tyska ordet för predikant”"
+    }
+  ],
+  "outcome": "quality_rejection",
+  "reason": null,
+  "stage": "review2"
+}

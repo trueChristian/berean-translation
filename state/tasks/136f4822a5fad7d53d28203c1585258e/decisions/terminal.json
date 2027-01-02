@@ -1,0 +1,14 @@
+{
+  "findings": [
+    {
+      "location": "Matthew 10:38 quotation",
+      "severity": "major",
+      "source_quote": "“And he that taketh not his cross, and followeth after me, is not worthy of me.”",
+      "suggested_fix": "Change to «Κι όποιος δεν παίρνει τον σταυρό του και με ακολουθεί, δεν είναι άξιος για μένα.»",
+      "translation_quote": "«Κι όποιος δεν παίρνει τον σταυρό του και δεν με ακολουθεί, δεν είναι άξιος για μένα.»"
+    }
+  ],
+  "outcome": "not_ready",
+  "reason": "Final review failed; a recovery continuation must pass admission",
+  "stage": "terminal"
+}

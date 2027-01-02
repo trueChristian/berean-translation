@@ -5,7 +5,6 @@
   "autonomous_recovery": false,
   "base_html_sha256": null,
   "base_metadata_sha256": null,
-  "batch": "f4f4a9466bf246138d6ab4390da872a5",
   "campaign": "auto-7f0add8bfa4ecf4ec6308491de7831ded60fcebf1cb236c30e037d82d1553f61",
   "created_at": "2026-12-04T12:38:24+00:00",
   "events": [
@@ -68,18 +67,31 @@
         },
         "total_tokens": 14726
       }
+    },
+    {
+      "model": "gpt-6-luna",
+      "stage": "review2",
+      "usage": {
+        "completion_tokens": 544,
+        "completion_tokens_details": {
+          "accepted_prediction_tokens": 0,
+          "audio_tokens": 0,
+          "reasoning_tokens": 512,
+          "rejected_prediction_tokens": 0
+        },
+        "prompt_tokens": 9725,
+        "prompt_tokens_details": {
+          "audio_tokens": 0,
+          "cache_write_tokens": 8622,
+          "cached_tokens": 1100
+        },
+        "total_tokens": 10269
+      }
     }
   ],
   "failure_kind": "structured_response",
-  "findings": [
-    {
-      "location": "Jeremia 2:13-aanhaling",
-      "severity": "major",
-      "source_quote": "“they have forsaken me the fountain of living waters, and hewed them out cisterns, broken cisterns, that can hold no water.”",
-      "suggested_fix": "Vervang albei voorkomste van “opgaarputte” met “waterbakke” om die beeld van waterhouende reservoirs te behou: “hulle het My, die fontein van lewende water, verlaat en vir hulle waterbakke uitgekap, gebarste waterbakke wat nie water kan hou nie.”",
-      "translation_quote": "“hulle het My, die fontein van lewende water, verlaat en vir hulle opgaarputte uitgekap, gebarste opgaarputte wat nie water kan hou nie.”"
-    }
-  ],
+  "findings": [],
+  "finished_at": "2027-01-02T10:57:59+00:00",
   "id": "1256cf8bb93763bbbc83ccc5a1df7be0",
   "issue_id": "3fba45ba-eb36-49bf-9272-4767bc5087d3",
   "language": "afr",
@@ -168,7 +180,7 @@
     }
   },
   "protected": false,
-  "quality_score": 94,
+  "quality_score": 99,
   "rejection_reason": "Audit the full candidate against the authoritative English and substantiate each finding",
   "review_attempts": 2,
   "review_model": "gpt-6-luna",
@@ -188,7 +200,7 @@
     "total_reserved_usd": 0.090625,
     "version": 1
   },
-  "status": "in_batch",
+  "status": "complete",
   "translation_attempts": 2,
   "translation_key": "1d314548d00d8db05349b8e9f8d2e2c38838f103ffde5f602ba5be829de952bf",
   "translation_model_actual": "gpt-6-luna"

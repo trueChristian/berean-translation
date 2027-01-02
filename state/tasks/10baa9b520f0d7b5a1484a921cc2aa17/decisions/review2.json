@@ -1,0 +1,14 @@
+{
+  "findings": [
+    {
+      "location": "HTML, paragraph beginning “Moet ons maar probeer om hierdie monster te tem?”",
+      "severity": "major",
+      "source_quote": "“make not provision for the flesh, to fulfil the lusts thereof.” (Ro 13:14)",
+      "suggested_fix": "Vervang die aangehaalde gedeelte met: <em>“maak geen voorsorg vir die vlees om sy begeerlikhede te bevredig nie.”</em> (Rom. 13:14)",
+      "translation_quote": "“beklee julle met die Here Jesus Christus, en maak geen voorsorg vir die vlees om sy begeerlikhede te bevredig nie.” (Rom. 13:14)"
+    }
+  ],
+  "outcome": "quality_rejection",
+  "reason": null,
+  "stage": "review2"
+}

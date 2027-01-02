@@ -5,7 +5,6 @@
   "autonomous_recovery": false,
   "base_html_sha256": null,
   "base_metadata_sha256": null,
-  "batch": "f4f4a9466bf246138d6ab4390da872a5",
   "campaign": "auto-7f0add8bfa4ecf4ec6308491de7831ded60fcebf1cb236c30e037d82d1553f61",
   "created_at": "2026-12-04T12:38:22+00:00",
   "events": [
@@ -68,18 +67,39 @@
         },
         "total_tokens": 3869
       }
+    },
+    {
+      "model": "gpt-6-luna",
+      "stage": "review2",
+      "usage": {
+        "completion_tokens": 725,
+        "completion_tokens_details": {
+          "accepted_prediction_tokens": 0,
+          "audio_tokens": 0,
+          "reasoning_tokens": 613,
+          "rejected_prediction_tokens": 0
+        },
+        "prompt_tokens": 2852,
+        "prompt_tokens_details": {
+          "audio_tokens": 0,
+          "cache_write_tokens": 1749,
+          "cached_tokens": 1100
+        },
+        "total_tokens": 3577
+      }
     }
   ],
   "failure_kind": "structured_response",
   "findings": [
     {
-      "location": "الفقرة السادسة",
-      "severity": "major",
-      "source_quote": "afterwards it brings peaceful fruit of righteousness to those who have waited patiently.",
-      "suggested_fix": "لكنه بعد ذلك يأتي بثمر البر الذي ينعم بالسلام للذين انتظروا بصبر.",
-      "translation_quote": "لكنه بعد ذلك يأتي بثمر البر والسلام للذين انتظروا بصبر."
+      "location": "الفقرة 3",
+      "severity": "minor",
+      "source_quote": "the mortar called “the cross.”",
+      "suggested_fix": "Replace «الهاون المسماة» with «الهاون المسمى» to match the masculine noun «الهاون».",
+      "translation_quote": "سحقته الهاون المسماة «الصليب»"
     }
   ],
+  "finished_at": "2027-01-02T10:58:01+00:00",
   "id": "21d29e35ddf9c4c22d5b40f6223299f4",
   "issue_id": "366e9292-c1d1-4599-a047-8f440f0b65c0",
   "language": "ara",
@@ -168,7 +188,7 @@
     }
   },
   "protected": false,
-  "quality_score": 94,
+  "quality_score": 99,
   "rejection_reason": "Audit the full candidate against the authoritative English and substantiate each finding",
   "review_attempts": 2,
   "review_model": "gpt-6-luna",
@@ -188,7 +208,7 @@
     "total_reserved_usd": 0.08655,
     "version": 1
   },
-  "status": "in_batch",
+  "status": "complete",
   "translation_attempts": 2,
   "translation_key": "4d2a7bf97b6d9911eb5b2eb04b1551164053123478fe08a657a2133e4079f6e6",
   "translation_model_actual": "gpt-6-luna"

@@ -1,0 +1,32 @@
+{
+  "received_at": "2027-01-02T10:58:01+00:00",
+  "response": {
+    "content": "{\"findings\":[{\"location\":\"title; first paragraph\",\"severity\":\"minor\",\"source_quote\":\"“Home Histories”; “Dear faithful readers of Home Histories,”\",\"suggested_fix\":\"Use a plural title, for example “घरों के इतिहास”, and render the salutation consistently: “घरों के इतिहास के मेरे प्रिय निष्ठावान पाठकों,”\",\"translation_quote\":\"“घर का इतिहास”; “घर का इतिहास पढ़ने वाले मेरे प्रिय विश्वासयोग्य पाठकों,”\"}],\"findings_complete\":true,\"passed\":true,\"score\":97}",
+    "content_bytes": 688,
+    "content_evidence_truncated": false,
+    "content_sha256": "e63157d25043ce356337c3e93c1172fa5ce68332248a1944d748553802ab3854",
+    "finish_reason": "stop",
+    "model": "gpt-6-luna",
+    "outcome": "structured_response",
+    "provider_failure": null,
+    "usage": {
+      "completion_tokens": 676,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 545,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 1722,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 619,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 2398
+    }
+  },
+  "review_attempts": 2,
+  "stage": "review2",
+  "translation_attempts": 2
+}

@@ -1,0 +1,52 @@
+{
+  "provenance": {
+    "model": "gpt-6-luna",
+    "request_id": "26f3f394-af4d-471a-b86e-1fd58bce5a30",
+    "response_id": "chatcmpl-F1qrwwS5yxUB5UwDb0nwHSUjC59Ho",
+    "usage": {
+      "completion_tokens": 761,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 512,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 10273,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 9170,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 11034
+    }
+  },
+  "received_at": "2027-01-02T10:57:58+00:00",
+  "result": {
+    "findings": [
+      {
+        "location": "HTML, paragraph 3",
+        "severity": "major",
+        "source_quote": "we were not plain people",
+        "suggested_fix": "Sustituir «no éramos gente sencilla» por «no pertenecíamos a los grupos de vestimenta sencilla» (o una formulación equivalente que refleje el sentido religioso-cultural de «plain people»).",
+        "translation_quote": "no éramos gente sencilla"
+      },
+      {
+        "location": "HTML, paragraph 5",
+        "severity": "major",
+        "source_quote": "who was from a plain background",
+        "suggested_fix": "Sustituir «provenía de un entorno sencillo» por «provenía de un entorno de grupos de vestimenta sencilla» (o una formulación equivalente que refleje el sentido religioso-cultural de «plain»).",
+        "translation_quote": "provenía de un entorno sencillo"
+      },
+      {
+        "location": "Metadata, section",
+        "severity": "minor",
+        "source_quote": "The Blessing Corner",
+        "suggested_fix": "Traducir el nombre completo de la sección, por ejemplo: «El rincón de las bendiciones».",
+        "translation_quote": "La sección de bendiciones"
+      }
+    ],
+    "findings_complete": true,
+    "passed": false,
+    "score": 92
+  }
+}

@@ -5,7 +5,6 @@
   "autonomous_recovery": false,
   "base_html_sha256": null,
   "base_metadata_sha256": null,
-  "batch": "f4f4a9466bf246138d6ab4390da872a5",
   "campaign": "auto-7f0add8bfa4ecf4ec6308491de7831ded60fcebf1cb236c30e037d82d1553f61",
   "created_at": "2026-12-04T12:38:24+00:00",
   "events": [
@@ -48,18 +47,40 @@
         },
         "total_tokens": 22582
       }
+    },
+    {
+      "model": "gpt-6-luna",
+      "stage": "review2",
+      "usage": {
+        "completion_tokens": 1544,
+        "completion_tokens_details": {
+          "accepted_prediction_tokens": 0,
+          "audio_tokens": 0,
+          "reasoning_tokens": 1178,
+          "rejected_prediction_tokens": 0
+        },
+        "prompt_tokens": 15045,
+        "prompt_tokens_details": {
+          "audio_tokens": 0,
+          "cache_write_tokens": 13942,
+          "cached_tokens": 1100
+        },
+        "total_tokens": 16589
+      }
     }
   ],
-  "failure_kind": "structured_response",
+  "failure": "Final review failed; a recovery continuation must pass admission",
+  "failure_kind": "quality_rejection",
   "findings": [
     {
-      "location": "HTML/metadata contract",
-      "severity": "critical",
-      "source_quote": "",
-      "suggested_fix": "HTML structure, IDs, links, or immutable attributes changed; first difference at signature[235]: source /article[1]/section[1] ('start', 'section', (('aria-label', 'Footnotes'), ('class', 'references'))); translation /article[1]/section[1] ('start', 'section', (('aria-label', 'Fotnoter'), ('class', 'references')))",
-      "translation_quote": ""
+      "location": "Första stycket; styckena 2–4; stycket som börjar ”Vid första anblicken”; stycket som börjar ”Låt mig fråga er”; samt fotnot 2",
+      "severity": "major",
+      "source_quote": "“ordaining women to leadership roles”; “ordained ministers”; “no recorded case has been found of an early Anabaptist woman being ordained to the ministry in the official sense of the word. The word ‘minister’ means serve (verb), or servant (noun).”",
+      "suggested_fix": "Skilj genomgående mellan *minister/ministry* och *preacher/preaching*: använd exempelvis ”tjänare/tjänst” för *minister/ministry* och reservera ”predikant/predikotjänst” för *preacher/preaching*. Skriv i stycke 4: ”Det engelska ordet ’minister’ betyder tjäna (verb) eller tjänare (substantiv).” Ändra också fotnot 2:s ”det tyska ordet för predikant” till ”det tyska ordet för tjänare/minister” så att den följer källans term.",
+      "translation_quote": "”ordineras till ledarroller”; ”ordinerade predikanter”; ”ordinerats till predikotjänst i ordets officiella bemärkelse. Ordet ’predikant’ betyder tjäna (verb) eller tjänare (substantiv)”; fotnot 2: ”det tyska ordet för predikant”"
     }
   ],
+  "finished_at": "2027-01-02T10:58:00+00:00",
   "id": "1fe9d3bf25490fa231a72de64fe86327",
   "issue_id": "41c5b6cc-f63c-5044-a15f-dd5847aa3f25",
   "language": "swe",
@@ -148,9 +169,11 @@
     }
   },
   "protected": false,
+  "quality_score": 91,
   "rejection_reason": "Audit the full candidate against the authoritative English and substantiate each finding",
   "review_attempts": 1,
   "review_model": "gpt-6-luna",
+  "review_model_actual": "gpt-6-luna",
   "source_snapshot": "state/sources/55d770a0522a6ea2cc9807080b3fc727e9a2c3d79696942b5c0a908347447799.json",
   "stage": "review2",
   "stage_budget": {
@@ -166,7 +189,7 @@
     "total_reserved_usd": 0.130109,
     "version": 1
   },
-  "status": "in_batch",
+  "status": "not_ready",
   "translation_attempts": 2,
   "translation_key": "a10ccc46fedb93d0795f9d9daa7b1f1d3d41177c3fbc6ef7b0af9a7a01215bb0",
   "translation_model_actual": "gpt-6-luna"

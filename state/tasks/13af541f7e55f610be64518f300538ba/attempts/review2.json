@@ -1,0 +1,32 @@
+{
+  "received_at": "2027-01-02T10:57:59+00:00",
+  "response": {
+    "content": "{\"findings\":[{\"location\":\"HTML：温尼伯市中心事工段落\",\"severity\":\"major\",\"source_quote\":\"Living by faith for their support\",\"suggested_fix\":\"将“这些年轻人凭信心生活，并仰赖信徒的支持”改为“这些年轻人凭信心生活，并凭信心仰赖供养”或“这些年轻人凭信心仰赖生活所需的供养”，避免将供养来源具体说成信徒。\",\"translation_quote\":\"这些年轻人凭信心生活，并仰赖信徒的支持\"}],\"findings_complete\":true,\"passed\":false,\"score\":94}",
+    "content_bytes": 527,
+    "content_evidence_truncated": false,
+    "content_sha256": "ade92d544cfe198d39817f058681c7a735275894304fc471b745bbc4b0055691",
+    "finish_reason": "stop",
+    "model": "gpt-6-luna",
+    "outcome": "structured_response",
+    "provider_failure": null,
+    "usage": {
+      "completion_tokens": 1002,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 844,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 5909,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 4806,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 6911
+    }
+  },
+  "review_attempts": 2,
+  "stage": "review2",
+  "translation_attempts": 2
+}

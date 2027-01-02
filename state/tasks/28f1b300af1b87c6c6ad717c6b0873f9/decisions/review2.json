@@ -1,0 +1,14 @@
+{
+  "findings": [
+    {
+      "location": "두 번째 문단, 성경 인용 뒤 참조",
+      "severity": "major",
+      "source_quote": "(2 Ti. 2:2)",
+      "suggested_fix": "(딤후 2:2)",
+      "translation_quote": "(딤전 2:2)"
+    }
+  ],
+  "outcome": "quality_rejection",
+  "reason": null,
+  "stage": "review2"
+}

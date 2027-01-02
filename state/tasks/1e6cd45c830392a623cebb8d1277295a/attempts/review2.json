@@ -1,0 +1,32 @@
+{
+  "received_at": "2027-01-02T10:58:00+00:00",
+  "response": {
+    "content": "{\"findings\":[{\"location\":\"마지막 문단\",\"severity\":\"minor\",\"source_quote\":\"If you start with the Master first, you will find that Peter, John, Paul, James, and Jude all preached and walked the same “road” that Jesus did.\",\"suggested_fix\":\"먼저 스승이신 예수님부터 시작하면 베드로, 요한, 바울, 야고보, 유다가 모두 예수님과 같은 ‘길’을 전하고 걸었다는 것을 알게 될 것입니다.\",\"translation_quote\":\"먼저 주님을 읽기 시작하면 베드로, 요한, 바울, 야고보, 유다가 모두 예수님과 같은 ‘길’을 전하고 걸었다는 것을 알게 될 것입니다.\"},{\"location\":\"첫 번째 로마서 구절 목록, 로마서 6:23 인용\",\"severity\":\"minor\",\"source_quote\":\"the gift of God is eternal life through Jesus Christ our Lord\",\"suggested_fix\":\"하나님의 은사는 우리 주 예수 그리스도로 말미암는 영생이니라.\",\"translation_quote\":\"하나님의 은사는 우리 주 그리스도 예수 안에 있는 영생이니라.\"}],\"findings_complete\":true,\"passed\":true,\"score\":98}",
+    "content_bytes": 1077,
+    "content_evidence_truncated": false,
+    "content_sha256": "11d941d523df1d42d0fe2783e098b46e78a64f78e9c9e78c8a6d593dbcdc90aa",
+    "finish_reason": "stop",
+    "model": "gpt-6-luna",
+    "outcome": "structured_response",
+    "provider_failure": null,
+    "usage": {
+      "completion_tokens": 1014,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 733,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 8627,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 7524,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 9641
+    }
+  },
+  "review_attempts": 2,
+  "stage": "review2",
+  "translation_attempts": 2
+}

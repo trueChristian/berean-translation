@@ -1,0 +1,32 @@
+{
+  "received_at": "2027-01-02T10:58:02+00:00",
+  "response": {
+    "content": "{\"findings\":[{\"location\":\"Title and quoted statement in the first blockquote\",\"severity\":\"minor\",\"source_quote\":\"“You won’t find THOSE here ...”\",\"suggested_fix\":\"Use a plural demonstrative, for example: title “Você não vai encontrar essas aqui ...” and in the quotation “Você não vai encontrar ESSAS aqui ...”.\",\"translation_quote\":\"Title: “Você não vai encontrar isso aqui ...”; quotation: “Você não vai encontrar ISSO aqui ...”\"}],\"findings_complete\":true,\"passed\":true,\"score\":98}",
+    "content_bytes": 514,
+    "content_evidence_truncated": false,
+    "content_sha256": "9c318985f4f319a6e2c6f9f9332a3463b2ec72a8636a65f7fd42cb57a1d77f51",
+    "finish_reason": "stop",
+    "model": "gpt-6-luna",
+    "outcome": "structured_response",
+    "provider_failure": null,
+    "usage": {
+      "completion_tokens": 534,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 406,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 4057,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 2954,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 4591
+    }
+  },
+  "review_attempts": 2,
+  "stage": "review2",
+  "translation_attempts": 2
+}

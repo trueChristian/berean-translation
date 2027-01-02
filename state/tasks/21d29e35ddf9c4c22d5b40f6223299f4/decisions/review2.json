@@ -1,0 +1,14 @@
+{
+  "findings": [
+    {
+      "location": "الفقرة 3",
+      "severity": "minor",
+      "source_quote": "the mortar called “the cross.”",
+      "suggested_fix": "Replace «الهاون المسماة» with «الهاون المسمى» to match the masculine noun «الهاون».",
+      "translation_quote": "سحقته الهاون المسماة «الصليب»"
+    }
+  ],
+  "outcome": "quality_pass",
+  "reason": null,
+  "stage": "review2"
+}

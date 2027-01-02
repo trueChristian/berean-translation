@@ -5,7 +5,6 @@
   "autonomous_recovery": false,
   "base_html_sha256": null,
   "base_metadata_sha256": null,
-  "batch": "f4f4a9466bf246138d6ab4390da872a5",
   "campaign": "auto-7f0add8bfa4ecf4ec6308491de7831ded60fcebf1cb236c30e037d82d1553f61",
   "created_at": "2026-12-04T12:38:22+00:00",
   "events": [
@@ -68,18 +67,31 @@
         },
         "total_tokens": 5329
       }
+    },
+    {
+      "model": "gpt-6-luna",
+      "stage": "review2",
+      "usage": {
+        "completion_tokens": 867,
+        "completion_tokens_details": {
+          "accepted_prediction_tokens": 0,
+          "audio_tokens": 0,
+          "reasoning_tokens": 830,
+          "rejected_prediction_tokens": 0
+        },
+        "prompt_tokens": 3748,
+        "prompt_tokens_details": {
+          "audio_tokens": 0,
+          "cache_write_tokens": 2645,
+          "cached_tokens": 1100
+        },
+        "total_tokens": 4615
+      }
     }
   ],
   "failure_kind": "structured_response",
-  "findings": [
-    {
-      "location": "HTML, paragraph beginning “Und was ist mit uns?”",
-      "severity": "major",
-      "source_quote": "“The first article by Pablo Yoder tells us the story of a man who has had to suffer much from the consequences of his decisions, but also demonstrates the redeeming power of how God can use someone like Pablo when they yield themselves to His Word.”",
-      "suggested_fix": "Change the clause so the article, rather than the man, is the subject of “zeigt”: “Der erste Artikel von Pablo Yoder erzählt uns die Geschichte eines Mannes, der wegen der Folgen seiner Entscheidungen viel leiden musste, und zeigt zugleich die erlösende Kraft darin, dass Gott jemanden wie Pablo gebrauchen kann, wenn dieser sich seinem Wort unterordnet.”",
-      "translation_quote": "“Der erste Artikel von Pablo Yoder erzählt uns die Geschichte eines Mannes, der wegen der Folgen seiner Entscheidungen viel leiden musste, aber auch zeigt, welche erlösende Kraft darin liegt, dass Gott jemanden wie Pablo gebrauchen kann, wenn dieser sich seinem Wort unterordnet.”"
-    }
-  ],
+  "findings": [],
+  "finished_at": "2027-01-02T10:58:00+00:00",
   "id": "1d2fcdf6ca9202109c47068736328f66",
   "issue_id": "366e9292-c1d1-4599-a047-8f440f0b65c0",
   "language": "deu",
@@ -168,7 +180,7 @@
     }
   },
   "protected": false,
-  "quality_score": 93,
+  "quality_score": 98,
   "rejection_reason": "Audit the full candidate against the authoritative English and substantiate each finding",
   "review_attempts": 2,
   "review_model": "gpt-6-luna",
@@ -188,7 +200,7 @@
     "total_reserved_usd": 0.087145,
     "version": 1
   },
-  "status": "in_batch",
+  "status": "complete",
   "translation_attempts": 2,
   "translation_key": "b18ab7ab8f014a5d3a7142a8c3160c8d6e114ef4fb4528087a914495b13bb827",
   "translation_model_actual": "gpt-6-luna"

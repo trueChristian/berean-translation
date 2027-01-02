@@ -1,0 +1,38 @@
+{
+  "provenance": {
+    "model": "gpt-6-luna",
+    "request_id": "ef462b6b-8a0a-47e5-8a1c-26aa4eae965a",
+    "response_id": "chatcmpl-F1qsW4TrtKjxxruL8k3Hxx9QKUHdb",
+    "usage": {
+      "completion_tokens": 725,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 613,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 2852,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 1749,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 3577
+    }
+  },
+  "received_at": "2027-01-02T10:58:01+00:00",
+  "result": {
+    "findings": [
+      {
+        "location": "الفقرة 3",
+        "severity": "minor",
+        "source_quote": "the mortar called “the cross.”",
+        "suggested_fix": "Replace «الهاون المسماة» with «الهاون المسمى» to match the masculine noun «الهاون».",
+        "translation_quote": "سحقته الهاون المسماة «الصليب»"
+      }
+    ],
+    "findings_complete": true,
+    "passed": true,
+    "score": 99
+  }
+}
