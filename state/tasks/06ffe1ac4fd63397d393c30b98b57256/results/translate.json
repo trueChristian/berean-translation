@@ -1,0 +1,30 @@
+{
+  "provenance": {
+    "model": "gpt-6-luna",
+    "request_id": "fa8c58b1-ea2f-4318-a8b4-e8b20121598f",
+    "response_id": "chatcmpl-F1kzphyzrdC6kjtvuDpWepi038XXk",
+    "usage": {
+      "completion_tokens": 257,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 71,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 980,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 0,
+        "cached_tokens": 0
+      },
+      "total_tokens": 1237
+    }
+  },
+  "received_at": "2027-01-02T04:37:00+00:00",
+  "result": {
+    "html": "<article data-article-id=\"894895bc-1b0b-4f33-a9b9-b7242c114387\">\n  <p class=\"poem\">Nie schnitt ich meinem Nachbarn die Kehle durch,<br>\n  Nie stahl ich ihm sein Gold;<br>\n  Nie verwüstete ich Haus und Land;<br>\n  Doch Gott erbarme sich meiner Seele!</p>\n\n  <p class=\"poem\">Denn Tag und Nacht verfolgt mich<br>\n  All das, was ich nicht getan;<br>\n  O Schönheit, nie erstrebt!<br>\n  O teurer Heldenmut, nie errungen!</p>\n</article>\n",
+    "section": null,
+    "subtitle": null,
+    "title": "SCHULDIG"
+  }
+}

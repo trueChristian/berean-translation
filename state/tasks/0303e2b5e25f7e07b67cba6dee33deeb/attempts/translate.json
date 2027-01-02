@@ -1,0 +1,32 @@
+{
+  "received_at": "2027-01-02T04:36:57+00:00",
+  "response": {
+    "content": "{\"html\":\"<article data-article-id=\\\"69583771-9cc5-4b3e-aff1-e6c5968f7f50\\\">\\n  <p class=\\\"poem\\\">جب تم ماضی میں جیتے ہو،<br>اس کی غلطیوں اور پچھتاووں کے ساتھ،<br>تو یہ مشکل ہوتا ہے۔ میں وہاں نہیں ہوں۔<br>میرا نام ’’میں تھا‘‘ نہیں ہے۔</p>\\n  <p class=\\\"poem\\\">جب تم مستقبل میں جیتے ہو،<br>اس کے مسائل اور خوف کے ساتھ،<br>تو یہ مشکل ہوتا ہے۔ میں وہاں نہیں ہوں۔<br>میرا نام ’’میں ہوں گا‘‘ نہیں ہے۔</p>\\n  <p class=\\\"poem\\\">جب تم اسی لمحے میں جیتے ہو،<br>تو یہ مشکل نہیں ہوتا۔ میں یہاں ہوں۔<br><strong>میرا نام ’’میں ہوں‘‘ ہے۔</strong></p>\\n</article>\\n\",\"section\":null,\"subtitle\":null,\"title\":\"میرا نام ’’میں ہوں‘‘ ہے\"}",
+    "content_bytes": 918,
+    "content_evidence_truncated": false,
+    "content_sha256": "7443b792e013d7befb84f7a9d9ce67b3db3ed65106400e71d26fd91517b61301",
+    "finish_reason": "stop",
+    "model": "gpt-6-luna",
+    "outcome": "structured_response",
+    "provider_failure": null,
+    "usage": {
+      "completion_tokens": 347,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 98,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 1005,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 0,
+        "cached_tokens": 0
+      },
+      "total_tokens": 1352
+    }
+  },
+  "review_attempts": 0,
+  "stage": "translate",
+  "translation_attempts": 1
+}
