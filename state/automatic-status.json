@@ -1,41 +1,42 @@
 {
-  "allocated_usd": 2700.721321,
+  "allocated_usd": 2705.421778,
   "approved_total_usd": null,
   "budget_enforcement": "monthly_calendar_pacing",
   "counts": {
-    "active": 2,
+    "active": 23,
     "held_without_publication": 0,
     "published": 13434,
-    "queued": 10124,
+    "queued": 10103,
     "unstarted": 0
   },
-  "generated_at": "2027-01-02T18:55:37+00:00",
+  "generated_at": "2027-01-02T19:13:42+00:00",
   "monthly_budget": {
     "affordable": true,
-    "available_usd": "0.965406",
-    "committed_usd": "5.959931",
+    "available_usd": "0.909863",
+    "committed_usd": "6.064098",
     "enabled": true,
     "issues": [],
     "monthly_limit_usd": "120.000000",
-    "next_eligible_at": "2027-01-02T18:56:13.540131+00:00",
-    "observed_at": "2027-01-02T18:56:13.540131+00:00",
+    "next_eligible_at": "2027-01-02T19:14:18.829931+00:00",
+    "observed_at": "2027-01-02T19:14:18.829931+00:00",
     "period": "2027-01",
     "period_end": "2027-02-01T00:00:00+00:00",
     "period_start": "2027-01-01T00:00:00+00:00",
-    "priced_usage_usd": "5.739176",
-    "released_usd": "6.925337",
-    "remaining_usd": "114.040069",
-    "reserved_usd": "0.220755",
+    "priced_usage_usd": "5.753986",
+    "released_usd": "6.973961",
+    "remaining_usd": "113.935902",
+    "reserved_usd": "0.310112",
     "unknown_batch_ids": [
       "6e4ae4e999e44fb79a88e3f307ac3c53",
+      "7b14d5157b6f428ab45a44d6f1287a80",
       "df15568d9ace4385953d7324b2a7fc48"
     ]
   },
   "pending_requests": 0,
   "replacement_counts": {
-    "active": 0,
+    "active": 1,
     "held": 135,
-    "queued": 154
+    "queued": 153
   },
   "spending_policy": "owner-2026-12-10-monthly-paced-spending",
   "target_pairs": 23560
