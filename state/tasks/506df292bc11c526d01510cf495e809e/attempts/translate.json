@@ -1,0 +1,32 @@
+{
+  "received_at": "2027-01-02T15:00:14+00:00",
+  "response": {
+    "content": "{\"html\":\"<article data-article-id=\\\"436c4216-73af-44ee-b363-dac6656bdd1b\\\">\\n  <p class=\\\"poem\\\"><strong>Pernah ada seekor tiram</strong><br>\\n    Kisahnya kuceritakan,<br>\\n    Ia menemukan sedikit pasir<br>\\n    Masuk ke dalam cangkangnya.</p>\\n\\n  <p class=\\\"poem\\\">Hanya sebutir saja,<br>\\n    Namun sakitnya luar biasa.<br>\\n    Sebab tiram punya perasaan,<br>\\n    Meski rupanya sederhana.</p>\\n\\n  <p class=\\\"poem\\\">Lalu, apakah ia mencela<br>\\n    Takdir yang kejam bekerja,<br>\\n    Hingga membawanya<br>\\n    Ke keadaan yang begitu buruk?</p>\\n\\n  <p class=\\\"poem\\\">Apakah ia memaki pemerintah,<br>\\n    Menuntut pemilu,<br>\\n    Dan mengklaim bahwa laut seharusnya<br>\\n    Memberinya perlindungan?</p>\\n\\n  <p class=\\\"poem\\\">“Tidak,” katanya pada diri sendiri<br>\\n    Sambil berbaring di atas cangkang,<br>\\n    Karena aku tak bisa menyingkirkannya,<br>\\n    Akan kucoba membuatnya lebih baik.</p>\\n\\n  <p class=\\\"poem\\\">Kini tahun-tahun berlalu,<br>\\n    Seperti biasanya waktu berlalu,<br>\\n    Dan tibalah ia pada takdir akhirnya:<br>\\n    Menjadi semur.</p>\\n\\n  <p class=\\\"poem\\\">Dan sebutir pasir kecil<br>\\n    Yang begitu mengganggunya<br>\\n    Menjadi mutiara indah<br>\\n    Yang berkilau gemilang.</p>\\n\\n  <p class=\\\"poem\\\">Kini kisah ini punya hikmah,<br>\\n    Bukankah sungguh hebat<br>\\n    Apa yang dapat dilakukan tiram<br>\\n    Dengan sebutir pasir?</p>\\n\\n  <p class=\\\"poem\\\">Apa yang tak dapat kita lakukan<br>\\n    Jika saja kita mau memulai<br>\\n    Dengan beberapa hal<br>\\n    Yang membuat kita kesal.</p>\\n\\n  <p class=\\\"byline\\\">~Penulis tidak diketahui</p>\\n</article>\\n\",\"section\":null,\"subtitle\":null,\"title\":\"Pernah Ada Seekor Tiram\"}",
+    "content_bytes": 1680,
+    "content_evidence_truncated": false,
+    "content_sha256": "922ee956492dfee67272c4482b2d39ec345cba15a82b60d6fd6c975cf004790e",
+    "finish_reason": "stop",
+    "model": "gpt-6-luna",
+    "outcome": "structured_response",
+    "provider_failure": null,
+    "usage": {
+      "completion_tokens": 783,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 230,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 1307,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 1304,
+        "cached_tokens": 0
+      },
+      "total_tokens": 2090
+    }
+  },
+  "review_attempts": 0,
+  "stage": "translate",
+  "translation_attempts": 1
+}
