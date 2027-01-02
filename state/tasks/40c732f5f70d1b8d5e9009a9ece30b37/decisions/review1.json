@@ -1,0 +1,14 @@
+{
+  "findings": [
+    {
+      "location": "Poem, stanza 6",
+      "severity": "minor",
+      "source_quote": "“And he came to his ultimate / Destiny—stew.”",
+      "suggested_fix": "Consider «og endte til slutt / som gryterett» to make the punchline that he became a stew more idiomatic in Norwegian.",
+      "translation_quote": "«og han nådde til slutt / sin endelige skjebne – som stuing.»"
+    }
+  ],
+  "outcome": "quality_pass",
+  "reason": null,
+  "stage": "review1"
+}

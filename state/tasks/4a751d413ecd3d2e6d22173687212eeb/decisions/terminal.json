@@ -1,0 +1,21 @@
+{
+  "findings": [
+    {
+      "location": "Paragraph 4",
+      "severity": "minor",
+      "source_quote": "“my handwriting flowed smoothly and beautifully”",
+      "suggested_fix": "Replace «har fløtt» with «har flytt»: «håndskriften min har flytt lett og vakkert»",
+      "translation_quote": "«håndskriften min har fløtt lett og vakkert»"
+    },
+    {
+      "location": "Final paragraph, editor’s note",
+      "severity": "minor",
+      "source_quote": "“step into the waters of spiritual exercises”",
+      "suggested_fix": "Use a more idiomatic rendering of the metaphor, for example: «våge seg ut på dypet i åndelige øvelser».",
+      "translation_quote": "«gå ut i det åndelige øvelsers vann»"
+    }
+  ],
+  "outcome": "complete",
+  "reason": null,
+  "stage": "terminal"
+}

@@ -1,0 +1,14 @@
+{
+  "findings": [
+    {
+      "location": "First letter, paragraph 2; final letter, paragraph 1",
+      "severity": "minor",
+      "source_quote": "“a church that would be right and good for us”; “our church”",
+      "suggested_fix": "Use feminine agreement with کلیسیا: change “ایسے کلیسیا” to “ایسی کلیسیا” and “ہمارے کلیسیا” to “ہماری کلیسیا”.",
+      "translation_quote": "“ایسے کلیسیا میں”; “ہمارے کلیسیا”"
+    }
+  ],
+  "outcome": "quality_pass",
+  "reason": null,
+  "stage": "review1"
+}

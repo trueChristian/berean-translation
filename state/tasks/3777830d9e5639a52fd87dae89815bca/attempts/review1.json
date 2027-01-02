@@ -1,0 +1,32 @@
+{
+  "received_at": "2027-01-02T13:06:02+00:00",
+  "response": {
+    "content": "{\"findings\":[{\"location\":\"Article, paragraph beginning “Brothers and sisters”\",\"severity\":\"major\",\"source_quote\":\"“Only through His enabling power all of us have been and can continue to be faithful in our part of His great harvest field.”\",\"suggested_fix\":\"Replace the final sentence with: “শুধু তাঁরই শক্তিতে আমরা সবাই তাঁর মহান শস্যক্ষেতে আমাদের কাজের অংশে বিশ্বস্ত থেকেছি এবং ভবিষ্যতেও বিশ্বস্ত থাকতে পারব।”\",\"translation_quote\":\"“তাঁর শক্তি না দিলে আমাদের কেউই তাঁর মহান শস্যক্ষেতে আমাদের কাজের অংশে বিশ্বস্ত থাকতে পারতাম না, আর ভবিষ্যতেও পারব না।”\"},{\"location\":\"Article, paragraph beginning “We walked a little ways around the lake”\",\"severity\":\"major\",\"source_quote\":\"“Esther practiced skipping stones”\",\"suggested_fix\":\"Replace “এস্থার পাথর ছুড়ে পানিতে লাফিয়ে পড়তে শেখার অনুশীলন করল” with “এস্থার পানিতে পাথর ছুড়ে সেগুলো লাফিয়ে চলার অনুশীলন করল” (or another idiomatic Bengali rendering of skipping stones).\",\"translation_quote\":\"“এস্থার পাথর ছুড়ে পানিতে লাফিয়ে পড়তে শেখার অনুশীলন করল”\"}],\"findings_complete\":true,\"passed\":false,\"score\":91}",
+    "content_bytes": 1776,
+    "content_evidence_truncated": false,
+    "content_sha256": "9ff17ae67cee769fe4565fe1902dce76d84163fbfab8c49970609e652eac4f0e",
+    "finish_reason": "stop",
+    "model": "gpt-6-luna",
+    "outcome": "structured_response",
+    "provider_failure": null,
+    "usage": {
+      "completion_tokens": 1008,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 697,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 12311,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 11208,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 13319
+    }
+  },
+  "review_attempts": 1,
+  "stage": "review1",
+  "translation_attempts": 1
+}

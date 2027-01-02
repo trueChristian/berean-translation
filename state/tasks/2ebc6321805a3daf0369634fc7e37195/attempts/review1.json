@@ -1,0 +1,32 @@
+{
+  "received_at": "2027-01-02T13:05:58+00:00",
+  "response": {
+    "content": "{\"findings\":[{\"location\":\"Paragraph 8\",\"severity\":\"major\",\"source_quote\":\"“the many difficulties and apostasies found in the church today”\",\"suggested_fix\":\"Replace “הקשיים והכפירות הרבות” with “הקשיים הרבים ומעשי נטישת האמונה” to preserve the distinction between difficulties and apostasies.\",\"translation_quote\":\"“הקשיים והכפירות הרבות המצויות בכנסייה כיום”\"},{\"location\":\"Paragraph 2\",\"severity\":\"minor\",\"source_quote\":\"“every single jot and tittle contained in each copy”\",\"suggested_fix\":\"Use the conventional Hebrew expression “כל קוצו של יוד” (for example: “אני קוראת כל קוצו של יוד בכל גיליון”) rather than wording that can mean “every tag.”\",\"translation_quote\":\"“כל תג ותג שבכל גיליון”\"}],\"findings_complete\":true,\"passed\":false,\"score\":92}",
+    "content_bytes": 925,
+    "content_evidence_truncated": false,
+    "content_sha256": "43276871ea55538741de6ec71c652f061e90d0ece6737b33b2ab462cff29a5b1",
+    "finish_reason": "stop",
+    "model": "gpt-6-luna",
+    "outcome": "structured_response",
+    "provider_failure": null,
+    "usage": {
+      "completion_tokens": 721,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 512,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 3733,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 2630,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 4454
+    }
+  },
+  "review_attempts": 1,
+  "stage": "review1",
+  "translation_attempts": 1
+}

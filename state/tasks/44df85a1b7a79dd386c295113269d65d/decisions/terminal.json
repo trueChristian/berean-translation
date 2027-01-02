@@ -1,0 +1,28 @@
+{
+  "findings": [
+    {
+      "location": "首段开头",
+      "severity": "minor",
+      "source_quote": "A few years ago",
+      "suggested_fix": "将首字母装饰元素中的“A”移除，使中文段落直接以“几年前”开头。",
+      "translation_quote": "<span class=\"drop-cap\">A</span>几年前"
+    },
+    {
+      "location": "首段",
+      "severity": "minor",
+      "source_quote": "he preached a sermon that really made me think",
+      "suggested_fix": "改为“讲了一篇发人深省的道”或“讲了一篇令我深思的道”，避免“讲了一篇……的道”当前搭配不自然。",
+      "translation_quote": "讲了一篇让我深受启发的道"
+    },
+    {
+      "location": "第四段",
+      "severity": "minor",
+      "source_quote": "the Lord smote his heart",
+      "suggested_fix": "可改为“主感动他的心，使他知罪”，更自然地表达主使他内心受到责备、醒悟。",
+      "translation_quote": "主使他的心受责备"
+    }
+  ],
+  "outcome": "complete",
+  "reason": null,
+  "stage": "terminal"
+}

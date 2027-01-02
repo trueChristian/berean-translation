@@ -5,7 +5,6 @@
   "autonomous_recovery": false,
   "base_html_sha256": null,
   "base_metadata_sha256": null,
-  "batch": "0e8f83001e384156bacfb86f65ea0569",
   "campaign": "auto-7f0add8bfa4ecf4ec6308491de7831ded60fcebf1cb236c30e037d82d1553f61",
   "created_at": "2026-12-04T12:38:25+00:00",
   "events": [
@@ -28,10 +27,60 @@
         },
         "total_tokens": 8902
       }
+    },
+    {
+      "model": "gpt-6-luna",
+      "stage": "review1",
+      "usage": {
+        "completion_tokens": 1051,
+        "completion_tokens_details": {
+          "accepted_prediction_tokens": 0,
+          "audio_tokens": 0,
+          "reasoning_tokens": 652,
+          "rejected_prediction_tokens": 0
+        },
+        "prompt_tokens": 9216,
+        "prompt_tokens_details": {
+          "audio_tokens": 0,
+          "cache_write_tokens": 8113,
+          "cached_tokens": 1100
+        },
+        "total_tokens": 10267
+      }
     }
   ],
   "failure_kind": "structured_response",
-  "findings": [],
+  "findings": [
+    {
+      "location": "Bildbeskrivning, alt-text",
+      "severity": "minor",
+      "source_quote": "“An illustration of a bent sapling snare”",
+      "suggested_fix": "Ändra till exempelvis ”En illustration av en snara gjord av ett böjt ungt träd”.",
+      "translation_quote": "“En illustration av en snara av en böjd ungträdss planta”"
+    },
+    {
+      "location": "Rubrik före avsnittet om definitionen av reaktion",
+      "severity": "minor",
+      "source_quote": "“Action in reverse”",
+      "suggested_fix": "Använd en idiomatisk rubrik, exempelvis ”Handling baklänges” eller ”Omvänd handling”.",
+      "translation_quote": "“Handling bakvänd”"
+    },
+    {
+      "location": "Avsnittet ”Att undvika reaktion”, första stycket",
+      "severity": "minor",
+      "source_quote": "“The only way to avoid reaction is to be rid of all self.”",
+      "suggested_fix": "Ändra ”bli av med allt jag” till exempelvis ”bli av med allt ego” eller ”bli av med all själviskhet”.",
+      "translation_quote": "“Det enda sättet att undvika reaktion är att bli av med allt jag.”"
+    },
+    {
+      "location": "Citatet från Första Moseboken 50:15–21, första blockcitatet",
+      "severity": "minor",
+      "source_quote": "“forgive the trespass of the servants of the God of thy father”",
+      "suggested_fix": "Förtydliga att det handlar om tjänarna till deras fars Gud, exempelvis: ”förlåt dina bröder, din fars Guds tjänare, deras brott”.",
+      "translation_quote": "“Förlåt nu dina fäders Guds tjänare deras brott, ber vi dig.”"
+    }
+  ],
+  "finished_at": "2027-01-02T13:06:06+00:00",
   "id": "3f0219a57b39cf61db44f3766a22920e",
   "issue_id": "41c5b6cc-f63c-5044-a15f-dd5847aa3f25",
   "language": "swe",
@@ -120,9 +169,11 @@
     }
   },
   "protected": false,
+  "quality_score": 97,
   "rejection_reason": "Audit the full candidate against the authoritative English and substantiate each finding",
   "review_attempts": 1,
   "review_model": "gpt-6-luna",
+  "review_model_actual": "gpt-6-luna",
   "source_snapshot": "state/sources/7195e4d4e41b674b777c6e8c67ba84512c65032baf43341fc379bb9d9a790525.json",
   "stage": "review1",
   "stage_budget": {
@@ -138,7 +189,7 @@
     "total_reserved_usd": 0.090235,
     "version": 1
   },
-  "status": "in_batch",
+  "status": "complete",
   "translation_attempts": 1,
   "translation_key": "8a406518a6379b21ece5b647ff4de0c4d06f27d99e16accc338a50ee84ebdf19",
   "translation_model_actual": "gpt-6-luna"

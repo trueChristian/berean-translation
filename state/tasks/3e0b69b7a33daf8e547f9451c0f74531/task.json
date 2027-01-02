@@ -5,7 +5,6 @@
   "autonomous_recovery": false,
   "base_html_sha256": "fe3af74557013d17c81503ba23d59ac646428d2d5677cb785695b51ab228c5b6",
   "base_metadata_sha256": "745477658dd904bb6676a1c60ac6e8d1671c38d4358a3493bccc1e78d7cc9260",
-  "batch": "0e8f83001e384156bacfb86f65ea0569",
   "campaign": "auto-7f0add8bfa4ecf4ec6308491de7831ded60fcebf1cb236c30e037d82d1553f61",
   "created_at": "2026-12-04T12:38:23+00:00",
   "events": [
@@ -28,10 +27,45 @@
         },
         "total_tokens": 7412
       }
+    },
+    {
+      "model": "gpt-6-luna",
+      "stage": "review1",
+      "usage": {
+        "completion_tokens": 935,
+        "completion_tokens_details": {
+          "accepted_prediction_tokens": 0,
+          "audio_tokens": 0,
+          "reasoning_tokens": 678,
+          "rejected_prediction_tokens": 0
+        },
+        "prompt_tokens": 7766,
+        "prompt_tokens_details": {
+          "audio_tokens": 0,
+          "cache_write_tokens": 6663,
+          "cached_tokens": 1100
+        },
+        "total_tokens": 8701
+      }
     }
   ],
   "failure_kind": "structured_response",
-  "findings": [],
+  "findings": [
+    {
+      "location": "Paragraph beginning «Αυτά τα λόγια φαίνονται…»",
+      "severity": "major",
+      "source_quote": "“to yield ourselves to God and His authority as our final say”",
+      "suggested_fix": "Replace «να παραδινόμαστε στον Θεό και στην εξουσία Του ως την τελική μας κρίση» with «να υποτασσόμαστε στον Θεό και στην εξουσία Του ως την τελική μας αυθεντία» or another idiomatic rendering of “as our final authority.”",
+      "translation_quote": "«να παραδινόμαστε στον Θεό και στην εξουσία Του ως την τελική μας κρίση»"
+    },
+    {
+      "location": "Final paragraph",
+      "severity": "minor",
+      "source_quote": "“Bible-believing Christians”",
+      "suggested_fix": "Replace «πιστοί στη Βίβλο Χριστιανοί» with «Χριστιανοί που πιστεύουν στη Βίβλο» or another idiomatic equivalent.",
+      "translation_quote": "«πιστοί στη Βίβλο Χριστιανοί»"
+    }
+  ],
   "id": "3e0b69b7a33daf8e547f9451c0f74531",
   "issue_id": "377baa09-4d0f-5fa0-a5b2-d1e98807db01",
   "language": "ell",
@@ -120,11 +154,13 @@
     }
   },
   "protected": false,
+  "quality_score": 94,
   "rejection_reason": "Audit the full candidate against the authoritative English and substantiate each finding",
   "review_attempts": 1,
   "review_model": "gpt-6-luna",
+  "review_model_actual": "gpt-6-luna",
   "source_snapshot": "state/sources/c75cac66b4c90c3702a1d611677aaa0361317c973e98a22f6fb9ad0de73ab25d.json",
-  "stage": "review1",
+  "stage": "correct",
   "stage_budget": {
     "initial_stage": "translate",
     "max_candidate_bytes": 120000,
@@ -138,7 +174,7 @@
     "total_reserved_usd": 0.088714,
     "version": 1
   },
-  "status": "in_batch",
+  "status": "queued",
   "translation_attempts": 1,
   "translation_key": "c5b424044b94ea01936ee1b89fbf5b029de356df24ff2180ed36f5e555e26fd9",
   "translation_model_actual": "gpt-6-luna"

@@ -1,0 +1,45 @@
+{
+  "provenance": {
+    "model": "gpt-6-luna",
+    "request_id": "0afb379b-bd8b-4b5a-b6bb-70429dc5ec05",
+    "response_id": "chatcmpl-F1st4vQ4HhB3Y5HuKiKXC1m1YzELy",
+    "usage": {
+      "completion_tokens": 1168,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 976,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 11533,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 10430,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 12701
+    }
+  },
+  "received_at": "2027-01-02T13:06:09+00:00",
+  "result": {
+    "findings": [
+      {
+        "location": "Opening paragraph; also paragraph introducing the update and section heading “Holidays”",
+        "severity": "minor",
+        "source_quote": "“Holidays, Houses, Hopes and Horizons!”; “Holidays”",
+        "suggested_fix": "Use “Ferier, hus, håp og horisonter!” and “Ferier” to reflect the family’s time away for rest, not religious holidays.",
+        "translation_quote": "“Høytider, hus, håp og horisonter!”; “Høytider”"
+      },
+      {
+        "location": "Opening paragraph",
+        "severity": "minor",
+        "source_quote": "“the river of pleasure”",
+        "suggested_fix": "Change “gledess elv” to “gledens elv”.",
+        "translation_quote": "“gledess elv”"
+      }
+    ],
+    "findings_complete": true,
+    "passed": true,
+    "score": 98
+  }
+}

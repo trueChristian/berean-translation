@@ -1,0 +1,21 @@
+{
+  "findings": [
+    {
+      "location": "Article, paragraph 4",
+      "severity": "major",
+      "source_quote": "“this remote, unreached African tribe”",
+      "suggested_fix": "Replace «ανεπηρέαστη από το ευαγγέλιο» with «που δεν είχε προσεγγιστεί με το ευαγγέλιο» to convey that the tribe had not yet been reached with the gospel.",
+      "translation_quote": "«αυτή την απομακρυσμένη, ανεπηρέαστη από το ευαγγέλιο αφρικανική φυλή»"
+    },
+    {
+      "location": "Article, paragraph 4",
+      "severity": "minor",
+      "source_quote": "“the Lord smote his heart”",
+      "suggested_fix": "Consider «ο Κύριος τον έλεγξε βαθιά» to convey the sense of conviction in this context.",
+      "translation_quote": "«ο Κύριος άγγιξε την καρδιά του»"
+    }
+  ],
+  "outcome": "quality_rejection",
+  "reason": null,
+  "stage": "review1"
+}

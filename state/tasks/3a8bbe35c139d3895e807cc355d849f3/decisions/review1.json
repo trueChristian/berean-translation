@@ -1,0 +1,28 @@
+{
+  "findings": [
+    {
+      "location": "Title",
+      "severity": "minor",
+      "source_quote": "The Longing Prayers of a Sister",
+      "suggested_fix": "En søsters lengselsfulle bønner",
+      "translation_quote": "En søsters inderlige bønner"
+    },
+    {
+      "location": "Paragraph under “Make me a faith filled Mother…”",
+      "severity": "minor",
+      "source_quote": "view each child as a trust from God",
+      "suggested_fix": "se hvert barn som noe Gud har betrodd meg",
+      "translation_quote": "se hvert barn som en tillit fra Gud"
+    },
+    {
+      "location": "Paragraph under “Make me a wife…”",
+      "severity": "minor",
+      "source_quote": "never saying “I told you so” in word or spirit",
+      "suggested_fix": "aldri si «Det sa jeg jo», verken med ord eller i ånden",
+      "translation_quote": "aldri sier «Det sa jeg jo» i ord eller tanke"
+    }
+  ],
+  "outcome": "quality_pass",
+  "reason": null,
+  "stage": "review1"
+}

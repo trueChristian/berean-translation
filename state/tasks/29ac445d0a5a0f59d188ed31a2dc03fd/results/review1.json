@@ -1,0 +1,45 @@
+{
+  "provenance": {
+    "model": "gpt-6-luna",
+    "request_id": "31c60f05-8729-4df0-818c-99404b226ab8",
+    "response_id": "chatcmpl-F1srVO0gSNwTJ98Nq5rhZ9wU6WoUO",
+    "usage": {
+      "completion_tokens": 733,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 512,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 5727,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 4624,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 6460
+    }
+  },
+  "received_at": "2027-01-02T13:05:58+00:00",
+  "result": {
+    "findings": [
+      {
+        "location": "HTML, paragraph under “If I determine to try harder…”",
+        "severity": "major",
+        "source_quote": "“The new covenant’s standard is impossibly high for the flesh.”",
+        "suggested_fix": "Replace “নতুন নিয়মের মান” with “নতুন চুক্তির মান” to preserve “new covenant” rather than refer to the New Testament.",
+        "translation_quote": "“নতুন নিয়মের মান মাংসের পক্ষে অসম্ভব রকম উচ্চ।”"
+      },
+      {
+        "location": "Image alt text",
+        "severity": "minor",
+        "source_quote": "“A burdened traveler stands before a doorway marked THE LAW.”",
+        "suggested_fix": "Translate the sign text in the alt description, for example: “ভারাক্রান্ত এক পথিক ‘বিধান’ লেখা দরজার সামনে দাঁড়িয়ে আছে।”",
+        "translation_quote": "“ভারাক্রান্ত এক পথিক THE LAW লেখা দরজার সামনে দাঁড়িয়ে আছে।”"
+      }
+    ],
+    "findings_complete": true,
+    "passed": false,
+    "score": 93
+  }
+}

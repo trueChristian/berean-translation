@@ -1,0 +1,32 @@
+{
+  "received_at": "2027-01-02T13:06:09+00:00",
+  "response": {
+    "content": "{\"findings\":[{\"location\":\"First letter, paragraph 2; final letter, paragraph 1\",\"severity\":\"minor\",\"source_quote\":\"“a church that would be right and good for us”; “our church”\",\"suggested_fix\":\"Use feminine agreement with کلیسیا: change “ایسے کلیسیا” to “ایسی کلیسیا” and “ہمارے کلیسیا” to “ہماری کلیسیا”.\",\"translation_quote\":\"“ایسے کلیسیا میں”; “ہمارے کلیسیا”\"}],\"findings_complete\":true,\"passed\":true,\"score\":98}",
+    "content_bytes": 519,
+    "content_evidence_truncated": false,
+    "content_sha256": "11c54f10d993a8fac4767235d81c0af69f26e444508ef3affcf1e4794a9188b8",
+    "finish_reason": "stop",
+    "model": "gpt-6-luna",
+    "outcome": "structured_response",
+    "provider_failure": null,
+    "usage": {
+      "completion_tokens": 1063,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 918,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 6456,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 5353,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 7519
+    }
+  },
+  "review_attempts": 1,
+  "stage": "review1",
+  "translation_attempts": 1
+}

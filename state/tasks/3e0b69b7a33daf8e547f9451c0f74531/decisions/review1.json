@@ -1,0 +1,21 @@
+{
+  "findings": [
+    {
+      "location": "Paragraph beginning «Αυτά τα λόγια φαίνονται…»",
+      "severity": "major",
+      "source_quote": "“to yield ourselves to God and His authority as our final say”",
+      "suggested_fix": "Replace «να παραδινόμαστε στον Θεό και στην εξουσία Του ως την τελική μας κρίση» with «να υποτασσόμαστε στον Θεό και στην εξουσία Του ως την τελική μας αυθεντία» or another idiomatic rendering of “as our final authority.”",
+      "translation_quote": "«να παραδινόμαστε στον Θεό και στην εξουσία Του ως την τελική μας κρίση»"
+    },
+    {
+      "location": "Final paragraph",
+      "severity": "minor",
+      "source_quote": "“Bible-believing Christians”",
+      "suggested_fix": "Replace «πιστοί στη Βίβλο Χριστιανοί» with «Χριστιανοί που πιστεύουν στη Βίβλο» or another idiomatic equivalent.",
+      "translation_quote": "«πιστοί στη Βίβλο Χριστιανοί»"
+    }
+  ],
+  "outcome": "quality_rejection",
+  "reason": null,
+  "stage": "review1"
+}

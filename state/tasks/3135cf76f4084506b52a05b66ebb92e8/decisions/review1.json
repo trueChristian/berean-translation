@@ -1,0 +1,14 @@
+{
+  "findings": [
+    {
+      "location": "Article, paragraph 4",
+      "severity": "major",
+      "source_quote": "“more substance is often found in the worlds’ musical Philosophizers than in the ‘churches’ Theologizers”",
+      "suggested_fix": "Replace “falsafa nyingi zaidi hupatikana katika wanafalsafa wa muziki wa dunia kuliko wanatheolojia wa ‘makanisa’” with “mara nyingi maudhui yenye kina zaidi hupatikana kwa wanafalsafa wa muziki wa dunia kuliko kwa wanatheolojia wa ‘makanisa’.”",
+      "translation_quote": "“mara nyingi falsafa nyingi zaidi hupatikana katika wanafalsafa wa muziki wa dunia kuliko wanatheolojia wa ‘makanisa’”"
+    }
+  ],
+  "outcome": "quality_rejection",
+  "reason": null,
+  "stage": "review1"
+}

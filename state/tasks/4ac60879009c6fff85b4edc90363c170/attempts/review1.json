@@ -1,0 +1,32 @@
+{
+  "received_at": "2027-01-02T13:06:10+00:00",
+  "response": {
+    "content": "{\"findings\":[{\"location\":\"正文第2段\",\"severity\":\"minor\",\"source_quote\":\"I will keep you posted on its availability.\",\"suggested_fix\":\"我会随时告知大家这本书何时可以获得。\",\"translation_quote\":\"我会随时告知大家这本书何时可以买到。\"}],\"findings_complete\":true,\"passed\":true,\"score\":98}",
+    "content_bytes": 323,
+    "content_evidence_truncated": false,
+    "content_sha256": "f9460ca9cd2718de5dbc43e8f90054aa79d03b91b52505d24f028bd918ef1350",
+    "finish_reason": "stop",
+    "model": "gpt-6-luna",
+    "outcome": "structured_response",
+    "provider_failure": null,
+    "usage": {
+      "completion_tokens": 431,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 336,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 1684,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 581,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 2115
+    }
+  },
+  "review_attempts": 1,
+  "stage": "review1",
+  "translation_attempts": 1
+}

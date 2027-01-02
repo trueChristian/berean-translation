@@ -1,0 +1,38 @@
+{
+  "provenance": {
+    "model": "gpt-6-luna",
+    "request_id": "d83f9692-5c12-42b1-bfa6-14e65f005747",
+    "response_id": "chatcmpl-F1srzRoZs53sZnkosvMMEQiup7HNk",
+    "usage": {
+      "completion_tokens": 723,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 575,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 6122,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 5019,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 6845
+    }
+  },
+  "received_at": "2027-01-02T13:06:05+00:00",
+  "result": {
+    "findings": [
+      {
+        "location": "HTML, Richmond letter, paragraph beginning “Bid asseblief vir ons gesin”",
+        "severity": "major",
+        "source_quote": "“It might be that we will have to home church. It may be the only safe place to go to church.”",
+        "suggested_fix": "Change the first sentence to “Dit kan wees dat ons dalk tuis kerk sal moet hou.”",
+        "translation_quote": "“Dit kan wees dat ons ’n huisgemeente sal moet vorm. Dit is dalk die enigste veilige plek om kerk toe te gaan.”"
+      }
+    ],
+    "findings_complete": true,
+    "passed": false,
+    "score": 94
+  }
+}

@@ -1,0 +1,45 @@
+{
+  "provenance": {
+    "model": "gpt-6-luna",
+    "request_id": "225dbdc8-db24-4fc8-8bf3-a1c75b8716c0",
+    "response_id": "chatcmpl-F1suexTdTg4VcEGFkXHgCKuLRtmz4",
+    "usage": {
+      "completion_tokens": 908,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 723,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 5057,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 3954,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 5965
+    }
+  },
+  "received_at": "2027-01-02T13:06:10+00:00",
+  "result": {
+    "findings": [
+      {
+        "location": "title",
+        "severity": "minor",
+        "source_quote": "The Longing Prayers of a Sister",
+        "suggested_fix": "Le preghiere struggenti di una sorella",
+        "translation_quote": "Le preghiere ardenti di una sorella"
+      },
+      {
+        "location": "Witness paragraph",
+        "severity": "minor",
+        "source_quote": "with a special heart toward lost family members as Paul had for his lost Jewish brethren",
+        "suggested_fix": "con un’attenzione speciale per i familiari non credenti, come quella che Paolo aveva per i suoi fratelli ebrei non credenti",
+        "translation_quote": "con un’attenzione speciale per i familiari perduti, come Paolo l’aveva per i suoi fratelli ebrei perduti"
+      }
+    ],
+    "findings_complete": true,
+    "passed": true,
+    "score": 97
+  }
+}

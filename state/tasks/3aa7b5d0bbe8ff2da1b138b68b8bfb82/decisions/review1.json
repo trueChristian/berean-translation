@@ -1,0 +1,21 @@
+{
+  "findings": [
+    {
+      "location": "HTML, paragraph beginning „Ach, wenn du jetzt dem Tod begegnen müsstest …“",
+      "severity": "minor",
+      "source_quote": "“Will you answer that question to God, every one of you, right now?”",
+      "suggested_fix": "„Wirst du diese Frage jetzt vor Gott beantworten, jeder Einzelne von euch?“",
+      "translation_quote": "„Wirst du Gott jetzt alle diese Frage beantworten?“"
+    },
+    {
+      "location": "HTML, paragraph beginning „Ich sprach mit einem anglikanischen Geistlichen …“",
+      "severity": "minor",
+      "source_quote": "“to pray and weep for souls while I preached”",
+      "suggested_fix": "„um während meiner Predigt für die Seelen zu beten und zu weinen“",
+      "translation_quote": "„um zu beten und um Seelen zu weinen, während ich predigte“"
+    }
+  ],
+  "outcome": "quality_pass",
+  "reason": null,
+  "stage": "review1"
+}

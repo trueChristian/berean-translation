@@ -1,0 +1,45 @@
+{
+  "provenance": {
+    "model": "gpt-6-luna",
+    "request_id": "0e5b4b9e-7dc7-4afb-ba2e-68919197b946",
+    "response_id": "chatcmpl-F1ssRK9qRBwC3mGBBmGKleDmC65bP",
+    "usage": {
+      "completion_tokens": 658,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 502,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 4569,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 3466,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 5227
+    }
+  },
+  "received_at": "2027-01-02T13:06:10+00:00",
+  "result": {
+    "findings": [
+      {
+        "location": "Paragraph 6",
+        "severity": "minor",
+        "source_quote": "“Our perspective makes a world of difference.”",
+        "suggested_fix": "Replace the final sentence with: ״נקודת המבט שלנו עושה הבדל עצום.״",
+        "translation_quote": "״נקודת המבט שלנו משנה את העולם כולו.״"
+      },
+      {
+        "location": "Paragraph 12",
+        "severity": "minor",
+        "source_quote": "“the joy of a sweet little baby”",
+        "suggested_fix": "Replace ״פעוט מתוק״ with ״תינוק מתוק״.",
+        "translation_quote": "״השמחה שבפעוט מתוק״"
+      }
+    ],
+    "findings_complete": true,
+    "passed": true,
+    "score": 97
+  }
+}

@@ -5,7 +5,6 @@
   "autonomous_recovery": false,
   "base_html_sha256": null,
   "base_metadata_sha256": null,
-  "batch": "0e8f83001e384156bacfb86f65ea0569",
   "campaign": "auto-7f0add8bfa4ecf4ec6308491de7831ded60fcebf1cb236c30e037d82d1553f61",
   "created_at": "2026-12-04T12:38:23+00:00",
   "events": [
@@ -28,10 +27,45 @@
         },
         "total_tokens": 3379
       }
+    },
+    {
+      "model": "gpt-6-luna",
+      "stage": "review1",
+      "usage": {
+        "completion_tokens": 721,
+        "completion_tokens_details": {
+          "accepted_prediction_tokens": 0,
+          "audio_tokens": 0,
+          "reasoning_tokens": 512,
+          "rejected_prediction_tokens": 0
+        },
+        "prompt_tokens": 3733,
+        "prompt_tokens_details": {
+          "audio_tokens": 0,
+          "cache_write_tokens": 2630,
+          "cached_tokens": 1100
+        },
+        "total_tokens": 4454
+      }
     }
   ],
   "failure_kind": "structured_response",
-  "findings": [],
+  "findings": [
+    {
+      "location": "Paragraph 8",
+      "severity": "major",
+      "source_quote": "“the many difficulties and apostasies found in the church today”",
+      "suggested_fix": "Replace “הקשיים והכפירות הרבות” with “הקשיים הרבים ומעשי נטישת האמונה” to preserve the distinction between difficulties and apostasies.",
+      "translation_quote": "“הקשיים והכפירות הרבות המצויות בכנסייה כיום”"
+    },
+    {
+      "location": "Paragraph 2",
+      "severity": "minor",
+      "source_quote": "“every single jot and tittle contained in each copy”",
+      "suggested_fix": "Use the conventional Hebrew expression “כל קוצו של יוד” (for example: “אני קוראת כל קוצו של יוד בכל גיליון”) rather than wording that can mean “every tag.”",
+      "translation_quote": "“כל תג ותג שבכל גיליון”"
+    }
+  ],
   "id": "2ebc6321805a3daf0369634fc7e37195",
   "issue_id": "3fba45ba-eb36-49bf-9272-4767bc5087d3",
   "language": "heb",
@@ -120,11 +154,13 @@
     }
   },
   "protected": false,
+  "quality_score": 92,
   "rejection_reason": "Audit the full candidate against the authoritative English and substantiate each finding",
   "review_attempts": 1,
   "review_model": "gpt-6-luna",
+  "review_model_actual": "gpt-6-luna",
   "source_snapshot": "state/sources/5ad1e0a4172694ef73c642e1c7557e0989ce06684bbde6c115ddfc566cd3935f.json",
-  "stage": "review1",
+  "stage": "correct",
   "stage_budget": {
     "initial_stage": "translate",
     "max_candidate_bytes": 120000,
@@ -138,7 +174,7 @@
     "total_reserved_usd": 0.087068,
     "version": 1
   },
-  "status": "in_batch",
+  "status": "queued",
   "translation_attempts": 1,
   "translation_key": "8644fff26320ffd9e6944295085048e6d8dda557b4a01ed319edfc645e572e5c",
   "translation_model_actual": "gpt-6-luna"

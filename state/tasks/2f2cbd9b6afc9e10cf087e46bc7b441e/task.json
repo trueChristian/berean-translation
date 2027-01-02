@@ -5,7 +5,6 @@
   "autonomous_recovery": false,
   "base_html_sha256": null,
   "base_metadata_sha256": null,
-  "batch": "0e8f83001e384156bacfb86f65ea0569",
   "campaign": "auto-7f0add8bfa4ecf4ec6308491de7831ded60fcebf1cb236c30e037d82d1553f61",
   "created_at": "2026-12-04T12:38:22+00:00",
   "events": [
@@ -28,10 +27,46 @@
         },
         "total_tokens": 5950
       }
+    },
+    {
+      "model": "gpt-6-luna",
+      "stage": "review1",
+      "usage": {
+        "completion_tokens": 976,
+        "completion_tokens_details": {
+          "accepted_prediction_tokens": 0,
+          "audio_tokens": 0,
+          "reasoning_tokens": 728,
+          "rejected_prediction_tokens": 0
+        },
+        "prompt_tokens": 6227,
+        "prompt_tokens_details": {
+          "audio_tokens": 0,
+          "cache_write_tokens": 5124,
+          "cached_tokens": 1100
+        },
+        "total_tokens": 7203
+      }
     }
   ],
   "failure_kind": "structured_response",
-  "findings": [],
+  "findings": [
+    {
+      "location": "Första stycket, Psalmistens citat",
+      "severity": "minor",
+      "source_quote": "“Create within me a clean heart, O God, and renew a right spirit within me.”",
+      "suggested_fix": "Ändra till exempelvis: ”Skapa i mig, Gud, ett rent hjärta och förnya en rätt ande i mig.”",
+      "translation_quote": "”Skapa i mig, Gud, ett rent hjärta och ge mig på nytt en frimodig ande.”"
+    },
+    {
+      "location": "Sista stycket före avslutningen",
+      "severity": "minor",
+      "source_quote": "“won three thousand bigoted enemies to the cross of a crucified Christ”",
+      "suggested_fix": "Byt ”fanatiska fiender” mot ”fördomsfulla fiender” eller ”förstockade motståndare” så att bigoted återges utan betydelsen fanatisk.",
+      "translation_quote": "”vann tretusen fanatiska fiender för den korsfäste Kristi kors”"
+    }
+  ],
+  "finished_at": "2027-01-02T13:05:59+00:00",
   "id": "2f2cbd9b6afc9e10cf087e46bc7b441e",
   "issue_id": "334634f2-e3de-4f67-a9b9-57217f161635",
   "language": "swe",
@@ -120,9 +155,11 @@
     }
   },
   "protected": false,
+  "quality_score": 98,
   "rejection_reason": "Audit the full candidate against the authoritative English and substantiate each finding",
   "review_attempts": 1,
   "review_model": "gpt-6-luna",
+  "review_model_actual": "gpt-6-luna",
   "source_snapshot": "state/sources/4451df2a2a272745de5813795ef42e1a624bb5dce5c7e5976c2a8e7f2fe237d6.json",
   "stage": "review1",
   "stage_budget": {
@@ -138,7 +175,7 @@
     "total_reserved_usd": 0.088513,
     "version": 1
   },
-  "status": "in_batch",
+  "status": "complete",
   "translation_attempts": 1,
   "translation_key": "ca3aab5651fd5b245120843989bff81252d0f2560b95aaa620a15f8fedc38e95",
   "translation_model_actual": "gpt-6-luna"

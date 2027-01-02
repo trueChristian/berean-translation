@@ -1,0 +1,21 @@
+{
+  "findings": [
+    {
+      "location": "Opening Scripture quotation",
+      "severity": "major",
+      "source_quote": "Young men likewise exhort to be sober minded.",
+      "suggested_fix": "Vivyo hivyo, waonye vijana waume wawe na kiasi. Tito 2:6",
+      "translation_quote": "Vivyo hivyo, vijana waume waonye wawe na kiasi. Tito 2:6"
+    },
+    {
+      "location": "Paragraph beginning “Get your hearts purified by the Word of God”",
+      "severity": "minor",
+      "source_quote": "Modesty is the hedge of chastity",
+      "suggested_fix": "Kiasi ni ua wa usafi wa moyo",
+      "translation_quote": "Heshima ni ua wa usafi wa moyo"
+    }
+  ],
+  "outcome": "quality_rejection",
+  "reason": null,
+  "stage": "review1"
+}

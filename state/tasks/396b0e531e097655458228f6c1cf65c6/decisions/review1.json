@@ -1,0 +1,28 @@
+{
+  "findings": [
+    {
+      "location": "Title",
+      "severity": "minor",
+      "source_quote": "From the Editor",
+      "suggested_fix": "Από τον συντάκτη",
+      "translation_quote": "Από τον εκδότη"
+    },
+    {
+      "location": "Paragraph 2",
+      "severity": "minor",
+      "source_quote": "As a card-carrying member (spiritually speaking) of the Kingdom of God",
+      "suggested_fix": "Ως αφοσιωμένο μέλος του Βασιλείου του Θεού (πνευματικά μιλώντας)",
+      "translation_quote": "Ως μέλος του Βασιλείου του Θεού με την επίσημη ιδιότητα του μέλους (πνευματικά μιλώντας)"
+    },
+    {
+      "location": "Alt text for second image",
+      "severity": "minor",
+      "source_quote": "portrait of a bearded man seated at a desk",
+      "suggested_fix": "πορτρέτο ενός γενειοφόρου άνδρα καθισμένου σε ένα γραφείο εργασίας",
+      "translation_quote": "πορτρέτο ενός γενειοφόρου άνδρα καθισμένου σε γραφείο"
+    }
+  ],
+  "outcome": "quality_pass",
+  "reason": null,
+  "stage": "review1"
+}

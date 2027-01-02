@@ -5,7 +5,6 @@
   "autonomous_recovery": false,
   "base_html_sha256": null,
   "base_metadata_sha256": null,
-  "batch": "0e8f83001e384156bacfb86f65ea0569",
   "campaign": "auto-7f0add8bfa4ecf4ec6308491de7831ded60fcebf1cb236c30e037d82d1553f61",
   "created_at": "2026-12-04T12:38:24+00:00",
   "events": [
@@ -28,10 +27,39 @@
         },
         "total_tokens": 3994
       }
+    },
+    {
+      "model": "gpt-6-luna",
+      "stage": "review1",
+      "usage": {
+        "completion_tokens": 627,
+        "completion_tokens_details": {
+          "accepted_prediction_tokens": 0,
+          "audio_tokens": 0,
+          "reasoning_tokens": 512,
+          "rejected_prediction_tokens": 0
+        },
+        "prompt_tokens": 4348,
+        "prompt_tokens_details": {
+          "audio_tokens": 0,
+          "cache_write_tokens": 3245,
+          "cached_tokens": 1100
+        },
+        "total_tokens": 4975
+      }
     }
   ],
   "failure_kind": "structured_response",
-  "findings": [],
+  "findings": [
+    {
+      "location": "HTML, poem, stanza beginning «Благочестивая женщина не следует…», line 3",
+      "severity": "minor",
+      "source_quote": "And yet, compared to those who do, she is exceeding fair;",
+      "suggested_fix": "И всё же она прекраснее тех, кто так поступает;",
+      "translation_quote": "И всё же рядом с такими женщинами она необычайно прекрасна;"
+    }
+  ],
+  "finished_at": "2027-01-02T13:06:05+00:00",
   "id": "3dcb5096f2591e7f96cf92d218a93ea4",
   "issue_id": "41c5b6cc-f63c-5044-a15f-dd5847aa3f25",
   "language": "rus",
@@ -120,9 +148,11 @@
     }
   },
   "protected": false,
+  "quality_score": 98,
   "rejection_reason": "Audit the full candidate against the authoritative English and substantiate each finding",
   "review_attempts": 1,
   "review_model": "gpt-6-luna",
+  "review_model_actual": "gpt-6-luna",
   "source_snapshot": "state/sources/e956dc46ba5599d553fe70707502f25de454328db9c9188f50d6c279b074fc59.json",
   "stage": "review1",
   "stage_budget": {
@@ -138,7 +168,7 @@
     "total_reserved_usd": 0.087215,
     "version": 1
   },
-  "status": "in_batch",
+  "status": "complete",
   "translation_attempts": 1,
   "translation_key": "ad5d6b479f2e992bee28b6652766e80690bcc06faae47551b0db5eeb9776a7e5",
   "translation_model_actual": "gpt-6-luna"

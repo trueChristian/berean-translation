@@ -1,0 +1,21 @@
+{
+  "findings": [
+    {
+      "location": "Heading “Love’s loved ones”",
+      "severity": "minor",
+      "source_quote": "Love’s loved ones",
+      "suggested_fix": "As pessoas que amamos",
+      "translation_quote": "Os entes queridos do amor"
+    },
+    {
+      "location": "Paragraph under “Remédios para a língua”",
+      "severity": "minor",
+      "source_quote": "A compliment with no “ifs,” “ands,” or “buts” is a rare jewel",
+      "suggested_fix": "Um elogio sem “ses”, “enes” ou “mas” é uma joia rara",
+      "translation_quote": "Um elogio sem “ses”, “es” ou “mas” é uma joia rara"
+    }
+  ],
+  "outcome": "complete",
+  "reason": null,
+  "stage": "terminal"
+}

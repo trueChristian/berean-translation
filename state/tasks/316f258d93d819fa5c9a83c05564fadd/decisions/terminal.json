@@ -1,0 +1,14 @@
+{
+  "findings": [
+    {
+      "location": "HTML, paragraphe sous « Fais de moi une épouse… », phrase commençant par « Rends-moi adaptable… »",
+      "severity": "minor",
+      "source_quote": "adopting his priorities, goals and desires as my own",
+      "suggested_fix": "Remplacer « faisant miens ses priorités, ses objectifs et ses désirs » par « faisant miennes ses priorités, ses objectifs et ses désirs ».",
+      "translation_quote": "faisant miens ses priorités, ses objectifs et ses désirs"
+    }
+  ],
+  "outcome": "complete",
+  "reason": null,
+  "stage": "terminal"
+}

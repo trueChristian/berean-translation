@@ -1,0 +1,32 @@
+{
+  "received_at": "2027-01-02T13:06:06+00:00",
+  "response": {
+    "content": "{\"findings\":[{\"location\":\"Paragraph 7\",\"severity\":\"major\",\"source_quote\":\"If I as a father am not drawn to my children, like Christ is to us, is it not sin?\",\"suggested_fix\":\"Replace «не испытываю влечения к своим детям» with «не чувствую привязанности к своим детям» to avoid suggesting physical or sexual attraction.\",\"translation_quote\":\"Если я, будучи отцом, не испытываю влечения к своим детям, как Христос — к нам, разве это не грех?\"},{\"location\":\"Paragraph 3\",\"severity\":\"minor\",\"source_quote\":\"they were so smitten so that not one escaped\",\"suggested_fix\":\"Replace «никто не спасся» with «никто не уцелел» or «никто не избежал гибели» to convey that no enemy escaped.\",\"translation_quote\":\"они были так поражены, что никто не спасся\"}],\"findings_complete\":true,\"passed\":false,\"score\":93}",
+    "content_bytes": 1026,
+    "content_evidence_truncated": false,
+    "content_sha256": "4e780e3cb3d5c41aab32416c632c87e223985b832e035ab17bac09f7077f1ea9",
+    "finish_reason": "stop",
+    "model": "gpt-6-luna",
+    "outcome": "structured_response",
+    "provider_failure": null,
+    "usage": {
+      "completion_tokens": 923,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 697,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 6453,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 5350,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 7376
+    }
+  },
+  "review_attempts": 1,
+  "stage": "review1",
+  "translation_attempts": 1
+}

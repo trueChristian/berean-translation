@@ -1,0 +1,32 @@
+{
+  "received_at": "2027-01-02T13:06:09+00:00",
+  "response": {
+    "content": "{\"findings\":[{\"location\":\"Paragraph beginning “Όμως αμαρτία μπορεί…”\",\"severity\":\"major\",\"source_quote\":\"“If I as a father am not drawn to my children, like Christ is to us, is it not sin?”\",\"suggested_fix\":\"Replace “δεν νιώθω έλξη προς τα παιδιά μου” with “δεν αισθάνομαι κοντά στα παιδιά μου” to convey emotional closeness without suggesting sexual attraction.\",\"translation_quote\":\"“Αν εγώ, ως πατέρας, δεν νιώθω έλξη προς τα παιδιά μου, όπως ο Χριστός προς εμάς, δεν είναι αυτό αμαρτία;”\"},{\"location\":\"Paragraph beginning “Πιστεύουμε πραγματικά…”\",\"severity\":\"major\",\"source_quote\":\"“For the wages of sin is death …” (Ro. 8:23)\",\"suggested_fix\":\"Correct the reference to “(Ρωμ. 6:23)” while retaining the translated quotation.\",\"translation_quote\":\"“Επειδή ο μισθός της αμαρτίας είναι θάνατος …” (Ρωμ. 8:23)\"},{\"location\":\"Paragraph beginning “Τι έκανε την πίστη…”\",\"severity\":\"minor\",\"source_quote\":\"“What did faith in God cause the children of Israel to do?”\",\"suggested_fix\":\"Change the question to “Τι έκανε η πίστη των Ισραηλιτών στον Θεό να κάνουν;”\",\"translation_quote\":\"“Τι έκανε την πίστη των Ισραηλιτών στον Θεό να κάνουν;”\"}],\"findings_complete\":true,\"passed\":false,\"score\":90}",
+    "content_bytes": 1570,
+    "content_evidence_truncated": false,
+    "content_sha256": "501baa5bea562dadd2aae7b087d209d41370051f345f0ba5798f44c08d6fd1ff",
+    "finish_reason": "stop",
+    "model": "gpt-6-luna",
+    "outcome": "structured_response",
+    "provider_failure": null,
+    "usage": {
+      "completion_tokens": 811,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 451,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 7568,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 6465,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 8379
+    }
+  },
+  "review_attempts": 1,
+  "stage": "review1",
+  "translation_attempts": 1
+}

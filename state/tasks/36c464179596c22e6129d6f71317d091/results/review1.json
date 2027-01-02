@@ -1,0 +1,52 @@
+{
+  "provenance": {
+    "model": "gpt-6-luna",
+    "request_id": "5bda6d21-b12c-4b4d-b21b-20b408bce1d9",
+    "response_id": "chatcmpl-F1srWTWxK5RgegAKpqEMBzlZqJpDo",
+    "usage": {
+      "completion_tokens": 1182,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 797,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 13442,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 12339,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 14624
+    }
+  },
+  "received_at": "2027-01-02T13:06:02+00:00",
+  "result": {
+    "findings": [
+      {
+        "location": "Absatz beginnend mit „Ja, es verstrickt Millionen“",
+        "severity": "major",
+        "source_quote": "“Awake to righteousness, and sin not.” (1 Co 15:34)",
+        "suggested_fix": "<em>„Erwacht zur Gerechtigkeit und sündigt nicht.“</em> (1. Kor. 15,34)",
+        "translation_quote": "„Werdet rechtschaffen nüchtern und sündigt nicht.“ (1. Kor. 15,34)"
+      },
+      {
+        "location": "Absatz beginnend mit „Können wir nicht ehrlich darauf schauen“",
+        "severity": "major",
+        "source_quote": "“let us run with patience the race that is set before us.” (He 12:1)",
+        "suggested_fix": "<em>„… und mit Ausdauer den Wettlauf laufen, der vor uns liegt.“</em> (Hebr. 12,1)",
+        "translation_quote": "„… und mit Ausdauer laufen in dem Kampf, der vor uns liegt.“ (Hebr. 12,1)"
+      },
+      {
+        "location": "Absatz beginnend mit „Sollten wir einfach versuchen, dieses Ungeheuer zu zähmen?“",
+        "severity": "major",
+        "source_quote": "“make not provision for the flesh, to fulfil the lusts thereof.” (Ro 13:14)",
+        "suggested_fix": "<em>„… treibt nicht Vorsorge für das Fleisch, um seine Begierden zu erfüllen.“</em> (Röm. 13,14)",
+        "translation_quote": "„… treibt nicht Vorsorge für das Fleisch, dass Begierden wach werden.“ (Röm. 13,14)"
+      }
+    ],
+    "findings_complete": true,
+    "passed": false,
+    "score": 90
+  }
+}

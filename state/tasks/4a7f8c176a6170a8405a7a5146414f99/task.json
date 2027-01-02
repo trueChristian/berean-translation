@@ -5,7 +5,6 @@
   "autonomous_recovery": false,
   "base_html_sha256": null,
   "base_metadata_sha256": null,
-  "batch": "0e8f83001e384156bacfb86f65ea0569",
   "campaign": "auto-7f0add8bfa4ecf4ec6308491de7831ded60fcebf1cb236c30e037d82d1553f61",
   "created_at": "2026-12-04T12:38:24+00:00",
   "events": [
@@ -28,10 +27,46 @@
         },
         "total_tokens": 4761
       }
+    },
+    {
+      "model": "gpt-6-luna",
+      "stage": "review1",
+      "usage": {
+        "completion_tokens": 908,
+        "completion_tokens_details": {
+          "accepted_prediction_tokens": 0,
+          "audio_tokens": 0,
+          "reasoning_tokens": 723,
+          "rejected_prediction_tokens": 0
+        },
+        "prompt_tokens": 5057,
+        "prompt_tokens_details": {
+          "audio_tokens": 0,
+          "cache_write_tokens": 3954,
+          "cached_tokens": 1100
+        },
+        "total_tokens": 5965
+      }
     }
   ],
   "failure_kind": "structured_response",
-  "findings": [],
+  "findings": [
+    {
+      "location": "title",
+      "severity": "minor",
+      "source_quote": "The Longing Prayers of a Sister",
+      "suggested_fix": "Le preghiere struggenti di una sorella",
+      "translation_quote": "Le preghiere ardenti di una sorella"
+    },
+    {
+      "location": "Witness paragraph",
+      "severity": "minor",
+      "source_quote": "with a special heart toward lost family members as Paul had for his lost Jewish brethren",
+      "suggested_fix": "con un’attenzione speciale per i familiari non credenti, come quella che Paolo aveva per i suoi fratelli ebrei non credenti",
+      "translation_quote": "con un’attenzione speciale per i familiari perduti, come Paolo l’aveva per i suoi fratelli ebrei perduti"
+    }
+  ],
+  "finished_at": "2027-01-02T13:06:10+00:00",
   "id": "4a7f8c176a6170a8405a7a5146414f99",
   "issue_id": "3fba45ba-eb36-49bf-9272-4767bc5087d3",
   "language": "ita",
@@ -120,9 +155,11 @@
     }
   },
   "protected": false,
+  "quality_score": 97,
   "rejection_reason": "Audit the full candidate against the authoritative English and substantiate each finding",
   "review_attempts": 1,
   "review_model": "gpt-6-luna",
+  "review_model_actual": "gpt-6-luna",
   "source_snapshot": "state/sources/427161f44aa888975c25142df8cdab35a4b3b73c774692283cf6f100c38e973f.json",
   "stage": "review1",
   "stage_budget": {
@@ -138,7 +175,7 @@
     "total_reserved_usd": 0.087799,
     "version": 1
   },
-  "status": "in_batch",
+  "status": "complete",
   "translation_attempts": 1,
   "translation_key": "650b89b53c80d3abfeaca25830a5a1c2595c5345889aaf56e3f5539436e48949",
   "translation_model_actual": "gpt-6-luna"

@@ -1,0 +1,21 @@
+{
+  "findings": [
+    {
+      "location": "title",
+      "severity": "minor",
+      "source_quote": "The Longing Prayers of a Sister",
+      "suggested_fix": "Le preghiere struggenti di una sorella",
+      "translation_quote": "Le preghiere ardenti di una sorella"
+    },
+    {
+      "location": "Witness paragraph",
+      "severity": "minor",
+      "source_quote": "with a special heart toward lost family members as Paul had for his lost Jewish brethren",
+      "suggested_fix": "con un’attenzione speciale per i familiari non credenti, come quella che Paolo aveva per i suoi fratelli ebrei non credenti",
+      "translation_quote": "con un’attenzione speciale per i familiari perduti, come Paolo l’aveva per i suoi fratelli ebrei perduti"
+    }
+  ],
+  "outcome": "quality_pass",
+  "reason": null,
+  "stage": "review1"
+}

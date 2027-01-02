@@ -1,0 +1,14 @@
+{
+  "findings": [
+    {
+      "location": "HTML, poem, stanza beginning «Благочестивая женщина не следует…», line 3",
+      "severity": "minor",
+      "source_quote": "And yet, compared to those who do, she is exceeding fair;",
+      "suggested_fix": "И всё же она прекраснее тех, кто так поступает;",
+      "translation_quote": "И всё же рядом с такими женщинами она необычайно прекрасна;"
+    }
+  ],
+  "outcome": "complete",
+  "reason": null,
+  "stage": "terminal"
+}

@@ -1,0 +1,21 @@
+{
+  "findings": [
+    {
+      "location": "Houses, paragraph beginning “As we lived among our people”",
+      "severity": "major",
+      "source_quote": "“He is the only choice we felt clear with at this time from among the men who are in leadership roles.”",
+      "suggested_fix": "«Entre los hombres que ocupan puestos de liderazgo, es el único que tenemos claro que debe ser ordenado en este momento.»",
+      "translation_quote": "«Entre los hombres que ocupan puestos de liderazgo, es el único en quien sentimos que podemos confiar plenamente en este momento.»"
+    },
+    {
+      "location": "Hopes, paragraph beginning “Here then is my dream”",
+      "severity": "major",
+      "source_quote": "“we could distribute 100 of these NT tape sets without difficulty in the villages within fifteen miles of Bunbon.”",
+      "suggested_fix": "«podríamos distribuir sin dificultad 100 juegos de estas cintas del Nuevo Testamento en las aldeas situadas a menos de quince millas de Bunbon.»",
+      "translation_quote": "«podríamos distribuir sin dificultad 100 juegos de estas cintas del Nuevo Testamento en las aldeas situadas a quince millas de Bunbon.»"
+    }
+  ],
+  "outcome": "quality_rejection",
+  "reason": null,
+  "stage": "review1"
+}

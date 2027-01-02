@@ -1,0 +1,32 @@
+{
+  "received_at": "2027-01-02T13:06:01+00:00",
+  "response": {
+    "content": "{\"findings\":[{\"location\":\"Diktens andra strof, sista raden\",\"severity\":\"minor\",\"source_quote\":\"Oh, costly valor never won!\",\"suggested_fix\":\"Å, den kostsamma tapperhet jag aldrig vann!\",\"translation_quote\":\"Å, den dyrbara tapperhet jag aldrig vann!\"}],\"findings_complete\":true,\"passed\":true,\"score\":98}",
+    "content_bytes": 304,
+    "content_evidence_truncated": false,
+    "content_sha256": "5f5a4762787a9072e5ac0b02c81bd7263cf20433847708e769450a1871e423af",
+    "finish_reason": "stop",
+    "model": "gpt-6-luna",
+    "outcome": "structured_response",
+    "provider_failure": null,
+    "usage": {
+      "completion_tokens": 518,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 424,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 1531,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 428,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 2049
+    }
+  },
+  "review_attempts": 1,
+  "stage": "review1",
+  "translation_attempts": 1
+}

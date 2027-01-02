@@ -1,0 +1,14 @@
+{
+  "findings": [
+    {
+      "location": "Poem, final stanza, first line",
+      "severity": "major",
+      "source_quote": "What couldn’t we do",
+      "suggested_fix": "Ni mambo gani ambayo tusingeweza kufanya",
+      "translation_quote": "Sisi tungeweza kufanya nini"
+    }
+  ],
+  "outcome": "quality_rejection",
+  "reason": null,
+  "stage": "review1"
+}

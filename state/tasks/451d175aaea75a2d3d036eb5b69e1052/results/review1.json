@@ -1,0 +1,38 @@
+{
+  "provenance": {
+    "model": "gpt-6-luna",
+    "request_id": "7245b218-caec-4524-8558-ae73e29f4b3f",
+    "response_id": "chatcmpl-F1srj1kLOoBMhAKV1ffq2Rdc68Z89",
+    "usage": {
+      "completion_tokens": 697,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 567,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 6722,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 5619,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 7419
+    }
+  },
+  "received_at": "2027-01-02T13:06:08+00:00",
+  "result": {
+    "findings": [
+      {
+        "location": "Romans 13 passage, quotation of 1 Corinthians 4:2",
+        "severity": "minor",
+        "source_quote": "Moreover it is required in stewards, that a man be found faithful",
+        "suggested_fix": "Tena, kinachotakiwa kwa mawakili ni kwamba mtu aonekane kuwa mwaminifu",
+        "translation_quote": "Hapo tena inayohitajiwa katika mawakili, ndiyo mtu aonekane kuwa mwaminifu"
+      }
+    ],
+    "findings_complete": true,
+    "passed": true,
+    "score": 98
+  }
+}

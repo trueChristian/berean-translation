@@ -1,0 +1,21 @@
+{
+  "findings": [
+    {
+      "location": "Opening quotation, Psalm 61:1–2",
+      "severity": "major",
+      "source_quote": "“when my heart is overwhelmed”",
+      "suggested_fix": "Replace «όταν η καρδιά μου λιποθυμεί» with «όταν η καρδιά μου καταβάλλεται» to convey being overwhelmed rather than fainting.",
+      "translation_quote": "«όταν η καρδιά μου λιποθυμεί»"
+    },
+    {
+      "location": "Title",
+      "severity": "minor",
+      "source_quote": "The Longing Prayers of a Sister",
+      "suggested_fix": "Consider «Οι προσευχές μιας αδελφής γεμάτες λαχτάρα» to express that the prayers themselves voice longing.",
+      "translation_quote": "Οι λαχτάρες στις προσευχές μιας αδελφής"
+    }
+  ],
+  "outcome": "quality_rejection",
+  "reason": null,
+  "stage": "review1"
+}

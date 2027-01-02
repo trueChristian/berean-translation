@@ -1,0 +1,38 @@
+{
+  "provenance": {
+    "model": "gpt-6-luna",
+    "request_id": "ae4ca4f8-ad7c-4f77-abf1-cec2aeeddf50",
+    "response_id": "chatcmpl-F1ssYnYtXzWu3G5zqi45ZtDu92cEf",
+    "usage": {
+      "completion_tokens": 505,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 413,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 4921,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 3818,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 5426
+    }
+  },
+  "received_at": "2027-01-02T13:06:03+00:00",
+  "result": {
+    "findings": [
+      {
+        "location": "Paragraph 6",
+        "severity": "minor",
+        "source_quote": "Our perspective makes a world of difference.",
+        "suggested_fix": "ہمارا نقطۂ نظر بہت بڑا فرق پیدا کرتا ہے۔",
+        "translation_quote": "ہمارا نقطۂ نظر دنیا بھر کا فرق پیدا کرتا ہے۔"
+      }
+    ],
+    "findings_complete": true,
+    "passed": true,
+    "score": 98
+  }
+}

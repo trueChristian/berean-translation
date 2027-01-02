@@ -1,0 +1,45 @@
+{
+  "provenance": {
+    "model": "gpt-6-luna",
+    "request_id": "bc2aa8cc-2bbb-410f-a0a2-7ae432fec753",
+    "response_id": "chatcmpl-F1srqVPNRohov2MuikWv4OnoabIux",
+    "usage": {
+      "completion_tokens": 846,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 648,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 5886,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 4783,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 6732
+    }
+  },
+  "received_at": "2027-01-02T13:06:03+00:00",
+  "result": {
+    "findings": [
+      {
+        "location": "Opening quotation, Psalm 61:1–2",
+        "severity": "major",
+        "source_quote": "“when my heart is overwhelmed”",
+        "suggested_fix": "Replace «όταν η καρδιά μου λιποθυμεί» with «όταν η καρδιά μου καταβάλλεται» to convey being overwhelmed rather than fainting.",
+        "translation_quote": "«όταν η καρδιά μου λιποθυμεί»"
+      },
+      {
+        "location": "Title",
+        "severity": "minor",
+        "source_quote": "The Longing Prayers of a Sister",
+        "suggested_fix": "Consider «Οι προσευχές μιας αδελφής γεμάτες λαχτάρα» to express that the prayers themselves voice longing.",
+        "translation_quote": "Οι λαχτάρες στις προσευχές μιας αδελφής"
+      }
+    ],
+    "findings_complete": true,
+    "passed": false,
+    "score": 93
+  }
+}

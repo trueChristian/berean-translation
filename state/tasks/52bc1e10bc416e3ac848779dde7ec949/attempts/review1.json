@@ -1,0 +1,32 @@
+{
+  "received_at": "2027-01-02T13:06:10+00:00",
+  "response": {
+    "content": "{\"findings\":[{\"location\":\"Poem, stanza 1\",\"severity\":\"minor\",\"source_quote\":\"Had got into his shell,\",\"suggested_fix\":\"Die in zijn schelp terechtgekomen was,\",\"translation_quote\":\"Was geraakt in zijn schelp,\"}],\"findings_complete\":true,\"passed\":true,\"score\":98}",
+    "content_bytes": 261,
+    "content_evidence_truncated": false,
+    "content_sha256": "8a325b9ca99fb364a856a61adb8e73938fa1f8da245b2839a10c1707f54478cb",
+    "finish_reason": "stop",
+    "model": "gpt-6-luna",
+    "outcome": "structured_response",
+    "provider_failure": null,
+    "usage": {
+      "completion_tokens": 932,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 845,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 2182,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 1079,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 3114
+    }
+  },
+  "review_attempts": 1,
+  "stage": "review1",
+  "translation_attempts": 1
+}

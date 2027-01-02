@@ -1,0 +1,28 @@
+{
+  "findings": [
+    {
+      "location": "Paragraph 1",
+      "severity": "minor",
+      "source_quote": "“ingratitude is a root of many horrible sins”",
+      "suggested_fix": "Change «utakknemlighet er roten til mange fryktelige synder» to «utakknemlighet er en rot til mange fryktelige synder» to preserve that it is one root, not the only root.",
+      "translation_quote": "«utakknemlighet er roten til mange fryktelige synder»"
+    },
+    {
+      "location": "Paragraph 3",
+      "severity": "major",
+      "source_quote": "“In everything give thanks.” (I Thessalonians 5:18)",
+      "suggested_fix": "Replace «Takk for alt» with «Takk under alle forhold» to preserve the instruction to give thanks in every circumstance.",
+      "translation_quote": "«Takk for alt.» (1. Tessaloniker 5:18)"
+    },
+    {
+      "location": "Paragraph 10",
+      "severity": "minor",
+      "source_quote": "“your resolutions”",
+      "suggested_fix": "Replace «nyttårsforsettene dine» with «forsettene dine»; the source does not specify New Year’s resolutions.",
+      "translation_quote": "«nyttårsforsettene dine»"
+    }
+  ],
+  "outcome": "quality_rejection",
+  "reason": null,
+  "stage": "review1"
+}

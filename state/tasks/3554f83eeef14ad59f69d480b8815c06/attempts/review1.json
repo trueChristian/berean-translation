@@ -1,0 +1,32 @@
+{
+  "received_at": "2027-01-02T13:06:01+00:00",
+  "response": {
+    "content": "{\"findings\":[{\"location\":\"Houses, paragraph beginning “As we lived among our people”\",\"severity\":\"major\",\"source_quote\":\"“He is the only choice we felt clear with at this time from among the men who are in leadership roles.”\",\"suggested_fix\":\"«Entre los hombres que ocupan puestos de liderazgo, es el único que tenemos claro que debe ser ordenado en este momento.»\",\"translation_quote\":\"«Entre los hombres que ocupan puestos de liderazgo, es el único en quien sentimos que podemos confiar plenamente en este momento.»\"},{\"location\":\"Hopes, paragraph beginning “Here then is my dream”\",\"severity\":\"major\",\"source_quote\":\"“we could distribute 100 of these NT tape sets without difficulty in the villages within fifteen miles of Bunbon.”\",\"suggested_fix\":\"«podríamos distribuir sin dificultad 100 juegos de estas cintas del Nuevo Testamento en las aldeas situadas a menos de quince millas de Bunbon.»\",\"translation_quote\":\"«podríamos distribuir sin dificultad 100 juegos de estas cintas del Nuevo Testamento en las aldeas situadas a quince millas de Bunbon.»\"}],\"findings_complete\":true,\"passed\":false,\"score\":92}",
+    "content_bytes": 1138,
+    "content_evidence_truncated": false,
+    "content_sha256": "1a85838e1473d659aa1127e135e2e8163632c8c734241383c133f0c71c4afcff",
+    "finish_reason": "stop",
+    "model": "gpt-6-luna",
+    "outcome": "structured_response",
+    "provider_failure": null,
+    "usage": {
+      "completion_tokens": 840,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 573,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 10864,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 9761,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 11704
+    }
+  },
+  "review_attempts": 1,
+  "stage": "review1",
+  "translation_attempts": 1
+}

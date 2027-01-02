@@ -1,0 +1,32 @@
+{
+  "received_at": "2027-01-02T13:06:08+00:00",
+  "response": {
+    "content": "{\"findings\":[{\"location\":\"HTML, paragraph beginning “לא יעצרו אותי…”\",\"severity\":\"minor\",\"source_quote\":\"people will not disillusion me\",\"suggested_fix\":\"Replace “אנשים לא יפיחו בי אכזבה” with “אנשים לא יגרמו לי להתפכח מאשליותיי” for a more idiomatic rendering.\",\"translation_quote\":\"אנשים לא יפיחו בי אכזבה\"}],\"findings_complete\":true,\"passed\":true,\"score\":99}",
+    "content_bytes": 453,
+    "content_evidence_truncated": false,
+    "content_sha256": "8c1a46ec1cf6faa966cad3a1b27797cf42ab0c08db2d66c93b9345c1182c255f",
+    "finish_reason": "stop",
+    "model": "gpt-6-luna",
+    "outcome": "structured_response",
+    "provider_failure": null,
+    "usage": {
+      "completion_tokens": 729,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 604,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 2673,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 1570,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 3402
+    }
+  },
+  "review_attempts": 1,
+  "stage": "review1",
+  "translation_attempts": 1
+}

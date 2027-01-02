@@ -1,0 +1,32 @@
+{
+  "received_at": "2027-01-02T13:06:07+00:00",
+  "response": {
+    "content": "{\"findings\":[{\"location\":\"Article HTML, paragraph beginning “Help me to assume…”\",\"severity\":\"minor\",\"source_quote\":\"“Help me to assume the very best about my husband”\",\"suggested_fix\":\"Replace “להניח את הטוב ביותר על בעלי” with “לייחס לבעלי את הכוונות הטובות ביותר” to convey assuming the best about him idiomatically.\",\"translation_quote\":\"“עזור לי להניח את הטוב ביותר על בעלי”\"}],\"findings_complete\":true,\"passed\":true,\"score\":98}",
+    "content_bytes": 535,
+    "content_evidence_truncated": false,
+    "content_sha256": "d2faef56ffebe2acbeef61da93e01f866714a97b17cf58fb18f00b5858187f67",
+    "finish_reason": "stop",
+    "model": "gpt-6-luna",
+    "outcome": "structured_response",
+    "provider_failure": null,
+    "usage": {
+      "completion_tokens": 1113,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 980,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 5107,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 4004,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 6220
+    }
+  },
+  "review_attempts": 1,
+  "stage": "review1",
+  "translation_attempts": 1
+}

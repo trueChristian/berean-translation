@@ -5,7 +5,6 @@
   "autonomous_recovery": false,
   "base_html_sha256": null,
   "base_metadata_sha256": null,
-  "batch": "0e8f83001e384156bacfb86f65ea0569",
   "campaign": "auto-7f0add8bfa4ecf4ec6308491de7831ded60fcebf1cb236c30e037d82d1553f61",
   "created_at": "2026-12-04T12:38:24+00:00",
   "events": [
@@ -28,10 +27,52 @@
         },
         "total_tokens": 5058
       }
+    },
+    {
+      "model": "gpt-6-luna",
+      "stage": "review1",
+      "usage": {
+        "completion_tokens": 194,
+        "completion_tokens_details": {
+          "accepted_prediction_tokens": 0,
+          "audio_tokens": 0,
+          "reasoning_tokens": 0,
+          "rejected_prediction_tokens": 0
+        },
+        "prompt_tokens": 5412,
+        "prompt_tokens_details": {
+          "audio_tokens": 0,
+          "cache_write_tokens": 4309,
+          "cached_tokens": 1100
+        },
+        "total_tokens": 5606
+      }
     }
   ],
   "failure_kind": "structured_response",
-  "findings": [],
+  "findings": [
+    {
+      "location": "Image alt text",
+      "severity": "major",
+      "source_quote": "A burdened traveler stands before a doorway marked THE LAW.",
+      "suggested_fix": "En tyngd av bördor står framför en dörr märkt LAGEN.",
+      "translation_quote": "En tyngd av bördor står framför en dörr märkt LAGEN."
+    },
+    {
+      "location": "First paragraph, sentence 2",
+      "severity": "minor",
+      "source_quote": "and it is only Jesus who pleases Him.",
+      "suggested_fix": "... och det är endast Jesus som behagar honom.",
+      "translation_quote": "... och det är endast Jesus som behagar honom."
+    },
+    {
+      "location": "First paragraph, sentence 3",
+      "severity": "minor",
+      "source_quote": "He is well pleased.",
+      "suggested_fix": "... är han mycket nöjd.",
+      "translation_quote": "... är han välbehaglig."
+    }
+  ],
   "id": "4258a19f99ed93b2dc5576b7c57c50c4",
   "issue_id": "3fba45ba-eb36-49bf-9272-4767bc5087d3",
   "language": "swe",
@@ -120,11 +161,13 @@
     }
   },
   "protected": false,
+  "quality_score": 89,
   "rejection_reason": "Audit the full candidate against the authoritative English and substantiate each finding",
   "review_attempts": 1,
   "review_model": "gpt-6-luna",
+  "review_model_actual": "gpt-6-luna",
   "source_snapshot": "state/sources/0bc568b39cf8713168e22e40a6fa8561a0855b93df690a47890a2d7ca72fd848.json",
-  "stage": "review1",
+  "stage": "correct",
   "stage_budget": {
     "initial_stage": "translate",
     "max_candidate_bytes": 120000,
@@ -138,7 +181,7 @@
     "total_reserved_usd": 0.087781,
     "version": 1
   },
-  "status": "in_batch",
+  "status": "queued",
   "translation_attempts": 1,
   "translation_key": "d2cc37273a0aae29ffa6fd3a18d71c5e934aaff8e4a1a088bc2a5442246dee95",
   "translation_model_actual": "gpt-6-luna"

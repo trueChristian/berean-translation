@@ -1,0 +1,38 @@
+{
+  "provenance": {
+    "model": "gpt-6-luna",
+    "request_id": "bdda19a3-20cd-465c-a3a1-b7f8eeeb70d4",
+    "response_id": "chatcmpl-F1srVjN74LUBVPDXH4ANrE7eCbju8",
+    "usage": {
+      "completion_tokens": 528,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 428,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 1545,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 442,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 2073
+    }
+  },
+  "received_at": "2027-01-02T13:06:01+00:00",
+  "result": {
+    "findings": [
+      {
+        "location": "HTML, second poem, fourth line",
+        "severity": "major",
+        "source_quote": "Oh, costly valor never won!",
+        "suggested_fix": "Ee, ushujaa wa gharama kubwa ambao sikuwahi kuupata!",
+        "translation_quote": "Ee, ushujaa wa thamani ambao sikuwahi kuushinda!"
+      }
+    ],
+    "findings_complete": true,
+    "passed": false,
+    "score": 92
+  }
+}

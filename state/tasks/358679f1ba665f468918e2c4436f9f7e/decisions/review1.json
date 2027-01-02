@@ -1,0 +1,21 @@
+{
+  "findings": [
+    {
+      "location": "HTML, poem stanza 1, line 3",
+      "severity": "major",
+      "source_quote": "“The fathers are encouraged, and those alone in life,”",
+      "suggested_fix": "“Die Väter werden angesprochen, ebenso die, die unverheiratet leben,”",
+      "translation_quote": "“Die Väter werden angesprochen, ebenso, wer einsam lebt,”"
+    },
+    {
+      "location": "HTML, poem stanza about teaching children, line 3",
+      "severity": "major",
+      "source_quote": "“When she sits within her house, and when she walks along the way;”",
+      "suggested_fix": "“Wenn sie in ihrem Haus sitzt und wenn sie des Weges geht;”",
+      "translation_quote": "“wenn sie im Haus sitzt und wenn sie unterwegs sind,”"
+    }
+  ],
+  "outcome": "quality_rejection",
+  "reason": null,
+  "stage": "review1"
+}

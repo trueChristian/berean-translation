@@ -1,0 +1,32 @@
+{
+  "received_at": "2027-01-02T13:06:00+00:00",
+  "response": {
+    "content": "{\"findings\":[{\"location\":\"Genesis 50:15–21 quotation\",\"severity\":\"major\",\"source_quote\":\"“to save much people alive”\",\"suggested_fix\":\"Vervang ‘een groot volk in leven te houden’ door ‘veel mensen in leven te houden’ om de betekenis van de gedrukte tekst te behouden.\",\"translation_quote\":\"‘om te doen wat op deze dag gebeurt: een groot volk in leven te houden.’\"}],\"findings_complete\":true,\"passed\":false,\"score\":94}",
+    "content_bytes": 435,
+    "content_evidence_truncated": false,
+    "content_sha256": "3925d8980d1e0e026e6fbf6e0f9d86b25c53a2d8e42537da7fd8cf7c54ce33e7",
+    "finish_reason": "stop",
+    "model": "gpt-6-luna",
+    "outcome": "structured_response",
+    "provider_failure": null,
+    "usage": {
+      "completion_tokens": 800,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 676,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 8898,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 7795,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 9698
+    }
+  },
+  "review_attempts": 1,
+  "stage": "review1",
+  "translation_attempts": 1
+}

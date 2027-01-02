@@ -1,0 +1,38 @@
+{
+  "provenance": {
+    "model": "gpt-6-luna",
+    "request_id": "ae4a1cdd-f088-4bc6-bf90-c0e795214a64",
+    "response_id": "chatcmpl-F1srVg1d2YDhTQ4rRaEAMAjfOAttA",
+    "usage": {
+      "completion_tokens": 1045,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 937,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 10501,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 9398,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 11546
+    }
+  },
+  "received_at": "2027-01-02T13:05:59+00:00",
+  "result": {
+    "findings": [
+      {
+        "location": "HTML, paragraph beginning „Weißt du, dass du dein Leben…“",
+        "severity": "minor",
+        "source_quote": "Time you can make a phone call.",
+        "suggested_fix": "Replace „Du kannst einen Anruf machen.“ with „Du kannst einen Anruf tätigen.“",
+        "translation_quote": "Du kannst einen Anruf machen."
+      }
+    ],
+    "findings_complete": true,
+    "passed": true,
+    "score": 99
+  }
+}

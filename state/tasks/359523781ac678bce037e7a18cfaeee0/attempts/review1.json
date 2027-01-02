@@ -1,0 +1,32 @@
+{
+  "received_at": "2027-01-02T13:06:01+00:00",
+  "response": {
+    "content": "{\"findings\":[{\"location\":\"Kutipan Efesus 5:15-18 dan paragraf yang mengutipnya kembali\",\"severity\":\"minor\",\"source_quote\":\"“be not drunk with wine, wherein is excess”\",\"suggested_fix\":\"Ganti “karena hal itu menimbulkan hawa nafsu” pada kedua kemunculannya dengan “karena hal itu mengarah pada hidup yang berlebihan” agar makna excess/debauchery tidak dipersempit menjadi hawa nafsu.\",\"translation_quote\":\"“janganlah kamu mabuk oleh anggur, karena hal itu menimbulkan hawa nafsu”\"}],\"findings_complete\":true,\"passed\":true,\"score\":97}",
+    "content_bytes": 548,
+    "content_evidence_truncated": false,
+    "content_sha256": "d1975539ba694416135812909c0e8232d53e2c2c4581fa8c9a9904b33f5e1dc3",
+    "finish_reason": "stop",
+    "model": "gpt-6-luna",
+    "outcome": "structured_response",
+    "provider_failure": null,
+    "usage": {
+      "completion_tokens": 751,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 587,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 9135,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 8032,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 9886
+    }
+  },
+  "review_attempts": 1,
+  "stage": "review1",
+  "translation_attempts": 1
+}

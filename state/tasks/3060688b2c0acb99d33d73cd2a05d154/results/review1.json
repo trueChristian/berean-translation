@@ -1,0 +1,38 @@
+{
+  "provenance": {
+    "model": "gpt-6-luna",
+    "request_id": "a433f827-763e-40b5-b6c2-aacd7b048f05",
+    "response_id": "chatcmpl-F1srWrUZpMLEh3GQOiOnIWvv4K4JD",
+    "usage": {
+      "completion_tokens": 398,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 323,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 2383,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 1280,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 2781
+    }
+  },
+  "received_at": "2027-01-02T13:05:59+00:00",
+  "result": {
+    "findings": [
+      {
+        "location": "title",
+        "severity": "minor",
+        "source_quote": "The Christian’s Bill of Rights",
+        "suggested_fix": "La carta de derechos del cristiano",
+        "translation_quote": "La declaración de derechos de los cristianos"
+      }
+    ],
+    "findings_complete": true,
+    "passed": true,
+    "score": 98
+  }
+}

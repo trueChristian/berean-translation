@@ -1,0 +1,21 @@
+{
+  "findings": [
+    {
+      "location": "Paragraph 7",
+      "severity": "major",
+      "source_quote": "If I as a father am not drawn to my children, like Christ is to us, is it not sin?",
+      "suggested_fix": "Replace «не испытываю влечения к своим детям» with «не чувствую привязанности к своим детям» to avoid suggesting physical or sexual attraction.",
+      "translation_quote": "Если я, будучи отцом, не испытываю влечения к своим детям, как Христос — к нам, разве это не грех?"
+    },
+    {
+      "location": "Paragraph 3",
+      "severity": "minor",
+      "source_quote": "they were so smitten so that not one escaped",
+      "suggested_fix": "Replace «никто не спасся» with «никто не уцелел» or «никто не избежал гибели» to convey that no enemy escaped.",
+      "translation_quote": "они были так поражены, что никто не спасся"
+    }
+  ],
+  "outcome": "quality_rejection",
+  "reason": null,
+  "stage": "review1"
+}

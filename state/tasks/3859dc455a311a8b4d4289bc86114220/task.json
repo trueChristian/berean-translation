@@ -5,7 +5,6 @@
   "autonomous_recovery": false,
   "base_html_sha256": null,
   "base_metadata_sha256": null,
-  "batch": "0e8f83001e384156bacfb86f65ea0569",
   "campaign": "auto-7f0add8bfa4ecf4ec6308491de7831ded60fcebf1cb236c30e037d82d1553f61",
   "created_at": "2026-12-04T12:38:23+00:00",
   "events": [
@@ -28,10 +27,31 @@
         },
         "total_tokens": 1444
       }
+    },
+    {
+      "model": "gpt-6-luna",
+      "stage": "review1",
+      "usage": {
+        "completion_tokens": 331,
+        "completion_tokens_details": {
+          "accepted_prediction_tokens": 0,
+          "audio_tokens": 0,
+          "reasoning_tokens": 299,
+          "rejected_prediction_tokens": 0
+        },
+        "prompt_tokens": 1540,
+        "prompt_tokens_details": {
+          "audio_tokens": 0,
+          "cache_write_tokens": 437,
+          "cached_tokens": 1100
+        },
+        "total_tokens": 1871
+      }
     }
   ],
   "failure_kind": "structured_response",
   "findings": [],
+  "finished_at": "2027-01-02T13:06:03+00:00",
   "id": "3859dc455a311a8b4d4289bc86114220",
   "issue_id": "366e9292-c1d1-4599-a047-8f440f0b65c0",
   "language": "afr",
@@ -120,9 +140,11 @@
     }
   },
   "protected": false,
+  "quality_score": 100,
   "rejection_reason": "Audit the full candidate against the authoritative English and substantiate each finding",
   "review_attempts": 1,
   "review_model": "gpt-6-luna",
+  "review_model_actual": "gpt-6-luna",
   "source_snapshot": "state/sources/d104c2ff0fbdd22333b377184da3ef544f8d103fc6f6b382c44d824beb1ffed5.json",
   "stage": "review1",
   "stage_budget": {
@@ -138,7 +160,7 @@
     "total_reserved_usd": 0.085745,
     "version": 1
   },
-  "status": "in_batch",
+  "status": "complete",
   "translation_attempts": 1,
   "translation_key": "fec1c6a44b545f2f64e16e56912a449a7f65a7ec82ef215d3207f907f66540c0",
   "translation_model_actual": "gpt-6-luna"

@@ -5,7 +5,6 @@
   "autonomous_recovery": false,
   "base_html_sha256": null,
   "base_metadata_sha256": null,
-  "batch": "0e8f83001e384156bacfb86f65ea0569",
   "campaign": "auto-7f0add8bfa4ecf4ec6308491de7831ded60fcebf1cb236c30e037d82d1553f61",
   "created_at": "2026-12-04T12:38:22+00:00",
   "events": [
@@ -28,10 +27,39 @@
         },
         "total_tokens": 3092
       }
+    },
+    {
+      "model": "gpt-6-luna",
+      "stage": "review1",
+      "usage": {
+        "completion_tokens": 630,
+        "completion_tokens_details": {
+          "accepted_prediction_tokens": 0,
+          "audio_tokens": 0,
+          "reasoning_tokens": 512,
+          "rejected_prediction_tokens": 0
+        },
+        "prompt_tokens": 3344,
+        "prompt_tokens_details": {
+          "audio_tokens": 0,
+          "cache_write_tokens": 2241,
+          "cached_tokens": 1100
+        },
+        "total_tokens": 3974
+      }
     }
   ],
   "failure_kind": "structured_response",
-  "findings": [],
+  "findings": [
+    {
+      "location": "Paragraf 4",
+      "severity": "minor",
+      "source_quote": "“more substance is often found in the worlds’ musical Philosophizers”",
+      "suggested_fix": "Pertimbangkan “para pemikir filosofis dalam musik duniawi” agar “dunia” tidak terbaca sebagai genre musik dunia (world music).",
+      "translation_quote": "“sering kali ada lebih banyak substansi dalam para filsuf musik dunia”"
+    }
+  ],
+  "finished_at": "2027-01-02T13:06:06+00:00",
   "id": "4029cdeeb03aea705079373000439de8",
   "issue_id": "334634f2-e3de-4f67-a9b9-57217f161635",
   "language": "ind",
@@ -120,9 +148,11 @@
     }
   },
   "protected": false,
+  "quality_score": 98,
   "rejection_reason": "Audit the full candidate against the authoritative English and substantiate each finding",
   "review_attempts": 1,
   "review_model": "gpt-6-luna",
+  "review_model_actual": "gpt-6-luna",
   "source_snapshot": "state/sources/5a5496008a9efb1d70e6eb7313c6506cd44a7f7dfd8c09e6735590ba2278a025.json",
   "stage": "review1",
   "stage_budget": {
@@ -138,7 +168,7 @@
     "total_reserved_usd": 0.086899,
     "version": 1
   },
-  "status": "in_batch",
+  "status": "complete",
   "translation_attempts": 1,
   "translation_key": "f900902a3abc666ac1fe04bf89d81d949eac458d9c4e35ee815d931cf2dfb28a",
   "translation_model_actual": "gpt-6-luna"

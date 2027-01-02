@@ -1,0 +1,21 @@
+{
+  "findings": [
+    {
+      "location": "Paragraph beginning “We may have a legalistic bishop”; paragraph beginning “This happens because…”",
+      "severity": "major",
+      "source_quote": "“We may have a legalistic bishop or a legalistic church” and “we will become legalistic”",
+      "suggested_fix": "Replace each instance of חוקי with a term meaning legalistic, such as פורמליסטי or קפדן מבחינה הלכתית, and adjust agreement as needed.",
+      "translation_quote": "“ייתכן שהיה לנו בישוף חוקי או כנסייה חוקית” and “נהיה חוקיים”"
+    },
+    {
+      "location": "Paragraph beginning “The problem is not in the ‘action’”; paragraph beginning “Secondly—and may I add…”; final paragraph",
+      "severity": "minor",
+      "source_quote": "“the ‘re-’ part of reaction”; “neutralize any re-action”; “delivered from re-action”",
+      "suggested_fix": "Make the Hebrew wordplay intelligible and grammatical in each occurrence, for example by explaining that the prefix re- conveys reversal; avoid the malformed form תגובהה.",
+      "translation_quote": "“החלק ״תגובה״” and “<u>תגובה</u>ה”"
+    }
+  ],
+  "outcome": "quality_rejection",
+  "reason": null,
+  "stage": "review1"
+}

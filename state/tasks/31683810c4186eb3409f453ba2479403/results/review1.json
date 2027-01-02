@@ -1,0 +1,38 @@
+{
+  "provenance": {
+    "model": "gpt-6-luna",
+    "request_id": "59c503f6-1ed5-4e4a-99b9-1534d1edf67e",
+    "response_id": "chatcmpl-F1stGnTqY6kdGE7QDafxBZ3FkNoaY",
+    "usage": {
+      "completion_tokens": 891,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 705,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 9344,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 8241,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 10235
+    }
+  },
+  "received_at": "2027-01-02T13:06:00+00:00",
+  "result": {
+    "findings": [
+      {
+        "location": "HTML, second item in the final advice list",
+        "severity": "minor",
+        "source_quote": "Have you ever seen yourself as hopelessly lost, without a single plea before the crucified Lord Jesus?",
+        "suggested_fix": "Sostituire «senza alcuna supplica da rivolgere al Signore Gesù crocifisso» con «senza alcuna difesa da presentare davanti al Signore Gesù crocifisso» per rendere il senso di «plea» come argomento o appello in propria difesa.",
+        "translation_quote": "Ti sei mai visto come irrimediabilmente perduto, senza alcuna supplica da rivolgere al Signore Gesù crocifisso?"
+      }
+    ],
+    "findings_complete": true,
+    "passed": true,
+    "score": 98
+  }
+}

@@ -1,0 +1,14 @@
+{
+  "findings": [
+    {
+      "location": "Изображение, alt-текст",
+      "severity": "minor",
+      "source_quote": "An armored soldier holds a sword and a shield marked with a cross.",
+      "suggested_fix": "Воин в доспехах держит меч и щит с изображением креста.",
+      "translation_quote": "Вооружённый доспехами воин держит меч и щит с изображением креста."
+    }
+  ],
+  "outcome": "quality_pass",
+  "reason": null,
+  "stage": "review1"
+}

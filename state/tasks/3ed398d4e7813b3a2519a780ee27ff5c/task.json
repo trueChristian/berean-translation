@@ -5,7 +5,6 @@
   "autonomous_recovery": false,
   "base_html_sha256": null,
   "base_metadata_sha256": null,
-  "batch": "0e8f83001e384156bacfb86f65ea0569",
   "campaign": "auto-7f0add8bfa4ecf4ec6308491de7831ded60fcebf1cb236c30e037d82d1553f61",
   "created_at": "2026-12-04T12:38:24+00:00",
   "events": [
@@ -28,10 +27,38 @@
         },
         "total_tokens": 5994
       }
+    },
+    {
+      "model": "gpt-6-luna",
+      "stage": "review1",
+      "usage": {
+        "completion_tokens": 723,
+        "completion_tokens_details": {
+          "accepted_prediction_tokens": 0,
+          "audio_tokens": 0,
+          "reasoning_tokens": 575,
+          "rejected_prediction_tokens": 0
+        },
+        "prompt_tokens": 6122,
+        "prompt_tokens_details": {
+          "audio_tokens": 0,
+          "cache_write_tokens": 5019,
+          "cached_tokens": 1100
+        },
+        "total_tokens": 6845
+      }
     }
   ],
   "failure_kind": "structured_response",
-  "findings": [],
+  "findings": [
+    {
+      "location": "HTML, Richmond letter, paragraph beginning “Bid asseblief vir ons gesin”",
+      "severity": "major",
+      "source_quote": "“It might be that we will have to home church. It may be the only safe place to go to church.”",
+      "suggested_fix": "Change the first sentence to “Dit kan wees dat ons dalk tuis kerk sal moet hou.”",
+      "translation_quote": "“Dit kan wees dat ons ’n huisgemeente sal moet vorm. Dit is dalk die enigste veilige plek om kerk toe te gaan.”"
+    }
+  ],
   "id": "3ed398d4e7813b3a2519a780ee27ff5c",
   "issue_id": "3fba45ba-eb36-49bf-9272-4767bc5087d3",
   "language": "afr",
@@ -120,11 +147,13 @@
     }
   },
   "protected": false,
+  "quality_score": 94,
   "rejection_reason": "Audit the full candidate against the authoritative English and substantiate each finding",
   "review_attempts": 1,
   "review_model": "gpt-6-luna",
+  "review_model_actual": "gpt-6-luna",
   "source_snapshot": "state/sources/99c9bd64bbdac1c4fbf3fca2159521cb93fa891adf294852c67d07f200fbe93a.json",
-  "stage": "review1",
+  "stage": "correct",
   "stage_budget": {
     "initial_stage": "translate",
     "max_candidate_bytes": 120000,
@@ -138,7 +167,7 @@
     "total_reserved_usd": 0.088274,
     "version": 1
   },
-  "status": "in_batch",
+  "status": "queued",
   "translation_attempts": 1,
   "translation_key": "e8135eb267903af8d1bef464f7a349ee3910ba428ed25dc777ac554735afb10c",
   "translation_model_actual": "gpt-6-luna"

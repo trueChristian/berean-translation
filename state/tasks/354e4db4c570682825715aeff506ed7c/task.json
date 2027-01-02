@@ -5,7 +5,6 @@
   "autonomous_recovery": false,
   "base_html_sha256": null,
   "base_metadata_sha256": null,
-  "batch": "0e8f83001e384156bacfb86f65ea0569",
   "campaign": "auto-7f0add8bfa4ecf4ec6308491de7831ded60fcebf1cb236c30e037d82d1553f61",
   "created_at": "2026-12-04T12:38:22+00:00",
   "events": [
@@ -28,10 +27,46 @@
         },
         "total_tokens": 4241
       }
+    },
+    {
+      "model": "gpt-6-luna",
+      "stage": "review1",
+      "usage": {
+        "completion_tokens": 884,
+        "completion_tokens_details": {
+          "accepted_prediction_tokens": 0,
+          "audio_tokens": 0,
+          "reasoning_tokens": 670,
+          "rejected_prediction_tokens": 0
+        },
+        "prompt_tokens": 4524,
+        "prompt_tokens_details": {
+          "audio_tokens": 0,
+          "cache_write_tokens": 3421,
+          "cached_tokens": 1100
+        },
+        "total_tokens": 5408
+      }
     }
   ],
   "failure_kind": "structured_response",
-  "findings": [],
+  "findings": [
+    {
+      "location": "Paragraph 8, proposed issue theme",
+      "severity": "minor",
+      "source_quote": "“The heartbeat of the remnant … is to take up the cross of Christ.”",
+      "suggested_fix": "«Ο παλμός του πιστού υπολοίπου … είναι να σηκώνει τον σταυρό του Χριστού».",
+      "translation_quote": "«Ο παλμός της πιστής μειονότητας … είναι να σηκώνει τον σταυρό του Χριστού»."
+    },
+    {
+      "location": "Paragraph 9, article title",
+      "severity": "minor",
+      "source_quote": "Mike Atnip’s article on the “Romans Road”",
+      "suggested_fix": "Το άρθρο του Mike Atnip για τον «Ρωμαϊκό Δρόμο»",
+      "translation_quote": "Το άρθρο του Mike Atnip για τον «Δρόμο προς τη Ρωμαίους»"
+    }
+  ],
+  "finished_at": "2027-01-02T13:06:01+00:00",
   "id": "354e4db4c570682825715aeff506ed7c",
   "issue_id": "366e9292-c1d1-4599-a047-8f440f0b65c0",
   "language": "ell",
@@ -120,9 +155,11 @@
     }
   },
   "protected": false,
+  "quality_score": 97,
   "rejection_reason": "Audit the full candidate against the authoritative English and substantiate each finding",
   "review_attempts": 1,
   "review_model": "gpt-6-luna",
+  "review_model_actual": "gpt-6-luna",
   "source_snapshot": "state/sources/3b543dad2a5d97cc1b8a067e261ca27a5f737269a6a0dc0f71f61d58ebf0cd09.json",
   "stage": "review1",
   "stage_budget": {
@@ -138,7 +175,7 @@
     "total_reserved_usd": 0.087151,
     "version": 1
   },
-  "status": "in_batch",
+  "status": "complete",
   "translation_attempts": 1,
   "translation_key": "b18ab7ab8f014a5d3a7142a8c3160c8d6e114ef4fb4528087a914495b13bb827",
   "translation_model_actual": "gpt-6-luna"

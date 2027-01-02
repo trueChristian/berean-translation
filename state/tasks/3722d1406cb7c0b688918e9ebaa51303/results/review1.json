@@ -1,0 +1,38 @@
+{
+  "provenance": {
+    "model": "gpt-6-luna",
+    "request_id": "8ccc0f37-7ef5-4e58-ab12-3e2664679a26",
+    "response_id": "chatcmpl-F1stg3jmwg1wJp18Pp45BXp0MD9mh",
+    "usage": {
+      "completion_tokens": 625,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 512,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 2689,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 1586,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 3314
+    }
+  },
+  "received_at": "2027-01-02T13:06:02+00:00",
+  "result": {
+    "findings": [
+      {
+        "location": "Изображение, alt-текст",
+        "severity": "minor",
+        "source_quote": "An armored soldier holds a sword and a shield marked with a cross.",
+        "suggested_fix": "Воин в доспехах держит меч и щит с изображением креста.",
+        "translation_quote": "Вооружённый доспехами воин держит меч и щит с изображением креста."
+      }
+    ],
+    "findings_complete": true,
+    "passed": true,
+    "score": 99
+  }
+}

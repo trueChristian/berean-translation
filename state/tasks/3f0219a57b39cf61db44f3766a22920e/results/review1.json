@@ -1,0 +1,59 @@
+{
+  "provenance": {
+    "model": "gpt-6-luna",
+    "request_id": "503b6960-4ce8-4611-a966-cb196b4d8f90",
+    "response_id": "chatcmpl-F1stGjp9BK5lgLsKitlqxmIImi7gk",
+    "usage": {
+      "completion_tokens": 1051,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 652,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 9216,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 8113,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 10267
+    }
+  },
+  "received_at": "2027-01-02T13:06:06+00:00",
+  "result": {
+    "findings": [
+      {
+        "location": "Bildbeskrivning, alt-text",
+        "severity": "minor",
+        "source_quote": "“An illustration of a bent sapling snare”",
+        "suggested_fix": "Ändra till exempelvis ”En illustration av en snara gjord av ett böjt ungt träd”.",
+        "translation_quote": "“En illustration av en snara av en böjd ungträdss planta”"
+      },
+      {
+        "location": "Rubrik före avsnittet om definitionen av reaktion",
+        "severity": "minor",
+        "source_quote": "“Action in reverse”",
+        "suggested_fix": "Använd en idiomatisk rubrik, exempelvis ”Handling baklänges” eller ”Omvänd handling”.",
+        "translation_quote": "“Handling bakvänd”"
+      },
+      {
+        "location": "Avsnittet ”Att undvika reaktion”, första stycket",
+        "severity": "minor",
+        "source_quote": "“The only way to avoid reaction is to be rid of all self.”",
+        "suggested_fix": "Ändra ”bli av med allt jag” till exempelvis ”bli av med allt ego” eller ”bli av med all själviskhet”.",
+        "translation_quote": "“Det enda sättet att undvika reaktion är att bli av med allt jag.”"
+      },
+      {
+        "location": "Citatet från Första Moseboken 50:15–21, första blockcitatet",
+        "severity": "minor",
+        "source_quote": "“forgive the trespass of the servants of the God of thy father”",
+        "suggested_fix": "Förtydliga att det handlar om tjänarna till deras fars Gud, exempelvis: ”förlåt dina bröder, din fars Guds tjänare, deras brott”.",
+        "translation_quote": "“Förlåt nu dina fäders Guds tjänare deras brott, ber vi dig.”"
+      }
+    ],
+    "findings_complete": true,
+    "passed": true,
+    "score": 97
+  }
+}

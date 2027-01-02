@@ -1,0 +1,45 @@
+{
+  "provenance": {
+    "model": "gpt-6-luna",
+    "request_id": "1d2a15df-e5f2-4670-a429-f6d787319330",
+    "response_id": "chatcmpl-F1suBz5mX9HiSIDLD7VRke85DwYI2",
+    "usage": {
+      "completion_tokens": 1228,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 1023,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 10814,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 9711,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 12042
+    }
+  },
+  "received_at": "2027-01-02T13:05:59+00:00",
+  "result": {
+    "findings": [
+      {
+        "location": "Paragraph beginning “Kutokana na dhambi hiyo ya kwanza”",
+        "severity": "major",
+        "source_quote": "“God is with babies and children, but He does not force His will in them”",
+        "suggested_fix": "“Mungu yuko pamoja na watoto wachanga na watoto, lakini halazimishi mapenzi yake juu yao”",
+        "translation_quote": "“Mungu yuko pamoja na watoto wachanga na watoto, lakini hawalazimishi mapenzi yake”"
+      },
+      {
+        "location": "Second quotation attributed to Cyprian",
+        "severity": "minor",
+        "source_quote": "“He has renewed us by the quickening of His blood”",
+        "suggested_fix": "“Ametufanya wapya kwa kutuhuisha kwa damu yake”",
+        "translation_quote": "“Am tufanya wapya kwa kutuhuisha kwa damu yake”"
+      }
+    ],
+    "findings_complete": true,
+    "passed": false,
+    "score": 94
+  }
+}

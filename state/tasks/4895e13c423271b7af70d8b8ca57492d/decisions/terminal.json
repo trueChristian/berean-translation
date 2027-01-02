@@ -1,0 +1,21 @@
+{
+  "findings": [
+    {
+      "location": "Opening paragraph; also paragraph introducing the update and section heading “Holidays”",
+      "severity": "minor",
+      "source_quote": "“Holidays, Houses, Hopes and Horizons!”; “Holidays”",
+      "suggested_fix": "Use “Ferier, hus, håp og horisonter!” and “Ferier” to reflect the family’s time away for rest, not religious holidays.",
+      "translation_quote": "“Høytider, hus, håp og horisonter!”; “Høytider”"
+    },
+    {
+      "location": "Opening paragraph",
+      "severity": "minor",
+      "source_quote": "“the river of pleasure”",
+      "suggested_fix": "Change “gledess elv” to “gledens elv”.",
+      "translation_quote": "“gledess elv”"
+    }
+  ],
+  "outcome": "complete",
+  "reason": null,
+  "stage": "terminal"
+}

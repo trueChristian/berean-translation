@@ -1,0 +1,14 @@
+{
+  "findings": [
+    {
+      "location": "Paragraph beginning « Je ne suis pas un bébé… »",
+      "severity": "minor",
+      "source_quote": "“No one has to call me, remind me, write me”",
+      "suggested_fix": "Replace « de me rappeler à l’ordre » with « de me rappeler les choses » or « de me faire un rappel » to preserve the sense of simply reminding the speaker.",
+      "translation_quote": "« Personne n’a besoin de m’appeler, de me rappeler à l’ordre, de m’écrire »"
+    }
+  ],
+  "outcome": "complete",
+  "reason": null,
+  "stage": "terminal"
+}

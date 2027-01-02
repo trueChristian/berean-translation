@@ -1,0 +1,38 @@
+{
+  "provenance": {
+    "model": "gpt-6-luna",
+    "request_id": "7329830e-d232-4283-9917-a7f60d914c0e",
+    "response_id": "chatcmpl-F1srYlUqiSKjNEx1ynQZSXmNwViVl",
+    "usage": {
+      "completion_tokens": 805,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 680,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 2220,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 1117,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 3025
+    }
+  },
+  "received_at": "2027-01-02T13:06:06+00:00",
+  "result": {
+    "findings": [
+      {
+        "location": "Poem, stanza 6",
+        "severity": "minor",
+        "source_quote": "“And he came to his ultimate / Destiny—stew.”",
+        "suggested_fix": "Consider «og endte til slutt / som gryterett» to make the punchline that he became a stew more idiomatic in Norwegian.",
+        "translation_quote": "«og han nådde til slutt / sin endelige skjebne – som stuing.»"
+      }
+    ],
+    "findings_complete": true,
+    "passed": true,
+    "score": 97
+  }
+}

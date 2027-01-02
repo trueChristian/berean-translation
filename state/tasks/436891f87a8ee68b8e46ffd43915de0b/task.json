@@ -5,7 +5,6 @@
   "autonomous_recovery": false,
   "base_html_sha256": null,
   "base_metadata_sha256": null,
-  "batch": "0e8f83001e384156bacfb86f65ea0569",
   "campaign": "auto-7f0add8bfa4ecf4ec6308491de7831ded60fcebf1cb236c30e037d82d1553f61",
   "created_at": "2026-12-04T12:38:25+00:00",
   "events": [
@@ -28,10 +27,39 @@
         },
         "total_tokens": 9294
       }
+    },
+    {
+      "model": "gpt-6-luna",
+      "stage": "review1",
+      "usage": {
+        "completion_tokens": 1296,
+        "completion_tokens_details": {
+          "accepted_prediction_tokens": 0,
+          "audio_tokens": 0,
+          "reasoning_tokens": 1143,
+          "rejected_prediction_tokens": 0
+        },
+        "prompt_tokens": 9648,
+        "prompt_tokens_details": {
+          "audio_tokens": 0,
+          "cache_write_tokens": 8545,
+          "cached_tokens": 1100
+        },
+        "total_tokens": 10944
+      }
     }
   ],
   "failure_kind": "structured_response",
-  "findings": [],
+  "findings": [
+    {
+      "location": "Paragraph beginning “Recently I had occasion...”",
+      "severity": "minor",
+      "source_quote": "“Pleasant words are as an honeycomb, sweet to the soul, and health to the bones.”",
+      "suggested_fix": "Replace the quotation with: “דברים נעימים הם ככוורת דבש, מתוקים לנפש ומרפא לעצמות.”",
+      "translation_quote": "“נֹעַם אִמְרֵי נֹעַם, דבש לנפש ומרפא לעצם.”"
+    }
+  ],
+  "finished_at": "2027-01-02T13:06:07+00:00",
   "id": "436891f87a8ee68b8e46ffd43915de0b",
   "issue_id": "41c5b6cc-f63c-5044-a15f-dd5847aa3f25",
   "language": "heb",
@@ -120,9 +148,11 @@
     }
   },
   "protected": false,
+  "quality_score": 98,
   "rejection_reason": "Audit the full candidate against the authoritative English and substantiate each finding",
   "review_attempts": 1,
   "review_model": "gpt-6-luna",
+  "review_model_actual": "gpt-6-luna",
   "source_snapshot": "state/sources/2c31c70edae2fa4ec863025f04fb39353500cbd915d3bea0ce7d45fa35b73a30.json",
   "stage": "review1",
   "stage_budget": {
@@ -138,7 +168,7 @@
     "total_reserved_usd": 0.090555,
     "version": 1
   },
-  "status": "in_batch",
+  "status": "complete",
   "translation_attempts": 1,
   "translation_key": "5e0d3d6ab9b28a45a57b919f3ce8b13c4acdcc1fe56454836cdc359e5c2ae7af",
   "translation_model_actual": "gpt-6-luna"

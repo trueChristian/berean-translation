@@ -1,0 +1,45 @@
+{
+  "provenance": {
+    "model": "gpt-6-luna",
+    "request_id": "dba14c01-3e7a-4e01-87de-3cd66c45e1bd",
+    "response_id": "chatcmpl-F1ss7s9rsSy7980KSG4Noiyf5BUpl",
+    "usage": {
+      "completion_tokens": 878,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 688,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 4355,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 3252,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 5233
+    }
+  },
+  "received_at": "2027-01-02T13:06:01+00:00",
+  "result": {
+    "findings": [
+      {
+        "location": "HTML, poem stanza 1, line 3",
+        "severity": "major",
+        "source_quote": "“The fathers are encouraged, and those alone in life,”",
+        "suggested_fix": "“Die Väter werden angesprochen, ebenso die, die unverheiratet leben,”",
+        "translation_quote": "“Die Väter werden angesprochen, ebenso, wer einsam lebt,”"
+      },
+      {
+        "location": "HTML, poem stanza about teaching children, line 3",
+        "severity": "major",
+        "source_quote": "“When she sits within her house, and when she walks along the way;”",
+        "suggested_fix": "“Wenn sie in ihrem Haus sitzt und wenn sie des Weges geht;”",
+        "translation_quote": "“wenn sie im Haus sitzt und wenn sie unterwegs sind,”"
+      }
+    ],
+    "findings_complete": true,
+    "passed": false,
+    "score": 92
+  }
+}

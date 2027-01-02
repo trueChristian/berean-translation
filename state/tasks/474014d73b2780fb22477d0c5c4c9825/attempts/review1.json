@@ -1,0 +1,32 @@
+{
+  "received_at": "2027-01-02T13:06:09+00:00",
+  "response": {
+    "content": "{\"findings\":[{\"location\":\"Poem, final stanza, first line\",\"severity\":\"major\",\"source_quote\":\"What couldn’t we do\",\"suggested_fix\":\"Ni mambo gani ambayo tusingeweza kufanya\",\"translation_quote\":\"Sisi tungeweza kufanya nini\"}],\"findings_complete\":true,\"passed\":false,\"score\":92}",
+    "content_bytes": 278,
+    "content_evidence_truncated": false,
+    "content_sha256": "1868c5caa8a50dcab4acc1151d700821049892f2445d66a264694485aad3c98a",
+    "finish_reason": "stop",
+    "model": "gpt-6-luna",
+    "outcome": "structured_response",
+    "provider_failure": null,
+    "usage": {
+      "completion_tokens": 545,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 463,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 2247,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 1144,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 2792
+    }
+  },
+  "review_attempts": 1,
+  "stage": "review1",
+  "translation_attempts": 1
+}

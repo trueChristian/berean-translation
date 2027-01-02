@@ -1,0 +1,38 @@
+{
+  "provenance": {
+    "model": "gpt-6-luna",
+    "request_id": "fd9a05ce-ec2c-4640-b786-d2c436315448",
+    "response_id": "chatcmpl-F1ssGPST21bIjCd0FgsDtFnPagman",
+    "usage": {
+      "completion_tokens": 431,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 336,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 1684,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 581,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 2115
+    }
+  },
+  "received_at": "2027-01-02T13:06:10+00:00",
+  "result": {
+    "findings": [
+      {
+        "location": "正文第2段",
+        "severity": "minor",
+        "source_quote": "I will keep you posted on its availability.",
+        "suggested_fix": "我会随时告知大家这本书何时可以获得。",
+        "translation_quote": "我会随时告知大家这本书何时可以买到。"
+      }
+    ],
+    "findings_complete": true,
+    "passed": true,
+    "score": 98
+  }
+}

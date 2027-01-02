@@ -1,0 +1,45 @@
+{
+  "provenance": {
+    "model": "gpt-6-luna",
+    "request_id": "c0b186c3-eef7-47c6-8beb-ef74993da432",
+    "response_id": "chatcmpl-F1stIdqPOzm10UZQ9se88K8xIK2kJ",
+    "usage": {
+      "completion_tokens": 962,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 685,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 16054,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 14951,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 17016
+    }
+  },
+  "received_at": "2027-01-02T13:06:09+00:00",
+  "result": {
+    "findings": [
+      {
+        "location": "HTML, opening paragraph",
+        "severity": "major",
+        "source_quote": "“not just a little bit of ‘receiving Jesus as my Savior,’ and then going on to live my own life the way I want”",
+        "suggested_fix": "Η χριστιανική ζωή δεν είναι απλώς «να δεχτώ τον Ιησού ως Σωτήρα μου» και μετά να συνεχίσω να ζω τη δική μου ζωή όπως θέλω.",
+        "translation_quote": "«δέχομαι τον Ιησού ως Σωτήρα μου» για λίγο και μετά συνεχίζω να ζω τη δική μου ζωή όπως θέλω"
+      },
+      {
+        "location": "HTML, paragraph beginning “Λοιπόν, κάποιοι άνθρωποι που γνωρίζω και σώθηκαν”",
+        "severity": "major",
+        "source_quote": "“they felt the conviction of the Holy Spirit when they tried to log back on”",
+        "suggested_fix": "ένιωσαν τον έλεγχο του Αγίου Πνεύματος όταν προσπάθησαν να συνδεθούν ξανά",
+        "translation_quote": "ένιωσαν την πεποίθηση του Αγίου Πνεύματος όταν προσπάθησαν να συνδεθούν ξανά"
+      }
+    ],
+    "findings_complete": true,
+    "passed": false,
+    "score": 92
+  }
+}

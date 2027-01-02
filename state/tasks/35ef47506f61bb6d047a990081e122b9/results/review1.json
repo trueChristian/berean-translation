@@ -1,0 +1,45 @@
+{
+  "provenance": {
+    "model": "gpt-6-luna",
+    "request_id": "06e4d84a-5a16-4b58-aa3b-4bd45814e2a3",
+    "response_id": "chatcmpl-F1ss9TrvfUr7clzfZWsR4L7d8zosm",
+    "usage": {
+      "completion_tokens": 808,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 585,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 2688,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 1585,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 3496
+    }
+  },
+  "received_at": "2027-01-02T13:06:01+00:00",
+  "result": {
+    "findings": [
+      {
+        "location": "Article, paragraph 4",
+        "severity": "major",
+        "source_quote": "“this remote, unreached African tribe”",
+        "suggested_fix": "Replace «ανεπηρέαστη από το ευαγγέλιο» with «που δεν είχε προσεγγιστεί με το ευαγγέλιο» to convey that the tribe had not yet been reached with the gospel.",
+        "translation_quote": "«αυτή την απομακρυσμένη, ανεπηρέαστη από το ευαγγέλιο αφρικανική φυλή»"
+      },
+      {
+        "location": "Article, paragraph 4",
+        "severity": "minor",
+        "source_quote": "“the Lord smote his heart”",
+        "suggested_fix": "Consider «ο Κύριος τον έλεγξε βαθιά» to convey the sense of conviction in this context.",
+        "translation_quote": "«ο Κύριος άγγιξε την καρδιά του»"
+      }
+    ],
+    "findings_complete": true,
+    "passed": false,
+    "score": 92
+  }
+}

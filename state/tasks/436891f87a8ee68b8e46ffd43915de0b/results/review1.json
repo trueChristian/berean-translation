@@ -1,0 +1,38 @@
+{
+  "provenance": {
+    "model": "gpt-6-luna",
+    "request_id": "ec1bc6ad-71f9-4925-ac72-ad586b80798b",
+    "response_id": "chatcmpl-F1srW3cata5aGAbmSPVDLbKTPjlRZ",
+    "usage": {
+      "completion_tokens": 1296,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 1143,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 9648,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 8545,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 10944
+    }
+  },
+  "received_at": "2027-01-02T13:06:07+00:00",
+  "result": {
+    "findings": [
+      {
+        "location": "Paragraph beginning “Recently I had occasion...”",
+        "severity": "minor",
+        "source_quote": "“Pleasant words are as an honeycomb, sweet to the soul, and health to the bones.”",
+        "suggested_fix": "Replace the quotation with: “דברים נעימים הם ככוורת דבש, מתוקים לנפש ומרפא לעצמות.”",
+        "translation_quote": "“נֹעַם אִמְרֵי נֹעַם, דבש לנפש ומרפא לעצם.”"
+      }
+    ],
+    "findings_complete": true,
+    "passed": true,
+    "score": 98
+  }
+}

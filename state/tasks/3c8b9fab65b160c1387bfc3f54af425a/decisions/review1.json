@@ -1,0 +1,21 @@
+{
+  "findings": [
+    {
+      "location": "Article, paragraph beginning “Quando i farisei si formarono come gruppo”",
+      "severity": "major",
+      "source_quote": "They came together as a result of problems, real problems.",
+      "suggested_fix": "Si unirono a causa di problemi, problemi reali.",
+      "translation_quote": "Si unirono in seguito a problemi, problemi reali."
+    },
+    {
+      "location": "Article, paragraphs beginning “La mia preoccupazione e il mio desiderio” and “Terzo — e questo segue da vicino”",
+      "severity": "major",
+      "source_quote": "“that we be controlled by the Holy Spirit and that nothing contaminates or takes away from that control”; “The Holy Spirit can enter our lives and control us.”",
+      "suggested_fix": "Use “controllati dallo Spirito Santo” and “da tale controllo” in the first paragraph, and “controllarci” in the later sentence, preserving the source’s repeated emphasis on the Spirit’s control rather than guidance.",
+      "translation_quote": "“siamo guidati dallo Spirito Santo e che nulla contamini o sottragga qualcosa a tale guida”; “Lo Spirito Santo può entrare nella nostra vita e guidarci.”"
+    }
+  ],
+  "outcome": "quality_rejection",
+  "reason": null,
+  "stage": "review1"
+}

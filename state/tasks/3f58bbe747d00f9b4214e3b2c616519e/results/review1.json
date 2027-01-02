@@ -1,0 +1,45 @@
+{
+  "provenance": {
+    "model": "gpt-6-luna",
+    "request_id": "cf0d80e9-672d-4c1f-9d23-0c8c52838d8c",
+    "response_id": "chatcmpl-F1srWP5hr4EkB0muvOOyanZ1PYdh2",
+    "usage": {
+      "completion_tokens": 923,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 697,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 6453,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 5350,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 7376
+    }
+  },
+  "received_at": "2027-01-02T13:06:06+00:00",
+  "result": {
+    "findings": [
+      {
+        "location": "Paragraph 7",
+        "severity": "major",
+        "source_quote": "If I as a father am not drawn to my children, like Christ is to us, is it not sin?",
+        "suggested_fix": "Replace «не испытываю влечения к своим детям» with «не чувствую привязанности к своим детям» to avoid suggesting physical or sexual attraction.",
+        "translation_quote": "Если я, будучи отцом, не испытываю влечения к своим детям, как Христос — к нам, разве это не грех?"
+      },
+      {
+        "location": "Paragraph 3",
+        "severity": "minor",
+        "source_quote": "they were so smitten so that not one escaped",
+        "suggested_fix": "Replace «никто не спасся» with «никто не уцелел» or «никто не избежал гибели» to convey that no enemy escaped.",
+        "translation_quote": "они были так поражены, что никто не спасся"
+      }
+    ],
+    "findings_complete": true,
+    "passed": false,
+    "score": 93
+  }
+}

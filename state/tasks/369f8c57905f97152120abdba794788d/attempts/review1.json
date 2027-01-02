@@ -1,0 +1,32 @@
+{
+  "received_at": "2027-01-02T13:06:01+00:00",
+  "response": {
+    "content": "{\"findings\":[{\"location\":\"Paragraph beginning “Naamini kabisa”; Scripture quotation, John 15:2\",\"severity\":\"minor\",\"source_quote\":\"“And every branch that beareth fruit, he purgeth it, that it may bring forth more fruit.”\",\"suggested_fix\":\"Replace “hulitakasa” with “hulipogoa” so the quotation conveys the pruning expressed in the source.\",\"translation_quote\":\"“Na kila tawi lizaalo, hulitakasa, ili lizidi kuzaa.”\"}],\"findings_complete\":true,\"passed\":true,\"score\":97}",
+    "content_bytes": 488,
+    "content_evidence_truncated": false,
+    "content_sha256": "1bdbcc63964907c4adffa943230aa93908c9f96cf27176fbf31d7e4b7b30fe93",
+    "finish_reason": "stop",
+    "model": "gpt-6-luna",
+    "outcome": "structured_response",
+    "provider_failure": null,
+    "usage": {
+      "completion_tokens": 806,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 663,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 6292,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 5189,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 7098
+    }
+  },
+  "review_attempts": 1,
+  "stage": "review1",
+  "translation_attempts": 1
+}

@@ -1,0 +1,14 @@
+{
+  "findings": [
+    {
+      "location": "HTML, paragraph beginning “לא יעצרו אותי…”",
+      "severity": "minor",
+      "source_quote": "people will not disillusion me",
+      "suggested_fix": "Replace “אנשים לא יפיחו בי אכזבה” with “אנשים לא יגרמו לי להתפכח מאשליותיי” for a more idiomatic rendering.",
+      "translation_quote": "אנשים לא יפיחו בי אכזבה"
+    }
+  ],
+  "outcome": "complete",
+  "reason": null,
+  "stage": "terminal"
+}

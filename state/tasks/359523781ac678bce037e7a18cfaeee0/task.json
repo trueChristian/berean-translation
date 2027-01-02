@@ -5,7 +5,6 @@
   "autonomous_recovery": false,
   "base_html_sha256": null,
   "base_metadata_sha256": null,
-  "batch": "0e8f83001e384156bacfb86f65ea0569",
   "campaign": "auto-7f0add8bfa4ecf4ec6308491de7831ded60fcebf1cb236c30e037d82d1553f61",
   "created_at": "2026-12-04T12:38:25+00:00",
   "events": [
@@ -28,10 +27,39 @@
         },
         "total_tokens": 8838
       }
+    },
+    {
+      "model": "gpt-6-luna",
+      "stage": "review1",
+      "usage": {
+        "completion_tokens": 751,
+        "completion_tokens_details": {
+          "accepted_prediction_tokens": 0,
+          "audio_tokens": 0,
+          "reasoning_tokens": 587,
+          "rejected_prediction_tokens": 0
+        },
+        "prompt_tokens": 9135,
+        "prompt_tokens_details": {
+          "audio_tokens": 0,
+          "cache_write_tokens": 8032,
+          "cached_tokens": 1100
+        },
+        "total_tokens": 9886
+      }
     }
   ],
   "failure_kind": "structured_response",
-  "findings": [],
+  "findings": [
+    {
+      "location": "Kutipan Efesus 5:15-18 dan paragraf yang mengutipnya kembali",
+      "severity": "minor",
+      "source_quote": "“be not drunk with wine, wherein is excess”",
+      "suggested_fix": "Ganti “karena hal itu menimbulkan hawa nafsu” pada kedua kemunculannya dengan “karena hal itu mengarah pada hidup yang berlebihan” agar makna excess/debauchery tidak dipersempit menjadi hawa nafsu.",
+      "translation_quote": "“janganlah kamu mabuk oleh anggur, karena hal itu menimbulkan hawa nafsu”"
+    }
+  ],
+  "finished_at": "2027-01-02T13:06:01+00:00",
   "id": "359523781ac678bce037e7a18cfaeee0",
   "issue_id": "41c5b6cc-f63c-5044-a15f-dd5847aa3f25",
   "language": "ind",
@@ -120,9 +148,11 @@
     }
   },
   "protected": false,
+  "quality_score": 97,
   "rejection_reason": "Audit the full candidate against the authoritative English and substantiate each finding",
   "review_attempts": 1,
   "review_model": "gpt-6-luna",
+  "review_model_actual": "gpt-6-luna",
   "source_snapshot": "state/sources/7195e4d4e41b674b777c6e8c67ba84512c65032baf43341fc379bb9d9a790525.json",
   "stage": "review1",
   "stage_budget": {
@@ -138,7 +168,7 @@
     "total_reserved_usd": 0.090235,
     "version": 1
   },
-  "status": "in_batch",
+  "status": "complete",
   "translation_attempts": 1,
   "translation_key": "8a406518a6379b21ece5b647ff4de0c4d06f27d99e16accc338a50ee84ebdf19",
   "translation_model_actual": "gpt-6-luna"

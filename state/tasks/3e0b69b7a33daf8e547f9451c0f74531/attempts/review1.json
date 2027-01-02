@@ -1,0 +1,32 @@
+{
+  "received_at": "2027-01-02T13:06:05+00:00",
+  "response": {
+    "content": "{\"findings\":[{\"location\":\"Paragraph beginning «Αυτά τα λόγια φαίνονται…»\",\"severity\":\"major\",\"source_quote\":\"“to yield ourselves to God and His authority as our final say”\",\"suggested_fix\":\"Replace «να παραδινόμαστε στον Θεό και στην εξουσία Του ως την τελική μας κρίση» with «να υποτασσόμαστε στον Θεό και στην εξουσία Του ως την τελική μας αυθεντία» or another idiomatic rendering of “as our final authority.”\",\"translation_quote\":\"«να παραδινόμαστε στον Θεό και στην εξουσία Του ως την τελική μας κρίση»\"},{\"location\":\"Final paragraph\",\"severity\":\"minor\",\"source_quote\":\"“Bible-believing Christians”\",\"suggested_fix\":\"Replace «πιστοί στη Βίβλο Χριστιανοί» with «Χριστιανοί που πιστεύουν στη Βίβλο» or another idiomatic equivalent.\",\"translation_quote\":\"«πιστοί στη Βίβλο Χριστιανοί»\"}],\"findings_complete\":true,\"passed\":false,\"score\":94}",
+    "content_bytes": 1143,
+    "content_evidence_truncated": false,
+    "content_sha256": "18cb4e5042d934c52154fb86e88d5629443b33078ec6a07949a998f7c2c15a28",
+    "finish_reason": "stop",
+    "model": "gpt-6-luna",
+    "outcome": "structured_response",
+    "provider_failure": null,
+    "usage": {
+      "completion_tokens": 935,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 678,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 7766,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 6663,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 8701
+    }
+  },
+  "review_attempts": 1,
+  "stage": "review1",
+  "translation_attempts": 1
+}

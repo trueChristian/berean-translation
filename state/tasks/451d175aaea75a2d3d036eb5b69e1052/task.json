@@ -5,7 +5,6 @@
   "autonomous_recovery": false,
   "base_html_sha256": "a78fe526fbf81d02b237d9bf3b96037679e5037c5165490687ea3baa3e6ad91a",
   "base_metadata_sha256": "b26cb5f975d4048b82b053891d3c83c9745fd2d33ffd43716d16447d71040955",
-  "batch": "0e8f83001e384156bacfb86f65ea0569",
   "campaign": "auto-7f0add8bfa4ecf4ec6308491de7831ded60fcebf1cb236c30e037d82d1553f61",
   "created_at": "2026-12-04T12:38:23+00:00",
   "events": [
@@ -28,10 +27,39 @@
         },
         "total_tokens": 6369
       }
+    },
+    {
+      "model": "gpt-6-luna",
+      "stage": "review1",
+      "usage": {
+        "completion_tokens": 697,
+        "completion_tokens_details": {
+          "accepted_prediction_tokens": 0,
+          "audio_tokens": 0,
+          "reasoning_tokens": 567,
+          "rejected_prediction_tokens": 0
+        },
+        "prompt_tokens": 6722,
+        "prompt_tokens_details": {
+          "audio_tokens": 0,
+          "cache_write_tokens": 5619,
+          "cached_tokens": 1100
+        },
+        "total_tokens": 7419
+      }
     }
   ],
   "failure_kind": "structured_response",
-  "findings": [],
+  "findings": [
+    {
+      "location": "Romans 13 passage, quotation of 1 Corinthians 4:2",
+      "severity": "minor",
+      "source_quote": "Moreover it is required in stewards, that a man be found faithful",
+      "suggested_fix": "Tena, kinachotakiwa kwa mawakili ni kwamba mtu aonekane kuwa mwaminifu",
+      "translation_quote": "Hapo tena inayohitajiwa katika mawakili, ndiyo mtu aonekane kuwa mwaminifu"
+    }
+  ],
+  "finished_at": "2027-01-02T13:06:08+00:00",
   "id": "451d175aaea75a2d3d036eb5b69e1052",
   "issue_id": "377baa09-4d0f-5fa0-a5b2-d1e98807db01",
   "language": "swa",
@@ -120,9 +148,11 @@
     }
   },
   "protected": false,
+  "quality_score": 98,
   "rejection_reason": "Audit the full candidate against the authoritative English and substantiate each finding",
   "review_attempts": 1,
   "review_model": "gpt-6-luna",
+  "review_model_actual": "gpt-6-luna",
   "source_snapshot": "state/sources/c75cac66b4c90c3702a1d611677aaa0361317c973e98a22f6fb9ad0de73ab25d.json",
   "stage": "review1",
   "stage_budget": {
@@ -138,7 +168,7 @@
     "total_reserved_usd": 0.088704,
     "version": 1
   },
-  "status": "in_batch",
+  "status": "complete",
   "translation_attempts": 1,
   "translation_key": "c5b424044b94ea01936ee1b89fbf5b029de356df24ff2180ed36f5e555e26fd9",
   "translation_model_actual": "gpt-6-luna"

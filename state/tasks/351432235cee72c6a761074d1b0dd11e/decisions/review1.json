@@ -1,0 +1,14 @@
+{
+  "findings": [
+    {
+      "location": "HTML, second poem, fourth line",
+      "severity": "major",
+      "source_quote": "Oh, costly valor never won!",
+      "suggested_fix": "Ee, ushujaa wa gharama kubwa ambao sikuwahi kuupata!",
+      "translation_quote": "Ee, ushujaa wa thamani ambao sikuwahi kuushinda!"
+    }
+  ],
+  "outcome": "quality_rejection",
+  "reason": null,
+  "stage": "review1"
+}

@@ -1,0 +1,38 @@
+{
+  "provenance": {
+    "model": "gpt-6-luna",
+    "request_id": "62e06190-bc7d-47ca-89ad-d91fd0bdd963",
+    "response_id": "chatcmpl-F1ssPrBz2XaQ7y6fuKTO0YtQwQeta",
+    "usage": {
+      "completion_tokens": 706,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 602,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 2474,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 1371,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 3180
+    }
+  },
+  "received_at": "2027-01-02T13:06:09+00:00",
+  "result": {
+    "findings": [
+      {
+        "location": "Lead paragraph, drop-cap span",
+        "severity": "minor",
+        "source_quote": "<span class=\"drop-cap\">A</span> few years ago",
+        "suggested_fix": "<span class=\"drop-cap\"></span> 몇 년 전",
+        "translation_quote": "<span class=\"drop-cap\">A</span> 몇 년 전"
+      }
+    ],
+    "findings_complete": true,
+    "passed": true,
+    "score": 98
+  }
+}

@@ -1,0 +1,21 @@
+{
+  "findings": [
+    {
+      "location": "Första stycket, Psalmistens citat",
+      "severity": "minor",
+      "source_quote": "“Create within me a clean heart, O God, and renew a right spirit within me.”",
+      "suggested_fix": "Ändra till exempelvis: ”Skapa i mig, Gud, ett rent hjärta och förnya en rätt ande i mig.”",
+      "translation_quote": "”Skapa i mig, Gud, ett rent hjärta och ge mig på nytt en frimodig ande.”"
+    },
+    {
+      "location": "Sista stycket före avslutningen",
+      "severity": "minor",
+      "source_quote": "“won three thousand bigoted enemies to the cross of a crucified Christ”",
+      "suggested_fix": "Byt ”fanatiska fiender” mot ”fördomsfulla fiender” eller ”förstockade motståndare” så att bigoted återges utan betydelsen fanatisk.",
+      "translation_quote": "”vann tretusen fanatiska fiender för den korsfäste Kristi kors”"
+    }
+  ],
+  "outcome": "quality_pass",
+  "reason": null,
+  "stage": "review1"
+}

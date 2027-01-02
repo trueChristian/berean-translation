@@ -1,0 +1,14 @@
+{
+  "findings": [
+    {
+      "location": "Kutipan Efesus 5:15-18 dan paragraf yang mengutipnya kembali",
+      "severity": "minor",
+      "source_quote": "“be not drunk with wine, wherein is excess”",
+      "suggested_fix": "Ganti “karena hal itu menimbulkan hawa nafsu” pada kedua kemunculannya dengan “karena hal itu mengarah pada hidup yang berlebihan” agar makna excess/debauchery tidak dipersempit menjadi hawa nafsu.",
+      "translation_quote": "“janganlah kamu mabuk oleh anggur, karena hal itu menimbulkan hawa nafsu”"
+    }
+  ],
+  "outcome": "complete",
+  "reason": null,
+  "stage": "terminal"
+}

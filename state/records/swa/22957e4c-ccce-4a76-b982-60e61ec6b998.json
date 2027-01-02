@@ -32,26 +32,39 @@
       "event": "automatic_requested",
       "previous_task": "f331da26502e3083e2d39e37098edd1e",
       "task": "451d175aaea75a2d3d036eb5b69e1052"
+    },
+    {
+      "archive": "state/publication-history/swa/22957e4c-ccce-4a76-b982-60e61ec6b998/2009573b7b84a8670f92e1914d5e23c5b6ed351e2ff8cfdcece0565bc63a0c94.json",
+      "at": "2027-01-02T13:06:08+00:00",
+      "event": "publication_replaced",
+      "previous_task": "f331da26502e3083e2d39e37098edd1e",
+      "task": "451d175aaea75a2d3d036eb5b69e1052"
+    },
+    {
+      "at": "2027-01-02T13:06:08+00:00",
+      "event": "complete",
+      "reason": null,
+      "task": "451d175aaea75a2d3d036eb5b69e1052"
     }
   ],
   "language": "swa",
   "latest_task": "451d175aaea75a2d3d036eb5b69e1052",
   "published": {
     "html_path": "content/swa/articles/22957e4c-ccce-4a76-b982-60e61ec6b998.html",
-    "html_sha256": "a78fe526fbf81d02b237d9bf3b96037679e5037c5165490687ea3baa3e6ad91a",
+    "html_sha256": "0f30bb56021c1b00aeb2c95f06d51b8e15e6bf8f046a80faf48416aabbee65f6",
     "human_review": null,
     "human_reviewed": false,
     "issue_id": "377baa09-4d0f-5fa0-a5b2-d1e98807db01",
     "metadata_path": "content/swa/articles/22957e4c-ccce-4a76-b982-60e61ec6b998.json",
     "metadata_sha256": "b26cb5f975d4048b82b053891d3c83c9745fd2d33ffd43716d16447d71040955",
-    "model": "gpt-6.1-sol",
-    "notice_html": "<aside class=\"translation-notice\" data-translation-notice=\"ai\" lang=\"sw\" dir=\"ltr\" role=\"note\">\n  <p>Makala hii imetafsiriwa kwa akili bandia ya OpenAI (modeli: gpt-6.1-sol) na bado haijahakikiwa na binadamu. Maandishi asilia ya Kiingereza ndiyo toleo lenye mamlaka. Ikiwa kuna shaka kuhusu maana, tafadhali rejelea maandishi asilia ya Kiingereza. <a href=\"/en/articles/22957e4c-ccce-4a76-b982-60e61ec6b998/\" data-source-article-id=\"22957e4c-ccce-4a76-b982-60e61ec6b998\" hreflang=\"en\">Maandishi asilia ya Kiingereza</a></p>\n</aside>",
-    "published_at": "2026-10-30T00:53:03+00:00",
-    "quality_score": 99,
-    "review_model": "gpt-6.1-sol",
-    "source_revision": "7b6e977d0f0e2288ef90baea2b04b83b84f0ae1b",
-    "source_snapshot": "state/sources/63e45266e1ece0020fa4e0801f2032bd095a929884b27576916c4fac6e71e266.json",
-    "task": "f331da26502e3083e2d39e37098edd1e",
-    "translation_key": "0ec18dc4a4b289e72e00424bde99770f0dbc52c0ceb26b1a16a8b4b40097dc16"
+    "model": "gpt-6-luna",
+    "notice_html": "<aside class=\"translation-notice\" data-translation-notice=\"ai\" lang=\"sw\" dir=\"ltr\" role=\"note\">\n  <p>Makala hii imetafsiriwa kwa akili bandia ya OpenAI (modeli: gpt-6-luna) na bado haijahakikiwa na binadamu. Maandishi asilia ya Kiingereza ndiyo toleo lenye mamlaka. Ikiwa kuna shaka kuhusu maana, tafadhali rejelea maandishi asilia ya Kiingereza. <a href=\"/en/articles/22957e4c-ccce-4a76-b982-60e61ec6b998/\" data-source-article-id=\"22957e4c-ccce-4a76-b982-60e61ec6b998\" hreflang=\"en\">Maandishi asilia ya Kiingereza</a></p>\n</aside>",
+    "published_at": "2027-01-02T13:06:08+00:00",
+    "quality_score": 98,
+    "review_model": "gpt-6-luna",
+    "source_revision": "ccefc5a5c3d79409cc78319f94b5490718d30670",
+    "source_snapshot": "state/sources/c75cac66b4c90c3702a1d611677aaa0361317c973e98a22f6fb9ad0de73ab25d.json",
+    "task": "451d175aaea75a2d3d036eb5b69e1052",
+    "translation_key": "c5b424044b94ea01936ee1b89fbf5b029de356df24ff2180ed36f5e555e26fd9"
   }
 }

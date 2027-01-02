@@ -1,0 +1,32 @@
+{
+  "received_at": "2027-01-02T13:06:01+00:00",
+  "response": {
+    "content": "{\"findings\":[{\"location\":\"Paragraph 8, proposed issue theme\",\"severity\":\"minor\",\"source_quote\":\"“The heartbeat of the remnant … is to take up the cross of Christ.”\",\"suggested_fix\":\"«Ο παλμός του πιστού υπολοίπου … είναι να σηκώνει τον σταυρό του Χριστού».\",\"translation_quote\":\"«Ο παλμός της πιστής μειονότητας … είναι να σηκώνει τον σταυρό του Χριστού».\"},{\"location\":\"Paragraph 9, article title\",\"severity\":\"minor\",\"source_quote\":\"Mike Atnip’s article on the “Romans Road”\",\"suggested_fix\":\"Το άρθρο του Mike Atnip για τον «Ρωμαϊκό Δρόμο»\",\"translation_quote\":\"Το άρθρο του Mike Atnip για τον «Δρόμο προς τη Ρωμαίους»\"}],\"findings_complete\":true,\"passed\":true,\"score\":97}",
+    "content_bytes": 879,
+    "content_evidence_truncated": false,
+    "content_sha256": "b01d7f6494a05d5c825b6ee9da3a81bd2b7d25bebdbcea7a951ae19a327929fe",
+    "finish_reason": "stop",
+    "model": "gpt-6-luna",
+    "outcome": "structured_response",
+    "provider_failure": null,
+    "usage": {
+      "completion_tokens": 884,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 670,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 4524,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 3421,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 5408
+    }
+  },
+  "review_attempts": 1,
+  "stage": "review1",
+  "translation_attempts": 1
+}

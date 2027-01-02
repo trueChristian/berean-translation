@@ -1,0 +1,32 @@
+{
+  "received_at": "2027-01-02T13:06:05+00:00",
+  "response": {
+    "content": "{\"findings\":[{\"location\":\"Heading “Love’s loved ones”\",\"severity\":\"minor\",\"source_quote\":\"Love’s loved ones\",\"suggested_fix\":\"As pessoas que amamos\",\"translation_quote\":\"Os entes queridos do amor\"},{\"location\":\"Paragraph under “Remédios para a língua”\",\"severity\":\"minor\",\"source_quote\":\"A compliment with no “ifs,” “ands,” or “buts” is a rare jewel\",\"suggested_fix\":\"Um elogio sem “ses”, “enes” ou “mas” é uma joia rara\",\"translation_quote\":\"Um elogio sem “ses”, “es” ou “mas” é uma joia rara\"}],\"findings_complete\":true,\"passed\":true,\"score\":97}",
+    "content_bytes": 599,
+    "content_evidence_truncated": false,
+    "content_sha256": "c2c2aaad167671de59e3e51447881fd0d602968883bce86558f871afb53b5b68",
+    "finish_reason": "stop",
+    "model": "gpt-6-luna",
+    "outcome": "structured_response",
+    "provider_failure": null,
+    "usage": {
+      "completion_tokens": 786,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 618,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 9047,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 7944,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 9833
+    }
+  },
+  "review_attempts": 1,
+  "stage": "review1",
+  "translation_attempts": 1
+}

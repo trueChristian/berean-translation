@@ -1,0 +1,38 @@
+{
+  "provenance": {
+    "model": "gpt-6-luna",
+    "request_id": "6f871b7e-e3bd-4c57-a0ec-e05b24b5816d",
+    "response_id": "chatcmpl-F1srWCp1apn8c6tSZ9Dzofakyb1JJ",
+    "usage": {
+      "completion_tokens": 627,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 512,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 4348,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 3245,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 4975
+    }
+  },
+  "received_at": "2027-01-02T13:06:05+00:00",
+  "result": {
+    "findings": [
+      {
+        "location": "HTML, poem, stanza beginning «Благочестивая женщина не следует…», line 3",
+        "severity": "minor",
+        "source_quote": "And yet, compared to those who do, she is exceeding fair;",
+        "suggested_fix": "И всё же она прекраснее тех, кто так поступает;",
+        "translation_quote": "И всё же рядом с такими женщинами она необычайно прекрасна;"
+      }
+    ],
+    "findings_complete": true,
+    "passed": true,
+    "score": 98
+  }
+}

@@ -5,7 +5,6 @@
   "autonomous_recovery": false,
   "base_html_sha256": null,
   "base_metadata_sha256": null,
-  "batch": "0e8f83001e384156bacfb86f65ea0569",
   "campaign": "auto-7f0add8bfa4ecf4ec6308491de7831ded60fcebf1cb236c30e037d82d1553f61",
   "created_at": "2026-12-04T12:38:24+00:00",
   "events": [
@@ -28,10 +27,46 @@
         },
         "total_tokens": 6769
       }
+    },
+    {
+      "model": "gpt-6-luna",
+      "stage": "review1",
+      "usage": {
+        "completion_tokens": 926,
+        "completion_tokens_details": {
+          "accepted_prediction_tokens": 0,
+          "audio_tokens": 0,
+          "reasoning_tokens": 703,
+          "rejected_prediction_tokens": 0
+        },
+        "prompt_tokens": 7123,
+        "prompt_tokens_details": {
+          "audio_tokens": 0,
+          "cache_write_tokens": 6020,
+          "cached_tokens": 1100
+        },
+        "total_tokens": 8049
+      }
     }
   ],
   "failure_kind": "structured_response",
-  "findings": [],
+  "findings": [
+    {
+      "location": "Opening paragraph",
+      "severity": "minor",
+      "source_quote": "“a free flow of edification, inspiration and burden from us to you, and you to us”",
+      "suggested_fix": "Consider «μια ελεύθερη ανταλλαγή οικοδομής, έμπνευσης και βαρών» to convey the shared burdens expressed in the source.",
+      "translation_quote": "“μια ελεύθερη ροή οικοδομής, έμπνευσης και αγωνίας από εμάς προς εσάς και από εσάς προς εμάς”"
+    },
+    {
+      "location": "First list, final item",
+      "severity": "minor",
+      "source_quote": "“A word of encouragement or counsel”",
+      "suggested_fix": "Change «Ένα λόγο» to «Έναν λόγο».",
+      "translation_quote": "“Ένα λόγο ενθάρρυνσης ή συμβουλής”"
+    }
+  ],
+  "finished_at": "2027-01-02T13:06:03+00:00",
   "id": "380032269a5d77e6d16e12b3e4b8da20",
   "issue_id": "3fba45ba-eb36-49bf-9272-4767bc5087d3",
   "language": "ell",
@@ -120,9 +155,11 @@
     }
   },
   "protected": false,
+  "quality_score": 97,
   "rejection_reason": "Audit the full candidate against the authoritative English and substantiate each finding",
   "review_attempts": 1,
   "review_model": "gpt-6-luna",
+  "review_model_actual": "gpt-6-luna",
   "source_snapshot": "state/sources/99c9bd64bbdac1c4fbf3fca2159521cb93fa891adf294852c67d07f200fbe93a.json",
   "stage": "review1",
   "stage_budget": {
@@ -138,7 +175,7 @@
     "total_reserved_usd": 0.088279,
     "version": 1
   },
-  "status": "in_batch",
+  "status": "complete",
   "translation_attempts": 1,
   "translation_key": "e8135eb267903af8d1bef464f7a349ee3910ba428ed25dc777ac554735afb10c",
   "translation_model_actual": "gpt-6-luna"

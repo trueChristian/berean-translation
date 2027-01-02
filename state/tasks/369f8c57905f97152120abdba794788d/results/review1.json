@@ -1,0 +1,38 @@
+{
+  "provenance": {
+    "model": "gpt-6-luna",
+    "request_id": "3e9f3403-396e-4c16-9c4f-05e87f29323b",
+    "response_id": "chatcmpl-F1srWAFPbqgn7etL7F2C0ifXn5D1m",
+    "usage": {
+      "completion_tokens": 806,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 663,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 6292,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 5189,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 7098
+    }
+  },
+  "received_at": "2027-01-02T13:06:02+00:00",
+  "result": {
+    "findings": [
+      {
+        "location": "Paragraph beginning “Naamini kabisa”; Scripture quotation, John 15:2",
+        "severity": "minor",
+        "source_quote": "“And every branch that beareth fruit, he purgeth it, that it may bring forth more fruit.”",
+        "suggested_fix": "Replace “hulitakasa” with “hulipogoa” so the quotation conveys the pruning expressed in the source.",
+        "translation_quote": "“Na kila tawi lizaalo, hulitakasa, ili lizidi kuzaa.”"
+      }
+    ],
+    "findings_complete": true,
+    "passed": true,
+    "score": 97
+  }
+}

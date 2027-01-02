@@ -5,7 +5,6 @@
   "autonomous_recovery": false,
   "base_html_sha256": null,
   "base_metadata_sha256": null,
-  "batch": "0e8f83001e384156bacfb86f65ea0569",
   "campaign": "auto-7f0add8bfa4ecf4ec6308491de7831ded60fcebf1cb236c30e037d82d1553f61",
   "created_at": "2026-12-04T12:38:25+00:00",
   "events": [
@@ -28,10 +27,39 @@
         },
         "total_tokens": 9015
       }
+    },
+    {
+      "model": "gpt-6-luna",
+      "stage": "review1",
+      "usage": {
+        "completion_tokens": 891,
+        "completion_tokens_details": {
+          "accepted_prediction_tokens": 0,
+          "audio_tokens": 0,
+          "reasoning_tokens": 705,
+          "rejected_prediction_tokens": 0
+        },
+        "prompt_tokens": 9344,
+        "prompt_tokens_details": {
+          "audio_tokens": 0,
+          "cache_write_tokens": 8241,
+          "cached_tokens": 1100
+        },
+        "total_tokens": 10235
+      }
     }
   ],
   "failure_kind": "structured_response",
-  "findings": [],
+  "findings": [
+    {
+      "location": "HTML, second item in the final advice list",
+      "severity": "minor",
+      "source_quote": "Have you ever seen yourself as hopelessly lost, without a single plea before the crucified Lord Jesus?",
+      "suggested_fix": "Sostituire «senza alcuna supplica da rivolgere al Signore Gesù crocifisso» con «senza alcuna difesa da presentare davanti al Signore Gesù crocifisso» per rendere il senso di «plea» come argomento o appello in propria difesa.",
+      "translation_quote": "Ti sei mai visto come irrimediabilmente perduto, senza alcuna supplica da rivolgere al Signore Gesù crocifisso?"
+    }
+  ],
+  "finished_at": "2027-01-02T13:06:00+00:00",
   "id": "31683810c4186eb3409f453ba2479403",
   "issue_id": "445343a4-be17-4610-a1af-e3e197cb048d",
   "language": "ita",
@@ -120,9 +148,11 @@
     }
   },
   "protected": false,
+  "quality_score": 98,
   "rejection_reason": "Audit the full candidate against the authoritative English and substantiate each finding",
   "review_attempts": 1,
   "review_model": "gpt-6-luna",
+  "review_model_actual": "gpt-6-luna",
   "source_snapshot": "state/sources/f880e150284b8b970b3e91f3b5a1f3d2a753f06d42ad95a313877241fbe18621.json",
   "stage": "review1",
   "stage_budget": {
@@ -138,7 +168,7 @@
     "total_reserved_usd": 0.090088,
     "version": 1
   },
-  "status": "in_batch",
+  "status": "complete",
   "translation_attempts": 1,
   "translation_key": "b1091ae033ea2ec8f01cc6bb22973f1ef549e0ae16e398cae88dc8e6acfa0256",
   "translation_model_actual": "gpt-6-luna"

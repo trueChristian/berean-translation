@@ -1,0 +1,28 @@
+{
+  "findings": [
+    {
+      "location": "Paragraph beginning “Όμως αμαρτία μπορεί…”",
+      "severity": "major",
+      "source_quote": "“If I as a father am not drawn to my children, like Christ is to us, is it not sin?”",
+      "suggested_fix": "Replace “δεν νιώθω έλξη προς τα παιδιά μου” with “δεν αισθάνομαι κοντά στα παιδιά μου” to convey emotional closeness without suggesting sexual attraction.",
+      "translation_quote": "“Αν εγώ, ως πατέρας, δεν νιώθω έλξη προς τα παιδιά μου, όπως ο Χριστός προς εμάς, δεν είναι αυτό αμαρτία;”"
+    },
+    {
+      "location": "Paragraph beginning “Πιστεύουμε πραγματικά…”",
+      "severity": "major",
+      "source_quote": "“For the wages of sin is death …” (Ro. 8:23)",
+      "suggested_fix": "Correct the reference to “(Ρωμ. 6:23)” while retaining the translated quotation.",
+      "translation_quote": "“Επειδή ο μισθός της αμαρτίας είναι θάνατος …” (Ρωμ. 8:23)"
+    },
+    {
+      "location": "Paragraph beginning “Τι έκανε την πίστη…”",
+      "severity": "minor",
+      "source_quote": "“What did faith in God cause the children of Israel to do?”",
+      "suggested_fix": "Change the question to “Τι έκανε η πίστη των Ισραηλιτών στον Θεό να κάνουν;”",
+      "translation_quote": "“Τι έκανε την πίστη των Ισραηλιτών στον Θεό να κάνουν;”"
+    }
+  ],
+  "outcome": "quality_rejection",
+  "reason": null,
+  "stage": "review1"
+}

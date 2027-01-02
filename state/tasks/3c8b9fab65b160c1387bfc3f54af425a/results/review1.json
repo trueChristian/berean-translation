@@ -1,0 +1,45 @@
+{
+  "provenance": {
+    "model": "gpt-6-luna",
+    "request_id": "5fdf1b18-6aac-4820-81a3-6c8cdfdbc008",
+    "response_id": "chatcmpl-F1sstxEM1t2iUTkgpzkrmY1c00WgS",
+    "usage": {
+      "completion_tokens": 1076,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 798,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 9227,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 8124,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 10303
+    }
+  },
+  "received_at": "2027-01-02T13:06:04+00:00",
+  "result": {
+    "findings": [
+      {
+        "location": "Article, paragraph beginning “Quando i farisei si formarono come gruppo”",
+        "severity": "major",
+        "source_quote": "They came together as a result of problems, real problems.",
+        "suggested_fix": "Si unirono a causa di problemi, problemi reali.",
+        "translation_quote": "Si unirono in seguito a problemi, problemi reali."
+      },
+      {
+        "location": "Article, paragraphs beginning “La mia preoccupazione e il mio desiderio” and “Terzo — e questo segue da vicino”",
+        "severity": "major",
+        "source_quote": "“that we be controlled by the Holy Spirit and that nothing contaminates or takes away from that control”; “The Holy Spirit can enter our lives and control us.”",
+        "suggested_fix": "Use “controllati dallo Spirito Santo” and “da tale controllo” in the first paragraph, and “controllarci” in the later sentence, preserving the source’s repeated emphasis on the Spirit’s control rather than guidance.",
+        "translation_quote": "“siamo guidati dallo Spirito Santo e che nulla contamini o sottragga qualcosa a tale guida”; “Lo Spirito Santo può entrare nella nostra vita e guidarci.”"
+      }
+    ],
+    "findings_complete": true,
+    "passed": false,
+    "score": 93
+  }
+}

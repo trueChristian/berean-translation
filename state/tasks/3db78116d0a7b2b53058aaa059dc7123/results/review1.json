@@ -1,0 +1,45 @@
+{
+  "provenance": {
+    "model": "gpt-6-luna",
+    "request_id": "621e6093-63f1-48af-925c-43d6a3492708",
+    "response_id": "chatcmpl-F1svDR3jkRfOnm0NPLgOEtFWJuTOq",
+    "usage": {
+      "completion_tokens": 786,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 618,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 9047,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 7944,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 9833
+    }
+  },
+  "received_at": "2027-01-02T13:06:05+00:00",
+  "result": {
+    "findings": [
+      {
+        "location": "Heading “Love’s loved ones”",
+        "severity": "minor",
+        "source_quote": "Love’s loved ones",
+        "suggested_fix": "As pessoas que amamos",
+        "translation_quote": "Os entes queridos do amor"
+      },
+      {
+        "location": "Paragraph under “Remédios para a língua”",
+        "severity": "minor",
+        "source_quote": "A compliment with no “ifs,” “ands,” or “buts” is a rare jewel",
+        "suggested_fix": "Um elogio sem “ses”, “enes” ou “mas” é uma joia rara",
+        "translation_quote": "Um elogio sem “ses”, “es” ou “mas” é uma joia rara"
+      }
+    ],
+    "findings_complete": true,
+    "passed": true,
+    "score": 97
+  }
+}

@@ -1,0 +1,14 @@
+{
+  "findings": [
+    {
+      "location": "Paragraph beginning “Recently I had occasion...”",
+      "severity": "minor",
+      "source_quote": "“Pleasant words are as an honeycomb, sweet to the soul, and health to the bones.”",
+      "suggested_fix": "Replace the quotation with: “דברים נעימים הם ככוורת דבש, מתוקים לנפש ומרפא לעצמות.”",
+      "translation_quote": "“נֹעַם אִמְרֵי נֹעַם, דבש לנפש ומרפא לעצם.”"
+    }
+  ],
+  "outcome": "complete",
+  "reason": null,
+  "stage": "terminal"
+}

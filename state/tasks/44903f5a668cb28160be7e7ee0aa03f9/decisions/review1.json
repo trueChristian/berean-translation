@@ -1,0 +1,14 @@
+{
+  "findings": [
+    {
+      "location": "Article HTML, paragraph beginning “Help me to assume…”",
+      "severity": "minor",
+      "source_quote": "“Help me to assume the very best about my husband”",
+      "suggested_fix": "Replace “להניח את הטוב ביותר על בעלי” with “לייחס לבעלי את הכוונות הטובות ביותר” to convey assuming the best about him idiomatically.",
+      "translation_quote": "“עזור לי להניח את הטוב ביותר על בעלי”"
+    }
+  ],
+  "outcome": "quality_pass",
+  "reason": null,
+  "stage": "review1"
+}

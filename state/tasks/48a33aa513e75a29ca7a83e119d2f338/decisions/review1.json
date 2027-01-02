@@ -1,0 +1,21 @@
+{
+  "findings": [
+    {
+      "location": "HTML, opening paragraph",
+      "severity": "major",
+      "source_quote": "“not just a little bit of ‘receiving Jesus as my Savior,’ and then going on to live my own life the way I want”",
+      "suggested_fix": "Η χριστιανική ζωή δεν είναι απλώς «να δεχτώ τον Ιησού ως Σωτήρα μου» και μετά να συνεχίσω να ζω τη δική μου ζωή όπως θέλω.",
+      "translation_quote": "«δέχομαι τον Ιησού ως Σωτήρα μου» για λίγο και μετά συνεχίζω να ζω τη δική μου ζωή όπως θέλω"
+    },
+    {
+      "location": "HTML, paragraph beginning “Λοιπόν, κάποιοι άνθρωποι που γνωρίζω και σώθηκαν”",
+      "severity": "major",
+      "source_quote": "“they felt the conviction of the Holy Spirit when they tried to log back on”",
+      "suggested_fix": "ένιωσαν τον έλεγχο του Αγίου Πνεύματος όταν προσπάθησαν να συνδεθούν ξανά",
+      "translation_quote": "ένιωσαν την πεποίθηση του Αγίου Πνεύματος όταν προσπάθησαν να συνδεθούν ξανά"
+    }
+  ],
+  "outcome": "quality_rejection",
+  "reason": null,
+  "stage": "review1"
+}

@@ -1,0 +1,45 @@
+{
+  "provenance": {
+    "model": "gpt-6-luna",
+    "request_id": "b74235ec-8226-469c-9091-6e3db3013bc6",
+    "response_id": "chatcmpl-F1srWl8SH8XPy4i9eSqfWykLCDgCr",
+    "usage": {
+      "completion_tokens": 1190,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 1023,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 23020,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 21917,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 24210
+    }
+  },
+  "received_at": "2027-01-02T13:06:03+00:00",
+  "result": {
+    "findings": [
+      {
+        "location": "Opening Scripture quotation",
+        "severity": "major",
+        "source_quote": "Young men likewise exhort to be sober minded.",
+        "suggested_fix": "Vivyo hivyo, waonye vijana waume wawe na kiasi. Tito 2:6",
+        "translation_quote": "Vivyo hivyo, vijana waume waonye wawe na kiasi. Tito 2:6"
+      },
+      {
+        "location": "Paragraph beginning “Get your hearts purified by the Word of God”",
+        "severity": "minor",
+        "source_quote": "Modesty is the hedge of chastity",
+        "suggested_fix": "Kiasi ni ua wa usafi wa moyo",
+        "translation_quote": "Heshima ni ua wa usafi wa moyo"
+      }
+    ],
+    "findings_complete": true,
+    "passed": false,
+    "score": 93
+  }
+}

@@ -1,0 +1,28 @@
+{
+  "findings": [
+    {
+      "location": "Image alt text",
+      "severity": "major",
+      "source_quote": "A burdened traveler stands before a doorway marked THE LAW.",
+      "suggested_fix": "En tyngd av bördor står framför en dörr märkt LAGEN.",
+      "translation_quote": "En tyngd av bördor står framför en dörr märkt LAGEN."
+    },
+    {
+      "location": "First paragraph, sentence 2",
+      "severity": "minor",
+      "source_quote": "and it is only Jesus who pleases Him.",
+      "suggested_fix": "... och det är endast Jesus som behagar honom.",
+      "translation_quote": "... och det är endast Jesus som behagar honom."
+    },
+    {
+      "location": "First paragraph, sentence 3",
+      "severity": "minor",
+      "source_quote": "He is well pleased.",
+      "suggested_fix": "... är han mycket nöjd.",
+      "translation_quote": "... är han välbehaglig."
+    }
+  ],
+  "outcome": "quality_rejection",
+  "reason": null,
+  "stage": "review1"
+}

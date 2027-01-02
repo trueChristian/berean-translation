@@ -1,0 +1,32 @@
+{
+  "received_at": "2027-01-02T13:06:03+00:00",
+  "response": {
+    "content": "{\"findings\":[{\"location\":\"“পাপীর চরিত্রে অভিনয় এবং অভিনয়ের সময় পাপ করা” অংশ\",\"severity\":\"minor\",\"source_quote\":\"“He did a good job convincing us all that he was a drunken sot.”\",\"suggested_fix\":\"“সে আমাদের সবাইকে বিশ্বাস করাতে ভালোই পারল যে সে এক মাতাল।”\",\"translation_quote\":\"“সে আমাদের সবাইকে বিশ্বাস করাতে ভালোই পারল যে সে এক মাতাল লম্পট।”\"}],\"findings_complete\":true,\"passed\":true,\"score\":98}",
+    "content_bytes": 697,
+    "content_evidence_truncated": false,
+    "content_sha256": "bf5a287fd076e02cb203a18a21e1cdbebf580ebf3fc1fe08c88729d052506b5c",
+    "finish_reason": "stop",
+    "model": "gpt-6-luna",
+    "outcome": "structured_response",
+    "provider_failure": null,
+    "usage": {
+      "completion_tokens": 795,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 662,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 10074,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 8971,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 10869
+    }
+  },
+  "review_attempts": 1,
+  "stage": "review1",
+  "translation_attempts": 1
+}

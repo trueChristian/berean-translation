@@ -1,0 +1,32 @@
+{
+  "received_at": "2027-01-02T13:06:10+00:00",
+  "response": {
+    "content": "{\"findings\":[{\"location\":\"Premier paragraphe\",\"severity\":\"minor\",\"source_quote\":\"This spiritual exercise is especially geared for families.\",\"suggested_fix\":\"Remplacer « Ce exercice spirituel » par « Cet exercice spirituel ».\",\"translation_quote\":\"Ce exercice spirituel s’adresse particulièrement aux familles.\"}],\"findings_complete\":true,\"passed\":true,\"score\":99}",
+    "content_bytes": 371,
+    "content_evidence_truncated": false,
+    "content_sha256": "05278c0a7a57e34d8fe1a586f203be09dc6a4c06d201cc05b33a1ea1ab5617a0",
+    "finish_reason": "stop",
+    "model": "gpt-6-luna",
+    "outcome": "structured_response",
+    "provider_failure": null,
+    "usage": {
+      "completion_tokens": 278,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 188,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 4549,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 3446,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 4827
+    }
+  },
+  "review_attempts": 1,
+  "stage": "review1",
+  "translation_attempts": 1
+}

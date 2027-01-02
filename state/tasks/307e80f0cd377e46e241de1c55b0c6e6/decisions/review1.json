@@ -1,0 +1,14 @@
+{
+  "findings": [
+    {
+      "location": "HTML, paragraph beginning „Weißt du, dass du dein Leben…“",
+      "severity": "minor",
+      "source_quote": "Time you can make a phone call.",
+      "suggested_fix": "Replace „Du kannst einen Anruf machen.“ with „Du kannst einen Anruf tätigen.“",
+      "translation_quote": "Du kannst einen Anruf machen."
+    }
+  ],
+  "outcome": "quality_pass",
+  "reason": null,
+  "stage": "review1"
+}

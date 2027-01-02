@@ -1,0 +1,21 @@
+{
+  "findings": [
+    {
+      "location": "Paragraph 6",
+      "severity": "minor",
+      "source_quote": "“Our perspective makes a world of difference.”",
+      "suggested_fix": "Replace the final sentence with: ״נקודת המבט שלנו עושה הבדל עצום.״",
+      "translation_quote": "״נקודת המבט שלנו משנה את העולם כולו.״"
+    },
+    {
+      "location": "Paragraph 12",
+      "severity": "minor",
+      "source_quote": "“the joy of a sweet little baby”",
+      "suggested_fix": "Replace ״פעוט מתוק״ with ״תינוק מתוק״.",
+      "translation_quote": "״השמחה שבפעוט מתוק״"
+    }
+  ],
+  "outcome": "quality_pass",
+  "reason": null,
+  "stage": "review1"
+}

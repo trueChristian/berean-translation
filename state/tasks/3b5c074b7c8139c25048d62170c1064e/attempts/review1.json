@@ -1,0 +1,32 @@
+{
+  "received_at": "2027-01-02T13:06:04+00:00",
+  "response": {
+    "content": "{\"findings\":[{\"location\":\"Paragraph beginning “We may have a legalistic bishop”; paragraph beginning “This happens because…”\",\"severity\":\"major\",\"source_quote\":\"“We may have a legalistic bishop or a legalistic church” and “we will become legalistic”\",\"suggested_fix\":\"Replace each instance of חוקי with a term meaning legalistic, such as פורמליסטי or קפדן מבחינה הלכתית, and adjust agreement as needed.\",\"translation_quote\":\"“ייתכן שהיה לנו בישוף חוקי או כנסייה חוקית” and “נהיה חוקיים”\"},{\"location\":\"Paragraph beginning “The problem is not in the ‘action’”; paragraph beginning “Secondly—and may I add…”; final paragraph\",\"severity\":\"minor\",\"source_quote\":\"“the ‘re-’ part of reaction”; “neutralize any re-action”; “delivered from re-action”\",\"suggested_fix\":\"Make the Hebrew wordplay intelligible and grammatical in each occurrence, for example by explaining that the prefix re- conveys reversal; avoid the malformed form תגובהה.\",\"translation_quote\":\"“החלק ״תגובה״” and “<u>תגובה</u>ה”\"}],\"findings_complete\":true,\"passed\":false,\"score\":92}",
+    "content_bytes": 1206,
+    "content_evidence_truncated": false,
+    "content_sha256": "b98a91a22bd8bc6c025584be72fc2e6f1879a4cd76148ede534c2709fe7edcf1",
+    "finish_reason": "stop",
+    "model": "gpt-6-luna",
+    "outcome": "structured_response",
+    "provider_failure": null,
+    "usage": {
+      "completion_tokens": 948,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 670,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 9286,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 8183,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 10234
+    }
+  },
+  "review_attempts": 1,
+  "stage": "review1",
+  "translation_attempts": 1
+}

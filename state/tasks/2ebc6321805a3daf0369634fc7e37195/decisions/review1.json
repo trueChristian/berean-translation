@@ -1,0 +1,21 @@
+{
+  "findings": [
+    {
+      "location": "Paragraph 8",
+      "severity": "major",
+      "source_quote": "“the many difficulties and apostasies found in the church today”",
+      "suggested_fix": "Replace “הקשיים והכפירות הרבות” with “הקשיים הרבים ומעשי נטישת האמונה” to preserve the distinction between difficulties and apostasies.",
+      "translation_quote": "“הקשיים והכפירות הרבות המצויות בכנסייה כיום”"
+    },
+    {
+      "location": "Paragraph 2",
+      "severity": "minor",
+      "source_quote": "“every single jot and tittle contained in each copy”",
+      "suggested_fix": "Use the conventional Hebrew expression “כל קוצו של יוד” (for example: “אני קוראת כל קוצו של יוד בכל גיליון”) rather than wording that can mean “every tag.”",
+      "translation_quote": "“כל תג ותג שבכל גיליון”"
+    }
+  ],
+  "outcome": "quality_rejection",
+  "reason": null,
+  "stage": "review1"
+}

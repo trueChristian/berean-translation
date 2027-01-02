@@ -1,0 +1,14 @@
+{
+  "findings": [
+    {
+      "location": "正文第2段",
+      "severity": "minor",
+      "source_quote": "I will keep you posted on its availability.",
+      "suggested_fix": "我会随时告知大家这本书何时可以获得。",
+      "translation_quote": "我会随时告知大家这本书何时可以买到。"
+    }
+  ],
+  "outcome": "complete",
+  "reason": null,
+  "stage": "terminal"
+}

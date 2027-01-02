@@ -1,0 +1,32 @@
+{
+  "received_at": "2027-01-02T13:05:59+00:00",
+  "response": {
+    "content": "{\"findings\":[{\"location\":\"Article, paragraph 4\",\"severity\":\"major\",\"source_quote\":\"“more substance is often found in the worlds’ musical Philosophizers than in the ‘churches’ Theologizers”\",\"suggested_fix\":\"Replace “falsafa nyingi zaidi hupatikana katika wanafalsafa wa muziki wa dunia kuliko wanatheolojia wa ‘makanisa’” with “mara nyingi maudhui yenye kina zaidi hupatikana kwa wanafalsafa wa muziki wa dunia kuliko kwa wanatheolojia wa ‘makanisa’.”\",\"translation_quote\":\"“mara nyingi falsafa nyingi zaidi hupatikana katika wanafalsafa wa muziki wa dunia kuliko wanatheolojia wa ‘makanisa’”\"}],\"findings_complete\":true,\"passed\":false,\"score\":92}",
+    "content_bytes": 681,
+    "content_evidence_truncated": false,
+    "content_sha256": "8f2b111375989bbe32ee0cef1ed96b0ece96fbcb505b11e096f1460e7620d2c4",
+    "finish_reason": "stop",
+    "model": "gpt-6-luna",
+    "outcome": "structured_response",
+    "provider_failure": null,
+    "usage": {
+      "completion_tokens": 782,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 592,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 3442,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 2339,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 4224
+    }
+  },
+  "review_attempts": 1,
+  "stage": "review1",
+  "translation_attempts": 1
+}

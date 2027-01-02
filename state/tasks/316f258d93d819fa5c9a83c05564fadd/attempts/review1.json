@@ -1,0 +1,32 @@
+{
+  "received_at": "2027-01-02T13:06:00+00:00",
+  "response": {
+    "content": "{\"findings\":[{\"location\":\"HTML, paragraphe sous « Fais de moi une épouse… », phrase commençant par « Rends-moi adaptable… »\",\"severity\":\"minor\",\"source_quote\":\"adopting his priorities, goals and desires as my own\",\"suggested_fix\":\"Remplacer « faisant miens ses priorités, ses objectifs et ses désirs » par « faisant miennes ses priorités, ses objectifs et ses désirs ».\",\"translation_quote\":\"faisant miens ses priorités, ses objectifs et ses désirs\"}],\"findings_complete\":true,\"passed\":true,\"score\":99}",
+    "content_bytes": 522,
+    "content_evidence_truncated": false,
+    "content_sha256": "d96b5ed14ab4f79bbeb0cb9e858a0c3279f005e6d9b740cf33db50fe93083b3d",
+    "finish_reason": "stop",
+    "model": "gpt-6-luna",
+    "outcome": "structured_response",
+    "provider_failure": null,
+    "usage": {
+      "completion_tokens": 631,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 492,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 4938,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 3835,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 5569
+    }
+  },
+  "review_attempts": 1,
+  "stage": "review1",
+  "translation_attempts": 1
+}

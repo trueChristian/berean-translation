@@ -1,0 +1,32 @@
+{
+  "received_at": "2027-01-02T13:06:01+00:00",
+  "response": {
+    "content": "{\"findings\":[{\"location\":\"HTML, poem stanza 1, line 3\",\"severity\":\"major\",\"source_quote\":\"“The fathers are encouraged, and those alone in life,”\",\"suggested_fix\":\"“Die Väter werden angesprochen, ebenso die, die unverheiratet leben,”\",\"translation_quote\":\"“Die Väter werden angesprochen, ebenso, wer einsam lebt,”\"},{\"location\":\"HTML, poem stanza about teaching children, line 3\",\"severity\":\"major\",\"source_quote\":\"“When she sits within her house, and when she walks along the way;”\",\"suggested_fix\":\"“Wenn sie in ihrem Haus sitzt und wenn sie des Weges geht;”\",\"translation_quote\":\"“wenn sie im Haus sitzt und wenn sie unterwegs sind,”\"}],\"findings_complete\":true,\"passed\":false,\"score\":92}",
+    "content_bytes": 716,
+    "content_evidence_truncated": false,
+    "content_sha256": "afb91392a1f599316c0db38dc4081b1ace8f4be152c3185ca01b21d0b8f042c2",
+    "finish_reason": "stop",
+    "model": "gpt-6-luna",
+    "outcome": "structured_response",
+    "provider_failure": null,
+    "usage": {
+      "completion_tokens": 878,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 688,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 4355,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 3252,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 5233
+    }
+  },
+  "review_attempts": 1,
+  "stage": "review1",
+  "translation_attempts": 1
+}

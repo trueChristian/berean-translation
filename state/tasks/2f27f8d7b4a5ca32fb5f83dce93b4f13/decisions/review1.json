@@ -1,0 +1,21 @@
+{
+  "findings": [
+    {
+      "location": "Paragraph beginning “Kutokana na dhambi hiyo ya kwanza”",
+      "severity": "major",
+      "source_quote": "“God is with babies and children, but He does not force His will in them”",
+      "suggested_fix": "“Mungu yuko pamoja na watoto wachanga na watoto, lakini halazimishi mapenzi yake juu yao”",
+      "translation_quote": "“Mungu yuko pamoja na watoto wachanga na watoto, lakini hawalazimishi mapenzi yake”"
+    },
+    {
+      "location": "Second quotation attributed to Cyprian",
+      "severity": "minor",
+      "source_quote": "“He has renewed us by the quickening of His blood”",
+      "suggested_fix": "“Ametufanya wapya kwa kutuhuisha kwa damu yake”",
+      "translation_quote": "“Am tufanya wapya kwa kutuhuisha kwa damu yake”"
+    }
+  ],
+  "outcome": "quality_rejection",
+  "reason": null,
+  "stage": "review1"
+}

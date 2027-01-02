@@ -1,0 +1,32 @@
+{
+  "received_at": "2027-01-02T13:06:02+00:00",
+  "response": {
+    "content": "{\"findings\":[{\"location\":\"Изображение, alt-текст\",\"severity\":\"minor\",\"source_quote\":\"An armored soldier holds a sword and a shield marked with a cross.\",\"suggested_fix\":\"Воин в доспехах держит меч и щит с изображением креста.\",\"translation_quote\":\"Вооружённый доспехами воин держит меч и щит с изображением креста.\"}],\"findings_complete\":true,\"passed\":true,\"score\":99}",
+    "content_bytes": 485,
+    "content_evidence_truncated": false,
+    "content_sha256": "056e5c488554002776763a8c0dee349e751829b4a464f05b9a1cab41349e207f",
+    "finish_reason": "stop",
+    "model": "gpt-6-luna",
+    "outcome": "structured_response",
+    "provider_failure": null,
+    "usage": {
+      "completion_tokens": 625,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 512,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 2689,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 1586,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 3314
+    }
+  },
+  "review_attempts": 1,
+  "stage": "review1",
+  "translation_attempts": 1
+}

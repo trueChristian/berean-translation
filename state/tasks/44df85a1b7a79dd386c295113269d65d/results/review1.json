@@ -1,0 +1,52 @@
+{
+  "provenance": {
+    "model": "gpt-6-luna",
+    "request_id": "b0dcfdfc-cf62-4f48-845d-400696bced76",
+    "response_id": "chatcmpl-F1stnRZ6rsqArs1PIA8rUc9j2l9lq",
+    "usage": {
+      "completion_tokens": 682,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 437,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 2385,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 1282,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 3067
+    }
+  },
+  "received_at": "2027-01-02T13:06:08+00:00",
+  "result": {
+    "findings": [
+      {
+        "location": "首段开头",
+        "severity": "minor",
+        "source_quote": "A few years ago",
+        "suggested_fix": "将首字母装饰元素中的“A”移除，使中文段落直接以“几年前”开头。",
+        "translation_quote": "<span class=\"drop-cap\">A</span>几年前"
+      },
+      {
+        "location": "首段",
+        "severity": "minor",
+        "source_quote": "he preached a sermon that really made me think",
+        "suggested_fix": "改为“讲了一篇发人深省的道”或“讲了一篇令我深思的道”，避免“讲了一篇……的道”当前搭配不自然。",
+        "translation_quote": "讲了一篇让我深受启发的道"
+      },
+      {
+        "location": "第四段",
+        "severity": "minor",
+        "source_quote": "the Lord smote his heart",
+        "suggested_fix": "可改为“主感动他的心，使他知罪”，更自然地表达主使他内心受到责备、醒悟。",
+        "translation_quote": "主使他的心受责备"
+      }
+    ],
+    "findings_complete": true,
+    "passed": true,
+    "score": 96
+  }
+}

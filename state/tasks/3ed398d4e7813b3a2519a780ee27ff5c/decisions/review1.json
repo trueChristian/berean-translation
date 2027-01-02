@@ -1,0 +1,14 @@
+{
+  "findings": [
+    {
+      "location": "HTML, Richmond letter, paragraph beginning “Bid asseblief vir ons gesin”",
+      "severity": "major",
+      "source_quote": "“It might be that we will have to home church. It may be the only safe place to go to church.”",
+      "suggested_fix": "Change the first sentence to “Dit kan wees dat ons dalk tuis kerk sal moet hou.”",
+      "translation_quote": "“Dit kan wees dat ons ’n huisgemeente sal moet vorm. Dit is dalk die enigste veilige plek om kerk toe te gaan.”"
+    }
+  ],
+  "outcome": "quality_rejection",
+  "reason": null,
+  "stage": "review1"
+}

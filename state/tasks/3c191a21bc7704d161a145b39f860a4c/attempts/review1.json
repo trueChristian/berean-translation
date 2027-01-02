@@ -1,0 +1,32 @@
+{
+  "received_at": "2027-01-02T13:06:04+00:00",
+  "response": {
+    "content": "{\"findings\":[{\"location\":\"HTML blockquote, reported store visit\",\"severity\":\"minor\",\"source_quote\":\"“the little girl at the register said as she wrinkled her nose.”\",\"suggested_fix\":\"Replace “akikunjua pua yake” with “akikunja pua yake” to convey that she wrinkled her nose.\",\"translation_quote\":\"“yule msichana mdogo aliyekuwa kwenye kaunta alisema huku akikunjua pua yake.”\"}],\"findings_complete\":true,\"passed\":true,\"score\":98}",
+    "content_bytes": 445,
+    "content_evidence_truncated": false,
+    "content_sha256": "72e5461530cc3772ce47f0258f227ca93be6b54a498337bd4d73ce34ff1efb23",
+    "finish_reason": "stop",
+    "model": "gpt-6-luna",
+    "outcome": "structured_response",
+    "provider_failure": null,
+    "usage": {
+      "completion_tokens": 669,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 537,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 4401,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 3298,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 5070
+    }
+  },
+  "review_attempts": 1,
+  "stage": "review1",
+  "translation_attempts": 1
+}

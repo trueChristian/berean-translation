@@ -5,7 +5,6 @@
   "autonomous_recovery": false,
   "base_html_sha256": null,
   "base_metadata_sha256": null,
-  "batch": "0e8f83001e384156bacfb86f65ea0569",
   "campaign": "auto-7f0add8bfa4ecf4ec6308491de7831ded60fcebf1cb236c30e037d82d1553f61",
   "created_at": "2026-12-04T12:38:23+00:00",
   "events": [
@@ -28,10 +27,39 @@
         },
         "total_tokens": 2372
       }
+    },
+    {
+      "model": "gpt-6-luna",
+      "stage": "review1",
+      "usage": {
+        "completion_tokens": 781,
+        "completion_tokens_details": {
+          "accepted_prediction_tokens": 0,
+          "audio_tokens": 0,
+          "reasoning_tokens": 671,
+          "rejected_prediction_tokens": 0
+        },
+        "prompt_tokens": 2649,
+        "prompt_tokens_details": {
+          "audio_tokens": 0,
+          "cache_write_tokens": 1546,
+          "cached_tokens": 1100
+        },
+        "total_tokens": 3430
+      }
     }
   ],
   "failure_kind": "structured_response",
-  "findings": [],
+  "findings": [
+    {
+      "location": "Article body, paragraph beginning “Ik ben geen baby…”",
+      "severity": "minor",
+      "source_quote": "“primed up”",
+      "suggested_fix": "Vervang “opgetuigd” door “klaargestoomd” om de betekenis van voorbereid of klaargemaakt beter weer te geven.",
+      "translation_quote": "“opgetuigd”"
+    }
+  ],
+  "finished_at": "2027-01-02T13:06:01+00:00",
   "id": "35199394e1c3b8652975971991793e7c",
   "issue_id": "3fba45ba-eb36-49bf-9272-4767bc5087d3",
   "language": "nld",
@@ -120,9 +148,11 @@
     }
   },
   "protected": false,
+  "quality_score": 98,
   "rejection_reason": "Audit the full candidate against the authoritative English and substantiate each finding",
   "review_attempts": 1,
   "review_model": "gpt-6-luna",
+  "review_model_actual": "gpt-6-luna",
   "source_snapshot": "state/sources/796d83bddb7bb7eaf93e8c1e3155ae17089065728289ed4566f00c6cee819fa3.json",
   "stage": "review1",
   "stage_budget": {
@@ -138,7 +168,7 @@
     "total_reserved_usd": 0.086349,
     "version": 1
   },
-  "status": "in_batch",
+  "status": "complete",
   "translation_attempts": 1,
   "translation_key": "404688eb69c2116413d04c08048664a4d695d53a9bfb3a59b3e9ab6bd1207373",
   "translation_model_actual": "gpt-6-luna"

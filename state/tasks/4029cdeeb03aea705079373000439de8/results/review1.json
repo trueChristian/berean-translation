@@ -1,0 +1,38 @@
+{
+  "provenance": {
+    "model": "gpt-6-luna",
+    "request_id": "e6bee7c6-17b9-4201-bfa0-9901416da303",
+    "response_id": "chatcmpl-F1srWIIFGjPDa24uvTWyVhRSbWuxu",
+    "usage": {
+      "completion_tokens": 630,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 512,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 3344,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 2241,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 3974
+    }
+  },
+  "received_at": "2027-01-02T13:06:06+00:00",
+  "result": {
+    "findings": [
+      {
+        "location": "Paragraf 4",
+        "severity": "minor",
+        "source_quote": "“more substance is often found in the worlds’ musical Philosophizers”",
+        "suggested_fix": "Pertimbangkan “para pemikir filosofis dalam musik duniawi” agar “dunia” tidak terbaca sebagai genre musik dunia (world music).",
+        "translation_quote": "“sering kali ada lebih banyak substansi dalam para filsuf musik dunia”"
+      }
+    ],
+    "findings_complete": true,
+    "passed": true,
+    "score": 98
+  }
+}

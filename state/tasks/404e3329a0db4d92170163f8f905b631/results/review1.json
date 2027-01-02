@@ -1,0 +1,38 @@
+{
+  "provenance": {
+    "model": "gpt-6-luna",
+    "request_id": "24f670a0-87fe-4974-b31b-f8e6bc0c4090",
+    "response_id": "chatcmpl-F1ssLISGVbZvnP6VkL2I9tFdCxxNB",
+    "usage": {
+      "completion_tokens": 652,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 535,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 2528,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 1425,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 3180
+    }
+  },
+  "received_at": "2027-01-02T13:06:06+00:00",
+  "result": {
+    "findings": [
+      {
+        "location": "Lead paragraph, drop-cap span",
+        "severity": "minor",
+        "source_quote": "<span class=\"drop-cap\">A</span> few years ago",
+        "suggested_fix": "Remove the English drop-cap letter while retaining the span structure: <span class=\"drop-cap\"></span> چند سال پہلے",
+        "translation_quote": "<span class=\"drop-cap\">A</span> چند سال پہلے"
+      }
+    ],
+    "findings_complete": true,
+    "passed": true,
+    "score": 99
+  }
+}

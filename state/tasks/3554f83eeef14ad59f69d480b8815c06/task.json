@@ -5,7 +5,6 @@
   "autonomous_recovery": false,
   "base_html_sha256": null,
   "base_metadata_sha256": null,
-  "batch": "0e8f83001e384156bacfb86f65ea0569",
   "campaign": "auto-7f0add8bfa4ecf4ec6308491de7831ded60fcebf1cb236c30e037d82d1553f61",
   "created_at": "2026-12-04T12:38:24+00:00",
   "events": [
@@ -28,10 +27,45 @@
         },
         "total_tokens": 10510
       }
+    },
+    {
+      "model": "gpt-6-luna",
+      "stage": "review1",
+      "usage": {
+        "completion_tokens": 840,
+        "completion_tokens_details": {
+          "accepted_prediction_tokens": 0,
+          "audio_tokens": 0,
+          "reasoning_tokens": 573,
+          "rejected_prediction_tokens": 0
+        },
+        "prompt_tokens": 10864,
+        "prompt_tokens_details": {
+          "audio_tokens": 0,
+          "cache_write_tokens": 9761,
+          "cached_tokens": 1100
+        },
+        "total_tokens": 11704
+      }
     }
   ],
   "failure_kind": "structured_response",
-  "findings": [],
+  "findings": [
+    {
+      "location": "Houses, paragraph beginning “As we lived among our people”",
+      "severity": "major",
+      "source_quote": "“He is the only choice we felt clear with at this time from among the men who are in leadership roles.”",
+      "suggested_fix": "«Entre los hombres que ocupan puestos de liderazgo, es el único que tenemos claro que debe ser ordenado en este momento.»",
+      "translation_quote": "«Entre los hombres que ocupan puestos de liderazgo, es el único en quien sentimos que podemos confiar plenamente en este momento.»"
+    },
+    {
+      "location": "Hopes, paragraph beginning “Here then is my dream”",
+      "severity": "major",
+      "source_quote": "“we could distribute 100 of these NT tape sets without difficulty in the villages within fifteen miles of Bunbon.”",
+      "suggested_fix": "«podríamos distribuir sin dificultad 100 juegos de estas cintas del Nuevo Testamento en las aldeas situadas a menos de quince millas de Bunbon.»",
+      "translation_quote": "«podríamos distribuir sin dificultad 100 juegos de estas cintas del Nuevo Testamento en las aldeas situadas a quince millas de Bunbon.»"
+    }
+  ],
   "id": "3554f83eeef14ad59f69d480b8815c06",
   "issue_id": "3fba45ba-eb36-49bf-9272-4767bc5087d3",
   "language": "spa",
@@ -120,11 +154,13 @@
     }
   },
   "protected": false,
+  "quality_score": 92,
   "rejection_reason": "Audit the full candidate against the authoritative English and substantiate each finding",
   "review_attempts": 1,
   "review_model": "gpt-6-luna",
+  "review_model_actual": "gpt-6-luna",
   "source_snapshot": "state/sources/bc2e217ff66e0fd69bd7b24abb85374f7e779c03073f6a7fc22f6b3a02dfcdfe.json",
-  "stage": "review1",
+  "stage": "correct",
   "stage_budget": {
     "initial_stage": "translate",
     "max_candidate_bytes": 120000,
@@ -138,7 +174,7 @@
     "total_reserved_usd": 0.092075,
     "version": 1
   },
-  "status": "in_batch",
+  "status": "queued",
   "translation_attempts": 1,
   "translation_key": "27d530acf5505607eb6c14583ee7223feb5af2ecfb7bb812c3284c02e6e2a27d",
   "translation_model_actual": "gpt-6-luna"

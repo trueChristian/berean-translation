@@ -1,0 +1,52 @@
+{
+  "provenance": {
+    "model": "gpt-6-luna",
+    "request_id": "af70369c-f3c9-4372-92af-b2ec6a53321a",
+    "response_id": "chatcmpl-F1ss7aDEigXgGSMAtklh9WLCTjCkC",
+    "usage": {
+      "completion_tokens": 862,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 610,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 3137,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 2034,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 3999
+    }
+  },
+  "received_at": "2027-01-02T13:06:03+00:00",
+  "result": {
+    "findings": [
+      {
+        "location": "Title",
+        "severity": "minor",
+        "source_quote": "From the Editor",
+        "suggested_fix": "Από τον συντάκτη",
+        "translation_quote": "Από τον εκδότη"
+      },
+      {
+        "location": "Paragraph 2",
+        "severity": "minor",
+        "source_quote": "As a card-carrying member (spiritually speaking) of the Kingdom of God",
+        "suggested_fix": "Ως αφοσιωμένο μέλος του Βασιλείου του Θεού (πνευματικά μιλώντας)",
+        "translation_quote": "Ως μέλος του Βασιλείου του Θεού με την επίσημη ιδιότητα του μέλους (πνευματικά μιλώντας)"
+      },
+      {
+        "location": "Alt text for second image",
+        "severity": "minor",
+        "source_quote": "portrait of a bearded man seated at a desk",
+        "suggested_fix": "πορτρέτο ενός γενειοφόρου άνδρα καθισμένου σε ένα γραφείο εργασίας",
+        "translation_quote": "πορτρέτο ενός γενειοφόρου άνδρα καθισμένου σε γραφείο"
+      }
+    ],
+    "findings_complete": true,
+    "passed": true,
+    "score": 96
+  }
+}

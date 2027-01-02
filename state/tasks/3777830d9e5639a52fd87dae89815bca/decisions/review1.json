@@ -1,0 +1,21 @@
+{
+  "findings": [
+    {
+      "location": "Article, paragraph beginning “Brothers and sisters”",
+      "severity": "major",
+      "source_quote": "“Only through His enabling power all of us have been and can continue to be faithful in our part of His great harvest field.”",
+      "suggested_fix": "Replace the final sentence with: “শুধু তাঁরই শক্তিতে আমরা সবাই তাঁর মহান শস্যক্ষেতে আমাদের কাজের অংশে বিশ্বস্ত থেকেছি এবং ভবিষ্যতেও বিশ্বস্ত থাকতে পারব।”",
+      "translation_quote": "“তাঁর শক্তি না দিলে আমাদের কেউই তাঁর মহান শস্যক্ষেতে আমাদের কাজের অংশে বিশ্বস্ত থাকতে পারতাম না, আর ভবিষ্যতেও পারব না।”"
+    },
+    {
+      "location": "Article, paragraph beginning “We walked a little ways around the lake”",
+      "severity": "major",
+      "source_quote": "“Esther practiced skipping stones”",
+      "suggested_fix": "Replace “এস্থার পাথর ছুড়ে পানিতে লাফিয়ে পড়তে শেখার অনুশীলন করল” with “এস্থার পানিতে পাথর ছুড়ে সেগুলো লাফিয়ে চলার অনুশীলন করল” (or another idiomatic Bengali rendering of skipping stones).",
+      "translation_quote": "“এস্থার পাথর ছুড়ে পানিতে লাফিয়ে পড়তে শেখার অনুশীলন করল”"
+    }
+  ],
+  "outcome": "quality_rejection",
+  "reason": null,
+  "stage": "review1"
+}

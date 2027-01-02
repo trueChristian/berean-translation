@@ -1,0 +1,28 @@
+{
+  "findings": [
+    {
+      "location": "Absatz beginnend mit „Ja, es verstrickt Millionen“",
+      "severity": "major",
+      "source_quote": "“Awake to righteousness, and sin not.” (1 Co 15:34)",
+      "suggested_fix": "<em>„Erwacht zur Gerechtigkeit und sündigt nicht.“</em> (1. Kor. 15,34)",
+      "translation_quote": "„Werdet rechtschaffen nüchtern und sündigt nicht.“ (1. Kor. 15,34)"
+    },
+    {
+      "location": "Absatz beginnend mit „Können wir nicht ehrlich darauf schauen“",
+      "severity": "major",
+      "source_quote": "“let us run with patience the race that is set before us.” (He 12:1)",
+      "suggested_fix": "<em>„… und mit Ausdauer den Wettlauf laufen, der vor uns liegt.“</em> (Hebr. 12,1)",
+      "translation_quote": "„… und mit Ausdauer laufen in dem Kampf, der vor uns liegt.“ (Hebr. 12,1)"
+    },
+    {
+      "location": "Absatz beginnend mit „Sollten wir einfach versuchen, dieses Ungeheuer zu zähmen?“",
+      "severity": "major",
+      "source_quote": "“make not provision for the flesh, to fulfil the lusts thereof.” (Ro 13:14)",
+      "suggested_fix": "<em>„… treibt nicht Vorsorge für das Fleisch, um seine Begierden zu erfüllen.“</em> (Röm. 13,14)",
+      "translation_quote": "„… treibt nicht Vorsorge für das Fleisch, dass Begierden wach werden.“ (Röm. 13,14)"
+    }
+  ],
+  "outcome": "quality_rejection",
+  "reason": null,
+  "stage": "review1"
+}

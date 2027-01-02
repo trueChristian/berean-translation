@@ -1,0 +1,32 @@
+{
+  "received_at": "2027-01-02T13:05:59+00:00",
+  "response": {
+    "content": "{\"findings\":[{\"location\":\"Första stycket, Psalmistens citat\",\"severity\":\"minor\",\"source_quote\":\"“Create within me a clean heart, O God, and renew a right spirit within me.”\",\"suggested_fix\":\"Ändra till exempelvis: ”Skapa i mig, Gud, ett rent hjärta och förnya en rätt ande i mig.”\",\"translation_quote\":\"”Skapa i mig, Gud, ett rent hjärta och ge mig på nytt en frimodig ande.”\"},{\"location\":\"Sista stycket före avslutningen\",\"severity\":\"minor\",\"source_quote\":\"“won three thousand bigoted enemies to the cross of a crucified Christ”\",\"suggested_fix\":\"Byt ”fanatiska fiender” mot ”fördomsfulla fiender” eller ”förstockade motståndare” så att bigoted återges utan betydelsen fanatisk.\",\"translation_quote\":\"”vann tretusen fanatiska fiender för den korsfäste Kristi kors”\"}],\"findings_complete\":true,\"passed\":true,\"score\":98}",
+    "content_bytes": 867,
+    "content_evidence_truncated": false,
+    "content_sha256": "221c696391faa0077cdc31983e5a23d286076436e5043eb8e392e811cf0b3570",
+    "finish_reason": "stop",
+    "model": "gpt-6-luna",
+    "outcome": "structured_response",
+    "provider_failure": null,
+    "usage": {
+      "completion_tokens": 976,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 728,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 6227,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 5124,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 7203
+    }
+  },
+  "review_attempts": 1,
+  "stage": "review1",
+  "translation_attempts": 1
+}

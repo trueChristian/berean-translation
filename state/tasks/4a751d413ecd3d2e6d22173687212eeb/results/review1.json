@@ -1,0 +1,45 @@
+{
+  "provenance": {
+    "model": "gpt-6-luna",
+    "request_id": "c3d10ac8-ac94-4887-95ac-7376fe921655",
+    "response_id": "chatcmpl-F1suXCud7AwRNCexYC5KAHggAyzdl",
+    "usage": {
+      "completion_tokens": 685,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 498,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 3697,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 2594,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 4382
+    }
+  },
+  "received_at": "2027-01-02T13:06:10+00:00",
+  "result": {
+    "findings": [
+      {
+        "location": "Paragraph 4",
+        "severity": "minor",
+        "source_quote": "“my handwriting flowed smoothly and beautifully”",
+        "suggested_fix": "Replace «har fløtt» with «har flytt»: «håndskriften min har flytt lett og vakkert»",
+        "translation_quote": "«håndskriften min har fløtt lett og vakkert»"
+      },
+      {
+        "location": "Final paragraph, editor’s note",
+        "severity": "minor",
+        "source_quote": "“step into the waters of spiritual exercises”",
+        "suggested_fix": "Use a more idiomatic rendering of the metaphor, for example: «våge seg ut på dypet i åndelige øvelser».",
+        "translation_quote": "«gå ut i det åndelige øvelsers vann»"
+      }
+    ],
+    "findings_complete": true,
+    "passed": true,
+    "score": 97
+  }
+}

@@ -5,7 +5,6 @@
   "autonomous_recovery": false,
   "base_html_sha256": null,
   "base_metadata_sha256": null,
-  "batch": "0e8f83001e384156bacfb86f65ea0569",
   "campaign": "auto-7f0add8bfa4ecf4ec6308491de7831ded60fcebf1cb236c30e037d82d1553f61",
   "created_at": "2026-12-04T12:38:25+00:00",
   "events": [
@@ -28,10 +27,46 @@
         },
         "total_tokens": 2858
       }
+    },
+    {
+      "model": "gpt-6-luna",
+      "stage": "review1",
+      "usage": {
+        "completion_tokens": 824,
+        "completion_tokens_details": {
+          "accepted_prediction_tokens": 0,
+          "audio_tokens": 0,
+          "reasoning_tokens": 620,
+          "rejected_prediction_tokens": 0
+        },
+        "prompt_tokens": 3148,
+        "prompt_tokens_details": {
+          "audio_tokens": 0,
+          "cache_write_tokens": 2045,
+          "cached_tokens": 1100
+        },
+        "total_tokens": 3972
+      }
     }
   ],
   "failure_kind": "structured_response",
-  "findings": [],
+  "findings": [
+    {
+      "location": "Poem, lines beginning “that I was passing by”",
+      "severity": "minor",
+      "source_quote": "that I was passing by / on the other side,",
+      "suggested_fix": "Replace “dat ik aan de overkant voorbijliep, / zoals in het verhaal,” with “dat ik aan de overkant voorbijliep,” to avoid adding an explanation absent from the source.",
+      "translation_quote": "dat ik aan de overkant voorbijliep, / zoals in het verhaal,"
+    },
+    {
+      "location": "Poem, list of people the speaker loved selectively",
+      "severity": "minor",
+      "source_quote": "the obedient ones;",
+      "suggested_fix": "Use “de gehoorzame kinderen;” or “de gehoorzame mensen;” for a more idiomatic rendering of “the obedient ones.”",
+      "translation_quote": "de gehoorzamen;"
+    }
+  ],
+  "finished_at": "2027-01-02T13:06:04+00:00",
   "id": "3b4d36a3a189ac35289b84f0c30bdce8",
   "issue_id": "445343a4-be17-4610-a1af-e3e197cb048d",
   "language": "nld",
@@ -120,9 +155,11 @@
     }
   },
   "protected": false,
+  "quality_score": 97,
   "rejection_reason": "Audit the full candidate against the authoritative English and substantiate each finding",
   "review_attempts": 1,
   "review_model": "gpt-6-luna",
+  "review_model_actual": "gpt-6-luna",
   "source_snapshot": "state/sources/d1c69b8b64fbb6bd3d477e086e88633ba79ca336e98de3ebc4b4e70183142779.json",
   "stage": "review1",
   "stage_budget": {
@@ -138,7 +175,7 @@
     "total_reserved_usd": 0.086529,
     "version": 1
   },
-  "status": "in_batch",
+  "status": "complete",
   "translation_attempts": 1,
   "translation_key": "aad921ec68edfd469d75ca4d175beab0aade592bea3897f2be6f02b4ace663fd",
   "translation_model_actual": "gpt-6-luna"

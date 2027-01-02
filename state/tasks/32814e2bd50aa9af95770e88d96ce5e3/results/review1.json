@@ -1,0 +1,52 @@
+{
+  "provenance": {
+    "model": "gpt-6-luna",
+    "request_id": "5d9443dd-9988-4074-b04d-b60b8e511ac4",
+    "response_id": "chatcmpl-F1srmEwEAIgJtjss3YReDc7Q7cVZ3",
+    "usage": {
+      "completion_tokens": 790,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 452,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 10906,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 9803,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 11696
+    }
+  },
+  "received_at": "2027-01-02T13:06:00+00:00",
+  "result": {
+    "findings": [
+      {
+        "location": "HTML, childhood paragraph",
+        "severity": "major",
+        "source_quote": "“we were not plain people”",
+        "suggested_fix": "Replace “non eravamo gente semplice” with a rendering that conveys the religious/cultural sense of “plain people,” for example “non appartenevamo a una comunità di mennoniti ‘plain’” (or another accurate description appropriate to the context).",
+        "translation_quote": "“non eravamo gente semplice”"
+      },
+      {
+        "location": "HTML, paragraph beginning “Un paio di mesi dopo la nascita di Joshua”",
+        "severity": "major",
+        "source_quote": "“the Lord was urging me to be anointed with oil and prayed for by the ministry”",
+        "suggested_fix": "Remove the unsupported reference to the laying on of hands; for example: “sapevo che il Signore mi spingeva a ricevere l’unzione con olio e le preghiere dei responsabili della chiesa”.",
+        "translation_quote": "“il Signore mi spingeva a ricevere l’unzione con olio e a farmi imporre le mani in preghiera dal ministero”"
+      },
+      {
+        "location": "HTML, paragraph beginning “Il 29 settembre”",
+        "severity": "minor",
+        "source_quote": "“On September 29th, 2004”",
+        "suggested_fix": "Translate the ordinal marker into Italian, for example: “Il 29 settembre 2004”.",
+        "translation_quote": "“Il 29 settembre<sup>th</sup> 2004”"
+      }
+    ],
+    "findings_complete": true,
+    "passed": false,
+    "score": 91
+  }
+}

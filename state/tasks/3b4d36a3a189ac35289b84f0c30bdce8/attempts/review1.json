@@ -1,0 +1,32 @@
+{
+  "received_at": "2027-01-02T13:06:04+00:00",
+  "response": {
+    "content": "{\"findings\":[{\"location\":\"Poem, lines beginning “that I was passing by”\",\"severity\":\"minor\",\"source_quote\":\"that I was passing by / on the other side,\",\"suggested_fix\":\"Replace “dat ik aan de overkant voorbijliep, / zoals in het verhaal,” with “dat ik aan de overkant voorbijliep,” to avoid adding an explanation absent from the source.\",\"translation_quote\":\"dat ik aan de overkant voorbijliep, / zoals in het verhaal,\"},{\"location\":\"Poem, list of people the speaker loved selectively\",\"severity\":\"minor\",\"source_quote\":\"the obedient ones;\",\"suggested_fix\":\"Use “de gehoorzame kinderen;” or “de gehoorzame mensen;” for a more idiomatic rendering of “the obedient ones.”\",\"translation_quote\":\"de gehoorzamen;\"}],\"findings_complete\":true,\"passed\":true,\"score\":97}",
+    "content_bytes": 785,
+    "content_evidence_truncated": false,
+    "content_sha256": "f9e2887e016521f980f48f1609b2d17198ec3c5ae3392b25bab631ee7a2cf71c",
+    "finish_reason": "stop",
+    "model": "gpt-6-luna",
+    "outcome": "structured_response",
+    "provider_failure": null,
+    "usage": {
+      "completion_tokens": 824,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 620,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 3148,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 2045,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 3972
+    }
+  },
+  "review_attempts": 1,
+  "stage": "review1",
+  "translation_attempts": 1
+}
