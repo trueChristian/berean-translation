@@ -1,0 +1,32 @@
+{
+  "received_at": "2027-01-02T06:26:43+00:00",
+  "response": {
+    "content": "{\"html\":\"<article data-article-id=\\\"2bfd1dd0-1380-4ff7-a36e-5e6fed7df29a\\\">\\n  <p class=\\\"poem\\\">Pagi-pagi aku menggerutu, “Banyak sekali yang harus dilakukan,<br>\\n  Sekarang giliranku mencuci piring, mengapa bukan giliranmu?”<br>\\n  Bayi itu sakit demam, katamu;<br>\\n  Pupuslah harapanku untuk menjahit hari ini.<br>\\n  Jangan sentuh aku, jangan senggol, sudah kubilang, “Tidak,<br>\\n  Aku tidak akan membantumu kalau kau begitu lamban.”<br>\\n  Aku mengeluh dan menggerutu sampai kusut hatiku.<br>\\n  Aku bersikap tidak hormat kepada Ibu, dan kesal kepada anak-anak.</p>\\n\\n  <p class=\\\"poem\\\">Malam hari, saat berbaring di tempat tidur,<br>\\n  Aku merasa sangat sedih saat mengenang hari yang kulewati.<br>\\n  “Aku benar-benar buruk sekali,” kataku pada diri sendiri sambil mengeluh,<br>\\n  Teladan baik apa yang seharusnya kutunjukkan?<br>\\n  Dalam mimpi, aku sering kali begitu manis dan baik;<br>\\n  Kubayangkan diriku memberkati orang-orang yang kutemui.<br>\\n  Kubayangkan diriku sebagai gadis yang berhati baik,<br>\\n  Bernyanyi dan bersih-bersih sampai kepalaku pening,<br>\\n  Mengayun adik bayi yang sedang tumbuh gigi dan sakit;<br>\\n  Tertawa bersama saat ia melakukan hal yang menjengkelkan.</p>\\n\\n  <p class=\\\"poem\\\">Namun aku sudah berpikir, dan sampai pada kesimpulan;<br>\\n  Mengira perbuatan baik akan “terjadi begitu saja” hanyalah khayalan.<br>\\n  Kita perlu meluangkan waktu bersama Allah, membaca dan berdoa,<br>\\n  Dan dengan hati yang lembut, menaati kehendak-Nya.<br>\\n  Lalu tiba-tiba nyala api akan berkobar di hatimu,<br>\\n  Bersinar dari dalam, menghancurkan kegelapan.<br>\\n  Tak perlu lagi aku menjadi gadis manis dalam “mimpiku”;<br>\\n  Aku bisa menjadi sosok yang <em>sungguh nyata</em>, sinar matahari yang ceria.</p>\\n</article>\\n\",\"section\":null,\"subtitle\":null,\"title\":\"Diriku yang Pemarah\"}",
+    "content_bytes": 1851,
+    "content_evidence_truncated": false,
+    "content_sha256": "ccbbac5825516d4f84298785733b5613c6f6fb03027573fd5a90e8c3d41f1caa",
+    "finish_reason": "stop",
+    "model": "gpt-6-luna",
+    "outcome": "structured_response",
+    "provider_failure": null,
+    "usage": {
+      "completion_tokens": 577,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 0,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 1327,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 1324,
+        "cached_tokens": 0
+      },
+      "total_tokens": 1904
+    }
+  },
+  "review_attempts": 0,
+  "stage": "translate",
+  "translation_attempts": 1
+}

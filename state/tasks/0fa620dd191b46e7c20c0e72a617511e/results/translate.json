@@ -1,0 +1,30 @@
+{
+  "provenance": {
+    "model": "gpt-6-luna",
+    "request_id": "5a930c4b-005b-4fb5-ba36-c3670fb739eb",
+    "response_id": "chatcmpl-F1mh7WpDcuifuCBzCYLM7CifAJkG6",
+    "usage": {
+      "completion_tokens": 339,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 149,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 985,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 0,
+        "cached_tokens": 0
+      },
+      "total_tokens": 1324
+    }
+  },
+  "received_at": "2027-01-02T06:26:42+00:00",
+  "result": {
+    "html": "<article data-article-id=\"894895bc-1b0b-4f33-a9b9-b7242c114387\">\n  <p class=\"poem\">Nunca le corté el cuello a mi vecino,<br>\n  nunca le robé su oro;<br>\n  nunca arruiné su casa ni sus tierras;<br>\n  ¡pero que Dios tenga misericordia de mi alma!</p>\n\n  <p class=\"poem\">Pues me atormentan noche y día<br>\n  todos los actos que no he realizado;<br>\n  ¡oh, belleza que nunca intenté alcanzar!<br>\n  ¡oh, costoso valor que nunca conquisté!</p>\n</article>\n",
+    "section": null,
+    "subtitle": null,
+    "title": "CULPABLE"
+  }
+}

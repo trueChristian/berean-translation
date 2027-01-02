@@ -5,11 +5,40 @@
   "autonomous_recovery": false,
   "base_html_sha256": null,
   "base_metadata_sha256": null,
-  "batch": "bc8df725f5f44b15963fe118951a8f1c",
   "campaign": "auto-7f0add8bfa4ecf4ec6308491de7831ded60fcebf1cb236c30e037d82d1553f61",
   "created_at": "2026-12-04T12:38:25+00:00",
-  "events": [],
-  "findings": [],
+  "events": [
+    {
+      "model": "gpt-6-luna",
+      "stage": "translate",
+      "usage": {
+        "completion_tokens": 5337,
+        "completion_tokens_details": {
+          "accepted_prediction_tokens": 0,
+          "audio_tokens": 0,
+          "reasoning_tokens": 19,
+          "rejected_prediction_tokens": 0
+        },
+        "prompt_tokens": 4449,
+        "prompt_tokens_details": {
+          "audio_tokens": 0,
+          "cache_write_tokens": 4446,
+          "cached_tokens": 0
+        },
+        "total_tokens": 9786
+      }
+    }
+  ],
+  "failure_kind": "structured_response",
+  "findings": [
+    {
+      "location": "HTML/metadata contract",
+      "severity": "critical",
+      "source_quote": "",
+      "suggested_fix": "HTML structure, IDs, links, or immutable attributes changed; first difference at signature[94]: source /article[1]/ol[1]/li[17] ('end', 'li'); translation /article[1]/ol[1]/li[17]/em[2] ('start', 'em', ())",
+      "translation_quote": ""
+    }
+  ],
   "id": "20509cc7d2f964681c3698a6c6007ca9",
   "issue_id": "445343a4-be17-4610-a1af-e3e197cb048d",
   "language": "ben",
@@ -102,7 +131,7 @@
   "review_attempts": 0,
   "review_model": "gpt-6-luna",
   "source_snapshot": "state/sources/f880e150284b8b970b3e91f3b5a1f3d2a753f06d42ad95a313877241fbe18621.json",
-  "stage": "translate",
+  "stage": "correct",
   "stage_budget": {
     "initial_stage": "translate",
     "max_candidate_bytes": 120000,
@@ -116,8 +145,8 @@
     "total_reserved_usd": 0.090094,
     "version": 1
   },
-  "status": "in_batch",
+  "status": "queued",
   "translation_attempts": 1,
   "translation_key": "b1091ae033ea2ec8f01cc6bb22973f1ef549e0ae16e398cae88dc8e6acfa0256",
-  "translation_model_actual": null
+  "translation_model_actual": "gpt-6-luna"
 }

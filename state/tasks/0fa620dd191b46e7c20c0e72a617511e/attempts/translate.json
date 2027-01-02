@@ -1,0 +1,32 @@
+{
+  "received_at": "2027-01-02T06:26:42+00:00",
+  "response": {
+    "content": "{\"html\":\"<article data-article-id=\\\"894895bc-1b0b-4f33-a9b9-b7242c114387\\\">\\n  <p class=\\\"poem\\\">Nunca le corté el cuello a mi vecino,<br>\\n  nunca le robé su oro;<br>\\n  nunca arruiné su casa ni sus tierras;<br>\\n  ¡pero que Dios tenga misericordia de mi alma!</p>\\n\\n  <p class=\\\"poem\\\">Pues me atormentan noche y día<br>\\n  todos los actos que no he realizado;<br>\\n  ¡oh, belleza que nunca intenté alcanzar!<br>\\n  ¡oh, costoso valor que nunca conquisté!</p>\\n</article>\\n\",\"section\":null,\"subtitle\":null,\"title\":\"CULPABLE\"}",
+    "content_bytes": 537,
+    "content_evidence_truncated": false,
+    "content_sha256": "5662fe1b2c29e856410f89063e8d8f4f565db2621a06105a07d5520dd79783c1",
+    "finish_reason": "stop",
+    "model": "gpt-6-luna",
+    "outcome": "structured_response",
+    "provider_failure": null,
+    "usage": {
+      "completion_tokens": 339,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 149,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 985,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 0,
+        "cached_tokens": 0
+      },
+      "total_tokens": 1324
+    }
+  },
+  "review_attempts": 0,
+  "stage": "translate",
+  "translation_attempts": 1
+}

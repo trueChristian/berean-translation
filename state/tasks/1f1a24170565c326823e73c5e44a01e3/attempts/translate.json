@@ -1,0 +1,32 @@
+{
+  "received_at": "2027-01-02T06:26:49+00:00",
+  "response": {
+    "content": "{\"html\":\"<article data-article-id=\\\"de1ad3c0-8efc-4a93-a965-a92172801455\\\">\\n  <figure><img src=\\\"/images/articles/de1ad3c0-8efc-4a93-a965-a92172801455-1.jpg\\\" alt=\\\"Uma pessoa atravessa uma ponte estreita sobre um abismo identificado como Inferno, em direção ao Céu.\\\"></figure>\\n  <p>Provavelmente você já viu algo parecido em algum folheto, com um título do tipo “Como chegar ao Céu”. Mas a imagem está seriamente equivocada do ponto de vista doutrinário. Qual é o erro?</p>\\n  <p>O homem está fazendo mau uso da cruz! Ele deveria estar carregando a cruz, não usando-a como ponte. Em lugar algum somos instruídos a usar a cruz como ponte para o céu. Mas o próprio Jesus nos diz que, a menos que tomemos a cruz e o sigamos, é impossível sermos seus discípulos. Devemos usar a cruz exatamente como ele a usou.</p>\\n  <p>Os leitores da edição anterior se lembrarão da comparação entre anabatistas e evangélicos. A imagem acima e a imagem abaixo mostram graficamente a diferença entre as duas mentalidades teológicas. Paulo disse aos gálatas: “Mas longe esteja de mim gloriar-me, a não ser na cruz de nosso Senhor Jesus Cristo.” Muitas pessoas param aí e presumem que Paulo se referia ao que Jesus fez em sua cruz. Mas o versículo não termina aí! Ele continua, dizendo: “... por meio da qual o mundo está crucificado para mim, e eu para o mundo.” A cruz de que Paulo se gloriava era a cruz de Cristo no sentido de ser igual àquela que Cristo usou, mas agora era Paulo quem a carregava, seguindo os passos de Cristo. E, por meio dessa morte diária para si mesmo, para o pecado e para a carne, Cristo poderia então viver em Paulo e glorificá-lo. Sem que Paulo tomasse a cruz, isso não poderia ter acontecido.</p>\\n  <p>Você tomou a sua cruz ou apenas planeja usá-la como ponte depois que seu corpo morrer? Sinto muito, mas a cruz não é uma ponte; é um instrumento de morte a ser usado enquanto estamos nesta terra, e não depois. ~</p>\\n  <figure><img src=\\\"/images/articles/de1ad3c0-8efc-4a93-a965-a92172801455-2.jpg\\\" alt=\\\"Um homem aponta para uma cena com duas pessoas, placas indicando a Rua Larga e o Calvário, e uma pessoa carregando uma cruz.\\\"></figure>\\n</article>\\n\",\"section\":null,\"subtitle\":null,\"title\":\"O que há de errado com esta imagem?\"}",
+    "content_bytes": 2309,
+    "content_evidence_truncated": false,
+    "content_sha256": "92f8939d3373bf10f8734ed7cc05c2a098b09d46ea97e87a4be6b1c02ff828b1",
+    "finish_reason": "stop",
+    "model": "gpt-6-luna",
+    "outcome": "structured_response",
+    "provider_failure": null,
+    "usage": {
+      "completion_tokens": 740,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 122,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 1376,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 1373,
+        "cached_tokens": 0
+      },
+      "total_tokens": 2116
+    }
+  },
+  "review_attempts": 0,
+  "stage": "translate",
+  "translation_attempts": 1
+}

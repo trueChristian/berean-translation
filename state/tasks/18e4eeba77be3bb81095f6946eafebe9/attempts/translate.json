@@ -1,0 +1,32 @@
+{
+  "received_at": "2027-01-02T06:26:46+00:00",
+  "response": {
+    "content": "{\"html\":\"<article data-article-id=\\\"2678f630-bcec-45a4-9588-0cc69f70de4e\\\">\\n  <p class=\\\"poem\\\">¿Qué es una mujer virtuosa?<br>\\n  En efecto,<br>\\n  esa es una pregunta de enorme trascendencia.<br>\\n  Pues ¿cómo podemos alcanzar aquello que no podemos definir?<br>\\n  Tras diversos intentos por alcanzar lo supremo,<br>\\n  se ha llegado a una conclusión.<br>\\n  Una mujer virtuosa<br>\\n  irradia un aura de serenidad y confianza<br>\\n  incluso en medio de circunstancias sumamente difíciles,<br>\\n  porque sabe que está en la perfecta voluntad de Dios.<br>\\n  No teme mantenerse firme<br>\\n  sola<br>\\n  ni ser<br>\\n  «diferente»<br>\\n  si eso glorifica a Dios.<br>\\n  No acumula para sí<br>\\n  el oropel vulgar<br>\\n  de este mundo,<br>\\n  ni ayuda a otros a construir imperios para sí mismos.<br>\\n  Comprende que hay un tiempo para hablar<br>\\n  y un tiempo para callar,<br>\\n  y no se la encuentra culpable de parloteos vacíos.<br>\\n  No abrumará a la gente<br>\\n  con elogios interminables de sus logros,<br>\\n  aspiraciones,<br>\\n  antigüedades,<br>\\n  fantasías,<br>\\n  ni quejas sobre sus enfermedades.<br>\\n  No se queja ni coquetea.<br>\\n  Su sabiduría es ilimitada,<br>\\n  su tacto y perseverancia, verdaderamente asombrosos,<br>\\n  y la probabilidad de que te encuentres con ella es prácticamente nula.</p>\\n\\n  <p class=\\\"poem\\\">¿Por qué?<br>\\n  Porque hemos caído en un<br>\\n  letargo<br>\\n  irreflexivo y<br>\\n  pusilánime.<br>\\n  Nos hemos desequilibrado bastante.<br>\\n  Un extremo<br>\\n  es completamente dócil y de espíritu vacilante;<br>\\n  el otro,<br>\\n  odiosamente descarado.<br>\\n  Necesitamos con urgencia mujeres jóvenes que se abstengan<br>\\n  de ser esclavas engalanadas de la moda y la opinión pública<br>\\n  y alcancen una madurez firme.<br>\\n  Dediquémonos por completo a buscar a Dios.</p>\\n\\n  <p class=\\\"poem\\\">Pues solo al buscarlo<br>\\n  se encuentran la verdadera virtud y el equilibrio.</p>\\n</article>\\n\",\"section\":null,\"subtitle\":null,\"title\":\"En busca de la virtud\"}",
+    "content_bytes": 2036,
+    "content_evidence_truncated": false,
+    "content_sha256": "04b0c6f6991d6fe0d2266c76bfc612550b50580ab8e8460af1d22a1dd61013da",
+    "finish_reason": "stop",
+    "model": "gpt-6-luna",
+    "outcome": "structured_response",
+    "provider_failure": null,
+    "usage": {
+      "completion_tokens": 627,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 0,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 1404,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 1401,
+        "cached_tokens": 0
+      },
+      "total_tokens": 2031
+    }
+  },
+  "review_attempts": 0,
+  "stage": "translate",
+  "translation_attempts": 1
+}

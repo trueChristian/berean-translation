@@ -1,0 +1,30 @@
+{
+  "provenance": {
+    "model": "gpt-6-luna",
+    "request_id": "0eda8efc-c77b-4d62-84c8-9b095d32c4c6",
+    "response_id": "chatcmpl-F1mh71cka1gxGjLhKhSSK8qI0a2oG",
+    "usage": {
+      "completion_tokens": 368,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 160,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 997,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 0,
+        "cached_tokens": 0
+      },
+      "total_tokens": 1365
+    }
+  },
+  "received_at": "2027-01-02T06:26:44+00:00",
+  "result": {
+    "html": "<article data-article-id=\"69583771-9cc5-4b3e-aff1-e6c5968f7f50\">\n  <p class=\"poem\">Wanneer je in het verleden leeft,<br>met zijn fouten en spijt,<br>is het moeilijk. Ik ben daar niet.<br>Mijn naam is niet IK WAS.</p>\n  <p class=\"poem\">Wanneer je in de toekomst leeft,<br>met zijn problemen en angsten,<br>is het moeilijk. Ik ben daar niet.<br>Mijn naam is niet IK ZAL ZIJN.</p>\n  <p class=\"poem\">Wanneer je in dit moment leeft,<br>is het niet moeilijk. Ik ben hier.<br><strong>Mijn naam is IK BEN.</strong></p>\n</article>\n",
+    "section": null,
+    "subtitle": null,
+    "title": "Mijn naam is IK BEN"
+  }
+}

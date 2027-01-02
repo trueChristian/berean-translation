@@ -1,0 +1,30 @@
+{
+  "provenance": {
+    "model": "gpt-6-luna",
+    "request_id": "516458ff-0c26-455d-a01b-f6cf0c4fd32d",
+    "response_id": "chatcmpl-F1mh7PuYB1XcDIxMQR6kjkmswZ8AL",
+    "usage": {
+      "completion_tokens": 205,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 0,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 1009,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 0,
+        "cached_tokens": 0
+      },
+      "total_tokens": 1214
+    }
+  },
+  "received_at": "2027-01-02T06:26:47+00:00",
+  "result": {
+    "html": "<article data-article-id=\"69583771-9cc5-4b3e-aff1-e6c5968f7f50\">\n  <p class=\"poem\">Når du lever i fortiden,<br>med dens feil og anger,<br>er det vanskelig. Jeg er ikke der.<br>Mitt navn er ikke Jeg var.</p>\n  <p class=\"poem\">Når du lever i fremtiden,<br>med dens problemer og frykt,<br>er det vanskelig. Jeg er ikke der.<br>Mitt navn er ikke Jeg vil være.</p>\n  <p class=\"poem\">Når du lever i dette øyeblikket,<br>er det ikke vanskelig. Jeg er her.<br><strong>Mitt navn er JEG ER.</strong></p>\n</article>\n",
+    "section": null,
+    "subtitle": null,
+    "title": "Mitt navn er JEG ER"
+  }
+}

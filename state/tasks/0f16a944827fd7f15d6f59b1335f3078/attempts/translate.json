@@ -1,0 +1,32 @@
+{
+  "received_at": "2027-01-02T06:26:42+00:00",
+  "response": {
+    "content": "{\"html\":\"<article data-article-id=\\\"5a09fdc4-fb9e-4bdb-9501-bd4d5dfb1b5e\\\">\\n  <p class=\\\"lead\\\"><span class=\\\"drop-cap\\\">A</span> Miaka michache iliyopita, Daniel Kenaston, mmishonari huko Afrika Magharibi, alipokuwa nyumbani kwa likizo ya muda kutoka kazini, alihubiri mahubiri yaliyonifanya nitafakari sana. Alisimulia safari aliyofanya hadi ndani kabisa ya pori ili kuwafikia watu wa kabila la Kiafrika walioishi eneo la mbali. Kabila hilo lilikuwa limetengwa sana hivi kwamba ilionekana kana kwamba hakuna mtu mzungu aliyewahi kufika huko. Daniel alipowasili, wanakijiji walifurahi kumwona, nao walitaka kumpeleka Daniel akutane na mfalme wao. Daniel alifurahi sana na kuheshimiwa na mwaliko huo.</p>\\n\\n  <figure>\\n    <img src=\\\"/images/articles/5a09fdc4-fb9e-4bdb-9501-bd4d5dfb1b5e-1.png\\\" alt=\\\"Mchoro hafifu wa chupa tupu ya glasi ya Coca-Cola\\\">\\n  </figure>\\n\\n  <p>Alipokuwa akisogea karibu na kiti cha mfalme, mawazo yake yalikuwa yakizunguka, akifikiria jinsi mkutano huo ungekuwa. Baada ya kupitia taratibu zote za kimila zilizozoeleka katika utamaduni huo, mfalme alisema kwamba alitaka kumpa Daniel zawadi. Daniel alihisi kuheshimiwa.</p>\\n\\n  <p>Mfalme alimtuma mtumishi wake arudi kuchukua zawadi. Mtumishi alipokaribia, Daniel aliona kwamba alikuwa na mfuko mweusi mkononi. Akajiuliza, “Ni nini hasa kinachoweza kuwa ndani ya mfuko huo?” Daniel alipofikiria jinsi kabila hilo lilivyokuwa mbali sana, alizidi kutaka kujua zawadi hiyo ingeweza kuwa nini. Mtumishi alimkabidhi mfalme mfuko, naye mfalme akaitoa zawadi hiyo polepole. Daniel hakuamini alichokiona! Kwa mshangao wake, zawadi hiyo haikuwa kitu kingine ila chupa tupu ya Coca-Cola.</p>\\n\\n  <p>Daniel alitabasamu na kumshukuru mfalme kwa zawadi hiyo, lakini aliporudi nyumbani, Bwana aliugusa moyo wake. Alipotafakari kuhusu zawadi hiyo na kufikiria jinsi kabila hilo lilivyokuwa mbali kabisa, Daniel akawaza, “Ni jambo la kutisha kwamba Coca-Cola ilifika kwa kabila hili la Kiafrika lililo mbali na ambalo halikuwa limefikiwa na Injili kabla ya Injili yenyewe.”</p>\\n\\n  <p>Laiti kanisa lingekuwa na bidii na ustahimilivu kama ule wa biashara ya kibiashara ya Marekani, tungeweza kuizunguka dunia na Injili mara nyingi sana. Mungu atupe mzigo kwa ajili ya waliopotea unaozidi ule wa ubinafsi wa matumizi ya bidhaa wa Marekani! ~</p>\\n</article>\\n\",\"section\":null,\"subtitle\":null,\"title\":\"Coca-Cola na Mfalme\"}",
+    "content_bytes": 2398,
+    "content_evidence_truncated": false,
+    "content_sha256": "095066cf34927bdd050853d59de97939ed45ccd4d0f16ef5f9a2082964d2f08b",
+    "finish_reason": "stop",
+    "model": "gpt-6-luna",
+    "outcome": "structured_response",
+    "provider_failure": null,
+    "usage": {
+      "completion_tokens": 735,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 0,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 1358,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 1355,
+        "cached_tokens": 0
+      },
+      "total_tokens": 2093
+    }
+  },
+  "review_attempts": 0,
+  "stage": "translate",
+  "translation_attempts": 1
+}

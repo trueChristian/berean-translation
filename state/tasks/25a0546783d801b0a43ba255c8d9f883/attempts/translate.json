@@ -1,0 +1,32 @@
+{
+  "received_at": "2027-01-02T06:26:53+00:00",
+  "response": {
+    "content": "{\"html\":\"<article data-article-id=\\\"69583771-9cc5-4b3e-aff1-e6c5968f7f50\\\">\\n  <p class=\\\"poem\\\">Quando você vive no passado,<br>com seus erros e arrependimentos,<br>é difícil. Eu não estou lá.<br>Meu nome não é Eu Era.</p>\\n  <p class=\\\"poem\\\">Quando você vive no futuro,<br>com seus problemas e medos,<br>é difícil. Eu não estou lá.<br>Meu nome não é Eu Serei.</p>\\n  <p class=\\\"poem\\\">Quando você vive neste momento,<br>não é difícil. Eu estou aqui.<br><strong>Meu nome é EU SOU.</strong></p>\\n</article>\\n\",\"section\":null,\"subtitle\":null,\"title\":\"Meu nome é EU SOU\"}",
+    "content_bytes": 590,
+    "content_evidence_truncated": false,
+    "content_sha256": "f7e704921c155ed466c8f2db8ef96223544a28a2f3a97bce3361d59bca080243",
+    "finish_reason": "stop",
+    "model": "gpt-6-luna",
+    "outcome": "structured_response",
+    "provider_failure": null,
+    "usage": {
+      "completion_tokens": 196,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 0,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 1006,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 0,
+        "cached_tokens": 0
+      },
+      "total_tokens": 1202
+    }
+  },
+  "review_attempts": 0,
+  "stage": "translate",
+  "translation_attempts": 1
+}

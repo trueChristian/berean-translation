@@ -1,0 +1,32 @@
+{
+  "received_at": "2027-01-02T06:26:48+00:00",
+  "response": {
+    "content": "{\"html\":\"<article data-article-id=\\\"894895bc-1b0b-4f33-a9b9-b7242c114387\\\">\\n  <p class=\\\"poem\\\">我从未割断邻人的喉咙，<br>\\n  也从未偷过邻人的金子；<br>\\n  从未毁坏他的房屋和田地；<br>\\n  但愿上帝怜悯我的灵魂！</p>\\n\\n  <p class=\\\"poem\\\">因为昼夜萦绕着我的，<br>\\n  是我未曾做过的种种事；<br>\\n  啊，那未曾尝试的美好！<br>\\n  啊，那从未赢得的昂贵勇气！</p>\\n</article>\\n\",\"section\":null,\"subtitle\":null,\"title\":\"有罪\"}",
+    "content_bytes": 511,
+    "content_evidence_truncated": false,
+    "content_sha256": "a1d8a11c7fa536936a99ea956adccd94b360a9f604c1888949dd554623fa034c",
+    "finish_reason": "stop",
+    "model": "gpt-6-luna",
+    "outcome": "structured_response",
+    "provider_failure": null,
+    "usage": {
+      "completion_tokens": 315,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 104,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 992,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 0,
+        "cached_tokens": 0
+      },
+      "total_tokens": 1307
+    }
+  },
+  "review_attempts": 0,
+  "stage": "translate",
+  "translation_attempts": 1
+}

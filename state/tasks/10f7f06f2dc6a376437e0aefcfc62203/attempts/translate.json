@@ -1,0 +1,32 @@
+{
+  "received_at": "2027-01-02T06:26:43+00:00",
+  "response": {
+    "content": "{\"html\":\"<article data-article-id=\\\"436c4216-73af-44ee-b363-dac6656bdd1b\\\">\\n  <p class=\\\"poem\\\"><strong>Era uma vez uma ostra</strong><br>\\n    Cuja história vou contar,<br>\\n    Que descobriu que um pouco de areia<br>\\n    Entrara em sua concha.</p>\\n\\n  <p class=\\\"poem\\\">Era só um grão,<br>\\n    Mas lhe causava grande aflição.<br>\\n    Pois as ostras têm sentimentos,<br>\\n    Embora sejam tão singelas.</p>\\n\\n  <p class=\\\"poem\\\">Ora, será que ele lamentou<br>\\n    O cruel curso do destino,<br>\\n    Que o havia levado<br>\\n    A um estado tão deplorável?</p>\\n\\n  <p class=\\\"poem\\\">Será que amaldiçoou o governo,<br>\\n    Pediu eleições,<br>\\n    E alegou que o mar deveria<br>\\n    Tê-lo protegido?</p>\\n\\n  <p class=\\\"poem\\\">“Não”, disse a si mesmo,<br>\\n    Enquanto repousava sobre uma concha,<br>\\n    Já que não posso removê-lo,<br>\\n    Tentarei melhorá-lo.</p>\\n\\n  <p class=\\\"poem\\\">E os anos foram passando,<br>\\n    Como sempre acontece,<br>\\n    E ele chegou ao seu destino<br>\\n    Final: cozido.</p>\\n\\n  <p class=\\\"poem\\\">E o pequeno grão de areia<br>\\n    Que tanto o incomodara<br>\\n    Era uma bela pérola,<br>\\n    Resplandecente e preciosa.</p>\\n\\n  <p class=\\\"poem\\\">Agora, a história tem uma moral,<br>\\n    Pois não é admirável<br>\\n    O que uma ostra consegue fazer<br>\\n    Com um punhado de areia?</p>\\n\\n  <p class=\\\"poem\\\">O que não poderíamos fazer<br>\\n    Se ao menos começássemos<br>\\n    Com algumas das coisas<br>\\n    Que nos irritam.</p>\\n\\n  <p class=\\\"byline\\\">~Autor desconhecido</p>\\n</article>\\n\",\"section\":null,\"subtitle\":null,\"title\":\"Era uma vez uma ostra\"}",
+    "content_bytes": 1644,
+    "content_evidence_truncated": false,
+    "content_sha256": "5d6c54343eaf94217a8e3d6d42ba737faebf98252ecbb56cacdd1c02c6bfbf3e",
+    "finish_reason": "stop",
+    "model": "gpt-6-luna",
+    "outcome": "structured_response",
+    "provider_failure": null,
+    "usage": {
+      "completion_tokens": 527,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 0,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 1314,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 1311,
+        "cached_tokens": 0
+      },
+      "total_tokens": 1841
+    }
+  },
+  "review_attempts": 0,
+  "stage": "translate",
+  "translation_attempts": 1
+}
