@@ -3,9 +3,9 @@
   "automatic_enabled": true,
   "automatic_policy_version": 3,
   "budget_enforcement": "monthly_calendar_pacing",
-  "committed_usd": 2694.122855,
+  "committed_usd": 2692.465426,
   "counts": {
-    "active": 10483,
+    "active": 10480,
     "already_translated": 106,
     "human_reviewed_or_edited_protected": 2
   },
@@ -19911,14 +19911,6 @@
       "reason": "active"
     },
     {
-      "accepted_cycles": 1,
-      "article_id": "ae9c006d-0577-4fc9-acfa-868a4a7960f2",
-      "language": "deu",
-      "latest_task": "5ab7ec01a80fe4878ae33f929bae6eb4",
-      "processing_status": "queued",
-      "reason": "active"
-    },
-    {
       "accepted_cycles": 0,
       "article_id": "aec53018-3515-40c2-9347-8276571177cf",
       "language": "deu",
@@ -28867,14 +28859,6 @@
       "article_id": "d4b99555-fb37-4893-b173-d417f9bc0258",
       "language": "fra",
       "latest_task": "0329978efb153f09c1341d74538e7242",
-      "processing_status": "queued",
-      "reason": "active"
-    },
-    {
-      "accepted_cycles": 1,
-      "article_id": "d53ed5d5-4e01-429e-b1a1-966f7137f2c4",
-      "language": "fra",
-      "latest_task": "851f36d3d86458d469eedf3201ddb3e2",
       "processing_status": "queued",
       "reason": "active"
     },
@@ -55947,14 +55931,6 @@
       "article_id": "3c96074a-7088-4b10-a116-82baa7bafb1e",
       "language": "nob",
       "latest_task": "df1c214a39494a856f92b18a23bc1dea",
-      "processing_status": "queued",
-      "reason": "active"
-    },
-    {
-      "accepted_cycles": 1,
-      "article_id": "3c9c7a4c-bac3-4a87-a871-b9573b711e40",
-      "language": "nob",
-      "latest_task": "3104f35ec386398ef32fffdde55aa10a",
       "processing_status": "queued",
       "reason": "active"
     },
@@ -84744,7 +84720,7 @@
     }
   ],
   "monthly_budget_usd": 120.0,
-  "settled_unused_usd": 3273.358204,
+  "settled_unused_usd": 3275.015633,
   "source_revision": "d9c815975966c7850cf4b10ad7245f8526f2a5a1",
   "spending_policy": "owner-2026-12-10-monthly-paced-spending",
   "usage_description": "Provider-reported usage priced at frozen rates; not invoice reconciliation"
