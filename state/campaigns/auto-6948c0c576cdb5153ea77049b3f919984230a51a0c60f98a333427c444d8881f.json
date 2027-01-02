@@ -1,5 +1,5 @@
 {
-  "automatic_acceptance_complete": false,
+  "automatic_acceptance_complete": true,
   "automatic_allocation_before_usd": 2681.921346,
   "automatic_allocation_index": 2701,
   "automatic_allocation_usd": 12.201509,
@@ -3743,6 +3743,21 @@
     "total_reserved_usd": 12.201509,
     "version": 2
   },
-  "status": "acceptance_incomplete",
-  "tasks": []
+  "status": "active",
+  "tasks": [
+    "4aa6debe755bbc96a5038781894e5e66",
+    "32f2e6ea9276e2f6262bdd77f40b396d",
+    "db502ccfb7715e9f7aae7bf6944203ca",
+    "aaa47cedf542e52790d9f7a3ae39d3ad",
+    "77c6a19c2a61c611be811082930c7570",
+    "3e3c3b33e2487db640364ecdd5cdc590",
+    "08c3e346c8e828b53ca0c5951fd493c8",
+    "665cd99f7ffafef7a561b2a1d97029f7",
+    "d8b1586874aa1ad7274f62cc6faaefd1",
+    "7f395003b5ebb93f657dc49e3def0817",
+    "a4d0e65048f0f134387dd6ceced377c8",
+    "37fc61d58fa0e8df74e11f93103b1d53",
+    "f2c34736badfa5ff8e966361b4b1dc25",
+    "92860e49b09f6cde60f93016717338fd"
+  ]
 }
