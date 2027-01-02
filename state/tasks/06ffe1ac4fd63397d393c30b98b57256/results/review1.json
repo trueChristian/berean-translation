@@ -1,0 +1,38 @@
+{
+  "provenance": {
+    "model": "gpt-6-luna",
+    "request_id": "69b1016a-7c6a-4f6a-b0ef-503e4c887a1d",
+    "response_id": "chatcmpl-F1lV6kMYDfTDOvCxABXEVKKwrQuWV",
+    "usage": {
+      "completion_tokens": 331,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 243,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 1514,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 411,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 1845
+    }
+  },
+  "received_at": "2027-01-02T05:01:47+00:00",
+  "result": {
+    "findings": [
+      {
+        "location": "Poem, first stanza, third line",
+        "severity": "minor",
+        "source_quote": "I never spoiled his house and land;",
+        "suggested_fix": "Nie verwüstete ich sein Haus und Land;",
+        "translation_quote": "Nie verwüstete ich Haus und Land;"
+      }
+    ],
+    "findings_complete": true,
+    "passed": true,
+    "score": 98
+  }
+}

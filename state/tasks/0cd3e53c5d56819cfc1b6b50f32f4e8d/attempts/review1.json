@@ -1,0 +1,32 @@
+{
+  "received_at": "2027-01-02T05:01:49+00:00",
+  "response": {
+    "content": "{\"findings\":[{\"location\":\"Poem, stanza 2, line 3\",\"severity\":\"minor\",\"source_quote\":\"“Or if I wear a color shade”\",\"suggested_fix\":\"“Of ek ’n kleurskakering dra”\",\"translation_quote\":\"“Of ek ’n kleur dra”\"}],\"findings_complete\":true,\"passed\":true,\"score\":99}",
+    "content_bytes": 274,
+    "content_evidence_truncated": false,
+    "content_sha256": "795916c3669f544f954eb4723f9576f88a100cdaf399bfada194ce5d5ad7e0fd",
+    "finish_reason": "stop",
+    "model": "gpt-6-luna",
+    "outcome": "structured_response",
+    "provider_failure": null,
+    "usage": {
+      "completion_tokens": 604,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 512,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 3933,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 2830,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 4537
+    }
+  },
+  "review_attempts": 1,
+  "stage": "review1",
+  "translation_attempts": 1
+}

@@ -1,0 +1,21 @@
+{
+  "findings": [
+    {
+      "location": "Paragraph 9",
+      "severity": "minor",
+      "source_quote": "Therefore, it is very profoundly guiding and strengthening.",
+      "suggested_fix": "Daarom is het zeer richtinggevend en bemoedigend.",
+      "translation_quote": "Daarom is het een zeer diepgaand leidraad en een grote bemoediging."
+    },
+    {
+      "location": "Paragraph 9",
+      "severity": "minor",
+      "source_quote": "I have been writing all of my friends about it",
+      "suggested_fix": "Ik heb al mijn vrienden erover geschreven",
+      "translation_quote": "Ik heb al mijn vrienden erover geschreven"
+    }
+  ],
+  "outcome": "quality_pass",
+  "reason": null,
+  "stage": "review1"
+}

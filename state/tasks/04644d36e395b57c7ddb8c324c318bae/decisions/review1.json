@@ -1,0 +1,28 @@
+{
+  "findings": [
+    {
+      "location": "Estrofa 2, versos 3–4",
+      "severity": "major",
+      "source_quote": "For oysters have feelings / Although they’re so plain.",
+      "suggested_fix": "Pues las ostras tienen sentimientos, / aunque sean tan sencillas.",
+      "translation_quote": "Pues las ostras tienen sentimientos, / aunque no tengan mucho aspecto."
+    },
+    {
+      "location": "Estrofa 4, versos 2–3",
+      "severity": "major",
+      "source_quote": "Cry for election, / And claim that the sea should",
+      "suggested_fix": "clamó por elecciones / y afirmó que el mar debería",
+      "translation_quote": "pidió elecciones / y afirmó que el mar debería"
+    },
+    {
+      "location": "Estrofa 9, verso 4",
+      "severity": "major",
+      "source_quote": "That get under our skin.",
+      "suggested_fix": "que nos irritan.",
+      "translation_quote": "que se nos meten bajo la piel?"
+    }
+  ],
+  "outcome": "quality_rejection",
+  "reason": null,
+  "stage": "review1"
+}

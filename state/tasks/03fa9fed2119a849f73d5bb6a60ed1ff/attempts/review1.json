@@ -1,0 +1,32 @@
+{
+  "received_at": "2027-01-02T05:01:45+00:00",
+  "response": {
+    "content": "{\"findings\":[{\"location\":\"دوسرا پیراگراف، اقتباس (۲ تیمتھیس ۲:۲)\",\"severity\":\"major\",\"source_quote\":\"“that we may lead a quiet and peaceable life in all godliness and honesty.”\",\"suggested_fix\":\"اقتباس کے آخری حصے کو یوں کریں: ”تاکہ ہم پوری دینداری اور ایمانداری کے ساتھ امن اور سکون کی زندگی گزاریں۔“\",\"translation_quote\":\"”تاکہ ہم پوری دینداری اور سنجیدگی کے ساتھ امن اور سکون کی زندگی گزاریں۔“\"}],\"findings_complete\":true,\"passed\":false,\"score\":94}",
+    "content_bytes": 633,
+    "content_evidence_truncated": false,
+    "content_sha256": "3c8937b0613814e4288337fb76e53d0a3409b09d9a905804b1e15d642b02fdc8",
+    "finish_reason": "stop",
+    "model": "gpt-6-luna",
+    "outcome": "structured_response",
+    "provider_failure": null,
+    "usage": {
+      "completion_tokens": 785,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 624,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 2904,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 1801,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 3689
+    }
+  },
+  "review_attempts": 1,
+  "stage": "review1",
+  "translation_attempts": 1
+}

@@ -1,0 +1,14 @@
+{
+  "findings": [
+    {
+      "location": "HTML, paragraph beginning “Thank you very much for your work”",
+      "severity": "minor",
+      "source_quote": "“my article on the telemarketer”",
+      "suggested_fix": "“il mio articolo sull’operatore di telemarketing”",
+      "translation_quote": "“la mia lettera sul telemarketing”"
+    }
+  ],
+  "outcome": "complete",
+  "reason": null,
+  "stage": "terminal"
+}

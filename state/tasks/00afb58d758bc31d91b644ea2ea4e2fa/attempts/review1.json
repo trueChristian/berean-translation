@@ -1,0 +1,32 @@
+{
+  "received_at": "2027-01-02T05:01:42+00:00",
+  "response": {
+    "content": "{\"findings\":[{\"location\":\"HTML, second body paragraph opening\",\"severity\":\"minor\",\"source_quote\":\"I am a volunteer…\",\"suggested_fix\":\"मैं एक स्वयंसेवक हूँ…\",\"translation_quote\":\"मैं स्वेच्छा से सेवा करने आया हूँ…\"}],\"findings_complete\":true,\"passed\":true,\"score\":98}",
+    "content_bytes": 360,
+    "content_evidence_truncated": false,
+    "content_sha256": "fe137111a3e9d48daf640f37fc00b7dbc1cffa658d5ce5fb9619358d4d1b9b64",
+    "finish_reason": "stop",
+    "model": "gpt-6-luna",
+    "outcome": "structured_response",
+    "provider_failure": null,
+    "usage": {
+      "completion_tokens": 740,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 651,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 2817,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 1714,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 3557
+    }
+  },
+  "review_attempts": 1,
+  "stage": "review1",
+  "translation_attempts": 1
+}

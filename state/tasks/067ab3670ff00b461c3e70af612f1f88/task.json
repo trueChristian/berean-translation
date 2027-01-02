@@ -5,7 +5,6 @@
   "autonomous_recovery": false,
   "base_html_sha256": null,
   "base_metadata_sha256": null,
-  "batch": "b0a0b3346cbc4aac8f92e65ada8fb63f",
   "campaign": "auto-7f0add8bfa4ecf4ec6308491de7831ded60fcebf1cb236c30e037d82d1553f61",
   "created_at": "2026-12-04T12:38:22+00:00",
   "events": [
@@ -28,10 +27,45 @@
         },
         "total_tokens": 17309
       }
+    },
+    {
+      "model": "gpt-6-luna",
+      "stage": "review1",
+      "usage": {
+        "completion_tokens": 1137,
+        "completion_tokens_details": {
+          "accepted_prediction_tokens": 0,
+          "audio_tokens": 0,
+          "reasoning_tokens": 897,
+          "rejected_prediction_tokens": 0
+        },
+        "prompt_tokens": 17664,
+        "prompt_tokens_details": {
+          "audio_tokens": 0,
+          "cache_write_tokens": 16561,
+          "cached_tokens": 1100
+        },
+        "total_tokens": 18801
+      }
     }
   ],
   "failure_kind": "structured_response",
-  "findings": [],
+  "findings": [
+    {
+      "location": "Kristus, nådestolen — sitatet fra 1. Peter 2",
+      "severity": "major",
+      "source_quote": "“Who offered Himself for our sin on the tree, that we might be without sin.”",
+      "suggested_fix": "«Han ofret seg selv for vår synd på treet, for at vi skulle være uten synd.»",
+      "translation_quote": "«Han bar våre synder på treet, for at vi skulle være fri fra synd.»"
+    },
+    {
+      "location": "Hvem kan gjøre krav på løftene? — sitatet fra 1. Peter 2",
+      "severity": "major",
+      "source_quote": "“Who offered Himself for our sins in His body on the tree, that we might be without sin.”",
+      "suggested_fix": "«Han ofret seg selv for våre synder med sin kropp på treet, for at vi skulle være uten synd.»",
+      "translation_quote": "«Han bar våre synder på treet med sin kropp, for at vi skulle være uten synd»"
+    }
+  ],
   "id": "067ab3670ff00b461c3e70af612f1f88",
   "issue_id": "366e9292-c1d1-4599-a047-8f440f0b65c0",
   "language": "nob",
@@ -120,11 +154,13 @@
     }
   },
   "protected": false,
+  "quality_score": 91,
   "rejection_reason": "Audit the full candidate against the authoritative English and substantiate each finding",
   "review_attempts": 1,
   "review_model": "gpt-6-luna",
+  "review_model_actual": "gpt-6-luna",
   "source_snapshot": "state/sources/fadf4e9cebb95aaf76f34d8368f13c34d448838a790b13cef1d52df443483e94.json",
-  "stage": "review1",
+  "stage": "correct",
   "stage_budget": {
     "initial_stage": "translate",
     "max_candidate_bytes": 120000,
@@ -138,7 +174,7 @@
     "total_reserved_usd": 0.132431,
     "version": 1
   },
-  "status": "in_batch",
+  "status": "queued",
   "translation_attempts": 1,
   "translation_key": "6c4c88bf19355b666915f3613ba8c1b06560df0374516b6dbb1ed3d024789dbc",
   "translation_model_actual": "gpt-6-luna"

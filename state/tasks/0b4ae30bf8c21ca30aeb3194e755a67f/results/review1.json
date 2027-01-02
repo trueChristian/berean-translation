@@ -1,0 +1,38 @@
+{
+  "provenance": {
+    "model": "gpt-6-luna",
+    "request_id": "c7801273-9446-41c6-8a97-5e798355c135",
+    "response_id": "chatcmpl-F1lV3poP25DrRxzDEaUDof1elxwSX",
+    "usage": {
+      "completion_tokens": 672,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 544,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 4456,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 3353,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 5128
+    }
+  },
+  "received_at": "2027-01-02T05:01:48+00:00",
+  "result": {
+    "findings": [
+      {
+        "location": "Poem, stanza beginning “The love her husband feels for her”",
+        "severity": "major",
+        "source_quote": "“In her his heart may safely trust; she does him only good;”",
+        "suggested_fix": "“Han kan tryggt lita på henne; hon gör honom bara gott;”",
+        "translation_quote": "“Hennes hjärta kan tryggt lita på henne; hon gör honom bara gott;”"
+      }
+    ],
+    "findings_complete": true,
+    "passed": false,
+    "score": 92
+  }
+}

@@ -1,0 +1,14 @@
+{
+  "findings": [
+    {
+      "location": "Article, paragraph 9",
+      "severity": "major",
+      "source_quote": "“some of the thoughts about ritualism and rationalism on that page. These two curses are great modern hindrances”",
+      "suggested_fix": "Replace “urasimu wa kidini” with “ushikiliaji wa taratibu za kidini” (or another standard Kiswahili equivalent for ritualism), preserving “urazini” for rationalism.",
+      "translation_quote": "“baadhi ya mawazo kuhusu urasimu wa kidini na urazini yaliyo kwenye ukurasa huo. Laana hizi mbili ni vikwazo vikubwa vya kisasa”"
+    }
+  ],
+  "outcome": "quality_rejection",
+  "reason": null,
+  "stage": "review1"
+}

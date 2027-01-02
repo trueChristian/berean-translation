@@ -5,7 +5,6 @@
   "autonomous_recovery": false,
   "base_html_sha256": null,
   "base_metadata_sha256": null,
-  "batch": "b0a0b3346cbc4aac8f92e65ada8fb63f",
   "campaign": "auto-7f0add8bfa4ecf4ec6308491de7831ded60fcebf1cb236c30e037d82d1553f61",
   "created_at": "2026-12-04T12:38:25+00:00",
   "events": [
@@ -28,10 +27,38 @@
         },
         "total_tokens": 3622
       }
+    },
+    {
+      "model": "gpt-6-luna",
+      "stage": "review1",
+      "usage": {
+        "completion_tokens": 760,
+        "completion_tokens_details": {
+          "accepted_prediction_tokens": 0,
+          "audio_tokens": 0,
+          "reasoning_tokens": 644,
+          "rejected_prediction_tokens": 0
+        },
+        "prompt_tokens": 3887,
+        "prompt_tokens_details": {
+          "audio_tokens": 0,
+          "cache_write_tokens": 2784,
+          "cached_tokens": 1100
+        },
+        "total_tokens": 4647
+      }
     }
   ],
   "failure_kind": "structured_response",
-  "findings": [],
+  "findings": [
+    {
+      "location": "본문, 불경건한 자들을 톱과 망치에 비유하는 문단",
+      "severity": "major",
+      "source_quote": "“Their wrath shall praise Him”",
+      "suggested_fix": "“그들의 분노도 주님을 찬양할 것입니다”",
+      "translation_quote": "“그들의 분노는 주님을 찬양하게 되고”"
+    }
+  ],
   "id": "01b2cd6e47f534c63547dad7f7065b71",
   "issue_id": "445343a4-be17-4610-a1af-e3e197cb048d",
   "language": "kor",
@@ -120,11 +147,13 @@
     }
   },
   "protected": false,
+  "quality_score": 93,
   "rejection_reason": "Audit the full candidate against the authoritative English and substantiate each finding",
   "review_attempts": 1,
   "review_model": "gpt-6-luna",
+  "review_model_actual": "gpt-6-luna",
   "source_snapshot": "state/sources/b22bf21e16049603404d8ed6a83320cabfd2b5767436b792c5eab9e0dfd2d51d.json",
-  "stage": "review1",
+  "stage": "correct",
   "stage_budget": {
     "initial_stage": "translate",
     "max_candidate_bytes": 120000,
@@ -138,7 +167,7 @@
     "total_reserved_usd": 0.087095,
     "version": 1
   },
-  "status": "in_batch",
+  "status": "queued",
   "translation_attempts": 1,
   "translation_key": "81ffcbee9dd1bcc8bc1067614ed88cbce7fb02b4becd27bfb10f422301ac2c76",
   "translation_model_actual": "gpt-6-luna"

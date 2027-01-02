@@ -5,7 +5,6 @@
   "autonomous_recovery": false,
   "base_html_sha256": null,
   "base_metadata_sha256": null,
-  "batch": "b0a0b3346cbc4aac8f92e65ada8fb63f",
   "campaign": "auto-7f0add8bfa4ecf4ec6308491de7831ded60fcebf1cb236c30e037d82d1553f61",
   "created_at": "2026-12-04T12:38:24+00:00",
   "events": [
@@ -28,10 +27,38 @@
         },
         "total_tokens": 11030
       }
+    },
+    {
+      "model": "gpt-6-luna",
+      "stage": "review1",
+      "usage": {
+        "completion_tokens": 810,
+        "completion_tokens_details": {
+          "accepted_prediction_tokens": 0,
+          "audio_tokens": 0,
+          "reasoning_tokens": 680,
+          "rejected_prediction_tokens": 0
+        },
+        "prompt_tokens": 11384,
+        "prompt_tokens_details": {
+          "audio_tokens": 0,
+          "cache_write_tokens": 10281,
+          "cached_tokens": 1100
+        },
+        "total_tokens": 12194
+      }
     }
   ],
   "failure_kind": "structured_response",
-  "findings": [],
+  "findings": [
+    {
+      "location": "Maisons, paragraphe commençant par « Des maisons ? »",
+      "severity": "major",
+      "source_quote": "“Follow me as I follow Christ,”",
+      "suggested_fix": "Remplacer par « Soyez mes imitateurs, comme je le suis moi-même de Christ » (ou une formulation équivalente qui exprime clairement que Paul suit le Christ).",
+      "translation_quote": "« Suivez-moi comme je suis moi-même le Christ »"
+    }
+  ],
   "id": "0d23ce968c5636a6a369d0b414536f5a",
   "issue_id": "3fba45ba-eb36-49bf-9272-4767bc5087d3",
   "language": "fra",
@@ -120,11 +147,13 @@
     }
   },
   "protected": false,
+  "quality_score": 94,
   "rejection_reason": "Audit the full candidate against the authoritative English and substantiate each finding",
   "review_attempts": 1,
   "review_model": "gpt-6-luna",
+  "review_model_actual": "gpt-6-luna",
   "source_snapshot": "state/sources/bc2e217ff66e0fd69bd7b24abb85374f7e779c03073f6a7fc22f6b3a02dfcdfe.json",
-  "stage": "review1",
+  "stage": "correct",
   "stage_budget": {
     "initial_stage": "translate",
     "max_candidate_bytes": 120000,
@@ -138,7 +167,7 @@
     "total_reserved_usd": 0.092069,
     "version": 1
   },
-  "status": "in_batch",
+  "status": "queued",
   "translation_attempts": 1,
   "translation_key": "27d530acf5505607eb6c14583ee7223feb5af2ecfb7bb812c3284c02e6e2a27d",
   "translation_model_actual": "gpt-6-luna"

@@ -1,0 +1,38 @@
+{
+  "provenance": {
+    "model": "gpt-6-luna",
+    "request_id": "19be784e-d5ac-4b8a-a98d-143554485750",
+    "response_id": "chatcmpl-F1lV8dc4f3roaaODqxOj9lWPIamsA",
+    "usage": {
+      "completion_tokens": 603,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 480,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 2834,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 1731,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 3437
+    }
+  },
+  "received_at": "2027-01-02T05:01:48+00:00",
+  "result": {
+    "findings": [
+      {
+        "location": "Siste setning i biografien",
+        "severity": "major",
+        "source_quote": "Leonard’s career as a rebaptized disciple of Jesus lasted a total of about nine months.",
+        "suggested_fix": "Leonards virke som gjendøpt disippel av Jesus varte i alt omtrent ni måneder.",
+        "translation_quote": "Leonards virke som gjenfødt disippel av Jesus varte i alt omtrent ni måneder."
+      }
+    ],
+    "findings_complete": true,
+    "passed": false,
+    "score": 94
+  }
+}

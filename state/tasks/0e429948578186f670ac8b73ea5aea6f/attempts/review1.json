@@ -1,0 +1,32 @@
+{
+  "received_at": "2027-01-02T05:01:50+00:00",
+  "response": {
+    "content": "{\"findings\":[{\"location\":\"פסקת הסיום על דרשת חג השבועות\",\"severity\":\"minor\",\"source_quote\":\"“which won three thousand bigoted enemies to the cross of a crucified Christ”\",\"suggested_fix\":\"החליפו את „אויבים קנאים” ב„אויבים שטופי דעות קדומות”, כדי לשמר את משמעות bigoted.\",\"translation_quote\":\"„שזכתה בשלושת אלפים אויבים קנאים להצטרף אל הצלב של המשיח הצלוב”\"}],\"findings_complete\":true,\"passed\":true,\"score\":98}",
+    "content_bytes": 556,
+    "content_evidence_truncated": false,
+    "content_sha256": "40c7cd8d761869d83ae74c34dc06a7ed5f4abec3b717b08f92460fa4e567069c",
+    "finish_reason": "stop",
+    "model": "gpt-6-luna",
+    "outcome": "structured_response",
+    "provider_failure": null,
+    "usage": {
+      "completion_tokens": 829,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 684,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 6202,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 5099,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 7031
+    }
+  },
+  "review_attempts": 1,
+  "stage": "review1",
+  "translation_attempts": 1
+}

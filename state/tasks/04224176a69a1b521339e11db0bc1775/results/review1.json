@@ -1,0 +1,38 @@
+{
+  "provenance": {
+    "model": "gpt-6-luna",
+    "request_id": "67c30950-4dbd-4788-a25c-dbfa8d84697e",
+    "response_id": "chatcmpl-F1lV2A5VkyhFtDMuOihdIJpBqBNkZ",
+    "usage": {
+      "completion_tokens": 688,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 582,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 4911,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 3808,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 5599
+    }
+  },
+  "received_at": "2027-01-02T05:01:45+00:00",
+  "result": {
+    "findings": [
+      {
+        "location": "HTML, paragraph 3",
+        "severity": "major",
+        "source_quote": "The police made me return home because I was so young",
+        "suggested_fix": "De politie dwong me naar huis terug te keren omdat ik nog zo jong was",
+        "translation_quote": "De politie liet me naar huis terugkeren omdat ik nog zo jong was"
+      }
+    ],
+    "findings_complete": true,
+    "passed": false,
+    "score": 93
+  }
+}

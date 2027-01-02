@@ -1,0 +1,14 @@
+{
+  "findings": [
+    {
+      "location": "Poem, stanza beginning “The love her husband feels for her”",
+      "severity": "major",
+      "source_quote": "“In her his heart may safely trust; she does him only good;”",
+      "suggested_fix": "“Han kan tryggt lita på henne; hon gör honom bara gott;”",
+      "translation_quote": "“Hennes hjärta kan tryggt lita på henne; hon gör honom bara gott;”"
+    }
+  ],
+  "outcome": "quality_rejection",
+  "reason": null,
+  "stage": "review1"
+}

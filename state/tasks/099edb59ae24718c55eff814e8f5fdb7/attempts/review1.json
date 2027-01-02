@@ -1,0 +1,32 @@
+{
+  "received_at": "2027-01-02T05:01:47+00:00",
+  "response": {
+    "content": "{\"findings\":[{\"location\":\"Heading and paragraph under “If I teach and demand of others things not found in the Bible”; also heading “If I am kept from sin only because…”\",\"severity\":\"major\",\"source_quote\":\"“things not found in the Bible” / “the Bible says I shouldn’t do it”\",\"suggested_fix\":\"Replace “בתנ״ך” with “בכתבי הקודש” in both locations, so the wording refers to the Bible as a whole and does not narrow it to the Hebrew Bible.\",\"translation_quote\":\"“דברים שאינם מופיעים בתנ״ך” / “התנ״ך אומר שאסור לי לעשות זאת”\"}],\"findings_complete\":true,\"passed\":false,\"score\":92}",
+    "content_bytes": 672,
+    "content_evidence_truncated": false,
+    "content_sha256": "534fe1fb574886d35f6ec75d373999a599a793413ee6cbdacc63bb2058db1d78",
+    "finish_reason": "stop",
+    "model": "gpt-6-luna",
+    "outcome": "structured_response",
+    "provider_failure": null,
+    "usage": {
+      "completion_tokens": 825,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 652,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 5397,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 4294,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 6222
+    }
+  },
+  "review_attempts": 1,
+  "stage": "review1",
+  "translation_attempts": 1
+}

@@ -5,7 +5,6 @@
   "autonomous_recovery": false,
   "base_html_sha256": null,
   "base_metadata_sha256": null,
-  "batch": "b0a0b3346cbc4aac8f92e65ada8fb63f",
   "campaign": "auto-7f0add8bfa4ecf4ec6308491de7831ded60fcebf1cb236c30e037d82d1553f61",
   "created_at": "2026-12-04T12:38:23+00:00",
   "events": [
@@ -28,10 +27,38 @@
         },
         "total_tokens": 3557
       }
+    },
+    {
+      "model": "gpt-6-luna",
+      "stage": "review1",
+      "usage": {
+        "completion_tokens": 679,
+        "completion_tokens_details": {
+          "accepted_prediction_tokens": 0,
+          "audio_tokens": 0,
+          "reasoning_tokens": 486,
+          "rejected_prediction_tokens": 0
+        },
+        "prompt_tokens": 3912,
+        "prompt_tokens_details": {
+          "audio_tokens": 0,
+          "cache_write_tokens": 3909,
+          "cached_tokens": 0
+        },
+        "total_tokens": 4591
+      }
     }
   ],
   "failure_kind": "structured_response",
-  "findings": [],
+  "findings": [
+    {
+      "location": "Title; first paragraph describing John and Anna; first figure caption",
+      "severity": "major",
+      "source_quote": "“TAPE MINISTRY ROAD TEAM”; “have enlisted as the Road Team”; “the Tape Ministry road team”",
+      "suggested_fix": "Use “reiseteam” (or “turnéteam”) consistently for the travelling ministry team: “BÅNDTJENESTENS REISETEAM”, “meldt seg som reiseteam for Remnant og båndtjenesten” and “reiseteamet for båndtjenesten”.",
+      "translation_quote": "“BÅNDTJENESTENS VEITEAM”; “har meldt seg som veiteam for Remnant og båndtjenesten”; “veiteamet for båndtjenesten”"
+    }
+  ],
   "id": "0141305fb35caaf6e8136aaa1425c7d1",
   "issue_id": "3fba45ba-eb36-49bf-9272-4767bc5087d3",
   "language": "nob",
@@ -120,11 +147,13 @@
     }
   },
   "protected": false,
+  "quality_score": 94,
   "rejection_reason": "Audit the full candidate against the authoritative English and substantiate each finding",
   "review_attempts": 1,
   "review_model": "gpt-6-luna",
+  "review_model_actual": "gpt-6-luna",
   "source_snapshot": "state/sources/819dd1c6710d9b88cbf39f787529b999d47d736e8a6f660c01c22af8ebe036ed.json",
-  "stage": "review1",
+  "stage": "correct",
   "stage_budget": {
     "initial_stage": "translate",
     "max_candidate_bytes": 120000,
@@ -138,7 +167,7 @@
     "total_reserved_usd": 0.086934,
     "version": 1
   },
-  "status": "in_batch",
+  "status": "queued",
   "translation_attempts": 1,
   "translation_key": "18245c8df79bdc3d9265e10c1a59d9b17dc7da25ce8a7e5ec52c571bb2e8a3df",
   "translation_model_actual": "gpt-6-luna"

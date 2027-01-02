@@ -1,0 +1,21 @@
+{
+  "findings": [
+    {
+      "location": "Lead paragraph",
+      "severity": "minor",
+      "source_quote": "“Christians aren’t perfect, just forgiven.” I don’t know about you, but those bumper stickers sadden me.",
+      "suggested_fix": "Du kanske har sett någon av de där bildekal(er) som säger: ”Kristna är inte fullkomliga, bara förlåtna.” Jag vet inte hur det är med dig, men sådana bildekal(er) gör mig sorgsen.",
+      "translation_quote": "”Kristna är inte fullkomliga, bara förlåtna.” Jag vet inte hur det är med dig, men sådana bildekalers gör mig sorgsen."
+    },
+    {
+      "location": "Summary, opening paragraph",
+      "severity": "minor",
+      "source_quote": "Back to that bumper sticker mentioned earlier:",
+      "suggested_fix": "Tillbaka till den där bildekal(en) som nämndes tidigare:",
+      "translation_quote": "Tillbaka till den där bildekalensom nämndes tidigare:"
+    }
+  ],
+  "outcome": "complete",
+  "reason": null,
+  "stage": "terminal"
+}

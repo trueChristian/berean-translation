@@ -1,0 +1,38 @@
+{
+  "provenance": {
+    "model": "gpt-6-luna",
+    "request_id": "1404cf4e-986e-4ea9-9ccb-484e9170bec4",
+    "response_id": "chatcmpl-F1lV2YIwVDxGtQDuguGAnDqYiJ2Qn",
+    "usage": {
+      "completion_tokens": 947,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 783,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 8235,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 7132,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 9182
+    }
+  },
+  "received_at": "2027-01-02T05:01:43+00:00",
+  "result": {
+    "findings": [
+      {
+        "location": "HTML, daftar kedua, kutipan Matius 19:16-21",
+        "severity": "major",
+        "source_quote": "“And he said unto him, Why callest thou me good? there is none good but one, that is, God”",
+        "suggested_fix": "Ganti bagian kutipan tersebut dengan: “Jawab Yesus, ‘Mengapa engkau menyebut Aku baik? Tidak ada yang baik selain satu, yaitu Allah.’”",
+        "translation_quote": "“Jawab Yesus, ‘Mengapa engkau bertanya kepada-Ku tentang apa yang baik? Hanya Satu yang baik.’”"
+      }
+    ],
+    "findings_complete": true,
+    "passed": false,
+    "score": 92
+  }
+}

@@ -1,0 +1,32 @@
+{
+  "received_at": "2027-01-02T05:01:46+00:00",
+  "response": {
+    "content": "{\"findings\":[{\"location\":\"দ্বিতীয় কবিতার শেষ দুই পঙ্‌ক্তি\",\"severity\":\"minor\",\"source_quote\":\"Oh, unattempted loveliness! / Oh, costly valor never won!\",\"suggested_fix\":\"আহা, যে সৌন্দর্যের চেষ্টা কখনো করিনি! / আহা, যে দামী বীরত্ব কখনো জয় করা হয়নি!\",\"translation_quote\":\"আহা, অব্যবহৃত সৌন্দর্য! / আহা, অজিত অমূল্য বীরত্ব!\"}],\"findings_complete\":true,\"passed\":true,\"score\":97}",
+    "content_bytes": 629,
+    "content_evidence_truncated": false,
+    "content_sha256": "f9ecacbc3526bbbc6221a958bdc9292aa5ad7596c30519690ac3b7e37cce8f4b",
+    "finish_reason": "stop",
+    "model": "gpt-6-luna",
+    "outcome": "structured_response",
+    "provider_failure": null,
+    "usage": {
+      "completion_tokens": 655,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 512,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 1549,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 446,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 2204
+    }
+  },
+  "review_attempts": 1,
+  "stage": "review1",
+  "translation_attempts": 1
+}

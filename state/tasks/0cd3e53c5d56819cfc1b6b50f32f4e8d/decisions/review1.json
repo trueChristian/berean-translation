@@ -1,0 +1,14 @@
+{
+  "findings": [
+    {
+      "location": "Poem, stanza 2, line 3",
+      "severity": "minor",
+      "source_quote": "“Or if I wear a color shade”",
+      "suggested_fix": "“Of ek ’n kleurskakering dra”",
+      "translation_quote": "“Of ek ’n kleur dra”"
+    }
+  ],
+  "outcome": "quality_pass",
+  "reason": null,
+  "stage": "review1"
+}

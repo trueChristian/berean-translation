@@ -1,0 +1,21 @@
+{
+  "findings": [
+    {
+      "location": "HTML, paragraph beginning “Esta es una realidad muy triste”",
+      "severity": "major",
+      "source_quote": "We are guilty of some of the same kind of ignorant employment.",
+      "suggested_fix": "Replace «Somos culpables de emplear, en cierta medida, esa misma clase de ignorancia» with «También somos culpables de haber sido utilizados de manera igualmente ignorante» to preserve the idea that believers, too, have been unknowingly used in this war.",
+      "translation_quote": "Somos culpables de emplear, en cierta medida, esa misma clase de ignorancia."
+    },
+    {
+      "location": "HTML, paragraph beginning “Cuando pensamos en la palabra arma”",
+      "severity": "major",
+      "source_quote": "Like the psalmist said, “through God we shall tread down our enemies.”",
+      "suggested_fix": "Replace «Con Dios haremos proezas» with «Por medio de Dios pisotearemos a nuestros enemigos» or an equivalent translation preserving the printed quotation’s meaning.",
+      "translation_quote": "Como dijo el salmista: «Con Dios haremos proezas»."
+    }
+  ],
+  "outcome": "quality_rejection",
+  "reason": null,
+  "stage": "review1"
+}

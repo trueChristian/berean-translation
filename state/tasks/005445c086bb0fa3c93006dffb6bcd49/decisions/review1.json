@@ -1,0 +1,14 @@
+{
+  "findings": [
+    {
+      "location": "Poem 2, line 4",
+      "severity": "minor",
+      "source_quote": "Where is the good example that I should have shown.",
+      "suggested_fix": "Var är det goda exemplet som jag borde ha visat?",
+      "translation_quote": "Var finns det goda exempel som jag borde ha visat?"
+    }
+  ],
+  "outcome": "quality_pass",
+  "reason": null,
+  "stage": "review1"
+}

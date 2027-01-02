@@ -5,7 +5,6 @@
   "autonomous_recovery": false,
   "base_html_sha256": null,
   "base_metadata_sha256": null,
-  "batch": "b0a0b3346cbc4aac8f92e65ada8fb63f",
   "campaign": "auto-7f0add8bfa4ecf4ec6308491de7831ded60fcebf1cb236c30e037d82d1553f61",
   "created_at": "2026-12-04T12:38:22+00:00",
   "events": [
@@ -28,10 +27,39 @@
         },
         "total_tokens": 3579
       }
+    },
+    {
+      "model": "gpt-6-luna",
+      "stage": "review1",
+      "usage": {
+        "completion_tokens": 604,
+        "completion_tokens_details": {
+          "accepted_prediction_tokens": 0,
+          "audio_tokens": 0,
+          "reasoning_tokens": 512,
+          "rejected_prediction_tokens": 0
+        },
+        "prompt_tokens": 3933,
+        "prompt_tokens_details": {
+          "audio_tokens": 0,
+          "cache_write_tokens": 2830,
+          "cached_tokens": 1100
+        },
+        "total_tokens": 4537
+      }
     }
   ],
   "failure_kind": "structured_response",
-  "findings": [],
+  "findings": [
+    {
+      "location": "Poem, stanza 2, line 3",
+      "severity": "minor",
+      "source_quote": "“Or if I wear a color shade”",
+      "suggested_fix": "“Of ek ’n kleurskakering dra”",
+      "translation_quote": "“Of ek ’n kleur dra”"
+    }
+  ],
+  "finished_at": "2027-01-02T05:01:49+00:00",
   "id": "0cd3e53c5d56819cfc1b6b50f32f4e8d",
   "issue_id": "366e9292-c1d1-4599-a047-8f440f0b65c0",
   "language": "afr",
@@ -120,9 +148,11 @@
     }
   },
   "protected": false,
+  "quality_score": 99,
   "rejection_reason": "Audit the full candidate against the authoritative English and substantiate each finding",
   "review_attempts": 1,
   "review_model": "gpt-6-luna",
+  "review_model_actual": "gpt-6-luna",
   "source_snapshot": "state/sources/81eb43e48c84e0c2ca7d44dae10f4798d289cd169e23437c0e631a7697447b5a.json",
   "stage": "review1",
   "stage_budget": {
@@ -138,7 +168,7 @@
     "total_reserved_usd": 0.086985,
     "version": 1
   },
-  "status": "in_batch",
+  "status": "complete",
   "translation_attempts": 1,
   "translation_key": "fbef57bd1def4749bb411d567b7983c9eff42669a9a3cb5a2c738b6e135c00db",
   "translation_model_actual": "gpt-6-luna"

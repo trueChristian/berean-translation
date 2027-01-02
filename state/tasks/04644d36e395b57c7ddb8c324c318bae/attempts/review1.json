@@ -1,0 +1,32 @@
+{
+  "received_at": "2027-01-02T05:01:45+00:00",
+  "response": {
+    "content": "{\"findings\":[{\"location\":\"Estrofa 2, versos 3–4\",\"severity\":\"major\",\"source_quote\":\"For oysters have feelings / Although they’re so plain.\",\"suggested_fix\":\"Pues las ostras tienen sentimientos, / aunque sean tan sencillas.\",\"translation_quote\":\"Pues las ostras tienen sentimientos, / aunque no tengan mucho aspecto.\"},{\"location\":\"Estrofa 4, versos 2–3\",\"severity\":\"major\",\"source_quote\":\"Cry for election, / And claim that the sea should\",\"suggested_fix\":\"clamó por elecciones / y afirmó que el mar debería\",\"translation_quote\":\"pidió elecciones / y afirmó que el mar debería\"},{\"location\":\"Estrofa 9, verso 4\",\"severity\":\"major\",\"source_quote\":\"That get under our skin.\",\"suggested_fix\":\"que nos irritan.\",\"translation_quote\":\"que se nos meten bajo la piel?\"}],\"findings_complete\":true,\"passed\":false,\"score\":87}",
+    "content_bytes": 826,
+    "content_evidence_truncated": false,
+    "content_sha256": "9afa37d230cf0b3fe11a9848ef866abc7b312fc373b2edbc75a56700b8ca2d1c",
+    "finish_reason": "stop",
+    "model": "gpt-6-luna",
+    "outcome": "structured_response",
+    "provider_failure": null,
+    "usage": {
+      "completion_tokens": 204,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 0,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 2189,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 1086,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 2393
+    }
+  },
+  "review_attempts": 1,
+  "stage": "review1",
+  "translation_attempts": 1
+}

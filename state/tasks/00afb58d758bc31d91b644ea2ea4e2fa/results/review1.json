@@ -1,0 +1,38 @@
+{
+  "provenance": {
+    "model": "gpt-6-luna",
+    "request_id": "b99fdde1-a994-413d-aadb-9de558d62141",
+    "response_id": "chatcmpl-F1lV20I8Bnz7oWMweGnOuGURVftjr",
+    "usage": {
+      "completion_tokens": 740,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 651,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 2817,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 1714,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 3557
+    }
+  },
+  "received_at": "2027-01-02T05:01:42+00:00",
+  "result": {
+    "findings": [
+      {
+        "location": "HTML, second body paragraph opening",
+        "severity": "minor",
+        "source_quote": "I am a volunteer…",
+        "suggested_fix": "मैं एक स्वयंसेवक हूँ…",
+        "translation_quote": "मैं स्वेच्छा से सेवा करने आया हूँ…"
+      }
+    ],
+    "findings_complete": true,
+    "passed": true,
+    "score": 98
+  }
+}

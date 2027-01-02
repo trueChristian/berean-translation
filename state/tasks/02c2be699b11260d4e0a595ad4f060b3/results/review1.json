@@ -1,0 +1,45 @@
+{
+  "provenance": {
+    "model": "gpt-6-luna",
+    "request_id": "edc54c41-4ab2-409f-af7f-a907a1c28591",
+    "response_id": "chatcmpl-F1lV2Q2STYlQajcz6GY1KsMILahHh",
+    "usage": {
+      "completion_tokens": 845,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 598,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 10343,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 9240,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 11188
+    }
+  },
+  "received_at": "2027-01-02T05:01:44+00:00",
+  "result": {
+    "findings": [
+      {
+        "location": "Absatz beginnend „Nun die gute Nachricht!“",
+        "severity": "major",
+        "source_quote": "“the word literally means ‘at-one-ment’, two separated things made one once again”",
+        "suggested_fix": "„das Wort bedeutet wörtlich ‚Wiedervereinigung‘, also dass zwei getrennte Dinge wieder eins werden“",
+        "translation_quote": "„das Wort bedeutet wörtlich ‚eins-zu-eins-machung‘, also dass zwei getrennte Dinge wieder eins werden“"
+      },
+      {
+        "location": "Aufzählung, Punkt mit Hebräer 13,21",
+        "severity": "minor",
+        "source_quote": "“Perfects our doing of good works, things that are well-pleasing to Him”",
+        "suggested_fix": "„Es vervollkommnet unser Tun guter Werke, die ihm wohlgefällig sind (Hebräer 13,21)“",
+        "translation_quote": "„Es befähigt uns, gute Werke zu tun, die ihm wohlgefällig sind (Hebräer 13,21)“"
+      }
+    ],
+    "findings_complete": true,
+    "passed": false,
+    "score": 93
+  }
+}

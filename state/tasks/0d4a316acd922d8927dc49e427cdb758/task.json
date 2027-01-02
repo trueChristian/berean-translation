@@ -5,7 +5,6 @@
   "autonomous_recovery": false,
   "base_html_sha256": null,
   "base_metadata_sha256": null,
-  "batch": "b0a0b3346cbc4aac8f92e65ada8fb63f",
   "campaign": "auto-7f0add8bfa4ecf4ec6308491de7831ded60fcebf1cb236c30e037d82d1553f61",
   "created_at": "2026-12-04T12:38:23+00:00",
   "events": [
@@ -28,10 +27,59 @@
         },
         "total_tokens": 21470
       }
+    },
+    {
+      "model": "gpt-6-luna",
+      "stage": "review1",
+      "usage": {
+        "completion_tokens": 1227,
+        "completion_tokens_details": {
+          "accepted_prediction_tokens": 0,
+          "audio_tokens": 0,
+          "reasoning_tokens": 880,
+          "rejected_prediction_tokens": 0
+        },
+        "prompt_tokens": 21790,
+        "prompt_tokens_details": {
+          "audio_tokens": 0,
+          "cache_write_tokens": 20687,
+          "cached_tokens": 1100
+        },
+        "total_tokens": 23017
+      }
     }
   ],
   "failure_kind": "structured_response",
-  "findings": [],
+  "findings": [
+    {
+      "location": "Paragraph beginning «احذروا أن يقودكم تدليل الجسد»",
+      "severity": "major",
+      "source_quote": "“lovers of pleasure more than the lovers of God.”",
+      "suggested_fix": "استبدلوا الاقتباس بـ«محبين للذة أكثر من محبتهم لله».",
+      "translation_quote": "«محبين للذات دون محبة لله»"
+    },
+    {
+      "location": "Paragraph beginning «السكر خطية مخزية»",
+      "severity": "minor",
+      "source_quote": "those who profess religion",
+      "suggested_fix": "استبدلوا «يدّعون التدين» بـ«يعلنون إيمانهم» أو «يعترفون بإيمانهم».",
+      "translation_quote": "لمن يدّعون التدين"
+    },
+    {
+      "location": "Paragraph beginning «اهربوا من شهوات الشباب هذه»",
+      "severity": "minor",
+      "source_quote": "that roaring lion who goes about continually",
+      "suggested_fix": "استبدلوا «ذلك الأسد الزائر الذي يجول باستمرار» بـ«ذلك الأسد الزائر المزأر الذي يجول باستمرار».",
+      "translation_quote": "ذلك الأسد الزائر الذي يجول باستمرار"
+    },
+    {
+      "location": "Paragraph beginning «إن الذي عيّن الأوقات المحددة»",
+      "severity": "minor",
+      "source_quote": "others seem “doomed” to be all their days little and low",
+      "suggested_fix": "استبدلوا «صغاراً وضعافاً» بـ«صغاراً ذوي منزلة وضيعة».",
+      "translation_quote": "صغاراً وضِعافاً"
+    }
+  ],
   "id": "0d4a316acd922d8927dc49e427cdb758",
   "issue_id": "366e9292-c1d1-4599-a047-8f440f0b65c0",
   "language": "ara",
@@ -120,11 +168,13 @@
     }
   },
   "protected": false,
+  "quality_score": 93,
   "rejection_reason": "Audit the full candidate against the authoritative English and substantiate each finding",
   "review_attempts": 1,
   "review_model": "gpt-6-luna",
+  "review_model_actual": "gpt-6-luna",
   "source_snapshot": "state/sources/3a061aaf82b0d660c28e6d27ceaea3a636d849824987f79847bd10e810ed5278.json",
-  "stage": "review1",
+  "stage": "correct",
   "stage_budget": {
     "initial_stage": "translate",
     "max_candidate_bytes": 120000,
@@ -138,7 +188,7 @@
     "total_reserved_usd": 0.137238,
     "version": 1
   },
-  "status": "in_batch",
+  "status": "queued",
   "translation_attempts": 1,
   "translation_key": "dfe3b5f800ee5632acebcf447a2dc924628e9725141cce0d21cdce45239d3c54",
   "translation_model_actual": "gpt-6-luna"

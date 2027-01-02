@@ -1,0 +1,21 @@
+{
+  "findings": [
+    {
+      "location": "רשימת הפסוקים, הציטוט ממתי 19:16–21",
+      "severity": "major",
+      "source_quote": "“Why callest thou me good? there is none good but one, that is, God”",
+      "suggested_fix": "„למה אתה קורא לי טוב? אין טוב כי אם אחד, והוא אלוהים.“",
+      "translation_quote": "„למה אתה שואל אותי על הטוב? אחד הוא הטוב.“"
+    },
+    {
+      "location": "רשימת הפסוקים, ההסבר אחרי מתי 4:17",
+      "severity": "major",
+      "source_quote": "“Now the kingdom of heaven was about to be established on earth.”",
+      "suggested_fix": "כעת עמדה מלכות השמים להתכונן לכונן את שלטונה על פני הארץ.",
+      "translation_quote": "כעת עמדה מלכות השמים להתכונן לכונן את שלטונה על פני הארץ."
+    }
+  ],
+  "outcome": "quality_rejection",
+  "reason": null,
+  "stage": "review1"
+}

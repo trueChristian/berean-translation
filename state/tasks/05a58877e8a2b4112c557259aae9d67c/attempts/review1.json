@@ -1,0 +1,32 @@
+{
+  "received_at": "2027-01-02T05:01:46+00:00",
+  "response": {
+    "content": "{\"findings\":[{\"location\":\"HTML, paragraph beginning “Esta es una realidad muy triste”\",\"severity\":\"major\",\"source_quote\":\"We are guilty of some of the same kind of ignorant employment.\",\"suggested_fix\":\"Replace «Somos culpables de emplear, en cierta medida, esa misma clase de ignorancia» with «También somos culpables de haber sido utilizados de manera igualmente ignorante» to preserve the idea that believers, too, have been unknowingly used in this war.\",\"translation_quote\":\"Somos culpables de emplear, en cierta medida, esa misma clase de ignorancia.\"},{\"location\":\"HTML, paragraph beginning “Cuando pensamos en la palabra arma”\",\"severity\":\"major\",\"source_quote\":\"Like the psalmist said, “through God we shall tread down our enemies.”\",\"suggested_fix\":\"Replace «Con Dios haremos proezas» with «Por medio de Dios pisotearemos a nuestros enemigos» or an equivalent translation preserving the printed quotation’s meaning.\",\"translation_quote\":\"Como dijo el salmista: «Con Dios haremos proezas».\"}],\"findings_complete\":true,\"passed\":false,\"score\":92}",
+    "content_bytes": 1078,
+    "content_evidence_truncated": false,
+    "content_sha256": "741a1353d6fb0211e7edf6d2c7482e67186e7ff1ce31a2f0c8bddc3330e055ee",
+    "finish_reason": "stop",
+    "model": "gpt-6-luna",
+    "outcome": "structured_response",
+    "provider_failure": null,
+    "usage": {
+      "completion_tokens": 759,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 512,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 9874,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 8771,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 10633
+    }
+  },
+  "review_attempts": 1,
+  "stage": "review1",
+  "translation_attempts": 1
+}

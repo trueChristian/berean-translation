@@ -5,7 +5,6 @@
   "autonomous_recovery": false,
   "base_html_sha256": null,
   "base_metadata_sha256": null,
-  "batch": "b0a0b3346cbc4aac8f92e65ada8fb63f",
   "campaign": "auto-7f0add8bfa4ecf4ec6308491de7831ded60fcebf1cb236c30e037d82d1553f61",
   "created_at": "2026-12-04T12:38:25+00:00",
   "events": [
@@ -28,10 +27,45 @@
         },
         "total_tokens": 7799
       }
+    },
+    {
+      "model": "gpt-6-luna",
+      "stage": "review1",
+      "usage": {
+        "completion_tokens": 732,
+        "completion_tokens_details": {
+          "accepted_prediction_tokens": 0,
+          "audio_tokens": 0,
+          "reasoning_tokens": 512,
+          "rejected_prediction_tokens": 0
+        },
+        "prompt_tokens": 8118,
+        "prompt_tokens_details": {
+          "audio_tokens": 0,
+          "cache_write_tokens": 7015,
+          "cached_tokens": 1100
+        },
+        "total_tokens": 8850
+      }
     }
   ],
   "failure_kind": "structured_response",
-  "findings": [],
+  "findings": [
+    {
+      "location": "רשימת הפסוקים, הציטוט ממתי 19:16–21",
+      "severity": "major",
+      "source_quote": "“Why callest thou me good? there is none good but one, that is, God”",
+      "suggested_fix": "„למה אתה קורא לי טוב? אין טוב כי אם אחד, והוא אלוהים.“",
+      "translation_quote": "„למה אתה שואל אותי על הטוב? אחד הוא הטוב.“"
+    },
+    {
+      "location": "רשימת הפסוקים, ההסבר אחרי מתי 4:17",
+      "severity": "major",
+      "source_quote": "“Now the kingdom of heaven was about to be established on earth.”",
+      "suggested_fix": "כעת עמדה מלכות השמים להתכונן לכונן את שלטונה על פני הארץ.",
+      "translation_quote": "כעת עמדה מלכות השמים להתכונן לכונן את שלטונה על פני הארץ."
+    }
+  ],
   "id": "03e70e7120103a02947ec4ededd16116",
   "issue_id": "41c5b6cc-f63c-5044-a15f-dd5847aa3f25",
   "language": "heb",
@@ -120,11 +154,13 @@
     }
   },
   "protected": false,
+  "quality_score": 91,
   "rejection_reason": "Audit the full candidate against the authoritative English and substantiate each finding",
   "review_attempts": 1,
   "review_model": "gpt-6-luna",
+  "review_model_actual": "gpt-6-luna",
   "source_snapshot": "state/sources/36889cc481e36419a891aa4c0a8ca2cf2977f5b0ac9b611454616c90d04a2b45.json",
-  "stage": "review1",
+  "stage": "correct",
   "stage_budget": {
     "initial_stage": "translate",
     "max_candidate_bytes": 120000,
@@ -138,7 +174,7 @@
     "total_reserved_usd": 0.089835,
     "version": 1
   },
-  "status": "in_batch",
+  "status": "queued",
   "translation_attempts": 1,
   "translation_key": "57b6cda64b7ba82b2f5d9d4d1974d601f337c070f12758de99432c7748786211",
   "translation_model_actual": "gpt-6-luna"

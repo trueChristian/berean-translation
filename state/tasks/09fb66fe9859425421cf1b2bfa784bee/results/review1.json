@@ -1,0 +1,38 @@
+{
+  "provenance": {
+    "model": "gpt-6-luna",
+    "request_id": "81570625-bd6d-40d5-896f-3663286ac301",
+    "response_id": "chatcmpl-F1lV22rKePFPXX7Lq8bOzjs2Yn1eO",
+    "usage": {
+      "completion_tokens": 716,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 614,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 4232,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 3129,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 4948
+    }
+  },
+  "received_at": "2027-01-02T05:01:48+00:00",
+  "result": {
+    "findings": [
+      {
+        "location": "HTML, paragraph beginning “Thank you very much for your work”",
+        "severity": "minor",
+        "source_quote": "“my article on the telemarketer”",
+        "suggested_fix": "“il mio articolo sull’operatore di telemarketing”",
+        "translation_quote": "“la mia lettera sul telemarketing”"
+      }
+    ],
+    "findings_complete": true,
+    "passed": true,
+    "score": 98
+  }
+}

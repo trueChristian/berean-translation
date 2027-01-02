@@ -5,7 +5,6 @@
   "autonomous_recovery": false,
   "base_html_sha256": null,
   "base_metadata_sha256": null,
-  "batch": "b0a0b3346cbc4aac8f92e65ada8fb63f",
   "campaign": "auto-7f0add8bfa4ecf4ec6308491de7831ded60fcebf1cb236c30e037d82d1553f61",
   "created_at": "2026-12-04T12:38:26+00:00",
   "events": [
@@ -28,10 +27,45 @@
         },
         "total_tokens": 9989
       }
+    },
+    {
+      "model": "gpt-6-luna",
+      "stage": "review1",
+      "usage": {
+        "completion_tokens": 845,
+        "completion_tokens_details": {
+          "accepted_prediction_tokens": 0,
+          "audio_tokens": 0,
+          "reasoning_tokens": 598,
+          "rejected_prediction_tokens": 0
+        },
+        "prompt_tokens": 10343,
+        "prompt_tokens_details": {
+          "audio_tokens": 0,
+          "cache_write_tokens": 9240,
+          "cached_tokens": 1100
+        },
+        "total_tokens": 11188
+      }
     }
   ],
   "failure_kind": "structured_response",
-  "findings": [],
+  "findings": [
+    {
+      "location": "Absatz beginnend „Nun die gute Nachricht!“",
+      "severity": "major",
+      "source_quote": "“the word literally means ‘at-one-ment’, two separated things made one once again”",
+      "suggested_fix": "„das Wort bedeutet wörtlich ‚Wiedervereinigung‘, also dass zwei getrennte Dinge wieder eins werden“",
+      "translation_quote": "„das Wort bedeutet wörtlich ‚eins-zu-eins-machung‘, also dass zwei getrennte Dinge wieder eins werden“"
+    },
+    {
+      "location": "Aufzählung, Punkt mit Hebräer 13,21",
+      "severity": "minor",
+      "source_quote": "“Perfects our doing of good works, things that are well-pleasing to Him”",
+      "suggested_fix": "„Es vervollkommnet unser Tun guter Werke, die ihm wohlgefällig sind (Hebräer 13,21)“",
+      "translation_quote": "„Es befähigt uns, gute Werke zu tun, die ihm wohlgefällig sind (Hebräer 13,21)“"
+    }
+  ],
   "id": "02c2be699b11260d4e0a595ad4f060b3",
   "issue_id": "445343a4-be17-4610-a1af-e3e197cb048d",
   "language": "deu",
@@ -120,11 +154,13 @@
     }
   },
   "protected": false,
+  "quality_score": 93,
   "rejection_reason": "Audit the full candidate against the authoritative English and substantiate each finding",
   "review_attempts": 1,
   "review_model": "gpt-6-luna",
+  "review_model_actual": "gpt-6-luna",
   "source_snapshot": "state/sources/f1199ec375d087a35836eee29e2c2bc224b377265f320330fd9a9199c9f19e13.json",
-  "stage": "review1",
+  "stage": "correct",
   "stage_budget": {
     "initial_stage": "translate",
     "max_candidate_bytes": 120000,
@@ -138,7 +174,7 @@
     "total_reserved_usd": 0.090785,
     "version": 1
   },
-  "status": "in_batch",
+  "status": "queued",
   "translation_attempts": 1,
   "translation_key": "f7440e66b2f50ccc4009054b74488fa87490276d5f97dc27d4de4320f01107c0",
   "translation_model_actual": "gpt-6-luna"

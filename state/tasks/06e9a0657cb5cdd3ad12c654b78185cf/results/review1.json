@@ -1,0 +1,38 @@
+{
+  "provenance": {
+    "model": "gpt-6-luna",
+    "request_id": "36a265f8-eac5-4eb0-af77-782ab41620bd",
+    "response_id": "chatcmpl-F1lV39RrG0dhsINgQsOI6Wfh6FG2d",
+    "usage": {
+      "completion_tokens": 588,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 502,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 4954,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 3851,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 5542
+    }
+  },
+  "received_at": "2027-01-02T05:01:46+00:00",
+  "result": {
+    "findings": [
+      {
+        "location": "Psalm 61,1–2, quotation",
+        "severity": "minor",
+        "source_quote": "“when my heart is overwhelmed”",
+        "suggested_fix": "„wenn mein Herz überwältigt ist“",
+        "translation_quote": "„wenn mein Herz verzagt ist“"
+      }
+    ],
+    "findings_complete": true,
+    "passed": true,
+    "score": 98
+  }
+}

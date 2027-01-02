@@ -1,0 +1,38 @@
+{
+  "provenance": {
+    "model": "gpt-6-luna",
+    "request_id": "32c8b2c8-e42e-4c6f-abea-616c30337f1f",
+    "response_id": "chatcmpl-F1lV3JegpDWeyFlU8Mt0lQMxL4MHQ",
+    "usage": {
+      "completion_tokens": 604,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 512,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 3933,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 2830,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 4537
+    }
+  },
+  "received_at": "2027-01-02T05:01:49+00:00",
+  "result": {
+    "findings": [
+      {
+        "location": "Poem, stanza 2, line 3",
+        "severity": "minor",
+        "source_quote": "“Or if I wear a color shade”",
+        "suggested_fix": "“Of ek ’n kleurskakering dra”",
+        "translation_quote": "“Of ek ’n kleur dra”"
+      }
+    ],
+    "findings_complete": true,
+    "passed": true,
+    "score": 99
+  }
+}

@@ -1,0 +1,14 @@
+{
+  "findings": [
+    {
+      "location": "Maisons, paragraphe commençant par « Des maisons ? »",
+      "severity": "major",
+      "source_quote": "“Follow me as I follow Christ,”",
+      "suggested_fix": "Remplacer par « Soyez mes imitateurs, comme je le suis moi-même de Christ » (ou une formulation équivalente qui exprime clairement que Paul suit le Christ).",
+      "translation_quote": "« Suivez-moi comme je suis moi-même le Christ »"
+    }
+  ],
+  "outcome": "quality_rejection",
+  "reason": null,
+  "stage": "review1"
+}

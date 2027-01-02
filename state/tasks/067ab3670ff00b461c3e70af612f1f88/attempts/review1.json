@@ -1,0 +1,32 @@
+{
+  "received_at": "2027-01-02T05:01:46+00:00",
+  "response": {
+    "content": "{\"findings\":[{\"location\":\"Kristus, nådestolen — sitatet fra 1. Peter 2\",\"severity\":\"major\",\"source_quote\":\"“Who offered Himself for our sin on the tree, that we might be without sin.”\",\"suggested_fix\":\"«Han ofret seg selv for vår synd på treet, for at vi skulle være uten synd.»\",\"translation_quote\":\"«Han bar våre synder på treet, for at vi skulle være fri fra synd.»\"},{\"location\":\"Hvem kan gjøre krav på løftene? — sitatet fra 1. Peter 2\",\"severity\":\"major\",\"source_quote\":\"“Who offered Himself for our sins in His body on the tree, that we might be without sin.”\",\"suggested_fix\":\"«Han ofret seg selv for våre synder med sin kropp på treet, for at vi skulle være uten synd.»\",\"translation_quote\":\"«Han bar våre synder på treet med sin kropp, for at vi skulle være uten synd»\"}],\"findings_complete\":true,\"passed\":false,\"score\":91}",
+    "content_bytes": 869,
+    "content_evidence_truncated": false,
+    "content_sha256": "19960d8a43b0fa2c4e0315482ce4e450b8c7f958d95bb58bf8246ab025577b4e",
+    "finish_reason": "stop",
+    "model": "gpt-6-luna",
+    "outcome": "structured_response",
+    "provider_failure": null,
+    "usage": {
+      "completion_tokens": 1137,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 897,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 17664,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 16561,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 18801
+    }
+  },
+  "review_attempts": 1,
+  "stage": "review1",
+  "translation_attempts": 1
+}

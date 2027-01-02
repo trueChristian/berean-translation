@@ -1,0 +1,38 @@
+{
+  "provenance": {
+    "model": "gpt-6-luna",
+    "request_id": "b34dca30-b8bc-4121-975f-743e7d747c68",
+    "response_id": "chatcmpl-F1lV3I56gQ1WDo2jSPBCFP4OBXmE1",
+    "usage": {
+      "completion_tokens": 643,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 512,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 5980,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 4877,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 6623
+    }
+  },
+  "received_at": "2027-01-02T05:01:50+00:00",
+  "result": {
+    "findings": [
+      {
+        "location": "Absatz über die Gruppe in Winnipeg",
+        "severity": "minor",
+        "source_quote": "a group of young men and women living close together in an inner-city work in downtown Winnipeg",
+        "suggested_fix": "„eine Gruppe junger Männer und Frauen, die in einem innerstädtischen Dienst in der Innenstadt von Winnipeg eng zusammenleben“",
+        "translation_quote": "eine Gruppe junger Männer und Frauen, die in einem innerstädtischen Arbeitsbereich in der Innenstadt von Winnipeg dicht beieinander leben"
+      }
+    ],
+    "findings_complete": true,
+    "passed": true,
+    "score": 98
+  }
+}

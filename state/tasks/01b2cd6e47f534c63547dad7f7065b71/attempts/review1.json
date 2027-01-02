@@ -1,0 +1,32 @@
+{
+  "received_at": "2027-01-02T05:01:43+00:00",
+  "response": {
+    "content": "{\"findings\":[{\"location\":\"본문, 불경건한 자들을 톱과 망치에 비유하는 문단\",\"severity\":\"major\",\"source_quote\":\"“Their wrath shall praise Him”\",\"suggested_fix\":\"“그들의 분노도 주님을 찬양할 것입니다”\",\"translation_quote\":\"“그들의 분노는 주님을 찬양하게 되고”\"}],\"findings_complete\":true,\"passed\":false,\"score\":93}",
+    "content_bytes": 374,
+    "content_evidence_truncated": false,
+    "content_sha256": "b7bb267afbb1b4245df7d53f05a82bde579bff69c594015cf1ec046660a2b9e6",
+    "finish_reason": "stop",
+    "model": "gpt-6-luna",
+    "outcome": "structured_response",
+    "provider_failure": null,
+    "usage": {
+      "completion_tokens": 760,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 644,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 3887,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 2784,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 4647
+    }
+  },
+  "review_attempts": 1,
+  "stage": "review1",
+  "translation_attempts": 1
+}

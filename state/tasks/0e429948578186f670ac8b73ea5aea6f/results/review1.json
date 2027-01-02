@@ -1,0 +1,38 @@
+{
+  "provenance": {
+    "model": "gpt-6-luna",
+    "request_id": "bd547eab-4f3f-4fe6-a43d-6d4bd4205509",
+    "response_id": "chatcmpl-F1lV7MzqPX9tKybU8AUVKlJDMOROD",
+    "usage": {
+      "completion_tokens": 829,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 684,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 6202,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 5099,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 7031
+    }
+  },
+  "received_at": "2027-01-02T05:01:50+00:00",
+  "result": {
+    "findings": [
+      {
+        "location": "פסקת הסיום על דרשת חג השבועות",
+        "severity": "minor",
+        "source_quote": "“which won three thousand bigoted enemies to the cross of a crucified Christ”",
+        "suggested_fix": "החליפו את „אויבים קנאים” ב„אויבים שטופי דעות קדומות”, כדי לשמר את משמעות bigoted.",
+        "translation_quote": "„שזכתה בשלושת אלפים אויבים קנאים להצטרף אל הצלב של המשיח הצלוב”"
+      }
+    ],
+    "findings_complete": true,
+    "passed": true,
+    "score": 98
+  }
+}

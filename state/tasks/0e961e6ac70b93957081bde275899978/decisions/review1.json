@@ -1,0 +1,14 @@
+{
+  "findings": [
+    {
+      "location": "Puisi, baris “bahwa aku sedang melewati / di sisi yang lain”",
+      "severity": "minor",
+      "source_quote": "that I was passing by / on the other side,",
+      "suggested_fix": "Ganti menjadi “bahwa aku sedang lewat / di sisi seberang,” agar ungkapannya lebih alami dalam bahasa Indonesia.",
+      "translation_quote": "bahwa aku sedang melewati / di sisi yang lain,"
+    }
+  ],
+  "outcome": "quality_pass",
+  "reason": null,
+  "stage": "review1"
+}

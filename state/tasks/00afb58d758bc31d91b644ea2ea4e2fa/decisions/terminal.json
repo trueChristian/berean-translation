@@ -1,0 +1,14 @@
+{
+  "findings": [
+    {
+      "location": "HTML, second body paragraph opening",
+      "severity": "minor",
+      "source_quote": "I am a volunteer…",
+      "suggested_fix": "मैं एक स्वयंसेवक हूँ…",
+      "translation_quote": "मैं स्वेच्छा से सेवा करने आया हूँ…"
+    }
+  ],
+  "outcome": "complete",
+  "reason": null,
+  "stage": "terminal"
+}

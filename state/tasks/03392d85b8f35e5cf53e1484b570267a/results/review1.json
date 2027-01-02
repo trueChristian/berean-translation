@@ -1,0 +1,38 @@
+{
+  "provenance": {
+    "model": "gpt-6-luna",
+    "request_id": "fce8e0b3-dd7d-4218-9cc1-f3475f94be7b",
+    "response_id": "chatcmpl-F1lV53TxuEqSNkkVg7FYHTAIzV7TR",
+    "usage": {
+      "completion_tokens": 674,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 512,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 3810,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 2707,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 4484
+    }
+  },
+  "received_at": "2027-01-02T05:01:44+00:00",
+  "result": {
+    "findings": [
+      {
+        "location": "Article, paragraph 9",
+        "severity": "major",
+        "source_quote": "“some of the thoughts about ritualism and rationalism on that page. These two curses are great modern hindrances”",
+        "suggested_fix": "Replace “urasimu wa kidini” with “ushikiliaji wa taratibu za kidini” (or another standard Kiswahili equivalent for ritualism), preserving “urazini” for rationalism.",
+        "translation_quote": "“baadhi ya mawazo kuhusu urasimu wa kidini na urazini yaliyo kwenye ukurasa huo. Laana hizi mbili ni vikwazo vikubwa vya kisasa”"
+      }
+    ],
+    "findings_complete": true,
+    "passed": false,
+    "score": 93
+  }
+}

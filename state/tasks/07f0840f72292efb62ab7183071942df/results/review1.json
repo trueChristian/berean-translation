@@ -1,0 +1,38 @@
+{
+  "provenance": {
+    "model": "gpt-6-luna",
+    "request_id": "fcb6b950-bd89-48ff-97a0-b8889e8b61b4",
+    "response_id": "chatcmpl-F1lV6LIIexhDtQYicBe5DseAJFk7W",
+    "usage": {
+      "completion_tokens": 515,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 394,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 2399,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 1296,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 2914
+    }
+  },
+  "received_at": "2027-01-02T05:01:47+00:00",
+  "result": {
+    "findings": [
+      {
+        "location": "Tweede gedicht, regels 10–11",
+        "severity": "minor",
+        "source_quote": "young women who will abstain from being bedizened slaves to fashion and public opinion",
+        "suggested_fix": "young women who will abstain from being opgedofte slaafjes van de mode en de publieke opinie",
+        "translation_quote": "jonge vrouwen die zich onthouden van slaafse onderwerping aan mode en publieke opinie"
+      }
+    ],
+    "findings_complete": true,
+    "passed": true,
+    "score": 98
+  }
+}

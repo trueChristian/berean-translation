@@ -1,0 +1,32 @@
+{
+  "received_at": "2027-01-02T05:01:48+00:00",
+  "response": {
+    "content": "{\"findings\":[{\"location\":\"Paragraph 9\",\"severity\":\"minor\",\"source_quote\":\"Therefore, it is very profoundly guiding and strengthening.\",\"suggested_fix\":\"Daarom is het zeer richtinggevend en bemoedigend.\",\"translation_quote\":\"Daarom is het een zeer diepgaand leidraad en een grote bemoediging.\"},{\"location\":\"Paragraph 9\",\"severity\":\"minor\",\"source_quote\":\"I have been writing all of my friends about it\",\"suggested_fix\":\"Ik heb al mijn vrienden erover geschreven\",\"translation_quote\":\"Ik heb al mijn vrienden erover geschreven\"}],\"findings_complete\":true,\"passed\":true,\"score\":98}",
+    "content_bytes": 579,
+    "content_evidence_truncated": false,
+    "content_sha256": "f7cfd347f6887cb24cbcb932518143b6cef7f6fd6fdebb995265e074eca37d86",
+    "finish_reason": "stop",
+    "model": "gpt-6-luna",
+    "outcome": "structured_response",
+    "provider_failure": null,
+    "usage": {
+      "completion_tokens": 535,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 390,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 3606,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 2503,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 4141
+    }
+  },
+  "review_attempts": 1,
+  "stage": "review1",
+  "translation_attempts": 1
+}

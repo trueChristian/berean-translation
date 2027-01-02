@@ -1,0 +1,38 @@
+{
+  "provenance": {
+    "model": "gpt-6-luna",
+    "request_id": "de080b7b-b407-42db-b18b-1fded77c3f66",
+    "response_id": "chatcmpl-F1lV2S7uqmtxVv04ezZ3BtjGEZPII",
+    "usage": {
+      "completion_tokens": 758,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 620,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 10126,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 9023,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 10884
+    }
+  },
+  "received_at": "2027-01-02T05:01:44+00:00",
+  "result": {
+    "findings": [
+      {
+        "location": "Citação de 1 João 3:1–3",
+        "severity": "major",
+        "source_quote": "“that we should be called the sons of God: therefore the world knoweth us not”",
+        "suggested_fix": "Remova «E, de fato, somos.» A citação deve transmitir o texto impresso sem acrescentar essa afirmação.",
+        "translation_quote": "«sermos chamados filhos de Deus! E, de fato, somos. Por isso o mundo não nos conhece»"
+      }
+    ],
+    "findings_complete": true,
+    "passed": false,
+    "score": 93
+  }
+}

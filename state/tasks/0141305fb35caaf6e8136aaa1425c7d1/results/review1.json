@@ -1,0 +1,38 @@
+{
+  "provenance": {
+    "model": "gpt-6-luna",
+    "request_id": "5b4fd931-55f1-454f-a34e-dce394b3a6c3",
+    "response_id": "chatcmpl-F1lV2zOF2uM0vici1153U1f1y5THt",
+    "usage": {
+      "completion_tokens": 679,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 486,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 3912,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 3909,
+        "cached_tokens": 0
+      },
+      "total_tokens": 4591
+    }
+  },
+  "received_at": "2027-01-02T05:01:42+00:00",
+  "result": {
+    "findings": [
+      {
+        "location": "Title; first paragraph describing John and Anna; first figure caption",
+        "severity": "major",
+        "source_quote": "“TAPE MINISTRY ROAD TEAM”; “have enlisted as the Road Team”; “the Tape Ministry road team”",
+        "suggested_fix": "Use “reiseteam” (or “turnéteam”) consistently for the travelling ministry team: “BÅNDTJENESTENS REISETEAM”, “meldt seg som reiseteam for Remnant og båndtjenesten” and “reiseteamet for båndtjenesten”.",
+        "translation_quote": "“BÅNDTJENESTENS VEITEAM”; “har meldt seg som veiteam for Remnant og båndtjenesten”; “veiteamet for båndtjenesten”"
+      }
+    ],
+    "findings_complete": true,
+    "passed": false,
+    "score": 94
+  }
+}

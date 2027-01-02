@@ -1,0 +1,38 @@
+{
+  "provenance": {
+    "model": "gpt-6-luna",
+    "request_id": "b9504ffb-361a-4769-a0ee-48b0858f9fd5",
+    "response_id": "chatcmpl-F1lV6rLnkJ7ymKPdnOTGjeQ8pyfOM",
+    "usage": {
+      "completion_tokens": 827,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 721,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 6408,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 5305,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 7235
+    }
+  },
+  "received_at": "2027-01-02T05:01:44+00:00",
+  "result": {
+    "findings": [
+      {
+        "location": "Article, final Scripture paragraph (1 Corinthians 4:2)",
+        "severity": "major",
+        "source_quote": "Let a man so account of us, as of the ministers of Christ",
+        "suggested_fix": "La folk regne oss som Kristi tjenere",
+        "translation_quote": "La oss mennesker regne som Kristi tjenere"
+      }
+    ],
+    "findings_complete": true,
+    "passed": false,
+    "score": 94
+  }
+}

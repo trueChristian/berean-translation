@@ -1,0 +1,52 @@
+{
+  "provenance": {
+    "model": "gpt-6-luna",
+    "request_id": "ad43734b-0666-4aca-97bc-3fbe14a49db9",
+    "response_id": "chatcmpl-F1lV2BYC7VbTwPXrJd31Uo1jnvocu",
+    "usage": {
+      "completion_tokens": 1150,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 792,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 9385,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 8282,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 10535
+    }
+  },
+  "received_at": "2027-01-02T05:01:42+00:00",
+  "result": {
+    "findings": [
+      {
+        "location": "Article, paragraph beginning “My dream in life…”",
+        "severity": "major",
+        "source_quote": "“a huge farm with registered cattle and horses”",
+        "suggested_fix": "Ganti “sapi bersejarah” dengan “sapi terdaftar” atau “sapi bersertifikat” agar makna registered cattle tetap terjaga.",
+        "translation_quote": "“peternakan yang sangat luas dengan sapi dan kuda bersejarah”"
+      },
+      {
+        "location": "Article, paragraph beginning “After I became a Christian…”",
+        "severity": "major",
+        "source_quote": "“be the ring man”",
+        "suggested_fix": "Ganti “menjadi juru lelang di arena” dengan “menjadi petugas ring” atau “menjadi pembantu juru lelang di arena”; ring man bukan juru lelang.",
+        "translation_quote": "“menjadi juru lelang di arena”"
+      },
+      {
+        "location": "Article, first paragraph, quotation from 2 Corinthians 2:15-17",
+        "severity": "major",
+        "source_quote": "“but as of sincerity, but as of God, in the sight of God speak we in Christ”",
+        "suggested_fix": "Terjemahkan “as of God” sebagai “berasal dari Allah” atau ungkapan setara, bukan “atas perintah Allah”; misalnya: “melainkan dengan ketulusan hati, sebagai orang yang berasal dari Allah, di hadapan Allah kami berbicara dalam Kristus.”",
+        "translation_quote": "“melainkan dengan ketulusan hati dan atas perintah Allah, di hadapan Allah kami berbicara dalam Kristus.”"
+      }
+    ],
+    "findings_complete": true,
+    "passed": false,
+    "score": 91
+  }
+}

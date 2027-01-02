@@ -1,0 +1,14 @@
+{
+  "findings": [
+    {
+      "location": "Heading and paragraph under “If I teach and demand of others things not found in the Bible”; also heading “If I am kept from sin only because…”",
+      "severity": "major",
+      "source_quote": "“things not found in the Bible” / “the Bible says I shouldn’t do it”",
+      "suggested_fix": "Replace “בתנ״ך” with “בכתבי הקודש” in both locations, so the wording refers to the Bible as a whole and does not narrow it to the Hebrew Bible.",
+      "translation_quote": "“דברים שאינם מופיעים בתנ״ך” / “התנ״ך אומר שאסור לי לעשות זאת”"
+    }
+  ],
+  "outcome": "quality_rejection",
+  "reason": null,
+  "stage": "review1"
+}

@@ -1,0 +1,32 @@
+{
+  "received_at": "2027-01-02T05:01:50+00:00",
+  "response": {
+    "content": "{\"findings\":[{\"location\":\"Puisi, baris “bahwa aku sedang melewati / di sisi yang lain”\",\"severity\":\"minor\",\"source_quote\":\"that I was passing by / on the other side,\",\"suggested_fix\":\"Ganti menjadi “bahwa aku sedang lewat / di sisi seberang,” agar ungkapannya lebih alami dalam bahasa Indonesia.\",\"translation_quote\":\"bahwa aku sedang melewati / di sisi yang lain,\"}],\"findings_complete\":true,\"passed\":true,\"score\":98}",
+    "content_bytes": 426,
+    "content_evidence_truncated": false,
+    "content_sha256": "d34d6da4b0985f51b357683c9eaa1f908f1e0c5fff32de5a4b471e82a0968606",
+    "finish_reason": "stop",
+    "model": "gpt-6-luna",
+    "outcome": "structured_response",
+    "provider_failure": null,
+    "usage": {
+      "completion_tokens": 489,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 370,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 3215,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 2112,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 3704
+    }
+  },
+  "review_attempts": 1,
+  "stage": "review1",
+  "translation_attempts": 1
+}

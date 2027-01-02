@@ -1,0 +1,21 @@
+{
+  "findings": [
+    {
+      "location": "פסקת Houses, תחילת בניית הבית",
+      "severity": "major",
+      "source_quote": "the house began to rise up from the ground about one foot each day",
+      "suggested_fix": "הבית החל להתרומם מהקרקע בכשלושים סנטימטרים בכל יום",
+      "translation_quote": "הבית החל להתרומם מהקרקע בכמטר אחד בכל יום"
+    },
+    {
+      "location": "פסקת Houses, תיאור שכבות הבוץ",
+      "severity": "major",
+      "source_quote": "as we added a layer of mud to the previous day’s work",
+      "suggested_fix": "כשבכל יום הוספנו שכבת בוץ על העבודה של היום הקודם",
+      "translation_quote": "כשעל כל שכבת בוץ נוספה שכבת העבודה של היום הקודם"
+    }
+  ],
+  "outcome": "quality_rejection",
+  "reason": null,
+  "stage": "review1"
+}

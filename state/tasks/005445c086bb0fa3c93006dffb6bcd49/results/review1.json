@@ -1,0 +1,38 @@
+{
+  "provenance": {
+    "model": "gpt-6-luna",
+    "request_id": "1b7cfc63-c703-4bb6-9464-4a3875561048",
+    "response_id": "chatcmpl-F1lV2tlOO9vmQaNDkOlBHa6pYGAxa",
+    "usage": {
+      "completion_tokens": 891,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 787,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 2242,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 1139,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 3133
+    }
+  },
+  "received_at": "2027-01-02T05:01:42+00:00",
+  "result": {
+    "findings": [
+      {
+        "location": "Poem 2, line 4",
+        "severity": "minor",
+        "source_quote": "Where is the good example that I should have shown.",
+        "suggested_fix": "Var är det goda exemplet som jag borde ha visat?",
+        "translation_quote": "Var finns det goda exempel som jag borde ha visat?"
+      }
+    ],
+    "findings_complete": true,
+    "passed": true,
+    "score": 98
+  }
+}

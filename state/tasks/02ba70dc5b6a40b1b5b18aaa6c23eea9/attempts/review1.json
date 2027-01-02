@@ -1,0 +1,32 @@
+{
+  "received_at": "2027-01-02T05:01:44+00:00",
+  "response": {
+    "content": "{\"findings\":[{\"location\":\"HTML, paragraf 3\",\"severity\":\"major\",\"source_quote\":\"we were not plain people\",\"suggested_fix\":\"Saya dibesarkan dalam lingkungan yang percaya pada Alkitab; keluarga kami bukan orang-orang yang berpakaian sederhana, dan kami bersekolah di sekolah umum.\",\"translation_quote\":\"keluarga kami bukan orang-orang sederhana\"}],\"findings_complete\":true,\"passed\":false,\"score\":94}",
+    "content_bytes": 396,
+    "content_evidence_truncated": false,
+    "content_sha256": "578c12cc91b2c77b4241f4ab32388b3010ccde4bf91407383a2b27235a7d723b",
+    "finish_reason": "stop",
+    "model": "gpt-6-luna",
+    "outcome": "structured_response",
+    "provider_failure": null,
+    "usage": {
+      "completion_tokens": 903,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 792,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 10593,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 9490,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 11496
+    }
+  },
+  "review_attempts": 1,
+  "stage": "review1",
+  "translation_attempts": 1
+}

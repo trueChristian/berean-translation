@@ -1,0 +1,32 @@
+{
+  "received_at": "2027-01-02T05:01:44+00:00",
+  "response": {
+    "content": "{\"findings\":[{\"location\":\"Article, final Scripture paragraph (1 Corinthians 4:2)\",\"severity\":\"major\",\"source_quote\":\"Let a man so account of us, as of the ministers of Christ\",\"suggested_fix\":\"La folk regne oss som Kristi tjenere\",\"translation_quote\":\"La oss mennesker regne som Kristi tjenere\"}],\"findings_complete\":true,\"passed\":false,\"score\":94}",
+    "content_bytes": 348,
+    "content_evidence_truncated": false,
+    "content_sha256": "84c8e0174505942747b3fb980f962d1418b25a4876ca6c94151f2c1d5975a65f",
+    "finish_reason": "stop",
+    "model": "gpt-6-luna",
+    "outcome": "structured_response",
+    "provider_failure": null,
+    "usage": {
+      "completion_tokens": 827,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 721,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 6408,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 5305,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 7235
+    }
+  },
+  "review_attempts": 1,
+  "stage": "review1",
+  "translation_attempts": 1
+}

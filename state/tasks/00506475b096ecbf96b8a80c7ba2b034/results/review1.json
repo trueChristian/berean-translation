@@ -1,0 +1,38 @@
+{
+  "provenance": {
+    "model": "gpt-6-luna",
+    "request_id": "5b21f04e-975c-4d4c-b72b-60b8c85d5323",
+    "response_id": "chatcmpl-F1lV2NDkyA4pNc9dluwSUYChj5cXz",
+    "usage": {
+      "completion_tokens": 559,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 367,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 3676,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 3673,
+        "cached_tokens": 0
+      },
+      "total_tokens": 4235
+    }
+  },
+  "received_at": "2027-01-02T05:01:41+00:00",
+  "result": {
+    "findings": [
+      {
+        "location": "Article body, paragraph beginning “Als ons lot zo beschikt is”",
+        "severity": "major",
+        "source_quote": "“If our lot is so cast that we can exercise our ministry free from stripes, fines, imprisonments, and death—it is more than the gospel has promised to us!”",
+        "suggested_fix": "“Als ons lot zo beschikt is dat wij ons ambt kunnen uitoefenen zonder slagen, boetes, gevangenschap en de dood — dan is dat meer dan het evangelie ons heeft beloofd!”",
+        "translation_quote": "“Als ons lot zo beschikt is dat wij ons ambt kunnen uitoefenen zonder slagen, boetes, gevangenschap en de dood — dan is ons meer beloofd dan het evangelie ons heeft toegezegd!”"
+      }
+    ],
+    "findings_complete": true,
+    "passed": false,
+    "score": 92
+  }
+}
